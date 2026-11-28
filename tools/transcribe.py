@@ -4341,7 +4341,7 @@ _HG_ASPIRATE = {"ㄱ": "ㅋ", "ㄷ": "ㅌ", "ㅈ": "ㅊ", "ㅂ": "ㅍ"}
 # 발음법 12.2; Wikipedia, Korean phonology): 못하다 mot-ada, 젖히다 jeochida.
 _HG_ASPIRATE_BEFORE_H = {"ㄱ": "ㅋ", "ㄲ": "ㅋ", "ㅋ": "ㅋ", "ㄷ": "ㅌ",
                          "ㅅ": "ㅌ", "ㅆ": "ㅌ", "ㅌ": "ㅌ", "ㅈ": "ㅊ",
-                         "ㅊ": "ㅊ", "ㅂ": "ㅍ", "ㅍ": "ㅍ"}
+                         "ㅊ": "ㅌ", "ㅂ": "ㅍ", "ㅍ": "ㅍ"}
 _HG_NASAL = {"ㄱ": "ㅇ", "ㄷ": "ㄴ", "ㅂ": "ㅁ"}
 _HG_INITIAL_ROM = dict(zip(_HG_INITIAL_JAMO, _HG_INITIAL)) | {"ㅍ": "p"}
 
