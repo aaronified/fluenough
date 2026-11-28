@@ -67,6 +67,28 @@ alphabet:
   - "te-script-archaic"
   - "te-spelling"
   - "te-reading-diddubatu"
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["te-addressing", "te-pronouns"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["te-numbers-1-20"] }
+  - { id: "everyday-words", kind: "word", decks: ["te-about-me", "te-verbs", "te-adverbs", "te-quantities", "te-describing"] }
+  - { id: "core-grammar", kind: "grammar", decks: ["te-grammar-noun-forms", "te-grammar-conjunctions", "te-grammar-pronouns", "te-grammar-pronoun-forms", "te-grammar-be", "te-grammar-verb-present", "te-grammar-demonstratives"] }
+  - { id: "groceries-and-market", kind: "word", decks: ["te-groceries", "te-groceries-sentences", "te-market", "te-market-sentences"] }
+  - { id: "food", kind: "word", decks: ["te-food", "te-food-sentences"] }
+  - { id: "noun-endings-and-articles", kind: "grammar", decks: ["te-grammar-postpositions", "te-grammar-adjectives", "te-grammar-articles", "te-grammar-gender-number"] }
+  - { id: "animals", kind: "word", decks: ["te-animals", "te-animals-sentences"] }
+  - { id: "past-tenses", kind: "grammar", decks: ["te-grammar-past", "te-grammar-past-more", "te-grammar-perfect", "te-grammar-past-continuous"] }
+  - { id: "eating-out", kind: "word", decks: ["te-eating-out"] }
+  - { id: "comparison", kind: "grammar", decks: ["te-grammar-comparison"] }
+  - { id: "hobbies", kind: "word", decks: ["te-hobbies"] }
+  - { id: "nature", kind: "word", decks: ["te-nature"] }
+  - { id: "verbal-participle", kind: "grammar", decks: ["te-grammar-verbal-participle"] }
+  - { id: "conditional", kind: "grammar", decks: ["te-grammar-conditional"] }
+  - { id: "careers", kind: "word", decks: ["te-careers"] }
+  - { id: "causative", kind: "grammar", decks: ["te-grammar-causative"] }
+  - { id: "housing", kind: "word", decks: ["te-housing"] }
+  - { id: "passive", kind: "grammar", decks: ["te-grammar-passive"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

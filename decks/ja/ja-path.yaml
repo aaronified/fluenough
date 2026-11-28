@@ -135,6 +135,36 @@ alphabet:
   - "ja-katakana-combos"
   - "ja-hiragana-marks"
   - "ja-hiragana-combos"
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["ja-pronouns", "ja-pronouns-sentences"] }
+  - { id: "everyday-words", kind: "word", decks: ["ja-about-me", "ja-about-me-sentences", "ja-everyday-verbs", "ja-everyday-verbs-sentences", "ja-adverbs", "ja-adverbs-sentences", "ja-quantities", "ja-quantities-sentences", "ja-describing", "ja-describing-sentences"] }
+  - { id: "particles", kind: "grammar", decks: ["ja-grammar-desu", "ja-grammar-case-particles", "ja-grammar-more-particles", "ja-grammar-place-particles", "ja-grammar-questions"] }
+  - { id: "verbs-and-adjectives", kind: "grammar", decks: ["ja-grammar-masu", "ja-grammar-verb-groups", "ja-grammar-aru-iru", "ja-grammar-adjectives"] }
+  - { id: "loanwords", kind: "word", decks: ["ja-loanwords", "ja-loanwords-sentences"] }
+  - { id: "food", kind: "word", decks: ["ja-food", "ja-food-sentences"] }
+  - { id: "polite-forms", kind: "grammar", decks: ["ja-grammar-masu-past", "ja-grammar-tai", "ja-grammar-mashou"] }
+  - { id: "te-form", kind: "grammar", decks: ["ja-grammar-te-form", "ja-grammar-te-kudasai"] }
+  - { id: "te-iru-and-conjunctions", kind: "grammar", decks: ["ja-grammar-te-iru", "ja-grammar-conjunctions"] }
+  - { id: "weather", kind: "word", decks: ["ja-weather", "ja-weather-sentences"] }
+  - { id: "plain-forms", kind: "grammar", decks: ["ja-grammar-plain-present", "ja-grammar-plain-past", "ja-grammar-adjective-past"] }
+  - { id: "eating-out", kind: "word", decks: ["ja-eating-out", "ja-eating-out-sentences"] }
+  - { id: "likes-and-comparison", kind: "grammar", decks: ["ja-grammar-suki", "ja-grammar-jouzu", "ja-grammar-yori", "ja-grammar-ichiban"] }
+  - { id: "giving-and-obligation", kind: "grammar", decks: ["ja-grammar-giving-receiving", "ja-grammar-obligation"] }
+  - { id: "experience", kind: "grammar", decks: ["ja-grammar-experience", "ja-grammar-experience-sentences"] }
+  - { id: "reasons", kind: "grammar", decks: ["ja-grammar-reasons", "ja-grammar-reasons-sentences"] }
+  - { id: "potential-and-intention", kind: "grammar", decks: ["ja-grammar-potential", "ja-grammar-intention"] }
+  - { id: "conditionals", kind: "grammar", decks: ["ja-grammar-conditional-to-ba", "ja-grammar-conditional-tara-nara"] }
+  - { id: "quotation-and-te-auxiliaries", kind: "grammar", decks: ["ja-grammar-quotation", "ja-grammar-te-auxiliaries"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["ja-grammar-relative-clauses", "ja-grammar-nominalisers"] }
+  - { id: "keigo", kind: "grammar", decks: ["ja-grammar-keigo-sonkeigo", "ja-grammar-keigo-kenjougo"] }
+  - { id: "passive", kind: "grammar", decks: ["ja-grammar-passive"] }
+  - { id: "hearsay-and-purpose", kind: "grammar", decks: ["ja-grammar-hearsay-appearance", "ja-grammar-purpose"] }
+  - { id: "causative", kind: "grammar", decks: ["ja-grammar-causative"] }
+  - { id: "onomatopoeia", kind: "word", decks: ["ja-onomatopoeia", "ja-onomatopoeia-sentences"] }
+  - { id: "society", kind: "word", decks: ["ja-society", "ja-society-sentences"] }
+  - { id: "polite-speech", kind: "grammar", decks: ["ja-grammar-teineigo"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

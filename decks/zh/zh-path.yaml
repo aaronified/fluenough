@@ -135,6 +135,32 @@ alphabet:
   - "zh-reading-characters-3"
   - "zh-characters-2"
   - "zh-reading-characters-2"
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["zh-pronouns", "zh-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["zh-numbers-1-20", "zh-numbers-1-20-sentences"] }
+  - { id: "everyday-words", kind: "word", decks: ["zh-about-me", "zh-about-me-sentences", "zh-everyday-verbs", "zh-everyday-verbs-sentences", "zh-adverbs", "zh-adverbs-sentences", "zh-quantities", "zh-quantities-sentences", "zh-describing", "zh-describing-sentences"] }
+  - { id: "basic-grammar", kind: "grammar", decks: ["zh-grammar-shi", "zh-grammar-bu-negation", "zh-grammar-question-ma", "zh-grammar-question-words", "zh-grammar-a-not-a", "zh-grammar-svo", "zh-grammar-time-place-order"] }
+  - { id: "adjectives", kind: "grammar", decks: ["zh-grammar-hen-adjective", "zh-grammar-adjective-predicate"] }
+  - { id: "measure-words", kind: "grammar", decks: ["zh-grammar-measure-ge", "zh-grammar-number-measure-noun", "zh-grammar-zhe-na-measure", "zh-grammar-measure-words-common"] }
+  - { id: "food", kind: "word", decks: ["zh-food", "zh-food-sentences"] }
+  - { id: "body", kind: "word", decks: ["zh-body", "zh-body-sentences"] }
+  - { id: "daily-life", kind: "word", decks: ["zh-daily-life", "zh-daily-life-sentences"] }
+  - { id: "aspect-particles", kind: "grammar", decks: ["zh-grammar-le-completed", "zh-grammar-le-change-of-state", "zh-grammar-guo-experience", "zh-grammar-zhe-continuous"] }
+  - { id: "complements", kind: "grammar", decks: ["zh-grammar-degree-complement", "zh-grammar-result-complement"] }
+  - { id: "sports", kind: "word", decks: ["zh-sports", "zh-sports-sentences"] }
+  - { id: "ba-and-potential", kind: "grammar", decks: ["zh-grammar-ba-construction", "zh-grammar-potential-complement"] }
+  - { id: "nature", kind: "word", decks: ["zh-nature", "zh-nature-sentences"] }
+  - { id: "passive-and-shi-de", kind: "grammar", decks: ["zh-grammar-shi-de", "zh-grammar-bei-passive"] }
+  - { id: "opinions", kind: "word", decks: ["zh-opinions", "zh-opinions-sentences"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["zh-grammar-de-relative-clause"] }
+  - { id: "environment", kind: "word", decks: ["zh-environment", "zh-environment-sentences"] }
+  - { id: "history", kind: "word", decks: ["zh-history", "zh-history-sentences"] }
+  - { id: "de-complement", kind: "grammar", decks: ["zh-grammar-de-complement", "zh-grammar-de-adverbial"] }
+  - { id: "idioms", kind: "word", decks: ["zh-idioms", "zh-idioms-sentences"] }
+  - { id: "society", kind: "word", decks: ["zh-society", "zh-society-sentences"] }
+  - { id: "polite-requests", kind: "grammar", decks: ["zh-grammar-polite-requests", "zh-grammar-rhetorical-questions"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

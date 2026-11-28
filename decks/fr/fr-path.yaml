@@ -109,6 +109,30 @@ regions:
     name: { "en": "Central Africa (Cameroon, DR Congo, Republic of the Congo, Gabon)" }
   - id: "maghreb"
     name: { "en": "The Maghreb (Morocco, Algeria, Tunisia)" }
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["fr-pronouns", "fr-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["fr-numbers-1-20", "fr-numbers-1-20-sentences"] }
+  - { id: "everyday-words", kind: "word", decks: ["fr-about-me", "fr-about-me-sentences", "fr-everyday-verbs", "fr-everyday-verbs-sentences", "fr-adverbs", "fr-adverbs-sentences", "fr-quantities", "fr-quantities-sentences", "fr-describing", "fr-describing-sentences", "fr-location", "fr-location-sentences", "fr-more-verbs", "fr-more-verbs-sentences"] }
+  - { id: "basic-grammar", kind: "grammar", decks: ["fr-articles", "fr-grammar-articles-gender", "fr-grammar-plural", "fr-grammar-adjective-agreement", "fr-grammar-etre", "fr-grammar-avoir", "fr-grammar-il-y-a", "fr-grammar-present-er", "fr-grammar-ne-pas", "fr-grammar-est-ce-que", "fr-grammar-inversion", "fr-grammar-prepositions"] }
+  - { id: "more-present-tense", kind: "grammar", decks: ["fr-grammar-present-ir", "fr-grammar-present-re", "fr-grammar-present-irregular", "fr-grammar-imperatives"] }
+  - { id: "food", kind: "word", decks: ["fr-food", "fr-food-sentences"] }
+  - { id: "home", kind: "word", decks: ["fr-home", "fr-home-sentences"] }
+  - { id: "near-future-and-reflexives", kind: "grammar", decks: ["fr-grammar-partitive", "fr-grammar-futur-proche", "fr-grammar-reflexives", "fr-grammar-en-train-de"] }
+  - { id: "passe-compose-avoir", kind: "grammar", decks: ["fr-grammar-passe-compose-avoir"] }
+  - { id: "object-pronouns", kind: "grammar", decks: ["fr-grammar-direct-object-pronouns", "fr-grammar-indirect-object-pronouns", "fr-grammar-pronoun-y", "fr-grammar-pronoun-en"] }
+  - { id: "passe-compose-etre", kind: "grammar", decks: ["fr-grammar-passe-compose-etre"] }
+  - { id: "imparfait", kind: "grammar", decks: ["fr-grammar-imparfait"] }
+  - { id: "negatives", kind: "grammar", decks: ["fr-grammar-ne-jamais", "fr-grammar-ne-rien", "fr-grammar-ne-personne", "fr-grammar-ne-plus"] }
+  - { id: "past-tenses-together", kind: "grammar", decks: ["fr-grammar-passe-compose-imparfait"] }
+  - { id: "future-and-conditional", kind: "grammar", decks: ["fr-grammar-futur-simple", "fr-grammar-conditionnel-present"] }
+  - { id: "subjunctive", kind: "grammar", decks: ["fr-grammar-subjonctif-present", "fr-grammar-subjonctif-uses"] }
+  - { id: "advanced-tenses", kind: "grammar", decks: ["fr-grammar-discours-indirect", "fr-grammar-plus-que-parfait", "fr-grammar-si-clauses"] }
+  - { id: "passive-and-gerund", kind: "grammar", decks: ["fr-grammar-passive", "fr-grammar-on-impersonal", "fr-grammar-gerondif"] }
+  - { id: "relative-pronouns", kind: "grammar", decks: ["fr-grammar-dont", "fr-grammar-lequel"] }
+  - { id: "conditional-past", kind: "grammar", decks: ["fr-grammar-conditionnel-passe"] }
+  - { id: "formal-register", kind: "grammar", decks: ["fr-grammar-formal-register"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

@@ -60,6 +60,31 @@ alphabet:
   - "kn-script-digits"
   - "kn-spelling"
   - "kn-reading-ravi"
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["kn-pronouns", "kn-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["kn-numbers-1-20", "kn-numbers-1-20-sentences"] }
+  - { id: "everyday-words", kind: "word", decks: ["kn-about-me", "kn-about-me-sentences", "kn-verbs", "kn-verbs-sentences", "kn-adverbs", "kn-adverbs-sentences", "kn-quantities", "kn-quantities-sentences", "kn-describing", "kn-describing-sentences"] }
+  - { id: "work", kind: "word", decks: ["kn-work", "kn-work-sentences"] }
+  - { id: "core-grammar", kind: "grammar", decks: ["kn-grammar-nouns", "kn-grammar-conjunctions", "kn-grammar-pronouns", "kn-grammar-be", "kn-grammar-present", "kn-grammar-demonstratives", "kn-grammar-adjectives"] }
+  - { id: "food", kind: "word", decks: ["kn-food", "kn-food-sentences"] }
+  - { id: "questions-and-likes", kind: "grammar", decks: ["kn-grammar-questions", "kn-grammar-likes", "kn-grammar-sentences"] }
+  - { id: "body", kind: "word", decks: ["kn-body", "kn-body-sentences"] }
+  - { id: "case-endings", kind: "grammar", decks: ["kn-grammar-postpositions", "kn-grammar-needs", "kn-grammar-articles", "kn-grammar-gender-number"] }
+  - { id: "animals", kind: "word", decks: ["kn-animals", "kn-animals-sentences"] }
+  - { id: "past-tense", kind: "grammar", decks: ["kn-grammar-past", "kn-grammar-past-more", "kn-grammar-conjunct-verbs", "kn-grammar-compound-verbs"] }
+  - { id: "festivals", kind: "word", decks: ["kn-festivals", "kn-festivals-sentences"] }
+  - { id: "school", kind: "word", decks: ["kn-school", "kn-school-sentences"] }
+  - { id: "nature", kind: "word", decks: ["kn-nature", "kn-nature-sentences"] }
+  - { id: "health", kind: "word", decks: ["kn-health", "kn-health-sentences"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["kn-grammar-relative"] }
+  - { id: "government", kind: "word", decks: ["kn-government", "kn-government-sentences"] }
+  - { id: "careers", kind: "word", decks: ["kn-careers", "kn-careers-sentences"] }
+  - { id: "causative", kind: "grammar", decks: ["kn-grammar-causative"] }
+  - { id: "sports", kind: "word", decks: ["kn-sports", "kn-sports-sentences"] }
+  - { id: "passive", kind: "grammar", decks: ["kn-grammar-passive"] }
+  - { id: "honorifics", kind: "grammar", decks: ["kn-grammar-honorifics"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

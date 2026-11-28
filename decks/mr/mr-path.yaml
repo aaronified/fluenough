@@ -61,6 +61,29 @@ alphabet:
   - "mr-script-digits"
   - "mr-spelling"
   - "mr-reading-sunitacha-ravivar"
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["mr-pronouns", "mr-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["mr-numbers-1-20", "mr-numbers-1-20-sentences"] }
+  - { id: "everyday-words", kind: "word", decks: ["mr-about-me", "mr-about-me-sentences", "mr-verbs", "mr-verbs-sentences", "mr-adverbs", "mr-adverbs-sentences", "mr-quantities", "mr-quantities-sentences", "mr-describing", "mr-describing-sentences"] }
+  - { id: "nouns-and-postpositions", kind: "grammar", decks: ["mr-grammar-nouns", "mr-grammar-postpositions", "mr-grammar-conjunctions"] }
+  - { id: "adjectives", kind: "grammar", decks: ["mr-grammar-demonstratives", "mr-grammar-adjectives"] }
+  - { id: "questions-and-likes", kind: "grammar", decks: ["mr-grammar-questions", "mr-grammar-likes", "mr-grammar-sentences"] }
+  - { id: "body", kind: "word", decks: ["mr-body", "mr-body-sentences"] }
+  - { id: "animals", kind: "word", decks: ["mr-animals", "mr-animals-sentences"] }
+  - { id: "past-tense", kind: "grammar", decks: ["mr-grammar-past", "mr-grammar-past-more", "mr-grammar-conjunct-verbs", "mr-grammar-compound-verbs", "mr-grammar-ergative-past"] }
+  - { id: "festivals", kind: "word", decks: ["mr-festivals", "mr-festivals-sentences"] }
+  - { id: "school", kind: "word", decks: ["mr-school", "mr-school-sentences"] }
+  - { id: "nature", kind: "word", decks: ["mr-nature", "mr-nature-sentences"] }
+  - { id: "health", kind: "word", decks: ["mr-health", "mr-health-sentences"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["mr-grammar-relative"] }
+  - { id: "government", kind: "word", decks: ["mr-government", "mr-government-sentences"] }
+  - { id: "careers", kind: "word", decks: ["mr-careers", "mr-careers-sentences"] }
+  - { id: "causative", kind: "grammar", decks: ["mr-grammar-causative"] }
+  - { id: "sports", kind: "word", decks: ["mr-sports", "mr-sports-sentences"] }
+  - { id: "passive", kind: "grammar", decks: ["mr-grammar-passive"] }
+  - { id: "honorifics", kind: "grammar", decks: ["mr-grammar-honorifics"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:
