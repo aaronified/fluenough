@@ -4235,6 +4235,52 @@
   "@settingsSources": {
     "description": "Row in Settings that opens the sources screen, and that screen's title: where the decks' texts come from."
   },
+  "settingsResearch": "Research and standards",
+  "@settingsResearch": {
+    "description": "Row in Settings that opens the Research and standards screen, and that screen's title: the standards the app follows, the research behind how it teaches, and where the decks' texts come from."
+  },
+  "researchIntro": "The standards Fluenough follows, the research behind how it teaches, and where the decks' words come from. Research was read from abstracts and summaries, and each line says whether it has been checked against the publisher yet.",
+  "@researchIntro": {
+    "description": "The first paragraph of the Research and standards screen: what it lists, and an honest note that research was read from abstracts and each line says whether it is checked."
+  },
+  "researchStandards": "Standards",
+  "@researchStandards": {
+    "description": "Heading on the Research and standards screen above the standards the app follows, such as CEFR and ISO 15919."
+  },
+  "researchResearch": "Research",
+  "@researchResearch": {
+    "description": "Heading on the Research and standards screen above the research behind how the app teaches."
+  },
+  "researchDeckSources": "Deck sources",
+  "@researchDeckSources": {
+    "description": "Heading on the Research and standards screen above where the decks' texts, recordings and pictures come from, a row per language."
+  },
+  "researchChecked": "Checked against the publisher",
+  "@researchChecked": {
+    "description": "Label under a standard or a piece of research on the Research and standards screen: someone compared it with the publisher's own record."
+  },
+  "researchUnchecked": "From abstracts, not yet checked",
+  "@researchUnchecked": {
+    "description": "Label under a standard or a piece of research on the Research and standards screen: it was read from an abstract or a summary and has not yet been compared with the publisher's own record."
+  },
+  "researchWhoYear": "{who} ({year})",
+  "@researchWhoYear": {
+    "description": "Who wrote a piece of research, or who issued a standard, and the year, as cited. The names stay as they are.",
+    "placeholders": {
+      "who": {
+        "type": "String",
+        "example": "Settles, B. & Meeder, B."
+      },
+      "year": {
+        "type": "String",
+        "example": "2016"
+      }
+    }
+  },
+  "researchLoadError": "The list couldn’t be loaded.",
+  "@researchLoadError": {
+    "description": "Shown on the Research and standards screen in place of the standards and research when the bundled list could not be read."
+  },
   "sourcesDeckContent": "Deck content",
   "@sourcesDeckContent": {
     "description": "Heading on the Sources screen above the decks' licence and the projects credited."

@@ -15,6 +15,7 @@ import 'package:fluenough/features/report/report_page.dart';
 import 'package:fluenough/features/settings/app_log_page.dart';
 import 'package:fluenough/features/settings/appearance_page.dart';
 import 'package:fluenough/features/settings/release_notes_page.dart';
+import 'package:fluenough/features/settings/research_page.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/settings/sources_page.dart';
 import 'package:fluenough/features/settings/your_data_page.dart';
@@ -313,6 +314,7 @@ void main() {
       ('the app log', const AppLogPage()),
       ('your data', const YourDataPage()),
       ('sources', const SourcesPage()),
+      ('research and standards', const ResearchPage()),
       ('appearance', const AppearancePage()),
       ('release notes', const ReleaseNotesPage()),
       ('progress over time', const OverTimePage()),
