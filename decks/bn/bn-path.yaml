@@ -83,6 +83,24 @@ alphabet:
   - "bn-script-digits"
   - "bn-reading-sahaj-path-1"
   - "bn-spelling"
+# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "family", kind: "word", decks: ["bn-family"] }
+  - { id: "nouns-and-postpositions", kind: "grammar", decks: ["bn-grammar-noun-forms", "bn-grammar-postpositions"] }
+  - { id: "pronouns", kind: "word", decks: ["bn-pronouns", "bn-pronouns-sentences"] }
+  - { id: "body", kind: "word", decks: ["bn-body", "bn-body-sentences"] }
+  - { id: "articles-and-gender", kind: "grammar", decks: ["bn-grammar-articles", "bn-grammar-gender-number"] }
+  - { id: "past-tense", kind: "grammar", decks: ["bn-grammar-past", "bn-grammar-verb-past"] }
+  - { id: "compound-verbs", kind: "grammar", decks: ["bn-grammar-compound-verbs", "bn-grammar-compound-verbs-sentences"] }
+  - { id: "imperatives", kind: "grammar", decks: ["bn-grammar-imperatives", "bn-grammar-verb-imperative"] }
+  - { id: "conjunctive-participle", kind: "grammar", decks: ["bn-grammar-conjunctive", "bn-grammar-conjunctive-sentences"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["bn-grammar-relative", "bn-grammar-relative-sentences"] }
+  - { id: "conditional-clauses", kind: "grammar", decks: ["bn-grammar-conditional", "bn-grammar-conditional-sentences"] }
+  - { id: "careers-and-jobs", kind: "word", decks: ["bn-careers", "bn-careers-sentences"] }
+  - { id: "causative-verbs", kind: "grammar", decks: ["bn-grammar-causative", "bn-grammar-causative-sentences"] }
+  - { id: "indefinite-words", kind: "grammar", decks: ["bn-grammar-indefinites", "bn-grammar-indefinites-sentences"] }
+  - { id: "the-passive", kind: "grammar", decks: ["bn-grammar-passive", "bn-grammar-passive-sentences"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

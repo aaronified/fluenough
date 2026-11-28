@@ -82,6 +82,23 @@ alphabet:
   - "hi-script-perso-arabic-digits"
   - "hi-spelling"
   - "hi-reading-panch-parmeshwar"
+# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["hi-pronouns", "hi-pronouns-sentences"] }
+  - { id: "family", kind: "word", decks: ["hi-family", "hi-family-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["hi-numbers-1-20", "hi-numbers-1-20-sentences"] }
+  - { id: "nouns-and-postpositions", kind: "grammar", decks: ["hi-grammar-nouns", "hi-grammar-noun-forms", "hi-grammar-postpositions"] }
+  - { id: "food-and-drink", kind: "word", decks: ["hi-food", "hi-food-sentences"] }
+  - { id: "continuous-tense", kind: "grammar", decks: ["hi-grammar-continuous", "hi-grammar-verb-continuous"] }
+  - { id: "past-tense", kind: "grammar", decks: ["hi-grammar-past", "hi-grammar-verb-past"] }
+  - { id: "comparison", kind: "grammar", decks: ["hi-grammar-comparison", "hi-grammar-comparison-sentences"] }
+  - { id: "conjunctive-participle", kind: "grammar", decks: ["hi-grammar-conjunctive"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["hi-grammar-relative"] }
+  - { id: "conditional-clauses", kind: "grammar", decks: ["hi-grammar-conditional", "hi-grammar-verb-conditional"] }
+  - { id: "careers-and-jobs", kind: "word", decks: ["hi-careers", "hi-careers-sentences"] }
+  - { id: "causative-verbs", kind: "grammar", decks: ["hi-grammar-causative"] }
+  - { id: "the-passive", kind: "grammar", decks: ["hi-grammar-passive"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:
