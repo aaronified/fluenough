@@ -291,6 +291,75 @@ Settings > Your languages > Languages lists each language, with an update
 check and Remove in its sheet, and can turn the daily check off
 ([ADR-0037](https://github.com/aaronified/fluenough/wiki/ADR-0037-Decks-Download-From-Main)).
 
+## Research and standards
+
+The standards Fluenough follows and the research behind its design, as the
+app's Settings > Research and standards page lists them. Research was read
+from abstracts and summaries, and each line says whether it has been checked
+against the publisher yet. This list is generated from
+[`assets/citations.yaml`](assets/citations.yaml) by
+`tools/readme_citations.py`.
+
+<!-- citations:start -->
+
+### Standards
+
+- Council of Europe (2001). Common European Framework of Reference for Languages (CEFR). Levels A1 to B1, the B1 target and the themes of each level follow it. *(from abstracts, not yet checked)*
+- International Organization for Standardization (2001). ISO 15919: Transliteration of Devanagari and related Indic scripts into Latin characters. Readings in Latin letters are based on its letters, with deliberate departures. *(from abstracts, not yet checked)*
+- International Phonetic Association. International Phonetic Alphabet (IPA). How a word is said is written in the IPA. *(from abstracts, not yet checked)*
+- International Organization for Standardization and the Internet Engineering Task Force. ISO 639 language codes and BCP 47 language tags. Languages are named by these codes, and so are the voices and recognisers the phone is asked for. *(from abstracts, not yet checked)*
+- Unicode Consortium. The Unicode Standard. Every script is stored and drawn as Unicode text. *(from abstracts, not yet checked)*
+- Open Spaced Repetition. Free Spaced Repetition Scheduler (FSRS). Reviews are scheduled with FSRS. *(from abstracts, not yet checked)*
+
+### Research
+
+**Spacing.** Reviews are spread out, further apart as you remember.
+
+- Settles, B. & Meeder, B. (2016). [A trainable spaced repetition model for language learning](https://doi.org/10.18653/v1/P16-1174). ACL 2016, 1848-1858. *(from abstracts, not yet checked)*
+
+**Testing.** You recall answers rather than reread them.
+
+- Pan, S. C. & Rickard, T. C. (2018). [Transfer of test-enhanced learning: Meta-analytic review and synthesis](https://doi.org/10.1037/bul0000151). Psychological Bulletin 144(7), 710-756. *(from abstracts, not yet checked)*
+- Carpenter, S. K. (2012). [Testing enhances the transfer of learning](https://doi.org/10.1177/0963721412452728). Current Directions in Psychological Science 21(5), 279-283. *(from abstracts, not yet checked)*
+- Carpenter, S. K., Pashler, H. & Vul, E. (2006). What types of learning are enhanced by a cued recall test?. *(from abstracts, not yet checked)*
+- Rizzuto, D. S. & Kahana, M. J. (2001). [An autoassociative neural network model of paired-associate learning](https://doi.org/10.1162/089976601750399317). Neural Computation 13, 2075-2092. *(from abstracts, not yet checked)*
+- Kang, S. H. K., McDermott, K. B. & Roediger, H. L. (2007). Test format and corrective feedback modify the effect of testing on long-term retention. European Journal of Cognitive Psychology 19(4-5), 528-558. *(from abstracts, not yet checked)*
+- Chan, J. C. K., McDermott, K. B. & Roediger, H. L. (2006). [Retrieval-induced facilitation: Initially nontested material can benefit from prior testing of related material](https://doi.org/10.1037/0096-3445.135.4.553). Journal of Experimental Psychology: General 135(4), 553-571. *(from abstracts, not yet checked)*
+- Pyc, M. A. & Rawson, K. A. (2010). [Why testing improves memory: Mediator effectiveness hypothesis](https://doi.org/10.1126/science.1191465). Science 330(6002), 335. *(from abstracts, not yet checked)*
+- Kang, S. H. K., Gollan, T. H. & Pashler, H. (2013). [Don't just repeat after me: Retrieval practice is better than imitation for foreign vocabulary learning](https://doi.org/10.3758/s13423-013-0450-z). Psychonomic Bulletin & Review 20(6), 1259-1265. *(from abstracts, not yet checked)*
+
+**Skills.** Hear, Say and Write are kept apart, because practice in one way improves that way most.
+
+- Laufer, B. & Goldstein, Z. (2004). [Testing vocabulary knowledge: Size, strength, and computer adaptiveness](https://doi.org/10.1111/j.0023-8333.2004.00260.x). Language Learning 54(3), 399-436. *(from abstracts, not yet checked)*
+- González-Fernández, B. & Schmitt, N. (2020). [Word knowledge: Exploring the relationships and order of acquisition of vocabulary knowledge components](https://doi.org/10.1093/applin/amy057). Applied Linguistics 41(4), 481-505. *(from abstracts, not yet checked)*
+- González-Fernández, B. (2025). [How is vocabulary learnt? An acquisitional sequence of L2 word knowledge](https://doi.org/10.1002/tesq.3342). TESOL Quarterly. *(from abstracts, not yet checked)*
+- Webb, S. (2005). [Receptive and productive vocabulary learning: The effects of reading and writing on word knowledge](https://doi.org/10.1017/S0272263105050023). Studies in Second Language Acquisition 27(1), 33-52. *(from abstracts, not yet checked)*
+- Webb, S. (2008). [Receptive and productive vocabulary sizes of L2 learners](https://doi.org/10.1017/S0272263108080042). Studies in Second Language Acquisition 30(1), 79-95. *(from abstracts, not yet checked)*
+- Webb, S. (2009). [The effects of receptive and productive learning of word pairs on vocabulary knowledge](https://doi.org/10.1177/0033688209343854). RELC Journal 40(3), 360-376. *(from abstracts, not yet checked)*
+- Laufer, B. & Paribakht, T. S. (1998). [The relationship between passive and active vocabularies: Effects of language learning context](https://doi.org/10.1111/0023-8333.00046). Language Learning 48(3), 365-391. *(from abstracts, not yet checked)*
+- Mondria, J.-A. & Wiersma, B. (2004). [Receptive, productive, and receptive + productive L2 vocabulary learning: What difference does it make?](https://doi.org/10.1075/lllt.10.08mon). In Bogaards & Laufer (eds.), Vocabulary in a Second Language, John Benjamins, 79-100. *(from abstracts, not yet checked)*
+- Steinel, M. P., Hulstijn, J. H. & Steinel, W. (2007). [Second language idiom learning in a paired-associate paradigm: Effects of direction of learning, direction of testing, idiom imageability, and idiom transparency](https://doi.org/10.1017/S0272263107070271). Studies in Second Language Acquisition 29(3), 449-484. *(from abstracts, not yet checked)*
+- Griffin, G. & Harley, T. A. (1996). [List learning of second language vocabulary](https://doi.org/10.1017/S0142716400008195). Applied Psycholinguistics 17, 443-460. *(from abstracts, not yet checked)*
+- Schneider, V. I., Healy, A. F. & Bourne, L. E., Jr. (2002). [What is learned under difficult conditions is hard to forget: Contextual interference effects in foreign vocabulary acquisition, retention, and transfer](https://doi.org/10.1006/jmla.2001.2813). Journal of Memory and Language 46, 419-440. *(from abstracts, not yet checked)*
+- Terai, M., Yamashita, J. & Pasich, K. E. (2021). [Effects of learning direction in retrieval practice on EFL vocabulary learning](https://doi.org/10.1017/S0272263121000346). Studies in Second Language Acquisition 43(5). *(from abstracts, not yet checked)*
+- Nakata, T. (2016). [Effects of retrieval formats on second language vocabulary learning](https://doi.org/10.1515/iral-2015-0022). International Review of Applied Linguistics in Language Teaching 54(3), 257-289. *(from abstracts, not yet checked)*
+- Morris, C. D., Bransford, J. D. & Franks, J. J. (1977). [Levels of processing versus transfer appropriate processing](https://doi.org/10.1016/S0022-5371(77)80016-9). Journal of Verbal Learning and Verbal Behavior 16, 519-533. *(from abstracts, not yet checked)*
+- Stewart, J., Gyllstad, H., Nicklin, C. & McLean, S. (2024). [Establishing meaning recall and meaning recognition vocabulary knowledge as distinct psychometric constructs in relation to reading proficiency](https://doi.org/10.1177/02655322231162853). Language Testing 41(1), 89-108. *(from abstracts, not yet checked)*
+- Schmitt, N., Nation, P. & Kremmel, B. (2020). [Moving the field of vocabulary assessment forward: The need for more rigorous test development and validation](https://doi.org/10.1017/S0261444819000326). Language Teaching 53(1), 109-120. *(from abstracts, not yet checked)*
+- Kremmel, B. & Schmitt, N. (2016). [Interpreting vocabulary test scores: What do various item formats tell us about learners' ability to employ words?](https://eric.ed.gov/?id=EJ1120126). Language Assessment Quarterly 13(4), 377-392. *(from abstracts, not yet checked)*
+- Schmitt, N. (2014). [Size and depth of vocabulary knowledge: What the research shows](https://doi.org/10.1111/lang.12077). Language Learning 64(4), 913-951. *(from abstracts, not yet checked)*
+
+**Listening for meaning.** Hear asks what a word means, not only how it sounds.
+
+- Milton, J. & Hopkins, N. (2006). [Comparing phonological and orthographic vocabulary size: Do vocabulary tests underestimate the knowledge of some learners?](https://doi.org/10.1353/cml.2006.0048). Canadian Modern Language Review 63(1), 127-147. *(from abstracts, not yet checked)*
+- Milton, J., Wade, J. & Hopkins, N. (2010). [Aural word recognition and oral competence in English as a foreign language](https://doi.org/10.21832/9781847692900-007). In Chacón-Beltrán et al. (eds.), Insights into Non-native Vocabulary Teaching and Learning, Multilingual Matters, 83-98. *(from abstracts, not yet checked)*
+- Cheng, J. & Matthews, J. (2018). The relationship between three measures of L2 vocabulary knowledge and L2 listening and reading. *(from abstracts, not yet checked)*
+- Zhang, S. & Zhang, X. (2022). [The relationship between vocabulary knowledge and L2 reading/listening comprehension: A meta-analysis](https://doi.org/10.1177/1362168820913998). Language Teaching Research 26(4), 696-725. *(from abstracts, not yet checked)*
+- Uchihara, T., Saito, K., Kurokawa, S., Takizawa, K. & Suzukida, Y. (2025). [Declarative and automatized phonological vocabulary knowledge: Recognition, recall, lexicosemantic judgment, and listening-focused employability of second language words](https://doi.org/10.1111/lang.12668). Language Learning 75(2), 458-492. *(from abstracts, not yet checked)*
+- Uchihara, T., Webb, S., Saito, K. & Trofimovich, P. (2022). [Does mode of input affect how second language learners create form-meaning connections and pronounce second language words?](https://doi.org/10.1111/modl.12775). The Modern Language Journal. *(from abstracts, not yet checked)*
+- Sydorenko, T. (2010). [Modality of input and vocabulary acquisition](https://hdl.handle.net/10125/44214). Language Learning & Technology 14(2), 50-73. *(from abstracts, not yet checked)*
+<!-- citations:end -->
+
 ## Documentation
 
 The full documentation is in the [wiki](https://github.com/aaronified/fluenough/wiki). Start here:

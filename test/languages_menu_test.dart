@@ -8,7 +8,7 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/placement/native_choice.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
-import 'package:fluenough/features/settings/sources_page.dart';
+import 'package:fluenough/features/settings/research_page.dart';
 import 'package:fluenough/features/settings/your_decks_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
@@ -109,12 +109,12 @@ void main() {
     expect(divider, greaterThan(last));
     expect(tester.getTopLeft(_item('fact')).dy, greaterThan(divider));
     expect(
-      tester.getTopLeft(_item('sources')).dy,
+      tester.getTopLeft(_item('research')).dy,
       greaterThan(tester.getTopLeft(_item('fact')).dy),
     );
     // Your decks is the row under the list, outside the menu.
     expect(find.text(l10n.settingsRowDecks), findsOneWidget);
-    for (final key in <String>['fact', 'sources', 'adult']) {
+    for (final key in <String>['fact', 'research', 'adult']) {
       expect(
         find.descendant(
           of: _item(key),
@@ -167,7 +167,7 @@ void main() {
       );
       expect(box, findsOneWidget, reason: key);
       // The menu stays open while a switch flips.
-      expect(_item('sources'), findsOneWidget);
+      expect(_item('research'), findsOneWidget);
       // And it persists as the old rows did.
       final restored = SettingsNotifier()..restore(settings.toStored());
       expect(restored.showRomanisation, settings.showRomanisation);
@@ -222,13 +222,13 @@ void main() {
     expect(find.text(l10n.settingsIpaReplacesOn), findsOneWidget);
   });
 
-  testWidgets('Sources has the link icon and opens its screen; Fact '
+  testWidgets('Research has the link icon and opens its screen; Fact '
       'languages has the arrow of a submenu', (tester) async {
     await _pump(tester);
     await _openMenu(tester);
     expect(
       find.descendant(
-        of: _item('sources'),
+        of: _item('research'),
         matching: find.byIcon(Icons.open_in_new),
       ),
       findsOneWidget,
@@ -241,8 +241,8 @@ void main() {
       findsNothing,
     );
     expect(find.byType(SubmenuButton), findsOneWidget);
-    await _tapItem(tester, 'sources');
-    expect(find.byType(SourcesPage), findsOneWidget);
+    await _tapItem(tester, 'research');
+    expect(find.byType(ResearchPage), findsOneWidget);
   });
 
   testWidgets('Your decks is a full-width row below the languages, with a '

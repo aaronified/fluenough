@@ -95,10 +95,10 @@ class LanguagesMenu extends StatelessWidget {
       _Heading(l10n.languagesMenuOpen),
       _factLanguages(l10n, state),
       MenuItemButton(
-        key: const ValueKey<String>('languages-menu-sources'),
+        key: const ValueKey<String>('languages-menu-research'),
         trailingIcon: const Icon(Icons.open_in_new),
-        onPressed: () => AppNavigator.openSources(context),
-        child: _Label(title: l10n.settingsSources),
+        onPressed: () => AppNavigator.openResearch(context),
+        child: _Label(title: l10n.settingsResearch),
       ),
     ];
   }
