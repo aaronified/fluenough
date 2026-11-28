@@ -149,7 +149,7 @@ sentences:
     difficulty: 1
   - id: "sb-0029"
     text: "Give me the book."
-    types: ["statement", "present", "active"]
+    types: ["command", "present", "active"]
     steps: ["pronoun-dat"]
     difficulty: 1
   - id: "sb-0030"
@@ -164,7 +164,7 @@ sentences:
     difficulty: 1
   - id: "sb-0032"
     text: "I bought a gift for you."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["pronoun-dat"]
     difficulty: 1
   - id: "sb-0033"
@@ -174,7 +174,7 @@ sentences:
     difficulty: 1
   - id: "sb-0034"
     text: "Please bring us some water."
-    types: ["statement", "present", "active"]
+    types: ["command", "present", "active"]
     steps: ["pronoun-dat"]
     difficulty: 1
   - id: "sb-0035"
@@ -641,7 +641,7 @@ sentences:
     text: "This is the best food in the whole town."
     types: ["statement", "present", "comparison", "active"]
     steps: ["comparison"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0128"
     text: "My house is smaller than my friend's house."
     types: ["statement", "present", "comparison", "active"]
@@ -681,7 +681,7 @@ sentences:
     text: "Can you help me carry this bag?"
     types: ["question", "present", "active"]
     steps: ["can-must", "questions"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0136"
     text: "They must finish the work before evening."
     types: ["statement", "present", "active"]
@@ -689,44 +689,44 @@ sentences:
     difficulty: 2
   - id: "sb-0137"
     text: "If it rains, we stay home."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "present", "active"]
     steps: ["conditional"]
-    difficulty: 1
+    difficulty: 3
   - id: "sb-0138"
     text: "If you come, I will cook."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "future", "active"]
     steps: ["conditional"]
-    difficulty: 1
+    difficulty: 3
   - id: "sb-0139"
     text: "I will help you if you ask."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "future", "active"]
     steps: ["conditional"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0140"
     text: "If he is free, he will call us."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "future", "active"]
     steps: ["conditional"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0141"
     text: "If you study well, you will pass."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "future", "active"]
     steps: ["conditional"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0142"
     text: "If I had more time, I would learn to paint."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "past", "active"]
     steps: ["conditional"]
     difficulty: 3
   - id: "sb-0143"
     text: "If the shop is closed, we will go to the market."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "future", "active"]
     steps: ["conditional"]
     difficulty: 3
   - id: "sb-0144"
     text: "She would be happy if you visited her."
-    types: ["statement", "conditional", "active"]
+    types: ["statement", "conditional", "past", "active"]
     steps: ["conditional"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0145"
     text: "I went to the market to buy fruit."
     types: ["statement", "past", "active"]
@@ -739,12 +739,12 @@ sentences:
     difficulty: 1
   - id: "sb-0147"
     text: "We save money to buy a house."
-    types: ["statement", "past", "active"]
+    types: ["statement", "present", "active"]
     steps: ["purpose"]
     difficulty: 2
   - id: "sb-0148"
     text: "He studies hard to become a doctor."
-    types: ["statement", "past", "active"]
+    types: ["statement", "present", "active"]
     steps: ["purpose"]
     difficulty: 2
   - id: "sb-0149"
@@ -759,12 +759,12 @@ sentences:
     difficulty: 2
   - id: "sb-0151"
     text: "Wash your hands before eating."
-    types: ["statement", "past", "active"]
+    types: ["command", "present", "active"]
     steps: ["before"]
     difficulty: 1
   - id: "sb-0152"
     text: "I read a little before I sleep."
-    types: ["statement", "past", "active"]
+    types: ["statement", "present", "active"]
     steps: ["before"]
     difficulty: 2
   - id: "sb-0153"
@@ -779,7 +779,7 @@ sentences:
     difficulty: 2
   - id: "sb-0155"
     text: "Call me before you leave home."
-    types: ["statement", "past", "active"]
+    types: ["command", "present", "active"]
     steps: ["before"]
     difficulty: 1
   - id: "sb-0156"
@@ -789,7 +789,7 @@ sentences:
     difficulty: 1
   - id: "sb-0157"
     text: "I walk after dinner."
-    types: ["statement", "past", "active"]
+    types: ["statement", "present", "active"]
     steps: ["after"]
     difficulty: 1
   - id: "sb-0158"
@@ -809,9 +809,9 @@ sentences:
     difficulty: 1
   - id: "sb-0161"
     text: "After I finish work, I will call you."
-    types: ["statement", "past", "active"]
+    types: ["statement", "future", "active"]
     steps: ["after"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0162"
     text: "They went out after the rain stopped."
     types: ["statement", "past", "active"]
@@ -819,24 +819,24 @@ sentences:
     difficulty: 2
   - id: "sb-0163"
     text: "I read while I eat."
-    types: ["statement", "past", "continuous", "active"]
+    types: ["statement", "present", "active"]
     steps: ["while"]
     difficulty: 1
   - id: "sb-0164"
     text: "She sings while she works."
-    types: ["statement", "past", "continuous", "active"]
+    types: ["statement", "present", "active"]
     steps: ["while"]
     difficulty: 1
   - id: "sb-0165"
     text: "The children played while their mother cooked."
-    types: ["statement", "past", "continuous", "active"]
+    types: ["statement", "past", "active"]
     steps: ["while"]
     difficulty: 2
   - id: "sb-0166"
     text: "He listens to the radio while he walks."
-    types: ["statement", "past", "continuous", "active"]
+    types: ["statement", "present", "active"]
     steps: ["while"]
-    difficulty: 2
+    difficulty: 1
   - id: "sb-0167"
     text: "I saw a snake while I was walking in the garden."
     types: ["statement", "past", "continuous", "active"]
@@ -846,7 +846,7 @@ sentences:
     text: "They talked quietly while the baby was sleeping."
     types: ["statement", "past", "continuous", "active"]
     steps: ["while"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0169"
     text: "When I came home, he was asleep."
     types: ["statement", "past", "active"]
@@ -859,14 +859,14 @@ sentences:
     difficulty: 2
   - id: "sb-0171"
     text: "Call me when you reach."
-    types: ["statement", "past", "active"]
+    types: ["command", "present", "active"]
     steps: ["when"]
     difficulty: 1
   - id: "sb-0172"
     text: "When it is hot, we drink a lot of water."
-    types: ["statement", "past", "active"]
+    types: ["statement", "present", "active"]
     steps: ["when"]
-    difficulty: 3
+    difficulty: 2
   - id: "sb-0173"
     text: "She smiled when she heard the news."
     types: ["statement", "past", "active"]
@@ -889,7 +889,7 @@ sentences:
     difficulty: 1
   - id: "sb-0177"
     text: "I will have the shop send the box."
-    types: ["statement", "present", "active"]
+    types: ["statement", "future", "active"]
     steps: ["causative"]
     difficulty: 2
   - id: "sb-0178"
@@ -904,37 +904,37 @@ sentences:
     difficulty: 2
   - id: "sb-0180"
     text: "They made him wait for an hour outside the office."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["causative"]
     difficulty: 3
   - id: "sb-0181"
     text: "Although it was late, we went out."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["concessive"]
     difficulty: 2
   - id: "sb-0182"
     text: "Even if it rains, I will come."
-    types: ["statement", "present", "active"]
+    types: ["statement", "future", "conditional", "active"]
     steps: ["concessive"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0183"
     text: "He came although he was tired."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["concessive"]
     difficulty: 1
   - id: "sb-0184"
     text: "She smiled even though she was sad."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["concessive"]
     difficulty: 2
   - id: "sb-0185"
     text: "Although the food was simple, it tasted very good."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["concessive"]
     difficulty: 2
   - id: "sb-0186"
     text: "Even if you ask many times, I will say the same thing."
-    types: ["statement", "present", "active"]
+    types: ["statement", "future", "conditional", "active"]
     steps: ["concessive"]
     difficulty: 3
   - id: "sb-0187"
@@ -944,7 +944,7 @@ sentences:
     difficulty: 1
   - id: "sb-0188"
     text: "I did not see anyone."
-    types: ["negative", "present", "active"]
+    types: ["negative", "past", "active"]
     steps: ["indefinites", "negative"]
     difficulty: 1
   - id: "sb-0189"
@@ -964,7 +964,7 @@ sentences:
     difficulty: 1
   - id: "sb-0192"
     text: "I will give you something to eat."
-    types: ["statement", "present", "active"]
+    types: ["statement", "future", "active"]
     steps: ["indefinites"]
     difficulty: 2
   - id: "sb-0193"
@@ -996,7 +996,7 @@ sentences:
     text: "The road was repaired last year by the town."
     types: ["statement", "past", "passive"]
     steps: ["passive-was"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0199"
     text: "Rice is grown here."
     types: ["statement", "present", "passive"]
@@ -1046,7 +1046,7 @@ sentences:
     text: "He has not come yet."
     types: ["negative", "present", "perfect", "active"]
     steps: ["perfect", "negative"]
-    difficulty: 1
+    difficulty: 3
   - id: "sb-0209"
     text: "They have lived here for ten years."
     types: ["statement", "present", "perfect", "active"]
@@ -1056,12 +1056,12 @@ sentences:
     text: "Have you seen my phone?"
     types: ["question", "present", "perfect", "active"]
     steps: ["perfect", "questions"]
-    difficulty: 1
+    difficulty: 3
   - id: "sb-0211"
     text: "I have never eaten that kind of fruit before."
     types: ["negative", "present", "perfect", "active"]
     steps: ["perfect"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0212"
     text: "The train has just left the station."
     types: ["statement", "present", "perfect", "active"]
@@ -1069,34 +1069,34 @@ sentences:
     difficulty: 2
   - id: "sb-0213"
     text: "The man who came is my uncle."
-    types: ["statement", "past", "relative", "active"]
+    types: ["statement", "relative", "past", "present", "active"]
     steps: ["relative-past"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0214"
     text: "The book I read was very good."
-    types: ["statement", "past", "relative", "active"]
+    types: ["statement", "relative", "past", "active"]
     steps: ["relative-past"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0215"
     text: "The food she cooked was tasty."
-    types: ["statement", "past", "relative", "active"]
+    types: ["statement", "relative", "past", "active"]
     steps: ["relative-past"]
-    difficulty: 1
+    difficulty: 3
   - id: "sb-0216"
     text: "The girl who sang is my cousin."
-    types: ["statement", "past", "relative", "active"]
+    types: ["statement", "relative", "past", "present", "active"]
     steps: ["relative-past"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0217"
     text: "I like the shirt that you bought yesterday."
-    types: ["statement", "past", "relative", "active"]
+    types: ["statement", "relative", "past", "present", "active"]
     steps: ["relative-past"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0218"
     text: "The people who lived here moved to another town."
-    types: ["statement", "past", "relative", "active"]
+    types: ["statement", "relative", "past", "active"]
     steps: ["relative-past"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0219"
     text: "The man who comes here is my uncle."
     types: ["statement", "present", "relative", "active"]
@@ -1134,9 +1134,9 @@ sentences:
     difficulty: 1
   - id: "sb-0226"
     text: "Would you like some tea, madam?"
-    types: ["question", "command", "present", "active"]
+    types: ["question", "present", "active"]
     steps: ["honorifics", "questions"]
-    difficulty: 1
+    difficulty: 3
   - id: "sb-0227"
     text: "Please take a seat."
     types: ["command", "present", "active"]
@@ -1144,19 +1144,19 @@ sentences:
     difficulty: 1
   - id: "sb-0228"
     text: "Could you tell me the way, please?"
-    types: ["question", "command", "present", "active"]
+    types: ["question", "present", "active"]
     steps: ["honorifics", "questions"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0229"
     text: "Thank you very much for your help."
-    types: ["command", "present", "active"]
+    types: ["statement", "present", "active"]
     steps: ["honorifics"]
     difficulty: 2
   - id: "sb-0230"
     text: "Excuse me, may I ask a question?"
-    types: ["question", "command", "present", "active"]
+    types: ["question", "present", "active"]
     steps: ["honorifics", "questions"]
-    difficulty: 2
+    difficulty: 3
   - id: "sb-0231"
     text: "The book is on the table."
     types: ["statement", "present", "active"]
@@ -1169,7 +1169,7 @@ sentences:
     difficulty: 1
   - id: "sb-0233"
     text: "We came from the village."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["postpositions"]
     difficulty: 1
   - id: "sb-0234"
@@ -1194,7 +1194,7 @@ sentences:
     difficulty: 2
   - id: "sb-0238"
     text: "They walked to the temple through the forest."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["postpositions"]
     difficulty: 2
   - id: "sb-0239"
@@ -1214,7 +1214,7 @@ sentences:
     difficulty: 1
   - id: "sb-0242"
     text: "We bought some apples."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["plural"]
     difficulty: 1
   - id: "sb-0243"
@@ -1274,22 +1274,22 @@ sentences:
     difficulty: 1
   - id: "sb-0254"
     text: "I stayed home because I was ill."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["conjunctions"]
     difficulty: 2
   - id: "sb-0255"
     text: "It was cold, so we wore warm clothes."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["conjunctions"]
     difficulty: 2
   - id: "sb-0256"
     text: "He wanted to go, but he had no time."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["conjunctions"]
     difficulty: 2
   - id: "sb-0257"
     text: "I will go to the market, and then I will come back home."
-    types: ["statement", "present", "active"]
+    types: ["statement", "future", "active"]
     steps: ["conjunctions"]
     difficulty: 3
   - id: "sb-0258"
@@ -1309,7 +1309,7 @@ sentences:
     difficulty: 1
   - id: "sb-0261"
     text: "He came third in the race."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["ordinals"]
     difficulty: 1
   - id: "sb-0262"
@@ -1364,7 +1364,7 @@ sentences:
     difficulty: 1
   - id: "sb-0272"
     text: "She also came with us."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["emphasis"]
     difficulty: 1
   - id: "sb-0273"
@@ -1384,6 +1384,36 @@ sentences:
     difficulty: 2
   - id: "sb-0276"
     text: "I myself saw it happen."
-    types: ["statement", "present", "active"]
+    types: ["statement", "past", "active"]
     steps: ["emphasis"]
     difficulty: 1
+  - id: "sb-0277"
+    text: "The new bridge will be opened next month."
+    types: ["statement", "future", "passive"]
+    steps: ["future", "passive-is"]
+    difficulty: 3
+  - id: "sb-0278"
+    text: "The letter will be sent tomorrow morning."
+    types: ["statement", "future", "passive"]
+    steps: ["future", "passive-is"]
+    difficulty: 3
+  - id: "sb-0279"
+    text: "If the work is finished early, we will go home."
+    types: ["statement", "conditional", "future", "passive"]
+    steps: ["conditional", "passive-is"]
+    difficulty: 3
+  - id: "sb-0280"
+    text: "The food that she cooked yesterday was eaten by everyone."
+    types: ["statement", "relative", "past", "passive"]
+    steps: ["relative-past", "passive-was"]
+    difficulty: 3
+  - id: "sb-0281"
+    text: "If you had asked me, I would have helped you."
+    types: ["statement", "conditional", "past", "active"]
+    steps: ["conditional", "past"]
+    difficulty: 3
+  - id: "sb-0282"
+    text: "Was the door closed before you left the house?"
+    types: ["question", "past", "passive"]
+    steps: ["questions", "passive-was", "before"]
+    difficulty: 3
