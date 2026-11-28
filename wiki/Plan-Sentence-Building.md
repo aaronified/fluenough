@@ -100,6 +100,52 @@ Write does, a wrong one 1. Placement never asks it. Not built: the bank, a
 typed grade, and a schedule of its own per sentence (a cloze is a review of
 the card's Write pair).
 
+## Built: slice 2, the file format (bank, answers, parser, validator)
+
+Format part of #317; the format is option A of the brief (one English bank
+and one answers file per course, keyed by bank id). Only the format, the
+parser (`lib/core/data/sentence_bank.dart`) and the validator rules
+(`check_sentence_bank_file`, `check_sentence_answers_file` in
+`tools/validate_decks.py`) are built; no English bank content, no drill, no
+scheduling. Where the brief was silent the simplest choice was taken, below.
+
+**`decks/sentence-bank-<language>.yaml`** (`sentence-bank-en.yaml`; `kind:
+"sentence-bank"`, `schema: 1`, `language`, `license`, `sentences`). Each
+sentence has:
+
+| Field | Meaning |
+|---|---|
+| `id` | `sb-` and four or more digits (`sb-0001`). Permanent, like a card id. |
+| `text` | The sentence, in the bank's language. |
+| `types` | One or more tags of: statement, question, negative, command, present, past, future, continuous, perfect, active, passive, direct, indirect, conditional, relative, comparison. |
+| `steps` | One or more grammar-step ids (lowercase words and hyphens). The list of valid step ids is not pinned yet (see the open points). |
+| `difficulty` | 1, 2 or 3; 3 combines types. |
+
+**`decks/<lang>/<lang>-sentence-answers.yaml`** (`kind: "sentence-answers"`,
+`schema: 1`, `language`, `bank` (the bank's language, default `en`),
+`license`, `answers`). Each answer has:
+
+| Field | Meaning |
+|---|---|
+| `id` | A bank id. Each id once; an id the bank lacks is an error. |
+| `target` | The sentence in the language learned. |
+| `reading` | Its reading, required. |
+| `ipa` | Optional. |
+| `tiles` | The tiles, in the order of `target`. At most 20. Joined, and with spaces and punctuation left out, they equal `target` left the same way (case and letters exact). |
+| `orders` | Optional. Other accepted orders, each written out and each a rearranging of exactly `tiles`; never generated, and none repeats `tiles`'s own order. The first accepted order is always `tiles`. |
+
+Answers are tiles only: no typed or spoken answer is stored (owner,
+2026-11-27). Every scalar is quoted text. The app reads both files tolerantly
+(an entry that cannot be read costs itself); the validator is strict.
+
+Open points, not decided by the brief: the list of grammar-step ids (taken
+from each course's grammar units when the bank is written, then checked
+across the bank and the paths); the known-words check of answers against the
+path's order (a later slice, it needs the path); listing the answers file in
+`decks/index.json` (left out of the index for now, so no released app sees
+it) and the bank as a shared file, both with the drill; and the file kinds in
+`wiki/Deck-Format.md`.
+
 ## To decide
 
 - **Cloze:**

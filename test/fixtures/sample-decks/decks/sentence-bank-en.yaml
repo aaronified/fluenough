@@ -1,0 +1,17 @@
+# The English sentence bank (wiki/Plan-Sentence-Building.md, "File format").
+# A tiny sample: the real bank comes later. Ids are permanent.
+schema: 1
+kind: "sentence-bank"
+language: "en"
+license: "CC-BY-SA-4.0"
+sentences:
+  - id: "sb-0001"
+    text: "The dog is sleeping."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["present-continuous"]
+    difficulty: 1
+  - id: "sb-0002"
+    text: "Is the dog sleeping?"
+    types: ["question", "present", "continuous", "active"]
+    steps: ["present-continuous", "questions"]
+    difficulty: 2
