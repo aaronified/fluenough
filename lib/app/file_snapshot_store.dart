@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:isolate';
 
 import '../core/decks/language_unit.dart';
 import 'catalog_set.dart';
@@ -28,7 +29,16 @@ class FileSnapshotStore implements SnapshotStore {
     final part = File(
       '${file.path}.${DateTime.now().microsecondsSinceEpoch}.part',
     );
-    await part.writeAsString(text, flush: true);
+    // The text is encoded and written on an isolate of its own: a language's
+    // snapshot is megabytes, and encoding it on the UI isolate is a stall
+    // that lands where the learner is already tapping (cold start).
+    final path = part.path;
+    try {
+      await Isolate.run(() => File(path).writeAsStringSync(text, flush: true));
+    } on Object {
+      // No isolate to run on: written here, as it always was.
+      await part.writeAsString(text, flush: true);
+    }
     await part.rename(file.path);
   }
 }

@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Smoother first moments after an update.** Switching tabs, Settings included, right after the app starts no longer stutters while it tidies its language data in the background.
 - **Achievement badges.** The ring that shows how far a badge has got now follows the badge's rounded shape instead of a circle.
 
 ## [0.13.0] - 2026-11-27
