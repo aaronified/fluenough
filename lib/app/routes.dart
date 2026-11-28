@@ -37,7 +37,7 @@ import '../features/settings/updates_page.dart';
 import '../features/settings/your_data_page.dart';
 import '../features/settings/your_decks_page.dart';
 import '../features/settings/release_notes_page.dart';
-import '../features/settings/sources_page.dart';
+import '../features/settings/research_page.dart';
 import '../features/settings/support_page.dart';
 import '../features/settings/voices_page.dart';
 import '../features/stats/all_tags_page.dart';
@@ -127,7 +127,7 @@ abstract final class AppRoutes {
   static const String releaseNotes = '/release-notes';
 
   /// Where the decks' texts come from, opened from Settings.
-  static const String sources = '/sources';
+  static const String research = '/research';
 
   /// The app's own log (#162), opened from Settings and from a report.
   static const String appLog = '/app-log';
@@ -228,7 +228,7 @@ abstract final class AppRoutes {
       ),
       voices => VoicesPage(language: args is String ? args : null),
       releaseNotes => const ReleaseNotesPage(),
-      sources => const SourcesPage(),
+      research => const ResearchPage(),
       appLog => const AppLogPage(),
       situation when args is SituationRequest => _of(
         args.language,
@@ -500,8 +500,9 @@ abstract final class AppNavigator {
   static Future<void> openReleaseNotes(BuildContext context) =>
       Navigator.of(context).pushNamed(AppRoutes.releaseNotes);
 
-  static Future<void> openSources(BuildContext context) =>
-      Navigator.of(context).pushNamed(AppRoutes.sources);
+  /// Research and standards, with the decks' sources (#214).
+  static Future<void> openResearch(BuildContext context) =>
+      Navigator.of(context).pushNamed(AppRoutes.research);
 
   /// The app's own log, a line an entry.
   static Future<void> openAppLog(BuildContext context) =>

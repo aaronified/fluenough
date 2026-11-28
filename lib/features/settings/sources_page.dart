@@ -265,7 +265,31 @@ DeckCredits deckCreditsFromSummaries(
 /// The licence row names CC BY-SA 4.0 for deck content, and a row credits
 /// each project whose data the decks use (ADR-0040).
 class SourcesPage extends StatelessWidget {
-  const SourcesPage({super.key});
+  const SourcesPage({super.key, this.embedded = false});
+
+  /// True when the Research and standards page lists these groups as its
+  /// Deck sources: the groups are drawn with no screen around them, and the
+  /// outer list scrolls them.
+  final bool embedded;
+
+  EdgeInsetsGeometry _padding(BuildContext context) {
+    if (embedded) return EdgeInsets.zero;
+    return const EdgeInsetsDirectional.fromSTEB(
+      16,
+      4,
+      16,
+      24,
+    ).clearingSystemBar(context);
+  }
+
+  Widget _frame(BuildContext context, Widget list) {
+    if (embedded) return list;
+    final l10n = AppLocalizations.of(context)!;
+    return Scaffold(
+      appBar: AppBar(title: Text(l10n.settingsSources)),
+      body: list,
+    );
+  }
 
   /// One thank-you row, found by its [id].
   static Widget _thanks(
@@ -297,15 +321,12 @@ class SourcesPage extends StatelessWidget {
     final signWriting =
         (scriptFonts?.hasScript('signwriting') ?? false) ||
         credits.contains(ContentCredit.signwriting);
-    return Scaffold(
-      appBar: AppBar(title: Text(l10n.settingsSources)),
-      body: ListView(
-        padding: const EdgeInsetsDirectional.fromSTEB(
-          16,
-          4,
-          16,
-          24,
-        ).clearingSystemBar(context),
+    return _frame(
+      context,
+      ListView(
+        shrinkWrap: embedded,
+        physics: embedded ? const NeverScrollableScrollPhysics() : null,
+        padding: _padding(context),
         children: <Widget>[
           GroupedList.settings(
             header: l10n.sourcesThanks,
