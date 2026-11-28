@@ -2055,13 +2055,27 @@ class AppState extends ChangeNotifier {
       ];
       final shown = shownLanguage;
       if (shown != null && stale.remove(shown)) stale.insert(0, shown);
+      var pending = false;
       for (final code in stale) {
         if (_disposed) return;
         log.event('The $code cache does not match: ${verdicts[code]}');
-        await _idleSlot();
+        await _untilQuiet();
         if (_disposed) return;
         set.adult = settings.adultContent;
         await set.summarise(code);
+        if (_disposed) return;
+        pending = true;
+        // The skill map and the rebuild of every screen are the work this
+        // loop leaves on the UI isolate: done at once for the language on
+        // screen, and once for all the others at the end, not once for each.
+        if (code == shown) {
+          _mapSkills();
+          notifyListeners();
+          pending = false;
+        }
+      }
+      if (pending) {
+        await _untilQuiet();
         if (_disposed) return;
         _mapSkills();
         notifyListeners();
@@ -2069,6 +2083,16 @@ class AppState extends ChangeNotifier {
     } on Object catch (e, stack) {
       log.warning(describeError('Checking the decks cache failed', e, stack));
     }
+  }
+
+  /// Completes once the learner is not moving between tabs and a frame has
+  /// nothing to draw, so that rebuilding caches in the background never
+  /// shares a moment with a tap on the bar (a cold start's first taps).
+  Future<void> _untilQuiet() async {
+    while (!_disposed && shellTabMoving.value) {
+      await Future<void>.delayed(const Duration(milliseconds: 100));
+    }
+    await _idleSlot();
   }
 
   /// Completes in an idle slot between frames, or at once where there is no

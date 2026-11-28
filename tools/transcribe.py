@@ -4337,6 +4337,11 @@ _HG_SAID = {"ㄲ": "ㄱ", "ㅋ": "ㄱ", "ㅅ": "ㄷ", "ㅆ": "ㄷ", "ㅈ": "ㄷ"
 _HG_CODA_ROM = {"ㄱ": "k", "ㄴ": "n", "ㄷ": "t", "ㄹ": "l", "ㅁ": "m",
                 "ㅂ": "p", "ㅇ": "ng"}
 _HG_ASPIRATE = {"ㄱ": "ㅋ", "ㄷ": "ㅌ", "ㅈ": "ㅊ", "ㅂ": "ㅍ"}
+# A single obstruent final letter before ㅎ joins it into one aspirate (표준
+# 발음법 12.2; Wikipedia, Korean phonology): 못하다 mot-ada, 젖히다 jeochida.
+_HG_ASPIRATE_BEFORE_H = {"ㄱ": "ㅋ", "ㄲ": "ㅋ", "ㅋ": "ㅋ", "ㄷ": "ㅌ",
+                         "ㅅ": "ㅌ", "ㅆ": "ㅌ", "ㅌ": "ㅌ", "ㅈ": "ㅊ",
+                         "ㅊ": "ㅌ", "ㅂ": "ㅍ", "ㅍ": "ㅍ"}
 _HG_NASAL = {"ㄱ": "ㅇ", "ㄷ": "ㄴ", "ㅂ": "ㅁ"}
 _HG_INITIAL_ROM = dict(zip(_HG_INITIAL_JAMO, _HG_INITIAL)) | {"ㅍ": "p"}
 
@@ -4440,6 +4445,10 @@ def _hangul_word_both(word: str) -> tuple[str, str]:
         if b[0] == "ㅎ" and parts[-1] in _HG_ASPIRATE:
             b[0] = _HG_ASPIRATE[parts[-1]]
             a[2] = parts[:-1] if len(parts) > 1 else ""
+            continue
+        if b[0] == "ㅎ" and len(parts) == 1 and parts in _HG_ASPIRATE_BEFORE_H:
+            b[0] = _HG_ASPIRATE_BEFORE_H[parts]
+            a[2] = ""
             continue
         if len(parts) == 2 and parts not in ("ㄹㅁ",):
             # Of two final letters, the first is said, except ㄺ ㄻ ㄼ ㄿ's

@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - **Research and standards.** Settings now has a Research and standards page, in place of Sources, listing the standards the app follows, the research behind how it teaches and where the decks' words come from, and saying which lines have been checked against the publisher.
+- **Smoother first moments after an update.** Switching tabs, Settings included, right after the app starts no longer stutters while it tidies its language data in the background.
 - **Achievement badges.** The ring that shows how far a badge has got now follows the badge's rounded shape instead of a circle.
 
 ## [0.13.0] - 2026-11-27

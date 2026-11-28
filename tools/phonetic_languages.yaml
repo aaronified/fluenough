@@ -402,8 +402,8 @@
   variety:
     # Rules only, as German and Italian: no Wiktionary form is taken
     # (untagged: false, no notes, no tags), nothing is imported, and every
-    # Russian card will get its narrow form from decks/ru/ru-phonetics.yaml
-    # (not yet written), in one convention. The broad `ipa` comes from
+    # Russian card takes its narrow form from decks/ru/ru-phonetics.yaml
+    # (written, on decks-live), in one convention. The broad `ipa` comes from
     # `russian_ipa()` in tools/transcribe.py. This entry was not measured against the kaikki
     # dump: flip `untagged` to true only after such a measurement, with a
     # `normalise` list and an `agree` guard.
@@ -415,8 +415,8 @@
   variety:
     # Rules only, as German and Russian: no Wiktionary form is taken
     # (untagged: false, no notes, no tags), nothing is imported, and every
-    # Greek card will get its narrow form from decks/el/el-phonetics.yaml
-    # (not yet written), in one convention. The broad `ipa` comes from
+    # Greek card takes its narrow form from decks/el/el-phonetics.yaml
+    # (written, on decks-live), in one convention. The broad `ipa` comes from
     # `greek_ipa()` in tools/transcribe.py. This entry was not measured
     # against the kaikki dump: flip `untagged` to true only after such a
     # measurement, with a `normalise` list and an `agree` guard.
@@ -428,8 +428,8 @@
   variety:
     # Rules only, as German, Russian and Greek: no Wiktionary form is taken
     # (untagged: false, no notes, no tags), nothing is imported, and every
-    # Polish card will get its narrow form from decks/pl/pl-phonetics.yaml
-    # (not yet written), in one convention. The broad `ipa` comes from
+    # Polish card takes its narrow form from decks/pl/pl-phonetics.yaml
+    # (written, on decks-live), in one convention. The broad `ipa` comes from
     # `polish_ipa()` in tools/transcribe.py. This entry was not measured
     # against the kaikki dump: flip `untagged` to true only after such a
     # measurement, with a `normalise` list and an `agree` guard.
