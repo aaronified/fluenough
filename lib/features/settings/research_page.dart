@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart' show AppState;
 import '../../app/citations_source.dart';
-import '../../app/links.dart';
 import '../../core/data/citations.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/grouped_list.dart';
