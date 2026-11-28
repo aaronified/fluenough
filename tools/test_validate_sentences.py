@@ -98,7 +98,7 @@ class Sentences(unittest.TestCase):
         self.bank(lambda d: d["sentences"][0].__setitem__("colour", "red"),
                   "unknown field 'colour'")
 
-    def test_the_file_name_follows_the_language(self) -> None:
+    def test_the_bank_file_name_follows_the_language(self) -> None:
         self.edit(BANK, lambda d: d.__setitem__("language", "fr"))
         self.assertIn("sentence-bank-fr.yaml", self.errors(BANK))
 
