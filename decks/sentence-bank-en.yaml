@@ -1,0 +1,1419 @@
+# The English sentence bank (wiki/Plan-Sentence-Building.md, "File format").
+# Learners build these in the language they learn. Ids are permanent: never
+# renumber, reuse or delete one. Steps are the grammar-step ids of the
+# Telugu path (decks/te/te-path.yaml); other courses map onto them.
+schema: 1
+kind: "sentence-bank"
+language: "en"
+license: "CC-BY-SA-4.0"
+sentences:
+  - id: "sb-0001"
+    text: "I am a student."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 1
+  - id: "sb-0002"
+    text: "She is my sister."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 1
+  - id: "sb-0003"
+    text: "We are at home."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 1
+  - id: "sb-0004"
+    text: "They are very happy."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 1
+  - id: "sb-0005"
+    text: "The water is cold."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 1
+  - id: "sb-0006"
+    text: "You are right."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 1
+  - id: "sb-0007"
+    text: "My brother is a doctor in the city."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 2
+  - id: "sb-0008"
+    text: "The children are in the garden today."
+    types: ["statement", "present", "active"]
+    steps: ["be"]
+    difficulty: 2
+  - id: "sb-0009"
+    text: "This is my book."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 1
+  - id: "sb-0010"
+    text: "That is a big house."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 1
+  - id: "sb-0011"
+    text: "These are fresh mangoes."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 1
+  - id: "sb-0012"
+    text: "Those are my friends."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 1
+  - id: "sb-0013"
+    text: "This road is very long."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 1
+  - id: "sb-0014"
+    text: "That bag is not heavy."
+    types: ["negative", "present", "active"]
+    steps: ["demonstratives", "negative"]
+    difficulty: 1
+  - id: "sb-0015"
+    text: "These flowers are for my mother."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 1
+  - id: "sb-0016"
+    text: "Those children over there are my neighbours."
+    types: ["statement", "present", "active"]
+    steps: ["demonstratives"]
+    difficulty: 2
+  - id: "sb-0017"
+    text: "I know him well."
+    types: ["statement", "present", "active"]
+    steps: ["pronouns"]
+    difficulty: 1
+  - id: "sb-0018"
+    text: "She knows us."
+    types: ["statement", "present", "active"]
+    steps: ["pronouns"]
+    difficulty: 1
+  - id: "sb-0019"
+    text: "We see them every day."
+    types: ["statement", "present", "active"]
+    steps: ["pronouns"]
+    difficulty: 1
+  - id: "sb-0020"
+    text: "He helps me a lot."
+    types: ["statement", "present", "active"]
+    steps: ["pronouns"]
+    difficulty: 1
+  - id: "sb-0021"
+    text: "They call you often."
+    types: ["statement", "present", "active"]
+    steps: ["pronouns"]
+    difficulty: 1
+  - id: "sb-0022"
+    text: "You and I are friends."
+    types: ["statement", "present", "active"]
+    steps: ["pronouns"]
+    difficulty: 1
+  - id: "sb-0023"
+    text: "My name is Ravi."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-gen"]
+    difficulty: 1
+  - id: "sb-0024"
+    text: "Your bag is on the table."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-gen"]
+    difficulty: 1
+  - id: "sb-0025"
+    text: "His house is near the school."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-gen"]
+    difficulty: 1
+  - id: "sb-0026"
+    text: "Her mother is a teacher."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-gen"]
+    difficulty: 1
+  - id: "sb-0027"
+    text: "Our village is small."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-gen"]
+    difficulty: 1
+  - id: "sb-0028"
+    text: "Their dog is very friendly."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-gen"]
+    difficulty: 1
+  - id: "sb-0029"
+    text: "Give me the book."
+    types: ["command", "present", "active"]
+    steps: ["pronoun-dat"]
+    difficulty: 1
+  - id: "sb-0030"
+    text: "She tells us a story."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-dat"]
+    difficulty: 1
+  - id: "sb-0031"
+    text: "He sends her a letter."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-dat"]
+    difficulty: 1
+  - id: "sb-0032"
+    text: "I bought a gift for you."
+    types: ["statement", "past", "active"]
+    steps: ["pronoun-dat"]
+    difficulty: 1
+  - id: "sb-0033"
+    text: "They show him the way."
+    types: ["statement", "present", "active"]
+    steps: ["pronoun-dat"]
+    difficulty: 1
+  - id: "sb-0034"
+    text: "Please bring us some water."
+    types: ["command", "present", "active"]
+    steps: ["pronoun-dat"]
+    difficulty: 1
+  - id: "sb-0035"
+    text: "I drink tea every morning."
+    types: ["statement", "present", "active"]
+    steps: ["present-first"]
+    difficulty: 1
+  - id: "sb-0036"
+    text: "We eat rice at noon."
+    types: ["statement", "present", "active"]
+    steps: ["present-first"]
+    difficulty: 1
+  - id: "sb-0037"
+    text: "I walk to school."
+    types: ["statement", "present", "active"]
+    steps: ["present-first"]
+    difficulty: 1
+  - id: "sb-0038"
+    text: "We play in the evening."
+    types: ["statement", "present", "active"]
+    steps: ["present-first"]
+    difficulty: 1
+  - id: "sb-0039"
+    text: "I read the news every day."
+    types: ["statement", "present", "active"]
+    steps: ["present-first"]
+    difficulty: 1
+  - id: "sb-0040"
+    text: "We live in a small town."
+    types: ["statement", "present", "active"]
+    steps: ["present-first"]
+    difficulty: 1
+  - id: "sb-0041"
+    text: "You work very hard."
+    types: ["statement", "present", "active"]
+    steps: ["present-second"]
+    difficulty: 1
+  - id: "sb-0042"
+    text: "You speak slowly."
+    types: ["statement", "present", "active"]
+    steps: ["present-second"]
+    difficulty: 1
+  - id: "sb-0043"
+    text: "You sing well."
+    types: ["statement", "present", "active"]
+    steps: ["present-second"]
+    difficulty: 1
+  - id: "sb-0044"
+    text: "You wake up early."
+    types: ["statement", "present", "active"]
+    steps: ["present-second"]
+    difficulty: 1
+  - id: "sb-0045"
+    text: "You cook very good food."
+    types: ["statement", "present", "active"]
+    steps: ["present-second"]
+    difficulty: 1
+  - id: "sb-0046"
+    text: "You write to your parents every week."
+    types: ["statement", "present", "active"]
+    steps: ["present-second"]
+    difficulty: 2
+  - id: "sb-0047"
+    text: "He works in a shop."
+    types: ["statement", "present", "active"]
+    steps: ["present-third"]
+    difficulty: 1
+  - id: "sb-0048"
+    text: "She goes to school by bus."
+    types: ["statement", "present", "active"]
+    steps: ["present-third"]
+    difficulty: 1
+  - id: "sb-0049"
+    text: "The baby sleeps in the afternoon."
+    types: ["statement", "present", "active"]
+    steps: ["present-third"]
+    difficulty: 1
+  - id: "sb-0050"
+    text: "They sell vegetables in the market."
+    types: ["statement", "present", "active"]
+    steps: ["present-third"]
+    difficulty: 1
+  - id: "sb-0051"
+    text: "The train arrives at six."
+    types: ["statement", "present", "active"]
+    steps: ["present-third"]
+    difficulty: 1
+  - id: "sb-0052"
+    text: "My father reads the newspaper every morning."
+    types: ["statement", "present", "active"]
+    steps: ["present-third"]
+    difficulty: 2
+  - id: "sb-0053"
+    text: "What is your name?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0054"
+    text: "Where do you live?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0055"
+    text: "Is this your house?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0056"
+    text: "Who is that man?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0057"
+    text: "How much is this?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0058"
+    text: "Do you like tea?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0059"
+    text: "Why are you late today?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0060"
+    text: "Which road goes to the station?"
+    types: ["question", "present", "active"]
+    steps: ["questions"]
+    difficulty: 1
+  - id: "sb-0061"
+    text: "I do not know."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 1
+  - id: "sb-0062"
+    text: "She does not eat meat."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 1
+  - id: "sb-0063"
+    text: "We are not at home."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 1
+  - id: "sb-0064"
+    text: "He does not work here."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 1
+  - id: "sb-0065"
+    text: "They do not speak English."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 1
+  - id: "sb-0066"
+    text: "The shop is not open today."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 1
+  - id: "sb-0067"
+    text: "I do not have any money with me."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 2
+  - id: "sb-0068"
+    text: "My brother does not like cold water."
+    types: ["negative", "present", "active"]
+    steps: ["negative"]
+    difficulty: 2
+  - id: "sb-0069"
+    text: "I will call you tomorrow."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 1
+  - id: "sb-0070"
+    text: "She will come on Monday."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 1
+  - id: "sb-0071"
+    text: "We will eat at home."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 1
+  - id: "sb-0072"
+    text: "They will leave in the morning."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 1
+  - id: "sb-0073"
+    text: "It will rain tonight."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 1
+  - id: "sb-0074"
+    text: "He is going to buy a new phone."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 2
+  - id: "sb-0075"
+    text: "The shop will open at nine in the morning."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 2
+  - id: "sb-0076"
+    text: "I will tell you the answer after lunch."
+    types: ["statement", "future", "active"]
+    steps: ["future"]
+    difficulty: 2
+  - id: "sb-0077"
+    text: "I went to the market."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 1
+  - id: "sb-0078"
+    text: "She bought some fruit."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 1
+  - id: "sb-0079"
+    text: "We saw a film yesterday."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 1
+  - id: "sb-0080"
+    text: "He came home late."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 1
+  - id: "sb-0081"
+    text: "They played football on Sunday."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 1
+  - id: "sb-0082"
+    text: "The bus left five minutes ago."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 1
+  - id: "sb-0083"
+    text: "I met my old friend at the station."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 2
+  - id: "sb-0084"
+    text: "My mother made a delicious meal last night."
+    types: ["statement", "past", "active"]
+    steps: ["past"]
+    difficulty: 2
+  - id: "sb-0085"
+    text: "I was reading a book."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["past-continuous"]
+    difficulty: 1
+  - id: "sb-0086"
+    text: "She was cooking dinner."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["past-continuous"]
+    difficulty: 1
+  - id: "sb-0087"
+    text: "They were playing outside."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["past-continuous"]
+    difficulty: 1
+  - id: "sb-0088"
+    text: "The baby was sleeping."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["past-continuous"]
+    difficulty: 1
+  - id: "sb-0089"
+    text: "We were waiting for the bus."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["past-continuous"]
+    difficulty: 1
+  - id: "sb-0090"
+    text: "It was raining when I left the house."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["past-continuous"]
+    difficulty: 2
+  - id: "sb-0091"
+    text: "I am eating lunch."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 1
+  - id: "sb-0092"
+    text: "She is reading a book."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 1
+  - id: "sb-0093"
+    text: "The children are playing outside."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 1
+  - id: "sb-0094"
+    text: "He is talking on the phone."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 1
+  - id: "sb-0095"
+    text: "It is raining now."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 1
+  - id: "sb-0096"
+    text: "We are waiting for the bus."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 1
+  - id: "sb-0097"
+    text: "They are building a new house near the river."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 2
+  - id: "sb-0098"
+    text: "My sister is learning to drive a car."
+    types: ["statement", "present", "continuous", "active"]
+    steps: ["continuous"]
+    difficulty: 2
+  - id: "sb-0099"
+    text: "I need some water."
+    types: ["statement", "present", "active"]
+    steps: ["needs"]
+    difficulty: 1
+  - id: "sb-0100"
+    text: "She wants a new bag."
+    types: ["statement", "present", "active"]
+    steps: ["needs"]
+    difficulty: 1
+  - id: "sb-0101"
+    text: "We need more time."
+    types: ["statement", "present", "active"]
+    steps: ["needs"]
+    difficulty: 1
+  - id: "sb-0102"
+    text: "He wants to go home."
+    types: ["statement", "present", "active"]
+    steps: ["needs"]
+    difficulty: 1
+  - id: "sb-0103"
+    text: "I need to buy some vegetables."
+    types: ["statement", "present", "active"]
+    steps: ["needs"]
+    difficulty: 1
+  - id: "sb-0104"
+    text: "They want to learn a new language."
+    types: ["statement", "present", "active"]
+    steps: ["needs"]
+    difficulty: 2
+  - id: "sb-0105"
+    text: "I like tea."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 1
+  - id: "sb-0106"
+    text: "She likes music."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 1
+  - id: "sb-0107"
+    text: "We love our village."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 1
+  - id: "sb-0108"
+    text: "He likes to walk in the evening."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 2
+  - id: "sb-0109"
+    text: "They like to play cricket together."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 1
+  - id: "sb-0110"
+    text: "I prefer rice to bread."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 1
+  - id: "sb-0111"
+    text: "My children love to eat mangoes in summer."
+    types: ["statement", "present", "active"]
+    steps: ["likes"]
+    difficulty: 2
+  - id: "sb-0112"
+    text: "She does not like loud music at night."
+    types: ["negative", "present", "active"]
+    steps: ["likes", "negative"]
+    difficulty: 2
+  - id: "sb-0113"
+    text: "Come here."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0114"
+    text: "Sit down, please."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0115"
+    text: "Open the door."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0116"
+    text: "Please wait a moment."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0117"
+    text: "Do not run on the road."
+    types: ["negative", "command", "present", "active"]
+    steps: ["imperatives", "negative"]
+    difficulty: 1
+  - id: "sb-0118"
+    text: "Close the window, please."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0119"
+    text: "Please speak a little more slowly."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0120"
+    text: "Wash your hands before you eat."
+    types: ["command", "present", "active"]
+    steps: ["imperatives"]
+    difficulty: 1
+  - id: "sb-0121"
+    text: "This bag is bigger than that one."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 2
+  - id: "sb-0122"
+    text: "She is taller than her brother."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 1
+  - id: "sb-0123"
+    text: "Tea is cheaper than coffee."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 1
+  - id: "sb-0124"
+    text: "This road is longer than that road."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 2
+  - id: "sb-0125"
+    text: "He runs faster than I do."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 1
+  - id: "sb-0126"
+    text: "Summer is hotter than winter."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 1
+  - id: "sb-0127"
+    text: "This is the best food in the whole town."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 3
+  - id: "sb-0128"
+    text: "My house is smaller than my friend's house."
+    types: ["statement", "present", "comparison", "active"]
+    steps: ["comparison"]
+    difficulty: 2
+  - id: "sb-0129"
+    text: "I can swim."
+    types: ["statement", "present", "active"]
+    steps: ["can-must"]
+    difficulty: 1
+  - id: "sb-0130"
+    text: "She can speak three languages."
+    types: ["statement", "present", "active"]
+    steps: ["can-must"]
+    difficulty: 1
+  - id: "sb-0131"
+    text: "You must wait here."
+    types: ["statement", "present", "active"]
+    steps: ["can-must"]
+    difficulty: 1
+  - id: "sb-0132"
+    text: "We cannot go today."
+    types: ["negative", "present", "active"]
+    steps: ["can-must", "negative"]
+    difficulty: 1
+  - id: "sb-0133"
+    text: "He may come later."
+    types: ["statement", "present", "active"]
+    steps: ["can-must"]
+    difficulty: 1
+  - id: "sb-0134"
+    text: "You must not touch the fire."
+    types: ["negative", "present", "active"]
+    steps: ["can-must", "negative"]
+    difficulty: 1
+  - id: "sb-0135"
+    text: "Can you help me carry this bag?"
+    types: ["question", "present", "active"]
+    steps: ["can-must", "questions"]
+    difficulty: 3
+  - id: "sb-0136"
+    text: "They must finish the work before evening."
+    types: ["statement", "present", "active"]
+    steps: ["can-must"]
+    difficulty: 2
+  - id: "sb-0137"
+    text: "If it rains, we stay home."
+    types: ["statement", "conditional", "present", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0138"
+    text: "If you come, I will cook."
+    types: ["statement", "conditional", "future", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0139"
+    text: "I will help you if you ask."
+    types: ["statement", "conditional", "future", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0140"
+    text: "If he is free, he will call us."
+    types: ["statement", "conditional", "future", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0141"
+    text: "If you study well, you will pass."
+    types: ["statement", "conditional", "future", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0142"
+    text: "If I had more time, I would learn to paint."
+    types: ["statement", "conditional", "past", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0143"
+    text: "If the shop is closed, we will go to the market."
+    types: ["statement", "conditional", "future", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0144"
+    text: "She would be happy if you visited her."
+    types: ["statement", "conditional", "past", "active"]
+    steps: ["conditional"]
+    difficulty: 3
+  - id: "sb-0145"
+    text: "I went to the market to buy fruit."
+    types: ["statement", "past", "active"]
+    steps: ["purpose"]
+    difficulty: 2
+  - id: "sb-0146"
+    text: "She came here to meet you."
+    types: ["statement", "past", "active"]
+    steps: ["purpose"]
+    difficulty: 1
+  - id: "sb-0147"
+    text: "We save money to buy a house."
+    types: ["statement", "present", "active"]
+    steps: ["purpose"]
+    difficulty: 2
+  - id: "sb-0148"
+    text: "He studies hard to become a doctor."
+    types: ["statement", "present", "active"]
+    steps: ["purpose"]
+    difficulty: 2
+  - id: "sb-0149"
+    text: "They went to the river to wash clothes."
+    types: ["statement", "past", "active"]
+    steps: ["purpose"]
+    difficulty: 2
+  - id: "sb-0150"
+    text: "I called him to ask about the meeting."
+    types: ["statement", "past", "active"]
+    steps: ["purpose"]
+    difficulty: 2
+  - id: "sb-0151"
+    text: "Wash your hands before eating."
+    types: ["command", "present", "active"]
+    steps: ["before"]
+    difficulty: 1
+  - id: "sb-0152"
+    text: "I read a little before I sleep."
+    types: ["statement", "present", "active"]
+    steps: ["before"]
+    difficulty: 2
+  - id: "sb-0153"
+    text: "She left before the rain began."
+    types: ["statement", "past", "active"]
+    steps: ["before"]
+    difficulty: 1
+  - id: "sb-0154"
+    text: "We reached the station before the train."
+    types: ["statement", "past", "active"]
+    steps: ["before"]
+    difficulty: 2
+  - id: "sb-0155"
+    text: "Call me before you leave home."
+    types: ["command", "present", "active"]
+    steps: ["before"]
+    difficulty: 1
+  - id: "sb-0156"
+    text: "He finished his homework before dinner."
+    types: ["statement", "past", "active"]
+    steps: ["before"]
+    difficulty: 1
+  - id: "sb-0157"
+    text: "I walk after dinner."
+    types: ["statement", "present", "active"]
+    steps: ["after"]
+    difficulty: 1
+  - id: "sb-0158"
+    text: "She came home after school."
+    types: ["statement", "past", "active"]
+    steps: ["after"]
+    difficulty: 1
+  - id: "sb-0159"
+    text: "We talked for a while after the meeting."
+    types: ["statement", "past", "active"]
+    steps: ["after"]
+    difficulty: 2
+  - id: "sb-0160"
+    text: "He rested after the long journey."
+    types: ["statement", "past", "active"]
+    steps: ["after"]
+    difficulty: 1
+  - id: "sb-0161"
+    text: "After I finish work, I will call you."
+    types: ["statement", "future", "active"]
+    steps: ["after"]
+    difficulty: 3
+  - id: "sb-0162"
+    text: "They went out after the rain stopped."
+    types: ["statement", "past", "active"]
+    steps: ["after"]
+    difficulty: 2
+  - id: "sb-0163"
+    text: "I read while I eat."
+    types: ["statement", "present", "active"]
+    steps: ["while"]
+    difficulty: 1
+  - id: "sb-0164"
+    text: "She sings while she works."
+    types: ["statement", "present", "active"]
+    steps: ["while"]
+    difficulty: 1
+  - id: "sb-0165"
+    text: "The children played while their mother cooked."
+    types: ["statement", "past", "active"]
+    steps: ["while"]
+    difficulty: 2
+  - id: "sb-0166"
+    text: "He listens to the radio while he walks."
+    types: ["statement", "present", "active"]
+    steps: ["while"]
+    difficulty: 1
+  - id: "sb-0167"
+    text: "I saw a snake while I was walking in the garden."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["while"]
+    difficulty: 3
+  - id: "sb-0168"
+    text: "They talked quietly while the baby was sleeping."
+    types: ["statement", "past", "continuous", "active"]
+    steps: ["while"]
+    difficulty: 3
+  - id: "sb-0169"
+    text: "When I came home, he was asleep."
+    types: ["statement", "past", "active"]
+    steps: ["when"]
+    difficulty: 2
+  - id: "sb-0170"
+    text: "I was happy when I saw her."
+    types: ["statement", "past", "active"]
+    steps: ["when"]
+    difficulty: 2
+  - id: "sb-0171"
+    text: "Call me when you reach."
+    types: ["command", "present", "active"]
+    steps: ["when"]
+    difficulty: 1
+  - id: "sb-0172"
+    text: "When it is hot, we drink a lot of water."
+    types: ["statement", "present", "active"]
+    steps: ["when"]
+    difficulty: 2
+  - id: "sb-0173"
+    text: "She smiled when she heard the news."
+    types: ["statement", "past", "active"]
+    steps: ["when"]
+    difficulty: 2
+  - id: "sb-0174"
+    text: "When the bell rang, the children ran outside."
+    types: ["statement", "past", "active"]
+    steps: ["when"]
+    difficulty: 2
+  - id: "sb-0175"
+    text: "She makes me laugh."
+    types: ["statement", "present", "active"]
+    steps: ["causative"]
+    difficulty: 1
+  - id: "sb-0176"
+    text: "He lets the children play outside."
+    types: ["statement", "present", "active"]
+    steps: ["causative"]
+    difficulty: 1
+  - id: "sb-0177"
+    text: "I will have the shop send the box."
+    types: ["statement", "future", "active"]
+    steps: ["causative"]
+    difficulty: 2
+  - id: "sb-0178"
+    text: "The teacher makes us read aloud."
+    types: ["statement", "present", "active"]
+    steps: ["causative"]
+    difficulty: 1
+  - id: "sb-0179"
+    text: "My mother lets me watch television on Sunday."
+    types: ["statement", "present", "active"]
+    steps: ["causative"]
+    difficulty: 2
+  - id: "sb-0180"
+    text: "They made him wait for an hour outside the office."
+    types: ["statement", "past", "active"]
+    steps: ["causative"]
+    difficulty: 3
+  - id: "sb-0181"
+    text: "Although it was late, we went out."
+    types: ["statement", "past", "active"]
+    steps: ["concessive"]
+    difficulty: 2
+  - id: "sb-0182"
+    text: "Even if it rains, I will come."
+    types: ["statement", "future", "conditional", "active"]
+    steps: ["concessive"]
+    difficulty: 3
+  - id: "sb-0183"
+    text: "He came although he was tired."
+    types: ["statement", "past", "active"]
+    steps: ["concessive"]
+    difficulty: 1
+  - id: "sb-0184"
+    text: "She smiled even though she was sad."
+    types: ["statement", "past", "active"]
+    steps: ["concessive"]
+    difficulty: 2
+  - id: "sb-0185"
+    text: "Although the food was simple, it tasted very good."
+    types: ["statement", "past", "active"]
+    steps: ["concessive"]
+    difficulty: 2
+  - id: "sb-0186"
+    text: "Even if you ask many times, I will say the same thing."
+    types: ["statement", "future", "conditional", "active"]
+    steps: ["concessive"]
+    difficulty: 3
+  - id: "sb-0187"
+    text: "Someone is at the door."
+    types: ["statement", "present", "active"]
+    steps: ["indefinites"]
+    difficulty: 1
+  - id: "sb-0188"
+    text: "I did not see anyone."
+    types: ["negative", "past", "active"]
+    steps: ["indefinites", "negative"]
+    difficulty: 1
+  - id: "sb-0189"
+    text: "Nobody knows the answer."
+    types: ["negative", "present", "active"]
+    steps: ["indefinites"]
+    difficulty: 1
+  - id: "sb-0190"
+    text: "She always arrives early."
+    types: ["statement", "present", "active"]
+    steps: ["indefinites"]
+    difficulty: 1
+  - id: "sb-0191"
+    text: "Anything is fine with me."
+    types: ["statement", "present", "active"]
+    steps: ["indefinites"]
+    difficulty: 1
+  - id: "sb-0192"
+    text: "I will give you something to eat."
+    types: ["statement", "future", "active"]
+    steps: ["indefinites"]
+    difficulty: 2
+  - id: "sb-0193"
+    text: "The door was closed."
+    types: ["statement", "past", "passive"]
+    steps: ["passive-was"]
+    difficulty: 1
+  - id: "sb-0194"
+    text: "The food was cooked by my mother."
+    types: ["statement", "past", "passive"]
+    steps: ["passive-was"]
+    difficulty: 2
+  - id: "sb-0195"
+    text: "The letter was sent yesterday."
+    types: ["statement", "past", "passive"]
+    steps: ["passive-was"]
+    difficulty: 1
+  - id: "sb-0196"
+    text: "The window was broken by the wind."
+    types: ["statement", "past", "passive"]
+    steps: ["passive-was"]
+    difficulty: 2
+  - id: "sb-0197"
+    text: "The house was built in nineteen eighty."
+    types: ["statement", "past", "passive"]
+    steps: ["passive-was"]
+    difficulty: 2
+  - id: "sb-0198"
+    text: "The road was repaired last year by the town."
+    types: ["statement", "past", "passive"]
+    steps: ["passive-was"]
+    difficulty: 3
+  - id: "sb-0199"
+    text: "Rice is grown here."
+    types: ["statement", "present", "passive"]
+    steps: ["passive-is"]
+    difficulty: 1
+  - id: "sb-0200"
+    text: "The shop is opened at nine."
+    types: ["statement", "present", "passive"]
+    steps: ["passive-is"]
+    difficulty: 1
+  - id: "sb-0201"
+    text: "English is spoken in many countries."
+    types: ["statement", "present", "passive"]
+    steps: ["passive-is"]
+    difficulty: 1
+  - id: "sb-0202"
+    text: "The food is cooked every day."
+    types: ["statement", "present", "passive"]
+    steps: ["passive-is"]
+    difficulty: 1
+  - id: "sb-0203"
+    text: "This book is read by many children."
+    types: ["statement", "present", "passive"]
+    steps: ["passive-is"]
+    difficulty: 2
+  - id: "sb-0204"
+    text: "The bridge is used by thousands of people every day."
+    types: ["statement", "present", "passive"]
+    steps: ["passive-is"]
+    difficulty: 3
+  - id: "sb-0205"
+    text: "I have finished my work."
+    types: ["statement", "present", "perfect", "active"]
+    steps: ["perfect"]
+    difficulty: 1
+  - id: "sb-0206"
+    text: "She has gone to the market."
+    types: ["statement", "present", "perfect", "active"]
+    steps: ["perfect"]
+    difficulty: 1
+  - id: "sb-0207"
+    text: "We have eaten already."
+    types: ["statement", "present", "perfect", "active"]
+    steps: ["perfect"]
+    difficulty: 1
+  - id: "sb-0208"
+    text: "He has not come yet."
+    types: ["negative", "present", "perfect", "active"]
+    steps: ["perfect", "negative"]
+    difficulty: 3
+  - id: "sb-0209"
+    text: "They have lived here for ten years."
+    types: ["statement", "present", "perfect", "active"]
+    steps: ["perfect"]
+    difficulty: 2
+  - id: "sb-0210"
+    text: "Have you seen my phone?"
+    types: ["question", "present", "perfect", "active"]
+    steps: ["perfect", "questions"]
+    difficulty: 3
+  - id: "sb-0211"
+    text: "I have never eaten that kind of fruit before."
+    types: ["negative", "present", "perfect", "active"]
+    steps: ["perfect"]
+    difficulty: 3
+  - id: "sb-0212"
+    text: "The train has just left the station."
+    types: ["statement", "present", "perfect", "active"]
+    steps: ["perfect"]
+    difficulty: 2
+  - id: "sb-0213"
+    text: "The man who came is my uncle."
+    types: ["statement", "relative", "past", "present", "active"]
+    steps: ["relative-past"]
+    difficulty: 3
+  - id: "sb-0214"
+    text: "The book I read was very good."
+    types: ["statement", "relative", "past", "active"]
+    steps: ["relative-past"]
+    difficulty: 3
+  - id: "sb-0215"
+    text: "The food she cooked was tasty."
+    types: ["statement", "relative", "past", "active"]
+    steps: ["relative-past"]
+    difficulty: 3
+  - id: "sb-0216"
+    text: "The girl who sang is my cousin."
+    types: ["statement", "relative", "past", "present", "active"]
+    steps: ["relative-past"]
+    difficulty: 3
+  - id: "sb-0217"
+    text: "I like the shirt that you bought yesterday."
+    types: ["statement", "relative", "past", "present", "active"]
+    steps: ["relative-past"]
+    difficulty: 3
+  - id: "sb-0218"
+    text: "The people who lived here moved to another town."
+    types: ["statement", "relative", "past", "active"]
+    steps: ["relative-past"]
+    difficulty: 3
+  - id: "sb-0219"
+    text: "The man who comes here is my uncle."
+    types: ["statement", "present", "relative", "active"]
+    steps: ["relative-nonpast"]
+    difficulty: 2
+  - id: "sb-0220"
+    text: "I know the girl who sings well."
+    types: ["statement", "present", "relative", "active"]
+    steps: ["relative-nonpast"]
+    difficulty: 2
+  - id: "sb-0221"
+    text: "The bus that goes to the city leaves at six."
+    types: ["statement", "present", "relative", "active"]
+    steps: ["relative-nonpast"]
+    difficulty: 3
+  - id: "sb-0222"
+    text: "The shop that sells fruit is near the school."
+    types: ["statement", "present", "relative", "active"]
+    steps: ["relative-nonpast"]
+    difficulty: 2
+  - id: "sb-0223"
+    text: "Everyone who works here is very kind."
+    types: ["statement", "present", "relative", "active"]
+    steps: ["relative-nonpast"]
+    difficulty: 2
+  - id: "sb-0224"
+    text: "The tree that stands near our house gives sweet fruit."
+    types: ["statement", "present", "relative", "active"]
+    steps: ["relative-nonpast"]
+    difficulty: 3
+  - id: "sb-0225"
+    text: "Please come in, sir."
+    types: ["command", "present", "active"]
+    steps: ["honorifics"]
+    difficulty: 1
+  - id: "sb-0226"
+    text: "Would you like some tea, madam?"
+    types: ["question", "present", "active"]
+    steps: ["honorifics", "questions"]
+    difficulty: 3
+  - id: "sb-0227"
+    text: "Please take a seat."
+    types: ["command", "present", "active"]
+    steps: ["honorifics"]
+    difficulty: 1
+  - id: "sb-0228"
+    text: "Could you tell me the way, please?"
+    types: ["question", "present", "active"]
+    steps: ["honorifics", "questions"]
+    difficulty: 3
+  - id: "sb-0229"
+    text: "Thank you very much for your help."
+    types: ["statement", "present", "active"]
+    steps: ["honorifics"]
+    difficulty: 2
+  - id: "sb-0230"
+    text: "Excuse me, may I ask a question?"
+    types: ["question", "present", "active"]
+    steps: ["honorifics", "questions"]
+    difficulty: 3
+  - id: "sb-0231"
+    text: "The book is on the table."
+    types: ["statement", "present", "active"]
+    steps: ["postpositions"]
+    difficulty: 1
+  - id: "sb-0232"
+    text: "She is in the kitchen."
+    types: ["statement", "present", "active"]
+    steps: ["postpositions"]
+    difficulty: 1
+  - id: "sb-0233"
+    text: "We came from the village."
+    types: ["statement", "past", "active"]
+    steps: ["postpositions"]
+    difficulty: 1
+  - id: "sb-0234"
+    text: "He lives near the river."
+    types: ["statement", "present", "active"]
+    steps: ["postpositions"]
+    difficulty: 1
+  - id: "sb-0235"
+    text: "I go with my friend."
+    types: ["statement", "present", "active"]
+    steps: ["postpositions"]
+    difficulty: 1
+  - id: "sb-0236"
+    text: "The cat is under the chair."
+    types: ["statement", "present", "active"]
+    steps: ["postpositions"]
+    difficulty: 1
+  - id: "sb-0237"
+    text: "The post office is next to the bank."
+    types: ["statement", "present", "active"]
+    steps: ["postpositions"]
+    difficulty: 2
+  - id: "sb-0238"
+    text: "They walked to the temple through the forest."
+    types: ["statement", "past", "active"]
+    steps: ["postpositions"]
+    difficulty: 2
+  - id: "sb-0239"
+    text: "I see two birds."
+    types: ["statement", "present", "active"]
+    steps: ["plural"]
+    difficulty: 1
+  - id: "sb-0240"
+    text: "There are many books here."
+    types: ["statement", "present", "active"]
+    steps: ["plural"]
+    difficulty: 1
+  - id: "sb-0241"
+    text: "The boys are playing."
+    types: ["statement", "present", "active"]
+    steps: ["plural"]
+    difficulty: 1
+  - id: "sb-0242"
+    text: "We bought some apples."
+    types: ["statement", "past", "active"]
+    steps: ["plural"]
+    difficulty: 1
+  - id: "sb-0243"
+    text: "The women are working in the field."
+    types: ["statement", "present", "active"]
+    steps: ["plural"]
+    difficulty: 2
+  - id: "sb-0244"
+    text: "There are three small shops near the bus stop."
+    types: ["statement", "present", "active"]
+    steps: ["plural"]
+    difficulty: 2
+  - id: "sb-0245"
+    text: "She has a red bag."
+    types: ["statement", "present", "active"]
+    steps: ["adjectives"]
+    difficulty: 1
+  - id: "sb-0246"
+    text: "This is a small house."
+    types: ["statement", "present", "active"]
+    steps: ["adjectives"]
+    difficulty: 1
+  - id: "sb-0247"
+    text: "He is a good teacher."
+    types: ["statement", "present", "active"]
+    steps: ["adjectives"]
+    difficulty: 1
+  - id: "sb-0248"
+    text: "It is a beautiful day."
+    types: ["statement", "present", "active"]
+    steps: ["adjectives"]
+    difficulty: 1
+  - id: "sb-0249"
+    text: "They live in a big old house."
+    types: ["statement", "present", "active"]
+    steps: ["adjectives"]
+    difficulty: 2
+  - id: "sb-0250"
+    text: "I want a cold drink."
+    types: ["statement", "present", "active"]
+    steps: ["adjectives"]
+    difficulty: 1
+  - id: "sb-0251"
+    text: "I like tea and coffee."
+    types: ["statement", "present", "active"]
+    steps: ["conjunctions"]
+    difficulty: 1
+  - id: "sb-0252"
+    text: "She is small but strong."
+    types: ["statement", "present", "active"]
+    steps: ["conjunctions"]
+    difficulty: 1
+  - id: "sb-0253"
+    text: "Do you want tea or coffee?"
+    types: ["question", "present", "active"]
+    steps: ["conjunctions", "questions"]
+    difficulty: 1
+  - id: "sb-0254"
+    text: "I stayed home because I was ill."
+    types: ["statement", "past", "active"]
+    steps: ["conjunctions"]
+    difficulty: 2
+  - id: "sb-0255"
+    text: "It was cold, so we wore warm clothes."
+    types: ["statement", "past", "active"]
+    steps: ["conjunctions"]
+    difficulty: 2
+  - id: "sb-0256"
+    text: "He wanted to go, but he had no time."
+    types: ["statement", "past", "active"]
+    steps: ["conjunctions"]
+    difficulty: 2
+  - id: "sb-0257"
+    text: "I will go to the market, and then I will come back home."
+    types: ["statement", "future", "active"]
+    steps: ["conjunctions"]
+    difficulty: 3
+  - id: "sb-0258"
+    text: "We could walk, or we could take the bus."
+    types: ["statement", "present", "active"]
+    steps: ["conjunctions"]
+    difficulty: 2
+  - id: "sb-0259"
+    text: "This is my first day."
+    types: ["statement", "present", "active"]
+    steps: ["ordinals"]
+    difficulty: 1
+  - id: "sb-0260"
+    text: "She lives on the second floor."
+    types: ["statement", "present", "active"]
+    steps: ["ordinals"]
+    difficulty: 1
+  - id: "sb-0261"
+    text: "He came third in the race."
+    types: ["statement", "past", "active"]
+    steps: ["ordinals"]
+    difficulty: 1
+  - id: "sb-0262"
+    text: "Today is the fifth day of the month."
+    types: ["statement", "present", "active"]
+    steps: ["ordinals"]
+    difficulty: 2
+  - id: "sb-0263"
+    text: "The third house on the left is mine."
+    types: ["statement", "present", "active"]
+    steps: ["ordinals"]
+    difficulty: 2
+  - id: "sb-0264"
+    text: "The second question is a little harder than the first."
+    types: ["statement", "present", "active"]
+    steps: ["ordinals"]
+    difficulty: 3
+  - id: "sb-0265"
+    text: "Having eaten, we left."
+    types: ["statement", "past", "active"]
+    steps: ["verbal-participle"]
+    difficulty: 1
+  - id: "sb-0266"
+    text: "She finished her work and went home."
+    types: ["statement", "past", "active"]
+    steps: ["verbal-participle"]
+    difficulty: 2
+  - id: "sb-0267"
+    text: "He opened the door and came in."
+    types: ["statement", "past", "active"]
+    steps: ["verbal-participle"]
+    difficulty: 2
+  - id: "sb-0268"
+    text: "Having washed my hands, I sat down to eat."
+    types: ["statement", "past", "active"]
+    steps: ["verbal-participle"]
+    difficulty: 2
+  - id: "sb-0269"
+    text: "They bought some fruit and returned to the village."
+    types: ["statement", "past", "active"]
+    steps: ["verbal-participle"]
+    difficulty: 2
+  - id: "sb-0270"
+    text: "After having tea, she started her homework."
+    types: ["statement", "past", "active"]
+    steps: ["verbal-participle"]
+    difficulty: 2
+  - id: "sb-0271"
+    text: "I only want water."
+    types: ["statement", "present", "active"]
+    steps: ["emphasis"]
+    difficulty: 1
+  - id: "sb-0272"
+    text: "She also came with us."
+    types: ["statement", "past", "active"]
+    steps: ["emphasis"]
+    difficulty: 1
+  - id: "sb-0273"
+    text: "Even a child can do this."
+    types: ["statement", "present", "active"]
+    steps: ["emphasis"]
+    difficulty: 1
+  - id: "sb-0274"
+    text: "He alone knows the answer."
+    types: ["statement", "present", "active"]
+    steps: ["emphasis"]
+    difficulty: 1
+  - id: "sb-0275"
+    text: "It is this one, not that one."
+    types: ["negative", "present", "active"]
+    steps: ["emphasis", "negative"]
+    difficulty: 2
+  - id: "sb-0276"
+    text: "I myself saw it happen."
+    types: ["statement", "past", "active"]
+    steps: ["emphasis"]
+    difficulty: 1
+  - id: "sb-0277"
+    text: "The new bridge will be opened next month."
+    types: ["statement", "future", "passive"]
+    steps: ["future", "passive-is"]
+    difficulty: 3
+  - id: "sb-0278"
+    text: "The letter will be sent tomorrow morning."
+    types: ["statement", "future", "passive"]
+    steps: ["future", "passive-is"]
+    difficulty: 3
+  - id: "sb-0279"
+    text: "If the work is finished early, we will go home."
+    types: ["statement", "conditional", "future", "passive"]
+    steps: ["conditional", "passive-is"]
+    difficulty: 3
+  - id: "sb-0280"
+    text: "The food that she cooked yesterday was eaten by everyone."
+    types: ["statement", "relative", "past", "passive"]
+    steps: ["relative-past", "passive-was"]
+    difficulty: 3
+  - id: "sb-0281"
+    text: "If you had asked me, I would have helped you."
+    types: ["statement", "conditional", "past", "active"]
+    steps: ["conditional", "past"]
+    difficulty: 3
+  - id: "sb-0282"
+    text: "Was the door closed before you left the house?"
+    types: ["question", "past", "passive"]
+    steps: ["questions", "passive-was", "before"]
+    difficulty: 3
