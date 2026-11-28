@@ -44,10 +44,7 @@ class _ResearchPageState extends State<ResearchPage> {
 
   /// The groups this version shows, or null (the error is in the app log)
   /// when the bundled file could not be read.
-  Future<CitationLibrary?> _load(
-    AppState state,
-    CitationsSource source,
-  ) async {
+  Future<CitationLibrary?> _load(AppState state, CitationsSource source) async {
     try {
       return visibleCitations(await source.load(), state.features);
     } on Object catch (error, stack) {
