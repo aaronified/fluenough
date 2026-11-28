@@ -124,7 +124,8 @@ SCRIPT_BLOCKS = {
 FSW_RE = re.compile(r"[BLMR]\d{3}x\d{3}(?:S[123][0-9a-f]{2}[0-5][0-9a-f]\d{3}x\d{3})+")
 KINDS = {"vocab", "grammar", "facts", "situations", "themes", "numbers", "path", "sounds", "script",
          "reading", "rules", "layer", "resources", "phonetics", "gating",
-         "creators", "topics", "sections", "recommendations"}
+         "creators", "topics", "sections", "recommendations",
+         "sentence-bank", "sentence-answers"}
 THEMES_KEYS = {"schema", "kind", "description", "themes"}
 # A language's path (ADR-0013), one per language learnt (ADR-0036).
 PATH_KEYS = {"schema", "kind", "id", "language", "description", "units", "alphabet",
@@ -185,7 +186,7 @@ GUIDE_KINDS = ("script", "sounds")
 # Kinds of file that are not a written deck (as tools/deck_index.py NOT_DECKS).
 NOT_DECK_KINDS = {"path", "facts", "situations", "numbers", "romanisation", "sounds", "script",
                   "resources", "phonetics", "gating", "creators", "topics",
-                  "sections", "recommendations"}
+                  "sections", "recommendations", "sentence-bank", "sentence-answers"}
 # A language's phonetic rules (tools/derive_phonetic.py): the ordered rules
 # that turn a card's broad `ipa` into its narrow `phonetic`. Only the tool
 # reads it; the index does not list it and the app never fetches it.
@@ -3478,7 +3479,8 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
                         f'{raw["part"]!r}')
 
     if raw.get("kind") not in ("romanisation", "phonetics", "gating", "creators",
-                               "topics", "sections", "recommendations"):
+                               "topics", "sections", "recommendations",
+                               "sentence-bank", "sentence-answers"):
         check_transliterated(r, raw)
 
     if raw.get("kind") == "themes":
@@ -3505,6 +3507,12 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
         return r
     if raw.get("kind") == "gating":
         check_gating_file(r, raw, path)
+        return r
+    if raw.get("kind") == "sentence-bank":
+        check_sentence_bank_file(r, raw, path)
+        return r
+    if raw.get("kind") == "sentence-answers":
+        check_sentence_answers_file(r, raw, path)
         return r
     check_romanised(r, raw, path)
     check_ipa(r, raw)
@@ -9541,6 +9549,188 @@ def check_recommendations_file(r: Report, raw: dict, path: Path) -> None:
             if p.name.startswith(f"{lang}-") and p.name not in cited:
                 r.error("image", f"decks/recommendations/images/{p.name} is cited by no "
                                  f"recommendation")
+
+
+# --- The sentence bank and a course's answers (Plan-Sentence-Building) -------
+
+SENTENCE_BANK_KEYS = {"schema", "kind", "language", "license", "description",
+                      "sentences"}
+SENTENCE_ANSWERS_KEYS = {"schema", "kind", "language", "bank", "license",
+                         "description", "answers"}
+SENTENCE_KEYS = {"id", "text", "types", "steps", "difficulty"}
+SENTENCE_ANSWER_KEYS = {"id", "target", "reading", "ipa", "tiles", "orders"}
+# The type tags of a bank sentence (lib/core/data/sentence_bank.dart has the
+# same list).
+SENTENCE_TYPES = {"statement", "question", "negative", "command", "present",
+                  "past", "future", "continuous", "perfect", "active", "passive",
+                  "direct", "indirect", "conditional", "relative", "comparison"}
+SENTENCE_ID_RE = re.compile(r"sb-\d{4,}")
+SENTENCE_DIFFICULTIES = (1, 3)
+MAX_SENTENCE_TILES = 20
+
+
+def _sentence_letters(text: str) -> str:
+    """[text] without spaces and punctuation: what tiles are compared on."""
+    return "".join(ch for ch in text
+                   if not ch.isspace() and not unicodedata.category(ch).startswith("P"))
+
+
+def _check_sentence_header(r: Report, raw: dict, keys: set[str], what: str) -> str | None:
+    """The keys, schema, license and language every sentence file has; the
+    language, or None when it is not one."""
+    for unknown in sorted(set(raw) - keys, key=str):
+        r.error("root", f"unknown field {unknown!r} in a {what} file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    if not _is_str(raw.get("license")):
+        r.error("license", "is required (an SPDX identifier, such as CC-BY-SA-4.0)")
+    lang = raw.get("language")
+    if not _is_str(lang) or not CODE_RE.fullmatch(lang):
+        r.error("language", f"must be a language code such as 'en', {_code_error(lang)}")
+        return None
+    return lang
+
+
+def _sentence_list(r: Report, raw: dict, key: str) -> list[dict]:
+    entries = raw.get(key)
+    if not isinstance(entries, list) or not entries:
+        r.error(key, "must be a non-empty list")
+        return []
+    out = []
+    for i, entry in enumerate(entries):
+        if isinstance(entry, dict):
+            out.append(entry)
+        else:
+            r.error(f"{key}[{i}]", "must be a mapping")
+    return out
+
+
+def check_sentence_bank_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/sentence-bank-<language>.yaml: the bank of sentences a course
+    answers. Each has a permanent id, its text, its type tags, the grammar
+    steps it needs and a difficulty."""
+    lang = _check_sentence_header(r, raw, SENTENCE_BANK_KEYS, "sentence-bank")
+    if lang is not None and path.stem != f"sentence-bank-{lang}":
+        r.error("id", f"the bank of {lang!r} is sentence-bank-{lang}.yaml, "
+                      f"got {path.name!r}")
+    seen: set[str] = set()
+    for i, entry in enumerate(_sentence_list(r, raw, "sentences")):
+        where = f"sentences[{i}]"
+        for unknown in sorted(set(entry) - SENTENCE_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        sid = entry.get("id")
+        if not _is_str(sid) or not SENTENCE_ID_RE.fullmatch(sid):
+            r.error(where, f"id must be quoted text like \"sb-0001\", got {sid!r}")
+        elif sid in seen:
+            r.error(where, f"id {sid!r} is used twice")
+        else:
+            seen.add(sid)
+            where = f"sentence {sid}"
+        if not _is_str(entry.get("text")):
+            r.error(where, "text is required, quoted")
+        types = entry.get("types")
+        if (not isinstance(types, list) or not types
+                or not all(_is_str(t) for t in types)):
+            r.error(where, "types must be a non-empty list of quoted tags")
+        else:
+            for t in types:
+                if t not in SENTENCE_TYPES:
+                    r.error(where, f"type {t!r} is not one of "
+                                   f"{', '.join(sorted(SENTENCE_TYPES))}")
+        steps = entry.get("steps")
+        if (not isinstance(steps, list) or not steps
+                or not all(_is_str(s) and ID_RE.fullmatch(s) for s in steps)):
+            r.error(where, "steps must be a non-empty list of grammar step ids "
+                           "(lowercase words and hyphens)")
+        d = entry.get("difficulty")
+        low, high = SENTENCE_DIFFICULTIES
+        if isinstance(d, bool) or not isinstance(d, int) or not low <= d <= high:
+            r.error(where, f"difficulty must be a whole number {low} to {high}, "
+                           f"got {d!r}")
+
+
+def _bank_ids_for(path: Path, bank: str) -> set[str] | None:
+    """The ids of the bank file [bank] as a file at [path] sees it, or None
+    when there is no such bank here (one file validated alone, or before the
+    bank exists)."""
+    found = _find_shared(path, f"sentence-bank-{bank}.yaml")
+    raw = _load_raw_view(found) if found is not None else None
+    if not isinstance(raw, dict) or not isinstance(raw.get("sentences"), list):
+        return None
+    return {s["id"] for s in raw["sentences"]
+            if isinstance(s, dict) and _is_str(s.get("id"))}
+
+
+def check_sentence_answers_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/<lang>/<lang>-sentence-answers.yaml: a course's answers to the
+    bank, keyed by bank id: the sentence in the language, its reading, the
+    tiles it is built from and every other order of the tiles that is right
+    (written out, never generated)."""
+    lang = _check_sentence_header(r, raw, SENTENCE_ANSWERS_KEYS, "sentence-answers")
+    if lang is not None and path.stem != f"{lang}-sentence-answers":
+        r.error("id", f"the answers of {lang!r} are {lang}-sentence-answers.yaml, "
+                      f"got {path.name!r}")
+    bank = raw.get("bank", "en")
+    bank_ids = None
+    if not _is_str(bank) or not CODE_RE.fullmatch(bank):
+        r.error("bank", f"must be the language code of the bank, such as 'en', "
+                        f"got {bank!r}")
+    else:
+        bank_ids = _bank_ids_for(path, bank)
+    seen: set[str] = set()
+    for i, entry in enumerate(_sentence_list(r, raw, "answers")):
+        where = f"answers[{i}]"
+        for unknown in sorted(set(entry) - SENTENCE_ANSWER_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        sid = entry.get("id")
+        if not _is_str(sid) or not SENTENCE_ID_RE.fullmatch(sid):
+            r.error(where, f"id must be quoted text like \"sb-0001\", got {sid!r}")
+        elif sid in seen:
+            r.error(where, f"id {sid!r} is used twice")
+        else:
+            seen.add(sid)
+            where = f"answer {sid}"
+            if bank_ids is not None and sid not in bank_ids:
+                r.error(where, "is for a sentence the bank does not have")
+        target = entry.get("target")
+        if not _is_str(target):
+            r.error(where, "target is required, quoted")
+        if not _is_str(entry.get("reading")):
+            r.error(where, "reading is required, quoted")
+        if "ipa" in entry and not _is_str(entry["ipa"]):
+            r.error(where, "ipa must be quoted text")
+        tiles = entry.get("tiles")
+        if not isinstance(tiles, list) or not tiles:
+            r.error(where, "tiles must be a non-empty list of quoted words")
+            continue
+        if not all(_is_str(t) for t in tiles):
+            r.error(where, "every tile must be quoted, non-empty text")
+            continue
+        if len(tiles) > MAX_SENTENCE_TILES:
+            r.error(where, f"has {len(tiles)} tiles, at most {MAX_SENTENCE_TILES}")
+        if _is_str(target) and (_sentence_letters("".join(tiles))
+                                != _sentence_letters(target)):
+            r.error(where, "tiles do not make up the target, in order, leaving "
+                           "out spaces and punctuation")
+        orders = entry.get("orders")
+        if orders is None:
+            continue
+        if not isinstance(orders, list):
+            r.error(where, "orders must be a list of orders, each a list of tiles")
+            continue
+        wanted = sorted(tiles)
+        listed: list[list[str]] = [tiles]
+        for j, order in enumerate(orders):
+            if (not isinstance(order, list) or not all(_is_str(t) for t in order)
+                    or sorted(order) != wanted):
+                r.error(where, f"orders[{j}] must use exactly the tiles, each as "
+                               f"often as it is in tiles")
+            elif order in listed:
+                r.error(where, f"orders[{j}] repeats the tiles' order or an earlier "
+                               f"order")
+            else:
+                listed.append(order)
 
 
 SHARED_KIND_CHECKS = {

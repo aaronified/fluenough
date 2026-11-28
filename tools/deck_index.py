@@ -369,6 +369,7 @@ NOT_DECKS = {
     "phonetics",
     "gating",
     "topics",
+    "sentence-answers",
 }
 
 
@@ -778,6 +779,11 @@ def build(reports: list[vd.Report] | None = None,
         # the phonetic rules: not listed, not fetched, not in the size.
         files = [p for p, e in zip(files, entries) if e["kind"] != "gating"]
         entries = [e for e in entries if e["kind"] != "gating"]
+        # A course's sentence answers (Plan-Sentence-Building) are not
+        # listed yet: no app reads them until the drill is built, and a
+        # released app would show the entry as a broken deck.
+        files = [p for p, e in zip(files, entries) if e["kind"] != "sentence-answers"]
+        entries = [e for e in entries if e["kind"] != "sentence-answers"]
         guides = [e for p, e in zip(files, entries) if _other_script_guide(p, e)]
         entries = [e for e in entries if e not in guides]
         # A course with a path but no written deck is not offered: the
