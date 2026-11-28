@@ -227,7 +227,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#351](https://github.com/aaronified/fluenough/issues/351) New course: Punjabi
 - [#352](https://github.com/aaronified/fluenough/issues/352) New course: Odia
 - [#353](https://github.com/aaronified/fluenough/issues/353) New course: Nepali
-- [#355](https://github.com/aaronified/fluenough/issues/355) New course: Malayalam
 - [#357](https://github.com/aaronified/fluenough/issues/357) New course: Portuguese
 - [#360](https://github.com/aaronified/fluenough/issues/360) New course: Catalan
 - [#362](https://github.com/aaronified/fluenough/issues/362) New course: Swedish
@@ -242,7 +241,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#374](https://github.com/aaronified/fluenough/issues/374) New course: Arabic
 - [#375](https://github.com/aaronified/fluenough/issues/375) New course: Hebrew
 - [#377](https://github.com/aaronified/fluenough/issues/377) New course: Cantonese
-- [#379](https://github.com/aaronified/fluenough/issues/379) New course: Korean
 - [#380](https://github.com/aaronified/fluenough/issues/380) New course: Vietnamese
 - [#381](https://github.com/aaronified/fluenough/issues/381) New course: Thai
 - [#382](https://github.com/aaronified/fluenough/issues/382) New course: Filipino
@@ -264,7 +262,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1174](https://github.com/aaronified/fluenough/issues/1174) Language: Konkani: full deck format
 - [#1175](https://github.com/aaronified/fluenough/issues/1175) Language: Maithili: full deck format
 - [#1176](https://github.com/aaronified/fluenough/issues/1176) Language: Manipuri: full deck format
-- [#1178](https://github.com/aaronified/fluenough/issues/1178) Language: Santali: full deck format
 - [#1179](https://github.com/aaronified/fluenough/issues/1179) Language: Sindhi: full deck format
 - [#1180](https://github.com/aaronified/fluenough/issues/1180) Language: Bhojpuri: full deck format
 - [#1181](https://github.com/aaronified/fluenough/issues/1181) Language: Tulu: full deck format
