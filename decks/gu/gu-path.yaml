@@ -61,6 +61,30 @@ alphabet:
   - "gu-script-digits"
   - "gu-spelling"
   - "gu-reading-keri"
+# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["gu-pronouns", "gu-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["gu-numbers-1-20"] }
+  - { id: "everyday-words", kind: "word", decks: ["gu-about-me", "gu-verbs", "gu-verbs-sentences", "gu-adverbs", "gu-adverbs-sentences", "gu-quantities", "gu-quantities-sentences", "gu-describing", "gu-describing-sentences"] }
+  - { id: "nouns-and-pronouns", kind: "grammar", decks: ["gu-grammar-nouns", "gu-grammar-conjunctions", "gu-grammar-pronouns"] }
+  - { id: "adjectives", kind: "grammar", decks: ["gu-grammar-be", "gu-grammar-present", "gu-grammar-imperatives", "gu-grammar-continuous", "gu-grammar-demonstratives", "gu-grammar-adjectives"] }
+  - { id: "questions-and-likes", kind: "grammar", decks: ["gu-grammar-questions", "gu-grammar-likes", "gu-grammar-sentences"] }
+  - { id: "body", kind: "word", decks: ["gu-body", "gu-body-sentences"] }
+  - { id: "case-endings", kind: "grammar", decks: ["gu-grammar-postpositions", "gu-grammar-needs", "gu-grammar-articles", "gu-grammar-gender-number"] }
+  - { id: "future-and-negative", kind: "grammar", decks: ["gu-grammar-future", "gu-grammar-negative"] }
+  - { id: "past-tenses", kind: "grammar", decks: ["gu-grammar-past", "gu-grammar-past-more", "gu-grammar-conjunct-verbs", "gu-grammar-compound-verbs", "gu-grammar-habitual-past", "gu-grammar-perfect"] }
+  - { id: "comparison", kind: "grammar", decks: ["gu-comparison-words", "gu-grammar-comparison"] }
+  - { id: "phone", kind: "word", decks: ["gu-phone", "gu-phone-sentences"] }
+  - { id: "health", kind: "word", decks: ["gu-health", "gu-health-sentences"] }
+  - { id: "relative-clauses", kind: "grammar", decks: ["gu-relative-words", "gu-grammar-relative"] }
+  - { id: "modals-and-conditionals", kind: "grammar", decks: ["gu-grammar-can-must", "gu-grammar-subjunctive", "gu-grammar-conditional"] }
+  - { id: "careers", kind: "word", decks: ["gu-careers", "gu-careers-sentences"] }
+  - { id: "before-after-while", kind: "grammar", decks: ["gu-before-after-words", "gu-grammar-before-after", "gu-while-words", "gu-grammar-while"] }
+  - { id: "concessive", kind: "grammar", decks: ["gu-concessive-words", "gu-grammar-concessive"] }
+  - { id: "emergencies", kind: "word", decks: ["gu-emergencies", "gu-emergencies-sentences"] }
+  - { id: "emphasis-and-passive", kind: "grammar", decks: ["gu-grammar-emphasis", "gu-grammar-passive"] }
+  - { id: "honorifics", kind: "grammar", decks: ["gu-honorifics", "gu-grammar-honorifics"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

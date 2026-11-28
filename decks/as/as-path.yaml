@@ -61,6 +61,41 @@ alphabet:
   - "as-script-digits"
   - "as-spelling"
   - "as-reading-aitar-mas"
+# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["as-pronouns", "as-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["as-numbers-1-20"] }
+  - { id: "everyday-words", kind: "word", decks: ["as-about-me", "as-about-me-sentences", "as-verbs", "as-verbs-sentences", "as-adverbs", "as-adverbs-sentences", "as-quantities", "as-quantities-sentences", "as-describing", "as-describing-sentences"] }
+  - { id: "work", kind: "word", decks: ["as-work", "as-work-sentences"] }
+  - { id: "core-grammar", kind: "grammar", decks: ["as-grammar-nouns", "as-grammar-conjunctions", "as-grammar-pronouns", "as-grammar-be"] }
+  - { id: "numbers-big", kind: "word", decks: ["as-numbers-big", "as-numbers-big-sentences"] }
+  - { id: "groceries-and-market", kind: "word", decks: ["as-groceries", "as-groceries-sentences", "as-market", "as-market-sentences"] }
+  - { id: "questions-and-likes", kind: "grammar", decks: ["as-grammar-questions", "as-grammar-likes", "as-grammar-sentences"] }
+  - { id: "body", kind: "word", decks: ["as-body", "as-body-sentences"] }
+  - { id: "case-endings", kind: "grammar", decks: ["as-grammar-postpositions", "as-grammar-needs", "as-grammar-articles", "as-grammar-gender-number"] }
+  - { id: "animals", kind: "word", decks: ["as-animals", "as-animals-sentences"] }
+  - { id: "past-tense", kind: "grammar", decks: ["as-grammar-past", "as-grammar-past-more", "as-grammar-conjunct-verbs", "as-grammar-compound-verbs"] }
+  - { id: "festivals", kind: "word", decks: ["as-festivals", "as-festivals-sentences"] }
+  - { id: "eating-out-and-cooking", kind: "word", decks: ["as-eating-out", "as-eating-out-sentences", "as-cooking", "as-cooking-sentences"] }
+  - { id: "school", kind: "word", decks: ["as-school", "as-school-sentences"] }
+  - { id: "perfect-and-continuous", kind: "grammar", decks: ["as-grammar-perfect", "as-grammar-perfect-sentences", "as-grammar-past-continuous", "as-grammar-past-continuous-sentences"] }
+  - { id: "verbs-3", kind: "word", decks: ["as-verbs-3", "as-verbs-3-sentences"] }
+  - { id: "nature", kind: "word", decks: ["as-nature", "as-nature-sentences"] }
+  - { id: "workplace", kind: "word", decks: ["as-workplace", "as-workplace-sentences"] }
+  - { id: "health", kind: "word", decks: ["as-health", "as-health-sentences"] }
+  - { id: "news", kind: "word", decks: ["as-news", "as-news-sentences"] }
+  - { id: "conditionals", kind: "grammar", decks: ["as-grammar-subjunctive", "as-grammar-subjunctive-sentences", "as-grammar-conditional", "as-grammar-conditional-sentences"] }
+  - { id: "government", kind: "word", decks: ["as-government", "as-government-sentences"] }
+  - { id: "careers", kind: "word", decks: ["as-careers", "as-careers-sentences"] }
+  - { id: "agriculture", kind: "word", decks: ["as-agriculture", "as-agriculture-sentences"] }
+  - { id: "causative", kind: "grammar", decks: ["as-grammar-causative", "as-grammar-causative-sentences"] }
+  - { id: "sports", kind: "word", decks: ["as-sports", "as-sports-sentences"] }
+  - { id: "housing", kind: "word", decks: ["as-housing", "as-housing-sentences"] }
+  - { id: "law", kind: "word", decks: ["as-law", "as-law-sentences"] }
+  - { id: "passive", kind: "grammar", decks: ["as-grammar-passive", "as-grammar-passive-sentences"] }
+  - { id: "money", kind: "word", decks: ["as-money", "as-money-sentences"] }
+  - { id: "honorifics", kind: "grammar", decks: ["as-grammar-honorifics", "as-grammar-honorifics-sentences"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:

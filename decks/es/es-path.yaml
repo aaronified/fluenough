@@ -57,6 +57,28 @@ id: "es-path"
 language: "es"
 # The gender classes a noun's gender is one of (#512; DECK-FORMAT.md, Card data).
 genders: ["m", "f"]
+# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# chosen by hand, spread along the path so they unlock about evenly.
+achievement_sets:
+  - { id: "pronouns", kind: "word", decks: ["es-pronouns", "es-pronouns-sentences"] }
+  - { id: "numbers-1-20", kind: "word", decks: ["es-numbers-1-20", "es-numbers-1-20-sentences"] }
+  - { id: "everyday-words", kind: "word", decks: ["es-about-me", "es-about-me-sentences", "es-everyday-verbs", "es-everyday-verbs-sentences", "es-adverbs", "es-adverbs-sentences", "es-quantities", "es-quantities-sentences", "es-describing", "es-describing-sentences"] }
+  - { id: "nouns-and-adjectives", kind: "grammar", decks: ["es-grammar-articles-gender", "es-grammar-plural", "es-grammar-adjective-agreement", "es-grammar-prepositions"] }
+  - { id: "present-tense", kind: "grammar", decks: ["es-grammar-ser-estar", "es-grammar-present-ar", "es-grammar-present-er-ir", "es-grammar-present-irregular"] }
+  - { id: "food", kind: "word", decks: ["es-food", "es-food-sentences"] }
+  - { id: "places", kind: "word", decks: ["es-places", "es-places-sentences"] }
+  - { id: "reflexives-and-ir-a", kind: "grammar", decks: ["es-grammar-ir-a", "es-grammar-reflexives"] }
+  - { id: "weather", kind: "word", decks: ["es-weather", "es-weather-sentences"] }
+  - { id: "eating-out", kind: "word", decks: ["es-eating-out", "es-eating-out-sentences"] }
+  - { id: "preterite", kind: "grammar", decks: ["es-grammar-preterite-regular", "es-grammar-preterite-irregular"] }
+  - { id: "imperfect", kind: "grammar", decks: ["es-grammar-imperfect", "es-grammar-preterite-imperfect"] }
+  - { id: "health", kind: "word", decks: ["es-health", "es-health-sentences"] }
+  - { id: "future-and-conditional", kind: "grammar", decks: ["es-grammar-future", "es-grammar-conditional"] }
+  - { id: "subjunctive", kind: "grammar", decks: ["es-grammar-subjunctive-present", "es-grammar-subjunctive-uses"] }
+  - { id: "festivals", kind: "word", decks: ["es-festivals", "es-festivals-sentences"] }
+  - { id: "advanced-tenses", kind: "grammar", decks: ["es-grammar-reported-speech", "es-grammar-pluperfect", "es-grammar-si-clauses", "es-grammar-se-passive"] }
+  - { id: "abstract-words", kind: "word", decks: ["es-abstract-words", "es-abstract-words-sentences"] }
+  - { id: "formal-address", kind: "grammar", decks: ["es-grammar-formal-address"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 units:
