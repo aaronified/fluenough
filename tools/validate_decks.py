@@ -9557,7 +9557,7 @@ SENTENCE_BANK_KEYS = {"schema", "kind", "language", "license", "description",
                       "sentences"}
 SENTENCE_ANSWERS_KEYS = {"schema", "kind", "language", "bank", "license",
                          "description", "answers"}
-SENTENCE_KEYS = {"id", "text", "types", "steps", "difficulty"}
+BANK_SENTENCE_KEYS = {"id", "text", "types", "steps", "difficulty"}
 SENTENCE_ANSWER_KEYS = {"id", "target", "reading", "ipa", "tiles", "orders"}
 # The type tags of a bank sentence (lib/core/data/sentence_bank.dart has the
 # same list).
@@ -9617,7 +9617,7 @@ def check_sentence_bank_file(r: Report, raw: dict, path: Path) -> None:
     seen: set[str] = set()
     for i, entry in enumerate(_sentence_list(r, raw, "sentences")):
         where = f"sentences[{i}]"
-        for unknown in sorted(set(entry) - SENTENCE_KEYS, key=str):
+        for unknown in sorted(set(entry) - BANK_SENTENCE_KEYS, key=str):
             r.error(where, f"unknown field {unknown!r}")
         sid = entry.get("id")
         if not _is_str(sid) or not SENTENCE_ID_RE.fullmatch(sid):

@@ -161,10 +161,8 @@ void main() {
 
     test('forBank leaves out an answer for an id the bank lacks', () {
       final bank = _bank([_sentence('sb-0001')]);
-      final answers = _answers([
-        _answer('sb-0001'),
-        _answer('sb-0009'),
-      ]).forBank(bank);
+      final answers = _answers([_answer('sb-0001'), _answer('sb-0009')])
+          .forBank(bank);
       expect(answers.answers.map((a) => a.id), <String>['sb-0001']);
       expect(answers.problems.single, contains('sb-0009'));
       expect(answers.problems.single, contains('the bank does not have'));
