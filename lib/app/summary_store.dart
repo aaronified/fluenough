@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import '../core/decks/language_summary.dart';
 import 'deck_catalog.dart';
 
@@ -10,6 +12,12 @@ class SummaryBook {
   final SnapshotStore store;
 
   final Map<String, LanguageSummary> _byCode = <String, LanguageSummary>{};
+
+  /// Each summary as the JSON text it is written as, made once. A write after
+  /// one summary changed encodes that one only, so that a start that makes
+  /// every language again does not encode the whole book once per language on
+  /// the UI isolate, where the learner's first taps are waiting.
+  final Map<String, String> _encoded = <String, String>{};
   Future<void> _tail = Future<void>.value();
   Future<void>? _opening;
 
@@ -32,6 +40,7 @@ class SummaryBook {
     _byCode
       ..clear()
       ..addAll(decodeSummaries(text));
+    _encoded.clear();
     epoch++;
   }
 
@@ -43,6 +52,7 @@ class SummaryBook {
   /// Keeps [summary] and writes the file.
   Future<void> put(LanguageSummary summary) {
     _byCode[summary.code] = summary;
+    _encoded.remove(summary.code);
     epoch++;
     return _write();
   }
@@ -50,12 +60,21 @@ class SummaryBook {
   /// Forgets the summary of [code] and writes the file.
   Future<void> remove(String code) {
     if (_byCode.remove(code) == null) return Future<void>.value();
+    _encoded.remove(code);
     epoch++;
     return _write();
   }
 
   Future<void> _write() {
-    final next = encodeSummaries(_byCode.values);
+    // The same text `encodeSummaries` gives, joined from the pieces kept.
+    final pieces = <String>[
+      for (final s in _byCode.values)
+        '${jsonEncode(s.code)}:'
+            '${_encoded[s.code] ??= jsonEncode(s.toJson())}',
+    ];
+    final next =
+        '{"format":${jsonEncode(LanguageSummary.format)},'
+        '"summaries":{${pieces.join(',')}}}';
     text = next;
     final done = _tail.then((_) => store.write(next));
     _tail = done.then<void>((_) {}, onError: (Object _) {});
