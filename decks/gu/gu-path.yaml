@@ -61,14 +61,16 @@ alphabet:
   - "gu-script-digits"
   - "gu-spelling"
   - "gu-reading-keri"
-# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
 # chosen by hand, spread along the path so they unlock about evenly.
 achievement_sets:
   - { id: "pronouns", kind: "word", decks: ["gu-pronouns", "gu-pronouns-sentences"] }
   - { id: "numbers-1-20", kind: "word", decks: ["gu-numbers-1-20"] }
   - { id: "everyday-words", kind: "word", decks: ["gu-about-me", "gu-verbs", "gu-verbs-sentences", "gu-adverbs", "gu-adverbs-sentences", "gu-quantities", "gu-quantities-sentences", "gu-describing", "gu-describing-sentences"] }
   - { id: "nouns-and-pronouns", kind: "grammar", decks: ["gu-grammar-nouns", "gu-grammar-conjunctions", "gu-grammar-pronouns"] }
-  - { id: "adjectives", kind: "grammar", decks: ["gu-grammar-be", "gu-grammar-present", "gu-grammar-imperatives", "gu-grammar-continuous", "gu-grammar-demonstratives", "gu-grammar-adjectives"] }
+  - { id: "be-and-present", kind: "grammar", decks: ["gu-grammar-be", "gu-grammar-present"] }
+  - { id: "commands-and-continuous", kind: "grammar", decks: ["gu-grammar-imperatives", "gu-grammar-continuous"] }
+  - { id: "demonstratives-and-adjectives", kind: "grammar", decks: ["gu-grammar-demonstratives", "gu-grammar-adjectives"] }
   - { id: "questions-and-likes", kind: "grammar", decks: ["gu-grammar-questions", "gu-grammar-likes", "gu-grammar-sentences"] }
   - { id: "body", kind: "word", decks: ["gu-body", "gu-body-sentences"] }
   - { id: "case-endings", kind: "grammar", decks: ["gu-grammar-postpositions", "gu-grammar-needs", "gu-grammar-articles", "gu-grammar-gender-number"] }

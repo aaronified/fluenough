@@ -135,14 +135,15 @@ alphabet:
   - "zh-reading-characters-3"
   - "zh-characters-2"
   - "zh-reading-characters-2"
-# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
 # chosen by hand, spread along the path so they unlock about evenly.
 achievement_sets:
   - { id: "pronouns", kind: "word", decks: ["zh-pronouns", "zh-pronouns-sentences"] }
   - { id: "numbers-1-20", kind: "word", decks: ["zh-numbers-1-20", "zh-numbers-1-20-sentences"] }
   - { id: "everyday-words", kind: "word", decks: ["zh-about-me", "zh-about-me-sentences", "zh-everyday-verbs", "zh-everyday-verbs-sentences", "zh-adverbs", "zh-adverbs-sentences", "zh-quantities", "zh-quantities-sentences", "zh-describing", "zh-describing-sentences"] }
   - { id: "basic-grammar", kind: "grammar", decks: ["zh-grammar-shi", "zh-grammar-bu-negation", "zh-grammar-question-ma", "zh-grammar-question-words", "zh-grammar-a-not-a", "zh-grammar-svo", "zh-grammar-time-place-order"] }
-  - { id: "measure-words", kind: "grammar", decks: ["zh-grammar-hen-adjective", "zh-grammar-adjective-predicate", "zh-grammar-measure-ge", "zh-grammar-number-measure-noun", "zh-grammar-zhe-na-measure"] }
+  - { id: "adjectives", kind: "grammar", decks: ["zh-grammar-hen-adjective", "zh-grammar-adjective-predicate"] }
+  - { id: "measure-words", kind: "grammar", decks: ["zh-grammar-measure-ge", "zh-grammar-number-measure-noun", "zh-grammar-zhe-na-measure", "zh-grammar-measure-words-common"] }
   - { id: "food", kind: "word", decks: ["zh-food", "zh-food-sentences"] }
   - { id: "body", kind: "word", decks: ["zh-body", "zh-body-sentences"] }
   - { id: "daily-life", kind: "word", decks: ["zh-daily-life", "zh-daily-life-sentences"] }

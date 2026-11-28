@@ -109,7 +109,7 @@ regions:
     name: { "en": "Central Africa (Cameroon, DR Congo, Republic of the Congo, Gabon)" }
   - id: "maghreb"
     name: { "en": "The Maghreb (Morocco, Algeria, Tunisia)" }
-# The sets the Achievements count (decision 7 of Plan-Achievements-Pacing):
+# The sets the Achievements count (see wiki/Plan-Achievements-Pacing.md on main):
 # chosen by hand, spread along the path so they unlock about evenly.
 achievement_sets:
   - { id: "pronouns", kind: "word", decks: ["fr-pronouns", "fr-pronouns-sentences"] }
@@ -130,7 +130,8 @@ achievement_sets:
   - { id: "subjunctive", kind: "grammar", decks: ["fr-grammar-subjonctif-present", "fr-grammar-subjonctif-uses"] }
   - { id: "advanced-tenses", kind: "grammar", decks: ["fr-grammar-discours-indirect", "fr-grammar-plus-que-parfait", "fr-grammar-si-clauses"] }
   - { id: "passive-and-gerund", kind: "grammar", decks: ["fr-grammar-passive", "fr-grammar-on-impersonal", "fr-grammar-gerondif"] }
-  - { id: "conditional-past", kind: "grammar", decks: ["fr-grammar-dont", "fr-grammar-lequel", "fr-grammar-conditionnel-passe"] }
+  - { id: "relative-pronouns", kind: "grammar", decks: ["fr-grammar-dont", "fr-grammar-lequel"] }
+  - { id: "conditional-past", kind: "grammar", decks: ["fr-grammar-conditionnel-passe"] }
   - { id: "formal-register", kind: "grammar", decks: ["fr-grammar-formal-register"] }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
