@@ -9,7 +9,6 @@ import 'package:fluenough/app/citations_source.dart';
 import 'package:fluenough/app/links.dart';
 import 'package:fluenough/features/settings/research_page.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show AssetBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/harness.dart';
