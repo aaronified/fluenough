@@ -19,7 +19,7 @@ cards:
       - { id: "n1", kind: "note" }
     examples:
       - { target: "Ναι, ευχαριστώ.", ipa: "ne efxaɾiˈsto", reading: "naí, efcharistó.", bases: [{ word: "ευχαριστώ", ref: "el-0004" }] }
-      - { target: "Ναι, καταλαβαίνω.", ipa: "ne kataˈlaveno", reading: "naí, katalavaíno.", bases: [{ word: "καταλαβαίνω", base: "καταλαβαίνω", reading: "katalavaíno" }] }
+      - { target: "Ναι, καταλαβαίνω.", ipa: "ne katalaˈveno", reading: "naí, katalavaíno.", bases: [{ word: "καταλαβαίνω", base: "καταλαβαίνω", reading: "katalavaíno" }] }
   - id: "el-0002"
     target: "όχι"
     reading: "óchi"
@@ -32,7 +32,7 @@ cards:
       - { id: "n1", kind: "note" }
     examples:
       - { target: "Όχι, ευχαριστώ.", ipa: "ˈoxi efxaɾiˈsto", reading: "óchi, efcharistó.", bases: [{ word: "ευχαριστώ", ref: "el-0004" }] }
-      - { target: "Δεν καταλαβαίνω.", ipa: "ðen kataˈlaveno", reading: "den katalavaíno.", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "καταλαβαίνω", base: "καταλαβαίνω", reading: "katalavaíno" }] }
+      - { target: "Δεν καταλαβαίνω.", ipa: "ðen katalaˈveno", reading: "den katalavaíno.", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "καταλαβαίνω", base: "καταλαβαίνω", reading: "katalavaíno" }] }
   - id: "el-0003"
     target: "γεια"
     reading: "ya"
@@ -58,7 +58,7 @@ cards:
       - { id: "n1", kind: "note" }
     examples:
       - { target: "Ευχαριστώ πολύ.", ipa: "efxaɾiˈsto poˈli", reading: "efcharistó polý.", bases: [{ word: "πολύ", ref: "el-0010" }] }
-      - { target: "Ευχαριστώ για το νερό.", ipa: "efxaɾiˈsto ɣja to neˈro", reading: "efcharistó ya to neró.", bases: [{ word: "για", base: "για", reading: "ya" }, { word: "το", base: "το", reading: "to" }, { word: "νερό", ref: "el-0008" }] }
+      - { target: "Ευχαριστώ για το νερό.", ipa: "efxaɾiˈsto ʝa to neˈɾo", reading: "efcharistó ya to neró.", bases: [{ word: "για", base: "για", reading: "ya" }, { word: "το", base: "το", reading: "to" }, { word: "νερό", ref: "el-0008" }] }
   - id: "el-0005"
     target: "παρακαλώ"
     reading: "parakaló"
@@ -70,7 +70,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ένα νερό, παρακαλώ.", ipa: "ˈena neˈro paɾakaˈlo", reading: "éna neró, parakaló.", bases: [{ word: "Ένα", base: "ένας", reading: "énas" }, { word: "νερό", ref: "el-0008" }] }
+      - { target: "Ένα νερό, παρακαλώ.", ipa: "ˈena neˈɾo paɾakaˈlo", reading: "éna neró, parakaló.", bases: [{ word: "Ένα", base: "ένας", reading: "énas" }, { word: "νερό", ref: "el-0008" }] }
       - { target: "Παρακαλώ, κάτσε.", ipa: "paɾakaˈlo ˈkatse", reading: "parakaló, kátse.", bases: [{ word: "κάτσε", base: "κάθομαι", reading: "káthomai" }] }
   - id: "el-0006"
     target: "εγώ"
@@ -84,7 +84,7 @@ cards:
       - { id: "n1", kind: "note" }
     examples:
       - { target: "Εγώ είμαι από την Ελλάδα.", ipa: "eˈɣo ˈime aˈpo tin eˈlaða", reading: "egó eímai apó tin Elláda.", bases: [{ word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "από", base: "από", reading: "apó" }, { word: "την", base: "η", reading: "i" }, { word: "Ελλάδα", base: "Ελλάδα", reading: "Elláda" }] }
-      - { target: "Εγώ δεν ξέρω.", ipa: "eˈɣo ðen ˈksero", reading: "egó den kséro.", bases: [{ word: "δεν", base: "δεν", reading: "den" }, { word: "ξέρω", base: "ξέρω", reading: "kséro" }] }
+      - { target: "Εγώ δεν ξέρω.", ipa: "eˈɣo ðen ˈkseɾo", reading: "egó den kséro.", bases: [{ word: "δεν", base: "δεν", reading: "den" }, { word: "ξέρω", base: "ξέρω", reading: "kséro" }] }
   - id: "el-0007"
     target: "εσύ"
     reading: "esí"
@@ -101,8 +101,8 @@ cards:
   - id: "el-0008"
     target: "νερό"
     reading: "neró"
-    ipa: "neˈro"
-    phonetic: "[neˈro]"
+    ipa: "neˈɾo"
+    phonetic: "[neˈɾo]"
     phonetic_source: "rules"
     gender: "n"
     pos: "noun"
@@ -110,8 +110,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Το νερό είναι κρύο.", ipa: "to neˈro ˈine ˈkrio", reading: "to neró eínai krýo.", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "είναι", base: "είμαι", reading: "eínai" }, { word: "κρύο", base: "κρύος", reading: "krýos" }] }
-      - { target: "Θέλεις νερό;", ipa: "ˈθelis neˈro", reading: "thélis neró?", bases: [{ word: "Θέλεις", base: "θέλω", reading: "thélo" }] }
+      - { target: "Το νερό είναι κρύο.", ipa: "to neˈɾo ˈine ˈkɾio", reading: "to neró eínai krýo.", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "είναι", base: "είμαι", reading: "eínai" }, { word: "κρύο", base: "κρύος", reading: "krýos" }] }
+      - { target: "Θέλεις νερό;", ipa: "ˈθelis neˈɾo", reading: "thélis neró?", bases: [{ word: "Θέλεις", base: "θέλω", reading: "thélo" }] }
   - id: "el-0009"
     target: "καλός"
     reading: "kalós"
@@ -124,7 +124,7 @@ cards:
       - { id: "n1", kind: "note" }
     examples:
       - { target: "Καλό ταξίδι.", ipa: "kaˈlo taˈksiði", reading: "kaló taxídi.", bases: [{ word: "Καλό", base: "καλός", reading: "kalós" }, { word: "ταξίδι", base: "ταξίδι", reading: "taxídi" }] }
-      - { target: "Καλή μέρα.", ipa: "kaˈli ˈmera", reading: "kalí méra.", bases: [{ word: "Καλή", base: "καλός", reading: "kalós" }, { word: "μέρα", base: "μέρα", reading: "méra" }] }
+      - { target: "Καλή μέρα.", ipa: "kaˈli ˈmeɾa", reading: "kalí méra.", bases: [{ word: "Καλή", base: "καλός", reading: "kalós" }, { word: "μέρα", base: "μέρα", reading: "méra" }] }
   - id: "el-0010"
     target: "πολύ"
     reading: "polý"
@@ -136,5 +136,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Είμαι πολύ κουρασμένος.", ipa: "ˈime poˈli kurasˈmenos", reading: "eímai polý kourasménos.", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "κουρασμένος", base: "κουρασμένος", reading: "kourasménos" }] }
+      - { target: "Είμαι πολύ κουρασμένος.", ipa: "ˈime poˈli kuɾazˈmenos", reading: "eímai polý kourasménos.", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "κουρασμένος", base: "κουρασμένος", reading: "kourasménos" }] }
       - { target: "Πολύ καλά.", ipa: "poˈli kaˈla", reading: "polý kalá.", bases: [{ word: "καλά", ref: "el-0009" }] }
