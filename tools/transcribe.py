@@ -821,6 +821,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return Transcription(text, swahili_ipa(text), True)
     if lang == "id":
         return _indonesian(text, hint)
+    if lang == "ps":
+        return _pashto(text, hint)
     if lang == "it":
         return _italian(text, hint)
     if lang == "de":
@@ -2219,6 +2221,179 @@ def _id_word(w: str, hint: str) -> str:
                 take = 2
         start = nuc[target] - take
     return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
+
+
+# --- Pashto ------------------------------------------------------------------
+
+# Southern Pashto, the Kandahar standard, broad. Pashto is written in the
+# Perso-Arabic script with its short vowels left out, so the engine cannot
+# read the target: it reads the card's `reading`, the Latin reading that the
+# deck builders write (the way Telugu and Hindi readings are typed). The
+# reading scheme is the one the first cards of decks/ps use (and Wiktionary's
+# Pashto romanisation, which differs only in the letters noted), extended by
+# the letters those cards did not yet need. One letter, one sound; the engine
+# adds nothing and takes nothing away, so the reading must say what is said
+# (a vowel that is said but not written in the script, such as the ə of
+# wəkṛəy, is written in the reading).
+#
+#   reading  IPA   script        reading  IPA   script
+#   a        a     ـَ            p b t d  same  پ ب ت د
+#   ā        ɑ     ا             k        k     ک
+#   ə        ə     ـَ ـه         g        ɡ     ګ ګ
+#   e        e     ې ي           q        q     ق (loans)
+#   i        i     ي             f        f     ف
+#   o        o     و             s z      same  س ز ص ض ذ ظ
+#   u        u     و             š  ž     ʃ ʒ  ش ژ
+#   p-b-t-d  as written          č  j     tʃ dʒ چ ج
+#   ṭ        ʈ     ټ             ś  ź     ts dz څ ځ
+#   ḍ        ɖ     ډ             x        x     خ
+#   ṛ        ɽ     ړ             x̌        ʂ     ښ
+#   ṇ        ɳ     ڼ             ǵ        ʐ     ږ
+#   ġ        ɣ     غ             h m n l r  same  ه م ن ل ر
+#   w        w     و             y        j     ی ي ۍ
+#   '        (nothing: a syllable break, ع and ء)    - and space: a word break
+#
+# Vowels: a is [a], ā is [ɑ], ə is [ə]; e i o u are as written; a macron or
+# circumflex on e i o u (ē ī ū ō, â) is only a spelling, ā and â are ɑ.
+# Wiktionary's ë ǝ are ə, its ǧ ğ are ġ, its â is ā (the engine reads them
+# too). Glides: y and w are consonants (the j and w of ay aw uy), never a
+# syllable of their own. n before k or g is ŋ (ng is ŋɡ). No length, no
+# aspiration, no nasal vowels; dental t d are written plain, as the repo's
+# other engines do. ǵ is [ʐ] and x̌ is [ʂ] as the Kandahar standard says them
+# (the other dialects say ɡ and x or ç); ṛ is [ɽ], the retroflex flap that
+# Wiktionary writes ɻ or ɽ.
+#
+# Stress is lexical in Pashto and the script does not show it, so it is a
+# mark in the reading: an acute accent on the vowel of the stressed syllable
+# (á é í ó ú ə́ ā́, as Wiktionary writes it). The engine puts ˈ before that
+# syllable. A word of one syllable has no mark; a word of two or more with no
+# acute gets none either (the engine does not guess: of Wiktionary's
+# Kandahar, Southern and untagged forms of two syllables, 239 of 311 are
+# stressed on the last syllable and 72 on the first; of three syllables the
+# last and the middle are about even, so no default is right often enough).
+# The mark goes before the syllable's onset: the last consonant before the
+# stressed vowel, with the one before it when that is a stop or fricative and
+# the last is r l w (as Wiktionary: /bəˈʂna/ after the cluster; but pəʂˈto,
+# kutʃˈnaj, tɑʃˈnɑb split). Sources: Wiktionary Pashto entries (the kaikki
+# dump, Kandahar and Southern forms) and Wikipedia, "Pashto phonology".
+_PS_VOWELS = {"a": "a", "e": "e", "i": "i", "o": "o", "u": "u", "ə": "ə",
+              "ǝ": "ə"}
+_PS_CONS = {"b": "b", "p": "p", "t": "t", "d": "d", "k": "k", "g": "ɡ",
+            "q": "q", "f": "f", "h": "h", "m": "m", "n": "n", "l": "l",
+            "r": "r", "s": "s", "z": "z", "w": "w", "y": "j", "j": "dʒ",
+            "v": "v", "x": "x"}
+# letter with a combining mark (NFD) -> IPA
+_PS_MARKED = {("s", "̌"): "ʃ", ("z", "̌"): "ʒ",
+              ("c", "̌"): "tʃ", ("x", "̌"): "ʂ",
+              ("s", "́"): "ts", ("z", "́"): "dz",
+              ("g", "́"): "ʐ", ("g", "̇"): "ɣ",
+              ("g", "̌"): "ɣ", ("g", "̆"): "ɣ",
+              ("t", "̣"): "ʈ", ("d", "̣"): "ɖ",
+              ("r", "̣"): "ɽ", ("n", "̣"): "ɳ"}
+_PS_PUNCT = set(".,?!;:\"“”()…؟،")
+_PS_VOICELESS_CLUSTER = {"p", "b", "t", "d", "k", "ɡ", "q", "f", "s", "z",
+                         "ʃ", "ʒ", "x", "ʂ", "ʐ", "ɣ", "h"}
+
+
+def pashto_ipa(reading: str) -> str:
+    """Southern Pashto (Kandahar), broad, from the Latin reading of the
+    card, with ˈ before a syllable whose vowel has an acute accent. Raises
+    CannotRead for a character the reading scheme does not use (and for the
+    Perso-Arabic target itself, which has no short vowels to read)."""
+    text = unicodedata.normalize("NFD", reading.lower())
+    words = [w for w in re.split(r"[\s\-–—]+", text) if w]
+    out = []
+    for raw in words:
+        w = "".join(c for c in raw if c not in _PS_PUNCT)
+        if w:
+            out.append(_ps_word(w))
+    return " ".join(out)
+
+
+def _ps_clusters(w: str) -> list[tuple[str, str]]:
+    """The letters of [w] (NFD): (base, marks) pairs."""
+    pairs: list[tuple[str, str]] = []
+    for c in w:
+        if unicodedata.combining(c) and pairs:
+            b, m = pairs[-1]
+            pairs[-1] = (b, m + c)
+        else:
+            pairs.append((c, ""))
+    return pairs
+
+
+def _ps_word(w: str) -> str:
+    ph: list[str] = []
+    stress: list[int] = []         # index in ph of each acute-marked vowel
+    nuc: list[int] = []            # index in ph of each syllable's vowel
+    for base, marks in _ps_clusters(w):
+        if base == "'" or base == "ʼ" or base == "’":
+            if marks:
+                raise CannotRead(f"not a Pashto letter: {base + marks!r}")
+            ph.append("")          # a syllable break, said as nothing
+            continue
+        if base == "ë":
+            base, marks = "e", marks + "̈"
+        if base in _PS_VOWELS:
+            acute = "́" in marks
+            rest = marks.replace("́", "")
+            if base == "ə" or base == "ǝ":
+                ok = rest == ""
+                v = "ə"
+            elif base == "e" and rest == "̈":
+                ok, v = True, "ə"                 # Wiktionary's ë
+            elif base == "a" and rest in ("̄", "̂"):
+                ok, v = True, "ɑ"                 # ā â
+            elif base in "eiou" and rest in ("", "̄", "̂"):
+                ok, v = True, _PS_VOWELS[base]    # ē ī ū ō are plain
+            elif base == "a" and rest == "":
+                ok, v = True, "a"
+            else:
+                ok, v = False, ""
+            if not ok:
+                raise CannotRead(f"not a Pashto letter: {base + marks!r}")
+            if acute:
+                stress.append(len(ph))
+            nuc.append(len(ph))
+            ph.append(v)
+        elif (base, marks) in _PS_MARKED:
+            ph.append(_PS_MARKED[(base, marks)])
+        elif marks == "" and base in _PS_CONS:
+            ph.append(_PS_CONS[base])
+        else:
+            raise CannotRead(f"not a Pashto letter: {base + marks!r}")
+    # n before k or g is ŋ
+    for i, p in enumerate(ph[:-1]):
+        if p == "n" and ph[i + 1] in ("k", "ɡ"):
+            ph[i] = "ŋ"
+    if len(stress) > 1:
+        raise CannotRead("a Pashto word has one stressed vowel (one acute)")
+    if len(nuc) < 2 or not stress:
+        return "".join(ph)
+    k = nuc.index(stress[0])
+    if k == 0:
+        return "ˈ" + "".join(ph)
+    prev = nuc[k - 1]
+    between = [i for i in range(prev + 1, nuc[k]) if ph[i] != ""]
+    take = 1 if between else 0
+    if len(between) >= 2 and ph[between[-1]] in ("r", "l", "w", "n") and \
+            ph[between[-2]] in ("p", "b", "t", "d", "k", "ɡ", "f", "s", "z",
+                                "ʃ", "ʒ", "x", "ʂ", "ʐ", "ɣ", "h"):
+        take = 2
+    start = between[-take] if take else nuc[k]
+    return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
+
+
+def _pashto(text: str, hint: str | None) -> Transcription:
+    """The card's target is Perso-Arabic, which has no short vowels: the
+    reading (the hint) is what is read. A Latin text is its own reading."""
+    latin = bool(text) and not any(
+        0x0600 <= ord(c) <= 0x06FF or 0x0750 <= ord(c) <= 0x077F
+        for c in text)
+    src = text if latin else (hint or "")
+    if not src:
+        raise CannotRead("Pashto is read from its Latin reading: give one")
+    return Transcription(src, pashto_ipa(src), True)
 
 
 # --- Italian -----------------------------------------------------------------
