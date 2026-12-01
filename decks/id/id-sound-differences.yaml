@@ -1,0 +1,82 @@
+schema: 1
+id: "id-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "c and j"
+      key: "c-j"
+      forms:
+        "first": "cari"
+        "second": "jari"
+      ipas:
+        "first": "ˈtʃari"
+        "second": "ˈdʒari"
+    - lemma: "y and j"
+      key: "y-j"
+      forms:
+        "first": "ya"
+        "second": "jam"
+      ipas:
+        "first": "ja"
+        "second": "dʒam"
+    - lemma: "ny and n"
+      key: "ny-n"
+      forms:
+        "first": "nyamuk"
+        "second": "nama"
+      ipas:
+        "first": "ˈɲamuk"
+        "second": "ˈnama"
+    - lemma: "ng and ngg"
+      key: "ng-ngg"
+      forms:
+        "first": "singa"
+        "second": "singgah"
+      ipas:
+        "first": "ˈsiŋa"
+        "second": "ˈsiŋɡah"
+    - lemma: "sy and s"
+      key: "sy-s"
+      forms:
+        "first": "syukur"
+        "second": "susu"
+      ipas:
+        "first": "ˈʃukur"
+        "second": "ˈsusu"
+    - lemma: "kh and k"
+      key: "kh-k"
+      forms:
+        "first": "akhir"
+        "second": "akar"
+      ipas:
+        "first": "ˈaxir"
+        "second": "ˈakar"
+    - lemma: "e (full vowel) and e (schwa)"
+      key: "e-schwa"
+      forms:
+        "first": "enak"
+        "second": "enam"
+      ipas:
+        "first": "ˈɛnak"
+        "second": "əˈnam"
+    - lemma: "k in the middle and k at the end"
+      key: "final-k"
+      forms:
+        "first": "kaki"
+        "second": "anak"
+      ipas:
+        "first": "ˈkaki"
+        "second": "ˈanak"
+    - lemma: "stress on the second-to-last syllable and stress moved by a schwa"
+      key: "stress"
+      forms:
+        "first": "makan"
+        "second": "besar"
+      ipas:
+        "first": "ˈmakan"
+        "second": "bəˈsar"

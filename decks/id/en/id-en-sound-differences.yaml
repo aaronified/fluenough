@@ -1,0 +1,26 @@
+schema: 1
+id: "id-en-sound-differences"
+kind: "layer"
+core: "id-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling and sound"
+description: "Nine pairs of everyday words that show how Indonesian letters are said: c and j, y, ny, ng and ngg, sy, kh, the two sounds of e, a final k and where the stress falls. Taken from Wiktionary's Indonesian pronunciation appendix and Wikipedia's phonology page. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Spelling and sound"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "c-j": "first: cari (to look for), spelled with c; second: jari (finger), spelled with j"
+    "y-j": "first: ya (yes), spelled with y; second: jam (hour; o'clock), spelled with j"
+    "ny-n": "first: nyamuk (mosquito), spelled with ny; second: nama (name), spelled with n"
+    "ng-ngg": "first: singa (lion), spelled with ng; second: singgah (to stop by), spelled with ngg"
+    "sy-s": "first: syukur (gratitude), spelled with sy; second: susu (milk), spelled with s"
+    "kh-k": "first: akhir (end), spelled with kh; second: akar (root), spelled with k"
+    "e-schwa": "first: enak (tasty), whose e is a full vowel; second: enam (six), whose first e is the weak schwa"
+    "final-k": "first: kaki (leg; foot), k between vowels; second: anak (child), k at the end of the word"
+    "stress": "first: makan (to eat), stressed on the first of two syllables; second: besar (big), stressed on the last syllable because the first has a schwa"
+  notes: "Indonesian is written with the Latin alphabet and spelling is close to sound. The letter c is said like English ch ([tʃ]), j like the j of judge ([dʒ]) and y like the y of yes ([j]): cari, jari, ya. Ny is one sound [ɲ], as in the middle of onion; ng is one sound [ŋ], as in sing, and ngg is [ŋ] followed by a g: singa and singgah. Sy is [ʃ], like English sh, and kh is [x], a rough sound in the throat, and both mostly appear in words from other languages: syukur, akhir. The letter e stands for two sounds: a full vowel, as in enak, and the weak schwa [ə], as in enam and besar. A k at the end of a word, as in anak, is a stop with no puff of air, or a glottal stop [ʔ]. Stress is light and usually falls on the second-to-last syllable (makan); if that syllable holds a schwa, it moves to the last syllable of a two-syllable word (besar). Indonesian has no tones, and a longer vowel does not make a different word. Sources: Wiktionary's Appendix:Indonesian pronunciation and Wikipedia's phonology page for Malay and Indonesian; each word's IPA is made by the course's rule tool."
