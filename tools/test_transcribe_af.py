@@ -60,6 +60,14 @@ class AfrikaansTest(unittest.TestCase):
         self.check((("hallo", "ɦaˈləu"), ("asseblief", "asəˈblif"),
                     ("totsiens", "tɔtˈsins"), ("baie", "ˈbɑjə")))
 
+    def test_loan_words_and_contractions_are_read_from_the_entries(self):
+        self.check((("lemoen", "ləˈmun"), ("tamatie", "taˈmɑːti"),
+                    ("rivier", "rəˈfiːr"), ("polisie", "puəˈlisi"),
+                    ("kombuis", "kɔmˈbœis"), ("hospitaal", "ˈɦɔspitɑːl"),
+                    ("restaurant", "rɛstuˈrant"), ("dis", "dəs"),
+                    ("s'n", "sən"), ("g'n", "xən"), ("hy's", "ɦəis"),
+                    ("veiligheid", "ˈfəiləxɦəit"), ("ghong", "ɡɔŋ")))
+
     def test_a_hint_stands_for_the_word_if_it_fits(self):
         t = transcribe("natuur", "af", "/naˈtyr/")
         self.assertEqual((t.ipa, t.fitted), ("naˈtyr", True))

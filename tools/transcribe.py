@@ -2262,7 +2262,11 @@ def _id_word(w: str, hint: str) -> str:
 # vowel rule (-ig əx, -lik lək, -ing əŋ, -heid ɦəit).
 #
 # Limits, which a hint or an entry of _AF_WORDS covers: the stress of a loan
-# word (hallo, asseblief, totsiens), a root that begins like a prefix
+# word (hallo, asseblief, totsiens, rivier; no ending predicts it in the
+# entries of the dump, so only the listed words are read right), a gh inside
+# a word is g and h (veiligheid), not the ɡ of ghong, an apostrophe between
+# letters is dropped (hy's ɦəis) and the listed contractions are by hand,
+# a root that begins like a prefix
 # (hertog), the quality of an unstressed vowel that is not ə or a, a compound
 # (the second part keeps no stress of its own), a word that Wiktionary
 # reads with a lengthened vowel before r and a consonant (werk ʋɛːrk), the
@@ -2284,7 +2288,13 @@ _AF_WORDS = {
     "meisie": "ˈməisi", "tafel": "ˈtɑːfəl", "dié": "di",
     "ek": "ɛk", "en": "ɛn", "nou": "nœu", "my": "məi",
     "te": "tə", "se": "sə", "die": "di", "nie": "ni", "is": "əs",
-    "dit": "dət", "wat": "vat",
+    "dit": "dət", "wat": "vat", "dis": "dəs",
+    # loan-word stress, read from the entries (2026-12-01)
+    "lemoen": "ləˈmun", "tamatie": "taˈmɑːti", "rivier": "rəˈfiːr",
+    "polisie": "puəˈlisi", "kombuis": "kɔmˈbœis", "hospitaal": "ˈɦɔspitɑːl",
+    "restaurant": "rɛstuˈrant", "lughawe": "ˈlœxɦavə",
+    # contractions: Wiktionary's s'n sən, g'n χən, 'is əs, ma' ma, vi' fə
+    "s'n": "sən", "g'n": "xən", "'is": "əs", "ma'": "ma", "vi'": "fə",
 }
 _AF_VOWELS3 = {"eeu": "iu", "ooi": "oːi", "oei": "ui", "aai": "ɑːi"}
 _AF_VOWELS2 = {"aa": "ɑː", "ee": "iə", "oo": "uə", "uu": "y", "ie": "i",
@@ -2298,7 +2308,7 @@ _AF_CONS = {"b": "b", "c": "k", "d": "d", "f": "f", "g": "x", "h": "ɦ",
             "j": "j", "k": "k", "l": "l", "m": "m", "n": "n", "p": "p",
             "q": "k", "r": "r", "s": "s", "t": "t", "v": "f", "w": "v",
             "x": "ks", "z": "z"}
-_AF_CONS2 = {"ch": "x", "sj": "ʃ", "ng": "ŋ", "nk": "ŋk", "gh": "ɡ"}
+_AF_CONS2 = {"ch": "x", "sj": "ʃ", "ng": "ŋ", "nk": "ŋk"}
 _AF_PREFIXES = {"be": "bə", "ge": "xə", "ver": "fər", "ont": "ɔnt",
                 "her": "ɦər"}
 _AF_ONSETS = ("pl", "pr", "bl", "br", "fl", "fr", "kl", "kr", "gl", "gr",
@@ -2333,8 +2343,11 @@ def _af_words(text: str) -> list[str]:
         w = "".join(c for c in raw if c not in _AF_PUNCT)
         if not w:
             continue
-        if w != "'n" and "'" in w:
-            raise CannotRead("not an Afrikaans letter: \"'\"")
+        if "'" in w and w != "'n" and w not in _AF_WORDS:
+            # hy's, dit's: the apostrophe between letters is dropped
+            if w.startswith("'") or w.endswith("'"):
+                raise CannotRead("not an Afrikaans letter: \"'\"")
+            w = w.replace("'", "")
         for c in w.replace("'n", "n"):
             if c not in _AF_VOWELS1 and c not in _AF_CONS:
                 raise CannotRead(f"not an Afrikaans letter: {c!r}")
@@ -2466,6 +2479,9 @@ def _af_tokens(w: str) -> list:
                                  False])
                 else:
                     toks.append(["C", "k", c + "j", False])
+                i += 2
+            elif w[i:i + 2] == "gh" and i == 0:
+                toks.append(["C", "ɡ", "gh", False])   # ghong; not lug|hawe
                 i += 2
             elif w[i:i + 2] in _AF_CONS2:
                 toks.append(["C", _AF_CONS2[w[i:i + 2]], w[i:i + 2], False])
