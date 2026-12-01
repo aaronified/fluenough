@@ -357,6 +357,101 @@ void main() {
         unorderedEquals(<String>['es-0001', 'es-0002']),
       );
     });
+
+    /// A progress over a new database, its failures reported to [reported].
+    Future<(AppDatabase, DatabaseProgress)> opened(
+      List<FlutterErrorDetails> reported,
+    ) async {
+      final db = AppDatabase(NativeDatabase.memory());
+      final progress = await DatabaseProgress.open(db);
+      addTearDown(progress.close);
+      final previous = FlutterError.onError;
+      FlutterError.onError = reported.add;
+      addTearDown(() => FlutterError.onError = previous);
+      return (db, progress);
+    }
+
+    void answer(DatabaseProgress progress, String card, int minute) {
+      progress.record(
+        deckId: 'es-en-core-100',
+        cardId: card,
+        mode: DrillMode.recognition,
+        grade: 3,
+        now: DateTime(2026, 9, 28, 19).add(Duration(minutes: minute)),
+      );
+    }
+
+    /// Refuses, as a full disk would, every review of es-0001.
+    const refuseFirst =
+        'CREATE TRIGGER no_room BEFORE INSERT ON reviews '
+        "WHEN NEW.card_id = 'es-0001' "
+        "BEGIN SELECT RAISE(ABORT, 'disk full'); END";
+
+    test('a later answer never reaches the log before an earlier one that '
+        'failed, and the failure is reported once', () async {
+      final reported = <FlutterErrorDetails>[];
+      final (db, progress) = await opened(reported);
+      await db.customStatement(refuseFirst);
+      answer(progress, 'es-0001', 0);
+      answer(progress, 'es-0002', 1);
+      answer(progress, 'es-0003', 2);
+      await expectLater(progress.flush(), throwsA(anything));
+      expect(await db.reviewsDao.all(), isEmpty, reason: 'none overtook it');
+      expect(reported, hasLength(1));
+      expect(progress.persists, isFalse);
+
+      await db.customStatement('DROP TRIGGER no_room');
+      await progress.flush();
+      expect(progress.persists, isTrue, reason: 'the notice goes');
+      const query = 'SELECT card_id FROM reviews ORDER BY rowid';
+      final rows = await db.customSelect(query).get();
+      final ids = <String>[for (final r in rows) r.read<String>('card_id')];
+      expect(ids, <String>['es-0001', 'es-0002', 'es-0003']);
+    });
+
+    test('an answer that can never be written does not block erasing the '
+        'language, and the notice goes with it', () async {
+      final reported = <FlutterErrorDetails>[];
+      final (db, progress) = await opened(reported);
+      answer(progress, 'es-0002', 0);
+      await progress.flush();
+      await db.customStatement(refuseFirst);
+      answer(progress, 'es-0001', 1);
+      await expectLater(progress.flush(), throwsA(anything));
+      expect(progress.persists, isFalse);
+
+      final removed = await progress.eraseReviews(
+        const ReviewErasure(language: 'es', answers: true),
+      );
+      expect(removed, 1);
+      expect(progress.persists, isTrue);
+      expect(progress.log, isEmpty);
+      await progress.flush(); // nothing left that fails
+    });
+
+    test('a write that fails for a reason no retry can mend is dropped, not '
+        'retried, and keeps no notice up', () async {
+      final reported = <FlutterErrorDetails>[];
+      final (db, progress) = await opened(reported);
+      // A cached state no reader can make sense of: writing a review of
+      // es-0009 fails on it, whatever the disk.
+      await db.customStatement(
+        'INSERT INTO card_states (card_id, mode, stability, difficulty, '
+        'interval_days, repetitions, due_at, last_review_at, lapses) '
+        "VALUES ('es-0009', 'recognition', 'not a number', 5, 1, 1, 0, 0, 0)",
+      );
+      answer(progress, 'es-0009', 0);
+      await progress.flush(); // does not throw
+      expect(progress.persists, isTrue);
+      expect(reported, hasLength(1));
+
+      answer(progress, 'es-0002', 1);
+      await progress.flush();
+      expect(
+        (await db.reviewsDao.all()).map((r) => r.cardId),
+        <String>['es-0002'],
+      );
+    });
   });
 
   group('voices still being asked', () {
