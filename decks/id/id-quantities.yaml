@@ -1,0 +1,243 @@
+schema: 1
+id: "id-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1790"
+    target: "banyak"
+    ipa: "ˈbaɲak"
+    pos: "adv"
+    tags: ["adv", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Banyak orang.", ipa: "ˈbaɲak ˈoraŋ", bases: [{ word: "Banyak", base: "banyak" }, { word: "orang", base: "orang" }] }
+      - { target: "Air ini banyak.", ipa: "ˈair ˈini ˈbaɲak", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "banyak", base: "banyak" }] }
+  - id: "id-1791"
+    target: "sedikit"
+    ipa: "səˈdikit"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Tolong air sedikit.", ipa: "ˈtɔlɔŋ ˈair səˈdikit", bases: [{ word: "Tolong", base: "tolong" }, { word: "air", base: "air" }, { word: "sedikit", base: "sedikit" }] }
+      - { target: "Saya tahu sedikit.", ipa: "ˈsaja ˈtahu səˈdikit", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "sedikit", base: "sedikit" }] }
+  - id: "id-1792"
+    target: "beberapa"
+    ipa: "bəbəˈrapa"
+    pos: "pron"
+    tags: ["pron", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Beberapa orang tahu.", ipa: "bəbəˈrapa ˈoraŋ ˈtahu", bases: [{ word: "Beberapa", base: "beberapa" }, { word: "orang", base: "orang" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Saya punya beberapa gelas.", ipa: "ˈsaja ˈpuɲa bəbəˈrapa ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "beberapa", base: "beberapa" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-1793"
+    target: "sebagian"
+    ipa: "səbaˈɡian"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Sebagian orang makan.", ipa: "səbaˈɡian ˈoraŋ ˈmakan", bases: [{ word: "Sebagian", base: "sebagian" }, { word: "orang", base: "orang" }, { word: "makan", base: "makan" }] }
+      - { target: "Sebagian air ini.", ipa: "səbaˈɡian ˈair ˈini", bases: [{ word: "Sebagian", base: "sebagian" }, { word: "air", base: "air" }, { word: "ini", base: "ini" }] }
+  - id: "id-1794"
+    target: "sama"
+    ipa: "ˈsama"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini sama.", ipa: "ɡəˈlas ˈini ˈsama", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "sama", base: "sama" }] }
+      - { target: "Rumah kami sama.", ipa: "ˈrumah ˈkami ˈsama", bases: [{ word: "Rumah", base: "rumah" }, { word: "kami", base: "kami" }, { word: "sama", base: "sama" }] }
+  - id: "id-1795"
+    target: "beda"
+    ipa: "ˈbɛda"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini beda.", ipa: "ˈrumah ˈini ˈbɛda", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "beda", base: "beda" }] }
+      - { target: "Ini beda dengan itu.", ipa: "ˈini ˈbɛda dəˈŋan ˈitu", bases: [{ word: "Ini", base: "ini" }, { word: "beda", base: "beda" }, { word: "dengan", base: "dengan" }, { word: "itu", base: "itu" }] }
+  - id: "id-1796"
+    target: "penuh"
+    ipa: "pəˈnuh"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini penuh.", ipa: "ɡəˈlas ˈini pəˈnuh", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "penuh", base: "penuh" }] }
+      - { target: "Rumah ini penuh orang.", ipa: "ˈrumah ˈini pəˈnuh ˈoraŋ", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "penuh", base: "penuh" }, { word: "orang", base: "orang" }] }
+  - id: "id-1797"
+    target: "kosong"
+    ipa: "ˈkosoŋ"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini kosong.", ipa: "ɡəˈlas ˈini ˈkosoŋ", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "kosong", base: "kosong" }] }
+      - { target: "Rumah itu kosong.", ipa: "ˈrumah ˈitu ˈkosoŋ", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "kosong", base: "kosong" }] }
+  - id: "id-1798"
+    target: "habis"
+    ipa: "ˈhabis"
+    pos: "verb"
+    tags: ["verb", "quantities"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Makanan habis.", ipa: "maˈkanan ˈhabis", bases: [{ word: "Makanan", base: "makanan" }, { word: "habis", base: "habis" }] }
+      - { target: "Air habis.", ipa: "ˈair ˈhabis", bases: [{ word: "Air", base: "air" }, { word: "habis", base: "habis" }] }
+  - id: "id-1799"
+    target: "sisa"
+    ipa: "ˈsisa"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Ini sisa makanan.", ipa: "ˈini ˈsisa maˈkanan", bases: [{ word: "Ini", base: "ini" }, { word: "sisa", base: "sisa" }, { word: "makanan", base: "makanan" }] }
+      - { target: "Ini sisa air.", ipa: "ˈini ˈsisa ˈair", bases: [{ word: "Ini", base: "ini" }, { word: "sisa", base: "sisa" }, { word: "air", base: "air" }] }
+  - id: "id-1800"
+    target: "jumlah"
+    ipa: "ˈdʒumlah"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Jumlah orang di sini banyak.", ipa: "ˈdʒumlah ˈoraŋ di ˈsini ˈbaɲak", bases: [{ word: "Jumlah", base: "jumlah" }, { word: "orang", base: "orang" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }, { word: "banyak", base: "banyak" }] }
+      - { target: "Saya tahu jumlah gelas.", ipa: "ˈsaja ˈtahu ˈdʒumlah ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "jumlah", base: "jumlah" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-1801"
+    target: "lusin"
+    ipa: "ˈlusin"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Satu lusin gelas.", ipa: "ˈsatu ˈlusin ɡəˈlas", bases: [{ word: "Satu", base: "satu" }, { word: "lusin", base: "lusin" }, { word: "gelas", base: "gelas" }] }
+      - { target: "Saya punya dua lusin gelas.", ipa: "ˈsaja ˈpuɲa ˈdua ˈlusin ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "dua", base: "dua" }, { word: "lusin", base: "lusin" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-1802"
+    target: "pasang"
+    ipa: "ˈpasaŋ"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Saya punya dua pasang gelas.", ipa: "ˈsaja ˈpuɲa ˈdua ˈpasaŋ ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "dua", base: "dua" }, { word: "pasang", base: "pasang" }, { word: "gelas", base: "gelas" }] }
+      - { target: "Satu pasang gelas.", ipa: "ˈsatu ˈpasaŋ ɡəˈlas", bases: [{ word: "Satu", base: "satu" }, { word: "pasang", base: "pasang" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-1803"
+    target: "kali"
+    ipa: "ˈkali"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya makan dua kali.", ipa: "ˈsaja ˈmakan ˈdua ˈkali", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "dua", base: "dua" }, { word: "kali", base: "kali" }] }
+      - { target: "Saya makan lima kali.", ipa: "ˈsaja ˈmakan ˈlima ˈkali", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "lima", base: "lima" }, { word: "kali", base: "kali" }] }
+  - id: "id-1804"
+    target: "per"
+    ipa: "pɛr"
+    pos: "prep"
+    tags: ["prep", "quantities"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Harganya dua ribu per gelas.", ipa: "ˈharɡaɲa ˈdua ˈribu pɛr ɡəˈlas", bases: [{ word: "Harganya", base: "harga" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }, { word: "per", base: "per" }, { word: "gelas", base: "gelas" }] }
+      - { target: "Harganya lima ribu per orang.", ipa: "ˈharɡaɲa ˈlima ˈribu pɛr ˈoraŋ", bases: [{ word: "Harganya", base: "harga" }, { word: "lima", base: "lima" }, { word: "ribu", base: "ribu" }, { word: "per", base: "per" }, { word: "orang", base: "orang" }] }
+  - id: "id-1805"
+    target: "gratis"
+    ipa: "ˈɡratis"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Air ini gratis.", ipa: "ˈair ˈini ˈɡratis", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "gratis", base: "gratis" }] }
+      - { target: "Makanan ini gratis.", ipa: "maˈkanan ˈini ˈɡratis", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "gratis", base: "gratis" }] }
+  - id: "id-1806"
+    target: "segala"
+    ipa: "səˈɡala"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Saya tahu segala nama.", ipa: "ˈsaja ˈtahu səˈɡala ˈnama", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "segala", base: "segala" }, { word: "nama", base: "nama" }] }
+      - { target: "Segala gelas penuh.", ipa: "səˈɡala ɡəˈlas pəˈnuh", bases: [{ word: "Segala", base: "segala" }, { word: "gelas", base: "gelas" }, { word: "penuh", base: "penuh" }] }
+  - id: "id-1807"
+    target: "kelompok"
+    ipa: "kəˈlompok"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Kelompok ini kecil.", ipa: "kəˈlompok ˈini kəˈtʃil", bases: [{ word: "Kelompok", base: "kelompok" }, { word: "ini", base: "ini" }, { word: "kecil", base: "kecil" }] }
+      - { target: "Saya kenal kelompok itu.", ipa: "ˈsaja kəˈnal kəˈlompok ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "kenal", base: "kenal" }, { word: "kelompok", base: "kelompok" }, { word: "itu", base: "itu" }] }
+  - id: "id-1808"
+    target: "meter"
+    ipa: "ˈmɛtər"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini dua puluh meter.", ipa: "ˈrumah ˈini ˈdua ˈpuluh ˈmɛtər", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }, { word: "meter", base: "meter" }] }
+      - { target: "Ini satu meter.", ipa: "ˈini ˈsatu ˈmɛtər", bases: [{ word: "Ini", base: "ini" }, { word: "satu", base: "satu" }, { word: "meter", base: "meter" }] }
+  - id: "id-1809"
+    target: "liter"
+    ipa: "ˈlitər"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Air ini satu liter.", ipa: "ˈair ˈini ˈsatu ˈlitər", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "satu", base: "satu" }, { word: "liter", base: "liter" }] }
+      - { target: "Harganya dua ribu per liter.", ipa: "ˈharɡaɲa ˈdua ˈribu pɛr ˈlitər", bases: [{ word: "Harganya", base: "harga" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }, { word: "per", base: "per" }, { word: "liter", base: "liter" }] }
+  - id: "id-1810"
+    target: "gram"
+    ipa: "ɡram"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Ini satu gram.", ipa: "ˈini ˈsatu ɡram", bases: [{ word: "Ini", base: "ini" }, { word: "satu", base: "satu" }, { word: "gram", base: "gram" }] }
+      - { target: "Ini dua gram.", ipa: "ˈini ˈdua ɡram", bases: [{ word: "Ini", base: "ini" }, { word: "dua", base: "dua" }, { word: "gram", base: "gram" }] }
+  - id: "id-1811"
+    target: "jarak"
+    ipa: "ˈdʒarak"
+    pos: "noun"
+    tags: ["noun", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Jarak rumah ini kecil.", ipa: "ˈdʒarak ˈrumah ˈini kəˈtʃil", bases: [{ word: "Jarak", base: "jarak" }, { word: "rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "kecil", base: "kecil" }] }
+      - { target: "Jarak ini besar.", ipa: "ˈdʒarak ˈini bəˈsar", bases: [{ word: "Jarak", base: "jarak" }, { word: "ini", base: "ini" }, { word: "besar", base: "besar" }] }
+  - id: "id-1812"
+    target: "lebar"
+    ipa: "ˈlebar"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini lebar.", ipa: "ˈrumah ˈini ˈlebar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "lebar", base: "lebar" }] }
+      - { target: "Rumah ini lebar sekali.", ipa: "ˈrumah ˈini ˈlebar səˈkali", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "lebar", base: "lebar" }, { word: "sekali", base: "sekali" }] }
+  - id: "id-1813"
+    target: "minimal"
+    ipa: "miˈnimal"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Minimal dua gelas.", ipa: "miˈnimal ˈdua ɡəˈlas", bases: [{ word: "Minimal", base: "minimal" }, { word: "dua", base: "dua" }, { word: "gelas", base: "gelas" }] }
+      - { target: "Harganya minimal dua ribu.", ipa: "ˈharɡaɲa miˈnimal ˈdua ˈribu", bases: [{ word: "Harganya", base: "harga" }, { word: "minimal", base: "minimal" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }] }
+  - id: "id-1814"
+    target: "maksimal"
+    ipa: "makˈsimal"
+    pos: "adj"
+    tags: ["adj", "quantities"]
+    bases: "self"
+    examples:
+      - { target: "Maksimal dua gelas.", ipa: "makˈsimal ˈdua ɡəˈlas", bases: [{ word: "Maksimal", base: "maksimal" }, { word: "dua", base: "dua" }, { word: "gelas", base: "gelas" }] }
+      - { target: "Harganya maksimal sepuluh ribu.", ipa: "ˈharɡaɲa makˈsimal səˈpuluh ˈribu", bases: [{ word: "Harganya", base: "harga" }, { word: "maksimal", base: "maksimal" }, { word: "sepuluh", base: "sepuluh" }, { word: "ribu", base: "ribu" }] }
