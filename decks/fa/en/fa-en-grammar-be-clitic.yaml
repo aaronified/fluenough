@@ -1,0 +1,25 @@
+schema: 1
+id: "fa-en-grammar-be-clitic"
+kind: "layer"
+core: "fa-grammar-be-clitic"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The copula as a clitic: خوبم (xubam), I am good"
+license: "CC-BY-SA-4.0"
+description: "Four adjectives with the copula as a short ending, for the six persons: I am good, you are good, he is good, we are good, you are good, they are good. Taken from Wikipedia's page on Persian grammar and the Wiktionary grammar appendix. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The copula as a clitic: خوبم (xubam), I am good"
+  slot_name: "person"
+  slots:
+    "1sg": "I (من (man))"
+    "2sg": "you, one person (تو (to))"
+    "3sg": "he, she, it (او (u))"
+    "1pl": "we (ما (mâ))"
+    "2pl": "you, many people or polite (شما (šomâ))"
+    "3pl": "they (آنها (ânhâ))"
+  entries:
+    "khub": "خوب (xub), good: خوبم (xúbam), خوبی (xúbi), خوب است (xub ast), خوبیم (xúbim), خوبید (xúbid), خوبند (xúband)"
+    "bozorg": "بزرگ (bozorg), big: بزرگم (bozórgam), بزرگی (bozórgi), بزرگ است (bozorg ast), بزرگیم (bozórgim), بزرگید (bozórgid), بزرگند (bozórgand)"
+    "kuchek": "کوچک (kuček), small: کوچکم (kučékam), کوچکی (kučéki), کوچک است (kuček ast), کوچکیم (kučékim), کوچکید (kučékid), کوچکند (kučékand)"
+    "zaif": "ضعیف (zaʿif), weak: ضعیفم (zaʿífam), ضعیفی (zaʿífi), ضعیف است (zaʿif ast), ضعیفیم (zaʿífim), ضعیفید (zaʿífid), ضعیفند (zaʿífand)"
+  notes: "After an adjective or a noun the verb to be is a short ending: خوبم (xúbam), I am good, خوبی (xúbi), you are good, خوبیم (xúbim), we are good. The ending is not stressed, so the stress stays where it was on the adjective: bozórgam, not bozorgám. The third person singular is the separate word است (ast): خوب است (xub ast), he is good. The pronoun is usually left out when the ending shows the person: خوبم (xúbam) alone says I am good. The ending sounds like part of the word, but it is the verb to be."

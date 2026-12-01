@@ -1,0 +1,21 @@
+schema: 1
+id: "fa-en-grammar-vowel-length"
+kind: "layer"
+core: "fa-grammar-vowel-length"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Short a against long â"
+license: "CC-BY-SA-4.0"
+description: "Four pairs of words that differ by the short a against the long â: کر (kar) and کار (kâr), تر (tar) and تار (târ), خر (xar) and خار (xâr), نم (nam) and نام (nâm). The long â is always written with ا (alef); the short a is never written. Taken from Wikipedia's page on Persian phonology. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Short a against long â"
+  slot_name: "vowel"
+  slots:
+    "short": "short a, not written"
+    "long": "long â, written with ا (alef)"
+  entries:
+    "kar-kar": "کر (kar), deaf, has a short a; کار (kâr), work, has the long â, written with ا (alef)"
+    "tar-tar": "تر (tar), wet, has a short a; تار (târ), string, has the long â, written with ا (alef)"
+    "xar-xar": "خر (xar), donkey, has a short a; خار (xâr), thorn, has the long â, written with ا (alef)"
+    "nam-nam": "نم (nam), damp, has a short a; نام (nâm), name, has the long â, written with ا (alef)"
+  notes: "Persian has six vowels, written a, â, e, i, o and u in the decks. The short a is like the a of \"cat\", and the â is a longer, rounder sound like the a of \"father\". The two differ in quality as well as in length, so کر (kar) and کار (kâr) are different words. The long â is always written with ا (alef); the short a is never written, so the learner reads کر (kar) and کار (kâr) apart by the alef alone."

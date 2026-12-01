@@ -1,0 +1,105 @@
+# Unit 9 of the Persian A1 path (the vowel marks): the three long vowels written with letters (â with ا and آ, u with و, i with ی), the three short vowels that ordinary text does not write (a, e, o), their marks zabar, zir and pish, and the signs tanvin, tashdid and hamza. Sources read: en.wikipedia.org 'Persian alphabet' (vowels and diacritics) and 'Persian phonology'. The ipa of every card comes from tools/transcribe.py (the fa engine, read from the reading).
+schema: 1
+id: "fa-script-vowel-marks"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "fa-0380"
+    target: "آ"
+    reading: "â"
+    ipa: "ɒː"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0381"
+    target: "با"
+    reading: "bâ"
+    ipa: "bɒː"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0382"
+    target: "بو"
+    reading: "bu"
+    ipa: "bu"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0383"
+    target: "بی"
+    reading: "bi"
+    ipa: "bi"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0384"
+    target: "بَ"
+    reading: "ba"
+    ipa: "bæ"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0385"
+    target: "بِ"
+    reading: "be"
+    ipa: "be"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0386"
+    target: "بُ"
+    reading: "bo"
+    ipa: "bo"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0387"
+    target: "اً"
+    reading: "an"
+    ipa: "æn"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0388"
+    target: "چّ"
+    reading: "čča"
+    ipa: "tʃtʃæ"
+    pos: "letter"
+    tags: ["vowel-mark", "geminate"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0389"
+    target: "ء"
+    reading: "a'"
+    ipa: "æʔ"
+    pos: "letter"
+    tags: ["vowel-mark", "hamza"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0390"
+    target: "تأ"
+    reading: "ta'"
+    ipa: "tæʔ"
+    pos: "letter"
+    tags: ["vowel-mark", "hamza"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0391"
+    target: "خیر"
+    reading: "xeyr"
+    ipa: "xejɾ"
+    pos: "letter"
+    tags: ["diphthong"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }

@@ -1,0 +1,29 @@
+schema: 1
+id: "fa-en-grammar-sound-differences"
+kind: "layer"
+core: "fa-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Persian spelling: letters said alike and sounds English lacks"
+license: "CC-BY-SA-4.0"
+description: "Twelve pairs of words that show where Persian spelling surprises an English speaker: two letters for the same sound (ث (se), س (sin) and ص (sâd) are all s; ذ (zâl), ز (ze), ض (zâd) and ظ (zâ) are all z; ت (te) and ط (tâ) are both t), the throat sounds, ژ (že), and the silent و (vâv). Taken from Wikipedia's pages on Persian phonology and the Persian alphabet. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Persian spelling: letters said alike and sounds English lacks"
+  slot_name: "word"
+  slots:
+    "first": "the first word"
+    "second": "the second word"
+  entries:
+    "q-k": "قلم (qalam), pen, starts with ق (qâf), a rasp at the back of the throat; کمک (komak), help, starts with ک (kâf), a plain k"
+    "x-h": "خوب (xub), good, starts with خ (xe), the rasp of Scottish \"loch\"; حال (hâl), state, starts with ح (he), a plain h"
+    "s-se": "سه (se), three, is written with س (sin); ثانیه (sâniye), second, is written with ث (se); both are said s"
+    "s-sad": "سه (se), three, is written with س (sin); صدا (sedâ), sound, is written with ص (sâd); both are said s"
+    "z-zal": "زن (zan), woman, is written with ز (ze); ذرت (zorrat), corn, is written with ذ (zâl); both are said z"
+    "z-zad": "زن (zan), woman, is written with ز (ze); ضعیف (zaʿif), weak, is written with ض (zâd); both are said z"
+    "z-za": "زن (zan), woman, is written with ز (ze); ظرف (zarf), dish, is written with ظ (zâ); both are said z"
+    "t-ta": "تو (to), you, is written with ت (te); طلا (talâ), gold, is written with ط (tâ); both are said t"
+    "j-zh": "اینجا (injâ), here, has ج (jim), said j as in \"jam\"; ژاکت (žâket), jacket, has ژ (že), said like the s of \"measure\""
+    "ch-sh": "چای (čây), tea, starts with چ (če), the ch of \"church\"; شب (šab), night, starts with ش (šin), the sh of \"ship\""
+    "eyn-alef": "عکس (aks), photo, starts with ع (eyn) and اسم (esm), name, with ا (alef); at the start of a word neither catch is heard, so both begin with a plain vowel"
+    "vav-silent": "In خواب (xâb), sleep, the و (vâv) is not said and the vowel is â; in خوب (xub), good, the و (vâv) is the vowel u"
+  notes: "Persian took the Arabic alphabet with all its letters, including several that Persian says alike: three letters for s, four for z, two for t, and two for the rasp q. Learn each word by its spelling, since the sound does not tell which letter to write. The vowels a, e and o are not written, and a و (vâv) can be a consonant, the vowel u or o, or silent, as in خواب (xâb)."

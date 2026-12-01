@@ -1,0 +1,130 @@
+# Unit about-me of the Persian A1 path (fa-about-me). Sources: each word's own en.wiktionary.org entry, checked against the kaikki dump (sense and part of speech). Readings are Latin letters with every vowel written; the ipa comes from tools/transcribe.py (the fa engine), never by hand. Examples use only the first-words deck, the phrasebook, the sound-differences deck, the earlier units of this course and the words of this unit.
+schema: 1
+id: "fa-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1580"
+    target: "اسم"
+    reading: "esm"
+    ipa: "esm"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "اسم خوب است.", reading: "esm xub ast.", ipa: "esm xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اسم من خوب است.", reading: "esm-e man xub ast.", ipa: "ˈesme mæn xub æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1581"
+    target: "سن"
+    reading: "sen"
+    ipa: "sen"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "سن من کوچک است.", reading: "sen-e man kuček ast.", ipa: "ˈsene mæn kuˈtʃek æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سن خوب است.", reading: "sen xub ast.", ipa: "sen xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1582"
+    target: "سال"
+    reading: "sâl"
+    ipa: "sɒːl"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "سال خوب است.", reading: "sâl xub ast.", ipa: "sɒːl xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سال بزرگ است.", reading: "sâl bozorg ast.", ipa: "sɒːl boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1583"
+    target: "شغل"
+    reading: "šoql"
+    ipa: "ʃoɢl"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%BA%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "شغل من خوب است.", reading: "šoql-e man xub ast.", ipa: "ˈʃoɢle mæn xub æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شغل من بزرگ است.", reading: "šoql-e man bozorg ast.", ipa: "ˈʃoɢle mæn boˈzoɾɡ æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1584"
+    target: "کشور"
+    reading: "kešvar"
+    ipa: "keʃˈvæɾ"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%B4%D9%88%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "کشور من خوب است.", reading: "kešvar-e man xub ast.", ipa: "keʃˈvæɾe mæn xub æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کشور کوچک است.", reading: "kešvar kuček ast.", ipa: "keʃˈvæɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1585"
+    target: "ملیت"
+    reading: "melliyat"
+    ipa: "melliˈjæt"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%DB%8C%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "ملیت من انگلیسی است.", reading: "melliyat-e man engelisi ast.", ipa: "melliˈjæte mæn enɡeliˈsi æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "انگلیسی", ref: "fa-1588" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ملیت من ایرانی است.", reading: "melliyat-e man irâni ast.", ipa: "melliˈjæte mæn iɾɒːˈni æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "ایرانی", ref: "fa-1587" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1586"
+    target: "زبان"
+    reading: "zabân"
+    ipa: "zæˈbɒːn"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%A8%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "زبان من انگلیسی است.", reading: "zabân-e man engelisi ast.", ipa: "zæˈbɒːne mæn enɡeliˈsi æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "انگلیسی", ref: "fa-1588" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "زبان انگلیسی است.", reading: "zabân-e engelisi ast.", ipa: "zæˈbɒːne enɡeliˈsi æst", bases: [{ word: "انگلیسی", ref: "fa-1588" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1587"
+    target: "ایرانی"
+    reading: "irâni"
+    ipa: "iɾɒːˈni"
+    pos: "adj"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "او ایرانی است.", reading: "u irâni ast.", ipa: "u iɾɒːˈni æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شهر ایرانی است.", reading: "šahr-e irâni ast.", ipa: "ˈʃæhɾe iɾɒːˈni æst", bases: [{ word: "شهر", ref: "fa-1589" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1588"
+    target: "انگلیسی"
+    reading: "engelisi"
+    ipa: "enɡeliˈsi"
+    pos: "adj"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "او انگلیسی است.", reading: "u engelisi ast.", ipa: "u enɡeliˈsi æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کشور انگلیسی است.", reading: "kešvar-e engelisi ast.", ipa: "keʃˈvæɾe enɡeliˈsi æst", bases: [{ word: "کشور", ref: "fa-1584" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1589"
+    target: "شهر"
+    reading: "šahr"
+    ipa: "ʃæhɾ"
+    pos: "noun"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شهر من خوب است.", reading: "šahr-e man xub ast.", ipa: "ˈʃæhɾe mæn xub æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شهر بزرگ است.", reading: "šahr bozorg ast.", ipa: "ʃæhɾ boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }

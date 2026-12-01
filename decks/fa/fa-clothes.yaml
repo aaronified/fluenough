@@ -1,0 +1,370 @@
+# Unit fa-clothes of the Persian A1 path (worker fa-E). 30 words for clothes. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry or its own Wiktionary page.
+schema: 1
+id: "fa-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2910"
+    target: "لباس"
+    reading: "lebâs"
+    ipa: "leˈbɒːs"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%A8%D8%A7%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "لباس اینجا است.", reading: "lebâs injâ ast.", ipa: "leˈbɒːs inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "لباس خوب است.", reading: "lebâs xub ast.", ipa: "leˈbɒːs xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2911"
+    target: "پیراهن"
+    reading: "pirâhan"
+    ipa: "piɾɒːˈhæn"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D8%B1%D8%A7%D9%87%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "پیراهن آنجا است.", reading: "pirâhan ânjâ ast.", ipa: "piɾɒːˈhæn ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پیراهن کوچک است.", reading: "pirâhan kuček ast.", ipa: "piɾɒːˈhæn kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2912"
+    target: "شلوار"
+    reading: "šalvâr"
+    ipa: "ʃælˈvɒːɾ"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%84%D9%88%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شلوار اینجا است.", reading: "šalvâr injâ ast.", ipa: "ʃælˈvɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شلوار بزرگ است.", reading: "šalvâr bozorg ast.", ipa: "ʃælˈvɒːɾ boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2913"
+    target: "دامن"
+    reading: "dâman"
+    ipa: "dɒːˈmæn"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%85%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "دامن آنجا است.", reading: "dâman ânjâ ast.", ipa: "dɒːˈmæn ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دامن کجا است؟", reading: "dâman kojâ ast?", ipa: "dɒːˈmæn koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2914"
+    target: "کت"
+    reading: "kot"
+    ipa: "kot"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "کت اینجا است.", reading: "kot injâ ast.", ipa: "kot inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کت، لطفا.", reading: "yek kot, lotfan.", ipa: "jek kot lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2915"
+    target: "جوراب"
+    reading: "jurâb"
+    ipa: "dʒuˈɾɒːb"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "جوراب آنجا است.", reading: "jurâb ânjâ ast.", ipa: "dʒuˈɾɒːb ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جوراب خوب است.", reading: "jurâb xub ast.", ipa: "dʒuˈɾɒːb xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2916"
+    target: "کفش"
+    reading: "kafš"
+    ipa: "kæfʃ"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%81%D8%B4" }
+    bases: "self"
+    examples:
+      - { target: "کفش اینجا است.", reading: "kafš injâ ast.", ipa: "kæfʃ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کفش کوچک است.", reading: "kafš kuček ast.", ipa: "kæfʃ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2917"
+    target: "چکمه"
+    reading: "čakme"
+    ipa: "tʃækˈme"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%86%DA%A9%D9%85%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "چکمه آنجا است.", reading: "čakme ânjâ ast.", ipa: "tʃækˈme ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "چکمه بزرگ است.", reading: "čakme bozorg ast.", ipa: "tʃækˈme boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2918"
+    target: "کلاه"
+    reading: "kolâh"
+    ipa: "koˈlɒːh"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "کلاه اینجا است.", reading: "kolâh injâ ast.", ipa: "koˈlɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کلاه کجا است؟", reading: "kolâh kojâ ast?", ipa: "koˈlɒːh koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2919"
+    target: "شال"
+    reading: "šâl"
+    ipa: "ʃɒːl"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "شال آنجا است.", reading: "šâl ânjâ ast.", ipa: "ʃɒːl ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک شال، لطفا.", reading: "yek šâl, lotfan.", ipa: "jek ʃɒːl lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2920"
+    target: "دستکش"
+    reading: "dastkeš"
+    ipa: "dæstˈkeʃ"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B3%D8%AA%DA%A9%D8%B4" }
+    bases: "self"
+    examples:
+      - { target: "دستکش اینجا است.", reading: "dastkeš injâ ast.", ipa: "dæstˈkeʃ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دستکش خوب است.", reading: "dastkeš xub ast.", ipa: "dæstˈkeʃ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2921"
+    target: "کمربند"
+    reading: "kamarband"
+    ipa: "kæmæɾˈbænd"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "کمربند آنجا است.", reading: "kamarband ânjâ ast.", ipa: "kæmæɾˈbænd ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کمربند کوچک است.", reading: "kamarband kuček ast.", ipa: "kæmæɾˈbænd kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2922"
+    target: "پالتو"
+    reading: "pâlto"
+    ipa: "pɒːlˈto"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D9%84%D8%AA%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "پالتو اینجا است.", reading: "pâlto injâ ast.", ipa: "pɒːlˈto inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پالتو بزرگ است.", reading: "pâlto bozorg ast.", ipa: "pɒːlˈto boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2923"
+    target: "بارانی"
+    reading: "bârâni"
+    ipa: "bɒːɾɒːˈni"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "بارانی آنجا است.", reading: "bârâni ânjâ ast.", ipa: "bɒːɾɒːˈni ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بارانی کجا است؟", reading: "bârâni kojâ ast?", ipa: "bɒːɾɒːˈni koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2924"
+    target: "بلوز"
+    reading: "bluz"
+    ipa: "bluz"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%84%D9%88%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "بلوز اینجا است.", reading: "bluz injâ ast.", ipa: "bluz inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک بلوز، لطفا.", reading: "yek bluz, lotfan.", ipa: "jek bluz lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2925"
+    target: "دستبند"
+    reading: "dastband"
+    ipa: "dæstˈbænd"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B3%D8%AA%D8%A8%D9%86%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "دستبند آنجا است.", reading: "dastband ânjâ ast.", ipa: "dæstˈbænd ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دستبند خوب است.", reading: "dastband xub ast.", ipa: "dæstˈbænd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2926"
+    target: "گردنبند"
+    reading: "gardanband"
+    ipa: "ɡæɾdænˈbænd"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%D8%AF%D9%86%D8%A8%D9%86%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "گردنبند اینجا است.", reading: "gardanband injâ ast.", ipa: "ɡæɾdænˈbænd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گردنبند کوچک است.", reading: "gardanband kuček ast.", ipa: "ɡæɾdænˈbænd kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2927"
+    target: "انگشتر"
+    reading: "angoštar"
+    ipa: "ænɡoʃˈtæɾ"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%D8%B4%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "انگشتر آنجا است.", reading: "angoštar ânjâ ast.", ipa: "ænɡoʃˈtæɾ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "انگشتر بزرگ است.", reading: "angoštar bozorg ast.", ipa: "ænɡoʃˈtæɾ boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2928"
+    target: "گوشواره"
+    reading: "gušvâre"
+    ipa: "ɡuʃvɒːˈɾe"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%B4%D9%88%D8%A7%D8%B1%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "گوشواره اینجا است.", reading: "gušvâre injâ ast.", ipa: "ɡuʃvɒːˈɾe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گوشواره کجا است؟", reading: "gušvâre kojâ ast?", ipa: "ɡuʃvɒːˈɾe koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2929"
+    target: "کراوات"
+    reading: "kerâvât"
+    ipa: "keɾɒːˈvɒːt"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%A7%D9%88%D8%A7%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "کراوات آنجا است.", reading: "kerâvât ânjâ ast.", ipa: "keɾɒːˈvɒːt ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کراوات، لطفا.", reading: "yek kerâvât, lotfan.", ipa: "jek keɾɒːˈvɒːt lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2930"
+    target: "روسری"
+    reading: "rusari"
+    ipa: "ɾusæˈɾi"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B3%D8%B1%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "روسری اینجا است.", reading: "rusari injâ ast.", ipa: "ɾusæˈɾi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "روسری خوب است.", reading: "rusari xub ast.", ipa: "ɾusæˈɾi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2931"
+    target: "مانتو"
+    reading: "mânto"
+    ipa: "mɒːnˈto"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%86%D8%AA%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "مانتو آنجا است.", reading: "mânto ânjâ ast.", ipa: "mɒːnˈto ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مانتو کوچک است.", reading: "mânto kuček ast.", ipa: "mɒːnˈto kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2932"
+    target: "پیژامه"
+    reading: "pižâme"
+    ipa: "piʒɒːˈme"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%DA%98%D8%A7%D9%85%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "پیژامه اینجا است.", reading: "pižâme injâ ast.", ipa: "piʒɒːˈme inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پیژامه بزرگ است.", reading: "pižâme bozorg ast.", ipa: "piʒɒːˈme boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2933"
+    target: "شلوارک"
+    reading: "šalvârak"
+    ipa: "ʃælvɒːˈɾæk"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%84%D9%88%D8%A7%D8%B1%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "شلوارک آنجا است.", reading: "šalvârak ânjâ ast.", ipa: "ʃælvɒːˈɾæk ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شلوارک کجا است؟", reading: "šalvârak kojâ ast?", ipa: "ʃælvɒːˈɾæk koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2934"
+    target: "یقه"
+    reading: "yaqe"
+    ipa: "jæˈɢe"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D9%82%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یقه اینجا است.", reading: "yaqe injâ ast.", ipa: "jæˈɢe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک یقه، لطفا.", reading: "yek yaqe, lotfan.", ipa: "jek jæˈɢe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2935"
+    target: "آستین"
+    reading: "âstin"
+    ipa: "ɒːsˈtin"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%B3%D8%AA%DB%8C%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "آستین آنجا است.", reading: "âstin ânjâ ast.", ipa: "ɒːsˈtin ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آستین خوب است.", reading: "âstin xub ast.", ipa: "ɒːsˈtin xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2936"
+    target: "جیب"
+    reading: "jib"
+    ipa: "dʒib"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%DB%8C%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "جیب اینجا است.", reading: "jib injâ ast.", ipa: "dʒib inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جیب کوچک است.", reading: "jib kuček ast.", ipa: "dʒib kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2937"
+    target: "زیپ"
+    reading: "zip"
+    ipa: "zip"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%DB%8C%D9%BE" }
+    bases: "self"
+    examples:
+      - { target: "زیپ آنجا است.", reading: "zip ânjâ ast.", ipa: "zip ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "زیپ بزرگ است.", reading: "zip bozorg ast.", ipa: "zip boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2938"
+    target: "دمپایی"
+    reading: "dampâyi"
+    ipa: "dæmpɒːˈji"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%85%D9%BE%D8%A7%DB%8C%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "دمپایی اینجا است.", reading: "dampâyi injâ ast.", ipa: "dæmpɒːˈji inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دمپایی کجا است؟", reading: "dampâyi kojâ ast?", ipa: "dæmpɒːˈji koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2939"
+    target: "صندل"
+    reading: "sandal"
+    ipa: "sænˈdæl"
+    pos: "noun"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%86%D8%AF%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "صندل آنجا است.", reading: "sandal ânjâ ast.", ipa: "sænˈdæl ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک صندل، لطفا.", reading: "yek sandal, lotfan.", ipa: "jek sænˈdæl lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }

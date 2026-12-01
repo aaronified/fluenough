@@ -1,0 +1,394 @@
+# Unit pronouns of the Persian A1 path (fa-pronouns). Word cards only: the closed set of personal pronouns is not in this unit (a set card is needed; see the report). Sources: each word's own en.wiktionary.org entry, checked against the kaikki dump. Readings are Latin letters with every vowel written; the ipa comes from tools/transcribe.py (the fa engine), never by hand. Examples use only the first-words deck, the phrasebook, the sound-differences deck and the words of this unit.
+schema: 1
+id: "fa-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1370"
+    target: "شما"
+    reading: "šomâ"
+    ipa: "ʃoˈmɒː"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "شما کجا؟", reading: "šomâ kojâ?", ipa: "ʃoˈmɒː koˈdʒɒː", bases: [{ word: "کجا", ref: "fa-0130" }] }
+      - { target: "شما اینجا؟", reading: "šomâ injâ?", ipa: "ʃoˈmɒː inˈdʒɒː", bases: [{ word: "اینجا", ref: "fa-0126" }] }
+  - id: "fa-1371"
+    target: "ایشان"
+    reading: "išân"
+    ipa: "iˈʃɒːn"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%B4%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خانه‌ی ایشان اینجا است.", reading: "xâne-ye išân injâ ast.", ipa: "xɒːˈneje iˈʃɒːn inˈdʒɒː æst", bases: [{ word: "خانه‌ی", base: "خانه", reading: "xâne-ye" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نان ایشان خوب است.", reading: "nân-e išân xub ast.", ipa: "ˈnɒːne iˈʃɒːn xub æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1372"
+    target: "این"
+    reading: "in"
+    ipa: "in"
+    pos: "other"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "این بچه است.", reading: "in bačče ast.", ipa: "in bætʃˈtʃe æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "این کوچک است.", reading: "in kuček ast.", ipa: "in kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1373"
+    target: "آن"
+    reading: "ân"
+    ipa: "ɒːn"
+    pos: "other"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "آن خانه است.", reading: "ân xâne ast.", ipa: "ɒːn xɒːˈne æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آن بچه کوچک است.", reading: "ân bačče kuček ast.", ipa: "ɒːn bætʃˈtʃe kuˈtʃek æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1374"
+    target: "کسی"
+    reading: "kasi"
+    ipa: "kæˈsi"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%B3%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "کسی اینجا است.", reading: "kasi injâ ast.", ipa: "kæˈsi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کسی خوب است.", reading: "kasi xub ast.", ipa: "kæˈsi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1375"
+    target: "یکی"
+    reading: "yeki"
+    ipa: "jeˈki"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%DA%A9%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "یکی اینجا است.", reading: "yeki injâ ast.", ipa: "jeˈki inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یکی خوب است.", reading: "yeki xub ast.", ipa: "jeˈki xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1376"
+    target: "چیزی"
+    reading: "čizi"
+    ipa: "tʃiˈzi"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%86%DB%8C%D8%B2%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "چیزی اینجا است.", reading: "čizi injâ ast.", ipa: "tʃiˈzi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "چیزی خوب است.", reading: "čizi xub ast.", ipa: "tʃiˈzi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1377"
+    target: "هر"
+    reading: "har"
+    ipa: "hæɾ"
+    pos: "other"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هر بچه خوب است.", reading: "har bačče xub ast.", ipa: "hæɾ bætʃˈtʃe xub æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "هر خانه کوچک است.", reading: "har xâne kuček ast.", ipa: "hæɾ xɒːˈne kuˈtʃek æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1378"
+    target: "دیگر"
+    reading: "digar"
+    ipa: "diˈɡæɾ"
+    pos: "other"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%DA%AF%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "آب دیگر خوب است.", reading: "âb-e digar xub ast.", ipa: "ˈɒːbe diˈɡæɾ xub æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نان دیگر است.", reading: "nân-e digar ast.", ipa: "ˈnɒːne diˈɡæɾ æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1379"
+    target: "همان"
+    reading: "hamân"
+    ipa: "hæˈmɒːn"
+    pos: "other"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "همان خانه است.", reading: "hamân xâne ast.", ipa: "hæˈmɒːn xɒːˈne æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "همان نان است.", reading: "hamân nân ast.", ipa: "hæˈmɒːn nɒːn æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1380"
+    target: "هرکس"
+    reading: "harkas"
+    ipa: "hæɾˈkæs"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B1%DA%A9%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "خانه‌ی هرکس اینجا است.", reading: "xâne-ye harkas injâ ast.", ipa: "xɒːˈneje hæɾˈkæs inˈdʒɒː æst", bases: [{ word: "خانه‌ی", base: "خانه", reading: "xâne-ye" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نان هرکس خوب است.", reading: "nân-e harkas xub ast.", ipa: "ˈnɒːne hæɾˈkæs xub æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1381"
+    target: "هرچه"
+    reading: "harče"
+    ipa: "hæɾˈtʃe"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B1%DA%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "هرچه خوب است.", reading: "harče xub ast.", ipa: "hæɾˈtʃe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "هرچه کوچک است.", reading: "harče kuček ast.", ipa: "hæɾˈtʃe kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1382"
+    target: "هرجا"
+    reading: "harjâ"
+    ipa: "hæɾˈdʒɒː"
+    pos: "adv"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B1%D8%AC%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "هرجا خوب است.", reading: "harjâ xub ast.", ipa: "hæɾˈdʒɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "هرجا آب است، نان است.", reading: "harjâ âb ast, nân ast.", ipa: "hæɾˈdʒɒː ɒːb æst nɒːn æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "است", base: "بودن", reading: "ast" }, { word: "نان", ref: "fa-0119" }] }
+  - id: "fa-1383"
+    target: "دوست"
+    reading: "dust"
+    ipa: "dust"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%B3%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "دوست من اینجا است.", reading: "dust-e man injâ ast.", ipa: "ˈduste mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دوست خوب است.", reading: "dust xub ast.", ipa: "dust xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1384"
+    target: "رفیق"
+    reading: "rafiq"
+    ipa: "ɾæˈfiɢ"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%81%DB%8C%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "رفیق من اینجا است.", reading: "rafiq-e man injâ ast.", ipa: "ɾæˈfiɢe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "رفیق خوب است.", reading: "rafiq xub ast.", ipa: "ɾæˈfiɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1385"
+    target: "آقا"
+    reading: "âqâ"
+    ipa: "ɒːˈɢɒː"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%82%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "آقا، لطفا.", reading: "âqâ, lotfan.", ipa: "ɒːˈɢɒː lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "آقا اینجا است.", reading: "âqâ injâ ast.", ipa: "ɒːˈɢɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1386"
+    target: "خانم"
+    reading: "xânom"
+    ipa: "xɒːˈnom"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%86%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "خانم، لطفا.", reading: "xânom, lotfan.", ipa: "xɒːˈnom lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "خانم خوب است.", reading: "xânom xub ast.", ipa: "xɒːˈnom xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1387"
+    target: "انسان"
+    reading: "ensân"
+    ipa: "enˈsɒːn"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%B3%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "انسان خوب است.", reading: "ensân xub ast.", ipa: "enˈsɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "انسان اینجا است.", reading: "ensân injâ ast.", ipa: "enˈsɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1388"
+    target: "عزیز"
+    reading: "aziz"
+    ipa: "æˈziz"
+    pos: "adj"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B2%DB%8C%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "بچه عزیز است.", reading: "bačče aziz ast.", ipa: "bætʃˈtʃe æˈziz æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مادر عزیز است.", reading: "mâdar aziz ast.", ipa: "mɒːˈdæɾ æˈziz æst", bases: [{ word: "مادر", ref: "fa-0113" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1389"
+    target: "همکار"
+    reading: "hamkâr"
+    ipa: "hæmˈkɒːɾ"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%DA%A9%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "همکار من اینجا است.", reading: "hamkâr-e man injâ ast.", ipa: "hæmˈkɒːɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "همکار خوب است.", reading: "hamkâr xub ast.", ipa: "hæmˈkɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1390"
+    target: "همسایه"
+    reading: "hamsâye"
+    ipa: "hæmsɒːˈje"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%D8%B3%D8%A7%DB%8C%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "همسایه اینجا است.", reading: "hamsâye injâ ast.", ipa: "hæmsɒːˈje inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "همسایه خوب است.", reading: "hamsâye xub ast.", ipa: "hæmsɒːˈje xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1391"
+    target: "معلم"
+    reading: "mo'allem"
+    ipa: "moʔælˈlem"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "معلم خوب است.", reading: "mo'allem xub ast.", ipa: "moʔælˈlem xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "معلم اینجا است.", reading: "mo'allem injâ ast.", ipa: "moʔælˈlem inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1392"
+    target: "دانشجو"
+    reading: "dânešju"
+    ipa: "dɒːneʃˈdʒu"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "دانشجو خوب است.", reading: "dânešju xub ast.", ipa: "dɒːneʃˈdʒu xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دانشجو اینجا است.", reading: "dânešju injâ ast.", ipa: "dɒːneʃˈdʒu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1393"
+    target: "شخص"
+    reading: "šaxs"
+    ipa: "ʃæxs"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%AE%D8%B5" }
+    bases: "self"
+    examples:
+      - { target: "شخص خوب است.", reading: "šaxs xub ast.", ipa: "ʃæxs xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شخص اینجا است.", reading: "šaxs injâ ast.", ipa: "ʃæxs inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1394"
+    target: "فرد"
+    reading: "fard"
+    ipa: "fæɾd"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "فرد خوب است.", reading: "fard xub ast.", ipa: "fæɾd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فرد کوچک است.", reading: "fard kuček ast.", ipa: "fæɾd kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1395"
+    target: "آدم"
+    reading: "âdam"
+    ipa: "ɒːˈdæm"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%AF%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "آدم خوب است.", reading: "âdam xub ast.", ipa: "ɒːˈdæm xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آدم اینجا است.", reading: "âdam injâ ast.", ipa: "ɒːˈdæm inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1396"
+    target: "غریبه"
+    reading: "qaribe"
+    ipa: "ɢæɾiˈbe"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%DB%8C%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "غریبه اینجا است.", reading: "qaribe injâ ast.", ipa: "ɢæɾiˈbe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "غریبه خوب است.", reading: "qaribe xub ast.", ipa: "ɢæɾiˈbe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1397"
+    target: "نفر"
+    reading: "nafar"
+    ipa: "næˈfæɾ"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%81%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "یک نفر اینجا است.", reading: "yek nafar injâ ast.", ipa: "jek næˈfæɾ inˈdʒɒː æst", bases: [{ word: "یک", ref: "fa-0108" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک نفر خوب است.", reading: "yek nafar xub ast.", ipa: "jek næˈfæɾ xub æst", bases: [{ word: "یک", ref: "fa-0108" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1398"
+    target: "یار"
+    reading: "yâr"
+    ipa: "jɒːɾ"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "یار من اینجا است.", reading: "yâr-e man injâ ast.", ipa: "ˈjɒːɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یار خوب است.", reading: "yâr xub ast.", ipa: "jɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1399"
+    target: "استاد"
+    reading: "ostâd"
+    ipa: "osˈtɒːd"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "استاد خوب است.", reading: "ostâd xub ast.", ipa: "osˈtɒːd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "استاد اینجا است.", reading: "ostâd injâ ast.", ipa: "osˈtɒːd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1400"
+    target: "همه"
+    reading: "hame"
+    ipa: "hæˈme"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "خانه‌ی همه اینجا است.", reading: "xâne-ye hame injâ ast.", ipa: "xɒːˈneje hæˈme inˈdʒɒː æst", bases: [{ word: "خانه‌ی", base: "خانه", reading: "xâne-ye" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نان همه خوب است.", reading: "nân-e hame xub ast.", ipa: "ˈnɒːne hæˈme xub æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1401"
+    target: "مردم"
+    reading: "mardom"
+    ipa: "mæɾˈdom"
+    pos: "noun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%AF%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "خانه‌ی مردم اینجا است.", reading: "xâne-ye mardom injâ ast.", ipa: "xɒːˈneje mæɾˈdom inˈdʒɒː æst", bases: [{ word: "خانه‌ی", base: "خانه", reading: "xâne-ye" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نان مردم خوب است.", reading: "nân-e mardom xub ast.", ipa: "ˈnɒːne mæɾˈdom xub æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }

@@ -1,0 +1,28 @@
+schema: 1
+id: "fa-en-grammar-plurals"
+kind: "layer"
+core: "fa-grammar-plurals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Plurals: -hâ and -ân"
+license: "CC-BY-SA-4.0"
+description: "Ten nouns with their plural in -hâ, which any noun can take, and in -ân, which a word for a person takes in a more formal style. Taken from Wikipedia's page on Persian grammar and the Wiktionary grammar appendix. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Plurals: -hâ and -ân"
+  slot_name: "form"
+  slots:
+    "singular": "one"
+    "plural-ha": "many, with -hâ"
+    "plural-an": "many people, with -ân"
+  entries:
+    "bacche": "بچه (bačče), child: بچه‌ها (bačče-hâ), children; no -ân form, since -ân is for people"
+    "mard": "مرد (mard), man: مردها (mard-hâ), men; مردان (mardân), the same, in a more formal style"
+    "zan": "زن (zan), woman: زن‌ها (zan-hâ), women; زنان (zanân), the same, in a more formal style"
+    "madar": "مادر (mâdar), mother: مادرها (mâdar-hâ), mothers; مادران (mâdarân), the same, in a more formal style"
+    "pedar": "پدر (pedar), father: پدرها (pedar-hâ), fathers; پدران (pedarân), the same, in a more formal style"
+    "khane": "خانه (xâne), house: خانه‌ها (xâne-hâ), houses; no -ân form, since -ân is for people"
+    "chay": "چای (čây), tea: چای‌ها (čây-hâ), the teas; no -ân form, since -ân is for people"
+    "nan": "نان (nân), bread: نان‌ها (nân-hâ), the breads; no -ân form, since -ân is for people"
+    "ab": "آب (âb), water: آب‌ها (âb-hâ), the waters; no -ân form, since -ân is for people"
+    "nam": "نام (nâm), name: نام‌ها (nâm-hâ), names; no -ân form, since -ân is for people"
+  notes: "Persian makes the plural by adding a suffix. The suffix -hâ (ها) goes on every kind of noun: بچه‌ها (bačče-hâ), children, خانه‌ها (xâne-hâ), houses. The suffix -ân (ان) is for people and is more formal: مردان (mardân), men, زنان (zanân), women. It is not used for things, so there is no -ân form of خانه (xâne). After a number the noun stays singular: دو بچه (do bačče), two children, not دو بچه‌ها (do bačče-hâ). The suffix is stressed, so the stress moves to the end: bačče-hâ."

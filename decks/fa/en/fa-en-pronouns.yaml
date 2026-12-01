@@ -1,0 +1,422 @@
+schema: 1
+id: "fa-en-pronouns"
+kind: "layer"
+core: "fa-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Persian pronouns"
+license: "CC-BY-SA-4.0"
+description: "Pronouns and words for people: you (polite), he or she (polite), this and that, someone, one, something, each, every, other, same, whatever, everywhere, and words for friends and people. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "fa-1370":
+    native: "you (polite or plural)"
+    notes:
+      "n1": "شما (šomâ) is the polite and the plural you. The informal singular you is تو (to, fa-0104)."
+    examples:
+      "شما کجا؟":
+        native: "Where are you?"
+      "شما اینجا؟":
+        native: "You are here?"
+  "fa-1371":
+    native: "he or she (polite)"
+    notes:
+      "n1": "ایشان (išân) is the polite he or she, for a person you respect. Here it follows a noun with the ezafe: خانه‌ی ایشان (xâne-ye išân), his or her house. Used alone as a subject it is followed by a plural verb, taught later on the path."
+    examples:
+      "خانه‌ی ایشان اینجا است.":
+        native: "His, or her, house is here."
+        bases:
+          "خانه‌ی": "house (with ezafe)"
+          "است": "is"
+      "نان ایشان خوب است.":
+        native: "His, or her, bread is good."
+        bases:
+          "است": "is"
+  "fa-1372":
+    native: "this"
+    notes:
+      "n1": "این (in) is this, and comes before its noun: این بچه (in bačče), this child. The word آن (ân) is that."
+    examples:
+      "این بچه است.":
+        native: "This is the child."
+        bases:
+          "است": "is"
+      "این کوچک است.":
+        native: "This is small."
+        bases:
+          "است": "is"
+  "fa-1373":
+    native: "that"
+    notes:
+      "n1": "آن (ân) is that, the opposite of این (in): آن بچه (ân bačče), that child."
+    examples:
+      "آن خانه است.":
+        native: "That is the house."
+        bases:
+          "است": "is"
+      "آن بچه کوچک است.":
+        native: "That child is small."
+        bases:
+          "است": "is"
+  "fa-1374":
+    native: "someone"
+    notes:
+      "n1": "کسی (kasi) someone takes the same verb as he or she: کسی اینجا است (kasi injâ ast), someone is here."
+    examples:
+      "کسی اینجا است.":
+        native: "Someone is here."
+        bases:
+          "است": "is"
+      "کسی خوب است.":
+        native: "Someone is good."
+        bases:
+          "است": "is"
+  "fa-1375":
+    native: "one; someone"
+    notes:
+      "n1": "یکی (yeki) is one, used alone for a person or a thing: یکی خوب است (yeki xub ast), one is good."
+    examples:
+      "یکی اینجا است.":
+        native: "One is here."
+        bases:
+          "است": "is"
+      "یکی خوب است.":
+        native: "One is good."
+        bases:
+          "است": "is"
+  "fa-1376":
+    native: "something"
+    notes:
+      "n1": "چیزی (čizi) is something. It takes the same verb as a single thing."
+    examples:
+      "چیزی اینجا است.":
+        native: "Something is here."
+        bases:
+          "است": "is"
+      "چیزی خوب است.":
+        native: "Something is good."
+        bases:
+          "است": "is"
+  "fa-1377":
+    native: "every; each"
+    notes:
+      "n1": "هر (har) every comes before a singular noun: هر بچه (har bačče), every child."
+    examples:
+      "هر بچه خوب است.":
+        native: "Every child is good."
+        bases:
+          "است": "is"
+      "هر خانه کوچک است.":
+        native: "Every house is small."
+        bases:
+          "است": "is"
+  "fa-1378":
+    native: "other; another"
+    notes:
+      "n1": "دیگر (digar) other comes after its noun, with the ezafe -e, which is not written after a consonant: نان دیگر (nân-e digar), the other bread."
+    examples:
+      "آب دیگر خوب است.":
+        native: "The other water is good."
+        bases:
+          "است": "is"
+      "نان دیگر است.":
+        native: "It is the other bread."
+        bases:
+          "است": "is"
+  "fa-1379":
+    native: "the same"
+    notes:
+      "n1": "همان (hamân) the same comes before its noun: همان نان (hamân nân), the same bread."
+    examples:
+      "همان خانه است.":
+        native: "It is the same house."
+        bases:
+          "است": "is"
+      "همان نان است.":
+        native: "It is the same bread."
+        bases:
+          "است": "is"
+  "fa-1380":
+    native: "everyone; each person"
+    notes:
+      "n1": "هرکس (harkas) is everyone or each person. Here it follows a noun with the ezafe: خانه‌ی هرکس (xâne-ye harkas), each person's house."
+    examples:
+      "خانه‌ی هرکس اینجا است.":
+        native: "Each person's house is here."
+        bases:
+          "خانه‌ی": "house (with ezafe)"
+          "است": "is"
+      "نان هرکس خوب است.":
+        native: "Each person's bread is good."
+        bases:
+          "است": "is"
+  "fa-1381":
+    native: "whatever"
+    notes:
+      "n1": "هرچه (harče) whatever takes a singular verb: هرچه خوب است (harče xub ast), whatever is good."
+    examples:
+      "هرچه خوب است.":
+        native: "Whatever is good."
+        bases:
+          "است": "is"
+      "هرچه کوچک است.":
+        native: "Whatever is small."
+        bases:
+          "است": "is"
+  "fa-1382":
+    native: "wherever; anywhere"
+    notes:
+      "n1": "هرجا (harjâ) means wherever or anywhere. It starts a clause: هرجا آب است (harjâ âb ast) is 'wherever there is water', and the sentence goes on after it."
+    examples:
+      "هرجا خوب است.":
+        native: "Anywhere is good."
+        bases:
+          "است": "is"
+      "هرجا آب است، نان است.":
+        native: "Wherever there is water, there is bread."
+        bases:
+          "است": "is"
+  "fa-1383":
+    native: "friend"
+    notes:
+      "n1": "دوست (dust) friend has the plurals دوستان (dustân), friends, and دوستها (dust-hâ). Its ezafe -e is not written after a consonant: دوست من (dust-e man), my friend."
+    examples:
+      "دوست من اینجا است.":
+        native: "My friend is here."
+        bases:
+          "است": "is"
+      "دوست خوب است.":
+        native: "The friend is good."
+        bases:
+          "است": "is"
+  "fa-1384":
+    native: "friend; mate"
+    notes:
+      "n1": "رفیق (rafiq) is a friend or mate, more informal than دوست (dust)."
+    examples:
+      "رفیق من اینجا است.":
+        native: "My mate is here."
+        bases:
+          "است": "is"
+      "رفیق خوب است.":
+        native: "The mate is good."
+        bases:
+          "است": "is"
+  "fa-1385":
+    native: "sir; Mr"
+    notes:
+      "n1": "آقا (âqâ) is a polite word for a man, like sir."
+    examples:
+      "آقا، لطفا.":
+        native: "Sir, please."
+      "آقا اینجا است.":
+        native: "Sir is here."
+        bases:
+          "است": "is"
+  "fa-1386":
+    native: "madam; Mrs; lady"
+    notes:
+      "n1": "خانم (xânom) is a polite word for a woman, like madam or Mrs, the counterpart of آقا (âqâ)."
+    examples:
+      "خانم، لطفا.":
+        native: "Madam, please."
+      "خانم خوب است.":
+        native: "The lady is good."
+        bases:
+          "است": "is"
+  "fa-1387":
+    native: "human; person"
+    notes:
+      "n1": "انسان (ensân) human has the plural انسانها (ensân-hâ), humans."
+    examples:
+      "انسان خوب است.":
+        native: "A human is good."
+        bases:
+          "است": "is"
+      "انسان اینجا است.":
+        native: "The human is here."
+        bases:
+          "است": "is"
+  "fa-1388":
+    native: "dear"
+    notes:
+      "n1": "عزیز (aziz) dear is an adjective: بچه عزیز است (bačče aziz ast), the child is dear. As a form of address, عزیز من (aziz-e man) means my dear."
+    examples:
+      "بچه عزیز است.":
+        native: "The child is dear."
+        bases:
+          "است": "is"
+      "مادر عزیز است.":
+        native: "Mother is dear."
+        bases:
+          "است": "is"
+  "fa-1389":
+    native: "colleague"
+    notes:
+      "n1": "همکار (hamkâr) colleague has the plural همکاران (hamkârân)."
+    examples:
+      "همکار من اینجا است.":
+        native: "My colleague is here."
+        bases:
+          "است": "is"
+      "همکار خوب است.":
+        native: "The colleague is good."
+        bases:
+          "است": "is"
+  "fa-1390":
+    native: "neighbour"
+    notes:
+      "n1": "همسایه (hamsâye) neighbour ends in ه (he), so its ezafe is written with ی (ye): همسایه‌ی من (hamsâye-ye man), my neighbour."
+    examples:
+      "همسایه اینجا است.":
+        native: "The neighbour is here."
+        bases:
+          "است": "is"
+      "همسایه خوب است.":
+        native: "The neighbour is good."
+        bases:
+          "است": "is"
+  "fa-1391":
+    native: "teacher"
+    notes:
+      "n1": "معلم (mo'allem) teacher has the plural معلمان (mo'allemân), teachers."
+    examples:
+      "معلم خوب است.":
+        native: "The teacher is good."
+        bases:
+          "است": "is"
+      "معلم اینجا است.":
+        native: "The teacher is here."
+        bases:
+          "است": "is"
+  "fa-1392":
+    native: "university student"
+    notes:
+      "n1": "دانشجو (dânešju) is a student in higher education. The plural is دانشجویان (dânešjuyân)."
+    examples:
+      "دانشجو خوب است.":
+        native: "The student is good."
+        bases:
+          "است": "is"
+      "دانشجو اینجا است.":
+        native: "The student is here."
+        bases:
+          "است": "is"
+  "fa-1393":
+    native: "person"
+    notes:
+      "n1": "شخص (šaxs) person has the irregular plural اشخاص (ašxâs), people."
+    examples:
+      "شخص خوب است.":
+        native: "The person is good."
+        bases:
+          "است": "is"
+      "شخص اینجا است.":
+        native: "The person is here."
+        bases:
+          "است": "is"
+  "fa-1394":
+    native: "individual"
+    notes:
+      "n1": "فرد (fard) individual has the irregular plural افراد (afrâd), individuals."
+    examples:
+      "فرد خوب است.":
+        native: "The individual is good."
+        bases:
+          "است": "is"
+      "فرد کوچک است.":
+        native: "The individual is small."
+        bases:
+          "است": "is"
+  "fa-1395":
+    native: "person; man"
+    notes:
+      "n1": "آدم (âdam) person is the everyday word for a person. Its plural is آدمها (âdam-hâ)."
+    examples:
+      "آدم خوب است.":
+        native: "The person is good."
+        bases:
+          "است": "is"
+      "آدم اینجا است.":
+        native: "The person is here."
+        bases:
+          "است": "is"
+  "fa-1396":
+    native: "stranger"
+    notes:
+      "n1": "غریبه (qaribe) stranger begins with غ (qeyn), said like ق (qâf), as in غذا (qazâ), food."
+    examples:
+      "غریبه اینجا است.":
+        native: "The stranger is here."
+        bases:
+          "است": "is"
+      "غریبه خوب است.":
+        native: "The stranger is good."
+        bases:
+          "است": "is"
+  "fa-1397":
+    native: "person (counter for people)"
+    notes:
+      "n1": "After a number, نفر (nafar) counts people, and the noun stays singular: یک نفر اینجا است (yek nafar injâ ast), one person is here."
+    examples:
+      "یک نفر اینجا است.":
+        native: "One person is here."
+        bases:
+          "است": "is"
+      "یک نفر خوب است.":
+        native: "One person is good."
+        bases:
+          "است": "is"
+  "fa-1398":
+    native: "friend; companion"
+    notes:
+      "n1": "یار (yâr) is a friend or companion. It is also a word for a lover."
+    examples:
+      "یار من اینجا است.":
+        native: "My companion is here."
+        bases:
+          "است": "is"
+      "یار خوب است.":
+        native: "The companion is good."
+        bases:
+          "است": "is"
+  "fa-1399":
+    native: "teacher; master"
+    notes:
+      "n1": "استاد (ostâd) is a teacher, a master or an expert in a skill. The plural is استادان (ostâdân)."
+    examples:
+      "استاد خوب است.":
+        native: "The teacher is good."
+        bases:
+          "است": "is"
+      "استاد اینجا است.":
+        native: "The teacher is here."
+        bases:
+          "است": "is"
+  "fa-1400":
+    native: "all; everyone"
+    notes:
+      "n1": "همه (hame) is all or everyone. Here it follows a noun with the ezafe: خانه‌ی همه (xâne-ye hame), everyone's house. Used alone as a subject it is often followed by a plural verb, taught later on the path."
+    examples:
+      "خانه‌ی همه اینجا است.":
+        native: "Everyone's house is here."
+        bases:
+          "خانه‌ی": "house (with ezafe)"
+          "است": "is"
+      "نان همه خوب است.":
+        native: "Everyone's bread is good."
+        bases:
+          "است": "is"
+  "fa-1401":
+    native: "people"
+    notes:
+      "n1": "مردم (mardom) people is a group of humans. Here it follows a noun with the ezafe: خانه‌ی مردم (xâne-ye mardom), the people's house. Used alone as a subject it is often followed by a plural verb, taught later on the path."
+    examples:
+      "خانه‌ی مردم اینجا است.":
+        native: "The people's house is here."
+        bases:
+          "خانه‌ی": "house (with ezafe)"
+          "است": "is"
+      "نان مردم خوب است.":
+        native: "The people's bread is good."
+        bases:
+          "است": "is"

@@ -1,0 +1,25 @@
+schema: 1
+id: "fa-en-grammar-be-verb"
+kind: "layer"
+core: "fa-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: hastam, nistam and budam"
+license: "CC-BY-SA-4.0"
+description: "The verb to be in four sets: the present (hastam), the negative present (nistam), the past (budam) and the negative past (nabudam), each for the six persons. Taken from Wikipedia's page on Persian grammar and the Wiktionary grammar appendix. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "To be: hastam, nistam and budam"
+  slot_name: "person"
+  slots:
+    "1sg": "I (من (man))"
+    "2sg": "you, one person (تو (to))"
+    "3sg": "he, she, it (او (u))"
+    "1pl": "we (ما (mâ))"
+    "2pl": "you, many people or polite (شما (šomâ))"
+    "3pl": "they (آنها (ânhâ))"
+  entries:
+    "present": "هست (hast), to be, present: am, are, is: هستم (hastam), هستی (hasti), است (ast), هستیم (hastim), هستید (hastid), هستند (hastand)"
+    "present-negative": "نیست (nist), not to be, present: am not, are not, is not: نیستم (nistam), نیستی (nisti), نیست (nist), نیستیم (nistim), نیستید (nistid), نیستند (nistand)"
+    "past": "بود (bud), to be, past: was, were: بودم (búdam), بودی (búdi), بود (bud), بودیم (búdim), بودید (búdid), بودند (búdand)"
+    "past-negative": "نبود (nábud), not to be, past: was not, were not: نبودم (nábudam), نبودی (nábudi), نبود (nábud), نبودیم (nábudim), نبودید (nábudid), نبودند (nábudand)"
+  notes: "Persian has one verb to be with a present set, هستم (hastam), a past set, بودم (budam), and a negative with ن (na) or نیست (nist). The endings are -am, -i, nothing, -im, -id, -and; he, she and it are one form, with no gender. The third person singular of the present is است (ast), said after another word, or هست (hast) when it stands alone: بله، هست (bale, hast), yes, there is. The verb forms are stressed on their first syllable, so the stress is on hast-, nist- and bud-, nabud-. The same endings are added to a word as a clitic in the next deck: خوبم (xúbam), I am good."

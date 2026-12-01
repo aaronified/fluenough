@@ -1,0 +1,167 @@
+# Unit 2 grammar topic sound-differences. Sources read: en.wikipedia.org 'Persian phonology' and 'Persian alphabet' (letters said alike: ث س ص as s, ذ ز ض ظ as z, ت ط as t, ق غ as q; ع and ء as a catch in the throat; the silent و in خواب) and the Wiktionary entries of the words. Every word is a word of the first-words deck, the phrasebook or the fa-sound-differences deck.
+schema: 1
+id: "fa-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "ق ک"
+      key: "q-k"
+      reading: "qa ka"
+      ipa: "ɢæ kæ"
+      forms:
+        "first": "قلم"
+        "second": "کمک"
+      readings:
+        "first": "qalam"
+        "second": "komak"
+      ipas:
+        "first": "ɢæˈlæm"
+        "second": "koˈmæk"
+    - lemma: "خ ح"
+      key: "x-h"
+      reading: "xa ha"
+      ipa: "xæ hæ"
+      forms:
+        "first": "خوب"
+        "second": "حال"
+      readings:
+        "first": "xub"
+        "second": "hâl"
+      ipas:
+        "first": "xub"
+        "second": "hɒːl"
+    - lemma: "س ث"
+      key: "s-se"
+      reading: "sa sa"
+      ipa: "sæ sæ"
+      forms:
+        "first": "سه"
+        "second": "ثانیه"
+      readings:
+        "first": "se"
+        "second": "sâniye"
+      ipas:
+        "first": "se"
+        "second": "sɒːniˈje"
+    - lemma: "س ص"
+      key: "s-sad"
+      reading: "sa sa"
+      ipa: "sæ sæ"
+      forms:
+        "first": "سه"
+        "second": "صدا"
+      readings:
+        "first": "se"
+        "second": "sedâ"
+      ipas:
+        "first": "se"
+        "second": "seˈdɒː"
+    - lemma: "ز ذ"
+      key: "z-zal"
+      reading: "za za"
+      ipa: "zæ zæ"
+      forms:
+        "first": "زن"
+        "second": "ذرت"
+      readings:
+        "first": "zan"
+        "second": "zorrat"
+      ipas:
+        "first": "zæn"
+        "second": "zoɾˈɾæt"
+    - lemma: "ز ض"
+      key: "z-zad"
+      reading: "za za"
+      ipa: "zæ zæ"
+      forms:
+        "first": "زن"
+        "second": "ضعیف"
+      readings:
+        "first": "zan"
+        "second": "zaʿif"
+      ipas:
+        "first": "zæn"
+        "second": "zæˈʔif"
+    - lemma: "ز ظ"
+      key: "z-za"
+      reading: "za za"
+      ipa: "zæ zæ"
+      forms:
+        "first": "زن"
+        "second": "ظرف"
+      readings:
+        "first": "zan"
+        "second": "zarf"
+      ipas:
+        "first": "zæn"
+        "second": "zæɾf"
+    - lemma: "ت ط"
+      key: "t-ta"
+      reading: "ta ta"
+      ipa: "tæ tæ"
+      forms:
+        "first": "تو"
+        "second": "طلا"
+      readings:
+        "first": "to"
+        "second": "talâ"
+      ipas:
+        "first": "to"
+        "second": "tæˈlɒː"
+    - lemma: "ج ژ"
+      key: "j-zh"
+      reading: "ja ža"
+      ipa: "dʒæ ʒæ"
+      forms:
+        "first": "اینجا"
+        "second": "ژاکت"
+      readings:
+        "first": "injâ"
+        "second": "žâket"
+      ipas:
+        "first": "inˈdʒɒː"
+        "second": "ʒɒːˈket"
+    - lemma: "چ ش"
+      key: "ch-sh"
+      reading: "ča ša"
+      ipa: "tʃæ ʃæ"
+      forms:
+        "first": "چای"
+        "second": "شب"
+      readings:
+        "first": "čây"
+        "second": "šab"
+      ipas:
+        "first": "tʃɒːj"
+        "second": "ʃæb"
+    - lemma: "ع ا"
+      key: "eyn-alef"
+      reading: "a' â"
+      ipa: "æʔ ɒː"
+      forms:
+        "first": "عکس"
+        "second": "اسم"
+      readings:
+        "first": "ʿaks"
+        "second": "esm"
+      ipas:
+        "first": "æks"
+        "second": "esm"
+    - lemma: "و"
+      key: "vav-silent"
+      reading: "va"
+      ipa: "væ"
+      forms:
+        "first": "خواب"
+        "second": "خوب"
+      readings:
+        "first": "xâb"
+        "second": "xub"
+      ipas:
+        "first": "xɒːb"
+        "second": "xub"

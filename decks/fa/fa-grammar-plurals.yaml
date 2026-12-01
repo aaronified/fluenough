@@ -1,0 +1,159 @@
+# Unit 21 grammar topic plurals. Sources read: en.wikipedia.org 'Persian grammar' (the plural suffixes -hâ and -ân; -ân for people and some animates, in more formal writing) and en.wiktionary.org 'Appendix:Persian grammar'. Every noun is a word of the first-words deck. The suffix -hâ is written joined after letters that join to the next letter only with the half-space (U+200C) in standard spelling, and directly after ا د ذ ر ز ژ و.
+schema: 1
+id: "fa-grammar-plurals"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["singular", "plural-ha", "plural-an"]
+  entries:
+    - lemma: "بچه"
+      key: "bacche"
+      reading: "bačče"
+      ipa: "bætʃˈtʃe"
+      forms:
+        "singular": "بچه"
+        "plural-ha": "بچه‌ها"
+        "plural-an": null
+      readings:
+        "singular": "bačče"
+        "plural-ha": "bačče-hâ"
+      ipas:
+        "singular": "bætʃˈtʃe"
+        "plural-ha": "bætʃtʃeˈhɒː"
+    - lemma: "مرد"
+      key: "mard"
+      reading: "mard"
+      ipa: "mæɾd"
+      forms:
+        "singular": "مرد"
+        "plural-ha": "مردها"
+        "plural-an": "مردان"
+      readings:
+        "singular": "mard"
+        "plural-ha": "mard-hâ"
+        "plural-an": "mardân"
+      ipas:
+        "singular": "mæɾd"
+        "plural-ha": "mæɾdˈhɒː"
+        "plural-an": "mæɾˈdɒːn"
+    - lemma: "زن"
+      key: "zan"
+      reading: "zan"
+      ipa: "zæn"
+      forms:
+        "singular": "زن"
+        "plural-ha": "زن‌ها"
+        "plural-an": "زنان"
+      readings:
+        "singular": "zan"
+        "plural-ha": "zan-hâ"
+        "plural-an": "zanân"
+      ipas:
+        "singular": "zæn"
+        "plural-ha": "zænˈhɒː"
+        "plural-an": "zæˈnɒːn"
+    - lemma: "مادر"
+      key: "madar"
+      reading: "mâdar"
+      ipa: "mɒːˈdæɾ"
+      forms:
+        "singular": "مادر"
+        "plural-ha": "مادرها"
+        "plural-an": "مادران"
+      readings:
+        "singular": "mâdar"
+        "plural-ha": "mâdar-hâ"
+        "plural-an": "mâdarân"
+      ipas:
+        "singular": "mɒːˈdæɾ"
+        "plural-ha": "mɒːdæɾˈhɒː"
+        "plural-an": "mɒːdæˈɾɒːn"
+    - lemma: "پدر"
+      key: "pedar"
+      reading: "pedar"
+      ipa: "peˈdæɾ"
+      forms:
+        "singular": "پدر"
+        "plural-ha": "پدرها"
+        "plural-an": "پدران"
+      readings:
+        "singular": "pedar"
+        "plural-ha": "pedar-hâ"
+        "plural-an": "pedarân"
+      ipas:
+        "singular": "peˈdæɾ"
+        "plural-ha": "pedæɾˈhɒː"
+        "plural-an": "pedæˈɾɒːn"
+    - lemma: "خانه"
+      key: "khane"
+      reading: "xâne"
+      ipa: "xɒːˈne"
+      forms:
+        "singular": "خانه"
+        "plural-ha": "خانه‌ها"
+        "plural-an": null
+      readings:
+        "singular": "xâne"
+        "plural-ha": "xâne-hâ"
+      ipas:
+        "singular": "xɒːˈne"
+        "plural-ha": "xɒːneˈhɒː"
+    - lemma: "چای"
+      key: "chay"
+      reading: "čây"
+      ipa: "tʃɒːj"
+      forms:
+        "singular": "چای"
+        "plural-ha": "چای‌ها"
+        "plural-an": null
+      readings:
+        "singular": "čây"
+        "plural-ha": "čây-hâ"
+      ipas:
+        "singular": "tʃɒːj"
+        "plural-ha": "tʃɒːjˈhɒː"
+    - lemma: "نان"
+      key: "nan"
+      reading: "nân"
+      ipa: "nɒːn"
+      forms:
+        "singular": "نان"
+        "plural-ha": "نان‌ها"
+        "plural-an": null
+      readings:
+        "singular": "nân"
+        "plural-ha": "nân-hâ"
+      ipas:
+        "singular": "nɒːn"
+        "plural-ha": "nɒːnˈhɒː"
+    - lemma: "آب"
+      key: "ab"
+      reading: "âb"
+      ipa: "ɒːb"
+      forms:
+        "singular": "آب"
+        "plural-ha": "آب‌ها"
+        "plural-an": null
+      readings:
+        "singular": "âb"
+        "plural-ha": "âb-hâ"
+      ipas:
+        "singular": "ɒːb"
+        "plural-ha": "ɒːbˈhɒː"
+    - lemma: "نام"
+      key: "nam"
+      reading: "nâm"
+      ipa: "nɒːm"
+      forms:
+        "singular": "نام"
+        "plural-ha": "نام‌ها"
+        "plural-an": null
+      readings:
+        "singular": "nâm"
+        "plural-ha": "nâm-hâ"
+      ipas:
+        "singular": "nɒːm"
+        "plural-ha": "nɒːmˈhɒː"

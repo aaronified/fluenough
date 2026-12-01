@@ -1,0 +1,245 @@
+# Unit 2 of the Persian A1 path (fa-sound-differences). 19 words for the sounds Persian spells or says differently from English: ق غ (q), ژ (ž), ع (a catch in the throat), the letters said alike (ث ص as s, ذ ض ظ as z, ط as t), the silent و in خواب, and the short a against the long â (کر کار, تر تار, خر خار, نم نام). Sources read: en.wikipedia.org 'Persian phonology' and each word's own en.wiktionary.org entry (sense, part of speech: checked against the kaikki dump). Readings are Latin letters with every vowel written (a æ, â ɒː, e, i, o, u); the ipa of every card and example comes from tools/transcribe.py (the fa engine, read from the reading), never by hand. Examples use only words of the first-words deck and the phrasebook, or words of this unit.
+schema: 1
+id: "fa-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-0400"
+    target: "قلم"
+    reading: "qalam"
+    ipa: "ɢæˈlæm"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "قلم اینجا است.", reading: "qalam injâ ast.", ipa: "ɢæˈlæm inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "قلم کوچک است.", reading: "qalam kuček ast.", ipa: "ɢæˈlæm kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0401"
+    target: "غذا"
+    reading: "qazâ"
+    ipa: "ɢæˈzɒː"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B0%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "غذا خوب است.", reading: "qazâ xub ast.", ipa: "ɢæˈzɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "غذا اینجا است.", reading: "qazâ injâ ast.", ipa: "ɢæˈzɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0402"
+    target: "ژاکت"
+    reading: "žâket"
+    ipa: "ʒɒːˈket"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%98%D8%A7%DA%A9%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "ژاکت اینجا است.", reading: "žâket injâ ast.", ipa: "ʒɒːˈket inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ژاکت بزرگ است.", reading: "žâket bozorg ast.", ipa: "ʒɒːˈket boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0403"
+    target: "عکس"
+    reading: "aks"
+    ipa: "æks"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%DA%A9%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "عکس خوب است.", reading: "aks xub ast.", ipa: "æks xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عکس آنجا است.", reading: "aks ânjâ ast.", ipa: "æks ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0404"
+    target: "ثانیه"
+    reading: "sâniye"
+    ipa: "sɒːniˈje"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D8%A7%D9%86%DB%8C%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک ثانیه، لطفا.", reading: "yek sâniye, lotfan.", ipa: "jek sɒːniˈje lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "سه ثانیه، لطفا.", reading: "se sâniye, lotfan.", ipa: "se sɒːniˈje lotˈfæn", bases: [{ word: "سه", ref: "fa-0110" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-0405"
+    target: "صدا"
+    reading: "sedâ"
+    ipa: "seˈdɒː"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AF%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "صدا خوب است.", reading: "sedâ xub ast.", ipa: "seˈdɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "صدا آنجا است.", reading: "sedâ ânjâ ast.", ipa: "seˈdɒː ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0406"
+    target: "ذرت"
+    reading: "zorrat"
+    ipa: "zoɾˈɾæt"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D8%B1%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "ذرت اینجا است.", reading: "zorrat injâ ast.", ipa: "zoɾˈɾæt inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ذرت خوب است.", reading: "zorrat xub ast.", ipa: "zoɾˈɾæt xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0407"
+    target: "ظرف"
+    reading: "zarf"
+    ipa: "zæɾf"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B8%D8%B1%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "ظرف اینجا است.", reading: "zarf injâ ast.", ipa: "zæɾf inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ظرف کوچک است.", reading: "zarf kuček ast.", ipa: "zæɾf kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0408"
+    target: "ضعیف"
+    reading: "zaʿif"
+    ipa: "zæˈʔif"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B6%D8%B9%DB%8C%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "او ضعیف است.", reading: "u zaʿif ast.", ipa: "u zæˈʔif æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بچه ضعیف است.", reading: "bačče zaʿif ast.", ipa: "bætʃˈtʃe zæˈʔif æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0409"
+    target: "طلا"
+    reading: "talâ"
+    ipa: "tæˈlɒː"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "طلا خوب است.", reading: "talâ xub ast.", ipa: "tæˈlɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "طلا اینجا است.", reading: "talâ injâ ast.", ipa: "tæˈlɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0410"
+    target: "خواب"
+    reading: "xâb"
+    ipa: "xɒːb"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "بچه خواب است.", reading: "bačče xâb ast.", ipa: "bætʃˈtʃe xɒːb æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "او خواب است.", reading: "u xâb ast.", ipa: "u xɒːb æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0411"
+    target: "وقت"
+    reading: "vaqt"
+    ipa: "væɢt"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D9%82%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "وقت تو خوب است؟", reading: "vaqt-e to xub ast?", ipa: "ˈvæɢte to xub æst", bases: [{ word: "تو", ref: "fa-0104" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت من خوب است.", reading: "vaqt-e man xub ast.", ipa: "ˈvæɢte mæn xub æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0412"
+    target: "کار"
+    reading: "kâr"
+    ipa: "kɒːɾ"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1" }
+      - { id: "pair", kind: "pair", ref: "fa-0413", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "کار خوب است.", reading: "kâr xub ast.", ipa: "kɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کار اینجا است.", reading: "kâr injâ ast.", ipa: "kɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0413"
+    target: "کر"
+    reading: "kar"
+    ipa: "kæɾ"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%B1" }
+      - { id: "pair", kind: "pair", ref: "fa-0412", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "مرد کر است.", reading: "mard kar ast.", ipa: "mæɾd kæɾ æst", bases: [{ word: "مرد", ref: "fa-0116" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بچه کر است.", reading: "bačče kar ast.", ipa: "bætʃˈtʃe kæɾ æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0414"
+    target: "تار"
+    reading: "târ"
+    ipa: "tɒːɾ"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B1" }
+      - { id: "pair", kind: "pair", ref: "fa-0415", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "تار کوچک است.", reading: "târ kuček ast.", ipa: "tɒːɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تار اینجا است.", reading: "târ injâ ast.", ipa: "tɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0415"
+    target: "تر"
+    reading: "tar"
+    ipa: "tæɾ"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B1" }
+      - { id: "pair", kind: "pair", ref: "fa-0414", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "نان تر است.", reading: "nân tar ast.", ipa: "nɒːn tæɾ æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خانه تر است.", reading: "xâne tar ast.", ipa: "xɒːˈne tæɾ æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0416"
+    target: "خار"
+    reading: "xâr"
+    ipa: "xɒːɾ"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D8%B1" }
+      - { id: "pair", kind: "pair", ref: "fa-0417", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "خار اینجا است.", reading: "xâr injâ ast.", ipa: "xɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خار کوچک است.", reading: "xâr kuček ast.", ipa: "xɒːɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0417"
+    target: "خر"
+    reading: "xar"
+    ipa: "xæɾ"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1" }
+      - { id: "pair", kind: "pair", ref: "fa-0416", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "خر اینجا است.", reading: "xar injâ ast.", ipa: "xæɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خر بزرگ است.", reading: "xar bozorg ast.", ipa: "xæɾ boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-0418"
+    target: "نم"
+    reading: "nam"
+    ipa: "næm"
+    pos: "noun"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%85" }
+      - { id: "pair", kind: "pair", ref: "fa-0122", source: "https://en.wikipedia.org/wiki/Persian_phonology" }
+    bases: "self"
+    examples:
+      - { target: "نم اینجا است.", reading: "nam injâ ast.", ipa: "næm inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نم آنجا است.", reading: "nam ânjâ ast.", ipa: "næm ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }

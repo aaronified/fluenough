@@ -1,0 +1,610 @@
+# Unit fa-places of the Persian A1 path (worker fa-E). 50 words for places. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry or its own Wiktionary page.
+schema: 1
+id: "fa-places"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2700"
+    target: "روستا"
+    reading: "rustâ"
+    ipa: "ɾusˈtɒː"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B3%D8%AA%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "روستا اینجا است.", reading: "rustâ injâ ast.", ipa: "ɾusˈtɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "روستا خوب است.", reading: "rustâ xub ast.", ipa: "ɾusˈtɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2701"
+    target: "بیمارستان"
+    reading: "bimârestân"
+    ipa: "bimɒːɾesˈtɒːn"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "بیمارستان آنجا است.", reading: "bimârestân ânjâ ast.", ipa: "bimɒːɾesˈtɒːn ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بیمارستان کوچک است.", reading: "bimârestân kuček ast.", ipa: "bimɒːɾesˈtɒːn kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2702"
+    target: "داروخانه"
+    reading: "dâruxâne"
+    ipa: "dɒːɾuxɒːˈne"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%B1%D9%88%D8%AE%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "داروخانه اینجا است.", reading: "dâruxâne injâ ast.", ipa: "dɒːɾuxɒːˈne inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "داروخانه بزرگ است.", reading: "dâruxâne bozorg ast.", ipa: "dɒːɾuxɒːˈne boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2703"
+    target: "بانک"
+    reading: "bânk"
+    ipa: "bɒːnk"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%86%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "بانک آنجا است.", reading: "bânk ânjâ ast.", ipa: "bɒːnk ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بانک کجا است؟", reading: "bânk kojâ ast?", ipa: "bɒːnk koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2704"
+    target: "کتابخانه"
+    reading: "ketâbxâne"
+    ipa: "ketɒːbxɒːˈne"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "کتابخانه اینجا است.", reading: "ketâbxâne injâ ast.", ipa: "ketɒːbxɒːˈne inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کتابخانه، لطفا.", reading: "yek ketâbxâne, lotfan.", ipa: "jek ketɒːbxɒːˈne lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2705"
+    target: "موزه"
+    reading: "muze"
+    ipa: "muˈze"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B2%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "موزه آنجا است.", reading: "muze ânjâ ast.", ipa: "muˈze ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "موزه خوب است.", reading: "muze xub ast.", ipa: "muˈze xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2706"
+    target: "مسجد"
+    reading: "masjed"
+    ipa: "mæsˈdʒed"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "مسجد اینجا است.", reading: "masjed injâ ast.", ipa: "mæsˈdʒed inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مسجد کوچک است.", reading: "masjed kuček ast.", ipa: "mæsˈdʒed kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2707"
+    target: "کلیسا"
+    reading: "kelisâ"
+    ipa: "keliˈsɒː"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DB%8C%D8%B3%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "کلیسا آنجا است.", reading: "kelisâ ânjâ ast.", ipa: "keliˈsɒː ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کلیسا بزرگ است.", reading: "kelisâ bozorg ast.", ipa: "keliˈsɒː boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2708"
+    target: "پارک"
+    reading: "pârk"
+    ipa: "pɒːɾk"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "پارک اینجا است.", reading: "pârk injâ ast.", ipa: "pɒːɾk inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پارک کجا است؟", reading: "pârk kojâ ast?", ipa: "pɒːɾk koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2709"
+    target: "ساحل"
+    reading: "sâhel"
+    ipa: "sɒːˈhel"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AD%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "ساحل آنجا است.", reading: "sâhel ânjâ ast.", ipa: "sɒːˈhel ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک ساحل، لطفا.", reading: "yek sâhel, lotfan.", ipa: "jek sɒːˈhel lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2710"
+    target: "دریا"
+    reading: "daryâ"
+    ipa: "dæɾˈjɒː"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%DB%8C%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "دریا اینجا است.", reading: "daryâ injâ ast.", ipa: "dæɾˈjɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دریا خوب است.", reading: "daryâ xub ast.", ipa: "dæɾˈjɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2711"
+    target: "کوه"
+    reading: "kuh"
+    ipa: "kuh"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "کوه آنجا است.", reading: "kuh ânjâ ast.", ipa: "kuh ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کوه کوچک است.", reading: "kuh kuček ast.", ipa: "kuh kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2712"
+    target: "جنگل"
+    reading: "jangal"
+    ipa: "dʒænˈɡæl"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%86%DA%AF%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "جنگل اینجا است.", reading: "jangal injâ ast.", ipa: "dʒænˈɡæl inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جنگل بزرگ است.", reading: "jangal bozorg ast.", ipa: "dʒænˈɡæl boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2713"
+    target: "رودخانه"
+    reading: "rudxâne"
+    ipa: "ɾudxɒːˈne"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%AF%D8%AE%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "رودخانه آنجا است.", reading: "rudxâne ânjâ ast.", ipa: "ɾudxɒːˈne ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "رودخانه کجا است؟", reading: "rudxâne kojâ ast?", ipa: "ɾudxɒːˈne koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2714"
+    target: "دریاچه"
+    reading: "daryâče"
+    ipa: "dæɾjɒːˈtʃe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%DB%8C%D8%A7%DA%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "دریاچه اینجا است.", reading: "daryâče injâ ast.", ipa: "dæɾjɒːˈtʃe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک دریاچه، لطفا.", reading: "yek daryâče, lotfan.", ipa: "jek dæɾjɒːˈtʃe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2715"
+    target: "باغ"
+    reading: "bâq"
+    ipa: "bɒːɢ"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%BA" }
+    bases: "self"
+    examples:
+      - { target: "باغ آنجا است.", reading: "bâq ânjâ ast.", ipa: "bɒːɢ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "باغ خوب است.", reading: "bâq xub ast.", ipa: "bɒːɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2716"
+    target: "پارکینگ"
+    reading: "pârking"
+    ipa: "pɒːɾˈkinɡ"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%DA%A9%DB%8C%D9%86%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "پارکینگ اینجا است.", reading: "pârking injâ ast.", ipa: "pɒːɾˈkinɡ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پارکینگ کوچک است.", reading: "pârking kuček ast.", ipa: "pɒːɾˈkinɡ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2717"
+    target: "هتل"
+    reading: "hotel"
+    ipa: "hoˈtel"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%AA%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هتل آنجا است.", reading: "hotel ânjâ ast.", ipa: "hoˈtel ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "هتل بزرگ است.", reading: "hotel bozorg ast.", ipa: "hoˈtel boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2718"
+    target: "رستوران"
+    reading: "restorân"
+    ipa: "ɾestoˈɾɒːn"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "رستوران اینجا است.", reading: "restorân injâ ast.", ipa: "ɾestoˈɾɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "رستوران کجا است؟", reading: "restorân kojâ ast?", ipa: "ɾestoˈɾɒːn koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2719"
+    target: "کافه"
+    reading: "kâfe"
+    ipa: "kɒːˈfe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%81%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "کافه آنجا است.", reading: "kâfe ânjâ ast.", ipa: "kɒːˈfe ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کافه، لطفا.", reading: "yek kâfe, lotfan.", ipa: "jek kɒːˈfe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2720"
+    target: "سینما"
+    reading: "sinamâ"
+    ipa: "sinæˈmɒː"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%D9%86%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "سینما اینجا است.", reading: "sinamâ injâ ast.", ipa: "sinæˈmɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سینما خوب است.", reading: "sinamâ xub ast.", ipa: "sinæˈmɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2721"
+    target: "تئاتر"
+    reading: "te'âtr"
+    ipa: "teˈʔɒːtɾ"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "تئاتر آنجا است.", reading: "te'âtr ânjâ ast.", ipa: "teˈʔɒːtɾ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تئاتر کوچک است.", reading: "te'âtr kuček ast.", ipa: "teˈʔɒːtɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2722"
+    target: "دانشگاه"
+    reading: "dânešgâh"
+    ipa: "dɒːneʃˈɡɒːh"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "دانشگاه اینجا است.", reading: "dânešgâh injâ ast.", ipa: "dɒːneʃˈɡɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دانشگاه بزرگ است.", reading: "dânešgâh bozorg ast.", ipa: "dɒːneʃˈɡɒːh boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2723"
+    target: "مدرسه"
+    reading: "madrese"
+    ipa: "mædɾeˈse"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%B1%D8%B3%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "مدرسه آنجا است.", reading: "madrese ânjâ ast.", ipa: "mædɾeˈse ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مدرسه کجا است؟", reading: "madrese kojâ ast?", ipa: "mædɾeˈse koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2724"
+    target: "ورزشگاه"
+    reading: "varzešgâh"
+    ipa: "væɾzeʃˈɡɒːh"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "ورزشگاه اینجا است.", reading: "varzešgâh injâ ast.", ipa: "væɾzeʃˈɡɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک ورزشگاه، لطفا.", reading: "yek varzešgâh, lotfan.", ipa: "jek væɾzeʃˈɡɒːh lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2725"
+    target: "سفارت"
+    reading: "sefârat"
+    ipa: "sefɒːˈɾæt"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%81%D8%A7%D8%B1%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "سفارت آنجا است.", reading: "sefârat ânjâ ast.", ipa: "sefɒːˈɾæt ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سفارت خوب است.", reading: "sefârat xub ast.", ipa: "sefɒːˈɾæt xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2726"
+    target: "بندر"
+    reading: "bandar"
+    ipa: "bænˈdæɾ"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%AF%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "بندر اینجا است.", reading: "bandar injâ ast.", ipa: "bænˈdæɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بندر کوچک است.", reading: "bandar kuček ast.", ipa: "bænˈdæɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2727"
+    target: "جزیره"
+    reading: "jazire"
+    ipa: "dʒæziˈɾe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B2%DB%8C%D8%B1%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "جزیره آنجا است.", reading: "jazire ânjâ ast.", ipa: "dʒæziˈɾe ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جزیره بزرگ است.", reading: "jazire bozorg ast.", ipa: "dʒæziˈɾe boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2728"
+    target: "بیابان"
+    reading: "biyâbân"
+    ipa: "bijɒːˈbɒːn"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%A7%D8%A8%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "بیابان اینجا است.", reading: "biyâbân injâ ast.", ipa: "bijɒːˈbɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بیابان کجا است؟", reading: "biyâbân kojâ ast?", ipa: "bijɒːˈbɒːn koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2729"
+    target: "مزرعه"
+    reading: "mazra'e"
+    ipa: "mæzɾæˈʔe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B2%D8%B1%D8%B9%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "مزرعه آنجا است.", reading: "mazra'e ânjâ ast.", ipa: "mæzɾæˈʔe ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک مزرعه، لطفا.", reading: "yek mazra'e, lotfan.", ipa: "jek mæzɾæˈʔe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2730"
+    target: "آرامگاه"
+    reading: "ârâmgâh"
+    ipa: "ɒːɾɒːmˈɡɒːh"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "آرامگاه اینجا است.", reading: "ârâmgâh injâ ast.", ipa: "ɒːɾɒːmˈɡɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آرامگاه خوب است.", reading: "ârâmgâh xub ast.", ipa: "ɒːɾɒːmˈɡɒːh xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2731"
+    target: "کاخ"
+    reading: "kâx"
+    ipa: "kɒːx"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "کاخ آنجا است.", reading: "kâx ânjâ ast.", ipa: "kɒːx ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کاخ کوچک است.", reading: "kâx kuček ast.", ipa: "kɒːx kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2732"
+    target: "قلعه"
+    reading: "qal'e"
+    ipa: "ɢælˈʔe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D8%B9%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "قلعه اینجا است.", reading: "qal'e injâ ast.", ipa: "ɢælˈʔe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "قلعه بزرگ است.", reading: "qal'e bozorg ast.", ipa: "ɢælˈʔe boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2733"
+    target: "منطقه"
+    reading: "mantaqe"
+    ipa: "mæntæˈɢe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%B7%D9%82%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "منطقه آنجا است.", reading: "mantaqe ânjâ ast.", ipa: "mæntæˈɢe ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "منطقه کجا است؟", reading: "mantaqe kojâ ast?", ipa: "mæntæˈɢe koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2734"
+    target: "ساختمان"
+    reading: "sâxtemân"
+    ipa: "sɒːxteˈmɒːn"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "ساختمان اینجا است.", reading: "sâxtemân injâ ast.", ipa: "sɒːxteˈmɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک ساختمان، لطفا.", reading: "yek sâxtemân, lotfan.", ipa: "jek sɒːxteˈmɒːn lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2735"
+    target: "طبقه"
+    reading: "tabaqe"
+    ipa: "tæbæˈɢe"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A8%D9%82%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "طبقه آنجا است.", reading: "tabaqe ânjâ ast.", ipa: "tæbæˈɢe ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "طبقه خوب است.", reading: "tabaqe xub ast.", ipa: "tæbæˈɢe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2736"
+    target: "برج"
+    reading: "borj"
+    ipa: "boɾdʒ"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "برج اینجا است.", reading: "borj injâ ast.", ipa: "boɾdʒ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "برج کوچک است.", reading: "borj kuček ast.", ipa: "boɾdʒ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2737"
+    target: "آپارتمان"
+    reading: "âpârtemân"
+    ipa: "ɒːpɒːɾteˈmɒːn"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "آپارتمان آنجا است.", reading: "âpârtemân ânjâ ast.", ipa: "ɒːpɒːɾteˈmɒːn ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آپارتمان بزرگ است.", reading: "âpârtemân bozorg ast.", ipa: "ɒːpɒːɾteˈmɒːn boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2738"
+    target: "پایتخت"
+    reading: "pâytaxt"
+    ipa: "pɒːjˈtæxt"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "پایتخت اینجا است.", reading: "pâytaxt injâ ast.", ipa: "pɒːjˈtæxt inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پایتخت کجا است؟", reading: "pâytaxt kojâ ast?", ipa: "pɒːjˈtæxt koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2739"
+    target: "مرکز"
+    reading: "markaz"
+    ipa: "mæɾˈkæz"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%DA%A9%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "مرکز آنجا است.", reading: "markaz ânjâ ast.", ipa: "mæɾˈkæz ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک مرکز، لطفا.", reading: "yek markaz, lotfan.", ipa: "jek mæɾˈkæz lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2740"
+    target: "تونل"
+    reading: "tunel"
+    ipa: "tuˈnel"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D9%86%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "تونل اینجا است.", reading: "tunel injâ ast.", ipa: "tuˈnel inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تونل خوب است.", reading: "tunel xub ast.", ipa: "tuˈnel xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2741"
+    target: "استخر"
+    reading: "estaxr"
+    ipa: "esˈtæxɾ"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "استخر آنجا است.", reading: "estaxr ânjâ ast.", ipa: "esˈtæxɾ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "استخر کوچک است.", reading: "estaxr kuček ast.", ipa: "esˈtæxɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2742"
+    target: "باشگاه"
+    reading: "bâšgâh"
+    ipa: "bɒːʃˈɡɒːh"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "باشگاه اینجا است.", reading: "bâšgâh injâ ast.", ipa: "bɒːʃˈɡɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "باشگاه بزرگ است.", reading: "bâšgâh bozorg ast.", ipa: "bɒːʃˈɡɒːh boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2743"
+    target: "گالری"
+    reading: "gâleri"
+    ipa: "ɡɒːleˈɾi"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%D9%84%D8%B1%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "گالری آنجا است.", reading: "gâleri ânjâ ast.", ipa: "ɡɒːleˈɾi ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گالری کجا است؟", reading: "gâleri kojâ ast?", ipa: "ɡɒːleˈɾi koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2744"
+    target: "کلانتری"
+    reading: "kalântari"
+    ipa: "kælɒːntæˈɾi"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%A7%D9%86%D8%AA%D8%B1%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "کلانتری اینجا است.", reading: "kalântari injâ ast.", ipa: "kælɒːntæˈɾi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کلانتری، لطفا.", reading: "yek kalântari, lotfan.", ipa: "jek kælɒːntæˈɾi lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2745"
+    target: "آتشنشانی"
+    reading: "âtašnešâni"
+    ipa: "ɒːtæʃneʃɒːˈni"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%AA%D8%B4%D9%86%D8%B4%D8%A7%D9%86%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "آتشنشانی آنجا است.", reading: "âtašnešâni ânjâ ast.", ipa: "ɒːtæʃneʃɒːˈni ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آتشنشانی خوب است.", reading: "âtašnešâni xub ast.", ipa: "ɒːtæʃneʃɒːˈni xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2746"
+    target: "اورژانس"
+    reading: "uržâns"
+    ipa: "uɾˈʒɒːns"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%DA%98%D8%A7%D9%86%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "اورژانس اینجا است.", reading: "uržâns injâ ast.", ipa: "uɾˈʒɒːns inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اورژانس کوچک است.", reading: "uržâns kuček ast.", ipa: "uɾˈʒɒːns kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2747"
+    target: "آژانس"
+    reading: "âžâns"
+    ipa: "ɒːˈʒɒːns"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%DA%98%D8%A7%D9%86%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "آژانس آنجا است.", reading: "âžâns ânjâ ast.", ipa: "ɒːˈʒɒːns ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آژانس بزرگ است.", reading: "âžâns bozorg ast.", ipa: "ɒːˈʒɒːns boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2748"
+    target: "دانشکده"
+    reading: "dâneškade"
+    ipa: "dɒːneʃkæˈde"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%DA%A9%D8%AF%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "دانشکده اینجا است.", reading: "dâneškade injâ ast.", ipa: "dɒːneʃkæˈde inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دانشکده کجا است؟", reading: "dâneškade kojâ ast?", ipa: "dɒːneʃkæˈde koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2749"
+    target: "کتابفروشی"
+    reading: "ketâbforuši"
+    ipa: "ketɒːbfoɾuˈʃi"
+    pos: "noun"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D8%A7%D8%A8%D9%81%D8%B1%D9%88%D8%B4%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "کتابفروشی آنجا است.", reading: "ketâbforuši ânjâ ast.", ipa: "ketɒːbfoɾuˈʃi ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کتابفروشی، لطفا.", reading: "yek ketâbforuši, lotfan.", ipa: "jek ketɒːbfoɾuˈʃi lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }

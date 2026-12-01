@@ -1,0 +1,173 @@
+schema: 1
+id: "fa-en-questions"
+kind: "layer"
+core: "fa-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Persian questions"
+license: "CC-BY-SA-4.0"
+description: "Question words and question markers: why, how, how much, which, what, or, and a few words about questions and answers. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "fa-1300":
+    native: "why"
+    notes:
+      "n1": "Why goes at the start of the question, before the word it asks about: چرا نان خوب است؟ (čerâ nân xub ast?), why is the bread good?"
+    examples:
+      "چرا خانه کوچک است؟":
+        native: "Why is the house small?"
+        bases:
+          "است": "is"
+      "چرا نان خوب است؟":
+        native: "Why is the bread good?"
+        bases:
+          "است": "is"
+  "fa-1301":
+    native: "how; how is"
+    notes:
+      "n1": "چطور (četor) is the everyday form of چه طور (če tor), how. It also means how about: چای چطور؟ (čây četor?), how about tea?"
+    examples:
+      "خانه چطور است؟":
+        native: "How is the house?"
+        bases:
+          "است": "is"
+      "چای چطور؟":
+        native: "How about tea?"
+  "fa-1302":
+    native: "how many; how much"
+    notes:
+      "n1": "A noun after چند (čand) stays singular: چند بچه (čand bačče), how many children, as after any number."
+    examples:
+      "چند بچه است؟":
+        native: "How many children are there?"
+        bases:
+          "است": "is"
+      "چند ثانیه است؟":
+        native: "How many seconds is it?"
+        bases:
+          "است": "is"
+  "fa-1303":
+    native: "how much; how"
+    notes:
+      "n1": "چقدر (čeqadr) asks the degree or the amount. It comes before an adjective: چقدر بزرگ؟ (čeqadr bozorg?), how big?"
+    examples:
+      "چقدر است؟":
+        native: "How much is it?"
+        bases:
+          "است": "is"
+      "خانه چقدر بزرگ است؟":
+        native: "How big is the house?"
+        bases:
+          "است": "is"
+  "fa-1304":
+    native: "which"
+    notes:
+      "n1": "کدام (kodâm) asks which one: کدام خانه؟ (kodâm xâne?), which house? Dictionaries list it as a determiner too."
+    examples:
+      "کدام خانه است؟":
+        native: "Which house is it?"
+        bases:
+          "است": "is"
+      "کدام بزرگ است؟":
+        native: "Which one is big?"
+        bases:
+          "است": "is"
+  "fa-1305":
+    native: "what (informal)"
+    notes:
+      "n1": "چی (či) is the everyday form of چه (če), what, which you hear in speech."
+    examples:
+      "چی است؟":
+        native: "What is it?"
+        bases:
+          "است": "is"
+      "نام تو چی است؟":
+        native: "What is your name?"
+        bases:
+          "است": "is"
+  "fa-1306":
+    native: "question marker for yes or no"
+    notes:
+      "n1": "آیا (âyâ) opens a yes-or-no question in writing: آیا خوب است؟ (âyâ xub ast?), is it good? In speech the rising voice does the same work."
+    examples:
+      "آیا خانه خوب است؟":
+        native: "Is the house good?"
+        bases:
+          "است": "is"
+      "آیا غذا اینجا است؟":
+        native: "Is the food here?"
+        bases:
+          "است": "is"
+  "fa-1307":
+    native: "or"
+    notes:
+      "n1": "یا (yâ) or sits between the two choices: نان یا چای؟ (nân yâ čây?), bread or tea?"
+    examples:
+      "چای یا آب؟":
+        native: "Tea or water?"
+      "نان یا چای؟":
+        native: "Bread or tea?"
+  "fa-1308":
+    native: "question"
+    notes:
+      "n1": "سؤال (so'âl) question has the plural سؤالها (so'âl-hâ), questions. Persian also uses the Arabic plural سؤالات (so'âlât)."
+    examples:
+      "سؤال خوب است.":
+        native: "The question is good."
+        bases:
+          "است": "is"
+      "سؤال اینجا است.":
+        native: "The question is here."
+        bases:
+          "است": "is"
+  "fa-1309":
+    native: "answer"
+    notes:
+      "n1": "جواب (javâb) answer has the plural جوابها (javâb-hâ), answers."
+    examples:
+      "جواب خوب است.":
+        native: "The answer is good."
+        bases:
+          "است": "is"
+      "جواب اینجا است.":
+        native: "The answer is here."
+        bases:
+          "است": "is"
+  "fa-1310":
+    native: "meaning"
+    notes:
+      "n1": "معنی (ma'ni) meaning has the plural معانی (ma'âni), meanings, an Arabic plural."
+    examples:
+      "معنی خوب است.":
+        native: "The meaning is good."
+        bases:
+          "است": "is"
+      "معنی اینجا است.":
+        native: "The meaning is here."
+        bases:
+          "است": "is"
+  "fa-1311":
+    native: "mistake"
+    notes:
+      "n1": "اشتباه (eštebâh) mistake has the plurals اشتباه‌ها (eštebâh-hâ) and اشتباهات (eštebâhât)."
+    examples:
+      "اشتباه اینجا است.":
+        native: "The mistake is here."
+        bases:
+          "است": "is"
+      "اشتباه کوچک است.":
+        native: "The mistake is small."
+        bases:
+          "است": "is"
+  "fa-1312":
+    native: "correct; right"
+    notes:
+      "n1": "درست (dorost) is correct or right. درست است (dorost ast) means that is right."
+    examples:
+      "درست است.":
+        native: "That is right."
+        bases:
+          "است": "is"
+      "کار درست است.":
+        native: "The work is right."
+        bases:
+          "است": "is"

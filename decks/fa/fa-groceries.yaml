@@ -1,0 +1,238 @@
+# Unit fa-groceries of the Persian A1 path (worker fa-D). 19 words for groceries, shops and paying. Taken from the Wiktionary entries of each word (kaikki.org dump, English Wiktionary, CC BY-SA); words with no matching sense in the dump are left out and queued. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry.
+schema: 1
+id: "fa-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2350"
+    target: "خرید"
+    reading: "xarid"
+    ipa: "xæˈɾid"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%DB%8C%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "خرید خوب است.", reading: "xarid xub ast.", ipa: "xæˈɾid xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خرید من اینجا است.", reading: "xarid-e man injâ ast.", ipa: "xæˈɾide mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2351"
+    target: "سوپرمارکت"
+    reading: "supermârket"
+    ipa: "supeɾmɒːɾˈket"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%BE%D8%B1%D9%85%D8%A7%D8%B1%DA%A9%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "سوپرمارکت اینجا است.", reading: "supermârket injâ ast.", ipa: "supeɾmɒːɾˈket inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سوپرمارکت خوب است.", reading: "supermârket xub ast.", ipa: "supeɾmɒːɾˈket xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2352"
+    target: "لبنیات"
+    reading: "labaniyât"
+    ipa: "læbæniˈjɒːt"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%A8%D9%86%DB%8C%D8%A7%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "لبنیات خوب است.", reading: "labaniyât xub ast.", ipa: "læbæniˈjɒːt xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "لبنیات آنجا است.", reading: "labaniyât ânjâ ast.", ipa: "læbæniˈjɒːt ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2353"
+    target: "سبد"
+    reading: "sabad"
+    ipa: "sæˈbæd"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A8%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "سبد اینجا است.", reading: "sabad injâ ast.", ipa: "sæˈbæd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سبد من اینجا است.", reading: "sabad-e man injâ ast.", ipa: "sæˈbæde mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2354"
+    target: "قیمت"
+    reading: "qimat"
+    ipa: "ɢiˈmæt"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%DB%8C%D9%85%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "قیمت خوب است.", reading: "qimat xub ast.", ipa: "ɢiˈmæt xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "قیمت کجا است؟", reading: "qimat kojâ ast?", ipa: "ɢiˈmæt koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2355"
+    target: "ارزان"
+    reading: "arzân"
+    ipa: "æɾˈzɒːn"
+    pos: "adj"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%B2%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "ارزان خوب است.", reading: "arzân xub ast.", ipa: "æɾˈzɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ارزان اینجا است.", reading: "arzân injâ ast.", ipa: "æɾˈzɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2356"
+    target: "گران"
+    reading: "gerân"
+    ipa: "ɡeˈɾɒːn"
+    pos: "adj"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "گران اینجا است.", reading: "gerân injâ ast.", ipa: "ɡeˈɾɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گران آنجا است.", reading: "gerân ânjâ ast.", ipa: "ɡeˈɾɒːn ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2357"
+    target: "کیف"
+    reading: "kif"
+    ipa: "kif"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "کیف من اینجا است.", reading: "kif-e man injâ ast.", ipa: "ˈkife mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کیف، لطفا.", reading: "yek kif, lotfan.", ipa: "jek kif lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2358"
+    target: "رسید"
+    reading: "rasid"
+    ipa: "ɾæˈsid"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B3%DB%8C%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "رسید اینجا است.", reading: "rasid injâ ast.", ipa: "ɾæˈsid inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "رسید خوب است.", reading: "rasid xub ast.", ipa: "ɾæˈsid xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2359"
+    target: "تخفیف"
+    reading: "taxfif"
+    ipa: "tæxˈfif"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D9%81%DB%8C%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "تخفیف خوب است.", reading: "taxfif xub ast.", ipa: "tæxˈfif xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تخفیف اینجا است.", reading: "taxfif injâ ast.", ipa: "tæxˈfif inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2360"
+    target: "فروشگاه"
+    reading: "forušgâh"
+    ipa: "foɾuʃˈɡɒːh"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D9%88%D8%B4%DA%AF%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "فروشگاه اینجا است.", reading: "forušgâh injâ ast.", ipa: "foɾuʃˈɡɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فروشگاه آنجا است.", reading: "forušgâh ânjâ ast.", ipa: "foɾuʃˈɡɒːh ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2361"
+    target: "دکان"
+    reading: "dokkân"
+    ipa: "dokˈkɒːn"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DA%A9%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "دکان اینجا است.", reading: "dokkân injâ ast.", ipa: "dokˈkɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دکان خوب است.", reading: "dokkân xub ast.", ipa: "dokˈkɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2362"
+    target: "کارت"
+    reading: "kârt"
+    ipa: "kɒːɾt"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "کارت خوب است.", reading: "kârt xub ast.", ipa: "kɒːɾt xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کارت من اینجا است.", reading: "kârt-e man injâ ast.", ipa: "ˈkɒːɾte mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2363"
+    target: "پول"
+    reading: "pul"
+    ipa: "pul"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "پول خوب است.", reading: "pul xub ast.", ipa: "pul xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پول من اینجا است.", reading: "pul-e man injâ ast.", ipa: "ˈpule mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2364"
+    target: "نقد"
+    reading: "naqd"
+    ipa: "næɢd"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%82%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "نقد اینجا است.", reading: "naqd injâ ast.", ipa: "næɢd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نقد خوب است.", reading: "naqd xub ast.", ipa: "næɢd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2365"
+    target: "صندوق"
+    reading: "sandoq"
+    ipa: "sænˈdoɢ"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "صندوق اینجا است.", reading: "sandoq injâ ast.", ipa: "sænˈdoɢ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "صندوق آنجا است.", reading: "sandoq ânjâ ast.", ipa: "sænˈdoɢ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2366"
+    target: "قصاب"
+    reading: "qassâb"
+    ipa: "ɢæsˈsɒːb"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B5%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "قصاب اینجا است.", reading: "qassâb injâ ast.", ipa: "ɢæsˈsɒːb inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "قصاب خوب است.", reading: "qassâb xub ast.", ipa: "ɢæsˈsɒːb xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2367"
+    target: "نانوا"
+    reading: "nânvâ"
+    ipa: "nɒːnˈvɒː"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%86%D9%88%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "نانوا اینجا است.", reading: "nânvâ injâ ast.", ipa: "nɒːnˈvɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نانوا خوب است.", reading: "nânvâ xub ast.", ipa: "nɒːnˈvɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2368"
+    target: "بقال"
+    reading: "baqqâl"
+    ipa: "bæɢˈɢɒːl"
+    pos: "noun"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%82%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "بقال اینجا است.", reading: "baqqâl injâ ast.", ipa: "bæɢˈɢɒːl inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بقال آنجا است.", reading: "baqqâl ânjâ ast.", ipa: "bæɢˈɢɒːl ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }

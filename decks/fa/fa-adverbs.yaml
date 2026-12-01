@@ -1,0 +1,550 @@
+# Unit fa-adverbs of the Persian A1 path (worker fa-B). 45 words, from the candidate list of the theme (kaikki.org dump, English Wiktionary, CC BY-SA), checked by sense against each word's own en.wiktionary page in the dump; words with no matching dump sense are left out and queued. Readings are written by hand under the Persian reading contract; ipa comes from the fa engine.
+schema: 1
+id: "fa-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1720"
+    target: "خیلی"
+    reading: "xeyli"
+    ipa: "xejˈli"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%DB%8C%D9%84%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "بچه خیلی کوچک است.", reading: "bačče xeyli kuček ast.", ipa: "bætʃˈtʃe xejˈli kuˈtʃek æst", bases: [{ word: "بچه", ref: "fa-0115" }, { word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "غذا خیلی خوب است.", reading: "qazâ xeyli xub ast.", ipa: "ɢæˈzɒː xejˈli xub æst", bases: [{ word: "غذا", ref: "fa-0401" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1721"
+    target: "زیاد"
+    reading: "ziyâd"
+    ipa: "ziˈjɒːd"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%DB%8C%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "نان زیاد است.", reading: "nân ziyâd ast.", ipa: "nɒːn ziˈjɒːd æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آب زیاد است.", reading: "âb ziyâd ast.", ipa: "ɒːb ziˈjɒːd æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1722"
+    target: "کم"
+    reading: "kam"
+    ipa: "kæm"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "نان کم است.", reading: "nân kam ast.", ipa: "nɒːn kæm æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آب کم است.", reading: "âb kam ast.", ipa: "ɒːb kæm æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1723"
+    target: "کمی"
+    reading: "kami"
+    ipa: "kæˈmi"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%85%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "کمی نان، لطفا.", reading: "kami nân, lotfan.", ipa: "kæˈmi nɒːn lotˈfæn", bases: [{ word: "نان", ref: "fa-0119" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "کمی آب، لطفا.", reading: "kami âb, lotfan.", ipa: "kæˈmi ɒːb lotˈfæn", bases: [{ word: "آب", ref: "fa-0118" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1724"
+    target: "همیشه"
+    reading: "hamiše"
+    ipa: "hæmiˈʃe"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%DB%8C%D8%B4%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "او همیشه اینجا است.", reading: "u hamiše injâ ast.", ipa: "u hæmiˈʃe inˈdʒɒː æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "غذا همیشه خوب است.", reading: "qazâ hamiše xub ast.", ipa: "ɢæˈzɒː hæmiˈʃe xub æst", bases: [{ word: "غذا", ref: "fa-0401" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1725"
+    target: "گاهی"
+    reading: "gâhi"
+    ipa: "ɡɒːˈhi"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%D9%87%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "او گاهی اینجا است.", reading: "u gâhi injâ ast.", ipa: "u ɡɒːˈhi inˈdʒɒː æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گاهی خوب است.", reading: "gâhi xub ast.", ipa: "ɡɒːˈhi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1726"
+    target: "هرگز"
+    reading: "hargez"
+    ipa: "hæɾˈɡez"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B1%DA%AF%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "نه، هرگز.", reading: "na, hargez.", ipa: "næ hæɾˈɡez", bases: [{ word: "نه", ref: "fa-0102" }] }
+      - { target: "نه، هرگز، ممنون.", reading: "na, hargez, mamnun.", ipa: "næ hæɾˈɡez mæmˈnun", bases: [{ word: "نه", ref: "fa-0102" }, { word: "ممنون", ref: "fa-0007" }] }
+  - id: "fa-1727"
+    target: "هنوز"
+    reading: "hanuz"
+    ipa: "hæˈnuz"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%86%D9%88%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "او هنوز اینجا است.", reading: "u hanuz injâ ast.", ipa: "u hæˈnuz inˈdʒɒː æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "هنوز خوب است.", reading: "hanuz xub ast.", ipa: "hæˈnuz xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1728"
+    target: "بعد"
+    reading: "ba'd"
+    ipa: "bæʔd"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "بعد، اینجا است.", reading: "ba'd, injâ ast.", ipa: "bæʔd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بعد، آب است.", reading: "ba'd, âb ast.", ipa: "bæʔd ɒːb æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1729"
+    target: "الان"
+    reading: "alân"
+    ipa: "æˈlɒːn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "الان خوب است.", reading: "alân xub ast.", ipa: "æˈlɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "الان اینجا است.", reading: "alân injâ ast.", ipa: "æˈlɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1730"
+    target: "حالا"
+    reading: "hâlâ"
+    ipa: "hɒːˈlɒː"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%A7%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "حالا خوب است.", reading: "hâlâ xub ast.", ipa: "hɒːˈlɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "حالا آنجا است.", reading: "hâlâ ânjâ ast.", ipa: "hɒːˈlɒː ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1731"
+    target: "امروز"
+    reading: "emruz"
+    ipa: "emˈɾuz"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%B1%D9%88%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "امروز، نه دیروز.", reading: "emruz, na diruz.", ipa: "emˈɾuz næ diˈɾuz", bases: [{ word: "نه", ref: "fa-0102" }, { word: "دیروز", ref: "fa-1732" }] }
+      - { target: "امروز خوب است.", reading: "emruz xub ast.", ipa: "emˈɾuz xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1732"
+    target: "دیروز"
+    reading: "diruz"
+    ipa: "diˈɾuz"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%D8%B1%D9%88%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "دیروز، نه امروز.", reading: "diruz, na emruz.", ipa: "diˈɾuz næ emˈɾuz", bases: [{ word: "نه", ref: "fa-0102" }, { word: "امروز", ref: "fa-1731" }] }
+      - { target: "دیروز، نه فردا.", reading: "diruz, na fardâ.", ipa: "diˈɾuz næ fæɾˈdɒː", bases: [{ word: "نه", ref: "fa-0102" }, { word: "فردا", ref: "fa-1733" }] }
+  - id: "fa-1733"
+    target: "فردا"
+    reading: "fardâ"
+    ipa: "fæɾˈdɒː"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%AF%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "فردا، نه امروز.", reading: "fardâ, na emruz.", ipa: "fæɾˈdɒː næ emˈɾuz", bases: [{ word: "نه", ref: "fa-0102" }, { word: "امروز", ref: "fa-1731" }] }
+      - { target: "فردا خوب است.", reading: "fardâ xub ast.", ipa: "fæɾˈdɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1734"
+    target: "زود"
+    reading: "zud"
+    ipa: "zud"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%88%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "زود است.", reading: "zud ast.", ipa: "zud æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خیلی زود است.", reading: "xeyli zud ast.", ipa: "xejˈli zud æst", bases: [{ word: "خیلی", ref: "fa-1720" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1735"
+    target: "دیر"
+    reading: "dir"
+    ipa: "diɾ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "دیر است.", reading: "dir ast.", ipa: "diɾ æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خیلی دیر است.", reading: "xeyli dir ast.", ipa: "xejˈli diɾ æst", bases: [{ word: "خیلی", ref: "fa-1720" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1736"
+    target: "سریع"
+    reading: "sari'"
+    ipa: "sæˈɾiʔ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DB%8C%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "سریع، لطفا.", reading: "sari', lotfan.", ipa: "sæˈɾiʔ lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "خیلی سریع است.", reading: "xeyli sari' ast.", ipa: "xejˈli sæˈɾiʔ æst", bases: [{ word: "خیلی", ref: "fa-1720" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1737"
+    target: "آهسته"
+    reading: "âheste"
+    ipa: "ɒːhesˈte"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%87%D8%B3%D8%AA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "آهسته، لطفا.", reading: "âheste, lotfan.", ipa: "ɒːhesˈte lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "خیلی آهسته است.", reading: "xeyli âheste ast.", ipa: "xejˈli ɒːhesˈte æst", bases: [{ word: "خیلی", ref: "fa-1720" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1738"
+    target: "بد"
+    reading: "bad"
+    ipa: "bæd"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "خیلی بد است.", reading: "xeyli bad ast.", ipa: "xejˈli bæd æst", bases: [{ word: "خیلی", ref: "fa-1720" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بد است.", reading: "bad ast.", ipa: "bæd æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1739"
+    target: "فقط"
+    reading: "faqat"
+    ipa: "fæˈɢæt"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%82%D8%B7" }
+    bases: "self"
+    examples:
+      - { target: "فقط آب، لطفا.", reading: "faqat âb, lotfan.", ipa: "fæˈɢæt ɒːb lotˈfæn", bases: [{ word: "آب", ref: "fa-0118" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "فقط چای، لطفا.", reading: "faqat čây, lotfan.", ipa: "fæˈɢæt tʃɒːj lotˈfæn", bases: [{ word: "چای", ref: "fa-0120" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1740"
+    target: "باز"
+    reading: "bâz"
+    ipa: "bɒːz"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "باز، لطفا.", reading: "bâz, lotfan.", ipa: "bɒːz lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "باز نان، لطفا.", reading: "bâz nân, lotfan.", ipa: "bɒːz nɒːn lotˈfæn", bases: [{ word: "نان", ref: "fa-0119" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1741"
+    target: "دوباره"
+    reading: "dobâre"
+    ipa: "dobɒːˈɾe"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "دوباره، لطفا.", reading: "dobâre, lotfan.", ipa: "dobɒːˈɾe lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "او دوباره اینجا است.", reading: "u dobâre injâ ast.", ipa: "u dobɒːˈɾe inˈdʒɒː æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1742"
+    target: "اصلا"
+    reading: "aslan"
+    ipa: "æsˈlæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B5%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "اصلا، نه.", reading: "aslan, na.", ipa: "æsˈlæn næ", bases: [{ word: "نه", ref: "fa-0102" }] }
+      - { target: "نه، اصلا.", reading: "na, aslan.", ipa: "næ æsˈlæn", bases: [{ word: "نه", ref: "fa-0102" }] }
+  - id: "fa-1743"
+    target: "واقعا"
+    reading: "vâqe'an"
+    ipa: "vɒːɢeˈʔæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D9%82%D8%B9%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "واقعا خوب است؟", reading: "vâqe'an xub ast?", ipa: "vɒːɢeˈʔæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "واقعا خوب است.", reading: "vâqe'an xub ast.", ipa: "vɒːɢeˈʔæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1744"
+    target: "حتما"
+    reading: "hatman"
+    ipa: "hætˈmæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%AA%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "حتما خوب است.", reading: "hatman xub ast.", ipa: "hætˈmæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "حتما اینجا است.", reading: "hatman injâ ast.", ipa: "hætˈmæn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1745"
+    target: "بیشتر"
+    reading: "bištar"
+    ipa: "biʃˈtæɾ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "بیشتر، لطفا.", reading: "bištar, lotfan.", ipa: "biʃˈtæɾ lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "نان بیشتر، لطفا.", reading: "nân bištar, lotfan.", ipa: "nɒːn biʃˈtæɾ lotˈfæn", bases: [{ word: "نان", ref: "fa-0119" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1746"
+    target: "کمتر"
+    reading: "kamtar"
+    ipa: "kæmˈtæɾ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%85%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "کمتر، لطفا.", reading: "kamtar, lotfan.", ipa: "kæmˈtæɾ lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "آب کمتر، لطفا.", reading: "âb kamtar, lotfan.", ipa: "ɒːb kæmˈtæɾ lotˈfæn", bases: [{ word: "آب", ref: "fa-0118" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1747"
+    target: "تقریبا"
+    reading: "taqriban"
+    ipa: "tæɢɾiˈbæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%82%D8%B1%DB%8C%D8%A8%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "تقریبا خوب است.", reading: "taqriban xub ast.", ipa: "tæɢɾiˈbæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تقریبا اینجا است.", reading: "taqriban injâ ast.", ipa: "tæɢɾiˈbæn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1748"
+    target: "اغلب"
+    reading: "aqlab"
+    ipa: "æɢˈlæb"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%BA%D9%84%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "اغلب آنجا است.", reading: "aqlab ânjâ ast.", ipa: "æɢˈlæb ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اغلب خوب است.", reading: "aqlab xub ast.", ipa: "æɢˈlæb xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1749"
+    target: "معمولا"
+    reading: "ma'mulan"
+    ipa: "mæʔmuˈlæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D9%85%D9%88%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "معمولا خوب است.", reading: "ma'mulan xub ast.", ipa: "mæʔmuˈlæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "معمولا اینجا است.", reading: "ma'mulan injâ ast.", ipa: "mæʔmuˈlæn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1750"
+    target: "کاملا"
+    reading: "kâmelan"
+    ipa: "kɒːmeˈlæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%85%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "کاملا خوب است.", reading: "kâmelan xub ast.", ipa: "kɒːmeˈlæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کاملا اینجا است.", reading: "kâmelan injâ ast.", ipa: "kɒːmeˈlæn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1751"
+    target: "بالاخره"
+    reading: "belaxare"
+    ipa: "belæxæˈɾe"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%84%D8%A7%D8%AE%D8%B1%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "بالاخره اینجا است.", reading: "belaxare injâ ast.", ipa: "belæxæˈɾe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بالاخره، خوب است.", reading: "belaxare, xub ast.", ipa: "belæxæˈɾe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1752"
+    target: "ناگهان"
+    reading: "nâgahân"
+    ipa: "nɒːɡæˈhɒːn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%DA%AF%D9%87%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "ناگهان، صدا.", reading: "nâgahân, sedâ.", ipa: "nɒːɡæˈhɒːn seˈdɒː", bases: [{ word: "صدا", ref: "fa-0405" }] }
+      - { target: "ناگهان، صدا است.", reading: "nâgahân, sedâ ast.", ipa: "nɒːɡæˈhɒːn seˈdɒː æst", bases: [{ word: "صدا", ref: "fa-0405" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1753"
+    target: "همچنین"
+    reading: "hamčunin"
+    ipa: "hæmtʃuˈnin"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%DA%86%D9%86%DB%8C%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "او همچنین اینجا است.", reading: "u hamčunin injâ ast.", ipa: "u hæmtʃuˈnin inˈdʒɒː æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نان همچنین خوب است.", reading: "nân hamčunin xub ast.", ipa: "nɒːn hæmtʃuˈnin xub æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1754"
+    target: "بیرون"
+    reading: "birun"
+    ipa: "biˈɾun"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%B1%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "بیرون است.", reading: "birun ast.", ipa: "biˈɾun æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آب بیرون است.", reading: "âb birun ast.", ipa: "ɒːb biˈɾun æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1755"
+    target: "داخل"
+    reading: "dâxel"
+    ipa: "dɒːˈxel"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%AE%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "داخل است.", reading: "dâxel ast.", ipa: "dɒːˈxel æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "چای داخل است.", reading: "čây dâxel ast.", ipa: "tʃɒːj dɒːˈxel æst", bases: [{ word: "چای", ref: "fa-0120" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1756"
+    target: "بالا"
+    reading: "bâlâ"
+    ipa: "bɒːˈlɒː"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "بالا است.", reading: "bâlâ ast.", ipa: "bɒːˈlɒː æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "او بالا است.", reading: "u bâlâ ast.", ipa: "u bɒːˈlɒː æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1757"
+    target: "جلو"
+    reading: "jelow"
+    ipa: "dʒeˈlow"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "جلو است.", reading: "jelow ast.", ipa: "dʒeˈlow æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "او جلو است.", reading: "u jelow ast.", ipa: "u dʒeˈlow æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1758"
+    target: "عقب"
+    reading: "aqab"
+    ipa: "æˈɢæb"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%82%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "عقب است.", reading: "aqab ast.", ipa: "æˈɢæb æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "او عقب است.", reading: "u aqab ast.", ipa: "u æˈɢæb æst", bases: [{ word: "او", ref: "fa-0105" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1759"
+    target: "هیچوقت"
+    reading: "hičvaqt"
+    ipa: "hitʃˈvæɢt"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%DB%8C%DA%86%D9%88%D9%82%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "نه، هیچوقت.", reading: "na, hičvaqt.", ipa: "næ hitʃˈvæɢt", bases: [{ word: "نه", ref: "fa-0102" }] }
+      - { target: "نه، هیچوقت، ممنون.", reading: "na, hičvaqt, mamnun.", ipa: "næ hitʃˈvæɢt mæmˈnun", bases: [{ word: "نه", ref: "fa-0102" }, { word: "ممنون", ref: "fa-0007" }] }
+  - id: "fa-1760"
+    target: "بعدا"
+    reading: "ba'dan"
+    ipa: "bæʔˈdæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D8%AF%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "بعدا اینجا است.", reading: "ba'dan injâ ast.", ipa: "bæʔˈdæn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بعدا خوب است.", reading: "ba'dan xub ast.", ipa: "bæʔˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1761"
+    target: "راستی"
+    reading: "râsti"
+    ipa: "ɾɒːsˈti"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%B3%D8%AA%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "راستی، نان خوب است.", reading: "râsti, nân xub ast.", ipa: "ɾɒːsˈti nɒːn xub æst", bases: [{ word: "نان", ref: "fa-0119" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "راستی، اینجا است.", reading: "râsti, injâ ast.", ipa: "ɾɒːsˈti inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1762"
+    target: "البته"
+    reading: "albatte"
+    ipa: "ælbætˈte"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "البته، لطفا.", reading: "albatte, lotfan.", ipa: "ælbætˈte lotˈfæn", bases: [{ word: "لطفا", ref: "fa-0006" }] }
+      - { target: "البته خوب است.", reading: "albatte xub ast.", ipa: "ælbætˈte xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1763"
+    target: "خوشبختانه"
+    reading: "xošbaxtâne"
+    ipa: "xoʃbæxtɒːˈne"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%B4%D8%A8%D8%AE%D8%AA%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "خوشبختانه خوب است.", reading: "xošbaxtâne xub ast.", ipa: "xoʃbæxtɒːˈne xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خوشبختانه اینجا است.", reading: "xošbaxtâne injâ ast.", ipa: "xoʃbæxtɒːˈne inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1764"
+    target: "بعضا"
+    reading: "ba'zan"
+    ipa: "bæʔˈzæn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D8%B6%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "بعضا آنجا است.", reading: "ba'zan ânjâ ast.", ipa: "bæʔˈzæn ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بعضا خوب است.", reading: "ba'zan xub ast.", ipa: "bæʔˈzæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }

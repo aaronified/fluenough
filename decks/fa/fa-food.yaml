@@ -1,0 +1,838 @@
+# Unit fa-food of the Persian A1 path (worker fa-C). 70 words from the candidate list of the theme (kaikki.org dump, English Wiktionary, CC BY-SA), checked by sense against the dump's entries; readings by the Persian reading contract; ipa from the fa engine.
+schema: 1
+id: "fa-food"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2280"
+    target: "برنج"
+    reading: "berenj"
+    ipa: "beˈɾendʒ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%86%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "برنج اینجا است.", reading: "berenj injâ ast.", ipa: "beˈɾendʒ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "برنج خوب است.", reading: "berenj xub ast.", ipa: "beˈɾendʒ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2281"
+    target: "گوشت"
+    reading: "gušt"
+    ipa: "ɡuʃt"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%B4%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "گوشت اینجا است.", reading: "gušt injâ ast.", ipa: "ɡuʃt inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گوشت خوب است.", reading: "gušt xub ast.", ipa: "ɡuʃt xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2282"
+    target: "مرغ"
+    reading: "morq"
+    ipa: "moɾɢ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%BA" }
+    bases: "self"
+    examples:
+      - { target: "مرغ اینجا است.", reading: "morq injâ ast.", ipa: "moɾɢ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مرغ خوب است.", reading: "morq xub ast.", ipa: "moɾɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2283"
+    target: "ماهی"
+    reading: "mâhi"
+    ipa: "mɒːˈhi"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%87%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "ماهی اینجا است.", reading: "mâhi injâ ast.", ipa: "mɒːˈhi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک ماهی، لطفا.", reading: "yek mâhi, lotfan.", ipa: "jek mɒːˈhi lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2284"
+    target: "تخم مرغ"
+    reading: "toxm-e morq"
+    ipa: "ˈtoxme moɾɢ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D9%85%20%D9%85%D8%B1%D8%BA" }
+    bases: [{ word: "تخم", base: "تخم", reading: "toxm-e" }]
+    examples:
+      - { target: "تخم مرغ اینجا است.", reading: "toxm-e morq injâ ast.", ipa: "ˈtoxme moɾɢ inˈdʒɒː æst", bases: [{ word: "تخم", base: "تخم", reading: "toxm-e" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک تخم مرغ، لطفا.", reading: "yek toxm-e morq, lotfan.", ipa: "jek ˈtoxme moɾɢ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "تخم", base: "تخم", reading: "toxm-e" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2285"
+    target: "پنیر"
+    reading: "panir"
+    ipa: "pæˈniɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%86%DB%8C%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "پنیر اینجا است.", reading: "panir injâ ast.", ipa: "pæˈniɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پنیر خوب است.", reading: "panir xub ast.", ipa: "pæˈniɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2286"
+    target: "کره"
+    reading: "kare"
+    ipa: "kæˈɾe"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "کره اینجا است.", reading: "kare injâ ast.", ipa: "kæˈɾe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کره خوب است.", reading: "kare xub ast.", ipa: "kæˈɾe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2287"
+    target: "شیر"
+    reading: "šir"
+    ipa: "ʃiɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%DB%8C%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شیر اینجا است.", reading: "šir injâ ast.", ipa: "ʃiɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شیر خوب است.", reading: "šir xub ast.", ipa: "ʃiɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2288"
+    target: "ماست"
+    reading: "mâst"
+    ipa: "mɒːst"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%B3%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "ماست اینجا است.", reading: "mâst injâ ast.", ipa: "mɒːst inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ماست خوب است.", reading: "mâst xub ast.", ipa: "mɒːst xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2289"
+    target: "میوه"
+    reading: "mive"
+    ipa: "miˈve"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D9%88%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "میوه اینجا است.", reading: "mive injâ ast.", ipa: "miˈve inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "میوه خوب است.", reading: "mive xub ast.", ipa: "miˈve xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2290"
+    target: "سبزی"
+    reading: "sabzi"
+    ipa: "sæbˈzi"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A8%D8%B2%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "سبزی اینجا است.", reading: "sabzi injâ ast.", ipa: "sæbˈzi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سبزی خوب است.", reading: "sabzi xub ast.", ipa: "sæbˈzi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2291"
+    target: "سیب"
+    reading: "sib"
+    ipa: "sib"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "سیب اینجا است.", reading: "sib injâ ast.", ipa: "sib inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک سیب، لطفا.", reading: "yek sib, lotfan.", ipa: "jek sib lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2292"
+    target: "موز"
+    reading: "moz"
+    ipa: "moz"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "موز اینجا است.", reading: "moz injâ ast.", ipa: "moz inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک موز، لطفا.", reading: "yek moz, lotfan.", ipa: "jek moz lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2293"
+    target: "پرتقال"
+    reading: "portoqâl"
+    ipa: "poɾtoˈɢɒːl"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "پرتقال اینجا است.", reading: "portoqâl injâ ast.", ipa: "poɾtoˈɢɒːl inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک پرتقال، لطفا.", reading: "yek portoqâl, lotfan.", ipa: "jek poɾtoˈɢɒːl lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2294"
+    target: "هندوانه"
+    reading: "hendevâne"
+    ipa: "hendevɒːˈne"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF%D9%88%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "هندوانه اینجا است.", reading: "hendevâne injâ ast.", ipa: "hendevɒːˈne inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک هندوانه، لطفا.", reading: "yek hendevâne, lotfan.", ipa: "jek hendevɒːˈne lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2295"
+    target: "خربزه"
+    reading: "xarboze"
+    ipa: "xæɾboˈze"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D8%A8%D8%B2%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "خربزه اینجا است.", reading: "xarboze injâ ast.", ipa: "xæɾboˈze inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک خربزه، لطفا.", reading: "yek xarboze, lotfan.", ipa: "jek xæɾboˈze lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2296"
+    target: "انگور"
+    reading: "angur"
+    ipa: "ænˈɡuɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%D9%88%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "انگور اینجا است.", reading: "angur injâ ast.", ipa: "ænˈɡuɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک انگور، لطفا.", reading: "yek angur, lotfan.", ipa: "jek ænˈɡuɾ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2297"
+    target: "گیلاس"
+    reading: "gilâs"
+    ipa: "ɡiˈlɒːs"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%DB%8C%D9%84%D8%A7%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "گیلاس اینجا است.", reading: "gilâs injâ ast.", ipa: "ɡiˈlɒːs inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک گیلاس، لطفا.", reading: "yek gilâs, lotfan.", ipa: "jek ɡiˈlɒːs lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2298"
+    target: "هلو"
+    reading: "holu"
+    ipa: "hoˈlu"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "هلو اینجا است.", reading: "holu injâ ast.", ipa: "hoˈlu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک هلو، لطفا.", reading: "yek holu, lotfan.", ipa: "jek hoˈlu lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2299"
+    target: "توت"
+    reading: "tut"
+    ipa: "tut"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "توت اینجا است.", reading: "tut injâ ast.", ipa: "tut inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک توت، لطفا.", reading: "yek tut, lotfan.", ipa: "jek tut lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2300"
+    target: "زردآلو"
+    reading: "zardâlu"
+    ipa: "zæɾdɒːˈlu"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%AF%D8%A2%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "زردآلو اینجا است.", reading: "zardâlu injâ ast.", ipa: "zæɾdɒːˈlu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک زردآلو، لطفا.", reading: "yek zardâlu, lotfan.", ipa: "jek zæɾdɒːˈlu lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2301"
+    target: "انار"
+    reading: "anâr"
+    ipa: "æˈnɒːɾ"
+    pos: "noun"
+    tags: ["food"]
+    bases: "self"
+    examples:
+      - { target: "انار اینجا است.", reading: "anâr injâ ast.", ipa: "æˈnɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک انار، لطفا.", reading: "yek anâr, lotfan.", ipa: "jek æˈnɒːɾ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2302"
+    target: "لیمو"
+    reading: "limu"
+    ipa: "liˈmu"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%DB%8C%D9%85%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "لیمو اینجا است.", reading: "limu injâ ast.", ipa: "liˈmu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک لیمو، لطفا.", reading: "yek limu, lotfan.", ipa: "jek liˈmu lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2303"
+    target: "گوجه‌فرنگی"
+    reading: "goje-farangi"
+    ipa: "ɡodʒefæɾænˈɡi"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%AC%D9%87%E2%80%8C%D9%81%D8%B1%D9%86%DA%AF%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "گوجه‌فرنگی اینجا است.", reading: "goje-farangi injâ ast.", ipa: "ɡodʒefæɾænˈɡi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک گوجه‌فرنگی، لطفا.", reading: "yek goje-farangi, lotfan.", ipa: "jek ɡodʒefæɾænˈɡi lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2304"
+    target: "خیار"
+    reading: "xiyâr"
+    ipa: "xiˈjɒːɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%DB%8C%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "خیار اینجا است.", reading: "xiyâr injâ ast.", ipa: "xiˈjɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک خیار، لطفا.", reading: "yek xiyâr, lotfan.", ipa: "jek xiˈjɒːɾ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2305"
+    target: "پیاز"
+    reading: "piyâz"
+    ipa: "piˈjɒːz"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D8%A7%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "پیاز اینجا است.", reading: "piyâz injâ ast.", ipa: "piˈjɒːz inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک پیاز، لطفا.", reading: "yek piyâz, lotfan.", ipa: "jek piˈjɒːz lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2306"
+    target: "سیر"
+    reading: "sir"
+    ipa: "siɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "سیر اینجا است.", reading: "sir injâ ast.", ipa: "siɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک سیر، لطفا.", reading: "yek sir, lotfan.", ipa: "jek siɾ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2307"
+    target: "هویج"
+    reading: "havij"
+    ipa: "hæˈvidʒ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%88%DB%8C%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "هویج اینجا است.", reading: "havij injâ ast.", ipa: "hæˈvidʒ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک هویج، لطفا.", reading: "yek havij, lotfan.", ipa: "jek hæˈvidʒ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2308"
+    target: "کدو"
+    reading: "kadu"
+    ipa: "kæˈdu"
+    pos: "noun"
+    tags: ["food"]
+    bases: "self"
+    examples:
+      - { target: "کدو اینجا است.", reading: "kadu injâ ast.", ipa: "kæˈdu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کدو، لطفا.", reading: "yek kadu, lotfan.", ipa: "jek kæˈdu lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2309"
+    target: "لوبیا"
+    reading: "lubiyâ"
+    ipa: "lubiˈjɒː"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A8%DB%8C%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "لوبیا اینجا است.", reading: "lubiyâ injâ ast.", ipa: "lubiˈjɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "لوبیا خوب است.", reading: "lubiyâ xub ast.", ipa: "lubiˈjɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2310"
+    target: "عدس"
+    reading: "adas"
+    ipa: "æˈdæs"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%AF%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "عدس اینجا است.", reading: "adas injâ ast.", ipa: "æˈdæs inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عدس خوب است.", reading: "adas xub ast.", ipa: "æˈdæs xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2311"
+    target: "نخود"
+    reading: "noxod"
+    ipa: "noˈxod"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%AE%D9%88%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "نخود اینجا است.", reading: "noxod injâ ast.", ipa: "noˈxod inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نخود خوب است.", reading: "noxod xub ast.", ipa: "noˈxod xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2312"
+    target: "گندم"
+    reading: "gandom"
+    ipa: "ɡænˈdom"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%86%D8%AF%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "گندم اینجا است.", reading: "gandom injâ ast.", ipa: "ɡænˈdom inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گندم خوب است.", reading: "gandom xub ast.", ipa: "ɡænˈdom xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2313"
+    target: "آرد"
+    reading: "ârd"
+    ipa: "ɒːɾd"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%B1%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "آرد اینجا است.", reading: "ârd injâ ast.", ipa: "ɒːɾd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آرد خوب است.", reading: "ârd xub ast.", ipa: "ɒːɾd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2314"
+    target: "شکر"
+    reading: "šekar"
+    ipa: "ʃeˈkæɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%DA%A9%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شکر اینجا است.", reading: "šekar injâ ast.", ipa: "ʃeˈkæɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شکر خوب است.", reading: "šekar xub ast.", ipa: "ʃeˈkæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2315"
+    target: "نمک"
+    reading: "namak"
+    ipa: "næˈmæk"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%85%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "نمک اینجا است.", reading: "namak injâ ast.", ipa: "næˈmæk inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نمک خوب است.", reading: "namak xub ast.", ipa: "næˈmæk xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2316"
+    target: "فلفل"
+    reading: "felfel"
+    ipa: "felˈfel"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%84%D9%81%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "فلفل اینجا است.", reading: "felfel injâ ast.", ipa: "felˈfel inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فلفل خوب است.", reading: "felfel xub ast.", ipa: "felˈfel xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2317"
+    target: "روغن"
+    reading: "roqan"
+    ipa: "ɾoˈɢæn"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%BA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "روغن اینجا است.", reading: "roqan injâ ast.", ipa: "ɾoˈɢæn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "روغن خوب است.", reading: "roqan xub ast.", ipa: "ɾoˈɢæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2318"
+    target: "سرکه"
+    reading: "serke"
+    ipa: "seɾˈke"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DA%A9%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "سرکه اینجا است.", reading: "serke injâ ast.", ipa: "seɾˈke inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سرکه خوب است.", reading: "serke xub ast.", ipa: "seɾˈke xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2319"
+    target: "خامه"
+    reading: "xâme"
+    ipa: "xɒːˈme"
+    pos: "noun"
+    tags: ["food"]
+    bases: "self"
+    examples:
+      - { target: "خامه اینجا است.", reading: "xâme injâ ast.", ipa: "xɒːˈme inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خامه خوب است.", reading: "xâme xub ast.", ipa: "xɒːˈme xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2320"
+    target: "کیک"
+    reading: "keyk"
+    ipa: "kejk"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "کیک اینجا است.", reading: "keyk injâ ast.", ipa: "kejk inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کیک، لطفا.", reading: "yek keyk, lotfan.", ipa: "jek kejk lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2321"
+    target: "بیسکویت"
+    reading: "biskvit"
+    ipa: "biskˈvit"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "بیسکویت اینجا است.", reading: "biskvit injâ ast.", ipa: "biskˈvit inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک بیسکویت، لطفا.", reading: "yek biskvit, lotfan.", ipa: "jek biskˈvit lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2322"
+    target: "شکلات"
+    reading: "šokolât"
+    ipa: "ʃokoˈlɒːt"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%DA%A9%D9%84%D8%A7%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "شکلات اینجا است.", reading: "šokolât injâ ast.", ipa: "ʃokoˈlɒːt inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک شکلات، لطفا.", reading: "yek šokolât, lotfan.", ipa: "jek ʃokoˈlɒːt lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2323"
+    target: "بستنی"
+    reading: "bastani"
+    ipa: "bæstæˈni"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B3%D8%AA%D9%86%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "بستنی اینجا است.", reading: "bastani injâ ast.", ipa: "bæstæˈni inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک بستنی، لطفا.", reading: "yek bastani, lotfan.", ipa: "jek bæstæˈni lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2324"
+    target: "نوشابه"
+    reading: "nušâbe"
+    ipa: "nuʃɒːˈbe"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "نوشابه اینجا است.", reading: "nušâbe injâ ast.", ipa: "nuʃɒːˈbe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک نوشابه، لطفا.", reading: "yek nušâbe, lotfan.", ipa: "jek nuʃɒːˈbe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2325"
+    target: "قهوه"
+    reading: "qahve"
+    ipa: "ɢæhˈve"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%87%D9%88%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "قهوه اینجا است.", reading: "qahve injâ ast.", ipa: "ɢæhˈve inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "قهوه خوب است.", reading: "qahve xub ast.", ipa: "ɢæhˈve xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2326"
+    target: "دوغ"
+    reading: "duq"
+    ipa: "duɢ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%BA" }
+    bases: "self"
+    examples:
+      - { target: "دوغ اینجا است.", reading: "duq injâ ast.", ipa: "duɢ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دوغ خوب است.", reading: "duq xub ast.", ipa: "duɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2327"
+    target: "سوپ"
+    reading: "sup"
+    ipa: "sup"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%BE" }
+    bases: "self"
+    examples:
+      - { target: "سوپ اینجا است.", reading: "sup injâ ast.", ipa: "sup inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک سوپ، لطفا.", reading: "yek sup, lotfan.", ipa: "jek sup lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2328"
+    target: "سالاد"
+    reading: "sâlâd"
+    ipa: "sɒːˈlɒːd"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "سالاد اینجا است.", reading: "sâlâd injâ ast.", ipa: "sɒːˈlɒːd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک سالاد، لطفا.", reading: "yek sâlâd, lotfan.", ipa: "jek sɒːˈlɒːd lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2329"
+    target: "کباب"
+    reading: "kabâb"
+    ipa: "kæˈbɒːb"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A8%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "کباب اینجا است.", reading: "kabâb injâ ast.", ipa: "kæˈbɒːb inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کباب، لطفا.", reading: "yek kabâb, lotfan.", ipa: "jek kæˈbɒːb lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2330"
+    target: "خورش"
+    reading: "xoreš"
+    ipa: "xoˈɾeʃ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%B1%D8%B4" }
+    bases: "self"
+    examples:
+      - { target: "خورش اینجا است.", reading: "xoreš injâ ast.", ipa: "xoˈɾeʃ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خورش خوب است.", reading: "xoreš xub ast.", ipa: "xoˈɾeʃ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2331"
+    target: "پلو"
+    reading: "polo"
+    ipa: "poˈlo"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "پلو اینجا است.", reading: "polo injâ ast.", ipa: "poˈlo inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پلو خوب است.", reading: "polo xub ast.", ipa: "poˈlo xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2332"
+    target: "زعفران"
+    reading: "za'farân"
+    ipa: "zæʔfæˈɾɒːn"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "زعفران اینجا است.", reading: "za'farân injâ ast.", ipa: "zæʔfæˈɾɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "زعفران خوب است.", reading: "za'farân xub ast.", ipa: "zæʔfæˈɾɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2333"
+    target: "نوشیدنی"
+    reading: "nušidani"
+    ipa: "nuʃidæˈni"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "نوشیدنی اینجا است.", reading: "nušidani injâ ast.", ipa: "nuʃidæˈni inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نوشیدنی خوب است.", reading: "nušidani xub ast.", ipa: "nuʃidæˈni xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2334"
+    target: "صبحانه"
+    reading: "sobhâne"
+    ipa: "sobhɒːˈne"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A8%D8%AD%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "صبحانه اینجا است.", reading: "sobhâne injâ ast.", ipa: "sobhɒːˈne inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "صبحانه خوب است.", reading: "sobhâne xub ast.", ipa: "sobhɒːˈne xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2335"
+    target: "ناهار"
+    reading: "nâhâr"
+    ipa: "nɒːˈhɒːɾ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%87%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "ناهار اینجا است.", reading: "nâhâr injâ ast.", ipa: "nɒːˈhɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ناهار خوب است.", reading: "nâhâr xub ast.", ipa: "nɒːˈhɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2336"
+    target: "شام"
+    reading: "šâm"
+    ipa: "ʃɒːm"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "شام اینجا است.", reading: "šâm injâ ast.", ipa: "ʃɒːm inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شام خوب است.", reading: "šâm xub ast.", ipa: "ʃɒːm xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2337"
+    target: "کاهو"
+    reading: "kâhu"
+    ipa: "kɒːˈhu"
+    pos: "noun"
+    tags: ["food"]
+    bases: "self"
+    examples:
+      - { target: "کاهو اینجا است.", reading: "kâhu injâ ast.", ipa: "kɒːˈhu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کاهو خوب است.", reading: "kâhu xub ast.", ipa: "kɒːˈhu xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2338"
+    target: "اسفناج"
+    reading: "esfenâj"
+    ipa: "esfeˈnɒːdʒ"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%81%D9%86%D8%A7%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "اسفناج اینجا است.", reading: "esfenâj injâ ast.", ipa: "esfeˈnɒːdʒ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اسفناج خوب است.", reading: "esfenâj xub ast.", ipa: "esfeˈnɒːdʒ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2339"
+    target: "جعفری"
+    reading: "ja'fari"
+    ipa: "dʒæʔfæˈɾi"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B9%D9%81%D8%B1%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "جعفری اینجا است.", reading: "ja'fari injâ ast.", ipa: "dʒæʔfæˈɾi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جعفری خوب است.", reading: "ja'fari xub ast.", ipa: "dʒæʔfæˈɾi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2340"
+    target: "گردو"
+    reading: "gerdu"
+    ipa: "ɡeɾˈdu"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%D8%AF%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "گردو اینجا است.", reading: "gerdu injâ ast.", ipa: "ɡeɾˈdu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک گردو، لطفا.", reading: "yek gerdu, lotfan.", ipa: "jek ɡeɾˈdu lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2341"
+    target: "بادام"
+    reading: "bâdâm"
+    ipa: "bɒːˈdɒːm"
+    pos: "noun"
+    tags: ["food"]
+    bases: "self"
+    examples:
+      - { target: "بادام اینجا است.", reading: "bâdâm injâ ast.", ipa: "bɒːˈdɒːm inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک بادام، لطفا.", reading: "yek bâdâm, lotfan.", ipa: "jek bɒːˈdɒːm lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2342"
+    target: "پسته"
+    reading: "peste"
+    ipa: "pesˈte"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B3%D8%AA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "پسته اینجا است.", reading: "peste injâ ast.", ipa: "pesˈte inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک پسته، لطفا.", reading: "yek peste, lotfan.", ipa: "jek pesˈte lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2343"
+    target: "خرما"
+    reading: "xormâ"
+    ipa: "xoɾˈmɒː"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "خرما اینجا است.", reading: "xormâ injâ ast.", ipa: "xoɾˈmɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک خرما، لطفا.", reading: "yek xormâ, lotfan.", ipa: "jek xoɾˈmɒː lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2344"
+    target: "کشمش"
+    reading: "kešmeš"
+    ipa: "keʃˈmeʃ"
+    pos: "noun"
+    tags: ["food"]
+    bases: "self"
+    examples:
+      - { target: "کشمش اینجا است.", reading: "kešmeš injâ ast.", ipa: "keʃˈmeʃ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کشمش خوب است.", reading: "kešmeš xub ast.", ipa: "keʃˈmeʃ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2345"
+    target: "نارگیل"
+    reading: "nârgil"
+    ipa: "nɒːɾˈɡil"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "نارگیل اینجا است.", reading: "nârgil injâ ast.", ipa: "nɒːɾˈɡil inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک نارگیل، لطفا.", reading: "yek nârgil, lotfan.", ipa: "jek nɒːɾˈɡil lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2346"
+    target: "تخمه"
+    reading: "toxme"
+    ipa: "toxˈme"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D9%85%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "تخمه اینجا است.", reading: "toxme injâ ast.", ipa: "toxˈme inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک تخمه، لطفا.", reading: "yek toxme, lotfan.", ipa: "jek toxˈme lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2347"
+    target: "آشپزی"
+    reading: "âšpazi"
+    ipa: "ɒːʃpæˈzi"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%B4%D9%BE%D8%B2%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "آشپزی اینجا است.", reading: "âšpazi injâ ast.", ipa: "ɒːʃpæˈzi inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آشپزی خوب است.", reading: "âšpazi xub ast.", ipa: "ɒːʃpæˈzi xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2348"
+    target: "زیتون"
+    reading: "zeytun"
+    ipa: "zejˈtun"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%DB%8C%D8%AA%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "زیتون اینجا است.", reading: "zeytun injâ ast.", ipa: "zejˈtun inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک زیتون، لطفا.", reading: "yek zeytun, lotfan.", ipa: "jek zejˈtun lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2349"
+    target: "بادنجان"
+    reading: "bâdenjân"
+    ipa: "bɒːdenˈdʒɒːn"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AF%D9%86%D8%AC%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "بادنجان اینجا است.", reading: "bâdenjân injâ ast.", ipa: "bɒːdenˈdʒɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک بادنجان، لطفا.", reading: "yek bâdenjân, lotfan.", ipa: "jek bɒːdenˈdʒɒːn lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }

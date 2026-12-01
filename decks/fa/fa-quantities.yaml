@@ -1,0 +1,346 @@
+# Unit fa-quantities of the Persian A1 path (worker fa-B). 28 words, from the candidate list of the theme (kaikki.org dump, English Wiktionary, CC BY-SA), checked by sense against each word's own en.wiktionary page in the dump; words with no matching dump sense are left out and queued. Readings are written by hand under the Persian reading contract; ipa comes from the fa engine.
+schema: 1
+id: "fa-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1790"
+    target: "تعداد"
+    reading: "te'dâd"
+    ipa: "teʔˈdɒːd"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "تعداد زیاد است.", reading: "te'dâd ziyâd ast.", ipa: "teʔˈdɒːd ziˈjɒːd æst", bases: [{ word: "زیاد", ref: "fa-1721" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تعداد کم است.", reading: "te'dâd kam ast.", ipa: "teʔˈdɒːd kæm æst", bases: [{ word: "کم", ref: "fa-1722" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1791"
+    target: "مقدار"
+    reading: "meqdâr"
+    ipa: "meɢˈdɒːɾ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%AF%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "مقدار کم است.", reading: "meqdâr kam ast.", ipa: "meɢˈdɒːɾ kæm æst", bases: [{ word: "کم", ref: "fa-1722" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مقدار زیاد است.", reading: "meqdâr ziyâd ast.", ipa: "meɢˈdɒːɾ ziˈjɒːd æst", bases: [{ word: "زیاد", ref: "fa-1721" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1792"
+    target: "کیلو"
+    reading: "kilu"
+    ipa: "kiˈlu"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "یک کیلو، لطفا.", reading: "yek kilu, lotfan.", ipa: "jek kiˈlu lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "دو کیلو، لطفا.", reading: "do kilu, lotfan.", ipa: "do kiˈlu lotˈfæn", bases: [{ word: "دو", ref: "fa-0109" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1793"
+    target: "گرم"
+    reading: "geram"
+    ipa: "ɡeˈɾæm"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "گرم، نه کیلو.", reading: "geram, na kilu.", ipa: "ɡeˈɾæm næ kiˈlu", bases: [{ word: "نه", ref: "fa-0102" }, { word: "کیلو", ref: "fa-1792" }] }
+      - { target: "یک گرم، نه کیلو.", reading: "yek geram, na kilu.", ipa: "jek ɡeˈɾæm næ kiˈlu", bases: [{ word: "یک", ref: "fa-0108" }, { word: "نه", ref: "fa-0102" }, { word: "کیلو", ref: "fa-1792" }] }
+  - id: "fa-1794"
+    target: "متر"
+    reading: "metr"
+    ipa: "metɾ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "یک متر، لطفا.", reading: "yek metr, lotfan.", ipa: "jek metɾ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "دو متر، لطفا.", reading: "do metr, lotfan.", ipa: "do metɾ lotˈfæn", bases: [{ word: "دو", ref: "fa-0109" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1795"
+    target: "جعبه"
+    reading: "ja'be"
+    ipa: "dʒæʔˈbe"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B9%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک جعبه، لطفا.", reading: "yek ja'be, lotfan.", ipa: "jek dʒæʔˈbe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "جعبه کوچک است.", reading: "ja'be kuček ast.", ipa: "dʒæʔˈbe kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1796"
+    target: "لیوان"
+    reading: "livân"
+    ipa: "liˈvɒːn"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%DB%8C%D9%88%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "یک لیوان، لطفا.", reading: "yek livân, lotfan.", ipa: "jek liˈvɒːn lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "لیوان خوب است.", reading: "livân xub ast.", ipa: "liˈvɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1797"
+    target: "فنجان"
+    reading: "fenjân"
+    ipa: "fenˈdʒɒːn"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%86%D8%AC%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "یک فنجان، لطفا.", reading: "yek fenjân, lotfan.", ipa: "jek fenˈdʒɒːn lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "دو فنجان چای، لطفا.", reading: "do fenjân čây, lotfan.", ipa: "do fenˈdʒɒːn tʃɒːj lotˈfæn", bases: [{ word: "دو", ref: "fa-0109" }, { word: "چای", ref: "fa-0120" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1798"
+    target: "تکه"
+    reading: "tekke"
+    ipa: "tekˈke"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%DA%A9%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک تکه، لطفا.", reading: "yek tekke, lotfan.", ipa: "jek tekˈke lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "تکه کوچک است.", reading: "tekke kuček ast.", ipa: "tekˈke kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1799"
+    target: "قاشق"
+    reading: "qâšoq"
+    ipa: "ɢɒːˈʃoɢ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%B4%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "یک قاشق، لطفا.", reading: "yek qâšoq, lotfan.", ipa: "jek ɢɒːˈʃoɢ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "قاشق خوب است.", reading: "qâšoq xub ast.", ipa: "ɢɒːˈʃoɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1800"
+    target: "قطعه"
+    reading: "qit'e"
+    ipa: "ɢitˈʔe"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%B9%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک قطعه، لطفا.", reading: "yek qit'e, lotfan.", ipa: "jek ɢitˈʔe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "قطعه کوچک است.", reading: "qit'e kuček ast.", ipa: "ɢitˈʔe kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1801"
+    target: "نصف"
+    reading: "nesf"
+    ipa: "nesf"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B5%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "نصف نان، لطفا.", reading: "nesf nân, lotfan.", ipa: "nesf nɒːn lotˈfæn", bases: [{ word: "نان", ref: "fa-0119" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "نصف آب، لطفا.", reading: "nesf âb, lotfan.", ipa: "nesf ɒːb lotˈfæn", bases: [{ word: "آب", ref: "fa-0118" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1802"
+    target: "ربع"
+    reading: "rob'"
+    ipa: "ɾobʔ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A8%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "ربع کیلو، لطفا.", reading: "rob' kilu, lotfan.", ipa: "ɾobʔ kiˈlu lotˈfæn", bases: [{ word: "کیلو", ref: "fa-1792" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "ربع آب، لطفا.", reading: "rob' âb, lotfan.", ipa: "ɾobʔ ɒːb lotˈfæn", bases: [{ word: "آب", ref: "fa-0118" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1803"
+    target: "تمام"
+    reading: "tamâm"
+    ipa: "tæˈmɒːm"
+    pos: "other"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%A7%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "تمام است.", reading: "tamâm ast.", ipa: "tæˈmɒːm æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تمام آب، لطفا.", reading: "tamâm âb, lotfan.", ipa: "tæˈmɒːm ɒːb lotˈfæn", bases: [{ word: "آب", ref: "fa-0118" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1804"
+    target: "کامل"
+    reading: "kâmel"
+    ipa: "kɒːˈmel"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "کامل است.", reading: "kâmel ast.", ipa: "kɒːˈmel æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "غذا کامل است.", reading: "qazâ kâmel ast.", ipa: "ɢæˈzɒː kɒːˈmel æst", bases: [{ word: "غذا", ref: "fa-0401" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1805"
+    target: "کل"
+    reading: "kol"
+    ipa: "kol"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "کل خوب است.", reading: "kol xub ast.", ipa: "kol xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کل آب خوب است.", reading: "kol âb xub ast.", ipa: "kol ɒːb xub æst", bases: [{ word: "آب", ref: "fa-0118" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1806"
+    target: "جفت"
+    reading: "joft"
+    ipa: "dʒoft"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%81%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "یک جفت، لطفا.", reading: "yek joft, lotfan.", ipa: "jek dʒoft lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "جفت خوب است.", reading: "joft xub ast.", ipa: "dʒoft xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1807"
+    target: "درصد"
+    reading: "darsad"
+    ipa: "dæɾˈsæd"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%B5%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "ده درصد است.", reading: "dah darsad ast.", ipa: "dæh dæɾˈsæd æst", bases: [{ word: "ده", ref: "fa-0112" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "درصد زیاد است.", reading: "darsad ziyâd ast.", ipa: "dæɾˈsæd ziˈjɒːd æst", bases: [{ word: "زیاد", ref: "fa-1721" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1808"
+    target: "نیم"
+    reading: "nim"
+    ipa: "nim"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%DB%8C%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "نیم کیلو، لطفا.", reading: "nim kilu, lotfan.", ipa: "nim kiˈlu lotˈfæn", bases: [{ word: "کیلو", ref: "fa-1792" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "نیم لیوان، لطفا.", reading: "nim livân, lotfan.", ipa: "nim liˈvɒːn lotˈfæn", bases: [{ word: "لیوان", ref: "fa-1796" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1809"
+    target: "کیسه"
+    reading: "kise"
+    ipa: "kiˈse"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D8%B3%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک کیسه، لطفا.", reading: "yek kise, lotfan.", ipa: "jek kiˈse lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "کیسه کوچک است.", reading: "kise kuček ast.", ipa: "kiˈse kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1810"
+    target: "کاسه"
+    reading: "kâse"
+    ipa: "kɒːˈse"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B3%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک کاسه، لطفا.", reading: "yek kâse, lotfan.", ipa: "jek kɒːˈse lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "کاسه خوب است.", reading: "kâse xub ast.", ipa: "kɒːˈse xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1811"
+    target: "پاکت"
+    reading: "pâkat"
+    ipa: "pɒːˈkæt"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%DA%A9%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "یک پاکت، لطفا.", reading: "yek pâkat, lotfan.", ipa: "jek pɒːˈkæt lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "پاکت کوچک است.", reading: "pâkat kuček ast.", ipa: "pɒːˈkæt kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1812"
+    target: "ورق"
+    reading: "varaq"
+    ipa: "væˈɾæɢ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "یک ورق، لطفا.", reading: "yek varaq, lotfan.", ipa: "jek væˈɾæɢ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "ورق کوچک است.", reading: "varaq kuček ast.", ipa: "væˈɾæɢ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1813"
+    target: "دسته"
+    reading: "daste"
+    ipa: "dæsˈte"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B3%D8%AA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک دسته، لطفا.", reading: "yek daste, lotfan.", ipa: "jek dæsˈte lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "دسته خوب است.", reading: "daste xub ast.", ipa: "dæsˈte xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1814"
+    target: "سانتیمتر"
+    reading: "santimetr"
+    ipa: "sæntiˈmetɾ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA%DB%8C%D9%85%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "سانتیمتر، نه متر.", reading: "santimetr, na metr.", ipa: "sæntiˈmetɾ næ metɾ", bases: [{ word: "نه", ref: "fa-0102" }, { word: "متر", ref: "fa-1794" }] }
+      - { target: "کیلومتر، نه سانتیمتر.", reading: "kilometr, na santimetr.", ipa: "kiloˈmetɾ næ sæntiˈmetɾ", bases: [{ word: "کیلومتر", ref: "fa-1815" }, { word: "نه", ref: "fa-0102" }] }
+  - id: "fa-1815"
+    target: "کیلومتر"
+    reading: "kilometr"
+    ipa: "kiloˈmetɾ"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "کیلومتر، نه سانتیمتر.", reading: "kilometr, na santimetr.", ipa: "kiloˈmetɾ næ sæntiˈmetɾ", bases: [{ word: "نه", ref: "fa-0102" }, { word: "سانتیمتر", ref: "fa-1814" }] }
+      - { target: "کیلومتر خوب است.", reading: "kilometr xub ast.", ipa: "kiloˈmetɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1816"
+    target: "تن"
+    reading: "ton"
+    ipa: "ton"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "تن، نه کیلو.", reading: "ton, na kilu.", ipa: "ton næ kiˈlu", bases: [{ word: "نه", ref: "fa-0102" }, { word: "کیلو", ref: "fa-1792" }] }
+      - { target: "یک تن، نه یک کیلو.", reading: "yek ton, na yek kilu.", ipa: "jek ton næ jek kiˈlu", bases: [{ word: "یک", ref: "fa-0108" }, { word: "نه", ref: "fa-0102" }, { word: "کیلو", ref: "fa-1792" }] }
+  - id: "fa-1817"
+    target: "اندازه"
+    reading: "andâze"
+    ipa: "ændɒːˈze"
+    pos: "noun"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "اندازه خوب است.", reading: "andâze xub ast.", ipa: "ændɒːˈze xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اندازه کوچک است.", reading: "andâze kuček ast.", ipa: "ændɒːˈze kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }

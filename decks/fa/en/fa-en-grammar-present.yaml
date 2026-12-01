@@ -1,0 +1,33 @@
+schema: 1
+id: "fa-en-grammar-present"
+kind: "layer"
+core: "fa-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Present tense: می (mi), the stem and the endings"
+license: "CC-BY-SA-4.0"
+description: "Twelve verbs in the present tense for all six persons. Every form is می (mi), then the present stem, then one of the endings -am, -i, -ad, -im, -id, -and. Taken from Wikipedia's page on Persian grammar and the Wiktionary entries of the verbs. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Present tense: می (mi), the stem and the endings"
+  slot_name: "person"
+  slots:
+    "1sg": "I (من (man))"
+    "2sg": "you, one person (تو (to))"
+    "3sg": "he, she, it (او (u))"
+    "1pl": "we (ما (mâ))"
+    "2pl": "you, many people or polite (شما (šomâ))"
+    "3pl": "they (آنها (ânhâ))"
+  entries:
+    "kardan": "کردن (kardan), to do; to make: می‌کنم (míkonam), می‌کنی (míkoni), می‌کند (míkonad), می‌کنیم (míkonim), می‌کنید (míkonid), می‌کنند (míkonand)"
+    "xordan": "خوردن (xordan), to eat; to have (food, tea): می‌خورم (míxoram), می‌خوری (míxori), می‌خورد (míxorad), می‌خوریم (míxorim), می‌خورید (míxorid), می‌خورند (míxorand)"
+    "didan": "دیدن (didan), to see: می‌بینم (míbinam), می‌بینی (míbini), می‌بیند (míbinad), می‌بینیم (míbinim), می‌بینید (míbinid), می‌بینند (míbinand)"
+    "goftan": "گفتن (goftan), to say: می‌گویم (míguyam), می‌گویی (míguyi), می‌گوید (míguyad), می‌گوییم (míguyim), می‌گویید (míguyid), می‌گویند (míguyand)"
+    "xandan": "خواندن (xândan), to read; to sing: می‌خوانم (míxânam), می‌خوانی (míxâni), می‌خواند (míxânad), می‌خوانیم (míxânim), می‌خوانید (míxânid), می‌خوانند (míxânand)"
+    "neveshtan": "نوشتن (neveštan), to write: می‌نویسم (mínevisam), می‌نویسی (mínevisi), می‌نویسد (mínevisad), می‌نویسیم (mínevisim), می‌نویسید (mínevisid), می‌نویسند (mínevisand)"
+    "kharidan": "خریدن (xaridan), to buy: می‌خرم (míxaram), می‌خری (míxari), می‌خرد (míxarad), می‌خریم (míxarim), می‌خرید (míxarid), می‌خرند (míxarand)"
+    "khabidan": "خوابیدن (xâbidan), to sleep: می‌خوابم (míxâbam), می‌خوابی (míxâbi), می‌خوابد (míxâbad), می‌خوابیم (míxâbim), می‌خوابید (míxâbid), می‌خوابند (míxâband)"
+    "raftan": "رفتن (raftan), to go: می‌روم (míravam), می‌روی (míravi), می‌رود (míravad), می‌رویم (míravim), می‌روید (míravid), می‌روند (míravand)"
+    "fahmidan": "فهمیدن (fahmidan), to understand: می‌فهمم (mífahmam), می‌فهمی (mífahmi), می‌فهمد (mífahmad), می‌فهمیم (mífahmim), می‌فهمید (mífahmid), می‌فهمند (mífahmand)"
+    "khastan": "خواستن (xâstan), to want: می‌خواهم (míxâham), می‌خواهی (míxâhi), می‌خواهد (míxâhad), می‌خواهیم (míxâhim), می‌خواهید (míxâhid), می‌خواهند (míxâhand)"
+    "danestan": "دانستن (dânestan), to know: می‌دانم (mídânam), می‌دانی (mídâni), می‌داند (mídânad), می‌دانیم (mídânim), می‌دانید (mídânid), می‌دانند (mídânand)"
+  notes: "The present tense is made of three parts: the prefix می (mi), the present stem, and the personal ending -am, -i, -ad, -im, -id, -and. So کن (kon) gives می‌کنم (míkonam), I do, می‌کنی (míkoni), you do, می‌کند (míkonad), he or she does. The prefix is written with a half-space and is stressed: the stress is on mí-. A stem that ends in و (vâv), such as گو (gu), takes a glide: می‌گویم (míguyam). The present also says what is going on now and what usually happens, and a near future. The pronoun is left out unless it is stressed."

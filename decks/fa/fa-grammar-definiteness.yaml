@@ -1,0 +1,163 @@
+# Unit 21 grammar topic definiteness. Sources read: en.wikipedia.org 'Persian grammar' (no article; the indefinite -i and یک; the object marker râ for a known, specific object) and en.wiktionary.org 'Appendix:Persian grammar'. After a vowel the -i is written ای (yi in the reading). Every noun is a word of the first-words deck.
+schema: 1
+id: "fa-grammar-definiteness"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["bare", "yek", "suffix-i", "ra"]
+  entries:
+    - lemma: "خانه"
+      key: "khane"
+      reading: "xâne"
+      ipa: "xɒːˈne"
+      forms:
+        "bare": "خانه"
+        "yek": "یک خانه"
+        "suffix-i": "خانه‌ای"
+        "ra": "خانه را"
+      readings:
+        "bare": "xâne"
+        "yek": "yek xâne"
+        "suffix-i": "xâne-yi"
+        "ra": "xâne râ"
+      ipas:
+        "bare": "xɒːˈne"
+        "yek": "jek xɒːˈne"
+        "suffix-i": "xɒːneˈji"
+        "ra": "xɒːˈne ɾɒː"
+    - lemma: "نان"
+      key: "nan"
+      reading: "nân"
+      ipa: "nɒːn"
+      forms:
+        "bare": "نان"
+        "yek": "یک نان"
+        "suffix-i": "نانی"
+        "ra": "نان را"
+      readings:
+        "bare": "nân"
+        "yek": "yek nân"
+        "suffix-i": "nâni"
+        "ra": "nân râ"
+      ipas:
+        "bare": "nɒːn"
+        "yek": "jek nɒːn"
+        "suffix-i": "nɒːˈni"
+        "ra": "nɒːn ɾɒː"
+    - lemma: "چای"
+      key: "chay"
+      reading: "čây"
+      ipa: "tʃɒːj"
+      forms:
+        "bare": "چای"
+        "yek": "یک چای"
+        "suffix-i": "چایی"
+        "ra": "چای را"
+      readings:
+        "bare": "čây"
+        "yek": "yek čây"
+        "suffix-i": "čâyi"
+        "ra": "čây râ"
+      ipas:
+        "bare": "tʃɒːj"
+        "yek": "jek tʃɒːj"
+        "suffix-i": "tʃɒːˈji"
+        "ra": "tʃɒːj ɾɒː"
+    - lemma: "بچه"
+      key: "bacche"
+      reading: "bačče"
+      ipa: "bætʃˈtʃe"
+      forms:
+        "bare": "بچه"
+        "yek": "یک بچه"
+        "suffix-i": "بچه‌ای"
+        "ra": "بچه را"
+      readings:
+        "bare": "bačče"
+        "yek": "yek bačče"
+        "suffix-i": "bačče-yi"
+        "ra": "bačče râ"
+      ipas:
+        "bare": "bætʃˈtʃe"
+        "yek": "jek bætʃˈtʃe"
+        "suffix-i": "bætʃtʃeˈji"
+        "ra": "bætʃˈtʃe ɾɒː"
+    - lemma: "مرد"
+      key: "mard"
+      reading: "mard"
+      ipa: "mæɾd"
+      forms:
+        "bare": "مرد"
+        "yek": "یک مرد"
+        "suffix-i": "مردی"
+        "ra": "مرد را"
+      readings:
+        "bare": "mard"
+        "yek": "yek mard"
+        "suffix-i": "mardi"
+        "ra": "mard râ"
+      ipas:
+        "bare": "mæɾd"
+        "yek": "jek mæɾd"
+        "suffix-i": "mæɾˈdi"
+        "ra": "mæɾd ɾɒː"
+    - lemma: "زن"
+      key: "zan"
+      reading: "zan"
+      ipa: "zæn"
+      forms:
+        "bare": "زن"
+        "yek": "یک زن"
+        "suffix-i": "زنی"
+        "ra": "زن را"
+      readings:
+        "bare": "zan"
+        "yek": "yek zan"
+        "suffix-i": "zani"
+        "ra": "zan râ"
+      ipas:
+        "bare": "zæn"
+        "yek": "jek zæn"
+        "suffix-i": "zæˈni"
+        "ra": "zæn ɾɒː"
+    - lemma: "مادر"
+      key: "madar"
+      reading: "mâdar"
+      ipa: "mɒːˈdæɾ"
+      forms:
+        "bare": "مادر"
+        "yek": "یک مادر"
+        "suffix-i": "مادری"
+        "ra": "مادر را"
+      readings:
+        "bare": "mâdar"
+        "yek": "yek mâdar"
+        "suffix-i": "mâdari"
+        "ra": "mâdar râ"
+      ipas:
+        "bare": "mɒːˈdæɾ"
+        "yek": "jek mɒːˈdæɾ"
+        "suffix-i": "mɒːdæˈɾi"
+        "ra": "mɒːˈdæɾ ɾɒː"
+    - lemma: "پدر"
+      key: "pedar"
+      reading: "pedar"
+      ipa: "peˈdæɾ"
+      forms:
+        "bare": "پدر"
+        "yek": "یک پدر"
+        "suffix-i": "پدری"
+        "ra": "پدر را"
+      readings:
+        "bare": "pedar"
+        "yek": "yek pedar"
+        "suffix-i": "pedari"
+        "ra": "pedar râ"
+      ipas:
+        "bare": "peˈdæɾ"
+        "yek": "jek peˈdæɾ"
+        "suffix-i": "pedæˈɾi"
+        "ra": "peˈdæɾ ɾɒː"

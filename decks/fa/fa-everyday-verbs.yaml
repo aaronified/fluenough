@@ -1,0 +1,526 @@
+# Unit fa-everyday-verbs of the Persian A1 path (worker fa-B). 43 words, from the candidate list of the theme (kaikki.org dump, English Wiktionary, CC BY-SA), checked by sense against each word's own en.wiktionary page in the dump; words with no matching dump sense are left out and queued. Readings are written by hand under the Persian reading contract; ipa comes from the fa engine.
+schema: 1
+id: "fa-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1650"
+    target: "خوردن"
+    reading: "xordan"
+    ipa: "xoɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%B1%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خوردن خوب است.", reading: "xordan xub ast.", ipa: "xoɾˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خوردن است.", reading: "vaqt-e xordan ast.", ipa: "ˈvæɢte xoɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1651"
+    target: "آمدن"
+    reading: "âmadan"
+    ipa: "ɒːmæˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%85%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "آمدن خوب است.", reading: "âmadan xub ast.", ipa: "ɒːmæˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت آمدن است.", reading: "vaqt-e âmadan ast.", ipa: "ˈvæɢte ɒːmæˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1652"
+    target: "رفتن"
+    reading: "raftan"
+    ipa: "ɾæfˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%81%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "رفتن خوب است.", reading: "raftan xub ast.", ipa: "ɾæfˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت رفتن است.", reading: "vaqt-e raftan ast.", ipa: "ˈvæɢte ɾæfˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1653"
+    target: "خوابیدن"
+    reading: "xâbidan"
+    ipa: "xɒːbiˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D8%A8%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خوابیدن خوب است.", reading: "xâbidan xub ast.", ipa: "xɒːbiˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خوابیدن است.", reading: "vaqt-e xâbidan ast.", ipa: "ˈvæɢte xɒːbiˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1654"
+    target: "خواندن"
+    reading: "xândan"
+    ipa: "xɒːnˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خواندن خوب است.", reading: "xândan xub ast.", ipa: "xɒːnˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خواندن است.", reading: "vaqt-e xândan ast.", ipa: "ˈvæɢte xɒːnˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1655"
+    target: "نوشتن"
+    reading: "neveštan"
+    ipa: "neveʃˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D8%B4%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "نوشتن خوب است.", reading: "neveštan xub ast.", ipa: "neveʃˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت نوشتن است.", reading: "vaqt-e neveštan ast.", ipa: "ˈvæɢte neveʃˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1656"
+    target: "دیدن"
+    reading: "didan"
+    ipa: "diˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "دیدن خوب است.", reading: "didan xub ast.", ipa: "diˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت دیدن است.", reading: "vaqt-e didan ast.", ipa: "ˈvæɢte diˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1657"
+    target: "شنیدن"
+    reading: "šenidan"
+    ipa: "ʃeniˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%86%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "شنیدن خوب است.", reading: "šenidan xub ast.", ipa: "ʃeniˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت شنیدن است.", reading: "vaqt-e šenidan ast.", ipa: "ˈvæɢte ʃeniˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1658"
+    target: "فهمیدن"
+    reading: "fahmidan"
+    ipa: "fæhmiˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%87%D9%85%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "فهمیدن خوب است.", reading: "fahmidan xub ast.", ipa: "fæhmiˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت فهمیدن است.", reading: "vaqt-e fahmidan ast.", ipa: "ˈvæɢte fæhmiˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1659"
+    target: "دادن"
+    reading: "dâdan"
+    ipa: "dɒːˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "دادن خوب است.", reading: "dâdan xub ast.", ipa: "dɒːˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت دادن است.", reading: "vaqt-e dâdan ast.", ipa: "ˈvæɢte dɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1660"
+    target: "گرفتن"
+    reading: "gereftan"
+    ipa: "ɡeɾefˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%D9%81%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "گرفتن خوب است.", reading: "gereftan xub ast.", ipa: "ɡeɾefˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت گرفتن است.", reading: "vaqt-e gereftan ast.", ipa: "ˈvæɢte ɡeɾefˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1661"
+    target: "آوردن"
+    reading: "âvardan"
+    ipa: "ɒːvæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%88%D8%B1%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "آوردن خوب است.", reading: "âvardan xub ast.", ipa: "ɒːvæɾˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت آوردن است.", reading: "vaqt-e âvardan ast.", ipa: "ˈvæɢte ɒːvæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1662"
+    target: "بردن"
+    reading: "bordan"
+    ipa: "boɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "بردن خوب است.", reading: "bordan xub ast.", ipa: "boɾˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت بردن است.", reading: "vaqt-e bordan ast.", ipa: "ˈvæɢte boɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1663"
+    target: "بستن"
+    reading: "bastan"
+    ipa: "bæsˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B3%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "بستن خوب است.", reading: "bastan xub ast.", ipa: "bæsˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت بستن است.", reading: "vaqt-e bastan ast.", ipa: "ˈvæɢte bæsˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1664"
+    target: "شستن"
+    reading: "šostan"
+    ipa: "ʃosˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B3%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "شستن خوب است.", reading: "šostan xub ast.", ipa: "ʃosˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت شستن است.", reading: "vaqt-e šostan ast.", ipa: "ˈvæɢte ʃosˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1665"
+    target: "پختن"
+    reading: "poxtan"
+    ipa: "poxˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%AE%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "پختن خوب است.", reading: "poxtan xub ast.", ipa: "poxˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت پختن است.", reading: "vaqt-e poxtan ast.", ipa: "ˈvæɢte poxˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1666"
+    target: "خریدن"
+    reading: "xaridan"
+    ipa: "xæɾiˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خریدن خوب است.", reading: "xaridan xub ast.", ipa: "xæɾiˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خریدن است.", reading: "vaqt-e xaridan ast.", ipa: "ˈvæɢte xæɾiˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1667"
+    target: "فروختن"
+    reading: "foruxtan"
+    ipa: "foɾuxˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D9%88%D8%AE%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "فروختن خوب است.", reading: "foruxtan xub ast.", ipa: "foɾuxˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت فروختن است.", reading: "vaqt-e foruxtan ast.", ipa: "ˈvæɢte foɾuxˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1668"
+    target: "نشستن"
+    reading: "nešastan"
+    ipa: "neʃæsˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B4%D8%B3%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "نشستن خوب است.", reading: "nešastan xub ast.", ipa: "neʃæsˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت نشستن است.", reading: "vaqt-e nešastan ast.", ipa: "ˈvæɢte neʃæsˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1669"
+    target: "ایستادن"
+    reading: "istâdan"
+    ipa: "istɒːˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "ایستادن خوب است.", reading: "istâdan xub ast.", ipa: "istɒːˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت ایستادن است.", reading: "vaqt-e istâdan ast.", ipa: "ˈvæɢte istɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1670"
+    target: "خندیدن"
+    reading: "xandidan"
+    ipa: "xændiˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%86%D8%AF%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خندیدن خوب است.", reading: "xandidan xub ast.", ipa: "xændiˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خندیدن است.", reading: "vaqt-e xandidan ast.", ipa: "ˈvæɢte xændiˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1671"
+    target: "خواستن"
+    reading: "xâstan"
+    ipa: "xɒːsˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "خواستن خوب است.", reading: "xâstan xub ast.", ipa: "xɒːsˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خواستن است.", reading: "vaqt-e xâstan ast.", ipa: "ˈvæɢte xɒːsˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1672"
+    target: "داشتن"
+    reading: "dâštan"
+    ipa: "dɒːʃˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%B4%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "داشتن خوب است.", reading: "dâštan xub ast.", ipa: "dɒːʃˈtæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت داشتن است.", reading: "vaqt-e dâštan ast.", ipa: "ˈvæɢte dɒːʃˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1673"
+    target: "افتادن"
+    reading: "oftâdan"
+    ipa: "oftɒːˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%81%D8%AA%D8%A7%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "افتادن خوب است.", reading: "oftâdan xub ast.", ipa: "oftɒːˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت افتادن است.", reading: "vaqt-e oftâdan ast.", ipa: "ˈvæɢte oftɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1674"
+    target: "دویدن"
+    reading: "davidan"
+    ipa: "dæviˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "دویدن خوب است.", reading: "davidan xub ast.", ipa: "dæviˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت دویدن است.", reading: "vaqt-e davidan ast.", ipa: "ˈvæɢte dæviˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1675"
+    target: "پریدن"
+    reading: "paridan"
+    ipa: "pæɾiˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B1%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "پریدن خوب است.", reading: "paridan xub ast.", ipa: "pæɾiˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت پریدن است.", reading: "vaqt-e paridan ast.", ipa: "ˈvæɢte pæɾiˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1676"
+    target: "نوشیدن"
+    reading: "nušidan"
+    ipa: "nuʃiˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "نوشیدن خوب است.", reading: "nušidan xub ast.", ipa: "nuʃiˈdæn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت نوشیدن است.", reading: "vaqt-e nušidan ast.", ipa: "ˈvæɢte nuʃiˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1677"
+    target: "قدم زدن"
+    reading: "qadam zadan"
+    ipa: "ɢæˈdæm zæˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%AF%D9%85%20%D8%B2%D8%AF%D9%86" }
+    bases: [{ word: "قدم", base: "قدم", reading: "qadam" }, { word: "زدن", base: "زدن", reading: "zadan" }]
+    examples:
+      - { target: "قدم زدن خوب است.", reading: "qadam zadan xub ast.", ipa: "ɢæˈdæm zæˈdæn xub æst", bases: [{ word: "قدم", base: "قدم", reading: "qadam" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت قدم زدن است.", reading: "vaqt-e qadam zadan ast.", ipa: "ˈvæɢte ɢæˈdæm zæˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "قدم", base: "قدم", reading: "qadam" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1678"
+    target: "کار کردن"
+    reading: "kâr kardan"
+    ipa: "kɒːɾ kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "کار کردن خوب است.", reading: "kâr kardan xub ast.", ipa: "kɒːɾ kæɾˈdæn xub æst", bases: [{ word: "کار", ref: "fa-0412" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت کار کردن است.", reading: "vaqt-e kâr kardan ast.", ipa: "ˈvæɢte kɒːɾ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کار", ref: "fa-0412" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1679"
+    target: "صحبت کردن"
+    reading: "sohbat kardan"
+    ipa: "sohˈbæt kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D8%A8%D8%AA%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "صحبت کردن خوب است.", reading: "sohbat kardan xub ast.", ipa: "sohˈbæt kæɾˈdæn xub æst", bases: [{ word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت صحبت کردن است.", reading: "vaqt-e sohbat kardan ast.", ipa: "ˈvæɢte sohˈbæt kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1680"
+    target: "گوش دادن"
+    reading: "guš dâdan"
+    ipa: "ɡuʃ dɒːˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%B4%20%D8%AF%D8%A7%D8%AF%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "گوش دادن خوب است.", reading: "guš dâdan xub ast.", ipa: "ɡuʃ dɒːˈdæn xub æst", bases: [{ word: "گوش", base: "گوش", reading: "guš" }, { word: "دادن", ref: "fa-1659" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت گوش دادن است.", reading: "vaqt-e guš dâdan ast.", ipa: "ˈvæɢte ɡuʃ dɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "گوش", base: "گوش", reading: "guš" }, { word: "دادن", ref: "fa-1659" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1681"
+    target: "نگاه کردن"
+    reading: "negâh kardan"
+    ipa: "neˈɡɒːh kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%DA%AF%D8%A7%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "نگاه", base: "نگاه", reading: "negâh" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "نگاه کردن خوب است.", reading: "negâh kardan xub ast.", ipa: "neˈɡɒːh kæɾˈdæn xub æst", bases: [{ word: "نگاه", base: "نگاه", reading: "negâh" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت نگاه کردن است.", reading: "vaqt-e negâh kardan ast.", ipa: "ˈvæɢte neˈɡɒːh kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "نگاه", base: "نگاه", reading: "negâh" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1682"
+    target: "صبر کردن"
+    reading: "sabr kardan"
+    ipa: "sæbɾ kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A8%D8%B1%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "صبر", base: "صبر", reading: "sabr" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "صبر کردن خوب است.", reading: "sabr kardan xub ast.", ipa: "sæbɾ kæɾˈdæn xub æst", bases: [{ word: "صبر", base: "صبر", reading: "sabr" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت صبر کردن است.", reading: "vaqt-e sabr kardan ast.", ipa: "ˈvæɢte sæbɾ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "صبر", base: "صبر", reading: "sabr" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1683"
+    target: "شروع کردن"
+    reading: "šoru' kardan"
+    ipa: "ʃoˈɾuʔ kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%88%D8%B9%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "شروع کردن خوب است.", reading: "šoru' kardan xub ast.", ipa: "ʃoˈɾuʔ kæɾˈdæn xub æst", bases: [{ word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت شروع کردن است.", reading: "vaqt-e šoru' kardan ast.", ipa: "ˈvæɢte ʃoˈɾuʔ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1684"
+    target: "تمام کردن"
+    reading: "tamâm kardan"
+    ipa: "tæˈmɒːm kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%A7%D9%85%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "تمام کردن خوب است.", reading: "tamâm kardan xub ast.", ipa: "tæˈmɒːm kæɾˈdæn xub æst", bases: [{ word: "تمام", base: "تمام", reading: "tamâm" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت تمام کردن است.", reading: "vaqt-e tamâm kardan ast.", ipa: "ˈvæɢte tæˈmɒːm kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "تمام", base: "تمام", reading: "tamâm" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1685"
+    target: "کمک کردن"
+    reading: "komak kardan"
+    ipa: "koˈmæk kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%85%DA%A9%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "کمک", base: "کمک", reading: "komak" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "کمک کردن خوب است.", reading: "komak kardan xub ast.", ipa: "koˈmæk kæɾˈdæn xub æst", bases: [{ word: "کمک", base: "کمک", reading: "komak" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت کمک کردن است.", reading: "vaqt-e komak kardan ast.", ipa: "ˈvæɢte koˈmæk kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کمک", base: "کمک", reading: "komak" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1686"
+    target: "گریه کردن"
+    reading: "gerye kardan"
+    ipa: "ɡeɾˈje kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%DB%8C%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "گریه", base: "گریه", reading: "gerye" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "گریه کردن خوب است.", reading: "gerye kardan xub ast.", ipa: "ɡeɾˈje kæɾˈdæn xub æst", bases: [{ word: "گریه", base: "گریه", reading: "gerye" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت گریه کردن است.", reading: "vaqt-e gerye kardan ast.", ipa: "ˈvæɢte ɡeɾˈje kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "گریه", base: "گریه", reading: "gerye" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1687"
+    target: "بازی کردن"
+    reading: "bâzi kardan"
+    ipa: "bɒːˈzi kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2%DB%8C%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "بازی", base: "بازی", reading: "bâzi" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "بازی کردن خوب است.", reading: "bâzi kardan xub ast.", ipa: "bɒːˈzi kæɾˈdæn xub æst", bases: [{ word: "بازی", base: "بازی", reading: "bâzi" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت بازی کردن است.", reading: "vaqt-e bâzi kardan ast.", ipa: "ˈvæɢte bɒːˈzi kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "بازی", base: "بازی", reading: "bâzi" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1688"
+    target: "یاد گرفتن"
+    reading: "yâd gereftan"
+    ipa: "jɒːd ɡeɾefˈtæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D8%A7%D8%AF%20%DA%AF%D8%B1%D9%81%D8%AA%D9%86" }
+    bases: [{ word: "یاد", base: "یاد", reading: "yâd" }]
+    examples:
+      - { target: "یاد گرفتن خوب است.", reading: "yâd gereftan xub ast.", ipa: "jɒːd ɡeɾefˈtæn xub æst", bases: [{ word: "یاد", base: "یاد", reading: "yâd" }, { word: "گرفتن", ref: "fa-1660" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت یاد گرفتن است.", reading: "vaqt-e yâd gereftan ast.", ipa: "ˈvæɢte jɒːd ɡeɾefˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "یاد", base: "یاد", reading: "yâd" }, { word: "گرفتن", ref: "fa-1660" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1689"
+    target: "یاد دادن"
+    reading: "yâd dâdan"
+    ipa: "jɒːd dɒːˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D8%A7%D8%AF%20%D8%AF%D8%A7%D8%AF%D9%86" }
+    bases: [{ word: "یاد", base: "یاد", reading: "yâd" }]
+    examples:
+      - { target: "یاد دادن خوب است.", reading: "yâd dâdan xub ast.", ipa: "jɒːd dɒːˈdæn xub æst", bases: [{ word: "یاد", base: "یاد", reading: "yâd" }, { word: "دادن", ref: "fa-1659" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت یاد دادن است.", reading: "vaqt-e yâd dâdan ast.", ipa: "ˈvæɢte jɒːd dɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "یاد", base: "یاد", reading: "yâd" }, { word: "دادن", ref: "fa-1659" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1690"
+    target: "حرف زدن"
+    reading: "harf zadan"
+    ipa: "hæɾf zæˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B1%D9%81%20%D8%B2%D8%AF%D9%86" }
+    bases: [{ word: "حرف", base: "حرف", reading: "harf" }, { word: "زدن", base: "زدن", reading: "zadan" }]
+    examples:
+      - { target: "حرف زدن خوب است.", reading: "harf zadan xub ast.", ipa: "hæɾf zæˈdæn xub æst", bases: [{ word: "حرف", base: "حرف", reading: "harf" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت حرف زدن است.", reading: "vaqt-e harf zadan ast.", ipa: "ˈvæɢte hæɾf zæˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "حرف", base: "حرف", reading: "harf" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1691"
+    target: "جستجو کردن"
+    reading: "jostojo kardan"
+    ipa: "dʒostoˈdʒo kæɾˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%20%DA%A9%D8%B1%D8%AF%D9%86" }
+    bases: [{ word: "جستجو", base: "جستجو", reading: "jostojo" }, { word: "کردن", base: "کردن", reading: "kardan" }]
+    examples:
+      - { target: "جستجو کردن خوب است.", reading: "jostojo kardan xub ast.", ipa: "dʒostoˈdʒo kæɾˈdæn xub æst", bases: [{ word: "جستجو", base: "جستجو", reading: "jostojo" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت جستجو کردن است.", reading: "vaqt-e jostojo kardan ast.", ipa: "ˈvæɢte dʒostoˈdʒo kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "جستجو", base: "جستجو", reading: "jostojo" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1692"
+    target: "بیدار شدن"
+    reading: "bidâr šodan"
+    ipa: "biˈdɒːɾ ʃoˈdæn"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%AF%D8%A7%D8%B1%20%D8%B4%D8%AF%D9%86" }
+    bases: [{ word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدن", base: "شدن", reading: "šodan" }]
+    examples:
+      - { target: "بیدار شدن خوب است.", reading: "bidâr šodan xub ast.", ipa: "biˈdɒːɾ ʃoˈdæn xub æst", bases: [{ word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت بیدار شدن است.", reading: "vaqt-e bidâr šodan ast.", ipa: "ˈvæɢte biˈdɒːɾ ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "ast" }] }
