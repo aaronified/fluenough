@@ -1,0 +1,261 @@
+schema: 1
+id: "id-time"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1930"
+    target: "minggu"
+    ipa: "ˈmiŋɡu"
+    pos: "noun"
+    tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Minggu ini kami makan di rumah.", ipa: "ˈmiŋɡu ˈini ˈkami ˈmakan di ˈrumah", bases: [{ word: "Minggu", base: "minggu" }, { word: "ini", base: "ini" }, { word: "kami", base: "kami" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya tinggal di sini dua minggu.", ipa: "ˈsaja ˈtiŋɡal di ˈsini ˈdua ˈmiŋɡu", bases: [{ word: "Saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }, { word: "dua", base: "dua" }, { word: "minggu", base: "minggu" }] }
+  - id: "id-1931"
+    target: "bulan"
+    ipa: "ˈbulan"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Bulan ini kami makan di rumah.", ipa: "ˈbulan ˈini ˈkami ˈmakan di ˈrumah", bases: [{ word: "Bulan", base: "bulan" }, { word: "ini", base: "ini" }, { word: "kami", base: "kami" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya tinggal di sini dua bulan.", ipa: "ˈsaja ˈtiŋɡal di ˈsini ˈdua ˈbulan", bases: [{ word: "Saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }, { word: "dua", base: "dua" }, { word: "bulan", base: "bulan" }] }
+  - id: "id-1932"
+    target: "jam"
+    ipa: "dʒam"
+    pos: "noun"
+    tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Jam berapa?", ipa: "dʒam bəˈrapa", bases: [{ word: "Jam", base: "jam" }, { word: "berapa", base: "berapa" }] }
+      - { target: "Tunggu dua jam.", ipa: "ˈtuŋɡu ˈdua dʒam", bases: [{ word: "Tunggu", base: "tunggu" }, { word: "dua", base: "dua" }, { word: "jam", base: "jam" }] }
+  - id: "id-1933"
+    target: "menit"
+    ipa: "məˈnit"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Tunggu dua menit.", ipa: "ˈtuŋɡu ˈdua məˈnit", bases: [{ word: "Tunggu", base: "tunggu" }, { word: "dua", base: "dua" }, { word: "menit", base: "menit" }] }
+      - { target: "Satu menit, tolong.", ipa: "ˈsatu məˈnit ˈtɔlɔŋ", bases: [{ word: "Satu", base: "satu" }, { word: "menit", base: "menit" }, { word: "tolong", base: "tolong" }] }
+  - id: "id-1934"
+    target: "detik"
+    ipa: "dəˈtik"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Tunggu satu detik.", ipa: "ˈtuŋɡu ˈsatu dəˈtik", bases: [{ word: "Tunggu", base: "tunggu" }, { word: "satu", base: "satu" }, { word: "detik", base: "detik" }] }
+      - { target: "Dua detik.", ipa: "ˈdua dəˈtik", bases: [{ word: "Dua", base: "dua" }, { word: "detik", base: "detik" }] }
+  - id: "id-1935"
+    target: "pagi"
+    ipa: "ˈpaɡi"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Saya mandi pagi.", ipa: "ˈsaja ˈmandi ˈpaɡi", bases: [{ word: "Saya", base: "saya" }, { word: "mandi", base: "mandi" }, { word: "pagi", base: "pagi" }] }
+      - { target: "Selamat pagi, Ibu.", ipa: "səˈlamat ˈpaɡi ˈibu", bases: [{ word: "Selamat", base: "selamat" }, { word: "pagi", base: "pagi" }, { word: "Ibu", base: "ibu" }] }
+  - id: "id-1936"
+    target: "siang"
+    ipa: "ˈsiaŋ"
+    pos: "noun"
+    tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya makan siang di rumah.", ipa: "ˈsaja ˈmakan ˈsiaŋ di ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "siang", base: "siang" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Siang ini saya pulang.", ipa: "ˈsiaŋ ˈini ˈsaja ˈpulaŋ", bases: [{ word: "Siang", base: "siang" }, { word: "ini", base: "ini" }, { word: "saya", base: "saya" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1937"
+    target: "sore"
+    ipa: "ˈsore"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Sore ini saya pulang.", ipa: "ˈsore ˈini ˈsaja ˈpulaŋ", bases: [{ word: "Sore", base: "sore" }, { word: "ini", base: "ini" }, { word: "saya", base: "saya" }, { word: "pulang", base: "pulang" }] }
+      - { target: "Ayah pulang sore.", ipa: "ˈajah ˈpulaŋ ˈsore", bases: [{ word: "Ayah", base: "ayah" }, { word: "pulang", base: "pulang" }, { word: "sore", base: "sore" }] }
+  - id: "id-1938"
+    target: "malam"
+    ipa: "ˈmalam"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Saya tidur malam.", ipa: "ˈsaja ˈtidur ˈmalam", bases: [{ word: "Saya", base: "saya" }, { word: "tidur", base: "tidur" }, { word: "malam", base: "malam" }] }
+      - { target: "Malam ini kami makan.", ipa: "ˈmalam ˈini ˈkami ˈmakan", bases: [{ word: "Malam", base: "malam" }, { word: "ini", base: "ini" }, { word: "kami", base: "kami" }, { word: "makan", base: "makan" }] }
+  - id: "id-1939"
+    target: "sekarang"
+    ipa: "səˈkaraŋ"
+    pos: "adv"
+    tags: ["adv", "time"]
+    bases: "self"
+    examples:
+      - { target: "Kamu makan sekarang?", ipa: "ˈkamu ˈmakan səˈkaraŋ", bases: [{ word: "Kamu", base: "kamu" }, { word: "makan", base: "makan" }, { word: "sekarang", base: "sekarang" }] }
+      - { target: "Saya pulang sekarang.", ipa: "ˈsaja ˈpulaŋ səˈkaraŋ", bases: [{ word: "Saya", base: "saya" }, { word: "pulang", base: "pulang" }, { word: "sekarang", base: "sekarang" }] }
+  - id: "id-1940"
+    target: "nanti"
+    ipa: "ˈnanti"
+    pos: "adv"
+    tags: ["adv", "time"]
+    bases: "self"
+    examples:
+      - { target: "Saya makan nanti.", ipa: "ˈsaja ˈmakan ˈnanti", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "nanti", base: "nanti" }] }
+      - { target: "Sampai nanti.", ipa: "ˈsampai ˈnanti", bases: [{ word: "Sampai", base: "sampai" }, { word: "nanti", base: "nanti" }] }
+  - id: "id-1941"
+    target: "kemarin"
+    ipa: "kəˈmarin"
+    pos: "adv"
+    tags: ["adv", "time"]
+    bases: "self"
+    examples:
+      - { target: "Saya makan kemarin.", ipa: "ˈsaja ˈmakan kəˈmarin", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "kemarin", base: "kemarin" }] }
+      - { target: "Kemarin ibu pulang.", ipa: "kəˈmarin ˈibu ˈpulaŋ", bases: [{ word: "Kemarin", base: "kemarin" }, { word: "ibu", base: "ibu" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1942"
+    target: "lusa"
+    ipa: "ˈlusa"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Lusa saya pulang.", ipa: "ˈlusa ˈsaja ˈpulaŋ", bases: [{ word: "Lusa", base: "lusa" }, { word: "saya", base: "saya" }, { word: "pulang", base: "pulang" }] }
+      - { target: "Lusa kamu makan di rumah?", ipa: "ˈlusa ˈkamu ˈmakan di ˈrumah", bases: [{ word: "Lusa", base: "lusa" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1943"
+    target: "dulu"
+    ipa: "ˈdulu"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dulu saya tinggal di sini.", ipa: "ˈdulu ˈsaja ˈtiŋɡal di ˈsini", bases: [{ word: "Dulu", base: "dulu" }, { word: "saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Dulu ibu tidak tahu.", ipa: "ˈdulu ˈibu ˈtidak ˈtahu", bases: [{ word: "Dulu", base: "dulu" }, { word: "ibu", base: "ibu" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1944"
+    target: "waktu"
+    ipa: "ˈwaktu"
+    pos: "noun"
+    tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini waktu makan.", ipa: "ˈini ˈwaktu ˈmakan", bases: [{ word: "Ini", base: "ini" }, { word: "waktu", base: "waktu" }, { word: "makan", base: "makan" }] }
+      - { target: "Ini waktu saya tidur.", ipa: "ˈini ˈwaktu ˈsaja ˈtidur", bases: [{ word: "Ini", base: "ini" }, { word: "waktu", base: "waktu" }, { word: "saya", base: "saya" }, { word: "tidur", base: "tidur" }] }
+  - id: "id-1945"
+    target: "kini"
+    ipa: "ˈkini"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kini saya tahu.", ipa: "ˈkini ˈsaja ˈtahu", bases: [{ word: "Kini", base: "kini" }, { word: "saya", base: "saya" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Kini saya tinggal di sini.", ipa: "ˈkini ˈsaja ˈtiŋɡal di ˈsini", bases: [{ word: "Kini", base: "kini" }, { word: "saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+  - id: "id-1946"
+    target: "pekan"
+    ipa: "pəˈkan"
+    pos: "noun"
+    tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tinggal di sini satu pekan.", ipa: "ˈsaja ˈtiŋɡal di ˈsini ˈsatu pəˈkan", bases: [{ word: "Saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }, { word: "satu", base: "satu" }, { word: "pekan", base: "pekan" }] }
+      - { target: "Pekan ini ibu pulang.", ipa: "pəˈkan ˈini ˈibu ˈpulaŋ", bases: [{ word: "Pekan", base: "pekan" }, { word: "ini", base: "ini" }, { word: "ibu", base: "ibu" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1947"
+    target: "masa"
+    ipa: "ˈmasa"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Ini masa kecil saya.", ipa: "ˈini ˈmasa kəˈtʃil ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "masa", base: "masa" }, { word: "kecil", base: "kecil" }, { word: "saya", base: "saya" }] }
+      - { target: "Ini masa makan.", ipa: "ˈini ˈmasa ˈmakan", bases: [{ word: "Ini", base: "ini" }, { word: "masa", base: "masa" }, { word: "makan", base: "makan" }] }
+  - id: "id-1948"
+    target: "abad"
+    ipa: "ˈabad"
+    pos: "noun"
+    tags: ["noun", "time"]
+    bases: "self"
+    examples:
+      - { target: "Ini abad dua puluh.", ipa: "ˈini ˈabad ˈdua ˈpuluh", bases: [{ word: "Ini", base: "ini" }, { word: "abad", base: "abad" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }] }
+      - { target: "Dua abad.", ipa: "ˈdua ˈabad", bases: [{ word: "Dua", base: "dua" }, { word: "abad", base: "abad" }] }
+  - id: "id-1949"
+    target: "sudah"
+    ipa: "ˈsudah"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya sudah makan.", ipa: "ˈsaja ˈsudah ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "sudah", base: "sudah" }, { word: "makan", base: "makan" }] }
+      - { target: "Sudah, terima kasih.", ipa: "ˈsudah təˈrima ˈkasih", bases: [{ word: "Sudah", base: "sudah" }, { word: "terima", base: "terima" }, { word: "kasih", base: "kasih" }] }
+  - id: "id-1950"
+    target: "belum"
+    ipa: "bəˈlum"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya belum makan.", ipa: "ˈsaja bəˈlum ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "belum", base: "belum" }, { word: "makan", base: "makan" }] }
+      - { target: "Ibu belum tidur.", ipa: "ˈibu bəˈlum ˈtidur", bases: [{ word: "Ibu", base: "ibu" }, { word: "belum", base: "belum" }, { word: "tidur", base: "tidur" }] }
+  - id: "id-1951"
+    target: "akan"
+    ipa: "ˈakan"
+    pos: "particle"
+    tags: ["particle", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya akan makan.", ipa: "ˈsaja ˈakan ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "akan", base: "akan" }, { word: "makan", base: "makan" }] }
+      - { target: "Dia akan pulang.", ipa: "ˈdia ˈakan ˈpulaŋ", bases: [{ word: "Dia", base: "dia" }, { word: "akan", base: "akan" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1952"
+    target: "sedang"
+    ipa: "səˈdaŋ"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya sedang makan.", ipa: "ˈsaja səˈdaŋ ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "sedang", base: "sedang" }, { word: "makan", base: "makan" }] }
+      - { target: "Ibu sedang tidur.", ipa: "ˈibu səˈdaŋ ˈtidur", bases: [{ word: "Ibu", base: "ibu" }, { word: "sedang", base: "sedang" }, { word: "tidur", base: "tidur" }] }
+  - id: "id-1953"
+    target: "pernah"
+    ipa: "pərˈnah"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kamu pernah makan itu?", ipa: "ˈkamu pərˈnah ˈmakan ˈitu", bases: [{ word: "Kamu", base: "kamu" }, { word: "pernah", base: "pernah" }, { word: "makan", base: "makan" }, { word: "itu", base: "itu" }] }
+      - { target: "Saya pernah ke sana.", ipa: "ˈsaja pərˈnah kə ˈsana", bases: [{ word: "Saya", base: "saya" }, { word: "pernah", base: "pernah" }, { word: "ke", base: "ke" }, { word: "sana", base: "sana" }] }
+  - id: "id-1954"
+    target: "tadi"
+    ipa: "ˈtadi"
+    pos: "adv"
+    tags: ["adv", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya makan tadi.", ipa: "ˈsaja ˈmakan ˈtadi", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "tadi", base: "tadi" }] }
+      - { target: "Ibu tadi di sini.", ipa: "ˈibu ˈtadi di ˈsini", bases: [{ word: "Ibu", base: "ibu" }, { word: "tadi", base: "tadi" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }

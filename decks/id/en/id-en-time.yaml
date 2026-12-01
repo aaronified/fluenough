@@ -1,0 +1,441 @@
+schema: 1
+id: "id-en-time"
+kind: "layer"
+core: "id-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time"
+description: "Indonesian words for the theme time, with an English meaning and two example sentences for each. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "id-1930":
+    native: "week"
+    notes:
+      "n1": "Minggu is the everyday word for week. Pekan means the same."
+    examples:
+      "Minggu ini kami makan di rumah.":
+        native: "This week we eat at home."
+        bases:
+          "Minggu": "week"
+          "ini": "this"
+          "kami": "we"
+          "makan": "eat"
+          "di": "at"
+          "rumah": "house"
+      "Saya tinggal di sini dua minggu.":
+        native: "I live here for two weeks."
+        bases:
+          "Saya": "I"
+          "tinggal": "live"
+          "di": "at"
+          "sini": "here"
+          "dua": "two"
+          "minggu": "week"
+  "id-1931":
+    native: "month"
+    examples:
+      "Bulan ini kami makan di rumah.":
+        native: "This month we eat at home."
+        bases:
+          "Bulan": "month"
+          "ini": "this"
+          "kami": "we"
+          "makan": "eat"
+          "di": "at"
+          "rumah": "house"
+      "Saya tinggal di sini dua bulan.":
+        native: "I live here for two months."
+        bases:
+          "Saya": "I"
+          "tinggal": "live"
+          "di": "at"
+          "sini": "here"
+          "dua": "two"
+          "bulan": "month"
+  "id-1932":
+    native: "hour; o'clock"
+    notes:
+      "n1": "Jam is an hour, or a clock. Jam berapa asks what time it is."
+    examples:
+      "Jam berapa?":
+        native: "What time is it?"
+        bases:
+          "Jam": "hour"
+          "berapa": "how many"
+      "Tunggu dua jam.":
+        native: "Wait two hours."
+        bases:
+          "Tunggu": "wait"
+          "dua": "two"
+          "jam": "hour"
+  "id-1933":
+    native: "minute"
+    examples:
+      "Tunggu dua menit.":
+        native: "Wait two minutes."
+        bases:
+          "Tunggu": "wait"
+          "dua": "two"
+          "menit": "minute"
+      "Satu menit, tolong.":
+        native: "One minute, please."
+        bases:
+          "Satu": "one"
+          "menit": "minute"
+          "tolong": "please"
+  "id-1934":
+    native: "second"
+    examples:
+      "Tunggu satu detik.":
+        native: "Wait one second."
+        bases:
+          "Tunggu": "wait"
+          "satu": "one"
+          "detik": "second"
+      "Dua detik.":
+        native: "Two seconds."
+        bases:
+          "Dua": "two"
+          "detik": "second"
+  "id-1935":
+    native: "morning"
+    examples:
+      "Saya mandi pagi.":
+        native: "I bathe in the morning."
+        bases:
+          "Saya": "I"
+          "mandi": "bathe"
+          "pagi": "morning"
+      "Selamat pagi, Ibu.":
+        native: "Good morning, Mother."
+        bases:
+          "Selamat": "good"
+          "pagi": "morning"
+          "Ibu": "mother"
+  "id-1936":
+    native: "midday; daytime"
+    notes:
+      "n1": "Siang is the middle of the day. Makan siang is lunch."
+    examples:
+      "Saya makan siang di rumah.":
+        native: "I eat lunch at home."
+        bases:
+          "Saya": "I"
+          "makan": "eat"
+          "siang": "midday"
+          "di": "at"
+          "rumah": "house"
+      "Siang ini saya pulang.":
+        native: "I go home this afternoon."
+        bases:
+          "Siang": "midday"
+          "ini": "this"
+          "saya": "I"
+          "pulang": "go home"
+  "id-1937":
+    native: "afternoon"
+    examples:
+      "Sore ini saya pulang.":
+        native: "I go home this afternoon."
+        bases:
+          "Sore": "afternoon"
+          "ini": "this"
+          "saya": "I"
+          "pulang": "go home"
+      "Ayah pulang sore.":
+        native: "Father comes home in the afternoon."
+        bases:
+          "Ayah": "father"
+          "pulang": "go home"
+          "sore": "afternoon"
+  "id-1938":
+    native: "night; evening"
+    examples:
+      "Saya tidur malam.":
+        native: "I sleep at night."
+        bases:
+          "Saya": "I"
+          "tidur": "sleep"
+          "malam": "night"
+      "Malam ini kami makan.":
+        native: "We eat tonight."
+        bases:
+          "Malam": "night"
+          "ini": "this"
+          "kami": "we"
+          "makan": "eat"
+  "id-1939":
+    native: "now"
+    examples:
+      "Kamu makan sekarang?":
+        native: "Do you eat now?"
+        bases:
+          "Kamu": "you"
+          "makan": "eat"
+          "sekarang": "now"
+      "Saya pulang sekarang.":
+        native: "I go home now."
+        bases:
+          "Saya": "I"
+          "pulang": "go home"
+          "sekarang": "now"
+  "id-1940":
+    native: "later"
+    examples:
+      "Saya makan nanti.":
+        native: "I will eat later."
+        bases:
+          "Saya": "I"
+          "makan": "eat"
+          "nanti": "later"
+      "Sampai nanti.":
+        native: "See you later."
+        bases:
+          "Sampai": "until"
+          "nanti": "later"
+  "id-1941":
+    native: "yesterday"
+    examples:
+      "Saya makan kemarin.":
+        native: "I ate yesterday."
+        bases:
+          "Saya": "I"
+          "makan": "eat"
+          "kemarin": "yesterday"
+      "Kemarin ibu pulang.":
+        native: "Mother went home yesterday."
+        bases:
+          "Kemarin": "yesterday"
+          "ibu": "mother"
+          "pulang": "go home"
+  "id-1942":
+    native: "the day after tomorrow"
+    examples:
+      "Lusa saya pulang.":
+        native: "I go home the day after tomorrow."
+        bases:
+          "Lusa": "the day after tomorrow"
+          "saya": "I"
+          "pulang": "go home"
+      "Lusa kamu makan di rumah?":
+        native: "Will you eat at home the day after tomorrow?"
+        bases:
+          "Lusa": "the day after tomorrow"
+          "kamu": "you"
+          "makan": "eat"
+          "di": "at"
+          "rumah": "house"
+  "id-1943":
+    native: "before; in the past"
+    notes:
+      "n1": "Dulu means in the past, and it goes before the verb, as in dulu tinggal, used to live."
+    examples:
+      "Dulu saya tinggal di sini.":
+        native: "I used to live here."
+        bases:
+          "Dulu": "before"
+          "saya": "I"
+          "tinggal": "live"
+          "di": "at"
+          "sini": "here"
+      "Dulu ibu tidak tahu.":
+        native: "Mother did not know before."
+        bases:
+          "Dulu": "before"
+          "ibu": "mother"
+          "tidak": "not"
+          "tahu": "know"
+  "id-1944":
+    native: "time; occasion"
+    notes:
+      "n1": "Waktu is a time or an occasion, as in waktu makan, mealtime."
+    examples:
+      "Ini waktu makan.":
+        native: "It is mealtime."
+        bases:
+          "Ini": "this"
+          "waktu": "time"
+          "makan": "eat"
+      "Ini waktu saya tidur.":
+        native: "This is my time to sleep."
+        bases:
+          "Ini": "this"
+          "waktu": "time"
+          "saya": "my"
+          "tidur": "sleep"
+  "id-1945":
+    native: "now (formal)"
+    notes:
+      "n1": "Kini means now. It is more formal than sekarang."
+    examples:
+      "Kini saya tahu.":
+        native: "Now I know."
+        bases:
+          "Kini": "now"
+          "saya": "I"
+          "tahu": "know"
+      "Kini saya tinggal di sini.":
+        native: "Now I live here."
+        bases:
+          "Kini": "now"
+          "saya": "I"
+          "tinggal": "live"
+          "di": "at"
+          "sini": "here"
+  "id-1946":
+    native: "week"
+    notes:
+      "n1": "Pekan means week, the same as minggu."
+    examples:
+      "Saya tinggal di sini satu pekan.":
+        native: "I live here for one week."
+        bases:
+          "Saya": "I"
+          "tinggal": "live"
+          "di": "at"
+          "sini": "here"
+          "satu": "one"
+          "pekan": "week"
+      "Pekan ini ibu pulang.":
+        native: "Mother goes home this week."
+        bases:
+          "Pekan": "week"
+          "ini": "this"
+          "ibu": "mother"
+          "pulang": "go home"
+  "id-1947":
+    native: "period; time of life"
+    examples:
+      "Ini masa kecil saya.":
+        native: "This is my childhood."
+        bases:
+          "Ini": "this"
+          "masa": "period"
+          "kecil": "small"
+          "saya": "my"
+      "Ini masa makan.":
+        native: "It is mealtime."
+        bases:
+          "Ini": "this"
+          "masa": "period"
+          "makan": "eat"
+  "id-1948":
+    native: "century"
+    examples:
+      "Ini abad dua puluh.":
+        native: "This is the twentieth century."
+        bases:
+          "Ini": "this"
+          "abad": "century"
+          "dua": "two"
+          "puluh": "-ty"
+      "Dua abad.":
+        native: "Two centuries."
+        bases:
+          "Dua": "two"
+          "abad": "century"
+  "id-1949":
+    native: "already"
+    notes:
+      "n1": "Sudah goes before a verb to show that something is done, as in sudah makan, already eaten. Sudah also means enough."
+    examples:
+      "Saya sudah makan.":
+        native: "I have already eaten."
+        bases:
+          "Saya": "I"
+          "sudah": "already"
+          "makan": "eat"
+      "Sudah, terima kasih.":
+        native: "Enough, thank you."
+        bases:
+          "Sudah": "already"
+          "terima": "receive"
+          "kasih": "thanks"
+  "id-1950":
+    native: "not yet"
+    notes:
+      "n1": "Belum goes before a verb, as in belum makan, not yet eaten."
+    examples:
+      "Saya belum makan.":
+        native: "I have not eaten yet."
+        bases:
+          "Saya": "I"
+          "belum": "not yet"
+          "makan": "eat"
+      "Ibu belum tidur.":
+        native: "Mother has not slept yet."
+        bases:
+          "Ibu": "mother"
+          "belum": "not yet"
+          "tidur": "sleep"
+  "id-1951":
+    native: "will"
+    notes:
+      "n1": "Akan goes before a verb and marks the future, as in akan makan, will eat."
+    examples:
+      "Saya akan makan.":
+        native: "I will eat."
+        bases:
+          "Saya": "I"
+          "akan": "will"
+          "makan": "eat"
+      "Dia akan pulang.":
+        native: "He will go home."
+        bases:
+          "Dia": "he or she"
+          "akan": "will"
+          "pulang": "go home"
+  "id-1952":
+    native: "in the middle of (doing)"
+    notes:
+      "n1": "Sedang goes before a verb for an action in progress, as in sedang makan, eating now."
+    examples:
+      "Saya sedang makan.":
+        native: "I am eating."
+        bases:
+          "Saya": "I"
+          "sedang": "in the middle of"
+          "makan": "eat"
+      "Ibu sedang tidur.":
+        native: "Mother is sleeping."
+        bases:
+          "Ibu": "mother"
+          "sedang": "in the middle of"
+          "tidur": "sleep"
+  "id-1953":
+    native: "ever; once"
+    notes:
+      "n1": "Pernah goes before a verb for having done something before. Tidak pernah means never."
+    examples:
+      "Kamu pernah makan itu?":
+        native: "Have you ever eaten that?"
+        bases:
+          "Kamu": "you"
+          "pernah": "ever"
+          "makan": "eat"
+          "itu": "that"
+      "Saya pernah ke sana.":
+        native: "I have been there before."
+        bases:
+          "Saya": "I"
+          "pernah": "ever"
+          "ke": "to"
+          "sana": "there"
+  "id-1954":
+    native: "a moment ago"
+    notes:
+      "n1": "Tadi is the past: a moment ago, or earlier today. It is not used for the future."
+    examples:
+      "Saya makan tadi.":
+        native: "I ate a moment ago."
+        bases:
+          "Saya": "I"
+          "makan": "eat"
+          "tadi": "a moment ago"
+      "Ibu tadi di sini.":
+        native: "Mother was here a moment ago."
+        bases:
+          "Ibu": "mother"
+          "tadi": "a moment ago"
+          "di": "at"
+          "sini": "here"
