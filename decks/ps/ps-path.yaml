@@ -167,7 +167,8 @@ units:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Pashto on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Pashto on the theme groceries" } }
-  - planned: { id: "ps-market", theme: "market", words: 8 }
+  - decks: ["ps-market", "*"]
+    words: 3
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Pashto on the theme market" } }
     reading_passages:

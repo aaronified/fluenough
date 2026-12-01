@@ -1,0 +1,45 @@
+# Pashto A1 word unit ps-market. Sources read: en.wiktionary.org entry of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-market"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-2900"
+    target: "پيسې"
+    reading: "paise"
+    ipa: "paise"
+    pos: "noun"
+    gender: "f"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%8A%D8%B3%DB%90" }]
+    bases: "self"
+    examples:
+      - { target: "دا پيسې دي.", reading: "dā paise di.", ipa: "dɑ paise di", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "پيسې", base: "پيسې", reading: "paise" }, { word: "دي", base: "دی", reading: "di" }] }
+      - { target: "پيسې دلته دي.", reading: "paise də́lta di.", ipa: "paise ˈdəlta di", bases: [{ word: "پيسې", base: "پيسې", reading: "paise" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دي", base: "دی", reading: "di" }] }
+  - id: "ps-2901"
+    target: "ګران"
+    reading: "grān"
+    ipa: "ɡrɑn"
+    pos: "adj"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AB%D8%B1%D8%A7%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای ګران دی.", reading: "dā čāy grān day.", ipa: "dɑ tʃɑj ɡrɑn daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "ګران", base: "ګران", reading: "grān" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا کور ګران دی.", reading: "dā kor grān day.", ipa: "dɑ kor ɡrɑn daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "ګران", base: "ګران", reading: "grān" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2902"
+    target: "ارزان"
+    reading: "arzān"
+    ipa: "arzɑn"
+    pos: "adj"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%B2%D8%A7%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا کور ارزان دی.", reading: "dā kor arzān day.", ipa: "dɑ kor arzɑn daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "ارزان", base: "ارزان", reading: "arzān" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ډوډۍ ارزانه ده.", reading: "dā ḍoḍə́y arzāna da.", ipa: "dɑ ɖoˈɖəj arzɑna da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ډوډۍ", base: "ډوډۍ", reading: "ḍoḍə́y" }, { word: "ارزانه", base: "ارزانه", reading: "arzāna" }, { word: "ده", base: "دی", reading: "da" }] }
