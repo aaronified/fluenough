@@ -1052,7 +1052,16 @@ class Transliteration(Validated):
         self.assertEqual(validate_decks._untransliterated("брат", "ru", own), [])
         self.assertEqual(validate_decks._untransliterated("брат", "en"), ["брат"])
 
+    def _a_ukrainian_word_keeps_its_apostrophe_and_letters(self) -> None:
+        for word in ("п'ять", "імʼя", "дев’ять", "ї́жа", "ґанок"):
+            self.assertEqual(
+                validate_decks._untransliterated(f"{word} (x)", "en"), [])
+            self.assertEqual(validate_decks._untransliterated(word, "en"), [word])
+        own = validate_decks._SCRIPT_BLOCK["cyrillic"]
+        self.assertEqual(validate_decks._untransliterated("п'ять", "uk", own), [])
+
     def test_cyrillic_and_stress_marks(self) -> None:
+        self._a_ukrainian_word_keeps_its_apostrophe_and_letters()
         self._a_stress_mark_stays_inside_a_cyrillic_word()
         self._a_russian_core_reads_cyrillic_as_written()
 

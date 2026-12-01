@@ -831,6 +831,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return _dutch(text, hint)
     if lang == "ru":
         return _russian(text, hint)
+    if lang == "uk":
+        return _ukrainian(text, hint)
     if lang == "el":
         return _greek(text, hint)
     if lang == "pl":
@@ -3943,6 +3945,234 @@ def _ru_word(letters: str, stress: int | None, clitic: bool
                 break
         atoms.insert(pos, ("M", "ˈ"))
     return "".join(a[1] for a in atoms), guessed
+
+
+# --- Ukrainian ---------------------------------------------------------------
+
+# Standard Ukrainian, broad, in the symbols of the decks/uk cards. Sources
+# (CC BY-SA, read 2026-12-01): en.wikipedia.org "Ukrainian phonology" and
+# "Romanization of Ukrainian" (the 2010 national system).
+#
+# IPA. Vowels: а ɑ, е ɛ, и ɪ, і i, о ɔ, у u; є ɛ, ю u, я ɑ, with a glide or a
+# soft consonant before them (below); ї is always ji. No vowel reduction: the
+# unstressed allophones the page lists ([e], [ɐ], [o], [ʊ]) are not written.
+# Consonants: г ɦ, ґ ɡ, в ʋ ([w] in a coda and before a consonant on the
+# page; not written), л l (the page's ɫ is not written), ж ʒ, ч tʃ, ш ʃ,
+# щ ʃtʃ, ц ts, х x, дж dʒ and дз dz as one sound. A consonant is soft (ʲ)
+# before ь, before є ю я, and before і (the page: "typically palatalized
+# before /i/"); the labials п б м ф в are soft before є ю я and ь only (the
+# page: their palatalization is debated) and ж ч ш щ й are never soft. The
+# apostrophe keeps the consonant hard and the following я ю є is j plus the
+# vowel; a я ю є after a vowel, or at the start of a word, is j plus the
+# vowel. A dental (н т д ц с з л р) is soft before a soft dental (the page).
+# A doubled consonant letter is long before a vowel (the page: па́на, па́нна).
+# A voiceless obstruent (п т к с ш ц ч) is voiced before a voiced one (б д ґ
+# з ж дз дж г) inside the word (the page: "наш дід"); a voiced final is not
+# devoiced, as the page says.
+# Stress is lexical, so, as in Russian, it comes from an acute U+0301 in the
+# text, or from a hint (the text with its stress marked, used only if it is
+# the text); a word of one vowel is stressed (and gets no ˈ); else the
+# second-last syllable is a guess, named in the Transcription's `notes`. ˈ
+# goes before the whole onset of a first syllable, else before the one
+# consonant (with its ʲ, or the j of я ю є ї) that stands before the stressed
+# vowel.
+# Reading: the national 2010 system as the decks write it: я ю є ї й are
+# ya yu ye yi y at the start of a word and ia iu ie i i elsewhere, г h, ґ g,
+# и y, х kh, ц ts, ч ch, ш sh, щ shch, ж zh, зг zgh; ь and the apostrophe are
+# not written. A capital stays a capital.
+# Known limits: stress (the guess); the exceptions to "no devoicing" (легко,
+# нігті); a д before ж or з across a prefix (відзначити) is read as дз; the
+# [w] and ɫ allophones; unstressed vowel allophones; no assimilation across
+# a word boundary or of х ф; the softness of р and the velars before є ю я
+# is not checked; a ь before a vowel letter is not made a j.
+
+_UK_VOWELS = "аеєиіїоуюя"
+_UK_CONS = "бвгґджзйклмнпрстфхцчшщ"
+_UK_APOS = "'’ʼ‘`"
+_UK_BASE = {"б": "b", "в": "ʋ", "г": "ɦ", "ґ": "ɡ", "д": "d", "ж": "ʒ",
+            "з": "z", "й": "j", "к": "k", "л": "l", "м": "m", "н": "n",
+            "п": "p", "р": "r", "с": "s", "т": "t", "ф": "f", "х": "x",
+            "ц": "ts", "ч": "tʃ", "ш": "ʃ", "щ": "ʃtʃ"}
+_UK_VOWEL_IPA = {"а": "ɑ", "е": "ɛ", "є": "ɛ", "и": "ɪ", "і": "i", "о": "ɔ",
+                 "у": "u", "ю": "u", "я": "ɑ", "ї": "i"}
+_UK_HARD = set("жчшщй")
+_UK_LABIAL = {"p", "b", "m", "f", "ʋ"}
+_UK_DENTAL = {"n", "t", "d", "ts", "dz", "s", "z", "l", "r"}
+_UK_VOICE = {"p": "b", "t": "d", "k": "ɡ", "s": "z", "ʃ": "ʒ", "ts": "dz",
+             "tʃ": "dʒ"}
+_UK_VOICED_OBS = {"b", "d", "ɡ", "z", "ʒ", "dz", "dʒ", "ɦ"}
+_UK_ROMAN = {
+    "а": "a", "б": "b", "в": "v", "г": "h", "ґ": "g", "д": "d", "е": "e",
+    "ж": "zh", "з": "z", "и": "y", "і": "i", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+    "ф": "f", "х": "kh", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "shch"}
+_UK_ROMAN_IOTATED = {"є": ("ye", "ie"), "ї": ("yi", "i"), "й": ("y", "i"),
+                     "ю": ("yu", "iu"), "я": ("ya", "ia")}
+# Unit fields.
+_UK_KIND, _UK_IPA, _UK_SOFT, _UK_LONG, _UK_STRESSED, _UK_LETTER = range(6)
+
+
+def _uk_norm(text: str) -> str:
+    text = unicodedata.normalize("NFC", text).lower()
+    return "".join("'" if c in _UK_APOS else c for c in text)
+
+
+def _uk_check(text: str) -> None:
+    for c in text:
+        if (c.isspace() or c in _RU_PUNCT or c == _RU_ACUTE or c == "'"
+                or c in _UK_VOWELS or c in _UK_CONS or c == "ь"):
+            continue
+        raise CannotRead(f"not a Ukrainian letter: {c!r}")
+
+
+def ukrainian_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Ukrainian, broad. [hint] is the text with its words' stress
+    marked (an acute U+0301 after the stressed vowel); it is used only if,
+    with its marks removed, it is the text. The rules and limits are the
+    section header's. Raises CannotRead for a letter Ukrainian spelling does
+    not use."""
+    return _uk_ipa(text, hint)[0]
+
+
+def _uk_ipa(text: str, hint: str | None) -> tuple[str, list[str]]:
+    text = _uk_norm(text)
+    _uk_check(text)
+    words = _ru_words(text)
+    hints = _ru_hint_words(words, _uk_norm(hint) if hint else None)
+    out: list[str] = []
+    notes: list[str] = []
+    for k, raw in enumerate(words):
+        letters, stress = _ru_parse(raw)
+        if stress is None and hints:
+            stress = _ru_parse(hints[k])[1]
+        ipa, guess = _uk_word(letters, stress)
+        if guess:
+            notes.append(f"{letters}: stress guessed (second-last "
+                         f"syllable); mark it with an acute or give a hint")
+        out.append(ipa)
+    return " ".join(w for w in out if w), notes
+
+
+def _ukrainian(text: str, hint: str | None) -> Transcription:
+    ipa, notes = _uk_ipa(text, hint)
+    words = _ru_words(_uk_norm(text))
+    fitted = not hint or bool(_ru_hint_words(words, _uk_norm(hint)))
+    return Transcription(ukrainian_reading(text), ipa, fitted, notes)
+
+
+def ukrainian_reading(text: str) -> str:
+    """[text] in the decks' transliteration (see the section header). Raises
+    CannotRead for a letter Ukrainian spelling does not use."""
+    text = unicodedata.normalize("NFC", text).replace(_RU_ACUTE, "")
+    _uk_check(_uk_norm(text))
+    out: list[str] = []
+    for m in re.finditer(r"[^\W\d_]+(?:['’ʼ‘`][^\W\d_]+)*|[\W\d_]", text):
+        w = m.group()
+        if not w[0].isalpha():
+            out.append(w)
+            continue
+        low = _uk_norm(w)
+        parts: list[str] = []
+        for i, c in enumerate(low):
+            if c in "ь'":
+                continue
+            if c == "г" and i and low[i - 1] == "з":
+                parts.append("gh")
+            elif c in _UK_ROMAN_IOTATED:
+                parts.append(_UK_ROMAN_IOTATED[c][0 if i == 0 else 1])
+            else:
+                parts.append(_UK_ROMAN[c])
+        r = "".join(parts)
+        if len(w) > 1 and w.isupper():
+            r = r.upper()
+        elif w[0].isupper():
+            r = r[0].upper() + r[1:]
+        out.append(r)
+    return "".join(out)
+
+
+def _uk_units(letters: str, stress: int | None) -> list[list]:
+    """The word as units [kind, ipa, soft, long, stressed, letter]; kind is
+    C or V, and the letter of a doubled consonant is its first."""
+    units: list[list] = []
+    apos = False
+    i = 0
+    while i < len(letters):
+        c = letters[i]
+        prev = units[-1] if units else None
+        if c == "'":
+            apos = True
+        elif c == "ь":
+            if prev and prev[0] == "C" and prev[5] not in _UK_HARD:
+                prev[2] = True
+        elif c in _UK_CONS:
+            nxt = letters[i + 1] if i + 1 < len(letters) else ""
+            if c == "д" and nxt in ("ж", "з"):
+                units.append(["C", "dʒ" if nxt == "ж" else "dz", False,
+                              False, False, "д" + nxt])
+                i += 1
+            else:
+                units.append(["C", _UK_BASE[c], False, False, False, c])
+            apos = False
+        else:
+            iotated = c in "єюяї"
+            after_cons = bool(prev) and prev[0] == "C"
+            if iotated and (c == "ї" or apos or not after_cons):
+                units.append(["C", "j", False, False, False, "й"])
+            elif (after_cons and prev[5] not in _UK_HARD
+                  and (iotated or c == "і")
+                  and not (c == "і" and prev[1] in _UK_LABIAL)):
+                prev[2] = True
+            units.append(["V", _UK_VOWEL_IPA[c], False, False,
+                          i == stress, c])
+            apos = False
+        i += 1
+    merged: list[list] = []
+    for k, u in enumerate(units):
+        if (u[0] == "C" and merged and merged[-1][0] == "C"
+                and merged[-1][5] == u[5] and u[5] != "й"):
+            if k + 1 < len(units) and units[k + 1][0] == "V":
+                merged[-1][3] = True
+            merged[-1][2] = merged[-1][2] or u[2]
+            continue
+        merged.append(u)
+    return merged
+
+
+def _uk_word(letters: str, stress: int | None) -> tuple[str, bool]:
+    """The IPA of one word, and whether its stress was guessed."""
+    units = _uk_units(letters, stress)
+    for j in range(len(units) - 2, -1, -1):
+        u, nxt = units[j], units[j + 1]
+        if u[0] != "C" or nxt[0] != "C":
+            continue
+        if u[1] in _UK_DENTAL and nxt[1] in _UK_DENTAL and nxt[2]:
+            u[2] = True                 # soft before a soft dental
+        if u[1] in _UK_VOICE and nxt[1] in _UK_VOICED_OBS:
+            u[1] = _UK_VOICE[u[1]]      # наш дід
+    vowels = [j for j, u in enumerate(units) if u[0] == "V"]
+    marked = [k for k, j in enumerate(vowels) if units[j][4]]
+    guessed = False
+    s: int | None = None
+    if marked:
+        s = marked[0]
+    elif len(vowels) == 1:
+        s = 0
+    elif len(vowels) >= 2:
+        s = len(vowels) - 2
+        guessed = True
+    atoms: list[str] = []
+    for u in units:
+        if u[0] == "V":
+            atoms.append(u[1])
+        else:
+            soft = "ʲ" if u[2] and u[5] not in _UK_HARD else ""
+            atoms.append(u[1] + soft + ("ː" if u[3] else ""))
+    if s is not None and len(vowels) >= 2:
+        at = vowels[s]
+        pos = 0 if s == 0 else (at - 1 if units[at - 1][0] == "C" else at)
+        atoms.insert(pos, "ˈ")
+    return "".join(atoms), guessed
 
 
 # --- Modern Greek ------------------------------------------------------------

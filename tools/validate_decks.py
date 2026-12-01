@@ -3152,8 +3152,11 @@ _SCRIPT_CHAR = re.compile(f"[{_SCRIPT}]")
 # ম'হ): a run goes on over one between two letters of that block, and over no
 # other quote, so a stray one still ends the run.
 _NAGARI_APOSTROPHE = "(?<=[\u0980-\u09ff])['’](?=[\u0980-\u09ff])"
+# The same in Cyrillic (Ukrainian п'ять, ім'я): ', ’ or ʼ between two letters.
+_CYRILLIC_APOSTROPHE = "(?<=[\u0400-\u04ff])['’ʼ](?=[\u0400-\u04ff])"
 _SCRIPT_RUN = re.compile(
-    rf"-?[{_SCRIPT}](?:[{_SCRIPT}‌‍\u0301]|{_NAGARI_APOSTROPHE}|[ -](?=[{_SCRIPT}]))*"
+    rf"-?[{_SCRIPT}](?:[{_SCRIPT}‌‍\u0301]|{_NAGARI_APOSTROPHE}"
+    rf"|{_CYRILLIC_APOSTROPHE}|[ -](?=[{_SCRIPT}]))*"
     rf"(?:-(?!\w))?")
 _LATIN = "A-Za-zÀ-ɏḀ-ỿ"
 _DANDAS = "।॥"
