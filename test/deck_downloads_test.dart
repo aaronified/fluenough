@@ -1199,13 +1199,9 @@ void main() {
             'version': 1,
             'languages': <Object?>[
               language('zz', <String, Object?>{
-                'media': <Object?>[
-                  <String, Object?>{'path': 'decks/zz/a.mp3'},
-                ],
+                'media': <Object?>[<String, Object?>{'path': 'decks/zz/a.mp3'}],
                 'script_guides': <Object?>[7],
-                'situations': <Object?>[
-                  _file('decks/zz/zz_situations.yaml'),
-                ],
+                'situations': <Object?>[_file('decks/zz/zz_situations.yaml')],
               }),
               <String, Object?>{'code': 'NOPE', 'name': 'Bad'},
               language('yy', const <String, Object?>{}),
