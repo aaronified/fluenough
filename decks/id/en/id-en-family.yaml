@@ -11,7 +11,7 @@ cards:
   "id-1440":
     native: "father; sir (to a man)"
     notes:
-      "n1": "Bapak is the everyday word for father in many homes. It is also Mister or sir when you speak to a man."
+      "n1": "Bapak is father. It is also a respectful way to call or refer to a man, like sir or Mr, and then it is often shortened to Pak."
     examples:
       "Dia bapak saya.":
         native: "He is my father."
@@ -143,7 +143,7 @@ cards:
   "id-1447":
     native: "sibling; relative"
     notes:
-      "n1": "Saudara is a brother, a sister or a relative. It is also a polite word for you, as in Saudara tahu?"
+      "n1": "Saudara is a brother, a sister or a relative. It is also a slightly formal word for you, used to a man or in writing, as in Saudara tahu nama saya?"
     examples:
       "Dia saudara saya.":
         native: "He is my sibling."
@@ -335,6 +335,8 @@ cards:
           "rumah": "house"
   "id-1458":
     native: "niece or nephew"
+    notes:
+      "n1": "Keponakan is a niece or a nephew: the word does not tell the sex."
     examples:
       "Dia keponakan saya.":
         native: "She is my niece."
@@ -381,7 +383,7 @@ cards:
           "mertua": "parent-in-law"
           "saya": "my"
       "Mertua saya tinggal di sini.":
-        native: "My parent-in-law lives here."
+        native: "My father-in-law lives here."
         bases:
           "Mertua": "parent-in-law"
           "saya": "my"
@@ -428,21 +430,14 @@ cards:
   "id-1463":
     native: "twin"
     notes:
-      "n1": "Kembar is also an adjective for identical, as in kembar, alike."
+      "n1": "Kembar means twin. Saudara kembar is a twin sibling, and after a noun it means twin, as in anak kembar, twin children."
     examples:
-      "Dia kembar saya.":
+      "Dia saudara kembar saya.":
         native: "He is my twin."
-        bases:
-          "Dia": "he or she"
-          "kembar": "twin"
-          "saya": "my"
-      "Kakak dan adik kembar.":
-        native: "The older and younger siblings are twins."
-        bases:
-          "Kakak": "older sibling"
-          "dan": "and"
-          "adik": "younger sibling"
-          "kembar": "twin"
+        bases: { "Dia": "she", "saudara": "sibling", "kembar": "twin", "saya": "I" }
+      "Anak saya kembar.":
+        native: "My children are twins."
+        bases: { "Anak": "children", "saya": "I", "kembar": "twin" }
   "id-1464":
     native: "great-grandchild"
     examples:
