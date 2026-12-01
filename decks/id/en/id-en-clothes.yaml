@@ -12,7 +12,7 @@ cards:
   "id-2910":
     native: "top; shirt"
     notes:
-      "n1": "Baju is a top for the upper body. Pakaian is the general word for clothes."
+      "n1": "Baju is a top for the upper body, and in speech it is also used for clothes in general. Pakaian is the general word for clothes."
     examples:
       "Ini baju.":
         native: "This is a top."
@@ -291,12 +291,9 @@ cards:
         bases:
           "Ini": "this"
           "pakaian": "clothes"
-      "Pakaian saya baik.":
-        native: "My clothes are nice."
-        bases:
-          "Pakaian": "clothes"
-          "saya": "I"
-          "baik": "good"
+      "Pakaian saya bersih.":
+        native: "My clothes are clean."
+        bases: { "Pakaian": "clothes", "saya": "I", "bersih": "clean" }
   "id-2929":
     native: "uniform"
     notes:
