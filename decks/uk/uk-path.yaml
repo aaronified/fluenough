@@ -37,7 +37,8 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Ukrainian showing sound differences, stress" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Ukrainian showing sound differences, stress" } }
-  - planned: { id: "uk-questions", theme: "questions", words: 12 }
+  - decks: ["uk-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Ukrainian on the theme yes, no and questions" } }
     reading_passages:
