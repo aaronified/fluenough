@@ -1,0 +1,184 @@
+schema: 1
+id: "nl-en-market"
+kind: "layer"
+core: "nl-market"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "At the market"
+license: "CC-BY-SA-4.0"
+description: "Words for a market and the people and goods in it: the market place, a stall, a seller, a special offer, a merchant, a greengrocer, and the words fresh and organic. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2900":
+    native: "market"
+    notes:
+      "n1": "Markt is market, a de-word, de markt, with the plural markten. It is the place where stalls sell things."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik ga naar de markt.":
+        native: "I go to the market."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "naar": "to"
+          "de": "the"
+          "markt": "market"
+      "Op de markt is het druk.":
+        native: "It is busy at the market."
+        bases:
+          "Op": "At"
+          "de": "the"
+          "markt": "market"
+          "is": "is"
+          "het": "it"
+          "druk": "busy"
+  "nl-2901":
+    native: "stall"
+    notes:
+      "n1": "Kraam is stall, a het-word, het kraam, with the plural kramen. It is the small stand where a seller puts goods out."
+    forms: { "pl": "plural" }
+    examples:
+      "Er staat een kraam met fruit.":
+        native: "There is a stall with fruit."
+        bases:
+          "Er": "there"
+          "staat": "stands"
+          "een": "one"
+          "kraam": "stall"
+          "met": "with"
+          "fruit": "fruit"
+      "Het kraam is open.":
+        native: "The stall is open."
+        bases:
+          "Het": "it"
+          "kraam": "stall"
+          "is": "is"
+          "open": "open"
+  "nl-2902":
+    native: "seller"
+    notes:
+      "n1": "Verkoper is seller, a de-word, de verkoper, with the plural verkopers. It is the person who sells, in a shop or at a market."
+    forms: { "pl": "plural" }
+    examples:
+      "De verkoper is vriendelijk.":
+        native: "The seller is friendly."
+        bases:
+          "De": "the"
+          "verkoper": "seller"
+          "is": "is"
+          "vriendelijk": "friendly"
+      "De verkoper wil graag helpen.":
+        native: "The seller is happy to help."
+        bases:
+          "De": "the"
+          "verkoper": "seller"
+          "wil": "want"
+          "graag": "gladly"
+          "helpen": "to help"
+  "nl-2903":
+    native: "offer"
+    notes:
+      "n1": "Aanbieding is offer, a de-word, de aanbieding, with the plural aanbiedingen. In shops, op aanbieding means on sale."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit brood is in de aanbieding.":
+        native: "This bread is on offer."
+        bases:
+          "Dit": "this"
+          "brood": "bread"
+          "is": "is"
+          "in": "in"
+          "de": "the"
+          "aanbieding": "offer"
+      "Er is een aanbieding op melk.":
+        native: "There is an offer on milk."
+        bases:
+          "Er": "there"
+          "is": "is"
+          "een": "one"
+          "aanbieding": "offer"
+          "op": "on"
+          "melk": "milk"
+  "nl-2904":
+    native: "fresh"
+    notes:
+      "n1": "Vers is fresh. It is an adjective; the form before a noun ends in -e, as in verse groenten (fresh vegetables)."
+    examples:
+      "De tomaten zijn vers.":
+        native: "The tomatoes are fresh."
+        bases:
+          "De": "the"
+          "tomaten": "tomatoes"
+          "zijn": "are"
+          "vers": "fresh"
+      "Verse groenten zijn gezond.":
+        native: "Fresh vegetables are healthy."
+        bases:
+          "Verse": "Fresh"
+          "groenten": "vegetables"
+          "zijn": "are"
+          "gezond": "healthy"
+  "nl-2905":
+    native: "merchant"
+    notes:
+      "n1": "Handelaar is merchant or trader, a de-word, de handelaar, with the plural handelaars. It is used for someone who buys and sells goods as a job."
+    forms: { "pl": "plural" }
+    examples:
+      "De handelaar is op de markt.":
+        native: "The merchant is at the market."
+        bases:
+          "De": "the"
+          "handelaar": "merchant"
+          "is": "is"
+          "op": "at"
+          "markt": "market"
+      "Hij is een handelaar in fruit.":
+        native: "He is a merchant in fruit."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "een": "one"
+          "handelaar": "merchant"
+          "in": "in"
+          "fruit": "fruit"
+  "nl-2906":
+    native: "organic"
+    notes:
+      "n1": "Biologisch is organic. It is an adjective; the -e form biologische goes before a noun, as in biologische appels."
+    examples:
+      "Biologische appels zijn duur.":
+        native: "Organic apples are expensive."
+        bases:
+          "Biologische": "Organic"
+          "appels": "apples"
+          "zijn": "are"
+          "duur": "expensive"
+      "Dit is biologisch.":
+        native: "This is organic."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "biologisch": "organic"
+  "nl-2907":
+    native: "greengrocer"
+    notes:
+      "n1": "Groenteboer is greengrocer, a de-word, de groenteboer. It is the shop that sells fresh vegetables and fruit."
+    forms: { "pl": "plural" }
+    examples:
+      "De groenteboer heeft verse groenten.":
+        native: "The greengrocer has fresh vegetables."
+        bases:
+          "De": "the"
+          "groenteboer": "greengrocer"
+          "heeft": "has"
+          "verse": "fresh"
+          "groenten": "vegetables"
+      "Ik koop groente van de groenteboer.":
+        native: "I buy vegetables from the greengrocer."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "groente": "vegetables"
+          "van": "from"
+          "de": "the"
+          "groenteboer": "greengrocer"
