@@ -2507,7 +2507,7 @@ class PersianTest(unittest.TestCase):
 
     def test_the_vowels_and_the_consonants(self):
         self.check((("salâm", "sæˈlɒːm"), ("pedar", "peˈdæɾ"),
-                    ("šab", "ʃæb"), ("čây", "tʃɒːj"), ("ožân", "oʒɒːn"),
+                    ("šab", "ʃæb"), ("čây", "tʃɒːj"), ("ožân", "oˈʒɒːn"),
                     ("panj", "pændʒ"), ("yek", "jek"), ("xub", "xub"),
                     ("qand", "ɢænd"), ("gol", "ɡol"), ("dah", "dæh")))
 
