@@ -1,0 +1,22 @@
+schema: 1
+id: "ps-en-grammar-retroflex-consonants"
+kind: "layer"
+core: "ps-grammar-retroflex-consonants"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pashto retroflex consonants"
+license: "CC-BY-SA-4.0"
+description: "Five pairs of words that show the retroflex consonants ṭ, ḍ, ṛ and ṇ against the plain t, d, r and n. A small ring under a letter marks the retroflex one. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Pashto retroflex consonants"
+  slot_name: "word"
+  slots:
+    "first": "the first word"
+    "second": "the second word"
+  entries:
+    "r-rr": "سور (sur), red, has the plain r; سوړ (soṛ), cold, has the retroflex flap ṛ, with a small ring under the letter."
+    "sr-srr": "The feminine forms سره (səra), red, and سړه (səṛa), cold, differ only in the same ring: r against the retroflex flap ṛ."
+    "d-dd": "دوه (dwa), two, has d with the tongue at the teeth; ډک (ḍak), full, has the retroflex ḍ with the tongue curled back."
+    "t-tt": "ته (tə), you, has t with the tongue at the teeth; غټ (ġaṭ), big, has the retroflex ṭ with the tongue curled back."
+    "n-nn": "نوم (num), name, has n with the tongue at the teeth; ماڼۍ (māṇə́y), palace, has the retroflex ṇ with the tongue curled back."
+  notes: "Pashto has four retroflex consonants, ټ (ṭ), ډ (ḍ), ړ (ṛ) and ڼ (ṇ). The tongue tip curls back to the roof of the mouth. They are written as ت (t), د (d), ر (r) and ن (n) with a small ring under the letter, and the plain ones are said with the tongue at the teeth, or tapped for r."

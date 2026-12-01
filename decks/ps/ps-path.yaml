@@ -11,38 +11,42 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
+# Written so far: unit 1 (the phrasebook and the first words), unit 2 (the
+# sounds), 3 (questions), 4 (pronouns and people) and the three script units
+# 7 to 9. Every other unit is planned, so the course teaches each as "Coming"
+# until its deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: Perso-Arabic script (RTL) with extra letters; two genders; oblique case; ergative past; the southern (Kandahar) standard, drawn in Naskh.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the three script decks (letters, letter forms, vowel marks).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "ps-path"
 language: "ps"
-description: "Pashto: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Pashto: the planned path to B1. The phrasebook, the first words, the sounds, the questions, the pronouns and the three script units are written."
 genders: ["m", "f"]
-alphabet: []
+alphabet: ["ps-script-letters", "ps-script-letter-forms", "ps-script-vowel-marks"]
 units:
   - decks: ["ps-phrasebook", "ps-first-words", "*"]
     words: 30
-  - planned: { id: "ps-sound-differences", grammar: ["sound-differences", "retroflex-consonants"] }
+  - decks: ["ps-sound-differences", "ps-grammar-sound-differences", "ps-grammar-retroflex-consonants", "ps-sound-differences-sentences"]
+    grammar: ["sound-differences", "retroflex-consonants"]
+    words: 13
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Pashto showing sound differences, retroflex consonants" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Pashto showing sound differences, retroflex consonants" } }
-  - planned: { id: "ps-questions", theme: "questions", words: 12 }
+  - decks: ["ps-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Pashto on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Pashto on the theme yes, no and questions" } }
-  - planned: { id: "ps-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["ps-pronouns", "*"]
+    words: 36
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Pashto on the theme pronouns and people words" } }
     reading_passages:
@@ -57,17 +61,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Pashto on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Pashto on the theme numbers 1 to 20" } }
-  - planned: { id: "ps-script-letters", grammar: ["perso-arabic-letters", "pashto-letters"] }
+  - decks: ["ps-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Pashto showing perso arabic letters, pashto letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Pashto showing perso arabic letters, pashto letters" } }
-  - planned: { id: "ps-script-letter-forms", grammar: ["letter-forms"] }
+  - decks: ["ps-script-letter-forms"]
+    words: 0
     listening_passages:
       - { id: "script-letter-forms-heard", text: { "en": "A short spoken passage in Pashto showing letter forms" } }
     reading_passages:
       - { id: "script-letter-forms-text", text: { "en": "A short written text in Pashto showing letter forms" } }
-  - planned: { id: "ps-script-vowel-marks", grammar: ["vowel-marks"] }
+  - decks: ["ps-script-vowel-marks"]
+    words: 0
     listening_passages:
       - { id: "script-vowel-marks-heard", text: { "en": "A short spoken passage in Pashto showing vowel marks" } }
     reading_passages:

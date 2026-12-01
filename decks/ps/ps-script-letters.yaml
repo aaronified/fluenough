@@ -1,0 +1,293 @@
+# Unit 7 of the Pashto A1 path: the letters, one card each. Sources read: en.wikipedia.org Pashto alphabet (letters, names, sounds, loan letters) and the course words each note quotes.
+# The ipa of every card is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values.
+schema: 1
+id: "ps-script-letters"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "ps-0300"
+    target: "ا"
+    reading: "ā"
+    ipa: "ɑ"
+    pos: "letter"
+    tags: ["vowel"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0301"
+    target: "ب"
+    reading: "b"
+    ipa: "b"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0302"
+    target: "پ"
+    reading: "p"
+    ipa: "p"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0303"
+    target: "ت"
+    reading: "t"
+    ipa: "t"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0304"
+    target: "ټ"
+    reading: "ṭ"
+    ipa: "ʈ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0303" }]
+  - id: "ps-0305"
+    target: "ث"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0303" }]
+  - id: "ps-0306"
+    target: "ج"
+    reading: "j"
+    ipa: "dʒ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0307"
+    target: "چ"
+    reading: "č"
+    ipa: "tʃ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0306" }]
+  - id: "ps-0308"
+    target: "ح"
+    reading: "h"
+    ipa: "h"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0309"
+    target: "خ"
+    reading: "x"
+    ipa: "x"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0308" }]
+  - id: "ps-0310"
+    target: "څ"
+    reading: "ś"
+    ipa: "ts"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0311" }]
+  - id: "ps-0311"
+    target: "ځ"
+    reading: "ź"
+    ipa: "dz"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0310" }]
+  - id: "ps-0312"
+    target: "د"
+    reading: "d"
+    ipa: "d"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0313"
+    target: "ډ"
+    reading: "ḍ"
+    ipa: "ɖ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0312" }]
+  - id: "ps-0314"
+    target: "ذ"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0315"
+    target: "ر"
+    reading: "r"
+    ipa: "r"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0316"
+    target: "ړ"
+    reading: "ṛ"
+    ipa: "ɽ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0315" }]
+  - id: "ps-0317"
+    target: "ز"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0318"
+    target: "ږ"
+    reading: "ǵ"
+    ipa: "ʐ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0315" }]
+  - id: "ps-0319"
+    target: "ژ"
+    reading: "ž"
+    ipa: "ʒ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0320"
+    target: "س"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0321"
+    target: "ش"
+    reading: "š"
+    ipa: "ʃ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0322"
+    target: "ښ"
+    reading: "x̌"
+    ipa: "ʂ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0320" }]
+  - id: "ps-0323"
+    target: "ص"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0324"
+    target: "ض"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0325"
+    target: "ط"
+    reading: "t"
+    ipa: "t"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0326"
+    target: "ظ"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0327"
+    target: "ع"
+    reading: "ā"
+    ipa: "ɑ"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0328"
+    target: "غ"
+    reading: "ġ"
+    ipa: "ɣ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0329"
+    target: "ف"
+    reading: "f"
+    ipa: "f"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0330"
+    target: "ق"
+    reading: "q"
+    ipa: "q"
+    pos: "letter"
+    tags: ["loan"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0331"
+    target: "ک"
+    alt_target: ["ك"]
+    reading: "k"
+    ipa: "k"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0332"
+    target: "ګ"
+    alt_target: ["گ"]
+    reading: "g"
+    ipa: "ɡ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0331" }]
+  - id: "ps-0333"
+    target: "ل"
+    reading: "l"
+    ipa: "l"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0334"
+    target: "م"
+    reading: "m"
+    ipa: "m"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0335"
+    target: "ن"
+    reading: "n"
+    ipa: "n"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0336"
+    target: "ڼ"
+    reading: "ṇ"
+    ipa: "ɳ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }, { id: "look", kind: "lookalike", ref: "ps-0335" }]
+  - id: "ps-0337"
+    target: "و"
+    reading: "w"
+    ipa: "w"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0338"
+    target: "ه"
+    reading: "h"
+    ipa: "h"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]
+  - id: "ps-0339"
+    target: "ی"
+    alt_target: ["ي"]
+    reading: "y"
+    ipa: "j"
+    pos: "letter"
+    tags: ["consonant"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Pashto_alphabet" }]

@@ -1,0 +1,161 @@
+# Unit 2 of the Pashto A1 path (ps-sound-differences): the sounds that English lacks, shown in words. Sources read: en.wiktionary.org entries of each word (reading, stress, gender, forms) and en.wikipedia.org Pashto alphabet (letters and Kandahar sounds).
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-0400"
+    target: "ډک"
+    reading: "ḍak"
+    ipa: "ɖak"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%89%DA%A9" }]
+    bases: "self"
+    examples:
+      - { target: "زموږ کور ډک دی.", reading: "zmuǵ kor ḍak day.", ipa: "zmuʐ kor ɖak daj", bases: [{ word: "زموږ", base: "زموږ", reading: "zmuǵ" }, { word: "کور", base: "کور", reading: "kor" }, { word: "ډک", base: "ډک", reading: "ḍak" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا کور ډک دی.", reading: "dā kor ḍak day.", ipa: "dɑ kor ɖak daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "ډک", base: "ډک", reading: "ḍak" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-0401"
+    target: "ډبره"
+    reading: "ḍabára"
+    ipa: "ɖaˈbara"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%89%D8%A8%D8%B1%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا ډبره غټه ده.", reading: "dā ḍabára ġaṭa da.", ipa: "dɑ ɖaˈbara ɣaʈa da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ډبره", base: "ډبره", reading: "ḍabára" }, { word: "غټه", base: "غټ", reading: "ġaṭa" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "دا ډبره سړه ده.", reading: "dā ḍabára səṛa da.", ipa: "dɑ ɖaˈbara səɽa da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ډبره", base: "ډبره", reading: "ḍabára" }, { word: "سړه", base: "سوړ", reading: "səṛa" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-0402"
+    target: "کوټه"
+    reading: "koṭa"
+    ipa: "koʈa"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%BC%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا کوټه غټه ده.", reading: "dā koṭa ġaṭa da.", ipa: "dɑ koʈa ɣaʈa da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کوټه", base: "کوټه", reading: "koṭa" }, { word: "غټه", base: "غټ", reading: "ġaṭa" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "زما کور درې کوټې لري.", reading: "zmā kor dre kóṭe lári.", ipa: "zmɑ kor dre ˈkoʈe ˈlari", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "درې", base: "درې", reading: "dre" }, { word: "کوټې", base: "کوټه", reading: "kóṭe" }, { word: "لري", base: "لرل", reading: "lári" }] }
+  - id: "ps-0403"
+    target: "غټ"
+    reading: "ġaṭ"
+    ipa: "ɣaʈ"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%BC" }]
+    bases: "self"
+    examples:
+      - { target: "دا ځنګل غټ دی.", reading: "dā źəngəl ġaṭ day.", ipa: "dɑ dzəŋɡəl ɣaʈ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "غټ", base: "غټ", reading: "ġaṭ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا کور غټ دی.", reading: "dā kor ġaṭ day.", ipa: "dɑ kor ɣaʈ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "غټ", base: "غټ", reading: "ġaṭ" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-0404"
+    target: "سوړ"
+    reading: "soṛ"
+    ipa: "soɽ"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DA%93" }, { id: "look", kind: "lookalike", ref: "ps-0405" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای سوړ دی.", reading: "dā čāy soṛ day.", ipa: "dɑ tʃɑj soɽ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "سوړ", base: "سوړ", reading: "soṛ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا کور سوړ دی.", reading: "dā kor soṛ day.", ipa: "dɑ kor soɽ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "سوړ", base: "سوړ", reading: "soṛ" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-0405"
+    target: "سور"
+    reading: "sur"
+    ipa: "sur"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1" }, { id: "look", kind: "lookalike", ref: "ps-0404" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای سور دی.", reading: "dā čāy sur day.", ipa: "dɑ tʃɑj sur daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "سور", base: "سور", reading: "sur" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا کوټه سره ده.", reading: "dā koṭa səra da.", ipa: "dɑ koʈa səra da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کوټه", base: "کوټه", reading: "koṭa" }, { word: "سره", base: "سور", reading: "səra" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-0406"
+    target: "ماڼۍ"
+    reading: "māṇə́y"
+    ipa: "mɑˈɳəj"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%DA%BC%DB%8D" }]
+    bases: "self"
+    examples:
+      - { target: "دا ماڼۍ غټه ده.", reading: "dā māṇə́y ġaṭa da.", ipa: "dɑ mɑˈɳəj ɣaʈa da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ماڼۍ", base: "ماڼۍ", reading: "māṇə́y" }, { word: "غټه", base: "غټ", reading: "ġaṭa" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ماڼۍ دلته ده.", reading: "māṇə́y də́lta da.", ipa: "mɑˈɳəj ˈdəlta da", bases: [{ word: "ماڼۍ", base: "ماڼۍ", reading: "māṇə́y" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-0407"
+    target: "غوږ"
+    reading: "ġwaǵ"
+    ipa: "ɣwaʐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%96" }]
+    bases: "self"
+    examples:
+      - { target: "زما غوږ سوړ دی.", reading: "zmā ġwaǵ soṛ day.", ipa: "zmɑ ɣwaʐ soɽ daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "غوږ", base: "غوږ", reading: "ġwaǵ" }, { word: "سوړ", base: "سوړ", reading: "soṛ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "ستا غوږ ښه دی؟", reading: "stā ġwaǵ x̌ə day?", ipa: "stɑ ɣwaʐ ʂə daj", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "غوږ", base: "غوږ", reading: "ġwaǵ" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-0408"
+    target: "لږ"
+    reading: "ləǵ"
+    ipa: "ləʐ"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%DA%96" }]
+    bases: "self"
+    examples:
+      - { target: "لږ اوبه، مهرباني وکړئ.", reading: "ləǵ óbə, mehrbā́ni wəkṛə́y.", ipa: "ləʐ ˈobə mehrˈbɑni wəkˈɽəj", bases: [{ word: "لږ", base: "لږ", reading: "ləǵ" }, { word: "اوبه", base: "اوبه", reading: "óbə" }, { word: "مهرباني", base: "مهرباني", reading: "mehrbā́ni" }, { word: "وکړئ", base: "کول", reading: "wəkṛə́y" }] }
+      - { target: "لږ چای، مهرباني وکړئ.", reading: "ləǵ čāy, mehrbā́ni wəkṛə́y.", ipa: "ləʐ tʃɑj mehrˈbɑni wəkˈɽəj", bases: [{ word: "لږ", base: "لږ", reading: "ləǵ" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "مهرباني", base: "مهرباني", reading: "mehrbā́ni" }, { word: "وکړئ", base: "کول", reading: "wəkṛə́y" }] }
+  - id: "ps-0409"
+    target: "ځنګل"
+    reading: "źəngəl"
+    ipa: "dzəŋɡəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%81%D9%86%DA%AB%D9%84" }, { id: "look", kind: "lookalike", ref: "ps-0410" }]
+    bases: "self"
+    examples:
+      - { target: "دا ځنګل غټ دی.", reading: "dā źəngəl ġaṭ day.", ipa: "dɑ dzəŋɡəl ɣaʈ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "غټ", base: "غټ", reading: "ġaṭ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کور په ځنګل کې دی.", reading: "zmā kor pə źəngəl ke day.", ipa: "zmɑ kor pə dzəŋɡəl ke daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "په", base: "په", reading: "pə" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "کې", base: "کې", reading: "ke" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-0410"
+    target: "څنګل"
+    reading: "śəngəl"
+    ipa: "tsəŋɡəl"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%AB%D9%84" }, { id: "look", kind: "lookalike", ref: "ps-0409" }]
+    bases: "self"
+    examples:
+      - { target: "زما څنګل سړه ده.", reading: "zmā śəngəl səṛa da.", ipa: "zmɑ tsəŋɡəl səɽa da", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "څنګل", base: "څنګل", reading: "śəngəl" }, { word: "سړه", base: "سوړ", reading: "səṛa" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ستا څنګل ښه ده؟", reading: "stā śəngəl x̌ə da?", ipa: "stɑ tsəŋɡəl ʂə da", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "څنګل", base: "څنګل", reading: "śəngəl" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-0411"
+    target: "ژبه"
+    reading: "žə́ba"
+    ipa: "ˈʒəba"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%98%D8%A8%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا ژبه ښه ده.", reading: "dā žə́ba x̌ə da.", ipa: "dɑ ˈʒəba ʂə da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ژبه", base: "ژبه", reading: "žə́ba" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "پښتو ښه ژبه ده.", reading: "pəx̌tó x̌ə žə́ba da.", ipa: "pəʂˈto ʂə ˈʒəba da", bases: [{ word: "پښتو", base: "پښتو", reading: "pəx̌tó" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ژبه", base: "ژبه", reading: "žə́ba" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-0412"
+    target: "ژېړ"
+    reading: "žeṛ"
+    ipa: "ʒeɽ"
+    pos: "adj"
+    tags: ["sound-differences"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%98%DB%90%DA%93" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای ژېړ دی.", reading: "dā čāy žeṛ day.", ipa: "dɑ tʃɑj ʒeɽ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "ژېړ", base: "ژېړ", reading: "žeṛ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا کور ژېړ دی.", reading: "dā kor žeṛ day.", ipa: "dɑ kor ʒeɽ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "ژېړ", base: "ژېړ", reading: "žeṛ" }, { word: "دی", base: "دی", reading: "day" }] }

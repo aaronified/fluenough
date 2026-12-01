@@ -1,0 +1,76 @@
+# Unit 2 grammar topic sound-differences. Sources read: en.wikipedia.org Pashto alphabet (Kandahar values of the letters) and the Wiktionary entries of the words. Rows use only words the unit teaches (ps-sound-differences) or ps-first-words and ps-phrasebook.
+schema: 1
+id: "ps-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "ځ څ"
+      key: "ts-dz"
+      reading: "ź ś"
+      ipa: "dz ts"
+      forms:
+        "first": "ځنګل"
+        "second": "څنګل"
+      readings:
+        "first": "źəngəl"
+        "second": "śəngəl"
+      ipas:
+        "first": "dzəŋɡəl"
+        "second": "tsəŋɡəl"
+    - lemma: "ژ ږ"
+      key: "zh-gh"
+      reading: "ž ǵ"
+      ipa: "ʒ ʐ"
+      forms:
+        "first": "ژېړ"
+        "second": "لږ"
+      readings:
+        "first": "žeṛ"
+        "second": "ləǵ"
+      ipas:
+        "first": "ʒeɽ"
+        "second": "ləʐ"
+    - lemma: "س ښ"
+      key: "s-x"
+      reading: "s x̌"
+      ipa: "s ʂ"
+      forms:
+        "first": "سور"
+        "second": "ښه"
+      readings:
+        "first": "sur"
+        "second": "x̌ə"
+      ipas:
+        "first": "sur"
+        "second": "ʂə"
+    - lemma: "ش ښ"
+      key: "sh-x"
+      reading: "š x̌"
+      ipa: "ʃ ʂ"
+      forms:
+        "first": "شپه"
+        "second": "ښه"
+      readings:
+        "first": "špa"
+        "second": "x̌ə"
+      ipas:
+        "first": "ʃpa"
+        "second": "ʂə"
+    - lemma: "ګ غ"
+      key: "g-gh"
+      reading: "g ġ"
+      ipa: "ɡ ɣ"
+      forms:
+        "first": "انګلیسي"
+        "second": "غوږ"
+      readings:
+        "first": "inglisí"
+        "second": "ġwaǵ"
+      ipas:
+        "first": "iŋɡliˈsi"
+        "second": "ɣwaʐ"
