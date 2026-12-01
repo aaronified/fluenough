@@ -71,8 +71,8 @@ Severity: Critical (data loss or a crash for most learners), High (a feature giv
 - **How it fails.** `decks-live` gains a file the pattern does not allow (a third folder level, an underscore, an image in another format) or a language entry with a bad `code`. Every app, of every version, then fails to read the index: no download, no update, for all languages, until `decks-live` is fixed. The CI check "Released app reads the decks" reads the sample fixture with the latest release only (see APP-TOOLS-003), so it would not catch it.
 - **Suggested fix.** In `IndexLanguage._parse`, read `files`, `script_guides`, `situations` and `media` entry by entry in a `try`, adding `'$code: a file entry was left out: $e'` to `problems` (the field exists). In `DeckIndex.parse`, read each language in a `try` and add a problem line for one that cannot be read, instead of throwing; keep throwing only for "not JSON", "no version" and `IndexTooNewException`. The downloader already logs `problems`.
 - **Test idea.** "An index with one unreadable file still gives the other files and the other languages", and "the problem is named for the log".
-- **Risk.** A language missing one file would download without it: a deck whose English layer is skipped shows as broken. That is the behaviour of the newer keys already, and better than no index. Watch `stored_downloaded_decks.dart:188`, which parses the stored index to list files: fewer files must not delete the files on disk that the skipped entries named (check `DeckDownloads` cleanup, APP-LAYER-006).
-- **Effort:** S. **Agent:** Sonnet. **Depends on:** read APP-LAYER-006 first.
+- **Risk.** A language missing one file would download without it: a deck whose English layer is skipped shows as broken. That is the behaviour of the newer keys already, and better than no index. Checked: a skipped entry deletes nothing from the phone, because `changesFor` removes a file only when another file of the same role is listed (`deck_index.dart:1119`).
+- **Effort:** S. **Agent:** Sonnet. **Depends on:** none (APP-LAYER-010 gains from it).
 
 ## APP-CORE-005: nothing forces `LanguageSummary.format` to be raised when a summary's content changes
 
@@ -151,6 +151,15 @@ Severity: Critical (data loss or a crash for most learners), High (a feature giv
 - **Test idea.** "A Greek word typed without its accent is right, flagged"; "й is not folded to и" (decide: `й` and `ё` are separate letters in Russian; fold `ё` only, as Russians themselves write `е`).
 - **Risk.** Folding too much: Greek `ϊ` versus `ι` changes a word rarely; flagged-correct is the right outcome.
 - **Effort:** S. **Agent:** Sonnet.
+
+## APP-CORE-012: with "No reviews" after placement, level and set badges can never be earned
+
+- **Severity:** Medium (needs an owner decision). **Confidence:** High for the rule; the reachability was reasoned, not run.
+- **Evidence.** Placement credit "counts for nothing" in achievements by decision (Plan-Achievements, Evaluator), and `KnownHistory` makes a card known only by an answer that has a state before it (`leavesKnown`, `progress/mastery.dart:32`: `e.before != null`). A level badge needs every card up to its mark known (`achievement_evaluator.dart:149`, `_allKnown(def, facts.cardIdsUpTo(mark))`), and a deck-set or Master badge every card of its decks. With the course's placed-review choice `PlacedReview.setInStone` ("No reviews: the placed pairs count as known and wait for nothing", `scheduling/placed_review.dart:10`), `SessionQueue.build` never offers a placed pair (`session_queue.dart:280`). So the cards placement credited are never answered, never "known" to the evaluator, and the A1 badge, and every set that holds a placed deck, stays locked for good, however far the learner goes. With the default `spotCheck` the cards come back a few a day and the badge is reachable, slowly.
+- **User impact.** A learner who tested out of A1 and chose not to review it sees A1 locked on the achievements page while studying A2.
+- **Suggested fix (owner decides).** (a) Count a placed card as known for level, set and Master badges, dated at the placement, and keep "counts for nothing" for streaks, answer counts and word counts; or (b) leave the rule and say on the badge sheet that placed words must be reviewed once, with a button that starts that review (a deck-page revise is allowed for placed words already); or (c) leave as is.
+- **Test idea.** "A learner placed past A1 who keeps studying can earn the A1 badge" (whichever way is chosen).
+- **Effort:** S for (a), M for (b). **Agent:** Sonnet. **Depends on:** owner question Q4.
 
 ---
 

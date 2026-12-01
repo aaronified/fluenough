@@ -11,7 +11,7 @@ A resumed run continues at the first stage marked "not done".
 | Stage | Area | Page | Status |
 |---|---|---|---|
 | 1 | Core logic (`lib/core`) | [Audit-App-Core](Audit-App-Core) | done |
-| 2 | App layer (`lib/app`) | [Audit-App-App-Layer](Audit-App-App-Layer) | not done |
+| 2 | App layer (`lib/app`) | [Audit-App-App-Layer](Audit-App-App-Layer) | done |
 | 3 | UI (`lib/features`, `lib/ui`) | [Audit-App-UI](Audit-App-UI) | not done |
 | 4 | Tools and CI (`tools/`, `.github/`) | [Audit-App-Tools-CI](Audit-App-Tools-CI) | not done |
 | 5 | Deck content integrity (sample) | [Audit-App-Decks](Audit-App-Decks) | not done |
