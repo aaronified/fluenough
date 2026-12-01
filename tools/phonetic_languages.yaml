@@ -467,3 +467,22 @@
     # measurement, with a `normalise` list and an `agree` guard.
     name: "Standard Persian of Tehran; no Wiktionary form is taken (rules only)"
     untagged: false
+
+"ps":
+  dump: "Pashto"
+  variety:
+    # Rules only, as Greek, Indonesian and Persian: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Pashto card will get its narrow form from
+    # decks/ps/ps-phonetics.yaml (not yet written, on decks-live), in one
+    # convention. The teaching variety is Southern Pashto, the Kandahar
+    # standard. Wiktionary's Pashto narrow forms are mostly untagged or tagged
+    # with a dialect group (Southwestern, Southeastern, Northeastern, Kabul,
+    # Peshawar), and only two forms carry the Kandahar tag, so no variety can
+    # be taken for the whole course. The broad `ipa` comes from `pashto_ipa()`
+    # in tools/transcribe.py, read from the card's `reading` (Pashto does not
+    # write its short vowels). This entry was not measured against the kaikki
+    # dump beyond that count: flip `untagged` to true only after a measurement,
+    # with a `normalise` list and an `agree` guard.
+    name: "Southern Pashto (Kandahar); no Wiktionary form is taken (rules only)"
+    untagged: false
