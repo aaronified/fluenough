@@ -185,7 +185,8 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Pashto on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Pashto on the theme directions" } }
-  - planned: { id: "ps-transport", theme: "transport", words: 9 }
+  - decks: ["ps-transport", "*"]
+    words: 5
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Pashto on the theme transport" } }
     reading_passages:
