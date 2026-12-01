@@ -31,3 +31,69 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-0125 | first-words | ipa | The reading kuček gives kuˈtʃek; the old IPA had kuˈtʃæk, so the vowel of the last syllable was changed to e | FA-130 | 2026-12-01 |
 | fa-0010 | phrasebook | reading | The imperative is now read bébaxšid with stress on the prefix, as for any be- imperative | FA-130 | 2026-12-01 |
 | fa-0013 | phrasebook | reading | sohbat kònid is marked with the grave on the light verb of the compound, so the noun keeps the last-syllable stress | FA-130 | 2026-12-01 |
+| fa-0403 | sound-differences | reading | Written with the eyn mark, which the engine drops at a word start; other cards write the bare vowel | FA-130 | 2026-12-01 |
+| fa-1904 | describing | reading | Initial ع is written as a plain a (ajib); the old apostrophe was removed for consistency; confirm the convention | FA-130 | 2026-12-01 |
+| fa-2310 | food | reading | Initial ع is written as a plain a (adas); the old apostrophe was removed for consistency; confirm the reading | FA-130 | 2026-12-01 |
+| fa-1885 | describing | reading | Read gorosne; Tehran speech also says gorsene, so check which is the standard | FA-130 | 2026-12-01 |
+| fa-1897 | describing | reading | Read toruš with a linking o; check it against the spelling tors | FA-130 | 2026-12-01 |
+| fa-1894 | describing | reading | Read xošmaza as spelled; spoken Tehran Persian ends in e (xošmaze); check | FA-130 | 2026-12-01 |
+| fa-1866 | describing | reading | Read naw as spelled; Tehran speech says now; check which to teach | FA-130 | 2026-12-01 |
+| fa-1655 | everyday-verbs | reading | Corrected from a reading with sh to neveštan; confirm the vowels of the first two syllables | FA-130 | 2026-12-01 |
+| fa-1652 | everyday-verbs | note | The note gives the present stem as row; the present unit writes rav before an ending; check both | FA-130 | 2026-12-01 |
+| fa-1657 | everyday-verbs | note | The note writes the present stem as šnaw; the spoken stem is šenav or šenow; check | FA-130 | 2026-12-01 |
+| fa-1726 | adverbs | meaning | Glossed never; ever, like the other word for never; check the difference in use | FA-130 | 2026-12-01 |
+| fa-1759 | adverbs | meaning | Glossed never; ever, like the other word for never; check the difference in use | FA-130 | 2026-12-01 |
+| fa-1729 | adverbs | meaning | Glossed now (colloquial); check the register against the other word for now | FA-130 | 2026-12-01 |
+| fa-1940 | time | meaning | Glossed now; the word is literary or formal, so check the learner sense | FA-130 | 2026-12-01 |
+| fa-1740 | adverbs | meaning | Glossed again; more; the same word also means open, so check the learner sense | FA-130 | 2026-12-01 |
+| fa-1816 | quantities | meaning | Glossed tonne; the same spelling also reads tan, body, so check the sense | FA-130 | 2026-12-01 |
+| fa-1793 | quantities | reading | The gram is read geram; the same spelling read garm means hot; check the reading | FA-130 | 2026-12-01 |
+| fa-1798 | quantities | reading | Read tika; Tehran speech says tekke or tike; check | FA-130 | 2026-12-01 |
+| fa-1800 | quantities | example | yek qit'e, lotfan is composed from a frame; check it is natural for a piece | FA-130 | 2026-12-01 |
+| fa-1803 | quantities | meaning | Glossed whole; all of; as tamâm ast it means finished; check the learner sense | FA-130 | 2026-12-01 |
+| fa-1803 | quantities | example | tamâm âb, lotfan is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
+| fa-2427 | market | reading | Medial ع is read as a glottal stop (moʿâmele); check whether Tehran speech keeps it | FA-130 | 2026-12-01 |
+| fa-2716 | places | reading | Loanword read pârking; spoken forms may drop the g; check | FA-130 | 2026-12-01 |
+| fa-2812 | things | reading | Read satl with a final cluster; Tehran speech may insert a vowel; check | FA-130 | 2026-12-01 |
+| fa-2858 | home | meaning | Glossed hall; in a house sâlon is the living room; check the learner sense | FA-130 | 2026-12-01 |
+| fa-2922 | clothes | reading | Loanword read pâlto; check against palto | FA-130 | 2026-12-01 |
+| fa-2931 | clothes | reading | Loanword read mânto; check against manto | FA-130 | 2026-12-01 |
+| fa-2931 | clothes | meaning | Glossed long coat; it is a women's coat of a particular style; check the gloss | FA-130 | 2026-12-01 |
+| fa-2280 | food | reading | Read berenj; some speakers say beranj; check | FA-130 | 2026-12-01 |
+| fa-2321 | food | reading | Loanword read biskvit; spoken forms differ (biskuit); check | FA-130 | 2026-12-01 |
+| fa-2286 | food | reading | کره is read kare for butter; the same spelling read kore means Korea; check | FA-130 | 2026-12-01 |
+| fa-2284 | food | reading | The target has no written ezafe but the reading adds -e (toxm-e morq); check how to show it | FA-130 | 2026-12-01 |
+| fa-2317 | food | meaning | Glossed oil; (also) ghee; check the learner sense | FA-130 | 2026-12-01 |
+| fa-2152 | work | reading | Read mas'uliyat from a spelling with hamza on yeh; check the vowels | FA-130 | 2026-12-01 |
+| fa-2152 | work | example | mas'uliyat xub ast is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
+| fa-2161 | work | example | estexdâm-e šomâ xub ast is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
+| fa-2147 | work | example | hoquq xub ast is composed from a frame; check it is natural for pay | FA-130 | 2026-12-01 |
+| fa-1511 | numbers-1-20 | example | čahâr bačče ast uses a singular verb after a number; check against a plural verb | FA-130 | 2026-12-01 |
+| fa-2220 | numbers-big | example | yek dahom, lotfan is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
+| fa-2222 | numbers-big | example | yek dahom kasr ast is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
+| fa-2217 | numbers-big | example | sad ast as a sentence is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
+| fa-2354 | groceries | example | The frame qimat xub ast is stiff for this word; check it is natural | FA-130 | 2026-12-01 |
+| fa-2355 | groceries | example | The frame arzân xub ast is stiff for this word; check it is natural | FA-130 | 2026-12-01 |
+| fa-2358 | groceries | example | The frame rasid xub ast is stiff for this word; check it is natural | FA-130 | 2026-12-01 |
+| fa-2364 | groceries | example | The frame naqd xub ast is stiff for this word; check it is natural | FA-130 | 2026-12-01 |
+| fa-2359 | groceries | example | The frame taxfif xub ast is stiff for this word; check it is natural | FA-130 | 2026-12-01 |
+| fa-2363 | groceries | example | The frame pul xub ast is stiff for this word; check it is natural | FA-130 | 2026-12-01 |
+| fa-1690 | everyday-verbs | meaning | Glossed to talk, to speak like the other talk verb; check the difference in use | FA-130 | 2026-12-01 |
+| fa-2498 | directions | meaning | Glossed address like the other address word; check the difference in use | FA-130 | 2026-12-01 |
+| fa-2499 | directions | meaning | Glossed address like the other address word; check the difference in use | FA-130 | 2026-12-01 |
+| fa-2648 | body | meaning | pâ is both leg and foot; glossed leg; check the learner sense | FA-130 | 2026-12-01 |
+| fa-2647 | body | meaning | kamar means waist and also lower back; check the gloss | FA-130 | 2026-12-01 |
+| fa-2657 | body | reading | Medial ع is read as a glottal stop (meʿde); check the Tehran reading | FA-130 | 2026-12-01 |
+| fa-2793 | things | reading | Read čakuš; Tehran speech says čakkoš; check | FA-130 | 2026-12-01 |
+| fa-2745 | places | reading | Corrected from a reading with sh to âtašnešâni; confirm the vowels | FA-130 | 2026-12-01 |
+| fa-2746 | places | meaning | Glossed emergency department; the word also means ambulance or emergency; check the gloss | FA-130 | 2026-12-01 |
+| fa-1465 | family | meaning | Glossed co-brother-in-law; check the English gloss and the use | FA-130 | 2026-12-01 |
+| fa-2078 | more-verbs | reading | Corrected from šuru' to šoru' to match the other card for to start; confirm | FA-130 | 2026-12-01 |
+| fa-1944 | time | reading | Corrected to čahâršanbe with a long â; spoken Tehran Persian also says čahâršambe | FA-130 | 2026-12-01 |
+| fa-2014 | location | reading | Corrected from rast to râst with a long â; confirm | FA-130 | 2026-12-01 |
+| fa-2085 | more-verbs | reading | The hyphen in ommid-vâr joins the parts of the word; check the reading and the stress | FA-130 | 2026-12-01 |
+| fa-2076 | more-verbs | reading | The hyphen in dar-âvardan joins the prefix and the verb; check the reading and the stress | FA-130 | 2026-12-01 |
+| fa-1305 | questions | meaning | Glossed what (informal); check the register | FA-130 | 2026-12-01 |
+| fa-1303 | questions | meaning | Glossed how much; how; check the second sense | FA-130 | 2026-12-01 |
+| fa-1397 | pronouns | meaning | Glossed person (counter for people); check the gloss | FA-130 | 2026-12-01 |
+| fa-1588 | about-me | reading | Read engelisi; spoken Tehran Persian often says engilisi; check | FA-130 | 2026-12-01 |
