@@ -66,9 +66,7 @@ bool _startsSentence(String before) {
   return '.!?…。？！'.contains(text.substring(text.length - 1));
 }
 
-final RegExp _openingMarks = RegExp(
-  r'[\s¿¡"\u0027“”‘’«»‹›()\[\]{}—–-]+$',
-);
+final RegExp _openingMarks = RegExp(r'[\s¿¡"\u0027“”‘’«»‹›()\[\]{}—–-]+$');
 
 /// The words of [text], by where each stands in it, without the marks at
 /// its edges: split at white space, a chunk with no letter (a dash standing
