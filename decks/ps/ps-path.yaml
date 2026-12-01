@@ -170,7 +170,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Pashto on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Pashto on the theme market" } }
-  - planned: { id: "ps-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["ps-grammar-be-verb", "ps-be-verb-sentences"]
+    grammar: ["be-verb"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Pashto showing be verb" } }
     reading_passages:

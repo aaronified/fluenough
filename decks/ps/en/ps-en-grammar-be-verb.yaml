@@ -1,0 +1,23 @@
+schema: 1
+id: "ps-en-grammar-be-verb"
+kind: "layer"
+core: "ps-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be, present"
+license: "CC-BY-SA-4.0"
+description: "The present of to be for every person, as taught in the first units. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "To be, present"
+  slot_name: "person"
+  slots:
+    "زه": "I, زه (zə)"
+    "ته": "you (one person), ته (tə)"
+    "هغه (m)": "he, هغه (haġə́)"
+    "دا (f)": "she or it (feminine), دا (dā)"
+    "موږ": "we, موږ (muǵ)"
+    "تاسو": "you (more than one person), تاسو (tāso)"
+    "دوی": "they, دوی (dūy)"
+  entries:
+    "yam": "to be, in the present: یم (yəm), I am, and the forms that go with each person."
+  notes: "In the present, to be is a short word placed after what it describes. For he and she the form depends on the gender of the noun: دی (day) after a masculine noun and ده (da) after a feminine noun; for two or more things it is دي (di). The word یو (yu), we are, is not the number یو (yaw), one. These forms are the present imperfective of the verb as given on the Wikipedia page on Pashto grammar."
