@@ -1,0 +1,147 @@
+schema: 1
+id: "id-location"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2000"
+    target: "di"
+    ipa: "di"
+    pos: "prep"
+    tags: ["prep", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya makan di rumah.", ipa: "ˈsaja ˈmakan di ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Dia di sana.", ipa: "ˈdia di ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+  - id: "id-2001"
+    target: "ke"
+    ipa: "kə"
+    pos: "prep"
+    tags: ["prep", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya pergi ke rumah.", ipa: "ˈsaja pərˈɡi kə ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "pergi", base: "pergi" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Ayah ke rumah.", ipa: "ˈajah kə ˈrumah", bases: [{ word: "Ayah", base: "ayah" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-2002"
+    target: "dari"
+    ipa: "ˈdari"
+    pos: "prep"
+    tags: ["prep", "location"]
+    bases: "self"
+    examples:
+      - { target: "Saya dari rumah.", ipa: "ˈsaja ˈdari ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "dari", base: "dari" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Ibu dari sana.", ipa: "ˈibu ˈdari ˈsana", bases: [{ word: "Ibu", base: "ibu" }, { word: "dari", base: "dari" }, { word: "sana", base: "sana" }] }
+  - id: "id-2003"
+    target: "atas"
+    ipa: "ˈatas"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gelas itu di atas.", ipa: "ɡəˈlas ˈitu di ˈatas", bases: [{ word: "Gelas", base: "gelas" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "atas", base: "atas" }] }
+      - { target: "Ayah di atas.", ipa: "ˈajah di ˈatas", bases: [{ word: "Ayah", base: "ayah" }, { word: "di", base: "di" }, { word: "atas", base: "atas" }] }
+  - id: "id-2004"
+    target: "bawah"
+    ipa: "ˈbawah"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gelas itu di bawah.", ipa: "ɡəˈlas ˈitu di ˈbawah", bases: [{ word: "Gelas", base: "gelas" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "bawah", base: "bawah" }] }
+      - { target: "Anjing di bawah.", ipa: "ˈandʒiŋ di ˈbawah", bases: [{ word: "Anjing", base: "anjing" }, { word: "di", base: "di" }, { word: "bawah", base: "bawah" }] }
+  - id: "id-2005"
+    target: "depan"
+    ipa: "dəˈpan"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah saya di depan.", ipa: "ˈrumah ˈsaja di dəˈpan", bases: [{ word: "Rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "di", base: "di" }, { word: "depan", base: "depan" }] }
+      - { target: "Ibu di depan rumah.", ipa: "ˈibu di dəˈpan ˈrumah", bases: [{ word: "Ibu", base: "ibu" }, { word: "di", base: "di" }, { word: "depan", base: "depan" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-2006"
+    target: "belakang"
+    ipa: "bəˈlakaŋ"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ayah di belakang.", ipa: "ˈajah di bəˈlakaŋ", bases: [{ word: "Ayah", base: "ayah" }, { word: "di", base: "di" }, { word: "belakang", base: "belakang" }] }
+      - { target: "Anjing itu di belakang rumah.", ipa: "ˈandʒiŋ ˈitu di bəˈlakaŋ ˈrumah", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "belakang", base: "belakang" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-2007"
+    target: "dalam"
+    ipa: "ˈdalam"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kamu di dalam rumah.", ipa: "ˈkamu di ˈdalam ˈrumah", bases: [{ word: "Kamu", base: "kamu" }, { word: "di", base: "di" }, { word: "dalam", base: "dalam" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Ibu di dalam.", ipa: "ˈibu di ˈdalam", bases: [{ word: "Ibu", base: "ibu" }, { word: "di", base: "di" }, { word: "dalam", base: "dalam" }] }
+  - id: "id-2008"
+    target: "luar"
+    ipa: "ˈluar"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Anjing itu di luar.", ipa: "ˈandʒiŋ ˈitu di ˈluar", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "luar", base: "luar" }] }
+      - { target: "Saya makan di luar.", ipa: "ˈsaja ˈmakan di ˈluar", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "luar", base: "luar" }] }
+  - id: "id-2009"
+    target: "antara"
+    ipa: "anˈtara"
+    pos: "prep"
+    tags: ["prep", "location"]
+    bases: "self"
+    examples:
+      - { target: "Ayah antara ibu dan saya.", ipa: "ˈajah anˈtara ˈibu dan ˈsaja", bases: [{ word: "Ayah", base: "ayah" }, { word: "antara", base: "antara" }, { word: "ibu", base: "ibu" }, { word: "dan", base: "dan" }, { word: "saya", base: "saya" }] }
+      - { target: "Ibu antara ayah dan kakak.", ipa: "ˈibu anˈtara ˈajah dan ˈkakak", bases: [{ word: "Ibu", base: "ibu" }, { word: "antara", base: "antara" }, { word: "ayah", base: "ayah" }, { word: "dan", base: "dan" }, { word: "kakak", base: "kakak" }] }
+  - id: "id-2010"
+    target: "tengah"
+    ipa: "təˈŋah"
+    pos: "noun"
+    tags: ["noun", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gelas itu di tengah.", ipa: "ɡəˈlas ˈitu di təˈŋah", bases: [{ word: "Gelas", base: "gelas" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "tengah", base: "tengah" }] }
+      - { target: "Anjing di tengah rumah.", ipa: "ˈandʒiŋ di təˈŋah ˈrumah", bases: [{ word: "Anjing", base: "anjing" }, { word: "di", base: "di" }, { word: "tengah", base: "tengah" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-2011"
+    target: "dengan"
+    ipa: "dəˈŋan"
+    pos: "prep"
+    tags: ["prep", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tinggal dengan ibu.", ipa: "ˈsaja ˈtiŋɡal dəˈŋan ˈibu", bases: [{ word: "Saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "dengan", base: "dengan" }, { word: "ibu", base: "ibu" }] }
+      - { target: "Dia bicara dengan saya.", ipa: "ˈdia biˈtʃara dəˈŋan ˈsaja", bases: [{ word: "Dia", base: "dia" }, { word: "bicara", base: "bicara" }, { word: "dengan", base: "dengan" }, { word: "saya", base: "saya" }] }
+  - id: "id-2012"
+    target: "untuk"
+    ipa: "ˈuntuk"
+    pos: "prep"
+    tags: ["prep", "location"]
+    bases: "self"
+    examples:
+      - { target: "Air ini untuk kamu.", ipa: "ˈair ˈini ˈuntuk ˈkamu", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "untuk", base: "untuk" }, { word: "kamu", base: "kamu" }] }
+      - { target: "Gelas ini untuk ayah.", ipa: "ɡəˈlas ˈini ˈuntuk ˈajah", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "untuk", base: "untuk" }, { word: "ayah", base: "ayah" }] }
