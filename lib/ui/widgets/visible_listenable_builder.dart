@@ -3,8 +3,11 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 
 /// What [VisibleListenableBuilder.onSlowBuild] is told.
-typedef SlowBuildCallback =
-    void Function(String label, int ms, {required bool warm});
+typedef SlowBuildCallback = void Function(
+  String label,
+  int ms, {
+  required bool warm,
+});
 
 /// A [ListenableBuilder] that sleeps while its tab is hidden.
 ///

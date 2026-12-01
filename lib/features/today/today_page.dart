@@ -63,7 +63,7 @@ class TodayPage extends StatelessWidget {
       ),
       CatalogStatus.ready => VisibleListenableBuilder(
         warmUp: true,
-        label: 'today',
+        label: 'today', // ui-literal-ok: diagnostic tab name in the start marks, never shown
         listenable: Listenable.merge(<Listenable>[
           state.progress,
           state.settings,

@@ -48,7 +48,7 @@ class SettingsPage extends StatelessWidget {
         // Asleep while the tab is hidden: every log line and every progress
         // change used to rebuild all of Settings behind the other tabs.
         child: VisibleListenableBuilder(
-          label: 'settings',
+          label: 'settings', // ui-literal-ok: diagnostic tab name in the start marks, never shown
           listenable: Listenable.merge(<Listenable>[
             state.settings,
             state.wallpaper,

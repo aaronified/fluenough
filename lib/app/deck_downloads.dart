@@ -820,8 +820,7 @@ class DeckDownloads extends ChangeNotifier {
       <String>{
         ...contentFontScripts,
         for (final code in languages)
-          for (final font
-              in index.language(code)?.fonts ?? const <IndexFont>[])
+          for (final font in index.language(code)?.fonts ?? const <IndexFont>[])
             font.script,
       };
 
