@@ -9,7 +9,8 @@ from pathlib import Path
 import transcribe_decks
 import validate_decks
 from transcribe import (BLOCKS, CannotRead, french_ipa, german_ipa,
-                        greek_ipa, italian_ipa, polish_ipa, russian_ipa,
+                        greek_ipa, indonesian_ipa, italian_ipa, polish_ipa,
+                        russian_ipa,
                         spanish_ipa, swahili_ipa, transcribe)
 
 
@@ -785,6 +786,94 @@ class SwahiliTest(unittest.TestCase):
         for bad in ("café", "a1", "ಕನ್ನಡ"):
             with self.assertRaises(CannotRead):
                 swahili_ipa(bad)
+
+
+class IndonesianTest(unittest.TestCase):
+    """Indonesian (id), broad. The expected forms agree with Wiktionary's
+    pronunciations of the same words."""
+
+    def test_letters_and_digraphs(self):
+        self.assertEqual(indonesian_ipa("bicara"), "biˈtʃara")
+        self.assertEqual(indonesian_ipa("jumpa"), "ˈdʒumpa")
+        self.assertEqual(indonesian_ipa("saya"), "ˈsaja")
+        self.assertEqual(indonesian_ipa("punya"), "ˈpuɲa")
+        self.assertEqual(indonesian_ipa("tolong"), "ˈtɔlɔŋ")
+        self.assertEqual(indonesian_ipa("Inggris"), "ˈiŋɡris")
+        self.assertEqual(indonesian_ipa("syukur"), "ˈʃukur")
+        self.assertEqual(indonesian_ipa("khusus"), "ˈxusus")
+        self.assertEqual(indonesian_ipa("tidak"), "ˈtidak")
+
+    def test_stress_is_penultimate_and_one_syllable_has_none(self):
+        self.assertEqual(indonesian_ipa("terima"), "təˈrima")
+        self.assertEqual(indonesian_ipa("ya"), "ja")
+        self.assertEqual(indonesian_ipa("sama-sama"), "ˈsama ˈsama")
+        self.assertEqual(indonesian_ipa("Apa kabar?"), "ˈapa ˈkabar")
+
+    def test_schwa_penult_moves_stress_to_the_last_syllable(self):
+        self.assertEqual(indonesian_ipa("pelan"), "pəˈlan")
+        self.assertEqual(indonesian_ipa("empat"), "əmˈpat")
+        self.assertEqual(indonesian_ipa("sebelum"), "səbəˈlum")
+        self.assertEqual(indonesian_ipa("mengerti"), "məŋərˈti")
+
+    def test_diphthongs_only_in_an_open_final_syllable(self):
+        self.assertEqual(indonesian_ipa("sampai"), "ˈsampai")
+        self.assertEqual(indonesian_ipa("kerbau"), "kərˈbau")
+        self.assertEqual(indonesian_ipa("baik"), "ˈbaik")
+        self.assertEqual(indonesian_ipa("maaf"), "ˈmaaf")
+
+    def test_e_table_and_hint(self):
+        self.assertEqual(indonesian_ipa("enak"), "ˈɛnak")
+        self.assertEqual(indonesian_ipa("mereka"), "məˈreka")
+        self.assertEqual(indonesian_ipa("meja"), "ˈmedʒa")
+        self.assertEqual(indonesian_ipa("beras"), "bəˈras")
+        self.assertEqual(indonesian_ipa("beras", "bèras"), "ˈbɛras")
+        self.assertEqual(indonesian_ipa("Beras enak", "bèras énak"),
+                         "ˈbɛras ˈenak")
+        # A hint that is not the text is ignored.
+        t = transcribe("beras", "id", "bèrus")
+        self.assertEqual(t.ipa, "bəˈras")
+        self.assertFalse(t.fitted)
+
+    def test_loanwords_and_a1_words_from_the_entries(self):
+        for word, ipa in (("hotel", "ˈhotɛl"), ("Indonesia", "indoˈnɛsia"),
+                          ("internet", "intərˈnɛt"), ("kafe", "ˈkafe"),
+                          ("toilet", "ˈtoilɛt"), ("Korea", "koˈrea"),
+                          ("Amerika", "ameˈrika"), ("Jerman", "ˈdʒɛrman"),
+                          ("televisi", "teleˈvisi"), ("wortel", "ˈwortəl"),
+                          ("jendela", "dʒənˈdɛla"), ("pensil", "ˈpɛnsil"),
+                          ("Malaysia", "maˈlajsia"), ("es", "ɛs")):
+            self.assertEqual(indonesian_ipa(word), ipa, word)
+
+    def test_root_letters_that_look_like_a_clitic_are_not_one(self):
+        # ber- + temu / salah: the root has two vowels only with the clitic.
+        self.assertEqual(indonesian_ipa("bertemu"), "bərtəˈmu")
+        self.assertEqual(indonesian_ipa("bersalah"), "bərˈsalah")
+        self.assertEqual(indonesian_ipa("bersamamu"), "bərˈsamamu")
+        self.assertEqual(indonesian_ipa("sekolah"), "səˈkolah")
+
+    def test_enclitics_do_not_take_or_move_stress(self):
+        # Stressed as the host alone: harga, makanan, buku, rumah.
+        self.assertEqual(indonesian_ipa("harganya"), "ˈharɡaɲa")
+        self.assertEqual(indonesian_ipa("makanannya"), "maˈkananɲa")
+        self.assertEqual(indonesian_ipa("bukunya"), "ˈbukuɲa")
+        self.assertEqual(indonesian_ipa("rumahku"), "ˈrumahku")
+        self.assertEqual(indonesian_ipa("pelannya"), "pəˈlanɲa")
+        self.assertEqual(indonesian_ipa("tolonglah"), "ˈtɔlɔŋlah")
+        self.assertEqual(indonesian_ipa("siapakah"), "siˈapakah")
+        self.assertEqual(indonesian_ipa("dialah"), "ˈdialah")
+        self.assertEqual(indonesian_ipa("apapun"), "ˈapapun")
+        # A host needs two vowels; these are words, not host plus clitic.
+        self.assertEqual(indonesian_ipa("punya"), "ˈpuɲa")
+        self.assertEqual(indonesian_ipa("kamu"), "ˈkamu")
+        self.assertEqual(indonesian_ipa("sekolah"), "səˈkolah")
+
+    def test_dispatch_and_refusals(self):
+        t = transcribe("Selamat pagi", "id")
+        self.assertEqual(t.ipa, "səˈlamat ˈpaɡi")
+        self.assertTrue(t.fitted)
+        for bad in ("café", "a1", "ಕನ್ನಡ"):
+            with self.assertRaises(CannotRead):
+                indonesian_ipa(bad)
 
 
 class ItalianTest(unittest.TestCase):

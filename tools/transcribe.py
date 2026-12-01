@@ -819,6 +819,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return Transcription(text, french_ipa(text), True)
     if lang == "sw":
         return Transcription(text, swahili_ipa(text), True)
+    if lang == "id":
+        return _indonesian(text, hint)
     if lang == "it":
         return _italian(text, hint)
     if lang == "de":
@@ -2018,6 +2020,205 @@ def _sw_word(w: str) -> str:
     return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
 
 
+# --- Indonesian --------------------------------------------------------------
+
+# Standard Indonesian (Latin script), broad, read from the spelling, as the
+# decks write it: ˈ before the stressed syllable of a word of two syllables
+# or more, no length, y read j, ə for the e of most words.
+#
+# Letters (Wikipedia "Indonesian phonology", orthography; Wiktionary
+# "Appendix:Indonesian pronunciation"): c tʃ, j dʒ, y j, ny ɲ, ng ŋ, ngg ŋɡ
+# (ng before g is the one spelling `ngg`), sy ʃ, kh x, gh ɣ, g ɡ, r r
+# (a trill, as the repo's other engines), h kept, a final k is k (the glottal
+# stop of `tidak` is the later narrow `phonetic` layer's, and Wiktionary's own
+# entries are broad /ˈtidak/ in the same way). A doubled vowel is two vowels
+# with no ʔ (Wiktionary: /ˈmaaf/, /ˈsaat/). q is k and x is ks (loans); v is
+# kept as v (Wiktionary says speakers say f, which is a narrow matter).
+#
+# Diphthongs: ai, au, oi are one syllable only in an open final syllable of a
+# word with a syllable before it (`sampai`, `kerbau`, `amboi`); before a
+# consonant (`baik`, `kain`), in a one-syllable word (`bau`) and in `ia`, `ua`
+# the vowels are separate syllables (Wikipedia, Diphthongs; Wiktionary
+# Appendix). Both are written ai au oi.
+#
+# Stress: the second to last syllable; when its vowel is a schwa it moves to
+# the last syllable (Wiktionary: /pəˈlan/, /əˈnam/, /əmˈpat/, /dəˈŋan/,
+# /səbəˈlum/, /məŋərˈti/). Wikipedia's "Indonesian phonology" says the stress
+# of a longer word then goes to the antepenult; the Wiktionary entries of
+# sebelum and mengerti show the last syllable, so the engine follows the
+# entries. A word of one syllable has no mark.
+#
+# The letter e: spelling does not tell ə from e or ɛ (both are written e).
+# The engine reads ə, except for the words of _ID_VOWELS, each read from its
+# Wiktionary entry (read 2026-12-01; the A1 words from a dump of its
+# Indonesian entries, checked one by one, the vowels and the stress taken from
+# the entry's broad form, lax ɪ ʊ and the glottal stop left out as narrow); a *hint* respells e as ê (ə), é (e) or
+# è (ɛ), and o as ò (ɔ) or ó (o), and wins over the table. A hint is used only
+# if, with its accents removed, it is the text. Any other word with an e that
+# is not ə is read wrong until it is added or hinted.
+_ID_VOWELS = {
+    # each character is the vowel of the next e or o of the word, in order
+    "amerika": "e", "apotek": "oe", "bebek": "eɛ", "becak": "ɛ",
+    "beda": "ɛ", "belok": "eo", "bengkel": "ɛɛ", "boneka": "oɛ",
+    "capek": "e", "cokelat": "ɔə", "desa": "ɛ", "diskon": "ɔ", "domba": "ɔ",
+    "dompet": "oe", "dong": "ɔ", "ekor": "eo", "ember": "ɛɛ", "enak": "ɛ",
+    "es": "ɛ", "hotel": "oɛ", "indonesia": "oɛ", "internet": "əɛ",
+    "jahe": "ɛ", "jaket": "ɛ", "jelek": "əɛ", "jendela": "əɛ",
+    "jerman": "ɛ", "kafe": "e", "kakek": "ɛ", "kamera": "ɛ", "kecap": "e",
+    "keju": "ɛ", "kemeja": "əɛ", "kereta": "əɛ", "kios": "ɔ",
+    "komputer": "ɔə", "korea": "oe", "kotak": "ɔ", "kue": "e", "lebar": "e",
+    "leher": "ee", "lempar": "ɛ", "lewat": "e", "lontong": "ɔɔ",
+    "meja": "e", "memang": "e", "mereka": "əe", "meter": "ɛə",
+    "monyet": "oe", "museum": "e", "nenek": "ɛɛ", "nol": "ɔ", "nomor": "oɔ",
+    "pena": "ɛ", "pendek": "ɛɛ", "pensil": "ɛ", "per": "ɛ", "permen": "əɛ",
+    "persen": "əɛ", "restoran": "eo", "rok": "ɔ", "sate": "e",
+    "sendok": "ɛo", "sepeda": "əɛ", "singkong": "ɔ", "sobek": "oɛ",
+    "sore": "oe", "stroberi": "oɛ", "sweter": "eə", "teh": "ɛ",
+    "telepon": "eeɔ", "televisi": "ee", "teras": "e", "terong": "ɛɔ",
+    "toilet": "oɛ", "tolong": "ɔɔ", "zebra": "e",
+}
+# Words whose stressed syllable (counted from 0 by vowel) is not the rule's.
+_ID_STRESS = {
+    "indonesia": 2, "keempat": 1, "malaysia": 1, "suami": 0, "toilet": 0,
+    "universitas": 4,
+}
+_ID_HINT = {"ê": "ə", "é": "e", "è": "ɛ", "ò": "ɔ", "ó": "o"}
+_ID_DIGRAPHS = {"ny": "ɲ", "ng": "ŋ", "sy": "ʃ", "kh": "x", "gh": "ɣ"}
+_ID_SINGLE = {"c": "tʃ", "j": "dʒ", "y": "j", "g": "ɡ", "q": "k"}
+_ID_PLAIN = set("bdfhklmnprstvwz")
+_ID_CLITICS = ("nya", "ku", "mu", "lah", "kah", "pun")
+# Words that end in a clitic's letters but have none (stressed as one word).
+_ID_NOT_CLITIC = {"masalah", "sekolah", "sebelah", "ketemu", "pertamu"}
+_ID_PUNCT = set(".,?!;:\"“”()…")
+_ID_STOPS = {"p", "b", "t", "d", "k", "ɡ"}
+
+
+def indonesian_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Indonesian, broad, with the stress marked on words of two
+    syllables or more. Raises CannotRead for a letter, digit or sign that
+    Indonesian spelling does not use."""
+    text = unicodedata.normalize("NFC", text.lower())
+    split = r"[\s\-–—]+"
+    words = [w for w in re.split(split, text) if w]
+    marked: list[str] = []
+    if hint:
+        hint = unicodedata.normalize("NFC", hint.lower())
+        hw = [w for w in re.split(split, hint) if w]
+        if len(hw) == len(words) and all(
+                _id_plain(a) == b for a, b in zip(hw, words)):
+            marked = hw
+    out = []
+    for n, raw in enumerate(words):
+        w = "".join(c for c in raw if c not in _ID_PUNCT)
+        for c in w:
+            if not "a" <= c <= "z":
+                raise CannotRead(f"not an Indonesian letter: {c!r}")
+        h = "".join(c for c in marked[n] if c not in _ID_PUNCT) \
+            if marked else ""
+        if w:
+            out.append(_id_word(w, h))
+    return " ".join(out)
+
+
+def _id_plain(word: str) -> str:
+    word = "".join(c for c in word if c not in _ID_PUNCT)
+    return "".join("e" if c in "êéè" else "o" if c in "òó" else c
+                   for c in word)
+
+
+def _id_word(w: str, hint: str) -> str:
+    # An enclitic (-nya, -ku, -mu, -lah, -kah, -pun) is ignored for stress:
+    # the host word is stressed as if it were absent and the clitic follows
+    # unstressed (Wikipedia, Indonesian phonology, Stress: "Some suffixes
+    # shift stress and some do not"; Wiktionary's Appendix: "some suffixes
+    # are ignored for stress placement"). Only a host of two or more vowels
+    # counts, so buku, kamu, punya, tanya are not hosts, and the few words
+    # that merely end in a clitic's letters are listed.
+    if w not in _ID_NOT_CLITIC:
+        for clitic in _ID_CLITICS:
+            stem = w[:-len(clitic)]
+            # A host has two vowels of its own: after a verb prefix (ber-,
+            # per-, ter-, me-, pe-) the root counts, so bertemu and bersalah
+            # (root temu, salah) are not host and clitic.
+            root = re.sub(r"^(?:ber|per|ter|me|pe)", "", stem, count=1)
+            if w.endswith(clitic) and sum(c in "aeiou" for c in root) >= 2:
+                head = _id_word(stem, hint[:len(stem)] if hint else "")
+                return head + _id_word(clitic, "").replace("ˈ", "")
+    # The quality of each e and o, in order: the hint's mark, else the table's
+    # character, else ə for e and o for o.
+    table = _ID_VOWELS.get(w, "")
+    hint_all = [c for c in hint if c in "eoêéèòó"] if hint else []
+    quality: list[str] = []
+    k = 0
+    for c in w:
+        if c in "eo":
+            q = ""
+            if hint_all and k < len(hint_all) and hint_all[k] in _ID_HINT:
+                q = _ID_HINT[hint_all[k]]
+            if not q and k < len(table):
+                q = table[k]
+            quality.append(q or ("ə" if c == "e" else "o"))
+            k += 1
+    ph: list[str] = []
+    nuc: list[int] = []         # index in ph of each syllable's first vowel
+    k = 0
+    i = 0
+    n = len(w)
+    while i < n:
+        c = w[i]
+        two = w[i:i + 2]
+        if c in "aiu" or c in "eo":
+            if c in "eo":
+                v = quality[k]
+                k += 1
+            else:
+                v = c
+            if two in ("ai", "au", "oi") and i + 2 == n and nuc:
+                nuc.append(len(ph))
+                ph.append(v + two[1])
+                i += 2
+                continue
+            nuc.append(len(ph))
+            ph.append(v)
+        elif w[i:i + 3] == "ngg":
+            ph.extend(["ŋ", "ɡ"])
+            i += 2
+        elif two in _ID_DIGRAPHS:
+            ph.append(_ID_DIGRAPHS[two])
+            i += 1
+        elif c == "x":
+            ph.extend(["k", "s"])
+        elif c in _ID_SINGLE:
+            ph.append(_ID_SINGLE[c])
+        elif c in _ID_PLAIN:
+            ph.append(c)
+        else:
+            raise CannotRead(f"not an Indonesian letter: {c!r}")
+        i += 1
+    if len(nuc) < 2:
+        return "".join(ph)
+    target = len(nuc) - 2
+    if ph[nuc[target]] == "ə":
+        target += 1
+    if not hint and _ID_STRESS.get(w, 99) < len(nuc):
+        target = _ID_STRESS[w]      # a word whose entry marks another syllable
+    # The mark goes before the target syllable's onset: the consonants after
+    # the previous vowel, shared between the two syllables (one goes to the
+    # next syllable; a stop and r or l go together).
+    if target == 0:
+        start = 0
+    else:
+        between = ph[nuc[target - 1] + 1:nuc[target]]
+        take = 0
+        if between:
+            take = 1
+            if len(between) >= 2 and between[-1] in ("r", "l") and \
+                    between[-2] in _ID_STOPS | {"f"}:
+                take = 2
+        start = nuc[target] - take
+    return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
+
+
 # --- Italian -----------------------------------------------------------------
 
 # Standard Italian, broad, as the decks write it: ˈ before the stressed
@@ -2164,6 +2365,18 @@ def _italian(text: str, hint: str | None) -> Transcription:
                                  unicodedata.normalize("NFC", text.lower()))
              if w]
     fitted = not hint or bool(_it_hint_words(words, hint))
+    return Transcription(text, ipa, fitted)
+
+
+def _indonesian(text: str, hint: str | None) -> Transcription:
+    ipa = indonesian_ipa(text, hint)
+    fitted = True
+    if hint:
+        plain = lambda t: [w for w in re.split(  # noqa: E731
+            r"[\s\-–—]+", unicodedata.normalize("NFC", t.lower())) if w]
+        hw, tw = plain(hint), plain(text)
+        fitted = len(hw) == len(tw) and all(
+            _id_plain(a) == b for a, b in zip(hw, tw))
     return Transcription(text, ipa, fitted)
 
 
