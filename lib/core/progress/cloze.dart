@@ -39,9 +39,29 @@ final RegExp _edgeMarks = RegExp(
   unicode: true,
 );
 
-/// [word] as a cloze compares and shows words: without the marks at its
-/// edges, in lowercase, so that a capital never shows where a word goes.
+/// [word] as a cloze compares words: without the marks at its edges, in
+/// lowercase, so that a capital never makes two spellings two words.
 String clozeKey(String word) => word.replaceAll(_edgeMarks, '').toLowerCase();
+
+/// [word] as a cloze shows it: without the marks at its edges, in the case it
+/// is written in. A German noun keeps its capital (APP-CORE-007).
+String _shown(String word) => word.replaceAll(_edgeMarks, '');
+
+/// Whether [word] starts with a capital letter.
+bool _capitalised(String word) {
+  final text = _shown(word);
+  if (text.isEmpty) return false;
+  final first = String.fromCharCode(text.runes.first);
+  return first != first.toLowerCase();
+}
+
+/// Whether what [before] holds ends a sentence, or is nothing: a word there
+/// is written with a capital whatever it is, which would give the gap away.
+bool _startsSentence(String before) {
+  final text = before.trimRight();
+  if (text.isEmpty) return true;
+  return '.!?…。？！'.contains(text.substring(text.length - 1));
+}
 
 /// The words of [text], by where each stands in it, without the marks at
 /// its edges: split at white space, a chunk with no letter (a dash standing
@@ -188,24 +208,30 @@ class Cloze {
     }
     if (shown.length != spans.length) return null;
     final span = shown[gap.index];
-    final answer = clozeKey(text.substring(span.start, span.end));
-    if (answer.isEmpty) return null;
+    final written = _shown(text.substring(span.start, span.end));
+    if (written.isEmpty) return null;
+    // Shown as it is written, so that a German noun keeps its capital; a word
+    // that starts a sentence is lowercased, unless its card's own spelling
+    // has a capital, so that the position does not give the answer away.
+    final startsSentence = _startsSentence(text.substring(0, span.start));
+    final answer = startsSentence && !_capitalised(optionOf(gap.word))
+        ? written.toLowerCase()
+        : written;
     final inSentence = <String>{
       for (final s in shown) clozeKey(text.substring(s.start, s.end)),
     };
     final wrong = <String>[];
+    final wrongKeys = <String>{};
     for (final card in distractors) {
       final raw = optionOf(card);
       // One word, as the answer is: a phrase or a missing spelling is not an
       // option.
       if (raw.isEmpty || wordSpans(raw).length != 1) continue;
-      final option = clozeKey(raw);
-      if (option.isEmpty ||
-          inSentence.contains(option) ||
-          wrong.contains(option)) {
+      final key = clozeKey(raw);
+      if (key.isEmpty || inSentence.contains(key) || !wrongKeys.add(key)) {
         continue;
       }
-      wrong.add(option);
+      wrong.add(_shown(raw));
       if (wrong.length == kClozeOptions - 1) break;
     }
     if (wrong.length < kClozeMinOptions - 1) return null;
@@ -236,7 +262,8 @@ class ClozeView {
   final String before;
   final String after;
 
-  /// The word that fills the gap, in lowercase.
+  /// The word that fills the gap, as it is written (in lowercase when it
+  /// starts a sentence and its card is not capitalised).
   final String answer;
 
   /// The words to choose from, in the order shown, the answer among them.
@@ -248,8 +275,8 @@ class ClozeView {
   /// The script it is shown in; the language's first one for a reading.
   final String script;
 
-  /// Whether [option] fills the gap: the exact word, nothing else.
-  bool isRight(String option) => option == answer;
+  /// Whether [option] fills the gap: the same word, in any case.
+  bool isRight(String option) => clozeKey(option) == clozeKey(answer);
 
   /// The sentence with [word] in the gap.
   String filled(String word) => '$before$word$after';
