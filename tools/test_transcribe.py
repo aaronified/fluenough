@@ -834,6 +834,22 @@ class IndonesianTest(unittest.TestCase):
         self.assertEqual(t.ipa, "bəˈras")
         self.assertFalse(t.fitted)
 
+    def test_enclitics_do_not_take_or_move_stress(self):
+        # Stressed as the host alone: harga, makanan, buku, rumah.
+        self.assertEqual(indonesian_ipa("harganya"), "ˈharɡaɲa")
+        self.assertEqual(indonesian_ipa("makanannya"), "maˈkananɲa")
+        self.assertEqual(indonesian_ipa("bukunya"), "ˈbukuɲa")
+        self.assertEqual(indonesian_ipa("rumahku"), "ˈrumahku")
+        self.assertEqual(indonesian_ipa("pelannya"), "pəˈlanɲa")
+        self.assertEqual(indonesian_ipa("tolonglah"), "ˈtɔlɔŋlah")
+        self.assertEqual(indonesian_ipa("siapakah"), "siˈapakah")
+        self.assertEqual(indonesian_ipa("dialah"), "ˈdialah")
+        self.assertEqual(indonesian_ipa("apapun"), "ˈapapun")
+        # A host needs two vowels; these are words, not host plus clitic.
+        self.assertEqual(indonesian_ipa("punya"), "ˈpuɲa")
+        self.assertEqual(indonesian_ipa("kamu"), "ˈkamu")
+        self.assertEqual(indonesian_ipa("sekolah"), "səˈkolah")
+
     def test_dispatch_and_refusals(self):
         t = transcribe("Selamat pagi", "id")
         self.assertEqual(t.ipa, "səˈlamat ˈpaɡi")

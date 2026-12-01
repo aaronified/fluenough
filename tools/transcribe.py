@@ -2064,6 +2064,9 @@ _ID_HINT = {"ê": "ə", "é": "e", "è": "ɛ", "ò": "ɔ", "ó": "o"}
 _ID_DIGRAPHS = {"ny": "ɲ", "ng": "ŋ", "sy": "ʃ", "kh": "x", "gh": "ɣ"}
 _ID_SINGLE = {"c": "tʃ", "j": "dʒ", "y": "j", "g": "ɡ", "q": "k"}
 _ID_PLAIN = set("bdfhklmnprstvwz")
+_ID_CLITICS = ("nya", "ku", "mu", "lah", "kah", "pun")
+# Words that end in a clitic's letters but have none (stressed as one word).
+_ID_NOT_CLITIC = {"masalah", "sekolah", "sebelah", "ketemu", "pertamu"}
 _ID_PUNCT = set(".,?!;:\"“”()…")
 _ID_STOPS = {"p", "b", "t", "d", "k", "ɡ"}
 
@@ -2102,6 +2105,19 @@ def _id_plain(word: str) -> str:
 
 
 def _id_word(w: str, hint: str) -> str:
+    # An enclitic (-nya, -ku, -mu, -lah, -kah, -pun) is ignored for stress:
+    # the host word is stressed as if it were absent and the clitic follows
+    # unstressed (Wikipedia, Indonesian phonology, Stress: "Some suffixes
+    # shift stress and some do not"; Wiktionary's Appendix: "some suffixes
+    # are ignored for stress placement"). Only a host of two or more vowels
+    # counts, so buku, kamu, punya, tanya are not hosts, and the few words
+    # that merely end in a clitic's letters are listed.
+    if w not in _ID_NOT_CLITIC:
+        for clitic in _ID_CLITICS:
+            stem = w[:-len(clitic)]
+            if w.endswith(clitic) and sum(c in "aeiou" for c in stem) >= 2:
+                head = _id_word(stem, hint[:len(stem)] if hint else "")
+                return head + _id_word(clitic, "").replace("ˈ", "")
     # The quality of each e and o, in order: the hint's mark, else the table's
     # character, else ə for e and o for o.
     table = _ID_VOWELS.get(w, "")
