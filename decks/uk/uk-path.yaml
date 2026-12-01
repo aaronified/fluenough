@@ -28,11 +28,17 @@ id: "uk-path"
 language: "uk"
 description: "Ukrainian: the planned path to B1. Only the phrasebook and the first words are written."
 genders: ["m", "f", "n"]
-alphabet: []
+alphabet:
+  - "uk-cyrillic-vowels"
+  - "uk-cyrillic-consonants"
+  - "uk-cyrillic-signs"
+  - "uk-cyrillic-reading"
 units:
   - decks: ["uk-phrasebook", "uk-first-words", "*"]
     words: 30
-  - planned: { id: "uk-sound-differences", grammar: ["sound-differences", "stress"] }
+  - decks: ["uk-sound-differences", "uk-grammar-sound-differences", "uk-grammar-stress"]
+    grammar: ["sound-differences", "stress"]
+    words: 32
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Ukrainian showing sound differences, stress" } }
     reading_passages:
@@ -61,12 +67,14 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Ukrainian on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Ukrainian on the theme numbers 1 to 20" } }
-  - planned: { id: "uk-script-letters", grammar: ["cyrillic-letters"] }
+  - decks: ["uk-cyrillic-vowels", "uk-cyrillic-consonants", "uk-cyrillic-signs"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Ukrainian showing cyrillic letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Ukrainian showing cyrillic letters" } }
-  - planned: { id: "uk-script-reading", grammar: ["reading-and-spelling"] }
+  - decks: ["uk-cyrillic-reading"]
+    words: 0
     listening_passages:
       - { id: "script-reading-heard", text: { "en": "A short spoken passage in Ukrainian showing reading and spelling" } }
     reading_passages:

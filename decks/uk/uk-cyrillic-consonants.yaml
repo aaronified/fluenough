@@ -1,0 +1,188 @@
+# Unit 7 of the Ukrainian A1 path (the letters of the alphabet). Sources read: en.wikipedia.org 'Ukrainian alphabet' (the hard and soft vowel pairs, the letters found only in Ukrainian ґ є і ї, the soft sign and the apostrophe) and 'Ukrainian phonology'.
+# The reading and IPA of a letter come from tools/transcribe.py (a consonant by its syllable with а, the а then taken off), never by hand.
+schema: 1
+id: "uk-cyrillic-consonants"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "uk-0310"
+    target: "б"
+    reading: "b"
+    ipa: "b"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0311"
+    target: "в"
+    reading: "v"
+    ipa: "ʋ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0312"
+    target: "г"
+    reading: "h"
+    ipa: "ɦ"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-g", kind: "lookalike", ref: "uk-0313", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0313"
+    target: "ґ"
+    reading: "g"
+    ipa: "ɡ"
+    pos: "letter"
+    tags: ["consonant", "ukrainian-only"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-h", kind: "lookalike", ref: "uk-0312", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0314"
+    target: "д"
+    reading: "d"
+    ipa: "d"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0315"
+    target: "ж"
+    reading: "zh"
+    ipa: "ʒ"
+    pos: "letter"
+    tags: ["consonant", "always-hard"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0316"
+    target: "з"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0317"
+    target: "й"
+    reading: "y"
+    ipa: "j"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0318"
+    target: "к"
+    reading: "k"
+    ipa: "k"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0319"
+    target: "л"
+    reading: "l"
+    ipa: "l"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0320"
+    target: "м"
+    reading: "m"
+    ipa: "m"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0321"
+    target: "н"
+    reading: "n"
+    ipa: "n"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0322"
+    target: "п"
+    reading: "p"
+    ipa: "p"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0323"
+    target: "р"
+    reading: "r"
+    ipa: "r"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0324"
+    target: "с"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0325"
+    target: "т"
+    reading: "t"
+    ipa: "t"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0326"
+    target: "ф"
+    reading: "f"
+    ipa: "f"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0327"
+    target: "х"
+    reading: "kh"
+    ipa: "x"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0328"
+    target: "ц"
+    reading: "ts"
+    ipa: "ts"
+    pos: "letter"
+    tags: ["consonant"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0329"
+    target: "ч"
+    reading: "ch"
+    ipa: "tʃ"
+    pos: "letter"
+    tags: ["consonant", "always-hard"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0330"
+    target: "ш"
+    reading: "sh"
+    ipa: "ʃ"
+    pos: "letter"
+    tags: ["consonant", "always-hard"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0331"
+    target: "щ"
+    reading: "shch"
+    ipa: "ʃtʃ"
+    pos: "letter"
+    tags: ["consonant", "always-hard"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }

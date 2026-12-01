@@ -1,0 +1,476 @@
+schema: 1
+id: "uk-en-sound-differences"
+kind: "layer"
+core: "uk-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Ukrainian sounds that differ from English"
+license: "CC-BY-SA-4.0"
+description: "32 words for the sounds Ukrainian spells or says differently from English: the vowels и (y) and і (i), hard and soft consonants, the soft sign, г (h) and ґ (g), the apostrophe, clear unstressed vowels (no reduction), the letters ї (yi) я (ya) щ (shch) ч (ch) ж (zh) дз (dz), and stress that changes the meaning. Taken from the words' own Wiktionary entries and Wikipedia's page on Ukrainian phonology. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "uk-0400":
+    native: "fox"
+    notes:
+      "n1": "The letter и (y) is the hard vowel: it says /ɪ/, a short sound between the vowels of English 'bit' and 'bet', and it leaves the consonant before it plain. So лис (lys) has an ordinary л (/l/)."
+      "pair": "Not ліс (lis), forest: there the letter і (i) softens the л and says /i/, a clear 'ee'. The two words are spelled and said differently only in this vowel."
+    examples:
+      "Це лис.":
+        native: "This is a fox."
+        bases:
+          "Це": "this; it; this is"
+          "лис": "fox"
+      "Там лис.":
+        native: "There is a fox there."
+        bases:
+          "лис": "fox"
+  "uk-0401":
+    native: "forest; woods"
+    notes:
+      "n1": "The letter і (i) says /i/, like the 'ee' of 'see', and it makes the consonant before it soft: in ліс (lis) the л is said /lʲ/, with the middle of the tongue raised towards the palate."
+      "pair": "Not лис (lys), fox: there и (y) leaves the л plain and says /ɪ/. Ukrainian keeps и (y) and і (i) as two different letters; Russian has no і (i)."
+    examples:
+      "Це ліс.":
+        native: "This is a forest."
+        bases:
+          "Це": "this; it; this is"
+          "ліс": "forest; woods"
+      "Там ліс.":
+        native: "There is a forest there."
+        bases:
+          "ліс": "forest; woods"
+  "uk-0402":
+    native: "whale"
+    notes:
+      "n1": "The vowel и (y) says /ɪ/: кит (kyt) is /kɪt/. Its plural is кити (kyty), with the stress on the last syllable."
+      "pair": "Not кіт (kit), tomcat: the only difference is и (y) against і (i), /ɪ/ against /i/."
+    examples:
+      "Це кит.":
+        native: "This is a whale."
+        bases:
+          "Це": "this; it; this is"
+          "кит": "whale"
+      "Там кит.":
+        native: "There is a whale there."
+        bases:
+          "кит": "whale"
+  "uk-0403":
+    native: "cat (male); tomcat"
+    notes:
+      "n1": "The vowel і (i) says /i/, a clear 'ee': кіт (kit) is /kʲit/. The word names a male cat; the female cat is кішка (kishka)."
+      "pair": "Not кит (kyt), whale: there the vowel is и (y), /ɪ/."
+    examples:
+      "Це кіт.":
+        native: "This is a cat."
+        bases:
+          "Це": "this; it; this is"
+          "кіт": "cat (male); tomcat"
+      "Там кіт.":
+        native: "There is a cat there."
+        bases:
+          "кіт": "cat (male); tomcat"
+  "uk-0404":
+    native: "bull"
+    notes:
+      "n1": "The vowel и (y) says /ɪ/: бик (byk) is /bɪk/, with the same vowel as лис (lys) and кит (kyt). Its plural бики (byky) has the stress on the last syllable."
+      "pair": "Not бік (bik), side: there the vowel is і (i), a clear /i/."
+    examples:
+      "Це бик.":
+        native: "This is a bull."
+        bases:
+          "Це": "this; it; this is"
+          "бик": "bull"
+      "Там бик.":
+        native: "There is a bull there."
+        bases:
+          "бик": "bull"
+  "uk-0405":
+    native: "side"
+    notes:
+      "n1": "The vowel і (i) says /i/: бік (bik) is /bik/. The word also means flank. Its genitive боку (boku) and its plural боки (boky) have о (o) in place of і (i), a change that is learnt with the word."
+      "pair": "Not бик (byk), bull: there the vowel is и (y), /ɪ/."
+    examples:
+      "Це бік.":
+        native: "This is a side."
+        bases:
+          "Це": "this; it; this is"
+          "бік": "side"
+      "Це не бік.":
+        native: "This is not a side."
+        bases:
+          "Це": "this; it; this is"
+          "не": "not"
+          "бік": "side"
+  "uk-0406":
+    native: "bow (for arrows)"
+    notes:
+      "n1": "The vowel у (u) is the hard vowel /u/, like the 'oo' of 'boot', and it leaves the л plain: лук (luk) is /luk/."
+      "pair": "Not люк (liuk), hatch: there ю (yu) softens the л and says /u/ after it, so the word is said /lʲuk/."
+    examples:
+      "Це лук.":
+        native: "This is a bow."
+        bases:
+          "Це": "this; it; this is"
+          "лук": "bow (for arrows)"
+      "Там лук.":
+        native: "There is a bow there."
+        bases:
+          "лук": "bow (for arrows)"
+  "uk-0407":
+    native: "hatch"
+    notes:
+      "n1": "The letter ю (yu) is the soft partner of у (u). After a consonant it softens it and says /u/: люк (liuk) is /lʲuk/. At the start of a word it says /ju/."
+      "pair": "Not лук (luk), bow: there у (u) leaves the л plain, /luk/."
+    examples:
+      "Це люк.":
+        native: "This is a hatch."
+        bases:
+          "Це": "this; it; this is"
+          "люк": "hatch"
+      "Там люк.":
+        native: "There is a hatch there."
+        bases:
+          "люк": "hatch"
+  "uk-0408":
+    native: "day"
+    notes:
+      "n1": "The soft sign ь (soft sign) has no sound of its own: it shows that the н before it is soft, /nʲ/. день (den) is /dɛnʲ/."
+      "n2": "The vowel е (e) is lost in other forms: the genitive is дня (dnia) and the plural is дні (dni). A vowel that drops out like this is learnt with the word."
+    examples:
+      "Це день.":
+        native: "This is a day."
+        bases:
+          "Це": "this; it; this is"
+          "день": "day"
+      "Добрий день!":
+        native: "Good day!"
+        bases:
+          "день": "day"
+  "uk-0409":
+    native: "horse"
+    notes:
+      "n1": "The soft sign ь (soft sign) softens the н: кінь (kin) ends in /nʲ/. The vowel і (i) also says /i/ here, as in ліс (lis)."
+      "n2": "The vowel changes in the other forms: the genitive is коня (konia) and the plural is коні (koni), with о (o) in place of і (i)."
+    examples:
+      "Це кінь.":
+        native: "This is a horse."
+        bases:
+          "Це": "this; it; this is"
+          "кінь": "horse"
+      "Там кінь.":
+        native: "There is a horse there."
+        bases:
+          "кінь": "horse"
+  "uk-0410":
+    native: "salt"
+    notes:
+      "n1": "The soft sign ь (soft sign) softens the л: сіль (sil) is /sʲilʲ/. The soft sign tells nothing about gender here: сіль (sil) is feminine, while день (den) and кінь (kin) are masculine, so the gender is learnt with the word."
+    examples:
+      "Це сіль.":
+        native: "This is salt."
+        bases:
+          "Це": "this; it; this is"
+          "сіль": "salt"
+      "Тут сіль.":
+        native: "There is salt here."
+        bases:
+          "сіль": "salt"
+  "uk-0411":
+    native: "mountain"
+    notes:
+      "n1": "The letter г (h) says /ɦ/, a soft breathy 'h' made with the voice, like the 'h' of 'ahead' said with the vocal cords vibrating. It is not the /ɡ/ of English 'go'. The stress is on the last syllable: гора (hora) is /ɦɔˈrɑ/."
+    examples:
+      "Це гора.":
+        native: "This is a mountain."
+        bases:
+          "Це": "this; it; this is"
+          "гора": "mountain"
+      "Там гора.":
+        native: "There is a mountain there."
+        bases:
+          "гора": "mountain"
+  "uk-0412":
+    native: "porch"
+    notes:
+      "n1": "The letter ґ (g) says /ɡ/, the hard 'g' of English 'go'. It is a separate letter from г (h) (/ɦ/) and is used in a small number of words, such as ґанок (ganok) and ґудзик (gudzyk)."
+      "look-g": "Not г (h), as in гора (hora): ґ (g) has a small hook at the top and says the hard /ɡ/, while г (h) says the breathy /ɦ/."
+    examples:
+      "Це ґанок.":
+        native: "This is a porch."
+        bases:
+          "Це": "this; it; this is"
+          "ґанок": "porch"
+      "Там ґанок.":
+        native: "There is a porch there."
+        bases:
+          "ґанок": "porch"
+  "uk-0413":
+    native: "button"
+    notes:
+      "n1": "The letter ґ (g) says the hard /ɡ/: ґудзик (gudzyk) is /ˈɡudzɪk/. The ending дз (dz) is written with two letters and said as one sound, /dz/."
+    examples:
+      "Це ґудзик.":
+        native: "This is a button."
+        bases:
+          "Це": "this; it; this is"
+          "ґудзик": "button"
+      "Там ґудзик.":
+        native: "There is a button there."
+        bases:
+          "ґудзик": "button"
+  "uk-0414":
+    native: "meat"
+    notes:
+      "n1": "The apostrophe ' (apostrophe) after м (m) keeps the consonant hard and apart from the vowel: я (ya) is then said /jɑ/, so м'ясо (miaso) is /ˈmjɑsɔ/, with a clear /j/ before the vowel and no softening of the м."
+      "n2": "The word is uncountable: it names meat as a substance."
+    examples:
+      "Це м'ясо.":
+        native: "This is meat."
+        bases:
+          "Це": "this; it; this is"
+          "м'ясо": "meat"
+      "Тут м'ясо.":
+        native: "There is meat here."
+        bases:
+          "м'ясо": "meat"
+  "uk-0415":
+    native: "mint"
+    notes:
+      "n1": "The apostrophe stops the м (m) from being softened by я (ya): м'ята (miata) is /ˈmjɑtɑ/, a hard м followed by /j/ and /ɑ/. Without the apostrophe the я would soften the м."
+    examples:
+      "Це м'ята.":
+        native: "This is mint."
+        bases:
+          "Це": "this; it; this is"
+          "м'ята": "mint"
+      "Там м'ята.":
+        native: "There is mint there."
+        bases:
+          "м'ята": "mint"
+  "uk-0416":
+    native: "computer"
+    notes:
+      "n1": "The apostrophe keeps the п hard before ю (yu), which says /ju/ after it: комп'ютер (kompiuter) is /kɔmpˈjutɛr/."
+    examples:
+      "Це комп'ютер.":
+        native: "This is a computer."
+        bases:
+          "Це": "this; it; this is"
+          "комп'ютер": "computer"
+      "Там комп'ютер.":
+        native: "There is a computer there."
+        bases:
+          "комп'ютер": "computer"
+  "uk-0417":
+    native: "Friday"
+    notes:
+      "n1": "п'ятниця (piatnytsia) comes from п'ять (piat), five, and starts with the same apostrophe: the п stays hard and я (ya) says /jɑ/."
+    examples:
+      "Це п'ятниця.":
+        native: "This is Friday."
+        bases:
+          "Це": "this; it; this is"
+          "п'ятниця": "Friday"
+  "uk-0418":
+    native: "milk"
+    notes:
+      "n1": "Every vowel keeps its own clear sound, stressed or not: молоко (moloko) is /mɔlɔˈkɔ/, with three clear /ɔ/. Russian weakens an unstressed о (o) to a short 'a'; Ukrainian does not reduce its vowels."
+    examples:
+      "Це молоко.":
+        native: "This is milk."
+        bases:
+          "Це": "this; it; this is"
+          "молоко": "milk"
+      "Тут молоко.":
+        native: "There is milk here."
+        bases:
+          "молоко": "milk"
+  "uk-0419":
+    native: "road; way"
+    notes:
+      "n1": "The unstressed vowels keep their own sounds: дорога (doroha) is /dɔˈrɔɦɑ/, with a clear /ɔ/ before the stress and a clear /ɑ/ after it, and the г says /ɦ/."
+      "n2": "The same spelling with the stress on the last syllable, дорога́ (doroha), is the feminine form of дорогий (dorohyi), dear or expensive; the stress tells the two apart."
+    examples:
+      "Це дорога.":
+        native: "This is a road."
+        bases:
+          "Це": "this; it; this is"
+          "дорога": "road; way"
+      "Там дорога.":
+        native: "There is a road there."
+        bases:
+          "дорога": "road; way"
+  "uk-0420":
+    native: "head"
+    notes:
+      "n1": "All three vowels are clear and the г says /ɦ/: голова (holova) is /ɦɔlɔˈʋɑ/, with the stress on the last syllable."
+      "n2": "The word also means chair or head of a group, a chairperson."
+    examples:
+      "Це голова.":
+        native: "This is a head."
+        bases:
+          "Це": "this; it; this is"
+          "голова": "head"
+      "Це моя голова.":
+        native: "This is my head."
+        bases:
+          "Це": "this; it; this is"
+          "моя": "my (feminine)"
+          "голова": "head"
+  "uk-0421":
+    native: "Ukraine"
+    notes:
+      "n1": "The letter ї (yi) exists only in Ukrainian and always says /ji/, a quick 'y' and a clear 'ee': Україна (Ukraina) is /ukrɑˈjinɑ/. A name is written with a capital letter."
+    examples:
+      "Це Україна.":
+        native: "This is Ukraine."
+        bases:
+          "Це": "this; it; this is"
+          "Україна": "Ukraine"
+      "Це не Україна.":
+        native: "This is not Ukraine."
+        bases:
+          "Це": "this; it; this is"
+          "не": "not"
+          "Україна": "Ukraine"
+  "uk-0422":
+    native: "apple"
+    notes:
+      "n1": "At the start of a word the letter я (ya) says /jɑ/, like 'ya' in 'yard': яблуко (yabluko) is /ˈjɑblukɔ/. The stress is on the first syllable."
+    examples:
+      "Це яблуко.":
+        native: "This is an apple."
+        bases:
+          "Це": "this; it; this is"
+          "яблуко": "apple"
+      "Там яблуко.":
+        native: "There is an apple there."
+        bases:
+          "яблуко": "apple"
+  "uk-0423":
+    native: "hedgehog"
+    notes:
+      "n1": "The letter ї (yi) says /ji/: їжак (yizhak) is /jiˈʒɑk/. The letter ж (zh) says /ʒ/, like the 's' of 'measure'."
+    examples:
+      "Це їжак.":
+        native: "This is a hedgehog."
+        bases:
+          "Це": "this; it; this is"
+          "їжак": "hedgehog"
+      "Там їжак.":
+        native: "There is a hedgehog there."
+        bases:
+          "їжак": "hedgehog"
+  "uk-0424":
+    native: "happiness"
+    notes:
+      "n1": "The letter щ (shch) is one letter for two sounds, /ʃtʃ/, an 'sh' and a 'ch' said together: щастя (shchastia) is /ˈʃtʃɑsʲtʲɑ/."
+      "n2": "The word also means luck."
+    examples:
+      "Це щастя.":
+        native: "This is happiness."
+        bases:
+          "Це": "this; it; this is"
+          "щастя": "happiness"
+      "Тут щастя.":
+        native: "There is happiness here."
+        bases:
+          "щастя": "happiness"
+  "uk-0425":
+    native: "tea"
+    notes:
+      "n1": "The letter ч (ch) says /tʃ/, as in English 'church'. After a vowel the letter й (y) is a short /j/ glide: чай (chai) is /tʃɑj/."
+    examples:
+      "Це чай.":
+        native: "This is tea."
+        bases:
+          "Це": "this; it; this is"
+          "чай": "tea"
+      "Тут чай.":
+        native: "There is tea here."
+        bases:
+          "чай": "tea"
+  "uk-0426":
+    native: "woman"
+    notes:
+      "n1": "The letter ж (zh) says /ʒ/, like the 's' of 'measure': жінка (zhinka) is /ˈʒinkɑ/. The vowel after it is і (i), a clear /i/."
+      "n2": "The word also means wife."
+    examples:
+      "Це жінка.":
+        native: "This is a woman."
+        bases:
+          "Це": "this; it; this is"
+          "жінка": "woman"
+      "Там жінка.":
+        native: "There is a woman there."
+        bases:
+          "жінка": "woman"
+  "uk-0427":
+    native: "mirror"
+    notes:
+      "n1": "The two letters дз (dz) stand for one sound, /dz/, like the 'ds' of 'beds': дзеркало (dzerkalo) is /ˈdzɛrkɑlɔ/. The two letters дж (dzh) likewise stand for the one sound /dʒ/."
+    examples:
+      "Це дзеркало.":
+        native: "This is a mirror."
+        bases:
+          "Це": "this; it; this is"
+          "дзеркало": "mirror"
+      "Там дзеркало.":
+        native: "There is a mirror there."
+        bases:
+          "дзеркало": "mirror"
+  "uk-0428":
+    native: "castle"
+    notes:
+      "n1": "The stress is on the first syllable: /ˈzɑmɔk/. Its genitive is замку (zamku), with the vowel о (o) lost."
+      "homo": "The same spelling with the stress on the last syllable, замок (zamok), /zɑˈmɔk/, means lock. The stress is not written in everyday texts, so the meaning comes from the sentence."
+    examples:
+      "Це замок.":
+        native: "This is a castle."
+        bases:
+          "Це": "this; it; this is"
+          "замок": "castle"
+      "Там замок.":
+        native: "There is a castle there."
+        bases:
+          "замок": "castle"
+  "uk-0429":
+    native: "lock"
+    notes:
+      "n1": "The stress is on the last syllable: /zɑˈmɔk/. Its genitive is замка (zamka), with the stress on the ending."
+      "homo": "The same spelling with the stress on the first syllable, /ˈzɑmɔk/, means castle."
+    examples:
+      "Це замок.":
+        native: "This is a lock."
+        bases:
+          "Це": "this; it; this is"
+          "замок": "lock"
+      "Там замок.":
+        native: "There is a lock there."
+        bases:
+          "замок": "lock"
+  "uk-0430":
+    native: "torment; anguish"
+    notes:
+      "n1": "The stress is on the first syllable: /ˈmukɑ/. The word means pain or suffering."
+      "homo": "The same spelling with the stress on the last syllable, /muˈkɑ/, means flour."
+    examples:
+      "Це мука.":
+        native: "This is torment."
+        bases:
+          "Це": "this; it; this is"
+          "мука": "torment; anguish"
+  "uk-0431":
+    native: "flour"
+    notes:
+      "n1": "The stress is on the last syllable: /muˈkɑ/. The word is uncountable and is used in everyday talk for flour."
+      "homo": "The same spelling with the stress on the first syllable, /ˈmukɑ/, means torment or suffering."
+    examples:
+      "Це мука.":
+        native: "This is flour."
+        bases:
+          "Це": "this; it; this is"
+          "мука": "flour"
+      "Тут мука.":
+        native: "There is flour here."
+        bases:
+          "мука": "flour"

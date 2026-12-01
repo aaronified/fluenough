@@ -4,6 +4,21 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
+| unit-level | sound-differences (uk-0400..0431) | ipa | Stress of the 32 words and the 2 stress-table rows is read from the en.wiktionary headword (kaikki.org forms); check the engine on г /ɦ/, в /ʋ/ and the softening of dentals before і in лис against ліс | UK-100 | 2026-12-01 |
+| unit-level | sound-differences | note | The English comparisons for each sound (bit, bet, see, measure, church, beds, loch) are the builder's; confirm they suit a learner from English | UK-100 | 2026-12-01 |
+| uk-0403 | sound-differences | meaning | кіт glossed cat (male); tomcat; the dump gives male cat and gives кішка for the female: is plain cat right for a learner | UK-100 | 2026-12-01 |
+| uk-0406 | sound-differences | meaning | лук glossed bow (for arrows) because the dump lists only that sense; confirm it does not also mean onion in everyday Ukrainian | UK-100 | 2026-12-01 |
+| uk-0419 | sound-differences | note | The note that дорога with the stress on the last syllable is the feminine of дорогий (dear) is read from the dump's form line only | UK-100 | 2026-12-01 |
+| uk-0421 | sound-differences | word | Україна is pos noun with a capital letter; the dump lists it as a name | UK-100 | 2026-12-01 |
+| uk-0431 | sound-differences | meaning | мука́ (flour) is marked colloquial in the dump; is борошно the standard word, and should мука́ stay at A1 | UK-100 | 2026-12-01 |
+| unit-level | script-letters (uk-0300..0333) | note | The English comparisons for each letter (father, bet, bit, see, measure, church, loch, cats) are the builder's; confirm they suit a learner from English | UK-100 | 2026-12-01 |
+| uk-0333 | script-letters | word | The apostrophe card's target is U+02BC (a letter), so that an answer is not empty after punctuation is stripped; the decks write the apostrophe as a plain ' inside words: confirm this is what a learner should be shown | UK-100 | 2026-12-01 |
+| uk-0303 | script-letters | note | The note says є after a consonant softens it and says /ɛ/; no example word was read for it, and the digraph вє is rare in native words: confirm the wording | UK-100 | 2026-12-01 |
+| uk-0312 | script-letters | note | The г note describes /ɦ/ as a voiced breathy h; confirm the comparison with English h is the one a teacher would give | UK-100 | 2026-12-01 |
+| uk-0349 | script-reading | reading | ать and ат (and то and тьо) read alike in the deck scheme, which drops the soft sign (engine-owned); should the pair be told apart in the reading | UK-100 | 2026-12-01 |
+| uk-0345 | script-reading | note | The note that consonants before /i/ are typically soft is Wikipedia's wording; confirm it for т before і | UK-100 | 2026-12-01 |
+| unit-level | script-reading (uk-0340..0362) | note | The reading deck does not teach the spelling of и against і after ж ч ш щ; both appear in common words (жити, жінка), and no source was read for a rule | UK-100 | 2026-12-01 |
+| unit-level | script-reading | note | Capital and lowercase letters and printed against handwritten letters are not carded; only the alphabet page was read | UK-100 | 2026-12-01 |
 | uk-1300 | questions | word | хто is written as pronoun; the candidate's first POS was conjunction (the dump's first sense is the relative) | UK1 | 2026-12-01 |
 | uk-1301 | questions | meaning | який glossed 'which, what kind of'; the example Який він? (what is he like?) is the builder's choice | UK1 | 2026-12-01 |
 | uk-1309 | questions | meaning | чи glossed as the question particle (kaikki's first sense); the candidate gloss was 'or', the second sense of the dump | UK1 | 2026-12-01 |

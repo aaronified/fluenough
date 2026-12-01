@@ -1,0 +1,19 @@
+schema: 1
+id: "uk-en-grammar-stress"
+kind: "layer"
+core: "uk-grammar-stress"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Stress changes the word"
+license: "CC-BY-SA-4.0"
+description: "Two words that are spelled the same and said with the stress on a different syllable, with a different meaning. Each row gives the word with the stress on the first syllable and with the stress on the last. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Stress changes the word"
+  slot_name: "stress"
+  slots:
+    "first": "stress on the first syllable"
+    "last": "stress on the last syllable"
+  entries:
+    "zamok": "castle (first) and lock (last)"
+    "muka": "torment (first) and flour (last)"
+  notes: "Ukrainian stress is free: it can fall on any syllable, and it can move when the word changes its ending, so it is learnt with each word. A written word does not mark it, except in dictionaries and in books for learners, which put an acute accent over the stressed vowel. Unlike in Russian, an unstressed vowel keeps its own sound, so stress changes the loudness and length of a vowel but not which vowel it is. Stress can change the meaning: замок (zamok) is a castle with the stress on the first syllable and a lock with the stress on the last, and мука (muka) is torment with the stress on the first and flour on the last. In this course the cards' text has no accent mark, and the stress is in the IPA of every card, with the mark ˈ before the stressed syllable. Only this table writes the accent, so that its two forms differ."
