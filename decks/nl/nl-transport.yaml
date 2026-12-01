@@ -128,3 +128,27 @@ cards:
     examples:
       - { target: "Het station is groot.", ipa: "ɦɛt staːˈʃɔn ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "station", base: "station" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
       - { target: "Ik ga naar het station.", ipa: "ɪk ɣaː naːr ɦɛt staːˈʃɔn", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "station", base: "station" }] }
+  - id: "nl-3110"
+    target: "ticket"
+    ipa: "ˈtɪkət"
+    pos: "noun"
+    gender: "n"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tickets" }]
+    examples:
+      - { target: "Ik koop een ticket.", ipa: "ɪk koːp ən ˈtɪkət", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "ticket", base: "ticket" }] }
+      - { target: "Het ticket is duur.", ipa: "ɦɛt ˈtɪkət ɪs dyr", bases: [{ word: "Het", base: "het" }, { word: "ticket", base: "ticket" }, { word: "is", base: "zijn" }, { word: "duur", base: "duur" }] }
+  - id: "nl-3111"
+    target: "halte"
+    ipa: "ˈɦɑltə"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "haltes" }]
+    examples:
+      - { target: "Waar is de halte?", ipa: "ʋaːr ɪs də ˈɦɑltə", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "halte", base: "halte" }] }
+      - { target: "De halte is daar.", ipa: "də ˈɦɑltə ɪs daːr", bases: [{ word: "De", base: "de" }, { word: "halte", base: "halte" }, { word: "is", base: "zijn" }, { word: "daar", base: "daar" }] }

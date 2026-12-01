@@ -5,7 +5,7 @@ core: "nl-transport"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Getting around"
 license: "CC-BY-SA-4.0"
-description: "Ways to travel: the car, the bicycle, the train, the bus, the tram, the metro, the plane, the boat, the taxi, and the station. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Ways to travel: the car, the bicycle, the train, the bus, the tram, the metro, the plane, the boat, the taxi, the station, a ticket and a stop. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -219,3 +219,43 @@ cards:
           "naar": "to"
           "het": "it"
           "station": "station"
+  "nl-3110":
+    native: "ticket"
+    notes:
+      "n1": "Ticket is ticket, usually a het-word, het ticket, with the plural tickets. For a train or bus ticket people also say kaartje."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik koop een ticket.":
+        native: "I buy a ticket."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "een": "a"
+          "ticket": "ticket"
+      "Het ticket is duur.":
+        native: "The ticket is expensive."
+        bases:
+          "Het": "The"
+          "ticket": "ticket"
+          "is": "is"
+          "duur": "expensive"
+  "nl-3111":
+    native: "stop"
+    notes:
+      "n1": "Halte is stop, the place where a bus or tram stops, a de-word, de halte, with the plural haltes. A train stops at a station, not at a halte."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is de halte?":
+        native: "Where is the stop?"
+        bases:
+          "Waar": "Where"
+          "is": "is"
+          "de": "the"
+          "halte": "stop"
+      "De halte is daar.":
+        native: "The stop is there."
+        bases:
+          "De": "The"
+          "halte": "stop"
+          "is": "is"
+          "daar": "there"
