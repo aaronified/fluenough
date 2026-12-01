@@ -1,0 +1,146 @@
+# Unit of the Pashto A1 path (ps-adverbs): adverbs of time, manner and degree. Sources read: en.wiktionary.org entries of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-1900"
+    target: "نن"
+    reading: "nən"
+    ipa: "nən"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "نن ورځ ښه ده.", reading: "nən wraź x̌ə da.", ipa: "nən wradz ʂə da", bases: [{ word: "نن", base: "نن", reading: "nən" }, { word: "ورځ", base: "ورځ", reading: "wraź" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "هغه نن دلته دی.", reading: "haġə́ nən də́lta day.", ipa: "haˈɣə nən ˈdəlta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "نن", base: "نن", reading: "nən" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1901"
+    target: "سبا"
+    reading: "sabā́"
+    ipa: "saˈbɑ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A8%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "هغه سبا دلته دی.", reading: "haġə́ sabā́ də́lta day.", ipa: "haˈɣə saˈbɑ ˈdəlta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "سبا", base: "سبا", reading: "sabā́" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زه سبا دلته یم.", reading: "zə sabā́ də́lta yəm.", ipa: "zə saˈbɑ ˈdəlta jəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "سبا", base: "سبا", reading: "sabā́" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "یم", base: "یول", reading: "yəm" }] }
+  - id: "ps-1902"
+    target: "پرون"
+    reading: "parún"
+    ipa: "paˈrun"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B1%D9%88%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "پرون، نن، سبا.", reading: "parún, nən, sabā́.", ipa: "paˈrun nən saˈbɑ", bases: [{ word: "پرون", base: "پرون", reading: "parún" }, { word: "نن", base: "نن", reading: "nən" }, { word: "سبا", base: "سبا", reading: "sabā́" }] }
+      - { target: "نن، پرون.", reading: "nən, parún.", ipa: "nən paˈrun", bases: [{ word: "نن", base: "نن", reading: "nən" }, { word: "پرون", base: "پرون", reading: "parún" }] }
+  - id: "ps-1903"
+    target: "اوس"
+    reading: "os"
+    ipa: "os"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "هغه اوس چېرته دی؟", reading: "haġə́ os čérta day?", ipa: "haˈɣə os ˈtʃerta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "اوس", base: "اوس", reading: "os" }, { word: "چېرته", base: "چېرته", reading: "čérta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زه اوس دلته یم.", reading: "zə os də́lta yəm.", ipa: "zə os ˈdəlta jəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "اوس", base: "اوس", reading: "os" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "یم", base: "یول", reading: "yəm" }] }
+  - id: "ps-1904"
+    target: "ژر"
+    reading: "žər"
+    ipa: "ʒər"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%98%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "ژر، مهرباني وکړئ.", reading: "žər, mehrbā́ni wəkṛə́y.", ipa: "ʒər mehrˈbɑni wəkˈɽəj", bases: [{ word: "ژر", base: "ژر", reading: "žər" }, { word: "مهرباني", base: "مهرباني", reading: "mehrbā́ni" }, { word: "وکړئ", base: "کول", reading: "wəkṛə́y" }] }
+      - { target: "ورو نه، ژر، مهرباني وکړئ.", reading: "wro nə, žər, mehrbā́ni wəkṛə́y.", ipa: "wro nə ʒər mehrˈbɑni wəkˈɽəj", bases: [{ word: "ورو", base: "ورو", reading: "wro" }, { word: "نه", base: "نه", reading: "nə" }, { word: "ژر", base: "ژر", reading: "žər" }, { word: "مهرباني", base: "مهرباني", reading: "mehrbā́ni" }, { word: "وکړئ", base: "کول", reading: "wəkṛə́y" }] }
+  - id: "ps-1905"
+    target: "تل"
+    reading: "tal"
+    ipa: "tal"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "هغه تل دلته دی.", reading: "haġə́ tal də́lta day.", ipa: "haˈɣə tal ˈdəlta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "تل", base: "تل", reading: "tal" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "کور تل ډک دی.", reading: "kor tal ḍak day.", ipa: "kor tal ɖak daj", bases: [{ word: "کور", base: "کور", reading: "kor" }, { word: "تل", base: "تل", reading: "tal" }, { word: "ډک", base: "ډک", reading: "ḍak" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1906"
+    target: "بیا"
+    reading: "byā"
+    ipa: "bjɑ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "بیا، مهرباني وکړئ.", reading: "byā, mehrbā́ni wəkṛə́y.", ipa: "bjɑ mehrˈbɑni wəkˈɽəj", bases: [{ word: "بیا", base: "بیا", reading: "byā" }, { word: "مهرباني", base: "مهرباني", reading: "mehrbā́ni" }, { word: "وکړئ", base: "کول", reading: "wəkṛə́y" }] }
+      - { target: "هغه بیا دلته دی.", reading: "haġə́ byā də́lta day.", ipa: "haˈɣə bjɑ ˈdəlta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "بیا", base: "بیا", reading: "byā" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1907"
+    target: "بېرته"
+    reading: "bérta"
+    ipa: "ˈberta"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D8%B1%D8%AA%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "هغه بېرته دلته دی.", reading: "haġə́ bérta də́lta day.", ipa: "haˈɣə ˈberta ˈdəlta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "بېرته", base: "بېرته", reading: "bérta" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زه بېرته دلته یم.", reading: "zə bérta də́lta yəm.", ipa: "zə ˈberta ˈdəlta jəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "بېرته", base: "بېرته", reading: "bérta" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "یم", base: "یول", reading: "yəm" }] }
+  - id: "ps-1908"
+    target: "فقط"
+    reading: "faqát"
+    ipa: "faˈqat"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%82%D8%B7" }]
+    bases: "self"
+    examples:
+      - { target: "فقط اوبه، مهرباني وکړئ.", reading: "faqát óbə, mehrbā́ni wəkṛə́y.", ipa: "faˈqat ˈobə mehrˈbɑni wəkˈɽəj", bases: [{ word: "فقط", base: "فقط", reading: "faqát" }, { word: "اوبه", base: "اوبه", reading: "óbə" }, { word: "مهرباني", base: "مهرباني", reading: "mehrbā́ni" }, { word: "وکړئ", base: "کول", reading: "wəkṛə́y" }] }
+      - { target: "فقط زه دلته یم.", reading: "faqát zə də́lta yəm.", ipa: "faˈqat zə ˈdəlta jəm", bases: [{ word: "فقط", base: "فقط", reading: "faqát" }, { word: "زه", base: "زه", reading: "zə" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "یم", base: "یول", reading: "yəm" }] }
+  - id: "ps-1909"
+    target: "بېخي"
+    reading: "bexí"
+    ipa: "beˈxi"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%90%D8%AE%D9%8A" }]
+    bases: "self"
+    examples:
+      - { target: "دا بېخي ښه دی.", reading: "dā bexí x̌ə day.", ipa: "dɑ beˈxi ʂə daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بېخي", base: "بېخي", reading: "bexí" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "کور بېخي کوچنی دی.", reading: "kor bexí kučnáy day.", ipa: "kor beˈxi kutʃˈnaj daj", bases: [{ word: "کور", base: "کور", reading: "kor" }, { word: "بېخي", base: "بېخي", reading: "bexí" }, { word: "کوچنی", base: "کوچنی", reading: "kučnáy" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1910"
+    target: "ښایي"
+    reading: "x̌ā́yi"
+    ipa: "ˈʂɑji"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%DB%8C%D9%8A" }]
+    bases: "self"
+    examples:
+      - { target: "ښایي هغه دلته دی.", reading: "x̌ā́yi haġə́ də́lta day.", ipa: "ˈʂɑji haˈɣə ˈdəlta daj", bases: [{ word: "ښایي", base: "ښایي", reading: "x̌ā́yi" }, { word: "هغه", base: "هغه", reading: "haġə́" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "ښایي کور لوی دی.", reading: "x̌ā́yi kor loy day.", ipa: "ˈʂɑji kor loj daj", bases: [{ word: "ښایي", base: "ښایي", reading: "x̌ā́yi" }, { word: "کور", base: "کور", reading: "kor" }, { word: "لوی", base: "لوی", reading: "loy" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1911"
+    target: "بربر"
+    reading: "barbar"
+    ipa: "barbar"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A8%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "هغه بربر دلته دی.", reading: "haġə́ barbar də́lta day.", ipa: "haˈɣə barbar ˈdəlta daj", bases: [{ word: "هغه", base: "هغه", reading: "haġə́" }, { word: "بربر", base: "بربر", reading: "barbar" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زه بربر دلته یم.", reading: "zə barbar də́lta yəm.", ipa: "zə barbar ˈdəlta jəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "بربر", base: "بربر", reading: "barbar" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "یم", base: "یول", reading: "yəm" }] }
+  - id: "ps-1990"
+    kind: "set"
+    members: [{ ref: "ps-1902" }, { ref: "ps-1900" }, { ref: "ps-1901" }, { ref: "ps-1903" }]

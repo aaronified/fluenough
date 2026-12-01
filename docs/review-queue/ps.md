@@ -37,6 +37,50 @@ Facets a deck builder doubts, for a Pashto reviewer. See [README](README.md). Ro
 | ps-0380 | vowel-marks | note | zwār and zwārakay are the names Wikipedia gives; Kandahar usage is not checked | PS-100 | 2026-12-01 |
 | ps-0386 | vowel-marks | note | the o or u of و is decided by the word; the examples need a check | PS-100 | 2026-12-01 |
 | ps-0391 | vowel-marks | note | the final a or ə of ه is decided by the word; the examples need a check | PS-100 | 2026-12-01 |
+| ps-1604 | ps-numbers-1-20 | reading | nəh (nine) has only a romanisation on the page, no IPA; نهه vs نه (nə) | PS-120 | 2026-12-01 |
+| ps-1607 | ps-numbers-1-20 | reading | atəlás stress taken from the entry's phonetic IPA; the romanisation shows none | PS-120 | 2026-12-01 |
+| ps-1610 | ps-numbers-1-20 | reading | stress and ə of the teens taken from the entry's IPA, not its romanisation | PS-120 | 2026-12-01 |
+| ps-1900 | ps-adverbs | reading | nən has no stress and no IPA on its entry | PS-120 | 2026-12-01 |
+| ps-1910 | ps-adverbs | example | Perhaps with the present copula: native speaker to check the natural frame | PS-120 | 2026-12-01 |
+| ps-1904 | ps-adverbs | example | Not slowly, quickly composed sentence | PS-120 | 2026-12-01 |
+| ps-1813 | ps-everyday-verbs | reading | stress of pohedəl: the entry's IPA marks two stresses, romanisation none | PS-120 | 2026-12-01 |
+| ps-1814 | ps-everyday-verbs | reading | stress of lwəstəl: romanisation shows none | PS-120 | 2026-12-01 |
+| ps-1810 | ps-everyday-verbs | reading | stress of axistə́l taken from the phonetic IPA | PS-120 | 2026-12-01 |
+| ps-1705 | ps-about-me | example | mardúm as a plural-verb collective: native speaker to check | PS-120 | 2026-12-01 |
+| ps-2402 | more-verbs | reading | stress of lāmbəl is not printed on the entry; lāmbə́m is from the entry | PS-140 | 2026-12-01 |
+| ps-2403 | more-verbs | reading | stress of gərźedəl and gərźeǵəm is not printed; ǵ is read from the perfective form in the table | PS-140 | 2026-12-01 |
+| ps-2404 | more-verbs | reading | gaḍéǵəm takes its stress from the Wikipedia example; the entry shows none | PS-140 | 2026-12-01 |
+| ps-2405 | more-verbs | example | I fly tomorrow is a composed frame; a native speaker should check it is natural | PS-140 | 2026-12-01 |
+| ps-2407 | more-verbs | reading | stress of dredə́l is from the IPA; daréǵəm is from the I-form's own entry | PS-140 | 2026-12-01 |
+| ps-2408 | more-verbs | reading | byāyə́m is from a separate entry; the infinitive's page lists no other persons | PS-140 | 2026-12-01 |
+| ps-2409 | more-verbs | reading | stress of źġəlawə́l and źġə́ləm is taken from the IPA; the romanisation shows none | PS-140 | 2026-12-01 |
+| ps-2410 | more-verbs | reading | osə́m is from a separate entry; the verb's own table gives the I-form oseǵəm | PS-140 | 2026-12-01 |
+| ps-2412 | more-verbs | reading | ġorźəwə́m follows the entry's romanisation, which has ə where the infinitive has a | PS-140 | 2026-12-01 |
+| ps-2413 | more-verbs | reading | bandawə́m is the romanisation printed in the entry's table | PS-140 | 2026-12-01 |
+| ps-2414 | more-verbs | reading | joṛawə́m is the romanisation printed in the entry's table | PS-140 | 2026-12-01 |
+| ps-2601 | numbers-big | reading | stress of śalwéx̌t is taken from the IPA; the romanisation shows none | PS-140 | 2026-12-01 |
+| ps-2602 | numbers-big | reading | stress of pənźós is taken from the IPA; the romanisation shows none | PS-140 | 2026-12-01 |
+| ps-2603 | numbers-big | reading | stress of špetə́ is taken from the IPA; the romanisation shows none | PS-140 | 2026-12-01 |
+| ps-2605 | numbers-big | reading | atyā has no stress in the romanisation, but the Kandahar IPA marks the last syllable | PS-140 | 2026-12-01 |
+| ps-2606 | numbers-big | reading | stress of nawí is taken from the IPA only | PS-140 | 2026-12-01 |
+| ps-2609 | numbers-big | reading | milyún is a loanword whose stress is taken from the IPA | PS-140 | 2026-12-01 |
+| ps-4100 | gender-number | reading | korúna: the stress follows the Wikipedia rule for -úna; the entry has no romanisation | PS-140 | 2026-12-01 |
+| ps-4101 | gender-number | reading | ḍabáre is written by the regular -e rule; the entry gives no reading | PS-140 | 2026-12-01 |
+| ps-4103 | gender-number | reading | wrúṇa is the Wikipedia romanisation; the Wiktionary entry has none | PS-140 | 2026-12-01 |
+| ps-4104 | gender-number | reading | zāmə́n is the Wikipedia romanisation; the Wiktionary entry has none | PS-140 | 2026-12-01 |
+| ps-4107 | gender-number | reading | ġaṭe, the feminine plural, is written by the regular -e rule; the entry has no reading | PS-140 | 2026-12-01 |
+| ps-4108 | gender-number | reading | x̌e, the feminine plural of x̌ə, is written by the regular -e rule | PS-140 | 2026-12-01 |
+| ps-4111 | gender-number | reading | darzyā́n is the Wikipedia romanisation of the plural | PS-140 | 2026-12-01 |
+| ps-4152 | oblique-case | reading | də for of is from Wikipedia; the oblique məlgəri is written by the -i rule | PS-140 | 2026-12-01 |
+| ps-4153 | oblique-case | reading | məlgəro: the oblique plural -o is Wikipedia's rule; the entries print no reading | PS-140 | 2026-12-01 |
+| ps-4154 | oblique-case | reading | x̌əźé keeps the stress of the last syllable by analogy; no entry prints it | PS-140 | 2026-12-01 |
+| ps-4155 | oblique-case | reading | x̌əźó keeps the stress of the last syllable by analogy; no entry prints it | PS-140 | 2026-12-01 |
+| ps-4159 | oblique-case | reading | x̌ārúno takes its stress by analogy with the plural in -úna; unverified | PS-140 | 2026-12-01 |
+| ps-4204 | be-verb | reading | yu for we are follows Wikipedia yū; other dialects may differ | PS-140 | 2026-12-01 |
+| ps-4205 | be-verb | reading | x̌owúnki, the plural, is written by the -i rule; the entry has no reading | PS-140 | 2026-12-01 |
+| ps-4209 | be-verb | reading | wəǵi, the plural, is written by the -i rule; the entry has no reading | PS-140 | 2026-12-01 |
+| ps-4250 | present | reading | gaḍéǵe and the other forms take their stress from the Wikipedia paradigm of this verb | PS-140 | 2026-12-01 |
+| ps-4255 | present | reading | pohéǵe and the other forms follow the stress pattern of gaḍéǵ forms; the entry gives none | PS-140 | 2026-12-01 |
 
 Doubts about the course as a whole (not rows, as the README says):
 

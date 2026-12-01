@@ -57,7 +57,8 @@ units:
       - { id: "family-heard", text: { "en": "A short spoken passage in Pashto on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Pashto on the theme family" } }
-  - planned: { id: "ps-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["ps-numbers-1-20", "*"]
+    words: 15
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Pashto on the theme numbers 1 to 20" } }
     reading_passages:
@@ -86,17 +87,20 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Pashto on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Pashto on the theme talking about yourself" } }
-  - planned: { id: "ps-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["ps-everyday-verbs", "*"]
+    words: 19
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Pashto on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Pashto on the theme everyday verbs" } }
-  - planned: { id: "ps-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["ps-adverbs", "*"]
+    words: 12
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Pashto on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Pashto on the theme adverbs" } }
-  - planned: { id: "ps-quantities", theme: "quantities", words: 33 }
+  - decks: ["ps-quantities", "*"]
+    words: 6
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Pashto on the theme quantities" } }
     reading_passages:
@@ -107,7 +111,9 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Pashto on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Pashto on the theme describing things and feelings" } }
-  - planned: { id: "ps-grammar-gender-number", grammar: ["grammatical-gender", "number"] }
+  - decks: ["ps-grammar-gender-number", "ps-gender-number-sentences"]
+    grammar: ["gender-number"]
+    words: 0
     listening_passages:
       - { id: "grammar-gender-number-heard", text: { "en": "A short spoken passage in Pashto showing grammatical gender, number" } }
     reading_passages:
@@ -124,7 +130,8 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Pashto on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Pashto on the theme location" } }
-  - planned: { id: "ps-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["ps-more-verbs", "*"]
+    words: 15
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Pashto on the theme more verbs" } }
     reading_passages:
@@ -135,12 +142,15 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Pashto on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Pashto on the theme work" } }
-  - planned: { id: "ps-grammar-oblique-case", grammar: ["oblique-case"] }
+  - decks: ["ps-grammar-oblique-case", "ps-oblique-case-sentences"]
+    grammar: ["oblique-case"]
+    words: 0
     listening_passages:
       - { id: "grammar-oblique-case-heard", text: { "en": "A short spoken passage in Pashto showing oblique case" } }
     reading_passages:
       - { id: "grammar-oblique-case-text", text: { "en": "A short written text in Pashto showing oblique case" } }
-  - planned: { id: "ps-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["ps-numbers-big", "*"]
+    words: 10
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Pashto on the theme tens and big numbers" } }
     reading_passages:
@@ -161,7 +171,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Pashto on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Pashto on the theme market" } }
-  - planned: { id: "ps-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["ps-grammar-be-verb", "ps-be-verb-sentences"]
+    grammar: ["be-verb"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Pashto showing be verb" } }
     reading_passages:
@@ -186,7 +198,9 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Pashto on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Pashto on the theme places" } }
-  - planned: { id: "ps-grammar-present", grammar: ["present-tense"] }
+  - decks: ["ps-grammar-present", "ps-present-sentences"]
+    grammar: ["present"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Pashto showing present tense" } }
     reading_passages:

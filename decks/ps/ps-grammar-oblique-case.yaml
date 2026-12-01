@@ -1,0 +1,164 @@
+# Unit 20 of the Pashto A1 path: direct and oblique case of nouns. Sources read: en.wikipedia.org Pashto grammar (the oblique case is the case of the noun after an adposition; feminine -a becomes -e, oblique plural -o) and the Wiktionary declension tables of each noun. Readings of forms the entries do not romanise are written by those rules.
+# The ipa of every form is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-grammar-oblique-case"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["direct singular", "oblique singular", "direct plural", "oblique plural"]
+  entries:
+    - lemma: "کور"
+      key: "kor"
+      reading: "kor"
+      ipa: "kor"
+      forms:
+        "direct singular": "کور"
+        "oblique singular": "کور"
+        "direct plural": "کورونه"
+        "oblique plural": "کورونو"
+      readings:
+        "direct singular": "kor"
+        "oblique singular": "kor"
+        "direct plural": "korúna"
+        "oblique plural": "korúno"
+      ipas:
+        "direct singular": "kor"
+        "oblique singular": "kor"
+        "direct plural": "koˈruna"
+        "oblique plural": "koˈruno"
+    - lemma: "ښار"
+      key: "xar"
+      reading: "x̌ār"
+      ipa: "ʂɑr"
+      forms:
+        "direct singular": "ښار"
+        "oblique singular": "ښار"
+        "direct plural": "ښارونه"
+        "oblique plural": "ښارونو"
+      readings:
+        "direct singular": "x̌ār"
+        "oblique singular": "x̌ār"
+        "direct plural": "x̌ārúna"
+        "oblique plural": "x̌ārúno"
+      ipas:
+        "direct singular": "ʂɑr"
+        "oblique singular": "ʂɑr"
+        "direct plural": "ʂɑˈruna"
+        "oblique plural": "ʂɑˈruno"
+    - lemma: "غر"
+      key: "ghar"
+      reading: "ġar"
+      ipa: "ɣar"
+      forms:
+        "direct singular": "غر"
+        "oblique singular": "غر"
+        "direct plural": "غرونه"
+        "oblique plural": "غرونو"
+      readings:
+        "direct singular": "ġar"
+        "oblique singular": "ġar"
+        "direct plural": "ġarúna"
+        "oblique plural": "ġarúno"
+      ipas:
+        "direct singular": "ɣar"
+        "oblique singular": "ɣar"
+        "direct plural": "ɣaˈruna"
+        "oblique plural": "ɣaˈruno"
+    - lemma: "ملګری"
+      key: "malgray"
+      reading: "məlgəray"
+      ipa: "məlɡəraj"
+      forms:
+        "direct singular": "ملګری"
+        "oblique singular": "ملګري"
+        "direct plural": "ملګري"
+        "oblique plural": "ملګرو"
+      readings:
+        "direct singular": "məlgəray"
+        "oblique singular": "məlgəri"
+        "direct plural": "məlgəri"
+        "oblique plural": "məlgəro"
+      ipas:
+        "direct singular": "məlɡəraj"
+        "oblique singular": "məlɡəri"
+        "direct plural": "məlɡəri"
+        "oblique plural": "məlɡəro"
+    - lemma: "پوښتنه"
+      key: "poxtna"
+      reading: "pox̌təna"
+      ipa: "poʂtəna"
+      forms:
+        "direct singular": "پوښتنه"
+        "oblique singular": "پوښتنې"
+        "direct plural": "پوښتنې"
+        "oblique plural": "پوښتنو"
+      readings:
+        "direct singular": "pox̌təna"
+        "oblique singular": "pox̌təne"
+        "direct plural": "pox̌təne"
+        "oblique plural": "pox̌təno"
+      ipas:
+        "direct singular": "poʂtəna"
+        "oblique singular": "poʂtəne"
+        "direct plural": "poʂtəne"
+        "oblique plural": "poʂtəno"
+    - lemma: "میاشت"
+      key: "miasht"
+      reading: "miāšt"
+      ipa: "miɑʃt"
+      forms:
+        "direct singular": "میاشت"
+        "oblique singular": "میاشتې"
+        "direct plural": "میاشتې"
+        "oblique plural": "میاشتو"
+      readings:
+        "direct singular": "miāšt"
+        "oblique singular": "miāšte"
+        "direct plural": "miāšte"
+        "oblique plural": "miāšto"
+      ipas:
+        "direct singular": "miɑʃt"
+        "oblique singular": "miɑʃte"
+        "direct plural": "miɑʃte"
+        "oblique plural": "miɑʃto"
+    - lemma: "ورځ"
+      key: "wrazh"
+      reading: "wraź"
+      ipa: "wradz"
+      forms:
+        "direct singular": "ورځ"
+        "oblique singular": "ورځې"
+        "direct plural": "ورځې"
+        "oblique plural": "ورځو"
+      readings:
+        "direct singular": "wraź"
+        "oblique singular": "wraźe"
+        "direct plural": "wraźe"
+        "oblique plural": "wraźo"
+      ipas:
+        "direct singular": "wradz"
+        "oblique singular": "wradze"
+        "direct plural": "wradze"
+        "oblique plural": "wradzo"
+    - lemma: "ښځه"
+      key: "xza"
+      reading: "x̌əźá"
+      ipa: "ʂəˈdza"
+      forms:
+        "direct singular": "ښځه"
+        "oblique singular": "ښځې"
+        "direct plural": "ښځې"
+        "oblique plural": "ښځو"
+      readings:
+        "direct singular": "x̌əźá"
+        "oblique singular": "x̌əźé"
+        "direct plural": "x̌əźé"
+        "oblique plural": "x̌əźó"
+      ipas:
+        "direct singular": "ʂəˈdza"
+        "oblique singular": "ʂəˈdze"
+        "direct plural": "ʂəˈdze"
+        "oblique plural": "ʂəˈdzo"

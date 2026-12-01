@@ -1,0 +1,237 @@
+schema: 1
+id: "ps-en-adverbs"
+kind: "layer"
+core: "ps-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adverbs"
+license: "CC-BY-SA-4.0"
+description: "Adverbs of time, manner and degree, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-1900":
+    native: "today"
+    notes:
+      "n1": "نن (nən) means today. With سبا (sabā́), tomorrow, and پرون (parún), yesterday, it names the three days around now."
+    examples:
+      "نن ورځ ښه ده.":
+        native: "Today is a good day."
+        bases:
+          "نن": "today"
+          "ورځ": "day"
+          "ښه": "good"
+          "ده": "is"
+      "هغه نن دلته دی.":
+        native: "He is here today."
+        bases:
+          "هغه": "he"
+          "نن": "today"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1901":
+    native: "tomorrow"
+    notes:
+      "n1": "سبا (sabā́) means tomorrow, with the stress on the last part."
+    examples:
+      "هغه سبا دلته دی.":
+        native: "He is here tomorrow."
+        bases:
+          "هغه": "he"
+          "سبا": "tomorrow"
+          "دلته": "here"
+          "دی": "is"
+      "زه سبا دلته یم.":
+        native: "I am here tomorrow."
+        bases:
+          "زه": "I"
+          "سبا": "tomorrow"
+          "دلته": "here"
+          "یم": "am"
+  "ps-1902":
+    native: "yesterday"
+    notes:
+      "n1": "پرون (parún) means yesterday, with the stress on the last part. The pair پرون (parún) and نن (nən) is yesterday and today."
+    examples:
+      "پرون، نن، سبا.":
+        native: "Yesterday, today, tomorrow."
+        bases:
+          "پرون": "yesterday"
+          "نن": "today"
+          "سبا": "tomorrow"
+      "نن، پرون.":
+        native: "Today, yesterday."
+        bases:
+          "نن": "today"
+          "پرون": "yesterday"
+  "ps-1903":
+    native: "now"
+    notes:
+      "n1": "اوس (os) means now. The vowel is a long o, as in go, and it comes before the verb, as in اوس چېرته دی؟ (os čérta day?), where is he now."
+    examples:
+      "هغه اوس چېرته دی؟":
+        native: "Where is he now?"
+        bases:
+          "هغه": "he"
+          "اوس": "now"
+          "چېرته": "where"
+          "دی": "is"
+      "زه اوس دلته یم.":
+        native: "I am here now."
+        bases:
+          "زه": "I"
+          "اوس": "now"
+          "دلته": "here"
+          "یم": "am"
+  "ps-1904":
+    native: "quickly"
+    notes:
+      "n1": "ژر (žər) means quickly. The ژ (ž) is said like the s in measure. Its opposite is ورو (wro), slowly."
+    examples:
+      "ژر، مهرباني وکړئ.":
+        native: "Quickly, please."
+        bases:
+          "ژر": "quickly"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+      "ورو نه، ژر، مهرباني وکړئ.":
+        native: "Not slowly, quickly, please."
+        bases:
+          "ورو": "slowly"
+          "نه": "no"
+          "ژر": "quickly"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+  "ps-1905":
+    native: "always"
+    notes:
+      "n1": "تل (tal) means always. Say the t with the tongue against the teeth, and keep the vowel short."
+    examples:
+      "هغه تل دلته دی.":
+        native: "He is always here."
+        bases:
+          "هغه": "he"
+          "تل": "always"
+          "دلته": "here"
+          "دی": "is"
+      "کور تل ډک دی.":
+        native: "The house is always full."
+        bases:
+          "کور": "house"
+          "تل": "always"
+          "ډک": "full"
+          "دی": "is"
+  "ps-1906":
+    native: "again"
+    notes:
+      "n1": "بیا (byā) means again and is one syllable: the b and the y are said together, with the long ā after them."
+    examples:
+      "بیا، مهرباني وکړئ.":
+        native: "Again, please."
+        bases:
+          "بیا": "again"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+      "هغه بیا دلته دی.":
+        native: "He is here again."
+        bases:
+          "هغه": "he"
+          "بیا": "again"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1907":
+    native: "back"
+    notes:
+      "n1": "بېرته (bérta) means back, and also again. The first part has the stress and the long e of ې (e)."
+    examples:
+      "هغه بېرته دلته دی.":
+        native: "He is back here."
+        bases:
+          "هغه": "he"
+          "بېرته": "back"
+          "دلته": "here"
+          "دی": "is"
+      "زه بېرته دلته یم.":
+        native: "I am back here."
+        bases:
+          "زه": "I"
+          "بېرته": "back"
+          "دلته": "here"
+          "یم": "am"
+  "ps-1908":
+    native: "only"
+    notes:
+      "n1": "فقط (faqát) means only. It has the stress on the last part, and ق (q) is a k said further back in the throat."
+    examples:
+      "فقط اوبه، مهرباني وکړئ.":
+        native: "Only water, please."
+        bases:
+          "فقط": "only"
+          "اوبه": "water"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+      "فقط زه دلته یم.":
+        native: "Only I am here."
+        bases:
+          "فقط": "only"
+          "زه": "I"
+          "دلته": "here"
+          "یم": "am"
+  "ps-1909":
+    native: "very"
+    notes:
+      "n1": "بېخي (bexí) means very or completely, and goes before the word it strengthens, as in بېخي ښه (bexí x̌ə), very good. The خ (x) is a rough sound like the ch of Scottish loch."
+    examples:
+      "دا بېخي ښه دی.":
+        native: "This is very good."
+        bases:
+          "دا": "this"
+          "بېخي": "very"
+          "ښه": "good"
+          "دی": "is"
+      "کور بېخي کوچنی دی.":
+        native: "The house is very small."
+        bases:
+          "کور": "house"
+          "بېخي": "very"
+          "کوچنی": "small"
+          "دی": "is"
+  "ps-1910":
+    native: "perhaps"
+    notes:
+      "n1": "ښایي (x̌ā́yi) means perhaps. The ښ (x̌) is the retroflex sh-sound of the course, and the stress is on the first part."
+    examples:
+      "ښایي هغه دلته دی.":
+        native: "Perhaps he is here."
+        bases:
+          "ښایي": "perhaps"
+          "هغه": "he"
+          "دلته": "here"
+          "دی": "is"
+      "ښایي کور لوی دی.":
+        native: "Perhaps the house is big."
+        bases:
+          "ښایي": "perhaps"
+          "کور": "house"
+          "لوی": "big"
+          "دی": "is"
+  "ps-1911":
+    native: "often"
+    notes:
+      "n1": "بربر (barbar) means often, repeatedly. It is a doubled word, bar said twice, and has no stress mark in the entry."
+    examples:
+      "هغه بربر دلته دی.":
+        native: "He is often here."
+        bases:
+          "هغه": "he"
+          "بربر": "often"
+          "دلته": "here"
+          "دی": "is"
+      "زه بربر دلته یم.":
+        native: "I am often here."
+        bases:
+          "زه": "I"
+          "بربر": "often"
+          "دلته": "here"
+          "یم": "am"
+  "ps-1990":
+    native: "Yesterday, today, tomorrow, now"
+    explanation: "The words for now and the days around it."
