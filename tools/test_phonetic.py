@@ -474,6 +474,13 @@ class Registry(Tree):
         self.assertEqual((de.notes, de.tags, de.untagged, de.normalise),
                          (frozenset(), frozenset(), False, ()))
 
+    def test_dutch_is_registered_but_takes_no_wiktionary_form(self) -> None:
+        # Rules only, as German: the narrow form comes from the rules file.
+        self.assertEqual(ip.DUMP_NAMES["nl"], "Dutch")
+        nl = ip.VARIETIES["nl"]
+        self.assertEqual((nl.notes, nl.tags, nl.untagged, nl.normalise),
+                         (frozenset(), frozenset(), False, ()))
+
     def test_russian_is_registered_but_takes_no_wiktionary_form(self) -> None:
         # Rules only, as German: the narrow form comes from the rules file.
         self.assertEqual(ip.DUMP_NAMES["ru"], "Russian")
