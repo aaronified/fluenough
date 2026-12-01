@@ -24,7 +24,9 @@ for living languages and `levels` for the ancient and reconstructed ones.
 `--only CODES` (comma-separated) writes or checks just the named languages,
 and never overwrites a path file that already exists unless `--force` is
 given: a new course's plan is made in one safe step, without touching the
-hand-edited paths of the others. A code that is a `WIRED` course is wired
+hand-edited paths of the others. A path's `achievement_sets` key (the sets
+the Achievements count, chosen by hand) is kept when its file is rewritten.
+A code that is a `WIRED` course is wired
 only when named. `--check --only X` cannot report drift for a path file
 that exists: it is left alone, so it counts as no difference. Pure Python 3 standard library.
 """
@@ -582,6 +584,71 @@ G = {
                ("passive", ["passive"]),
                ("reported-speech", ["reported-speech"])],
     },
+    "indo_aryan": {
+        "a1": [("be-verb", ["be-verb"]),
+               ("postpositions", ["postpositions"]),
+               ("gender-agreement", ["gender-agreement"]),
+               ("present", ["present-tense"]),
+               ("imperatives", ["imperative"])],
+        "a2": [("past", ["past-tense", "ergative-agreement"]),
+               ("future", ["future"]),
+               ("oblique-case", ["oblique-case"]),
+               ("compound-verbs", ["compound-verbs"]),
+               ("comparison", ["comparison"])],
+        "b1": [("subjunctive", ["subjunctive"]),
+               ("relative-clauses", ["relative-clauses"]),
+               ("passive", ["passive"]),
+               ("conditional-clauses", ["conditional-clauses"]),
+               ("reported-speech", ["reported-speech"])],
+    },
+    "tibeto_burman": {
+        "a1": [("word-order", ["word-order"]),
+               ("pronouns", ["pronouns", "number"]),
+               ("case-markers", ["case-markers"]),
+               ("present", ["present-tense", "verb-markers"])],
+        "a2": [("past", ["past-tense"]),
+               ("future", ["future"]),
+               ("classifiers", ["classifiers"]),
+               ("imperatives", ["imperative"]),
+               ("comparison", ["comparison"])],
+        "b1": [("clause-linking", ["clause-linking"]),
+               ("relative-clauses", ["relative-clauses"]),
+               ("causatives", ["causatives"]),
+               ("conditional-clauses", ["conditional-clauses"]),
+               ("reported-speech", ["reported-speech"])],
+    },
+    "dravidian": {
+        "a1": [("be-verb", ["be-verb"]),
+               ("case-endings", ["case-endings"]),
+               ("gender-number", ["gender-number"]),
+               ("present", ["present-tense"])],
+        "a2": [("past", ["past-tense"]),
+               ("future", ["future"]),
+               ("negation", ["negation"]),
+               ("imperatives", ["imperative"]),
+               ("comparison", ["comparison"])],
+        "b1": [("participles", ["participles"]),
+               ("conditional-clauses", ["conditional-clauses"]),
+               ("passive", ["passive"]),
+               ("relative-clauses", ["relative-clauses"]),
+               ("reported-speech", ["reported-speech"])],
+    },
+    "khasic": {
+        "a1": [("word-order", ["word-order"]),
+               ("gender-articles", ["gender-articles"]),
+               ("pronouns", ["pronouns", "number"]),
+               ("present", ["present-tense", "verb-particles"])],
+        "a2": [("past", ["past-tense"]),
+               ("future", ["future"]),
+               ("prepositions", ["prepositions"]),
+               ("imperatives", ["imperative"]),
+               ("comparison", ["comparison"])],
+        "b1": [("clause-linking", ["clause-linking"]),
+               ("relative-clauses", ["relative-clauses"]),
+               ("causatives", ["causatives"]),
+               ("conditional-clauses", ["conditional-clauses"]),
+               ("reported-speech", ["reported-speech"])],
+    },
     "munda": {
         "a1": [("pronouns-number", ["dual-number", "inclusive-exclusive-pronouns"]),
                ("word-order", ["word-order"]),
@@ -614,6 +681,22 @@ G = {
                ("absolutives-infinitives", ["absolutives", "infinitives"]),
                ("optative", ["optative"])],
     },
+    # The sign languages (ADR-0056): topics of the typology of signed
+    # languages, taken from the scheme's own steps; no sign, form or rule of
+    # either language is stated.
+    "sign": {
+        "a1": [("space-and-pointing", ["use-of-space", "pointing-and-pronouns"]),
+               ("sign-order", ["sign-order", "topic-comment"]),
+               ("negation-questions", ["negation", "question-signs", "facial-grammar"])],
+        "a2": [("verb-agreement", ["directional-verbs", "agreement"]),
+               ("classifiers", ["classifiers"]),
+               ("time-aspect", ["time-lines", "aspect"]),
+               ("fingerspelling", ["fingerspelling", "initialised-signs"])],
+        "b1": [("role-shift", ["role-shift"]),
+               ("clauses", ["conditionals", "relative-clauses"]),
+               ("constructed-action", ["constructed-action", "depicting-signs"]),
+               ("register", ["register", "regional-variation"])],
+    },
 }
 
 # --------------------------------------------------------------------------
@@ -642,6 +725,9 @@ S = {
                      ("vowel-marks", ["vowel-marks"])],
     "pashto": [("letters", ["perso-arabic-letters", "pashto-letters"]), ("letter-forms", ["letter-forms"]),
                ("vowel-marks", ["vowel-marks"])],
+    "bengali": [("letters", ["bengali-letters"]), ("conjuncts", ["conjunct-letters"])],
+    "kannada": [("letters", ["kannada-letters"]), ("conjuncts", ["conjunct-letters"])],
+    "hebrew_square": [("letters", ["square-script-letters"]), ("final-forms", ["final-forms"])],
     "ol_chiki": [("letters", ["ol-chiki-letters"]), ("signs", ["ol-chiki-signs"]),
                  ("other-scripts", ["latin-devanagari-bengali-spellings"])],
 }
@@ -774,6 +860,67 @@ LANGS = {
     "qap": L("Ashokan Prakrit", "prakrit", genders=["m", "f", "n"], ancient=True, script="devanagari_plain",
              levels={"A1": 400, "A2": 600, "B1": 900}, sound=["vowel-length"],
              note="A reading course in the language of Ashoka's edicts, in the eastern (Magadhi-like) form; the edicts also exist in north-western and western dialects. The edicts are cut in Brahmi (and Kharoshthi); Devanagari stands in until a Brahmi font is added."),
+    "ne": L("Nepali", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Nepali."),
+    "doi": L("Dogri", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Dogri."),
+    "bho": L("Bhojpuri", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Bhojpuri."),
+    "raj": L("Rajasthani", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Rajasthani."),
+    "mag": L("Magahi", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Magahi."),
+    "hne": L("Chhattisgarhi", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Chhattisgarhi."),
+    "awa": L("Awadhi", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Awadhi."),
+    "bgc": L("Haryanvi", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Haryanvi."),
+    "kfy": L("Kumaoni", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Kumaoni."),
+    "gbm": L("Garhwali", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Garhwali."),
+    "kok": L("Konkani", "indo_aryan", genders=["m", "f"], script="devanagari",
+            note="Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Konkani."),
+    "sd": L("Sindhi", "indo_aryan", genders=["m", "f"], script="perso_arabic",
+            note="Perso-Arabic script (RTL) with extra letters; the standard written in Pakistan."),
+    "ks": L("Kashmiri", "indo_aryan", genders=["m", "f"], script="perso_arabic",
+            note="Perso-Arabic script (RTL) with extra vowel signs; ergativity; verb-second order."),
+    "gom": L("Goan Konkani", "indo_aryan", genders=["m", "f", "n"],
+             note="Written in the Latin alphabet in Goa; Indo-Aryan grammar."),
+    "brx": L("Bodo", "tibeto_burman", genders=[], script="devanagari",
+            note="Devanagari; verb markers; classifiers."),
+    "mni": L("Manipuri", "tibeto_burman", genders=[], script="bengali",
+            note="Bengali script first, Meitei Mayek too; classifiers; verb markers."),
+    "lus": L("Mizo", "tibeto_burman", genders=[], tones=True,
+            note="Latin alphabet; tones; ergative marker; verb particles."),
+    "tcy": L("Tulu", "dravidian", genders=["m", "f", "n"], script="kannada",
+            note="Kannada script; Dravidian grammar."),
+    "kha": L("Khasi", "khasic", genders=["m", "f"],
+            note="Latin alphabet; gender articles; verb particles."),
+    "arc": L("Imperial Aramaic", "semitic", genders=["m", "f"], ancient=True, script="hebrew_square",
+             desc="Aramaic (Imperial), the administrative language of the Persian empire",
+             levels={"A1": 400, "A2": 600, "B1": 900}, sound=["vowel-length"],
+             note="A reading course in Imperial Aramaic."),
+}
+
+# The sign languages (ADR-0056, owner, 2026-11-18): written in SignWriting,
+# with no sounds and no phrasebook of spoken phrases. Their path opens with
+# the SignWriting explainer, an alphabet unit (`alphabet_decks`), and then
+# the scheme's A1 themes; the first signs, the phrasebook of signs, are
+# written by the language's own session. They are not in LANGS: the tests of
+# LANGS assume a spoken language's first unit.
+SIGNED = {
+    "ase": dict(L("American Sign Language", "sign", genders=[],
+                  note="Signs, not words: the SignWriting guide first; handshape, location, movement and the face; fingerspelling; classifiers; role shift."),
+                signed=True,
+                alphabet_decks=["ase-script-hands", "ase-script-orientation",
+                                "ase-script-contact-movement", "ase-script-face-body"]),
+    "ins": dict(L("Indian Sign Language", "sign", genders=[],
+                  note="Signs, not words: the SignWriting guide first; handshape, location, movement and the face; fingerspelling; classifiers; role shift."),
+                signed=True,
+                alphabet_decks=["ins-script-hands", "ins-script-orientation",
+                                "ins-script-contact-movement", "ins-script-face-body"]),
 }
 
 # Courses that already have a full all-planned path: only unit 1 changes.
@@ -836,23 +983,29 @@ def build_units(code: str) -> list[dict]:
     """The language's units, in order. A unit is a dict with `kind` (written,
     theme, grammar), `id`, and for a theme `theme`, `words`; for a grammar
     unit `topics`; the last unit of a level has `milestone`."""
-    lang = LANGS[code]
+    lang = LANGS.get(code) or SIGNED[code]
     ancient = lang.get("ancient", False)
     sizes = levels_of(lang)
 
     def themes_of(table: list) -> list:
         return [(t, w) for t, w in table if not (ancient and t in ANCIENT_EXCLUDE)]
 
-    units: list[dict] = [{"kind": "written", "id": f"{code}-phrasebook", "words": FIRST_WORDS}]
-    sound = ["sound-differences"] + lang.get("sound", [])
-    units.append({"kind": "grammar", "id": f"{code}-sound-differences", "topics": sound})
-    if lang.get("tones"):
-        units.append({"kind": "grammar", "id": f"{code}-tones", "topics": ["tones"]})
+    units: list[dict] = []
+    if lang.get("signed"):
+        # No sounds, no phrasebook: the SignWriting explainer, then the themes.
+        units.append({"kind": "alphabet", "id": f"{code}-script",
+                      "decks": list(lang["alphabet_decks"])})
+    else:
+        units.append({"kind": "written", "id": f"{code}-phrasebook", "words": FIRST_WORDS})
+        sound = ["sound-differences"] + lang.get("sound", [])
+        units.append({"kind": "grammar", "id": f"{code}-sound-differences", "topics": sound})
+        if lang.get("tones"):
+            units.append({"kind": "grammar", "id": f"{code}-tones", "topics": ["tones"]})
 
     result_levels = []
     for level, table in (("A1", A1_THEMES), ("A2", A2_THEMES), ("B1", B1_THEMES)):
         themes = themes_of(table)
-        words = allocate(sizes[level] - (FIRST_WORDS if level == "A1" else 0),
+        words = allocate(sizes[level] - (FIRST_WORDS if level == "A1" and not lang.get("signed") else 0),
                          [w for _, w in themes])
         tunits = [{"kind": "theme", "id": f"{code}-{t}", "theme": t, "words": n}
                   for (t, _), n in zip(themes, words)]
@@ -887,9 +1040,12 @@ def passages(code: str, unit: dict, lang: dict) -> list[str]:
         about = f"on the theme {label(unit['theme'])}"
     else:
         about = "showing " + ", ".join(t.replace("-", " ") for t in unit["topics"])
-    heard = (f"A short passage in {name} {about}, read aloud" if aloud
+    heard = (f"A short signed passage in {name} {about}, shown as pictures of its signs"
+             if lang.get("signed")
+             else f"A short passage in {name} {about}, read aloud" if aloud
              else f"A short spoken passage in {name} {about}")
-    read = f"A short written text in {name} {about}"
+    read = (f"A short text in {name} {about}, written in SignWriting" if lang.get("signed")
+            else f"A short written text in {name} {about}")
     return [
         "    listening_passages:",
         f'      - {{ id: {q(uid + "-heard")}, text: {{ "en": {q(heard)} }} }}',
@@ -899,6 +1055,8 @@ def passages(code: str, unit: dict, lang: dict) -> list[str]:
 
 
 def unit_lines(code: str, unit: dict, lang: dict) -> list[str]:
+    if unit["kind"] == "alphabet":
+        return ["  - [" + ", ".join(q(d) for d in unit["decks"]) + "]"]
     if unit["kind"] == "written":
         return [f'  - decks: [{q(code + "-phrasebook")}, {q(code + "-first-words")}, "*"]',
                 f'    words: {unit["words"]}']
@@ -932,10 +1090,16 @@ def header(code: str, lang: dict, units: list[dict]) -> list[str]:
         "# family; edit the generator's data, or take a unit over by hand once its",
         "# deck is written (#959).",
         "#",
-        "# Unit 1 is written: the phrasebook and the first words (10 words). Every",
-        "# other unit is planned, so the course teaches each as \"Coming\" until its",
-        "# deck is written. The passages are placeholders: each describes its unit's",
-        "# theme or grammar and is reworded when the passage is written.",
+        *(["# Unit 1 is written: the SignWriting explainer (ADR-0056), which teaches the",
+           "# symbols a sign is drawn with before the first sign. Every other unit is",
+           "# planned, so the course teaches each as \"Coming\" until its deck is written;",
+           "# the first signs are the first planned theme. The passages are placeholders:",
+           "# each describes its unit's theme or grammar and is reworded when it is written."]
+          if lang.get("signed") else
+          ["# Unit 1 is written: the phrasebook and the first words (10 words). Every",
+           "# other unit is planned, so the course teaches each as \"Coming\" until its",
+           "# deck is written. The passages are placeholders: each describes its unit's",
+           "# theme or grammar and is reworded when the passage is written."]),
     ]
     if lang.get("note"):
         out += ["#", "# From the scheme, for this language: " + lang["note"]]
@@ -945,8 +1109,12 @@ def header(code: str, lang: dict, units: list[dict]) -> list[str]:
                 f"# are `levels` ({sizes['A1']}, {sizes['A2']} and {sizes['B1']} words, a judgement,",
                 "# low confidence) in place of the plan's 700, 900 and 1,200. Themes of",
                 "# modern life are left out."]
-    out += ["#", "# `alphabet` is empty: the validator takes only written decks there. When",
-            "# the script decks are written, they are listed in it."]
+    if lang.get("signed"):
+        out += ["#", "# `alphabet` lists the SignWriting explainer's decks: a learner who does not",
+                "# read SignWriting skips them (ADR-0056)."]
+    else:
+        out += ["#", "# `alphabet` is empty: the validator takes only written decks there. When",
+                "# the script decks are written, they are listed in it."]
     if lang.get("script"):
         out += ["# The script is taught in the units named `script`, after the first six",
                 "# themes, as the scheme has it."]
@@ -954,21 +1122,59 @@ def header(code: str, lang: dict, units: list[dict]) -> list[str]:
 
 
 def render(code: str) -> str:
-    lang = LANGS[code]
+    lang = LANGS.get(code) or SIGNED[code]
     units = build_units(code)
     lines = header(code, lang, units)
     lines += ["schema: 1", 'kind: "path"', f"id: {q(code + '-path')}", f"language: {q(code)}",
-              f'description: {q(lang.get("desc", lang["name"]) + ": the planned path to B1. Only the phrasebook and the first words are written.")}']
+              f'description: {q(lang.get("desc", lang["name"]) + (": the planned path to B1. Only the SignWriting explainer is written." if lang.get("signed") else ": the planned path to B1. Only the phrasebook and the first words are written."))}']
     if lang.get("genders") is not None:
         lines.append("genders: [" + ", ".join(q(g) for g in lang["genders"]) + "]")
     if lang.get("levels"):
         lv = lang["levels"]
         lines.append(f'levels: {{ A1: {lv["A1"]}, A2: {lv["A2"]}, B1: {lv["B1"]} }}')
-    lines += ["alphabet: []", "units:"]
+    if lang.get("signed"):
+        lines += ["alphabet: [" + ", ".join(q(d) for d in lang["alphabet_decks"]) + "]", "units:"]
+    else:
+        lines += ["alphabet: []", "units:"]
     for unit in units:
         lines += unit_lines(code, unit, lang)
     lines.append('  - ["*"]')
     return "\n".join(lines) + "\n"
+
+
+# --------------------------------------------------------------------------
+# Keeping a hand-chosen achievement_sets key (#322)
+# --------------------------------------------------------------------------
+def achievement_sets_block(text: str) -> str | None:
+    """The `achievement_sets:` key of a path file with its list, as written,
+    or None when the file has none. The key is chosen by hand, once, in the
+    path file (decision 7 of the achievements mockup), so a regenerated path
+    must carry it over."""
+    lines = text.splitlines(keepends=True)
+    for start, line in enumerate(lines):
+        if not line.startswith("achievement_sets:"):
+            continue
+        end = start + 1
+        while end < len(lines) and (not lines[end].strip() or lines[end][0] in " \t#-"):
+            end += 1
+        # Blank lines and unindented comments after the list head the next key.
+        while end > start + 1 and (not lines[end - 1].strip() or lines[end - 1][0] == "#"):
+            end -= 1
+        block = "".join(lines[start:end])
+        return block if block.endswith("\n") else block + "\n"
+    return None
+
+
+def keep_achievement_sets(old: str, new: str) -> str:
+    """[new], a freshly rendered path, with the `achievement_sets` key of
+    [old], the file it replaces, put before its `units:`. Unchanged when
+    [old] has none, or [new] already has one."""
+    block = achievement_sets_block(old)
+    if block is None or achievement_sets_block(new) is not None:
+        return new
+    marker = "\nunits:\n"
+    at = new.index(marker) + 1
+    return new[:at] + block + new[at:]
 
 
 # --------------------------------------------------------------------------
@@ -1005,12 +1211,12 @@ def main(argv: list[str] | None = None) -> int:
         if not only:
             print("--only needs at least one language code", file=sys.stderr)
             return 2
-        unknown = [c for c in only if c not in LANGS and c not in WIRED]
+        unknown = [c for c in only if c not in LANGS and c not in WIRED and c not in SIGNED]
         if unknown:
             print("unknown language code(s): " + ", ".join(unknown), file=sys.stderr)
             return 2
     stale = 0
-    for code in sorted(LANGS):
+    for code in sorted([*LANGS, *SIGNED]):
         if only is not None and code not in only:
             continue
         path = args.root / "decks" / code / f"{code}-path.yaml"
@@ -1018,6 +1224,8 @@ def main(argv: list[str] | None = None) -> int:
         if only is not None and path.exists() and not args.force:
             print(f"{code}: {path.name} exists, left alone (--force rewrites it)")
             continue
+        if path.exists():
+            text = keep_achievement_sets(path.read_text(encoding="utf-8"), text)
         if not path.exists() or path.read_text(encoding="utf-8") != text:
             stale += 1
             if not args.check:
@@ -1036,7 +1244,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.check and stale:
         print(f"{stale} path file(s) differ from the generator", file=sys.stderr)
         return 1
-    print(f"{len(LANGS)} paths generated, {len(WIRED)} unit 1s wired, {stale} changed")
+    print(f"{len(LANGS) + len(SIGNED)} paths generated, {len(WIRED)} unit 1s wired, {stale} changed")
     return 0
 
 

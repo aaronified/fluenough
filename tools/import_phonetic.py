@@ -47,15 +47,20 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import sys
+import unicodedata
 import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Iterable
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import derive_phonetic as dp  # noqa: E402
 import import_wiktionary as iw  # noqa: E402
 import phonetic_patch as pp  # noqa: E402
 
@@ -64,8 +69,7 @@ CACHE = ROOT / ".cache" / "phonetic"
 USER_AGENT = iw.USER_AGENT
 DUMP_URL = "https://kaikki.org/dictionary/{name}/kaikki.org-dictionary-{name}.jsonl"
 
-# What the dump calls each language on kaikki.org.
-DUMP_NAMES = {"bn": "Bengali", "hi": "Hindi", "es": "Spanish"}
+REGISTRY = ROOT / "tools" / "phonetic_languages.yaml"
 
 
 @dataclass(frozen=True)
@@ -80,6 +84,94 @@ class Variety:
     notes: frozenset[str] = frozenset()
     tags: frozenset[str] = frozenset()
     untagged: bool = True
+    # (regex, replacement) pairs applied in order to every Wiktionary form,
+    # so it reads in the conventions of the course's own rules file. Opt-in
+    # per language in the registry's `normalise:` list; empty for the rest.
+    normalise: tuple[tuple[str, str], ...] = ()
+    # (units regex, {form unit: broad unit}) pairs, applied after `normalise`
+    # and only when the card's broad `ipa` is known. Wiktionary and the deck
+    # sometimes write one sound two ways where either is right elsewhere (s
+    # for ʃ in Gujarati, but a genuine /s/ stays), so a context-free regex
+    # cannot decide. The units regex is read over the form and over the broad
+    # ipa; if both hold the same number of units, the n-th form unit becomes
+    # the n-th broad unit when the map lists exactly that pair. Any other
+    # count, or any other pair, leaves the form alone.
+    align: tuple[tuple[str, tuple[tuple[str, str], ...]], ...] = ()
+    # Opt-in guard (registry `agree:`): (characters to ignore, (char, char)
+    # pairs to map). When set and the card's broad ipa is known, an imported
+    # form is accepted only if its phoneme skeleton (see `skeleton`) equals
+    # the broad ipa's, after normalisation; otherwise the card keeps its
+    # rule-derived form and the report lists it.
+    agree: tuple[str, tuple[tuple[str, str], ...]] | None = None
+    # With `agree`, also whether the ignored characters are put back into the
+    # form where the broad ipa has them (`agree.restore`), so a sound the
+    # source writes another way (Wiktionary's murmur for ɦ, dropped by the
+    # `normalise` list) is the deck's again.
+    restore: bool = False
+
+    def skeleton(self, ipa: str) -> str:
+        """[ipa] reduced to the sounds both a broad and a narrow form write:
+        no brackets, spaces, syllable dots, stress, length or combining marks
+        (nasalisation, dental, tie bars, ...), without the `agree` ignored
+        characters, and with its `agree` map applied."""
+        ignore, mapping = self.agree or ("", ())
+        table = dict(mapping)
+        out = []
+        for ch in unicodedata.normalize("NFD", ipa):
+            if (unicodedata.category(ch) == "Mn" or ch in "[]/ .\u02c8\u02cc\u02d0"
+                    or ch in ignore):
+                continue
+            out.append(table.get(ch, ch))
+        return "".join(out)
+
+    def agrees(self, form: str, broad: str | None) -> bool:
+        """Whether [form] may stand for the card whose broad ipa is [broad]."""
+        return (self.agree is None or broad is None
+                or self.skeleton(form) == self.skeleton(broad))
+
+    def normalised(self, form: str, broad: str | None = None) -> str:
+        """[form] with this language's `normalise` pairs applied, then its
+        `align` pairs against the card's [broad] ipa (skipped when None)."""
+        for pattern, replace in self.normalise:
+            form = re.sub(pattern, replace, form)
+        if broad is not None:
+            for units, mapping in self.align:
+                form = self._aligned(form, broad, units, dict(mapping))
+            if self.restore and self.agree and self.agrees(form, broad):
+                form = self._restored(form, broad)
+        return form
+
+    def _restored(self, form: str, broad: str) -> str:
+        """[form] with the `agree` ignored characters of [broad] put in at the
+        same place in its sounds (the two already agree without them)."""
+        ignore = self.agree[0] if self.agree else ""
+        keep = Variety(self.name, agree=("", self.agree[1] if self.agree else ()))
+        wanted = [c for c in keep.skeleton(broad)]
+        out, bi = [], 0
+        for ch in unicodedata.normalize("NFD", form):
+            sk = keep.skeleton(ch)
+            if sk:
+                while bi < len(wanted) and wanted[bi] in ignore and sk != wanted[bi]:
+                    out.append(wanted[bi])
+                    bi += 1
+                bi += 1
+            out.append(ch)
+        out.extend(c for c in wanted[bi:] if c in ignore)
+        return unicodedata.normalize("NFC", "".join(out))
+
+    @staticmethod
+    def _aligned(form: str, broad: str, units: str, mapping: dict[str, str]) -> str:
+        found = list(re.finditer(units, form))
+        want = re.findall(units, broad)
+        if len(found) != len(want):
+            return form
+        out, last = [], 0
+        for m, b in zip(found, want):
+            out.append(form[last:m.start()])
+            out.append(b if mapping.get(m.group()) == b else m.group())
+            last = m.end()
+        out.append(form[last:])
+        return "".join(out)
 
     def rank(self, sound: dict) -> int | None:
         """0 for a form marked as this variety, 1 for an untagged one, None
@@ -95,29 +187,58 @@ class Variety:
         return 0
 
 
-# The variety per language: the plan's "Which variety per language" (open
-# question 4), decided here and recorded in the plan. Only these languages
-# are configured; another needs its variety named here first.
-VARIETIES = {
-    # Standard Colloquial Bengali of Kolkata, which Wiktionary marks Rarh.
-    # The decks' `ipa` is the Kolkata standard too. Dhaka (Bangladeshi
-    # Standard), Vanga and the rest are not taken.
-    "bn": Variety("Standard Colloquial Bengali (Kolkata), Wiktionary's Rarh",
-                  notes=frozenset({"Rarh"})),
-    # Standard Hindi: Wiktionary tags nearly all of its Hindi forms
-    # "Hindi, Standard". Forms tagged dialectal, colloquial, Persianized,
-    # formal or with a note are not taken.
-    "hi": Variety("Standard Hindi (Hindustani), Wiktionary's Hindi Standard",
-                  tags=frozenset({"Hindi", "Standard"})),
-    # Spanish: Wiktionary's untagged form, which is the general standard.
-    # Regional forms (Andalusia, Latin America, ...) carry a tag and are not
-    # taken. The decks' `ipa` writes θ, so the course is Castilian: see the
-    # plan's note on this.
-    "es": Variety("Standard Spanish, Wiktionary's untagged form"),
-}
+def load_registry(path: Path = REGISTRY) -> tuple[dict[str, str], dict[str, Variety]]:
+    """The languages the import knows, from the registry file: what the dump
+    calls each (`DUMP_NAMES`) and the variety each course teaches
+    (`VARIETIES`), both by language code. A new language is an entry in the
+    file, never a change here. Raises ValueError naming the entry that is
+    wrong."""
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as e:
+        raise ValueError(f"{path}: not valid YAML ({e})") from e
+    if not isinstance(raw, dict):
+        raise ValueError(f"{path}: must map language codes to entries")
+    dumps: dict[str, str] = {}
+    varieties: dict[str, Variety] = {}
+    for lang, entry in raw.items():
+        try:
+            v = entry["variety"]
+            dumps[str(lang)] = str(entry["dump"])
+            varieties[str(lang)] = Variety(
+                str(v.get("name") or lang),
+                notes=frozenset(map(str, v.get("notes") or [])),
+                tags=frozenset(map(str, v.get("tags") or [])),
+                untagged=bool(v.get("untagged", True)),
+                normalise=tuple(
+                    (str(n["pattern"]), str(n["replace"]))
+                    for n in entry.get("normalise") or [] if "pattern" in n),
+                align=tuple(
+                    (str(n["align"]), tuple((str(k), str(w)) for k, w in n["map"].items()))
+                    for n in entry.get("normalise") or [] if "align" in n),
+                agree=((str(entry["agree"].get("ignore") or ""),
+                        tuple((str(k), str(w)) for k, w in
+                              (entry["agree"].get("map") or {}).items()))
+                       if entry.get("agree") is not None else None),
+                restore=bool((entry.get("agree") or {}).get("restore", False)))
+            for pattern, _ in varieties[str(lang)].normalise:
+                re.compile(pattern)
+            for units, _ in varieties[str(lang)].align:
+                re.compile(units)
+        except (KeyError, TypeError, AttributeError, re.error) as e:
+            raise ValueError(f"{path}: {lang}: needs `dump` and `variety`, and "
+                             f"`normalise` pairs of `pattern` and `replace` ({e!r})") from e
+    return dumps, varieties
+
+
+# What the dump calls each language on kaikki.org, and the variety per
+# language (the plan's "Which variety per language"): read from the registry
+# file `tools/phonetic_languages.yaml`. Another language needs only an entry
+# there.
+DUMP_NAMES, VARIETIES = load_registry()
 
 OUTCOMES = ["filled", "has phonetic", "no ipa line", "no entry", "no narrow form",
-            "other variety", "ambiguous", "invalid"]
+            "other variety", "ambiguous", "disagrees", "invalid", pp.UNWRITABLE]
 
 
 # --- The data ---------------------------------------------------------------
@@ -149,13 +270,15 @@ def ensure_dump(lang: str, *, cache: Path = CACHE, refresh: bool = False,
     return dest
 
 
-def read_entries(lines: Iterable[str], wanted: set[str]) -> dict[str, list[dict]]:
+def read_entries(lines: Iterable[str], wanted: set[str],
+                 markers: tuple[str, ...] = ('"[',)) -> dict[str, list[dict]]:
     """The entries whose title is in [wanted], from a dump's lines. Lines
-    with no string that starts with `[` hold no narrow form, and are passed
-    by without being parsed: that is most of a big dump."""
+    with none of the [markers] (by default a string that starts with `[`,
+    a narrow form) are passed by without being parsed: that is most of a
+    big dump. `compare_wiktionary_ipa.py` adds `"/` for the broad forms."""
     entries: dict[str, list[dict]] = {}
     for line in lines:
-        if '"[' not in line:
+        if not any(m in line for m in markers):
             continue
         try:
             e = json.loads(line)
@@ -169,12 +292,14 @@ def read_entries(lines: Iterable[str], wanted: set[str]) -> dict[str, list[dict]
 
 # --- Choosing a form --------------------------------------------------------
 
-def narrow_forms(entry: dict, variety: Variety) -> tuple[list[str], bool, bool]:
+def narrow_forms(entry: dict, variety: Variety,
+                 broad: str | None = None) -> tuple[list[str], bool, bool, bool]:
     """The entry's narrow forms for [variety], best first, whether any form
-    was of another variety, and whether any form of this one was not valid
-    IPA."""
+    was of another variety, whether any form of this one was not valid IPA,
+    and whether any was dropped because it disagrees with [broad] (the
+    variety's `agree` guard)."""
     found: list[tuple[int, str]] = []
-    other = invalid = False
+    other = invalid = disagree = False
     for sound in entry.get("sounds") or []:
         ipa = sound.get("ipa")
         if not isinstance(ipa, str) or not (ipa.startswith("[") and ipa.endswith("]")):
@@ -184,30 +309,37 @@ def narrow_forms(entry: dict, variety: Variety) -> tuple[list[str], bool, bool]:
             other = True
             continue
         form = pp.normalise(ipa)
+        if form is not None:
+            form = pp.normalise(variety.normalised(form, broad))
         if form is None:
             invalid = True
+        elif not variety.agrees(form, broad):
+            disagree = True
         else:
             found.append((rank, form))
     found.sort(key=lambda p: p[0])  # stable: Wiktionary's order within a rank
-    return [f for _, f in found], other, invalid
+    return [f for _, f in found], other, invalid, disagree
 
 
-def choose_form(target: iw.Target, entries: list[dict], variety: Variety) -> tuple[str | None, str]:
+def choose_form(target: iw.Target, entries: list[dict], variety: Variety,
+                broad: str | None = None) -> tuple[str | None, str]:
     """The card's narrow form and the outcome: `filled`, or why not."""
     _, fits = iw.choose(target, entries)
     if not fits:
         return None, "no entry"
     forms: set[str] = set()
-    other = invalid = False
+    other = invalid = disagree = False
     for entry in fits:
-        found, o, i = narrow_forms(entry, variety)
-        other, invalid = other or o, invalid or i
+        found, o, i, d = narrow_forms(entry, variety, broad)
+        other, invalid, disagree = other or o, invalid or i, disagree or d
         if found:
             forms.add(found[0])
     if len(forms) > 1:
         return None, "ambiguous"
     if forms:
         return forms.pop(), "filled"
+    if disagree:
+        return None, "disagrees"
     if invalid:
         return None, "invalid"
     return None, "other variety" if other else "no narrow form"
@@ -215,9 +347,12 @@ def choose_form(target: iw.Target, entries: list[dict], variety: Variety) -> tup
 
 # --- A run ------------------------------------------------------------------
 
-def run(lang: str, dump: Path, decks: Path, write: bool) -> tuple[pp.Coverage, dict]:
+def run(lang: str, dump: Path, decks: Path, write: bool,
+        skipped: list[str] | None = None) -> tuple[pp.Coverage, dict]:
     """Fill [lang]'s decks from [dump]; returns the coverage and, per file,
-    the forms found (written only when [write])."""
+    the forms found (written only when [write]). A card whose imported form
+    disagrees with its broad ipa is not filled; its id and the two forms are
+    appended to [skipped] when given."""
     variety = VARIETIES[lang]
     language = iw.read_language(decks, lang)
     targets = {t.cid: t for t in language.targets}
@@ -226,6 +361,7 @@ def run(lang: str, dump: Path, decks: Path, write: bool) -> tuple[pp.Coverage, d
         entries = read_entries(f, {c.target for c in cards})
     coverage = pp.Coverage()
     fills: dict[Path, dict[str, tuple[str, str]]] = {}
+    outcomes: dict[tuple[Path, str], tuple[str, str]] = {}
     for card in cards:
         deck = card.file.stem
         if card.phonetic is not None:
@@ -237,17 +373,76 @@ def run(lang: str, dump: Path, decks: Path, write: bool) -> tuple[pp.Coverage, d
             if t is None:
                 coverage.add(deck, "no entry")
                 continue
-            form, outcome = choose_form(t, entries.get(card.target, []), variety)
+            form, outcome = choose_form(t, entries.get(card.target, []), variety, card.ipa)
             coverage.add(deck, outcome)
+            if outcome == "disagrees" and skipped is not None:
+                skipped.append(f"{card.cid} {card.target}: broad /{card.ipa}/, "
+                               "Wiktionary's form disagrees")
             if form is not None:
                 fills.setdefault(card.file, {})[card.cid] = (form, "wiktionary")
-    if write:
-        for path, fill in fills.items():
-            text = path.read_text(encoding="utf-8")
-            new, _ = pp.patch(text, fill)
-            if new != text:
-                path.write_text(new, encoding="utf-8", newline="")
+                outcomes[(card.file, card.cid)] = (deck, outcome)
+    pp.apply_fills(fills, outcomes, coverage, write)
     return coverage, fills
+
+
+def renormalise(lang: str, decks: Path, write: bool,
+                skipped: list[str] | None = None) -> tuple[pp.Coverage, dict]:
+    """Apply [lang]'s `normalise` pairs to the `phonetic` of every card
+    whose `phonetic_source` is `wiktionary`, in place. Needs no dump. A card
+    already in the course's conventions is `unchanged`; the others are
+    `renormalised`. A card whose form, after normalising, disagrees with its
+    broad ipa (the variety's `agree` guard) is `disagrees`: it is given the
+    form the language's rules file derives, with source `rules`, when there
+    is one (else it is left as it is), and its id is appended to [skipped].
+    Cards from the rules, or with no source, are never touched."""
+    variety = VARIETIES[lang]
+    rules_file = decks / lang / f"{lang}-phonetics.yaml"
+    try:
+        rules = dp.load_rules(rules_file).rules if rules_file.is_file() else None
+    except dp.RulesError:
+        rules = None
+    coverage = pp.Coverage()
+    fills: dict[Path, dict[str, tuple[str, str]]] = {}
+    outcomes: dict[tuple[Path, str], tuple[str, str]] = {}
+    for card in pp.core_cards(decks, lang):
+        deck = card.file.stem
+        if card.phonetic is None or card.phonetic_source != "wiktionary":
+            coverage.add(deck, "not wiktionary")
+            continue
+        form = pp.normalise(variety.normalised(card.phonetic, card.ipa))
+        if form is None:
+            coverage.add(deck, "invalid")
+        elif not variety.agrees(form, card.ipa):
+            coverage.add(deck, "disagrees")
+            if skipped is not None:
+                skipped.append(f"{card.cid} {card.target}: broad /{card.ipa}/, "
+                               f"Wiktionary {card.phonetic}")
+            if rules is not None and card.ipa is not None:
+                derived, _ = dp.derive(card.ipa, rules)
+                if derived is not None:
+                    fills.setdefault(card.file, {})[card.cid] = (derived, "rules")
+                    outcomes[(card.file, card.cid)] = (deck, "disagrees")
+        elif form == card.phonetic:
+            coverage.add(deck, "unchanged")
+        else:
+            coverage.add(deck, "renormalised")
+            fills.setdefault(card.file, {})[card.cid] = (form, "wiktionary")
+            outcomes[(card.file, card.cid)] = (deck, "renormalised")
+    pp.apply_fills(fills, outcomes, coverage, write,
+                   replace_rules=True, replace_source="wiktionary")
+    return coverage, fills
+
+
+RENORMALISE_OUTCOMES = ["renormalised", "unchanged", "not wiktionary", "disagrees", "invalid",
+                        pp.UNWRITABLE]
+
+
+def _skipped_section(skipped: list[str], what: str) -> str:
+    """The report's list of cards the `agree` guard stopped, or nothing."""
+    if not skipped:
+        return ""
+    return (f"\n\n## Wiktionary forms that disagree with the broad ipa ({what})\n\n"
+            + "\n".join(f"- {line}" for line in skipped) + "\n")
 
 
 def main(argv: list[str]) -> int:
@@ -262,17 +457,32 @@ def main(argv: list[str]) -> int:
                         help="where the download is kept (default: .cache/phonetic)")
     parser.add_argument("--refresh", action="store_true",
                         help="download the dump again")
+    parser.add_argument("--renormalise", action="store_true",
+                        help="instead of importing, apply the language's `normalise` "
+                             "pairs to the Wiktionary cards already in the decks "
+                             "(no dump needed)")
     parser.add_argument("--write", action="store_true",
                         help="patch the decks; without it, only report")
     parser.add_argument("--report", type=Path, help="write the report here")
     args = parser.parse_args(argv[1:])
     if args.lang not in VARIETIES:
         print(f"error: no variety is named for {args.lang!r} yet; add it to "
-              f"VARIETIES (configured: {', '.join(sorted(VARIETIES))})", file=sys.stderr)
+              f"tools/phonetic_languages.yaml (configured: {', '.join(sorted(VARIETIES))})", file=sys.stderr)
         return 2
     if not (args.decks / args.lang).is_dir():
         print(f"error: no decks for {args.lang!r} in {args.decks}", file=sys.stderr)
         return 2
+    if args.renormalise:
+        skipped: list[str] = []
+        coverage, _ = renormalise(args.lang, args.decks, args.write, skipped)
+        report = (f"# Narrow IPA from Wiktionary, renormalised: {args.lang}\n\n"
+                  f"{'Written.' if args.write else 'Report only; nothing was written.'}\n\n"
+                  + coverage.render(args.lang, RENORMALISE_OUTCOMES, title="Coverage")
+                  + _skipped_section(skipped, "given the rules' form instead"))
+        if args.report:
+            args.report.write_text(report, encoding="utf-8")
+        print(report)
+        return pp.unwritable_exit(coverage, args.write)
     dump = args.dump
     if dump is None:
         try:
@@ -283,15 +493,17 @@ def main(argv: list[str]) -> int:
     elif not dump.is_file():
         print(f"error: {dump} does not exist", file=sys.stderr)
         return 2
-    coverage, _ = run(args.lang, dump, args.decks, args.write)
+    skipped = []
+    coverage, _ = run(args.lang, dump, args.decks, args.write, skipped)
     report = (f"# Narrow IPA from Wiktionary: {args.lang}\n\n"
               f"Variety: {VARIETIES[args.lang].name}. Dump: {dump.name}. "
               f"{'Written.' if args.write else 'Report only; nothing was written.'}\n\n"
-              + coverage.render(args.lang, OUTCOMES, title="Coverage"))
+              + coverage.render(args.lang, OUTCOMES, title="Coverage")
+              + _skipped_section(skipped, "kept their rule-derived form"))
     if args.report:
         args.report.write_text(report, encoding="utf-8")
     print(report)
-    return 0
+    return pp.unwritable_exit(coverage, args.write)
 
 
 if __name__ == "__main__":

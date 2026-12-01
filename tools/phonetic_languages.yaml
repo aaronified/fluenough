@@ -1,0 +1,437 @@
+# The languages tools/import_phonetic.py can fill with Wiktionary's narrow
+# `[ ... ]` IPA, keyed by language code (#1285). One entry per language:
+#
+#   dump:     what kaikki.org calls the language, in the dump's file name
+#             (https://kaikki.org/dictionary/<dump>/kaikki.org-dictionary-<dump>.jsonl)
+#   variety:  which of Wiktionary's pronunciations the course teaches
+#     name:     a sentence for the report
+#     notes:    sound `note` values taken as this variety (default: none)
+#     tags:     sound `tags` values taken as this variety (default: none)
+#     untagged: whether a form with no note and no tag is taken as the
+#               language's default (default: true)
+#   normalise: optional list of {pattern, replace} regexes, applied in order
+#     to each Wiktionary form so it matches the conventions of the language's
+#     rules file (opt in per language; `tools/import_phonetic.py <lang>
+#     --renormalise` applies them to cards already imported). An item with
+#     `align` (a regex of sound units) and `map` ({form unit: broad unit})
+#     instead rewrites a unit only where the card's broad `ipa` has the mapped
+#     unit at the same position and both have the same number of units.
+#   agree: optional guard {ignore, map, restore}: an imported form is accepted
+#     only if, after `normalise`, its sounds (no stress, length, combining
+#     marks; `ignore` characters dropped; `map` applied) equal the card's broad
+#     `ipa`'s. A card whose form disagrees keeps its rule-derived form and the
+#     report lists it; `--renormalise` gives such a card the rules' form.
+#     `restore: true` writes the ignored characters back into the form where
+#     the broad `ipa` has them.
+#
+# A new language is added here and nowhere else: the tool needs no code
+# change (tools/test_phonetic.py checks that). The rationale of each variety
+# is in wiki/Plan-Ipa-Revamp-And-Language-Phonology.md; a language that
+# needs rules instead has them in decks/<lang>/<lang>-phonetics.yaml.
+#
+# Language codes and dump names are quoted (YAML would read an unquoted `no:`
+# as a boolean).
+#
+# Tool data only: the app does not read it.
+
+"bn":
+  dump: "Bengali"
+  variety:
+    # Standard Colloquial Bengali of Kolkata, which Wiktionary marks Rarh.
+    # The decks' `ipa` is the Kolkata standard too. Dhaka (Bangladeshi
+    # Standard), Vanga and the rest are not taken.
+    name: "Standard Colloquial Bengali (Kolkata), Wiktionary's Rarh"
+    notes: ["Rarh"]
+    untagged: true
+
+"gu":
+  dump: "Gujarati"
+  variety:
+    # Measured on the kaikki.org dump (2026-11-15): of 341 narrow forms, 308
+    # are tagged "Gujarati, Standard" and 10 carry no note and no tag; the
+    # rest are notes of a dialect or style (Parsi, Surat, Kheda rustic,
+    # Kathiawar, "faster pronunciation"), which are not taken. The untagged
+    # ten are not taken either: only the tagged standard is.
+    name: "Standard Gujarati, Wiktionary's Gujarati Standard"
+    tags: ["Gujarati", "Standard"]
+    untagged: false
+  # Wiktionary and the deck's broad `ipa` write the same Gujarati sounds
+  # differently (measured 2026-11-18 on the 23 cards the dump fills). The
+  # deck's conventions win. Real allophony stays: the intervocalic flap ɽ for
+  # ɖ, the back vowel ɑ for a, nasalised vowels.
+  normalise:
+    # The tap ɾ becomes r, which the deck's broad `ipa` writes ([ˈkʰuɾsi]).
+    - pattern: 'ɾ'
+      replace: "r"
+    # The labial approximant w becomes ʋ ([ˈpəɽwũ] for pəɖəʋũ).
+    - pattern: 'w'
+      replace: "\u028b"
+    # The back vowel ɑ is the deck's a (it writes no ɑ).
+    - pattern: 'ɑ'
+      replace: "a"
+    # Stress marks and length marks are dropped: the deck's broad ipa and the
+    # rules' narrow forms write neither.
+    - pattern: '[\u02c8\u02cc\u02d0]'
+      replace: ""
+    # Tie-barred affricates t͡ʃ d͡ʒ (U+0361 or U+035C) become tʃ dʒ, as the
+    # deck writes them.
+    - pattern: '([td])[\u0361\u035c]([ʃʒ])'
+      replace: "\\1\\2"
+    # The precomposed ṳ (U+1E73) is read as u + U+0324, so the next rule
+    # sees every murmured vowel the same way.
+    - pattern: '\u1e73'
+      replace: "u\u0324"
+    # Breathy-voice marks (U+0324) are dropped: Wiktionary writes the deck's
+    # ɦ as a murmur on a neighbouring vowel ([ˈmə̤ino] for məɦino). The `agree`
+    # block below puts the ɦ back where the broad ipa has it.
+    - pattern: '\u0324'
+      replace: ""
+    # Wiktionary writes ʃ as s and pʰ as f. A form's sibilant or labial
+    # becomes the broad `ipa`'s only where the two have the same number of
+    # s, ʃ, f and pʰ and the broad has ʃ (or pʰ) at that position, so a
+    # genuine /s/ or /f/ is never rewritten ([ˈsũ] for ʃũ, [ˈfoi] for pʰoi).
+    - align: 's|ʃ|f|pʰ'
+      map: { "s": "ʃ", "f": "pʰ" }
+    # Wiktionary's ɛ is the deck's e unless the broad ipa writes ɛ there (a
+    # few English loanwords do: bɛɡ).
+    - align: 'ɛ|e'
+      map: { "ɛ": "e" }
+  # A form is imported only if, after the rules above, its sounds agree with
+  # the card's broad ipa. Ignored on both sides: ɦ (Wiktionary writes it as a
+  # murmur on a neighbouring vowel, dropped above, and `restore` writes it
+  # back where the broad ipa has it); mapped: the retroflex flap
+  # ɽ for ɖ and the assimilated nasals ŋ ɲ for n (the course's own narrow
+  # rules write all three). Anything else that differs (a colloquial s for ɦ,
+  # a vowel for another, a different consonant) is a different word form, so
+  # the card keeps its rule-derived form: [ˈɦəʋɑɾ] for səʋar, [ˈɑudʒo] for
+  # aʋdʒo.
+  agree:
+    ignore: "ɦ"
+    restore: true
+    map: { "ɽ": "ɖ", "ŋ": "n", "ɲ": "n" }
+
+"hi":
+  dump: "Hindi"
+  variety:
+    # Standard Hindi: Wiktionary tags nearly all of its Hindi forms
+    # "Hindi, Standard". Forms tagged dialectal, colloquial, Persianized,
+    # formal or with a note are not taken.
+    name: "Standard Hindi (Hindustani), Wiktionary's Hindi Standard"
+    tags: ["Hindi", "Standard"]
+    untagged: true
+
+"es":
+  dump: "Spanish"
+  variety:
+    # Wiktionary's untagged form, which is the general standard. Regional
+    # forms (Andalusia, Latin America, ...) carry a tag and are not taken.
+    # The decks' `ipa` writes θ, so the course is Castilian: see the plan.
+    name: "Standard Spanish, Wiktionary's untagged form"
+  # Wiktionary and decks/es/es-phonetics.yaml write the same sounds
+  # differently (#1369, gap 5). The rules' conventions win. Nasalised vowels
+  # are real allophony and stay. The tie-barred ɟ͡ʝ is written the same by
+  # both and is not touched.
+  normalise:
+    # Lowered approximants ð̞ β̞ ɣ̞ (U+031E) become bare ð β ɣ.
+    - pattern: '([ðβɣ])\u031e'
+      replace: "\\1"
+    # (Patterns are single-quoted: the regex reads \u escapes. Replacements are
+    # double-quoted: YAML reads \u, and \\1 is a back-reference.)
+    # Tie-barred affricates t͡ʃ d͡ʒ (U+0361 or U+035C) become tʃ dʒ.
+    - pattern: '([td])[\u0361\u035c]([ʃʒ])'
+      replace: "\\1\\2"
+    # Advanced n̟ (U+031F) before θ becomes the dental n̪ (U+032A).
+    - pattern: 'n\u031f(?=ˈ?θ)'
+      replace: "n\u032a"
+
+"te":
+  dump: "Telugu"
+  variety:
+    # Measured on the kaikki.org dump (2026-11): of 1,670 narrow forms, 1,655
+    # carry no note and no tag; the rest are "stand-alone", "accompanied" or
+    # letter names, which are not taken. Wiktionary has few narrow Telugu
+    # forms (about 5% of cards), so most cards still get theirs from rules.
+    name: "Standard Telugu, Wiktionary's untagged form"
+
+"ja":
+  dump: "Japanese"
+  variety:
+    # Measured on the kaikki.org dump (2026-11): of 26,689 narrow forms,
+    # 26,661 carry no note and no tag (the Tokyo standard); the rest are
+    # regional (Kagoshima, Tohoku, Nagoya, Osaka) or an alternative
+    # morpheme-medial reading, and are not taken.
+    name: "Standard Japanese (Tokyo), Wiktionary's untagged form"
+
+"fr":
+  dump: "French"
+  variety:
+    # Measured on the kaikki.org dump (modified 2026-10-30): of 623 narrow
+    # forms, 56 carry no note and no tag (the general standard); 321 are
+    # tagged Louisiana, 127 Quebec, 54 Canada, 9 Belgium, 4 Switzerland, and a
+    # few more are Meridional, Marseille, Saint-Étienne or informal. About
+    # twenty carry "France" or "Paris" but always beside another region or
+    # an unusual realisation ([bõ.ʒuə̯ʁ], [sɒ̃tχ]), so they are not taken.
+    # Wiktionary has few narrow French forms, so most cards get theirs from
+    # the course's rules file instead.
+    name: "Standard French of France, Wiktionary's untagged form"
+
+"as":
+  dump: "Assamese"
+  variety:
+    # Measured on the kaikki.org dump (2026-11): 60 narrow forms for 45 words,
+    # all untagged, 17 of those words in the course's decks. They do not agree
+    # with the course's broad `ipa` or with each other: some write r, ɦ, ɪ or
+    # a lowered ɔ̞ where the decks write ɹ, h, i and ɔ (ধৰ্ম [dʱɔrmɔ], বহুত
+    # [bɔɦut], দৈ [dɔɪ]), some are wrong or garbled (তথ্য [tɔɪt.tʱɔ], অভ্যাস
+    # [ɔɪd.bʱaˣ]), and ছাঁ and ক্ৰিকেট have two forms that differ. So the
+    # untagged form is NOT taken (untagged: false, no notes, no tags): nothing
+    # is imported from Wiktionary, and every Assamese card gets its narrow form
+    # from decks/as/as-phonetics.yaml, in one convention. Flip `untagged` to
+    # true only together with a `normalise` list for r, ɦ, ɪ and U+031E, which
+    # needs the Spanish-only test in tools/test_phonetic.py widened first.
+    name: "Standard Assamese; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"zh":
+  dump: "Chinese"
+  variety:
+    # Not usable, measured 2026-11-15. kaikki.org has one dump "Chinese" for
+    # every variety, 1.2 GB (Content-Length 1,214,692,243, modified
+    # 2026-10-30), so a first run of `import_phonetic.py zh` would fetch all
+    # of it. The first 6 MB (291 entries, 5,213 sounds) hold no `[ ... ]` form
+    # at all: every sound is a `/ ... /` one, and the 465 tagged Mandarin
+    # ("Mandarin", "Standard-Chinese", "Sinological-IPA") are phonemic forms
+    # the zh-pron template makes from the pinyin, written with Chao tone
+    # digits as superscripts (/t͡ɕi̯ɛn⁵⁵/, /ˀeɪ̯⁵⁵/), which the validator's IPA
+    # test refuses (U+2070 to U+2079 are not allowed). So nothing is imported
+    # (untagged: false, no notes, no tags), and every Chinese card gets its
+    # broad ipa from tools/transcribe.py (`mandarin_ipa`, from the pinyin) and
+    # its narrow form from decks/zh/zh-phonetics.yaml. Only the first 6 MB were
+    # read, not the whole dump: a full count is open.
+    name: "Standard Mandarin; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"mr":
+  dump: "Marathi"
+  variety:
+    # Measured on the kaikki.org dump (#1476): 1,626 narrow forms, 1,592
+    # untagged; they cover only 251 of the course's 2,719 targets (about 9%)
+    # and use another convention (t͡ɕ, ɕ, iː/uː on final syllables, and some
+    # wrong forms such as सहा [sa]). So the untagged form is NOT taken
+    # (untagged: false, no notes, no tags): nothing is imported, and every
+    # Marathi card gets its narrow form from decks/mr/mr-phonetics.yaml.
+    name: "Standard Marathi; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"kn":
+  dump: "Kannada"
+  variety:
+    # Measured on the kaikki.org dump (modified 2026-10-30, 2026-11-15): of 27
+    # narrow forms, 20 carry no note and no tag, and all but two are the names
+    # of letters or vowel signs (ಕ [kə], ರ [r], ಇ [i], ೂ [uː]); the only word
+    # forms are ಕೊಟ್ಟಿಗೆ [kɔʈ.ʈɪ.ɡɛ], ಬುಟ್ಟಿ [buʈːi], ಪರ್ಣ [parɳa] and ಕಫ [kɐ.fa],
+    # written with syllable dots and in three different conventions (ə, ɐ, a
+    # for the short a). The rest are `normally` or `before ...` notes of the
+    # anusvara sign. So the untagged form is NOT taken (untagged: false, no
+    # notes, no tags): nothing is imported from Wiktionary, and every Kannada
+    # card gets its narrow form from decks/kn/kn-phonetics.yaml, in one
+    # convention (as Assamese). Flip `untagged` to true only after Wiktionary
+    # has word forms that agree with the rules file.
+    name: "Standard Kannada; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"sa":
+  dump: "Sanskrit"
+  variety:
+    # Not measured on the kaikki.org dump yet: no narrow Sanskrit forms were
+    # read when this entry was added, so NOTHING is taken from Wiktionary
+    # (untagged: false, no notes, no tags) until that is done and the forms
+    # agree with the course's IAST-based broad `ipa` (tools/transcribe.py, the
+    # `sa` engine: [ə] for a, [tʃ dʒ] for c j, [r̩] for ṛ). Flip `untagged` or
+    # list the tags of the forms taken only after reading the dump.
+    name: "Classical Sanskrit; no Wiktionary form is taken until measured"
+    untagged: false
+
+"vsn":
+  dump: "Sanskrit"
+  variety:
+    # Measured on the kaikki.org Sanskrit dump (first 60 MB, 2026-11-16, in
+    # wiki/Plan-Vedic-Engine.md): of 524 narrow forms, 239 are tagged "Vedic"
+    # (168 words) and 282 "Classical-Sanskrit". The Vedic forms write syllable
+    # dots, unreleased stops (d̚), t͡ɕ, ɕ and an acute (ɐ́) where the course's
+    # `ipa` writes none of them, so the form is NOT taken (untagged: false, no
+    # tags): nothing is imported, and every Vedic card gets its narrow form
+    # from decks/vsn/vsn-phonetics.yaml. Flip to tags: ["Vedic"] only after a
+    # `normalise` list for dots, d̚, ties, ɕ and the acute exists.
+    name: "Vedic Sanskrit; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"ta":
+  dump: "Tamil"
+  variety:
+    # Measured on the kaikki.org dump (modified 2026-10-30, 89 MB, read
+    # 2026-11-23): 7,444 narrow `[ ]` forms, 7,398 of them with no note and no
+    # tag (a few dozen carry Tamil Nadu, formal, colloquial, rapid speech or
+    # dialectal). They are written in another convention than the course's
+    # rules file (decks/ta/ta-phonetics.yaml): ɐ for a, ä for a, ɪ ʊ for i u
+    # and e̞ o̞ for e o beside a, kː for kk, ss for the doubled ச, ɐɪ̯ for ai,
+    # alveolar n at the start of a word, voicing after r l j and ɻ, and the
+    # single [tr] for ற்ற. After the voicing the two agree: on the consonants
+    # (length, vowels and the five differences above ignored) Wiktionary and
+    # the rules say the same for 683 of the 837 distinct targets the decks
+    # share with the dump (82%). So the untagged form is NOT taken
+    # (untagged: false, no notes, no tags): nothing is imported, and every
+    # Tamil card gets its narrow form from decks/ta/ta-phonetics.yaml, in one
+    # convention (as Kannada, Assamese). Flip `untagged` to true only with a
+    # `normalise` list for ɐ ä ɪ ʊ e̞ o̞ kː ss ɐɪ̯ and an `agree` guard.
+    name: "Standard Tamil; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"ml":
+  dump: "Malayalam"
+  variety:
+    # Measured on the kaikki.org dump (23.9 MB, read 2026-11-23): 1,350 narrow
+    # `[ ]` forms, 1,344 of them with no note and no tag (the rest are letter
+    # and anusvara notes). They are written in another convention than the
+    # course's rules file (decks/ml/ml-phonetics.yaml): tie bars (t͡ʃ d͡ʒ), an
+    # unreleased ̚ before a stop, ɨ for the word-final samvruthokaram (which
+    # the broad `ipa` does not write at all), ʷ on ʋ and s after a consonant,
+    # and many forms of whole phrases and letter names. Where they overlap
+    # they agree with the rules: ɐ for the short a, voiced stops between
+    # vowels and after a nasal, n̪ before a dental stop. Nothing is imported,
+    # as Tamil and Kannada: every Malayalam card gets its narrow form from
+    # decks/ml/ml-phonetics.yaml, in one convention. Flip `untagged` to true
+    # only with a `normalise` list for the differences above and an `agree`
+    # guard.
+    name: "Standard Malayalam; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"sat":
+  dump: "Santali"
+  variety:
+    # Measured on the kaikki.org Santali dump (read 2026-11-26, 989 headwords):
+    # 554 sound forms, all with no note and no tag, 545 of them narrow `[ ]`.
+    # They write the glottalised stops in another convention than the course's
+    # broad `ipa`: an ejective ʼ after ᱜ ᱫ ᱵ ᱡ (93 forms, [dak̚ʔ], [metʼ]), an
+    # unreleased ̚ and a glottal ʔ (13 and 21 forms), tie-barred t͡ʃ d͡ʒ, and
+    # the letter-name forms ([cʼ~ɟ], [kʼ~ɡ]). So no Wiktionary form is taken (untagged: false, no notes,
+    # no tags): nothing is imported, and every Santali card will get its
+    # narrow form from decks/sat/sat-phonetics.yaml, in one convention (as
+    # Tamil and Malayalam). The broad `ipa` and the reading come from
+    # `santali()` in tools/transcribe.py. Flip `untagged` to true only with a
+    # `normalise` list for ʼ, ̚, ʔ and the tie bars and an `agree` guard.
+    name: "Standard Santali; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"ko":
+  dump: "Korean"
+  variety:
+    # Measured on the kaikki.org Korean dump (read 2026-11-26, 57810 headwords):
+    # 50007 sound forms, 49971 of them narrow `[ ]` and 36 broad `/ /`, only 63
+    # with no note and no tag. They are narrow in a convention the course's
+    # broad `ipa` does not use: the unreleased ̚ (10157 forms), the tense mark
+    # ͈ (9960), tie-barred t͡ɕ (16205 forms), the stress mark ˈ (9052), and
+    # allophones such as ʌ̹, a̠ and sʰ. So no Wiktionary form is taken
+    # (untagged: false, no notes, no tags): nothing is imported, and the broad
+    # `ipa` and the reading come from `korean()` in tools/transcribe.py. Flip
+    # `untagged` to true only with a `normalise` list for ̚, ͡, ˈ and the
+    # vowel diacritics and an `agree` guard.
+    name: "Standard (Seoul) Korean; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"sw":
+  dump: "Swahili"
+  variety:
+    # Measured on the kaikki.org Swahili dump (read 2026-11-27, 21723 entries):
+    # 1305 sound forms, 1302 of them broad `/ /` and only 3 narrow `[ ]`
+    # (aali, and baadhi twice with the tag "colloquial"). Wiktionary writes
+    # Swahili phonemically, in a convention the course's broad `ipa` does not
+    # use: the vowels ɑ ɛ ɔ against the deck's a e o, the implosives ɓ ɗ ɠ ʄ
+    # for b d g j, the prenasalised stops ᵐb ⁿd ᵑɡ ⁿdʒ ⁿz, the syllabic nasal
+    # m̩, the labialised consonants Cʷ, the vowel length ː and, in some words,
+    # an aspirated stop. So no Wiktionary form is taken (untagged: false, no
+    # notes, no tags): nothing is imported, and every Swahili card gets its
+    # narrow form from decks/sw/sw-phonetics.yaml, in one convention (as Tamil,
+    # Malayalam and Santali). The broad `ipa` and the reading come from
+    # `swahili_ipa()` in tools/transcribe.py. Flip `untagged` to true only with
+    # a `normalise` list for those differences and an `agree` guard.
+    name: "Standard Swahili; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"it":
+  dump: "Italian"
+  variety:
+    # Measured on the kaikki.org Italian dump (read 2026-11-27, 114,267 sound
+    # forms): 114,215 are broad `/ /` phonemic forms and only 50 are narrow
+    # `[ ]`. Those 50 are regional or connected speech (Rome, central Italy,
+    # Sicily, Tuscan gorgia, prevocalic `non`, `ah` and `bah` as [h]), with
+    # allophones such as d̞ ɾ ʔ ĩ̯ and a length mark, so none of them is the
+    # standard. Their only overlap with the course is a handful of words, and
+    # they disagree with the broad `ipa` on sounds, not on convention. So no
+    # Wiktionary form is taken (untagged: false, no notes, no tags): nothing is
+    # imported, and every Italian card gets its narrow form from
+    # decks/it/it-phonetics.yaml, in one convention (as Tamil, Malayalam,
+    # Swahili and Santali). The broad `ipa` comes from `italian_ipa()` in
+    # tools/transcribe.py. Flip `untagged` to true only with a `normalise`
+    # list and an `agree` guard, and only if Wiktionary gains standard narrow
+    # forms.
+    name: "Standard Italian; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"de":
+  dump: "German"
+  variety:
+    # Measured on 2026-11-28 by the hint pass of tools/transcribe.py: the
+    # unhinted German engine equals Wiktionary's normalised first form on
+    # 79.2% of the single-word card targets, so the engine's broad `ipa` and
+    # Wiktionary's phonemic forms agree on sounds. Wiktionary's German forms
+    # are broad `/ /` (with a few narrow `[ ]` of connected or regional
+    # speech), and none is a standard narrow form worth importing. So no
+    # Wiktionary form is taken (untagged: false, no notes, no tags): nothing
+    # is imported, and every German card gets its narrow form from
+    # decks/de/de-phonetics.yaml, in one convention (as Italian, Swahili and
+    # Santali). The broad `ipa` comes from `german_ipa()` in
+    # tools/transcribe.py. Flip `untagged` to true only with a `normalise`
+    # list and an `agree` guard, and only if Wiktionary gains standard narrow
+    # forms.
+    name: "Standard German; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"ru":
+  dump: "Russian"
+  variety:
+    # Rules only, as German and Italian: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Russian card takes its narrow form from decks/ru/ru-phonetics.yaml
+    # (written, on decks-live), in one convention. The broad `ipa` comes from
+    # `russian_ipa()` in tools/transcribe.py. This entry was not measured against the kaikki
+    # dump: flip `untagged` to true only after such a measurement, with a
+    # `normalise` list and an `agree` guard.
+    name: "Standard Russian; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"el":
+  dump: "Greek"
+  variety:
+    # Rules only, as German and Russian: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Greek card takes its narrow form from decks/el/el-phonetics.yaml
+    # (written, on decks-live), in one convention. The broad `ipa` comes from
+    # `greek_ipa()` in tools/transcribe.py. This entry was not measured
+    # against the kaikki dump: flip `untagged` to true only after such a
+    # measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Modern Greek; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"pl":
+  dump: "Polish"
+  variety:
+    # Rules only, as German, Russian and Greek: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Polish card takes its narrow form from decks/pl/pl-phonetics.yaml
+    # (written, on decks-live), in one convention. The broad `ipa` comes from
+    # `polish_ipa()` in tools/transcribe.py. This entry was not measured
+    # against the kaikki dump: flip `untagged` to true only after such a
+    # measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Polish; no Wiktionary form is taken (rules only)"
+    untagged: false

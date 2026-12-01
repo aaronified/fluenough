@@ -30,6 +30,7 @@ import contextlib
 import io
 from test_validate_b1 import CORE, EXTRA, LANGUAGE, LAYER, B1Case, card, single  # noqa: E402
 import validate_decks as vd  # noqa: E402
+from ogg_opus_testlib import make_opus  # noqa: E402
 
 FILLED = "validate_decks.FILLED_LANGUAGES"
 HOUSE = "zz-9001"      # ఇల్లు (illu), a noun
@@ -410,6 +411,25 @@ class FactsNameCards(Case):
         self.assertTrue(any("icon must be one of" in e
                             for e in self.errors(self.SITUATIONS)))
 
+    def _the_new_icon_keys_are_valid_once_per_file_and_gate_the_file(self) -> None:
+        new = ["hotel", "post", "bank", "greeting", "emergency", "school", "work",
+               "travel"]
+        sheets = [{"id": k, "icon": k, "title": {"en": k.title()}, "phrases": [HOUSE]}
+                  for k in new]
+        self.situations(*sheets)
+        self.assertEqual(self.errors(self.SITUATIONS), [])
+        self.assertEqual(validate_decks.validate(self.p(self.SITUATIONS)).new_fields,
+                         {"situation_icons"})
+        self.assertEqual(validate_decks.CARD_FIELD_MIN_APP["situation_icons"], "0.10.3")
+        self.situations(sheets[0], dict(sheets[0], id="inn"))
+        self.assertTrue(any("icon 'hotel' is on another situation" in e
+                            for e in self.errors(self.SITUATIONS)))
+        # The first six keys need no newer app.
+        old = {"id": "taxi", "icon": "taxi", "title": {"en": "Taxi"}, "phrases": [HOUSE]}
+        self.situations(old)
+        self.assertEqual(validate_decks.validate(self.p(self.SITUATIONS)).new_fields,
+                         set())
+
     def _a_situations_file_is_one_per_language_and_named_so(self) -> None:
         taxi = {"id": "taxi", "icon": "taxi", "title": {"en": "Taxi"}, "phrases": [HOUSE]}
         self.situations(taxi)
@@ -479,6 +499,7 @@ class FactsNameCards(Case):
             self._a_situation_lists_real_cards,
             self._a_situation_has_its_shape,
             self._an_icon_is_one_of_the_six,
+            self._the_new_icon_keys_are_valid_once_per_file_and_gate_the_file,
             self._a_situations_file_is_one_per_language_and_named_so,
             self._a_situations_key_belongs_to_a_situations_file,
             self._a_rank_and_its_source,
@@ -1099,11 +1120,26 @@ class IsoAndIpa(unittest.TestCase):
     def _an_iso_romanisation_file_is_valid(self) -> None:
         self.assertEqual(self.romanisation().errors, [])
 
-    def _iso_15919_is_the_one_standard(self) -> None:
+    def _iso_15919_and_iast_are_the_standards_known(self) -> None:
         text = ROMANISATION.format(typed=TYPED).replace(
-            '"ISO 15919"', '"IAST"')
+            '"ISO 15919"', '"Hunterian"')
         self.assertRejected(self.write("hi-romanisation.yaml", text),
-                            "the one standard known is 'ISO 15919'")
+                            "the standards known are 'ISO 15919' and 'IAST'")
+
+    def _iast_adds_the_anusvara_dot_m_and_the_vocalic_long_letters(self) -> None:
+        # Sanskrit's readings are IAST (ṃ ṝ), which ISO 15919 files refuse.
+        reading = "saṃskṛtam pitṝṇām"
+        self.romanisation()
+        self.assertRejected(
+            self.write("hi-en-probe.yaml", vocab(reading, "sɐ̃skr̩t̪ɐm")),
+            "lowercase ISO 15919 letters")
+        iast = ROMANISATION.format(typed=TYPED).replace('"ISO 15919"', '"IAST"')
+        self.assertEqual(self.write("hi-romanisation.yaml", iast).errors, [])
+        self.assertEqual(
+            self.write("hi-en-probe.yaml", vocab(reading, "sɐ̃skr̩t̪ɐm")).errors, [])
+        self.assertRejected(
+            self.write("hi-en-probe.yaml", vocab("Saṃskṛtam", "sɐ̃skr̩t̪ɐm")),
+            "lowercase IAST letters")
 
     def _typed_needs_the_standard(self) -> None:
         text = ROMANISATION.format(typed=TYPED).replace(
@@ -1173,7 +1209,8 @@ class IsoAndIpa(unittest.TestCase):
     def test_readings_are_based_on_iso_15919(self) -> None:
         cases = (
             self._an_iso_romanisation_file_is_valid,
-            self._iso_15919_is_the_one_standard,
+            self._iso_15919_and_iast_are_the_standards_known,
+            self._iast_adds_the_anusvara_dot_m_and_the_vocalic_long_letters,
             self._typed_needs_the_standard,
             self._typed_pairs_are_iso_letters_and_how_they_are_typed,
             self._with_the_standard_readings_are_iso_letters,
@@ -1213,7 +1250,7 @@ class CaseMedia(B1Case):
     def file(self, rel: str) -> None:
         path = self.dir / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(b"OggS")
+        path.write_bytes(make_opus(0.5, 24))
 
 
 class Audio(CaseMedia):
@@ -1275,10 +1312,13 @@ class Audio(CaseMedia):
             with self.subTest(licence=licence):
                 self.core(HOUSE_MEDIA, audio=f"decks/zz/audio/{HOUSE_MEDIA}.opus",
                           audio_credit=dict(CREDIT, license=licence))
+                said = ("; NonCommercial (NC) and NoDerivatives (ND) licences are never "
+                        "allowed" if "NC" in licence else "")
                 self.assertEqual([e for e in self.errors(CORE) if "cannot ship" in e],
                                  [f"card {HOUSE_MEDIA}: audio_credit.license {licence!r} cannot "
                                   f"ship in a CC BY-SA 4.0 deck: CC0-1.0, public-domain, "
-                                  f"or CC-BY or CC-BY-SA 2.0 to 4.0, such as CC-BY-SA-4.0"])
+                                  f"or CC-BY or CC-BY-SA 2.0 to 4.0, such as CC-BY-SA-4.0"
+                                  f"{said}"])
 
     def _a_credit_only_with_a_shipped_file(self) -> None:
         self.core(HOUSE_MEDIA, audio="https://example.org/house.ogg", audio_credit=CREDIT)

@@ -32,7 +32,7 @@ SECRET = "SECRET SUGGESTION TEXT"
 
 
 class FakeGit:
-    """`main` is a folder; a branch is a copy of it, kept when pushed."""
+    """`decks-live` is a folder (called main here); a branch is a copy of it, kept when pushed."""
 
     def __init__(self, tmp: Path) -> None:
         self.tmp = tmp
@@ -263,7 +263,7 @@ class ReadingReviews(unittest.TestCase):
         self.addCleanup(shutil.rmtree, tmp, True)
         git = rb.LocalGit(tmp, "ghs_SECRETTOKEN", tmp / "work")
         with self.assertRaises(RuntimeError) as caught:
-            git._git("fetch", "origin", "main", auth=True)
+            git._git("fetch", "origin", "decks-live", auth=True)
         self.assertNotIn("SECRETTOKEN", str(caught.exception))
         self.assertNotIn("basic", str(caught.exception))
         self.assertEqual(str(caught.exception), "git fetch failed (128)")
@@ -288,7 +288,7 @@ class ReadingReviews(unittest.TestCase):
 
 
 class Checks(unittest.TestCase):
-    """Only the checks `main` requires gate a merge."""
+    """Only the checks `decks-live` requires gate a merge."""
 
     @staticmethod
     def run_(name: str, status: str = "completed", conclusion: str | None = "success") -> dict:
@@ -303,9 +303,9 @@ class Checks(unittest.TestCase):
                          "passed")
         self.assertEqual(rb.required_state([]), "missing")
         self.assertEqual(rb.required_state([self.run_("Other")]), "missing")
-        self.assertEqual(rb.required_state(ok[:2]), "pending")
+        self.assertEqual(rb.required_state(ok[:1]), "pending")
         self.assertEqual(rb.required_state(
-            ok[:2] + [self.run_(rb.REQUIRED_CHECKS[2], "queued", None)]), "pending")
+            ok[:1] + [self.run_(rb.REQUIRED_CHECKS[1], "queued", None)]), "pending")
         self.assertEqual(rb.required_state(
             ok[:1] + [self.run_(rb.REQUIRED_CHECKS[1], conclusion="failure")]), "failed")
 
@@ -343,19 +343,31 @@ class Checks(unittest.TestCase):
         self.assertEqual(gh.merge({"number": 3}, "moved"), "merged")
         self.assertEqual(calls[-1][2]["sha"], "moved")
 
-    def _the_variable_or_one(self) -> None:
-        for raw, wanted in (("", 1), ("abc", 1), ("0", 1), ("-2", 1), ("1.5", 1),
-                            ("2", 2), (" 3 ", 3)):
+    def _the_quorum_less_the_proposer(self) -> None:
+        # The old variable no longer decides (ADR-0058): absent, empty,
+        # junk or a number, the answer is the quorum less one.
+        wanted = rb.REVIEW_QUORUM - 1
+        for raw in ("", "abc", "0", "-2", "1.5", "2", " 3 "):
             with self.subTest(raw=raw):
-                self.assertEqual(rb.agreements_needed({rb.THRESHOLD: raw}), wanted)
-        self.assertEqual(rb.agreements_needed({}), 1)
+                with contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(
+                        rb.agreements_needed({rb.THRESHOLD: raw}), wanted)
+        self.assertEqual(rb.agreements_needed({}), wanted)
+
+    def _a_stale_setting_is_said_so(self) -> None:
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            rb.agreements_needed({rb.THRESHOLD: "3"})
+            rb.agreements_needed({})
+        self.assertEqual(err.getvalue().count("is ignored"), 1)
 
     def test_the_required_checks_are_cis_jobs(self) -> None:
         cases = (
             self._the_required_checks_and_only_those,
             self._they_are_the_jobs_of_ci,
             self._rest_reads_the_latest_runs_and_merges_at_the_checked_head,
-            self._the_variable_or_one,
+            self._the_quorum_less_the_proposer,
+            self._a_stale_setting_is_said_so,
         )
         for case in cases:
             with self.subTest(case.__name__.lstrip("_")):
@@ -504,6 +516,10 @@ class Agreement(Base):
         body = self.github.prs[0]["body"]
         self.assertIn(f"Proposed by {ALICE}", body)
         self.assertIn(f"Accepted by {BOB}", body)
+        # The hidden record revocation reads (ADR-0058, W8).
+        record = rb.parse_applied(body)
+        self.assertEqual((record["id"], record["by"], record["accepted"], record["exact"]),
+                         (win.id, ALICE, [BOB], True))
         self.assertIn(f"`{rival.id}` by {BOB}", body)
         self.assertEqual(self.github.prs[0]["head"]["ref"], rb.apply_branch(win))
         self.assertEqual(rb.apply_branch(win), f"review-bot/apply/{win.id}-2026-10-09")
@@ -868,7 +884,10 @@ class Mails(Base):
             mail_to_issues.run(ENV, imap, lambda issue: None)
         self.assertIn("GitHub App is not set up", out.getvalue())
         self.assertEqual(imap.proposed, [])
-        self.assertEqual(len(imap.searches), 1)
+        # The filing's searches, and the count of mails left for the bot.
+        self.assertEqual(len(imap.searches),
+                         len(mail_to_issues.SEARCH_TERMS) + 1)
+        self.assertIn("No review bot: 1 review mail(s)", out.getvalue())
 
     def _a_failing_bot_does_not_stop_the_run(self) -> None:
         class Broken(rb.Bot):

@@ -307,10 +307,11 @@ cards:
     tags: ["adv", "quantities"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kira", base: "kira-kira" }
     examples:
-      - { target: "Harganya kira-kira dua ribu.", ipa: "ˈharɡaɲa ˈkira ˈkira ˈdua ˈribu", bases: [{ word: "Harganya", base: "harga" }, { word: "kira-kira", base: "kira-kira" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }] }
-      - { target: "Kira-kira dua puluh orang di sini.", ipa: "ˈkira ˈkira ˈdua ˈpuluh ˈoraŋ di ˈsini", bases: [{ word: "Kira-kira", base: "kira-kira" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }, { word: "orang", base: "orang" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Harganya kira-kira dua ribu.", ipa: "ˈharɡaɲa ˈkira ˈkira ˈdua ˈribu", bases: [{ word: "Harganya", base: "harga" }, { word: "kira", base: "kira-kira" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }] }
+      - { target: "Kira-kira dua puluh orang di sini.", ipa: "ˈkira ˈkira ˈdua ˈpuluh ˈoraŋ di ˈsini", bases: [{ word: "Kira", base: "kira-kira" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }, { word: "orang", base: "orang" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
   - id: "id-1821"
     target: "mayoritas"
     ipa: "majoˈritas"

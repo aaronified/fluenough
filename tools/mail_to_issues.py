@@ -65,6 +65,18 @@ which stays in the inbox for the next run: filing it unchecked would leave
 it unlabelled, and filed again on the next run. No address and no
 record's body is ever printed: the job's log is public, so it says counts only.
 
+Signed reviewer keys (ADR-0058, W7; `tools/reviewer_binding.py`): a keyed
+reviewer's review files carry the key as `reviewer_key`, a secret proof.
+Once the sender check has passed, the first mail with a good key binds the
+key id to its rater code, in a private record in the Gmail label
+`fluenough/keys` (never in an issue, a PR or a deck: a public tier would
+make Verified codes easy to pick out). A mail with a key that is forged,
+revoked (`assets/reviewer/denylist.txt`), bound to another code, or used too
+often is marked "held for the owner" and never proposed; the issue says only
+that, never why. The key is taken out of the files whatever comes of it and
+is never logged. While no real public key is committed
+(`assets/reviewer/public_keys.json`), keys are ignored.
+
 A review's issue also counts the changes it suggests, those to base words
 by kind (added, changed, removed; #476), and the proposals it accepts and
 rejects, and names each rejected proposal by id and card,
@@ -91,6 +103,12 @@ becomes a PR of proposals, and the mail gets the Gmail label
 agreed on `main` are applied. A mail with no single good code, or from
 another sender, is labelled and left to the owner. The bot needs PyYAML;
 filing does not.
+
+The issue of a review or questions mail ends with a hidden line naming the
+mail's key (`<!-- fluenough-mail: KEY -->`, the key the bot's branches
+carry). After the proposals, `tools/close_review_issues.py` closes each such
+issue, as completed, once all of its mail's PRs are merged or closed (owner,
+2026-11-26); a mail left to the owner is never closed.
 
 Environment:
     FEEDBACK_GMAIL_ADDRESS, FEEDBACK_GMAIL_APP_PASSWORD  the inbox. Without
@@ -121,6 +139,10 @@ from typing import Callable
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from rater_codes import CROCKFORD, check_symbol, rater_code  # noqa: E402,F401
+import close_review_issues  # noqa: E402
+import reviewer_binding  # noqa: E402
+import reviewer_keys  # noqa: E402
+import review_quorum  # noqa: E402
 
 PREFIX = "[Fluenough]"
 FILED = "fluenough-filed"
@@ -130,6 +152,7 @@ FROM_APP = "from-app"
 KINDS = {
     "Bug": "bug",
     "Feedback": "feedback",
+    "Content": "content",
     "Feature": "feedback",
     "Suggestion": "feedback",
 }
@@ -162,6 +185,10 @@ LANGUAGE = re.compile(r"^[a-z]{2,3}$")
 RATERS = "fluenough/raters"
 SENDER_DIFFERS = "sender does not match"
 SENDER_UNCHECKED = "sender not checked"
+# A review whose reviewer key (ADR-0058, W7) or its binding needs the owner:
+# the mark says only that. Why is never public: a public reason would show
+# which rater codes carry a key.
+HELD = "held for the owner"
 # Gmail ignores dots in an address's local part and anything from `+`.
 GMAIL = ("gmail.com", "googlemail.com")
 # The review bot (ADR-0038): the label a review mail gets once its
@@ -178,6 +205,17 @@ QUESTIONS = "questions"
 ANSWERED = "fluenough-answered"
 QUESTIONS_SUBJECT = re.compile(
     r"^\[Fluenough questions\]\s*([^\s(]+)?\s*(?:\(([^)]*)\))?", re.I)
+# The Gmail searches that find report mails, one term each and unioned by
+# [find_mail]: the subject the app writes, or the review or questions files'
+# names, in case the subject was deleted. Plain terms, not a `{a b c}` group,
+# so that one search Gmail reads oddly cannot hide every mail.
+SEARCH_TERMS = ("subject:Fluenough", "filename:fluenough-review",
+                "filename:fluenough-questions")
+# Where a report mail may be besides the inbox, for the log's counts only.
+OUTSIDE_INBOX = (("All Mail", "[Gmail]/All Mail",
+                  "-in:inbox -in:spam -in:trash -in:sent -in:drafts"),
+                 ("Spam", "[Gmail]/Spam", ""))
+SETUP_PAGE = "wiki/Review-Bot-Setup.md"
 REVIEW_FOOTER = ("<sub>Opened by the mail workflow. The reviews stay "
                  "in the mail: no suggestion text, no mail address.</sub>")
 
@@ -208,8 +246,10 @@ def scrub(text: str) -> str:
             break
     while lines and (not lines[-1].strip() or ADVERT_LINE.match(lines[-1])):
         lines.pop()
-    return "\n".join(
-        ADDRESS.sub(ADDRESS_REMOVED, line) for line in lines).strip()
+    # A reviewer key is a secret (ADR-0058, W7): one that strays into a text
+    # that will be public is cut out like an address.
+    return reviewer_keys.strip_keys("\n".join(
+        ADDRESS.sub(ADDRESS_REMOVED, line) for line in lines).strip())
 
 
 def subject_of(message: email.message.Message) -> str:
@@ -448,6 +488,9 @@ def review_issue_from(
     if SENDER_DIFFERS in marks:
         body.append("**Sender does not match:** this code's first review "
                     "came from another mail address. The owner decides.")
+    if HELD in marks:
+        body.append("**Held for the owner:** nothing is proposed from this "
+                    "review until the owner has looked at the mail.")
     if SENDER_UNCHECKED in marks:
         body.append("**Sender not checked:** the rater records in the "
                     "Fluenough Gmail could not be read or written, or the "
@@ -707,6 +750,27 @@ def mail_key(message: email.message.Message) -> str:
     return hashlib.sha256(raw).hexdigest()[:12]
 
 
+def make_gate(imap: imaplib.IMAP4) -> "reviewer_binding.KeyGate | None":
+    """The gate for signed reviewer keys (ADR-0058, W7), or None while the
+    owner has committed no real public key (`assets/reviewer/`): then keys
+    are ignored and stripped. The private bindings are records in the Gmail
+    label `fluenough/keys`; when that cannot be read, keys are ignored too,
+    never half honoured. The log says counts only."""
+    keyring = reviewer_keys.load_keyring()
+    if not keyring.enabled:
+        print("::notice::No reviewer public key is committed "
+              "(assets/reviewer/public_keys.json): reviewer keys are off.")
+        return None
+    bindings = reviewer_binding.GmailBindings(imap)
+    bindings.load()
+    if not bindings.ready:
+        print(f"::warning::The key bindings ({reviewer_binding.KEYS}) could "
+              f"not be read: reviewer keys are ignored this run.")
+    else:
+        print(f"Read {len(bindings.bound)} key binding(s).")
+    return reviewer_binding.KeyGate(keyring, bindings)
+
+
 def make_bot(env: dict[str, str]):
     """The review bot, or None when its App is not set up."""
     token = env.get("FLUENOUGH_BOT_TOKEN", "")
@@ -726,14 +790,44 @@ def make_bot(env: dict[str, str]):
         review_bot.agreements_needed(env))
 
 
-def propose_mails(imap: imaplib.IMAP4, raters: Raters, bot) -> dict[str, int]:
+def make_closer(env: dict[str, str]):
+    """What closes the issues of finished review mails, with the workflow's
+    own token, or None without one."""
+    token, repo = env.get("GITHUB_TOKEN", ""), env.get("GITHUB_REPOSITORY", "")
+    if not token or not repo:
+        return None
+    return close_review_issues.RestIssues(repo, token)
+
+
+def key_held(gate: "reviewer_binding.KeyGate | None", files: list[dict],
+             code: str, mail: str, count: bool = True) -> bool:
+    """Whether the reviewer key in [files] holds the mail for the owner. The
+    key is taken out of [files] in every case, with no [gate] too."""
+    if gate is None:
+        reviewer_binding.KeyGate.proof_of(files)
+        return False
+    return gate.check(files, code, mail, count).status == reviewer_binding.HELD
+
+
+def propose_mails(imap: imaplib.IMAP4, raters: Raters, bot,
+                  gate: "reviewer_binding.KeyGate | None" = None,
+                  outcomes: dict[str, dict[str, str]] | None = None
+                  ) -> dict[str, int]:
     """Makes the proposals of every review mail filed and not yet proposed,
     each through a PR of its own (ADR-0038). A mail is labelled
     [PROPOSED] once its PR is merged, or closed, or there was nothing to
     propose; until then it is tried again each run. A mail whose files
     carry no single good code, or whose sender does not match, is left to
     the owner: labelled, and not proposed. One whose sender could not be
-    checked waits for the next run."""
+    checked waits for the next run.
+
+    The reviewer key a mail carries (ADR-0058, W7) is checked by [gate], and
+    taken out of the files whatever comes of it; a mail held for its key is
+    left to the owner. It is not counted again here: its use was counted when
+    it was filed.
+
+    Each mail's outcome is also recorded in [outcomes], by mail key, for
+    [close_review_issues] to close its issue."""
     import review_bot
     counts: dict[str, int] = {}
     _, found = imap.search(
@@ -757,6 +851,8 @@ def propose_mails(imap: imaplib.IMAP4, raters: Raters, bot) -> dict[str, int]:
                 outcome = "waiting for the sender check"
             elif mark == SENDER_DIFFERS:
                 outcome = "left to the owner"
+            elif key_held(gate, files, codes[0], mail_key(message), False):
+                outcome = "left to the owner"
             else:
                 review = review_bot.read_review(files, codes[0])
                 try:
@@ -768,16 +864,21 @@ def propose_mails(imap: imaplib.IMAP4, raters: Raters, bot) -> dict[str, int]:
         if outcome in ("merged", "closed", "nothing", "invalid",
                        "left to the owner"):
             imap.store(number, "+X-GM-LABELS", PROPOSED)
+        if outcomes is not None:
+            outcomes.setdefault(mail_key(message), {})["review"] = outcome
         counts[outcome] = counts.get(outcome, 0) + 1
     return counts
 
 
-def answer_mails(imap: imaplib.IMAP4, raters: Raters, bot) -> dict[str, int]:
+def answer_mails(imap: imaplib.IMAP4, raters: Raters, bot,
+                 outcomes: dict[str, dict[str, str]] | None = None
+                 ) -> dict[str, int]:
     """Counts the answers of every daily-questions mail filed and not yet
     counted, each through a PR of its own (#519), as [propose_mails] does for
     reviews: the mail is labelled [ANSWERED] once its PR is merged or closed,
     or there was nothing to count, and a mail from another sender, or with no
-    single good code, is left to the owner."""
+    single good code, is left to the owner. Outcomes go in [outcomes], as
+    [propose_mails] does."""
     import question_answers
     counts: dict[str, int] = {}
     _, found = imap.search(
@@ -811,6 +912,8 @@ def answer_mails(imap: imaplib.IMAP4, raters: Raters, bot) -> dict[str, int]:
         if outcome in ("merged", "closed", "nothing", "invalid",
                        "left to the owner"):
             imap.store(number, "+X-GM-LABELS", ANSWERED)
+        if outcomes is not None:
+            outcomes.setdefault(mail_key(message), {})["questions"] = outcome
         counts[outcome] = counts.get(outcome, 0) + 1
     return counts
 
@@ -818,21 +921,27 @@ def answer_mails(imap: imaplib.IMAP4, raters: Raters, bot) -> dict[str, int]:
 def run(env: dict[str, str],
         connect: Callable[[str], imaplib.IMAP4] = imaplib.IMAP4_SSL,
         file_issue: Callable[[dict], None] | None = None,
-        bot=None) -> int:
+        bot=None, closer=None) -> int:
     """Files every bug report, feedback and review mail not filed yet, and
     leaves support mails as they are. With the review bot, then makes the
     proposals of review mails, and applies the proposals agreed on `main`.
-    Returns how many mails were filed."""
+    Then closes the issue of each review mail whose PRs are all merged or
+    closed ([close_review_issues]), with [closer], made from [env] only when
+    the bot is too. Returns how many mails were filed."""
     if bot is None:
         bot = make_bot(env)
+        if closer is None and bot is not None:
+            closer = make_closer(env)
     if bot is None:
         print("::notice::The review bot's GitHub App is not set up "
               "(FLUENOUGH_BOT_APP_ID, FLUENOUGH_BOT_PRIVATE_KEY): review "
-              "mails wait to become proposals, and nothing is merged.")
+              "mails are filed as issues and wait to become proposals, and "
+              f"nothing is merged. Owner steps: {SETUP_PAGE}.")
     else:
         print(f"Review bot: {bot.threshold} other reviewer(s) must accept a "
               f"proposal.")
-    filed = file_mails(env, connect, file_issue, bot)
+    outcomes: dict[str, dict[str, str]] = {}
+    filed = file_mails(env, connect, file_issue, bot, outcomes)
     if bot is not None:
         try:
             counts = bot.sweep()
@@ -849,13 +958,65 @@ def run(env: dict[str, str],
         except Exception as error:  # noqa: BLE001 - logged, next run retries
             print(f"::warning::The flag sweep failed: "
                   f"{type(error).__name__}: {error}")
+    if closer is not None:
+        try:
+            counts = close_review_issues.close_settled(closer, outcomes)
+            print(f"Review issues: {counts['closed']} closed, "
+                  f"{counts['waiting']} waiting for their PRs, "
+                  f"{counts['owner']} left to the owner.")
+        except Exception as error:  # noqa: BLE001 - logged, next run retries
+            print(f"::warning::Closing the review issues failed: "
+                  f"{type(error).__name__}: {error}")
     return filed
+
+
+def find_mail(imap: imaplib.IMAP4, filed: bool = False,
+              extra: str = "") -> list[bytes]:
+    """The numbers, in the selected mailbox, of the report mails not filed
+    yet (or, with [filed], those already filed), found by each of
+    [SEARCH_TERMS] and joined without repeats. [extra] narrows the Gmail
+    search further."""
+    numbers: dict[bytes, None] = {}
+    label = f"label:{FILED}" if filed else f"-label:{FILED}"
+    for term in SEARCH_TERMS:
+        query = " ".join(part for part in (term, label, extra) if part)
+        _, found = imap.search(None, "X-GM-RAW", f'"{query}"')
+        for number in (found[0] or b"").split():
+            numbers[number] = None
+    return sorted(numbers, key=int)
+
+
+def waiting_reviews(imap: imaplib.IMAP4) -> int:
+    """How many review mails in the selected mailbox are filed and not yet
+    proposed: those a review bot, once set up, will take up."""
+    _, found = imap.search(
+        None, "X-GM-RAW",
+        f'"filename:fluenough-review label:{FILED} -label:{PROPOSED}"')
+    return len((found[0] or b"").split())
+
+
+def count_outside_inbox(imap: imaplib.IMAP4) -> dict[str, int]:
+    """How many report mails not filed yet sit outside the inbox, by place:
+    in All Mail (archived by a Gmail filter) or in Spam. A name that cannot
+    be selected is left out. Counts only, and the tool files nothing from
+    there. Run last: it changes the selected mailbox."""
+    counts: dict[str, int] = {}
+    for name, box, extra in OUTSIDE_INBOX:
+        try:
+            status, _ = imap.select(f'"{box}"', readonly=True)
+            if status != "OK":
+                continue
+            counts[name] = len(find_mail(imap, extra=extra))
+        except (imaplib.IMAP4.error, OSError):
+            continue
+    return counts
 
 
 def file_mails(env: dict[str, str],
                connect: Callable[[str], imaplib.IMAP4],
                file_issue: Callable[[dict], None] | None,
-               bot) -> int:
+               bot,
+               outcomes: dict[str, dict[str, str]] | None = None) -> int:
     address = env.get("FEEDBACK_GMAIL_ADDRESS", "")
     password = env.get("FEEDBACK_GMAIL_APP_PASSWORD", "")
     if not address or not password:
@@ -872,49 +1033,92 @@ def file_mails(env: dict[str, str],
         # inbox's message numbers.
         raters = Raters(imap)
         raters.load()
+        gate = make_gate(imap)
+        if bot is not None:
+            # Revoked codes count for nothing, and with the bindings unreadable
+            # nothing is applied (ADR-0058, W8).
+            bot.set_revoked(gate.revoked() if gate is not None else frozenset())
         if raters.known is None:
             print(f"::warning::The rater records ({RATERS}) could not be "
                   f"read; review mails are filed as {SENDER_UNCHECKED!r}.")
         else:
             print(f"Read {raters.records} rater record(s), "
                   f"{raters.passed_over} passed over.")
-        imap.select("INBOX")
+        status, selected = imap.select("INBOX")
         # Gmail's own search, so that filed mail is left out by its label.
         # A review mail is found by its files too, in case its subject was
         # deleted.
-        _, found = imap.search(
-            None, "X-GM-RAW",
-            f'"{{subject:Fluenough filename:fluenough-review '
-            f'filename:fluenough-questions}} -label:{FILED}"')
-        filed = 0
-        for number in (found[0] or b"").split():
+        numbers = find_mail(imap)
+        try:
+            in_inbox = int((selected[0] or b"0").split()[0])
+        except (ValueError, IndexError, AttributeError):
+            in_inbox = 0
+        print(f"Inbox {status}: {in_inbox} mail(s), {len(numbers)} Fluenough "
+              f"mail(s) not filed yet.")
+        filed = skipped = 0
+        for number in numbers:
             _, data = imap.fetch(number, "(BODY.PEEK[])")
             raw = next(part[1] for part in data if isinstance(part, tuple))
             message = email.message_from_bytes(raw, policy=email.policy.default)
             sender = sender_of(message)
-            def check(code: str, sender: str = sender) -> str | None:
-                return raters.check(code, sender)
+            def check(code: str, sender: str = sender,
+                      message: email.message.Message = message) -> str | None:
+                mark = raters.check(code, sender)
+                if mark:
+                    return mark
+                # The sender passed: only now may a key bind to the code.
+                if key_held(gate, review_files(message), code,
+                            mail_key(message)):
+                    return HELD
+                return None
             issue = (review_issue_from(message, check)
                      or questions_issue_from(message, check)
                      or issue_from(message))
             if issue is None:
+                skipped += 1
                 continue
+            if (issue.get("labels") or [""])[0] in close_review_issues.LABELS:
+                # Ties the issue to its mail, for closing it once the mail's
+                # PRs are done; hidden, and no more than a branch name says.
+                issue = {**issue, "body": issue["body"] + "\n\n"
+                         + close_review_issues.marker(mail_key(message))}
             file_issue(issue)
             imap.store(number, "+X-GM-LABELS", FILED)
+            if gate is not None and gate.held(mail_key(message)):
+                # Left to the owner: the proposals never take it up.
+                imap.store(number, "+X-GM-LABELS", PROPOSED)
             filed += 1
-        print(f"Filed {filed} report(s).")
+        print(f"Filed {filed} report(s); {skipped} left alone (support mail, "
+              f"or a subject that is not a report's).")
         print(f"Review senders: {raters.tied} tied, {raters.matched} "
               f"matched, {raters.differed} did not match, "
               f"{raters.unchecked} not checked.")
+        if gate is not None:
+            print("Reviewer keys: " + (", ".join(
+                f"{n} {what}" for what, n in sorted(gate.counts.items()))
+                or "none seen") + ".")
+            review_quorum.set_tiers(gate.tiers())
+        if bot is None:
+            waiting = waiting_reviews(imap)
+            print(f"::notice::No review bot: {waiting} review mail(s) filed "
+                  f"as issues are left for the bot, nothing is proposed. "
+                  f"Owner steps: {SETUP_PAGE}.")
         if bot is not None:
-            counts = propose_mails(imap, raters, bot)
+            counts = propose_mails(imap, raters, bot, gate, outcomes)
             print("Review mails proposed: " + (", ".join(
                 f"{n} {outcome}" for outcome, n in sorted(counts.items()))
                 or "none waiting") + ".")
-            counts = answer_mails(imap, raters, bot)
+            counts = answer_mails(imap, raters, bot, outcomes)
             print("Question mails counted: " + (", ".join(
                 f"{n} {outcome}" for outcome, n in sorted(counts.items()))
                 or "none waiting") + ".")
+        outside = count_outside_inbox(imap)
+        if any(outside.values()):
+            print("::warning::Report mails not filed yet are outside the "
+                  "inbox: " + ", ".join(
+                      f"{n} in {where}" for where, n in outside.items() if n)
+                  + ". A Gmail filter may skip the inbox, or Spam took them; "
+                  "the tool files only from the inbox.")
         return filed
     finally:
         imap.logout()

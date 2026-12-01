@@ -19,6 +19,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import yaml
+
 REPO = Path(__file__).resolve().parent.parent
 
 
@@ -38,8 +40,9 @@ class DeckIndex(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp, True)
         (self.tmp / "tools").mkdir()
-        for name in ("validate_decks.py", "deck_index.py", "rater_codes.py",
-                     "offensive_alikes.py", "pick_warning.py"):
+        for name in ("validate_decks.py", "script_coverage.py", "deck_index.py", "rater_codes.py",
+                     "offensive_alikes.py", "pick_warning.py", "review_facets.py",
+                     "review_quorum.py"):
             shutil.copy(TOOLS / name, self.tmp / "tools" / name)
         shutil.copytree(REPO / "assets" / "pictures", self.tmp / "assets" / "pictures")
         (self.tmp / "assets" / "languages.yaml").write_text(
@@ -207,6 +210,17 @@ class DeckIndex(unittest.TestCase):
         text = (self.tmp / "decks" / "index.json").read_text(encoding="utf-8")
         self.assertIn('\n      "fonts": [\n        {"family": "Noto Sans Devanagari"',
                       text)
+        # The Latin font is every language's companion, listed once (owner,
+        # 2026-11-16), and a script that shares a font lists that font.
+        self.add_font("latin", "NotoSansLatin.ttf", b"lat")
+        es = self.language(self.index(), "es")
+        self.assertEqual([f["script"] for f in es["fonts"]],
+                         ["latin", "devanagari", "perso_arabic"])
+        self.spanish_in_scripts('"shahmukhi"')
+        es = self.language(self.index(), "es")
+        # (the deck's own language block, Latin, comes first)
+        self.assertEqual([f["script"] for f in es["fonts"]],
+                         ["latin", "perso_arabic"])
 
 
     def _the_resources_file_is_listed_apart_from_files(self) -> None:
@@ -332,8 +346,15 @@ class DeckIndex(unittest.TestCase):
     def _one_file_to_a_line(self) -> None:
         self.index()
         text = (self.tmp / "decks" / "index.json").read_text(encoding="utf-8")
-        lines = [line for line in text.splitlines() if '"sha256"' in line]
+        # A language's files are indented under it; the shared files
+        # (decks/themes.yaml) have a line of their own, one level up.
+        lines = [line for line in text.splitlines()
+                 if '"sha256"' in line and line.startswith("        ")]
         self.assertEqual(len(lines), 2)
+        shared = [line for line in text.splitlines()
+                  if '"sha256"' in line and line.startswith("    {")]
+        self.assertEqual(len(shared), 1)
+        self.assertIn("decks/themes.yaml", shared[0])
 
     def _check_says_whether_it_is_current(self) -> None:
         self.assertEqual(self.run_tool("--check").returncode, 1)
@@ -532,6 +553,34 @@ class DeckIndex(unittest.TestCase):
                     fresh.doCleanups()
 
 
+    # Deck-owned data (owner, 2026-11-11): the shared files are listed apart.
+
+    def test_the_shared_themes_file_is_listed_apart_from_the_languages(self) -> None:
+        index = self.index()
+        data = (self.tmp / "decks" / "themes.yaml").read_bytes()
+        self.assertEqual(index["bundled"], ["decks/themes.yaml"])
+        self.assertEqual(len(index["shared"]), 1)
+        themes = index["shared"][0]
+        self.assertEqual(themes["path"], "decks/themes.yaml")
+        self.assertEqual(themes["size"], len(data))
+        self.assertEqual(themes["sha256"], hashlib.sha256(data).hexdigest())
+        self.assertEqual(themes["kind"], "themes")
+        self.assertEqual(themes["schema"], 1)
+        self.assertNotIn("min_app", themes)
+        for language in index["languages"]:
+            self.assertNotIn("decks/themes.yaml", [f["path"] for f in language["files"]])
+        text = (self.tmp / "decks" / "index.json").read_text(encoding="utf-8")
+        line = next(l for l in text.splitlines() if "decks/themes.yaml" in l and "sha256" in l)
+        self.assertIn('"kind": "themes"', line)
+
+    def test_a_shared_file_can_be_given_a_min_app(self) -> None:
+        self.min_app({"files": {"decks/themes.yaml": "0.9.0"}})
+        self.assertEqual(self.index()["shared"][0]["min_app"], "0.9.0")
+
+    def test_without_a_themes_file_there_is_no_shared_key(self) -> None:
+        (self.tmp / "decks" / "themes.yaml").unlink()
+        self.assertNotIn("shared", self.index())
+
     # min_app (ADR-0052): the oldest app that can read a language or a file.
 
     def min_app(self, data: object) -> None:
@@ -708,15 +757,27 @@ class ScriptFonts(unittest.TestCase):
         for script in ("han_simplified", "han_traditional", "han", "kana"):
             self.assertIn(script, self.fonts)
 
+    # The fonts added after decks/ froze on main (2026-11-06): they live on
+    # decks-live only (decks/fonts/<script>/, checked by its own CI), so
+    # main's frozen folder does not hold them.
+    ON_DECKS_LIVE_ONLY = {"thai", "meitei_mayek", "brahmi", "latin", "cyrillic",
+                          "greek", "sitelen_pona", "signwriting"}
+
     def test_each_font_is_in_its_scripts_folder_with_its_licence(self) -> None:
         for script, (_family, name) in self.fonts.items():
+            if script in self.ON_DECKS_LIVE_ONLY:
+                continue
             folder = REPO / "decks" / "fonts" / script
             with self.subTest(script):
                 self.assertTrue((folder / name).is_file())
                 self.assertTrue((folder / "OFL.txt").is_file())
 
     def test_each_font_has_a_sample_for_the_font_check(self) -> None:
+        # The content fonts are never asked about: no sample.
         for script in self.fonts:
+            if script in ("latin", "cyrillic", "greek"):
+                self.assertNotIn(f"  '{script}': ScriptSample(", self.dart)
+                continue
             with self.subTest(script):
                 self.assertIn(f"  '{script}': ScriptSample(", self.dart)
 
@@ -756,8 +817,10 @@ class HiddenLanguages(unittest.TestCase):
     as awa bgc bho bn brx de doi en eo es fr gbm gom gu hi hne isv ja
     jbo kfy kha kn ko kok ks lus mag mai ml mni mr ne or pa raj sa sat
     sd ta tcy te tok zh
-    ipa qbe
+    ipa qbe qmo
     ang ar arc ca egy el enm eu fi fil ga gmy grc ha hbs he hu ine it la ms nb
+    af fa id nl ps uk
+    ase ins
     pl pli pt qap qgh qgk qu ru so sux sv sw th tr vi vsn yi yue
     """.split())
 
@@ -772,8 +835,319 @@ class HiddenLanguages(unittest.TestCase):
 
     def test_every_language_with_decks_is_shipped_or_hidden(self) -> None:
         dirs = {p.name for p in (REPO / "decks").iterdir()
-                if p.is_dir() and p.name != "fonts"}
+                if p.is_dir() and p.name not in ("fonts", "creators", "recommendations")}
         self.assertEqual(dirs - self.SHIPPED - self.hidden, set())
+
+
+KINDS_FIXTURE = REPO / "test" / "fixtures" / "deck-kinds" / "decks"
+
+
+class DeckKindsIndex(unittest.TestCase):
+    """The index of the deck kinds (wiki/Plan-Deck-Kinds-And-Topics.md, D9):
+    `shelves`, `topics`, the `shared` patterns, `shared_media` and the
+    automatic `min_app`, over test/fixtures/deck-kinds."""
+
+    def setUp(self) -> None:
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        (self.tmp / "tools").mkdir()
+        for name in ("validate_decks.py", "script_coverage.py", "deck_index.py", "rater_codes.py",
+                     "offensive_alikes.py", "pick_warning.py", "review_facets.py",
+                     "review_quorum.py"):
+            shutil.copy(TOOLS / name, self.tmp / "tools" / name)
+        (self.tmp / "assets").mkdir()
+        (self.tmp / "assets" / "languages.yaml").write_text(
+            'schema: 1\nkind: languages\nlanguages:\n'
+            '  - { code: zz, iso639_3: zzz, name: "Testlang", own_name: "Testlang" }\n',
+            encoding="utf-8")
+        shutil.copytree(KINDS_FIXTURE, self.tmp / "decks")
+
+    def run_tool(self, *args: str) -> subprocess.CompletedProcess:
+        return subprocess.run(
+            [sys.executable, str(self.tmp / "tools" / "deck_index.py"), *args],
+            cwd=self.tmp, capture_output=True, text=True, check=False)
+
+    def index(self) -> dict:
+        result = self.run_tool()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return json.loads((self.tmp / "decks" / "index.json").read_text(encoding="utf-8"))
+
+    def zz(self, index: dict | None = None) -> dict:
+        index = index or self.index()
+        self.assertEqual([lang["code"] for lang in index["languages"]], ["zz"])
+        return index["languages"][0]
+
+    def min_app(self, data: dict) -> None:
+        (self.tmp / "decks" / "min_app.json").write_text(json.dumps(data), encoding="utf-8")
+
+    def test_creators_and_recommendations_are_no_languages(self) -> None:
+        self.zz()
+
+    def test_a_deck_with_a_genre_is_listed_apart_from_files(self) -> None:
+        lang = self.zz()
+        self.assertEqual([f["path"] for f in lang["files"]], [
+            "decks/zz/zz-path.yaml", "decks/zz/zz-script.yaml", "decks/zz/zz-words.yaml",
+            "decks/zz/en/zz-en-words.yaml"])
+        self.assertEqual(sorted(f["path"] for f in lang["shelves"]), [
+            "decks/zz/en/zz-en-culture-ejemplo.yaml",
+            "decks/zz/en/zz-en-medicine-registro.yaml",
+            "decks/zz/en/zz-en-multiword-ejemplo.yaml",
+            "decks/zz/en/zz-en-proverbs-ejemplo.yaml",
+            "decks/zz/zz-culture-ejemplo.yaml",
+            "decks/zz/zz-en-culture-lectura.yaml",
+            "decks/zz/zz-medicine-registro.yaml",
+            "decks/zz/zz-multiword-ejemplo.yaml",
+            "decks/zz/zz-proverbs-ejemplo.yaml"])
+        self.assertTrue(all("genre" not in f for f in lang["files"]))
+
+    def test_a_shelf_entry_is_a_files_entry_with_what_search_needs(self) -> None:
+        lang = self.zz()
+        core = next(f for f in lang["shelves"]
+                    if f["path"] == "decks/zz/zz-culture-ejemplo.yaml")
+        data = (self.tmp / "decks" / "zz" / "zz-culture-ejemplo.yaml").read_bytes()
+        self.assertEqual(core["sha256"], hashlib.sha256(data).hexdigest())
+        self.assertEqual(core["size"], len(data))
+        self.assertEqual(core["kind"], "vocab")
+        self.assertEqual(core["part"], "core")
+        self.assertEqual(core["genre"], "culture")
+        self.assertEqual(core["level"], "A2")
+        self.assertIs(core["hidden"], False)
+        self.assertEqual(core["section"], "beyond-basics")
+        self.assertIs(core["weave"], True)
+        self.assertEqual(core["cards"], 3)
+        self.assertEqual(core["core"], "zz-culture-ejemplo")
+        self.assertNotIn("professional", core)
+
+    def test_a_layer_is_a_shelf_entry_with_its_title_and_native(self) -> None:
+        layer = next(f for f in self.zz()["shelves"]
+                     if f["path"] == "decks/zz/en/zz-en-culture-ejemplo.yaml")
+        self.assertEqual(layer["kind"], "layer")
+        self.assertEqual(layer["native"], "en")
+        self.assertEqual(layer["title"], "Culture: examples")
+        self.assertEqual(layer["genre"], "culture")
+        self.assertEqual(layer["core"], "zz-culture-ejemplo")
+        self.assertEqual(layer["cards"], 3)
+
+    def test_a_reading_deck_counts_its_passages(self) -> None:
+        reading = next(f for f in self.zz()["shelves"]
+                       if f["path"] == "decks/zz/zz-en-culture-lectura.yaml")
+        self.assertEqual(reading["kind"], "reading")
+        self.assertEqual(reading["cards"], 1)
+        self.assertEqual(reading["title"], "Culture: a reading")
+
+    def test_a_hidden_professional_deck_is_listed_with_its_profession(self) -> None:
+        shelves = {f["path"]: f for f in self.zz()["shelves"]}
+        for path in ("decks/zz/zz-medicine-registro.yaml",
+                     "decks/zz/en/zz-en-medicine-registro.yaml"):
+            entry = shelves[path]
+            self.assertIs(entry["hidden"], True)
+            self.assertEqual(entry["professional"], "medicine")
+            self.assertEqual(entry["level"], "B1")
+            self.assertEqual(entry["section"], "professional")
+            self.assertIs(entry["weave"], False)
+
+    def test_a_deck_with_its_own_section_and_weave_keeps_them(self) -> None:
+        deck = self.tmp / "decks" / "zz" / "zz-proverbs-ejemplo.yaml"
+        deck.write_text(deck.read_text(encoding="utf-8").replace(
+            'level: "A2"\n', 'level: "A2"\nweave: false\n', 1), encoding="utf-8")
+        entry = next(f for f in self.zz()["shelves"] if f["path"].endswith(
+            "decks/zz/zz-proverbs-ejemplo.yaml"))
+        self.assertIs(entry["weave"], False)
+        self.assertEqual(entry["section"], "beyond-basics")
+
+    def test_the_size_counts_visible_shelves_only(self) -> None:
+        lang = self.zz()
+        visible = sum(f["size"] for f in lang["shelves"] if not f["hidden"])
+        topics = sum(f["size"] for f in lang["topics"])
+        hidden = sum(f["size"] for f in lang["shelves"] if f["hidden"])
+        self.assertGreater(hidden, 0)
+        self.assertEqual(lang["size"], sum(f["size"] for f in lang["files"])
+                         + visible + topics)
+
+    def test_the_topics_file_is_listed_apart_and_counted(self) -> None:
+        lang = self.zz()
+        self.assertEqual([f["path"] for f in lang["topics"]], ["decks/zz/zz-topics.yaml"])
+        self.assertEqual(lang["topics"][0]["kind"], "topics")
+        self.assertNotIn("decks/zz/zz-topics.yaml", [f["path"] for f in lang["files"]])
+
+    def test_every_new_entry_gates_itself_by_app_version(self) -> None:
+        index = self.index()
+        lang = self.zz(index)
+        self.assertTrue(all(f["min_app"] == "0.9.6" for f in lang["shelves"]))
+        self.assertTrue(all(f["min_app"] == "0.9.6" for f in lang["topics"]))
+        self.assertTrue(all(f["min_app"] == "0.9.6" for f in index["shared"]))
+        self.assertTrue(all("min_app" not in f for f in lang["files"]))
+
+    def test_the_shared_files_are_patterns(self) -> None:
+        shared = self.index()["shared"]
+        self.assertEqual([f["path"] for f in shared], [
+            "decks/sections.yaml", "decks/creators/zz.yaml", "decks/recommendations/zz.yaml"])
+        self.assertEqual([f["kind"] for f in shared],
+                         ["sections", "creators", "recommendations"])
+        data = (self.tmp / "decks" / "creators" / "zz.yaml").read_bytes()
+        self.assertEqual(shared[1]["sha256"], hashlib.sha256(data).hexdigest())
+        self.assertEqual(shared[1]["schema"], 1)
+
+    def test_creator_images_are_listed_under_shared_media(self) -> None:
+        index = self.index()
+        data = (self.tmp / "decks" / "creators" / "images" / "zz-ejemplo-autora.png").read_bytes()
+        self.assertEqual(index["shared_media"], [{
+            "path": "decks/creators/images/zz-ejemplo-autora.png", "size": len(data),
+            "sha256": hashlib.sha256(data).hexdigest(), "kind": "image", "language": "zz"}])
+        self.assertNotIn("decks/creators/images/zz-ejemplo-autora.png",
+                         [f["path"] for f in index["shared"]])
+
+    def test_without_images_there_is_no_shared_media_key(self) -> None:
+        shutil.rmtree(self.tmp / "decks" / "creators" / "images")
+        deck = self.tmp / "decks" / "creators" / "zz.yaml"
+        raw = yaml.safe_load(deck.read_text(encoding="utf-8"))
+        raw["creators"][0].pop("image")
+        deck.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False),
+                        encoding="utf-8")
+        self.assertNotIn("shared_media", self.index())
+
+    def test_without_the_new_files_the_index_is_what_it_was(self) -> None:
+        shutil.rmtree(self.tmp / "decks" / "creators")
+        shutil.rmtree(self.tmp / "decks" / "recommendations")
+        (self.tmp / "decks" / "sections.yaml").unlink()
+        for name in ("zz-culture-ejemplo", "zz-en-culture-lectura", "zz-medicine-registro",
+                     "zz-multiword-ejemplo", "zz-proverbs-ejemplo", "zz-topics"):
+            (self.tmp / "decks" / "zz" / f"{name}.yaml").unlink()
+        for name in ("culture-ejemplo", "medicine-registro", "multiword-ejemplo",
+                     "proverbs-ejemplo"):
+            (self.tmp / "decks" / "zz" / "en" / f"zz-en-{name}.yaml").unlink()
+        index = self.index()
+        lang = self.zz(index)
+        self.assertNotIn("shared", index)
+        self.assertNotIn("shared_media", index)
+        for key in ("shelves", "topics"):
+            self.assertNotIn(key, lang)
+
+    GLYPHS = """schema: 1
+id: "zz-en-glyphs"
+name: "Glyphs"
+language: { code: "zz", iso639_3: "zzz", name: "Testlang", script: "latin", tts: "es-ES", icon: "Zz" }
+native: { code: "en", iso639_3: "eng", name: "English" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner"]
+%s
+cards:
+  - id: "zz-9801"
+    target: "a"
+    native: "ay"
+    pos: "letter"
+%s
+"""
+    SCHEME = ('character_scheme:\n  readings:\n    first: { name: { en: "First" }, '
+              'script: "latin" }\n')
+    BLOCK = '    character:\n      readings:\n        - { kind: "first", text: "a" }\n'
+
+    def glyphs(self, scheme: str, block: str) -> dict:
+        (self.tmp / "decks" / "zz" / "zz-en-glyphs.yaml").write_text(
+            self.GLYPHS % (scheme, block), encoding="utf-8")
+        files = {f["path"]: f for f in self.zz()["files"]}
+        return files["decks/zz/zz-en-glyphs.yaml"]
+
+    def test_a_file_using_a_card_field_a_released_app_refuses_is_gated(self) -> None:
+        entry = self.glyphs(self.SCHEME, self.BLOCK)
+        self.assertEqual(entry["min_app"], "0.10.2")
+        # Only that file: the fixture's own files stay ungated.
+        others = [f for f in self.zz()["files"]
+                  if f["path"] != "decks/zz/zz-en-glyphs.yaml"]
+        self.assertTrue(all("min_app" not in f for f in others))
+
+    def test_a_layer_is_gated_with_the_core_it_names(self) -> None:
+        self.min_app({"files": {"decks/zz/zz-words.yaml": "0.12.0"}})
+        files = {f["path"]: f for f in self.zz()["files"]}
+        self.assertEqual(files["decks/zz/zz-words.yaml"]["min_app"], "0.12.0")
+        self.assertEqual(files["decks/zz/en/zz-en-words.yaml"]["min_app"], "0.12.0")
+
+    def test_a_layer_keeps_a_newer_gate_of_its_own(self) -> None:
+        self.min_app({"files": {"decks/zz/zz-words.yaml": "0.10.2",
+                                "decks/zz/en/zz-en-words.yaml": "0.12.0"}})
+        files = {f["path"]: f for f in self.zz()["files"]}
+        self.assertEqual(files["decks/zz/en/zz-en-words.yaml"]["min_app"], "0.12.0")
+
+    SITUATIONS = (
+        'schema: 1\nid: "zz-situations"\nname: "Testlang situations"\n'
+        'kind: "situations"\nlanguage: { code: "zz", iso639_3: "zzz", '
+        'name: "Testlang", script: "latin", tts: "es-ES" }\n'
+        'license: "CC-BY-SA-4.0"\nsituations:\n'
+        '  - { id: "s", icon: "%s", title: { en: "S" }, phrases: ["zz-0001"] }\n')
+
+    def situations_entry(self, icon: str) -> dict:
+        (self.tmp / "decks" / "zz" / "zz-situations.yaml").write_text(
+            self.SITUATIONS % icon, encoding="utf-8")
+        return next(f for f in self.zz()["situations"]
+                    if f["path"] == "decks/zz/zz-situations.yaml")
+
+    def test_a_situations_file_with_a_new_icon_key_is_gated(self) -> None:
+        self.assertEqual(self.situations_entry("hotel")["min_app"], "0.10.3")
+
+    def test_a_situations_file_with_only_the_old_keys_is_not_gated(self) -> None:
+        self.assertNotIn("min_app", self.situations_entry("taxi"))
+
+    def test_a_file_without_the_field_is_not_gated(self) -> None:
+        self.assertNotIn("min_app", self.glyphs("", ""))
+
+    def test_a_hand_gate_newer_than_the_field_gate_wins(self) -> None:
+        self.min_app({"files": {"decks/zz/zz-en-glyphs.yaml": "0.12.0"}})
+        self.assertEqual(self.glyphs(self.SCHEME, self.BLOCK)["min_app"], "0.12.0")
+
+    def test_a_hand_gate_older_than_the_field_gate_does_not_lower_it(self) -> None:
+        self.min_app({"files": {"decks/zz/zz-en-glyphs.yaml": "0.8.1"}})
+        self.assertEqual(self.glyphs(self.SCHEME, self.BLOCK)["min_app"], "0.10.2")
+
+    def test_a_character_gating_file_is_the_validators_alone(self) -> None:
+        (self.tmp / "decks" / "zz" / "zz-gating.yaml").write_text(
+            'schema: 1\nkind: "gating"\nid: "zz-gating"\nlanguage: "zz"\n'
+            'license: "CC-BY-SA-4.0"\ncharacter_gating:\n'
+            '  - { script: "glyph", mode: "warn", blocks: ["0980-09FF"] }\n',
+            encoding="utf-8")
+        lang = self.zz()
+        listed = [f["path"] for key in ("files", "shelves", "topics", "script_guides")
+                  for f in lang.get(key, [])]
+        self.assertNotIn("decks/zz/zz-gating.yaml", listed)
+        self.assertNotIn("zz-gating", json.dumps(lang))
+
+    def test_a_hand_gate_newer_than_the_automatic_one_wins(self) -> None:
+        self.min_app({"files": {"decks/sections.yaml": "0.9.9",
+                                "decks/zz/zz-proverbs-ejemplo.yaml": "0.9.8",
+                                "decks/zz/zz-path.yaml": "0.9.7"}})
+        index = self.index()
+        self.assertEqual(index["shared"][0]["min_app"], "0.9.9")
+        lang = self.zz(index)
+        shelf = next(f for f in lang["shelves"]
+                     if f["path"] == "decks/zz/zz-proverbs-ejemplo.yaml")
+        self.assertEqual(shelf["min_app"], "0.9.8")
+        path = next(f for f in lang["files"] if f["path"] == "decks/zz/zz-path.yaml")
+        self.assertEqual(path["min_app"], "0.9.7")
+
+    def test_a_hand_gate_naming_a_missing_file_is_still_refused(self) -> None:
+        self.min_app({"files": {"decks/zz/zz-nada.yaml": "0.9.9"}})
+        result = self.run_tool()
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("zz-nada.yaml", result.stderr)
+
+    def test_the_index_is_one_entry_per_line_and_checks_clean(self) -> None:
+        self.index()
+        text = (self.tmp / "decks" / "index.json").read_text(encoding="utf-8")
+        line = next(l for l in text.splitlines()
+                    if "decks/zz/zz-proverbs-ejemplo.yaml" in l and "sha256" in l)
+        self.assertIn('"genre": "proverbs"', line)
+        self.assertIn('\n  "shared": [', text)
+        self.assertIn('\n  "shared_media": [', text)
+        self.assertIn('\n      "shelves": [', text)
+        self.assertIn('\n      "topics": [', text)
+        self.assertEqual(self.run_tool("--check").returncode, 0)
+
+    def test_a_language_of_only_topics_is_not_offered(self) -> None:
+        # The topics file is no deck: a language with nothing else is left out.
+        for p in (self.tmp / "decks" / "zz").rglob("*.yaml"):
+            if p.name != "zz-topics.yaml":
+                p.unlink()
+        index = self.index()
+        self.assertEqual(index["languages"], [])
 
 
 if __name__ == "__main__":

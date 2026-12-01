@@ -4,17 +4,21 @@
 
 Run by `tools/mail_to_issues.py`, in the mail workflow, once the
 GitHub App that merges is set up. Three kinds of pull request, each on a
-branch of its own under `review-bot/`, each started afresh from `main`:
+branch of its own under `review-bot/`, each started afresh from `decks-live`
+(the branch the decks live on since 2026-11-06; main's `decks/` is frozen):
 
 - **A review's proposals** (`review-bot/review/<mail>`): each suggestion
   of one review mail becomes a proposal on its card, each acceptance
   is recorded on the proposal it accepts, and each card the reviewer
   marked "Looks right" gets their rater code in its `checked_by` (#449);
-  a deck file whose every card is then checked is tagged `reviewed` in
-  place of `unreviewed`. Merged as soon as the required checks pass.
+  a deck file whose every facet of every card then has the review quorum
+  is tagged `reviewed` in place of `unreviewed` (ADR-0058, W9). A review
+  mail may also answer a card facet by facet (`facets`, with `receipts` of
+  the text seen): see `_facet_card`. Merged as soon as the required checks
+  pass.
 - **An agreement** (`review-bot/apply/<proposal>-<date>`): once
-  REVIEW_AGREEMENTS_NEEDED rater codes other than the proposer's have
-  accepted a proposal, its text is written into the field, and it and the
+  enough rater codes other than the proposer's (REVIEW_QUORUM less the
+  proposer's own) have accepted a proposal, its text is written into the field, and it and the
   other proposals on that field are removed. Merged the same way.
 - **Outdated proposals** (`review-bot/outdated/<language>-<ids>`):
   proposals whose field has changed since are removed.
@@ -31,9 +35,9 @@ dates, so a rerun finds its own PR instead of opening another; a PR the
 owner closed is never opened again. A proposal made again later, after its
 field was changed back, has a new date and so a new branch. A PR whose
 checks fail stays open for the owner. A PR whose branch does not hold all
-of `main` is built again from `main` and pushed over before it merges, and
+of `decks-live` is built again from it and pushed over before it merges, and
 an agreement or outdated PR that a run no longer asks for, because the
-owner changed `main` under it, is closed.
+owner changed `decks-live` under it, is closed.
 
 On one field, one agreement at a time: while one proposal's agreement PR
 is open, no other proposal on that field is applied. When several reach
@@ -73,8 +77,11 @@ Environment, through `mail_to_issues.py`:
     FLUENOUGH_BOT_TOKEN  the App's installation token, made by the
         workflow from FLUENOUGH_BOT_APP_ID and FLUENOUGH_BOT_PRIVATE_KEY.
         Without it the bot does nothing and says so.
-    REVIEW_AGREEMENTS_NEEDED  how many other reviewers must accept a
-        proposal; 1 when unset or not a whole number of at least 1.
+    REVIEW_AGREEMENTS_NEEDED  superseded (ADR-0058): ignored, and the
+        number comes from the one constant REVIEW_QUORUM in
+        tools/review_quorum.py, less the proposer's own review (the app's
+        `Reviewing.agreementsNeeded`). Kept as a name so a workflow that
+        still passes it does no harm.
     GITHUB_TOKEN  the workflow's own token, to read check runs.
 """
 
@@ -100,9 +107,12 @@ from typing import Callable, Protocol
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import proposals as pr  # noqa: E402
+import review_facets as rf  # noqa: E402
+import review_quorum as rq  # noqa: E402
 import question_answers as qa  # noqa: E402
 import transcribe as tr  # noqa: E402
 from rater_codes import rater_code  # noqa: E402
+from review_quorum import REVIEW_QUORUM  # noqa: E402
 from validate_synonyms import meaning_key  # noqa: E402
 
 PREFIX = "review-bot/"
@@ -116,10 +126,20 @@ KIND_LABELS = {
 }
 FAILED_LABEL = "review-bot: checks failed"
 THRESHOLD = "REVIEW_AGREEMENTS_NEEDED"
-# The checks branch protection requires on `main`: the job names in
-# .github/workflows/ci.yml. Other check runs on a commit do not gate a merge.
-REQUIRED_CHECKS = ("Validate decks", "Analyse and test", "Build debug APK",
-                   "Released app reads the decks")
+# Whether the bot writes reviewers' facet answers into the cards' `facet_checks` is
+# `pr.WRITE_FACET_CHECKS` (tools/proposals.py), off until an app that reads the key
+# is released. While off the bot still reads facet answers: a stale one is dropped,
+# a fix becomes a proposal (or the acceptance of one), and a reviewer who said
+# right to every facet of a card signs it off in `checked_by`; the rest is only
+# counted, and lost.
+# The branch the decks live on, and so the one the bot reads, branches from,
+# opens its PRs against and compares with (owner, 2026-11-06). Main's own
+# `decks/` is frozen.
+DECKS_BRANCH = "decks-live"
+# The checks the ruleset of `decks-live` requires: job names of its Deck CI
+# (the same names exist in main's ci.yml). Other check runs on a commit do not
+# gate a merge.
+REQUIRED_CHECKS = ("Validate decks", "Released app reads the decks")
 # How long a PR's head may go without any required check before the log
 # says so.
 CHECKS_LATE = datetime.timedelta(hours=1)
@@ -128,15 +148,80 @@ FOOTER = ("<sub>Opened by the review bot (ADR-0038). The owner overrides it "
           "</sub>")
 
 
+# The record an agreement PR carries of who agreed (ADR-0058, W8): a hidden
+# comment at the end of its body, as JSON, so that revoking a reviewer's key
+# can tell which applied changes only met the quorum because of them. Rater
+# codes, ids and a field name only: no text, no address. The visible lines of
+# the same body ("Proposed by", "Accepted by") say the same for the main
+# proposal, and are what `parse_applied` falls back to for a PR made before
+# the record existed.
+APPLIED_MARK = "<!-- fluenough-applied "
+_APPLIED = re.compile(re.escape(APPLIED_MARK) + r"(\{.*?\}) -->", re.S)
+
+
+def applied_trailer(p: "pr.Proposal", groups: list[dict]) -> str:
+    """The hidden record of an agreement PR for [p]; [groups] are the other
+    agreed proposals applied with it (`id`, `field`, `by`, `accepted`)."""
+    record = {"id": p.id, "card": p.card, "field": p.field, "by": p.by,
+              "accepted": list(p.accepted), "with": groups}
+    return APPLIED_MARK + json.dumps(record, ensure_ascii=False, sort_keys=True) + " -->"
+
+
+def parse_applied(body: str) -> dict | None:
+    """What an agreement PR's [body] says of who agreed: `{id, card, field,
+    by, accepted, with: [{id, field, by, accepted}], exact}`. `exact` is
+    False for a PR without the hidden record, read from its visible lines:
+    then an agreed reading or IPA applied with the word names only its
+    proposer (`accepted` is None). None when the body is not an agreement's."""
+    found = _APPLIED.search(body or "")
+    if found:
+        try:
+            record = json.loads(found.group(1))
+        except ValueError:
+            record = None
+        if isinstance(record, dict) and all(
+                isinstance(record.get(k), str) for k in ("id", "card", "field", "by")) \
+                and isinstance(record.get("accepted"), list):
+            groups = [g for g in record.get("with", []) if isinstance(g, dict)
+                      and isinstance(g.get("by"), str)]
+            return {"id": record["id"], "card": record["card"],
+                    "field": record["field"], "by": record["by"],
+                    "accepted": [a for a in record["accepted"] if isinstance(a, str)],
+                    "with": [{"id": str(g.get("id", "")), "field": str(g.get("field", "")),
+                              "by": g["by"],
+                              "accepted": [a for a in g.get("accepted", [])
+                                           if isinstance(a, str)]} for g in groups],
+                    "exact": True}
+    head = re.match(r"Proposal `([^`]+)` on `([^`]+)` reached", body or "")
+    by = re.search(r"^- Proposed by (\S+)\s*$", body or "", re.M)
+    field_ = re.search(r"^- Field: (\S+)\s*$", body or "", re.M)
+    accepted = re.search(r"^- Accepted by (.+?)\s*$", body or "", re.M)
+    if not (head and by and field_):
+        return None
+    return {"id": head.group(1), "card": head.group(2), "field": field_.group(1),
+            "by": by.group(1),
+            "accepted": [a.strip() for a in accepted.group(1).split(",")
+                         if a.strip()] if accepted else [],
+            "with": [{"id": m.group(1), "field": m.group(2), "by": m.group(3),
+                      "accepted": None}
+                     for m in re.finditer(
+                         r"^- Applied with it, agreed: `([^`]+)` on (\S+), by (\S+)\s*$",
+                         body, re.M)],
+            "exact": False}
+
+
 def agreements_needed(env: dict[str, str]) -> int:
-    """How many other reviewers must accept a proposal: the variable, or 1
-    when it is unset or not a whole number of at least 1."""
+    """How many other reviewers must accept a proposal: the review quorum
+    less the proposer's own review (ADR-0058), 1 with a quorum of 2. The
+    variable of ADR-0038 is ignored; when it is set to something else, one
+    line on stderr says so, so a stale setting is not mistaken for a live
+    one."""
+    needed = max(REVIEW_QUORUM - 1, 1)
     raw = (env.get(THRESHOLD) or "").strip()
-    try:
-        value = int(raw)
-    except ValueError:
-        return 1
-    return value if value >= 1 else 1
+    if raw and raw != str(needed):
+        print(f"{THRESHOLD}={raw!r} is ignored: the quorum is a constant "
+              f"now (ADR-0058); using {needed}.", file=sys.stderr)
+    return needed
 
 
 # --- What review files say -----------------------------------------------------
@@ -151,11 +236,28 @@ class Review:
     rejects: list[tuple[str, str, str]] = field(default_factory=list)
     # The cards signed off, marked "Looks right": (language, deck, card).
     checks: list[tuple[str, str, str]] = field(default_factory=list)
+    # The cards a reviewer answered facet by facet (ADR-0058, W9).
+    facet_cards: list["FacetCard"] = field(default_factory=list)
     edits: int = 0
     # Suggestions on a part the bot does not write: an example, a picture.
     left: int = 0
     # Review files dropped for a language that is not a language code.
     dropped: int = 0
+
+
+@dataclass
+class FacetCard:
+    """One card's facet answers in a review file (ADR-0058, W9): the answers
+    by facet, the hash of the text seen for each (the receipts), the day the
+    review was made, and whether the card was also marked "Looks right"
+    (right on every facet the answers do not name)."""
+    lang: str
+    deck: str
+    card: str
+    answers: dict[str, rf.Answer]
+    receipts: dict[str, str]
+    date: str
+    right_all: bool = False
 
 
 def _date(made: object) -> str:
@@ -284,8 +386,16 @@ def read_review(files: list[dict], code: str) -> Review:
             if not isinstance(c, dict) or not isinstance(c.get("card"), str):
                 continue
             card = c["card"]
-            if c.get("looks_right") is True and "suggestion" not in c \
-                    and not c.get("suggestions"):
+            looks_right = c.get("looks_right") is True and "suggestion" not in c \
+                and not c.get("suggestions")
+            # Facet answers (ADR-0058, W9) are additive: a card without them,
+            # or whose are all unreadable, is read exactly as before.
+            answers = rf.read_answers(code, c.get("facets"))
+            if answers:
+                out.facet_cards.append(FacetCard(
+                    lang, deck, card, answers,
+                    rf.read_receipts(c.get("receipts"), card), date, looks_right))
+            elif looks_right:
                 out.checks.append((lang, deck, card))
             found = [(s, suggestion_facts(s)) for s in card_suggestions(c)]
             # A change to the word goes first, and what it brings is tied to
@@ -338,7 +448,8 @@ class GitHub(Protocol):
 
 class LocalGit:
     """Branches in worktrees of the workflow's checkout, under [work], each
-    from `origin/main`, pushed with the App's token."""
+    from `origin/decks-live` with main's tools and assets laid over it (as
+    Deck CI does), pushed with the App's token."""
 
     NAME = "fluenough-review-bot"
     EMAIL = "fluenough-review-bot@users.noreply.github.com"
@@ -361,14 +472,23 @@ class LocalGit:
         return result
 
     def fresh(self, branch: str) -> Path:
-        self._git("fetch", "--quiet", "origin", "main", auth=True)
+        self._git("fetch", "--quiet", "origin", DECKS_BRANCH, "main", auth=True)
         path = self.work / hashlib.sha256(branch.encode()).hexdigest()[:12]
         if path.exists():
             self._git("worktree", "remove", "--force", str(path), check=False)
             shutil.rmtree(path, ignore_errors=True)
         self._git("worktree", "prune")
         self._git("worktree", "add", "--quiet", "--force", "-B", branch,
-                  str(path), "origin/main")
+                  str(path), f"origin/{DECKS_BRANCH}")
+        # The validator and index tool are main's, the app's contract; the
+        # branch holds decks only. In the working tree, never staged: a
+        # commit holds only the decks (see push).
+        self._git("checkout", "origin/main", "--", "tools", "assets", cwd=path)
+        if self._git("cat-file", "-e", "origin/main:test/fixtures/sample-decks",
+                     check=False).returncode == 0:
+            self._git("checkout", "origin/main", "--", "test/fixtures/sample-decks",
+                      cwd=path)
+        self._git("reset", "--quiet", cwd=path)
         return path
 
     def push(self, root: Path, branch: str, message: str) -> bool:
@@ -430,9 +550,10 @@ class RestGitHub:
     def find_pr(self, branch: str) -> dict | None:
         status, found = self._call(
             "GET", f"/pulls?head={self.owner}:{branch}&state=all&per_page=10")
-        if status != 200 or not isinstance(found, list) or not found:
-            return None
-        return found[0]
+        if status != 200 or not isinstance(found, list):
+            # Never "no PR": a PR that exists would be opened a second time.
+            raise RuntimeError(f"looking for the PR of {branch} failed: {status}")
+        return found[0] if found else None
 
     def open_prs(self, prefix: str) -> list[dict]:
         """The open PRs from this repository's branches under [prefix]."""
@@ -451,7 +572,7 @@ class RestGitHub:
 
     def open_pr(self, branch: str, title: str, body: str, labels: list[str]) -> dict:
         status, made = self._call("POST", "/pulls", {
-            "title": title, "head": branch, "base": "main", "body": body,
+            "title": title, "head": branch, "base": DECKS_BRANCH, "body": body,
             "maintainer_can_modify": True})
         if status != 201 or not isinstance(made, dict):
             raise RuntimeError(f"opening the PR for {branch} failed: {status}")
@@ -475,8 +596,8 @@ class RestGitHub:
         return required_state(found.get("check_runs") or [])
 
     def behind(self, sha: str) -> bool | None:
-        """Whether `main` has commits [sha] does not; None when unknown."""
-        status, found = self._call("GET", f"/compare/main...{sha}")
+        """Whether `decks-live` has commits [sha] does not; None when unknown."""
+        status, found = self._call("GET", f"/compare/{DECKS_BRANCH}...{sha}")
         if status != 200 or not isinstance(found, dict) \
                 or not isinstance(found.get("behind_by"), int):
             return None
@@ -764,6 +885,31 @@ class Bot:
                  lookup: Lookup = wiktionary_ipa) -> None:
         self.git, self.github, self.threshold, self.log = git, github, threshold, log
         self.lookup = lookup
+        # Rater codes of revoked keys (ADR-0058, W8), from the private
+        # bindings: nothing counts toward an agreement or the quorum through
+        # them, and their review mails are not made into PRs, while their
+        # work is still in the decks. `revocation_unknown` is True when the
+        # denylist is not empty and the bindings could not be read: then
+        # nothing is applied or tagged, rather than guessing.
+        self.revoked: frozenset[str] = frozenset()
+        self.revocation_unknown = False
+
+    def set_revoked(self, codes: frozenset[str] | None) -> None:
+        """Sets the revoked codes (None: unknown, fail safe)."""
+        self.revocation_unknown = codes is None
+        self.revoked = frozenset(codes or ())
+        rq.set_revoked(self.revoked)
+
+    def is_revoked(self, code: str) -> bool:
+        return (code or "").strip().upper() in self.revoked
+
+    def agreed(self, p: pr.Proposal) -> bool:
+        """Whether [p] has the agreement needed from codes that are not
+        revoked: its proposer must not be, and enough of those who accepted it
+        must not be."""
+        if self.revocation_unknown or self.is_revoked(p.by):
+            return False
+        return sum(1 for a in p.accepted if not self.is_revoked(a)) >= self.threshold
 
     def job(self, branch: str, build: Build) -> str:
         """Brings [branch]'s PR one step on, opening it first if need be.
@@ -786,7 +932,7 @@ class Bot:
         return self._advance(made, branch, build)
 
     def _build(self, branch: str, build: Build) -> Built | str:
-        """Builds [branch] afresh from main and pushes it over whatever it
+        """Builds [branch] afresh from decks-live and pushes it over whatever it
         held. The outcome instead when there is nothing to push."""
         root = self.git.fresh(branch)
         built = build(root)
@@ -820,7 +966,7 @@ class Bot:
                 self.log(f"::warning::PR #{number}'s checks failed; left open "
                          f"for the owner.")
             return "failed"
-        # Built on an older `main`, it is built again: the owner may have
+        # Built on an older `decks-live`, it is built again: the owner may have
         # changed the card or deleted the proposal since, and git would
         # merge the old edit over that cleanly.
         behind = self.github.behind(sha)
@@ -832,10 +978,10 @@ class Bot:
             return "merged"
         if result == "behind":
             if isinstance(self._build(branch, build), str):
-                self.github.close(number, "Nothing is left to change: `main` "
+                self.github.close(number, "Nothing is left to change: `decks-live` "
                                           "already has it, or it is outdated.")
                 return "closed"
-            self.log(f"Rebuilt PR #{number} from main.")
+            self.log(f"Rebuilt PR #{number} from decks-live.")
         return "pending"
 
     # The three kinds of PR.
@@ -843,6 +989,8 @@ class Bot:
     def review(self, key: str, code: str, review: Review) -> str:
         """The PR of one review mail, by [code]: its proposals and
         acceptances. What is left out is logged, as counts."""
+        if self.revocation_unknown or self.is_revoked(code):
+            return self._hold_revoked(f"{PREFIX}review/{key}")
         made: list[pr.Proposed] = []
         checked: list[pr.Checks] = []
 
@@ -857,12 +1005,15 @@ class Bot:
                 pr.accept(root, lang, pid, code, text, result)
             for lang, deck, card in review.checks:
                 pr.check(root, lang, deck, card, code, checks)
+            for facet_card in review.facet_cards:
+                self._facet_card(root, code, facet_card, result, checks)
             pr.review_done(checks)
             if not result.changed and not checks.changed:
                 return None
             langs = sorted({s.lang for s in review.suggestions}
                            | {lang for lang, _, _ in review.accepts}
-                           | {lang for lang, _, _ in review.checks})
+                           | {lang for lang, _, _ in review.checks}
+                           | {f.lang for f in review.facet_cards})
             lines = [f"Review by **{code}**, from the review mail (ADR-0038).", ""]
             if result.added:
                 lines.append(f"- New proposals: {len(result.added)}, on "
@@ -879,11 +1030,18 @@ class Bot:
                 cards = sorted({card for card, _ in checks.checked})
                 lines.append(f"- Checked by {code}: {len(cards)} card(s), "
                              + ", ".join(f"`{c}`" for c in cards))
+            if checks.facets:
+                lines.append(f"- Facet answers by {code}: {len(checks.facets)} "
+                             f"on {len({c for c, _ in checks.facets})} card(s)")
+            if checks.stale:
+                lines.append(f"- Facet answers left out as stale, the text "
+                             f"changed since: {len(checks.stale)}")
             if checks.unsupported:
                 lines.append(f"- Sign-offs left for the owner: "
                              f"{len(checks.unsupported)}")
             if checks.reviewed:
-                lines.append("- Every card checked, now tagged reviewed: "
+                lines.append("- Every facet of every card has its checks, now "
+                             "tagged reviewed: "
                              + ", ".join(f"`{d}`" for d in checks.reviewed))
             lines += ["", "Learners do not see proposals. Reviewers of the "
                           "language see them once this merges.", "", FOOTER]
@@ -900,11 +1058,90 @@ class Bot:
             self.log(f"Review by {code}: {left} suggestion(s) left for the "
                      f"owner, {outdated} outdated, {review.dropped} file(s) "
                      f"with no good language; the PR: {outcome}.")
+        if checked and (checked[-1].facets_left or checked[-1].stale):
+            self.log(f"Review by {code}: {len(checked[-1].facets_left)} facet "
+                     f"answer(s) not written (the facet_checks key is "
+                     f"{'on' if pr.WRITE_FACET_CHECKS else 'off'}), "
+                     f"{len(checked[-1].stale)} stale.")
         if checked and (checked[-1].missing or checked[-1].unsupported):
             self.log(f"Review by {code}: sign-offs of "
                      f"{len(checked[-1].missing)} card(s) not in their deck, "
                      f"{len(checked[-1].unsupported)} left for the owner.")
         return outcome
+
+    def _hold_revoked(self, branch: str) -> str:
+        """A mail from a revoked code (or, with the bindings unreadable, from
+        any): no PR is made, and one already open is closed so it cannot merge
+        their work. Counts only in the log."""
+        found = self.github.find_pr(branch)
+        if found is not None and not found.get("merged_at") \
+                and found.get("state") != "closed":
+            self.github.close(found["number"], "Closed: the reviewer's key was "
+                              "revoked, or revocation could not be checked.")
+        self.log("A review mail was held: its reviewer is revoked or "
+                 "revocation is unknown.")
+        return "held"
+
+    def _facet_card(self, root: Path, code: str, fc: FacetCard,
+                    result: pr.Proposed, checks: pr.Checks) -> None:
+        """One card's facet answers (ADR-0058, W9). An answer to text the
+        card no longer says is dropped (the receipt's hash is not the hash of
+        the text now). A fix sent with a flag is a proposal on the facet's
+        field, or, when the same fix (after normalisation) is proposed
+        already by another reviewer, that reviewer's proposal accepted:
+        ADR-0038's rule, and so nothing is applied until the agreement. The
+        answers themselves go to the card's `facet_checks` (pr.WRITE_FACET_CHECKS)
+        and give the facet its status: a flagged or contested facet is not
+        settled, whatever the rest say."""
+        answers = dict(fc.answers)
+        dropped = False
+        # Every facet with a receipt is compared with the text now, those a
+        # card-level "Looks right" covers without naming them too: it cannot
+        # sign off text that has changed since it was seen.
+        for facet in rf.FACETS:
+            if facet not in answers and not (fc.right_all and facet in fc.receipts):
+                continue
+            texts = pr.facet_texts(root, fc.lang, fc.deck, fc.card, facet)
+            if pr.facet_stale(texts, fc.receipts.get(facet)):
+                answers.pop(facet, None)
+                checks.stale.append((fc.card, facet))
+                dropped = True
+        word: pr.Proposal | None = None
+        for facet in rf.FACETS:
+            answer = answers.get(facet)
+            field_name = rf.FIELD_OF_FACET.get(facet)
+            if answer is None or answer.right or not answer.fix.strip() \
+                    or field_name is None:
+                continue
+            made = self._facet_fix(root, fc, code, facet, field_name,
+                                   answer.fix.strip(), word, result)
+            if field_name == "target" and made is not None:
+                word = made
+        pr.check_facets(root, fc.lang, fc.deck, fc.card, code, answers, checks,
+                        right_all=fc.right_all and not dropped)
+
+    def _facet_fix(self, root: Path, fc: FacetCard, code: str, facet: str,
+                   field_name: str, fix: str, word: pr.Proposal | None,
+                   result: pr.Proposed) -> pr.Proposal | None:
+        """[code]'s [fix] to a facet as a proposal, or as the acceptance of
+        the proposal another reviewer made of it. The proposal made when it
+        is the card's word, so that what comes with it can be tied to it
+        (#476)."""
+        texts = pr.facet_texts(root, fc.lang, fc.deck, fc.card, facet)
+        seen = fc.receipts.get(facet)
+        now = next((t for t in texts if seen and rf.hash_of_seen(t) == seen),
+                   texts[0] if texts else None)
+        if now is None:
+            return None
+        for p in pr.proposals_on(root, fc.lang, fc.card, field_name):
+            if p.now == now and rf.same_fix_in(p.text, fix, pr.fix_language(fc.lang, fc.deck, facet)):
+                if p.by != code:
+                    pr.accept(root, fc.lang, p.id, code, fix, result)
+                return None
+        tied = word.id if word is not None and field_name in ("reading", "ipa", "notes") else ""
+        proposal = pr.Proposal(fc.card, field_name, now, fix, code, fc.date, tied=tied)
+        pr.propose(root, pr.Suggestion(fc.lang, fc.deck, proposal), result)
+        return proposal if field_name == "target" else None
 
     def questions(self, key: str, code: str, batch: qa.Batch) -> str:
         """The PR of one mail's daily-question answers, by [code] (#519):
@@ -912,6 +1149,8 @@ class Bot:
         settle a point, and (once WRITE_VERIFIED) it is listed in the card's
         `verified`. A first "no" is only marked here: its own PR is opened
         by [sweep_flags]. Counts only in the log: no text, no mail address."""
+        if self.revocation_unknown or self.is_revoked(code):
+            return self._hold_revoked(f"{PREFIX}questions/{key}")
         made: list[qa.Counted] = []
 
         def build(root: Path) -> Built | None:
@@ -958,7 +1197,7 @@ class Bot:
         return outcome
 
     def sweep_flags(self) -> dict[str, int]:
-        """On `main`: opens the pull request of each flagged data point and
+        """On `decks-live`: opens the pull request of each flagged data point and
         keeps it open until the second answer decides it (#519, owner,
         2026-10-30: "1st review opens PR. Second review either merges or
         closes it."). Merged once the same "no" has come from
@@ -966,7 +1205,7 @@ class Bot:
         said "yes" (the point is then settled, for good) or the flag was
         taken back."""
         counts = {"open": 0, "merged": 0, "closed": 0}
-        root = self.git.fresh(f"{PREFIX}read-main")
+        root = self.git.fresh(f"{PREFIX}read-decks")
         wanted: set[str] = set()
         for lang, key, point in qa.flagged_points(root):
             branch = qa.flag_branch(lang, key)
@@ -975,6 +1214,10 @@ class Bot:
                 continue
             wanted.add(branch)
             build = self._flag_build(lang, key, point)
+            # A flag a revoked code took part in is never merged (W8).
+            if state == "merge" and (self.revocation_unknown or any(
+                    self.is_revoked(c) for c in (point.get("answers") or {}))):
+                state = "open"
             if state == "merge":
                 outcome = self.job(branch, build)
                 counts["merged" if outcome == "merged" else "open"] += 1
@@ -1046,14 +1289,18 @@ class Bot:
         return "pending"
 
     def apply(self, lang: str, proposal: pr.Proposal) -> str:
-        """The agreement PR of [proposal], as it is on `main` now."""
+        """The agreement PR of [proposal], as it is on `decks-live` now."""
         pid = proposal.id
 
         def build(root: Path) -> Built | None:
             found = pr.find(root, lang, pid)
             # Still there, the same attempt, and still agreed enough.
             if found is None or found[1].date != proposal.date \
-                    or len(found[1].accepted) < self.threshold:
+                    or not self.agreed(found[1]):
+                return None
+            # A contested facet is not settled by a fix: reviewers disagree
+            # (ADR-0058, W9), and it waits for the next answer.
+            if pr.facet_contested(root, lang, found[1].card, found[1].field):
                 return None
             if found[1].field == "target":
                 broken = self._tied_broken(root, lang, found[1])
@@ -1075,15 +1322,17 @@ class Bot:
             if applied.closed:
                 lines.append("- Closed as outdated with it: " + ", ".join(
                     f"`{o.id}` by {o.by}" for o in applied.closed))
+            agreed_with: list[dict] = []
             if p.field == "target" and applied.entry is not None:
                 try:
-                    lines += self._with_word(root, lang, applied.entry, p)
+                    lines += self._with_word(root, lang, applied.entry, p,
+                                             agreed_with)
                 except _NotWhole as failed:
                     # The checkout is thrown away: no PR, and the word waits.
                     self.log(f"{p.card}: the agreed word `{pid}` waits: "
                              f"{failed}; left for the owner (#476).")
                     return None
-            lines += ["", FOOTER]
+            lines += ["", applied_trailer(p, agreed_with), FOOTER]
             return Built(
                 title=f"Apply the agreed change to {p.card} ({p.field})",
                 body="\n".join(lines),
@@ -1103,12 +1352,12 @@ class Bot:
         """The agreed proposal on [entry]'s field [name] that goes first,
         if any: it goes in with an agreed change to the word."""
         agreed = [o for o in entry.proposals() if o.field == name
-                  and len(o.accepted) >= self.threshold
+                  and self.agreed(o)
                   and entry.value(name) == o.now]
         return min(agreed, key=lambda o: (o.date, o.id)) if agreed else None
 
     def _with_word(self, root: Path, lang: str, entry: pr.Entry,
-                   p: pr.Proposal) -> list[str]:
+                   p: pr.Proposal, agreed_with: list[dict] | None = None) -> list[str]:
         """After [p] changed [entry]'s word: applies the agreed proposals on
         its reading and IPA with it, and works out the fields none of them
         changes (owner, #468). The PR body's lines saying what was done."""
@@ -1140,6 +1389,10 @@ class Bot:
                 if done.outcome == "applied":
                     lines.append(f"- Applied with it, agreed: `{agreed.id}` on "
                                  f"{name}, by {agreed.by}")
+                    if agreed_with is not None:
+                        agreed_with.append({"id": agreed.id, "field": name,
+                                            "by": agreed.by,
+                                            "accepted": list(agreed.accepted)})
                     fresh = done.entry or fresh
                     continue
             wanted.append(name)
@@ -1193,11 +1446,11 @@ class Bot:
         return found
 
     def sweep(self) -> dict[str, int]:
-        """On `main`: applies each proposal with enough agreement, one per
+        """On `decks-live`: applies each proposal with enough agreement, one per
         field, and closes the outdated ones. Then closes the agreement and
-        outdated PRs that `main` no longer asks for."""
+        outdated PRs that `decks-live` no longer asks for."""
         counts = {"applied": 0, "waiting": 0, "outdated": 0}
-        root = self.git.fresh(f"{PREFIX}read-main")
+        root = self.git.fresh(f"{PREFIX}read-decks")
         wanted: set[str] = set()
         for lang in pr.languages(root):
             found = pr.all_proposals(root, lang)
@@ -1211,7 +1464,8 @@ class Bot:
                 # One tied to a change to the word goes in with that word.
                 if p.tied:
                     continue
-                if p.id not in stale and len(p.accepted) >= self.threshold:
+                if p.id not in stale and self.agreed(p) \
+                        and not pr.facet_contested(root, lang, p.card, p.field):
                     groups.setdefault((str(e.path), p.card, p.field), []).append(p)
             # Words first: an agreed reading or IPA goes in with an agreed
             # word on its card, unless the owner closed every word's PR.
@@ -1242,8 +1496,8 @@ class Bot:
         for kind in ("apply", "outdated"):
             for left in self.github.open_prs(f"{PREFIX}{kind}/"):
                 if left["head"]["ref"] not in wanted:
-                    self.github.close(left["number"], "No longer needed: `main` "
+                    self.github.close(left["number"], "No longer needed: `decks-live` "
                                       "has changed since this was opened.")
-                    self.log(f"Closed PR #{left['number']}: main no longer "
+                    self.log(f"Closed PR #{left['number']}: decks-live no longer "
                              f"asks for it.")
         return counts

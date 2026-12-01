@@ -48,7 +48,8 @@ class IndexCheck(unittest.TestCase):
         (self.tmp / "tools").mkdir()
         shutil.copy(VALIDATOR, self.tmp / "tools" / "validate_decks.py")
         shutil.copy(INDEXER, self.tmp / "tools" / "deck_index.py")
-        for name in ("rater_codes.py", "offensive_alikes.py", "pick_warning.py"):
+        for name in ("rater_codes.py", "script_coverage.py", "offensive_alikes.py", "pick_warning.py",
+                     "pirate_hosts.txt", "review_facets.py", "review_quorum.py"):
             shutil.copy(REPO / "tools" / name, self.tmp / "tools" / name)
 
         (self.tmp / "decks" / "es").mkdir(parents=True)
@@ -134,6 +135,9 @@ class IndexCheck(unittest.TestCase):
                         encoding="utf-8")
         shutil.copytree(REPO / "decks" / "ja", self.tmp / "decks" / "ja")
         shutil.copy(REPO / "decks" / "themes.yaml", self.tmp / "decks" / "themes.yaml")
+        for shared in ("creators", "recommendations"):
+            if (REPO / "decks" / shared).is_dir():
+                shutil.copytree(REPO / "decks" / shared, self.tmp / "decks" / shared)
         self.write_index()
         result = self.run_validator("decks/", self.tmp)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -431,6 +435,31 @@ class PhoneticField(Validated):
             with self.subTest(bad):
                 self.assertRejected(
                     self._with(f"phonetic: {bad}", 'phonetic_source: "rules"'),
+                    "square brackets")
+
+    def test_a_precomposed_ipa_letter_is_a_valid_phonetic(self) -> None:
+        # NFC composes a + U+0308 into the one letter ä (#1466)
+        for good in ("[k\u00e4\u02d0.fi\u02d0]", "[\u00e4\u02d0]"):
+            with self.subTest(good=good):
+                self.assertValid(self._with(f'phonetic: "{good}"',
+                                            'phonetic_source: "wiktionary"'))
+
+    def test_a_decomposed_ipa_letter_is_still_refused_as_not_nfc(self) -> None:
+        # the letters are IPA, but the spelling must be NFC
+        self.assertRejected(self._with('phonetic: "[ka\u0308\u02d0]"',
+                                       'phonetic_source: "wiktionary"'),
+                            "not NFC-normalised")
+
+    def test_ipa_pattern_takes_both_spellings_of_a_diacritic_letter(self) -> None:
+        for good in ("\u00e4\u02d0", "a\u0308\u02d0", "\u00f6", "\u00e9"):
+            with self.subTest(good=good):
+                self.assertTrue(validate_decks.IPA_RE.fullmatch(good))
+
+    def test_a_bogus_mark_in_a_phonetic_is_still_refused(self) -> None:
+        for bad in ("[k\u00e4\u0488]", "[k\u00e4\u0300\u2603]", "[k\u00e4\u0e01]"):
+            with self.subTest(bad=bad):
+                self.assertRejected(
+                    self._with(f'phonetic: "{bad}"', 'phonetic_source: "wiktionary"'),
                     "square brackets")
 
     def test_greek_letters_in_the_ipa_need_no_reading(self) -> None:
@@ -1009,6 +1038,46 @@ class Transliteration(Validated):
         text = '{ en: "হ্যাঁ (hêm̐) is yes.", hi: "बांग्ला में হ্যাঁ (हैं) का अर्थ है हाँ।" }'
         self.assertValid(facts_file(29, fact(30, text=text)))
 
+    def _a_stress_mark_stays_inside_a_cyrillic_word(self) -> None:
+        self.assertEqual(
+            validate_decks._untransliterated("пры\u0301гать (prygat')", "en"), [])
+        self.assertEqual(
+            validate_decks._untransliterated("мама\u0301 (mama)", "en"), [])
+        self.assertEqual(
+            validate_decks._untransliterated("пры\u0301гать is to jump.", "en"),
+            ["пры\u0301гать"])
+
+    def _a_russian_core_reads_cyrillic_as_written(self) -> None:
+        own = validate_decks._SCRIPT_BLOCK["cyrillic"]
+        self.assertEqual(validate_decks._untransliterated("брат", "ru", own), [])
+        self.assertEqual(validate_decks._untransliterated("брат", "en"), ["брат"])
+
+    def test_cyrillic_and_stress_marks(self) -> None:
+        self._a_stress_mark_stays_inside_a_cyrillic_word()
+        self._a_russian_core_reads_cyrillic_as_written()
+
+    def _greek_words_keep_their_accents_in_one_run(self) -> None:
+        # Accented letters are precomposed (NFC), so a tonos or a diaeresis
+        # is part of the letter; a combining acute is also kept in the run.
+        for word in ("ευχαριστ\u03ce", "\u03ba\u03b1\u0390\u03ba\u03b9", "\u0390",
+                     "ευχαριστο\u0301"):
+            with self.subTest(word=word):
+                self.assertEqual(validate_decks._untransliterated(
+                    f"{word} (reading)", "en"), [])
+                self.assertEqual(validate_decks._untransliterated(
+                    f"{word} is a word.", "en"), [word])
+
+    def _a_greek_core_reads_greek_as_written(self) -> None:
+        own = validate_decks._SCRIPT_BLOCK["greek"]
+        self.assertEqual(validate_decks._block("ώ"), validate_decks._block("\u0370"))
+        self.assertEqual(validate_decks._untransliterated(
+            "Το νερό (neró) είναι κρύο.", "el", own), [])
+        self.assertEqual(validate_decks._untransliterated("νερό", "en"), ["νερό"])
+
+    def test_greek_is_a_script_and_its_own_in_a_greek_core(self) -> None:
+        self._greek_words_keep_their_accents_in_one_run()
+        self._a_greek_core_reads_greek_as_written()
+
     def test_a_word_in_another_script_has_its_reading(self) -> None:
         cases = (
             self._a_word_with_its_reading_is_valid,
@@ -1193,6 +1262,30 @@ pattern:
                     getattr(fresh, case.__name__)()
                 finally:
                     fresh.doCleanups()
+
+
+class IsoMacronReadings(unittest.TestCase):
+    """A Telugu reading of the long vocalic l or r keeps its combining macron
+    (U+0304) after the ring below: l̥̄ (ౡ, ౣ), kl̥̄ti (#1442)."""
+
+    def errors(self, *readings: str) -> list[str]:
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp, True)
+        (tmp / "te-romanisation.yaml").write_text(
+            'standard: "ISO 15919"\n', encoding="utf-8")
+        raw = {"cards": [{"reading": x} for x in readings]}
+        report = validate_decks.Report(path=tmp / "te-probe.yaml")
+        validate_decks.check_romanised(report, raw, tmp / "te-probe.yaml",
+                                       lang="te", directory=tmp)
+        return report.errors
+
+    def test_long_vocalic_l_readings_pass(self) -> None:
+        self.assertEqual(self.errors("l\u0325\u0304", "kl\u0325\u0304ti"), [])
+
+    def test_a_bogus_combining_mark_still_fails(self) -> None:
+        errors = self.errors("l\u0325\u0308")
+        self.assertTrue(any("not in the te romanisation" in e for e in errors),
+                        errors)
 
 
 class PlainScalars(unittest.TestCase):

@@ -99,6 +99,10 @@ class ApplyTest(unittest.TestCase):
         self.root = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.root)
         shutil.copytree(BRAND, self.root / brand_android.BRAND)
+        shutil.copytree(
+            REPO / brand_android.WIDGET_TEMPLATES,
+            self.root / brand_android.WIDGET_TEMPLATES,
+        )
         arb = self.root / brand_android.ARB
         arb.parent.mkdir(parents=True)
         arb.write_text(json.dumps({"appTitle": "Fluenough"}), encoding="utf-8")
@@ -157,7 +161,9 @@ class ApplyTest(unittest.TestCase):
         for exact in ("SCHEDULE_EXACT_ALARM", "USE_EXACT_ALARM"):
             self.assertNotIn(f"android.permission.{exact}", permissions)
         receivers = {
-            e.get(NAME): e for e in root.findall("application/receiver")
+            e.get(NAME): e
+            for e in root.findall("application/receiver")
+            if e.get(NAME).startswith("com.dexterous.")
         }
         plugin = "com.dexterous.flutterlocalnotifications."
         self.assertEqual(
@@ -175,6 +181,57 @@ class ApplyTest(unittest.TestCase):
         actions = [a.get(NAME) for a in boot.findall("intent-filter/action")]
         self.assertIn("android.intent.action.BOOT_COMPLETED", actions)
         self.assertIn("android.intent.action.MY_PACKAGE_REPLACED", actions)
+
+    def _the_home_screen_widget_is_added_and_survives_a_second_run(self) -> None:
+        # The widget (#108) is native code that android/ cannot keep, so it is
+        # written from tools/android_templates/widget/ on every run.
+        brand_android.apply(self.root)
+        root = ET.fromstring(self.manifest.read_text(encoding="utf-8"))
+        receivers = {e.get(NAME): e for e in root.findall("application/receiver")}
+        provider = receivers[brand_android.WIDGET_PROVIDER_CLASS]
+        actions = [a.get(NAME) for a in provider.findall("intent-filter/action")]
+        self.assertEqual(actions, ["android.appwidget.action.APPWIDGET_UPDATE"])
+        meta = provider.find("meta-data")
+        self.assertEqual(meta.get(NAME), "android.appwidget.provider")
+        self.assertEqual(meta.get(f"{ANDROID}resource"), "@xml/due_widget_info")
+        # The plugin's receiver, so the phone draws it at the day's turn.
+        schedule = receivers[brand_android.WIDGET_SCHEDULE_RECEIVER]
+        self.assertEqual(schedule.get(f"{ANDROID}exported"), "false")
+        self.assertIn(
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            granted(root),
+            "the receiver restores its alarms after a reboot",
+        )
+        # Once each, however many runs.
+        brand_android.apply(self.root)
+        text = self.manifest.read_text(encoding="utf-8")
+        self.assertEqual(text.count(brand_android.WIDGET_PROVIDER_CLASS), 1)
+        self.assertEqual(text.count(brand_android.WIDGET_SCHEDULE_RECEIVER), 1)
+        # The files the manifest and the provider name are written.
+        res = self.root / brand_android.RES
+        for path in (
+            "layout/due_widget.xml",
+            "xml/due_widget_info.xml",
+            "drawable/due_widget_background.xml",
+            "values/due_widget_strings.xml",
+            "values/due_widget_colors.xml",
+            "values-night/due_widget_colors.xml",
+            "values-v31/due_widget_colors.xml",
+            "values-night-v31/due_widget_colors.xml",
+        ):
+            with self.subTest(path):
+                ET.parse(res / path)
+        kotlin = (self.root / brand_android.WIDGET_PROVIDER_FILE).read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("class DueWidgetProvider : HomeWidgetProvider()", kotlin)
+
+    def _a_missing_widget_template_is_an_error_and_nothing_changes(self) -> None:
+        shutil.rmtree(self.root / brand_android.WIDGET_TEMPLATES / "res")
+        before = self.manifest.read_text(encoding="utf-8")
+        with self.assertRaises(brand_android.BrandError):
+            brand_android.apply(self.root)
+        self.assertEqual(self.manifest.read_text(encoding="utf-8"), before)
 
     def _the_text_to_speech_engine_is_declared(self) -> None:
         # Android 11+ shows the app no TTS engine without the query, so
@@ -305,6 +362,141 @@ class ApplyTest(unittest.TestCase):
         self.assertEqual(self.kotlin().count("private fun wallpaperColour"), 1)
         self.assertEqual(self.kotlin().count("import android.os.Build"), 1)
 
+    def _say_can_listen_and_keep_the_voice_through_the_audio_source_extra(self) -> None:
+        # ADR-0054 option 2: one stream for the recogniser and the kept
+        # audio, on Android 13 and later; "unsupported" below it, once, in a
+        # new and an earlier activity. Checked by shape.
+        brand_android.apply(self.root)
+        k = self.kotlin()
+        for line in (
+            '"canListenWithAudio" -> result.success(canListenWithAudio())',
+            '"listenWithAudio" -> listenWithAudio(call, result)',
+            '"cancelListen" ->',
+        ):
+            self.assertIn(line, k)
+        body = k.split("private fun listenWithAudio", 1)[1]
+        body = body.split("\n    }\n", 1)[0]
+        self.assertIn("RecognizerIntent.EXTRA_AUDIO_SOURCE, source", body)
+        self.assertIn("EXTRA_AUDIO_SOURCE_SAMPLING_RATE, rate", body)
+        self.assertIn("EXTRA_AUDIO_SOURCE_CHANNEL_COUNT, 1", body)
+        self.assertIn("EXTRA_AUDIO_SOURCE_ENCODING, AudioFormat.ENCODING_PCM_16BIT", body)
+        self.assertIn("EXTRA_AUDIO_SOURCE_ENCODING", body)
+        self.assertIn("AudioRecord", body)
+        self.assertIn("ParcelFileDescriptor.createPipe()", body)
+        self.assertIn('"unsupported"', k)
+        self.assertIn("Build.VERSION.SDK_INT >= 33", k)
+        # The recogniser is destroyed, the recorder released, the pipe
+        # closed, and nothing is written to disk.
+        self.assertIn("recognizer.destroy()", body)
+        self.assertIn("recorder.release()", body)
+        self.assertIn("source.close()", body)
+        self.assertNotIn("FileOutputStream(File", body)
+        # An abandoned listen lets go of the microphone at once; finish never
+        # waits for the recorder thread on the main thread.
+        self.assertIn("override fun onPause()", k)
+        self.assertIn("override fun onDestroy()", k)
+        self.assertEqual(k.count("sayAbort?.invoke()"), 3)
+        self.assertNotIn(".join(", body)
+        self.assertIn('"aborted"', body)
+        # A writer that never started leaves nothing open.
+        self.assertIn("sink.close()", body)
+        for name in (
+            "android.Manifest",
+            "android.media.AudioRecord",
+            "android.speech.RecognizerIntent",
+            "android.speech.SpeechRecognizer",
+            "android.os.ParcelFileDescriptor",
+        ):
+            self.assertEqual(k.count(f"import {name}\n"), 1, name)
+        self.activity.write_text(self.earlier_activity(), encoding="utf-8")
+        brand_android.apply(self.root)
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin().count("private fun listenWithAudio"), 1)
+        self.assertEqual(self.kotlin().count("import android.speech.SpeechRecognizer"), 1)
+
+    def _the_on_device_listener_runtime_is_added_once(self) -> None:
+        # #1004: onnxruntime-android pinned, minSdk 24, the keep rule,
+        # AsrChannel.kt and its one registering line, in a new and an
+        # earlier activity; running again changes nothing.
+        brand_android.apply(self.root)
+        gradle = self.gradle.read_text(encoding="utf-8")
+        lib = "com.microsoft.onnxruntime:onnxruntime-android:1.31.1"
+        self.assertEqual(gradle.count(f'implementation("{lib}")'), 1)
+        self.assertEqual(gradle.count("coreLibraryDesugaring("), 1)
+        self.assertNotRegex(lib, r"[\[\]+]|latest")
+        k = self.kotlin()
+        register = "AsrChannel.register(flutterEngine.dartExecutor.binaryMessenger)"
+        self.assertEqual(k.count(register), 1)
+        self.assertLess(
+            k.index("super.configureFlutterEngine(flutterEngine)"), k.index(register)
+        )
+        rules = (self.root / brand_android.PROGUARD_RULES).read_text(encoding="utf-8")
+        self.assertEqual(rules.count("-keep class ai.onnxruntime.** { *; }"), 1)
+        channel = (self.root / brand_android.ASR_FILE).read_text(encoding="utf-8")
+        self.assertIn("package app.fluenough", channel)
+        self.assertIn('MethodChannel(messenger, "app.fluenough/asr")', channel)
+        for method in ('"load" ->', '"run" ->', '"close" ->'):
+            self.assertIn(method, channel)
+        # Names from the session's metadata, never hard-coded.
+        self.assertIn("opened.inputInfo", channel)
+        self.assertIn("opened.outputInfo", channel)
+        self.assertNotIn('"audio_signal"', channel)
+        self.assertNotIn('"features"]', channel)
+        # Off the main thread, answered on it, one thread so run never meets close.
+        self.assertIn("Executors.newSingleThreadExecutor", channel)
+        self.assertIn("main.post", channel)
+        for code in ("no_model", "load_failed", "run_failed", "out_of_memory"):
+            self.assertIn(f'"{code}"', channel)
+        self.assertIn("catch (e: OutOfMemoryError)", channel)
+        self.assertIn("ByteOrder.LITTLE_ENDIAN", channel)
+        self.assertIn("tensor.close()", channel)
+        # An int32 length is a buffer of one int, not two.
+        self.assertIn("allocateDirect(4).order(ByteOrder.nativeOrder()).asIntBuffer()", channel)
+        self.assertIn("allocateDirect(8).order(ByteOrder.nativeOrder()).asLongBuffer()", channel)
+        # One process-wide channel, so a recreated engine leaks nothing.
+        self.assertEqual(channel.count("AsrChannel()"), 1)
+        self.assertIn("private val shared = AsrChannel()", channel)
+        self.assertIn("setMethodCallHandler(shared::handle)", channel)
+        self.assertIn("opened?.close()", channel)
+        files = (
+            self.gradle,
+            self.activity,
+            self.root / brand_android.PROGUARD_RULES,
+            self.root / brand_android.ASR_FILE,
+        )
+        once = [f.read_text(encoding="utf-8") for f in files]
+        self.activity.write_text(self.earlier_activity(), encoding="utf-8")
+        brand_android.apply(self.root)
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin().count(register), 1)
+        upgraded = self.kotlin()
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin(), upgraded)
+        self.assertEqual(self.gradle.read_text(encoding="utf-8"), once[0])
+        self.assertEqual(files[2].read_text(encoding="utf-8"), once[2])
+        self.assertEqual(files[3].read_text(encoding="utf-8"), once[3])
+
+    def _the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs(self) -> None:
+        raised = brand_android.min_sdk
+        flutter = "        minSdk = flutter.minSdkVersion\n"
+        text = raised(flutter)
+        self.assertEqual(
+            text, "        minSdk = maxOf(flutter.minSdkVersion, 24)\n"
+        )
+        self.assertEqual(raised(text), text)
+        self.assertEqual(raised("minSdk = 21\n"), "minSdk = 24\n")
+        self.assertEqual(raised("minSdk = 26\n"), "minSdk = 26\n")
+        self.assertEqual(raised("no sdk here\n"), "no sdk here\n")
+        # An existing keep file keeps its own rules.
+        self.assertEqual(
+            brand_android.proguard("-dontwarn x.**\n").count("-dontwarn x.**"), 1
+        )
+        self.assertIn("-keep class ai.onnxruntime.**", brand_android.proguard("-dontwarn x.**\n"))
+
+    def _an_activity_without_the_engine_hook_is_an_error(self) -> None:
+        with self.assertRaises(brand_android.BrandError):
+            brand_android.asr("class MainActivity : FlutterActivity() {}")
+
     def _the_installer_is_visible_and_not_gated_on_resolve_activity(self) -> None:
         # #487: on Android 11+ the package installer is hidden from
         # resolveActivity without this <queries> entry.
@@ -364,12 +556,18 @@ class ApplyTest(unittest.TestCase):
         cases = (
             self._the_microphone_and_the_recogniser_are_declared,
             self._the_reminder_can_be_shown_and_survives_a_reboot,
+            self._the_home_screen_widget_is_added_and_survives_a_second_run,
+            self._a_missing_widget_template_is_an_error_and_nothing_changes,
             self._the_text_to_speech_engine_is_declared,
             self._the_internet_and_https_links_are_declared,
             self._the_files_are_lent_through_the_apps_own_provider,
             self._a_kept_update_reopens_the_installer_through_the_ota_provider,
             self._the_wallpaper_colour_is_read_on_android_12_and_later_only,
+            self._say_can_listen_and_keep_the_voice_through_the_audio_source_extra,
             self._the_installer_is_visible_and_not_gated_on_resolve_activity,
+            self._the_on_device_listener_runtime_is_added_once,
+            self._the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs,
+            self._an_activity_without_the_engine_hook_is_an_error,
         )
         for case in cases:
             with self.subTest(case.__name__.lstrip("_")):

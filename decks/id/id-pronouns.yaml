@@ -350,10 +350,11 @@ cards:
     tags: ["adj", "pronouns"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "masing", base: "masing-masing" }
     examples:
-      - { target: "Kami masing-masing punya rumah.", ipa: "ˈkami ˈmasiŋ ˈmasiŋ ˈpuɲa ˈrumah", bases: [{ word: "Kami", base: "kami" }, { word: "masing-masing", base: "masing-masing" }, { word: "punya", base: "punya" }, { word: "rumah", base: "rumah" }] }
-      - { target: "Masing-masing makan di rumah.", ipa: "ˈmasiŋ ˈmasiŋ ˈmakan di ˈrumah", bases: [{ word: "Masing-masing", base: "masing-masing" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Kami masing-masing punya rumah.", ipa: "ˈkami ˈmasiŋ ˈmasiŋ ˈpuɲa ˈrumah", bases: [{ word: "Kami", base: "kami" }, { word: "masing", base: "masing-masing" }, { word: "punya", base: "punya" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Masing-masing makan di rumah.", ipa: "ˈmasiŋ ˈmasiŋ ˈmakan di ˈrumah", bases: [{ word: "Masing", base: "masing-masing" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
   - id: "id-1402"
     target: "apa-apa"
     ipa: "ˈapa ˈapa"
@@ -363,8 +364,8 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Saya tidak tahu apa-apa.", ipa: "ˈsaja ˈtidak ˈtahu ˈapa ˈapa", bases: [{ word: "Saya", base: "saya" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }, { word: "apa-apa", base: "apa-apa" }] }
-      - { target: "Tidak apa-apa.", ipa: "ˈtidak ˈapa ˈapa", bases: [{ word: "Tidak", base: "tidak" }, { word: "apa-apa", base: "apa-apa" }] }
+      - { target: "Saya tidak tahu apa-apa.", ipa: "ˈsaja ˈtidak ˈtahu ˈapa ˈapa", bases: [{ word: "Saya", base: "saya" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }, { word: "apa", base: "apa-apa" }] }
+      - { target: "Tidak apa-apa.", ipa: "ˈtidak ˈapa ˈapa", bases: [{ word: "Tidak", base: "tidak" }, { word: "apa", base: "apa-apa" }] }
   - id: "id-1403"
     target: "seluruh"
     ipa: "səˈluruh"

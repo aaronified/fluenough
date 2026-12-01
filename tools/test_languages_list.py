@@ -24,13 +24,10 @@ REPO = Path(__file__).resolve().parent.parent
 ARB = REPO / "lib" / "l10n" / "app_en.arb"
 FAMILY_LIST = REPO / "lib" / "features" / "languages" / "language_views.dart"
 
-# Bundled with the app (Roboto covers Latin, Cyrillic and Greek), so a course
-# in them needs no downloaded font.
-BUNDLED_SCRIPTS = {"latin", "cyrillic", "greek"}
-# Scripts that have no font in decks/fonts yet, and so rely on the phone's own:
-# a new script is added here or gets a FONTS entry, never neither. Notations
-# (ipa, braille) are drawn by the app itself.
-NO_FONT_YET = {"arabic", "shahmukhi", "thai", "meitei_mayek", "brahmi", "ipa", "braille"}
+# Scripts that have no font in decks/fonts, and so rely on the phone's own: a
+# new script is added here or gets a FONTS entry or a FONT_ALIASES one, never
+# none. Braille is drawn by the app itself (its shadow-dot font ships in it).
+NO_FONT_YET = {"braille"}
 
 
 def _languages() -> list[dict]:
@@ -60,15 +57,17 @@ class LanguagesList(unittest.TestCase):
             with self.subTest(code=entry["code"]):
                 self.assertIn(entry.get("verification", "none"), {"none", "some", "full"})
 
-    def test_popular_is_a_boolean_and_is_the_owners_eight(self) -> None:
+    def test_popular_is_a_boolean_and_is_the_tiles_in_the_owners_order(self) -> None:
         for entry in self.langs:
             with self.subTest(code=entry["code"]):
                 self.assertIsInstance(entry.get("popular", False), bool)
-        popular = sorted(e["name"] for e in self.langs if e.get("popular"))
+        # The eight big tiles of Add a language, in file order (owner,
+        # 2026-11-16); Mandarin Chinese is in the full list only.
+        popular = [e["name"] for e in self.langs if e.get("popular")]
         self.assertEqual(
             popular,
-            ["Bengali", "French", "Hindustani", "Japanese", "Kannada",
-             "Mandarin Chinese", "Marathi", "Spanish"],
+            ["Spanish", "French", "Telugu", "Hindustani", "Bengali",
+             "Marathi", "Kannada", "Japanese"],
         )
 
     def test_codes_are_unique(self) -> None:
@@ -117,13 +116,35 @@ class LanguagesList(unittest.TestCase):
 
     def test_every_script_has_a_font_or_is_known_to_have_none(self) -> None:
         used = {s for e in self.langs for s in e.get("scripts", [])}
-        for script in sorted(used - BUNDLED_SCRIPTS):
+        for script in sorted(used):
             with self.subTest(script=script):
-                self.assertTrue(script in deck_index.FONTS or script in NO_FONT_YET,
-                                f"{script} has no FONTS entry and is not in NO_FONT_YET")
+                self.assertTrue(
+                    script in deck_index.FONTS or script in deck_index.FONT_ALIASES
+                    or script in NO_FONT_YET,
+                    f"{script} has no FONTS entry, alias or NO_FONT_YET entry")
         for script in NO_FONT_YET:
             with self.subTest(stale=script):
                 self.assertNotIn(script, deck_index.FONTS)
+                self.assertNotIn(script, deck_index.FONT_ALIASES)
+
+    def test_aliases_point_at_fonts_and_match_the_app(self) -> None:
+        for script, target in deck_index.FONT_ALIASES.items():
+            with self.subTest(script=script):
+                self.assertIn(target, deck_index.FONTS)
+                self.assertNotIn(script, deck_index.FONTS)
+        dart = (REPO / "lib" / "core" / "decks" / "script_fonts.dart").read_text("utf-8")
+        block = dart[dart.index("scriptFontAliases"):]
+        block = block[:block.index("};")]
+        self.assertEqual(dict(re.findall(r"'(\w+)': '(\w+)'", block)),
+                         deck_index.FONT_ALIASES)
+
+    def test_content_fonts_match_the_app_and_every_language_lists_latin(self) -> None:
+        dart = (REPO / "lib" / "core" / "decks" / "script_fonts.dart").read_text("utf-8")
+        block = dart[dart.index("contentFontScripts"):]
+        block = block[:block.index("];")]
+        self.assertEqual(tuple(re.findall(r"'(\w+)'", block)), deck_index.CONTENT_FONTS)
+        for script in deck_index.CONTENT_FONTS:
+            self.assertEqual(deck_index.FONTS[script][0], "Noto Sans")
 
     def test_santali_and_yiddish_scripts_have_their_fonts(self) -> None:
         for script in ("ol_chiki", "hebrew"):
@@ -137,17 +158,21 @@ class LanguagesList(unittest.TestCase):
     def test_persian_and_pashto_are_drawn_in_naskh_and_match_the_app(self) -> None:
         self.assertEqual(deck_index.LANGUAGE_FONTS, {
             ("fa", "perso_arabic"): "perso_arabic_naskh",
-            ("ps", "perso_arabic"): "perso_arabic_naskh"})
+            ("ps", "perso_arabic"): "perso_arabic_naskh",
+            ("sd", "perso_arabic"): "perso_arabic_naskh",
+            ("ks", "perso_arabic"): "perso_arabic_naskh"})
         self.assertEqual(deck_index.FONTS["perso_arabic_naskh"][0], "Noto Naskh Arabic")
         dart = (REPO / "lib" / "core" / "decks" / "script_fonts.dart").read_text("utf-8")
         in_app = dict(re.findall(r"'(\w+:\w+)': '(\w+)'", dart))
         in_tool = {f"{c}:{s}": f for (c, s), f in deck_index.LANGUAGE_FONTS.items()}
         self.assertEqual(in_app, in_tool)
-        # Hindustani keeps the Nastaliq font.
+        # Hindustani keeps the Nastaliq font. The shared Latin companion is
+        # appended where decks/fonts/latin exists (decks-live), so it is left out.
         fonts = deck_index._font_entries(["devanagari", "perso_arabic"], "hi")
-        self.assertEqual([f["script"] for f in fonts], ["devanagari", "perso_arabic"])
+        self.assertEqual([f["script"] for f in fonts if f["script"] != "latin"],
+                         ["devanagari", "perso_arabic"])
         fonts = deck_index._font_entries(["perso_arabic"], "fa")
-        self.assertEqual([(f["script"], f["family"]) for f in fonts],
+        self.assertEqual([(f["script"], f["family"]) for f in fonts if f["script"] != "latin"],
                          [("perso_arabic_naskh", "Noto Naskh Arabic")])
         for entry in self.langs:
             if entry["code"] in ("fa", "ps"):
