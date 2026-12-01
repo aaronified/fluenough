@@ -1,4 +1,4 @@
-# Unit fa-market of the Persian A1 path (worker fa-D). 8 words for the market and trade. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry.
+# Unit fa-market of the Persian A1 path (worker fa-D). 7 words for the market and trade. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry.
 schema: 1
 id: "fa-market"
 part: "core"
@@ -80,18 +80,6 @@ cards:
     examples:
       - { target: "خریدار اینجا است.", reading: "xaridâr injâ ast.", ipa: "xæɾiˈdɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "خریدار خوب است.", reading: "xaridâr xub ast.", ipa: "xæɾiˈdɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
-  - id: "fa-2426"
-    target: "فروشنده"
-    reading: "forušande"
-    ipa: "foɾuʃænˈde"
-    pos: "noun"
-    tags: ["market"]
-    notes:
-      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D9%88%D8%B4%D9%86%D8%AF%D9%87" }
-    bases: "self"
-    examples:
-      - { target: "فروشنده اینجا است.", reading: "forušande injâ ast.", ipa: "foɾuʃænˈde inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "فروشنده آنجا است.", reading: "forušande ânjâ ast.", ipa: "foɾuʃænˈde ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2427"
     target: "معامله"
     reading: "moʿâmele"

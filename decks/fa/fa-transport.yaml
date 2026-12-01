@@ -1,4 +1,4 @@
-# Unit fa-transport of the Persian A1 path (worker fa-D). 11 words for travel and transport. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry.
+# Unit fa-transport of the Persian A1 path (worker fa-D). 10 words for travel and transport. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry.
 schema: 1
 id: "fa-transport"
 part: "core"
@@ -92,18 +92,6 @@ cards:
     examples:
       - { target: "دوچرخه خوب است.", reading: "dočarxe xub ast.", ipa: "dotʃæɾˈxe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "یک دوچرخه، لطفا.", reading: "yek dočarxe, lotfan.", ipa: "jek dotʃæɾˈxe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
-  - id: "fa-2567"
-    target: "راننده"
-    reading: "rânande"
-    ipa: "ɾɒːnænˈde"
-    pos: "noun"
-    tags: ["transport"]
-    notes:
-      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%86%D9%86%D8%AF%D9%87" }
-    bases: "self"
-    examples:
-      - { target: "راننده اینجا است.", reading: "rânande injâ ast.", ipa: "ɾɒːnænˈde inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "راننده آنجا است.", reading: "rânande ânjâ ast.", ipa: "ɾɒːnænˈde ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2568"
     target: "فرودگاه"
     reading: "furudgâh"
