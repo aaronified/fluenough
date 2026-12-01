@@ -21,23 +21,23 @@ cards:
   - id: "nl-3001"
     target: "links"
     ipa: "lɪŋks"
-    pos: "adj"
+    pos: "adv"
     tags: ["directions"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
       - { target: "Ga links.", ipa: "ɣaː lɪŋks", bases: [{ word: "Ga", base: "gaan" }, { word: "links", base: "links" }] }
-      - { target: "Dat is de linkse weg.", ipa: "dɑt ɪs də ˈlɪŋksə ʋɛx", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "linkse", base: "links" }, { word: "weg", base: "weg" }] }
+      - { target: "Het huis is links.", ipa: "ɦɛt ɦœys ɪs lɪŋks", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "links", base: "links" }] }
   - id: "nl-3002"
     target: "rechts"
     ipa: "rɛxts"
-    pos: "adj"
+    pos: "adv"
     tags: ["directions"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
       - { target: "Ga rechts.", ipa: "ɣaː rɛxts", bases: [{ word: "Ga", base: "gaan" }, { word: "rechts", base: "rechts" }] }
-      - { target: "Dat is de rechtse weg.", ipa: "dɑt ɪs də ˈrɛxtsə ʋɛx", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "rechtse", base: "rechts" }, { word: "weg", base: "weg" }] }
+      - { target: "Het huis is rechts.", ipa: "ɦɛt ɦœys ɪs rɛxts", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "rechts", base: "rechts" }] }
   - id: "nl-3003"
     target: "richting"
     ipa: "ˈrɪxtɪŋ"
@@ -49,7 +49,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "richtingen" }]
     examples:
       - { target: "Ik ga in de richting van het huis.", ipa: "ɪk ɣaː ɪn də ˈrɪxtɪŋ vɑn ɦɛt ɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "richting", base: "richting" }, { word: "van", base: "van" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
-      - { target: "Dat is de richting van het water.", ipa: "dɑt ɪs də ˈrɪxtɪŋ vɑn ɦɛt ˈʋaːtər", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "richting", base: "richting" }, { word: "van", base: "van" }, { word: "het", base: "het" }, { word: "water", base: "water" }] }
+      - { target: "Is dit de goede richting?", ipa: "ɪs dɪt də ˈɣudə ˈrɪxtɪŋ", bases: [{ word: "Is", base: "zijn" }, { word: "dit", base: "dit" }, { word: "de", base: "de" }, { word: "goede", base: "goed" }, { word: "richting", base: "richting" }] }
   - id: "nl-3004"
     target: "weg"
     ipa: "ʋɛx"
@@ -73,7 +73,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "bruggen" }]
     examples:
       - { target: "De brug is lang.", ipa: "də brʏx ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "brug", base: "brug" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
-      - { target: "Ga over de brug.", ipa: "ɣaː ˈoːvər də brʏx", bases: [{ word: "Ga", base: "gaan" }, { word: "over", base: "over" }, { word: "de", base: "de" }, { word: "brug", base: "brug" }] }
+      - { target: "Ga over de brug.", ipa: "ɣaː ˈoːvər də brʏx", bases: [{ word: "Ga", base: "gaan" }, { word: "over", base: "oversteken" }, { word: "de", base: "de" }, { word: "brug", base: "brug" }] }
   - id: "nl-3006"
     target: "verkeerslicht"
     ipa: "vərˈkeːrslɪxt"
@@ -130,8 +130,8 @@ cards:
     notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Steek hier over.", ipa: "steːk ɦir ˈoːvər", bases: [{ word: "Steek", base: "oversteken" }, { word: "hier", base: "hier" }, { word: "over", base: "over" }] }
-      - { target: "Je steekt de weg over.", ipa: "jə steːkt də ʋɛx ˈoːvər", bases: [{ word: "Je", base: "je" }, { word: "steekt", base: "oversteken" }, { word: "de", base: "de" }, { word: "weg", base: "weg" }, { word: "over", base: "over" }] }
+      - { target: "Steek hier over.", ipa: "steːk ɦir ˈoːvər", bases: [{ word: "Steek", base: "oversteken" }, { word: "hier", base: "hier" }, { word: "over", base: "oversteken" }] }
+      - { target: "Je steekt de weg over.", ipa: "jə steːkt də ʋɛx ˈoːvər", bases: [{ word: "Je", base: "je" }, { word: "steekt", base: "oversteken" }, { word: "de", base: "de" }, { word: "weg", base: "weg" }, { word: "over", base: "oversteken" }] }
   - id: "nl-3011"
     target: "rechtsaf"
     ipa: "ˈrɛxtsɑf"
@@ -152,3 +152,25 @@ cards:
     examples:
       - { target: "Daar ga je linksaf.", ipa: "daːr ɣaː jə ˈlɪŋksɑf", bases: [{ word: "Daar", base: "daar" }, { word: "ga", base: "gaan" }, { word: "je", base: "je" }, { word: "linksaf", base: "linksaf" }] }
       - { target: "Ga linksaf.", ipa: "ɣaː ˈlɪŋksɑf", bases: [{ word: "Ga", base: "gaan" }, { word: "linksaf", base: "linksaf" }] }
+  - id: "nl-3013"
+    target: "kruispunt"
+    ipa: "ˈkrœyspʏnt"
+    pos: "noun"
+    gender: "n"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kruispunten" }]
+    examples:
+      - { target: "Het kruispunt is druk.", ipa: "ɦɛt ˈkrœyspʏnt ɪs drʏk", bases: [{ word: "Het", base: "het" }, { word: "kruispunt", base: "kruispunt" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Daar is het kruispunt.", ipa: "daːr ɪs ɦɛt ˈkrœyspʏnt", bases: [{ word: "Daar", base: "daar" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "kruispunt", base: "kruispunt" }] }
+  - id: "nl-3014"
+    target: "afslaan"
+    ipa: "ˈɑfslaːn"
+    pos: "verb"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Sla hier af.", ipa: "slaː ɦir ɑf", bases: [{ word: "Sla", base: "afslaan" }, { word: "hier", base: "hier" }, { word: "af", base: "afslaan" }] }
+      - { target: "Daar slaat de weg af.", ipa: "daːr slaːt də ʋɛx ɑf", bases: [{ word: "Daar", base: "daar" }, { word: "slaat", base: "afslaan" }, { word: "de", base: "de" }, { word: "weg", base: "weg" }, { word: "af", base: "afslaan" }] }

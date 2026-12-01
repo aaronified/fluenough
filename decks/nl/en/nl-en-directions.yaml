@@ -5,7 +5,7 @@ core: "nl-directions"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Directions"
 license: "CC-BY-SA-4.0"
-description: "Asking the way and giving directions: straight on, left, right, to the left, to the right, the direction, the road, the bridge, the traffic light, a map, an address, a kilometre, and crossing the road. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Asking the way and giving directions: straight on, left, right, to the left, to the right, the direction, the road, the bridge, the traffic light, a map, an address, a kilometre, a crossroads, and crossing the road and turning off. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -31,39 +31,37 @@ cards:
   "nl-3001":
     native: "left"
     notes:
-      "n1": "Links is left, an adjective. Before a de-word it takes the -e form linkse, as in de linkse weg (the left road)."
+      "n1": "Links is left, an adverb: it says where something is or which way to go, as in het huis is links (the house is on the left) and ga links (go left). The same word is also an adjective for the political left."
     examples:
       "Ga links.":
         native: "Turn left."
         bases:
           "Ga": "Turn"
           "links": "left"
-      "Dat is de linkse weg.":
-        native: "That is the left road."
+      "Het huis is links.":
+        native: "The house is on the left."
         bases:
-          "Dat": "that"
+          "Het": "The"
+          "huis": "house"
           "is": "is"
-          "de": "the"
-          "linkse": "left"
-          "weg": "road"
+          "links": "on the left"
   "nl-3002":
     native: "right"
     notes:
-      "n1": "Rechts is right, an adjective. Before a de-word it takes the -e form rechtse, as in de rechtse weg (the right road)."
+      "n1": "Rechts is right, an adverb: it says where something is or which way to go, as in het huis is rechts (the house is on the right) and ga rechts (go right). The same word is also an adjective for the political right."
     examples:
       "Ga rechts.":
         native: "Turn right."
         bases:
           "Ga": "Turn"
           "rechts": "right"
-      "Dat is de rechtse weg.":
-        native: "That is the right road."
+      "Het huis is rechts.":
+        native: "The house is on the right."
         bases:
-          "Dat": "that"
+          "Het": "The"
+          "huis": "house"
           "is": "is"
-          "de": "the"
-          "rechtse": "right"
-          "weg": "road"
+          "rechts": "on the right"
   "nl-3003":
     native: "direction"
     notes:
@@ -81,20 +79,18 @@ cards:
           "van": "of"
           "het": "it"
           "huis": "house"
-      "Dat is de richting van het water.":
-        native: "That is the direction of the water."
+      "Is dit de goede richting?":
+        native: "Is this the right direction?"
         bases:
-          "Dat": "that"
-          "is": "is"
+          "Is": "Is"
+          "dit": "this"
           "de": "the"
+          "goede": "right"
           "richting": "direction"
-          "van": "of"
-          "het": "it"
-          "water": "water"
   "nl-3004":
     native: "road"
     notes:
-      "n1": "Weg is road or way, a de-word, de weg, with the plural wegen. It is the everyday word for a road."
+      "n1": "Weg is road or way, a de-word, de weg, with the plural wegen. It is the everyday word for a road; the same word is also an adverb meaning away."
     forms: { "pl": "plural" }
     examples:
       "De weg is lang.":
@@ -137,7 +133,7 @@ cards:
   "nl-3006":
     native: "traffic light"
     notes:
-      "n1": "Verkeerslicht is traffic light, a het-word, het verkeerslicht, with the plural verkeerslichten. Verkeer means traffic."
+      "n1": "Verkeerslicht is traffic light, a het-word, het verkeerslicht, with the plural verkeerslichten. Verkeer means traffic; in everyday speech people also say stoplicht."
     forms: { "pl": "plural" }
     examples:
       "Het verkeerslicht is rood.":
@@ -157,7 +153,7 @@ cards:
   "nl-3007":
     native: "map"
     notes:
-      "n1": "Kaart is map. It is a de-word, de kaart, with the plural kaarten. The first sense in the dictionary is card, but in directions it means a map."
+      "n1": "Kaart is map here. It is a de-word, de kaart, with the plural kaarten; the same word also means a card, such as a postcard or a playing card, and the menu in a restaurant."
     forms: { "pl": "plural" }
     examples:
       "Heb je een kaart?":
@@ -204,7 +200,7 @@ cards:
     forms: { "pl": "plural" }
     examples:
       "Het is tien kilometer naar huis.":
-        native: "It is ten kilometres to the house."
+        native: "It is ten kilometres home."
         bases:
           "Het": "it"
           "is": "is"
@@ -240,7 +236,7 @@ cards:
           "weg": "road"
           "over": "across"
   "nl-3011":
-    native: "towards the right"
+    native: "to the right (when turning)"
     notes:
       "n1": "Rechtsaf is towards the right, an adverb of direction, as in ga rechtsaf (turn right). It is made from rechts and af."
     examples:
@@ -257,7 +253,7 @@ cards:
           "Ga": "Turn"
           "rechtsaf": "towards the right"
   "nl-3012":
-    native: "towards the left"
+    native: "to the left (when turning)"
     notes:
       "n1": "Linksaf is towards the left, an adverb of direction, as in ga linksaf (turn left). It is made from links and af."
     examples:
@@ -273,3 +269,43 @@ cards:
         bases:
           "Ga": "Turn"
           "linksaf": "towards the left"
+  "nl-3013":
+    native: "crossroads"
+    notes:
+      "n1": "Kruispunt is crossroads or intersection, a het-word, het kruispunt, with the plural kruispunten. It is made from kruis (cross) and punt (point)."
+    forms: { "pl": "plural" }
+    examples:
+      "Het kruispunt is druk.":
+        native: "The crossroads is busy."
+        bases:
+          "Het": "The"
+          "kruispunt": "crossroads"
+          "is": "is"
+          "druk": "busy"
+      "Daar is het kruispunt.":
+        native: "There is the crossroads."
+        bases:
+          "Daar": "There"
+          "is": "is"
+          "het": "the"
+          "kruispunt": "crossroads"
+  "nl-3014":
+    native: "to turn off"
+    notes:
+      "n1": "Afslaan is to turn off, to take a side road, a separable verb with the prefix af. In a main clause the prefix goes to the end, as in je slaat af (you turn off)."
+      "n2": "It is irregular, like slaan: the forms are ik sla af, jij slaat af, wij slaan af; the past is sloeg af and the participle afgeslagen."
+    examples:
+      "Sla hier af.":
+        native: "Turn off here."
+        bases:
+          "Sla": "Turn"
+          "hier": "here"
+          "af": "off"
+      "Daar slaat de weg af.":
+        native: "The road turns off there."
+        bases:
+          "Daar": "There"
+          "slaat": "turns"
+          "de": "the"
+          "weg": "road"
+          "af": "off"
