@@ -55,7 +55,8 @@ units:
       - { id: "family-heard", text: { "en": "A short spoken passage in Ukrainian on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Ukrainian on the theme family" } }
-  - planned: { id: "uk-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["uk-numbers-1-20", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Ukrainian on the theme numbers 1 to 20" } }
     reading_passages:

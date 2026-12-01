@@ -23,3 +23,6 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1442 | family | note | Plurals брати, сестри, дочки, діди, дядьки and the stress on дочка's plural: read from the candidate's plural field, not checked in a source | UK1 | 2026-12-01 |
 | unit-level | family | word | Candidates capped at 50 and missing mother-in-law, daughter-in-law, sibling, spouse, godmother, twin, kin, mom: the unit is short of the plan's 27 | UK1 | 2026-12-01 |
 | unit-level | family | word | батько and мама are already cards in first-words (uk-0119, uk-0120): not repeated here | UK1 | 2026-12-01 |
+| uk-1519 | numbers-1-20 | note | двадцять note calls 20 'the first of the tens': is that wording right for a learner, or should it say only that it is the word for 20 | UK1 | 2026-12-01 |
+| uk-1520 | numbers-1-20 | meaning | нуль glossed zero (0); check the learner sense for zero in counting | UK1 | 2026-12-01 |
+| unit-level | numbers-1-20 | word | Eleven words only: the candidates for 1 to 10 (один, два, три ... десять) are already cards in first-words (uk-0109 to uk-0118), so they are not repeated. Collective numerals (двоє, троє) and grade senses (двійка, п'ятірка) are dropped as noise; ordinals are out of scope. The unit is short of the plan's 22 | UK1 | 2026-12-01 |
