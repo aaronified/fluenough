@@ -121,7 +121,7 @@ cards:
     pos: "noun"
     gender: "common"
     tags: ["clothes"]
-    notes: [{ id: "n1", kind: "note" }]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "mutsen" }]
     examples:
@@ -316,8 +316,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "modes" }]
     examples:
-      - { target: "De mode is leuk.", ipa: "də ˈmoːdə ɪs løːk", bases: [{ word: "De", base: "de" }, { word: "mode", base: "mode" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
-      - { target: "Dat is de mode.", ipa: "dɑt ɪs də ˈmoːdə", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "mode", base: "mode" }] }
+      - { target: "Mode is leuk.", ipa: "ˈmoːdə ɪs løːk", bases: [{ word: "Mode", base: "mode" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
+      - { target: "Mode is duur.", ipa: "ˈmoːdə ɪs dyr", bases: [{ word: "Mode", base: "mode" }, { word: "is", base: "zijn" }, { word: "duur", base: "duur" }] }
   - id: "nl-3626"
     target: "kleur"
     ipa: "kløːr"
