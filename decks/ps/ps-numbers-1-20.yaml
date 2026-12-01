@@ -1,0 +1,182 @@
+# Unit of the Pashto A1 path (ps-numbers-1-20): the numbers 1 to 20 (one to five and ten are in the first words). Sources read: en.wiktionary.org entries of each number.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-numbers-1-20"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-1-20"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-1600"
+    target: "څلور"
+    reading: "śalór"
+    ipa: "tsaˈlor"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%85%D9%84%D9%88%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "زموږ کور څلور کوټې لري.", reading: "zmuǵ kor śalór kóṭe lári.", ipa: "zmuʐ kor tsaˈlor ˈkoʈe ˈlari", bases: [{ word: "زموږ", base: "زموږ", reading: "zmuǵ" }, { word: "کور", base: "کور", reading: "kor" }, { word: "څلور", base: "څلور", reading: "śalór" }, { word: "کوټې", base: "کوټه", reading: "kóṭe" }, { word: "لري", base: "لرل", reading: "lári" }] }
+      - { target: "درې، څلور، پنځه.", reading: "dre, śalór, pinźə́.", ipa: "dre tsaˈlor pinˈdzə", bases: [{ word: "درې", base: "درې", reading: "dre" }, { word: "څلور", base: "څلور", reading: "śalór" }, { word: "پنځه", base: "پنځه", reading: "pinźə́" }] }
+  - id: "ps-1601"
+    target: "شپږ"
+    reading: "špaǵ"
+    ipa: "ʃpaʐ"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%DA%96" }]
+    bases: "self"
+    examples:
+      - { target: "زموږ کور شپږ کوټې لري.", reading: "zmuǵ kor špaǵ kóṭe lári.", ipa: "zmuʐ kor ʃpaʐ ˈkoʈe ˈlari", bases: [{ word: "زموږ", base: "زموږ", reading: "zmuǵ" }, { word: "کور", base: "کور", reading: "kor" }, { word: "شپږ", base: "شپږ", reading: "špaǵ" }, { word: "کوټې", base: "کوټه", reading: "kóṭe" }, { word: "لري", base: "لرل", reading: "lári" }] }
+      - { target: "پنځه، شپږ، اووه.", reading: "pinźə́, špaǵ, uwə́.", ipa: "pinˈdzə ʃpaʐ uˈwə", bases: [{ word: "پنځه", base: "پنځه", reading: "pinźə́" }, { word: "شپږ", base: "شپږ", reading: "špaǵ" }, { word: "اووه", base: "اووه", reading: "uwə́" }] }
+  - id: "ps-1602"
+    target: "اووه"
+    reading: "uwə́"
+    ipa: "uˈwə"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%88%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "زموږ کور اووه کوټې لري.", reading: "zmuǵ kor uwə́ kóṭe lári.", ipa: "zmuʐ kor uˈwə ˈkoʈe ˈlari", bases: [{ word: "زموږ", base: "زموږ", reading: "zmuǵ" }, { word: "کور", base: "کور", reading: "kor" }, { word: "اووه", base: "اووه", reading: "uwə́" }, { word: "کوټې", base: "کوټه", reading: "kóṭe" }, { word: "لري", base: "لرل", reading: "lári" }] }
+      - { target: "شپږ، اووه، اته.", reading: "špaǵ, uwə́, atə́.", ipa: "ʃpaʐ uˈwə aˈtə", bases: [{ word: "شپږ", base: "شپږ", reading: "špaǵ" }, { word: "اووه", base: "اووه", reading: "uwə́" }, { word: "اته", base: "اته", reading: "atə́" }] }
+  - id: "ps-1603"
+    target: "اته"
+    reading: "atə́"
+    ipa: "aˈtə"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "زموږ کور اته کوټې لري.", reading: "zmuǵ kor atə́ kóṭe lári.", ipa: "zmuʐ kor aˈtə ˈkoʈe ˈlari", bases: [{ word: "زموږ", base: "زموږ", reading: "zmuǵ" }, { word: "کور", base: "کور", reading: "kor" }, { word: "اته", base: "اته", reading: "atə́" }, { word: "کوټې", base: "کوټه", reading: "kóṭe" }, { word: "لري", base: "لرل", reading: "lári" }] }
+      - { target: "اووه، اته، نهه.", reading: "uwə́, atə́, nəh.", ipa: "uˈwə aˈtə nəh", bases: [{ word: "اووه", base: "اووه", reading: "uwə́" }, { word: "اته", base: "اته", reading: "atə́" }, { word: "نهه", base: "نهه", reading: "nəh" }] }
+  - id: "ps-1604"
+    target: "نهه"
+    reading: "nəh"
+    ipa: "nəh"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%87%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "زموږ کور نهه کوټې لري.", reading: "zmuǵ kor nəh kóṭe lári.", ipa: "zmuʐ kor nəh ˈkoʈe ˈlari", bases: [{ word: "زموږ", base: "زموږ", reading: "zmuǵ" }, { word: "کور", base: "کور", reading: "kor" }, { word: "نهه", base: "نهه", reading: "nəh" }, { word: "کوټې", base: "کوټه", reading: "kóṭe" }, { word: "لري", base: "لرل", reading: "lári" }] }
+      - { target: "اته، نهه، لس.", reading: "atə́, nəh, las.", ipa: "aˈtə nəh las", bases: [{ word: "اته", base: "اته", reading: "atə́" }, { word: "نهه", base: "نهه", reading: "nəh" }, { word: "لس", base: "لس", reading: "las" }] }
+  - id: "ps-1605"
+    target: "یوولس"
+    reading: "yawólas"
+    ipa: "jaˈwolas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D9%88%D9%88%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "لس، یوولس، دوولس.", reading: "las, yawólas, dwólas.", ipa: "las jaˈwolas ˈdwolas", bases: [{ word: "لس", base: "لس", reading: "las" }, { word: "یوولس", base: "یوولس", reading: "yawólas" }, { word: "دوولس", base: "دوولس", reading: "dwólas" }] }
+      - { target: "لس، یوولس.", reading: "las, yawólas.", ipa: "las jaˈwolas", bases: [{ word: "لس", base: "لس", reading: "las" }, { word: "یوولس", base: "یوولس", reading: "yawólas" }] }
+  - id: "ps-1606"
+    target: "دوولس"
+    reading: "dwólas"
+    ipa: "ˈdwolas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%88%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "یوولس، دوولس، دیارلس.", reading: "yawólas, dwólas, dyā́rləs.", ipa: "jaˈwolas ˈdwolas ˈdjɑrləs", bases: [{ word: "یوولس", base: "یوولس", reading: "yawólas" }, { word: "دوولس", base: "دوولس", reading: "dwólas" }, { word: "دیارلس", base: "دیارلس", reading: "dyā́rləs" }] }
+      - { target: "یوولس، دوولس.", reading: "yawólas, dwólas.", ipa: "jaˈwolas ˈdwolas", bases: [{ word: "یوولس", base: "یوولس", reading: "yawólas" }, { word: "دوولس", base: "دوولس", reading: "dwólas" }] }
+  - id: "ps-1607"
+    target: "دیارلس"
+    reading: "dyā́rləs"
+    ipa: "ˈdjɑrləs"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%D8%A7%D8%B1%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "دوولس، دیارلس، څوارلس.", reading: "dwólas, dyā́rləs, śwā́rlas.", ipa: "ˈdwolas ˈdjɑrləs ˈtswɑrlas", bases: [{ word: "دوولس", base: "دوولس", reading: "dwólas" }, { word: "دیارلس", base: "دیارلس", reading: "dyā́rləs" }, { word: "څوارلس", base: "څوارلس", reading: "śwā́rlas" }] }
+      - { target: "دوولس، دیارلس.", reading: "dwólas, dyā́rləs.", ipa: "ˈdwolas ˈdjɑrləs", bases: [{ word: "دوولس", base: "دوولس", reading: "dwólas" }, { word: "دیارلس", base: "دیارلس", reading: "dyā́rləs" }] }
+  - id: "ps-1608"
+    target: "څوارلس"
+    reading: "śwā́rlas"
+    ipa: "ˈtswɑrlas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%85%D9%88%D8%A7%D8%B1%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "دیارلس، څوارلس، پنځلس.", reading: "dyā́rləs, śwā́rlas, pinźə́las.", ipa: "ˈdjɑrləs ˈtswɑrlas pinˈdzəlas", bases: [{ word: "دیارلس", base: "دیارلس", reading: "dyā́rləs" }, { word: "څوارلس", base: "څوارلس", reading: "śwā́rlas" }, { word: "پنځلس", base: "پنځلس", reading: "pinźə́las" }] }
+      - { target: "دیارلس، څوارلس.", reading: "dyā́rləs, śwā́rlas.", ipa: "ˈdjɑrləs ˈtswɑrlas", bases: [{ word: "دیارلس", base: "دیارلس", reading: "dyā́rləs" }, { word: "څوارلس", base: "څوارلس", reading: "śwā́rlas" }] }
+  - id: "ps-1609"
+    target: "پنځلس"
+    reading: "pinźə́las"
+    ipa: "pinˈdzəlas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%86%DA%81%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "څوارلس، پنځلس، شپاړس.", reading: "śwā́rlas, pinźə́las, špā́ṛəs.", ipa: "ˈtswɑrlas pinˈdzəlas ˈʃpɑɽəs", bases: [{ word: "څوارلس", base: "څوارلس", reading: "śwā́rlas" }, { word: "پنځلس", base: "پنځلس", reading: "pinźə́las" }, { word: "شپاړس", base: "شپاړس", reading: "špā́ṛəs" }] }
+      - { target: "څوارلس، پنځلس.", reading: "śwā́rlas, pinźə́las.", ipa: "ˈtswɑrlas pinˈdzəlas", bases: [{ word: "څوارلس", base: "څوارلس", reading: "śwā́rlas" }, { word: "پنځلس", base: "پنځلس", reading: "pinźə́las" }] }
+  - id: "ps-1610"
+    target: "شپاړس"
+    reading: "špā́ṛəs"
+    ipa: "ˈʃpɑɽəs"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%D8%A7%DA%93%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "پنځلس، شپاړس، اوولس.", reading: "pinźə́las, špā́ṛəs, uwəlás.", ipa: "pinˈdzəlas ˈʃpɑɽəs uwəˈlas", bases: [{ word: "پنځلس", base: "پنځلس", reading: "pinźə́las" }, { word: "شپاړس", base: "شپاړس", reading: "špā́ṛəs" }, { word: "اوولس", base: "اوولس", reading: "uwəlás" }] }
+      - { target: "پنځلس، شپاړس.", reading: "pinźə́las, špā́ṛəs.", ipa: "pinˈdzəlas ˈʃpɑɽəs", bases: [{ word: "پنځلس", base: "پنځلس", reading: "pinźə́las" }, { word: "شپاړس", base: "شپاړس", reading: "špā́ṛəs" }] }
+  - id: "ps-1611"
+    target: "اوولس"
+    reading: "uwəlás"
+    ipa: "uwəˈlas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%88%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "شپاړس، اوولس، اتلس.", reading: "špā́ṛəs, uwəlás, atəlás.", ipa: "ˈʃpɑɽəs uwəˈlas atəˈlas", bases: [{ word: "شپاړس", base: "شپاړس", reading: "špā́ṛəs" }, { word: "اوولس", base: "اوولس", reading: "uwəlás" }, { word: "اتلس", base: "اتلس", reading: "atəlás" }] }
+      - { target: "شپاړس، اوولس.", reading: "špā́ṛəs, uwəlás.", ipa: "ˈʃpɑɽəs uwəˈlas", bases: [{ word: "شپاړس", base: "شپاړس", reading: "špā́ṛəs" }, { word: "اوولس", base: "اوولس", reading: "uwəlás" }] }
+  - id: "ps-1612"
+    target: "اتلس"
+    reading: "atəlás"
+    ipa: "atəˈlas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "اوولس، اتلس، نولس.", reading: "uwəlás, atəlás, núlas.", ipa: "uwəˈlas atəˈlas ˈnulas", bases: [{ word: "اوولس", base: "اوولس", reading: "uwəlás" }, { word: "اتلس", base: "اتلس", reading: "atəlás" }, { word: "نولس", base: "نولس", reading: "núlas" }] }
+      - { target: "اوولس، اتلس.", reading: "uwəlás, atəlás.", ipa: "uwəˈlas atəˈlas", bases: [{ word: "اوولس", base: "اوولس", reading: "uwəlás" }, { word: "اتلس", base: "اتلس", reading: "atəlás" }] }
+  - id: "ps-1613"
+    target: "نولس"
+    reading: "núlas"
+    ipa: "ˈnulas"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D9%84%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "اتلس، نولس، شل.", reading: "atəlás, núlas, šəl.", ipa: "atəˈlas ˈnulas ʃəl", bases: [{ word: "اتلس", base: "اتلس", reading: "atəlás" }, { word: "نولس", base: "نولس", reading: "núlas" }, { word: "شل", base: "شل", reading: "šəl" }] }
+      - { target: "اتلس، نولس.", reading: "atəlás, núlas.", ipa: "atəˈlas ˈnulas", bases: [{ word: "اتلس", base: "اتلس", reading: "atəlás" }, { word: "نولس", base: "نولس", reading: "núlas" }] }
+  - id: "ps-1614"
+    target: "شل"
+    reading: "šəl"
+    ipa: "ʃəl"
+    pos: "other"
+    tags: ["numbers-1-20"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "اتلس، نولس، شل.", reading: "atəlás, núlas, šəl.", ipa: "atəˈlas ˈnulas ʃəl", bases: [{ word: "اتلس", base: "اتلس", reading: "atəlás" }, { word: "نولس", base: "نولس", reading: "núlas" }, { word: "شل", base: "شل", reading: "šəl" }] }
+      - { target: "نولس، شل.", reading: "núlas, šəl.", ipa: "ˈnulas ʃəl", bases: [{ word: "نولس", base: "نولس", reading: "núlas" }, { word: "شل", base: "شل", reading: "šəl" }] }
+  - id: "ps-1690"
+    kind: "set"
+    members: [{ ref: "ps-0108" }, { ref: "ps-0109" }, { ref: "ps-0110" }, { ref: "ps-1600" }, { ref: "ps-0111" }, { ref: "ps-1601" }, { ref: "ps-1602" }, { ref: "ps-1603" }, { ref: "ps-1604" }, { ref: "ps-0112" }]
+  - id: "ps-1691"
+    kind: "set"
+    members: [{ ref: "ps-0112" }, { ref: "ps-1605" }, { ref: "ps-1606" }, { ref: "ps-1607" }, { ref: "ps-1608" }, { ref: "ps-1609" }, { ref: "ps-1610" }, { ref: "ps-1611" }, { ref: "ps-1612" }, { ref: "ps-1613" }, { ref: "ps-1614" }]
