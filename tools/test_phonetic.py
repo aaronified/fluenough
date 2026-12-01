@@ -504,6 +504,13 @@ class Registry(Tree):
         self.assertEqual((pl.notes, pl.tags, pl.untagged, pl.normalise),
                          (frozenset(), frozenset(), False, ()))
 
+    def test_persian_is_registered_but_takes_no_wiktionary_form(self) -> None:
+        # Rules only, as Greek: the narrow form comes from the rules file.
+        self.assertEqual(ip.DUMP_NAMES["fa"], "Persian")
+        fa = ip.VARIETIES["fa"]
+        self.assertEqual((fa.notes, fa.tags, fa.untagged, fa.normalise),
+                         (frozenset(), frozenset(), False, ()))
+
     def test_marathi_is_registered_but_takes_no_wiktionary_form(self) -> None:
         # #1476: the kaikki.org dump covers about 9% of the course and uses
         # another convention, so the narrow form comes from the rules file.

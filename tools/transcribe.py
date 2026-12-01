@@ -835,6 +835,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return _greek(text, hint)
     if lang == "pl":
         return _polish(text, hint)
+    if lang == "fa":
+        return _persian(text, hint)
     if lang == "ja":
         return japanese(text)
     if lang == "ko":
@@ -4213,6 +4215,176 @@ def greek_ipa(text: str, hint: str | None = None) -> str:
 
 def _greek(text: str, hint: str | None) -> Transcription:
     return Transcription(hint or "", greek_ipa(text, hint), True)
+
+
+# --- Persian -----------------------------------------------------------------
+
+# Standard Persian of Tehran (Perso-Arabic script), broad. Persian writes its
+# long vowels (ا و ی) and not the short ones (a e o), so the IPA cannot be
+# read from the target. It is read from the card's `reading`, a Latin
+# romanisation with every vowel written: [text] is only checked (the same
+# number of words), and [hint], the reading, is the source. Without a reading
+# there is no IPA (CannotRead).
+#
+# The reading's letters (a card writes it lowercase):
+#   vowels   a æ | â ɒː | e e | i i | o o | u u   (no length on i, u: the
+#            Tehran vowels differ in quality, and â is written long because
+#            the decks have always written it so)
+#   plain    b p t d k g f v s z x h m n l, y j, w w, r ɾ, j dʒ
+#   marked   š ʃ, č tʃ, ž ʒ, q ɢ (also ğ, ġ: ق and غ are one sound in
+#            Tehran), ' or ʿ or ʾ ʔ (ء and ع; none is written at the start
+#            of a word, where the glottal onset is predictable)
+#   a doubled consonant is a geminate (bačče bætʃˈtʃe, mohemm), and two
+#   vowels side by side get a glottal stop between them (taʼassof)
+# Hyphens: -e and -ye are the ezafe, an unstressed suffix after the stress of
+# its host (hâl-e hɒːle: ˈhɒːle); any other hyphen joins morphemes into one
+# word (âheste-tar, ketâb-hâ), stressed as one word.
+# Stress: ˈ before the syllable. A word of one syllable has no mark. In a
+# word of two or more it is on the last syllable (nouns, adjectives, adverbs,
+# pronouns), the Persian default; the exceptions are written in the reading:
+# an acute accent on the vowel marks the stressed syllable (finite verbs are
+# stressed on their first syllable: míkonam, bébaxšid, bérou), a grave accent
+# on a vowel marks a word that takes no stress in its phrase (the light verb
+# of a compound verb: sohbát kònid). Two forms need no accent: the negative
+# durative nemi- and the verbs "to be" hastam, nistam (all persons) are
+# always stressed on their first syllable.
+_FA_VOWELS = {"a": "æ", "â": "ɒː", "e": "e", "i": "i", "o": "o", "u": "u"}
+_FA_CONSONANTS = {"b": "b", "p": "p", "t": "t", "d": "d", "k": "k", "g": "ɡ",
+                  "f": "f", "v": "v", "w": "w", "s": "s", "z": "z",
+                  "š": "ʃ", "ž": "ʒ", "x": "x", "h": "h", "m": "m",
+                  "n": "n", "l": "l", "r": "ɾ", "y": "j", "j": "dʒ",
+                  "č": "tʃ", "q": "ɢ", "ğ": "ɢ", "ġ": "ɢ", "ʔ": "ʔ"}
+_FA_EZAFE = {"e": ["e"], "ye": ["j", "e"]}
+_FA_ALWAYS_FIRST = {p + s for p in ("hast", "nist")
+                    for s in ("am", "i", "", "im", "id", "and")}
+_FA_PUNCT = set(".,;:?!()\"“”«»…،؛؟-–—")
+_FA_APOS = set("'’ʼʿʾʻ")
+
+
+def _fa_tokens(text: str) -> list[tuple[str, str, str]]:
+    """Kind ("C" or "V"), IPA and mark ("", "acute", "grave") of each sound of
+    one hyphen-free piece of reading."""
+    out: list[tuple[str, str, str]] = []
+    marks = {"̀": "grave", "́": "acute"}
+    chars = unicodedata.normalize("NFD", text)
+    i = 0
+    while i < len(chars):
+        c = chars[i]
+        i += 1
+        accents = set()
+        while i < len(chars) and unicodedata.category(chars[i]) == "Mn":
+            accents.add(chars[i])
+            i += 1
+        stress = ""
+        for a in accents:
+            if a in marks:
+                stress = marks[a]
+        accents -= set(marks)
+        letter = unicodedata.normalize("NFC", c + "".join(sorted(accents)))
+        if c in _FA_APOS:
+            out.append(("C", "ʔ", ""))
+        elif letter in _FA_VOWELS:
+            if out and out[-1][0] == "V":
+                out.append(("C", "ʔ", ""))
+            out.append(("V", _FA_VOWELS[letter], stress))
+        elif letter in _FA_CONSONANTS:
+            if stress:
+                raise CannotRead(f"a stress mark on a consonant: {text!r}")
+            out.append(("C", _FA_CONSONANTS[letter], ""))
+        else:
+            hint = ""
+            if letter in ("c", "ch", "sh", "zh", "kh", "gh"):
+                hint = " (č š ž x q are written with one letter)"
+            raise CannotRead(
+                f"not a letter of the Persian reading: {letter!r}{hint}")
+    return out
+
+
+def _fa_syllables(tokens: list[tuple[str, str, str]]
+                  ) -> list[tuple[list[str], str]]:
+    """(sounds, mark) of each syllable: a run of consonants between two
+    vowels gives all but its last to the first syllable."""
+    nuclei = [k for k, t in enumerate(tokens) if t[0] == "V"]
+    if not nuclei:
+        raise CannotRead("a Persian word has a vowel")
+    cuts = [0]
+    for a, b in zip(nuclei, nuclei[1:]):
+        cuts.append(b if b - a == 1 else b - 1)
+    cuts.append(len(tokens))
+    return [([t[1] for t in tokens[s:e]],
+             tokens[nuclei[n]][2]) for n, (s, e)
+            in enumerate(zip(cuts, cuts[1:]))]
+
+
+def _fa_unit(pieces: list[str], ezafe: list[str]) -> str:
+    plain = "".join(p for p in pieces)
+    tokens = [t for p in pieces for t in _fa_tokens(p)]
+    if tokens and tokens[0] == ("C", "ʔ", ""):
+        tokens = tokens[1:]      # a vowel-initial word's glottal onset
+    syls = _fa_syllables(tokens)
+    plain = "".join(c for c in unicodedata.normalize("NFD", plain)
+                    if unicodedata.category(c) != "Mn" or c == "̂")
+    total = len(syls) + (1 if ezafe else 0)
+    marks = [m for _, m in syls]
+    stress: int | None
+    if "grave" in marks:
+        stress = None
+    elif "acute" in marks:
+        stress = marks.index("acute")
+    elif (unicodedata.normalize("NFC", plain) in _FA_ALWAYS_FIRST
+          or (plain.startswith("nemi") and len(plain) > 4)):
+        stress = 0
+    else:
+        stress = len(syls) - 1
+    parts = ["".join(s) for s, _ in syls]
+    if ezafe:
+        parts.append("".join(ezafe))
+    if stress is not None and total > 1:
+        parts[stress] = "ˈ" + parts[stress]
+    return "".join(parts)
+
+
+def _fa_word(raw: str) -> str:
+    word = "".join(c for c in raw if c not in _FA_PUNCT or c == "-")
+    pieces: list[str] = []
+    out: list[str] = []
+    for seg in word.split("-"):
+        key = unicodedata.normalize("NFC", seg)
+        if key in _FA_EZAFE and pieces:
+            out.append(_fa_unit(pieces, _FA_EZAFE[key]))
+            pieces = []
+        elif key:
+            pieces.append(seg)
+    if pieces:
+        out.append(_fa_unit(pieces, []))
+    return " ".join(out)
+
+
+def _fa_words(reading: str) -> list[str]:
+    return [w for w in (_fa_word(r) for r in
+                        unicodedata.normalize("NFC", reading.lower()).split())
+            if w]
+
+
+def persian_ipa(reading: str) -> str:
+    """Standard Persian, broad, from a reading (see the section header).
+    Raises CannotRead for a letter the reading does not use."""
+    return " ".join(_fa_words(reading))
+
+
+def _persian(text: str, hint: str | None) -> Transcription:
+    if not hint or not hint.strip():
+        raise CannotRead(
+            f"Persian short vowels are not written: {text!r} needs its reading")
+    notes: list[str] = []
+    ours = [w for w in text.split()
+            if any(c.isalpha() for c in w)]
+    theirs = [w for w in unicodedata.normalize("NFC", hint).split()
+              if any(c.isalpha() for c in w)]
+    fitted = len(ours) == len(theirs)
+    if not fitted:
+        notes.append(f"{len(ours)} words in the text, {len(theirs)} in the reading")
+    return Transcription(hint, persian_ipa(hint), fitted, notes)
 
 
 # --- Polish ------------------------------------------------------------------
