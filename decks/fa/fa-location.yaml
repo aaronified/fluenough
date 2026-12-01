@@ -1,0 +1,190 @@
+# Unit fa-location of the Persian A1 path (worker fa-C). 15 words from the candidate list of the theme (kaikki.org dump, English Wiktionary, CC BY-SA), checked by sense against the dump's entries; readings by the Persian reading contract; ipa from the fa engine.
+schema: 1
+id: "fa-location"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2000"
+    target: "وسط"
+    reading: "vasat"
+    ipa: "væˈsæt"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B3%D8%B7" }
+    bases: "self"
+    examples:
+      - { target: "وسط خانه است.", reading: "vasat-e xâne ast.", ipa: "væˈsæte xɒːˈne æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وسط اینجا است.", reading: "vasat injâ ast.", ipa: "væˈsæt inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2001"
+    target: "نزدیک"
+    reading: "nazdik"
+    ipa: "næzˈdik"
+    pos: "adj"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B2%D8%AF%DB%8C%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "خانه نزدیک است.", reading: "xâne nazdik ast.", ipa: "xɒːˈne næzˈdik æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خانه‌ی من نزدیک است.", reading: "xâne-ye man nazdik ast.", ipa: "xɒːˈneje mæn næzˈdik æst", bases: [{ word: "خانه‌ی", base: "خانه", reading: "xâne-ye" }, { word: "من", ref: "fa-0103" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2002"
+    target: "دور"
+    reading: "dur"
+    ipa: "duɾ"
+    pos: "adj"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "خانه دور است.", reading: "xâne dur ast.", ipa: "xɒːˈne duɾ æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای دور خوب است.", reading: "jâ-ye dur xub ast.", ipa: "ˈdʒɒːje duɾ xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2003"
+    target: "جا"
+    reading: "jâ"
+    ipa: "dʒɒː"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "جا خوب است.", reading: "jâ xub ast.", ipa: "dʒɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای من اینجا است.", reading: "jâ-ye man injâ ast.", ipa: "ˈdʒɒːje mæn inˈdʒɒː æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2004"
+    target: "مکان"
+    reading: "makân"
+    ipa: "mæˈkɒːn"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%DA%A9%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "مکان خوب است.", reading: "makân xub ast.", ipa: "mæˈkɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مکان کجا است؟", reading: "makân kojâ ast?", ipa: "mæˈkɒːn koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2005"
+    target: "طرف"
+    reading: "taraf"
+    ipa: "tæˈɾæf"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%B1%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "طرف خانه اینجا است.", reading: "taraf-e xâne injâ ast.", ipa: "tæˈɾæfe xɒːˈne inˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "طرف کجا است؟", reading: "taraf kojâ ast?", ipa: "tæˈɾæf koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2006"
+    target: "سمت"
+    reading: "samt"
+    ipa: "sæmt"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "سمت خانه کجا است؟", reading: "samt-e xâne kojâ ast?", ipa: "ˈsæmte xɒːˈne koˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سمت خانه اینجا است.", reading: "samt-e xâne injâ ast.", ipa: "ˈsæmte xɒːˈne inˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2007"
+    target: "شمال"
+    reading: "šamâl"
+    ipa: "ʃæˈmɒːl"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "شمال اینجا است.", reading: "šamâl injâ ast.", ipa: "ʃæˈmɒːl inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شمال کجا است؟", reading: "šamâl kojâ ast?", ipa: "ʃæˈmɒːl koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2008"
+    target: "جنوب"
+    reading: "jonub"
+    ipa: "dʒoˈnub"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D9%88%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "جنوب آنجا است.", reading: "jonub ânjâ ast.", ipa: "dʒoˈnub ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جنوب کجا است؟", reading: "jonub kojâ ast?", ipa: "dʒoˈnub koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2009"
+    target: "شرق"
+    reading: "šarq"
+    ipa: "ʃæɾɢ"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "شرق اینجا است.", reading: "šarq injâ ast.", ipa: "ʃæɾɢ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شرق کجا است؟", reading: "šarq kojâ ast?", ipa: "ʃæɾɢ koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2010"
+    target: "غرب"
+    reading: "qarb"
+    ipa: "ɢæɾb"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "غرب آنجا است.", reading: "qarb ânjâ ast.", ipa: "ɢæɾb ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "غرب کجا است؟", reading: "qarb kojâ ast?", ipa: "ɢæɾb koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2011"
+    target: "چپ"
+    reading: "čap"
+    ipa: "tʃæp"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%86%D9%BE" }
+    bases: "self"
+    examples:
+      - { target: "چپ من اینجا است.", reading: "čap-e man injâ ast.", ipa: "ˈtʃæpe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "چپ خانه آنجا است.", reading: "čap-e xâne ânjâ ast.", ipa: "ˈtʃæpe xɒːˈne ɒːnˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2012"
+    target: "کنار"
+    reading: "kenâr"
+    ipa: "keˈnɒːɾ"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%86%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "کنار خانه اینجا است.", reading: "kenâr-e xâne injâ ast.", ipa: "keˈnɒːɾe xɒːˈne inˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کنار من اینجا است.", reading: "kenâr-e man injâ ast.", ipa: "keˈnɒːɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2013"
+    target: "پشت"
+    reading: "pošt"
+    ipa: "poʃt"
+    pos: "noun"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B4%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "پشت خانه اینجا است.", reading: "pošt-e xâne injâ ast.", ipa: "ˈpoʃte xɒːˈne inˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پشت خانه کجا است؟", reading: "pošt-e xâne kojâ ast?", ipa: "ˈpoʃte xɒːˈne koˈdʒɒː æst", bases: [{ word: "خانه", ref: "fa-0121" }, { word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2014"
+    target: "راست"
+    reading: "rast"
+    ipa: "ɾæst"
+    pos: "adj"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%B3%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "طرف راست اینجا است.", reading: "taraf-e rast injâ ast.", ipa: "tæˈɾæfe ɾæst inˈdʒɒː æst", bases: [{ word: "طرف", ref: "fa-2005" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "طرف راست کجا است؟", reading: "taraf-e rast kojâ ast?", ipa: "tæˈɾæfe ɾæst koˈdʒɒː æst", bases: [{ word: "طرف", ref: "fa-2005" }, { word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
