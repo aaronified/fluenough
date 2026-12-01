@@ -1,0 +1,31 @@
+schema: 1
+id: "id-en-grammar-questions"
+kind: "layer"
+core: "id-grammar-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Asking questions"
+description: "Fourteen ways to ask: the question words apa, siapa, di mana, ke mana, dari mana, kapan, berapa, kenapa, mengapa, bagaimana and mana, and yes or no questions with apakah, with -kah and with the voice alone. Written from the Wiktionary entries for each word. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Question forms"
+  slot_name: "sentence"
+  slots:
+    "statement": "the first sentence, a statement"
+    "question": "the second sentence, the question"
+  entries:
+    "apa": "apa (what) takes the place of the answer: You eat rice. / What do you eat?"
+    "siapa": "siapa (who) asks about a person: That is my mother. / Who is that?"
+    "di-mana": "di mana (where, at) asks for a place: My house is over there. / Where is your house?"
+    "ke-mana": "ke mana (to where) asks for a place going to: Mother goes to the market. / Where does mother go?"
+    "dari-mana": "dari mana (from where) asks where someone is from: He comes from Jakarta. / Where does he come from?"
+    "kapan": "kapan (when) asks for a time: He will go later. / When will he go?"
+    "berapa": "berapa (how many, how much) asks for an amount: The price is five thousand. / How much is the price?"
+    "kenapa": "kenapa (why), the everyday word: He does not eat. / Why does he not eat?"
+    "mengapa": "mengapa (why), the formal word: You do not come. / Why do you not come?"
+    "bagaimana": "bagaimana (how) asks in what way or what state: Mother's news is good. / How is mother?"
+    "mana-which": "mana after a noun means which: That house is big. / Which house is big?"
+    "apakah": "apakah at the start makes a yes or no question: You are a university student. / Are you a university student?"
+    "intonation": "a yes or no question with the same words and a rising voice: You are hungry. / Are you hungry?"
+    "kah": "-kah added to the first word of a yes or no question: I can sleep. / Can I sleep?"
+  notes: "A question word can stay where the answer would be: Kamu makan apa? (Wiktionary's entry apa). It can also come first: Siapa itu? Mana, where or which, joins di, ke and dari: di mana, ke mana, dari mana. Kenapa is the everyday why and mengapa the formal one (Wiktionary lists mengapa as literary). A yes or no question can be the statement said with a rising voice: Kamu lapar? Apakah at the start also makes one (apa plus -kah); the ending -kah can go on a verb or other word, Bisakah saya tidur? (Wiktionary's entry -kah). Mana after a noun means which, as in Kucing mana yang makan tikusmu? (Wikipedia, Indonesian grammar). Sources: Wiktionary entries apa, siapa, kapan, berapa, mengapa, kenapa, bagaimana, apakah and -kah; Wikipedia, Indonesian grammar."
