@@ -368,6 +368,26 @@ cards:
     examples:
       - { target: "Ik praat met hemzelf.", ipa: "ɪk praːt mɛt ˈɦɛmzəlf", bases: [{ word: "Ik", base: "ik" }, { word: "praat", base: "praten" }, { word: "met", base: "met" }, { word: "hemzelf", base: "hemzelf" }] }
       - { target: "Dit is voor hemzelf.", ipa: "dɪt ɪs voːr ˈɦɛmzəlf", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "voor", base: "voor" }, { word: "hemzelf", base: "hemzelf" }] }
+  - id: "nl-1439"
+    target: "we"
+    ipa: "ʋə"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "We zijn hier.", ipa: "ʋə zɛin ɦir", bases: [{ word: "We", base: "we" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "We eten thuis.", ipa: "ʋə ˈeːtən tœys", bases: [{ word: "We", base: "we" }, { word: "eten", base: "eten" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1440"
+    target: "onze"
+    ipa: "ˈɔnzə"
+    pos: "other"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Onze vader is hier.", ipa: "ˈɔnzə ˈvaːdər ɪs ɦir", bases: [{ word: "Onze", base: "onze" }, { word: "vader", base: "vader" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Onze oma woont hier.", ipa: "ˈɔnzə ˈoːmaː ʋoːnt ɦir", bases: [{ word: "Onze", base: "onze" }, { word: "oma", base: "oma" }, { word: "woont", base: "wonen" }, { word: "hier", base: "hier" }] }
   - id: "nl-1436"
     kind: "set"
     members: [{ ref: "nl-1401" }, { ref: "nl-1402" }, { ref: "nl-1403" }, { ref: "nl-1404" }, { ref: "nl-1405" }, { ref: "nl-1406" }]

@@ -31,7 +31,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "weken" }]
     examples:
       - { target: "De week is lang.", ipa: "də ʋeːk ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "week", base: "week" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
-      - { target: "Morgen is het een nieuwe week.", ipa: "ˈmɔrɣən ɪs ɦɛt ən ˈniuə ʋeːk", bases: [{ word: "Morgen", base: "morgen" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "een", base: "een" }, { word: "nieuwe", base: "nieuw" }, { word: "week", base: "week" }] }
+      - { target: "Het is een lange week.", ipa: "ɦɛt ɪs ən ˈlɑŋə ʋeːk", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "lange", base: "lang" }, { word: "week", base: "week" }] }
   - id: "nl-2202"
     target: "maand"
     ipa: "maːnt"
@@ -55,7 +55,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "uren" }]
     examples:
       - { target: "Het is twee uur.", ipa: "ɦɛt ɪs tʋeː yr", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "twee", base: "twee" }, { word: "uur", base: "uur" }] }
-      - { target: "Mijn uren zijn lang.", ipa: "mɛin ˈyrən zɛin lɑŋ", bases: [{ word: "Mijn", base: "mijn" }, { word: "uren", base: "uur" }, { word: "zijn", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik wacht een uur.", ipa: "ɪk ʋɑxt ən yr", bases: [{ word: "Ik", base: "ik" }, { word: "wacht", base: "wachten" }, { word: "een", base: "een" }, { word: "uur", base: "uur" }] }
   - id: "nl-2204"
     target: "minuut"
     ipa: "miˈnyt"
@@ -91,7 +91,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "momenten" }]
     examples:
       - { target: "Wacht een moment.", ipa: "ʋɑxt ən moːˈmɛnt", bases: [{ word: "Wacht", base: "wachten" }, { word: "een", base: "een" }, { word: "moment", base: "moment" }] }
-      - { target: "Het moment is juist.", ipa: "ɦɛt moːˈmɛnt ɪs jœyst", bases: [{ word: "Het", base: "het" }, { word: "moment", base: "moment" }, { word: "is", base: "zijn" }, { word: "juist", base: "juist" }] }
+      - { target: "Dit is een goed moment.", ipa: "dɪt ɪs ən ɣut moːˈmɛnt", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "goed", base: "goed" }, { word: "moment", base: "moment" }] }
   - id: "nl-2207"
     target: "ochtend"
     ipa: "ˈɔxtənt"
@@ -139,7 +139,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "nachten" }]
     examples:
       - { target: "De nacht is koud.", ipa: "də nɑxt ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "nacht", base: "nacht" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
-      - { target: "Ik slaap in de nacht.", ipa: "ɪk slaːp ɪn də nɑxt", bases: [{ word: "Ik", base: "ik" }, { word: "slaap", base: "slapen" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "nacht", base: "nacht" }] }
+      - { target: "Het is nacht.", ipa: "ɦɛt ɪs nɑxt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "nacht", base: "nacht" }] }
   - id: "nl-2211"
     target: "weekend"
     ipa: "ˈʋeːkənt"
@@ -246,7 +246,7 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "lentes" }]
     examples:
-      - { target: "De lente is nieuw.", ipa: "də ˈlɛntə ɪs niu", bases: [{ word: "De", base: "de" }, { word: "lente", base: "lente" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "De lente is mooi.", ipa: "də ˈlɛntə ɪs moːi", bases: [{ word: "De", base: "de" }, { word: "lente", base: "lente" }, { word: "is", base: "zijn" }, { word: "mooi", base: "mooi" }] }
       - { target: "In de lente is het warm.", ipa: "ɪn də ˈlɛntə ɪs ɦɛt ʋɑrm", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "lente", base: "lente" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "warm", base: "warm" }] }
   - id: "nl-2220"
     target: "zomer"
@@ -272,6 +272,24 @@ cards:
     examples:
       - { target: "De winter is koud.", ipa: "də ˈʋɪntər ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "winter", base: "winter" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
       - { target: "In de winter is het nat.", ipa: "ɪn də ˈʋɪntər ɪs ɦɛt nɑt", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "winter", base: "winter" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "nat", base: "nat" }] }
+  - id: "nl-2223"
+    target: "herfst"
+    ipa: "ɦɛrfst"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "herfsten" }]
+    examples:
+      - { target: "De herfst is koud.", ipa: "də ɦɛrfst ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "herfst", base: "herfst" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "In de herfst is het nat.", ipa: "ɪn də ɦɛrfst ɪs ɦɛt nɑt", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "herfst", base: "herfst" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "nat", base: "nat" }] }
   - id: "nl-2222"
     kind: "set"
     members: [{ ref: "nl-2212" }, { ref: "nl-2213" }, { ref: "nl-2214" }, { ref: "nl-2215" }, { ref: "nl-2216" }, { ref: "nl-2217" }, { ref: "nl-2218" }]
+  - id: "nl-2224"
+    kind: "set"
+    members: [{ ref: "nl-2219" }, { ref: "nl-2220" }, { ref: "nl-2223" }, { ref: "nl-2221" }]
+  - id: "nl-2225"
+    kind: "set"
+    members: [{ ref: "nl-2207" }, { ref: "nl-2208" }, { ref: "nl-2209" }, { ref: "nl-2210" }]

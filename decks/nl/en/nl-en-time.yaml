@@ -44,14 +44,13 @@ cards:
           "week": "week"
           "is": "is"
           "lang": "long"
-      "Morgen is het een nieuwe week.":
-        native: "Tomorrow is a new week."
+      "Het is een lange week.":
+        native: "It is a long week."
         bases:
-          "Morgen": "tomorrow"
+          "Het": "it"
           "is": "is"
-          "het": "it"
-          "een": "one"
-          "nieuwe": "new"
+          "een": "a"
+          "lange": "long"
           "week": "week"
   "nl-2202":
     native: "month"
@@ -87,13 +86,13 @@ cards:
           "is": "is"
           "twee": "two"
           "uur": "hour"
-      "Mijn uren zijn lang.":
-        native: "My hours are long."
+      "Ik wacht een uur.":
+        native: "I wait an hour."
         bases:
-          "Mijn": "my"
-          "uren": "hours"
-          "zijn": "are"
-          "lang": "long"
+          "Ik": "I"
+          "wacht": "waits"
+          "een": "a"
+          "uur": "o'clock"
   "nl-2204":
     native: "minute"
     notes:
@@ -146,13 +145,14 @@ cards:
           "Wacht": "wait"
           "een": "one"
           "moment": "moment"
-      "Het moment is juist.":
-        native: "The moment is right."
+      "Dit is een goed moment.":
+        native: "This is a good moment."
         bases:
-          "Het": "it"
-          "moment": "moment"
+          "Dit": "this"
           "is": "is"
-          "juist": "right"
+          "een": "a"
+          "goed": "good"
+          "moment": "moment"
   "nl-2207":
     native: "morning"
     notes:
@@ -176,9 +176,9 @@ cards:
           "de": "the"
           "ochtend": "morning"
   "nl-2208":
-    native: "midday"
+    native: "afternoon"
     notes:
-      "n1": "Middag is midday or afternoon, a de-word, de middag, with the plural middagen. Vanmiddag means this afternoon."
+      "n1": "Middag is afternoon, and also midday. It is a de-word, de middag, with the plural middagen. Vanmiddag means this afternoon."
     forms: { "pl": "plural" }
     examples:
       "De middag is warm.":
@@ -228,13 +228,11 @@ cards:
           "nacht": "night"
           "is": "is"
           "koud": "cold"
-      "Ik slaap in de nacht.":
-        native: "I sleep at night."
+      "Het is nacht.":
+        native: "It is night."
         bases:
-          "Ik": "I"
-          "slaap": "sleep"
-          "in": "in"
-          "de": "the"
+          "Het": "it"
+          "is": "is"
           "nacht": "night"
   "nl-2211":
     native: "weekend"
@@ -305,7 +303,7 @@ cards:
     forms: { "pl": "plural" }
     examples:
       "Woensdag is het warm.":
-        native: "Wednesday is warm."
+        native: "On Wednesday it is warm."
         bases:
           "Woensdag": "Wednesday"
           "is": "is"
@@ -325,7 +323,7 @@ cards:
     forms: { "pl": "plural" }
     examples:
       "Donderdag is het koud.":
-        native: "Thursday is cold."
+        native: "On Thursday it is cold."
         bases:
           "Donderdag": "Thursday"
           "is": "is"
@@ -406,13 +404,13 @@ cards:
       "n1": "Lente is spring, a de-word, de lente, with the plural lentes."
     forms: { "pl": "plural" }
     examples:
-      "De lente is nieuw.":
-        native: "Spring is new."
+      "De lente is mooi.":
+        native: "Spring is beautiful."
         bases:
           "De": "the"
           "lente": "spring"
           "is": "is"
-          "nieuw": "new"
+          "mooi": "beautiful"
       "In de lente is het warm.":
         native: "In spring it is warm."
         bases:
@@ -466,6 +464,34 @@ cards:
           "is": "is"
           "het": "it"
           "nat": "wet"
+  "nl-2223":
+    native: "autumn"
+    notes:
+      "n1": "Herfst is autumn, or fall. It is a de-word, de herfst, with the plural herfsten."
+    forms: { "pl": "plural" }
+    examples:
+      "De herfst is koud.":
+        native: "Autumn is cold."
+        bases:
+          "De": "the"
+          "herfst": "autumn"
+          "is": "is"
+          "koud": "cold"
+      "In de herfst is het nat.":
+        native: "In autumn it is wet."
+        bases:
+          "In": "in"
+          "de": "the"
+          "herfst": "autumn"
+          "is": "is"
+          "het": "it"
+          "nat": "wet"
   "nl-2222":
     native: "Days of the week"
     explanation: "The days of the week, from Monday to Sunday. All of them are de-words, and in Dutch they are written with a small letter."
+  "nl-2224":
+    native: "Seasons"
+    explanation: "The four seasons: spring, summer, autumn and winter. All of them are de-words, and Dutch says in de zomer, in de winter."
+  "nl-2225":
+    native: "Parts of the day"
+    explanation: "The parts of the day: morning, afternoon, evening and night. All of them are de-words; with vanmiddag and vanavond they say this afternoon and tonight."

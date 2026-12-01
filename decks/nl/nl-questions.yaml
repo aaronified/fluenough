@@ -148,6 +148,16 @@ cards:
     examples:
       - { target: "Waarvoor is dit?", ipa: "ˈʋaːrvoːr ɪs dɪt", bases: [{ word: "Waarvoor", base: "waarvoor" }, { word: "is", base: "zijn" }, { word: "dit", base: "dit" }] }
       - { target: "Waarvoor is dat?", ipa: "ˈʋaːrvoːr ɪs dɑt", bases: [{ word: "Waarvoor", base: "waarvoor" }, { word: "is", base: "zijn" }, { word: "dat", base: "dat" }] }
+  - id: "nl-1315"
+    target: "welke"
+    ipa: "ˈʋɛlkə"
+    pos: "other"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Welke is groot?", ipa: "ˈʋɛlkə ɪs ɣroːt", bases: [{ word: "Welke", base: "welk" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Welke is hier?", ipa: "ˈʋɛlkə ɪs ɦir", bases: [{ word: "Welke", base: "welk" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
   - id: "nl-1314"
     kind: "set"
-    members: [{ ref: "nl-1300" }, { ref: "nl-1301" }, { ref: "nl-1302" }, { ref: "nl-1303" }, { ref: "nl-1304" }, { ref: "nl-1312" }, { ref: "nl-1313" }, { ref: "nl-1311" }, { ref: "nl-0129" }]
+    members: [{ ref: "nl-1300" }, { ref: "nl-1301" }, { ref: "nl-1302" }, { ref: "nl-1303" }, { ref: "nl-1304" }, { ref: "nl-1315" }, { ref: "nl-1312" }, { ref: "nl-1313" }, { ref: "nl-1311" }, { ref: "nl-0129" }]
