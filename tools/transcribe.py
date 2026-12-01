@@ -5949,69 +5949,79 @@ def urdu(text: str, hint: str | None = None) -> Transcription:
 
 
 # --- Dutch -------------------------------------------------------------------
-# Standard Netherlands Dutch, broad, in the convention of the decks' first
-# Dutch cards and of Wiktionary's Dutch entries: ɦ for h, ɣ for g (x finally),
-# ʋ for w, plain r (the uvular r is an allophone, not written), ɛi œy ɑu for
-# ij/ei, ui and au/ou, a long vowel written ː only where Wiktionary does (aː
-# eː oː øː; i y u are never marked: ie uu oe), ˈ before the stressed syllable's
-# onset (never inside a consonant onset) and ˌ for a secondary stress, none in
-# a word of one syllable. Belgian differences (g and r, the diphthongs kept
-# long, v and z voiced, no final devoicing's spread) are left to the cards'
-# notes.
+# Standard Netherlands Dutch, broad, in the convention of Wiktionary's Dutch
+# entries and of the decks' first Dutch cards: ɦ for h, ɣ for g (x finally), ʋ
+# for w, v and z voiced, plain r (the uvular r is an allophone and is not
+# written), ɛi œy ɑu for ij/ei, ui and au/ou, ː on aː eː oː øː only (ie uu oe
+# are i y u), ˈ before the stressed syllable's onset (never inside a consonant
+# onset), ˌ for a secondary stress, and no mark in a word of one syllable.
+# Belgian differences (soft g, diphthong-free ee oo, r) are for a card's notes.
 #
 # Spelling gives the sound in these ways:
-#  * a vowel letter alone is long in an open syllable (ik-aa: `ma-ken`) and
-#    short in a closed one (`pen`, `man`); a doubled vowel (aa ee oo uu) is
-#    long, and ie oe eu ui au/ou ei/ij are fixed. i and u are never long in
-#    spelling: i is [i] open, [ɪ] closed; u is [y] open, [ʏ] closed. A syllable
-#    is closed by a consonant that follows it in the same syllable: the
-#    consonants between two vowels go to the next syllable as far as Dutch
-#    allows an onset there (`ma-ken`, `kan-ker`, `in-stru-ment`), and a doubled
-#    consonant letter (`bb dd ff gg kk ll mm nn pp rr ss tt`) closes the
-#    syllable before it and is said once (`han-nen` hɑnən, `zeg-gen` zɛɣən).
-#  * an unstressed e is schwa: the prefixes be- ge- ver- ont-, the endings -e
-#    -en -el -er -es -em and the e of every other unstressed syllable. -ig and
-#    -lijk read ə (`gezellig` ɣəˈzɛləx, `eigenlijk` ˈɛiɣələk).
-#  * final devoicing: b d v z g (and ʒ) in a syllable's coda are p t f s x
-#    (`hebt` ɦɛpt, `huis` ɦœys, `graag` ɣraːx). No other assimilation is
-#    written (no voicing of a word's last s or t into the next word, nor
-#    `zakdoek` with ɡ): the broad form follows each word's spelling.
-#  * ng ŋ, n before k ŋ (`bank`), sj ʃ (`alsjeblieft`), tj c, nj ɲ, ch x, sch
-#    sx (`school`, `schrijven`; -isch is is), th t, ph f, c s before e i y and
-#    k otherwise, qu kʋ, x ks, ck k, y i (j before a vowel at the start), -tie
-#    tsi and -sie zi after a vowel (`politie`, `televisie`), -ctie ksi.
-#    h is ɦ before a vowel and silent elsewhere.
-#  * aai ooi oei end in i; before a vowel the i is j (`kaaien` kaːjən); eeuw
-#    ieuw uw end in ʋ (`leeuw` leːʋ, `nieuw` niʋ, `uw` yʋ); auw and ouw are
-#    ɑu (`oud`, `trouw`). A diaeresis starts a new vowel (`ideeën`, `reëel`).
+#  * a vowel letter alone is long in an open syllable (`ma-ken`) and short in
+#    a closed one (`pen`, `man`). A syllable is closed by a consonant after it
+#    in the syllable, or by two consonants after it even when both begin the
+#    next syllable (`gis-te-ren`), except a stop or f/v and l/r, which count
+#    as one (`ze-bra`). A doubled consonant letter closes the syllable before
+#    it and is said once (`han-nen`, `zeg-gen`). i and u are never long: i is
+#    [i] open, [ɪ] closed; u is [y] open, [ʏ] closed. A doubled vowel (aa ee oo
+#    uu) is long and ie oe eu ui au/ou ei/ij oi ai aai ooi oei are fixed;
+#    an unstressed open a or o is long (`zebra` ˈzeːbraː, `euro` ˈøːroː), as
+#    Wiktionary writes it. eeuw ieuw uw end in a glide written u (`leeuw`
+#    leːu, `nieuw` niu, `uw` yu); auw and ouw are ɑu.
+#  * an unstressed e is schwa: the prefixes be- ge- ver- ont-, the endings
+#    -e -en -el -er -es -em, and every other unstressed syllable. -ig and
+#    -lijk read ə (`gezellig` ɣəˈzɛləx, `eigenlijk` ˈɛiɣənlək), -isch reads is.
+#  * final devoicing: b d v z g in a syllable's coda are p t f s x (`hebt`
+#    ɦɛpt, `huis` ɦœys, `graag` ɣraːx). A g or z after a voiceless consonant
+#    in the same word is x or s (`uitgaan` ˈœytxaːn, `afzien`), and f+v is f
+#    (`afval`). No other assimilation is written (`zakdoek` ˈzɑkduk), none
+#    across words. An s between vowels is z (`basis`, `asiel`).
+#  * ng ŋ, n before k or g ŋ (`bank`, `ingang`), sj ʃ, tj c, ch x, sch sx
+#    (`school`; -isch is), th t, ph f, c s before e i y and k otherwise, qu kʋ,
+#    x ks, ck k, y i (j before a vowel at the start), -tie tsi and -sie zi
+#    after a vowel (`politie`, `televisie`), -ctie ksi, nj n+j (`Spanje`). h is
+#    ɦ before a vowel and silent elsewhere (`ah` aː).
+#  * A diaeresis starts a new vowel (`ideeën`, `ruïne`); a hyphen or space
+#    ends a word; a clitic 's joins the word after it ('s morgens ˈsmɔrɣəns);
+#    an apostrophe in a word is left out (`auto's` ˈɑutoːs), `zo'n` `'t` `'n`
+#    `m'n` `z'n` `d'r` `'k` are entries of _NL_WORDS.
 #
 # Stress is lexical, and the engine settles it in this order:
-#  1. a *hint*: the text with its words marked as a dictionary marks them. An
-#     acute on a vowel (á é í ó ú) is the primary stress (`banáan`), a grave
+#  1. a *hint*: the text with its words marked as a dictionary marks it. An
+#     acute on a vowel (á é í ó ú) is the primary stress (`banáán`), a grave
 #     the secondary (`goèdemórgen`), a colon after a vowel marks it long
-#     (`ta:fel`), a caret short (`ho^nd`), a tilde a schwa (`de~`), and a bar
-#     starts the next part of a compound (`voet|bal`). It is used only if,
-#     with its marks removed, it is the text; the loan words of _NL_WORDS are
-#     read as a hint is;
-#  2. the ending: -tie/-sie (the syllable before), -logie -grafie -nomie
-#     -eur -iek -ist -teit -air -ier -ement -ade -age -ine -ij -ijn
-#     -iseren -ieren (the syllable they name);
-#  3. the unstressed prefixes be- ge- ver- ont- (er- her- before the few
-#     letters that show a prefix): the stress goes to the next syllable
+#     (`the:áter`), a caret short (`ho^nd`), a tilde a schwa (`te~lefóón`),
+#     and a bar starts the next part of a compound or splits a digraph
+#     (`voet|bal`, `mùsé|úm`). It is used only if, with its marks removed, it
+#     is the text. _NL_WORDS holds the words no rule reads, hinted or respelt
+#     in Dutch letters (loan words), and is read when there is no hint;
+#  2. the ending: -tie -sie -cie, -ade -age -ine (the syllable before the
+#     last), -logie -grafie -nomie -metrie, -eur -iek -ist -teit -air -ier
+#     -ement -rij -tij -ijn -ee (the last syllable), -iseren -ieren;
+#  3. the unstressed prefixes be- ge- ver- ont- onge- (er- her- before the
+#     few letters that show a prefix): the stress goes to the next syllable
 #     (`begrijp` bəˈɣrɛip), but not in a word where they only look like a
-#     prefix (`geven`, `beter`, `bezig`);
+#     prefix (`geven`, `beter`, `bezem`, `bezig`);
 #  4. otherwise the first syllable. Separable-prefix verbs (uitgaan, opstaan)
 #     are stressed on the prefix, which is the first syllable, so they need
-#     no rule. A noun or verb stressed anywhere else, a compound's secondary
-#     stress and the loan word's are read from _NL_WORDS or a hint.
-# Limits: loan word stress and sounds, a compound's secondary stress, the
-# length of an unstressed open vowel (written ː only on a hint), the
-# unstressed e that is not a schwa (`telefoon`), g or ch and the r of loan
-# words, the e of the loan word `menu`, and the h of `ah` and `oh`. A card the
-# engine misreads is given a hint or an entry in _NL_WORDS.
+#     no rule.
+# Limits: loan word stress and sounds (`agenda`, `tango`, `energie`,
+# `abonnement`, `baby`), a compound's secondary stress and the stress of one
+# whose first part is not a prefix (`eenvoudig`), the length of uu before r
+# (`buurman`), the unstressed e that is not a schwa (`universiteit`), and the
+# few s between vowels read s (`Pasen`). The tests list them. A card the
+# engine misreads is given a hint or an entry of _NL_WORDS.
+# Measured on everyday words picked by hand and read from the kaikki.org dump
+# of en.wiktionary on 2026-12-01 (the entry's broad forms, optional sounds and
+# syllable dots left out, a secondary stress not compared): the unhinted rules
+# equal one form of the entry on 549 of 622 words (88%; 117 of 133 on the last
+# batch, 86% before the few rules that batch showed); the 73 others are the
+# limits above and stress that only a word list knows. With _NL_WORDS (built
+# from the first three batches' misses) 595 of 622 agree.
 #
 # Sources: Wikipedia "Dutch phonology"; Wiktionary "Appendix:Dutch
-# pronunciation" and its entries' pronunciations, read for the tests.
+# pronunciation" and its entries' pronunciations.
 _NL_PUNCT = set(".,?!;:\"“”«»()…")
 _NL_NUC = re.compile(
     r"eeuw|ieuw|auw|ouw|aai|ooi|oei|uw|aa|ee|oo|uu|ie|oe|eu|ui|au|ou|ei|ij|"
@@ -6081,7 +6091,8 @@ _NL_WORDS: dict[str, str] = {
     "telefoneren": "tèlefonéren", "kantoor": "kantóór", "gitaar": "gitáár",
     "meneer": "menéér", "mevrouw": "mevróuw", "oranje": "oránje",
     "benzine": "be^nzíne", "bijvoorbeeld": "bijvóórbeeld",
-    "waarschijnlijk": "waarschíjnlijk", "akkoord": "akkóórd", "seizoen": "seizóen", "balkon": "balkón",
+    "waarschijnlijk": "waarschíjnlijk", "akkoord": "akkóórd", "studeren": "studéren", "chauffeur": "sjofeur",
+    "reserveren": "rèse^rvéren", "repareren": "rèparéren", "seizoen": "seizóen", "balkon": "balkón",
     "vannacht": "vannácht",
     "enorm": "enórm", "persoon": "persóón", "tevreden": "tevréden",
     "ingewikkeld": "in|gewikkeld", "morgenochtend": "mòrgenóchtend", "ingang": "in|gang",
@@ -6377,6 +6388,9 @@ def _nl_cons(t: _NlTok, flat: list[_NlTok], onset: bool) -> str:
         return "ɦ" if nxt is not None and nxt.kind == "V" else ""
     on, co = _NL_PH[t.key]
     prev = flat[k - 1] if k else None
+    if onset and t.key == "s" and not t.gem and prev is not None and \
+            prev.kind == "V" and nxt is not None and nxt.kind == "V":
+        return "z"                  # basis, asiel, organiseren
     if onset and t.key == "v" and prev is not None and prev.key == "f":
         return ""                   # afval: the f and the v are one sound
     if onset and t.key in ("g", "z") and prev is not None and \
@@ -6407,6 +6421,8 @@ def dutch_ipa(text: str, hint: str | None = None) -> str:
 
 
 _NL_ALLOWED = set("abcdefghijklmnopqrstuvwxyz'’")
+# acute, grave, circumflex, diaeresis, cedilla
+_NL_MARKS = set("\u0301\u0300\u0302\u0308\u0327")
 
 
 def _nl_words(text: str) -> list[str]:
@@ -6418,7 +6434,7 @@ def _nl_words(text: str) -> list[str]:
         if not t:
             continue
         for c in unicodedata.normalize("NFD", t):
-            if unicodedata.combining(c) or c in _NL_ALLOWED or c in ":^~|":
+            if c in _NL_MARKS or c in _NL_ALLOWED or c in ":^~|":
                 continue
             raise CannotRead(f"not a Dutch letter: {c!r}")
         words.append(t)
