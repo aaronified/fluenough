@@ -196,7 +196,8 @@ units:
       - { id: "body-heard", text: { "en": "A short spoken passage in Pashto on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Pashto on the theme body" } }
-  - planned: { id: "ps-places", theme: "places", words: 46 }
+  - decks: ["ps-places", "*"]
+    words: 19
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Pashto on the theme places" } }
     reading_passages:
