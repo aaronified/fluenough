@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.2] - 2026-12-01
+
 - **Settings opens smoothly right after launch.** The app no longer checks voices, updates and fonts for languages you do not learn while it starts, so tabs respond at once.
 
 ## [0.13.1] - 2026-11-29
