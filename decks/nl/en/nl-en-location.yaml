@@ -1,0 +1,354 @@
+schema: 1
+id: "nl-en-location"
+kind: "layer"
+core: "nl-location"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places and where things are"
+license: "CC-BY-SA-4.0"
+description: "Towns, villages, countries and streets, and the words for where something is: inside, above, under, beside, opposite, behind, between, close and far. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2300":
+    native: "place"
+    notes:
+      "n1": "Plaats is place or spot, a de-word, de plaats, with the plural plaatsen. In the sense of a seat, it is also used for a place to sit."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is een rustige plaats.":
+        native: "This is a quiet place."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "een": "one"
+          "rustige": "quiet"
+          "plaats": "place"
+      "Het huis is op een rustige plaats.":
+        native: "The house is in a quiet place."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "op": "on"
+          "een": "one"
+          "rustige": "quiet"
+          "plaats": "place"
+  "nl-2301":
+    native: "city"
+    notes:
+      "n1": "Stad is city or town, a de-word, de stad, with the plural steden. In Dutch the word for living in a city is in de stad."
+    forms: { "pl": "plural" }
+    examples:
+      "De stad is groot.":
+        native: "The city is big."
+        bases:
+          "De": "the"
+          "stad": "city"
+          "is": "is"
+          "groot": "big"
+      "Mijn oom woont in de stad.":
+        native: "My uncle lives in the city."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "woont": "lives"
+          "in": "in"
+          "de": "the"
+          "stad": "city"
+  "nl-2302":
+    native: "village"
+    notes:
+      "n1": "Dorp is village, a het-word, het dorp, with the plural dorpen. A small place in the countryside is often a dorp."
+    forms: { "pl": "plural" }
+    examples:
+      "Het dorp is klein.":
+        native: "The village is small."
+        bases:
+          "Het": "it"
+          "dorp": "village"
+          "is": "is"
+          "klein": "small"
+      "Ik woon in het dorp.":
+        native: "I live in the village."
+        bases:
+          "Ik": "I"
+          "woon": "live"
+          "in": "in"
+          "het": "it"
+          "dorp": "village"
+  "nl-2303":
+    native: "land"
+    notes:
+      "n1": "Land is country, and also land. It is a het-word, het land, with the plural landen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het land is groot.":
+        native: "The country is big."
+        bases:
+          "Het": "it"
+          "land": "land"
+          "is": "is"
+          "groot": "big"
+      "Mijn oom woont in dat land.":
+        native: "My uncle lives in that country."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "woont": "lives"
+          "in": "in"
+          "dat": "that"
+          "land": "land"
+  "nl-2304":
+    native: "street"
+    notes:
+      "n1": "Straat is street, a de-word, de straat, with the plural straten."
+    forms: { "pl": "plural" }
+    examples:
+      "De straat is lang.":
+        native: "The street is long."
+        bases:
+          "De": "the"
+          "straat": "street"
+          "is": "is"
+          "lang": "long"
+      "Mijn vriend woont in de straat.":
+        native: "My friend lives on the street."
+        bases:
+          "Mijn": "my"
+          "vriend": "friend"
+          "woont": "lives"
+          "in": "in"
+          "de": "the"
+          "straat": "street"
+  "nl-2305":
+    native: "corner"
+    notes:
+      "n1": "Hoek is corner, a de-word, de hoek, with the plural hoeken. Om de hoek means around the corner, as in Mijn oom woont om de hoek (My uncle lives around the corner)."
+    forms: { "pl": "plural" }
+    examples:
+      "Het huis is op de hoek.":
+        native: "The house is on the corner."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "op": "on"
+          "de": "the"
+          "hoek": "corner"
+      "Mijn oom woont om de hoek.":
+        native: "My uncle lives around the corner."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "woont": "lives"
+          "om": "around"
+          "de": "the"
+          "hoek": "corner"
+  "nl-2306":
+    native: "middle"
+    notes:
+      "n1": "Midden is middle, a het-word, het midden. In the middle is in het midden."
+    forms: { "pl": "plural" }
+    examples:
+      "Het huis is in het midden.":
+        native: "The house is in the middle."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "in": "in"
+          "midden": "middle"
+      "Het kind staat in het midden.":
+        native: "The child stands in the middle."
+        bases:
+          "Het": "it"
+          "kind": "child"
+          "staat": "stands"
+          "in": "in"
+          "midden": "middle"
+  "nl-2307":
+    native: "inside"
+    notes:
+      "n1": "Binnen is inside, an adverb. Before a noun it is a preposition too, as in binnen het huis (inside the house)."
+    examples:
+      "Mijn zus is binnen.":
+        native: "My sister is inside."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "binnen": "inside"
+      "De honden zijn binnen.":
+        native: "The dogs are inside."
+        bases:
+          "De": "the"
+          "honden": "dogs"
+          "zijn": "are"
+          "binnen": "inside"
+  "nl-2308":
+    native: "above"
+    notes:
+      "n1": "Boven is above, or upstairs in a house. It is an adverb."
+    examples:
+      "Het kind is boven.":
+        native: "The child is upstairs."
+        bases:
+          "Het": "it"
+          "kind": "child"
+          "is": "is"
+          "boven": "above"
+      "Mijn oma woont boven.":
+        native: "My grandma lives upstairs."
+        bases:
+          "Mijn": "my"
+          "oma": "grandma"
+          "woont": "lives"
+          "boven": "above"
+  "nl-2309":
+    native: "under"
+    notes:
+      "n1": "Onder is under, or downstairs in a house. It is an adverb and is used like boven."
+    examples:
+      "De honden zijn onder.":
+        native: "The dogs are downstairs."
+        bases:
+          "De": "the"
+          "honden": "dogs"
+          "zijn": "are"
+          "onder": "under"
+      "Mijn kind is onder.":
+        native: "My child is downstairs."
+        bases:
+          "Mijn": "my"
+          "kind": "child"
+          "is": "is"
+          "onder": "under"
+  "nl-2310":
+    native: "beside"
+    notes:
+      "n1": "Naast is beside, or next to. It is used with a noun or a pronoun, as in naast mij (next to me)."
+    examples:
+      "Mijn vader is naast mij.":
+        native: "My father is beside me."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "is": "is"
+          "naast": "beside"
+          "mij": "me"
+      "Mijn zus woont naast mij.":
+        native: "My sister lives next to me."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "woont": "lives"
+          "naast": "beside"
+          "mij": "me"
+  "nl-2311":
+    native: "opposite"
+    notes:
+      "n1": "Tegenover is opposite. It goes before a noun without an article, as in tegenover de school."
+    examples:
+      "Mijn oom woont tegenover mijn oma.":
+        native: "My uncle lives opposite my grandma."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "woont": "lives"
+          "tegenover": "opposite"
+          "oma": "grandma"
+      "Het huis is tegenover het water.":
+        native: "The house is opposite the water."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "tegenover": "opposite"
+          "water": "water"
+  "nl-2312":
+    native: "behind"
+    notes:
+      "n1": "Achter is behind, or at the back. It goes before a noun, as in achter het huis (behind the house)."
+    examples:
+      "Het kind is achter het huis.":
+        native: "The child is behind the house."
+        bases:
+          "Het": "it"
+          "kind": "child"
+          "is": "is"
+          "achter": "behind"
+          "huis": "house"
+      "De honden zijn achter het huis.":
+        native: "The dogs are behind the house."
+        bases:
+          "De": "the"
+          "honden": "dogs"
+          "zijn": "are"
+          "achter": "behind"
+          "het": "it"
+          "huis": "house"
+  "nl-2313":
+    native: "between"
+    notes:
+      "n1": "Tussen is between. It goes before a noun or two nouns joined by en, as in tussen mijn vader en mijn moeder."
+    examples:
+      "Het kind staat tussen mijn vader en mijn moeder.":
+        native: "The child stands between my father and my mother."
+        bases:
+          "Het": "it"
+          "kind": "child"
+          "staat": "stands"
+          "tussen": "between"
+          "mijn": "my"
+          "vader": "father"
+          "en": "and"
+          "moeder": "mother"
+      "Het huis staat tussen de stad en het dorp.":
+        native: "The house stands between the city and the village."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "staat": "stands"
+          "tussen": "between"
+          "de": "the"
+          "stad": "city"
+          "en": "and"
+          "dorp": "village"
+  "nl-2314":
+    native: "close"
+    notes:
+      "n1": "Dichtbij is close or nearby. The list gives an -e form, dichtbije, which is not used here; the word stands as it is."
+    examples:
+      "Mijn zus woont dichtbij.":
+        native: "My sister lives nearby."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "woont": "lives"
+          "dichtbij": "close"
+      "Het huis is dichtbij.":
+        native: "The house is close."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "dichtbij": "close"
+  "nl-2315":
+    native: "far"
+    notes:
+      "n1": "Ver is far. It is an adverb, and ver weg means far away."
+    examples:
+      "Het dorp is ver.":
+        native: "The village is far."
+        bases:
+          "Het": "it"
+          "dorp": "village"
+          "is": "is"
+          "ver": "far"
+      "Mijn oom woont ver.":
+        native: "My uncle lives far away."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "woont": "lives"
+          "ver": "far"

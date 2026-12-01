@@ -1,0 +1,471 @@
+schema: 1
+id: "nl-en-time"
+kind: "layer"
+core: "nl-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time, days and seasons"
+license: "CC-BY-SA-4.0"
+description: "Words for parts of time, the days of the week, the seasons and the parts of the day, with today, tomorrow and yesterday from earlier units. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2200":
+    native: "day"
+    notes:
+      "n1": "Dag is day, a de-word, de dag, with the plural dagen. Dag is also used for hello and goodbye in Dutch, as in goedendag. The days of the week are de-words too."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandaag is het een lange dag.":
+        native: "Today is a long day."
+        bases:
+          "Vandaag": "today"
+          "is": "is"
+          "het": "it"
+          "een": "one"
+          "lange": "long"
+          "dag": "day"
+      "De dagen zijn kort.":
+        native: "The days are short."
+        bases:
+          "De": "the"
+          "dagen": "days"
+          "zijn": "are"
+          "kort": "short"
+  "nl-2201":
+    native: "week"
+    notes:
+      "n1": "Week is week, a de-word, de week, with the plural weken."
+    forms: { "pl": "plural" }
+    examples:
+      "De week is lang.":
+        native: "The week is long."
+        bases:
+          "De": "the"
+          "week": "week"
+          "is": "is"
+          "lang": "long"
+      "Morgen is het een nieuwe week.":
+        native: "Tomorrow is a new week."
+        bases:
+          "Morgen": "tomorrow"
+          "is": "is"
+          "het": "it"
+          "een": "one"
+          "nieuwe": "new"
+          "week": "week"
+  "nl-2202":
+    native: "month"
+    notes:
+      "n1": "Maand is month, a de-word, de maand, with the plural maanden."
+    forms: { "pl": "plural" }
+    examples:
+      "De maand is kort.":
+        native: "The month is short."
+        bases:
+          "De": "the"
+          "maand": "month"
+          "is": "is"
+          "kort": "short"
+      "Het is nog een maand.":
+        native: "It is still a month."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "nog": "still"
+          "een": "one"
+          "maand": "month"
+  "nl-2203":
+    native: "hour"
+    notes:
+      "n1": "Uur is hour, and also the clock time as in twee uur (two o'clock). It is a het-word, het uur, with the plural uren."
+    forms: { "pl": "plural" }
+    examples:
+      "Het is twee uur.":
+        native: "It is two o'clock."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "twee": "two"
+          "uur": "hour"
+      "Mijn uren zijn lang.":
+        native: "My hours are long."
+        bases:
+          "Mijn": "my"
+          "uren": "hours"
+          "zijn": "are"
+          "lang": "long"
+  "nl-2204":
+    native: "minute"
+    notes:
+      "n1": "Minuut is minute, a de-word, de minuut, with the plural minuten."
+    forms: { "pl": "plural" }
+    examples:
+      "Wacht een minuut.":
+        native: "Wait a minute."
+        bases:
+          "Wacht": "wait"
+          "een": "one"
+          "minuut": "minute"
+      "Het is nog een minuut.":
+        native: "It is still a minute."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "nog": "still"
+          "een": "one"
+          "minuut": "minute"
+  "nl-2205":
+    native: "time"
+    notes:
+      "n1": "Tijd is time, a de-word, de tijd, with the plural tijden. Geen tijd means no time, as in Ik heb geen tijd (I have no time)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb geen tijd.":
+        native: "I have no time."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "geen": "no, not any"
+          "tijd": "time"
+      "De tijd is kort.":
+        native: "The time is short."
+        bases:
+          "De": "the"
+          "tijd": "time"
+          "is": "is"
+          "kort": "short"
+  "nl-2206":
+    native: "moment"
+    notes:
+      "n1": "Moment is moment, a het-word, het moment, with the plural momenten. Een moment is a short moment, as in Wacht een moment (Wait a moment)."
+    forms: { "pl": "plural" }
+    examples:
+      "Wacht een moment.":
+        native: "Wait a moment."
+        bases:
+          "Wacht": "wait"
+          "een": "one"
+          "moment": "moment"
+      "Het moment is juist.":
+        native: "The moment is right."
+        bases:
+          "Het": "it"
+          "moment": "moment"
+          "is": "is"
+          "juist": "right"
+  "nl-2207":
+    native: "morning"
+    notes:
+      "n1": "Ochtend is morning, a de-word, de ochtend, with the plural ochtenden. It is the early part of the day."
+    forms: { "pl": "plural" }
+    examples:
+      "De ochtend is koud.":
+        native: "The morning is cold."
+        bases:
+          "De": "the"
+          "ochtend": "morning"
+          "is": "is"
+          "koud": "cold"
+      "Het is vroeg in de ochtend.":
+        native: "It is early in the morning."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "vroeg": "early"
+          "in": "in"
+          "de": "the"
+          "ochtend": "morning"
+  "nl-2208":
+    native: "midday"
+    notes:
+      "n1": "Middag is midday or afternoon, a de-word, de middag, with the plural middagen. Vanmiddag means this afternoon."
+    forms: { "pl": "plural" }
+    examples:
+      "De middag is warm.":
+        native: "The afternoon is warm."
+        bases:
+          "De": "the"
+          "middag": "midday"
+          "is": "is"
+          "warm": "warm"
+      "Vanmiddag ben ik thuis.":
+        native: "This afternoon I am at home."
+        bases:
+          "Vanmiddag": "this afternoon"
+          "ben": "am"
+          "ik": "I"
+          "thuis": "at home"
+  "nl-2209":
+    native: "evening"
+    notes:
+      "n1": "Avond is evening, a de-word, de avond, with the plural avonden. Vanavond means this evening."
+    forms: { "pl": "plural" }
+    examples:
+      "De avond is lang.":
+        native: "The evening is long."
+        bases:
+          "De": "the"
+          "avond": "evening"
+          "is": "is"
+          "lang": "long"
+      "Vanavond is het koud.":
+        native: "Tonight it is cold."
+        bases:
+          "Vanavond": "tonight"
+          "is": "is"
+          "het": "it"
+          "koud": "cold"
+  "nl-2210":
+    native: "night"
+    notes:
+      "n1": "Nacht is night, a de-word, de nacht, with the plural nachten. Goedenacht is the greeting for goodnight."
+    forms: { "pl": "plural" }
+    examples:
+      "De nacht is koud.":
+        native: "The night is cold."
+        bases:
+          "De": "the"
+          "nacht": "night"
+          "is": "is"
+          "koud": "cold"
+      "Ik slaap in de nacht.":
+        native: "I sleep at night."
+        bases:
+          "Ik": "I"
+          "slaap": "sleep"
+          "in": "in"
+          "de": "the"
+          "nacht": "night"
+  "nl-2211":
+    native: "weekend"
+    notes:
+      "n1": "Weekend is weekend, a het-word, het weekend, with the plural weekenden."
+    forms: { "pl": "plural" }
+    examples:
+      "Het weekend is rustig.":
+        native: "The weekend is quiet."
+        bases:
+          "Het": "it"
+          "weekend": "weekend"
+          "is": "is"
+          "rustig": "quiet"
+      "Vandaag is het weekend.":
+        native: "Today is the weekend."
+        bases:
+          "Vandaag": "today"
+          "is": "is"
+          "het": "it"
+          "weekend": "weekend"
+  "nl-2212":
+    native: "Monday"
+    notes:
+      "n1": "Maandag is Monday, a de-word, de maandag, with the plural maandagen. The days of the week are written with a small letter in Dutch."
+    forms: { "pl": "plural" }
+    examples:
+      "Maandag is de eerste dag.":
+        native: "Monday is the first day."
+        bases:
+          "Maandag": "Monday"
+          "is": "is"
+          "de": "the"
+          "eerste": "first"
+          "dag": "day"
+      "Vandaag is het maandag.":
+        native: "Today is Monday."
+        bases:
+          "Vandaag": "today"
+          "is": "is"
+          "het": "it"
+          "maandag": "Monday"
+  "nl-2213":
+    native: "Tuesday"
+    notes:
+      "n1": "Dinsdag is Tuesday, a de-word, de dinsdag, with the plural dinsdagen."
+    forms: { "pl": "plural" }
+    examples:
+      "Dinsdag is de tweede dag.":
+        native: "Tuesday is the second day."
+        bases:
+          "Dinsdag": "Tuesday"
+          "is": "is"
+          "de": "the"
+          "tweede": "second"
+          "dag": "day"
+      "Het is vandaag dinsdag.":
+        native: "Today is Tuesday."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "vandaag": "today"
+          "dinsdag": "Tuesday"
+  "nl-2214":
+    native: "Wednesday"
+    notes:
+      "n1": "Woensdag is Wednesday, a de-word, de woensdag, with the plural woensdagen."
+    forms: { "pl": "plural" }
+    examples:
+      "Woensdag is het warm.":
+        native: "Wednesday is warm."
+        bases:
+          "Woensdag": "Wednesday"
+          "is": "is"
+          "het": "it"
+          "warm": "warm"
+      "Morgen is het woensdag.":
+        native: "Tomorrow is Wednesday."
+        bases:
+          "Morgen": "tomorrow"
+          "is": "is"
+          "het": "it"
+          "woensdag": "Wednesday"
+  "nl-2215":
+    native: "Thursday"
+    notes:
+      "n1": "Donderdag is Thursday, a de-word, de donderdag, with the plural donderdagen."
+    forms: { "pl": "plural" }
+    examples:
+      "Donderdag is het koud.":
+        native: "Thursday is cold."
+        bases:
+          "Donderdag": "Thursday"
+          "is": "is"
+          "het": "it"
+          "koud": "cold"
+      "Vandaag is het donderdag.":
+        native: "Today is Thursday."
+        bases:
+          "Vandaag": "today"
+          "is": "is"
+          "het": "it"
+          "donderdag": "Thursday"
+  "nl-2216":
+    native: "Friday"
+    notes:
+      "n1": "Vrijdag is Friday, a de-word, de vrijdag, with the plural vrijdagen."
+    forms: { "pl": "plural" }
+    examples:
+      "Vrijdag is de vijfde dag.":
+        native: "Friday is the fifth day."
+        bases:
+          "Vrijdag": "Friday"
+          "is": "is"
+          "de": "the"
+          "vijfde": "fifth"
+          "dag": "day"
+      "Het is vrijdag.":
+        native: "It is Friday."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "vrijdag": "Friday"
+  "nl-2217":
+    native: "Saturday"
+    notes:
+      "n1": "Zaterdag is Saturday, a de-word, de zaterdag, with the plural zaterdagen."
+    forms: { "pl": "plural" }
+    examples:
+      "Zaterdag is de zesde dag.":
+        native: "Saturday is the sixth day."
+        bases:
+          "Zaterdag": "Saturday"
+          "is": "is"
+          "de": "the"
+          "zesde": "sixth"
+          "dag": "day"
+      "Morgen is het zaterdag.":
+        native: "Tomorrow is Saturday."
+        bases:
+          "Morgen": "tomorrow"
+          "is": "is"
+          "het": "it"
+          "zaterdag": "Saturday"
+  "nl-2218":
+    native: "Sunday"
+    notes:
+      "n1": "Zondag is Sunday, a de-word, de zondag, with the plural zondagen. It is the last day of the week in the Dutch calendar."
+    forms: { "pl": "plural" }
+    examples:
+      "Zondag is de zevende dag.":
+        native: "Sunday is the seventh day."
+        bases:
+          "Zondag": "Sunday"
+          "is": "is"
+          "de": "the"
+          "zevende": "seventh"
+          "dag": "day"
+      "Vandaag is het zondag.":
+        native: "Today is Sunday."
+        bases:
+          "Vandaag": "today"
+          "is": "is"
+          "het": "it"
+          "zondag": "Sunday"
+  "nl-2219":
+    native: "spring"
+    notes:
+      "n1": "Lente is spring, a de-word, de lente, with the plural lentes."
+    forms: { "pl": "plural" }
+    examples:
+      "De lente is nieuw.":
+        native: "Spring is new."
+        bases:
+          "De": "the"
+          "lente": "spring"
+          "is": "is"
+          "nieuw": "new"
+      "In de lente is het warm.":
+        native: "In spring it is warm."
+        bases:
+          "In": "in"
+          "de": "the"
+          "lente": "spring"
+          "is": "is"
+          "het": "it"
+          "warm": "warm"
+  "nl-2220":
+    native: "summer"
+    notes:
+      "n1": "Zomer is summer, a de-word, de zomer, with the plural zomers."
+    forms: { "pl": "plural" }
+    examples:
+      "De zomer is warm.":
+        native: "Summer is warm."
+        bases:
+          "De": "the"
+          "zomer": "summer"
+          "is": "is"
+          "warm": "warm"
+      "In de zomer is het warm.":
+        native: "In summer it is warm."
+        bases:
+          "In": "in"
+          "de": "the"
+          "zomer": "summer"
+          "is": "is"
+          "het": "it"
+          "warm": "warm"
+  "nl-2221":
+    native: "winter"
+    notes:
+      "n1": "Winter is winter, a de-word, de winter, with the plural winters."
+    forms: { "pl": "plural" }
+    examples:
+      "De winter is koud.":
+        native: "Winter is cold."
+        bases:
+          "De": "the"
+          "winter": "winter"
+          "is": "is"
+          "koud": "cold"
+      "In de winter is het nat.":
+        native: "In winter it is wet."
+        bases:
+          "In": "in"
+          "de": "the"
+          "winter": "winter"
+          "is": "is"
+          "het": "it"
+          "nat": "wet"
+  "nl-2222":
+    native: "Days of the week"
+    explanation: "The days of the week, from Monday to Sunday. All of them are de-words, and in Dutch they are written with a small letter."
