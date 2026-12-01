@@ -1,0 +1,136 @@
+schema: 1
+id: "id-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["positive", "negative"]
+  entries:
+    - lemma: "tidak"
+      key: "tidak-tahu"
+      ipa: "ˈtidak"
+      forms:
+        "positive": "Saya tahu."
+        "negative": "Saya tidak tahu."
+      ipas:
+        "positive": "ˈsaja ˈtahu"
+        "negative": "ˈsaja ˈtidak ˈtahu"
+    - lemma: "tidak"
+      key: "tidak-makan"
+      ipa: "ˈtidak"
+      forms:
+        "positive": "Kami makan."
+        "negative": "Kami tidak makan."
+      ipas:
+        "positive": "ˈkami ˈmakan"
+        "negative": "ˈkami ˈtidak ˈmakan"
+    - lemma: "tidak"
+      key: "tidak-besar"
+      ipa: "ˈtidak"
+      forms:
+        "positive": "Rumah itu besar."
+        "negative": "Rumah itu tidak besar."
+      ipas:
+        "positive": "ˈrumah ˈitu bəˈsar"
+        "negative": "ˈrumah ˈitu ˈtidak bəˈsar"
+    - lemma: "tidak"
+      key: "tidak-mahal"
+      ipa: "ˈtidak"
+      forms:
+        "positive": "Rumah itu mahal."
+        "negative": "Rumah itu tidak mahal."
+      ipas:
+        "positive": "ˈrumah ˈitu ˈmahal"
+        "negative": "ˈrumah ˈitu ˈtidak ˈmahal"
+    - lemma: "tidak"
+      key: "tidak-ada"
+      ipa: "ˈtidak"
+      forms:
+        "positive": "Ada air di sini."
+        "negative": "Tidak ada air di sini."
+      ipas:
+        "positive": "ˈada ˈair di ˈsini"
+        "negative": "ˈtidak ˈada ˈair di ˈsini"
+    - lemma: "bukan"
+      key: "bukan-ibu"
+      ipa: "ˈbukan"
+      forms:
+        "positive": "Dia ibu saya."
+        "negative": "Dia bukan ibu saya."
+      ipas:
+        "positive": "ˈdia ˈibu ˈsaja"
+        "negative": "ˈdia ˈbukan ˈibu ˈsaja"
+    - lemma: "bukan"
+      key: "bukan-dokter"
+      ipa: "ˈbukan"
+      forms:
+        "positive": "Ayah saya dokter."
+        "negative": "Ayah saya bukan dokter."
+      ipas:
+        "positive": "ˈajah ˈsaja ˈdoktər"
+        "negative": "ˈajah ˈsaja ˈbukan ˈdoktər"
+    - lemma: "bukan"
+      key: "bukan-guru"
+      ipa: "ˈbukan"
+      forms:
+        "positive": "Kakak saya guru."
+        "negative": "Kakak saya bukan guru."
+      ipas:
+        "positive": "ˈkakak ˈsaja ˈɡuru"
+        "negative": "ˈkakak ˈsaja ˈbukan ˈɡuru"
+    - lemma: "belum"
+      key: "belum-datang"
+      ipa: "bəˈlum"
+      forms:
+        "positive": "Mereka sudah datang."
+        "negative": "Mereka belum datang."
+      ipas:
+        "positive": "məˈreka ˈsudah ˈdataŋ"
+        "negative": "məˈreka bəˈlum ˈdataŋ"
+    - lemma: "belum"
+      key: "belum-makan"
+      ipa: "bəˈlum"
+      forms:
+        "positive": "Saya sudah makan."
+        "negative": "Saya belum makan."
+      ipas:
+        "positive": "ˈsaja ˈsudah ˈmakan"
+        "negative": "ˈsaja bəˈlum ˈmakan"
+    - lemma: "belum"
+      key: "belum-pulang"
+      ipa: "bəˈlum"
+      forms:
+        "positive": "Ayah sudah pulang."
+        "negative": "Ayah belum pulang."
+      ipas:
+        "positive": "ˈajah ˈsudah ˈpulaŋ"
+        "negative": "ˈajah bəˈlum ˈpulaŋ"
+    - lemma: "jangan"
+      key: "jangan-makan"
+      ipa: "ˈdʒaŋan"
+      forms:
+        "positive": "Makan di sini."
+        "negative": "Jangan makan di sini."
+      ipas:
+        "positive": "ˈmakan di ˈsini"
+        "negative": "ˈdʒaŋan ˈmakan di ˈsini"
+    - lemma: "jangan"
+      key: "jangan-pergi"
+      ipa: "ˈdʒaŋan"
+      forms:
+        "positive": "Pergi sekarang."
+        "negative": "Jangan pergi sekarang."
+      ipas:
+        "positive": "pərˈɡi səˈkaraŋ"
+        "negative": "ˈdʒaŋan pərˈɡi səˈkaraŋ"
+    - lemma: "jangan"
+      key: "jangan-duduk"
+      ipa: "ˈdʒaŋan"
+      forms:
+        "positive": "Duduk di sana."
+        "negative": "Jangan duduk di sana."
+      ipas:
+        "positive": "ˈduduk di ˈsana"
+        "negative": "ˈdʒaŋan ˈduduk di ˈsana"

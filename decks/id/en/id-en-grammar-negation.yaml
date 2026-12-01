@@ -1,0 +1,31 @@
+schema: 1
+id: "id-en-grammar-negation"
+kind: "layer"
+core: "id-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no"
+description: "Fourteen sentences, each shown without and with its negative word: tidak with a verb or a describing word, bukan with a noun, belum against sudah, and jangan for an order. Written from the Wiktionary entries tidak, bukan, belum and jangan and Wikipedia's page on Indonesian grammar. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Negation: tidak, bukan, belum and jangan"
+  slot_name: "sentence"
+  slots:
+    "positive": "the first sentence, without the negative word"
+    "negative": "the second sentence, made negative"
+  entries:
+    "tidak-tahu": "tidak with a verb: I know. / I do not know."
+    "tidak-makan": "tidak with a verb: We eat. / We do not eat."
+    "tidak-besar": "tidak with a describing word: That house is big. / That house is not big."
+    "tidak-mahal": "tidak with a describing word: That house is expensive. / That house is not expensive."
+    "tidak-ada": "tidak ada, there is not: There is water here. / There is no water here."
+    "bukan-ibu": "bukan with a noun: She is my mother. / She is not my mother."
+    "bukan-dokter": "bukan with a noun: My father is a doctor. / My father is not a doctor."
+    "bukan-guru": "bukan with a noun: My older sibling is a teacher. / My older sibling is not a teacher."
+    "belum-datang": "belum, not yet, against sudah, already: They have already come. / They have not come yet."
+    "belum-makan": "belum, not yet, against sudah, already: I have already eaten. / I have not eaten yet."
+    "belum-pulang": "belum, not yet, against sudah, already: Father has already gone home. / Father has not gone home yet."
+    "jangan-makan": "jangan, do not, for an order: Eat here. / Do not eat here."
+    "jangan-pergi": "jangan, do not, for an order: Go now. / Do not go now."
+    "jangan-duduk": "jangan, do not, for an order: Sit over there. / Do not sit over there."
+  notes: "Indonesian has four everyday ways to say not. Tidak negates a verb or a describing word: Saya tidak tahu, I do not know (Wikipedia); Buku itu tidak mahal (Wiktionary). Bukan negates a noun: Itu bukan anjing saya, that is not my dog (Wikipedia); Wiktionary says to negate verbs or adjectives use tidak instead. Belum means not yet, for something that is expected later: Mereka belum datang, they have not come yet (Wiktionary); its opposite is sudah, already. Jangan is do not, for an order or advice: Jangan bohong, do not lie (Wiktionary). Tidak ada means there is not. The short form tak is also used for tidak. Sources: Wiktionary entries tidak, bukan, belum, jangan and ada; Wikipedia, Indonesian grammar."
