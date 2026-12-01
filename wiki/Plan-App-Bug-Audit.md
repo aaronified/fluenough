@@ -13,7 +13,7 @@ A resumed run continues at the first stage marked "not done".
 | 1 | Core logic (`lib/core`) | [Audit-App-Core](Audit-App-Core) | done |
 | 2 | App layer (`lib/app`) | [Audit-App-App-Layer](Audit-App-App-Layer) | done |
 | 3 | UI (`lib/features`, `lib/ui`) | [Audit-App-UI](Audit-App-UI) | done (code read and scans; nothing drawn) |
-| 4 | Tools and CI (`tools/`, `.github/`) | [Audit-App-Tools-CI](Audit-App-Tools-CI) | not done |
+| 4 | Tools and CI (`tools/`, `.github/`) | [Audit-App-Tools-CI](Audit-App-Tools-CI) | done (sampled) |
 | 5 | Deck content integrity (sample) | [Audit-App-Decks](Audit-App-Decks) | not done |
 | 6 | Cross-cutting (security, performance, data loss, crashes) | [Audit-App-Cross-Cutting](Audit-App-Cross-Cutting) | not done |
 | 7 | This master plan completed (table, work packages, release plan, questions) | this page | not done |
