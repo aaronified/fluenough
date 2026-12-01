@@ -52,7 +52,7 @@ units:
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Pashto on the theme pronouns and people words" } }
   - decks: ["ps-family", "*"]
-    words: 11
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Pashto on the theme family" } }
     reading_passages:
@@ -80,7 +80,8 @@ units:
       - { id: "script-vowel-marks-heard", text: { "en": "A short spoken passage in Pashto showing vowel marks" } }
     reading_passages:
       - { id: "script-vowel-marks-text", text: { "en": "A short written text in Pashto showing vowel marks" } }
-  - planned: { id: "ps-about-me", theme: "about-me", words: 8 }
+  - decks: ["ps-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Pashto on the theme talking about yourself" } }
     reading_passages:
