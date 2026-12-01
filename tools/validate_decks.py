@@ -5,7 +5,11 @@ Usage:
     python3 tools/validate_decks.py decks/
     python3 tools/validate_decks.py decks/es/es-en-core-100.yaml
 
+    python3 tools/validate_decks.py --audio-report decks/   # also: recordings per language
+    python3 tools/validate_decks.py --image-report decks/   # also: culture images per language
     python3 tools/validate_decks.py --next-id bn
+    python3 tools/validate_decks.py --private my-package/   # a private language
+                                                            # package, folder or .fnzip
     python3 tools/validate_decks.py --jobs 1 decks/     # one process; the default
                                                         # is one worker per CPU
 
@@ -25,6 +29,7 @@ import unicodedata
 import datetime
 import hashlib
 import json
+import struct
 from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.parse import urlparse
@@ -32,6 +37,8 @@ from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from rater_codes import rater_code  # noqa: E402
+import review_facets  # noqa: E402
+import script_coverage  # noqa: E402
 
 try:
     import yaml
@@ -39,6 +46,11 @@ except ModuleNotFoundError:
     sys.exit("error: PyYAML is required.  pip install pyyaml")
 
 SCHEMA = 1
+# On while `--private` checks a private language package (tools/validate_private.py):
+# its ids are `fnpd-<code>-` rewritten as `<code>-`, so the checks that look
+# at the repository's own decks beside the file are left out.
+PRIVATE_MODE = False
+PRIVATE_ID_MARKER = "fnpd-"
 # Always used with fullmatch: `$` alone also matches before a trailing newline,
 # so `re.match` would accept an id ending in "\n".
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -58,16 +70,16 @@ SCRIPTS = {
     "devanagari", "bengali", "gujarati", "gurmukhi", "odia",
     "telugu", "tamil", "kannada", "malayalam", "sinhala",
     "kana", "han", "han_simplified", "han_traditional", "hangul", "thai",
-    "ipa", "braille", "other",
+    "ipa", "braille", "morse", "sitelen_pona", "signwriting", "other",
 }
 # The notations taught like languages: the IPA (ADR-0041) and braille
 # (ADR-0043). Neither is spoken, so neither has a tts tag, and neither is
 # taught towards a level, so neither path has a B1 plan.
-NOTATION_SCRIPTS = {"ipa", "braille"}
+NOTATION_SCRIPTS = {"ipa", "braille", "morse"}
 # Scripts whose cards need no reading: they are read as written. The
 # notations are read as written, and their courses are no languages with a
 # romanisation: a braille cell's print equivalent is its meaning.
-NO_READING = {"latin", "cyrillic", "greek"} | NOTATION_SCRIPTS
+NO_READING = {"latin", "cyrillic", "greek", "signwriting"} | NOTATION_SCRIPTS
 # A script id is lowercase words joined by a hyphen or, as the app's own
 # list has it (`ol_chiki`, `meitei_mayek`, `perso_arabic`), an underscore (#623).
 SCRIPT_RE = re.compile(r"[a-z]+(?:[-_][a-z]+)*")
@@ -92,27 +104,47 @@ SCRIPT_BLOCKS = {
     "han": _HAN_BLOCKS, "han_traditional": _HAN_BLOCKS,
     "han_simplified": _HAN_BLOCKS, "traditional": _HAN_BLOCKS,
     "simplified": _HAN_BLOCKS,
-    "devanagari": ((0x0900, 0x097F), (0xA8E0, 0xA8FF)),
+    "devanagari": ((0x0900, 0x097F), (0x1CD0, 0x1CFF), (0xA8E0, 0xA8FF)),
     "gurmukhi": ((0x0A00, 0x0A7F),),
     "bengali": ((0x0980, 0x09FF),),
     "latin": ((0x0041, 0x024F), (0x1E00, 0x1EFF)),
+    # Toki Pona's sitelen pona: the UCSUR block (ADR-0055). Its characters are
+    # private-use, not letters, so what this refuses is a Latin letter left
+    # in the spelling.
+    "sitelen_pona": ((0xF1900, 0xF19FF),),
+    # SignWriting's Unicode block (ADR-0056): base symbols, fill and rotation
+    # modifiers. A sign's own text is FSW, checked by `_check_signwriting`.
+    "signwriting": ((0x1D800, 0x1DAAF),),
 }
+# One unstyled sign in Formal SignWriting in ASCII (FSW): a sign box (B, L, M
+# or R, with its width and height) and one or more symbols, each a key, `S` +
+# a three digit base symbol of the ISWA 2010 (100 to 38b), a fill 0 to 5 and a
+# rotation 0 to f, and its x and y. The grammar of the draft-slevinski-formal-
+# signwriting specification; the same as `SIGN` in tools/signwriting_image.py.
+FSW_RE = re.compile(r"[BLMR]\d{3}x\d{3}(?:S[123][0-9a-f]{2}[0-5][0-9a-f]\d{3}x\d{3})+")
 KINDS = {"vocab", "grammar", "facts", "situations", "themes", "numbers", "path", "sounds", "script",
-         "reading", "rules", "layer", "resources", "phonetics"}
+         "reading", "rules", "layer", "resources", "phonetics", "gating",
+         "creators", "topics", "sections", "recommendations",
+         "sentence-bank", "sentence-answers"}
 THEMES_KEYS = {"schema", "kind", "description", "themes"}
 # A language's path (ADR-0013), one per language learnt (ADR-0036).
 PATH_KEYS = {"schema", "kind", "id", "language", "description", "units", "alphabet",
-             "regions", "genders", "levels"}
+             "regions", "genders", "levels", "achievement_sets"}
+# A set the achievements count (#322): its kind, and the keys it may have.
+ACHIEVEMENT_SET_KINDS = ("word", "grammar")
+ACHIEVEMENT_SET_KEYS = {"id", "kind", "decks"}
 # Ends a path's unit to take decks the path does not list (#22).
 WILDCARD = "*"
 SOUNDS_KEYS = {"schema", "kind", "id", "language", "description", "contrasts"}
+ROMANISATION_STANDARDS = ("ISO 15919", "IAST")
 ROMANISATION_KEYS = {"schema", "kind", "id", "language", "scheme", "standard",
                      "typed", "equivalents"}
 # The letters ISO 15919 adds to a-z, as the decks use them (ADR-0025): the
 # long vowels, the retroflex and other dotted consonants, ô and ê, and the
 # candrabindu m̐. Composed where Unicode has a composed letter.
 ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġ"
-ISO15919_MARKS = "\u0310\u0325\u035f"  # m̐, r̥, and the double macron of k͟h
+# m̐, r̥, the macron of l̥̄ and r̥̄ (ౡ, ౠ), and the double macron of k͟h
+ISO15919_MARKS = "\u0304\u0310\u0325\u035f"
 # A romanisation (#47): lowercase letters, digits, spaces and plain
 # punctuation. A language whose romanisation file names ISO 15919 also uses
 # its letters; any other uses ASCII only.
@@ -121,11 +153,26 @@ ISO_ROMAN_RE = re.compile(
     rf"[a-z0-9 '.,?!;:()/\-{ISO15919_LETTERS}{ISO15919_MARKS}]+")
 ROMAN_PIECE_RE = re.compile(r"[a-z]+(?:[ '-][a-z]+)*")
 ISO_PIECE_RE = re.compile(rf"[a-z{ISO15919_LETTERS}{ISO15919_MARKS}]+")
+# IAST, which Sanskrit's readings use (wiki/Readings-ISO-15919.md): ISO 15919's
+# letters, plus ṃ for the anusvara and the composed ṝ and ḹ.
+IAST_LETTERS = ISO15919_LETTERS + "ṃṝḹ"
+IAST_ROMAN_RE = re.compile(
+    rf"[a-z0-9 '.,?!;:()/\-{IAST_LETTERS}{ISO15919_MARKS}]+")
+IAST_PIECE_RE = re.compile(rf"[a-z{IAST_LETTERS}{ISO15919_MARKS}]+")
 # A broad IPA transcription, without its slashes (ADR-0025): IPA letters,
 # modifier letters, combining diacritics, length and stress marks, and
 # spaces between words.
+# NFC (which the validator requires of every IPA field) composes a base letter
+# and a combining mark into one letter where Unicode has one: a + U+0308 is ä.
+# So the composed letters are derived from the bases and marks the pattern
+# allows, and accepted beside the decomposed spelling (#1466).
+_IPA_BASES = "a-zæçðøħŋœθβχɐ-ʯ"
+_IPA_COMPOSED = "".join(sorted({
+    c for b in "abcdefghijklmnopqrstuvwxyzæçðøħŋœθβχ"
+    for m in map(chr, range(0x300, 0x370))
+    for c in [unicodedata.normalize("NFC", b + m)] if len(c) == 1}))
 IPA_RE = re.compile(
-    "[a-zæçðøħŋœθβχãẽĩõũɐ-ʯʰ-˿\u0300-\u036f ."
+    f"[{_IPA_BASES}{_IPA_COMPOSED}ʰ-˿\u0300-\u036f ."
     "\u02e5-\u02e9\u203f|\u2016\u2191\u2193"
     "\u01c0-\u01c3\u207f\u2c71\ua71c]+")
 CONTRAST_KEYS = {"id", "name", "pairs", "within_word"}
@@ -138,7 +185,8 @@ FEATURE_KEYS = {"id", "name", "term", "reading", "ipa", "example", "text",
 GUIDE_KINDS = ("script", "sounds")
 # Kinds of file that are not a written deck (as tools/deck_index.py NOT_DECKS).
 NOT_DECK_KINDS = {"path", "facts", "situations", "numbers", "romanisation", "sounds", "script",
-                  "resources", "phonetics"}
+                  "resources", "phonetics", "gating", "creators", "topics",
+                  "sections", "recommendations", "sentence-bank", "sentence-answers"}
 # A language's phonetic rules (tools/derive_phonetic.py): the ordered rules
 # that turn a card's broad `ipa` into its narrow `phonetic`. Only the tool
 # reads it; the index does not list it and the app never fetches it.
@@ -170,6 +218,8 @@ HEADER_KEYS = {
     "schema", "id", "name", "kind", "language", "native", "license",
     "authors", "source", "description", "tags", "cards", "pattern", "facts",
     "theme", "passages", "situations",
+    "genre", "level", "hidden", "professional", "section", "weave", "pattern_family",
+    "character_scheme",
 }
 CARD_KEYS = {
     "id", "target", "native", "reading", "ipa", "phonetic", "phonetic_source", "alt_target", "alt_native",
@@ -177,6 +227,7 @@ CARD_KEYS = {
     "picture", "picture_ask", "phrasebook", "bases", "rules", "wiktionary",
     "register", "frequency",
     "audio_credit", "image", "image_credit", "target_scripts", "words",
+    "source", "level", "creator", "legacy", "character",
 }
 # A ref lists a card written in another deck (ADR-0018). It may give its own
 # native-side fields; what the card is in the language learned stays the
@@ -189,9 +240,15 @@ PATTERN_KEYS = {"name", "slot_name", "slots", "prompt", "entries", "notes"}
 FACT_KEYS = {"id", "text", "contrast", "tags", "source", "cards"}
 # A language's situation sheets (#724): the icons the app draws, in the order
 # of Today's buttons (lib/core/models/situation.dart), and a situation's keys.
-SITUATION_ICONS = ("taxi", "shops", "eat", "doctor", "traffic", "rail")
+SITUATION_ICONS = ("taxi", "shops", "eat", "doctor", "traffic", "rail",
+                   "hotel", "post", "bank", "greeting", "emergency", "school",
+                   "work", "travel")
+# The icons the released app does not draw (#1269): a situations file that uses
+# one waits for the app that does (CARD_FIELD_MIN_APP["situation_icons"]).
+NEW_SITUATION_ICONS = frozenset(SITUATION_ICONS[6:])
 SITUATION_KEYS = {"id", "icon", "title", "phrases", "words"}
-PASSAGE_KEYS = {"id", "title", "sentences", "source", "theme", "questions", "glossary"}
+PASSAGE_KEYS = {"id", "title", "sentences", "source", "theme", "questions", "glossary",
+                "level", "creator", "legacy"}
 SENTENCE_KEYS = {"text", "reading", "ipa"}
 QUESTION_KEYS = {"id", "prompt", "options", "answer"}
 GLOSS_KEYS = {"word", "modern", "reading", "ipa", "meaning", "note"}
@@ -207,7 +264,9 @@ CHOICES = range(2, 5)
 # one native language. Merged, they are the deck the layer's id names.
 CORE_HEADER_KEYS = {"schema", "id", "part", "kind", "language", "license",
                     "authors", "source", "tags", "theme", "cards", "pattern",
-                    "table", "rules"}
+                    "table", "rules",
+                    "genre", "level", "hidden", "professional", "section", "weave",
+                    "pattern_family", "character_scheme"}
 LAYER_HEADER_KEYS = {"schema", "id", "kind", "core", "native", "name",
                      "description", "license", "authors", "source", "tags",
                      "cards", "pattern", "table", "rules"}
@@ -220,7 +279,8 @@ CORE_CARD_KEYS = {"id", "target", "reading", "ipa", "phonetic",
                   "synonyms", "antonyms", "collocations", "confusables", "forms",
                   "senses", "audio_credit", "image", "image_credit",
                   "target_scripts", "words", "warning", "not_sounds_like",
-                  "not_looks_like"}
+                  "not_looks_like", "source", "level", "creator", "legacy",
+                  "character"}
 CORE_REF_KEYS = {"ref", "reading", "ipa", "tags", "modes", "examples", "notes"}
 # A set card (DECK-FORMAT.md, Set cards; #506, #515): a closed group shown
 # together before its members are drilled. It is a card of a vocab core,
@@ -277,7 +337,141 @@ MEDIA_CREDIT_KEYS = {"source", "license", "credit"}
 # deck (ADR-0040): CC0, the public domain, CC BY and CC BY-SA 2.0 to 4.0,
 # ported versions too (`CC-BY-SA-3.0-DE`). GFDL alone, NC and ND cannot.
 MEDIA_LICENSE_RE = re.compile(r"CC0-1\.0|public-domain|CC-BY(?:-SA)?-(?:2\.0|2\.5|3\.0|4\.0)"
-                              r"(?:-[A-Z]{2,3})?")
+                              r"(?:-(?!NC$|ND$)[A-Z]{2,3})?")
+# A recording ships compressed (ADR-0059, #734; owner, 2026-11-21: "Use a sound
+# format that can compress the sounds to save space (16bit, max 128kbps ogg
+# format)"): Ogg Opus, mono, at most 128 kbps and 16 kB a clip, and 50 MB of
+# recordings in all of decks/. The checks read the file's own bytes: no ffmpeg.
+AUDIO_MAX_KBPS = 128
+AUDIO_MAX_BYTES = 16 * 1024
+AUDIO_TOTAL_MAX_BYTES = 50 * 1024 * 1024
+# Opus counts granule positions at 48 kHz whatever the input rate was.
+OPUS_GRANULE_RATE = 48000
+# Audio the repository's own tools made (the Morse tones) has no third party to
+# credit, so its source may say `Generated by tools/<script>.py ...`, with CC0-1.0.
+GENERATED_SOURCE_RE = re.compile(r"Generated by tools/\S+")
+# `NC` or `ND` as a word of the licence id: never allowed, and said so.
+MEDIA_LICENSE_NC_ND_RE = re.compile(r"(?:^|[-_ ])(?:NC|ND)(?:$|[-_ ])", re.IGNORECASE)
+
+# Image caps by kind (ADR-0060, owner, 2026-11-21: "Image size max: 2k", read
+# as 2048 px on the longest side). A shared culture image (a creator's
+# portrait, a work's poster or cover) is listed in the index's `shared_media`
+# and fetched when first shown, so it may be larger; a card's own `image`
+# downloads with the course and stays small. The validator checks the caps;
+# never upscaling a source is a rule of the tool that writes the file
+# (tools/fetch_culture_media.py), not something a validator can see.
+SHARED_IMAGE_MAX_SIDE = 2048
+SHARED_IMAGE_MAX_BYTES = 500 * 1024
+CARD_IMAGE_MAX_SIDE = 1024
+CARD_IMAGE_MAX_BYTES = 300 * 1024
+# A ceiling on the shared culture images in git, which never shrinks: 100 MB
+# in all (a warning at 75 MB), and for one language 10 MB (a warning at 8 MB).
+IMAGE_TOTAL_MAX_BYTES = 100 * 1024 * 1024
+IMAGE_TOTAL_WARN_BYTES = 75 * 1024 * 1024
+IMAGE_LANG_MAX_BYTES = 10 * 1024 * 1024
+IMAGE_LANG_WARN_BYTES = 8 * 1024 * 1024
+# What a shared image may be a picture of (`image.kind`, ADR-0060 decision 10).
+IMAGE_KINDS = ("portrait", "photograph", "painting", "statue", "depiction",
+               "title-page", "poster")
+# A Wikidata item: `Q` and digits.
+QID_RE = re.compile(r"Q[1-9][0-9]*")
+# A shared image's author is plain text: no markup, a sentence at most.
+IMAGE_AUTHOR_MAX = 300
+UNKNOWN_AUTHOR = "Unknown author"
+
+
+def check_licence_and_source(r: "Report", where: str, licence_key: str, licence: object,
+                             source_key: str, source: object, kind: str,
+                             generated_ok: bool) -> None:
+    """The one rule for what may credit a recording or an image (ADR-0059,
+    ADR-0060): the licence is on the allow list (MEDIA_LICENSE_RE: CC0, public
+    domain, CC BY and CC BY-SA 2.0 to 4.0; never NC, ND, GFDL alone or fair
+    use), and the source is the link of the file's page (http or https). Only
+    CC0-1.0 audio the repository's own tools made (the Morse tones) may say
+    `Generated by tools/<script>.py ...` instead when [generated_ok]; an image
+    never may (the repository cannot dedicate what it does not own). [kind] is `audio` or `image`."""
+    page = "recording" if kind == "audio" else "image"
+    if (_is_str(source) and not re.match(r"https?://\S+$", source.strip())
+            and not (generated_ok and licence == "CC0-1.0"
+                     and GENERATED_SOURCE_RE.match(source))):
+        extra = (f"; only CC0-1.0 {kind} made by this repository's tools may say "
+                 f"'Generated by <tool path> ...'" if generated_ok else "")
+        r.error(where, f"{source_key} must be the link of the {page}'s page "
+                       f"(http or https), got {source!r}{extra}")
+    if _is_str(licence) and not MEDIA_LICENSE_RE.fullmatch(licence):
+        extra = ("; NonCommercial (NC) and NoDerivatives (ND) licences are never "
+                 "allowed" if MEDIA_LICENSE_NC_ND_RE.search(licence) else "")
+        r.error(where, f"{licence_key} {licence!r} cannot ship in a CC BY-SA "
+                       f"4.0 deck: CC0-1.0, public-domain, or CC-BY or CC-BY-SA 2.0 "
+                       f"to 4.0, such as CC-BY-SA-4.0{extra}")
+
+
+def ogg_opus_facts(data: bytes) -> tuple[int, float]:
+    """(channels, seconds) of an Ogg Opus stream, read from its bytes: the
+    channel count in `OpusHead`, the length from the last page's granule
+    position less the head's pre-skip. Raises ValueError, with the reason,
+    for anything else: another container, Ogg Vorbis or Speex, a truncated
+    stream."""
+    if data[:4] != b"OggS":
+        raise ValueError("it is not an Ogg file (no OggS at the start); recordings must "
+                         "be Ogg Opus")
+    pos = 0
+    granule = -1
+    channels = pre_skip = None
+    pages = 0
+    while pos < len(data):
+        if data[pos:pos + 4] != b"OggS" or pos + 27 > len(data):
+            raise ValueError("the Ogg stream is damaged or cut short")
+        segments = data[pos + 26]
+        table_end = pos + 27 + segments
+        if table_end > len(data):
+            raise ValueError("the Ogg stream is damaged or cut short")
+        body = sum(data[pos + 27:table_end])
+        if table_end + body > len(data):
+            raise ValueError("the Ogg stream is damaged or cut short")
+        if pages == 0:
+            head = data[table_end:table_end + body]
+            if head[:8] != b"OpusHead":
+                kind = "Ogg Vorbis" if head[1:7] == b"vorbis" else "not Opus"
+                raise ValueError(f"it is an Ogg file that is {kind} (no OpusHead header); "
+                                 f"recordings must be Ogg Opus")
+            if len(head) < 19:
+                raise ValueError("the OpusHead header is cut short")
+            channels = head[9]
+            pre_skip = int.from_bytes(head[10:12], "little")
+        value = int.from_bytes(data[pos + 6:pos + 14], "little", signed=True)
+        if value >= 0:
+            granule = value
+        pages += 1
+        pos = table_end + body
+    if pages < 2 or granule < 0 or pre_skip is None or channels is None:
+        raise ValueError("the Ogg Opus stream has no audio in it")
+    seconds = (granule - pre_skip) / OPUS_GRANULE_RATE
+    if seconds <= 0:
+        raise ValueError("the Ogg Opus stream has no audio in it")
+    return channels, seconds
+
+
+def check_audio_file(r: Report, where: str, value: str, data: bytes) -> None:
+    """A shipped recording is compressed (ADR-0059): Ogg Opus, mono, at most
+    AUDIO_MAX_KBPS and AUDIO_MAX_BYTES."""
+    try:
+        channels, seconds = ogg_opus_facts(data)
+    except ValueError as e:
+        r.error(where, f"audio {value}: {e}")
+        return
+    if channels != 1:
+        r.error(where, f"audio {value} has {channels} channels; recordings are mono")
+    kbps = len(data) * 8 / seconds / 1000
+    if kbps > AUDIO_MAX_KBPS:
+        r.error(where, f"audio {value} is {kbps:.0f} kbps over {seconds:.2f} s; at most "
+                       f"{AUDIO_MAX_KBPS} kbps (re-encode it smaller: mono Opus, about "
+                       f"32 kbps)")
+    if len(data) > AUDIO_MAX_BYTES:
+        r.error(where, f"audio {value} is {len(data)} bytes; at most {AUDIO_MAX_BYTES} "
+                       f"bytes ({AUDIO_MAX_BYTES // 1024} kB) a recording")
+
+
 # What a native language gives a card: never written in a core.
 NATIVE_SIDE = ("native", "alt_native", "not_synonyms", "wiktionary")
 LAYER_ENTRY_KEYS = {"native", "alt_native", "not_synonyms", "notes", "examples", "bases",
@@ -312,7 +506,8 @@ RESERVED_CORES = {"facts": "facts file", "situations": "situations file",
                   "numbers": "number rules",
                   "romanisation": "romanisation file", "script": "script guide",
                   "sounds": "sounds file", "path": "path",
-                  "resources": "resources file", "phonetics": "phonetic rules file"}
+                  "resources": "resources file", "phonetics": "phonetic rules file",
+                  "gating": "character gating file"}
 UNIT_KEYS = {"decks", "planned", "words", "grammar", "milestone",
              "listening_passages", "reading_passages"}
 PLANNED_KEYS = {"id", "theme", "grammar", "words"}
@@ -330,6 +525,16 @@ B1_TOTAL = (2000, 3500)
 # is held to half to one and a half times their sum.
 # A course's phrasebook (words-rules-sentences.md, section 1).
 PHRASEBOOK_SIZE = (15, 25)
+# First-words-only courses whose sources attest too few phrases for a
+# phrasebook (owner brief 2026-11-16: first words for every planned language,
+# no gaps accepted but nothing invented). A course listed here may have no
+# phrasebook card at all; one that has some is still held to the size. Remove
+# a code as soon as its phrasebook is written.
+PHRASEBOOK_PENDING = {
+    # No attested phrases exist for these, and constructed ones were
+    # ungrammatical on review: no phrasebook until a sourced one can be written.
+    "gmy", "sux", "egy", "ine",
+}
 # Parts of speech whose several-word cards still count as one word.
 LEXICAL_POS = {"noun", "verb", "adj", "adv", "pronoun"}
 # Scripts written without spaces: a card of a B1 deck in one gives its
@@ -804,8 +1009,14 @@ class Report:
     # The recordings and images its cards name (#518, #523), as paths in the
     # repository: `decks/hi/audio/hi-0001.opus`.
     media: list[str] = field(default_factory=list)
+    # The size of each shipped recording by its path, for the totals.
+    audio_bytes: dict[str, int] = field(default_factory=dict)
     # Each noun card's gender, or None without one: (gender, where) (#512).
     noun_genders: list[tuple[str | None, str]] = field(default_factory=list)
+    # A multi-script language's cards, for the informational script coverage
+    # report: (language code, its scripts, cards with a target, cards by the
+    # script of each `target_scripts` spelling). Never an error.
+    script_cards: tuple[str, list[str], int, dict[str, int]] | None = None
     # A layer: the ids of its core's cards and refs whose entry gives native.
     translated: set[str] | None = None
     # A core: the ids of its cards and refs, in order, each marked written.
@@ -846,6 +1057,44 @@ class Report:
     native_name: str | None = None
     core_rules: list[str] = field(default_factory=list)
     text_pairs: list[tuple[str, str, str]] = field(default_factory=list)
+    # Deck kinds (wiki/Plan-Deck-Kinds-And-Topics.md): a deck's header
+    # fields; a layer takes them from its core, for the checks across files.
+    genre: str | None = None
+    level: str | None = None
+    hidden: bool = False
+    professional: str | None = None
+    section: str | None = None
+    weave: bool | None = None
+    reviewed: bool = False
+    # The creators a card or passage names: (ids, where, source author, the
+    # first year of its source date).
+    creator_refs: list[tuple[list[str], str, object, int | None]] = field(default_factory=list)
+    # The shared files of the kinds: their language and what they list.
+    creators_lang: str | None = None
+    creators_data: dict[str, dict] | None = None
+    creators_images: list[str] = field(default_factory=list)
+    # The work images a recommendations file names (file names), and every
+    # shared image's bytes by repository path, for the budget (ADR-0060).
+    work_images: list[str] = field(default_factory=list)
+    shared_image_bytes: dict[str, int] = field(default_factory=dict)
+    topics_data: list[tuple[str, str, dict]] | None = None
+    # A character gating file's language and its valid entries (#1227).
+    gating_lang: str | None = None
+    gating_data: list[dict] | None = None
+    sections_data: dict[str, set[str]] | None = None
+    recs_lang: str | None = None
+    recs_data: list[tuple[str, str, dict]] | None = None
+    situation_ids: list[str] = field(default_factory=list)
+    script_features: set[str] = field(default_factory=set)
+    # The card fields a released app refuses that this file uses, by name
+    # (CARD_FIELD_MIN_APP): tools/deck_index.py puts the file behind the app
+    # version that reads them (ADR-0052).
+    new_fields: set[str] = field(default_factory=set)
+    # A script guide core's characters by feature id: its example and its
+    # letters, NFC (#1228); a script topic's `chars` may name them.
+    script_chars: dict[str, set[str]] = field(default_factory=dict)
+    # A creator's related cards, (card id, where).
+    related_cards: list[tuple[str, str]] = field(default_factory=list)
 
     def error(self, where: str, msg: str) -> None:
         self.errors.append(f"{where}: {msg}")
@@ -933,6 +1182,29 @@ def _check_target_scripts(r: Report, where: str, value: object, target: object,
                        or (key == "kana" and _has_kanji(text))):
             r.error(where, f"target_scripts.{key} has letters that are not in "
                            f"{key}: {text!r}")
+
+
+def _check_signwriting(r: Report, where: str, card: dict, target: object,
+                       script: str, core: bool) -> None:
+    """A card of a SignWriting deck (ADR-0056) is one of two things. A symbol
+    card's target is Unicode SignWriting, one symbol with its fill and
+    rotation modifiers, which a font draws. A sign card's target is one sign
+    in FSW, which no font can draw (it is two-dimensional), so the card gives
+    the picture drawn from it, `image` with its `image_credit`."""
+    if script != "signwriting" or not _is_str(target):
+        return
+    lo, hi = SCRIPT_BLOCKS["signwriting"][0]
+    if all(lo <= ord(ch) <= hi for ch in target):
+        return
+    if not FSW_RE.fullmatch(target):
+        r.error(where, f"a SignWriting target is Unicode SignWriting (U+1D800 to "
+                       f"U+1DAAF) or one sign in FSW such as "
+                       f"'M507x507S1f720487x492', got {target!r}")
+        return
+    if not _is_str(card.get("image")):
+        r.error(where, "a sign written in FSW needs its picture: `image`, drawn by "
+                       "tools/signwriting_image.py, with `image_credit` "
+                       "(DECK-FORMAT.md, Sign languages)")
 
 
 def _has_kanji(text: str) -> bool:
@@ -1184,7 +1456,9 @@ def check_card(r: Report, idx: int, card: object, seen: set[str],
             vocab=(r.deck_kind or "vocab") == "vocab",
             reading=_is_str(card.get("reading")), in_core=core)
 
-    allowed = CORE_CARD_KEYS if core else CARD_KEYS - ({"id"} if form == "layer" else set())
+    allowed = CORE_CARD_KEYS if core else CARD_KEYS - (
+        {"id", "source", "level", "creator", "legacy", "character"}
+        if form == "layer" else set())
     for unknown in sorted(set(card) - allowed, key=str):
         if core and unknown in NATIVE_SIDE:
             r.error(where, f"a core card's {unknown!r} is in each layer, under "
@@ -1224,6 +1498,7 @@ def check_card(r: Report, idx: int, card: object, seen: set[str],
 
     if script not in NO_READING and not _is_str(card.get("reading")):
         r.warn(where, f"no reading, but script is {script!r}; learners will need one")
+    _check_signwriting(r, where, card, target, script, core)
 
     for key in ("alt_target", "alt_native", "tags"):
         if key in card:
@@ -1718,6 +1993,19 @@ def _lang_dir(path: Path, lang: str) -> Path:
     return path.parent if path.parent.name == lang else path.parent.parent
 
 
+def check_card_image_file(r: "Report", where: str, value: str, data: bytes) -> None:
+    """A card's own image downloads with the course, so it stays small:
+    CARD_IMAGE_MAX_BYTES and CARD_IMAGE_MAX_SIDE. The pixel size is read from
+    the header when it can be."""
+    if len(data) > CARD_IMAGE_MAX_BYTES:
+        r.error(where, f"image {value} is {len(data) // 1024} KB; at most "
+                       f"{CARD_IMAGE_MAX_BYTES // 1024} KB for a card's own image")
+    size = image_size(data)
+    if size is not None and max(size) > CARD_IMAGE_MAX_SIDE:
+        r.error(where, f"image {value} is {size[0]} x {size[1]} px; at most "
+                       f"{CARD_IMAGE_MAX_SIDE} px on a side for a card's own image")
+
+
 def check_media(r: Report, where: str, card: dict, field: str, cid: str | None,
                 lang: str) -> None:
     """A card's own recording or image shipped with the deck (#518, #523):
@@ -1740,6 +2028,12 @@ def check_media(r: Report, where: str, card: dict, field: str, cid: str | None,
             r.error(where, f"{field} {value} has no file")
         else:
             r.media.append(value)
+            data = (_lang_dir(r.path, lang) / folder / f"{cid}{ending}").read_bytes()
+            if field == "audio":
+                r.audio_bytes[value] = len(data)
+                check_audio_file(r, where, value, data)
+            else:
+                check_card_image_file(r, where, value, data)
         if credit_key not in card:
             r.error(where, f"{credit_key} is required with {field}: the file's "
                            f"{{ source, license, credit }}")
@@ -1760,11 +2054,9 @@ def check_media(r: Report, where: str, card: dict, field: str, cid: str | None,
         if not _is_str(credit.get(key)):
             r.error(where, f"{credit_key}.{key} is required and must be a non-empty "
                            f"string")
-    licence = credit.get("license")
-    if _is_str(licence) and not MEDIA_LICENSE_RE.fullmatch(licence):
-        r.error(where, f"{credit_key}.license {licence!r} cannot ship in a CC BY-SA "
-                       f"4.0 deck: CC0-1.0, public-domain, or CC-BY or CC-BY-SA 2.0 "
-                       f"to 4.0, such as CC-BY-SA-4.0")
+    check_licence_and_source(r, where, f"{credit_key}.license", credit.get("license"),
+                             f"{credit_key}.source", credit.get("source"), field,
+                             generated_ok=field == "audio")
 
 
 def check_media_across(reports: list[Report]) -> list[str]:
@@ -1791,6 +2083,142 @@ def check_media_across(reports: list[Report]) -> list[str]:
                     problems.append(f"{rel}: no card names it as its {field}; remove "
                                     f"it, or name it on the card {f.stem}")
     return problems
+
+
+def audio_totals(reports: list[Report]) -> dict[str, int]:
+    """Bytes of recordings by language, each file once."""
+    seen: dict[str, int] = {}
+    for rep in reports:
+        seen.update(rep.audio_bytes)
+    totals: dict[str, int] = {}
+    for rel, size in seen.items():
+        lang = rel.split("/")[1]
+        totals[lang] = totals.get(lang, 0) + size
+    return totals
+
+
+def check_audio_total(reports: list[Report]) -> list[str]:
+    """All the recordings in the decks together stay under
+    AUDIO_TOTAL_MAX_BYTES (ADR-0059): git history never shrinks."""
+    total = sum(audio_totals(reports).values())
+    if total > AUDIO_TOTAL_MAX_BYTES:
+        return [f"the recordings together are {total} bytes; at most "
+                f"{AUDIO_TOTAL_MAX_BYTES} bytes ({AUDIO_TOTAL_MAX_BYTES // 1048576} MB) "
+                f"for all the decks' audio"]
+    return []
+
+
+def audio_report(reports: list[Report]) -> list[str]:
+    """Lines for `--audio-report`: recordings and bytes per language, and in
+    all against the ceiling. Reports only; never fails."""
+    seen: dict[str, int] = {}
+    for rep in reports:
+        seen.update(rep.audio_bytes)
+    counts: dict[str, int] = {}
+    for rel in seen:
+        counts[rel.split("/")[1]] = counts.get(rel.split("/")[1], 0) + 1
+    totals = audio_totals(reports)
+    lines = ["Audio report (recordings, bytes):"]
+    for lang in sorted(totals):
+        lines.append(f"  {lang}: {counts[lang]} files, {totals[lang]} bytes")
+    total = sum(totals.values())
+    lines.append(f"  all: {sum(counts.values())} files, {total} bytes of "
+                 f"{AUDIO_TOTAL_MAX_BYTES} ({100 * total / AUDIO_TOTAL_MAX_BYTES:.1f}%)")
+    return lines
+
+
+def image_totals(reports: list[Report]) -> dict[str, dict[str, int]]:
+    """Bytes of shared culture images by language, then by folder (`creators`
+    or `recommendations`), each file once. The language is the file name's
+    first part (`te-gurajada.webp`)."""
+    seen: dict[str, int] = {}
+    for rep in reports:
+        seen.update(rep.shared_image_bytes)
+    totals: dict[str, dict[str, int]] = {}
+    for rel, size in seen.items():
+        parts = rel.split("/")
+        by_folder = totals.setdefault(parts[-1].split("-")[0], {})
+        by_folder[parts[1]] = by_folder.get(parts[1], 0) + size
+    return totals
+
+
+def check_image_budget(reports: list[Report]) -> tuple[list[str], list[str]]:
+    """(errors, warnings) for the shared culture images together (ADR-0060):
+    over IMAGE_TOTAL_MAX_BYTES, or over IMAGE_LANG_MAX_BYTES for one language,
+    is an error; over IMAGE_TOTAL_WARN_BYTES or IMAGE_LANG_WARN_BYTES a
+    warning. Git history never shrinks, so the ceiling is checked here."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    totals = image_totals(reports)
+    total = sum(sum(v.values()) for v in totals.values())
+    mib = 1024 * 1024
+    if total > IMAGE_TOTAL_MAX_BYTES:
+        errors.append(f"the shared culture images together are {total} bytes; at most "
+                      f"{IMAGE_TOTAL_MAX_BYTES} bytes ({IMAGE_TOTAL_MAX_BYTES // mib} MB)")
+    elif total > IMAGE_TOTAL_WARN_BYTES:
+        warnings.append(f"the shared culture images together are {total} bytes, over "
+                        f"{IMAGE_TOTAL_WARN_BYTES // mib} MB; the ceiling is "
+                        f"{IMAGE_TOTAL_MAX_BYTES // mib} MB")
+    for lang in sorted(totals):
+        size = sum(totals[lang].values())
+        if size > IMAGE_LANG_MAX_BYTES:
+            errors.append(f"the shared culture images of {lang} are {size} bytes; at most "
+                          f"{IMAGE_LANG_MAX_BYTES} bytes ({IMAGE_LANG_MAX_BYTES // mib} MB) "
+                          f"for one language")
+        elif size > IMAGE_LANG_WARN_BYTES:
+            warnings.append(f"the shared culture images of {lang} are {size} bytes, over "
+                            f"{IMAGE_LANG_WARN_BYTES // mib} MB; the ceiling is "
+                            f"{IMAGE_LANG_MAX_BYTES // mib} MB")
+    return errors, warnings
+
+
+def check_shared_images_without_file(targets: list[Path]) -> list[str]:
+    """A file in a shared images folder whose language has no creators or
+    recommendations file at all is cited by nothing, so it is an orphan too
+    (the per-file check only runs when the file exists). Looked for under each
+    directory given and its `decks/` child. Such a file is an error, so it is
+    not added to the budget."""
+    problems: list[str] = []
+    seen: set[Path] = set()
+    for t in targets:
+        if not t.is_dir():
+            continue
+        for base in (t, t / "decks"):
+            for folder in ("creators", "recommendations"):
+                images = base / folder / "images"
+                if not images.is_dir() or images.resolve() in seen:
+                    continue
+                seen.add(images.resolve())
+                for f in sorted(images.iterdir()):
+                    lang = f.name.split("-")[0]
+                    if f.is_file() and not (base / folder / f"{lang}.yaml").is_file():
+                        problems.append(f"decks/{folder}/images/{f.name}: cited by "
+                                        f"nothing, there is no decks/{folder}/{lang}.yaml")
+    return problems
+
+
+def image_report(reports: list[Report]) -> list[str]:
+    """Lines for `--image-report`: shared culture images (portraits and work
+    images) and bytes per language, and in all against the ceiling. Reports
+    only; never fails."""
+    seen: dict[str, int] = {}
+    for rep in reports:
+        seen.update(rep.shared_image_bytes)
+    counts: dict[str, int] = {}
+    for rel in seen:
+        lang = rel.split("/")[-1].split("-")[0]
+        counts[lang] = counts.get(lang, 0) + 1
+    totals = image_totals(reports)
+    lines = ["Image report (shared culture images, bytes):"]
+    for lang in sorted(totals):
+        by = totals[lang]
+        lines.append(f"  {lang}: {counts[lang]} files, {sum(by.values())} bytes "
+                     f"(creators {by.get('creators', 0)}, works "
+                     f"{by.get('recommendations', 0)}; of {IMAGE_LANG_MAX_BYTES} a language)")
+    total = sum(sum(v.values()) for v in totals.values())
+    lines.append(f"  all: {sum(counts.values())} files, {total} bytes of "
+                 f"{IMAGE_TOTAL_MAX_BYTES} ({100 * total / IMAGE_TOTAL_MAX_BYTES:.1f}%)")
+    return lines
 
 
 def _check_frequency(r: Report, where: str, value: object) -> None:
@@ -2320,12 +2748,12 @@ def _readings_in(node: object):
             yield from _readings_in(item)
 
 
-def _uses_iso15919(file: Path) -> bool:
+def _romanisation_standard(file: Path) -> str | None:
     try:
         raw = _load_deck(file.read_text(encoding="utf-8"))
     except (OSError, yaml.YAMLError):
-        return False
-    return isinstance(raw, dict) and raw.get("standard") == "ISO 15919"
+        return None
+    return raw.get("standard") if isinstance(raw, dict) else None
 
 
 def check_romanised(r: Report, raw: dict, path: Path, *, lang: str | None = None,
@@ -2343,13 +2771,15 @@ def check_romanised(r: Report, raw: dict, path: Path, *, lang: str | None = None
     file = folder / f"{code}-romanisation.yaml" if _is_str(code) else None
     if file is None or not file.exists():
         return
-    iso = _uses_iso15919(file)
-    pattern = ISO_ROMAN_RE if iso else ROMAN_RE
+    standard = _romanisation_standard(file)
+    iso = standard in ROMANISATION_STANDARDS
+    pattern = (IAST_ROMAN_RE if standard == "IAST"
+               else ISO_ROMAN_RE if iso else ROMAN_RE)
     for reading in sorted(set(_readings_in(raw))):
         if reading != unicodedata.normalize("NFC", reading):
             r.error("reading", f"{reading!r} is not NFC-normalised")
         elif not pattern.fullmatch(reading):
-            what = ("lowercase ISO 15919 letters, no capitals" if iso
+            what = (f"lowercase {standard} letters, no capitals" if iso
                     else "lowercase ASCII, no diacritics or capitals")
             r.error("reading", f"{reading!r} is not in the {code} romanisation: "
                                f"{what}")
@@ -2372,9 +2802,9 @@ def check_romanisation_file(r: Report, raw: dict, path: Path) -> None:
     if not _is_str(raw.get("scheme")):
         r.error("scheme", "is required: how the language is romanised, in a line")
     standard = raw.get("standard")
-    if standard is not None and standard != "ISO 15919":
-        r.error("standard", f"the one standard known is 'ISO 15919', got "
-                            f"{standard!r}")
+    if standard is not None and standard not in ROMANISATION_STANDARDS:
+        r.error("standard", f"the standards known are 'ISO 15919' and 'IAST' "
+                            f"(Sanskrit), got {standard!r}")
     typed = raw.get("typed")
     if typed is not None:
         if standard is None:
@@ -2388,8 +2818,9 @@ def check_romanisation_file(r: Report, raw: dict, path: Path) -> None:
                         or not _is_str(pair[0]) or not isinstance(pair[1], str)):
                     r.error(f"typed[{i}]", "must be a pair: the letters in a "
                                            "reading, and how they are typed")
-                elif not ISO_PIECE_RE.fullmatch(pair[0]):
-                    r.error(f"typed[{i}]", f"{pair[0]!r} must be ISO 15919 "
+                elif not (IAST_PIECE_RE if standard == "IAST"
+                          else ISO_PIECE_RE).fullmatch(pair[0]):
+                    r.error(f"typed[{i}]", f"{pair[0]!r} must be {standard} "
                                            f"letters")
                 elif pair[1] and not ROMAN_PIECE_RE.fullmatch(pair[1]):
                     r.error(f"typed[{i}]", f"{pair[1]!r} must be lowercase "
@@ -2638,6 +3069,7 @@ def check_situations(r: Report, situations: object, lang: str | None = None) -> 
             if sid in seen:
                 r.error(where, "duplicate situation id")
             seen.add(sid)
+            r.situation_ids.append(sid)
         for unknown in sorted(set(sit) - SITUATION_KEYS, key=str):
             r.error(where, f"unknown field {unknown!r}")
 
@@ -2649,6 +3081,8 @@ def check_situations(r: Report, situations: object, lang: str | None = None) -> 
                            f"its own")
         else:
             icons.add(icon)
+            if icon in NEW_SITUATION_ICONS:
+                r.new_fields.add("situation_icons")
 
         title = sit.get("title")
         if not isinstance(title, dict) or not title:
@@ -2711,7 +3145,7 @@ def _check_fact_cards(r: Report, where: str, cards: object, lang: str) -> None:
 # parentheses, లేదు (lēdu), or follows it, lēdu (లేదు). A learner who cannot
 # read the script yet can read the note. See docs/DECK-FORMAT.md.
 
-_SCRIPT = ("ऀ-෿Ͱ-ϿЀ-ӿ֐-׿؀-ۿ"
+_SCRIPT = ("ऀ-෿Ͱ-ϿЀ-ӿ֐-׿؀-ۿ᳐-᳿꣠-ꣿ"
            "฀-๿぀-ヿ一-鿿가-힯")
 _SCRIPT_CHAR = re.compile(f"[{_SCRIPT}]")
 # An apostrophe inside a word is part of it in Eastern Nagari (Assamese ক'লা,
@@ -2719,7 +3153,7 @@ _SCRIPT_CHAR = re.compile(f"[{_SCRIPT}]")
 # other quote, so a stray one still ends the run.
 _NAGARI_APOSTROPHE = "(?<=[\u0980-\u09ff])['’](?=[\u0980-\u09ff])"
 _SCRIPT_RUN = re.compile(
-    rf"-?[{_SCRIPT}](?:[{_SCRIPT}‌‍]|{_NAGARI_APOSTROPHE}|[ -](?=[{_SCRIPT}]))*"
+    rf"-?[{_SCRIPT}](?:[{_SCRIPT}‌‍\u0301]|{_NAGARI_APOSTROPHE}|[ -](?=[{_SCRIPT}]))*"
     rf"(?:-(?!\w))?")
 _LATIN = "A-Za-zÀ-ɏḀ-ỿ"
 _DANDAS = "।॥"
@@ -2738,7 +3172,9 @@ _SCRIPT_BLOCK = {"devanagari": 0x0900, "bengali": 0x0980, "gurmukhi": 0x0A00,
                  "sinhala": 0x0D80,
                  "perso_arabic": 0x0600, "arabic": 0x0600, "shahmukhi": 0x0600,
                  "han": 0x4E00, "han_simplified": 0x4E00,
-                 "han_traditional": 0x4E00, "kana": 0x3040, "hangul": 0xAC00}
+                 "han_traditional": 0x4E00, "kana": 0x3040, "hangul": 0xAC00,
+                 "cyrillic": 0x0400,
+                 "greek": 0x0370}
 # Keys whose values are the word itself, not prose about it.
 # `phonetic` is IPA, which uses Greek letters (β, θ, χ) and needs no reading.
 _WORD_KEYS = {"id", "key", "target", "reading", "readings", "ipa", "ipas", "phonetic",
@@ -2774,8 +3210,20 @@ def _block(ch: str) -> int:
     (U+0600-U+06FF, U+0750-U+077F) count as one, as do Han with kana, and
     Hangul ([_HAN_KANA], [_HANGUL])."""
     o = ord(ch)
+    # Devanagari's Vedic Extensions and Devanagari Extended blocks count as
+    # Devanagari, so a Vedic tone sign or letter does not end a word's run.
+    if 0x1CD0 <= o <= 0x1CFF or 0xA8E0 <= o <= 0xA8FF:
+        return 0x0900 >> 7
     if 0x0600 <= o <= 0x06FF or 0x0750 <= o <= 0x077F:
         return 0x0600 >> 7
+    # Cyrillic (U+0400-U+04FF) counts as one, so Ukrainian ґ є і ї (U+0490
+    # and on) stay in a word's run with the Russian-range letters.
+    if 0x0400 <= o <= 0x04FF:
+        return 0x0400 >> 7
+    # Greek (U+0370-U+03FF) counts as one: the modern letters start at
+    # U+0386, in the second block, and the archaic ones (ͷ ͻ) are in the first.
+    if 0x0370 <= o <= 0x03FF:
+        return 0x0370 >> 7
     if any(lo <= o <= hi for lo, hi in _HAN_KANA):
         return 0x4E00 >> 7
     if any(lo <= o <= hi for lo, hi in _HANGUL):
@@ -2853,6 +3301,10 @@ def check_transliterated(r: Report, raw: object, *, fixed: str | None = None,
                 return
             if key == "text" and "passages" in keys:
                 return
+            # A character block's radical is itself one character, checked
+            # as such by _check_character; its reading is the card's own.
+            if key == "radical" and keys[-2:-1] == ["character"]:
+                return
             if fixed is not None:
                 code = fixed
             else:
@@ -2864,6 +3316,40 @@ def check_transliterated(r: Report, raw: object, *, fixed: str | None = None,
                         f"{run!r} has no transliteration beside it; write its "
                         f"ISO 15919 reading in parentheses, as లేదు (lēdu)")
     walk(raw, [])
+
+
+def private_ids_in(raw: object) -> list[str]:
+    """The private ids (`fnpd-...`) a deck file writes: its own id, its cards'
+    ids, and the keys a layer gives translations under."""
+    found: list[str] = []
+    if not isinstance(raw, dict):
+        return found
+    deck_id = raw.get("id")
+    if isinstance(deck_id, str) and deck_id.startswith(PRIVATE_ID_MARKER):
+        found.append(deck_id)
+    cards = raw.get("cards")
+    if isinstance(cards, list):
+        for card in cards:
+            cid = card.get("id") if isinstance(card, dict) else None
+            if isinstance(cid, str) and cid.startswith(PRIVATE_ID_MARKER):
+                found.append(cid)
+    elif isinstance(cards, dict):
+        found.extend(k for k in cards
+                     if isinstance(k, str) and k.startswith(PRIVATE_ID_MARKER))
+    return found
+
+
+def check_not_private(r: Report, raw: dict) -> None:
+    """A private language package never goes under `decks/` (#1017): its ids
+    are the learner's own, and the repository's decks are shared. Refused
+    here, outside `--private`, so that the repository never holds one."""
+    if raw.get("format") == "fluenough-private":
+        r.error("format", "a private package's manifest is not a deck; a private "
+                          "package is checked with --private and never goes in decks/")
+    ids = private_ids_in(raw)
+    if ids:
+        r.error("id", f"{ids[0]!r} is a private id (fnpd-...), which is never allowed "
+                      f"in decks/; check a private package with --private")
 
 
 def validate(path: Path) -> Report:
@@ -2881,11 +3367,17 @@ def validate(path: Path) -> Report:
         r.error("root", "deck must be a YAML mapping")
         return r
 
+    if not PRIVATE_MODE:
+        check_not_private(r, raw)
+        if r.errors:
+            return r
+
     # Proposals are not deck content until applied (ADR-0038): taken out
     # before any other check, and checked on their own.
     proposals = strip_proposals(raw)
     checks = strip_checks(raw)
     _validate_raw(r, raw, path)
+    check_reviewed_cards(r, raw, checks)
     check_proposals(r, proposals)
     check_checks(r, checks)
     if checks:
@@ -2986,7 +3478,9 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
         r.error("part", f'must be "core", or left out on a single-file deck; got '
                         f'{raw["part"]!r}')
 
-    if raw.get("kind") not in ("romanisation", "phonetics"):
+    if raw.get("kind") not in ("romanisation", "phonetics", "gating", "creators",
+                               "topics", "sections", "recommendations",
+                               "sentence-bank", "sentence-answers"):
         check_transliterated(r, raw)
 
     if raw.get("kind") == "themes":
@@ -3001,11 +3495,24 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
     if raw.get("kind") == "romanisation":
         check_romanisation_file(r, raw, path)
         return r
+    if raw.get("kind") in SHARED_KIND_CHECKS:
+        check_ipa(r, raw)
+        SHARED_KIND_CHECKS[raw["kind"]](r, raw, path)
+        return r
     if raw.get("kind") == "resources":
         check_resources_file(r, raw, path)
         return r
     if raw.get("kind") == "phonetics":
         check_phonetics_file(r, raw, path)
+        return r
+    if raw.get("kind") == "gating":
+        check_gating_file(r, raw, path)
+        return r
+    if raw.get("kind") == "sentence-bank":
+        check_sentence_bank_file(r, raw, path)
+        return r
+    if raw.get("kind") == "sentence-answers":
+        check_sentence_answers_file(r, raw, path)
         return r
     check_romanised(r, raw, path)
     check_ipa(r, raw)
@@ -3124,6 +3631,7 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
             for i, card in enumerate(cards):
                 check_card(r, i, card, seen, script, code if _is_str(code) else "xx",
                            scripts=_scripts_of(lang))
+            r.script_cards = script_coverage.count_cards(lang, cards)
             if r.number_taught is not None:
                 r.number_taught[1].update(
                     w for d in r.card_defs.values() for t in d.words for w in t.split())
@@ -3164,6 +3672,7 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
     if kind in ("vocab", "grammar") and r.course_deck is not None:
         r.taught_words = (r.course_deck[0], r.course_deck[1], _taught(raw))
     _check_review_tags(r, raw)
+    check_kind_header(r, raw, kind if isinstance(kind, str) else None)
     if r.native_code is not None:
         for d in r.card_defs.values():
             d.natives = {r.native_code}
@@ -3436,13 +3945,14 @@ def _card_entries(raw: object) -> list[tuple[str, object, dict]]:
 
 
 def strip_checks(raw: object) -> list[Checked]:
-    """Takes every card entry's `checked_by` and `verified` out of [raw], a
+    """Takes every card entry's `checked_by`, `verified` and `facet_checks`
+    (ADR-0058, W9) out of [raw], a
     deck file as loaded, and returns them, as strip_proposals does
     proposals: they are records of review, allowed on any card entry (a
     single file's, a core's, a layer's), and checked on their own."""
     return [Checked(where, card, entry.pop(key), key)
             for where, card, entry in _card_entries(raw)
-            for key in ("checked_by", "verified") if key in entry]
+            for key in ("checked_by", "verified", "facet_checks") if key in entry]
 
 
 # A settled data point of `verified` (#519), as the daily questions name it:
@@ -3452,12 +3962,85 @@ VERIFIED_POINT = re.compile(
     r"^(?:meaning|sound|example:[0-9a-f]{8}|confusable:[A-Za-z0-9_.-]{1,64})$")
 
 
+# The facets whose flag may carry a fix (`isTextFacet` in the app).
+FACET_FIX_FACETS = review_facets.TEXT_FACETS
+
+
+def check_facet_checks(r: Report, where: str, value: object) -> None:
+    """A card entry's `facet_checks` (ADR-0058, W9): a non-empty mapping from
+    facet to `{"by": [rater codes], "flags": [{"by", "tags", "fix"}]}`, with
+    at least one of the two, tags that belong on the facet, a fix only on a
+    text facet, and each rater at most once on a facet (one answer a rater:
+    right or flagged)."""
+    form = ('must be a mapping from facet to {"by": [codes], "flags": '
+            '[{"by": code, "tags": [tags], "fix": text}]}')
+    if not isinstance(value, dict) or not value:
+        r.error(where, form)
+        return
+    for facet, item in value.items():
+        at = f"{where}.{facet}"
+        if facet not in review_facets.FACETS:
+            r.error(at, f"is not a facet: {', '.join(review_facets.FACETS)}")
+            continue
+        if not isinstance(item, dict) or not item or set(item) - {"by", "flags"}:
+            r.error(at, 'must be {"by": [...]} and/or {"flags": [...]}, nothing else')
+            continue
+        raters: list[str] = []
+        by = item.get("by")
+        if "by" in item:
+            if not isinstance(by, list) or not by:
+                r.error(f"{at}.by", "must be a non-empty list of rater codes")
+            else:
+                for code in by:
+                    if rater_code(code) is None or rater_code(code) != code:
+                        r.error(f"{at}.by", f"must list rater codes, "
+                                            f"FL-XXXX-XXXX-C, got {code!r}")
+                    else:
+                        raters.append(code)
+        if "flags" in item:
+            flags = item["flags"]
+            if not isinstance(flags, list) or not flags:
+                r.error(f"{at}.flags", "must be a non-empty list of flags")
+                flags = []
+            for i, flag in enumerate(flags):
+                fat = f"{at}.flags[{i}]"
+                if not isinstance(flag, dict) or set(flag) - {"by", "tags", "fix"}:
+                    r.error(fat, 'must be {"by": code, "tags": [tags], "fix": text}')
+                    continue
+                code = flag.get("by")
+                if not isinstance(code, str) or rater_code(code) != code:
+                    r.error(fat, f"by must be a rater code, FL-XXXX-XXXX-C, got {code!r}")
+                else:
+                    raters.append(code)
+                tags = flag.get("tags")
+                if not isinstance(tags, list) or not tags:
+                    r.error(fat, "tags must be a non-empty list of pointer tags")
+                else:
+                    for tag in tags:
+                        if facet not in review_facets.TAG_FACETS.get(tag, ()):
+                            r.error(fat, f"tag {tag!r} may not be put on the "
+                                         f"{facet} facet")
+                if "fix" in flag:
+                    if not isinstance(flag["fix"], str) or not flag["fix"].strip():
+                        r.error(fat, "fix must be non-empty text, or left out")
+                    elif facet not in FACET_FIX_FACETS:
+                        r.error(fat, f"the {facet} facet is only pointed at; "
+                                     f"it takes no fix")
+        if len(set(raters)) != len(raters):
+            r.error(at, "names a rater code twice; a rater's latest answer is "
+                        "the only one kept")
+
+
 def check_checks(r: Report, found: list[Checked]) -> None:
     """Each `checked_by`: a non-empty list of rater codes, each written as
     the app writes it, none twice; each `verified` (#519): a non-empty list
-    of settled data points, none twice."""
+    of settled data points, none twice; each `facet_checks` (ADR-0058, W9):
+    see check_facet_checks."""
     for c in found:
         where = f"{c.where}.{c.key}"
+        if c.key == "facet_checks":
+            check_facet_checks(r, where, c.codes)
+            continue
         if c.key == "verified":
             if not isinstance(c.codes, list) or not c.codes:
                 r.error(where, "must be a non-empty list of settled data "
@@ -3690,7 +4273,8 @@ def _check_core_id(r: Report, raw: dict, path: Path, lang: str) -> None:
         r.error("id", f"{cid!r} ends in -script, which only a script guide's id does; "
                       f"give the core another name")
         return
-    dirs = _unique_dirs(path.parent, ROOT / "decks" / lang)
+    dirs = (_unique_dirs(path.parent) if PRIVATE_MODE
+            else _unique_dirs(path.parent, ROOT / "decks" / lang))
     seg = name.split("-")[0]
     if _reads_as_course(dirs, lang, seg):
         r.error("id", f"{cid!r} reads as a deck of the {lang}-{seg} course; a core's "
@@ -3791,6 +4375,7 @@ def validate_core(r: Report, raw: dict, path: Path) -> None:
                 else:
                     check_card(r, i, card, seen, script, lc, form="core",
                                scripts=_scripts_of(lang))
+            r.script_cards = script_coverage.count_cards(lang, cards)
             r.core_cards = [(cid, c.written) for cid, c in _core_index(raw, lc).items()]
     elif kind == "grammar":
         if "pattern" not in raw:
@@ -3800,6 +4385,7 @@ def validate_core(r: Report, raw: dict, path: Path) -> None:
     elif kind == "rules":
         check_rules_core(r, raw, lc, script)
     _check_review_tags(r, raw)
+    check_kind_header(r, raw, kind)
 
 
 def _is_set(card: object) -> bool:
@@ -4190,6 +4776,14 @@ def validate_layer(r: Report, raw: dict, path: Path) -> None:
         validate_guide_layer(r, raw, path, core)
         return
     r.core_id = r.listed_as = core_id
+    r.genre = core["genre"] if _is_str(core.get("genre")) and core["genre"] in GENRES \
+        else None
+    r.hidden = core.get("hidden") is True
+    r.level = core.get("level") if core.get("level") in LEVELS else None
+    r.weave = core["weave"] if isinstance(core.get("weave"), bool) else None
+    for key in ("professional", "section"):
+        if _is_str(core.get(key)) and ID_RE.fullmatch(core[key]):
+            setattr(r, key, core[key])
     code = _lang_code(core.get("language"))
     lc = code or "xx"
     script = _script_of(core.get("language"))
@@ -4215,6 +4809,8 @@ def validate_layer(r: Report, raw: dict, path: Path) -> None:
             r.error("language", f"a layer takes its language from its core, {core_id}")
         elif unknown == "theme":
             r.error("theme", f"a layer takes its theme from its core, {core_id}")
+        elif unknown in KIND_HEADER_KEYS:
+            r.error(unknown, f"a layer takes {unknown} from its core, {core_id}")
         else:
             r.error("root", f"unknown field {unknown!r}")
     schema = raw.get("schema")
@@ -5006,8 +5602,12 @@ def check_passages(r: Report, passages: object, script: str, lang: str
             r.error(where, f"unknown field {unknown!r}")
         if not _is_str(passage.get("title")):
             r.error(where, "title is required")
-        _check_optional_text(r, where, passage, "source")
-        _check_source_shape(r, where, "passage", passage.get("source"), passage.get("id"))
+        if not isinstance(passage.get("source"), dict):
+            # A mapping is a culture passage's source block (D4), checked
+            # with the deck's other kinds rules.
+            _check_optional_text(r, where, passage, "source")
+            _check_source_shape(r, where, "passage", passage.get("source"),
+                                passage.get("id"))
         theme = passage.get("theme")
         if theme is not None and (not _is_str(theme) or not ID_RE.fullmatch(theme)):
             r.error(where, f"theme must be a theme id from decks/themes.yaml, got {theme!r}")
@@ -5260,6 +5860,7 @@ def check_path_file(r: Report, raw: dict, path: Path) -> None:
                                     f"name, such as {lc}-home")
             elif deck not in listed:
                 r.error("alphabet", f"lists {deck!r}, which the path does not")
+    check_achievement_sets(r, raw, listed, lc)
     for u in parsed:
         if u.decks and u.planned is None and all(d in alphabet for d in u.decks):
             u.exempt = True
@@ -5269,6 +5870,53 @@ def check_path_file(r: Report, raw: dict, path: Path) -> None:
         r.course_path = (lang, listed)
         r.plan = PathPlan(lang, parsed, [d for d in alphabet if isinstance(d, str)],
                           has_plan, marks, end, regions, genders, levels)
+
+
+def check_achievement_sets(r: Report, raw: dict, listed: list[str], lc: str) -> None:
+    """A path's chosen sets for the achievements (#322, decision 7):
+    `achievement_sets`, a list of { id, kind, decks }, `kind` being `word` or
+    `grammar` and `decks` core ids the path lists (the deck, its sentences deck
+    and its reading deck). Optional: a path without it has no sets, and its Sets
+    category is empty."""
+    if "achievement_sets" not in raw:
+        return
+    sets = raw["achievement_sets"]
+    if not isinstance(sets, list):
+        r.error("achievement_sets", "must be a list of sets, each { id, kind, decks }")
+        return
+    seen: set[str] = set()
+    for i, item in enumerate(sets):
+        where = f"achievement_sets[{i}]"
+        if not isinstance(item, dict):
+            r.error(where, "must be a mapping with id, kind and decks")
+            continue
+        for unknown in sorted(set(item) - ACHIEVEMENT_SET_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        set_id = item.get("id")
+        if not _is_str(set_id) or not ID_RE.fullmatch(set_id):
+            r.error(f"{where}.id", f"must match [a-z0-9-]+, got {set_id!r}")
+        elif set_id in seen:
+            r.error(where, f"{set_id!r} is listed twice")
+        else:
+            seen.add(set_id)
+        kind = item.get("kind")
+        if kind not in ACHIEVEMENT_SET_KINDS:
+            r.error(f"{where}.kind", f'must be "word" or "grammar", got {kind!r}')
+        decks = item.get("decks")
+        if not isinstance(decks, list) or not decks:
+            r.error(f"{where}.decks", "must be a non-empty list of core ids")
+            continue
+        held: list[str] = []
+        for deck in decks:
+            if not _is_core_id(deck, lc):
+                r.error(f"{where}.decks", f"{deck!r} is not a core id of {lc}: {lc}- and a "
+                                          f"name, such as {lc}-home")
+            elif deck not in listed:
+                r.error(f"{where}.decks", f"lists {deck!r}, which the path does not")
+            elif deck in held:
+                r.error(f"{where}.decks", f"{deck!r} is listed twice")
+            else:
+                held.append(deck)
 
 
 def check_regions(r: Report, raw: dict) -> list[str] | None:
@@ -5663,6 +6311,9 @@ def check_script_file(r: Report, raw: dict, path: Path, *, core: bool = False) -
         lang = None
     elif path.parent.name != lang:
         r.error("language", f"is {lang!r} but the file is in {path.parent.name}/")
+    if lang is not None:
+        # The language it guides, for a topic that names its features.
+        r.facts_lang = lang
     guide_id = raw.get("id")
     if guide_id != path.stem:
         r.error("id", f"is {guide_id!r} but the filename stem is {path.stem!r}")
@@ -5705,6 +6356,7 @@ def check_script_file(r: Report, raw: dict, path: Path, *, core: bool = False) -
             r.error(where, f"feature {fid!r} is listed twice")
         else:
             ids.add(fid)
+            r.script_features.add(fid)
         for key in ("example",) if core else ("name", "example", "text"):
             if not _is_str(feature.get(key)) or not feature[key].strip():
                 r.error(where, f"needs {key}, quoted text")
@@ -5718,6 +6370,10 @@ def check_script_file(r: Report, raw: dict, path: Path, *, core: bool = False) -
         letters = feature.get("letters", [])
         if not isinstance(letters, list) or not all(_is_str(x) and x for x in letters):
             r.error(where, "letters must be a list of quoted letters")
+        elif core and _is_str(fid):
+            r.script_chars.setdefault(fid, set()).update(
+                unicodedata.normalize("NFC", x) for x in [feature.get("example"), *letters]
+                if _is_str(x))
 
 
 def validate_guide_layer(r: Report, raw: dict, path: Path, core: dict) -> None:
@@ -6320,10 +6976,18 @@ def check_paths_across(reports: list[Report]) -> list[str]:
                         f"{rep.path}: units[{u.i}]: lists {core!r}, which is no deck of "
                         f"{lang}: no core {core}, and no deck {lang}-<native>-"
                         f"{core[len(lang) + 1:]}")
+                elif any(o.hidden for o in by_core[core]):
+                    problems.append(
+                        f"{rep.path}: units[{u.i}]: lists {core!r}, a hidden deck: a "
+                        f"hidden deck is on no path (found by search, added by the "
+                        f"learner)")
         # Every deck of the language given now, of every course, is on it.
         for deck in reports:
+            # A deck with a genre is found by its section or by search, and is on
+            # a path only when a unit names it (the plan, D1 and D3).
             if deck.course_deck is None or deck.course_deck[0] != lang \
-                    or deck.listed_as is None or deck.listed_as in listed:
+                    or deck.listed_as is None or deck.listed_as in listed \
+                    or deck.genre is not None or deck.hidden:
                 continue
             problems.append(f"{rep.path}: units: does not list {deck.listed_as!r}, the "
                             f"core id of {deck.course_deck[2]}; every deck of {lang} is "
@@ -6829,6 +7493,8 @@ def check_phrasebook_across(reports: list[Report]) -> list[str]:
         n = len(phrasebook)
         if n == 0 and not has_plan:
             continue
+        if n == 0 and code in PHRASEBOOK_PENDING:
+            continue
         lo, hi = PHRASEBOOK_SIZE
         # A course with no written deck yet (a path, and perhaps its script
         # layer) is not held to the size: it has nothing to take cards from.
@@ -7095,6 +7761,2227 @@ def check_genders_across(reports: list[Report]) -> list[str]:
     return problems
 
 
+# --- Deck kinds, levels, hidden decks, sources, creators, topics -------------
+# wiki/Plan-Deck-Kinds-And-Topics.md (decisions D1 to D13). Every field is
+# optional: a deck without `genre`, `level` or `hidden` is checked as before.
+
+LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+KIND_HEADER_KEYS = ("genre", "level", "hidden", "professional", "section", "weave",
+                    "pattern_family")
+# Where the plan's `shared` kinds live: decks/creators/<code>.yaml and
+# decks/recommendations/<code>.yaml, one file per language and a stem that is
+# only the language's code, so not unique among decks.
+SHARED_DIRS = ("creators", "recommendations")
+
+# D1: the one place a genre's rules are written. `kinds` the header `kind` it
+# may have; `modes` the question types a card may carry (a genre only narrows
+# the fixed set of #107, never adds to it); `pos` the parts of speech a card
+# may have (None: any), `pos_required` whether a card must name one; `source`
+# and `creator` whether every card needs them (a creator not for an anonymous
+# author); `register` and `usage` what every card must carry; `review`
+# whether the deck is tagged "unreviewed" or "reviewed".
+GENRES: dict[str, dict] = {
+    "culture": {"kinds": ("vocab", "reading"),
+                "modes": frozenset({"recognition", "listening"}),
+                "pos": frozenset({"phrase", "noun"}), "pos_required": False,
+                "source": True, "creator": True, "register": False, "usage": False,
+                "review": True},
+    "proverbs": {"kinds": ("vocab",),
+                 "modes": frozenset({"recognition", "listening"}),
+                 "pos": frozenset({"phrase"}), "pos_required": True,
+                 "source": True, "creator": False, "register": True, "usage": False,
+                 "review": False},
+    "multiword": {"kinds": ("vocab", "grammar"),
+                  "modes": frozenset({"recognition", "production", "listening",
+                                      "grammar"}),
+                  "pos": None, "pos_required": False,
+                  "source": False, "creator": False, "register": False, "usage": True,
+                  "review": False},
+    "professional": {"kinds": ("vocab", "reading"),
+                     "modes": frozenset({"recognition", "production", "listening"}),
+                     "pos": None, "pos_required": False,
+                     "source": False, "creator": False, "register": False, "usage": False,
+                     "review": True},
+}
+
+# D4: the rights basis of a source block, and what each one needs.
+SOURCE_BASES = ("public-domain", "licensed", "quotation", "oral-tradition")
+SOURCE_KEYS = {"author", "work", "collection", "region", "date", "edition", "url",
+               "basis", "author_died", "jurisdiction", "licence", "licence_url",
+               "rights_checked"}
+# No NC, no ND: a card is copied and adapted under CC-BY-SA-4.0.
+FREE_LICENCES = ("CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0")
+QUOTATION_WORDS = 25
+QUOTATION_CARDS = 5
+# The mechanical public-domain floor (D4, rule 3): years after an author's
+# death, by jurisdiction (ISO 3166-1 alpha-2). It catches typos; it is not a
+# legal opinion, which the reviewer owns. Owner question 7 confirms the table.
+PD_TERMS = {"IN": 60, "BD": 60, "ES": 70, "FR": 70, "JP": 70, "CN": 50}
+PD_DEFAULT_TERM = 70
+# An anonymous work: years after its publication.
+PD_ANONYMOUS_TERM = 70
+# Rule 3's alternative for an anonymous work: published before this year.
+PD_ANONYMOUS_BEFORE = 1900
+
+LEGACY_KINDS = ("curriculum", "festival", "film", "music", "saying", "commemoration",
+                "adaptation", "place", "other")
+LEGACY_WORDS = 60
+RELATIONS = ("adaptation", "influence", "response", "echo")
+MEDIA_KINDS = ("book", "film", "series", "song", "play", "podcast", "comic")
+LEGAL_KINDS = ("library", "publisher", "store", "stream", "archive", "public-domain")
+SEARCH_ROWS = ("scene", "topic", "deck", "concept", "card", "unit")
+TOPIC_KINDS = ("grammar", "verbs", "words", "script", "register", "profession", "other")
+SHARED_MAX_BYTES = 512 * 1024
+MAX_CHARS_LEN = 12
+PIRATE_HOSTS = Path(__file__).resolve().parent / "pirate_hosts.txt"
+
+
+def _today() -> datetime.date:
+    """Today; the tests replace it."""
+    return datetime.date.today()
+
+
+def pd_term(jurisdiction: object) -> int:
+    """Years after an author's death that a work stays protected in
+    [jurisdiction], by the floor's table."""
+    return PD_TERMS.get(jurisdiction, PD_DEFAULT_TERM) if isinstance(jurisdiction, str) \
+        else PD_DEFAULT_TERM
+
+
+def parse_years(value: object) -> tuple[int, int] | None:
+    """A source's `date`: a year (1892), a span ("1892-1909"), or "c. 1750",
+    as its first and last year; None for anything else. A BCE year is
+    negative, as a creator's `born` is: -479, "c. -400", "-475 to -221",
+    "-475--221". There is no year 0."""
+    if isinstance(value, bool):
+        return None
+    if isinstance(value, int):
+        return (value, value) if (1 <= value <= 9999 or -9999 <= value <= -1) else None
+    if isinstance(value, str):
+        first_re = r"(?:[0-9]{3,4}|-[0-9]{1,4})"
+        last_re = r"-?[0-9]{1,4}"
+        m = re.fullmatch(
+            rf"(?:c\.\s?)?({first_re})(?:(?:\s+to\s+|-)({last_re}))?", value.strip())
+        if m:
+            first = int(m.group(1))
+            last = int(m.group(2)) if m.group(2) else first
+            if first == 0 or last == 0:
+                return None
+            return (first, last) if first <= last else None
+    return None
+
+
+def public_domain_problem(source: dict, *, today: datetime.date | None = None) -> str | None:
+    """Why a `basis: public-domain` source fails the mechanical floor, or
+    None: died + term < this year, or an anonymous work first published
+    before 1900 and more than 70 years ago."""
+    year = (today or _today()).year
+    years = parse_years(source.get("date"))
+    died = source.get("author_died")
+    if isinstance(died, int) and not isinstance(died, bool):
+        term = pd_term(source.get("jurisdiction"))
+        if died + term >= year:
+            return (f"author_died {died} + {term} years (the term in "
+                    f"{source.get('jurisdiction')!r}) is not before {year}: the work "
+                    f"may still be protected")
+        return None
+    if source.get("author") == "anonymous":
+        if years is None or years[0] >= PD_ANONYMOUS_BEFORE:
+            return (f"an anonymous work is public domain only when published before "
+                    f"{PD_ANONYMOUS_BEFORE}; its date is {source.get('date')!r}")
+        if years[1] + PD_ANONYMOUS_TERM >= year:
+            return (f"published {years[1]} + {PD_ANONYMOUS_TERM} years is not before "
+                    f"{year}: the work may still be protected")
+        return None
+    return "public-domain needs author_died (a year), or author: \"anonymous\" and a date before 1900"
+
+
+def _iso_date(value: object) -> datetime.date | None:
+    if isinstance(value, datetime.date) and not isinstance(value, datetime.datetime):
+        return value
+    if isinstance(value, str) and DATE_RE.fullmatch(value):
+        try:
+            return datetime.date.fromisoformat(value)
+        except ValueError:
+            return None
+    return None
+
+
+def _year_of(value: object) -> tuple[int | None, bool]:
+    """A creator's `born` or `died`: a year (negative for BCE), or
+    `{ year, circa: true }`. Returns (the year or None, whether it is circa)."""
+    if isinstance(value, bool):
+        return None, False
+    if isinstance(value, int):
+        return value, False
+    if isinstance(value, dict) and set(value) <= {"year", "circa"} \
+            and isinstance(value.get("year"), int) and not isinstance(value["year"], bool) \
+            and (value.get("circa") is True or "circa" not in value):
+        return value["year"], value.get("circa") is True
+    return None, False
+
+
+def _https(url: object) -> bool:
+    if not isinstance(url, str):
+        return False
+    parts = urlparse(url)
+    return parts.scheme == "https" and bool(parts.netloc) and " " not in url
+
+
+# Scripts whose text needs a reading beside it (not Latin, Cyrillic or Greek).
+_NEEDS_READING = re.compile("[\u0900-\u0dff\u0590-\u06ff\u0e00-\u0e7f\u3040-\u30ff"
+                            "\u4e00-\u9fff\uac00-\ud7af]")
+
+
+def _text_entry(r: Report, where: str, value: object) -> None:
+    """A name or a title: `{ text, reading?, ipa? }`. A text in a script that
+    is not Latin needs its reading (the rule of every card)."""
+    if not isinstance(value, dict) or set(value) - {"text", "reading", "ipa"}:
+        r.error(where, "must be a mapping with text, and optionally reading and ipa")
+        return
+    text = value.get("text")
+    if not _is_str(text):
+        r.error(where, "text is required and must be non-empty text")
+        return
+    for key in ("reading", "ipa"):
+        if key in value and not _is_str(value[key]):
+            r.error(where, f"{key} must be non-empty text, or left out")
+    if _NEEDS_READING.search(text) and not _is_str(value.get("reading")):
+        r.error(where, f"{text!r} is in a script other than Latin and needs its reading")
+
+
+def _by_language(r: Report, where: str, value: object, *,
+                 max_words: int | None = None) -> None:
+    """Text keyed by language code, English required."""
+    _check_by_language(r, where, "text", value)
+    if max_words is not None and isinstance(value, dict):
+        for code, text in value.items():
+            if _is_str(text) and len(text.split()) > max_words:
+                r.error(where, f"{code} text is {len(text.split())} words; at most "
+                               f"{max_words}")
+
+
+def _levels_ok(r: Report, where: str, level: object, deck_level: str | None) -> str | None:
+    """A card's or passage's `level`: valid, and not below the deck's."""
+    if level not in LEVELS:
+        r.error(where, f"level must be one of {', '.join(LEVELS)}, got {level!r}")
+        return None
+    if deck_level is not None and LEVELS.index(level) < LEVELS.index(deck_level):
+        r.error(where, f"level {level} is below the deck's {deck_level}: a card is "
+                       f"never easier than its deck")
+    return level
+
+
+def _check_date_field(r: Report, where: str, key: str, value: object) -> datetime.date | None:
+    """A date written YYYY-MM-DD, not in the future."""
+    d = _iso_date(value)
+    if d is None:
+        r.error(where, f"{key} must be a date written YYYY-MM-DD, got {value!r}")
+    elif d > _today():
+        r.error(where, f"{key} {value} is in the future")
+        return None
+    return d
+
+
+def check_source_block(r: Report, where: str, source: object, *, genre: str | None,
+                       target: str | None = None, script: str = "") -> dict | None:
+    """A culture or proverb card's `source` block (D4, rules 1 to 8). Returns
+    {author, years, basis} for the checks across files, or None when it is
+    not a mapping."""
+    p = f"{where}.source"
+    if not isinstance(source, dict):
+        r.error(where, "source must be a mapping with author, work, date, basis, "
+                       "jurisdiction, rights_checked and an edition or url "
+                       "(wiki/Plan-Deck-Kinds-And-Topics.md, D4)")
+        return None
+    for unknown in sorted(set(source) - SOURCE_KEYS, key=str):
+        r.error(p, f"unknown field {unknown!r}")
+    basis = source.get("basis")
+    if basis not in SOURCE_BASES:
+        r.error(p, f"basis must be one of {', '.join(SOURCE_BASES)}, got {basis!r}")
+        basis = None
+    for key in ("author", "date", "jurisdiction", "rights_checked"):
+        if key not in source:
+            r.error(p, f"{key} is required")
+    for key in ("author", "work", "collection", "region", "edition", "licence",
+                "licence_url"):
+        if key in source and not _is_str(source[key]):
+            r.error(p, f"{key} must be non-empty text, got {source[key]!r}")
+    author = source.get("author")
+    anonymous = author == "anonymous"
+    if basis == "oral-tradition":
+        if not (_is_str(source.get("collection")) or _is_str(source.get("region"))):
+            r.error(p, "an oral-tradition source names its collection or region")
+        if genre != "proverbs" and not anonymous:
+            r.error(p, "basis oral-tradition is for proverbs, or a folk item with "
+                       'author: "anonymous"')
+    else:
+        if genre == "culture" and not _is_str(source.get("work")):
+            r.error(p, "work is required on a culture card")
+        elif not (_is_str(source.get("work")) or _is_str(source.get("collection"))):
+            r.error(p, "work (or collection, for a proverb) is required")
+    if "edition" not in source and "url" not in source:
+        r.error(p, "needs an edition or a url, so the text can be checked")
+    if "url" in source and not _https(source["url"]):
+        r.error(p, f"url must be an https link, got {source['url']!r}")
+    years = parse_years(source.get("date")) if "date" in source else None
+    if "date" in source and years is None:
+        r.error(p, f"date must be a year, a span like \"1892-1909\" or \"-475 to -221\", "
+                   f"or \"c. 1750\" (a BCE year is negative), got {source['date']!r}")
+    if "jurisdiction" in source and not (
+            isinstance(source["jurisdiction"], str)
+            and re.fullmatch(r"[A-Z]{2}", source["jurisdiction"])):
+        r.error(p, f"jurisdiction must be an ISO 3166-1 alpha-2 code such as \"IN\", "
+                   f"got {source['jurisdiction']!r}")
+    checked = None
+    if "rights_checked" in source:
+        checked = _check_date_field(r, p, "rights_checked", source["rights_checked"])
+    if checked is not None and years is not None and years[1] > checked.year:
+        r.error(p, f"date {source.get('date')!r} is after rights_checked "
+                   f"{source['rights_checked']}")
+    died = source.get("author_died")
+    if "author_died" in source and (isinstance(died, bool) or not isinstance(died, int)
+                                    or died > _today().year):
+        r.error(p, f"author_died must be a year, got {died!r}")
+    if basis == "public-domain":
+        problem = public_domain_problem(source)
+        if problem is not None:
+            r.error(p, problem)
+    elif basis == "licensed":
+        if source.get("licence") not in FREE_LICENCES:
+            r.error(p, f"a licensed source needs licence, one of "
+                       f"{', '.join(FREE_LICENCES)} (no NC, no ND), got "
+                       f"{source.get('licence')!r}")
+        if not _https(source.get("licence_url")):
+            r.error(p, "a licensed source needs licence_url, an https link to the licence")
+    elif basis == "quotation":
+        if not _is_str(source.get("licence")):
+            r.error(p, "a quotation names the exception that allows it in licence, "
+                       'such as "short quotation, Berne Convention art. 10(1)"')
+        if target is not None:
+            count = len(target) if script in NO_SPACES else len(target.split())
+            if count > QUOTATION_WORDS:
+                r.error(where, f"a quotation is at most {QUOTATION_WORDS} words; this "
+                               f"is {count}: leave it out")
+    return {"author": author, "years": years, "basis": basis}
+
+
+def check_legacy(r: Report, where: str, legacy: object) -> None:
+    """A creator's or a work's `legacy` (D5b): a short text, optionally by
+    level, and one to six checkable items, each with a source."""
+    p = f"{where}.legacy"
+    if not isinstance(legacy, dict) or set(legacy) - {"text", "text_target", "items"}:
+        r.error(where, "legacy must be a mapping with text, items and optionally "
+                       "text_target")
+        return
+    if "text" in legacy:
+        _by_language(r, p + ".text", legacy["text"], max_words=LEGACY_WORDS)
+    target = legacy.get("text_target")
+    if target is not None:
+        if not isinstance(target, dict):
+            r.error(p, "text_target must map a level to { text, reading, ipa }")
+        else:
+            for level, entry in target.items():
+                if level not in ("A1", "A2", "B1"):
+                    r.error(p, f"text_target level {level!r} must be A1, A2 or B1")
+                _text_entry(r, f"{p}.text_target.{level}", entry)
+    items = legacy.get("items")
+    if not isinstance(items, list) or not 1 <= len(items) <= 6:
+        r.error(p, "items is required: one to six concrete, checkable examples "
+                   "(a summary alone is not enough)")
+        return
+    for i, item in enumerate(items):
+        w = f"{p}.items[{i}]"
+        if not isinstance(item, dict) or set(item) - {"kind", "text", "year", "source"}:
+            r.error(w, "must be a mapping with kind, text, source and optionally year")
+            continue
+        if item.get("kind") not in LEGACY_KINDS:
+            r.error(w, f"kind must be one of {', '.join(LEGACY_KINDS)}, got "
+                       f"{item.get('kind')!r}")
+        _by_language(r, w + ".text", item.get("text"))
+        year = item.get("year")
+        if "year" in item and (isinstance(year, bool) or not isinstance(year, int)
+                               or year > _today().year):
+            r.error(w, f"year must be a year, no later than this one, got {year!r}")
+        src = item.get("source")
+        if not isinstance(src, dict) or set(src) - {"url", "work", "accessed", "date"}:
+            r.error(w, "source must be a mapping with an https url or a work, and "
+                       "accessed or date")
+            continue
+        if "url" in src and not _https(src["url"]):
+            r.error(w, f"source.url must be an https link, got {src['url']!r}")
+        if "url" not in src and not _is_str(src.get("work")):
+            r.error(w, "source needs an https url or a work: a claim without a "
+                       "source fails")
+        if "accessed" in src:
+            _check_date_field(r, w + ".source", "accessed", src["accessed"])
+        elif "date" in src:
+            if not (parse_years(src["date"]) or _iso_date(src["date"])):
+                r.error(w, f"source.date must be a year or YYYY-MM-DD, got {src['date']!r}")
+        else:
+            r.error(w, "source needs accessed (the day the link was read) or date")
+
+
+def _creator_ids(r: Report, where: str, value: object, lang: str | None) -> list[str]:
+    """A card's `creator`: one creator id, or a list of them."""
+    ids = [value] if isinstance(value, str) else value
+    pattern = re.compile(rf"{re.escape(lang)}-[a-z0-9]+(?:-[a-z0-9]+)*") if lang else None
+    if not isinstance(ids, list) or not ids or not all(
+            _is_str(i) and (pattern is None or pattern.fullmatch(i)) for i in ids):
+        r.error(where, f"creator must be a creator id of the language, "
+                       f"{lang or '<language>'}- and a name, or a list of them, got "
+                       f"{value!r}")
+        return []
+    if len(set(ids)) != len(ids):
+        r.error(where, "creator names an id twice")
+    return list(dict.fromkeys(ids))
+
+
+def check_kind_header(r: Report, raw: dict, kind: str | None) -> None:
+    """A deck's `genre`, `level`, `hidden`, `professional`, `section`, `weave`
+    and `pattern_family` (D1 to D3, D7), then its cards' and passages' kinds
+    fields. Called for a single-file deck and for a core; a layer has none."""
+    genre = raw.get("genre") if "genre" in raw else None
+    spec = None
+    if "genre" in raw:
+        if not _is_str(genre) or genre not in GENRES:
+            r.error("genre", f"must be one of {', '.join(sorted(GENRES))}, got {genre!r}")
+        else:
+            spec = GENRES[genre]
+            r.genre = genre
+    deck_level = None
+    if "level" in raw:
+        if raw["level"] in LEVELS:
+            deck_level = r.level = raw["level"]
+        else:
+            r.error("level", f"must be one of {', '.join(LEVELS)}, got {raw['level']!r}")
+    for key in ("hidden", "weave"):
+        if key in raw and not isinstance(raw[key], bool):
+            r.error(key, f"must be true or false, unquoted, got {raw[key]!r}")
+    r.hidden = raw.get("hidden") is True
+    r.weave = raw["weave"] if isinstance(raw.get("weave"), bool) else None
+    for key in ("professional", "section", "pattern_family"):
+        if key in raw and not (_is_str(raw[key]) and ID_RE.fullmatch(raw[key])):
+            r.error(key, f"must match [a-z0-9-]+, got {raw[key]!r}")
+    if _is_str(raw.get("professional")) and ID_RE.fullmatch(raw["professional"]):
+        r.professional = raw["professional"]
+    if _is_str(raw.get("section")) and ID_RE.fullmatch(raw["section"]):
+        r.section = raw["section"]
+    tags = raw.get("tags") if isinstance(raw.get("tags"), list) else []
+    r.reviewed = "reviewed" in tags and "unreviewed" not in tags
+    if "pattern_family" in raw and genre != "multiword":
+        r.error("pattern_family", "only a multiword deck has a pattern_family")
+    if "professional" in raw and genre != "professional":
+        r.error("professional", "only a professional deck names a profession "
+                                "(genre: \"professional\")")
+    if spec is not None:
+        if kind is not None and kind not in spec["kinds"]:
+            r.error("kind", f"a {genre} deck is {' or '.join(spec['kinds'])}, got {kind!r}")
+        if "level" not in raw:
+            r.error("level", f"is required on a {genre} deck")
+        if genre == "professional":
+            if "professional" not in raw:
+                r.error("professional", "a professional deck names its profession, a "
+                                        "profession id of decks/sections.yaml")
+            if raw.get("hidden") is not True:
+                r.error("hidden", "a professional deck is hidden: true")
+        if spec["review"] and not r.culture and (
+                ("reviewed" in tags) == ("unreviewed" in tags)):
+            r.error("tags", f'a {genre} deck is tagged "unreviewed" until a reviewer '
+                            f'checks it, then "reviewed": exactly one of them')
+    _check_character(r, raw)
+    _check_kind_cards(r, raw, spec, genre, deck_level, kind)
+
+
+# A deck of single characters (a script deck) may give each card structured
+# data about its character (#1226): the readings it has by kind, its level in
+# a named scheme, its strokes and its radical. What the kinds and schemes are
+# is the deck's own data, `character_scheme` in its header, so no language and
+# no script is named here.
+CHARACTER_SCHEME_KEYS = {"readings", "levels"}
+CHARACTER_KIND_KEYS = {"name", "script"}
+CHARACTER_LEVEL_KEYS = {"name", "values"}
+CHARACTER_KEYS = {"readings", "level", "strokes", "radical"}
+CHARACTER_READING_KEYS = {"kind", "text", "reading"}
+MAX_STROKES = 64
+# The app version that first reads each card field below; a file that uses one
+# is put behind it in the index (ADR-0052), because a released app refuses a
+# card field it does not know. Raise it to the real number if the release that
+# holds the parser is not this one.
+# "situation_icons" (#1269) is not a card field but a situations file's icon
+# keys: the released app draws a button of an unknown key with a plain icon (and
+# the sheet's own title), so a file with a new key waits for the next patch release.
+CARD_FIELD_MIN_APP = {"character": "0.10.2", "situation_icons": "0.10.3"}
+
+
+def _scheme_entries(r: Report, raw: object, key: str, keys: set[str],
+                    need_script: bool) -> dict[str, dict]:
+    """The valid entries of one `character_scheme` map, by id."""
+    where = f"character_scheme.{key}"
+    if not isinstance(raw, dict) or not raw:
+        r.error(where, "must be a mapping of ids to their definitions")
+        return {}
+    found: dict[str, dict] = {}
+    for kid, entry in raw.items():
+        w = f"{where}.{kid}"
+        if not (_is_str(kid) and ID_RE.fullmatch(kid)):
+            r.error(where, f"id {kid!r} must match [a-z0-9-]+")
+            continue
+        if not isinstance(entry, dict):
+            r.error(w, "must be a mapping")
+            continue
+        for unknown in sorted(set(entry) - keys, key=str):
+            r.error(w, f"unknown field {unknown!r}")
+        _check_by_language(r, w, "name", entry.get("name"))
+        if need_script:
+            script = entry.get("script")
+            if not (_is_str(script) and SCRIPT_RE.fullmatch(script)):
+                r.error(w, f"script must be a script id such as 'latin', got {script!r}")
+                continue
+        else:
+            values = entry.get("values")
+            if values is not None:
+                if not isinstance(values, list) or not values:
+                    r.error(w, "values must be a non-empty list, or left out")
+                    continue
+                texts = []
+                for v in values:
+                    if isinstance(v, bool) or not (isinstance(v, int) or _is_str(v)):
+                        r.error(w, f"a value is a whole number or text, got {v!r}")
+                    texts.append(str(v))
+                if len(set(texts)) != len(texts):
+                    r.error(w, "values lists a value twice")
+        found[kid] = entry
+    return found
+
+
+def _check_character(r: Report, raw: dict) -> None:
+    """A deck's `character_scheme` and its cards' `character` blocks (#1226).
+    Only a core or a single-file deck has them; a layer's are refused as
+    unknown fields."""
+    scheme = raw.get("character_scheme")
+    kinds: dict[str, dict] = {}
+    levels: dict[str, dict] = {}
+    if "character_scheme" in raw:
+        r.new_fields.add("character")
+        if not isinstance(scheme, dict) or not scheme:
+            r.error("character_scheme", "must be a mapping with readings and/or levels")
+        else:
+            for unknown in sorted(set(scheme) - CHARACTER_SCHEME_KEYS, key=str):
+                r.error("character_scheme", f"unknown field {unknown!r}")
+            if "readings" in scheme:
+                kinds = _scheme_entries(r, scheme["readings"], "readings",
+                                        CHARACTER_KIND_KEYS, need_script=True)
+            if "levels" in scheme:
+                levels = _scheme_entries(r, scheme["levels"], "levels",
+                                         CHARACTER_LEVEL_KEYS, need_script=False)
+            if not scheme.keys() & CHARACTER_SCHEME_KEYS:
+                r.error("character_scheme", "names no readings and no levels")
+    cards = raw.get("cards")
+    if not isinstance(cards, list):
+        return
+    for i, card in enumerate(cards):
+        if not isinstance(card, dict) or "character" not in card:
+            continue
+        where = f"cards[{i}].character"
+        r.new_fields.add("character")
+        block = card["character"]
+        if "character_scheme" not in raw:
+            r.error(where, "the deck's header needs a character_scheme naming the "
+                           "reading kinds and level schemes the block uses")
+        if card.get("pos") not in SCRIPT_POS:
+            r.error(where, f"is for a card of a script deck, pos one of "
+                           f"{sorted(SCRIPT_POS)}, got {card.get('pos')!r}")
+        if not isinstance(block, dict) or not block:
+            r.error(where, "must be a mapping with readings, level, strokes or radical")
+            continue
+        for unknown in sorted(set(block) - CHARACTER_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        if "readings" in block:
+            _check_character_readings(r, where, block["readings"], kinds)
+        if "level" in block:
+            _check_character_level(r, where, block["level"], levels)
+        if "strokes" in block:
+            strokes = block["strokes"]
+            if isinstance(strokes, bool) or not isinstance(strokes, int) \
+                    or not 1 <= strokes <= MAX_STROKES:
+                r.error(where, f"strokes must be a whole number from 1 to {MAX_STROKES}, "
+                               f"got {strokes!r}")
+        if "radical" in block:
+            radical = block["radical"]
+            if not _is_str(radical) or radical != unicodedata.normalize("NFC", radical) \
+                    or len(radical) != 1:
+                r.error(where, f"radical must be one character (one code point), "
+                               f"got {radical!r}")
+
+
+def _check_character_readings(r: Report, where: str, value: object,
+                              kinds: dict[str, dict]) -> None:
+    where = f"{where}.readings"
+    if not isinstance(value, list) or not value:
+        r.error(where, "must be a non-empty list of { kind, text, reading? }")
+        return
+    seen: set[tuple[object, object]] = set()
+    for k, item in enumerate(value):
+        w = f"{where}[{k}]"
+        if not isinstance(item, dict):
+            r.error(w, "must be a mapping with kind and text")
+            continue
+        for unknown in sorted(set(item) - CHARACTER_READING_KEYS, key=str):
+            r.error(w, f"unknown field {unknown!r}")
+        kind, text = item.get("kind"), item.get("text")
+        if not _is_str(kind) or kind not in kinds:
+            r.error(w, f"kind {kind!r} is not a reading kind of the deck's "
+                       f"character_scheme ({', '.join(sorted(kinds)) or 'none'})")
+        if not _is_str(text) or text != text.strip():
+            r.error(w, f"text must be the reading, text without spaces around it, "
+                       f"got {text!r}")
+        elif kind in kinds:
+            script = kinds[kind].get("script")
+            blocks = SCRIPT_BLOCKS.get(script) if _is_str(script) else None
+            if blocks and not _letters_in(text, blocks):
+                r.error(w, f"text {text!r} has letters that are not in the script "
+                           f"{script!r} of the kind {kind!r}")
+        if "reading" in item and not _is_str(item["reading"]):
+            r.error(w, "reading must be non-empty text, or left out")
+        if (kind, text) in seen:
+            r.error(w, f"the {kind!r} reading {text!r} is listed twice")
+        seen.add((kind, text))
+
+
+def _check_character_level(r: Report, where: str, value: object,
+                           levels: dict[str, dict]) -> None:
+    where = f"{where}.level"
+    if not isinstance(value, dict) or not value:
+        r.error(where, "must be a mapping of scheme to value, such as { grade: 1 }")
+        return
+    for scheme, level in value.items():
+        if not _is_str(scheme) or scheme not in levels:
+            r.error(where, f"scheme {scheme!r} is not a level scheme of the deck's "
+                           f"character_scheme ({', '.join(sorted(levels)) or 'none'})")
+            continue
+        if isinstance(level, bool) or not (isinstance(level, int) or _is_str(level)):
+            r.error(where, f"{scheme} must be a whole number or text, got {level!r}")
+            continue
+        allowed = levels[scheme].get("values")
+        if isinstance(allowed, list) and str(level) not in {str(v) for v in allowed}:
+            r.error(where, f"{scheme} {level!r} is not one of its values "
+                           f"({', '.join(str(v) for v in allowed)})")
+
+
+def _check_kind_cards(r: Report, raw: dict, spec: dict | None, genre: str | None,
+                      deck_level: str | None, kind: str | None) -> None:
+    lang = r.lang_code
+    script = r.script or ""
+    cards = raw.get("cards")
+    quotations = 0
+    items: list[tuple[str, dict, bool, str | None]] = []
+    if isinstance(cards, list):
+        for i, card in enumerate(cards):
+            if not isinstance(card, dict) or _is_set(card):
+                continue
+            cid = card.get("ref") if "ref" in card else card.get("id")
+            where = f"card {cid}" if _is_str(cid) else f"cards[{i}]"
+            items.append((where, card, "ref" in card,
+                          card.get("target") if _is_str(card.get("target")) else None))
+    passages = raw.get("passages")
+    if isinstance(passages, list) and kind == "reading":
+        for i, passage in enumerate(passages):
+            if isinstance(passage, dict):
+                pid = passage.get("id")
+                sentences = passage.get("sentences")
+                text = " ".join(s["text"] for s in sentences
+                                if isinstance(s, dict) and _is_str(s.get("text"))) \
+                    if isinstance(sentences, list) else None
+                items.append((f"passage {pid}" if _is_str(pid) else f"passages[{i}]",
+                              passage, False, text))
+    for where, card, is_ref, target in items:
+        if "modes" in card and spec is not None and isinstance(card["modes"], list):
+            for m in card["modes"]:
+                if isinstance(m, str) and m in MODES and m not in spec["modes"]:
+                    r.error(where, f"mode {m!r} is not allowed on a {genre} card "
+                                   f"({', '.join(sorted(spec['modes']))})")
+        if is_ref:
+            continue
+        if "level" in card:
+            _levels_ok(r, where, card["level"], deck_level)
+        pos = card.get("pos")
+        if spec is not None and spec["pos"] is not None and (
+                "pos" in card or (spec["pos_required"] and kind == "vocab")):
+            if pos not in spec["pos"]:
+                r.error(where, f"pos must be {' or '.join(sorted(spec['pos']))} on a "
+                               f"{genre} card, got {pos!r}")
+        if spec is not None and spec["register"] and "register" not in card:
+            r.error(where, f"a {genre} card has a register ({', '.join(REGISTERS)})")
+        if spec is not None and spec["usage"]:
+            notes = card.get("notes")
+            if not (isinstance(notes, list) and any(
+                    isinstance(n, dict) and n.get("kind") == "usage" for n in notes)):
+                r.error(where, f"a {genre} card has a note of kind usage (separable "
+                               f"or not, which particle or case follows)")
+        info = None
+        # A passage's `source` is still text in an ordinary deck: only a
+        # mapping is a block.
+        has_block = "source" in card and (
+            not where.startswith("passage") or isinstance(card["source"], dict))
+        if has_block or (spec is not None and spec["source"]):
+            if not has_block:
+                r.error(where, f"a {genre} card has a source block (D4)")
+            else:
+                info = check_source_block(r, where, card["source"], genre=genre,
+                                          target=target, script=script)
+                if info is not None and info["basis"] == "quotation":
+                    quotations += 1
+        if "legacy" in card:
+            check_legacy(r, where, card["legacy"])
+        author = info["author"] if info is not None else None
+        if "creator" in card:
+            ids = _creator_ids(r, where + ".creator", card["creator"], lang)
+            if author == "anonymous":
+                r.error(where, 'an anonymous source has no creator')
+            elif ids:
+                r.creator_refs.append((ids, where, author,
+                                       info["years"][0] if info and info["years"] else None))
+        elif spec is not None and spec["creator"] and author != "anonymous":
+            r.error(where, f"a {genre} card names its creator by id (creator: "
+                           f'"<language>-<name>"), unless its author is "anonymous"')
+    if quotations > QUOTATION_CARDS:
+        r.error("cards", f"{quotations} quotation cards; at most {QUOTATION_CARDS} per deck")
+
+
+def check_reviewed_cards(r: Report, raw: object, checks: list) -> None:
+    """D4, rule 9: a culture or proverbs deck tagged `reviewed` has every
+    written card signed off with `checked_by`, or checked by facet with
+    `facet_checks`."""
+    if not isinstance(raw, dict) or raw.get("kind") == "layer" \
+            or r.genre not in ("culture", "proverbs") or not r.reviewed:
+        return
+    # ADR-0058, W9: a card is reviewed when no facet of it is flagged or
+    # contested and someone checked it, by `checked_by` or by facet. The quorum
+    # itself is the bot's to count: decks tagged under the earlier one-code rule
+    # stay valid, so the validator does not demand it.
+    entries = {where: (codes, fc) for where, codes, fc in _facet_sources(checks)}
+    for where, cid, entry in _card_entries(raw):
+        if "ref" in entry or entry.get("kind") == "set":
+            continue
+        codes, fc = entries.get(where, ([], None))
+        held = review_facets.read_facet_data(fc)
+        if not codes and not held:
+            r.error(where, f"card {cid}: the deck is tagged reviewed, so every card "
+                           f"needs checked_by or facet_checks")
+        elif review_facets.entry_open(codes if isinstance(codes, list) else [], held,
+                                      entry, True, r.lang_code, r.native_code):
+            r.error(where, f"card {cid}: the deck is tagged reviewed, but a facet of "
+                           f"the card is flagged or contested in facet_checks")
+
+
+def _facet_sources(checks: list) -> list[tuple[str, list, object]]:
+    """Each card entry's `checked_by` codes and `facet_checks`, by where."""
+    by_where: dict[str, list] = {}
+    for c in checks:
+        slot = by_where.setdefault(c.where, [[], None])
+        if c.key == "checked_by" and isinstance(c.codes, list):
+            slot[0] = [x for x in c.codes if isinstance(x, str)]
+        elif c.key == "facet_checks":
+            slot[1] = c.codes
+    return [(w, v[0], v[1]) for w, v in by_where.items()]
+
+
+# --- decks/sections.yaml (D8) ------------------------------------------------
+
+SECTIONS_KEYS = {"schema", "kind", "sections", "genres", "professions", "search_kinds"}
+
+
+def _id_list(r: Report, raw: dict, key: str, entry_keys: set[str]) -> dict[str, dict]:
+    """A list of mappings with an `id` and a `name` by language, each id once."""
+    found: dict[str, dict] = {}
+    value = raw.get(key)
+    if key == "professions" and value is None:
+        return found
+    if not isinstance(value, list) or (not value and key != "professions"):
+        r.error(key, "must be a non-empty list")
+        return found
+    for i, entry in enumerate(value):
+        where = f"{key}[{i}]"
+        if not isinstance(entry, dict):
+            r.error(where, "must be a mapping")
+            continue
+        for unknown in sorted(set(entry) - entry_keys, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        eid = entry.get("id")
+        if not _is_str(eid) or not ID_RE.fullmatch(eid):
+            r.error(where, f"id must match [a-z0-9-]+, got {eid!r}")
+            continue
+        where = f"{key} {eid}"
+        if eid in found:
+            r.error(where, "is listed twice")
+        found[eid] = entry
+        _check_by_language(r, where, "name", entry.get("name"))
+    return found
+
+
+def check_sections_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/sections.yaml: the Decks tab's sections, the genres, the
+    professions and the search kinds, as data (D8)."""
+    for unknown in sorted(set(raw) - SECTIONS_KEYS, key=str):
+        r.error("root", f"unknown field {unknown!r} in a sections file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    if path.stem != "sections":
+        r.error("root", f"a sections file is decks/sections.yaml, got {path.name!r}")
+    try:
+        if path.stat().st_size > SHARED_MAX_BYTES:
+            r.error("root", f"is over {SHARED_MAX_BYTES // 1024} KB, which the app "
+                            f"refuses for a shared file")
+    except OSError:
+        pass
+    sections = _id_list(r, raw, "sections", {"id", "name", "listed"})
+    for sid, s in sections.items():
+        if "listed" in s and not isinstance(s["listed"], bool):
+            r.error(f"sections {sid}", "listed must be true or false")
+    genres = _id_list(r, raw, "genres", {"id", "name", "section", "search_kind", "weave"})
+    professions = _id_list(r, raw, "professions", {"id", "name"})
+    kinds = _id_list(r, raw, "search_kinds", {"id", "name", "row", "order"})
+    orders: set[object] = set()
+    for kid, k in kinds.items():
+        where = f"search_kinds {kid}"
+        if k.get("row") not in SEARCH_ROWS:
+            r.error(where, f"row must be one of {', '.join(SEARCH_ROWS)}, got "
+                           f"{k.get('row')!r}")
+        order = k.get("order")
+        if isinstance(order, bool) or not isinstance(order, int):
+            r.error(where, f"order must be a whole number, got {order!r}")
+        elif order in orders:
+            r.error(where, f"order {order} is used twice")
+        else:
+            orders.add(order)
+    for gid, g in genres.items():
+        where = f"genres {gid}"
+        if g.get("section") not in sections:
+            r.error(where, f"section {g.get('section')!r} is not a section of the file")
+        if g.get("search_kind") not in kinds:
+            r.error(where, f"search_kind {g.get('search_kind')!r} is not a search kind "
+                           f"of the file")
+        if "weave" in g and not isinstance(g["weave"], bool):
+            r.error(where, "weave must be true or false")
+        if gid not in GENRES:
+            r.error(where, f"{gid!r} is not a genre the validator knows "
+                           f"({', '.join(sorted(GENRES))}); add it to GENRES in "
+                           f"tools/validate_decks.py too")
+    for gid in GENRES:
+        if gid not in genres:
+            r.error("genres", f"does not list {gid!r}, a genre the validator knows")
+    r.sections_data = {"sections": set(sections), "genres": set(genres),
+                       "professions": set(professions), "search_kinds": set(kinds)}
+
+
+# --- decks/creators/<code>.yaml (D5, D5b) ------------------------------------
+
+CREATORS_KEYS = {"schema", "kind", "id", "language", "license", "eras", "creators"}
+CREATOR_KEYS = {"id", "name", "born", "died", "living", "era", "region", "bio",
+                "bio_target", "image", "wikidata", "legacy", "related", "checked_by"}
+IMAGE_KEYS = {"file", "credit", "author", "licence", "licence_url", "source_url",
+              "retrieved", "kind"}
+MAX_LIFESPAN = 120
+ERA_SLACK = 50
+IMAGE_EXTS = (".jpg", ".png", ".webp")
+
+
+def image_size(data: bytes) -> tuple[int, int] | None:
+    """The width and height of a PNG, JPEG or WebP, read from its header; None
+    when it is none of them or cannot be read."""
+    try:
+        if data[:8] == b"\x89PNG\r\n\x1a\n":
+            return struct.unpack(">II", data[16:24])
+        if data[:3] == b"\xff\xd8\xff":
+            i = 2
+            while i + 9 < len(data):
+                if data[i] != 0xFF:
+                    i += 1
+                    continue
+                marker = data[i + 1]
+                if marker == 0xFF:
+                    i += 1
+                elif marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+                    i += 2
+                elif 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                    height, width = struct.unpack(">HH", data[i + 5:i + 9])
+                    return width, height
+                else:
+                    i += 2 + struct.unpack(">H", data[i + 2:i + 4])[0]
+            return None
+        if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+            chunk = data[12:16]
+            if chunk == b"VP8X":
+                return (1 + int.from_bytes(data[24:27], "little"),
+                        1 + int.from_bytes(data[27:30], "little"))
+            if chunk == b"VP8 ":
+                width, height = struct.unpack("<HH", data[26:30])
+                return width & 0x3FFF, height & 0x3FFF
+            if chunk == b"VP8L":
+                bits = int.from_bytes(data[21:25], "little")
+                return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    except (struct.error, IndexError):
+        return None
+    return None
+
+
+def check_wikidata(r: Report, where: str, entry: dict) -> None:
+    """The optional `wikidata` key of a creator or a recommendation: the QID
+    of its Wikidata item, `Q` and digits (ADR-0060). Wikidata is CC0 data used
+    to verify and to find a Commons image; the released app ignores the key."""
+    if "wikidata" in entry and not (isinstance(entry["wikidata"], str)
+                                    and QID_RE.fullmatch(entry["wikidata"])):
+        r.error(where, f"wikidata must be a Wikidata item such as 'Q123' (Q and "
+                       f"digits), got {entry['wikidata']!r}")
+
+
+def check_image(r: Report, where: str, image: object, owner_id: str, living: bool,
+                path: Path, folder: str = "creators") -> None:
+    """A shared culture image (D5, ADR-0060): a creator's portrait
+    (`folder` creators) or a work's poster or cover (`folder`
+    recommendations), listed in the index's `shared_media` and fetched when
+    first shown. The file, and the credit and licence that let it be shown.
+    At most SHARED_IMAGE_MAX_SIDE px and SHARED_IMAGE_MAX_BYTES; `.webp` is
+    what the fetch tool writes, and `.jpg` and `.png` stay valid (the creators'
+    rule before the tool existed)."""
+    p = f"{where}.image"
+    work = folder == "recommendations"
+    if not isinstance(image, dict):
+        r.error(where, "image must be a mapping, or left out")
+        return
+    for unknown in sorted(set(image) - IMAGE_KEYS, key=str):
+        r.error(p, f"unknown field {unknown!r}")
+    licence = image.get("licence")
+    required = ["file", "credit", "author", "licence", "source_url", "retrieved"]
+    if licence != "public-domain":
+        required.append("licence_url")
+    for key in required:
+        if not _is_str(image.get(key)):
+            r.error(p, f"{key} is required")
+    check_licence_and_source(r, p, "licence", licence, "source_url",
+                             image.get("source_url"), "image", generated_ok=False)
+    if living and licence == "public-domain":
+        r.error(p, "a living creator's image is never public-domain by age: it needs "
+                   "a free licence (CC0-1.0, CC-BY 2.0 to 4.0 or CC-BY-SA 2.0 to 4.0)")
+    for key in ("licence_url", "source_url"):
+        if key in image and not _https(image[key]):
+            r.error(p, f"{key} must be an https link, got {image[key]!r}")
+    if work and _https(image.get("source_url")) \
+            and (urlparse(image["source_url"]).hostname or "").lower() \
+            != "commons.wikimedia.org":
+        r.error(p, f"source_url must be the file's page on commons.wikimedia.org, got "
+                   f"{image['source_url']!r}: a work's image comes from Commons only")
+    author = image.get("author")
+    if _is_str(author):
+        if re.search(r"[<>]", author):
+            r.error(p, "author is plain text, with no markup")
+        if len(author) > IMAGE_AUTHOR_MAX:
+            r.error(p, f"author is {len(author)} characters; at most {IMAGE_AUTHOR_MAX}")
+        if author.strip().lower() == UNKNOWN_AUTHOR.lower() and licence != "public-domain":
+            r.error(p, f"author may be {UNKNOWN_AUTHOR!r} only for a public-domain image")
+    if "kind" in image and image["kind"] not in IMAGE_KINDS:
+        r.error(p, f"kind must be one of {', '.join(IMAGE_KINDS)}, got {image['kind']!r}")
+    if "retrieved" in image:
+        _check_date_field(r, p, "retrieved", image["retrieved"])
+    file = image.get("file")
+    if not _is_str(file):
+        return
+    prefix = f"decks/{folder}/images/"
+    if not file.startswith(prefix) or "/" in file[len(prefix):] \
+            or not file.endswith(IMAGE_EXTS):
+        r.error(p, f"file must be {prefix}<{'recommendation' if work else 'creator'} id> "
+                   f"and .webp (.jpg and .png are still read), got {file!r}")
+        return
+    if file[len(prefix):].rsplit(".", 1)[0] != owner_id:
+        r.error(p, f"file is named for its {'recommendation' if work else 'creator'}: "
+                   f"{prefix}{owner_id}.<ext>")
+    (r.work_images if work else r.creators_images).append(file[len(prefix):])
+    disk = path.parent / "images" / file[len(prefix):]
+    if not disk.is_file():
+        r.error(p, f"{file} does not exist")
+        return
+    data = disk.read_bytes()
+    r.shared_image_bytes[file] = len(data)
+    if len(data) > SHARED_IMAGE_MAX_BYTES:
+        r.error(p, f"{file} is {len(data) // 1024} KB; at most "
+                   f"{SHARED_IMAGE_MAX_BYTES // 1024}")
+    size = image_size(data)
+    ext = file.rsplit(".", 1)[1]
+    magic = {"png": data[:4] == b"\x89PNG", "jpg": data[:3] == b"\xff\xd8\xff",
+             "webp": data[:4] == b"RIFF" and data[8:12] == b"WEBP"}[ext]
+    if not magic or size is None:
+        r.error(p, f"{file} is not a readable {ext} image")
+    elif max(size) > SHARED_IMAGE_MAX_SIDE:
+        r.error(p, f"{file} is {size[0]} x {size[1]} px; at most "
+                   f"{SHARED_IMAGE_MAX_SIDE} on a side")
+
+
+def check_creators_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/creators/<code>.yaml: the people behind the works, once each
+    (D5, D5b)."""
+    for unknown in sorted(set(raw) - CREATORS_KEYS, key=str):
+        r.error("root", f"unknown field {unknown!r} in a creators file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    lang = raw.get("language")
+    if not isinstance(lang, str) or not CODE_RE.fullmatch(lang):
+        r.error("language", f"must be a language code such as 'te', {_code_error(lang)}")
+        lang = None
+    else:
+        r.creators_lang = lang
+        if path.stem != lang or path.parent.name != "creators":
+            r.error("language", f"a creators file is decks/creators/{lang}.yaml")
+        if raw.get("id") != f"creators-{lang}":
+            r.error("id", f"must be creators-{lang}, got {raw.get('id')!r}")
+    if not _is_str(raw.get("license")):
+        r.error("license", "is required (an SPDX identifier, such as CC-BY-SA-4.0)")
+    try:
+        if path.stat().st_size > SHARED_MAX_BYTES:
+            r.error("root", f"is over {SHARED_MAX_BYTES // 1024} KB, which the app "
+                            f"refuses for a shared file")
+    except OSError:
+        pass
+    today = _today().year
+    eras: dict[str, tuple[int, int | None]] = {}
+    if "eras" in raw and not isinstance(raw["eras"], list):
+        r.error("eras", "must be a list")
+    for i, era in enumerate(raw["eras"] if isinstance(raw.get("eras"), list) else []):
+        where = f"eras[{i}]"
+        if not isinstance(era, dict) or set(era) - {"id", "name", "reading", "from", "to"}:
+            r.error(where, "must be a mapping with id, name, from, to and optionally reading")
+            continue
+        eid = era.get("id")
+        if not _is_str(eid) or not ID_RE.fullmatch(eid):
+            r.error(where, f"id must match [a-z0-9-]+, got {eid!r}")
+            continue
+        where = f"era {eid}"
+        if eid in eras:
+            r.error(where, "is listed twice")
+        _check_by_language(r, where, "name", era.get("name"))
+        start, end = era.get("from"), era.get("to")
+        if isinstance(start, bool) or not isinstance(start, int):
+            r.error(where, f"from must be a year, got {start!r}")
+            continue
+        if end is not None and (isinstance(end, bool) or not isinstance(end, int)):
+            r.error(where, f"to must be a year, or null for an era still running, got {end!r}")
+            continue
+        if end is not None and start >= end:
+            r.error(where, f"from {start} is not before to {end}")
+        eras[eid] = (start, end)
+    creators = raw.get("creators")
+    if not isinstance(creators, list) or not creators:
+        r.error("creators", "must be a non-empty list")
+        return
+    id_re = re.compile(rf"{re.escape(lang)}-[a-z0-9]+(?:-[a-z0-9]+)*") if lang else None
+    found: dict[str, dict] = {}
+    for i, c in enumerate(creators):
+        where = f"creators[{i}]"
+        if not isinstance(c, dict):
+            r.error(where, "must be a mapping")
+            continue
+        for unknown in sorted(set(c) - CREATOR_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        cid = c.get("id")
+        if not _is_str(cid) or (id_re is not None and not id_re.fullmatch(cid)):
+            r.error(where, f"id must be {lang or '<language>'}- and a name, got {cid!r}")
+            continue
+        where = f"creator {cid}"
+        if cid in found:
+            r.error(where, "is listed twice")
+        names = c.get("name")
+        if not isinstance(names, dict) or "en" not in names:
+            r.error(where, "name maps a language code to { text, reading, ipa } and "
+                           "has an en entry")
+            names = {}
+        for code, entry in names.items():
+            _text_entry(r, f"{where}.name.{code}", entry)
+        born, died = c.get("born"), c.get("died")
+        by, _ = _year_of(born)
+        dy, _ = _year_of(died)
+        if by is None:
+            r.error(where, f"born must be a year, or {{ year, circa: true }}, got {born!r}")
+        if "died" in c and dy is None:
+            r.error(where, f"died must be a year, or {{ year, circa: true }}, got {died!r}")
+        if "living" in c and c["living"] is not True:
+            r.error(where, "living must be true, or left out")
+        living = c.get("living") is True
+        if "died" not in c and not living:
+            r.error(where, "has no died: add died, or living: true")
+        if "died" in c and living:
+            r.error(where, "is living: true and has died")
+        if by is not None and dy is not None:
+            if by >= dy:
+                r.error(where, f"born {by} is not before died {dy}")
+            elif dy - by > MAX_LIFESPAN:
+                r.error(where, f"lived {dy - by} years; at most {MAX_LIFESPAN}")
+        if dy is not None and dy > today:
+            r.error(where, f"died {dy} is in the future")
+        if by is not None and by > today:
+            r.error(where, f"born {by} is in the future")
+        era = c.get("era")
+        if era is not None:
+            if era not in eras:
+                r.error(where, f"era {era!r} is not one of the file's eras")
+            elif by is not None:
+                start, end = eras[era]
+                active_from = by + 15
+                active_to = dy if dy is not None else today
+                if active_to < start - ERA_SLACK or active_from > (
+                        end if end is not None else today) + ERA_SLACK:
+                    r.error(where, f"active {active_from} to {active_to}, but era {era!r} "
+                                   f"runs {start} to {end if end is not None else 'today'} "
+                                   f"(within {ERA_SLACK} years)")
+        if "region" in c and not (_is_str(c["region"]) and ID_RE.fullmatch(c["region"])):
+            r.error(where, f"region must be a region id of the language's path, got "
+                           f"{c['region']!r}")
+        _by_language(r, where + ".bio", c.get("bio"))
+        bt = c.get("bio_target")
+        if bt is not None:
+            if not isinstance(bt, dict):
+                r.error(where, "bio_target must map a level to { text, reading, ipa }")
+            else:
+                for level, entry in bt.items():
+                    if level not in LEVELS:
+                        r.error(where, f"bio_target level {level!r} is not one of "
+                                       f"{', '.join(LEVELS)}")
+                    _text_entry(r, f"{where}.bio_target.{level}", entry)
+        if "image" in c:
+            check_image(r, where, c["image"], cid, living, path)
+        check_wikidata(r, where, c)
+        if "legacy" in c:
+            check_legacy(r, where, c["legacy"])
+        related = c.get("related")
+        if related is not None and not isinstance(related, list):
+            r.error(where, "related must be a list")
+            related = []
+        for k, rel in enumerate(related or []):
+            w = f"{where}.related[{k}]"
+            if not isinstance(rel, dict) or set(rel) - {"creator", "card", "relation"} \
+                    or ("creator" in rel) == ("card" in rel):
+                r.error(w, "must be a mapping with a creator or a card, and a relation")
+                continue
+            if rel.get("relation") not in RELATIONS:
+                r.error(w, f"relation must be one of {', '.join(RELATIONS)}, got "
+                           f"{rel.get('relation')!r}")
+            if "card" in rel:
+                if _is_str(rel["card"]) and lang and card_id_re(lang).fullmatch(rel["card"]):
+                    r.related_cards.append((rel["card"], w))
+                else:
+                    r.error(w, f"card must be a {lang or ''} card id, got {rel['card']!r}")
+            elif rel.get("creator") == cid:
+                r.error(w, "relates a creator to themselves")
+            elif not _is_str(rel.get("creator")):
+                r.error(w, "creator must be a creator id")
+        if "checked_by" in c:
+            codes = c["checked_by"]
+            if not isinstance(codes, list) or not codes or any(
+                    rater_code(x) is None or rater_code(x) != x for x in codes):
+                r.error(where, "checked_by must be a non-empty list of rater codes, "
+                               "FL-XXXX-XXXX-C")
+        found[cid] = {"names": {e["text"] for e in names.values()
+                                if isinstance(e, dict) and _is_str(e.get("text"))},
+                      "born": by, "died": dy, "region": c.get("region"),
+                      "checked": bool(c.get("checked_by")), "where": where,
+                      "related": [rel.get("creator") for rel in related or []
+                                  if isinstance(rel, dict) and "creator" in rel]}
+    for cid, c in found.items():
+        for other in c["related"]:
+            if _is_str(other) and id_re is not None and id_re.fullmatch(other) \
+                    and other not in found:
+                r.error(c["where"], f"related names {other!r}, which is not in the file")
+    r.creators_data = found
+    images = path.parent / "images"
+    if lang and images.is_dir():
+        cited = set(r.creators_images)
+        for p in sorted(images.iterdir()):
+            if p.name.startswith(f"{lang}-") and p.name not in cited:
+                r.error("image", f"decks/creators/images/{p.name} is cited by no creator")
+
+
+# --- decks/<code>/<code>-topics.yaml (D6) ------------------------------------
+
+TOPICS_KEYS = {"schema", "kind", "id", "language", "license", "description", "topics"}
+TOPIC_KEYS = {"id", "name", "summary", "term", "level", "kind", "decks", "units",
+              "cards", "grammar", "situations", "topics", "script_units", "chars"}
+# What a topic covers: at least one. `script_units` are a script guide's
+# feature ids and `chars` a list of letters, signs or glyphs (a Bengali
+# juktakkhor, a kanji group, a Braille groupsign): data only, no per-script
+# code (owner, 2026-11-12, #1137).
+TOPIC_COVERS = ("decks", "units", "cards", "grammar", "situations", "topics",
+                "script_units", "chars")
+
+
+def check_topics_file(r: Report, raw: dict, path: Path) -> None:
+    """A language's topics: what a learner would search for, naming what
+    exists (D6). References are resolved across the language's files."""
+    for unknown in sorted(set(raw) - TOPICS_KEYS, key=str):
+        r.error("root", f"unknown field {unknown!r} in a topics file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    lang = raw.get("language")
+    if not isinstance(lang, str) or not CODE_RE.fullmatch(lang):
+        r.error("language", f"must be a language code such as 'ja', {_code_error(lang)}")
+        lang = None
+    else:
+        r.facts_lang = lang
+        if path.stem != f"{lang}-topics" or raw.get("id") != f"{lang}-topics":
+            r.error("id", f"a topics file is {lang}-topics.yaml, with that id, got "
+                          f"{raw.get('id')!r} in {path.name!r}")
+    lc = lang or "xx"
+    topics = raw.get("topics")
+    if not isinstance(topics, list) or not topics:
+        r.error("topics", "must be a non-empty list")
+        return
+    id_re = re.compile(rf"{re.escape(lc)}-[a-z0-9]+(?:-[a-z0-9]+)*")
+    ids: set[str] = set()
+    collected: list[tuple[str, str, dict]] = []
+    for i, t in enumerate(topics):
+        where = f"topics[{i}]"
+        if not isinstance(t, dict):
+            r.error(where, "must be a mapping")
+            continue
+        for unknown in sorted(set(t) - TOPIC_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        tid = t.get("id")
+        if not _is_str(tid) or not id_re.fullmatch(tid):
+            r.error(where, f"id must be {lc}- and a name, [a-z0-9-]+, got {tid!r}")
+            continue
+        where = f"topic {tid}"
+        if tid in ids:
+            r.error(where, "duplicate topic id")
+        ids.add(tid)
+        _check_by_language(r, where, "name", t.get("name"))
+        if "summary" in t:
+            _check_by_language(r, where, "summary", t["summary"])
+        if "term" in t:
+            _text_entry(r, f"{where}.term", t["term"])
+        if "level" in t and t["level"] not in LEVELS:
+            r.error(where, f"level must be one of {', '.join(LEVELS)}, got {t['level']!r}")
+        if "kind" in t and not (_is_str(t["kind"]) and ID_RE.fullmatch(t["kind"])):
+            r.error(where, f"kind must be a word such as {', '.join(TOPIC_KINDS)}, got "
+                           f"{t['kind']!r}")
+        covered = 0
+        for key in TOPIC_COVERS:
+            if key not in t:
+                continue
+            value = t[key]
+            if not isinstance(value, list) or not value:
+                r.error(where, f"{key} must be a non-empty list, or left out")
+                continue
+            covered += 1
+            seen: list[object] = []
+            for k, ref in enumerate(value):
+                w = f"{where}.{key}[{k}]"
+                if key == "chars":
+                    text = ref.get("text") if isinstance(ref, dict) else ref
+                    if isinstance(ref, dict):
+                        _text_entry(r, w, ref)
+                    if not _is_str(text) or text != text.strip() or re.search(r"\s", text) \
+                            or len(text) > MAX_CHARS_LEN:
+                        r.error(w, f"a character is a letter, sign or conjunct of at "
+                                   f"most {MAX_CHARS_LEN} code points with no spaces, "
+                                   f"got {text!r}")
+                        continue
+                    ref = unicodedata.normalize("NFC", text)
+                elif key == "cards":
+                    if not _is_str(ref) or not card_id_re(lc).fullmatch(ref):
+                        r.error(w, f"must be a {lc} card id, got {ref!r}")
+                        continue
+                    r.base_refs.append((ref, where, f"{key}[{k}]"))
+                elif key == "decks" and not _is_core_id(ref, lc):
+                    r.error(w, f"must be a core id of {lc}, {lc}- and a name, got {ref!r}")
+                    continue
+                elif key in ("units", "grammar", "situations", "script_units") \
+                        and not (_is_str(ref) and ID_RE.fullmatch(ref)):
+                    r.error(w, f"must be an id, [a-z0-9-]+, got {ref!r}")
+                    continue
+                elif key == "topics":
+                    if ref == tid:
+                        r.error(w, "a topic does not list itself")
+                        continue
+                    if not _is_str(ref) or not id_re.fullmatch(ref):
+                        r.error(w, f"must be a topic id of {lc}, got {ref!r}")
+                        continue
+                if ref in seen:
+                    r.error(w, f"{ref!r} is listed twice")
+                seen.append(ref)
+        if not covered:
+            r.error(where, f"covers nothing: list at least one of "
+                           f"{', '.join(TOPIC_COVERS)}")
+        collected.append((tid, where, t))
+    for tid, where, t in collected:
+        others = t.get("topics")
+        for other in others if isinstance(others, list) else []:
+            if _is_str(other) and id_re.fullmatch(other) and other != tid \
+                    and other not in ids:
+                r.error(where, f"topics names {other!r}, which is not in the file")
+    r.topics_data = collected
+
+
+# --- decks/<code>/<code>-gating.yaml (#1227) ---------------------------------
+
+GATING_KEYS = {"schema", "kind", "id", "language", "license", "description",
+               "character_gating"}
+GATING_ENTRY_KEYS = {"script", "mode", "allow", "blocks"}
+GATING_MODES = ("warn", "error")
+# At most this many reports for one deck, then a line saying how many more.
+GATING_MAX_REPORTS = 20
+_BLOCK_RE = re.compile(r"([0-9A-Fa-f]{4,6})-([0-9A-Fa-f]{4,6})")
+
+
+def check_gating_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/<lang>/<lang>-gating.yaml: for each script the path gates, how
+    strictly (`warn` or `error`), the characters allowed from the start and,
+    for a script the validator has no Unicode blocks for, its blocks. Only
+    the validator reads it: the app does not, so a path of released apps is
+    never given a key it refuses (#1227). It lives beside the path and is
+    checked against it across files."""
+    for unknown in sorted(set(raw) - GATING_KEYS, key=str):
+        r.error("root", f"unknown field {unknown!r} in a gating file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    lang = raw.get("language")
+    if not _is_str(lang) or not CODE_RE.fullmatch(lang):
+        r.error("language", f"must be a language code such as 'ja', {_code_error(lang)}")
+        lang = None
+    else:
+        if path.stem != f"{lang}-gating" or raw.get("id") != path.stem:
+            r.error("id", f"a gating file is {lang}-gating.yaml with id {lang}-gating, "
+                          f"got {raw.get('id')!r} in {path.name!r}")
+        r.gating_lang = lang
+    entries = raw.get("character_gating")
+    if not isinstance(entries, list) or not entries:
+        r.error("character_gating", "must be a non-empty list of { script, mode, "
+                                    "allow?, blocks? }")
+        return
+    valid: list[dict] = []
+    scripts: set[str] = set()
+    for i, entry in enumerate(entries):
+        where = f"character_gating[{i}]"
+        if not isinstance(entry, dict):
+            r.error(where, "must be a mapping")
+            continue
+        for unknown in sorted(set(entry) - GATING_ENTRY_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        ok = True
+        script = entry.get("script")
+        if not (_is_str(script) and SCRIPT_RE.fullmatch(script)):
+            r.error(where, f"script must be a script id such as 'han', got {script!r}")
+            ok = False
+        elif script in scripts:
+            r.error(where, f"script {script!r} is gated twice")
+            ok = False
+        else:
+            scripts.add(script)
+        mode = entry.get("mode")
+        if mode not in GATING_MODES:
+            r.error(where, f"mode must be one of {', '.join(GATING_MODES)}, got {mode!r}")
+            ok = False
+        blocks: list[tuple[int, int]] = []
+        if "blocks" in entry:
+            given = entry["blocks"]
+            if not isinstance(given, list) or not given:
+                r.error(where, "blocks must be a non-empty list of 'XXXX-YYYY' "
+                               "hexadecimal code point ranges, or left out")
+                ok = False
+            else:
+                for b in given:
+                    m = _BLOCK_RE.fullmatch(b) if isinstance(b, str) else None
+                    if m is None or int(m[1], 16) > int(m[2], 16):
+                        hint = "" if isinstance(b, str) else (
+                            " (a bare number, not a range: the deck reader turns "
+                            "0980 into 980)")
+                        r.error(where, f"block {b!r} must be 'XXXX-YYYY', hexadecimal, "
+                                       f"the first not after the second{hint}")
+                        ok = False
+                    else:
+                        blocks.append((int(m[1], 16), int(m[2], 16)))
+        elif ok and script not in SCRIPT_BLOCKS:
+            r.error(where, f"the validator has no Unicode blocks for the script "
+                           f"{script!r}: give them, blocks: [\"XXXX-YYYY\"]")
+            ok = False
+        allow: set[str] = set()
+        if "allow" in entry:
+            given = entry["allow"]
+            if not isinstance(given, list) or not given:
+                r.error(where, "allow must be a non-empty list of characters, or left out")
+                ok = False
+            else:
+                for ch in given:
+                    if not _is_str(ch) or len(ch) != 1:
+                        r.error(where, f"allow lists one character each, got {ch!r}")
+                        ok = False
+                    elif ch in allow:
+                        r.error(where, f"allow lists {ch!r} twice")
+                    else:
+                        allow.add(ch)
+        if ok:
+            valid.append({"script": script, "mode": mode, "allow": allow,
+                          "blocks": tuple(blocks) or SCRIPT_BLOCKS[script], "where": where})
+    r.gating_data = valid
+
+
+def _gated_chars(text: str, blocks: tuple[tuple[int, int], ...]) -> list[str]:
+    """The characters of [text] in [blocks], in order, each once."""
+    found: dict[str, None] = {}
+    for ch in text:
+        if any(lo <= ord(ch) <= hi for lo, hi in blocks):
+            found.setdefault(ch)
+    return list(found)
+
+
+def _card_texts(card: dict) -> list[tuple[str, str]]:
+    """The spellings of a written card a gate looks at, with where each is:
+    its target, alternatives and `target_scripts`, and each example's target
+    and `target_scripts`."""
+    texts: list[tuple[str, str]] = []
+
+    def add(where: str, value: object) -> None:
+        if _is_str(value):
+            texts.append((where, value))
+
+    add("target", card.get("target"))
+    for k, alt in enumerate(card.get("alt_target") or []):
+        add(f"alt_target[{k}]", alt)
+    spellings = card.get("target_scripts")
+    for key, value in (spellings.items() if isinstance(spellings, dict) else []):
+        add(f"target_scripts.{key}", value)
+    for k, ex in enumerate(card.get("examples") or []):
+        if not isinstance(ex, dict):
+            continue
+        add(f"examples[{k}].target", ex.get("target"))
+        spellings = ex.get("target_scripts")
+        for key, value in (spellings.items() if isinstance(spellings, dict) else []):
+            add(f"examples[{k}].target_scripts.{key}", value)
+    return texts
+
+
+def check_gating_across(reports: list[Report], ctx: "_Context") -> list[str]:
+    """Each gated script of a language's gating file against its path: the
+    characters taught so far are those of the character decks (the path's
+    `alphabet` decks tagged `script`, one character on a card) of earlier
+    units, of the unit itself for its other decks, and, in a character deck,
+    of the cards before and including the one asked about. A card or an
+    example that writes a gated character not yet taught is reported: an
+    error, or a warning for `mode: warn`. A spelling in another script has
+    none of the gated script's characters, so it is not asked about (#1227)."""
+    problems: list[str] = []
+    for gate in reports:
+        if gate.gating_data is None or gate.gating_lang is None:
+            continue
+        lang = ctx.lang(gate.gating_lang)
+        path = lang.path()
+        if path is None or path.plan is None:
+            problems.append(f"{gate.path}: character_gating: {gate.gating_lang} has no "
+                            f"path to gate")
+            continue
+        plan = path.plan
+        by_core = lang.by_core()
+        for entry in gate.gating_data:
+            _gate_one(problems, gate, entry, plan, by_core)
+    return problems
+
+
+def _written_cards(rep: Report) -> tuple[list[dict], list[str]]:
+    """The written cards, in order, and the tags of a core or single-file
+    deck, read for a gate."""
+    raw = _load_raw_view(rep.path)
+    if not isinstance(raw, dict) or not isinstance(raw.get("cards"), list):
+        return [], []
+    tags = raw.get("tags")
+    return ([c for c in raw["cards"] if isinstance(c, dict) and _is_str(c.get("target"))],
+            [t for t in tags if isinstance(t, str)] if isinstance(tags, list) else [])
+
+
+def _gate_one(problems: list[str], gate: Report, entry: dict, plan: "PathPlan",
+              by_core: dict[str, list[Report]]) -> None:
+    blocks, mode = entry["blocks"], entry["mode"]
+    taught: set[str] = set(entry["allow"])
+    for unit in plan.units:
+        decks = [(core, rep) for core in unit.decks for rep in by_core.get(core, [])
+                 if rep.part != "layer"]
+        loaded = {id(rep): _written_cards(rep) for _, rep in decks}
+        is_char = {id(rep): core in plan.alphabet and "script" in loaded[id(rep)][1]
+                   for core, rep in decks}
+        # The characters the unit's character decks teach, whole.
+        taught_here: set[str] = set()
+        for _, rep in decks:
+            if is_char[id(rep)]:
+                for card in loaded[id(rep)][0]:
+                    target = card["target"].strip()
+                    if len(target) == 1 and _gated_chars(target, blocks):
+                        taught_here.add(target)
+        for core, rep in decks:
+            cards = loaded[id(rep)][0]
+            known = set(taught) if is_char[id(rep)] else taught | taught_here
+            reported = 0
+            for card in cards:
+                target = card["target"].strip()
+                if is_char[id(rep)] and len(target) == 1 and _gated_chars(target, blocks):
+                    known.add(target)
+                for spot, text in _card_texts(card):
+                    for ch in _gated_chars(text, blocks):
+                        if ch in known:
+                            continue
+                        reported += 1
+                        if reported > GATING_MAX_REPORTS:
+                            continue
+                        msg = (f"card {card.get('id')}: {spot} writes {ch!r} (U+{ord(ch):04X}), "
+                               f"a {entry['script']} character the path has not taught by "
+                               f"unit {unit.i + 1}; write it in another script, or teach it "
+                               f"in an earlier unit (gating file {gate.path.name}, "
+                               f"{entry['where']})")
+                        if mode == "error":
+                            problems.append(f"{rep.path}: {msg}")
+                        else:
+                            rep.warn(f"card {card.get('id')}", msg.split(": ", 1)[1])
+            if reported > GATING_MAX_REPORTS:
+                extra = (f"{reported - GATING_MAX_REPORTS} more {entry['script']} "
+                         f"characters not yet taught in {core}, not listed")
+                if mode == "error":
+                    problems.append(f"{rep.path}: {extra}")
+                else:
+                    rep.warn(core, extra)
+        taught |= taught_here
+
+
+# A script topic's `chars` against its decks (#1228). The cards a deck leaves
+# out of `chars` are a warning until the real topics files are written by
+# tools/topic_chars.py (decks-live's hiragana and katakana topics list the
+# 46 basic letters but also name the marks decks); flip this to make a
+# character card missing from `chars` an error, as `chars` naming a character
+# that no listed card has already is.
+TOPIC_CHARS_MISSING_IS_ERROR = False
+
+
+def _clusters(text: str) -> int:
+    """How many user-perceived characters [text] has, by data in Unicode and
+    no script's name: a mark, a joiner, or a letter after a virama joins the
+    one before it (a conjunct, a kana with a voicing mark)."""
+    count, joined = 0, False
+    for ch in text:
+        if count and (joined or unicodedata.category(ch)[0] == "M"
+                      or ch in "\u200c\u200d"):
+            pass
+        else:
+            count += 1
+        joined = unicodedata.combining(ch) == 9 or ch == "\u200d"
+    return count
+
+
+def topic_deck_targets(t: dict, by_core: dict[str, list[Report]]) -> list[str]:
+    """The targets of the cards of a topic's `decks`, NFC, in deck and card
+    order, each once: the characters its `chars` may name. A layer writes no
+    target, so only a core or a single-file deck is read."""
+    found: dict[str, None] = {}
+    for deck in t.get("decks") or []:
+        for rep in by_core.get(deck, []) if _is_str(deck) else []:
+            if rep.part == "layer":
+                continue
+            for d in rep.card_defs.values():
+                target = unicodedata.normalize("NFC", d.target.strip())
+                if target:
+                    found.setdefault(target)
+    return list(found)
+
+
+def topic_char_pool(t: dict, by_core: dict[str, list[Report]],
+                    facts: list[Report]) -> tuple[set[str], set[str]] | None:
+    """What a script topic's `chars` may name, and the single characters its
+    decks teach: (every target of the cards of its `decks` and every example
+    and letter of its `script_units`, the targets that are one character), or
+    None when it lists neither, so there is nothing to check against."""
+    if t.get("kind") != "script" or not (t.get("decks") or t.get("script_units")):
+        return None
+    targets = topic_deck_targets(t, by_core)
+    allowed = set(targets)
+    singles = {x for x in targets if _clusters(x) == 1}
+    for fid in t.get("script_units") or []:
+        for o in facts:
+            allowed |= o.script_chars.get(fid, set())
+    return allowed, singles
+
+
+def check_topic_chars(rep: Report, where: str, t: dict, pool: tuple,
+                      problems: list[str]) -> None:
+    """A script topic's `chars` are only characters its decks teach (or its
+    script units show), and each single-character card of its decks is
+    listed (#1228)."""
+    allowed, singles = pool
+    chars = []
+    for ref in t.get("chars") or []:
+        text = ref.get("text") if isinstance(ref, dict) else ref
+        if _is_str(text):
+            chars.append(unicodedata.normalize("NFC", text))
+    for ch in chars:
+        if ch not in allowed:
+            problems.append(f"{rep.path}: {where}: chars lists {ch!r}, which is no "
+                            f"card's target in the topic's decks, nor a letter of its "
+                            f"script units; `tools/topic_chars.py` writes chars from "
+                            f"the decks")
+    if t.get("decks"):
+        left = sorted(singles - set(chars))
+        if left:
+            shown = ", ".join(repr(c) for c in left[:8]) + (", ..." if len(left) > 8 else "")
+            msg = (f"chars leaves out {len(left)} single-character card(s) of the "
+                   f"topic's decks ({shown}); `tools/topic_chars.py` writes chars "
+                   f"from the decks")
+            if TOPIC_CHARS_MISSING_IS_ERROR:
+                problems.append(f"{rep.path}: {where}: {msg}")
+            else:
+                rep.warn(where, msg)
+
+
+# --- decks/recommendations/<code>.yaml (D13) ---------------------------------
+
+RECS_KEYS = {"schema", "kind", "id", "language", "license", "recommendations"}
+REC_KEYS = {"id", "medium", "title", "creator", "year", "level", "script", "briefing",
+            "questions", "legal", "quoted_in", "checked_by", "tags", "image", "wikidata"}
+
+
+def _pirate_hosts() -> set[str]:
+    try:
+        lines = PIRATE_HOSTS.read_text(encoding="utf-8").splitlines()
+        return {line.strip().lower() for line in lines
+                if line.strip() and not line.strip().startswith("#")}
+    except OSError:
+        return set()
+
+
+def _language_entry(code: str) -> dict | None:
+    """The assets/languages.yaml entry for [code], or None."""
+    raw = _load_raw_view(ROOT / "assets" / "languages.yaml")
+    if isinstance(raw, dict) and isinstance(raw.get("languages"), list):
+        for entry in raw["languages"]:
+            if isinstance(entry, dict) and entry.get("code") == code:
+                return entry
+    return None
+
+
+def _language_scripts(code: str) -> list[str] | None:
+    """The scripts assets/languages.yaml lists for [code], or None."""
+    entry = _language_entry(code)
+    if entry is None:
+        return None
+    scripts = entry.get("scripts")
+    if isinstance(scripts, list):
+        return [s for s in scripts if isinstance(s, str)]
+    return [entry["script"]] if _is_str(entry.get("script")) else None
+
+
+def _language_book_scripts(code: str) -> list[str] | None:
+    """The scripts a recommended book of [code] may be printed in: the
+    language's own, plus the entry's optional `book_scripts` (books in a
+    script the course does not teach, such as the English-printed public-domain
+    editions of the Sanskrit courses), or None when the scripts are unknown."""
+    scripts = _language_scripts(code)
+    if scripts is None:
+        return None
+    entry = _language_entry(code) or {}
+    extra = entry.get("book_scripts")
+    if isinstance(extra, list):
+        scripts = scripts + [s for s in extra if isinstance(s, str) and s not in scripts]
+    return scripts
+
+
+def check_recommendations_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/recommendations/<code>.yaml: popular works to find elsewhere and
+    be taught about, never reproduced (D13)."""
+    for unknown in sorted(set(raw) - RECS_KEYS, key=str):
+        r.error("root", f"unknown field {unknown!r} in a recommendations file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    lang = raw.get("language")
+    if not isinstance(lang, str) or not CODE_RE.fullmatch(lang):
+        r.error("language", f"must be a language code such as 'te', {_code_error(lang)}")
+        lang = None
+    else:
+        r.recs_lang = lang
+        if path.stem != lang or path.parent.name != "recommendations":
+            r.error("language", f"a recommendations file is decks/recommendations/{lang}.yaml")
+        if raw.get("id") != f"recommendations-{lang}":
+            r.error("id", f"must be recommendations-{lang}, got {raw.get('id')!r}")
+    if not _is_str(raw.get("license")):
+        r.error("license", "is required (an SPDX identifier, such as CC-BY-SA-4.0)")
+    recs = raw.get("recommendations")
+    if not isinstance(recs, list) or not recs:
+        r.error("recommendations", "must be a non-empty list")
+        return
+    scripts = _language_book_scripts(lang) if lang else None
+    hosts = _pirate_hosts()
+    if not hosts:
+        r.error("recommendations", "tools/pirate_hosts.txt is missing or empty, the "
+                                   "pirate-host deny list cannot run")
+    id_re = re.compile(rf"{re.escape(lang)}-rec-[a-z0-9]+(?:-[a-z0-9]+)*") if lang else None
+    ids: set[str] = set()
+    collected: list[tuple[str, str, dict]] = []
+    for i, rec in enumerate(recs):
+        where = f"recommendations[{i}]"
+        if not isinstance(rec, dict):
+            r.error(where, "must be a mapping")
+            continue
+        for unknown in sorted(set(rec) - REC_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}: a recommendation holds no text "
+                           f"of the work, only what is said about it")
+        rid = rec.get("id")
+        if not _is_str(rid) or (id_re is not None and not id_re.fullmatch(rid)):
+            r.error(where, f"id must be {lang or '<language>'}-rec- and a name, got {rid!r}")
+            continue
+        where = f"recommendation {rid}"
+        if rid in ids:
+            r.error(where, "duplicate recommendation id")
+        ids.add(rid)
+        medium = rec.get("medium")
+        if medium not in MEDIA_KINDS:
+            r.error(where, f"medium must be one of {', '.join(MEDIA_KINDS)}, got {medium!r}")
+        _text_entry(r, f"{where}.title", rec.get("title"))
+        creators: list[str] = []
+        if "creator" in rec:
+            creators = _creator_ids(r, where + ".creator", rec["creator"], lang)
+        else:
+            r.error(where, "creator is required: the ids of the creators file")
+        year = rec.get("year")
+        if isinstance(year, bool) or not isinstance(year, int) or year > _today().year:
+            r.error(where, f"year must be a year, no later than this one, got {year!r}")
+        if rec.get("level") not in LEVELS:
+            r.error(where, f"level must be one of {', '.join(LEVELS)}, got "
+                           f"{rec.get('level')!r}")
+        script = rec.get("script")
+        if medium == "book":
+            if not _is_str(script):
+                r.error(where, "a book names the script it is printed in")
+            elif scripts is not None and script not in scripts:
+                r.error(where, f"script {script!r} is not one of {lang}'s "
+                               f"({', '.join(scripts)})")
+        elif "script" in rec:
+            r.error(where, "only a book has a script")
+        _by_language(r, where + ".briefing", rec.get("briefing"))
+        questions = rec.get("questions")
+        if not isinstance(questions, list) or not 3 <= len(questions) <= 8:
+            r.error(where, "questions must be a list of 3 to 8 questions")
+            questions = []
+        qids: set[str] = set()
+        for k, q in enumerate(questions):
+            w = f"{where}.questions[{k}]"
+            if not isinstance(q, dict) or set(q) - QUESTION_KEYS:
+                r.error(w, "must be a mapping with id, prompt, options and answer")
+                continue
+            qid = q.get("id")
+            if not _is_str(qid) or not ID_RE.fullmatch(qid):
+                r.error(w, f"id must match [a-z0-9-]+, got {qid!r}")
+            elif qid in qids:
+                r.error(w, f"duplicate question id {qid!r}")
+            else:
+                qids.add(qid)
+            _check_by_language(r, w, "prompt", q.get("prompt"))
+            options = q.get("options")
+            if not isinstance(options, dict) or "en" not in options:
+                r.error(w, "options map a language code to a list of 2 to 4 options, "
+                           "with an en entry")
+                continue
+            lengths = set()
+            for code, opts in options.items():
+                if not isinstance(opts, list) or len(opts) not in CHOICES \
+                        or not all(_is_str(o) for o in opts):
+                    r.error(w, f"options.{code} must be a list of 2 to 4 options")
+                else:
+                    lengths.add(len(opts))
+            ans = q.get("answer")
+            if len(lengths) != 1:
+                r.error(w, "every language gives the same number of options")
+            elif isinstance(ans, bool) or not isinstance(ans, int) \
+                    or not 1 <= ans <= next(iter(lengths)):
+                r.error(w, f"answer must be the number of the right option, from 1 to "
+                           f"{next(iter(lengths))}, got {ans!r}")
+        legal = rec.get("legal")
+        if legal is not None and not isinstance(legal, list):
+            r.error(where, "legal must be a list")
+            legal = []
+        for k, leg in enumerate(legal or []):
+            w = f"{where}.legal[{k}]"
+            if not isinstance(leg, dict) or set(leg) - {"kind", "url", "note"}:
+                r.error(w, "must be a mapping with kind, url and optionally note")
+                continue
+            if leg.get("kind") not in LEGAL_KINDS:
+                r.error(w, f"kind must be one of {', '.join(LEGAL_KINDS)}, got "
+                           f"{leg.get('kind')!r}")
+            if not _https(leg.get("url")):
+                r.error(w, f"url must be an https link, got {leg.get('url')!r}")
+            else:
+                host = (urlparse(leg["url"]).hostname or "").lower().rstrip(".")
+                if any(host == h or host.endswith("." + h) for h in hosts):
+                    r.error(w, f"{host} is on the deny list of unlicensed hosts "
+                               f"(tools/pirate_hosts.txt): link the rights-holder's "
+                               f"or a library's page")
+            if "note" in leg:
+                _by_language(r, w + ".note", leg["note"])
+        if "quoted_in" in rec and not (_is_str(rec["quoted_in"])
+                                       and _is_core_id(rec["quoted_in"], lang or "xx")):
+            r.error(where, f"quoted_in must be the core id of a {lang} culture deck, "
+                           f"got {rec['quoted_in']!r}")
+        tags = rec.get("tags")
+        if tags is not None:
+            _check_str_list(r, where, "tags", tags)
+        if "checked_by" in rec:
+            codes = rec["checked_by"]
+            if not isinstance(codes, list) or not codes or any(
+                    rater_code(x) is None or rater_code(x) != x for x in codes):
+                r.error(where, "checked_by must be a non-empty list of rater codes")
+        if isinstance(tags, list) and "reviewed" in tags and not rec.get("checked_by"):
+            r.error(where, "is tagged reviewed, so it needs checked_by")
+        if "image" in rec:
+            check_image(r, where, rec["image"], rid, False, path, folder="recommendations")
+        check_wikidata(r, where, rec)
+        info = dict(rec)
+        info["_creators"] = creators
+        collected.append((rid, where, info))
+    r.recs_data = collected
+    images = path.parent / "images"
+    if lang and images.is_dir():
+        cited = set(r.work_images)
+        for p in sorted(images.iterdir()):
+            if p.name.startswith(f"{lang}-") and p.name not in cited:
+                r.error("image", f"decks/recommendations/images/{p.name} is cited by no "
+                                 f"recommendation")
+
+
+# --- The sentence bank and a course's answers (Plan-Sentence-Building) -------
+
+SENTENCE_BANK_KEYS = {"schema", "kind", "language", "license", "description",
+                      "sentences"}
+SENTENCE_ANSWERS_KEYS = {"schema", "kind", "language", "bank", "license",
+                         "description", "answers"}
+BANK_SENTENCE_KEYS = {"id", "text", "types", "steps", "difficulty"}
+SENTENCE_ANSWER_KEYS = {"id", "target", "reading", "ipa", "tiles", "orders"}
+# The type tags of a bank sentence (lib/core/data/sentence_bank.dart has the
+# same list).
+SENTENCE_TYPES = {"statement", "question", "negative", "command", "present",
+                  "past", "future", "continuous", "perfect", "active", "passive",
+                  "direct", "indirect", "conditional", "relative", "comparison"}
+SENTENCE_ID_RE = re.compile(r"sb-\d{4,}")
+SENTENCE_DIFFICULTIES = (1, 3)
+MAX_SENTENCE_TILES = 20
+
+
+def _sentence_letters(text: str) -> str:
+    """[text] without spaces and punctuation: what tiles are compared on."""
+    return "".join(ch for ch in text
+                   if not ch.isspace() and not unicodedata.category(ch).startswith("P"))
+
+
+def _check_sentence_header(r: Report, raw: dict, keys: set[str], what: str) -> str | None:
+    """The keys, schema, license and language every sentence file has; the
+    language, or None when it is not one."""
+    for unknown in sorted(set(raw) - keys, key=str):
+        r.error("root", f"unknown field {unknown!r} in a {what} file")
+    schema = raw.get("schema")
+    if isinstance(schema, bool) or schema != SCHEMA:
+        r.error("schema", f"must be {SCHEMA}, got {schema!r}")
+    if not _is_str(raw.get("license")):
+        r.error("license", "is required (an SPDX identifier, such as CC-BY-SA-4.0)")
+    lang = raw.get("language")
+    if not _is_str(lang) or not CODE_RE.fullmatch(lang):
+        r.error("language", f"must be a language code such as 'en', {_code_error(lang)}")
+        return None
+    return lang
+
+
+def _sentence_list(r: Report, raw: dict, key: str) -> list[dict]:
+    entries = raw.get(key)
+    if not isinstance(entries, list) or not entries:
+        r.error(key, "must be a non-empty list")
+        return []
+    out = []
+    for i, entry in enumerate(entries):
+        if isinstance(entry, dict):
+            out.append(entry)
+        else:
+            r.error(f"{key}[{i}]", "must be a mapping")
+    return out
+
+
+def check_sentence_bank_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/sentence-bank-<language>.yaml: the bank of sentences a course
+    answers. Each has a permanent id, its text, its type tags, the grammar
+    steps it needs and a difficulty."""
+    lang = _check_sentence_header(r, raw, SENTENCE_BANK_KEYS, "sentence-bank")
+    if lang is not None and path.stem != f"sentence-bank-{lang}":
+        r.error("id", f"the bank of {lang!r} is sentence-bank-{lang}.yaml, "
+                      f"got {path.name!r}")
+    seen: set[str] = set()
+    for i, entry in enumerate(_sentence_list(r, raw, "sentences")):
+        where = f"sentences[{i}]"
+        for unknown in sorted(set(entry) - BANK_SENTENCE_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        sid = entry.get("id")
+        if not _is_str(sid) or not SENTENCE_ID_RE.fullmatch(sid):
+            r.error(where, f"id must be quoted text like \"sb-0001\", got {sid!r}")
+        elif sid in seen:
+            r.error(where, f"id {sid!r} is used twice")
+        else:
+            seen.add(sid)
+            where = f"sentence {sid}"
+        if not _is_str(entry.get("text")):
+            r.error(where, "text is required, quoted")
+        types = entry.get("types")
+        if (not isinstance(types, list) or not types
+                or not all(_is_str(t) for t in types)):
+            r.error(where, "types must be a non-empty list of quoted tags")
+        else:
+            for t in types:
+                if t not in SENTENCE_TYPES:
+                    r.error(where, f"type {t!r} is not one of "
+                                   f"{', '.join(sorted(SENTENCE_TYPES))}")
+        steps = entry.get("steps")
+        if (not isinstance(steps, list) or not steps
+                or not all(_is_str(s) and ID_RE.fullmatch(s) for s in steps)):
+            r.error(where, "steps must be a non-empty list of grammar step ids "
+                           "(lowercase words and hyphens)")
+        d = entry.get("difficulty")
+        low, high = SENTENCE_DIFFICULTIES
+        if isinstance(d, bool) or not isinstance(d, int) or not low <= d <= high:
+            r.error(where, f"difficulty must be a whole number {low} to {high}, "
+                           f"got {d!r}")
+
+
+def _bank_ids_for(path: Path, bank: str) -> set[str] | None:
+    """The ids of the bank file [bank] as a file at [path] sees it, or None
+    when there is no such bank here (one file validated alone, or before the
+    bank exists)."""
+    found = _find_shared(path, f"sentence-bank-{bank}.yaml")
+    raw = _load_raw_view(found) if found is not None else None
+    if not isinstance(raw, dict) or not isinstance(raw.get("sentences"), list):
+        return None
+    return {s["id"] for s in raw["sentences"]
+            if isinstance(s, dict) and _is_str(s.get("id"))}
+
+
+def check_sentence_answers_file(r: Report, raw: dict, path: Path) -> None:
+    """decks/<lang>/<lang>-sentence-answers.yaml: a course's answers to the
+    bank, keyed by bank id: the sentence in the language, its reading, the
+    tiles it is built from and every other order of the tiles that is right
+    (written out, never generated)."""
+    lang = _check_sentence_header(r, raw, SENTENCE_ANSWERS_KEYS, "sentence-answers")
+    if lang is not None and path.stem != f"{lang}-sentence-answers":
+        r.error("id", f"the answers of {lang!r} are {lang}-sentence-answers.yaml, "
+                      f"got {path.name!r}")
+    bank = raw.get("bank", "en")
+    bank_ids = None
+    if not _is_str(bank) or not CODE_RE.fullmatch(bank):
+        r.error("bank", f"must be the language code of the bank, such as 'en', "
+                        f"got {bank!r}")
+    else:
+        bank_ids = _bank_ids_for(path, bank)
+    seen: set[str] = set()
+    for i, entry in enumerate(_sentence_list(r, raw, "answers")):
+        where = f"answers[{i}]"
+        for unknown in sorted(set(entry) - SENTENCE_ANSWER_KEYS, key=str):
+            r.error(where, f"unknown field {unknown!r}")
+        sid = entry.get("id")
+        if not _is_str(sid) or not SENTENCE_ID_RE.fullmatch(sid):
+            r.error(where, f"id must be quoted text like \"sb-0001\", got {sid!r}")
+        elif sid in seen:
+            r.error(where, f"id {sid!r} is used twice")
+        else:
+            seen.add(sid)
+            where = f"answer {sid}"
+            if bank_ids is not None and sid not in bank_ids:
+                r.error(where, "is for a sentence the bank does not have")
+        target = entry.get("target")
+        if not _is_str(target):
+            r.error(where, "target is required, quoted")
+        if not _is_str(entry.get("reading")):
+            r.error(where, "reading is required, quoted")
+        if "ipa" in entry and not _is_str(entry["ipa"]):
+            r.error(where, "ipa must be quoted text")
+        tiles = entry.get("tiles")
+        if not isinstance(tiles, list) or not tiles:
+            r.error(where, "tiles must be a non-empty list of quoted words")
+            continue
+        if not all(_is_str(t) for t in tiles):
+            r.error(where, "every tile must be quoted, non-empty text")
+            continue
+        if len(tiles) > MAX_SENTENCE_TILES:
+            r.error(where, f"has {len(tiles)} tiles, at most {MAX_SENTENCE_TILES}")
+        if _is_str(target) and (_sentence_letters("".join(tiles))
+                                != _sentence_letters(target)):
+            r.error(where, "tiles do not make up the target, in order, leaving "
+                           "out spaces and punctuation")
+        orders = entry.get("orders")
+        if orders is None:
+            continue
+        if not isinstance(orders, list):
+            r.error(where, "orders must be a list of orders, each a list of tiles")
+            continue
+        wanted = sorted(tiles)
+        listed: list[list[str]] = [tiles]
+        for j, order in enumerate(orders):
+            if (not isinstance(order, list) or not all(_is_str(t) for t in order)
+                    or sorted(order) != wanted):
+                r.error(where, f"orders[{j}] must use exactly the tiles, each as "
+                               f"often as it is in tiles")
+            elif order in listed:
+                r.error(where, f"orders[{j}] repeats the tiles' order or an earlier "
+                               f"order")
+            else:
+                listed.append(order)
+
+
+SHARED_KIND_CHECKS = {
+    "sections": check_sections_file,
+    "creators": check_creators_file,
+    "topics": check_topics_file,
+    "recommendations": check_recommendations_file,
+}
+
+
+# --- The checks across files for the kinds -----------------------------------
+
+def _find_shared(path: Path, rel: str) -> Path | None:
+    """A deck-owned file ([rel], such as sections.yaml) as a deck at [path]
+    sees it: in the decks/ folder above its language's, else the repository's."""
+    resolved = path.resolve()
+    bases = list(resolved.parents)[:3]
+    if ROOT in resolved.parents:
+        bases.append(ROOT / "decks")  # not for a draft or a test tree elsewhere
+    for base in bases:
+        candidate = base / rel
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def _creators_from_raw(raw: object) -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    if isinstance(raw, dict) and isinstance(raw.get("creators"), list):
+        for c in raw["creators"]:
+            if not isinstance(c, dict) or not _is_str(c.get("id")):
+                continue
+            names = c.get("name") if isinstance(c.get("name"), dict) else {}
+            out[c["id"]] = {
+                "names": {e["text"] for e in names.values()
+                          if isinstance(e, dict) and _is_str(e.get("text"))},
+                "born": _year_of(c.get("born"))[0], "died": _year_of(c.get("died"))[0],
+                "region": c.get("region"), "checked": bool(c.get("checked_by")),
+                "where": f"creator {c['id']}", "related": []}
+    return out
+
+
+def _recommended_creators(reports: list[Report], rep: Report, code: str) -> set[str]:
+    """The creator ids the language's recommendations file names: a creator
+    named there counts as cited, as one a card names does."""
+    for other in reports:
+        if other.recs_lang == code and other.recs_data is not None:
+            return {i for _, _, info in other.recs_data for i in info.get("_creators", [])}
+    found = _find_shared(rep.path, f"recommendations/{code}.yaml")
+    raw = _load_raw_view(found) if found is not None else None
+    out: set[str] = set()
+    for rec in (raw.get("recommendations") if isinstance(raw, dict) else None) or []:
+        ids = rec.get("creator") if isinstance(rec, dict) else None
+        for i in [ids] if isinstance(ids, str) else ids if isinstance(ids, list) else []:
+            if _is_str(i):
+                out.add(i)
+    return out
+
+
+def _creators_for(reports: list[Report], rep: Report, code: str
+                  ) -> tuple[dict[str, dict] | None, Path | None]:
+    for other in reports:
+        if other.creators_lang == code and other.creators_data is not None:
+            return other.creators_data, other.path
+    found = _find_shared(rep.path, f"creators/{code}.yaml")
+    if found is None:
+        return None, None
+    return _creators_from_raw(_load_raw_view(found)), found
+
+
+def check_kinds_across(reports: list[Report]) -> list[str]:
+    """The checks across files of the deck kinds: every genre, profession and
+    section a deck uses is listed in decks/sections.yaml; a card's creator is
+    in the language's creators file, its source author is that creator and
+    its date is not before their birth; creator ids are unique across
+    languages; topics and recommendations name what exists."""
+    problems: list[str] = []
+    ctx = _context(reports)
+    given_paths = {o.path.resolve() for o in reports}
+
+    # decks/sections.yaml.
+    for rep in reports:
+        if not (rep.genre or rep.professional or rep.section) or rep.part == "layer":
+            continue
+        listed = next((o.sections_data for o in reports if o.sections_data is not None),
+                      None)
+        if listed is None:
+            found = _find_shared(rep.path, "sections.yaml")
+            raw = _load_raw_view(found) if found is not None else None
+            if not isinstance(raw, dict) or raw.get("kind") != "sections":
+                continue
+            listed = {k: {e["id"] for e in raw.get(k) or []
+                          if isinstance(e, dict) and _is_str(e.get("id"))}
+                      for k in ("sections", "genres", "professions")}
+        if rep.genre and rep.genre not in listed["genres"]:
+            problems.append(f"{rep.path}: genre: {rep.genre!r} is not listed in "
+                            f"decks/sections.yaml; add its row there first")
+        if rep.professional and rep.professional not in listed["professions"]:
+            problems.append(f"{rep.path}: professional: {rep.professional!r} is not "
+                            f"listed in decks/sections.yaml; add its row there first")
+        if rep.section and rep.section not in listed["sections"]:
+            problems.append(f"{rep.path}: section: {rep.section!r} is not listed in "
+                            f"decks/sections.yaml")
+
+    # Creator ids are unique across the language files.
+    seen: dict[str, Path] = {}
+    for rep in reports:
+        if rep.creators_data is None:
+            continue
+        for cid in rep.creators_data:
+            if cid in seen and seen[cid].resolve() != rep.path.resolve():
+                problems.append(f"{rep.path}: creator {cid}: also in {seen[cid]}; an id "
+                                f"is unique across the creators files")
+            seen.setdefault(cid, rep.path)
+        for other in sorted(rep.path.parent.glob("*.yaml")):
+            if other.resolve() in given_paths:
+                continue
+            for cid in _creators_from_raw(_load_raw_view(other)):
+                if cid in rep.creators_data:
+                    problems.append(f"{rep.path}: creator {cid}: also in {other}; an id "
+                                    f"is unique across the creators files")
+
+    # The creators a card names.
+    for rep in reports:
+        if not rep.creator_refs or rep.lang_code is None:
+            continue
+        creators, file = _creators_for(reports, rep, rep.lang_code)
+        if creators is None:
+            problems.append(f"{rep.path}: names creators, but there is no "
+                            f"decks/creators/{rep.lang_code}.yaml")
+            continue
+        for ids, where, author, year in rep.creator_refs:
+            for cid in ids:
+                c = creators.get(cid)
+                if c is None:
+                    problems.append(f"{rep.path}: {where}: creator {cid!r} is not in "
+                                    f"{file}")
+                    continue
+                if _is_str(author) and author != "anonymous" and author not in c["names"]:
+                    problems.append(f"{rep.path}: {where}: source.author {author!r} is "
+                                    f"none of {cid}'s names")
+                if year is not None and c["born"] is not None and year < c["born"]:
+                    problems.append(f"{rep.path}: {where}: source date {year} is before "
+                                    f"{cid} was born ({c['born']})")
+                if rep.reviewed and rep.genre == "culture" and not c["checked"]:
+                    problems.append(f"{rep.path}: {where}: the deck is tagged reviewed, "
+                                    f"but creator {cid} has no checked_by")
+
+    # A creators file against the language's path and cards.
+    for rep in reports:
+        if rep.creators_data is None or rep.creators_lang is None:
+            continue
+        lang = ctx.lang(rep.creators_lang)
+        path = lang.path()
+        regions = path.plan.regions if path is not None else None
+        for cid, c in rep.creators_data.items():
+            if regions is not None and c["region"] is not None and c["region"] not in regions:
+                problems.append(f"{rep.path}: {c['where']}: region {c['region']!r} is not "
+                                f"a region of {rep.creators_lang}'s path "
+                                f"({', '.join(regions)})")
+        defs = lang.defs()
+        for cid, where in rep.related_cards:
+            if defs and cid not in defs:
+                problems.append(f"{rep.path}: {where}: card {cid} is not a card of "
+                                f"{rep.creators_lang}")
+        everyone = lang.all()
+        cited = {i for o in everyone for ids, *_ in o.creator_refs for i in ids}
+        cited |= _recommended_creators(reports, rep, rep.creators_lang)
+        for cid in rep.creators_data:
+            if everyone and cid not in cited:
+                rep.warn(f"creator {cid}", "no card cites this creator yet")
+
+    # Topics.
+    for rep in reports:
+        if rep.topics_data is None or rep.facts_lang is None:
+            continue
+        code = rep.facts_lang
+        lang = ctx.lang(code)
+        by_core = lang.by_core()
+        path = lang.path()
+        units: set[str] = set()
+        grammar: set[str] = set()
+        if path is not None:
+            for u in path.plan.units:
+                units.update(u.decks)
+                if u.planned is not None and _is_str(u.planned.get("id")):
+                    units.add(u.planned["id"])
+                grammar.update(u.grammar)
+        # The situations file and the script guides are no deck of the
+        # language (they have no `lang_code`): those given, and on disk.
+        facts = [o for o in reports if o.facts_lang == code] + [
+            validate(p) for pat in ("*-situations.yaml", "*-script.yaml")
+            for p in lang._on_disk(pat)]
+        sheets = {sid for o in facts if o.situations_lang == code
+                  for sid in o.situation_ids}
+        features = {f for o in facts for f in o.script_features}
+        rules = {rid for o in lang.all() for rid, _ in o.rules_defined}
+        for tid, where, t in rep.topics_data:
+            for key, known, what in (
+                    ("decks", set(by_core), f"a deck of {code}"),
+                    ("units", units, f"a unit of {code}'s path"),
+                    ("grammar", grammar | rules, f"a grammar concept or rule of {code}"),
+                    ("situations", sheets, f"a situation of {code}"),
+                    ("script_units", features, f"a script guide feature of {code}")):
+                for ref in t.get(key) or []:
+                    # A path or rules the language does not have yet: nothing
+                    # to resolve units and grammar against.
+                    if (key == "units" and path is None) or (
+                            key == "grammar" and path is None and not known):
+                        continue
+                    if _is_str(ref) and ref not in known:
+                        problems.append(f"{rep.path}: {where}: {key} names {ref!r}, "
+                                        f"which is not {what}")
+            # A script topic's characters against its decks (#1228).
+            pool = topic_char_pool(t, by_core, facts)
+            if pool is not None and t.get("chars"):
+                check_topic_chars(rep, where, t, pool, problems)
+
+    # Character gating (#1227): only a language with a gating file.
+    problems += check_gating_across(reports, ctx)
+
+    # Recommendations.
+    for rep in reports:
+        if rep.recs_data is None or rep.recs_lang is None:
+            continue
+        creators, file = _creators_for(reports, rep, rep.recs_lang)
+        by_core = ctx.lang(rep.recs_lang).by_core()
+        for rid, where, rec in rep.recs_data:
+            for cid in rec.get("_creators", []):
+                c = creators.get(cid) if creators is not None else None
+                if c is None:
+                    problems.append(f"{rep.path}: {where}: creator {cid!r} is not in the "
+                                    f"creators file of {rep.recs_lang}")
+                elif isinstance(rec.get("year"), int) and c["born"] is not None \
+                        and rec["year"] < c["born"]:
+                    problems.append(f"{rep.path}: {where}: year {rec['year']} is before "
+                                    f"{cid} was born ({c['born']})")
+            quoted = rec.get("quoted_in")
+            if _is_str(quoted):
+                decks = by_core.get(quoted)
+                if not decks:
+                    problems.append(f"{rep.path}: {where}: quoted_in {quoted!r} is no "
+                                    f"deck of {rep.recs_lang}")
+                elif not any(set(rec.get("_creators", []))
+                             & {i for ids, *_ in o.creator_refs for i in ids}
+                             for o in decks):
+                    problems.append(f"{rep.path}: {where}: quoted_in {quoted!r} has no "
+                                    f"card citing the same creator")
+    return problems
+
+
 def collect(target: Path) -> list[Path]:
     if target.is_file():
         return [target]
@@ -7132,6 +10019,12 @@ def main(argv: list[str]) -> int:
             return 2
         print(next_card_id(argv[2]))
         return 0
+    if len(argv) >= 2 and argv[1] == "--private":
+        # A private language package (#1017): checked on its own, never as
+        # part of decks/.
+        sys.modules.setdefault("validate_decks", sys.modules[__name__])
+        import validate_private
+        return validate_private.main(argv[2:])
     args = argv[1:]
     jobs: int | None = None
     for i, a in enumerate(args):
@@ -7148,6 +10041,9 @@ def main(argv: list[str]) -> int:
                 return 2
             del args[i:i + (1 if "=" in a else 2)]
             break
+    show_audio = "--audio-report" in args
+    show_images = "--image-report" in args
+    args = [a for a in args if a not in ("--audio-report", "--image-report")]
     targets = [Path(a) for a in args] or [Path("decks")]
     paths: list[Path] = []
     for t in targets:
@@ -7164,6 +10060,8 @@ def main(argv: list[str]) -> int:
 
     ids: dict[str, Path] = {}
     for p in paths:
+        if p.parent.name in SHARED_DIRS:
+            continue  # decks/creators/<code>.yaml: one per language, by design
         if p.stem in ids:
             print(f"error: duplicate deck id {p.stem!r}: {ids[p.stem]} and {p}")
             return 1
@@ -7180,9 +10078,15 @@ def main(argv: list[str]) -> int:
               + check_bases_across(reports) + check_phrasebook_across(reports)
               + check_plans_across(reports) + check_regions_across(reports)
               + check_genders_across(reports) + check_media_across(reports)
-              + check_sets_across(reports))
+              + check_sets_across(reports) + check_kinds_across(reports)
+              + check_audio_total(reports))
+    across += check_shared_images_without_file(targets)
+    budget_errors, budget_warnings = check_image_budget(reports)
+    across += budget_errors
     for problem in across:
         print(f"error: {problem}")
+    for warning in budget_warnings:
+        print(f"warning: {warning}")
     warn_base_stems_across(reports)
     warn_forms_across(reports)
     warn_alikes_across(reports)
@@ -7205,6 +10109,20 @@ def main(argv: list[str]) -> int:
         # Infos never change the exit code or the count of valid decks.
         for i in rep.infos:
             print(f"  info    {i}")
+
+    # Informational only: never changes the exit code.
+    for line in script_coverage.report_lines(reports):
+        print(line)
+
+    if show_audio:
+        print()
+        for line in audio_report(reports):
+            print(line)
+
+    if show_images:
+        print()
+        for line in image_report(reports):
+            print(line)
 
     ok = len(reports) - failed
     print(f"\n{ok}/{len(reports)} decks valid"

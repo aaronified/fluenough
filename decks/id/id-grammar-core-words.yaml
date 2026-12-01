@@ -1,0 +1,53 @@
+schema: 1
+id: "id-grammar-core-words"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+
+cards:
+  - id: "id-0700"
+    target: "punya"
+    ipa: "ˈpuɲa"
+    pos: "verb"
+    tags: ["verb", "grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kami punya rumah besar.", ipa: "ˈkami ˈpuɲa ˈrumah bəˈsar", bases: [{ word: "Kami", base: "kami" }, { word: "punya", base: "punya" }, { word: "rumah", base: "rumah" }, { word: "besar", base: "besar" }] }
+      - { target: "Dia punya adik.", ipa: "ˈdia ˈpuɲa ˈadik", bases: [{ word: "Dia", base: "dia" }, { word: "punya", base: "punya" }, { word: "adik", base: "adik" }] }
+  - id: "id-0701"
+    target: "ada"
+    ipa: "ˈada"
+    pos: "verb"
+    tags: ["verb", "grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ada anak di rumah.", ipa: "ˈada ˈanak di ˈrumah", bases: [{ word: "Ada", base: "ada" }, { word: "anak", base: "anak" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Ibu ada di rumah.", ipa: "ˈibu ˈada di ˈrumah", bases: [{ word: "Ibu", base: "ibu" }, { word: "ada", base: "ada" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-0702"
+    target: "adalah"
+    ipa: "ˈadalah"
+    pos: "verb"
+    tags: ["verb", "grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini adalah rumah kami.", ipa: "ˈini ˈadalah ˈrumah ˈkami", bases: [{ word: "Ini", base: "ini" }, { word: "adalah", base: "adalah" }, { word: "rumah", base: "rumah" }, { word: "kami", base: "kami" }] }
+      - { target: "Dia adalah ibu saya.", ipa: "ˈdia ˈadalah ˈibu ˈsaja", bases: [{ word: "Dia", base: "dia" }, { word: "adalah", base: "adalah" }, { word: "ibu", base: "ibu" }, { word: "saya", base: "saya" }] }
+  - id: "id-0703"
+    target: "yang"
+    ipa: "jaŋ"
+    pos: "particle"
+    tags: ["particle", "grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya mau yang kecil.", ipa: "ˈsaja ˈmau jaŋ kəˈtʃil", bases: [{ word: "Saya", base: "saya" }, { word: "mau", base: "mau" }, { word: "yang", base: "yang" }, { word: "kecil", base: "kecil" }] }
+      - { target: "Anak yang kecil itu adik saya.", ipa: "ˈanak jaŋ kəˈtʃil ˈitu ˈadik ˈsaja", bases: [{ word: "Anak", base: "anak" }, { word: "yang", base: "yang" }, { word: "kecil", base: "kecil" }, { word: "itu", base: "itu" }, { word: "adik", base: "adik" }, { word: "saya", base: "saya" }] }

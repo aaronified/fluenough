@@ -1,0 +1,136 @@
+schema: 1
+id: "id-questions"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1300"
+    target: "siapa"
+    ipa: "siˈapa"
+    pos: "pronoun"
+    tags: ["pronoun", "questions"]
+    bases: "self"
+    examples:
+      - { target: "Siapa dia?", ipa: "siˈapa ˈdia", bases: [{ word: "Siapa", base: "siapa" }, { word: "dia", base: "dia" }] }
+      - { target: "Siapa ibu kamu?", ipa: "siˈapa ˈibu ˈkamu", bases: [{ word: "Siapa", base: "siapa" }, { word: "ibu", base: "ibu" }, { word: "kamu", base: "kamu" }] }
+  - id: "id-1301"
+    target: "mana"
+    ipa: "ˈmana"
+    pos: "pronoun"
+    tags: ["pronoun", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Di mana toilet?", ipa: "di ˈmana ˈtoilɛt", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "toilet", base: "toilet" }] }
+      - { target: "Rumah kamu di mana?", ipa: "ˈrumah ˈkamu di ˈmana", bases: [{ word: "Rumah", base: "rumah" }, { word: "kamu", base: "kamu" }, { word: "di", base: "di" }, { word: "mana", base: "mana" }] }
+  - id: "id-1302"
+    target: "kapan"
+    ipa: "ˈkapan"
+    pos: "pronoun"
+    tags: ["pronoun", "questions"]
+    bases: "self"
+    examples:
+      - { target: "Kapan kamu makan?", ipa: "ˈkapan ˈkamu ˈmakan", bases: [{ word: "Kapan", base: "kapan" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }] }
+      - { target: "Kapan dia makan?", ipa: "ˈkapan ˈdia ˈmakan", bases: [{ word: "Kapan", base: "kapan" }, { word: "dia", base: "dia" }, { word: "makan", base: "makan" }] }
+  - id: "id-1303"
+    target: "bila"
+    ipa: "ˈbila"
+    pos: "pronoun"
+    tags: ["pronoun", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Bila ibu makan?", ipa: "ˈbila ˈibu ˈmakan", bases: [{ word: "Bila", base: "bila" }, { word: "ibu", base: "ibu" }, { word: "makan", base: "makan" }] }
+      - { target: "Bila kamu makan?", ipa: "ˈbila ˈkamu ˈmakan", bases: [{ word: "Bila", base: "bila" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }] }
+  - id: "id-1304"
+    target: "mengapa"
+    ipa: "məˈŋapa"
+    pos: "pronoun"
+    tags: ["pronoun", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Mengapa kamu tidak makan?", ipa: "məˈŋapa ˈkamu ˈtidak ˈmakan", bases: [{ word: "Mengapa", base: "mengapa" }, { word: "kamu", base: "kamu" }, { word: "tidak", base: "tidak" }, { word: "makan", base: "makan" }] }
+      - { target: "Mengapa ibu tidak makan?", ipa: "məˈŋapa ˈibu ˈtidak ˈmakan", bases: [{ word: "Mengapa", base: "mengapa" }, { word: "ibu", base: "ibu" }, { word: "tidak", base: "tidak" }, { word: "makan", base: "makan" }] }
+  - id: "id-1305"
+    target: "kenapa"
+    ipa: "kəˈnapa"
+    pos: "pronoun"
+    tags: ["pronoun", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kenapa kamu bicara bahasa Inggris?", ipa: "kəˈnapa ˈkamu biˈtʃara baˈhasa ˈiŋɡris", bases: [{ word: "Kenapa", base: "kenapa" }, { word: "kamu", base: "kamu" }, { word: "bicara", base: "bicara" }, { word: "bahasa", base: "bahasa" }, { word: "Inggris", base: "inggris" }] }
+      - { target: "Kenapa tidak?", ipa: "kəˈnapa ˈtidak", bases: [{ word: "Kenapa", base: "kenapa" }, { word: "tidak", base: "tidak" }] }
+  - id: "id-1306"
+    target: "berapa"
+    ipa: "bəˈrapa"
+    pos: "other"
+    tags: ["other", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Harganya berapa?", ipa: "ˈharɡaɲa bəˈrapa", bases: [{ word: "Harganya", base: "harga" }, { word: "berapa", base: "berapa" }] }
+      - { target: "Anak kamu berapa?", ipa: "ˈanak ˈkamu bəˈrapa", bases: [{ word: "Anak", base: "anak" }, { word: "kamu", base: "kamu" }, { word: "berapa", base: "berapa" }] }
+  - id: "id-1307"
+    target: "bagaimana"
+    ipa: "baɡaiˈmana"
+    pos: "adv"
+    tags: ["adv", "questions"]
+    bases: "self"
+    examples:
+      - { target: "Bagaimana kabar kamu?", ipa: "baɡaiˈmana ˈkabar ˈkamu", bases: [{ word: "Bagaimana", base: "bagaimana" }, { word: "kabar", base: "kabar" }, { word: "kamu", base: "kamu" }] }
+      - { target: "Bagaimana kabar ibu?", ipa: "baɡaiˈmana ˈkabar ˈibu", bases: [{ word: "Bagaimana", base: "bagaimana" }, { word: "kabar", base: "kabar" }, { word: "ibu", base: "ibu" }] }
+  - id: "id-1308"
+    target: "apakah"
+    ipa: "ˈapakah"
+    pos: "particle"
+    tags: ["particle", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Apakah kamu makan?", ipa: "ˈapakah ˈkamu ˈmakan", bases: [{ word: "Apakah", base: "apakah" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }] }
+      - { target: "Apakah ini rumah kamu?", ipa: "ˈapakah ˈini ˈrumah ˈkamu", bases: [{ word: "Apakah", base: "apakah" }, { word: "ini", base: "ini" }, { word: "rumah", base: "rumah" }, { word: "kamu", base: "kamu" }] }
+  - id: "id-1309"
+    target: "gimana"
+    ipa: "ɡiˈmana"
+    pos: "adv"
+    tags: ["adv", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gimana kabar ibu?", ipa: "ɡiˈmana ˈkabar ˈibu", bases: [{ word: "Gimana", base: "gimana" }, { word: "kabar", base: "kabar" }, { word: "ibu", base: "ibu" }] }
+      - { target: "Gimana dia?", ipa: "ɡiˈmana ˈdia", bases: [{ word: "Gimana", base: "gimana" }, { word: "dia", base: "dia" }] }
+  - id: "id-1310"
+    target: "kok"
+    ipa: "kok"
+    pos: "particle"
+    tags: ["particle", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kok kamu tidak makan?", ipa: "kok ˈkamu ˈtidak ˈmakan", bases: [{ word: "Kok", base: "kok" }, { word: "kamu", base: "kamu" }, { word: "tidak", base: "tidak" }, { word: "makan", base: "makan" }] }
+      - { target: "Kok dia tidak datang?", ipa: "kok ˈdia ˈtidak ˈdataŋ", bases: [{ word: "Kok", base: "kok" }, { word: "dia", base: "dia" }, { word: "tidak", base: "tidak" }, { word: "datang", base: "datang" }] }
+  - id: "id-1311"
+    target: "seberapa"
+    ipa: "səbəˈrapa"
+    pos: "adv"
+    tags: ["adv", "questions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Seberapa besar rumah kamu?", ipa: "səbəˈrapa bəˈsar ˈrumah ˈkamu", bases: [{ word: "Seberapa", base: "seberapa" }, { word: "besar", base: "besar" }, { word: "rumah", base: "rumah" }, { word: "kamu", base: "kamu" }] }
+      - { target: "Seberapa sering kamu makan di sini?", ipa: "səbəˈrapa səˈriŋ ˈkamu ˈmakan di ˈsini", bases: [{ word: "Seberapa", base: "seberapa" }, { word: "sering", base: "sering" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }

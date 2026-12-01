@@ -1,0 +1,225 @@
+schema: 1
+id: "id-en-directions"
+kind: "layer"
+core: "id-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Directions"
+description: "Words for directions, A1 level. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+
+cards:
+  "id-2490":
+    native: "right"
+    notes:
+      "n1": "Kanan is right as a direction; it also means the political right."
+    examples:
+      "Rumah itu di kanan.":
+        native: "That house is on the right."
+        bases:
+          "Rumah": "house"
+          "itu": "that"
+          "di": "at; in; on"
+          "kanan": "right"
+      "Dia di kanan saya.":
+        native: "He is on my right."
+        bases:
+          "Dia": "he or she"
+          "di": "at; in; on"
+          "kanan": "right"
+          "saya": "I"
+  "id-2491":
+    native: "left"
+    notes:
+      "n1": "Kiri is left as a direction; it also means left-wing."
+    examples:
+      "Rumah saya di kiri.":
+        native: "My house is on the left."
+        bases:
+          "Rumah": "house"
+          "saya": "I"
+          "di": "at; in; on"
+          "kiri": "left"
+      "Dia di kiri saya.":
+        native: "She is on my left."
+        bases:
+          "Dia": "he or she"
+          "di": "at; in; on"
+          "kiri": "left"
+          "saya": "I"
+  "id-2492":
+    native: "straight"
+    notes:
+      "n1": "Lurus is straight. Lurus saja, just straight, is how you tell someone to keep going straight ahead."
+    examples:
+      "Jalan ini lurus.":
+        native: "This road is straight."
+        bases: { "Jalan": "road", "ini": "this", "lurus": "straight" }
+      "Jalan ini tidak lurus.":
+        native: "This road is not straight."
+        bases: { "Jalan": "road", "ini": "this", "tidak": "no", "lurus": "straight" }
+  "id-2493":
+    native: "turn"
+    notes:
+      "n1": "The e in belok is a full vowel, not a schwa."
+    examples:
+      "Belok di sini.":
+        native: "Turn here."
+        bases:
+          "Belok": "to turn"
+          "di": "at; in; on"
+          "sini": "here"
+      "Dia belok di sana.":
+        native: "He turns over there."
+        bases:
+          "Dia": "he or she"
+          "belok": "to turn"
+          "di": "at; in; on"
+          "sana": "there"
+  "id-2494":
+    native: "north"
+    examples:
+      "Rumah saya di utara.":
+        native: "My house is in the north."
+        bases:
+          "Rumah": "house"
+          "saya": "I"
+          "di": "at; in; on"
+          "utara": "north"
+      "Ini di utara.":
+        native: "This is in the north."
+        bases:
+          "Ini": "this"
+          "di": "at; in; on"
+          "utara": "north"
+  "id-2495":
+    native: "south"
+    notes:
+      "n1": "The e in selatan is a schwa, the vowel of 'about'."
+    examples:
+      "Rumah saya di selatan.":
+        native: "My house is in the south."
+        bases:
+          "Rumah": "house"
+          "saya": "I"
+          "di": "at; in; on"
+          "selatan": "south"
+      "Ini di selatan.":
+        native: "This is in the south."
+        bases:
+          "Ini": "this"
+          "di": "at; in; on"
+          "selatan": "south"
+  "id-2496":
+    native: "east"
+    examples:
+      "Rumah saya di timur.":
+        native: "My house is in the east."
+        bases:
+          "Rumah": "house"
+          "saya": "I"
+          "di": "at; in; on"
+          "timur": "east"
+      "Ini di timur.":
+        native: "This is in the east."
+        bases:
+          "Ini": "this"
+          "di": "at; in; on"
+          "timur": "east"
+  "id-2497":
+    native: "west"
+    examples:
+      "Rumah saya di barat.":
+        native: "My house is in the west."
+        bases:
+          "Rumah": "house"
+          "saya": "I"
+          "di": "at; in; on"
+          "barat": "west"
+      "Ini di barat.":
+        native: "This is in the west."
+        bases:
+          "Ini": "this"
+          "di": "at; in; on"
+          "barat": "west"
+  "id-2498":
+    native: "road; street"
+    notes:
+      "n1": "Jalan is a road or street. In speech it can also be a short form of berjalan, to walk."
+    examples:
+      "Ini jalan.":
+        native: "This is a road."
+        bases:
+          "Ini": "this"
+          "jalan": "road"
+      "Di mana jalan ini?":
+        native: "Where is this road?"
+        bases:
+          "Di": "at; in; on"
+          "mana": "where"
+          "jalan": "road"
+          "ini": "this"
+  "id-2499":
+    native: "direction"
+    examples:
+      "Arah itu di sana.":
+        native: "That direction is over there."
+        bases:
+          "Arah": "direction"
+          "itu": "that"
+          "di": "at; in; on"
+          "sana": "there"
+      "Ini arah.":
+        native: "This is a direction."
+        bases:
+          "Ini": "this"
+          "arah": "direction"
+  "id-2500":
+    native: "corner"
+    examples:
+      "Sudut itu di sini.":
+        native: "That corner is here."
+        bases:
+          "Sudut": "corner"
+          "itu": "that"
+          "di": "at; in; on"
+          "sini": "here"
+      "Ini sudut.":
+        native: "This is a corner."
+        bases:
+          "Ini": "this"
+          "sudut": "corner"
+  "id-2501":
+    native: "the other side; opposite"
+    notes:
+      "n1": "The e in seberang is a schwa, the vowel of 'about'."
+    examples:
+      "Rumah itu di seberang.":
+        native: "That house is across the way."
+        bases:
+          "Rumah": "house"
+          "itu": "that"
+          "di": "at; in; on"
+          "seberang": "the other side"
+      "Toko itu di seberang jalan.":
+        native: "That shop is across the road."
+        bases: { "Toko": "shop", "itu": "that", "di": "at", "seberang": "the other side", "jalan": "road" }
+  "id-2502":
+    native: "through; past"
+    notes:
+      "n1": "As a verb lewat means to pass. The e in lewat is a full vowel, not a schwa."
+    examples:
+      "Saya lewat di sini.":
+        native: "I pass through here."
+        bases:
+          "Saya": "I"
+          "lewat": "through"
+          "di": "at; in; on"
+          "sini": "here"
+      "Dia lewat di sana.":
+        native: "He passes through over there."
+        bases:
+          "Dia": "he or she"
+          "lewat": "through"
+          "di": "at; in; on"
+          "sana": "there"

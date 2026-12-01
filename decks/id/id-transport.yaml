@@ -1,0 +1,99 @@
+schema: 1
+id: "id-transport"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2560"
+    target: "mobil"
+    ipa: "ˈmobil"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    bases: "self"
+    examples:
+      - { target: "Ini mobil.", ipa: "ˈini ˈmobil", bases: [{ word: "Ini", base: "ini" }, { word: "mobil", base: "mobil" }] }
+      - { target: "Saya punya mobil.", ipa: "ˈsaja ˈpuɲa ˈmobil", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "mobil", base: "mobil" }] }
+  - id: "id-2561"
+    target: "bus"
+    ipa: "bus"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    bases: "self"
+    examples:
+      - { target: "Ini bus.", ipa: "ˈini bus", bases: [{ word: "Ini", base: "ini" }, { word: "bus", base: "bus" }] }
+      - { target: "Saya di bus.", ipa: "ˈsaja di bus", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "bus", base: "bus" }] }
+  - id: "id-2562"
+    target: "kereta"
+    ipa: "kəˈrɛta"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kereta.", ipa: "ˈini kəˈrɛta", bases: [{ word: "Ini", base: "ini" }, { word: "kereta", base: "kereta" }] }
+      - { target: "Saya di kereta.", ipa: "ˈsaja di kəˈrɛta", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kereta", base: "kereta" }] }
+  - id: "id-2563"
+    target: "pesawat"
+    ipa: "pəˈsawat"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini pesawat.", ipa: "ˈini pəˈsawat", bases: [{ word: "Ini", base: "ini" }, { word: "pesawat", base: "pesawat" }] }
+      - { target: "Saya di pesawat.", ipa: "ˈsaja di pəˈsawat", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "pesawat", base: "pesawat" }] }
+  - id: "id-2564"
+    target: "kapal"
+    ipa: "ˈkapal"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    bases: "self"
+    examples:
+      - { target: "Ini kapal.", ipa: "ˈini ˈkapal", bases: [{ word: "Ini", base: "ini" }, { word: "kapal", base: "kapal" }] }
+      - { target: "Kapal itu besar.", ipa: "ˈkapal ˈitu bəˈsar", bases: [{ word: "Kapal", base: "kapal" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2565"
+    target: "sepeda"
+    ipa: "səˈpɛda"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    bases: "self"
+    examples:
+      - { target: "Ini sepeda.", ipa: "ˈini səˈpɛda", bases: [{ word: "Ini", base: "ini" }, { word: "sepeda", base: "sepeda" }] }
+      - { target: "Saya punya sepeda.", ipa: "ˈsaja ˈpuɲa səˈpɛda", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sepeda", base: "sepeda" }] }
+  - id: "id-2566"
+    target: "becak"
+    ipa: "ˈbɛtʃak"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini becak.", ipa: "ˈini ˈbɛtʃak", bases: [{ word: "Ini", base: "ini" }, { word: "becak", base: "becak" }] }
+      - { target: "Saya di becak.", ipa: "ˈsaja di ˈbɛtʃak", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "becak", base: "becak" }] }
+  - id: "id-2567"
+    target: "taksi"
+    ipa: "ˈtaksi"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    bases: "self"
+    examples:
+      - { target: "Ini taksi.", ipa: "ˈini ˈtaksi", bases: [{ word: "Ini", base: "ini" }, { word: "taksi", base: "taksi" }] }
+      - { target: "Saya di taksi.", ipa: "ˈsaja di ˈtaksi", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "taksi", base: "taksi" }] }
+  - id: "id-2568"
+    target: "perahu"
+    ipa: "pəˈrahu"
+    pos: "noun"
+    tags: ["noun", "transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini perahu.", ipa: "ˈini pəˈrahu", bases: [{ word: "Ini", base: "ini" }, { word: "perahu", base: "perahu" }] }
+      - { target: "Perahu itu kecil.", ipa: "pəˈrahu ˈitu kəˈtʃil", bases: [{ word: "Perahu", base: "perahu" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }

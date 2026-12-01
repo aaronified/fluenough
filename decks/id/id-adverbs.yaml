@@ -1,0 +1,552 @@
+schema: 1
+id: "id-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1720"
+    target: "masih"
+    ipa: "ˈmasih"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya masih makan.", ipa: "ˈsaja ˈmasih ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "masih", base: "masih" }, { word: "makan", base: "makan" }] }
+      - { target: "Dia masih di sana.", ipa: "ˈdia ˈmasih di ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "masih", base: "masih" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+  - id: "id-1721"
+    target: "juga"
+    ipa: "ˈdʒuɡa"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya juga makan.", ipa: "ˈsaja ˈdʒuɡa ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "juga", base: "juga" }, { word: "makan", base: "makan" }] }
+      - { target: "Ibu juga tahu.", ipa: "ˈibu ˈdʒuɡa ˈtahu", bases: [{ word: "Ibu", base: "ibu" }, { word: "juga", base: "juga" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1722"
+    target: "sangat"
+    ipa: "ˈsaŋat"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Makanannya sangat enak.", ipa: "maˈkananɲa ˈsaŋat ˈɛnak", bases: [{ word: "Makanannya", base: "makanan" }, { word: "sangat", base: "sangat" }, { word: "enak", base: "enak" }] }
+      - { target: "Rumah ini sangat besar.", ipa: "ˈrumah ˈini ˈsaŋat bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "sangat", base: "sangat" }, { word: "besar", base: "besar" }] }
+  - id: "id-1723"
+    target: "sekali"
+    ipa: "səˈkali"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Makanannya enak sekali.", ipa: "maˈkananɲa ˈɛnak səˈkali", bases: [{ word: "Makanannya", base: "makanan" }, { word: "enak", base: "enak" }, { word: "sekali", base: "sekali" }] }
+      - { target: "Rumah ini besar sekali.", ipa: "ˈrumah ˈini bəˈsar səˈkali", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "besar", base: "besar" }, { word: "sekali", base: "sekali" }] }
+  - id: "id-1724"
+    target: "agak"
+    ipa: "ˈaɡak"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini agak kecil.", ipa: "ˈrumah ˈini ˈaɡak kəˈtʃil", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "agak", base: "agak" }, { word: "kecil", base: "kecil" }] }
+      - { target: "Makanan ini agak enak.", ipa: "maˈkanan ˈini ˈaɡak ˈɛnak", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "agak", base: "agak" }, { word: "enak", base: "enak" }] }
+  - id: "id-1725"
+    target: "cukup"
+    ipa: "ˈtʃukup"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Cukup, terima kasih.", ipa: "ˈtʃukup təˈrima ˈkasih", bases: [{ word: "Cukup", base: "cukup" }, { word: "terima", base: "terima" }, { word: "kasih", base: "kasih" }] }
+      - { target: "Air ini cukup.", ipa: "ˈair ˈini ˈtʃukup", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "cukup", base: "cukup" }] }
+  - id: "id-1726"
+    target: "lagi"
+    ipa: "ˈlaɡi"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Tolong air lagi.", ipa: "ˈtɔlɔŋ ˈair ˈlaɡi", bases: [{ word: "Tolong", base: "tolong" }, { word: "air", base: "air" }, { word: "lagi", base: "lagi" }] }
+      - { target: "Saya makan lagi.", ipa: "ˈsaja ˈmakan ˈlaɡi", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "lagi", base: "lagi" }] }
+  - id: "id-1727"
+    target: "hanya"
+    ipa: "ˈhaɲa"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya hanya minum air.", ipa: "ˈsaja ˈhaɲa ˈminum ˈair", bases: [{ word: "Saya", base: "saya" }, { word: "hanya", base: "hanya" }, { word: "minum", base: "minum" }, { word: "air", base: "air" }] }
+      - { target: "Dia hanya tahu nama saya.", ipa: "ˈdia ˈhaɲa ˈtahu ˈnama ˈsaja", bases: [{ word: "Dia", base: "dia" }, { word: "hanya", base: "hanya" }, { word: "tahu", base: "tahu" }, { word: "nama", base: "nama" }, { word: "saya", base: "saya" }] }
+  - id: "id-1728"
+    target: "saja"
+    ipa: "ˈsadʒa"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Air saja, tolong.", ipa: "ˈair ˈsadʒa ˈtɔlɔŋ", bases: [{ word: "Air", base: "air" }, { word: "saja", base: "saja" }, { word: "tolong", base: "tolong" }] }
+      - { target: "Ibu saja.", ipa: "ˈibu ˈsadʒa", bases: [{ word: "Ibu", base: "ibu" }, { word: "saja", base: "saja" }] }
+  - id: "id-1729"
+    target: "sering"
+    ipa: "səˈriŋ"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya sering makan di rumah.", ipa: "ˈsaja səˈriŋ ˈmakan di ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "sering", base: "sering" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Dia sering tidur di sana.", ipa: "ˈdia səˈriŋ ˈtidur di ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "sering", base: "sering" }, { word: "tidur", base: "tidur" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+  - id: "id-1730"
+    target: "selalu"
+    ipa: "səˈlalu"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Ibu selalu makan di rumah.", ipa: "ˈibu səˈlalu ˈmakan di ˈrumah", bases: [{ word: "Ibu", base: "ibu" }, { word: "selalu", base: "selalu" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya selalu tahu.", ipa: "ˈsaja səˈlalu ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "selalu", base: "selalu" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1731"
+    target: "jarang"
+    ipa: "ˈdʒaraŋ"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya jarang makan di sana.", ipa: "ˈsaja ˈdʒaraŋ ˈmakan di ˈsana", bases: [{ word: "Saya", base: "saya" }, { word: "jarang", base: "jarang" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+      - { target: "Dia jarang tidur.", ipa: "ˈdia ˈdʒaraŋ ˈtidur", bases: [{ word: "Dia", base: "dia" }, { word: "jarang", base: "jarang" }, { word: "tidur", base: "tidur" }] }
+  - id: "id-1732"
+    target: "bukan"
+    ipa: "ˈbukan"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini bukan rumah saya.", ipa: "ˈini ˈbukan ˈrumah ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "bukan", base: "bukan" }, { word: "rumah", base: "rumah" }, { word: "saya", base: "saya" }] }
+      - { target: "Saya bukan ayah.", ipa: "ˈsaja ˈbukan ˈajah", bases: [{ word: "Saya", base: "saya" }, { word: "bukan", base: "bukan" }, { word: "ayah", base: "ayah" }] }
+  - id: "id-1733"
+    target: "tak"
+    ipa: "tak"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tak tahu.", ipa: "ˈsaja tak ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "tak", base: "tak" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Saya tak mau.", ipa: "ˈsaja tak ˈmau", bases: [{ word: "Saya", base: "saya" }, { word: "tak", base: "tak" }, { word: "mau", base: "mau" }] }
+  - id: "id-1734"
+    target: "memang"
+    ipa: "ˈmemaŋ"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Memang enak.", ipa: "ˈmemaŋ ˈɛnak", bases: [{ word: "Memang", base: "memang" }, { word: "enak", base: "enak" }] }
+      - { target: "Ini memang rumah saya.", ipa: "ˈini ˈmemaŋ ˈrumah ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "memang", base: "memang" }, { word: "rumah", base: "rumah" }, { word: "saya", base: "saya" }] }
+  - id: "id-1735"
+    target: "pasti"
+    ipa: "ˈpasti"
+    pos: "adj"
+    tags: ["adj", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya pasti.", ipa: "ˈsaja ˈpasti", bases: [{ word: "Saya", base: "saya" }, { word: "pasti", base: "pasti" }] }
+      - { target: "Dia pasti tahu.", ipa: "ˈdia ˈpasti ˈtahu", bases: [{ word: "Dia", base: "dia" }, { word: "pasti", base: "pasti" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1736"
+    target: "mungkin"
+    ipa: "ˈmuŋkin"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Mungkin dia tahu.", ipa: "ˈmuŋkin ˈdia ˈtahu", bases: [{ word: "Mungkin", base: "mungkin" }, { word: "dia", base: "dia" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Mungkin ibu makan.", ipa: "ˈmuŋkin ˈibu ˈmakan", bases: [{ word: "Mungkin", base: "mungkin" }, { word: "ibu", base: "ibu" }, { word: "makan", base: "makan" }] }
+  - id: "id-1737"
+    target: "bersama"
+    ipa: "bərˈsama"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kami makan bersama.", ipa: "ˈkami ˈmakan bərˈsama", bases: [{ word: "Kami", base: "kami" }, { word: "makan", base: "makan" }, { word: "bersama", base: "bersama" }] }
+      - { target: "Saya makan bersama ayah.", ipa: "ˈsaja ˈmakan bərˈsama ˈajah", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "bersama", base: "bersama" }, { word: "ayah", base: "ayah" }] }
+  - id: "id-1738"
+    target: "hampir"
+    ipa: "ˈhampir"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini hampir penuh.", ipa: "ɡəˈlas ˈini ˈhampir pəˈnuh", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "hampir", base: "hampir" }, { word: "penuh", base: "penuh" }] }
+      - { target: "Dia hampir pulang.", ipa: "ˈdia ˈhampir ˈpulaŋ", bases: [{ word: "Dia", base: "dia" }, { word: "hampir", base: "hampir" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1739"
+    target: "langsung"
+    ipa: "ˈlaŋsuŋ"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Pergi langsung ke rumah.", ipa: "pərˈɡi ˈlaŋsuŋ kə ˈrumah", bases: [{ word: "Pergi", base: "pergi" }, { word: "langsung", base: "langsung" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya langsung makan.", ipa: "ˈsaja ˈlaŋsuŋ ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "langsung", base: "langsung" }, { word: "makan", base: "makan" }] }
+  - id: "id-1740"
+    target: "lebih"
+    ipa: "ləˈbih"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah ini lebih besar.", ipa: "ˈrumah ˈini ləˈbih bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "lebih", base: "lebih" }, { word: "besar", base: "besar" }] }
+      - { target: "Air ini lebih enak.", ipa: "ˈair ˈini ləˈbih ˈɛnak", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "lebih", base: "lebih" }, { word: "enak", base: "enak" }] }
+  - id: "id-1741"
+    target: "paling"
+    ipa: "ˈpaliŋ"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah ini paling besar.", ipa: "ˈrumah ˈini ˈpaliŋ bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "paling", base: "paling" }, { word: "besar", base: "besar" }] }
+      - { target: "Ini paling enak.", ipa: "ˈini ˈpaliŋ ˈɛnak", bases: [{ word: "Ini", base: "ini" }, { word: "paling", base: "paling" }, { word: "enak", base: "enak" }] }
+  - id: "id-1742"
+    target: "segera"
+    ipa: "səɡəˈra"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya segera pulang.", ipa: "ˈsaja səɡəˈra ˈpulaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "segera", base: "segera" }, { word: "pulang", base: "pulang" }] }
+      - { target: "Segera makan.", ipa: "səɡəˈra ˈmakan", bases: [{ word: "Segera", base: "segera" }, { word: "makan", base: "makan" }] }
+  - id: "id-1743"
+    target: "kembali"
+    ipa: "kəmˈbali"
+    pos: "verb"
+    tags: ["verb", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya kembali ke rumah.", ipa: "ˈsaja kəmˈbali kə ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "kembali", base: "kembali" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Dia kembali makan.", ipa: "ˈdia kəmˈbali ˈmakan", bases: [{ word: "Dia", base: "dia" }, { word: "kembali", base: "kembali" }, { word: "makan", base: "makan" }] }
+  - id: "id-1744"
+    target: "begitu"
+    ipa: "bəˈɡitu"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Begitu ya?", ipa: "bəˈɡitu ja", bases: [{ word: "Begitu", base: "begitu" }, { word: "ya", base: "ya" }] }
+      - { target: "Rumah itu begitu besar.", ipa: "ˈrumah ˈitu bəˈɡitu bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "begitu", base: "begitu" }, { word: "besar", base: "besar" }] }
+  - id: "id-1745"
+    target: "kurang"
+    ipa: "ˈkuraŋ"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Makanan ini kurang enak.", ipa: "maˈkanan ˈini ˈkuraŋ ˈɛnak", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "kurang", base: "kurang" }, { word: "enak", base: "enak" }] }
+      - { target: "Rumah ini kurang besar.", ipa: "ˈrumah ˈini ˈkuraŋ bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "kurang", base: "kurang" }, { word: "besar", base: "besar" }] }
+  - id: "id-1746"
+    target: "pun"
+    ipa: "pun"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya pun tahu.", ipa: "ˈsaja pun ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "pun", base: "pun" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Ibu pun makan.", ipa: "ˈibu pun ˈmakan", bases: [{ word: "Ibu", base: "ibu" }, { word: "pun", base: "pun" }, { word: "makan", base: "makan" }] }
+  - id: "id-1747"
+    target: "dong"
+    ipa: "dɔŋ"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Makan dong.", ipa: "ˈmakan dɔŋ", bases: [{ word: "Makan", base: "makan" }, { word: "dong", base: "dong" }] }
+      - { target: "Bicara dong, kamu.", ipa: "biˈtʃara dɔŋ ˈkamu", bases: [{ word: "Bicara", base: "bicara" }, { word: "dong", base: "dong" }, { word: "kamu", base: "kamu" }] }
+  - id: "id-1748"
+    target: "sekitar"
+    ipa: "səˈkitar"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia tinggal di sekitar sana.", ipa: "ˈdia ˈtiŋɡal di səˈkitar ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sekitar", base: "sekitar" }, { word: "sana", base: "sana" }] }
+      - { target: "Harganya sekitar dua ribu.", ipa: "ˈharɡaɲa səˈkitar ˈdua ˈribu", bases: [{ word: "Harganya", base: "harga" }, { word: "sekitar", base: "sekitar" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }] }
+  - id: "id-1749"
+    target: "pelan"
+    ipa: "pəˈlan"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong bicara pelan.", ipa: "ˈtɔlɔŋ biˈtʃara pəˈlan", bases: [{ word: "Tolong", base: "tolong" }, { word: "bicara", base: "bicara" }, { word: "pelan", base: "pelan" }] }
+      - { target: "Dia makan pelan.", ipa: "ˈdia ˈmakan pəˈlan", bases: [{ word: "Dia", base: "dia" }, { word: "makan", base: "makan" }, { word: "pelan", base: "pelan" }] }
+  - id: "id-1750"
+    target: "bahkan"
+    ipa: "ˈbahkan"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Bahkan ibu tahu.", ipa: "ˈbahkan ˈibu ˈtahu", bases: [{ word: "Bahkan", base: "bahkan" }, { word: "ibu", base: "ibu" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Bahkan dia tidak tahu.", ipa: "ˈbahkan ˈdia ˈtidak ˈtahu", bases: [{ word: "Bahkan", base: "bahkan" }, { word: "dia", base: "dia" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1751"
+    target: "malah"
+    ipa: "ˈmalah"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia malah makan.", ipa: "ˈdia ˈmalah ˈmakan", bases: [{ word: "Dia", base: "dia" }, { word: "malah", base: "malah" }, { word: "makan", base: "makan" }] }
+      - { target: "Saya malah tidur.", ipa: "ˈsaja ˈmalah ˈtidur", bases: [{ word: "Saya", base: "saya" }, { word: "malah", base: "malah" }, { word: "tidur", base: "tidur" }] }
+  - id: "id-1752"
+    target: "cuma"
+    ipa: "ˈtʃuma"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Cuma air.", ipa: "ˈtʃuma ˈair", bases: [{ word: "Cuma", base: "cuma" }, { word: "air", base: "air" }] }
+      - { target: "Saya cuma tahu nama.", ipa: "ˈsaja ˈtʃuma ˈtahu ˈnama", bases: [{ word: "Saya", base: "saya" }, { word: "cuma", base: "cuma" }, { word: "tahu", base: "tahu" }, { word: "nama", base: "nama" }] }
+  - id: "id-1753"
+    target: "sekadar"
+    ipa: "səˈkadar"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Sekadar air, tolong.", ipa: "səˈkadar ˈair ˈtɔlɔŋ", bases: [{ word: "Sekadar", base: "sekadar" }, { word: "air", base: "air" }, { word: "tolong", base: "tolong" }] }
+      - { target: "Saya sekadar makan.", ipa: "ˈsaja səˈkadar ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "sekadar", base: "sekadar" }, { word: "makan", base: "makan" }] }
+  - id: "id-1754"
+    target: "telah"
+    ipa: "təˈlah"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia telah makan.", ipa: "ˈdia təˈlah ˈmakan", bases: [{ word: "Dia", base: "dia" }, { word: "telah", base: "telah" }, { word: "makan", base: "makan" }] }
+      - { target: "Ibu telah pulang.", ipa: "ˈibu təˈlah ˈpulaŋ", bases: [{ word: "Ibu", base: "ibu" }, { word: "telah", base: "telah" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1755"
+    target: "semakin"
+    ipa: "səˈmakin"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini semakin besar.", ipa: "ˈrumah ˈini səˈmakin bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "semakin", base: "semakin" }, { word: "besar", base: "besar" }] }
+      - { target: "Saya semakin tahu.", ipa: "ˈsaja səˈmakin ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "semakin", base: "semakin" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1756"
+    target: "terlalu"
+    ipa: "tərˈlalu"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini terlalu besar.", ipa: "ˈrumah ˈini tərˈlalu bəˈsar", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "terlalu", base: "terlalu" }, { word: "besar", base: "besar" }] }
+      - { target: "Makanan ini terlalu enak.", ipa: "maˈkanan ˈini tərˈlalu ˈɛnak", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "terlalu", base: "terlalu" }, { word: "enak", base: "enak" }] }
+  - id: "id-1757"
+    target: "sungguh"
+    ipa: "ˈsuŋɡuh"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Sungguh enak.", ipa: "ˈsuŋɡuh ˈɛnak", bases: [{ word: "Sungguh", base: "sungguh" }, { word: "enak", base: "enak" }] }
+      - { target: "Sungguh besar rumah ini.", ipa: "ˈsuŋɡuh bəˈsar ˈrumah ˈini", bases: [{ word: "Sungguh", base: "sungguh" }, { word: "besar", base: "besar" }, { word: "rumah", base: "rumah" }, { word: "ini", base: "ini" }] }
+  - id: "id-1758"
+    target: "jangan"
+    ipa: "ˈdʒaŋan"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Jangan makan.", ipa: "ˈdʒaŋan ˈmakan", bases: [{ word: "Jangan", base: "jangan" }, { word: "makan", base: "makan" }] }
+      - { target: "Jangan bicara pelan.", ipa: "ˈdʒaŋan biˈtʃara pəˈlan", bases: [{ word: "Jangan", base: "jangan" }, { word: "bicara", base: "bicara" }, { word: "pelan", base: "pelan" }] }
+  - id: "id-1759"
+    target: "ayo"
+    ipa: "ˈajo"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Ayo makan!", ipa: "ˈajo ˈmakan", bases: [{ word: "Ayo", base: "ayo" }, { word: "makan", base: "makan" }] }
+      - { target: "Ayo pulang.", ipa: "ˈajo ˈpulaŋ", bases: [{ word: "Ayo", base: "ayo" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1760"
+    target: "dan"
+    ipa: "dan"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Ayah dan ibu.", ipa: "ˈajah dan ˈibu", bases: [{ word: "Ayah", base: "ayah" }, { word: "dan", base: "dan" }, { word: "ibu", base: "ibu" }] }
+      - { target: "Saya dan kamu.", ipa: "ˈsaja dan ˈkamu", bases: [{ word: "Saya", base: "saya" }, { word: "dan", base: "dan" }, { word: "kamu", base: "kamu" }] }
+  - id: "id-1761"
+    target: "atau"
+    ipa: "ˈatau"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Air atau makanan?", ipa: "ˈair ˈatau maˈkanan", bases: [{ word: "Air", base: "air" }, { word: "atau", base: "atau" }, { word: "makanan", base: "makanan" }] }
+      - { target: "Kamu atau saya?", ipa: "ˈkamu ˈatau ˈsaja", bases: [{ word: "Kamu", base: "kamu" }, { word: "atau", base: "atau" }, { word: "saya", base: "saya" }] }
+  - id: "id-1762"
+    target: "karena"
+    ipa: "karəˈna"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya makan karena enak.", ipa: "ˈsaja ˈmakan karəˈna ˈɛnak", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "karena", base: "karena" }, { word: "enak", base: "enak" }] }
+      - { target: "Saya pulang karena ibu tidur.", ipa: "ˈsaja ˈpulaŋ karəˈna ˈibu ˈtidur", bases: [{ word: "Saya", base: "saya" }, { word: "pulang", base: "pulang" }, { word: "karena", base: "karena" }, { word: "ibu", base: "ibu" }, { word: "tidur", base: "tidur" }] }
+  - id: "id-1763"
+    target: "kalau"
+    ipa: "ˈkalau"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kalau kamu makan, saya minum.", ipa: "ˈkalau ˈkamu ˈmakan ˈsaja ˈminum", bases: [{ word: "Kalau", base: "kalau" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }, { word: "saya", base: "saya" }, { word: "minum", base: "minum" }] }
+      - { target: "Kalau tidak, saya pulang.", ipa: "ˈkalau ˈtidak ˈsaja ˈpulaŋ", bases: [{ word: "Kalau", base: "kalau" }, { word: "tidak", base: "tidak" }, { word: "saya", base: "saya" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1764"
+    target: "jika"
+    ipa: "ˈdʒika"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Jika ibu tidak makan, saya pulang.", ipa: "ˈdʒika ˈibu ˈtidak ˈmakan ˈsaja ˈpulaŋ", bases: [{ word: "Jika", base: "jika" }, { word: "ibu", base: "ibu" }, { word: "tidak", base: "tidak" }, { word: "makan", base: "makan" }, { word: "saya", base: "saya" }, { word: "pulang", base: "pulang" }] }
+      - { target: "Jika tidak, tolong bicara.", ipa: "ˈdʒika ˈtidak ˈtɔlɔŋ biˈtʃara", bases: [{ word: "Jika", base: "jika" }, { word: "tidak", base: "tidak" }, { word: "tolong", base: "tolong" }, { word: "bicara", base: "bicara" }] }
+  - id: "id-1765"
+    target: "lalu"
+    ipa: "ˈlalu"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya makan, lalu tidur.", ipa: "ˈsaja ˈmakan ˈlalu ˈtidur", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "lalu", base: "lalu" }, { word: "tidur", base: "tidur" }] }
+      - { target: "Lalu ibu pulang.", ipa: "ˈlalu ˈibu ˈpulaŋ", bases: [{ word: "Lalu", base: "lalu" }, { word: "ibu", base: "ibu" }, { word: "pulang", base: "pulang" }] }
+  - id: "id-1766"
+    target: "kemudian"
+    ipa: "kəmuˈdian"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya makan, kemudian pulang.", ipa: "ˈsaja ˈmakan kəmuˈdian ˈpulaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "kemudian", base: "kemudian" }, { word: "pulang", base: "pulang" }] }
+      - { target: "Kemudian, ayah makan.", ipa: "kəmuˈdian ˈajah ˈmakan", bases: [{ word: "Kemudian", base: "kemudian" }, { word: "ayah", base: "ayah" }, { word: "makan", base: "makan" }] }
+  - id: "id-1767"
+    target: "tetapi"
+    ipa: "təˈtapi"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tahu, tetapi tidak mengerti.", ipa: "ˈsaja ˈtahu təˈtapi ˈtidak məŋərˈti", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "tetapi", base: "tetapi" }, { word: "tidak", base: "tidak" }, { word: "mengerti", base: "mengerti" }] }
+      - { target: "Ibu tahu, tetapi ayah tidak mengerti.", ipa: "ˈibu ˈtahu təˈtapi ˈajah ˈtidak məŋərˈti", bases: [{ word: "Ibu", base: "ibu" }, { word: "tahu", base: "tahu" }, { word: "tetapi", base: "tetapi" }, { word: "ayah", base: "ayah" }, { word: "tidak", base: "tidak" }, { word: "mengerti", base: "mengerti" }] }
+  - id: "id-1768"
+    target: "agar"
+    ipa: "ˈaɡar"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya bicara pelan agar kamu mengerti.", ipa: "ˈsaja biˈtʃara pəˈlan ˈaɡar ˈkamu məŋərˈti", bases: [{ word: "Saya", base: "saya" }, { word: "bicara", base: "bicara" }, { word: "pelan", base: "pelan" }, { word: "agar", base: "agar" }, { word: "kamu", base: "kamu" }, { word: "mengerti", base: "mengerti" }] }
+      - { target: "Saya tulis itu agar kamu tahu.", ipa: "ˈsaja ˈtulis ˈitu ˈaɡar ˈkamu ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "tulis", base: "tulis" }, { word: "itu", base: "itu" }, { word: "agar", base: "agar" }, { word: "kamu", base: "kamu" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1769"
+    target: "biasanya"
+    ipa: "biˈasaɲa"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Biasanya saya makan di rumah.", ipa: "biˈasaɲa ˈsaja ˈmakan di ˈrumah", bases: [{ word: "Biasanya", base: "biasanya" }, { word: "saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Biasanya ibu pulang sore.", ipa: "biˈasaɲa ˈibu ˈpulaŋ ˈsore", bases: [{ word: "Biasanya", base: "biasanya" }, { word: "ibu", base: "ibu" }, { word: "pulang", base: "pulang" }, { word: "sore", base: "sore" }] }
+  - id: "id-1770"
+    target: "tentu"
+    ipa: "tənˈtu"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Tentu saya mau.", ipa: "tənˈtu ˈsaja ˈmau", bases: [{ word: "Tentu", base: "tentu" }, { word: "saya", base: "saya" }, { word: "mau", base: "mau" }] }
+      - { target: "Tentu saja dia tahu.", ipa: "tənˈtu ˈsadʒa ˈdia ˈtahu", bases: [{ word: "Tentu", base: "tentu" }, { word: "saja", base: "saja" }, { word: "dia", base: "dia" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1771"
+    target: "sebentar"
+    ipa: "səbənˈtar"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Tunggu sebentar.", ipa: "ˈtuŋɡu səbənˈtar", bases: [{ word: "Tunggu", base: "tunggu" }, { word: "sebentar", base: "sebentar" }] }
+      - { target: "Saya pergi sebentar.", ipa: "ˈsaja pərˈɡi səbənˈtar", bases: [{ word: "Saya", base: "saya" }, { word: "pergi", base: "pergi" }, { word: "sebentar", base: "sebentar" }] }
+  - id: "id-1772"
+    target: "sebenarnya"
+    ipa: "səbəˈnarɲa"
+    pos: "adv"
+    tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sebenarnya saya tidak tahu.", ipa: "səbəˈnarɲa ˈsaja ˈtidak ˈtahu", bases: [{ word: "Sebenarnya", base: "sebenarnya" }, { word: "saya", base: "saya" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Sebenarnya rumah ini kecil.", ipa: "səbəˈnarɲa ˈrumah ˈini kəˈtʃil", bases: [{ word: "Sebenarnya", base: "sebenarnya" }, { word: "rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-1773"
+    target: "supaya"
+    ipa: "suˈpaja"
+    pos: "particle"
+    tags: ["particle", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya bicara pelan supaya kamu tahu.", ipa: "ˈsaja biˈtʃara pəˈlan suˈpaja ˈkamu ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "bicara", base: "bicara" }, { word: "pelan", base: "pelan" }, { word: "supaya", base: "supaya" }, { word: "kamu", base: "kamu" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Tolong tulis supaya saya ingat.", ipa: "ˈtɔlɔŋ ˈtulis suˈpaja ˈsaja ˈiŋat", bases: [{ word: "Tolong", base: "tolong" }, { word: "tulis", base: "tulis" }, { word: "supaya", base: "supaya" }, { word: "saya", base: "saya" }, { word: "ingat", base: "ingat" }] }

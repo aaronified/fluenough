@@ -1,0 +1,134 @@
+schema: 1
+id: "id-grammar-questions"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["statement", "question"]
+  entries:
+    - lemma: "apa"
+      key: "apa"
+      ipa: "ˈapa"
+      forms:
+        "statement": "Kamu makan nasi."
+        "question": "Kamu makan apa?"
+      ipas:
+        "statement": "ˈkamu ˈmakan ˈnasi"
+        "question": "ˈkamu ˈmakan ˈapa"
+    - lemma: "siapa"
+      key: "siapa"
+      ipa: "siˈapa"
+      forms:
+        "statement": "Itu ibu saya."
+        "question": "Siapa itu?"
+      ipas:
+        "statement": "ˈitu ˈibu ˈsaja"
+        "question": "siˈapa ˈitu"
+    - lemma: "di mana"
+      key: "di-mana"
+      ipa: "di ˈmana"
+      forms:
+        "statement": "Rumah saya di sana."
+        "question": "Rumah kamu di mana?"
+      ipas:
+        "statement": "ˈrumah ˈsaja di ˈsana"
+        "question": "ˈrumah ˈkamu di ˈmana"
+    - lemma: "ke mana"
+      key: "ke-mana"
+      ipa: "kə ˈmana"
+      forms:
+        "statement": "Ibu pergi ke pasar."
+        "question": "Ibu pergi ke mana?"
+      ipas:
+        "statement": "ˈibu pərˈɡi kə ˈpasar"
+        "question": "ˈibu pərˈɡi kə ˈmana"
+    - lemma: "dari mana"
+      key: "dari-mana"
+      ipa: "ˈdari ˈmana"
+      forms:
+        "statement": "Dia datang dari Jakarta."
+        "question": "Dia datang dari mana?"
+      ipas:
+        "statement": "ˈdia ˈdataŋ ˈdari dʒaˈkarta"
+        "question": "ˈdia ˈdataŋ ˈdari ˈmana"
+    - lemma: "kapan"
+      key: "kapan"
+      ipa: "ˈkapan"
+      forms:
+        "statement": "Dia akan pergi nanti."
+        "question": "Kapan dia akan pergi?"
+      ipas:
+        "statement": "ˈdia ˈakan pərˈɡi ˈnanti"
+        "question": "ˈkapan ˈdia ˈakan pərˈɡi"
+    - lemma: "berapa"
+      key: "berapa"
+      ipa: "bəˈrapa"
+      forms:
+        "statement": "Harganya lima ribu."
+        "question": "Berapa harganya?"
+      ipas:
+        "statement": "ˈharɡaɲa ˈlima ˈribu"
+        "question": "bəˈrapa ˈharɡaɲa"
+    - lemma: "kenapa"
+      key: "kenapa"
+      ipa: "kəˈnapa"
+      forms:
+        "statement": "Dia tidak makan."
+        "question": "Kenapa dia tidak makan?"
+      ipas:
+        "statement": "ˈdia ˈtidak ˈmakan"
+        "question": "kəˈnapa ˈdia ˈtidak ˈmakan"
+    - lemma: "mengapa"
+      key: "mengapa"
+      ipa: "məˈŋapa"
+      forms:
+        "statement": "Kamu tidak datang."
+        "question": "Mengapa kamu tidak datang?"
+      ipas:
+        "statement": "ˈkamu ˈtidak ˈdataŋ"
+        "question": "məˈŋapa ˈkamu ˈtidak ˈdataŋ"
+    - lemma: "bagaimana"
+      key: "bagaimana"
+      ipa: "baɡaiˈmana"
+      forms:
+        "statement": "Kabar ibu baik."
+        "question": "Bagaimana kabar ibu?"
+      ipas:
+        "statement": "ˈkabar ˈibu ˈbaik"
+        "question": "baɡaiˈmana ˈkabar ˈibu"
+    - lemma: "mana"
+      key: "mana-which"
+      ipa: "ˈmana"
+      forms:
+        "statement": "Rumah itu besar."
+        "question": "Rumah mana yang besar?"
+      ipas:
+        "statement": "ˈrumah ˈitu bəˈsar"
+        "question": "ˈrumah ˈmana jaŋ bəˈsar"
+    - lemma: "apakah"
+      key: "apakah"
+      ipa: "ˈapakah"
+      forms:
+        "statement": "Kamu mahasiswa."
+        "question": "Apakah kamu mahasiswa?"
+      ipas:
+        "statement": "ˈkamu mahaˈsiswa"
+        "question": "ˈapakah ˈkamu mahaˈsiswa"
+    - lemma: "intonation"
+      key: "intonation"
+      forms:
+        "statement": "Kamu lapar."
+        "question": "Kamu lapar?"
+      ipas:
+        "statement": "ˈkamu ˈlapar"
+        "question": "ˈkamu ˈlapar"
+    - lemma: "-kah"
+      key: "kah"
+      forms:
+        "statement": "Saya bisa tidur."
+        "question": "Bisakah saya tidur?"
+      ipas:
+        "statement": "ˈsaja ˈbisa ˈtidur"
+        "question": "ˈbisakah ˈsaja ˈtidur"

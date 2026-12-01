@@ -58,7 +58,21 @@ in CI, in the release workflow and on a first checkout. It
   download (#487). A MainActivity without it is brought up to date;
 - gives the same channel wallpaperColour, the system's primary accent colour
   on Android 12 and later, from which Settings' Wallpaper colours builds the
-  app's colours. A MainActivity without it is brought up to date.
+  app's colours. A MainActivity without it is brought up to date;
+- gives the same channel listenWithAudio, Say's listen that captures the
+  microphone itself and feeds the recogniser from the same stream
+  (RecognizerIntent.EXTRA_AUDIO_SOURCE, Android 13 and later), so the
+  learner's voice is kept at the moment it is recognised (ADR-0054, option 2).
+  Below Android 13 it answers "unsupported" and the app listens the plain way.
+  A MainActivity without it is brought up to date;
+- adds the on-device listener's runtime (#1004): the onnxruntime-android
+  dependency, pinned, to android/app/build.gradle.kts (with minSdk at
+  least 24, which that library's manifest declares); a keep rule for
+  ai.onnxruntime in android/app/proguard-rules.pro, which ORT's native code
+  needs after shrinking; AsrChannel.kt beside MainActivity, the platform
+  channel app.fluenough/asr (load, run, close) that lib/app/
+  channel_asr_runtime.dart calls; and the one line in MainActivity that
+  registers it. Each only if it is not there already;
 
 - sets up flutter_local_notifications, which shows the daily reminder (#90).
   The reminder is scheduled inexactly, so there is no exact-alarm
@@ -69,6 +83,17 @@ in CI, in the release workflow and on a first checkout. It
   scheduled notification, and one, ScheduledNotificationBootReceiver,
   puts them back after a reboot or an app update. Tapping a notification
   needs no receiver: it opens MainActivity;
+
+- adds the home-screen widget (#108): the files of
+  tools/android_templates/widget/, which are written here and never edited
+  in android/. res/ is copied into android/app/src/main/res/ (a layout, the
+  appwidget-provider file, a background, colours light, dark and from
+  Android 12, and one string for the widget picker), DueWidgetProvider.kt
+  goes beside MainActivity, and the manifest gets its <receiver>, with the
+  home_widget plugin's HomeWidgetScheduledUpdateReceiver, which has the
+  phone draw the widget again at the day's turn and after a reboot (the
+  boot permission is declared above). The data it draws is stored by the
+  app through the home_widget plugin (lib/app/plugin_home_widget_gateway.dart);
 
 Each is added only if it is not there already, so running this twice is
 the same as running it once.
@@ -221,11 +246,23 @@ ACTIVITY_CLASS = re.compile(r"class\s+MainActivity\s*:\s*FlutterActivity\(\)")
 IMPORT = re.compile(r"^import\s+\S+[ \t]*$", re.M)
 PACKAGE = re.compile(r"^package\s+\S+[ \t]*$", re.M)
 KOTLIN_IMPORTS = (
+    "android.Manifest",
     "android.content.ActivityNotFoundException",
     "android.content.Intent",
+    "android.content.pm.PackageManager",
+    "android.media.AudioFormat",
+    "android.media.AudioRecord",
+    "android.media.MediaRecorder",
     "android.net.Uri",
     "android.os.Build",
+    "android.os.Bundle",
+    "android.os.Handler",
+    "android.os.Looper",
+    "android.os.ParcelFileDescriptor",
     "android.provider.Settings",
+    "android.speech.RecognitionListener",
+    "android.speech.RecognizerIntent",
+    "android.speech.SpeechRecognizer",
     "android.speech.tts.TextToSpeech",
     "androidx.core.content.FileProvider",
     "io.flutter.embedding.android.FlutterActivity",
@@ -458,9 +495,576 @@ def wallpaper(text: str) -> str:
     return text.replace(SHARE_MEMBERS_BEFORE, WALLPAPER_MEMBERS + SHARE_MEMBERS_BEFORE)
 
 
+# What [listen] adds to the channel: listenWithAudio, Say's listen that owns
+# the microphone and feeds the recogniser from it, so that the learner's voice
+# is kept at the moment it is recognised (ADR-0054, option 2). Android 13
+# (API 33) lets an app give the recogniser audio it captures itself
+# (RecognizerIntent.EXTRA_AUDIO_SOURCE); below that, or where the recogniser
+# service does not take it, the Dart side listens the plain way.
+LISTEN_METHOD = '"listenWithAudio" ->'
+LISTEN_DISPATCH = (
+    '                    "canListenWithAudio" -> result.success(canListenWithAudio())\n'
+    '                    "listenWithAudio" -> listenWithAudio(call, result)\n'
+    '                    "cancelListen" -> {\n'
+    "                        sayStop?.invoke()\n"
+    "                        result.success(null)\n"
+    "                    }\n"
+)
+LISTEN_MEMBERS = """    // Written by tools/brand_android.py: Say's listen that keeps the learner's
+    // voice (ADR-0054, option 2), read by lib/core/speech/native_listen.dart.
+    // The app captures the microphone itself (16 kHz mono PCM, in memory only)
+    // and gives the recogniser the same stream through
+    // RecognizerIntent.EXTRA_AUDIO_SOURCE (Android 13 and later), so there is
+    // one reader of the microphone and the audio kept is what was recognised.
+    // Takes "language" (BCP-47), "onDevice" and "seconds"; answers a map with
+    // "texts", "confidences", "error" (null, or the recogniser's code such as
+    // error_no_match, or "unsupported" below Android 13), "pcm" and
+    // "sampleRate". Never throws; no file is written.
+    //
+    // One listen at a time: a new one first aborts any that is still running
+    // (sayAbort), so that two never read the microphone. An abandoned listen
+    // (the app is paused or destroyed) is aborted at once, so the recogniser
+    // and the recorder let go of the microphone and the phone's microphone
+    // indicator goes off; the answer is "aborted".
+    private var sayStop: (() -> Unit)? = null
+    private var sayAbort: (() -> Unit)? = null
+
+    override fun onPause() {
+        sayAbort?.invoke()
+        super.onPause()
+    }
+
+    override fun onDestroy() {
+        sayAbort?.invoke()
+        super.onDestroy()
+    }
+
+    private fun canListenWithAudio(): Boolean =
+        Build.VERSION.SDK_INT >= 33 && SpeechRecognizer.isRecognitionAvailable(this)
+
+    private fun sayError(code: Int): String =
+        when (code) {
+            SpeechRecognizer.ERROR_NETWORK_TIMEOUT -> "error_network_timeout"
+            SpeechRecognizer.ERROR_NETWORK -> "error_network"
+            SpeechRecognizer.ERROR_AUDIO -> "error_audio"
+            SpeechRecognizer.ERROR_SERVER -> "error_server"
+            SpeechRecognizer.ERROR_CLIENT -> "error_client"
+            SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "error_speech_timeout"
+            SpeechRecognizer.ERROR_NO_MATCH -> "error_no_match"
+            SpeechRecognizer.ERROR_RECOGNIZER_BUSY -> "error_busy"
+            SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> "error_permission"
+            SpeechRecognizer.ERROR_TOO_MANY_REQUESTS -> "error_busy"
+            SpeechRecognizer.ERROR_SERVER_DISCONNECTED -> "error_server_disconnected"
+            SpeechRecognizer.ERROR_LANGUAGE_NOT_SUPPORTED -> "error_language_not_supported"
+            SpeechRecognizer.ERROR_LANGUAGE_UNAVAILABLE -> "error_language_unavailable"
+            else -> "error_$code"
+        }
+
+    @android.annotation.SuppressLint("NewApi", "MissingPermission")
+    private fun listenWithAudio(call: MethodCall, result: MethodChannel.Result) {
+        if (!canListenWithAudio()) {
+            result.success(mapOf("error" to "unsupported"))
+            return
+        }
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            result.success(mapOf("error" to "error_permission"))
+            return
+        }
+        sayAbort?.invoke()
+        val language = call.argument<String>("language") ?: "en-US"
+        val onDevice = call.argument<Boolean>("onDevice") ?: false
+        val seconds = call.argument<Int>("seconds") ?: 8
+        val rate = 16000
+        val minimum = AudioRecord.getMinBufferSize(
+            rate, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT
+        )
+        if (minimum <= 0) {
+            result.success(mapOf("error" to "error_audio"))
+            return
+        }
+        val recorder = try {
+            AudioRecord(
+                MediaRecorder.AudioSource.VOICE_RECOGNITION,
+                rate,
+                AudioFormat.CHANNEL_IN_MONO,
+                AudioFormat.ENCODING_PCM_16BIT,
+                minimum * 4
+            )
+        } catch (e: Exception) {
+            null
+        }
+        if (recorder == null || recorder.state != AudioRecord.STATE_INITIALIZED) {
+            recorder?.release()
+            result.success(mapOf("error" to "error_audio"))
+            return
+        }
+        val pipe = try {
+            ParcelFileDescriptor.createPipe()
+        } catch (e: java.io.IOException) {
+            null
+        }
+        if (pipe == null) {
+            recorder.release()
+            result.success(mapOf("error" to "error_audio"))
+            return
+        }
+        val source = pipe[0]
+        val sink = pipe[1]
+        val kept = java.io.ByteArrayOutputStream()
+        val handler = Handler(Looper.getMainLooper())
+        val recognizer =
+            if (onDevice && SpeechRecognizer.isOnDeviceRecognitionAvailable(this)) {
+                SpeechRecognizer.createOnDeviceSpeechRecognizer(this)
+            } else {
+                SpeechRecognizer.createSpeechRecognizer(this)
+            }
+        val running = java.util.concurrent.atomic.AtomicBoolean(true)
+        var done = false
+
+        // The microphone is read on its own thread: the bytes go to the
+        // recogniser through the pipe and are kept here. The pipe is closed
+        // after the listening time, which ends the recogniser's input.
+        val writer = Thread {
+            val out = ParcelFileDescriptor.AutoCloseOutputStream(sink)
+            val buffer = ByteArray(minimum)
+            val end = System.currentTimeMillis() + seconds * 1000L
+            try {
+                recorder.startRecording()
+                while (running.get() && System.currentTimeMillis() < end) {
+                    val n = recorder.read(buffer, 0, buffer.size)
+                    if (n < 0) break
+                    if (n == 0) continue
+                    synchronized(kept) { kept.write(buffer, 0, n) }
+                    out.write(buffer, 0, n)
+                }
+            } catch (e: Exception) {
+                // The recogniser stopped reading, or the recorder failed:
+                // what was kept is still delivered.
+            } finally {
+                // The thread lets go of the microphone itself, so that
+                // finish never waits for it on the main thread.
+                try { recorder.stop() } catch (e: Exception) {}
+                try { recorder.release() } catch (e: Exception) {}
+                try { out.close() } catch (e: Exception) {}
+            }
+        }
+
+        fun finish(texts: List<String>, confidences: FloatArray?, error: String?) {
+            if (done) return
+            done = true
+            running.set(false)
+            handler.removeCallbacksAndMessages(null)
+            sayStop = null
+            sayAbort = null
+            try { recognizer.destroy() } catch (e: Exception) {}
+            try { source.close() } catch (e: java.io.IOException) {}
+            val pcm = synchronized(kept) { kept.toByteArray() }
+            val answer = HashMap<String, Any?>()
+            answer["texts"] = texts
+            answer["confidences"] = confidences?.map { it.toDouble() } ?: emptyList<Double>()
+            answer["error"] = error
+            answer["pcm"] = pcm
+            answer["sampleRate"] = rate
+            result.success(answer)
+        }
+
+        recognizer.setRecognitionListener(object : RecognitionListener {
+            override fun onReadyForSpeech(params: Bundle?) {}
+            override fun onBeginningOfSpeech() {}
+            override fun onRmsChanged(rmsdB: Float) {}
+            override fun onBufferReceived(buffer: ByteArray?) {}
+            override fun onEndOfSpeech() {}
+            override fun onPartialResults(partialResults: Bundle?) {}
+            override fun onEvent(eventType: Int, params: Bundle?) {}
+            override fun onError(error: Int) {
+                finish(emptyList(), null, sayError(error))
+            }
+            override fun onResults(results: Bundle?) {
+                val texts =
+                    results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                        ?: arrayListOf<String>()
+                val scores = results?.getFloatArray(SpeechRecognizer.CONFIDENCE_SCORES)
+                finish(texts, scores, if (texts.isEmpty()) "error_no_match" else null)
+            }
+        })
+
+        val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+            .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+            .putExtra(RecognizerIntent.EXTRA_LANGUAGE, language)
+            .putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
+            .putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, onDevice)
+            .putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, false)
+            .putExtra(RecognizerIntent.EXTRA_AUDIO_SOURCE, source)
+            .putExtra(RecognizerIntent.EXTRA_AUDIO_SOURCE_CHANNEL_COUNT, 1)
+            .putExtra(RecognizerIntent.EXTRA_AUDIO_SOURCE_ENCODING, AudioFormat.ENCODING_PCM_16BIT)
+            .putExtra(RecognizerIntent.EXTRA_AUDIO_SOURCE_SAMPLING_RATE, rate)
+        sayStop = {
+            try { recognizer.stopListening() } catch (e: Exception) {}
+        }
+        sayAbort = {
+            try { recognizer.cancel() } catch (e: Exception) {}
+            finish(emptyList(), null, "aborted")
+        }
+        try {
+            writer.start()
+        } catch (e: Exception) {
+            // The thread never ran, so nothing else will release these.
+            try { sink.close() } catch (x: java.io.IOException) {}
+            try { recorder.release() } catch (x: Exception) {}
+            finish(emptyList(), null, "error_client")
+            return
+        }
+        try {
+            recognizer.startListening(intent)
+        } catch (e: Exception) {
+            finish(emptyList(), null, "error_client")
+            return
+        }
+        // A recogniser that never answers: give up after the time plus a grace.
+        handler.postDelayed({ finish(emptyList(), null, "error_speech_timeout") }, (seconds + 3) * 1000L)
+    }
+
+"""
+
+
+def listen(text: str) -> str:
+    """[text], MainActivity.kt or the members written into it, with
+    listenWithAudio added to the app.fluenough/system channel, unless it has
+    it. Fails if the channel is not in the shape this wrote."""
+    if LISTEN_METHOD in text:
+        return text
+    if (
+        text.count(WALLPAPER_DISPATCH) != 1
+        or text.count(SHARE_MEMBERS_BEFORE) != 1
+    ):
+        raise BrandError(
+            f"{ACTIVITY} has the {CHANNEL} channel, but not as this writes "
+            "it; add listenWithAudio to it by hand, or run flutter create again"
+        )
+    text = text.replace(WALLPAPER_DISPATCH, WALLPAPER_DISPATCH + LISTEN_DISPATCH)
+    return text.replace(SHARE_MEMBERS_BEFORE, LISTEN_MEMBERS + SHARE_MEMBERS_BEFORE)
+
+
+
+# The on-device listener's runtime (#1004, wiki Plan-Speech-Offline-Alert):
+# ONNX Runtime for Android, pinned to a release checked on Maven Central
+# (its AAR declares minSdkVersion 24 and ships its own consumer proguard
+# rules, which keep only the telemetry classes).
+ORT_VERSION = "1.31.1"
+ORT_LIB = f"com.microsoft.onnxruntime:onnxruntime-android:{ORT_VERSION}"
+ORT_MIN_SDK = 24
+PROGUARD_RULES = Path("android/app/proguard-rules.pro")
+PROGUARD_KEEP = "-keep class ai.onnxruntime.** { *; }"
+ASR_CHANNEL = "app.fluenough/asr"
+ASR_FILE = Path("android/app/src/main/kotlin/app/fluenough/AsrChannel.kt")
+ASR_REGISTER = "AsrChannel.register(flutterEngine.dartExecutor.binaryMessenger)"
+ASR_REGISTER_AFTER = "        super.configureFlutterEngine(flutterEngine)\n"
+ASR_KOTLIN = """package app.fluenough
+
+import ai.onnxruntime.OnnxJavaType
+import ai.onnxruntime.OnnxTensor
+import ai.onnxruntime.OrtEnvironment
+import ai.onnxruntime.OrtSession
+import ai.onnxruntime.TensorInfo
+import android.os.Handler
+import android.os.Looper
+import io.flutter.plugin.common.BinaryMessenger
+import io.flutter.plugin.common.MethodCall
+import io.flutter.plugin.common.MethodChannel
+import java.io.File
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
+import java.util.concurrent.Executors
+
+// Written by tools/brand_android.py: the on-device listener's runtime (#1004),
+// called by lib/app/channel_asr_runtime.dart on the channel app.fluenough/asr.
+// One ONNX Runtime session at a time, for the speech model's encoder:
+//   load(path, threads)           opens the model file; closes any earlier one
+//   run(features, frames)         features: float32 little-endian bytes of
+//                                 [1, bins, frames]; answers a map with
+//                                 "data" (float32 little-endian bytes of the
+//                                 first output) and "dims" (its shape)
+//   close()                       releases the session
+// Input and output names come from the session's metadata, not from the
+// code: the float input is the features, an integer input is their length,
+// and the first float output of rank 3 is the answer. Everything runs on one
+// background thread, in order, so a run never meets a close; answers are
+// posted to the main thread. Failures answer a PlatformException with the
+// code no_model, load_failed, run_failed or out_of_memory; nothing throws
+// out of here.
+class AsrChannel {
+    private val executor = Executors.newSingleThreadExecutor { task ->
+        Thread(task, "fluenough-asr").apply { isDaemon = true }
+    }
+    private val main = Handler(Looper.getMainLooper())
+    private var env: OrtEnvironment? = null
+    private var session: OrtSession? = null
+    private var featuresName: String? = null
+    private var lengthName: String? = null
+    private var lengthType: OnnxJavaType? = null
+    private var outputName: String? = null
+
+    fun handle(call: MethodCall, result: MethodChannel.Result) {
+        when (call.method) {
+            "load" -> {
+                val path = call.argument<String>("path")
+                val threads = call.argument<Int>("threads") ?: 0
+                background(result) { load(path, threads) }
+            }
+            "run" -> {
+                val features = call.argument<ByteArray>("features")
+                val frames = call.argument<Int>("frames") ?: 0
+                background(result) { run(features, frames) }
+            }
+            "close" -> background(result) { close() }
+            else -> result.notImplemented()
+        }
+    }
+
+    // Runs work on the background thread and answers on the main thread.
+    // An error is a code and a message, never an exception.
+    private fun background(result: MethodChannel.Result, work: () -> Any?) {
+        try {
+            executor.execute {
+                var value: Any? = null
+                var code: String? = null
+                var message: String? = null
+                try {
+                    value = work()
+                } catch (e: AsrFailure) {
+                    code = e.code
+                    message = e.message
+                } catch (e: OutOfMemoryError) {
+                    code = "out_of_memory"
+                    message = "out of memory: ${e.message}"
+                } catch (e: Throwable) {
+                    code = "run_failed"
+                    message = "${e.javaClass.simpleName}: ${e.message}"
+                }
+                main.post {
+                    try {
+                        if (code == null) result.success(value) else result.error(code, message, null)
+                    } catch (e: Throwable) {
+                        // The reply channel is gone (the engine detached).
+                    }
+                }
+            }
+        } catch (e: Throwable) {
+            result.error("run_failed", "the listener's thread did not start: ${e.message}", null)
+        }
+    }
+
+    private fun load(path: String?, threads: Int): Any? {
+        closeSession()
+        if (path.isNullOrEmpty() || !File(path).isFile) {
+            throw AsrFailure("load_failed", "no model file at $path")
+        }
+        try {
+            val environment = OrtEnvironment.getEnvironment()
+            val options = OrtSession.SessionOptions()
+            try {
+                if (threads > 0) options.setIntraOpNumThreads(threads)
+                val opened = environment.createSession(path, options)
+                try {
+                    describe(opened)
+                } catch (e: Throwable) {
+                    opened.close()
+                    throw e
+                }
+                env = environment
+                session = opened
+            } finally {
+                options.close()
+            }
+        } catch (e: AsrFailure) {
+            throw e
+        } catch (e: OutOfMemoryError) {
+            throw AsrFailure("out_of_memory", "out of memory loading $path: ${e.message}")
+        } catch (e: Throwable) {
+            throw AsrFailure("load_failed", "${e.javaClass.simpleName}: ${e.message}")
+        }
+        return null
+    }
+
+    // Reads the names from the session's metadata.
+    private fun describe(opened: OrtSession) {
+        var features: String? = null
+        var length: String? = null
+        var lengthKind: OnnxJavaType? = null
+        for ((name, node) in opened.inputInfo) {
+            val info = node.info as? TensorInfo ?: continue
+            when (info.type) {
+                OnnxJavaType.FLOAT -> if (features == null) features = name
+                OnnxJavaType.INT64, OnnxJavaType.INT32 -> if (length == null) {
+                    length = name
+                    lengthKind = info.type
+                }
+                else -> {}
+            }
+        }
+        var output: String? = null
+        for ((name, node) in opened.outputInfo) {
+            val info = node.info as? TensorInfo ?: continue
+            if (info.type == OnnxJavaType.FLOAT && info.shape.size == 3) {
+                output = name
+                break
+            }
+        }
+        if (output == null) output = opened.outputNames.firstOrNull()
+        if (features == null || output == null) {
+            throw AsrFailure(
+                "load_failed",
+                "the model has no float input or no output: inputs ${opened.inputNames}, outputs ${opened.outputNames}"
+            )
+        }
+        featuresName = features
+        lengthName = length
+        lengthType = lengthKind
+        outputName = output
+    }
+
+    private fun run(bytes: ByteArray?, frames: Int): Any? {
+        val opened = session
+        val environment = env
+        val input = featuresName
+        val output = outputName
+        if (opened == null || environment == null || input == null || output == null) {
+            throw AsrFailure("no_model", "no model is loaded")
+        }
+        if (bytes == null || frames <= 0 || bytes.size % 4 != 0 || (bytes.size / 4) % frames != 0) {
+            throw AsrFailure(
+                "run_failed",
+                "features are ${bytes?.size} bytes, which do not make whole rows of $frames frames"
+            )
+        }
+        val bins = (bytes.size / 4) / frames
+        val direct = ByteBuffer.allocateDirect(bytes.size).order(ByteOrder.LITTLE_ENDIAN)
+        direct.put(bytes)
+        direct.rewind()
+        val inputs = HashMap<String, OnnxTensor>()
+        try {
+            inputs[input] = OnnxTensor.createTensor(
+                environment, direct.asFloatBuffer(), longArrayOf(1, bins.toLong(), frames.toLong())
+            )
+            val lengthInput = lengthName
+            if (lengthInput != null) {
+                if (lengthType == OnnxJavaType.INT32) {
+                    val ints = ByteBuffer.allocateDirect(4).order(ByteOrder.nativeOrder()).asIntBuffer()
+                    ints.put(frames)
+                    ints.rewind()
+                    inputs[lengthInput] = OnnxTensor.createTensor(environment, ints, longArrayOf(1))
+                } else {
+                    val longs = ByteBuffer.allocateDirect(8).order(ByteOrder.nativeOrder()).asLongBuffer()
+                    longs.put(frames.toLong())
+                    longs.rewind()
+                    inputs[lengthInput] = OnnxTensor.createTensor(environment, longs, longArrayOf(1))
+                }
+            }
+            opened.run(inputs, setOf(output)).use { outputs ->
+                val tensor = outputs.get(output).orElse(null) as? OnnxTensor
+                    ?: throw AsrFailure("run_failed", "output $output is not a tensor")
+                val shape = tensor.info.shape
+                val floats = tensor.floatBuffer
+                val data = ByteBuffer.allocate(floats.remaining() * 4).order(ByteOrder.LITTLE_ENDIAN)
+                data.asFloatBuffer().put(floats)
+                return mapOf("data" to data.array(), "dims" to shape.map { it.toInt() })
+            }
+        } finally {
+            for (tensor in inputs.values) tensor.close()
+        }
+    }
+
+    private fun close(): Any? {
+        closeSession()
+        return null
+    }
+
+    private fun closeSession() {
+        val opened = session
+        session = null
+        featuresName = null
+        lengthName = null
+        lengthType = null
+        outputName = null
+        try {
+            opened?.close()
+        } catch (e: Throwable) {
+            // Closing is best effort; a failed close leaves nothing to use.
+        }
+    }
+
+    private class AsrFailure(val code: String, message: String) : Exception(message)
+
+    companion object {
+        // One per process, with its one thread and session: Flutter may
+        // recreate the engine (and call register again), which must not
+        // leave an earlier session and thread behind.
+        private val shared = AsrChannel()
+
+        // Called from MainActivity.configureFlutterEngine.
+        fun register(messenger: BinaryMessenger) {
+            MethodChannel(messenger, "app.fluenough/asr").setMethodCallHandler(shared::handle)
+        }
+    }
+}
+"""
+
+
+def asr(text: str) -> str:
+    """[text], MainActivity.kt or the members written into it, with the
+    line that registers AsrChannel, unless it has it. Fails if there is no
+    configureFlutterEngine of the shape this wrote."""
+    if ASR_REGISTER in text:
+        return text
+    if text.count(ASR_REGISTER_AFTER) != 1:
+        raise BrandError(
+            f"{ACTIVITY} has the {CHANNEL} channel, but not as this writes "
+            f"it; register {ASR_CHANNEL} in it by hand, or run flutter create again"
+        )
+    return text.replace(
+        ASR_REGISTER_AFTER, ASR_REGISTER_AFTER + f"        {ASR_REGISTER}\n"
+    )
+
+
 # What goes in MainActivity: the channel, with openVoiceSettings, shareFiles,
-# installApk and wallpaperColour.
-CHANNEL_MEMBERS = wallpaper(install(share(VOICE_MEMBERS)))
+# installApk, wallpaperColour and listenWithAudio, and the
+# registering of the app.fluenough/asr channel.
+CHANNEL_MEMBERS = asr(listen(wallpaper(install(share(VOICE_MEMBERS)))))
+
+# The home-screen widget (#108): a provider class and resources kept as
+# files under tools/android_templates/widget/, the way a deck is a file, not
+# as strings in this script. The provider extends home_widget's
+# HomeWidgetProvider, and the plugin's receiver has the phone draw it at the
+# day's turn.
+WIDGET_TEMPLATES = Path("tools/android_templates/widget")
+WIDGET_PROVIDER_CLASS = "app.fluenough.DueWidgetProvider"
+WIDGET_PROVIDER_FILE = Path(
+    "android/app/src/main/kotlin/app/fluenough/DueWidgetProvider.kt"
+)
+WIDGET_SCHEDULE_RECEIVER = (
+    "es.antonborri.home_widget.HomeWidgetScheduledUpdateReceiver"
+)
+WIDGET_RECEIVER_XML = f'''        <receiver
+            android:name="{WIDGET_PROVIDER_CLASS}"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/due_widget_info"/>
+        </receiver>
+'''
+WIDGET_SCHEDULE_RECEIVER_XML = f'''        <receiver
+            android:name="{WIDGET_SCHEDULE_RECEIVER}"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+'''
 
 # The version ota_update 7.1.0's own build uses.
 DESUGAR_LIBS = "com.android.tools:desugar_jdk_libs:2.1.4"
@@ -533,6 +1137,19 @@ def notify(text: str) -> str:
     return text
 
 
+def widget(text: str) -> str:
+    """[text], a manifest, with the home-screen widget's provider and the
+    home_widget plugin's update receiver last in its <application>, each
+    unless it has it."""
+    for name, receiver in (
+        (WIDGET_PROVIDER_CLASS, WIDGET_RECEIVER_XML),
+        (WIDGET_SCHEDULE_RECEIVER, WIDGET_SCHEDULE_RECEIVER_XML),
+    ):
+        if f'android:name="{name}"' not in text:
+            text = text.replace("    </application>", f"{receiver}    </application>", 1)
+    return text
+
+
 def desugar(text: str) -> str:
     """[text], the app's build.gradle.kts, with core library desugaring
     switched on and its library added, each unless it is there already."""
@@ -547,7 +1164,49 @@ def desugar(text: str) -> str:
             text.rstrip("\n")
             + f'\n\ndependencies {{\n    coreLibraryDesugaring("{DESUGAR_LIBS}")\n}}\n'
         )
+    if ORT_LIB not in text:
+        text = (
+            text.rstrip("\n")
+            + f'\n\ndependencies {{\n    implementation("{ORT_LIB}")\n}}\n'
+        )
     return text
+
+
+def min_sdk(text: str) -> str:
+    """[text], the app's build.gradle.kts, with minSdk at least
+    ORT_MIN_SDK, which onnxruntime-android needs: Flutter's own default is
+    kept as the floor when it is higher. Left alone if it is already raised
+    or is not in a shape this knows (the build would then say so)."""
+    if f"maxOf(flutter.minSdkVersion, {ORT_MIN_SDK})" in text:
+        return text
+    changed = re.sub(
+        r"(minSdk(?:Version)?\s*=\s*)flutter\.minSdkVersion\b",
+        lambda m: f"{m.group(1)}maxOf(flutter.minSdkVersion, {ORT_MIN_SDK})",
+        text,
+        count=1,
+    )
+    if changed != text:
+        return changed
+    return re.sub(
+        r"(minSdk(?:Version)?\s*=\s*)(\d+)\b",
+        lambda m: m.group(0)
+        if int(m.group(2)) >= ORT_MIN_SDK
+        else f"{m.group(1)}{ORT_MIN_SDK}",
+        text,
+        count=1,
+    )
+
+
+def proguard(text: str) -> str:
+    """[text], android/app/proguard-rules.pro, with the keep rule for ONNX
+    Runtime, unless it has it."""
+    if PROGUARD_KEEP in text:
+        return text
+    head = text.rstrip("\n")
+    return (head + "\n\n" if head else "") + (
+        "# Written by tools/brand_android.py: ONNX Runtime's native code finds\n"
+        "# its Java classes by name.\n" + PROGUARD_KEEP + "\n"
+    )
 
 
 def channel(text: str) -> str:
@@ -556,7 +1215,7 @@ def channel(text: str) -> str:
     else in the file is kept. One with the channel from before shareFiles
     gets shareFiles."""
     if CHANNEL in text:
-        shared = wallpaper(install(share(text)))
+        shared = asr(listen(wallpaper(install(share(text)))))
         return text if shared == text else imported(shared)
     if len(ACTIVITY_CLASS.findall(text)) != 1:
         raise BrandError(
@@ -658,6 +1317,7 @@ def declare(text: str) -> str:
         text = refuse(text, permission)
     text = provide(text)
     text = notify(text)
+    text = widget(text)
     for action in (RECOGNITION_SERVICE, TTS_SERVICE, TTS_SETTINGS, INSTALL_TTS_DATA):
         if not queries(text, action):
             text = query(text, f'<action android:name="{action}"/>')
@@ -722,6 +1382,11 @@ def apply(root: Path) -> str:
     kotlin = activity.read_text(encoding="utf-8")
     channelled = channel(kotlin)
 
+    templates = root / WIDGET_TEMPLATES
+    for needed in (templates / "res", templates / WIDGET_PROVIDER_FILE.name):
+        if not needed.exists():
+            raise BrandError(f"{needed.relative_to(root)} is missing")
+
     name = app_name(root)
     label = f'android:label="{escape(name, {chr(34): "&quot;"})}"'
     # Everything is worked out before anything is written.
@@ -732,7 +1397,15 @@ def apply(root: Path) -> str:
     (root / SHARE_PATHS).write_text(SHARE_PATHS_XML, encoding="utf-8")
     (root / SHARE_PROVIDER_FILE).write_text(SHARE_PROVIDER_KOTLIN, encoding="utf-8")
     manifest.write_text(declared, encoding="utf-8")
-    gradle.write_text(desugar(build), encoding="utf-8")
+    gradle.write_text(min_sdk(desugar(build)), encoding="utf-8")
+    rules = root / PROGUARD_RULES
+    rules.write_text(
+        proguard(rules.read_text(encoding="utf-8") if rules.is_file() else ""),
+        encoding="utf-8",
+    )
+    (root / ASR_FILE).write_text(ASR_KOTLIN, encoding="utf-8")
+    shutil.copytree(templates / "res", root / RES, dirs_exist_ok=True)
+    shutil.copyfile(templates / WIDGET_PROVIDER_FILE.name, root / WIDGET_PROVIDER_FILE)
     if channelled != kotlin:
         activity.write_text(channelled, encoding="utf-8")
     return name
@@ -745,9 +1418,9 @@ def main() -> int:
         print(f"brand_android: {e}", file=sys.stderr)
         return 1
     print(f"Brand applied to {RES}; launcher label {name!r}; microphone, "
-          "internet, notifications and their receivers, speech recogniser, text-to-speech settings, https and upi links and "
+          "internet, notifications and their receivers, speech recogniser, text-to-speech settings, on-device listener runtime, https and upi links and "
           "mail apps declared; ota_update set up; MainActivity's channel and "
-          "ShareFileProvider written.")
+          "ShareFileProvider written; home-screen widget added.")
     return 0
 
 

@@ -1,0 +1,143 @@
+schema: 1
+id: "id-directions"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2490"
+    target: "kanan"
+    ipa: "ˈkanan"
+    pos: "adj"
+    tags: ["adj", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah itu di kanan.", ipa: "ˈrumah ˈitu di ˈkanan", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "kanan", base: "kanan" }] }
+      - { target: "Dia di kanan saya.", ipa: "ˈdia di ˈkanan ˈsaja", bases: [{ word: "Dia", base: "dia" }, { word: "di", base: "di" }, { word: "kanan", base: "kanan" }, { word: "saya", base: "saya" }] }
+  - id: "id-2491"
+    target: "kiri"
+    ipa: "ˈkiri"
+    pos: "adj"
+    tags: ["adj", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah saya di kiri.", ipa: "ˈrumah ˈsaja di ˈkiri", bases: [{ word: "Rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "di", base: "di" }, { word: "kiri", base: "kiri" }] }
+      - { target: "Dia di kiri saya.", ipa: "ˈdia di ˈkiri ˈsaja", bases: [{ word: "Dia", base: "dia" }, { word: "di", base: "di" }, { word: "kiri", base: "kiri" }, { word: "saya", base: "saya" }] }
+  - id: "id-2492"
+    target: "lurus"
+    ipa: "ˈlurus"
+    pos: "adj"
+    tags: ["adj", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Jalan ini lurus.", ipa: "ˈdʒalan ˈini ˈlurus", bases: [{ word: "Jalan", base: "jalan" }, { word: "ini", base: "ini" }, { word: "lurus", base: "lurus" }] }
+      - { target: "Jalan ini tidak lurus.", ipa: "ˈdʒalan ˈini ˈtidak ˈlurus", bases: [{ word: "Jalan", base: "jalan" }, { word: "ini", base: "ini" }, { word: "tidak", base: "tidak" }, { word: "lurus", base: "lurus" }] }
+  - id: "id-2493"
+    target: "belok"
+    ipa: "ˈbelok"
+    pos: "verb"
+    tags: ["verb", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Belok di sini.", ipa: "ˈbelok di ˈsini", bases: [{ word: "Belok", base: "belok" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Dia belok di sana.", ipa: "ˈdia ˈbelok di ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "belok", base: "belok" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+  - id: "id-2494"
+    target: "utara"
+    ipa: "uˈtara"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    bases: "self"
+    examples:
+      - { target: "Rumah saya di utara.", ipa: "ˈrumah ˈsaja di uˈtara", bases: [{ word: "Rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "di", base: "di" }, { word: "utara", base: "utara" }] }
+      - { target: "Ini di utara.", ipa: "ˈini di uˈtara", bases: [{ word: "Ini", base: "ini" }, { word: "di", base: "di" }, { word: "utara", base: "utara" }] }
+  - id: "id-2495"
+    target: "selatan"
+    ipa: "səˈlatan"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah saya di selatan.", ipa: "ˈrumah ˈsaja di səˈlatan", bases: [{ word: "Rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "di", base: "di" }, { word: "selatan", base: "selatan" }] }
+      - { target: "Ini di selatan.", ipa: "ˈini di səˈlatan", bases: [{ word: "Ini", base: "ini" }, { word: "di", base: "di" }, { word: "selatan", base: "selatan" }] }
+  - id: "id-2496"
+    target: "timur"
+    ipa: "ˈtimur"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    bases: "self"
+    examples:
+      - { target: "Rumah saya di timur.", ipa: "ˈrumah ˈsaja di ˈtimur", bases: [{ word: "Rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "di", base: "di" }, { word: "timur", base: "timur" }] }
+      - { target: "Ini di timur.", ipa: "ˈini di ˈtimur", bases: [{ word: "Ini", base: "ini" }, { word: "di", base: "di" }, { word: "timur", base: "timur" }] }
+  - id: "id-2497"
+    target: "barat"
+    ipa: "ˈbarat"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    bases: "self"
+    examples:
+      - { target: "Rumah saya di barat.", ipa: "ˈrumah ˈsaja di ˈbarat", bases: [{ word: "Rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "di", base: "di" }, { word: "barat", base: "barat" }] }
+      - { target: "Ini di barat.", ipa: "ˈini di ˈbarat", bases: [{ word: "Ini", base: "ini" }, { word: "di", base: "di" }, { word: "barat", base: "barat" }] }
+  - id: "id-2498"
+    target: "jalan"
+    ipa: "ˈdʒalan"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini jalan.", ipa: "ˈini ˈdʒalan", bases: [{ word: "Ini", base: "ini" }, { word: "jalan", base: "jalan" }] }
+      - { target: "Di mana jalan ini?", ipa: "di ˈmana ˈdʒalan ˈini", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "jalan", base: "jalan" }, { word: "ini", base: "ini" }] }
+  - id: "id-2499"
+    target: "arah"
+    ipa: "ˈarah"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    bases: "self"
+    examples:
+      - { target: "Arah itu di sana.", ipa: "ˈarah ˈitu di ˈsana", bases: [{ word: "Arah", base: "arah" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+      - { target: "Ini arah.", ipa: "ˈini ˈarah", bases: [{ word: "Ini", base: "ini" }, { word: "arah", base: "arah" }] }
+  - id: "id-2500"
+    target: "sudut"
+    ipa: "ˈsudut"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    bases: "self"
+    examples:
+      - { target: "Sudut itu di sini.", ipa: "ˈsudut ˈitu di ˈsini", bases: [{ word: "Sudut", base: "sudut" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Ini sudut.", ipa: "ˈini ˈsudut", bases: [{ word: "Ini", base: "ini" }, { word: "sudut", base: "sudut" }] }
+  - id: "id-2501"
+    target: "seberang"
+    ipa: "səbəˈraŋ"
+    pos: "noun"
+    tags: ["noun", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah itu di seberang.", ipa: "ˈrumah ˈitu di səbəˈraŋ", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "seberang", base: "seberang" }] }
+      - { target: "Toko itu di seberang jalan.", ipa: "ˈtoko ˈitu di səbəˈraŋ ˈdʒalan", bases: [{ word: "Toko", base: "toko" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "seberang", base: "seberang" }, { word: "jalan", base: "jalan" }] }
+  - id: "id-2502"
+    target: "lewat"
+    ipa: "ˈlewat"
+    pos: "particle"
+    tags: ["particle", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya lewat di sini.", ipa: "ˈsaja ˈlewat di ˈsini", bases: [{ word: "Saya", base: "saya" }, { word: "lewat", base: "lewat" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Dia lewat di sana.", ipa: "ˈdia ˈlewat di ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "lewat", base: "lewat" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }

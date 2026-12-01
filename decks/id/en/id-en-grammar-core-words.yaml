@@ -1,0 +1,88 @@
+schema: 1
+id: "id-en-grammar-core-words"
+kind: "layer"
+core: "id-grammar-core-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Words the grammar units use"
+description: "Five small words the grammar units rely on: punya, ada, adalah, yang and bagaimana. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+
+cards:
+  "id-0700":
+    native: "to have; to own"
+    notes:
+      "n1": "Punya is the everyday word for have and own: Saya punya kamus baru, I have a new dictionary (Wiktionary's entry punya). In speech it also marks belonging, like of."
+    examples:
+      "Kami punya rumah besar.":
+        native: "We have a big house."
+        bases:
+          "Kami": "we"
+          "punya": "have"
+          "rumah": "house"
+          "besar": "big"
+      "Dia punya adik.":
+        native: "He has a younger sibling."
+        bases:
+          "Dia": "he or she"
+          "punya": "have"
+          "adik": "younger sibling"
+  "id-0701":
+    native: "to be present; there is"
+    notes:
+      "n1": "Ada says that something exists or is at a place: Ada tiga pilihan yang tersedia, there are three options (Wiktionary's entry ada). Tidak ada is there is not."
+    examples:
+      "Ada anak di rumah.":
+        native: "There is a child in the house."
+        bases:
+          "Ada": "there is; to be present"
+          "anak": "child"
+          "di": "at; in; on"
+          "rumah": "house"
+      "Ibu ada di rumah.":
+        native: "Mother is at home."
+        bases:
+          "Ibu": "mother"
+          "ada": "there is; to be present"
+          "di": "at; in; on"
+          "rumah": "house"
+  "id-0702":
+    native: "is; to be (formal)"
+    notes:
+      "n1": "Adalah is a formal is that joins two parts: Pancasila adalah falsafah bangsa Indonesia (Wiktionary's entry adalah). Everyday speech leaves it out and just puts the words side by side."
+    examples:
+      "Ini adalah rumah kami.":
+        native: "This is our house."
+        bases:
+          "Ini": "this"
+          "adalah": "is (formal)"
+          "rumah": "house"
+          "kami": "we"
+      "Dia adalah ibu saya.":
+        native: "She is my mother."
+        bases:
+          "Dia": "he or she"
+          "adalah": "is (formal)"
+          "ibu": "mother"
+          "saya": "I"
+  "id-0703":
+    native: "that; which; the one that"
+    notes:
+      "n1": "Yang links a noun to its description, like that, which or who: rumah yang aku mau, the house that I want (Wiktionary's entry yang). Before an adjective it means the one: yang hijau, the green one."
+    examples:
+      "Saya mau yang kecil.":
+        native: "I want the small one."
+        bases:
+          "Saya": "I"
+          "mau": "want"
+          "yang": "that; which; the one that"
+          "kecil": "small"
+      "Anak yang kecil itu adik saya.":
+        native: "The child who is small is my younger sibling."
+        bases:
+          "Anak": "child"
+          "yang": "that; which; the one that"
+          "kecil": "small"
+          "itu": "that"
+          "adik": "younger sibling"
+          "saya": "I"

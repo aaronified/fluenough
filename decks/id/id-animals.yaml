@@ -1,0 +1,332 @@
+schema: 1
+id: "id-animals"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2980"
+    target: "kucing"
+    ipa: "ˈkutʃiŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini kucing.", ipa: "ˈini ˈkutʃiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kucing", base: "kucing" }] }
+      - { target: "Saya punya kucing.", ipa: "ˈsaja ˈpuɲa ˈkutʃiŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kucing", base: "kucing" }] }
+  - id: "id-2981"
+    target: "anjing"
+    ipa: "ˈandʒiŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini anjing.", ipa: "ˈini ˈandʒiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "anjing", base: "anjing" }] }
+      - { target: "Anjing itu besar.", ipa: "ˈandʒiŋ ˈitu bəˈsar", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2982"
+    target: "sapi"
+    ipa: "ˈsapi"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sapi.", ipa: "ˈini ˈsapi", bases: [{ word: "Ini", base: "ini" }, { word: "sapi", base: "sapi" }] }
+      - { target: "Sapi itu besar.", ipa: "ˈsapi ˈitu bəˈsar", bases: [{ word: "Sapi", base: "sapi" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2983"
+    target: "kambing"
+    ipa: "ˈkambiŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini kambing.", ipa: "ˈini ˈkambiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kambing", base: "kambing" }] }
+      - { target: "Saya punya kambing.", ipa: "ˈsaja ˈpuɲa ˈkambiŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kambing", base: "kambing" }] }
+  - id: "id-2984"
+    target: "domba"
+    ipa: "ˈdɔmba"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini domba.", ipa: "ˈini ˈdɔmba", bases: [{ word: "Ini", base: "ini" }, { word: "domba", base: "domba" }] }
+      - { target: "Domba itu kecil.", ipa: "ˈdɔmba ˈitu kəˈtʃil", bases: [{ word: "Domba", base: "domba" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2985"
+    target: "kuda"
+    ipa: "ˈkuda"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini kuda.", ipa: "ˈini ˈkuda", bases: [{ word: "Ini", base: "ini" }, { word: "kuda", base: "kuda" }] }
+      - { target: "Kuda itu besar.", ipa: "ˈkuda ˈitu bəˈsar", bases: [{ word: "Kuda", base: "kuda" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2986"
+    target: "babi"
+    ipa: "ˈbabi"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini babi.", ipa: "ˈini ˈbabi", bases: [{ word: "Ini", base: "ini" }, { word: "babi", base: "babi" }] }
+      - { target: "Babi itu besar.", ipa: "ˈbabi ˈitu bəˈsar", bases: [{ word: "Babi", base: "babi" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2987"
+    target: "burung"
+    ipa: "ˈburuŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini burung.", ipa: "ˈini ˈburuŋ", bases: [{ word: "Ini", base: "ini" }, { word: "burung", base: "burung" }] }
+      - { target: "Burung itu kecil.", ipa: "ˈburuŋ ˈitu kəˈtʃil", bases: [{ word: "Burung", base: "burung" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2988"
+    target: "ular"
+    ipa: "ˈular"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini ular.", ipa: "ˈini ˈular", bases: [{ word: "Ini", base: "ini" }, { word: "ular", base: "ular" }] }
+      - { target: "Ular itu besar.", ipa: "ˈular ˈitu bəˈsar", bases: [{ word: "Ular", base: "ular" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2989"
+    target: "buaya"
+    ipa: "buˈaja"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini buaya.", ipa: "ˈini buˈaja", bases: [{ word: "Ini", base: "ini" }, { word: "buaya", base: "buaya" }] }
+      - { target: "Buaya itu besar.", ipa: "buˈaja ˈitu bəˈsar", bases: [{ word: "Buaya", base: "buaya" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2990"
+    target: "harimau"
+    ipa: "haˈrimau"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini harimau.", ipa: "ˈini haˈrimau", bases: [{ word: "Ini", base: "ini" }, { word: "harimau", base: "harimau" }] }
+      - { target: "Harimau itu besar.", ipa: "haˈrimau ˈitu bəˈsar", bases: [{ word: "Harimau", base: "harimau" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2991"
+    target: "singa"
+    ipa: "ˈsiŋa"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini singa.", ipa: "ˈini ˈsiŋa", bases: [{ word: "Ini", base: "ini" }, { word: "singa", base: "singa" }] }
+      - { target: "Singa itu besar.", ipa: "ˈsiŋa ˈitu bəˈsar", bases: [{ word: "Singa", base: "singa" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2992"
+    target: "gajah"
+    ipa: "ˈɡadʒah"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini gajah.", ipa: "ˈini ˈɡadʒah", bases: [{ word: "Ini", base: "ini" }, { word: "gajah", base: "gajah" }] }
+      - { target: "Gajah itu besar.", ipa: "ˈɡadʒah ˈitu bəˈsar", bases: [{ word: "Gajah", base: "gajah" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2993"
+    target: "monyet"
+    ipa: "ˈmoɲet"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini monyet.", ipa: "ˈini ˈmoɲet", bases: [{ word: "Ini", base: "ini" }, { word: "monyet", base: "monyet" }] }
+      - { target: "Monyet itu kecil.", ipa: "ˈmoɲet ˈitu kəˈtʃil", bases: [{ word: "Monyet", base: "monyet" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2994"
+    target: "kera"
+    ipa: "kəˈra"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kera.", ipa: "ˈini kəˈra", bases: [{ word: "Ini", base: "ini" }, { word: "kera", base: "kera" }] }
+      - { target: "Kera itu besar.", ipa: "kəˈra ˈitu bəˈsar", bases: [{ word: "Kera", base: "kera" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2995"
+    target: "beruang"
+    ipa: "bəˈruaŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini beruang.", ipa: "ˈini bəˈruaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "beruang", base: "beruang" }] }
+      - { target: "Beruang itu besar.", ipa: "bəˈruaŋ ˈitu bəˈsar", bases: [{ word: "Beruang", base: "beruang" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2996"
+    target: "rusa"
+    ipa: "ˈrusa"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini rusa.", ipa: "ˈini ˈrusa", bases: [{ word: "Ini", base: "ini" }, { word: "rusa", base: "rusa" }] }
+      - { target: "Rusa itu kecil.", ipa: "ˈrusa ˈitu kəˈtʃil", bases: [{ word: "Rusa", base: "rusa" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2997"
+    target: "katak"
+    ipa: "ˈkatak"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini katak.", ipa: "ˈini ˈkatak", bases: [{ word: "Ini", base: "ini" }, { word: "katak", base: "katak" }] }
+      - { target: "Katak itu kecil.", ipa: "ˈkatak ˈitu kəˈtʃil", bases: [{ word: "Katak", base: "katak" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2998"
+    target: "nyamuk"
+    ipa: "ˈɲamuk"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini nyamuk.", ipa: "ˈini ˈɲamuk", bases: [{ word: "Ini", base: "ini" }, { word: "nyamuk", base: "nyamuk" }] }
+      - { target: "Nyamuk itu kecil.", ipa: "ˈɲamuk ˈitu kəˈtʃil", bases: [{ word: "Nyamuk", base: "nyamuk" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2999"
+    target: "lalat"
+    ipa: "ˈlalat"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini lalat.", ipa: "ˈini ˈlalat", bases: [{ word: "Ini", base: "ini" }, { word: "lalat", base: "lalat" }] }
+      - { target: "Lalat itu kecil.", ipa: "ˈlalat ˈitu kəˈtʃil", bases: [{ word: "Lalat", base: "lalat" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3000"
+    target: "semut"
+    ipa: "səˈmut"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini semut.", ipa: "ˈini səˈmut", bases: [{ word: "Ini", base: "ini" }, { word: "semut", base: "semut" }] }
+      - { target: "Semut itu kecil.", ipa: "səˈmut ˈitu kəˈtʃil", bases: [{ word: "Semut", base: "semut" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3001"
+    target: "lebah"
+    ipa: "ləˈbah"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini lebah.", ipa: "ˈini ləˈbah", bases: [{ word: "Ini", base: "ini" }, { word: "lebah", base: "lebah" }] }
+      - { target: "Lebah itu kecil.", ipa: "ləˈbah ˈitu kəˈtʃil", bases: [{ word: "Lebah", base: "lebah" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3002"
+    target: "ulat"
+    ipa: "ˈulat"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini ulat.", ipa: "ˈini ˈulat", bases: [{ word: "Ini", base: "ini" }, { word: "ulat", base: "ulat" }] }
+      - { target: "Ulat itu kecil.", ipa: "ˈulat ˈitu kəˈtʃil", bases: [{ word: "Ulat", base: "ulat" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3003"
+    target: "cacing"
+    ipa: "ˈtʃatʃiŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini cacing.", ipa: "ˈini ˈtʃatʃiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "cacing", base: "cacing" }] }
+      - { target: "Cacing itu kecil.", ipa: "ˈtʃatʃiŋ ˈitu kəˈtʃil", bases: [{ word: "Cacing", base: "cacing" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3004"
+    target: "bebek"
+    ipa: "ˈbebɛk"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini bebek.", ipa: "ˈini ˈbebɛk", bases: [{ word: "Ini", base: "ini" }, { word: "bebek", base: "bebek" }] }
+      - { target: "Bebek itu kecil.", ipa: "ˈbebɛk ˈitu kəˈtʃil", bases: [{ word: "Bebek", base: "bebek" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3005"
+    target: "angsa"
+    ipa: "ˈaŋsa"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini angsa.", ipa: "ˈini ˈaŋsa", bases: [{ word: "Ini", base: "ini" }, { word: "angsa", base: "angsa" }] }
+      - { target: "Angsa itu besar.", ipa: "ˈaŋsa ˈitu bəˈsar", bases: [{ word: "Angsa", base: "angsa" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-3006"
+    target: "merpati"
+    ipa: "mərˈpati"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini merpati.", ipa: "ˈini mərˈpati", bases: [{ word: "Ini", base: "ini" }, { word: "merpati", base: "merpati" }] }
+      - { target: "Merpati itu kecil.", ipa: "mərˈpati ˈitu kəˈtʃil", bases: [{ word: "Merpati", base: "merpati" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-3007"
+    target: "elang"
+    ipa: "əˈlaŋ"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini elang.", ipa: "ˈini əˈlaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "elang", base: "elang" }] }
+      - { target: "Elang itu besar.", ipa: "əˈlaŋ ˈitu bəˈsar", bases: [{ word: "Elang", base: "elang" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-3008"
+    target: "kerbau"
+    ipa: "kərˈbau"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kerbau.", ipa: "ˈini kərˈbau", bases: [{ word: "Ini", base: "ini" }, { word: "kerbau", base: "kerbau" }] }
+      - { target: "Kerbau itu besar.", ipa: "kərˈbau ˈitu bəˈsar", bases: [{ word: "Kerbau", base: "kerbau" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-3009"
+    target: "zebra"
+    ipa: "ˈzebra"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini zebra.", ipa: "ˈini ˈzebra", bases: [{ word: "Ini", base: "ini" }, { word: "zebra", base: "zebra" }] }
+      - { target: "Zebra itu besar.", ipa: "ˈzebra ˈitu bəˈsar", bases: [{ word: "Zebra", base: "zebra" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-3010"
+    target: "jerapah"
+    ipa: "dʒəˈrapah"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini jerapah.", ipa: "ˈini dʒəˈrapah", bases: [{ word: "Ini", base: "ini" }, { word: "jerapah", base: "jerapah" }] }
+      - { target: "Jerapah itu besar.", ipa: "dʒəˈrapah ˈitu bəˈsar", bases: [{ word: "Jerapah", base: "jerapah" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-3011"
+    target: "badak"
+    ipa: "ˈbadak"
+    pos: "noun"
+    tags: ["noun", "animals"]
+    bases: "self"
+    examples:
+      - { target: "Ini badak.", ipa: "ˈini ˈbadak", bases: [{ word: "Ini", base: "ini" }, { word: "badak", base: "badak" }] }
+      - { target: "Badak itu besar.", ipa: "ˈbadak ˈitu bəˈsar", bases: [{ word: "Badak", base: "badak" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }

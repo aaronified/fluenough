@@ -1,0 +1,130 @@
+schema: 1
+id: "id-en-grammar-word-order-sentences"
+kind: "layer"
+core: "id-grammar-word-order-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order in sentences"
+description: "Fourteen short sentences that show the order subject, verb, object, sentences with no verb to be, -nya, ada, punya, adalah and yang. Some are Wiktionary or Wikipedia examples; the rest are written from the table. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "id-0400":
+    native: "Mother drinks water."
+    notes:
+      "n1": "Subject, verb, object: Ibu (subject) minum (verb) air (object). Indonesian puts the doer first, as English does."
+    bases:
+      "Ibu": "mother"
+      "minum": "drink"
+      "air": "water"
+  "id-0401":
+    native: "We wait for mother here."
+    notes:
+      "n1": "Subject, verb, object, then the place: kami tunggu ibu di sini. The verb has no ending for the person."
+    bases:
+      "Kami": "we"
+      "tunggu": "wait for"
+      "ibu": "mother"
+      "di": "at; in; on"
+      "sini": "here"
+  "id-0402":
+    native: "They go home now."
+    notes:
+      "n1": "The time word sekarang (now) goes at the end here; Indonesian also allows it at the start."
+    bases:
+      "Mereka": "they"
+      "pulang": "go home"
+      "sekarang": "now"
+  "id-0403":
+    native: "My older sibling is clever."
+    notes:
+      "n1": "There is no verb to be: the noun phrase kakak saya is simply followed by pintar. Saya comes after the noun it owns. Source: Wikipedia's page on Indonesian grammar gives rumah saya, my house."
+    bases:
+      "Kakak": "older sibling"
+      "saya": "I"
+      "pintar": "clever"
+  "id-0404":
+    native: "This house is new."
+    notes:
+      "n1": "No verb to be: rumah ini (this house) then baru (new). The describing word follows the noun."
+    bases:
+      "Rumah": "house"
+      "ini": "this"
+      "baru": "new"
+  "id-0405":
+    native: "His name is Budi."
+    notes:
+      "n1": "The ending -nya on nama means his or her. Wiktionary's entry -nya gives ibunya, his or her mother, as an example."
+    bases:
+      "Namanya": "his or her name"
+      "Budi": "Budi"
+  "id-0406":
+    native: "His mother is good."
+    notes:
+      "n1": "ibu + -nya = his or her mother; then baik (good), with no verb to be. Source: Wiktionary's entry -nya."
+    bases:
+      "Ibunya": "his or her mother"
+      "baik": "good"
+  "id-0407":
+    native: "There is a child in the house."
+    notes:
+      "n1": "Ada at the start says there is. Wiktionary's entry ada gives its sense there is, as in Ada tiga pilihan yang tersedia."
+    bases:
+      "Ada": "there is; to be present"
+      "anak": "child"
+      "di": "at; in; on"
+      "rumah": "house"
+  "id-0408":
+    native: "Mother is at home."
+    notes:
+      "n1": "Ada says someone is at a place: Ibu ada di rumah. Wiktionary's entry ada gives Ia ada di sana, he or she is over there."
+    bases:
+      "Ibu": "mother"
+      "ada": "there is; to be present"
+      "di": "at; in; on"
+      "rumah": "house"
+  "id-0409":
+    native: "We have a big house."
+    notes:
+      "n1": "Punya is to have: kami punya rumah. The describing word besar follows rumah. Wiktionary's entry punya gives Saya punya kamus baru."
+    bases:
+      "Kami": "we"
+      "punya": "have"
+      "rumah": "house"
+      "besar": "big"
+  "id-0410":
+    native: "I have an older sibling."
+    notes:
+      "n1": "Punya is to have, to own. The sentence has the order subject, verb, object."
+    bases:
+      "Saya": "I"
+      "punya": "have"
+      "kakak": "older sibling"
+  "id-0411":
+    native: "This is our house."
+    notes:
+      "n1": "Adalah is a formal word for is. Everyday speech leaves it out: Ini rumah kami. Wiktionary's entry adalah says to be can be said by putting words side by side, and adalah makes the meaning clearer."
+    bases:
+      "Ini": "this"
+      "adalah": "is (formal)"
+      "rumah": "house"
+      "kami": "we"
+  "id-0412":
+    native: "I want the small one."
+    notes:
+      "n1": "Yang the one that: yang kecil is the small one. Wiktionary's entry yang gives Dia mau yang hijau, he wants the green one."
+    bases:
+      "Saya": "I"
+      "mau": "want"
+      "yang": "that; which; the one that"
+      "kecil": "small"
+  "id-0413":
+    native: "The child who is small is my younger sibling."
+    notes:
+      "n1": "Yang joins a noun and its description: anak yang kecil, the child who is small. Wikipedia's page on Indonesian grammar gives kereta yang merah, the red car."
+    bases:
+      "Anak": "child"
+      "yang": "that; which; the one that"
+      "kecil": "small"
+      "itu": "that"
+      "adik": "younger sibling"
+      "saya": "I"

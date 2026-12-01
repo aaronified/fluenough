@@ -1,0 +1,294 @@
+schema: 1
+id: "id-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2910"
+    target: "baju"
+    ipa: "ˈbadʒu"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini baju.", ipa: "ˈini ˈbadʒu", bases: [{ word: "Ini", base: "ini" }, { word: "baju", base: "baju" }] }
+      - { target: "Saya punya baju.", ipa: "ˈsaja ˈpuɲa ˈbadʒu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "baju", base: "baju" }] }
+  - id: "id-2911"
+    target: "kemeja"
+    ipa: "kəˈmɛdʒa"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kemeja.", ipa: "ˈini kəˈmɛdʒa", bases: [{ word: "Ini", base: "ini" }, { word: "kemeja", base: "kemeja" }] }
+      - { target: "Saya punya kemeja.", ipa: "ˈsaja ˈpuɲa kəˈmɛdʒa", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kemeja", base: "kemeja" }] }
+  - id: "id-2912"
+    target: "celana"
+    ipa: "tʃəˈlana"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini celana.", ipa: "ˈini tʃəˈlana", bases: [{ word: "Ini", base: "ini" }, { word: "celana", base: "celana" }] }
+      - { target: "Saya punya celana.", ipa: "ˈsaja ˈpuɲa tʃəˈlana", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "celana", base: "celana" }] }
+  - id: "id-2913"
+    target: "rok"
+    ipa: "rɔk"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini rok.", ipa: "ˈini rɔk", bases: [{ word: "Ini", base: "ini" }, { word: "rok", base: "rok" }] }
+      - { target: "Rok itu besar.", ipa: "rɔk ˈitu bəˈsar", bases: [{ word: "Rok", base: "rok" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2914"
+    target: "jaket"
+    ipa: "ˈdʒakɛt"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini jaket.", ipa: "ˈini ˈdʒakɛt", bases: [{ word: "Ini", base: "ini" }, { word: "jaket", base: "jaket" }] }
+      - { target: "Saya punya jaket.", ipa: "ˈsaja ˈpuɲa ˈdʒakɛt", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "jaket", base: "jaket" }] }
+  - id: "id-2915"
+    target: "topi"
+    ipa: "ˈtopi"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini topi.", ipa: "ˈini ˈtopi", bases: [{ word: "Ini", base: "ini" }, { word: "topi", base: "topi" }] }
+      - { target: "Topi itu kecil.", ipa: "ˈtopi ˈitu kəˈtʃil", bases: [{ word: "Topi", base: "topi" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2916"
+    target: "sepatu"
+    ipa: "səˈpatu"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sepatu.", ipa: "ˈini səˈpatu", bases: [{ word: "Ini", base: "ini" }, { word: "sepatu", base: "sepatu" }] }
+      - { target: "Saya punya sepatu.", ipa: "ˈsaja ˈpuɲa səˈpatu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sepatu", base: "sepatu" }] }
+  - id: "id-2917"
+    target: "dasi"
+    ipa: "ˈdasi"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini dasi.", ipa: "ˈini ˈdasi", bases: [{ word: "Ini", base: "ini" }, { word: "dasi", base: "dasi" }] }
+      - { target: "Saya punya dasi.", ipa: "ˈsaja ˈpuɲa ˈdasi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "dasi", base: "dasi" }] }
+  - id: "id-2918"
+    target: "kacamata"
+    ipa: "katʃaˈmata"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini kacamata.", ipa: "ˈini katʃaˈmata", bases: [{ word: "Ini", base: "ini" }, { word: "kacamata", base: "kacamata" }] }
+      - { target: "Di mana kacamata?", ipa: "di ˈmana katʃaˈmata", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "kacamata", base: "kacamata" }] }
+  - id: "id-2919"
+    target: "cincin"
+    ipa: "ˈtʃintʃin"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini cincin.", ipa: "ˈini ˈtʃintʃin", bases: [{ word: "Ini", base: "ini" }, { word: "cincin", base: "cincin" }] }
+      - { target: "Saya punya cincin.", ipa: "ˈsaja ˈpuɲa ˈtʃintʃin", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "cincin", base: "cincin" }] }
+  - id: "id-2920"
+    target: "kalung"
+    ipa: "ˈkaluŋ"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini kalung.", ipa: "ˈini ˈkaluŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kalung", base: "kalung" }] }
+      - { target: "Saya punya kalung.", ipa: "ˈsaja ˈpuɲa ˈkaluŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kalung", base: "kalung" }] }
+  - id: "id-2921"
+    target: "anting"
+    ipa: "ˈantiŋ"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini anting.", ipa: "ˈini ˈantiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "anting", base: "anting" }] }
+      - { target: "Saya punya anting.", ipa: "ˈsaja ˈpuɲa ˈantiŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "anting", base: "anting" }] }
+  - id: "id-2922"
+    target: "gelang"
+    ipa: "ɡəˈlaŋ"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini gelang.", ipa: "ˈini ɡəˈlaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "gelang", base: "gelang" }] }
+      - { target: "Saya punya gelang.", ipa: "ˈsaja ˈpuɲa ɡəˈlaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "gelang", base: "gelang" }] }
+  - id: "id-2923"
+    target: "sarung"
+    ipa: "ˈsaruŋ"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sarung.", ipa: "ˈini ˈsaruŋ", bases: [{ word: "Ini", base: "ini" }, { word: "sarung", base: "sarung" }] }
+      - { target: "Saya punya sarung.", ipa: "ˈsaja ˈpuɲa ˈsaruŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sarung", base: "sarung" }] }
+  - id: "id-2924"
+    target: "kebaya"
+    ipa: "kəˈbaja"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kebaya.", ipa: "ˈini kəˈbaja", bases: [{ word: "Ini", base: "ini" }, { word: "kebaya", base: "kebaya" }] }
+      - { target: "Saya punya kebaya.", ipa: "ˈsaja ˈpuɲa kəˈbaja", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kebaya", base: "kebaya" }] }
+  - id: "id-2925"
+    target: "batik"
+    ipa: "ˈbatik"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini batik.", ipa: "ˈini ˈbatik", bases: [{ word: "Ini", base: "ini" }, { word: "batik", base: "batik" }] }
+      - { target: "Saya punya batik.", ipa: "ˈsaja ˈpuɲa ˈbatik", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "batik", base: "batik" }] }
+  - id: "id-2926"
+    target: "mantel"
+    ipa: "ˈmantəl"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini mantel.", ipa: "ˈini ˈmantəl", bases: [{ word: "Ini", base: "ini" }, { word: "mantel", base: "mantel" }] }
+      - { target: "Saya punya mantel.", ipa: "ˈsaja ˈpuɲa ˈmantəl", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "mantel", base: "mantel" }] }
+  - id: "id-2927"
+    target: "syal"
+    ipa: "ʃal"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini syal.", ipa: "ˈini ʃal", bases: [{ word: "Ini", base: "ini" }, { word: "syal", base: "syal" }] }
+      - { target: "Saya punya syal.", ipa: "ˈsaja ˈpuɲa ʃal", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "syal", base: "syal" }] }
+  - id: "id-2928"
+    target: "pakaian"
+    ipa: "pakaˈian"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini pakaian.", ipa: "ˈini pakaˈian", bases: [{ word: "Ini", base: "ini" }, { word: "pakaian", base: "pakaian" }] }
+      - { target: "Pakaian saya bersih.", ipa: "pakaˈian ˈsaja bərˈsih", bases: [{ word: "Pakaian", base: "pakaian" }, { word: "saya", base: "saya" }, { word: "bersih", base: "bersih" }] }
+  - id: "id-2929"
+    target: "seragam"
+    ipa: "səˈraɡam"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini seragam.", ipa: "ˈini səˈraɡam", bases: [{ word: "Ini", base: "ini" }, { word: "seragam", base: "seragam" }] }
+      - { target: "Saya punya seragam.", ipa: "ˈsaja ˈpuɲa səˈraɡam", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "seragam", base: "seragam" }] }
+  - id: "id-2930"
+    target: "kain"
+    ipa: "ˈkain"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kain.", ipa: "ˈini ˈkain", bases: [{ word: "Ini", base: "ini" }, { word: "kain", base: "kain" }] }
+      - { target: "Saya punya kain.", ipa: "ˈsaja ˈpuɲa ˈkain", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kain", base: "kain" }] }
+  - id: "id-2931"
+    target: "jas"
+    ipa: "dʒas"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini jas.", ipa: "ˈini dʒas", bases: [{ word: "Ini", base: "ini" }, { word: "jas", base: "jas" }] }
+      - { target: "Saya punya jas.", ipa: "ˈsaja ˈpuɲa dʒas", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "jas", base: "jas" }] }
+  - id: "id-2932"
+    target: "blus"
+    ipa: "blus"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini blus.", ipa: "ˈini blus", bases: [{ word: "Ini", base: "ini" }, { word: "blus", base: "blus" }] }
+      - { target: "Saya punya blus.", ipa: "ˈsaja ˈpuɲa blus", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "blus", base: "blus" }] }
+  - id: "id-2933"
+    target: "sweter"
+    ipa: "ˈswetər"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini sweter.", ipa: "ˈini ˈswetər", bases: [{ word: "Ini", base: "ini" }, { word: "sweter", base: "sweter" }] }
+      - { target: "Saya punya sweter.", ipa: "ˈsaja ˈpuɲa ˈswetər", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sweter", base: "sweter" }] }
+  - id: "id-2934"
+    target: "kancing"
+    ipa: "ˈkantʃiŋ"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kancing.", ipa: "ˈini ˈkantʃiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kancing", base: "kancing" }] }
+      - { target: "Saya punya kancing.", ipa: "ˈsaja ˈpuɲa ˈkantʃiŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kancing", base: "kancing" }] }
+  - id: "id-2935"
+    target: "saku"
+    ipa: "ˈsaku"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    bases: "self"
+    examples:
+      - { target: "Ini saku.", ipa: "ˈini ˈsaku", bases: [{ word: "Ini", base: "ini" }, { word: "saku", base: "saku" }] }
+      - { target: "Saku itu kecil.", ipa: "ˈsaku ˈitu kəˈtʃil", bases: [{ word: "Saku", base: "saku" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2936"
+    target: "kerah"
+    ipa: "kəˈrah"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kerah.", ipa: "ˈini kəˈrah", bases: [{ word: "Ini", base: "ini" }, { word: "kerah", base: "kerah" }] }
+      - { target: "Kerah itu besar.", ipa: "kəˈrah ˈitu bəˈsar", bases: [{ word: "Kerah", base: "kerah" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2937"
+    target: "kaus"
+    ipa: "ˈkaus"
+    pos: "noun"
+    tags: ["noun", "clothes"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kaus saya.", ipa: "ˈini ˈkaus ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "kaus", base: "kaus" }, { word: "saya", base: "saya" }] }
+      - { target: "Saya punya kaus.", ipa: "ˈsaja ˈpuɲa ˈkaus", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kaus", base: "kaus" }] }

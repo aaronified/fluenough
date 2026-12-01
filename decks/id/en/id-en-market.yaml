@@ -1,0 +1,135 @@
+schema: 1
+id: "id-en-market"
+kind: "layer"
+core: "id-market"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Market"
+description: "Words for market, A1 level. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+
+cards:
+  "id-2420":
+    native: "market"
+    notes:
+      "n1": "Pasar is a market, a place where goods are bought and sold."
+    examples:
+      "Ini pasar.":
+        native: "This is a market."
+        bases:
+          "Ini": "this"
+          "pasar": "market"
+      "Saya di pasar.":
+        native: "I am at the market."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "pasar": "market"
+  "id-2421":
+    native: "shop"
+    examples:
+      "Saya di toko.":
+        native: "I am at the shop."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "toko": "shop"
+      "Ini toko saya.":
+        native: "This is my shop."
+        bases:
+          "Ini": "this"
+          "toko": "shop"
+          "saya": "I"
+  "id-2422":
+    native: "small shop; food stall"
+    notes:
+      "n1": "Warung is a small shop or a food stall."
+    examples:
+      "Saya di warung.":
+        native: "I am at the warung."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "warung": "small shop"
+      "Ini warung.":
+        native: "This is a warung."
+        bases:
+          "Ini": "this"
+          "warung": "small shop"
+  "id-2423":
+    native: "shop"
+    notes:
+      "n1": "The e in kedai is a schwa, the vowel of 'about'."
+    examples:
+      "Saya di kedai.":
+        native: "I am at the shop."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "kedai": "shop"
+      "Ini kedai saya.":
+        native: "This is my shop."
+        bases:
+          "Ini": "this"
+          "kedai": "shop"
+          "saya": "I"
+  "id-2424":
+    native: "kiosk"
+    notes:
+      "n1": "Kios is a kiosk, a small stall."
+    examples:
+      "Saya di kios.":
+        native: "I am at the kiosk."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "kios": "kiosk"
+      "Ini kios saya.":
+        native: "This is my kiosk."
+        bases:
+          "Ini": "this"
+          "kios": "kiosk"
+          "saya": "I"
+  "id-2425":
+    native: "shopping centre; mall"
+    notes:
+      "n1": "Mal is a shopping centre, from English mall."
+    examples:
+      "Saya di mal.":
+        native: "I am at the mall."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "mal": "shopping centre"
+      "Ini mal.":
+        native: "This is a mall."
+        bases:
+          "Ini": "this"
+          "mal": "shopping centre"
+  "id-2426":
+    native: "convenience store"
+    notes:
+      "n1": "The e in minimarket is a schwa, the vowel of 'about'."
+    examples:
+      "Saya di minimarket.":
+        native: "I am at the convenience store."
+        bases:
+          "Saya": "I"
+          "di": "at; in; on"
+          "minimarket": "convenience store"
+      "Ini minimarket.":
+        native: "This is a convenience store."
+        bases:
+          "Ini": "this"
+          "minimarket": "convenience store"
+  "id-2427":
+    native: "bargain"
+    notes:
+      "n1": "Menawar is to bargain over a price, as in menawar harga. It is me- with tawar, which also means bland. Bargaining is normal in a pasar but not in a shop with fixed prices."
+    examples:
+      "Saya menawar harga di pasar.":
+        native: "I bargain over the price at the market."
+        bases: { "Saya": "I", "menawar": "bargain", "harga": "price", "di": "at", "pasar": "market" }
+      "Ibu suka menawar di pasar.":
+        native: "Mother likes to bargain at the market."
+        bases: { "Ibu": "mother", "suka": "like", "menawar": "bargain", "di": "at", "pasar": "market" }
