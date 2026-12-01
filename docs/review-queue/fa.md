@@ -35,9 +35,8 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-1904 | describing | reading | Initial ع is written as a plain a (ajib); the old apostrophe was removed for consistency; confirm the convention | FA-130 | 2026-12-01 |
 | fa-2310 | food | reading | Initial ع is written as a plain a (adas); the old apostrophe was removed for consistency; confirm the reading | FA-130 | 2026-12-01 |
 | fa-1885 | describing | reading | Read gorosne; Tehran speech also says gorsene, so check which is the standard | FA-130 | 2026-12-01 |
-| fa-1897 | describing | reading | Read toruš with a linking o; check it against the spelling tors | FA-130 | 2026-12-01 |
+| fa-1897 | describing | reading | Read toroš (the Iranian romanisation); check against the spelling torš | FA-130 | 2026-12-01 |
 | fa-1894 | describing | reading | Read xošmaza as spelled; spoken Tehran Persian ends in e (xošmaze); check | FA-130 | 2026-12-01 |
-| fa-1866 | describing | reading | Read naw as spelled; Tehran speech says now; check which to teach | FA-130 | 2026-12-01 |
 | fa-1655 | everyday-verbs | reading | Corrected from a reading with sh to neveštan; confirm the vowels of the first two syllables | FA-130 | 2026-12-01 |
 | fa-1652 | everyday-verbs | note | The note gives the present stem as row; the present unit writes rav before an ending; check both | FA-130 | 2026-12-01 |
 | fa-1657 | everyday-verbs | note | The note writes the present stem as šnaw; the spoken stem is šenav or šenow; check | FA-130 | 2026-12-01 |
@@ -48,7 +47,6 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-1740 | adverbs | meaning | Glossed again; more; the same word also means open, so check the learner sense | FA-130 | 2026-12-01 |
 | fa-1816 | quantities | meaning | Glossed tonne; the same spelling also reads tan, body, so check the sense | FA-130 | 2026-12-01 |
 | fa-1793 | quantities | reading | The gram is read geram; the same spelling read garm means hot; check the reading | FA-130 | 2026-12-01 |
-| fa-1798 | quantities | reading | Read tika; Tehran speech says tekke or tike; check | FA-130 | 2026-12-01 |
 | fa-1800 | quantities | example | yek qit'e, lotfan is composed from a frame; check it is natural for a piece | FA-130 | 2026-12-01 |
 | fa-1803 | quantities | meaning | Glossed whole; all of; as tamâm ast it means finished; check the learner sense | FA-130 | 2026-12-01 |
 | fa-1803 | quantities | example | tamâm âb, lotfan is composed from a frame; check it is natural | FA-130 | 2026-12-01 |
@@ -84,7 +82,7 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-2648 | body | meaning | pâ is both leg and foot; glossed leg; check the learner sense | FA-130 | 2026-12-01 |
 | fa-2647 | body | meaning | kamar means waist and also lower back; check the gloss | FA-130 | 2026-12-01 |
 | fa-2657 | body | reading | Medial ع is read as a glottal stop (meʿde); check the Tehran reading | FA-130 | 2026-12-01 |
-| fa-2793 | things | reading | Read čakuš; Tehran speech says čakkoš; check | FA-130 | 2026-12-01 |
+| fa-2793 | things | reading | Read čakoš as the Iranian romanisation gives it; Tehran speech may say čakkoš; check | FA-130 | 2026-12-01 |
 | fa-2745 | places | reading | Corrected from a reading with sh to âtašnešâni; confirm the vowels | FA-130 | 2026-12-01 |
 | fa-2746 | places | meaning | Glossed emergency department; the word also means ambulance or emergency; check the gloss | FA-130 | 2026-12-01 |
 | fa-1465 | family | meaning | Glossed co-brother-in-law; check the English gloss and the use | FA-130 | 2026-12-01 |
