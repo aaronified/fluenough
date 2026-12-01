@@ -737,6 +737,49 @@ void main() {
         expect(d.missing('hi', english), isEmpty);
       });
 
+      test('a download cut short never leaves a deck with neither its old '
+          'file nor its new one', () async {
+        // A deck late in the language, which GitHub moves to a new path.
+        final first = downloads();
+        await first.open();
+        expect(await first.ensureIndex(), isTrue);
+        final before = first.index!.language('hi')!.filesFor(english);
+        final order = <String>[
+          for (final f in before)
+            if (f.deck case final deck?) deck,
+        ].toSet().toList();
+        final moved = before.lastWhere((f) => f.deck == order.last);
+        final newPath = moved.path.replaceFirst('.yaml', '-moved.yaml');
+        final text = remote.files.remove(moved.path)!;
+        remote.files[newPath] = text;
+        // The phone has the old file only; the new one does not come.
+        phone = MemoryDownloadedDecks(<IndexFile, String>{moved: text});
+        remote.failures[newPath] = FetchFailure.offline;
+
+        final d = downloads();
+        await d.open();
+        expect(await d.ensureIndex(), isTrue);
+        final after = <String>[
+          for (final f in d.index!.language('hi')!.filesFor(english))
+            if (f.deck case final deck?) deck,
+        ].toSet().toList();
+        expect(
+          after.indexOf(order.last),
+          greaterThanOrEqualTo(DeckDownloads.decksPerWrite),
+          reason: 'the moved deck comes in a later write than the first',
+        );
+        expect(
+          await d.downloadRest('hi', english),
+          DeckDownloadFailure.offline,
+        );
+        expect(phone.files.length, greaterThan(1), reason: 'a write was kept');
+        expect(
+          phone.files.containsKey(moved.path),
+          isTrue,
+          reason: 'the old file stays until the new one is in',
+        );
+      });
+
       test('throws away a file that does not match its hash', () async {
         final path = remote.files.keys.firstWhere(
           (p) => p.endsWith('hi-path.yaml'),

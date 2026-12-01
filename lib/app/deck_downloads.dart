@@ -1511,7 +1511,15 @@ class DeckDownloads extends ChangeNotifier {
     );
     _notify();
     final batches = groups ? _batches(fetch) : <List<IndexFile>>[fetch];
-    var remove = changes.remove;
+    // A file replaced under another path goes with the write that brings
+    // the file of its role, and any left over with the last write
+    // (APP-LAYER-011): a download cut short never leaves a deck with
+    // neither its old file nor its new one.
+    final replaced = <String, List<String>>{};
+    for (final path in changes.remove) {
+      final role = _onPhone[path]?.role ?? 'file:$path';
+      (replaced[role] ??= <String>[]).add(path);
+    }
     final fetched = _fetched[language] = <String>{};
     void kept(IndexFont font) {
       done++;
@@ -1528,7 +1536,12 @@ class DeckDownloads extends ChangeNotifier {
     try {
       final fontFailure = await _downloadFonts(language, fonts, kept);
       if (fontFailure != null) return fontFailure;
-      for (final batch in batches) {
+      for (final (i, batch) in batches.indexed) {
+        final remove = <String>[
+          for (final file in batch) ...?replaced.remove(file.role),
+          if (i == batches.length - 1)
+            for (final rest in replaced.values) ...rest,
+        ];
         final result = await _fetchFiles(language, batch, (file) {
           fetched.add(file.path);
           done++;
@@ -1550,7 +1563,6 @@ class DeckDownloads extends ChangeNotifier {
         }
         final failure = await _keep(language, got, remove);
         if (failure != null) return _failed(language, failure);
-        remove = const <String>[];
       }
     } finally {
       _progress.remove(language);
