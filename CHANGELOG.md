@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - **Right-to-left sentences build right to left.** In Persian, Pashto and Yiddish drills the word tiles now start on the right, and a quoted word keeps its punctuation on the correct side.
+- **German nouns keep their capital letter in fill-in-the-word sentences.** The choices and the finished sentence now spell a noun the way German writes it, such as Hund, not hund.
 - **Decks opens faster.** The Decks tab no longer works out every unit of your course each time it opens, and the app no longer builds it behind your taps.
 - **Updating no longer makes the next start slow.** Your decks are not read again from scratch after an app update unless the update changes how they are read.
 
