@@ -496,7 +496,8 @@ void main() {
         });
 
         test(
-          'the backup runs once, with the download, not on Install',
+          'the backup runs with the download, and afresh on each Install of '
+          'the kept file',
           () async {
             final backedUp = <String>[];
             final files = MemoryDownloadStore();
@@ -517,7 +518,7 @@ void main() {
             updates.appResumed();
             await updates.installDownloaded();
             await updates.installDownloaded();
-            expect(backedUp, <String>[_newer]);
+            expect(backedUp, <String>[_newer, _newer, _newer]);
             expect(installer.reopened, hasLength(2));
           },
         );
