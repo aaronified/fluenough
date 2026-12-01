@@ -78,14 +78,28 @@ abstract interface class LinkOpener {
   Future<bool> open(String url);
 }
 
+/// Whether [url] is one the app opens: an `https` page, the report's
+/// `mailto` and the support page's own `upi` payment. Anything else a deck
+/// could carry (`tel:`, `intent:`, `javascript:`, `file:`, `http:`) is
+/// refused, so that the caller offers the text to copy instead
+/// (APP-CROSS-001).
+bool isOpenableLink(String url) {
+  final uri = Uri.tryParse(url);
+  if (uri == null) return false;
+  final scheme = uri.scheme.toLowerCase();
+  return scheme == 'https' || scheme == 'mailto' || scheme == 'upi';
+}
+
 /// [LinkOpener] through url_launcher, always in another app, never a view
 /// inside this one: F-Droid opens its own pages, and the browser can
-/// download a release (ADR-0017).
+/// download a release (ADR-0017). It opens only the links [isOpenableLink]
+/// allows.
 class LauncherLinks implements LinkOpener {
   const LauncherLinks();
 
   @override
   Future<bool> open(String url) async {
+    if (!isOpenableLink(url)) return false;
     try {
       return await launchUrl(
         Uri.parse(url),
