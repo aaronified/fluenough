@@ -63,6 +63,7 @@ class TodayPage extends StatelessWidget {
       ),
       CatalogStatus.ready => VisibleListenableBuilder(
         warmUp: true,
+        label: 'today',
         listenable: Listenable.merge(<Listenable>[
           state.progress,
           state.settings,

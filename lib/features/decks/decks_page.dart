@@ -618,6 +618,7 @@ class _DecksPageState extends State<DecksPage> {
     }
     return VisibleListenableBuilder(
       warmUp: true,
+      label: 'decks',
       listenable: Listenable.merge(<Listenable>[
         state.progress,
         state.settings,

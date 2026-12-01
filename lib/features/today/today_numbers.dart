@@ -142,7 +142,13 @@ class TodayNumbers {
 
   /// [onScreen]: whether Today is on view, so that the pace may be worked
   /// out ([todayPaceOf]).
-  factory TodayNumbers.of(AppState state, {bool onScreen = true}) {
+  factory TodayNumbers.of(AppState state, {bool onScreen = true}) =>
+      state.memoToday<TodayNumbers>(
+        onScreen,
+        () => TodayNumbers._worked(state, onScreen: onScreen),
+      );
+
+  static TodayNumbers _worked(AppState state, {required bool onScreen}) {
     final now = state.now();
     final progress = state.progress;
     final decks = state.profileDecks;

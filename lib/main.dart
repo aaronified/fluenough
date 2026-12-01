@@ -60,6 +60,7 @@ import 'app/file_asr_pack_locator.dart';
 import 'core/updates/apk_install.dart';
 import 'core/updates/github_release_check.dart';
 import 'core/updates/github_release_notes.dart';
+import 'ui/widgets/visible_listenable_builder.dart';
 
 export 'app.dart' show FluenoughApp;
 
@@ -119,7 +120,9 @@ Future<void> main() async {
     deferFonts: true,
     // The index and the review queue parse on isolates (#1699).
     parseOffUi: true,
-    otherFontsDelay: const Duration(seconds: 20),
+    // Only the learner's and the content fonts at launch, the others when
+    // their language is used.
+    fontsOnDemand: true,
     // The culture pictures, as binary files (not in the deck files: they
     // are fetched on demand and pruned with their course).
     images: MediaImageCache(
@@ -217,6 +220,15 @@ Future<void> main() async {
         runLanguageJobInIsolate(job, onFallback: log.warning),
     languageVerifier: (job) => verifyInIsolate(job, onFallback: log.warning),
   );
+  // The hidden tabs are built in the background only after the launch
+  // window, and a slow build names itself in the marks.
+  VisibleListenableBuilder
+    ..warmUpDelay = const Duration(seconds: 6)
+    ..onSlowBuild = (label, ms, {required warm}) => marks.record(
+      'tab build $label',
+      ms,
+      extra: <String, Object?>{'warm': warm},
+    );
   final state = AppState(
     catalog: catalog,
     // The Find my level question banks, made once per language and deck set.
@@ -267,6 +279,9 @@ Future<void> main() async {
     mailShare: share,
     log: log,
     marks: marks,
+    // The start is left alone for a few seconds: no update check, no
+    // voice check of the languages not learned (device log, 0.13.1).
+    launchQuiet: const Duration(seconds: 8),
     releases: GitHubReleaseCheck(userAgent: 'fluenough/${AppInfo.version}'),
     releaseNotes: GitHubReleaseNotes(userAgent: 'fluenough/${AppInfo.version}'),
     // Backups, kept in the app's own storage, which an update leaves

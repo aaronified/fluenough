@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Settings opens smoothly right after launch.** The app no longer checks voices, updates and fonts for languages you do not learn while it starts, so tabs respond at once.
+
 ## [0.13.1] - 2026-11-29
 
 - **Research and standards.** Settings now has a Research and standards page, in place of Sources, listing the standards the app follows, the research behind how it teaches and where the decks' words come from, and saying which lines have been checked against the publisher.

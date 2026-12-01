@@ -80,12 +80,13 @@ void main() {
     ],
   });
 
-  DeckDownloads downloads({bool defer = true}) {
+  DeckDownloads downloads({bool defer = true, bool onDemand = false}) {
     final d = DeckDownloads(
       fetcher: FakeDeckRemote(const <String, String>{}),
       files: phone,
       clock: () => DateTime(2026, 11, 22),
       deferFonts: defer,
+      fontsOnDemand: onDemand,
       scriptFonts: ScriptFonts(
         register: (family, bytes) async => registered.add(family),
       ),
@@ -166,6 +167,42 @@ void main() {
     await d.open();
     await d.loadFontsInBackground();
     expect(registered, hasLength(all.length));
+  });
+
+  test('on demand, a Telugu learner never loads the other scripts at launch, '
+      'and a language\'s fonts load when it is used', () async {
+    final d = downloads(onDemand: true);
+    await d.open();
+    await d.loadFontsInBackground();
+    const wanted = <String>{
+      'FluenoughScript-telugu',
+      'FluenoughScript-latin',
+      'FluenoughScript-greek',
+      'FluenoughScript-cyrillic',
+    };
+    expect(registered.toSet(), wanted);
+    expect(phone.reads.any((p) => p.contains('NotoSansJP')), isFalse);
+    await d.loadFontsFor(const <String>['ja']);
+    expect(d.fonts.familyFor('han'), 'FluenoughScript-han');
+    expect(d.fonts.familyFor('kana'), 'FluenoughScript-kana');
+    expect(d.fonts.familyFor('devanagari'), isNull);
+    // Asked again, nothing is read twice.
+    final reads = phone.reads.length;
+    await d.loadFontsFor(const <String>['ja', 'te']);
+    expect(phone.reads, hasLength(reads));
+  });
+
+  test('on demand without the index, only the content fonts load at '
+      'launch', () async {
+    phone.notes.remove('index.json');
+    final d = downloads(onDemand: true);
+    await d.open();
+    await d.loadFontsInBackground();
+    expect(registered.toSet(), <String>{
+      'FluenoughScript-latin',
+      'FluenoughScript-greek',
+      'FluenoughScript-cyrillic',
+    });
   });
 
   test('nothing is loaded in the background without deferring', () async {
