@@ -1,0 +1,106 @@
+# Unit fa-market of the Persian A1 path (worker fa-D). 8 words for the market and trade. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry.
+schema: 1
+id: "fa-market"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2420"
+    target: "بازار"
+    reading: "bâzâr"
+    ipa: "bɒːˈzɒːɾ"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "بازار اینجا است.", reading: "bâzâr injâ ast.", ipa: "bɒːˈzɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بازار خوب است.", reading: "bâzâr xub ast.", ipa: "bɒːˈzɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2421"
+    target: "مغازه"
+    reading: "maqâze"
+    ipa: "mæɢɒːˈze"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%BA%D8%A7%D8%B2%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "مغازه اینجا است.", reading: "maqâze injâ ast.", ipa: "mæɢɒːˈze inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مغازه کوچک است.", reading: "maqâze kuček ast.", ipa: "mæɢɒːˈze kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2422"
+    target: "جنس"
+    reading: "jins"
+    ipa: "dʒins"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "جنس خوب است.", reading: "jins xub ast.", ipa: "dʒins xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جنس من اینجا است.", reading: "jins-e man injâ ast.", ipa: "ˈdʒinse mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2423"
+    target: "نرخ"
+    reading: "nerx"
+    ipa: "neɾx"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B1%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "نرخ اینجا است.", reading: "nerx injâ ast.", ipa: "neɾx inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نرخ خوب است.", reading: "nerx xub ast.", ipa: "neɾx xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2424"
+    target: "کالا"
+    reading: "kâlâ"
+    ipa: "kɒːˈlɒː"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%84%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "کالا اینجا است.", reading: "kâlâ injâ ast.", ipa: "kɒːˈlɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کالا آنجا است.", reading: "kâlâ ânjâ ast.", ipa: "kɒːˈlɒː ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2425"
+    target: "خریدار"
+    reading: "xaridâr"
+    ipa: "xæɾiˈdɒːɾ"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "خریدار اینجا است.", reading: "xaridâr injâ ast.", ipa: "xæɾiˈdɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خریدار خوب است.", reading: "xaridâr xub ast.", ipa: "xæɾiˈdɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2426"
+    target: "فروشنده"
+    reading: "forušande"
+    ipa: "foɾuʃænˈde"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D9%88%D8%B4%D9%86%D8%AF%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "فروشنده اینجا است.", reading: "forušande injâ ast.", ipa: "foɾuʃænˈde inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فروشنده آنجا است.", reading: "forušande ânjâ ast.", ipa: "foɾuʃænˈde ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2427"
+    target: "معامله"
+    reading: "moʿâmele"
+    ipa: "moʔɒːmeˈle"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%A7%D9%85%D9%84%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "معامله خوب است.", reading: "moʿâmele xub ast.", ipa: "moʔɒːmeˈle xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "معامله اینجا است.", reading: "moʿâmele injâ ast.", ipa: "moʔɒːmeˈle inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
