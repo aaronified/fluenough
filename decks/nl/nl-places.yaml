@@ -1,0 +1,646 @@
+schema: 1
+id: "nl-places"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3300"
+    target: "ziekenhuis"
+    ipa: "ˈzikənɦœys"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ziekenhuizen" }]
+    examples:
+      - { target: "Het ziekenhuis is groot.", ipa: "ɦɛt ˈzikənɦœys ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "ziekenhuis", base: "ziekenhuis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar het ziekenhuis.", ipa: "ɪk ɣaː naːr ɦɛt ˈzikənɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "ziekenhuis", base: "ziekenhuis" }] }
+  - id: "nl-3301"
+    target: "winkel"
+    ipa: "ˈʋɪŋkəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winkels" }]
+    examples:
+      - { target: "De winkel is open.", ipa: "də ˈʋɪŋkəl ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "winkel", base: "winkel" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik ga naar de winkel.", ipa: "ɪk ɣaː naːr də ˈʋɪŋkəl", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "winkel", base: "winkel" }] }
+  - id: "nl-3302"
+    target: "restaurant"
+    ipa: "rɛstoːˈrɑnt"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "restaurants" }]
+    examples:
+      - { target: "Het restaurant is druk.", ipa: "ɦɛt rɛstoːˈrɑnt ɪs drʏk", bases: [{ word: "Het", base: "het" }, { word: "restaurant", base: "restaurant" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Wij eten in een restaurant.", ipa: "ʋɛi ˈeːtən ɪn ən rɛstoːˈrɑnt", bases: [{ word: "Wij", base: "wij" }, { word: "eten", base: "eten" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "restaurant", base: "restaurant" }] }
+  - id: "nl-3303"
+    target: "café"
+    ipa: "kaːˈfeː"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "cafés" }]
+    examples:
+      - { target: "Het café is klein.", ipa: "ɦɛt kaːˈfeː ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "café", base: "café" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik drink koffie in het café.", ipa: "ɪk drɪŋk ˈkɔfi ɪn ɦɛt kaːˈfeː", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "koffie", base: "koffie" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "café", base: "café" }] }
+  - id: "nl-3304"
+    target: "bank"
+    ipa: "bɑŋk"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "banken" }]
+    examples:
+      - { target: "De bank is dicht.", ipa: "də bɑŋk ɪs dɪxt", bases: [{ word: "De", base: "de" }, { word: "bank", base: "bank" }, { word: "is", base: "zijn" }, { word: "dicht", base: "dicht" }] }
+      - { target: "Ik heb geld van de bank.", ipa: "ɪk ɦɛp ɣɛlt vɑn də bɑŋk", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geld", base: "geld" }, { word: "van", base: "van" }, { word: "de", base: "de" }, { word: "bank", base: "bank" }] }
+  - id: "nl-3305"
+    target: "bibliotheek"
+    ipa: "biblioːˈteːk"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bibliotheken" }]
+    examples:
+      - { target: "De bibliotheek is open.", ipa: "də biblioːˈteːk ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "bibliotheek", base: "bibliotheek" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik ga naar de bibliotheek.", ipa: "ɪk ɣaː naːr də biblioːˈteːk", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "bibliotheek", base: "bibliotheek" }] }
+  - id: "nl-3306"
+    target: "park"
+    ipa: "pɑrk"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "parken" }]
+    examples:
+      - { target: "Het park is groot.", ipa: "ɦɛt pɑrk ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "park", base: "park" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik wandel in het park.", ipa: "ɪk ˈʋɑndəl ɪn ɦɛt pɑrk", bases: [{ word: "Ik", base: "ik" }, { word: "wandel", base: "wandelen" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "park", base: "park" }] }
+  - id: "nl-3307"
+    target: "strand"
+    ipa: "strɑnt"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stranden" }]
+    examples:
+      - { target: "Het strand is breed.", ipa: "ɦɛt strɑnt ɪs breːt", bases: [{ word: "Het", base: "het" }, { word: "strand", base: "strand" }, { word: "is", base: "zijn" }, { word: "breed", base: "breed" }] }
+      - { target: "Wij gaan naar het strand.", ipa: "ʋɛi ɣaːn naːr ɦɛt strɑnt", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "strand", base: "strand" }] }
+  - id: "nl-3308"
+    target: "kerk"
+    ipa: "kɛrk"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kerken" }]
+    examples:
+      - { target: "De kerk is oud.", ipa: "də kɛrk ɪs ɑut", bases: [{ word: "De", base: "de" }, { word: "kerk", base: "kerk" }, { word: "is", base: "zijn" }, { word: "oud", base: "oud" }] }
+      - { target: "Ik ga naar de kerk.", ipa: "ɪk ɣaː naːr də kɛrk", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "kerk", base: "kerk" }] }
+  - id: "nl-3309"
+    target: "museum"
+    ipa: "ˌmyˈzeːʏm"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "musea" }]
+    examples:
+      - { target: "Het museum is groot.", ipa: "ɦɛt ˌmyˈzeːʏm ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "museum", base: "museum" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar het museum.", ipa: "ɪk ɣaː naːr ɦɛt ˌmyˈzeːʏm", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "museum", base: "museum" }] }
+  - id: "nl-3310"
+    target: "hotel"
+    ipa: "ɦoːˈtɛl"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hotels" }]
+    examples:
+      - { target: "Het hotel is klein.", ipa: "ɦɛt ɦoːˈtɛl ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "hotel", base: "hotel" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik slaap in een hotel.", ipa: "ɪk slaːp ɪn ən ɦoːˈtɛl", bases: [{ word: "Ik", base: "ik" }, { word: "slaap", base: "slapen" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "hotel", base: "hotel" }] }
+  - id: "nl-3311"
+    target: "apotheek"
+    ipa: "ɑpoːˈteːk"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "apotheken" }]
+    examples:
+      - { target: "De apotheek is dicht.", ipa: "də ɑpoːˈteːk ɪs dɪxt", bases: [{ word: "De", base: "de" }, { word: "apotheek", base: "apotheek" }, { word: "is", base: "zijn" }, { word: "dicht", base: "dicht" }] }
+      - { target: "Ik ga naar de apotheek.", ipa: "ɪk ɣaː naːr də ɑpoːˈteːk", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "apotheek", base: "apotheek" }] }
+  - id: "nl-3312"
+    target: "postkantoor"
+    ipa: "ˈpɔstkɑntoːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "postkantoren" }]
+    examples:
+      - { target: "Het postkantoor is open.", ipa: "ɦɛt ˈpɔstkɑntoːr ɪs ˈoːpən", bases: [{ word: "Het", base: "het" }, { word: "postkantoor", base: "postkantoor" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik ga naar het postkantoor.", ipa: "ɪk ɣaː naːr ɦɛt ˈpɔstkɑntoːr", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "postkantoor", base: "postkantoor" }] }
+  - id: "nl-3313"
+    target: "bioscoop"
+    ipa: "ˈbiɔskoːp"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bioscopen" }]
+    examples:
+      - { target: "De bioscoop is druk.", ipa: "də ˈbiɔskoːp ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "bioscoop", base: "bioscoop" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Wij gaan naar de bioscoop.", ipa: "ʋɛi ɣaːn naːr də ˈbiɔskoːp", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "bioscoop", base: "bioscoop" }] }
+  - id: "nl-3314"
+    target: "theater"
+    ipa: "teːˈaːtər"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "theaters" }]
+    examples:
+      - { target: "Het theater is groot.", ipa: "ɦɛt teːˈaːtər ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "theater", base: "theater" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Wij gaan naar het theater.", ipa: "ʋɛi ɣaːn naːr ɦɛt teːˈaːtər", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "theater", base: "theater" }] }
+  - id: "nl-3315"
+    target: "dierentuin"
+    ipa: "ˈdiːrəntœyn"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dierentuinen" }]
+    examples:
+      - { target: "De dierentuin is groot.", ipa: "də ˈdiːrəntœyn ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "dierentuin", base: "dierentuin" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Wij gaan naar de dierentuin.", ipa: "ʋɛi ɣaːn naːr də ˈdiːrəntœyn", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "dierentuin", base: "dierentuin" }] }
+  - id: "nl-3316"
+    target: "bos"
+    ipa: "bɔs"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bossen" }]
+    examples:
+      - { target: "Het bos is groen.", ipa: "ɦɛt bɔs ɪs ɣrun", bases: [{ word: "Het", base: "het" }, { word: "bos", base: "bos" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "Ik wandel in het bos.", ipa: "ɪk ˈʋɑndəl ɪn ɦɛt bɔs", bases: [{ word: "Ik", base: "ik" }, { word: "wandel", base: "wandelen" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "bos", base: "bos" }] }
+  - id: "nl-3317"
+    target: "zee"
+    ipa: "zeː"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zeeën" }]
+    examples:
+      - { target: "De zee is groot.", ipa: "də zeː ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "zee", base: "zee" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De zee is koud.", ipa: "də zeː ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "zee", base: "zee" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-3318"
+    target: "rivier"
+    ipa: "riˈviːr"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rivieren" }]
+    examples:
+      - { target: "De rivier is breed.", ipa: "də riˈviːr ɪs breːt", bases: [{ word: "De", base: "de" }, { word: "rivier", base: "rivier" }, { word: "is", base: "zijn" }, { word: "breed", base: "breed" }] }
+      - { target: "De rivier is lang.", ipa: "də riˈviːr ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "rivier", base: "rivier" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3319"
+    target: "berg"
+    ipa: "bɛrx"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bergen" }]
+    examples:
+      - { target: "De berg is hoog.", ipa: "də bɛrx ɪs ɦoːx", bases: [{ word: "De", base: "de" }, { word: "berg", base: "berg" }, { word: "is", base: "zijn" }, { word: "hoog", base: "hoog" }] }
+      - { target: "Wij gaan naar de berg.", ipa: "ʋɛi ɣaːn naːr də bɛrx", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "berg", base: "berg" }] }
+  - id: "nl-3320"
+    target: "buurt"
+    ipa: "byrt"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "buurten" }]
+    examples:
+      - { target: "De buurt is klein.", ipa: "də byrt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "buurt", base: "buurt" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Hij is in de buurt.", ipa: "ɦɛi ɪs ɪn də byrt", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "buurt", base: "buurt" }] }
+  - id: "nl-3321"
+    target: "haven"
+    ipa: "ˈɦaːvən"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "havens" }]
+    examples:
+      - { target: "De haven is druk.", ipa: "də ˈɦaːvən ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "haven", base: "haven" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Wij gaan naar de haven.", ipa: "ʋɛi ɣaːn naːr də ˈɦaːvən", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "haven", base: "haven" }] }
+  - id: "nl-3322"
+    target: "luchthaven"
+    ipa: "ˈlʏxtaːvən"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "luchthavens" }]
+    examples:
+      - { target: "De luchthaven is groot.", ipa: "də ˈlʏxtaːvən ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "luchthaven", base: "luchthaven" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar de luchthaven.", ipa: "ɪk ɣaː naːr də ˈlʏxtaːvən", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "luchthaven", base: "luchthaven" }] }
+  - id: "nl-3323"
+    target: "universiteit"
+    ipa: "ynivərsiˈtɛit"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "universiteiten" }]
+    examples:
+      - { target: "De universiteit is groot.", ipa: "də ynivərsiˈtɛit ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "universiteit", base: "universiteit" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Hij gaat naar de universiteit.", ipa: "ɦɛi ɣaːt naːr də ynivərsiˈtɛit", bases: [{ word: "Hij", base: "hij" }, { word: "gaat", base: "gaat" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "universiteit", base: "universiteit" }] }
+  - id: "nl-3324"
+    target: "bakkerij"
+    ipa: "bɑkəˈrɛi"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bakkerijen" }]
+    examples:
+      - { target: "De bakkerij is open.", ipa: "də bɑkəˈrɛi ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "bakkerij", base: "bakkerij" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik koop brood in de bakkerij.", ipa: "ɪk koːp broːt ɪn də bɑkəˈrɛi", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "brood", base: "brood" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "bakkerij", base: "bakkerij" }] }
+  - id: "nl-3325"
+    target: "slagerij"
+    ipa: "slaːɣəˈrɛi"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "slagerijen" }]
+    examples:
+      - { target: "De slagerij is dicht.", ipa: "də slaːɣəˈrɛi ɪs dɪxt", bases: [{ word: "De", base: "de" }, { word: "slagerij", base: "slagerij" }, { word: "is", base: "zijn" }, { word: "dicht", base: "dicht" }] }
+      - { target: "Ik koop vlees in de slagerij.", ipa: "ɪk koːp vleːs ɪn də slaːɣəˈrɛi", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "vlees", base: "vlees" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "slagerij", base: "slagerij" }] }
+  - id: "nl-3326"
+    target: "plein"
+    ipa: "plɛin"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pleinen" }]
+    examples:
+      - { target: "Het plein is groot.", ipa: "ɦɛt plɛin ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "plein", base: "plein" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Wij zitten op het plein.", ipa: "ʋɛi ˈzɪtən ɔp ɦɛt plɛin", bases: [{ word: "Wij", base: "wij" }, { word: "zitten", base: "zitten" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "plein", base: "plein" }] }
+  - id: "nl-3327"
+    target: "gracht"
+    ipa: "ɣrɑxt"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "grachten" }]
+    examples:
+      - { target: "De gracht is breed.", ipa: "də ɣrɑxt ɪs breːt", bases: [{ word: "De", base: "de" }, { word: "gracht", base: "gracht" }, { word: "is", base: "zijn" }, { word: "breed", base: "breed" }] }
+      - { target: "Er is een boot op de gracht.", ipa: "ɛr ɪs ən boːt ɔp də ɣrɑxt", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "boot", base: "boot" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "gracht", base: "gracht" }] }
+  - id: "nl-3328"
+    target: "sportschool"
+    ipa: "ˈspɔrtsxoːl"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sportscholen" }]
+    examples:
+      - { target: "De sportschool is druk.", ipa: "də ˈspɔrtsxoːl ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "sportschool", base: "sportschool" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Ik ga naar de sportschool.", ipa: "ɪk ɣaː naːr də ˈspɔrtsxoːl", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "sportschool", base: "sportschool" }] }
+  - id: "nl-3329"
+    target: "zwembad"
+    ipa: "ˈzʋɛmbɑt"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zwembaden" }]
+    examples:
+      - { target: "Het zwembad is open.", ipa: "ɦɛt ˈzʋɛmbɑt ɪs ˈoːpən", bases: [{ word: "Het", base: "het" }, { word: "zwembad", base: "zwembad" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik zwem in het zwembad.", ipa: "ɪk zʋɛm ɪn ɦɛt ˈzʋɛmbɑt", bases: [{ word: "Ik", base: "ik" }, { word: "zwem", base: "zwemmen" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "zwembad", base: "zwembad" }] }
+  - id: "nl-3330"
+    target: "stadhuis"
+    ipa: "ˈstɑtɦœys"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stadhuizen" }]
+    examples:
+      - { target: "Het stadhuis is oud.", ipa: "ɦɛt ˈstɑtɦœys ɪs ɑut", bases: [{ word: "Het", base: "het" }, { word: "stadhuis", base: "stadhuis" }, { word: "is", base: "zijn" }, { word: "oud", base: "oud" }] }
+      - { target: "Het stadhuis is groot.", ipa: "ɦɛt ˈstɑtɦœys ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "stadhuis", base: "stadhuis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3331"
+    target: "eiland"
+    ipa: "ˈɛilɑnt"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "eilanden" }]
+    examples:
+      - { target: "Het eiland is klein.", ipa: "ɦɛt ˈɛilɑnt ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "eiland", base: "eiland" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Het eiland is ver.", ipa: "ɦɛt ˈɛilɑnt ɪs vɛr", bases: [{ word: "Het", base: "het" }, { word: "eiland", base: "eiland" }, { word: "is", base: "zijn" }, { word: "ver", base: "ver" }] }
+  - id: "nl-3332"
+    target: "kust"
+    ipa: "kʏst"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kusten" }]
+    examples:
+      - { target: "De kust is lang.", ipa: "də kʏst ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "kust", base: "kust" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik ga naar de kust.", ipa: "ɪk ɣaː naːr də kʏst", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "kust", base: "kust" }] }
+  - id: "nl-3333"
+    target: "tuin"
+    ipa: "tœyn"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tuinen" }]
+    examples:
+      - { target: "De tuin is groot.", ipa: "də tœyn ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "tuin", base: "tuin" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zit in de tuin.", ipa: "ɪk zɪt ɪn də tœyn", bases: [{ word: "Ik", base: "ik" }, { word: "zit", base: "zitten" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "tuin", base: "tuin" }] }
+  - id: "nl-3334"
+    target: "winkelcentrum"
+    ipa: "ˈʋɪŋkəlsəntrʏm"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winkelcentra" }]
+    examples:
+      - { target: "Het winkelcentrum is groot.", ipa: "ɦɛt ˈʋɪŋkəlsəntrʏm ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "winkelcentrum", base: "winkelcentrum" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar het winkelcentrum.", ipa: "ɪk ɣaː naːr ɦɛt ˈʋɪŋkəlsəntrʏm", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "winkelcentrum", base: "winkelcentrum" }] }
+  - id: "nl-3335"
+    target: "vliegveld"
+    ipa: "ˈvlixvəlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vliegvelden" }]
+    examples:
+      - { target: "Het vliegveld is groot.", ipa: "ɦɛt ˈvlixvəlt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "vliegveld", base: "vliegveld" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar het vliegveld.", ipa: "ɪk ɣaː naːr ɦɛt ˈvlixvəlt", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "vliegveld", base: "vliegveld" }] }
+  - id: "nl-3336"
+    target: "terras"
+    ipa: "ˈtɛrɑs"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "terrassen" }]
+    examples:
+      - { target: "Het terras is druk.", ipa: "ɦɛt ˈtɛrɑs ɪs drʏk", bases: [{ word: "Het", base: "het" }, { word: "terras", base: "terras" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Wij zitten op het terras.", ipa: "ʋɛi ˈzɪtən ɔp ɦɛt ˈtɛrɑs", bases: [{ word: "Wij", base: "wij" }, { word: "zitten", base: "zitten" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "terras", base: "terras" }] }
+  - id: "nl-3337"
+    target: "huisarts"
+    ipa: "ˈɦœyzɑrts"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "huisartsen" }]
+    examples:
+      - { target: "De huisarts is er.", ipa: "də ˈɦœyzɑrts ɪs ɛr", bases: [{ word: "De", base: "de" }, { word: "huisarts", base: "huisarts" }, { word: "is", base: "zijn" }, { word: "er", base: "er" }] }
+      - { target: "Ik ga naar de huisarts.", ipa: "ɪk ɣaː naːr də ˈɦœyzɑrts", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "huisarts", base: "huisarts" }] }
+  - id: "nl-3338"
+    target: "tandarts"
+    ipa: "ˈtɑndɑrts"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tandartsen" }]
+    examples:
+      - { target: "De tandarts is vriendelijk.", ipa: "də ˈtɑndɑrts ɪs ˈvrindələk", bases: [{ word: "De", base: "de" }, { word: "tandarts", base: "tandarts" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }
+      - { target: "Ik ga naar de tandarts.", ipa: "ɪk ɣaː naːr də ˈtɑndɑrts", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "tandarts", base: "tandarts" }] }
+  - id: "nl-3339"
+    target: "drogist"
+    ipa: "droːˈɣɪst"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "drogisten" }]
+    examples:
+      - { target: "De drogist is open.", ipa: "də droːˈɣɪst ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "drogist", base: "drogist" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik ga naar de drogist.", ipa: "ɪk ɣaː naːr də droːˈɣɪst", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "drogist", base: "drogist" }] }
+  - id: "nl-3340"
+    target: "bloemist"
+    ipa: "bluˈmɪst"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloemisten" }]
+    examples:
+      - { target: "De bloemist is open.", ipa: "də bluˈmɪst ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "bloemist", base: "bloemist" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik ga naar de bloemist.", ipa: "ɪk ɣaː naːr də bluˈmɪst", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "bloemist", base: "bloemist" }] }
+  - id: "nl-3341"
+    target: "politiebureau"
+    ipa: "ˈpoːlitibyrəɑu"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "politiebureaus" }]
+    examples:
+      - { target: "Het politiebureau is groot.", ipa: "ɦɛt ˈpoːlitibyrəɑu ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "politiebureau", base: "politiebureau" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar het politiebureau.", ipa: "ɪk ɣaː naːr ɦɛt ˈpoːlitibyrəɑu", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "politiebureau", base: "politiebureau" }] }
+  - id: "nl-3342"
+    target: "gemeentehuis"
+    ipa: "ɣəˈmeːntəɦœys"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gemeentehuizen" }]
+    examples:
+      - { target: "Het gemeentehuis is oud.", ipa: "ɦɛt ɣəˈmeːntəɦœys ɪs ɑut", bases: [{ word: "Het", base: "het" }, { word: "gemeentehuis", base: "gemeentehuis" }, { word: "is", base: "zijn" }, { word: "oud", base: "oud" }] }
+      - { target: "Ik ga naar het gemeentehuis.", ipa: "ɪk ɣaː naːr ɦɛt ɣəˈmeːntəɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "gemeentehuis", base: "gemeentehuis" }] }
+  - id: "nl-3343"
+    target: "parkeerplaats"
+    ipa: "ˈpɑrkeːrplaːts"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "parkeerplaatsen" }]
+    examples:
+      - { target: "De parkeerplaats is vol.", ipa: "də ˈpɑrkeːrplaːts ɪs vɔl", bases: [{ word: "De", base: "de" }, { word: "parkeerplaats", base: "parkeerplaats" }, { word: "is", base: "zijn" }, { word: "vol", base: "vol" }] }
+      - { target: "Er is een parkeerplaats voor het huis.", ipa: "ɛr ɪs ən ˈpɑrkeːrplaːts voːr ɦɛt ɦœys", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "parkeerplaats", base: "parkeerplaats" }, { word: "voor", base: "voor" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+  - id: "nl-3344"
+    target: "garage"
+    ipa: "ɣaːˈraːʒə"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "garages" }]
+    examples:
+      - { target: "De garage is groot.", ipa: "də ɣaːˈraːʒə ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "garage", base: "garage" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik breng de auto naar de garage.", ipa: "ɪk brɛŋ də ˈɑutoː naːr də ɣaːˈraːʒə", bases: [{ word: "Ik", base: "ik" }, { word: "breng", base: "brengen" }, { word: "de", base: "de" }, { word: "auto", base: "auto" }, { word: "naar", base: "naar" }, { word: "garage", base: "garage" }] }
+  - id: "nl-3345"
+    target: "benzinestation"
+    ipa: "bənˈzinəstaːtiɔn"
+    pos: "noun"
+    gender: "n"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "benzinestations" }]
+    examples:
+      - { target: "Het benzinestation is open.", ipa: "ɦɛt bənˈzinəstaːtiɔn ɪs ˈoːpən", bases: [{ word: "Het", base: "het" }, { word: "benzinestation", base: "benzinestation" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik ga naar het benzinestation.", ipa: "ɪk ɣaː naːr ɦɛt bənˈzinəstaːtiɔn", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "benzinestation", base: "benzinestation" }] }
+  - id: "nl-3346"
+    target: "klas"
+    ipa: "klɑs"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klassen" }]
+    examples:
+      - { target: "De klas is groot.", ipa: "də klɑs ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "klas", base: "klas" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zit in de klas.", ipa: "ɪk zɪt ɪn də klɑs", bases: [{ word: "Ik", base: "ik" }, { word: "zit", base: "zitten" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "klas", base: "klas" }] }
+  - id: "nl-3347"
+    target: "boerderij"
+    ipa: "burdəˈrɛi"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boerderijen" }]
+    examples:
+      - { target: "De boerderij is klein.", ipa: "də burdəˈrɛi ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "boerderij", base: "boerderij" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Wij gaan naar de boerderij.", ipa: "ʋɛi ɣaːn naːr də burdəˈrɛi", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "boerderij", base: "boerderij" }] }
+  - id: "nl-3348"
+    target: "wijk"
+    ipa: "ʋɛik"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wijken" }]
+    examples:
+      - { target: "De wijk is groot.", ipa: "də ʋɛik ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "wijk", base: "wijk" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik woon in een nieuwe wijk.", ipa: "ɪk ʋoːn ɪn ən ˈniuə ʋɛik", bases: [{ word: "Ik", base: "ik" }, { word: "woon", base: "wonen" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "nieuwe", base: "nieuw" }, { word: "wijk", base: "wijk" }] }
+  - id: "nl-3349"
+    target: "fabriek"
+    ipa: "faːˈbrik"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "fabrieken" }]
+    examples:
+      - { target: "De fabriek is groot.", ipa: "də faːˈbrik ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "fabriek", base: "fabriek" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn vader werkt in een fabriek.", ipa: "mɛin ˈvaːdər ʋɛrkt ɪn ən faːˈbrik", bases: [{ word: "Mijn", base: "mijn" }, { word: "vader", base: "vader" }, { word: "werkt", base: "werken" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "fabriek", base: "fabriek" }] }
+  - id: "nl-3350"
+    target: "cafetaria"
+    ipa: "ˈkaːfətaːriaː"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "cafetaria's" }]
+    examples:
+      - { target: "De cafetaria is klein.", ipa: "də ˈkaːfətaːriaː ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "cafetaria", base: "cafetaria" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet in de cafetaria.", ipa: "ɪk eːt ɪn də ˈkaːfətaːriaː", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "cafetaria", base: "cafetaria" }] }
+  - id: "nl-3351"
+    target: "snackbar"
+    ipa: "ˈsnɑkbɑr"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "snackbars" }]
+    examples:
+      - { target: "De snackbar is open.", ipa: "də ˈsnɑkbɑr ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "snackbar", base: "snackbar" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "Ik eet iets in de snackbar.", ipa: "ɪk eːt its ɪn də ˈsnɑkbɑr", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "iets", base: "iets" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "snackbar", base: "snackbar" }] }
+  - id: "nl-3352"
+    target: "heuvel"
+    ipa: "ˈɦøːvəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "heuvels" }]
+    examples:
+      - { target: "De heuvel is hoog.", ipa: "də ˈɦøːvəl ɪs ɦoːx", bases: [{ word: "De", base: "de" }, { word: "heuvel", base: "heuvel" }, { word: "is", base: "zijn" }, { word: "hoog", base: "hoog" }] }
+      - { target: "Wij lopen naar de heuvel.", ipa: "ʋɛi ˈloːpən naːr də ˈɦøːvəl", bases: [{ word: "Wij", base: "wij" }, { word: "lopen", base: "lopen" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "heuvel", base: "heuvel" }] }
