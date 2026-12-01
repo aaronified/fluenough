@@ -4,7 +4,6 @@ part: "core"
 kind: "vocab"
 language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
 license: "CC-BY-SA-4.0"
-theme: "grammar-words"
 tags: ["beginner", "grammar", "unreviewed"]
 
 cards:
@@ -12,7 +11,7 @@ cards:
     target: "punya"
     ipa: "ˈpuɲa"
     pos: "verb"
-    tags: ["verb", "grammar-words"]
+    tags: ["verb", "grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -23,7 +22,7 @@ cards:
     target: "ada"
     ipa: "ˈada"
     pos: "verb"
-    tags: ["verb", "grammar-words"]
+    tags: ["verb", "grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -34,7 +33,7 @@ cards:
     target: "adalah"
     ipa: "ˈadalah"
     pos: "verb"
-    tags: ["verb", "grammar-words"]
+    tags: ["verb", "grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -45,21 +44,10 @@ cards:
     target: "yang"
     ipa: "jaŋ"
     pos: "particle"
-    tags: ["particle", "grammar-words"]
+    tags: ["particle", "grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya mau yang kecil.", ipa: "ˈsaja ˈmau jaŋ kəˈtʃil", bases: [{ word: "Saya", base: "saya" }, { word: "mau", base: "mau" }, { word: "yang", base: "yang" }, { word: "kecil", base: "kecil" }] }
       - { target: "Anak yang kecil itu adik saya.", ipa: "ˈanak jaŋ kəˈtʃil ˈitu ˈadik ˈsaja", bases: [{ word: "Anak", base: "anak" }, { word: "yang", base: "yang" }, { word: "kecil", base: "kecil" }, { word: "itu", base: "itu" }, { word: "adik", base: "adik" }, { word: "saya", base: "saya" }] }
-  - id: "id-0704"
-    target: "bagaimana"
-    ipa: "baɡaiˈmana"
-    pos: "adv"
-    tags: ["adv", "grammar-words"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-    examples:
-      - { target: "Bagaimana kabar ibu?", ipa: "baɡaiˈmana ˈkabar ˈibu", bases: [{ word: "Bagaimana", base: "bagaimana" }, { word: "kabar", base: "kabar" }, { word: "ibu", base: "ibu" }] }
-      - { target: "Bagaimana kabar keluarga kamu?", ipa: "baɡaiˈmana ˈkabar kəluˈarɡa ˈkamu", bases: [{ word: "Bagaimana", base: "bagaimana" }, { word: "kabar", base: "kabar" }, { word: "keluarga", base: "keluarga" }, { word: "kamu", base: "kamu" }] }
