@@ -26,3 +26,8 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | unit-level | fa-grammar-present | unit | Forms are the written standard read as written (míravam); Tehran speech says míram; decide the course register | FA-100 | 2026-12-01 |
 | unit-level | fa-grammar-present-stems | unit | The present stem of raftan is written ro and read rav before an ending; check it | FA-100 | 2026-12-01 |
 | fa-4158 | fa-grammar-present | note | kâr míkonam is called a compound verb; the unit for compound verbs comes later | FA-100 | 2026-12-01 |
+| fa-0101 | first-words | ipa | The engine reads bale as bæˈle (stress on the last syllable); the old hand-written IPA said beˈle | FA-130 | 2026-12-01 |
+| fa-0115 | first-words | ipa | bačče has a geminate: the engine gives bætʃˈtʃe where the old IPA had a single tʃ | FA-130 | 2026-12-01 |
+| fa-0125 | first-words | ipa | The reading kuček gives kuˈtʃek; the old IPA had kuˈtʃæk, so the vowel of the last syllable was changed to e | FA-130 | 2026-12-01 |
+| fa-0010 | phrasebook | reading | The imperative is now read bébaxšid with stress on the prefix, as for any be- imperative | FA-130 | 2026-12-01 |
+| fa-0013 | phrasebook | reading | sohbat kònid is marked with the grave on the light verb of the compound, so the noun keeps the last-syllable stress | FA-130 | 2026-12-01 |
