@@ -1,0 +1,75 @@
+schema: 1
+id: "uk-en-grammar-present-tense-words"
+kind: "layer"
+core: "uk-grammar-present-tense-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs for the present tense"
+license: "CC-BY-SA-4.0"
+description: "5 everyday verbs that show the present tense: the first conjugation, and the verbs that change their stem. Taken from Wikipedia's page on Ukrainian grammar and each verb's Wiktionary entry. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "uk-0520":
+    native: "to understand"
+    notes:
+      "n1": "The first conjugation: the endings ю (yu), єш (yesh), є (ye), ємо (yemo), єте (yete) and ють (yut) follow the vowel of the stem розумі (rozumi): я розумію (ya rozumiiu), ти розумієш (ty rozumiiesh). The stress stays on the і (i). The perfective partner, for one finished act of understanding, is зрозуміти (zrozumity)."
+    examples:
+      "Я розумію.":
+        native: "I understand."
+        bases:
+          "розумію": "I understand"
+      "Ти розумієш?":
+        native: "Do you understand?"
+        bases:
+          "розумієш": "you understand"
+  "uk-0521":
+    native: "to do; to make"
+    notes:
+      "n1": "The second conjugation, with the endings у (u) (or ю (yu)), иш (ysh), ить (yt), имо (ymo), ите (yte) and ять (yat) (or ать (at)): він робить (vin robyt), ви робите (vy robyte). The я and вони forms add an л (l) to the stem: роблю (robliu), роблять (robliat). The perfective partner, for one finished act, is зробити (zrobyty)."
+    examples:
+      "Що ти робиш?":
+        native: "What are you doing?"
+        bases:
+          "робиш": "you do"
+      "Він робить.":
+        native: "He is doing it."
+        bases:
+          "робить": "he does"
+  "uk-0522":
+    native: "to read"
+    notes:
+      "n1": "The first conjugation, with the endings ю (yu), єш (yesh), є (ye), ємо (yemo), єте (yete) and ють (yut) on the stem чита (chyta): я читаю (ya chytaiu), ти читаєш (ty chytaiesh). The stress stays on the а (a) before the ending. The perfective partner, for one finished act of reading, is прочитати (prochytaty)."
+    examples:
+      "Я читаю.":
+        native: "I read."
+        bases:
+          "читаю": "I read"
+      "Ми читаємо.":
+        native: "We read."
+        bases:
+          "читаємо": "we read"
+  "uk-0523":
+    native: "to want"
+    notes:
+      "n1": "The endings are those of the first conjugation, but the stem changes from хот (khot) to хоч (khoch) in every present form: я хочу (ya khochu), ти хочеш (ty khochesh), вони хочуть (vony khochut). The stress stays on the stem."
+    examples:
+      "Я хочу.":
+        native: "I want."
+        bases:
+          "хочу": "I want"
+      "Вона хоче.":
+        native: "She wants."
+        bases:
+          "хоче": "she wants"
+  "uk-0524":
+    native: "can; to be able"
+    notes:
+      "n1": "The endings are those of the first conjugation, and the stem changes from мог (moh) to мож (mozh): я можу (ya mozhu), ти можеш (ty mozhesh), вони можуть (vony mozhut). The stress stays on the stem. The verb is followed by an infinitive: я можу читати (ya mozhu chytaty). The perfective partner is змогти (zmohty)."
+    examples:
+      "Я можу.":
+        native: "I can."
+        bases:
+          "можу": "I can"
+      "Ми можемо.":
+        native: "We can."
+        bases:
+          "можемо": "we can"

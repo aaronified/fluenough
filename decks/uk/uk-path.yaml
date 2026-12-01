@@ -133,7 +133,9 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Ukrainian on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Ukrainian on the theme work" } }
-  - planned: { id: "uk-grammar-present", grammar: ["present-tense"] }
+  - decks: ["uk-grammar-present-tense", "uk-grammar-present-tense-words", "uk-grammar-present-tense-sentences"]
+    grammar: ["present-tense"]
+    words: 5
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Ukrainian showing present tense" } }
     reading_passages:
