@@ -1,0 +1,57 @@
+# Review queue: Dutch (nl)
+
+Facets a deck builder doubts, for a Dutch reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| nl-0828 | core-words | meaning | voor glossed for only; it also means before and in front of | nlg | 2026-12-01 |
+| nl-1405 | pronouns | gender | haar (hair) is het haar per Wiktionary (n or c); note says het, sometimes de | NL-nla | 2026-12-01 |
+| nl-1500 | family | plural | zoon: Wiktionary gives zoons or zonen without preference; zoons is the form, zonen in the note | NL-nla | 2026-12-01 |
+| nl-1533 | family | word | Plural: the entry also gives kinders; kinderen is written. | Sonnet auditor nlb | 2026-12-01 |
+| nl-1612 | numbers-1-20 | word | derde and vierde rebuilt as adjectives (ordinals); no noun sense taught | NL-nla | 2026-12-01 |
+| nl-1926 | adverbs | meaning | juist glossed exactly, correct; examples Dat is juist and Juist hier is het goed need a native check | NL-nla | 2026-12-01 |
+| nl-1939 | adverbs | meaning | hard glossed hard, loud; Ik loop hard (walk fast) is colloquial, check | NL-nla | 2026-12-01 |
+| nl-1950 | adverbs | meaning | steeds glossed again and again; Hij vraagt steeds, check naturalness | NL-nla | 2026-12-01 |
+| nl-2005 | quantities | gender | gram is n or m on Wiktionary; built as het gram, check usage | NL-nla | 2026-12-01 |
+| nl-2010 | quantities | meaning | hoop: een hoop = a lot, plural hopen (Wiktionary); check register | NL-nla | 2026-12-01 |
+| nl-2106 | describing | usage | dik of a person = fat; note says it can sound rude, check | NL-nla | 2026-12-01 |
+| nl-2115 | describing | word | moe -e form given as moeie; check against moede | NL-nla | 2026-12-01 |
+| nl-2306 | location | word | midden plural middens kept from the list; check whether a plural is needed | NL-nla | 2026-12-01 |
+| nl-2705 | food | plural | vlees plural vlezen exists on Wiktionary but the card has none (mass noun); check | NL-nla | 2026-12-01 |
+| nl-2748 | food | meaning | patat glossed fries; plural patatten kept from the list, check whether it is used | NL-nla | 2026-12-01 |
+| nl-2814 | groceries | plural | geld plural gelden removed (mass noun); check | NL-nla | 2026-12-01 |
+| nl-2901 | market | word | Gender: the entry gives de or het; written as de. Check which is usual for a stall. | Sonnet auditor nlb | 2026-12-01 |
+| nl-2907 | market | word | Plural: the entry gives groenteboers or groenteboeren; groenteboeren is written. Check the usual form. | Sonnet auditor nlb | 2026-12-01 |
+| nl-2910 | market | word | Gender: the entry gives f or m; written as de-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3001 | directions | meaning | Built as the adverb left (on the left, to the left); the entry also has an adjective and a political sense. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3007 | directions | meaning | Kaart built as map; the dictionary lists postcard and playing card first. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3010 | directions | meaning | Oversteken built as to cross; the road sense is the one taught. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3110 | transport | word | Gender: the entry gives n or m; written as het-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3221 | body | word | Bloed is uncountable in the entry; no plural written. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3227 | body | meaning | Hals and nek both mean neck; built as the neck as a whole and the back of the neck. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3231 | body | word | Gender: the entry gives n or f; written as het-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3304 | places | meaning | Bank built as the financial sense; the entry lists bench first. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3339 | places | meaning | Drogist built as drugstore, a shop for toiletries; the entry gives druggist. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3353 | places | word | Gender: the entry gives f or n; written as de-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3422 | things | note | The entry has rude senses; the note warns the learner. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3446 | things | meaning | Beeld built as statue; the entry lists image first and the note teaches both. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3447 | things | word | Gender: the entry gives n or f; written as het-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3522 | home | meaning | Kraan built as tap; the entry lists crane first. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3523 | home | word | Gender: the entry gives n or f or m; written as het-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3524 | home | word | Gender: the entry gives f or n; written as de-word. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3609 | clothes | meaning | Muts built as knitted winter cap; the entry also has rude senses. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3611 | clothes | meaning | Das built as necktie; the entry lists badger first for the spelling. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3627 | clothes | meaning | Hemd built as shirt; the entry also gives undershirt. | Sonnet auditor nlb | 2026-12-01 |
+| nl-3730 | animals | meaning | Schildpad built as turtle or tortoise; the entry glosses it as tortoise first. | Sonnet auditor nlb | 2026-12-01 |
+| nl-4307 | negation | example | Wij wonen hier niet puts niet after hier; niet before hier would stress the place, check this is the neutral order | nlg | 2026-12-01 |
+| nl-4509 | separable-verbs | example | Sla links af is an imperative, taught before the imperatives unit; check it is natural as a first example | nlg | 2026-12-01 |
+| nl-4616 | be-and-have | example | Er is een winkel in de straat: check in de straat is the natural frame for a shop | nlg | 2026-12-01 |
+| nl-4617 | be-and-have | example | Is er een school hier is correct but Is hier een school may sound more natural | nlg | 2026-12-01 |
+| nl-grammar-articles-gender | articles-gender | word | Diminutives (huisje, kindje, mannetje and the rest) come from the dump head lines; check each is the everyday form | nlg | 2026-12-01 |
+| nl-grammar-articles-gender | articles-gender | word | Genders follow the candidate list (de or het); it has no Belgian check, so a few words may take the other article in Belgium | nlg | 2026-12-01 |
+| nl-grammar-articles-gender | articles-gender | word | zoon lists zoons (candidate list) and zonen (dump); check both are accepted | nlg | 2026-12-01 |
+| nl-grammar-be-and-have | be-and-have | word | u hebt and u heeft are both listed by the dump; hebt is shown first | nlg | 2026-12-01 |
+| nl-grammar-present | present | note | komen is listed with the irregular verbs only because its past kwam is irregular; its present is regular | nlg | 2026-12-01 |
+| nl-grammar-present | present | word | kunnen and willen list two jij forms (kunt or kan, wilt or wil); check both are right in the Netherlands standard | nlg | 2026-12-01 |
+| nl-sound-differences | sound-differences | note | The note on short and long vowels written single or double letters is general Dutch spelling knowledge, not quoted from a read page; check it | nlg | 2026-12-01 |
+| nl-sound-differences | sound-differences | note | g is described as throaty ([ɣ] or [x]) with the north and south difference from Wikipedia's Dutch phonology page; check the wording for learners | nlg | 2026-12-01 |
