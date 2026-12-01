@@ -1,0 +1,27 @@
+schema: 1
+id: "id-en-grammar-word-order"
+kind: "layer"
+core: "id-grammar-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order"
+description: "Seven nouns, each with a describing word, shown in five frames: the noun and its describing word, a sentence with no verb to be, the noun with saya (my), the noun with -nya (his or her) and the noun with yang. Written from Wikipedia's page on Indonesian grammar and the Wiktionary entries -nya, yang and adalah. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Word order: noun, describing word and owner"
+  slot_name: "frame"
+  slots:
+    "noun-adjective": "the phrase: noun, then describing word"
+    "sentence": "a sentence with itu and no verb to be"
+    "my": "the noun with saya after it: my"
+    "his-her": "the noun with -nya on the end: his or her"
+    "with-yang": "the noun, yang, then the describing word"
+  entries:
+    "rumah": "house + big. Phrase: big house; sentence: That house is big.; possession with saya: my house; possession with -nya: his or her house; with yang: the house that is big"
+    "anak": "child + small. Phrase: small child; sentence: That child is small.; possession with saya: my child; possession with -nya: his or her child; with yang: the child who is small"
+    "ibu": "mother + good. Phrase: good mother; sentence: That mother is good.; possession with saya: my mother; possession with -nya: his or her mother; with yang: the mother who is good"
+    "kakak": "older sibling + clever. Phrase: clever older sibling; sentence: That older sibling is clever.; possession with saya: my older sibling; possession with -nya: his or her older sibling; with yang: the older sibling who is clever"
+    "adik": "younger sibling + lazy. Phrase: lazy younger sibling; sentence: That younger sibling is lazy.; possession with saya: my younger sibling; possession with -nya: his or her younger sibling; with yang: the younger sibling who is lazy"
+    "nama": "name + new. Phrase: new name; sentence: That name is new.; possession with saya: my name; possession with -nya: his or her name; with yang: the name that is new"
+    "air": "water + hot. Phrase: hot water; sentence: That water is hot.; possession with saya: my water; possession with -nya: its water; with yang: the water that is hot"
+  notes: "A plain Indonesian sentence has the order subject, verb, object, as in English: Ibu minum air. The describing word comes after the noun: rumah besar, a big house (Wikipedia: adjectives are always placed after the noun they modify). There is no verb to be in everyday speech: put the two parts side by side, Rumah itu besar, that house is big (Wiktionary's entry adalah says this, and that adalah makes it clearer). The owner comes after the thing owned: rumah saya, my house. The ending -nya on a noun means his, her or its: rumahnya (Wiktionary's entry -nya gives ibunya, his or her mother). Yang joins a noun to its description, like that or who: rumah yang besar, the house that is big (Wikipedia gives kereta yang merah). Sources: Wikipedia, Indonesian grammar; Wiktionary entries -nya, yang, adalah, ada and punya."
