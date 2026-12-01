@@ -75,12 +75,13 @@ cards:
           "praat": "speak"
           "met": "with"
           "jou": "you"
-      "Dank jou wel.":
-        native: "Thank you very much."
+      "Dit is voor jou.":
+        native: "This is for you."
         bases:
-          "Dank": "thanks"
+          "Dit": "this"
+          "is": "is"
+          "voor": "in front of"
           "jou": "you"
-          "wel": "very much"
   "nl-1404":
     native: "him"
     notes:
@@ -103,7 +104,7 @@ cards:
     native: "her"
     notes:
       "n1": "Haar is her: the object form (met haar, with her) and the possessive before a noun (haar huis, her house)."
-      "n2": "Haar is also a noun, hair (de haar), written the same way."
+      "n2": "Haar is also a noun, hair, written the same way: het haar (sometimes de haar), plural haren."
     examples:
       "Ik praat met haar.":
         native: "I talk to her."
@@ -195,9 +196,9 @@ cards:
           "uw": "your"
           "water": "water"
   "nl-1410":
-    native: "this"
+    native: "this (one)"
     notes:
-      "n1": "Deze is this one for de-words, and it can stand alone. Het-words take dit instead."
+      "n1": "Deze is this one for de-words, and it can stand alone; it is also the plural, these. Het-words take dit instead."
     examples:
       "Deze is klein.":
         native: "This one is small."
@@ -212,9 +213,9 @@ cards:
           "is": "is"
           "hier": "here"
   "nl-1411":
-    native: "that"
+    native: "that (one)"
     notes:
-      "n1": "Die is that one for de-words, the counterpart of deze. Het-words take dat instead."
+      "n1": "Die is that one for de-words, the counterpart of deze; it is also the plural, those. Het-words take dat instead."
     examples:
       "Die is groot.":
         native: "That one is big."
@@ -337,22 +338,22 @@ cards:
     notes:
       "n1": "Elkaar is each other. It is used when two or more people do the same thing to one another."
     examples:
-      "Wij zijn met elkaar.":
-        native: "We are with each other."
+      "Wij praten met elkaar.":
+        native: "We talk to each other."
         bases:
           "Wij": "we"
-          "zijn": "are"
+          "praten": "talk"
           "met": "with"
           "elkaar": "each other"
-      "Ze zijn met elkaar.":
-        native: "They are with each other."
+      "Ze praten met elkaar.":
+        native: "They talk to each other."
         bases:
           "Ze": "they"
-          "zijn": "are"
+          "praten": "talk"
           "met": "with"
           "elkaar": "each other"
   "nl-1419":
-    native: "oneself"
+    native: "myself, yourself (emphatic)"
     notes:
       "n1": "Zelf is myself, yourself and so on, used to add emphasis, as in Ik ben zelf student (I am a student myself)."
     examples:
@@ -407,7 +408,7 @@ cards:
           "je": "you"
           "jezelf": "yourself"
   "nl-1422":
-    native: "oneself"
+    native: "himself, herself, itself"
     notes:
       "n1": "Zichzelf is himself, herself or itself, the reflexive form for a third person."
     examples:
@@ -459,9 +460,9 @@ cards:
           "is": "is"
           "hier": "here"
   "nl-1425":
-    native: "everybody"
+    native: "each, everyone"
     notes:
-      "n1": "Ieder is each or everyone. It stands alone or before a noun, as in ieder huis (each house, a het-word)."
+      "n1": "Ieder is each or everyone. It stands alone or before a noun, as in ieder huis (each house); before a de-word it becomes iedere, as in iedere man."
     examples:
       "Ieder huis is groot.":
         native: "Each house is big."
@@ -479,7 +480,7 @@ cards:
   "nl-1426":
     native: "each"
     notes:
-      "n1": "Elk means each. Like ieder, it comes before a noun, as in elk huis (each house)."
+      "n1": "Elk means each. Like ieder, it comes before a het-word, as in elk huis (each house); before a de-word it becomes elke."
     examples:
       "Elk huis is klein.":
         native: "Each house is small."
@@ -513,17 +514,16 @@ cards:
           "heb": "have"
           "beide": "both"
   "nl-1428":
-    native: "otherwise"
+    native: "otherwise; different"
     notes:
       "n1": "Anders means otherwise, and it also means different, as in Dat is anders (That is different)."
     examples:
-      "Anders eet ik thuis.":
-        native: "Otherwise I eat at home."
+      "Hij is anders.":
+        native: "He is different."
         bases:
-          "Anders": "otherwise"
-          "eet": "eat"
-          "ik": "I"
-          "thuis": "at home"
+          "Hij": "he"
+          "is": "is"
+          "anders": "otherwise"
       "Dat is anders.":
         native: "That is different."
         bases:
@@ -567,9 +567,9 @@ cards:
           "zijn": "are"
           "klein": "small"
   "nl-1431":
-    native: "himself"
+    native: "he himself"
     notes:
-      "n1": "Hijzelf is himself, the emphatic form of hij."
+      "n1": "Hijzelf is he himself, the emphatic subject form of hij; for a reflexive object use zichzelf."
     examples:
       "Hijzelf is hier.":
         native: "He himself is here."
@@ -577,13 +577,12 @@ cards:
           "Hijzelf": "himself"
           "is": "is"
           "hier": "here"
-      "Hij praat met hijzelf.":
-        native: "He talks to himself."
+      "Hijzelf spreekt Nederlands.":
+        native: "He himself speaks Dutch."
         bases:
-          "Hij": "he"
-          "praat": "speak"
-          "met": "with"
-          "hijzelf": "himself"
+          "Hijzelf": "himself"
+          "spreekt": "speak"
+          "Nederlands": "Dutch"
   "nl-1432":
     native: "myself"
     notes:
@@ -640,23 +639,23 @@ cards:
           "zoiets": "something like that"
           "niet": "not"
   "nl-1435":
-    native: "himself"
+    native: "him himself"
     notes:
-      "n1": "Hemzelf is himself, the object form of hijzelf. It is used after met or a verb."
+      "n1": "Hemzelf is him himself, the emphatic object form of hijzelf. It is used after met, voor or a verb to stress the person."
     examples:
       "Ik praat met hemzelf.":
-        native: "I talk to him himself."
+        native: "I talk to him in person."
         bases:
           "Ik": "I"
           "praat": "speak"
           "met": "with"
           "hemzelf": "himself"
-      "Ik ben met hemzelf.":
-        native: "I am with him himself."
+      "Dit is voor hemzelf.":
+        native: "This is for himself."
         bases:
-          "Ik": "I"
-          "ben": "am"
-          "met": "with"
+          "Dit": "this"
+          "is": "is"
+          "voor": "in front of"
           "hemzelf": "himself"
   "nl-1436":
     native: "Object pronouns"
@@ -666,4 +665,4 @@ cards:
     explanation: "Your in the informal jouw and the formal uw, and their (hun)."
   "nl-1438":
     native: "Reflexive pronouns"
-    explanation: "The -zelf words for myself, yourself, himself, herself, itself and ourselves."
+    explanation: "The -zelf words that point back at the subject: myself, yourself, himself or herself or itself, and ourselves."

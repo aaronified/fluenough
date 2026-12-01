@@ -67,7 +67,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Dat kost zestien euro.", ipa: "dɑt kɔst ˈzɛstin ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "zestien", base: "zestien" }, { word: "euro", base: "euro" }] }
-      - { target: "Mijn oom is zestien.", ipa: "mɛin oːm ɪs ˈzɛstin", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "is", base: "zijn" }, { word: "zestien", base: "zestien" }] }
+      - { target: "Mijn nicht is zestien.", ipa: "mɛin nɪxt ɪs ˈzɛstin", bases: [{ word: "Mijn", base: "mijn" }, { word: "nicht", base: "nicht" }, { word: "is", base: "zijn" }, { word: "zestien", base: "zestien" }] }
   - id: "nl-1606"
     target: "zeventien"
     ipa: "ˈzeːvəntin"
@@ -106,7 +106,7 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Mijn oom is twintig.", ipa: "mɛin oːm ɪs ˈtʋɪntəx", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "is", base: "zijn" }, { word: "twintig", base: "twintig" }] }
+      - { target: "Mijn zus is twintig.", ipa: "mɛin zʏs ɪs ˈtʋɪntəx", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "is", base: "zijn" }, { word: "twintig", base: "twintig" }] }
       - { target: "Dat kost twintig euro.", ipa: "dɑt kɔst ˈtʋɪntəx ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "twintig", base: "twintig" }, { word: "euro", base: "euro" }] }
   - id: "nl-1610"
     target: "eerste"
@@ -131,27 +131,23 @@ cards:
   - id: "nl-1612"
     target: "derde"
     ipa: "ˈdɛrdə"
-    pos: "noun"
-    gender: "n"
+    pos: "adj"
     tags: ["numbers-1-20"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-    forms: [{ id: "pl", kind: "plural", word: "derden" }]
     examples:
       - { target: "Het derde huis is klein.", ipa: "ɦɛt ˈdɛrdə ɦœys ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "derde", base: "derde" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
       - { target: "Het derde kind is hier.", ipa: "ɦɛt ˈdɛrdə kɪnt ɪs ɦir", bases: [{ word: "Het", base: "het" }, { word: "derde", base: "derde" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
   - id: "nl-1613"
     target: "vierde"
     ipa: "ˈvirdə"
-    pos: "noun"
-    gender: "common"
+    pos: "adj"
     tags: ["numbers-1-20"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-    forms: [{ id: "pl", kind: "plural", word: "vierden" }]
     examples:
       - { target: "Mijn vierde kind is klein.", ipa: "mɛin ˈvirdə kɪnt ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "vierde", base: "vierde" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
-      - { target: "Mijn vierde huis is groot.", ipa: "mɛin ˈvirdə ɦœys ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "vierde", base: "vierde" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het vierde huis is groot.", ipa: "ɦɛt ˈvirdə ɦœys ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "vierde", base: "vierde" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
   - id: "nl-1614"
     target: "vijfde"
     ipa: "ˈvɛifdə"

@@ -47,7 +47,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Ik praat met jou.", ipa: "ɪk praːt mɛt jɑu", bases: [{ word: "Ik", base: "ik" }, { word: "praat", base: "praten" }, { word: "met", base: "met" }, { word: "jou", base: "jou" }] }
-      - { target: "Dank jou wel.", ipa: "dɑŋk jɑu ʋɛl", bases: [{ word: "Dank", base: "dank" }, { word: "jou", base: "jou" }, { word: "wel", base: "wel" }] }
+      - { target: "Dit is voor jou.", ipa: "dɪt ɪs voːr jɑu", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "voor", base: "voor" }, { word: "jou", base: "jou" }] }
   - id: "nl-1404"
     target: "hem"
     ipa: "ɦɛm"
@@ -196,8 +196,8 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Wij zijn met elkaar.", ipa: "ʋɛi zɛin mɛt ˈɛlkaːr", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "met", base: "met" }, { word: "elkaar", base: "elkaar" }] }
-      - { target: "Ze zijn met elkaar.", ipa: "zə zɛin mɛt ˈɛlkaːr", bases: [{ word: "Ze", base: "ze" }, { word: "zijn", base: "zijn" }, { word: "met", base: "met" }, { word: "elkaar", base: "elkaar" }] }
+      - { target: "Wij praten met elkaar.", ipa: "ʋɛi ˈpraːtən mɛt ˈɛlkaːr", bases: [{ word: "Wij", base: "wij" }, { word: "praten", base: "praten" }, { word: "met", base: "met" }, { word: "elkaar", base: "elkaar" }] }
+      - { target: "Ze praten met elkaar.", ipa: "zə ˈpraːtən mɛt ˈɛlkaːr", bases: [{ word: "Ze", base: "ze" }, { word: "praten", base: "praten" }, { word: "met", base: "met" }, { word: "elkaar", base: "elkaar" }] }
   - id: "nl-1419"
     target: "zelf"
     ipa: "zɛlf"
@@ -296,7 +296,7 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Anders eet ik thuis.", ipa: "ˈɑndərs eːt ɪk tœys", bases: [{ word: "Anders", base: "anders" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is anders.", ipa: "ɦɛi ɪs ˈɑndərs", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "anders", base: "anders" }] }
       - { target: "Dat is anders.", ipa: "dɑt ɪs ˈɑndərs", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "anders", base: "anders" }] }
   - id: "nl-1429"
     target: "allemaal"
@@ -327,7 +327,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Hijzelf is hier.", ipa: "ˈɦɛizəlf ɪs ɦir", bases: [{ word: "Hijzelf", base: "hijzelf" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
-      - { target: "Hij praat met hijzelf.", ipa: "ɦɛi praːt mɛt ˈɦɛizəlf", bases: [{ word: "Hij", base: "hij" }, { word: "praat", base: "praten" }, { word: "met", base: "met" }, { word: "hijzelf", base: "hijzelf" }] }
+      - { target: "Hijzelf spreekt Nederlands.", ipa: "ˈɦɛizəlf spreːkt ˈneːdərlɑnts", bases: [{ word: "Hijzelf", base: "hijzelf" }, { word: "spreekt", base: "spreken" }, { word: "Nederlands", base: "Nederlands" }] }
   - id: "nl-1432"
     target: "mijzelf"
     ipa: "ˈmɛizəlf"
@@ -367,7 +367,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Ik praat met hemzelf.", ipa: "ɪk praːt mɛt ˈɦɛmzəlf", bases: [{ word: "Ik", base: "ik" }, { word: "praat", base: "praten" }, { word: "met", base: "met" }, { word: "hemzelf", base: "hemzelf" }] }
-      - { target: "Ik ben met hemzelf.", ipa: "ɪk bɛn mɛt ˈɦɛmzəlf", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "met", base: "met" }, { word: "hemzelf", base: "hemzelf" }] }
+      - { target: "Dit is voor hemzelf.", ipa: "dɪt ɪs voːr ˈɦɛmzəlf", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "voor", base: "voor" }, { word: "hemzelf", base: "hemzelf" }] }
   - id: "nl-1436"
     kind: "set"
     members: [{ ref: "nl-1401" }, { ref: "nl-1402" }, { ref: "nl-1403" }, { ref: "nl-1404" }, { ref: "nl-1405" }, { ref: "nl-1406" }]
@@ -376,4 +376,4 @@ cards:
     members: [{ ref: "nl-1408" }, { ref: "nl-1409" }, { ref: "nl-1407" }]
   - id: "nl-1438"
     kind: "set"
-    members: [{ ref: "nl-1420" }, { ref: "nl-1421" }, { ref: "nl-1422" }, { ref: "nl-1431" }, { ref: "nl-1432" }, { ref: "nl-1433" }, { ref: "nl-1435" }]
+    members: [{ ref: "nl-1420" }, { ref: "nl-1421" }, { ref: "nl-1422" }, { ref: "nl-1432" }, { ref: "nl-1433" }]
