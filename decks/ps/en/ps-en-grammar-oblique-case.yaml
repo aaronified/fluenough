@@ -1,0 +1,27 @@
+schema: 1
+id: "ps-en-grammar-oblique-case"
+kind: "layer"
+core: "ps-grammar-oblique-case"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Direct and oblique case"
+license: "CC-BY-SA-4.0"
+description: "Eight nouns taught earlier, each in the direct and the oblique case, singular and plural. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Direct and oblique case"
+  slot_name: "form"
+  slots:
+    "direct singular": "direct singular"
+    "oblique singular": "oblique singular"
+    "direct plural": "direct plural"
+    "oblique plural": "oblique plural"
+  entries:
+    "kor": "کور (kor), house: a masculine noun that ends in a consonant does not change in the oblique singular; the oblique plural is -úno."
+    "xar": "ښار (x̌ār), city: the same pattern as house."
+    "ghar": "غر (ġar), mountain: the same pattern as house."
+    "malgray": "ملګری (məlgəray), male friend: -ay becomes -i in the oblique singular and the plural, and the oblique plural is -o."
+    "poxtna": "پوښتنه (pox̌təna), question, feminine: -a becomes -e in the oblique singular, and the oblique plural is -o."
+    "miasht": "میاشت (miāšt), month, feminine: the same pattern as question."
+    "wrazh": "ورځ (wraź), day, feminine: the same pattern as question."
+    "xza": "ښځه (x̌əźá), woman, feminine: the same pattern as question."
+  notes: "A noun has a direct form and an oblique form. The oblique form is used when the noun is the object of a preposition or postposition such as د (də), of, and په (pə) ... کې (ke), in. It is also used for the subject in the past tense, taught later. Many masculine nouns that end in a consonant look the same in both cases in the singular, and every noun has its own oblique plural."
