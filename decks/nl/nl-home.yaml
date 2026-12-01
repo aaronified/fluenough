@@ -1,0 +1,286 @@
+schema: 1
+id: "nl-home"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "home"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3500"
+    target: "kamer"
+    ipa: "ˈkaːmər"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kamers" }]
+    examples:
+      - { target: "Het huis heeft vijf kamers.", ipa: "ɦɛt ɦœys ɦeːft vɛif ˈkaːmərs", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "heeft", base: "heeft" }, { word: "vijf", base: "vijf" }, { word: "kamers", base: "kamer" }] }
+      - { target: "De kamer is groot.", ipa: "də ˈkaːmər ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "kamer", base: "kamer" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3501"
+    target: "keuken"
+    ipa: "ˈkøːkən"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "keukens" }]
+    examples:
+      - { target: "De keuken is klein.", ipa: "də ˈkøːkən ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "keuken", base: "keuken" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik kook in de keuken.", ipa: "ɪk koːk ɪn də ˈkøːkən", bases: [{ word: "Ik", base: "ik" }, { word: "kook", base: "koken" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "keuken", base: "keuken" }] }
+  - id: "nl-3502"
+    target: "badkamer"
+    ipa: "ˈbɑtkaːmər"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "badkamers" }]
+    examples:
+      - { target: "De badkamer is schoon.", ipa: "də ˈbɑtkaːmər ɪs sxoːn", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "is", base: "zijn" }, { word: "schoon", base: "schoon" }] }
+      - { target: "De badkamer heeft een douche.", ipa: "də ˈbɑtkaːmər ɦeːft ən duʃ", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "heeft", base: "heeft" }, { word: "een", base: "een" }, { word: "douche", base: "douche" }] }
+  - id: "nl-3503"
+    target: "slaapkamer"
+    ipa: "ˈslaːpkaːmər"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "slaapkamers" }]
+    examples:
+      - { target: "De slaapkamer is klein.", ipa: "də ˈslaːpkaːmər ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "slaapkamer", base: "slaapkamer" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik slaap in de slaapkamer.", ipa: "ɪk slaːp ɪn də ˈslaːpkaːmər", bases: [{ word: "Ik", base: "ik" }, { word: "slaap", base: "slapen" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "slaapkamer", base: "slaapkamer" }] }
+  - id: "nl-3504"
+    target: "woonkamer"
+    ipa: "ˈʋoːŋkaːmər"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "woonkamers" }]
+    examples:
+      - { target: "De woonkamer is groot.", ipa: "də ˈʋoːŋkaːmər ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "woonkamer", base: "woonkamer" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Wij zitten in de woonkamer.", ipa: "ʋɛi ˈzɪtən ɪn də ˈʋoːŋkaːmər", bases: [{ word: "Wij", base: "wij" }, { word: "zitten", base: "zitten" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "woonkamer", base: "woonkamer" }] }
+  - id: "nl-3505"
+    target: "deur"
+    ipa: "døːr"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "deuren" }]
+    examples:
+      - { target: "De deur is open.", ipa: "də døːr ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "deur", base: "deur" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "De deur is dicht.", ipa: "də døːr ɪs dɪxt", bases: [{ word: "De", base: "de" }, { word: "deur", base: "deur" }, { word: "is", base: "zijn" }, { word: "dicht", base: "dicht" }] }
+  - id: "nl-3506"
+    target: "muur"
+    ipa: "myr"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "muren" }]
+    examples:
+      - { target: "De muur is wit.", ipa: "də myr ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "muur", base: "muur" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "De muur is koud.", ipa: "də myr ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "muur", base: "muur" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-3507"
+    target: "vloer"
+    ipa: "vlur"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vloeren" }]
+    examples:
+      - { target: "De vloer is schoon.", ipa: "də vlur ɪs sxoːn", bases: [{ word: "De", base: "de" }, { word: "vloer", base: "vloer" }, { word: "is", base: "zijn" }, { word: "schoon", base: "schoon" }] }
+      - { target: "Ik zit op de vloer.", ipa: "ɪk zɪt ɔp də vlur", bases: [{ word: "Ik", base: "ik" }, { word: "zit", base: "zitten" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "vloer", base: "vloer" }] }
+  - id: "nl-3508"
+    target: "dak"
+    ipa: "dɑk"
+    pos: "noun"
+    gender: "n"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "daken" }]
+    examples:
+      - { target: "Het dak is groot.", ipa: "ɦɛt dɑk ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "dak", base: "dak" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het dak is nat.", ipa: "ɦɛt dɑk ɪs nɑt", bases: [{ word: "Het", base: "het" }, { word: "dak", base: "dak" }, { word: "is", base: "zijn" }, { word: "nat", base: "nat" }] }
+  - id: "nl-3509"
+    target: "trap"
+    ipa: "trɑp"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "trappen" }]
+    examples:
+      - { target: "De trap is smal.", ipa: "də trɑp ɪs smɑl", bases: [{ word: "De", base: "de" }, { word: "trap", base: "trap" }, { word: "is", base: "zijn" }, { word: "smal", base: "smal" }] }
+      - { target: "De trap is lang.", ipa: "də trɑp ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "trap", base: "trap" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3510"
+    target: "tafel"
+    ipa: "ˈtaːfəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tafels" }]
+    examples:
+      - { target: "De tafel is groot.", ipa: "də ˈtaːfəl ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "tafel", base: "tafel" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De kaars staat op de tafel.", ipa: "də kaːrs staːt ɔp də ˈtaːfəl", bases: [{ word: "De", base: "de" }, { word: "kaars", base: "kaars" }, { word: "staat", base: "staan" }, { word: "op", base: "op" }, { word: "tafel", base: "tafel" }] }
+  - id: "nl-3511"
+    target: "stoel"
+    ipa: "stul"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stoelen" }]
+    examples:
+      - { target: "De stoel is zwaar.", ipa: "də stul ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "stoel", base: "stoel" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik zit op een stoel.", ipa: "ɪk zɪt ɔp ən stul", bases: [{ word: "Ik", base: "ik" }, { word: "zit", base: "zitten" }, { word: "op", base: "op" }, { word: "een", base: "een" }, { word: "stoel", base: "stoel" }] }
+  - id: "nl-3512"
+    target: "bed"
+    ipa: "bɛt"
+    pos: "noun"
+    gender: "n"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bedden" }]
+    examples:
+      - { target: "Het bed is groot.", ipa: "ɦɛt bɛt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "bed", base: "bed" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik slaap in het bed.", ipa: "ɪk slaːp ɪn ɦɛt bɛt", bases: [{ word: "Ik", base: "ik" }, { word: "slaap", base: "slapen" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "bed", base: "bed" }] }
+  - id: "nl-3513"
+    target: "kast"
+    ipa: "kɑst"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kasten" }]
+    examples:
+      - { target: "De kast is groot.", ipa: "də kɑst ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "kast", base: "kast" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De kast is vol.", ipa: "də kɑst ɪs vɔl", bases: [{ word: "De", base: "de" }, { word: "kast", base: "kast" }, { word: "is", base: "zijn" }, { word: "vol", base: "vol" }] }
+  - id: "nl-3514"
+    target: "lamp"
+    ipa: "lɑmp"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lampen" }]
+    examples:
+      - { target: "De lamp is nieuw.", ipa: "də lɑmp ɪs niu", bases: [{ word: "De", base: "de" }, { word: "lamp", base: "lamp" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "De lamp is boven de tafel.", ipa: "də lɑmp ɪs ˈboːvən də ˈtaːfəl", bases: [{ word: "De", base: "de" }, { word: "lamp", base: "lamp" }, { word: "is", base: "zijn" }, { word: "boven", base: "boven" }, { word: "tafel", base: "tafel" }] }
+  - id: "nl-3515"
+    target: "spiegel"
+    ipa: "ˈspiɣəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spiegels" }]
+    examples:
+      - { target: "De spiegel is groot.", ipa: "də ˈspiɣəl ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "spiegel", base: "spiegel" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik kijk in de spiegel.", ipa: "ɪk kɛik ɪn də ˈspiɣəl", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "spiegel", base: "spiegel" }] }
+  - id: "nl-3516"
+    target: "kussen"
+    ipa: "ˈkʏsən"
+    pos: "noun"
+    gender: "n"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kussens" }]
+    examples:
+      - { target: "Het kussen is groot.", ipa: "ɦɛt ˈkʏsən ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "kussen", base: "kussen" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik leg het kussen op het bed.", ipa: "ɪk lɛx ɦɛt ˈkʏsən ɔp ɦɛt bɛt", bases: [{ word: "Ik", base: "ik" }, { word: "leg", base: "leggen" }, { word: "het", base: "het" }, { word: "kussen", base: "kussen" }, { word: "op", base: "op" }, { word: "bed", base: "bed" }] }
+  - id: "nl-3517"
+    target: "gordijn"
+    ipa: "ɣɔrˈdɛin"
+    pos: "noun"
+    gender: "n"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gordijnen" }]
+    examples:
+      - { target: "Het gordijn is groen.", ipa: "ɦɛt ɣɔrˈdɛin ɪs ɣrun", bases: [{ word: "Het", base: "het" }, { word: "gordijn", base: "gordijn" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "Het gordijn is dicht.", ipa: "ɦɛt ɣɔrˈdɛin ɪs dɪxt", bases: [{ word: "Het", base: "het" }, { word: "gordijn", base: "gordijn" }, { word: "is", base: "zijn" }, { word: "dicht", base: "dicht" }] }
+  - id: "nl-3518"
+    target: "koelkast"
+    ipa: "ˈkulkɑst"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koelkasten" }]
+    examples:
+      - { target: "De koelkast is koud.", ipa: "də ˈkulkɑst ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "koelkast", base: "koelkast" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Het bier is in de koelkast.", ipa: "ɦɛt bir ɪs ɪn də ˈkulkɑst", bases: [{ word: "Het", base: "het" }, { word: "bier", base: "bier" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "koelkast", base: "koelkast" }] }
+  - id: "nl-3519"
+    target: "oven"
+    ipa: "ˈoːvən"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ovens" }]
+    examples:
+      - { target: "De oven is warm.", ipa: "də ˈoːvən ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "oven", base: "oven" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik kook in de oven.", ipa: "ɪk koːk ɪn də ˈoːvən", bases: [{ word: "Ik", base: "ik" }, { word: "kook", base: "koken" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "oven", base: "oven" }] }
+  - id: "nl-3520"
+    target: "douche"
+    ipa: "duʃ"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "douches" }]
+    examples:
+      - { target: "De douche is klein.", ipa: "də duʃ ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "douche", base: "douche" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De badkamer heeft een douche.", ipa: "də ˈbɑtkaːmər ɦeːft ən duʃ", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "heeft", base: "heeft" }, { word: "een", base: "een" }, { word: "douche", base: "douche" }] }
+  - id: "nl-3521"
+    target: "bad"
+    ipa: "bɑt"
+    pos: "noun"
+    gender: "n"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "baden" }]
+    examples:
+      - { target: "Het bad is warm.", ipa: "ɦɛt bɑt ɪs ʋɑrm", bases: [{ word: "Het", base: "het" }, { word: "bad", base: "bad" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik neem een bad.", ipa: "ɪk neːm ən bɑt", bases: [{ word: "Ik", base: "ik" }, { word: "neem", base: "nemen" }, { word: "een", base: "een" }, { word: "bad", base: "bad" }] }
+  - id: "nl-3522"
+    target: "kraan"
+    ipa: "kraːn"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kranen" }]
+    examples:
+      - { target: "De kraan is koud.", ipa: "də kraːn ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "kraan", base: "kraan" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Er is water in de kraan.", ipa: "ɛr ɪs ˈʋaːtər ɪn də kraːn", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "water", base: "water" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "kraan", base: "kraan" }] }
