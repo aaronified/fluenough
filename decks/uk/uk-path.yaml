@@ -160,7 +160,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Ukrainian on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Ukrainian on the theme market" } }
-  - planned: { id: "uk-grammar-cases-1", grammar: ["nominative", "accusative", "prepositional-locative"] }
+  - decks: ["uk-grammar-nominative", "uk-grammar-accusative", "uk-grammar-prepositional-locative", "uk-grammar-cases-1-words", "uk-grammar-cases-1-sentences"]
+    grammar: ["nominative", "accusative", "prepositional-locative"]
+    words: 5
     listening_passages:
       - { id: "grammar-cases-1-heard", text: { "en": "A short spoken passage in Ukrainian showing nominative, accusative, prepositional locative" } }
     reading_passages:

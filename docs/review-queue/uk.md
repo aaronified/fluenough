@@ -27,6 +27,11 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-0523 | grammar-present | note | хотіти is described as first-conjugation endings on a changed stem (хоч); the table shows -у -еш -е -емо -ете -уть, but no source was read that names its conjugation: confirm the wording | UK-100 | 2026-12-01 |
 | uk-0524 | grammar-present | note | могти is described the same way (stem мож) and is said to take an infinitive; confirm the wording, and that змогти is its perfective partner | UK-100 | 2026-12-01 |
 | unit-level | grammar-present | note | The note that Ukrainian leaves out am, is and are in the present (я студент) is the builder's wording; the present form є belongs to the be-verb unit | UK-100 | 2026-12-01 |
+| unit-level | grammar-cases-1 (uk-0580..0584, uk-4100..4115) | word | Plurals, accusatives and locatives are read from the en.wiktionary declension tables; where a table lists several locatives (-ові, -у, -і) the short -у or -і form is used (будинок, сад, ліс, стіл, вікно, море, місто): confirm these are the forms a learner should meet first | UK-100 | 2026-12-01 |
+| uk-0580 | grammar-cases-1 | meaning | книга glossed book; the dump marks that sense elevated and книжка is the everyday word: confirm книга is right for A1 | UK-100 | 2026-12-01 |
+| uk-0583 | grammar-cases-1 | note | The vocative друже! is read from the dump table and given as a short note only; confirm it is not misleading before the vocative unit | UK-100 | 2026-12-01 |
+| unit-level | grammar-cases-1 | note | The note that у follows a consonant and в follows a vowel is written from general knowledge, not from a read source; the tables show both spellings | UK-100 | 2026-12-01 |
+| unit-level | grammar-cases-1 | note | The shades of meaning of у вікні against на вікні and у морі against на морі are the builder's | UK-100 | 2026-12-01 |
 | uk-1300 | questions | word | хто is written as pronoun; the candidate's first POS was conjunction (the dump's first sense is the relative) | UK1 | 2026-12-01 |
 | uk-1301 | questions | meaning | який glossed 'which, what kind of'; the example Який він? (what is he like?) is the builder's choice | UK1 | 2026-12-01 |
 | uk-1309 | questions | meaning | чи glossed as the question particle (kaikki's first sense); the candidate gloss was 'or', the second sense of the dump | UK1 | 2026-12-01 |
