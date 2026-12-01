@@ -1,0 +1,55 @@
+# Unit 2 grammar topic vowel-length. Sources read: en.wikipedia.org 'Persian phonology' (the vowels a, â, e, i, o, u; â is the long open back vowel, a the short front one) and the Wiktionary entries of the words. Every word is a word of the fa-sound-differences deck or fa-0122.
+schema: 1
+id: "fa-grammar-vowel-length"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["short", "long"]
+  entries:
+    - lemma: "kar and kâr"
+      key: "kar-kar"
+      forms:
+        "short": "کر"
+        "long": "کار"
+      readings:
+        "short": "kar"
+        "long": "kâr"
+      ipas:
+        "short": "kæɾ"
+        "long": "kɒːɾ"
+    - lemma: "tar and târ"
+      key: "tar-tar"
+      forms:
+        "short": "تر"
+        "long": "تار"
+      readings:
+        "short": "tar"
+        "long": "târ"
+      ipas:
+        "short": "tæɾ"
+        "long": "tɒːɾ"
+    - lemma: "xar and xâr"
+      key: "xar-xar"
+      forms:
+        "short": "خر"
+        "long": "خار"
+      readings:
+        "short": "xar"
+        "long": "xâr"
+      ipas:
+        "short": "xæɾ"
+        "long": "xɒːɾ"
+    - lemma: "nam and nâm"
+      key: "nam-nam"
+      forms:
+        "short": "نم"
+        "long": "نام"
+      readings:
+        "short": "nam"
+        "long": "nâm"
+      ipas:
+        "short": "næm"
+        "long": "nɒːm"

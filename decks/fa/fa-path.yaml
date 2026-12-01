@@ -32,7 +32,9 @@ alphabet: ["fa-script-letters", "fa-script-letter-forms", "fa-script-vowel-marks
 units:
   - decks: ["fa-phrasebook", "fa-first-words", "*"]
     words: 30
-  - planned: { id: "fa-sound-differences", grammar: ["sound-differences", "vowel-length"] }
+  - decks: ["fa-sound-differences", "fa-grammar-sound-differences", "fa-grammar-vowel-length"]
+    grammar: ["sound-differences", "vowel-length"]
+    words: 19
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Persian showing sound differences, vowel length" } }
     reading_passages:
