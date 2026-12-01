@@ -1,0 +1,491 @@
+schema: 1
+id: "id-en-animals"
+kind: "layer"
+core: "id-animals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Animals"
+description: "Words for animals, A1 level. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+
+cards:
+  "id-2980":
+    native: "cat"
+    examples:
+      "Ini kucing.":
+        native: "This is a cat."
+        bases:
+          "Ini": "this"
+          "kucing": "cat"
+      "Saya punya kucing.":
+        native: "I have a cat."
+        bases:
+          "Saya": "I"
+          "punya": "have"
+          "kucing": "cat"
+  "id-2981":
+    native: "dog"
+    notes:
+      "n1": "Anjing is a dog. It is also a strong insult in speech, so use it with care."
+    examples:
+      "Ini anjing.":
+        native: "This is a dog."
+        bases:
+          "Ini": "this"
+          "anjing": "dog"
+      "Anjing itu besar.":
+        native: "That dog is big."
+        bases:
+          "Anjing": "dog"
+          "itu": "that"
+          "besar": "big"
+  "id-2982":
+    native: "cow; cattle"
+    notes:
+      "n1": "Sapi is a cow or cattle; daging sapi is beef."
+    examples:
+      "Ini sapi.":
+        native: "This is a cow."
+        bases:
+          "Ini": "this"
+          "sapi": "cow"
+      "Sapi itu besar.":
+        native: "That cow is big."
+        bases:
+          "Sapi": "cow"
+          "itu": "that"
+          "besar": "big"
+  "id-2983":
+    native: "goat"
+    examples:
+      "Ini kambing.":
+        native: "This is a goat."
+        bases:
+          "Ini": "this"
+          "kambing": "goat"
+      "Saya punya kambing.":
+        native: "I have a goat."
+        bases:
+          "Saya": "I"
+          "punya": "have"
+          "kambing": "goat"
+  "id-2984":
+    native: "sheep"
+    examples:
+      "Ini domba.":
+        native: "This is a sheep."
+        bases:
+          "Ini": "this"
+          "domba": "sheep"
+      "Domba itu kecil.":
+        native: "That sheep is small."
+        bases:
+          "Domba": "sheep"
+          "itu": "that"
+          "kecil": "small"
+  "id-2985":
+    native: "horse"
+    examples:
+      "Ini kuda.":
+        native: "This is a horse."
+        bases:
+          "Ini": "this"
+          "kuda": "horse"
+      "Kuda itu besar.":
+        native: "That horse is big."
+        bases:
+          "Kuda": "horse"
+          "itu": "that"
+          "besar": "big"
+  "id-2986":
+    native: "pig"
+    examples:
+      "Ini babi.":
+        native: "This is a pig."
+        bases:
+          "Ini": "this"
+          "babi": "pig"
+      "Babi itu besar.":
+        native: "That pig is big."
+        bases:
+          "Babi": "pig"
+          "itu": "that"
+          "besar": "big"
+  "id-2987":
+    native: "bird"
+    examples:
+      "Ini burung.":
+        native: "This is a bird."
+        bases:
+          "Ini": "this"
+          "burung": "bird"
+      "Burung itu kecil.":
+        native: "That bird is small."
+        bases:
+          "Burung": "bird"
+          "itu": "that"
+          "kecil": "small"
+  "id-2988":
+    native: "snake"
+    examples:
+      "Ini ular.":
+        native: "This is a snake."
+        bases:
+          "Ini": "this"
+          "ular": "snake"
+      "Ular itu besar.":
+        native: "That snake is big."
+        bases:
+          "Ular": "snake"
+          "itu": "that"
+          "besar": "big"
+  "id-2989":
+    native: "crocodile"
+    notes:
+      "n1": "Buaya is a crocodile. In speech it can also mean a bad person."
+    examples:
+      "Ini buaya.":
+        native: "This is a crocodile."
+        bases:
+          "Ini": "this"
+          "buaya": "crocodile"
+      "Buaya itu besar.":
+        native: "That crocodile is big."
+        bases:
+          "Buaya": "crocodile"
+          "itu": "that"
+          "besar": "big"
+  "id-2990":
+    native: "tiger"
+    examples:
+      "Ini harimau.":
+        native: "This is a tiger."
+        bases:
+          "Ini": "this"
+          "harimau": "tiger"
+      "Harimau itu besar.":
+        native: "That tiger is big."
+        bases:
+          "Harimau": "tiger"
+          "itu": "that"
+          "besar": "big"
+  "id-2991":
+    native: "lion"
+    examples:
+      "Ini singa.":
+        native: "This is a lion."
+        bases:
+          "Ini": "this"
+          "singa": "lion"
+      "Singa itu besar.":
+        native: "That lion is big."
+        bases:
+          "Singa": "lion"
+          "itu": "that"
+          "besar": "big"
+  "id-2992":
+    native: "elephant"
+    notes:
+      "n1": "Gajah is an elephant. It can also mean a bishop in chess."
+    examples:
+      "Ini gajah.":
+        native: "This is an elephant."
+        bases:
+          "Ini": "this"
+          "gajah": "elephant"
+      "Gajah itu besar.":
+        native: "That elephant is big."
+        bases:
+          "Gajah": "elephant"
+          "itu": "that"
+          "besar": "big"
+  "id-2993":
+    native: "monkey"
+    notes:
+      "n1": "The e in monyet is a full vowel, not a schwa."
+    examples:
+      "Ini monyet.":
+        native: "This is a monkey."
+        bases:
+          "Ini": "this"
+          "monyet": "monkey"
+      "Monyet itu kecil.":
+        native: "That monkey is small."
+        bases:
+          "Monyet": "monkey"
+          "itu": "that"
+          "kecil": "small"
+  "id-2994":
+    native: "ape"
+    notes:
+      "n1": "Kera is an ape, and monyet is a monkey. The e in kera is a schwa, the vowel of 'about'."
+    examples:
+      "Ini kera.":
+        native: "This is an ape."
+        bases:
+          "Ini": "this"
+          "kera": "ape"
+      "Kera itu besar.":
+        native: "That ape is big."
+        bases:
+          "Kera": "ape"
+          "itu": "that"
+          "besar": "big"
+  "id-2995":
+    native: "bear"
+    notes:
+      "n1": "The e in beruang is a schwa, the vowel of 'about'."
+    examples:
+      "Ini beruang.":
+        native: "This is a bear."
+        bases:
+          "Ini": "this"
+          "beruang": "bear"
+      "Beruang itu besar.":
+        native: "That bear is big."
+        bases:
+          "Beruang": "bear"
+          "itu": "that"
+          "besar": "big"
+  "id-2996":
+    native: "deer"
+    examples:
+      "Ini rusa.":
+        native: "This is a deer."
+        bases:
+          "Ini": "this"
+          "rusa": "deer"
+      "Rusa itu kecil.":
+        native: "That deer is small."
+        bases:
+          "Rusa": "deer"
+          "itu": "that"
+          "kecil": "small"
+  "id-2997":
+    native: "frog"
+    examples:
+      "Ini katak.":
+        native: "This is a frog."
+        bases:
+          "Ini": "this"
+          "katak": "frog"
+      "Katak itu kecil.":
+        native: "That frog is small."
+        bases:
+          "Katak": "frog"
+          "itu": "that"
+          "kecil": "small"
+  "id-2998":
+    native: "mosquito"
+    examples:
+      "Ini nyamuk.":
+        native: "This is a mosquito."
+        bases:
+          "Ini": "this"
+          "nyamuk": "mosquito"
+      "Nyamuk itu kecil.":
+        native: "That mosquito is small."
+        bases:
+          "Nyamuk": "mosquito"
+          "itu": "that"
+          "kecil": "small"
+  "id-2999":
+    native: "fly"
+    examples:
+      "Ini lalat.":
+        native: "This is a fly."
+        bases:
+          "Ini": "this"
+          "lalat": "fly"
+      "Lalat itu kecil.":
+        native: "That fly is small."
+        bases:
+          "Lalat": "fly"
+          "itu": "that"
+          "kecil": "small"
+  "id-3000":
+    native: "ant"
+    notes:
+      "n1": "The e in semut is a schwa, the vowel of 'about'."
+    examples:
+      "Ini semut.":
+        native: "This is an ant."
+        bases:
+          "Ini": "this"
+          "semut": "ant"
+      "Semut itu kecil.":
+        native: "That ant is small."
+        bases:
+          "Semut": "ant"
+          "itu": "that"
+          "kecil": "small"
+  "id-3001":
+    native: "bee"
+    notes:
+      "n1": "The e in lebah is a schwa, the vowel of 'about'."
+    examples:
+      "Ini lebah.":
+        native: "This is a bee."
+        bases:
+          "Ini": "this"
+          "lebah": "bee"
+      "Lebah itu kecil.":
+        native: "That bee is small."
+        bases:
+          "Lebah": "bee"
+          "itu": "that"
+          "kecil": "small"
+  "id-3002":
+    native: "caterpillar; maggot"
+    notes:
+      "n1": "Ulat is a caterpillar, and it can also mean a maggot."
+    examples:
+      "Ini ulat.":
+        native: "This is a caterpillar."
+        bases:
+          "Ini": "this"
+          "ulat": "caterpillar"
+      "Ulat itu kecil.":
+        native: "That caterpillar is small."
+        bases:
+          "Ulat": "caterpillar"
+          "itu": "that"
+          "kecil": "small"
+  "id-3003":
+    native: "worm"
+    examples:
+      "Ini cacing.":
+        native: "This is a worm."
+        bases:
+          "Ini": "this"
+          "cacing": "worm"
+      "Cacing itu kecil.":
+        native: "That worm is small."
+        bases:
+          "Cacing": "worm"
+          "itu": "that"
+          "kecil": "small"
+  "id-3004":
+    native: "duck"
+    notes:
+      "n1": "The e in bebek is a full vowel, not a schwa."
+    examples:
+      "Ini bebek.":
+        native: "This is a duck."
+        bases:
+          "Ini": "this"
+          "bebek": "duck"
+      "Bebek itu kecil.":
+        native: "That duck is small."
+        bases:
+          "Bebek": "duck"
+          "itu": "that"
+          "kecil": "small"
+  "id-3005":
+    native: "swan"
+    examples:
+      "Ini angsa.":
+        native: "This is a swan."
+        bases:
+          "Ini": "this"
+          "angsa": "swan"
+      "Angsa itu besar.":
+        native: "That swan is big."
+        bases:
+          "Angsa": "swan"
+          "itu": "that"
+          "besar": "big"
+  "id-3006":
+    native: "pigeon"
+    notes:
+      "n1": "The e in merpati is a schwa, the vowel of 'about'."
+    examples:
+      "Ini merpati.":
+        native: "This is a pigeon."
+        bases:
+          "Ini": "this"
+          "merpati": "pigeon"
+      "Merpati itu kecil.":
+        native: "That pigeon is small."
+        bases:
+          "Merpati": "pigeon"
+          "itu": "that"
+          "kecil": "small"
+  "id-3007":
+    native: "eagle"
+    notes:
+      "n1": "The e in elang is a schwa, the vowel of 'about'."
+    examples:
+      "Ini elang.":
+        native: "This is an eagle."
+        bases:
+          "Ini": "this"
+          "elang": "eagle"
+      "Elang itu besar.":
+        native: "That eagle is big."
+        bases:
+          "Elang": "eagle"
+          "itu": "that"
+          "besar": "big"
+  "id-3008":
+    native: "water buffalo"
+    notes:
+      "n1": "Kerbau is a water buffalo. In speech it is also an insult for a stupid person."
+    examples:
+      "Ini kerbau.":
+        native: "This is a water buffalo."
+        bases:
+          "Ini": "this"
+          "kerbau": "water buffalo"
+      "Kerbau itu besar.":
+        native: "That water buffalo is big."
+        bases:
+          "Kerbau": "water buffalo"
+          "itu": "that"
+          "besar": "big"
+  "id-3009":
+    native: "zebra"
+    notes:
+      "n1": "Zebra is a zebra, and it can also mean a zebra crossing."
+    examples:
+      "Ini zebra.":
+        native: "This is a zebra."
+        bases:
+          "Ini": "this"
+          "zebra": "zebra"
+      "Zebra itu besar.":
+        native: "That zebra is big."
+        bases:
+          "Zebra": "zebra"
+          "itu": "that"
+          "besar": "big"
+  "id-3010":
+    native: "giraffe"
+    notes:
+      "n1": "The e in jerapah is a schwa, the vowel of 'about'."
+    examples:
+      "Ini jerapah.":
+        native: "This is a giraffe."
+        bases:
+          "Ini": "this"
+          "jerapah": "giraffe"
+      "Jerapah itu besar.":
+        native: "That giraffe is big."
+        bases:
+          "Jerapah": "giraffe"
+          "itu": "that"
+          "besar": "big"
+  "id-3011":
+    native: "rhinoceros"
+    examples:
+      "Ini badak.":
+        native: "This is a rhinoceros."
+        bases:
+          "Ini": "this"
+          "badak": "rhinoceros"
+      "Badak itu besar.":
+        native: "That rhinoceros is big."
+        bases:
+          "Badak": "rhinoceros"
+          "itu": "that"
+          "besar": "big"

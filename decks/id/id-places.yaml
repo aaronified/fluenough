@@ -1,0 +1,474 @@
+schema: 1
+id: "id-places"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2700"
+    target: "sekolah"
+    ipa: "səˈkolah"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sekolah.", ipa: "ˈini səˈkolah", bases: [{ word: "Ini", base: "ini" }, { word: "sekolah", base: "sekolah" }] }
+      - { target: "Di mana sekolah?", ipa: "di ˈmana səˈkolah", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "sekolah", base: "sekolah" }] }
+  - id: "id-2701"
+    target: "apotek"
+    ipa: "aˈpotek"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini apotek.", ipa: "ˈini aˈpotek", bases: [{ word: "Ini", base: "ini" }, { word: "apotek", base: "apotek" }] }
+      - { target: "Di mana apotek?", ipa: "di ˈmana aˈpotek", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "apotek", base: "apotek" }] }
+  - id: "id-2702"
+    target: "hotel"
+    ipa: "ˈhotɛl"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini hotel.", ipa: "ˈini ˈhotɛl", bases: [{ word: "Ini", base: "ini" }, { word: "hotel", base: "hotel" }] }
+      - { target: "Di mana hotel?", ipa: "di ˈmana ˈhotɛl", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "hotel", base: "hotel" }] }
+  - id: "id-2703"
+    target: "restoran"
+    ipa: "resˈtoran"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini restoran.", ipa: "ˈini resˈtoran", bases: [{ word: "Ini", base: "ini" }, { word: "restoran", base: "restoran" }] }
+      - { target: "Di mana restoran?", ipa: "di ˈmana resˈtoran", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "restoran", base: "restoran" }] }
+  - id: "id-2704"
+    target: "kafe"
+    ipa: "ˈkafe"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kafe.", ipa: "ˈini ˈkafe", bases: [{ word: "Ini", base: "ini" }, { word: "kafe", base: "kafe" }] }
+      - { target: "Saya di kafe.", ipa: "ˈsaja di ˈkafe", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kafe", base: "kafe" }] }
+  - id: "id-2705"
+    target: "bioskop"
+    ipa: "biˈoskop"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini bioskop.", ipa: "ˈini biˈoskop", bases: [{ word: "Ini", base: "ini" }, { word: "bioskop", base: "bioskop" }] }
+      - { target: "Saya di bioskop.", ipa: "ˈsaja di biˈoskop", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "bioskop", base: "bioskop" }] }
+  - id: "id-2706"
+    target: "taman"
+    ipa: "ˈtaman"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini taman.", ipa: "ˈini ˈtaman", bases: [{ word: "Ini", base: "ini" }, { word: "taman", base: "taman" }] }
+      - { target: "Saya di taman.", ipa: "ˈsaja di ˈtaman", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "taman", base: "taman" }] }
+  - id: "id-2707"
+    target: "kebun"
+    ipa: "kəˈbun"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kebun.", ipa: "ˈini kəˈbun", bases: [{ word: "Ini", base: "ini" }, { word: "kebun", base: "kebun" }] }
+      - { target: "Saya di kebun.", ipa: "ˈsaja di kəˈbun", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kebun", base: "kebun" }] }
+  - id: "id-2708"
+    target: "sawah"
+    ipa: "ˈsawah"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini sawah.", ipa: "ˈini ˈsawah", bases: [{ word: "Ini", base: "ini" }, { word: "sawah", base: "sawah" }] }
+      - { target: "Sawah itu besar.", ipa: "ˈsawah ˈitu bəˈsar", bases: [{ word: "Sawah", base: "sawah" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2709"
+    target: "pantai"
+    ipa: "ˈpantai"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini pantai.", ipa: "ˈini ˈpantai", bases: [{ word: "Ini", base: "ini" }, { word: "pantai", base: "pantai" }] }
+      - { target: "Saya di pantai.", ipa: "ˈsaja di ˈpantai", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "pantai", base: "pantai" }] }
+  - id: "id-2710"
+    target: "gunung"
+    ipa: "ˈɡunuŋ"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini gunung.", ipa: "ˈini ˈɡunuŋ", bases: [{ word: "Ini", base: "ini" }, { word: "gunung", base: "gunung" }] }
+      - { target: "Gunung itu besar.", ipa: "ˈɡunuŋ ˈitu bəˈsar", bases: [{ word: "Gunung", base: "gunung" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2711"
+    target: "sungai"
+    ipa: "ˈsuŋai"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini sungai.", ipa: "ˈini ˈsuŋai", bases: [{ word: "Ini", base: "ini" }, { word: "sungai", base: "sungai" }] }
+      - { target: "Sungai itu kecil.", ipa: "ˈsuŋai ˈitu kəˈtʃil", bases: [{ word: "Sungai", base: "sungai" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2712"
+    target: "laut"
+    ipa: "ˈlaut"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini laut.", ipa: "ˈini ˈlaut", bases: [{ word: "Ini", base: "ini" }, { word: "laut", base: "laut" }] }
+      - { target: "Laut itu besar.", ipa: "ˈlaut ˈitu bəˈsar", bases: [{ word: "Laut", base: "laut" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2713"
+    target: "danau"
+    ipa: "ˈdanau"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini danau.", ipa: "ˈini ˈdanau", bases: [{ word: "Ini", base: "ini" }, { word: "danau", base: "danau" }] }
+      - { target: "Danau itu besar.", ipa: "ˈdanau ˈitu bəˈsar", bases: [{ word: "Danau", base: "danau" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2714"
+    target: "hutan"
+    ipa: "ˈhutan"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini hutan.", ipa: "ˈini ˈhutan", bases: [{ word: "Ini", base: "ini" }, { word: "hutan", base: "hutan" }] }
+      - { target: "Hutan itu besar.", ipa: "ˈhutan ˈitu bəˈsar", bases: [{ word: "Hutan", base: "hutan" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2715"
+    target: "kota"
+    ipa: "ˈkota"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini kota.", ipa: "ˈini ˈkota", bases: [{ word: "Ini", base: "ini" }, { word: "kota", base: "kota" }] }
+      - { target: "Kota itu besar.", ipa: "ˈkota ˈitu bəˈsar", bases: [{ word: "Kota", base: "kota" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2716"
+    target: "desa"
+    ipa: "ˈdɛsa"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini desa.", ipa: "ˈini ˈdɛsa", bases: [{ word: "Ini", base: "ini" }, { word: "desa", base: "desa" }] }
+      - { target: "Saya di desa.", ipa: "ˈsaja di ˈdɛsa", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "desa", base: "desa" }] }
+  - id: "id-2717"
+    target: "kampung"
+    ipa: "ˈkampuŋ"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kampung.", ipa: "ˈini ˈkampuŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kampung", base: "kampung" }] }
+      - { target: "Saya di kampung.", ipa: "ˈsaja di ˈkampuŋ", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kampung", base: "kampung" }] }
+  - id: "id-2718"
+    target: "negara"
+    ipa: "nəˈɡara"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini negara.", ipa: "ˈini nəˈɡara", bases: [{ word: "Ini", base: "ini" }, { word: "negara", base: "negara" }] }
+      - { target: "Negara itu besar.", ipa: "nəˈɡara ˈitu bəˈsar", bases: [{ word: "Negara", base: "negara" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2719"
+    target: "pulau"
+    ipa: "ˈpulau"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini pulau.", ipa: "ˈini ˈpulau", bases: [{ word: "Ini", base: "ini" }, { word: "pulau", base: "pulau" }] }
+      - { target: "Pulau itu kecil.", ipa: "ˈpulau ˈitu kəˈtʃil", bases: [{ word: "Pulau", base: "pulau" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2720"
+    target: "masjid"
+    ipa: "ˈmasdʒid"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini masjid.", ipa: "ˈini ˈmasdʒid", bases: [{ word: "Ini", base: "ini" }, { word: "masjid", base: "masjid" }] }
+      - { target: "Saya di masjid.", ipa: "ˈsaja di ˈmasdʒid", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "masjid", base: "masjid" }] }
+  - id: "id-2721"
+    target: "pura"
+    ipa: "ˈpura"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini pura.", ipa: "ˈini ˈpura", bases: [{ word: "Ini", base: "ini" }, { word: "pura", base: "pura" }] }
+      - { target: "Saya di pura.", ipa: "ˈsaja di ˈpura", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "pura", base: "pura" }] }
+  - id: "id-2722"
+    target: "perpustakaan"
+    ipa: "pərpustaˈkaan"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini perpustakaan.", ipa: "ˈini pərpustaˈkaan", bases: [{ word: "Ini", base: "ini" }, { word: "perpustakaan", base: "perpustakaan" }] }
+      - { target: "Saya di perpustakaan.", ipa: "ˈsaja di pərpustaˈkaan", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "perpustakaan", base: "perpustakaan" }] }
+  - id: "id-2723"
+    target: "museum"
+    ipa: "muˈseum"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini museum.", ipa: "ˈini muˈseum", bases: [{ word: "Ini", base: "ini" }, { word: "museum", base: "museum" }] }
+      - { target: "Saya di museum.", ipa: "ˈsaja di muˈseum", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "museum", base: "museum" }] }
+  - id: "id-2724"
+    target: "stadion"
+    ipa: "staˈdion"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini stadion.", ipa: "ˈini staˈdion", bases: [{ word: "Ini", base: "ini" }, { word: "stadion", base: "stadion" }] }
+      - { target: "Saya di stadion.", ipa: "ˈsaja di staˈdion", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "stadion", base: "stadion" }] }
+  - id: "id-2725"
+    target: "lapangan"
+    ipa: "laˈpaŋan"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini lapangan.", ipa: "ˈini laˈpaŋan", bases: [{ word: "Ini", base: "ini" }, { word: "lapangan", base: "lapangan" }] }
+      - { target: "Saya di lapangan.", ipa: "ˈsaja di laˈpaŋan", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "lapangan", base: "lapangan" }] }
+  - id: "id-2726"
+    target: "pabrik"
+    ipa: "ˈpabrik"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini pabrik.", ipa: "ˈini ˈpabrik", bases: [{ word: "Ini", base: "ini" }, { word: "pabrik", base: "pabrik" }] }
+      - { target: "Pabrik itu besar.", ipa: "ˈpabrik ˈitu bəˈsar", bases: [{ word: "Pabrik", base: "pabrik" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2727"
+    target: "bandara"
+    ipa: "banˈdara"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini bandara.", ipa: "ˈini banˈdara", bases: [{ word: "Ini", base: "ini" }, { word: "bandara", base: "bandara" }] }
+      - { target: "Di mana bandara?", ipa: "di ˈmana banˈdara", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "bandara", base: "bandara" }] }
+  - id: "id-2728"
+    target: "stasiun"
+    ipa: "staˈsiun"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini stasiun.", ipa: "ˈini staˈsiun", bases: [{ word: "Ini", base: "ini" }, { word: "stasiun", base: "stasiun" }] }
+      - { target: "Di mana stasiun?", ipa: "di ˈmana staˈsiun", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "stasiun", base: "stasiun" }] }
+  - id: "id-2729"
+    target: "pelabuhan"
+    ipa: "pəlaˈbuhan"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini pelabuhan.", ipa: "ˈini pəlaˈbuhan", bases: [{ word: "Ini", base: "ini" }, { word: "pelabuhan", base: "pelabuhan" }] }
+      - { target: "Pelabuhan itu besar.", ipa: "pəlaˈbuhan ˈitu bəˈsar", bases: [{ word: "Pelabuhan", base: "pelabuhan" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2730"
+    target: "kampus"
+    ipa: "ˈkampus"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini kampus.", ipa: "ˈini ˈkampus", bases: [{ word: "Ini", base: "ini" }, { word: "kampus", base: "kampus" }] }
+      - { target: "Saya di kampus.", ipa: "ˈsaja di ˈkampus", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kampus", base: "kampus" }] }
+  - id: "id-2731"
+    target: "universitas"
+    ipa: "univərsiˈtas"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini universitas.", ipa: "ˈini univərsiˈtas", bases: [{ word: "Ini", base: "ini" }, { word: "universitas", base: "universitas" }] }
+      - { target: "Saya di universitas.", ipa: "ˈsaja di univərsiˈtas", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "universitas", base: "universitas" }] }
+  - id: "id-2732"
+    target: "bukit"
+    ipa: "ˈbukit"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini bukit.", ipa: "ˈini ˈbukit", bases: [{ word: "Ini", base: "ini" }, { word: "bukit", base: "bukit" }] }
+      - { target: "Bukit itu kecil.", ipa: "ˈbukit ˈitu kəˈtʃil", bases: [{ word: "Bukit", base: "bukit" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2733"
+    target: "lembah"
+    ipa: "ləmˈbah"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini lembah.", ipa: "ˈini ləmˈbah", bases: [{ word: "Ini", base: "ini" }, { word: "lembah", base: "lembah" }] }
+      - { target: "Lembah itu besar.", ipa: "ləmˈbah ˈitu bəˈsar", bases: [{ word: "Lembah", base: "lembah" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2734"
+    target: "tempat"
+    ipa: "təmˈpat"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini tempat.", ipa: "ˈini təmˈpat", bases: [{ word: "Ini", base: "ini" }, { word: "tempat", base: "tempat" }] }
+      - { target: "Ini tempat saya.", ipa: "ˈini təmˈpat ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "tempat", base: "tempat" }, { word: "saya", base: "saya" }] }
+  - id: "id-2735"
+    target: "negeri"
+    ipa: "nəɡəˈri"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini negeri.", ipa: "ˈini nəɡəˈri", bases: [{ word: "Ini", base: "ini" }, { word: "negeri", base: "negeri" }] }
+      - { target: "Negeri itu besar.", ipa: "nəɡəˈri ˈitu bəˈsar", bases: [{ word: "Negeri", base: "negeri" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2736"
+    target: "benua"
+    ipa: "bəˈnua"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini benua.", ipa: "ˈini bəˈnua", bases: [{ word: "Ini", base: "ini" }, { word: "benua", base: "benua" }] }
+      - { target: "Benua itu besar.", ipa: "bəˈnua ˈitu bəˈsar", bases: [{ word: "Benua", base: "benua" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2737"
+    target: "klinik"
+    ipa: "ˈklinik"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini klinik.", ipa: "ˈini ˈklinik", bases: [{ word: "Ini", base: "ini" }, { word: "klinik", base: "klinik" }] }
+      - { target: "Saya di klinik.", ipa: "ˈsaja di ˈklinik", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "klinik", base: "klinik" }] }
+  - id: "id-2738"
+    target: "kolam"
+    ipa: "ˈkolam"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kolam.", ipa: "ˈini ˈkolam", bases: [{ word: "Ini", base: "ini" }, { word: "kolam", base: "kolam" }] }
+      - { target: "Kolam itu kecil.", ipa: "ˈkolam ˈitu kəˈtʃil", bases: [{ word: "Kolam", base: "kolam" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2739"
+    target: "gedung"
+    ipa: "ɡəˈduŋ"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini gedung.", ipa: "ˈini ɡəˈduŋ", bases: [{ word: "Ini", base: "ini" }, { word: "gedung", base: "gedung" }] }
+      - { target: "Gedung itu besar.", ipa: "ɡəˈduŋ ˈitu bəˈsar", bases: [{ word: "Gedung", base: "gedung" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2740"
+    target: "istana"
+    ipa: "isˈtana"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini istana.", ipa: "ˈini isˈtana", bases: [{ word: "Ini", base: "ini" }, { word: "istana", base: "istana" }] }
+      - { target: "Istana itu besar.", ipa: "isˈtana ˈitu bəˈsar", bases: [{ word: "Istana", base: "istana" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2741"
+    target: "pusat"
+    ipa: "ˈpusat"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini pusat.", ipa: "ˈini ˈpusat", bases: [{ word: "Ini", base: "ini" }, { word: "pusat", base: "pusat" }] }
+      - { target: "Pusat itu di sana.", ipa: "ˈpusat ˈitu di ˈsana", bases: [{ word: "Pusat", base: "pusat" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "sana", base: "sana" }] }
+  - id: "id-2742"
+    target: "dunia"
+    ipa: "duˈnia"
+    pos: "noun"
+    tags: ["noun", "places"]
+    bases: "self"
+    examples:
+      - { target: "Ini dunia.", ipa: "ˈini duˈnia", bases: [{ word: "Ini", base: "ini" }, { word: "dunia", base: "dunia" }] }
+      - { target: "Dunia itu besar.", ipa: "duˈnia ˈitu bəˈsar", bases: [{ word: "Dunia", base: "dunia" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2743"
+    target: "bengkel"
+    ipa: "ˈbɛŋkɛl"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini bengkel.", ipa: "ˈini ˈbɛŋkɛl", bases: [{ word: "Ini", base: "ini" }, { word: "bengkel", base: "bengkel" }] }
+      - { target: "Saya di bengkel.", ipa: "ˈsaja di ˈbɛŋkɛl", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "bengkel", base: "bengkel" }] }
+  - id: "id-2744"
+    target: "kelas"
+    ipa: "kəˈlas"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kelas.", ipa: "ˈini kəˈlas", bases: [{ word: "Ini", base: "ini" }, { word: "kelas", base: "kelas" }] }
+      - { target: "Saya di kelas.", ipa: "ˈsaja di kəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kelas", base: "kelas" }] }
+  - id: "id-2745"
+    target: "ruang"
+    ipa: "ˈruaŋ"
+    pos: "noun"
+    tags: ["noun", "places"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini ruang.", ipa: "ˈini ˈruaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "ruang", base: "ruang" }] }
+      - { target: "Ruang itu besar.", ipa: "ˈruaŋ ˈitu bəˈsar", bases: [{ word: "Ruang", base: "ruang" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }

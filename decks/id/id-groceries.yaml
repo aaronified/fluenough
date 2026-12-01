@@ -1,0 +1,173 @@
+schema: 1
+id: "id-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2350"
+    target: "beras"
+    ipa: "bəˈras"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini beras.", ipa: "ˈini bəˈras", bases: [{ word: "Ini", base: "ini" }, { word: "beras", base: "beras" }] }
+      - { target: "Di mana beras?", ipa: "di ˈmana bəˈras", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "beras", base: "beras" }] }
+  - id: "id-2351"
+    target: "tepung"
+    ipa: "təˈpuŋ"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini tepung.", ipa: "ˈini təˈpuŋ", bases: [{ word: "Ini", base: "ini" }, { word: "tepung", base: "tepung" }] }
+      - { target: "Saya punya tepung.", ipa: "ˈsaja ˈpuɲa təˈpuŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "tepung", base: "tepung" }] }
+  - id: "id-2352"
+    target: "minyak"
+    ipa: "ˈmiɲak"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini minyak.", ipa: "ˈini ˈmiɲak", bases: [{ word: "Ini", base: "ini" }, { word: "minyak", base: "minyak" }] }
+      - { target: "Di mana minyak?", ipa: "di ˈmana ˈmiɲak", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "minyak", base: "minyak" }] }
+  - id: "id-2353"
+    target: "bumbu"
+    ipa: "ˈbumbu"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini bumbu.", ipa: "ˈini ˈbumbu", bases: [{ word: "Ini", base: "ini" }, { word: "bumbu", base: "bumbu" }] }
+      - { target: "Saya punya bumbu.", ipa: "ˈsaja ˈpuɲa ˈbumbu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bumbu", base: "bumbu" }] }
+  - id: "id-2354"
+    target: "kecap"
+    ipa: "ˈketʃap"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kecap.", ipa: "ˈini ˈketʃap", bases: [{ word: "Ini", base: "ini" }, { word: "kecap", base: "kecap" }] }
+      - { target: "Saya punya kecap.", ipa: "ˈsaja ˈpuɲa ˈketʃap", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kecap", base: "kecap" }] }
+  - id: "id-2355"
+    target: "sabun"
+    ipa: "ˈsabun"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini sabun.", ipa: "ˈini ˈsabun", bases: [{ word: "Ini", base: "ini" }, { word: "sabun", base: "sabun" }] }
+      - { target: "Di mana sabun?", ipa: "di ˈmana ˈsabun", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "sabun", base: "sabun" }] }
+  - id: "id-2356"
+    target: "sampo"
+    ipa: "ˈsampo"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini sampo.", ipa: "ˈini ˈsampo", bases: [{ word: "Ini", base: "ini" }, { word: "sampo", base: "sampo" }] }
+      - { target: "Saya punya sampo.", ipa: "ˈsaja ˈpuɲa ˈsampo", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sampo", base: "sampo" }] }
+  - id: "id-2357"
+    target: "tisu"
+    ipa: "ˈtisu"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini tisu.", ipa: "ˈini ˈtisu", bases: [{ word: "Ini", base: "ini" }, { word: "tisu", base: "tisu" }] }
+      - { target: "Saya punya tisu.", ipa: "ˈsaja ˈpuɲa ˈtisu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "tisu", base: "tisu" }] }
+  - id: "id-2358"
+    target: "plastik"
+    ipa: "ˈplastik"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini plastik.", ipa: "ˈini ˈplastik", bases: [{ word: "Ini", base: "ini" }, { word: "plastik", base: "plastik" }] }
+      - { target: "Saya punya plastik.", ipa: "ˈsaja ˈpuɲa ˈplastik", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "plastik", base: "plastik" }] }
+  - id: "id-2359"
+    target: "kantong"
+    ipa: "ˈkantoŋ"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini kantong.", ipa: "ˈini ˈkantoŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kantong", base: "kantong" }] }
+      - { target: "Saya punya kantong.", ipa: "ˈsaja ˈpuɲa ˈkantoŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kantong", base: "kantong" }] }
+  - id: "id-2360"
+    target: "keranjang"
+    ipa: "kəˈrandʒaŋ"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini keranjang.", ipa: "ˈini kəˈrandʒaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "keranjang", base: "keranjang" }] }
+      - { target: "Saya punya keranjang.", ipa: "ˈsaja ˈpuɲa kəˈrandʒaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "keranjang", base: "keranjang" }] }
+  - id: "id-2361"
+    target: "troli"
+    ipa: "ˈtroli"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini troli.", ipa: "ˈini ˈtroli", bases: [{ word: "Ini", base: "ini" }, { word: "troli", base: "troli" }] }
+      - { target: "Di mana troli?", ipa: "di ˈmana ˈtroli", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "troli", base: "troli" }] }
+  - id: "id-2362"
+    target: "harga"
+    ipa: "ˈharɡa"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini harga.", ipa: "ˈini ˈharɡa", bases: [{ word: "Ini", base: "ini" }, { word: "harga", base: "harga" }] }
+      - { target: "Harga itu kecil.", ipa: "ˈharɡa ˈitu kəˈtʃil", bases: [{ word: "Harga", base: "harga" }, { word: "itu", base: "itu" }, { word: "kecil", base: "kecil" }] }
+  - id: "id-2363"
+    target: "diskon"
+    ipa: "ˈdiskɔn"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini diskon.", ipa: "ˈini ˈdiskɔn", bases: [{ word: "Ini", base: "ini" }, { word: "diskon", base: "diskon" }] }
+      - { target: "Saya punya diskon.", ipa: "ˈsaja ˈpuɲa ˈdiskɔn", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "diskon", base: "diskon" }] }
+  - id: "id-2364"
+    target: "pajak"
+    ipa: "ˈpadʒak"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini pajak.", ipa: "ˈini ˈpadʒak", bases: [{ word: "Ini", base: "ini" }, { word: "pajak", base: "pajak" }] }
+      - { target: "Pajak itu besar.", ipa: "ˈpadʒak ˈitu bəˈsar", bases: [{ word: "Pajak", base: "pajak" }, { word: "itu", base: "itu" }, { word: "besar", base: "besar" }] }
+  - id: "id-2365"
+    target: "nota"
+    ipa: "ˈnota"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini nota.", ipa: "ˈini ˈnota", bases: [{ word: "Ini", base: "ini" }, { word: "nota", base: "nota" }] }
+      - { target: "Nota itu di sini.", ipa: "ˈnota ˈitu di ˈsini", bases: [{ word: "Nota", base: "nota" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+  - id: "id-2366"
+    target: "gula"
+    ipa: "ˈɡula"
+    pos: "noun"
+    tags: ["noun", "groceries"]
+    bases: "self"
+    examples:
+      - { target: "Ini gula.", ipa: "ˈini ˈɡula", bases: [{ word: "Ini", base: "ini" }, { word: "gula", base: "gula" }] }
+      - { target: "Di mana gula?", ipa: "di ˈmana ˈɡula", bases: [{ word: "Di", base: "di" }, { word: "mana", base: "mana" }, { word: "gula", base: "gula" }] }

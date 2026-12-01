@@ -1,0 +1,691 @@
+schema: 1
+id: "id-food"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2280"
+    target: "nasi"
+    ipa: "ˈnasi"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini nasi.", ipa: "ˈini ˈnasi", bases: [{ word: "Ini", base: "ini" }, { word: "nasi", base: "nasi" }] }
+      - { target: "Saya punya nasi.", ipa: "ˈsaja ˈpuɲa ˈnasi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "nasi", base: "nasi" }] }
+  - id: "id-2281"
+    target: "mi"
+    ipa: "mi"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini mi.", ipa: "ˈini mi", bases: [{ word: "Ini", base: "ini" }, { word: "mi", base: "mi" }] }
+      - { target: "Saya punya mi.", ipa: "ˈsaja ˈpuɲa mi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "mi", base: "mi" }] }
+  - id: "id-2282"
+    target: "roti"
+    ipa: "ˈroti"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini roti.", ipa: "ˈini ˈroti", bases: [{ word: "Ini", base: "ini" }, { word: "roti", base: "roti" }] }
+      - { target: "Saya punya roti.", ipa: "ˈsaja ˈpuɲa ˈroti", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "roti", base: "roti" }] }
+  - id: "id-2283"
+    target: "telur"
+    ipa: "təˈlur"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini telur.", ipa: "ˈini təˈlur", bases: [{ word: "Ini", base: "ini" }, { word: "telur", base: "telur" }] }
+      - { target: "Saya punya telur.", ipa: "ˈsaja ˈpuɲa təˈlur", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "telur", base: "telur" }] }
+  - id: "id-2284"
+    target: "susu"
+    ipa: "ˈsusu"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini susu.", ipa: "ˈini ˈsusu", bases: [{ word: "Ini", base: "ini" }, { word: "susu", base: "susu" }] }
+      - { target: "Saya punya susu.", ipa: "ˈsaja ˈpuɲa ˈsusu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "susu", base: "susu" }] }
+  - id: "id-2285"
+    target: "daging"
+    ipa: "ˈdaɡiŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini daging.", ipa: "ˈini ˈdaɡiŋ", bases: [{ word: "Ini", base: "ini" }, { word: "daging", base: "daging" }] }
+      - { target: "Saya punya daging.", ipa: "ˈsaja ˈpuɲa ˈdaɡiŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "daging", base: "daging" }] }
+  - id: "id-2286"
+    target: "ayam"
+    ipa: "ˈajam"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini ayam.", ipa: "ˈini ˈajam", bases: [{ word: "Ini", base: "ini" }, { word: "ayam", base: "ayam" }] }
+      - { target: "Saya punya ayam.", ipa: "ˈsaja ˈpuɲa ˈajam", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "ayam", base: "ayam" }] }
+  - id: "id-2287"
+    target: "ikan"
+    ipa: "ˈikan"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini ikan.", ipa: "ˈini ˈikan", bases: [{ word: "Ini", base: "ini" }, { word: "ikan", base: "ikan" }] }
+      - { target: "Saya punya ikan.", ipa: "ˈsaja ˈpuɲa ˈikan", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "ikan", base: "ikan" }] }
+  - id: "id-2288"
+    target: "sayur"
+    ipa: "ˈsajur"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sayur.", ipa: "ˈini ˈsajur", bases: [{ word: "Ini", base: "ini" }, { word: "sayur", base: "sayur" }] }
+      - { target: "Saya punya sayur.", ipa: "ˈsaja ˈpuɲa ˈsajur", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sayur", base: "sayur" }] }
+  - id: "id-2289"
+    target: "buah"
+    ipa: "ˈbuah"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini buah.", ipa: "ˈini ˈbuah", bases: [{ word: "Ini", base: "ini" }, { word: "buah", base: "buah" }] }
+      - { target: "Saya punya buah.", ipa: "ˈsaja ˈpuɲa ˈbuah", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "buah", base: "buah" }] }
+  - id: "id-2290"
+    target: "kue"
+    ipa: "ˈkue"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kue.", ipa: "ˈini ˈkue", bases: [{ word: "Ini", base: "ini" }, { word: "kue", base: "kue" }] }
+      - { target: "Saya punya kue.", ipa: "ˈsaja ˈpuɲa ˈkue", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kue", base: "kue" }] }
+  - id: "id-2291"
+    target: "teh"
+    ipa: "tɛh"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini teh.", ipa: "ˈini tɛh", bases: [{ word: "Ini", base: "ini" }, { word: "teh", base: "teh" }] }
+      - { target: "Saya punya teh.", ipa: "ˈsaja ˈpuɲa tɛh", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "teh", base: "teh" }] }
+  - id: "id-2292"
+    target: "kopi"
+    ipa: "ˈkopi"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini kopi.", ipa: "ˈini ˈkopi", bases: [{ word: "Ini", base: "ini" }, { word: "kopi", base: "kopi" }] }
+      - { target: "Saya punya kopi.", ipa: "ˈsaja ˈpuɲa ˈkopi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kopi", base: "kopi" }] }
+  - id: "id-2293"
+    target: "sup"
+    ipa: "sup"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini sup.", ipa: "ˈini sup", bases: [{ word: "Ini", base: "ini" }, { word: "sup", base: "sup" }] }
+      - { target: "Saya punya sup.", ipa: "ˈsaja ˈpuɲa sup", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sup", base: "sup" }] }
+  - id: "id-2294"
+    target: "sambal"
+    ipa: "ˈsambal"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini sambal.", ipa: "ˈini ˈsambal", bases: [{ word: "Ini", base: "ini" }, { word: "sambal", base: "sambal" }] }
+      - { target: "Saya punya sambal.", ipa: "ˈsaja ˈpuɲa ˈsambal", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sambal", base: "sambal" }] }
+  - id: "id-2295"
+    target: "bakso"
+    ipa: "ˈbakso"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bakso.", ipa: "ˈini ˈbakso", bases: [{ word: "Ini", base: "ini" }, { word: "bakso", base: "bakso" }] }
+      - { target: "Saya punya bakso.", ipa: "ˈsaja ˈpuɲa ˈbakso", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bakso", base: "bakso" }] }
+  - id: "id-2296"
+    target: "sate"
+    ipa: "ˈsate"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sate.", ipa: "ˈini ˈsate", bases: [{ word: "Ini", base: "ini" }, { word: "sate", base: "sate" }] }
+      - { target: "Saya punya sate.", ipa: "ˈsaja ˈpuɲa ˈsate", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sate", base: "sate" }] }
+  - id: "id-2297"
+    target: "soto"
+    ipa: "ˈsoto"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini soto.", ipa: "ˈini ˈsoto", bases: [{ word: "Ini", base: "ini" }, { word: "soto", base: "soto" }] }
+      - { target: "Saya punya soto.", ipa: "ˈsaja ˈpuɲa ˈsoto", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "soto", base: "soto" }] }
+  - id: "id-2298"
+    target: "rendang"
+    ipa: "rənˈdaŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini rendang.", ipa: "ˈini rənˈdaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "rendang", base: "rendang" }] }
+      - { target: "Saya punya rendang.", ipa: "ˈsaja ˈpuɲa rənˈdaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "rendang", base: "rendang" }] }
+  - id: "id-2299"
+    target: "kerupuk"
+    ipa: "kəˈrupuk"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kerupuk.", ipa: "ˈini kəˈrupuk", bases: [{ word: "Ini", base: "ini" }, { word: "kerupuk", base: "kerupuk" }] }
+      - { target: "Saya punya kerupuk.", ipa: "ˈsaja ˈpuɲa kəˈrupuk", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kerupuk", base: "kerupuk" }] }
+  - id: "id-2300"
+    target: "keju"
+    ipa: "ˈkɛdʒu"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini keju.", ipa: "ˈini ˈkɛdʒu", bases: [{ word: "Ini", base: "ini" }, { word: "keju", base: "keju" }] }
+      - { target: "Saya punya keju.", ipa: "ˈsaja ˈpuɲa ˈkɛdʒu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "keju", base: "keju" }] }
+  - id: "id-2301"
+    target: "madu"
+    ipa: "ˈmadu"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini madu.", ipa: "ˈini ˈmadu", bases: [{ word: "Ini", base: "ini" }, { word: "madu", base: "madu" }] }
+      - { target: "Saya punya madu.", ipa: "ˈsaja ˈpuɲa ˈmadu", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "madu", base: "madu" }] }
+  - id: "id-2302"
+    target: "cabai"
+    ipa: "ˈtʃabai"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini cabai.", ipa: "ˈini ˈtʃabai", bases: [{ word: "Ini", base: "ini" }, { word: "cabai", base: "cabai" }] }
+      - { target: "Saya punya cabai.", ipa: "ˈsaja ˈpuɲa ˈtʃabai", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "cabai", base: "cabai" }] }
+  - id: "id-2303"
+    target: "bawang"
+    ipa: "ˈbawaŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bawang.", ipa: "ˈini ˈbawaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "bawang", base: "bawang" }] }
+      - { target: "Saya punya bawang.", ipa: "ˈsaja ˈpuɲa ˈbawaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bawang", base: "bawang" }] }
+  - id: "id-2304"
+    target: "wortel"
+    ipa: "ˈwortəl"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini wortel.", ipa: "ˈini ˈwortəl", bases: [{ word: "Ini", base: "ini" }, { word: "wortel", base: "wortel" }] }
+      - { target: "Saya punya wortel.", ipa: "ˈsaja ˈpuɲa ˈwortəl", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "wortel", base: "wortel" }] }
+  - id: "id-2305"
+    target: "tomat"
+    ipa: "ˈtomat"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini tomat.", ipa: "ˈini ˈtomat", bases: [{ word: "Ini", base: "ini" }, { word: "tomat", base: "tomat" }] }
+      - { target: "Saya punya tomat.", ipa: "ˈsaja ˈpuɲa ˈtomat", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "tomat", base: "tomat" }] }
+  - id: "id-2306"
+    target: "jagung"
+    ipa: "ˈdʒaɡuŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini jagung.", ipa: "ˈini ˈdʒaɡuŋ", bases: [{ word: "Ini", base: "ini" }, { word: "jagung", base: "jagung" }] }
+      - { target: "Saya punya jagung.", ipa: "ˈsaja ˈpuɲa ˈdʒaɡuŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "jagung", base: "jagung" }] }
+  - id: "id-2307"
+    target: "kacang"
+    ipa: "ˈkatʃaŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kacang.", ipa: "ˈini ˈkatʃaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "kacang", base: "kacang" }] }
+      - { target: "Saya punya kacang.", ipa: "ˈsaja ˈpuɲa ˈkatʃaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kacang", base: "kacang" }] }
+  - id: "id-2308"
+    target: "apel"
+    ipa: "ˈapəl"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini apel.", ipa: "ˈini ˈapəl", bases: [{ word: "Ini", base: "ini" }, { word: "apel", base: "apel" }] }
+      - { target: "Saya punya apel.", ipa: "ˈsaja ˈpuɲa ˈapəl", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "apel", base: "apel" }] }
+  - id: "id-2309"
+    target: "jeruk"
+    ipa: "dʒəˈruk"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini jeruk.", ipa: "ˈini dʒəˈruk", bases: [{ word: "Ini", base: "ini" }, { word: "jeruk", base: "jeruk" }] }
+      - { target: "Saya punya jeruk.", ipa: "ˈsaja ˈpuɲa dʒəˈruk", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "jeruk", base: "jeruk" }] }
+  - id: "id-2310"
+    target: "mangga"
+    ipa: "ˈmaŋɡa"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini mangga.", ipa: "ˈini ˈmaŋɡa", bases: [{ word: "Ini", base: "ini" }, { word: "mangga", base: "mangga" }] }
+      - { target: "Saya punya mangga.", ipa: "ˈsaja ˈpuɲa ˈmaŋɡa", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "mangga", base: "mangga" }] }
+  - id: "id-2311"
+    target: "durian"
+    ipa: "duˈrian"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini durian.", ipa: "ˈini duˈrian", bases: [{ word: "Ini", base: "ini" }, { word: "durian", base: "durian" }] }
+      - { target: "Saya punya durian.", ipa: "ˈsaja ˈpuɲa duˈrian", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "durian", base: "durian" }] }
+  - id: "id-2312"
+    target: "nanas"
+    ipa: "ˈnanas"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini nanas.", ipa: "ˈini ˈnanas", bases: [{ word: "Ini", base: "ini" }, { word: "nanas", base: "nanas" }] }
+      - { target: "Saya punya nanas.", ipa: "ˈsaja ˈpuɲa ˈnanas", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "nanas", base: "nanas" }] }
+  - id: "id-2313"
+    target: "pepaya"
+    ipa: "pəˈpaja"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini pepaya.", ipa: "ˈini pəˈpaja", bases: [{ word: "Ini", base: "ini" }, { word: "pepaya", base: "pepaya" }] }
+      - { target: "Saya punya pepaya.", ipa: "ˈsaja ˈpuɲa pəˈpaja", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "pepaya", base: "pepaya" }] }
+  - id: "id-2314"
+    target: "anggur"
+    ipa: "ˈaŋɡur"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini anggur.", ipa: "ˈini ˈaŋɡur", bases: [{ word: "Ini", base: "ini" }, { word: "anggur", base: "anggur" }] }
+      - { target: "Saya punya anggur.", ipa: "ˈsaja ˈpuɲa ˈaŋɡur", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "anggur", base: "anggur" }] }
+  - id: "id-2315"
+    target: "es"
+    ipa: "ɛs"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini es.", ipa: "ˈini ɛs", bases: [{ word: "Ini", base: "ini" }, { word: "es", base: "es" }] }
+      - { target: "Saya punya es.", ipa: "ˈsaja ˈpuɲa ɛs", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "es", base: "es" }] }
+  - id: "id-2316"
+    target: "jus"
+    ipa: "dʒus"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini jus.", ipa: "ˈini dʒus", bases: [{ word: "Ini", base: "ini" }, { word: "jus", base: "jus" }] }
+      - { target: "Saya punya jus.", ipa: "ˈsaja ˈpuɲa dʒus", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "jus", base: "jus" }] }
+  - id: "id-2317"
+    target: "bir"
+    ipa: "bir"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bir.", ipa: "ˈini bir", bases: [{ word: "Ini", base: "ini" }, { word: "bir", base: "bir" }] }
+      - { target: "Saya punya bir.", ipa: "ˈsaja ˈpuɲa bir", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bir", base: "bir" }] }
+  - id: "id-2318"
+    target: "cokelat"
+    ipa: "tʃɔkəˈlat"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini cokelat.", ipa: "ˈini tʃɔkəˈlat", bases: [{ word: "Ini", base: "ini" }, { word: "cokelat", base: "cokelat" }] }
+      - { target: "Saya punya cokelat.", ipa: "ˈsaja ˈpuɲa tʃɔkəˈlat", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "cokelat", base: "cokelat" }] }
+  - id: "id-2319"
+    target: "udang"
+    ipa: "ˈudaŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini udang.", ipa: "ˈini ˈudaŋ", bases: [{ word: "Ini", base: "ini" }, { word: "udang", base: "udang" }] }
+      - { target: "Saya punya udang.", ipa: "ˈsaja ˈpuɲa ˈudaŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "udang", base: "udang" }] }
+  - id: "id-2320"
+    target: "cumi"
+    ipa: "ˈtʃumi"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini cumi.", ipa: "ˈini ˈtʃumi", bases: [{ word: "Ini", base: "ini" }, { word: "cumi", base: "cumi" }] }
+      - { target: "Saya punya cumi.", ipa: "ˈsaja ˈpuɲa ˈtʃumi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "cumi", base: "cumi" }] }
+  - id: "id-2321"
+    target: "sosis"
+    ipa: "ˈsosis"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini sosis.", ipa: "ˈini ˈsosis", bases: [{ word: "Ini", base: "ini" }, { word: "sosis", base: "sosis" }] }
+      - { target: "Saya punya sosis.", ipa: "ˈsaja ˈpuɲa ˈsosis", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sosis", base: "sosis" }] }
+  - id: "id-2322"
+    target: "biskuit"
+    ipa: "bisˈkuit"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini biskuit.", ipa: "ˈini bisˈkuit", bases: [{ word: "Ini", base: "ini" }, { word: "biskuit", base: "biskuit" }] }
+      - { target: "Saya punya biskuit.", ipa: "ˈsaja ˈpuɲa bisˈkuit", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "biskuit", base: "biskuit" }] }
+  - id: "id-2323"
+    target: "permen"
+    ipa: "pərˈmɛn"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini permen.", ipa: "ˈini pərˈmɛn", bases: [{ word: "Ini", base: "ini" }, { word: "permen", base: "permen" }] }
+      - { target: "Saya punya permen.", ipa: "ˈsaja ˈpuɲa pərˈmɛn", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "permen", base: "permen" }] }
+  - id: "id-2324"
+    target: "bubur"
+    ipa: "ˈbubur"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bubur.", ipa: "ˈini ˈbubur", bases: [{ word: "Ini", base: "ini" }, { word: "bubur", base: "bubur" }] }
+      - { target: "Saya punya bubur.", ipa: "ˈsaja ˈpuɲa ˈbubur", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bubur", base: "bubur" }] }
+  - id: "id-2325"
+    target: "ketan"
+    ipa: "kəˈtan"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini ketan.", ipa: "ˈini kəˈtan", bases: [{ word: "Ini", base: "ini" }, { word: "ketan", base: "ketan" }] }
+      - { target: "Saya punya ketan.", ipa: "ˈsaja ˈpuɲa kəˈtan", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "ketan", base: "ketan" }] }
+  - id: "id-2326"
+    target: "lontong"
+    ipa: "ˈlɔntɔŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini lontong.", ipa: "ˈini ˈlɔntɔŋ", bases: [{ word: "Ini", base: "ini" }, { word: "lontong", base: "lontong" }] }
+      - { target: "Saya punya lontong.", ipa: "ˈsaja ˈpuɲa ˈlɔntɔŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "lontong", base: "lontong" }] }
+  - id: "id-2327"
+    target: "timun"
+    ipa: "ˈtimun"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini timun.", ipa: "ˈini ˈtimun", bases: [{ word: "Ini", base: "ini" }, { word: "timun", base: "timun" }] }
+      - { target: "Saya punya timun.", ipa: "ˈsaja ˈpuɲa ˈtimun", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "timun", base: "timun" }] }
+  - id: "id-2328"
+    target: "bayam"
+    ipa: "ˈbajam"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bayam.", ipa: "ˈini ˈbajam", bases: [{ word: "Ini", base: "ini" }, { word: "bayam", base: "bayam" }] }
+      - { target: "Saya punya bayam.", ipa: "ˈsaja ˈpuɲa ˈbajam", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bayam", base: "bayam" }] }
+  - id: "id-2329"
+    target: "kubis"
+    ipa: "ˈkubis"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini kubis.", ipa: "ˈini ˈkubis", bases: [{ word: "Ini", base: "ini" }, { word: "kubis", base: "kubis" }] }
+      - { target: "Saya punya kubis.", ipa: "ˈsaja ˈpuɲa ˈkubis", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kubis", base: "kubis" }] }
+  - id: "id-2330"
+    target: "terong"
+    ipa: "ˈtɛrɔŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini terong.", ipa: "ˈini ˈtɛrɔŋ", bases: [{ word: "Ini", base: "ini" }, { word: "terong", base: "terong" }] }
+      - { target: "Saya punya terong.", ipa: "ˈsaja ˈpuɲa ˈtɛrɔŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "terong", base: "terong" }] }
+  - id: "id-2331"
+    target: "jahe"
+    ipa: "ˈdʒahɛ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini jahe.", ipa: "ˈini ˈdʒahɛ", bases: [{ word: "Ini", base: "ini" }, { word: "jahe", base: "jahe" }] }
+      - { target: "Saya punya jahe.", ipa: "ˈsaja ˈpuɲa ˈdʒahɛ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "jahe", base: "jahe" }] }
+  - id: "id-2332"
+    target: "kunyit"
+    ipa: "ˈkuɲit"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini kunyit.", ipa: "ˈini ˈkuɲit", bases: [{ word: "Ini", base: "ini" }, { word: "kunyit", base: "kunyit" }] }
+      - { target: "Saya punya kunyit.", ipa: "ˈsaja ˈpuɲa ˈkuɲit", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kunyit", base: "kunyit" }] }
+  - id: "id-2333"
+    target: "lada"
+    ipa: "ˈlada"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini lada.", ipa: "ˈini ˈlada", bases: [{ word: "Ini", base: "ini" }, { word: "lada", base: "lada" }] }
+      - { target: "Saya punya lada.", ipa: "ˈsaja ˈpuɲa ˈlada", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "lada", base: "lada" }] }
+  - id: "id-2334"
+    target: "cuka"
+    ipa: "ˈtʃuka"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini cuka.", ipa: "ˈini ˈtʃuka", bases: [{ word: "Ini", base: "ini" }, { word: "cuka", base: "cuka" }] }
+      - { target: "Saya punya cuka.", ipa: "ˈsaja ˈpuɲa ˈtʃuka", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "cuka", base: "cuka" }] }
+  - id: "id-2335"
+    target: "santan"
+    ipa: "ˈsantan"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini santan.", ipa: "ˈini ˈsantan", bases: [{ word: "Ini", base: "ini" }, { word: "santan", base: "santan" }] }
+      - { target: "Saya punya santan.", ipa: "ˈsaja ˈpuɲa ˈsantan", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "santan", base: "santan" }] }
+  - id: "id-2336"
+    target: "kelapa"
+    ipa: "kəˈlapa"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini kelapa.", ipa: "ˈini kəˈlapa", bases: [{ word: "Ini", base: "ini" }, { word: "kelapa", base: "kelapa" }] }
+      - { target: "Saya punya kelapa.", ipa: "ˈsaja ˈpuɲa kəˈlapa", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kelapa", base: "kelapa" }] }
+  - id: "id-2337"
+    target: "alpukat"
+    ipa: "alˈpukat"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini alpukat.", ipa: "ˈini alˈpukat", bases: [{ word: "Ini", base: "ini" }, { word: "alpukat", base: "alpukat" }] }
+      - { target: "Saya punya alpukat.", ipa: "ˈsaja ˈpuɲa alˈpukat", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "alpukat", base: "alpukat" }] }
+  - id: "id-2338"
+    target: "melon"
+    ipa: "məˈlon"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini melon.", ipa: "ˈini məˈlon", bases: [{ word: "Ini", base: "ini" }, { word: "melon", base: "melon" }] }
+      - { target: "Saya punya melon.", ipa: "ˈsaja ˈpuɲa məˈlon", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "melon", base: "melon" }] }
+  - id: "id-2339"
+    target: "stroberi"
+    ipa: "stroˈbɛri"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini stroberi.", ipa: "ˈini stroˈbɛri", bases: [{ word: "Ini", base: "ini" }, { word: "stroberi", base: "stroberi" }] }
+      - { target: "Saya punya stroberi.", ipa: "ˈsaja ˈpuɲa stroˈbɛri", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "stroberi", base: "stroberi" }] }
+  - id: "id-2340"
+    target: "bakwan"
+    ipa: "ˈbakwan"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bakwan.", ipa: "ˈini ˈbakwan", bases: [{ word: "Ini", base: "ini" }, { word: "bakwan", base: "bakwan" }] }
+      - { target: "Saya punya bakwan.", ipa: "ˈsaja ˈpuɲa ˈbakwan", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bakwan", base: "bakwan" }] }
+  - id: "id-2341"
+    target: "martabak"
+    ipa: "marˈtabak"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini martabak.", ipa: "ˈini marˈtabak", bases: [{ word: "Ini", base: "ini" }, { word: "martabak", base: "martabak" }] }
+      - { target: "Saya punya martabak.", ipa: "ˈsaja ˈpuɲa marˈtabak", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "martabak", base: "martabak" }] }
+  - id: "id-2342"
+    target: "ubi"
+    ipa: "ˈubi"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini ubi.", ipa: "ˈini ˈubi", bases: [{ word: "Ini", base: "ini" }, { word: "ubi", base: "ubi" }] }
+      - { target: "Saya punya ubi.", ipa: "ˈsaja ˈpuɲa ˈubi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "ubi", base: "ubi" }] }
+  - id: "id-2343"
+    target: "singkong"
+    ipa: "ˈsiŋkɔŋ"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini singkong.", ipa: "ˈini ˈsiŋkɔŋ", bases: [{ word: "Ini", base: "ini" }, { word: "singkong", base: "singkong" }] }
+      - { target: "Saya punya singkong.", ipa: "ˈsaja ˈpuɲa ˈsiŋkɔŋ", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "singkong", base: "singkong" }] }
+  - id: "id-2344"
+    target: "rambutan"
+    ipa: "ramˈbutan"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini rambutan.", ipa: "ˈini ramˈbutan", bases: [{ word: "Ini", base: "ini" }, { word: "rambutan", base: "rambutan" }] }
+      - { target: "Saya punya rambutan.", ipa: "ˈsaja ˈpuɲa ramˈbutan", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "rambutan", base: "rambutan" }] }
+  - id: "id-2345"
+    target: "pir"
+    ipa: "pir"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini pir.", ipa: "ˈini pir", bases: [{ word: "Ini", base: "ini" }, { word: "pir", base: "pir" }] }
+      - { target: "Saya punya pir.", ipa: "ˈsaja ˈpuɲa pir", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "pir", base: "pir" }] }
+  - id: "id-2346"
+    target: "kurma"
+    ipa: "ˈkurma"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini kurma.", ipa: "ˈini ˈkurma", bases: [{ word: "Ini", base: "ini" }, { word: "kurma", base: "kurma" }] }
+      - { target: "Saya punya kurma.", ipa: "ˈsaja ˈpuɲa ˈkurma", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "kurma", base: "kurma" }] }
+  - id: "id-2347"
+    target: "bakmi"
+    ipa: "ˈbakmi"
+    pos: "noun"
+    tags: ["noun", "food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini bakmi.", ipa: "ˈini ˈbakmi", bases: [{ word: "Ini", base: "ini" }, { word: "bakmi", base: "bakmi" }] }
+      - { target: "Saya punya bakmi.", ipa: "ˈsaja ˈpuɲa ˈbakmi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bakmi", base: "bakmi" }] }
+  - id: "id-2348"
+    target: "bihun"
+    ipa: "ˈbihun"
+    pos: "noun"
+    tags: ["noun", "food"]
+    bases: "self"
+    examples:
+      - { target: "Ini bihun.", ipa: "ˈini ˈbihun", bases: [{ word: "Ini", base: "ini" }, { word: "bihun", base: "bihun" }] }
+      - { target: "Saya punya bihun.", ipa: "ˈsaja ˈpuɲa ˈbihun", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "bihun", base: "bihun" }] }
