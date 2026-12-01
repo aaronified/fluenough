@@ -304,6 +304,61 @@ void main() {
     });
   });
 
+  group('a review that cannot be written', () {
+    test('Today says progress is not saved, and the review is saved once the '
+        'database takes writes again', () async {
+      final db = AppDatabase(NativeDatabase.memory());
+      final progress = await DatabaseProgress.open(db);
+      addTearDown(progress.close);
+      final state = AppState.test(progress: progress);
+      addTearDown(state.dispose);
+      await state.load();
+      expect(state.progressIsSaved, isTrue);
+      final reported = <FlutterErrorDetails>[];
+      final previous = FlutterError.onError;
+      FlutterError.onError = reported.add;
+      addTearDown(() => FlutterError.onError = previous);
+      final told = <bool>[];
+      progress.addListener(() => told.add(progress.persists));
+
+      // The disk is full: the review cannot be written.
+      await db.customStatement(
+        'CREATE TRIGGER no_room BEFORE INSERT ON reviews '
+        "BEGIN SELECT RAISE(ABORT, 'disk full'); END",
+      );
+      final at = DateTime(2026, 9, 28, 19);
+      progress.record(
+        deckId: 'es-en-core-100',
+        cardId: 'es-0001',
+        mode: DrillMode.recognition,
+        grade: 3,
+        now: at,
+      );
+      await expectLater(progress.flush(), throwsA(anything));
+      expect(reported, isNotEmpty);
+      expect(state.progressIsSaved, isFalse, reason: 'Today says: not saved');
+      expect(told.last, isFalse, reason: 'Today was told');
+      expect(progress.log, hasLength(1), reason: 'still counted in memory');
+
+      // There is room again: the next answer writes both.
+      await db.customStatement('DROP TRIGGER no_room');
+      progress.record(
+        deckId: 'es-en-core-100',
+        cardId: 'es-0002',
+        mode: DrillMode.recognition,
+        grade: 4,
+        now: at.add(const Duration(minutes: 1)),
+      );
+      await progress.flush();
+      expect(state.progressIsSaved, isTrue);
+      expect(told.last, isTrue);
+      expect(
+        (await db.reviewsDao.all()).map((r) => r.cardId),
+        unorderedEquals(<String>['es-0001', 'es-0002']),
+      );
+    });
+  });
+
   group('voices still being asked', () {
     test('the session counts Listening while the voice is asked, its tile '
         'only once the phone has the voice (#1009)', () async {

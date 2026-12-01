@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Your answers are no longer lost silently when saving fails.** If your phone cannot save your reviews, for example when its storage is full, Today says so, and the app saves them as soon as it can again.
 - **Decks opens faster.** The Decks tab no longer works out every unit of your course each time it opens, and the app no longer builds it behind your taps.
 - **Updating no longer makes the next start slow.** Your decks are not read again from scratch after an app update unless the update changes how they are read.
 

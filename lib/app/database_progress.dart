@@ -23,7 +23,9 @@ import 'memory_progress.dart';
 /// replays the log into memory, so log, cache and memory agree. Each
 /// [record] updates memory at once and is written to the database in the
 /// order it was recorded. An answer given in the instant before the app is
-/// killed can be lost; nothing already written can be.
+/// killed can be lost; nothing already written can be. A write that fails
+/// (a full disk) is kept and tried again with the next one, and until it is
+/// written [persists] is false, so that Today says progress is not saved.
 class DatabaseProgress extends ChangeNotifier implements ProgressStore {
   DatabaseProgress._(
     this._db,
@@ -264,14 +266,24 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
   bool _disposed = false;
   MemoryProgress _memory;
   late Future<void> _writes;
+
+  /// The first error of a change still not in the database; null when every
+  /// change is.
   Object? _writeError;
+
+  /// The changes whose write failed, oldest first, each with what it was
+  /// doing: kept in memory and tried again with the next write ([_drain]).
+  final _unsaved = <(Future<Object?> Function(), String)>[];
   bool _isReady = false;
 
   /// Whether reading the log failed: progress is then in memory only.
   bool _readFailed = false;
 
+  /// False after a failed read, and while a change could not be written
+  /// (APP-LAYER-001): Today then says progress is not being saved, and says
+  /// nothing again once the change has been written.
   @override
-  bool get persists => !_readFailed;
+  bool get persists => !_readFailed && _writeError == null;
 
   @override
   int get version => _memory.version;
@@ -465,27 +477,57 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
   }
 
   /// Queues [write] after every write before it. A failure is reported
-  /// through [FlutterError] and kept for [flush].
+  /// through [FlutterError], makes [persists] false, and the change is kept
+  /// to be tried again ([_drain]).
   void _write(Future<Object?> Function() write, String context) {
     // After a failed read memory holds only what was recorded since: it is
     // never written to a database whose log it does not match.
     if (_readFailed) return;
-    _writes = _writes
-        .then((_) => write())
-        .then<void>(
-          (_) {},
-          onError: (Object error, StackTrace stack) {
-            _writeError ??= error;
-            FlutterError.reportError(
-              FlutterErrorDetails(
-                exception: error,
-                stack: stack,
-                library: 'fluenough progress',
-                context: ErrorDescription(context),
-              ),
-            );
-          },
-        );
+    _writes = _writes.then<void>((_) {
+      _unsaved.add((write, context));
+      return _drain();
+    });
+  }
+
+  /// Writes every change not yet saved, oldest first. Those that fail again
+  /// are kept for the next try, and the first failure is reported once, with
+  /// how many changes are not saved. Listeners are told when [persists]
+  /// changes. Never throws.
+  Future<void> _drain() async {
+    final wasSaving = _writeError == null;
+    Object? failed;
+    StackTrace? failedStack;
+    var failedContext = '';
+    for (final entry in List.of(_unsaved)) {
+      final (write, context) = entry;
+      try {
+        await write();
+        _unsaved.remove(entry);
+      } on Object catch (error, stack) {
+        if (failed == null) {
+          failed = error;
+          failedStack = stack;
+          failedContext = context;
+        }
+      }
+    }
+    final error = failed;
+    if (error == null) {
+      _writeError = null;
+    } else {
+      _writeError ??= error;
+      FlutterError.reportError(
+        FlutterErrorDetails(
+          exception: error,
+          stack: failedStack,
+          library: 'fluenough progress',
+          context: ErrorDescription(
+            '$failedContext (${_unsaved.length} changes not saved yet)',
+          ),
+        ),
+      );
+    }
+    if (wasSaving != (_writeError == null) && !_disposed) notifyListeners();
   }
 
   @override
@@ -504,7 +546,8 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
         withdrawals: withdrawals,
       );
     }
-    await _writes;
+    // A change not saved first: imported over, it would be lost.
+    await flush();
     final imported = await _log.importAll(
       reviews,
       leechActions,
@@ -554,6 +597,12 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
       withdrawals: withdrawals,
       restore: restore,
     );
+    // The backup replaced the log, and memory is read from it: a change
+    // that could not be written before is replaced with the rest, never
+    // written over the restored log.
+    _unsaved.clear();
+    final wasFailing = _writeError != null;
+    _writeError = null;
     final taken = await _log.withdrawals();
     _memory.replaceWith(
       await _log.events(),
@@ -562,6 +611,7 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
       withdrawals: taken,
       withdrawn: await _log.withdrawnReviews(taken),
     );
+    if (wasFailing && !_disposed) notifyListeners();
     _scheduleSnapshot();
   }
 
@@ -573,7 +623,8 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
   @override
   Future<int> eraseReviews(ReviewErasure erasure) async {
     if (_readFailed) return _memory.eraseReviews(erasure);
-    await _writes;
+    // A change not saved first, so that the erasure sees it too.
+    await flush();
     final removed = await _log.eraseReviews(erasure);
     if (removed == 0 && !erasure.placement) return 0;
     final taken = await _log.withdrawals();
@@ -648,9 +699,11 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
     return _snapshotKept;
   }
 
-  /// Completes once every review recorded so far is in the database.
-  /// Throws the first write that failed, if one did.
+  /// Completes once every review recorded so far is in the database, after
+  /// trying again the changes whose write failed. Throws the first error of
+  /// a change that is still not saved.
   Future<void> flush() async {
+    _writes = _writes.then<void>((_) => _drain());
     await _writes;
     final error = _writeError;
     if (error != null) throw error;
