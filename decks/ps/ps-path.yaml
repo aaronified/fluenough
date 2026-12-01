@@ -145,7 +145,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Pashto on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Pashto on the theme tens and big numbers" } }
-  - planned: { id: "ps-food", theme: "food", words: 69 }
+  - decks: ["ps-food", "*"]
+    words: 37
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Pashto on the theme food" } }
     reading_passages:

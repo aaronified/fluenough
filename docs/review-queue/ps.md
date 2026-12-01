@@ -45,3 +45,16 @@ Doubts about the course as a whole (not rows, as the README says):
 - Examples are composed from fixed frames of taught words (X دی, X ده, X دي, ... کې), not taken from a corpus; the copula is دی (day), ده (da) and دي (di) as Wikipedia gives it.
 - Plurals and feminine forms with no reading in their entry (ډبرې, ژبې, پوښتنې, ملګري, ښوونکې, ښوونکي) are written by the regular ending (-ې is e, -ي is i); they appear in notes only.
 - Unit 3 teaches 7 new words (12 planned, 5 are in the first words) and unit 4 teaches 15 (36 planned): the other words had no entry that could be read, so they are left out.
+| ps-2700 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2701 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2704 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2706 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2707 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2712 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2713 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2715 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2723 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2730 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2731 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2732 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2736 | food | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
