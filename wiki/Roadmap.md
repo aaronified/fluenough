@@ -306,6 +306,7 @@ A plan with no tracking issue is flagged.
 - [achievements, quietly](https://github.com/aaronified/fluenough/wiki/Plan-Achievements) (Written 2026-10-05), **no tracking issue**
 - [achievements pacing, the approved decisions and the plots](https://github.com/aaronified/fluenough/wiki/Plan-Achievements-Pacing) (Written 2026-11-27), **no tracking issue**
 - [an AI conversation partner, within what the learner knows](https://github.com/aaronified/fluenough/wiki/Plan-Ai-Conversation) (Written 2026-10-05), tracks #219
+- [app bug audit](https://github.com/aaronified/fluenough/wiki/Plan-App-Bug-Audit), **no tracking issue**
 - [hands-free audio drills](https://github.com/aaronified/fluenough/wiki/Plan-Audio-Drills) (Written 2026-10-05), tracks #224
 - [a B1 plan in every path](https://github.com/aaronified/fluenough/wiki/Plan-B1-Plans) (Written 2026-10-06), **no tracking issue**
 - [books, films and songs you bring, with questions on them](https://github.com/aaronified/fluenough/wiki/Plan-Books-Films-Songs) (Written 2026-10-06), tracks #215
