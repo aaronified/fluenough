@@ -1,0 +1,25 @@
+schema: 1
+id: "ps-en-grammar-present"
+kind: "layer"
+core: "ps-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Present tense"
+license: "CC-BY-SA-4.0"
+description: "Four verbs in the present tense, one form for each person. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Present tense"
+  slot_name: "person"
+  slots:
+    "زه": "I, زه (zə)"
+    "ته": "you (one person), ته (tə)"
+    "هغه": "he or she, هغه (haġə́)"
+    "موږ": "we, موږ (muǵ)"
+    "تاسو": "you (more than one person), تاسو (tāso)"
+    "دوی": "they, دوی (dūy)"
+  entries:
+    "gadel": "ګډېدل (gaḍedəl), to dance: the present stem is ګډېږ (gaḍéǵ-)."
+    "pohedl": "پوهېدل (pohedəl), to understand: the present stem is پوهېږ (pohéǵ-)."
+    "bandawl": "بندول (bandawə́l), to close: the present stem is بندو (bandaw-), and the stress stays on the ending."
+    "joraw": "جوړول (joṛawə́l), to make or build: the present stem is جوړو (joṛaw-), and the stress stays on the ending."
+  notes: "The present is made of the present stem and an ending for each person: -əm (I), -e (you, one person), -i (he, she), -u (we), -əy (you, more than one) and -i (they). It says what happens usually or is happening now. The stem is not always the infinitive without -əl: the verbs here are those whose stems were read from the dictionary tables, and other verbs change their stem as well, as لیدل (lidə́l), to see, has the present وینم (winə́m)."
