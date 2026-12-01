@@ -1,0 +1,29 @@
+schema: 1
+id: "ps-en-grammar-gender-number"
+kind: "layer"
+core: "ps-grammar-gender-number"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Gender and plural of nouns"
+license: "CC-BY-SA-4.0"
+description: "Twelve nouns taught earlier, each as singular and plural, with the usual plural endings. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Gender and plural of nouns"
+  slot_name: "form"
+  slots:
+    "singular": "singular"
+    "plural": "plural"
+  entries:
+    "kor": "کور (kor): house, masculine: the plural usually adds -úna, as in many masculine nouns that name things."
+    "ghwag": "غوږ (ġwaǵ): ear, masculine: the plural usually adds -úna."
+    "xar": "ښار (x̌ār): city, masculine: the plural usually adds -úna."
+    "dabra": "ډبره (ḍabára): stone, feminine: the final -a becomes -e in the plural."
+    "zhaba": "ژبه (žə́ba): language, feminine: the final -a becomes -e in the plural."
+    "poxtna": "پوښتنه (pox̌təna): question, feminine: the final -a becomes -e in the plural."
+    "miasht": "میاشت (miāšt): month, feminine: a feminine noun with no vowel at the end adds -e."
+    "malgray": "ملګری (məlgəray): male friend, masculine: the ending -ay becomes -i in the plural."
+    "darzi": "درزي (darzí): tailor, masculine, a person: the plural adds -ān."
+    "lur": "لور (lur): daughter, feminine: an irregular plural."
+    "wror": "ورور (wror): brother, masculine: an irregular plural."
+    "zoy": "زوی (zoy): son, masculine: an irregular plural."
+  notes: "Every noun is masculine or feminine, and the word for a person or animal follows the sex of the one it names. A masculine noun for a thing usually adds -úna in the plural, a feminine noun ending in -a changes it to -e, and a masculine noun ending in -ay changes it to -i. The verb and the adjective agree: دی (day) for one masculine thing, ده (da) for one feminine thing and دي (di) for more than one. Some family words have plurals of their own that must be learned one by one."
