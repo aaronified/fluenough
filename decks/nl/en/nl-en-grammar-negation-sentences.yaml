@@ -1,0 +1,215 @@
+schema: 1
+id: "nl-en-grammar-negation-sentences"
+kind: "layer"
+core: "nl-grammar-negation-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Niet and geen in sentences"
+license: "CC-BY-SA-4.0"
+description: "Seventeen short sentences with niet and geen. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-4300":
+    native: "I do not know."
+    notes:
+      "n1": "Niet goes at the end after a short object such as het."
+    bases:
+      "Ik": "I"
+      "weet": "to know"
+      "het": "the; it"
+      "niet": "not"
+    confusables:
+      "c1": { why: "Geen goes before a noun with een or no article, and het is neither." }
+      "c2": { why: "Nooit means never, not just not." }
+  "nl-4301":
+    native: "I do not understand."
+    notes:
+      "n1": "Niet goes at the end, after het."
+    bases:
+      "Ik": "I"
+      "begrijp": "to understand"
+      "het": "the; it"
+      "niet": "not"
+    confusables:
+      "c1": { why: "Geen goes before a noun, and het is not one that takes geen." }
+      "c2": { why: "Nog means still or yet and changes the meaning." }
+  "nl-4302":
+    native: "He is not small."
+    notes:
+      "n1": "Niet goes before an adjective."
+    bases:
+      "Hij": "he"
+      "is": "to be"
+      "niet": "not"
+      "klein": "small"
+    confusables:
+      "c1": { why: "Geen is for nouns; klein is an adjective." }
+      "c2": { why: "Nooit means never." }
+  "nl-4303":
+    native: "The house is not big."
+    notes:
+      "n1": "Niet goes before the adjective groot."
+    bases:
+      "Het": "the; it"
+      "huis": "house"
+      "is": "to be"
+      "niet": "not"
+      "groot": "big"
+    confusables:
+      "c1": { why: "Geen is for nouns, not adjectives." }
+      "c2": { why: "Heel means very, the opposite direction." }
+  "nl-4304":
+    native: "She is not at home."
+    notes:
+      "n1": "Niet goes before thuis."
+    bases:
+      "Zij": "she; they"
+      "is": "to be"
+      "niet": "not"
+      "thuis": "at home"
+    confusables:
+      "c1": { why: "Geen is for nouns; thuis is a place word." }
+      "c2": { why: "Nooit means never at home." }
+  "nl-4305":
+    native: "This is not my house."
+    notes:
+      "n1": "Niet goes before mijn huis when you say it is another house; it does not negate the verb."
+    bases:
+      "Dit": "this"
+      "is": "to be"
+      "niet": "not"
+      "mijn": "my"
+      "huis": "house"
+    confusables:
+      "c1": { why: "Geen would need een or no article: dit is geen huis." }
+      "c2": { why: "Hier means here and does not negate." }
+  "nl-4306":
+    native: "The child is not sleeping."
+    notes:
+      "n1": "With a verb alone niet goes at the end."
+    bases:
+      "Het": "the; it"
+      "kind": "child"
+      "slaapt": "to sleep"
+      "niet": "not"
+    confusables:
+      "c1": { why: "Geen is for nouns and slaapt is a verb." }
+      "c2": { why: "Nooit means never." }
+  "nl-4307":
+    native: "We do not live here."
+    notes:
+      "n1": "Niet usually follows a short place word such as hier: wij wonen hier niet."
+    bases:
+      "Wij": "we"
+      "wonen": "to live"
+      "hier": "here"
+      "niet": "not"
+    confusables:
+      "c1": { why: "Geen is for nouns, not for verbs or places." }
+      "c2": { why: "Nooit means we never live here, a stronger idea." }
+  "nl-4308":
+    native: "I have a dog."
+    notes:
+      "n1": "The positive sentence: een hond."
+    bases:
+      "Ik": "I"
+      "heb": "to have"
+      "een": "a; an"
+      "hond": "dog"
+    confusables:
+      "c1": { why: "Geen would make the sentence negative." }
+      "c2": { why: "Twee would mean two dogs, with a plural noun." }
+  "nl-4309":
+    native: "I do not have a dog."
+    notes:
+      "n1": "Geen replaces een: een hond becomes geen hond."
+    bases:
+      "Ik": "I"
+      "heb": "to have"
+      "geen": "no, not any"
+      "hond": "dog"
+    confusables:
+      "c1": { why: "Niet cannot replace een before a noun; use geen." }
+      "c2": { why: "Nooit means never." }
+  "nl-4310":
+    native: "I do not have a sister."
+    notes:
+      "n1": "Geen replaces een: een zus becomes geen zus."
+    bases:
+      "Ik": "I"
+      "heb": "to have"
+      "geen": "no, not any"
+      "zus": "sister"
+    confusables:
+      "c1": { why: "Niet cannot replace een before a noun; use geen." }
+      "c2": { why: "Nog means still." }
+  "nl-4311":
+    native: "That is not a dog."
+    notes:
+      "n1": "After a form of zijn a noun with een also takes geen: dat is een hond, dat is geen hond."
+    bases:
+      "Dat": "that"
+      "is": "to be"
+      "geen": "no, not any"
+      "hond": "dog"
+    confusables:
+      "c1": { why: "Niet is used when the noun has a definite article: dat is niet de hond." }
+      "c2": { why: "Nooit means never." }
+  "nl-4312":
+    native: "I am not a student."
+    notes:
+      "n1": "A noun with no article, such as student, takes geen too."
+    bases:
+      "Ik": "I"
+      "ben": "to be"
+      "geen": "no, not any"
+      "student": "student"
+    confusables:
+      "c1": { why: "Niet student would sound wrong here; a noun with no article takes geen." }
+      "c2": { why: "Nooit means never." }
+  "nl-4313":
+    native: "We have no children."
+    notes:
+      "n1": "A plural with no article also takes geen: kinderen becomes geen kinderen."
+    bases:
+      "Wij": "we"
+      "hebben": "to have"
+      "geen": "no, not any"
+      "kinderen": "child"
+    confusables:
+      "c1": { why: "Niet before kinderen would sound wrong; a plural with no article takes geen." }
+      "c2": { why: "Nooit means never." }
+  "nl-4314":
+    native: "I do not drink water."
+    notes:
+      "n1": "Water has no article here, so geen is used: ik drink geen water."
+    bases:
+      "Ik": "I"
+      "drink": "to drink"
+      "geen": "no, not any"
+      "water": "water"
+    confusables:
+      "c1": { why: "Niet before water would sound odd; geen is the normal choice for a noun with no article." }
+      "c2": { why: "Nooit means never." }
+  "nl-4315":
+    native: "He has no time."
+    notes:
+      "n1": "Tijd has no article here, so geen is used."
+    bases:
+      "Hij": "he"
+      "heeft": "to have"
+      "geen": "no, not any"
+      "tijd": "time"
+    confusables:
+      "c1": { why: "Niet cannot replace geen before a noun with no article." }
+      "c2": { why: "Nooit means never." }
+  "nl-4316":
+    native: "She does not speak English."
+    notes:
+      "n1": "A language with no article takes geen: zij spreekt Engels becomes zij spreekt geen Engels."
+    bases:
+      "Zij": "she; they"
+      "spreekt": "to speak"
+      "geen": "no, not any"
+      "Engels": "English"
+    confusables:
+      "c1": { why: "Niet is used when the thing is definite, as in zij spreekt het niet." }
+      "c2": { why: "Nooit means never." }
