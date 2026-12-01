@@ -19,6 +19,7 @@ import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/script_fonts.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/decks/app_version.dart';
 import 'package:fluenough/core/decks/deck_fetch.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
 import 'package:fluenough/core/decks/sha256.dart';
@@ -1159,29 +1160,86 @@ void main() {
 
   group('the index', () {
     group('parsing', () {
-      test('refuses a path outside a language folder, and a bad hash', () {
-        for (final path in <String>[
-          'decks/zz/../../evil.yaml',
-          '/etc/passwd',
-          'decks/zz/a.json',
-          'decks/zz/en/fr/a.yaml',
-          'decks/themes.yaml',
-        ]) {
-          expect(
-            () => DeckIndex.parse(_index(<Map<String, Object?>>[_file(path)])),
-            throwsFormatException,
-            reason: path,
-          );
+      test('leaves out a bad entry and keeps the rest, naming it', () {
+        const good = 'decks/zz/zz-a.yaml';
+        final bad = <Map<String, Object?>>[
+          for (final path in <String>[
+            'decks/zz/../../evil.yaml',
+            '/etc/passwd',
+            'decks/zz/a.json',
+            'decks/zz/en/fr/a.yaml',
+            'decks/themes.yaml',
+            'decks/yy/yy-a.yaml',
+          ])
+            _file(path),
+          _file('decks/zz/zz-bad-hash.yaml', sha: 'nothex'),
+        ];
+        final index = DeckIndex.parse(
+          _index(<Map<String, Object?>>[_file(good), ...bad]),
+        );
+
+        expect(index.language('zz')!.files.map((f) => f.path), <String>[good]);
+        expect(index.problems, hasLength(bad.length));
+        expect(index.problems.first, contains('a files entry was left out'));
+      });
+
+      test('a bad entry under media, script_guides or situations costs '
+          'itself, and a bad language costs only itself', () {
+        Map<String, Object?> language(String code, Map<String, Object?> more) {
+          return <String, Object?>{
+            'code': code,
+            'name': code,
+            'files': <Object?>[_file('decks/$code/$code-a.yaml')],
+            ...more,
+          };
         }
 
-        expect(
-          () => DeckIndex.parse(
-            _index(<Map<String, Object?>>[
-              _file('decks/zz/zz-en-a.yaml', sha: 'nothex'),
-            ]),
-          ),
-          throwsFormatException,
+        final index = DeckIndex.parse(
+          jsonEncode(<String, Object?>{
+            'version': 1,
+            'languages': <Object?>[
+              language('zz', <String, Object?>{
+                'media': <Object?>[
+                  <String, Object?>{'path': 'decks/zz/a.mp3'},
+                ],
+                'script_guides': <Object?>[7],
+                'situations': <Object?>[
+                  _file('decks/zz/zz_situations.yaml'),
+                ],
+              }),
+              <String, Object?>{'code': 'NOPE', 'name': 'Bad'},
+              language('yy', const <String, Object?>{}),
+            ],
+          }),
         );
+
+        expect(index.languages.map((l) => l.code), <String>['zz', 'yy']);
+        expect(index.language('zz')!.files.map((f) => f.path), <String>[
+          'decks/zz/zz-a.yaml',
+        ]);
+        expect(index.language('zz')!.media, isEmpty);
+        expect(index.language('yy')!.files, hasLength(1));
+        expect(
+          index.problems.where((p) => p.contains('left out')),
+          hasLength(4),
+        );
+      });
+
+      test('a version number too long for an int is no requirement', () {
+        expect(parseAppVersion('0.99999999999999999999.0'), isNull);
+        expect(cleanMinApp('0.99999999999999999999.0'), isNull);
+        final index = DeckIndex.parse(
+          _index(<Map<String, Object?>>[
+            <String, Object?>{
+              ..._file('decks/zz/zz-a.yaml'),
+              'min_app': '0.99999999999999999999.0',
+            },
+          ]),
+          appVersion: '0.1.0',
+        );
+        final file = index.language('zz')!.files.single;
+        expect(file.minApp, isNull);
+        expect(file.appTooOld, isFalse);
       });
 
       test('asks for an app update for a newer index', () {
