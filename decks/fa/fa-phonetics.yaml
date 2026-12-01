@@ -1,0 +1,67 @@
+schema: 1
+kind: "phonetics"
+id: "fa-phonetics"
+language: "fa"
+variety: "Standard Persian of Tehran, as the course's broad ipa writes it (tools/transcribe.py persian_ipa(): read from the card's reading; stress marked before the stressed syllable; æ ɒː e i o u; ɾ for r; ɢ for ق and غ; ʔ only between two vowels and never at the start of a word), not another Iranian accent, Dari or Tajik"
+description: "Rules that turn a card's broad ipa into its narrow [ ] form, in order. Written for tools/derive_phonetic.py, never read by the app. Each rule applies the regular expression to the whole ipa string and replaces every match; the next rule works on the result. Only attested Tehran allophony is here: doubled consonants written long, the glottal stop before every word-initial vowel, the trilled r at the start of a word, n taking the place of the stop after it (m, ŋ, ɴ), the velar stops k and ɡ palatalised before a front vowel and at the end of a syllable (c, ɟ), aspiration of p t k c tʃ at the start of a word and of a stressed syllable, the uvular stop ɢ as a fricative ʁ between vowels, and v as ʋ before a vowel. Wiktionary has no usable narrow Persian variety, so none is imported and every card is derived by these rules (tools/phonetic_languages.yaml). Left out, on purpose: aspiration of p t k tʃ at the start of an unstressed syllable inside a word (Wikipedia says every syllable-initial voiceless stop is aspirated, but the broad ipa does not mark syllables and the unstressed medial aspiration is weaker, so only word-initial and stressed onsets are written) and the weaker aspiration at the end of a syllable; the approximant ɹ for ɾ before t d s z ʃ ʒ l (free variation with the flap); the trill from a doubled r (the doubled r is written ɾː); ɑː for ɒː (frequent, minimal rounding, not regular); the colloquial changes (ɒːn and ɒːm as uːn and uːm, h dropped at the end of a syllable, the clusters st simplified, the verb endings -id and -and as -in and -an, the shortened verb stems), because the course teaches the careful standard form; the half-length of a short vowel in a closed syllable (Wikipedia gives about 60 percent of a long vowel, no usable symbol); the assimilation of an unstable short vowel in an open syllable to the next long vowel (a range, not a rule); ç for h near i (some speakers only); the vowels of loanwords. Where a rule may misfire it is listed for the review queue: the palatal k and ɡ before æ and at the end of a syllable, the aspiration of a stressed medial onset, and the ʁ for ɢ (the source says velar ɣ or uvular ʁ, the rule takes ʁ). The rules ship unreviewed: not verified by a Persian phonetician. Sources are Wikipedia 'Persian phonology' and Wiktionary Appendix:Persian pronunciation, both read 2026-12-01."
+rules:
+  # A doubled affricate (tʃˈtʃ, dʒˈdʒ) is one long affricate. The stress mark, which splits the doubled sound in the broad ipa, goes before it. Before the single-sound rule, so t of tʃ is not read alone.
+  - id: "fa-geminate-affricate"
+    pattern: '(tʃ|dʒ)(ˈ?)\1'
+    replace: '\2\1ː'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", read 2026-12-01 (CC BY-SA 4.0): \"Consonants, including ʔ and h, can be geminated, often in words from Arabic.\" (written with a doubled consonant in the broad ipa, here as a long one); en.wiktionary.org, \"Appendix:Persian pronunciation\", read 2026-12-01 (CC BY-SA 4.0): a doubled consonant is a geminate. The length mark ː after the affricate is the course's choice of symbol."
+  # A doubled consonant is one long consonant (æmˈme becomes æˈmːe).
+  - id: "fa-geminate"
+    pattern: '([bpdtkɡfvwszʃʒxhmnljɾɢʔ])(ˈ?)\1(?!ː)'
+    replace: '\2\1ː'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", read 2026-12-01 (CC BY-SA 4.0): \"Consonants, including ʔ and h, can be geminated, often in words from Arabic. This is represented in the IPA by doubling the consonant\"; the same page writes a long r as a long sound ([ɹː]). The length mark ː is written here instead of the doubled letter, with the stress mark moved before the long consonant, as the course's other rules files do."
+  # Every word that starts with a vowel starts with a glottal stop; the broad ipa leaves it out.
+  - id: "fa-initial-glottal"
+    pattern: '(?<![^ ])(ˈ?)(?=[aeiouæɒ])'
+    replace: '\1ʔ'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", read 2026-12-01 (CC BY-SA 4.0): \"Before every initial vowel onset, a glottal stop ʔ is pronounced (e.g., ایران [ʔeːˈɾaːn] 'Iran').\"; en.wiktionary.org, \"Appendix:Persian pronunciation\", read 2026-12-01 (CC BY-SA 4.0): the glottal stop is the sound of the letters ا and ء."
+  # The flap ɾ is a trill at the start of a word.
+  - id: "fa-initial-trill"
+    pattern: '(?<![^ ])(ˈ?)ɾ'
+    replace: '\1r'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"The flap ɾ has a trilled allophone [r] at the beginning of a word\"."
+  # n before p or b is m.
+  - id: "fa-n-to-m"
+    pattern: 'n(?=ˈ?[pb])'
+    replace: 'm'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"n is realized as bilabial m before bilabial stops (i.e., /p, b/)\"."
+  # n before k or ɡ is ŋ. Before the palatal rules, which would hide the k.
+  - id: "fa-n-to-ng"
+    pattern: 'n(?=ˈ?[kɡ])'
+    replace: 'ŋ'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"as velar ŋ before velar stops (i.e., /k, ɡ/)\"."
+  # n before the uvular stop is uvular.
+  - id: "fa-n-to-uvular"
+    pattern: 'n(?=ˈ?ɢ)'
+    replace: 'ɴ'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"and uvlar ɴ before uvular stops (i.e., /q/)\"."
+  # k is c before a front vowel (i e æ), before another consonant and at the end of a word (the end of a syllable). A long k keeps its length mark.
+  - id: "fa-palatal-k"
+    pattern: 'k(ː?)(?=[ieæ]|ˈ?[^aeiouæɒːˈ ]|$| )'
+    replace: 'c\1'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"The velar stops k, ɡ are palatalized before front vowels and at the end of a syllable.\" The page lists i, e and æ as the front vowels. The end of a syllable is read as the end of a word or a consonant that follows; the choice of c (a palatal stop) for the palatalised k is the course's (unreviewed)."
+  # ɡ is ɟ in the same places.
+  - id: "fa-palatal-g"
+    pattern: 'ɡ(ː?)(?=[ieæ]|ˈ?[^aeiouæɒːˈ ]|$| )'
+    replace: 'ɟ\1'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"The velar stops k, ɡ are palatalized before front vowels and at the end of a syllable.\" The choice of ɟ (a palatal stop) for the palatalised ɡ is the course's (unreviewed)."
+  # p t k c tʃ are aspirated at the start of a word and at the start of a stressed syllable (the mark ˈ is the start of one).
+  - id: "fa-aspiration"
+    pattern: '(?<![^ ˈ])(tʃ|[ptkc])(ː?)(?=[aeiouæɒ])'
+    replace: '\1ʰ\2'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", allophonic variation, read 2026-12-01 (CC BY-SA 4.0): \"The voiceless obstruents p, t, t͡ʃ, k are aspirated much like their English counterparts: they become aspirated when they begin a syllable, though aspiration is not contrastive\"; the same page writes تُو as [tʰo]; en.wiktionary.org, \"Appendix:Persian pronunciation\", read 2026-12-01 (CC BY-SA 4.0): \"all voiceless stops are aspirated\" in Iranian Persian. Only word-initial and stressed onsets are written (an unstressed onset inside a word is weaker; unreviewed)."
+  # ɢ between vowels is a fricative.
+  - id: "fa-uvular-fricative"
+    pattern: '(?<=[aeiouæɒː])ɢ(?=[aeiouæɒ])'
+    replace: 'ʁ'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", read 2026-12-01 (CC BY-SA 4.0): \"The usual realisation is that of a voiced uvular plosive ɢ, but a voiced fricative (both velar and uvular; ɣ~ʁ respectively) is common intervocalically\"; note: \"as a voiced velar [ɣ] or a uvular fricative [ʁ] when positioned intervocalically and unstressed, and as a voiced uvular stop [ɢ] otherwise\". ʁ is chosen for both letters (ق غ), the velar ɣ is the other attested form (unreviewed)."
+  # v is a labiodental approximant before a vowel (v in the broad ipa).
+  - id: "fa-v-approximant"
+    pattern: 'v(?=[aeiouæɒ])'
+    replace: 'ʋ'
+    source: "en.wikipedia.org, \"Persian phonology\", section \"Consonants\", note on w/v, read 2026-12-01 (CC BY-SA 4.0): \"In Iranian Persian, this phoneme is a stable [ʋ] in the onset, but less stable in the coda, where [w] may occur after certain vowels.\" Only the onset (before a vowel) is written; a v in a coda keeps its broad form."
