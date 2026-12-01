@@ -411,6 +411,42 @@ void main() {
     });
   });
 
+  group('the list of backups', () {
+    test('reads each from its manifest alone: one whose log is damaged is '
+        'listed with its count, and refused when it is restored', () {
+      final bytes = Uint8List.fromList(make().encode());
+      final at = _indexOf(bytes, utf8.encode('बाज़ार'));
+      expect(at, isNonNegative);
+      bytes[at + 1] ^= 0x01;
+      expect(BackupInfo.peek(bytes).reviews, 2);
+      expect(() => AppBackup.decode(bytes), throwsFormatException);
+      expect(
+        () => ZipFiles.readEntry(bytes, 'log.jsonl'),
+        throwsFormatException,
+      );
+      expect(ZipFiles.readEntry(bytes, 'no-such-part.json'), isNull);
+    });
+
+    test('a half-written backup is cleared once it is stale, and never '
+        'listed', () async {
+      final dir = Directory.systemTemp.createTempSync('fluenough-backups');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final store = FileBackupStore(dir);
+      final kept = await store.add(make());
+      final twoDaysAgo = DateTime.now().subtract(const Duration(days: 2));
+      final stale = File('${dir.path}/fluenough-backup-old.fnbackup.part')
+        ..writeAsBytesSync(<int>[1, 2, 3])
+        ..setLastModifiedSync(twoDaysAgo);
+      final fresh = File('${dir.path}/fluenough-backup-new.fnbackup.part')
+        ..writeAsBytesSync(<int>[1, 2, 3]);
+      final list = await store.list();
+      expect(list.map((b) => b.id), <String>[kept.id]);
+      expect(list.single.info.reviews, kept.info.reviews);
+      expect(stale.existsSync(), isFalse);
+      expect(fresh.existsSync(), isTrue, reason: 'a write may be going on');
+    });
+  });
+
   group('backups', () {
     group('a backup of the app as it is', () {
       test('holds the log, every setting and the reviewer, byte for byte', () {
@@ -492,6 +528,31 @@ void main() {
           );
           expect(list.where((b) => b.kind == BackupKind.you), hasLength(1));
         }
+      });
+
+      test('backups of nothing never push out the last one with reviews, and '
+          'keeping one lists the backups once', () async {
+        final store = _CountingStore();
+        final real = AppState.test(backupStore: store, now: _now);
+        addTearDown(real.dispose);
+        answer(real.progress, 'hi-0231', 4, _now);
+        await real.backups.keep(BackupKind.you);
+        var t = _now;
+        for (var i = 0; i < 7; i++) {
+          final empty = AppState.test(
+            backupStore: store,
+            now: t = t.add(const Duration(minutes: 1)),
+          );
+          addTearDown(empty.dispose);
+          store.lists = 0;
+          await empty.backups.keep(BackupKind.you);
+          expect(store.lists, 1, reason: 'one list for a prune');
+        }
+        final list = await store.list();
+        expect(list, hasLength(Backups.keepRecent + 1));
+        expect(list.last.info.reviews, 1, reason: 'the real one stays');
+        final newest = list.take(Backups.keepRecent);
+        expect(newest.every((b) => b.info.reviews == 0), isTrue);
       });
     });
 
@@ -1351,4 +1412,27 @@ void main() {
       expect(failing.updates.backupFailed, isTrue);
     });
   });
+}
+
+/// Where [part] first starts in [bytes], or -1.
+int _indexOf(List<int> bytes, List<int> part) {
+  for (var i = 0; i + part.length <= bytes.length; i++) {
+    var same = true;
+    for (var j = 0; j < part.length && same; j++) {
+      same = bytes[i + j] == part[j];
+    }
+    if (same) return i;
+  }
+  return -1;
+}
+
+/// A store that counts how often it is listed.
+class _CountingStore extends MemoryBackupStore {
+  int lists = 0;
+
+  @override
+  Future<List<StoredBackup>> list() {
+    lists++;
+    return super.list();
+  }
 }
