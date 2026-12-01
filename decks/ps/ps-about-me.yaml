@@ -1,0 +1,46 @@
+# Unit 6 of the Pashto A1 path (ps-about-me): words about oneself. Sources read: en.wiktionary.org entries of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-1700"
+    target: "دوست"
+    reading: "dost"
+    ipa: "dost"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%B3%D8%AA" }]
+    bases: "self"
+    examples:
+      - { target: "دا دوست دی.", reading: "dā dost day.", ipa: "dɑ dost daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "دوست", base: "دوست", reading: "dost" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما دوست ښه دی.", reading: "zmā dost x̌ə day.", ipa: "zmɑ dost ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "دوست", base: "دوست", reading: "dost" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1701"
+    target: "انسان"
+    reading: "insān"
+    ipa: "insɑn"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%B3%D8%A7%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا انسان دی.", reading: "dā insān day.", ipa: "dɑ insɑn daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "انسان", base: "انسان", reading: "insān" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "انسان دلته دی.", reading: "insān də́lta day.", ipa: "insɑn ˈdəlta daj", bases: [{ word: "انسان", base: "انسان", reading: "insān" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1702"
+    target: "وږی"
+    reading: "wəǵay"
+    ipa: "wəʐaj"
+    pos: "adj"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%DA%96%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا سړی وږی دی.", reading: "dā saṛáy wəǵay day.", ipa: "dɑ saˈɽaj wəʐaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "سړی", base: "سړی", reading: "saṛáy" }, { word: "وږی", base: "وږی", reading: "wəǵay" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا هلک وږی دی.", reading: "dā halə́k wəǵay day.", ipa: "dɑ haˈlək wəʐaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "هلک", base: "هلک", reading: "halə́k" }, { word: "وږی", base: "وږی", reading: "wəǵay" }, { word: "دی", base: "دی", reading: "day" }] }

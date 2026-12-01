@@ -1,0 +1,64 @@
+schema: 1
+id: "ps-en-about-me"
+kind: "layer"
+core: "ps-about-me"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "About me"
+license: "CC-BY-SA-4.0"
+description: "Words about oneself and others, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-1700":
+    native: "friend"
+    notes:
+      "n1": "دوست (dost) is a masculine noun, so the copula after it is دی (day). Another word for friend is ملګری (məlgəray)."
+    examples:
+      "دا دوست دی.":
+        native: "This is a friend."
+        bases:
+          "دا": "this"
+          "دوست": "friend"
+          "دی": "is"
+      "زما دوست ښه دی.":
+        native: "My friend is well."
+        bases:
+          "زما": "my"
+          "دوست": "friend"
+          "ښه": "good"
+          "دی": "is"
+  "ps-1701":
+    native: "person"
+    notes:
+      "n1": "انسان (insān) is a masculine noun, so the copula after it is دی (day). The entry gives human as its first sense, and person as its second."
+    examples:
+      "دا انسان دی.":
+        native: "This is a person."
+        bases:
+          "دا": "this"
+          "انسان": "person"
+          "دی": "is"
+      "انسان دلته دی.":
+        native: "A person is here."
+        bases:
+          "انسان": "person"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1702":
+    native: "hungry"
+    notes:
+      "n1": "وږی (wəǵay) is an adjective. It comes before the copula دی (day), and the examples use it with masculine nouns."
+    examples:
+      "دا سړی وږی دی.":
+        native: "This man is hungry."
+        bases:
+          "دا": "this"
+          "سړی": "man"
+          "وږی": "hungry"
+          "دی": "is"
+      "دا هلک وږی دی.":
+        native: "This boy is hungry."
+        bases:
+          "دا": "this"
+          "هلک": "boy"
+          "وږی": "hungry"
+          "دی": "is"
