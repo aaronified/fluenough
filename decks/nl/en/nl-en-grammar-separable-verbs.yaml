@@ -1,0 +1,26 @@
+schema: 1
+id: "nl-en-grammar-separable-verbs"
+kind: "layer"
+core: "nl-grammar-separable-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Separable verbs"
+license: "CC-BY-SA-4.0"
+description: "The present tense of five separable verbs for six persons, each with its prefix at the end: sta op, haal op, steek over, and the form after omdat, with the prefix joined to the verb. Not yet checked by a Dutch speaker: please report any mistake."
+pattern:
+  name: "The present of separable verbs"
+  slot_name: "person"
+  slots:
+    "ik": "I (ik)"
+    "jij": "you, one person (jij)"
+    "hij-zij-het": "he, she, it (hij, zij, het)"
+    "wij": "we (wij)"
+    "jullie": "you, more than one person (jullie)"
+    "zij": "they (zij)"
+    "subordinate": "I, in a clause with omdat (the prefix joins the verb)"
+  entries:
+    "opstaan": "to get up (op comes off)"
+    "schoonmaken": "to clean (schoon comes off)"
+    "ophalen": "to collect; to pick up (op comes off)"
+    "oversteken": "to cross (over comes off)"
+    "afslaan": "to turn off; to turn (af comes off)"
+  notes: "A separable verb has a prefix that is a word of its own: op in opstaan, schoon in schoonmaken. In a main clause the verb takes its normal place, second, and the prefix goes to the end of the clause: ik sta op, wij maken het huis schoon. The prefix comes back and joins the verb when the verb is an infinitive (ik wil opstaan, kunt u het kind ophalen?) and when the verb goes to the end of a clause after omdat or dat (omdat ik opsta, dat hij het huis schoonmaakt). The stress is on the prefix: opstaan is said [ˈɔpstaːn]. Wiktionary's conjugation tables give the main-clause and subordinate-clause forms used here; the last column shows the subordinate form of ik. The verbs are those the course teaches: opstaan, schoonmaken and ophalen, and the two of the directions unit, oversteken and afslaan."
