@@ -9,7 +9,8 @@ from pathlib import Path
 import transcribe_decks
 import validate_decks
 from transcribe import (BLOCKS, CannotRead, french_ipa, german_ipa,
-                        greek_ipa, italian_ipa, polish_ipa, russian_ipa,
+                        greek_ipa, indonesian_ipa, italian_ipa, polish_ipa,
+                        russian_ipa,
                         spanish_ipa, swahili_ipa, transcribe)
 
 
@@ -785,6 +786,61 @@ class SwahiliTest(unittest.TestCase):
         for bad in ("café", "a1", "ಕನ್ನಡ"):
             with self.assertRaises(CannotRead):
                 swahili_ipa(bad)
+
+
+class IndonesianTest(unittest.TestCase):
+    """Indonesian (id), broad. The expected forms agree with Wiktionary's
+    pronunciations of the same words."""
+
+    def test_letters_and_digraphs(self):
+        self.assertEqual(indonesian_ipa("bicara"), "biˈtʃara")
+        self.assertEqual(indonesian_ipa("jumpa"), "ˈdʒumpa")
+        self.assertEqual(indonesian_ipa("saya"), "ˈsaja")
+        self.assertEqual(indonesian_ipa("punya"), "ˈpuɲa")
+        self.assertEqual(indonesian_ipa("tolong"), "ˈtɔlɔŋ")
+        self.assertEqual(indonesian_ipa("Inggris"), "ˈiŋɡris")
+        self.assertEqual(indonesian_ipa("syukur"), "ˈʃukur")
+        self.assertEqual(indonesian_ipa("khusus"), "ˈxusus")
+        self.assertEqual(indonesian_ipa("tidak"), "ˈtidak")
+
+    def test_stress_is_penultimate_and_one_syllable_has_none(self):
+        self.assertEqual(indonesian_ipa("terima"), "təˈrima")
+        self.assertEqual(indonesian_ipa("ya"), "ja")
+        self.assertEqual(indonesian_ipa("sama-sama"), "ˈsama ˈsama")
+        self.assertEqual(indonesian_ipa("Apa kabar?"), "ˈapa ˈkabar")
+
+    def test_schwa_penult_moves_stress_to_the_last_syllable(self):
+        self.assertEqual(indonesian_ipa("pelan"), "pəˈlan")
+        self.assertEqual(indonesian_ipa("empat"), "əmˈpat")
+        self.assertEqual(indonesian_ipa("sebelum"), "səbəˈlum")
+        self.assertEqual(indonesian_ipa("mengerti"), "məŋərˈti")
+
+    def test_diphthongs_only_in_an_open_final_syllable(self):
+        self.assertEqual(indonesian_ipa("sampai"), "ˈsampai")
+        self.assertEqual(indonesian_ipa("kerbau"), "kərˈbau")
+        self.assertEqual(indonesian_ipa("baik"), "ˈbaik")
+        self.assertEqual(indonesian_ipa("maaf"), "ˈmaaf")
+
+    def test_e_table_and_hint(self):
+        self.assertEqual(indonesian_ipa("enak"), "ˈɛnak")
+        self.assertEqual(indonesian_ipa("mereka"), "məˈreka")
+        self.assertEqual(indonesian_ipa("meja"), "ˈmeja")
+        self.assertEqual(indonesian_ipa("beras"), "bəˈras")
+        self.assertEqual(indonesian_ipa("beras", "bèras"), "ˈbɛras")
+        self.assertEqual(indonesian_ipa("Beras enak", "bèras énak"),
+                         "ˈbɛras ˈenak")
+        # A hint that is not the text is ignored.
+        t = transcribe("beras", "id", "bèrus")
+        self.assertEqual(t.ipa, "bəˈras")
+        self.assertFalse(t.fitted)
+
+    def test_dispatch_and_refusals(self):
+        t = transcribe("Selamat pagi", "id")
+        self.assertEqual(t.ipa, "səˈlamat ˈpaɡi")
+        self.assertTrue(t.fitted)
+        for bad in ("café", "a1", "ಕನ್ನಡ"):
+            with self.assertRaises(CannotRead):
+                indonesian_ipa(bad)
 
 
 class ItalianTest(unittest.TestCase):
