@@ -9,8 +9,8 @@ from pathlib import Path
 import transcribe_decks
 import validate_decks
 from transcribe import (BLOCKS, CannotRead, french_ipa, german_ipa,
-                        greek_ipa, indonesian_ipa, italian_ipa, polish_ipa,
-                        russian_ipa,
+                        greek_ipa, indonesian_ipa, italian_ipa, pashto_ipa,
+                        polish_ipa, russian_ipa,
                         spanish_ipa, swahili_ipa, transcribe)
 
 
@@ -874,6 +874,50 @@ class IndonesianTest(unittest.TestCase):
         for bad in ("café", "a1", "ಕನ್ನಡ"):
             with self.assertRaises(CannotRead):
                 indonesian_ipa(bad)
+
+
+class PashtoTest(unittest.TestCase):
+    """Pashto (ps), Southern/Kandahar, broad, read from the Latin reading.
+    The expected forms agree with Wiktionary's Kandahar and Southern
+    pronunciations of the same words."""
+
+    def test_letters(self):
+        self.assertEqual(pashto_ipa("x̌ə"), "ʂə")
+        self.assertEqual(pashto_ipa("x̌əźa"), "ʂədza")
+        self.assertEqual(pashto_ipa("śə"), "tsə")
+        self.assertEqual(pashto_ipa("poheǵəm"), "poheʐəm")
+        self.assertEqual(pashto_ipa("ġwāṛəm"), "ɣwɑɽəm")
+        self.assertEqual(pashto_ipa("ḍoḍəy"), "ɖoɖəj")
+        self.assertEqual(pashto_ipa("wëṇay"), "wəɳaj")
+        self.assertEqual(pashto_ipa("čāy"), "tʃɑj")
+        self.assertEqual(pashto_ipa("šërmëx̌"), "ʃərməʂ")
+
+    def test_vowels_and_glides(self):
+        self.assertEqual(pashto_ipa("plār"), "plɑr")
+        self.assertEqual(pashto_ipa("yaw"), "jaw")
+        self.assertEqual(pashto_ipa("x̌âr"), "ʂɑr")       # Wiktionary's â
+        self.assertEqual(pashto_ipa("ǧwaǵ"), "ɣwaʐ")      # and ǧ
+        self.assertEqual(pashto_ipa("inglisi"), "iŋɡlisi")
+
+    def test_stress_is_the_acute_and_never_guessed(self):
+        self.assertEqual(pashto_ipa("bəx̌ná"), "bəˈʂna")
+        self.assertEqual(pashto_ipa("pax̌tó"), "paʂˈto")
+        self.assertEqual(pashto_ipa("kučnáy"), "kutʃˈnaj")
+        self.assertEqual(pashto_ipa("saṛáy"), "saˈɽaj")
+        self.assertEqual(pashto_ipa("mā́šum"), "ˈmɑʃum")
+        self.assertEqual(pashto_ipa("dəlta"), "dəlta")
+        self.assertEqual(pashto_ipa("dá"), "da")          # one syllable
+        self.assertEqual(pashto_ipa("tašnāb čérta"), "taʃnɑb ˈtʃerta")
+
+    def test_dispatch_and_refusals(self):
+        t = transcribe("ښه", "ps", "x̌ə")
+        self.assertEqual((t.reading, t.ipa, t.fitted), ("x̌ə", "ʂə", True))
+        self.assertEqual(transcribe("zə", "ps").ipa, "zə")
+        with self.assertRaises(CannotRead):
+            transcribe("ښه", "ps")                  # no reading to read
+        for bad in ("café", "a1", "ಕನ್ನಡ", "ˈsa", "báná"):
+            with self.assertRaises(CannotRead):
+                pashto_ipa(bad)
 
 
 class ItalianTest(unittest.TestCase):
