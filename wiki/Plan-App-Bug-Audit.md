@@ -15,7 +15,7 @@ A resumed run continues at the first stage marked "not done".
 | 3 | UI (`lib/features`, `lib/ui`) | [Audit-App-UI](Audit-App-UI) | done (code read and scans; nothing drawn) |
 | 4 | Tools and CI (`tools/`, `.github/`) | [Audit-App-Tools-CI](Audit-App-Tools-CI) | done (sampled) |
 | 5 | Deck content integrity (sample) | [Audit-App-Decks](Audit-App-Decks) | done (structural sample of 28 languages) |
-| 6 | Cross-cutting (security, performance, data loss, crashes) | [Audit-App-Cross-Cutting](Audit-App-Cross-Cutting) | not done |
+| 6 | Cross-cutting (security, performance, data loss, crashes) | [Audit-App-Cross-Cutting](Audit-App-Cross-Cutting) | done |
 | 7 | This master plan completed (table, work packages, release plan, questions) | this page | not done |
 
 Finding ids are `APP-CORE-nnn`, `APP-LAYER-nnn`, `APP-UI-nnn`, `APP-TOOLS-nnn`, `APP-DECK-nnn` and `APP-CROSS-nnn`. Ids named in a page before their stage is done (for example APP-LAYER-006, APP-TOOLS-003, APP-TOOLS-007 and APP-DECK-006 in the core page) are reserved for the finding described there.
