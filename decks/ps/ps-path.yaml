@@ -180,7 +180,8 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Pashto showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Pashto showing be verb" } }
-  - planned: { id: "ps-directions", theme: "directions", words: 13 }
+  - decks: ["ps-directions", "*"]
+    words: 9
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Pashto on the theme directions" } }
     reading_passages:

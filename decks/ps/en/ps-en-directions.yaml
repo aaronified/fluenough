@@ -1,0 +1,167 @@
+schema: 1
+id: "ps-en-directions"
+kind: "layer"
+core: "ps-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Directions"
+license: "CC-BY-SA-4.0"
+description: "Directions and ways, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-3000":
+    native: "north"
+    notes:
+      "n1": "شمال (šimā́l) is a masculine noun, so the verb is دی (day)."
+    examples:
+      "شمال دلته دی.":
+        native: "The north is here."
+        bases:
+          "شمال": "north"
+          "دلته": "here"
+          "دی": "is"
+      "شمال هلته دی.":
+        native: "The north is there."
+        bases:
+          "شمال": "north"
+          "هلته": "there"
+          "دی": "is"
+  "ps-3001":
+    native: "south"
+    notes:
+      "n1": "جنوب (junúb) is a masculine noun, so the verb is دی (day)."
+    examples:
+      "جنوب دلته دی.":
+        native: "The south is here."
+        bases:
+          "جنوب": "south"
+          "دلته": "here"
+          "دی": "is"
+      "جنوب هلته دی.":
+        native: "The south is there."
+        bases:
+          "جنوب": "south"
+          "هلته": "there"
+          "دی": "is"
+  "ps-3002":
+    native: "east"
+    notes:
+      "n1": "ختيځ (xətíź) is a masculine noun, so the verb is دی (day). The letter ځ (ź) is said like dz, as in adze."
+    examples:
+      "ختيځ دلته دی.":
+        native: "The east is here."
+        bases:
+          "ختيځ": "east"
+          "دلته": "here"
+          "دی": "is"
+      "ختيځ هلته دی.":
+        native: "The east is there."
+        bases:
+          "ختيځ": "east"
+          "هلته": "there"
+          "دی": "is"
+  "ps-3003":
+    native: "west"
+    notes:
+      "n1": "لوېديځ (loedíź) is a masculine noun, so the verb is دی (day). The letter ځ (ź) is said like dz, as in adze."
+    examples:
+      "لوېديځ دلته دی.":
+        native: "The west is here."
+        bases:
+          "لوېديځ": "west"
+          "دلته": "here"
+          "دی": "is"
+      "لوېديځ هلته دی.":
+        native: "The west is there."
+        bases:
+          "لوېديځ": "west"
+          "هلته": "there"
+          "دی": "is"
+  "ps-3004":
+    native: "middle"
+    notes:
+      "n1": "منځ (manź) is a masculine noun, so the verb is دی (day). The letter ځ (ź) is said like dz, as in adze."
+    examples:
+      "منځ دلته دی.":
+        native: "The middle is here."
+        bases:
+          "منځ": "middle"
+          "دلته": "here"
+          "دی": "is"
+      "منځ هلته دی.":
+        native: "The middle is there."
+        bases:
+          "منځ": "middle"
+          "هلته": "there"
+          "دی": "is"
+  "ps-3005":
+    native: "side"
+    notes:
+      "n1": "څنګ (śang) is a masculine noun, so the verb is دی (day). The letter څ (ś) is said like ts, as in cats."
+    examples:
+      "څنګ دلته دی.":
+        native: "The side is here."
+        bases:
+          "څنګ": "side"
+          "دلته": "here"
+          "دی": "is"
+      "څنګ هلته دی.":
+        native: "The side is there."
+        bases:
+          "څنګ": "side"
+          "هلته": "there"
+          "دی": "is"
+  "ps-3006":
+    native: "way"
+    notes:
+      "n1": "لار (lār) is a feminine noun, so the verb is ده (da)."
+    examples:
+      "لار دلته ده.":
+        native: "The way is here."
+        bases:
+          "لار": "way"
+          "دلته": "here"
+          "ده": "is"
+      "لار هلته ده.":
+        native: "The way is there."
+        bases:
+          "لار": "way"
+          "هلته": "there"
+          "ده": "is"
+  "ps-3007":
+    native: "near"
+    notes:
+      "n1": "نږدې (niǵdé) says that something is close, as in دا ښار نږدې دی (dā x̌ār niǵdé day)."
+    examples:
+      "دا ښار نږدې دی.":
+        native: "This city is near."
+        bases:
+          "دا": "this"
+          "ښار": "city"
+          "نږدې": "near"
+          "دی": "is"
+      "دا ښوونځی نږدې دی.":
+        native: "This school is near."
+        bases:
+          "دا": "this"
+          "ښوونځی": "school"
+          "نږدې": "near"
+          "دی": "is"
+  "ps-3008":
+    native: "far"
+    notes:
+      "n1": "لرې (lə́re) says that something is away from here, as in دا کلی لرې دی (dā kəlay lə́re day)."
+    examples:
+      "دا کلی لرې دی.":
+        native: "This village is far."
+        bases:
+          "دا": "this"
+          "کلی": "village"
+          "لرې": "far"
+          "دی": "is"
+      "دا ښار لرې دی.":
+        native: "This city is far."
+        bases:
+          "دا": "this"
+          "ښار": "city"
+          "لرې": "far"
+          "دی": "is"
