@@ -1,0 +1,176 @@
+schema: 1
+id: "ps-en-numbers-big"
+kind: "layer"
+core: "ps-numbers-big"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tens and big numbers"
+license: "CC-BY-SA-4.0"
+description: "The tens, a hundred, a thousand and a million, each with two example counting runs. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-2600":
+    native: "thirty"
+    notes:
+      "n1": "دېرش (derš) is thirty. It comes after شل (šəl), twenty, when counting by tens. The final ش (š) is said as the sh of ship."
+    examples:
+      "شل، دېرش، څلوېښت.":
+        native: "Twenty, thirty, forty."
+        bases:
+          "شل": "twenty"
+          "دېرش": "thirty"
+          "څلوېښت": "forty"
+      "شل، دېرش.":
+        native: "Twenty, thirty."
+        bases:
+          "شل": "twenty"
+          "دېرش": "thirty"
+  "ps-2601":
+    native: "forty"
+    notes:
+      "n1": "څلوېښت (śalwéx̌t) is forty, stressed on the part wé. The څ (ś) is said ts and the ښ (x̌) is the retroflex sh of Kandahar."
+    examples:
+      "دېرش، څلوېښت، پنځوس.":
+        native: "Thirty, forty, fifty."
+        bases:
+          "دېرش": "thirty"
+          "څلوېښت": "forty"
+          "پنځوس": "fifty"
+      "دېرش، څلوېښت.":
+        native: "Thirty, forty."
+        bases:
+          "دېرش": "thirty"
+          "څلوېښت": "forty"
+  "ps-2602":
+    native: "fifty"
+    notes:
+      "n1": "پنځوس (pənźós) is fifty, stressed on the last part. The ځ (ź) is said dz, and its ځ (ź) is the same letter as in پنځه (pinźə́), five."
+    examples:
+      "څلوېښت، پنځوس، شپېته.":
+        native: "Forty, fifty, sixty."
+        bases:
+          "څلوېښت": "forty"
+          "پنځوس": "fifty"
+          "شپېته": "sixty"
+      "څلوېښت، پنځوس.":
+        native: "Forty, fifty."
+        bases:
+          "څلوېښت": "forty"
+          "پنځوس": "fifty"
+  "ps-2603":
+    native: "sixty"
+    notes:
+      "n1": "شپېته (špetə́) is sixty, stressed on the last part. It begins with ش (š), the sh of shoot."
+    examples:
+      "پنځوس، شپېته، اویا.":
+        native: "Fifty, sixty, seventy."
+        bases:
+          "پنځوس": "fifty"
+          "شپېته": "sixty"
+          "اویا": "seventy"
+      "پنځوس، شپېته.":
+        native: "Fifty, sixty."
+        bases:
+          "پنځوس": "fifty"
+          "شپېته": "sixty"
+  "ps-2604":
+    native: "seventy"
+    notes:
+      "n1": "اویا (awyā́) is seventy, stressed on the last part. It starts with the diphthong aw, as in the English word ow."
+    examples:
+      "شپېته، اویا، اتیا.":
+        native: "Sixty, seventy, eighty."
+        bases:
+          "شپېته": "sixty"
+          "اویا": "seventy"
+          "اتیا": "eighty"
+      "شپېته، اویا.":
+        native: "Sixty, seventy."
+        bases:
+          "شپېته": "sixty"
+          "اویا": "seventy"
+  "ps-2605":
+    native: "eighty"
+    notes:
+      "n1": "اتیا (atyā) is eighty. The entry shows no stress, so none is written here."
+    examples:
+      "اویا، اتیا، نوي.":
+        native: "Seventy, eighty, ninety."
+        bases:
+          "اویا": "seventy"
+          "اتیا": "eighty"
+          "نوي": "ninety"
+      "اویا، اتیا.":
+        native: "Seventy, eighty."
+        bases:
+          "اویا": "seventy"
+          "اتیا": "eighty"
+  "ps-2606":
+    native: "ninety"
+    notes:
+      "n1": "نوي (nawí) is ninety, stressed on the last part. Do not mix it up with نوی (nəway), new, which is written almost the same."
+    examples:
+      "اتیا، نوي، سل.":
+        native: "Eighty, ninety, one hundred."
+        bases:
+          "اتیا": "eighty"
+          "نوي": "ninety"
+          "سل": "one hundred"
+      "اتیا، نوي.":
+        native: "Eighty, ninety."
+        bases:
+          "اتیا": "eighty"
+          "نوي": "ninety"
+  "ps-2607":
+    native: "one hundred"
+    notes:
+      "n1": "سل (səl) is one hundred. It is a single short word of one syllable."
+    examples:
+      "نوي، سل، زر.":
+        native: "Ninety, one hundred, one thousand."
+        bases:
+          "نوي": "ninety"
+          "سل": "one hundred"
+          "زر": "one thousand"
+      "نوي، سل.":
+        native: "Ninety, one hundred."
+        bases:
+          "نوي": "ninety"
+          "سل": "one hundred"
+  "ps-2608":
+    native: "one thousand"
+    notes:
+      "n1": "زر (zər) is one thousand. A different word with the same letters, زر (zar), is a metal."
+    examples:
+      "سل، زر، ملیون.":
+        native: "One hundred, one thousand, one million."
+        bases:
+          "سل": "one hundred"
+          "زر": "one thousand"
+          "ملیون": "one million"
+      "سل، زر.":
+        native: "One hundred, one thousand."
+        bases:
+          "سل": "one hundred"
+          "زر": "one thousand"
+  "ps-2609":
+    native: "one million"
+    notes:
+      "n1": "ملیون (milyún) is one million, a word taken from other languages, stressed on the last part."
+    examples:
+      "سل، زر، ملیون.":
+        native: "One hundred, one thousand, one million."
+        bases:
+          "سل": "one hundred"
+          "زر": "one thousand"
+          "ملیون": "one million"
+      "زر، ملیون.":
+        native: "One thousand, one million."
+        bases:
+          "زر": "one thousand"
+          "ملیون": "one million"
+  "ps-2690":
+    native: "Tens, 20 to 90"
+    explanation: "The tens from twenty to ninety, in counting order."
+  "ps-2691":
+    native: "Hundred, thousand, million"
+    explanation: "The big round numbers, in counting order."

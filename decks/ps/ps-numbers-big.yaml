@@ -1,0 +1,127 @@
+# Unit of the Pashto A1 path (ps-numbers-big): the tens from thirty to ninety, one hundred, one thousand and one million (twenty is in ps-numbers-1-20). Sources read: en.wiktionary.org entries of each number.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-2600"
+    target: "دېرش"
+    reading: "derš"
+    ipa: "derʃ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%DB%90%D8%B1%D8%B4" }]
+    bases: "self"
+    examples:
+      - { target: "شل، دېرش، څلوېښت.", reading: "šəl, derš, śalwéx̌t.", ipa: "ʃəl derʃ tsalˈweʂt", bases: [{ word: "شل", base: "شل", reading: "šəl" }, { word: "دېرش", base: "دېرش", reading: "derš" }, { word: "څلوېښت", base: "څلوېښت", reading: "śalwéx̌t" }] }
+      - { target: "شل، دېرش.", reading: "šəl, derš.", ipa: "ʃəl derʃ", bases: [{ word: "شل", base: "شل", reading: "šəl" }, { word: "دېرش", base: "دېرش", reading: "derš" }] }
+  - id: "ps-2601"
+    target: "څلوېښت"
+    reading: "śalwéx̌t"
+    ipa: "tsalˈweʂt"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%85%D9%84%D9%88%DB%90%DA%9A%D8%AA" }]
+    bases: "self"
+    examples:
+      - { target: "دېرش، څلوېښت، پنځوس.", reading: "derš, śalwéx̌t, pənźós.", ipa: "derʃ tsalˈweʂt pənˈdzos", bases: [{ word: "دېرش", base: "دېرش", reading: "derš" }, { word: "څلوېښت", base: "څلوېښت", reading: "śalwéx̌t" }, { word: "پنځوس", base: "پنځوس", reading: "pənźós" }] }
+      - { target: "دېرش، څلوېښت.", reading: "derš, śalwéx̌t.", ipa: "derʃ tsalˈweʂt", bases: [{ word: "دېرش", base: "دېرش", reading: "derš" }, { word: "څلوېښت", base: "څلوېښت", reading: "śalwéx̌t" }] }
+  - id: "ps-2602"
+    target: "پنځوس"
+    reading: "pənźós"
+    ipa: "pənˈdzos"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%86%DA%81%D9%88%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "څلوېښت، پنځوس، شپېته.", reading: "śalwéx̌t, pənźós, špetə́.", ipa: "tsalˈweʂt pənˈdzos ʃpeˈtə", bases: [{ word: "څلوېښت", base: "څلوېښت", reading: "śalwéx̌t" }, { word: "پنځوس", base: "پنځوس", reading: "pənźós" }, { word: "شپېته", base: "شپېته", reading: "špetə́" }] }
+      - { target: "څلوېښت، پنځوس.", reading: "śalwéx̌t, pənźós.", ipa: "tsalˈweʂt pənˈdzos", bases: [{ word: "څلوېښت", base: "څلوېښت", reading: "śalwéx̌t" }, { word: "پنځوس", base: "پنځوس", reading: "pənźós" }] }
+  - id: "ps-2603"
+    target: "شپېته"
+    reading: "špetə́"
+    ipa: "ʃpeˈtə"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%DB%90%D8%AA%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "پنځوس، شپېته، اویا.", reading: "pənźós, špetə́, awyā́.", ipa: "pənˈdzos ʃpeˈtə awˈjɑ", bases: [{ word: "پنځوس", base: "پنځوس", reading: "pənźós" }, { word: "شپېته", base: "شپېته", reading: "špetə́" }, { word: "اویا", base: "اویا", reading: "awyā́" }] }
+      - { target: "پنځوس، شپېته.", reading: "pənźós, špetə́.", ipa: "pənˈdzos ʃpeˈtə", bases: [{ word: "پنځوس", base: "پنځوس", reading: "pənźós" }, { word: "شپېته", base: "شپېته", reading: "špetə́" }] }
+  - id: "ps-2604"
+    target: "اویا"
+    reading: "awyā́"
+    ipa: "awˈjɑ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DB%8C%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "شپېته، اویا، اتیا.", reading: "špetə́, awyā́, atyā.", ipa: "ʃpeˈtə awˈjɑ atjɑ", bases: [{ word: "شپېته", base: "شپېته", reading: "špetə́" }, { word: "اویا", base: "اویا", reading: "awyā́" }, { word: "اتیا", base: "اتیا", reading: "atyā" }] }
+      - { target: "شپېته، اویا.", reading: "špetə́, awyā́.", ipa: "ʃpeˈtə awˈjɑ", bases: [{ word: "شپېته", base: "شپېته", reading: "špetə́" }, { word: "اویا", base: "اویا", reading: "awyā́" }] }
+  - id: "ps-2605"
+    target: "اتیا"
+    reading: "atyā"
+    ipa: "atjɑ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%DB%8C%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "اویا، اتیا، نوي.", reading: "awyā́, atyā, nawí.", ipa: "awˈjɑ atjɑ naˈwi", bases: [{ word: "اویا", base: "اویا", reading: "awyā́" }, { word: "اتیا", base: "اتیا", reading: "atyā" }, { word: "نوي", base: "نوي", reading: "nawí" }] }
+      - { target: "اویا، اتیا.", reading: "awyā́, atyā.", ipa: "awˈjɑ atjɑ", bases: [{ word: "اویا", base: "اویا", reading: "awyā́" }, { word: "اتیا", base: "اتیا", reading: "atyā" }] }
+  - id: "ps-2606"
+    target: "نوي"
+    reading: "nawí"
+    ipa: "naˈwi"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D9%8A" }]
+    bases: "self"
+    examples:
+      - { target: "اتیا، نوي، سل.", reading: "atyā, nawí, səl.", ipa: "atjɑ naˈwi səl", bases: [{ word: "اتیا", base: "اتیا", reading: "atyā" }, { word: "نوي", base: "نوي", reading: "nawí" }, { word: "سل", base: "سل", reading: "səl" }] }
+      - { target: "اتیا، نوي.", reading: "atyā, nawí.", ipa: "atjɑ naˈwi", bases: [{ word: "اتیا", base: "اتیا", reading: "atyā" }, { word: "نوي", base: "نوي", reading: "nawí" }] }
+  - id: "ps-2607"
+    target: "سل"
+    reading: "səl"
+    ipa: "səl"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "نوي، سل، زر.", reading: "nawí, səl, zər.", ipa: "naˈwi səl zər", bases: [{ word: "نوي", base: "نوي", reading: "nawí" }, { word: "سل", base: "سل", reading: "səl" }, { word: "زر", base: "زر", reading: "zər" }] }
+      - { target: "نوي، سل.", reading: "nawí, səl.", ipa: "naˈwi səl", bases: [{ word: "نوي", base: "نوي", reading: "nawí" }, { word: "سل", base: "سل", reading: "səl" }] }
+  - id: "ps-2608"
+    target: "زر"
+    reading: "zər"
+    ipa: "zər"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "سل، زر، ملیون.", reading: "səl, zər, milyún.", ipa: "səl zər milˈjun", bases: [{ word: "سل", base: "سل", reading: "səl" }, { word: "زر", base: "زر", reading: "zər" }, { word: "ملیون", base: "ملیون", reading: "milyún" }] }
+      - { target: "سل، زر.", reading: "səl, zər.", ipa: "səl zər", bases: [{ word: "سل", base: "سل", reading: "səl" }, { word: "زر", base: "زر", reading: "zər" }] }
+  - id: "ps-2609"
+    target: "ملیون"
+    reading: "milyún"
+    ipa: "milˈjun"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%DB%8C%D9%88%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "سل، زر، ملیون.", reading: "səl, zər, milyún.", ipa: "səl zər milˈjun", bases: [{ word: "سل", base: "سل", reading: "səl" }, { word: "زر", base: "زر", reading: "zər" }, { word: "ملیون", base: "ملیون", reading: "milyún" }] }
+      - { target: "زر، ملیون.", reading: "zər, milyún.", ipa: "zər milˈjun", bases: [{ word: "زر", base: "زر", reading: "zər" }, { word: "ملیون", base: "ملیون", reading: "milyún" }] }
+  - id: "ps-2690"
+    kind: "set"
+    members: [{ ref: "ps-1614" }, { ref: "ps-2600" }, { ref: "ps-2601" }, { ref: "ps-2602" }, { ref: "ps-2603" }, { ref: "ps-2604" }, { ref: "ps-2605" }, { ref: "ps-2606" }]
+  - id: "ps-2691"
+    kind: "set"
+    members: [{ ref: "ps-2607" }, { ref: "ps-2608" }, { ref: "ps-2609" }]
