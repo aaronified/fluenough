@@ -1327,9 +1327,47 @@ class DutchTest(unittest.TestCase):
                     ("verder", "ˈvɛrdər")))
 
     def test_separable_prefixes_are_stressed_on_the_prefix(self):
+        # Wiktionary: aankomen ˈaːŋkoːmə(n) (meenemen has no pronunciation
+        # there: the form is the rule's, as for aankomen).
         self.check((("uitgaan", "ˈœytxaːn"), ("opstaan", "ˈɔpstaːn"),
                     ("aankomen", "ˈaːŋkoːmən"), ("afwassen", "ˈɑfʋɑsən"),
                     ("meenemen", "ˈmeːnəmən"), ("oplossen", "ˈɔplɔsən")))
+
+    def test_tens_numbers_stress_the_first_part_with_a_secondary_on_the_tens(self):
+        # Wiktionary: eenentwintig ˈeːnənˌtʋɪntəx, vierentwintig
+        # ˈviːrənˌtʋɪntəx, vijfentwintig ˈvɛifənˌtʋɪntəx, drieëndertig
+        # ˈdriənˌdɛrtəx, zesentwintig ˈzɛsənˌtʋɪntəx, zesendertig,
+        # zevenenveertig ˈzeːvənənˌveːrtəx.
+        self.check((("eenentwintig", "ˈeːnənˌtʋɪntəx"),
+                    ("vierentwintig", "ˈviːrənˌtʋɪntəx"),
+                    ("vijfentwintig", "ˈvɛifənˌtʋɪntəx"),
+                    ("drieëndertig", "ˈdriənˌdɛrtəx"),
+                    ("zesentwintig", "ˈzɛsənˌtʋɪntəx"),
+                    ("zesendertig", "ˈzɛsənˌdɛrtəx"),
+                    ("zevenenveertig", "ˈzeːvənənˌveːrtəx"),
+                    ("negenennegentig", "ˈneːɣənənˌneːɣəntəx"),
+                    ("twintig", "ˈtʋɪntəx")))
+
+    def test_a_double_prefix_stresses_the_stem(self):
+        # Wiktionary: vergelijken vərɣəˈlɛikən, vergeten vərˈɣeːtən.
+        self.check((("vergelijken", "vərɣəˈlɛikən"),
+                    ("vergeten", "vərˈɣeːtən"), ("vergeven", "vərˈɣeːvən")))
+
+    def test_greetings_and_compound_words_of_the_table(self):
+        # Wiktionary: goedemiddag ˌɣudəˈmɪdɑx, goedendag ɣudənˈdɑx,
+        # dankjewel ˌdɑŋkjəˈʋɛl, miljoen mɪlˈjun, apotheek ɑpoːˈteːk,
+        # opnieuw ɔpˈniu, terugkomen təˈrʏxˌkoːmə(n).
+        self.check((("goedemiddag", "ˌɣudəˈmɪdɑx"),
+                    ("goedendag", "ˌɣudənˈdɑx"),
+                    ("dankjewel", "dɑŋkjəˈʋɛl"), ("miljoen", "mɪlˈjun"),
+                    ("apotheek", "ɑpoːˈteːk"), ("opnieuw", "ɔpˈniu"),
+                    ("terugkomen", "təˈrʏxˌkoːmən"),
+                    ("uitstekend", "ˈœytˌsteːkənt"),
+                    ("bibliotheek", "biblioːˈteːk")))
+
+    def test_gh_is_g_then_h_except_in_spaghetti(self):
+        self.check((("kleinigheid", "ˈklɛinəxɦɛit"),
+                    ("spaghetti", "spɑˈɣɛti")))
 
     def test_foreign_endings_are_stressed(self):
         self.check((("chauffeur", "ʃoːˈføːr"), ("toerist", "tuˈrɪst"),

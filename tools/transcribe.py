@@ -6028,7 +6028,7 @@ _NL_NUC = re.compile(
     r"oi|ai|"
     r"[aeiouyAEIOUY]")
 _NL_CONS = re.compile(
-    r"tsj|sch|ch|ng|sj|tj|th|ph|ck|qu|gh|dt|zj|([bdfgklmnprstvwz])\1|[a-z]")
+    r"tsj|sch|ch|ng|sj|tj|th|ph|ck|qu|dt|zj|([bdfgklmnprstvwz])\1|[a-z]")
 # sound by key: (as an onset, as a coda)
 _NL_PH = {
     "b": ("b", "p"), "d": ("d", "t"), "g": ("ɣ", "x"), "v": ("v", "f"),
@@ -6037,8 +6037,7 @@ _NL_PH = {
     "m": ("m", "m"), "n": ("n", "n"), "r": ("r", "r"), "w": ("ʋ", "ʋ"),
     "j": ("j", "j"), "h": ("ɦ", ""), "ng": ("ŋ", "ŋ"), "ch": ("x", "x"),
     "sch": ("sx", "s"), "sj": ("ʃ", "ʃ"), "tj": ("c", "c"),
-    "ts": ("ts", "ts"), "gh": ("ɣ", "x"),
-    "tsj": ("tʃ", "tʃ"), "gu": ("u", "u"),
+    "ts": ("ts", "ts"),     "tsj": ("tʃ", "tʃ"), "gu": ("u", "u"),
 }
 # stop or f/v and a liquid: one consonant for the length of the vowel before
 _NL_OPEN2 = {(a, b) for a in "pbtdkgfv" for b in "lr"}
@@ -6091,7 +6090,10 @@ _NL_WORDS: dict[str, str] = {
     "telefoneren": "tèlefonéren", "kantoor": "kantóór", "gitaar": "gitáár",
     "meneer": "menéér", "mevrouw": "mevróuw", "oranje": "oránje",
     "benzine": "be^nzíne", "bijvoorbeeld": "bijvóórbeeld",
-    "waarschijnlijk": "waarschíjnlijk", "akkoord": "akkóórd", "studeren": "studéren", "chauffeur": "sjofeur",
+    "waarschijnlijk": "waarschíjnlijk", "akkoord": "akkóórd", "uitstekend": "úitstèkend", "goedemiddag": "goèdemíddag",
+    "goedendag": "goèdendág", "dankjewel": "dankjewél", "spaghetti": "spa^gétti",
+    "miljoen": "miljóen", "apotheek": "a^pothéék", "opnieuw": "opniéuw",
+    "terugkomen": "terúgkòmen", "achtentachtig": "àchtentáchtig", "studeren": "studéren", "chauffeur": "sjofeur",
     "reserveren": "rèse^rvéren", "repareren": "rèparéren", "seizoen": "seizóen", "balkon": "balkón",
     "vannacht": "vannácht",
     "enorm": "enórm", "persoon": "persóón", "tevreden": "tevréden",
@@ -6235,6 +6237,8 @@ def _nl_syllables(toks: list[_NlTok]) -> list[dict]:
         cluster = toks[a + 1:b]
         cut = len(cluster)             # where the next onset begins
         bound = next((k for k, t in enumerate(cluster) if t.bound), None)
+        if bound is None and cluster and toks[b].bound:
+            bound = len(cluster)    # a bar before the vowel: all coda
         if bound is not None:
             cut = bound
         else:
@@ -6270,6 +6274,7 @@ _NL_STRESS_END = (
     (re.compile(r"(?:eur|iek|ist|teit|air|ier|ement|rij|tij|ijn)$"), 2, 1),
     (re.compile(r"(?:iseren|ieren)$"), 3, 2),
     (re.compile(r"[^e]ee$"), 2, 1),
+    (re.compile(r"theek$"), 3, 1),
 )
 
 
@@ -6280,6 +6285,8 @@ def _nl_stress(w: str, syls: list[dict]) -> int:
             return n - back
     if w.startswith("onge") and n >= 4:
         return 2
+    if re.match(r"verge.*[aeiouy]", w) and n >= 4:
+        return 2                    # vergelijken: ver+ge, then the stem
     if w not in _NL_NO_PREFIX and n >= 2:
         m = re.match(r"(be|ge|ver|ont)(?P<rest>.+)$", w)
         if m:
@@ -6333,6 +6340,14 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
         bounds = {2}                # on|ge: the n and the g are two letters
     elif re.match(r"(?:op|af)[lr]", w) and not bounds:
         bounds = {2}                # op|lossen: a short vowel, not zebra
+    tens = re.fullmatch(r"(.+en)(?:twintig|dertig|veertig|vijftig|zestig|"
+                        r"zeventig|tachtig|negentig)", w)
+    if tens and not bounds:
+        # eenentwintig: the tens word begins a part (negenen|negentig has
+        # two n), and zes-en keeps its s in the coda
+        bounds = {len(tens.group(1))}
+        if tens.group(1).endswith("zesen"):
+            bounds.add(len(tens.group(1)) - 2)
     if re.match(r"her(?=h|in|k|op|ov)|er(?=[kv])", w):
         marks.setdefault(w.index("e"), set()).add("S")   # herinneren: ɛ
     for c in w:
@@ -6345,6 +6360,11 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
                     "1" in s["nuc"].marks), None)
     secondary = next((k for k, s in enumerate(syls) if s["nuc"] and
                       "2" in s["nuc"].marks), None)
+    tens = re.fullmatch(r"(.+en)(?:twintig|dertig|veertig|vijftig|zestig|"
+                        r"zeventig|tachtig|negentig)", w)
+    if tens and secondary is None and n >= 4:
+        # eenentwintig: the first syllable, and a secondary on the tens
+        secondary = _nl_syl_at(syls, len(tens.group(1)))
     if primary is None:
         primary = _nl_stress(w, syls) if n > 1 else 0
     schwa: set[int] = set()         # -ig and -lijk, if unstressed
@@ -6360,7 +6380,10 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
         if s["nuc"] is not None:
             nuc = s["nuc"]
             stressed = n == 1 or k == primary or k == secondary
-            if nuc.start in schwa and not stressed:
+            if (nuc.key == "ie" and not s["coda"] and k + 1 < n and
+                    [t.key for t in syls[k + 1]["onset"]] == ["r"]):
+                ph += "iː"              # vieren, dieren
+            elif nuc.start in schwa and not stressed:
                 ph += "ə"
             elif isch and nuc.start == isch.start() and not stressed:
                 ph += "i"
@@ -6376,6 +6399,14 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
             ph = "ˌ" + ph
         out.append(ph)
     return "".join(out)
+
+
+def _nl_syl_at(syls: list[dict], pos: int) -> int | None:
+    """The syllable whose nucleus is the first at or after letter [pos]."""
+    for k, s in enumerate(syls):
+        if s["nuc"] is not None and s["nuc"].start >= pos:
+            return k
+    return None
 
 
 def _nl_cons(t: _NlTok, flat: list[_NlTok], onset: bool) -> str:
