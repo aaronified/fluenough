@@ -35,10 +35,12 @@ cards:
     ipa: "ˈlurus"
     pos: "adj"
     tags: ["adj", "directions"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Ini lurus.", ipa: "ˈini ˈlurus", bases: [{ word: "Ini", base: "ini" }, { word: "lurus", base: "lurus" }] }
-      - { target: "Ini tidak lurus.", ipa: "ˈini ˈtidak ˈlurus", bases: [{ word: "Ini", base: "ini" }, { word: "tidak", base: "tidak" }, { word: "lurus", base: "lurus" }] }
+      - { target: "Jalan ini lurus.", ipa: "ˈdʒalan ˈini ˈlurus", bases: [{ word: "Jalan", base: "jalan" }, { word: "ini", base: "ini" }, { word: "lurus", base: "lurus" }] }
+      - { target: "Jalan ini tidak lurus.", ipa: "ˈdʒalan ˈini ˈtidak ˈlurus", bases: [{ word: "Jalan", base: "jalan" }, { word: "ini", base: "ini" }, { word: "tidak", base: "tidak" }, { word: "lurus", base: "lurus" }] }
   - id: "id-2493"
     target: "belok"
     ipa: "ˈbelok"
@@ -127,7 +129,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Rumah itu di seberang.", ipa: "ˈrumah ˈitu di səbəˈraŋ", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "seberang", base: "seberang" }] }
-      - { target: "Ini seberang saya.", ipa: "ˈini səbəˈraŋ ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "seberang", base: "seberang" }, { word: "saya", base: "saya" }] }
+      - { target: "Toko itu di seberang jalan.", ipa: "ˈtoko ˈitu di səbəˈraŋ ˈdʒalan", bases: [{ word: "Toko", base: "toko" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "seberang", base: "seberang" }, { word: "jalan", base: "jalan" }] }
   - id: "id-2502"
     target: "lewat"
     ipa: "ˈlewat"

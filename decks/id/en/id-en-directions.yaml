@@ -49,20 +49,17 @@ cards:
           "saya": "I"
   "id-2492":
     native: "straight"
+    notes:
+      "n1": "Lurus is straight. Lurus saja, just straight, is how you tell someone to keep going straight ahead."
     examples:
-      "Ini lurus.":
-        native: "This is straight."
-        bases:
-          "Ini": "this"
-          "lurus": "straight"
-      "Ini tidak lurus.":
-        native: "This is not straight."
-        bases:
-          "Ini": "this"
-          "tidak": "not"
-          "lurus": "straight"
+      "Jalan ini lurus.":
+        native: "This road is straight."
+        bases: { "Jalan": "road", "ini": "this", "lurus": "straight" }
+      "Jalan ini tidak lurus.":
+        native: "This road is not straight."
+        bases: { "Jalan": "road", "ini": "this", "tidak": "no", "lurus": "straight" }
   "id-2493":
-    native: "to turn"
+    native: "turn"
     notes:
       "n1": "The e in belok is a full vowel, not a schwa."
     examples:
@@ -204,12 +201,9 @@ cards:
           "itu": "that"
           "di": "at; in; on"
           "seberang": "the other side"
-      "Ini seberang saya.":
-        native: "This is across from me."
-        bases:
-          "Ini": "this"
-          "seberang": "the other side"
-          "saya": "I"
+      "Toko itu di seberang jalan.":
+        native: "That shop is across the road."
+        bases: { "Toko": "shop", "itu": "that", "di": "at", "seberang": "the other side", "jalan": "road" }
   "id-2502":
     native: "through; past"
     notes:
