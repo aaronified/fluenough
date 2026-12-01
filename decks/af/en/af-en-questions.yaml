@@ -1,0 +1,180 @@
+schema: 1
+id: "af-en-questions"
+kind: "layer"
+core: "af-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Questions"
+license: "CC-BY-SA-4.0"
+description: "Question words: how, why, how much, where, when, who, which, and the words for a question and a question mark. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1300":
+    native: "how"
+    notes:
+      "n1": "Hoe is 'how'. It goes before an adjective, as in hoe groot (how big) and hoe klein (how small)."
+    examples:
+      "Hoe groot is die huis?":
+        native: "How big is the house?"
+        bases:
+          "Hoe": "how"
+          "groot": "big"
+          "is": "is"
+          "die": "the"
+          "huis": "house"
+      "Hoe klein is dit?":
+        native: "How small is it?"
+        bases:
+          "Hoe": "how"
+          "klein": "small"
+          "is": "is"
+          "dit": "it; this"
+  "af-1301":
+    native: "why"
+    notes:
+      "n1": "Hoekom is 'why'. The question starts with it, and the verb comes next, as in hoekom is jy hier (why are you here)."
+    examples:
+      "Hoekom is jy hier?":
+        native: "Why are you here?"
+        bases:
+          "Hoekom": "why"
+          "is": "is"
+          "jy": "you"
+          "hier": "here"
+      "Hoekom is dit groot?":
+        native: "Why is it big?"
+        bases:
+          "Hoekom": "why"
+          "is": "is"
+          "dit": "it; this"
+          "groot": "big"
+  "af-1302":
+    native: "how much; how many"
+    notes:
+      "n1": "Hoeveel is 'how much' or 'how many'. It is said on its own in hoeveel is dit (how much is it)."
+    examples:
+      "Hoeveel water is daar?":
+        native: "How much water is there?"
+        bases:
+          "Hoeveel": "how much"
+          "water": "water"
+          "is": "is"
+          "daar": "there"
+      "Hoeveel is dit?":
+        native: "How much is it?"
+        bases:
+          "Hoeveel": "how much"
+          "is": "is"
+          "dit": "it; this"
+  "af-1303":
+    native: "where"
+    notes:
+      "n1": "Waar is 'where'. Waar is die huis? asks where the house is."
+    examples:
+      "Waar is die huis?":
+        native: "Where is the house?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "huis": "house"
+      "Waar is jy?":
+        native: "Where are you?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "jy": "you"
+  "af-1304":
+    native: "when"
+    notes:
+      "n1": "Wanneer is 'when'. It asks about a time, as in wanneer is dit (when is it)."
+    examples:
+      "Wanneer is dit?":
+        native: "When is it?"
+        bases:
+          "Wanneer": "when"
+          "is": "is"
+          "dit": "it; this"
+      "Wanneer is jy hier?":
+        native: "When are you here?"
+        bases:
+          "Wanneer": "when"
+          "is": "is"
+          "jy": "you"
+          "hier": "here"
+  "af-1305":
+    native: "who; whom"
+    notes:
+      "n1": "Wie is 'who'. Wie is jy? means 'who are you?'."
+    examples:
+      "Wie is jy?":
+        native: "Who are you?"
+        bases:
+          "Wie": "who"
+          "is": "is"
+          "jy": "you"
+      "Wie is hy?":
+        native: "Who is he?"
+        bases:
+          "Wie": "who"
+          "is": "is"
+          "hy": "he"
+  "af-1306":
+    native: "which"
+    notes:
+      "n1": "Watter is 'which' before a noun, as in watter huis (which house)."
+    examples:
+      "Watter huis is groot?":
+        native: "Which house is big?"
+        bases:
+          "Watter": "which"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+      "Watter huis is hier?":
+        native: "Which house is here?"
+        bases:
+          "Watter": "which"
+          "huis": "house"
+          "is": "is"
+          "hier": "here"
+  "af-1307":
+    native: "question"
+    notes:
+      "n1": "Vraag is 'question'. Its plural is vrae."
+    forms: { "pl": "plural" }
+    examples:
+      "Hier is my vraag.":
+        native: "Here is my question."
+        bases:
+          "Hier": "here"
+          "is": "is"
+          "my": "my; me"
+          "vraag": "question"
+      "Die vraag is goed.":
+        native: "The question is good."
+        bases:
+          "Die": "the"
+          "vraag": "question"
+          "is": "is"
+          "goed": "good"
+  "af-1308":
+    native: "question mark"
+    notes:
+      "n1": "Vraagteken is 'question mark'. It is made of vraag (question) and teken (sign). Its plural is vraagtekens."
+    forms: { "pl": "plural" }
+    examples:
+      "Die vraagteken is hier.":
+        native: "The question mark is here."
+        bases:
+          "Die": "the"
+          "vraagteken": "question mark"
+          "is": "is"
+          "hier": "here"
+      "Hier is die vraagteken.":
+        native: "Here is the question mark."
+        bases:
+          "Hier": "here"
+          "is": "is"
+          "die": "the"
+          "vraagteken": "question mark"

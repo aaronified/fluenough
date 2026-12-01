@@ -1,0 +1,423 @@
+schema: 1
+id: "af-en-pronouns"
+kind: "layer"
+core: "af-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns"
+license: "CC-BY-SA-4.0"
+description: "Pronouns and the words for people and things: my, your, his, her, this, that, everything, everyone, someone, nothing, and the other words for 'mine', 'yours', 'his' and 'hers'. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1370":
+    native: "my; me"
+    notes:
+      "n1": "My is 'my' before a noun (my huis) and 'me' after a verb or after vir (vir my, for me)."
+    examples:
+      "Dit is my huis.":
+        native: "This is my house."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "huis": "house"
+      "Hier is my water.":
+        native: "Here is my water."
+        bases:
+          "Hier": "here"
+          "is": "is"
+          "my": "my; me"
+          "water": "water"
+  "af-1371":
+    native: "your; you"
+    notes:
+      "n1": "Jou is 'your' before a noun and 'you' after a verb or after vir. It is the everyday singular 'you'."
+    examples:
+      "Jou huis is groot.":
+        native: "Your house is big."
+        bases:
+          "Jou": "your; you"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+      "Dit is jou water.":
+        native: "This is your water."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "jou": "your; you"
+          "water": "water"
+  "af-1372":
+    native: "you (plural); your"
+    notes:
+      "n1": "Julle is 'you' for more than one person, and also 'your' for them. Jy and jou are for one person."
+    examples:
+      "Julle is hier.":
+        native: "You are here."
+        bases:
+          "Julle": "your; you (plural)"
+          "is": "is"
+          "hier": "here"
+      "Julle huis is groot.":
+        native: "Your house is big."
+        bases:
+          "Julle": "your; you (plural)"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+  "af-1373":
+    native: "you (formal); your"
+    notes:
+      "n1": "U is the formal 'you' for one person, as in u is hier. It is also 'your' before a noun, as in u huis."
+    examples:
+      "U is hier.":
+        native: "You are here."
+        bases:
+          "U": "you (formal)"
+          "is": "is"
+          "hier": "here"
+      "Dit is u huis.":
+        native: "This is your house."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "u": "you (formal)"
+          "huis": "house"
+  "af-1374":
+    native: "her"
+    notes:
+      "n1": "Haar is 'her' before a noun (haar huis) and after a verb or after vir (vir haar, for her)."
+    examples:
+      "Dit is haar huis.":
+        native: "This is her house."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "haar": "her"
+          "huis": "house"
+      "Hier is haar water.":
+        native: "Here is her water."
+        bases:
+          "Hier": "here"
+          "is": "is"
+          "haar": "her"
+          "water": "water"
+  "af-1375":
+    native: "him"
+    notes:
+      "n1": "Hom is 'him', the object form of hy (he). It comes after the verb, as in ek het hom (I have him)."
+    examples:
+      "Ek het hom.":
+        native: "I have him."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "hom": "him"
+      "Hulle het hom.":
+        native: "They have him."
+        bases:
+          "Hulle": "they; them"
+          "het": "have; has"
+          "hom": "him"
+  "af-1376":
+    native: "it; this; that"
+    notes:
+      "n1": "Dit is 'it', 'this' and 'that'. It is one word for all three: dit is goed (it is good)."
+    examples:
+      "Dit is goed.":
+        native: "It is good."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "goed": "good"
+      "Dit is klein.":
+        native: "It is small."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "klein": "small"
+  "af-1377":
+    native: "that one"
+    notes:
+      "n1": "Daardie is 'that one'. Before a noun it means 'that', as in daardie huis (that house)."
+    examples:
+      "Daardie is my huis.":
+        native: "That one is my house."
+        bases:
+          "Daardie": "that"
+          "is": "is"
+          "my": "my; me"
+          "huis": "house"
+      "Daardie is groot.":
+        native: "That one is big."
+        bases:
+          "Daardie": "that"
+          "is": "is"
+          "groot": "big"
+  "af-1378":
+    native: "this one"
+    notes:
+      "n1": "Hierdie is 'this one'. Before a noun it means 'this', as in hierdie huis (this house)."
+    examples:
+      "Hierdie is goed.":
+        native: "This one is good."
+        bases:
+          "Hierdie": "this"
+          "is": "is"
+          "goed": "good"
+      "Hierdie is my huis.":
+        native: "This one is my house."
+        bases:
+          "Hierdie": "this"
+          "is": "is"
+          "my": "my; me"
+          "huis": "house"
+  "af-1379":
+    native: "everything"
+    notes:
+      "n1": "Alles is 'everything'. It is followed by is, as in alles is goed (everything is good)."
+    examples:
+      "Alles is goed.":
+        native: "Everything is good."
+        bases:
+          "Alles": "everything"
+          "is": "is"
+          "goed": "good"
+      "Alles is hier.":
+        native: "Everything is here."
+        bases:
+          "Alles": "everything"
+          "is": "is"
+          "hier": "here"
+  "af-1380":
+    native: "everyone; all"
+    notes:
+      "n1": "Almal is 'everyone' or 'all'. Dankie almal means 'thank you all'."
+    examples:
+      "Almal is hier.":
+        native: "Everyone is here."
+        bases:
+          "Almal": "everyone"
+          "is": "is"
+          "hier": "here"
+      "Dankie almal.":
+        native: "Thank you all."
+        bases:
+          "Dankie": "thank you"
+          "almal": "everyone"
+  "af-1381":
+    native: "someone; anyone"
+    notes:
+      "n1": "Iemand is 'someone'. In a question, Is iemand hier? means 'is anyone here?'."
+    examples:
+      "Iemand is hier.":
+        native: "Someone is here."
+        bases:
+          "Iemand": "someone"
+          "is": "is"
+          "hier": "here"
+      "Is iemand hier?":
+        native: "Is anyone here?"
+        bases:
+          "Is": "is"
+          "iemand": "someone"
+          "hier": "here"
+  "af-1382":
+    native: "something"
+    notes:
+      "n1": "Iets is 'something'. It is one word, as in dit is iets goed (that is something good)."
+    examples:
+      "Iets is hier.":
+        native: "Something is here."
+        bases:
+          "Iets": "something"
+          "is": "is"
+          "hier": "here"
+      "Dit is iets goed.":
+        native: "That is something good."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "iets": "something"
+          "goed": "good"
+  "af-1383":
+    native: "nobody"
+    notes:
+      "n1": "Niemand is 'nobody'. Do not add nie: daar is niemand (there is nobody), not daar is niemand nie."
+    examples:
+      "Daar is niemand.":
+        native: "There is nobody."
+        bases:
+          "Daar": "there"
+          "is": "is"
+          "niemand": "nobody"
+      "Niemand is hier.":
+        native: "Nobody is here."
+        bases:
+          "Niemand": "nobody"
+          "is": "is"
+          "hier": "here"
+  "af-1384":
+    native: "nothing"
+    notes:
+      "n1": "Niks is 'nothing'. Like niemand, it takes no nie: daar is niks (there is nothing)."
+    examples:
+      "Dit is niks.":
+        native: "It is nothing."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "niks": "nothing"
+      "Daar is niks.":
+        native: "There is nothing."
+        bases:
+          "Daar": "there"
+          "is": "is"
+          "niks": "nothing"
+  "af-1385":
+    native: "everyone"
+    notes:
+      "n1": "Iedereen is 'everyone'. It is the everyday word, and almal is 'all' or 'everyone' too."
+    examples:
+      "Iedereen is hier.":
+        native: "Everyone is here."
+        bases:
+          "Iedereen": "everyone"
+          "is": "is"
+          "hier": "here"
+      "Dankie, iedereen.":
+        native: "Thank you, everyone."
+        bases:
+          "Dankie": "thank you"
+          "iedereen": "everyone"
+  "af-1386":
+    native: "another; the other"
+    notes:
+      "n1": "Ander is 'other' or 'another'. With die it means 'the other one', as in die ander."
+    examples:
+      "Dit is die ander.":
+        native: "It is the other one."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "die": "the"
+          "ander": "other"
+      "Dit is die ander huis.":
+        native: "That is the other house."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "die": "the"
+          "ander": "other"
+          "huis": "house"
+  "af-1387":
+    native: "a lot; very"
+    notes:
+      "n1": "Baie is 'a lot' or 'very'. Baie dankie means 'thank you very much'."
+    examples:
+      "Dankie baie.":
+        native: "Thank you very much."
+        bases:
+          "Dankie": "thank you"
+          "baie": "a lot; very"
+      "Daar is baie water.":
+        native: "There is a lot of water."
+        bases:
+          "Daar": "there"
+          "is": "is"
+          "baie": "a lot; very"
+          "water": "water"
+  "af-1388":
+    native: "much; a lot"
+    notes:
+      "n1": "Veel is 'much' or 'a lot', as in daar is veel water (there is a lot of water). Baie is the everyday word for 'very' too."
+    examples:
+      "Daar is veel water.":
+        native: "There is a lot of water."
+        bases:
+          "Daar": "there"
+          "is": "is"
+          "veel": "much; a lot"
+          "water": "water"
+      "Dit is veel.":
+        native: "That is a lot."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "veel": "much; a lot"
+  "af-1389":
+    native: "mine"
+    notes:
+      "n1": "Myne is 'mine'. It comes after is, as in die huis is myne (the house is mine)."
+    examples:
+      "Die huis is myne.":
+        native: "The house is mine."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "myne": "mine"
+      "Die water is myne.":
+        native: "The water is mine."
+        bases:
+          "Die": "the"
+          "water": "water"
+          "is": "is"
+          "myne": "mine"
+  "af-1390":
+    native: "yours"
+    notes:
+      "n1": "Joune is 'yours'. It comes after is, as in die huis is joune (the house is yours)."
+    examples:
+      "Die huis is joune.":
+        native: "The house is yours."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "joune": "yours"
+      "Die water is joune.":
+        native: "The water is yours."
+        bases:
+          "Die": "the"
+          "water": "water"
+          "is": "is"
+          "joune": "yours"
+  "af-1391":
+    native: "his"
+    notes:
+      "n1": "Syne is 'his'. It comes after is, as in die huis is syne (the house is his)."
+    examples:
+      "Die huis is syne.":
+        native: "The house is his."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "syne": "his"
+      "Die water is syne.":
+        native: "The water is his."
+        bases:
+          "Die": "the"
+          "water": "water"
+          "is": "is"
+          "syne": "his"
+  "af-1392":
+    native: "hers"
+    notes:
+      "n1": "Hare is 'hers'. It comes after is, as in die huis is hare (the house is hers)."
+    examples:
+      "Die huis is hare.":
+        native: "The house is hers."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "hare": "hers"
+      "Die water is hare.":
+        native: "The water is hers."
+        bases:
+          "Die": "the"
+          "water": "water"
+          "is": "is"
+          "hare": "hers"

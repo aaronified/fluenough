@@ -1,0 +1,102 @@
+schema: 1
+id: "af-questions"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-1300"
+    target: "hoe"
+    ipa: "ɦu"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoe groot is die huis?", ipa: "ɦu xruət əs di ɦœis", bases: [{ word: "Hoe", base: "hoe" }, { word: "groot", base: "groot" }, { word: "is", base: "is" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+      - { target: "Hoe klein is dit?", ipa: "ɦu kləin əs dət", bases: [{ word: "Hoe", base: "hoe" }, { word: "klein", base: "klein" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }] }
+  - id: "af-1301"
+    target: "hoekom"
+    ipa: "ˈɦukɔm"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoekom is jy hier?", ipa: "ˈɦukɔm əs jəi ɦir", bases: [{ word: "Hoekom", base: "hoekom" }, { word: "is", base: "is" }, { word: "jy", base: "jy" }, { word: "hier", base: "hier" }] }
+      - { target: "Hoekom is dit groot?", ipa: "ˈɦukɔm əs dət xruət", bases: [{ word: "Hoekom", base: "hoekom" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "groot", base: "groot" }] }
+  - id: "af-1302"
+    target: "hoeveel"
+    ipa: "ˈɦufiəl"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoeveel water is daar?", ipa: "ˈɦufiəl ˈvɑːtər əs dɑːr", bases: [{ word: "Hoeveel", base: "hoeveel" }, { word: "water", base: "water" }, { word: "is", base: "is" }, { word: "daar", base: "daar" }] }
+      - { target: "Hoeveel is dit?", ipa: "ˈɦufiəl əs dət", bases: [{ word: "Hoeveel", base: "hoeveel" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }] }
+  - id: "af-1303"
+    target: "waar"
+    ipa: "vɑːr"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Waar is die huis?", ipa: "vɑːr əs di ɦœis", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "is" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+      - { target: "Waar is jy?", ipa: "vɑːr əs jəi", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "is" }, { word: "jy", base: "jy" }] }
+  - id: "af-1304"
+    target: "wanneer"
+    ipa: "ˈvaniər"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wanneer is dit?", ipa: "ˈvaniər əs dət", bases: [{ word: "Wanneer", base: "wanneer" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }] }
+      - { target: "Wanneer is jy hier?", ipa: "ˈvaniər əs jəi ɦir", bases: [{ word: "Wanneer", base: "wanneer" }, { word: "is", base: "is" }, { word: "jy", base: "jy" }, { word: "hier", base: "hier" }] }
+  - id: "af-1305"
+    target: "wie"
+    ipa: "vi"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wie is jy?", ipa: "vi əs jəi", bases: [{ word: "Wie", base: "wie" }, { word: "is", base: "is" }, { word: "jy", base: "jy" }] }
+      - { target: "Wie is hy?", ipa: "vi əs ɦəi", bases: [{ word: "Wie", base: "wie" }, { word: "is", base: "is" }, { word: "hy", base: "hy" }] }
+  - id: "af-1306"
+    target: "watter"
+    ipa: "ˈvatər"
+    pos: "particle"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Watter huis is groot?", ipa: "ˈvatər ɦœis əs xruət", bases: [{ word: "Watter", base: "watter" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+      - { target: "Watter huis is hier?", ipa: "ˈvatər ɦœis əs ɦir", bases: [{ word: "Watter", base: "watter" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "hier", base: "hier" }] }
+  - id: "af-1307"
+    target: "vraag"
+    ipa: "frɑːx"
+    pos: "noun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vrae" }]
+    examples:
+      - { target: "Hier is my vraag.", ipa: "ɦir əs məi frɑːx", bases: [{ word: "Hier", base: "hier" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "vraag", base: "vraag" }] }
+      - { target: "Die vraag is goed.", ipa: "di frɑːx əs xut", bases: [{ word: "Die", base: "die" }, { word: "vraag", base: "vraag" }, { word: "is", base: "is" }, { word: "goed", base: "goed" }] }
+  - id: "af-1308"
+    target: "vraagteken"
+    ipa: "ˈfrɑːxtəkən"
+    pos: "noun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vraagtekens" }]
+    examples:
+      - { target: "Die vraagteken is hier.", ipa: "di ˈfrɑːxtəkən əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "vraagteken", base: "vraagteken" }, { word: "is", base: "is" }, { word: "hier", base: "hier" }] }
+      - { target: "Hier is die vraagteken.", ipa: "ɦir əs di ˈfrɑːxtəkən", bases: [{ word: "Hier", base: "hier" }, { word: "is", base: "is" }, { word: "die", base: "die" }, { word: "vraagteken", base: "vraagteken" }] }
