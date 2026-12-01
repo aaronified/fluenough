@@ -340,7 +340,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%AF%D9%85%20%D8%B2%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "قدم", base: "قدم", reading: "qadam" }, { word: "زدن", base: "زدن", reading: "zadan" }]
     examples:
       - { target: "قدم زدن خوب است.", reading: "qadam zadan xub ast.", ipa: "ɢæˈdæm zæˈdæn xub æst", bases: [{ word: "قدم", base: "قدم", reading: "qadam" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت قدم زدن است.", reading: "vaqt-e qadam zadan ast.", ipa: "ˈvæɢte ɢæˈdæm zæˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "قدم", base: "قدم", reading: "qadam" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -352,7 +352,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "کار کردن خوب است.", reading: "kâr kardan xub ast.", ipa: "kɒːɾ kæɾˈdæn xub æst", bases: [{ word: "کار", ref: "fa-0412" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت کار کردن است.", reading: "vaqt-e kâr kardan ast.", ipa: "ˈvæɢte kɒːɾ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کار", ref: "fa-0412" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -364,7 +364,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D8%A8%D8%AA%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "صحبت کردن خوب است.", reading: "sohbat kardan xub ast.", ipa: "sohˈbæt kæɾˈdæn xub æst", bases: [{ word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت صحبت کردن است.", reading: "vaqt-e sohbat kardan ast.", ipa: "ˈvæɢte sohˈbæt kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -388,7 +388,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%DA%AF%D8%A7%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "نگاه", base: "نگاه", reading: "negâh" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "نگاه کردن خوب است.", reading: "negâh kardan xub ast.", ipa: "neˈɡɒːh kæɾˈdæn xub æst", bases: [{ word: "نگاه", base: "نگاه", reading: "negâh" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت نگاه کردن است.", reading: "vaqt-e negâh kardan ast.", ipa: "ˈvæɢte neˈɡɒːh kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "نگاه", base: "نگاه", reading: "negâh" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -400,7 +400,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A8%D8%B1%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "صبر", base: "صبر", reading: "sabr" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "صبر کردن خوب است.", reading: "sabr kardan xub ast.", ipa: "sæbɾ kæɾˈdæn xub æst", bases: [{ word: "صبر", base: "صبر", reading: "sabr" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت صبر کردن است.", reading: "vaqt-e sabr kardan ast.", ipa: "ˈvæɢte sæbɾ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "صبر", base: "صبر", reading: "sabr" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -412,7 +412,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%88%D8%B9%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "شروع کردن خوب است.", reading: "šoru' kardan xub ast.", ipa: "ʃoˈɾuʔ kæɾˈdæn xub æst", bases: [{ word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت شروع کردن است.", reading: "vaqt-e šoru' kardan ast.", ipa: "ˈvæɢte ʃoˈɾuʔ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -424,7 +424,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%A7%D9%85%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "تمام کردن خوب است.", reading: "tamâm kardan xub ast.", ipa: "tæˈmɒːm kæɾˈdæn xub æst", bases: [{ word: "تمام", base: "تمام", reading: "tamâm" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت تمام کردن است.", reading: "vaqt-e tamâm kardan ast.", ipa: "ˈvæɢte tæˈmɒːm kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "تمام", base: "تمام", reading: "tamâm" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -436,7 +436,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%85%DA%A9%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "کمک", base: "کمک", reading: "komak" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "کمک کردن خوب است.", reading: "komak kardan xub ast.", ipa: "koˈmæk kæɾˈdæn xub æst", bases: [{ word: "کمک", base: "کمک", reading: "komak" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت کمک کردن است.", reading: "vaqt-e komak kardan ast.", ipa: "ˈvæɢte koˈmæk kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کمک", base: "کمک", reading: "komak" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -448,7 +448,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%DB%8C%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "گریه", base: "گریه", reading: "gerye" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "گریه کردن خوب است.", reading: "gerye kardan xub ast.", ipa: "ɡeɾˈje kæɾˈdæn xub æst", bases: [{ word: "گریه", base: "گریه", reading: "gerye" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت گریه کردن است.", reading: "vaqt-e gerye kardan ast.", ipa: "ˈvæɢte ɡeɾˈje kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "گریه", base: "گریه", reading: "gerye" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -460,7 +460,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2%DB%8C%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "بازی", base: "بازی", reading: "bâzi" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "بازی کردن خوب است.", reading: "bâzi kardan xub ast.", ipa: "bɒːˈzi kæɾˈdæn xub æst", bases: [{ word: "بازی", base: "بازی", reading: "bâzi" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت بازی کردن است.", reading: "vaqt-e bâzi kardan ast.", ipa: "ˈvæɢte bɒːˈzi kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "بازی", base: "بازی", reading: "bâzi" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -472,7 +472,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D8%A7%D8%AF%20%DA%AF%D8%B1%D9%81%D8%AA%D9%86" }
-    bases: "self"
+    bases: [{ word: "یاد", base: "یاد", reading: "yâd" }]
     examples:
       - { target: "یاد گرفتن خوب است.", reading: "yâd gereftan xub ast.", ipa: "jɒːd ɡeɾefˈtæn xub æst", bases: [{ word: "یاد", base: "یاد", reading: "yâd" }, { word: "گرفتن", ref: "fa-1660" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت یاد گرفتن است.", reading: "vaqt-e yâd gereftan ast.", ipa: "ˈvæɢte jɒːd ɡeɾefˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "یاد", base: "یاد", reading: "yâd" }, { word: "گرفتن", ref: "fa-1660" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -484,7 +484,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%D8%A7%D8%AF%20%D8%AF%D8%A7%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "یاد", base: "یاد", reading: "yâd" }]
     examples:
       - { target: "یاد دادن خوب است.", reading: "yâd dâdan xub ast.", ipa: "jɒːd dɒːˈdæn xub æst", bases: [{ word: "یاد", base: "یاد", reading: "yâd" }, { word: "دادن", ref: "fa-1659" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت یاد دادن است.", reading: "vaqt-e yâd dâdan ast.", ipa: "ˈvæɢte jɒːd dɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "یاد", base: "یاد", reading: "yâd" }, { word: "دادن", ref: "fa-1659" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -496,7 +496,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B1%D9%81%20%D8%B2%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "حرف", base: "حرف", reading: "harf" }, { word: "زدن", base: "زدن", reading: "zadan" }]
     examples:
       - { target: "حرف زدن خوب است.", reading: "harf zadan xub ast.", ipa: "hæɾf zæˈdæn xub æst", bases: [{ word: "حرف", base: "حرف", reading: "harf" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت حرف زدن است.", reading: "vaqt-e harf zadan ast.", ipa: "ˈvæɢte hæɾf zæˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "حرف", base: "حرف", reading: "harf" }, { word: "زدن", base: "زدن", reading: "zadan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -508,7 +508,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "جستجو", base: "جستجو", reading: "jostojo" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
       - { target: "جستجو کردن خوب است.", reading: "jostojo kardan xub ast.", ipa: "dʒostoˈdʒo kæɾˈdæn xub æst", bases: [{ word: "جستجو", base: "جستجو", reading: "jostojo" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت جستجو کردن است.", reading: "vaqt-e jostojo kardan ast.", ipa: "ˈvæɢte dʒostoˈdʒo kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "جستجو", base: "جستجو", reading: "jostojo" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
@@ -520,7 +520,7 @@ cards:
     tags: ["everyday-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%AF%D8%A7%D8%B1%20%D8%B4%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدن", base: "شدن", reading: "šodan" }]
     examples:
       - { target: "بیدار شدن خوب است.", reading: "bidâr šodan xub ast.", ipa: "biˈdɒːɾ ʃoˈdæn xub æst", bases: [{ word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
       - { target: "وقت بیدار شدن است.", reading: "vaqt-e bidâr šodan ast.", ipa: "ˈvæɢte biˈdɒːɾ ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "ast" }] }

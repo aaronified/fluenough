@@ -100,10 +100,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%A7%D9%85%20%D8%B4%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "شدن", base: "شدن", reading: "šodan" }]
     examples:
-      - { target: "وقت تمام شدن است.", reading: "vaqt-e tamâm šodan ast.", ipa: "ˈvæɢte tæˈmɒːm ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای تمام شدن خوب است.", reading: "jâ-ye tamâm šodan xub ast.", ipa: "ˈdʒɒːje tæˈmɒːm ʃoˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت تمام شدن است.", reading: "vaqt-e tamâm šodan ast.", ipa: "ˈvæɢte tæˈmɒːm ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای تمام شدن خوب است.", reading: "jâ-ye tamâm šodan xub ast.", ipa: "ˈdʒɒːje tæˈmɒːm ʃoˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2078"
     target: "شروع شدن"
     reading: "šoru' šodan"
@@ -112,10 +112,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%88%D8%B9%20%D8%B4%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "شروع", base: "شروع", reading: "šoru'" }, { word: "شدن", base: "شدن", reading: "šodan" }]
     examples:
-      - { target: "وقت شروع شدن است.", reading: "vaqt-e šoru' šodan ast.", ipa: "ˈvæɢte ʃoˈɾuʔ ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای شروع شدن خوب است.", reading: "jâ-ye šoru' šodan xub ast.", ipa: "ˈdʒɒːje ʃoˈɾuʔ ʃoˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت شروع شدن است.", reading: "vaqt-e šoru' šodan ast.", ipa: "ˈvæɢte ʃoˈɾuʔ ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شروع", base: "شروع", reading: "šoru'" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای شروع شدن خوب است.", reading: "jâ-ye šoru' šodan xub ast.", ipa: "ˈdʒɒːje ʃoˈɾuʔ ʃoˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "شروع", base: "شروع", reading: "šoru'" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2079"
     target: "باز شدن"
     reading: "bâz šodan"
@@ -124,10 +124,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2%20%D8%B4%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "شدن", base: "شدن", reading: "šodan" }]
     examples:
-      - { target: "وقت باز شدن است.", reading: "vaqt-e bâz šodan ast.", ipa: "ˈvæɢte bɒːz ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای باز شدن خوب است.", reading: "jâ-ye bâz šodan xub ast.", ipa: "ˈdʒɒːje bɒːz ʃoˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت باز شدن است.", reading: "vaqt-e bâz šodan ast.", ipa: "ˈvæɢte bɒːz ʃoˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای باز شدن خوب است.", reading: "jâ-ye bâz šodan xub ast.", ipa: "ˈdʒɒːje bɒːz ʃoˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "شدن", base: "شدن", reading: "šodan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2080"
     target: "پیدا کردن"
     reading: "peydâ kardan"
@@ -136,10 +136,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D8%AF%D8%A7%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "پیدا", base: "پیدا", reading: "peydâ" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت پیدا کردن است.", reading: "vaqt-e peydâ kardan ast.", ipa: "ˈvæɢte pejˈdɒː kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای پیدا کردن خوب است.", reading: "jâ-ye peydâ kardan xub ast.", ipa: "ˈdʒɒːje pejˈdɒː kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت پیدا کردن است.", reading: "vaqt-e peydâ kardan ast.", ipa: "ˈvæɢte pejˈdɒː kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "پیدا", base: "پیدا", reading: "peydâ" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای پیدا کردن خوب است.", reading: "jâ-ye peydâ kardan xub ast.", ipa: "ˈdʒɒːje pejˈdɒː kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "پیدا", base: "پیدا", reading: "peydâ" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2081"
     target: "گم کردن"
     reading: "gom kardan"
@@ -148,10 +148,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%85%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "گم", base: "گم", reading: "gom" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت گم کردن است.", reading: "vaqt-e gom kardan ast.", ipa: "ˈvæɢte ɡom kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای گم کردن خوب است.", reading: "jâ-ye gom kardan xub ast.", ipa: "ˈdʒɒːje ɡom kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت گم کردن است.", reading: "vaqt-e gom kardan ast.", ipa: "ˈvæɢte ɡom kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "گم", base: "گم", reading: "gom" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای گم کردن خوب است.", reading: "jâ-ye gom kardan xub ast.", ipa: "ˈdʒɒːje ɡom kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "گم", base: "گم", reading: "gom" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2082"
     target: "قبول کردن"
     reading: "qabul kardan"
@@ -160,10 +160,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A8%D9%88%D9%84%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "قبول", base: "قبول", reading: "qabul" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت قبول کردن است.", reading: "vaqt-e qabul kardan ast.", ipa: "ˈvæɢte ɢæˈbul kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای قبول کردن خوب است.", reading: "jâ-ye qabul kardan xub ast.", ipa: "ˈdʒɒːje ɢæˈbul kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت قبول کردن است.", reading: "vaqt-e qabul kardan ast.", ipa: "ˈvæɢte ɢæˈbul kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "قبول", base: "قبول", reading: "qabul" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای قبول کردن خوب است.", reading: "jâ-ye qabul kardan xub ast.", ipa: "ˈdʒɒːje ɢæˈbul kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "قبول", base: "قبول", reading: "qabul" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2083"
     target: "رد کردن"
     reading: "radd kardan"
@@ -172,10 +172,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AF%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "رد", base: "رد", reading: "radd" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت رد کردن است.", reading: "vaqt-e radd kardan ast.", ipa: "ˈvæɢte ɾædd kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای رد کردن خوب است.", reading: "jâ-ye radd kardan xub ast.", ipa: "ˈdʒɒːje ɾædd kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت رد کردن است.", reading: "vaqt-e radd kardan ast.", ipa: "ˈvæɢte ɾædd kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "رد", base: "رد", reading: "radd" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای رد کردن خوب است.", reading: "jâ-ye radd kardan xub ast.", ipa: "ˈdʒɒːje ɾædd kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "رد", base: "رد", reading: "radd" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2084"
     target: "حل کردن"
     reading: "hal kardan"
@@ -184,10 +184,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%84%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "حل", base: "حل", reading: "hal" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت حل کردن است.", reading: "vaqt-e hal kardan ast.", ipa: "ˈvæɢte hæl kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای حل کردن خوب است.", reading: "jâ-ye hal kardan xub ast.", ipa: "ˈdʒɒːje hæl kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت حل کردن است.", reading: "vaqt-e hal kardan ast.", ipa: "ˈvæɢte hæl kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "حل", base: "حل", reading: "hal" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای حل کردن خوب است.", reading: "jâ-ye hal kardan xub ast.", ipa: "ˈdʒɒːje hæl kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "حل", base: "حل", reading: "hal" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2085"
     target: "امیدوار بودن"
     reading: "ommid-vâr budan"
@@ -196,10 +196,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%20%D8%A8%D9%88%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "امیدوار", base: "امیدوار", reading: "ommid-vâr" }, { word: "بودن", base: "بودن", reading: "budan" }]
     examples:
-      - { target: "وقت امیدوار بودن است.", reading: "vaqt-e ommid-vâr budan ast.", ipa: "ˈvæɢte ommidˈvɒːɾ buˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای امیدوار بودن خوب است.", reading: "jâ-ye ommid-vâr budan xub ast.", ipa: "ˈdʒɒːje ommidˈvɒːɾ buˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت امیدوار بودن است.", reading: "vaqt-e ommid-vâr budan ast.", ipa: "ˈvæɢte ommidˈvɒːɾ buˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "امیدوار", base: "امیدوار", reading: "ommid-vâr" }, { word: "بودن", base: "بودن", reading: "budan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای امیدوار بودن خوب است.", reading: "jâ-ye ommid-vâr budan xub ast.", ipa: "ˈdʒɒːje ommidˈvɒːɾ buˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "امیدوار", base: "امیدوار", reading: "ommid-vâr" }, { word: "بودن", base: "بودن", reading: "budan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2086"
     target: "ترسیدن"
     reading: "tarsidan"
@@ -220,10 +220,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AD%D8%B3%D8%A7%D8%B3%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "احساس", base: "احساس", reading: "ehsâs" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت احساس کردن است.", reading: "vaqt-e ehsâs kardan ast.", ipa: "ˈvæɢte ehˈsɒːs kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای احساس کردن خوب است.", reading: "jâ-ye ehsâs kardan xub ast.", ipa: "ˈdʒɒːje ehˈsɒːs kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت احساس کردن است.", reading: "vaqt-e ehsâs kardan ast.", ipa: "ˈvæɢte ehˈsɒːs kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "احساس", base: "احساس", reading: "ehsâs" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای احساس کردن خوب است.", reading: "jâ-ye ehsâs kardan xub ast.", ipa: "ˈdʒɒːje ehˈsɒːs kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "احساس", base: "احساس", reading: "ehsâs" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2088"
     target: "نشان دادن"
     reading: "nešân dâdan"
@@ -232,10 +232,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B4%D8%A7%D9%86%20%D8%AF%D8%A7%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "نشان", base: "نشان", reading: "nešân" }]
     examples:
-      - { target: "وقت نشان دادن است.", reading: "vaqt-e nešân dâdan ast.", ipa: "ˈvæɢte neˈʃɒːn dɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای نشان دادن خوب است.", reading: "jâ-ye nešân dâdan xub ast.", ipa: "ˈdʒɒːje neˈʃɒːn dɒːˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت نشان دادن است.", reading: "vaqt-e nešân dâdan ast.", ipa: "ˈvæɢte neˈʃɒːn dɒːˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "نشان", base: "نشان", reading: "nešân" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای نشان دادن خوب است.", reading: "jâ-ye nešân dâdan xub ast.", ipa: "ˈdʒɒːje neˈʃɒːn dɒːˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "نشان", base: "نشان", reading: "nešân" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2089"
     target: "شکستن"
     reading: "šekastan"
@@ -268,10 +268,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%B3%D8%AA%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت درست کردن است.", reading: "vaqt-e dorost kardan ast.", ipa: "ˈvæɢte doˈɾost kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای درست کردن خوب است.", reading: "jâ-ye dorost kardan xub ast.", ipa: "ˈdʒɒːje doˈɾost kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت درست کردن است.", reading: "vaqt-e dorost kardan ast.", ipa: "ˈvæɢte doˈɾost kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای درست کردن خوب است.", reading: "jâ-ye dorost kardan xub ast.", ipa: "ˈdʒɒːje doˈɾost kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2092"
     target: "جمع کردن"
     reading: "jam' kardan"
@@ -280,10 +280,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%85%D8%B9%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "جمع", base: "جمع", reading: "jam'" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت جمع کردن است.", reading: "vaqt-e jam' kardan ast.", ipa: "ˈvæɢte dʒæmʔ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای جمع کردن خوب است.", reading: "jâ-ye jam' kardan xub ast.", ipa: "ˈdʒɒːje dʒæmʔ kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت جمع کردن است.", reading: "vaqt-e jam' kardan ast.", ipa: "ˈvæɢte dʒæmʔ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "جمع", base: "جمع", reading: "jam'" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای جمع کردن خوب است.", reading: "jâ-ye jam' kardan xub ast.", ipa: "ˈdʒɒːje dʒæmʔ kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "جمع", base: "جمع", reading: "jam'" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2093"
     target: "کشیدن"
     reading: "kašidan"
@@ -316,10 +316,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%85%D8%A7%D8%AF%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "آماده", base: "آماده", reading: "âmâde" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت آماده کردن است.", reading: "vaqt-e âmâde kardan ast.", ipa: "ˈvæɢte ɒːmɒːˈde kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای آماده کردن خوب است.", reading: "jâ-ye âmâde kardan xub ast.", ipa: "ˈdʒɒːje ɒːmɒːˈde kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت آماده کردن است.", reading: "vaqt-e âmâde kardan ast.", ipa: "ˈvæɢte ɒːmɒːˈde kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "آماده", base: "آماده", reading: "âmâde" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای آماده کردن خوب است.", reading: "jâ-ye âmâde kardan xub ast.", ipa: "ˈdʒɒːje ɒːmɒːˈde kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "آماده", base: "آماده", reading: "âmâde" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2096"
     target: "گذاشتن"
     reading: "guzâštan"
@@ -364,10 +364,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%B4%D9%81%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "کشف", base: "کشف", reading: "kašf" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت کشف کردن است.", reading: "vaqt-e kašf kardan ast.", ipa: "ˈvæɢte kæʃf kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای کشف کردن خوب است.", reading: "jâ-ye kašf kardan xub ast.", ipa: "ˈdʒɒːje kæʃf kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت کشف کردن است.", reading: "vaqt-e kašf kardan ast.", ipa: "ˈvæɢte kæʃf kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کشف", base: "کشف", reading: "kašf" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای کشف کردن خوب است.", reading: "jâ-ye kašf kardan xub ast.", ipa: "ˈdʒɒːje kæʃf kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "کشف", base: "کشف", reading: "kašf" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2100"
     target: "شکایت کردن"
     reading: "šekâyat kardan"
@@ -376,10 +376,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "شکایت", base: "شکایت", reading: "šekâyat" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت شکایت کردن است.", reading: "vaqt-e šekâyat kardan ast.", ipa: "ˈvæɢte ʃekɒːˈjæt kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای شکایت کردن خوب است.", reading: "jâ-ye šekâyat kardan xub ast.", ipa: "ˈdʒɒːje ʃekɒːˈjæt kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت شکایت کردن است.", reading: "vaqt-e šekâyat kardan ast.", ipa: "ˈvæɢte ʃekɒːˈjæt kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شکایت", base: "شکایت", reading: "šekâyat" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای شکایت کردن خوب است.", reading: "jâ-ye šekâyat kardan xub ast.", ipa: "ˈdʒɒːje ʃekɒːˈjæt kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "شکایت", base: "شکایت", reading: "šekâyat" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2101"
     target: "انتخاب کردن"
     reading: "entexâb kardan"
@@ -388,10 +388,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "انتخاب", base: "انتخاب", reading: "entexâb" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت انتخاب کردن است.", reading: "vaqt-e entexâb kardan ast.", ipa: "ˈvæɢte enteˈxɒːb kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای انتخاب کردن خوب است.", reading: "jâ-ye entexâb kardan xub ast.", ipa: "ˈdʒɒːje enteˈxɒːb kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت انتخاب کردن است.", reading: "vaqt-e entexâb kardan ast.", ipa: "ˈvæɢte enteˈxɒːb kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "انتخاب", base: "انتخاب", reading: "entexâb" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای انتخاب کردن خوب است.", reading: "jâ-ye entexâb kardan xub ast.", ipa: "ˈdʒɒːje enteˈxɒːb kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "انتخاب", base: "انتخاب", reading: "entexâb" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2102"
     target: "روشن کردن"
     reading: "rowšan kardan"
@@ -400,10 +400,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B4%D9%86%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت روشن کردن است.", reading: "vaqt-e rowšan kardan ast.", ipa: "ˈvæɢte ɾowˈʃæn kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای روشن کردن خوب است.", reading: "jâ-ye rowšan kardan xub ast.", ipa: "ˈdʒɒːje ɾowˈʃæn kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت روشن کردن است.", reading: "vaqt-e rowšan kardan ast.", ipa: "ˈvæɢte ɾowˈʃæn kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای روشن کردن خوب است.", reading: "jâ-ye rowšan kardan xub ast.", ipa: "ˈdʒɒːje ɾowˈʃæn kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2103"
     target: "خاموش کردن"
     reading: "xâmuš kardan"
@@ -412,10 +412,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%85%D9%88%D8%B4%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "خاموش", base: "خاموش", reading: "xâmuš" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت خاموش کردن است.", reading: "vaqt-e xâmuš kardan ast.", ipa: "ˈvæɢte xɒːˈmuʃ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای خاموش کردن خوب است.", reading: "jâ-ye xâmuš kardan xub ast.", ipa: "ˈdʒɒːje xɒːˈmuʃ kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت خاموش کردن است.", reading: "vaqt-e xâmuš kardan ast.", ipa: "ˈvæɢte xɒːˈmuʃ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "خاموش", base: "خاموش", reading: "xâmuš" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای خاموش کردن خوب است.", reading: "jâ-ye xâmuš kardan xub ast.", ipa: "ˈdʒɒːje xɒːˈmuʃ kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خاموش", base: "خاموش", reading: "xâmuš" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2104"
     target: "تصمیم گرفتن"
     reading: "tasmim gereftan"
@@ -424,10 +424,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B5%D9%85%DB%8C%D9%85%20%DA%AF%D8%B1%D9%81%D8%AA%D9%86" }
-    bases: "self"
+    bases: [{ word: "تصمیم", base: "تصمیم", reading: "tasmim" }]
     examples:
-      - { target: "وقت تصمیم گرفتن است.", reading: "vaqt-e tasmim gereftan ast.", ipa: "ˈvæɢte tæsˈmim ɡeɾefˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای تصمیم گرفتن خوب است.", reading: "jâ-ye tasmim gereftan xub ast.", ipa: "ˈdʒɒːje tæsˈmim ɡeɾefˈtæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت تصمیم گرفتن است.", reading: "vaqt-e tasmim gereftan ast.", ipa: "ˈvæɢte tæsˈmim ɡeɾefˈtæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "تصمیم", base: "تصمیم", reading: "tasmim" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای تصمیم گرفتن خوب است.", reading: "jâ-ye tasmim gereftan xub ast.", ipa: "ˈdʒɒːje tæsˈmim ɡeɾefˈtæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "تصمیم", base: "تصمیم", reading: "tasmim" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2105"
     target: "بالا رفتن"
     reading: "bâlâ raftan"
@@ -448,10 +448,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%87%D8%A7%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "رها", base: "رها", reading: "rahâ" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت رها کردن است.", reading: "vaqt-e rahâ kardan ast.", ipa: "ˈvæɢte ɾæˈhɒː kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای رها کردن خوب است.", reading: "jâ-ye rahâ kardan xub ast.", ipa: "ˈdʒɒːje ɾæˈhɒː kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت رها کردن است.", reading: "vaqt-e rahâ kardan ast.", ipa: "ˈvæɢte ɾæˈhɒː kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "رها", base: "رها", reading: "rahâ" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای رها کردن خوب است.", reading: "jâ-ye rahâ kardan xub ast.", ipa: "ˈdʒɒːje ɾæˈhɒː kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "رها", base: "رها", reading: "rahâ" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2107"
     target: "پاک کردن"
     reading: "pâk kardan"
@@ -460,10 +460,10 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%DA%A9%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "پاک", base: "پاک", reading: "pâk" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت پاک کردن است.", reading: "vaqt-e pâk kardan ast.", ipa: "ˈvæɢte pɒːk kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای پاک کردن خوب است.", reading: "jâ-ye pâk kardan xub ast.", ipa: "ˈdʒɒːje pɒːk kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت پاک کردن است.", reading: "vaqt-e pâk kardan ast.", ipa: "ˈvæɢte pɒːk kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "پاک", base: "پاک", reading: "pâk" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای پاک کردن خوب است.", reading: "jâ-ye pâk kardan xub ast.", ipa: "ˈdʒɒːje pɒːk kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "پاک", base: "پاک", reading: "pâk" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
   - id: "fa-2108"
     target: "تلاش کردن"
     reading: "talâš kardan"
@@ -472,7 +472,7 @@ cards:
     tags: ["more-verbs"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D8%A7%D8%B4%20%DA%A9%D8%B1%D8%AF%D9%86" }
-    bases: "self"
+    bases: [{ word: "تلاش", base: "تلاش", reading: "talâš" }, { word: "کردن", base: "کردن", reading: "kardan" }]
     examples:
-      - { target: "وقت تلاش کردن است.", reading: "vaqt-e talâš kardan ast.", ipa: "ˈvæɢte tæˈlɒːʃ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "جای تلاش کردن خوب است.", reading: "jâ-ye talâš kardan xub ast.", ipa: "ˈdʒɒːje tæˈlɒːʃ kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "وقت تلاش کردن است.", reading: "vaqt-e talâš kardan ast.", ipa: "ˈvæɢte tæˈlɒːʃ kæɾˈdæn æst", bases: [{ word: "وقت", ref: "fa-0411" }, { word: "تلاش", base: "تلاش", reading: "talâš" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جای تلاش کردن خوب است.", reading: "jâ-ye talâš kardan xub ast.", ipa: "ˈdʒɒːje tæˈlɒːʃ kæɾˈdæn xub æst", bases: [{ word: "جای", base: "جا", reading: "jâ-ye" }, { word: "تلاش", base: "تلاش", reading: "talâš" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }

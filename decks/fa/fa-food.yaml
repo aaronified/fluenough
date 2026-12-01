@@ -64,10 +64,10 @@ cards:
     tags: ["food"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D9%85%20%D9%85%D8%B1%D8%BA" }
-    bases: "self"
+    bases: [{ word: "تخم", base: "تخم", reading: "toxm-e" }]
     examples:
-      - { target: "تخم مرغ اینجا است.", reading: "toxm-e morq injâ ast.", ipa: "ˈtoxme moɾɢ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
-      - { target: "یک تخم مرغ، لطفا.", reading: "yek toxm-e morq, lotfan.", ipa: "jek ˈtoxme moɾɢ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "تخم مرغ اینجا است.", reading: "toxm-e morq injâ ast.", ipa: "ˈtoxme moɾɢ inˈdʒɒː æst", bases: [{ word: "تخم", base: "تخم", reading: "toxm-e" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک تخم مرغ، لطفا.", reading: "yek toxm-e morq, lotfan.", ipa: "jek ˈtoxme moɾɢ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "تخم", base: "تخم", reading: "toxm-e" }, { word: "لطفا", ref: "fa-0006" }] }
   - id: "fa-2285"
     target: "پنیر"
     reading: "panir"
