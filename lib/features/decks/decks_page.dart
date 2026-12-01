@@ -618,6 +618,7 @@ class _DecksPageState extends State<DecksPage> {
     }
     return VisibleListenableBuilder(
       warmUp: true,
+      label: 'decks', // ui-literal-ok: diagnostic tab name in the start marks, never shown
       listenable: Listenable.merge(<Listenable>[
         state.progress,
         state.settings,

@@ -15,6 +15,7 @@ import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/profile_avatar.dart';
 import '../../ui/widgets/report_button.dart';
+import '../../ui/widgets/visible_listenable_builder.dart';
 import '../gallery/gallery_link.dart';
 import 'appearance_page.dart';
 import 'settings_controls.dart';
@@ -44,7 +45,10 @@ class SettingsPage extends StatelessWidget {
     final state = AppScope.of(context);
     return Scaffold(
       body: SafeArea(
-        child: ListenableBuilder(
+        // Asleep while the tab is hidden: every log line and every progress
+        // change used to rebuild all of Settings behind the other tabs.
+        child: VisibleListenableBuilder(
+          label: 'settings', // ui-literal-ok: diagnostic tab name in the start marks, never shown
           listenable: Listenable.merge(<Listenable>[
             state.settings,
             state.wallpaper,

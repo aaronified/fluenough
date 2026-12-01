@@ -246,6 +246,7 @@ class AppState extends ChangeNotifier {
     this._achievementsRunner = achievementsInIsolate,
     this.deckDownloads,
     this.marks,
+    this.launchQuiet,
     BlobStore? bankStore,
     BankRunner? bankRunner,
     this._synonymLoader,
@@ -474,6 +475,7 @@ class AppState extends ChangeNotifier {
     ProgressRunner progressRunner = progressInPlace,
     AchievementRunner achievementsRunner = achievementsInPlace,
     DeckDownloads? deckDownloads,
+    Duration? launchQuiet,
     BlobStore? bankStore,
     BankRunner? bankRunner,
     SettingsNotifier? settings,
@@ -526,6 +528,7 @@ class AppState extends ChangeNotifier {
       progressRunner: progressRunner,
       achievementsRunner: achievementsRunner,
       deckDownloads: deckDownloads,
+      launchQuiet: launchQuiet,
       bankStore: bankStore,
       // A test's bank is never built unless the test says how: the real
       // build is an isolate and a long wait.
@@ -772,7 +775,41 @@ class AppState extends ChangeNotifier {
     return m == null ? Future<T>.sync(body) : m.span(what, body, extra: extra);
   }
 
+  /// How long the start is left alone before the background work that is
+  /// not needed to draw the first screens begins: the voice check of the
+  /// languages the learner does not learn, the deck update check and the
+  /// clean-up of decks no longer wanted. Null runs them at once, as tests
+  /// do. The app gives a few seconds: until then the UI isolate has its
+  /// frames, and a tab opened right after launch is not made to wait behind
+  /// platform calls, a multi-megabyte index and its notifications.
+  final Duration? launchQuiet;
+
   int _todayNumbersLogged = 0;
+
+  (Object, Object?)? _todayMemo;
+
+  /// [compute]'s value for Today's numbers, worked out once for what they
+  /// read: progress, settings, the decks, the voices, the pace and the
+  /// clock's half minute, and kept until one changes. Today rebuilds for
+  /// each of them and for every other notification, and worked the numbers
+  /// out again each time, 300 to 450 ms on a phone (device log, 0.13.1).
+  /// [variant] says whether Today is on view, as the pace is asked for then.
+  /// A result that still waits for an idle slot ([lazyFor]) is not kept.
+  T memoToday<T>(Object variant, T Function() compute) {
+    final stamp = (
+      _stampOf('*'),
+      variant,
+      _voiceChanges,
+      pacing.latest,
+      shownLanguage,
+      _status,
+    );
+    final kept = _todayMemo;
+    if (kept != null && kept.$1 == stamp) return kept.$2 as T;
+    final value = compute();
+    _todayMemo = _lazyPending.isEmpty ? (stamp, value) : null;
+    return value;
+  }
 
   /// Logs how long Today's numbers took to work out, for the first few
   /// builds only: the first ready frame's share of the start (#1699).
@@ -977,6 +1014,9 @@ class AppState extends ChangeNotifier {
   /// language that cannot be read is told in the log and stays failed, and a
   /// later call tries again.
   Future<void> ensureLoaded(String code) async {
+    // Its fonts, when the learner has them on the phone: only the fonts of
+    // the languages in use load at launch, the others when they are used.
+    unawaited(deckDownloads?.loadFontsFor(<String>[code]));
     if (!_perLanguage || _disposed) return;
     final set = deckCatalog.catalogSet;
     if (set.loadOf(code).isLoaded) return;
@@ -990,7 +1030,9 @@ class AppState extends ChangeNotifier {
     // Another language's queues stay as they were: only this unit's version
     // moved, and what is kept about this language reads it.
     _notifyKeepingStructure();
-    if (set.loadOf(code).isLoaded) unawaited(refreshVoices());
+    if (set.loadOf(code).isLoaded) {
+      unawaited(refreshVoices(tags: _voiceTagsOf(<String>{code})));
+    }
   }
 
   /// Reads the shown language's unit when it is not read yet, as after the
@@ -1625,7 +1667,7 @@ class AppState extends ChangeNotifier {
       if (progress case final DatabaseProgress p) await p.skillsSettled;
       _logKindProblems();
       notifyListeners();
-      await refreshVoices();
+      await refreshVoices(tags: _voiceScopeAfterLaunch());
     }, extra: <String, Object?>{'cause': cause});
   }
 
@@ -1769,6 +1811,16 @@ class AppState extends ChangeNotifier {
     ensureLatinKnown();
     final downloads = deckDownloads;
     if (downloads == null || _disposed) return;
+    // The launch window is left alone: the clean-up and the check for
+    // updates, whose index is megabytes read, parsed, kept and announced,
+    // wait for the quiet time and an idle slot (device log, 0.13.1: the
+    // check took 7.8 s of the UI isolate's attention while Settings opened).
+    if (launchQuiet case final quiet?) {
+      await Future<void>.delayed(quiet);
+      if (_disposed) return;
+      await _idleSlot();
+      if (_disposed) return;
+    }
     // What the Languages page left out is removed now, at this open (#907).
     await removeUnneededDecks();
     if (!settings.learningChosen || _disposed) return;
@@ -1779,6 +1831,11 @@ class AppState extends ChangeNotifier {
         'afterLaunch refreshIndex',
         () => downloads.checkForUpdates(spoken),
       );
+    }
+    // The index is known now: the fonts of the languages in use that were
+    // not known at launch load.
+    if (!_disposed) {
+      unawaited(downloads.loadFontsFor(<String>{...learningCodes, ...spoken}));
     }
   }
 
@@ -2158,8 +2215,52 @@ class AppState extends ChangeNotifier {
     // seconds, and until it answers speaking waits, not the app. Started
     // before the voices are asked, so that neither waits for the other.
     unawaited(_checkSpeechQuietly());
-    await refreshVoices();
+    if (launchQuiet == null) {
+      await refreshVoices();
+    } else {
+      unawaited(_checkVoicesAtLaunch());
+    }
   }
+
+  /// The voice check at launch when the start is left alone ([launchQuiet]):
+  /// the languages the learner learns and speaks first, a handful of
+  /// platform calls, and every other language after the quiet time and an
+  /// idle slot. Asking all of them at once took 3.5 s of the UI isolate's
+  /// attention in the launch window (device log, 0.13.1). Never throws.
+  Future<void> _checkVoicesAtLaunch() async {
+    try {
+      final mine = <String>{
+        ...learningCodes,
+        ...settings.spokenLanguages,
+        ?shownLanguage,
+      };
+      await refreshVoices(tags: _voiceTagsOf(mine));
+      await Future<void>.delayed(launchQuiet!);
+      if (_disposed) return;
+      await _idleSlot();
+      if (_disposed) return;
+      final all = <String>{for (final l in voiceLanguages) l.ttsTag};
+      await refreshVoices(tags: all.difference(_voices.keys.toSet()));
+    } on Object catch (e, stack) {
+      log.warning(describeError('Voice check at launch failed', e, stack));
+    }
+  }
+
+  /// The voice tags of the languages with [codes].
+  Set<String> _voiceTagsOf(Set<String> codes) => <String>{
+    for (final l in voiceLanguages)
+      if (codes.contains(l.code)) l.ttsTag,
+  };
+
+  /// Which voices a reload of the decks asks about again: every one when the
+  /// start is not left alone, else those asked before and the languages
+  /// learned, so that a reload in the launch window does not ask them all.
+  Set<String>? _voiceScopeAfterLaunch() => launchQuiet == null
+      ? null
+      : <String>{
+          ..._voices.keys,
+          ..._voiceTagsOf(<String>{...learningCodes, ?shownLanguage}),
+        };
 
   Future<void> _checkSpeechQuietly() async {
     try {
@@ -2564,21 +2665,25 @@ class AppState extends ChangeNotifier {
 
   /// Asks the engine about every catalog language again, for when the
   /// learner has been off to install a voice.
-  Future<void> refreshVoices() async {
+  ///
+  /// With [tags], only those voices: the others keep their last answer.
+  Future<void> refreshVoices({Set<String>? tags}) async {
     // Every language is asked at once, and this notifies once, when the
     // last has answered (#857).
-    final tags = <String>{for (final l in voiceLanguages) l.ttsTag};
+    final all = <String>{for (final l in voiceLanguages) l.ttsTag};
+    final asked = tags == null ? all : all.intersection(tags);
+    if (asked.isEmpty && tags != null) return;
     final answers = await _span(
       'refreshVoices',
       () => Future.wait(<Future<bool>>[
-        for (final tag in tags) _voiceAvailable(tag),
+        for (final tag in asked) _voiceAvailable(tag),
       ]),
-      extra: <String, Object?>{'tags': tags.length},
+      extra: <String, Object?>{'tags': asked.length},
     );
     // A language read after the first screens asks without being waited for.
     if (_disposed) return;
     final before = _queueInputs();
-    for (final (index, tag) in tags.indexed) {
+    for (final (index, tag) in asked.indexed) {
       _voices[tag] = answers[index];
     }
     // The answers move the queues only if the counts see a difference: a

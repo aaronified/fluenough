@@ -56,6 +56,7 @@ class StatsPage extends StatelessWidget {
     final actions = LeechActions.of(state.progress);
     return VisibleListenableBuilder(
       warmUp: true,
+      label: 'stats', // ui-literal-ok: diagnostic tab name in the start marks, never shown
       listenable: Listenable.merge(<Listenable>[
         state.progress,
         actions,

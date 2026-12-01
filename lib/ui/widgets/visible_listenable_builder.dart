@@ -1,4 +1,13 @@
+import 'dart:async';
+
 import 'package:flutter/widgets.dart';
+
+/// What [VisibleListenableBuilder.onSlowBuild] is told.
+typedef SlowBuildCallback = void Function(
+  String label,
+  int ms, {
+  required bool warm,
+});
 
 /// A [ListenableBuilder] that sleeps while its tab is hidden.
 ///
@@ -21,7 +30,34 @@ class VisibleListenableBuilder extends StatefulWidget {
     required this.builder,
     this.child,
     this.warmUp = false,
+    this.label,
   });
+
+  /// How long after a tab asks to be warmed the first background build
+  /// waits. The app sets a few seconds, so that the tabs are not built in the
+  /// launch window, where a build of 2 to 3 s on a phone starves the font
+  /// reads and a tab the learner opens meanwhile (device log, 0.13.1). Zero
+  /// builds them right after the first frame, as tests expect.
+  static Duration warmUpDelay = Duration.zero;
+
+  /// Told when a build here took [slowBuild] or longer, with the tab's
+  /// [label] and whether it was a background build: the start's marks use
+  /// it to name what held the UI isolate.
+  static SlowBuildCallback? onSlowBuild;
+
+  /// Forgets that the warm-up delay has passed and clears [warmUpDelay], for
+  /// a test that sets it.
+  @visibleForTesting
+  static void resetWarmUp() {
+    warmUpDelay = Duration.zero;
+    _VisibleListenableBuilderState._reset();
+  }
+
+  /// The build time reported to [onSlowBuild].
+  static const Duration slowBuild = Duration(milliseconds: 100);
+
+  /// What [onSlowBuild] names this builder as.
+  final String? label;
 
   /// Whether a tab that starts hidden is built in the background, one per
   /// frame, after the first frame, rather than only when first shown.
@@ -46,10 +82,26 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
   static final List<_VisibleListenableBuilderState> _warmQueue =
       <_VisibleListenableBuilderState>[];
   static bool _warmScheduled = false;
+  static bool _warmDelayed = false;
+
+  static void _reset() {
+    _warmDelayed = false;
+    _warmScheduled = false;
+    _warmQueue.clear();
+  }
 
   static void _pumpWarmQueue() {
     if (_warmScheduled || _warmQueue.isEmpty) return;
     _warmScheduled = true;
+    final delay = VisibleListenableBuilder.warmUpDelay;
+    if (delay > Duration.zero && !_warmDelayed) {
+      Timer(delay, () {
+        _warmDelayed = true;
+        _warmScheduled = false;
+        _pumpWarmQueue();
+      });
+      return;
+    }
     final binding = WidgetsBinding.instance;
     binding.addPostFrameCallback((_) {
       _warmScheduled = false;
@@ -123,10 +175,20 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
     if (!_visible && !(_warming && _built == null)) {
       return _built ?? const SizedBox.shrink();
     }
+    final warm = !_visible;
     _warming = false;
     if (_stale || _built == null) {
       _stale = false;
+      final watch = Stopwatch()..start();
       _built = widget.builder(context, widget.child);
+      final took = watch.elapsed;
+      if (took >= VisibleListenableBuilder.slowBuild) {
+        VisibleListenableBuilder.onSlowBuild?.call(
+          widget.label ?? 'tab',
+          took.inMilliseconds,
+          warm: warm,
+        );
+      }
     }
     return _built!;
   }

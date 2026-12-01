@@ -243,6 +243,7 @@ class DeckDownloads extends ChangeNotifier {
     this.hasher,
     this.deferFonts = false,
     this.otherFontsDelay,
+    this.fontsOnDemand = false,
     this.parseOffUi = false,
   }) : fonts = scriptFonts ?? ScriptFonts(),
        images = images ?? MediaImageCache();
@@ -327,6 +328,16 @@ class DeckDownloads extends ChangeNotifier {
   /// come first, the others (the language picker's scripts) after this
   /// wait. Null loads the rest at once after the first.
   final Duration? otherFontsDelay;
+
+  /// With [deferFonts], whether only the content fonts and those of the
+  /// languages in use load at launch, and every other font when its language
+  /// is used ([loadFontsFor]), never in a pass of its own (the app says so).
+  /// A Telugu learner's phone no longer reads and registers the Toki Pona
+  /// font, 580 KB, in the launch window (device log, 0.13.1: 3.6 s). Without
+  /// the index the first pass is the content fonts only; the learner's
+  /// follow when the index is known. False loads the rest after
+  /// [otherFontsDelay], as before (tests).
+  final bool fontsOnDemand;
 
   /// The codes of the languages the learner learns, to load their fonts
   /// first. Set by `AppState`; null loads every font in one pass.
@@ -768,16 +779,24 @@ class DeckDownloads extends ChangeNotifier {
   Future<void> loadFontsInBackground() async {
     if (!deferFonts || _disposed) return;
     try {
-      await _span(
-        'fonts: learner and content',
-        () => _loadFonts(onlyScripts: _firstFontScripts()),
+      final first = _firstFontScripts();
+      await _serialFonts(
+        () => _span(
+          'fonts: learner and content',
+          () => _loadFonts(onlyScripts: first),
+          extra: <String, Object?>{
+            'scripts': first?.length ?? 'all',
+            'indexKnown': _index != null,
+          },
+        ),
       );
+      if (fontsOnDemand) return;
       final delay = otherFontsDelay;
       if (delay != null) {
         await Future<void>.delayed(delay);
         if (_disposed) return;
       }
-      await _span('fonts: the others', _loadFonts);
+      await _serialFonts(() => _span('fonts: the others', _loadFonts));
     } on Object catch (e, st) {
       _log?.error(
         describeError('Deck downloads: loading fonts in background', e, st),
@@ -791,13 +810,56 @@ class DeckDownloads extends ChangeNotifier {
   Set<String>? _firstFontScripts() {
     final index = _index;
     final learning = learningLanguages;
-    if (index == null || learning == null) return null;
-    return <String>{
-      ...contentFontScripts,
-      for (final code in learning())
-        for (final font in index.language(code)?.fonts ?? const <IndexFont>[])
-          font.script,
-    };
+    if (index == null || learning == null) {
+      return fontsOnDemand ? contentFontScripts.toSet() : null;
+    }
+    return _scriptsOf(index, learning());
+  }
+
+  Set<String> _scriptsOf(DeckIndex index, Iterable<String> languages) =>
+      <String>{
+        ...contentFontScripts,
+        for (final code in languages)
+          for (final font in index.language(code)?.fonts ?? const <IndexFont>[])
+            font.script,
+      };
+
+  Future<void> _fontsChain = Future<void>.value();
+
+  /// Runs [job] after the font loads before it: two passes never register a
+  /// font twice.
+  Future<void> _serialFonts(Future<void> Function() job) {
+    final next = _fontsChain.then((_) => job());
+    _fontsChain = next.then((_) {}, onError: (Object _) {});
+    return next;
+  }
+
+  /// Loads the fonts on the phone of [languages], when they are not loaded
+  /// yet: what a language needs once it is in use (it was selected, or the
+  /// index became known). Does nothing without [fontsOnDemand] or the index,
+  /// or when they are all loaded. Never throws.
+  Future<void> loadFontsFor(Iterable<String> languages) async {
+    if (!deferFonts || !fontsOnDemand || _disposed) return;
+    try {
+      final index = _index;
+      if (index == null) return;
+      final scripts = _scriptsOf(index, languages);
+      final waiting = _fontsOnPhone.values.any(
+        (font) =>
+            scripts.contains(font.script) &&
+            !fonts.isLoaded(font) &&
+            (usesFont == null || usesFont!(font.script)),
+      );
+      if (!waiting) return;
+      await _serialFonts(
+        () => _span(
+          'fonts: for ${languages.join(', ')}',
+          () => _loadFonts(onlyScripts: scripts),
+        ),
+      );
+    } on Object catch (e, st) {
+      _log?.error(describeError('Deck downloads: loading fonts of', e, st));
+    }
   }
 
   /// Loads the fonts on the phone that are not loaded yet, so that text in
