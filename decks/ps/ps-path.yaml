@@ -87,7 +87,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Pashto on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Pashto on the theme talking about yourself" } }
-  - planned: { id: "ps-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["ps-everyday-verbs", "*"]
+    words: 19
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Pashto on the theme everyday verbs" } }
     reading_passages:

@@ -1,0 +1,220 @@
+# Unit of the Pashto A1 path (ps-everyday-verbs): everyday verbs, each as its infinitive. Sources read: en.wiktionary.org entries of each verb.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-1800"
+    target: "کول"
+    reading: "kawə́l"
+    ipa: "kaˈwəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه مرسته کوم.", reading: "zə mrásta kom.", ipa: "zə ˈmrasta kom", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "مرسته", base: "مرسته", reading: "mrásta" }, { word: "کوم", base: "کوم", reading: "kom" }] }
+      - { target: "زه تل مرسته کوم.", reading: "zə tal mrásta kom.", ipa: "zə tal ˈmrasta kom", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "تل", base: "تل", reading: "tal" }, { word: "مرسته", base: "مرسته", reading: "mrásta" }, { word: "کوم", base: "کوم", reading: "kom" }] }
+  - id: "ps-1801"
+    target: "لیدل"
+    reading: "lidə́l"
+    ipa: "liˈdəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%DB%8C%D8%AF%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه کور وینم.", reading: "zə kor winə́m.", ipa: "zə kor wiˈnəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "کور", base: "کور", reading: "kor" }, { word: "وینم", base: "لیدل", reading: "winə́m" }] }
+      - { target: "زه ماشوم وینم.", reading: "zə māšúm winə́m.", ipa: "zə mɑˈʃum wiˈnəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "وینم", base: "لیدل", reading: "winə́m" }] }
+  - id: "ps-1802"
+    target: "تلل"
+    reading: "tləl"
+    ipa: "tləl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه اوس ځم.", reading: "zə os źə́m.", ipa: "zə os dzəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "اوس", base: "اوس", reading: "os" }, { word: "ځم", base: "تلل", reading: "źə́m" }] }
+      - { target: "زه سبا ځم.", reading: "zə sabā́ źə́m.", ipa: "zə saˈbɑ dzəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "سبا", base: "سبا", reading: "sabā́" }, { word: "ځم", base: "تلل", reading: "źə́m" }] }
+  - id: "ps-1803"
+    target: "راتلل"
+    reading: "rātlə́l"
+    ipa: "rɑˈtləl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%AA%D9%84%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه اوس راځم.", reading: "zə os rāźə́m.", ipa: "zə os rɑˈdzəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "اوس", base: "اوس", reading: "os" }, { word: "راځم", base: "راتلل", reading: "rāźə́m" }] }
+      - { target: "زه سبا راځم.", reading: "zə sabā́ rāźə́m.", ipa: "zə saˈbɑ rɑˈdzəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "سبا", base: "سبا", reading: "sabā́" }, { word: "راځم", base: "راتلل", reading: "rāźə́m" }] }
+  - id: "ps-1804"
+    target: "لرل"
+    reading: "larə́l"
+    ipa: "laˈrəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%B1%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه کور لرم.", reading: "zə kor larə́m.", ipa: "zə kor laˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "کور", base: "کور", reading: "kor" }, { word: "لرم", base: "لرل", reading: "larə́m" }] }
+      - { target: "زه ملګری لرم.", reading: "zə məlgəray larə́m.", ipa: "zə məlɡəraj laˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ملګری", base: "ملګری", reading: "məlgəray" }, { word: "لرم", base: "لرل", reading: "larə́m" }] }
+  - id: "ps-1805"
+    target: "خوړل"
+    reading: "xwaṛə́l"
+    ipa: "xwaˈɽəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%DA%93%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه ډوډۍ خورم.", reading: "zə ḍoḍə́y xwarə́m.", ipa: "zə ɖoˈɖəj xwaˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ډوډۍ", base: "ډوډۍ", reading: "ḍoḍə́y" }, { word: "خورم", base: "خوړل", reading: "xwarə́m" }] }
+      - { target: "زه تل ډوډۍ خورم.", reading: "zə tal ḍoḍə́y xwarə́m.", ipa: "zə tal ɖoˈɖəj xwaˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "تل", base: "تل", reading: "tal" }, { word: "ډوډۍ", base: "ډوډۍ", reading: "ḍoḍə́y" }, { word: "خورم", base: "خوړل", reading: "xwarə́m" }] }
+  - id: "ps-1806"
+    target: "پلورل"
+    reading: "plorəl"
+    ipa: "plorəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%84%D9%88%D8%B1%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه چای پلورم.", reading: "zə čāy plorə́m.", ipa: "zə tʃɑj ploˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "پلورم", base: "پلورل", reading: "plorə́m" }] }
+      - { target: "زه کور پلورم.", reading: "zə kor plorə́m.", ipa: "zə kor ploˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "کور", base: "کور", reading: "kor" }, { word: "پلورم", base: "پلورل", reading: "plorə́m" }] }
+  - id: "ps-1807"
+    target: "موندل"
+    reading: "mundə́l"
+    ipa: "munˈdəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%86%D8%AF%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه کور مومم.", reading: "zə kor mumə́m.", ipa: "zə kor muˈməm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "کور", base: "کور", reading: "kor" }, { word: "مومم", base: "موندل", reading: "mumə́m" }] }
+      - { target: "زه ملګری مومم.", reading: "zə məlgəray mumə́m.", ipa: "zə məlɡəraj muˈməm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ملګری", base: "ملګری", reading: "məlgəray" }, { word: "مومم", base: "موندل", reading: "mumə́m" }] }
+  - id: "ps-1808"
+    target: "بلل"
+    reading: "balə́l"
+    ipa: "baˈləl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%84%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه ملګری بولم.", reading: "zə məlgəray bolə́m.", ipa: "zə məlɡəraj boˈləm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ملګری", base: "ملګری", reading: "məlgəray" }, { word: "بولم", base: "بلل", reading: "bolə́m" }] }
+      - { target: "زه مېلمه بولم.", reading: "zə melmá bolə́m.", ipa: "zə melˈma boˈləm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "مېلمه", base: "مېلمه", reading: "melmá" }, { word: "بولم", base: "بلل", reading: "bolə́m" }] }
+  - id: "ps-1809"
+    target: "کتل"
+    reading: "katə́l"
+    ipa: "kaˈtəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه کور ګورم.", reading: "zə kor gorə́m.", ipa: "zə kor ɡoˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "کور", base: "کور", reading: "kor" }, { word: "ګورم", base: "کتل", reading: "gorə́m" }] }
+      - { target: "زه ماشوم ګورم.", reading: "zə māšúm gorə́m.", ipa: "zə mɑˈʃum ɡoˈrəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "ګورم", base: "کتل", reading: "gorə́m" }] }
+  - id: "ps-1810"
+    target: "اخیستل"
+    reading: "axistə́l"
+    ipa: "axisˈtəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%DB%8C%D8%B3%D8%AA%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه ډوډۍ اخلم.", reading: "zə ḍoḍə́y axlə́m.", ipa: "zə ɖoˈɖəj aˈxləm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ډوډۍ", base: "ډوډۍ", reading: "ḍoḍə́y" }, { word: "اخلم", base: "اخیستل", reading: "axlə́m" }] }
+      - { target: "زه چای اخلم.", reading: "zə čāy axlə́m.", ipa: "zə tʃɑj aˈxləm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "اخلم", base: "اخیستل", reading: "axlə́m" }] }
+  - id: "ps-1811"
+    target: "غوښتل"
+    reading: "ġox̌tə́l"
+    ipa: "ɣoʂˈtəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%88%DA%9A%D8%AA%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه چای غواړم.", reading: "zə čāy ġwā́ṛəm.", ipa: "zə tʃɑj ˈɣwɑɽəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "غواړم", base: "غوښتل", reading: "ġwā́ṛəm" }] }
+      - { target: "زه اوبه غواړم.", reading: "zə óbə ġwā́ṛəm.", ipa: "zə ˈobə ˈɣwɑɽəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "اوبه", base: "اوبه", reading: "óbə" }, { word: "غواړم", base: "غوښتل", reading: "ġwā́ṛəm" }] }
+  - id: "ps-1812"
+    target: "پخول"
+    reading: "paxawə́l"
+    ipa: "paxaˈwəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%AE%D9%88%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه ډوډۍ پخوم.", reading: "zə ḍoḍə́y paxawə́m.", ipa: "zə ɖoˈɖəj paxaˈwəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ډوډۍ", base: "ډوډۍ", reading: "ḍoḍə́y" }, { word: "پخوم", base: "پخول", reading: "paxawə́m" }] }
+      - { target: "مور ډوډۍ پخوي.", reading: "mor ḍoḍə́y pəxwí.", ipa: "mor ɖoˈɖəj pəˈxwi", bases: [{ word: "مور", base: "مور", reading: "mor" }, { word: "ډوډۍ", base: "ډوډۍ", reading: "ḍoḍə́y" }, { word: "پخوي", base: "پخول", reading: "pəxwí" }] }
+  - id: "ps-1813"
+    target: "پوهېدل"
+    reading: "pohedəl"
+    ipa: "pohedəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%DB%90%D8%AF%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه پوهېږم.", reading: "zə pohéǵəm.", ipa: "zə poˈheʐəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "پوهېږم", base: "پوهېدل", reading: "pohéǵəm" }] }
+      - { target: "زه نه پوهېږم.", reading: "zə nə pohéǵəm.", ipa: "zə nə poˈheʐəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "نه", base: "نه", reading: "nə" }, { word: "پوهېږم", base: "پوهېدل", reading: "pohéǵəm" }] }
+  - id: "ps-1814"
+    target: "لوستل"
+    reading: "lwəstəl"
+    ipa: "lwəstəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%B3%D8%AA%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه پښتو لولم.", reading: "zə pəx̌tó lolə́m.", ipa: "zə pəʂˈto loˈləm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "پښتو", base: "پښتو", reading: "pəx̌tó" }, { word: "لولم", base: "لوستل", reading: "lolə́m" }] }
+      - { target: "زه انګلیسي لولم.", reading: "zə inglisí lolə́m.", ipa: "zə iŋɡliˈsi loˈləm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "انګلیسي", base: "انګلیسي", reading: "inglisí" }, { word: "لولم", base: "لوستل", reading: "lolə́m" }] }
+  - id: "ps-1815"
+    target: "راوړل"
+    reading: "rāwṛə́l"
+    ipa: "rɑwˈɽəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%88%DA%93%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه چای راوړم.", reading: "zə čāy rāwṛə́m.", ipa: "zə tʃɑj rɑwˈɽəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "راوړم", base: "راوړل", reading: "rāwṛə́m" }] }
+      - { target: "زه اوبه راوړم.", reading: "zə óbə rāwṛə́m.", ipa: "zə ˈobə rɑwˈɽəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "اوبه", base: "اوبه", reading: "óbə" }, { word: "راوړم", base: "راوړل", reading: "rāwṛə́m" }] }
+  - id: "ps-1816"
+    target: "اچول"
+    reading: "ačawə́l"
+    ipa: "atʃaˈwəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%DA%86%D9%88%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه اوبه اچوم.", reading: "zə óbə ačawə́m.", ipa: "zə ˈobə atʃaˈwəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "اوبه", base: "اوبه", reading: "óbə" }, { word: "اچوم", base: "اچول", reading: "ačawə́m" }] }
+      - { target: "زه چای اچوم.", reading: "zə čāy ačawə́m.", ipa: "zə tʃɑj atʃaˈwəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "اچوم", base: "اچول", reading: "ačawə́m" }] }
+  - id: "ps-1817"
+    target: "اورول"
+    reading: "awrawə́l"
+    ipa: "awraˈwəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%D9%88%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه پښتو اوروم.", reading: "zə pəx̌tó awrawə́m.", ipa: "zə pəʂˈto awraˈwəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "پښتو", base: "پښتو", reading: "pəx̌tó" }, { word: "اوروم", base: "اورول", reading: "awrawə́m" }] }
+      - { target: "زه ماشوم اوروم.", reading: "zə māšúm awrawə́m.", ipa: "zə mɑˈʃum awraˈwəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "اوروم", base: "اورول", reading: "awrawə́m" }] }
+  - id: "ps-1818"
+    target: "کېدل"
+    reading: "kedə́l"
+    ipa: "keˈdəl"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%DB%90%D8%AF%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "زه روغ کېږم.", reading: "zə roġ keǵə́m.", ipa: "zə roɣ keˈʐəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "روغ", base: "روغ", reading: "roġ" }, { word: "کېږم", base: "کېدل", reading: "keǵə́m" }] }
+      - { target: "زه ښه کېږم.", reading: "zə x̌ə keǵə́m.", ipa: "zə ʂə keˈʐəm", bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "کېږم", base: "کېدل", reading: "keǵə́m" }] }
