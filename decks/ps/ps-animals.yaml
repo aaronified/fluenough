@@ -1,0 +1,335 @@
+# Pashto A1 word unit ps-animals. Sources read: en.wiktionary.org entry of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-animals"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-3700"
+    target: "سپی"
+    reading: "spay"
+    ipa: "spaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا سپی دی.", reading: "dā spay day.", ipa: "dɑ spaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "سپی", base: "سپی", reading: "spay" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "سپی دلته دی.", reading: "spay də́lta day.", ipa: "spaj ˈdəlta daj", bases: [{ word: "سپی", base: "سپی", reading: "spay" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3701"
+    target: "پشۍ"
+    reading: "pəšə́y"
+    ipa: "pəˈʃəj"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B4%DB%8D" }]
+    bases: "self"
+    examples:
+      - { target: "دا پشۍ ده.", reading: "dā pəšə́y da.", ipa: "dɑ pəˈʃəj da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "پشۍ", base: "پشۍ", reading: "pəšə́y" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "زما پشۍ ښه ده.", reading: "zmā pəšə́y x̌ə da.", ipa: "zmɑ pəˈʃəj ʂə da", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "پشۍ", base: "پشۍ", reading: "pəšə́y" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3702"
+    target: "اس"
+    reading: "as"
+    ipa: "as"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "دا اس دی.", reading: "dā as day.", ipa: "dɑ as daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "اس", base: "اس", reading: "as" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "اس دلته دی.", reading: "as də́lta day.", ipa: "as ˈdəlta daj", bases: [{ word: "اس", base: "اس", reading: "as" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3703"
+    target: "اوښ"
+    reading: "ux̌"
+    ipa: "uʂ"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%DA%9A" }]
+    bases: "self"
+    examples:
+      - { target: "دا اوښ دی.", reading: "dā ux̌ day.", ipa: "dɑ uʂ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "اوښ", base: "اوښ", reading: "ux̌" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما اوښ ښه دی.", reading: "zmā ux̌ x̌ə day.", ipa: "zmɑ uʂ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "اوښ", base: "اوښ", reading: "ux̌" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3704"
+    target: "غوا"
+    reading: "ġwā"
+    ipa: "ɣwɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "دا غوا ده.", reading: "dā ġwā da.", ipa: "dɑ ɣwɑ da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "غوا", base: "غوا", reading: "ġwā" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "غوا دلته ده.", reading: "ġwā də́lta da.", ipa: "ɣwɑ ˈdəlta da", bases: [{ word: "غوا", base: "غوا", reading: "ġwā" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3705"
+    target: "غويی"
+    reading: "ġwayáy"
+    ipa: "ɣwaˈjaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D9%8A%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا غويی دی.", reading: "dā ġwayáy day.", ipa: "dɑ ɣwaˈjaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "غويی", base: "غويی", reading: "ġwayáy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما غويی ښه دی.", reading: "zmā ġwayáy x̌ə day.", ipa: "zmɑ ɣwaˈjaj ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "غويی", base: "غويی", reading: "ġwayáy" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3706"
+    target: "پسه"
+    reading: "psə"
+    ipa: "psə"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B3%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا پسه دی.", reading: "dā psə day.", ipa: "dɑ psə daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "پسه", base: "پسه", reading: "psə" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "پسه دلته دی.", reading: "psə də́lta day.", ipa: "psə ˈdəlta daj", bases: [{ word: "پسه", base: "پسه", reading: "psə" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3707"
+    target: "مرغه"
+    reading: "mərġə́"
+    ipa: "mərˈɣə"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%BA%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا مرغه دی.", reading: "dā mərġə́ day.", ipa: "dɑ mərˈɣə daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "مرغه", base: "مرغه", reading: "mərġə́" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما مرغه ښه دی.", reading: "zmā mərġə́ x̌ə day.", ipa: "zmɑ mərˈɣə ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "مرغه", base: "مرغه", reading: "mərġə́" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3708"
+    target: "موږک"
+    reading: "múǵək"
+    ipa: "ˈmuʐək"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%DA%96%DA%A9" }]
+    bases: "self"
+    examples:
+      - { target: "دا موږک دی.", reading: "dā múǵək day.", ipa: "dɑ ˈmuʐək daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "موږک", base: "موږک", reading: "múǵək" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "موږک دلته دی.", reading: "múǵək də́lta day.", ipa: "ˈmuʐək ˈdəlta daj", bases: [{ word: "موږک", base: "موږک", reading: "múǵək" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3709"
+    target: "شغال"
+    reading: "šaġā́l"
+    ipa: "ʃaˈɣɑl"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%BA%D8%A7%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "دا شغال دی.", reading: "dā šaġā́l day.", ipa: "dɑ ʃaˈɣɑl daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "شغال", base: "شغال", reading: "šaġā́l" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما شغال ښه دی.", reading: "zmā šaġā́l x̌ə day.", ipa: "zmɑ ʃaˈɣɑl ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "شغال", base: "شغال", reading: "šaġā́l" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3710"
+    target: "هوسی"
+    reading: "husáy"
+    ipa: "huˈsaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%88%D8%B3%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا هوسی دی.", reading: "dā husáy day.", ipa: "dɑ huˈsaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "هوسی", base: "هوسی", reading: "husáy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "هوسی دلته دی.", reading: "husáy də́lta day.", ipa: "huˈsaj ˈdəlta daj", bases: [{ word: "هوسی", base: "هوسی", reading: "husáy" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3711"
+    target: "پیل"
+    reading: "pil"
+    ipa: "pil"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "دا پیل دی.", reading: "dā pil day.", ipa: "dɑ pil daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "پیل", base: "پیل", reading: "pil" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما پیل ښه دی.", reading: "zmā pil x̌ə day.", ipa: "zmɑ pil ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "پیل", base: "پیل", reading: "pil" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3712"
+    target: "زمری"
+    reading: "zmaráy"
+    ipa: "zmaˈraj"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%B1%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا زمری دی.", reading: "dā zmaráy day.", ipa: "dɑ zmaˈraj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "زمری", base: "زمری", reading: "zmaráy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زمری دلته دی.", reading: "zmaráy də́lta day.", ipa: "zmaˈraj ˈdəlta daj", bases: [{ word: "زمری", base: "زمری", reading: "zmaráy" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3713"
+    target: "لېوۀ"
+    reading: "lewə́"
+    ipa: "leˈwə"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%DB%90%D9%88%DB%80" }]
+    bases: "self"
+    examples:
+      - { target: "دا لېوۀ دی.", reading: "dā lewə́ day.", ipa: "dɑ leˈwə daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "لېوۀ", base: "لېوۀ", reading: "lewə́" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما لېوۀ ښه دی.", reading: "zmā lewə́ x̌ə day.", ipa: "zmɑ leˈwə ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "لېوۀ", base: "لېوۀ", reading: "lewə́" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3714"
+    target: "سوی"
+    reading: "soy"
+    ipa: "soj"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا سوی دی.", reading: "dā soy day.", ipa: "dɑ soj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "سوی", base: "سوی", reading: "soy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "سوی دلته دی.", reading: "soy də́lta day.", ipa: "soj ˈdəlta daj", bases: [{ word: "سوی", base: "سوی", reading: "soy" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3715"
+    target: "بيزو"
+    reading: "bizó"
+    ipa: "biˈzo"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%B2%D9%88" }]
+    bases: "self"
+    examples:
+      - { target: "دا بيزو ده.", reading: "dā bizó da.", ipa: "dɑ biˈzo da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بيزو", base: "بيزو", reading: "bizó" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "زما بيزو ښه ده.", reading: "zmā bizó x̌ə da.", ipa: "zmɑ biˈzo ʂə da", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "بيزو", base: "بيزو", reading: "bizó" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3716"
+    target: "منو"
+    reading: "mano"
+    ipa: "mano"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%88" }]
+    bases: "self"
+    examples:
+      - { target: "دا منو ده.", reading: "dā mano da.", ipa: "dɑ mano da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "منو", base: "منو", reading: "mano" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "منو دلته ده.", reading: "mano də́lta da.", ipa: "mano ˈdəlta da", bases: [{ word: "منو", base: "منو", reading: "mano" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3717"
+    target: "مسه"
+    reading: "msa"
+    ipa: "msa"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا مسه ده.", reading: "dā msa da.", ipa: "dɑ msa da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "مسه", base: "مسه", reading: "msa" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "زما مسه ښه ده.", reading: "zmā msa x̌ə da.", ipa: "zmɑ msa ʂə da", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "مسه", base: "مسه", reading: "msa" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3718"
+    target: "بته"
+    reading: "bə́ta"
+    ipa: "ˈbəta"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%AA%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا بته ده.", reading: "dā bə́ta da.", ipa: "dɑ ˈbəta da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بته", base: "بته", reading: "bə́ta" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "بته دلته ده.", reading: "bə́ta də́lta da.", ipa: "ˈbəta ˈdəlta da", bases: [{ word: "بته", base: "بته", reading: "bə́ta" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3719"
+    target: "هېلۍ"
+    reading: "helə́y"
+    ipa: "heˈləj"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%DB%90%D9%84%DB%8D" }]
+    bases: "self"
+    examples:
+      - { target: "دا هېلۍ ده.", reading: "dā helə́y da.", ipa: "dɑ heˈləj da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "هېلۍ", base: "هېلۍ", reading: "helə́y" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "زما هېلۍ ښه ده.", reading: "zmā helə́y x̌ə da.", ipa: "zmɑ heˈləj ʂə da", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "هېلۍ", base: "هېلۍ", reading: "helə́y" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3720"
+    target: "توتي"
+    reading: "tutí"
+    ipa: "tuˈti"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%AA%D9%8A" }]
+    bases: "self"
+    examples:
+      - { target: "دا توتي دی.", reading: "dā tutí day.", ipa: "dɑ tuˈti daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "توتي", base: "توتي", reading: "tutí" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "توتي دلته دی.", reading: "tutí də́lta day.", ipa: "tuˈti ˈdəlta daj", bases: [{ word: "توتي", base: "توتي", reading: "tutí" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3721"
+    target: "پتنګ"
+    reading: "patang"
+    ipa: "pataŋɡ"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%AA%D9%86%DA%AB" }]
+    bases: "self"
+    examples:
+      - { target: "دا پتنګ دی.", reading: "dā patang day.", ipa: "dɑ pataŋɡ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "پتنګ", base: "پتنګ", reading: "patang" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما پتنګ ښه دی.", reading: "zmā patang x̌ə day.", ipa: "zmɑ pataŋɡ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "پتنګ", base: "پتنګ", reading: "patang" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3722"
+    target: "جږګی"
+    reading: "jəǵgay"
+    ipa: "dʒəʐɡaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%DA%96%DA%AB%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا جږګی دی.", reading: "dā jəǵgay day.", ipa: "dɑ dʒəʐɡaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "جږګی", base: "جږګی", reading: "jəǵgay" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "جږګی دلته دی.", reading: "jəǵgay də́lta day.", ipa: "dʒəʐɡaj ˈdəlta daj", bases: [{ word: "جږګی", base: "جږګی", reading: "jəǵgay" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3723"
+    target: "يږ"
+    reading: "yəǵ"
+    ipa: "jəʐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%8A%DA%96" }]
+    bases: "self"
+    examples:
+      - { target: "دا يږ دی.", reading: "dā yəǵ day.", ipa: "dɑ jəʐ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "يږ", base: "يږ", reading: "yəǵ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما يږ ښه دی.", reading: "zmā yəǵ x̌ə day.", ipa: "zmɑ jəʐ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "يږ", base: "يږ", reading: "yəǵ" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3724"
+    target: "مار"
+    reading: "mār"
+    ipa: "mɑr"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا مار دی.", reading: "dā mār day.", ipa: "dɑ mɑr daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "مار", base: "مار", reading: "mār" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "مار دلته دی.", reading: "mār də́lta day.", ipa: "mɑr ˈdəlta daj", bases: [{ word: "مار", base: "مار", reading: "mār" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3725"
+    target: "خر"
+    reading: "xar"
+    ipa: "xar"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا خر دی.", reading: "dā xar day.", ipa: "dɑ xar daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "خر", base: "خر", reading: "xar" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما خر ښه دی.", reading: "zmā xar x̌ə day.", ipa: "zmɑ xar ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "خر", base: "خر", reading: "xar" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3726"
+    target: "وزه"
+    reading: "wə́za"
+    ipa: "ˈwəza"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B2%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا وزه ده.", reading: "dā wə́za da.", ipa: "dɑ ˈwəza da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "وزه", base: "وزه", reading: "wə́za" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "وزه دلته ده.", reading: "wə́za də́lta da.", ipa: "ˈwəza ˈdəlta da", bases: [{ word: "وزه", base: "وزه", reading: "wə́za" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }

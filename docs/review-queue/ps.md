@@ -114,3 +114,9 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-3225 | body | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3226 | body | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3227 | body | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3703 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3723 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3724 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3725 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3725 | animals | reading | the entry prints khar; it is read as xar since Pashto has no aspirated k | PS-130 | 2026-12-01 |
+| ps-3726 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
