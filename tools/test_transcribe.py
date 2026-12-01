@@ -1324,7 +1324,7 @@ class DutchTest(unittest.TestCase):
         self.check((("gelukkig", "ɣəˈlʏkəx"), ("prettig", "ˈprɛtəx"),
                     ("eigenlijk", "ˈɛiɣənlək"),
                     ("natuurlijk", "naːˈtyrlək"),
-                    ("fantastisch", "ˈfɑntɑstis")))
+                    ("fantastisch", "fɑnˈtɑstis")))
 
     def test_final_devoicing(self):
         self.check((("hebt", "ɦɛpt"), ("hij wordt", "ɦɛi ʋɔrt"),
@@ -1333,8 +1333,10 @@ class DutchTest(unittest.TestCase):
                     ("zes", "zɛs"), ("zeven", "ˈzeːvən")))
 
     def test_no_assimilation_is_written_across_a_cut(self):
-        # Wiktionary's broad forms keep zakdoek, huisdier voiceless.
-        self.check((("zakdoek", "ˈzɑkduk"), ("tot ziens", "tɔt zins")))
+        # Wiktionary's broad forms keep zakdoek, huisdier voiceless. Only the
+        # phrase tot ziens is a one-off (Wiktionary tɔtˈsins).
+        self.check((("zakdoek", "ˈzɑkduk"), ("tot ziens", "tɔtˈsins"),
+                    ("tot ziens!", "tɔtˈsins")))
 
     def test_voiceless_before_g_and_z_in_a_compound(self):
         # Wiktionary: uitgaan ˈœytxaːn, afgaan ˈɑfxaːn, afzien ˈɑfsin.
@@ -1344,7 +1346,7 @@ class DutchTest(unittest.TestCase):
     def test_consonant_letters(self):
         self.check((("bank", "bɑŋk"), ("ring", "rɪŋ"), ("jongen", "ˈjɔŋən"),
                     ("sjaal", "ʃaːl"), ("huisje", "ˈɦœyʃə"),
-                    ("tjilpen", "ˈcɪlpən"), ("school", "sxoːl"),
+                    ("tjilpen", "ˈtjɪlpən"), ("school", "sxoːl"),
                     ("schrijven", "ˈsxrɛivən"), ("chef", "ʃɛf"),
                     ("ach", "ɑx"), ("weg", "ʋɛx"), ("ja", "jaː"),
                     ("jij", "jɛi"), ("wij", "ʋɛi"), ("thee", "teː"),
@@ -1372,11 +1374,12 @@ class DutchTest(unittest.TestCase):
                     ("verder", "ˈvɛrdər")))
 
     def test_separable_prefixes_are_stressed_on_the_prefix(self):
-        # Wiktionary: aankomen ˈaːŋkoːmə(n) (meenemen has no pronunciation
-        # there: the form is the rule's, as for aankomen).
+        # Wiktionary: aankomen ˈaːŋkoːmə(n), opnemen ˈɔpˌneː.mə(n) (the stem
+        # has a secondary stress and a full vowel; meenemen has no
+        # pronunciation there: the form is the rule's, as for opnemen).
         self.check((("uitgaan", "ˈœytxaːn"), ("opstaan", "ˈɔpstaːn"),
                     ("aankomen", "ˈaːŋkoːmən"), ("afwassen", "ˈɑfʋɑsən"),
-                    ("meenemen", "ˈmeːnəmən"), ("oplossen", "ˈɔplɔsən")))
+                    ("meenemen", "ˈmeːneːmən"), ("oplossen", "ˈɔplɔsən")))
 
     def test_tens_numbers_stress_the_first_part_with_a_secondary_on_the_tens(self):
         # Wiktionary: eenentwintig ˈeːnənˌtʋɪntəx, vierentwintig
@@ -1499,6 +1502,99 @@ class DutchTest(unittest.TestCase):
                 self.assertEqual(dutch_ipa(word), engine)
                 self.assertNotEqual(engine, wiktionary)
 
+    def test_reflexives_with_zelf_are_stressed_on_zelf(self):
+        # Wiktionary: mezelf məˈzɛlf, zichzelf zɪxˈzɛlf (the z is not made
+        # voiceless), mijzelf mɛiˈzɛlf; the others by the same rule.
+        self.check((("mezelf", "məˈzɛlf"), ("jezelf", "jəˈzɛlf"),
+                    ("zichzelf", "zɪxˈzɛlf"), ("hijzelf", "ɦɛiˈzɛlf"),
+                    ("mijzelf", "mɛiˈzɛlf"), ("onszelf", "ɔnsˈzɛlf"),
+                    ("hemzelf", "ɦɛmˈzɛlf"), ("elkaar", "ɛlˈkaːr")))
+
+    def test_a_prefix_and_h_are_two_letters_not_ph(self):
+        # Wiktionary: ophalen ˈɔpˌɦaːlə(n), ophouden ˈɔpˌɦɑu̯də(n), ophangen
+        # ˈɔpˌɦɑŋə(n), afhalen ˈɑfɦaːlə(n), aanhouden ˈaːnɦɑudə(n), inhalen
+        # ˈɪnˌɦaːlə(n); the secondary stress is not written.
+        self.check((("ophalen", "ˈɔpɦaːlən"), ("ophouden", "ˈɔpɦɑudən"),
+                    ("ophangen", "ˈɔpɦɑŋən"), ("afhalen", "ˈɑfɦaːlən"),
+                    ("aanhouden", "ˈaːnɦɑudən"), ("inhalen", "ˈɪnɦaːlən")))
+
+    def test_the_stem_of_a_separable_verb_has_a_full_vowel(self):
+        # Wiktionary: oversteken ˈoːvərˌsteːkən, opstellen ˈɔpˌstɛlən,
+        # afzeggen ˈɑfˌsɛɣən, meebrengen ˈmeːˌbrɛŋən, opeten ˈɔpˌeːtən;
+        # not after na- (naderen ˈnaːdərən) and not open (openen).
+        self.check((("oversteken", "ˈoːvərsteːkən"),
+                    ("opstellen", "ˈɔpstɛlən"), ("afzeggen", "ˈɑfsɛɣən"),
+                    ("meebrengen", "ˈmeːbrɛŋən"),
+                    ("naderen", "ˈnaːdərən"), ("openen", "ˈoːpənən")))
+
+    def test_a_short_vowel_before_the_diminutive_sj(self):
+        # Wiktionary: kusje ˈkʏʃə, bosje ˈbɔʃə (zusje is the same rule);
+        # pasja keeps its long a, sjaal its sj.
+        self.check((("zusje", "ˈzʏʃə"), ("kusje", "ˈkʏʃə"),
+                    ("bosje", "ˈbɔʃə"), ("pasja", "ˈpaːʃaː"),
+                    ("sjaal", "ʃaːl")))
+
+    def test_the_diminutive_tj_is_t_and_j_after_every_sound(self):
+        # Wiktionary: kindje ˈkɪntjə, beetje ˈbeːtjə, kroontje ˈkroːntjə,
+        # nichtje ˈnɪxtjə.
+        self.check((("kindje", "ˈkɪntjə"), ("hondje", "ˈɦɔntjə"),
+                    ("beetje", "ˈbeːtjə"), ("kroontje", "ˈkroːntjə"),
+                    ("nichtje", "ˈnɪxtjə"), ("broertje", "ˈbrurtjə")))
+
+    def test_stress_on_loan_endings(self):
+        # Wiktionary: salaris saːˈlaːrɪs, agent aːˈɣɛnt, project proːˈjɛkt,
+        # procent proːˈsɛnt, interessant ˌɪntərɛˈsɑnt, biologisch
+        # bioːˈloːɣis, fantastisch fɑnˈtɑstis, nationaal naːtʃoːˈnaːl,
+        # mayonaise maːjoːˈnɛːzə; maximaal, minimaal and the -ent/-ant
+        # rule are the same, with olifant, allemaal and moedertaal as
+        # words the rule leaves alone (Wiktionary ˈoːliˌfɑnt, ˈɑləˌmaːl).
+        self.check((("salaris", "saːˈlaːrɪs"), ("agent", "aːˈɣɛnt"),
+                    ("project", "proːˈjɛkt"), ("procent", "proːˈsɛnt"),
+                    ("interessant", "ˌɪntərɛˈsɑnt"),
+                    ("biologisch", "bioːˈloːɣis"),
+                    ("nationaal", "naːtʃoːˈnaːl"),
+                    ("nationaliteit", "naːtʃoːnaːliˈtɛit"),
+                    ("mayonaise", "maːjoːˈnɛːzə"),
+                    ("maximaal", "mɑksiˈmaːl"), ("minimaal", "miniˈmaːl"),
+                    ("olifant", "ˈoːlifɑnt"), ("allemaal", "ˈɑləmaːl"),
+                    ("moedertaal", "ˈmudərtaːl")))
+
+    def test_isch_words_keep_a_full_first_e(self):
+        # Wiktionary: elastisch eːˈlɑstis, epidemisch eːpiˈdeːmis,
+        # vegetarisch veːɣəˈtaːris.
+        self.check((("elastisch", "eːˈlɑstis"), ("epidemisch", "eːpiˈdeːmis"),
+                    ("vegetarisch", "veːɣəˈtaːris"),
+                    ("praktisch", "ˈprɑktis")))
+
+    def test_c_before_e_or_i_between_vowels_is_s_not_z(self):
+        # Wiktionary: precies prəˈsis, procent proːˈsɛnt; an s is z there.
+        self.check((("precies", "prəˈsis"), ("basis", "ˈbaːzɪs")))
+
+    def test_loan_words_and_compounds_that_no_rule_reads(self):
+        # Each read from its Wiktionary entry (2026-12-01); a secondary
+        # stress there is written here where the entry has it. ketchup
+        # has no entry: ˈkɛtʃʏp is the one of tomatenketchup. duwen,
+        # euro, hier, overal, allemaal and olifant already agree.
+        self.check((
+            ("champignon", "ˌʃɑmpiˈjɔn"), ("ketchup", "ˈkɛtʃʏp"),
+            ("politiebureau", "poːˈlitsibyˌroː"),
+            ("benzinestation", "bɛnˈzinəstaːˌʃɔn"),
+            ("station", "staːˈʃɔn"),
+            ("cafetaria", "ˌkaːfeːˈtaːriaː"), ("collega", "kɔˈleːɣaː"),
+            ("kapot", "kaːˈpɔt"), ("volledig", "vɔˈleːdəx"),
+            ("kilometer", "ˈkiloːˌmeːtər"),
+            ("bioscoop", "ˌbiɔˈskoːp"), ("paraplu", "ˌpaːraːˈply"),
+            ("pyjama", "piˈjaːmaː"), ("inderdaad", "ɪndərˈdaːt"),
+            ("vooral", "voːˈrɑl"), ("vanavond", "vɑˈnaːvɔnt"),
+            ("meteen", "məˈteːn"), ("zoiets", "zoːˈits"),
+            ("overhemd", "ˈoːvərˌɦɛmt"),
+            ("winkelcentrum", "ˈʋɪŋkəlˌsɛntrʏm"),
+            ("duwen", "ˈdyuən"), ("euro", "ˈøːroː"), ("hier", "ɦir"),
+            ("overal", "ˈoːvərɑl")))
+
+    def test_tegelijk_is_stressed_on_lijk(self):
+        # Wiktionary gelijk ɣəˈlɛik, so tegelijk təɣəˈlɛik (no entry).
+        self.check((("gelijk", "ɣəˈlɛik"), ("tegelijk", "təɣəˈlɛik")))
 
 class MalayalamTest(unittest.TestCase):
     """Malayalam (ml), read from its letters the way the decks write it
