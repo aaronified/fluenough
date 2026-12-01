@@ -1,0 +1,112 @@
+schema: 1
+id: "nl-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-1700"
+    target: "wonen"
+    ipa: "ˈʋoːnən"
+    pos: "verb"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik woon hier.", ipa: "ɪk ʋoːn ɦir", bases: [{ word: "Ik", base: "ik" }, { word: "woon", base: "wonen" }, { word: "hier", base: "hier" }] }
+      - { target: "Mijn zus woont hier.", ipa: "mɛin zʏs ʋoːnt ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "woont", base: "wonen" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1701"
+    target: "geboren"
+    ipa: "ɣəˈboːrən"
+    pos: "adj"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Mijn dochter is hier geboren.", ipa: "mɛin ˈdɔxtər ɪs ɦir ɣəˈboːrən", bases: [{ word: "Mijn", base: "mijn" }, { word: "dochter", base: "dochter" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }, { word: "geboren", base: "geboren" }] }
+      - { target: "Hij is geboren.", ipa: "ɦɛi ɪs ɣəˈboːrən", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "geboren", base: "geboren" }] }
+  - id: "nl-1702"
+    target: "leeftijd"
+    ipa: "ˈleːftɛit"
+    pos: "noun"
+    gender: "common"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "leeftijden" }]
+    examples:
+      - { target: "Wat is je leeftijd?", ipa: "ʋɑt ɪs jə ˈleːftɛit", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "leeftijd", base: "leeftijd" }] }
+      - { target: "Mijn leeftijd is twintig.", ipa: "mɛin ˈleːftɛit ɪs ˈtʋɪntəx", bases: [{ word: "Mijn", base: "mijn" }, { word: "leeftijd", base: "leeftijd" }, { word: "is", base: "zijn" }, { word: "twintig", base: "twintig" }] }
+  - id: "nl-1703"
+    target: "jaar"
+    ipa: "jaːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "jaren" }]
+    examples:
+      - { target: "Ik ben twintig jaar.", ipa: "ɪk bɛn ˈtʋɪntəx jaːr", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "twintig", base: "twintig" }, { word: "jaar", base: "jaar" }] }
+      - { target: "Het jaar is goed.", ipa: "ɦɛt jaːr ɪs ɣut", bases: [{ word: "Het", base: "het" }, { word: "jaar", base: "jaar" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1704"
+    target: "nationaliteit"
+    ipa: "naːtioːnaːliˈtɛit"
+    pos: "noun"
+    gender: "common"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nationaliteiten" }]
+    examples:
+      - { target: "Wat is je nationaliteit?", ipa: "ʋɑt ɪs jə naːtioːnaːliˈtɛit", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "nationaliteit", base: "nationaliteit" }] }
+      - { target: "Mijn nationaliteit is Nederlands.", ipa: "mɛin naːtioːnaːliˈtɛit ɪs ˈneːdərlɑnts", bases: [{ word: "Mijn", base: "mijn" }, { word: "nationaliteit", base: "nationaliteit" }, { word: "is", base: "zijn" }, { word: "Nederlands", base: "Nederlands" }] }
+  - id: "nl-1705"
+    target: "taal"
+    ipa: "taːl"
+    pos: "noun"
+    gender: "common"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "talen" }]
+    examples:
+      - { target: "Wat is je taal?", ipa: "ʋɑt ɪs jə taːl", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "taal", base: "taal" }] }
+      - { target: "Mijn taal is Nederlands.", ipa: "mɛin taːl ɪs ˈneːdərlɑnts", bases: [{ word: "Mijn", base: "mijn" }, { word: "taal", base: "taal" }, { word: "is", base: "zijn" }, { word: "Nederlands", base: "Nederlands" }] }
+  - id: "nl-1706"
+    target: "hobby"
+    ipa: "ˈɦɔbi"
+    pos: "noun"
+    gender: "common"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hobby's" }]
+    examples:
+      - { target: "Wat is je hobby?", ipa: "ʋɑt ɪs jə ˈɦɔbi", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "hobby", base: "hobby" }] }
+      - { target: "Het eten is mijn hobby.", ipa: "ɦɛt ˈeːtən ɪs mɛin ˈɦɔbi", bases: [{ word: "Het", base: "het" }, { word: "eten", base: "eten" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "hobby", base: "hobby" }] }
+  - id: "nl-1707"
+    target: "oud"
+    ipa: "ɑut"
+    pos: "adj"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben oud.", ipa: "ɪk bɛn ɑut", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "oud", base: "oud" }] }
+      - { target: "Mijn oude huis is groot.", ipa: "mɛin ˈɑudə ɦœys ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "oude", base: "oud" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-1708"
+    target: "voornaam"
+    ipa: "ˈvoːrnaːm"
+    pos: "noun"
+    gender: "common"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voornamen" }]
+    examples:
+      - { target: "Wat is je voornaam?", ipa: "ʋɑt ɪs jə ˈvoːrnaːm", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "voornaam", base: "voornaam" }] }
+      - { target: "Mijn voornaam is goed.", ipa: "mɛin ˈvoːrnaːm ɪs ɣut", bases: [{ word: "Mijn", base: "mijn" }, { word: "voornaam", base: "voornaam" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }

@@ -1,0 +1,394 @@
+schema: 1
+id: "nl-family"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-1500"
+    target: "zoon"
+    ipa: "zoːn"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zoons" }]
+    examples:
+      - { target: "Mijn zoon is klein.", ipa: "mɛin zoːn ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "zoon", base: "zoon" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Hij is mijn zoon.", ipa: "ɦɛi ɪs mɛin zoːn", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "zoon", base: "zoon" }] }
+  - id: "nl-1501"
+    target: "dochter"
+    ipa: "ˈdɔxtər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dochters" }]
+    examples:
+      - { target: "Mijn dochter is groot.", ipa: "mɛin ˈdɔxtər ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "dochter", base: "dochter" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Zij is mijn dochter.", ipa: "zɛi ɪs mɛin ˈdɔxtər", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "dochter", base: "dochter" }] }
+  - id: "nl-1502"
+    target: "broer"
+    ipa: "brur"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "broers" }]
+    examples:
+      - { target: "Mijn broer is groot.", ipa: "mɛin brur ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "broer", base: "broer" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Hij is mijn broer.", ipa: "ɦɛi ɪs mɛin brur", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "broer", base: "broer" }] }
+  - id: "nl-1503"
+    target: "zus"
+    ipa: "zʏs"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zussen" }]
+    examples:
+      - { target: "Mijn zus is klein.", ipa: "mɛin zʏs ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Zij is mijn zus.", ipa: "zɛi ɪs mɛin zʏs", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "zus", base: "zus" }] }
+  - id: "nl-1504"
+    target: "oom"
+    ipa: "oːm"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ooms" }]
+    examples:
+      - { target: "Mijn oom is hier.", ipa: "mɛin oːm ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Hij is mijn oom.", ipa: "ɦɛi ɪs mɛin oːm", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "oom", base: "oom" }] }
+  - id: "nl-1505"
+    target: "tante"
+    ipa: "ˈtɑntə"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tantes" }]
+    examples:
+      - { target: "Mijn tante is thuis.", ipa: "mɛin ˈtɑntə ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "tante", base: "tante" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Zij is mijn tante.", ipa: "zɛi ɪs mɛin ˈtɑntə", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "tante", base: "tante" }] }
+  - id: "nl-1506"
+    target: "neef"
+    ipa: "neːf"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "neven" }]
+    examples:
+      - { target: "Mijn neef is hier.", ipa: "mɛin neːf ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "neef", base: "neef" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Hij is mijn neef.", ipa: "ɦɛi ɪs mɛin neːf", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "neef", base: "neef" }] }
+  - id: "nl-1507"
+    target: "nicht"
+    ipa: "nɪxt"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "lookalike" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nichten" }]
+    examples:
+      - { target: "Mijn nicht is klein.", ipa: "mɛin nɪxt ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "nicht", base: "nicht" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Zij is mijn nicht.", ipa: "zɛi ɪs mɛin nɪxt", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "nicht", base: "nicht" }] }
+  - id: "nl-1508"
+    target: "opa"
+    ipa: "ˈoːpaː"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "opa's" }]
+    examples:
+      - { target: "Mijn opa is thuis.", ipa: "mɛin ˈoːpaː ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "opa", base: "opa" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is mijn opa.", ipa: "ɦɛi ɪs mɛin ˈoːpaː", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "opa", base: "opa" }] }
+  - id: "nl-1509"
+    target: "oma"
+    ipa: "ˈoːmaː"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oma's" }]
+    examples:
+      - { target: "Mijn oma is hier.", ipa: "mɛin ˈoːmaː ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "oma", base: "oma" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Zij is mijn oma.", ipa: "zɛi ɪs mɛin ˈoːmaː", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "oma", base: "oma" }] }
+  - id: "nl-1510"
+    target: "grootvader"
+    ipa: "ˈɣroːtvaːdər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "grootvaders" }]
+    examples:
+      - { target: "Mijn grootvader is thuis.", ipa: "mɛin ˈɣroːtvaːdər ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "grootvader", base: "grootvader" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is mijn grootvader.", ipa: "ɦɛi ɪs mɛin ˈɣroːtvaːdər", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "grootvader", base: "grootvader" }] }
+  - id: "nl-1511"
+    target: "grootmoeder"
+    ipa: "ˈɣroːtmudər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "grootmoeders" }]
+    examples:
+      - { target: "Mijn grootmoeder is hier.", ipa: "mɛin ˈɣroːtmudər ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "grootmoeder", base: "grootmoeder" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Zij is mijn grootmoeder.", ipa: "zɛi ɪs mɛin ˈɣroːtmudər", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "grootmoeder", base: "grootmoeder" }] }
+  - id: "nl-1512"
+    target: "man"
+    ipa: "mɑn"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mannen" }]
+    examples:
+      - { target: "Hij is een man.", ipa: "ɦɛi ɪs ən mɑn", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "man", base: "man" }] }
+      - { target: "Die man is groot.", ipa: "di mɑn ɪs ɣroːt", bases: [{ word: "Die", base: "die" }, { word: "man", base: "man" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-1513"
+    target: "vrouw"
+    ipa: "vrɑu"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vrouwen" }]
+    examples:
+      - { target: "Zij is een vrouw.", ipa: "zɛi ɪs ən vrɑu", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "vrouw", base: "vrouw" }] }
+      - { target: "Die vrouw is klein.", ipa: "di vrɑu ɪs klɛin", bases: [{ word: "Die", base: "die" }, { word: "vrouw", base: "vrouw" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-1514"
+    target: "echtgenoot"
+    ipa: "ˈɛxtxənoːt"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "echtgenoten" }]
+    examples:
+      - { target: "Hij is mijn echtgenoot.", ipa: "ɦɛi ɪs mɛin ˈɛxtxənoːt", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "echtgenoot", base: "echtgenoot" }] }
+      - { target: "Mijn echtgenoot is hier.", ipa: "mɛin ˈɛxtxənoːt ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "echtgenoot", base: "echtgenoot" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1515"
+    target: "echtgenote"
+    ipa: "ˈɛxtxənoːtə"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "echtgenotes" }]
+    examples:
+      - { target: "Zij is mijn echtgenote.", ipa: "zɛi ɪs mɛin ˈɛxtxənoːtə", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "echtgenote", base: "echtgenote" }] }
+      - { target: "Mijn echtgenote is thuis.", ipa: "mɛin ˈɛxtxənoːtə ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "echtgenote", base: "echtgenote" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1516"
+    target: "partner"
+    ipa: "ˈpɑrtnər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "partners" }]
+    examples:
+      - { target: "Hij is mijn partner.", ipa: "ɦɛi ɪs mɛin ˈpɑrtnər", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "partner", base: "partner" }] }
+      - { target: "Zij is mijn partner.", ipa: "zɛi ɪs mɛin ˈpɑrtnər", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "partner", base: "partner" }] }
+  - id: "nl-1517"
+    target: "baby"
+    ipa: "ˈbaːbi"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "baby's" }]
+    examples:
+      - { target: "Mijn baby is klein.", ipa: "mɛin ˈbaːbi ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "baby", base: "baby" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Mijn baby is hier.", ipa: "mɛin ˈbaːbi ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "baby", base: "baby" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1518"
+    target: "tweeling"
+    ipa: "ˈtʋeːlɪŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tweelingen" }]
+    examples:
+      - { target: "Wij zijn een tweeling.", ipa: "ʋɛi zɛin ən ˈtʋeːlɪŋ", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "een", base: "een" }, { word: "tweeling", base: "tweeling" }] }
+      - { target: "Mijn tweeling is klein.", ipa: "mɛin ˈtʋeːlɪŋ ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "tweeling", base: "tweeling" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-1519"
+    target: "zwager"
+    ipa: "ˈzʋaːɣər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zwagers" }]
+    examples:
+      - { target: "Hij is mijn zwager.", ipa: "ɦɛi ɪs mɛin ˈzʋaːɣər", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "zwager", base: "zwager" }] }
+      - { target: "Mijn zwager is hier.", ipa: "mɛin ˈzʋaːɣər ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "zwager", base: "zwager" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1520"
+    target: "schoonmoeder"
+    ipa: "ˈsxoːnmudər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schoonmoeders" }]
+    examples:
+      - { target: "Zij is mijn schoonmoeder.", ipa: "zɛi ɪs mɛin ˈsxoːnmudər", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "schoonmoeder", base: "schoonmoeder" }] }
+      - { target: "Mijn schoonmoeder is thuis.", ipa: "mɛin ˈsxoːnmudər ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "schoonmoeder", base: "schoonmoeder" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1521"
+    target: "schoonvader"
+    ipa: "ˈsxoːnvaːdər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schoonvaders" }]
+    examples:
+      - { target: "Hij is mijn schoonvader.", ipa: "ɦɛi ɪs mɛin ˈsxoːnvaːdər", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "schoonvader", base: "schoonvader" }] }
+      - { target: "Mijn schoonvader is hier.", ipa: "mɛin ˈsxoːnvaːdər ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "schoonvader", base: "schoonvader" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1522"
+    target: "familie"
+    ipa: "faːˈmili"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "families" }]
+    examples:
+      - { target: "Mijn familie is groot.", ipa: "mɛin faːˈmili ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "familie", base: "familie" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn familie is hier.", ipa: "mɛin faːˈmili ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "familie", base: "familie" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1523"
+    target: "ouder"
+    ipa: "ˈɑudər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ouders" }]
+    examples:
+      - { target: "Mijn ouders zijn hier.", ipa: "mɛin ˈɑudərs zɛin ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "ouders", base: "ouder" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Mijn ouder is thuis.", ipa: "mɛin ˈɑudər ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "ouder", base: "ouder" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1524"
+    target: "gezin"
+    ipa: "ɣəˈzɪn"
+    pos: "noun"
+    gender: "n"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gezinnen" }]
+    examples:
+      - { target: "Het gezin is groot.", ipa: "ɦɛt ɣəˈzɪn ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "gezin", base: "gezin" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het gezin is hier.", ipa: "ɦɛt ɣəˈzɪn ɪs ɦir", bases: [{ word: "Het", base: "het" }, { word: "gezin", base: "gezin" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1525"
+    target: "vriend"
+    ipa: "vrint"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vrienden" }]
+    examples:
+      - { target: "Hij is mijn vriend.", ipa: "ɦɛi ɪs mɛin vrint", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "vriend", base: "vriend" }] }
+      - { target: "Mijn vriend is hier.", ipa: "mɛin vrint ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "vriend", base: "vriend" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1526"
+    target: "vriendin"
+    ipa: "vrinˈdɪn"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vriendinnen" }]
+    examples:
+      - { target: "Zij is mijn vriendin.", ipa: "zɛi ɪs mɛin vrinˈdɪn", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "vriendin", base: "vriendin" }] }
+      - { target: "Mijn vriendin is thuis.", ipa: "mɛin vrinˈdɪn ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "vriendin", base: "vriendin" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1527"
+    target: "kleinzoon"
+    ipa: "ˈklɛinzoːn"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kleinzonen" }]
+    examples:
+      - { target: "Hij is mijn kleinzoon.", ipa: "ɦɛi ɪs mɛin ˈklɛinzoːn", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "kleinzoon", base: "kleinzoon" }] }
+      - { target: "Mijn kleinzoon is klein.", ipa: "mɛin ˈklɛinzoːn ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "kleinzoon", base: "kleinzoon" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-1528"
+    target: "kleindochter"
+    ipa: "ˈklɛindɔxtər"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kleindochters" }]
+    examples:
+      - { target: "Zij is mijn kleindochter.", ipa: "zɛi ɪs mɛin ˈklɛindɔxtər", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "kleindochter", base: "kleindochter" }] }
+      - { target: "Mijn kleindochter is hier.", ipa: "mɛin ˈklɛindɔxtər ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "kleindochter", base: "kleindochter" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1529"
+    target: "echtpaar"
+    ipa: "ˈɛxtpaːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "echtparen" }]
+    examples:
+      - { target: "Zij zijn een echtpaar.", ipa: "zɛi zɛin ən ˈɛxtpaːr", bases: [{ word: "Zij", base: "zij" }, { word: "zijn", base: "zijn" }, { word: "een", base: "een" }, { word: "echtpaar", base: "echtpaar" }] }
+      - { target: "Het echtpaar is hier.", ipa: "ɦɛt ˈɛxtpaːr ɪs ɦir", bases: [{ word: "Het", base: "het" }, { word: "echtpaar", base: "echtpaar" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1530"
+    target: "meisje"
+    ipa: "ˈmɛiʃə"
+    pos: "noun"
+    gender: "n"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "meisjes" }]
+    examples:
+      - { target: "Het meisje is klein.", ipa: "ɦɛt ˈmɛiʃə ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "meisje", base: "meisje" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Het meisje is hier.", ipa: "ɦɛt ˈmɛiʃə ɪs ɦir", bases: [{ word: "Het", base: "het" }, { word: "meisje", base: "meisje" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1531"
+    target: "jongen"
+    ipa: "ˈjɔŋən"
+    pos: "noun"
+    gender: "common"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "jongens" }]
+    examples:
+      - { target: "Die jongen is klein.", ipa: "di ˈjɔŋən ɪs klɛin", bases: [{ word: "Die", base: "die" }, { word: "jongen", base: "jongen" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Die jongen is hier.", ipa: "di ˈjɔŋən ɪs ɦir", bases: [{ word: "Die", base: "die" }, { word: "jongen", base: "jongen" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }

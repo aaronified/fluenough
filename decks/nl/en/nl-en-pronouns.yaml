@@ -1,0 +1,669 @@
+schema: 1
+id: "nl-en-pronouns"
+kind: "layer"
+core: "nl-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and people words"
+license: "CC-BY-SA-4.0"
+description: "Object pronouns (me, you, him, her, them), possessives (their, your), the reflexive words (myself, yourself, himself), and the words for someone, nobody, everything and each. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-1400":
+    native: "you"
+    notes:
+      "n1": "Jullie is you when speaking to more than one person. It is the same for the subject and the object."
+    examples:
+      "Jullie zijn hier.":
+        native: "You are here."
+        bases:
+          "Jullie": "you"
+          "zijn": "are"
+          "hier": "here"
+      "Jullie spreken Nederlands.":
+        native: "You speak Dutch."
+        bases:
+          "Jullie": "you"
+          "spreken": "speak"
+          "Nederlands": "Dutch"
+  "nl-1401":
+    native: "me"
+    notes:
+      "n1": "Mij is me, the object form of ik. It comes after a verb or after met (with)."
+    examples:
+      "Zij praat met mij.":
+        native: "She talks to me."
+        bases:
+          "Zij": "she"
+          "praat": "speak"
+          "met": "with"
+          "mij": "me"
+      "Kom met mij.":
+        native: "Come with me."
+        bases:
+          "Kom": "come"
+          "met": "with"
+          "mij": "me"
+  "nl-1402":
+    native: "me"
+    notes:
+      "n1": "Me is the short, unstressed form of mij. It comes after a verb or after met, as in Kom met me."
+    examples:
+      "Kom met me, alsjeblieft.":
+        native: "Come with me, please."
+        bases:
+          "Kom": "come"
+          "met": "with"
+          "me": "me"
+          "alsjeblieft": "please"
+      "Hij praat met me.":
+        native: "He talks to me."
+        bases:
+          "Hij": "he"
+          "praat": "speak"
+          "met": "with"
+          "me": "me"
+  "nl-1403":
+    native: "you"
+    notes:
+      "n1": "Jou is you, the object form of jij, used after met and after a verb."
+    examples:
+      "Ik praat met jou.":
+        native: "I talk to you."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "jou": "you"
+      "Dank jou wel.":
+        native: "Thank you very much."
+        bases:
+          "Dank": "thanks"
+          "jou": "you"
+          "wel": "very much"
+  "nl-1404":
+    native: "him"
+    notes:
+      "n1": "Hem is him, the object form of hij."
+    examples:
+      "Kom met hem.":
+        native: "Come with him."
+        bases:
+          "Kom": "come"
+          "met": "with"
+          "hem": "him"
+      "Ik ben met hem.":
+        native: "I am with him."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "met": "with"
+          "hem": "him"
+  "nl-1405":
+    native: "her"
+    notes:
+      "n1": "Haar is her: the object form (met haar, with her) and the possessive before a noun (haar huis, her house)."
+      "n2": "Haar is also a noun, hair (de haar), written the same way."
+    examples:
+      "Ik praat met haar.":
+        native: "I talk to her."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "haar": "her"
+      "Dit is haar huis.":
+        native: "This is her house."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "haar": "her"
+          "huis": "house"
+  "nl-1406":
+    native: "them"
+    notes:
+      "n1": "Hen is them, the object form of ze. It is used after met and after a verb."
+    examples:
+      "Ik praat met hen.":
+        native: "I talk to them."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "hen": "them"
+      "Kom met hen.":
+        native: "Come with them."
+        bases:
+          "Kom": "come"
+          "met": "with"
+          "hen": "them"
+  "nl-1407":
+    native: "their"
+    notes:
+      "n1": "Hun is their, the possessive form of ze. The object form is hen."
+    examples:
+      "Dit is hun huis.":
+        native: "This is their house."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "hun": "their"
+          "huis": "house"
+      "Hun water is goed.":
+        native: "Their water is good."
+        bases:
+          "Hun": "their"
+          "water": "water"
+          "is": "is"
+          "goed": "good"
+  "nl-1408":
+    native: "your"
+    notes:
+      "n1": "Jouw is your, the informal possessive before a noun, as in jouw huis (your house)."
+    examples:
+      "Dit is jouw huis.":
+        native: "This is your house."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "jouw": "your"
+          "huis": "house"
+      "Jouw kind is klein.":
+        native: "Your child is small."
+        bases:
+          "Jouw": "your"
+          "kind": "child"
+          "is": "is"
+          "klein": "small"
+  "nl-1409":
+    native: "your"
+    notes:
+      "n1": "Uw is the formal your, used when speaking politely to one person, as the formal u in spreekt u Engels? (do you speak English?)."
+    examples:
+      "Dit is uw huis.":
+        native: "This is your house."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "uw": "your"
+          "huis": "house"
+      "Is dat uw water?":
+        native: "Is that your water?"
+        bases:
+          "Is": "is"
+          "dat": "that"
+          "uw": "your"
+          "water": "water"
+  "nl-1410":
+    native: "this"
+    notes:
+      "n1": "Deze is this one for de-words, and it can stand alone. Het-words take dit instead."
+    examples:
+      "Deze is klein.":
+        native: "This one is small."
+        bases:
+          "Deze": "this"
+          "is": "is"
+          "klein": "small"
+      "Deze is hier.":
+        native: "This one is here."
+        bases:
+          "Deze": "this"
+          "is": "is"
+          "hier": "here"
+  "nl-1411":
+    native: "that"
+    notes:
+      "n1": "Die is that one for de-words, the counterpart of deze. Het-words take dat instead."
+    examples:
+      "Die is groot.":
+        native: "That one is big."
+        bases:
+          "Die": "that"
+          "is": "is"
+          "groot": "big"
+      "Die is daar.":
+        native: "That one is there."
+        bases:
+          "Die": "that"
+          "is": "is"
+          "daar": "there"
+  "nl-1412":
+    native: "someone"
+    notes:
+      "n1": "Iemand is someone. It takes no ending and it is used with a singular verb."
+    examples:
+      "Iemand is hier.":
+        native: "Someone is here."
+        bases:
+          "Iemand": "someone"
+          "is": "is"
+          "hier": "here"
+      "Iemand praat met mij.":
+        native: "Someone talks to me."
+        bases:
+          "Iemand": "someone"
+          "praat": "speak"
+          "met": "with"
+          "mij": "me"
+  "nl-1413":
+    native: "nobody"
+    notes:
+      "n1": "Niemand is nobody. Dutch uses it without niet: Niemand is hier means Nobody is here."
+    examples:
+      "Niemand is thuis.":
+        native: "Nobody is at home."
+        bases:
+          "Niemand": "nobody"
+          "is": "is"
+          "thuis": "at home"
+      "Ik praat met niemand.":
+        native: "I talk to nobody."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "niemand": "nobody"
+  "nl-1414":
+    native: "nothing"
+    notes:
+      "n1": "Niets is nothing. Like niemand, it takes no extra niet in a sentence: Ik heb niets means I have nothing."
+    examples:
+      "Ik heb niets.":
+        native: "I have nothing."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "niets": "nothing"
+      "Niets is goed.":
+        native: "Nothing is good."
+        bases:
+          "Niets": "nothing"
+          "is": "is"
+          "goed": "good"
+  "nl-1415":
+    native: "something"
+    notes:
+      "n1": "Iets is something. It is the positive partner of niets."
+    examples:
+      "Ik heb iets.":
+        native: "I have something."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "iets": "something"
+      "Iets is goed.":
+        native: "Something is good."
+        bases:
+          "Iets": "something"
+          "is": "is"
+          "goed": "good"
+  "nl-1416":
+    native: "everything"
+    notes:
+      "n1": "Alles is everything. It takes a singular verb: Alles is goed means Everything is good."
+    examples:
+      "Alles is goed.":
+        native: "Everything is good."
+        bases:
+          "Alles": "everything"
+          "is": "is"
+          "goed": "good"
+      "Alles is hier.":
+        native: "Everything is here."
+        bases:
+          "Alles": "everything"
+          "is": "is"
+          "hier": "here"
+  "nl-1417":
+    native: "everyone"
+    notes:
+      "n1": "Iedereen is everyone. It takes a singular verb, as in Iedereen is hier."
+    examples:
+      "Iedereen is hier.":
+        native: "Everyone is here."
+        bases:
+          "Iedereen": "everyone"
+          "is": "is"
+          "hier": "here"
+      "Iedereen spreekt Nederlands.":
+        native: "Everyone speaks Dutch."
+        bases:
+          "Iedereen": "everyone"
+          "spreekt": "speak"
+          "Nederlands": "Dutch"
+  "nl-1418":
+    native: "each other"
+    notes:
+      "n1": "Elkaar is each other. It is used when two or more people do the same thing to one another."
+    examples:
+      "Wij zijn met elkaar.":
+        native: "We are with each other."
+        bases:
+          "Wij": "we"
+          "zijn": "are"
+          "met": "with"
+          "elkaar": "each other"
+      "Ze zijn met elkaar.":
+        native: "They are with each other."
+        bases:
+          "Ze": "they"
+          "zijn": "are"
+          "met": "with"
+          "elkaar": "each other"
+  "nl-1419":
+    native: "oneself"
+    notes:
+      "n1": "Zelf is myself, yourself and so on, used to add emphasis, as in Ik ben zelf student (I am a student myself)."
+    examples:
+      "Ik ben zelf student.":
+        native: "I am a student myself."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "zelf": "oneself"
+          "student": "student"
+      "Hij is zelf hier.":
+        native: "He is here himself."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "zelf": "oneself"
+          "hier": "here"
+  "nl-1420":
+    native: "myself"
+    notes:
+      "n1": "Mezelf is myself, the reflexive form of me or ik."
+    examples:
+      "Ik praat met mezelf.":
+        native: "I talk to myself."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "mezelf": "myself"
+      "Ik ben mezelf.":
+        native: "I am myself."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "mezelf": "myself"
+  "nl-1421":
+    native: "yourself"
+    notes:
+      "n1": "Jezelf is yourself, the reflexive form for jij."
+    examples:
+      "Jij praat met jezelf.":
+        native: "You talk to yourself."
+        bases:
+          "Jij": "you"
+          "praat": "speak"
+          "met": "with"
+          "jezelf": "yourself"
+      "Ben je jezelf?":
+        native: "Are you yourself?"
+        bases:
+          "Ben": "am"
+          "je": "you"
+          "jezelf": "yourself"
+  "nl-1422":
+    native: "oneself"
+    notes:
+      "n1": "Zichzelf is himself, herself or itself, the reflexive form for a third person."
+    examples:
+      "Hij is zichzelf.":
+        native: "He is himself."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "zichzelf": "oneself"
+      "Zij praat met zichzelf.":
+        native: "She talks to herself."
+        bases:
+          "Zij": "she"
+          "praat": "speak"
+          "met": "with"
+          "zichzelf": "oneself"
+  "nl-1423":
+    native: "there"
+    notes:
+      "n1": "Er means there. It is used in Er is, there is, and it is also used on its own, as in Ik ben er (I am there)."
+    examples:
+      "Er is water.":
+        native: "There is water."
+        bases:
+          "Er": "there"
+          "is": "is"
+          "water": "water"
+      "Ik ben er.":
+        native: "I am there."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "er": "there"
+  "nl-1424":
+    native: "one"
+    notes:
+      "n1": "Men is one, meaning people in general. It is used as the subject only, and it takes a singular verb."
+    examples:
+      "Men eet thuis.":
+        native: "One eats at home."
+        bases:
+          "Men": "one"
+          "eet": "eat"
+          "thuis": "at home"
+      "Men is hier.":
+        native: "One is here."
+        bases:
+          "Men": "one"
+          "is": "is"
+          "hier": "here"
+  "nl-1425":
+    native: "everybody"
+    notes:
+      "n1": "Ieder is each or everyone. It stands alone or before a noun, as in ieder huis (each house, a het-word)."
+    examples:
+      "Ieder huis is groot.":
+        native: "Each house is big."
+        bases:
+          "Ieder": "everybody"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+      "Ieder is hier.":
+        native: "Everyone is here."
+        bases:
+          "Ieder": "everybody"
+          "is": "is"
+          "hier": "here"
+  "nl-1426":
+    native: "each"
+    notes:
+      "n1": "Elk means each. Like ieder, it comes before a noun, as in elk huis (each house)."
+    examples:
+      "Elk huis is klein.":
+        native: "Each house is small."
+        bases:
+          "Elk": "each"
+          "huis": "house"
+          "is": "is"
+          "klein": "small"
+      "Elk kind is hier.":
+        native: "Each child is here."
+        bases:
+          "Elk": "each"
+          "kind": "child"
+          "is": "is"
+          "hier": "here"
+  "nl-1427":
+    native: "both"
+    notes:
+      "n1": "Beide is both. It can stand alone or before a noun."
+    examples:
+      "Beide zijn hier.":
+        native: "Both are here."
+        bases:
+          "Beide": "both"
+          "zijn": "are"
+          "hier": "here"
+      "Ik heb beide.":
+        native: "I have both."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "beide": "both"
+  "nl-1428":
+    native: "otherwise"
+    notes:
+      "n1": "Anders means otherwise, and it also means different, as in Dat is anders (That is different)."
+    examples:
+      "Anders eet ik thuis.":
+        native: "Otherwise I eat at home."
+        bases:
+          "Anders": "otherwise"
+          "eet": "eat"
+          "ik": "I"
+          "thuis": "at home"
+      "Dat is anders.":
+        native: "That is different."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "anders": "otherwise"
+  "nl-1429":
+    native: "all"
+    notes:
+      "n1": "Allemaal is all, or all of them. It comes after the verb or stands alone, as in Jullie zijn allemaal hier (You are all here)."
+    examples:
+      "Jullie zijn allemaal hier.":
+        native: "You are all here."
+        bases:
+          "Jullie": "you"
+          "zijn": "are"
+          "allemaal": "all"
+          "hier": "here"
+      "Ik heb het allemaal.":
+        native: "I have it all."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "het": "it"
+          "allemaal": "all"
+  "nl-1430":
+    native: "some"
+    notes:
+      "n1": "Sommige is some, meaning some of a group but not all. It stands alone."
+    examples:
+      "Sommige zijn groot.":
+        native: "Some are big."
+        bases:
+          "Sommige": "some"
+          "zijn": "are"
+          "groot": "big"
+      "Sommige zijn klein.":
+        native: "Some are small."
+        bases:
+          "Sommige": "some"
+          "zijn": "are"
+          "klein": "small"
+  "nl-1431":
+    native: "himself"
+    notes:
+      "n1": "Hijzelf is himself, the emphatic form of hij."
+    examples:
+      "Hijzelf is hier.":
+        native: "He himself is here."
+        bases:
+          "Hijzelf": "himself"
+          "is": "is"
+          "hier": "here"
+      "Hij praat met hijzelf.":
+        native: "He talks to himself."
+        bases:
+          "Hij": "he"
+          "praat": "speak"
+          "met": "with"
+          "hijzelf": "himself"
+  "nl-1432":
+    native: "myself"
+    notes:
+      "n1": "Mijzelf is myself, a more formal or emphatic form of mezelf."
+    examples:
+      "Ik praat met mijzelf.":
+        native: "I talk to myself."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "mijzelf": "myself"
+      "Ik ben mijzelf.":
+        native: "I am myself."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "mijzelf": "myself"
+  "nl-1433":
+    native: "ourselves"
+    notes:
+      "n1": "Onszelf is ourselves, the reflexive form for wij."
+    examples:
+      "Wij zijn onszelf.":
+        native: "We are ourselves."
+        bases:
+          "Wij": "we"
+          "zijn": "are"
+          "onszelf": "ourselves"
+      "Wij spreken met onszelf.":
+        native: "We speak to ourselves."
+        bases:
+          "Wij": "we"
+          "spreken": "speak"
+          "met": "with"
+          "onszelf": "ourselves"
+  "nl-1434":
+    native: "something like that"
+    notes:
+      "n1": "Zoiets is something like that. It is used for a thing of the same kind."
+    examples:
+      "Zoiets is niet goed.":
+        native: "Something like that is not good."
+        bases:
+          "Zoiets": "something like that"
+          "is": "is"
+          "niet": "not"
+          "goed": "good"
+      "Ik eet zoiets niet.":
+        native: "I do not eat something like that."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "zoiets": "something like that"
+          "niet": "not"
+  "nl-1435":
+    native: "himself"
+    notes:
+      "n1": "Hemzelf is himself, the object form of hijzelf. It is used after met or a verb."
+    examples:
+      "Ik praat met hemzelf.":
+        native: "I talk to him himself."
+        bases:
+          "Ik": "I"
+          "praat": "speak"
+          "met": "with"
+          "hemzelf": "himself"
+      "Ik ben met hemzelf.":
+        native: "I am with him himself."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "met": "with"
+          "hemzelf": "himself"
+  "nl-1436":
+    native: "Object pronouns"
+    explanation: "Me, you, him, her and them after a verb or after met (with); mij and me both mean me, with me as the short form."
+  "nl-1437":
+    native: "Possessive pronouns"
+    explanation: "Your in the informal jouw and the formal uw, and their (hun)."
+  "nl-1438":
+    native: "Reflexive pronouns"
+    explanation: "The -zelf words for myself, yourself, himself, herself, itself and ourselves."
