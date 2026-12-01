@@ -1,0 +1,48 @@
+schema: 1
+id: "nl-grammar-be-and-have"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["ik", "jij", "u", "hij-zij-het", "wij", "jullie", "zij"]
+  entries:
+    - lemma: "zijn"
+      key: "zijn"
+      ipa: "zɛin"
+      forms:
+        "ik": "ik ben"
+        "jij": "jij bent"
+        "u": "u bent"
+        "hij-zij-het": "hij is"
+        "wij": "wij zijn"
+        "jullie": "jullie zijn"
+        "zij": "zij zijn"
+      ipas:
+        "ik": "ɪk bɛn"
+        "jij": "jɛi bɛnt"
+        "u": "y bɛnt"
+        "hij-zij-het": "ɦɛi ɪs"
+        "wij": "ʋɛi zɛin"
+        "jullie": "ˈjʏli zɛin"
+        "zij": "zɛi zɛin"
+    - lemma: "hebben"
+      key: "hebben"
+      ipa: "ˈɦɛbən"
+      forms:
+        "ik": "ik heb"
+        "jij": "jij hebt"
+        "u": ["u hebt", "u heeft"]
+        "hij-zij-het": "hij heeft"
+        "wij": "wij hebben"
+        "jullie": "jullie hebben"
+        "zij": "zij hebben"
+      ipas:
+        "ik": "ɪk ɦɛp"
+        "jij": "jɛi ɦɛpt"
+        "u": "y ɦɛpt"
+        "hij-zij-het": "ɦɛi ɦeːft"
+        "wij": "ʋɛi ˈɦɛbən"
+        "jullie": "ˈjʏli ˈɦɛbən"
+        "zij": "zɛi ˈɦɛbən"
