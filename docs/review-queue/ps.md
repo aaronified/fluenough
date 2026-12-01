@@ -123,3 +123,11 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-3602 | clothes | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3603 | clothes | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3603 | clothes | reading | stress follows the plural dopaṭé of the declension table; the entry prints none for the singular | PS-130 | 2026-12-01 |
+| ps-3502 | home | word | the entry head line gives masculine but its declension is feminine; feminine is used | PS-130 | 2026-12-01 |
+| ps-3504 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3505 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3509 | home | word | the entry head line gives masculine but its declension is feminine; feminine is used | PS-130 | 2026-12-01 |
+| ps-3510 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3513 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3515 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3516 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
