@@ -1,0 +1,263 @@
+schema: 1
+id: "ps-en-sound-differences"
+kind: "layer"
+core: "ps-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds English lacks"
+license: "CC-BY-SA-4.0"
+description: "Thirteen words that show the sounds of Pashto that English does not have: the retroflex ṭ, ḍ, ṛ, ṇ, the Kandahar ts, dz, zh and the retroflex ǵ, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-0400":
+    native: "full"
+    notes:
+      "n1": "ډک (ḍak) starts with the retroflex ḍ: the tongue tip curls back to the roof of the mouth. This is not the d of دوه (dwa), two, which is made with the tongue at the teeth."
+    examples:
+      "زموږ کور ډک دی.":
+        native: "Our house is full."
+        bases:
+          "زموږ": "our"
+          "کور": "house"
+          "ډک": "full"
+          "دی": "is"
+      "دا کور ډک دی.":
+        native: "This house is full."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "ډک": "full"
+          "دی": "is"
+  "ps-0401":
+    native: "stone, rock"
+    notes:
+      "n1": "ډبره (ḍabára) is feminine, so the verb is ده (da) and the adjective takes the feminine ending, غټه (ġaṭa) and سړه (səṛa). A feminine noun in -a ends in -e in the plural: ډبرې (ḍabáre). The stress is on the middle syllable."
+    examples:
+      "دا ډبره غټه ده.":
+        native: "This stone is big."
+        bases:
+          "دا": "this"
+          "ډبره": "stone"
+          "غټه": "big"
+          "ده": "is"
+      "دا ډبره سړه ده.":
+        native: "This stone is cold."
+        bases:
+          "دا": "this"
+          "ډبره": "stone"
+          "سړه": "cold"
+          "ده": "is"
+  "ps-0402":
+    native: "room"
+    notes:
+      "n1": "کوټه (koṭa) is feminine and has the retroflex ṭ. Its plural ends in -e: کوټې (kóṭe), rooms, as in the sentence about the house with three rooms."
+    examples:
+      "دا کوټه غټه ده.":
+        native: "This room is big."
+        bases:
+          "دا": "this"
+          "کوټه": "room"
+          "غټه": "big"
+          "ده": "is"
+      "زما کور درې کوټې لري.":
+        native: "My house has three rooms."
+        bases:
+          "زما": "my"
+          "کور": "house"
+          "درې": "three"
+          "کوټې": "rooms"
+          "لري": "has"
+  "ps-0403":
+    native: "big"
+    notes:
+      "n1": "غټ (ġaṭ) is big. Its feminine is غټه (ġaṭa): دا ډبره غټه ده (dā ḍabára ġaṭa da). The word لوی (loy) also means big."
+    examples:
+      "دا ځنګل غټ دی.":
+        native: "This forest is big."
+        bases:
+          "دا": "this"
+          "ځنګل": "forest"
+          "غټ": "big"
+          "دی": "is"
+      "دا کور غټ دی.":
+        native: "This house is big."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "غټ": "big"
+          "دی": "is"
+  "ps-0404":
+    native: "cold"
+    notes:
+      "n1": "سوړ (soṛ) is cold. The retroflex ṛ is a flap with the tongue curled back. Its feminine drops the vowel and changes it: سړه (səṛa), as in دا ډبره سړه ده (dā ḍabára səṛa da)."
+      "look": "Only the ring under the ر (r) differs from سور (sur), red: سوړ (soṛ) has the retroflex ṛ."
+    examples:
+      "دا چای سوړ دی.":
+        native: "This tea is cold."
+        bases:
+          "دا": "this"
+          "چای": "tea"
+          "سوړ": "cold"
+          "دی": "is"
+      "دا کور سوړ دی.":
+        native: "This house is cold."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "سوړ": "cold"
+          "دی": "is"
+  "ps-0405":
+    native: "red"
+    notes:
+      "n1": "سور (sur) is red. Its feminine is سره (səra), as in دا کوټه سره ده (dā koṭa səra da); the same spelling also writes the word for with."
+      "look": "Only the ring under the ر (r) differs from سوړ (soṛ), cold: سور (sur) has the plain r."
+    examples:
+      "دا چای سور دی.":
+        native: "This tea is red."
+        bases:
+          "دا": "this"
+          "چای": "tea"
+          "سور": "red"
+          "دی": "is"
+      "دا کوټه سره ده.":
+        native: "This room is red."
+        bases:
+          "دا": "this"
+          "کوټه": "room"
+          "سره": "red"
+          "ده": "is"
+  "ps-0406":
+    native: "palace, large building"
+    notes:
+      "n1": "ماڼۍ (māṇə́y) has the retroflex ṇ. A word that ends in əy (ۍ) is always feminine, so the verb is ده (da). The stress is on the last syllable."
+    examples:
+      "دا ماڼۍ غټه ده.":
+        native: "This palace is big."
+        bases:
+          "دا": "this"
+          "ماڼۍ": "palace"
+          "غټه": "big"
+          "ده": "is"
+      "ماڼۍ دلته ده.":
+        native: "The palace is here."
+        bases:
+          "ماڼۍ": "palace"
+          "دلته": "here"
+          "ده": "is"
+  "ps-0407":
+    native: "ear"
+    notes:
+      "n1": "غوږ (ġwaǵ) is masculine. Its last letter ږ (ǵ) is a retroflex sound in Kandahar; other dialects say it as g, zh or y, so the word sounds different in other places."
+    examples:
+      "زما غوږ سوړ دی.":
+        native: "My ear is cold."
+        bases:
+          "زما": "my"
+          "غوږ": "ear"
+          "سوړ": "cold"
+          "دی": "is"
+      "ستا غوږ ښه دی؟":
+        native: "Is your ear all right?"
+        bases:
+          "ستا": "your"
+          "غوږ": "ear"
+          "ښه": "good"
+          "دی": "is"
+  "ps-0408":
+    native: "a little, few"
+    notes:
+      "n1": "لږ (ləǵ) goes before the noun it measures: لږ اوبه (ləǵ óbə), a little water. Like غوږ (ġwaǵ), it ends in the retroflex ǵ."
+    examples:
+      "لږ اوبه، مهرباني وکړئ.":
+        native: "A little water, please."
+        bases:
+          "لږ": "a little"
+          "اوبه": "water"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+      "لږ چای، مهرباني وکړئ.":
+        native: "A little tea, please."
+        bases:
+          "لږ": "a little"
+          "چای": "tea"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+  "ps-0409":
+    native: "forest"
+    notes:
+      "n1": "ځنګل (źəngəl) is masculine and starts with the dz of adds in Kandahar. The ng is the ng of sing followed by a g. To say in the forest, put په (pə) before it and کې (ke) after it."
+      "look": "Only the dots differ from څنګل (śəngəl), elbow: ځنګل (źəngəl) starts with dz."
+    examples:
+      "دا ځنګل غټ دی.":
+        native: "This forest is big."
+        bases:
+          "دا": "this"
+          "ځنګل": "forest"
+          "غټ": "big"
+          "دی": "is"
+      "زما کور په ځنګل کې دی.":
+        native: "My house is in the forest."
+        bases:
+          "زما": "my"
+          "کور": "house"
+          "په": "in"
+          "ځنګل": "forest"
+          "کې": "in"
+          "دی": "is"
+  "ps-0410":
+    native: "elbow"
+    notes:
+      "n1": "څنګل (śəngəl) is feminine and starts with the ts of cats in Kandahar. It is the same as ځنګل (źəngəl), forest, except for the first sound, ts against dz."
+      "look": "Only the dots differ from ځنګل (źəngəl), forest: څنګل (śəngəl) starts with ts."
+    examples:
+      "زما څنګل سړه ده.":
+        native: "My elbow is cold."
+        bases:
+          "زما": "my"
+          "څنګل": "elbow"
+          "سړه": "cold"
+          "ده": "is"
+      "ستا څنګل ښه ده؟":
+        native: "Is your elbow all right?"
+        bases:
+          "ستا": "your"
+          "څنګل": "elbow"
+          "ښه": "good"
+          "ده": "is"
+  "ps-0411":
+    native: "language, tongue"
+    notes:
+      "n1": "ژبه (žə́ba) is feminine and means both the tongue and a language. It starts with the zh of vision, and the stress is on the first syllable. The plural is ژبې (žə́be)."
+    examples:
+      "دا ژبه ښه ده.":
+        native: "This language is good."
+        bases:
+          "دا": "this"
+          "ژبه": "language"
+          "ښه": "good"
+          "ده": "is"
+      "پښتو ښه ژبه ده.":
+        native: "Pashto is a good language."
+        bases:
+          "پښتو": "Pashto"
+          "ښه": "good"
+          "ژبه": "language"
+          "ده": "is"
+  "ps-0412":
+    native: "yellow"
+    notes:
+      "n1": "ژېړ (žeṛ) is yellow. It has the zh of vision and the retroflex ṛ. Its feminine is ژېړه (žeṛa)."
+    examples:
+      "دا چای ژېړ دی.":
+        native: "This tea is yellow."
+        bases:
+          "دا": "this"
+          "چای": "tea"
+          "ژېړ": "yellow"
+          "دی": "is"
+      "دا کور ژېړ دی.":
+        native: "This house is yellow."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "ژېړ": "yellow"
+          "دی": "is"

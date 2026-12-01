@@ -1,0 +1,40 @@
+# Unit 25 of the Pashto A1 path: the present of to be. Source read: en.wikipedia.org Pashto grammar, the auxiliary to be, present (zə yəm, tə ye, day, da, muǵ yū, tāso yəy, di); the forms are those taught in ps-pronouns and ps-first-words.
+# The ipa of every form is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["زه", "ته", "هغه (m)", "دا (f)", "موږ", "تاسو", "دوی"]
+  entries:
+    - lemma: "یم"
+      key: "yam"
+      reading: "yəm"
+      ipa: "jəm"
+      forms:
+        "زه": "یم"
+        "ته": "یې"
+        "هغه (m)": "دی"
+        "دا (f)": "ده"
+        "موږ": "یو"
+        "تاسو": "یئ"
+        "دوی": "دي"
+      readings:
+        "زه": "yəm"
+        "ته": "yē"
+        "هغه (m)": "day"
+        "دا (f)": "da"
+        "موږ": "yu"
+        "تاسو": "yəy"
+        "دوی": "di"
+      ipas:
+        "زه": "jəm"
+        "ته": "je"
+        "هغه (m)": "daj"
+        "دا (f)": "da"
+        "موږ": "ju"
+        "تاسو": "jəj"
+        "دوی": "di"

@@ -1,0 +1,71 @@
+# Unit ps-work of the Pashto A1 path: work words (student, company, tailor, money, hospital). Sources read: en.wiktionary.org entries of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-work"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "work"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-2500"
+    target: "طالب"
+    reading: "tālib"
+    ipa: "tɑlib"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%84%D8%A8" }]
+    bases: "self"
+    examples:
+      - { target: "دا طالب دی.", reading: "dā tālib day.", ipa: "dɑ tɑlib daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "طالب", base: "طالب", reading: "tālib" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما طالب ښه دی.", reading: "zmā tālib x̌ə day.", ipa: "zmɑ tɑlib ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "طالب", base: "طالب", reading: "tālib" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2501"
+    target: "شرکت"
+    reading: "širkát"
+    ipa: "ʃirˈkat"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%DA%A9%D8%AA" }]
+    bases: "self"
+    examples:
+      - { target: "دا شرکت دی.", reading: "dā širkát day.", ipa: "dɑ ʃirˈkat daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "شرکت", base: "شرکت", reading: "širkát" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما شرکت ښه دی.", reading: "zmā širkát x̌ə day.", ipa: "zmɑ ʃirˈkat ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "شرکت", base: "شرکت", reading: "širkát" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2502"
+    target: "درزي"
+    reading: "darzí"
+    ipa: "darˈzi"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%B2%D9%8A" }]
+    bases: "self"
+    examples:
+      - { target: "دا درزي دی.", reading: "dā darzí day.", ipa: "dɑ darˈzi daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "درزي", base: "درزي", reading: "darzí" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما درزي ښه دی.", reading: "zmā darzí x̌ə day.", ipa: "zmɑ darˈzi ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "درزي", base: "درزي", reading: "darzí" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2503"
+    target: "روپۍ"
+    reading: "rupəi"
+    ipa: "rupəi"
+    pos: "noun"
+    gender: "f"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D9%BE%DB%8D" }]
+    bases: "self"
+    examples:
+      - { target: "دا روپۍ ده.", reading: "dā rupəi da.", ipa: "dɑ rupəi da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "روپۍ", base: "روپۍ", reading: "rupəi" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ستا روپۍ ښه ده؟", reading: "stā rupəi x̌ə da?", ipa: "stɑ rupəi ʂə da", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "روپۍ", base: "روپۍ", reading: "rupəi" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-2504"
+    target: "روغتون"
+    reading: "roġtún"
+    ipa: "roɣˈtun"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%BA%D8%AA%D9%88%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا روغتون دی.", reading: "dā roġtún day.", ipa: "dɑ roɣˈtun daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "روغتون", base: "روغتون", reading: "roġtún" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "روغتون دلته دی.", reading: "roġtún də́lta day.", ipa: "roɣˈtun ˈdəlta daj", bases: [{ word: "روغتون", base: "روغتون", reading: "roġtún" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }

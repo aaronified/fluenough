@@ -1,0 +1,65 @@
+schema: 1
+id: "ps-en-market"
+kind: "layer"
+core: "ps-market"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Market"
+license: "CC-BY-SA-4.0"
+description: "Money and prices, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-2900":
+    native: "money"
+    notes:
+      "n1": "پيسې (paise) ends like a plural, and in the examples here it takes the verb دي (di), as اوبه (óbə) does."
+    examples:
+      "دا پيسې دي.":
+        native: "This is money."
+        bases:
+          "دا": "this"
+          "پيسې": "money"
+          "دي": "are"
+      "پيسې دلته دي.":
+        native: "The money is here."
+        bases:
+          "پيسې": "money"
+          "دلته": "here"
+          "دي": "are"
+  "ps-2901":
+    native: "expensive"
+    notes:
+      "n1": "ګران (grān) says that something costs a lot, as in دا چای ګران دی (dā čāy grān day). The entry also gives it the meaning dear, loved."
+    examples:
+      "دا چای ګران دی.":
+        native: "This tea is expensive."
+        bases:
+          "دا": "this"
+          "چای": "tea"
+          "ګران": "expensive"
+          "دی": "is"
+      "دا کور ګران دی.":
+        native: "This house is expensive."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "ګران": "expensive"
+          "دی": "is"
+  "ps-2902":
+    native: "cheap"
+    notes:
+      "n1": "ارزان (arzān) says that something costs little. Its feminine form is ارزانه (arzāna), so a feminine noun takes it: دا ډوډۍ ارزانه ده (dā ḍoḍə́y arzāna da)."
+    examples:
+      "دا کور ارزان دی.":
+        native: "This house is cheap."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "ارزان": "cheap"
+          "دی": "is"
+      "دا ډوډۍ ارزانه ده.":
+        native: "This bread is cheap."
+        bases:
+          "دا": "this"
+          "ډوډۍ": "bread"
+          "ارزانه": "cheap (feminine)"
+          "ده": "is"

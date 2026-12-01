@@ -1,0 +1,76 @@
+# Unit 2 grammar topic retroflex-consonants. Sources read: en.wikipedia.org Pashto alphabet (retroflex letters with a small ring) and the Wiktionary entries of the words. Rows use only words taught earlier or in the unit.
+schema: 1
+id: "ps-grammar-retroflex-consonants"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "ر ړ"
+      key: "r-rr"
+      reading: "r ṛ"
+      ipa: "r ɽ"
+      forms:
+        "first": "سور"
+        "second": "سوړ"
+      readings:
+        "first": "sur"
+        "second": "soṛ"
+      ipas:
+        "first": "sur"
+        "second": "soɽ"
+    - lemma: "سره سړه"
+      key: "sr-srr"
+      reading: "səra səṛa"
+      ipa: "səra səɽa"
+      forms:
+        "first": "سره"
+        "second": "سړه"
+      readings:
+        "first": "səra"
+        "second": "səṛa"
+      ipas:
+        "first": "səra"
+        "second": "səɽa"
+    - lemma: "د ډ"
+      key: "d-dd"
+      reading: "d ḍ"
+      ipa: "d ɖ"
+      forms:
+        "first": "دوه"
+        "second": "ډک"
+      readings:
+        "first": "dwa"
+        "second": "ḍak"
+      ipas:
+        "first": "dwa"
+        "second": "ɖak"
+    - lemma: "ت ټ"
+      key: "t-tt"
+      reading: "t ṭ"
+      ipa: "t ʈ"
+      forms:
+        "first": "ته"
+        "second": "غټ"
+      readings:
+        "first": "tə"
+        "second": "ġaṭ"
+      ipas:
+        "first": "tə"
+        "second": "ɣaʈ"
+    - lemma: "ن ڼ"
+      key: "n-nn"
+      reading: "n ṇ"
+      ipa: "n ɳ"
+      forms:
+        "first": "نوم"
+        "second": "ماڼۍ"
+      readings:
+        "first": "num"
+        "second": "māṇə́y"
+      ipas:
+        "first": "num"
+        "second": "mɑˈɳəj"

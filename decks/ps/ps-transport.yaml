@@ -1,0 +1,71 @@
+# Pashto A1 word unit ps-transport. Sources read: en.wiktionary.org entry of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-transport"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-3100"
+    target: "الوتکه"
+    reading: "alwatə́ka"
+    ipa: "alwaˈtəka"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88%D8%AA%DA%A9%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا الوتکه ده.", reading: "dā alwatə́ka da.", ipa: "dɑ alwaˈtəka da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "الوتکه", base: "الوتکه", reading: "alwatə́ka" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "الوتکه دلته ده.", reading: "alwatə́ka də́lta da.", ipa: "alwaˈtəka ˈdəlta da", bases: [{ word: "الوتکه", base: "الوتکه", reading: "alwatə́ka" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3101"
+    target: "بس"
+    reading: "bas"
+    ipa: "bas"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B3" }]
+    bases: "self"
+    examples:
+      - { target: "دا بس دی.", reading: "dā bas day.", ipa: "dɑ bas daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بس", base: "بس", reading: "bas" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما بس ښه دی.", reading: "zmā bas x̌ə day.", ipa: "zmɑ bas ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "بس", base: "بس", reading: "bas" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3102"
+    target: "ګاډی"
+    reading: "gāḍay"
+    ipa: "ɡɑɖaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AB%D8%A7%DA%89%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا ګاډی دی.", reading: "dā gāḍay day.", ipa: "dɑ ɡɑɖaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ګاډی", base: "ګاډی", reading: "gāḍay" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "ګاډی دلته دی.", reading: "gāḍay də́lta day.", ipa: "ɡɑɖaj ˈdəlta daj", bases: [{ word: "ګاډی", base: "ګاډی", reading: "gāḍay" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3103"
+    target: "اورګاډی"
+    reading: "orgā́ḍay"
+    ipa: "orˈɡɑɖaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B1%DA%AB%D8%A7%DA%89%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا اورګاډی دی.", reading: "dā orgā́ḍay day.", ipa: "dɑ orˈɡɑɖaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "اورګاډی", base: "اورګاډی", reading: "orgā́ḍay" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما اورګاډی ښه دی.", reading: "zmā orgā́ḍay x̌ə day.", ipa: "zmɑ orˈɡɑɖaj ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "اورګاډی", base: "اورګاډی", reading: "orgā́ḍay" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3104"
+    target: "بېړۍ"
+    reading: "beṛə́y"
+    ipa: "beˈɽəj"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%DB%90%DA%93%DB%8D" }]
+    bases: "self"
+    examples:
+      - { target: "دا بېړۍ ده.", reading: "dā beṛə́y da.", ipa: "dɑ beˈɽəj da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بېړۍ", base: "بېړۍ", reading: "beṛə́y" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "بېړۍ دلته ده.", reading: "beṛə́y də́lta da.", ipa: "beˈɽəj ˈdəlta da", bases: [{ word: "بېړۍ", base: "بېړۍ", reading: "beṛə́y" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }

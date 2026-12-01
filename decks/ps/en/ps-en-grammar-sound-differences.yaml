@@ -1,0 +1,22 @@
+schema: 1
+id: "ps-en-grammar-sound-differences"
+kind: "layer"
+core: "ps-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pashto sounds that are easy to confuse"
+license: "CC-BY-SA-4.0"
+description: "Five pairs of words that show sounds an English speaker is likely to mix up: ts and dz, zh and the retroflex ǵ, s and the retroflex x̌, sh and the retroflex x̌, g and the throat ġ. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Pashto sounds that are easy to confuse"
+  slot_name: "word"
+  slots:
+    "first": "the first word"
+    "second": "the second word"
+  entries:
+    "ts-dz": "ځنګل (źəngəl), forest, starts with ځ (ź), said dz; څنګل (śəngəl), elbow, starts with څ (ś), said ts. Only the voicing differs."
+    "zh-gh": "ژېړ (žeṛ), yellow, starts with ژ (ž), the zh of vision; لږ (ləǵ), a little, ends in ږ (ǵ), the retroflex sound of Kandahar."
+    "s-x": "سور (sur), red, starts with س (s), the s of sea; ښه (x̌ə), good, starts with ښ (x̌), the retroflex sh of Kandahar."
+    "sh-x": "شپه (špa), night, starts with ش (š), the sh of shoot; ښه (x̌ə), good, starts with ښ (x̌), the retroflex sh of Kandahar, with the tongue curled back."
+    "g-gh": "انګلیسي (inglisí), English, has ګ (g), the g of get; غوږ (ġwaǵ), ear, has غ (ġ), a voiced rasp in the throat."
+  notes: "In Kandahar, the dotted letters ځ (ź), څ (ś), ږ (ǵ) and ښ (x̌) are said as dz, ts, a retroflex zh and a retroflex sh. Other dialects say them differently, so a word can sound different in another place, but it is spelled the same."

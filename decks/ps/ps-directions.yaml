@@ -1,0 +1,117 @@
+# Pashto A1 word unit ps-directions. Sources read: en.wiktionary.org entry of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-directions"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-3000"
+    target: "شمال"
+    reading: "šimā́l"
+    ipa: "ʃiˈmɑl"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%A7%D9%84" }]
+    bases: "self"
+    examples:
+      - { target: "شمال دلته دی.", reading: "šimā́l də́lta day.", ipa: "ʃiˈmɑl ˈdəlta daj", bases: [{ word: "شمال", base: "شمال", reading: "šimā́l" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "شمال هلته دی.", reading: "šimā́l hálta day.", ipa: "ʃiˈmɑl ˈhalta daj", bases: [{ word: "شمال", base: "شمال", reading: "šimā́l" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3001"
+    target: "جنوب"
+    reading: "junúb"
+    ipa: "dʒuˈnub"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D9%88%D8%A8" }]
+    bases: "self"
+    examples:
+      - { target: "جنوب دلته دی.", reading: "junúb də́lta day.", ipa: "dʒuˈnub ˈdəlta daj", bases: [{ word: "جنوب", base: "جنوب", reading: "junúb" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "جنوب هلته دی.", reading: "junúb hálta day.", ipa: "dʒuˈnub ˈhalta daj", bases: [{ word: "جنوب", base: "جنوب", reading: "junúb" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3002"
+    target: "ختيځ"
+    reading: "xətíź"
+    ipa: "xəˈtidz"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%AA%D9%8A%DA%81" }]
+    bases: "self"
+    examples:
+      - { target: "ختيځ دلته دی.", reading: "xətíź də́lta day.", ipa: "xəˈtidz ˈdəlta daj", bases: [{ word: "ختيځ", base: "ختيځ", reading: "xətíź" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "ختيځ هلته دی.", reading: "xətíź hálta day.", ipa: "xəˈtidz ˈhalta daj", bases: [{ word: "ختيځ", base: "ختيځ", reading: "xətíź" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3003"
+    target: "لوېديځ"
+    reading: "loedíź"
+    ipa: "loeˈdidz"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%88%DB%90%D8%AF%D9%8A%DA%81" }]
+    bases: "self"
+    examples:
+      - { target: "لوېديځ دلته دی.", reading: "loedíź də́lta day.", ipa: "loeˈdidz ˈdəlta daj", bases: [{ word: "لوېديځ", base: "لوېديځ", reading: "loedíź" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "لوېديځ هلته دی.", reading: "loedíź hálta day.", ipa: "loeˈdidz ˈhalta daj", bases: [{ word: "لوېديځ", base: "لوېديځ", reading: "loedíź" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3004"
+    target: "منځ"
+    reading: "manź"
+    ipa: "mandz"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%DA%81" }]
+    bases: "self"
+    examples:
+      - { target: "منځ دلته دی.", reading: "manź də́lta day.", ipa: "mandz ˈdəlta daj", bases: [{ word: "منځ", base: "منځ", reading: "manź" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "منځ هلته دی.", reading: "manź hálta day.", ipa: "mandz ˈhalta daj", bases: [{ word: "منځ", base: "منځ", reading: "manź" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3005"
+    target: "څنګ"
+    reading: "śang"
+    ipa: "tsaŋɡ"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%85%D9%86%DA%AB" }]
+    bases: "self"
+    examples:
+      - { target: "څنګ دلته دی.", reading: "śang də́lta day.", ipa: "tsaŋɡ ˈdəlta daj", bases: [{ word: "څنګ", base: "څنګ", reading: "śang" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "څنګ هلته دی.", reading: "śang hálta day.", ipa: "tsaŋɡ ˈhalta daj", bases: [{ word: "څنګ", base: "څنګ", reading: "śang" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3006"
+    target: "لار"
+    reading: "lār"
+    ipa: "lɑr"
+    pos: "noun"
+    gender: "f"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "لار دلته ده.", reading: "lār də́lta da.", ipa: "lɑr ˈdəlta da", bases: [{ word: "لار", base: "لار", reading: "lār" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "لار هلته ده.", reading: "lār hálta da.", ipa: "lɑr ˈhalta da", bases: [{ word: "لار", base: "لار", reading: "lār" }, { word: "هلته", base: "هلته", reading: "hálta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-3007"
+    target: "نږدې"
+    reading: "niǵdé"
+    ipa: "niʐˈde"
+    pos: "adj"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%DA%96%D8%AF%DB%90" }]
+    bases: "self"
+    examples:
+      - { target: "دا ښار نږدې دی.", reading: "dā x̌ār niǵdé day.", ipa: "dɑ ʂɑr niʐˈde daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ښار", base: "ښار", reading: "x̌ār" }, { word: "نږدې", base: "نږدې", reading: "niǵdé" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ښوونځی نږدې دی.", reading: "dā x̌owanźáy niǵdé day.", ipa: "dɑ ʂowanˈdzaj niʐˈde daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ښوونځی", base: "ښوونځی", reading: "x̌owanźáy" }, { word: "نږدې", base: "نږدې", reading: "niǵdé" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-3008"
+    target: "لرې"
+    reading: "lə́re"
+    ipa: "ˈləre"
+    pos: "adj"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%B1%DB%90" }]
+    bases: "self"
+    examples:
+      - { target: "دا کلی لرې دی.", reading: "dā kəlay lə́re day.", ipa: "dɑ kəlaj ˈləre daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کلی", base: "کلی", reading: "kəlay" }, { word: "لرې", base: "لرې", reading: "lə́re" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ښار لرې دی.", reading: "dā x̌ār lə́re day.", ipa: "dɑ ʂɑr ˈləre daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ښار", base: "ښار", reading: "x̌ār" }, { word: "لرې", base: "لرې", reading: "lə́re" }, { word: "دی", base: "دی", reading: "day" }] }

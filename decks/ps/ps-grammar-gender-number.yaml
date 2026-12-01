@@ -1,0 +1,168 @@
+# Unit 15 of the Pashto A1 path: gender and the plural of nouns. Sources read: en.wikipedia.org Pashto grammar (noun gender and plural endings: -úna, -e, -ān, the irregular kinship plurals) and the Wiktionary entries and declension tables of each noun. Plural readings are written by those rules.
+# The ipa of every form is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-grammar-gender-number"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["singular", "plural"]
+  entries:
+    - lemma: "کور"
+      key: "kor"
+      reading: "kor"
+      ipa: "kor"
+      forms:
+        "singular": "کور"
+        "plural": "کورونه"
+      readings:
+        "singular": "kor"
+        "plural": "korúna"
+      ipas:
+        "singular": "kor"
+        "plural": "koˈruna"
+    - lemma: "غوږ"
+      key: "ghwag"
+      reading: "ġwaǵ"
+      ipa: "ɣwaʐ"
+      forms:
+        "singular": "غوږ"
+        "plural": "غوږونه"
+      readings:
+        "singular": "ġwaǵ"
+        "plural": "ġwaǵúna"
+      ipas:
+        "singular": "ɣwaʐ"
+        "plural": "ɣwaˈʐuna"
+    - lemma: "ښار"
+      key: "xar"
+      reading: "x̌ār"
+      ipa: "ʂɑr"
+      forms:
+        "singular": "ښار"
+        "plural": "ښارونه"
+      readings:
+        "singular": "x̌ār"
+        "plural": "x̌ārúna"
+      ipas:
+        "singular": "ʂɑr"
+        "plural": "ʂɑˈruna"
+    - lemma: "ډبره"
+      key: "dabra"
+      reading: "ḍabára"
+      ipa: "ɖaˈbara"
+      forms:
+        "singular": "ډبره"
+        "plural": "ډبرې"
+      readings:
+        "singular": "ḍabára"
+        "plural": "ḍabáre"
+      ipas:
+        "singular": "ɖaˈbara"
+        "plural": "ɖaˈbare"
+    - lemma: "ژبه"
+      key: "zhaba"
+      reading: "žə́ba"
+      ipa: "ˈʒəba"
+      forms:
+        "singular": "ژبه"
+        "plural": "ژبې"
+      readings:
+        "singular": "žə́ba"
+        "plural": "žə́be"
+      ipas:
+        "singular": "ˈʒəba"
+        "plural": "ˈʒəbe"
+    - lemma: "پوښتنه"
+      key: "poxtna"
+      reading: "pox̌təna"
+      ipa: "poʂtəna"
+      forms:
+        "singular": "پوښتنه"
+        "plural": "پوښتنې"
+      readings:
+        "singular": "pox̌təna"
+        "plural": "pox̌təne"
+      ipas:
+        "singular": "poʂtəna"
+        "plural": "poʂtəne"
+    - lemma: "میاشت"
+      key: "miasht"
+      reading: "miāšt"
+      ipa: "miɑʃt"
+      forms:
+        "singular": "میاشت"
+        "plural": "میاشتې"
+      readings:
+        "singular": "miāšt"
+        "plural": "miāšte"
+      ipas:
+        "singular": "miɑʃt"
+        "plural": "miɑʃte"
+    - lemma: "ملګری"
+      key: "malgray"
+      reading: "məlgəray"
+      ipa: "məlɡəraj"
+      forms:
+        "singular": "ملګری"
+        "plural": "ملګري"
+      readings:
+        "singular": "məlgəray"
+        "plural": "məlgəri"
+      ipas:
+        "singular": "məlɡəraj"
+        "plural": "məlɡəri"
+    - lemma: "درزي"
+      key: "darzi"
+      reading: "darzí"
+      ipa: "darˈzi"
+      forms:
+        "singular": "درزي"
+        "plural": "درزیان"
+      readings:
+        "singular": "darzí"
+        "plural": "darzyā́n"
+      ipas:
+        "singular": "darˈzi"
+        "plural": "darzˈjɑn"
+    - lemma: "لور"
+      key: "lur"
+      reading: "lur"
+      ipa: "lur"
+      forms:
+        "singular": "لور"
+        "plural": "لوڼې"
+      readings:
+        "singular": "lur"
+        "plural": "lúṇe"
+      ipas:
+        "singular": "lur"
+        "plural": "ˈluɳe"
+    - lemma: "ورور"
+      key: "wror"
+      reading: "wror"
+      ipa: "wror"
+      forms:
+        "singular": "ورور"
+        "plural": "وروڼه"
+      readings:
+        "singular": "wror"
+        "plural": "wrúṇa"
+      ipas:
+        "singular": "wror"
+        "plural": "ˈwruɳa"
+    - lemma: "زوی"
+      key: "zoy"
+      reading: "zoy"
+      ipa: "zoj"
+      forms:
+        "singular": "زوی"
+        "plural": "زامن"
+      readings:
+        "singular": "zoy"
+        "plural": "zāmə́n"
+      ipas:
+        "singular": "zoj"
+        "plural": "zɑˈmən"

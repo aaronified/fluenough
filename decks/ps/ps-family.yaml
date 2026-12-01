@@ -1,0 +1,146 @@
+# Unit 5 of the Pashto A1 path (ps-family): the family words. Sources read: en.wiktionary.org entries of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-family"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-1500"
+    target: "بابا"
+    reading: "bābā́"
+    ipa: "bɑˈbɑ"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%A8%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "دا بابا دی.", reading: "dā bābā́ day.", ipa: "dɑ bɑˈbɑ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بابا", base: "بابا", reading: "bābā́" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما بابا ښه دی.", reading: "zmā bābā́ x̌ə day.", ipa: "zmɑ bɑˈbɑ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "بابا", base: "بابا", reading: "bābā́" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1501"
+    target: "لور"
+    reading: "lur"
+    ipa: "lur"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا لور ده.", reading: "dā lur da.", ipa: "dɑ lur da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "لور", base: "لور", reading: "lur" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ستا لور ښه ده؟", reading: "stā lur x̌ə da?", ipa: "stɑ lur ʂə da", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "لور", base: "لور", reading: "lur" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-1502"
+    target: "نيا"
+    reading: "nyā"
+    ipa: "njɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%8A%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "دا نيا ده.", reading: "dā nyā da.", ipa: "dɑ njɑ da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "نيا", base: "نيا", reading: "nyā" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ستا نيا ښه ده؟", reading: "stā nyā x̌ə da?", ipa: "stɑ njɑ ʂə da", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "نيا", base: "نيا", reading: "nyā" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-1503"
+    target: "خور"
+    reading: "xor"
+    ipa: "xor"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا خور ده.", reading: "dā xor da.", ipa: "dɑ xor da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "خور", base: "خور", reading: "xor" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ستا خور ښه ده؟", reading: "stā xor x̌ə da?", ipa: "stɑ xor ʂə da", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "خور", base: "خور", reading: "xor" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-1504"
+    target: "ورور"
+    reading: "wror"
+    ipa: "wror"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%88%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا ورور دی.", reading: "dā wror day.", ipa: "dɑ wror daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ورور", base: "ورور", reading: "wror" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ورور ښه دی.", reading: "zmā wror x̌ə day.", ipa: "zmɑ wror ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ورور", base: "ورور", reading: "wror" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1505"
+    target: "ماما"
+    reading: "māmā́"
+    ipa: "mɑˈmɑ"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%85%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "دا ماما دی.", reading: "dā māmā́ day.", ipa: "dɑ mɑˈmɑ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ماما", base: "ماما", reading: "māmā́" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ماما ښه دی.", reading: "zmā māmā́ x̌ə day.", ipa: "zmɑ mɑˈmɑ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ماما", base: "ماما", reading: "māmā́" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1506"
+    target: "زوی"
+    reading: "zoy"
+    ipa: "zoj"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%88%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا زوی دی.", reading: "dā zoy day.", ipa: "dɑ zoj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "زوی", base: "زوی", reading: "zoy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما زوی ښه دی.", reading: "zmā zoy x̌ə day.", ipa: "zmɑ zoj ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "زوی", base: "زوی", reading: "zoy" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1507"
+    target: "کاکا"
+    reading: "kākā"
+    ipa: "kɑkɑ"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%A9%D8%A7" }]
+    bases: "self"
+    examples:
+      - { target: "دا کاکا دی.", reading: "dā kākā day.", ipa: "dɑ kɑkɑ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کاکا", base: "کاکا", reading: "kākā" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کاکا ښه دی.", reading: "zmā kākā x̌ə day.", ipa: "zmɑ kɑkɑ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کاکا", base: "کاکا", reading: "kākā" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1508"
+    target: "مېړۀ"
+    reading: "méṛə"
+    ipa: "ˈmeɽə"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%DB%90%DA%93%DB%80" }]
+    bases: "self"
+    examples:
+      - { target: "دا مېړۀ دی.", reading: "dā méṛə day.", ipa: "dɑ ˈmeɽə daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "مېړۀ", base: "مېړۀ", reading: "méṛə" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما مېړۀ ښه دی.", reading: "zmā méṛə x̌ə day.", ipa: "zmɑ ˈmeɽə ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "مېړۀ", base: "مېړۀ", reading: "méṛə" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1509"
+    target: "کورنۍ"
+    reading: "koranə́y"
+    ipa: "koraˈnəj"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1%D9%86%DB%8D" }]
+    bases: "self"
+    examples:
+      - { target: "دا کورنۍ ده.", reading: "dā koranə́y da.", ipa: "dɑ koraˈnəj da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کورنۍ", base: "کورنۍ", reading: "koranə́y" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "ستا کورنۍ ښه ده؟", reading: "stā koranə́y x̌ə da?", ipa: "stɑ koraˈnəj ʂə da", bases: [{ word: "ستا", base: "ستا", reading: "stā" }, { word: "کورنۍ", base: "کورنۍ", reading: "koranə́y" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-1510"
+    target: "لمسی"
+    reading: "lmasáy"
+    ipa: "lmaˈsaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%B3%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا لمسی دی.", reading: "dā lmasáy day.", ipa: "dɑ lmaˈsaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "لمسی", base: "لمسی", reading: "lmasáy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما لمسی ښه دی.", reading: "zmā lmasáy x̌ə day.", ipa: "zmɑ lmaˈsaj ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "لمسی", base: "لمسی", reading: "lmasáy" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-1590"
+    kind: "set"
+    members: [{ ref: "ps-0113" }, { ref: "ps-0114" }, { ref: "ps-1500" }, { ref: "ps-1501" }, { ref: "ps-1502" }, { ref: "ps-1503" }, { ref: "ps-1504" }, { ref: "ps-1505" }, { ref: "ps-1506" }, { ref: "ps-1507" }, { ref: "ps-1508" }, { ref: "ps-1509" }, { ref: "ps-1510" }]

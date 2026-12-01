@@ -1,0 +1,145 @@
+schema: 1
+id: "ps-en-questions"
+kind: "layer"
+core: "ps-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Questions"
+license: "CC-BY-SA-4.0"
+description: "Question words (how, when, how much, why, which, how many) and the word for a question, each with two example sentences. What, who and where are in the first words. A set card teaches the nine question words together. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-1300":
+    native: "how"
+    notes:
+      "n1": "څنګه (śənga) asks how, and is the question in ته څنګه یې؟ (tə śənga yē?), how are you? The n before g is said like the ng of sing."
+    examples:
+      "هغه څنګه دی؟":
+        native: "How is he?"
+        bases:
+          "هغه": "he"
+          "څنګه": "how"
+          "دی": "is"
+      "ستا ماشوم څنګه دی؟":
+        native: "How is your child?"
+        bases:
+          "ستا": "your"
+          "ماشوم": "child"
+          "څنګه": "how"
+          "دی": "is"
+  "ps-1301":
+    native: "when"
+    notes:
+      "n1": "کله (kə́la) asks when and is stressed on the first syllable. As in ډوډۍ کله ده؟ (ḍoḍə́y kə́la da?), when is the meal?"
+    examples:
+      "ډوډۍ کله ده؟":
+        native: "When is the meal?"
+        bases:
+          "ډوډۍ": "bread"
+          "کله": "when"
+          "ده": "is"
+      "هغه کله دلته دی؟":
+        native: "When is he here?"
+        bases:
+          "هغه": "he"
+          "کله": "when"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1302":
+    native: "how much, how many"
+    notes:
+      "n1": "څومره (śumrá) asks how much or how many and is stressed on the last syllable. It is the word for asking a price, as in دا ډوډۍ څومره ده؟ (dā ḍoḍə́y śumrá da?). The verb agrees with the thing: ده (da) for the feminine ډوډۍ (ḍoḍə́y), دي (di) for the plural اوبه (óbə)."
+    examples:
+      "دا ډوډۍ څومره ده؟":
+        native: "How much is this bread?"
+        bases:
+          "دا": "this"
+          "ډوډۍ": "bread"
+          "څومره": "how much"
+          "ده": "is"
+      "اوبه څومره دي؟":
+        native: "How much is the water?"
+        bases:
+          "اوبه": "water"
+          "څومره": "how much"
+          "دي": "are"
+  "ps-1303":
+    native: "why"
+    notes:
+      "n1": "ولې (walé) asks why and is stressed on the last syllable. It follows the subject: ته ولې دلته یې؟ (tə walé də́lta yē?)."
+    examples:
+      "ته ولې دلته یې؟":
+        native: "Why are you here?"
+        bases:
+          "ته": "you"
+          "ولې": "why"
+          "دلته": "here"
+          "یې": "are"
+      "هغه ولې دلته دی؟":
+        native: "Why is he here?"
+        bases:
+          "هغه": "he"
+          "ولې": "why"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1304":
+    native: "which"
+    notes:
+      "n1": "کوم (kom) asks which. It stands before its noun, کوم کور (kom kor), which house, or alone, ستا کور کوم دی؟ (stā kor kom day?)."
+    examples:
+      "کوم کور لوی دی؟":
+        native: "Which house is big?"
+        bases:
+          "کوم": "which"
+          "کور": "house"
+          "لوی": "big"
+          "دی": "is"
+      "ستا کور کوم دی؟":
+        native: "Which one is your house?"
+        bases:
+          "ستا": "your"
+          "کور": "house"
+          "کوم": "which"
+          "دی": "is"
+  "ps-1305":
+    native: "how many"
+    notes:
+      "n1": "څو (śo) asks how many and stands right before the plural noun it counts: څو کوټې (śo kóṭe), how many rooms. The answer is a number, as in درې کوټې (dre kóṭe), three rooms."
+    examples:
+      "ستا کور څو کوټې لري؟":
+        native: "How many rooms does your house have?"
+        bases:
+          "ستا": "your"
+          "کور": "house"
+          "څو": "how many"
+          "کوټې": "rooms"
+          "لري": "has"
+      "زموږ کور څو کوټې لري؟":
+        native: "How many rooms does our house have?"
+        bases:
+          "زموږ": "our"
+          "کور": "house"
+          "څو": "how many"
+          "کوټې": "rooms"
+          "لري": "has"
+  "ps-1306":
+    native: "question"
+    notes:
+      "n1": "پوښتنه (pox̌təna) is a feminine noun, so the verb is ده (da) and the adjective is ښه (x̌ə). The plural, like that of other feminine nouns in -a, ends in -e: پوښتنې (pox̌təne)."
+    examples:
+      "ستا پوښتنه څه ده؟":
+        native: "What is your question?"
+        bases:
+          "ستا": "your"
+          "پوښتنه": "question"
+          "څه": "what"
+          "ده": "is"
+      "دا پوښتنه ښه ده.":
+        native: "This is a good question."
+        bases:
+          "دا": "this"
+          "پوښتنه": "question"
+          "ښه": "good"
+          "ده": "is"
+  "ps-1307":
+    native: "Question words"
+    explanation: "The words that ask a question: what, who, where, how, when, how much, why, which and how many."

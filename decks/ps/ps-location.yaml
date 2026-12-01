@@ -1,0 +1,107 @@
+# Unit ps-location of the Pashto A1 path: place words (roof, city, village, door, school, garden, mountain). Sources read: en.wiktionary.org entries of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-location"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-2300"
+    target: "بام"
+    reading: "bām"
+    ipa: "bɑm"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D9%85" }]
+    bases: "self"
+    examples:
+      - { target: "دا بام دی.", reading: "dā bām day.", ipa: "dɑ bɑm daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "بام", base: "بام", reading: "bām" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما بام ښه دی.", reading: "zmā bām x̌ə day.", ipa: "zmɑ bɑm ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "بام", base: "بام", reading: "bām" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2301"
+    target: "ښار"
+    reading: "x̌ār"
+    ipa: "ʂɑr"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%9A%D8%A7%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا ښار دی.", reading: "dā x̌ār day.", ipa: "dɑ ʂɑr daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ښار", base: "ښار", reading: "x̌ār" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ښار ښه دی.", reading: "zmā x̌ār x̌ə day.", ipa: "zmɑ ʂɑr ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ښار", base: "ښار", reading: "x̌ār" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2302"
+    target: "کلی"
+    reading: "kəlay"
+    ipa: "kəlaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا کلی دی.", reading: "dā kəlay day.", ipa: "dɑ kəlaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کلی", base: "کلی", reading: "kəlay" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کلی ښه دی.", reading: "zmā kəlay x̌ə day.", ipa: "zmɑ kəlaj ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کلی", base: "کلی", reading: "kəlay" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2303"
+    target: "ور"
+    reading: "war"
+    ipa: "war"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا ور دی.", reading: "dā war day.", ipa: "dɑ war daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ور", base: "ور", reading: "war" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ور ښه دی.", reading: "zmā war x̌ə day.", ipa: "zmɑ war ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ور", base: "ور", reading: "war" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2304"
+    target: "ښوونځی"
+    reading: "x̌owanźáy"
+    ipa: "ʂowanˈdzaj"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%9A%D9%88%D9%88%D9%86%DA%81%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا ښوونځی دی.", reading: "dā x̌owanźáy day.", ipa: "dɑ ʂowanˈdzaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ښوونځی", base: "ښوونځی", reading: "x̌owanźáy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "ښوونځی دلته دی.", reading: "x̌owanźáy də́lta day.", ipa: "ʂowanˈdzaj ˈdəlta daj", bases: [{ word: "ښوونځی", base: "ښوونځی", reading: "x̌owanźáy" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2305"
+    target: "ځای"
+    reading: "źāy"
+    ipa: "dzɑj"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%81%D8%A7%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا ځای دی.", reading: "dā źāy day.", ipa: "dɑ dzɑj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځای", base: "ځای", reading: "źāy" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ځای ښه دی.", reading: "zmā źāy x̌ə day.", ipa: "zmɑ dzɑj ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ځای", base: "ځای", reading: "źāy" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2306"
+    target: "باغ"
+    reading: "bāġ"
+    ipa: "bɑɣ"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%BA" }]
+    bases: "self"
+    examples:
+      - { target: "دا باغ دی.", reading: "dā bāġ day.", ipa: "dɑ bɑɣ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "باغ", base: "باغ", reading: "bāġ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما باغ ښه دی.", reading: "zmā bāġ x̌ə day.", ipa: "zmɑ bɑɣ ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "باغ", base: "باغ", reading: "bāġ" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2307"
+    target: "غر"
+    reading: "ġar"
+    ipa: "ɣar"
+    pos: "noun"
+    gender: "m"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا غر دی.", reading: "dā ġar day.", ipa: "dɑ ɣar daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "غر", base: "غر", reading: "ġar" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "غر دلته دی.", reading: "ġar də́lta day.", ipa: "ɣar ˈdəlta daj", bases: [{ word: "غر", base: "غر", reading: "ġar" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }

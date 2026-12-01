@@ -1,0 +1,291 @@
+schema: 1
+id: "ps-en-pronouns"
+kind: "layer"
+core: "ps-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and people"
+license: "CC-BY-SA-4.0"
+description: "The pronouns you (all), this, they, my, your and our, the word for everyone, and the people words friend, teacher, boy, girl, neighbour and guest, each with two example sentences. Two set cards teach the personal pronouns together and the four possessives together. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-1400":
+    native: "you (plural)"
+    notes:
+      "n1": "تاسو (tāso) is you for more than one person, and also the polite you for one person. Its verb is یئ (yəy), are. Compare ته (tə), you for one person you know well."
+    examples:
+      "تاسو څنګه یئ؟":
+        native: "How are you (all)?"
+        bases:
+          "تاسو": "you (plural)"
+          "څنګه": "how"
+          "یئ": "are"
+      "تاسو دلته یئ؟":
+        native: "Are you (all) here?"
+        bases:
+          "تاسو": "you (plural)"
+          "دلته": "here"
+          "یئ": "are"
+  "ps-1401":
+    native: "your (plural or polite)"
+    notes:
+      "n1": "ستاسو (stāso) is the your of تاسو (tāso). It goes before the noun, ستاسو نوم (stāso num), as ستا (stā), your, does for one person."
+    examples:
+      "ستاسو نوم څه دی؟":
+        native: "What is your (polite) name?"
+        bases:
+          "ستاسو": "your (plural)"
+          "نوم": "name"
+          "څه": "what"
+          "دی": "is"
+      "ستاسو کور کوچنی دی.":
+        native: "Your (all) house is small."
+        bases:
+          "ستاسو": "your (plural)"
+          "کور": "house"
+          "کوچنی": "small"
+          "دی": "is"
+  "ps-1402":
+    native: "this, she (near)"
+    notes:
+      "n1": "دا (dā) is this, for a person or thing that is near. It does not change for gender, and the verb after it shows the gender: دا ښځه ده (dā x̌əźá da), this is a woman, دا سړی دی (dā saṛáy day), this is a man. It is also the word for she, for a woman who is near. For something far away, say هغه (haġə́)."
+    examples:
+      "دا ښوونکی دی.":
+        native: "This is a teacher."
+        bases:
+          "دا": "this"
+          "ښوونکی": "teacher"
+          "دی": "is"
+      "دا کور زما دی.":
+        native: "This house is mine."
+        bases:
+          "دا": "this"
+          "کور": "house"
+          "زما": "my"
+          "دی": "is"
+  "ps-1403":
+    native: "this"
+    notes:
+      "n1": "دغه (daġə́) is the longer form of دا (dā), this. In speech the ġ is often dropped, which is how دا (dā) comes about."
+    examples:
+      "دغه هلک ښه دی.":
+        native: "This boy is good."
+        bases:
+          "دغه": "this"
+          "هلک": "boy"
+          "ښه": "good"
+          "دی": "is"
+      "دغه ښوونکی زما ملګری دی.":
+        native: "This teacher is my friend."
+        bases:
+          "دغه": "this"
+          "ښوونکی": "teacher"
+          "زما": "my"
+          "ملګری": "friend"
+          "دی": "is"
+  "ps-1404":
+    native: "they (near)"
+    notes:
+      "n1": "دوی (dūy) is they, for people who are near; هغوی (haġúy) is they for people who are away. The verb is the plural دي (di), are. In speech it comes from دغوی (daġúy), with the ġ dropped."
+    examples:
+      "دوی دلته دي.":
+        native: "They are here."
+        bases:
+          "دوی": "they"
+          "دلته": "here"
+          "دي": "are"
+      "دوی ښه دي.":
+        native: "They are good."
+        bases:
+          "دوی": "they"
+          "ښه": "good"
+          "دي": "are"
+  "ps-1405":
+    native: "my"
+    notes:
+      "n1": "زما (zmā) is my. It goes before the noun and does not change: زما کور (zmā kor), my house, زما مور (zmā mor), my mother."
+    examples:
+      "زما کور لوی دی.":
+        native: "My house is big."
+        bases:
+          "زما": "my"
+          "کور": "house"
+          "لوی": "big"
+          "دی": "is"
+      "زما ملګری ښوونکی دی.":
+        native: "My friend is a teacher."
+        bases:
+          "زما": "my"
+          "ملګری": "friend"
+          "ښوونکی": "teacher"
+          "دی": "is"
+  "ps-1406":
+    native: "your (one person)"
+    notes:
+      "n1": "ستا (stā) is your, for one person. It goes before the noun and does not change: ستا نوم (stā num), your name. For more than one person, say ستاسو (stāso)."
+    examples:
+      "ستا کور چېرته دی؟":
+        native: "Where is your house?"
+        bases:
+          "ستا": "your"
+          "کور": "house"
+          "چېرته": "where"
+          "دی": "is"
+      "ستا ملګری څوک دی؟":
+        native: "Who is your friend?"
+        bases:
+          "ستا": "your"
+          "ملګری": "friend"
+          "څوک": "who"
+          "دی": "is"
+  "ps-1407":
+    native: "our"
+    notes:
+      "n1": "زموږ (zmuǵ) is our, and is built on موږ (muǵ), we. It goes before the noun, زموږ کور (zmuǵ kor), our house."
+    examples:
+      "زموږ ښوونکی ښه دی.":
+        native: "Our teacher is good."
+        bases:
+          "زموږ": "our"
+          "ښوونکی": "teacher"
+          "ښه": "good"
+          "دی": "is"
+      "زموږ ګاونډی دلته دی.":
+        native: "Our neighbour is here."
+        bases:
+          "زموږ": "our"
+          "ګاونډی": "neighbour"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1408":
+    native: "all, everyone"
+    notes:
+      "n1": "ټول (ṭol) has the retroflex ṭ, as in کوټه (koṭa), room. As a pronoun it means all or everyone, and takes the plural verb دي (di)."
+    examples:
+      "ټول دلته دي.":
+        native: "Everyone is here."
+        bases:
+          "ټول": "all"
+          "دلته": "here"
+          "دي": "are"
+      "ټول ښه دي.":
+        native: "Everyone is well."
+        bases:
+          "ټول": "all"
+          "ښه": "good"
+          "دي": "are"
+  "ps-1409":
+    native: "friend"
+    notes:
+      "n1": "ملګری (məlgəray) is a masculine noun that ends in -ay. The plural ends in -i: ملګري (məlgəri), friends, as in many masculine -ay words."
+    examples:
+      "زما ملګری دلته دی.":
+        native: "My friend is here."
+        bases:
+          "زما": "my"
+          "ملګری": "friend"
+          "دلته": "here"
+          "دی": "is"
+      "ستا ملګری ښه دی؟":
+        native: "Is your friend well?"
+        bases:
+          "ستا": "your"
+          "ملګری": "friend"
+          "ښه": "good"
+          "دی": "is"
+  "ps-1410":
+    native: "teacher (man)"
+    notes:
+      "n1": "ښوونکی (x̌owúnkay) is a man who teaches, stressed on the ú. A woman who teaches is ښوونکې (x̌owúnke). The plural is ښوونکي (x̌owúnki)."
+    examples:
+      "ښوونکی دلته دی.":
+        native: "The teacher is here."
+        bases:
+          "ښوونکی": "teacher"
+          "دلته": "here"
+          "دی": "is"
+      "زما ښوونکی ښه دی.":
+        native: "My teacher is good."
+        bases:
+          "زما": "my"
+          "ښوونکی": "teacher"
+          "ښه": "good"
+          "دی": "is"
+  "ps-1411":
+    native: "boy"
+    notes:
+      "n1": "هلک (halə́k) is a masculine noun stressed on the last syllable. The verb after it is the masculine دی (day), as in دا هلک کوچنی دی (dā halə́k kučnáy day)."
+    examples:
+      "دا هلک کوچنی دی.":
+        native: "This boy is small."
+        bases:
+          "دا": "this"
+          "هلک": "boy"
+          "کوچنی": "small"
+          "دی": "is"
+      "هلک دلته دی.":
+        native: "The boy is here."
+        bases:
+          "هلک": "boy"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1412":
+    native: "girl"
+    notes:
+      "n1": "نجلۍ (njələ́y) is a feminine noun, and a word ending in əy (ۍ) is always feminine, so the verb is ده (da). It is stressed on the last syllable."
+    examples:
+      "دا نجلۍ ښه ده.":
+        native: "This girl is good."
+        bases:
+          "دا": "this"
+          "نجلۍ": "girl"
+          "ښه": "good"
+          "ده": "is"
+      "نجلۍ چېرته ده؟":
+        native: "Where is the girl?"
+        bases:
+          "نجلۍ": "girl"
+          "چېرته": "where"
+          "ده": "is"
+  "ps-1413":
+    native: "neighbour"
+    notes:
+      "n1": "ګاونډی (gāwanḍáy) is a masculine noun that ends in -ay, stressed on the last syllable. The ḍ is the retroflex d, as in ډوډۍ (ḍoḍə́y), bread."
+    examples:
+      "ستا ګاونډی څوک دی؟":
+        native: "Who is your neighbour?"
+        bases:
+          "ستا": "your"
+          "ګاونډی": "neighbour"
+          "څوک": "who"
+          "دی": "is"
+      "زموږ ګاونډی دلته دی.":
+        native: "Our neighbour is here."
+        bases:
+          "زموږ": "our"
+          "ګاونډی": "neighbour"
+          "دلته": "here"
+          "دی": "is"
+  "ps-1414":
+    native: "guest"
+    notes:
+      "n1": "مېلمه (melmá) is masculine, although it ends in -a. Most nouns in -a are feminine, like ښځه (x̌əźá), woman, so the verb is دی (day), not ده (da). It is stressed on the last syllable."
+    examples:
+      "مېلمه دلته دی.":
+        native: "The guest is here."
+        bases:
+          "مېلمه": "guest"
+          "دلته": "here"
+          "دی": "is"
+      "ستا مېلمه څوک دی؟":
+        native: "Who is your guest?"
+        bases:
+          "ستا": "your"
+          "مېلمه": "guest"
+          "څوک": "who"
+          "دی": "is"
+  "ps-1415":
+    native: "Pronouns: I, you, he or she, we, you all, they"
+    explanation: "The personal pronouns: I, you (one person), he or she (away), we, you (more than one person) and they (away)."
+  "ps-1416":
+    native: "My, your, our, your (all)"
+    explanation: "The words for my, your (one person), our and your (more than one person). Each goes before its noun and does not change."
