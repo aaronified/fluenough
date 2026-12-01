@@ -454,6 +454,23 @@
     name: "Standard Indonesian; no Wiktionary form is taken (rules only)"
     untagged: false
 
+"nl":
+  dump: "Dutch"
+  variety:
+    # Rules only, as German, Indonesian and Italian: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Dutch card takes its narrow form from decks/nl/nl-phonetics.yaml
+    # (written, on decks-live), in one convention. Measured on 2026-12-01 on
+    # the kaikki.org dump: Wiktionary's Dutch forms are broad `/ /` in the
+    # convention of `dutch_ipa()` in tools/transcribe.py (ɦ ɣ ʋ, plain r, ɛi
+    # œy ɑu), with a narrow `[ ]` form on only a few entries, in no standard
+    # variety (Randstad ɛɪ øː ɔː diphthongised vowels, Flemish, optional
+    # syllable-final n and ə). The unhinted engine equals one of the broad
+    # forms of the entry on 88% of 622 everyday words, so nothing is worth
+    # importing.
+    name: "Standard Netherlands Dutch; no Wiktionary form is taken (rules only)"
+    untagged: false
+
 "fa":
   dump: "Persian"
   variety:

@@ -8,7 +8,7 @@ from pathlib import Path
 
 import transcribe_decks
 import validate_decks
-from transcribe import (BLOCKS, CannotRead, french_ipa, german_ipa,
+from transcribe import (BLOCKS, CannotRead, dutch_ipa, french_ipa, german_ipa,
                         greek_ipa, indonesian_ipa, italian_ipa, pashto_ipa,
                         persian_ipa,
                         polish_ipa, russian_ipa,
@@ -1256,6 +1256,248 @@ class GermanTest(unittest.TestCase):
         for bad in ("naïve", "a1", "ಕನ್ನಡ", "pkt"):
             with self.assertRaises(CannotRead):
                 german_ipa(bad)
+
+
+class DutchTest(unittest.TestCase):
+    """Dutch (nl), broad, Netherlands standard. The expected forms agree with
+    Wiktionary's pronunciations of the same words (read 2026-12-01 from the
+    kaikki.org dump of its Dutch entries) unless a test says it is a limit."""
+
+    def check(self, pairs):
+        for text, ipa in pairs:
+            with self.subTest(text=text):
+                self.assertEqual(dutch_ipa(text), ipa)
+
+    def test_the_first_cards_phrases(self):
+        self.check((
+            ("hallo", "ɦɑˈloː"),
+            ("goedemorgen", "ˌɣudəˈmɔrɣən"),
+            ("goedenavond", "ˌɣudəˈnaːvɔnt"),
+            ("goedenacht", "ˌɣudəˈnɑxt"),
+            ("alsjeblieft", "ɑlʃəˈblift"),
+            ("dank je wel", "dɑŋk jə ʋɛl"),
+            ("graag gedaan", "ɣraːx ɣəˈdaːn"),
+            ("ik begrijp het niet", "ɪk bəˈɣrɛip ɦɛt nit"),
+            ("kunt u langzamer praten?", "kʏnt y ˈlɑŋzaːmər ˈpraːtən"),
+            ("spreekt u Engels?", "spreːkt y ˈɛŋəls"),
+            ("hoe gaat het?", "ɦu ɣaːt ɦɛt"),
+            ("waar is het toilet?", "ʋaːr ɪs ɦɛt tʋaːˈlɛt"),
+            ("Ik ben student.", "ɪk bɛn styˈdɛnt"),
+            ("Wij spreken Nederlands.", "ʋɛi ˈspreːkən ˈneːdərlɑnts"),
+            ("Een glas water, alstublieft.", "ən ɣlɑs ˈʋaːtər ɑlstyˈblift"),
+        ))
+
+    def test_long_and_short_vowels_come_from_the_spelling(self):
+        # open syllable: long; closed (or before two consonants): short
+        self.check((("maken", "ˈmaːkən"), ("man", "mɑn"), ("eten", "ˈeːtən"),
+                    ("pen", "pɛn"), ("zeven", "ˈzeːvən"),
+                    ("boven", "ˈboːvən"), ("bakker", "ˈbɑkər"),
+                    ("hebben", "ˈɦɛbən"), ("zeggen", "ˈzɛɣən"),
+                    ("tafel", "ˈtaːfəl"), ("zebra", "ˈzeːbraː"),
+                    ("gisteren", "ˈɣɪstərən"), ("vis", "vɪs"),
+                    ("liter", "ˈlitər"), ("nu", "ny"), ("zus", "zʏs")))
+
+    def test_doubled_vowels_and_digraphs(self):
+        self.check((("naam", "naːm"), ("week", "ʋeːk"), ("groot", "ɣroːt"),
+                    ("hier", "ɦir"), ("boek", "buk"), ("deur", "døːr"),
+                    ("huis", "ɦœys"), ("oud", "ɑut"), ("trouw", "trɑu"),
+                    ("mijn", "mɛin"), ("mei", "mɛi"), ("hoi", "ɦɔi"),
+                    ("uur", "yr"), ("vlieg", "vlix"), ("oei", "ui")))
+
+    def test_glides_after_a_vowel(self):
+        self.check((("nieuw", "niu"), ("leeuw", "leːu"), ("uw", "yu"),
+                    ("mooi", "moːi"), ("haai", "ɦaːi"),
+                    ("eeuwen", "ˈeːuən"), ("koeien", "ˈkuiən")))
+
+    def test_a_diaeresis_starts_a_new_vowel(self):
+        self.check((("ruïne", "ryˈinə"), ("ideeën", "iˈdeːən"),
+                    ("één", "eːn"), ("café", "kaːˈfeː")))
+
+    def test_unstressed_e_is_schwa(self):
+        self.check((("beginnen", "bəˈɣɪnən"), ("gebruiken", "ɣəˈbrœykən"),
+                    ("verstaan", "vərˈstaːn"), ("ontbijt", "ɔntˈbɛit"),
+                    ("kinderen", "ˈkɪndərən"), ("Engels", "ˈɛŋəls"),
+                    ("vader", "ˈvaːdər"), ("de", "də"), ("een", "ən"),
+                    ("ze", "zə"), ("je", "jə")))
+
+    def test_ig_and_lijk_and_isch(self):
+        self.check((("gelukkig", "ɣəˈlʏkəx"), ("prettig", "ˈprɛtəx"),
+                    ("eigenlijk", "ˈɛiɣənlək"),
+                    ("natuurlijk", "naːˈtyrlək"),
+                    ("fantastisch", "ˈfɑntɑstis")))
+
+    def test_final_devoicing(self):
+        self.check((("hebt", "ɦɛpt"), ("hij wordt", "ɦɛi ʋɔrt"),
+                    ("goed", "ɣut"), ("graag", "ɣraːx"),
+                    ("avonds", "ˈaːvɔnts"), ("huis", "ɦœys"),
+                    ("zes", "zɛs"), ("zeven", "ˈzeːvən")))
+
+    def test_no_assimilation_is_written_across_a_cut(self):
+        # Wiktionary's broad forms keep zakdoek, huisdier voiceless.
+        self.check((("zakdoek", "ˈzɑkduk"), ("tot ziens", "tɔt zins")))
+
+    def test_voiceless_before_g_and_z_in_a_compound(self):
+        # Wiktionary: uitgaan ˈœytxaːn, afgaan ˈɑfxaːn, afzien ˈɑfsin.
+        self.check((("uitgaan", "ˈœytxaːn"), ("afgaan", "ˈɑfxaːn"),
+                    ("afzien", "ˈɑfsin"), ("afval", "ˈɑfɑl")))
+
+    def test_consonant_letters(self):
+        self.check((("bank", "bɑŋk"), ("ring", "rɪŋ"), ("jongen", "ˈjɔŋən"),
+                    ("sjaal", "ʃaːl"), ("huisje", "ˈɦœyʃə"),
+                    ("tjilpen", "ˈcɪlpən"), ("school", "sxoːl"),
+                    ("schrijven", "ˈsxrɛivən"), ("chef", "ʃɛf"),
+                    ("ach", "ɑx"), ("weg", "ʋɛx"), ("ja", "jaː"),
+                    ("jij", "jɛi"), ("wij", "ʋɛi"), ("thee", "teː"),
+                    ("cent", "sɛnt"), ("cola", "ˈkoːlaː"), ("kopje", "ˈkɔpjə"),
+                    ("taxi", "ˈtɑksi"), ("qua", "kʋaː"), ("yoga", "ˈjoːɣaː"),
+                    ("dt", "t"), ("ah", "aː"), ("oh", "oː"),
+                    ("Spanje", "ˈspɑnjə"), ("oranje", "oːˈrɑnjə")))
+
+    def test_ie_endings(self):
+        self.check((("politie", "poːˈlitsi"), ("actie", "ˈɑktsi"),
+                    ("informatie", "ɪnfɔrˈmaːtsi"),
+                    ("televisie", "tələˈvizi"), ("koffie", "ˈkɔfi"),
+                    ("familie", "faːˈmili"), ("niets", "nits")))
+
+    def test_the_stress_goes_to_the_stem_after_a_prefix(self):
+        self.check((("begrijp", "bəˈɣrɛip"), ("bezoek", "bəˈzuk"),
+                    ("vergeten", "vərˈɣeːtən"), ("ontmoeten", "ɔntˈmutən"),
+                    ("gezellig", "ɣəˈzɛləx"), ("ongeveer", "ɔŋɣəˈveːr"),
+                    ("herinneren", "ɦɛˈrɪnərən"), ("erkennen", "ɛrˈkɛnən")))
+
+    def test_a_word_that_only_looks_prefixed_is_stressed_on_its_stem(self):
+        self.check((("geven", "ˈɣeːvən"), ("beter", "ˈbeːtər"),
+                    ("bezem", "ˈbeːzəm"), ("benen", "ˈbeːnən"),
+                    ("bezig", "ˈbeːzəx"), ("bellen", "ˈbɛlən"),
+                    ("verder", "ˈvɛrdər")))
+
+    def test_separable_prefixes_are_stressed_on_the_prefix(self):
+        # Wiktionary: aankomen ˈaːŋkoːmə(n) (meenemen has no pronunciation
+        # there: the form is the rule's, as for aankomen).
+        self.check((("uitgaan", "ˈœytxaːn"), ("opstaan", "ˈɔpstaːn"),
+                    ("aankomen", "ˈaːŋkoːmən"), ("afwassen", "ˈɑfʋɑsən"),
+                    ("meenemen", "ˈmeːnəmən"), ("oplossen", "ˈɔplɔsən")))
+
+    def test_tens_numbers_stress_the_first_part_with_a_secondary_on_the_tens(self):
+        # Wiktionary: eenentwintig ˈeːnənˌtʋɪntəx, vierentwintig
+        # ˈviːrənˌtʋɪntəx, vijfentwintig ˈvɛifənˌtʋɪntəx, drieëndertig
+        # ˈdriənˌdɛrtəx, zesentwintig ˈzɛsənˌtʋɪntəx, zesendertig,
+        # zevenenveertig ˈzeːvənənˌveːrtəx.
+        self.check((("eenentwintig", "ˈeːnənˌtʋɪntəx"),
+                    ("vierentwintig", "ˈviːrənˌtʋɪntəx"),
+                    ("vijfentwintig", "ˈvɛifənˌtʋɪntəx"),
+                    ("drieëndertig", "ˈdriənˌdɛrtəx"),
+                    ("zesentwintig", "ˈzɛsənˌtʋɪntəx"),
+                    ("zesendertig", "ˈzɛsənˌdɛrtəx"),
+                    ("zevenenveertig", "ˈzeːvənənˌveːrtəx"),
+                    ("negenennegentig", "ˈneːɣənənˌneːɣəntəx"),
+                    ("twintig", "ˈtʋɪntəx")))
+
+    def test_a_double_prefix_stresses_the_stem(self):
+        # Wiktionary: vergelijken vərɣəˈlɛikən, vergeten vərˈɣeːtən.
+        self.check((("vergelijken", "vərɣəˈlɛikən"),
+                    ("vergeten", "vərˈɣeːtən"), ("vergeven", "vərˈɣeːvən")))
+
+    def test_greetings_and_compound_words_of_the_table(self):
+        # Wiktionary: goedemiddag ˌɣudəˈmɪdɑx, goedendag ɣudənˈdɑx,
+        # dankjewel ˌdɑŋkjəˈʋɛl, miljoen mɪlˈjun, apotheek ɑpoːˈteːk,
+        # opnieuw ɔpˈniu, terugkomen təˈrʏxˌkoːmə(n).
+        self.check((("goedemiddag", "ˌɣudəˈmɪdɑx"),
+                    ("goedendag", "ˌɣudənˈdɑx"),
+                    ("dankjewel", "dɑŋkjəˈʋɛl"), ("miljoen", "mɪlˈjun"),
+                    ("apotheek", "ɑpoːˈteːk"), ("opnieuw", "ɔpˈniu"),
+                    ("terugkomen", "təˈrʏxˌkoːmən"),
+                    ("uitstekend", "ˈœytˌsteːkənt"),
+                    ("bibliotheek", "biblioːˈteːk")))
+
+    def test_gh_is_g_then_h_except_in_spaghetti(self):
+        self.check((("kleinigheid", "ˈklɛinəxɦɛit"),
+                    ("spaghetti", "spɑˈɣɛti")))
+
+    def test_foreign_endings_are_stressed(self):
+        self.check((("chauffeur", "ʃoːˈføːr"), ("toerist", "tuˈrɪst"),
+                    ("universiteit", "ynivərsiˈtɛit"),
+                    ("limonade", "limoːˈnaːdə"), ("benzine", "bɛnˈzinə"),
+                    ("bakkerij", "bɑkəˈrɛi"), ("magazijn", "maːɣaːˈzɛin"),
+                    ("studeren", "styˈdeːrən"), ("idee", "iˈdeː"),
+                    ("organiseren", "ɔrɣaːniˈzeːrən"),
+                    ("papier", "paːˈpiːr"), ("bankier", "bɑŋˈkiːr")))
+
+    def test_a_loan_word_the_table_respells(self):
+        self.check((("computer", "kɔmˈpjutər"), ("toilet", "tʋaːˈlɛt"),
+                    ("chocola", "ˌʃoːkoːˈlaː"), ("station", "staːˈʃɔn"),
+                    ("garage", "ɣaːˈraːʒə"), ("machine", "mɑˈʃinə"),
+                    ("restaurant", "rɛstoːˈrɑnt"), ("bureau", "byˈroː"),
+                    ("museum", "ˌmyˈzeːʏm"), ("lunch", "lʏnʃ")))
+
+    def test_a_hint_marks_stress_length_and_schwa(self):
+        self.assertEqual(dutch_ipa("kantoor", "kantóór"), "kɑnˈtoːr")
+        self.assertEqual(dutch_ipa("hotel", "hotél"), "ɦoːˈtɛl")
+        self.assertEqual(dutch_ipa("tafel", "ta:fel"), "ˈtaːfəl")
+        self.assertEqual(dutch_ipa("lopen", "lo^pen"), "ˈlɔpən")
+        self.assertEqual(dutch_ipa("telefoon", "te~lefóón"), "tələˈfoːn")
+        self.assertEqual(dutch_ipa("voetbal", "voet|bal"), "ˈvutbɑl")
+        self.assertEqual(dutch_ipa("ik", "ik"), "ɪk")
+
+    def test_a_hint_for_another_word_is_ignored(self):
+        self.assertEqual(dutch_ipa("kantoor", "tafel"), dutch_ipa("kantoor"))
+        self.assertEqual(dutch_ipa("kantoor", "kantóór a"),
+                         dutch_ipa("kantoor"))
+
+    def test_the_stress_mark_is_never_inside_an_onset(self):
+        # the mark stands before the whole onset: instrument, schrijven
+        self.assertEqual(dutch_ipa("instrument"), "ɪnstryˈmɛnt")
+        self.assertEqual(dutch_ipa("ontstaan"), "ɔntˈstaːn")
+        self.assertEqual(dutch_ipa("misschien"), "mɪˈsxin")
+        for word in ("computer", "instrument", "ontstaan", "misschien",
+                     "gesprek", "bruin", "winkel", "oktober"):
+            with self.subTest(word=word):
+                ipa = dutch_ipa(word)
+                self.assertNotRegex(ipa, r"[bdfɣkpstvzʋxʃ]ˈ[lrjʋ]")
+
+    def test_two_consonants_shorten_the_vowel_even_in_an_onset(self):
+        # gis-te-ren, but ze-bra (a stop and a liquid count as one)
+        self.assertEqual(dutch_ipa("gisteren"), "ˈɣɪstərən")
+        self.assertEqual(dutch_ipa("zebra"), "ˈzeːbraː")
+        self.assertEqual(dutch_ipa("oplossing"), "ˈɔplɔsɪŋ")
+
+    def test_apostrophes_clitics_and_hyphens(self):
+        self.check((("'s morgens", "ˈsmɔrɣəns"), ("'s avonds", "ˈsaːvɔnts"),
+                    ("zo'n", "zoːn"), ("'t", "ət"), ("auto's", "ˈɑutoːs"),
+                    ("foto's", "ˈfoːtoːs"), ("ik heb 't", "ɪk ɦɛp ət"),
+                    ("zuid-oost", "zœyt oːst"), ("m'n", "mən")))
+
+    def test_punctuation_is_left_out(self):
+        self.assertEqual(dutch_ipa("Een, twee, drie."), "ən tʋeː dri")
+        self.assertEqual(dutch_ipa("Hoe heet je?"), "ɦu ɦeːt jə")
+        self.assertEqual(dutch_ipa("help!"), "ɦɛlp")
+
+    def test_other_letters_cannot_be_read(self):
+        for bad in ("señor", "a1", "ಕನ್ನಡ", "straße"):
+            with self.subTest(bad=bad):
+                with self.assertRaises(CannotRead):
+                    dutch_ipa(bad)
+
+    def test_the_known_limits(self):
+        # Each is a word the rules read otherwise than Wiktionary does; the
+        # section header of tools/transcribe.py names the cause. A card with
+        # one is given a hint or an entry of _NL_WORDS.
+        limits = {
+            "agenda": ("ˈaːɣəndaː", "ɑˈɣɛndaː"),         # stress, unstressed e
+            "tango": ("ˈtɑŋoː", "ˈtɑŋɣoː"),              # ng in a loan word
+            "abonnement": ("aːbɔnəˈmɛnt", "ˌɑbɔnəˈmɛnt"),  # unstressed a
+            "energie": ("ˈeːnərɣi", "ˌeːnərˈʒi"),        # g as ʒ, stress
+            "buurman": ("ˈbyrmɑn", "ˈbyːrmɑn"),          # uu before r
+            "eenvoudig": ("ˈeːnvɑudəx", "ˌeːnˈvɑudəx"),  # a compound
+            "bibliotheek": ("biblioːˈteːk", "ˌbibliˈjoːteːk"),
+            "baby": ("ˈbaːbi", "ˈbeːbi"),                # English loan word
+            "Pasen": ("ˈpaːzən", "ˈpaːsən"),             # s between vowels
+            "universiteit": ("ynivərsiˈtɛit", "ynivɛrziˈtɛit"),
+        }
+        for word, (engine, wiktionary) in limits.items():
+            with self.subTest(word=word):
+                self.assertEqual(dutch_ipa(word), engine)
+                self.assertNotEqual(engine, wiktionary)
 
 
 class MalayalamTest(unittest.TestCase):
