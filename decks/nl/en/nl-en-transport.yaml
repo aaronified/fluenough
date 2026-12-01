@@ -1,0 +1,221 @@
+schema: 1
+id: "nl-en-transport"
+kind: "layer"
+core: "nl-transport"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Getting around"
+license: "CC-BY-SA-4.0"
+description: "Ways to travel: the car, the bicycle, the train, the bus, the tram, the metro, the plane, the boat, the taxi, and the station. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-3100":
+    native: "car"
+    notes:
+      "n1": "Auto is car, a de-word, de auto, with the plural auto's. The plural adds an apostrophe and s, as in auto's."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een auto.":
+        native: "I have a car."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "a"
+          "auto": "car"
+      "Ik ga met de auto.":
+        native: "I go by car."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "met": "by"
+          "de": "the"
+          "auto": "car"
+  "nl-3101":
+    native: "bicycle"
+    notes:
+      "n1": "Fiets is bicycle, a de-word, de fiets, with the plural fietsen. The Dutch use the bike a great deal, so you will hear it every day."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn fiets is rood.":
+        native: "My bicycle is red."
+        bases:
+          "Mijn": "my"
+          "fiets": "bicycle"
+          "is": "is"
+          "rood": "red"
+      "Ik ga met de fiets naar huis.":
+        native: "I go home by bicycle."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "met": "by"
+          "de": "the"
+          "fiets": "bicycle"
+          "naar": "to"
+          "huis": "house"
+  "nl-3102":
+    native: "train"
+    notes:
+      "n1": "Trein is train, a de-word, de trein, with the plural treinen. Met de trein means by train."
+    forms: { "pl": "plural" }
+    examples:
+      "De trein is snel.":
+        native: "The train is fast."
+        bases:
+          "De": "the"
+          "trein": "train"
+          "is": "is"
+          "snel": "fast"
+      "Ik neem de trein.":
+        native: "I take the train."
+        bases:
+          "Ik": "I"
+          "neem": "take"
+          "de": "the"
+          "trein": "train"
+  "nl-3103":
+    native: "bus"
+    notes:
+      "n1": "Bus is bus, a de-word, de bus, with the plural bussen. The s doubles in the plural, as in bussen."
+    forms: { "pl": "plural" }
+    examples:
+      "De bus is groot.":
+        native: "The bus is big."
+        bases:
+          "De": "the"
+          "bus": "bus"
+          "is": "is"
+          "groot": "big"
+      "Ik wacht op de bus.":
+        native: "I wait for the bus."
+        bases:
+          "Ik": "I"
+          "wacht": "wait"
+          "op": "for"
+          "de": "the"
+          "bus": "bus"
+  "nl-3104":
+    native: "tram"
+    notes:
+      "n1": "Tram is tram, a de-word, de tram, with the plural trams. It runs on rails in the street, not underground."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik neem de tram naar huis.":
+        native: "I take the tram home."
+        bases:
+          "Ik": "I"
+          "neem": "take"
+          "de": "the"
+          "tram": "tram"
+          "naar": "to"
+          "huis": "house"
+      "De tram is vol.":
+        native: "The tram is full."
+        bases:
+          "De": "the"
+          "tram": "tram"
+          "is": "is"
+          "vol": "full"
+  "nl-3105":
+    native: "subway"
+    notes:
+      "n1": "Metro is subway, a de-word, de metro, with the plural metro's. It is the underground train in a city."
+    forms: { "pl": "plural" }
+    examples:
+      "De metro is snel.":
+        native: "The subway is fast."
+        bases:
+          "De": "the"
+          "metro": "subway"
+          "is": "is"
+          "snel": "fast"
+      "De metro is druk.":
+        native: "The subway is busy."
+        bases:
+          "De": "the"
+          "metro": "subway"
+          "is": "is"
+          "druk": "busy"
+  "nl-3106":
+    native: "aeroplane"
+    notes:
+      "n1": "Vliegtuig is aeroplane, a het-word, het vliegtuig, with the plural vliegtuigen. Vliegen is to fly, so the word is made from the verb."
+    forms: { "pl": "plural" }
+    examples:
+      "Het vliegtuig is groot.":
+        native: "The aeroplane is big."
+        bases:
+          "Het": "it"
+          "vliegtuig": "aeroplane"
+          "is": "is"
+          "groot": "big"
+      "Ik ga met het vliegtuig.":
+        native: "I go by plane."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "met": "by"
+          "het": "it"
+          "vliegtuig": "aeroplane"
+  "nl-3107":
+    native: "boat"
+    notes:
+      "n1": "Boot is boat, a de-word, de boot, with the plural boten. It is the usual word for a small or medium boat."
+    forms: { "pl": "plural" }
+    examples:
+      "De boot is klein.":
+        native: "The boat is small."
+        bases:
+          "De": "the"
+          "boot": "boat"
+          "is": "is"
+          "klein": "small"
+      "Ik ga met de boot.":
+        native: "I go by boat."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "met": "by"
+          "de": "the"
+          "boot": "boat"
+  "nl-3108":
+    native: "taxi"
+    notes:
+      "n1": "Taxi is taxi, a de-word, de taxi, with the plural taxi's. The plural adds an apostrophe and s."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik neem een taxi.":
+        native: "I take a taxi."
+        bases:
+          "Ik": "I"
+          "neem": "take"
+          "een": "a"
+          "taxi": "taxi"
+      "De taxi is er.":
+        native: "The taxi is here."
+        bases:
+          "De": "the"
+          "taxi": "taxi"
+          "is": "is"
+          "er": "here"
+  "nl-3109":
+    native: "station"
+    notes:
+      "n1": "Station is station, a het-word, het station, with the plural stations. It is where trains and buses leave and arrive."
+    forms: { "pl": "plural" }
+    examples:
+      "Het station is groot.":
+        native: "The station is big."
+        bases:
+          "Het": "it"
+          "station": "station"
+          "is": "is"
+          "groot": "big"
+      "Ik ga naar het station.":
+        native: "I go to the station."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "naar": "to"
+          "het": "it"
+          "station": "station"
