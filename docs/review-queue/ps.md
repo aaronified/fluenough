@@ -120,3 +120,6 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-3725 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3725 | animals | reading | the entry prints khar; it is read as xar since Pashto has no aspirated k | PS-130 | 2026-12-01 |
 | ps-3726 | animals | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3602 | clothes | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3603 | clothes | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3603 | clothes | reading | stress follows the plural dopaṭé of the declension table; the entry prints none for the singular | PS-130 | 2026-12-01 |

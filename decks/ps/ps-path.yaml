@@ -216,7 +216,8 @@ units:
       - { id: "home-heard", text: { "en": "A short spoken passage in Pashto on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Pashto on the theme home" } }
-  - planned: { id: "ps-clothes", theme: "clothes", words: 28 }
+  - decks: ["ps-clothes", "*"]
+    words: 12
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Pashto on the theme clothes" } }
     reading_passages:
