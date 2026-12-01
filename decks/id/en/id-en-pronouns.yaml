@@ -233,25 +233,18 @@ cards:
   "id-1383":
     native: "myself"
     notes:
-      "n1": "Diriku is myself. It is diri, self, with -ku, my or me."
+      "n1": "Diriku is myself, and it sounds a little poetic. It is diri, self, with -ku, my or me. Everyday speech says diri saya."
     examples:
-      "Saya tahu diriku.":
+      "Aku tahu diriku.":
         native: "I know myself."
-        bases:
-          "Saya": "I"
-          "tahu": "know"
-          "diriku": "myself"
-      "Saya bicara dengan diriku.":
+        bases: { "Aku": "I", "tahu": "know", "diriku": "myself" }
+      "Aku bicara dengan diriku.":
         native: "I speak with myself."
-        bases:
-          "Saya": "I"
-          "bicara": "speak"
-          "dengan": "with"
-          "diriku": "myself"
+        bases: { "Aku": "I", "bicara": "speak", "dengan": "with", "diriku": "myself" }
   "id-1384":
     native: "yourself"
     notes:
-      "n1": "Dirimu is yourself. It is diri, self, with -mu, your."
+      "n1": "Dirimu is yourself, and it sounds a little poetic. It is diri, self, with -mu, your. Everyday speech says diri kamu."
     examples:
       "Kamu tahu dirimu.":
         native: "You know yourself."
@@ -306,7 +299,7 @@ cards:
   "id-1387":
     native: "a; one (for a person)"
     notes:
-      "n1": "Seorang goes before a person, as in seorang mahasiswa, a student. For things use sebuah."
+      "n1": "Seorang is one person or a, as in seorang mahasiswa, a student. It is se-, one, with orang, person. For things use sebuah."
     examples:
       "Dia seorang mahasiswa.":
         native: "He is a student."
@@ -323,7 +316,7 @@ cards:
   "id-1388":
     native: "a; one (for a thing)"
     notes:
-      "n1": "Sebuah goes before a thing, as in sebuah gelas, a glass. For people use seorang."
+      "n1": "Sebuah is one thing or a, as in sebuah gelas, a glass. It is se-, one, with buah, a counter for things. For people use seorang."
     examples:
       "Ini sebuah rumah.":
         native: "This is a house."
@@ -378,14 +371,11 @@ cards:
   "id-1391":
     native: "you (polite)"
     notes:
-      "n1": "Anda is a polite you, for people you do not know well. Between friends and family people say kamu."
+      "n1": "Anda is a polite you, used with people you do not know well and in signs, ads and formal writing. Between friends and family people say kamu."
     examples:
-      "Apa kabar, Anda?":
-        native: "How are you?"
-        bases:
-          "Apa": "what"
-          "kabar": "news"
-          "Anda": "you"
+      "Anda tahu nama saya?":
+        native: "Do you know my name?"
+        bases: { "Anda": "you", "tahu": "know", "nama": "name", "saya": "I" }
       "Anda makan di rumah?":
         native: "Do you eat at home?"
         bases:
