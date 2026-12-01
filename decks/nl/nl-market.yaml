@@ -24,14 +24,14 @@ cards:
     target: "kraam"
     ipa: "kraːm"
     pos: "noun"
-    gender: "n"
+    gender: "common"
     tags: ["market"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "kramen" }]
     examples:
       - { target: "Er staat een kraam met fruit.", ipa: "ɛr staːt ən kraːm mɛt frœyt", bases: [{ word: "Er", base: "er" }, { word: "staat", base: "staan" }, { word: "een", base: "een" }, { word: "kraam", base: "kraam" }, { word: "met", base: "met" }, { word: "fruit", base: "fruit" }] }
-      - { target: "Het kraam is open.", ipa: "ɦɛt kraːm ɪs ˈoːpən", bases: [{ word: "Het", base: "het" }, { word: "kraam", base: "kraam" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+      - { target: "De kraam is open.", ipa: "də kraːm ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "kraam", base: "kraam" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
   - id: "nl-2902"
     target: "verkoper"
     ipa: "vərˈkoːpər"
@@ -55,7 +55,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "aanbiedingen" }]
     examples:
       - { target: "Dit brood is in de aanbieding.", ipa: "dɪt broːt ɪs ɪn də ˈaːnbidɪŋ", bases: [{ word: "Dit", base: "dit" }, { word: "brood", base: "brood" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "aanbieding", base: "aanbieding" }] }
-      - { target: "Er is een aanbieding op melk.", ipa: "ɛr ɪs ən ˈaːnbidɪŋ ɔp mɛlk", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "aanbieding", base: "aanbieding" }, { word: "op", base: "op" }, { word: "melk", base: "melk" }] }
+      - { target: "Er is een aanbieding voor melk.", ipa: "ɛr ɪs ən ˈaːnbidɪŋ voːr mɛlk", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "aanbieding", base: "aanbieding" }, { word: "voor", base: "voor" }, { word: "melk", base: "melk" }] }
   - id: "nl-2904"
     target: "vers"
     ipa: "vɛrs"
@@ -96,7 +96,31 @@ cards:
     tags: ["market"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-    forms: [{ id: "pl", kind: "plural", word: "groenteboers" }]
+    forms: [{ id: "pl", kind: "plural", word: "groenteboeren" }]
     examples:
-      - { target: "De groenteboer heeft verse groenten.", ipa: "də ˈɣruntəbur ɦeːft ˈvɛrsə ˈɣruntən", bases: [{ word: "De", base: "de" }, { word: "groenteboer", base: "groenteboer" }, { word: "heeft", base: "heeft" }, { word: "verse", base: "vers" }, { word: "groenten", base: "groente" }] }
+      - { target: "De groenteboer heeft verse groenten.", ipa: "də ˈɣruntəbur ɦeːft ˈvɛrsə ˈɣruntən", bases: [{ word: "De", base: "de" }, { word: "groenteboer", base: "groenteboer" }, { word: "heeft", base: "hebben" }, { word: "verse", base: "vers" }, { word: "groenten", base: "groente" }] }
       - { target: "Ik koop groente van de groenteboer.", ipa: "ɪk koːp ˈɣruntə vɑn də ˈɣruntəbur", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "groente", base: "groente" }, { word: "van", base: "van" }, { word: "de", base: "de" }, { word: "groenteboer", base: "groenteboer" }] }
+  - id: "nl-2908"
+    target: "koper"
+    ipa: "ˈkoːpər"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "homograph" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kopers" }]
+    examples:
+      - { target: "De koper betaalt met geld.", ipa: "də ˈkoːpər bəˈtaːlt mɛt ɣɛlt", bases: [{ word: "De", base: "de" }, { word: "koper", base: "koper" }, { word: "betaalt", base: "betalen" }, { word: "met", base: "met" }, { word: "geld", base: "geld" }] }
+      - { target: "De koper kijkt naar de prijs.", ipa: "də ˈkoːpər kɛikt naːr də prɛis", bases: [{ word: "De", base: "de" }, { word: "koper", base: "koper" }, { word: "kijkt", base: "kijken" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "prijs", base: "prijs" }] }
+  - id: "nl-2909"
+    target: "klant"
+    ipa: "klɑnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klanten" }]
+    examples:
+      - { target: "De klant wil vers brood.", ipa: "də klɑnt ʋɪl vɛrs broːt", bases: [{ word: "De", base: "de" }, { word: "klant", base: "klant" }, { word: "wil", base: "willen" }, { word: "vers", base: "vers" }, { word: "brood", base: "brood" }] }
+      - { target: "De klant betaalt voor het fruit.", ipa: "də klɑnt bəˈtaːlt voːr ɦɛt frœyt", bases: [{ word: "De", base: "de" }, { word: "klant", base: "klant" }, { word: "betaalt", base: "betalen" }, { word: "voor", base: "voor" }, { word: "het", base: "het" }, { word: "fruit", base: "fruit" }] }

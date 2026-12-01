@@ -5,7 +5,7 @@ core: "nl-market"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "At the market"
 license: "CC-BY-SA-4.0"
-description: "Words for a market and the people and goods in it: the market place, a stall, a seller, a special offer, a merchant, a greengrocer, and the words fresh and organic. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Words for a market and the people and goods in it: the market place, a stall, a seller, a special offer, a merchant, a greengrocer, a buyer, a customer, and the words fresh and organic. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -35,7 +35,7 @@ cards:
   "nl-2901":
     native: "stall"
     notes:
-      "n1": "Kraam is stall, a het-word, het kraam, with the plural kramen. It is the small stand where a seller puts goods out."
+      "n1": "Kraam is stall, a de-word, de kraam, with the plural kramen. It is the small stand where a seller puts goods out; the same word also means childbirth, as in the compound kraambed."
     forms: { "pl": "plural" }
     examples:
       "Er staat een kraam met fruit.":
@@ -47,17 +47,17 @@ cards:
           "kraam": "stall"
           "met": "with"
           "fruit": "fruit"
-      "Het kraam is open.":
+      "De kraam is open.":
         native: "The stall is open."
         bases:
-          "Het": "it"
+          "De": "The"
           "kraam": "stall"
           "is": "is"
           "open": "open"
   "nl-2902":
     native: "seller"
     notes:
-      "n1": "Verkoper is seller, a de-word, de verkoper, with the plural verkopers. It is the person who sells, in a shop or at a market."
+      "n1": "Verkoper is seller, a de-word, de verkoper, with the plural verkopers. It is the person who sells, in a shop or at a market; the feminine form is verkoopster."
     forms: { "pl": "plural" }
     examples:
       "De verkoper is vriendelijk.":
@@ -78,7 +78,7 @@ cards:
   "nl-2903":
     native: "offer"
     notes:
-      "n1": "Aanbieding is offer, a de-word, de aanbieding, with the plural aanbiedingen. In shops, op aanbieding means on sale."
+      "n1": "Aanbieding is offer, a de-word, de aanbieding, with the plural aanbiedingen. In shops, in de aanbieding means on offer, that is on sale."
     forms: { "pl": "plural" }
     examples:
       "Dit brood is in de aanbieding.":
@@ -90,14 +90,14 @@ cards:
           "in": "in"
           "de": "the"
           "aanbieding": "offer"
-      "Er is een aanbieding op melk.":
+      "Er is een aanbieding voor melk.":
         native: "There is an offer on milk."
         bases:
-          "Er": "there"
+          "Er": "There"
           "is": "is"
-          "een": "a"
+          "een": "an"
           "aanbieding": "offer"
-          "op": "on"
+          "voor": "on"
           "melk": "milk"
   "nl-2904":
     native: "fresh"
@@ -121,7 +121,7 @@ cards:
   "nl-2905":
     native: "merchant"
     notes:
-      "n1": "Handelaar is merchant or trader, a de-word, de handelaar, with the plural handelaars. It is used for someone who buys and sells goods as a job."
+      "n1": "Handelaar is merchant or trader, a de-word, de handelaar, with the plural handelaars; handelaren is also used. It is used for someone who buys and sells goods as a job."
     forms: { "pl": "plural" }
     examples:
       "De handelaar is op de markt.":
@@ -162,7 +162,7 @@ cards:
   "nl-2907":
     native: "greengrocer"
     notes:
-      "n1": "Groenteboer is greengrocer, a de-word, de groenteboer. It is the shop that sells fresh vegetables and fruit."
+      "n1": "Groenteboer is greengrocer, a de-word, de groenteboer, with the plural groenteboeren. It is the person who sells fresh vegetables and fruit, and in everyday speech also the shop itself."
     forms: { "pl": "plural" }
     examples:
       "De groenteboer heeft verse groenten.":
@@ -182,3 +182,49 @@ cards:
           "van": "from"
           "de": "the"
           "groenteboer": "greengrocer"
+  "nl-2908":
+    native: "buyer"
+    notes:
+      "n1": "Koper is buyer, a de-word, de koper, with the plural kopers. It looks like koper, the metal copper, which is a het-word with no plural."
+    forms: { "pl": "plural" }
+    examples:
+      "De koper betaalt met geld.":
+        native: "The buyer pays with money."
+        bases:
+          "De": "The"
+          "koper": "buyer"
+          "betaalt": "pays"
+          "met": "with"
+          "geld": "money"
+      "De koper kijkt naar de prijs.":
+        native: "The buyer looks at the price."
+        bases:
+          "De": "The"
+          "koper": "buyer"
+          "kijkt": "looks"
+          "naar": "at"
+          "de": "the"
+          "prijs": "price"
+  "nl-2909":
+    native: "customer"
+    notes:
+      "n1": "Klant is customer, a de-word, de klant, with the plural klanten. It is used for someone who buys in a shop or at a market."
+    forms: { "pl": "plural" }
+    examples:
+      "De klant wil vers brood.":
+        native: "The customer wants fresh bread."
+        bases:
+          "De": "The"
+          "klant": "customer"
+          "wil": "wants"
+          "vers": "fresh"
+          "brood": "bread"
+      "De klant betaalt voor het fruit.":
+        native: "The customer pays for the fruit."
+        bases:
+          "De": "The"
+          "klant": "customer"
+          "betaalt": "pays"
+          "voor": "for"
+          "het": "the"
+          "fruit": "fruit"
