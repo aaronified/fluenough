@@ -83,7 +83,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Anak itu muda.", ipa: "ˈanak ˈitu ˈmuda", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "muda", base: "muda" }] }
-      - { target: "Kakak saya muda.", ipa: "ˈkakak ˈsaja ˈmuda", bases: [{ word: "Kakak", base: "kakak" }, { word: "saya", base: "saya" }, { word: "muda", base: "muda" }] }
+      - { target: "Ibu saya muda.", ipa: "ˈibu ˈsaja ˈmuda", bases: [{ word: "Ibu", base: "ibu" }, { word: "saya", base: "saya" }, { word: "muda", base: "muda" }] }
   - id: "id-1868"
     target: "cepat"
     ipa: "tʃəˈpat"
@@ -140,7 +140,7 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Makanan ini buruk.", ipa: "maˈkanan ˈini ˈburuk", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "buruk", base: "buruk" }] }
+      - { target: "Rumah itu buruk.", ipa: "ˈrumah ˈitu ˈburuk", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "buruk", base: "buruk" }] }
       - { target: "Nama ini buruk.", ipa: "ˈnama ˈini ˈburuk", bases: [{ word: "Nama", base: "nama" }, { word: "ini", base: "ini" }, { word: "buruk", base: "buruk" }] }
   - id: "id-1874"
     target: "jelek"
@@ -161,7 +161,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Rumah ini indah.", ipa: "ˈrumah ˈini ˈindah", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "indah", base: "indah" }] }
-      - { target: "Air ini indah.", ipa: "ˈair ˈini ˈindah", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "indah", base: "indah" }] }
+      - { target: "Nama ini indah.", ipa: "ˈnama ˈini ˈindah", bases: [{ word: "Nama", base: "nama" }, { word: "ini", base: "ini" }, { word: "indah", base: "indah" }] }
   - id: "id-1876"
     target: "cantik"
     ipa: "ˈtʃantik"
@@ -181,7 +181,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Dia tampan.", ipa: "ˈdia ˈtampan", bases: [{ word: "Dia", base: "dia" }, { word: "tampan", base: "tampan" }] }
-      - { target: "Kakak saya tampan.", ipa: "ˈkakak ˈsaja ˈtampan", bases: [{ word: "Kakak", base: "kakak" }, { word: "saya", base: "saya" }, { word: "tampan", base: "tampan" }] }
+      - { target: "Abang saya tampan.", ipa: "ˈabaŋ ˈsaja ˈtampan", bases: [{ word: "Abang", base: "abang" }, { word: "saya", base: "saya" }, { word: "tampan", base: "tampan" }] }
   - id: "id-1878"
     target: "bersih"
     ipa: "bərˈsih"
@@ -235,7 +235,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Rumah ini sejuk.", ipa: "ˈrumah ˈini səˈdʒuk", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "sejuk", base: "sejuk" }] }
-      - { target: "Air ini sejuk.", ipa: "ˈair ˈini səˈdʒuk", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "sejuk", base: "sejuk" }] }
+      - { target: "Rumah itu sejuk.", ipa: "ˈrumah ˈitu səˈdʒuk", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "sejuk", base: "sejuk" }] }
   - id: "id-1884"
     target: "basah"
     ipa: "ˈbasah"
@@ -253,7 +253,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Gelas ini kering.", ipa: "ɡəˈlas ˈini kəˈriŋ", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "kering", base: "kering" }] }
-      - { target: "Rumah ini kering.", ipa: "ˈrumah ˈini kəˈriŋ", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "kering", base: "kering" }] }
+      - { target: "Gelas itu kering.", ipa: "ɡəˈlas ˈitu kəˈriŋ", bases: [{ word: "Gelas", base: "gelas" }, { word: "itu", base: "itu" }, { word: "kering", base: "kering" }] }
   - id: "id-1886"
     target: "mahal"
     ipa: "ˈmahal"
@@ -407,6 +407,8 @@ cards:
     ipa: "ˈbodoh"
     pos: "adj"
     tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Dia bodoh.", ipa: "ˈdia ˈbodoh", bases: [{ word: "Dia", base: "dia" }, { word: "bodoh", base: "bodoh" }] }

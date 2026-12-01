@@ -85,9 +85,9 @@ cards:
           "ini": "this"
           "baru": "new"
   "id-1865":
-    native: "old; former"
+    native: "old (of things); long (in time)"
     notes:
-      "n1": "Lama means old in the sense of former, as in rumah lama, the old house. For the age of a person, use tua."
+      "n1": "Lama means old in the sense of existing for a long time, as in rumah lama, the old house. It also means long in time, as in sudah lama, for a long time already. For the age of a person, use tua."
     examples:
       "Rumah ini lama.":
         native: "This house is old."
@@ -129,12 +129,9 @@ cards:
           "Anak": "child"
           "itu": "that"
           "muda": "young"
-      "Kakak saya muda.":
-        native: "My older sibling is young."
-        bases:
-          "Kakak": "older sibling"
-          "saya": "my"
-          "muda": "young"
+      "Ibu saya muda.":
+        native: "My mother is young."
+        bases: { "Ibu": "mother", "saya": "I", "muda": "young" }
   "id-1868":
     native: "fast; quick"
     examples:
@@ -213,14 +210,11 @@ cards:
   "id-1873":
     native: "bad (quality)"
     notes:
-      "n1": "Buruk is bad in quality or luck. Jelek is ugly, or bad in looks."
+      "n1": "Buruk is bad in quality, luck or reputation. Jelek is ugly, or bad in looks. For bad-tasting food people say tidak enak."
     examples:
-      "Makanan ini buruk.":
-        native: "This food is bad."
-        bases:
-          "Makanan": "food"
-          "ini": "this"
-          "buruk": "bad"
+      "Rumah itu buruk.":
+        native: "That house is in bad condition."
+        bases: { "Rumah": "home", "itu": "that", "buruk": "bad" }
       "Nama ini buruk.":
         native: "This name is bad."
         bases:
@@ -253,12 +247,9 @@ cards:
           "Rumah": "house"
           "ini": "this"
           "indah": "beautiful"
-      "Air ini indah.":
-        native: "This water is beautiful."
-        bases:
-          "Air": "water"
-          "ini": "this"
-          "indah": "beautiful"
+      "Nama ini indah.":
+        native: "This name is beautiful."
+        bases: { "Nama": "name", "ini": "this", "indah": "beautiful" }
   "id-1876":
     native: "pretty"
     notes:
@@ -283,12 +274,9 @@ cards:
         bases:
           "Dia": "he or she"
           "tampan": "handsome"
-      "Kakak saya tampan.":
-        native: "My older sibling is handsome."
-        bases:
-          "Kakak": "older sibling"
-          "saya": "my"
-          "tampan": "handsome"
+      "Abang saya tampan.":
+        native: "My older brother is handsome."
+        bases: { "Abang": "older brother", "saya": "I", "tampan": "handsome" }
   "id-1878":
     native: "clean"
     examples:
@@ -373,12 +361,9 @@ cards:
           "Rumah": "house"
           "ini": "this"
           "sejuk": "cool"
-      "Air ini sejuk.":
-        native: "This water is cool."
-        bases:
-          "Air": "water"
-          "ini": "this"
-          "sejuk": "cool"
+      "Rumah itu sejuk.":
+        native: "That house is cool."
+        bases: { "Rumah": "home", "itu": "that", "sejuk": "cool" }
   "id-1884":
     native: "wet"
     examples:
@@ -403,12 +388,9 @@ cards:
           "Gelas": "glass"
           "ini": "this"
           "kering": "dry"
-      "Rumah ini kering.":
-        native: "This house is dry."
-        bases:
-          "Rumah": "house"
-          "ini": "this"
-          "kering": "dry"
+      "Gelas itu kering.":
+        native: "That glass is dry."
+        bases: { "Gelas": "glass", "itu": "that", "kering": "dry" }
   "id-1886":
     native: "expensive"
     examples:
@@ -639,6 +621,8 @@ cards:
           "pintar": "clever"
   "id-1902":
     native: "stupid"
+    notes:
+      "n1": "Bodoh is stupid. It is rude to say it to a person."
     examples:
       "Dia bodoh.":
         native: "He is stupid."

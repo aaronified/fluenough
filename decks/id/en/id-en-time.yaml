@@ -11,7 +11,7 @@ cards:
   "id-1930":
     native: "week"
     notes:
-      "n1": "Minggu is the everyday word for week. Pekan means the same."
+      "n1": "Minggu is the everyday word for week. It is also Sunday. Pekan means the same as week."
     examples:
       "Minggu ini kami makan di rumah.":
         native: "This week we eat at home."
@@ -33,6 +33,8 @@ cards:
           "minggu": "week"
   "id-1931":
     native: "month"
+    notes:
+      "n1": "Bulan is month and also moon."
     examples:
       "Bulan ini kami makan di rumah.":
         native: "This month we eat at home."
@@ -150,6 +152,8 @@ cards:
           "sore": "afternoon"
   "id-1938":
     native: "night; evening"
+    notes:
+      "n1": "Malam is night, and also the evening once it is dark. Selamat malam is good evening or good night."
     examples:
       "Saya tidur malam.":
         native: "I sleep at night."
@@ -305,6 +309,8 @@ cards:
           "pulang": "go home"
   "id-1947":
     native: "period; time of life"
+    notes:
+      "n1": "Masa is a period or a stretch of time, as in masa kecil, childhood. Said alone as Masa?, it means really? or no way."
     examples:
       "Ini masa kecil saya.":
         native: "This is my childhood."
@@ -313,22 +319,17 @@ cards:
           "masa": "period"
           "kecil": "small"
           "saya": "my"
-      "Ini masa makan.":
-        native: "It is mealtime."
-        bases:
-          "Ini": "this"
-          "masa": "period"
-          "makan": "eat"
+      "Ini masa baru.":
+        native: "This is a new period."
+        bases: { "Ini": "this", "masa": "period", "baru": "new" }
   "id-1948":
     native: "century"
+    notes:
+      "n1": "Abad is century. The number comes after it, as in abad dua puluh, the twentieth century."
     examples:
-      "Ini abad dua puluh.":
-        native: "This is the twentieth century."
-        bases:
-          "Ini": "this"
-          "abad": "century"
-          "dua": "two"
-          "puluh": "-ty"
+      "Rumah ini dari abad dua puluh.":
+        native: "This house is from the twentieth century."
+        bases: { "Rumah": "home", "ini": "this", "dari": "from", "abad": "century", "dua": "two", "puluh": "ten (used in tens)" }
       "Dua abad.":
         native: "Two centuries."
         bases:

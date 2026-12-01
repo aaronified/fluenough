@@ -24,6 +24,8 @@ cards:
     ipa: "ˈbulan"
     pos: "noun"
     tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Bulan ini kami makan di rumah.", ipa: "ˈbulan ˈini ˈkami ˈmakan di ˈrumah", bases: [{ word: "Bulan", base: "bulan" }, { word: "ini", base: "ini" }, { word: "kami", base: "kami" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
@@ -91,6 +93,8 @@ cards:
     ipa: "ˈmalam"
     pos: "noun"
     tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya tidur malam.", ipa: "ˈsaja ˈtidur ˈmalam", bases: [{ word: "Saya", base: "saya" }, { word: "tidur", base: "tidur" }, { word: "malam", base: "malam" }] }
@@ -180,18 +184,22 @@ cards:
     ipa: "ˈmasa"
     pos: "noun"
     tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Ini masa kecil saya.", ipa: "ˈini ˈmasa kəˈtʃil ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "masa", base: "masa" }, { word: "kecil", base: "kecil" }, { word: "saya", base: "saya" }] }
-      - { target: "Ini masa makan.", ipa: "ˈini ˈmasa ˈmakan", bases: [{ word: "Ini", base: "ini" }, { word: "masa", base: "masa" }, { word: "makan", base: "makan" }] }
+      - { target: "Ini masa baru.", ipa: "ˈini ˈmasa ˈbaru", bases: [{ word: "Ini", base: "ini" }, { word: "masa", base: "masa" }, { word: "baru", base: "baru" }] }
   - id: "id-1948"
     target: "abad"
     ipa: "ˈabad"
     pos: "noun"
     tags: ["noun", "time"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Ini abad dua puluh.", ipa: "ˈini ˈabad ˈdua ˈpuluh", bases: [{ word: "Ini", base: "ini" }, { word: "abad", base: "abad" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }] }
+      - { target: "Rumah ini dari abad dua puluh.", ipa: "ˈrumah ˈini ˈdari ˈabad ˈdua ˈpuluh", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "dari", base: "dari" }, { word: "abad", base: "abad" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }] }
       - { target: "Dua abad.", ipa: "ˈdua ˈabad", bases: [{ word: "Dua", base: "dua" }, { word: "abad", base: "abad" }] }
   - id: "id-1949"
     target: "sudah"
