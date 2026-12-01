@@ -435,3 +435,21 @@
     # measurement, with a `normalise` list and an `agree` guard.
     name: "Standard Polish; no Wiktionary form is taken (rules only)"
     untagged: false
+
+"id":
+  dump: "Indonesian"
+  variety:
+    # Rules only, as Italian, German and Swahili: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Indonesian card takes its narrow form from decks/id/id-phonetics.yaml
+    # (written, on decks-live), in one convention. Wiktionary has no usable
+    # narrow Indonesian variety: its Indonesian entries carry broad `/ /`
+    # forms in the convention of `indonesian_ipa()` in tools/transcribe.py,
+    # and the allophony (lax vowels in closed final syllables, unreleased
+    # final stops, final k as a glottal stop) is described only in the
+    # Appendix:Indonesian pronunciation and Wikipedia's Indonesian phonology.
+    # This entry was not measured against the kaikki dump: flip `untagged` to
+    # true only after such a measurement, with a `normalise` list and an
+    # `agree` guard.
+    name: "Standard Indonesian; no Wiktionary form is taken (rules only)"
+    untagged: false
