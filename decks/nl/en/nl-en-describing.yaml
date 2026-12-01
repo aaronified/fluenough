@@ -1,0 +1,1015 @@
+schema: 1
+id: "nl-en-describing"
+kind: "layer"
+core: "nl-describing"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Describing things"
+license: "CC-BY-SA-4.0"
+description: "Adjectives for size, shape, weight, temperature, feelings, health, price and difficulty, and the basic colours. An adjective takes an -e ending before a de- or het-word, as in het rode huis; after zijn or a verb it stays plain. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2100":
+    native: "long"
+    notes:
+      "n1": "Lang is long. Before a de- or het-word it takes -e, so the long house is het lange huis. After zijn it stays plain."
+    examples:
+      "Het huis is lang.":
+        native: "The house is long."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "lang": "long"
+      "Het lange huis is groot.":
+        native: "The long house is big."
+        bases:
+          "Het": "it"
+          "lange": "long"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+  "nl-2101":
+    native: "short"
+    notes:
+      "n1": "Kort is short. Its -e form is korte, as in het korte gewicht (the short weight)."
+    examples:
+      "Het huis is kort.":
+        native: "The house is short."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "kort": "short"
+      "De korte man is moe.":
+        native: "The short man is tired."
+        bases:
+          "De": "the"
+          "korte": "short"
+          "man": "man"
+          "is": "is"
+          "moe": "tired"
+  "nl-2102":
+    native: "broad"
+    notes:
+      "n1": "Breed is broad or wide. Its -e form is brede, with a long vowel, so the d stays single."
+    examples:
+      "Het huis is breed.":
+        native: "The house is wide."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "breed": "broad"
+      "Het brede huis is rustig.":
+        native: "The wide house is quiet."
+        bases:
+          "Het": "it"
+          "brede": "wide"
+          "huis": "house"
+          "is": "is"
+          "rustig": "calm"
+  "nl-2103":
+    native: "narrow"
+    notes:
+      "n1": "Smal is narrow. Its -e form is smalle, with a double l."
+    examples:
+      "Het huis is smal.":
+        native: "The house is narrow."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "smal": "narrow"
+      "Mijn vader is een smalle man.":
+        native: "My father is a narrow man."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "is": "is"
+          "een": "one"
+          "smalle": "narrow"
+          "man": "man"
+  "nl-2104":
+    native: "high"
+    notes:
+      "n1": "Hoog is high or tall. Its -e form is hoge."
+    examples:
+      "De hoogte is hoog.":
+        native: "The height is high."
+        bases:
+          "De": "the"
+          "hoogte": "height"
+          "is": "is"
+          "hoog": "high"
+      "Het hoge huis is groot.":
+        native: "The tall house is big."
+        bases:
+          "Het": "it"
+          "hoge": "tall"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+  "nl-2105":
+    native: "low"
+    notes:
+      "n1": "Laag is low. Its -e form is lage."
+    examples:
+      "De hoogte is laag.":
+        native: "The height is low."
+        bases:
+          "De": "the"
+          "hoogte": "height"
+          "is": "is"
+          "laag": "low"
+      "Het lage huis is klein.":
+        native: "The low house is small."
+        bases:
+          "Het": "it"
+          "lage": "low"
+          "huis": "house"
+          "is": "is"
+          "klein": "small"
+  "nl-2106":
+    native: "thick"
+    notes:
+      "n1": "Dik is thick, and used of a person it means fat. Its -e form is dikke, with a double k after a short vowel."
+    examples:
+      "Het glas is dik.":
+        native: "The glass is thick."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "dik": "thick"
+      "De dikke man is moe.":
+        native: "The fat man is tired."
+        bases:
+          "De": "the"
+          "dikke": "fat"
+          "man": "man"
+          "is": "is"
+          "moe": "tired"
+  "nl-2107":
+    native: "thin"
+    notes:
+      "n1": "Dun is thin. Its -e form is dunne, with a double n after a short vowel."
+    examples:
+      "Het glas is dun.":
+        native: "The glass is thin."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "dun": "thin"
+      "Het dunne glas staat hier.":
+        native: "The thin glass is here."
+        bases:
+          "Het": "it"
+          "dunne": "thin"
+          "glas": "glass"
+          "staat": "stands"
+          "hier": "here"
+  "nl-2108":
+    native: "heavy"
+    notes:
+      "n1": "Zwaar is heavy. Its -e form is zware, with a single a because the vowel is long."
+    examples:
+      "Het gewicht is zwaar.":
+        native: "The weight is heavy."
+        bases:
+          "Het": "it"
+          "gewicht": "weight"
+          "is": "is"
+          "zwaar": "heavy"
+      "De zware kilo is veel.":
+        native: "The heavy kilo is a lot."
+        bases:
+          "De": "the"
+          "zware": "heavy"
+          "kilo": "kilogram"
+          "is": "is"
+          "veel": "much, many"
+  "nl-2109":
+    native: "light"
+    notes:
+      "n1": "Licht is light, in weight. Its -e form is lichte."
+    examples:
+      "Het glas is licht.":
+        native: "The glass is light."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "licht": "light"
+      "Het lichte glas staat hier.":
+        native: "The light glass is here."
+        bases:
+          "Het": "it"
+          "lichte": "light"
+          "glas": "glass"
+          "staat": "stands"
+          "hier": "here"
+  "nl-2110":
+    native: "young"
+    notes:
+      "n1": "Jong is young. Its -e form is jonge."
+    examples:
+      "Mijn zus is jong.":
+        native: "My sister is young."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "jong": "young"
+      "Het jonge kind is blij.":
+        native: "The young child is happy."
+        bases:
+          "Het": "it"
+          "jonge": "young"
+          "kind": "child"
+          "is": "is"
+          "blij": "happy"
+  "nl-2111":
+    native: "new"
+    notes:
+      "n1": "Nieuw is new. Its -e form is nieuwe."
+    examples:
+      "Het huis is nieuw.":
+        native: "The house is new."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "nieuw": "new"
+      "Mijn nieuwe naam is goed.":
+        native: "My new name is good."
+        bases:
+          "Mijn": "my"
+          "nieuwe": "new"
+          "naam": "name"
+          "is": "is"
+          "goed": "good"
+  "nl-2112":
+    native: "bad"
+    notes:
+      "n1": "Slecht is bad. Its -e form is slechte, with a double t."
+    examples:
+      "Het weer is slecht.":
+        native: "The weather is bad."
+        bases:
+          "Het": "it"
+          "weer": "weather"
+          "is": "is"
+          "slecht": "bad"
+      "Het is een slechte naam.":
+        native: "It is a bad name."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "een": "one"
+          "slechte": "bad"
+          "naam": "name"
+  "nl-2113":
+    native: "healthy"
+    notes:
+      "n1": "Gezond is healthy. Its -e form is gezonde."
+    examples:
+      "Mijn moeder is gezond.":
+        native: "My mother is healthy."
+        bases:
+          "Mijn": "my"
+          "moeder": "mother"
+          "is": "is"
+          "gezond": "healthy"
+      "Het gezonde water is lekker.":
+        native: "The healthy water is nice."
+        bases:
+          "Het": "it"
+          "gezonde": "healthy"
+          "water": "water"
+          "is": "is"
+          "lekker": "tasty"
+  "nl-2114":
+    native: "sick"
+    notes:
+      "n1": "Ziek is sick. Its -e form is zieke, and it is used with zijn."
+    examples:
+      "Mijn vader is ziek.":
+        native: "My father is sick."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "is": "is"
+          "ziek": "sick"
+      "De zieke man is moe.":
+        native: "The sick man is tired."
+        bases:
+          "De": "the"
+          "zieke": "sick"
+          "man": "man"
+          "is": "is"
+          "moe": "tired"
+  "nl-2115":
+    native: "tired"
+    notes:
+      "n1": "Moe is tired. It goes with zijn in everyday speech, as in Ik ben moe. Before a noun its form is moeie, as in the list."
+    examples:
+      "Ik ben moe.":
+        native: "I am tired."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "moe": "tired"
+      "De moeie vrouw wacht hier.":
+        native: "The tired woman is waiting here."
+        bases:
+          "De": "the"
+          "moeie": "tired"
+          "vrouw": "woman"
+          "wacht": "waits"
+          "hier": "here"
+  "nl-2116":
+    native: "happy"
+    notes:
+      "n1": "Blij is happy or glad. Its -e form is blije, and it goes with zijn."
+    examples:
+      "Mijn zoon is blij.":
+        native: "My son is happy."
+        bases:
+          "Mijn": "my"
+          "zoon": "son"
+          "is": "is"
+          "blij": "happy"
+      "De blije baby is hier.":
+        native: "The happy baby is here."
+        bases:
+          "De": "the"
+          "blije": "happy"
+          "baby": "baby"
+          "is": "is"
+          "hier": "here"
+  "nl-2117":
+    native: "mad"
+    notes:
+      "n1": "Boos is angry, mad. Its -e form is boze, with a single z."
+    examples:
+      "Mijn moeder is boos.":
+        native: "My mother is angry."
+        bases:
+          "Mijn": "my"
+          "moeder": "mother"
+          "is": "is"
+          "boos": "mad"
+      "De boze man is niet blij.":
+        native: "The angry man is not happy."
+        bases:
+          "De": "the"
+          "boze": "angry"
+          "man": "man"
+          "is": "is"
+          "niet": "not"
+          "blij": "happy"
+  "nl-2118":
+    native: "scared"
+    notes:
+      "n1": "Bang is scared or afraid. Its -e form is bange."
+    examples:
+      "Het kind is bang.":
+        native: "The child is scared."
+        bases:
+          "Het": "it"
+          "kind": "child"
+          "is": "is"
+          "bang": "scared"
+      "De bange jongen is thuis.":
+        native: "The scared boy is at home."
+        bases:
+          "De": "the"
+          "bange": "scared"
+          "jongen": "boy"
+          "is": "is"
+          "thuis": "at home"
+  "nl-2119":
+    native: "warm"
+    notes:
+      "n1": "Warm is warm. Its -e form is warme, with a double m after a short vowel."
+    examples:
+      "Het water is warm.":
+        native: "The water is warm."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "warm": "warm"
+      "Het warme water is lekker.":
+        native: "The warm water is nice."
+        bases:
+          "Het": "it"
+          "warme": "warm"
+          "water": "water"
+          "is": "is"
+          "lekker": "tasty"
+  "nl-2120":
+    native: "cold"
+    notes:
+      "n1": "Koud is cold. Its -e form is koude."
+    examples:
+      "Het water is koud.":
+        native: "The water is cold."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "koud": "cold"
+      "Het koude water is lekker.":
+        native: "The cold water is nice."
+        bases:
+          "Het": "it"
+          "koude": "cold"
+          "water": "water"
+          "is": "is"
+          "lekker": "tasty"
+  "nl-2121":
+    native: "wet"
+    notes:
+      "n1": "Nat is wet. Its -e form is natte, with a double t after a short vowel."
+    examples:
+      "Mijn kind is nat.":
+        native: "My child is wet."
+        bases:
+          "Mijn": "my"
+          "kind": "child"
+          "is": "is"
+          "nat": "wet"
+      "Het natte glas is koud.":
+        native: "The wet glass is cold."
+        bases:
+          "Het": "it"
+          "natte": "wet"
+          "glas": "glass"
+          "is": "is"
+          "koud": "cold"
+  "nl-2122":
+    native: "dry"
+    notes:
+      "n1": "Droog is dry. Its -e form is droge."
+    examples:
+      "Het glas is droog.":
+        native: "The glass is dry."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "droog": "dry"
+      "Het droge glas staat hier.":
+        native: "The dry glass is here."
+        bases:
+          "Het": "it"
+          "droge": "dry"
+          "glas": "glass"
+          "staat": "stands"
+          "hier": "here"
+  "nl-2123":
+    native: "dirty"
+    notes:
+      "n1": "Vies is dirty. Its -e form is vieze, with a z because the sound is voiced."
+    examples:
+      "Mijn kind is vies.":
+        native: "My child is dirty."
+        bases:
+          "Mijn": "my"
+          "kind": "child"
+          "is": "is"
+          "vies": "dirty"
+      "Het vieze glas staat hier.":
+        native: "The dirty glass is here."
+        bases:
+          "Het": "it"
+          "vieze": "dirty"
+          "glas": "glass"
+          "staat": "stands"
+          "hier": "here"
+  "nl-2124":
+    native: "easy"
+    notes:
+      "n1": "Makkelijk is easy. Its -e form is makkelijke. It is the everyday word; moeilijk is its opposite."
+    examples:
+      "De taal is makkelijk.":
+        native: "The language is easy."
+        bases:
+          "De": "the"
+          "taal": "language"
+          "is": "is"
+          "makkelijk": "easy"
+      "Dat is een makkelijke taal.":
+        native: "That is an easy language."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "makkelijke": "easy"
+          "taal": "language"
+  "nl-2125":
+    native: "hard"
+    notes:
+      "n1": "Moeilijk is hard or difficult. Its -e form is moeilijke, and it is the opposite of makkelijk."
+    examples:
+      "De taal is moeilijk.":
+        native: "The language is hard."
+        bases:
+          "De": "the"
+          "taal": "language"
+          "is": "is"
+          "moeilijk": "hard"
+      "Het is een moeilijke taal.":
+        native: "It is a hard language."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "een": "one"
+          "moeilijke": "hard"
+          "taal": "language"
+  "nl-2126":
+    native: "nice"
+    notes:
+      "n1": "Leuk is nice or fun. It is used of people, things and activities. Its -e form is leuke."
+    examples:
+      "De hobby is leuk.":
+        native: "The hobby is fun."
+        bases:
+          "De": "the"
+          "hobby": "hobby"
+          "is": "is"
+          "leuk": "nice"
+      "Dat is een leuke naam.":
+        native: "That is a nice name."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "leuke": "nice"
+          "naam": "name"
+  "nl-2127":
+    native: "boring"
+    notes:
+      "n1": "Saai is boring. Its -e form is saaie."
+    examples:
+      "De taal is saai.":
+        native: "The language is boring."
+        bases:
+          "De": "the"
+          "taal": "language"
+          "is": "is"
+          "saai": "boring"
+      "Het saaie huis is klein.":
+        native: "The boring house is small."
+        bases:
+          "Het": "it"
+          "saaie": "boring"
+          "huis": "house"
+          "is": "is"
+          "klein": "small"
+  "nl-2128":
+    native: "expensive"
+    notes:
+      "n1": "Duur is expensive. Its -e form is dure."
+    examples:
+      "Het huis is duur.":
+        native: "The house is expensive."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "duur": "expensive"
+      "Dat is een dure hobby.":
+        native: "That is an expensive hobby."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "dure": "expensive"
+          "hobby": "hobby"
+  "nl-2129":
+    native: "cheap"
+    notes:
+      "n1": "Goedkoop is cheap. Its -e form is goedkope, and it is the opposite of duur."
+    examples:
+      "Het water is goedkoop.":
+        native: "The water is cheap."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "goedkoop": "cheap"
+      "Dit is een goedkope naam.":
+        native: "This is a cheap name."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "een": "one"
+          "goedkope": "cheap"
+          "naam": "name"
+  "nl-2130":
+    native: "calm"
+    notes:
+      "n1": "Rustig is calm or quiet. Its -e form is rustige."
+    examples:
+      "Het huis is rustig.":
+        native: "The house is quiet."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "rustig": "calm"
+      "De rustige baby is hier.":
+        native: "The calm baby is here."
+        bases:
+          "De": "the"
+          "rustige": "calm"
+          "baby": "baby"
+          "is": "is"
+          "hier": "here"
+  "nl-2131":
+    native: "busy"
+    notes:
+      "n1": "Druk is busy. Its -e form is drukke, with a double k. It also means crowded for places."
+    examples:
+      "Het gezin is druk.":
+        native: "The family is busy."
+        bases:
+          "Het": "it"
+          "gezin": "family"
+          "is": "is"
+          "druk": "busy"
+      "De drukke man is moe.":
+        native: "The busy man is tired."
+        bases:
+          "De": "the"
+          "drukke": "busy"
+          "man": "man"
+          "is": "is"
+          "moe": "tired"
+  "nl-2132":
+    native: "friendly"
+    notes:
+      "n1": "Vriendelijk is friendly or kind. Its -e form is vriendelijke."
+    examples:
+      "Mijn vriend is vriendelijk.":
+        native: "My friend is friendly."
+        bases:
+          "Mijn": "my"
+          "vriend": "friend"
+          "is": "is"
+          "vriendelijk": "friendly"
+      "De vriendelijke vrouw is hier.":
+        native: "The friendly woman is here."
+        bases:
+          "De": "the"
+          "vriendelijke": "friendly"
+          "vrouw": "woman"
+          "is": "is"
+          "hier": "here"
+  "nl-2133":
+    native: "important"
+    notes:
+      "n1": "Belangrijk is important. Its -e form is belangrijke."
+    examples:
+      "Dat is belangrijk.":
+        native: "That is important."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "belangrijk": "important"
+      "De belangrijke naam staat hier.":
+        native: "The important name is here."
+        bases:
+          "De": "the"
+          "belangrijke": "important"
+          "naam": "name"
+          "staat": "stands"
+          "hier": "here"
+  "nl-2134":
+    native: "possible"
+    notes:
+      "n1": "Mogelijk is possible. Its -e form is mogelijke. Het is mogelijk means it is possible."
+    examples:
+      "Het is mogelijk.":
+        native: "It is possible."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "mogelijk": "possible"
+      "Dat is een mogelijke groep.":
+        native: "That is a possible group."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "mogelijke": "possible"
+          "groep": "group"
+  "nl-2135":
+    native: "happy"
+    notes:
+      "n1": "Gelukkig is happy or lucky, and it also means fortunately. Its -e form is gelukkige."
+    examples:
+      "Mijn zus is gelukkig.":
+        native: "My sister is happy."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "gelukkig": "happy"
+      "De gelukkige man is niet boos.":
+        native: "The happy man is not angry."
+        bases:
+          "De": "the"
+          "gelukkige": "happy"
+          "man": "man"
+          "is": "is"
+          "niet": "not"
+          "boos": "mad"
+  "nl-2136":
+    native: "interesting"
+    notes:
+      "n1": "Interessant is interesting. Its -e form is interessante."
+    examples:
+      "De taal is interessant.":
+        native: "The language is interesting."
+        bases:
+          "De": "the"
+          "taal": "language"
+          "is": "is"
+          "interessant": "interesting"
+      "Dat is een interessante hobby.":
+        native: "That is an interesting hobby."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "interessante": "interesting"
+          "hobby": "hobby"
+  "nl-2137":
+    native: "regular"
+    notes:
+      "n1": "Gewoon is ordinary, regular, or just. Its -e form is gewone. In speech it often means just, as in gewoon water (plain water)."
+    examples:
+      "Het is gewoon water.":
+        native: "It is just water."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "gewoon": "regular"
+          "water": "water"
+      "De gewone man is blij.":
+        native: "The ordinary man is happy."
+        bases:
+          "De": "the"
+          "gewone": "ordinary"
+          "man": "man"
+          "is": "is"
+          "blij": "happy"
+  "nl-2138":
+    native: "having an inviting and friendly ambiance"
+    notes:
+      "n1": "Gezellig is cosy and friendly, with a nice atmosphere. Its -e form is gezellige."
+    examples:
+      "Het huis is gezellig.":
+        native: "The house is cosy."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "gezellig": "having an inviting and friendly ambiance"
+      "Het gezellige gezin eet samen.":
+        native: "The cosy family eats together."
+        bases:
+          "Het": "it"
+          "gezellige": "cosy"
+          "gezin": "immediate family"
+          "eet": "eats"
+          "samen": "together"
+  "nl-2139":
+    native: "full"
+    notes:
+      "n1": "Vol is full. Its -e form is volle, with a double l."
+    examples:
+      "Het glas is vol.":
+        native: "The glass is full."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "vol": "full"
+      "Het volle huis is druk.":
+        native: "The full house is busy."
+        bases:
+          "Het": "it"
+          "volle": "full"
+          "huis": "house"
+          "is": "is"
+          "druk": "busy"
+  "nl-2140":
+    native: "empty"
+    notes:
+      "n1": "Leeg is empty. Its -e form is lege."
+    examples:
+      "Het glas is leeg.":
+        native: "The glass is empty."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "leeg": "empty"
+      "Het lege huis is rustig.":
+        native: "The empty house is quiet."
+        bases:
+          "Het": "it"
+          "lege": "empty"
+          "huis": "house"
+          "is": "is"
+          "rustig": "calm"
+  "nl-2141":
+    native: "open"
+    notes:
+      "n1": "Open is open. The list gives no -e form, so it stays as it is. Mijn vader is open means he is open-minded."
+    examples:
+      "Het huis is open.":
+        native: "The house is open."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "open": "open"
+      "Mijn vader is open en vriendelijk.":
+        native: "My father is open and friendly."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "is": "is"
+          "open": "open"
+          "en": "and"
+          "vriendelijk": "friendly"
+  "nl-2142":
+    native: "closed"
+    notes:
+      "n1": "Dicht is closed. Its -e form is dichte."
+    examples:
+      "Het huis is dicht.":
+        native: "The house is closed."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "dicht": "closed"
+      "Het dichte huis is rustig.":
+        native: "The closed house is quiet."
+        bases:
+          "Het": "it"
+          "dichte": "closed"
+          "huis": "house"
+          "is": "is"
+          "rustig": "calm"
+  "nl-2143":
+    native: "red"
+    notes:
+      "n1": "Rood is red. Its -e form is rode, with a single d because the d is between vowels."
+    examples:
+      "Het glas is rood.":
+        native: "The glass is red."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "rood": "red"
+      "Het rode huis is groot.":
+        native: "The red house is big."
+        bases:
+          "Het": "it"
+          "rode": "red"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+  "nl-2144":
+    native: "blue"
+    notes:
+      "n1": "Blauw is blue. Its -e form is blauwe."
+    examples:
+      "Het water is blauw.":
+        native: "The water is blue."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "blauw": "blue"
+      "De blauwe honden zijn klein.":
+        native: "The blue dogs are small."
+        bases:
+          "De": "the"
+          "blauwe": "blue"
+          "honden": "dogs"
+          "zijn": "are"
+          "klein": "small"
+  "nl-2145":
+    native: "green"
+    notes:
+      "n1": "Groen is green. Its -e form is groene."
+    examples:
+      "Het huis is groen.":
+        native: "The house is green."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "groen": "green"
+      "De groene man is blij.":
+        native: "The green man is happy."
+        bases:
+          "De": "the"
+          "groene": "green"
+          "man": "man"
+          "is": "is"
+          "blij": "happy"
+  "nl-2146":
+    native: "yellow"
+    notes:
+      "n1": "Geel is yellow. Its -e form is gele, with a single l."
+    examples:
+      "Het glas is geel.":
+        native: "The glass is yellow."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "geel": "yellow"
+      "De gele honden zijn groot.":
+        native: "The yellow dogs are big."
+        bases:
+          "De": "the"
+          "gele": "yellow"
+          "honden": "dogs"
+          "zijn": "are"
+          "groot": "big"
+  "nl-2147":
+    native: "white"
+    notes:
+      "n1": "Wit is white. Its -e form is witte, with a double t."
+    examples:
+      "Het huis is wit.":
+        native: "The house is white."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "wit": "white"
+      "De witte honden zijn klein.":
+        native: "The white dogs are small."
+        bases:
+          "De": "the"
+          "witte": "white"
+          "honden": "dogs"
+          "zijn": "are"
+          "klein": "small"
+  "nl-2148":
+    native: "black"
+    notes:
+      "n1": "Zwart is black. Its -e form is zwarte."
+    examples:
+      "Het glas is zwart.":
+        native: "The glass is black."
+        bases:
+          "Het": "it"
+          "glas": "glass"
+          "is": "is"
+          "zwart": "black"
+      "De zwarte honden zijn groot.":
+        native: "The black dogs are big."
+        bases:
+          "De": "the"
+          "zwarte": "black"
+          "honden": "dogs"
+          "zijn": "are"
+          "groot": "big"
+  "nl-2149":
+    native: "brown"
+    notes:
+      "n1": "Bruin is brown. Its -e form is bruine."
+    examples:
+      "Het water is bruin.":
+        native: "The water is brown."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "bruin": "brown"
+      "De bruine honden zijn moe.":
+        native: "The brown dogs are tired."
+        bases:
+          "De": "the"
+          "bruine": "brown"
+          "honden": "dogs"
+          "zijn": "are"
+          "moe": "tired"
+  "nl-2150":
+    native: "Basic colours"
+    explanation: "The basic colours in this unit: red, blue, green, yellow, white, black and brown. Each takes -e before a de- or het-word, as in de groene man."
