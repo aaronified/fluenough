@@ -10,6 +10,8 @@ tags: ["unreviewed"]
 cards:
   "id-1650":
     native: "eat"
+    notes:
+      "n1": "Makan is to eat. Makanan, food, is makan with -an."
     examples:
       "Kamu makan apa?":
         native: "What do you eat?"
@@ -71,9 +73,9 @@ cards:
           "Kamu": "you"
           "bangun": "wake up"
   "id-1654":
-    native: "go away"
+    native: "go; leave"
     notes:
-      "n1": "Pergi is to go away from where you are. Its opposite is datang, to come here."
+      "n1": "Pergi is to go or to leave, away from where you are. Its opposite is datang, to come here."
     examples:
       "Dia pergi ke sana.":
         native: "He goes there."
@@ -108,9 +110,11 @@ cards:
           "sini": "here"
   "id-1656":
     native: "go home; return"
+    notes:
+      "n1": "Pulang is to go home or to return to where you live. It needs no ke rumah after it."
     examples:
       "Ayah pulang.":
-        native: "Father comes home."
+        native: "Father is going home."
         bases:
           "Ayah": "father"
           "pulang": "go home"
@@ -342,6 +346,8 @@ cards:
           "itu": "that"
   "id-1671":
     native: "cook"
+    notes:
+      "n1": "Masak is to cook. As an adjective it means cooked or ripe."
     examples:
       "Ibu masak makanan.":
         native: "Mother cooks food."
@@ -390,13 +396,9 @@ cards:
   "id-1674":
     native: "pay"
     examples:
-      "Saya bayar harga itu.":
-        native: "I pay that price."
-        bases:
-          "Saya": "I"
-          "bayar": "pay"
-          "harga": "price"
-          "itu": "that"
+      "Saya bayar di sini.":
+        native: "I pay here."
+        bases: { "Saya": "I", "bayar": "pay", "di": "at", "sini": "here" }
       "Tolong bayar.":
         native: "Please pay."
         bases:
@@ -450,7 +452,7 @@ cards:
   "id-1678":
     native: "know (a fact)"
     notes:
-      "n1": "Tahu is to know a fact, or how to do something. Kenal is to know a person."
+      "n1": "Tahu is to know a fact, or how to do something. Kenal is to know a person. Tahu is also the word for tofu."
     examples:
       "Dia tahu nama saya.":
         native: "He knows my name."
@@ -468,7 +470,7 @@ cards:
   "id-1679":
     native: "want"
     notes:
-      "n1": "Mau is the everyday word for want. Ingin means want too."
+      "n1": "Mau is the everyday word for want. Ingin also means want, and sounds a little more formal. Mau can also mean will."
     examples:
       "Saya mau air.":
         native: "I want water."
@@ -519,6 +521,8 @@ cards:
           "bisa": "can"
   "id-1682":
     native: "must; have to"
+    notes:
+      "n1": "Harus goes before a verb, as in harus makan, must eat. Tidak harus means does not have to."
     examples:
       "Saya harus makan.":
         native: "I must eat."
@@ -566,6 +570,8 @@ cards:
           "ingat": "remember"
   "id-1685":
     native: "try"
+    notes:
+      "n1": "Coba is to try, or to taste. At the start of a sentence it softens a request, as in Coba lihat, let me see."
     examples:
       "Coba air ini.":
         native: "Try this water."
