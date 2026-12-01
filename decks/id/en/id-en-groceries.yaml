@@ -143,6 +143,8 @@ cards:
           "plastik": "plastic"
   "id-2359":
     native: "bag; sack"
+    notes:
+      "n1": "Kantong is a bag or a sack. It also means a pocket."
     examples:
       "Ini kantong.":
         native: "This is a bag."
@@ -195,12 +197,9 @@ cards:
         bases:
           "Ini": "this"
           "harga": "price"
-      "Harga itu kecil.":
-        native: "That price is small."
-        bases:
-          "Harga": "price"
-          "itu": "that"
-          "kecil": "small"
+      "Harga itu murah.":
+        native: "That price is cheap."
+        bases: { "Harga": "price", "itu": "that", "murah": "cheap" }
   "id-2363":
     native: "discount"
     examples:
