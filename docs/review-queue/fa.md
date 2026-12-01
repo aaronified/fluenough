@@ -97,3 +97,7 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-1303 | questions | meaning | Glossed how much; how; check the second sense | FA-130 | 2026-12-01 |
 | fa-1397 | pronouns | meaning | Glossed person (counter for people); check the gloss | FA-130 | 2026-12-01 |
 | fa-1588 | about-me | reading | Read engelisi; spoken Tehran Persian often says engilisi; check | FA-130 | 2026-12-01 |
+| fa-2293 | food | note | Note says portoqâl comes from the name of Portugal; Wiktionary gives Ottoman Turkish only; check | FA-140 | 2026-12-01 |
+| fa-2297 | food | note | Note says gilâs came from Greek with k turned to g; confirm, and the link to gelâs glass | FA-140 | 2026-12-01 |
+| fa-2158 | work | note | Note says mohandes is also a polite title before a name, like doktor; check the register | FA-140 | 2026-12-01 |
+| fa-2002 | location | note | Note adds that the spelling also writes dowr, a turn; check this second reading is worth a learner's note | FA-140 | 2026-12-01 |
