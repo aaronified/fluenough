@@ -1,0 +1,368 @@
+schema: 1
+id: "nl-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3600"
+    target: "kleding"
+    ipa: "ˈkleːdɪŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kleding is nieuw.", ipa: "di ˈkleːdɪŋ ɪs niu", bases: [{ word: "Die", base: "die" }, { word: "kleding", base: "kleding" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "Ik koop kleding.", ipa: "ɪk koːp ˈkleːdɪŋ", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "kleding", base: "kleding" }] }
+  - id: "nl-3601"
+    target: "jas"
+    ipa: "jɑs"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "jassen" }]
+    examples:
+      - { target: "Mijn jas is zwaar.", ipa: "mɛin jɑs ɪs zʋaːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "jas", base: "jas" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik draag een jas.", ipa: "ɪk draːx ən jɑs", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "jas", base: "jas" }] }
+  - id: "nl-3602"
+    target: "trui"
+    ipa: "trœy"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "truien" }]
+    examples:
+      - { target: "Mijn trui is warm.", ipa: "mɛin trœy ɪs ʋɑrm", bases: [{ word: "Mijn", base: "mijn" }, { word: "trui", base: "trui" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik draag een trui.", ipa: "ɪk draːx ən trœy", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "trui", base: "trui" }] }
+  - id: "nl-3603"
+    target: "overhemd"
+    ipa: "ˈoːvərɦəmt"
+    pos: "noun"
+    gender: "n"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "overhemden" }]
+    examples:
+      - { target: "Het overhemd is wit.", ipa: "ɦɛt ˈoːvərɦəmt ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "overhemd", base: "overhemd" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik draag een overhemd.", ipa: "ɪk draːx ən ˈoːvərɦəmt", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "overhemd", base: "overhemd" }] }
+  - id: "nl-3604"
+    target: "broek"
+    ipa: "bruk"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "broeken" }]
+    examples:
+      - { target: "Mijn broek is lang.", ipa: "mɛin bruk ɪs lɑŋ", bases: [{ word: "Mijn", base: "mijn" }, { word: "broek", base: "broek" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik draag een broek.", ipa: "ɪk draːx ən bruk", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "broek", base: "broek" }] }
+  - id: "nl-3605"
+    target: "rok"
+    ipa: "rɔk"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rokken" }]
+    examples:
+      - { target: "De rok is kort.", ipa: "də rɔk ɪs kɔrt", bases: [{ word: "De", base: "de" }, { word: "rok", base: "rok" }, { word: "is", base: "zijn" }, { word: "kort", base: "kort" }] }
+      - { target: "Ik draag een rok.", ipa: "ɪk draːx ən rɔk", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "rok", base: "rok" }] }
+  - id: "nl-3606"
+    target: "jurk"
+    ipa: "jʏrk"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "jurken" }]
+    examples:
+      - { target: "De jurk is nieuw.", ipa: "də jʏrk ɪs niu", bases: [{ word: "De", base: "de" }, { word: "jurk", base: "jurk" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "Ik draag een jurk.", ipa: "ɪk draːx ən jʏrk", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "jurk", base: "jurk" }] }
+  - id: "nl-3607"
+    target: "schoen"
+    ipa: "sxun"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schoenen" }]
+    examples:
+      - { target: "Mijn schoen is klein.", ipa: "mɛin sxun ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "schoen", base: "schoen" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik heb nieuwe schoenen.", ipa: "ɪk ɦɛp ˈniuə ˈsxunən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "nieuwe", base: "nieuw" }, { word: "schoenen", base: "schoen" }] }
+  - id: "nl-3608"
+    target: "sok"
+    ipa: "sɔk"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sokken" }]
+    examples:
+      - { target: "Ik draag sokken.", ipa: "ɪk draːx ˈsɔkən", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "sokken", base: "sok" }] }
+      - { target: "De sok is warm.", ipa: "də sɔk ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "sok", base: "sok" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+  - id: "nl-3609"
+    target: "muts"
+    ipa: "mʏts"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mutsen" }]
+    examples:
+      - { target: "Ik draag een muts.", ipa: "ɪk draːx ən mʏts", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "muts", base: "muts" }] }
+      - { target: "De muts is warm.", ipa: "də mʏts ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "muts", base: "muts" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+  - id: "nl-3610"
+    target: "handschoen"
+    ipa: "ˈɦɑntsxun"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "handschoenen" }]
+    examples:
+      - { target: "Ik draag handschoenen.", ipa: "ɪk draːx ˈɦɑntsxunən", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "handschoenen", base: "handschoen" }] }
+      - { target: "De handschoen is koud.", ipa: "də ˈɦɑntsxun ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "handschoen", base: "handschoen" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-3611"
+    target: "das"
+    ipa: "dɑs"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dassen" }]
+    examples:
+      - { target: "Hij draagt een das.", ipa: "ɦɛi draːxt ən dɑs", bases: [{ word: "Hij", base: "hij" }, { word: "draagt", base: "dragen" }, { word: "een", base: "een" }, { word: "das", base: "das" }] }
+      - { target: "De das is lang.", ipa: "də dɑs ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "das", base: "das" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3612"
+    target: "riem"
+    ipa: "rim"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "riemen" }]
+    examples:
+      - { target: "Mijn riem is zwart.", ipa: "mɛin rim ɪs zʋɑrt", bases: [{ word: "Mijn", base: "mijn" }, { word: "riem", base: "riem" }, { word: "is", base: "zijn" }, { word: "zwart", base: "zwart" }] }
+      - { target: "Ik draag een riem.", ipa: "ɪk draːx ən rim", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "riem", base: "riem" }] }
+  - id: "nl-3613"
+    target: "sjaal"
+    ipa: "ʃaːl"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sjaals" }]
+    examples:
+      - { target: "Ik draag een sjaal.", ipa: "ɪk draːx ən ʃaːl", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "sjaal", base: "sjaal" }] }
+      - { target: "De sjaal is lang.", ipa: "də ʃaːl ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "sjaal", base: "sjaal" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3614"
+    target: "hoed"
+    ipa: "ɦut"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoeden" }]
+    examples:
+      - { target: "Ik draag een hoed.", ipa: "ɪk draːx ən ɦut", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "hoed", base: "hoed" }] }
+      - { target: "De hoed is groot.", ipa: "də ɦut ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "hoed", base: "hoed" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3615"
+    target: "spijkerbroek"
+    ipa: "ˈspɛikərbruk"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spijkerbroeken" }]
+    examples:
+      - { target: "Ik draag een spijkerbroek.", ipa: "ɪk draːx ən ˈspɛikərbruk", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "spijkerbroek", base: "spijkerbroek" }] }
+      - { target: "De spijkerbroek is nieuw.", ipa: "də ˈspɛikərbruk ɪs niu", bases: [{ word: "De", base: "de" }, { word: "spijkerbroek", base: "spijkerbroek" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+  - id: "nl-3616"
+    target: "ondergoed"
+    ipa: "ˈɔndərɣut"
+    pos: "noun"
+    gender: "n"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het ondergoed is wit.", ipa: "ɦɛt ˈɔndərɣut ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "ondergoed", base: "ondergoed" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik heb schoon ondergoed.", ipa: "ɪk ɦɛp sxoːn ˈɔndərɣut", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "schoon", base: "schoon" }, { word: "ondergoed", base: "ondergoed" }] }
+  - id: "nl-3617"
+    target: "pyjama"
+    ipa: "ˈpijaːmaː"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pyjama's" }]
+    examples:
+      - { target: "Ik draag een pyjama.", ipa: "ɪk draːx ən ˈpijaːmaː", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "pyjama", base: "pyjama" }] }
+      - { target: "De pyjama is warm.", ipa: "də ˈpijaːmaː ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "pyjama", base: "pyjama" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+  - id: "nl-3618"
+    target: "ring"
+    ipa: "rɪŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ringen" }]
+    examples:
+      - { target: "Ik draag een ring.", ipa: "ɪk draːx ən rɪŋ", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "ring", base: "ring" }] }
+      - { target: "De ring is klein.", ipa: "də rɪŋ ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "ring", base: "ring" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3619"
+    target: "ketting"
+    ipa: "ˈkɛtɪŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kettingen" }]
+    examples:
+      - { target: "Ik draag een ketting.", ipa: "ɪk draːx ən ˈkɛtɪŋ", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "ketting", base: "ketting" }] }
+      - { target: "De ketting is lang.", ipa: "də ˈkɛtɪŋ ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "ketting", base: "ketting" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3620"
+    target: "oorbel"
+    ipa: "ˈoːrbəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oorbellen" }]
+    examples:
+      - { target: "Ik draag oorbellen.", ipa: "ɪk draːx ˈoːrbələn", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "oorbellen", base: "oorbel" }] }
+      - { target: "De oorbel is klein.", ipa: "də ˈoːrbəl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "oorbel", base: "oorbel" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3621"
+    target: "regenjas"
+    ipa: "ˈreːɣənjɑs"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "regenjassen" }]
+    examples:
+      - { target: "Ik draag een regenjas.", ipa: "ɪk draːx ən ˈreːɣənjɑs", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "regenjas", base: "regenjas" }] }
+      - { target: "De regenjas is nat.", ipa: "də ˈreːɣənjɑs ɪs nɑt", bases: [{ word: "De", base: "de" }, { word: "regenjas", base: "regenjas" }, { word: "is", base: "zijn" }, { word: "nat", base: "nat" }] }
+  - id: "nl-3622"
+    target: "laars"
+    ipa: "laːrs"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "laarzen" }]
+    examples:
+      - { target: "Ik draag laarzen.", ipa: "ɪk draːx ˈlaːrzən", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "laarzen", base: "laars" }] }
+      - { target: "De laars is zwaar.", ipa: "də laːrs ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "laars", base: "laars" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+  - id: "nl-3623"
+    target: "sandaal"
+    ipa: "ˈsɑndaːl"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sandalen" }]
+    examples:
+      - { target: "Ik draag sandalen.", ipa: "ɪk draːx ˈsɑndaːlən", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "sandalen", base: "sandaal" }] }
+      - { target: "De sandaal is licht.", ipa: "də ˈsɑndaːl ɪs lɪxt", bases: [{ word: "De", base: "de" }, { word: "sandaal", base: "sandaal" }, { word: "is", base: "zijn" }, { word: "licht", base: "licht" }] }
+  - id: "nl-3624"
+    target: "maat"
+    ipa: "maːt"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "maten" }]
+    examples:
+      - { target: "Heb je deze maat?", ipa: "ɦɛp jə ˈdeːzə maːt", bases: [{ word: "Heb", base: "hebben" }, { word: "je", base: "je" }, { word: "deze", base: "deze" }, { word: "maat", base: "maat" }] }
+      - { target: "Dit is mijn maat.", ipa: "dɪt ɪs mɛin maːt", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "maat", base: "maat" }] }
+  - id: "nl-3625"
+    target: "mode"
+    ipa: "ˈmoːdə"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "modes" }]
+    examples:
+      - { target: "De mode is leuk.", ipa: "də ˈmoːdə ɪs løːk", bases: [{ word: "De", base: "de" }, { word: "mode", base: "mode" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
+      - { target: "Dat is de mode.", ipa: "dɑt ɪs də ˈmoːdə", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "mode", base: "mode" }] }
+  - id: "nl-3626"
+    target: "kleur"
+    ipa: "kløːr"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kleuren" }]
+    examples:
+      - { target: "Wat is de kleur?", ipa: "ʋɑt ɪs də kløːr", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "kleur", base: "kleur" }] }
+      - { target: "De kleur is rood.", ipa: "də kløːr ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "kleur", base: "kleur" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+  - id: "nl-3627"
+    target: "hemd"
+    ipa: "ɦɛmt"
+    pos: "noun"
+    gender: "n"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hemden" }]
+    examples:
+      - { target: "Het hemd is wit.", ipa: "ɦɛt ɦɛmt ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "hemd", base: "hemd" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik draag een hemd.", ipa: "ɪk draːx ən ɦɛmt", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "hemd", base: "hemd" }] }
+  - id: "nl-3628"
+    target: "pet"
+    ipa: "pɛt"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "petten" }]
+    examples:
+      - { target: "Ik draag een pet.", ipa: "ɪk draːx ən pɛt", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "pet", base: "pet" }] }
+      - { target: "De pet is zwart.", ipa: "də pɛt ɪs zʋɑrt", bases: [{ word: "De", base: "de" }, { word: "pet", base: "pet" }, { word: "is", base: "zijn" }, { word: "zwart", base: "zwart" }] }
+  - id: "nl-3629"
+    target: "bloes"
+    ipa: "blus"
+    pos: "noun"
+    gender: "common"
+    tags: ["clothes"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloesen" }]
+    examples:
+      - { target: "De bloes is wit.", ipa: "də blus ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "bloes", base: "bloes" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik draag een bloes.", ipa: "ɪk draːx ən blus", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "bloes", base: "bloes" }] }
