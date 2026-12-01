@@ -5,7 +5,7 @@ core: "nl-family"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Family and people"
 license: "CC-BY-SA-4.0"
-description: "Relatives by blood and by marriage, grandparents, partners and friends, the people in a family, and the words for a man, a woman, a boy and a girl. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Relatives by blood and by marriage, grandparents, partners and friends, the people in a family, a child, and the words for a man, a woman, a boy and a girl. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -652,3 +652,22 @@ cards:
   "nl-1532":
     native: "Close family"
     explanation: "The close relatives: son, daughter, brother, sister, uncle, aunt, the two cousins, and the grandparents (opa, oma, grootvader, grootmoeder)."
+  "nl-1533":
+    native: "child"
+    notes:
+      "n1": "Kind is child, a het-word, het kind, with the plural kinderen. The diminutive kindje is used for a baby or a small child."
+    forms: { "pl": "plural" }
+    examples:
+      "Het kind slaapt.":
+        native: "The child sleeps."
+        bases:
+          "Het": "The"
+          "kind": "child"
+          "slaapt": "sleeps"
+      "Ik heb twee kinderen.":
+        native: "I have two children."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "kinderen": "children"

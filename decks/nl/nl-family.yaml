@@ -395,3 +395,15 @@ cards:
   - id: "nl-1532"
     kind: "set"
     members: [{ ref: "nl-1500" }, { ref: "nl-1501" }, { ref: "nl-1502" }, { ref: "nl-1503" }, { ref: "nl-1504" }, { ref: "nl-1505" }, { ref: "nl-1506" }, { ref: "nl-1507" }, { ref: "nl-1508" }, { ref: "nl-1509" }, { ref: "nl-1510" }, { ref: "nl-1511" }]
+  - id: "nl-1533"
+    target: "kind"
+    ipa: "kɪnt"
+    pos: "noun"
+    gender: "n"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kinderen" }]
+    examples:
+      - { target: "Het kind slaapt.", ipa: "ɦɛt kɪnt slaːpt", bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "slaapt", base: "slapen" }] }
+      - { target: "Ik heb twee kinderen.", ipa: "ɪk ɦɛp tʋeː ˈkɪndərən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "kinderen", base: "kind" }] }

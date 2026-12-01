@@ -5,7 +5,7 @@ core: "nl-market"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "At the market"
 license: "CC-BY-SA-4.0"
-description: "Words for a market and the people and goods in it: the market place, a stall, a seller, a special offer, a merchant, a greengrocer, a buyer, a customer, and the words fresh and organic. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Words for a market and the people and goods in it: the market place, a stall, a seller, a special offer, a merchant, a greengrocer, a buyer, a customer, the euro, and the words fresh and organic. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -228,3 +228,24 @@ cards:
           "voor": "for"
           "het": "the"
           "fruit": "fruit"
+  "nl-2910":
+    native: "euro"
+    notes:
+      "n1": "Euro is euro, the money used in the Netherlands, a de-word, de euro, with the plural euro's. After a number the singular is used: vijf euro (five euros)."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat kost vijf euro.":
+        native: "That costs five euros."
+        bases:
+          "Dat": "That"
+          "kost": "costs"
+          "vijf": "five"
+          "euro": "euros"
+      "Het brood kost twee euro.":
+        native: "The bread costs two euros."
+        bases:
+          "Het": "The"
+          "brood": "bread"
+          "kost": "costs"
+          "twee": "two"
+          "euro": "euros"
