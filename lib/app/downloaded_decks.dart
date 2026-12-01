@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:isolate';
 import 'dart:typed_data';
 
 import '../core/decks/deck_index.dart';
@@ -78,12 +79,19 @@ abstract interface class DownloadedDecks implements DeckSource, CardMedia {
 /// [DownloadedDecks] in a directory of the app's own storage.
 class FileDownloadedDecks implements DownloadedDecks, DiskLocated {
   /// With [parseOffUi], the manifest, a few megabytes of JSON, is parsed on an
-  /// isolate (#1699); the app says so, tests parse in place.
+  /// isolate (#1699); the app says so, tests parse in place. A file list
+  /// rebuilt from the disk is then also read and hashed on an isolate;
+  /// [hashFiles], when given, does it instead.
   FileDownloadedDecks(
     this.directory, {
     this.parseOffUi = false,
     this.onFallback,
+    this.hashFiles,
   });
+
+  /// Reads and hashes the files a rebuilt file list needs, in place of
+  /// [hashFilesInIsolate] or [hashFilesInPlace].
+  final FileHasher? hashFiles;
 
   /// Told when parsing on an isolate fell back to the UI isolate.
   final void Function(String message)? onFallback;
@@ -147,20 +155,41 @@ class FileDownloadedDecks implements DownloadedDecks, DiskLocated {
     // The folders are walked once: by [clean] just before, or here.
     final onDisk = _walked ?? await _onDisk();
     _walked = null;
-    for (final path in onDisk) {
-      if (files.containsKey(path)) continue;
-      final bytes = await _file(path).readAsBytes();
-      files[path] = IndexFile(
-        path: path,
-        size: bytes.length,
-        sha256: sha256Hex(bytes),
-      );
+    final unknown = <String>[
+      for (final path in onDisk)
+        if (!files.containsKey(path)) path,
+    ];
+    // Every file, after a manifest that could not be read: read and hashed
+    // off the UI isolate where the app says so (APP-LAYER-010).
+    if (unknown.isNotEmpty) {
+      final hashes = await _hash(unknown);
+      for (final MapEntry(key: path, value: h) in hashes.entries) {
+        files[path] = IndexFile(path: path, size: h.size, sha256: h.sha256);
+      }
     }
     // A file the manifest knows but the disk does not was deleted.
     final disk = onDisk.toSet();
     files.removeWhere((path, _) => !disk.contains(path));
     _files = files;
     return Map<String, IndexFile>.of(files);
+  }
+
+  /// The size and SHA-256 of each file at [paths]: by [hashFiles] when it is
+  /// given, else on an isolate with [parseOffUi] (in place if none can run),
+  /// else in place.
+  Future<FileHashes> _hash(List<String> paths) async {
+    final hasher = hashFiles;
+    if (hasher != null) return hasher(directory.path, paths);
+    if (!parseOffUi) return hashFilesInPlace(directory.path, paths);
+    try {
+      return await hashFilesInIsolate(directory.path, paths);
+    } on Object catch (e) {
+      onFallback?.call(
+        'Hashing the deck files on an isolate failed; hashing on the UI '
+        'isolate: $e',
+      );
+      return hashFilesInPlace(directory.path, paths);
+    }
   }
 
   Future<List<String>> _onDisk() async {
@@ -484,3 +513,32 @@ String manifestJson(Iterable<IndexFile> files) {
     ],
   });
 }
+
+/// The size and SHA-256 of each file of a rebuilt file list, by its path.
+typedef FileHashes = Map<String, ({int size, String sha256})>;
+
+/// Reads and hashes the files at [paths], each relative to [root].
+typedef FileHasher =
+    Future<FileHashes> Function(String root, List<String> paths);
+
+/// [FileHasher] on the isolate it is called on, one file at a time.
+Future<FileHashes> hashFilesInPlace(String root, List<String> paths) async =>
+    <String, ({int size, String sha256})>{
+      for (final path in paths)
+        path: _sizeAndHash(await File('$root/$path').readAsBytes()),
+    };
+
+/// [FileHasher] on an isolate of its own (APP-LAYER-010): the files a
+/// rebuilt file list needs, thousands of them after a manifest that could
+/// not be read, are read and hashed there, not on the UI isolate.
+Future<FileHashes> hashFilesInIsolate(String root, List<String> paths) =>
+    Isolate.run(() => _hashAll(root, paths));
+
+FileHashes _hashAll(String root, List<String> paths) =>
+    <String, ({int size, String sha256})>{
+      for (final path in paths)
+        path: _sizeAndHash(File('$root/$path').readAsBytesSync()),
+    };
+
+({int size, String sha256}) _sizeAndHash(List<int> bytes) =>
+    (size: bytes.length, sha256: sha256Hex(bytes));
