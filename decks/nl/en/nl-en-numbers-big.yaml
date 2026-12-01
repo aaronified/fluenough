@@ -1,0 +1,303 @@
+schema: 1
+id: "nl-en-numbers-big"
+kind: "layer"
+core: "nl-numbers-big"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tens, hundreds and thousands"
+license: "CC-BY-SA-4.0"
+description: "The tens from thirty to ninety, hundred, thousand, million, two hundred, and the words for a number, a digit and a percent. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2600":
+    native: "thirty"
+    notes:
+      "n1": "Dertig is thirty. The tens from thirty to ninety all end in -tig, and dertig is the first of them."
+    examples:
+      "Ik ben dertig jaar.":
+        native: "I am thirty years old."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "dertig": "thirty"
+          "jaar": "year"
+      "Mijn oom is dertig.":
+        native: "My uncle is thirty."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "is": "is"
+          "dertig": "thirty"
+  "nl-2601":
+    native: "forty"
+    notes:
+      "n1": "Veertig is forty. It ends in -tig like the other tens."
+    examples:
+      "Mijn zus is veertig.":
+        native: "My sister is forty."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "veertig": "forty"
+      "Mijn tante is veertig jaar.":
+        native: "My aunt is forty years old."
+        bases:
+          "Mijn": "my"
+          "tante": "aunt"
+          "is": "is"
+          "veertig": "forty"
+          "jaar": "year"
+  "nl-2602":
+    native: "fifty"
+    notes:
+      "n1": "Vijftig is fifty. It is written as one word."
+    examples:
+      "Het huis is vijftig jaar oud.":
+        native: "The house is fifty years old."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "vijftig": "fifty"
+          "jaar": "year"
+          "oud": "old"
+      "De man is vijftig.":
+        native: "The man is fifty."
+        bases:
+          "De": "the"
+          "man": "man"
+          "is": "is"
+          "vijftig": "fifty"
+  "nl-2603":
+    native: "sixty"
+    notes:
+      "n1": "Zestig is sixty."
+    examples:
+      "Mijn opa is zestig.":
+        native: "My grandad is sixty."
+        bases:
+          "Mijn": "my"
+          "opa": "grandad"
+          "is": "is"
+          "zestig": "sixty"
+      "De vrouw is zestig.":
+        native: "The woman is sixty."
+        bases:
+          "De": "the"
+          "vrouw": "woman"
+          "is": "is"
+          "zestig": "sixty"
+  "nl-2604":
+    native: "seventy"
+    notes:
+      "n1": "Zeventig is seventy."
+    examples:
+      "Mijn oma is zeventig.":
+        native: "My grandma is seventy."
+        bases:
+          "Mijn": "my"
+          "oma": "grandma"
+          "is": "is"
+          "zeventig": "seventy"
+      "Mijn opa is zeventig jaar.":
+        native: "My grandad is seventy years old."
+        bases:
+          "Mijn": "my"
+          "opa": "grandad"
+          "is": "is"
+          "zeventig": "seventy"
+          "jaar": "year"
+  "nl-2605":
+    native: "eighty"
+    notes:
+      "n1": "Tachtig is eighty. It is one of the tens that end in -tig."
+    examples:
+      "De vrouw is tachtig.":
+        native: "The woman is eighty."
+        bases:
+          "De": "the"
+          "vrouw": "woman"
+          "is": "is"
+          "tachtig": "eighty"
+      "Mijn oma is tachtig jaar.":
+        native: "My grandma is eighty years old."
+        bases:
+          "Mijn": "my"
+          "oma": "grandma"
+          "is": "is"
+          "tachtig": "eighty"
+          "jaar": "year"
+  "nl-2606":
+    native: "ninety"
+    notes:
+      "n1": "Negentig is ninety."
+    examples:
+      "Mijn opa is negentig.":
+        native: "My grandad is ninety."
+        bases:
+          "Mijn": "my"
+          "opa": "grandad"
+          "is": "is"
+          "negentig": "ninety"
+      "De man is negentig jaar.":
+        native: "The man is ninety years old."
+        bases:
+          "De": "the"
+          "man": "man"
+          "is": "is"
+          "negentig": "ninety"
+          "jaar": "year"
+  "nl-2607":
+    native: "count of hundred"
+    notes:
+      "n1": "Honderd is hundred. Its plural honderden means hundreds, as in honderden mensen (hundreds of people). The gender is het."
+    forms: { "pl": "plural" }
+    examples:
+      "Het huis is honderd jaar oud.":
+        native: "The house is a hundred years old."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "honderd": "count of hundred"
+          "jaar": "year"
+          "oud": "old"
+      "Honderd is een groot getal.":
+        native: "A hundred is a big number."
+        bases:
+          "Honderd": "count of hundred"
+          "is": "is"
+          "een": "one"
+          "groot": "big"
+          "getal": "expressed number"
+  "nl-2608":
+    native: "thousand"
+    notes:
+      "n1": "Duizend is thousand. Its plural duizenden means thousands. The gender is het."
+    forms: { "pl": "plural" }
+    examples:
+      "Het huis kost duizend euro.":
+        native: "The house costs a thousand euros."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "kost": "costs"
+          "duizend": "thousand"
+          "euro": "euro"
+      "Het gewicht is duizend gram.":
+        native: "The weight is a thousand grams."
+        bases:
+          "Het": "it"
+          "gewicht": "weight"
+          "is": "is"
+          "duizend": "thousand"
+          "gram": "gram"
+  "nl-2609":
+    native: "million"
+    notes:
+      "n1": "Miljoen is million, het miljoen, with the plural miljoenen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het huis kost een miljoen euro.":
+        native: "The house costs a million euros."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "kost": "costs"
+          "een": "one"
+          "miljoen": "million"
+          "euro": "euro"
+      "Een miljoen is groot.":
+        native: "A million is big."
+        bases:
+          "Een": "one"
+          "miljoen": "million"
+          "is": "is"
+          "groot": "big"
+  "nl-2610":
+    native: "expressed number"
+    notes:
+      "n1": "Getal is number, in the sense of a figure written or spoken. It is a het-word, het getal, with the plural getallen."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is een groot getal.":
+        native: "That is a big number."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "groot": "big"
+          "getal": "expressed number"
+      "Het getal is twee.":
+        native: "The number is two."
+        bases:
+          "Het": "it"
+          "getal": "expressed number"
+          "is": "is"
+          "twee": "two"
+  "nl-2611":
+    native: "digit"
+    notes:
+      "n1": "Cijfer is digit, the figure 0 to 9. It is also the word for a mark or grade at school. It is a het-word, het cijfer, with the plural cijfers."
+    forms: { "pl": "plural" }
+    examples:
+      "Het cijfer is vijf.":
+        native: "The digit is five."
+        bases:
+          "Het": "it"
+          "cijfer": "digit"
+          "is": "is"
+          "vijf": "five"
+      "Het cijfer is nul.":
+        native: "The digit is zero."
+        bases:
+          "Het": "it"
+          "cijfer": "digit"
+          "is": "is"
+          "nul": "zero"
+  "nl-2612":
+    native: "percent"
+    notes:
+      "n1": "Procent is percent, a het-word, het procent, with the plural procenten. It is written after the number, as in tien procent (ten percent)."
+    forms: { "pl": "plural" }
+    examples:
+      "Het is tien procent.":
+        native: "It is ten percent."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "tien": "ten"
+          "procent": "percent"
+      "Dat is vijftig procent.":
+        native: "That is fifty percent."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "vijftig": "fifty"
+          "procent": "percent"
+  "nl-2613":
+    native: "two hundred"
+    notes:
+      "n1": "Tweehonderd is two hundred. It is written as one word."
+    examples:
+      "Het huis kost tweehonderd euro.":
+        native: "The house costs two hundred euros."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "kost": "costs"
+          "tweehonderd": "two hundred"
+          "euro": "euro"
+      "Het huis is tweehonderd jaar oud.":
+        native: "The house is two hundred years old."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "tweehonderd": "two hundred"
+          "jaar": "year"
+          "oud": "old"
+  "nl-2614":
+    native: "Tens from thirty to ninety"
+    explanation: "The tens from thirty to ninety. They all end in -tig. Twenty is twintig, in the numbers 1 to 20 unit."
