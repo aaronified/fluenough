@@ -422,6 +422,11 @@ int _modeMask(Card card) {
 /// isolate. Only what the rules read is kept: the card, its skill and
 /// script, the moment, the grade, whether it has the shape of placement
 /// credit, and the stability and last review of the state before it.
+///
+/// The web build packs too (in place, on the one isolate there), so every
+/// list must be one JavaScript has: no `Int64List` or `Uint64List`. The
+/// moments are kept as doubles, exact for any microsecond count below 2^53
+/// (the year 2255).
 class PackedLog {
   const PackedLog._({
     required this.cardIds,
@@ -456,12 +461,13 @@ class PackedLog {
   /// [_credit], [_before], [_atUtc] and [_lastUtc].
   final Uint8List flags;
 
-  /// Microseconds since the epoch.
-  final Int64List at;
+  /// Microseconds since the epoch, as doubles (web-safe; exact).
+  final Float64List at;
 
-  /// Of the state before, where [_before] is set.
+  /// Of the state before, where [_before] is set; [lastReviewAt] in
+  /// microseconds since the epoch, as [at] is.
   final Float64List stability;
-  final Int64List lastReviewAt;
+  final Float64List lastReviewAt;
 
   static const int _credit = 1;
   static const int _before = 2;
@@ -483,7 +489,7 @@ class PackedLog {
     FsrsState? before;
     if ((f & _before) != 0) {
       final last = DateTime.fromMicrosecondsSinceEpoch(
-        lastReviewAt[i],
+        lastReviewAt[i].toInt(),
         isUtc: (f & _lastUtc) != 0,
       );
       before = FsrsState(
@@ -500,7 +506,7 @@ class PackedLog {
     // given a moment, which is all the rules read of its time.
     final credit = (f & _credit) != 0;
     return ReviewEvent(
-      at: DateTime.fromMicrosecondsSinceEpoch(at[i], isUtc: utc),
+      at: DateTime.fromMicrosecondsSinceEpoch(at[i].toInt(), isUtc: utc),
       deckId: '',
       cardId: cardIds[card[i]],
       mode: DrillMode.values[mode[i]],
@@ -532,9 +538,9 @@ class PackedLogBuilder {
   final List<int> _mode = <int>[];
   final List<int> _grade = <int>[];
   final List<int> _flags = <int>[];
-  final List<int> _at = <int>[];
+  final List<double> _at = <double>[];
   final List<double> _stability = <double>[];
-  final List<int> _last = <int>[];
+  final List<double> _last = <double>[];
 
   int _cardAt(String id) => _cardIndex[id] ??= (_cards..add(id)).length - 1;
 
@@ -553,9 +559,9 @@ class PackedLogBuilder {
     if (e.at.isUtc) flags |= PackedLog._atUtc;
     if (before?.lastReviewAt.isUtc ?? false) flags |= PackedLog._lastUtc;
     _flags.add(flags);
-    _at.add(e.at.microsecondsSinceEpoch);
+    _at.add(e.at.microsecondsSinceEpoch.toDouble());
     _stability.add(before?.stability ?? 0);
-    _last.add(before?.lastReviewAt.microsecondsSinceEpoch ?? 0);
+    _last.add(before?.lastReviewAt.microsecondsSinceEpoch.toDouble() ?? 0);
   }
 
   void addAll(Iterable<ReviewEvent> events) {
@@ -592,8 +598,8 @@ class PackedLogBuilder {
     mode: Uint8List.fromList(_mode),
     grade: Uint8List.fromList(_grade),
     flags: Uint8List.fromList(_flags),
-    at: Int64List.fromList(_at),
+    at: Float64List.fromList(_at),
     stability: Float64List.fromList(_stability),
-    lastReviewAt: Int64List.fromList(_last),
+    lastReviewAt: Float64List.fromList(_last),
   );
 }
