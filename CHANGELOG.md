@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **A language that did not load now says so and offers to try again.** Pages such as a language's culture, topics and script guides no longer look empty when its decks could not be read; they show Try again.
 - **Decks opens faster.** The Decks tab no longer works out every unit of your course each time it opens, and the app no longer builds it behind your taps.
 - **Updating no longer makes the next start slow.** Your decks are not read again from scratch after an app update unless the update changes how they are read.
 
