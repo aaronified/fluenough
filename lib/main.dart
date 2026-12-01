@@ -223,6 +223,7 @@ Future<void> main() async {
   // The hidden tabs are built in the background only after the launch
   // window, and a slow build names itself in the marks.
   VisibleListenableBuilder.warmUpDelay = const Duration(seconds: 6);
+  VisibleListenableBuilder.warmQuiet = const Duration(seconds: 3);
   VisibleListenableBuilder.onSlowBuild = (label, ms, {required warm}) {
     marks.record(
       'tab build $label',

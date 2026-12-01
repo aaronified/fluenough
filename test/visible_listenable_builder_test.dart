@@ -136,4 +136,54 @@ void main() {
     expect(builds[1], before[1] + 1);
     expect(find.text('page1/7'), findsOneWidget);
   });
+
+  testWidgets('a tab whose build was slow is not warmed in the background', (
+    tester,
+  ) async {
+    addTearDown(VisibleListenableBuilder.resetWarmUp);
+    final tab = ValueNotifier<ShellTab>(ShellTab.today);
+    final notifier = ValueNotifier<int>(0);
+    final builds = <int>[0, 0, 0];
+    final slow = <String>[];
+    VisibleListenableBuilder.onSlowBuild = (label, ms, {required warm}) {
+      slow.add('$label/$warm');
+    };
+    addTearDown(() => VisibleListenableBuilder.onSlowBuild = null);
+    Widget page(int i, {required bool takesLong}) => VisibleListenableBuilder(
+      warmUp: true,
+      label: 'heavy',
+      listenable: notifier,
+      builder: (context, _) {
+        builds[i]++;
+        if (takesLong) {
+          final watch = Stopwatch()..start();
+          while (watch.elapsed <= VisibleListenableBuilder.slowBuild) {}
+        }
+        return Text('page$i');
+      },
+    );
+    await tester.pumpWidget(
+      Directionality(
+        textDirection: TextDirection.ltr,
+        child: TabPager(
+          tab: tab,
+          children: <Widget>[
+            page(0, takesLong: true),
+            page(1, takesLong: false),
+            const SizedBox(),
+            const SizedBox(),
+          ],
+        ),
+      ),
+    );
+    await tester.pump();
+    await tester.pump();
+    expect(slow, <String>['heavy/false']);
+    expect(builds[1], 0, reason: 'a label that was slow is built when shown');
+
+    tab.value = ShellTab.decks;
+    await tester.pumpAndSettle();
+    expect(builds[1], 1);
+    expect(find.text('page1'), findsOneWidget);
+  });
 }

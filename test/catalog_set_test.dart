@@ -105,7 +105,7 @@ void main() {
     expect(phone.jobs, isEmpty);
   });
 
-  test('an app update makes every summary stale and rebuilt once', () async {
+  test('an app update alone keeps every cache and parses nothing', () async {
     final phone = _Phone();
     await phone.launch().loadAll();
     await pumpEventQueue();
@@ -113,9 +113,9 @@ void main() {
 
     final updated = phone.launch(app: '1.0.1');
     final verdicts = await updated.verify();
-    expect(verdicts.values.map((v) => v.reason), everyElement('app updated'));
-    expect(await updated.verifyAndRebuild(), <String>['es', 'fr']);
-    expect(phone.jobs, <String>['es', 'fr']);
+    expect(verdicts.values.every((v) => v.matches), isTrue);
+    expect(await updated.verifyAndRebuild(), isEmpty);
+    expect(phone.jobs, isEmpty);
   });
 
   test('a selected language loads in one joined job', () async {

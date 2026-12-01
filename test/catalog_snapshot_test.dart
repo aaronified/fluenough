@@ -6,6 +6,7 @@ import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/deck_files.dart';
 import 'package:fluenough/app/language_unit_job.dart';
 import 'package:fluenough/app/repository_decks.dart';
+import 'package:fluenough/core/data/catalog_snapshot.dart';
 import 'package:fluenough/core/models/card.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -233,27 +234,36 @@ LanguageOutcome _read(
 
 void _languageSnapshotTests() {
   group('a snapshot of each language', () {
-    test('of another app version is ignored for that language only', () async {
+    test('of another app version is still used', () async {
       final all = await _wholeLanguages();
       final tok = _unit(all, 'tok');
-      final fr = _unit(all, 'fr');
       final tokSnap = _read('tok', tok).snapshot!;
-      final frSnap = _read('fr', fr).snapshot!;
 
-      // Spoiled YAML can only be read through a kept tree.
+      // Spoiled YAML can only be read through a kept tree: an update with
+      // the same cache format keeps the snapshot.
       final newTok = _read(
         'tok',
         _spoiled(tok),
         app: '0.6.9',
         snapshot: tokSnap,
       );
-      expect(newTok.catalog.decks, isEmpty);
-      expect(newTok.catalog.broken, isNotEmpty);
-      final sameFr = _read('fr', _spoiled(fr), snapshot: frSnap);
+      expect(newTok.catalog.broken, isEmpty);
       expect(
-        _describeAll(sameFr.catalog),
-        _describeAll(DeckCatalog.parseLanguage('fr', fr)),
+        _describeAll(newTok.catalog),
+        _describeAll(DeckCatalog.parseLanguage('tok', tok)),
       );
+    });
+
+    test('of another format is dropped', () async {
+      final all = await _wholeLanguages();
+      final tok = _unit(all, 'tok');
+      final tokSnap = _read('tok', tok).snapshot!;
+      final json = jsonDecode(tokSnap) as Map<String, Object?>;
+      json['format'] = CatalogSnapshot.format + 1;
+
+      final next = _read('tok', _spoiled(tok), snapshot: jsonEncode(json));
+      expect(next.catalog.decks, isEmpty);
+      expect(next.catalog.broken, isNotEmpty);
     });
 
     test('that is damaged falls back to YAML for that language only', () async {
@@ -367,17 +377,17 @@ void main() {
     }
   });
 
-  test('a new app version ignores the old one\'s snapshot', () async {
+  test('a new app version keeps the old one\'s snapshot', () async {
     final files = await _files();
     final store = MemorySnapshotStore();
     await _catalog(files, store, app: '0.6.8').load();
     final spoiled = {for (final p in files.keys) p: ': : not yaml [ $p'};
 
-    // Same SHA-256s, other version: the spoiled YAML must be read, and fail.
+    // Same SHA-256s, other version: the kept trees are read, not the YAML.
     final catalog = await _catalog(spoiled, store, app: '0.6.9').load();
-    expect(catalog.decks, isEmpty);
-    expect(catalog.broken, isNotEmpty);
-    expect(jsonDecode(store.text!)['files'], isEmpty);
+    expect(catalog.decks, isNotEmpty);
+    expect(catalog.broken, isEmpty);
+    expect(jsonDecode(store.text!)['files'], isNotEmpty);
   });
 
   test('a file that is not valid YAML is broken, never a crash', () async {

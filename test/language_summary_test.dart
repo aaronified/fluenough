@@ -180,13 +180,41 @@ void main() {
         app: '1.0.0',
       ),
     );
-    CacheVerdict check(LanguageSummary? s, Map<String, String> h, String app) =>
-        verifyLanguageCache(summary: s, shas: h, app: app);
-    expect(check(summary, shas, '1.0.0').matches, isTrue);
-    expect(check(null, shas, '1.0.0').reason, 'no summary');
+    CacheVerdict check(LanguageSummary? s, Map<String, String> h) =>
+        verifyLanguageCache(summary: s, shas: h);
+    expect(check(summary, shas).matches, isTrue);
+    expect(check(null, shas).reason, 'no summary');
     final edited = <String, String>{'decks/es/a.yaml': 'bb'};
-    expect(check(summary, edited, '1.0.0').reason, 'files changed');
-    expect(check(summary, <String, String>{}, '1.0.0').reason, 'files changed');
-    expect(check(summary, shas, '1.0.1').reason, 'app updated');
+    expect(check(summary, edited).reason, 'files changed');
+    expect(check(summary, <String, String>{}).reason, 'files changed');
+  });
+
+  test('an app update alone keeps the cache; a new format drops it', () {
+    final shas = <String, String>{'decks/es/a.yaml': 'aa'};
+    LanguageSummary written({required int format, required String app}) =>
+        LanguageSummary(
+          code: 'es',
+          info: _summary().info,
+          courses: const <SummaryCourse>[],
+          decks: const <SummaryDeck>[],
+          stamp: SummaryStamp(
+            format: format,
+            filesDigest: filesDigestOf(shas),
+            app: app,
+          ),
+        );
+    // Written by 1.0.0, read after the app became any later version: the
+    // check is given no app version, so no update can mismatch it.
+    final old = written(format: LanguageSummary.format, app: '1.0.0');
+    expect(verifyLanguageCache(summary: old, shas: shas).matches, isTrue);
+    final other = written(format: LanguageSummary.format, app: '9.9.9');
+    expect(verifyLanguageCache(summary: other, shas: shas).matches, isTrue);
+    // Raising the format is how a release that changes what a summary holds
+    // makes every language's summary be worked out again.
+    final stale = written(format: LanguageSummary.format - 1, app: '1.0.0');
+    expect(
+      verifyLanguageCache(summary: stale, shas: shas).reason,
+      'format changed',
+    );
   });
 }

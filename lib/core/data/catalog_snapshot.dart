@@ -11,8 +11,10 @@ import 'yaml_tree.dart';
 /// parsers still run on every launch and a change to them can never leave a
 /// stale catalog behind.
 ///
-/// A snapshot is good only for the app version that wrote it, and a file's
-/// tree only for the file whose SHA-256 it carries: a changed file is read
+/// A snapshot survives an app update (the trees depend on the files and on
+/// the YAML reader only, never on the parsers): it is dropped only when
+/// [format] is raised, and a file's tree is good only for the file whose
+/// SHA-256 it carries: a changed file is read
 /// from YAML again, and a removed one is left out of the next snapshot.
 /// Anything unreadable is no snapshot at all.
 ///
@@ -20,27 +22,25 @@ import 'yaml_tree.dart';
 class CatalogSnapshot {
   const CatalogSnapshot({required this.app, required this.files});
 
-  /// The layout of the JSON. Raised when it changes, which invalidates every
-  /// snapshot written before.
+  /// The layout of the JSON, and what a tree is. Raised when the layout
+  /// changes or the YAML reader turns text into different trees, which
+  /// invalidates every snapshot written before. An app update does not.
   static const int format = 1;
 
-  /// The app version that wrote it, such as `0.6.8`.
+  /// The app version that wrote it, such as `0.6.8`; kept for diagnosis and
+  /// never compared.
   final String app;
 
   /// The tree of each deck file, by path.
   final Map<String, SnapshotFile> files;
 
-  /// [text] as a snapshot written by app version [app], or null if it is
-  /// null, is not one, is of another [format] or app version, or is damaged
-  /// in any way. Never throws.
-  static CatalogSnapshot? tryDecode(String? text, {required String app}) {
+  /// [text] as a snapshot, or null if it is null, is not one, is of another
+  /// [format], or is damaged in any way. Never throws.
+  static CatalogSnapshot? tryDecode(String? text) {
     if (text == null || text.isEmpty) return null;
     try {
       final json = jsonDecode(text);
-      if (json is! Map ||
-          json['format'] != format ||
-          json['app'] != app ||
-          json['files'] is! Map) {
+      if (json is! Map || json['format'] != format || json['files'] is! Map) {
         return null;
       }
       final files = <String, SnapshotFile>{};
@@ -57,7 +57,8 @@ class CatalogSnapshot {
           tree: treeFromJson(file['tree']),
         );
       }
-      return CatalogSnapshot(app: app, files: files);
+      final writer = json['app'];
+      return CatalogSnapshot(app: writer is String ? writer : '', files: files);
     } on Object {
       return null;
     }

@@ -6,7 +6,6 @@ import 'package:flutter/rendering.dart' show RenderAbstractViewport;
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/culture_list.dart' show CultureListSection;
-import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
 import '../../core/data/spoken_languages.dart' show SpokenLanguage;
@@ -616,8 +615,10 @@ class _DecksPageState extends State<DecksPage> {
         ],
       );
     }
+    // Not warmed up in the background: the path is the costliest build of
+    // the app (2.5 to 4 s on a phone, device log 0.13.2), so it is worked
+    // out when the learner opens the tab, never behind a tap elsewhere.
     return VisibleListenableBuilder(
-      warmUp: true,
       label: 'decks', // ui-literal-ok: diagnostic tab name in the start marks, never shown
       listenable: Listenable.merge(<Listenable>[
         state.progress,
@@ -707,12 +708,7 @@ class _DecksPageState extends State<DecksPage> {
         final dim = open && !searching ? 0.5 : 1.0;
         final view = searching || code == null
             ? null
-            : courseView(
-                state,
-                code,
-                plan: widget.planOf?.call(code),
-                answers: state.recentAnswers,
-              );
+            : courseView(state, code, plan: widget.planOf?.call(code));
         _currentLevel = switch (view?.steps
             .whereType<LevelStep>()
             .where((l) => l.current)

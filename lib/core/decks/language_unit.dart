@@ -136,13 +136,15 @@ class CacheVerdict {
 }
 
 /// Checks a language's cached summary against the files on the phone, and
-/// parses nothing: the cache is good when its stamp has the current format,
-/// app version and files digest. [shas] are the SHA-256s of the language's
+/// parses nothing: the cache is good when its stamp has the current format
+/// and files digest. The app version is deliberately not compared: a release
+/// keeps the caches unless [LanguageSummary.format] was raised for it, so
+/// whoever changes what a summary holds or how it is worked out raises that
+/// number. [shas] are the SHA-256s of the language's
 /// files as the downloads' manifest knows them. Never throws.
 CacheVerdict verifyLanguageCache({
   required LanguageSummary? summary,
   required Map<String, String> shas,
-  required String app,
 }) {
   try {
     if (summary == null) return const CacheVerdict.mismatch('no summary');
@@ -153,7 +155,6 @@ CacheVerdict verifyLanguageCache({
     if (stamp.filesDigest != filesDigestOf(shas)) {
       return const CacheVerdict.mismatch('files changed');
     }
-    if (stamp.app != app) return const CacheVerdict.mismatch('app updated');
     return const CacheVerdict.match();
   } on Object catch (e) {
     return CacheVerdict.mismatch('unreadable: $e');
@@ -166,15 +167,10 @@ CacheVerdict verifyLanguageCache({
 Map<String, CacheVerdict> verifyCaches({
   required String? summaries,
   required Map<String, Map<String, String>> shas,
-  required String app,
 }) {
   final known = decodeSummaries(summaries);
   return <String, CacheVerdict>{
     for (final e in shas.entries)
-      e.key: verifyLanguageCache(
-        summary: known[e.key],
-        shas: e.value,
-        app: app,
-      ),
+      e.key: verifyLanguageCache(summary: known[e.key], shas: e.value),
   };
 }

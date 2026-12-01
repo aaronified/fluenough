@@ -811,6 +811,29 @@ class AppState extends ChangeNotifier {
     return value;
   }
 
+  final Map<String, (Object, Object?)> _courseMemo =
+      <String, (Object, Object?)>{};
+
+  /// How many times [memoCourse] has worked a value out, for tests.
+  @visibleForTesting
+  int courseMemoComputed = 0;
+
+  /// [compute]'s value for [language]'s course path, worked out once for what
+  /// it reads (that language's progress, the settings, its decks, the voices
+  /// and the clock's half minute) and kept until one changes, so that the
+  /// Decks tab rebuilding for the search bar, a folded level or another
+  /// notification does not walk every unit of the course again (device log,
+  /// 0.13.2: 2.5 to 4 s each time).
+  T memoCourse<T>(String language, T Function() compute) {
+    final stamp = (_stampOf(language), _voiceChanges);
+    final kept = _courseMemo[language];
+    if (kept != null && kept.$1 == stamp) return kept.$2 as T;
+    final value = compute();
+    courseMemoComputed++;
+    _courseMemo[language] = (stamp, value);
+    return value;
+  }
+
   /// Logs how long Today's numbers took to work out, for the first few
   /// builds only: the first ready frame's share of the start (#1699).
   void noteTodayNumbers(int ms) {
@@ -1217,11 +1240,29 @@ class AppState extends ChangeNotifier {
   /// The questions of the completed recommended works join them as reading
   /// decks (D13, T25), and the culture and proverbs decks leave them while
   /// the Culture switch of their language's details is off (D11, T20).
-  List<DeckEntry> get drillDecks => <DeckEntry>[
-    for (final entry in <DeckEntry>[...decks, ...addedHiddenDecks])
-      if (!_cultureOff(entry)) entry,
-    ...worksDecks,
-  ];
+  ///
+  /// Kept until the catalog, the settings or the structure change: every
+  /// session built for a deck or a unit reads it, and the path builds one for
+  /// each unit (device log, 0.13.2).
+  List<DeckEntry> get drillDecks {
+    final view = _view;
+    final kept = _drillDecksMemo;
+    if (kept != null &&
+        identical(kept.$1, view) &&
+        kept.$2 == _settingsVersion &&
+        kept.$3 == _structureVersion) {
+      return kept.$4;
+    }
+    final list = List<DeckEntry>.unmodifiable(<DeckEntry>[
+      for (final entry in <DeckEntry>[...decks, ...addedHiddenDecks])
+        if (!_cultureOff(entry)) entry,
+      ...worksDecks,
+    ]);
+    _drillDecksMemo = (view, _settingsVersion, _structureVersion, list);
+    return list;
+  }
+
+  (Catalog, int, int, List<DeckEntry>)? _drillDecksMemo;
 
   /// Whether [entry] is a culture or proverbs deck while culture items are
   /// off for its language.
@@ -3756,7 +3797,7 @@ class AppState extends ChangeNotifier {
         // A unit none of whose cards can be learned yet is never done: only
         // one the learner has begun is (it just never holds the path back,
         // see [_isTaughtOut]).
-        (notStudiedIn(entry) == 0 && entry.cards.any(isTaught)),
+        (entry.cards.any(isTaught) && notStudiedIn(entry) == 0),
   );
 
   /// The units Today teaches new cards from: for each language the profile
@@ -5497,12 +5538,21 @@ class AppState extends ChangeNotifier {
     );
   }
 
+  /// How many reviews are due in [entries] together, every skill on: what
+  /// the session for those decks holds due. Nothing is due where no card of
+  /// them has been drilled, so a deck or a unit never started builds no
+  /// session at all; the path asks this for every unit of a course.
+  int dueInDecks(List<DeckEntry> entries) {
+    if (!entries.any((entry) => entry.cards.any(isTaught))) return 0;
+    final ids = <String>{for (final entry in entries) entry.id};
+    return buildSession(DrillRequest(deckIds: ids)).due.length;
+  }
+
   /// A deck's due reviews, words not taught yet (ADR-0024), and cards
   /// learned, in every skill the learner has on.
   DeckCounts countsFor(DeckEntry deck) {
-    final queue = buildSession(DrillRequest.deck(deck.id));
     return (
-      due: queue.due.length,
+      due: dueInDecks(<DeckEntry>[deck]),
       fresh: notStudiedIn(deck),
       learned: progress.learnedIn(deck.cards.map((card) => card.id)),
     );
