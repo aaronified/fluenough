@@ -29,8 +29,8 @@ cards:
   - id: "id-1792"
     target: "beberapa"
     ipa: "bəbəˈrapa"
-    pos: "pron"
-    tags: ["pron", "quantities"]
+    pos: "adj"
+    tags: ["adj", "quantities"]
     bases: "self"
     examples:
       - { target: "Beberapa orang tahu.", ipa: "bəbəˈrapa ˈoraŋ ˈtahu", bases: [{ word: "Beberapa", base: "beberapa" }, { word: "orang", base: "orang" }, { word: "tahu", base: "tahu" }] }
@@ -49,6 +49,8 @@ cards:
     ipa: "ˈsama"
     pos: "adj"
     tags: ["adj", "quantities"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Gelas ini sama.", ipa: "ɡəˈlas ˈini ˈsama", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "sama", base: "sama" }] }
@@ -163,10 +165,12 @@ cards:
     ipa: "səˈɡala"
     pos: "adj"
     tags: ["adj", "quantities"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya tahu segala nama.", ipa: "ˈsaja ˈtahu səˈɡala ˈnama", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "segala", base: "segala" }, { word: "nama", base: "nama" }] }
-      - { target: "Segala gelas penuh.", ipa: "səˈɡala ɡəˈlas pəˈnuh", bases: [{ word: "Segala", base: "segala" }, { word: "gelas", base: "gelas" }, { word: "penuh", base: "penuh" }] }
+      - { target: "Segala makanan ada di sini.", ipa: "səˈɡala maˈkanan ˈada di ˈsini", bases: [{ word: "Segala", base: "segala" }, { word: "makanan", base: "makanan" }, { word: "ada", base: "ada" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
   - id: "id-1807"
     target: "kelompok"
     ipa: "kəˈlompok"
@@ -183,7 +187,7 @@ cards:
     tags: ["noun", "quantities"]
     bases: "self"
     examples:
-      - { target: "Rumah ini dua puluh meter.", ipa: "ˈrumah ˈini ˈdua ˈpuluh ˈmɛtər", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }, { word: "meter", base: "meter" }] }
+      - { target: "Rumah ini dua puluh meter dari sini.", ipa: "ˈrumah ˈini ˈdua ˈpuluh ˈmɛtər ˈdari ˈsini", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }, { word: "meter", base: "meter" }, { word: "dari", base: "dari" }, { word: "sini", base: "sini" }] }
       - { target: "Ini satu meter.", ipa: "ˈini ˈsatu ˈmɛtər", bases: [{ word: "Ini", base: "ini" }, { word: "satu", base: "satu" }, { word: "meter", base: "meter" }] }
   - id: "id-1809"
     target: "liter"
@@ -212,8 +216,8 @@ cards:
     tags: ["noun", "quantities"]
     bases: "self"
     examples:
-      - { target: "Jarak rumah ini kecil.", ipa: "ˈdʒarak ˈrumah ˈini kəˈtʃil", bases: [{ word: "Jarak", base: "jarak" }, { word: "rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "kecil", base: "kecil" }] }
-      - { target: "Jarak ini besar.", ipa: "ˈdʒarak ˈini bəˈsar", bases: [{ word: "Jarak", base: "jarak" }, { word: "ini", base: "ini" }, { word: "besar", base: "besar" }] }
+      - { target: "Jarak rumah ini dua puluh meter.", ipa: "ˈdʒarak ˈrumah ˈini ˈdua ˈpuluh ˈmɛtər", bases: [{ word: "Jarak", base: "jarak" }, { word: "rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }, { word: "meter", base: "meter" }] }
+      - { target: "Saya tahu jarak itu.", ipa: "ˈsaja ˈtahu ˈdʒarak ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "jarak", base: "jarak" }, { word: "itu", base: "itu" }] }
   - id: "id-1812"
     target: "lebar"
     ipa: "ˈlebar"
@@ -244,8 +248,8 @@ cards:
   - id: "id-1815"
     target: "separuh"
     ipa: "səˈparuh"
-    pos: "num"
-    tags: ["num", "quantities"]
+    pos: "noun"
+    tags: ["noun", "quantities"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"

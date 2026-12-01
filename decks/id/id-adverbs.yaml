@@ -60,6 +60,8 @@ cards:
     ipa: "ˈtʃukup"
     pos: "adv"
     tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Cukup, terima kasih.", ipa: "ˈtʃukup təˈrima ˈkasih", bases: [{ word: "Cukup", base: "cukup" }, { word: "terima", base: "terima" }, { word: "kasih", base: "kasih" }] }
@@ -69,6 +71,8 @@ cards:
     ipa: "ˈlaɡi"
     pos: "adv"
     tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Tolong air lagi.", ipa: "ˈtɔlɔŋ ˈair ˈlaɡi", bases: [{ word: "Tolong", base: "tolong" }, { word: "air", base: "air" }, { word: "lagi", base: "lagi" }] }
@@ -158,6 +162,8 @@ cards:
     ipa: "ˈpasti"
     pos: "adj"
     tags: ["adj", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya pasti.", ipa: "ˈsaja ˈpasti", bases: [{ word: "Saya", base: "saya" }, { word: "pasti", base: "pasti" }] }
@@ -176,6 +182,8 @@ cards:
     ipa: "bərˈsama"
     pos: "adv"
     tags: ["adv", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Kami makan bersama.", ipa: "ˈkami ˈmakan bərˈsama", bases: [{ word: "Kami", base: "kami" }, { word: "makan", base: "makan" }, { word: "bersama", base: "bersama" }] }
@@ -187,7 +195,7 @@ cards:
     tags: ["adv", "adverbs"]
     bases: "self"
     examples:
-      - { target: "Saya hampir makan.", ipa: "ˈsaja ˈhampir ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "hampir", base: "hampir" }, { word: "makan", base: "makan" }] }
+      - { target: "Gelas ini hampir penuh.", ipa: "ɡəˈlas ˈini ˈhampir pəˈnuh", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "hampir", base: "hampir" }, { word: "penuh", base: "penuh" }] }
       - { target: "Dia hampir pulang.", ipa: "ˈdia ˈhampir ˈpulaŋ", bases: [{ word: "Dia", base: "dia" }, { word: "hampir", base: "hampir" }, { word: "pulang", base: "pulang" }] }
   - id: "id-1739"
     target: "langsung"
@@ -232,8 +240,10 @@ cards:
   - id: "id-1743"
     target: "kembali"
     ipa: "kəmˈbali"
-    pos: "adv"
-    tags: ["adv", "adverbs"]
+    pos: "verb"
+    tags: ["verb", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya kembali ke rumah.", ipa: "ˈsaja kəmˈbali kə ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "kembali", base: "kembali" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
@@ -279,16 +289,18 @@ cards:
     bases: "self"
     examples:
       - { target: "Makan dong.", ipa: "ˈmakan dɔŋ", bases: [{ word: "Makan", base: "makan" }, { word: "dong", base: "dong" }] }
-      - { target: "Bicara dong, Ibu.", ipa: "biˈtʃara dɔŋ ˈibu", bases: [{ word: "Bicara", base: "bicara" }, { word: "dong", base: "dong" }, { word: "Ibu", base: "ibu" }] }
+      - { target: "Bicara dong, kamu.", ipa: "biˈtʃara dɔŋ ˈkamu", bases: [{ word: "Bicara", base: "bicara" }, { word: "dong", base: "dong" }, { word: "kamu", base: "kamu" }] }
   - id: "id-1748"
     target: "sekitar"
     ipa: "səˈkitar"
     pos: "prep"
     tags: ["prep", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Dia tinggal sekitar sana.", ipa: "ˈdia ˈtiŋɡal səˈkitar ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "tinggal", base: "tinggal" }, { word: "sekitar", base: "sekitar" }, { word: "sana", base: "sana" }] }
-      - { target: "Dia tinggal sekitar sini.", ipa: "ˈdia ˈtiŋɡal səˈkitar ˈsini", bases: [{ word: "Dia", base: "dia" }, { word: "tinggal", base: "tinggal" }, { word: "sekitar", base: "sekitar" }, { word: "sini", base: "sini" }] }
+      - { target: "Dia tinggal di sekitar sana.", ipa: "ˈdia ˈtiŋɡal di səˈkitar ˈsana", bases: [{ word: "Dia", base: "dia" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sekitar", base: "sekitar" }, { word: "sana", base: "sana" }] }
+      - { target: "Harganya sekitar dua ribu.", ipa: "ˈharɡaɲa səˈkitar ˈdua ˈribu", bases: [{ word: "Harganya", base: "harga" }, { word: "sekitar", base: "sekitar" }, { word: "dua", base: "dua" }, { word: "ribu", base: "ribu" }] }
   - id: "id-1749"
     target: "pelan"
     ipa: "pəˈlan"
@@ -420,12 +432,14 @@ cards:
     bases: "self"
     examples:
       - { target: "Saya makan karena enak.", ipa: "ˈsaja ˈmakan karəˈna ˈɛnak", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "karena", base: "karena" }, { word: "enak", base: "enak" }] }
-      - { target: "Saya tahu karena ibu mengerti.", ipa: "ˈsaja ˈtahu karəˈna ˈibu məŋərˈti", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "karena", base: "karena" }, { word: "ibu", base: "ibu" }, { word: "mengerti", base: "mengerti" }] }
+      - { target: "Saya pulang karena ibu tidur.", ipa: "ˈsaja ˈpulaŋ karəˈna ˈibu ˈtidur", bases: [{ word: "Saya", base: "saya" }, { word: "pulang", base: "pulang" }, { word: "karena", base: "karena" }, { word: "ibu", base: "ibu" }, { word: "tidur", base: "tidur" }] }
   - id: "id-1763"
     target: "kalau"
     ipa: "ˈkalau"
     pos: "conj"
     tags: ["conj", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Kalau kamu makan, saya minum.", ipa: "ˈkalau ˈkamu ˈmakan ˈsaja ˈminum", bases: [{ word: "Kalau", base: "kalau" }, { word: "kamu", base: "kamu" }, { word: "makan", base: "makan" }, { word: "saya", base: "saya" }, { word: "minum", base: "minum" }] }
@@ -464,6 +478,8 @@ cards:
     ipa: "təˈtapi"
     pos: "conj"
     tags: ["conj", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya tahu, tetapi tidak mengerti.", ipa: "ˈsaja ˈtahu təˈtapi ˈtidak məŋərˈti", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "tetapi", base: "tetapi" }, { word: "tidak", base: "tidak" }, { word: "mengerti", base: "mengerti" }] }
@@ -473,6 +489,8 @@ cards:
     ipa: "ˈaɡar"
     pos: "conj"
     tags: ["conj", "adverbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Saya bicara pelan agar kamu mengerti.", ipa: "ˈsaja biˈtʃara pəˈlan ˈaɡar ˈkamu məŋərˈti", bases: [{ word: "Saya", base: "saya" }, { word: "bicara", base: "bicara" }, { word: "pelan", base: "pelan" }, { word: "agar", base: "agar" }, { word: "kamu", base: "kamu" }, { word: "mengerti", base: "mengerti" }] }

@@ -70,6 +70,8 @@ cards:
           "ini": "this"
   "id-1794":
     native: "same"
+    notes:
+      "n1": "Sama means same. Before a person it also means with, as in sama ibu, with mother. Sama-sama, said back, means you are welcome."
     examples:
       "Gelas ini sama.":
         native: "This glass is the same."
@@ -269,6 +271,8 @@ cards:
           "gratis": "free"
   "id-1806":
     native: "all; every kind of"
+    notes:
+      "n1": "Segala goes before a noun and means all or every kind of, as in segala nama, every name."
     examples:
       "Saya tahu segala nama.":
         native: "I know every name."
@@ -277,12 +281,9 @@ cards:
           "tahu": "know"
           "segala": "all"
           "nama": "name"
-      "Segala gelas penuh.":
-        native: "Every glass is full."
-        bases:
-          "Segala": "all"
-          "gelas": "glass"
-          "penuh": "full"
+      "Segala makanan ada di sini.":
+        native: "All kinds of food are here."
+        bases: { "Segala": "all", "makanan": "food", "ada": "there is; to be present", "di": "at", "sini": "here" }
   "id-1807":
     native: "group"
     examples:
@@ -302,14 +303,9 @@ cards:
   "id-1808":
     native: "metre"
     examples:
-      "Rumah ini dua puluh meter.":
-        native: "This house is twenty metres."
-        bases:
-          "Rumah": "house"
-          "ini": "this"
-          "dua": "two"
-          "puluh": "-ty"
-          "meter": "metre"
+      "Rumah ini dua puluh meter dari sini.":
+        native: "This house is twenty metres from here."
+        bases: { "Rumah": "home", "ini": "this", "dua": "two", "puluh": "ten (used in tens)", "meter": "metre", "dari": "from", "sini": "here" }
       "Ini satu meter.":
         native: "This is one metre."
         bases:
@@ -354,19 +350,12 @@ cards:
   "id-1811":
     native: "distance"
     examples:
-      "Jarak rumah ini kecil.":
-        native: "The distance to this house is small."
-        bases:
-          "Jarak": "distance"
-          "rumah": "house"
-          "ini": "this"
-          "kecil": "small"
-      "Jarak ini besar.":
-        native: "This distance is large."
-        bases:
-          "Jarak": "distance"
-          "ini": "this"
-          "besar": "big"
+      "Jarak rumah ini dua puluh meter.":
+        native: "The distance to this house is twenty metres."
+        bases: { "Jarak": "distance", "rumah": "home", "ini": "this", "dua": "two", "puluh": "ten (used in tens)", "meter": "metre" }
+      "Saya tahu jarak itu.":
+        native: "I know that distance."
+        bases: { "Saya": "I", "tahu": "know", "jarak": "distance", "itu": "that" }
   "id-1812":
     native: "wide"
     examples:

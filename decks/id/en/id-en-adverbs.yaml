@@ -58,7 +58,7 @@ cards:
   "id-1723":
     native: "very (after an adjective)"
     notes:
-      "n1": "Sekali after an adjective means very, as in enak sekali, very delicious."
+      "n1": "Sekali after an adjective means very, as in enak sekali, very delicious. Sekali also means once, as in sekali lagi, once more."
     examples:
       "Makanannya enak sekali.":
         native: "The food is very delicious."
@@ -91,7 +91,9 @@ cards:
           "agak": "somewhat"
           "enak": "delicious"
   "id-1725":
-    native: "enough"
+    native: "enough; quite"
+    notes:
+      "n1": "Cukup means enough. Before an adjective it means quite, as in cukup besar, quite big."
     examples:
       "Cukup, terima kasih.":
         native: "Enough, thank you."
@@ -107,6 +109,8 @@ cards:
           "cukup": "enough"
   "id-1726":
     native: "again; more"
+    notes:
+      "n1": "Lagi after a word means again or more, as in air lagi, more water. Before a verb it means in the middle of doing something, as in lagi makan, eating right now."
     examples:
       "Tolong air lagi.":
         native: "More water, please."
@@ -143,7 +147,7 @@ cards:
   "id-1728":
     native: "only; just"
     notes:
-      "n1": "Saja comes after the word it limits, as in air saja, only water."
+      "n1": "Saja comes after the word it limits, as in air saja, only water. It can also soften a sentence, like just."
     examples:
       "Air saja, tolong.":
         native: "Only water, please."
@@ -230,7 +234,7 @@ cards:
   "id-1733":
     native: "not (short form)"
     notes:
-      "n1": "Tak is a short form of tidak, used before some words in speech."
+      "n1": "Tak is a short form of tidak, not. You see it in writing and in songs as well as in speech."
     examples:
       "Saya tak tahu.":
         native: "I don't know."
@@ -261,6 +265,8 @@ cards:
           "saya": "my"
   "id-1735":
     native: "sure; certain"
+    notes:
+      "n1": "Pasti is sure or certain. Before a verb it also means surely, as in Dia pasti tahu, he surely knows."
     examples:
       "Saya pasti.":
         native: "I am sure."
@@ -290,6 +296,8 @@ cards:
           "makan": "eat"
   "id-1737":
     native: "together"
+    notes:
+      "n1": "Bersama is together. Before a person it means with, as in bersama ayah, with father."
     examples:
       "Kami makan bersama.":
         native: "We eat together."
@@ -307,12 +315,9 @@ cards:
   "id-1738":
     native: "almost"
     examples:
-      "Saya hampir makan.":
-        native: "I almost ate."
-        bases:
-          "Saya": "I"
-          "hampir": "almost"
-          "makan": "eat"
+      "Gelas ini hampir penuh.":
+        native: "This glass is almost full."
+        bases: { "Gelas": "glass", "ini": "this", "hampir": "almost", "penuh": "full" }
       "Dia hampir pulang.":
         native: "He is almost going home."
         bases:
@@ -387,15 +392,13 @@ cards:
           "Segera": "immediately"
           "makan": "eat"
   "id-1743":
-    native: "again; back"
+    native: "return; again"
+    notes:
+      "n1": "Kembali is to return, as in kembali ke rumah. Before a verb it means again, as in kembali makan. It is also a short reply to thanks."
     examples:
       "Saya kembali ke rumah.":
-        native: "I went back home."
-        bases:
-          "Saya": "I"
-          "kembali": "again"
-          "ke": "to"
-          "rumah": "house"
+        native: "I go back home."
+        bases: { "Saya": "I", "kembali": "again", "ke": "to", "rumah": "home" }
       "Dia kembali makan.":
         native: "He eats again."
         bases:
@@ -454,38 +457,29 @@ cards:
           "pun": "also"
           "makan": "eat"
   "id-1747":
-    native: "please (softens a request, or firms up a command)"
+    native: "particle that makes an informal request or command friendlier"
     notes:
-      "n1": "Dong makes a request or a command firmer or friendlier, as in makan dong, do eat."
+      "n1": "Dong is an informal spoken particle. It makes a request or a command friendlier or more insistent, as in makan dong, come on, eat. Use it with friends rather than with people you must be formal with."
     examples:
       "Makan dong.":
-        native: "Please eat."
+        native: "Come on, eat."
         bases:
           "Makan": "eat"
           "dong": "please"
-      "Bicara dong, Ibu.":
-        native: "Please speak, Mother."
-        bases:
-          "Bicara": "speak"
-          "dong": "please"
-          "Ibu": "mother"
+      "Bicara dong, kamu.":
+        native: "Come on, speak."
+        bases: { "Bicara": "speak", "dong": "please", "kamu": "you" }
   "id-1748":
     native: "around"
+    notes:
+      "n1": "Sekitar is around, as in di sekitar sini, around here. Before a number it means about, as in sekitar dua ribu."
     examples:
-      "Dia tinggal sekitar sana.":
+      "Dia tinggal di sekitar sana.":
         native: "He lives around there."
-        bases:
-          "Dia": "he or she"
-          "tinggal": "live"
-          "sekitar": "around"
-          "sana": "there"
-      "Dia tinggal sekitar sini.":
-        native: "He lives around here."
-        bases:
-          "Dia": "he or she"
-          "tinggal": "live"
-          "sekitar": "around"
-          "sini": "here"
+        bases: { "Dia": "she", "tinggal": "live", "di": "at", "sekitar": "around", "sana": "there" }
+      "Harganya sekitar dua ribu.":
+        native: "The price is about two thousand."
+        bases: { "Harganya": "its price", "sekitar": "around", "dua": "two", "ribu": "thousand" }
   "id-1749":
     native: "slowly; quietly"
     examples:
@@ -698,16 +692,13 @@ cards:
           "makan": "eat"
           "karena": "because"
           "enak": "delicious"
-      "Saya tahu karena ibu mengerti.":
-        native: "I know because mother understands."
-        bases:
-          "Saya": "I"
-          "tahu": "know"
-          "karena": "because"
-          "ibu": "mother"
-          "mengerti": "understand"
+      "Saya pulang karena ibu tidur.":
+        native: "I go home because mother is sleeping."
+        bases: { "Saya": "I", "pulang": "go home", "karena": "because", "ibu": "mother", "tidur": "sleep" }
   "id-1763":
     native: "if"
+    notes:
+      "n1": "Kalau means if, and it is the everyday word. Jika is the more formal one. Kalau can also mean when."
     examples:
       "Kalau kamu makan, saya minum.":
         native: "If you eat, I drink."
@@ -779,6 +770,8 @@ cards:
           "makan": "eat"
   "id-1767":
     native: "but"
+    notes:
+      "n1": "Tetapi is the formal word for but. In speech people say tapi."
     examples:
       "Saya tahu, tetapi tidak mengerti.":
         native: "I know, but I don't understand."
@@ -799,6 +792,8 @@ cards:
           "mengerti": "understand"
   "id-1768":
     native: "so that"
+    notes:
+      "n1": "Agar means so that, and it sounds a little formal. Supaya means the same and is also common."
     examples:
       "Saya bicara pelan agar kamu mengerti.":
         native: "I speak slowly so that you understand."
