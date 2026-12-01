@@ -68,7 +68,8 @@ void main() {
     expect(asked, greaterThan(0));
   });
 
-  test('a lowercase language and a sentence-first word stay lowercase', () {
+  test('a lowercase language and a sentence-first word stay lowercase, '
+      'whatever opens the sentence', () {
     final spanish = <Card>[
       _word('es', 'es-tengo', 'tengo', 'verb'),
       _word('es', 'es-quiero', 'quiero', 'verb'),
@@ -76,23 +77,33 @@ void main() {
       _word('es', 'es-un', 'un', 'adj'),
       _word('es', 'es-perro', 'perro', 'noun'),
     ];
-    final sentence = _sentence('es', 'es-s1', 'Tengo un perro.', const [
-      CardBase(word: 'Tengo', ref: 'es-tengo'),
-    ]);
     final bank = _bank(spanish);
-    var first = 0;
-    for (var seed = 0; seed < 20; seed++) {
-      final cloze = bank.make(sentence, random: Random(seed));
-      if (cloze == null) continue;
-      final view = cloze.view(firstScript: 'latin', random: Random(seed))!;
-      if (view.before.isNotEmpty) continue;
-      first++;
-      expect(view.answer, 'tengo');
-      for (final option in view.options) {
-        expect(option, option.toLowerCase());
+    for (final text in <String>[
+      'Tengo un perro.',
+      '¿Tengo un perro?',
+      '"Tengo un perro."',
+      '«Tengo un perro».',
+    ]) {
+      final sentence = _sentence('es', 'es-s1', text, const [
+        CardBase(word: 'Tengo', ref: 'es-tengo'),
+      ]);
+      var first = 0;
+      for (var seed = 0; seed < 20; seed++) {
+        final cloze = bank.make(sentence, random: Random(seed));
+        if (cloze == null) continue;
+        final view = cloze.view(firstScript: 'latin', random: Random(seed))!;
+        if (view.before.replaceAll(RegExp(r'[^\p{L}]', unicode: true), '') !=
+            '') {
+          continue;
+        }
+        first++;
+        expect(view.answer, 'tengo', reason: text);
+        for (final option in view.options) {
+          expect(option, option.toLowerCase(), reason: text);
+        }
+        expect(view.isRight('Tengo'), isTrue, reason: text);
       }
-      expect(view.isRight('Tengo'), isTrue);
+      expect(first, greaterThan(0), reason: text);
     }
-    expect(first, greaterThan(0));
   });
 }

@@ -58,10 +58,17 @@ bool _capitalised(String word) {
 /// Whether what [before] holds ends a sentence, or is nothing: a word there
 /// is written with a capital whatever it is, which would give the gap away.
 bool _startsSentence(String before) {
-  final text = before.trimRight();
+  // Opening and closing marks and white space between the last sentence's
+  // end and the word (¿ ¡ quotes, guillemets, brackets, dashes) do not
+  // count: `¿Tengo un perro?` and `"Tengo un perro."` start at Tengo.
+  final text = before.replaceAll(_openingMarks, '');
   if (text.isEmpty) return true;
   return '.!?…。？！'.contains(text.substring(text.length - 1));
 }
+
+final RegExp _openingMarks = RegExp(
+  r'[\s¿¡"\u0027“”‘’«»‹›()\[\]{}—–-]+$',
+);
 
 /// The words of [text], by where each stands in it, without the marks at
 /// its edges: split at white space, a chunk with no letter (a dash standing
