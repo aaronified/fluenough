@@ -206,7 +206,7 @@ below is written from `decks/index.json` each time the decks change.
 | Hindustani | Indo-European | Indo-Aryan | Devanagari, Perso-Arabic | B1 |
 | Hungarian | Uralic | Ugric | Latin | in progress |
 | Indian Sign Language | Sign language | — | SignWriting | in progress |
-| Indonesian | Austronesian | Malayo-Polynesian | Latin | in progress |
+| Indonesian | Austronesian | Malayo-Polynesian | Latin | A1 |
 | Interslavic | Constructed | Slavic | Latin, Cyrillic | in progress |
 | Irish | Indo-European | Celtic | Latin | in progress |
 | Italian | Indo-European | Romance | Latin | A1 |
@@ -235,8 +235,8 @@ below is written from `decks/index.json` each time the decks change.
 | Odia | Indo-European | Indo-Aryan | Odia | in progress |
 | Old English | Indo-European | Germanic | Latin | in progress |
 | Pali | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Pashto | Indo-European | Iranian | Perso-Arabic | in progress |
-| Persian | Indo-European | Iranian | Perso-Arabic | in progress |
+| Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
+| Persian | Indo-European | Iranian | Perso-Arabic | A1 |
 | Polish | Indo-European | Slavic | Latin | A1 |
 | Portuguese | Indo-European | Romance | Latin | in progress |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
