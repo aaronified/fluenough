@@ -127,7 +127,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "klokken" }]
     examples:
       - { target: "De klok is groot.", ipa: "də klɔk ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "klok", base: "klok" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
-      - { target: "Hoe laat is het? De klok zegt tien uur.", ipa: "ɦu laːt ɪs ɦɛt də klɔk zɛxt tin yr", bases: [{ word: "Hoe", base: "hoe" }, { word: "laat", base: "laat" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "De", base: "de" }, { word: "klok", base: "klok" }, { word: "zegt", base: "zeggen" }, { word: "tien", base: "tien" }, { word: "uur", base: "uur" }] }
+      - { target: "Ik kijk naar de klok.", ipa: "ɪk kɛik naːr də klɔk", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "klok", base: "klok" }] }
   - id: "nl-3410"
     target: "camera"
     ipa: "ˈkaːməraː"
@@ -222,7 +222,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "koffers" }]
     examples:
       - { target: "Mijn koffer is zwaar.", ipa: "mɛin ˈkɔfər ɪs zʋaːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "koffer", base: "koffer" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
-      - { target: "Ik maak mijn koffer.", ipa: "ɪk maːk mɛin ˈkɔfər", bases: [{ word: "Ik", base: "ik" }, { word: "maak", base: "maken" }, { word: "mijn", base: "mijn" }, { word: "koffer", base: "koffer" }] }
+      - { target: "Ik heb een zware koffer.", ipa: "ɪk ɦɛp ən ˈzʋaːrə ˈkɔfər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "zware", base: "zwaar" }, { word: "koffer", base: "koffer" }] }
   - id: "nl-3418"
     target: "paraplu"
     ipa: "ˈpaːraːply"
@@ -277,7 +277,7 @@ cards:
     pos: "noun"
     gender: "common"
     tags: ["things"]
-    notes: [{ id: "n1", kind: "note" }]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "dozen" }]
     examples:
@@ -484,7 +484,7 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "lijmen" }]
     examples:
-      - { target: "De lijm is nieuw.", ipa: "də lɛim ɪs niu", bases: [{ word: "De", base: "de" }, { word: "lijm", base: "lijm" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "Waar is de lijm?", ipa: "ʋaːr ɪs də lɛim", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "lijm", base: "lijm" }] }
       - { target: "Ik gebruik lijm.", ipa: "ɪk ɣəˈbrœyk lɛim", bases: [{ word: "Ik", base: "ik" }, { word: "gebruik", base: "gebruiken" }, { word: "lijm", base: "lijm" }] }
   - id: "nl-3440"
     target: "vlag"
@@ -497,7 +497,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "vlaggen" }]
     examples:
       - { target: "De vlag is rood.", ipa: "də vlɑx ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "vlag", base: "vlag" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
-      - { target: "Er is een vlag op het huis.", ipa: "ɛr ɪs ən vlɑx ɔp ɦɛt ɦœys", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "vlag", base: "vlag" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "Er is een vlag voor het huis.", ipa: "ɛr ɪs ən vlɑx voːr ɦɛt ɦœys", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "vlag", base: "vlag" }, { word: "voor", base: "voor" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
   - id: "nl-3441"
     target: "kaars"
     ipa: "kaːrs"
@@ -533,7 +533,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "kompassen" }]
     examples:
       - { target: "Het kompas is klein.", ipa: "ɦɛt ˈkɔmpɑs ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "kompas", base: "kompas" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
-      - { target: "Ik kijk op het kompas.", ipa: "ɪk kɛik ɔp ɦɛt ˈkɔmpɑs", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "kompas", base: "kompas" }] }
+      - { target: "Ik kijk naar het kompas.", ipa: "ɪk kɛik naːr ɦɛt ˈkɔmpɑs", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "kompas", base: "kompas" }] }
   - id: "nl-3444"
     target: "briefkaart"
     ipa: "ˈbrifkaːrt"
@@ -569,4 +569,28 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "beelden" }]
     examples:
       - { target: "Het beeld is groot.", ipa: "ɦɛt beːlt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "beeld", base: "beeld" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
-      - { target: "Ik zie een groot beeld.", ipa: "ɪk zi ən ɣroːt beːlt", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "groot", base: "groot" }, { word: "beeld", base: "beeld" }] }
+      - { target: "Het beeld staat in het park.", ipa: "ɦɛt beːlt staːt ɪn ɦɛt pɑrk", bases: [{ word: "Het", base: "het" }, { word: "beeld", base: "beeld" }, { word: "staat", base: "staan" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "park", base: "park" }] }
+  - id: "nl-3447"
+    target: "schilderij"
+    ipa: "sxɪldəˈrɛi"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schilderijen" }]
+    examples:
+      - { target: "Dit schilderij is mooi.", ipa: "dɪt sxɪldəˈrɛi ɪs moːi", bases: [{ word: "Dit", base: "dit" }, { word: "schilderij", base: "schilderij" }, { word: "is", base: "zijn" }, { word: "mooi", base: "mooi" }] }
+      - { target: "Ik zie een groot schilderij.", ipa: "ɪk zi ən ɣroːt sxɪldəˈrɛi", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "groot", base: "groot" }, { word: "schilderij", base: "schilderij" }] }
+  - id: "nl-3448"
+    target: "bloem"
+    ipa: "blum"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloemen" }]
+    examples:
+      - { target: "Ik koop een bloem.", ipa: "ɪk koːp ən blum", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "bloem", base: "bloem" }] }
+      - { target: "De bloemen zijn rood.", ipa: "də ˈblumən zɛin roːt", bases: [{ word: "De", base: "de" }, { word: "bloemen", base: "bloem" }, { word: "zijn", base: "zijn" }, { word: "rood", base: "rood" }] }

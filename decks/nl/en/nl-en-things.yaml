@@ -5,7 +5,7 @@ core: "nl-things"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Things and objects"
 license: "CC-BY-SA-4.0"
-description: "Everyday objects: a book, pen, pencil, paper, phone, computer, key, glasses, watch, clock, camera, photo, music, radio, television, film, thing, suitcase, umbrella, newspaper, magazine, folder, box, note, game, letter, present, ball, toys, package, jar, pan, cup, scissors, hammer, tools, needle, rope, alarm clock, glue, flag, candle, gift, compass, postcard, rucksack and image. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Everyday objects: a book, pen, pencil, paper, phone, computer, key, glasses, watch, clock, camera, photo, music, radio, television, film, thing, suitcase, umbrella, newspaper, magazine, folder, box, note, game, letter, present, ball, toys, package, jar, pan, cup, scissors, hammer, tools, needle, rope, alarm clock, glue, flag, candle, gift, compass, postcard, rucksack, statue, painting and flower. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -74,7 +74,7 @@ cards:
   "nl-3403":
     native: "paper"
     notes:
-      "n1": "Papier is paper, a het-word, het papier, with the plural papieren. It is the material you write or print on; it is not the same as a letter."
+      "n1": "Papier is paper, a het-word, het papier, with the plural papieren. It is the material you write or print on; the plural papieren means official papers, such as an identity document."
     forms: { "pl": "plural" }
     examples:
       "Ik heb papier.":
@@ -194,7 +194,7 @@ cards:
   "nl-3409":
     native: "clock"
     notes:
-      "n1": "Klok is clock, a de-word, de klok, with the plural klokken. It is the thing on a wall that shows the time."
+      "n1": "Klok is clock, a de-word, de klok, with the plural klokken. It is the thing on a wall that shows the time; the same word also means a bell."
     forms: { "pl": "plural" }
     examples:
       "De klok is groot.":
@@ -204,18 +204,14 @@ cards:
           "klok": "clock"
           "is": "is"
           "groot": "big"
-      "Hoe laat is het? De klok zegt tien uur.":
-        native: "What time is it? The clock says ten o'clock."
+      "Ik kijk naar de klok.":
+        native: "I look at the clock."
         bases:
-          "Hoe": "What"
-          "laat": "late"
-          "is": "is"
-          "het": "it"
-          "De": "the"
+          "Ik": "I"
+          "kijk": "look"
+          "naar": "at"
+          "de": "the"
           "klok": "clock"
-          "zegt": "says"
-          "tien": "ten"
-          "uur": "o'clock"
   "nl-3410":
     native: "camera"
     notes:
@@ -260,7 +256,7 @@ cards:
   "nl-3412":
     native: "music"
     notes:
-      "n1": "Muziek is music, a de-word, de muziek. It is a word for the sound and the art, with no everyday plural in the list."
+      "n1": "Muziek is music, a de-word, de muziek. It is an uncountable word for the sound and the art, so it has no plural."
     examples:
       "Ik luister naar muziek.":
         native: "I listen to music."
@@ -321,7 +317,7 @@ cards:
   "nl-3415":
     native: "film"
     notes:
-      "n1": "Film is film, a de-word, de film, with the plural films. In Dutch a film is also a movie."
+      "n1": "Film is film or movie, a de-word, de film, with the plural films. The diminutive filmpje is used for a short clip."
     forms: { "pl": "plural" }
     examples:
       "De film is lang.":
@@ -373,12 +369,13 @@ cards:
           "koffer": "suitcase"
           "is": "is"
           "zwaar": "heavy"
-      "Ik maak mijn koffer.":
-        native: "I pack my suitcase."
+      "Ik heb een zware koffer.":
+        native: "I have a heavy suitcase."
         bases:
           "Ik": "I"
-          "maak": "pack"
-          "mijn": "my"
+          "heb": "have"
+          "een": "a"
+          "zware": "heavy"
           "koffer": "suitcase"
   "nl-3418":
     native: "umbrella"
@@ -464,6 +461,7 @@ cards:
     native: "box"
     notes:
       "n1": "Doos is box, a de-word, de doos, with the plural dozen. The plural is dozen."
+      "n2": "Doos is also used as a rude word for a person, so keep it for the box."
     forms: { "pl": "plural" }
     examples:
       "De doos is groot.":
@@ -732,9 +730,9 @@ cards:
           "een": "a"
           "hamer": "hammer"
   "nl-3435":
-    native: "tool"
+    native: "tools"
     notes:
-      "n1": "Gereedschap is tools, a het-word, het gereedschap. It is a collective word for tools."
+      "n1": "Gereedschap is tools, a collective word, het gereedschap, with the plural gereedschappen, which is rarely needed. Use it for all your tools together, as in ik heb gereedschap (I have tools)."
     forms: { "pl": "plural" }
     examples:
       "Het gereedschap is in de garage.":
@@ -821,13 +819,13 @@ cards:
       "n1": "Lijm is glue, a de-word, de lijm, with the plural lijmen."
     forms: { "pl": "plural" }
     examples:
-      "De lijm is nieuw.":
-        native: "The glue is new."
+      "Waar is de lijm?":
+        native: "Where is the glue?"
         bases:
-          "De": "the"
-          "lijm": "glue"
+          "Waar": "Where"
           "is": "is"
-          "nieuw": "new"
+          "de": "the"
+          "lijm": "glue"
       "Ik gebruik lijm.":
         native: "I use glue."
         bases:
@@ -847,15 +845,15 @@ cards:
           "vlag": "flag"
           "is": "is"
           "rood": "red"
-      "Er is een vlag op het huis.":
-        native: "There is a flag on the house."
+      "Er is een vlag voor het huis.":
+        native: "There is a flag in front of the house."
         bases:
-          "Er": "there"
+          "Er": "There"
           "is": "is"
           "een": "a"
           "vlag": "flag"
-          "op": "on"
-          "het": "it"
+          "voor": "in front of"
+          "het": "the"
           "huis": "house"
   "nl-3441":
     native: "candle"
@@ -913,13 +911,13 @@ cards:
           "kompas": "compass"
           "is": "is"
           "klein": "small"
-      "Ik kijk op het kompas.":
+      "Ik kijk naar het kompas.":
         native: "I look at the compass."
         bases:
           "Ik": "I"
           "kijk": "look"
-          "op": "at"
-          "het": "it"
+          "naar": "at"
+          "het": "the"
           "kompas": "compass"
   "nl-3444":
     native: "postcard"
@@ -962,9 +960,9 @@ cards:
           "een": "a"
           "rugzak": "rucksack"
   "nl-3446":
-    native: "image"
+    native: "statue"
     notes:
-      "n1": "Beeld is image or statue, a het-word, het beeld, with the plural beelden. The first sense in the dictionary is the image; use it for a picture or a statue."
+      "n1": "Beeld is statue, a het-word, het beeld, with the plural beelden. It also means an image, as in the picture on a television screen; for a photo, Dutch uses foto."
     forms: { "pl": "plural" }
     examples:
       "Het beeld is groot.":
@@ -974,11 +972,53 @@ cards:
           "beeld": "image"
           "is": "is"
           "groot": "big"
-      "Ik zie een groot beeld.":
-        native: "I see a big image."
+      "Het beeld staat in het park.":
+        native: "The statue is in the park."
+        bases:
+          "Het": "The"
+          "beeld": "statue"
+          "staat": "stands"
+          "in": "in"
+          "het": "the"
+          "park": "park"
+  "nl-3447":
+    native: "painting"
+    notes:
+      "n1": "Schilderij is painting, usually a het-word, het schilderij, with the plural schilderijen. It is a picture made with paint, often on a wall."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit schilderij is mooi.":
+        native: "This painting is beautiful."
+        bases:
+          "Dit": "This"
+          "schilderij": "painting"
+          "is": "is"
+          "mooi": "beautiful"
+      "Ik zie een groot schilderij.":
+        native: "I see a large painting."
         bases:
           "Ik": "I"
           "zie": "see"
           "een": "a"
-          "groot": "big"
-          "beeld": "image"
+          "groot": "large"
+          "schilderij": "painting"
+  "nl-3448":
+    native: "flower"
+    notes:
+      "n1": "Bloem is flower, a de-word, de bloem, with the plural bloemen. The same word also means flour, but the plural bloemen always means flowers."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik koop een bloem.":
+        native: "I buy a flower."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "een": "a"
+          "bloem": "flower"
+      "De bloemen zijn rood.":
+        native: "The flowers are red."
+        bases:
+          "De": "The"
+          "bloemen": "flowers"
+          "zijn": "are"
+          "rood": "red"
