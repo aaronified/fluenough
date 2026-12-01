@@ -5,7 +5,7 @@ core: "nl-grammar-present"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "The present tense"
 license: "CC-BY-SA-4.0"
-description: "The present tense of 19 regular verbs and 5 irregular ones (gaan, doen, komen, kunnen, willen) for six persons: the bare stem, the stem with -t, and the infinitive. Not yet checked by a Dutch speaker: please report any mistake."
+description: "The present tense of 19 regular verbs and 5 more verbs (gaan, doen, komen, kunnen, willen; komen is irregular only in the past) for six persons: the bare stem, the stem with -t, and the infinitive. Not yet checked by a Dutch speaker: please report any mistake."
 pattern:
   name: "The present of regular and irregular verbs"
   slot_name: "person"
@@ -41,4 +41,4 @@ pattern:
     "komen": "to come"
     "kunnen": "can; to be able to"
     "willen": "to want"
-  notes: "A regular Dutch verb has its stem (the infinitive without -en: wonen, woon) and three endings. Ik takes the bare stem (ik woon), jij and hij take the stem and -t (jij woont, hij woont), and wij, jullie and zij take the infinitive (wij wonen). After jij the -t is dropped when the verb comes first: woon jij hier? A stem that already ends in t takes no second t: ik wacht, jij wacht, hij wacht; ik zit, jij zit. A long vowel written as one letter in the infinitive is written double in the stem, because the syllable is now closed: maken, maak; lezen, lees; wonen, woon; kopen, koop. The five irregular verbs at the end have forms of their own: gaan, doen, komen, kunnen and willen. Kunnen and willen can have two forms after jij: jij kunt or jij kan, jij wilt or jij wil. Zijn and hebben have their own unit. Sources: the verb entries on en.wiktionary, with their conjugation tables."
+  notes: "A regular Dutch verb has its stem (the infinitive without -en: wonen, woon) and three endings. Ik takes the bare stem (ik woon), jij and hij take the stem and -t (jij woont, hij woont), and wij, jullie and zij take the infinitive (wij wonen). After jij the -t is dropped when the verb comes first: woon jij hier? A stem that already ends in t takes no second t: ik wacht, jij wacht, hij wacht; ik zit, jij zit. A long vowel written as one letter in the infinitive is written double in the stem, because the syllable is now closed: maken, maak; lezen, lees; wonen, woon; kopen, koop. The five verbs at the end are irregular: gaan, doen, kunnen and willen have present forms of their own, while komen is regular in the present (stem kom, with a short vowel) and only its past, kwam, is irregular. Kunnen and willen can have two forms after jij: jij kunt or jij kan, jij wilt or jij wil. Zijn and hebben have their own unit. Sources: the verb entries on en.wiktionary, with their conjugation tables."

@@ -5,8 +5,8 @@ Facets a deck builder doubts, for a Dutch reviewer. See [README](README.md). Row
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | nl-0828 | core-words | meaning | voor glossed for only; it also means before and in front of | nlg | 2026-12-01 |
-| nl-1405 | pronouns | gender | haar (hair) is het haar per Wiktionary (n or c); note says het, sometimes de | NL-nla | 2026-12-01 |
-| nl-1500 | family | plural | zoon: Wiktionary gives zoons or zonen without preference; zoons is the form, zonen in the note | NL-nla | 2026-12-01 |
+| nl-1405 | pronouns | gender | haar (hair) is het haar per Wiktionary (n or c); note now says only het haar (the de variant was removed as unsupported) | NL-nla | 2026-12-01 |
+| nl-1500 | family | plural | zoon: Wiktionary gives zoons or zonen without preference; zonen is now the form (standard), zoons mentioned as also used; check | NL-nla | 2026-12-01 |
 | nl-1533 | family | word | Plural: the entry also gives kinders; kinderen is written. | Sonnet auditor nlb | 2026-12-01 |
 | nl-1612 | numbers-1-20 | word | derde and vierde rebuilt as adjectives (ordinals); no noun sense taught | NL-nla | 2026-12-01 |
 | nl-1926 | adverbs | meaning | juist glossed exactly, correct; examples Dat is juist and Juist hier is het goed need a native check | NL-nla | 2026-12-01 |
@@ -49,9 +49,18 @@ Facets a deck builder doubts, for a Dutch reviewer. See [README](README.md). Row
 | nl-4617 | be-and-have | example | Is er een school hier is correct but Is hier een school may sound more natural | nlg | 2026-12-01 |
 | nl-grammar-articles-gender | articles-gender | word | Diminutives (huisje, kindje, mannetje and the rest) come from the dump head lines; check each is the everyday form | nlg | 2026-12-01 |
 | nl-grammar-articles-gender | articles-gender | word | Genders follow the candidate list (de or het); it has no Belgian check, so a few words may take the other article in Belgium | nlg | 2026-12-01 |
-| nl-grammar-articles-gender | articles-gender | word | zoon lists zoons (candidate list) and zonen (dump); check both are accepted | nlg | 2026-12-01 |
+| nl-grammar-articles-gender | articles-gender | word | zoon now lists zonen first and zoons second; check both are accepted | nlg | 2026-12-01 |
 | nl-grammar-be-and-have | be-and-have | word | u hebt and u heeft are both listed by the dump; hebt is shown first | nlg | 2026-12-01 |
 | nl-grammar-present | present | note | komen is listed with the irregular verbs only because its past kwam is irregular; its present is regular | nlg | 2026-12-01 |
 | nl-grammar-present | present | word | kunnen and willen list two jij forms (kunt or kan, wilt or wil); check both are right in the Netherlands standard | nlg | 2026-12-01 |
 | nl-sound-differences | sound-differences | note | The note on short and long vowels written single or double letters is general Dutch spelling knowledge, not quoted from a read page; check it | nlg | 2026-12-01 |
 | nl-sound-differences | sound-differences | note | g is described as throaty ([ɣ] or [x]) with the north and south difference from Wikipedia's Dutch phonology page; check the wording for learners | nlg | 2026-12-01 |
+| nl-1927 | adverbs | note | Hij is er net (he has only just got there) is the reviewer's idiom; Wiktionary's net senses give just now and just recently but not this exact phrase; check the sentence and its gloss | nlc2 | 2026-12-01 |
+| nl-2309 | location | meaning | onder rebuilt as a preposition (under, below); examples Mijn oma woont onder mij and Wij wonen onder mijn oma are written from the sense, not quoted; check they are natural | nlc2 | 2026-12-01 |
+| nl-2016 | quantities | word | Example Het huis is vijf meter breed uses breed, which is taught in the later describing unit; check the example and the order | nlc2 | 2026-12-01 |
+| nl-1424 | pronouns | word | Examples Men eet hier goed and Men weet het niet are written from the sense; Wiktionary's own examples use men zegt and men weet nooit; check they are natural | nlc2 | 2026-12-01 |
+| nl-2026 | quantities | plural | Wiktionary gives lengten and lengtes; only lengten is on the card, and whether the plural is rare could not be checked | nlc2 | 2026-12-01 |
+| nl-2029 | quantities | plural | Wiktionary gives grootten and groottes; only grootten is on the card, and whether the plural is rare could not be checked | nlc2 | 2026-12-01 |
+| nl-2030 | quantities | plural | Wiktionary gives hoogtes and hoogten; only hoogtes is on the card, and whether the plural is rare could not be checked | nlc2 | 2026-12-01 |
+| nl-grammar-articles-gender | articles-gender | note | The note on doubled consonants (man, mannen) and single vowel letters in open syllables (boom, bomen) is general Dutch spelling knowledge, not quoted from a read page; check it | nlc2 | 2026-12-01 |
+| nl-0829 to nl-0841 | core-words | note | Cards for het, mijn, je, dit, dat, niet, met, waar, zijn, hebben, thuis, komen, gaan: glosses are from en.wiktionary; notes on where niet stands, on met answering the telephone, and the example sentences are written from the senses; check them | nlc2 | 2026-12-01 |
