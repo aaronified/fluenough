@@ -212,7 +212,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Afrikaans | af | #1196 | third list (first words only) | third-list position 6 | no path or decks yet (language entry only) |
 | Dutch | nl | #1197 | third list (first words only) | third-list position 4 | no path or decks yet (language entry only) |
 | Ukrainian | uk | #1198 | third list (first words only) | third-list position 5 | no path or decks yet (language entry only) |
-| Indonesian | id | #1199 | third list (first words only) | third-list position 1 | no path or decks yet (language entry only) |
+| Indonesian | id | #1199 | third list (to A1) | third-list position 1 | A1 built (2026-12-01, #1785, #1787, #1788, #1789, [Deck-Work-Queue-ID](Deck-Work-Queue-ID.md)): path units 1 to 30 written to the A1 mark (`id-animals`): 25 word units, 4 grammar units with sentences decks, 796 cards, `phonetic` on all; A2, B1 and genre decks out of scope |
 | Persian | fa | #1200 | third list (first words only) | third-list position 2 | no path or decks yet (language entry only) |
 | Pashto | ps | #1201 | third list (first words only) | third-list position 3 | no path or decks yet (language entry only) |
 | Swahili | sw | #384 | second list (to A1; Classical Sanskrit to B1) | second-list position 5 | A1 done (2026-11-27, owner: A1 only): path of 84 units, units 1 to 31 built (25 word units, 5 grammar units, 716 path words, 771 cards with narrow IPA from rules); units 32 to 84 planned; no genre decks, no facts file; speaker review in `docs/review-queue/sw.md` (see [Deck-Work-Queue-SW](Deck-Work-Queue-SW.md)) |
