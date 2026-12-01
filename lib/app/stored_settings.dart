@@ -50,13 +50,21 @@ class StoredSettings {
         if (_saved[key] != value) key: value,
     };
     _saved = now;
+    final unwritten = Map<String, String>.of(changed);
     _writes = _writes
         .then((_) async {
           for (final MapEntry(:key, :value) in changed.entries) {
             await _db.settingsDao.put(key, value);
+            unwritten.remove(key);
           }
         })
         .catchError((Object error, StackTrace stack) {
+          // Not in the database after all: forgotten as saved, so that the
+          // next change writes them again (APP-LAYER-008). A key changed
+          // since is left alone; its own write is queued.
+          for (final MapEntry(:key, :value) in unwritten.entries) {
+            if (_saved[key] == value) _saved.remove(key);
+          }
           FlutterError.reportError(
             FlutterErrorDetails(
               exception: error,

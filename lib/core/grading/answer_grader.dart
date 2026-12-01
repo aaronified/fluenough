@@ -97,6 +97,7 @@ class AnswerGrader {
     this.shortThreshold = 3,
     this.meaning = false,
     this.lojban = false,
+    this.ignorePunctuation = false,
     this.synonyms = SynonymSets.empty,
   });
 
@@ -127,6 +128,15 @@ class AnswerGrader {
   /// (cmavo may be joined, `lonu` for `lo nu`), and `h` is the apostrophe,
   /// as typed on a keyboard that has no easy one.
   final bool lojban;
+
+  /// Compare without punctuation anywhere, for an answer that was said
+  /// (APP-CORE-001): a recogniser writes the commas and marks of a sentence
+  /// as it pleases, so `Hola profesor dónde está el libro` is right for
+  /// `Hola, profesor, ¿dónde está el libro?`. An apostrophe or hyphen
+  /// between two letters stays, being part of the word (`l'eau`,
+  /// `c'est-à-dire`), and a curly apostrophe is the straight one. Without
+  /// it, only the marks at the two ends are dropped.
+  final bool ignorePunctuation;
 
   /// With [meaning]: sets of words that mean the same, each accepting the
   /// others (ADR-0050). Tried after the card's own answers match no better,
@@ -265,17 +275,18 @@ class AnswerGrader {
   /// whitespace collapsing and terminal punctuation removal.
   String _normalise(String input) {
     var text = canonical(input).trim().toLowerCase();
-    text = text.replaceAll(RegExp(r'\s+'), ' ');
+    text = text.replaceAll(_spaces, ' ');
     if (lojban) {
       text = text.replaceAll(RegExp(r'[\s.,]'), '').replaceAll('h', "'");
     }
-    // The danda । and ॥ end Bengali and Hindi sentences; the full-width
-    // marks end Japanese ones. A recogniser writes none of them (#130).
-    text = text.replaceAll(
-      RegExp(r'''^[¿¡"'(\[]+|[.,!?;:"')\]।॥。．，！？；：]+$'''),
-      '',
-    );
-    return text.trim();
+    final marked = text.trim();
+    if (ignorePunctuation) {
+      text = text.replaceAll('\u2019', "'").replaceAll(_spokenMarks, '');
+    }
+    text = text.replaceAll(_endMarks, '').replaceAll(_spaces, ' ').trim();
+    // A card whose answer is a mark (the Greek ano teleia ·, a script
+    // deck's punctuation) is still answered by typing it.
+    return text.isEmpty ? marked : text;
   }
 
   /// Strips diacritics and any leading article.
@@ -293,6 +304,30 @@ class AnswerGrader {
     return text;
   }
 }
+
+final RegExp _spaces = RegExp(r'\s+');
+
+/// Punctuation at either end of an answer, by Unicode class (APP-CORE-003):
+/// the full stop, the danda । and ॥, the Arabic ؟ and ، and the Urdu ۔,
+/// the ellipsis, the Japanese 。, quotes, brackets and guillemets, none of
+/// which a recogniser writes (#130). Kept: the marks that carry meaning,
+/// `%`, `#`, `&`, `@`, `*` (a reconstructed form), `/`, the backslash, and
+/// the Hebrew geresh and gershayim, which are part of a letter (ג׳ is not
+/// ג).
+final RegExp _endMarks = RegExp(
+  r'^(?:(?![%#&@*/\\\u05F3\u05F4])[\p{P}\s])+'
+  r'|(?:(?![%#&@*/\\\u05F3\u05F4])[\p{P}\s])+$',
+  unicode: true,
+);
+
+/// For [AnswerGrader.ignorePunctuation]: every punctuation mark but an
+/// apostrophe or hyphen between two letters, and the geresh and gershayim.
+final RegExp _spokenMarks = RegExp(
+  r"(?<![\p{L}\p{M}\p{N}])['\-\u2010\u2011]"
+  r"|['\-\u2010\u2011](?![\p{L}\p{M}\p{N}])"
+  r"|(?!['\-\u2010\u2011\u05F3\u05F4])\p{P}",
+  unicode: true,
+);
 
 /// Levenshtein distance, abandoning early once [cutoff] is exceeded.
 ///
