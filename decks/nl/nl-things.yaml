@@ -1,0 +1,572 @@
+schema: 1
+id: "nl-things"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "things"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3400"
+    target: "boek"
+    ipa: "buk"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boeken" }]
+    examples:
+      - { target: "Ik lees een boek.", ipa: "ɪk leːs ən buk", bases: [{ word: "Ik", base: "ik" }, { word: "lees", base: "lezen" }, { word: "een", base: "een" }, { word: "boek", base: "boek" }] }
+      - { target: "Het boek is groot.", ipa: "ɦɛt buk ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "boek", base: "boek" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3401"
+    target: "pen"
+    ipa: "pɛn"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pennen" }]
+    examples:
+      - { target: "Ik schrijf met een pen.", ipa: "ɪk sxrɛif mɛt ən pɛn", bases: [{ word: "Ik", base: "ik" }, { word: "schrijf", base: "schrijven" }, { word: "met", base: "met" }, { word: "een", base: "een" }, { word: "pen", base: "pen" }] }
+      - { target: "Waar is de pen?", ipa: "ʋaːr ɪs də pɛn", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "pen", base: "pen" }] }
+  - id: "nl-3402"
+    target: "potlood"
+    ipa: "ˈpɔtloːt"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "potloden" }]
+    examples:
+      - { target: "Ik schrijf met een potlood.", ipa: "ɪk sxrɛif mɛt ən ˈpɔtloːt", bases: [{ word: "Ik", base: "ik" }, { word: "schrijf", base: "schrijven" }, { word: "met", base: "met" }, { word: "een", base: "een" }, { word: "potlood", base: "potlood" }] }
+      - { target: "Het potlood is kort.", ipa: "ɦɛt ˈpɔtloːt ɪs kɔrt", bases: [{ word: "Het", base: "het" }, { word: "potlood", base: "potlood" }, { word: "is", base: "zijn" }, { word: "kort", base: "kort" }] }
+  - id: "nl-3403"
+    target: "papier"
+    ipa: "paːˈpiːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "papieren" }]
+    examples:
+      - { target: "Ik heb papier.", ipa: "ɪk ɦɛp paːˈpiːr", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "papier", base: "papier" }] }
+      - { target: "Het papier is wit.", ipa: "ɦɛt paːˈpiːr ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "papier", base: "papier" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+  - id: "nl-3404"
+    target: "telefoon"
+    ipa: "ˌteːləˈfoːn"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "telefoons" }]
+    examples:
+      - { target: "Mijn telefoon is klein.", ipa: "mɛin ˌteːləˈfoːn ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "telefoon", base: "telefoon" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Waar is mijn telefoon?", ipa: "ʋaːr ɪs mɛin ˌteːləˈfoːn", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "telefoon", base: "telefoon" }] }
+  - id: "nl-3405"
+    target: "computer"
+    ipa: "kɔmˈpjutər"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "computers" }]
+    examples:
+      - { target: "De computer is groot.", ipa: "də kɔmˈpjutər ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "computer", base: "computer" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik gebruik de computer.", ipa: "ɪk ɣəˈbrœyk də kɔmˈpjutər", bases: [{ word: "Ik", base: "ik" }, { word: "gebruik", base: "gebruiken" }, { word: "de", base: "de" }, { word: "computer", base: "computer" }] }
+  - id: "nl-3406"
+    target: "sleutel"
+    ipa: "ˈsløːtəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sleutels" }]
+    examples:
+      - { target: "Waar is mijn sleutel?", ipa: "ʋaːr ɪs mɛin ˈsløːtəl", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "sleutel", base: "sleutel" }] }
+      - { target: "Ik zoek de sleutel.", ipa: "ɪk zuk də ˈsløːtəl", bases: [{ word: "Ik", base: "ik" }, { word: "zoek", base: "zoeken" }, { word: "de", base: "de" }, { word: "sleutel", base: "sleutel" }] }
+  - id: "nl-3407"
+    target: "bril"
+    ipa: "brɪl"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "brillen" }]
+    examples:
+      - { target: "Ik heb een bril.", ipa: "ɪk ɦɛp ən brɪl", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "bril", base: "bril" }] }
+      - { target: "Mijn bril is nieuw.", ipa: "mɛin brɪl ɪs niu", bases: [{ word: "Mijn", base: "mijn" }, { word: "bril", base: "bril" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+  - id: "nl-3408"
+    target: "horloge"
+    ipa: "ˈɦɔrloːɣə"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "horloges" }]
+    examples:
+      - { target: "Het horloge is klein.", ipa: "ɦɛt ˈɦɔrloːɣə ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "horloge", base: "horloge" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik kijk op mijn horloge.", ipa: "ɪk kɛik ɔp mɛin ˈɦɔrloːɣə", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "op", base: "op" }, { word: "mijn", base: "mijn" }, { word: "horloge", base: "horloge" }] }
+  - id: "nl-3409"
+    target: "klok"
+    ipa: "klɔk"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klokken" }]
+    examples:
+      - { target: "De klok is groot.", ipa: "də klɔk ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "klok", base: "klok" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Hoe laat is het? De klok zegt tien uur.", ipa: "ɦu laːt ɪs ɦɛt də klɔk zɛxt tin yr", bases: [{ word: "Hoe", base: "hoe" }, { word: "laat", base: "laat" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "De", base: "de" }, { word: "klok", base: "klok" }, { word: "zegt", base: "zeggen" }, { word: "tien", base: "tien" }, { word: "uur", base: "uur" }] }
+  - id: "nl-3410"
+    target: "camera"
+    ipa: "ˈkaːməraː"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "camera's" }]
+    examples:
+      - { target: "Ik heb een camera.", ipa: "ɪk ɦɛp ən ˈkaːməraː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "camera", base: "camera" }] }
+      - { target: "De camera is nieuw.", ipa: "də ˈkaːməraː ɪs niu", bases: [{ word: "De", base: "de" }, { word: "camera", base: "camera" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+  - id: "nl-3411"
+    target: "foto"
+    ipa: "ˈfoːtoː"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "foto's" }]
+    examples:
+      - { target: "Dat is een nieuwe foto.", ipa: "dɑt ɪs ən ˈniuə ˈfoːtoː", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "nieuwe", base: "nieuw" }, { word: "foto", base: "foto" }] }
+      - { target: "Ik maak een foto.", ipa: "ɪk maːk ən ˈfoːtoː", bases: [{ word: "Ik", base: "ik" }, { word: "maak", base: "maken" }, { word: "een", base: "een" }, { word: "foto", base: "foto" }] }
+  - id: "nl-3412"
+    target: "muziek"
+    ipa: "myˈzik"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik luister naar muziek.", ipa: "ɪk ˈlœystər naːr myˈzik", bases: [{ word: "Ik", base: "ik" }, { word: "luister", base: "luisteren" }, { word: "naar", base: "naar" }, { word: "muziek", base: "muziek" }] }
+      - { target: "De muziek is leuk.", ipa: "də myˈzik ɪs løːk", bases: [{ word: "De", base: "de" }, { word: "muziek", base: "muziek" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
+  - id: "nl-3413"
+    target: "radio"
+    ipa: "ˈraːdioː"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "radio's" }]
+    examples:
+      - { target: "De radio is nieuw.", ipa: "də ˈraːdioː ɪs niu", bases: [{ word: "De", base: "de" }, { word: "radio", base: "radio" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "Ik luister naar de radio.", ipa: "ɪk ˈlœystər naːr də ˈraːdioː", bases: [{ word: "Ik", base: "ik" }, { word: "luister", base: "luisteren" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "radio", base: "radio" }] }
+  - id: "nl-3414"
+    target: "televisie"
+    ipa: "tələˈvizi"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "televisies" }]
+    examples:
+      - { target: "De televisie is groot.", ipa: "də tələˈvizi ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "televisie", base: "televisie" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik kijk naar de televisie.", ipa: "ɪk kɛik naːr də tələˈvizi", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "televisie", base: "televisie" }] }
+  - id: "nl-3415"
+    target: "film"
+    ipa: "fɪlm"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "films" }]
+    examples:
+      - { target: "De film is lang.", ipa: "də fɪlm ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "film", base: "film" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik kijk naar een film.", ipa: "ɪk kɛik naːr ən fɪlm", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "naar", base: "naar" }, { word: "een", base: "een" }, { word: "film", base: "film" }] }
+  - id: "nl-3416"
+    target: "ding"
+    ipa: "dɪŋ"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dingen" }]
+    examples:
+      - { target: "Dat is een leuk ding.", ipa: "dɑt ɪs ən løːk dɪŋ", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "leuk", base: "leuk" }, { word: "ding", base: "ding" }] }
+      - { target: "Ik heb veel dingen.", ipa: "ɪk ɦɛp veːl ˈdɪŋən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "veel", base: "veel" }, { word: "dingen", base: "ding" }] }
+  - id: "nl-3417"
+    target: "koffer"
+    ipa: "ˈkɔfər"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koffers" }]
+    examples:
+      - { target: "Mijn koffer is zwaar.", ipa: "mɛin ˈkɔfər ɪs zʋaːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "koffer", base: "koffer" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik maak mijn koffer.", ipa: "ɪk maːk mɛin ˈkɔfər", bases: [{ word: "Ik", base: "ik" }, { word: "maak", base: "maken" }, { word: "mijn", base: "mijn" }, { word: "koffer", base: "koffer" }] }
+  - id: "nl-3418"
+    target: "paraplu"
+    ipa: "ˈpaːraːply"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "paraplu's" }]
+    examples:
+      - { target: "Ik heb een paraplu.", ipa: "ɪk ɦɛp ən ˈpaːraːply", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "paraplu", base: "paraplu" }] }
+      - { target: "De paraplu is nat.", ipa: "də ˈpaːraːply ɪs nɑt", bases: [{ word: "De", base: "de" }, { word: "paraplu", base: "paraplu" }, { word: "is", base: "zijn" }, { word: "nat", base: "nat" }] }
+  - id: "nl-3419"
+    target: "krant"
+    ipa: "krɑnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kranten" }]
+    examples:
+      - { target: "Ik lees de krant.", ipa: "ɪk leːs də krɑnt", bases: [{ word: "Ik", base: "ik" }, { word: "lees", base: "lezen" }, { word: "de", base: "de" }, { word: "krant", base: "krant" }] }
+      - { target: "De krant is er.", ipa: "də krɑnt ɪs ɛr", bases: [{ word: "De", base: "de" }, { word: "krant", base: "krant" }, { word: "is", base: "zijn" }, { word: "er", base: "er" }] }
+  - id: "nl-3420"
+    target: "tijdschrift"
+    ipa: "ˈtɛitsxrɪft"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tijdschriften" }]
+    examples:
+      - { target: "Het tijdschrift is nieuw.", ipa: "ɦɛt ˈtɛitsxrɪft ɪs niu", bases: [{ word: "Het", base: "het" }, { word: "tijdschrift", base: "tijdschrift" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "Ik lees een tijdschrift.", ipa: "ɪk leːs ən ˈtɛitsxrɪft", bases: [{ word: "Ik", base: "ik" }, { word: "lees", base: "lezen" }, { word: "een", base: "een" }, { word: "tijdschrift", base: "tijdschrift" }] }
+  - id: "nl-3421"
+    target: "map"
+    ipa: "mɑp"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mappen" }]
+    examples:
+      - { target: "Waar is de map?", ipa: "ʋaːr ɪs də mɑp", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "map", base: "map" }] }
+      - { target: "Ik zoek een map.", ipa: "ɪk zuk ən mɑp", bases: [{ word: "Ik", base: "ik" }, { word: "zoek", base: "zoeken" }, { word: "een", base: "een" }, { word: "map", base: "map" }] }
+  - id: "nl-3422"
+    target: "doos"
+    ipa: "doːs"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dozen" }]
+    examples:
+      - { target: "De doos is groot.", ipa: "də doːs ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "doos", base: "doos" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zet de boeken in een doos.", ipa: "ɪk zɛt də ˈbukən ɪn ən doːs", bases: [{ word: "Ik", base: "ik" }, { word: "zet", base: "zetten" }, { word: "de", base: "de" }, { word: "boeken", base: "boek" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "doos", base: "doos" }] }
+  - id: "nl-3423"
+    target: "briefje"
+    ipa: "ˈbrifjə"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "briefjes" }]
+    examples:
+      - { target: "Ik schrijf een briefje.", ipa: "ɪk sxrɛif ən ˈbrifjə", bases: [{ word: "Ik", base: "ik" }, { word: "schrijf", base: "schrijven" }, { word: "een", base: "een" }, { word: "briefje", base: "briefje" }] }
+      - { target: "Het briefje is klein.", ipa: "ɦɛt ˈbrifjə ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "briefje", base: "briefje" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3424"
+    target: "spel"
+    ipa: "spɛl"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spellen" }]
+    examples:
+      - { target: "Ik speel een spel.", ipa: "ɪk speːl ən spɛl", bases: [{ word: "Ik", base: "ik" }, { word: "speel", base: "spelen" }, { word: "een", base: "een" }, { word: "spel", base: "spel" }] }
+      - { target: "Het spel is leuk.", ipa: "ɦɛt spɛl ɪs løːk", bases: [{ word: "Het", base: "het" }, { word: "spel", base: "spel" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
+  - id: "nl-3425"
+    target: "brief"
+    ipa: "brif"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "brieven" }]
+    examples:
+      - { target: "Ik schrijf een brief.", ipa: "ɪk sxrɛif ən brif", bases: [{ word: "Ik", base: "ik" }, { word: "schrijf", base: "schrijven" }, { word: "een", base: "een" }, { word: "brief", base: "brief" }] }
+      - { target: "De brief is er.", ipa: "də brif ɪs ɛr", bases: [{ word: "De", base: "de" }, { word: "brief", base: "brief" }, { word: "is", base: "zijn" }, { word: "er", base: "er" }] }
+  - id: "nl-3426"
+    target: "cadeau"
+    ipa: "kaːˈdoː"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "cadeaus" }]
+    examples:
+      - { target: "Dit is een cadeau.", ipa: "dɪt ɪs ən kaːˈdoː", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "cadeau", base: "cadeau" }] }
+      - { target: "Ik geef een cadeau.", ipa: "ɪk ɣeːf ən kaːˈdoː", bases: [{ word: "Ik", base: "ik" }, { word: "geef", base: "geven" }, { word: "een", base: "een" }, { word: "cadeau", base: "cadeau" }] }
+  - id: "nl-3427"
+    target: "bal"
+    ipa: "bɑl"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ballen" }]
+    examples:
+      - { target: "De bal is klein.", ipa: "də bɑl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "bal", base: "bal" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik speel met de bal.", ipa: "ɪk speːl mɛt də bɑl", bases: [{ word: "Ik", base: "ik" }, { word: "speel", base: "spelen" }, { word: "met", base: "met" }, { word: "de", base: "de" }, { word: "bal", base: "bal" }] }
+  - id: "nl-3428"
+    target: "speelgoed"
+    ipa: "ˈspeːlɣut"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het speelgoed is in de doos.", ipa: "ɦɛt ˈspeːlɣut ɪs ɪn də doːs", bases: [{ word: "Het", base: "het" }, { word: "speelgoed", base: "speelgoed" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "doos", base: "doos" }] }
+      - { target: "Waar is het speelgoed?", ipa: "ʋaːr ɪs ɦɛt ˈspeːlɣut", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "speelgoed", base: "speelgoed" }] }
+  - id: "nl-3429"
+    target: "pakket"
+    ipa: "ˈpɑkət"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pakketten" }]
+    examples:
+      - { target: "Het pakket is groot.", ipa: "ɦɛt ˈpɑkət ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "pakket", base: "pakket" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik krijg een pakket.", ipa: "ɪk krɛix ən ˈpɑkət", bases: [{ word: "Ik", base: "ik" }, { word: "krijg", base: "krijgen" }, { word: "een", base: "een" }, { word: "pakket", base: "pakket" }] }
+  - id: "nl-3430"
+    target: "pot"
+    ipa: "pɔt"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "potten" }]
+    examples:
+      - { target: "De pot is groot.", ipa: "də pɔt ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "pot", base: "pot" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zet de peper in een pot.", ipa: "ɪk zɛt də ˈpeːpər ɪn ən pɔt", bases: [{ word: "Ik", base: "ik" }, { word: "zet", base: "zetten" }, { word: "de", base: "de" }, { word: "peper", base: "peper" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "pot", base: "pot" }] }
+  - id: "nl-3431"
+    target: "pan"
+    ipa: "pɑn"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pannen" }]
+    examples:
+      - { target: "De pan is heet.", ipa: "də pɑn ɪs ɦeːt", bases: [{ word: "De", base: "de" }, { word: "pan", base: "pan" }, { word: "is", base: "zijn" }, { word: "heet", base: "heet" }] }
+      - { target: "Ik kook in een pan.", ipa: "ɪk koːk ɪn ən pɑn", bases: [{ word: "Ik", base: "ik" }, { word: "kook", base: "koken" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "pan", base: "pan" }] }
+  - id: "nl-3432"
+    target: "beker"
+    ipa: "ˈbeːkər"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bekers" }]
+    examples:
+      - { target: "De beker is vol.", ipa: "də ˈbeːkər ɪs vɔl", bases: [{ word: "De", base: "de" }, { word: "beker", base: "beker" }, { word: "is", base: "zijn" }, { word: "vol", base: "vol" }] }
+      - { target: "Ik drink water uit een beker.", ipa: "ɪk drɪŋk ˈʋaːtər œyt ən ˈbeːkər", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "water", base: "water" }, { word: "uit", base: "uit" }, { word: "een", base: "een" }, { word: "beker", base: "beker" }] }
+  - id: "nl-3433"
+    target: "schaar"
+    ipa: "sxaːr"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "scharen" }]
+    examples:
+      - { target: "Ik gebruik een schaar.", ipa: "ɪk ɣəˈbrœyk ən sxaːr", bases: [{ word: "Ik", base: "ik" }, { word: "gebruik", base: "gebruiken" }, { word: "een", base: "een" }, { word: "schaar", base: "schaar" }] }
+      - { target: "Waar is de schaar?", ipa: "ʋaːr ɪs də sxaːr", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "schaar", base: "schaar" }] }
+  - id: "nl-3434"
+    target: "hamer"
+    ipa: "ˈɦaːmər"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hamers" }]
+    examples:
+      - { target: "De hamer is zwaar.", ipa: "də ˈɦaːmər ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "hamer", base: "hamer" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik gebruik een hamer.", ipa: "ɪk ɣəˈbrœyk ən ˈɦaːmər", bases: [{ word: "Ik", base: "ik" }, { word: "gebruik", base: "gebruiken" }, { word: "een", base: "een" }, { word: "hamer", base: "hamer" }] }
+  - id: "nl-3435"
+    target: "gereedschap"
+    ipa: "ɣəˈreːtsxɑp"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gereedschappen" }]
+    examples:
+      - { target: "Het gereedschap is in de garage.", ipa: "ɦɛt ɣəˈreːtsxɑp ɪs ɪn də ɣaːˈraːʒə", bases: [{ word: "Het", base: "het" }, { word: "gereedschap", base: "gereedschap" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "garage", base: "garage" }] }
+      - { target: "Ik heb gereedschap.", ipa: "ɪk ɦɛp ɣəˈreːtsxɑp", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "gereedschap", base: "gereedschap" }] }
+  - id: "nl-3436"
+    target: "naald"
+    ipa: "naːlt"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "naalden" }]
+    examples:
+      - { target: "De naald is klein.", ipa: "də naːlt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "naald", base: "naald" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik gebruik een naald.", ipa: "ɪk ɣəˈbrœyk ən naːlt", bases: [{ word: "Ik", base: "ik" }, { word: "gebruik", base: "gebruiken" }, { word: "een", base: "een" }, { word: "naald", base: "naald" }] }
+  - id: "nl-3437"
+    target: "touw"
+    ipa: "tɑu"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "touwen" }]
+    examples:
+      - { target: "Het touw is lang.", ipa: "ɦɛt tɑu ɪs lɑŋ", bases: [{ word: "Het", base: "het" }, { word: "touw", base: "touw" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik pak het touw.", ipa: "ɪk pɑk ɦɛt tɑu", bases: [{ word: "Ik", base: "ik" }, { word: "pak", base: "pak" }, { word: "het", base: "het" }, { word: "touw", base: "touw" }] }
+  - id: "nl-3438"
+    target: "wekker"
+    ipa: "ˈʋɛkər"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wekkers" }]
+    examples:
+      - { target: "De wekker is klein.", ipa: "də ˈʋɛkər ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "wekker", base: "wekker" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zet de wekker om zeven uur.", ipa: "ɪk zɛt də ˈʋɛkər ɔm ˈzeːvən yr", bases: [{ word: "Ik", base: "ik" }, { word: "zet", base: "zetten" }, { word: "de", base: "de" }, { word: "wekker", base: "wekker" }, { word: "om", base: "om" }, { word: "zeven", base: "zeven" }, { word: "uur", base: "uur" }] }
+  - id: "nl-3439"
+    target: "lijm"
+    ipa: "lɛim"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lijmen" }]
+    examples:
+      - { target: "De lijm is nieuw.", ipa: "də lɛim ɪs niu", bases: [{ word: "De", base: "de" }, { word: "lijm", base: "lijm" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+      - { target: "Ik gebruik lijm.", ipa: "ɪk ɣəˈbrœyk lɛim", bases: [{ word: "Ik", base: "ik" }, { word: "gebruik", base: "gebruiken" }, { word: "lijm", base: "lijm" }] }
+  - id: "nl-3440"
+    target: "vlag"
+    ipa: "vlɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vlaggen" }]
+    examples:
+      - { target: "De vlag is rood.", ipa: "də vlɑx ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "vlag", base: "vlag" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Er is een vlag op het huis.", ipa: "ɛr ɪs ən vlɑx ɔp ɦɛt ɦœys", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "vlag", base: "vlag" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+  - id: "nl-3441"
+    target: "kaars"
+    ipa: "kaːrs"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kaarsen" }]
+    examples:
+      - { target: "De kaars is klein.", ipa: "də kaːrs ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "kaars", base: "kaars" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zet een kaars op de doos.", ipa: "ɪk zɛt ən kaːrs ɔp də doːs", bases: [{ word: "Ik", base: "ik" }, { word: "zet", base: "zetten" }, { word: "een", base: "een" }, { word: "kaars", base: "kaars" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "doos", base: "doos" }] }
+  - id: "nl-3442"
+    target: "geschenk"
+    ipa: "ɣəˈsxɛŋk"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geschenken" }]
+    examples:
+      - { target: "Dit is een geschenk.", ipa: "dɪt ɪs ən ɣəˈsxɛŋk", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "geschenk", base: "geschenk" }] }
+      - { target: "Ik geef een geschenk.", ipa: "ɪk ɣeːf ən ɣəˈsxɛŋk", bases: [{ word: "Ik", base: "ik" }, { word: "geef", base: "geven" }, { word: "een", base: "een" }, { word: "geschenk", base: "geschenk" }] }
+  - id: "nl-3443"
+    target: "kompas"
+    ipa: "ˈkɔmpɑs"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kompassen" }]
+    examples:
+      - { target: "Het kompas is klein.", ipa: "ɦɛt ˈkɔmpɑs ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "kompas", base: "kompas" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik kijk op het kompas.", ipa: "ɪk kɛik ɔp ɦɛt ˈkɔmpɑs", bases: [{ word: "Ik", base: "ik" }, { word: "kijk", base: "kijken" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "kompas", base: "kompas" }] }
+  - id: "nl-3444"
+    target: "briefkaart"
+    ipa: "ˈbrifkaːrt"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "briefkaarten" }]
+    examples:
+      - { target: "Ik stuur een briefkaart.", ipa: "ɪk styr ən ˈbrifkaːrt", bases: [{ word: "Ik", base: "ik" }, { word: "stuur", base: "sturen" }, { word: "een", base: "een" }, { word: "briefkaart", base: "briefkaart" }] }
+      - { target: "De briefkaart is klein.", ipa: "də ˈbrifkaːrt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "briefkaart", base: "briefkaart" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3445"
+    target: "rugzak"
+    ipa: "ˈrʏxzɑk"
+    pos: "noun"
+    gender: "common"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rugzakken" }]
+    examples:
+      - { target: "Mijn rugzak is zwaar.", ipa: "mɛin ˈrʏxzɑk ɪs zʋaːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "rugzak", base: "rugzak" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik draag een rugzak.", ipa: "ɪk draːx ən ˈrʏxzɑk", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "rugzak", base: "rugzak" }] }
+  - id: "nl-3446"
+    target: "beeld"
+    ipa: "beːlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "beelden" }]
+    examples:
+      - { target: "Het beeld is groot.", ipa: "ɦɛt beːlt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "beeld", base: "beeld" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zie een groot beeld.", ipa: "ɪk zi ən ɣroːt beːlt", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "groot", base: "groot" }, { word: "beeld", base: "beeld" }] }
