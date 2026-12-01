@@ -15,3 +15,11 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1378 | pronouns | note | це is 'this' or 'it' for one thing; the note also says it is used for things in general | UK1 | 2026-12-01 |
 | unit-level | pronouns | word | Candidate list capped at 31 and missing me, him, her, us, them, these, those, mine, yours, ours, theirs, someone, everything, everyone (all in the target list): the unit is short of the plan's 36 | UK1 | 2026-12-01 |
 | unit-level | pronouns | word | я, ти, він, вона, ми, вони, що and the yes/no words are already cards in first-words (uk-0101 to uk-0130): not repeated here | UK1 | 2026-12-01 |
+| uk-1447 | family | word | дружина (wife) is feminine, so the card has gender f and the possessive моя; the candidate gender was m | UK1 | 2026-12-01 |
+| uk-1451 | family | meaning | сім'я glossed family, household; the kaikki first sense is seed, the second is family: the card uses the second | UK1 | 2026-12-01 |
+| uk-1452 | family | note | родина (wider kin) against сім'я (household): is the split right, and is родина the better word for 'family' in a sentence about relatives | UK1 | 2026-12-01 |
+| uk-1457 | family | meaning | свекор glossed father-in-law (husband's father); the wife's father is a separate word that is not carded | UK1 | 2026-12-01 |
+| uk-1459 | family | word | тато (dad) is masculine though it ends in -о; the candidate gender m is kept | UK1 | 2026-12-01 |
+| uk-1442 | family | note | Plurals брати, сестри, дочки, діди, дядьки and the stress on дочка's plural: read from the candidate's plural field, not checked in a source | UK1 | 2026-12-01 |
+| unit-level | family | word | Candidates capped at 50 and missing mother-in-law, daughter-in-law, sibling, spouse, godmother, twin, kin, mom: the unit is short of the plan's 27 | UK1 | 2026-12-01 |
+| unit-level | family | word | батько and мама are already cards in first-words (uk-0119, uk-0120): not repeated here | UK1 | 2026-12-01 |

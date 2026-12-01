@@ -1,0 +1,230 @@
+schema: 1
+id: "uk-en-family"
+kind: "layer"
+core: "uk-family"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Family"
+license: "CC-BY-SA-4.0"
+description: "Family words: children, siblings, grandparents, uncles and aunts, nephews and nieces, in-laws, a husband and a wife, and dad. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-1440":
+    native: "son"
+    notes:
+      "n1": "син is masculine. Its plural is сини."
+    examples:
+      "Це мій син.":
+        native: "This is my son."
+        bases:
+          "Це": "this"
+          "мій": "my"
+          "син": "son"
+  "uk-1441":
+    native: "daughter"
+    notes:
+      "n1": "дочка is feminine. The stress is on the last syllable in the singular, and the plural is дочки, with the stress on the first syllable."
+    examples:
+      "Це моя дочка.":
+        native: "This is my daughter."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "дочка": "daughter"
+  "uk-1442":
+    native: "brother"
+    notes:
+      "n1": "брат is masculine. Its plural is брати."
+    examples:
+      "Це твій брат?":
+        native: "Is this your brother?"
+        bases:
+          "Це": "this"
+          "твій": "your"
+          "брат": "brother"
+  "uk-1443":
+    native: "sister"
+    notes:
+      "n1": "сестра is feminine. Its plural is сестри."
+    examples:
+      "Це моя сестра.":
+        native: "This is my sister."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "сестра": "sister"
+  "uk-1444":
+    native: "grandmother"
+    notes:
+      "n1": "бабуся is feminine and is the everyday word for grandmother. Its plural is бабусі."
+    examples:
+      "Це наша бабуся.":
+        native: "This is our grandmother."
+        bases:
+          "Це": "this"
+          "наша": "our"
+          "бабуся": "grandmother"
+  "uk-1445":
+    native: "grandfather"
+    notes:
+      "n1": "дід is masculine. Its plural is діди."
+    examples:
+      "Це його дід.":
+        native: "This is his grandfather."
+        bases:
+          "Це": "this"
+          "його": "his"
+          "дід": "grandfather"
+  "uk-1446":
+    native: "husband"
+    notes:
+      "n1": "муж is masculine. A wife is дружина."
+    examples:
+      "Це твій муж?":
+        native: "Is this your husband?"
+        bases:
+          "Це": "this"
+          "твій": "your"
+          "муж": "husband"
+  "uk-1447":
+    native: "wife"
+    notes:
+      "n1": "дружина is feminine, so the possessive is моя дружина (my wife), not мій. Its plural is дружини."
+    examples:
+      "Це моя дружина.":
+        native: "This is my wife."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "дружина": "wife"
+  "uk-1448":
+    native: "child"
+    notes:
+      "n1": "дитина is feminine. Its plural is діти (children). Дитя is a more literary word, not carded here."
+    examples:
+      "Це наша дитина.":
+        native: "This is our child."
+        bases:
+          "Це": "this"
+          "наша": "our"
+          "дитина": "child"
+  "uk-1449":
+    native: "aunt"
+    notes:
+      "n1": "тітка is feminine. The stress is on the first syllable."
+    examples:
+      "Це моя тітка.":
+        native: "This is my aunt."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "тітка": "aunt"
+  "uk-1450":
+    native: "uncle"
+    notes:
+      "n1": "дядько is masculine. Its plural is дядьки."
+    examples:
+      "Це твій дядько?":
+        native: "Is this your uncle?"
+        bases:
+          "Це": "this"
+          "твій": "your"
+          "дядько": "uncle"
+  "uk-1451":
+    native: "family"
+    notes:
+      "n1": "сім'я is feminine: the family as the people who live together, the household. The wider kin is родина (below)."
+    examples:
+      "Це моя сім'я.":
+        native: "This is my family."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "сім'я": "family"
+  "uk-1452":
+    native: "family, relatives"
+    notes:
+      "n1": "родина is feminine: the wider family, the relatives. For the people at home, see сім'я."
+    examples:
+      "Це наша родина.":
+        native: "This is our family."
+        bases:
+          "Це": "this"
+          "наша": "our"
+          "родина": "family"
+  "uk-1453":
+    native: "grandson"
+    notes:
+      "n1": "онук is masculine. Онука is granddaughter. Внук is a synonym for grandson."
+    examples:
+      "Це мій онук.":
+        native: "This is my grandson."
+        bases:
+          "Це": "this"
+          "мій": "my"
+          "онук": "grandson"
+  "uk-1454":
+    native: "granddaughter"
+    notes:
+      "n1": "онука is feminine. Онук is the masculine grandson."
+    examples:
+      "Це моя онука.":
+        native: "This is my granddaughter."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "онука": "granddaughter"
+  "uk-1455":
+    native: "nephew"
+    notes:
+      "n1": "племінник is masculine: the son of your brother or sister. Its plural is племінники."
+    examples:
+      "Це твій племінник?":
+        native: "Is this your nephew?"
+        bases:
+          "Це": "this"
+          "твій": "your"
+          "племінник": "nephew"
+  "uk-1456":
+    native: "niece"
+    notes:
+      "n1": "племінниця is feminine: the daughter of your brother or sister."
+    examples:
+      "Це моя племінниця.":
+        native: "This is my niece."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "племінниця": "niece"
+  "uk-1457":
+    native: "father-in-law (husband's father)"
+    notes:
+      "n1": "свекор is the father of your husband. The father of your wife is a different word, not on this card."
+    examples:
+      "Це наш свекор.":
+        native: "This is our father-in-law."
+        bases:
+          "Це": "this"
+          "наш": "our"
+          "свекор": "father-in-law"
+  "uk-1458":
+    native: "son-in-law"
+    notes:
+      "n1": "зять is masculine: the husband of your daughter."
+    examples:
+      "Це мій зять.":
+        native: "This is my son-in-law."
+        bases:
+          "Це": "this"
+          "мій": "my"
+          "зять": "son-in-law"
+  "uk-1459":
+    native: "dad"
+    notes:
+      "n1": "тато is 'dad', the everyday word, as мама is 'mum'. It is masculine though it ends in -о."
+    examples:
+      "Тато тут.":
+        native: "Dad is here."
+        bases:
+          "Тато": "dad"
+          "тут": "here"
