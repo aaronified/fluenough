@@ -12,7 +12,7 @@ from transcribe import (BLOCKS, CannotRead, dutch_ipa, french_ipa, german_ipa,
                         greek_ipa, indonesian_ipa, italian_ipa, pashto_ipa,
                         persian_ipa,
                         polish_ipa, russian_ipa,
-                        spanish_ipa, swahili_ipa, transcribe)
+                        spanish_ipa, swahili_ipa, transcribe, ukrainian_ipa)
 
 
 class ReadingTest(unittest.TestCase):
@@ -2686,6 +2686,88 @@ class RussianTest(unittest.TestCase):
         for bad in ("hello", "привет1", "іa"):
             with self.subTest(bad=bad), self.assertRaises(CannotRead):
                 russian_ipa(bad)
+
+class UkrainianTest(unittest.TestCase):
+    """Ukrainian (uk), broad. The rules are those of en.wikipedia.org's
+    "Ukrainian phonology" (read 2026-12-01) and the section header in
+    transcribe.py; the words are checked by hand against them."""
+
+    def check(self, triples):
+        for text, hint, ipa in triples:
+            with self.subTest(text=text):
+                self.assertEqual(ukrainian_ipa(text, hint), ipa)
+
+    def test_vowels_are_not_reduced_and_г_ґ_и_і_differ(self):
+        self.check((("дякую", "дя́кую", "ˈdʲɑkuju"),
+                    ("вода", "вода́", "ʋɔˈdɑ"),
+                    ("ґанок", "ґа́нок", "ˈɡɑnɔk"),
+                    ("говорити", "говори́ти", "ɦɔʋɔˈrɪtɪ"),
+                    ("привіт", "приві́т", "prɪˈʋit")))
+
+    def test_a_consonant_is_soft_before_я_ю_є_і_ь_but_not_before_е(self):
+        self.check((("день", "день", "dɛnʲ"), ("сім", None, "sʲim"),
+                    ("мама", "ма́ма", "ˈmɑmɑ"), ("будь", None, "budʲ"),
+                    ("батько", "ба́тько", "ˈbɑtʲkɔ"),
+                    ("ціна", "ціна́", "tsʲiˈnɑ")))
+
+    def test_я_ю_є_ї_are_j_plus_a_vowel_by_position(self):
+        self.check((("їжа", "ї́жа", "ˈjiʒɑ"), ("моя", "моя́", "mɔˈjɑ"),
+                    ("розумію", "розумі́ю", "rɔzuˈmiju"),
+                    ("п'ять", None, "pjɑtʲ"),
+                    ("ім'я", "ім'я́", "imˈjɑ"),
+                    ("чаю", "ча́ю", "ˈtʃɑju")))
+
+    def test_digraphs_and_щ_are_single_sounds(self):
+        self.check((("джерело", "джерело́", "dʒɛrɛˈlɔ"),
+                    ("дзвін", None, "dzʋin"), ("що", None, "ʃtʃɔ"),
+                    ("чотири", "чоти́ри", "tʃɔˈtɪrɪ")))
+
+    def test_doubled_consonants_are_long_and_voicing_spreads_back(self):
+        self.check((("пана", "па́на", "ˈpɑnɑ"), ("панна", "па́нна", "ˈpɑnːɑ"),
+                    ("екзамен", "екза́мен", "ɛɡˈzɑmɛn"),
+                    ("просьба", "про́сьба", "ˈprɔzʲbɑ")))
+
+    def test_a_voiced_final_is_not_devoiced(self):
+        self.check((("хліб", None, "xlʲib"), ("друг", None, "druɦ")))
+
+    def test_the_stress_mark_goes_before_the_consonant_before_the_vowel(self):
+        self.check((("одна", "одна́", "ɔdˈnɑ"),
+                    ("коштує", "ко́штує", "ˈkɔʃtujɛ"),
+                    ("українською", "украї́нською", "ukrɑˈjinʲsʲkɔju")))
+
+    def test_a_hint_is_used_only_if_it_is_the_text(self):
+        self.assertEqual(ukrainian_ipa("привіт", "пока́"),
+                         ukrainian_ipa("привіт"))
+        self.assertTrue(transcribe("привіт", "uk", "приві́т").fitted)
+        self.assertFalse(transcribe("привіт", "uk", "пока́").fitted)
+
+    def test_a_guess_is_named_and_a_marked_word_has_no_note(self):
+        t = transcribe("тато", "uk")
+        self.assertEqual(len(t.notes), 1)
+        self.assertIn("guessed", t.notes[0])
+        self.assertEqual(transcribe("та́то", "uk").notes, [])
+        self.assertEqual(ukrainian_ipa("так"), "tɑk")
+
+    def test_the_reading_is_the_decks_transliteration(self):
+        for text, reading in (
+                ("дякую", "diakuiu"), ("розумію", "rozumiiu"),
+                ("я не знаю", "ya ne znaiu"), ("їжа", "yizha"),
+                ("п'ять", "piat"), ("ім'я", "imia"), ("шість", "shist"),
+                ("що", "shcho"), ("Моє ім'я Олена.", "Moie imia Olena."),
+                ("зґрунту", "zgruntu"), ("згода", "zghoda"),
+                ("гривні", "hryvni"), ("хліб", "khlib")):
+            with self.subTest(text=text):
+                self.assertEqual(transcribe(text, "uk").reading, reading)
+
+    def test_an_apostrophe_may_be_straight_curly_or_modifier(self):
+        self.assertEqual(ukrainian_ipa("п\u2019ять"), "pjɑtʲ")
+        self.assertEqual(ukrainian_ipa("п\u02bcять"), "pjɑtʲ")
+
+    def test_a_letter_ukrainian_does_not_use_is_refused(self):
+        for bad in ("hello", "привет1", "ы", "ёж"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                ukrainian_ipa(bad)
+
 
 class GreekTest(unittest.TestCase):
     """Modern Greek (el), broad. The expected forms are the engine's own
