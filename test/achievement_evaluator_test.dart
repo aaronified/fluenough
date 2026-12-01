@@ -553,10 +553,12 @@ void main() {
       final log = FixtureLog(_start);
       _knowAll(log, facts.cardIdsUpTo(20));
       log.answer('yy-1', log.day(3));
+      log.answer('zz-201', log.day(40), script: 'latn');
+      log.mergedCredit('zz-201', log.day(41));
       final job = AchievementJob(
         language: 'zz',
         facts: facts,
-        log: log.events,
+        log: PackedLog.of(log.events),
         parameters: const <DrillMode, List<double>>{},
       );
       final inPlace = await achievementsInPlace(job);
@@ -566,6 +568,8 @@ void main() {
           (x.def.id, x.status, x.have, x.need, x.earnedAt),
       ];
       expect(shown(onIsolate), shown(inPlace));
+      // Packed for the trip, the log gives the report the events give.
+      expect(shown(inPlace), shown(_evaluate(log, facts)));
       expect(inPlace['level-a1']!.status, AchievementStatus.earned);
     });
   });

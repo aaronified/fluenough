@@ -165,7 +165,7 @@ void main() {
         AchievementJob(
           language: null,
           facts: null,
-          log: const [],
+          log: PackedLog.of(const []),
           parameters: const {},
           earnedBefore: <String, DateTime>{'other-streak-7': _early},
         ),
@@ -191,6 +191,31 @@ void main() {
       expect(kept.keys, contains('other-streak-3'));
       expect(kept['other-streak-3'], report['other-streak-3']!.earnedAt);
       expect(kept.keys, isNot(contains('other-streak-7')));
+    });
+
+    test('a new answer packs only itself for the isolate, never the whole '
+        'log again', () async {
+      final jobs = <AchievementJob>[];
+      final state = AppState.test(
+        achievementsRunner: (job) async {
+          jobs.add(job);
+          return computeAchievements(job);
+        },
+      );
+      await state.load();
+      _answerDaily(state, 'zz', 3, DateTime.utc(2026, 5, 1, 8));
+      state.achievements.of(null);
+      await Future<void>.delayed(Duration.zero);
+      expect(jobs.single.log.length, 3);
+      final packed = state.achievements.packedEvents;
+
+      _answerDaily(state, 'zz', 1, DateTime.utc(2026, 5, 4, 8));
+      state.achievements.of(null);
+      await Future<void>.delayed(Duration.zero);
+      expect(jobs, hasLength(2));
+      expect(jobs.last.log.length, 4);
+      expect(state.achievements.packedEvents - packed, 1);
+      expect(state.achievements.of(null)!['other-streak-3']!.isEarned, isTrue);
     });
 
     test('what was kept is given to the next report', () async {
