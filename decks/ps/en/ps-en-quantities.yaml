@@ -1,0 +1,125 @@
+schema: 1
+id: "ps-en-quantities"
+kind: "layer"
+core: "ps-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Quantities"
+license: "CC-BY-SA-4.0"
+description: "Words for how much and how many, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-2000":
+    native: "very, much, many"
+    notes:
+      "n1": "ډېر (ḍér) means very, much or many, and is also written ډیر (ḍér). The ډ (ḍ) is the retroflex d: curl the tongue back."
+    examples:
+      "ډېر چای، مهرباني وکړئ.":
+        native: "A lot of tea, please."
+        bases:
+          "ډېر": "very much"
+          "چای": "tea"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+      "کور ډېر لوی دی.":
+        native: "The house is very big."
+        bases:
+          "کور": "house"
+          "ډېر": "very much"
+          "لوی": "big"
+          "دی": "is"
+  "ps-2001":
+    native: "some"
+    notes:
+      "n1": "ځینې (źine) means some. The ځ (ź) is said dz in the south, as in adze."
+    examples:
+      "ځینې اوبه دلته دي.":
+        native: "Some water is here."
+        bases:
+          "ځینې": "some"
+          "اوبه": "water"
+          "دلته": "here"
+          "دي": "are"
+      "ځینې چای، مهرباني وکړئ.":
+        native: "Some tea, please."
+        bases:
+          "ځینې": "some"
+          "چای": "tea"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+  "ps-2002":
+    native: "both"
+    notes:
+      "n1": "دواړه (dwā́ṛa) means both and is plural, so the verb is دي (di) after it. The ړ (ṛ) is the retroflex flap."
+    examples:
+      "دواړه دلته دي.":
+        native: "Both are here."
+        bases:
+          "دواړه": "both"
+          "دلته": "here"
+          "دي": "are"
+      "دواړه ښه دي.":
+        native: "Both are good."
+        bases:
+          "دواړه": "both"
+          "ښه": "good"
+          "دي": "are"
+  "ps-2003":
+    native: "every"
+    notes:
+      "n1": "هر (har) means every or each and stands before the noun: هر کور (har kor), every house."
+    examples:
+      "هر کور ښه دی.":
+        native: "Every house is good."
+        bases:
+          "هر": "every"
+          "کور": "house"
+          "ښه": "good"
+          "دی": "is"
+      "هر ماشوم دلته دی.":
+        native: "Every child is here."
+        bases:
+          "هر": "every"
+          "ماشوم": "child"
+          "دلته": "here"
+          "دی": "is"
+  "ps-2004":
+    native: "other"
+    notes:
+      "n1": "بل (bəl) means other, or next, and stands before the noun, as in بل کور (bəl kor), the other house."
+    examples:
+      "بل کور دلته دی.":
+        native: "The other house is here."
+        bases:
+          "بل": "other"
+          "کور": "house"
+          "دلته": "here"
+          "دی": "is"
+      "دا بل چای دی.":
+        native: "This is the other tea."
+        bases:
+          "دا": "this"
+          "بل": "other"
+          "چای": "tea"
+          "دی": "is"
+  "ps-2005":
+    native: "this much"
+    notes:
+      "n1": "دومره (dúmra) means this much or so much, with the stress on the first part. It points at an amount, as in دومره ډوډۍ (dúmra ḍoḍə́y), this much bread."
+    examples:
+      "دومره ډوډۍ، مهرباني وکړئ.":
+        native: "This much bread, please."
+        bases:
+          "دومره": "this much"
+          "ډوډۍ": "bread"
+          "مهرباني": "kindness"
+          "وکړئ": "do (polite)"
+      "کور دومره لوی دی.":
+        native: "The house is this big."
+        bases:
+          "کور": "house"
+          "دومره": "this much"
+          "لوی": "big"
+          "دی": "is"
+  "ps-2090":
+    native: "Words for amounts"
+    explanation: "The words that say how much, how many, some, all and both."

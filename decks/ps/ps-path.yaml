@@ -92,12 +92,14 @@ units:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Pashto on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Pashto on the theme everyday verbs" } }
-  - planned: { id: "ps-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["ps-adverbs", "*"]
+    words: 12
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Pashto on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Pashto on the theme adverbs" } }
-  - planned: { id: "ps-quantities", theme: "quantities", words: 33 }
+  - decks: ["ps-quantities", "*"]
+    words: 6
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Pashto on the theme quantities" } }
     reading_passages:
