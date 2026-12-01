@@ -1,0 +1,347 @@
+schema: 1
+id: "id-more-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "more-verbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2070"
+    target: "cinta"
+    ipa: "ˈtʃinta"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya cinta ibu.", ipa: "ˈsaja ˈtʃinta ˈibu", bases: [{ word: "Saya", base: "saya" }, { word: "cinta", base: "cinta" }, { word: "ibu", base: "ibu" }] }
+      - { target: "Ayah cinta anak.", ipa: "ˈajah ˈtʃinta ˈanak", bases: [{ word: "Ayah", base: "ayah" }, { word: "cinta", base: "cinta" }, { word: "anak", base: "anak" }] }
+  - id: "id-2071"
+    target: "sayang"
+    ipa: "ˈsajaŋ"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya sayang kamu.", ipa: "ˈsaja ˈsajaŋ ˈkamu", bases: [{ word: "Saya", base: "saya" }, { word: "sayang", base: "sayang" }, { word: "kamu", base: "kamu" }] }
+      - { target: "Ibu sayang anak saya.", ipa: "ˈibu ˈsajaŋ ˈanak ˈsaja", bases: [{ word: "Ibu", base: "ibu" }, { word: "sayang", base: "sayang" }, { word: "anak", base: "anak" }, { word: "saya", base: "saya" }] }
+  - id: "id-2072"
+    target: "khawatir"
+    ipa: "xaˈwatir"
+    pos: "adj"
+    tags: ["adj", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Ibu khawatir.", ipa: "ˈibu xaˈwatir", bases: [{ word: "Ibu", base: "ibu" }, { word: "khawatir", base: "khawatir" }] }
+      - { target: "Saya khawatir.", ipa: "ˈsaja xaˈwatir", bases: [{ word: "Saya", base: "saya" }, { word: "khawatir", base: "khawatir" }] }
+  - id: "id-2073"
+    target: "hidup"
+    ipa: "ˈhidup"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia masih hidup.", ipa: "ˈdia ˈmasih ˈhidup", bases: [{ word: "Dia", base: "dia" }, { word: "masih", base: "masih" }, { word: "hidup", base: "hidup" }] }
+      - { target: "Ibu saya masih hidup.", ipa: "ˈibu ˈsaja ˈmasih ˈhidup", bases: [{ word: "Ibu", base: "ibu" }, { word: "saya", base: "saya" }, { word: "masih", base: "masih" }, { word: "hidup", base: "hidup" }] }
+  - id: "id-2074"
+    target: "mati"
+    ipa: "ˈmati"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Anjing itu mati.", ipa: "ˈandʒiŋ ˈitu ˈmati", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "mati", base: "mati" }] }
+      - { target: "Dia tidak mati.", ipa: "ˈdia ˈtidak ˈmati", bases: [{ word: "Dia", base: "dia" }, { word: "tidak", base: "tidak" }, { word: "mati", base: "mati" }] }
+  - id: "id-2075"
+    target: "meninggal"
+    ipa: "məˈniŋɡal"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kakek saya meninggal.", ipa: "ˈkakɛk ˈsaja məˈniŋɡal", bases: [{ word: "Kakek", base: "kakek" }, { word: "saya", base: "saya" }, { word: "meninggal", base: "meninggal" }] }
+      - { target: "Nenek meninggal.", ipa: "ˈnɛnɛk məˈniŋɡal", bases: [{ word: "Nenek", base: "nenek" }, { word: "meninggal", base: "meninggal" }] }
+  - id: "id-2076"
+    target: "tumbuh"
+    ipa: "ˈtumbuh"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Anak saya tumbuh.", ipa: "ˈanak ˈsaja ˈtumbuh", bases: [{ word: "Anak", base: "anak" }, { word: "saya", base: "saya" }, { word: "tumbuh", base: "tumbuh" }] }
+      - { target: "Anjing itu tumbuh.", ipa: "ˈandʒiŋ ˈitu ˈtumbuh", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "tumbuh", base: "tumbuh" }] }
+  - id: "id-2077"
+    target: "naik"
+    ipa: "ˈnaik"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya naik ke rumah.", ipa: "ˈsaja ˈnaik kə ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "naik", base: "naik" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Anak itu naik ke atas.", ipa: "ˈanak ˈitu ˈnaik kə ˈatas", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "naik", base: "naik" }, { word: "ke", base: "ke" }, { word: "atas", base: "atas" }] }
+  - id: "id-2078"
+    target: "turun"
+    ipa: "ˈturun"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Ayah turun.", ipa: "ˈajah ˈturun", bases: [{ word: "Ayah", base: "ayah" }, { word: "turun", base: "turun" }] }
+      - { target: "Ayah turun dari atas.", ipa: "ˈajah ˈturun ˈdari ˈatas", bases: [{ word: "Ayah", base: "ayah" }, { word: "turun", base: "turun" }, { word: "dari", base: "dari" }, { word: "atas", base: "atas" }] }
+  - id: "id-2079"
+    target: "masuk"
+    ipa: "ˈmasuk"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya masuk ke rumah.", ipa: "ˈsaja ˈmasuk kə ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "masuk", base: "masuk" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Masuk!", ipa: "ˈmasuk", bases: [{ word: "Masuk", base: "masuk" }] }
+  - id: "id-2080"
+    target: "keluar"
+    ipa: "kəˈluar"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya keluar.", ipa: "ˈsaja kəˈluar", bases: [{ word: "Saya", base: "saya" }, { word: "keluar", base: "keluar" }] }
+      - { target: "Anjing keluar dari rumah.", ipa: "ˈandʒiŋ kəˈluar ˈdari ˈrumah", bases: [{ word: "Anjing", base: "anjing" }, { word: "keluar", base: "keluar" }, { word: "dari", base: "dari" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-2081"
+    target: "pindah"
+    ipa: "ˈpindah"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya pindah ke rumah ini.", ipa: "ˈsaja ˈpindah kə ˈrumah ˈini", bases: [{ word: "Saya", base: "saya" }, { word: "pindah", base: "pindah" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }, { word: "ini", base: "ini" }] }
+      - { target: "Ibu pindah ke sana.", ipa: "ˈibu ˈpindah kə ˈsana", bases: [{ word: "Ibu", base: "ibu" }, { word: "pindah", base: "pindah" }, { word: "ke", base: "ke" }, { word: "sana", base: "sana" }] }
+  - id: "id-2082"
+    target: "sampai"
+    ipa: "ˈsampai"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya sampai di rumah.", ipa: "ˈsaja ˈsampai di ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "sampai", base: "sampai" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya sampai sekarang.", ipa: "ˈsaja ˈsampai səˈkaraŋ", bases: [{ word: "Saya", base: "saya" }, { word: "sampai", base: "sampai" }, { word: "sekarang", base: "sekarang" }] }
+  - id: "id-2083"
+    target: "berhenti"
+    ipa: "bərhənˈti"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong berhenti.", ipa: "ˈtɔlɔŋ bərhənˈti", bases: [{ word: "Tolong", base: "tolong" }, { word: "berhenti", base: "berhenti" }] }
+      - { target: "Anjing itu berhenti.", ipa: "ˈandʒiŋ ˈitu bərhənˈti", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "berhenti", base: "berhenti" }] }
+  - id: "id-2084"
+    target: "pikir"
+    ipa: "ˈpikir"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya pikir dia tahu.", ipa: "ˈsaja ˈpikir ˈdia ˈtahu", bases: [{ word: "Saya", base: "saya" }, { word: "pikir", base: "pikir" }, { word: "dia", base: "dia" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Pikir dulu.", ipa: "ˈpikir ˈdulu", bases: [{ word: "Pikir", base: "pikir" }, { word: "dulu", base: "dulu" }] }
+  - id: "id-2085"
+    target: "paham"
+    ipa: "ˈpaham"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya paham.", ipa: "ˈsaja ˈpaham", bases: [{ word: "Saya", base: "saya" }, { word: "paham", base: "paham" }] }
+      - { target: "Kamu paham?", ipa: "ˈkamu ˈpaham", bases: [{ word: "Kamu", base: "kamu" }, { word: "paham", base: "paham" }] }
+  - id: "id-2086"
+    target: "belajar"
+    ipa: "bəˈladʒar"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya belajar bahasa Inggris.", ipa: "ˈsaja bəˈladʒar baˈhasa ˈiŋɡris", bases: [{ word: "Saya", base: "saya" }, { word: "belajar", base: "belajar" }, { word: "bahasa", base: "bahasa" }, { word: "Inggris", base: "inggris" }] }
+      - { target: "Anak itu belajar di rumah.", ipa: "ˈanak ˈitu bəˈladʒar di ˈrumah", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "belajar", base: "belajar" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-2087"
+    target: "ajar"
+    ipa: "ˈadʒar"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ibu ajar saya.", ipa: "ˈibu ˈadʒar ˈsaja", bases: [{ word: "Ibu", base: "ibu" }, { word: "ajar", base: "ajar" }, { word: "saya", base: "saya" }] }
+      - { target: "Ayah ajar anak.", ipa: "ˈajah ˈadʒar ˈanak", bases: [{ word: "Ayah", base: "ayah" }, { word: "ajar", base: "ajar" }, { word: "anak", base: "anak" }] }
+  - id: "id-2088"
+    target: "latih"
+    ipa: "ˈlatih"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Ayah latih anak itu.", ipa: "ˈajah ˈlatih ˈanak ˈitu", bases: [{ word: "Ayah", base: "ayah" }, { word: "latih", base: "latih" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
+      - { target: "Saya latih anjing itu.", ipa: "ˈsaja ˈlatih ˈandʒiŋ ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "latih", base: "latih" }, { word: "anjing", base: "anjing" }, { word: "itu", base: "itu" }] }
+  - id: "id-2089"
+    target: "hilang"
+    ipa: "ˈhilaŋ"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Gelas saya hilang.", ipa: "ɡəˈlas ˈsaja ˈhilaŋ", bases: [{ word: "Gelas", base: "gelas" }, { word: "saya", base: "saya" }, { word: "hilang", base: "hilang" }] }
+      - { target: "Anak itu hilang.", ipa: "ˈanak ˈitu ˈhilaŋ", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "hilang", base: "hilang" }] }
+  - id: "id-2090"
+    target: "rusak"
+    ipa: "ˈrusak"
+    pos: "adj"
+    tags: ["adj", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gelas ini rusak.", ipa: "ɡəˈlas ˈini ˈrusak", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "rusak", base: "rusak" }] }
+      - { target: "Rumah itu rusak.", ipa: "ˈrumah ˈitu ˈrusak", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "rusak", base: "rusak" }] }
+  - id: "id-2091"
+    target: "pecah"
+    ipa: "pəˈtʃah"
+    pos: "adj"
+    tags: ["adj", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gelas ini pecah.", ipa: "ɡəˈlas ˈini pəˈtʃah", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "pecah", base: "pecah" }] }
+      - { target: "Gelas itu pecah.", ipa: "ɡəˈlas ˈitu pəˈtʃah", bases: [{ word: "Gelas", base: "gelas" }, { word: "itu", base: "itu" }, { word: "pecah", base: "pecah" }] }
+  - id: "id-2092"
+    target: "tarik"
+    ipa: "ˈtarik"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong tarik itu.", ipa: "ˈtɔlɔŋ ˈtarik ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "tarik", base: "tarik" }, { word: "itu", base: "itu" }] }
+      - { target: "Saya tarik gelas.", ipa: "ˈsaja ˈtarik ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "tarik", base: "tarik" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-2093"
+    target: "dorong"
+    ipa: "ˈdoroŋ"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong dorong itu.", ipa: "ˈtɔlɔŋ ˈdoroŋ ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "dorong", base: "dorong" }, { word: "itu", base: "itu" }] }
+      - { target: "Ayah dorong anjing.", ipa: "ˈajah ˈdoroŋ ˈandʒiŋ", bases: [{ word: "Ayah", base: "ayah" }, { word: "dorong", base: "dorong" }, { word: "anjing", base: "anjing" }] }
+  - id: "id-2094"
+    target: "angkat"
+    ipa: "ˈaŋkat"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong angkat gelas ini.", ipa: "ˈtɔlɔŋ ˈaŋkat ɡəˈlas ˈini", bases: [{ word: "Tolong", base: "tolong" }, { word: "angkat", base: "angkat" }, { word: "gelas", base: "gelas" }, { word: "ini", base: "ini" }] }
+      - { target: "Saya angkat anak itu.", ipa: "ˈsaja ˈaŋkat ˈanak ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "angkat", base: "angkat" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
+  - id: "id-2095"
+    target: "taruh"
+    ipa: "ˈtaruh"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Taruh itu di sini.", ipa: "ˈtaruh ˈitu di ˈsini", bases: [{ word: "Taruh", base: "taruh" }, { word: "itu", base: "itu" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Saya taruh gelas di atas.", ipa: "ˈsaja ˈtaruh ɡəˈlas di ˈatas", bases: [{ word: "Saya", base: "saya" }, { word: "taruh", base: "taruh" }, { word: "gelas", base: "gelas" }, { word: "di", base: "di" }, { word: "atas", base: "atas" }] }
+  - id: "id-2096"
+    target: "pinjam"
+    ipa: "ˈpindʒam"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya pinjam gelas.", ipa: "ˈsaja ˈpindʒam ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "pinjam", base: "pinjam" }, { word: "gelas", base: "gelas" }] }
+      - { target: "Kamu pinjam apa?", ipa: "ˈkamu ˈpindʒam ˈapa", bases: [{ word: "Kamu", base: "kamu" }, { word: "pinjam", base: "pinjam" }, { word: "apa", base: "apa" }] }
+  - id: "id-2097"
+    target: "lempar"
+    ipa: "ˈlɛmpar"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong lempar itu.", ipa: "ˈtɔlɔŋ ˈlɛmpar ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "lempar", base: "lempar" }, { word: "itu", base: "itu" }] }
+      - { target: "Anak itu lempar gelas.", ipa: "ˈanak ˈitu ˈlɛmpar ɡəˈlas", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "lempar", base: "lempar" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-2098"
+    target: "potong"
+    ipa: "ˈpotoŋ"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tolong potong itu.", ipa: "ˈtɔlɔŋ ˈpotoŋ ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "potong", base: "potong" }, { word: "itu", base: "itu" }] }
+      - { target: "Ibu potong makanan.", ipa: "ˈibu ˈpotoŋ maˈkanan", bases: [{ word: "Ibu", base: "ibu" }, { word: "potong", base: "potong" }, { word: "makanan", base: "makanan" }] }
+  - id: "id-2099"
+    target: "sobek"
+    ipa: "ˈsobɛk"
+    pos: "adj"
+    tags: ["adj", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Itu sobek.", ipa: "ˈitu ˈsobɛk", bases: [{ word: "Itu", base: "itu" }, { word: "sobek", base: "sobek" }] }
+      - { target: "Ini sobek sekali.", ipa: "ˈini ˈsobɛk səˈkali", bases: [{ word: "Ini", base: "ini" }, { word: "sobek", base: "sobek" }, { word: "sekali", base: "sekali" }] }
+  - id: "id-2100"
+    target: "sikat"
+    ipa: "ˈsikat"
+    pos: "noun"
+    tags: ["noun", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Ini sikat saya.", ipa: "ˈini ˈsikat ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "sikat", base: "sikat" }, { word: "saya", base: "saya" }] }
+      - { target: "Saya cuci sikat.", ipa: "ˈsaja ˈtʃutʃi ˈsikat", bases: [{ word: "Saya", base: "saya" }, { word: "cuci", base: "cuci" }, { word: "sikat", base: "sikat" }] }
+  - id: "id-2101"
+    target: "mimpi"
+    ipa: "ˈmimpi"
+    pos: "noun"
+    tags: ["noun", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Saya punya mimpi.", ipa: "ˈsaja ˈpuɲa ˈmimpi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "mimpi", base: "mimpi" }] }
+      - { target: "Mimpi ini besar.", ipa: "ˈmimpi ˈini bəˈsar", bases: [{ word: "Mimpi", base: "mimpi" }, { word: "ini", base: "ini" }, { word: "besar", base: "besar" }] }
+  - id: "id-2102"
+    target: "tangis"
+    ipa: "ˈtaŋis"
+    pos: "noun"
+    tags: ["noun", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Tangis anak itu.", ipa: "ˈtaŋis ˈanak ˈitu", bases: [{ word: "Tangis", base: "tangis" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
+      - { target: "Tangis ibu.", ipa: "ˈtaŋis ˈibu", bases: [{ word: "Tangis", base: "tangis" }, { word: "ibu", base: "ibu" }] }
+  - id: "id-2103"
+    target: "gembira"
+    ipa: "ɡəmˈbira"
+    pos: "adj"
+    tags: ["adj", "more-verbs"]
+    bases: "self"
+    examples:
+      - { target: "Dia gembira.", ipa: "ˈdia ɡəmˈbira", bases: [{ word: "Dia", base: "dia" }, { word: "gembira", base: "gembira" }] }
+      - { target: "Ibu gembira sekali.", ipa: "ˈibu ɡəmˈbira səˈkali", bases: [{ word: "Ibu", base: "ibu" }, { word: "gembira", base: "gembira" }, { word: "sekali", base: "sekali" }] }
+  - id: "id-2104"
+    target: "ketemu"
+    ipa: "kətəˈmu"
+    pos: "verb"
+    tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya ketemu ibu.", ipa: "ˈsaja kətəˈmu ˈibu", bases: [{ word: "Saya", base: "saya" }, { word: "ketemu", base: "ketemu" }, { word: "ibu", base: "ibu" }] }
+      - { target: "Saya ketemu gelas itu.", ipa: "ˈsaja kətəˈmu ɡəˈlas ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "ketemu", base: "ketemu" }, { word: "gelas", base: "gelas" }, { word: "itu", base: "itu" }] }
