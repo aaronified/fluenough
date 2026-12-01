@@ -807,7 +807,7 @@ SnapshotParse parseWithSnapshot({
     hashed++;
     shas[e.key] = sha256Hex(utf8.encode(e.value));
   }
-  final stored = CatalogSnapshot.tryDecode(snapshot, app: app);
+  final stored = CatalogSnapshot.tryDecode(snapshot);
   final reusable = stored?.reusable(shas) ?? const <String, Object?>{};
   final kept = <String, Object?>{
     for (final path in reusable.keys) ...<String, Object?>{

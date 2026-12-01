@@ -22,7 +22,9 @@ typedef SlowBuildCallback = void Function(
 /// swipe to it finds a built page instead of doing the heavy first build
 /// while the finger moves. Without it a hidden tab is built only when first
 /// shown. A tab built in the background still catches up once when shown, if
-/// its listenable changed meanwhile.
+/// its listenable changed meanwhile. A tab whose [label] has had a build of
+/// [slowBuild] or more is not built in the background again: it is built when
+/// shown, never behind the learner's taps.
 class VisibleListenableBuilder extends StatefulWidget {
   const VisibleListenableBuilder({
     super.key,
@@ -40,6 +42,13 @@ class VisibleListenableBuilder extends StatefulWidget {
   /// builds them right after the first frame, as tests expect.
   static Duration warmUpDelay = Duration.zero;
 
+  /// How long the screen must have gone untouched before the next hidden tab
+  /// is built in the background: a build on the UI isolate is never started
+  /// under a finger, the learner may be about to tap (device log, 0.13.2:
+  /// a 4 s warm-up build landed as Settings was tapped). Zero does not wait,
+  /// as in tests.
+  static Duration warmQuiet = Duration.zero;
+
   /// Told when a build here took [slowBuild] or longer, with the tab's
   /// [label] and whether it was a background build: the start's marks use
   /// it to name what held the UI isolate.
@@ -50,6 +59,7 @@ class VisibleListenableBuilder extends StatefulWidget {
   @visibleForTesting
   static void resetWarmUp() {
     warmUpDelay = Duration.zero;
+    warmQuiet = Duration.zero;
     _VisibleListenableBuilderState._reset();
   }
 
@@ -84,10 +94,25 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
   static bool _warmScheduled = false;
   static bool _warmDelayed = false;
 
+  // Labels that have had a slow build, and when the screen was last touched.
+  static final Set<String> _slowLabels = <String>{};
+  static DateTime? _lastTouch;
+  static bool _watchingTouch = false;
+
   static void _reset() {
     _warmDelayed = false;
     _warmScheduled = false;
     _warmQueue.clear();
+    _slowLabels.clear();
+    _lastTouch = null;
+  }
+
+  static void _watchTouch() {
+    if (_watchingTouch) return;
+    _watchingTouch = true;
+    WidgetsBinding.instance.pointerRouter.addGlobalRoute((event) {
+      _lastTouch = DateTime.now();
+    });
   }
 
   static void _pumpWarmQueue() {
@@ -102,6 +127,21 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
       });
       return;
     }
+    final quiet = VisibleListenableBuilder.warmQuiet;
+    if (quiet > Duration.zero) {
+      _watchTouch();
+      final touched = _lastTouch;
+      final wait = touched == null
+          ? Duration.zero
+          : quiet - DateTime.now().difference(touched);
+      if (wait > Duration.zero) {
+        Timer(wait, () {
+          _warmScheduled = false;
+          _pumpWarmQueue();
+        });
+        return;
+      }
+    }
     final binding = WidgetsBinding.instance;
     binding.addPostFrameCallback((_) {
       _warmScheduled = false;
@@ -115,6 +155,8 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
 
   void _warm() {
     if (!mounted || _visible || _built != null) return;
+    final label = widget.label;
+    if (label != null && _slowLabels.contains(label)) return;
     setState(() => _warming = true);
   }
 
@@ -183,6 +225,8 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
       _built = widget.builder(context, widget.child);
       final took = watch.elapsed;
       if (took >= VisibleListenableBuilder.slowBuild) {
+        final label = widget.label;
+        if (label != null) _slowLabels.add(label);
         VisibleListenableBuilder.onSlowBuild?.call(
           widget.label ?? 'tab',
           took.inMilliseconds,

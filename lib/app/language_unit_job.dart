@@ -142,7 +142,7 @@ LanguageOutcome runLanguageJob(LanguageJob job) {
   });
   final kept = job.stored;
   final LanguageSummary summary;
-  if (kept != null && _stampIs(kept.stamp, digest, job.app)) {
+  if (kept != null && _stampIs(kept.stamp, digest)) {
     summary = kept;
   } else {
     summary = summariseLanguage(
@@ -170,10 +170,8 @@ LanguageOutcome runLanguageJob(LanguageJob job) {
   );
 }
 
-bool _stampIs(SummaryStamp stamp, String digest, String app) {
-  return stamp.format == LanguageSummary.format &&
-      stamp.filesDigest == digest &&
-      stamp.app == app;
+bool _stampIs(SummaryStamp stamp, String digest) {
+  return stamp.format == LanguageSummary.format && stamp.filesDigest == digest;
 }
 
 /// Runs a [LanguageJob] somewhere.
@@ -214,7 +212,6 @@ class VerifyJob {
   const VerifyJob({
     required this.summaries,
     required this.shas,
-    required this.app,
     this.local = const <String, DeckFiles>{},
   });
 
@@ -228,8 +225,6 @@ class VerifyJob {
   /// added, private packages, shared files): the job reads and hashes them,
   /// reading is all it does with them.
   final Map<String, DeckFiles> local;
-
-  final String app;
 }
 
 /// Checks the caches of [job]'s languages against their files' hashes and
@@ -246,7 +241,7 @@ Map<String, CacheVerdict> runVerifyJob(VerifyJob job) {
       into[file.key] = sha256Hex(utf8.encode(file.value));
     }
   }
-  return verifyCaches(summaries: job.summaries, shas: shas, app: job.app);
+  return verifyCaches(summaries: job.summaries, shas: shas);
 }
 
 /// Runs a [VerifyJob] somewhere.

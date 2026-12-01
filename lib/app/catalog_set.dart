@@ -479,8 +479,9 @@ class CatalogSet {
 
   /// Checks the kept summary of each of [codes] (every language on the phone
   /// by default) against the files on the phone, in a worker, and parses
-  /// nothing. A language whose files, app version or summary format differ
-  /// from what its summary was made from is a mismatch.
+  /// nothing. A language whose files or summary format differ from
+  /// what its summary was made from is a mismatch; a new app version alone is
+  /// not.
   Future<Map<String, CacheVerdict>> verify([Iterable<String>? codes]) async {
     final watch = Stopwatch()..start();
     await summaries?.open();
@@ -506,12 +507,7 @@ class CatalogSet {
       if (unknown.isNotEmpty) unhashed[code] = await _filesOf(unknown, layout);
     }
     final verdicts = await verifier(
-      VerifyJob(
-        summaries: summaries?.text,
-        shas: shas,
-        local: unhashed,
-        app: app,
-      ),
+      VerifyJob(summaries: summaries?.text, shas: shas, local: unhashed),
     );
     marks?.record(
       'catalog.verify',

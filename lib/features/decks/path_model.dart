@@ -1,7 +1,6 @@
 import '../../app/app_state.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
-import '../../app/session.dart';
 import '../../core/data/course_path.dart' show Milestone, PlanUnit;
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
@@ -490,6 +489,23 @@ CourseView? courseView(
   CoursePlan? plan,
   RecentAnswers? answers,
 }) {
+  // Kept for the data it reads, unless a plan or answers are given in its
+  // place (tests and the gallery).
+  if (plan != null || answers != null) {
+    return _courseView(state, language, plan: plan, answers: answers);
+  }
+  return state.memoCourse<CourseView?>(
+    language,
+    () => _courseView(state, language),
+  );
+}
+
+CourseView? _courseView(
+  AppState state,
+  String language, {
+  CoursePlan? plan,
+  RecentAnswers? answers,
+}) {
   final units = state.courseUnits(language);
   if (units.isEmpty) return null;
   final thePlan = plan ?? coursePlanOf(state, language);
@@ -553,14 +569,13 @@ CourseView? courseView(
         ? UnitStatus.ahead
         : UnitStatus.upNext;
     if (!done) foundNext = true;
-    final ids = <String>{for (final e in decks) e.id};
     unitSteps.add(
       UnitStep(
         number: i + 1,
         title: unitTitle(state, decks),
         content: UnitContent(decks),
         status: status,
-        due: state.buildSession(DrillRequest(deckIds: ids)).due.length,
+        due: state.dueInDecks(decks),
         onPath: state.pathOf(decks.first)?.unitOf(decks.first.id) != null,
         level: levelOf(i),
         yourScript: i == yourScriptAt,
