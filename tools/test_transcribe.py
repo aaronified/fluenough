@@ -1488,7 +1488,7 @@ class DutchTest(unittest.TestCase):
             "energie": ("ˈeːnərɣi", "ˌeːnərˈʒi"),        # g as ʒ, stress
             "buurman": ("ˈbyrmɑn", "ˈbyːrmɑn"),          # uu before r
             "eenvoudig": ("ˈeːnvɑudəx", "ˌeːnˈvɑudəx"),  # a compound
-            "bibliotheek": ("ˈbiblioːteːk", "ˌbibliˈjoːteːk"),
+            "bibliotheek": ("biblioːˈteːk", "ˌbibliˈjoːteːk"),
             "baby": ("ˈbaːbi", "ˈbeːbi"),                # English loan word
             "Pasen": ("ˈpaːzən", "ˈpaːsən"),             # s between vowels
             "universiteit": ("ynivərsiˈtɛit", "ynivɛrziˈtɛit"),

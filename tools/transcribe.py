@@ -6173,7 +6173,7 @@ def urdu(text: str, hint: str | None = None) -> Transcription:
 #     in Dutch letters (loan words), and is read when there is no hint;
 #  2. the ending: -tie -sie -cie, -ade -age -ine (the syllable before the
 #     last), -logie -grafie -nomie -metrie, -eur -iek -ist -teit -air -ier
-#     -ement -rij -tij -ijn -ee (the last syllable), -iseren -ieren;
+#     -ment -rij -tij -ijn -ee (the last syllable), -iseren -ieren;
 #  3. the unstressed prefixes be- ge- ver- ont- onge- (er- her- before the
 #     few letters that show a prefix): the stress goes to the next syllable
 #     (`begrijp` bəˈɣrɛip), but not in a word where they only look like a
@@ -6446,7 +6446,7 @@ _NL_STRESS_END = (
     (re.compile(r"(?:[ct]ie|sie)s?$"), 3, 2),
     (re.compile(r"(?:logie|grafie|nomie|metrie)$"), 3, 1),
     (re.compile(r"(?:ade|age|ine)$"), 3, 2),
-    (re.compile(r"(?:eur|iek|ist|teit|air|ier|ement|rij|tij|ijn)$"), 2, 1),
+    (re.compile(r"(?:eur|iek|ist|teit|air|ier|ment|rij|tij|ijn)$"), 2, 1),
     (re.compile(r"(?:iseren|ieren)$"), 3, 2),
     (re.compile(r"[^e]ee$"), 2, 1),
     (re.compile(r"theek$"), 3, 1),
