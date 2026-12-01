@@ -70,7 +70,10 @@ update. Each can be downloaded or restored from Recent backups.
 ## Restore
 
 A restore reads and checks the whole file, and shows what it holds, before
-anything changes. It replaces the progress and settings the learner has,
+anything changes. A file that is not whole is refused as damaged: a part
+the manifest's `parts` lists is missing, or `log.jsonl` holds another number
+of reviews than the manifest's `reviews` says. A manifest without `parts`
+or `reviews` is read as before, each missing part as its default. It replaces the progress and settings the learner has,
 after asking, and keeps a copy of them first. Replacing the append-only
 review log is the one logged exception to AGENTS.md rule 9 (owner,
 2026-10-17: "Logged exception"): in one transaction, the database empties
