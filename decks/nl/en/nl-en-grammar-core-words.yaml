@@ -1,0 +1,196 @@
+schema: 1
+id: "nl-en-grammar-core-words"
+kind: "layer"
+core: "nl-grammar-core-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Small words of the grammar units"
+license: "CC-BY-SA-4.0"
+description: "Nine small words the grammar units need: de, en, maar, of, omdat, in, naar, van and voor. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-0820":
+    native: "the"
+    notes:
+      "n1": "De is the word for the with de-words and with every plural; het is the word for the with het-words: de vader, het huis, de honden. Wiktionary calls de the definite article for masculine and feminine singular and plural, with het for the neuter."
+    examples:
+      "De vader is hier.":
+        native: "The father is here."
+        bases:
+          "De": "the"
+          "vader": "father"
+          "is": "to be"
+          "hier": "here"
+      "De hond is groot.":
+        native: "The dog is big."
+        bases:
+          "De": "the"
+          "hond": "dog"
+          "is": "to be"
+          "groot": "big"
+  "nl-0821":
+    native: "and"
+    notes:
+      "n1": "En joins two words or two sentences, as and does in English: water en eten."
+    examples:
+      "Wij zijn hier en zij zijn daar.":
+        native: "We are here and they are there."
+        bases:
+          "Wij": "we"
+          "zijn": "to be"
+          "hier": "here"
+          "en": "and"
+          "zij": "she; they"
+          "daar": "there"
+      "Water en eten.":
+        native: "Water and food."
+        bases:
+          "Water": "water"
+          "en": "and"
+          "eten": "to eat"
+  "nl-0822":
+    native: "but"
+    notes:
+      "n1": "Maar joins two sentences that contrast: hij is klein, maar ik ben groot. It stands outside the word order of the second sentence, which keeps the verb second."
+    examples:
+      "Hij is klein, maar ik ben groot.":
+        native: "He is small, but I am big."
+        bases:
+          "Hij": "he"
+          "is": "to be"
+          "klein": "small"
+          "maar": "but"
+          "ik": "I"
+          "ben": "to be"
+          "groot": "big"
+      "Ik spreek Engels, maar niet Nederlands.":
+        native: "I speak English, but not Dutch."
+        bases:
+          "Ik": "I"
+          "spreek": "to speak"
+          "Engels": "English"
+          "maar": "but"
+          "niet": "not"
+          "Nederlands": "Dutch"
+  "nl-0823":
+    native: "or"
+    notes:
+      "n1": "Of is or. It also means whether or if in a question inside a sentence, which comes later."
+    examples:
+      "Water of eten?":
+        native: "Water or food?"
+        bases:
+          "Water": "water"
+          "of": "or"
+          "eten": "to eat"
+      "Is het groot of klein?":
+        native: "Is it big or small?"
+        bases:
+          "Is": "to be"
+          "het": "the; it"
+          "groot": "big"
+          "of": "or"
+          "klein": "small"
+  "nl-0824":
+    native: "because"
+    notes:
+      "n1": "Omdat starts a clause that gives a reason, and in that clause the verb goes to the end: ik praat Engels, omdat ik student ben."
+    examples:
+      "Ik praat Engels, omdat ik student ben.":
+        native: "I speak English, because I am a student."
+        bases:
+          "Ik": "I"
+          "praat": "to speak"
+          "Engels": "English"
+          "omdat": "because"
+          "student": "student"
+          "ben": "to be"
+      "Hij is hier, omdat ik hier ben.":
+        native: "He is here, because I am here."
+        bases:
+          "Hij": "he"
+          "is": "to be"
+          "hier": "here"
+          "omdat": "because"
+          "ik": "I"
+          "ben": "to be"
+  "nl-0825":
+    native: "in"
+    notes:
+      "n1": "In is in, said of a place or a thing that holds something: in het huis, in het glas."
+    examples:
+      "Het kind is in het huis.":
+        native: "The child is in the house."
+        bases:
+          "Het": "the; it"
+          "kind": "child"
+          "is": "to be"
+          "in": "in"
+          "huis": "house"
+      "Het water is in het glas.":
+        native: "The water is in the glass."
+        bases:
+          "Het": "the; it"
+          "water": "water"
+          "is": "to be"
+          "in": "in"
+          "glas": "glass"
+  "nl-0826":
+    native: "to"
+    notes:
+      "n1": "Naar is to, towards, said with a verb of going: ik ga naar huis, to home. Naar huis, with no article, means home as a direction; thuis means at home."
+    examples:
+      "Ik ga naar huis.":
+        native: "I am going home."
+        bases:
+          "Ik": "I"
+          "ga": "to go"
+          "naar": "to"
+          "huis": "house"
+      "Wij gaan naar het huis.":
+        native: "We are going to the house."
+        bases:
+          "Wij": "we"
+          "gaan": "to go"
+          "naar": "to"
+          "het": "the; it"
+          "huis": "house"
+  "nl-0827":
+    native: "of; from"
+    notes:
+      "n1": "Van says whose something is, or where it is from: het huis van mijn vader, the house of my father."
+    examples:
+      "Het huis van mijn vader.":
+        native: "My father's house."
+        bases:
+          "Het": "the; it"
+          "huis": "house"
+          "van": "of; from"
+          "mijn": "my"
+          "vader": "father"
+      "Dit is van mijn moeder.":
+        native: "This is my mother's."
+        bases:
+          "Dit": "this"
+          "is": "to be"
+          "van": "of; from"
+          "mijn": "my"
+          "moeder": "mother"
+  "nl-0828":
+    native: "for"
+    notes:
+      "n1": "Voor is for, said of the person or thing something is meant for: water voor het kind."
+    examples:
+      "Dit is voor mijn moeder.":
+        native: "This is for my mother."
+        bases:
+          "Dit": "this"
+          "is": "to be"
+          "voor": "for"
+          "mijn": "my"
+          "moeder": "mother"
+      "Water voor het kind.":
+        native: "Water for the child."
+        bases:
+          "Water": "water"
+          "voor": "for"
+          "het": "the; it"
+          "kind": "child"
