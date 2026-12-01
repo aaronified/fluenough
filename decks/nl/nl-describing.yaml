@@ -578,6 +578,16 @@ cards:
     examples:
       - { target: "Dat is een ander huis.", ipa: "dɑt ɪs ən ˈɑndər ɦœys", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "ander", base: "ander" }, { word: "huis", base: "huis" }] }
       - { target: "De andere vrouw is hier.", ipa: "də ˈɑndərə vrɑu ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "andere", base: "ander" }, { word: "vrouw", base: "vrouw" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-2158"
+    target: "lekker"
+    ipa: "ˈlɛkər"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het eten is lekker.", ipa: "ɦɛt ˈeːtən ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "eten", base: "eten" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Het warme water is lekker.", ipa: "ɦɛt ˈʋɑrmə ˈʋaːtər ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "warme", base: "warm" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
   - id: "nl-2150"
     kind: "set"
     members: [{ ref: "nl-2143" }, { ref: "nl-2144" }, { ref: "nl-2145" }, { ref: "nl-2146" }, { ref: "nl-2147" }, { ref: "nl-2148" }, { ref: "nl-2149" }, { ref: "nl-2155" }]
