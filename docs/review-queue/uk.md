@@ -19,6 +19,10 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-0345 | script-reading | note | The note that consonants before /i/ are typically soft is Wikipedia's wording; confirm it for т before і | UK-100 | 2026-12-01 |
 | unit-level | script-reading (uk-0340..0362) | note | The reading deck does not teach the spelling of и against і after ж ч ш щ; both appear in common words (жити, жінка), and no source was read for a rule | UK-100 | 2026-12-01 |
 | unit-level | script-reading | note | Capital and lowercase letters and printed against handwritten letters are not carded; only the alphabet page was read | UK-100 | 2026-12-01 |
+| unit-level | grammar-gender (uk-0460..0464, uk-4000..4013) | word | The table nouns taught earlier (брат сестра дядько тато мама вода будинок ім'я) are refs to the family and first-words cards; стіл ніч мати вікно море are written in uk-grammar-grammatical-gender-words; день молоко сім'я appear in the table only | UK-100 | 2026-12-01 |
+| unit-level | grammar-gender | ipa | The engine writes the stress mark of сестра inside the cluster (sɛstˈrɑ) and softens с and т in стіл (sʲtʲil); check the syllable break and the softening | UK-100 | 2026-12-01 |
+| uk-0461 | grammar-gender | note | ніч (feminine in a consonant) and мати (feminine in и) are the table's exceptions to the ending rule; confirm the wording that few nouns do this | UK-100 | 2026-12-01 |
+| uk-0462 | grammar-gender | note | мати (mother) is noted as spelled like the verb мати (to have); confirm мати against мама for A1 | UK-100 | 2026-12-01 |
 | uk-1300 | questions | word | хто is written as pronoun; the candidate's first POS was conjunction (the dump's first sense is the relative) | UK1 | 2026-12-01 |
 | uk-1301 | questions | meaning | який glossed 'which, what kind of'; the example Який він? (what is he like?) is the builder's choice | UK1 | 2026-12-01 |
 | uk-1309 | questions | meaning | чи glossed as the question particle (kaikki's first sense); the candidate gloss was 'or', the second sense of the dump | UK1 | 2026-12-01 |

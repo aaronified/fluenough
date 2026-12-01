@@ -106,7 +106,9 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Ukrainian on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Ukrainian on the theme describing things and feelings" } }
-  - planned: { id: "uk-grammar-gender", grammar: ["grammatical-gender"] }
+  - decks: ["uk-grammar-grammatical-gender", "uk-grammar-grammatical-gender-words", "uk-grammar-grammatical-gender-sentences"]
+    grammar: ["grammatical-gender"]
+    words: 5
     listening_passages:
       - { id: "grammar-gender-heard", text: { "en": "A short spoken passage in Ukrainian showing grammatical gender" } }
     reading_passages:
