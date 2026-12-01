@@ -1,0 +1,26 @@
+schema: 1
+kind: "phonetics"
+id: "ps-phonetics"
+language: "ps"
+variety: "Southern Pashto (Kandahar), as the course's broad ipa writes it (tools/transcribe.py pashto_ipa(): stress marked, retroflex ʈ ɖ ɳ ɽ ʂ ʐ, ts tʃ dz dʒ affricates, ɣ x, ŋ before velars)"
+description: "Rules that turn a card's broad ipa into its narrow [ ] form, in order. Written for tools/derive_phonetic.py, never read by the app. Each rule applies the regular expression to the whole ipa string and replaces every match; the next rule works on the result. Only three well attested things are written: the dental place of the plain stops t and d (the affricates ts tʃ dz dʒ and the retroflexes stay whole), the tap ɾ for r between vowels and at the end of a word (a trill r stays at the start of a syllable and after a consonant), and the open central a as ä. Wiktionary has no usable single Pashto variety (its forms are mostly untagged or tagged with other dialect groups), so none is imported and every card is derived by these rules (tools/phonetic_languages.yaml). Left out, on purpose, because no source read supports them: aspiration of p t k (Wikipedia says the stops are unaspirated with slight aspiration prevocalically in a stressed syllable, a degree no rule can set), unreleased word-final stops (Wikipedia says nothing about them), n becoming m before p b (not in a source), lax vowel variants in closed syllables (one Wiktionary form only), and the tap-or-trill choice after a consonant (unattested). The rules ship unreviewed: not verified by a Pashto phonetician. Sources are Wikipedia 'Pashto phonology' and Wiktionary's Pashto entry انار, read 2026-12-01."
+rules:
+  # Plain t and d are dental. The lookahead keeps the affricates ts tʃ and dz dʒ whole; ʈ ɖ are other letters.
+  - id: "ps-dental-t"
+    pattern: 't(?![sʃ])'
+    replace: 't̪'
+    source: "en.wikipedia.org, \"Pashto phonology\", section \"Consonants\", read 2026-12-01 (CC BY-SA 4.0): the consonant table lists the stops as \"Voiceless dental plosive\" and \"Voiced dental plosive\", transcribed t̪ and d̪ (the page does not contrast a dental with an alveolar t d)."
+  - id: "ps-dental-d"
+    pattern: 'd(?![zʒ])'
+    replace: 'd̪'
+    source: "en.wikipedia.org, \"Pashto phonology\", section \"Consonants\", read 2026-12-01 (CC BY-SA 4.0): the consonant table lists the stops as \"Voiceless dental plosive\" and \"Voiced dental plosive\", transcribed t̪ and d̪."
+  # r is a tap between vowels (a stress mark between them does not count) and at the end of a word; elsewhere it stays r (a trill at the start of a syllable).
+  - id: "ps-tap-r"
+    pattern: '(?<=[aeiouəɑ])(ˈ?)r(?=[aeiouəɑ]|(?: |$))'
+    replace: '\1ɾ'
+    source: "en.wikipedia.org, \"Pashto phonology\", section \"Consonants\", footnote on /r/, read 2026-12-01 (CC BY-SA 4.0): \"the voiced alveolar tap or flap /ɾ/ is pronounced in between vowels and in word-end position\", and a trill is used \"at the beginning of a syllable\"; en.wiktionary.org, \"انار\", Pashto section, read 2026-12-01 (CC BY-SA 4.0): /a.nɑr/, [ä.nɑ́ɾ]. UNCERTAIN: a vowel, stress mark, r is read as intervocalic (the syllable boundary is not marked in the broad ipa)."
+  # a is the open central vowel.
+  - id: "ps-a-central"
+    pattern: 'a'
+    replace: 'ä'
+    source: "en.wikipedia.org, \"Pashto phonology\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): the vowel table gives /a/ as an \"Open central unrounded vowel\"; en.wiktionary.org, \"انار\", Pashto section, read 2026-12-01 (CC BY-SA 4.0): /a.nɑr/, [ä.nɑ́ɾ]. Distinct from ɑ, which is left as it is."
