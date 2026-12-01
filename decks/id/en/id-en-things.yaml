@@ -137,7 +137,7 @@ cards:
   "id-2778":
     native: "telephone; phone"
     notes:
-      "n1": "The e in telepon is a full vowel, not a schwa."
+      "n1": "Both e letters in telepon are full vowels, not schwas."
     examples:
       "Ini telepon.":
         native: "This is a telephone."
@@ -206,12 +206,9 @@ cards:
         bases:
           "Ini": "this"
           "kaca": "glass"
-      "Kaca itu besar.":
-        native: "That glass is big."
-        bases:
-          "Kaca": "glass"
-          "itu": "that"
-          "besar": "big"
+      "Meja ini dari kaca.":
+        native: "This table is made of glass."
+        bases: { "Meja": "table", "ini": "this", "dari": "from", "kaca": "glass" }
   "id-2783":
     native: "mirror"
     notes:
