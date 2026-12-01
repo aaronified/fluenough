@@ -1,0 +1,466 @@
+schema: 1
+id: "nl-animals"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3700"
+    target: "dier"
+    ipa: "dir"
+    pos: "noun"
+    gender: "n"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dieren" }]
+    examples:
+      - { target: "Dat is een groot dier.", ipa: "dɑt ɪs ən ɣroːt dir", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "groot", base: "groot" }, { word: "dier", base: "dier" }] }
+      - { target: "Het dier is klein.", ipa: "ɦɛt dir ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "dier", base: "dier" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3701"
+    target: "kat"
+    ipa: "kɑt"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "katten" }]
+    examples:
+      - { target: "De kat is zwart.", ipa: "də kɑt ɪs zʋɑrt", bases: [{ word: "De", base: "de" }, { word: "kat", base: "kat" }, { word: "is", base: "zijn" }, { word: "zwart", base: "zwart" }] }
+      - { target: "Ik heb een kat.", ipa: "ɪk ɦɛp ən kɑt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "kat", base: "kat" }] }
+  - id: "nl-3702"
+    target: "vogel"
+    ipa: "ˈvoːɣəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vogels" }]
+    examples:
+      - { target: "De vogel is klein.", ipa: "də ˈvoːɣəl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "vogel", base: "vogel" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een vogel.", ipa: "ɪk zi ən ˈvoːɣəl", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "vogel", base: "vogel" }] }
+  - id: "nl-3703"
+    target: "paard"
+    ipa: "paːrt"
+    pos: "noun"
+    gender: "n"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "paarden" }]
+    examples:
+      - { target: "Het paard is groot.", ipa: "ɦɛt paːrt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "paard", base: "paard" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zie een paard.", ipa: "ɪk zi ən paːrt", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "paard", base: "paard" }] }
+  - id: "nl-3704"
+    target: "koe"
+    ipa: "ku"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koeien" }]
+    examples:
+      - { target: "De koe is wit.", ipa: "də ku ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "koe", base: "koe" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "De koe is groot.", ipa: "də ku ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "koe", base: "koe" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3705"
+    target: "schaap"
+    ipa: "sxaːp"
+    pos: "noun"
+    gender: "n"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schapen" }]
+    examples:
+      - { target: "Het schaap is wit.", ipa: "ɦɛt sxaːp ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "schaap", base: "schaap" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik zie een schaap.", ipa: "ɪk zi ən sxaːp", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "schaap", base: "schaap" }] }
+  - id: "nl-3706"
+    target: "geit"
+    ipa: "ɣɛit"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geiten" }]
+    examples:
+      - { target: "De geit is klein.", ipa: "də ɣɛit ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "geit", base: "geit" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een geit.", ipa: "ɪk zi ən ɣɛit", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "geit", base: "geit" }] }
+  - id: "nl-3707"
+    target: "konijn"
+    ipa: "koːˈnɛin"
+    pos: "noun"
+    gender: "n"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "konijnen" }]
+    examples:
+      - { target: "Het konijn is klein.", ipa: "ɦɛt koːˈnɛin ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "konijn", base: "konijn" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Het konijn is wit.", ipa: "ɦɛt koːˈnɛin ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "konijn", base: "konijn" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+  - id: "nl-3708"
+    target: "muis"
+    ipa: "mœys"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "muizen" }]
+    examples:
+      - { target: "De muis is klein.", ipa: "də mœys ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "muis", base: "muis" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De kat ziet de muis.", ipa: "də kɑt zit də mœys", bases: [{ word: "De", base: "de" }, { word: "kat", base: "kat" }, { word: "ziet", base: "zien" }, { word: "muis", base: "muis" }] }
+  - id: "nl-3709"
+    target: "leeuw"
+    ipa: "leːu"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "leeuwen" }]
+    examples:
+      - { target: "De leeuw is groot.", ipa: "də leːu ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "leeuw", base: "leeuw" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zie een leeuw.", ipa: "ɪk zi ən leːu", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "leeuw", base: "leeuw" }] }
+  - id: "nl-3710"
+    target: "olifant"
+    ipa: "ˈoːlifɑnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "olifanten" }]
+    examples:
+      - { target: "De olifant is groot.", ipa: "də ˈoːlifɑnt ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "olifant", base: "olifant" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De olifant is zwaar.", ipa: "də ˈoːlifɑnt ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "olifant", base: "olifant" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+  - id: "nl-3711"
+    target: "beer"
+    ipa: "beːr"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "beren" }]
+    examples:
+      - { target: "De beer is groot.", ipa: "də beːr ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "beer", base: "beer" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De beer is bruin.", ipa: "də beːr ɪs brœyn", bases: [{ word: "De", base: "de" }, { word: "beer", base: "beer" }, { word: "is", base: "zijn" }, { word: "bruin", base: "bruin" }] }
+  - id: "nl-3712"
+    target: "wolf"
+    ipa: "ʋɔlf"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wolven" }]
+    examples:
+      - { target: "De wolf is groot.", ipa: "də ʋɔlf ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "wolf", base: "wolf" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zie een wolf.", ipa: "ɪk zi ən ʋɔlf", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "wolf", base: "wolf" }] }
+  - id: "nl-3713"
+    target: "vos"
+    ipa: "vɔs"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vossen" }]
+    examples:
+      - { target: "De vos is rood.", ipa: "də vɔs ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "vos", base: "vos" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "De vos is klein.", ipa: "də vɔs ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "vos", base: "vos" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3714"
+    target: "aap"
+    ipa: "aːp"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "apen" }]
+    examples:
+      - { target: "De aap is klein.", ipa: "də aːp ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "aap", base: "aap" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De aap springt.", ipa: "də aːp sprɪŋt", bases: [{ word: "De", base: "de" }, { word: "aap", base: "aap" }, { word: "springt", base: "springen" }] }
+  - id: "nl-3715"
+    target: "slang"
+    ipa: "slɑŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "slangen" }]
+    examples:
+      - { target: "De slang is lang.", ipa: "də slɑŋ ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "slang", base: "slang" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik zie een slang.", ipa: "ɪk zi ən slɑŋ", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "slang", base: "slang" }] }
+  - id: "nl-3716"
+    target: "kikker"
+    ipa: "ˈkɪkər"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kikkers" }]
+    examples:
+      - { target: "De kikker is groen.", ipa: "də ˈkɪkər ɪs ɣrun", bases: [{ word: "De", base: "de" }, { word: "kikker", base: "kikker" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "De kikker springt.", ipa: "də ˈkɪkər sprɪŋt", bases: [{ word: "De", base: "de" }, { word: "kikker", base: "kikker" }, { word: "springt", base: "springen" }] }
+  - id: "nl-3717"
+    target: "vlinder"
+    ipa: "ˈvlɪndər"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vlinders" }]
+    examples:
+      - { target: "De vlinder is klein.", ipa: "də ˈvlɪndər ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "vlinder", base: "vlinder" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De vlinder is geel.", ipa: "də ˈvlɪndər ɪs ɣeːl", bases: [{ word: "De", base: "de" }, { word: "vlinder", base: "vlinder" }, { word: "is", base: "zijn" }, { word: "geel", base: "geel" }] }
+  - id: "nl-3718"
+    target: "bij"
+    ipa: "bɛi"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bijen" }]
+    examples:
+      - { target: "De bij is klein.", ipa: "də bɛi ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "bij", base: "bij" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een bij.", ipa: "ɪk zi ən bɛi", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "bij", base: "bij" }] }
+  - id: "nl-3719"
+    target: "mier"
+    ipa: "mir"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mieren" }]
+    examples:
+      - { target: "De mier is klein.", ipa: "də mir ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "mier", base: "mier" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een mier.", ipa: "ɪk zi ən mir", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "mier", base: "mier" }] }
+  - id: "nl-3720"
+    target: "spin"
+    ipa: "spɪn"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spinnen" }]
+    examples:
+      - { target: "De spin is klein.", ipa: "də spɪn ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "spin", base: "spin" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een spin.", ipa: "ɪk zi ən spɪn", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "spin", base: "spin" }] }
+  - id: "nl-3721"
+    target: "vlieg"
+    ipa: "vlix"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vliegen" }]
+    examples:
+      - { target: "De vlieg is klein.", ipa: "də vlix ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "vlieg", base: "vlieg" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een vlieg.", ipa: "ɪk zi ən vlix", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "vlieg", base: "vlieg" }] }
+  - id: "nl-3722"
+    target: "eend"
+    ipa: "eːnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "eenden" }]
+    examples:
+      - { target: "De eend is klein.", ipa: "də eːnt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "eend", base: "eend" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De eend is bruin.", ipa: "də eːnt ɪs brœyn", bases: [{ word: "De", base: "de" }, { word: "eend", base: "eend" }, { word: "is", base: "zijn" }, { word: "bruin", base: "bruin" }] }
+  - id: "nl-3723"
+    target: "gans"
+    ipa: "ɣɑns"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ganzen" }]
+    examples:
+      - { target: "De gans is groot.", ipa: "də ɣɑns ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "gans", base: "gans" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De gans is wit.", ipa: "də ɣɑns ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "gans", base: "gans" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+  - id: "nl-3724"
+    target: "zwaan"
+    ipa: "zʋaːn"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zwanen" }]
+    examples:
+      - { target: "De zwaan is wit.", ipa: "də zʋaːn ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "zwaan", base: "zwaan" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "De zwaan is groot.", ipa: "də zʋaːn ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "zwaan", base: "zwaan" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3725"
+    target: "uil"
+    ipa: "œyl"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "uilen" }]
+    examples:
+      - { target: "De uil is klein.", ipa: "də œyl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "uil", base: "uil" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De uil is bruin.", ipa: "də œyl ɪs brœyn", bases: [{ word: "De", base: "de" }, { word: "uil", base: "uil" }, { word: "is", base: "zijn" }, { word: "bruin", base: "bruin" }] }
+  - id: "nl-3726"
+    target: "haas"
+    ipa: "ɦaːs"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hazen" }]
+    examples:
+      - { target: "De haas is snel.", ipa: "də ɦaːs ɪs snɛl", bases: [{ word: "De", base: "de" }, { word: "haas", base: "haas" }, { word: "is", base: "zijn" }, { word: "snel", base: "snel" }] }
+      - { target: "De haas is klein.", ipa: "də ɦaːs ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "haas", base: "haas" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3727"
+    target: "dolfijn"
+    ipa: "dɔlˈfɛin"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dolfijnen" }]
+    examples:
+      - { target: "De dolfijn is groot.", ipa: "də dɔlˈfɛin ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "dolfijn", base: "dolfijn" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De dolfijn zwemt in de zee.", ipa: "də dɔlˈfɛin zʋɛmt ɪn də zeː", bases: [{ word: "De", base: "de" }, { word: "dolfijn", base: "dolfijn" }, { word: "zwemt", base: "zwemmen" }, { word: "in", base: "in" }, { word: "zee", base: "zee" }] }
+  - id: "nl-3728"
+    target: "walvis"
+    ipa: "ˈʋɑlvɪs"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "walvissen" }]
+    examples:
+      - { target: "De walvis is groot.", ipa: "də ˈʋɑlvɪs ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "walvis", base: "walvis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De walvis zwemt in de zee.", ipa: "də ˈʋɑlvɪs zʋɛmt ɪn də zeː", bases: [{ word: "De", base: "de" }, { word: "walvis", base: "walvis" }, { word: "zwemt", base: "zwemmen" }, { word: "in", base: "in" }, { word: "zee", base: "zee" }] }
+  - id: "nl-3729"
+    target: "haai"
+    ipa: "ɦaːi"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "haaien" }]
+    examples:
+      - { target: "De haai is groot.", ipa: "də ɦaːi ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "haai", base: "haai" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zie een haai.", ipa: "ɪk zi ən ɦaːi", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "haai", base: "haai" }] }
+  - id: "nl-3730"
+    target: "schildpad"
+    ipa: "ˈsxɪltpɑt"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schildpadden" }]
+    examples:
+      - { target: "De schildpad is klein.", ipa: "də ˈsxɪltpɑt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "schildpad", base: "schildpad" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De schildpad is groen.", ipa: "də ˈsxɪltpɑt ɪs ɣrun", bases: [{ word: "De", base: "de" }, { word: "schildpad", base: "schildpad" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+  - id: "nl-3731"
+    target: "papegaai"
+    ipa: "ˈpaːpəɣaːi"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "papegaaien" }]
+    examples:
+      - { target: "De papegaai is groen.", ipa: "də ˈpaːpəɣaːi ɪs ɣrun", bases: [{ word: "De", base: "de" }, { word: "papegaai", base: "papegaai" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "De papegaai is klein.", ipa: "də ˈpaːpəɣaːi ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "papegaai", base: "papegaai" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3732"
+    target: "duif"
+    ipa: "dœyf"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "duiven" }]
+    examples:
+      - { target: "De duif is wit.", ipa: "də dœyf ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "duif", base: "duif" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik zie een duif.", ipa: "ɪk zi ən dœyf", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "duif", base: "duif" }] }
+  - id: "nl-3733"
+    target: "mus"
+    ipa: "mʏs"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mussen" }]
+    examples:
+      - { target: "De mus is klein.", ipa: "də mʏs ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "mus", base: "mus" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik zie een mus.", ipa: "ɪk zi ən mʏs", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "mus", base: "mus" }] }
+  - id: "nl-3734"
+    target: "meeuw"
+    ipa: "meːu"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "meeuwen" }]
+    examples:
+      - { target: "De meeuw is wit.", ipa: "də meːu ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "meeuw", base: "meeuw" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "De meeuw is groot.", ipa: "də meːu ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "meeuw", base: "meeuw" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-3735"
+    target: "ezel"
+    ipa: "ˈeːzəl"
+    pos: "noun"
+    gender: "common"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ezels" }]
+    examples:
+      - { target: "De ezel is klein.", ipa: "də ˈeːzəl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "ezel", base: "ezel" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De ezel is lang.", ipa: "də ˈeːzəl ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "ezel", base: "ezel" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3736"
+    target: "hert"
+    ipa: "ɦɛrt"
+    pos: "noun"
+    gender: "n"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "herten" }]
+    examples:
+      - { target: "Het hert is groot.", ipa: "ɦɛt ɦɛrt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "hert", base: "hert" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik zie een hert.", ipa: "ɪk zi ən ɦɛrt", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "een", base: "een" }, { word: "hert", base: "hert" }] }
+  - id: "nl-3737"
+    target: "varken"
+    ipa: "ˈvɑrkən"
+    pos: "noun"
+    gender: "n"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "varkens" }]
+    examples:
+      - { target: "Het varken is groot.", ipa: "ɦɛt ˈvɑrkən ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "varken", base: "varken" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het varken is dik.", ipa: "ɦɛt ˈvɑrkən ɪs dɪk", bases: [{ word: "Het", base: "het" }, { word: "varken", base: "varken" }, { word: "is", base: "zijn" }, { word: "dik", base: "dik" }] }

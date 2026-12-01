@@ -1,0 +1,490 @@
+schema: 1
+id: "nl-en-home"
+kind: "layer"
+core: "nl-home"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "At home"
+license: "CC-BY-SA-4.0"
+description: "The rooms and parts of a house and the things in them: the room, kitchen, bathroom, bedroom, living room, door, wall, floor, roof, stairs, table, chair, bed, cupboard, lamp, mirror, blanket, pillow, curtain, fridge, oven, shower, bath and tap. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-3500":
+    native: "room"
+    notes:
+      "n1": "Kamer is room, a de-word, de kamer, with the plural kamers. It is any room in a house."
+    forms: { "pl": "plural" }
+    examples:
+      "Het huis heeft vijf kamers.":
+        native: "The house has five rooms."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "heeft": "has"
+          "vijf": "five"
+          "kamers": "rooms"
+      "De kamer is groot.":
+        native: "The room is big."
+        bases:
+          "De": "the"
+          "kamer": "room"
+          "is": "is"
+          "groot": "big"
+  "nl-3501":
+    native: "kitchen"
+    notes:
+      "n1": "Keuken is kitchen, a de-word, de keuken, with the plural keukens. It is the room where you cook."
+    forms: { "pl": "plural" }
+    examples:
+      "De keuken is klein.":
+        native: "The kitchen is small."
+        bases:
+          "De": "the"
+          "keuken": "kitchen"
+          "is": "is"
+          "klein": "small"
+      "Ik kook in de keuken.":
+        native: "I cook in the kitchen."
+        bases:
+          "Ik": "I"
+          "kook": "cook"
+          "in": "in"
+          "de": "the"
+          "keuken": "kitchen"
+  "nl-3502":
+    native: "bathroom"
+    notes:
+      "n1": "Badkamer is bathroom, a de-word, de badkamer, with the plural badkamers. It is made from bad (bath) and kamer (room)."
+    forms: { "pl": "plural" }
+    examples:
+      "De badkamer is schoon.":
+        native: "The bathroom is clean."
+        bases:
+          "De": "the"
+          "badkamer": "bathroom"
+          "is": "is"
+          "schoon": "clean"
+      "De badkamer heeft een douche.":
+        native: "The bathroom has a shower."
+        bases:
+          "De": "the"
+          "badkamer": "bathroom"
+          "heeft": "has"
+          "een": "a"
+          "douche": "shower"
+  "nl-3503":
+    native: "bedroom"
+    notes:
+      "n1": "Slaapkamer is bedroom, a de-word, de slaapkamer, with the plural slaapkamers. It is made from slapen (to sleep) and kamer (room)."
+    forms: { "pl": "plural" }
+    examples:
+      "De slaapkamer is klein.":
+        native: "The bedroom is small."
+        bases:
+          "De": "the"
+          "slaapkamer": "bedroom"
+          "is": "is"
+          "klein": "small"
+      "Ik slaap in de slaapkamer.":
+        native: "I sleep in the bedroom."
+        bases:
+          "Ik": "I"
+          "slaap": "sleep"
+          "in": "in"
+          "de": "the"
+          "slaapkamer": "bedroom"
+  "nl-3504":
+    native: "living room"
+    notes:
+      "n1": "Woonkamer is living room, a de-word, de woonkamer, with the plural woonkamers. It is made from wonen (to live) and kamer (room)."
+    forms: { "pl": "plural" }
+    examples:
+      "De woonkamer is groot.":
+        native: "The living room is big."
+        bases:
+          "De": "the"
+          "woonkamer": "living room"
+          "is": "is"
+          "groot": "big"
+      "Wij zitten in de woonkamer.":
+        native: "We sit in the living room."
+        bases:
+          "Wij": "we"
+          "zitten": "sit"
+          "in": "in"
+          "de": "the"
+          "woonkamer": "living room"
+  "nl-3505":
+    native: "door"
+    notes:
+      "n1": "Deur is door, a de-word, de deur, with the plural deuren. It is the thing you open to go in or out."
+    forms: { "pl": "plural" }
+    examples:
+      "De deur is open.":
+        native: "The door is open."
+        bases:
+          "De": "the"
+          "deur": "door"
+          "is": "is"
+          "open": "open"
+      "De deur is dicht.":
+        native: "The door is closed."
+        bases:
+          "De": "the"
+          "deur": "door"
+          "is": "is"
+          "dicht": "closed"
+  "nl-3506":
+    native: "wall"
+    notes:
+      "n1": "Muur is wall, a de-word, de muur, with the plural muren. It is the wall of a house or a room."
+    forms: { "pl": "plural" }
+    examples:
+      "De muur is wit.":
+        native: "The wall is white."
+        bases:
+          "De": "the"
+          "muur": "wall"
+          "is": "is"
+          "wit": "white"
+      "De muur is koud.":
+        native: "The wall is cold."
+        bases:
+          "De": "the"
+          "muur": "wall"
+          "is": "is"
+          "koud": "cold"
+  "nl-3507":
+    native: "floor"
+    notes:
+      "n1": "Vloer is floor, a de-word, de vloer, with the plural vloeren. It is the surface you walk on inside a room."
+    forms: { "pl": "plural" }
+    examples:
+      "De vloer is schoon.":
+        native: "The floor is clean."
+        bases:
+          "De": "the"
+          "vloer": "floor"
+          "is": "is"
+          "schoon": "clean"
+      "Ik zit op de vloer.":
+        native: "I sit on the floor."
+        bases:
+          "Ik": "I"
+          "zit": "sit"
+          "op": "on"
+          "de": "the"
+          "vloer": "floor"
+  "nl-3508":
+    native: "roof"
+    notes:
+      "n1": "Dak is roof, a het-word, het dak, with the plural daken. It covers the top of a house."
+    forms: { "pl": "plural" }
+    examples:
+      "Het dak is groot.":
+        native: "The roof is big."
+        bases:
+          "Het": "it"
+          "dak": "roof"
+          "is": "is"
+          "groot": "big"
+      "Het dak is nat.":
+        native: "The roof is wet."
+        bases:
+          "Het": "it"
+          "dak": "roof"
+          "is": "is"
+          "nat": "wet"
+  "nl-3509":
+    native: "stairs"
+    notes:
+      "n1": "Trap is stairs or staircase, a de-word, de trap, with the plural trappen. Op de trap means on the stairs."
+    forms: { "pl": "plural" }
+    examples:
+      "De trap is smal.":
+        native: "The stairs are narrow."
+        bases:
+          "De": "the"
+          "trap": "stairs"
+          "is": "is"
+          "smal": "narrow"
+      "De trap is lang.":
+        native: "The stairs are long."
+        bases:
+          "De": "the"
+          "trap": "stairs"
+          "is": "is"
+          "lang": "long"
+  "nl-3510":
+    native: "table"
+    notes:
+      "n1": "Tafel is table, a de-word, de tafel, with the plural tafels. You eat at it or work on it."
+    forms: { "pl": "plural" }
+    examples:
+      "De tafel is groot.":
+        native: "The table is big."
+        bases:
+          "De": "the"
+          "tafel": "table"
+          "is": "is"
+          "groot": "big"
+      "De kaars staat op de tafel.":
+        native: "The candle is on the table."
+        bases:
+          "De": "the"
+          "kaars": "candle"
+          "staat": "stands"
+          "op": "on"
+          "tafel": "table"
+  "nl-3511":
+    native: "chair"
+    notes:
+      "n1": "Stoel is chair, a de-word, de stoel, with the plural stoelen."
+    forms: { "pl": "plural" }
+    examples:
+      "De stoel is zwaar.":
+        native: "The chair is heavy."
+        bases:
+          "De": "the"
+          "stoel": "chair"
+          "is": "is"
+          "zwaar": "heavy"
+      "Ik zit op een stoel.":
+        native: "I sit on a chair."
+        bases:
+          "Ik": "I"
+          "zit": "sit"
+          "op": "on"
+          "een": "a"
+          "stoel": "chair"
+  "nl-3512":
+    native: "bed"
+    notes:
+      "n1": "Bed is bed, a het-word, het bed, with the plural bedden. You sleep in it."
+    forms: { "pl": "plural" }
+    examples:
+      "Het bed is groot.":
+        native: "The bed is big."
+        bases:
+          "Het": "it"
+          "bed": "bed"
+          "is": "is"
+          "groot": "big"
+      "Ik slaap in het bed.":
+        native: "I sleep in the bed."
+        bases:
+          "Ik": "I"
+          "slaap": "sleep"
+          "in": "in"
+          "het": "it"
+          "bed": "bed"
+  "nl-3513":
+    native: "cupboard"
+    notes:
+      "n1": "Kast is cupboard or cabinet, a de-word, de kast, with the plural kasten. You keep clothes and things in it."
+    forms: { "pl": "plural" }
+    examples:
+      "De kast is groot.":
+        native: "The cupboard is big."
+        bases:
+          "De": "the"
+          "kast": "cupboard"
+          "is": "is"
+          "groot": "big"
+      "De kast is vol.":
+        native: "The cupboard is full."
+        bases:
+          "De": "the"
+          "kast": "cupboard"
+          "is": "is"
+          "vol": "full"
+  "nl-3514":
+    native: "lamp"
+    notes:
+      "n1": "Lamp is lamp, a de-word, de lamp, with the plural lampen."
+    forms: { "pl": "plural" }
+    examples:
+      "De lamp is nieuw.":
+        native: "The lamp is new."
+        bases:
+          "De": "the"
+          "lamp": "lamp"
+          "is": "is"
+          "nieuw": "new"
+      "De lamp is boven de tafel.":
+        native: "The lamp is above the table."
+        bases:
+          "De": "the"
+          "lamp": "lamp"
+          "is": "is"
+          "boven": "above"
+          "tafel": "table"
+  "nl-3515":
+    native: "mirror"
+    notes:
+      "n1": "Spiegel is mirror, a de-word, de spiegel, with the plural spiegels."
+    forms: { "pl": "plural" }
+    examples:
+      "De spiegel is groot.":
+        native: "The mirror is big."
+        bases:
+          "De": "the"
+          "spiegel": "mirror"
+          "is": "is"
+          "groot": "big"
+      "Ik kijk in de spiegel.":
+        native: "I look in the mirror."
+        bases:
+          "Ik": "I"
+          "kijk": "look"
+          "in": "in"
+          "de": "the"
+          "spiegel": "mirror"
+  "nl-3516":
+    native: "pillow"
+    notes:
+      "n1": "Kussen is pillow or cushion, a het-word, het kussen, with the plural kussens. It is the noun; the verb kussen is a different word."
+    forms: { "pl": "plural" }
+    examples:
+      "Het kussen is groot.":
+        native: "The pillow is big."
+        bases:
+          "Het": "it"
+          "kussen": "pillow"
+          "is": "is"
+          "groot": "big"
+      "Ik leg het kussen op het bed.":
+        native: "I put the pillow on the bed."
+        bases:
+          "Ik": "I"
+          "leg": "put"
+          "het": "it"
+          "kussen": "pillow"
+          "op": "on"
+          "bed": "bed"
+  "nl-3517":
+    native: "curtain"
+    notes:
+      "n1": "Gordijn is curtain, a het-word, het gordijn, with the plural gordijnen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het gordijn is groen.":
+        native: "The curtain is green."
+        bases:
+          "Het": "it"
+          "gordijn": "curtain"
+          "is": "is"
+          "groen": "green"
+      "Het gordijn is dicht.":
+        native: "The curtain is closed."
+        bases:
+          "Het": "it"
+          "gordijn": "curtain"
+          "is": "is"
+          "dicht": "closed"
+  "nl-3518":
+    native: "refrigerator"
+    notes:
+      "n1": "Koelkast is fridge, a de-word, de koelkast, with the plural koelkasten. It is made from koelen (to cool) and kast (cupboard)."
+    forms: { "pl": "plural" }
+    examples:
+      "De koelkast is koud.":
+        native: "The fridge is cold."
+        bases:
+          "De": "the"
+          "koelkast": "refrigerator"
+          "is": "is"
+          "koud": "cold"
+      "Het bier is in de koelkast.":
+        native: "The beer is in the fridge."
+        bases:
+          "Het": "it"
+          "bier": "beer"
+          "is": "is"
+          "in": "in"
+          "de": "the"
+          "koelkast": "refrigerator"
+  "nl-3519":
+    native: "oven"
+    notes:
+      "n1": "Oven is oven, a de-word, de oven, with the plural ovens. You bake or cook in it."
+    forms: { "pl": "plural" }
+    examples:
+      "De oven is warm.":
+        native: "The oven is warm."
+        bases:
+          "De": "the"
+          "oven": "oven"
+          "is": "is"
+          "warm": "warm"
+      "Ik kook in de oven.":
+        native: "I cook in the oven."
+        bases:
+          "Ik": "I"
+          "kook": "cook"
+          "in": "in"
+          "de": "the"
+          "oven": "oven"
+  "nl-3520":
+    native: "shower"
+    notes:
+      "n1": "Douche is shower, a de-word, de douche, with the plural douches. It is the device that sprays water on you when you wash."
+    forms: { "pl": "plural" }
+    examples:
+      "De douche is klein.":
+        native: "The shower is small."
+        bases:
+          "De": "the"
+          "douche": "shower"
+          "is": "is"
+          "klein": "small"
+      "De badkamer heeft een douche.":
+        native: "The bathroom has a shower."
+        bases:
+          "De": "the"
+          "badkamer": "bathroom"
+          "heeft": "has"
+          "een": "a"
+          "douche": "shower"
+  "nl-3521":
+    native: "bath"
+    notes:
+      "n1": "Bad is bath, a het-word, het bad, with the plural baden. It is the large tub you fill with water."
+    forms: { "pl": "plural" }
+    examples:
+      "Het bad is warm.":
+        native: "The bath is warm."
+        bases:
+          "Het": "it"
+          "bad": "bath"
+          "is": "is"
+          "warm": "warm"
+      "Ik neem een bad.":
+        native: "I have a bath."
+        bases:
+          "Ik": "I"
+          "neem": "take"
+          "een": "a"
+          "bad": "bath"
+  "nl-3522":
+    native: "tap"
+    notes:
+      "n1": "Kraan is tap, a de-word, de kraan, with the plural kranen. It is the thing you turn to get water. The first sense in the dictionary is crane."
+    forms: { "pl": "plural" }
+    examples:
+      "De kraan is koud.":
+        native: "The tap is cold."
+        bases:
+          "De": "the"
+          "kraan": "tap"
+          "is": "is"
+          "koud": "cold"
+      "Er is water in de kraan.":
+        native: "There is water in the tap."
+        bases:
+          "Er": "there"
+          "is": "is"
+          "water": "water"
+          "in": "in"
+          "de": "the"
+          "kraan": "tap"

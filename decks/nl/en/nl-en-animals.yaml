@@ -1,0 +1,772 @@
+schema: 1
+id: "nl-en-animals"
+kind: "layer"
+core: "nl-animals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Animals"
+license: "CC-BY-SA-4.0"
+description: "Animals to know, from pets and farm animals to wild animals, birds, insects and sea creatures: an animal, cat, bird, horse, cow, sheep, goat, rabbit, mouse, lion, elephant, bear, wolf, fox, monkey, snake, frog, butterfly, bee, ant, spider, fly, duck, goose, swan, owl, hare, dolphin, whale, shark, tortoise, parrot, pigeon, sparrow, seagull, donkey, deer and pig. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-3700":
+    native: "animal"
+    notes:
+      "n1": "Dier is animal, a het-word, het dier, with the plural dieren. It is the general word; a cat is a dier too."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is een groot dier.":
+        native: "That is a big animal."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "a"
+          "groot": "big"
+          "dier": "animal"
+      "Het dier is klein.":
+        native: "The animal is small."
+        bases:
+          "Het": "it"
+          "dier": "animal"
+          "is": "is"
+          "klein": "small"
+  "nl-3701":
+    native: "cat"
+    notes:
+      "n1": "Kat is cat, a de-word, de kat, with the plural katten."
+    forms: { "pl": "plural" }
+    examples:
+      "De kat is zwart.":
+        native: "The cat is black."
+        bases:
+          "De": "the"
+          "kat": "cat"
+          "is": "is"
+          "zwart": "black"
+      "Ik heb een kat.":
+        native: "I have a cat."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "a"
+          "kat": "cat"
+  "nl-3702":
+    native: "bird"
+    notes:
+      "n1": "Vogel is bird, a de-word, de vogel, with the plural vogels."
+    forms: { "pl": "plural" }
+    examples:
+      "De vogel is klein.":
+        native: "The bird is small."
+        bases:
+          "De": "the"
+          "vogel": "bird"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een vogel.":
+        native: "I see a bird."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "vogel": "bird"
+  "nl-3703":
+    native: "horse"
+    notes:
+      "n1": "Paard is horse, a het-word, het paard, with the plural paarden."
+    forms: { "pl": "plural" }
+    examples:
+      "Het paard is groot.":
+        native: "The horse is big."
+        bases:
+          "Het": "it"
+          "paard": "horse"
+          "is": "is"
+          "groot": "big"
+      "Ik zie een paard.":
+        native: "I see a horse."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "paard": "horse"
+  "nl-3704":
+    native: "cow"
+    notes:
+      "n1": "Koe is cow, a de-word, de koe, with the plural koeien. The plural adds -ien."
+    forms: { "pl": "plural" }
+    examples:
+      "De koe is wit.":
+        native: "The cow is white."
+        bases:
+          "De": "the"
+          "koe": "cow"
+          "is": "is"
+          "wit": "white"
+      "De koe is groot.":
+        native: "The cow is big."
+        bases:
+          "De": "the"
+          "koe": "cow"
+          "is": "is"
+          "groot": "big"
+  "nl-3705":
+    native: "sheep"
+    notes:
+      "n1": "Schaap is sheep, a het-word, het schaap, with the plural schapen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het schaap is wit.":
+        native: "The sheep is white."
+        bases:
+          "Het": "it"
+          "schaap": "sheep"
+          "is": "is"
+          "wit": "white"
+      "Ik zie een schaap.":
+        native: "I see a sheep."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "schaap": "sheep"
+  "nl-3706":
+    native: "goat"
+    notes:
+      "n1": "Geit is goat, a de-word, de geit, with the plural geiten."
+    forms: { "pl": "plural" }
+    examples:
+      "De geit is klein.":
+        native: "The goat is small."
+        bases:
+          "De": "the"
+          "geit": "goat"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een geit.":
+        native: "I see a goat."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "geit": "goat"
+  "nl-3707":
+    native: "rabbit"
+    notes:
+      "n1": "Konijn is rabbit, a het-word, het konijn, with the plural konijnen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het konijn is klein.":
+        native: "The rabbit is small."
+        bases:
+          "Het": "it"
+          "konijn": "rabbit"
+          "is": "is"
+          "klein": "small"
+      "Het konijn is wit.":
+        native: "The rabbit is white."
+        bases:
+          "Het": "it"
+          "konijn": "rabbit"
+          "is": "is"
+          "wit": "white"
+  "nl-3708":
+    native: "mouse"
+    notes:
+      "n1": "Muis is mouse, a de-word, de muis, with the plural muizen. The plural has a z, as in muizen."
+    forms: { "pl": "plural" }
+    examples:
+      "De muis is klein.":
+        native: "The mouse is small."
+        bases:
+          "De": "the"
+          "muis": "mouse"
+          "is": "is"
+          "klein": "small"
+      "De kat ziet de muis.":
+        native: "The cat sees the mouse."
+        bases:
+          "De": "the"
+          "kat": "cat"
+          "ziet": "sees"
+          "muis": "mouse"
+  "nl-3709":
+    native: "lion"
+    notes:
+      "n1": "Leeuw is lion, a de-word, de leeuw, with the plural leeuwen."
+    forms: { "pl": "plural" }
+    examples:
+      "De leeuw is groot.":
+        native: "The lion is big."
+        bases:
+          "De": "the"
+          "leeuw": "lion"
+          "is": "is"
+          "groot": "big"
+      "Ik zie een leeuw.":
+        native: "I see a lion."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "leeuw": "lion"
+  "nl-3710":
+    native: "elephant"
+    notes:
+      "n1": "Olifant is elephant, a de-word, de olifant, with the plural olifanten."
+    forms: { "pl": "plural" }
+    examples:
+      "De olifant is groot.":
+        native: "The elephant is big."
+        bases:
+          "De": "the"
+          "olifant": "elephant"
+          "is": "is"
+          "groot": "big"
+      "De olifant is zwaar.":
+        native: "The elephant is heavy."
+        bases:
+          "De": "the"
+          "olifant": "elephant"
+          "is": "is"
+          "zwaar": "heavy"
+  "nl-3711":
+    native: "bear"
+    notes:
+      "n1": "Beer is bear, a de-word, de beer, with the plural beren."
+    forms: { "pl": "plural" }
+    examples:
+      "De beer is groot.":
+        native: "The bear is big."
+        bases:
+          "De": "the"
+          "beer": "bear"
+          "is": "is"
+          "groot": "big"
+      "De beer is bruin.":
+        native: "The bear is brown."
+        bases:
+          "De": "the"
+          "beer": "bear"
+          "is": "is"
+          "bruin": "brown"
+  "nl-3712":
+    native: "wolf"
+    notes:
+      "n1": "Wolf is wolf, a de-word, de wolf, with the plural wolven. The f changes to v in the plural, as in wolven."
+    forms: { "pl": "plural" }
+    examples:
+      "De wolf is groot.":
+        native: "The wolf is big."
+        bases:
+          "De": "the"
+          "wolf": "wolf"
+          "is": "is"
+          "groot": "big"
+      "Ik zie een wolf.":
+        native: "I see a wolf."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "wolf": "wolf"
+  "nl-3713":
+    native: "fox"
+    notes:
+      "n1": "Vos is fox, a de-word, de vos, with the plural vossen."
+    forms: { "pl": "plural" }
+    examples:
+      "De vos is rood.":
+        native: "The fox is red."
+        bases:
+          "De": "the"
+          "vos": "fox"
+          "is": "is"
+          "rood": "red"
+      "De vos is klein.":
+        native: "The fox is small."
+        bases:
+          "De": "the"
+          "vos": "fox"
+          "is": "is"
+          "klein": "small"
+  "nl-3714":
+    native: "monkey"
+    notes:
+      "n1": "Aap is monkey, a de-word, de aap, with the plural apen. The plural has no double a, as in apen."
+    forms: { "pl": "plural" }
+    examples:
+      "De aap is klein.":
+        native: "The monkey is small."
+        bases:
+          "De": "the"
+          "aap": "monkey"
+          "is": "is"
+          "klein": "small"
+      "De aap springt.":
+        native: "The monkey jumps."
+        bases:
+          "De": "the"
+          "aap": "monkey"
+          "springt": "jumps"
+  "nl-3715":
+    native: "snake"
+    notes:
+      "n1": "Slang is snake, a de-word, de slang, with the plural slangen."
+    forms: { "pl": "plural" }
+    examples:
+      "De slang is lang.":
+        native: "The snake is long."
+        bases:
+          "De": "the"
+          "slang": "snake"
+          "is": "is"
+          "lang": "long"
+      "Ik zie een slang.":
+        native: "I see a snake."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "slang": "snake"
+  "nl-3716":
+    native: "frog"
+    notes:
+      "n1": "Kikker is frog, a de-word, de kikker, with the plural kikkers."
+    forms: { "pl": "plural" }
+    examples:
+      "De kikker is groen.":
+        native: "The frog is green."
+        bases:
+          "De": "the"
+          "kikker": "frog"
+          "is": "is"
+          "groen": "green"
+      "De kikker springt.":
+        native: "The frog jumps."
+        bases:
+          "De": "the"
+          "kikker": "frog"
+          "springt": "jumps"
+  "nl-3717":
+    native: "butterfly"
+    notes:
+      "n1": "Vlinder is butterfly, a de-word, de vlinder, with the plural vlinders."
+    forms: { "pl": "plural" }
+    examples:
+      "De vlinder is klein.":
+        native: "The butterfly is small."
+        bases:
+          "De": "the"
+          "vlinder": "butterfly"
+          "is": "is"
+          "klein": "small"
+      "De vlinder is geel.":
+        native: "The butterfly is yellow."
+        bases:
+          "De": "the"
+          "vlinder": "butterfly"
+          "is": "is"
+          "geel": "yellow"
+  "nl-3718":
+    native: "bee"
+    notes:
+      "n1": "Bij is bee, a de-word, de bij, with the plural bijen. This is the animal; the small word bij is also a preposition meaning by or at."
+    forms: { "pl": "plural" }
+    examples:
+      "De bij is klein.":
+        native: "The bee is small."
+        bases:
+          "De": "the"
+          "bij": "bee"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een bij.":
+        native: "I see a bee."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "bij": "bee"
+  "nl-3719":
+    native: "ant"
+    notes:
+      "n1": "Mier is ant, a de-word, de mier, with the plural mieren."
+    forms: { "pl": "plural" }
+    examples:
+      "De mier is klein.":
+        native: "The ant is small."
+        bases:
+          "De": "the"
+          "mier": "ant"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een mier.":
+        native: "I see an ant."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "mier": "ant"
+  "nl-3720":
+    native: "spider"
+    notes:
+      "n1": "Spin is spider, a de-word, de spin, with the plural spinnen."
+    forms: { "pl": "plural" }
+    examples:
+      "De spin is klein.":
+        native: "The spider is small."
+        bases:
+          "De": "the"
+          "spin": "spider"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een spin.":
+        native: "I see a spider."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "spin": "spider"
+  "nl-3721":
+    native: "fly"
+    notes:
+      "n1": "Vlieg is fly, a de-word, de vlieg, with the plural vliegen. It is the insect; the verb vliegen is to fly."
+    forms: { "pl": "plural" }
+    examples:
+      "De vlieg is klein.":
+        native: "The fly is small."
+        bases:
+          "De": "the"
+          "vlieg": "fly"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een vlieg.":
+        native: "I see a fly."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "vlieg": "fly"
+  "nl-3722":
+    native: "duck"
+    notes:
+      "n1": "Eend is duck, a de-word, de eend, with the plural eenden."
+    forms: { "pl": "plural" }
+    examples:
+      "De eend is klein.":
+        native: "The duck is small."
+        bases:
+          "De": "the"
+          "eend": "duck"
+          "is": "is"
+          "klein": "small"
+      "De eend is bruin.":
+        native: "The duck is brown."
+        bases:
+          "De": "the"
+          "eend": "duck"
+          "is": "is"
+          "bruin": "brown"
+  "nl-3723":
+    native: "goose"
+    notes:
+      "n1": "Gans is goose, a de-word, de gans, with the plural ganzen."
+    forms: { "pl": "plural" }
+    examples:
+      "De gans is groot.":
+        native: "The goose is big."
+        bases:
+          "De": "the"
+          "gans": "goose"
+          "is": "is"
+          "groot": "big"
+      "De gans is wit.":
+        native: "The goose is white."
+        bases:
+          "De": "the"
+          "gans": "goose"
+          "is": "is"
+          "wit": "white"
+  "nl-3724":
+    native: "swan"
+    notes:
+      "n1": "Zwaan is swan, a de-word, de zwaan, with the plural zwanen."
+    forms: { "pl": "plural" }
+    examples:
+      "De zwaan is wit.":
+        native: "The swan is white."
+        bases:
+          "De": "the"
+          "zwaan": "swan"
+          "is": "is"
+          "wit": "white"
+      "De zwaan is groot.":
+        native: "The swan is big."
+        bases:
+          "De": "the"
+          "zwaan": "swan"
+          "is": "is"
+          "groot": "big"
+  "nl-3725":
+    native: "owl"
+    notes:
+      "n1": "Uil is owl, a de-word, de uil, with the plural uilen."
+    forms: { "pl": "plural" }
+    examples:
+      "De uil is klein.":
+        native: "The owl is small."
+        bases:
+          "De": "the"
+          "uil": "owl"
+          "is": "is"
+          "klein": "small"
+      "De uil is bruin.":
+        native: "The owl is brown."
+        bases:
+          "De": "the"
+          "uil": "owl"
+          "is": "is"
+          "bruin": "brown"
+  "nl-3726":
+    native: "hare"
+    notes:
+      "n1": "Haas is hare, a de-word, de haas, with the plural hazen. The s changes to z in the plural."
+    forms: { "pl": "plural" }
+    examples:
+      "De haas is snel.":
+        native: "The hare is fast."
+        bases:
+          "De": "the"
+          "haas": "hare"
+          "is": "is"
+          "snel": "fast"
+      "De haas is klein.":
+        native: "The hare is small."
+        bases:
+          "De": "the"
+          "haas": "hare"
+          "is": "is"
+          "klein": "small"
+  "nl-3727":
+    native: "dolphin"
+    notes:
+      "n1": "Dolfijn is dolphin, a de-word, de dolfijn, with the plural dolfijnen."
+    forms: { "pl": "plural" }
+    examples:
+      "De dolfijn is groot.":
+        native: "The dolphin is big."
+        bases:
+          "De": "the"
+          "dolfijn": "dolphin"
+          "is": "is"
+          "groot": "big"
+      "De dolfijn zwemt in de zee.":
+        native: "The dolphin swims in the sea."
+        bases:
+          "De": "the"
+          "dolfijn": "dolphin"
+          "zwemt": "swims"
+          "in": "in"
+          "zee": "sea"
+  "nl-3728":
+    native: "whale"
+    notes:
+      "n1": "Walvis is whale, a de-word, de walvis, with the plural walvissen."
+    forms: { "pl": "plural" }
+    examples:
+      "De walvis is groot.":
+        native: "The whale is big."
+        bases:
+          "De": "the"
+          "walvis": "whale"
+          "is": "is"
+          "groot": "big"
+      "De walvis zwemt in de zee.":
+        native: "The whale swims in the sea."
+        bases:
+          "De": "the"
+          "walvis": "whale"
+          "zwemt": "swims"
+          "in": "in"
+          "zee": "sea"
+  "nl-3729":
+    native: "shark"
+    notes:
+      "n1": "Haai is shark, a de-word, de haai, with the plural haaien."
+    forms: { "pl": "plural" }
+    examples:
+      "De haai is groot.":
+        native: "The shark is big."
+        bases:
+          "De": "the"
+          "haai": "shark"
+          "is": "is"
+          "groot": "big"
+      "Ik zie een haai.":
+        native: "I see a shark."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "haai": "shark"
+  "nl-3730":
+    native: "tortoise"
+    notes:
+      "n1": "Schildpad is tortoise or turtle, a de-word, de schildpad, with the plural schildpadden."
+    forms: { "pl": "plural" }
+    examples:
+      "De schildpad is klein.":
+        native: "The tortoise is small."
+        bases:
+          "De": "the"
+          "schildpad": "tortoise"
+          "is": "is"
+          "klein": "small"
+      "De schildpad is groen.":
+        native: "The tortoise is green."
+        bases:
+          "De": "the"
+          "schildpad": "tortoise"
+          "is": "is"
+          "groen": "green"
+  "nl-3731":
+    native: "parrot"
+    notes:
+      "n1": "Papegaai is parrot, a de-word, de papegaai, with the plural papegaaien."
+    forms: { "pl": "plural" }
+    examples:
+      "De papegaai is groen.":
+        native: "The parrot is green."
+        bases:
+          "De": "the"
+          "papegaai": "parrot"
+          "is": "is"
+          "groen": "green"
+      "De papegaai is klein.":
+        native: "The parrot is small."
+        bases:
+          "De": "the"
+          "papegaai": "parrot"
+          "is": "is"
+          "klein": "small"
+  "nl-3732":
+    native: "pigeon"
+    notes:
+      "n1": "Duif is pigeon or dove, a de-word, de duif, with the plural duiven. The f changes to v in the plural."
+    forms: { "pl": "plural" }
+    examples:
+      "De duif is wit.":
+        native: "The pigeon is white."
+        bases:
+          "De": "the"
+          "duif": "pigeon"
+          "is": "is"
+          "wit": "white"
+      "Ik zie een duif.":
+        native: "I see a pigeon."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "duif": "pigeon"
+  "nl-3733":
+    native: "sparrow"
+    notes:
+      "n1": "Mus is sparrow, a de-word, de mus, with the plural mussen. The s doubles in the plural."
+    forms: { "pl": "plural" }
+    examples:
+      "De mus is klein.":
+        native: "The sparrow is small."
+        bases:
+          "De": "the"
+          "mus": "sparrow"
+          "is": "is"
+          "klein": "small"
+      "Ik zie een mus.":
+        native: "I see a sparrow."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "mus": "sparrow"
+  "nl-3734":
+    native: "seagull"
+    notes:
+      "n1": "Meeuw is seagull, a de-word, de meeuw, with the plural meeuwen."
+    forms: { "pl": "plural" }
+    examples:
+      "De meeuw is wit.":
+        native: "The seagull is white."
+        bases:
+          "De": "the"
+          "meeuw": "seagull"
+          "is": "is"
+          "wit": "white"
+      "De meeuw is groot.":
+        native: "The seagull is big."
+        bases:
+          "De": "the"
+          "meeuw": "seagull"
+          "is": "is"
+          "groot": "big"
+  "nl-3735":
+    native: "donkey"
+    notes:
+      "n1": "Ezel is donkey, a de-word, de ezel, with the plural ezels."
+    forms: { "pl": "plural" }
+    examples:
+      "De ezel is klein.":
+        native: "The donkey is small."
+        bases:
+          "De": "the"
+          "ezel": "donkey"
+          "is": "is"
+          "klein": "small"
+      "De ezel is lang.":
+        native: "The donkey is long."
+        bases:
+          "De": "the"
+          "ezel": "donkey"
+          "is": "is"
+          "lang": "long"
+  "nl-3736":
+    native: "deer"
+    notes:
+      "n1": "Hert is deer, a het-word, het hert, with the plural herten."
+    forms: { "pl": "plural" }
+    examples:
+      "Het hert is groot.":
+        native: "The deer is big."
+        bases:
+          "Het": "it"
+          "hert": "deer"
+          "is": "is"
+          "groot": "big"
+      "Ik zie een hert.":
+        native: "I see a deer."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "een": "a"
+          "hert": "deer"
+  "nl-3737":
+    native: "pig"
+    notes:
+      "n1": "Varken is pig, a het-word, het varken, with the plural varkens."
+    forms: { "pl": "plural" }
+    examples:
+      "Het varken is groot.":
+        native: "The pig is big."
+        bases:
+          "Het": "it"
+          "varken": "pig"
+          "is": "is"
+          "groot": "big"
+      "Het varken is dik.":
+        native: "The pig is fat."
+        bases:
+          "Het": "it"
+          "varken": "pig"
+          "is": "is"
+          "dik": "fat"
