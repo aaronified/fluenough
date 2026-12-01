@@ -26,3 +26,9 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1519 | numbers-1-20 | note | двадцять note calls 20 'the first of the tens': is that wording right for a learner, or should it say only that it is the word for 20 | UK1 | 2026-12-01 |
 | uk-1520 | numbers-1-20 | meaning | нуль glossed zero (0); check the learner sense for zero in counting | UK1 | 2026-12-01 |
 | unit-level | numbers-1-20 | word | Eleven words only: the candidates for 1 to 10 (один, два, три ... десять) are already cards in first-words (uk-0109 to uk-0118), so they are not repeated. Collective numerals (двоє, троє) and grade senses (двійка, п'ятірка) are dropped as noise; ordinals are out of scope. The unit is short of the plan's 22 | UK1 | 2026-12-01 |
+| uk-1580 | about-me | meaning | вік glossed age; the dump's first sense is century, the card uses the second sense | UK1 | 2026-12-01 |
+| uk-1581 | about-me | note | жити: the dump gives no perfective partner for this sense (дожити and прожити are other senses); the note gives none | UK1 | 2026-12-01 |
+| uk-1584 | about-me | note | працювати: попрацювати is the perfective per the dump; the stress hint працю́ю for the example is the builder's | UK1 | 2026-12-01 |
+| uk-1585 | about-me | note | говорити: поговорити is the perfective per the dump; the example stress англі́йською is the builder's | UK1 | 2026-12-01 |
+| unit-level | about-me | ipa | Stress of the example words not in the candidate report (живу, живеш, працюю, говорите, англійською, люблю, сплю, ходжу and the other example words of this unit and the verb units) was written by the builder, not read from a source: the ipa of those words needs a check | UK1 | 2026-12-01 |
+| unit-level | about-me | word | Plan 8 met; left out for the plan: вивчати (study), адреса (address), національність (nationality), рік (year), старий (old), називатися (be called), мати (have) and ім'я (name, already in first-words) | UK1 | 2026-12-01 |

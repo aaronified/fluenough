@@ -71,7 +71,8 @@ units:
       - { id: "script-reading-heard", text: { "en": "A short spoken passage in Ukrainian showing reading and spelling" } }
     reading_passages:
       - { id: "script-reading-text", text: { "en": "A short written text in Ukrainian showing reading and spelling" } }
-  - planned: { id: "uk-about-me", theme: "about-me", words: 8 }
+  - decks: ["uk-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Ukrainian on the theme talking about yourself" } }
     reading_passages:
