@@ -68,7 +68,7 @@ void main() {
     expect(state.voiceStatus(fr), VoiceStatus.available);
   });
 
-  test('Today\'s numbers are worked out once until something changes', () async {
+  test('Today numbers are worked out once until something changes', () async {
     final state = AppState.test(decks: MemoryDeckSource(_files()))
       ..lazyOff = true;
     addTearDown(state.dispose);
