@@ -5,20 +5,20 @@ core: "nl-describing"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Describing things"
 license: "CC-BY-SA-4.0"
-description: "Adjectives for size, shape, weight, temperature, feelings, health, price and difficulty, and the basic colours. An adjective takes an -e ending before a de- or het-word, as in het rode huis; after zijn or a verb it stays plain. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Adjectives for size, shape, weight, temperature, feelings, health, price and difficulty, and the basic colours. An adjective takes an -e ending before a noun after de, het or mijn, as in het rode huis; after zijn it stays plain, and after een before a het-word it takes no ending, as in een rood huis. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
   "nl-2100":
     native: "long"
     notes:
-      "n1": "Lang is long. Before a de- or het-word it takes -e, so the long house is het lange huis. After zijn it stays plain."
+      "n1": "Lang is long, and also tall for a person. Before a noun it takes -e after de, het or mijn (het lange huis, the long house), but not after een before a het-word: een lang huis."
     examples:
-      "Het huis is lang.":
-        native: "The house is long."
+      "Mijn haar is lang.":
+        native: "My hair is long."
         bases:
-          "Het": "it"
-          "huis": "house"
+          "Mijn": "my"
+          "haar": "her"
           "is": "is"
           "lang": "long"
       "Het lange huis is groot.":
@@ -32,13 +32,13 @@ cards:
   "nl-2101":
     native: "short"
     notes:
-      "n1": "Kort is short. Its -e form is korte, as in het korte gewicht (the short weight)."
+      "n1": "Kort is short. Its -e form is korte, as in het korte haar (the short hair)."
     examples:
-      "Het huis is kort.":
-        native: "The house is short."
+      "Mijn haar is kort.":
+        native: "My hair is short."
         bases:
-          "Het": "it"
-          "huis": "house"
+          "Mijn": "my"
+          "haar": "her"
           "is": "is"
           "kort": "short"
       "De korte man is moe.":
@@ -52,7 +52,7 @@ cards:
   "nl-2102":
     native: "broad"
     notes:
-      "n1": "Breed is broad or wide. Its -e form is brede, with a long vowel, so the d stays single."
+      "n1": "Breed is broad or wide. Its -e form is brede: the double e of breed becomes a single e in the open syllable."
     examples:
       "Het huis is breed.":
         native: "The house is wide."
@@ -81,25 +81,24 @@ cards:
           "huis": "house"
           "is": "is"
           "smal": "narrow"
-      "Mijn vader is een smalle man.":
-        native: "My father is a narrow man."
+      "Het smalle huis is hoog.":
+        native: "The narrow house is tall."
         bases:
-          "Mijn": "my"
-          "vader": "father"
-          "is": "is"
-          "een": "one"
+          "Het": "it"
           "smalle": "narrow"
-          "man": "man"
+          "huis": "house"
+          "is": "is"
+          "hoog": "high"
   "nl-2104":
     native: "high"
     notes:
       "n1": "Hoog is high or tall. Its -e form is hoge."
     examples:
-      "De hoogte is hoog.":
-        native: "The height is high."
+      "Het huis is hoog.":
+        native: "The house is tall."
         bases:
-          "De": "the"
-          "hoogte": "height"
+          "Het": "it"
+          "huis": "house"
           "is": "is"
           "hoog": "high"
       "Het hoge huis is groot.":
@@ -115,11 +114,11 @@ cards:
     notes:
       "n1": "Laag is low. Its -e form is lage."
     examples:
-      "De hoogte is laag.":
-        native: "The height is low."
+      "Het huis is laag.":
+        native: "The house is low."
         bases:
-          "De": "the"
-          "hoogte": "height"
+          "Het": "it"
+          "huis": "house"
           "is": "is"
           "laag": "low"
       "Het lage huis is klein.":
@@ -133,13 +132,13 @@ cards:
   "nl-2106":
     native: "thick"
     notes:
-      "n1": "Dik is thick, and used of a person it means fat. Its -e form is dikke, with a double k after a short vowel."
+      "n1": "Dik is thick, and used of a person it means fat, which can sound rude. Its -e form is dikke, with a double k after a short vowel."
     examples:
-      "Het glas is dik.":
-        native: "The glass is thick."
+      "De man is dik.":
+        native: "The man is fat."
         bases:
-          "Het": "it"
-          "glas": "glass"
+          "De": "the"
+          "man": "man"
           "is": "is"
           "dik": "thick"
       "De dikke man is moe.":
@@ -155,21 +154,21 @@ cards:
     notes:
       "n1": "Dun is thin. Its -e form is dunne, with a double n after a short vowel."
     examples:
-      "Het glas is dun.":
-        native: "The glass is thin."
+      "Mijn haar is dun.":
+        native: "My hair is thin."
         bases:
-          "Het": "it"
-          "glas": "glass"
+          "Mijn": "my"
+          "haar": "her"
           "is": "is"
           "dun": "thin"
-      "Het dunne glas staat hier.":
-        native: "The thin glass is here."
+      "De dunne man is moe.":
+        native: "The thin man is tired."
         bases:
-          "Het": "it"
+          "De": "the"
           "dunne": "thin"
-          "glas": "glass"
-          "staat": "stands"
-          "hier": "here"
+          "man": "man"
+          "is": "is"
+          "moe": "tired"
   "nl-2108":
     native: "heavy"
     notes:
@@ -182,34 +181,33 @@ cards:
           "gewicht": "weight"
           "is": "is"
           "zwaar": "heavy"
-      "De zware kilo is veel.":
-        native: "The heavy kilo is a lot."
+      "De zware man is moe.":
+        native: "The heavy man is tired."
         bases:
           "De": "the"
           "zware": "heavy"
-          "kilo": "kilogram"
+          "man": "man"
           "is": "is"
-          "veel": "much, many"
+          "moe": "tired"
   "nl-2109":
     native: "light"
     notes:
-      "n1": "Licht is light, in weight. Its -e form is lichte."
+      "n1": "Licht is light in weight, and it also means bright. Its -e form is lichte."
     examples:
-      "Het glas is licht.":
-        native: "The glass is light."
+      "Het gewicht is licht.":
+        native: "The weight is light."
         bases:
           "Het": "it"
-          "glas": "glass"
+          "gewicht": "weight"
           "is": "is"
           "licht": "light"
-      "Het lichte glas staat hier.":
-        native: "The light glass is here."
+      "Het huis is licht.":
+        native: "The house is bright."
         bases:
           "Het": "it"
-          "lichte": "light"
-          "glas": "glass"
-          "staat": "stands"
-          "hier": "here"
+          "huis": "house"
+          "is": "is"
+          "licht": "light"
   "nl-2110":
     native: "young"
     notes:
@@ -242,18 +240,18 @@ cards:
           "huis": "house"
           "is": "is"
           "nieuw": "new"
-      "Mijn nieuwe naam is goed.":
-        native: "My new name is good."
+      "Mijn nieuwe huis is groot.":
+        native: "My new house is big."
         bases:
           "Mijn": "my"
           "nieuwe": "new"
-          "naam": "name"
+          "huis": "house"
           "is": "is"
-          "goed": "good"
+          "groot": "big"
   "nl-2112":
     native: "bad"
     notes:
-      "n1": "Slecht is bad. Its -e form is slechte, with a double t."
+      "n1": "Slecht is bad. Its -e form is slechte."
     examples:
       "Het eten is slecht.":
         native: "The food is bad."
@@ -262,14 +260,14 @@ cards:
           "eten": "food"
           "is": "is"
           "slecht": "bad"
-      "Het is een slechte naam.":
-        native: "It is a bad name."
+      "Dat is een slecht huis.":
+        native: "That is a bad house."
         bases:
-          "Het": "it"
+          "Dat": "that"
           "is": "is"
-          "een": "one"
-          "slechte": "bad"
-          "naam": "name"
+          "een": "a"
+          "slecht": "bad"
+          "huis": "house"
   "nl-2113":
     native: "healthy"
     notes:
@@ -282,14 +280,14 @@ cards:
           "moeder": "mother"
           "is": "is"
           "gezond": "healthy"
-      "Het gezonde water is lekker.":
-        native: "The healthy water is nice."
+      "Het gezonde kind is blij.":
+        native: "The healthy child is happy."
         bases:
           "Het": "it"
           "gezonde": "healthy"
-          "water": "water"
+          "kind": "child"
           "is": "is"
-          "lekker": "tasty"
+          "blij": "happy"
   "nl-2114":
     native: "sick"
     notes:
@@ -313,7 +311,7 @@ cards:
   "nl-2115":
     native: "tired"
     notes:
-      "n1": "Moe is tired. It goes with zijn in everyday speech, as in Ik ben moe. Before a noun its form is moeie, as in the list."
+      "n1": "Moe is tired. It goes with zijn, as in Ik ben moe. Before a noun its form is moeie."
     examples:
       "Ik ben moe.":
         native: "I am tired."
@@ -350,9 +348,9 @@ cards:
           "is": "is"
           "hier": "here"
   "nl-2117":
-    native: "mad"
+    native: "angry"
     notes:
-      "n1": "Boos is angry, mad. Its -e form is boze, with a single z."
+      "n1": "Boos is angry. Its -e form is boze: the double o becomes a single o and the s becomes z."
     examples:
       "Mijn moeder is boos.":
         native: "My mother is angry."
@@ -393,7 +391,7 @@ cards:
   "nl-2119":
     native: "warm"
     notes:
-      "n1": "Warm is warm. Its -e form is warme, with a double m after a short vowel."
+      "n1": "Warm is warm. Its -e form is warme."
     examples:
       "Het water is warm.":
         native: "The water is warm."
@@ -402,14 +400,14 @@ cards:
           "water": "water"
           "is": "is"
           "warm": "warm"
-      "Het warme water is lekker.":
-        native: "The warm water is nice."
+      "Het warme water is goed.":
+        native: "The warm water is good."
         bases:
           "Het": "it"
           "warme": "warm"
           "water": "water"
           "is": "is"
-          "lekker": "tasty"
+          "goed": "good"
   "nl-2120":
     native: "cold"
     notes:
@@ -422,14 +420,14 @@ cards:
           "water": "water"
           "is": "is"
           "koud": "cold"
-      "Het koude water is lekker.":
-        native: "The cold water is nice."
+      "Het koude water is goed.":
+        native: "The cold water is good."
         bases:
           "Het": "it"
           "koude": "cold"
           "water": "water"
           "is": "is"
-          "lekker": "tasty"
+          "goed": "good"
   "nl-2121":
     native: "wet"
     notes:
@@ -442,12 +440,12 @@ cards:
           "kind": "child"
           "is": "is"
           "nat": "wet"
-      "Het natte glas is koud.":
-        native: "The wet glass is cold."
+      "Het natte kind is koud.":
+        native: "The wet child is cold."
         bases:
           "Het": "it"
           "natte": "wet"
-          "glas": "glass"
+          "kind": "child"
           "is": "is"
           "koud": "cold"
   "nl-2122":
@@ -455,21 +453,21 @@ cards:
     notes:
       "n1": "Droog is dry. Its -e form is droge."
     examples:
-      "Het glas is droog.":
-        native: "The glass is dry."
+      "Mijn haar is droog.":
+        native: "My hair is dry."
         bases:
-          "Het": "it"
-          "glas": "glass"
+          "Mijn": "my"
+          "haar": "her"
           "is": "is"
           "droog": "dry"
-      "Het droge glas staat hier.":
-        native: "The dry glass is here."
+      "Het droge huis is warm.":
+        native: "The dry house is warm."
         bases:
           "Het": "it"
           "droge": "dry"
-          "glas": "glass"
-          "staat": "stands"
-          "hier": "here"
+          "huis": "house"
+          "is": "is"
+          "warm": "warm"
   "nl-2123":
     native: "dirty"
     notes:
@@ -482,14 +480,14 @@ cards:
           "kind": "child"
           "is": "is"
           "vies": "dirty"
-      "Het vieze glas staat hier.":
-        native: "The dirty glass is here."
+      "Het vieze water is koud.":
+        native: "The dirty water is cold."
         bases:
           "Het": "it"
           "vieze": "dirty"
-          "glas": "glass"
-          "staat": "stands"
-          "hier": "here"
+          "water": "water"
+          "is": "is"
+          "koud": "cold"
   "nl-2124":
     native: "easy"
     notes:
@@ -511,7 +509,7 @@ cards:
           "makkelijke": "easy"
           "taal": "language"
   "nl-2125":
-    native: "hard"
+    native: "difficult"
     notes:
       "n1": "Moeilijk is hard or difficult. Its -e form is moeilijke, and it is the opposite of makkelijk."
     examples:
@@ -535,21 +533,21 @@ cards:
     notes:
       "n1": "Leuk is nice or fun. It is used of people, things and activities. Its -e form is leuke."
     examples:
-      "De hobby is leuk.":
-        native: "The hobby is fun."
+      "De taal is leuk.":
+        native: "The language is fun."
         bases:
           "De": "the"
-          "hobby": "hobby"
+          "taal": "language"
           "is": "is"
           "leuk": "nice"
-      "Dat is een leuke naam.":
-        native: "That is a nice name."
+      "Dat is een leuke hobby.":
+        native: "That is a fun hobby."
         bases:
           "Dat": "that"
           "is": "is"
-          "een": "one"
+          "een": "a"
           "leuke": "nice"
-          "naam": "name"
+          "hobby": "hobby"
   "nl-2127":
     native: "boring"
     notes:
@@ -602,14 +600,14 @@ cards:
           "water": "water"
           "is": "is"
           "goedkoop": "cheap"
-      "Dit is een goedkope naam.":
-        native: "This is a cheap name."
+      "Dit is een goedkoop huis.":
+        native: "This is a cheap house."
         bases:
           "Dit": "this"
           "is": "is"
-          "een": "one"
-          "goedkope": "cheap"
-          "naam": "name"
+          "een": "a"
+          "goedkoop": "cheap"
+          "huis": "house"
   "nl-2130":
     native: "calm"
     notes:
@@ -681,12 +679,12 @@ cards:
           "Dat": "that"
           "is": "is"
           "belangrijk": "important"
-      "De belangrijke naam staat hier.":
-        native: "The important name is here."
+      "De belangrijke man staat hier.":
+        native: "The important man is here."
         bases:
           "De": "the"
           "belangrijke": "important"
-          "naam": "name"
+          "man": "man"
           "staat": "stands"
           "hier": "here"
   "nl-2134":
@@ -700,14 +698,13 @@ cards:
           "Het": "it"
           "is": "is"
           "mogelijk": "possible"
-      "Dat is een mogelijke groep.":
-        native: "That is a possible group."
+      "Dat is niet mogelijk.":
+        native: "That is not possible."
         bases:
           "Dat": "that"
           "is": "is"
-          "een": "one"
-          "mogelijke": "possible"
-          "groep": "group"
+          "niet": "not"
+          "mogelijk": "possible"
   "nl-2135":
     native: "happy"
     notes:
@@ -750,7 +747,7 @@ cards:
           "interessante": "interesting"
           "hobby": "hobby"
   "nl-2137":
-    native: "regular"
+    native: "ordinary"
     notes:
       "n1": "Gewoon is ordinary, regular, or just. Its -e form is gewone. In speech it often means just, as in gewoon water (plain water)."
     examples:
@@ -770,7 +767,7 @@ cards:
           "is": "is"
           "blij": "happy"
   "nl-2138":
-    native: "having an inviting and friendly ambiance"
+    native: "cosy"
     notes:
       "n1": "Gezellig is cosy and friendly, with a nice atmosphere. Its -e form is gezellige."
     examples:
@@ -794,11 +791,11 @@ cards:
     notes:
       "n1": "Vol is full. Its -e form is volle, with a double l."
     examples:
-      "Het glas is vol.":
-        native: "The glass is full."
+      "Het huis is vol.":
+        native: "The house is full."
         bases:
           "Het": "it"
-          "glas": "glass"
+          "huis": "house"
           "is": "is"
           "vol": "full"
       "Het volle huis is druk.":
@@ -814,11 +811,11 @@ cards:
     notes:
       "n1": "Leeg is empty. Its -e form is lege."
     examples:
-      "Het glas is leeg.":
-        native: "The glass is empty."
+      "Het huis is leeg.":
+        native: "The house is empty."
         bases:
           "Het": "it"
-          "glas": "glass"
+          "huis": "house"
           "is": "is"
           "leeg": "empty"
       "Het lege huis is rustig.":
@@ -832,7 +829,7 @@ cards:
   "nl-2141":
     native: "open"
     notes:
-      "n1": "Open is open. The list gives no -e form, so it stays as it is. Mijn vader is open means he is open-minded."
+      "n1": "Open is open. Said of a person it can also mean frank, as in Mijn vader is open (My father is frank)."
     examples:
       "Het huis is open.":
         native: "The house is open."
@@ -873,13 +870,13 @@ cards:
   "nl-2143":
     native: "red"
     notes:
-      "n1": "Rood is red. Its -e form is rode, with a single d because the d is between vowels."
+      "n1": "Rood is red. Its -e form is rode: the double o becomes a single o in the open syllable."
     examples:
-      "Het glas is rood.":
-        native: "The glass is red."
+      "Mijn huis is rood.":
+        native: "My house is red."
         bases:
-          "Het": "it"
-          "glas": "glass"
+          "Mijn": "my"
+          "huis": "house"
           "is": "is"
           "rood": "red"
       "Het rode huis is groot.":
@@ -902,13 +899,13 @@ cards:
           "water": "water"
           "is": "is"
           "blauw": "blue"
-      "De blauwe honden zijn klein.":
-        native: "The blue dogs are small."
+      "Het blauwe huis is klein.":
+        native: "The blue house is small."
         bases:
-          "De": "the"
+          "Het": "it"
           "blauwe": "blue"
-          "honden": "dogs"
-          "zijn": "are"
+          "huis": "house"
+          "is": "is"
           "klein": "small"
   "nl-2145":
     native: "green"
@@ -933,22 +930,22 @@ cards:
   "nl-2146":
     native: "yellow"
     notes:
-      "n1": "Geel is yellow. Its -e form is gele, with a single l."
+      "n1": "Geel is yellow. Its -e form is gele: the double e becomes a single e."
     examples:
-      "Het glas is geel.":
-        native: "The glass is yellow."
+      "Mijn huis is geel.":
+        native: "My house is yellow."
         bases:
-          "Het": "it"
-          "glas": "glass"
+          "Mijn": "my"
+          "huis": "house"
           "is": "is"
           "geel": "yellow"
-      "De gele honden zijn groot.":
-        native: "The yellow dogs are big."
+      "Het gele huis is groot.":
+        native: "The yellow house is big."
         bases:
-          "De": "the"
+          "Het": "it"
           "gele": "yellow"
-          "honden": "dogs"
-          "zijn": "are"
+          "huis": "house"
+          "is": "is"
           "groot": "big"
   "nl-2147":
     native: "white"
@@ -962,33 +959,33 @@ cards:
           "huis": "house"
           "is": "is"
           "wit": "white"
-      "De witte honden zijn klein.":
-        native: "The white dogs are small."
+      "Het witte huis is klein.":
+        native: "The white house is small."
         bases:
-          "De": "the"
+          "Het": "it"
           "witte": "white"
-          "honden": "dogs"
-          "zijn": "are"
+          "huis": "house"
+          "is": "is"
           "klein": "small"
   "nl-2148":
     native: "black"
     notes:
       "n1": "Zwart is black. Its -e form is zwarte."
     examples:
-      "Het glas is zwart.":
-        native: "The glass is black."
+      "Mijn haar is zwart.":
+        native: "My hair is black."
         bases:
-          "Het": "it"
-          "glas": "glass"
+          "Mijn": "my"
+          "haar": "her"
           "is": "is"
           "zwart": "black"
-      "De zwarte honden zijn groot.":
-        native: "The black dogs are big."
+      "Het zwarte huis is groot.":
+        native: "The black house is big."
         bases:
-          "De": "the"
+          "Het": "it"
           "zwarte": "black"
-          "honden": "dogs"
-          "zijn": "are"
+          "huis": "house"
+          "is": "is"
           "groot": "big"
   "nl-2149":
     native: "brown"
@@ -1002,14 +999,14 @@ cards:
           "water": "water"
           "is": "is"
           "bruin": "brown"
-      "De bruine honden zijn moe.":
-        native: "The brown dogs are tired."
+      "Het bruine water is koud.":
+        native: "The brown water is cold."
         bases:
-          "De": "the"
+          "Het": "it"
           "bruine": "brown"
-          "honden": "dogs"
-          "zijn": "are"
-          "moe": "tired"
+          "water": "water"
+          "is": "is"
+          "koud": "cold"
   "nl-2151":
     native: "beautiful"
     notes:
