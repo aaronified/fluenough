@@ -42,7 +42,7 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "badkamers" }]
     examples:
-      - { target: "De badkamer is schoon.", ipa: "də ˈbɑtkaːmər ɪs sxoːn", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "is", base: "zijn" }, { word: "schoon", base: "schoon" }] }
+      - { target: "De badkamer is warm.", ipa: "də ˈbɑtkaːmər ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
       - { target: "De badkamer heeft een douche.", ipa: "də ˈbɑtkaːmər ɦeːft ən duʃ", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "heeft", base: "hebben" }, { word: "een", base: "een" }, { word: "douche", base: "douche" }] }
   - id: "nl-3503"
     target: "slaapkamer"
@@ -102,7 +102,7 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "vloeren" }]
     examples:
-      - { target: "De vloer is schoon.", ipa: "də vlur ɪs sxoːn", bases: [{ word: "De", base: "de" }, { word: "vloer", base: "vloer" }, { word: "is", base: "zijn" }, { word: "schoon", base: "schoon" }] }
+      - { target: "De vloer is koud.", ipa: "də vlur ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "vloer", base: "vloer" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
       - { target: "Ik zit op de vloer.", ipa: "ɪk zɪt ɔp də vlur", bases: [{ word: "Ik", base: "ik" }, { word: "zit", base: "zitten" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "vloer", base: "vloer" }] }
   - id: "nl-3508"
     target: "dak"
@@ -163,7 +163,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "bedden" }]
     examples:
       - { target: "Het bed is groot.", ipa: "ɦɛt bɛt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "bed", base: "bed" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
-      - { target: "Ik slaap in het bed.", ipa: "ɪk slaːp ɪn ɦɛt bɛt", bases: [{ word: "Ik", base: "ik" }, { word: "slaap", base: "slapen" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "bed", base: "bed" }] }
+      - { target: "Ik slaap in bed.", ipa: "ɪk slaːp ɪn bɛt", bases: [{ word: "Ik", base: "ik" }, { word: "slaap", base: "slapen" }, { word: "in", base: "in" }, { word: "bed", base: "bed" }] }
   - id: "nl-3513"
     target: "kast"
     ipa: "kɑst"
@@ -247,7 +247,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "ovens" }]
     examples:
       - { target: "De oven is warm.", ipa: "də ˈoːvən ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "oven", base: "oven" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
-      - { target: "Ik kook in de oven.", ipa: "ɪk koːk ɪn də ˈoːvən", bases: [{ word: "Ik", base: "ik" }, { word: "kook", base: "koken" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "oven", base: "oven" }] }
+      - { target: "Het brood is in de oven.", ipa: "ɦɛt broːt ɪs ɪn də ˈoːvən", bases: [{ word: "Het", base: "het" }, { word: "brood", base: "brood" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "oven", base: "oven" }] }
   - id: "nl-3520"
     target: "douche"
     ipa: "duʃ"
@@ -258,7 +258,7 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "douches" }]
     examples:
-      - { target: "De douche is klein.", ipa: "də duʃ ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "douche", base: "douche" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik neem een douche.", ipa: "ɪk neːm ən duʃ", bases: [{ word: "Ik", base: "ik" }, { word: "neem", base: "nemen" }, { word: "een", base: "een" }, { word: "douche", base: "douche" }] }
       - { target: "De badkamer heeft een douche.", ipa: "də ˈbɑtkaːmər ɦeːft ən duʃ", bases: [{ word: "De", base: "de" }, { word: "badkamer", base: "badkamer" }, { word: "heeft", base: "hebben" }, { word: "een", base: "een" }, { word: "douche", base: "douche" }] }
   - id: "nl-3521"
     target: "bad"
@@ -282,5 +282,29 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "kranen" }]
     examples:
-      - { target: "De kraan is koud.", ipa: "də kraːn ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "kraan", base: "kraan" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
-      - { target: "Er is water in de kraan.", ipa: "ɛr ɪs ˈʋaːtər ɪn də kraːn", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "water", base: "water" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "kraan", base: "kraan" }] }
+      - { target: "De kraan staat open.", ipa: "də kraːn staːt ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "kraan", base: "kraan" }, { word: "staat", base: "staan" }, { word: "open", base: "open" }] }
+      - { target: "Ik drink water uit de kraan.", ipa: "ɪk drɪŋk ˈʋaːtər œyt də kraːn", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "water", base: "water" }, { word: "uit", base: "uit" }, { word: "de", base: "de" }, { word: "kraan", base: "kraan" }] }
+  - id: "nl-3523"
+    target: "raam"
+    ipa: "raːm"
+    pos: "noun"
+    gender: "n"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ramen" }]
+    examples:
+      - { target: "Het raam is dicht.", ipa: "ɦɛt raːm ɪs dɪxt", bases: [{ word: "Het", base: "het" }, { word: "raam", base: "raam" }, { word: "is", base: "zijn" }, { word: "dicht", base: "dicht" }] }
+      - { target: "Er is een raam in de keuken.", ipa: "ɛr ɪs ən raːm ɪn də ˈkøːkən", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "raam", base: "raam" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "keuken", base: "keuken" }] }
+  - id: "nl-3524"
+    target: "deken"
+    ipa: "ˈdeːkən"
+    pos: "noun"
+    gender: "common"
+    tags: ["home"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dekens" }]
+    examples:
+      - { target: "De deken is warm.", ipa: "də ˈdeːkən ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "deken", base: "deken" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik heb een warme deken.", ipa: "ɪk ɦɛp ən ˈʋɑrmə ˈdeːkən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "warme", base: "warm" }, { word: "deken", base: "deken" }] }
