@@ -1,0 +1,298 @@
+# Unit fa-time of the Persian A1 path (worker fa-B). 24 words, from the candidate list of the theme (kaikki.org dump, English Wiktionary, CC BY-SA), checked by sense against each word's own en.wiktionary page in the dump; words with no matching dump sense are left out and queued. Readings are written by hand under the Persian reading contract; ipa comes from the fa engine.
+schema: 1
+id: "fa-time"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1930"
+    target: "ساعت"
+    reading: "sâ'at"
+    ipa: "sɒːˈʔæt"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%B9%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "ساعت ده است.", reading: "sâ'at dah ast.", ipa: "sɒːˈʔæt dæh æst", bases: [{ word: "ده", ref: "fa-0112" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ساعت دو است.", reading: "sâ'at do ast.", ipa: "sɒːˈʔæt do æst", bases: [{ word: "دو", ref: "fa-0109" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1931"
+    target: "دقیقه"
+    reading: "daqiqe"
+    ipa: "dæɢiˈɢe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%82%DB%8C%D9%82%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "یک دقیقه، لطفا.", reading: "yek daqiqe, lotfan.", ipa: "jek dæɢiˈɢe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+      - { target: "دو دقیقه، لطفا.", reading: "do daqiqe, lotfan.", ipa: "do dæɢiˈɢe lotˈfæn", bases: [{ word: "دو", ref: "fa-0109" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-1932"
+    target: "روز"
+    reading: "ruz"
+    ipa: "ɾuz"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "روز خوب است.", reading: "ruz xub ast.", ipa: "ɾuz xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "روز سرد است.", reading: "ruz sard ast.", ipa: "ɾuz sæɾd æst", bases: [{ word: "سرد", ref: "fa-1867" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1933"
+    target: "هفته"
+    reading: "hafte"
+    ipa: "hæfˈte"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%81%D8%AA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "هفته خوب است.", reading: "hafte xub ast.", ipa: "hæfˈte xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "هفته سخت است.", reading: "hafte saxt ast.", ipa: "hæfˈte sæxt æst", bases: [{ word: "سخت", ref: "fa-1876" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1934"
+    target: "ماه"
+    reading: "mâh"
+    ipa: "mɒːh"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "ماه خوب است.", reading: "mâh xub ast.", ipa: "mɒːh xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ماه سخت است.", reading: "mâh saxt ast.", ipa: "mɒːh sæxt æst", bases: [{ word: "سخت", ref: "fa-1876" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1935"
+    target: "شب"
+    reading: "šab"
+    ipa: "ʃæb"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "شب است.", reading: "šab ast.", ipa: "ʃæb æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شب سرد است.", reading: "šab sard ast.", ipa: "ʃæb sæɾd æst", bases: [{ word: "سرد", ref: "fa-1867" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1936"
+    target: "صبح"
+    reading: "sobh"
+    ipa: "sobh"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A8%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "صبح است.", reading: "sobh ast.", ipa: "sobh æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "صبح خوب است.", reading: "sobh xub ast.", ipa: "sobh xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1937"
+    target: "ظهر"
+    reading: "zohr"
+    ipa: "zohɾ"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B8%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "ظهر است.", reading: "zohr ast.", ipa: "zohɾ æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ظهر، نه صبح.", reading: "zohr, na sobh.", ipa: "zohɾ næ sobh", bases: [{ word: "نه", ref: "fa-0102" }, { word: "صبح", ref: "fa-1936" }] }
+  - id: "fa-1938"
+    target: "عصر"
+    reading: "asr"
+    ipa: "æsɾ"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B5%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "عصر است.", reading: "asr ast.", ipa: "æsɾ æst", bases: [{ word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عصر، نه ظهر.", reading: "asr, na zohr.", ipa: "æsɾ næ zohɾ", bases: [{ word: "نه", ref: "fa-0102" }, { word: "ظهر", ref: "fa-1937" }] }
+  - id: "fa-1939"
+    target: "زمان"
+    reading: "zamân"
+    ipa: "zæˈmɒːn"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "زمان خوب است.", reading: "zamân xub ast.", ipa: "zæˈmɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "زمان کم است.", reading: "zamân kam ast.", ipa: "zæˈmɒːn kæm æst", bases: [{ word: "کم", ref: "fa-1722" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1940"
+    target: "اکنون"
+    reading: "aknun"
+    ipa: "ækˈnun"
+    pos: "adv"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%DA%A9%D9%86%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "اکنون ساعت ده است.", reading: "aknun sâ'at dah ast.", ipa: "ækˈnun sɒːˈʔæt dæh æst", bases: [{ word: "ساعت", ref: "fa-1930" }, { word: "ده", ref: "fa-0112" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اکنون خوب است.", reading: "aknun xub ast.", ipa: "ækˈnun xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1941"
+    target: "شنبه"
+    reading: "šanbe"
+    ipa: "ʃænˈbe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%86%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "امروز شنبه است.", reading: "emruz šanbe ast.", ipa: "emˈɾuz ʃænˈbe æst", bases: [{ word: "امروز", ref: "fa-1731" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فردا شنبه است.", reading: "fardâ šanbe ast.", ipa: "fæɾˈdɒː ʃænˈbe æst", bases: [{ word: "فردا", ref: "fa-1733" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1942"
+    target: "یکشنبه"
+    reading: "yekšanbe"
+    ipa: "jekʃænˈbe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "امروز یکشنبه است.", reading: "emruz yekšanbe ast.", ipa: "emˈɾuz jekʃænˈbe æst", bases: [{ word: "امروز", ref: "fa-1731" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فردا یکشنبه است.", reading: "fardâ yekšanbe ast.", ipa: "fæɾˈdɒː jekʃænˈbe æst", bases: [{ word: "فردا", ref: "fa-1733" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1943"
+    target: "دوشنبه"
+    reading: "došanbe"
+    ipa: "doʃænˈbe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "امروز دوشنبه است.", reading: "emruz došanbe ast.", ipa: "emˈɾuz doʃænˈbe æst", bases: [{ word: "امروز", ref: "fa-1731" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فردا دوشنبه است.", reading: "fardâ došanbe ast.", ipa: "fæɾˈdɒː doʃænˈbe æst", bases: [{ word: "فردا", ref: "fa-1733" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1944"
+    target: "چهارشنبه"
+    reading: "čaharšanbe"
+    ipa: "tʃæhæɾʃænˈbe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "امروز چهارشنبه است.", reading: "emruz čaharšanbe ast.", ipa: "emˈɾuz tʃæhæɾʃænˈbe æst", bases: [{ word: "امروز", ref: "fa-1731" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فردا چهارشنبه است.", reading: "fardâ čaharšanbe ast.", ipa: "fæɾˈdɒː tʃæhæɾʃænˈbe æst", bases: [{ word: "فردا", ref: "fa-1733" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1945"
+    target: "پنجشنبه"
+    reading: "panjšanbe"
+    ipa: "pændʒʃænˈbe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "امروز پنجشنبه است.", reading: "emruz panjšanbe ast.", ipa: "emˈɾuz pændʒʃænˈbe æst", bases: [{ word: "امروز", ref: "fa-1731" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فردا پنجشنبه است.", reading: "fardâ panjšanbe ast.", ipa: "fæɾˈdɒː pændʒʃænˈbe æst", bases: [{ word: "فردا", ref: "fa-1733" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1946"
+    target: "جمعه"
+    reading: "jom'e"
+    ipa: "dʒomˈʔe"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%85%D8%B9%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "امروز جمعه است.", reading: "emruz jom'e ast.", ipa: "emˈɾuz dʒomˈʔe æst", bases: [{ word: "امروز", ref: "fa-1731" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فردا جمعه است.", reading: "fardâ jom'e ast.", ipa: "fæɾˈdɒː dʒomˈʔe æst", bases: [{ word: "فردا", ref: "fa-1733" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1947"
+    target: "فصل"
+    reading: "fasl"
+    ipa: "fæsl"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B5%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "فصل خوب است.", reading: "fasl xub ast.", ipa: "fæsl xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فصل سرد است.", reading: "fasl sard ast.", ipa: "fæsl sæɾd æst", bases: [{ word: "سرد", ref: "fa-1867" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1948"
+    target: "بهار"
+    reading: "bahâr"
+    ipa: "bæˈhɒːɾ"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%87%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "بهار خوب است.", reading: "bahâr xub ast.", ipa: "bæˈhɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بهار زیبا است.", reading: "bahâr zibâ ast.", ipa: "bæˈhɒːɾ ziˈbɒː æst", bases: [{ word: "زیبا", ref: "fa-1860" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1949"
+    target: "تابستان"
+    reading: "tâbestân"
+    ipa: "tɒːbesˈtɒːn"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%A8%D8%B3%D8%AA%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "تابستان داغ است.", reading: "tâbestân dâq ast.", ipa: "tɒːbesˈtɒːn dɒːɢ æst", bases: [{ word: "داغ", ref: "fa-1868" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "تابستان خوب است.", reading: "tâbestân xub ast.", ipa: "tɒːbesˈtɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1950"
+    target: "پاییز"
+    reading: "pâyiz"
+    ipa: "pɒːˈjiz"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "پاییز خوب است.", reading: "pâyiz xub ast.", ipa: "pɒːˈjiz xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پاییز سرد است.", reading: "pâyiz sard ast.", ipa: "pɒːˈjiz sæɾd æst", bases: [{ word: "سرد", ref: "fa-1867" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1951"
+    target: "زمستان"
+    reading: "zemestân"
+    ipa: "zemesˈtɒːn"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "زمستان سرد است.", reading: "zemestân sard ast.", ipa: "zemesˈtɒːn sæɾd æst", bases: [{ word: "سرد", ref: "fa-1867" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "زمستان خوب است.", reading: "zemestân xub ast.", ipa: "zemesˈtɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1952"
+    target: "گذشته"
+    reading: "gozašte"
+    ipa: "ɡozæʃˈte"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B0%D8%B4%D8%AA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "گذشته خوب است.", reading: "gozašte xub ast.", ipa: "ɡozæʃˈte xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گذشته، نه آینده.", reading: "gozašte, na âyande.", ipa: "ɡozæʃˈte næ ɒːjænˈde", bases: [{ word: "نه", ref: "fa-0102" }, { word: "آینده", ref: "fa-1953" }] }
+  - id: "fa-1953"
+    target: "آینده"
+    reading: "âyande"
+    ipa: "ɒːjænˈde"
+    pos: "noun"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%DB%8C%D9%86%D8%AF%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "آینده خوب است.", reading: "âyande xub ast.", ipa: "ɒːjænˈde xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آینده، نه گذشته.", reading: "âyande, na gozašte.", ipa: "ɒːjænˈde næ ɡozæʃˈte", bases: [{ word: "نه", ref: "fa-0102" }, { word: "گذشته", ref: "fa-1952" }] }
