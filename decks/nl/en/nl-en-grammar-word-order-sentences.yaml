@@ -1,0 +1,234 @@
+schema: 1
+id: "nl-en-grammar-word-order-sentences"
+kind: "layer"
+core: "nl-grammar-word-order-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order in sentences"
+license: "CC-BY-SA-4.0"
+description: "Nineteen short sentences with the verb in second, first and last place. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-4200":
+    native: "I live here."
+    notes:
+      "n1": "The subject comes first and the verb second: ik woon."
+    bases:
+      "Ik": "I"
+      "woon": "to live"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Woont goes with hij and zij; ik takes woon." }
+      "c2": { why: "Wonen is the infinitive and goes with wij and zij." }
+  "nl-4201":
+    native: "I live here."
+    notes:
+      "n1": "Hier comes first, so the verb stays second and the subject moves after it: woon ik."
+    bases:
+      "Hier": "here"
+      "woon": "to live"
+      "ik": "I"
+    confusables:
+      "c1": { why: "Woont is the form for hij or zij; ik takes woon." }
+      "c2": { why: "Niet would make the sentence negative." }
+  "nl-4202":
+    native: "Do you live here?"
+    notes:
+      "n1": "A yes or no question starts with the verb. After jij the verb loses its -t: woon jij, but jij woont."
+    bases:
+      "Woon": "to live"
+      "jij": "you"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Woont is only used when jij comes before the verb." }
+      "c2": { why: "Waar is a question word and would start the question." }
+  "nl-4203":
+    native: "Where do you live?"
+    notes:
+      "n1": "The question word comes first and the verb second."
+    bases:
+      "Waar": "where"
+      "woon": "to live"
+      "jij": "you"
+    confusables:
+      "c1": { why: "Hier is an answer, not a question word." }
+      "c2": { why: "Woont is only used when jij comes before the verb." }
+  "nl-4204":
+    native: "He works today."
+    notes:
+      "n1": "Hij werkt: the subject first, the verb second, then the time word."
+    bases:
+      "Hij": "he"
+      "werkt": "to work"
+      "vandaag": "today"
+    confusables:
+      "c1": { why: "Werk is the ik form; hij takes werkt." }
+      "c2": { why: "Morgen means tomorrow, not today." }
+  "nl-4205":
+    native: "Today he works."
+    notes:
+      "n1": "Vandaag is first, so the verb is second and the subject comes after it."
+    bases:
+      "Vandaag": "today"
+      "werkt": "to work"
+      "hij": "he"
+    confusables:
+      "c1": { why: "Morgen means tomorrow." }
+      "c2": { why: "Werk is the ik form; hij takes werkt." }
+  "nl-4206":
+    native: "Does he work today?"
+    notes:
+      "n1": "The verb comes first in a yes or no question."
+    bases:
+      "Werkt": "to work"
+      "hij": "he"
+      "vandaag": "today"
+    confusables:
+      "c1": { why: "Waar would make it a where question." }
+      "c2": { why: "Niet would make the question negative." }
+  "nl-4207":
+    native: "When does he work?"
+    notes:
+      "n1": "Wanneer is first and the verb is second."
+    bases:
+      "Wanneer": "when"
+      "werkt": "to work"
+      "hij": "he"
+    confusables:
+      "c1": { why: "Waar means where, not when." }
+      "c2": { why: "Morgen is an answer, not a question word." }
+  "nl-4208":
+    native: "We eat at home."
+    notes:
+      "n1": "Wij eten: wij takes the infinitive form."
+    bases:
+      "Wij": "we"
+      "eten": "to eat"
+      "thuis": "at home"
+    confusables:
+      "c1": { why: "Eet goes with ik and hij." }
+      "c2": { why: "Hier would mean here, not at home." }
+  "nl-4209":
+    native: "At home we eat."
+    notes:
+      "n1": "Thuis comes first, so the verb is second and wij comes after it."
+    bases:
+      "Thuis": "at home"
+      "eten": "to eat"
+      "wij": "we"
+    confusables:
+      "c1": { why: "Eet goes with ik and hij, not wij." }
+      "c2": { why: "Hier would mean here." }
+  "nl-4210":
+    native: "Do you eat at home?"
+    notes:
+      "n1": "The verb comes first in a yes or no question; jullie is you, more than one person."
+    bases:
+      "Eten": "to eat"
+      "jullie": "you"
+      "thuis": "at home"
+    confusables:
+      "c1": { why: "Eet goes with ik and hij, not jullie." }
+      "c2": { why: "Hier would mean here." }
+  "nl-4211":
+    native: "Where do you eat?"
+    notes:
+      "n1": "The question word is first and the verb second."
+    bases:
+      "Waar": "where"
+      "eten": "to eat"
+      "jullie": "you"
+    confusables:
+      "c1": { why: "Thuis is an answer, not a question word." }
+      "c2": { why: "Wat means what, not where." }
+  "nl-4212":
+    native: "I know that he lives here."
+    notes:
+      "n1": "After dat the verb goes to the end: dat hij hier woont, not dat hij woont hier."
+    bases:
+      "Ik": "I"
+      "weet": "to know"
+      "dat": "that"
+      "hij": "he"
+      "hier": "here"
+      "woont": "to live"
+    confusables:
+      "c1": { why: "Woon is the ik form; hij takes woont." }
+      "c2": { why: "Waar is a question word and does not introduce this clause." }
+  "nl-4213":
+    native: "He says that we are waiting here."
+    notes:
+      "n1": "The verb of the dat clause is last: dat wij hier wachten."
+    bases:
+      "Hij": "he"
+      "zegt": "to say"
+      "dat": "that"
+      "wij": "we"
+      "hier": "here"
+      "wachten": "to wait"
+    confusables:
+      "c1": { why: "Wacht is the ik, jij and hij form; wij takes wachten." }
+      "c2": { why: "Niet would make the clause negative." }
+  "nl-4214":
+    native: "I think that she comes tomorrow."
+    notes:
+      "n1": "In the clause after dat the verb is last: dat zij morgen komt."
+    bases:
+      "Ik": "I"
+      "denk": "to think"
+      "dat": "that"
+      "zij": "she; they"
+      "morgen": "tomorrow"
+      "komt": "to come"
+    confusables:
+      "c1": { why: "Kom is the ik form; zij takes komt." }
+      "c2": { why: "Vandaag means today, not tomorrow." }
+  "nl-4215":
+    native: "I stay at home, because I am tired."
+    notes:
+      "n1": "After omdat the verb goes to the end: omdat ik moe ben. The main part before the comma keeps the verb second."
+    bases:
+      "Ik": "I"
+      "blijf": "to stay"
+      "thuis": "at home"
+      "omdat": "because"
+      "moe": "tired"
+      "ben": "to be"
+    confusables:
+      "c1": { why: "Bent goes with jij; ik takes ben." }
+      "c2": { why: "Maar is but; omdat gives the reason." }
+  "nl-4216":
+    native: "She is not coming, because she works."
+    notes:
+      "n1": "Omdat starts a clause with the verb last: omdat zij werkt."
+    bases:
+      "Zij": "she; they"
+      "komt": "to come"
+      "niet": "not"
+      "omdat": "because"
+      "werkt": "to work"
+    confusables:
+      "c1": { why: "Werk is the ik form; zij takes werkt." }
+      "c2": { why: "Maar means but, not because." }
+  "nl-4217":
+    native: "Why does he work today?"
+    notes:
+      "n1": "Waarom, why, is a question word, so the verb comes second."
+    bases:
+      "Waarom": "why"
+      "werkt": "to work"
+      "hij": "he"
+      "vandaag": "today"
+    confusables:
+      "c1": { why: "Waar means where, not why." }
+      "c2": { why: "Omdat is because, the start of an answer." }
+  "nl-4218":
+    native: "Tomorrow I work at home."
+    notes:
+      "n1": "Morgen comes first, so the verb is second and ik comes after it."
+    bases:
+      "Morgen": "tomorrow"
+      "werk": "to work"
+      "ik": "I"
+      "thuis": "at home"
+    confusables:
+      "c1": { why: "Werkt goes with hij and zij; ik takes werk." }
+      "c2": { why: "Vandaag means today." }

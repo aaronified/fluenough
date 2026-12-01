@@ -1,0 +1,242 @@
+schema: 1
+id: "nl-en-grammar-articles-gender-sentences"
+kind: "layer"
+core: "nl-grammar-articles-gender-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Articles and gender in sentences"
+license: "CC-BY-SA-4.0"
+description: "Nineteen short sentences with de, het, een, deze, die, dit and dat. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-4100":
+    native: "The house is big."
+    notes:
+      "n1": "Huis takes het: het huis. The words water and kind take het too."
+    bases:
+      "Het": "the; it"
+      "huis": "house"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "De goes with de-words such as vader; huis takes het." }
+      "c2": { why: "Dit means this: dit huis, this house." }
+  "nl-4101":
+    native: "The father is here."
+    notes:
+      "n1": "Vader takes de: de vader."
+    bases:
+      "De": "the"
+      "vader": "father"
+      "is": "to be"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Het is for het-words; vader takes de." }
+      "c2": { why: "Een means a; this sentence is about the father." }
+  "nl-4102":
+    native: "The child is small."
+    notes:
+      "n1": "Kind is a het-word: het kind. Its plural is kinderen."
+    bases:
+      "Het": "the; it"
+      "kind": "child"
+      "is": "to be"
+      "klein": "small"
+    confusables:
+      "c1": { why: "De would go with a de-word; kind takes het." }
+      "c2": { why: "Dit kind would mean this child." }
+  "nl-4103":
+    native: "The dog is big."
+    notes:
+      "n1": "Hond takes de: de hond. The plural is honden."
+    bases:
+      "De": "the"
+      "hond": "dog"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "Het is for het-words; hond takes de." }
+      "c2": { why: "Een hond would be a dog, not the dog." }
+  "nl-4104":
+    native: "I have a sister."
+    notes:
+      "n1": "Een means a or an with every noun, de-word or het-word: een zus, een huis."
+    bases:
+      "Ik": "I"
+      "heb": "to have"
+      "een": "a; an"
+      "zus": "sister"
+    confusables:
+      "c1": { why: "De means the; the sentence says a sister." }
+      "c2": { why: "Twee would mean two, and the noun would be plural." }
+  "nl-4105":
+    native: "He has a brother."
+    notes:
+      "n1": "Een does not change with the gender of the noun. Heeft is the hij form of hebben."
+    bases:
+      "Hij": "he"
+      "heeft": "to have"
+      "een": "a; an"
+      "broer": "brother"
+    confusables:
+      "c1": { why: "De would say the brother." }
+      "c2": { why: "Twee would mean two brothers, with a plural noun." }
+  "nl-4106":
+    native: "She has two sisters."
+    notes:
+      "n1": "Zus makes the plural zussen: the s is doubled and -en is added."
+    bases:
+      "Zij": "she; they"
+      "heeft": "to have"
+      "twee": "two"
+      "zussen": "sister"
+    confusables:
+      "c1": { why: "Een goes with one sister; twee takes a plural noun." }
+      "c2": { why: "De would say the sisters." }
+  "nl-4107":
+    native: "We have two dogs."
+    notes:
+      "n1": "Hond makes the plural honden. The plural ends in -en for most nouns and -s for others."
+    bases:
+      "Wij": "we"
+      "hebben": "to have"
+      "twee": "two"
+      "honden": "dog"
+    confusables:
+      "c1": { why: "Een goes with one dog." }
+      "c2": { why: "De honden means the dogs, which the sentence does not say." }
+  "nl-4108":
+    native: "The mothers and the fathers are here."
+    notes:
+      "n1": "De is the same for the plural, whatever the noun's gender: de moeders, de vaders. The plural of het kind is de kinderen."
+    bases:
+      "De": "the"
+      "moeders": "mother"
+      "en": "and"
+      "vaders": "father"
+      "zijn": "to be"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Het is only for singular het-words." }
+      "c2": { why: "Dit goes with a singular het-word; this sentence is plural." }
+  "nl-4109":
+    native: "This is a girl."
+    notes:
+      "n1": "Meisje ends in -je, a diminutive ending, and diminutives are het-words: het meisje."
+    bases:
+      "Dit": "this"
+      "is": "to be"
+      "een": "a; an"
+      "meisje": "girl"
+    confusables:
+      "c1": { why: "De would go with a de-word; meisje takes het." }
+      "c2": { why: "Deze goes with de-words; meisje is a het-word." }
+  "nl-4110":
+    native: "This is a boy."
+    notes:
+      "n1": "Dit is, dat is point at a thing or a person and do not change with gender. A jongen is a de-word: de jongen."
+    bases:
+      "Dit": "this"
+      "is": "to be"
+      "een": "a; an"
+      "jongen": "boy"
+    confusables:
+      "c1": { why: "Dat is een jongen says that is a boy, pointing at what is further away." }
+      "c2": { why: "De jongen means the boy, with no this is." }
+  "nl-4111":
+    native: "This man is my father."
+    notes:
+      "n1": "Deze goes with de-words, as in deze man, and dit goes with het-words, as in dit huis."
+    bases:
+      "Deze": "this"
+      "man": "man"
+      "is": "to be"
+      "mijn": "my"
+      "vader": "father"
+    confusables:
+      "c1": { why: "Dit goes with het-words, but man is a de-word." }
+      "c2": { why: "Die means that: die man, that man." }
+  "nl-4112":
+    native: "This house is big."
+    notes:
+      "n1": "Huis is a het-word, so this house is dit huis, and that house is dat huis."
+    bases:
+      "Dit": "this"
+      "huis": "house"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "Deze goes with de-words; huis takes dit." }
+      "c2": { why: "Dat huis means that house." }
+  "nl-4113":
+    native: "That woman is my mother."
+    notes:
+      "n1": "Die goes with de-words and plurals, as in die vrouw; dat goes with het-words, as in dat kind."
+    bases:
+      "Die": "that"
+      "vrouw": "woman"
+      "is": "to be"
+      "mijn": "my"
+      "moeder": "mother"
+    confusables:
+      "c1": { why: "Dat goes with het-words; vrouw takes die." }
+      "c2": { why: "Deze means this: deze vrouw." }
+  "nl-4114":
+    native: "That girl is small."
+    notes:
+      "n1": "Meisje is a het-word, so it takes dat and not die: dat meisje."
+    bases:
+      "Dat": "that"
+      "meisje": "girl"
+      "is": "to be"
+      "klein": "small"
+    confusables:
+      "c1": { why: "Die goes with de-words; meisje is a het-word." }
+      "c2": { why: "Dit meisje would mean this girl." }
+  "nl-4115":
+    native: "The family is big."
+    notes:
+      "n1": "Gezin, the immediate family, takes het; familie, relatives, takes de."
+    bases:
+      "Het": "the; it"
+      "gezin": "immediate family"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "De would go with a de-word; gezin takes het." }
+      "c2": { why: "Een gezin would be a family, not the family." }
+  "nl-4116":
+    native: "My family is big."
+    notes:
+      "n1": "Familie takes de: de familie. The word mijn does not change: mijn vader, mijn huis, mijn familie."
+    bases:
+      "Mijn": "my"
+      "familie": "relatives"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "De familie would be the family, with no mijn." }
+      "c2": { why: "Een familie would be a family." }
+  "nl-4117":
+    native: "Our house is big."
+    notes:
+      "n1": "Ons is our before a het-word in the singular: ons huis. Before a de-word it is onze: onze vader."
+    bases:
+      "Ons": "our"
+      "huis": "house"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "Mijn means my, not our." }
+      "c2": { why: "Onze is our before de-words and plurals; huis takes ons." }
+  "nl-4118":
+    native: "My son has a dog."
+    notes:
+      "n1": "Zoon takes de and makes its plural zoons or zonen."
+    bases:
+      "Mijn": "my"
+      "zoon": "son"
+      "heeft": "to have"
+      "een": "a; an"
+      "hond": "dog"
+    confusables:
+      "c1": { why: "Het would go with a het-word." }
+      "c2": { why: "Twee would mean two dogs, with a plural noun." }

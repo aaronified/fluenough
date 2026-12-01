@@ -1,0 +1,90 @@
+schema: 1
+id: "nl-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "e and ee"
+      key: "e-ee"
+      forms:
+        "first": "wel"
+        "second": "weet"
+      ipas:
+        "first": "ʋɛl"
+        "second": "ʋeːt"
+    - lemma: "a and aa"
+      key: "a-aa"
+      forms:
+        "first": "dat"
+        "second": "daar"
+      ipas:
+        "first": "dɑt"
+        "second": "daːr"
+    - lemma: "o and oo"
+      key: "o-oo"
+      forms:
+        "first": "tot"
+        "second": "groot"
+      ipas:
+        "first": "tɔt"
+        "second": "ɣroːt"
+    - lemma: "i and ie"
+      key: "i-ie"
+      forms:
+        "first": "kind"
+        "second": "vier"
+      ipas:
+        "first": "kɪnt"
+        "second": "vir"
+    - lemma: "ij and ei"
+      key: "ij-ei"
+      forms:
+        "first": "wij"
+        "second": "klein"
+      ipas:
+        "first": "ʋɛi"
+        "second": "klɛin"
+    - lemma: "ui and ij"
+      key: "ui-ij"
+      forms:
+        "first": "huis"
+        "second": "mijn"
+      ipas:
+        "first": "ɦœys"
+        "second": "mɛin"
+    - lemma: "u and oe"
+      key: "u-oe"
+      forms:
+        "first": "u"
+        "second": "goed"
+      ipas:
+        "first": "y"
+        "second": "ɣut"
+    - lemma: "g and ch"
+      key: "g-ch"
+      forms:
+        "first": "goed"
+        "second": "acht"
+      ipas:
+        "first": "ɣut"
+        "second": "ɑxt"
+    - lemma: "w and v"
+      key: "w-v"
+      forms:
+        "first": "wij"
+        "second": "vier"
+      ipas:
+        "first": "ʋɛi"
+        "second": "vir"
+    - lemma: "d in the middle and d at the end"
+      key: "final-d"
+      forms:
+        "first": "honden"
+        "second": "hond"
+      ipas:
+        "first": "ˈɦɔndən"
+        "second": "ɦɔnt"

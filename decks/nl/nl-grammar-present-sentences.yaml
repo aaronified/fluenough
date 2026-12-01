@@ -1,0 +1,176 @@
+schema: 1
+id: "nl-grammar-present-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "nl-4400"
+    target: "Zij woont hier."
+    ipa: "zɛi ʋoːnt ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "woont", base: "wonen" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "woon", kind: "word" }, { id: "c2", word: "wonen", kind: "word" }]
+  - id: "nl-4401"
+    target: "Jij woont hier."
+    ipa: "jɛi ʋoːnt ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jij", base: "jij" }, { word: "woont", base: "wonen" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "woon", kind: "word" }, { id: "c2", word: "wonen", kind: "word" }]
+  - id: "nl-4402"
+    target: "Werk jij hier?"
+    ipa: "ʋɛrk jɛi ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Werk", base: "werken" }, { word: "jij", base: "jij" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "werkt", kind: "word" }, { id: "c2", word: "werken", kind: "word" }]
+  - id: "nl-4403"
+    target: "Hij werkt nu."
+    ipa: "ɦɛi ʋɛrkt ny"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "werkt", base: "werken" }, { word: "nu", base: "nu" }]
+    confusables: [{ id: "c1", word: "werk", kind: "word" }, { id: "c2", word: "werken", kind: "word" }]
+  - id: "nl-4404"
+    target: "Wij werken thuis."
+    ipa: "ʋɛi ˈʋɛrkən tœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "werken", base: "werken" }, { word: "thuis", base: "thuis" }]
+    confusables: [{ id: "c1", word: "werkt", kind: "word" }, { id: "c2", word: "werk", kind: "word" }]
+  - id: "nl-4405"
+    target: "Waar werk jij?"
+    ipa: "ʋaːr ʋɛrk jɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Waar", base: "waar" }, { word: "werk", base: "werken" }, { word: "jij", base: "jij" }]
+    confusables: [{ id: "c1", word: "werkt", kind: "word" }, { id: "c2", word: "werken", kind: "word" }]
+  - id: "nl-4406"
+    target: "Ik wacht hier."
+    ipa: "ɪk ʋɑxt ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "wacht", base: "wachten" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "wachten", kind: "word" }, { id: "c2", word: "zit", kind: "word" }]
+  - id: "nl-4407"
+    target: "Jij wacht hier."
+    ipa: "jɛi ʋɑxt ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jij", base: "jij" }, { word: "wacht", base: "wachten" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "wachten", kind: "word" }, { id: "c2", word: "zit", kind: "word" }]
+  - id: "nl-4408"
+    target: "Hij zit hier."
+    ipa: "ɦɛi zɪt ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "zit", base: "zitten" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "zitten", kind: "word" }, { id: "c2", word: "wacht", kind: "word" }]
+  - id: "nl-4409"
+    target: "Ik lees nu."
+    ipa: "ɪk leːs ny"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "lees", base: "lezen" }, { word: "nu", base: "nu" }]
+    confusables: [{ id: "c1", word: "lezen", kind: "word" }, { id: "c2", word: "leest", kind: "word" }]
+  - id: "nl-4410"
+    target: "Ik maak het."
+    ipa: "ɪk maːk ɦɛt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "maak", base: "maken" }, { word: "het", base: "het" }]
+    confusables: [{ id: "c1", word: "maken", kind: "word" }, { id: "c2", word: "maakt", kind: "word" }]
+  - id: "nl-4411"
+    target: "Ik luister naar hem."
+    ipa: "ɪk ˈlœystər naːr ɦɛm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "luister", base: "luisteren" }, { word: "naar", base: "naar" }, { word: "hem", base: "hem" }]
+    confusables: [{ id: "c1", word: "luistert", kind: "word" }, { id: "c2", word: "luisteren", kind: "word" }]
+  - id: "nl-4412"
+    target: "Hij denkt dat ik hier woon."
+    ipa: "ɦɛi dɛŋkt dɑt ɪk ɦir ʋoːn"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "denkt", base: "denken" }, { word: "dat", base: "dat" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }, { word: "woon", base: "wonen" }]
+    confusables: [{ id: "c1", word: "denk", kind: "word" }, { id: "c2", word: "denken", kind: "word" }]
+  - id: "nl-4413"
+    target: "Wij kijken naar het kind."
+    ipa: "ʋɛi ˈkɛikən naːr ɦɛt kɪnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "kijken", base: "kijken" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "kind", base: "kind" }]
+    confusables: [{ id: "c1", word: "kijkt", kind: "word" }, { id: "c2", word: "kijk", kind: "word" }]
+  - id: "nl-4414"
+    target: "Ik ga naar huis."
+    ipa: "ɪk ɣaː naːr ɦœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "huis", base: "huis" }]
+    confusables: [{ id: "c1", word: "gaat", kind: "word" }, { id: "c2", word: "gaan", kind: "word" }]
+  - id: "nl-4415"
+    target: "Ga jij naar huis?"
+    ipa: "ɣaː jɛi naːr ɦœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ga", base: "gaan" }, { word: "jij", base: "jij" }, { word: "naar", base: "naar" }, { word: "huis", base: "huis" }]
+    confusables: [{ id: "c1", word: "gaat", kind: "word" }, { id: "c2", word: "gaan", kind: "word" }]
+  - id: "nl-4416"
+    target: "Wat doe jij?"
+    ipa: "ʋɑt du jɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wat", base: "wat" }, { word: "doe", base: "doen" }, { word: "jij", base: "jij" }]
+    confusables: [{ id: "c1", word: "doet", kind: "word" }, { id: "c2", word: "doen", kind: "word" }]
+  - id: "nl-4417"
+    target: "Zij komt morgen."
+    ipa: "zɛi kɔmt ˈmɔrɣən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "komt", base: "komen" }, { word: "morgen", base: "morgen" }]
+    confusables: [{ id: "c1", word: "kom", kind: "word" }, { id: "c2", word: "komen", kind: "word" }]
+  - id: "nl-4418"
+    target: "Ik kan hier wachten."
+    ipa: "ɪk kɑn ɦir ˈʋɑxtən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "kan", base: "kunnen" }, { word: "hier", base: "hier" }, { word: "wachten", base: "wachten" }]
+    confusables: [{ id: "c1", word: "kunt", kind: "word" }, { id: "c2", word: "kunnen", kind: "word" }]
+  - id: "nl-4419"
+    target: "Wat wil jij?"
+    ipa: "ʋɑt ʋɪl jɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wat", base: "wat" }, { word: "wil", base: "willen" }, { word: "jij", base: "jij" }]
+    confusables: [{ id: "c1", word: "wilt", kind: "word" }, { id: "c2", word: "willen", kind: "word" }]
+  - id: "nl-4420"
+    target: "Wij willen water."
+    ipa: "ʋɛi ˈʋɪlən ˈʋaːtər"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "willen", base: "willen" }, { word: "water", base: "water" }]
+    confusables: [{ id: "c1", word: "wil", kind: "word" }, { id: "c2", word: "wilt", kind: "word" }]

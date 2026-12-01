@@ -1,0 +1,23 @@
+schema: 1
+id: "nl-en-grammar-be-and-have"
+kind: "layer"
+core: "nl-grammar-be-and-have"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be and to have"
+license: "CC-BY-SA-4.0"
+description: "The present tense of zijn and hebben for seven persons, the two verbs for what someone is and what someone has. Not yet checked by a Dutch speaker: please report any mistake."
+pattern:
+  name: "The present of zijn and hebben"
+  slot_name: "person"
+  slots:
+    "ik": "I (ik)"
+    "jij": "you, one person you know (jij)"
+    "u": "you, formal (u)"
+    "hij-zij-het": "he, she, it (hij, zij, het)"
+    "wij": "we (wij)"
+    "jullie": "you, more than one person (jullie)"
+    "zij": "they (zij)"
+  entries:
+    "zijn": "to be"
+    "hebben": "to have"
+  notes: "Zijn, to be, and hebben, to have, are the two most used verbs, and both are irregular. Zijn: ik ben, jij bent, u bent, hij is, wij zijn, jullie zijn, zij zijn. Hebben: ik heb, jij hebt, u hebt or u heeft, hij heeft, wij hebben, jullie hebben, zij hebben. After jij at the start of a question hebben has no -t: heb jij een zus? but jij hebt een zus. Zijn says what someone or something is (ik ben student, het huis is groot, wij zijn hier) and hebben says what someone has (ik heb een zus). There is or there are is er is before a singular and er zijn before a plural: er is een hond in het huis, er zijn twee kinderen. Both verbs also help to make the perfect tense, which comes later: hebben goes with most verbs (ik heb gewerkt) and zijn with verbs of movement and change (ik ben gegaan). That use is only noted here. Sources: en.wiktionary entries for zijn and hebben, with their conjugation tables."
