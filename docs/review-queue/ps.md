@@ -131,3 +131,14 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-3513 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3515 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3516 | home | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2801 | groceries | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-2802 | groceries | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3400 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3401 | things | word | the entry head line says masculine and the declension is masculine; an older copy of the entry said feminine | PS-130 | 2026-12-01 |
+| ps-3402 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3407 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3409 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3413 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3414 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3415 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
+| ps-3416 | things | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
