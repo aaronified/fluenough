@@ -1,0 +1,265 @@
+# Unit 8 of the Persian A1 path (the letter forms): the joined shapes of each letter. 25 letters join on both sides (start, middle and end shape, shown with the tatweel line that marks the join); the seven letters ا د ذ ر ز ژ و do not join to the next letter and have an alone and an end shape. Sources read: en.wikipedia.org 'Persian alphabet'. The ipa of every card comes from tools/transcribe.py (the fa engine, read from the reading).
+schema: 1
+id: "fa-script-letter-forms"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "fa-0340"
+    target: "ـا"
+    reading: "â"
+    ipa: "ɒː"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0341"
+    target: "بـ ـبـ ـب"
+    reading: "ba"
+    ipa: "bæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0342"
+    target: "پـ ـپـ ـپ"
+    reading: "pa"
+    ipa: "pæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0343"
+    target: "تـ ـتـ ـت"
+    reading: "ta"
+    ipa: "tæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0344"
+    target: "ثـ ـثـ ـث"
+    reading: "sa"
+    ipa: "sæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0345"
+    target: "جـ ـجـ ـج"
+    reading: "ja"
+    ipa: "dʒæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0346"
+    target: "چـ ـچـ ـچ"
+    reading: "ča"
+    ipa: "tʃæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0347"
+    target: "حـ ـحـ ـح"
+    reading: "ha"
+    ipa: "hæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0348"
+    target: "خـ ـخـ ـخ"
+    reading: "xa"
+    ipa: "xæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0349"
+    target: "ـد"
+    reading: "da"
+    ipa: "dæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0350"
+    target: "ـذ"
+    reading: "za"
+    ipa: "zæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0351"
+    target: "ـر"
+    reading: "ra"
+    ipa: "ɾæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0352"
+    target: "ـز"
+    reading: "za"
+    ipa: "zæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0353"
+    target: "ـژ"
+    reading: "ža"
+    ipa: "ʒæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0354"
+    target: "سـ ـسـ ـس"
+    reading: "sa"
+    ipa: "sæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0355"
+    target: "شـ ـشـ ـش"
+    reading: "ša"
+    ipa: "ʃæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0356"
+    target: "صـ ـصـ ـص"
+    reading: "sa"
+    ipa: "sæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0357"
+    target: "ضـ ـضـ ـض"
+    reading: "za"
+    ipa: "zæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0358"
+    target: "طـ ـطـ ـط"
+    reading: "ta"
+    ipa: "tæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0359"
+    target: "ظـ ـظـ ـظ"
+    reading: "za"
+    ipa: "zæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0360"
+    target: "عـ ـعـ ـع"
+    reading: "a'"
+    ipa: "æʔ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0361"
+    target: "غـ ـغـ ـغ"
+    reading: "qa"
+    ipa: "ɢæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0362"
+    target: "فـ ـفـ ـف"
+    reading: "fa"
+    ipa: "fæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0363"
+    target: "قـ ـقـ ـق"
+    reading: "qa"
+    ipa: "ɢæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0364"
+    target: "کـ ـکـ ـک"
+    reading: "ka"
+    ipa: "kæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0365"
+    target: "گـ ـگـ ـگ"
+    reading: "ga"
+    ipa: "ɡæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0366"
+    target: "لـ ـلـ ـل"
+    reading: "la"
+    ipa: "læ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0367"
+    target: "مـ ـمـ ـم"
+    reading: "ma"
+    ipa: "mæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0368"
+    target: "نـ ـنـ ـن"
+    reading: "na"
+    ipa: "næ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0369"
+    target: "ـو"
+    reading: "va"
+    ipa: "væ"
+    pos: "letter"
+    tags: ["letter-form", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0370"
+    target: "هـ ـهـ ـه"
+    reading: "ha"
+    ipa: "hæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
+  - id: "fa-0371"
+    target: "یـ ـیـ ـی"
+    reading: "ya"
+    ipa: "jæ"
+    pos: "letter"
+    tags: ["letter-form", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Persian_alphabet" }
