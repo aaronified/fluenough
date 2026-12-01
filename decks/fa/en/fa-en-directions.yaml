@@ -5,7 +5,7 @@ core: "fa-directions"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Streets and directions"
 license: "CC-BY-SA-4.0"
-description: "13 words for streets, roads and addresses. The words left (straight, on foot, left and right) have no safe frame in this unit and are queued. Not yet checked by a Persian speaker: please report any mistake."
+description: "19 words for streets, roads, addresses, left and right, and the four points of the compass. The words left (straight, on foot) have no safe frame in this unit and are queued. Not yet checked by a Persian speaker: please report any mistake."
 tags: ["beginner", "unreviewed"]
 cards:
   "fa-2490":
@@ -173,5 +173,83 @@ cards:
           "است": "is"
       "محله خوب است.":
         native: "The neighbourhood is good."
+        bases:
+          "است": "is"
+  "fa-2503":
+    native: "left"
+    notes:
+      "n1": "The side opposite راست (râst), right, as in the left hand or the left side."
+    examples:
+      "چپ اینجا است.":
+        native: "The left is here."
+        bases:
+          "است": "is"
+      "چپ آنجا است.":
+        native: "The left is there."
+        bases:
+          "است": "is"
+  "fa-2504":
+    native: "right (the side opposite left)"
+    notes:
+      "n1": "The side opposite چپ (čap), left. The same word also means straight and true; those senses are not taught in this unit."
+    examples:
+      "راست اینجا است.":
+        native: "The right is here."
+        bases:
+          "است": "is"
+      "راست آنجا است.":
+        native: "The right is there."
+        bases:
+          "است": "is"
+  "fa-2505":
+    native: "north"
+    notes:
+      "n1": "One of the four points of the compass, opposite جنوب (janub), south."
+    examples:
+      "شمال اینجا است.":
+        native: "The north is here."
+        bases:
+          "است": "is"
+      "شمال کجا است؟":
+        native: "Where is the north?"
+        bases:
+          "است": "is"
+  "fa-2506":
+    native: "south"
+    notes:
+      "n1": "One of the four points of the compass, opposite شمال (šamâl), north."
+    examples:
+      "جنوب اینجا است.":
+        native: "The south is here."
+        bases:
+          "است": "is"
+      "جنوب آنجا است.":
+        native: "The south is there."
+        bases:
+          "است": "is"
+  "fa-2507":
+    native: "east"
+    notes:
+      "n1": "One of the four points of the compass, opposite غرب (qarb), west."
+    examples:
+      "شرق اینجا است.":
+        native: "The east is here."
+        bases:
+          "است": "is"
+      "شرق کجا است؟":
+        native: "Where is the east?"
+        bases:
+          "است": "is"
+  "fa-2508":
+    native: "west"
+    notes:
+      "n1": "One of the four points of the compass, opposite شرق (šarq), east. The first letter غ (qeyn) is said like ق (qâf), so the word starts with the same rasp as قلم (qalam), pen."
+    examples:
+      "غرب آنجا است.":
+        native: "The west is there."
+        bases:
+          "است": "is"
+      "غرب کجا است؟":
+        native: "Where is the west?"
         bases:
           "است": "is"
