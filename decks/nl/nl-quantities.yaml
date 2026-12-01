@@ -1,0 +1,405 @@
+schema: 1
+id: "nl-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2000"
+    target: "beetje"
+    ipa: "ˈbeːcə"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "beetjes" }]
+    examples:
+      - { target: "Ik heb een beetje water.", ipa: "ɪk ɦɛp ən ˈbeːcə ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "beetje", base: "beetje" }, { word: "water", base: "water" }] }
+      - { target: "Het is een beetje groot.", ipa: "ɦɛt ɪs ən ˈbeːcə ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "beetje", base: "beetje" }, { word: "groot", base: "groot" }] }
+  - id: "nl-2001"
+    target: "paar"
+    ipa: "paːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "paren" }]
+    examples:
+      - { target: "Ik heb een paar euro.", ipa: "ɪk ɦɛp ən paːr ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "paar", base: "paar" }, { word: "euro", base: "euro" }] }
+      - { target: "Een paar is twee.", ipa: "ən paːr ɪs tʋeː", bases: [{ word: "Een", base: "een" }, { word: "paar", base: "paar" }, { word: "is", base: "zijn" }, { word: "twee", base: "twee" }] }
+  - id: "nl-2002"
+    target: "half"
+    ipa: "ɦɑlf"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is half tien.", ipa: "ɦɛt ɪs ɦɑlf tin", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "half", base: "half" }, { word: "tien", base: "tien" }] }
+      - { target: "Het water is half.", ipa: "ɦɛt ˈʋaːtər ɪs ɦɑlf", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "half", base: "half" }] }
+  - id: "nl-2003"
+    target: "helft"
+    ipa: "ɦɛlft"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "helften" }]
+    examples:
+      - { target: "Mijn helft is klein.", ipa: "mɛin ɦɛlft ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "helft", base: "helft" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Mijn helft is groot.", ipa: "mɛin ɦɛlft ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "helft", base: "helft" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-2004"
+    target: "dubbel"
+    ipa: "ˈdʏbəl"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het huis is dubbel groot.", ipa: "ɦɛt ɦœys ɪs ˈdʏbəl ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "dubbel", base: "dubbel" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik heb dubbel water.", ipa: "ɪk ɦɛp ˈdʏbəl ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "dubbel", base: "dubbel" }, { word: "water", base: "water" }] }
+  - id: "nl-2005"
+    target: "gram"
+    ipa: "ɣrɑm"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "grammen" }]
+    examples:
+      - { target: "Dat is tien gram.", ipa: "dɑt ɪs tin ɣrɑm", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "gram", base: "gram" }] }
+      - { target: "Het gewicht is tien gram.", ipa: "ɦɛt ɣəˈʋɪxt ɪs tin ɣrɑm", bases: [{ word: "Het", base: "het" }, { word: "gewicht", base: "gewicht" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "gram", base: "gram" }] }
+  - id: "nl-2006"
+    target: "kilo"
+    ipa: "ˈkiloː"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kilo's" }]
+    examples:
+      - { target: "Dat is tien kilo.", ipa: "dɑt ɪs tin ˈkiloː", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "kilo", base: "kilo" }] }
+      - { target: "Het gewicht is een kilo.", ipa: "ɦɛt ɣəˈʋɪxt ɪs ən ˈkiloː", bases: [{ word: "Het", base: "het" }, { word: "gewicht", base: "gewicht" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "kilo", base: "kilo" }] }
+  - id: "nl-2007"
+    target: "liter"
+    ipa: "ˈlitər"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "liters" }]
+    examples:
+      - { target: "Ik heb een liter water.", ipa: "ɪk ɦɛp ən ˈlitər ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "liter", base: "liter" }, { word: "water", base: "water" }] }
+      - { target: "Dat kost twee euro per liter.", ipa: "dɑt kɔst tʋeː ˈøːroː pɛr ˈlitər", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }, { word: "per", base: "per" }, { word: "liter", base: "liter" }] }
+  - id: "nl-2008"
+    target: "stuk"
+    ipa: "stʏk"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stukken" }]
+    examples:
+      - { target: "Dat kost tien euro per stuk.", ipa: "dɑt kɔst tin ˈøːroː pɛr stʏk", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }, { word: "per", base: "per" }, { word: "stuk", base: "stuk" }] }
+      - { target: "Ik heb een stuk.", ipa: "ɪk ɦɛp ən stʏk", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "stuk", base: "stuk" }] }
+  - id: "nl-2009"
+    target: "groep"
+    ipa: "ɣrup"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "groepen" }]
+    examples:
+      - { target: "Mijn groep is klein.", ipa: "mɛin ɣrup ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "groep", base: "groep" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Dat is een groep.", ipa: "dɑt ɪs ən ɣrup", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "groep", base: "groep" }] }
+  - id: "nl-2010"
+    target: "hoop"
+    ipa: "ɦoːp"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dat is een hoop water.", ipa: "dɑt ɪs ən ɦoːp ˈʋaːtər", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "hoop", base: "hoop" }, { word: "water", base: "water" }] }
+      - { target: "Ik heb een hoop euro.", ipa: "ɪk ɦɛp ən ɦoːp ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "hoop", base: "hoop" }, { word: "euro", base: "euro" }] }
+  - id: "nl-2011"
+    target: "totaal"
+    ipa: "ˈtoːtaːl"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "totalen" }]
+    examples:
+      - { target: "Het totaal is tien euro.", ipa: "ɦɛt ˈtoːtaːl ɪs tin ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "totaal", base: "totaal" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Het totaal is groot.", ipa: "ɦɛt ˈtoːtaːl ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "totaal", base: "totaal" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+  - id: "nl-2012"
+    target: "extra"
+    ipa: "ˈɛkstraː"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "extra's" }]
+    examples:
+      - { target: "Ik heb een extra.", ipa: "ɪk ɦɛp ən ˈɛkstraː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "extra", base: "extra" }] }
+      - { target: "Het water is extra goed.", ipa: "ɦɛt ˈʋaːtər ɪs ˈɛkstraː ɣut", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "extra", base: "extra" }, { word: "goed", base: "goed" }] }
+  - id: "nl-2013"
+    target: "deel"
+    ipa: "deːl"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "delen" }]
+    examples:
+      - { target: "Het deel is groot.", ipa: "ɦɛt deːl ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "deel", base: "deel" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik heb een deel.", ipa: "ɪk ɦɛp ən deːl", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "deel", base: "deel" }] }
+  - id: "nl-2014"
+    target: "rest"
+    ipa: "rɛst"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "resten" }]
+    examples:
+      - { target: "Mijn rest is klein.", ipa: "mɛin rɛst ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "rest", base: "rest" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet een rest.", ipa: "ɪk eːt ən rɛst", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "rest", base: "rest" }] }
+  - id: "nl-2015"
+    target: "aantal"
+    ipa: "ˈaːntɑl"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aantallen" }]
+    examples:
+      - { target: "Het aantal is groot.", ipa: "ɦɛt ˈaːntɑl ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "aantal", base: "aantal" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Een aantal zijn hier.", ipa: "ən ˈaːntɑl zɛin ɦir", bases: [{ word: "Een", base: "een" }, { word: "aantal", base: "aantal" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-2016"
+    target: "meter"
+    ipa: "ˈmeːtər"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "meters" }]
+    examples:
+      - { target: "Dat is tien meter.", ipa: "dɑt ɪs tin ˈmeːtər", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "meter", base: "meter" }] }
+      - { target: "Het huis is een meter groot.", ipa: "ɦɛt ɦœys ɪs ən ˈmeːtər ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "meter", base: "meter" }, { word: "groot", base: "groot" }] }
+  - id: "nl-2017"
+    target: "geen"
+    ipa: "ɣeːn"
+    pos: "other"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb geen water.", ipa: "ɪk ɦɛp ɣeːn ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "water", base: "water" }] }
+      - { target: "Ik heb geen huis.", ipa: "ɪk ɦɛp ɣeːn ɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "huis", base: "huis" }] }
+  - id: "nl-2018"
+    target: "zoveel"
+    ipa: "ˈzoːveːl"
+    pos: "pronoun"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb zoveel water.", ipa: "ɪk ɦɛp ˈzoːveːl ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "zoveel", base: "zoveel" }, { word: "water", base: "water" }] }
+      - { target: "Zoveel is het niet.", ipa: "ˈzoːveːl ɪs ɦɛt nit", bases: [{ word: "Zoveel", base: "zoveel" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "niet", base: "niet" }] }
+  - id: "nl-2019"
+    target: "gemiddeld"
+    ipa: "ɣəˈmɪdəlt"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kost gemiddeld tien euro.", ipa: "ɦɛt kɔst ɣəˈmɪdəlt tin ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "kost", base: "kosten" }, { word: "gemiddeld", base: "gemiddeld" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Het is gemiddeld groot.", ipa: "ɦɛt ɪs ɣəˈmɪdəlt ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "gemiddeld", base: "gemiddeld" }, { word: "groot", base: "groot" }] }
+  - id: "nl-2020"
+    target: "volledig"
+    ipa: "ˈvɔlədəx"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het huis is volledig klein.", ipa: "ɦɛt ɦœys ɪs ˈvɔlədəx klɛin", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "volledig", base: "volledig" }, { word: "klein", base: "klein" }] }
+      - { target: "Het water is volledig goed.", ipa: "ɦɛt ˈʋaːtər ɪs ˈvɔlədəx ɣut", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "volledig", base: "volledig" }, { word: "goed", base: "goed" }] }
+  - id: "nl-2021"
+    target: "maximaal"
+    ipa: "ˈmɑksimaːl"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kost maximaal tien euro.", ipa: "ɦɛt kɔst ˈmɑksimaːl tin ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "kost", base: "kosten" }, { word: "maximaal", base: "maximaal" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Ik heb maximaal twee euro.", ipa: "ɪk ɦɛp ˈmɑksimaːl tʋeː ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "maximaal", base: "maximaal" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }] }
+  - id: "nl-2022"
+    target: "minimaal"
+    ipa: "ˈminimaːl"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kost minimaal tien euro.", ipa: "ɦɛt kɔst ˈminimaːl tin ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "kost", base: "kosten" }, { word: "minimaal", base: "minimaal" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Ik heb minimaal twee euro.", ipa: "ɪk ɦɛp ˈminimaːl tʋeː ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "minimaal", base: "minimaal" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }] }
+  - id: "nl-2023"
+    target: "enkele"
+    ipa: "ˈɛŋkələ"
+    pos: "pronoun"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Enkele zijn hier.", ipa: "ˈɛŋkələ zɛin ɦir", bases: [{ word: "Enkele", base: "enkele" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Ik heb enkele euro.", ipa: "ɪk ɦɛp ˈɛŋkələ ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "enkele", base: "enkele" }, { word: "euro", base: "euro" }] }
+  - id: "nl-2024"
+    target: "kwart"
+    ipa: "kʋɑrt"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kwarten" }]
+    examples:
+      - { target: "Het is kwart tien.", ipa: "ɦɛt ɪs kʋɑrt tin", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "kwart", base: "kwart" }, { word: "tien", base: "tien" }] }
+      - { target: "Ik heb een kwart water.", ipa: "ɪk ɦɛp ən kʋɑrt ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "kwart", base: "kwart" }, { word: "water", base: "water" }] }
+  - id: "nl-2025"
+    target: "gewicht"
+    ipa: "ɣəˈʋɪxt"
+    pos: "noun"
+    gender: "n"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gewichten" }]
+    examples:
+      - { target: "Het gewicht is groot.", ipa: "ɦɛt ɣəˈʋɪxt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "gewicht", base: "gewicht" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het gewicht is tien kilo.", ipa: "ɦɛt ɣəˈʋɪxt ɪs tin ˈkiloː", bases: [{ word: "Het", base: "het" }, { word: "gewicht", base: "gewicht" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "kilo", base: "kilo" }] }
+  - id: "nl-2026"
+    target: "lengte"
+    ipa: "ˈlɛŋtə"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lengten" }]
+    examples:
+      - { target: "Mijn lengte is groot.", ipa: "mɛin ˈlɛŋtə ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "lengte", base: "lengte" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Wat is je lengte?", ipa: "ʋɑt ɪs jə ˈlɛŋtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "lengte", base: "lengte" }] }
+  - id: "nl-2027"
+    target: "hoeveelheid"
+    ipa: "ˈɦuveːlɦɛit"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoeveelheden" }]
+    examples:
+      - { target: "Ik heb een hoeveelheid water.", ipa: "ɪk ɦɛp ən ˈɦuveːlɦɛit ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "hoeveelheid", base: "hoeveelheid" }, { word: "water", base: "water" }] }
+      - { target: "Een hoeveelheid is klein.", ipa: "ən ˈɦuveːlɦɛit ɪs klɛin", bases: [{ word: "Een", base: "een" }, { word: "hoeveelheid", base: "hoeveelheid" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-2028"
+    target: "massa"
+    ipa: "ˈmɑsaː"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "massa's" }]
+    examples:
+      - { target: "Dat is veel massa.", ipa: "dɑt ɪs veːl ˈmɑsaː", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "veel", base: "veel" }, { word: "massa", base: "massa" }] }
+      - { target: "Wat is je massa?", ipa: "ʋɑt ɪs jə ˈmɑsaː", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "massa", base: "massa" }] }
+  - id: "nl-2029"
+    target: "grootte"
+    ipa: "ˈɣroːtə"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "grootten" }]
+    examples:
+      - { target: "Wat is je grootte?", ipa: "ʋɑt ɪs jə ˈɣroːtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "grootte", base: "grootte" }] }
+      - { target: "Mijn grootte is klein.", ipa: "mɛin ˈɣroːtə ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "grootte", base: "grootte" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-2030"
+    target: "hoogte"
+    ipa: "ˈɦoːxtə"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoogtes" }]
+    examples:
+      - { target: "Mijn hoogte is groot.", ipa: "mɛin ˈɦoːxtə ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "hoogte", base: "hoogte" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Wat is je hoogte?", ipa: "ʋɑt ɪs jə ˈɦoːxtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "hoogte", base: "hoogte" }] }
+  - id: "nl-2031"
+    target: "breedte"
+    ipa: "ˈbreːtə"
+    pos: "noun"
+    gender: "common"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "breedtes" }]
+    examples:
+      - { target: "Mijn breedte is klein.", ipa: "mɛin ˈbreːtə ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "breedte", base: "breedte" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Wat is je breedte?", ipa: "ʋɑt ɪs jə ˈbreːtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "breedte", base: "breedte" }] }
+  - id: "nl-2032"
+    target: "minstens"
+    ipa: "ˈmɪnstəns"
+    pos: "adv"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kost minstens tien euro.", ipa: "ɦɛt kɔst ˈmɪnstəns tin ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "kost", base: "kosten" }, { word: "minstens", base: "minstens" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Ik heb minstens twee euro.", ipa: "ɪk ɦɛp ˈmɪnstəns tʋeː ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "minstens", base: "minstens" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }] }
+  - id: "nl-2033"
+    target: "per"
+    ipa: "pɛr"
+    pos: "other"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dat kost tien euro per stuk.", ipa: "dɑt kɔst tin ˈøːroː pɛr stʏk", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }, { word: "per", base: "per" }, { word: "stuk", base: "stuk" }] }
+      - { target: "Dat kost twee euro per liter.", ipa: "dɑt kɔst tʋeː ˈøːroː pɛr ˈlitər", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }, { word: "per", base: "per" }, { word: "liter", base: "liter" }] }
+  - id: "nl-2034"
+    target: "beperkt"
+    ipa: "bəˈpɛrkt"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het water is beperkt.", ipa: "ɦɛt ˈʋaːtər ɪs bəˈpɛrkt", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "beperkt", base: "beperkt" }] }
+      - { target: "Ik heb beperkt water.", ipa: "ɪk ɦɛp bəˈpɛrkt ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "beperkt", base: "beperkt" }, { word: "water", base: "water" }] }
