@@ -14,7 +14,7 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-0404 | sound-differences | example | yek sâniye, lotfan is composed from first-words frames; check it is natural | FA-100 | 2026-12-01 |
 | fa-0408 | sound-differences | ipa | Stress on the last syllable (zaʿif) is the engine's default; confirm | FA-100 | 2026-12-01 |
 | fa-0410 | sound-differences | meaning | xâb is glossed sleep, asleep, dream; check the learner sense | FA-100 | 2026-12-01 |
-| fa-0411 | sound-differences | example | vaqt-e šomâ xub ast is meant as are you free; check it is natural | FA-100 | 2026-12-01 |
+| fa-0411 | sound-differences | example | vaqt-e to xub ast? is meant as is your time good, said to a friend; check it is natural | FA-100 | 2026-12-01 |
 | fa-0417 | sound-differences | note | The note says that calling a person xar is an insult; check the register | FA-100 | 2026-12-01 |
 | unit-level | sound-differences: fa-grammar-vowel-length | unit | Short a against long â is taught as a difference of length; Tehran speech also differs in quality | FA-100 | 2026-12-01 |
 | course-wide | fa-grammar-ezafe-sentences (fa-4000 to fa-4014) | example | Sentences are composed from fixed frames (X-e Y injâ ast); some are odd (the water of the house) | FA-100 | 2026-12-01 |
