@@ -13,24 +13,50 @@ import 'package:flutter_test/flutter_test.dart';
 
 const String _golden = 'test/fixtures/language-summary-golden.json';
 
-String _deck(String id, int from, int count) =>
+/// A deck of [count] cards from id [from]. [head] replaces its licence line
+/// (to give it a source, a genre or a theme) and [extra] adds more cards.
+String _deck(
+  String id,
+  int from,
+  int count, {
+  String head = 'license: CC0-1.0',
+  String extra = '',
+}) =>
     '''
 schema: 1
 id: $id
 name: "$id"
 language: { code: es, iso639_3: spa, name: Spanish, script: latin }
 native: { code: en, iso639_3: eng, name: English }
-license: CC0-1.0
+$head
 cards:
 ${[for (var i = 0; i < count; i++) '  - { id: es-${from + i}, target: "w$i", native: "n$i" }'].join('\n')}
-''';
+$extra''';
 
 void main() {
   test('the summary of the fixture language is the one kept for this '
       'format', () {
     final catalog = DeckCatalog.parseLanguage('es', <String, String>{
-      'decks/es/es-en-a.yaml': _deck('es-en-a', 100, 3),
-      'decks/es/es-en-b.yaml': _deck('es-en-b', 200, 2),
+      // A deck that names a source (a credit), one with a card that is heard
+      // as a form, and a culture deck with a theme.
+      'decks/es/es-en-a.yaml': _deck(
+        'es-en-a',
+        100,
+        3,
+        head: 'license: CC0-1.0\nsource: "Wiktionary"',
+      ),
+      'decks/es/es-en-b.yaml': _deck(
+        'es-en-b',
+        200,
+        2,
+        extra: '  - { id: es-299, target: "w9", native: "n9", hears: form }\n',
+      ),
+      'decks/es/es-en-c.yaml': _deck(
+        'es-en-c',
+        300,
+        2,
+        head: 'license: CC0-1.0\ngenre: culture\nlevel: A2\ntheme: home',
+      ),
     });
     expect(catalog.broken, isEmpty);
     final summary = summariseLanguage(

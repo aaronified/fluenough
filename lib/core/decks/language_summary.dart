@@ -365,7 +365,12 @@ class LanguageSummary {
   /// `summariseLanguage` writes, or to a rule or parser a field is worked out
   /// by (`Card.hearsForm`, `isAdultDeck`, the B1 unit counts, the voice
   /// sample, the credits, the script letters). The golden test of the
-  /// summary fails until the number and its golden file change together.
+  /// summary fails until the number and its golden file change together; its
+  /// fixture pins the deck fields (genre, theme), `hearsForm`, the voice
+  /// sample, a deck's source credit, the culture counts and the unit counts of
+  /// a course with no path. It does not pin adult or hidden decks, a path's
+  /// planned units, script letters or media credits: raise the number by hand
+  /// for a change to those.
   static const int format = 4;
 
   final String code;

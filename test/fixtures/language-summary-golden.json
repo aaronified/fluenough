@@ -18,13 +18,16 @@
               "has": 3
             },
             {
+              "has": 3
+            },
+            {
               "has": 2
             }
           ],
-          "decks": 2,
-          "cards": 5,
-          "words": 5,
-          "cultureCards": 0,
+          "decks": 3,
+          "cards": 8,
+          "words": 8,
+          "cultureCards": 2,
           "nativeInfo": {
             "code": "en",
             "iso639_3": "eng",
@@ -48,19 +51,31 @@
           "path": "decks/es/es-en-b.yaml",
           "native": "en",
           "kind": "vocab",
+          "cards": 3
+        },
+        {
+          "id": "es-en-c",
+          "name": "es-en-c",
+          "path": "decks/es/es-en-c.yaml",
+          "native": "en",
+          "kind": "vocab",
+          "genre": "culture",
+          "theme": "home",
           "cards": 2
         }
       ],
       "scriptDecks": [],
       "hasAlphabet": false,
       "primaryScript": "latin",
-      "formHeardCards": [],
+      "formHeardCards": [
+        "es-299"
+      ],
       "hasPath": false,
       "planUnits": 0,
       "hasFacts": false,
       "hasSituations": false,
       "hasTopics": false,
-      "hasCulture": false,
+      "hasCulture": true,
       "hasRomanisation": false,
       "hasSounds": false,
       "hasNumbers": false,
@@ -75,10 +90,19 @@
       ],
       "privatelyModified": false,
       "credits": {
-        "sources": [],
+        "sources": [
+          {
+            "text": "Wiktionary",
+            "extra": "vocab"
+          }
+        ],
         "media": [],
         "pictures": [],
-        "content": []
+        "content": [
+          {
+            "text": "wiktionary"
+          }
+        ]
       },
       "stamp": {
         "format": 4,
