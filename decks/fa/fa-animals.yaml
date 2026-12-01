@@ -1,0 +1,478 @@
+# Unit fa-animals of the Persian A1 path (worker fa-E). 39 words for animals. Readings are written by hand under the Persian reading contract; the ipa comes from the fa engine (tools/transcribe.py). Each word's sense and part of speech were checked against its kaikki.org (English Wiktionary) entry or its own Wiktionary page.
+schema: 1
+id: "fa-animals"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-2980"
+    target: "حیوان"
+    reading: "heyvân"
+    ipa: "hejˈvɒːn"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%DB%8C%D9%88%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "حیوان اینجا است.", reading: "heyvân injâ ast.", ipa: "hejˈvɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "حیوان خوب است.", reading: "heyvân xub ast.", ipa: "hejˈvɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2981"
+    target: "سگ"
+    reading: "sag"
+    ipa: "sæɡ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "سگ آنجا است.", reading: "sag ânjâ ast.", ipa: "sæɡ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "سگ کوچک است.", reading: "sag kuček ast.", ipa: "sæɡ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2982"
+    target: "گربه"
+    reading: "gorbe"
+    ipa: "ɡoɾˈbe"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%D8%A8%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "گربه اینجا است.", reading: "gorbe injâ ast.", ipa: "ɡoɾˈbe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گربه بزرگ است.", reading: "gorbe bozorg ast.", ipa: "ɡoɾˈbe boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2983"
+    target: "اسب"
+    reading: "asb"
+    ipa: "æsb"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "اسب آنجا است.", reading: "asb ânjâ ast.", ipa: "æsb ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اسب کجا است؟", reading: "asb kojâ ast?", ipa: "æsb koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2984"
+    target: "گاو"
+    reading: "gâv"
+    ipa: "ɡɒːv"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "گاو اینجا است.", reading: "gâv injâ ast.", ipa: "ɡɒːv inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک گاو، لطفا.", reading: "yek gâv, lotfan.", ipa: "jek ɡɒːv lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2985"
+    target: "گوسفند"
+    reading: "gusfand"
+    ipa: "ɡusˈfænd"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%B3%D9%81%D9%86%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "گوسفند آنجا است.", reading: "gusfand ânjâ ast.", ipa: "ɡusˈfænd ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گوسفند خوب است.", reading: "gusfand xub ast.", ipa: "ɡusˈfænd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2986"
+    target: "بز"
+    reading: "boz"
+    ipa: "boz"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "بز اینجا است.", reading: "boz injâ ast.", ipa: "boz inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بز کوچک است.", reading: "boz kuček ast.", ipa: "boz kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2987"
+    target: "خوک"
+    reading: "xuk"
+    ipa: "xuk"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "خوک آنجا است.", reading: "xuk ânjâ ast.", ipa: "xuk ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خوک بزرگ است.", reading: "xuk bozorg ast.", ipa: "xuk boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2988"
+    target: "خرگوش"
+    reading: "xargoš"
+    ipa: "xæɾˈɡoʃ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%DA%AF%D9%88%D8%B4" }
+    bases: "self"
+    examples:
+      - { target: "خرگوش اینجا است.", reading: "xargoš injâ ast.", ipa: "xæɾˈɡoʃ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خرگوش کجا است؟", reading: "xargoš kojâ ast?", ipa: "xæɾˈɡoʃ koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2989"
+    target: "موش"
+    reading: "muš"
+    ipa: "muʃ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B4" }
+    bases: "self"
+    examples:
+      - { target: "موش آنجا است.", reading: "muš ânjâ ast.", ipa: "muʃ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک موش، لطفا.", reading: "yek muš, lotfan.", ipa: "jek muʃ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2990"
+    target: "مار"
+    reading: "mâr"
+    ipa: "mɒːɾ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "مار اینجا است.", reading: "mâr injâ ast.", ipa: "mɒːɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مار خوب است.", reading: "mâr xub ast.", ipa: "mɒːɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2991"
+    target: "پرنده"
+    reading: "parande"
+    ipa: "pæɾænˈde"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B1%D9%86%D8%AF%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "پرنده آنجا است.", reading: "parande ânjâ ast.", ipa: "pæɾænˈde ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پرنده کوچک است.", reading: "parande kuček ast.", ipa: "pæɾænˈde kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2992"
+    target: "کبوتر"
+    reading: "kabutar"
+    ipa: "kæbuˈtæɾ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D8%A8%D9%88%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "کبوتر اینجا است.", reading: "kabutar injâ ast.", ipa: "kæbuˈtæɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کبوتر بزرگ است.", reading: "kabutar bozorg ast.", ipa: "kæbuˈtæɾ boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2993"
+    target: "گنجشک"
+    reading: "gonješk"
+    ipa: "ɡonˈdʒeʃk"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D9%86%D8%AC%D8%B4%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "گنجشک آنجا است.", reading: "gonješk ânjâ ast.", ipa: "ɡonˈdʒeʃk ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گنجشک کجا است؟", reading: "gonješk kojâ ast?", ipa: "ɡonˈdʒeʃk koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2994"
+    target: "کلاغ"
+    reading: "kalâq"
+    ipa: "kæˈlɒːɢ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%A7%D8%BA" }
+    bases: "self"
+    examples:
+      - { target: "کلاغ اینجا است.", reading: "kalâq injâ ast.", ipa: "kæˈlɒːɢ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک کلاغ، لطفا.", reading: "yek kalâq, lotfan.", ipa: "jek kæˈlɒːɢ lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-2995"
+    target: "عقاب"
+    reading: "oqâb"
+    ipa: "oˈɢɒːb"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%82%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "عقاب آنجا است.", reading: "oqâb ânjâ ast.", ipa: "oˈɢɒːb ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عقاب خوب است.", reading: "oqâb xub ast.", ipa: "oˈɢɒːb xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2996"
+    target: "جوجه"
+    reading: "juje"
+    ipa: "dʒuˈdʒe"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D8%AC%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "جوجه اینجا است.", reading: "juje injâ ast.", ipa: "dʒuˈdʒe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "جوجه کوچک است.", reading: "juje kuček ast.", ipa: "dʒuˈdʒe kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2997"
+    target: "خروس"
+    reading: "xoros"
+    ipa: "xoˈɾos"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D9%88%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "خروس آنجا است.", reading: "xoros ânjâ ast.", ipa: "xoˈɾos ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خروس بزرگ است.", reading: "xoros bozorg ast.", ipa: "xoˈɾos boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2998"
+    target: "اردک"
+    reading: "ordak"
+    ipa: "oɾˈdæk"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%AF%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "اردک اینجا است.", reading: "ordak injâ ast.", ipa: "oɾˈdæk inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "اردک کجا است؟", reading: "ordak kojâ ast?", ipa: "oɾˈdæk koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-2999"
+    target: "غاز"
+    reading: "qâz"
+    ipa: "ɢɒːz"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "غاز آنجا است.", reading: "qâz ânjâ ast.", ipa: "ɢɒːz ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک غاز، لطفا.", reading: "yek qâz, lotfan.", ipa: "jek ɢɒːz lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-3000"
+    target: "قورباغه"
+    reading: "qurbâqe"
+    ipa: "ɢuɾbɒːˈɢe"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%B1%D8%A8%D8%A7%D8%BA%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "قورباغه اینجا است.", reading: "qurbâqe injâ ast.", ipa: "ɢuɾbɒːˈɢe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "قورباغه خوب است.", reading: "qurbâqe xub ast.", ipa: "ɢuɾbɒːˈɢe xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3001"
+    target: "زنبور"
+    reading: "zanbur"
+    ipa: "zænˈbuɾ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%86%D8%A8%D9%88%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "زنبور آنجا است.", reading: "zanbur ânjâ ast.", ipa: "zænˈbuɾ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "زنبور کوچک است.", reading: "zanbur kuček ast.", ipa: "zænˈbuɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3002"
+    target: "مورچه"
+    reading: "morče"
+    ipa: "moɾˈtʃe"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B1%DA%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "مورچه اینجا است.", reading: "morče injâ ast.", ipa: "moɾˈtʃe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مورچه بزرگ است.", reading: "morče bozorg ast.", ipa: "moɾˈtʃe boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3003"
+    target: "پشه"
+    reading: "peše"
+    ipa: "peˈʃe"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B4%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "پشه آنجا است.", reading: "peše ânjâ ast.", ipa: "peˈʃe ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پشه کجا است؟", reading: "peše kojâ ast?", ipa: "peˈʃe koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3004"
+    target: "پروانه"
+    reading: "parvâne"
+    ipa: "pæɾvɒːˈne"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "پروانه اینجا است.", reading: "parvâne injâ ast.", ipa: "pæɾvɒːˈne inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک پروانه، لطفا.", reading: "yek parvâne, lotfan.", ipa: "jek pæɾvɒːˈne lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-3005"
+    target: "الاغ"
+    reading: "olâq"
+    ipa: "oˈlɒːɢ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A7%D8%BA" }
+    bases: "self"
+    examples:
+      - { target: "الاغ آنجا است.", reading: "olâq ânjâ ast.", ipa: "oˈlɒːɢ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "الاغ خوب است.", reading: "olâq xub ast.", ipa: "oˈlɒːɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3006"
+    target: "شتر"
+    reading: "šotor"
+    ipa: "ʃoˈtoɾ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شتر اینجا است.", reading: "šotor injâ ast.", ipa: "ʃoˈtoɾ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شتر کوچک است.", reading: "šotor kuček ast.", ipa: "ʃoˈtoɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3007"
+    target: "فیل"
+    reading: "fil"
+    ipa: "fil"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%DB%8C%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "فیل آنجا است.", reading: "fil ânjâ ast.", ipa: "fil ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فیل بزرگ است.", reading: "fil bozorg ast.", ipa: "fil boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3008"
+    target: "میمون"
+    reading: "meymun"
+    ipa: "mejˈmun"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D9%85%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "میمون اینجا است.", reading: "meymun injâ ast.", ipa: "mejˈmun inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "میمون کجا است؟", reading: "meymun kojâ ast?", ipa: "mejˈmun koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3009"
+    target: "خرس"
+    reading: "xers"
+    ipa: "xeɾs"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "خرس آنجا است.", reading: "xers ânjâ ast.", ipa: "xeɾs ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک خرس، لطفا.", reading: "yek xers, lotfan.", ipa: "jek xeɾs lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-3010"
+    target: "روباه"
+    reading: "rubâh"
+    ipa: "ɾuˈbɒːh"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%A8%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "روباه اینجا است.", reading: "rubâh injâ ast.", ipa: "ɾuˈbɒːh inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "روباه خوب است.", reading: "rubâh xub ast.", ipa: "ɾuˈbɒːh xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3011"
+    target: "گرگ"
+    reading: "gorg"
+    ipa: "ɡoɾɡ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%AF%D8%B1%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "گرگ آنجا است.", reading: "gorg ânjâ ast.", ipa: "ɡoɾɡ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "گرگ کوچک است.", reading: "gorg kuček ast.", ipa: "ɡoɾɡ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3012"
+    target: "آهو"
+    reading: "âhu"
+    ipa: "ɒːˈhu"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%87%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "آهو اینجا است.", reading: "âhu injâ ast.", ipa: "ɒːˈhu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "آهو بزرگ است.", reading: "âhu bozorg ast.", ipa: "ɒːˈhu boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3013"
+    target: "ببر"
+    reading: "babr"
+    ipa: "bæbɾ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A8%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "ببر آنجا است.", reading: "babr ânjâ ast.", ipa: "bæbɾ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ببر کجا است؟", reading: "babr kojâ ast?", ipa: "bæbɾ koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3014"
+    target: "زرافه"
+    reading: "zarâfe"
+    ipa: "zæɾɒːˈfe"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "زرافه اینجا است.", reading: "zarâfe injâ ast.", ipa: "zæɾɒːˈfe inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "یک زرافه، لطفا.", reading: "yek zarâfe, lotfan.", ipa: "jek zæɾɒːˈfe lotˈfæn", bases: [{ word: "یک", ref: "fa-0108" }, { word: "لطفا", ref: "fa-0006" }] }
+  - id: "fa-3015"
+    target: "پلنگ"
+    reading: "palang"
+    ipa: "pæˈlænɡ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D9%84%D9%86%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "پلنگ آنجا است.", reading: "palang ânjâ ast.", ipa: "pæˈlænɡ ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پلنگ خوب است.", reading: "palang xub ast.", ipa: "pæˈlænɡ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3016"
+    target: "نهنگ"
+    reading: "nahang"
+    ipa: "næˈhænɡ"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%87%D9%86%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "نهنگ اینجا است.", reading: "nahang injâ ast.", ipa: "næˈhænɡ inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نهنگ کوچک است.", reading: "nahang kuček ast.", ipa: "næˈhænɡ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3017"
+    target: "کوسه"
+    reading: "kose"
+    ipa: "koˈse"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B3%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "کوسه آنجا است.", reading: "kose ânjâ ast.", ipa: "koˈse ɒːnˈdʒɒː æst", bases: [{ word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کوسه بزرگ است.", reading: "kose bozorg ast.", ipa: "koˈse boˈzoɾɡ æst", bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-3018"
+    target: "طوطی"
+    reading: "tuti"
+    ipa: "tuˈti"
+    pos: "noun"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D9%88%D8%B7%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "طوطی اینجا است.", reading: "tuti injâ ast.", ipa: "tuˈti inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "طوطی کجا است؟", reading: "tuti kojâ ast?", ipa: "tuˈti koˈdʒɒː æst", bases: [{ word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }] }
