@@ -43,6 +43,11 @@ class KnownHistory {
     // whether that review left the skill known.
     final last = <String, Map<String, _Last>>{};
     for (final e in log.answered) {
+      // Placement credit merged from another phone's log after an answer
+      // given here has a state before it, but is no review the learner gave
+      // (APP-CORE-010): it neither passes nor makes a card known. Credit
+      // that is a pair's first review is read below, as never known.
+      if (e.hasCreditShape && !e.isPlaced) continue;
       if (e.mode == DrillMode.reading) {
         // A passage's question is no skill of a card to know; answering it
         // right is as far as it goes.

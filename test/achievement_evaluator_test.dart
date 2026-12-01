@@ -176,6 +176,20 @@ void main() {
       expect(report['other-answers-1000']!.have, 0);
       expect(report['level-a1']!.have, 0);
     });
+
+    test('placement credit merged from another phone after an answer is no '
+        'answer, no streak day and no knowledge', () {
+      final facts = courseFacts();
+      final log = FixtureLog(_start);
+      log.answer('zz-201', log.day(0));
+      log.mergedCredit('zz-201', log.day(1));
+      log.mergedCredit('zz-201', log.day(2));
+      final report = _evaluate(log, facts);
+      expect(report['other-answers-1000']!.have, 1);
+      expect(report['other-streak-3']!.have, 1);
+      expect(report['other-streak-3']!.isEarned, isFalse);
+      expect(KnownHistory.of(log.events).cardKnownAt('zz-201'), isNull);
+    });
   });
 
   group('word counts', () {
