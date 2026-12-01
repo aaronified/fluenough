@@ -86,15 +86,19 @@ cards:
     ipa: "ˈnaik"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Saya naik ke rumah.", ipa: "ˈsaja ˈnaik kə ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "naik", base: "naik" }, { word: "ke", base: "ke" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya naik ke atas.", ipa: "ˈsaja ˈnaik kə ˈatas", bases: [{ word: "Saya", base: "saya" }, { word: "naik", base: "naik" }, { word: "ke", base: "ke" }, { word: "atas", base: "atas" }] }
       - { target: "Anak itu naik ke atas.", ipa: "ˈanak ˈitu ˈnaik kə ˈatas", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "naik", base: "naik" }, { word: "ke", base: "ke" }, { word: "atas", base: "atas" }] }
   - id: "id-2078"
     target: "turun"
     ipa: "ˈturun"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Ayah turun.", ipa: "ˈajah ˈturun", bases: [{ word: "Ayah", base: "ayah" }, { word: "turun", base: "turun" }] }
@@ -136,7 +140,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Saya sampai di rumah.", ipa: "ˈsaja ˈsampai di ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "sampai", base: "sampai" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
-      - { target: "Saya sampai sekarang.", ipa: "ˈsaja ˈsampai səˈkaraŋ", bases: [{ word: "Saya", base: "saya" }, { word: "sampai", base: "sampai" }, { word: "sekarang", base: "sekarang" }] }
+      - { target: "Saya tinggal di sini sampai sekarang.", ipa: "ˈsaja ˈtiŋɡal di ˈsini ˈsampai səˈkaraŋ", bases: [{ word: "Saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }, { word: "sampai", base: "sampai" }, { word: "sekarang", base: "sekarang" }] }
   - id: "id-2083"
     target: "berhenti"
     ipa: "bərhənˈti"
@@ -184,17 +188,19 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Ibu ajar saya.", ipa: "ˈibu ˈadʒar ˈsaja", bases: [{ word: "Ibu", base: "ibu" }, { word: "ajar", base: "ajar" }, { word: "saya", base: "saya" }] }
-      - { target: "Ayah ajar anak.", ipa: "ˈajah ˈadʒar ˈanak", bases: [{ word: "Ayah", base: "ayah" }, { word: "ajar", base: "ajar" }, { word: "anak", base: "anak" }] }
+      - { target: "Ibu mengajar saya.", ipa: "ˈibu məˈŋadʒar ˈsaja", bases: [{ word: "Ibu", base: "ibu" }, { word: "mengajar", base: "ajar" }, { word: "saya", base: "saya" }] }
+      - { target: "Ayah mengajar anak itu.", ipa: "ˈajah məˈŋadʒar ˈanak ˈitu", bases: [{ word: "Ayah", base: "ayah" }, { word: "mengajar", base: "ajar" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
   - id: "id-2088"
     target: "latih"
     ipa: "ˈlatih"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Ayah latih anak itu.", ipa: "ˈajah ˈlatih ˈanak ˈitu", bases: [{ word: "Ayah", base: "ayah" }, { word: "latih", base: "latih" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
-      - { target: "Saya latih anjing itu.", ipa: "ˈsaja ˈlatih ˈandʒiŋ ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "latih", base: "latih" }, { word: "anjing", base: "anjing" }, { word: "itu", base: "itu" }] }
+      - { target: "Ayah melatih anak itu.", ipa: "ˈajah məˈlatih ˈanak ˈitu", bases: [{ word: "Ayah", base: "ayah" }, { word: "melatih", base: "latih" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
+      - { target: "Saya melatih anjing itu.", ipa: "ˈsaja məˈlatih ˈandʒiŋ ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "melatih", base: "latih" }, { word: "anjing", base: "anjing" }, { word: "itu", base: "itu" }] }
   - id: "id-2089"
     target: "hilang"
     ipa: "ˈhilaŋ"
@@ -231,6 +237,8 @@ cards:
     ipa: "ˈtarik"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Tolong tarik itu.", ipa: "ˈtɔlɔŋ ˈtarik ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "tarik", base: "tarik" }, { word: "itu", base: "itu" }] }
@@ -240,6 +248,8 @@ cards:
     ipa: "ˈdoroŋ"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Tolong dorong itu.", ipa: "ˈtɔlɔŋ ˈdoroŋ ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "dorong", base: "dorong" }, { word: "itu", base: "itu" }] }
@@ -249,6 +259,8 @@ cards:
     ipa: "ˈaŋkat"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Tolong angkat gelas ini.", ipa: "ˈtɔlɔŋ ˈaŋkat ɡəˈlas ˈini", bases: [{ word: "Tolong", base: "tolong" }, { word: "angkat", base: "angkat" }, { word: "gelas", base: "gelas" }, { word: "ini", base: "ini" }] }
@@ -276,6 +288,8 @@ cards:
     ipa: "ˈlɛmpar"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Tolong lempar itu.", ipa: "ˈtɔlɔŋ ˈlɛmpar ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "lempar", base: "lempar" }, { word: "itu", base: "itu" }] }
@@ -285,6 +299,8 @@ cards:
     ipa: "ˈpotoŋ"
     pos: "verb"
     tags: ["verb", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Tolong potong itu.", ipa: "ˈtɔlɔŋ ˈpotoŋ ˈitu", bases: [{ word: "Tolong", base: "tolong" }, { word: "potong", base: "potong" }, { word: "itu", base: "itu" }] }
@@ -303,6 +319,8 @@ cards:
     ipa: "ˈsikat"
     pos: "noun"
     tags: ["noun", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - { target: "Ini sikat saya.", ipa: "ˈini ˈsikat ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "sikat", base: "sikat" }, { word: "saya", base: "saya" }] }
@@ -315,16 +333,18 @@ cards:
     bases: "self"
     examples:
       - { target: "Saya punya mimpi.", ipa: "ˈsaja ˈpuɲa ˈmimpi", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "mimpi", base: "mimpi" }] }
-      - { target: "Mimpi ini besar.", ipa: "ˈmimpi ˈini bəˈsar", bases: [{ word: "Mimpi", base: "mimpi" }, { word: "ini", base: "ini" }, { word: "besar", base: "besar" }] }
+      - { target: "Mimpi saya indah.", ipa: "ˈmimpi ˈsaja ˈindah", bases: [{ word: "Mimpi", base: "mimpi" }, { word: "saya", base: "saya" }, { word: "indah", base: "indah" }] }
   - id: "id-2102"
     target: "tangis"
     ipa: "ˈtaŋis"
     pos: "noun"
     tags: ["noun", "more-verbs"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Tangis anak itu.", ipa: "ˈtaŋis ˈanak ˈitu", bases: [{ word: "Tangis", base: "tangis" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
-      - { target: "Tangis ibu.", ipa: "ˈtaŋis ˈibu", bases: [{ word: "Tangis", base: "tangis" }, { word: "ibu", base: "ibu" }] }
+      - { target: "Saya dengar tangis anak itu.", ipa: "ˈsaja dəˈŋar ˈtaŋis ˈanak ˈitu", bases: [{ word: "Saya", base: "saya" }, { word: "dengar", base: "dengar" }, { word: "tangis", base: "tangis" }, { word: "anak", base: "anak" }, { word: "itu", base: "itu" }] }
+      - { target: "Tangis ibu saya sedih.", ipa: "ˈtaŋis ˈibu ˈsaja səˈdih", bases: [{ word: "Tangis", base: "tangis" }, { word: "ibu", base: "ibu" }, { word: "saya", base: "saya" }, { word: "sedih", base: "sedih" }] }
   - id: "id-2103"
     target: "gembira"
     ipa: "ɡəmˈbira"

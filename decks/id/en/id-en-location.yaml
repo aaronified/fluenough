@@ -48,13 +48,13 @@ cards:
     native: "from"
     examples:
       "Saya dari rumah.":
-        native: "I am from home."
+        native: "I come from home."
         bases:
           "Saya": "I"
           "dari": "from"
           "rumah": "house"
       "Ibu dari sana.":
-        native: "Mother is from there."
+        native: "Mother comes from there."
         bases:
           "Ibu": "mother"
           "dari": "from"
@@ -172,23 +172,15 @@ cards:
           "luar": "outside"
   "id-2009":
     native: "between"
+    notes:
+      "n1": "Antara is between, and it usually follows di, as in di antara ibu dan saya, between mother and me."
     examples:
-      "Ayah antara ibu dan saya.":
+      "Ayah di antara ibu dan saya.":
         native: "Father is between mother and me."
-        bases:
-          "Ayah": "father"
-          "antara": "between"
-          "ibu": "mother"
-          "dan": "and"
-          "saya": "me"
-      "Ibu antara ayah dan kakak.":
+        bases: { "Ayah": "father", "di": "at", "antara": "between", "ibu": "mother", "dan": "and", "saya": "I" }
+      "Ibu di antara ayah dan kakak.":
         native: "Mother is between father and my older sibling."
-        bases:
-          "Ibu": "mother"
-          "antara": "between"
-          "ayah": "father"
-          "dan": "and"
-          "kakak": "older sibling"
+        bases: { "Ibu": "mother", "di": "at", "antara": "between", "ayah": "father", "dan": "and", "kakak": "older sibling" }
   "id-2010":
     native: "middle"
     notes:

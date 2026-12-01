@@ -110,10 +110,12 @@ cards:
     ipa: "anˈtara"
     pos: "prep"
     tags: ["prep", "location"]
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Ayah antara ibu dan saya.", ipa: "ˈajah anˈtara ˈibu dan ˈsaja", bases: [{ word: "Ayah", base: "ayah" }, { word: "antara", base: "antara" }, { word: "ibu", base: "ibu" }, { word: "dan", base: "dan" }, { word: "saya", base: "saya" }] }
-      - { target: "Ibu antara ayah dan kakak.", ipa: "ˈibu anˈtara ˈajah dan ˈkakak", bases: [{ word: "Ibu", base: "ibu" }, { word: "antara", base: "antara" }, { word: "ayah", base: "ayah" }, { word: "dan", base: "dan" }, { word: "kakak", base: "kakak" }] }
+      - { target: "Ayah di antara ibu dan saya.", ipa: "ˈajah di anˈtara ˈibu dan ˈsaja", bases: [{ word: "Ayah", base: "ayah" }, { word: "di", base: "di" }, { word: "antara", base: "antara" }, { word: "ibu", base: "ibu" }, { word: "dan", base: "dan" }, { word: "saya", base: "saya" }] }
+      - { target: "Ibu di antara ayah dan kakak.", ipa: "ˈibu di anˈtara ˈajah dan ˈkakak", bases: [{ word: "Ibu", base: "ibu" }, { word: "di", base: "di" }, { word: "antara", base: "antara" }, { word: "ayah", base: "ayah" }, { word: "dan", base: "dan" }, { word: "kakak", base: "kakak" }] }
   - id: "id-2010"
     target: "tengah"
     ipa: "təˈŋah"

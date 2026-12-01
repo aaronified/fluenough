@@ -28,7 +28,7 @@ cards:
   "id-2071":
     native: "love; be fond of"
     notes:
-      "n1": "Sayang is a warm, caring love for someone close. Cinta is love in general."
+      "n1": "Sayang is a warm, caring love for someone close. Cinta is love in general. Sayang is also a word for darling, and Sayang! alone means what a pity."
     examples:
       "Saya sayang kamu.":
         native: "I love you."
@@ -77,7 +77,7 @@ cards:
   "id-2074":
     native: "die"
     notes:
-      "n1": "Mati is to die, and also to stop working, as of an engine."
+      "n1": "Mati is to die or to be dead, and also to stop working, as of an engine. For a person, meninggal is the polite word."
     examples:
       "Anjing itu mati.":
         native: "That dog died."
@@ -124,14 +124,12 @@ cards:
           "tumbuh": "grow"
   "id-2077":
     native: "go up; climb"
+    notes:
+      "n1": "Naik is to go up. It also means to ride or take a vehicle, as in naik bus."
     examples:
-      "Saya naik ke rumah.":
-        native: "I go up to the house."
-        bases:
-          "Saya": "I"
-          "naik": "go up"
-          "ke": "to"
-          "rumah": "house"
+      "Saya naik ke atas.":
+        native: "I go upstairs."
+        bases: { "Saya": "I", "naik": "go up", "ke": "to", "atas": "top" }
       "Anak itu naik ke atas.":
         native: "That child goes upstairs."
         bases:
@@ -142,6 +140,8 @@ cards:
           "atas": "top"
   "id-2078":
     native: "go down"
+    notes:
+      "n1": "Turun is to go down. It also means to get off a vehicle."
     examples:
       "Ayah turun.":
         native: "Father comes down."
@@ -214,12 +214,9 @@ cards:
           "sampai": "until"
           "di": "at"
           "rumah": "house"
-      "Saya sampai sekarang.":
-        native: "I have arrived now."
-        bases:
-          "Saya": "I"
-          "sampai": "until"
-          "sekarang": "now"
+      "Saya tinggal di sini sampai sekarang.":
+        native: "I have lived here until now."
+        bases: { "Saya": "I", "tinggal": "live", "di": "at", "sini": "here", "sampai": "until", "sekarang": "now" }
   "id-2083":
     native: "stop"
     examples:
@@ -285,39 +282,27 @@ cards:
   "id-2087":
     native: "teach"
     notes:
-      "n1": "Ajar is to teach. Belajar is to learn."
+      "n1": "Ajar is the root. To teach is mengajar, which is me- with ajar, as in Ibu mengajar saya. Belajar is to learn."
     examples:
-      "Ibu ajar saya.":
+      "Ibu mengajar saya.":
         native: "Mother teaches me."
-        bases:
-          "Ibu": "mother"
-          "ajar": "teach"
-          "saya": "me"
-      "Ayah ajar anak.":
-        native: "Father teaches the child."
-        bases:
-          "Ayah": "father"
-          "ajar": "teach"
-          "anak": "child"
+        bases: { "Ibu": "mother", "mengajar": "teach", "saya": "I" }
+      "Ayah mengajar anak itu.":
+        native: "Father teaches that child."
+        bases: { "Ayah": "father", "mengajar": "teach", "anak": "children", "itu": "that" }
   "id-2088":
     native: "train"
+    notes:
+      "n1": "Latih is the root. To train someone is melatih, which is me- with latih."
     examples:
-      "Ayah latih anak itu.":
+      "Ayah melatih anak itu.":
         native: "Father trains that child."
-        bases:
-          "Ayah": "father"
-          "latih": "train"
-          "anak": "child"
-          "itu": "that"
-      "Saya latih anjing itu.":
+        bases: { "Ayah": "father", "melatih": "train", "anak": "children", "itu": "that" }
+      "Saya melatih anjing itu.":
         native: "I train that dog."
-        bases:
-          "Saya": "I"
-          "latih": "train"
-          "anjing": "dog"
-          "itu": "that"
+        bases: { "Saya": "I", "melatih": "train", "anjing": "dog", "itu": "that" }
   "id-2089":
-    native: "lose; disappear"
+    native: "disappear; be lost"
     examples:
       "Gelas saya hilang.":
         native: "My glass is lost."
@@ -326,7 +311,7 @@ cards:
           "saya": "my"
           "hilang": "lose"
       "Anak itu hilang.":
-        native: "That child is lost."
+        native: "That child is missing."
         bases:
           "Anak": "child"
           "itu": "that"
@@ -367,6 +352,8 @@ cards:
           "pecah": "broken into pieces"
   "id-2092":
     native: "pull"
+    notes:
+      "n1": "Tarik is the root, the form used in commands and in speech. In writing the verb is menarik, which is me- with tarik."
     examples:
       "Tolong tarik itu.":
         native: "Please pull that."
@@ -382,6 +369,8 @@ cards:
           "gelas": "glass"
   "id-2093":
     native: "push"
+    notes:
+      "n1": "Dorong is the root, the form used in commands and in speech. In writing the verb is mendorong, which is me- with dorong."
     examples:
       "Tolong dorong itu.":
         native: "Please push that."
@@ -397,6 +386,8 @@ cards:
           "anjing": "dog"
   "id-2094":
     native: "lift; pick up"
+    notes:
+      "n1": "Angkat is the root, the form used in commands and in speech. In writing the verb is mengangkat, which is me- with angkat."
     examples:
       "Tolong angkat gelas ini.":
         native: "Please lift this glass."
@@ -447,6 +438,8 @@ cards:
           "apa": "what"
   "id-2097":
     native: "throw"
+    notes:
+      "n1": "Lempar is the root, the form used in commands and in speech. In writing the verb is melempar, which is me- with lempar."
     examples:
       "Tolong lempar itu.":
         native: "Please throw that."
@@ -463,6 +456,8 @@ cards:
           "gelas": "glass"
   "id-2098":
     native: "cut"
+    notes:
+      "n1": "Potong is the root, the form used in commands and in speech. In writing the verb is memotong, which is me- with potong."
     examples:
       "Tolong potong itu.":
         native: "Please cut that."
@@ -491,7 +486,9 @@ cards:
           "sobek": "torn"
           "sekali": "very"
   "id-2100":
-    native: "brush; comb"
+    native: "brush"
+    notes:
+      "n1": "Sikat is a brush, as in sikat gigi, toothbrush. A comb is sisir."
     examples:
       "Ini sikat saya.":
         native: "This is my brush."
@@ -514,26 +511,20 @@ cards:
           "Saya": "I"
           "punya": "have"
           "mimpi": "dream"
-      "Mimpi ini besar.":
-        native: "This dream is big."
-        bases:
-          "Mimpi": "dream"
-          "ini": "this"
-          "besar": "big"
+      "Mimpi saya indah.":
+        native: "My dream is beautiful."
+        bases: { "Mimpi": "dream", "saya": "I", "indah": "beautiful" }
   "id-2102":
     native: "crying; weeping"
+    notes:
+      "n1": "Tangis is crying as a noun. The verb is menangis, to cry."
     examples:
-      "Tangis anak itu.":
-        native: "That child's crying."
-        bases:
-          "Tangis": "crying"
-          "anak": "child"
-          "itu": "that"
-      "Tangis ibu.":
-        native: "Mother's crying."
-        bases:
-          "Tangis": "crying"
-          "ibu": "mother"
+      "Saya dengar tangis anak itu.":
+        native: "I hear that child crying."
+        bases: { "Saya": "I", "dengar": "hear", "tangis": "crying", "anak": "children", "itu": "that" }
+      "Tangis ibu saya sedih.":
+        native: "My mother's crying is sad."
+        bases: { "Tangis": "crying", "ibu": "mother", "saya": "I", "sedih": "sad" }
   "id-2103":
     native: "happy; pleased"
     examples:
@@ -549,7 +540,7 @@ cards:
           "gembira": "happy"
           "sekali": "very"
   "id-2104":
-    native: "find; meet (informal)"
+    native: "meet; find (informal)"
     notes:
       "n1": "Ketemu is an informal word for find or meet."
     examples:
