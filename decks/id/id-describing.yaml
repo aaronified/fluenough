@@ -1,0 +1,444 @@
+schema: 1
+id: "id-describing"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1860"
+    target: "pendek"
+    ipa: "ˈpɛndɛk"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini pendek.", ipa: "ɡəˈlas ˈini ˈpɛndɛk", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "pendek", base: "pendek" }] }
+      - { target: "Anak itu pendek.", ipa: "ˈanak ˈitu ˈpɛndɛk", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "pendek", base: "pendek" }] }
+  - id: "id-1861"
+    target: "tinggi"
+    ipa: "ˈtiŋɡi"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Anak itu tinggi.", ipa: "ˈanak ˈitu ˈtiŋɡi", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "tinggi", base: "tinggi" }] }
+      - { target: "Rumah ini tinggi.", ipa: "ˈrumah ˈini ˈtiŋɡi", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "tinggi", base: "tinggi" }] }
+  - id: "id-1862"
+    target: "rendah"
+    ipa: "rənˈdah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Rumah itu rendah.", ipa: "ˈrumah ˈitu rənˈdah", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "rendah", base: "rendah" }] }
+      - { target: "Gelas ini rendah.", ipa: "ɡəˈlas ˈini rənˈdah", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "rendah", base: "rendah" }] }
+  - id: "id-1863"
+    target: "sempit"
+    ipa: "səmˈpit"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini sempit.", ipa: "ˈrumah ˈini səmˈpit", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "sempit", base: "sempit" }] }
+      - { target: "Rumah itu sempit sekali.", ipa: "ˈrumah ˈitu səmˈpit səˈkali", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "sempit", base: "sempit" }, { word: "sekali", base: "sekali" }] }
+  - id: "id-1864"
+    target: "baru"
+    ipa: "ˈbaru"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini baru.", ipa: "ˈrumah ˈini ˈbaru", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "baru", base: "baru" }] }
+      - { target: "Gelas ini baru.", ipa: "ɡəˈlas ˈini ˈbaru", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "baru", base: "baru" }] }
+  - id: "id-1865"
+    target: "lama"
+    ipa: "ˈlama"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah ini lama.", ipa: "ˈrumah ˈini ˈlama", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "lama", base: "lama" }] }
+      - { target: "Ibu tinggal di rumah lama.", ipa: "ˈibu ˈtiŋɡal di ˈrumah ˈlama", bases: [{ word: "Ibu", base: "ibu" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }, { word: "lama", base: "lama" }] }
+  - id: "id-1866"
+    target: "tua"
+    ipa: "ˈtua"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ayah saya tua.", ipa: "ˈajah ˈsaja ˈtua", bases: [{ word: "Ayah", base: "ayah" }, { word: "saya", base: "saya" }, { word: "tua", base: "tua" }] }
+      - { target: "Anjing itu tua.", ipa: "ˈandʒiŋ ˈitu ˈtua", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "tua", base: "tua" }] }
+  - id: "id-1867"
+    target: "muda"
+    ipa: "ˈmuda"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Anak itu muda.", ipa: "ˈanak ˈitu ˈmuda", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "muda", base: "muda" }] }
+      - { target: "Kakak saya muda.", ipa: "ˈkakak ˈsaja ˈmuda", bases: [{ word: "Kakak", base: "kakak" }, { word: "saya", base: "saya" }, { word: "muda", base: "muda" }] }
+  - id: "id-1868"
+    target: "cepat"
+    ipa: "tʃəˈpat"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Anjing itu cepat.", ipa: "ˈandʒiŋ ˈitu tʃəˈpat", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "cepat", base: "cepat" }] }
+      - { target: "Ayah makan cepat.", ipa: "ˈajah ˈmakan tʃəˈpat", bases: [{ word: "Ayah", base: "ayah" }, { word: "makan", base: "makan" }, { word: "cepat", base: "cepat" }] }
+  - id: "id-1869"
+    target: "lambat"
+    ipa: "ˈlambat"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Ibu makan lambat.", ipa: "ˈibu ˈmakan ˈlambat", bases: [{ word: "Ibu", base: "ibu" }, { word: "makan", base: "makan" }, { word: "lambat", base: "lambat" }] }
+      - { target: "Anjing itu lambat.", ipa: "ˈandʒiŋ ˈitu ˈlambat", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "lambat", base: "lambat" }] }
+  - id: "id-1870"
+    target: "mudah"
+    ipa: "ˈmudah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Bahasa Inggris mudah.", ipa: "baˈhasa ˈiŋɡris ˈmudah", bases: [{ word: "Bahasa", base: "bahasa" }, { word: "Inggris", base: "inggris" }, { word: "mudah", base: "mudah" }] }
+      - { target: "Ini mudah.", ipa: "ˈini ˈmudah", bases: [{ word: "Ini", base: "ini" }, { word: "mudah", base: "mudah" }] }
+  - id: "id-1871"
+    target: "sulit"
+    ipa: "ˈsulit"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Bahasa Inggris sulit.", ipa: "baˈhasa ˈiŋɡris ˈsulit", bases: [{ word: "Bahasa", base: "bahasa" }, { word: "Inggris", base: "inggris" }, { word: "sulit", base: "sulit" }] }
+      - { target: "Ini sulit.", ipa: "ˈini ˈsulit", bases: [{ word: "Ini", base: "ini" }, { word: "sulit", base: "sulit" }] }
+  - id: "id-1872"
+    target: "bagus"
+    ipa: "ˈbaɡus"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah ini bagus.", ipa: "ˈrumah ˈini ˈbaɡus", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "bagus", base: "bagus" }] }
+      - { target: "Air ini bagus.", ipa: "ˈair ˈini ˈbaɡus", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "bagus", base: "bagus" }] }
+  - id: "id-1873"
+    target: "buruk"
+    ipa: "ˈburuk"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Makanan ini buruk.", ipa: "maˈkanan ˈini ˈburuk", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "buruk", base: "buruk" }] }
+      - { target: "Nama ini buruk.", ipa: "ˈnama ˈini ˈburuk", bases: [{ word: "Nama", base: "nama" }, { word: "ini", base: "ini" }, { word: "buruk", base: "buruk" }] }
+  - id: "id-1874"
+    target: "jelek"
+    ipa: "dʒəˈlɛk"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Rumah itu jelek.", ipa: "ˈrumah ˈitu dʒəˈlɛk", bases: [{ word: "Rumah", base: "rumah" }, { word: "itu", base: "itu" }, { word: "jelek", base: "jelek" }] }
+      - { target: "Anjing itu jelek.", ipa: "ˈandʒiŋ ˈitu dʒəˈlɛk", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "jelek", base: "jelek" }] }
+  - id: "id-1875"
+    target: "indah"
+    ipa: "ˈindah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Rumah ini indah.", ipa: "ˈrumah ˈini ˈindah", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "indah", base: "indah" }] }
+      - { target: "Air ini indah.", ipa: "ˈair ˈini ˈindah", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "indah", base: "indah" }] }
+  - id: "id-1876"
+    target: "cantik"
+    ipa: "ˈtʃantik"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia cantik.", ipa: "ˈdia ˈtʃantik", bases: [{ word: "Dia", base: "dia" }, { word: "cantik", base: "cantik" }] }
+      - { target: "Ibu saya cantik.", ipa: "ˈibu ˈsaja ˈtʃantik", bases: [{ word: "Ibu", base: "ibu" }, { word: "saya", base: "saya" }, { word: "cantik", base: "cantik" }] }
+  - id: "id-1877"
+    target: "tampan"
+    ipa: "ˈtampan"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia tampan.", ipa: "ˈdia ˈtampan", bases: [{ word: "Dia", base: "dia" }, { word: "tampan", base: "tampan" }] }
+      - { target: "Kakak saya tampan.", ipa: "ˈkakak ˈsaja ˈtampan", bases: [{ word: "Kakak", base: "kakak" }, { word: "saya", base: "saya" }, { word: "tampan", base: "tampan" }] }
+  - id: "id-1878"
+    target: "bersih"
+    ipa: "bərˈsih"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini bersih.", ipa: "ɡəˈlas ˈini bərˈsih", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "bersih", base: "bersih" }] }
+      - { target: "Rumah ini bersih.", ipa: "ˈrumah ˈini bərˈsih", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "bersih", base: "bersih" }] }
+  - id: "id-1879"
+    target: "kotor"
+    ipa: "ˈkotor"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas itu kotor.", ipa: "ɡəˈlas ˈitu ˈkotor", bases: [{ word: "Gelas", base: "gelas" }, { word: "itu", base: "itu" }, { word: "kotor", base: "kotor" }] }
+      - { target: "Anjing itu kotor.", ipa: "ˈandʒiŋ ˈitu ˈkotor", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "kotor", base: "kotor" }] }
+  - id: "id-1880"
+    target: "panas"
+    ipa: "ˈpanas"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Air ini panas.", ipa: "ˈair ˈini ˈpanas", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "panas", base: "panas" }] }
+      - { target: "Makanan ini panas.", ipa: "maˈkanan ˈini ˈpanas", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "panas", base: "panas" }] }
+  - id: "id-1881"
+    target: "dingin"
+    ipa: "ˈdiŋin"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Air ini dingin.", ipa: "ˈair ˈini ˈdiŋin", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "dingin", base: "dingin" }] }
+      - { target: "Makanan itu dingin.", ipa: "maˈkanan ˈitu ˈdiŋin", bases: [{ word: "Makanan", base: "makanan" }, { word: "itu", base: "itu" }, { word: "dingin", base: "dingin" }] }
+  - id: "id-1882"
+    target: "hangat"
+    ipa: "ˈhaŋat"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Air ini hangat.", ipa: "ˈair ˈini ˈhaŋat", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "hangat", base: "hangat" }] }
+      - { target: "Makanan ini hangat.", ipa: "maˈkanan ˈini ˈhaŋat", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "hangat", base: "hangat" }] }
+  - id: "id-1883"
+    target: "sejuk"
+    ipa: "səˈdʒuk"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini sejuk.", ipa: "ˈrumah ˈini səˈdʒuk", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "sejuk", base: "sejuk" }] }
+      - { target: "Air ini sejuk.", ipa: "ˈair ˈini səˈdʒuk", bases: [{ word: "Air", base: "air" }, { word: "ini", base: "ini" }, { word: "sejuk", base: "sejuk" }] }
+  - id: "id-1884"
+    target: "basah"
+    ipa: "ˈbasah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini basah.", ipa: "ɡəˈlas ˈini ˈbasah", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "basah", base: "basah" }] }
+      - { target: "Anjing itu basah.", ipa: "ˈandʒiŋ ˈitu ˈbasah", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "basah", base: "basah" }] }
+  - id: "id-1885"
+    target: "kering"
+    ipa: "kəˈriŋ"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini kering.", ipa: "ɡəˈlas ˈini kəˈriŋ", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "kering", base: "kering" }] }
+      - { target: "Rumah ini kering.", ipa: "ˈrumah ˈini kəˈriŋ", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "kering", base: "kering" }] }
+  - id: "id-1886"
+    target: "mahal"
+    ipa: "ˈmahal"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Rumah ini mahal.", ipa: "ˈrumah ˈini ˈmahal", bases: [{ word: "Rumah", base: "rumah" }, { word: "ini", base: "ini" }, { word: "mahal", base: "mahal" }] }
+      - { target: "Harganya mahal.", ipa: "ˈharɡaɲa ˈmahal", bases: [{ word: "Harganya", base: "harga" }, { word: "mahal", base: "mahal" }] }
+  - id: "id-1887"
+    target: "murah"
+    ipa: "ˈmurah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Harganya murah.", ipa: "ˈharɡaɲa ˈmurah", bases: [{ word: "Harganya", base: "harga" }, { word: "murah", base: "murah" }] }
+      - { target: "Makanan ini murah.", ipa: "maˈkanan ˈini ˈmurah", bases: [{ word: "Makanan", base: "makanan" }, { word: "ini", base: "ini" }, { word: "murah", base: "murah" }] }
+  - id: "id-1888"
+    target: "berat"
+    ipa: "bəˈrat"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini berat.", ipa: "ɡəˈlas ˈini bəˈrat", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "berat", base: "berat" }] }
+      - { target: "Anak itu berat.", ipa: "ˈanak ˈitu bəˈrat", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "berat", base: "berat" }] }
+  - id: "id-1889"
+    target: "ringan"
+    ipa: "ˈriŋan"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Gelas ini ringan.", ipa: "ɡəˈlas ˈini ˈriŋan", bases: [{ word: "Gelas", base: "gelas" }, { word: "ini", base: "ini" }, { word: "ringan", base: "ringan" }] }
+      - { target: "Anak itu ringan.", ipa: "ˈanak ˈitu ˈriŋan", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "ringan", base: "ringan" }] }
+  - id: "id-1890"
+    target: "kaya"
+    ipa: "ˈkaja"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia kaya.", ipa: "ˈdia ˈkaja", bases: [{ word: "Dia", base: "dia" }, { word: "kaya", base: "kaya" }] }
+      - { target: "Ayah saya kaya.", ipa: "ˈajah ˈsaja ˈkaja", bases: [{ word: "Ayah", base: "ayah" }, { word: "saya", base: "saya" }, { word: "kaya", base: "kaya" }] }
+  - id: "id-1891"
+    target: "miskin"
+    ipa: "ˈmiskin"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia miskin.", ipa: "ˈdia ˈmiskin", bases: [{ word: "Dia", base: "dia" }, { word: "miskin", base: "miskin" }] }
+      - { target: "Ibu tidak miskin.", ipa: "ˈibu ˈtidak ˈmiskin", bases: [{ word: "Ibu", base: "ibu" }, { word: "tidak", base: "tidak" }, { word: "miskin", base: "miskin" }] }
+  - id: "id-1892"
+    target: "senang"
+    ipa: "səˈnaŋ"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia senang.", ipa: "ˈdia səˈnaŋ", bases: [{ word: "Dia", base: "dia" }, { word: "senang", base: "senang" }] }
+      - { target: "Saya senang bicara dengan kamu.", ipa: "ˈsaja səˈnaŋ biˈtʃara dəˈŋan ˈkamu", bases: [{ word: "Saya", base: "saya" }, { word: "senang", base: "senang" }, { word: "bicara", base: "bicara" }, { word: "dengan", base: "dengan" }, { word: "kamu", base: "kamu" }] }
+  - id: "id-1893"
+    target: "sedih"
+    ipa: "səˈdih"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia sedih.", ipa: "ˈdia səˈdih", bases: [{ word: "Dia", base: "dia" }, { word: "sedih", base: "sedih" }] }
+      - { target: "Ibu sedih.", ipa: "ˈibu səˈdih", bases: [{ word: "Ibu", base: "ibu" }, { word: "sedih", base: "sedih" }] }
+  - id: "id-1894"
+    target: "marah"
+    ipa: "ˈmarah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Ayah marah.", ipa: "ˈajah ˈmarah", bases: [{ word: "Ayah", base: "ayah" }, { word: "marah", base: "marah" }] }
+      - { target: "Dia marah.", ipa: "ˈdia ˈmarah", bases: [{ word: "Dia", base: "dia" }, { word: "marah", base: "marah" }] }
+  - id: "id-1895"
+    target: "takut"
+    ipa: "ˈtakut"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Saya takut.", ipa: "ˈsaja ˈtakut", bases: [{ word: "Saya", base: "saya" }, { word: "takut", base: "takut" }] }
+      - { target: "Anak itu takut.", ipa: "ˈanak ˈitu ˈtakut", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "takut", base: "takut" }] }
+  - id: "id-1896"
+    target: "lapar"
+    ipa: "ˈlapar"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Saya lapar.", ipa: "ˈsaja ˈlapar", bases: [{ word: "Saya", base: "saya" }, { word: "lapar", base: "lapar" }] }
+      - { target: "Anak saya lapar.", ipa: "ˈanak ˈsaja ˈlapar", bases: [{ word: "Anak", base: "anak" }, { word: "saya", base: "saya" }, { word: "lapar", base: "lapar" }] }
+  - id: "id-1897"
+    target: "haus"
+    ipa: "ˈhaus"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Saya haus.", ipa: "ˈsaja ˈhaus", bases: [{ word: "Saya", base: "saya" }, { word: "haus", base: "haus" }] }
+      - { target: "Anjing itu haus.", ipa: "ˈandʒiŋ ˈitu ˈhaus", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "haus", base: "haus" }] }
+  - id: "id-1898"
+    target: "lelah"
+    ipa: "ləˈlah"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya lelah.", ipa: "ˈsaja ləˈlah", bases: [{ word: "Saya", base: "saya" }, { word: "lelah", base: "lelah" }] }
+      - { target: "Ayah lelah.", ipa: "ˈajah ləˈlah", bases: [{ word: "Ayah", base: "ayah" }, { word: "lelah", base: "lelah" }] }
+  - id: "id-1899"
+    target: "capek"
+    ipa: "ˈtʃapek"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya capek.", ipa: "ˈsaja ˈtʃapek", bases: [{ word: "Saya", base: "saya" }, { word: "capek", base: "capek" }] }
+      - { target: "Ibu capek.", ipa: "ˈibu ˈtʃapek", bases: [{ word: "Ibu", base: "ibu" }, { word: "capek", base: "capek" }] }
+  - id: "id-1900"
+    target: "sakit"
+    ipa: "ˈsakit"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia sakit.", ipa: "ˈdia ˈsakit", bases: [{ word: "Dia", base: "dia" }, { word: "sakit", base: "sakit" }] }
+      - { target: "Anak saya sakit.", ipa: "ˈanak ˈsaja ˈsakit", bases: [{ word: "Anak", base: "anak" }, { word: "saya", base: "saya" }, { word: "sakit", base: "sakit" }] }
+  - id: "id-1901"
+    target: "pintar"
+    ipa: "ˈpintar"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Anak itu pintar.", ipa: "ˈanak ˈitu ˈpintar", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "pintar", base: "pintar" }] }
+      - { target: "Dia pintar.", ipa: "ˈdia ˈpintar", bases: [{ word: "Dia", base: "dia" }, { word: "pintar", base: "pintar" }] }
+  - id: "id-1902"
+    target: "bodoh"
+    ipa: "ˈbodoh"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia bodoh.", ipa: "ˈdia ˈbodoh", bases: [{ word: "Dia", base: "dia" }, { word: "bodoh", base: "bodoh" }] }
+      - { target: "Anjing itu bodoh.", ipa: "ˈandʒiŋ ˈitu ˈbodoh", bases: [{ word: "Anjing", base: "anjing" }, { word: "itu", base: "itu" }, { word: "bodoh", base: "bodoh" }] }
+  - id: "id-1903"
+    target: "malas"
+    ipa: "ˈmalas"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    bases: "self"
+    examples:
+      - { target: "Dia malas.", ipa: "ˈdia ˈmalas", bases: [{ word: "Dia", base: "dia" }, { word: "malas", base: "malas" }] }
+      - { target: "Anak itu malas.", ipa: "ˈanak ˈitu ˈmalas", bases: [{ word: "Anak", base: "anak" }, { word: "itu", base: "itu" }, { word: "malas", base: "malas" }] }
+  - id: "id-1904"
+    target: "benar"
+    ipa: "bəˈnar"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Itu benar.", ipa: "ˈitu bəˈnar", bases: [{ word: "Itu", base: "itu" }, { word: "benar", base: "benar" }] }
+      - { target: "Kamu benar.", ipa: "ˈkamu bəˈnar", bases: [{ word: "Kamu", base: "kamu" }, { word: "benar", base: "benar" }] }
+  - id: "id-1905"
+    target: "betul"
+    ipa: "bəˈtul"
+    pos: "adj"
+    tags: ["adj", "describing"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Itu betul.", ipa: "ˈitu bəˈtul", bases: [{ word: "Itu", base: "itu" }, { word: "betul", base: "betul" }] }
+      - { target: "Kamu betul.", ipa: "ˈkamu bəˈtul", bases: [{ word: "Kamu", base: "kamu" }, { word: "betul", base: "betul" }] }

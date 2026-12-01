@@ -1,0 +1,96 @@
+schema: 1
+id: "id-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1580"
+    target: "umur"
+    ipa: "ˈumur"
+    pos: "noun"
+    tags: ["noun", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Berapa umur kamu?", ipa: "bəˈrapa ˈumur ˈkamu", bases: [{ word: "Berapa", base: "berapa" }, { word: "umur", base: "umur" }, { word: "kamu", base: "kamu" }] }
+      - { target: "Umur saya dua puluh.", ipa: "ˈumur ˈsaja ˈdua ˈpuluh", bases: [{ word: "Umur", base: "umur" }, { word: "saya", base: "saya" }, { word: "dua", base: "dua" }, { word: "puluh", base: "puluh" }] }
+  - id: "id-1581"
+    target: "usia"
+    ipa: "uˈsia"
+    pos: "noun"
+    tags: ["noun", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Usia kamu berapa?", ipa: "uˈsia ˈkamu bəˈrapa", bases: [{ word: "Usia", base: "usia" }, { word: "kamu", base: "kamu" }, { word: "berapa", base: "berapa" }] }
+      - { target: "Usia ibu berapa?", ipa: "uˈsia ˈibu bəˈrapa", bases: [{ word: "Usia", base: "usia" }, { word: "ibu", base: "ibu" }, { word: "berapa", base: "berapa" }] }
+  - id: "id-1582"
+    target: "asal"
+    ipa: "ˈasal"
+    pos: "noun"
+    tags: ["noun", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Asal kamu dari mana?", ipa: "ˈasal ˈkamu ˈdari ˈmana", bases: [{ word: "Asal", base: "asal" }, { word: "kamu", base: "kamu" }, { word: "dari", base: "dari" }, { word: "mana", base: "mana" }] }
+      - { target: "Asal saya dari sini.", ipa: "ˈasal ˈsaja ˈdari ˈsini", bases: [{ word: "Asal", base: "asal" }, { word: "saya", base: "saya" }, { word: "dari", base: "dari" }, { word: "sini", base: "sini" }] }
+  - id: "id-1583"
+    target: "tinggal"
+    ipa: "ˈtiŋɡal"
+    pos: "verb"
+    tags: ["verb", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tinggal di rumah.", ipa: "ˈsaja ˈtiŋɡal di ˈrumah", bases: [{ word: "Saya", base: "saya" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Kamu tinggal di mana?", ipa: "ˈkamu ˈtiŋɡal di ˈmana", bases: [{ word: "Kamu", base: "kamu" }, { word: "tinggal", base: "tinggal" }, { word: "di", base: "di" }, { word: "mana", base: "mana" }] }
+  - id: "id-1584"
+    target: "bahasa"
+    ipa: "baˈhasa"
+    pos: "noun"
+    tags: ["noun", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kamu bicara bahasa apa?", ipa: "ˈkamu biˈtʃara baˈhasa ˈapa", bases: [{ word: "Kamu", base: "kamu" }, { word: "bicara", base: "bicara" }, { word: "bahasa", base: "bahasa" }, { word: "apa", base: "apa" }] }
+      - { target: "Saya bicara bahasa Inggris.", ipa: "ˈsaja biˈtʃara baˈhasa ˈiŋɡris", bases: [{ word: "Saya", base: "saya" }, { word: "bicara", base: "bicara" }, { word: "bahasa", base: "bahasa" }, { word: "Inggris", base: "inggris" }] }
+  - id: "id-1585"
+    target: "suka"
+    ipa: "ˈsuka"
+    pos: "verb"
+    tags: ["verb", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya suka makanan.", ipa: "ˈsaja ˈsuka maˈkanan", bases: [{ word: "Saya", base: "saya" }, { word: "suka", base: "suka" }, { word: "makanan", base: "makanan" }] }
+      - { target: "Saya suka makan.", ipa: "ˈsaja ˈsuka ˈmakan", bases: [{ word: "Saya", base: "saya" }, { word: "suka", base: "suka" }, { word: "makan", base: "makan" }] }
+  - id: "id-1586"
+    target: "lahir"
+    ipa: "ˈlahir"
+    pos: "verb"
+    tags: ["verb", "about-me"]
+    bases: "self"
+    examples:
+      - { target: "Saya lahir di sini.", ipa: "ˈsaja ˈlahir di ˈsini", bases: [{ word: "Saya", base: "saya" }, { word: "lahir", base: "lahir" }, { word: "di", base: "di" }, { word: "sini", base: "sini" }] }
+      - { target: "Anak saya lahir di rumah.", ipa: "ˈanak ˈsaja ˈlahir di ˈrumah", bases: [{ word: "Anak", base: "anak" }, { word: "saya", base: "saya" }, { word: "lahir", base: "lahir" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1587"
+    target: "kenal"
+    ipa: "kəˈnal"
+    pos: "verb"
+    tags: ["verb", "about-me"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya kenal ibu kamu.", ipa: "ˈsaja kəˈnal ˈibu ˈkamu", bases: [{ word: "Saya", base: "saya" }, { word: "kenal", base: "kenal" }, { word: "ibu", base: "ibu" }, { word: "kamu", base: "kamu" }] }
+      - { target: "Kamu kenal dia?", ipa: "ˈkamu kəˈnal ˈdia", bases: [{ word: "Kamu", base: "kamu" }, { word: "kenal", base: "kenal" }, { word: "dia", base: "dia" }] }

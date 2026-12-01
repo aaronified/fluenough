@@ -1,0 +1,428 @@
+schema: 1
+id: "id-en-quantities"
+kind: "layer"
+core: "id-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Quantities"
+description: "Indonesian words for the theme quantities, with an English meaning and two example sentences for each. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "id-1790":
+    native: "many; much"
+    examples:
+      "Banyak orang.":
+        native: "Many people."
+        bases:
+          "Banyak": "many"
+          "orang": "person"
+      "Air ini banyak.":
+        native: "There is a lot of this water."
+        bases:
+          "Air": "water"
+          "ini": "this"
+          "banyak": "many"
+  "id-1791":
+    native: "little; few"
+    examples:
+      "Tolong air sedikit.":
+        native: "A little water, please."
+        bases:
+          "Tolong": "please"
+          "air": "water"
+          "sedikit": "little"
+      "Saya tahu sedikit.":
+        native: "I know a little."
+        bases:
+          "Saya": "I"
+          "tahu": "know"
+          "sedikit": "little"
+  "id-1792":
+    native: "some; a few"
+    examples:
+      "Beberapa orang tahu.":
+        native: "Some people know."
+        bases:
+          "Beberapa": "some"
+          "orang": "person"
+          "tahu": "know"
+      "Saya punya beberapa gelas.":
+        native: "I have a few glasses."
+        bases:
+          "Saya": "I"
+          "punya": "have"
+          "beberapa": "some"
+          "gelas": "glass"
+  "id-1793":
+    native: "part; some of"
+    examples:
+      "Sebagian orang makan.":
+        native: "Some people eat."
+        bases:
+          "Sebagian": "part"
+          "orang": "person"
+          "makan": "eat"
+      "Sebagian air ini.":
+        native: "Part of this water."
+        bases:
+          "Sebagian": "part"
+          "air": "water"
+          "ini": "this"
+  "id-1794":
+    native: "same"
+    examples:
+      "Gelas ini sama.":
+        native: "This glass is the same."
+        bases:
+          "Gelas": "glass"
+          "ini": "this"
+          "sama": "same"
+      "Rumah kami sama.":
+        native: "Our house is the same."
+        bases:
+          "Rumah": "house"
+          "kami": "our"
+          "sama": "same"
+  "id-1795":
+    native: "different"
+    examples:
+      "Rumah ini beda.":
+        native: "This house is different."
+        bases:
+          "Rumah": "house"
+          "ini": "this"
+          "beda": "different"
+      "Ini beda dengan itu.":
+        native: "This is different from that."
+        bases:
+          "Ini": "this"
+          "beda": "different"
+          "dengan": "with"
+          "itu": "that"
+  "id-1796":
+    native: "full"
+    examples:
+      "Gelas ini penuh.":
+        native: "This glass is full."
+        bases:
+          "Gelas": "glass"
+          "ini": "this"
+          "penuh": "full"
+      "Rumah ini penuh orang.":
+        native: "This house is full of people."
+        bases:
+          "Rumah": "house"
+          "ini": "this"
+          "penuh": "full"
+          "orang": "person"
+  "id-1797":
+    native: "empty"
+    examples:
+      "Gelas ini kosong.":
+        native: "This glass is empty."
+        bases:
+          "Gelas": "glass"
+          "ini": "this"
+          "kosong": "empty"
+      "Rumah itu kosong.":
+        native: "That house is empty."
+        bases:
+          "Rumah": "house"
+          "itu": "that"
+          "kosong": "empty"
+  "id-1798":
+    native: "run out; finish"
+    notes:
+      "n1": "Habis means finished or used up, as in makanan habis, the food is finished."
+    examples:
+      "Makanan habis.":
+        native: "The food is finished."
+        bases:
+          "Makanan": "food"
+          "habis": "run out"
+      "Air habis.":
+        native: "The water has run out."
+        bases:
+          "Air": "water"
+          "habis": "run out"
+  "id-1799":
+    native: "leftover; rest"
+    examples:
+      "Ini sisa makanan.":
+        native: "This is leftover food."
+        bases:
+          "Ini": "this"
+          "sisa": "leftover"
+          "makanan": "food"
+      "Ini sisa air.":
+        native: "This is leftover water."
+        bases:
+          "Ini": "this"
+          "sisa": "leftover"
+          "air": "water"
+  "id-1800":
+    native: "total; number"
+    examples:
+      "Jumlah orang di sini banyak.":
+        native: "The number of people here is large."
+        bases:
+          "Jumlah": "total"
+          "orang": "person"
+          "di": "at"
+          "sini": "here"
+          "banyak": "many"
+      "Saya tahu jumlah gelas.":
+        native: "I know the number of glasses."
+        bases:
+          "Saya": "I"
+          "tahu": "know"
+          "jumlah": "total"
+          "gelas": "glass"
+  "id-1801":
+    native: "dozen"
+    examples:
+      "Satu lusin gelas.":
+        native: "A dozen glasses."
+        bases:
+          "Satu": "one"
+          "lusin": "dozen"
+          "gelas": "glass"
+      "Saya punya dua lusin gelas.":
+        native: "I have two dozen glasses."
+        bases:
+          "Saya": "I"
+          "punya": "have"
+          "dua": "two"
+          "lusin": "dozen"
+          "gelas": "glass"
+  "id-1802":
+    native: "pair"
+    examples:
+      "Saya punya dua pasang gelas.":
+        native: "I have two pairs of glasses."
+        bases:
+          "Saya": "I"
+          "punya": "have"
+          "dua": "two"
+          "pasang": "pair"
+          "gelas": "glass"
+      "Satu pasang gelas.":
+        native: "A pair of glasses."
+        bases:
+          "Satu": "one"
+          "pasang": "pair"
+          "gelas": "glass"
+  "id-1803":
+    native: "time (an occurrence)"
+    notes:
+      "n1": "Kali counts how many times, as in dua kali, twice."
+    examples:
+      "Saya makan dua kali.":
+        native: "I eat twice."
+        bases:
+          "Saya": "I"
+          "makan": "eat"
+          "dua": "two"
+          "kali": "time"
+      "Saya makan lima kali.":
+        native: "I eat five times."
+        bases:
+          "Saya": "I"
+          "makan": "eat"
+          "lima": "five"
+          "kali": "time"
+  "id-1804":
+    native: "per; each"
+    notes:
+      "n1": "Per means per or each, as in per gelas, per glass."
+    examples:
+      "Harganya dua ribu per gelas.":
+        native: "The price is two thousand per glass."
+        bases:
+          "Harganya": "its price"
+          "dua": "two"
+          "ribu": "thousand"
+          "per": "per"
+          "gelas": "glass"
+      "Harganya lima ribu per orang.":
+        native: "The price is five thousand per person."
+        bases:
+          "Harganya": "its price"
+          "lima": "five"
+          "ribu": "thousand"
+          "per": "per"
+          "orang": "person"
+  "id-1805":
+    native: "free"
+    examples:
+      "Air ini gratis.":
+        native: "This water is free."
+        bases:
+          "Air": "water"
+          "ini": "this"
+          "gratis": "free"
+      "Makanan ini gratis.":
+        native: "This food is free."
+        bases:
+          "Makanan": "food"
+          "ini": "this"
+          "gratis": "free"
+  "id-1806":
+    native: "all; every kind of"
+    examples:
+      "Saya tahu segala nama.":
+        native: "I know every name."
+        bases:
+          "Saya": "I"
+          "tahu": "know"
+          "segala": "all"
+          "nama": "name"
+      "Segala gelas penuh.":
+        native: "Every glass is full."
+        bases:
+          "Segala": "all"
+          "gelas": "glass"
+          "penuh": "full"
+  "id-1807":
+    native: "group"
+    examples:
+      "Kelompok ini kecil.":
+        native: "This group is small."
+        bases:
+          "Kelompok": "group"
+          "ini": "this"
+          "kecil": "small"
+      "Saya kenal kelompok itu.":
+        native: "I know that group."
+        bases:
+          "Saya": "I"
+          "kenal": "know"
+          "kelompok": "group"
+          "itu": "that"
+  "id-1808":
+    native: "metre"
+    examples:
+      "Rumah ini dua puluh meter.":
+        native: "This house is twenty metres."
+        bases:
+          "Rumah": "house"
+          "ini": "this"
+          "dua": "two"
+          "puluh": "-ty"
+          "meter": "metre"
+      "Ini satu meter.":
+        native: "This is one metre."
+        bases:
+          "Ini": "this"
+          "satu": "one"
+          "meter": "metre"
+  "id-1809":
+    native: "litre"
+    notes:
+      "n1": "Liter and gram are units of measure. The number comes before them, as in dua liter, two litres."
+    examples:
+      "Air ini satu liter.":
+        native: "This water is one litre."
+        bases:
+          "Air": "water"
+          "ini": "this"
+          "satu": "one"
+          "liter": "litre"
+      "Harganya dua ribu per liter.":
+        native: "The price is two thousand per litre."
+        bases:
+          "Harganya": "its price"
+          "dua": "two"
+          "ribu": "thousand"
+          "per": "per"
+          "liter": "litre"
+  "id-1810":
+    native: "gram"
+    examples:
+      "Ini satu gram.":
+        native: "This is one gram."
+        bases:
+          "Ini": "this"
+          "satu": "one"
+          "gram": "gram"
+      "Ini dua gram.":
+        native: "This is two grams."
+        bases:
+          "Ini": "this"
+          "dua": "two"
+          "gram": "gram"
+  "id-1811":
+    native: "distance"
+    examples:
+      "Jarak rumah ini kecil.":
+        native: "The distance to this house is small."
+        bases:
+          "Jarak": "distance"
+          "rumah": "house"
+          "ini": "this"
+          "kecil": "small"
+      "Jarak ini besar.":
+        native: "This distance is large."
+        bases:
+          "Jarak": "distance"
+          "ini": "this"
+          "besar": "big"
+  "id-1812":
+    native: "wide"
+    examples:
+      "Rumah ini lebar.":
+        native: "This house is wide."
+        bases:
+          "Rumah": "house"
+          "ini": "this"
+          "lebar": "wide"
+      "Rumah ini lebar sekali.":
+        native: "This house is very wide."
+        bases:
+          "Rumah": "house"
+          "ini": "this"
+          "lebar": "wide"
+          "sekali": "very"
+  "id-1813":
+    native: "at least"
+    examples:
+      "Minimal dua gelas.":
+        native: "At least two glasses."
+        bases:
+          "Minimal": "at least"
+          "dua": "two"
+          "gelas": "glass"
+      "Harganya minimal dua ribu.":
+        native: "The price is at least two thousand."
+        bases:
+          "Harganya": "its price"
+          "minimal": "at least"
+          "dua": "two"
+          "ribu": "thousand"
+  "id-1814":
+    native: "at most"
+    examples:
+      "Maksimal dua gelas.":
+        native: "At most two glasses."
+        bases:
+          "Maksimal": "at most"
+          "dua": "two"
+          "gelas": "glass"
+      "Harganya maksimal sepuluh ribu.":
+        native: "The price is at most ten thousand."
+        bases:
+          "Harganya": "its price"
+          "maksimal": "at most"
+          "sepuluh": "ten"
+          "ribu": "thousand"
+  "id-1815":
+    native: "half"
+    notes:
+      "n1": "Separuh and setengah both mean half."
+    examples:
+      "Saya minum separuh air.":
+        native: "I drink half the water."
+        bases: { "Saya": "I", "minum": "drink", "separuh": "half", "air": "water" }
+      "Separuh orang di sini.":
+        native: "Half the people are here."
+        bases: { "Separuh": "half", "orang": "people", "di": "at", "sini": "here" }

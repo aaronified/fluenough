@@ -1,0 +1,279 @@
+schema: 1
+id: "id-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-1370"
+    target: "aku"
+    ipa: "ˈaku"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Aku makan di rumah.", ipa: "ˈaku ˈmakan di ˈrumah", bases: [{ word: "Aku", base: "aku" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Aku tidak tahu.", ipa: "ˈaku ˈtidak ˈtahu", bases: [{ word: "Aku", base: "aku" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1371"
+    target: "kau"
+    ipa: "ˈkau"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kau tahu?", ipa: "ˈkau ˈtahu", bases: [{ word: "Kau", base: "kau" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Kau makan di rumah.", ipa: "ˈkau ˈmakan di ˈrumah", bases: [{ word: "Kau", base: "kau" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1372"
+    target: "kita"
+    ipa: "ˈkita"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kita makan di rumah.", ipa: "ˈkita ˈmakan di ˈrumah", bases: [{ word: "Kita", base: "kita" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Kita tahu nama dia.", ipa: "ˈkita ˈtahu ˈnama ˈdia", bases: [{ word: "Kita", base: "kita" }, { word: "tahu", base: "tahu" }, { word: "nama", base: "nama" }, { word: "dia", base: "dia" }] }
+  - id: "id-1373"
+    target: "kalian"
+    ipa: "kaˈlian"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    bases: "self"
+    examples:
+      - { target: "Kalian tahu?", ipa: "kaˈlian ˈtahu", bases: [{ word: "Kalian", base: "kalian" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Kalian makan di rumah.", ipa: "kaˈlian ˈmakan di ˈrumah", bases: [{ word: "Kalian", base: "kalian" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1374"
+    target: "beliau"
+    ipa: "bəˈliau"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Beliau ibu saya.", ipa: "bəˈliau ˈibu ˈsaja", bases: [{ word: "Beliau", base: "beliau" }, { word: "ibu", base: "ibu" }, { word: "saya", base: "saya" }] }
+      - { target: "Beliau makan di rumah.", ipa: "bəˈliau ˈmakan di ˈrumah", bases: [{ word: "Beliau", base: "beliau" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1375"
+    target: "ia"
+    ipa: "ˈia"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ia tahu nama saya.", ipa: "ˈia ˈtahu ˈnama ˈsaja", bases: [{ word: "Ia", base: "ia" }, { word: "tahu", base: "tahu" }, { word: "nama", base: "nama" }, { word: "saya", base: "saya" }] }
+      - { target: "Ia makan di rumah.", ipa: "ˈia ˈmakan di ˈrumah", bases: [{ word: "Ia", base: "ia" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1376"
+    target: "itu"
+    ipa: "ˈitu"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Itu apa?", ipa: "ˈitu ˈapa", bases: [{ word: "Itu", base: "itu" }, { word: "apa", base: "apa" }] }
+      - { target: "Itu rumah saya.", ipa: "ˈitu ˈrumah ˈsaja", bases: [{ word: "Itu", base: "itu" }, { word: "rumah", base: "rumah" }, { word: "saya", base: "saya" }] }
+  - id: "id-1377"
+    target: "ini"
+    ipa: "ˈini"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini apa?", ipa: "ˈini ˈapa", bases: [{ word: "Ini", base: "ini" }, { word: "apa", base: "apa" }] }
+      - { target: "Ini nama saya.", ipa: "ˈini ˈnama ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "nama", base: "nama" }, { word: "saya", base: "saya" }] }
+  - id: "id-1378"
+    target: "semua"
+    ipa: "səˈmua"
+    pos: "adj"
+    tags: ["adj", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Semua orang makan.", ipa: "səˈmua ˈoraŋ ˈmakan", bases: [{ word: "Semua", base: "semua" }, { word: "orang", base: "orang" }, { word: "makan", base: "makan" }] }
+      - { target: "Saya tahu semua nama.", ipa: "ˈsaja ˈtahu səˈmua ˈnama", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "semua", base: "semua" }, { word: "nama", base: "nama" }] }
+  - id: "id-1379"
+    target: "semuanya"
+    ipa: "səˈmuaɲa"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tahu semuanya.", ipa: "ˈsaja ˈtahu səˈmuaɲa", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "semuanya", base: "semuanya" }] }
+      - { target: "Semuanya makan di rumah.", ipa: "səˈmuaɲa ˈmakan di ˈrumah", bases: [{ word: "Semuanya", base: "semuanya" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1380"
+    target: "sesuatu"
+    ipa: "səsuˈatu"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    bases: "self"
+    examples:
+      - { target: "Kamu makan sesuatu?", ipa: "ˈkamu ˈmakan səsuˈatu", bases: [{ word: "Kamu", base: "kamu" }, { word: "makan", base: "makan" }, { word: "sesuatu", base: "sesuatu" }] }
+      - { target: "Saya tahu sesuatu.", ipa: "ˈsaja ˈtahu səsuˈatu", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "sesuatu", base: "sesuatu" }] }
+  - id: "id-1381"
+    target: "seseorang"
+    ipa: "səsəˈoraŋ"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    bases: "self"
+    examples:
+      - { target: "Seseorang tahu.", ipa: "səsəˈoraŋ ˈtahu", bases: [{ word: "Seseorang", base: "seseorang" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Saya bicara dengan seseorang.", ipa: "ˈsaja biˈtʃara dəˈŋan səsəˈoraŋ", bases: [{ word: "Saya", base: "saya" }, { word: "bicara", base: "bicara" }, { word: "dengan", base: "dengan" }, { word: "seseorang", base: "seseorang" }] }
+  - id: "id-1382"
+    target: "sendiri"
+    ipa: "sənˈdiri"
+    pos: "adj"
+    tags: ["adj", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya makan sendiri.", ipa: "ˈsaja ˈmakan sənˈdiri", bases: [{ word: "Saya", base: "saya" }, { word: "makan", base: "makan" }, { word: "sendiri", base: "sendiri" }] }
+      - { target: "Ini rumah saya sendiri.", ipa: "ˈini ˈrumah ˈsaja sənˈdiri", bases: [{ word: "Ini", base: "ini" }, { word: "rumah", base: "rumah" }, { word: "saya", base: "saya" }, { word: "sendiri", base: "sendiri" }] }
+  - id: "id-1383"
+    target: "diriku"
+    ipa: "ˈdiriku"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya tahu diriku.", ipa: "ˈsaja ˈtahu ˈdiriku", bases: [{ word: "Saya", base: "saya" }, { word: "tahu", base: "tahu" }, { word: "diriku", base: "diriku" }] }
+      - { target: "Saya bicara dengan diriku.", ipa: "ˈsaja biˈtʃara dəˈŋan ˈdiriku", bases: [{ word: "Saya", base: "saya" }, { word: "bicara", base: "bicara" }, { word: "dengan", base: "dengan" }, { word: "diriku", base: "diriku" }] }
+  - id: "id-1384"
+    target: "dirimu"
+    ipa: "ˈdirimu"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Kamu tahu dirimu.", ipa: "ˈkamu ˈtahu ˈdirimu", bases: [{ word: "Kamu", base: "kamu" }, { word: "tahu", base: "tahu" }, { word: "dirimu", base: "dirimu" }] }
+      - { target: "Kamu bantu dirimu.", ipa: "ˈkamu ˈbantu ˈdirimu", bases: [{ word: "Kamu", base: "kamu" }, { word: "bantu", base: "bantu" }, { word: "dirimu", base: "dirimu" }] }
+  - id: "id-1385"
+    target: "orang"
+    ipa: "ˈoraŋ"
+    pos: "noun"
+    tags: ["noun", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia orang baik.", ipa: "ˈdia ˈoraŋ ˈbaik", bases: [{ word: "Dia", base: "dia" }, { word: "orang", base: "orang" }, { word: "baik", base: "baik" }] }
+      - { target: "Saya punya dua orang anak.", ipa: "ˈsaja ˈpuɲa ˈdua ˈoraŋ ˈanak", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "dua", base: "dua" }, { word: "orang", base: "orang" }, { word: "anak", base: "anak" }] }
+  - id: "id-1386"
+    target: "lain"
+    ipa: "ˈlain"
+    pos: "adj"
+    tags: ["adj", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini yang lain.", ipa: "ˈini jaŋ ˈlain", bases: [{ word: "Ini", base: "ini" }, { word: "yang", base: "yang" }, { word: "lain", base: "lain" }] }
+      - { target: "Saya tidak tahu nama lain.", ipa: "ˈsaja ˈtidak ˈtahu ˈnama ˈlain", bases: [{ word: "Saya", base: "saya" }, { word: "tidak", base: "tidak" }, { word: "tahu", base: "tahu" }, { word: "nama", base: "nama" }, { word: "lain", base: "lain" }] }
+  - id: "id-1387"
+    target: "seorang"
+    ipa: "səˈoraŋ"
+    pos: "adj"
+    tags: ["adj", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dia seorang mahasiswa.", ipa: "ˈdia səˈoraŋ mahaˈsiswa", bases: [{ word: "Dia", base: "dia" }, { word: "seorang", base: "seorang" }, { word: "mahasiswa", base: "mahasiswa" }] }
+      - { target: "Dia seorang ibu.", ipa: "ˈdia səˈoraŋ ˈibu", bases: [{ word: "Dia", base: "dia" }, { word: "seorang", base: "seorang" }, { word: "ibu", base: "ibu" }] }
+  - id: "id-1388"
+    target: "sebuah"
+    ipa: "səˈbuah"
+    pos: "adj"
+    tags: ["adj", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini sebuah rumah.", ipa: "ˈini səˈbuah ˈrumah", bases: [{ word: "Ini", base: "ini" }, { word: "sebuah", base: "sebuah" }, { word: "rumah", base: "rumah" }] }
+      - { target: "Saya punya sebuah gelas.", ipa: "ˈsaja ˈpuɲa səˈbuah ɡəˈlas", bases: [{ word: "Saya", base: "saya" }, { word: "punya", base: "punya" }, { word: "sebuah", base: "sebuah" }, { word: "gelas", base: "gelas" }] }
+  - id: "id-1389"
+    target: "para"
+    ipa: "ˈpara"
+    pos: "particle"
+    tags: ["particle", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Para mahasiswa makan.", ipa: "ˈpara mahaˈsiswa ˈmakan", bases: [{ word: "Para", base: "para" }, { word: "mahasiswa", base: "mahasiswa" }, { word: "makan", base: "makan" }] }
+      - { target: "Para ibu tahu.", ipa: "ˈpara ˈibu ˈtahu", bases: [{ word: "Para", base: "para" }, { word: "ibu", base: "ibu" }, { word: "tahu", base: "tahu" }] }
+  - id: "id-1390"
+    target: "setiap"
+    ipa: "səˈtiap"
+    pos: "adj"
+    tags: ["adj", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Setiap orang tahu nama saya.", ipa: "səˈtiap ˈoraŋ ˈtahu ˈnama ˈsaja", bases: [{ word: "Setiap", base: "setiap" }, { word: "orang", base: "orang" }, { word: "tahu", base: "tahu" }, { word: "nama", base: "nama" }, { word: "saya", base: "saya" }] }
+      - { target: "Kami makan setiap pagi.", ipa: "ˈkami ˈmakan səˈtiap ˈpaɡi", bases: [{ word: "Kami", base: "kami" }, { word: "makan", base: "makan" }, { word: "setiap", base: "setiap" }, { word: "pagi", base: "pagi" }] }
+  - id: "id-1391"
+    target: "anda"
+    ipa: "ˈanda"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Apa kabar, Anda?", ipa: "ˈapa ˈkabar ˈanda", bases: [{ word: "Apa", base: "apa" }, { word: "kabar", base: "kabar" }, { word: "Anda", base: "anda" }] }
+      - { target: "Anda makan di rumah?", ipa: "ˈanda ˈmakan di ˈrumah", bases: [{ word: "Anda", base: "anda" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1392"
+    target: "elo"
+    ipa: "əˈlo"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Elo tahu?", ipa: "əˈlo ˈtahu", bases: [{ word: "Elo", base: "elo" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Elo makan di rumah?", ipa: "əˈlo ˈmakan di ˈrumah", bases: [{ word: "Elo", base: "elo" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1393"
+    target: "gua"
+    ipa: "ˈɡua"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Gua tahu.", ipa: "ˈɡua ˈtahu", bases: [{ word: "Gua", base: "gua" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Gua makan di rumah.", ipa: "ˈɡua ˈmakan di ˈrumah", bases: [{ word: "Gua", base: "gua" }, { word: "makan", base: "makan" }, { word: "di", base: "di" }, { word: "rumah", base: "rumah" }] }
+  - id: "id-1394"
+    target: "lu"
+    ipa: "lu"
+    pos: "pron"
+    tags: ["pron", "pronouns"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Lu tahu?", ipa: "lu ˈtahu", bases: [{ word: "Lu", base: "lu" }, { word: "tahu", base: "tahu" }] }
+      - { target: "Lu mau makan?", ipa: "lu ˈmau ˈmakan", bases: [{ word: "Lu", base: "lu" }, { word: "mau", base: "mau" }, { word: "makan", base: "makan" }] }

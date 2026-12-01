@@ -1,0 +1,175 @@
+schema: 1
+id: "id-en-questions"
+kind: "layer"
+core: "id-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Questions"
+description: "Indonesian words for the theme questions, with an English meaning and two example sentences for each. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "id-1300":
+    native: "who"
+    examples:
+      "Siapa dia?":
+        native: "Who is he?"
+        bases:
+          "Siapa": "who"
+          "dia": "he or she"
+      "Siapa ibu kamu?":
+        native: "Who is your mother?"
+        bases:
+          "Siapa": "who"
+          "ibu": "mother"
+          "kamu": "your"
+  "id-1301":
+    native: "where"
+    notes:
+      "n1": "Mana alone asks where or which. To ask where something is, people say di mana."
+    examples:
+      "Di mana toilet?":
+        native: "Where is the toilet?"
+        bases:
+          "Di": "at"
+          "mana": "where"
+          "toilet": "toilet"
+      "Rumah kamu di mana?":
+        native: "Where is your house?"
+        bases:
+          "Rumah": "house"
+          "kamu": "your"
+          "di": "at"
+          "mana": "where"
+  "id-1302":
+    native: "when"
+    examples:
+      "Kapan kamu makan?":
+        native: "When do you eat?"
+        bases:
+          "Kapan": "when"
+          "kamu": "you"
+          "makan": "eat"
+      "Kapan dia makan?":
+        native: "When does she eat?"
+        bases:
+          "Kapan": "when"
+          "dia": "he or she"
+          "makan": "eat"
+  "id-1303":
+    native: "when"
+    notes:
+      "n1": "Bila means the same as kapan, when. Kapan is the everyday word, and bila is less common."
+    examples:
+      "Bila ibu makan?":
+        native: "When does mother eat?"
+        bases:
+          "Bila": "when"
+          "ibu": "mother"
+          "makan": "eat"
+      "Bila kamu makan?":
+        native: "When do you eat?"
+        bases:
+          "Bila": "when"
+          "kamu": "you"
+          "makan": "eat"
+  "id-1304":
+    native: "why"
+    notes:
+      "n1": "Mengapa and kenapa both mean why. Mengapa is the more formal of the two."
+    examples:
+      "Mengapa kamu tidak makan?":
+        native: "Why don't you eat?"
+        bases:
+          "Mengapa": "why"
+          "kamu": "you"
+          "tidak": "not"
+          "makan": "eat"
+      "Mengapa ibu tidak makan?":
+        native: "Why doesn't mother eat?"
+        bases:
+          "Mengapa": "why"
+          "ibu": "mother"
+          "tidak": "not"
+          "makan": "eat"
+  "id-1305":
+    native: "why (informal)"
+    notes:
+      "n1": "Kenapa is the everyday word for why. Mengapa is the more formal one."
+    examples:
+      "Kenapa kamu bicara bahasa Inggris?":
+        native: "Why do you speak English?"
+        bases:
+          "Kenapa": "why"
+          "kamu": "you"
+          "bicara": "speak"
+          "bahasa": "language"
+          "Inggris": "English"
+      "Kenapa tidak?":
+        native: "Why not?"
+        bases:
+          "Kenapa": "why"
+          "tidak": "not"
+  "id-1306":
+    native: "how many; how much"
+    notes:
+      "n1": "Berapa comes after the thing counted, as in anak berapa, how many children."
+    examples:
+      "Harganya berapa?":
+        native: "How much is it?"
+        bases:
+          "Harganya": "its price"
+          "berapa": "how many"
+      "Anak kamu berapa?":
+        native: "How many children do you have?"
+        bases:
+          "Anak": "child"
+          "kamu": "your"
+          "berapa": "how many"
+  "id-1307":
+    native: "how; in what way"
+    examples:
+      "Bagaimana kabar kamu?":
+        native: "How are you?"
+        bases:
+          "Bagaimana": "how"
+          "kabar": "news"
+          "kamu": "your"
+      "Bagaimana kabar ibu?":
+        native: "How is mother?"
+        bases:
+          "Bagaimana": "how"
+          "kabar": "news"
+          "ibu": "mother"
+  "id-1308":
+    native: "question marker for yes/no questions"
+    notes:
+      "n1": "Apakah turns a statement into a yes or no question, as in Apakah kamu makan?, are you eating? Apa on its own asks what."
+    examples:
+      "Apakah kamu makan?":
+        native: "Are you eating?"
+        bases: { "Apakah": "question marker for yes/no questions", "kamu": "you", "makan": "eat" }
+      "Apakah ini rumah kamu?":
+        native: "Is this your house?"
+        bases: { "Apakah": "question marker for yes/no questions", "ini": "this", "rumah": "house", "kamu": "your" }
+  "id-1309":
+    native: "how (informal)"
+    notes:
+      "n1": "Gimana is an informal spelling of bagaimana, how. In writing use bagaimana."
+    examples:
+      "Gimana ibu?":
+        native: "How is your mother?"
+        bases: { "Gimana": "how", "ibu": "mother" }
+      "Gimana dia?":
+        native: "How is he or she?"
+        bases: { "Gimana": "how", "dia": "he or she" }
+  "id-1310":
+    native: "why on earth (informal)"
+    notes:
+      "n1": "Kok is an informal particle that adds surprise or mild complaint to a question, as in Kok kamu tidak makan?, why on earth are you not eating?"
+    examples:
+      "Kok kamu tidak makan?":
+        native: "Why on earth are you not eating?"
+        bases: { "Kok": "why on earth", "kamu": "you", "tidak": "not", "makan": "eat" }
+      "Kok dia tidak datang?":
+        native: "Why on earth has she not come?"
+        bases: { "Kok": "why on earth", "dia": "he or she", "tidak": "not", "datang": "come" }
