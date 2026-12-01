@@ -824,7 +824,7 @@ class IndonesianTest(unittest.TestCase):
     def test_e_table_and_hint(self):
         self.assertEqual(indonesian_ipa("enak"), "ˈɛnak")
         self.assertEqual(indonesian_ipa("mereka"), "məˈreka")
-        self.assertEqual(indonesian_ipa("meja"), "ˈmeja")
+        self.assertEqual(indonesian_ipa("meja"), "ˈmedʒa")
         self.assertEqual(indonesian_ipa("beras"), "bəˈras")
         self.assertEqual(indonesian_ipa("beras", "bèras"), "ˈbɛras")
         self.assertEqual(indonesian_ipa("Beras enak", "bèras énak"),
