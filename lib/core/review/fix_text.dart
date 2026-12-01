@@ -61,6 +61,11 @@ String nfc(String input) {
   return String.fromCharCodes(_compose(runes));
 }
 
+/// [rune]'s full canonical decomposition, from the same Unicode data as
+/// [nfc]: `ά` is `α` and the acute. Null when it has none (a Hangul
+/// syllable, which [nfc] takes apart by arithmetic, included).
+Iterable<int>? canonicalDecomposition(int rune) => _decompositions[rune];
+
 bool _plain(String input) {
   for (final unit in input.codeUnits) {
     if (unit >= 0xC0) return false;
