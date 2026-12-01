@@ -7,6 +7,7 @@ Every live plan in the wiki, one line each. Each plan has its own wiki page. Fin
 - [Achievements](Plan-Achievements): achievements, quietly
 - [Achievements Pacing](Plan-Achievements-Pacing): the approved decisions, categories, pacing rule and plots for achievements
 - [Ai Conversation](Plan-Ai-Conversation): an AI conversation partner, within what the learner knows
+- [App Bug Audit](Plan-App-Bug-Audit): the whole-app bug audit of 2026-12-01, its findings and the plan to fix them (nothing fixed yet)
 - [Audio Drills](Plan-Audio-Drills): hands-free audio drills
 - [B1 Plans](Plan-B1-Plans): a B1 plan in every path
 - [Books Films Songs](Plan-Books-Films-Songs): books, films and songs you bring, with questions on them
