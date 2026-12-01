@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Badges count only your own answers.** After you merge a backup from another phone, words that phone placed no longer count as answers, days of a streak or words known for your badges.
 - **Decks opens faster.** The Decks tab no longer works out every unit of your course each time it opens, and the app no longer builds it behind your taps.
 - **Updating no longer makes the next start slow.** Your decks are not read again from scratch after an app update unless the update changes how they are read.
 
