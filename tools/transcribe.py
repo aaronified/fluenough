@@ -2273,8 +2273,8 @@ def _id_word(w: str, hint: str) -> str:
 # A hint is the Wiktionary IPA of the text, one piece for each word, with its
 # slashes or brackets, ˌ, dots and the tie and length marks of the narrow
 # forms removed and χ ʊə ɪə eə ɪø written as x uə iə iə iø. It is used only
-# if it has the text's words and only IPA letters of this section. It stands for the
-# word.
+# if it has the text's words and only IPA letters of this section. It
+# stands for the word.
 _AF_WORDS = {
     # stress, or a vowel the rules do not read (Wiktionary entries)
     "baie": "ˈbɑjə", "hallo": "ɦaˈləu", "asseblief": "asəˈblif",
