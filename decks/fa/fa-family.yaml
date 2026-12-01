@@ -1,0 +1,334 @@
+# Unit family of the Persian A1 path (fa-family). Sources: each word's own en.wiktionary.org entry, checked against the kaikki dump (sense and part of speech). Readings are Latin letters with every vowel written; the ipa comes from tools/transcribe.py (the fa engine), never by hand. Examples use only the first-words deck, the phrasebook, the sound-differences deck, the questions and pronouns units and the words of this unit.
+schema: 1
+id: "fa-family"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "fa-1440"
+    target: "پدربزرگ"
+    reading: "pedar-bozorg"
+    ipa: "pedæɾboˈzoɾɡ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%AF%D8%B1%D8%A8%D8%B2%D8%B1%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "پدربزرگ من اینجا است.", reading: "pedar-bozorg-e man injâ ast.", ipa: "pedæɾboˈzoɾɡe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پدربزرگ خوب است.", reading: "pedar-bozorg xub ast.", ipa: "pedæɾboˈzoɾɡ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1441"
+    target: "مادربزرگ"
+    reading: "mâdar-bozorg"
+    ipa: "mɒːdæɾboˈzoɾɡ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AF%D8%B1%D8%A8%D8%B2%D8%B1%DA%AF" }
+    bases: "self"
+    examples:
+      - { target: "مادربزرگ من اینجا است.", reading: "mâdar-bozorg-e man injâ ast.", ipa: "mɒːdæɾboˈzoɾɡe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مادربزرگ خوب است.", reading: "mâdar-bozorg xub ast.", ipa: "mɒːdæɾboˈzoɾɡ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1442"
+    target: "برادر"
+    reading: "barâdar"
+    ipa: "bæɾɒːˈdæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A7%D8%AF%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "برادر من اینجا است.", reading: "barâdar-e man injâ ast.", ipa: "bæɾɒːˈdæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "برادر خوب است.", reading: "barâdar xub ast.", ipa: "bæɾɒːˈdæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1443"
+    target: "خواهر"
+    reading: "xâhar"
+    ipa: "xɒːˈhæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%88%D8%A7%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "خواهر من اینجا است.", reading: "xâhar-e man injâ ast.", ipa: "xɒːˈhæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خواهر کوچک است.", reading: "xâhar kuček ast.", ipa: "xɒːˈhæɾ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1444"
+    target: "پسر"
+    reading: "pesar"
+    ipa: "peˈsæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B3%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "پسر من اینجا است.", reading: "pesar-e man injâ ast.", ipa: "peˈsæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پسر خوب است.", reading: "pesar xub ast.", ipa: "peˈsæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1445"
+    target: "دختر"
+    reading: "doxtar"
+    ipa: "doxˈtæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%AE%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "دختر من اینجا است.", reading: "doxtar-e man injâ ast.", ipa: "doxˈtæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دختر خوب است.", reading: "doxtar xub ast.", ipa: "doxˈtæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1446"
+    target: "عمو"
+    reading: "amu"
+    ipa: "æˈmu"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "عمو اینجا است.", reading: "amu injâ ast.", ipa: "æˈmu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عمو خوب است.", reading: "amu xub ast.", ipa: "æˈmu xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1447"
+    target: "دایی"
+    reading: "dâyi"
+    ipa: "dɒːˈji"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%DB%8C%DB%8C" }
+    bases: "self"
+    examples:
+      - { target: "دایی اینجا است.", reading: "dâyi injâ ast.", ipa: "dɒːˈji inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "دایی خوب است.", reading: "dâyi xub ast.", ipa: "dɒːˈji xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1448"
+    target: "عمه"
+    reading: "amme"
+    ipa: "æmˈme"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "عمه اینجا است.", reading: "amme injâ ast.", ipa: "æmˈme inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عمه خوب است.", reading: "amme xub ast.", ipa: "æmˈme xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1449"
+    target: "خاله"
+    reading: "xâle"
+    ipa: "xɒːˈle"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%84%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "خاله اینجا است.", reading: "xâle injâ ast.", ipa: "xɒːˈle inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خاله خوب است.", reading: "xâle xub ast.", ipa: "xɒːˈle xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1450"
+    target: "پسرعمو"
+    reading: "pesar-amu"
+    ipa: "pesæɾæˈmu"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%B3%D8%B1%D8%B9%D9%85%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "پسرعمو اینجا است.", reading: "pesar-amu injâ ast.", ipa: "pesæɾæˈmu inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پسرعمو خوب است.", reading: "pesar-amu xub ast.", ipa: "pesæɾæˈmu xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1451"
+    target: "همسر"
+    reading: "hamsar"
+    ipa: "hæmˈsæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%D8%B3%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "همسر من اینجا است.", reading: "hamsar-e man injâ ast.", ipa: "hæmˈsæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "همسر خوب است.", reading: "hamsar xub ast.", ipa: "hæmˈsæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1452"
+    target: "شوهر"
+    reading: "šohar"
+    ipa: "ʃoˈhæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%88%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شوهر من اینجا است.", reading: "šohar-e man injâ ast.", ipa: "ʃoˈhæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "شوهر خوب است.", reading: "šohar xub ast.", ipa: "ʃoˈhæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1453"
+    target: "عروس"
+    reading: "arus"
+    ipa: "æˈɾus"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D9%88%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "عروس اینجا است.", reading: "arus injâ ast.", ipa: "æˈɾus inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "عروس خوب است.", reading: "arus xub ast.", ipa: "æˈɾus xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1454"
+    target: "داماد"
+    reading: "dâmâd"
+    ipa: "dɒːˈmɒːd"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%85%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "داماد اینجا است.", reading: "dâmâd injâ ast.", ipa: "dɒːˈmɒːd inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "داماد خوب است.", reading: "dâmâd xub ast.", ipa: "dɒːˈmɒːd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1455"
+    target: "نوه"
+    reading: "nave"
+    ipa: "næˈve"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "نوه اینجا است.", reading: "nave injâ ast.", ipa: "næˈve inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نوه خوب است.", reading: "nave xub ast.", ipa: "næˈve xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1456"
+    target: "فرزند"
+    reading: "farzand"
+    ipa: "fæɾˈzænd"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%B2%D9%86%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "فرزند من اینجا است.", reading: "farzand-e man injâ ast.", ipa: "fæɾˈzænde mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فرزند خوب است.", reading: "farzand xub ast.", ipa: "fæɾˈzænd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1457"
+    target: "کودک"
+    reading: "kudak"
+    ipa: "kuˈdæk"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%AF%DA%A9" }
+    bases: "self"
+    examples:
+      - { target: "کودک اینجا است.", reading: "kudak injâ ast.", ipa: "kuˈdæk inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "کودک خوب است.", reading: "kudak xub ast.", ipa: "kuˈdæk xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1458"
+    target: "خانواده"
+    reading: "xânevâde"
+    ipa: "xɒːnevɒːˈde"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "خانواده اینجا است.", reading: "xânevâde injâ ast.", ipa: "xɒːnevɒːˈde inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "خانواده خوب است.", reading: "xânevâde xub ast.", ipa: "xɒːnevɒːˈde xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1459"
+    target: "بابا"
+    reading: "bâbâ"
+    ipa: "bɒːˈbɒː"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%A8%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "بابا اینجا است.", reading: "bâbâ injâ ast.", ipa: "bɒːˈbɒː inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "بابا خوب است.", reading: "bâbâ xub ast.", ipa: "bɒːˈbɒː xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1460"
+    target: "مامان"
+    reading: "mâmân"
+    ipa: "mɒːˈmɒːn"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%85%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "مامان اینجا است.", reading: "mâmân injâ ast.", ipa: "mɒːˈmɒːn inˈdʒɒː æst", bases: [{ word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مامان خوب است.", reading: "mâmân xub ast.", ipa: "mɒːˈmɒːn xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1461"
+    target: "نامزد"
+    reading: "nâmzad"
+    ipa: "nɒːmˈzæd"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%85%D8%B2%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "نامزد من اینجا است.", reading: "nâmzad-e man injâ ast.", ipa: "nɒːmˈzæde mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "نامزد خوب است.", reading: "nâmzad xub ast.", ipa: "nɒːmˈzæd xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1462"
+    target: "ازدواج"
+    reading: "ezdevâj"
+    ipa: "ezdeˈvɒːdʒ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "ازدواج خوب است.", reading: "ezdevâj xub ast.", ipa: "ezdeˈvɒːdʒ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "ازدواج کوچک است.", reading: "ezdevâj kuček ast.", ipa: "ezdeˈvɒːdʒ kuˈtʃek æst", bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1463"
+    target: "مادرشوهر"
+    reading: "mâdar-šohar"
+    ipa: "mɒːdæɾʃoˈhæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AF%D8%B1%D8%B4%D9%88%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "مادرشوهر من اینجا است.", reading: "mâdar-šohar-e man injâ ast.", ipa: "mɒːdæɾʃoˈhæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "مادرشوهر خوب است.", reading: "mâdar-šohar xub ast.", ipa: "mɒːdæɾʃoˈhæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1464"
+    target: "پدرشوهر"
+    reading: "pedar-šohar"
+    ipa: "pedæɾʃoˈhæɾ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%BE%D8%AF%D8%B1%D8%B4%D9%88%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "پدرشوهر من اینجا است.", reading: "pedar-šohar-e man injâ ast.", ipa: "pedæɾʃoˈhæɾe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "پدرشوهر خوب است.", reading: "pedar-šohar xub ast.", ipa: "pedæɾʃoˈhæɾ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1465"
+    target: "باجناق"
+    reading: "bâjenâq"
+    ipa: "bɒːdʒeˈnɒːɢ"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AC%D9%86%D8%A7%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "باجناق من اینجا است.", reading: "bâjenâq-e man injâ ast.", ipa: "bɒːdʒeˈnɒːɢe mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "باجناق خوب است.", reading: "bâjenâq xub ast.", ipa: "bɒːdʒeˈnɒːɢ xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
+  - id: "fa-1466"
+    target: "فامیل"
+    reading: "fâmil"
+    ipa: "fɒːˈmil"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D9%85%DB%8C%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "فامیل من اینجا است.", reading: "fâmil-e man injâ ast.", ipa: "fɒːˈmile mæn inˈdʒɒː æst", bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }] }
+      - { target: "فامیل خوب است.", reading: "fâmil xub ast.", ipa: "fɒːˈmil xub æst", bases: [{ word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }] }
