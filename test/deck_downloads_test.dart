@@ -5,6 +5,7 @@
 // failed one leaves the decks as they were; a stale index is read again;
 // proposals; fonts; added decks; repeated failures offer the app update.
 
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
@@ -1261,6 +1262,50 @@ void main() {
       await store.clean();
       expect(part.existsSync(), isFalse);
     });
+
+    test('removing one language while another downloads leaves both as the '
+        'learner asked, and the file list as the disk has it', () async {
+      const english = <String>['en'];
+      final remote = FakeDeckRemote(repoFiles(const <String>['hi', 'es']));
+      final phone = _PausingStore(Directory('${dir.path}/downloaded'));
+      final d = DeckDownloads(
+        fetcher: remote,
+        files: phone,
+        clock: () => DateTime(2026, 10, 9, 9),
+      );
+      await d.open();
+      expect(await d.downloadFirst('hi', english), isNull);
+
+      // The download of es stops just after it read the file list, the way
+      // a write of ten decks takes its time.
+      final gate = phone.pause = Completer<void>();
+      final downloading = d.downloadFirst('es', english);
+      await phone.paused.future;
+      final removing = d.remove('hi');
+      await Future<void>.delayed(Duration.zero);
+      gate.complete();
+      expect(await downloading, isNull);
+      await removing;
+
+      expect(d.languagesOnPhone, contains('es'));
+      expect(d.languagesOnPhone, isNot(contains('hi')));
+      // Read again from the disk alone, the list is the same.
+      final fresh = FileDownloadedDecks(phone.directory);
+      await fresh.clean();
+      expect(
+        (await fresh.manifest()).keys.toSet(),
+        (await phone.manifest()).keys.toSet(),
+      );
+      expect(await phone.list(), isNot(contains(startsWith('decks/hi/'))));
+    });
+
+    test('two writes of one note at once both land', () async {
+      await Future.wait(<Future<void>>[
+        store.writeNote('state.json', 'a'),
+        store.writeNote('state.json', 'b'),
+      ]);
+      expect(await store.readNote('state.json'), anyOf('a', 'b'));
+    });
   });
 
   group('script fonts', () {
@@ -1559,5 +1604,30 @@ class _Traffic implements DeckFetcher {
     final result = await inner.fetch(path, fresh: fresh);
     _inFlight[code] = _inFlight[code]! - 1;
     return result;
+  }
+}
+
+/// The files on the phone, on disk, whose next read of the file list after
+/// [pause] is set waits for it, having taken its copy: a write of the list
+/// held up between reading it and saving it.
+class _PausingStore extends FileDownloadedDecks {
+  _PausingStore(super.directory);
+
+  /// While set, the next [manifest] waits for it once.
+  Completer<void>? pause;
+
+  /// Completes when a [manifest] has stopped at [pause].
+  final Completer<void> paused = Completer<void>();
+
+  @override
+  Future<Map<String, IndexFile>> manifest() async {
+    final copy = await super.manifest();
+    final wait = pause;
+    if (wait != null) {
+      pause = null;
+      paused.complete();
+      await wait.future;
+    }
+    return copy;
   }
 }

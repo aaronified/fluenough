@@ -1154,8 +1154,11 @@ class DeckDownloads extends ChangeNotifier {
     fonts.unload(script);
     if (paths.isEmpty) return;
     try {
-      await files.removeFonts(paths);
-      _fontsOnPhone = await files.fontManifest();
+      // Under the write lock, as every change to the phone's files is.
+      await _writing(() async {
+        await files.removeFonts(paths);
+        _fontsOnPhone = await files.fontManifest();
+      });
     } on Object catch (e) {
       _log?.warning('Deck downloads: could not remove fonts: $e');
     }
@@ -2238,8 +2241,13 @@ class DeckDownloads extends ChangeNotifier {
   /// log, and comes back if it is downloaded again.
   Future<void> remove(String language) async {
     await _job(language, () async {
-      await files.removeLanguage(language);
-      _onPhone = await files.manifest();
+      // Under the write lock (APP-LAYER-006): a download of another
+      // language that read the file list before this removal saved it
+      // would write the removed files back into it.
+      await _writing(() async {
+        await files.removeLanguage(language);
+        _onPhone = await files.manifest();
+      });
       _complete.remove(language);
       _failures.remove(language);
       // Nothing of it is left to finish: no longer cancelled.
@@ -2275,8 +2283,10 @@ class DeckDownloads extends ChangeNotifier {
     ];
     if (unused.isEmpty) return;
     try {
-      await files.removeFonts(unused);
-      _fontsOnPhone = await files.fontManifest();
+      await _writing(() async {
+        await files.removeFonts(unused);
+        _fontsOnPhone = await files.fontManifest();
+      });
     } on Object catch (e) {
       _log?.warning('Deck downloads: could not remove fonts: $e');
     }

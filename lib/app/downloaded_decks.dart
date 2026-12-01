@@ -105,6 +105,9 @@ class FileDownloadedDecks implements DownloadedDecks, DiskLocated {
   Map<String, IndexFile>? _files;
   Map<String, IndexFont>? _fontFiles;
 
+  /// How many notes were written, to name each write's file apart.
+  int _notesWritten = 0;
+
   File _file(String path) => File('${directory.path}/$path');
 
   /// Refuses a path that is not a deck file's, or a card's recording's or
@@ -323,7 +326,10 @@ class FileDownloadedDecks implements DownloadedDecks, DiskLocated {
   Future<void> writeNote(String name, String text) async {
     await directory.create(recursive: true);
     final file = File('${directory.path}/$name');
-    final part = File('${file.path}$_partial');
+    // A name of its own for each write (APP-LAYER-006): two writes of one
+    // note that overlap never move the same file twice. [clean] deletes
+    // whatever ends in `.part`.
+    final part = File('${file.path}.${_notesWritten++}$_partial');
     await part.writeAsString(text, flush: true);
     await part.rename(file.path);
   }
