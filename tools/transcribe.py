@@ -2050,15 +2050,37 @@ def _sw_word(w: str) -> str:
 #
 # The letter e: spelling does not tell ə from e or ɛ (both are written e).
 # The engine reads ə, except for the words of _ID_VOWELS, each read from its
-# Wiktionary entry (read 2026-12-01); a *hint* respells e as ê (ə), é (e) or
+# Wiktionary entry (read 2026-12-01; the A1 words from a dump of its
+# Indonesian entries, checked one by one, the vowels and the stress taken from
+# the entry's broad form, lax ɪ ʊ and the glottal stop left out as narrow); a *hint* respells e as ê (ə), é (e) or
 # è (ɛ), and o as ò (ɔ) or ó (o), and wins over the table. A hint is used only
 # if, with its accents removed, it is the text. Any other word with an e that
 # is not ə is read wrong until it is added or hinted.
 _ID_VOWELS = {
     # each character is the vowel of the next e or o of the word, in order
-    "enak": "ɛ", "meja": "e", "kereta": "əɛ", "mereka": "əe", "becak": "ɛ",
-    "ember": "ɛɛ", "nenek": "ɛɛ", "teh": "ɛ", "sore": "oe", "sate": "e",
-    "bebek": "eɛ", "restoran": "eo", "ekor": "eo", "tolong": "ɔɔ",
+    "amerika": "e", "apotek": "oe", "bebek": "eɛ", "becak": "ɛ",
+    "beda": "ɛ", "belok": "eo", "bengkel": "ɛɛ", "boneka": "oɛ",
+    "capek": "e", "cokelat": "ɔə", "desa": "ɛ", "diskon": "ɔ", "domba": "ɔ",
+    "dompet": "oe", "dong": "ɔ", "ekor": "eo", "ember": "ɛɛ", "enak": "ɛ",
+    "es": "ɛ", "hotel": "oɛ", "indonesia": "oɛ", "internet": "əɛ",
+    "jahe": "ɛ", "jaket": "ɛ", "jelek": "əɛ", "jendela": "əɛ",
+    "jerman": "ɛ", "kafe": "e", "kakek": "ɛ", "kamera": "ɛ", "kecap": "e",
+    "keju": "ɛ", "kemeja": "əɛ", "kereta": "əɛ", "kios": "ɔ",
+    "komputer": "ɔə", "korea": "oe", "kotak": "ɔ", "kue": "e", "lebar": "e",
+    "leher": "ee", "lempar": "ɛ", "lewat": "e", "lontong": "ɔɔ",
+    "meja": "e", "memang": "e", "mereka": "əe", "meter": "ɛə",
+    "monyet": "oe", "museum": "e", "nenek": "ɛɛ", "nol": "ɔ", "nomor": "oɔ",
+    "pena": "ɛ", "pendek": "ɛɛ", "pensil": "ɛ", "per": "ɛ", "permen": "əɛ",
+    "persen": "əɛ", "restoran": "eo", "rok": "ɔ", "sate": "e",
+    "sendok": "ɛo", "sepeda": "əɛ", "singkong": "ɔ", "sobek": "oɛ",
+    "sore": "oe", "stroberi": "oɛ", "sweter": "eə", "teh": "ɛ",
+    "telepon": "eeɔ", "televisi": "ee", "teras": "e", "terong": "ɛɔ",
+    "toilet": "oɛ", "tolong": "ɔɔ", "zebra": "e",
+}
+# Words whose stressed syllable (counted from 0 by vowel) is not the rule's.
+_ID_STRESS = {
+    "indonesia": 2, "keempat": 1, "malaysia": 1, "suami": 0, "toilet": 0,
+    "universitas": 4,
 }
 _ID_HINT = {"ê": "ə", "é": "e", "è": "ɛ", "ò": "ɔ", "ó": "o"}
 _ID_DIGRAPHS = {"ny": "ɲ", "ng": "ŋ", "sy": "ʃ", "kh": "x", "gh": "ɣ"}
@@ -2115,7 +2137,11 @@ def _id_word(w: str, hint: str) -> str:
     if w not in _ID_NOT_CLITIC:
         for clitic in _ID_CLITICS:
             stem = w[:-len(clitic)]
-            if w.endswith(clitic) and sum(c in "aeiou" for c in stem) >= 2:
+            # A host has two vowels of its own: after a verb prefix (ber-,
+            # per-, ter-, me-, pe-) the root counts, so bertemu and bersalah
+            # (root temu, salah) are not host and clitic.
+            root = re.sub(r"^(?:ber|per|ter|me|pe)", "", stem, count=1)
+            if w.endswith(clitic) and sum(c in "aeiou" for c in root) >= 2:
                 head = _id_word(stem, hint[:len(stem)] if hint else "")
                 return head + _id_word(clitic, "").replace("ˈ", "")
     # The quality of each e and o, in order: the hint's mark, else the table's
@@ -2174,6 +2200,8 @@ def _id_word(w: str, hint: str) -> str:
     target = len(nuc) - 2
     if ph[nuc[target]] == "ə":
         target += 1
+    if not hint and _ID_STRESS.get(w, 99) < len(nuc):
+        target = _ID_STRESS[w]      # a word whose entry marks another syllable
     # The mark goes before the target syllable's onset: the consonants after
     # the previous vowel, shared between the two syllables (one goes to the
     # next syllable; a stop and r or l go together).

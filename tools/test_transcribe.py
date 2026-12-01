@@ -834,6 +834,23 @@ class IndonesianTest(unittest.TestCase):
         self.assertEqual(t.ipa, "bəˈras")
         self.assertFalse(t.fitted)
 
+    def test_loanwords_and_a1_words_from_the_entries(self):
+        for word, ipa in (("hotel", "ˈhotɛl"), ("Indonesia", "indoˈnɛsia"),
+                          ("internet", "intərˈnɛt"), ("kafe", "ˈkafe"),
+                          ("toilet", "ˈtoilɛt"), ("Korea", "koˈrea"),
+                          ("Amerika", "ameˈrika"), ("Jerman", "ˈdʒɛrman"),
+                          ("televisi", "teleˈvisi"), ("wortel", "ˈwortəl"),
+                          ("jendela", "dʒənˈdɛla"), ("pensil", "ˈpɛnsil"),
+                          ("Malaysia", "maˈlajsia"), ("es", "ɛs")):
+            self.assertEqual(indonesian_ipa(word), ipa, word)
+
+    def test_root_letters_that_look_like_a_clitic_are_not_one(self):
+        # ber- + temu / salah: the root has two vowels only with the clitic.
+        self.assertEqual(indonesian_ipa("bertemu"), "bərtəˈmu")
+        self.assertEqual(indonesian_ipa("bersalah"), "bərˈsalah")
+        self.assertEqual(indonesian_ipa("bersamamu"), "bərˈsamamu")
+        self.assertEqual(indonesian_ipa("sekolah"), "səˈkolah")
+
     def test_enclitics_do_not_take_or_move_stress(self):
         # Stressed as the host alone: harga, makanan, buku, rumah.
         self.assertEqual(indonesian_ipa("harganya"), "ˈharɡaɲa")
