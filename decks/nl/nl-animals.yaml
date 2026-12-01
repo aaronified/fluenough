@@ -439,14 +439,14 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "ezels" }]
     examples:
       - { target: "De ezel is klein.", ipa: "də ˈeːzəl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "ezel", base: "ezel" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
-      - { target: "De ezel is lang.", ipa: "də ˈeːzəl ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "ezel", base: "ezel" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "De ezel is moe.", ipa: "də ˈeːzəl ɪs mu", bases: [{ word: "De", base: "de" }, { word: "ezel", base: "ezel" }, { word: "is", base: "zijn" }, { word: "moe", base: "moe" }] }
   - id: "nl-3736"
     target: "hert"
     ipa: "ɦɛrt"
     pos: "noun"
     gender: "n"
     tags: ["animals"]
-    notes: [{ id: "n1", kind: "note" }]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "lookalike" }]
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "herten" }]
     examples:
