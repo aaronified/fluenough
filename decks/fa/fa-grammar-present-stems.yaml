@@ -1,0 +1,203 @@
+# Unit 33 grammar topic present-stems. Sources read: en.wikipedia.org 'Persian grammar' (the past stem is the infinitive without -an; the present stem is learnt with the verb) and the en.wiktionary.org entries of the twelve verbs (present stems as the entries give them: کن، خور، بین، گو، خوان، نویس، خر، خواب، رو، فهم، خواه، دان). The present stem of رفتن is رو (rav before an ending).
+schema: 1
+id: "fa-grammar-present-stems"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["infinitive", "past-stem", "present-stem"]
+  entries:
+    - lemma: "کردن"
+      key: "kardan"
+      reading: "kardan"
+      ipa: "kæɾˈdæn"
+      forms:
+        "infinitive": "کردن"
+        "past-stem": "کرد"
+        "present-stem": "کن"
+      readings:
+        "infinitive": "kardan"
+        "past-stem": "kard"
+        "present-stem": "kon"
+      ipas:
+        "infinitive": "kæɾˈdæn"
+        "past-stem": "kæɾd"
+        "present-stem": "kon"
+    - lemma: "خوردن"
+      key: "xordan"
+      reading: "xordan"
+      ipa: "xoɾˈdæn"
+      forms:
+        "infinitive": "خوردن"
+        "past-stem": "خورد"
+        "present-stem": "خور"
+      readings:
+        "infinitive": "xordan"
+        "past-stem": "xord"
+        "present-stem": "xor"
+      ipas:
+        "infinitive": "xoɾˈdæn"
+        "past-stem": "xoɾd"
+        "present-stem": "xoɾ"
+    - lemma: "دیدن"
+      key: "didan"
+      reading: "didan"
+      ipa: "diˈdæn"
+      forms:
+        "infinitive": "دیدن"
+        "past-stem": "دید"
+        "present-stem": "بین"
+      readings:
+        "infinitive": "didan"
+        "past-stem": "did"
+        "present-stem": "bin"
+      ipas:
+        "infinitive": "diˈdæn"
+        "past-stem": "did"
+        "present-stem": "bin"
+    - lemma: "گفتن"
+      key: "goftan"
+      reading: "goftan"
+      ipa: "ɡofˈtæn"
+      forms:
+        "infinitive": "گفتن"
+        "past-stem": "گفت"
+        "present-stem": "گو"
+      readings:
+        "infinitive": "goftan"
+        "past-stem": "goft"
+        "present-stem": "gu"
+      ipas:
+        "infinitive": "ɡofˈtæn"
+        "past-stem": "ɡoft"
+        "present-stem": "ɡu"
+    - lemma: "خواندن"
+      key: "xandan"
+      reading: "xândan"
+      ipa: "xɒːnˈdæn"
+      forms:
+        "infinitive": "خواندن"
+        "past-stem": "خواند"
+        "present-stem": "خوان"
+      readings:
+        "infinitive": "xândan"
+        "past-stem": "xând"
+        "present-stem": "xân"
+      ipas:
+        "infinitive": "xɒːnˈdæn"
+        "past-stem": "xɒːnd"
+        "present-stem": "xɒːn"
+    - lemma: "نوشتن"
+      key: "neveshtan"
+      reading: "neveštan"
+      ipa: "neveʃˈtæn"
+      forms:
+        "infinitive": "نوشتن"
+        "past-stem": "نوشت"
+        "present-stem": "نویس"
+      readings:
+        "infinitive": "neveštan"
+        "past-stem": "nevešt"
+        "present-stem": "nevis"
+      ipas:
+        "infinitive": "neveʃˈtæn"
+        "past-stem": "neˈveʃt"
+        "present-stem": "neˈvis"
+    - lemma: "خریدن"
+      key: "kharidan"
+      reading: "xaridan"
+      ipa: "xæɾiˈdæn"
+      forms:
+        "infinitive": "خریدن"
+        "past-stem": "خرید"
+        "present-stem": "خر"
+      readings:
+        "infinitive": "xaridan"
+        "past-stem": "xarid"
+        "present-stem": "xar"
+      ipas:
+        "infinitive": "xæɾiˈdæn"
+        "past-stem": "xæˈɾid"
+        "present-stem": "xæɾ"
+    - lemma: "خوابیدن"
+      key: "khabidan"
+      reading: "xâbidan"
+      ipa: "xɒːbiˈdæn"
+      forms:
+        "infinitive": "خوابیدن"
+        "past-stem": "خوابید"
+        "present-stem": "خواب"
+      readings:
+        "infinitive": "xâbidan"
+        "past-stem": "xâbid"
+        "present-stem": "xâb"
+      ipas:
+        "infinitive": "xɒːbiˈdæn"
+        "past-stem": "xɒːˈbid"
+        "present-stem": "xɒːb"
+    - lemma: "رفتن"
+      key: "raftan"
+      reading: "raftan"
+      ipa: "ɾæfˈtæn"
+      forms:
+        "infinitive": "رفتن"
+        "past-stem": "رفت"
+        "present-stem": "رو"
+      readings:
+        "infinitive": "raftan"
+        "past-stem": "raft"
+        "present-stem": "rav"
+      ipas:
+        "infinitive": "ɾæfˈtæn"
+        "past-stem": "ɾæft"
+        "present-stem": "ɾæv"
+    - lemma: "فهمیدن"
+      key: "fahmidan"
+      reading: "fahmidan"
+      ipa: "fæhmiˈdæn"
+      forms:
+        "infinitive": "فهمیدن"
+        "past-stem": "فهمید"
+        "present-stem": "فهم"
+      readings:
+        "infinitive": "fahmidan"
+        "past-stem": "fahmid"
+        "present-stem": "fahm"
+      ipas:
+        "infinitive": "fæhmiˈdæn"
+        "past-stem": "fæhˈmid"
+        "present-stem": "fæhm"
+    - lemma: "خواستن"
+      key: "khastan"
+      reading: "xâstan"
+      ipa: "xɒːsˈtæn"
+      forms:
+        "infinitive": "خواستن"
+        "past-stem": "خواست"
+        "present-stem": "خواه"
+      readings:
+        "infinitive": "xâstan"
+        "past-stem": "xâst"
+        "present-stem": "xâh"
+      ipas:
+        "infinitive": "xɒːsˈtæn"
+        "past-stem": "xɒːst"
+        "present-stem": "xɒːh"
+    - lemma: "دانستن"
+      key: "danestan"
+      reading: "dânestan"
+      ipa: "dɒːnesˈtæn"
+      forms:
+        "infinitive": "دانستن"
+        "past-stem": "دانست"
+        "present-stem": "دان"
+      readings:
+        "infinitive": "dânestan"
+        "past-stem": "dânest"
+        "present-stem": "dân"
+      ipas:
+        "infinitive": "dɒːnesˈtæn"
+        "past-stem": "dɒːˈnest"
+        "present-stem": "dɒːn"

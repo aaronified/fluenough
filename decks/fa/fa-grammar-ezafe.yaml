@@ -1,0 +1,155 @@
+# Unit 15 grammar topic ezafe. Sources read: en.wikipedia.org 'Persian grammar' (the ezafe construction: -e after a consonant, -ye after a vowel, unwritten, unstressed) and en.wiktionary.org 'Appendix:Persian grammar'. Every word is a word of the first-words deck (nouns, the adjectives خوب بزرگ کوچک, the pronouns).
+schema: 1
+id: "fa-grammar-ezafe"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["noun-noun", "noun-adjective", "noun-pronoun"]
+  entries:
+    - lemma: "خانه"
+      key: "khane"
+      reading: "xâne"
+      ipa: "xɒːˈne"
+      forms:
+        "noun-noun": "خانه مادر"
+        "noun-adjective": "خانه بزرگ"
+        "noun-pronoun": "خانه من"
+      readings:
+        "noun-noun": "xâne-ye mâdar"
+        "noun-adjective": "xâne-ye bozorg"
+        "noun-pronoun": "xâne-ye man"
+      ipas:
+        "noun-noun": "xɒːˈneje mɒːˈdæɾ"
+        "noun-adjective": "xɒːˈneje boˈzoɾɡ"
+        "noun-pronoun": "xɒːˈneje mæn"
+    - lemma: "نام"
+      key: "nam"
+      reading: "nâm"
+      ipa: "nɒːm"
+      forms:
+        "noun-noun": "نام پدر"
+        "noun-adjective": "نام خوب"
+        "noun-pronoun": "نام تو"
+      readings:
+        "noun-noun": "nâm-e pedar"
+        "noun-adjective": "nâm-e xub"
+        "noun-pronoun": "nâm-e to"
+      ipas:
+        "noun-noun": "ˈnɒːme peˈdæɾ"
+        "noun-adjective": "ˈnɒːme xub"
+        "noun-pronoun": "ˈnɒːme to"
+    - lemma: "نان"
+      key: "nan"
+      reading: "nân"
+      ipa: "nɒːn"
+      forms:
+        "noun-noun": "نان بچه"
+        "noun-adjective": "نان خوب"
+        "noun-pronoun": "نان ما"
+      readings:
+        "noun-noun": "nân-e bačče"
+        "noun-adjective": "nân-e xub"
+        "noun-pronoun": "nân-e mâ"
+      ipas:
+        "noun-noun": "ˈnɒːne bætʃˈtʃe"
+        "noun-adjective": "ˈnɒːne xub"
+        "noun-pronoun": "ˈnɒːne mɒː"
+    - lemma: "چای"
+      key: "chay"
+      reading: "čây"
+      ipa: "tʃɒːj"
+      forms:
+        "noun-noun": "چای مرد"
+        "noun-adjective": "چای خوب"
+        "noun-pronoun": "چای شما"
+      readings:
+        "noun-noun": "čây-e mard"
+        "noun-adjective": "čây-e xub"
+        "noun-pronoun": "čây-e šomâ"
+      ipas:
+        "noun-noun": "ˈtʃɒːje mæɾd"
+        "noun-adjective": "ˈtʃɒːje xub"
+        "noun-pronoun": "ˈtʃɒːje ʃoˈmɒː"
+    - lemma: "بچه"
+      key: "bacche"
+      reading: "bačče"
+      ipa: "bætʃˈtʃe"
+      forms:
+        "noun-noun": "بچه زن"
+        "noun-adjective": "بچه کوچک"
+        "noun-pronoun": "بچه او"
+      readings:
+        "noun-noun": "bačče-ye zan"
+        "noun-adjective": "bačče-ye kuček"
+        "noun-pronoun": "bačče-ye u"
+      ipas:
+        "noun-noun": "bætʃˈtʃeje zæn"
+        "noun-adjective": "bætʃˈtʃeje kuˈtʃek"
+        "noun-pronoun": "bætʃˈtʃeje u"
+    - lemma: "مادر"
+      key: "madar"
+      reading: "mâdar"
+      ipa: "mɒːˈdæɾ"
+      forms:
+        "noun-noun": "مادر بچه"
+        "noun-adjective": "مادر خوب"
+        "noun-pronoun": "مادر من"
+      readings:
+        "noun-noun": "mâdar-e bačče"
+        "noun-adjective": "mâdar-e xub"
+        "noun-pronoun": "mâdar-e man"
+      ipas:
+        "noun-noun": "mɒːˈdæɾe bætʃˈtʃe"
+        "noun-adjective": "mɒːˈdæɾe xub"
+        "noun-pronoun": "mɒːˈdæɾe mæn"
+    - lemma: "پدر"
+      key: "pedar"
+      reading: "pedar"
+      ipa: "peˈdæɾ"
+      forms:
+        "noun-noun": "پدر بچه"
+        "noun-adjective": "پدر خوب"
+        "noun-pronoun": "پدر تو"
+      readings:
+        "noun-noun": "pedar-e bačče"
+        "noun-adjective": "pedar-e xub"
+        "noun-pronoun": "pedar-e to"
+      ipas:
+        "noun-noun": "peˈdæɾe bætʃˈtʃe"
+        "noun-adjective": "peˈdæɾe xub"
+        "noun-pronoun": "peˈdæɾe to"
+    - lemma: "آب"
+      key: "ab"
+      reading: "âb"
+      ipa: "ɒːb"
+      forms:
+        "noun-noun": "آب خانه"
+        "noun-adjective": "آب خوب"
+        "noun-pronoun": "آب او"
+      readings:
+        "noun-noun": "âb-e xâne"
+        "noun-adjective": "âb-e xub"
+        "noun-pronoun": "âb-e u"
+      ipas:
+        "noun-noun": "ˈɒːbe xɒːˈne"
+        "noun-adjective": "ˈɒːbe xub"
+        "noun-pronoun": "ˈɒːbe u"
+    - lemma: "زن"
+      key: "zan"
+      reading: "zan"
+      ipa: "zæn"
+      forms:
+        "noun-noun": "زن مرد"
+        "noun-adjective": "زن خوب"
+        "noun-pronoun": "زن من"
+      readings:
+        "noun-noun": "zan-e mard"
+        "noun-adjective": "zan-e xub"
+        "noun-pronoun": "zan-e man"
+      ipas:
+        "noun-noun": "ˈzæne mæɾd"
+        "noun-adjective": "ˈzæne xub"
+        "noun-pronoun": "ˈzæne mæn"

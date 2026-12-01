@@ -1,0 +1,30 @@
+schema: 1
+id: "fa-en-grammar-present-stems"
+kind: "layer"
+core: "fa-grammar-present-stems"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Present stems: each verb's infinitive, past stem and present stem"
+license: "CC-BY-SA-4.0"
+description: "Twelve verbs with their infinitive, past stem and present stem. The present stem is the form the present tense is built on and has to be learnt with each verb. Taken from Wikipedia's page on Persian grammar and the Wiktionary entries of the verbs. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Present stems: each verb's infinitive, past stem and present stem"
+  slot_name: "form"
+  slots:
+    "infinitive": "the infinitive: to do"
+    "past-stem": "the past stem: the infinitive without -an"
+    "present-stem": "the present stem: the base of the present"
+  entries:
+    "kardan": "کردن (kardan), to do; to make: the past stem کرد (kard) is the infinitive without -an; the present stem is کن (kon)"
+    "xordan": "خوردن (xordan), to eat; to have (food, tea): the past stem خورد (xord) is the infinitive without -an; the present stem is خور (xor)"
+    "didan": "دیدن (didan), to see: the past stem دید (did) is the infinitive without -an; the present stem is بین (bin)"
+    "goftan": "گفتن (goftan), to say: the past stem گفت (goft) is the infinitive without -an; the present stem is گو (gu)"
+    "xandan": "خواندن (xândan), to read; to sing: the past stem خواند (xând) is the infinitive without -an; the present stem is خوان (xân)"
+    "neveshtan": "نوشتن (neveštan), to write: the past stem نوشت (nevešt) is the infinitive without -an; the present stem is نویس (nevis)"
+    "kharidan": "خریدن (xaridan), to buy: the past stem خرید (xarid) is the infinitive without -an; the present stem is خر (xar)"
+    "khabidan": "خوابیدن (xâbidan), to sleep: the past stem خوابید (xâbid) is the infinitive without -an; the present stem is خواب (xâb)"
+    "raftan": "رفتن (raftan), to go: the past stem رفت (raft) is the infinitive without -an; the present stem is رو (rav)"
+    "fahmidan": "فهمیدن (fahmidan), to understand: the past stem فهمید (fahmid) is the infinitive without -an; the present stem is فهم (fahm)"
+    "khastan": "خواستن (xâstan), to want: the past stem خواست (xâst) is the infinitive without -an; the present stem is خواه (xâh)"
+    "danestan": "دانستن (dânestan), to know: the past stem دانست (dânest) is the infinitive without -an; the present stem is دان (dân)"
+  notes: "A Persian verb has two stems. The past stem is the infinitive without -an: کردن (kardan) gives کرد (kard). The present stem is not predictable and is learnt with the verb: کن (kon) for کردن (kardan), خور (xor) for خوردن (xordan), بین (bin) for دیدن (didan). The past stem makes the simple past, and the present stem makes the present and the imperative."

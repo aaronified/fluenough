@@ -1,0 +1,27 @@
+schema: 1
+id: "fa-en-grammar-definiteness"
+kind: "layer"
+core: "fa-grammar-definiteness"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "No article: the bare noun, یک (yek), -i and را (râ)"
+license: "CC-BY-SA-4.0"
+description: "Eight nouns in four shapes: the bare noun, with یک (yek), with the suffix -i, and with the object marker را (râ). Persian has no word for the or a. Taken from Wikipedia's page on Persian grammar and the Wiktionary grammar appendix. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "No article: the bare noun, یک (yek), -i and را (râ)"
+  slot_name: "form"
+  slots:
+    "bare": "the bare noun: the, a, or the kind in general"
+    "yek": "with یک (yek): one, a"
+    "suffix-i": "with -i: a, some, a certain"
+    "ra": "with را (râ): the known object"
+  entries:
+    "khane": "خانه (xâne), house: یک خانه (yek xâne), خانه‌ای (xâne-yi), خانه را (xâne râ); a house, one house, a certain house, the house as the object"
+    "nan": "نان (nân), bread: یک نان (yek nân), نانی (nâni), نان را (nân râ); bread, one bread, some bread, the bread as the object"
+    "chay": "چای (čây), tea: یک چای (yek čây), چایی (čâyi), چای را (čây râ); tea, one tea, a tea, the tea as the object"
+    "bacche": "بچه (bačče), child: یک بچه (yek bačče), بچه‌ای (bačče-yi), بچه را (bačče râ); a child, one child, a certain child, the child as the object"
+    "mard": "مرد (mard), man: یک مرد (yek mard), مردی (mardi), مرد را (mard râ); the man, one man, a certain man, the man as the object"
+    "zan": "زن (zan), woman: یک زن (yek zan), زنی (zani), زن را (zan râ); the woman, one woman, a certain woman, the woman as the object"
+    "madar": "مادر (mâdar), mother: یک مادر (yek mâdar), مادری (mâdari), مادر را (mâdar râ); the mother, one mother, a mother, the mother as the object"
+    "pedar": "پدر (pedar), father: یک پدر (yek pedar), پدری (pedari), پدر را (pedar râ); the father, one father, a father, the father as the object"
+  notes: "Persian has no word for the. A bare noun, خانه (xâne), can mean the house, a house or houses, as the sentence shows. To say a or one it adds یک (yek) before the noun, the suffix -i after it, or both: یک خانه (yek xâne), خانه‌ای (xâne-yi). The suffix -i is stressed: نانی (nâni). After a vowel it is written ای (yi) and said -yi. The word را (râ) comes after a noun that is the object of a verb and is known or specific: نان را (nân râ), the bread. A noun that is not specific takes no râ."

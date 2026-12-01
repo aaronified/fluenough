@@ -1,0 +1,144 @@
+# Unit 15 sentences. Every word is a word of the first-words deck, or است (ast) of the phrasebook. The ezafe is written -e or -ye in the reading, as the engine reads it (unstressed, after the stressed syllable of the word it follows).
+schema: 1
+id: "fa-grammar-ezafe-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "fa-4000"
+    target: "خانه من اینجا است."
+    reading: "xâne-ye man injâ ast."
+    ipa: "xɒːˈneje mæn inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4001"
+    target: "خانه شما آنجا است."
+    reading: "xâne-ye šomâ ânjâ ast."
+    ipa: "xɒːˈneje ʃoˈmɒː ɒːnˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "شما", base: "شما", reading: "šomâ" }, { word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4002"
+    target: "خانه بزرگ است."
+    reading: "xâne bozorg ast."
+    ipa: "xɒːˈne boˈzoɾɡ æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4003"
+    target: "خانه بزرگ اینجا است."
+    reading: "xâne-ye bozorg injâ ast."
+    ipa: "xɒːˈneje boˈzoɾɡ inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "بزرگ", ref: "fa-0124" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4004"
+    target: "چای خوب اینجا است."
+    reading: "čây-e xub injâ ast."
+    ipa: "ˈtʃɒːje xub inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "خوب", ref: "fa-0123" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4005"
+    target: "نان خوب آنجا است."
+    reading: "nân-e xub ânjâ ast."
+    ipa: "ˈnɒːne xub ɒːnˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "خوب", ref: "fa-0123" }, { word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4006"
+    target: "آب خوب اینجا است."
+    reading: "âb-e xub injâ ast."
+    ipa: "ˈɒːbe xub inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "خوب", ref: "fa-0123" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4007"
+    target: "مادر من اینجا است."
+    reading: "mâdar-e man injâ ast."
+    ipa: "mɒːˈdæɾe mæn inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4008"
+    target: "پدر تو آنجا است."
+    reading: "pedar-e to ânjâ ast."
+    ipa: "peˈdæɾe to ɒːnˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "تو", ref: "fa-0104" }, { word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4009"
+    target: "بچه ما اینجا است."
+    reading: "bačče-ye mâ injâ ast."
+    ipa: "bætʃˈtʃeje mɒː inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "ما", ref: "fa-0106" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4010"
+    target: "بچه کوچک اینجا است."
+    reading: "bačče-ye kuček injâ ast."
+    ipa: "bætʃˈtʃeje kuˈtʃek inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "کوچک", ref: "fa-0125" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4011"
+    target: "نان بچه کجا است؟"
+    reading: "nân-e bačče kojâ ast?"
+    ipa: "ˈnɒːne bætʃˈtʃe koˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "بچه", ref: "fa-0115" }, { word: "کجا", ref: "fa-0130" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4012"
+    target: "چای مرد خوب است."
+    reading: "čây-e mard xub ast."
+    ipa: "ˈtʃɒːje mæɾd xub æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "مرد", ref: "fa-0116" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4013"
+    target: "نام پدر من خوب است."
+    reading: "nâm-e pedar-e man xub ast."
+    ipa: "ˈnɒːme peˈdæɾe mæn xub æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "پدر", ref: "fa-0114" }, { word: "من", ref: "fa-0103" }, { word: "خوب", ref: "fa-0123" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4014"
+    target: "خانه مادر او بزرگ است."
+    reading: "xâne-ye mâdar-e u bozorg ast."
+    ipa: "xɒːˈneje mɒːˈdæɾe u boˈzoɾɡ æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "مادر", ref: "fa-0113" }, { word: "او", ref: "fa-0105" }, { word: "بزرگ", ref: "fa-0124" }, { word: "است", base: "بودن", reading: "ast" }]

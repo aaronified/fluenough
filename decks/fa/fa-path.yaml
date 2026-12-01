@@ -102,7 +102,9 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Persian on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Persian on the theme describing things and feelings" } }
-  - planned: { id: "fa-grammar-ezafe", grammar: ["ezafe"] }
+  - decks: ["fa-grammar-ezafe", "fa-grammar-ezafe-sentences"]
+    grammar: ["ezafe"]
+    words: 0
     listening_passages:
       - { id: "grammar-ezafe-heard", text: { "en": "A short spoken passage in Persian showing ezafe" } }
     reading_passages:
@@ -127,7 +129,9 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Persian on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Persian on the theme work" } }
-  - planned: { id: "fa-grammar-plurals-definiteness", grammar: ["plurals", "definiteness"] }
+  - decks: ["fa-grammar-plurals", "fa-grammar-definiteness", "fa-grammar-plurals-definiteness-sentences"]
+    grammar: ["plurals", "definiteness"]
+    words: 0
     listening_passages:
       - { id: "grammar-plurals-definiteness-heard", text: { "en": "A short spoken passage in Persian showing plurals, definiteness" } }
     reading_passages:
@@ -152,7 +156,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Persian on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Persian on the theme market" } }
-  - planned: { id: "fa-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["fa-grammar-be-verb", "fa-grammar-be-clitic", "fa-grammar-be-verb-sentences"]
+    grammar: ["be-verb", "be-clitic"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Persian showing be verb" } }
     reading_passages:
@@ -177,7 +183,9 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Persian on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Persian on the theme places" } }
-  - planned: { id: "fa-grammar-present", grammar: ["present-tense"] }
+  - decks: ["fa-grammar-present-stems", "fa-grammar-present", "fa-grammar-present-negative", "fa-grammar-present-sentences"]
+    grammar: ["present-stems", "present", "present-negative"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Persian showing present tense" } }
     reading_passages:

@@ -1,0 +1,135 @@
+# Unit 21 sentences. Every noun and number is a word of the first-words deck; اینجا and آنجا and است come from earlier units or the phrasebook. The plural verb هستند, and the two present verbs می‌خورم and می‌نوشم of the last two sentences, are taught by later units: each is written as a base in full here.
+schema: 1
+id: "fa-grammar-plurals-definiteness-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "fa-4050"
+    target: "بچه‌ها اینجا هستند."
+    reading: "bačče-hâ injâ hastand."
+    ipa: "bætʃtʃeˈhɒː inˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "بچه‌ها", ref: "fa-0115" }, { word: "اینجا", ref: "fa-0126" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4051"
+    target: "مردها آنجا هستند."
+    reading: "mard-hâ ânjâ hastand."
+    ipa: "mæɾdˈhɒː ɒːnˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "مردها", ref: "fa-0116" }, { word: "آنجا", ref: "fa-0127" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4052"
+    target: "زن‌ها اینجا هستند."
+    reading: "zan-hâ injâ hastand."
+    ipa: "zænˈhɒː inˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "زن‌ها", ref: "fa-0117" }, { word: "اینجا", ref: "fa-0126" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4053"
+    target: "خانه‌ها بزرگ هستند."
+    reading: "xâne-hâ bozorg hastand."
+    ipa: "xɒːneˈhɒː boˈzoɾɡ ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "خانه‌ها", ref: "fa-0121" }, { word: "بزرگ", ref: "fa-0124" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4054"
+    target: "مادرها اینجا هستند."
+    reading: "mâdar-hâ injâ hastand."
+    ipa: "mɒːdæɾˈhɒː inˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "مادرها", ref: "fa-0113" }, { word: "اینجا", ref: "fa-0126" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4055"
+    target: "پدران آنجا هستند."
+    reading: "pedarân ânjâ hastand."
+    ipa: "pedæˈɾɒːn ɒːnˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "پدران", ref: "fa-0114" }, { word: "آنجا", ref: "fa-0127" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4056"
+    target: "دو بچه اینجا هستند."
+    reading: "do bačče injâ hastand."
+    ipa: "do bætʃˈtʃe inˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "دو", ref: "fa-0109" }, { word: "بچه", ref: "fa-0115" }, { word: "اینجا", ref: "fa-0126" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4057"
+    target: "سه خانه آنجا هستند."
+    reading: "se xâne ânjâ hastand."
+    ipa: "se xɒːˈne ɒːnˈdʒɒː ˈhæstænd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "سه", ref: "fa-0110" }, { word: "خانه", ref: "fa-0121" }, { word: "آنجا", ref: "fa-0127" }, { word: "هستند", base: "بودن", reading: "hastand" }]
+  - id: "fa-4058"
+    target: "یک بچه اینجا است."
+    reading: "yek bačče injâ ast."
+    ipa: "jek bætʃˈtʃe inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "یک", ref: "fa-0108" }, { word: "بچه", ref: "fa-0115" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4059"
+    target: "بچه‌ای اینجا است."
+    reading: "bačče-yi injâ ast."
+    ipa: "bætʃtʃeˈji inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "بچه‌ای", ref: "fa-0115" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4060"
+    target: "مردی آنجا است."
+    reading: "mardi ânjâ ast."
+    ipa: "mæɾˈdi ɒːnˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "مردی", ref: "fa-0116" }, { word: "آنجا", ref: "fa-0127" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4061"
+    target: "زنی اینجا است."
+    reading: "zani injâ ast."
+    ipa: "zæˈni inˈdʒɒː æst"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "زنی", ref: "fa-0117" }, { word: "اینجا", ref: "fa-0126" }, { word: "است", base: "بودن", reading: "ast" }]
+  - id: "fa-4062"
+    target: "نان را می‌خورم."
+    reading: "nân râ míxoram."
+    ipa: "nɒːn ɾɒː ˈmixoɾæm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "نان", ref: "fa-0119" }, { word: "را", base: "را", reading: "râ" }, { word: "می‌خورم", base: "خوردن", reading: "míxoram" }]
+  - id: "fa-4063"
+    target: "چای را می‌نوشم."
+    reading: "čây râ mínušam."
+    ipa: "tʃɒːj ɾɒː ˈminuʃæm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "چای", ref: "fa-0120" }, { word: "را", base: "را", reading: "râ" }, { word: "می‌نوشم", base: "نوشیدن", reading: "mínušam" }]
