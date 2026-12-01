@@ -1,0 +1,61 @@
+schema: 1
+kind: "phonetics"
+id: "id-phonetics"
+language: "id"
+variety: "Standard Indonesian, as the course's broad ipa writes it (tools/transcribe.py indonesian_ipa(): stress marked, ə ɛ ɔ e o by word, ŋ ɲ tʃ dʒ, k final written k), not a regional or colloquial accent"
+description: "Rules that turn a card's broad ipa into its narrow [ ] form, in order. Written for tools/derive_phonetic.py, never read by the app. Each rule applies the regular expression to the whole ipa string and replaces every match; the next rule works on the result. Only attested standard Indonesian allophony is here: word-final k as a glottal stop, word-final p and t unreleased, word-final b d g devoiced and unreleased, and the lax vowels ɪ ʊ ɛ ɔ for i u e o in a closed final syllable (tense i u stay in a stressed final syllable closed by a single nasal). Wiktionary has no usable narrow Indonesian variety, so none is imported and every card is derived by these rules (tools/phonetic_languages.yaml). Vowel classes in the lax rules include ɪ ʊ (so a first-syllable u is not read as followed by the final ɪ the previous rule wrote) and the syllable dot (a hiatus a.ir is two syllables, so i stays tense). Left out, on purpose: unreleased stops in a syllable coda inside a word (Wikipedia says codas are usually unreleased, but the broad ipa does not mark syllables, so a coda cannot be told from an onset cluster); the lax ɛ ɔ in an open syllable before the same lax vowel (needs the following syllable's vowel and is optional); the merger of ɪ ʊ with e o (sometimes); the i u e o that follows another vowel in a closed final syllable (baik, air, stadion: Wiktionary breaks such a diphthong into two syllables, and no source gives the quality of the second vowel, so it is left tense); the glottal stop that avoids vowel hiatus (an unclear phone, and the engine leaves it out as narrow); the dental place of t and d (not read in a source this pass); h reduction between unlike vowels (speaker-dependent); a final -a (no source says it changes); schwa varieties of the vowels a and the final e o (the course teaches the non-schwa variety); nasal place assimilation (the broad ipa already writes ŋ ɲ where the spelling has them); aspiration (the stops p t k are unaspirated, nothing to write). The final-k rule is the least certain: Wiktionary's appendix says final k is 'either a glottal stop or a plosive', Wikipedia's page ties the glottal stop to Malaysian Malay, and the rule takes the glottal stop for every word-final k, flagged for the review queue. The rules ship unreviewed: not verified by an Indonesian phonetician. Sources are Wikipedia Malay/Indonesian phonology ('Indonesian phonology') and Wiktionary Appendix:Indonesian pronunciation, both read 2026-12-01."
+rules:
+  # A word-final k is a glottal stop. Only at the end of a word (before a space or the end of the card), so a k inside a cluster (ˈbahkan, ˈpasti) is never touched.
+  - id: "id-final-k"
+    pattern: 'k(?= |$)'
+    replace: 'ʔ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section on consonants, read 2026-12-01 (CC BY-SA 4.0): in final position the stops are unreleased [p̚, t̪̚, k̚], \"with final ⟨k⟩ being either a glottal stop or a plosive\", and the glottal stop \"often result[s] from the syllable-final debuccalisation of /k/\"; en.wikipedia.org, \"Indonesian phonology\" (Malay phonology), section \"Consonants\", notes, read 2026-12-01 (CC BY-SA 4.0): \"final /k/ generally being realised as a glottal stop\" and \"[ʔ] is written as syllable-final ⟨k⟩\". The glottal stop is chosen; the plosive is the other attested form (unreviewed)."
+  # Word-final p and t are unreleased. The unreleased t keeps the plain t (the dental place is not written here).
+  - id: "id-final-p"
+    pattern: 'p(?= |$)'
+    replace: 'p̚'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section on consonants, read 2026-12-01 (CC BY-SA 4.0): \"In final position, they are unreleased [p̚, t̪̚, k̚]\"; \"There is generally no liaison in careful speech: they remain unreleased even when followed by a vowel\"; en.wikipedia.org, \"Indonesian phonology\", section \"Consonants\", notes, read 2026-12-01 (CC BY-SA 4.0): \"In syllable codas, they are usually unreleased\"."
+  - id: "id-final-t"
+    pattern: 't(?= |$)'
+    replace: 't̚'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section on consonants, read 2026-12-01 (CC BY-SA 4.0): \"In final position, they are unreleased [p̚, t̪̚, k̚]\" (the dental place is left out here); en.wikipedia.org, \"Indonesian phonology\", section \"Consonants\", notes, read 2026-12-01 (CC BY-SA 4.0): \"In syllable codas, they are usually unreleased\"."
+  # Word-final b d g occur only in loanwords; they are devoiced and unreleased.
+  - id: "id-final-b"
+    pattern: 'b(?= |$)'
+    replace: 'p̚'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section on consonants, read 2026-12-01 (CC BY-SA 4.0): \"/b, d, ɡ/ are also unreleased, and therefore devoiced, [p̚, t̚, k̚]\"; en.wikipedia.org, \"Indonesian phonology\", section \"Consonants\", notes, read 2026-12-01 (CC BY-SA 4.0): \"Voiced stops do not occur in final position in native words\" (so this touches loanwords only)."
+  - id: "id-final-d"
+    pattern: 'd(?= |$)'
+    replace: 't̚'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section on consonants, read 2026-12-01 (CC BY-SA 4.0): \"/b, d, ɡ/ are also unreleased, and therefore devoiced, [p̚, t̚, k̚]\"; en.wikipedia.org, \"Indonesian phonology\", section \"Consonants\", notes, read 2026-12-01 (CC BY-SA 4.0): \"Voiced stops do not occur in final position in native words\"."
+  - id: "id-final-g"
+    pattern: 'ɡ(?= |$)'
+    replace: 'k̚'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section on consonants, read 2026-12-01 (CC BY-SA 4.0): \"/b, d, ɡ/ are also unreleased, and therefore devoiced, [p̚, t̚, k̚]\"; en.wikipedia.org, \"Indonesian phonology\", section \"Consonants\", notes, read 2026-12-01 (CC BY-SA 4.0): \"Voiced stops do not occur in final position in native words\"."
+  # Lax e and o in a closed final syllable (a vowel, then consonants only, to the end of the word). A final syllable closed by any coda.
+  - id: "id-lax-e"
+    pattern: '(?<![aiueoəɛɔɪʊ.])e(?=[^aiueoəɛɔɪʊ. ˈ]+(?: |$))'
+    replace: 'ɛ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): \"/e, i, o, u/ in Indonesian language have lax allophones [ɛ, ɪ, ɔ, ʊ] in closed final syllables\"; en.wikipedia.org, \"Indonesian phonology\", section \"Vowels\", notes, read 2026-12-01 (CC BY-SA 4.0): \"standard Malay /i, u/ and /e, o/ do not contrast in closed-final syllables\"."
+  - id: "id-lax-o"
+    pattern: '(?<![aiueoəɛɔɪʊ.])o(?=[^aiueoəɛɔɪʊ. ˈ]+(?: |$))'
+    replace: 'ɔ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): \"/e, i, o, u/ in Indonesian language have lax allophones [ɛ, ɪ, ɔ, ʊ] in closed final syllables\"; en.wikipedia.org, \"Indonesian phonology\", section \"Vowels\", notes, read 2026-12-01 (CC BY-SA 4.0): \"standard Malay /i, u/ and /e, o/ do not contrast in closed-final syllables\"."
+  # Lax i and u in a closed final syllable whose coda is not a lone nasal (a stop, liquid, h, s, or a cluster).
+  - id: "id-lax-i"
+    pattern: '(?<![aiueoəɛɔɪʊ.])i(?=(?:[^aiueoəɛɔɪʊ. ˈmnŋɲ][^aiueoəɛɔɪʊ. ˈ]*|[mnŋɲ][^aiueoəɛɔɪʊ. ˈ]+)(?: |$))'
+    replace: 'ɪ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): \"/e, i, o, u/ in Indonesian language have lax allophones [ɛ, ɪ, ɔ, ʊ] in closed final syllables\"."
+  - id: "id-lax-u"
+    pattern: '(?<![aiueoəɛɔɪʊ.])u(?=(?:[^aiueoəɛɔɪʊ. ˈmnŋɲ][^aiueoəɛɔɪʊ. ˈ]*|[mnŋɲ][^aiueoəɛɔɪʊ. ˈ]+)(?: |$))'
+    replace: 'ʊ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): \"/e, i, o, u/ in Indonesian language have lax allophones [ɛ, ɪ, ɔ, ʊ] in closed final syllables\"."
+  # With a lone nasal coda, i and u stay tense in a stressed syllable: the vowel right after the stress mark and up to three onset sounds, which the lookbehinds skip. Elsewhere (an unstressed final syllable, as in səˈmakin) they are lax.
+  - id: "id-lax-i-nasal"
+    pattern: '(?<![aiueoəɛɔɪʊ.])(?<!ˈ)(?<!ˈ[^aiueoəɛɔɪʊ. ˈ])(?<!ˈ[^aiueoəɛɔɪʊ. ˈ][^aiueoəɛɔɪʊ. ˈ])(?<!ˈ[^aiueoəɛɔɪʊ. ˈ][^aiueoəɛɔɪʊ. ˈ][^aiueoəɛɔɪʊ. ˈ])(?<!ˈtʃ)(?<!ˈdʒ)i(?=[mnŋɲ](?: |$))'
+    replace: 'ɪ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): \"/e, i, o, u/ in Indonesian language have lax allophones [ɛ, ɪ, ɔ, ʊ] in closed final syllables\", \"except that tense [i, u] occur in stressed syllables with a coda nasal\"; en.wikipedia.org, \"Indonesian phonology\", section \"Vowels\", notes, read 2026-12-01 (CC BY-SA 4.0): \"standard Malay /i, u/ and /e, o/ do not contrast in closed-final syllables\"."
+  - id: "id-lax-u-nasal"
+    pattern: '(?<![aiueoəɛɔɪʊ.])(?<!ˈ)(?<!ˈ[^aiueoəɛɔɪʊ. ˈ])(?<!ˈ[^aiueoəɛɔɪʊ. ˈ][^aiueoəɛɔɪʊ. ˈ])(?<!ˈ[^aiueoəɛɔɪʊ. ˈ][^aiueoəɛɔɪʊ. ˈ][^aiueoəɛɔɪʊ. ˈ])(?<!ˈtʃ)(?<!ˈdʒ)u(?=[mnŋɲ](?: |$))'
+    replace: 'ʊ'
+    source: "en.wiktionary.org, \"Appendix:Indonesian pronunciation\", section \"Vowels\", read 2026-12-01 (CC BY-SA 4.0): \"/e, i, o, u/ in Indonesian language have lax allophones [ɛ, ɪ, ɔ, ʊ] in closed final syllables\", \"except that tense [i, u] occur in stressed syllables with a coda nasal\"; en.wikipedia.org, \"Indonesian phonology\", section \"Vowels\", notes, read 2026-12-01 (CC BY-SA 4.0): \"standard Malay /i, u/ and /e, o/ do not contrast in closed-final syllables\"."
