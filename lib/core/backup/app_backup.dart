@@ -285,12 +285,24 @@ class AppBackup {
 
   /// The backup in [bytes]. Throws [NewerBackupException] for one a newer
   /// app made, and [FormatException] for a file that is not a backup, or
-  /// has a damaged part. A part that is missing, and a setting that is not
-  /// there, are left to their defaults; a file or key it does not know is
-  /// ignored.
+  /// has a damaged part. It is not whole, and is refused as damaged, when a
+  /// part its manifest lists is missing, or its log holds another number of
+  /// reviews than the manifest says (APP-LAYER-002): a restore would put an
+  /// empty history in place of the learner's. A part the manifest does not
+  /// list that is missing (a backup with no list), and a setting that is
+  /// not there, are left to their defaults; a file or key it does not know
+  /// is ignored.
   static AppBackup decode(List<int> bytes) {
     final files = ZipFiles.decode(bytes);
     final (:manifest, :info) = _manifestOf(files);
+    final parts = manifest['parts'];
+    if (parts is List<Object?>) {
+      for (final part in parts) {
+        if (part is String && !files.containsKey(part)) {
+          throw FormatException('not a whole backup: $part is missing');
+        }
+      }
+    }
     final logBytes = files['log.jsonl'];
     final String log;
     if (logBytes == null) {
@@ -325,8 +337,16 @@ class AppBackup {
       privatePackages: _privateOf(files),
       privateTombstones: _tombstonesOf(files),
     );
-    // A log that does not read fails here, before anything is changed.
-    backup.reviews;
+    // A log that does not read fails here, before anything is changed, and
+    // so does one with fewer or more reviews than the manifest counted, so
+    // that Recent backups and the restore question say the same number.
+    final held = backup.reviews.length;
+    final counted = manifest['reviews'];
+    if (counted is int && counted != held) {
+      throw FormatException(
+        'not a whole backup: $counted reviews listed, $held in the log',
+      );
+    }
     return backup;
   }
 
