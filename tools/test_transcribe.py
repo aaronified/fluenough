@@ -9,8 +9,8 @@ from pathlib import Path
 import transcribe_decks
 import validate_decks
 from transcribe import (BLOCKS, CannotRead, french_ipa, german_ipa,
-                        greek_ipa, indonesian_ipa, italian_ipa, polish_ipa,
-                        russian_ipa,
+                        greek_ipa, indonesian_ipa, italian_ipa, persian_ipa,
+                        polish_ipa, russian_ipa,
                         spanish_ipa, swahili_ipa, transcribe)
 
 
@@ -2495,6 +2495,80 @@ class GreekTest(unittest.TestCase):
         self.assertEqual((t.reading, t.ipa, t.fitted, t.notes),
                          ("efcharistó", "efxaɾiˈsto", True, []))
         self.assertEqual(transcribe("ναι", "el").ipa, "ne")
+
+
+class PersianTest(unittest.TestCase):
+    """The IPA is read from the card's reading, which writes every vowel."""
+
+    def check(self, table):
+        for reading, ipa in table:
+            with self.subTest(reading=reading):
+                self.assertEqual(persian_ipa(reading), ipa)
+
+    def test_the_vowels_and_the_consonants(self):
+        self.check((("salâm", "sæˈlɒːm"), ("pedar", "peˈdæɾ"),
+                    ("šab", "ʃæb"), ("čây", "tʃɒːj"), ("ožân", "oʒɒːn"),
+                    ("panj", "pændʒ"), ("yek", "jek"), ("xub", "xub"),
+                    ("qand", "ɢænd"), ("gol", "ɡol"), ("dah", "dæh")))
+
+    def test_stress_is_final_in_a_word_of_two_syllables_or_more(self):
+        self.check((("lotfan", "lotˈfæn"), ("mamnun", "mæmˈnun"),
+                    ("xodâhâfez", "xodɒːhɒːˈfez"), ("dâneš-ju", "dɒːneʃˈdʒu"),
+                    ("bozorg", "boˈzoɾɡ"), ("kojâst", "koˈdʒɒːst")))
+
+    def test_a_word_of_one_syllable_has_no_stress_mark(self):
+        self.check((("man", "mæn"), ("ast", "æst"), ("do", "do"),
+                    ("nân", "nɒːn")))
+
+    def test_the_ezafe_is_unstressed_after_the_stress_of_its_host(self):
+        self.check((("hâl-e šomâ", "ˈhɒːle ʃoˈmɒː"),
+                    ("mâdar-e man", "mɒːˈdæɾe mæn"),
+                    ("xâne-ye man", "xɒːˈneje mæn")))
+
+    def test_a_hyphen_that_is_not_the_ezafe_joins_one_word(self):
+        self.check((("âheste-tar", "ɒːhesteˈtæɾ"),
+                    ("ketâb-hâ", "ketɒːbˈhɒː")))
+
+    def test_an_acute_accent_marks_the_stress_a_verb_takes(self):
+        self.check((("míkonam", "ˈmikonæm"), ("bébaxšid", "ˈbebæxʃid"),
+                    ("mikonam", "mikoˈnæm")))
+
+    def test_a_grave_accent_marks_a_word_without_stress(self):
+        self.check((("sohbát kònid", "sohˈbæt konid"),
+                    ("sohbat kònid", "sohˈbæt konid")))
+
+    def test_nemi_and_the_verb_to_be_are_stressed_on_the_first_syllable(self):
+        self.check((("nemifahmam", "ˈnemifæhmæm"), ("hastam", "ˈhæstæm"),
+                    ("nistid", "ˈnistid"), ("hastand", "ˈhæstænd")))
+
+    def test_a_doubled_letter_is_a_geminate_and_two_vowels_take_a_stop(self):
+        self.check((("bačče", "bætʃˈtʃe"), ("motaassefam", "motæʔæsseˈfæm"),
+                    ("taʼassof", "tæʔæsˈsof")))
+
+    def test_a_glottal_stop_is_not_written_at_the_start_of_a_word(self):
+        self.check((("ʿasr bexeyr", "æsɾ beˈxejɾ"), ("asr", "æsɾ")))
+
+    def test_punctuation_is_dropped_and_words_are_split(self):
+        self.check((("bale, lotfan.", "bæˈle lotˈfæn"),
+                    ("esm-e šomâ čist?", "ˈesme ʃoˈmɒː tʃist")))
+
+    def test_a_letter_the_reading_does_not_use_is_refused(self):
+        for bad in ("chay", "salam1", "ca"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                persian_ipa(bad)
+
+    def test_the_fa_dispatch_reads_the_reading_and_checks_the_word_count(self):
+        t = transcribe("حال شما چطور است؟", "fa", "hâl-e šomâ četor ast?")
+        self.assertEqual((t.reading, t.ipa, t.fitted),
+                         ("hâl-e šomâ četor ast?",
+                          "ˈhɒːle ʃoˈmɒː tʃeˈtoɾ æst", True))
+        t = transcribe("خواهش می‌کنم", "fa", "xâheš míkonam")
+        self.assertEqual((t.ipa, t.fitted), ("xɒːˈheʃ ˈmikonæm", True))
+        self.assertFalse(transcribe("سلام خوب", "fa", "salâm").fitted)
+
+    def test_without_a_reading_there_is_no_ipa(self):
+        with self.assertRaises(CannotRead):
+            transcribe("سلام", "fa")
 
 
 class PolishTest(unittest.TestCase):

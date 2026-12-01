@@ -453,3 +453,17 @@
     # `agree` guard.
     name: "Standard Indonesian; no Wiktionary form is taken (rules only)"
     untagged: false
+
+"fa":
+  dump: "Persian"
+  variety:
+    # Rules only, as Greek and Indonesian: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Persian card will get its narrow form from decks/fa/fa-phonetics.yaml
+    # (not yet written), in one convention. The broad `ipa` comes from
+    # `persian_ipa()` in tools/transcribe.py, read from the card's `reading`
+    # (Persian does not write its short vowels). This entry was not measured
+    # against the kaikki dump: flip `untagged` to true only after such a
+    # measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Persian of Tehran; no Wiktionary form is taken (rules only)"
+    untagged: false
