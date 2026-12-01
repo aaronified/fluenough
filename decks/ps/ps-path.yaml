@@ -117,7 +117,8 @@ units:
       - { id: "time-heard", text: { "en": "A short spoken passage in Pashto on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Pashto on the theme time" } }
-  - planned: { id: "ps-location", theme: "location", words: 15 }
+  - decks: ["ps-location", "*"]
+    words: 15
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Pashto on the theme location" } }
     reading_passages:
