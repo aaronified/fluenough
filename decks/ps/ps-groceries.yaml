@@ -1,0 +1,47 @@
+# Pashto A1 word unit ps-groceries. Sources read: en.wiktionary.org entry of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-2800"
+    target: "دانه"
+    reading: "dāná"
+    ipa: "dɑˈna"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%86%D9%87" }]
+    bases: "self"
+    examples:
+      - { target: "دا دانه ده.", reading: "dā dāná da.", ipa: "dɑ dɑˈna da", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "دانه", base: "دانه", reading: "dāná" }, { word: "ده", base: "دی", reading: "da" }] }
+      - { target: "دانه دلته ده.", reading: "dāná də́lta da.", ipa: "dɑˈna ˈdəlta da", bases: [{ word: "دانه", base: "دانه", reading: "dāná" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "ده", base: "دی", reading: "da" }] }
+  - id: "ps-2801"
+    target: "سکم"
+    reading: "skam"
+    ipa: "skam"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%DA%A9%D9%85" }]
+    bases: "self"
+    examples:
+      - { target: "دا سکم دی.", reading: "dā skam day.", ipa: "dɑ skam daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "سکم", base: "سکم", reading: "skam" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما سکم ښه دی.", reading: "zmā skam x̌ə day.", ipa: "zmɑ skam ʂə daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "سکم", base: "سکم", reading: "skam" }, { word: "ښه", base: "ښه", reading: "x̌ə" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2802"
+    target: "سابون"
+    reading: "sābūn"
+    ipa: "sɑbun"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%A8%D9%88%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا سابون دی.", reading: "dā sābūn day.", ipa: "dɑ sɑbun daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "سابون", base: "سابون", reading: "sābūn" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "سابون دلته دی.", reading: "sābūn də́lta day.", ipa: "sɑbun ˈdəlta daj", bases: [{ word: "سابون", base: "سابون", reading: "sābūn" }, { word: "دلته", base: "دلته", reading: "də́lta" }, { word: "دی", base: "دی", reading: "day" }] }

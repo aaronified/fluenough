@@ -1,0 +1,62 @@
+schema: 1
+id: "ps-en-groceries"
+kind: "layer"
+core: "ps-groceries"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Groceries"
+license: "CC-BY-SA-4.0"
+description: "Things you buy for the home, each with two example sentences. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ps-2800":
+    native: "grain"
+    notes:
+      "n1": "دانه (dāná) is a feminine noun, so the verb is ده (da)."
+    examples:
+      "دا دانه ده.":
+        native: "This is a grain."
+        bases:
+          "دا": "this"
+          "دانه": "grain"
+          "ده": "is"
+      "دانه دلته ده.":
+        native: "The grain is here."
+        bases:
+          "دانه": "grain"
+          "دلته": "here"
+          "ده": "is"
+  "ps-2801":
+    native: "bag"
+    notes:
+      "n1": "سکم (skam) is a masculine noun, so the verb is دی (day). The entry gives it as a sack or bag."
+    examples:
+      "دا سکم دی.":
+        native: "This is a bag."
+        bases:
+          "دا": "this"
+          "سکم": "bag"
+          "دی": "is"
+      "زما سکم ښه دی.":
+        native: "My bag is good."
+        bases:
+          "زما": "my"
+          "سکم": "bag"
+          "ښه": "good"
+          "دی": "is"
+  "ps-2802":
+    native: "soap"
+    notes:
+      "n1": "سابون (sābūn) is a masculine noun, so the verb is دی (day)."
+    examples:
+      "دا سابون دی.":
+        native: "This is soap."
+        bases:
+          "دا": "this"
+          "سابون": "soap"
+          "دی": "is"
+      "سابون دلته دی.":
+        native: "The soap is here."
+        bases:
+          "سابون": "soap"
+          "دلته": "here"
+          "دی": "is"
