@@ -2,6 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 
+/// What [VisibleListenableBuilder.onSlowBuild] is told.
+typedef SlowBuildCallback =
+    void Function(String label, int ms, {required bool warm});
+
 /// A [ListenableBuilder] that sleeps while its tab is hidden.
 ///
 /// The tab pager keeps every tab built and sets [TickerMode] off on the ones
@@ -36,7 +40,15 @@ class VisibleListenableBuilder extends StatefulWidget {
   /// Told when a build here took [slowBuild] or longer, with the tab's
   /// [label] and whether it was a background build: the start's marks use
   /// it to name what held the UI isolate.
-  static void Function(String label, int ms, {required bool warm})? onSlowBuild;
+  static SlowBuildCallback? onSlowBuild;
+
+  /// Forgets that the warm-up delay has passed and clears [warmUpDelay], for
+  /// a test that sets it.
+  @visibleForTesting
+  static void resetWarmUp() {
+    warmUpDelay = Duration.zero;
+    _VisibleListenableBuilderState._reset();
+  }
 
   /// The build time reported to [onSlowBuild].
   static const Duration slowBuild = Duration(milliseconds: 100);
@@ -69,21 +81,18 @@ class _VisibleListenableBuilderState extends State<VisibleListenableBuilder> {
   static bool _warmScheduled = false;
   static bool _warmDelayed = false;
 
-  /// Forgets that the warm-up delay has passed, for a test that sets
-  /// [warmUpDelay].
-  @visibleForTesting
-  static void resetWarmUp() {
+  static void _reset() {
     _warmDelayed = false;
     _warmScheduled = false;
     _warmQueue.clear();
-    warmUpDelay = Duration.zero;
   }
 
   static void _pumpWarmQueue() {
     if (_warmScheduled || _warmQueue.isEmpty) return;
     _warmScheduled = true;
-    if (warmUpDelay > Duration.zero && !_warmDelayed) {
-      Timer(warmUpDelay, () {
+    final delay = VisibleListenableBuilder.warmUpDelay;
+    if (delay > Duration.zero && !_warmDelayed) {
+      Timer(delay, () {
         _warmDelayed = true;
         _warmScheduled = false;
         _pumpWarmQueue();

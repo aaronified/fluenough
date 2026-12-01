@@ -2,8 +2,6 @@
 // languages the learner does not learn are asked after the quiet time, not
 // in the launch window; Today's numbers are worked out once per change, not
 // once per rebuild; hidden tabs are warmed after the launch window.
-import 'dart:async';
-
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/core/tts/fixed_tts_engine.dart';

@@ -222,13 +222,14 @@ Future<void> main() async {
   );
   // The hidden tabs are built in the background only after the launch
   // window, and a slow build names itself in the marks.
-  VisibleListenableBuilder
-    ..warmUpDelay = const Duration(seconds: 6)
-    ..onSlowBuild = (label, ms, {required warm}) => marks.record(
+  VisibleListenableBuilder.warmUpDelay = const Duration(seconds: 6);
+  VisibleListenableBuilder.onSlowBuild = (label, ms, {required warm}) {
+    marks.record(
       'tab build $label',
       ms,
       extra: <String, Object?>{'warm': warm},
     );
+  };
   final state = AppState(
     catalog: catalog,
     // The Find my level question banks, made once per language and deck set.
