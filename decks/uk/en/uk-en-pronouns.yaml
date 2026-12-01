@@ -1,0 +1,212 @@
+schema: 1
+id: "uk-en-pronouns"
+kind: "layer"
+core: "uk-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and determiners"
+license: "CC-BY-SA-4.0"
+description: "The pronouns and determiners: you (formal and plural), it, my, your, his, our, their, this, that, something, nobody, nothing, oneself, self and such. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-1370":
+    native: "you (plural or formal)"
+    notes:
+      "n1": "ви is 'you' for more than one person, and the polite 'you' for one adult you do not know well. For one close person, ти."
+    examples:
+      "Ви тут?":
+        native: "Are you here?"
+        bases:
+          "Ви": "you"
+          "тут": "here"
+      "Як ви?":
+        native: "How are you?"
+        bases:
+          "Як": "how"
+          "ви": "you"
+  "uk-1371":
+    native: "it"
+    notes:
+      "n1": "воно is 'it' for a neuter noun, such as ім'я (name), from the first words."
+    examples:
+      "Це ім'я. Воно моє.":
+        native: "This is a name. It is mine."
+        bases:
+          "Це": "this"
+          "ім'я": "name"
+          "Воно": "it"
+          "моє": "mine"
+  "uk-1372":
+    native: "my, mine"
+    notes:
+      "n1": "мій agrees with the noun owned: мій (masculine), моя (feminine), моє (neuter), мої (plural). Used before a noun: мій батько (my father)."
+    examples:
+      "Це моя мама.":
+        native: "This is my mother."
+        bases:
+          "Це": "this"
+          "моя": "my"
+          "мама": "mother"
+      "Це мій будинок.":
+        native: "This is my house."
+        bases:
+          "Це": "this"
+          "мій": "my"
+          "будинок": "house"
+  "uk-1373":
+    native: "your, yours (formal or plural)"
+    notes:
+      "n1": "ваш is 'your' for ви: the formal or plural 'you'. It agrees like мій: ваш, ваша, ваше, ваші."
+    examples:
+      "Це ваш будинок?":
+        native: "Is this your house?"
+        bases:
+          "Це": "this"
+          "ваш": "your"
+          "будинок": "house"
+  "uk-1374":
+    native: "your, yours (familiar, one person)"
+    notes:
+      "n1": "твій is 'your' for ти: one person you know well. It agrees like мій: твій, твоя, твоє, твої."
+    examples:
+      "Це твоя мама?":
+        native: "Is this your mother?"
+        bases:
+          "Це": "this"
+          "твоя": "your"
+          "мама": "mother"
+  "uk-1375":
+    native: "his, its"
+    notes:
+      "n1": "його is 'his', and 'its' for a neuter thing. It does not change: його мама, його батько (his father, his mother)."
+    examples:
+      "Це його батько.":
+        native: "This is his father."
+        bases:
+          "Це": "this"
+          "його": "his"
+          "батько": "father"
+  "uk-1376":
+    native: "our, ours"
+    notes:
+      "n1": "наш agrees like мій: наш, наша, наше, наші."
+    examples:
+      "Це наш будинок.":
+        native: "This is our house."
+        bases:
+          "Це": "this"
+          "наш": "our"
+          "будинок": "house"
+  "uk-1377":
+    native: "their, theirs"
+    notes:
+      "n1": "їхній agrees with the noun: їхній, їхня, їхнє, їхні. Its plural is їхні."
+    examples:
+      "Це їхній будинок.":
+        native: "This is their house."
+        bases:
+          "Це": "this"
+          "їхній": "their"
+          "будинок": "house"
+  "uk-1378":
+    native: "this, it"
+    notes:
+      "n1": "це is 'this' or 'it' for one thing, and it does not change: Що це? (what is this?). It is also used for things in general: Це мій будинок (this is my house)."
+    examples:
+      "Що це?":
+        native: "What is this?"
+        bases:
+          "Що": "what"
+          "це": "this"
+  "uk-1379":
+    native: "this"
+    notes:
+      "n1": "цей is 'this' before a noun: цей будинок (this house). It agrees: цей (masculine), ця (feminine), це (neuter), ці (plural)."
+    examples:
+      "Цей будинок великий.":
+        native: "This house is big."
+        bases:
+          "Цей": "this"
+          "будинок": "house"
+          "великий": "big"
+  "uk-1380":
+    native: "that"
+    notes:
+      "n1": "той is 'that', the one over there. It agrees like цей: той, та, те, ті."
+    examples:
+      "Той будинок малий.":
+        native: "That house is small."
+        bases:
+          "Той": "that"
+          "будинок": "house"
+          "малий": "small"
+  "uk-1381":
+    native: "something"
+    notes:
+      "n1": "щось is 'something'. An adjective after it is neuter: щось велике (something big)."
+    examples:
+      "Це щось велике.":
+        native: "This is something big."
+        bases:
+          "Це": "this"
+          "щось": "something"
+          "велике": "big"
+  "uk-1382":
+    native: "nobody, no one"
+    notes:
+      "n1": "ніхто is 'nobody'. With a verb, add не before the verb: Ніхто не знає. (nobody knows)."
+    examples:
+      "Ніхто не знає.":
+        native: "Nobody knows."
+        bases:
+          "Ніхто": "nobody"
+          "не": "not"
+          "знає": "knows"
+  "uk-1383":
+    native: "nothing"
+    notes:
+      "n1": "нічого is 'nothing'. With a verb, add не: Я нічого не знаю. (I know nothing.) Two negatives are normal in Ukrainian."
+    examples:
+      "Я нічого не знаю.":
+        native: "I know nothing."
+        bases:
+          "Я": "I"
+          "нічого": "nothing"
+          "не": "not"
+          "знаю": "know"
+  "uk-1384":
+    native: "oneself"
+    notes:
+      "n1": "себе is the reflexive 'oneself' for every person: він знає себе (he knows himself). It has no nominative form."
+    examples:
+      "Він знає себе.":
+        native: "He knows himself."
+        bases:
+          "Він": "he"
+          "знає": "knows"
+          "себе": "himself"
+  "uk-1385":
+    native: "self (myself, himself)"
+    notes:
+      "n1": "сам adds emphasis and changes like an adjective: сам, сама, само, самі. Я сам: I myself."
+    examples:
+      "Я сам.":
+        native: "I myself."
+        bases:
+          "Я": "I"
+          "сам": "myself"
+      "Вона сама.":
+        native: "She herself."
+        bases:
+          "Вона": "she"
+          "сама": "herself"
+  "uk-1386":
+    native: "such"
+    notes:
+      "n1": "такий is 'such' before a noun, and changes like an adjective: такий, така, таке, такі."
+    examples:
+      "Такий будинок.":
+        native: "Such a house."
+        bases:
+          "Такий": "such"
+          "будинок": "house"
