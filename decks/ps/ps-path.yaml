@@ -99,7 +99,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Pashto on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Pashto on the theme quantities" } }
-  - planned: { id: "ps-describing", theme: "describing", words: 43 }
+  - decks: ["ps-describing", "*"]
+    words: 43
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Pashto on the theme describing things and feelings" } }
     reading_passages:

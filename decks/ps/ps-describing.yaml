@@ -1,0 +1,146 @@
+# Unit ps-describing of the Pashto A1 path: describing words (bad, hot, tall, colours). Sources read: en.wiktionary.org entries of each word.
+# The ipa of every card and example is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading.
+schema: 1
+id: "ps-describing"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ps-2100"
+    target: "بد"
+    reading: "bəd"
+    ipa: "bəd"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%AF" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای بد دی.", reading: "dā čāy bəd day.", ipa: "dɑ tʃɑj bəd daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "بد", base: "بد", reading: "bəd" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ځنګل بد دی.", reading: "dā źəngəl bəd day.", ipa: "dɑ dzəŋɡəl bəd daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "بد", base: "بد", reading: "bəd" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2101"
+    target: "تود"
+    reading: "tod"
+    ipa: "tod"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%AF" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای تود دی.", reading: "dā čāy tod day.", ipa: "dɑ tʃɑj tod daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "تود", base: "تود", reading: "tod" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ځنګل تود دی.", reading: "dā źəngəl tod day.", ipa: "dɑ dzəŋɡəl tod daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "تود", base: "تود", reading: "tod" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2102"
+    target: "ترش"
+    reading: "turš"
+    ipa: "turʃ"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%B4" }]
+    bases: "self"
+    examples:
+      - { target: "زما چای ترش دی.", reading: "zmā čāy turš day.", ipa: "zmɑ tʃɑj turʃ daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "ترش", base: "ترش", reading: "turš" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا چای ترش دی.", reading: "dā čāy turš day.", ipa: "dɑ tʃɑj turʃ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "ترش", base: "ترش", reading: "turš" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2103"
+    target: "خيرن"
+    reading: "xirə́n"
+    ipa: "xiˈrən"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%8A%D8%B1%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا کور خيرن دی.", reading: "dā kor xirə́n day.", ipa: "dɑ kor xiˈrən daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "خيرن", base: "خيرن", reading: "xirə́n" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کور خيرن دی.", reading: "zmā kor xirə́n day.", ipa: "zmɑ kor xiˈrən daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "خيرن", base: "خيرن", reading: "xirə́n" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2104"
+    target: "ډنګر"
+    reading: "ḍangər"
+    ipa: "ɖaŋɡər"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%DA%89%D9%86%DA%AB%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا ماشوم ډنګر دی.", reading: "dā māšúm ḍangər day.", ipa: "dɑ mɑˈʃum ɖaŋɡər daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "ډنګر", base: "ډنګر", reading: "ḍangər" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ماشوم ډنګر دی.", reading: "zmā māšúm ḍangər day.", ipa: "zmɑ mɑˈʃum ɖaŋɡər daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "ډنګر", base: "ډنګر", reading: "ḍangər" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2105"
+    target: "غمجن"
+    reading: "ġamjan"
+    ipa: "ɣamdʒan"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%85%D8%AC%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا ماشوم غمجن دی.", reading: "dā māšúm ġamjan day.", ipa: "dɑ mɑˈʃum ɣamdʒan daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "غمجن", base: "غمجن", reading: "ġamjan" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ماشوم غمجن دی.", reading: "zmā māšúm ġamjan day.", ipa: "zmɑ mɑˈʃum ɣamdʒan daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "غمجن", base: "غمجن", reading: "ġamjan" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2106"
+    target: "نوی"
+    reading: "nəway"
+    ipa: "nəwaj"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%88%DB%8C" }]
+    bases: "self"
+    examples:
+      - { target: "دا کور نوی دی.", reading: "dā kor nəway day.", ipa: "dɑ kor nəwaj daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "نوی", base: "نوی", reading: "nəway" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کور نوی دی.", reading: "zmā kor nəway day.", ipa: "zmɑ kor nəwaj daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "نوی", base: "نوی", reading: "nəway" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2107"
+    target: "جګ"
+    reading: "jig"
+    ipa: "dʒiɡ"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%DA%AB" }]
+    bases: "self"
+    examples:
+      - { target: "دا ماشوم جګ دی.", reading: "dā māšúm jig day.", ipa: "dɑ mɑˈʃum dʒiɡ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "جګ", base: "جګ", reading: "jig" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما ماشوم جګ دی.", reading: "zmā māšúm jig day.", ipa: "zmɑ mɑˈʃum dʒiɡ daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "ماشوم", base: "ماشوم", reading: "māšúm" }, { word: "جګ", base: "جګ", reading: "jig" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2108"
+    target: "شين"
+    reading: "šin"
+    ipa: "ʃin"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا کور شين دی.", reading: "dā kor šin day.", ipa: "dɑ kor ʃin daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "شين", base: "شين", reading: "šin" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ځنګل شين دی.", reading: "dā źəngəl šin day.", ipa: "dɑ dzəŋɡəl ʃin daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "شين", base: "شين", reading: "šin" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2109"
+    target: "سپين"
+    reading: "spin"
+    ipa: "spin"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D9%8A%D9%86" }]
+    bases: "self"
+    examples:
+      - { target: "دا کور سپين دی.", reading: "dā kor spin day.", ipa: "dɑ kor spin daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "سپين", base: "سپين", reading: "spin" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کور سپين دی.", reading: "zmā kor spin day.", ipa: "zmɑ kor spin daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "سپين", base: "سپين", reading: "spin" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2110"
+    target: "تور"
+    reading: "tor"
+    ipa: "tor"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%B1" }]
+    bases: "self"
+    examples:
+      - { target: "دا چای تور دی.", reading: "dā čāy tor day.", ipa: "dɑ tʃɑj tor daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "چای", base: "چای", reading: "čāy" }, { word: "تور", base: "تور", reading: "tor" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "زما کور تور دی.", reading: "zmā kor tor day.", ipa: "zmɑ kor tor daj", bases: [{ word: "زما", base: "زما", reading: "zmā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "تور", base: "تور", reading: "tor" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2111"
+    target: "خړ"
+    reading: "xəṛ"
+    ipa: "xəɽ"
+    pos: "adj"
+    tags: ["describing"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%DA%93" }]
+    bases: "self"
+    examples:
+      - { target: "دا کور خړ دی.", reading: "dā kor xəṛ day.", ipa: "dɑ kor xəɽ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "کور", base: "کور", reading: "kor" }, { word: "خړ", base: "خړ", reading: "xəṛ" }, { word: "دی", base: "دی", reading: "day" }] }
+      - { target: "دا ځنګل خړ دی.", reading: "dā źəngəl xəṛ day.", ipa: "dɑ dzəŋɡəl xəɽ daj", bases: [{ word: "دا", base: "دا", reading: "dā" }, { word: "ځنګل", base: "ځنګل", reading: "źəngəl" }, { word: "خړ", base: "خړ", reading: "xəṛ" }, { word: "دی", base: "دی", reading: "day" }] }
+  - id: "ps-2199"
+    kind: "set"
+    members: [{ ref: "ps-0405" }, { ref: "ps-0412" }, { ref: "ps-2108" }, { ref: "ps-2109" }, { ref: "ps-2110" }, { ref: "ps-2111" }]
