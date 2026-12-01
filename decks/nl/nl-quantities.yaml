@@ -41,7 +41,7 @@ cards:
     bases: "self"
     examples:
       - { target: "Het is half tien.", ipa: "ɦɛt ɪs ɦɑlf tin", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "half", base: "half" }, { word: "tien", base: "tien" }] }
-      - { target: "Het water is half.", ipa: "ɦɛt ˈʋaːtər ɪs ɦɑlf", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "half", base: "half" }] }
+      - { target: "Het is half twaalf.", ipa: "ɦɛt ɪs ɦɑlf tʋaːlf", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "half", base: "half" }, { word: "twaalf", base: "twaalf" }] }
   - id: "nl-2003"
     target: "helft"
     ipa: "ɦɛlft"
@@ -52,8 +52,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "helften" }]
     examples:
-      - { target: "Mijn helft is klein.", ipa: "mɛin ɦɛlft ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "helft", base: "helft" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
-      - { target: "Mijn helft is groot.", ipa: "mɛin ɦɛlft ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "helft", base: "helft" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De helft is hier.", ipa: "də ɦɛlft ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "helft", base: "helft" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Ik eet de helft.", ipa: "ɪk eːt də ɦɛlft", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "de", base: "de" }, { word: "helft", base: "helft" }] }
   - id: "nl-2004"
     target: "dubbel"
     ipa: "ˈdʏbəl"
@@ -62,13 +62,13 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Het huis is dubbel groot.", ipa: "ɦɛt ɦœys ɪs ˈdʏbəl ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "dubbel", base: "dubbel" }, { word: "groot", base: "groot" }] }
-      - { target: "Ik heb dubbel water.", ipa: "ɪk ɦɛp ˈdʏbəl ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "dubbel", base: "dubbel" }, { word: "water", base: "water" }] }
+      - { target: "Het huis is dubbel zo groot.", ipa: "ɦɛt ɦœys ɪs ˈdʏbəl zoː ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "dubbel", base: "dubbel" }, { word: "zo", base: "zo" }, { word: "groot", base: "groot" }] }
+      - { target: "Dat kost dubbel.", ipa: "dɑt kɔst ˈdʏbəl", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "dubbel", base: "dubbel" }] }
   - id: "nl-2005"
     target: "gram"
     ipa: "ɣrɑm"
     pos: "noun"
-    gender: "common"
+    gender: "n"
     tags: ["quantities"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
@@ -130,11 +130,12 @@ cards:
     pos: "noun"
     gender: "common"
     tags: ["quantities"]
-    notes: [{ id: "n1", kind: "note" }]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "homograph" }]
     bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hopen" }]
     examples:
       - { target: "Dat is een hoop water.", ipa: "dɑt ɪs ən ɦoːp ˈʋaːtər", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "hoop", base: "hoop" }, { word: "water", base: "water" }] }
-      - { target: "Ik heb een hoop euro.", ipa: "ɪk ɦɛp ən ɦoːp ˈøːroː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "hoop", base: "hoop" }, { word: "euro", base: "euro" }] }
+      - { target: "Ik eet een hoop.", ipa: "ɪk eːt ən ɦoːp", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "hoop", base: "hoop" }] }
   - id: "nl-2011"
     target: "totaal"
     ipa: "ˈtoːtaːl"
@@ -150,14 +151,12 @@ cards:
   - id: "nl-2012"
     target: "extra"
     ipa: "ˈɛkstraː"
-    pos: "noun"
-    gender: "common"
+    pos: "adj"
     tags: ["quantities"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-    forms: [{ id: "pl", kind: "plural", word: "extra's" }]
     examples:
-      - { target: "Ik heb een extra.", ipa: "ɪk ɦɛp ən ˈɛkstraː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "extra", base: "extra" }] }
+      - { target: "Ik heb extra water.", ipa: "ɪk ɦɛp ˈɛkstraː ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "extra", base: "extra" }, { word: "water", base: "water" }] }
       - { target: "Het water is extra goed.", ipa: "ɦɛt ˈʋaːtər ɪs ˈɛkstraː ɣut", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "extra", base: "extra" }, { word: "goed", base: "goed" }] }
   - id: "nl-2013"
     target: "deel"
@@ -181,8 +180,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "resten" }]
     examples:
-      - { target: "Mijn rest is klein.", ipa: "mɛin rɛst ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "rest", base: "rest" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
-      - { target: "Ik eet een rest.", ipa: "ɪk eːt ən rɛst", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "rest", base: "rest" }] }
+      - { target: "Ik eet de rest.", ipa: "ɪk eːt də rɛst", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "de", base: "de" }, { word: "rest", base: "rest" }] }
+      - { target: "De rest is hier.", ipa: "də rɛst ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "rest", base: "rest" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
   - id: "nl-2015"
     target: "aantal"
     ipa: "ˈaːntɑl"
@@ -245,8 +244,8 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Het huis is volledig klein.", ipa: "ɦɛt ɦœys ɪs ˈvɔlədəx klɛin", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "volledig", base: "volledig" }, { word: "klein", base: "klein" }] }
-      - { target: "Het water is volledig goed.", ipa: "ɦɛt ˈʋaːtər ɪs ˈvɔlədəx ɣut", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "volledig", base: "volledig" }, { word: "goed", base: "goed" }] }
+      - { target: "Het is volledig goed.", ipa: "ɦɛt ɪs ˈvɔlədəx ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "volledig", base: "volledig" }, { word: "goed", base: "goed" }] }
+      - { target: "Dat is niet volledig.", ipa: "dɑt ɪs nit ˈvɔlədəx", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "niet", base: "niet" }, { word: "volledig", base: "volledig" }] }
   - id: "nl-2021"
     target: "maximaal"
     ipa: "ˈmɑksimaːl"
@@ -287,8 +286,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "kwarten" }]
     examples:
-      - { target: "Het is kwart tien.", ipa: "ɦɛt ɪs kʋɑrt tin", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "kwart", base: "kwart" }, { word: "tien", base: "tien" }] }
-      - { target: "Ik heb een kwart water.", ipa: "ɪk ɦɛp ən kʋɑrt ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "kwart", base: "kwart" }, { word: "water", base: "water" }] }
+      - { target: "Ik heb een kwart.", ipa: "ɪk ɦɛp ən kʋɑrt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "kwart", base: "kwart" }] }
+      - { target: "Ik heb een kwart liter water.", ipa: "ɪk ɦɛp ən kʋɑrt ˈlitər ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "kwart", base: "kwart" }, { word: "liter", base: "liter" }, { word: "water", base: "water" }] }
   - id: "nl-2025"
     target: "gewicht"
     ipa: "ɣəˈʋɪxt"
@@ -311,7 +310,7 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "lengten" }]
     examples:
-      - { target: "Mijn lengte is groot.", ipa: "mɛin ˈlɛŋtə ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "lengte", base: "lengte" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "De lengte is tien meter.", ipa: "də ˈlɛŋtə ɪs tin ˈmeːtər", bases: [{ word: "De", base: "de" }, { word: "lengte", base: "lengte" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "meter", base: "meter" }] }
       - { target: "Wat is je lengte?", ipa: "ʋɑt ɪs jə ˈlɛŋtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "lengte", base: "lengte" }] }
   - id: "nl-2027"
     target: "hoeveelheid"
@@ -324,7 +323,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "hoeveelheden" }]
     examples:
       - { target: "Ik heb een hoeveelheid water.", ipa: "ɪk ɦɛp ən ˈɦuveːlɦɛit ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "hoeveelheid", base: "hoeveelheid" }, { word: "water", base: "water" }] }
-      - { target: "Een hoeveelheid is klein.", ipa: "ən ˈɦuveːlɦɛit ɪs klɛin", bases: [{ word: "Een", base: "een" }, { word: "hoeveelheid", base: "hoeveelheid" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De hoeveelheid water is klein.", ipa: "də ˈɦuveːlɦɛit ˈʋaːtər ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "hoeveelheid", base: "hoeveelheid" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
   - id: "nl-2028"
     target: "massa"
     ipa: "ˈmɑsaː"
@@ -335,8 +334,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "massa's" }]
     examples:
-      - { target: "Dat is veel massa.", ipa: "dɑt ɪs veːl ˈmɑsaː", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "veel", base: "veel" }, { word: "massa", base: "massa" }] }
-      - { target: "Wat is je massa?", ipa: "ʋɑt ɪs jə ˈmɑsaː", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "massa", base: "massa" }] }
+      - { target: "Dat is een massa water.", ipa: "dɑt ɪs ən ˈmɑsaː ˈʋaːtər", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "massa", base: "massa" }, { word: "water", base: "water" }] }
+      - { target: "De massa is groot.", ipa: "də ˈmɑsaː ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "massa", base: "massa" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
   - id: "nl-2029"
     target: "grootte"
     ipa: "ˈɣroːtə"
@@ -347,8 +346,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "grootten" }]
     examples:
-      - { target: "Wat is je grootte?", ipa: "ʋɑt ɪs jə ˈɣroːtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "grootte", base: "grootte" }] }
-      - { target: "Mijn grootte is klein.", ipa: "mɛin ˈɣroːtə ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "grootte", base: "grootte" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Wat is de grootte van het huis?", ipa: "ʋɑt ɪs də ˈɣroːtə vɑn ɦɛt ɦœys", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "grootte", base: "grootte" }, { word: "van", base: "van" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "De grootte is goed.", ipa: "də ˈɣroːtə ɪs ɣut", bases: [{ word: "De", base: "de" }, { word: "grootte", base: "grootte" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }
   - id: "nl-2030"
     target: "hoogte"
     ipa: "ˈɦoːxtə"
@@ -359,8 +358,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "hoogtes" }]
     examples:
-      - { target: "Mijn hoogte is groot.", ipa: "mɛin ˈɦoːxtə ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "hoogte", base: "hoogte" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
-      - { target: "Wat is je hoogte?", ipa: "ʋɑt ɪs jə ˈɦoːxtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "hoogte", base: "hoogte" }] }
+      - { target: "Wat is de hoogte van het huis?", ipa: "ʋɑt ɪs də ˈɦoːxtə vɑn ɦɛt ɦœys", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "hoogte", base: "hoogte" }, { word: "van", base: "van" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "De hoogte is tien meter.", ipa: "də ˈɦoːxtə ɪs tin ˈmeːtər", bases: [{ word: "De", base: "de" }, { word: "hoogte", base: "hoogte" }, { word: "is", base: "zijn" }, { word: "tien", base: "tien" }, { word: "meter", base: "meter" }] }
   - id: "nl-2031"
     target: "breedte"
     ipa: "ˈbreːtə"
@@ -371,8 +370,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "breedtes" }]
     examples:
-      - { target: "Mijn breedte is klein.", ipa: "mɛin ˈbreːtə ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "breedte", base: "breedte" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
-      - { target: "Wat is je breedte?", ipa: "ʋɑt ɪs jə ˈbreːtə", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "je", base: "je" }, { word: "breedte", base: "breedte" }] }
+      - { target: "De breedte is twee meter.", ipa: "də ˈbreːtə ɪs tʋeː ˈmeːtər", bases: [{ word: "De", base: "de" }, { word: "breedte", base: "breedte" }, { word: "is", base: "zijn" }, { word: "twee", base: "twee" }, { word: "meter", base: "meter" }] }
+      - { target: "Wat is de breedte van het huis?", ipa: "ʋɑt ɪs də ˈbreːtə vɑn ɦɛt ɦœys", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "breedte", base: "breedte" }, { word: "van", base: "van" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
   - id: "nl-2032"
     target: "minstens"
     ipa: "ˈmɪnstəns"
@@ -402,4 +401,4 @@ cards:
     bases: "self"
     examples:
       - { target: "Het water is beperkt.", ipa: "ɦɛt ˈʋaːtər ɪs bəˈpɛrkt", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "beperkt", base: "beperkt" }] }
-      - { target: "Ik heb beperkt water.", ipa: "ɪk ɦɛp bəˈpɛrkt ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "beperkt", base: "beperkt" }, { word: "water", base: "water" }] }
+      - { target: "Het is beperkt.", ipa: "ɦɛt ɪs bəˈpɛrkt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "beperkt", base: "beperkt" }] }
