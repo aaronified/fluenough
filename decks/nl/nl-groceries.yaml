@@ -67,7 +67,7 @@ cards:
     forms: [{ id: "pl", kind: "plural", word: "zakken" }]
     examples:
       - { target: "De zak is leeg.", ipa: "də zɑk ɪs leːx", bases: [{ word: "De", base: "de" }, { word: "zak", base: "zak" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
-      - { target: "Ik draag een zak.", ipa: "ɪk draːx ən zɑk", bases: [{ word: "Ik", base: "ik" }, { word: "draag", base: "dragen" }, { word: "een", base: "een" }, { word: "zak", base: "zak" }] }
+      - { target: "Ik koop een zak rijst.", ipa: "ɪk koːp ən zɑk rɛist", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "zak", base: "zak" }, { word: "rijst", base: "rijst" }] }
   - id: "nl-2805"
     target: "pak"
     ipa: "pɑk"
@@ -84,14 +84,14 @@ cards:
     target: "blik"
     ipa: "blɪk"
     pos: "noun"
-    gender: "common"
+    gender: "n"
     tags: ["groceries"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "blikken" }]
     examples:
-      - { target: "De blik is leeg.", ipa: "də blɪk ɪs leːx", bases: [{ word: "De", base: "de" }, { word: "blik", base: "blik" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
-      - { target: "Ik eet een blik soep.", ipa: "ɪk eːt ən blɪk sup", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "blik", base: "blik" }, { word: "soep", base: "soep" }] }
+      - { target: "Het blik is leeg.", ipa: "ɦɛt blɪk ɪs leːx", bases: [{ word: "Het", base: "het" }, { word: "blik", base: "blik" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
+      - { target: "Ik koop een blik soep.", ipa: "ɪk koːp ən blɪk sup", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "blik", base: "blik" }, { word: "soep", base: "soep" }] }
   - id: "nl-2807"
     target: "boodschap"
     ipa: "ˈboːtsxɑp"
@@ -102,8 +102,8 @@ cards:
     bases: "self"
     forms: [{ id: "pl", kind: "plural", word: "boodschappen" }]
     examples:
-      - { target: "De boodschap is zwaar.", ipa: "də ˈboːtsxɑp ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "boodschap", base: "boodschap" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
-      - { target: "Ik koop de boodschappen.", ipa: "ɪk koːp də ˈboːtsxɑpən", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "de", base: "de" }, { word: "boodschappen", base: "boodschap" }] }
+      - { target: "De boodschappen zijn zwaar.", ipa: "də ˈboːtsxɑpən zɛin zʋaːr", bases: [{ word: "De", base: "de" }, { word: "boodschappen", base: "boodschap" }, { word: "zijn", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik doe boodschappen.", ipa: "ɪk du ˈboːtsxɑpən", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "boodschappen", base: "boodschap" }] }
   - id: "nl-2808"
     target: "prijs"
     ipa: "prɛis"
@@ -182,7 +182,6 @@ cards:
     tags: ["groceries"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-    forms: [{ id: "pl", kind: "plural", word: "gelden" }]
     examples:
       - { target: "Ik heb geen geld.", ipa: "ɪk ɦɛp ɣeːn ɣɛlt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "geld", base: "geld" }] }
       - { target: "Het geld is van mijn zoon.", ipa: "ɦɛt ɣɛlt ɪs vɑn mɛin zoːn", bases: [{ word: "Het", base: "het" }, { word: "geld", base: "geld" }, { word: "is", base: "zijn" }, { word: "van", base: "van" }, { word: "mijn", base: "mijn" }, { word: "zoon", base: "zoon" }] }

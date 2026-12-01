@@ -52,7 +52,7 @@ cards:
           "de": "the"
           "winkelwagen": "shopping cart"
   "nl-2802":
-    native: "cash desk"
+    native: "checkout"
     notes:
       "n1": "Kassa is checkout or cash desk, a de-word, de kassa, with the plural kassa's. You pay bij de kassa, at the checkout."
     forms: { "pl": "plural" }
@@ -95,9 +95,9 @@ cards:
           "met": "with"
           "brood": "bread"
   "nl-2804":
-    native: "sack"
+    native: "bag"
     notes:
-      "n1": "Zak is sack, and in the list it is the general container sense. It is a de-word, de zak, with the plural zakken."
+      "n1": "Zak is bag or sack, and also pocket. It is a de-word, de zak, with the plural zakken; een zak rijst is a bag of rice."
     forms: { "pl": "plural" }
     examples:
       "De zak is leeg.":
@@ -107,17 +107,18 @@ cards:
           "zak": "sack"
           "is": "is"
           "leeg": "empty"
-      "Ik draag een zak.":
-        native: "I carry a sack."
+      "Ik koop een zak rijst.":
+        native: "I buy a bag of rice."
         bases:
           "Ik": "I"
-          "draag": "carry"
-          "een": "one"
+          "koop": "buy"
+          "een": "a"
           "zak": "sack"
+          "rijst": "rice"
   "nl-2805":
     native: "package"
     notes:
-      "n1": "Pak is package, a het-word, het pak, with the plural pakken. A pak melk is a carton of milk."
+      "n1": "Pak is package, a het-word, het pak, with the plural pakken. A pak melk is a carton of milk. Pak is also a suit."
     forms: { "pl": "plural" }
     examples:
       "Het pak is klein.":
@@ -138,43 +139,42 @@ cards:
   "nl-2806":
     native: "can"
     notes:
-      "n1": "Blik is can or tin, a de-word, de blik, with the plural blikken. The list gives de; check the gender."
+      "n1": "Blik is can or tin, a het-word, het blik, with the plural blikken. De blik, with de, is a different word meaning a look or glance."
     forms: { "pl": "plural" }
     examples:
-      "De blik is leeg.":
+      "Het blik is leeg.":
         native: "The can is empty."
         bases:
-          "De": "the"
+          "Het": "it"
           "blik": "can"
           "is": "is"
           "leeg": "empty"
-      "Ik eet een blik soep.":
-        native: "I eat a can of soup."
-        bases:
-          "Ik": "I"
-          "eet": "eat"
-          "een": "one"
-          "blik": "can"
-          "soep": "soup"
-  "nl-2807":
-    native: "errand"
-    notes:
-      "n1": "Boodschap is errand, a de-word, de boodschap, with the plural boodschappen. Boodschappen in the plural means the shopping, as in boodschappen doen."
-    forms: { "pl": "plural" }
-    examples:
-      "De boodschap is zwaar.":
-        native: "The errand is heavy."
-        bases:
-          "De": "the"
-          "boodschap": "errand"
-          "is": "is"
-          "zwaar": "heavy"
-      "Ik koop de boodschappen.":
-        native: "I buy the shopping."
+      "Ik koop een blik soep.":
+        native: "I buy a can of soup."
         bases:
           "Ik": "I"
           "koop": "buy"
-          "de": "the"
+          "een": "a"
+          "blik": "can"
+          "soep": "soup"
+  "nl-2807":
+    native: "errand, shopping"
+    notes:
+      "n1": "Boodschap is an errand or a message. The plural boodschappen means the shopping, and the usual phrase is boodschappen doen (to do the shopping)."
+    forms: { "pl": "plural" }
+    examples:
+      "De boodschappen zijn zwaar.":
+        native: "The shopping is heavy."
+        bases:
+          "De": "the"
+          "boodschappen": "shopping"
+          "zijn": "His"
+          "zwaar": "heavy"
+      "Ik doe boodschappen.":
+        native: "I do the shopping."
+        bases:
+          "Ik": "I"
+          "doe": "do"
           "boodschappen": "shopping"
   "nl-2808":
     native: "price"
@@ -232,7 +232,7 @@ cards:
           "is": "is"
           "klein": "small"
       "Ik heb geen cent.":
-        native: "I have no cent."
+        native: "I do not have a cent."
         bases:
           "Ik": "I"
           "heb": "have"
@@ -241,7 +241,7 @@ cards:
   "nl-2811":
     native: "receipt"
     notes:
-      "n1": "Bon is receipt, a de-word, de bon, with the plural bonnen. The word is used for the paper that shows what you bought."
+      "n1": "Bon is receipt, a de-word, de bon, with the plural bonnen. It is the paper that shows what you bought, and it also means a voucher."
     forms: { "pl": "plural" }
     examples:
       "De bon is klein.":
@@ -259,13 +259,13 @@ cards:
           "een": "one"
           "bon": "receipt"
   "nl-2812":
-    native: "to pay by debit card"
+    native: "to pay by card"
     notes:
       "n1": "Pinnen is to pay by debit card. Its past is pinde and its participle gepind."
       "n2": "The forms are ik pin, jij pint, hij pint; the past is pinde and the participle gepind."
     examples:
       "Ik pin met de pinpas.":
-        native: "I pay by debit card with the PIN card."
+        native: "I pay with my bank card."
         bases:
           "Ik": "I"
           "pin": "pay"
@@ -281,9 +281,9 @@ cards:
           "de": "the"
           "boodschappen": "shopping"
   "nl-2813":
-    native: "PIN card"
+    native: "bank card"
     notes:
-      "n1": "Pinpas is PIN card, a de-word, de pinpas, with the plural pinpassen."
+      "n1": "Pinpas is bank card, the card you pay with at a PIN terminal, a de-word, de pinpas, with the plural pinpassen."
     forms: { "pl": "plural" }
     examples:
       "De pinpas is klein.":
@@ -304,8 +304,7 @@ cards:
   "nl-2814":
     native: "money"
     notes:
-      "n1": "Geld is money, a het-word, het geld. The list gives the plural gelden, which is rare for money, so it is left out here."
-    forms: { "pl": "plural" }
+      "n1": "Geld is money, a het-word, het geld. It is a mass noun, used without a plural."
     examples:
       "Ik heb geen geld.":
         native: "I have no money."
