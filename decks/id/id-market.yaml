@@ -1,0 +1,85 @@
+schema: 1
+id: "id-market"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "id-2420"
+    target: "pasar"
+    ipa: "ˈpasar"
+    pos: "noun"
+    tags: ["noun", "market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ini pasar.", ipa: "ˈini ˈpasar", bases: [{ word: "Ini", base: "ini" }, { word: "pasar", base: "pasar" }] }
+      - { target: "Saya di pasar.", ipa: "ˈsaja di ˈpasar", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "pasar", base: "pasar" }] }
+  - id: "id-2421"
+    target: "toko"
+    ipa: "ˈtoko"
+    pos: "noun"
+    tags: ["noun", "market"]
+    bases: "self"
+    examples:
+      - { target: "Saya di toko.", ipa: "ˈsaja di ˈtoko", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "toko", base: "toko" }] }
+      - { target: "Ini toko saya.", ipa: "ˈini ˈtoko ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "toko", base: "toko" }, { word: "saya", base: "saya" }] }
+  - id: "id-2422"
+    target: "warung"
+    ipa: "ˈwaruŋ"
+    pos: "noun"
+    tags: ["noun", "market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya di warung.", ipa: "ˈsaja di ˈwaruŋ", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "warung", base: "warung" }] }
+      - { target: "Ini warung.", ipa: "ˈini ˈwaruŋ", bases: [{ word: "Ini", base: "ini" }, { word: "warung", base: "warung" }] }
+  - id: "id-2423"
+    target: "kedai"
+    ipa: "kəˈdai"
+    pos: "noun"
+    tags: ["noun", "market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya di kedai.", ipa: "ˈsaja di kəˈdai", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kedai", base: "kedai" }] }
+      - { target: "Ini kedai saya.", ipa: "ˈini kəˈdai ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "kedai", base: "kedai" }, { word: "saya", base: "saya" }] }
+  - id: "id-2424"
+    target: "kios"
+    ipa: "ˈkiɔs"
+    pos: "noun"
+    tags: ["noun", "market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya di kios.", ipa: "ˈsaja di ˈkiɔs", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "kios", base: "kios" }] }
+      - { target: "Ini kios saya.", ipa: "ˈini ˈkiɔs ˈsaja", bases: [{ word: "Ini", base: "ini" }, { word: "kios", base: "kios" }, { word: "saya", base: "saya" }] }
+  - id: "id-2425"
+    target: "mal"
+    ipa: "mal"
+    pos: "noun"
+    tags: ["noun", "market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya di mal.", ipa: "ˈsaja di mal", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "mal", base: "mal" }] }
+      - { target: "Ini mal.", ipa: "ˈini mal", bases: [{ word: "Ini", base: "ini" }, { word: "mal", base: "mal" }] }
+  - id: "id-2426"
+    target: "minimarket"
+    ipa: "miniˈmarkət"
+    pos: "noun"
+    tags: ["noun", "market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Saya di minimarket.", ipa: "ˈsaja di miniˈmarkət", bases: [{ word: "Saya", base: "saya" }, { word: "di", base: "di" }, { word: "minimarket", base: "minimarket" }] }
+      - { target: "Ini minimarket.", ipa: "ˈini miniˈmarkət", bases: [{ word: "Ini", base: "ini" }, { word: "minimarket", base: "minimarket" }] }
