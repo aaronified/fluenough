@@ -5,7 +5,7 @@ core: "nl-places"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Places in town"
 license: "CC-BY-SA-4.0"
-description: "Places you go in a town or the countryside: the hospital, shop, restaurant, cafe, bank, library, park, beach, church, museum, hotel, pharmacy, post office, cinema, theatre, zoo, forest, sea, river, mountain, neighbourhood, harbour, airport, square, canal, gym, swimming pool, town hall, island, coast, garden, doctor, dentist, police station, car park, garage, farm, factory, and more. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+description: "Places you go in a town or the countryside: the hospital, shop, restaurant, cafe, bank, library, park, beach, church, museum, hotel, pharmacy, post office, cinema, theatre, zoo, forest, sea, river, mountain, neighbourhood, harbour, airport, square, canal, gym, swimming pool, town hall, island, coast, garden, doctor, dentist, police station, car park, garage, farm, factory, school, the town centre and more. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -432,7 +432,7 @@ cards:
   "nl-3320":
     native: "neighbourhood"
     notes:
-      "n1": "Buurt is neighbourhood, a de-word, de buurt, with the plural buurten. It is the area where you live and the people near you."
+      "n1": "Buurt is neighbourhood, a de-word, de buurt, with the plural buurten. It is the area where you live; in de buurt also means nearby."
     forms: { "pl": "plural" }
     examples:
       "De buurt is klein.":
@@ -749,7 +749,7 @@ cards:
   "nl-3335":
     native: "airfield"
     notes:
-      "n1": "Vliegveld is airfield, a het-word, het vliegveld, with the plural vliegvelden. It is made from vliegen (to fly) and veld (field)."
+      "n1": "Vliegveld is airfield, a het-word, het vliegveld, with the plural vliegvelden. It is made from vliegen (to fly) and veld (field), and is also used for an airport; luchthaven is the usual word for a large one."
     forms: { "pl": "plural" }
     examples:
       "Het vliegveld is groot.":
@@ -831,26 +831,26 @@ cards:
           "de": "the"
           "tandarts": "dentist"
   "nl-3339":
-    native: "druggist"
+    native: "drugstore"
     notes:
-      "n1": "Drogist is druggist, a de-word, de drogist, with the plural drogisten. It is the shop that sells household goods and medicine that is not prescribed."
+      "n1": "Drogist is drugstore, a de-word, de drogist, with the plural drogisten. It is the shop that sells toiletries, household goods and medicine that needs no prescription; for prescription medicine you go to the apotheek."
     forms: { "pl": "plural" }
     examples:
       "De drogist is open.":
-        native: "The druggist is open."
+        native: "The drugstore is open."
         bases:
-          "De": "the"
-          "drogist": "druggist"
+          "De": "The"
+          "drogist": "drugstore"
           "is": "is"
           "open": "open"
       "Ik ga naar de drogist.":
-        native: "I go to the druggist."
+        native: "I go to the drugstore."
         bases:
           "Ik": "I"
           "ga": "go"
           "naar": "to"
           "de": "the"
-          "drogist": "druggist"
+          "drogist": "drugstore"
   "nl-3340":
     native: "florist"
     notes:
@@ -960,26 +960,26 @@ cards:
           "naar": "to"
           "garage": "garage"
   "nl-3345":
-    native: "service station"
+    native: "petrol station"
     notes:
-      "n1": "Benzinestation is service station, a het-word, het benzinestation, with the plural benzinestations. Benzine is petrol and station is station."
+      "n1": "Benzinestation is petrol station, a het-word, het benzinestation, with the plural benzinestations. Benzine is petrol and station is station."
     forms: { "pl": "plural" }
     examples:
       "Het benzinestation is open.":
-        native: "The service station is open."
+        native: "The petrol station is open."
         bases:
-          "Het": "it"
-          "benzinestation": "service station"
+          "Het": "The"
+          "benzinestation": "petrol station"
           "is": "is"
           "open": "open"
       "Ik ga naar het benzinestation.":
-        native: "I go to the service station."
+        native: "I go to the petrol station."
         bases:
           "Ik": "I"
           "ga": "go"
           "naar": "to"
-          "het": "it"
-          "benzinestation": "service station"
+          "het": "the"
+          "benzinestation": "petrol station"
   "nl-3346":
     native: "school class"
     notes:
@@ -1023,7 +1023,7 @@ cards:
           "de": "the"
           "boerderij": "farm"
   "nl-3348":
-    native: "neighbourhood"
+    native: "district"
     notes:
       "n1": "Wijk is neighbourhood or district, a de-word, de wijk, with the plural wijken. It is a part of a town; buurt is a near synonym."
     forms: { "pl": "plural" }
@@ -1067,26 +1067,26 @@ cards:
           "een": "a"
           "fabriek": "factory"
   "nl-3350":
-    native: "small restaurant"
+    native: "snack restaurant"
     notes:
-      "n1": "Cafetaria is cafeteria or snack restaurant, a de-word, de cafetaria, with the plural cafetaria's. It is a simple place to eat quickly."
+      "n1": "Cafetaria is snack restaurant, a de-word, de cafetaria, with the plural cafetaria's. It is a simple place to eat quickly, often fried snacks and chips."
     forms: { "pl": "plural" }
     examples:
       "De cafetaria is klein.":
-        native: "The cafeteria is small."
+        native: "The snack restaurant is small."
         bases:
-          "De": "the"
-          "cafetaria": "small restaurant"
+          "De": "The"
+          "cafetaria": "snack restaurant"
           "is": "is"
           "klein": "small"
       "Ik eet in de cafetaria.":
-        native: "I eat in the cafeteria."
+        native: "I eat in the snack restaurant."
         bases:
           "Ik": "I"
           "eet": "eat"
           "in": "in"
           "de": "the"
-          "cafetaria": "small restaurant"
+          "cafetaria": "snack restaurant"
   "nl-3351":
     native: "snack bar"
     notes:
@@ -1130,3 +1130,44 @@ cards:
           "naar": "to"
           "de": "the"
           "heuvel": "hill"
+  "nl-3353":
+    native: "school"
+    notes:
+      "n1": "School is school, usually a de-word, de school, with the plural scholen. Ik ga naar school means I go to school, with no article."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik ga naar school.":
+        native: "I go to school."
+        bases:
+          "Ik": "I"
+          "ga": "go"
+          "naar": "to"
+          "school": "school"
+      "De school is dicht.":
+        native: "The school is closed."
+        bases:
+          "De": "The"
+          "school": "school"
+          "is": "is"
+          "dicht": "closed"
+  "nl-3354":
+    native: "centre"
+    notes:
+      "n1": "Centrum is centre, a het-word, het centrum, with the plural centra. In a town it means the town centre, where the shops and cafés are."
+    forms: { "pl": "plural" }
+    examples:
+      "Het centrum is druk.":
+        native: "The centre is busy."
+        bases:
+          "Het": "The"
+          "centrum": "centre"
+          "is": "is"
+          "druk": "busy"
+      "Ik woon in het centrum.":
+        native: "I live in the centre."
+        bases:
+          "Ik": "I"
+          "woon": "live"
+          "in": "in"
+          "het": "the"
+          "centrum": "centre"
