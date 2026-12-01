@@ -327,7 +327,7 @@ class _PlacementTilesState extends State<PlacementTiles> {
     final theme = Theme.of(context);
     final card = widget.question.card;
     final answered = _right != null;
-    final direction = !_inLatin && widget.language.rtl
+    final direction = !_inLatin && widget.language.rightToLeft
         ? TextDirection.rtl
         : TextDirection.ltr;
     final reading = card.reading;

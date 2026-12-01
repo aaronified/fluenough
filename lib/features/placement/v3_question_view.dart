@@ -248,7 +248,9 @@ class _V3QuestionViewState extends State<V3QuestionView> {
     tiles: _q.tiles,
     placed: _placed,
     language: widget.language,
-    direction: widget.language.rtl ? TextDirection.rtl : TextDirection.ltr,
+    direction: widget.language.rightToLeft
+        ? TextDirection.rtl
+        : TextDirection.ltr,
     answered: false,
     onPlace: (i) => setState(() {
       if (!_placed.contains(i)) _placed.add(i);
@@ -268,7 +270,7 @@ class _V3QuestionViewState extends State<V3QuestionView> {
       controller: _typed,
       autocorrect: false,
       enableSuggestions: false,
-      textDirection: widget.language.rtl ? TextDirection.rtl : null,
+      textDirection: widget.language.rightToLeft ? TextDirection.rtl : null,
       decoration: InputDecoration(
         hintText: _q.mode == V3Mode.gap
             ? l10n.findLevelGapHint

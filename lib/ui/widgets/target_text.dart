@@ -452,7 +452,7 @@ TextSpan quotingTarget(
     if (at > start) spans.add(TextSpan(text: text.substring(start, at)));
     spans.add(
       TextSpan(
-        text: language.rtl ? '$_rli$found$_pdi' : found,
+        text: language.rightToLeft ? '$_rli$found$_pdi' : found,
         locale: locale,
         style: style,
       ),
