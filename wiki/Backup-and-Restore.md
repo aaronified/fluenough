@@ -25,7 +25,13 @@ The app also makes a backup before it updates itself.
 
 After a restore, your decks download again, and your private language packages are added again (one already on the phone is replaced by the backup's copy, even an older one; one the phone has and the backup lacks stays; a package that no longer passes the checks is left out, and the restore says which).
 
-If the file is not a Fluenough backup, or is damaged, nothing changes. If it was made by a newer Fluenough, update the app first, then restore it.
+If the file is not a Fluenough backup, or is damaged, nothing changes. A backup file that has lost a part, such as its log or its settings, is refused before anything changes. If it was made by a newer Fluenough, update the app first, then restore it.
+
+## Android automatic backup
+
+Android can back up apps by itself, and can copy them to a new phone in a device-to-device transfer. That automatic backup, and that transfer, now carries the app's database only: your reviews and settings. It does not carry downloaded decks, fonts, media, logs, OTA updates, local backup files, private decks or ASR packs (speech recognition packs). Those download again, or must be re-imported.
+
+Decks you added yourself, by file or link, are meant to be covered by the app's own backup file. That is planned (APP-LAYER-003 is being built) and not yet in place, so keep your own copy of those files until it is.
 
 ## Delete a language's data
 

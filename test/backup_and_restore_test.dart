@@ -292,9 +292,15 @@ void main() {
           expect(back.reviews.first.answerGiven, 'बाज़ार');
           expect(back.leechActions.single.kind, LeechActionKind.reset);
 
+          // An older backup, whose manifest lists no parts and counts no
+          // reviews: what it lacks is read as the default.
           {
             final back = AppBackup.decode(
               file(<String, String?>{
+                'manifest.json': manifestWith(<String, Object?>{
+                  'parts': null,
+                  'reviews': null,
+                }),
                 'settings.json': null,
                 'reviewer.json': null,
                 'downloads.json': null,
@@ -307,6 +313,37 @@ void main() {
           }
         },
       );
+    });
+
+    group('a backup that is not whole is refused (APP-LAYER-002)', () {
+      test('a part its manifest lists is missing: the log, or a settings '
+          'part', () {
+        for (final part in <String>['log.jsonl', 'settings.json']) {
+          expect(
+            () => AppBackup.decode(file(<String, String?>{part: null})),
+            throwsA(
+              isA<FormatException>().having(
+                (e) => e.message,
+                'message',
+                contains('$part is missing'),
+              ),
+            ),
+            reason: part,
+          );
+        }
+      });
+
+      test('its log holds another number of reviews than the manifest '
+          'says', () {
+        expect(
+          () => AppBackup.decode(
+            file(<String, String?>{
+              'manifest.json': manifestWith(<String, Object?>{'reviews': 5}),
+            }),
+          ),
+          throwsFormatException,
+        );
+      });
     });
 
     group('versions', () {
@@ -572,6 +609,33 @@ void main() {
             throwsA(isA<NewerBackupException>()),
           );
         }
+      });
+
+      test('a backup that lost its log is refused before anything changes, '
+          'and the same backup whole restores', () async {
+        final source = app();
+        answer(source.state.progress, 'hi-0231', 4, _now);
+        answer(source.state.progress, 'hi-0230', 3, _now);
+        final whole = source.state.backups.snapshot(BackupKind.you).encode();
+        final parts = <String, List<int>>{...ZipFiles.decode(whole)}
+          ..remove('log.jsonl');
+
+        final a = app();
+        answer(a.state.progress, 'hi-0231', 5, _now);
+        final before = a.state.progress.exportJsonl();
+        a.files.toOpen = ZipFiles.encode(parts);
+        await expectLater(
+          a.state.backups.pick(title: 'Pick'),
+          throwsFormatException,
+        );
+        expect(a.state.progress.exportJsonl(), before);
+        expect(a.store.length, 0);
+
+        a.files.toOpen = whole;
+        final backup = await a.state.backups.pick(title: 'Pick');
+        expect(backup!.reviews, hasLength(2));
+        await a.state.backups.restore(backup, fromFile: true);
+        expect(a.state.progress.log, hasLength(2));
       });
     });
   });

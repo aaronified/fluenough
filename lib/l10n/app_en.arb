@@ -76,6 +76,10 @@
   "@commonDecksFailedBody": {
     "description": "Body under commonDecksFailed."
   },
+  "commonLanguageFailedBody": "Something went wrong reading this language’s decks. Try again, and report it if it keeps happening.",
+  "@commonLanguageFailedBody": {
+    "description": "Body under commonDecksFailed, on a page of one language whose decks could not be read. Followed by a Try again button."
+  },
   "commonCardCount": "{count, plural, =0{No cards} =1{1 card} other{{count} cards}}",
   "@commonCardCount": {
     "description": "How many cards a deck has, on its own line (deck detail) or inside a longer line.",
@@ -187,7 +191,7 @@
   "@commonNotSavedTitle": {
     "description": "Banner title while this version keeps reviews in memory only."
   },
-  "commonNotSavedBody": "The app couldn’t open its database, so this session’s reviews are kept in memory and are gone when it closes.",
+  "commonNotSavedBody": "The app can’t save to its database right now, so your latest reviews are kept in memory only and are gone if it closes before saving works again.",
   "@commonNotSavedBody": {
     "description": "Banner body under commonNotSavedTitle."
   },
