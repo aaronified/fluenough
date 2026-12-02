@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dictionary</title>
-<meta name="description" content="A per-language Dictionary: where it sits in the app, the home with Learnt and Mastered pills, an entry, and the download, loading and empty states. Phone 360 dp at 1.4x text, light and dark.">
+<meta name="description" content="A per-language Dictionary: where it sits in the app, the home with New, Learning and Known pills, an entry, and the download, loading and empty states. Phone 360 dp at 1.4x text, light and dark.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap">
 <style>
 /* ===== The page around the phones (not the app) ===== */
@@ -292,13 +292,13 @@ body,.ph,.script{font-family:Roboto,"Noto Sans Devanagari","Noto Sans Bengali","
 <body>
 <div class="wrap" id="wrap">
 <h1>Dictionary</h1>
-<p class="cap1">A per-language dictionary of every word in Wiktionary and other open sources, with meanings, examples and notes, and Learnt and Mastered pills for the words you study. Phone 360 dp at 1.4x text, light and dark. Self-checks, data design and open questions: dictionary.md. Example words are illustrative, not read from a pack.</p>
+<p class="cap1">A per-language dictionary of every word in Wiktionary and other open sources, with meanings, examples and notes, and New, Learning and Known pills for the words you study. Phone 360 dp at 1.4x text, light and dark. Self-checks, data design and open questions: dictionary.md. Example words are illustrative, not read from a pack.</p>
 <div class="sticky tw">
  <div class="tg">Theme <span class="seg" data-k="theme"><button data-v="light">Light</button><button data-v="dark">Dark</button></span></div>
  <div class="tg">Highlight what is new on existing screens <span class="seg" data-k="hl"><button data-v="1">On</button><button data-v="0">Off</button></span></div>
  <div class="tg">Tab label <span class="seg" data-k="lab"><button data-v="fit">Dictionary (fitted)</button><button data-v="short">Words (short)</button></span></div>
  <div class="tg">Tab order <span class="seg" data-k="ord"><button data-v="a">After Progress</button><button data-v="b">After Decks</button></span></div>
- <div class="tg">Sort <span class="seg" data-k="sort"><button data-v="az">A to Z</button><button data-v="freq">Common first</button><button data-v="st">Your words first</button></span></div>
+ <div class="tg">Sort <span class="seg" data-k="sort"><button data-v="az">A to Z</button><button data-v="st">Your words first</button></span></div>
  <div class="tg">Entry shown <span class="seg" data-k="entry"><button data-v="kitab">किताब: noun, forms</button><button data-v="kal">कल: several meanings</button><button data-v="pakhi">পাখি: in no deck</button></span></div>
 </div>
 <div id="root"></div>
@@ -353,7 +353,7 @@ const LG={
   ph:'Word, reading or meaning',first:'अ आ इ…'},
  bn:{code:'bn',lang:'bn',own:'অ',name:'Bengali',script:'Bengali',total:'17,940',deck:'1,842',n:'1,420',l:'292',m:'130',size:'12 MB',
   ph:'Word, reading or meaning',first:'অ আ ই…'}};
-// h headword, r reading, i ipa, p part of speech, g gloss, s status (m mastered, l learnt, n new, null = in no deck), f frequency rank, x extra search text, L section letter
+// h headword, r reading, i ipa, p part of speech, g gloss, s status (m known, l learning, n new, null = in no deck), f frequency rank, x extra search text, L section letter
 const E={
 hi:[
  {h:'अच्छा',r:'acchā',i:'ətʃtʃʰaː',p:'adjective',g:'good; fine; okay',s:'m',f:3,L:'अ',x:'ok well nice'},
@@ -384,10 +384,10 @@ bn:[
 // An inflected form that is no entry of its own: what the search says
 const INFL={hi:{'किताबों':{b:'किताब',br:'kitāb',what:'oblique plural of',gloss:'book'}},bn:{'বইগুলো':{b:'বই',br:'boi',what:'the books: plural of',gloss:'book'}}};
 const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-const STN={m:['Mastered','m-known'],l:['Learnt','m-learning'],n:['New','m-new']};
+const STN={m:['Known','m-known'],l:['Learning','m-learning'],n:['New','m-new']};
 const stTag=s=>s?`<span class="mastery ${STN[s][1]}">${STN[s][0]}</span>`:'';
 const deckMk=s=>s?`<span class="mk">${ic('deck')} In a deck</span>`:`<span class="mk">Not in any deck</span>`;
-const SORTN={az:'A to Z',freq:'Common first',st:'Your words first'};
+const SORTN={az:'A to Z',st:'Your words first'};
 function rowsOf(lang){
  const h=H[lang];let r=E[lang].slice();const q=fold(h.q.trim());
  if(h.f=='deck')r=r.filter(e=>e.s);else if(h.f!='all')r=r.filter(e=>e.s==h.f);
@@ -403,10 +403,10 @@ function rowHtml(e,lang){
 function emptyFor(lang){
  const h=H[lang],L=LG[lang],q=h.q.trim();
  const inf=INFL[lang][q];
- if(inf)return `<div class="inf"><span style="color:var(--p)">${ic('info')}</span><div><p class="t-h"><span class="script" lang="${L.lang}">${q}</span> is a form of a word</p><p class="t-sm" style="margin-top:2px">${inf.what} <b class="script" lang="${L.lang}">${inf.b}</b> (${inf.br}), ${inf.gloss}. Forms are listed in the table on the base word's page.</p><button class="btn tonal sm" style="margin-top:10px">Open <span class="script" lang="${L.lang}">${inf.b}</span></button></div></div>`;
+ if(inf){const base=E[lang].find(e=>e.h==inf.b);return `<div class="inf" style="margin-bottom:0"><span style="color:var(--p)">${ic('info')}</span><div><p class="t-h"><span class="script" lang="${L.lang}">${q}</span> is a form of <span class="script" lang="${L.lang}">${inf.b}</span></p><p class="t-sm" style="margin-top:2px">${inf.what} ${inf.br}, ${inf.gloss}. Forms are searchable and land on their base word; they are not entries of their own.</p></div></div>${base?rowHtml(base,lang):''}`}
  if(q)return `<div class="empty">${ic('search')}<p class="big">No ${L.name} word matches "${q}"</p><p class="t-sm">Try the word in ${L.script} script, its romanisation, or the English meaning.</p><a class="lnk" href="https://en.wiktionary.org/wiki/Special:Search?search=${encodeURIComponent(q)}" target="_blank" rel="noopener" style="margin-top:6px">Search Wiktionary online ${ic('out')}</a><p class="hint" style="margin-top:2px">Opens your browser. The app itself does not go online for this.</p></div>`;
- const lab={n:'No new words here',l:'Nothing learnt yet',m:'Nothing mastered yet',deck:'None of these words are in your decks'}[h.f];
- const sub={n:'Every word of your decks has been answered at least once.',l:'A word is Learnt once you have answered it, and until you know it well.',m:'A word is Mastered when you are likely to remember it in every skill you practise. Keep going.',deck:'Words come into your decks as you learn the course.'}[h.f];
+ const lab={n:'No new words here',l:'Nothing in Learning yet',m:'Nothing known yet',deck:'None of these words are in your decks'}[h.f];
+ const sub={n:'Every word of your decks has been answered at least once.',l:'A word is Learning once you have answered it, until you know it well.',m:'A word is Known when you are likely to remember it in every skill you practise. Keep going.',deck:'Words come into your decks as you learn the course.'}[h.f];
  return `<div class="empty">${ic('book')}<p class="big">${lab}</p><p class="t-sm">${sub}</p><button class="btn text" style="margin:6px auto 0"  data-act="pill" data-lang="${lang}" data-v="all">Show all words</button></div>`;
 }
 function listHtml(lang){
@@ -415,7 +415,7 @@ function listHtml(lang){
  rows.forEach(e=>{if(S.sort=='az'&&e.L!=last){last=e.L;out+=`<p class="ltr script" lang="${LG[lang].lang}">${e.L}</p>`}out+=rowHtml(e,lang)});
  return out+`<p class="t-sm" style="padding:10px 0;text-align:center">${rows.length} of ${LG[lang].total} shown: a sample. The real list scrolls through every entry.</p>`;
 }
-const FL=[['all','All'],['deck','In my decks'],['n','New'],['l','Learnt'],['m','Mastered']];
+const FL=[['all','All'],['deck','In my decks'],['n','New'],['l','Learning'],['m','Known']];
 function pillsHtml(lang,live){
  const L=LG[lang],h=H[lang],cnt={all:L.total,deck:L.deck,n:L.n,l:L.l,m:L.m};
  return `<div class="fps" role="group" aria-label="Filter by where you stand">${FL.map(([k,t])=>`<button class="fp"${live?` data-act="pill" data-lang="${lang}" data-v="${k}"`:''} aria-pressed="${h.f==k}">${h.f==k?ic('check'):''}${t} <b>${cnt[k]}</b></button>`).join('')}</div>`;
@@ -448,7 +448,7 @@ function jumpSheet(lang){
 }
 function meaningsSheet(lang){
  const L=LG[lang];
- const rows=[['In my decks','The word is a card in a deck of a course you have downloaded.'],['New','In your decks, but you have not answered it yet.'],['Learnt','You have answered it, and not every skill you answered it in is known yet. The deck chip shows how far, like Learning 64%.'],['Mastered','Your last answer was right and you were 85% likely to remember, in every skill you answered it in. The same rule as Known on Progress and in your units.']];
+ const rows=[['In my decks','The word is a card in a deck of a course you have downloaded.'],['New','In your decks, but you have not answered it yet.'],['Learning','You have answered it, and not every skill you answered it in is known yet. The deck chip shows how far, as Learning 64% does on a deck.'],['Known','Your last answer was right and you were 85% likely to remember, in every skill you answered it in. The same rule as Known on Progress and in your units.']];
  const over=`<div class="scrim"></div><div class="sheet"><div class="grab"></div><div class="scroll"><h3>What the labels mean</h3><p class="t-sm">A word in several decks shows its best standing. Words in no deck have no label.</p>${rows.map(r=>`<p class="t-lab" style="margin-bottom:2px">${r[0]}</p><p class="t-body">${r[1]}</p>`).join('')}<button class="btn tonal full" style="margin-top:16px">Got it</button></div></div>`;
  return homeFrame(lang,'2d · The info button explains the pills',{over});
 }
@@ -488,7 +488,7 @@ function detailBottom(d){
  const lg=d.lang;
  const rel=(a)=>a.map(x=>`<button class="fp" style="min-height:40px;margin:0 8px 8px 0"><span class="script" lang="${lg}">${x[0]}</span> <small style="font-weight:400">${x[1]} · ${x[2]}</small></button>`).join('');
  const stat=d.s?`<div class="blk"><span style="color:var(--p)">${ic('check')}</span><div><p class="tt">Your standing</p><p>${stTag(d.s)} &nbsp;in the deck "${d.deck}".</p></div></div><button class="btn tonal full">${ic('deck',20)} Open the card</button>`
-  :`<div class="blk"><span style="color:var(--onSv)">${ic('deck')}</span><div><p class="tt">Your standing</p><p>This word is in none of your decks, so it has no label yet.</p></div></div><button class="btn fill full">${ic('add',20)} Add to My words</button><p class="hint" style="margin-top:6px">My words is a private deck on your phone. The word becomes a card, drilled like any other, and the dictionary then shows its label.</p>`;
+  :`<div class="blk"><span style="color:var(--onSv)">${ic('deck')}</span><div><p class="tt">Your standing</p><p>This word is in none of your decks, so it has no label yet.</p></div></div><p class="hint" style="margin-top:6px">Words come into your decks as the course teaches them; the label appears then.</p>`;
  return `${d.notes.map(n=>`<div class="blk"><span style="color:var(--pl)">${ic('info')}</span><div><p class="tt">Notes</p><p>${n}</p></div></div>`).join('')}
  <p class="t-lab">Origin</p><p class="t-body">${d.et}</p>
  ${d.syn.length?`<p class="t-lab">Synonyms</p><div>${rel(d.syn)}</div>`:''}${d.der.length?`<p class="t-lab">${d.syn.length||d.s=='l'?'See also':'Derived words'}</p><div>${rel(d.der)}</div>`:''}
@@ -510,7 +510,7 @@ function detailFrames(){
 function decksFrame(style,cap,five){
  const L=LG.hi;
  const entry=style=='a'
-  ?`<button class="card chg" style="margin:0 0 12px"><span class="ic">${ic('book')}</span><span class="tx"><span class="t-h" style="display:block">Dictionary</span><span class="t-sm">${L.total} ${L.name} words · ${L.l} learnt · ${L.m} mastered</span></span>${ic('chev')}</button>`:'';
+  ?`<button class="card chg" style="margin:0 0 12px"><span class="ic">${ic('book')}</span><span class="tx"><span class="t-h" style="display:block">Dictionary</span><span class="t-sm">${L.total} ${L.name} words · ${L.l} learning · ${L.m} known</span></span>${ic('chev')}</button>`:'';
  const sb=style=='b'
   ?`<div class="formrow"><div class="sbox"><span style="color:var(--onSv)">${ic('search')}</span><span class="q" style="color:var(--onSv)">Search courses</span></div><button class="tonalib chg" aria-label="Dictionary">${ic('book')}</button></div>`
   :`<div class="sbox" style="margin:0 0 10px"><span style="color:var(--onSv)">${ic('search')}</span><span class="q" style="color:var(--onSv)">Search courses</span></div>`;
@@ -519,7 +519,7 @@ function decksFrame(style,cap,five){
 }
 function progressFrame(cap){
  const body=`<div class="card" style="flex-direction:column;align-items:stretch"><p class="t-h">Your star</p><div style="height:70px;border-radius:12px;background:repeating-linear-gradient(45deg,var(--sHigh) 0 8px,var(--sLow) 8px 16px);box-shadow:inset 0 0 0 1px var(--ol);display:flex;align-items:center;justify-content:center" class="t-sm">six skills, as built</div></div>
- <button class="card chg"><span class="ic">${ic('book')}</span><span class="tx"><span class="t-h" style="display:block">Your words</span><span class="t-sm">214 learnt · 96 mastered · open the dictionary</span></span>${ic('chev')}</button>`;
+ <button class="card chg"><span class="ic">${ic('book')}</span><span class="tx"><span class="t-h" style="display:block">Your words</span><span class="t-sm">214 learning · 96 known · open the dictionary</span></span>${ic('chev')}</button>`;
  return `<div class="ph mini"><div class="appbar"><span style="width:8px"></span><span class="ttl">Progress</span></div>${lbarx('hi','ह','Hindustani')}<div class="scroll">${body}</div>${nav5('Progress',false)}</div>`;
 }
 // ---------- States ----------
@@ -609,11 +609,11 @@ function build(){
   pf(REJ,'1f · A card on Progress',progressFrame(''),'Rejected: Progress is about the learner, the dictionary about the language.')];
  const homes=[
   homeFrame('hi','2a · Home, Hindustani (the pills and the search work)',{live:true}),
-  homeFrame('bn','2b · Home, Bengali (Mastered pill on)',{live:true}),
+  homeFrame('bn','2b · Home, Bengali (Known pill on)',{live:true}),
   jumpSheet('hi'),meaningsSheet('hi'),
   stateHome('hi','2e · Reading search: "pani" finds पानी','pani'),
   stateHome('hi','2f · English search: "water"','water'),
-  stateHome('bn','2g · The Mastered pill with nothing mastered yet','','m',true)];
+  stateHome('bn','2g · The Known pill with nothing known yet','','m',true)];
  const states=[firstRun('4a · First run: not downloaded yet','hi'),wifiWait('4b · Waiting for Wi-Fi (the switch is on)'),progFrame('4c · Downloading'),progFrame('4d · Download stopped',true),loadingFrame('4e · Opening (loading)'),
   comingFrame('4f · No dictionary for this language yet'),firstRun('4g · A small dictionary offered','as'),partialFrame('4h · Downloaded, still growing'),stateHome('hi','4i · A newer pack: the update pill and banner','','all',false,true),
   stateHome('hi','4j · No results, and the way out to Wiktionary','qwxz'),stateHome('hi','4k · An inflected form: the base word is offered','किताबों'),stateHome('bn','4l · Same, Bengali','বইগুলো')];
@@ -628,7 +628,7 @@ function build(){
  sec('s4','4 · First run, download and the states of a language\'s dictionary','Its own download, not part of the Decks download flow. Nothing here goes online except a link that opens the browser.',states)+
  sec('s5','5 · Settings: Dictionaries','A list of every language\'s dictionary with its size, version, update and delete, and the Wi-Fi switch. Wi-Fi only does not exist in the app today, so it is new.',sets)+
  sec('s6','6 · Light and dark, and 1.4x','Every frame is drawn at the app\'s 1.4x text. The pair shows both themes at once, whatever the Theme tweak says.',five)+
- `<section class="qs"><b>Open questions for the owner</b> (the full list is in dictionary.md)<ol><li>Tab label "Dictionary" (shrunk to fit) or the short "Words", and the order after Progress?</li><li>Which languages first, and which sources beyond Wiktionary?</li><li>Inflected forms: entries of their own, or only rows in the base word's table?</li><li>Learnt: apart from Mastered as drawn, or nested?</li><li>"Mastered" or the app's word "Known"?</li><li>Add to My words (private decks) in the first build?</li><li>Storage cap and the Wi-Fi-only default; offline only, or an optional online fallback?</li></ol></section>`;
+ `<section class="qs"><b>Owner decisions applied</b> (2026-12-02): the pills are New, Learning and Known, the app's own words; first languages are the first list, by code, with Spanish as the pilot and Bengali as the proof; sources are Wiktionary, Wikidata and Tatoeba, packs CC BY-SA 4.0; a form is a row in its base word and redirects to it. <b>Decided by default, the owner may override:</b> the tab label "Dictionary" with the 10sp rule and short-label fallback, after Progress; Add to My words is out of the first build; Wi-Fi only is on by default; offline only apart from the browser link; no Common first sort; no storage cap, sizes shown and delete offered; the validator plus a spot-check report as the gate.<br><b>Still open</b> (dictionary.md): one Hindustani pack for both scripts; words seen only in sentence decks; native reviewers and the IPA threshold; whether Wi-Fi only should also cover decks.</section>`;
  sync(S);
 }
 // the controls that do not rebuild the page
