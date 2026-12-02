@@ -4576,7 +4576,11 @@ Automatically graded answers are normalised before comparison:
    digits as 0–9 (#616)
 2. trim, collapse internal whitespace
 3. case folding
-4. strip terminal punctuation
+4. strip the punctuation at either end, by Unicode class (`؟`, `۔`, `…` and
+   guillemets as well as `.` `?` `।`), keeping `%`, `#`, `&`, `@`, `*`, `/`,
+   `\` and the Hebrew geresh; an answer that is only a mark is compared as
+   typed. A spoken answer ignores punctuation everywhere, but for an
+   apostrophe or hyphen between two letters
 
 For **Lojban** (language code `jbo`) the normalisation also ignores the
 pause `.` and the syllable break `,` wherever they stand, ignores spaces
@@ -4584,7 +4588,8 @@ pause `.` and the syllable break `,` wherever they stand, ignores spaces
 (`caho` for `ca'o`), so `ui` is right for `.ui` (#616).
 
 If that does not match, a second pass **also** strips diacritics (the Latin
-accents, the Devanagari and Bengali nukta, and the Arabic-script vowel marks
+accents, the Greek accents and breathings, the Russian ё as е, the Devanagari
+and Bengali nukta, and the Arabic-script vowel marks
 zabar, zer, pesh, shadda and sukun, so a word typed with or without them is
 right, flagged) and leading articles declared
 for the language. A match at

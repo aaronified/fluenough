@@ -1085,10 +1085,13 @@ class DrillSession extends ChangeNotifier {
   /// graded, and for a wrong word, the sound it differs by. Records nothing.
   TypedAnswer _gradeSpoken(List<SpeechAlternative> alternatives) {
     final accepted = acceptedAnswers;
+    // No typo allowed, a slip being another word in speech; and no
+    // punctuation, which a recogniser writes as it pleases.
     final grader = AnswerGrader(
       articles: deck.language.articles,
       typoDistance: 0,
       longTypoDistance: 0,
+      ignorePunctuation: true,
     );
     GradedAnswer gradeOf(SpeechAlternative a) =>
         grader.grade(a.text, accepted.first, alternates: accepted.sublist(1));

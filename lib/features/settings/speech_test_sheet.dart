@@ -162,6 +162,7 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
       articles: widget.language.articles,
       typoDistance: 0,
       longTypoDistance: 0,
+      ignorePunctuation: true,
     );
     for (final (i, alternative) in heard.indexed) {
       final confidence = alternative.confidence;
