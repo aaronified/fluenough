@@ -228,6 +228,51 @@ SHARE_PATHS_XML = '''<?xml version="1.0" encoding="utf-8"?>
     <cache-path name="shared" path="shared/"/>
 </paths>
 '''
+FULL_BACKUP = RES / "xml/full_backup_content.xml"
+DATA_EXTRACTION = RES / "xml/data_extraction_rules.xml"
+# What Android's automatic backup may copy: the database alone (the review log
+# and the settings, which are kept in it), not the downloaded decks, fonts,
+# recordings, caches, logs or the app's own backups, which download or are
+# made again (owner, Q7; APP-CROSS-002). drift_flutter puts
+# `fluenough-<profile id>.sqlite` in getApplicationDocumentsDirectory, which is
+# `app_flutter/` in the app's data folder on Android: the `root` backup domain.
+# Only the default profile exists today. Written from the sources, not tried on
+# a phone: an install, a restore and a look at the database are still owed.
+BACKUP_INCLUDES = """\
+    <include domain="root" path="app_flutter/fluenough-default.sqlite"/>
+    <include domain="root" path="app_flutter/fluenough-default.sqlite-wal"/>
+    <include domain="root" path="app_flutter/fluenough-default.sqlite-journal"/>
+"""
+# Named as well, though an <include> already leaves them out, so that a later
+# widening of the includes does not take them in by accident.
+BACKUP_EXCLUDES = """\
+    <exclude domain="file" path="downloaded"/>
+    <exclude domain="file" path="ota_update"/>
+    <exclude domain="file" path="backups"/>
+    <exclude domain="file" path="logs"/>
+    <exclude domain="file" path="culture-images"/>
+"""
+FULL_BACKUP_XML = f'''<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/brand_android.py: what Android's automatic backup copies
+     before Android 12 (APP-CROSS-002). -->
+<full-backup-content>
+{BACKUP_INCLUDES}{BACKUP_EXCLUDES}</full-backup-content>
+'''
+DATA_EXTRACTION_XML = f'''<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/brand_android.py: what Android's automatic backup and a
+     device-to-device transfer copy from Android 12 (APP-CROSS-002). -->
+<data-extraction-rules>
+    <cloud-backup>
+{BACKUP_INCLUDES}{BACKUP_EXCLUDES}    </cloud-backup>
+    <device-transfer>
+{BACKUP_INCLUDES}{BACKUP_EXCLUDES}    </device-transfer>
+</data-extraction-rules>
+'''
+BACKUP_ATTRIBUTES = (
+    '\n        android:allowBackup="true"'
+    '\n        android:fullBackupContent="@xml/full_backup_content"'
+    '\n        android:dataExtractionRules="@xml/data_extraction_rules"'
+)
 SHARE_PROVIDER_KOTLIN = '''package app.fluenough
 
 import androidx.core.content.FileProvider
@@ -1290,6 +1335,17 @@ def query(text: str, *lines: str) -> str:
     )
 
 
+def backup(text: str) -> str:
+    """[text], a manifest, with its <application> allowing the automatic backup
+    only as the two rules files say (database alone), whatever it said before."""
+    text = re.sub(
+        r'\s+android:(?:allowBackup|fullBackupContent|dataExtractionRules)="[^"]*"',
+        "",
+        text,
+    )
+    return text.replace("<application", "<application" + BACKUP_ATTRIBUTES, 1)
+
+
 def declare(text: str) -> str:
     """[text], a manifest, with the microphone and internet permissions, the
     queries for the speech recogniser, the text-to-speech engine, its
@@ -1318,6 +1374,7 @@ def declare(text: str) -> str:
     text = provide(text)
     text = notify(text)
     text = widget(text)
+    text = backup(text)
     for action in (RECOGNITION_SERVICE, TTS_SERVICE, TTS_SETTINGS, INSTALL_TTS_DATA):
         if not queries(text, action):
             text = query(text, f'<action android:name="{action}"/>')
@@ -1395,6 +1452,8 @@ def apply(root: Path) -> str:
     (root / OTA_PATHS).parent.mkdir(parents=True, exist_ok=True)
     (root / OTA_PATHS).write_text(PATHS, encoding="utf-8")
     (root / SHARE_PATHS).write_text(SHARE_PATHS_XML, encoding="utf-8")
+    (root / FULL_BACKUP).write_text(FULL_BACKUP_XML, encoding="utf-8")
+    (root / DATA_EXTRACTION).write_text(DATA_EXTRACTION_XML, encoding="utf-8")
     (root / SHARE_PROVIDER_FILE).write_text(SHARE_PROVIDER_KOTLIN, encoding="utf-8")
     manifest.write_text(declared, encoding="utf-8")
     gradle.write_text(min_sdk(desugar(build)), encoding="utf-8")
