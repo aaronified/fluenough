@@ -16,6 +16,7 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
   listed in `today-chain.md`, with the self-check.
 
 
+- `dictionary.html` (`dictionary.md`): a per-language Dictionary of Wiktionary and other open sources with Learnt and Mastered pills, where it sits (Decks tab, Progress card or a fifth tab), the home, an entry, and the download, loading and empty states. Open questions are listed in `dictionary.md`.
 - `reviewer-ux.html` (`reviewer-ux.md`): the reviewer screens of `wiki/Plan-Reviewer-UX.md`, by exception (a card is fine unless flagged). Open questions are listed in `reviewer-ux.md`.
 
 ## Current and approved
