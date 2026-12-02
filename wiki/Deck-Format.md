@@ -4576,11 +4576,14 @@ Automatically graded answers are normalised before comparison:
    digits as 0–9 (#616)
 2. trim, collapse internal whitespace
 3. case folding
-4. strip the punctuation at either end, by Unicode class (`؟`, `۔`, `…` and
-   guillemets as well as `.` `?` `।`), keeping `%`, `#`, `&`, `@`, `*`, `/`,
-   `\` and the Hebrew geresh; an answer that is only a mark is compared as
-   typed. A spoken answer ignores punctuation everywhere, but for an
-   apostrophe or hyphen between two letters
+4. strip the punctuation at the end, by Unicode class (`؟`, `۔`, `…` and
+   guillemets as well as `.` `?` `।`), and at the start only the marks that
+   open a sentence (opening brackets and quotes, `¿`, `¡` and plain quotes).
+   A leading full stop, hyphen, ellipsis, asterisk or middle dot is part of
+   the answer. Keep `%`, `#`, `&`, `@`, `*`, `/`, `\` and the Hebrew geresh;
+   an answer that is only a mark is compared as typed. A spoken answer
+   ignores punctuation everywhere, but for an apostrophe or hyphen between
+   two letters, and the Hebrew geresh and gershayim stay
 
 For **Lojban** (language code `jbo`) the normalisation also ignores the
 pause `.` and the syllable break `,` wherever they stand, ignores spaces
@@ -4594,7 +4597,9 @@ zabar, zer, pesh, shadda and sukun, so a word typed with or without them is
 right, flagged) and leading articles declared
 for the language. A match at
 this stage counts as correct but the UI flags what was missed — the answer was
-right, the accent was not.
+right, the accent was not. Greek accents and breathings and the Russian ё are
+folded as a near miss: flagged, counted right. й is a separate letter from и
+and is never folded into it.
 
 Finally, an answer within a Levenshtein distance of 1 (for targets of 8
 characters or more, distance 2) is reported as a near miss and offered for
