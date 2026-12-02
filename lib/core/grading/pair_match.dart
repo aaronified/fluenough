@@ -46,6 +46,7 @@ PairMatch? matchPair(
     articles: articles,
     typoDistance: 0,
     longTypoDistance: 0,
+    ignorePunctuation: true,
   );
   bool said(String text, List<String> accepted) =>
       grader

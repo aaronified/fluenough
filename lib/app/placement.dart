@@ -261,7 +261,11 @@ class SayQuestion extends PlacementAsk {
   /// Whether any of [heard], what the recogniser heard, best first, is the
   /// word.
   bool isRight(List<String> heard) {
-    const grader = AnswerGrader(typoDistance: 0, longTypoDistance: 0);
+    const grader = AnswerGrader(
+      typoDistance: 0,
+      longTypoDistance: 0,
+      ignorePunctuation: true,
+    );
     final accepted = <String>[
       shown,
       card.target,
