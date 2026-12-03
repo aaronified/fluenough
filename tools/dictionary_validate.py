@@ -1,0 +1,354 @@
+#!/usr/bin/env python3
+"""Step 4 of the dictionary pipeline: the gates (wiki/Plan-Dictionary.md,
+"CI gates"). Exit 0 when every gate passes, 1 when one fails, 2 on bad input.
+
+    python3 tools/dictionary_validate.py es --work /tmp/dict-work     # the entries
+    python3 tools/dictionary_validate.py es --pack dictionaries/es    # a built pack
+    python3 tools/dictionary_validate.py --all dictionaries           # CI on decks-live
+
+The entry gates read `<work>/<lang>/entries-normalised.jsonl.gz`: schema
+validity of every entry; every headword in the language's script; no duplicate
+headword and part of speech; every entry with a gloss; every example's source
+known to the pack's source table (so every field has its source and licence).
+
+The pack gates read a built pack folder alone (no work folder): the manifest
+and its source table; every file present with the size and sha256 the manifest
+states; the pack and each file under the budget; entries in the language's
+collation order; every entry valid; the index and the entries agree both ways
+(every form row is a searchable redirect that resolves to its base entry, and
+every index row points at a real entry holding that headword or form); the
+jump letters and the gloss index in range; and the config's test searches,
+answered by the reference reader. A fixed rule: a failing gate is fixed in the
+config or the tool, never in an entry.
+
+Stdlib and PyYAML only.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import dictionary_lib as dl  # noqa: E402
+import dictionary_pack as dp  # noqa: E402
+
+ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ety", "rel"}
+SENSE_KEYS = {"g", "t", "ex", "syn"}
+EXAMPLE_KEYS = {"t", "tr", "s", "id", "by"}
+REL_KEYS = {"rel", "der", "ant"}
+MAX_PRINT = 30
+
+
+class Errors:
+    def __init__(self) -> None:
+        self.items: list[str] = []
+        self.total = 0
+
+    def add(self, msg: str) -> None:
+        self.total += 1
+        if len(self.items) < MAX_PRINT * 4:
+            self.items.append(msg)
+
+
+def _strs(v: object) -> bool:
+    return isinstance(v, list) and all(isinstance(x, str) and x for x in v)
+
+
+def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[str],
+                where: str = "") -> None:
+    """Schema of one entry. [packed] says the forms rows hold a tag-set number
+    and the entry has no `id` (the pack's shape); otherwise tags and an id."""
+    if not isinstance(e, dict):
+        err.add(f"{where or 'entry'}: not an object")
+        return
+    h = e.get("h")
+    where = where or f"entry {h!r}"
+    extra = set(e) - ENTRY_KEYS - (set() if packed else {"id"})
+    if extra:
+        err.add(f"{where}: unknown fields {sorted(extra)}")
+    if not isinstance(h, str) or not h or h != dl.nfc(h) or h != h.strip():
+        err.add(f"{where}: headword must be NFC text without edge spaces")
+        return
+    if not dl.script_ok(h, cfg):
+        err.add(f"{where}: headword is not in the language's script {cfg['scripts']}")
+    if e.get("p") not in set(cfg["filters"]["pos"].values()):
+        err.add(f"{where}: part of speech {e.get('p')!r} is not one of the config's")
+    if not packed and e.get("id") != f"{h}#{e.get('p')}":
+        err.add(f"{where}: id must be headword#pos")
+    g = e.get("g")
+    if g is not None and not (isinstance(g, str) and g and set(g) <= set("mfn")):
+        err.add(f"{where}: g must be letters of m f n")
+    for k in ("ipa", "rd"):
+        if k in e and not (isinstance(e[k], str) and e[k]):
+            err.add(f"{where}: {k} must be non-empty text")
+    if "ph" in e and not (isinstance(e["ph"], str) and e["ph"].startswith("[") and e["ph"].endswith("]")):
+        err.add(f"{where}: ph must be narrow IPA in square brackets")
+    if "hf" in e and not _strs(e["hf"]):
+        err.add(f"{where}: hf must be a list of text")
+    senses = e.get("s")
+    if not isinstance(senses, list) or not senses:
+        err.add(f"{where}: needs at least one sense with a gloss")
+        senses = []
+    for i, s in enumerate(senses):
+        sw = f"{where} sense {i}"
+        if not isinstance(s, dict) or set(s) - SENSE_KEYS:
+            err.add(f"{sw}: not a sense object or has unknown fields")
+            continue
+        if not (isinstance(s.get("g"), str) and s["g"].strip()):
+            err.add(f"{sw}: no gloss")
+        for k in ("t", "syn"):
+            if k in s and not _strs(s[k]):
+                err.add(f"{sw}: {k} must be a list of text")
+        leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
+        if leaked:
+            err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
+        for j, ex in enumerate(s.get("ex") or []):
+            if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
+                    or not isinstance(ex.get("t"), str) or not ex["t"]
+                    or not isinstance(ex.get("tr"), str) or not ex["tr"]):
+                err.add(f"{sw} example {j}: needs t and tr text and nothing unknown")
+            elif ex.get("s") not in sources:
+                err.add(f"{sw} example {j}: source {ex.get('s')!r} is not in the source table")
+    for j, row in enumerate(e.get("fm") or []):
+        ok = (isinstance(row, list) and len(row) == 2 and isinstance(row[0], str) and row[0]
+              and (isinstance(row[1], int) if packed else _strs(row[1])))
+        if not ok:
+            err.add(f"{where} form row {j}: must be [form, {'tag set number' if packed else 'tags'}]")
+    if "ety" in e and not (isinstance(e["ety"], str) and e["ety"]):
+        err.add(f"{where}: ety must be non-empty text")
+    rel = e.get("rel")
+    if rel is not None and not (isinstance(rel, dict) and set(rel) <= REL_KEYS
+                                and all(_strs(v) and v for v in rel.values())):
+        err.add(f"{where}: rel must map rel, der or ant to lists of words")
+
+
+def validate_entries(cfg: dict, entries) -> tuple[Errors, dict]:
+    err = Errors()
+    seen: set[str] = set()
+    n = with_gloss = 0
+    sources = {"w"}
+    for e in entries:
+        n += 1
+        check_entry(e, cfg, err, packed=False, sources=sources)
+        if e.get("id") in seen:
+            err.add(f"duplicate headword and part of speech: {e.get('id')}")
+        seen.add(e.get("id"))
+        if e.get("s") and all(isinstance(s, dict) and s.get("g") for s in e["s"]):
+            with_gloss += 1
+    if n == 0:
+        err.add("no entries")
+    return err, {"entries": n, "with_gloss": with_gloss,
+                 "share_with_gloss": round(with_gloss / n, 4) if n else 0}
+
+
+def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
+    err = Errors()
+    stats: dict = {}
+    try:
+        pack = dp.Pack(folder)
+    except dp.PackError as e:
+        err.add(str(e))
+        return err, stats
+    m = pack.manifest
+    codes = set(m["sources"])
+    for code, s in m["sources"].items():
+        if not (s.get("licence") and s.get("licence_url") and s.get("name")):
+            err.add(f"source {code}: needs name, licence and licence_url")
+    for field, code in m["field_sources"].items():
+        if code not in codes:
+            err.add(f"field {field}: source {code!r} is not in the source table")
+    for need in ("NOTICE.md", "LICENSE.txt"):
+        if not (folder / need).is_file():
+            err.add(f"{need} is missing from the pack")
+    if not m.get("licence") or not m.get("min_app") or not m.get("version"):
+        err.add("manifest needs licence, min_app and version")
+    # Files, sizes, hashes, budget.
+    total = (folder / "manifest.json").stat().st_size
+    biggest = 0
+    for part in ("entries", "index", "gloss"):
+        for s in m[part]:
+            p = folder / s["f"]
+            if not p.is_file():
+                err.add(f"{s['f']}: missing")
+                continue
+            size = p.stat().st_size
+            total += size
+            biggest = max(biggest, size)
+            if size != s["bytes"] or dl.sha256_file(p) != s["sha256"]:
+                err.add(f"{s['f']}: size or sha256 differs from the manifest")
+    stats["total_bytes"], stats["largest_file_bytes"] = total, biggest
+    if cfg:
+        if total > cfg["pack"]["budget_pack_bytes"]:
+            err.add(f"pack is {total} bytes, above the budget {cfg['pack']['budget_pack_bytes']}")
+        if biggest > cfg["pack"]["budget_file_bytes"]:
+            err.add(f"a file is {biggest} bytes, above the budget {cfg['pack']['budget_file_bytes']}")
+    if err.total:
+        return err, stats        # a missing or changed file: nothing more can be read
+    # Entries.
+    fcfg = {"search": m["search"]}
+    col = dl.Collator({"collation": {"alphabet": m["alphabet"]}})
+    count = m["counts"]["entries"]
+    if cfg is None:
+        cfg = {"scripts": [], "filters": {"pos": {}}}
+        cfg_known = False
+    else:
+        cfg_known = True
+    expected: set[tuple] = set()
+    ids: set[str] = set()
+    prev = None
+    nforms = 0
+    next_n = 0
+    for shard in m["entries"]:
+        if shard["n"] != next_n:
+            err.add(f"{shard['f']}: starts at {shard['n']}, expected {next_n}")
+        next_n = shard["n"] + shard["count"]
+        lines = pack._lines(shard["f"])
+        if len(lines) != shard["count"]:
+            err.add(f"{shard['f']}: {len(lines)} entries, manifest says {shard['count']}")
+        for i, line in enumerate(lines):
+            n = shard["n"] + i
+            e = json.loads(line)
+            if cfg_known:
+                check_entry(e, cfg, err, packed=True, sources=codes)
+            if (e["h"] + "#" + e["p"]) in ids:
+                err.add(f"duplicate headword and part of speech: {e['h']}#{e['p']}")
+            ids.add(e["h"] + "#" + e["p"])
+            key = col.key(e["h"])
+            if prev is not None and key < prev:
+                err.add(f"entry {n} {e['h']!r} is out of collation order")
+            prev = key
+            hk = [dl.fold(e["h"], fcfg)] + [dl.fold(x, fcfg) for x in e.get("hf", [])]
+            if "rd" in e:
+                hk.append(dl.fold(e["rd"], fcfg))
+            for k in dict.fromkeys(hk):
+                expected.add((k, n, "h"))
+            for form, t in e.get("fm", []):
+                nforms += 1
+                if not 0 <= t < len(m["tagsets"]):
+                    err.add(f"entry {n}: tag set {t} out of range")
+                fk = dl.fold(form, fcfg)
+                if fk not in hk:
+                    expected.add((fk, n, "f"))
+        pack._cache.clear()
+    if next_n != count:
+        err.add(f"entries add up to {next_n}, manifest says {count}")
+    if nforms != m["counts"]["forms"]:
+        err.add(f"forms add up to {nforms}, manifest says {m['counts']['forms']}")
+    # Index both ways.
+    found: set[tuple] = set()
+    prev_key = None
+    for shard in m["index"]:
+        for line in pack._lines(shard["f"]):
+            key, hs, fs = line.split("\t")
+            if prev_key is not None and dl.ukey(key) <= dl.ukey(prev_key):
+                err.add(f"index key {key!r} is out of order")
+            prev_key = key
+            for kind, text in (("h", hs), ("f", fs)):
+                for n in pack._ints(text):
+                    if not 0 <= n < count:
+                        err.add(f"index key {key!r} points at entry {n}, out of range")
+                    else:
+                        found.add((key, n, kind))
+        pack._cache.clear()
+    missing = expected - found
+    extra = found - expected
+    stats["index_rows"] = len(found)
+    if missing:
+        err.add(f"{len(missing)} headwords or forms are not searchable (first: {sorted(missing)[:3]})")
+    if extra:
+        err.add(f"{len(extra)} index rows point at an entry that does not hold them "
+                f"(first: {sorted(extra)[:3]})")
+    for item in m["jump"]:
+        if not 0 <= item["n"] < count:
+            err.add(f"jump letter {item['l']!r} points outside the entries")
+    for shard in m["gloss"]:
+        for line in pack._lines(shard["f"]):
+            _, ns = line.split("\t")
+            for n in pack._ints(ns):
+                if not 0 <= n < count:
+                    err.add(f"gloss index points at entry {n}, out of range")
+        pack._cache.clear()
+    # The test searches.
+    checks = (cfg.get("checks") or []) if cfg_known else []
+    for c in checks:
+        res = pack.search(c["query"], limit=50)
+        hit = None
+        for r in res:
+            if r["via"] == c["via"] and pack.entry(r["n"])["id"] == c["id"]:
+                hit = r
+                break
+        if hit is None:
+            err.add(f"test search {c['query']!r} did not find {c['id']} ({c['via']})")
+    stats["test_searches"] = len(checks)
+    return err, stats
+
+
+def validate_all(root: Path) -> int:
+    """Every pack under [root] against its own config, and the index against
+    the packs (the CI step on decks-live). Exit code like main's."""
+    import dictionary_index as di  # noqa: PLC0415
+    bad = 0
+    packs = sorted(p for p in root.iterdir() if (p / "manifest.json").is_file())
+    for folder in packs:
+        try:
+            cfg = dl.load_config(folder.name)
+        except dl.ConfigError as e:
+            print(f"error: {folder.name}: {e}")
+            bad += 1
+            continue
+        err, stats = validate_pack(cfg, folder)
+        for line in err.items[:MAX_PRINT]:
+            print(f"error: {folder.name}: {line}")
+        print(f"validate {folder.name} pack: {'FAILED' if err.total else 'ok'}, {stats}")
+        bad += err.total
+    idx = root / "index.json"
+    want = json.dumps(di.build_index(root), ensure_ascii=False, indent=1) + "\n"
+    if not idx.is_file() or idx.read_text(encoding="utf-8") != want:
+        print(f"error: {idx} is missing or not what tools/dictionary_index.py index writes")
+        bad += 1
+    return 1 if bad else 0
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) == 2 and argv[0] == "--all":
+        return validate_all(Path(argv[1]))
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("lang")
+    ap.add_argument("--work", help="the work folder: validate the entries")
+    ap.add_argument("--pack", help="a built pack folder: validate the pack")
+    ap.add_argument("--config")
+    ap.add_argument("--report", help="write the report here (default: in the work folder)")
+    args = ap.parse_args(argv)
+    if bool(args.work) == bool(args.pack):
+        print("give exactly one of --work and --pack", file=sys.stderr)
+        return 2
+    m = dl.Measure()
+    try:
+        cfg = dl.load_config(args.config or args.lang)
+    except dl.ConfigError as e:
+        print(e, file=sys.stderr)
+        return 2
+    if args.work:
+        work = dl.work_dir(args.work, cfg["language"])
+        err, stats = validate_entries(cfg, dl.read_jsonl_gz(work / "entries-normalised.jsonl.gz"))
+        name, report_path = "entries", Path(args.report or work / "validate-report.json")
+    else:
+        err, stats = validate_pack(cfg, Path(args.pack))
+        name, report_path = "pack", Path(args.report) if args.report else None
+    stats["errors"] = err.total
+    stats["measure"] = m.done()
+    if report_path:
+        report_path.write_text(json.dumps({"stats": stats, "errors": err.items}, indent=1,
+                                          ensure_ascii=False) + "\n", encoding="utf-8")
+    for line in err.items[:MAX_PRINT]:
+        print("error:", line)
+    print(f"validate {cfg['language']} {name}: {'FAILED' if err.total else 'ok'}, {stats}")
+    return 1 if err.total else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

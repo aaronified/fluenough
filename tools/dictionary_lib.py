@@ -1,0 +1,276 @@
+#!/usr/bin/env python3
+"""Shared parts of the dictionary pipeline (wiki/Plan-Dictionary.md and
+wiki/Dictionary-Pack-Format.md): the per-language config, the search key and
+the sort key of a headword, the measurements every tool reports.
+
+The tools are `dictionary_fetch.py`, `dictionary_convert.py`,
+`dictionary_normalise.py`, `dictionary_validate.py`, `dictionary_build.py` and
+`dictionary_index.py`; `dictionary_run.py` runs them in order for one
+language. No tool knows a language: everything a language needs is in its
+config, `tools/dictionary_langs/<code>.yaml`. Stdlib and PyYAML only.
+"""
+
+from __future__ import annotations
+
+import gzip
+import hashlib
+import json
+import resource
+import sys
+import time
+import unicodedata
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+LANGS_DIR = Path(__file__).resolve().parent / "dictionary_langs"
+
+# The pack format's version (Dictionary-Pack-Format.md). The app refuses a
+# pack whose major number it does not know.
+FORMAT_VERSION = 1
+
+# Source codes inside a pack, and what each one is. The manifest repeats this
+# table, so a reader needs nothing else to credit a field.
+SOURCE_CODES = {
+    "w": "wiktionary",     # Wiktionary, through kaikki.org's wiktextract extract
+    "t": "tatoeba",        # Tatoeba sentences (stage 2)
+    "d": "wikidata",       # Wikidata lexemes (stage 2)
+    "e": "engine",         # the app's own IPA and reading engines
+}
+
+
+class ConfigError(Exception):
+    pass
+
+
+def config_path(lang: str) -> Path:
+    return LANGS_DIR / f"{lang}.yaml"
+
+
+def load_config(lang_or_path: str | Path) -> dict:
+    """The config of a language by code (`es`) or by path, checked. Raises
+    ConfigError saying what is wrong."""
+    p = Path(lang_or_path)
+    if not p.suffix:
+        p = config_path(str(lang_or_path))
+    try:
+        cfg = yaml.safe_load(p.read_text(encoding="utf-8"))
+    except (OSError, yaml.YAMLError) as e:
+        raise ConfigError(f"{p}: {e}") from e
+    check_config(cfg, p)
+    return cfg
+
+
+def check_config(cfg: object, where: object = "config") -> None:
+    def need(cond: bool, msg: str) -> None:
+        if not cond:
+            raise ConfigError(f"{where}: {msg}")
+
+    need(isinstance(cfg, dict), "must be a mapping")
+    need(cfg.get("schema") == 1, "schema must be 1")
+    for key in ("language", "name"):
+        need(isinstance(cfg.get(key), str) and cfg[key], f"{key} is required text")
+    need(isinstance(cfg.get("scripts"), list) and cfg["scripts"]
+         and all(isinstance(s, str) and s.isupper() for s in cfg["scripts"]),
+         "scripts must be a list of upper-case Unicode script prefixes, like LATIN")
+    pack = cfg.get("pack")
+    need(isinstance(pack, dict), "pack is required")
+    for key in ("licence", "licence_url", "min_app"):
+        need(isinstance(pack.get(key), str) and pack[key], f"pack.{key} is required text")
+    for key in ("shard_entries", "index_shard_keys", "budget_pack_bytes",
+                "budget_file_bytes"):
+        need(isinstance(pack.get(key), int) and pack[key] > 0,
+             f"pack.{key} must be a positive number")
+    srcs = cfg.get("sources")
+    need(isinstance(srcs, dict) and "wiktionary" in srcs,
+         "sources must name wiktionary (the base)")
+    for name, s in srcs.items():
+        need(isinstance(s, dict) and s.get("kind") and s.get("licence"),
+             f"sources.{name} needs kind and licence")
+    wk = srcs["wiktionary"]
+    for key in ("dump", "url", "lang_code", "page_url", "licence_url"):
+        need(isinstance(wk.get(key), str) and wk[key], f"sources.wiktionary.{key} is required")
+    flt = cfg.get("filters")
+    need(isinstance(flt, dict) and isinstance(flt.get("pos"), dict) and flt["pos"],
+         "filters.pos must map kaikki's parts of speech to short codes")
+    for key in ("drop_sense_tags", "drop_form_tags"):
+        need(isinstance(flt.get(key), list), f"filters.{key} must be a list")
+    for key in ("max_senses", "max_examples_per_sense", "max_examples_per_entry",
+                "example_max_chars", "max_forms", "max_related",
+                "etymology_max_chars"):
+        need(isinstance(flt.get(key), int) and flt[key] >= 0, f"filters.{key} must be a number")
+    eng = cfg.get("engines")
+    need(isinstance(eng, dict), "engines is required")
+    col = cfg.get("collation")
+    need(isinstance(col, dict) and isinstance(col.get("alphabet"), list) and col["alphabet"]
+         and all(isinstance(u, str) and u for u in col["alphabet"]),
+         "collation.alphabet must be a list of letters in order")
+    need(len(set(col["alphabet"])) == len(col["alphabet"]),
+         "collation.alphabet has a repeated letter")
+    sr = cfg.get("search")
+    need(isinstance(sr, dict) and isinstance(sr.get("strip_marks"), bool)
+         and isinstance(sr.get("lowercase"), bool), "search.strip_marks and lowercase are required")
+    for key in ("gloss_senses", "gloss_min_len", "gloss_max_entries_per_word"):
+        need(isinstance(sr.get(key), int) and sr[key] > 0, f"search.{key} must be a number")
+
+
+# --- Words ---------------------------------------------------------------------
+
+def nfc(text: str) -> str:
+    return unicodedata.normalize("NFC", text)
+
+
+def fold(text: str, cfg: dict) -> str:
+    """The search key of [text]: what a learner's typing is reduced to, and
+    what the index's keys are reduced to (Dictionary-Pack-Format.md,
+    "Search keys"). The app must do the same, so it is three steps and no more."""
+    s = unicodedata.normalize("NFKD", text)
+    if cfg["search"]["strip_marks"]:
+        s = "".join(c for c in s if not unicodedata.combining(c))
+    if cfg["search"]["lowercase"]:
+        s = s.lower()
+    return unicodedata.normalize("NFC", s)
+
+
+def ukey(text: str) -> bytes:
+    """The sort key of an index key: its UTF-16 code units, big-endian. This is
+    the order of Dart's `String.compareTo` and JavaScript's `<`, so a reader in
+    either reproduces the shards' order (Python's own `str` order is by code
+    point and differs only above U+FFFF)."""
+    return text.encode("utf-16-be", "surrogatepass")
+
+
+def tag_words(tags: object) -> set[str]:
+    """[tags] as lower-case words: each tag, with spaces and commas turned into
+    hyphens, and the hyphen-separated words of it."""
+    out: set[str] = set()
+    for t in tags if isinstance(tags, list) else []:
+        if not isinstance(t, str):
+            continue
+        for part in t.split(","):
+            norm = "-".join(part.lower().split())
+            if norm:
+                out.add(norm)
+                out.update(w for w in norm.split("-") if w)
+    return out
+
+
+def dropped_tags(tags: object, drop: object) -> list[str]:
+    """The members of [drop] that [tags] hold, as a tag or as one of its words
+    (`ethnic-slur` is dropped by `slur`). Used by the converter to drop a sense
+    and by the validator to prove none is left."""
+    return sorted(set(drop) & tag_words(tags))
+
+
+def script_ok(word: str, cfg: dict) -> bool:
+    """Every letter of [word] is in one of the config's scripts. Marks, digits,
+    spaces and punctuation are free; a word with no letter is not a headword."""
+    letters = 0
+    for c in word:
+        if unicodedata.category(c).startswith("L"):
+            letters += 1
+            name = unicodedata.name(c, "")
+            if not any(name.startswith(s + " ") for s in cfg["scripts"]):
+                return False
+    return letters > 0
+
+
+class Collator:
+    """The sort key of a headword, from the config's alphabet. Primary: the
+    letters in order (a longer unit like `ch` beats its letters, if the
+    alphabet lists it); secondary: the accents; last: the text itself. Spaces
+    and punctuation do not count at the first level. A character the alphabet
+    does not list sorts after it, by code point."""
+
+    def __init__(self, cfg: dict) -> None:
+        self.alphabet = list(cfg["collation"]["alphabet"])
+        self.units = sorted(self.alphabet, key=len, reverse=True)
+        self.index = {u: i for i, u in enumerate(self.alphabet)}
+
+    def key(self, word: str) -> tuple:
+        s = unicodedata.normalize("NFC", word.lower())
+        primary: list[int] = []
+        secondary: list[str] = []
+        i = 0
+        while i < len(s):
+            for u in self.units:
+                if s.startswith(u, i):
+                    primary.append(self.index[u])
+                    secondary.append("")
+                    i += len(u)
+                    break
+            else:
+                c = s[i]
+                i += 1
+                d = unicodedata.normalize("NFD", c)
+                base, marks = d[0], d[1:]
+                if base in self.index and marks:
+                    primary.append(self.index[base])
+                    secondary.append(marks)
+                elif unicodedata.category(c)[0] in "LMN":
+                    primary.append(len(self.alphabet) + ord(c))
+                    secondary.append("")
+        return (tuple(primary), tuple(secondary), s)
+
+    def letter(self, word: str) -> str:
+        """The jump letter of a headword: its first primary unit, or `#`."""
+        p = self.key(word)[0]
+        if p and p[0] < len(self.alphabet):
+            return self.alphabet[p[0]]
+        return "#"
+
+
+# --- Files and measurements -------------------------------------------------------
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def gz_write(path: Path, data: bytes) -> None:
+    """A gzip file that is the same bytes every run (no name, no time), so an
+    unchanged pack has unchanged hashes and git sees no change."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "wb") as raw:
+        with gzip.GzipFile(filename="", mode="wb", fileobj=raw,
+                           compresslevel=9, mtime=0) as gz:
+            gz.write(data)
+
+
+def jdump(obj: object) -> str:
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+
+def read_jsonl_gz(path: Path):
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                yield json.loads(line)
+
+
+class Measure:
+    """Wall time and peak memory of one tool run, written to its report."""
+
+    def __init__(self) -> None:
+        self.t0 = time.time()
+
+    def done(self) -> dict:
+        ru = resource.getrusage(resource.RUSAGE_SELF)
+        return {"wall_seconds": round(time.time() - self.t0, 1),
+                # Linux reports kilobytes.
+                "peak_memory_mb": round(ru.ru_maxrss / 1024, 1),
+                "cpu_seconds": round(ru.ru_utime + ru.ru_stime, 1)}
+
+
+def work_dir(base: str | Path, lang: str) -> Path:
+    d = Path(base) / lang
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def say(msg: str) -> None:
+    print(msg, file=sys.stderr, flush=True)

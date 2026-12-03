@@ -1,6 +1,6 @@
 # Plan: the Dictionary
 
-Source of truth: this wiki page. Status: **Proposed, nothing built.** The mockup is `docs/mockups/dictionary.html` with its notes `dictionary.md` (PR #1826), which stay until the feature is built.
+Source of truth: this wiki page. Status: **the pipeline and the pack format are built (Spanish pilot, 2026-12-03; format in [Dictionary-Pack-Format](Dictionary-Pack-Format), tools `tools/dictionary_*.py`, config `tools/dictionary_langs/es.yaml`); the app side is not built.** The mockup is `docs/mockups/dictionary.html` with its notes `dictionary.md` (PR #1826), which stay until the feature is built.
 
 ## Owner's decisions (2026-12-02)
 
