@@ -5,6 +5,7 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 ## Sources
 
 * Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl`, 1119672965 bytes, Last-Modified Fri, 30 Oct 2026 23:17:33 GMT, fetched 2026-12-03; 814137 lines read, 803787 kept for their part of speech and language.
+* Tatoeba: `https://downloads.tatoeba.org/exports/per_language` (per-language exports), dump 2026-11-28, licence CC BY 2.0 FR; 443958 sentences read, 257142 with a translation and short enough.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
 ## Measured
@@ -12,10 +13,11 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | Step | Wall time | Peak memory |
 |---|---|---|
 | fetch (streams the dump) | 17.7 s | 244.4 MB |
-| convert | 42.0 s | 2353.9 MB |
-| normalise | 19.1 s | 2109.4 MB |
-| validate entries | 4.4 s | 32.6 MB |
-| build | 31.3 s | 1635.6 MB |
+| convert | 44.3 s | 2351.2 MB |
+| link examples | 35.6 s | 2247.9 MB |
+| normalise | 22.6 s | 2211.2 MB |
+| validate entries | 4.4 s | 32.2 MB |
+| build | 32.7 s | 1692.9 MB |
 
 ## Counts
 
@@ -24,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 14926185 bytes in 137 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 486712}.
-* By part (bytes): {'i': 3131018, 'e': 10860786, 'NOTICE.md': 1533, 'manifest.json': 84899, 'g': 847620, 'LICENSE.txt': 329}.
+* Pack: 17997172 bytes in 137 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 486712}.
+* By part (bytes): {'i': 3131018, 'e': 13930820, 'NOTICE.md': 2105, 'manifest.json': 85280, 'g': 847620, 'LICENSE.txt': 329}.
 
 ## Coverage (entries with the field)
 
@@ -38,11 +40,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ipa` | 105533 | 100.0% |
 | `ph` | 105533 | 100.0% |
 | `fm` | 92876 | 88.0% |
+| `ex` | 23007 | 21.8% |
 | `ety` | 55868 | 52.9% |
 | `rel` | 8107 | 7.7% |
 | senses with an example | 4242 of 133539 | 3.2% |
 | senses with tags | 45146 of 133539 | 33.8% |
 | senses with synonyms | 23168 of 133539 | 17.3% |
+| entries with any example (sense or Tatoeba) | 23969 | 22.7% |
+
+Examples: {'pairs_read': 257142, 'pairs_in_length_range': 241641, 'pairs_linked_to_an_entry': 241638, 'entries': 105533, 'entries_with_tatoeba_examples': 23007, 'entries_with_a_wiktionary_sense_example': 3268, 'entries_with_any_example': 23969, 'share_entries_with_any_example': 0.2271, 'entries_by_number_of_tatoeba_examples': {'1': 6565, '2': 2988, '3': 13454}, 'mean_log2_sentence_words': 2.51}
 
 Links to words the pack lacks, dropped: 9671.
 

@@ -6,6 +6,9 @@
 Source page: https://en.wiktionary.org/wiki/algún_día#Spanish
 IPA /alˈɡun ˈdia/ [alˈɣun ˈd̪ia]
 1. someday, one day (sometime; at some time in the future)
+   - [Tatoeba #329997, Shishir] Algún día mi sueño se hará realidad. / Some day my dream will come true.
+   - [Tatoeba #330140, tatoerique] Me gustaría ir a Egipto algún día. / I wish to visit Egypt someday.
+   - [Tatoeba #516078, darinmex] Espero tener mi propia casa algún día. / I hope to own my own house someday.
 
 ## 2. al tiro (adv)
 Source page: https://en.wiktionary.org/wiki/al_tiro#Spanish
@@ -58,12 +61,15 @@ Forms (1): churas (plural)
 Source page: https://en.wiktionary.org/wiki/coerción#Spanish
 IPA /koeɾˈθjon/ [koeɾˈθjon]
 1. coercion
+   - [Tatoeba #13417704, mexicanhere] Una palabra de aliento es más efectivo qué la coerción. / A word of encouragement is more effective than coercion.
 Forms (1): coerciones (plural)
 
 ## 11. corrector ortográfico (noun, m)
 Source page: https://en.wiktionary.org/wiki/corrector_ortográfico#Spanish
 IPA /korekˈtoɾ oɾtoˈɡɾafiko/ [korekˈt̪oɾ oɾt̪oˈɣɾafiko]
 1. spell checker
+   - [Tatoeba #4375407, umano] El corrector ortográfico no reconoce todas las palabras del español. / The spell checker does not recognize all Spanish words.
+   - [Tatoeba #3988173, gianich73] El corrector ortográfico usualmente cogerá la mayoría de tus errores de mecanografía. / Spellchecking will usually catch most of your typos.
 Forms (1): correctores ortográficos (plural)
 
 ## 12. digüeñe (noun, m)
@@ -131,6 +137,9 @@ Forms (3): límnica (feminine); límnicos (masculine plural); límnicas (feminin
 Source page: https://en.wiktionary.org/wiki/llorón#Spanish
 IPA /ʝoˈɾon/ [ʝoˈɾon]
 1. crybaby, whiner
+   - [Tatoeba #2661419, Shishir] Deja de ser así de llorón. / Don't be such a baby.
+   - [Tatoeba #10181760, Shishir] Sé que Tom es un llorón. / I know Tom is a crybaby.
+   - [Tatoeba #5046065, don_ramon] ¡No seas un nene llorón! / Don't be a crybaby!
 Forms (3): llorones (plural); llorona (feminine); lloronas (feminine plural)
 
 ## 23. maquinación (noun, f)
@@ -174,6 +183,7 @@ Forms (1): muléolos (plural)
 Source page: https://en.wiktionary.org/wiki/neolítico#Spanish
 IPA /neoˈlitiko/ [neoˈlit̪iko]
 1. Neolithic
+   - [Tatoeba #1558936, hayastan] El período neolítico también es conocido como La Edad de Piedra Tallada. / The neolithic period is also known as The Stone Age.
 Forms (3): neolítica (feminine); neolíticos (masculine plural); neolíticas (feminine plural)
 
 ## 30. oblicuidad de la eclíptica (noun, f)
@@ -192,6 +202,7 @@ Forms (3): panóptica (feminine); panópticos (masculine plural); panópticas (f
 Source page: https://en.wiktionary.org/wiki/patrocinador#Spanish
 IPA /patɾoθinaˈdoɾ/ [pat̪ɾoθinaˈðoɾ]
 1. sponsor (person or organisation that pays part of the cost of an event or service)
+   - [Tatoeba #2102008, lazarus1907] Todos los gastos recaerán sobre el patrocinador. / All the expenses will fall on the sponsor.
 Forms (3): patrocinadores (plural); patrocinadora (feminine); patrocinadoras (feminine plural)
 
 ## 33. pibá (noun, m)
@@ -210,12 +221,17 @@ Forms (3): pitadora (feminine); pitadores (masculine plural); pitadoras (feminin
 Source page: https://en.wiktionary.org/wiki/pm#Spanish
 IPA /pm/ [pm]
 1. p.m. (after noon)
+   - [Tatoeba #1704752, marcelostockle] El toque de queda es a las 10 pm. / The curfew is at 10 pm.
+   - [Tatoeba #970174, hayastan] El sistema informático se apaga automáticamente a las 8 pm. / The computer system shuts down automatically at 8pm.
+   - [Tatoeba #3939582, cueyayotl] La sesión de la Dieta se reunió a las 2pm. / The Diet session convened at 2pm.
 
 ## 36. prodigio (noun, m)
 Source page: https://en.wiktionary.org/wiki/prodigio#Spanish
 IPA /pɾoˈdixjo/ [pɾoˈðixjo]
 1. prodigy (an especially gifted or talented person)
 2. miracle
+   - [Tatoeba #9770039, Eremon] El prodigio de cuatro años compuso una sinfonía. / The four-year old prodigy composed a symphony.
+   - [Tatoeba #2127846, al_ex_an_der] ¿Eres un niño prodigio? / Are you a wunderkind?
 Forms (1): prodigios (plural)
 
 ## 37. rehabilitador (noun, m)
@@ -237,12 +253,18 @@ IPA /retoˈθaɾ/ [ret̪oˈθaɾ]
 2. to become aroused
 3. to toss and turn (in bed)
    - retozar en la cama / toss and turn in bed
+   - [Tatoeba #10268287, Seael] La nutria estaba retozando en el río. / The otter was playing in the river.
+   - [Tatoeba #10268286, Seael] La nutria retozaba en el río. / The otter was playing in the river.
+   - [Tatoeba #7020660, Eremon] A mi perro le gusta retozar en la nieve. / My dog likes to romp in the snow.
 Forms (188): retozo (first-person present singular); retocé (first-person preterite singular); retozado (participle past); retozar (infinitive); retozando (gerund); retozado (masculine participle past singular) ...
 
 ## 40. reumatismo (noun, m)
 Source page: https://en.wiktionary.org/wiki/reumatismo#Spanish
 IPA /rewmaˈtismo/ [rewmaˈt̪izmo]
 1. rheumatism (medicine, pathology, sciences)
+   - [Tatoeba #653349, darinmex] El doctor dice que ella padece reumatismo. / The doctor says she suffers from rheumatism.
+   - [Tatoeba #13117100, mexicanhere] El doctor dice que ella sufre de reumatismo. / The doctor says she suffers from rheumatism.
+   - [Tatoeba #1387838, marcelostockle] Él sufría de reumatismo. / He suffered from rheumatism.
 Forms (1): reumatismos (plural)
 
 ## 41. sarcómero (noun, m)
@@ -287,6 +309,9 @@ Source page: https://en.wiktionary.org/wiki/virgen#Spanish
 IPA /ˈbiɾxen/ [ˈbiɾxen]
 1. virgin (by-personal-gender)
 2. Our Lady, Virgin (Christianity)
+   - [Tatoeba #1365921, marcelostockle] Si no te ha pasado, eres virgen. / If it never happened to you, you're a virgin.
+   - [Tatoeba #1721547, marcelostockle] Estamos a punto de explorar territorio virgen. / We're about to explore some uncharted territory.
+   - [Tatoeba #1325998, marcelostockle] ¡Como lo pensé, ella es virgen! / As I thought, she's a virgin!
 Forms (2): vírgenes (plural); virgencito (diminutive)
 
 ## 48. vizcondado (noun, m)
