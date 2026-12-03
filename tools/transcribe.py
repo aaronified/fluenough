@@ -6828,9 +6828,13 @@ def urdu(text: str, hint: str | None = None) -> Transcription:
 #    in the same word is x or s (`uitgaan` ˈœytxaːn, `afzien`), and f+v is f
 #    (`afval`). No other assimilation is written (`zakdoek` ˈzɑkduk), none
 #    across words. An s between vowels is z (`basis`, `asiel`).
-#  * ng ŋ, n before k or g ŋ (`bank`, `ingang`), sj ʃ, tj c, ch x, sch sx
-#    (`school`; -isch is), th t, ph f, c s before e i y and k otherwise, qu kʋ,
-#    x ks, ck k, y i (j before a vowel at the start), -tie tsi and -sie zi
+#  * ng ŋ, n before k or g ŋ (`bank`, `ingang`), sj ʃ (the vowel before
+#    -sje is short: `zusje` ˈzʏʃə), tj tj (as Wiktionary writes it: `kindje`
+#    ˈkɪntjə, `beetje` ˈbeːtjə), ch x, sch sx (`school`; -isch is), th t,
+#    ph f (not across a separable prefix: `ophalen` ˈɔpɦaːlən), c s before e
+#    i y and k otherwise (an s between vowels is z, a c is not: `precies`),
+#    qu kʋ, x ks, ck k, y i (j before a vowel at the start or between
+#    vowels: `mayonaise`), -tie tsi and -sie zi
 #    after a vowel (`politie`, `televisie`), -ctie ksi, nj n+j (`Spanje`). h is
 #    ɦ before a vowel and silent elsewhere (`ah` aː).
 #  * A diaeresis starts a new vowel (`ideeën`, `ruïne`); a hyphen or space
@@ -6850,13 +6854,18 @@ def urdu(text: str, hint: str | None = None) -> Transcription:
 #  2. the ending: -tie -sie -cie, -ade -age -ine (the syllable before the
 #     last), -logie -grafie -nomie -metrie, -eur -iek -ist -teit -air -ier
 #     -ment -rij -tij -ijn -ee (the last syllable), -iseren -ieren;
+#  2b. -isch and -aise (the syllable before the last, with a full first e:
+#     `elastisch`), -aal and -ent -ant (the last syllable, but not in a
+#     compound ending in a short word: `allemaal`, `moedertaal`, `olifant`);
+#     -zelf is stressed (`mezelf` məˈzɛlf) and its z stays voiced;
 #  3. the unstressed prefixes be- ge- ver- ont- onge- (er- her- before the
 #     few letters that show a prefix): the stress goes to the next syllable
 #     (`begrijp` bəˈɣrɛip), but not in a word where they only look like a
 #     prefix (`geven`, `beter`, `bezem`, `bezig`);
 #  4. otherwise the first syllable. Separable-prefix verbs (uitgaan, opstaan)
 #     are stressed on the prefix, which is the first syllable, so they need
-#     no rule.
+#     no rule, but the stem's e is a full vowel (`oversteken`, `opstellen`),
+#     and prefix + h is two letters (`ophalen`, not ph).
 # Limits: loan word stress and sounds (`agenda`, `tango`, `energie`,
 # `abonnement`, `baby`), a compound's secondary stress and the stress of one
 # whose first part is not a prefix (`eenvoudig`), the length of uu before r
@@ -6876,7 +6885,7 @@ def urdu(text: str, hint: str | None = None) -> Transcription:
 _NL_PUNCT = set(".,?!;:\"“”«»()…")
 _NL_NUC = re.compile(
     r"eeuw|ieuw|auw|ouw|aai|ooi|oei|uw|aa|ee|oo|uu|ie|oe|eu|ui|au|ou|ei|ij|"
-    r"oi|ai|"
+    r"oi|ai(?=se$)|ai|"
     r"[aeiouyAEIOUY]")
 _NL_CONS = re.compile(
     r"tsj|sch|ch|ng|sj|tj|th|ph|ck|qu|dt|zj|([bdfgklmnprstvwz])\1|[a-z]")
@@ -6887,7 +6896,7 @@ _NL_PH = {
     "k": ("k", "k"), "p": ("p", "p"), "t": ("t", "t"), "l": ("l", "l"),
     "m": ("m", "m"), "n": ("n", "n"), "r": ("r", "r"), "w": ("ʋ", "ʋ"),
     "j": ("j", "j"), "h": ("ɦ", ""), "ng": ("ŋ", "ŋ"), "ch": ("x", "x"),
-    "sch": ("sx", "s"), "sj": ("ʃ", "ʃ"), "tj": ("c", "c"),
+    "sch": ("sx", "s"), "sj": ("ʃ", "ʃ"), "tj": ("tj", "tj"),
     "ts": ("ts", "ts"),     "tsj": ("tʃ", "tʃ"), "gu": ("u", "u"),
 }
 # stop or f/v and a liquid: one consonant for the length of the vowel before
@@ -6905,6 +6914,7 @@ _NL_DIGRAPH = {
     "aa": "aː", "ee": "eː", "oo": "oː", "uu": "y", "ie": "i", "oe": "u",
     "eu": "øː", "ui": "œy", "au": "ɑu", "ou": "ɑu", "ei": "ɛi", "ij": "ɛi",
     "aai": "aːi", "ooi": "oːi", "oei": "ui", "oi": "ɔi", "ai": "ɑi",
+    "aise": "ɛː",
 }
 _NL_SHORT = {"a": "ɑ", "e": "ɛ", "i": "ɪ", "o": "ɔ", "u": "ʏ"}
 _NL_LONG = {"a": "aː", "e": "eː", "i": "i", "o": "oː", "u": "y"}
@@ -6932,7 +6942,7 @@ _NL_WORDS: dict[str, str] = {
     "misschien": "mi^schién", "yoghurt": "jo^churt",
     # loan words, respelt in Dutch letters
     "toilet": "twalét", "computer": "kompjóeter", "diner": "diné",
-    "station": "stasjón", "lunch": "lunsj", "chef": "sjef",
+    "station": "sta:sjón", "lunch": "lunsj", "chef": "sjef",
     "chocola": "sjòkolá", "machine": "ma^sjíne", "garage": "garázje",
     "bagage": "bagázje", "logeren": "lozjéren", "bureau": "buróó",
     "cadeau": "kadóó", "douche": "doesj", "chocolade": "sjokoláde",
@@ -6949,8 +6959,26 @@ _NL_WORDS: dict[str, str] = {
     "vannacht": "vannácht",
     "enorm": "enórm", "persoon": "persóón", "tevreden": "tevréden",
     "ingewikkeld": "in|gewikkeld", "morgenochtend": "mòrgenóchtend", "ingang": "in|gang",
+    # loan words and compounds read from Wiktionary (2026-12-01); the
+    # secondary stress is written where the entry has it
+    "champignon": "sjàmpiejón", "ketchup": "ke^tsju^p",
+    "politiebureau": "polítie|buròò", "benzinestation": "be^nzíne|sta:sjòn",
+    "cafetaria": "càfe:tária", "collega": "colléga", "salaris": "saláris",
+    "project": "projékt", "agent": "agént", "procent": "procént",
+    "kapot": "kapót", "volledig": "vollédig",
+    "interessant": "ìnte~re^ssánt", "kilometer": "kilomèter",
+    "bioscoop": "bìo^scóóp", "paraplu": "pàraplú", "pyjama": "pyjáma",
+    "precies": "pre~cíes", "inderdaad": "inderdáád", "vooral": "voorál",
+    "tegelijk": "te~ge~líjk", "vanavond": "va^návond",
+    "meteen": "me~téén", "elkaar": "e^lkáár", "zoiets": "zo:|íets",
+    "overhemd": "over|hèmd", "hemzelf": "he^m|zélf",
 }
+# Two-word phrases said as one (the ts of tot ziens, Wiktionary tɔtˈsins).
+_NL_PHRASES = {("tot", "ziens"): "tɔtˈsins"}
 _NL_NO_PREFIX = {"bezig", "bezit"}
+# separable prefixes (opstaan, uithalen)
+_NL_SEPARABLE = re.compile(
+    r"(?:op|af|in|aan|uit|bij|door|om|mee|na|toe|weer|terug|onder|over)")
 
 
 @dataclass
@@ -6961,6 +6989,7 @@ class _NlTok:
     end: int
     marks: set = field(default_factory=set)
     gem: bool = False           # a doubled letter: closes the syllable before
+    letter: str = ""            # the letter, where it matters (c, not s)
     bound: bool = False         # a bar before this token
 
 
@@ -7005,6 +7034,11 @@ def _nl_tokens(w: str, marks: dict[int, set[str]],
     n = len(masked)
     while i < n:
         ch = masked[i]
+        if ch == "y" and i + 1 < n and masked[i + 1] in "aeiou" and (
+                i == 0 or masked[i - 1] in "aeiou"):   # yoghurt, mayonaise
+            mk("C", "j", i, i + 1)
+            i += 1
+            continue
         if ch == "y" and i == 0 and i + 1 < n and masked[i + 1] in "aeiou":
             mk("C", "j", i, i + 1)
             i += 1
@@ -7025,6 +7059,8 @@ def _nl_tokens(w: str, marks: dict[int, set[str]],
                 mk("C", "gu", e - 1, e)
             elif s in ("auw", "ouw"):
                 mk("V", s[:2], i, e)
+            elif s == "ai" and masked[e:] == "se":
+                mk("V", "aise", i, e)           # mayonaise: ɛː
             else:
                 mk("V", s.lower(), i, e)
             i = e
@@ -7037,6 +7073,8 @@ def _nl_tokens(w: str, marks: dict[int, set[str]],
         if any(j in bounds for j in range(i + 1, e)):
             s, e = masked[i], i + 1             # a bar splits a pair
         rest = masked[e:]
+        # the rest of this part of a compound (politie|bureau)
+        seg = masked[e:min((j for j in bounds if j >= e), default=n)]
         if s == "x":
             mk("C", "k", i, e)
             mk("C", "s", i, e)
@@ -7045,7 +7083,7 @@ def _nl_tokens(w: str, marks: dict[int, set[str]],
             mk("C", "w", i, e)
         elif s == "c":
             soft = "s" in marks.get(i, ()) or rest[:1] in tuple("eiyEIY")
-            mk("C", "s" if soft else "k", i, e)
+            mk("C", "s" if soft else "k", i, e, letter="c")
         elif s == "q":
             mk("C", "k", i, e)
         elif s == "ck":
@@ -7056,10 +7094,10 @@ def _nl_tokens(w: str, marks: dict[int, set[str]],
             mk("C", "f", i, e)
         elif len(s) == 2 and s[0] == s[1]:
             mk("C", s[0], i, e, gem=True)
-        elif s == "t" and re.fullmatch(r"ie(?:s)?", rest) and i > 1 and \
+        elif s == "t" and re.fullmatch(r"ie(?:s)?", seg) and i > 1 and \
                 masked[i - 1] != "s":
             mk("C", "ts", i, e)
-        elif s == "s" and re.fullmatch(r"ie(?:s)?", rest) and i > 1 and \
+        elif s == "s" and re.fullmatch(r"ie(?:s)?", seg) and i > 1 and \
                 masked[i - 1] in "aeiou":
             mk("C", "z", i, e)
         else:
@@ -7105,7 +7143,9 @@ def _nl_syllables(toks: list[_NlTok]) -> list[dict]:
         said = [t for t in cluster if t.kind == "C"]
         if said and said[-1].key == "h" and cut < len(cluster):
             said = said[:-1]
-        if (onset and onset[0].gem) or len(said) > 2 or (
+        if (onset and (onset[0].gem or (onset[0].key == "sj" and
+                                      toks[b].key == "e"))) or \
+                len(said) > 2 or (
                 len(said) == 2 and (said[0].key, said[1].key) not in _NL_OPEN2):
             syls[-1]["closed"] = True
         syls.append({"onset": onset, "nuc": toks[b], "coda": [],
@@ -7126,11 +7166,30 @@ _NL_STRESS_END = (
     (re.compile(r"(?:iseren|ieren)$"), 3, 2),
     (re.compile(r"[^e]ee$"), 2, 1),
     (re.compile(r"theek$"), 3, 1),
+    (re.compile(r"(?:isch|aise)$"), 3, 2),      # biologisch, mayonaise
 )
+
+
+# -aal is stressed (maximaal, nationaal), but not in a compound that ends in
+# a short word (allemaal, moedertaal, collegezaal, nachtegaal)
+_NL_AAL_COMPOUND = re.compile(
+    r"(?:(?<![imr])maal|(?<!i)taal|zaal|paal|staal|straal|schaal|haal|"
+    r"nachtegaal)$")
+
+
+# -ent -ant: stressed (interessant, president), but not in a compound that
+# ends in a short word or in olifant, betekent
+_NL_ANT_COMPOUND = re.compile(
+    r"(?:kant|plant|want|klant|krant|trant|olifant|tekent|vent|prent|tent|"
+    r"fazant|migrant)$")
 
 
 def _nl_stress(w: str, syls: list[dict]) -> int:
     n = len(syls)
+    if n >= 3 and w.endswith("aal") and not _NL_AAL_COMPOUND.search(w):
+        return n - 1
+    if n >= 3 and re.search(r"[ea]nt$", w) and not _NL_ANT_COMPOUND.search(w):
+        return n - 1                # interessant, president
     for pat, least, back in _NL_STRESS_END:
         if pat.search(w) and n >= least:
             return n - back
@@ -7191,6 +7250,24 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
         bounds = {2}                # on|ge: the n and the g are two letters
     elif re.match(r"(?:op|af)[lr]", w) and not bounds:
         bounds = {2}                # op|lossen: a short vowel, not zebra
+    sep = _NL_SEPARABLE.match(w)
+    if sep and not bounds and w[sep.end():sep.end() + 1] == "h":
+        bounds = {sep.end()}        # op|halen: p and h are two letters
+    zelf = len(w) > 5 and w.endswith("zelf")
+    if zelf and not bounds:
+        bounds = {len(w) - 4}       # mezelf, zichzelf: the z is voiced
+    if sep and not bounds and sep.group() not in ("na", "om", "in"):
+        # oversteken, opstellen: the stem's e is full (it has a secondary
+        # stress), not a schwa (not after na- om- in-: naderen, interen)
+        stem = re.fullmatch(r"([^aeiouy]{1,3})e([^aeiouy]{1,2})en",
+                            w[sep.end():])
+        if stem and not w.endswith("eren"):
+            marks.setdefault(sep.end() + len(stem.group(1)), set()).add(
+                "S" if len(stem.group(2)) == 2 else "L")   # opstellen: ɛ
+    if not marks and not bounds and re.search(r"ationa|ationeel|ationele", w):
+        w = re.sub(r"(?<=a)tion(?=[ae])", "tsjon", w)   # nationaal: (t)ʃ
+    if w.endswith("centrum") and len(w) > 7 and not bounds:
+        marks.setdefault(len(w) - 6, set()).add("2")   # winkelcentrum
     tens = re.fullmatch(r"(.+en)(?:twintig|dertig|veertig|vijftig|zestig|"
                         r"zeventig|tachtig|negentig)", w)
     if tens and not bounds:
@@ -7216,6 +7293,8 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
     if tens and secondary is None and n >= 4:
         # eenentwintig: the first syllable, and a secondary on the tens
         secondary = _nl_syl_at(syls, len(tens.group(1)))
+    if primary is None and zelf and n > 1:
+        primary = _nl_syl_at(syls, len(w) - 4)      # mezelf: the zelf
     if primary is None:
         primary = _nl_stress(w, syls) if n > 1 else 0
     schwa: set[int] = set()         # -ig and -lijk, if unstressed
@@ -7225,6 +7304,7 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
         if m:
             schwa.add(m.start())
     isch = re.search(r"i(?=sch$)", w)  # -isch: i, not ɪ (praktisch)
+    isch_word = bool(isch) and n >= 3
     out: list[str] = []
     for k, s in enumerate(syls):
         ph = "".join(_nl_cons(t, toks, True) for t in s["onset"])
@@ -7238,6 +7318,10 @@ def _nl_word(raw: str, hint: str | None = None) -> str:
                 ph += "ə"
             elif isch and nuc.start == isch.start() and not stressed:
                 ph += "i"
+            elif isch_word and nuc.key == "e" and not stressed and (
+                    k == 0 or (k + 1 < n and not syls[k + 1]["onset"])):
+                # elastisch, epidemisch, paleolithisch: a full e
+                ph += "ɛ" if s["closed"] else "eː"
             elif nuc.key == "ie" and n > 1 and k == n - 1 == primary and \
                     re.search(r"ier$", w):
                 ph += "iː"              # papier, plezier
@@ -7270,12 +7354,13 @@ def _nl_cons(t: _NlTok, flat: list[_NlTok], onset: bool) -> str:
         return "ɦ" if nxt is not None and nxt.kind == "V" else ""
     on, co = _NL_PH[t.key]
     prev = flat[k - 1] if k else None
-    if onset and t.key == "s" and not t.gem and prev is not None and \
+    if onset and t.key == "s" and t.letter != "c" and not t.gem and \
+            prev is not None and \
             prev.kind == "V" and nxt is not None and nxt.kind == "V":
         return "z"                  # basis, asiel, organiseren
     if onset and t.key == "v" and prev is not None and prev.key == "f":
         return ""                   # afval: the f and the v are one sound
-    if onset and t.key in ("g", "z") and prev is not None and \
+    if onset and t.key in ("g", "z") and not t.bound and prev is not None and \
             prev.kind == "C" and prev.key in ("p", "t", "k", "f", "s", "ch"):
         return "x" if t.key == "g" else "s"     # uitgaan, afzien
     if t.gem:                       # said once, voiced between vowels
@@ -7297,8 +7382,14 @@ def dutch_ipa(text: str, hint: str | None = None) -> str:
     words = _nl_words(text)
     hints = _nl_hint_words(words, hint)
     out = []
-    for k, raw in enumerate(words):
-        out.append(_nl_word(raw, hints[k] if hints else None))
+    k = 0
+    while k < len(words):
+        if not hints and tuple(words[k:k + 2]) in _NL_PHRASES:
+            out.append(_NL_PHRASES[tuple(words[k:k + 2])])
+            k += 2
+            continue
+        out.append(_nl_word(words[k], hints[k] if hints else None))
+        k += 1
     return " ".join(w for w in out if w)
 
 
