@@ -303,6 +303,55 @@ class ApplyTest(unittest.TestCase):
     # the review files. Checked by shape, as nothing here can compile it.
 
 
+    def _automatic_backup_copies_the_database_alone(self) -> None:
+        brand_android.apply(self.root)
+        brand_android.apply(self.root)
+        text = self.manifest.read_text(encoding="utf-8")
+        app = ET.fromstring(text).find("application")
+        self.assertEqual(app.get(f"{ANDROID}allowBackup"), "true")
+        self.assertEqual(
+            app.get(f"{ANDROID}fullBackupContent"), "@xml/full_backup_content"
+        )
+        self.assertEqual(
+            app.get(f"{ANDROID}dataExtractionRules"), "@xml/data_extraction_rules"
+        )
+        self.assertEqual(text.count("android:allowBackup"), 1)
+        res = self.root / brand_android.RES / "xml"
+        full = ET.fromstring((res / "full_backup_content.xml").read_text("utf-8"))
+        data = ET.fromstring((res / "data_extraction_rules.xml").read_text("utf-8"))
+        databases = {
+            "app_flutter/fluenough-default.sqlite",
+            "app_flutter/fluenough-default.sqlite-wal",
+            "app_flutter/fluenough-default.sqlite-journal",
+        }
+        for rules in (full, data.find("cloud-backup"), data.find("device-transfer")):
+            included = {
+                i.get("path")
+                for i in rules.findall("include")
+                if i.get("domain") == "root"
+            }
+            self.assertEqual(included, databases)
+            self.assertEqual(len(rules.findall("include")), 3)
+            left_out = {e.get("path") for e in rules.findall("exclude")}
+            self.assertTrue(
+                {"downloaded", "ota_update", "backups", "logs"} <= left_out
+            )
+
+    def _a_manifest_that_already_says_something_about_backup_is_corrected(
+        self,
+    ) -> None:
+        self.manifest.write_text(
+            MANIFEST.replace(
+                "<application",
+                '<application android:allowBackup="false"',
+            ),
+            encoding="utf-8",
+        )
+        brand_android.apply(self.root)
+        text = self.manifest.read_text(encoding="utf-8")
+        self.assertEqual(text.count("android:allowBackup"), 1)
+        self.assertIn('android:allowBackup="true"', text)
+
     def _the_files_are_lent_through_the_apps_own_provider(self) -> None:
         brand_android.apply(self.root)
         brand_android.apply(self.root)
@@ -560,6 +609,8 @@ class ApplyTest(unittest.TestCase):
             self._a_missing_widget_template_is_an_error_and_nothing_changes,
             self._the_text_to_speech_engine_is_declared,
             self._the_internet_and_https_links_are_declared,
+            self._automatic_backup_copies_the_database_alone,
+            self._a_manifest_that_already_says_something_about_backup_is_corrected,
             self._the_files_are_lent_through_the_apps_own_provider,
             self._a_kept_update_reopens_the_installer_through_the_ota_provider,
             self._the_wallpaper_colour_is_read_on_android_12_and_later_only,
