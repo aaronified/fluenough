@@ -18,10 +18,13 @@ Request: "Also add a dictionary feature. Which will hold all words in the langua
 7. Known and Learning count a word if it appears in **any deck** of that language (core, sentence, reading, culture, any kind), not only core decks: the join to cards uses every deck's cards of the language.
 8. **No Wi-Fi-only switch.** Owner: "The downloads are puny anyway." Download, progress and stopped with Try again stay.
 9. **Reviewers and IPA** (decided default, no question): the reviewers are the same native-speaker reviewers who check the deck review queues, shown a short spot-check sample sheet per language (about 50 random entries) after each pack build; a language nobody has reviewed ships marked "not yet reviewed", as decks do. There is **no IPA threshold**: source IPA (Wiktionary's) is never trusted or copied; every IPA and reading in a pack comes from the app's own engines (`tools/transcribe.py` and the registered engines), and an entry whose engine output cannot be produced ships without IPA and is listed in the build report.
+10. **Tab label "Words" in every language** (not "Dictionary"). The 10sp label rule and the short-label fallback are dropped: "Words" fits at the normal size. The tab's icon stays a book; page titles inside the tab may still say Dictionary.
+11. **Order: Today, Decks, Words, Progress, Settings.**
+12. Owner, verbatim: "only change: the language will be the ratchet already available in the app." **Interpreted as** (the owner may correct): the Words tab uses the app's existing language bar, the detent wheel at the top of Today, Decks and Progress (`lib/ui/widgets/language_bar.dart`, `LanguageBar`), exactly as it is, with its tap menu; no new or custom language control. "Ratchet" is not a word in the repo; the wheel clicks from language to language at detents with a haptic tick, which is the closest match.
+13. **Timing:** the dictionary tool pipeline starts **after the bug-fix PRs have merged** (owner decision). Nothing in the build phases below starts before that.
 
 ### Decided by default (the owner may override)
 
-- Tab label "Dictionary", with the 10sp label rule and a short-label fallback per language; the tab goes after Progress (Today, Decks, Progress, Dictionary, Settings).
 - "Add to My words" is out of the first build.
 - Offline only: no online fallback beyond a link that opens the browser.
 - No "Common first" sort in the first build.
@@ -30,7 +33,7 @@ Request: "Also add a dictionary feature. Which will hold all words in the langua
 
 ## Design summary
 
-- **A fifth bottom tab, Dictionary** (`ShellTab.dictionary`), after Progress. The language bar is the same as on Today, Decks and Progress and switches the dictionary; each language remembers its search and pill. At 1.4x on 360 dp a cell is 72 dp and "Dictionary" is 75 px at 11sp, so with five tabs every label is 10sp (68 px); a translation needing under 0.85 of that uses its short label. Checked in Chromium in the mockup.
+- **A fifth bottom tab, Words** (`ShellTab` gains a `words` value; a book icon), between Decks and Progress: Today, Decks, Words, Progress, Settings. The language is the app's own language bar, unchanged: the wheel with its centre pill, turning at detents with a tick, and its tap menu of every language; `LanguageBarScreen` gains `words`. It switches the learning language for all tabs, and each language keeps its own search and pill on this tab. The bar says nothing about dictionaries: a language's dictionary state (not downloaded, downloading, coming soon, still growing, update ready) is on the tab's own first-run states and in Settings, Dictionaries. At 1.4x on 360 dp a cell is 72 dp and the longest label, "Progress", is 67 px, so every label fits at the normal size with at least 8 px between neighbours; checked in Chromium in the mockup. The page inside the tab is titled Dictionary.
 - **Home:** search (script, romanisation, English), pills All, In my decks, New, Learning, Known, each with a count, sort (A to Z, Your words first), jump to a letter in the language's own order, and a list with headword, reading and IPA, part of speech, a gloss, a source badge, the status pill and a quiet "In a deck" or "Not in any deck" marker.
 - **Pills reuse the app's rule, no new thresholds.** `MasteryLevel { fresh, learning, known }` in `lib/core/progress/recent_answers.dart`, read through `RecentAnswers.of(cardId)`: New is `fresh` (in a deck, never answered), Learning is `learning` (answered, not every skill known), Known is `known` (every answered skill's last review right with FSRS recall at least `kKnownRecall`, 0.85, `lib/core/progress/mastery.dart`). They are exclusive: New + Learning + Known = In my decks. A word in no deck has no pill. The entry joins to cards by language and NFC-normalised headword (`card.target` or a `target_scripts` form); the join uses every deck's cards of the language, whatever the deck kind; a word in several decks takes its best standing, and forms of one word are one word (`Unlocks.baseOf`). Computed on open from the review log; nothing new is stored.
 - **Entry** (opens over the tabs like a unit page): headword, speaker (the app's TTS), reading and IPA, part of speech, numbered senses, examples, forms table, notes (including a deck card's stem-change note), origin, related words, the learner's standing with Open the card, a sources and licence footer, and Report a problem.
@@ -99,6 +102,8 @@ Rebuilt when a newer extract is wanted, about monthly at most; each pack is vers
 
 ## Build phases
 
+Start: after the bug-fix PRs have merged (answer 13).
+
 | # | Work | Size | Owner |
 |---|---|---|---|
 | 1 | Entry format, config schema, validator | M | Sonnet |
@@ -110,7 +115,7 @@ Rebuilt when a newer extract is wanted, about monthly at most; each pack is vers
 | 7 | Bengali proof run; fix the code if needed | S to M | Haiku orchestration, Sonnet for fixes |
 | 8 | Pack reader and on-device search (pure Dart in `lib/core`) | M | Sonnet |
 | 9 | Separate downloader (on the `DeckDownloads` model), Settings Dictionaries page | M | Sonnet |
-| 10 | The tab: `ShellTab.dictionary`, five-tab bar and its label rules; home with pills, jump and info sheets; the entry page; the states | M, split in several PRs | Sonnet, simple pieces Haiku |
+| 10 | The tab: `ShellTab.words`, the fifth destination and `LanguageBarScreen.words`; home with pills, jump and info sheets; the entry page; the states | M, split in several PRs | Sonnet, simple pieces Haiku |
 | 11 | Pill counts and per-entry standing from `RecentAnswers` | S | Sonnet |
 | 12 | Sources screen line, a content report subject `entry`, wiki pages, an ADR | S | Sonnet |
 | 13 | Roll out the other first-list languages, one config each | S each | Haiku orchestration |
@@ -139,6 +144,6 @@ Editing entries, the learner's own notes, cross-language search, recordings, a C
 
 ## Open questions
 
-None blocks the build. The defaults above stand unless the owner overrides them (the tab label and order in particular).
+None blocks the build. The defaults above stand unless the owner overrides them (and the reading of "ratchet" in answer 12).
 
 See also: [Plan-Deck-Owned-Data](Plan-Deck-Owned-Data) · [Plan-Lazy-Language-Loading](Plan-Lazy-Language-Loading) · [Sources-and-Attributions](Sources-and-Attributions) · [Deck-Tools](Deck-Tools).
