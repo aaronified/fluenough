@@ -201,12 +201,6 @@ table:
       forms: { "main-m": "ਫਿਰਾਂਗਾ", "main-f": "ਫਿਰਾਂਗੀ", "tu-m": "ਫਿਰੇਂਗਾ", "tu-f": "ਫਿਰੇਂਗੀ", "oh-m": "ਫਿਰੇਗਾ", "oh-f": "ਫਿਰੇਗੀ", "asi-m": "ਫਿਰਾਂਗੇ", "asi-f": "ਫਿਰਾਂਗੀਆਂ", "tusi-m": "ਫਿਰੋਗੇ", "tusi-f": "ਫਿਰੋਗੀਆਂ", "ohpl-m": "ਫਿਰਨਗੇ", "ohpl-f": "ਫਿਰਨਗੀਆਂ" }
       readings: { "main-m": "phirāṁgā", "main-f": "phirāṁgī", "tu-m": "phireṁgā", "tu-f": "phireṁgī", "oh-m": "phiregā", "oh-f": "phiregī", "asi-m": "phirāṁge", "asi-f": "phirāṁgīāṁ", "tusi-m": "phiroge", "tusi-f": "phirogīāṁ", "ohpl-m": "phirnge", "ohpl-f": "phirngīāṁ" }
 rules:
-  - id: "pa-rule-future-first"
-    slots: ["main-m", "main-f", "asi-m", "asi-f"]
-    words: [{ word: "ਜਾਣਾ", reading: "jāṇā" }, { word: "ਜਾਵਾਂਗਾ", reading: "jāvāṁgā" }, { word: "ਜਾਵਾਂਗੀ", reading: "jāvāṁgī" }, { word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਾਂਗਾ", reading: "karāṁgā" }, { word: "ਕਰਾਂਗੀ", reading: "karāṁgī" }, { word: "ਜਾਵਾਂਗੇ", reading: "jāvāṁge" }, { word: "ਜਾਵਾਂਗੀਆਂ", reading: "jāvāṁgīāṁ" }, { word: "-ਗਾ", reading: "-gā" }, { word: "-ਗੀ", reading: "-gī" }, { word: "-ਗੇ", reading: "-ge" }, { word: "-ਗੀਆਂ", reading: "-gīāṁ" }]
-  - id: "pa-rule-future-second"
-    slots: ["tu-m", "tu-f", "tusi-m", "tusi-f"]
-    words: [{ word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰੇਂਗਾ", reading: "kareṁgā" }, { word: "ਕਰੇਂਗੀ", reading: "kareṁgī" }, { word: "ਕਰੋਗੇ", reading: "karoge" }, { word: "ਕਰੋਗੀਆਂ", reading: "karogīāṁ" }, { word: "ਜਾਣਾ", reading: "jāṇā" }, { word: "ਜਾਵੇਂਗਾ", reading: "jāveṁgā" }, { word: "ਜਾਓਗੇ", reading: "jāoge" }, { word: "ਤੂੰ", reading: "tūṁ" }, { word: "ਤੁਸੀਂ", reading: "tusīṁ" }]
-  - id: "pa-rule-future-third"
-    slots: ["oh-m", "oh-f", "ohpl-m", "ohpl-f"]
-    words: [{ word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰੇਗਾ", reading: "karegā" }, { word: "ਕਰੇਗੀ", reading: "karegī" }, { word: "ਕਰਨਗੇ", reading: "karnge" }, { word: "ਕਰਨਗੀਆਂ", reading: "karngīāṁ" }, { word: "ਜਾਣਾ", reading: "jāṇā" }, { word: "ਜਾਵੇਗਾ", reading: "jāvegā" }, { word: "ਜਾਣਗੇ", reading: "jāṇge" }, { word: "ਉਹ", reading: "uh" }]
+  - id: "pa-rule-future"
+    slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]
+    words: [{ word: "ਜਾਣਾ", reading: "jāṇā" }, { word: "ਜਾਵਾਂਗਾ", reading: "jāvāṁgā" }, { word: "ਜਾਵਾਂਗੀ", reading: "jāvāṁgī" }, { word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਾਂਗਾ", reading: "karāṁgā" }, { word: "ਕਰਾਂਗੀ", reading: "karāṁgī" }, { word: "ਕਰੇਂਗਾ", reading: "kareṁgā" }, { word: "ਕਰੋਗੇ", reading: "karoge" }, { word: "ਕਰੇਗਾ", reading: "karegā" }, { word: "ਕਰਨਗੇ", reading: "karnge" }, { word: "ਜਾਵਾਂਗੇ", reading: "jāvāṁge" }, { word: "ਜਾਵੇਂਗਾ", reading: "jāveṁgā" }, { word: "ਜਾਓਗੇ", reading: "jāoge" }, { word: "ਜਾਵੇਗਾ", reading: "jāvegā" }, { word: "ਜਾਣਗੇ", reading: "jāṇge" }, { word: "-ਗਾ", reading: "-gā" }, { word: "-ਗੀ", reading: "-gī" }, { word: "-ਗੇ", reading: "-ge" }, { word: "-ਗੀਆਂ", reading: "-gīāṁ" }]
