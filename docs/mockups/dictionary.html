@@ -279,7 +279,7 @@ body,.ph,.script{font-family:Roboto,"Noto Sans Devanagari","Noto Sans JP",system
 .navx div.on .pl{background:var(--sc);color:var(--onSc)}
 .navx.five div span.lb{overflow-wrap:anywhere;hyphens:auto;max-width:100%}
 .hl-on .chg.blk,.hl-on .chg.card,.hl-on .chg.drow{margin-bottom:12px}
-.hl-on .navx .chg{outline:2px dashed var(--E);outline-offset:1px;border-radius:12px;position:relative}
+.hl-on .navx .chg{outline:2px dashed var(--E);outline-offset:-2px;border-radius:12px;position:relative}
 .hl-on .navx .chg::after{content:none}
 .sheet .grid4{margin-top:10px}
 .who{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
@@ -287,6 +287,20 @@ body,.ph,.script{font-family:Roboto,"Noto Sans Devanagari","Noto Sans JP",system
 @media (prefers-reduced-motion:no-preference){.skel{animation:pulse 1.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.5}}}
 
 body,.ph,.script{font-family:Roboto,"Noto Sans Devanagari","Noto Sans Bengali","Noto Sans JP",system-ui,sans-serif}
+
+/* The app's language bar (lib/ui/widgets/language_bar.dart): a wheel of detents, the pill fixed at the centre, glyphs fading away each side, ends masked; a tap opens the menu of every language. */
+.lw{flex:none;display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:0;border:0;background:none;color:var(--onSv);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);margin:0 0 6px;overflow:hidden}
+.lw .g{flex:none;width:44px;display:flex;justify-content:center}
+.lw .gt{width:28px;height:28px;border-radius:8px;background:var(--sc);color:var(--onSc);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;line-height:1}
+.lw .c{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--sc);color:var(--onSc);border-radius:8px;padding:4px 11px 4px 7px;min-height:calc(32px + 12*.4px);font-size:calc(14px*var(--t));font-weight:500;margin:0 6px;white-space:nowrap}
+.lw .c .gt{background:var(--sLow);color:var(--onS)}
+.lmenu{position:absolute;z-index:4;left:20px;top:112px;min-width:236px;background:var(--sHigh);border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.28);padding:6px 0}
+.lmenu .mi{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 12px 0 8px;width:100%;border:0;background:none;text-align:left}
+.lmenu .mi .ck{width:24px;height:24px;flex:none;display:flex;align-items:center;justify-content:center}
+.lmenu .chipx{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ol);border-radius:8px;padding:4px 11px 4px 7px;min-height:calc(32px + 12*.4px);font-size:calc(14px*var(--t));font-weight:500;color:var(--onSv)}
+.lmenu .chipx.on{background:var(--sc);color:var(--onSc);border-color:transparent}
+.lmenu .chipx .gt{width:28px;height:28px;border-radius:8px;background:var(--sc);color:var(--onSc);display:flex;align-items:center;justify-content:center;font-size:14px}
+.lmenu .chipx.on .gt{background:var(--sLow);color:var(--onS)}
 </style>
 </head>
 <body>
@@ -296,9 +310,7 @@ body,.ph,.script{font-family:Roboto,"Noto Sans Devanagari","Noto Sans Bengali","
 <div class="sticky tw">
  <div class="tg">Theme <span class="seg" data-k="theme"><button data-v="light">Light</button><button data-v="dark">Dark</button></span></div>
  <div class="tg">Highlight what is new on existing screens <span class="seg" data-k="hl"><button data-v="1">On</button><button data-v="0">Off</button></span></div>
- <div class="tg">Tab label <span class="seg" data-k="lab"><button data-v="fit">Dictionary (fitted)</button><button data-v="short">Words (short)</button></span></div>
  <div class="tg">Hindustani script <span class="seg" data-k="hs"><button data-v="dev">Devanagari</button><button data-v="ur">Perso-Arabic</button></span></div>
- <div class="tg">Tab order <span class="seg" data-k="ord"><button data-v="a">After Progress</button><button data-v="b">After Decks</button></span></div>
  <div class="tg">Sort <span class="seg" data-k="sort"><button data-v="az">A to Z</button><button data-v="st">Your words first</button></span></div>
  <div class="tg">Entry shown <span class="seg" data-k="entry"><button data-v="kitab">किताब: noun, forms</button><button data-v="kal">कल: several meanings</button><button data-v="pakhi">পাখি: in no deck</button></span></div>
 </div>
@@ -329,26 +341,24 @@ Object.assign(IC,{
  refresh:"M17.65 6.35A7.958 7.958 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"
 });
 const vars=p=>Object.entries(p).map(([k,v])=>`--${k}:${v}`).join(';');
-const S={hs:'dev',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',hl:'1',lab:'fit',ord:'a',sort:'az',entry:'kitab'};
+const S={hs:'dev',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',hl:'1',sort:'az',entry:'kitab'};
 const H={hi:{f:'all',q:''},bn:{f:'m',q:''}};
 const sp=(l,t)=>`<span class="script" lang="${l}">${t}</span>`;
 const nav5=(on,five)=>{const t=[['Today','today'],['Decks','deck'],['Progress','star'],['Settings','tune']];if(five)t.splice(3,0,['Dictionary','book']);
  return `<div class="navx${five?' five':''}">${t.map(([x,i])=>`<div class="${x==on?'on':''}${x=='Dictionary'?' chg':''}"><span class="pl">${ic(i)}</span><span class="lb">${x}</span></div>`).join('')}</div>`;};
-const T5={en:{Today:'Today',Decks:'Decks',Progress:'Progress',Dictionary:'Dictionary',Settings:'Settings',short:'Words'},
- es:{Today:'Hoy',Decks:'Mazos',Progress:'Progreso',Dictionary:'Diccionario',Settings:'Ajustes',short:'Palabras'},
- hi:{Today:'आज',Decks:'डेक',Progress:'प्रगति',Dictionary:'शब्दकोश',Settings:'सेटिंग्स',short:'शब्द'}};
-// widths in px of each label at 1.4x (15.4 px), measured in Chromium; a cell is 72 dp, minus 4 dp of padding
-const W154={Dictionary:75.3,Diccionario:83.8,'शब्दकोश':46.6,Progress:66.7,Progreso:67.6,Today:44.2,Decks:45.4,Settings:60.7,Hoy:30,Mazos:50,Ajustes:55.6,'आज':20,'डेक':24,'प्रगति':27.6,'सेटिंग्स':37.8};
-const NAVI={Today:'today',Decks:'deck',Progress:'star',Dictionary:'book',Settings:'tune'};
-// The five-tab bar. The Dictionary label is shrunk to fit its cell, never below 0.85; where that is not enough, the language's short label is used.
-function navbar(on,lang,force){
- lang=lang||'en';const T=T5[lang];const ord=S.ord=='a'?['Today','Decks','Progress','Dictionary','Settings']:['Today','Decks','Dictionary','Progress','Settings'];
- return `<nav class="navx five" aria-label="Main">${ord.map(x=>{
-  let lbl=T[x],k=0.909,fit='';
-  if(x=='Dictionary'){const f=force||S.lab;k=Math.min(0.909,68/W154[lbl]);if(f=='short'||k<.85){lbl=T.short;k=0.909;fit=' data-short="1"'}else fit=` data-fit="${k.toFixed(2)}"`}
-  return `<div class="${x==on?'on':''}${x=='Dictionary'?' chg':''}"${fit}><span class="pl">${ic(NAVI[x])}</span><span class="lb" style="font-size:calc(11px*var(--t)*${k.toFixed(3)})">${lbl}</span></div>`}).join('')}</nav>`;
+const NAVI={Today:'today',Decks:'deck',Words:'book',Progress:'star',Settings:'tune'};
+// The five-tab bar: Today, Decks, Words, Progress, Settings. Every label at the usual 11sp: nothing is shrunk or shortened.
+function navbar(on){
+ return `<nav class="navx five" aria-label="Main">${['Today','Decks','Words','Progress','Settings'].map(x=>`<div class="${x==on?'on':''}${x=='Words'?' chg':''}"><span class="pl">${ic(NAVI[x])}</span><span class="lb">${x}</span></div>`).join('')}</nav>`;
 }
-const lbarx=(code,own,name)=>`<div class="lbar"><span class="pill on"><span class="script">${own}</span> ${name} ${ic('down',18)}</span></div>`;
+// The learner's languages, in the app's wheel order (the real bar loops).
+const WL=[['hi','ह','Hindustani'],['bn','ব','Bengali'],['as','অ','Assamese'],['ta','த','Tamil'],['mr','म','Marathi']];
+const lbarx=(code)=>{
+ const n=WL.length,i=Math.max(0,WL.findIndex(x=>x[0]==code)),at=k=>WL[((i+k)%n+n)%n];
+ const gl=(k,sc,op)=>`<span class="g" style="opacity:${op};transform:scale(${sc})"><span class="gt script">${at(k)[1]}</span></span>`;
+ const c=WL[i];
+ return `<button class="lw" aria-label="${c[2]}, language ${i+1} of ${n}. Tap for every language."><span style="display:flex;align-items:center">${gl(-2,.6,.35)}${gl(-1,.8,.7)}<span class="c"><span class="gt script">${c[1]}</span>${c[2]}</span>${gl(1,.8,.7)}${gl(2,.6,.35)}</span></button>`;
+};
 const LG={
  hi:{code:'hi',lang:'hi',own:'ह',name:'Hindustani',script:'Devanagari',total:'48,212',deck:'1,306',n:'996',l:'214',m:'96',size:'31 MB',
   ph:'Word, reading or meaning',first:'अ आ इ…'},
@@ -425,20 +435,20 @@ function pillsHtml(lang,live){
 }
 function homeFrame(lang,cap,opt){
  opt=opt||{};const L=LG[lang],h=H[lang];
- const bar=abar('Dictionary',false,`<button class="ib" aria-label="What the labels mean" data-act="meanings">${ic('info')}</button>`)+lbarx(L.code,L.own,L.name);
+ const bar=abar('Dictionary',false,`<button class="ib" aria-label="What the labels mean" data-act="meanings">${ic('info')}</button>`)+lbarx(L.code);
  const body=`<div style="padding:0 0 4px" class="t-sm">${L.total} words · works offline${opt.upd?` · <span class="tag pro">Update ready</span>`:''}</div>${opt.banner||''}
  <div class="sbox" style="margin:4px 0 6px"><span style="color:var(--onSv)">${ic('search')}</span><input type="search"${opt.live?` data-q="${lang}"`:''} value="${h.q.replace(/"/g,'&quot;')}" placeholder="${L.ph}" aria-label="Search the ${L.name} dictionary" lang="${L.lang}" autocomplete="off"></div>
  <div${opt.live?` data-pills="${lang}"`:''}>${pillsHtml(lang,opt.live)}</div>
  <div class="meta"><button class="tb" aria-label="Sort: ${SORTN[S.sort]}">${ic('sort')}Sort: ${SORTN[S.sort]}</button><button class="tb" aria-label="Jump to a letter" data-act="jump"><span class="script" lang="${L.lang}">${L.first}</span> Jump</button></div>
  <div${opt.live?` data-list="${lang}"`:''}>${listHtml(lang)}</div>`;
- return ph(cap,bar,body,navbar('Dictionary'),opt.over);
+ return ph(cap,bar,body,navbar('Words'),opt.over);
 }
 // any other screen of the tab: the app bar, the language bar, the bar of tabs
-const tf=(cap,code,own,name,body,acts,over)=>ph(cap,abar('Dictionary',false,acts||'')+lbarx(code,own,name),body,navbar('Dictionary'),over);
-function pickerSheet(){
- const rows=[['ह','Hindustani','Dictionary on this phone · 48,212 words',true],['অ','Bengali','Update ready · 1.8 MB',false],['অ','Assamese','4,860 words, still growing',false],['த','Tamil','Dictionary coming soon',false],['म','Marathi','Not on this phone · about 9 MB',false]];
- const over=`<div class="scrim"></div><div class="sheet"><div class="grab"></div><div class="scroll"><h3>Language</h3><p class="t-sm">The same languages as Today, Decks and Progress. The dictionary follows the language you pick, and each one remembers its search and pills.</p>${rows.map(r=>`<button class="opt-row" role="radio" aria-checked="${r[3]}"><span class="box rd">${ic('check')}</span><span class="tx"><span class="script">${r[0]}</span> ${r[1]}<small>${r[2]}</small></span></button>`).join('')}</div></div>`;
- return homeFrame('hi','1c · The language bar on this tab: it switches language, and says what each dictionary is',{over});
+const tf=(cap,code,own,name,body,acts,over)=>ph(cap,abar('Dictionary',false,acts||'')+lbarx(code),body,navbar('Words'),over);
+function menuFrame(){
+ const row=(k)=>{const x=WL[k];return `<button class="mi" role="menuitemradio" aria-checked="${k==0}"><span class="ck">${k==0?ic('check'):''}</span><span class="chipx${k==0?' on':''}"><span class="gt script">${x[1]}</span>${x[2]}</span></button>`};
+ const over=`<div class="scrim" style="background:transparent"></div><div class="lmenu" role="menu">${WL.map((_,k)=>row(k)).join('')}</div>`;
+ return homeFrame('hi','1c · A tap on the language bar opens the app\'s own menu of every language',{over});
 }
 
 function jumpSheet(lang){
@@ -518,12 +528,12 @@ function decksFrame(style,cap,five){
   ?`<div class="formrow"><div class="sbox"><span style="color:var(--onSv)">${ic('search')}</span><span class="q" style="color:var(--onSv)">Search courses</span></div><button class="tonalib chg" aria-label="Dictionary">${ic('book')}</button></div>`
   :`<div class="sbox" style="margin:0 0 10px"><span style="color:var(--onSv)">${ic('search')}</span><span class="q" style="color:var(--onSv)">Search courses</span></div>`;
  const body=`${sb}${entry}<p class="t-lab">Where I am</p><button class="rrow" style="border-top:0"><span class="ico">${ic('flag')}</span><div class="tx"><span class="nm">Unit 12: Home and things</span><span class="sub">4 of 6 lessons</span><div class="bar"><i style="width:66%"></i></div></div>${ic('chev')}</button><button class="rrow"><span class="ico">${ic('flag')}</span><div class="tx"><span class="nm">Unit 13: Time words</span><span class="sub">Not started</span></div>${ic('chev')}</button>`;
- return `<div class="ph mini"><div class="appbar"><span style="width:8px"></span><span class="ttl">Decks</span></div>${lbarx('hi','ह','Hindustani')}<div class="scroll">${body}</div>${five?navbar('Decks'):nav5('Decks',false)}</div>`;
+ return `<div class="ph mini"><div class="appbar"><span style="width:8px"></span><span class="ttl">Decks</span></div>${lbarx('hi')}<div class="scroll">${body}</div>${five?navbar('Decks'):nav5('Decks',false)}</div>`;
 }
 function progressFrame(cap){
  const body=`<div class="card" style="flex-direction:column;align-items:stretch"><p class="t-h">Your star</p><div style="height:70px;border-radius:12px;background:repeating-linear-gradient(45deg,var(--sHigh) 0 8px,var(--sLow) 8px 16px);box-shadow:inset 0 0 0 1px var(--ol);display:flex;align-items:center;justify-content:center" class="t-sm">six skills, as built</div></div>
  <button class="card chg"><span class="ic">${ic('book')}</span><span class="tx"><span class="t-h" style="display:block">Your words</span><span class="t-sm">214 learning · 96 known · open the dictionary</span></span>${ic('chev')}</button>`;
- return `<div class="ph mini"><div class="appbar"><span style="width:8px"></span><span class="ttl">Progress</span></div>${lbarx('hi','ह','Hindustani')}<div class="scroll">${body}</div>${nav5('Progress',false)}</div>`;
+ return `<div class="ph mini"><div class="appbar"><span style="width:8px"></span><span class="ttl">Progress</span></div>${lbarx('hi')}<div class="scroll">${body}</div>${nav5('Progress',false)}</div>`;
 }
 // ---------- States ----------
 function firstRun(cap,k){
@@ -597,14 +607,11 @@ function build(){
  const sec=(id,h,intro,frames,note)=>`<section class="opt" id="${id}"><h2>${h}</h2>${intro?`<p class="hint2">${intro}</p>`:''}${fc(frames)}${note||''}</section>`;
  const pf=(who,cap,inner,note)=>`<div class="fcol"><div class="who">${who}</div><div class="fcap">${cap}</div>${inner}<p class="fnote">${note}</p></div>`;
  const REC=`<span class="rec">${ic('check',16)} Owner's choice</span>`,REJ='<span class="alt">Considered, not chosen</span>';
- const strip=(lang,force,cap)=>`<div style="margin:0 0 8px"><div class="fcap">${cap}</div><div class="ph" style="height:auto;--t:1.4">${navbar('Dictionary',lang,force)}</div></div>`;
  const place=[
-  pf(REC,'1a · A fifth tab, after Progress, before Settings',decksFrame('x','',true),'Today, Decks and Progress keep their places; only Settings moves from fourth to fifth. The book icon and the word say what it is.'),
-  pf(REC,'1b · The tab, first look (Hindustani)',homeFrame('hi',''),'The language bar works as on Today, Decks and Progress. A pushed entry or sheet covers the bar, as unit pages do.'),
-  pickerSheet().replace(/^<div class="fcol">/,'<div class="fcol"><div class="who">'+REC+'</div>').replace('<div class="fcap">','<div class="fcap">'),
-  `<div class="fcol"><div class="who">${REC}</div><div class="fcap">1d · Five tabs at 1.4x on 360 dp: no overlap</div>${strip('en','fit','English: Dictionary, shrunk to fit')}${strip('en','short','English, the short label, if the owner prefers')}${strip('es','fit','Spanish: Diccionario does not fit, so the short label is used')}${strip('hi','fit','Hindi: शब्दकोश fits as it is')}<p class="fnote">A cell is 72 dp. At 1.4x "Dictionary" is 75 px wide and would touch "Progress", so with five tabs every label is set at 10sp (0.91 of the usual 11sp); "Dictionary" is then 68 px in a 72 px cell, with a gap to "Progress". A translation that would need less than 0.85 uses its short label (Palabras, Wörter). Cells stay 72 dp wide to tap, and no label is cut or wraps.</p></div>`,
-  pf(REJ,'1e · A row under search on Decks',decksFrame('a','',false),'Rejected: it would sit two taps from Today and share Decks\' download flow.'),
-  pf(REJ,'1f · A card on Progress',progressFrame(''),'Rejected: Progress is about the learner, the dictionary about the language.')];
+  pf(REC,'1a · A fifth tab, Words, between Decks and Progress',decksFrame('x','',true),'Today and Decks keep their places; Progress and Settings each move one place right. The book icon and the word say what it is; the page inside is titled Dictionary.'),
+  pf(REC,'1b · The Words tab, first look (Hindustani)',homeFrame('hi',''),'The language bar is the app\'s own wheel, as on Today, Decks and Progress: the same control, the same language for every tab. A pushed entry or sheet covers the bar, as unit pages do.'),
+  pf(REC,'1c · The language menu (the app\'s own)',menuFrame().replace(/^<div class="fcol"><div class="fcap">[^<]*<\/div>/,'').replace(/<\/div>$/,''),'Turn the wheel or tap it for this menu, exactly as on the other tabs. It says nothing about dictionaries: each language\'s dictionary state is on the tab\'s own first run and in Settings, Dictionaries.'),
+  `<div class="fcol"><div class="who">${REC}</div><div class="fcap">1d · Five tabs at 1.4x on 360 dp: no overlap</div><div class="ph" style="height:auto;--t:1.4">${navbar('Words')}</div><div class="ph" style="height:auto;--t:1.4;margin-top:8px">${navbar('Decks')}</div><p class="fnote">A cell is 72 dp. At 1.4x the longest label, "Progress", is 67 px, so the labels stay at the usual size, "Words" is 48 px, and the gap between neighbouring labels is at least 8 px. Nothing is shrunk, shortened, cut or wrapped; cells and icon pills stay 48 px or more to tap. The label is "Words" in every language.</p></div>`];
  const homes=[
   homeFrame('hi','2a · Home, Hindustani (the pills and the search work)',{live:true}),
   homeFrame('bn','2b · Home, Bengali (Known pill on)',{live:true}),
@@ -621,13 +628,13 @@ function build(){
  const d=D[S.entry];
  const five=[pair(t=>homeFrame('hi',`6 · Home, ${t}`)),pair(t=>ph(`6 · Entry top, ${t}`,abar(d.h,true,`<button class="ib" aria-label="Share">${ic('out')}</button>`),detailTop(d))),worstFrame('6 · Worst case at 1.4x: long glosses and a long headword wrap, nothing is cut')];
  root.innerHTML=
- sec('s1','1 · Where it sits: its own tab','Owner decision: a separate Dictionary tab and a separate download. The tab goes after Progress; the label and the way the bar fits five tabs at 1.4x are proposals (frame 1d). The two earlier placements are kept small, as rejected. Frames 1a and 1b highlight what is new on existing screens.',place)+
- sec('s2','2 · The Dictionary tab','Counts are for the whole dictionary, the list is a sample. Try the search box and the pills. Sort, tab label and tab order are tweaks above.',homes)+
+ sec('s1','1 · Where it sits: the Words tab','Owner decisions: a separate tab, labelled Words in every language, between Decks and Progress, with its own download; and the app\'s existing language bar, unchanged. Frames 1a and 1b highlight what is new on existing screens.',place)+
+ sec('s2','2 · The Words tab: the dictionary','Counts are for the whole dictionary, the list is a sample. Try the search box and the pills. Sort and the Hindustani script are tweaks above.',homes)+
  sec('s3','3 · An entry','Opens over the tabs, like a unit page; back returns to the list. The Entry tweak swaps a noun with a forms table, a word with several meanings and a word that is in none of your decks.',[detailFrames()])+
  sec('s4','4 · First run, download and the states of a language\'s dictionary','Its own download, not part of the Decks download flow. Nothing here goes online except a link that opens the browser.',states)+
  sec('s5','5 · Settings: Dictionaries','A list of every language\'s dictionary with its size, version, update and delete, and a check for updates. Downloads are small, so there is no Wi-Fi-only switch.',sets)+
  sec('s6','6 · Light and dark, and 1.4x','Every frame is drawn at the app\'s 1.4x text. The pair shows both themes at once, whatever the Theme tweak says.',five)+
- `<section class="qs"><b>Owner decisions applied</b> (2026-12-02 and 03): the pills are New, Learning and Known, the app's own words, counting a word that is in any deck of the language; Hindustani is one pack found in either script; first languages are the first list, by code (Spanish pilot, Bengali proof); sources are Wiktionary, Wikidata and Tatoeba, packs CC BY-SA 4.0; a form is a row in its base word and redirects to it; no Wi-Fi-only switch. <b>Decided by default, the owner may override:</b> the tab label "Dictionary" with the 10sp rule and short-label fallback, after Progress; no Add to My words in the first build; offline only apart from the browser link; no Common first sort; no storage cap, sizes shown and delete offered; reviewers are the deck reviewers, shown about 50 random entries per pack, and a language nobody has reviewed ships marked not yet reviewed; every IPA and reading comes from the app's own engines, none is copied from a source, and an entry whose engine gives nothing ships without one and is listed in the build report.<br><b>Still open:</b> nothing blocks the build; the defaults stand unless overridden.</section>`;
+ `<section class="qs"><b>Owner decisions applied</b> (2026-12-02 and 03): the tab is Words (a book icon, in every language), between Decks and Progress; the language is the app's own language bar; the pills are New, Learning and Known, counting a word in any deck of the language; Hindustani is one pack found in either script; first languages are the first list, by code (Spanish pilot, Bengali proof); sources are Wiktionary, Wikidata and Tatoeba, packs CC BY-SA 4.0; a form is a row in its base word and redirects to it; no Wi-Fi-only switch; the tool pipeline starts after the bug-fix PRs have merged. <b>Decided by default, the owner may override:</b> no Add to My words in the first build; offline only apart from the browser link; no Common first sort; no storage cap, sizes shown and delete offered; reviewers are the deck reviewers, shown about 50 random entries per pack, an unreviewed language ships marked not yet reviewed; every IPA and reading comes from the app's own engines, none is copied from a source.<br><b>Interpretation to confirm:</b> "the language will be the ratchet already available in the app" is read as the existing language bar, the detent wheel at the top of Today, Decks and Progress (its tap menu included). <b>Still open:</b> nothing blocks the build.</section>`;
  sync(S);
 }
 // the controls that do not rebuild the page

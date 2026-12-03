@@ -9,31 +9,33 @@ Owner decisions (2026-12-02):
 - Inflected forms: rows in the base word only, with redirects: a form is searchable and lands on the base word; no separate entries.
 - Pills: "Use the app's word: Known". The pills are **New, Learning and Known**.
 
-**Decided by default (the owner may override):** the tab label "Dictionary" with the 10sp rule and a short-label fallback, after Progress; "Add to My words" is out of the first build; offline only apart from the browser link; no "Common first" sort in the first build; no storage cap, with the size shown per dictionary and Delete offered; quality gates are the validator plus a spot-check report for a native reviewer, as deck reviews have.
+More owner decisions (2026-12-03):
+- **Tab label "Words" in every language** (not "Dictionary"); the 10sp rule and the short-label fallback are dropped. The tab's icon stays a book; the page inside may say Dictionary.
+- **Order: Today, Decks, Words, Progress, Settings.**
+- "Only change: the language will be the ratchet already available in the app." **Interpreted as:** the Words tab uses the app's existing language bar, the detent wheel at the top of Today, Decks and Progress (`lib/ui/widgets/language_bar.dart`, `LanguageBar`), exactly as it is, with its tap menu; no new or custom language control. "Ratchet" is not a word in the repo; the wheel clicks from language to language at detents with a haptic tick, which is the closest match. **The owner may correct this reading.**
+- The dictionary tool pipeline starts **after the bug-fix PRs have merged.**
+
+**Decided by default (the owner may override):** "Add to My words" is out of the first build; offline only apart from the browser link; no "Common first" sort in the first build; no storage cap, with the size shown per dictionary and Delete offered; quality gates are the validator plus a spot-check report for a native reviewer, as deck reviews have.
 
 The full plan is `wiki/Plan-Dictionary.md`. Nothing is built. Example words, counts and sizes are illustrative, not read from a pack; the data tool measures the real ones.
 
-Controls: theme, highlight (what is new on existing screens; the Dictionary screens are all new), tab label, tab order, sort, and which entry is shown. The pills and the search box on the two live home frames work.
+Controls: theme, highlight (what is new on existing screens; the Dictionary screens are all new), sort, the Hindustani script and which entry is shown. The pills and the search box on the two live home frames work.
 
-## 1. Where it sits: its own tab
+## 1. Where it sits: the Words tab
 
-A fifth bottom tab, **Dictionary**, with a book icon (`ShellTab` gains `dictionary`; `NavigationBar` gets a fifth destination).
+A fifth bottom tab, **Words**, with a book icon (`ShellTab` gains a `words` value; `NavigationBar` gets a fifth destination). The label is "Words" in every language; the page inside is titled Dictionary.
 
-**Order: Today, Decks, Progress, Dictionary, Settings.** Why: Today, Decks and Progress are the learner's loop and keep their places and muscle memory; only Settings moves from fourth to fifth, and Settings stays last as the app's convention. Dictionary is a reference tool, so it sits after the loop and before the settings. The alternative (after Decks, tweak "After Decks") puts it next to the content it explains but moves Progress and Settings; not recommended.
+**Order: Today, Decks, Words, Progress, Settings.** Today and Decks keep their places; Progress and Settings each move one place right. Words sits next to Decks because it explains the words the decks teach; Progress and Settings stay last.
 
-**Language bar:** the tab shows the same language bar as Today, Decks and Progress, tied to the same current language. Switching language there switches the dictionary and the sheet says what each language's dictionary is: on this phone, update ready, still growing, coming soon, or not on this phone. Each language remembers its own search text and pill. Only languages the learner learns are listed (cross-language search is out of scope).
+**The language is the app's own language bar, unchanged.** The Words tab shows the existing language bar (`LanguageBar` in `lib/ui/widgets/language_bar.dart`): a wheel of the languages the learner learns, the current language in a pill fixed at the centre with its glyph and name, the neighbours' glyphs fading away on each side, the ends masked. Turning it moves a detent at a time with a tick; a tap opens the app's menu of every language with its chip and a check on the current one (frame 1c). It switches the learning language for all tabs: choosing Bengali on Words also makes Today, Decks and Progress Bengali, and each language keeps its own search and pill on this tab. `LanguageBarScreen` (today, decks, progress) gains `words`. The bar says nothing about dictionaries: what each language's dictionary is (not downloaded, downloading, coming soon, still growing, update ready) is shown on the tab's own first-run states and in Settings, Dictionaries.
 
-**The bar at 1.4x on 360 dp (frame 1d).** A cell is 72 dp. Measured in Chromium at 1.4x, "Dictionary" is 75 px wide at the usual 11sp label, so it overflows its cell and touches "Progress". Proposed fix, three rules:
-1. With five tabs, every label is set at 10sp (0.91 of the usual): "Dictionary" is then 68 px in a 72 px cell, "Progress" 61 px, with a visible gap, and nothing wraps or clips.
-2. A translation whose label would need less than 0.85 of the size (Spanish "Diccionario" needs 0.81; German "Wörterbuch" about 0.78) uses a short label supplied with the translation (Palabras, Wörter). English could use the short label "Words" as well (tweak); the long label is kept because "Words" is also the name of the cards tab in search.
-3. Cells stay 72 dp wide, the icon and its pill 48 dp, so every target is at least 48 px. The app is English only today (#46), so rule 2 is future-proofing; Hindi (शब्दकोश) fits without shrinking.
-Checked in Chromium, light and dark, in English, Spanish, Hindi and the short English label: no label outside its cell, none clipped or wrapped, no overlap, no horizontal scroll.
+**The bar at 1.4x on 360 dp (frame 1d).** A cell is 72 dp. At 1.4x and the usual label size, "Progress" is 67 px, "Settings" 61 px, "Decks" 45 px and "Words" 48 px, so every label fits its cell with at least 8 px between neighbours: nothing is shrunk, shortened, cut or wrapped, and no rule or fallback is needed. Cells and icon pills stay 48 px or more to tap. Checked in Chromium, light and dark: no label outside its cell, none clipped or wrapped, no overlap, and no horizontal scroll (measured gap between neighbouring labels at least 11 px).
 
-Considered and not chosen (kept as small frames): a row under search on Decks (two taps from Today, and it would have shared Decks' download flow) and a card on Progress (Progress is about the learner, the dictionary about the language). Optional follow-up, not in the first build: a Dictionary kind in the Decks search results tabs.
+Considered and not chosen: a row under search on Decks, a card on Progress, and the earlier label "Dictionary" (75 px at 1.4x, it touched "Progress"). Optional follow-up, not in the first build: a Dictionary kind in the Decks search results tabs.
 
 ## 2. Screens
 
-1. Placement: the bar on Decks, the tab's first look, the language sheet, the bar in three languages, the two rejected placements.
+1. Placement: the bar on Decks, the tab's first look, the app's own language menu, and the five-tab bar at 1.4x.
 2. Home: search (script, romanisation, English), five filter pills with counts, sort, jump to a letter in the language's own order (a 4-column grid of 48 px cells), a list with headword, reading and IPA, part of speech, a one-line gloss, a source badge, the status pill and a quiet "In a deck" or "Not in any deck" marker. The info button explains the pills.
 3. Entry (opens over the tabs, like a unit page): headword, speaker (the app's TTS), reading and IPA with the info dot, part of speech, numbered meanings, examples (your decks first, then open sources), forms table, notes (including the deck card's stem-change note), origin, related words, the learner's standing with Open the card (a word in no deck has no label and no action in the first build), a sources and licence footer and Report a problem.
 4. The tab's own states: first run (download with size, offline note, licence), downloading, stopped with Try again, opening, no dictionary for this language yet (Ask for it opens the mail app, as content reports do; nothing is sent from the app), a small dictionary offered, partial and "still growing", a newer pack (an "Update ready" pill and a banner, the old pack keeps working), no results with a browser-only Wiktionary link, an inflected form pointing to its base word.
@@ -100,7 +102,7 @@ The owner's model: like decks, dictionaries are generated by agents, but with mu
 4. `dictionaries/` on `decks-live`: index generator and workflow, then the first language by orchestration (S each, Haiku orchestration).
 5. Pack reader and on-device search, pure Dart in `lib/core` (M, Sonnet).
 6. Separate downloader and the Settings Dictionaries page (M).
-7. The tab: `ShellTab.dictionary`, the five-tab bar and its label rules (S), then home with pills and the jump and info sheets (M), the entry page (M), the states (S).
+7. The tab: `ShellTab.words` and the fifth destination (S), then home with pills and the jump and info sheets (M), the entry page (M), the states (S).
 8. Pill counts and per-entry standing from `RecentAnswers` (S).
 9. Sources screen line, content report subject, wiki page and ADR (S).
 
@@ -124,13 +126,13 @@ The "Update ready" pill (amber on its text colour) and the Delete text in the er
 No cue is colour alone: every status is a word (New, Learning, Known, Partial, Update ready, In a deck, Not in any deck), the selected pill also has a tick, and the tab bar's selected tab has a pill and a bold label.
 
 - **Text size:** every frame is drawn at 1.4x, the app's cap. Chromium at 360 dp, light and dark, found no horizontal overflow in any of the 38 phones and no page scroll. Long glosses and headwords wrap (worst-case frame); the pill row wraps to rows instead of scrolling.
-- **Bar:** see section 1: five 72 dp cells, labels at 10sp inside them, no overlap in English, Spanish, Hindi or the short label.
+- **Bar:** see section 1: five 72 dp cells, labels at the usual size, no overlap, no shrinking or short label.
 - **Touch targets:** every control is at least 48 px. Pills are 32 px tall with a 48 px hit area (the Material chip pattern), 12 px apart; the jump grid cells, sort and jump buttons, settings rows, switch rows, speaker, info and link rows are 48 px or more; related-word chips are 40 px with a hit area to 48.
 - **Semantics:** native `input type=search`, `nav`, buttons, `table` with `th scope` for forms, `ol` for meanings, `role=progressbar` for the download, a `status` line while opening; script text carries `lang`. Skeleton rows pause under `prefers-reduced-motion`.
 - Checked in Chromium (Playwright), light and dark, and every section's screenshot was looked at; no screenshots are committed.
 
 ## 7. Open questions for the owner
 
-Answered: placement (a separate tab), the separate download, the generation model, the first languages (by code, Spanish pilot, Bengali proof), the sources, inflected forms (rows with redirects), the pill names, Hindustani as one pack for both scripts, any deck counting for the pills, and no Wi-Fi-only switch. Defaults decided by the orchestrator are at the top (the tab label and order, no Add to My words, offline only, no Common first, no storage cap, reviewers and IPA as stated in section 4).
+Answered: placement (a separate tab), the separate download, the generation model, the first languages (by code, Spanish pilot, Bengali proof), the sources, inflected forms (rows with redirects), the pill names, Hindustani as one pack for both scripts, any deck counting for the pills, and no Wi-Fi-only switch. Owner decisions of 2026-12-03 (tab "Words", order, the existing language bar, the pipeline after the bug-fix PRs) are at the top. Defaults decided by the orchestrator are also at the top (no Add to My words, offline only, no Common first, no storage cap, reviewers and IPA as stated in section 4).
 
-There is no open question that blocks the build.
+There is no open question that blocks the build. One reading to confirm: "ratchet" taken as the app's existing language bar (wheel with detents).
