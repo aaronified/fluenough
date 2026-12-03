@@ -154,7 +154,8 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Ukrainian on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Ukrainian on the theme food" } }
-  - planned: { id: "uk-groceries", theme: "groceries", words: 17 }
+  - decks: ["uk-groceries", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Ukrainian on the theme groceries" } }
     reading_passages:
