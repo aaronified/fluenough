@@ -1,0 +1,97 @@
+schema: 1
+kind: "phonetics"
+id: "nl-phonetics"
+language: "nl"
+variety: "Standard Netherlands Dutch (Northern Standard Dutch), as the course's broad ipa writes it (tools/transcribe.py dutch_ipa(): stress marked, ɛi œy ɑu for the diphthongs, ɦ ɣ ʋ, plain r, ɛ ɪ ɔ ɑ ʏ for the short vowels), not Belgian or regional Dutch"
+description: "Rules that turn a card's broad ipa into its narrow [ ] form, in order. Written for tools/derive_phonetic.py, never read by the app. Each rule applies the regular expression to the whole ipa string and replaces every match; the next rule works on the result. Only attested Netherlands standard allophony (Northern Standard Dutch) is here: the long mid vowels e: ø: o: as the closing diphthongs [eɪ øʏ oʊ], and before r as the raised long vowels [ɪː ʏː ʊː]; the glides of the diphthongs ɛi œy ɑu written ɪ ʏ ʊ; i y u long before r (with the source's exception when another consonant than t or s follows the r); the dark (pharyngealised) l [lˤ] before a consonant, before a pause and after ɔ ɑ; word-internal n before p b as m and before f v as ɱ; the initial v z ɣ of a word devoiced after a word-final voiceless obstruent; and k voiced before b d. Already in the broad ipa, so not repeated: final devoicing, ŋ before k and g, ɦ ɣ ʋ, ʃ for sj, and the within-word devoicing of an initial g or z after a voiceless consonant. Left out, on purpose, because a read source gives no single standard form or the realisation is optional or regional: the unaspirated stops (nothing to write, the broad ipa has the plain stops); the dental place of t d n s z l (Wikipedia: alveolar consonants are laminal and may be denti-alveolar in Belgium; a laminal diacritic on every one would only clutter the cards); the realisation of r (a trill, tap, uvular or velar bunched approximant by speaker and region, and the broad ipa's plain r is kept); the schwa-like off-glide and centralising diacritics of ɛ ɔ ɑ before r; the lowering of ɛ to æ before n and dark l (the source says 'typically', in the Netherlands standard the textbook ɛ is kept: for a phonetician); the merger of ɣ with x, the harde g (it varies by region and the quality is x̠ or χ); the devoicing of v and z in all positions (variable, and low-prestige for z); the schwa varieties (word-final ə as ø̜ is a remark without examples; an epenthetic ə after l r, as melk [ˈmɛlək], is optional; the loss of the n of -en is regional); the glottal stop (optional, and the course has no hiatus of aː or ə with a vowel yet); the voiceless vowel that ends a word-final i y u (drie, toe: no scope beyond pausal examples); the tj of -tje (Wikipedia gives an affricate [t͡ɕ] in onsets and a stop or fricative between vowels, no single form); the mid-centralisation of e: o: before dark l (no symbol given); nasal assimilation across words (allegro only); voicing of p and t before a voiced stop (only k has examples); the ɔ ɑ vowels' regional heights and Polder Dutch's lowered diphthongs [aɪ aʏ aʊ] and [ɛɪ œʏ ɔʊ] for e: ø: o: (young Randstad speech, not chosen); the short [e ø o a] that Wikipedia gives to the tense vowels when unstressed (the broad ipa marks no secondary stress in compounds and separable verbs, so an unstressed syllable cannot be told from the stressed second part of briefkaart or ophalen, and Wiktionary itself writes length in opa and auto; the closing-glide rules for that reason only read syllables with a stress mark and one-syllable words). Sources are Wikipedia 'Dutch phonology' and en.wiktionary Appendix:Dutch pronunciation (which has only a broad chart and gives no narrow rules), both read 2026-12-03. Wiktionary's Dutch entries have no usable narrow variety, so no form is imported and every card is derived by these rules (tools/phonetic_languages.yaml). The rules ship unreviewed: not verified by a Dutch phonetician."
+rules:
+  # Before r in the same word the long mid vowel eː loses its closing glide and is raised, as a long lax vowel (weer). Written before the closing-glide rules so those do not see it. A stress mark between the vowel and r (a compound boundary such as zee-reis) keeps the vowel out of this rule. The vowel is read only where its syllable is known to be stressed: the syllable that carries a stress mark, or the only syllable of a word with no mark. A vowel in an unmarked syllable (an unstressed syllable, or the second part of a compound or a separable verb, which the broad ipa does not mark) is left as it is. 
+  - id: "nl-mid-before-r-e"
+    pattern: "(?:([ˈˌ][^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)eː(?=r)|(?<![^ ])([^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)eː(?=r)(?=[^aeiouyɛɪɔʊøœʏɑə ˈˌ]*(?: |$)))"
+    replace: "\\1\\2ɪː"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Mid vowels, read 2026-12-03 (CC BY-SA 4.0): \"In Northern Standard Dutch and in the Randstad, /eː, øː, oː/ lose their closing glides and are raised and slightly centralised to [ɪː, ʏː, ʊː] (often with a schwa-like off-glide [ɪə, ʏə, ʊə]) before /r/ in the same word.\" and \"An exception to the centralising rule are syllable-final /eː, øː, oː/ in compounds such as zeereis [ˈzeɪˌrɛis]\". The optional schwa off-glide and the centralisation diacritics are not written."
+  # Before r in the same word the long mid vowel øː loses its closing glide and is raised, as a long lax vowel (deur). Written before the closing-glide rules so those do not see it. A stress mark between the vowel and r (a compound boundary such as zee-reis) keeps the vowel out of this rule. The vowel is read only where its syllable is known to be stressed: the syllable that carries a stress mark, or the only syllable of a word with no mark. A vowel in an unmarked syllable (an unstressed syllable, or the second part of a compound or a separable verb, which the broad ipa does not mark) is left as it is. 
+  - id: "nl-mid-before-r-\u00f8"
+    pattern: "(?:([ˈˌ][^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)øː(?=r)|(?<![^ ])([^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)øː(?=r)(?=[^aeiouyɛɪɔʊøœʏɑə ˈˌ]*(?: |$)))"
+    replace: "\\1\\2ʏː"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Mid vowels, read 2026-12-03 (CC BY-SA 4.0): \"In Northern Standard Dutch and in the Randstad, /eː, øː, oː/ lose their closing glides and are raised and slightly centralised to [ɪː, ʏː, ʊː] (often with a schwa-like off-glide [ɪə, ʏə, ʊə]) before /r/ in the same word.\" and \"An exception to the centralising rule are syllable-final /eː, øː, oː/ in compounds such as zeereis [ˈzeɪˌrɛis]\". The optional schwa off-glide and the centralisation diacritics are not written."
+  # Before r in the same word the long mid vowel oː loses its closing glide and is raised, as a long lax vowel (voor). Written before the closing-glide rules so those do not see it. A stress mark between the vowel and r (a compound boundary such as zee-reis) keeps the vowel out of this rule. The vowel is read only where its syllable is known to be stressed: the syllable that carries a stress mark, or the only syllable of a word with no mark. A vowel in an unmarked syllable (an unstressed syllable, or the second part of a compound or a separable verb, which the broad ipa does not mark) is left as it is. 
+  - id: "nl-mid-before-r-o"
+    pattern: "(?:([ˈˌ][^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)oː(?=r)|(?<![^ ])([^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)oː(?=r)(?=[^aeiouyɛɪɔʊøœʏɑə ˈˌ]*(?: |$)))"
+    replace: "\\1\\2ʊː"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Mid vowels, read 2026-12-03 (CC BY-SA 4.0): \"In Northern Standard Dutch and in the Randstad, /eː, øː, oː/ lose their closing glides and are raised and slightly centralised to [ɪː, ʏː, ʊː] (often with a schwa-like off-glide [ɪə, ʏə, ʊə]) before /r/ in the same word.\" and \"An exception to the centralising rule are syllable-final /eː, øː, oː/ in compounds such as zeereis [ˈzeɪˌrɛis]\". The optional schwa off-glide and the centralisation diacritics are not written."
+  # The long mid vowel eː is a closing diphthong in the Netherlands standard (Northern Standard Dutch), except before r (the rules above) and next to another vowel (a long diphthong or hiatus such as eːu, oːi, ˌmyˈzeːʏm), which are skipped. The vowel is read only where its syllable is known to be stressed: the syllable that carries a stress mark, or the only syllable of a word with no mark. A vowel in an unmarked syllable (an unstressed syllable, or the second part of a compound or a separable verb, which the broad ipa does not mark) is left as it is. 
+  - id: "nl-mid-glide-e"
+    pattern: "(?:([ˈˌ][^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)eː(?![aeiouyɛɪɔʊøœʏɑə])|(?<![^ ])([^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)eː(?![aeiouyɛɪɔʊøœʏɑə])(?=[^aeiouyɛɪɔʊøœʏɑə ˈˌ]*(?: |$)))"
+    replace: "\\1\\2eɪ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Mid vowels, read 2026-12-03 (CC BY-SA 4.0): \"In Northern Standard Dutch, narrow closing diphthongs [eɪ, øʏ, oʊ] are used.\" The wider Randstad / younger-speaker types [ɛɪ, œʏ, ɔʊ] are also described and are not chosen here; the Belgian standard has plain monophthongs. The starting point of [oʊ] is centralised back, and the mid-centralisation before dark l has no symbol in the source; neither is written."
+  # The long mid vowel øː is a closing diphthong in the Netherlands standard (Northern Standard Dutch), except before r (the rules above) and next to another vowel (a long diphthong or hiatus such as eːu, oːi, ˌmyˈzeːʏm), which are skipped. The vowel is read only where its syllable is known to be stressed: the syllable that carries a stress mark, or the only syllable of a word with no mark. A vowel in an unmarked syllable (an unstressed syllable, or the second part of a compound or a separable verb, which the broad ipa does not mark) is left as it is. 
+  - id: "nl-mid-glide-\u00f8"
+    pattern: "(?:([ˈˌ][^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)øː(?![aeiouyɛɪɔʊøœʏɑə])|(?<![^ ])([^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)øː(?![aeiouyɛɪɔʊøœʏɑə])(?=[^aeiouyɛɪɔʊøœʏɑə ˈˌ]*(?: |$)))"
+    replace: "\\1\\2øʏ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Mid vowels, read 2026-12-03 (CC BY-SA 4.0): \"In Northern Standard Dutch, narrow closing diphthongs [eɪ, øʏ, oʊ] are used.\" The wider Randstad / younger-speaker types [ɛɪ, œʏ, ɔʊ] are also described and are not chosen here; the Belgian standard has plain monophthongs. The starting point of [oʊ] is centralised back, and the mid-centralisation before dark l has no symbol in the source; neither is written."
+  # The long mid vowel oː is a closing diphthong in the Netherlands standard (Northern Standard Dutch), except before r (the rules above) and next to another vowel (a long diphthong or hiatus such as eːu, oːi, ˌmyˈzeːʏm), which are skipped. The vowel is read only where its syllable is known to be stressed: the syllable that carries a stress mark, or the only syllable of a word with no mark. A vowel in an unmarked syllable (an unstressed syllable, or the second part of a compound or a separable verb, which the broad ipa does not mark) is left as it is. 
+  - id: "nl-mid-glide-o"
+    pattern: "(?:([ˈˌ][^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)oː(?![aeiouyɛɪɔʊøœʏɑə])|(?<![^ ])([^aeiouyɛɪɔʊøœʏɑə ˈˌ]*)oː(?![aeiouyɛɪɔʊøœʏɑə])(?=[^aeiouyɛɪɔʊøœʏɑə ˈˌ]*(?: |$)))"
+    replace: "\\1\\2oʊ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Mid vowels, read 2026-12-03 (CC BY-SA 4.0): \"In Northern Standard Dutch, narrow closing diphthongs [eɪ, øʏ, oʊ] are used.\" The wider Randstad / younger-speaker types [ɛɪ, œʏ, ɔʊ] are also described and are not chosen here; the Belgian standard has plain monophthongs. The starting point of [oʊ] is centralised back, and the mid-centralisation before dark l has no symbol in the source; neither is written."
+  # The glide of the closing diphthongs ɛi œy ɑu is a lax vowel, not i y u.
+  - id: "nl-diphthong-ei"
+    pattern: "ɛi"
+    replace: "ɛɪ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Diphthongs, read 2026-12-03 (CC BY-SA 4.0): \"In conservative Northern Standard Dutch, the starting points of /ɛi, œy, ɔu/ are open-mid and rounded in the case of the last two vowels: [ɛɪ, œʏ, ɔʊ].\"; \"the endpoints of the native diphthongs are lower and more central than cardinal [i, y, u] and more like [ɪ, ʏ, ʊ] or even [e, ø, o]\". en.wiktionary.org, \"Appendix:Dutch pronunciation\", section \"Diphthongs\": ɛi̯ as in wijd, eis; the start of ɛ is left as the broad ipa writes it."
+  # As the previous rule, for œy.
+  - id: "nl-diphthong-ui"
+    pattern: "œy"
+    replace: "œʏ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Diphthongs, read 2026-12-03 (CC BY-SA 4.0): \"[ɛɪ, œʏ, ɔʊ]\" for conservative Northern Standard Dutch; the endpoints of /ɛi, œy, ɔu/ are \"more like [ɪ, ʏ, ʊ]\". en.wiktionary.org, \"Appendix:Dutch pronunciation\", section \"Diphthongs\": œy̯ as in huid. The start is left as the broad ipa writes it (the sources give the unrounded or lowered starts [œ̜ʏ, ɐ̜ʏ, aʏ] as variants)."
+  # The course writes the diphthong of ou, au as ɑu; its glide is ʊ. Only the glide changes, the start ɑ stays as the broad ipa writes it.
+  - id: "nl-diphthong-au"
+    pattern: "ɑu"
+    replace: "ɑʊ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Diphthongs, read 2026-12-03 (CC BY-SA 4.0): \"/ɔu/ has been variously transcribed with ɔu, ɑu, and ʌu.\"; the endpoints of the native diphthongs are \"more like [ɪ, ʏ, ʊ]\", and conservative Northern Standard Dutch has [ɔʊ]. en.wiktionary.org, \"Appendix:Dutch pronunciation\", section \"Diphthongs\": ɔu̯ as in hout, blauw (so the start vowel is the broad ipa's ɑ, not the sources' ɔ: unreviewed)."
+  # Close i y u are long before r in the same word, except when the r is followed by a consonant other than t or s (wierp, stierf, Duisburg stay short). The r may be followed by t, s, a vowel, or the end of the word or card. Only the length is written; the laxing and schwa off-glide of Northern Standard Dutch are not.
+  - id: "nl-high-before-r"
+    pattern: "([iyu])(?=r(?:[tsaeiouyɛɪɔʊøœʏɑə]|[ ]|$))"
+    replace: "\\1ː"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Vowels\", Close vowels, read 2026-12-03 (CC BY-SA 4.0): \"Regardless of the exact accent, /i, y, u/ are always lengthened to [iː, yː, uː] before /r/ in the same word.\" and \"There is one exception to the lengthening rule: when /r/ is followed by a consonant different than /t/ and /s/, /i, y, u/ remain short. Examples of that are words such as wierp [ʋirp] ... and stierf [stirf].\""
+  # In the north, l is dark (pharyngealised) before a consonant and before a pause, so at the end of the card and before a consonant-initial word. Not before a vowel, not before j (the source says a palatal l may appear before j), and not at the end of a word before a vowel-initial word (that l is clear unless the next rule says otherwise).
+  - id: "nl-dark-l-coda"
+    pattern: "l(?=(?: [ˈˌ]?|[ˈˌ])?[^aeiouyɛɪɔʊøœʏɑə ˈˌj]|$)"
+    replace: "lˤ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Sonorants, read 2026-12-03 (CC BY-SA 4.0): \"In the North, /l/ is 'clear' before vowels and 'dark' before consonants and pauses.\" and \"In the North, it is pharyngealised [lˤ], e.g. [zɑlˤ].\""
+  # Between vowels l is clear, except after ɔ and ɑ, where it is dark. Within a word only.
+  - id: "nl-dark-l-after-back-vowel"
+    pattern: "(?<=[ɔɑ])l(?=[aeiouyɛɪɔʊøœʏɑə])"
+    replace: "lˤ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Sonorants, read 2026-12-03 (CC BY-SA 4.0): \"Intervocalic /l/ tends to be clear except after the open back vowels /ɔ, ɑ/.\" The source adds that some speakers use the dark variant in all intervocalic contexts; that is not written."
+  # Word-internal n before p or b is m (not across a space: that is allegro speech).
+  - id: "nl-nasal-labial"
+    pattern: "n(?=[ˈˌ]?[pb])"
+    replace: "m"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Sonorants, read 2026-12-03 (CC BY-SA 4.0): \"Nasals assimilate in the following manner. This also occurs across word-boundaries in allegro speech and may not happen word internally when overenunciating: /m/ and /n/ to a following labial obstruent: before bilabials /p, b/ they merge into [m].\" Across words it is left out on purpose (allegro speech only)."
+  # Word-internal n before f or v is the labiodental nasal.
+  - id: "nl-nasal-labiodental"
+    pattern: "n(?=[ˈˌ]?[fv])"
+    replace: "ɱ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Sonorants, read 2026-12-03 (CC BY-SA 4.0): \"before labio-dentals /f, v/ they merge into [ɱ]\" (same conditions as the previous rule)."
+  # The initial v z ɣ of a word after a word ending in a voiceless obstruent (already devoiced by the broad ipa) are devoiced: v to f, z to s, ɣ to x. Within a word the broad ipa already writes it. Optional in the source ('often').
+  - id: "nl-devoice-v-after-voiceless"
+    pattern: "([ptkfsxʃ] [ˈˌ]?)v"
+    replace: "\\1f"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Final devoicing and assimilation, read 2026-12-03 (CC BY-SA 4.0): \"Because of assimilation, the initial /v z ɣ/ of the next word is often also devoiced: het vee ('the cattle') is [(ɦ)ət feː].\""
+  # As the previous rule, for z.
+  - id: "nl-devoice-z-after-voiceless"
+    pattern: "([ptkfsxʃ] [ˈˌ]?)z"
+    replace: "\\1s"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Final devoicing and assimilation, read 2026-12-03 (CC BY-SA 4.0): \"the initial /v z ɣ/ of the next word is often also devoiced\"."
+  # As the previous rule, for ɣ (voiceless counterpart x).
+  - id: "nl-devoice-g-after-voiceless"
+    pattern: "([ptkfsxʃ] [ˈˌ]?)ɣ"
+    replace: "\\1x"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Final devoicing and assimilation, read 2026-12-03 (CC BY-SA 4.0): \"the initial /v z ɣ/ of the next word is often also devoiced\". The quality of the voiceless sound in the north (post-velar x̠ or uvular χ) is not written."
+  # k before b or d is voiced (within a word, and across a space), as in zakdoek and ik ben. Only k is listed in the source, so p and t are left alone.
+  - id: "nl-voice-k-before-b-d"
+    pattern: "k(?=(?: [ˈˌ]?|[ˈˌ])?[bd])"
+    replace: "ɡ"
+    source: "en.wikipedia.org, \"Dutch phonology\", section \"Consonants\", Obstruents and Final devoicing and assimilation, read 2026-12-03 (CC BY-SA 4.0): \"in native words, [ɡ] occurs as an allophone of /k/ when it undergoes regressive voicing assimilation like in zakdoek [ˈzɑɡduk]\" and \"ik ben ('I am') [ɪɡ bɛn]\"."
