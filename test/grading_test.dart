@@ -194,6 +194,59 @@ void main() {
           AnswerOutcome.closeDiacritics,
         );
       });
+
+      test('a Greek accent or breathing and the Russian ё are folded as a '
+          'Latin accent is; й stays a letter of its own', () {
+        for (final (given, expected) in [
+          ('καλημερα', 'καλημέρα'),
+          ('ηλιος', 'ἥλιος'),
+          ('η', 'ή'),
+          ('еще', 'ещё'),
+          ('ЕЩЕ', 'Ещё'),
+        ]) {
+          expect(
+            plain.grade(given, expected).outcome,
+            AnswerOutcome.closeDiacritics,
+            reason: '$given for $expected',
+          );
+        }
+        expect(plain.grade('и', 'й').outcome, AnswerOutcome.wrong);
+        expect(
+          plain.grade('ευχαριστω', 'καλημέρα').outcome,
+          AnswerOutcome.wrong,
+        );
+      });
+    });
+
+    group('a spoken answer', () {
+      const spoken = AnswerGrader(
+        typoDistance: 0,
+        longTypoDistance: 0,
+        ignorePunctuation: true,
+      );
+
+      test('is right without the punctuation the card writes, inside the '
+          'sentence or at its end, and still wrong for another word', () {
+        const sentence = 'Hola, profesor, ¿dónde está el libro?';
+        for (final (said, expected) in [
+          ('Hola profesor dónde está el libro', sentence),
+          ('सुनिए स्टेशन कहाँ है', 'सुनिए, स्टेशन कहाँ है?'),
+          ('تو اینجا هستی', 'تو اینجا هستی؟'),
+          ('l’eau', "l'eau"),
+          ("c'est-à-dire", "c'est-à-dire."),
+        ]) {
+          expect(
+            spoken.grade(said, expected).outcome,
+            AnswerOutcome.exact,
+            reason: '$said for $expected',
+          );
+        }
+        final other = spoken.grade(
+          'Hola profesor dónde está el cuaderno',
+          sentence,
+        );
+        expect(other.outcome, AnswerOutcome.wrong);
+      });
     });
 
     group('articles', () {
@@ -284,6 +337,18 @@ void main() {
         same('আমি ছাত্র', 'আমি ছাত্র।', because: 'Bengali full stop');
         same('मैं छात्र हूँ', 'मैं छात्र हूँ।', because: 'Hindi full stop');
         same('नमस्ते', 'नमस्ते॥', because: 'double danda');
+      });
+
+      test('every other end mark, whatever its script', () {
+        same('تو اینجا هستی', 'تو اینجا هستی؟', because: 'Persian ؟');
+        same('یہ کتاب ہے', 'یہ کتاب ہے۔', because: 'Urdu full stop');
+        same('bueno', 'bueno…', because: 'ellipsis');
+        same('bonjour', '« bonjour »', because: 'guillemets');
+      });
+
+      test('a card whose answer is a mark is answered by that mark', () {
+        expect(grader.grade('·', '·').outcome, AnswerOutcome.exact);
+        expect(grader.grade(';', '·').outcome, AnswerOutcome.wrong);
       });
     });
 
@@ -865,6 +930,17 @@ equivalents:
           expect(s.answer!.awaitsJudgement, isFalse);
         },
       );
+
+      test('a reading is right whatever punctuation the recogniser wrote '
+          'into it', () async {
+        final s = await session();
+        addTearDown(s.dispose);
+        final target = s.item.card.target;
+        final heard = '«${target.replaceFirst(' ', ', ')}»…';
+        s.checkSpoken(<SpeechAlternative>[SpeechAlternative(heard)]);
+        expect(s.answer!.graded!.outcome, AnswerOutcome.exact);
+        expect(s.answer!.grade, 5);
+      });
 
       test('another reading counts if the recogniser said it was fairly sure '
           'of it, and not otherwise', () async {

@@ -1,6 +1,8 @@
 """Tests for transcribe.py: readings in ISO 15919 letters as said, and IPA
 (ADR-0025)."""
 
+import contextlib
+import io
 import re
 import tempfile
 import unittest
@@ -2268,6 +2270,61 @@ cards:
       - { word: "పేరు", ref: "te-0001", reading: "pēru" }
       - { word: "ఇంటిలో", base: "ఇల్లు", reading: "illam" }
 """
+
+
+class LexicalGuardTest(unittest.TestCase):
+    """--fix --all and the lexical-only count (APP-TOOLS-001)."""
+
+    def diff(self, stored: str, computed: str, field: str = "ipa",
+             **kw) -> transcribe_decks.Difference:
+        return transcribe_decks.Difference(
+            Path("ru-x.yaml"), "ru-0001", field, stored, computed, 0, 0, 0,
+            False, **kw)
+
+    def test_the_tool_refuses_to_rewrite_every_value_of_russian(self) -> None:
+        with tempfile.TemporaryDirectory() as d:
+            for lang in ("ru", "it", "de"):
+                self.assertEqual(transcribe_decks.main(
+                    ["x", "--fix", "--all", d, lang]), 2, lang)
+
+    def test_force_lexical_allows_it_and_plain_fix_is_not_refused(
+            self) -> None:
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(transcribe_decks.main(
+                ["x", "--fix", "--all", "--force-lexical", d, "ru"]), 0)
+            self.assertEqual(transcribe_decks.main(
+                ["x", "--fix", d, "ru"]), 0)
+            self.assertEqual(transcribe_decks.main(
+                ["x", "--check", d, "ru"]), 0)
+
+    def test_a_difference_that_is_only_stress_is_counted_apart(self) -> None:
+        only = self.diff("ˈbyːçɐ", "ˈbʏçɐ")
+        stress = self.diff("fiˈzɨka", "ˈfizɨka")
+        vowels = self.diff("ˈnɔno", "ˈnono")
+        capital = self.diff("eto noga.", "Eto noga.", "reading")
+        real = self.diff("ˈkot", "ˈkat")
+        self.assertTrue(transcribe_decks.lexical_only("de", only))
+        self.assertTrue(transcribe_decks.lexical_only("pl", stress))
+        self.assertTrue(transcribe_decks.lexical_only("it", vowels))
+        self.assertTrue(transcribe_decks.lexical_only("ru", capital))
+        self.assertFalse(transcribe_decks.lexical_only("ru", real))
+        # Other languages have no lexical class, and unsafe differences are
+        # never lexical.
+        self.assertFalse(transcribe_decks.lexical_only("te", only))
+        self.assertFalse(transcribe_decks.lexical_only(
+            "de", self.diff("ˈbyːçɐ", "ˈbʏçɐ", unsafe=True)))
+
+    def test_check_prints_the_lexical_count_apart(self) -> None:
+        report = transcribe_decks.Report(lang="it")
+        report.differences = [self.diff("ˈnɔno", "ˈnono"),
+                              self.diff("ˈkot", "ˈkat")]
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            transcribe_decks._print(report)
+        text = out.getvalue()
+        self.assertIn("other differences: 1", text)
+        self.assertRegex(text, r"lexical-only differences \([^)]*\): 1")
+        self.assertIn("total differences: 2", text)
 
 
 class CitationTest(unittest.TestCase):
