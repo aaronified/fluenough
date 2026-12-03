@@ -1,0 +1,354 @@
+schema: 1
+id: "pa-en-pronouns"
+kind: "layer"
+core: "pa-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and people words"
+description: "I, you, we, he, she, they and this: the pronouns, with their forms for 'my', 'your', 'to me' and 'to you'. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "pa-0076":
+    native: "we"
+    notes:
+      "n1": "Used for 'we' and often for 'I' by a speaker who means their family or their side. Its possessive is ਸਾਡਾ (sāḍā)."
+    examples:
+      "ਅਸੀਂ ਘਰ ਵਿੱਚ ਹਾਂ।":
+        native: "We are at home."
+        bases:
+          "ਵਿੱਚ": "in; inside"
+      "ਅਸੀਂ ਚੰਗੇ ਹਾਂ।": "We are well."
+  "pa-0077":
+    native: "you (to a child or a close friend)"
+    notes:
+      "n1": "The intimate 'you' for one person: a child, a close friend, a sibling. To anyone else it sounds rude. ਤੁਸੀਂ (tusīṁ) is the polite form for one person or many."
+    examples:
+      "ਤੂੰ ਚੰਗਾ ਹੈਂ।":
+        native: "You are good (to a close friend)."
+        bases:
+          "ਹੈਂ": "to be"
+      "ਤੂੰ ਕਿੱਥੇ ਹੈਂ?":
+        native: "Where are you? (to a close friend)"
+        bases:
+          "ਹੈਂ": "to be"
+  "pa-0078":
+    native: "this; he; she; it (near)"
+    notes:
+      "n1": "'This', and also 'he', 'she' or 'it' for someone or something near. Its plural is also ਇਹ (ih), but before a verb the verb shows the number: ਇਹ ਹੈ (ih hai) [this is], ਇਹ ਹਨ (ih han) [these are]. The ਹ (ha) is silent and gives a high tone, said 'eh' with the pitch rising."
+    examples:
+      "ਇਹ ਮੇਰਾ ਘਰ ਹੈ।":
+        native: "This is my house."
+        bases:
+          "ਹੈ": "to be"
+      "ਇਹ ਮੇਰੇ ਭਾਈ ਹਨ।":
+        native: "These are my brothers."
+        bases:
+          "ਹਨ": "to be"
+  "pa-0079":
+    native: "that; he; she; it (far)"
+    notes:
+      "n1": "'That', and 'he', 'she' or 'it' for someone or something away from you. Punjabi has no he/she split in this pronoun: the verb or noun shows the gender. The ਹ (ha) is silent and gives a high tone: said 'oh' with the pitch rising."
+    examples:
+      "ਉਹ ਮੇਰਾ ਘਰ ਹੈ।":
+        native: "That is my house."
+        bases:
+          "ਹੈ": "to be"
+      "ਉਹ ਮੇਰੀ ਭੈਣ ਹੈ।":
+        native: "She is my sister."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0080":
+    native: "these; them (near; form before a postposition)"
+    notes:
+      "n1": "The plural oblique of ਇਹ (ih): it is the form that comes before ਨੂੰ (nūṁ), ਦਾ (dā), ਨਾਲ (nāl) and the like: ਇਹਨਾਂ ਦਾ ਘਰ (ihnāṁ dā ghar), 'their house' (near people's). Learn it as the form that goes with a postposition."
+    examples:
+      "ਇਹਨਾਂ ਦਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Their house (of these people) is big."
+        bases:
+          "ਦਾ": "of (masculine singular)"
+          "ਹੈ": "to be"
+      "ਇਹਨਾਂ ਨਾਲ।":
+        native: "With them."
+        bases:
+          "ਨਾਲ": "with"
+  "pa-0081":
+    native: "those; them (far; form before a postposition)"
+    notes:
+      "n1": "The plural oblique of ਉਹ (uh): it comes before a postposition. ਉਹਨਾਂ ਦਾ ਘਰ (uhnāṁ dā ghar) is 'their house'. ਉਹਨਾਂ ਨੂੰ (uhnāṁ nūṁ) is 'to them'."
+    examples:
+      "ਉਹਨਾਂ ਦਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Their house is big."
+        bases:
+          "ਦਾ": "of (masculine singular)"
+          "ਹੈ": "to be"
+      "ਉਹਨਾਂ ਨਾਲ।":
+        native: "With them."
+        bases:
+          "ਨਾਲ": "with"
+  "pa-0082":
+    native: "you (respectful); self"
+    notes:
+      "n1": "The most respectful 'you', used for elders and guests. It is also the word for 'self':"
+    examples:
+      "ਆਪ ਚੰਗੇ ਹੋ।":
+        native: "You are good (respectful)."
+        bases:
+          "ਹੋ": "to be"
+      "ਆਪ ਦਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Your house is big (respectful)."
+        bases:
+          "ਦਾ": "of (masculine singular)"
+          "ਹੈ": "to be"
+  "pa-0083":
+    native: "one's own; my own; your own"
+    notes:
+      "n1": "Refers back to the subject of the sentence: ਮੈਂ ਆਪਣਾ ਘਰ ਵੇਖਦਾ ਹਾਂ (maiṁ āpṇā ghar vekhdā hāṁ) means 'I see my own house'. It agrees with the noun: ਆਪਣਾ (āpṇā), ਆਪਣੀ (āpṇī), ਆਪਣੇ (āpṇe)."
+    examples:
+      "ਇਹ ਆਪਣਾ ਘਰ ਹੈ।":
+        native: "This is one's own house."
+        bases:
+          "ਹੈ": "to be"
+      "ਮੈਂ ਆਪਣੇ ਘਰ ਵਿੱਚ ਹਾਂ।":
+        native: "I am in my own house."
+        bases:
+          "ਆਪਣੇ": "own"
+          "ਵਿੱਚ": "in; inside"
+  "pa-0084":
+    native: "my; mine"
+    notes:
+      "n1": "It agrees with what is owned, not with the owner: ਮੇਰਾ ਘਰ (merā ghar) [masculine], ਮੇਰੀ ਭੈਣ (merī bhaiṇ) [feminine], ਮੇਰੇ ਭਾਈ (mere bhāī) [masculine plural]. It is the possessive of ਮੈਂ (maiṁ)."
+    examples:
+      "ਇਹ ਮੇਰਾ ਘਰ ਹੈ।":
+        native: "This is my house."
+        bases:
+          "ਹੈ": "to be"
+      "ਮੇਰਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "My house is big."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0085":
+    native: "my; mine (feminine)"
+    notes:
+      "n1": "The feminine form of ਮੇਰਾ (merā): it goes with a feminine noun, ਮੇਰੀ ਭੈਣ (merī bhaiṇ), 'my sister'. It does not depend on whether the speaker is a man or a woman."
+    examples:
+      "ਇਹ ਮੇਰੀ ਭੈਣ ਹੈ।":
+        native: "This is my sister."
+        bases:
+          "ਹੈ": "to be"
+      "ਮੇਰੀ ਭੈਣ ਵੱਡੀ ਹੈ।":
+        native: "My sister is big."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0086":
+    native: "my (masculine plural; before a postposition)"
+    notes:
+      "n1": "The plural and oblique form of ਮੇਰਾ (merā): ਮੇਰੇ ਭਾਈ (mere bhāī), 'my brothers', and ਮੇਰੇ ਘਰ ਵਿੱਚ (mere ghar vicc), 'in my house'."
+    examples:
+      "ਇਹ ਮੇਰੇ ਭਾਈ ਹਨ।":
+        native: "These are my brothers."
+        bases:
+          "ਹਨ": "to be"
+      "ਮੇਰੇ ਘਰ ਵਿੱਚ ਪਾਣੀ ਹੈ।":
+        native: "There is water in my house."
+        bases:
+          "ਵਿੱਚ": "in; inside"
+          "ਹੈ": "to be"
+  "pa-0087":
+    native: "your; yours (to a close friend)"
+    notes:
+      "n1": "The possessive of ਤੂੰ (tūṁ), and so intimate. It agrees as ਮੇਰਾ (merā) does: ਤੇਰਾ ਘਰ (terā ghar), ਤੇਰੀ ਭੈਣ (terī bhaiṇ), ਤੇਰੇ ਭਾਈ (tere bhāī). With a polite 'you' use ਤੁਹਾਡਾ (tuhāḍā)."
+    examples:
+      "ਇਹ ਤੇਰਾ ਘਰ ਹੈ।":
+        native: "This is your house (to a close friend)."
+        bases:
+          "ਹੈ": "to be"
+      "ਤੇਰਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Your house is big (to a close friend)."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0088":
+    native: "your; yours (polite or plural)"
+    notes:
+      "n1": "The possessive of ਤੁਸੀਂ (tusīṁ), used for a polite 'you' or for several people. It agrees with the noun: ਤੁਹਾਡਾ ਘਰ (tuhāḍā ghar), ਤੁਹਾਡੀ ਭੈਣ (tuhāḍī bhaiṇ), ਤੁਹਾਡੇ ਭਾਈ (tuhāḍe bhāī). The ਹ (ha) is not said as h: it gives the ā a low tone."
+    examples:
+      "ਇਹ ਤੁਹਾਡਾ ਘਰ ਹੈ।":
+        native: "This is your house."
+        bases:
+          "ਹੈ": "to be"
+      "ਤੁਹਾਡੀ ਭੈਣ ਵੱਡੀ ਹੈ।":
+        native: "Your sister is big."
+        bases:
+          "ਤੁਹਾਡੀ": "your"
+          "ਹੈ": "to be"
+  "pa-0089":
+    native: "our; ours"
+    notes:
+      "n1": "The possessive of ਅਸੀਂ (asīṁ). It agrees with the thing owned: ਸਾਡਾ ਘਰ (sāḍā ghar), ਸਾਡੀ ਭੈਣ (sāḍī bhaiṇ), ਸਾਡੇ ਭਾਈ (sāḍe bhāī). The ਡ (ḍa) is said with the tongue curled back."
+    examples:
+      "ਇਹ ਸਾਡਾ ਘਰ ਹੈ।":
+        native: "This is our house."
+        bases:
+          "ਹੈ": "to be"
+      "ਸਾਡਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Our house is big."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0090":
+    native: "to me; me; I (with 'must' and 'like')"
+    notes:
+      "n1": "ਮੈਂ (maiṁ) with ਨੂੰ (nūṁ) joined to it. It is used for 'me' as the person who gets something, knows something or likes something: ਮੈਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ (mainūṁ patā nahīṁ hai), 'I don't know' (literally 'to me no knowledge')."
+    examples:
+      "ਮੈਨੂੰ ਪਤਾ ਹੈ।":
+        native: "I know."
+        bases:
+          "ਹੈ": "to be"
+      "ਮੈਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ।":
+        native: "I don't know."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0091":
+    native: "to you; you (intimate)"
+    notes:
+      "n1": "ਤੂੰ (tūṁ) with ਨੂੰ (nūṁ) joined: ਤੈਨੂੰ ਪਤਾ ਹੈ (tainūṁ patā hai)? is 'Do you know?' to a close friend. The polite form is ਤੁਹਾਨੂੰ (tuhānūṁ)."
+    examples:
+      "ਤੈਨੂੰ ਪਤਾ ਹੈ?":
+        native: "Do you know? (to a close friend)"
+        bases:
+          "ਹੈ": "to be"
+      "ਤੈਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ।":
+        native: "You don't know. (to a close friend)"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0092":
+    native: "to us; us"
+    notes:
+      "n1": "ਅਸੀਂ (asīṁ) with ਨੂੰ (nūṁ) joined: ਸਾਨੂੰ ਪਤਾ ਹੈ (sānūṁ patā hai) means 'we know'."
+    examples:
+      "ਸਾਨੂੰ ਪਤਾ ਹੈ।":
+        native: "We know."
+        bases:
+          "ਹੈ": "to be"
+      "ਸਾਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ।":
+        native: "We don't know."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0093":
+    native: "to this one; him; her; it (near)"
+    notes:
+      "n1": "ਇਹ (ih) with ਨੂੰ (nūṁ) joined, in speech: ਇਹਨੂੰ ਪਤਾ ਹੈ (ihnūṁ patā hai), 'this one knows'. The written form is also ਇਹਨੂੰ (ihnūṁ)."
+    examples:
+      "ਇਹਨੂੰ ਪਤਾ ਹੈ।":
+        native: "He (this one) knows."
+        bases:
+          "ਹੈ": "to be"
+      "ਇਹਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ।":
+        native: "He (this one) doesn't know."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0094":
+    native: "to that one; him; her; it (far)"
+    notes:
+      "n1": "ਉਹ (uh) with ਨੂੰ (nūṁ) joined: ਉਹਨੂੰ ਪਤਾ ਹੈ (uhnūṁ patā hai), 'he/she knows'."
+    examples:
+      "ਉਹਨੂੰ ਪਤਾ ਹੈ।":
+        native: "He (she) knows."
+        bases:
+          "ਹੈ": "to be"
+      "ਉਹਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ।":
+        native: "He (she) doesn't know."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0095":
+    native: "someone; anyone; some; any"
+    notes:
+      "n1": "'Someone' or 'some', and with a negative 'no one': ਕੋਈ ਨਹੀਂ ਹੈ (koī nahīṁ hai), 'there is nobody'. Before a noun it is 'some' or 'any': ਕੋਈ ਘਰ (koī ghar)."
+    examples:
+      "ਕੋਈ ਘਰ ਵਿੱਚ ਹੈ।":
+        native: "Someone is at home."
+        bases:
+          "ਵਿੱਚ": "in; inside"
+          "ਹੈ": "to be"
+      "ਕੋਈ ਨਹੀਂ ਹੈ।":
+        native: "There is nobody."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0096":
+    native: "every; each"
+    notes:
+      "n1": "It never changes and takes a singular noun: ਹਰ ਦਿਨ (har din), 'every day'; ਹਰ ਘਰ (har ghar), 'every house'."
+    examples:
+      "ਹਰ ਦਿਨ ਚੰਗਾ ਹੈ।":
+        native: "Every day is good."
+        bases:
+          "ਹੈ": "to be"
+      "ਹਰ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Every house is big."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0097":
+    native: "whole; all"
+    notes:
+      "n1": "It agrees with its noun: ਸਾਰਾ ਦਿਨ (sārā din) [the whole day], ਸਾਰੀ ਰੋਟੀ (sārī roṭī) [all the bread], ਸਾਰੇ ਘਰ (sāre ghar) [all the houses]."
+    examples:
+      "ਸਾਰਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "The whole house is big."
+        bases:
+          "ਹੈ": "to be"
+      "ਸਾਰਾ ਦਿਨ।": "The whole day."
+  "pa-0098":
+    native: "who; which; that (joins a clause)"
+    notes:
+      "n1": "The relative pronoun, which links a clause to a noun: ਜੋ ਘਰ ਵੱਡਾ ਹੈ (jo ghar vaḍḍā hai) means 'the house which is big'. It is not a question word."
+    examples:
+      "ਜੋ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "The house which is big."
+        bases:
+          "ਹੈ": "to be"
+      "ਜੋ ਚੰਗਾ ਹੈ।":
+        native: "The one who is good."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0099":
+    native: "other; more; another"
+    notes:
+      "n1": "'More' or 'another': ਹੋਰ ਪਾਣੀ (hor pāṇī) is 'more water', and ਹੋਰ ਕੁਝ ਨਹੀਂ (hor kujh nahīṁ) is 'nothing else'. It never changes."
+    examples:
+      "ਹੋਰ ਪਾਣੀ।": "More water."
+      "ਹੋਰ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "Another house is big."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0100":
+    native: "second; other; another"
+    notes:
+      "n1": "The ordinal 'second' and also 'the other one': ਦੂਜਾ ਘਰ (dūjā ghar), 'the other house'. It agrees: ਦੂਜਾ (dūjā), ਦੂਜੀ (dūjī), ਦੂਜੇ (dūje)."
+    examples:
+      "ਦੂਜਾ ਘਰ ਵੱਡਾ ਹੈ।":
+        native: "The second house is big."
+        bases:
+          "ਹੈ": "to be"
+      "ਇਹ ਦੂਜਾ ਹੈ।":
+        native: "This is the other one."
+        bases:
+          "ਹੈ": "to be"
+  "pa-0101":
+    native: "alone; only; single"
+    notes:
+      "n1": "It agrees with the person: ਇਕੱਲਾ (ikallā) [a man], ਇਕੱਲੀ (ikallī) [a woman]. ਮੈਂ ਇਕੱਲਾ ਹਾਂ (maiṁ ikallā hāṁ) is 'I am alone', said by a man."
+    examples:
+      "ਮੈਂ ਇਕੱਲਾ ਹਾਂ।": "I am alone (a man speaking)."
+      "ਉਹ ਇਕੱਲੀ ਹੈ।":
+        native: "She is alone."
+        bases:
+          "ਇਕੱਲੀ": "alone"
+          "ਹੈ": "to be"
+  "pa-0102":
+    native: "oneself; myself; yourself"
+    notes:
+      "n1": "The same idea as ਆਪ (āp), from Persian. The ਖ਼ (k͟ha) with a dot below is a rough 'kh', like the ch of the Scottish 'loch'. ਮੈਂ ਖ਼ੁਦ ਹਾਂ (maiṁ k͟hud hāṁ) means 'it is I myself'."
+    examples:
+      "ਮੈਂ ਖ਼ੁਦ ਘਰ ਵਿੱਚ ਹਾਂ।":
+        native: "I myself am at home."
+        bases:
+          "ਵਿੱਚ": "in; inside"
+      "ਤੁਸੀਂ ਖ਼ੁਦ ਆਓ।": "Come yourself."

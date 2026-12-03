@@ -1,0 +1,355 @@
+# Punjabi wave 1 (unit numbers-1-20). Readings and IPA come from tools/transcribe.py (the pa engine), never by hand.
+schema: 1
+id: "pa-numbers-1-20"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "numbers-1-20"
+tags: ["beginner", "unreviewed"]
+cards:
+  - ref: "pa-0007"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "pa-0307"
+    target: "ਦੋ"
+    target_scripts: { shahmukhi: "دو" }
+    reading: "do"
+    ipa: "d̪oː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਦੋ ਭਰਾ ਹਨ।"
+        reading: "mere do bharā han."
+        ipa: "meːɾeː d̪oː pə˥˩ɾaː ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਦੋ ਦਿਨ।"
+        reading: "do din."
+        ipa: "d̪oː d̪ɪn."
+  - id: "pa-0308"
+    target: "ਤਿੰਨ"
+    reading: "tinn"
+    ipa: "t̪ɪnː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀਆਂ ਤਿੰਨ ਭੈਣਾਂ ਹਨ।"
+        reading: "merīāṁ tinn bhaiṇāṁ han."
+        ipa: "meːɾiːãː t̪ɪnː pɛː˥˩ɳãː ɦən."
+        bases:
+          - { word: "ਮੇਰੀਆਂ", ref: "pa-0084" }
+          - { word: "ਭੈਣਾਂ", ref: "pa-0108" }
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਤਿੰਨ ਦਿਨ।"
+        reading: "tinn din."
+        ipa: "t̪ɪnː d̪ɪn."
+  - id: "pa-0309"
+    target: "ਚਾਰ"
+    target_scripts: { shahmukhi: "چار" }
+    reading: "cār"
+    ipa: "tʃaːɾ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਚਾਰ ਭਰਾ ਹਨ।"
+        reading: "mere cār bharā han."
+        ipa: "meːɾeː tʃaːɾ pə˥˩ɾaː ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਚਾਰ ਦਿਨ।"
+        reading: "cār din."
+        ipa: "tʃaːɾ d̪ɪn."
+  - id: "pa-0310"
+    target: "ਪੰਜ"
+    reading: "pañj"
+    ipa: "pəɲdʒ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਪੰਜ ਦੋਸਤ ਹਨ।"
+        reading: "mere pañj dost han."
+        ipa: "meːɾeː pəɲdʒ d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਪੰਜ ਦਿਨ।"
+        reading: "pañj din."
+        ipa: "pəɲdʒ d̪ɪn."
+  - id: "pa-0311"
+    target: "ਛੇ"
+    reading: "che"
+    ipa: "tʃʰeː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਛੇ ਦੋਸਤ ਹਨ।"
+        reading: "mere che dost han."
+        ipa: "meːɾeː tʃʰeː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਛੇ ਦਿਨ।"
+        reading: "che din."
+        ipa: "tʃʰeː d̪ɪn."
+  - id: "pa-0312"
+    target: "ਸੱਤ"
+    reading: "satt"
+    ipa: "sət̪ː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਸੱਤ ਦੋਸਤ ਹਨ।"
+        reading: "mere satt dost han."
+        ipa: "meːɾeː sət̪ː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਸੱਤ ਦਿਨ।"
+        reading: "satt din."
+        ipa: "sət̪ː d̪ɪn."
+  - id: "pa-0313"
+    target: "ਅੱਠ"
+    reading: "aṭṭh"
+    ipa: "əʈʰː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਅੱਠ ਦੋਸਤ ਹਨ।"
+        reading: "mere aṭṭh dost han."
+        ipa: "meːɾeː əʈʰː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਅੱਠ ਦਿਨ।"
+        reading: "aṭṭh din."
+        ipa: "əʈʰː d̪ɪn."
+  - id: "pa-0314"
+    target: "ਨੌਂ"
+    reading: "nauṁ"
+    ipa: "nɔ̃ː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਨੌਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere nauṁ dost han."
+        ipa: "meːɾeː nɔ̃ː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਨੌਂ ਦਿਨ।"
+        reading: "nauṁ din."
+        ipa: "nɔ̃ː d̪ɪn."
+  - id: "pa-0315"
+    target: "ਦਸ"
+    reading: "das"
+    ipa: "d̪əs"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਦਸ ਦੋਸਤ ਹਨ।"
+        reading: "mere das dost han."
+        ipa: "meːɾeː d̪əs d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਦਸ ਦਿਨ।"
+        reading: "das din."
+        ipa: "d̪əs d̪ɪn."
+  - id: "pa-0316"
+    target: "ਗਿਆਰਾਂ"
+    reading: "giārāṁ"
+    ipa: "ɡɪaːɾãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਗਿਆਰਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere giārāṁ dost han."
+        ipa: "meːɾeː ɡɪaːɾãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਗਿਆਰਾਂ ਦਿਨ।"
+        reading: "giārāṁ din."
+        ipa: "ɡɪaːɾãː d̪ɪn."
+  - id: "pa-0317"
+    target: "ਬਾਰਾਂ"
+    reading: "bārāṁ"
+    ipa: "baːɾãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਬਾਰਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere bārāṁ dost han."
+        ipa: "meːɾeː baːɾãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਬਾਰਾਂ ਦਿਨ।"
+        reading: "bārāṁ din."
+        ipa: "baːɾãː d̪ɪn."
+  - id: "pa-0318"
+    target: "ਤੇਰਾਂ"
+    reading: "terāṁ"
+    ipa: "t̪eːɾãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਤੇਰਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere terāṁ dost han."
+        ipa: "meːɾeː t̪eːɾãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਤੇਰਾਂ ਦਿਨ।"
+        reading: "terāṁ din."
+        ipa: "t̪eːɾãː d̪ɪn."
+  - id: "pa-0319"
+    target: "ਚੌਦਾਂ"
+    reading: "caudāṁ"
+    ipa: "tʃɔːd̪ãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਚੌਦਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere caudāṁ dost han."
+        ipa: "meːɾeː tʃɔːd̪ãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਚੌਦਾਂ ਦਿਨ।"
+        reading: "caudāṁ din."
+        ipa: "tʃɔːd̪ãː d̪ɪn."
+  - id: "pa-0320"
+    target: "ਪੰਦਰਾਂ"
+    reading: "pandarāṁ"
+    ipa: "pənd̪əɾãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਪੰਦਰਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere pandarāṁ dost han."
+        ipa: "meːɾeː pənd̪əɾãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਪੰਦਰਾਂ ਦਿਨ।"
+        reading: "pandarāṁ din."
+        ipa: "pənd̪əɾãː d̪ɪn."
+  - id: "pa-0321"
+    target: "ਸੋਲਾਂ"
+    reading: "solāṁ"
+    ipa: "soːlãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਸੋਲਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere solāṁ dost han."
+        ipa: "meːɾeː soːlãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਸੋਲਾਂ ਦਿਨ।"
+        reading: "solāṁ din."
+        ipa: "soːlãː d̪ɪn."
+  - id: "pa-0322"
+    target: "ਸਤਾਰਾਂ"
+    reading: "satārāṁ"
+    ipa: "sət̪aːɾãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਸਤਾਰਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere satārāṁ dost han."
+        ipa: "meːɾeː sət̪aːɾãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਸਤਾਰਾਂ ਦਿਨ।"
+        reading: "satārāṁ din."
+        ipa: "sət̪aːɾãː d̪ɪn."
+  - id: "pa-0323"
+    target: "ਅਠਾਰਾਂ"
+    reading: "aṭhārāṁ"
+    ipa: "əʈʰaːɾãː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਅਠਾਰਾਂ ਦੋਸਤ ਹਨ।"
+        reading: "mere aṭhārāṁ dost han."
+        ipa: "meːɾeː əʈʰaːɾãː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਅਠਾਰਾਂ ਦਿਨ।"
+        reading: "aṭhārāṁ din."
+        ipa: "əʈʰaːɾãː d̪ɪn."
+  - id: "pa-0324"
+    target: "ਉੱਨੀ"
+    reading: "unnī"
+    ipa: "ʊnːiː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਉੱਨੀ ਦੋਸਤ ਹਨ।"
+        reading: "mere unnī dost han."
+        ipa: "meːɾeː ʊnːiː d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਉੱਨੀ ਦਿਨ।"
+        reading: "unnī din."
+        ipa: "ʊnːiː d̪ɪn."
+  - id: "pa-0325"
+    target: "ਵੀਹ"
+    reading: "vīh"
+    ipa: "ʋiː˥"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਵੀਹ ਦੋਸਤ ਹਨ।"
+        reading: "mere vīh dost han."
+        ipa: "meːɾeː ʋiː˥ d̪oːst̪ ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਵੀਹ ਦਿਨ।"
+        reading: "vīh din."
+        ipa: "ʋiː˥ d̪ɪn."
+  - id: "pa-0326"
+    target: "ਸਿਫ਼ਰ"
+    reading: "sifar"
+    ipa: "sɪfəɾ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਸਿਫ਼ਰ ਦਿਨ।"
+        reading: "sifar din."
+        ipa: "sɪfəɾ d̪ɪn."
+      - target: "ਇੱਕ, ਸਿਫ਼ਰ।"
+        reading: "ikk, sifar."
+        ipa: "ɪkː, sɪfəɾ."

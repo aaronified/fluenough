@@ -1,0 +1,781 @@
+# Punjabi wave 1 (unit family). Readings and IPA come from tools/transcribe.py (the pa engine), never by hand.
+schema: 1
+id: "pa-family"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+cards:
+  - ref: "pa-0047"
+    notes:
+      - { id: "fam", kind: "note" }
+  - ref: "pa-0048"
+    notes:
+      - { id: "fam", kind: "note" }
+  - id: "pa-0103"
+    target: "ਮਾਂ"
+    target_scripts: { shahmukhi: "ماں" }
+    reading: "māṁ"
+    ipa: "mãː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਮਾਂ ਹੈ।"
+        reading: "ih merī māṁ hai."
+        ipa: "eː˥ meːɾiː mãː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਮਾਂ ਚੰਗੀ ਹੈ।"
+        reading: "merī māṁ caṅgī hai."
+        ipa: "meːɾiː mãː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0104"
+    target: "ਪਿਤਾ"
+    reading: "pitā"
+    ipa: "pɪt̪aː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਪਿਤਾ ਹੈ।"
+        reading: "ih merā pitā hai."
+        ipa: "eː˥ meːɾaː pɪt̪aː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਪਿਤਾ ਚੰਗਾ ਹੈ।"
+        reading: "merā pitā caṅgā hai."
+        ipa: "meːɾaː pɪt̪aː tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0105"
+    target: "ਪਿਓ"
+    target_scripts: { shahmukhi: "پیو" }
+    reading: "pio"
+    ipa: "pɪoː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਪਿਓ ਹੈ।"
+        reading: "ih merā pio hai."
+        ipa: "eː˥ meːɾaː pɪoː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਪਿਓ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā pio ghar vicc hai."
+        ipa: "meːɾaː pɪoː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0106"
+    target: "ਬਾਪੂ"
+    target_scripts: { shahmukhi: "باپو" }
+    reading: "bāpū"
+    ipa: "baːpuː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਬਾਪੂ ਹੈ।"
+        reading: "ih merā bāpū hai."
+        ipa: "eː˥ meːɾaː baːpuː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਬਾਪੂ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "bāpū ghar vicc hai."
+        ipa: "baːpuː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0107"
+    target: "ਭਰਾ"
+    target_scripts: { shahmukhi: "بھرا" }
+    reading: "bharā"
+    ipa: "pə˥˩ɾaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਭਰਾ ਹੈ।"
+        reading: "ih merā bharā hai."
+        ipa: "eː˥ meːɾaː pə˥˩ɾaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਭਰਾ ਵੱਡਾ ਹੈ।"
+        reading: "merā bharā vaḍḍā hai."
+        ipa: "meːɾaː pə˥˩ɾaː ʋəɖːaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0108"
+    target: "ਭੈਣ"
+    target_scripts: { shahmukhi: "بھین" }
+    reading: "bhaiṇ"
+    ipa: "pɛː˥˩ɳ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਭੈਣ ਹੈ।"
+        reading: "ih merī bhaiṇ hai."
+        ipa: "eː˥ meːɾiː pɛː˥˩ɳ ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਭੈਣ ਛੋਟੀ ਹੈ।"
+        reading: "merī bhaiṇ choṭī hai."
+        ipa: "meːɾiː pɛː˥˩ɳ tʃʰoːʈiː ɦɛː."
+        bases:
+          - { word: "ਛੋਟੀ", ref: "pa-0043" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0109"
+    target: "ਪੁੱਤਰ"
+    reading: "puttar"
+    ipa: "pʊt̪ːəɾ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਪੁੱਤਰ ਹੈ।"
+        reading: "ih merā puttar hai."
+        ipa: "eː˥ meːɾaː pʊt̪ːəɾ ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਪੁੱਤਰ ਵੱਡਾ ਹੈ।"
+        reading: "merā puttar vaḍḍā hai."
+        ipa: "meːɾaː pʊt̪ːəɾ ʋəɖːaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0110"
+    target: "ਪੁੱਤ"
+    reading: "putt"
+    ipa: "pʊt̪ː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਪੁੱਤ ਹੈ।"
+        reading: "ih merā putt hai."
+        ipa: "eː˥ meːɾaː pʊt̪ː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਪੁੱਤ ਛੋਟਾ ਹੈ।"
+        reading: "merā putt choṭā hai."
+        ipa: "meːɾaː pʊt̪ː tʃʰoːʈaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0111"
+    target: "ਪਤੀ"
+    target_scripts: { shahmukhi: "پتی" }
+    reading: "patī"
+    ipa: "pət̪iː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਪਤੀ ਹੈ।"
+        reading: "ih merā patī hai."
+        ipa: "eː˥ meːɾaː pət̪iː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਪਤੀ ਚੰਗਾ ਹੈ।"
+        reading: "merā patī caṅgā hai."
+        ipa: "meːɾaː pət̪iː tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0112"
+    target: "ਪਤਨੀ"
+    target_scripts: { shahmukhi: "پتنی" }
+    reading: "patnī"
+    ipa: "pət̪niː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਪਤਨੀ ਹੈ।"
+        reading: "ih merī patnī hai."
+        ipa: "eː˥ meːɾiː pət̪niː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਪਤਨੀ ਚੰਗੀ ਹੈ।"
+        reading: "merī patnī caṅgī hai."
+        ipa: "meːɾiː pət̪niː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0113"
+    target: "ਵਹੁਟੀ"
+    target_scripts: { shahmukhi: "وہٹی" }
+    reading: "vahuṭī"
+    ipa: "ʋɔː˥ʈiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਵਹੁਟੀ ਹੈ।"
+        reading: "ih merī vahuṭī hai."
+        ipa: "eː˥ meːɾiː ʋɔː˥ʈiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਵਹੁਟੀ ਚੰਗੀ ਹੈ।"
+        reading: "merī vahuṭī caṅgī hai."
+        ipa: "meːɾiː ʋɔː˥ʈiː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0114"
+    target: "ਦਾਦਾ"
+    target_scripts: { shahmukhi: "دادا" }
+    reading: "dādā"
+    ipa: "d̪aːd̪aː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਦਾਦਾ ਹੈ।"
+        reading: "ih merā dādā hai."
+        ipa: "eː˥ meːɾaː d̪aːd̪aː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਦਾਦਾ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā dādā ghar vicc hai."
+        ipa: "meːɾaː d̪aːd̪aː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0115"
+    target: "ਦਾਦੀ"
+    target_scripts: { shahmukhi: "دادی" }
+    reading: "dādī"
+    ipa: "d̪aːd̪iː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਦਾਦੀ ਹੈ।"
+        reading: "ih merī dādī hai."
+        ipa: "eː˥ meːɾiː d̪aːd̪iː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਦਾਦੀ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merī dādī ghar vicc hai."
+        ipa: "meːɾiː d̪aːd̪iː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0116"
+    target: "ਨਾਨਾ"
+    target_scripts: { shahmukhi: "نانا" }
+    reading: "nānā"
+    ipa: "naːnaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਨਾਨਾ ਹੈ।"
+        reading: "ih merā nānā hai."
+        ipa: "eː˥ meːɾaː naːnaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਨਾਨਾ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā nānā ghar vicc hai."
+        ipa: "meːɾaː naːnaː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0117"
+    target: "ਨਾਨੀ"
+    target_scripts: { shahmukhi: "نانی" }
+    reading: "nānī"
+    ipa: "naːniː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਨਾਨੀ ਹੈ।"
+        reading: "ih merī nānī hai."
+        ipa: "eː˥ meːɾiː naːniː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਨਾਨੀ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merī nānī ghar vicc hai."
+        ipa: "meːɾiː naːniː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0118"
+    target: "ਮਾਮਾ"
+    target_scripts: { shahmukhi: "ماماں" }
+    reading: "māmā"
+    ipa: "maːmaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਮਾਮਾ ਹੈ।"
+        reading: "ih merā māmā hai."
+        ipa: "eː˥ meːɾaː maːmaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਮਾਮਾ ਚੰਗਾ ਹੈ।"
+        reading: "merā māmā caṅgā hai."
+        ipa: "meːɾaː maːmaː tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0119"
+    target: "ਮਾਮੀ"
+    reading: "māmī"
+    ipa: "maːmiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਮਾਮੀ ਹੈ।"
+        reading: "ih merī māmī hai."
+        ipa: "eː˥ meːɾiː maːmiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਮਾਮੀ ਚੰਗੀ ਹੈ।"
+        reading: "merī māmī caṅgī hai."
+        ipa: "meːɾiː maːmiː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0120"
+    target: "ਮਾਸੀ"
+    target_scripts: { shahmukhi: "ماسی" }
+    reading: "māsī"
+    ipa: "maːsiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਮਾਸੀ ਹੈ।"
+        reading: "ih merī māsī hai."
+        ipa: "eː˥ meːɾiː maːsiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਮਾਸੀ ਚੰਗੀ ਹੈ।"
+        reading: "merī māsī caṅgī hai."
+        ipa: "meːɾiː maːsiː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0121"
+    target: "ਚਾਚਾ"
+    reading: "cācā"
+    ipa: "tʃaːtʃaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਚਾਚਾ ਹੈ।"
+        reading: "ih merā cācā hai."
+        ipa: "eː˥ meːɾaː tʃaːtʃaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਚਾਚਾ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā cācā ghar vicc hai."
+        ipa: "meːɾaː tʃaːtʃaː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0122"
+    target: "ਚਾਚੀ"
+    reading: "cācī"
+    ipa: "tʃaːtʃiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਚਾਚੀ ਹੈ।"
+        reading: "ih merī cācī hai."
+        ipa: "eː˥ meːɾiː tʃaːtʃiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਚਾਚੀ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merī cācī ghar vicc hai."
+        ipa: "meːɾiː tʃaːtʃiː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0123"
+    target: "ਤਾਇਆ"
+    reading: "tāiā"
+    ipa: "t̪aːɪaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਤਾਇਆ ਹੈ।"
+        reading: "ih merā tāiā hai."
+        ipa: "eː˥ meːɾaː t̪aːɪaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਤਾਇਆ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā tāiā ghar vicc hai."
+        ipa: "meːɾaː t̪aːɪaː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0124"
+    target: "ਭੂਆ"
+    reading: "bhūā"
+    ipa: "puː˥˩aː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਭੂਆ ਹੈ।"
+        reading: "ih merī bhūā hai."
+        ipa: "eː˥ meːɾiː puː˥˩aː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਭੂਆ ਚੰਗੀ ਹੈ।"
+        reading: "merī bhūā caṅgī hai."
+        ipa: "meːɾiː puː˥˩aː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0125"
+    target: "ਭਤੀਜਾ"
+    target_scripts: { shahmukhi: "بھتیجا" }
+    reading: "bhatījā"
+    ipa: "pə˥˩t̪iːdʒaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਭਤੀਜਾ ਹੈ।"
+        reading: "ih merā bhatījā hai."
+        ipa: "eː˥ meːɾaː pə˥˩t̪iːdʒaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਭਤੀਜਾ ਛੋਟਾ ਹੈ।"
+        reading: "merā bhatījā choṭā hai."
+        ipa: "meːɾaː pə˥˩t̪iːdʒaː tʃʰoːʈaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0126"
+    target: "ਭਤੀਜੀ"
+    target_scripts: { shahmukhi: "بھتیجی" }
+    reading: "bhatījī"
+    ipa: "pə˥˩t̪iːdʒiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਭਤੀਜੀ ਹੈ।"
+        reading: "ih merī bhatījī hai."
+        ipa: "eː˥ meːɾiː pə˥˩t̪iːdʒiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਭਤੀਜੀ ਛੋਟੀ ਹੈ।"
+        reading: "merī bhatījī choṭī hai."
+        ipa: "meːɾiː pə˥˩t̪iːdʒiː tʃʰoːʈiː ɦɛː."
+        bases:
+          - { word: "ਛੋਟੀ", ref: "pa-0043" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0127"
+    target: "ਸਹੁਰਾ"
+    reading: "sahurā"
+    ipa: "sɔː˥ɾaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਸਹੁਰਾ ਹੈ।"
+        reading: "ih merā sahurā hai."
+        ipa: "eː˥ meːɾaː sɔː˥ɾaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਸਹੁਰਾ ਚੰਗਾ ਹੈ।"
+        reading: "merā sahurā caṅgā hai."
+        ipa: "meːɾaː sɔː˥ɾaː tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0128"
+    target: "ਸੱਸ"
+    reading: "sass"
+    ipa: "səsː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਸੱਸ ਹੈ।"
+        reading: "ih merī sass hai."
+        ipa: "eː˥ meːɾiː səsː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਸੱਸ ਚੰਗੀ ਹੈ।"
+        reading: "merī sass caṅgī hai."
+        ipa: "meːɾiː səsː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0129"
+    target: "ਨੂੰਹ"
+    reading: "nūṁh"
+    ipa: "nũː˥"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਨੂੰਹ ਹੈ।"
+        reading: "ih merī nūṁh hai."
+        ipa: "eː˥ meːɾiː nũː˥ ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਨੂੰਹ ਚੰਗੀ ਹੈ।"
+        reading: "merī nūṁh caṅgī hai."
+        ipa: "meːɾiː nũː˥ tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0130"
+    target: "ਜਵਾਈ"
+    reading: "javāī"
+    ipa: "dʒəʋaːiː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਜਵਾਈ ਹੈ।"
+        reading: "ih merā javāī hai."
+        ipa: "eː˥ meːɾaː dʒəʋaːiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਜਵਾਈ ਚੰਗਾ ਹੈ।"
+        reading: "merā javāī caṅgā hai."
+        ipa: "meːɾaː dʒəʋaːiː tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0131"
+    target: "ਭਰਜਾਈ"
+    reading: "bharjāī"
+    ipa: "pə˥˩ɾdʒaːiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਭਰਜਾਈ ਹੈ।"
+        reading: "ih merī bharjāī hai."
+        ipa: "eː˥ meːɾiː pə˥˩ɾdʒaːiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਭਰਜਾਈ ਚੰਗੀ ਹੈ।"
+        reading: "merī bharjāī caṅgī hai."
+        ipa: "meːɾiː pə˥˩ɾdʒaːiː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0132"
+    target: "ਬੱਚਾ"
+    reading: "baccā"
+    ipa: "bətʃːaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਬੱਚਾ ਛੋਟਾ ਹੈ।"
+        reading: "ih baccā choṭā hai."
+        ipa: "eː˥ bətʃːaː tʃʰoːʈaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਬੱਚਾ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "baccā ghar vicc hai."
+        ipa: "bətʃːaː kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0133"
+    target: "ਮਾਪੇ"
+    target_scripts: { shahmukhi: "ماپے" }
+    reading: "māpe"
+    ipa: "maːpeː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੇ ਮਾਪੇ ਹਨ।"
+        reading: "ih mere māpe han."
+        ipa: "eː˥ meːɾeː maːpeː ɦən."
+        bases:
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੇ ਮਾਪੇ ਘਰ ਵਿੱਚ ਹਨ।"
+        reading: "mere māpe ghar vicc han."
+        ipa: "meːɾeː maːpeː kə˥˩ɾ ʋɪtʃː ɦən."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹਨ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0134"
+    target: "ਟੱਬਰ"
+    reading: "ṭabbar"
+    ipa: "ʈəbːəɾ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਟੱਬਰ ਹੈ।"
+        reading: "ih merā ṭabbar hai."
+        ipa: "eː˥ meːɾaː ʈəbːəɾ ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਸਾਰਾ ਟੱਬਰ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "sārā ṭabbar ghar vicc hai."
+        ipa: "saːɾaː ʈəbːəɾ kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0135"
+    target: "ਰਿਸ਼ਤੇਦਾਰ"
+    reading: "riśtedār"
+    ipa: "ɾɪʃt̪eːd̪aːɾ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਰਿਸ਼ਤੇਦਾਰ ਹੈ।"
+        reading: "ih merā riśtedār hai."
+        ipa: "eː˥ meːɾaː ɾɪʃt̪eːd̪aːɾ ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਰਿਸ਼ਤੇਦਾਰ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā riśtedār ghar vicc hai."
+        ipa: "meːɾaː ɾɪʃt̪eːd̪aːɾ kə˥˩ɾ ʋɪtʃː ɦɛː."
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0136"
+    target: "ਦੋਸਤ"
+    target_scripts: { shahmukhi: "دوست" }
+    reading: "dost"
+    ipa: "d̪oːst̪"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਦੋਸਤ ਹੈ।"
+        reading: "ih merā dost hai."
+        ipa: "eː˥ meːɾaː d̪oːst̪ ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਦੋਸਤ ਚੰਗਾ ਹੈ।"
+        reading: "merā dost caṅgā hai."
+        ipa: "meːɾaː d̪oːst̪ tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0137"
+    target: "ਲਾੜਾ"
+    target_scripts: { shahmukhi: "لاڑا" }
+    reading: "lāṛā"
+    ipa: "laːɽaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਲਾੜਾ ਹੈ।"
+        reading: "ih lāṛā hai."
+        ipa: "eː˥ laːɽaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਲਾੜਾ ਚੰਗਾ ਹੈ।"
+        reading: "lāṛā caṅgā hai."
+        ipa: "laːɽaː tʃəŋɡaː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0138"
+    target: "ਲਾੜੀ"
+    target_scripts: { shahmukhi: "لاڑی" }
+    reading: "lāṛī"
+    ipa: "laːɽiː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਲਾੜੀ ਹੈ।"
+        reading: "ih lāṛī hai."
+        ipa: "eː˥ laːɽiː ɦɛː."
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਲਾੜੀ ਚੰਗੀ ਹੈ।"
+        reading: "lāṛī caṅgī hai."
+        ipa: "laːɽiː tʃəŋɡiː ɦɛː."
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
