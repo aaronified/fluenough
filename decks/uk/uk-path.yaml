@@ -191,7 +191,8 @@ units:
       - { id: "body-heard", text: { "en": "A short spoken passage in Ukrainian on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Ukrainian on the theme body" } }
-  - planned: { id: "uk-places", theme: "places", words: 46 }
+  - decks: ["uk-places", "*"]
+    words: 46
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Ukrainian on the theme places" } }
     reading_passages:
