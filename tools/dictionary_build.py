@@ -135,7 +135,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         hk = dl.fold(e["h"], cfg)
         hkeys = [hk] + [dl.fold(x, cfg) for x in e.get("hf", [])]
         if "rd" in e:
-            hkeys.append(dl.fold(e["rd"], cfg))
+            hkeys.extend(dl.reading_keys(e["rd"], cfg))
         for k in dict.fromkeys(hkeys):
             if n not in key_rows(k)[0]:
                 key_rows(k)[0].append(n)

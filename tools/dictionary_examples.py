@@ -35,8 +35,8 @@ from __future__ import annotations
 import argparse
 import json
 import math
-import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -44,12 +44,27 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import dictionary_lib as dl  # noqa: E402
 
-WORD = re.compile(r"[^\W\d_]+")
 RARE_BELOW = 3
 
 
 def words(text: str) -> list[str]:
-    return WORD.findall(dl.nfc(text).lower())
+    """The lower-case words of [text]: runs of letters and of the combining
+    marks that belong to them. In the Indic scripts the vowel signs, the virama
+    and the nukta are marks (categories Mc and Mn, which `\\w` does not match),
+    so a letters-only pattern would cut a Bengali word at every sign; a mark
+    with no letter before it ends nothing and starts nothing."""
+    out: list[str] = []
+    cur: list[str] = []
+    for c in dl.nfc(text).lower():
+        cat = unicodedata.category(c)
+        if cat[0] == "L" or (cat[0] == "M" and cur):
+            cur.append(c)
+        elif cur:
+            out.append("".join(cur))
+            cur = []
+    if cur:
+        out.append("".join(cur))
+    return out
 
 
 class Linker:
