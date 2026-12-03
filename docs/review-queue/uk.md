@@ -78,3 +78,19 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | unit-level | things (k=21) | word | подушка (pillow) is left out: en.wiktionary gives both поду́шка and по́душка with no preference, so the stress is not settled; add it when a source settles the stress | UK-3 | 2026-12-03 |
 | uk-2982 | animals | meaning | кіт is glossed male cat (tomcat) because the dump gives only that sense; confirm кіт is not the everyday word for a cat of either sex for a learner | UK-3 | 2026-12-03 |
 | uk-2987 | animals | meaning | вівця is glossed sheep; the dump gives sheep and ewe, the female: confirm sheep is the learner word | UK-3 | 2026-12-03 |
+| uk-1731 | adverbs | stress | Stress taken as за́вжди, the first form en.wiktionary gives; завжди́ is listed as colloquial. Confirm the first form is the one a learner should meet. | UK-2 | 2026-12-03 |
+| uk-1739 | adverbs | stress | Stress taken as та́кож, the first form en.wiktionary gives; тако́ж is also listed. Confirm. | UK-2 | 2026-12-03 |
+| uk-1753 | adverbs | stress | Stress taken as ма́буть, the first form en.wiktionary gives; мабу́ть is also listed. Confirm. | UK-2 | 2026-12-03 |
+| uk-1756 | adverbs | meaning | Glossed definitely, without fail (the dump's second sense); its first sense is obligatorily. Confirm the learner sense. | UK-2 | 2026-12-03 |
+| uk-2001 | location | note | The note says у is the usual form and в comes before a vowel (в Україні); confirm the rule a learner should be given, given the exceptions in the dump. | UK-2 | 2026-12-03 |
+| uk-2002 | location | note | The note says в is used before a vowel; confirm the wording and the example в Україні. | UK-2 | 2026-12-03 |
+| uk-1405 | pronouns | meaning | Glossed lady, madam, Mrs as a title; the dump gives no example with a name. Confirm the gloss suits a learner. | UK-2 | 2026-12-03 |
+| uk-1463 | family | note | Glossed father-in-law (wife's father) and the note contrasts it with свекор; confirm the kinship wording. | UK-2 | 2026-12-03 |
+| uk-1464 | family | note | Glossed a woman's mother-in-law (husband's mother only); confirm the wording against свекор. | UK-2 | 2026-12-03 |
+| uk-1818 | quantities | meaning | Glossed heap, pile; the dump's other sense is a group or crowd. Confirm the learner sense. | UK-2 | 2026-12-03 |
+| uk-1820 | quantities | note | Glossed percent; the dump's other sense is interest or rate. Confirm the learner sense. | UK-2 | 2026-12-03 |
+| uk-2072 | more-verbs | note | The note gives попла́вати as the perfective partner, as the dump states it; confirm the partner for a learner. | UK-2 | 2026-12-03 |
+| uk-2096 | more-verbs | note | The note gives поспівати as the perfective partner, as the dump states it; this sense is 'to sing for a while'. Confirm. | UK-2 | 2026-12-03 |
+| uk-2091 | more-verbs | note | No aspect partner is given: the dump's partner is not usable. Confirm the gloss to try hard. | UK-2 | 2026-12-03 |
+| uk-2148 | work | note | The note calls студент the male student; confirm the feminine студентка as the learner's form. | UK-2 | 2026-12-03 |
+| unit-level | location | word | посеред was left out: the candidate report gives three stress variants and en.wiktionary has no entry for it; add it once its stress is confirmed | UK-2 | 2026-12-03 |
