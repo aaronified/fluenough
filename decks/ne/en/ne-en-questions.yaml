@@ -1,0 +1,125 @@
+schema: 1
+id: "ne-en-questions"
+kind: "layer"
+core: "ne-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes, no and questions"
+license: "CC-BY-SA-4.0"
+description: "Nepali question words and the words for yes and no: when, why, how, which, whose, who, and the particles that end a question. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-1000":
+    native: "when?"
+    notes:
+      "n1": "The question word for time. For a place use कहाँ (kahām̐); for a reason use किन (kina)."
+    examples:
+      "कहिले हो?":
+        native: "When is it?"
+        bases:
+          "कहिले": "when"
+          "हो": "is"
+  "ne-1001":
+    native: "why?"
+    notes:
+      "n1": "The question word for why. Before होइन (hoina) it means 'why not?'."
+    examples:
+      "किन होइन?":
+        native: "Why not?"
+        bases:
+          "किन": "why"
+          "होइन": "not"
+  "ne-1002":
+    native: "how? in what way?"
+    notes:
+      "n1": "The question word for the way something is done. For what something is like, use कस्तो (kasto)."
+  "ne-1003":
+    native: "how? what kind of?"
+    notes:
+      "n1": "Asks what a thing is like. Put it before हो (ho) to ask 'what is it like?': पानी (pānī) कस्तो (kasto) हो (ho)?"
+    examples:
+      "कस्तो हो?":
+        native: "What is it like?"
+        bases:
+          "कस्तो": "what kind"
+          "हो": "is"
+      "पानी कस्तो हो?":
+        native: "What is the water like?"
+        bases:
+          "कस्तो": "what kind"
+          "हो": "is"
+          "पानी": "water"
+  "ne-1004":
+    native: "how many? how much?"
+    notes:
+      "n1": "Asks a number or an amount. It goes before a noun, or alone with हो (ho) for 'how much is it?'."
+    examples:
+      "यो कति हो?":
+        native: "How much is this?"
+        bases:
+          "यो": "this"
+          "कति": "how many"
+          "हो": "is"
+  "ne-1005":
+    native: "which?"
+    notes:
+      "n1": "It comes before a noun, as in कुन (kuna) घर (ghar) हो (ho)?, which house is it?"
+    examples:
+      "कुन घर हो?":
+        native: "Which house is it?"
+        bases:
+          "कुन": "which"
+          "हो": "is"
+          "घर": "house"
+  "ne-1006":
+    native: "whose?"
+    notes:
+      "n1": "The genitive of को (ko), who. It comes before a noun, as in यो (yo) कसको (kasko) घर (ghar) हो (ho)?"
+    examples:
+      "यो कसको घर हो?":
+        native: "Whose house is this?"
+        bases:
+          "यो": "this"
+          "कसको": "whose"
+          "घर": "house"
+          "हो": "is"
+  "ne-1007":
+    native: "whom? to whom?"
+    notes:
+      "n1": "The object form of को (ko): whom, or to whom. Compare कसले (kasle)."
+  "ne-1008":
+    native: "who? (ergative)"
+    notes:
+      "n1": "The -ले (le) form of को (ko): who as the doer of a past tense action that has an object. Compare कसलाई (kaslāī)."
+  "ne-1009":
+    native: "no (nasal, informal)"
+    notes:
+      "n1": "A short, informal 'no', said through the nose. Compare होइन (hoina), the usual 'no' with a noun."
+    examples:
+      "अहँ, म होइन।":
+        native: "No, not me."
+        bases:
+          "म": "I"
+          "होइन": "not"
+          "अहँ": "no"
+  "ne-1010":
+    native: "yes? pardon? sir (polite)"
+    notes:
+      "n1": "A polite answer when someone calls you or asks you to repeat, like 'yes?' or 'pardon?'. It is also a polite word for 'sir'."
+    examples:
+      "हजुर, के हो?":
+        native: "Yes? What is it?"
+        bases:
+          "हजुर": "yes? pardon?"
+          "हो": "is"
+          "के": "what"
+  "ne-1011":
+    native: "and...? (question particle)"
+    notes:
+      "n1": "Put at the end of a question to make it emphatic, or to ask 'and you?' after someone has asked you the same thing."
+    examples:
+      "यो पानी हो नि?":
+        native: "This is water, isn't it?"
+        bases:
+          "यो": "this"
+          "नि": "question tag: and...?"
+          "हो": "is"
+          "पानी": "water"
