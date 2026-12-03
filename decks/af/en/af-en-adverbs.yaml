@@ -1,0 +1,950 @@
+schema: 1
+id: "af-en-adverbs"
+kind: "layer"
+core: "af-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adverbs"
+license: "CC-BY-SA-4.0"
+description: "Adverbs for how often, how, how sure and where: always, never, often, sometimes, almost, already, still, now, also, so, too, gladly, easily, quickly, maybe, of course, together, away, at home, everywhere, somewhere, nowhere and more. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1720":
+    native: "always"
+    notes:
+      "n1": "Altyd is 'always'. It usually sits right after the verb: ek eet altyd hier (I always eat here)."
+    examples:
+      "Ek eet altyd hier.":
+        native: "I always eat here."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "altyd": "always"
+          "hier": "here"
+      "Sy kom altyd.":
+        native: "She always comes."
+        bases:
+          "Sy": "she"
+          "kom": "to come"
+          "altyd": "always"
+  "af-1721":
+    native: "never"
+    notes:
+      "n1": "Nooit is 'never'. When more words follow the verb, the clause usually ends with nie: ek is nooit hier nie (I am never here). It looks like Dutch nooit."
+    examples:
+      "Ek is nooit hier nie.":
+        native: "I am never here."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "nooit": "never"
+          "hier": "here"
+          "nie": "not"
+      "Hy kom nooit.":
+        native: "He never comes."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "nooit": "never"
+  "af-1722":
+    native: "often"
+    notes:
+      "n1": "Dikwels is 'often'. It sits right after the verb, as altyd does."
+    examples:
+      "Ek speel dikwels hier.":
+        native: "I often play here."
+        bases:
+          "Ek": "I"
+          "speel": "to play"
+          "dikwels": "often"
+          "hier": "here"
+      "Ons kuier dikwels.":
+        native: "We often visit."
+        bases:
+          "Ons": "we; our"
+          "kuier": "to visit"
+          "dikwels": "often"
+  "af-1723":
+    native: "sometimes"
+    notes:
+      "n1": "Soms is 'sometimes'. At the start of a clause the verb comes next: soms werk ek hier (sometimes I work here)."
+    examples:
+      "Soms werk ek hier.":
+        native: "Sometimes I work here."
+        bases:
+          "Soms": "sometimes"
+          "werk": "to work"
+          "ek": "I"
+          "hier": "here"
+      "Hy slaap soms.":
+        native: "He sleeps sometimes."
+        bases:
+          "Hy": "he"
+          "slaap": "to sleep"
+          "soms": "sometimes"
+  "af-1724":
+    native: "seldom; rarely"
+    notes:
+      "n1": "Selde is 'seldom' or 'rarely'. It sits right after the verb."
+    examples:
+      "Sy kom selde.":
+        native: "She rarely comes."
+        bases:
+          "Sy": "she"
+          "kom": "to come"
+          "selde": "seldom; rarely"
+      "Ons kuier selde.":
+        native: "We rarely visit."
+        bases:
+          "Ons": "we; our"
+          "kuier": "to visit"
+          "selde": "seldom; rarely"
+  "af-1725":
+    native: "sometimes; occasionally"
+    notes:
+      "n1": "Partykeer is another word for 'sometimes'. The first part, party, means 'some'."
+    examples:
+      "Partykeer slaap ek hier.":
+        native: "Sometimes I sleep here."
+        bases:
+          "Partykeer": "sometimes; occasionally"
+          "slaap": "to sleep"
+          "ek": "I"
+          "hier": "here"
+      "Ons braai partykeer.":
+        native: "We occasionally braai."
+        bases:
+          "Ons": "we; our"
+          "braai": "to grill over a fire; to braai"
+          "partykeer": "sometimes; occasionally"
+  "af-1726":
+    native: "usually; normally"
+    notes:
+      "n1": "Gewoonlik is 'usually'. It is built from the word gewoon (ordinary) and looks like Dutch gewoonlijk."
+    examples:
+      "Ek eet gewoonlik hier.":
+        native: "I usually eat here."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "gewoonlik": "usually; normally"
+          "hier": "here"
+      "Hy werk gewoonlik hier.":
+        native: "He usually works here."
+        bases:
+          "Hy": "he"
+          "werk": "to work"
+          "gewoonlik": "usually; normally"
+          "hier": "here"
+  "af-1727":
+    native: "almost"
+    notes:
+      "n1": "Amper is 'almost'. It sits before the word it softens: amper groot means 'almost big'."
+    examples:
+      "Ek is amper hier.":
+        native: "I am almost here."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "amper": "almost"
+          "hier": "here"
+      "Die kind is amper groot.":
+        native: "The child is almost big."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "is": "is"
+          "amper": "almost"
+          "groot": "big"
+  "af-1728":
+    native: "almost"
+    notes:
+      "n1": "Byna is 'almost', a second word for amper. The two can be swapped."
+    examples:
+      "Dit is byna goed.":
+        native: "It is almost good."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "byna": "almost"
+          "goed": "good"
+      "Ons is byna hier.":
+        native: "We are almost here."
+        bases:
+          "Ons": "we; our"
+          "is": "is"
+          "byna": "almost"
+          "hier": "here"
+  "af-1729":
+    native: "already"
+    notes:
+      "n1": "Al is 'already'. It sits after the verb or the object: hy het dit al (he already has it)."
+    examples:
+      "Ek is al hier.":
+        native: "I am already here."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "al": "already"
+          "hier": "here"
+      "Hy het dit al.":
+        native: "He already has it."
+        bases:
+          "Hy": "he"
+          "het": "have; has"
+          "dit": "it; this"
+          "al": "already"
+  "af-1730":
+    native: "still; yet"
+    notes:
+      "n1": "Nog is 'still' (ek is nog hier) and, with nie, 'not yet' (ek weet nog nie). The g is said like the ch in Scottish 'loch'."
+    examples:
+      "Ek is nog hier.":
+        native: "I am still here."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "nog": "still; yet"
+          "hier": "here"
+      "Ek weet nog nie.":
+        native: "I do not know yet."
+        bases:
+          "Ek": "I"
+          "weet": "to know (a fact)"
+          "nog": "still; yet"
+          "nie": "not"
+  "af-1731":
+    native: "now"
+    notes:
+      "n1": "Nou is 'now', at this moment. It can start a sentence: nou eet ons (now we eat)."
+    examples:
+      "Ek werk nou.":
+        native: "I work now."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "nou": "now"
+      "Ons gaan nou.":
+        native: "We are going now."
+        bases:
+          "Ons": "we; our"
+          "gaan": "to go"
+          "nou": "now"
+  "af-1732":
+    native: "then"
+    notes:
+      "n1": "Dan is 'then', next in a series. It starts the clause and the verb follows: dan eet ons kos (then we eat food)."
+    examples:
+      "Dan eet ons kos.":
+        native: "Then we eat food."
+        bases:
+          "Dan": "then"
+          "eet": "to eat"
+          "ons": "we; our"
+          "kos": "food"
+      "Dan kom hy.":
+        native: "Then he comes."
+        bases:
+          "Dan": "then"
+          "kom": "to come"
+          "hy": "he"
+  "af-1733":
+    native: "also; too"
+    notes:
+      "n1": "Ook is 'also' or 'too'. It sits after the verb: ek eet ook (I eat too). The oo is a long vowel."
+    examples:
+      "Hy kom ook.":
+        native: "He is coming too."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "ook": "also; too"
+      "Ek eet ook.":
+        native: "I eat too."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "ook": "also; too"
+  "af-1734":
+    native: "only; just"
+    notes:
+      "n1": "Net is 'only' or 'just' and goes before the word it limits: net water means 'only water'."
+    examples:
+      "Ek het net water.":
+        native: "I have only water."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "net": "only; just"
+          "water": "water"
+      "Dit is net water.":
+        native: "It is just water."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "net": "only; just"
+          "water": "water"
+  "af-1735":
+    native: "so; like this"
+    notes:
+      "n1": "So is 'so' for degree (so groot, so big) and 'like this' for manner (doen dit so, do it like this)."
+    examples:
+      "Dit is so groot.":
+        native: "It is so big."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "so": "so; like this"
+          "groot": "big"
+      "Ek doen dit so.":
+        native: "I do it like this."
+        bases:
+          "Ek": "I"
+          "doen": "to do"
+          "dit": "it; this"
+          "so": "so; like this"
+  "af-1736":
+    native: "too (excessively)"
+    notes:
+      "n1": "Te means 'too' in the sense of 'more than enough': te groot is 'too big'. It is said with a short, weak e."
+    examples:
+      "Dit is te groot.":
+        native: "It is too big."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "te": "too (excessively)"
+          "groot": "big"
+      "Die huis is te klein.":
+        native: "The house is too small."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "te": "too (excessively)"
+          "klein": "small"
+  "af-1737":
+    native: "gladly; with pleasure"
+    notes:
+      "n1": "Graag with a verb means 'gladly', and is the usual way to say you like doing something: ek help jou graag (I am glad to help you). The g is like the ch in Scottish 'loch'."
+    examples:
+      "Ek help jou graag.":
+        native: "I gladly help you."
+        bases:
+          "Ek": "I"
+          "help": "to help"
+          "jou": "your; you"
+          "graag": "gladly; with pleasure"
+      "Ons speel graag hier.":
+        native: "We like playing here."
+        bases:
+          "Ons": "we; our"
+          "speel": "to play"
+          "graag": "gladly; with pleasure"
+          "hier": "here"
+  "af-1738":
+    native: "nice; good; tasty"
+    notes:
+      "n1": "Lekker is a very common 'nice' or 'good', for food, for a place or for a feeling: die kos is lekker (the food is tasty)."
+    examples:
+      "Die kos is lekker.":
+        native: "The food is tasty."
+        bases:
+          "Die": "the"
+          "kos": "food"
+          "is": "is"
+          "lekker": "nice; good; tasty"
+      "Dit is lekker hier.":
+        native: "It is nice here."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "lekker": "nice; good; tasty"
+          "hier": "here"
+  "af-1739":
+    native: "easily"
+    notes:
+      "n1": "Maklik is 'easily'. It sits after the verb: hy leer maklik (he learns easily)."
+    examples:
+      "Hy leer maklik.":
+        native: "He learns easily."
+        bases:
+          "Hy": "he"
+          "leer": "to learn"
+          "maklik": "easily"
+      "Ek lees dit maklik.":
+        native: "I read it easily."
+        bases:
+          "Ek": "I"
+          "lees": "to read"
+          "dit": "it; this"
+          "maklik": "easily"
+  "af-1740":
+    native: "quickly; soon"
+    notes:
+      "n1": "Gou is 'quick' or 'quickly'. Kom gou! is 'come quickly!'."
+    examples:
+      "Kom gou.":
+        native: "Come quickly."
+        bases:
+          "Kom": "to come"
+          "gou": "quickly; soon"
+      "Ek kom gou.":
+        native: "I am coming quickly."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "gou": "quickly; soon"
+  "af-1741":
+    native: "exactly"
+    notes:
+      "n1": "Presies is 'exactly' or 'precisely': ek weet presies means 'I know exactly'."
+    examples:
+      "Ek weet presies.":
+        native: "I know exactly."
+        bases:
+          "Ek": "I"
+          "weet": "to know (a fact)"
+          "presies": "exactly"
+      "Dit is presies vyf.":
+        native: "It is exactly five."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "presies": "exactly"
+          "vyf": "five"
+  "af-1742":
+    native: "probably"
+    notes:
+      "n1": "Seker as an adverb is 'probably': hy is seker hier means 'he is probably here'."
+    examples:
+      "Hy is seker hier.":
+        native: "He is probably here."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "seker": "probably"
+          "hier": "here"
+      "Sy kom seker.":
+        native: "She is probably coming."
+        bases:
+          "Sy": "she"
+          "kom": "to come"
+          "seker": "probably"
+  "af-1743":
+    native: "surely; certainly"
+    notes:
+      "n1": "Sekerlik is 'surely' or 'certainly'. It is built from seker with the ending -lik."
+    examples:
+      "Ek kom sekerlik.":
+        native: "I am certainly coming."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "sekerlik": "surely; certainly"
+      "Dit is sekerlik goed.":
+        native: "It is surely good."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "sekerlik": "surely; certainly"
+          "goed": "good"
+  "af-1744":
+    native: "maybe"
+    notes:
+      "n1": "Miskien is 'maybe'. It starts the clause and the verb follows: miskien kom hy. It looks like Dutch misschien."
+    examples:
+      "Miskien kom hy.":
+        native: "Maybe he is coming."
+        bases:
+          "Miskien": "maybe"
+          "kom": "to come"
+          "hy": "he"
+      "Miskien is dit goed.":
+        native: "Maybe it is good."
+        bases:
+          "Miskien": "maybe"
+          "is": "is"
+          "dit": "it; this"
+          "goed": "good"
+  "af-1745":
+    native: "perhaps; maybe"
+    notes:
+      "n1": "Dalk is a short word for 'perhaps', the same as miskien in use. It starts the clause: dalk kom ek."
+    examples:
+      "Dalk kom ek.":
+        native: "Perhaps I am coming."
+        bases:
+          "Dalk": "perhaps; maybe"
+          "kom": "to come"
+          "ek": "I"
+      "Dalk is hy hier.":
+        native: "Perhaps he is here."
+        bases:
+          "Dalk": "perhaps; maybe"
+          "is": "is"
+          "hy": "he"
+          "hier": "here"
+  "af-1746":
+    native: "probably"
+    notes:
+      "n1": "Waarskynlik is 'probably'. It sits after the verb: hy kom waarskynlik. The w is said like English v."
+    examples:
+      "Hy kom waarskynlik.":
+        native: "He is probably coming."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "waarskynlik": "probably"
+      "Dit is waarskynlik goed.":
+        native: "It is probably good."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "waarskynlik": "probably"
+          "goed": "good"
+  "af-1747":
+    native: "naturally; of course"
+    notes:
+      "n1": "Natuurlik means 'naturally' and, in speech, 'of course': ja, natuurlik. It looks like Dutch natuurlijk."
+    examples:
+      "Ja, natuurlik.":
+        native: "Yes, of course."
+        bases:
+          "Ja": "yes"
+          "natuurlik": "naturally; of course"
+      "Natuurlik is dit goed.":
+        native: "Of course it is good."
+        bases:
+          "Natuurlik": "naturally; of course"
+          "is": "is"
+          "dit": "it; this"
+          "goed": "good"
+  "af-1748":
+    native: "actually; really"
+    notes:
+      "n1": "Eintlik is 'actually' or 'really'. It softens a question or adds a contrast: wat wil jy eintlik? (what do you actually want?)."
+    examples:
+      "Wat wil jy eintlik?":
+        native: "What do you actually want?"
+        bases:
+          "Wat": "what"
+          "wil": "to want"
+          "jy": "you"
+          "eintlik": "actually; really"
+      "Ek weet eintlik nie.":
+        native: "I do not actually know."
+        bases:
+          "Ek": "I"
+          "weet": "to know (a fact)"
+          "eintlik": "actually; really"
+          "nie": "not"
+  "af-1749":
+    native: "however"
+    notes:
+      "n1": "Egter is 'however'. It usually sits right after the verb: dit is egter goed (it is, however, good)."
+    examples:
+      "Die huis is egter groot.":
+        native: "The house is, however, big."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "egter": "however"
+          "groot": "big"
+      "Hy kom egter nie.":
+        native: "He is not coming, however."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "egter": "however"
+          "nie": "not"
+  "af-1750":
+    native: "indeed"
+    notes:
+      "n1": "Inderdaad is 'indeed' and can stand alone as a reply: ja, inderdaad."
+    examples:
+      "Dit is inderdaad goed.":
+        native: "It is indeed good."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "inderdaad": "indeed"
+          "goed": "good"
+      "Ja, inderdaad.":
+        native: "Yes, indeed."
+        bases:
+          "Ja": "yes"
+          "inderdaad": "indeed"
+  "af-1751":
+    native: "enough"
+    notes:
+      "n1": "Genoeg is 'enough'. It goes before the noun it counts: genoeg water means 'enough water'. The g are both said like ch in Scottish 'loch'."
+    examples:
+      "Dit is genoeg.":
+        native: "That is enough."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "genoeg": "enough"
+      "Ek het genoeg water.":
+        native: "I have enough water."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "genoeg": "enough"
+          "water": "water"
+  "af-1752":
+    native: "together; along"
+    notes:
+      "n1": "Saam is 'together': ons eet saam. Kom saam! means 'come along!'. The aa is a long vowel."
+    examples:
+      "Ons eet saam.":
+        native: "We eat together."
+        bases:
+          "Ons": "we; our"
+          "eet": "to eat"
+          "saam": "together; along"
+      "Kom saam.":
+        native: "Come along."
+        bases:
+          "Kom": "to come"
+          "saam": "together; along"
+  "af-1753":
+    native: "away"
+    notes:
+      "n1": "Weg is 'away': ek gaan weg means 'I am going away'. The g is said like ch in Scottish 'loch'."
+    examples:
+      "Ek gaan weg.":
+        native: "I am going away."
+        bases:
+          "Ek": "I"
+          "gaan": "to go"
+          "weg": "away"
+      "Hy loop weg.":
+        native: "He walks away."
+        bases:
+          "Hy": "he"
+          "loop": "to walk"
+          "weg": "away"
+  "af-1754":
+    native: "over; past"
+    notes:
+      "n1": "Verby is 'over' or 'past': dit is verby means 'it is over'."
+    examples:
+      "Dit is verby.":
+        native: "It is over."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "verby": "over; past"
+      "Dit is nou verby.":
+        native: "It is over now."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "nou": "now"
+          "verby": "over; past"
+  "af-1755":
+    native: "at home"
+    notes:
+      "n1": "Tuis is 'at home' and is not the same as huis, 'house': ek is tuis means 'I am at home'."
+    examples:
+      "Ek is tuis.":
+        native: "I am at home."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "tuis": "at home"
+      "Ek bly tuis.":
+        native: "I stay at home."
+        bases:
+          "Ek": "I"
+          "bly": "to live (somewhere); to stay"
+          "tuis": "at home"
+  "af-1756":
+    native: "everywhere"
+    notes:
+      "n1": "Oral is 'everywhere'. It comes after the thing it describes: daar is water oral."
+    examples:
+      "Daar is water oral.":
+        native: "There is water everywhere."
+        bases:
+          "Daar": "there"
+          "is": "is"
+          "water": "water"
+          "oral": "everywhere"
+      "Ek sien dit oral.":
+        native: "I see it everywhere."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "dit": "it; this"
+          "oral": "everywhere"
+  "af-1757":
+    native: "somewhere"
+    notes:
+      "n1": "Iewers is 'somewhere'. The w is said like English v. It matches iemand (someone) and iets (something)."
+    examples:
+      "Hy is iewers hier.":
+        native: "He is somewhere here."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "iewers": "somewhere"
+          "hier": "here"
+      "Ek sien hom iewers.":
+        native: "I see him somewhere."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "hom": "him"
+          "iewers": "somewhere"
+  "af-1758":
+    native: "nowhere"
+    notes:
+      "n1": "Nêrens is 'nowhere'. The ê is a long vowel. It matches niemand (nobody) and niks (nothing)."
+    examples:
+      "Hy is nêrens.":
+        native: "He is nowhere."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "nêrens": "nowhere"
+      "Ek sien dit nêrens.":
+        native: "I see it nowhere."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "dit": "it; this"
+          "nêrens": "nowhere"
+  "af-1759":
+    native: "elsewhere"
+    notes:
+      "n1": "Elders is 'elsewhere' or 'somewhere else': ons eet elders means 'we eat somewhere else'."
+    examples:
+      "Hy is elders.":
+        native: "He is elsewhere."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "elders": "elsewhere"
+      "Ons eet elders.":
+        native: "We eat elsewhere."
+        bases:
+          "Ons": "we; our"
+          "eet": "to eat"
+          "elders": "elsewhere"
+  "af-1760":
+    native: "suddenly"
+    notes:
+      "n1": "Skielik is 'suddenly'. It sits after the verb: hy loop skielik weg (he suddenly walks away)."
+    examples:
+      "Hy loop skielik weg.":
+        native: "He suddenly walks away."
+        bases:
+          "Hy": "he"
+          "loop": "to walk"
+          "skielik": "suddenly"
+          "weg": "away"
+      "Ek sien hom skielik.":
+        native: "I suddenly see him."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "hom": "him"
+          "skielik": "suddenly"
+  "af-1761":
+    native: "at least"
+    notes:
+      "n1": "Minstens is 'at least' and goes before a number: minstens twee means 'at least two'."
+    examples:
+      "Ek het minstens twee.":
+        native: "I have at least two."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "minstens": "at least"
+          "twee": "two"
+      "Ons het minstens een.":
+        native: "We have at least one."
+        bases:
+          "Ons": "we; our"
+          "het": "have; has"
+          "minstens": "at least"
+          "een": "one"
+  "af-1762":
+    native: "only"
+    notes:
+      "n1": "Slegs is 'only', a little more formal than net: slegs een means 'only one'."
+    examples:
+      "Ek het slegs een.":
+        native: "I have only one."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "slegs": "only"
+          "een": "one"
+      "Slegs jy weet dit.":
+        native: "Only you know it."
+        bases:
+          "Slegs": "only"
+          "jy": "you"
+          "weet": "to know (a fact)"
+          "dit": "it; this"
+  "af-1763":
+    native: "barely; hardly"
+    notes:
+      "n1": "Skaars is 'barely' or 'hardly': ek verstaan skaars means 'I hardly understand'."
+    examples:
+      "Ek verstaan skaars.":
+        native: "I hardly understand."
+        bases:
+          "Ek": "I"
+          "verstaan": "to understand"
+          "skaars": "barely; hardly"
+      "Hy praat skaars.":
+        native: "He hardly speaks."
+        bases:
+          "Hy": "he"
+          "praat": "to talk; to speak"
+          "skaars": "barely; hardly"
+  "af-1764":
+    native: "indeed (positive emphasis)"
+    notes:
+      "n1": "Wel adds positive emphasis and is the opposite of nie: ek weet wel means 'I do know'. It is often heard against a nie."
+    examples:
+      "Ek weet wel.":
+        native: "I do know."
+        bases:
+          "Ek": "I"
+          "weet": "to know (a fact)"
+          "wel": "indeed (positive emphasis)"
+      "Hy kom wel.":
+        native: "He is coming indeed."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "wel": "indeed (positive emphasis)"
+  "af-1765":
+    native: "rather; preferably"
+    notes:
+      "n1": "Liewer is 'rather' in the sense of 'preferably': ek eet liewer hier means 'I would rather eat here'."
+    examples:
+      "Ek eet liewer hier.":
+        native: "I would rather eat here."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "liewer": "rather; preferably"
+          "hier": "here"
+      "Ek werk liewer hier.":
+        native: "I would rather work here."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "liewer": "rather; preferably"
+          "hier": "here"
+  "af-1766":
+    native: "first; at first"
+    notes:
+      "n1": "Eers is 'first' in time, 'at first'. It starts the clause or follows the verb: eers eet ons."
+    examples:
+      "Eers eet ons.":
+        native: "First we eat."
+        bases:
+          "Eers": "first; at first"
+          "eet": "to eat"
+          "ons": "we; our"
+      "Ek eet eers.":
+        native: "I eat first."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "eers": "first; at first"
+  "af-1767":
+    native: "afterwards; after that"
+    notes:
+      "n1": "Daarna is 'afterwards'. It is built from daar (there) and na (after). It comes after eers in a series: eers dit, daarna dit."
+    examples:
+      "Daarna eet ons.":
+        native: "Afterwards we eat."
+        bases:
+          "Daarna": "afterwards; after that"
+          "eet": "to eat"
+          "ons": "we; our"
+      "Hy kom daarna.":
+        native: "He comes afterwards."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "daarna": "afterwards; after that"
+  "af-1768":
+    native: "all right; okay"
+    notes:
+      "n1": "Ôraait is 'all right' and is used as a short reply, as 'okay' is in English. It is the spelling of English 'all right'."
+    examples:
+      "Ôraait, ons gaan.":
+        native: "All right, we are going."
+        bases:
+          "Ôraait": "all right; okay"
+          "ons": "we; our"
+          "gaan": "to go"
+      "Dit is ôraait.":
+        native: "It is all right."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "ôraait": "all right; okay"
+  "af-1769":
+    native: "free; without charge"
+    notes:
+      "n1": "Gratis is 'free of charge', as in die water is gratis. It is the same word as in English and Dutch."
+    examples:
+      "Dit is gratis.":
+        native: "It is free."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "gratis": "free; without charge"
+      "Die water is gratis.":
+        native: "The water is free."
+        bases:
+          "Die": "the"
+          "water": "water"
+          "is": "is"
+          "gratis": "free; without charge"
+  "af-1770":
+    native: "along; with"
+    notes:
+      "n1": "Mee is 'along', and is the adverb form of met (with): kom mee means 'come along'. It is used when you go with someone."
+    examples:
+      "Kom mee.":
+        native: "Come along."
+        bases:
+          "Kom": "to come"
+          "mee": "along; with"
+      "Gaan jy mee?":
+        native: "Are you coming along?"
+        bases:
+          "Gaan": "to go"
+          "jy": "you"
+          "mee": "along; with"
+  "af-1771":
+    native: "differently; otherwise"
+    notes:
+      "n1": "Anders is 'differently' or 'otherwise': ek doen dit anders means 'I do it differently'."
+    examples:
+      "Ek doen dit anders.":
+        native: "I do it differently."
+        bases:
+          "Ek": "I"
+          "doen": "to do"
+          "dit": "it; this"
+          "anders": "differently; otherwise"
+      "Hy praat anders.":
+        native: "He speaks differently."
+        bases:
+          "Hy": "he"
+          "praat": "to talk; to speak"
+          "anders": "differently; otherwise"
