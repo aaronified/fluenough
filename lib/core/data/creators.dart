@@ -258,7 +258,9 @@ Legacy? _readLegacy(Object? raw, String path, KindsProblems problems) {
           kind: LegacyKind.parse(item['kind']),
           texts: texts,
           year: plainInt(item['year']),
-          sourceUrl: source is Map ? plainText(source['url']) : null,
+          sourceUrl: source is Map
+              ? httpsLink(source['url'], '$itemPath.source.url', problems)
+              : null,
           sourceWork: source is Map ? plainText(source['work']) : null,
           sourceDate: source is Map
               ? plainText(source['accessed']) ?? plainText(source['date'])
@@ -276,6 +278,20 @@ Legacy? _readLegacy(Object? raw, String path, KindsProblems problems) {
     textTarget: _readByLevel(raw['text_target'], '$path.text_target', problems),
     items: List<LegacyItem>.unmodifiable(items),
   );
+}
+
+/// [value] as a link, or null when it is not text or not an `https` link:
+/// a link from a deck is opened by the learner's phone, so any other scheme
+/// (`upi:`, `tel:`, `intent:`, `http:`) is left out and named for the log
+/// (APP-CROSS-001).
+String? httpsLink(Object? value, String path, KindsProblems problems) {
+  final text = plainText(value);
+  if (text == null) return null;
+  if (!text.startsWith('https://')) {
+    problems.add(path, 'is not an https link, left out');
+    return null;
+  }
+  return text;
 }
 
 /// A picture block (`image:`) of a creator or a work: its file and credit.
@@ -298,8 +314,8 @@ CreatorImage? readCultureImage(
     credit: plainText(map['credit']),
     author: plainText(map['author']),
     licence: plainText(map['licence']),
-    licenceUrl: plainText(map['licence_url']),
-    sourceUrl: plainText(map['source_url']),
+    licenceUrl: httpsLink(map['licence_url'], '$path.licence_url', problems),
+    sourceUrl: httpsLink(map['source_url'], '$path.source_url', problems),
     retrieved: plainText(map['retrieved']),
   );
 }

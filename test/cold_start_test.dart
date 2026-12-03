@@ -447,10 +447,9 @@ void main() {
 
       answer(progress, 'es-0002', 1);
       await progress.flush();
-      expect(
-        (await db.reviewsDao.all()).map((r) => r.cardId),
-        <String>['es-0002'],
-      );
+      expect((await db.reviewsDao.all()).map((r) => r.cardId), <String>[
+        'es-0002',
+      ]);
     });
   });
 
