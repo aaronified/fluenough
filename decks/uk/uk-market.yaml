@@ -19,17 +19,6 @@ cards:
     bases: "self"
     examples:
       - { target: "Це ринок.", reading: "Tse rynok.", ipa: "tsɛ ˈrɪnɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ринок", base: "ринок", reading: "rynok" }] }
-  - id: "uk-2421"
-    target: "продавець"
-    reading: "prodavets"
-    ipa: "prɔdɑˈʋɛtsʲ"
-    pos: "noun"
-    gender: "m"
-    tags: ["market"]
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
-    examples:
-      - { target: "Це продавець.", reading: "Tse prodavets.", ipa: "tsɛ prɔdɑˈʋɛtsʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "продавець", base: "продавець", reading: "prodavets" }] }
   - id: "uk-2422"
     target: "покупець"
     reading: "pokupets"
@@ -82,11 +71,20 @@ cards:
     bases: "self"
     examples:
       - { target: "Це картка.", reading: "Tse kartka.", ipa: "tsɛ ˈkɑrtkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "картка", base: "картка", reading: "kartka" }] }
-  - id: "uk-2427"
-    target: "купувати"
-    reading: "kupuvaty"
-    ipa: "kupuˈʋɑtɪ"
+  - id: "uk-2428"
+    target: "продавати"
+    reading: "prodavaty"
+    ipa: "prɔdɑˈʋɑtɪ"
     pos: "verb"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2429"
+    target: "торгівля"
+    reading: "torhivlia"
+    ipa: "tɔrˈɦʲiʋlʲɑ"
+    pos: "noun"
+    gender: "f"
     tags: ["market"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
