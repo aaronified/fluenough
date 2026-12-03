@@ -1,0 +1,498 @@
+schema: 1
+id: "nl-en-work"
+kind: "layer"
+core: "nl-work"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Work and jobs"
+license: "CC-BY-SA-4.0"
+description: "Words for work, the workplace, the people you work with and the jobs people do. Jobs are said without een in Dutch: Mijn zus is verpleegkundige (My sister is a nurse). Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2500":
+    native: "to work"
+    notes:
+      "n1": "Werken is to work. Its past is werkte and its participle gewerkt. The noun werk is a different word, het werk."
+      "n2": "The forms are ik werk, jij werkt, hij werkt; the past is werkte and the participle gewerkt."
+    examples:
+      "Hij werkt hier.":
+        native: "He works here."
+        bases:
+          "Hij": "he"
+          "werkt": "works"
+          "hier": "here"
+      "Mijn zus werkt in de stad.":
+        native: "My sister works in the city."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "werkt": "works"
+          "in": "in"
+          "de": "the"
+          "stad": "city"
+  "nl-2501":
+    native: "work"
+    notes:
+      "n1": "Werk is work, or a job in general. It is a het-word, het werk. Its plural is werken, which is the same as the infinitive of the verb."
+    forms: { "pl": "plural" }
+    examples:
+      "Het werk is zwaar.":
+        native: "The work is hard."
+        bases:
+          "Het": "it"
+          "werk": "work"
+          "is": "is"
+          "zwaar": "heavy"
+      "Het werk is leuk.":
+        native: "The work is fun."
+        bases:
+          "Het": "it"
+          "werk": "work"
+          "is": "is"
+          "leuk": "fun"
+  "nl-2502":
+    native: "job"
+    notes:
+      "n1": "Baan is job, a de-word, de baan, with the plural banen. Een baan hebben means to have a job."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een baan.":
+        native: "I have a job."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "baan": "job"
+      "De baan is leuk.":
+        native: "The job is fun."
+        bases:
+          "De": "the"
+          "baan": "job"
+          "is": "is"
+          "leuk": "fun"
+  "nl-2503":
+    native: "office"
+    notes:
+      "n1": "Kantoor is office, a het-word, het kantoor, with the plural kantoren. Op kantoor means at the office."
+    forms: { "pl": "plural" }
+    examples:
+      "Het kantoor is groot.":
+        native: "The office is big."
+        bases:
+          "Het": "it"
+          "kantoor": "office"
+          "is": "is"
+          "groot": "big"
+      "Mijn zus is op kantoor.":
+        native: "My sister is at the office."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "op": "at"
+          "kantoor": "office"
+  "nl-2504":
+    native: "colleague"
+    notes:
+      "n1": "Collega is colleague, a de-word, de collega, with the plural collega's."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn collega is vriendelijk.":
+        native: "My colleague is friendly."
+        bases:
+          "Mijn": "my"
+          "collega": "colleague"
+          "is": "is"
+          "vriendelijk": "friendly"
+      "Mijn collega's zijn druk.":
+        native: "My colleagues are busy."
+        bases:
+          "Mijn": "my"
+          "collega's": "colleagues"
+          "zijn": "are"
+          "druk": "busy"
+  "nl-2505":
+    native: "boss, head"
+    notes:
+      "n1": "Chef is boss or head of a team, and also a head cook. It is a de-word, de chef, with the plural chefs."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn chef is boos.":
+        native: "My boss is angry."
+        bases:
+          "Mijn": "my"
+          "chef": "boss"
+          "is": "is"
+          "boos": "angry"
+      "De chef is hier.":
+        native: "The boss is here."
+        bases:
+          "De": "the"
+          "chef": "boss"
+          "is": "is"
+          "hier": "here"
+  "nl-2506":
+    native: "boss"
+    notes:
+      "n1": "Baas is boss, the person who gives the orders or owns the business. It is a de-word, de baas, with the plural bazen; the s of baas becomes z in bazen."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn baas is vriendelijk.":
+        native: "My boss is friendly."
+        bases:
+          "Mijn": "my"
+          "baas": "boss"
+          "is": "is"
+          "vriendelijk": "friendly"
+      "De baas is hier.":
+        native: "The boss is here."
+        bases:
+          "De": "the"
+          "baas": "boss"
+          "is": "is"
+          "hier": "here"
+  "nl-2507":
+    native: "business"
+    notes:
+      "n1": "Bedrijf is company or business, a het-word, het bedrijf, with the plural bedrijven."
+    forms: { "pl": "plural" }
+    examples:
+      "Het bedrijf is groot.":
+        native: "The company is big."
+        bases:
+          "Het": "it"
+          "bedrijf": "business"
+          "is": "is"
+          "groot": "big"
+      "Mijn zoon werkt in een groot bedrijf.":
+        native: "My son works in a big company."
+        bases:
+          "Mijn": "my"
+          "zoon": "son"
+          "werkt": "works"
+          "in": "in"
+          "een": "one"
+          "groot": "big"
+          "bedrijf": "business"
+  "nl-2508":
+    native: "meeting"
+    notes:
+      "n1": "Vergadering is meeting, a de-word, de vergadering, with the plural vergaderingen."
+    forms: { "pl": "plural" }
+    examples:
+      "De vergadering is lang.":
+        native: "The meeting is long."
+        bases:
+          "De": "the"
+          "vergadering": "meeting"
+          "is": "is"
+          "lang": "long"
+      "De vergadering is om tien uur.":
+        native: "The meeting is at ten o'clock."
+        bases:
+          "De": "the"
+          "vergadering": "meeting"
+          "is": "is"
+          "om": "at"
+          "tien": "ten"
+          "uur": "hour"
+  "nl-2509":
+    native: "salary"
+    notes:
+      "n1": "Salaris is salary, a het-word, het salaris, with the plural salarissen. The plural has a double s."
+    forms: { "pl": "plural" }
+    examples:
+      "Het salaris is hoog.":
+        native: "The salary is high."
+        bases:
+          "Het": "it"
+          "salaris": "salary"
+          "is": "is"
+          "hoog": "high"
+      "Het salaris is goed.":
+        native: "The salary is good."
+        bases:
+          "Het": "it"
+          "salaris": "salary"
+          "is": "is"
+          "goed": "good"
+  "nl-2510":
+    native: "task"
+    notes:
+      "n1": "Taak is task or job to do, a de-word, de taak, with the plural taken."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn taak is klein.":
+        native: "My task is small."
+        bases:
+          "Mijn": "my"
+          "taak": "task"
+          "is": "is"
+          "klein": "small"
+      "De taak is moeilijk.":
+        native: "The task is hard."
+        bases:
+          "De": "the"
+          "taak": "task"
+          "is": "is"
+          "moeilijk": "hard"
+  "nl-2511":
+    native: "project"
+    notes:
+      "n1": "Project is project, a het-word, het project, with the plural projecten."
+    forms: { "pl": "plural" }
+    examples:
+      "Het project is groot.":
+        native: "The project is big."
+        bases:
+          "Het": "it"
+          "project": "project"
+          "is": "is"
+          "groot": "big"
+      "Het project is nieuw.":
+        native: "The project is new."
+        bases:
+          "Het": "it"
+          "project": "project"
+          "is": "is"
+          "nieuw": "new"
+  "nl-2512":
+    native: "profession"
+    notes:
+      "n1": "Beroep is profession or occupation, a het-word, het beroep, with the plural beroepen. Dutch names a profession without een: Mijn beroep is leraar."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is jouw beroep?":
+        native: "What is your profession?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "jouw": "your"
+          "beroep": "profession"
+      "Mijn beroep is leraar.":
+        native: "My profession is teacher."
+        bases:
+          "Mijn": "my"
+          "beroep": "profession"
+          "is": "is"
+          "leraar": "teacher"
+  "nl-2513":
+    native: "teacher"
+    notes:
+      "n1": "Leraar is teacher, a de-word, de leraar, with the plural leraren. After zijn Dutch leaves out een: Mijn zoon is leraar."
+    forms: { "pl": "plural" }
+    examples:
+      "De leraar is vriendelijk.":
+        native: "The teacher is friendly."
+        bases:
+          "De": "the"
+          "leraar": "teacher"
+          "is": "is"
+          "vriendelijk": "friendly"
+      "Mijn zoon is leraar.":
+        native: "My son is a teacher."
+        bases:
+          "Mijn": "my"
+          "zoon": "son"
+          "is": "is"
+          "leraar": "teacher"
+  "nl-2514":
+    native: "doctor"
+    notes:
+      "n1": "Dokter is doctor, a de-word, de dokter, with the plural dokters. Dutch says Mijn moeder is dokter, without een."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn moeder is dokter.":
+        native: "My mother is a doctor."
+        bases:
+          "Mijn": "my"
+          "moeder": "mother"
+          "is": "is"
+          "dokter": "doctor"
+      "De dokter is hier.":
+        native: "The doctor is here."
+        bases:
+          "De": "the"
+          "dokter": "doctor"
+          "is": "is"
+          "hier": "here"
+  "nl-2515":
+    native: "nurse"
+    notes:
+      "n1": "Verpleegkundige is nurse, a de-word, de verpleegkundige, with the plural verpleegkundigen."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn zus is verpleegkundige.":
+        native: "My sister is a nurse."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "verpleegkundige": "nurse"
+      "De verpleegkundige is druk.":
+        native: "The nurse is busy."
+        bases:
+          "De": "the"
+          "verpleegkundige": "nurse"
+          "is": "is"
+          "druk": "busy"
+  "nl-2516":
+    native: "shopkeeper"
+    notes:
+      "n1": "Winkelier is shopkeeper, a de-word, de winkelier, with the plural winkeliers. It is the person who runs a shop."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn oom is winkelier.":
+        native: "My uncle is a shopkeeper."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "is": "is"
+          "winkelier": "shopkeeper"
+      "De winkelier is vriendelijk.":
+        native: "The shopkeeper is friendly."
+        bases:
+          "De": "the"
+          "winkelier": "shopkeeper"
+          "is": "is"
+          "vriendelijk": "friendly"
+  "nl-2517":
+    native: "cook"
+    notes:
+      "n1": "Kok is cook, a de-word, de kok, with the plural koks. It is the person who cooks in a kitchen."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn vader is kok.":
+        native: "My father is a cook."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "is": "is"
+          "kok": "cook"
+      "De kok is druk.":
+        native: "The cook is busy."
+        bases:
+          "De": "the"
+          "kok": "cook"
+          "is": "is"
+          "druk": "busy"
+  "nl-2518":
+    native: "driver"
+    notes:
+      "n1": "Chauffeur is driver, a de-word, de chauffeur, with the plural chauffeurs. The word is borrowed from French, and it keeps the French spelling."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn oom is chauffeur.":
+        native: "My uncle is a driver."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "is": "is"
+          "chauffeur": "driver"
+      "De chauffeur is moe.":
+        native: "The driver is tired."
+        bases:
+          "De": "the"
+          "chauffeur": "driver"
+          "is": "is"
+          "moe": "tired"
+  "nl-2519":
+    native: "police officer"
+    notes:
+      "n1": "Agent is a police officer, a de-word, de agent, with the plural agenten. It can also mean a secret agent."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn broer is agent.":
+        native: "My brother is a police officer."
+        bases:
+          "Mijn": "my"
+          "broer": "brother"
+          "is": "is"
+          "agent": "police officer"
+      "De agent is boos.":
+        native: "The police officer is angry."
+        bases:
+          "De": "the"
+          "agent": "police officer"
+          "is": "is"
+          "boos": "angry"
+  "nl-2520":
+    native: "baker"
+    notes:
+      "n1": "Bakker is baker, a de-word, de bakker, with the plural bakkers. It is the person who bakes bread."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn vriend is bakker.":
+        native: "My friend is a baker."
+        bases:
+          "Mijn": "my"
+          "vriend": "friend"
+          "is": "is"
+          "bakker": "baker"
+      "De bakker werkt vroeg.":
+        native: "The baker works early."
+        bases:
+          "De": "the"
+          "bakker": "baker"
+          "werkt": "works"
+          "vroeg": "early"
+  "nl-2521":
+    native: "mechanic"
+    notes:
+      "n1": "Monteur is mechanic or fitter, a de-word, de monteur, with the plural monteurs."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn zoon is monteur.":
+        native: "My son is a mechanic."
+        bases:
+          "Mijn": "my"
+          "zoon": "son"
+          "is": "is"
+          "monteur": "mechanic"
+      "De monteur is druk.":
+        native: "The mechanic is busy."
+        bases:
+          "De": "the"
+          "monteur": "mechanic"
+          "is": "is"
+          "druk": "busy"
+  "nl-2522":
+    native: "employee"
+    notes:
+      "n1": "Werknemer is employee, a de-word, de werknemer, with the plural werknemers. The opposite is werkgever."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn zus is werknemer.":
+        native: "My sister is an employee."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "werknemer": "employee"
+      "De werknemer is blij.":
+        native: "The employee is happy."
+        bases:
+          "De": "the"
+          "werknemer": "employee"
+          "is": "is"
+          "blij": "happy"
+  "nl-2523":
+    native: "employer"
+    notes:
+      "n1": "Werkgever is employer, a de-word, de werkgever, with the plural werkgevers. The opposite is werknemer."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn oom is werkgever.":
+        native: "My uncle is an employer."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "is": "is"
+          "werkgever": "employer"
+      "De werkgever is vriendelijk.":
+        native: "The employer is friendly."
+        bases:
+          "De": "the"
+          "werkgever": "employer"
+          "is": "is"
+          "vriendelijk": "friendly"

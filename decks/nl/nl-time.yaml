@@ -1,0 +1,295 @@
+schema: 1
+id: "nl-time"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2200"
+    target: "dag"
+    ipa: "dɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dagen" }]
+    examples:
+      - { target: "Vandaag is het een lange dag.", ipa: "vɑnˈdaːx ɪs ɦɛt ən ˈlɑŋə dɑx", bases: [{ word: "Vandaag", base: "vandaag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "een", base: "een" }, { word: "lange", base: "lang" }, { word: "dag", base: "dag" }] }
+      - { target: "De dagen zijn kort.", ipa: "də ˈdaːɣən zɛin kɔrt", bases: [{ word: "De", base: "de" }, { word: "dagen", base: "dag" }, { word: "zijn", base: "zijn" }, { word: "kort", base: "kort" }] }
+  - id: "nl-2201"
+    target: "week"
+    ipa: "ʋeːk"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weken" }]
+    examples:
+      - { target: "De week is lang.", ipa: "də ʋeːk ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "week", base: "week" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Het is een lange week.", ipa: "ɦɛt ɪs ən ˈlɑŋə ʋeːk", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "lange", base: "lang" }, { word: "week", base: "week" }] }
+  - id: "nl-2202"
+    target: "maand"
+    ipa: "maːnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "maanden" }]
+    examples:
+      - { target: "De maand is kort.", ipa: "də maːnt ɪs kɔrt", bases: [{ word: "De", base: "de" }, { word: "maand", base: "maand" }, { word: "is", base: "zijn" }, { word: "kort", base: "kort" }] }
+      - { target: "Het is nog een maand.", ipa: "ɦɛt ɪs nɔx ən maːnt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "nog", base: "nog" }, { word: "een", base: "een" }, { word: "maand", base: "maand" }] }
+  - id: "nl-2203"
+    target: "uur"
+    ipa: "yr"
+    pos: "noun"
+    gender: "n"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "uren" }]
+    examples:
+      - { target: "Het is twee uur.", ipa: "ɦɛt ɪs tʋeː yr", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "twee", base: "twee" }, { word: "uur", base: "uur" }] }
+      - { target: "Ik wacht een uur.", ipa: "ɪk ʋɑxt ən yr", bases: [{ word: "Ik", base: "ik" }, { word: "wacht", base: "wachten" }, { word: "een", base: "een" }, { word: "uur", base: "uur" }] }
+  - id: "nl-2204"
+    target: "minuut"
+    ipa: "miˈnyt"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "minuten" }]
+    examples:
+      - { target: "Wacht een minuut.", ipa: "ʋɑxt ən miˈnyt", bases: [{ word: "Wacht", base: "wachten" }, { word: "een", base: "een" }, { word: "minuut", base: "minuut" }] }
+      - { target: "Het is nog een minuut.", ipa: "ɦɛt ɪs nɔx ən miˈnyt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "nog", base: "nog" }, { word: "een", base: "een" }, { word: "minuut", base: "minuut" }] }
+  - id: "nl-2205"
+    target: "tijd"
+    ipa: "tɛit"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tijden" }]
+    examples:
+      - { target: "Ik heb geen tijd.", ipa: "ɪk ɦɛp ɣeːn tɛit", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "tijd", base: "tijd" }] }
+      - { target: "De tijd is kort.", ipa: "də tɛit ɪs kɔrt", bases: [{ word: "De", base: "de" }, { word: "tijd", base: "tijd" }, { word: "is", base: "zijn" }, { word: "kort", base: "kort" }] }
+  - id: "nl-2206"
+    target: "moment"
+    ipa: "moːˈmɛnt"
+    pos: "noun"
+    gender: "n"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "momenten" }]
+    examples:
+      - { target: "Wacht een moment.", ipa: "ʋɑxt ən moːˈmɛnt", bases: [{ word: "Wacht", base: "wachten" }, { word: "een", base: "een" }, { word: "moment", base: "moment" }] }
+      - { target: "Dit is een goed moment.", ipa: "dɪt ɪs ən ɣut moːˈmɛnt", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "goed", base: "goed" }, { word: "moment", base: "moment" }] }
+  - id: "nl-2207"
+    target: "ochtend"
+    ipa: "ˈɔxtənt"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ochtenden" }]
+    examples:
+      - { target: "De ochtend is koud.", ipa: "də ˈɔxtənt ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "ochtend", base: "ochtend" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Het is vroeg in de ochtend.", ipa: "ɦɛt ɪs vrux ɪn də ˈɔxtənt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "vroeg", base: "vroeg" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "ochtend", base: "ochtend" }] }
+  - id: "nl-2208"
+    target: "middag"
+    ipa: "ˈmɪdɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "middagen" }]
+    examples:
+      - { target: "De middag is warm.", ipa: "də ˈmɪdɑx ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "middag", base: "middag" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Vanmiddag ben ik thuis.", ipa: "ˈvɑnmɪdɑx bɛn ɪk tœys", bases: [{ word: "Vanmiddag", base: "vanmiddag" }, { word: "ben", base: "zijn" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-2209"
+    target: "avond"
+    ipa: "ˈaːvɔnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "avonden" }]
+    examples:
+      - { target: "De avond is lang.", ipa: "də ˈaːvɔnt ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "avond", base: "avond" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Vanavond is het koud.", ipa: "vɑˈnaːvɔnt ɪs ɦɛt kɑut", bases: [{ word: "Vanavond", base: "vanavond" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "koud", base: "koud" }] }
+  - id: "nl-2210"
+    target: "nacht"
+    ipa: "nɑxt"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nachten" }]
+    examples:
+      - { target: "De nacht is koud.", ipa: "də nɑxt ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "nacht", base: "nacht" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Het is nacht.", ipa: "ɦɛt ɪs nɑxt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "nacht", base: "nacht" }] }
+  - id: "nl-2211"
+    target: "weekend"
+    ipa: "ˈʋeːkənt"
+    pos: "noun"
+    gender: "n"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weekenden" }]
+    examples:
+      - { target: "Het weekend is rustig.", ipa: "ɦɛt ˈʋeːkənt ɪs ˈrʏstəx", bases: [{ word: "Het", base: "het" }, { word: "weekend", base: "weekend" }, { word: "is", base: "zijn" }, { word: "rustig", base: "rustig" }] }
+      - { target: "Vandaag is het weekend.", ipa: "vɑnˈdaːx ɪs ɦɛt ˈʋeːkənt", bases: [{ word: "Vandaag", base: "vandaag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "weekend", base: "weekend" }] }
+  - id: "nl-2212"
+    target: "maandag"
+    ipa: "ˈmaːndɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "maandagen" }]
+    examples:
+      - { target: "Maandag is de eerste dag.", ipa: "ˈmaːndɑx ɪs də ˈeːrstə dɑx", bases: [{ word: "Maandag", base: "maandag" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "eerste", base: "eerste" }, { word: "dag", base: "dag" }] }
+      - { target: "Vandaag is het maandag.", ipa: "vɑnˈdaːx ɪs ɦɛt ˈmaːndɑx", bases: [{ word: "Vandaag", base: "vandaag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "maandag", base: "maandag" }] }
+  - id: "nl-2213"
+    target: "dinsdag"
+    ipa: "ˈdɪnsdɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dinsdagen" }]
+    examples:
+      - { target: "Dinsdag is de tweede dag.", ipa: "ˈdɪnsdɑx ɪs də ˈtʋeːdə dɑx", bases: [{ word: "Dinsdag", base: "dinsdag" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "tweede", base: "tweede" }, { word: "dag", base: "dag" }] }
+      - { target: "Het is vandaag dinsdag.", ipa: "ɦɛt ɪs vɑnˈdaːx ˈdɪnsdɑx", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "vandaag", base: "vandaag" }, { word: "dinsdag", base: "dinsdag" }] }
+  - id: "nl-2214"
+    target: "woensdag"
+    ipa: "ˈʋunsdɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "woensdagen" }]
+    examples:
+      - { target: "Woensdag is het warm.", ipa: "ˈʋunsdɑx ɪs ɦɛt ʋɑrm", bases: [{ word: "Woensdag", base: "woensdag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "warm", base: "warm" }] }
+      - { target: "Morgen is het woensdag.", ipa: "ˈmɔrɣən ɪs ɦɛt ˈʋunsdɑx", bases: [{ word: "Morgen", base: "morgen" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "woensdag", base: "woensdag" }] }
+  - id: "nl-2215"
+    target: "donderdag"
+    ipa: "ˈdɔndərdɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "donderdagen" }]
+    examples:
+      - { target: "Donderdag is het koud.", ipa: "ˈdɔndərdɑx ɪs ɦɛt kɑut", bases: [{ word: "Donderdag", base: "donderdag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "koud", base: "koud" }] }
+      - { target: "Vandaag is het donderdag.", ipa: "vɑnˈdaːx ɪs ɦɛt ˈdɔndərdɑx", bases: [{ word: "Vandaag", base: "vandaag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "donderdag", base: "donderdag" }] }
+  - id: "nl-2216"
+    target: "vrijdag"
+    ipa: "ˈvrɛidɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vrijdagen" }]
+    examples:
+      - { target: "Vrijdag is de vijfde dag.", ipa: "ˈvrɛidɑx ɪs də ˈvɛifdə dɑx", bases: [{ word: "Vrijdag", base: "vrijdag" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "vijfde", base: "vijfde" }, { word: "dag", base: "dag" }] }
+      - { target: "Het is vrijdag.", ipa: "ɦɛt ɪs ˈvrɛidɑx", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "vrijdag", base: "vrijdag" }] }
+  - id: "nl-2217"
+    target: "zaterdag"
+    ipa: "ˈzaːtərdɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zaterdagen" }]
+    examples:
+      - { target: "Zaterdag is de zesde dag.", ipa: "ˈzaːtərdɑx ɪs də ˈzɛsdə dɑx", bases: [{ word: "Zaterdag", base: "zaterdag" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "zesde", base: "zesde" }, { word: "dag", base: "dag" }] }
+      - { target: "Morgen is het zaterdag.", ipa: "ˈmɔrɣən ɪs ɦɛt ˈzaːtərdɑx", bases: [{ word: "Morgen", base: "morgen" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "zaterdag", base: "zaterdag" }] }
+  - id: "nl-2218"
+    target: "zondag"
+    ipa: "ˈzɔndɑx"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zondagen" }]
+    examples:
+      - { target: "Zondag is de zevende dag.", ipa: "ˈzɔndɑx ɪs də ˈzeːvəndə dɑx", bases: [{ word: "Zondag", base: "zondag" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "zevende", base: "zevende" }, { word: "dag", base: "dag" }] }
+      - { target: "Vandaag is het zondag.", ipa: "vɑnˈdaːx ɪs ɦɛt ˈzɔndɑx", bases: [{ word: "Vandaag", base: "vandaag" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "zondag", base: "zondag" }] }
+  - id: "nl-2219"
+    target: "lente"
+    ipa: "ˈlɛntə"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lentes" }]
+    examples:
+      - { target: "De lente is mooi.", ipa: "də ˈlɛntə ɪs moːi", bases: [{ word: "De", base: "de" }, { word: "lente", base: "lente" }, { word: "is", base: "zijn" }, { word: "mooi", base: "mooi" }] }
+      - { target: "In de lente is het warm.", ipa: "ɪn də ˈlɛntə ɪs ɦɛt ʋɑrm", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "lente", base: "lente" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "warm", base: "warm" }] }
+  - id: "nl-2220"
+    target: "zomer"
+    ipa: "ˈzoːmər"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zomers" }]
+    examples:
+      - { target: "De zomer is warm.", ipa: "də ˈzoːmər ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "zomer", base: "zomer" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "In de zomer is het warm.", ipa: "ɪn də ˈzoːmər ɪs ɦɛt ʋɑrm", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "zomer", base: "zomer" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "warm", base: "warm" }] }
+  - id: "nl-2221"
+    target: "winter"
+    ipa: "ˈʋɪntər"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winters" }]
+    examples:
+      - { target: "De winter is koud.", ipa: "də ˈʋɪntər ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "winter", base: "winter" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "In de winter is het nat.", ipa: "ɪn də ˈʋɪntər ɪs ɦɛt nɑt", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "winter", base: "winter" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "nat", base: "nat" }] }
+  - id: "nl-2223"
+    target: "herfst"
+    ipa: "ɦɛrfst"
+    pos: "noun"
+    gender: "common"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "herfsten" }]
+    examples:
+      - { target: "De herfst is koud.", ipa: "də ɦɛrfst ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "herfst", base: "herfst" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "In de herfst is het nat.", ipa: "ɪn də ɦɛrfst ɪs ɦɛt nɑt", bases: [{ word: "In", base: "in" }, { word: "de", base: "de" }, { word: "herfst", base: "herfst" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "nat", base: "nat" }] }
+  - id: "nl-2222"
+    kind: "set"
+    members: [{ ref: "nl-2212" }, { ref: "nl-2213" }, { ref: "nl-2214" }, { ref: "nl-2215" }, { ref: "nl-2216" }, { ref: "nl-2217" }, { ref: "nl-2218" }]
+  - id: "nl-2224"
+    kind: "set"
+    members: [{ ref: "nl-2219" }, { ref: "nl-2220" }, { ref: "nl-2223" }, { ref: "nl-2221" }]
+  - id: "nl-2225"
+    kind: "set"
+    members: [{ ref: "nl-2207" }, { ref: "nl-2208" }, { ref: "nl-2209" }, { ref: "nl-2210" }]
