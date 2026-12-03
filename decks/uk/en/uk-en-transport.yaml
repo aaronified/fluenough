@@ -1,0 +1,101 @@
+schema: 1
+id: "uk-en-transport"
+kind: "layer"
+core: "uk-transport"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Transport"
+license: "CC-BY-SA-4.0"
+description: "Getting around: the bus, the tram, the metro, the train, the plane, the taxi, the car, the stop, and the ticket. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-2560":
+    native: "bus"
+    notes:
+      "n1": "авто́бус (avtobus) is a masculine noun."
+    examples:
+      "Це автобус.":
+        native: "This is a bus."
+        bases:
+          "Це": "this is"
+          "автобус": "bus"
+  "uk-2561":
+    native: "tram"
+    notes:
+      "n1": "трамва́й (tramvai) is a masculine noun."
+    examples:
+      "Це трамвай.":
+        native: "This is a tram."
+        bases:
+          "Це": "this is"
+          "трамвай": "tram"
+  "uk-2562":
+    native: "metro"
+    notes:
+      "n1": "метро́ (metro) is a neuter noun that does not change its form in the cases."
+    examples:
+      "Це метро.":
+        native: "This is a metro."
+        bases:
+          "Це": "this is"
+          "метро": "metro"
+  "uk-2563":
+    native: "train"
+    notes:
+      "n1": "по́їзд (poizd) is a masculine noun."
+    examples:
+      "Це поїзд.":
+        native: "This is a train."
+        bases:
+          "Це": "this is"
+          "поїзд": "train"
+  "uk-2564":
+    native: "airplane"
+    notes:
+      "n1": "літа́к (litak) is a masculine noun."
+    examples:
+      "Це літак.":
+        native: "This is an airplane."
+        bases:
+          "Це": "this is"
+          "літак": "airplane"
+  "uk-2565":
+    native: "taxi"
+    notes:
+      "n1": "таксі́ (taksi) is a neuter noun that does not change its form in the cases."
+    examples:
+      "Це таксі.":
+        native: "This is a taxi."
+        bases:
+          "Це": "this is"
+          "таксі": "taxi"
+  "uk-2566":
+    native: "car"
+    notes:
+      "n1": "маши́на (mashyna) is a feminine noun."
+    examples:
+      "Це машина.":
+        native: "This is a car."
+        bases:
+          "Це": "this is"
+          "машина": "car"
+  "uk-2567":
+    native: "stop"
+    notes:
+      "n1": "зупи́нка (zupynka) is a feminine noun."
+    examples:
+      "Це зупинка.":
+        native: "This is a stop."
+        bases:
+          "Це": "this is"
+          "зупинка": "stop"
+  "uk-2568":
+    native: "ticket"
+    notes:
+      "n1": "квито́к (kvytok) is a masculine noun."
+    examples:
+      "Це квиток.":
+        native: "This is a ticket."
+        bases:
+          "Це": "this is"
+          "квиток": "ticket"

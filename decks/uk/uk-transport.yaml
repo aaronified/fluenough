@@ -1,0 +1,109 @@
+schema: 1
+id: "uk-transport"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2560"
+    target: "автобус"
+    reading: "avtobus"
+    ipa: "ɑʋˈtɔbus"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це автобус.", reading: "Tse avtobus.", ipa: "tsɛ ɑʋˈtɔbus", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "автобус", base: "автобус", reading: "avtobus" }] }
+  - id: "uk-2561"
+    target: "трамвай"
+    reading: "tramvai"
+    ipa: "trɑmˈʋɑj"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це трамвай.", reading: "Tse tramvai.", ipa: "tsɛ trɑmˈʋɑj", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "трамвай", base: "трамвай", reading: "tramvai" }] }
+  - id: "uk-2562"
+    target: "метро"
+    reading: "metro"
+    ipa: "mɛtˈrɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це метро.", reading: "Tse metro.", ipa: "tsɛ mɛtˈrɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "метро", base: "метро", reading: "metro" }] }
+  - id: "uk-2563"
+    target: "поїзд"
+    reading: "poizd"
+    ipa: "ˈpɔjizd"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це поїзд.", reading: "Tse poizd.", ipa: "tsɛ ˈpɔjizd", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "поїзд", base: "поїзд", reading: "poizd" }] }
+  - id: "uk-2564"
+    target: "літак"
+    reading: "litak"
+    ipa: "lʲiˈtɑk"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це літак.", reading: "Tse litak.", ipa: "tsɛ lʲiˈtɑk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "літак", base: "літак", reading: "litak" }] }
+  - id: "uk-2565"
+    target: "таксі"
+    reading: "taksi"
+    ipa: "tɑkˈsʲi"
+    pos: "noun"
+    gender: "n"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це таксі.", reading: "Tse taksi.", ipa: "tsɛ tɑkˈsʲi", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "таксі", base: "таксі", reading: "taksi" }] }
+  - id: "uk-2566"
+    target: "машина"
+    reading: "mashyna"
+    ipa: "mɑˈʃɪnɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це машина.", reading: "Tse mashyna.", ipa: "tsɛ mɑˈʃɪnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "машина", base: "машина", reading: "mashyna" }] }
+  - id: "uk-2567"
+    target: "зупинка"
+    reading: "zupynka"
+    ipa: "zuˈpɪnkɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це зупинка.", reading: "Tse zupynka.", ipa: "tsɛ zuˈpɪnkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "зупинка", base: "зупинка", reading: "zupynka" }] }
+  - id: "uk-2568"
+    target: "квиток"
+    reading: "kvytok"
+    ipa: "kʋɪˈtɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це квиток.", reading: "Tse kvytok.", ipa: "tsɛ kʋɪˈtɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "квиток", base: "квиток", reading: "kvytok" }] }
