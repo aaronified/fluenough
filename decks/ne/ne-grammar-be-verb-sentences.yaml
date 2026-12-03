@@ -1,0 +1,249 @@
+schema: 1
+id: "ne-grammar-be-verb-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-0500"
+    target: "म शिक्षक हुँ।"
+    reading: "ma śikṣak hũ."
+    ipa: "mʌ sit͡sʰʌk ɦũ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "शिक्षक", base: "शिक्षक", reading: "śikṣak" }
+      - { word: "हुँ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हो", reading: "ho", kind: "form" }
+      - { id: "c2", word: "छु", reading: "chu", kind: "word" }
+  - id: "ne-0501"
+    target: "तिमी विद्यार्थी हौ।"
+    reading: "timī vidyārthī hau."
+    ipa: "t̪imi bid̪jaːrt̪ʰi ɦʌu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिमी", base: "तिमी", reading: "timī" }
+      - { word: "विद्यार्थी", base: "विद्यार्थी", reading: "vidyārthī" }
+      - { word: "हौ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हो", reading: "ho", kind: "form" }
+      - { id: "c2", word: "हुँ", reading: "hũ", kind: "form" }
+  - id: "ne-0502"
+    target: "उहाँ डाक्टर हुनुहुन्छ।"
+    reading: "uhām̐ ḍākṭar hunuhuncha."
+    ipa: "uɦãː ɖaːkʈʌr ɦunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "डाक्टर", base: "डाक्टर", reading: "ḍākṭar" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हो", reading: "ho", kind: "form" }
+      - { id: "c2", word: "हुन्", reading: "hun", kind: "form" }
+  - id: "ne-0503"
+    target: "हामी विद्यार्थी हौं।"
+    reading: "hāmī vidyārthī hauṁ."
+    ipa: "ɦaːmi bid̪jaːrt̪ʰi ɦʌũ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "विद्यार्थी", base: "विद्यार्थी", reading: "vidyārthī" }
+      - { word: "हौं", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हुँ", reading: "hũ", kind: "form" }
+      - { id: "c2", word: "हौ", reading: "hau", kind: "form" }
+  - id: "ne-0504"
+    target: "उनीहरू शिक्षक हुन्।"
+    reading: "unīharū śikṣak hun."
+    ipa: "uniɦʌru sit͡sʰʌk ɦun"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उनीहरू", ref: "ne-0107" }
+      - { word: "शिक्षक", base: "शिक्षक", reading: "śikṣak" }
+      - { word: "हुन्", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हौं", reading: "hauṁ", kind: "form" }
+      - { id: "c2", word: "हो", reading: "ho", kind: "form" }
+  - id: "ne-0505"
+    target: "यो मेरो घर होइन।"
+    reading: "yo mero ghar hoina."
+    ipa: "jo mero ɡʱʌr ɦoinʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "मेरो", base: "मेरो", reading: "mero" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "होइन", ref: "ne-0102" }
+    confusables:
+      - { id: "c1", word: "छैन", reading: "chaina", kind: "word" }
+      - { id: "c2", word: "हो", reading: "ho", kind: "form" }
+  - id: "ne-0506"
+    target: "म घरमा छु।"
+    reading: "ma gharmā chu."
+    ipa: "mʌ ɡʱʌrmaː t͡sʰu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "छु", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हुँ", reading: "hũ", kind: "form" }
+      - { id: "c2", word: "छौ", reading: "chau", kind: "form" }
+  - id: "ne-0507"
+    target: "बच्चा घरमा छैन।"
+    reading: "baccā gharmā chaina."
+    ipa: "bʌt͡st͡saː ɡʱʌrmaː t͡sʰʌinʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "बच्चा", ref: "ne-0122" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "छैन", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "होइन", reading: "hoina", kind: "word" }
+      - { id: "c2", word: "छ", reading: "cha", kind: "form" }
+  - id: "ne-0508"
+    target: "तिमी कहाँ छौ?"
+    reading: "timī kahām̐ chau?"
+    ipa: "t̪imi kʌɦãː t͡sʰʌu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिमी", base: "तिमी", reading: "timī" }
+      - { word: "कहाँ", ref: "ne-0137" }
+      - { word: "छौ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "छु", reading: "chu", kind: "form" }
+      - { id: "c2", word: "हौ", reading: "hau", kind: "form" }
+  - id: "ne-0509"
+    target: "पानी यहाँ छ।"
+    reading: "pānī yahām̐ cha."
+    ipa: "paːni jʌɦãː t͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "पानी", ref: "ne-0125" }
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हो", reading: "ho", kind: "form" }
+      - { id: "c2", word: "छन्", reading: "chan", kind: "form" }
+  - id: "ne-0510"
+    target: "उहाँ यहाँ हुनुहुन्न।"
+    reading: "uhām̐ yahām̐ hunuhunna."
+    ipa: "uɦãː jʌɦãː ɦunuɦunnʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "हुनुहुन्न", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हुनुहुन्छ", reading: "hunuhuncha", kind: "form" }
+      - { id: "c2", word: "छैन", reading: "chaina", kind: "form" }
+  - id: "ne-0511"
+    target: "के तिमी नेपाली हौ?"
+    reading: "ke timī nepālī hau?"
+    ipa: "ke t̪imi nepaːli ɦʌu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "के", ref: "ne-0135" }
+      - { word: "तिमी", base: "तिमी", reading: "timī" }
+      - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+      - { word: "हौ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हुँ", reading: "hũ", kind: "form" }
+      - { id: "c2", word: "छौ", reading: "chau", kind: "word" }
+  - id: "ne-0512"
+    target: "म नेपाली होइन।"
+    reading: "ma nepālī hoina."
+    ipa: "mʌ nepaːli ɦoinʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+      - { word: "होइन", ref: "ne-0102" }
+    confusables:
+      - { id: "c1", word: "छैन", reading: "chaina", kind: "word" }
+      - { id: "c2", word: "हुँ", reading: "hũ", kind: "form" }
+  - id: "ne-0513"
+    target: "ऊ घरमा छैन।"
+    reading: "ū gharmā chaina."
+    ipa: "u ɡʱʌrmaː t͡sʰʌinʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ऊ", base: "ऊ", reading: "ū" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "छैन", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "छ", reading: "cha", kind: "form" }
+      - { id: "c2", word: "होइन", reading: "hoina", kind: "word" }
+  - id: "ne-0514"
+    target: "हामी यहाँ छौं।"
+    reading: "hāmī yahām̐ chauṁ."
+    ipa: "ɦaːmi jʌɦãː t͡sʰʌũ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "छौं", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "छौ", reading: "chau", kind: "form" }
+      - { id: "c2", word: "हौं", reading: "hauṁ", kind: "form" }
+  - id: "ne-0515"
+    target: "उनीहरू घरमा छन्।"
+    reading: "unīharū gharmā chan."
+    ipa: "uniɦʌru ɡʱʌrmaː t͡sʰʌn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उनीहरू", ref: "ne-0107" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "छन्", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "छ", reading: "cha", kind: "form" }
+      - { id: "c2", word: "हुन्", reading: "hun", kind: "form" }
+  - id: "ne-0516"
+    target: "उहाँ मेरो शिक्षक हुनुहुन्छ।"
+    reading: "uhām̐ mero śikṣak hunuhuncha."
+    ipa: "uɦãː mero sit͡sʰʌk ɦunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "मेरो", base: "मेरो", reading: "mero" }
+      - { word: "शिक्षक", base: "शिक्षक", reading: "śikṣak" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "छ", reading: "cha", kind: "form" }
+      - { id: "c2", word: "हो", reading: "ho", kind: "form" }

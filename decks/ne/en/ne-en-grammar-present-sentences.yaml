@@ -1,0 +1,158 @@
+schema: 1
+id: "ne-en-grammar-present-sentences"
+kind: "layer"
+core: "ne-grammar-present-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences in the present, by person and level of respect, positive and negative. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-0620":
+    native: "I eat rice."
+    notes:
+      "n1": "Stem खान् (khān) and -छु (-chu): the present, which is also the habit and the future."
+    bases:
+      "भात": "cooked rice"
+      "खान्छु": "to eat"
+    confusables:
+      "c1": { why: "खान्छ (khāncha) is for 'he' or 'she'." }
+      "c2": { why: "खान्छौ (khānchau) is for 'you'." }
+      "c3": { why: "पिउँछु (piũchu) means 'I drink'; it does not fit this sentence." }
+  "ne-0621":
+    native: "We drink tea."
+    notes:
+      "n1": "A verb that ends in a vowel, like पिउनु (piunu), takes a nasal before the ending: पिउँछौं (piũchauṁ)."
+    bases:
+      "पिउँछौं": "to drink"
+    confusables:
+      "c1": { why: "पिउँछु (piũchu) is for 'I'." }
+      "c2": { why: "खान्छौं (khānchauṁ) means 'we eat'; it does not fit this sentence." }
+      "c3": { why: "पिउँछ (piũcha) is for 'he' or 'she'." }
+  "ne-0622":
+    native: "You go home."
+    notes:
+      "n1": "जान्छौ (jānchau): the 'you' ending -छौ (-chau) on the stem जान् (jān)."
+    bases:
+      "तिमी": "you (friendly)"
+      "जान्छौ": "to go"
+    confusables:
+      "c1": { why: "जान्छु (jānchu) is for 'I'." }
+      "c2": { why: "जान्छ (jāncha) is for 'he' or 'she'." }
+      "c3": { why: "आउँछौ (āũchau) means 'you come'; it does not fit this sentence." }
+  "ne-0623":
+    native: "He speaks Nepali."
+    notes:
+      "n1": "For ऊ (ū), 'he', the ending is just -छ (-cha)."
+    bases:
+      "ऊ": "he, she (plain)"
+      "नेपाली": "Nepali (language or person)"
+      "बोल्छ": "to speak"
+    confusables:
+      "c1": { why: "बोल्छु (bolchu) is for 'I'." }
+      "c2": { why: "बोल्छन् (bolchan) is for 'they' or a respected person." }
+      "c3": { why: "पढ्छ (paḍhcha) means 'he reads'; it does not fit this sentence." }
+  "ne-0624":
+    native: "She goes to the market."
+    notes:
+      "n1": "A respected woman takes -छिन् (-chin): जान्छिन् (jānchin)."
+    bases:
+      "उनी": "he, she (respectful)"
+      "बजार": "market"
+      "जान्छिन्": "to go"
+    confusables:
+      "c1": { why: "जान्छन् (jānchan) is for 'they' or a respected man." }
+      "c2": { why: "जान्छे (jānche) is for a woman you do not need to show respect to." }
+      "c3": { why: "आउँछिन् (āũchin) means 'she comes'; it does not fit this sentence." }
+  "ne-0625":
+    native: "Do you drink tea? (respectful)"
+    notes:
+      "n1": "The respectful form adds -नुहुन्छ (-nuhuncha) to the stem: पिउनुहुन्छ (piunuhuncha). It is the same for men and women."
+    bases:
+      "पिउनुहुन्छ": "to drink"
+    confusables:
+      "c1": { why: "पिउँछौ (piũchau) is the friendly 'you', not the respectful one." }
+      "c2": { why: "पिउनुहुन्न (piunuhunna) is the negative: 'you do not drink'." }
+      "c3": { why: "खानुहुन्छ (khānuhuncha) means 'you eat (respectful)'; it does not fit this sentence." }
+  "ne-0626":
+    native: "He or she goes home (said with respect)."
+    notes:
+      "n1": "The same respectful ending: जानुहुन्छ (jānuhuncha)."
+    bases:
+      "जानुहुन्छ": "to go"
+    confusables:
+      "c1": { why: "जान्छन् (jānchan) is for 'they', not a respected person." }
+      "c2": { why: "जान्छ (jāncha) is for a plain 'he' or 'she'." }
+  "ne-0627":
+    native: "I work."
+    notes:
+      "n1": "गर्नु (garnu) drops -नु (-nu) and adds the ending: गर्छु (garchu). काम गर्नु (kām garnu) is 'to work'."
+    bases:
+      "काम": "work"
+      "गर्छु": "to do; to make"
+    confusables:
+      "c1": { why: "गर्छ (garcha) is for 'he' or 'she'." }
+      "c2": { why: "खान्छु (khānchu) means 'I eat'; it does not fit this sentence." }
+      "c3": { why: "गर्दिनँ (gardinam̐) is the negative: 'I do not do'." }
+  "ne-0628":
+    native: "My younger sister studies Nepali."
+    notes:
+      "n1": "For a girl or woman the 'he, she' ending is -छे (-che): पढ्छे (paḍhche)."
+    bases:
+      "नेपाली": "Nepali (language or person)"
+      "पढ्छे": "to read; to study"
+    confusables:
+      "c1": { why: "पढ्छ (paḍhcha) is for a boy, a man or a thing." }
+      "c2": { why: "पढ्छिन् (paḍhchin) is for a respected woman." }
+      "c3": { why: "लेख्छे (lekhche) means 'she writes'; it does not fit this sentence." }
+  "ne-0629":
+    native: "Mother cooks the meal."
+    notes:
+      "n1": "A mother is respected, so the ending is -छिन् (-chin): बनाउँछिन् (banāũchin). खाना बनाउनु (khānā banāunu) is 'to cook'."
+    bases:
+      "बनाउँछिन्": "to make; to cook"
+    confusables:
+      "c1": { why: "बनाउँछे (banāũche) is for a woman you do not need to show respect to." }
+      "c2": { why: "बनाउँछ (banāũcha) is for a boy, a man or a thing." }
+      "c3": { why: "खान्छिन् (khānchin) means 'she eats'; it does not fit this sentence." }
+  "ne-0630":
+    native: "What do you do?"
+    notes:
+      "n1": "के (ke), 'what', then the 'you' form: गर्छौ (garchau). It asks both 'what are you doing' and 'what do you do'."
+    bases:
+      "तिमी": "you (friendly)"
+      "गर्छौ": "to do; to make"
+    confusables:
+      "c1": { why: "गर्छ (garcha) is for 'he' or 'she'." }
+      "c2": { why: "गर्छु (garchu) is for 'I'." }
+      "c3": { why: "गर्छस् (garchas) is the plain 'you', for a child or a close friend." }
+  "ne-0631":
+    native: "I do not eat meat."
+    notes:
+      "n1": "The negative of खानु (khānu): the vowel stem takes a nasal and -दिनँ (-dinam̐), खाँदिनँ (khām̐dinam̐)."
+    bases:
+      "मासु": "meat"
+      "खाँदिनँ": "to eat"
+    confusables:
+      "c1": { why: "खान्छु (khānchu) is the positive: 'I eat'." }
+      "c2": { why: "खाँदैन (khām̐daina) is for 'he' or 'she'." }
+      "c3": { why: "The 'I' negative ends in a nasal: खाँदिनँ (khām̐dinam̐)." }
+  "ne-0632":
+    native: "He does not go home."
+    notes:
+      "n1": "-दैन (-daina) is the negative for 'he' or 'she'."
+    bases:
+      "ऊ": "he, she (plain)"
+      "जाँदैन": "to go"
+    confusables:
+      "c1": { why: "जान्छ (jāncha) is the positive: 'he goes'." }
+      "c2": { why: "जाँदिनँ (jām̐dinam̐) is for 'I'." }
+  "ne-0633":
+    native: "We do not go to the market."
+    notes:
+      "n1": "-दैनौं (-dainau) is the 'we' negative."
+    bases:
+      "बजार": "market"
+      "जाँदैनौं": "to go"
+    confusables:
+      "c1": { why: "जान्छौं (jānchauṁ) is the positive: 'we go'." }
+      "c2": { why: "जाँदैन (jām̐daina) is for 'he' or 'she'." }
