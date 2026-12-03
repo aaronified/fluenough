@@ -142,6 +142,7 @@ class AppBackup {
     this.forVersion,
     this.privatePackages = const <BackupPrivatePackage>[],
     this.privateTombstones = const <String, List<String>>{},
+    this.addedDecks = const <String, String>{},
   });
 
   /// The manifest's `format`.
@@ -208,6 +209,25 @@ class AppBackup {
   /// The folder of the packages' files.
   static const String privateFolder = 'own-decks/';
 
+  /// The decks the learner added from a file or a link (APP-LAYER-003),
+  /// each its file's text by deck id: like the private packages, they
+  /// exist nowhere else.
+  final Map<String, String> addedDecks;
+
+  /// The part that lists [addedDecks]; written only when there are any, so
+  /// that a backup from before them has none, and listed in the manifest's
+  /// `parts` like every other part.
+  static const String addedPart = 'added-decks.json';
+
+  /// The folder of the added decks' files, `<id>.yaml` each.
+  static const String addedFolder = 'added-decks/';
+
+  /// Whether [id] is a deck id a backup's added deck may have: letters,
+  /// digits and single hyphens or underscores between them, so that no
+  /// file is ever named outside its folder.
+  static bool isAddedDeckId(String id) =>
+      RegExp(r'^[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)*$').hasMatch(id);
+
   late final ({
     List<LoggedReview> reviews,
     List<LeechAction> leechActions,
@@ -246,6 +266,12 @@ class AppBackup {
         if (!reviewerKeys.contains(key)) key: value,
     };
     String json(Object? value) => jsonEncode(value);
+    // Only a deck whose id is safe as a file name is written: any other
+    // would make the whole backup one that no restore can read.
+    final added = <String, String>{
+      for (final MapEntry(:key, :value) in addedDecks.entries)
+        if (isAddedDeckId(key)) key: value,
+    };
     final parts = <String, String>{
       'log.jsonl': log,
       'settings.json': json(rest),
@@ -267,6 +293,13 @@ class AppBackup {
           ],
           if (privateTombstones.isNotEmpty) 'tombstones': privateTombstones,
         }),
+      if (added.isNotEmpty)
+        addedPart: json(<String, Object?>{
+          'decks': <Object?>[
+            for (final id in added.keys)
+              <String, Object?>{'id': id, 'file': '$addedFolder$id.yaml'},
+          ],
+        }),
     };
     final manifest = json(<String, Object?>{
       'format': format,
@@ -287,6 +320,8 @@ class AppBackup {
         key: utf8.encode(value),
       // A `.fnzip` is deflated already: stored here, not squeezed twice.
       for (final p in privatePackages) '$privateFolder${p.id}.fnzip': p.archive,
+      for (final MapEntry(key: id, value: text) in added.entries)
+        '$addedFolder$id.yaml': utf8.encode(text),
     }, at: createdAt.toUtc());
   }
 
@@ -343,6 +378,7 @@ class AppBackup {
       forVersion: info.forVersion,
       privatePackages: _privateOf(files),
       privateTombstones: _tombstonesOf(files),
+      addedDecks: _addedOf(files),
     );
     // A log that does not read fails here, before anything is changed, and
     // so does one with fewer or more reviews than the manifest counted, so
@@ -373,6 +409,23 @@ class AppBackup {
     forVersion: forVersion,
     privatePackages: packages,
     privateTombstones: tombstones,
+    addedDecks: addedDecks,
+  );
+
+  /// This backup with [decks], the decks the learner added, by id
+  /// (APP-LAYER-003).
+  AppBackup withAdded(Map<String, String> decks) => AppBackup(
+    appVersion: appVersion,
+    schemaVersion: schemaVersion,
+    createdAt: createdAt,
+    log: log,
+    settings: settings,
+    downloads: downloads,
+    kind: kind,
+    forVersion: forVersion,
+    privatePackages: privatePackages,
+    privateTombstones: privateTombstones,
+    addedDecks: decks,
   );
 
   /// This backup as another [kind], made now: the copy a restore keeps of
@@ -387,7 +440,35 @@ class AppBackup {
     kind: kind,
     privatePackages: privatePackages,
     privateTombstones: privateTombstones,
+    addedDecks: addedDecks,
   );
+
+  /// The added decks [files] hold, by id. A backup without [addedPart]
+  /// has none. A deck the part lists whose file is missing or is not
+  /// UTF-8 makes the backup one that is not whole, refused before anything
+  /// changes; an entry whose id is not a deck id is left out. Whether each
+  /// deck can still be added is for the restore to check.
+  static Map<String, String> _addedOf(Map<String, Uint8List> files) {
+    if (!files.containsKey(addedPart)) return const <String, String>{};
+    final list = _object(files, addedPart)['decks'];
+    if (list is! List<Object?>) return const <String, String>{};
+    final decks = <String, String>{};
+    for (final item in list) {
+      if (item is! Map<String, Object?>) continue;
+      final id = item['id'];
+      if (id is! String || !isAddedDeckId(id)) continue;
+      final bytes = files['$addedFolder$id.yaml'];
+      if (bytes == null) {
+        throw FormatException('not a whole backup: added deck $id is missing');
+      }
+      try {
+        decks[id] = utf8.decode(bytes);
+      } on FormatException {
+        throw FormatException('added deck $id is damaged');
+      }
+    }
+    return decks;
+  }
 
   /// The private packages [files] hold. A package the index lists whose file
   /// is not there, or whose id is not a package id, is left out: a part
