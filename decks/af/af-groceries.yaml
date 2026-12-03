@@ -1,0 +1,108 @@
+schema: 1
+id: "af-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2351"
+    target: "mandjie"
+    ipa: "ˈmanki"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mandjies" }]
+    examples:
+      - { target: "Ek het 'n mandjie.", ipa: "ɛk ɦɛt ə ˈmanki", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "mandjie", base: "mandjie" }] }
+      - { target: "Die brood is in die mandjie.", ipa: "di bruət əs ən di ˈmanki", bases: [{ word: "Die", base: "die" }, { word: "brood", base: "brood" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "mandjie", base: "mandjie" }] }
+  - id: "af-2352"
+    target: "bottel"
+    ipa: "ˈbɔtəl"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bottels" }]
+    examples:
+      - { target: "Ek koop 'n bottel melk.", ipa: "ɛk kuəp ə ˈbɔtəl mɛlk", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "bottel", base: "bottel" }, { word: "melk", base: "melk" }] }
+      - { target: "Die bottel is klein.", ipa: "di ˈbɔtəl əs kləin", bases: [{ word: "Die", base: "die" }, { word: "bottel", base: "bottel" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2353"
+    target: "beker"
+    ipa: "bəˈkɛr"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bekers" }]
+    examples:
+      - { target: "Ek drink water uit 'n beker.", ipa: "ɛk drəŋk ˈvɑːtər œit ə bəˈkɛr", bases: [{ word: "Ek", base: "ek" }, { word: "drink", base: "drink" }, { word: "water", base: "water" }, { word: "uit", base: "uit" }, { word: "n", base: "'n" }, { word: "beker", base: "beker" }] }
+      - { target: "Die beker is hier.", ipa: "di bəˈkɛr əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "beker", base: "beker" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2354"
+    target: "boks"
+    ipa: "bɔks"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bokse" }]
+    examples:
+      - { target: "Ek koop 'n boks eiers.", ipa: "ɛk kuəp ə bɔks ˈəiərs", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "boks", base: "boks" }, { word: "eiers", base: "eier" }] }
+      - { target: "Die boks is groot.", ipa: "di bɔks əs xruət", bases: [{ word: "Die", base: "die" }, { word: "boks", base: "boks" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2355"
+    target: "tin"
+    ipa: "tən"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek koop 'n tin tamaties.", ipa: "ɛk kuəp ə tən ˈtɑːmatis", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "tin", base: "tin" }, { word: "tamaties", base: "tamatie" }] }
+      - { target: "Die tin is klein.", ipa: "di tən əs kləin", bases: [{ word: "Die", base: "die" }, { word: "tin", base: "tin" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2356"
+    target: "papier"
+    ipa: "paˈpiːr"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "papiere" }]
+    examples:
+      - { target: "Ek koop papier.", ipa: "ɛk kuəp paˈpiːr", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "papier", base: "papier" }] }
+      - { target: "Die papier is hier.", ipa: "di paˈpiːr əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "papier", base: "papier" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2357"
+    target: "bakker"
+    ipa: "ˈbakər"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bakkers" }]
+    examples:
+      - { target: "My pa is 'n bakker.", ipa: "məi pɑː əs ə ˈbakər", bases: [{ word: "My", base: "my" }, { word: "pa", base: "pa" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "bakker", base: "bakker" }] }
+      - { target: "Die bakker bak brood.", ipa: "di ˈbakər bak bruət", bases: [{ word: "Die", base: "die" }, { word: "bakker", base: "bakker" }, { word: "bak", base: "bak" }, { word: "brood", base: "brood" }] }
+  - id: "af-2358"
+    target: "slagter"
+    ipa: "ˈslaxtər"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "slagters" }]
+    examples:
+      - { target: "Ek koop vleis by die slagter.", ipa: "ɛk kuəp fləis bəi di ˈslaxtər", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "vleis", base: "vleis" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "slagter", base: "slagter" }] }
+      - { target: "Die slagter is hier.", ipa: "di ˈslaxtər əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "slagter", base: "slagter" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2359"
+    target: "sent"
+    ipa: "sɛnt"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sente" }]
+    examples:
+      - { target: "Dit is vyftig sent.", ipa: "dət əs ˈfəiftəx sɛnt", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "vyftig", base: "vyftig" }, { word: "sent", base: "sent" }] }
+      - { target: "Een rand is honderd sent.", ipa: "iən rant əs ˈɦɔndərt sɛnt", bases: [{ word: "Een", base: "een" }, { word: "rand", base: "rand" }, { word: "is", base: "wees" }, { word: "honderd", base: "honderd" }, { word: "sent", base: "sent" }] }

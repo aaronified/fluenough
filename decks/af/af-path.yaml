@@ -24,158 +24,192 @@ schema: 1
 kind: "path"
 id: "af-path"
 language: "af"
-description: "Afrikaans: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Afrikaans: the path to B1. The units to the A1 mark are written; the later ones are planned."
 genders: []
 alphabet: []
 units:
   - decks: ["af-phrasebook", "af-first-words", "*"]
     words: 29
-  - planned: { id: "af-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["af-sound-differences", "af-sound-differences-sentences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Afrikaans showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Afrikaans showing sound differences" } }
-  - planned: { id: "af-questions", theme: "questions", words: 12 }
+  - decks: ["af-questions", "*"]
+    words: 9
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Afrikaans on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Afrikaans on the theme yes, no and questions" } }
-  - planned: { id: "af-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["af-pronouns", "*"]
+    words: 23
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Afrikaans on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Afrikaans on the theme pronouns and people words" } }
-  - planned: { id: "af-family", theme: "family", words: 27 }
+  - decks: ["af-family", "*"]
+    words: 24
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Afrikaans on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Afrikaans on the theme family" } }
-  - planned: { id: "af-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["af-numbers-1-20", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Afrikaans on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Afrikaans on the theme numbers 1 to 20" } }
-  - planned: { id: "af-about-me", theme: "about-me", words: 8 }
+  - decks: ["af-about-me", "*"]
+    words: 3
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Afrikaans on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Afrikaans on the theme talking about yourself" } }
-  - planned: { id: "af-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["af-everyday-verbs", "*"]
+    words: 41
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Afrikaans on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Afrikaans on the theme everyday verbs" } }
-  - planned: { id: "af-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["af-adverbs", "*"]
+    words: 52
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Afrikaans on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Afrikaans on the theme adverbs" } }
-  - planned: { id: "af-quantities", theme: "quantities", words: 33 }
+  - decks: ["af-quantities", "*"]
+    words: 11
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Afrikaans on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Afrikaans on the theme quantities" } }
-  - planned: { id: "af-describing", theme: "describing", words: 43 }
+  - decks: ["af-describing", "*"]
+    words: 46
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Afrikaans on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Afrikaans on the theme describing things and feelings" } }
-  - planned: { id: "af-grammar-word-order", grammar: ["v2-word-order"] }
+  - decks: ["af-grammar-word-order", "af-grammar-word-order-words", "af-grammar-word-order-sentences"]
+    grammar: ["word-order"]
+    words: 8
     listening_passages:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Afrikaans showing v2 word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Afrikaans showing v2 word order" } }
-  - planned: { id: "af-time", theme: "time", words: 19 }
+  - decks: ["af-time", "*"]
+    words: 34
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Afrikaans on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Afrikaans on the theme time" } }
-  - planned: { id: "af-location", theme: "location", words: 15 }
+  - decks: ["af-location", "*"]
+    words: 18
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Afrikaans on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Afrikaans on the theme location" } }
-  - planned: { id: "af-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["af-more-verbs", "*"]
+    words: 38
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Afrikaans on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Afrikaans on the theme more verbs" } }
-  - planned: { id: "af-work", theme: "work", words: 21 }
+  - decks: ["af-work", "*"]
+    words: 23
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Afrikaans on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Afrikaans on the theme work" } }
-  - planned: { id: "af-grammar-present", grammar: ["present-tense"] }
+  - decks: ["af-grammar-present", "af-grammar-present-sentences"]
+    grammar: ["present"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Afrikaans showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Afrikaans showing present tense" } }
-  - planned: { id: "af-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["af-numbers-big", "*"]
+    words: 14
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Afrikaans on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Afrikaans on the theme tens and big numbers" } }
-  - planned: { id: "af-food", theme: "food", words: 69 }
+  - decks: ["af-food", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Afrikaans on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Afrikaans on the theme food" } }
-  - planned: { id: "af-groceries", theme: "groceries", words: 17 }
+  - decks: ["af-groceries", "*"]
+    words: 9
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Afrikaans on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Afrikaans on the theme groceries" } }
-  - planned: { id: "af-market", theme: "market", words: 8 }
+  - decks: ["af-market", "*"]
+    words: 7
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Afrikaans on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Afrikaans on the theme market" } }
-  - planned: { id: "af-grammar-be-and-have", grammar: ["be-and-have"] }
+  - decks: ["af-grammar-be-and-have", "af-grammar-be-and-have-words", "af-grammar-be-and-have-sentences"]
+    grammar: ["be-and-have"]
+    words: 2
     listening_passages:
       - { id: "grammar-be-and-have-heard", text: { "en": "A short spoken passage in Afrikaans showing be and have" } }
     reading_passages:
       - { id: "grammar-be-and-have-text", text: { "en": "A short written text in Afrikaans showing be and have" } }
-  - planned: { id: "af-directions", theme: "directions", words: 13 }
+  - decks: ["af-directions", "*"]
+    words: 12
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Afrikaans on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Afrikaans on the theme directions" } }
-  - planned: { id: "af-transport", theme: "transport", words: 9 }
+  - decks: ["af-transport", "*"]
+    words: 10
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Afrikaans on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Afrikaans on the theme transport" } }
-  - planned: { id: "af-body", theme: "body", words: 30 }
+  - decks: ["af-body", "*"]
+    words: 27
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Afrikaans on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Afrikaans on the theme body" } }
-  - planned: { id: "af-places", theme: "places", words: 46 }
+  - decks: ["af-places", "*"]
+    words: 39
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Afrikaans on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Afrikaans on the theme places" } }
-  - planned: { id: "af-grammar-negation", grammar: ["negation"] }
+  - decks: ["af-grammar-negation", "af-grammar-negation-words", "af-grammar-negation-sentences"]
+    grammar: ["negation"]
+    words: 2
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Afrikaans showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Afrikaans showing negation" } }
-  - planned: { id: "af-things", theme: "things", words: 42 }
+  - decks: ["af-things", "*"]
+    words: 40
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Afrikaans on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Afrikaans on the theme things" } }
-  - planned: { id: "af-home", theme: "home", words: 21 }
+  - decks: ["af-home", "*"]
+    words: 23
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Afrikaans on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Afrikaans on the theme home" } }
-  - planned: { id: "af-clothes", theme: "clothes", words: 28 }
+  - decks: ["af-clothes", "*"]
+    words: 26
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Afrikaans on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Afrikaans on the theme clothes" } }
-  - planned: { id: "af-animals", theme: "animals", words: 32 }
+  - decks: ["af-animals", "*"]
+    words: 33
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Afrikaans on the theme animals" } }
     reading_passages:

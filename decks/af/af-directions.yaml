@@ -1,0 +1,138 @@
+schema: 1
+id: "af-directions"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2490"
+    target: "noord"
+    ipa: "nuərt"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons gaan noord.", ipa: "ɔns xɑːn nuərt", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "noord", base: "noord" }] }
+      - { target: "Die huis is noord.", ipa: "di ɦœis əs nuərt", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "wees" }, { word: "noord", base: "noord" }] }
+  - id: "af-2491"
+    target: "suid"
+    ipa: "sœit"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons gaan suid.", ipa: "ɔns xɑːn sœit", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "suid", base: "suid" }] }
+      - { target: "Die winkel is suid.", ipa: "di ˈvəŋkəl əs sœit", bases: [{ word: "Die", base: "die" }, { word: "winkel", base: "winkel" }, { word: "is", base: "wees" }, { word: "suid", base: "suid" }] }
+  - id: "af-2492"
+    target: "oos"
+    ipa: "uəs"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons gaan oos.", ipa: "ɔns xɑːn uəs", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "oos", base: "oos" }] }
+      - { target: "Die mark is oos.", ipa: "di mark əs uəs", bases: [{ word: "Die", base: "die" }, { word: "mark", base: "mark" }, { word: "is", base: "wees" }, { word: "oos", base: "oos" }] }
+  - id: "af-2493"
+    target: "wes"
+    ipa: "vɛs"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons gaan wes.", ipa: "ɔns xɑːn vɛs", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "wes", base: "wes" }] }
+      - { target: "Die huis is wes.", ipa: "di ɦœis əs vɛs", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "wees" }, { word: "wes", base: "wes" }] }
+  - id: "af-2496"
+    target: "linkerkant"
+    ipa: "ˈləŋkərkant"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "linkerkante" }]
+    examples:
+      - { target: "Die winkel is aan die linkerkant.", ipa: "di ˈvəŋkəl əs ɑːn di ˈləŋkərkant", bases: [{ word: "Die", base: "die" }, { word: "winkel", base: "winkel" }, { word: "is", base: "wees" }, { word: "aan", base: "aan" }, { word: "linkerkant", base: "linkerkant" }] }
+      - { target: "Die straat is aan die linkerkant.", ipa: "di strɑːt əs ɑːn di ˈləŋkərkant", bases: [{ word: "Die", base: "die" }, { word: "straat", base: "straat" }, { word: "is", base: "wees" }, { word: "aan", base: "aan" }, { word: "linkerkant", base: "linkerkant" }] }
+  - id: "af-2497"
+    target: "regterkant"
+    ipa: "ˈrɛxtərkant"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "regterkante" }]
+    examples:
+      - { target: "Die mark is aan die regterkant.", ipa: "di mark əs ɑːn di ˈrɛxtərkant", bases: [{ word: "Die", base: "die" }, { word: "mark", base: "mark" }, { word: "is", base: "wees" }, { word: "aan", base: "aan" }, { word: "regterkant", base: "regterkant" }] }
+      - { target: "Die brug is aan die regterkant.", ipa: "di brœx əs ɑːn di ˈrɛxtərkant", bases: [{ word: "Die", base: "die" }, { word: "brug", base: "brug" }, { word: "is", base: "wees" }, { word: "aan", base: "aan" }, { word: "regterkant", base: "regterkant" }] }
+  - id: "af-2498"
+    target: "straat"
+    ipa: "strɑːt"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "strate" }]
+    examples:
+      - { target: "Die winkel is in die straat.", ipa: "di ˈvəŋkəl əs ən di strɑːt", bases: [{ word: "Die", base: "die" }, { word: "winkel", base: "winkel" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "straat", base: "straat" }] }
+      - { target: "Die straat is groot.", ipa: "di strɑːt əs xruət", bases: [{ word: "Die", base: "die" }, { word: "straat", base: "straat" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2499"
+    target: "pad"
+    ipa: "pat"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "paaie" }]
+    examples:
+      - { target: "Die pad is klein.", ipa: "di pat əs kləin", bases: [{ word: "Die", base: "die" }, { word: "pad", base: "pad" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Waar is die pad?", ipa: "vɑːr əs di pat", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "pad", base: "pad" }] }
+  - id: "af-2501"
+    target: "kaart"
+    ipa: "kɑːrt"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kaarte" }]
+    examples:
+      - { target: "Ek het 'n kaart.", ipa: "ɛk ɦɛt ə kɑːrt", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "kaart", base: "kaart" }] }
+      - { target: "Waar is die kaart?", ipa: "vɑːr əs di kɑːrt", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "kaart", base: "kaart" }] }
+  - id: "af-2502"
+    target: "brug"
+    ipa: "brœx"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "brûe" }]
+    examples:
+      - { target: "Die winkel is by die brug.", ipa: "di ˈvəŋkəl əs bəi di brœx", bases: [{ word: "Die", base: "die" }, { word: "winkel", base: "winkel" }, { word: "is", base: "wees" }, { word: "by", base: "by" }, { word: "brug", base: "brug" }] }
+      - { target: "Die brug is groot.", ipa: "di brœx əs xruət", bases: [{ word: "Die", base: "die" }, { word: "brug", base: "brug" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2503"
+    target: "rigting"
+    ipa: "ˈrəxtəŋ"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rigtings" }]
+    examples:
+      - { target: "Watter rigting is dit?", ipa: "ˈvatər ˈrəxtəŋ əs dət", bases: [{ word: "Watter", base: "watter" }, { word: "rigting", base: "rigting" }, { word: "is", base: "wees" }, { word: "dit", base: "dit" }] }
+      - { target: "Die rigting is noord.", ipa: "di ˈrəxtəŋ əs nuərt", bases: [{ word: "Die", base: "die" }, { word: "rigting", base: "rigting" }, { word: "is", base: "wees" }, { word: "noord", base: "noord" }] }
+  - id: "af-2504"
+    target: "robot"
+    ipa: "ˈruəbɔt"
+    pos: "noun"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "robotte" }]
+    examples:
+      - { target: "Ek wag by die robot.", ipa: "ɛk vax bəi di ˈruəbɔt", bases: [{ word: "Ek", base: "ek" }, { word: "wag", base: "wag" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "robot", base: "robot" }] }
+      - { target: "Die robot is daar.", ipa: "di ˈruəbɔt əs dɑːr", bases: [{ word: "Die", base: "die" }, { word: "robot", base: "robot" }, { word: "is", base: "wees" }, { word: "daar", base: "daar" }] }

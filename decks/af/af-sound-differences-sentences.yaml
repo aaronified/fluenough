@@ -1,0 +1,188 @@
+schema: 1
+id: "af-sound-differences-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-4000"
+    target: "Die kos is goed."
+    ipa: "di kɔs əs xut"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "kos", ref: "af-0122" }, { word: "is", ref: "af-0464" }, { word: "goed", ref: "af-0124" }]
+    confusables:
+      - { id: "c1", word: "warm", kind: "word" }
+      - { id: "c2", word: "groot", kind: "word" }
+  - id: "af-4001"
+    target: "Die water is koud."
+    ipa: "di ˈvɑːtər əs kœut"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "water", ref: "af-0121" }, { word: "is", ref: "af-0464" }, { word: "koud", ref: "af-1899" }]
+    confusables:
+      - { id: "c1", word: "warm", kind: "word" }
+      - { id: "c2", word: "soet", kind: "word" }
+  - id: "af-4002"
+    target: "Wie is hy?"
+    ipa: "vi əs ɦəi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wie", ref: "af-1305" }, { word: "is", ref: "af-0464" }, { word: "hy", ref: "af-0105" }]
+    confusables:
+      - { id: "c1", word: "wat", kind: "word" }
+      - { id: "c2", word: "waar", kind: "word" }
+  - id: "af-4003"
+    target: "Ons is vier."
+    ipa: "ɔns əs fir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "is", ref: "af-0464" }, { word: "vier", ref: "af-0112" }]
+    confusables:
+      - { id: "c1", word: "vyf", kind: "word" }
+      - { id: "c2", word: "drie", kind: "word" }
+  - id: "af-4004"
+    target: "Ek drink bier."
+    ipa: "ɛk drəŋk bir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "drink", ref: "af-1656" }, { word: "bier", ref: "af-2344" }]
+    confusables:
+      - { id: "c1", word: "wyn", kind: "word" }
+      - { id: "c2", word: "melk", kind: "word" }
+  - id: "af-4005"
+    target: "Wat doen jy?"
+    ipa: "vat dun jəi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wat", ref: "af-0129" }, { word: "doen", ref: "af-1652" }, { word: "jy", ref: "af-0104" }]
+    confusables:
+      - { id: "c1", word: "maak", kind: "word" }
+      - { id: "c2", word: "kom", kind: "word" }
+  - id: "af-4006"
+    target: "Hy is in die huis."
+    ipa: "ɦəi əs ən di ɦœis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "is", ref: "af-0464" }, { word: "in", ref: "af-2000" }, { word: "die", ref: "af-0460" }, { word: "huis", ref: "af-0123" }]
+    confusables:
+      - { id: "c1", word: "kantoor", kind: "word" }
+      - { id: "c2", word: "winkel", kind: "word" }
+  - id: "af-4007"
+    target: "Ek het twee bene."
+    ipa: "ɛk ɦɛt tviə bəˈniə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "twee", ref: "af-0110" }, { word: "bene", base: "been" }]
+    confusables:
+      - { id: "c1", word: "drie", kind: "word" }
+      - { id: "c2", word: "vyf", kind: "word" }
+  - id: "af-4008"
+    target: "My toon is klein."
+    ipa: "məi tuən əs kləin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "My", ref: "af-1370" }, { word: "toon", ref: "af-2653" }, { word: "is", ref: "af-0464" }, { word: "klein", ref: "af-0126" }]
+    confusables:
+      - { id: "c1", word: "vinger", kind: "word" }
+      - { id: "c2", word: "duim", kind: "word" }
+  - id: "af-4009"
+    target: "Ek maak koffie."
+    ipa: "ɛk mɑːk ˈkɔfi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "maak", ref: "af-1653" }, { word: "koffie", ref: "af-2340" }]
+    confusables:
+      - { id: "c1", word: "tee", kind: "word" }
+      - { id: "c2", word: "melk", kind: "word" }
+  - id: "af-4010"
+    target: "Die man is oud."
+    ipa: "di man əs œut"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "man", ref: "af-1455" }, { word: "is", ref: "af-0464" }, { word: "oud", ref: "af-1581" }]
+    confusables:
+      - { id: "c1", word: "jonk", kind: "word" }
+      - { id: "c2", word: "groot", kind: "word" }
+  - id: "af-4011"
+    target: "My hand is klein."
+    ipa: "məi ɦant əs kləin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "My", ref: "af-1370" }, { word: "hand", ref: "af-2643" }, { word: "is", ref: "af-0464" }, { word: "klein", ref: "af-0126" }]
+    confusables:
+      - { id: "c1", word: "voet", kind: "word" }
+      - { id: "c2", word: "arm", kind: "word" }
+  - id: "af-4012"
+    target: "Sy het twee hande."
+    ipa: "səi ɦɛt tviə ˈɦandə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "het", ref: "af-0465" }, { word: "twee", ref: "af-0110" }, { word: "hande", base: "hand" }]
+    confusables:
+      - { id: "c1", word: "voete", kind: "word" }
+      - { id: "c2", word: "ore", kind: "word" }
+  - id: "af-4013"
+    target: "Ek eet brood."
+    ipa: "ɛk iət bruət"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "eet", ref: "af-1655" }, { word: "brood", ref: "af-2287" }]
+    confusables:
+      - { id: "c1", word: "kaas", kind: "word" }
+      - { id: "c2", word: "vis", kind: "word" }
+  - id: "af-4014"
+    target: "Sy koop twee brode."
+    ipa: "səi kuəp tviə ˈbruədə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "koop", ref: "af-1667" }, { word: "twee", ref: "af-0110" }, { word: "brode", base: "brood" }]
+    confusables:
+      - { id: "c1", word: "eiers", kind: "word" }
+      - { id: "c2", word: "kase", kind: "word" }
+  - id: "af-4015"
+    target: "Ek eet sjokolade."
+    ipa: "ɛk iət ˈʃuəkɔladə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "eet", ref: "af-1655" }, { word: "sjokolade", ref: "af-2339" }]
+    confusables:
+      - { id: "c1", word: "koek", kind: "word" }
+      - { id: "c2", word: "roomys", kind: "word" }
+  - id: "af-4016"
+    target: "Ek eet sop."
+    ipa: "ɛk iət sɔp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "eet", ref: "af-1655" }, { word: "sop", ref: "af-2285" }]
+    confusables:
+      - { id: "c1", word: "pap", kind: "word" }
+      - { id: "c2", word: "rys", kind: "word" }
+  - id: "af-4017"
+    target: "Ek het 'n huis."
+    ipa: "ɛk ɦɛt ə ɦœis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "n", ref: "af-0461" }, { word: "huis", ref: "af-0123" }]
+    confusables:
+      - { id: "c1", word: "een", kind: "word" }
+      - { id: "c2", word: "die", kind: "word" }

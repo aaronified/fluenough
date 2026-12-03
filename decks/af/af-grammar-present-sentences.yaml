@@ -1,0 +1,188 @@
+schema: 1
+id: "af-grammar-present-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-4200"
+    target: "Ek werk elke dag."
+    ipa: "ɛk vɛrk ˈɛlkə dax"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "werk", ref: "af-1674" }, { word: "elke", ref: "af-1794" }, { word: "dag", ref: "af-1930" }]
+    confusables:
+      - { id: "c1", word: "maak", kind: "word" }
+      - { id: "c2", word: "doen", kind: "word" }
+  - id: "af-4201"
+    target: "Hy werk elke dag."
+    ipa: "ɦəi vɛrk ˈɛlkə dax"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "werk", ref: "af-1674" }, { word: "elke", ref: "af-1794" }, { word: "dag", ref: "af-1930" }]
+    confusables:
+      - { id: "c1", word: "speel", kind: "word" }
+      - { id: "c2", word: "kom", kind: "word" }
+  - id: "af-4202"
+    target: "Hulle werk elke dag."
+    ipa: "ˈɦœlə vɛrk ˈɛlkə dax"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "werk", ref: "af-1674" }, { word: "elke", ref: "af-1794" }, { word: "dag", ref: "af-1930" }]
+    confusables:
+      - { id: "c1", word: "help", kind: "word" }
+      - { id: "c2", word: "bly", kind: "word" }
+  - id: "af-4203"
+    target: "Ek lees die vraag."
+    ipa: "ɛk liəs di frɑːx"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "lees", ref: "af-1670" }, { word: "die", ref: "af-0460" }, { word: "vraag", ref: "af-1307" }]
+    confusables:
+      - { id: "c1", word: "skryf", kind: "word" }
+      - { id: "c2", word: "sien", kind: "word" }
+  - id: "af-4204"
+    target: "Sy lees die brief."
+    ipa: "səi liəs di brif"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "lees", ref: "af-1670" }, { word: "die", ref: "af-0460" }, { word: "brief", ref: "af-2773" }]
+    confusables:
+      - { id: "c1", word: "skryf", kind: "word" }
+      - { id: "c2", word: "sien", kind: "word" }
+  - id: "af-4205"
+    target: "Ons skryf elke dag."
+    ipa: "ɔns skrəif ˈɛlkə dax"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "skryf", ref: "af-1671" }, { word: "elke", ref: "af-1794" }, { word: "dag", ref: "af-1930" }]
+    confusables:
+      - { id: "c1", word: "lees", kind: "word" }
+      - { id: "c2", word: "leer", kind: "word" }
+  - id: "af-4206"
+    target: "Jy eet brood."
+    ipa: "jəi iət bruət"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jy", ref: "af-0104" }, { word: "eet", ref: "af-1655" }, { word: "brood", ref: "af-2287" }]
+    confusables:
+      - { id: "c1", word: "drink", kind: "word" }
+      - { id: "c2", word: "koop", kind: "word" }
+  - id: "af-4207"
+    target: "Julle eet brood."
+    ipa: "ˈjœlə iət bruət"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Julle", ref: "af-1372" }, { word: "eet", ref: "af-1655" }, { word: "brood", ref: "af-2287" }]
+    confusables:
+      - { id: "c1", word: "kaas", kind: "word" }
+      - { id: "c2", word: "vleis", kind: "word" }
+  - id: "af-4208"
+    target: "Hy drink koffie."
+    ipa: "ɦəi drəŋk ˈkɔfi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "drink", ref: "af-1656" }, { word: "koffie", ref: "af-2340" }]
+    confusables:
+      - { id: "c1", word: "eet", kind: "word" }
+      - { id: "c2", word: "maak", kind: "word" }
+  - id: "af-4209"
+    target: "Hulle drink koffie."
+    ipa: "ˈɦœlə drəŋk ˈkɔfi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "drink", ref: "af-1656" }, { word: "koffie", ref: "af-2340" }]
+    confusables:
+      - { id: "c1", word: "wyn", kind: "word" }
+      - { id: "c2", word: "tee", kind: "word" }
+  - id: "af-4210"
+    target: "Ons speel hier."
+    ipa: "ɔns spiəl ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "speel", ref: "af-1673" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "daar", kind: "word" }
+      - { id: "c2", word: "nou", kind: "word" }
+  - id: "af-4211"
+    target: "Ek slaap nou."
+    ipa: "ɛk slɑːp nœu"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "slaap", ref: "af-1678" }, { word: "nou", ref: "af-1731" }]
+    confusables:
+      - { id: "c1", word: "dan", kind: "word" }
+      - { id: "c2", word: "vandag", kind: "word" }
+  - id: "af-4212"
+    target: "Sy praat nou."
+    ipa: "səi prɑːt nœu"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "praat", ref: "af-1660" }, { word: "nou", ref: "af-1731" }]
+    confusables:
+      - { id: "c1", word: "werk", kind: "word" }
+      - { id: "c2", word: "help", kind: "word" }
+  - id: "af-4213"
+    target: "Ons werk môre."
+    ipa: "ɔns vɛrk ˈmɔːrə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "werk", ref: "af-1674" }, { word: "môre", ref: "af-1945" }]
+    confusables:
+      - { id: "c1", word: "gister", kind: "word" }
+      - { id: "c2", word: "vandag", kind: "word" }
+  - id: "af-4214"
+    target: "Hy kom vandag."
+    ipa: "ɦəi kɔm fənˈdax"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "kom", ref: "af-1651" }, { word: "vandag", ref: "af-1943" }]
+    confusables:
+      - { id: "c1", word: "gaan", kind: "word" }
+      - { id: "c2", word: "bly", kind: "word" }
+  - id: "af-4215"
+    target: "Sy help my."
+    ipa: "səi ɦɛlp məi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "help", ref: "af-1665" }, { word: "my", ref: "af-1370" }]
+    confusables:
+      - { id: "c1", word: "koop", kind: "word" }
+      - { id: "c2", word: "gee", kind: "word" }
+  - id: "af-4216"
+    target: "Ek is hier."
+    ipa: "ɛk əs ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "is", ref: "af-0464" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "daar", kind: "word" }
+      - { id: "c2", word: "nou", kind: "word" }
+  - id: "af-4217"
+    target: "Hulle is daar."
+    ipa: "ˈɦœlə əs dɑːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "is", ref: "af-0464" }, { word: "daar", ref: "af-0128" }]
+    confusables:
+      - { id: "c1", word: "hier", kind: "word" }
+      - { id: "c2", word: "tuis", kind: "word" }

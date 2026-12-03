@@ -1,0 +1,524 @@
+schema: 1
+id: "af-en-clothes"
+kind: "layer"
+core: "af-clothes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Clothes"
+license: "CC-BY-SA-4.0"
+description: "Clothes: clothing in general, a jacket, coat, shirt, trousers, dress, skirt, hat, scarf, gloves, socks, shoes, boots, trainers, a belt, jeans, shorts and a tailor. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2910":
+    native: "clothing; clothes"
+    notes:
+      "n1": "Kleding is 'clothing' as a whole, like English 'clothing'."
+    examples:
+      "Ek koop kleding.":
+        native: "I buy clothing."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "kleding": "clothing; clothes"
+      "Die kleding is nuut.":
+        native: "The clothing is new."
+        bases:
+          "Die": "the"
+          "kleding": "clothing; clothes"
+          "is": "is"
+          "nuut": "new"
+  "af-2911":
+    native: "clothes"
+    notes:
+      "n1": "Klere is 'clothes'. It is a plural word with no singular, so the verb is stays the same: my klere is hier."
+    examples:
+      "Ek koop klere.":
+        native: "I buy clothes."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "klere": "clothes"
+      "My klere is hier.":
+        native: "My clothes are here."
+        bases:
+          "My": "my; me"
+          "klere": "clothes"
+          "is": "is"
+          "hier": "here"
+  "af-2912":
+    native: "jacket"
+    notes:
+      "n1": "Baadjie is 'jacket'. Its plural is baadjies and its small form is baadjietjie. The -jie ending is said like -ki: BAA-ki."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n baadjie.":
+        native: "I wear a jacket."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "baadjie": "jacket"
+      "Die baadjie is nuut.":
+        native: "The jacket is new."
+        bases:
+          "Die": "the"
+          "baadjie": "jacket"
+          "is": "is"
+          "nuut": "new"
+  "af-2913":
+    native: "coat"
+    notes:
+      "n1": "Jas is 'coat'. Its plural is jasse and its small form is jassie. The j is said like English y."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop 'n jas.":
+        native: "I buy a coat."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "jas": "coat"
+      "Die jas is warm.":
+        native: "The coat is warm."
+        bases:
+          "Die": "the"
+          "jas": "coat"
+          "is": "is"
+          "warm": "warm"
+  "af-2914":
+    native: "shirt"
+    notes:
+      "n1": "Hemp is 'shirt'. Its plural is hemde, with the p turning into d, and its small form is hempie."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy dra 'n hemp.":
+        native: "He wears a shirt."
+        bases:
+          "Hy": "he"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "hemp": "shirt"
+      "My hemp is nuut.":
+        native: "My shirt is new."
+        bases:
+          "My": "my; me"
+          "hemp": "shirt"
+          "is": "is"
+          "nuut": "new"
+  "af-2915":
+    native: "trousers; pair of trousers"
+    notes:
+      "n1": "Broek is 'a pair of trousers' or 'pants': one word for the pair. Its plural is broeke and its small form is broekie. The oe is like the oo of 'moon'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n broek.":
+        native: "I wear trousers."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "broek": "trousers; pair of trousers"
+      "Die broek is groot.":
+        native: "The trousers are big."
+        bases:
+          "Die": "the"
+          "broek": "trousers; pair of trousers"
+          "is": "is"
+          "groot": "big"
+  "af-2916":
+    native: "shorts"
+    notes:
+      "n1": "Kortbroek is 'shorts', made of kort (short) and broek (trousers). Its plural is kortbroeke."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n kortbroek.":
+        native: "I wear shorts."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "kortbroek": "shorts"
+      "Die kortbroek is klein.":
+        native: "The shorts are small."
+        bases:
+          "Die": "the"
+          "kortbroek": "shorts"
+          "is": "is"
+          "klein": "small"
+  "af-2917":
+    native: "jeans"
+    notes:
+      "n1": "Klinknaelbroek is 'jeans', made of klinknael (rivet) and broek (trousers). Its plural is klinknaelbroeke."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n klinknaelbroek.":
+        native: "I wear jeans."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "klinknaelbroek": "jeans"
+      "Die klinknaelbroek is blou.":
+        native: "The jeans are blue."
+        bases:
+          "Die": "the"
+          "klinknaelbroek": "jeans"
+          "is": "is"
+          "blou": "blue"
+  "af-2918":
+    native: "underpants"
+    notes:
+      "n1": "Onderbroek is 'underpants', made of onder (under) and broek (trousers). Its plural is onderbroeke."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop 'n onderbroek.":
+        native: "I buy underpants."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "onderbroek": "underpants"
+      "Die onderbroek is nuut.":
+        native: "The underpants are new."
+        bases:
+          "Die": "the"
+          "onderbroek": "underpants"
+          "is": "is"
+          "nuut": "new"
+  "af-2919":
+    native: "dress"
+    notes:
+      "n1": "Rok is 'dress'. Its plural is rokke and its small form is rokkie."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy dra 'n rok.":
+        native: "She wears a dress."
+        bases:
+          "Sy": "she"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "rok": "dress"
+      "Die rok is mooi.":
+        native: "The dress is beautiful."
+        bases:
+          "Die": "the"
+          "rok": "dress"
+          "is": "is"
+          "mooi": "beautiful; pretty"
+  "af-2920":
+    native: "evening dress"
+    notes:
+      "n1": "Aandrok is 'evening dress', made of aand (evening) and rok (dress). Its plural is aandrokke."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy dra 'n aandrok.":
+        native: "She wears an evening dress."
+        bases:
+          "Sy": "she"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "aandrok": "evening dress"
+      "Die aandrok is mooi.":
+        native: "The evening dress is beautiful."
+        bases:
+          "Die": "the"
+          "aandrok": "evening dress"
+          "is": "is"
+          "mooi": "beautiful; pretty"
+  "af-2921":
+    native: "skirt"
+    notes:
+      "n1": "Romp is 'skirt'. Its plural is rompe."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy dra 'n romp.":
+        native: "She wears a skirt."
+        bases:
+          "Sy": "she"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "romp": "skirt"
+      "Die romp is nuut.":
+        native: "The skirt is new."
+        bases:
+          "Die": "the"
+          "romp": "skirt"
+          "is": "is"
+          "nuut": "new"
+  "af-2922":
+    native: "hat"
+    notes:
+      "n1": "Hoed is 'hat'. Its plural is hoede and its small form is hoedjie. The oe is like the oo of 'moon' and the d at the end is said as t."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy dra 'n hoed.":
+        native: "She wears a hat."
+        bases:
+          "Sy": "she"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "hoed": "hat"
+      "Die hoed is klein.":
+        native: "The hat is small."
+        bases:
+          "Die": "the"
+          "hoed": "hat"
+          "is": "is"
+          "klein": "small"
+  "af-2923":
+    native: "cap; brimless hat"
+    notes:
+      "n1": "Mus is a soft hat with no brim, a cap. Its plural is musse."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind dra 'n mus.":
+        native: "The child wears a cap."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "mus": "cap; brimless hat"
+      "Die mus is warm.":
+        native: "The cap is warm."
+        bases:
+          "Die": "the"
+          "mus": "cap; brimless hat"
+          "is": "is"
+          "warm": "warm"
+  "af-2924":
+    native: "scarf"
+    notes:
+      "n1": "Serp is 'scarf'. Its plural is serpe."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n serp.":
+        native: "I wear a scarf."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "serp": "scarf"
+      "Die serp is warm.":
+        native: "The scarf is warm."
+        bases:
+          "Die": "the"
+          "serp": "scarf"
+          "is": "is"
+          "warm": "warm"
+  "af-2925":
+    native: "glove"
+    notes:
+      "n1": "Handskoen is 'glove', made of hand (hand) and skoen (shoe). Its plural is handskoene and its small form is handskoentjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra handskoene.":
+        native: "I wear gloves."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "handskoene": "glove (plural)"
+      "Die handskoen is warm.":
+        native: "The glove is warm."
+        bases:
+          "Die": "the"
+          "handskoen": "glove"
+          "is": "is"
+          "warm": "warm"
+  "af-2926":
+    native: "belt"
+    notes:
+      "n1": "Belt is 'belt'. Its plural is belde, with the t turning into d."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n belt.":
+        native: "I wear a belt."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "belt": "belt"
+      "Die belt is klein.":
+        native: "The belt is small."
+        bases:
+          "Die": "the"
+          "belt": "belt"
+          "is": "is"
+          "klein": "small"
+  "af-2927":
+    native: "sock"
+    notes:
+      "n1": "Sok is 'sock'. Its plural is sokke and its small form is sokkie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra sokke.":
+        native: "I wear socks."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "sokke": "sock (plural)"
+      "Die sok is klein.":
+        native: "The sock is small."
+        bases:
+          "Die": "the"
+          "sok": "sock"
+          "is": "is"
+          "klein": "small"
+  "af-2928":
+    native: "stocking"
+    notes:
+      "n1": "Kous is 'stocking' or 'long sock'. Its plural is kouse and its small form is kousie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra kouse.":
+        native: "I wear stockings."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "kouse": "stocking (plural)"
+      "Die kous is klein.":
+        native: "The stocking is small."
+        bases:
+          "Die": "the"
+          "kous": "stocking"
+          "is": "is"
+          "klein": "small"
+  "af-2929":
+    native: "shoe"
+    notes:
+      "n1": "Skoen is 'shoe'. Its plural is skoene. The sk is said as in English 'sky' and the oe like the oo of 'moon'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra skoene.":
+        native: "I wear shoes."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "skoene": "shoe (plural)"
+      "Die skoen is klein.":
+        native: "The shoe is small."
+        bases:
+          "Die": "the"
+          "skoen": "shoe"
+          "is": "is"
+          "klein": "small"
+  "af-2930":
+    native: "boot"
+    notes:
+      "n1": "Stewel is 'boot' or 'ankle boot'. Its plural is stewels."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy dra stewels.":
+        native: "He wears boots."
+        bases:
+          "Hy": "he"
+          "dra": "to carry; to wear"
+          "stewels": "boot (plural)"
+      "Die stewel is groot.":
+        native: "The boot is big."
+        bases:
+          "Die": "the"
+          "stewel": "boot"
+          "is": "is"
+          "groot": "big"
+  "af-2931":
+    native: "trainer; sneaker"
+    notes:
+      "n1": "Tekkie is an athletic shoe, a trainer. Its plural is tekkies, and it is mostly used in the plural, as English 'trainers' is."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind dra tekkies.":
+        native: "The child wears trainers."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "dra": "to carry; to wear"
+          "tekkies": "trainer; sneaker (plural)"
+      "My tekkies is nuut.":
+        native: "My trainers are new."
+        bases:
+          "My": "my; me"
+          "tekkies": "trainer; sneaker (plural)"
+          "is": "is"
+          "nuut": "new"
+  "af-2932":
+    native: "slipper"
+    notes:
+      "n1": "Pantoffel is 'slipper'. Its plural is pantoffels and its small form is pantoffeltjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra pantoffels.":
+        native: "I wear slippers."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "pantoffels": "slipper (plural)"
+      "Die pantoffel is klein.":
+        native: "The slipper is small."
+        bases:
+          "Die": "the"
+          "pantoffel": "slipper"
+          "is": "is"
+          "klein": "small"
+  "af-2933":
+    native: "colour"
+    notes:
+      "n1": "Kleur is 'colour'. Its plural is kleure and its small form is kleurtjie. The eu is a rounded vowel, like ee said with rounded lips."
+    forms: { "pl": "plural" }
+    examples:
+      "Watter kleur is dit?":
+        native: "Which colour is it?"
+        bases:
+          "Watter": "which"
+          "kleur": "colour"
+          "is": "is"
+          "dit": "it; this; that"
+      "Die kleur is blou.":
+        native: "The colour is blue."
+        bases:
+          "Die": "the"
+          "kleur": "colour"
+          "is": "is"
+          "blou": "blue"
+  "af-2934":
+    native: "tailor"
+    notes:
+      "n1": "Kleremaker is 'tailor', a person who makes and mends clothes. It is made of klere (clothes) and maker (maker). Its plural is kleremakers."
+    forms: { "pl": "plural" }
+    examples:
+      "My pa is 'n kleremaker.":
+        native: "My dad is a tailor."
+        bases:
+          "My": "my; me"
+          "pa": "dad"
+          "is": "is"
+          "n": "a"
+          "kleremaker": "tailor"
+      "Die kleremaker is hier.":
+        native: "The tailor is here."
+        bases:
+          "Die": "the"
+          "kleremaker": "tailor"
+          "is": "is"
+          "hier": "here"
+  "af-2935":
+    native: "clothes shop"
+    notes:
+      "n1": "Klerewinkel is 'clothes shop', made of klere (clothes) and winkel (shop). Its plural is klerewinkels."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek is in die klerewinkel.":
+        native: "I am in the clothes shop."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "in": "in"
+          "die": "the"
+          "klerewinkel": "clothes shop"
+      "Die klerewinkel is groot.":
+        native: "The clothes shop is big."
+        bases:
+          "Die": "the"
+          "klerewinkel": "clothes shop"
+          "is": "is"
+          "groot": "big"

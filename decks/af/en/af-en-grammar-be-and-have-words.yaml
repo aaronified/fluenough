@@ -1,0 +1,48 @@
+schema: 1
+id: "af-en-grammar-be-and-have-words"
+kind: "layer"
+core: "af-grammar-be-and-have-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Be and have: two more words"
+description: "Two words the be-and-have unit needs: the infinitive hê, to have, and was, the past of wees. Read from the Wiktionary entries hê, wees and was. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "af-0580":
+    native: "to have"
+    notes:
+      "n1": "Hê is the dictionary form, but it is almost never said alone: the present is het for every person (ek het, hy het). Wiktionary calls it highly irregular because its present form differs from its infinitive. Source: Wiktionary, hê."
+    examples:
+      "Ek wil 'n huis hê.":
+        native: "I want to have a house."
+        bases:
+          "Ek": "I"
+          "wil": "to want"
+          "n": "a; an"
+          "huis": "house"
+          "hê": "to have"
+      "Ons wil kos hê.":
+        native: "We want to have food."
+        bases:
+          "Ons": "we"
+          "wil": "to want"
+          "kos": "food"
+          "hê": "to have"
+  "af-0581":
+    native: "was; were"
+    notes:
+      "n1": "Was is the past of wees, to be, for every person: ek was, hy was, hulle was (Wiktionary, wees). Do not confuse it with was, the noun wax, or was, to wash. Source: Wiktionary, was."
+    examples:
+      "Ek was gister tuis.":
+        native: "I was at home yesterday."
+        bases:
+          "Ek": "I"
+          "was": "was; were"
+          "gister": "yesterday"
+          "tuis": "at home"
+      "Hulle was daar.":
+        native: "They were there."
+        bases:
+          "Hulle": "they"
+          "was": "was; were"
+          "daar": "there"

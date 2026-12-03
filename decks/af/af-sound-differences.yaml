@@ -1,0 +1,90 @@
+schema: 1
+id: "af-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "g and k"
+      key: "g-k"
+      forms:
+        "first": "goed"
+        "second": "koud"
+      ipas:
+        "first": "xut"
+        "second": "kœut"
+    - lemma: "w and v"
+      key: "w-v"
+      forms:
+        "first": "wie"
+        "second": "vier"
+      ipas:
+        "first": "vi"
+        "second": "fir"
+    - lemma: "ie and oe"
+      key: "ie-oe"
+      forms:
+        "first": "bier"
+        "second": "doen"
+      ipas:
+        "first": "bir"
+        "second": "dun"
+    - lemma: "ui and ou"
+      key: "ui-ou"
+      forms:
+        "first": "huis"
+        "second": "oud"
+      ipas:
+        "first": "ɦœis"
+        "second": "œut"
+    - lemma: "ee and oo"
+      key: "ee-oo"
+      forms:
+        "first": "twee"
+        "second": "toon"
+      ipas:
+        "first": "tviə"
+        "second": "tuən"
+    - lemma: "aa and a"
+      key: "aa-a"
+      forms:
+        "first": "maak"
+        "second": "man"
+      ipas:
+        "first": "mɑːk"
+        "second": "man"
+    - lemma: "d at the end and d inside a word"
+      key: "final-d"
+      forms:
+        "first": "hand"
+        "second": "hande"
+      ipas:
+        "first": "ɦant"
+        "second": "ˈɦandə"
+    - lemma: "a second pair with final d"
+      key: "final-d-brood"
+      forms:
+        "first": "brood"
+        "second": "brode"
+      ipas:
+        "first": "bruət"
+        "second": "ˈbruədə"
+    - lemma: "sj and s"
+      key: "sj-s"
+      forms:
+        "first": "sjokolade"
+        "second": "sop"
+      ipas:
+        "first": "ˈʃuəkɔladə"
+        "second": "sɔp"
+    - lemma: "'n and een"
+      key: "n-een"
+      forms:
+        "first": "'n"
+        "second": "een"
+      ipas:
+        "first": "ə"
+        "second": "iən"

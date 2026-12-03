@@ -1,0 +1,659 @@
+schema: 1
+id: "af-en-time"
+kind: "layer"
+core: "af-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time"
+license: "CC-BY-SA-4.0"
+description: "Time words: day, week, month, year, hour, minute, second, time, morning, afternoon, evening, night, clock, today, yesterday, tomorrow, tonight, the day after tomorrow, this week, this year, early, late, in the evening, at night, in the morning, and the seven days of the week. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1930":
+    native: "day"
+    notes:
+      "n1": "Dag is 'day'. Its plural is dae. It is also the ending of the days of the week: Maandag, Dinsdag."
+    forms: { "pl": "plural" }
+    examples:
+      "Die dag is lank.":
+        native: "The day is long."
+        bases:
+          "Die": "the"
+          "dag": "day"
+          "is": "is"
+          "lank": "long; tall"
+      "Ek werk elke dag.":
+        native: "I work every day."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "elke": "every; each"
+          "dag": "day"
+  "af-1931":
+    native: "week"
+    notes:
+      "n1": "Week is 'week'. Its plural is weke. The w is said like English v."
+    forms: { "pl": "plural" }
+    examples:
+      "Die week is lank.":
+        native: "The week is long."
+        bases:
+          "Die": "the"
+          "week": "week"
+          "is": "is"
+          "lank": "long; tall"
+      "Ek werk elke week.":
+        native: "I work every week."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "elke": "every; each"
+          "week": "week"
+  "af-1932":
+    native: "month"
+    notes:
+      "n1": "Maand is 'month'. Its plural is maande. The aa is a long vowel and the final d is said like t."
+    forms: { "pl": "plural" }
+    examples:
+      "Die maand is kort.":
+        native: "The month is short."
+        bases:
+          "Die": "the"
+          "maand": "month"
+          "is": "is"
+          "kort": "short"
+      "Ek werk elke maand.":
+        native: "I work every month."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "elke": "every; each"
+          "maand": "month"
+  "af-1933":
+    native: "year"
+    notes:
+      "n1": "Jaar is 'year'. After a number the noun stays singular: tien jaar oud means 'ten years old'. Its plural is jare."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek is twintig jaar oud.":
+        native: "I am twenty years old."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "twintig": "twenty"
+          "jaar": "year"
+          "oud": "old"
+      "Hy is tien jaar oud.":
+        native: "He is ten years old."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "tien": "ten"
+          "jaar": "year"
+          "oud": "old"
+  "af-1934":
+    native: "hour; o'clock"
+    notes:
+      "n1": "Uur is 'hour' and also 'o'clock'. Its plural is ure, but after a number the singular is used: twee uur."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek werk twee uur.":
+        native: "I work two hours."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "twee": "two"
+          "uur": "hour; o'clock"
+      "Wag een uur.":
+        native: "Wait one hour."
+        bases:
+          "Wag": "to wait"
+          "een": "one"
+          "uur": "hour; o'clock"
+  "af-1935":
+    native: "minute"
+    notes:
+      "n1": "Minuut is 'minute'. Its plural is minute, so one letter is dropped: een minuut, vyf minute."
+    forms: { "pl": "plural" }
+    examples:
+      "Wag een minuut.":
+        native: "Wait one minute."
+        bases:
+          "Wag": "to wait"
+          "een": "one"
+          "minuut": "minute"
+      "Wag vyf minute.":
+        native: "Wait five minutes."
+        bases:
+          "Wag": "to wait"
+          "vyf": "five"
+          "minute": "minutes"
+  "af-1936":
+    native: "second (of time)"
+    notes:
+      "n1": "Sekonde is a second of time. Its plural is sekondes."
+    forms: { "pl": "plural" }
+    examples:
+      "Wag een sekonde.":
+        native: "Wait one second."
+        bases:
+          "Wag": "to wait"
+          "een": "one"
+          "sekonde": "second (of time)"
+      "Dit is net een sekonde.":
+        native: "It is just one second."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "net": "only; just"
+          "een": "one"
+          "sekonde": "second (of time)"
+  "af-1937":
+    native: "time"
+    notes:
+      "n1": "Tyd is 'time' and also 'tense' in grammar. Its plural is tye. Ek het tyd means 'I have time'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het tyd.":
+        native: "I have time."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "tyd": "time"
+      "Hy het nie tyd nie.":
+        native: "He has no time."
+        bases:
+          "Hy": "he"
+          "het": "have; has"
+          "nie": "not"
+          "tyd": "time"
+  "af-1938":
+    native: "morning"
+    notes:
+      "n1": "Oggend is 'morning' as a stretch of the day: die oggend is koud. Its plural is oggende. The gg is said like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die oggend is koud.":
+        native: "The morning is cold."
+        bases:
+          "Die": "the"
+          "oggend": "morning"
+          "is": "is"
+          "koud": "cold"
+      "Ek werk elke oggend.":
+        native: "I work every morning."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "elke": "every; each"
+          "oggend": "morning"
+  "af-1939":
+    native: "afternoon; midday"
+    notes:
+      "n1": "Middag is 'afternoon' and 'midday'. Its plural is middae. It is also the start of good afternoon: goeie middag."
+    forms: { "pl": "plural" }
+    examples:
+      "Die middag is warm.":
+        native: "The afternoon is warm."
+        bases:
+          "Die": "the"
+          "middag": "afternoon; midday"
+          "is": "is"
+          "warm": "warm"
+      "Ek slaap elke middag.":
+        native: "I sleep every afternoon."
+        bases:
+          "Ek": "I"
+          "slaap": "to sleep"
+          "elke": "every; each"
+          "middag": "afternoon; midday"
+  "af-1940":
+    native: "evening"
+    notes:
+      "n1": "Aand is 'evening'. Its plural is aande. The d at the end is said like t, as in goeie aand."
+    forms: { "pl": "plural" }
+    examples:
+      "Die aand is koud.":
+        native: "The evening is cold."
+        bases:
+          "Die": "the"
+          "aand": "evening"
+          "is": "is"
+          "koud": "cold"
+      "Ek eet elke aand.":
+        native: "I eat every evening."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "elke": "every; each"
+          "aand": "evening"
+  "af-1941":
+    native: "night"
+    notes:
+      "n1": "Nag is 'night'. Its plural is nagte. The g is said like the ch in Scottish 'loch', as in goeie nag."
+    forms: { "pl": "plural" }
+    examples:
+      "Die nag is donker.":
+        native: "The night is dark."
+        bases:
+          "Die": "the"
+          "nag": "night"
+          "is": "is"
+          "donker": "dark"
+      "Ek slaap elke nag.":
+        native: "I sleep every night."
+        bases:
+          "Ek": "I"
+          "slaap": "to sleep"
+          "elke": "every; each"
+          "nag": "night"
+  "af-1942":
+    native: "clock"
+    notes:
+      "n1": "Klok is 'clock'. Its plural is klokke."
+    forms: { "pl": "plural" }
+    examples:
+      "Die klok is groot.":
+        native: "The clock is big."
+        bases:
+          "Die": "the"
+          "klok": "clock"
+          "is": "is"
+          "groot": "big"
+      "Die klok is nuut.":
+        native: "The clock is new."
+        bases:
+          "Die": "the"
+          "klok": "clock"
+          "is": "is"
+          "nuut": "new"
+  "af-1943":
+    native: "today"
+    notes:
+      "n1": "Vandag is 'today'. It can start a sentence, and then the verb comes next: vandag is dit warm."
+    examples:
+      "Ek werk vandag.":
+        native: "I work today."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "vandag": "today"
+      "Vandag is dit warm.":
+        native: "Today it is warm."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "warm": "warm"
+  "af-1944":
+    native: "yesterday"
+    notes:
+      "n1": "Gister is 'yesterday'. The first g is said like the ch in Scottish 'loch'."
+    examples:
+      "Gister is verby.":
+        native: "Yesterday is over."
+        bases:
+          "Gister": "yesterday"
+          "is": "is"
+          "verby": "over; past"
+      "Dit is nie gister nie.":
+        native: "It is not yesterday."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "nie": "not"
+          "gister": "yesterday"
+  "af-1945":
+    native: "tomorrow"
+    notes:
+      "n1": "Môre is 'tomorrow' as an adverb. As a noun the same word means 'morning': goeie môre. The ô is a long, open o."
+    examples:
+      "Ek kom môre.":
+        native: "I am coming tomorrow."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "môre": "tomorrow"
+      "Môre is dit koud.":
+        native: "Tomorrow it is cold."
+        bases:
+          "Môre": "tomorrow"
+          "is": "is"
+          "dit": "it; this"
+          "koud": "cold"
+  "af-1946":
+    native: "tonight; this evening"
+    notes:
+      "n1": "Vanaand is 'tonight' or 'this evening', built from van (of) and aand (evening)."
+    examples:
+      "Ons eet vanaand saam.":
+        native: "We eat together tonight."
+        bases:
+          "Ons": "we; our"
+          "eet": "to eat"
+          "vanaand": "tonight; this evening"
+          "saam": "together; along"
+      "Ek werk vanaand.":
+        native: "I work tonight."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "vanaand": "tonight; this evening"
+  "af-1947":
+    native: "the day after tomorrow"
+    notes:
+      "n1": "Oormôre is 'the day after tomorrow'. It is built from oor (over) and môre (tomorrow)."
+    examples:
+      "Ek kom oormôre.":
+        native: "I am coming the day after tomorrow."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "oormôre": "the day after tomorrow"
+      "Oormôre is dit warm.":
+        native: "The day after tomorrow it is warm."
+        bases:
+          "Oormôre": "the day after tomorrow"
+          "is": "is"
+          "dit": "it; this"
+          "warm": "warm"
+  "af-1948":
+    native: "the day before yesterday"
+    notes:
+      "n1": "Eergister is 'the day before yesterday'. It mirrors oormôre on the other side of today."
+    examples:
+      "Eergister is verby.":
+        native: "The day before yesterday is over."
+        bases:
+          "Eergister": "the day before yesterday"
+          "is": "is"
+          "verby": "over; past"
+      "Dit is nie eergister nie.":
+        native: "It is not the day before yesterday."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "nie": "not"
+          "eergister": "the day before yesterday"
+  "af-1949":
+    native: "this week"
+    notes:
+      "n1": "Vandeesweek is 'this week', one word: ek werk vandeesweek."
+    examples:
+      "Ek werk vandeesweek.":
+        native: "I work this week."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "vandeesweek": "this week"
+      "Vandeesweek is dit warm.":
+        native: "This week it is warm."
+        bases:
+          "Vandeesweek": "this week"
+          "is": "is"
+          "dit": "it; this"
+          "warm": "warm"
+  "af-1950":
+    native: "this year"
+    notes:
+      "n1": "Vanjaar is 'this year', one word: ek werk vanjaar."
+    examples:
+      "Ek werk vanjaar.":
+        native: "I work this year."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "vanjaar": "this year"
+      "Vanjaar is dit koud.":
+        native: "This year it is cold."
+        bases:
+          "Vanjaar": "this year"
+          "is": "is"
+          "dit": "it; this"
+          "koud": "cold"
+  "af-1951":
+    native: "once; one day"
+    notes:
+      "n1": "Eendag is 'one day' in the sense of 'at some time': eendag kom ek means 'one day I will come'."
+    examples:
+      "Eendag kom ek.":
+        native: "One day I will come."
+        bases:
+          "Eendag": "once; one day"
+          "kom": "to come"
+          "ek": "I"
+      "Eendag is hy ryk.":
+        native: "One day he will be rich."
+        bases:
+          "Eendag": "once; one day"
+          "is": "is"
+          "hy": "he"
+          "ryk": "rich; wealthy"
+  "af-1952":
+    native: "early"
+    notes:
+      "n1": "Vroeg is 'early'. It is the opposite of laat. The v is said like English f."
+    examples:
+      "Dit is vroeg.":
+        native: "It is early."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "vroeg": "early"
+      "Ek kom vroeg.":
+        native: "I come early."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "vroeg": "early"
+  "af-1953":
+    native: "late"
+    notes:
+      "n1": "Laat is 'late', not early. The same spelling is also a verb, 'to let' or 'to make'."
+    examples:
+      "Dit is laat.":
+        native: "It is late."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "laat": "late"
+      "Ek kom laat.":
+        native: "I come late."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "laat": "late"
+  "af-1954":
+    native: "in the evening"
+    notes:
+      "n1": "Saans is 'in the evening' as a habit: ons eet saans saam means 'we eat together in the evenings'."
+    examples:
+      "Ons eet saans saam.":
+        native: "We eat together in the evenings."
+        bases:
+          "Ons": "we; our"
+          "eet": "to eat"
+          "saans": "in the evening"
+          "saam": "together; along"
+      "Hy slaap saans.":
+        native: "He sleeps in the evenings."
+        bases:
+          "Hy": "he"
+          "slaap": "to sleep"
+          "saans": "in the evening"
+  "af-1955":
+    native: "at night"
+    notes:
+      "n1": "Snags is 'at night' as a habit: ek slaap snags means 'I sleep at night'."
+    examples:
+      "Ek slaap snags.":
+        native: "I sleep at night."
+        bases:
+          "Ek": "I"
+          "slaap": "to sleep"
+          "snags": "at night"
+      "Dit is koud snags.":
+        native: "It is cold at night."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "koud": "cold"
+          "snags": "at night"
+  "af-1956":
+    native: "in the morning"
+    notes:
+      "n1": "Soggens is 'in the morning' as a habit: ek werk soggens means 'I work in the mornings'."
+    examples:
+      "Ek werk soggens.":
+        native: "I work in the mornings."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "soggens": "in the morning"
+      "Dit is koud soggens.":
+        native: "It is cold in the mornings."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "koud": "cold"
+          "soggens": "in the morning"
+  "af-1957":
+    native: "Monday"
+    notes:
+      "n1": "Maandag is 'Monday'. Days of the week are written with a capital letter in Afrikaans. The aa is a long vowel. Its plural is Maandae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Maandag.":
+        native: "Today it is Monday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Maandag": "Monday"
+      "Ek werk op Maandag.":
+        native: "I work on Monday."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "op": "on; up"
+          "Maandag": "Monday"
+  "af-1958":
+    native: "Tuesday"
+    notes:
+      "n1": "Dinsdag is 'Tuesday'. Days of the week are written with a capital letter in Afrikaans. The g is said like the ch in Scottish 'loch'. Its plural is Dinsdae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Dinsdag.":
+        native: "Today it is Tuesday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Dinsdag": "Tuesday"
+      "Hy kom op Dinsdag.":
+        native: "He is coming on Tuesday."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "op": "on; up"
+          "Dinsdag": "Tuesday"
+  "af-1959":
+    native: "Wednesday"
+    notes:
+      "n1": "Woensdag is 'Wednesday'. Days of the week are written with a capital letter in Afrikaans. The w is said like English v and the g like the ch in Scottish 'loch'. Its plural is Woensdae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Woensdag.":
+        native: "Today it is Wednesday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Woensdag": "Wednesday"
+      "Ons werk op Woensdag.":
+        native: "We work on Wednesday."
+        bases:
+          "Ons": "we; our"
+          "werk": "to work"
+          "op": "on; up"
+          "Woensdag": "Wednesday"
+  "af-1960":
+    native: "Thursday"
+    notes:
+      "n1": "Donderdag is 'Thursday'. Days of the week are written with a capital letter in Afrikaans. The g is said like the ch in Scottish 'loch'. Its plural is Donderdae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Donderdag.":
+        native: "Today it is Thursday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Donderdag": "Thursday"
+      "Ek kom op Donderdag.":
+        native: "I am coming on Thursday."
+        bases:
+          "Ek": "I"
+          "kom": "to come"
+          "op": "on; up"
+          "Donderdag": "Thursday"
+  "af-1961":
+    native: "Friday"
+    notes:
+      "n1": "Vrydag is 'Friday'. Days of the week are written with a capital letter in Afrikaans. The v is said like English f and the y like the i of 'my'. Its plural is Vrydae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Vrydag.":
+        native: "Today it is Friday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Vrydag": "Friday"
+      "Ons braai op Vrydag.":
+        native: "We braai on Friday."
+        bases:
+          "Ons": "we; our"
+          "braai": "to grill over a fire; to braai"
+          "op": "on; up"
+          "Vrydag": "Friday"
+  "af-1962":
+    native: "Saturday"
+    notes:
+      "n1": "Saterdag is 'Saturday'. Days of the week are written with a capital letter in Afrikaans. The g is said like the ch in Scottish 'loch'. Its plural is Saterdae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Saterdag.":
+        native: "Today it is Saturday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Saterdag": "Saturday"
+      "Ons speel op Saterdag.":
+        native: "We play on Saturday."
+        bases:
+          "Ons": "we; our"
+          "speel": "to play"
+          "op": "on; up"
+          "Saterdag": "Saturday"
+  "af-1963":
+    native: "Sunday"
+    notes:
+      "n1": "Sondag is 'Sunday'. Days of the week are written with a capital letter in Afrikaans. The g is said like the ch in Scottish 'loch'. Its plural is Sondae."
+    forms: { "pl": "plural" }
+    examples:
+      "Vandag is dit Sondag.":
+        native: "Today it is Sunday."
+        bases:
+          "Vandag": "today"
+          "is": "is"
+          "dit": "it; this"
+          "Sondag": "Sunday"
+      "Ons kuier op Sondag.":
+        native: "We visit on Sunday."
+        bases:
+          "Ons": "we; our"
+          "kuier": "to visit"
+          "op": "on; up"
+          "Sondag": "Sunday"

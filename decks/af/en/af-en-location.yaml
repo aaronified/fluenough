@@ -1,0 +1,375 @@
+schema: 1
+id: "af-en-location"
+kind: "layer"
+core: "af-location"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Location"
+license: "CC-BY-SA-4.0"
+description: "Place words for where things are: in, on, out of, in front of, behind, inside, outside, beside, near, far, between, opposite, through, to the right, straight on, a corner, the front door and the front garden. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2000":
+    native: "in; into"
+    notes:
+      "n1": "In is 'in' and also 'into': in die huis means 'in the house'. It is said with a short, weak vowel."
+    examples:
+      "Ek is in die huis.":
+        native: "I am in the house."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "in": "in"
+          "die": "the"
+          "huis": "house"
+      "Die kind slaap in die huis.":
+        native: "The child sleeps in the house."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "slaap": "to sleep"
+          "in": "in"
+          "huis": "house"
+  "af-2001":
+    native: "on; at"
+    notes:
+      "n1": "Op is 'on' and is also used for days: op Maandag means 'on Monday'. It is said with a short o."
+    examples:
+      "Ek werk op Maandag.":
+        native: "I work on Monday."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "op": "on; up"
+          "Maandag": "Monday"
+      "Hy staan op die hoek.":
+        native: "He stands on the corner."
+        bases:
+          "Hy": "he"
+          "staan": "to stand"
+          "op": "on; up"
+          "die": "the"
+          "hoek": "corner"
+  "af-2002":
+    native: "out of; out"
+    notes:
+      "n1": "Uit is 'out of': hy kom uit die huis means 'he comes out of the house'."
+    examples:
+      "Hy kom uit die huis.":
+        native: "He comes out of the house."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "uit": "out of; out"
+          "die": "the"
+          "huis": "house"
+      "Ek loop uit die huis.":
+        native: "I walk out of the house."
+        bases:
+          "Ek": "I"
+          "loop": "to walk"
+          "uit": "out of; out"
+          "die": "the"
+          "huis": "house"
+  "af-2003":
+    native: "in front of; before"
+    notes:
+      "n1": "Voor is 'in front of': voor die huis means 'in front of the house'. It also means 'before' in time. The v is said like English f."
+    examples:
+      "Die kind speel voor die huis.":
+        native: "The child plays in front of the house."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "speel": "to play"
+          "voor": "in front of; before"
+          "huis": "house"
+      "Ek staan voor jou.":
+        native: "I stand in front of you."
+        bases:
+          "Ek": "I"
+          "staan": "to stand"
+          "voor": "in front of; before"
+          "jou": "your; you"
+  "af-2004":
+    native: "behind"
+    notes:
+      "n1": "Agter is 'behind': agter die huis means 'behind the house'. The g is said like the ch in Scottish 'loch'."
+    examples:
+      "Die kind speel agter die huis.":
+        native: "The child plays behind the house."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "speel": "to play"
+          "agter": "behind"
+          "huis": "house"
+      "Hy staan agter jou.":
+        native: "He stands behind you."
+        bases:
+          "Hy": "he"
+          "staan": "to stand"
+          "agter": "behind"
+          "jou": "your; you"
+  "af-2005":
+    native: "inside"
+    notes:
+      "n1": "Binne is 'inside', and can stand alone: die kind is binne means 'the child is inside'."
+    examples:
+      "Die kind is binne.":
+        native: "The child is inside."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "is": "is"
+          "binne": "inside"
+      "Ek is binne die huis.":
+        native: "I am inside the house."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "binne": "inside"
+          "die": "the"
+          "huis": "house"
+  "af-2006":
+    native: "outside"
+    notes:
+      "n1": "Buite is 'outside', and can stand alone: ons speel buite means 'we play outside'."
+    examples:
+      "Ons speel buite.":
+        native: "We play outside."
+        bases:
+          "Ons": "we; our"
+          "speel": "to play"
+          "buite": "outside"
+      "Die kind is buite die huis.":
+        native: "The child is outside the house."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "is": "is"
+          "buite": "outside"
+          "huis": "house"
+  "af-2007":
+    native: "beside; along"
+    notes:
+      "n1": "Langs is 'beside' or 'next to': langs my means 'beside me'. It also means 'along'."
+    examples:
+      "Die kind loop langs my.":
+        native: "The child walks beside me."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "loop": "to walk"
+          "langs": "beside; along"
+          "my": "my; me"
+      "Ek sit langs hom.":
+        native: "I sit beside him."
+        bases:
+          "Ek": "I"
+          "sit": "to sit; to put"
+          "langs": "beside; along"
+          "hom": "him"
+  "af-2008":
+    native: "near"
+    notes:
+      "n1": "Naby is 'near': die huis is naby means 'the house is near'. With a noun it is 'near': naby die huis."
+    examples:
+      "Die huis is naby.":
+        native: "The house is near."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "naby": "near"
+      "Ek bly naby die huis.":
+        native: "I live near the house."
+        bases:
+          "Ek": "I"
+          "bly": "to live (somewhere); to stay"
+          "naby": "near"
+          "die": "the"
+          "huis": "house"
+  "af-2009":
+    native: "far"
+    notes:
+      "n1": "Ver is 'far', the opposite of naby: die huis is ver means 'the house is far'."
+    examples:
+      "Die huis is ver.":
+        native: "The house is far."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "ver": "far"
+      "Dit is nie ver nie.":
+        native: "It is not far."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "nie": "not"
+          "ver": "far"
+  "af-2010":
+    native: "between"
+    notes:
+      "n1": "Tussen is 'between' and also 'among': tussen my ma en my pa means 'between my mom and my dad'."
+    examples:
+      "Die kind is tussen my ma en my pa.":
+        native: "The child is between my mom and my dad."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "is": "is"
+          "tussen": "between"
+          "my": "my; me"
+          "ma": "mom"
+          "en": "and"
+          "pa": "dad"
+      "Ek sit tussen jou en hom.":
+        native: "I sit between you and him."
+        bases:
+          "Ek": "I"
+          "sit": "to sit; to put"
+          "tussen": "between"
+          "jou": "your; you"
+          "en": "and"
+          "hom": "him"
+  "af-2011":
+    native: "opposite; facing"
+    notes:
+      "n1": "Teenoor is 'opposite' as in across from: die huis is teenoor my huis means 'the house is opposite my house'."
+    examples:
+      "Die huis is teenoor my huis.":
+        native: "The house is opposite my house."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "teenoor": "opposite; facing"
+          "my": "my; me"
+      "Ek sit teenoor hom.":
+        native: "I sit opposite him."
+        bases:
+          "Ek": "I"
+          "sit": "to sit; to put"
+          "teenoor": "opposite; facing"
+          "hom": "him"
+  "af-2012":
+    native: "through"
+    notes:
+      "n1": "Deur is 'through': hy loop deur die huis means 'he walks through the house'."
+    examples:
+      "Hy loop deur die huis.":
+        native: "He walks through the house."
+        bases:
+          "Hy": "he"
+          "loop": "to walk"
+          "deur": "through"
+          "die": "the"
+          "huis": "house"
+      "Hy kom deur die voordeur.":
+        native: "He comes through the front door."
+        bases:
+          "Hy": "he"
+          "kom": "to come"
+          "deur": "through"
+          "die": "the"
+          "voordeur": "front door"
+  "af-2013":
+    native: "on the right; to the right"
+    notes:
+      "n1": "Regs is 'right' in the sense of direction: die huis is regs means 'the house is on the right'."
+    examples:
+      "Die huis is regs.":
+        native: "The house is on the right."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "regs": "on the right; to the right"
+      "Hy loop regs.":
+        native: "He walks to the right."
+        bases:
+          "Hy": "he"
+          "loop": "to walk"
+          "regs": "on the right; to the right"
+  "af-2014":
+    native: "straight; straight on"
+    notes:
+      "n1": "Reguit is 'straight on': loop reguit means 'walk straight on'."
+    examples:
+      "Loop reguit.":
+        native: "Walk straight on."
+        bases:
+          "Loop": "to walk"
+          "reguit": "straight; straight on"
+      "Hy loop reguit.":
+        native: "He walks straight on."
+        bases:
+          "Hy": "he"
+          "loop": "to walk"
+          "reguit": "straight; straight on"
+  "af-2015":
+    native: "corner"
+    notes:
+      "n1": "Hoek is 'corner'. Its plural is hoeke. It can also mean 'angle' or 'hook'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die huis is op die hoek.":
+        native: "The house is on the corner."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "op": "on; up"
+          "hoek": "corner"
+      "Hy staan op die hoek.":
+        native: "He stands on the corner."
+        bases:
+          "Hy": "he"
+          "staan": "to stand"
+          "op": "on; up"
+          "die": "the"
+          "hoek": "corner"
+  "af-2016":
+    native: "front door"
+    notes:
+      "n1": "Voordeur is 'front door', built from voor (front) and deur. Its plural is voordeure."
+    forms: { "pl": "plural" }
+    examples:
+      "Die voordeur is oop.":
+        native: "The front door is open."
+        bases:
+          "Die": "the"
+          "voordeur": "front door"
+          "is": "is"
+          "oop": "open"
+      "Ek staan by die voordeur.":
+        native: "I stand at the front door."
+        bases:
+          "Ek": "I"
+          "staan": "to stand"
+          "by": "at; with"
+          "die": "the"
+          "voordeur": "front door"
+  "af-2017":
+    native: "front garden; front yard"
+    notes:
+      "n1": "Voortuin is 'front yard', built from voor (front) and tuin (garden). Its plural is voortuine."
+    forms: { "pl": "plural" }
+    examples:
+      "Die voortuin is groot.":
+        native: "The front yard is big."
+        bases:
+          "Die": "the"
+          "voortuin": "front garden; front yard"
+          "is": "is"
+          "groot": "big"
+      "Die kind speel in die voortuin.":
+        native: "The child plays in the front yard."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "speel": "to play"
+          "in": "in"
+          "voortuin": "front garden; front yard"

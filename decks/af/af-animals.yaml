@@ -1,0 +1,373 @@
+schema: 1
+id: "af-animals"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2980"
+    target: "dier"
+    ipa: "dir"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "diere" }]
+    examples:
+      - { target: "Dit is 'n dier.", ipa: "dət əs ə dir", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "dier", base: "dier" }] }
+      - { target: "Die dier is groot.", ipa: "di dir əs xruət", bases: [{ word: "Die", base: "die" }, { word: "dier", base: "dier" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2981"
+    target: "hond"
+    ipa: "ɦɔnt"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "honde" }]
+    examples:
+      - { target: "Ek het 'n hond.", ipa: "ɛk ɦɛt ə ɦɔnt", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "hond", base: "hond" }] }
+      - { target: "Die hond drink water.", ipa: "di ɦɔnt drəŋk ˈvɑːtər", bases: [{ word: "Die", base: "die" }, { word: "hond", base: "hond" }, { word: "drink", base: "drink" }, { word: "water", base: "water" }] }
+  - id: "af-2982"
+    target: "kat"
+    ipa: "kat"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "katte" }]
+    examples:
+      - { target: "Ek het 'n kat.", ipa: "ɛk ɦɛt ə kat", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "kat", base: "kat" }] }
+      - { target: "Die kat slaap.", ipa: "di kat slɑːp", bases: [{ word: "Die", base: "die" }, { word: "kat", base: "kat" }, { word: "slaap", base: "slaap" }] }
+  - id: "af-2983"
+    target: "perd"
+    ipa: "pɛrt"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "perde" }]
+    examples:
+      - { target: "Ek sien 'n perd.", ipa: "ɛk sin ə pɛrt", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "perd", base: "perd" }] }
+      - { target: "Die perd eet.", ipa: "di pɛrt iət", bases: [{ word: "Die", base: "die" }, { word: "perd", base: "perd" }, { word: "eet", base: "eet" }] }
+  - id: "af-2984"
+    target: "koei"
+    ipa: "kui"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koeie" }]
+    examples:
+      - { target: "Die koei drink water.", ipa: "di kui drəŋk ˈvɑːtər", bases: [{ word: "Die", base: "die" }, { word: "koei", base: "koei" }, { word: "drink", base: "drink" }, { word: "water", base: "water" }] }
+      - { target: "Ek sien 'n koei.", ipa: "ɛk sin ə kui", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "koei", base: "koei" }] }
+  - id: "af-2985"
+    target: "skaap"
+    ipa: "skɑːp"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skape" }]
+    examples:
+      - { target: "Die skaap eet.", ipa: "di skɑːp iət", bases: [{ word: "Die", base: "die" }, { word: "skaap", base: "skaap" }, { word: "eet", base: "eet" }] }
+      - { target: "Ek sien 'n skaap.", ipa: "ɛk sin ə skɑːp", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "skaap", base: "skaap" }] }
+  - id: "af-2986"
+    target: "vark"
+    ipa: "fark"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "varke" }]
+    examples:
+      - { target: "Die vark eet.", ipa: "di fark iət", bases: [{ word: "Die", base: "die" }, { word: "vark", base: "vark" }, { word: "eet", base: "eet" }] }
+      - { target: "Die vark is groot.", ipa: "di fark əs xruət", bases: [{ word: "Die", base: "die" }, { word: "vark", base: "vark" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2987"
+    target: "bok"
+    ipa: "bɔk"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bokke" }]
+    examples:
+      - { target: "Die bok is klein.", ipa: "di bɔk əs kləin", bases: [{ word: "Die", base: "die" }, { word: "bok", base: "bok" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n bok.", ipa: "ɛk sin ə bɔk", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "bok", base: "bok" }] }
+  - id: "af-2988"
+    target: "haan"
+    ipa: "ɦɑːn"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hane" }]
+    examples:
+      - { target: "Die haan is groot.", ipa: "di ɦɑːn əs xruət", bases: [{ word: "Die", base: "die" }, { word: "haan", base: "haan" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien 'n haan.", ipa: "ɛk sin ə ɦɑːn", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "haan", base: "haan" }] }
+  - id: "af-2989"
+    target: "eend"
+    ipa: "iənt"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "eende" }]
+    examples:
+      - { target: "Die eend is in die water.", ipa: "di iənt əs ən di ˈvɑːtər", bases: [{ word: "Die", base: "die" }, { word: "eend", base: "eend" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "water", base: "water" }] }
+      - { target: "Ek sien 'n eend.", ipa: "ɛk sin ə iənt", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "eend", base: "eend" }] }
+  - id: "af-2990"
+    target: "gans"
+    ipa: "xans"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ganse" }]
+    examples:
+      - { target: "Die gans is groot.", ipa: "di xans əs xruət", bases: [{ word: "Die", base: "die" }, { word: "gans", base: "gans" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien 'n gans.", ipa: "ɛk sin ə xans", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "gans", base: "gans" }] }
+  - id: "af-2991"
+    target: "duif"
+    ipa: "dœif"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "duiwe" }]
+    examples:
+      - { target: "Die duif is klein.", ipa: "di dœif əs kləin", bases: [{ word: "Die", base: "die" }, { word: "duif", base: "duif" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n duif.", ipa: "ɛk sin ə dœif", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "duif", base: "duif" }] }
+  - id: "af-2992"
+    target: "voël"
+    ipa: "fuəl"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voëls" }]
+    examples:
+      - { target: "Die voël vlieg.", ipa: "di fuəl flix", bases: [{ word: "Die", base: "die" }, { word: "voël", base: "voël" }, { word: "vlieg", base: "vlieg" }] }
+      - { target: "Ek sien 'n voël.", ipa: "ɛk sin ə fuəl", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "voël", base: "voël" }] }
+  - id: "af-2993"
+    target: "aap"
+    ipa: "ɑːp"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ape" }]
+    examples:
+      - { target: "Die aap is klein.", ipa: "di ɑːp əs kləin", bases: [{ word: "Die", base: "die" }, { word: "aap", base: "aap" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n aap.", ipa: "ɛk sin ə ɑːp", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "aap", base: "aap" }] }
+  - id: "af-2994"
+    target: "leeu"
+    ipa: "liu"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "leeus" }]
+    examples:
+      - { target: "Die leeu is groot.", ipa: "di liu əs xruət", bases: [{ word: "Die", base: "die" }, { word: "leeu", base: "leeu" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien 'n leeu.", ipa: "ɛk sin ə liu", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "leeu", base: "leeu" }] }
+  - id: "af-2995"
+    target: "olifant"
+    ipa: "ˈuəlifant"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "olifante" }]
+    examples:
+      - { target: "Die olifant is groot.", ipa: "di ˈuəlifant əs xruət", bases: [{ word: "Die", base: "die" }, { word: "olifant", base: "olifant" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Die olifant drink water.", ipa: "di ˈuəlifant drəŋk ˈvɑːtər", bases: [{ word: "Die", base: "die" }, { word: "olifant", base: "olifant" }, { word: "drink", base: "drink" }, { word: "water", base: "water" }] }
+  - id: "af-2996"
+    target: "kameelperd"
+    ipa: "ˈkɑːmiəlpərt"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kameelperde" }]
+    examples:
+      - { target: "Die kameelperd is groot.", ipa: "di ˈkɑːmiəlpərt əs xruət", bases: [{ word: "Die", base: "die" }, { word: "kameelperd", base: "kameelperd" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien 'n kameelperd.", ipa: "ɛk sin ə ˈkɑːmiəlpərt", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "kameelperd", base: "kameelperd" }] }
+  - id: "af-2997"
+    target: "sebra"
+    ipa: "ˈsɛbra"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sebras" }]
+    examples:
+      - { target: "Die sebra is groot.", ipa: "di ˈsɛbra əs xruət", bases: [{ word: "Die", base: "die" }, { word: "sebra", base: "sebra" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien 'n sebra.", ipa: "ɛk sin ə ˈsɛbra", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "sebra", base: "sebra" }] }
+  - id: "af-2998"
+    target: "jakkals"
+    ipa: "ˈjakals"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "jakkalse" }]
+    examples:
+      - { target: "Die jakkals is klein.", ipa: "di ˈjakals əs kləin", bases: [{ word: "Die", base: "die" }, { word: "jakkals", base: "jakkals" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n jakkals.", ipa: "ɛk sin ə ˈjakals", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "jakkals", base: "jakkals" }] }
+  - id: "af-2999"
+    target: "slang"
+    ipa: "slaŋ"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "slange" }]
+    examples:
+      - { target: "Die slang is lank.", ipa: "di slaŋ əs laŋk", bases: [{ word: "Die", base: "die" }, { word: "slang", base: "slang" }, { word: "is", base: "wees" }, { word: "lank", base: "lank" }] }
+      - { target: "Ek sien 'n slang.", ipa: "ɛk sin ə slaŋ", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "slang", base: "slang" }] }
+  - id: "af-3000"
+    target: "padda"
+    ipa: "ˈpada"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "paddas" }]
+    examples:
+      - { target: "Die padda is klein.", ipa: "di ˈpada əs kləin", bases: [{ word: "Die", base: "die" }, { word: "padda", base: "padda" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n padda.", ipa: "ɛk sin ə ˈpada", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "padda", base: "padda" }] }
+  - id: "af-3001"
+    target: "skilpad"
+    ipa: "ˈskəlpat"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skilpaaie" }]
+    examples:
+      - { target: "Die skilpad loop.", ipa: "di ˈskəlpat luəp", bases: [{ word: "Die", base: "die" }, { word: "skilpad", base: "skilpad" }, { word: "loop", base: "loop" }] }
+      - { target: "Ek sien 'n skilpad.", ipa: "ɛk sin ə ˈskəlpat", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "skilpad", base: "skilpad" }] }
+  - id: "af-3002"
+    target: "krokodil"
+    ipa: "ˈkruəkɔdəl"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "krokodille" }]
+    examples:
+      - { target: "Die krokodil is in die water.", ipa: "di ˈkruəkɔdəl əs ən di ˈvɑːtər", bases: [{ word: "Die", base: "die" }, { word: "krokodil", base: "krokodil" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "water", base: "water" }] }
+      - { target: "Die krokodil is groot.", ipa: "di ˈkruəkɔdəl əs xruət", bases: [{ word: "Die", base: "die" }, { word: "krokodil", base: "krokodil" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-3003"
+    target: "walvis"
+    ipa: "ˈvalfəs"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "walvisse" }]
+    examples:
+      - { target: "Die walvis is in die see.", ipa: "di ˈvalfəs əs ən di siə", bases: [{ word: "Die", base: "die" }, { word: "walvis", base: "walvis" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "see", base: "see" }] }
+      - { target: "Die walvis is groot.", ipa: "di ˈvalfəs əs xruət", bases: [{ word: "Die", base: "die" }, { word: "walvis", base: "walvis" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-3004"
+    target: "haai"
+    ipa: "ɦɑːi"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "haaie" }]
+    examples:
+      - { target: "Die haai is in die see.", ipa: "di ɦɑːi əs ən di siə", bases: [{ word: "Die", base: "die" }, { word: "haai", base: "haai" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "see", base: "see" }] }
+      - { target: "Ek sien 'n haai.", ipa: "ɛk sin ə ɦɑːi", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "haai", base: "haai" }] }
+  - id: "af-3005"
+    target: "dolfyn"
+    ipa: "ˈdɔlfəin"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dolfyne" }]
+    examples:
+      - { target: "Die dolfyn is in die see.", ipa: "di ˈdɔlfəin əs ən di siə", bases: [{ word: "Die", base: "die" }, { word: "dolfyn", base: "dolfyn" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "see", base: "see" }] }
+      - { target: "Ek sien 'n dolfyn.", ipa: "ɛk sin ə ˈdɔlfəin", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "dolfyn", base: "dolfyn" }] }
+  - id: "af-3006"
+    target: "mier"
+    ipa: "mir"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "miere" }]
+    examples:
+      - { target: "Die mier is klein.", ipa: "di mir əs kləin", bases: [{ word: "Die", base: "die" }, { word: "mier", base: "mier" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n mier.", ipa: "ɛk sin ə mir", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "mier", base: "mier" }] }
+  - id: "af-3007"
+    target: "by"
+    ipa: "bəi"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bye" }]
+    examples:
+      - { target: "Die by is klein.", ipa: "di bəi əs kləin", bases: [{ word: "Die", base: "die" }, { word: "by", base: "by" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n by.", ipa: "ɛk sin ə bəi", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "by", base: "by" }] }
+  - id: "af-3008"
+    target: "vlinder"
+    ipa: "ˈfləndər"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vlinders" }]
+    examples:
+      - { target: "Die vlinder vlieg.", ipa: "di ˈfləndər flix", bases: [{ word: "Die", base: "die" }, { word: "vlinder", base: "vlinder" }, { word: "vlieg", base: "vlieg" }] }
+      - { target: "Ek sien 'n vlinder.", ipa: "ɛk sin ə ˈfləndər", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "vlinder", base: "vlinder" }] }
+  - id: "af-3009"
+    target: "spinnekop"
+    ipa: "ˈspənəkɔp"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spinnekoppe" }]
+    examples:
+      - { target: "Die spinnekop is klein.", ipa: "di ˈspənəkɔp əs kləin", bases: [{ word: "Die", base: "die" }, { word: "spinnekop", base: "spinnekop" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n spinnekop.", ipa: "ɛk sin ə ˈspənəkɔp", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "spinnekop", base: "spinnekop" }] }
+  - id: "af-3010"
+    target: "gogga"
+    ipa: "ˈxɔxa"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "goggas" }]
+    examples:
+      - { target: "Die gogga is klein.", ipa: "di ˈxɔxa əs kləin", bases: [{ word: "Die", base: "die" }, { word: "gogga", base: "gogga" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n gogga.", ipa: "ɛk sin ə ˈxɔxa", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "gogga", base: "gogga" }] }
+  - id: "af-3011"
+    target: "muis"
+    ipa: "mœis"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "muise" }]
+    examples:
+      - { target: "Die muis is klein.", ipa: "di mœis əs kləin", bases: [{ word: "Die", base: "die" }, { word: "muis", base: "muis" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien 'n muis.", ipa: "ɛk sin ə mœis", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "muis", base: "muis" }] }
+  - id: "af-3012"
+    target: "konyn"
+    ipa: "ˈkuənəin"
+    pos: "noun"
+    tags: ["animals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "konyne" }]
+    examples:
+      - { target: "Die konyn is klein.", ipa: "di ˈkuənəin əs kləin", bases: [{ word: "Die", base: "die" }, { word: "konyn", base: "konyn" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Die konyn eet.", ipa: "di ˈkuənəin iət", bases: [{ word: "Die", base: "die" }, { word: "konyn", base: "konyn" }, { word: "eet", base: "eet" }] }

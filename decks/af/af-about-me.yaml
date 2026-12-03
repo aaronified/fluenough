@@ -1,0 +1,40 @@
+schema: 1
+id: "af-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-1580"
+    target: "naam"
+    ipa: "nɑːm"
+    pos: "noun"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dit is my naam.", ipa: "dət əs məi nɑːm", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "naam", base: "naam" }] }
+      - { target: "Dit is jou naam.", ipa: "dət əs jœu nɑːm", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "jou", base: "jou" }, { word: "naam", base: "naam" }] }
+  - id: "af-1581"
+    target: "oud"
+    ipa: "œut"
+    pos: "adj"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoe oud is jy?", ipa: "ɦu œut əs jəi", bases: [{ word: "Hoe", base: "hoe" }, { word: "oud", base: "oud" }, { word: "is", base: "is" }, { word: "jy", base: "jy" }] }
+      - { target: "Die huis is oud.", ipa: "di ɦœis əs œut", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "oud", base: "oud" }] }
+  - id: "af-1582"
+    target: "noem"
+    ipa: "num"
+    pos: "verb"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoe noem jy dit?", ipa: "ɦu num jəi dət", bases: [{ word: "Hoe", base: "hoe" }, { word: "noem", base: "noem" }, { word: "jy", base: "jy" }, { word: "dit", base: "dit" }] }
+      - { target: "Hoe noem hulle dit?", ipa: "ɦu num ˈɦœlə dət", bases: [{ word: "Hoe", base: "hoe" }, { word: "noem", base: "noem" }, { word: "hulle", base: "hulle" }, { word: "dit", base: "dit" }] }

@@ -1,0 +1,74 @@
+schema: 1
+id: "af-grammar-be-and-have"
+part: "core"
+kind: "grammar"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["ek", "jy", "hy", "ons", "julle", "hulle"]
+  entries:
+    - lemma: "wees (present)"
+      key: "wees-is"
+      forms:
+        "ek": "ek is"
+        "jy": "jy is"
+        "hy": "hy is"
+        "ons": "ons is"
+        "julle": "julle is"
+        "hulle": "hulle is"
+      ipas:
+        "ek": "ɛk əs"
+        "jy": "jəi əs"
+        "hy": "ɦəi əs"
+        "ons": "ɔns əs"
+        "julle": "ˈjœlə əs"
+        "hulle": "ˈɦœlə əs"
+    - lemma: "wees (past)"
+      key: "wees-was"
+      forms:
+        "ek": "ek was"
+        "jy": "jy was"
+        "hy": "hy was"
+        "ons": "ons was"
+        "julle": "julle was"
+        "hulle": "hulle was"
+      ipas:
+        "ek": "ɛk vas"
+        "jy": "jəi vas"
+        "hy": "ɦəi vas"
+        "ons": "ɔns vas"
+        "julle": "ˈjœlə vas"
+        "hulle": "ˈɦœlə vas"
+    - lemma: "hê (present)"
+      key: "he-het"
+      forms:
+        "ek": "ek het"
+        "jy": "jy het"
+        "hy": "hy het"
+        "ons": "ons het"
+        "julle": "julle het"
+        "hulle": "hulle het"
+      ipas:
+        "ek": "ɛk ɦɛt"
+        "jy": "jəi ɦɛt"
+        "hy": "ɦəi ɦɛt"
+        "ons": "ɔns ɦɛt"
+        "julle": "ˈjœlə ɦɛt"
+        "hulle": "ˈɦœlə ɦɛt"
+    - lemma: "hê (perfect)"
+      key: "he-gehad"
+      forms:
+        "ek": "ek het gehad"
+        "jy": "jy het gehad"
+        "hy": "hy het gehad"
+        "ons": "ons het gehad"
+        "julle": "julle het gehad"
+        "hulle": "hulle het gehad"
+      ipas:
+        "ek": "ɛk ɦɛt xəˈɦat"
+        "jy": "jəi ɦɛt xəˈɦat"
+        "hy": "ɦəi ɦɛt xəˈɦat"
+        "ons": "ɔns ɦɛt xəˈɦat"
+        "julle": "ˈjœlə ɦɛt xəˈɦat"
+        "hulle": "ˈɦœlə ɦɛt xəˈɦat"

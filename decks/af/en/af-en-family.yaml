@@ -1,0 +1,483 @@
+schema: 1
+id: "af-en-family"
+kind: "layer"
+core: "af-family"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Family"
+license: "CC-BY-SA-4.0"
+description: "Family words: family, parents, mom and dad, children, sons and daughters, brothers and sisters, grandparents, uncles and aunts, nephews, grandchildren, twins, a baby, in-laws, a husband and a wife. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1440":
+    native: "family"
+    notes:
+      "n1": "Familie is 'family'. Its plural is families."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is ons familie.":
+        native: "This is our family."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "ons": "we; our"
+          "familie": "family"
+      "Ons familie is groot.":
+        native: "Our family is big."
+        bases:
+          "Ons": "we; our"
+          "familie": "family"
+          "is": "is"
+          "groot": "big"
+  "af-1441":
+    native: "family member"
+    notes:
+      "n1": "Familielid is 'family member', a relative. Lid is 'member'. Its plural is familielede."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is my familielid.":
+        native: "He is my family member."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "familielid": "family member"
+      "Sy is ons familielid.":
+        native: "She is our family member."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "ons": "we; our"
+          "familielid": "family member"
+  "af-1442":
+    native: "family; household"
+    notes:
+      "n1": "Gesin is 'family' in the sense of the people who live in one home. Its plural is gesinne."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons gesin is klein.":
+        native: "Our family is small."
+        bases:
+          "Ons": "we; our"
+          "gesin": "family; household"
+          "is": "is"
+          "klein": "small"
+      "Dit is my gesin.":
+        native: "This is my family."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "gesin": "family; household"
+  "af-1443":
+    native: "mom"
+    notes:
+      "n1": "Ma is 'mom', the everyday word for mother. Its plural is ma's."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is my ma.":
+        native: "This is my mom."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "ma": "mom"
+      "Hallo, ma.":
+        native: "Hello, Mom."
+        bases:
+          "Hallo": "hello"
+          "ma": "mom"
+  "af-1444":
+    native: "dad"
+    notes:
+      "n1": "Pa is 'dad', the everyday word for father. Its plural is pa's."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is my pa.":
+        native: "This is my dad."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "pa": "dad"
+      "Hallo, pa.":
+        native: "Hello, Dad."
+        bases:
+          "Hallo": "hello"
+          "pa": "dad"
+  "af-1445":
+    native: "parent"
+    notes:
+      "n1": "Ouer is 'parent', a mother or a father. Its plural is ouers."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons ouers is hier.":
+        native: "Our parents are here."
+        bases:
+          "Ons": "we; our"
+          "ouers": "parents"
+          "is": "is"
+          "hier": "here"
+      "Dit is my ouer.":
+        native: "This is my parent."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "ouer": "parent"
+  "af-1446":
+    native: "child"
+    notes:
+      "n1": "Kind is 'child'. Its plural is kinders."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind is klein.":
+        native: "The child is small."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "is": "is"
+          "klein": "small"
+      "Hy is my kind.":
+        native: "He is my child."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "kind": "child"
+  "af-1447":
+    native: "son"
+    notes:
+      "n1": "Seun is 'son'. It also means 'boy'. Its plural is seuns."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is my seun.":
+        native: "He is my son."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "seun": "son"
+      "Die seun is groot.":
+        native: "The boy is big."
+        bases:
+          "Die": "the"
+          "seun": "son"
+          "is": "is"
+          "groot": "big"
+  "af-1448":
+    native: "daughter"
+    notes:
+      "n1": "Dogter is 'daughter'. It also means 'girl'. Its plural is dogters."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy is my dogter.":
+        native: "She is my daughter."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "my": "my; me"
+          "dogter": "daughter"
+      "Die dogter is klein.":
+        native: "The girl is small."
+        bases:
+          "Die": "the"
+          "dogter": "daughter"
+          "is": "is"
+          "klein": "small"
+  "af-1449":
+    native: "brother"
+    notes:
+      "n1": "Broer is 'brother'. Its plural is broers."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is my broer.":
+        native: "He is my brother."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "broer": "brother"
+      "Dit is my broer.":
+        native: "This is my brother."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "broer": "brother"
+  "af-1450":
+    native: "sister"
+    notes:
+      "n1": "Suster is 'sister', a sibling. Its plural is susters."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy is my suster.":
+        native: "She is my sister."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "my": "my; me"
+          "suster": "sister"
+      "Dit is my suster.":
+        native: "This is my sister."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "suster": "sister"
+  "af-1451":
+    native: "grandfather"
+    notes:
+      "n1": "Oupa is 'grandfather'. Its plural is oupas."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is my oupa.":
+        native: "This is my grandfather."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "oupa": "grandfather"
+      "Hallo, oupa.":
+        native: "Hello, Grandpa."
+        bases:
+          "Hallo": "hello"
+          "oupa": "grandfather"
+  "af-1452":
+    native: "grandmother"
+    notes:
+      "n1": "Ouma is 'grandmother'. Its plural is oumas."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is my ouma.":
+        native: "This is my grandmother."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "ouma": "grandmother"
+      "Hallo, ouma.":
+        native: "Hello, Grandma."
+        bases:
+          "Hallo": "hello"
+          "ouma": "grandmother"
+  "af-1453":
+    native: "uncle"
+    notes:
+      "n1": "Oom is 'uncle'. Its plural is ooms."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is my oom.":
+        native: "This is my uncle."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "oom": "uncle"
+      "Hy is my oom.":
+        native: "He is my uncle."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "oom": "uncle"
+  "af-1454":
+    native: "aunt"
+    notes:
+      "n1": "Tante is 'aunt'. Its plural is tantes."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy is my tante.":
+        native: "She is my aunt."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "my": "my; me"
+          "tante": "aunt"
+      "Dit is my tante.":
+        native: "This is my aunt."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "tante": "aunt"
+  "af-1455":
+    native: "man; husband"
+    notes:
+      "n1": "Man is 'man'. It also means 'husband', as in hy is my man (he is my husband). Its plural is mans."
+    forms: { "pl": "plural" }
+    examples:
+      "Die man is groot.":
+        native: "The man is big."
+        bases:
+          "Die": "the"
+          "man": "man; husband"
+          "is": "is"
+          "groot": "big"
+      "Hy is my man.":
+        native: "He is my husband."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "man": "man; husband"
+  "af-1456":
+    native: "woman; wife"
+    notes:
+      "n1": "Vrou is 'woman'. It also means 'wife', as in sy is my vrou (she is my wife). Its plural is vroue."
+    forms: { "pl": "plural" }
+    examples:
+      "Die vrou is hier.":
+        native: "The woman is here."
+        bases:
+          "Die": "the"
+          "vrou": "woman; wife"
+          "is": "is"
+          "hier": "here"
+      "Sy is my vrou.":
+        native: "She is my wife."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "my": "my; me"
+          "vrou": "woman; wife"
+  "af-1457":
+    native: "nephew; cousin"
+    notes:
+      "n1": "Neef is 'nephew'. It also means 'cousin'. Its plural is neefs."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is my neef.":
+        native: "He is my nephew."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "neef": "nephew; cousin"
+      "Die neef is klein.":
+        native: "The nephew is small."
+        bases:
+          "Die": "the"
+          "neef": "nephew; cousin"
+          "is": "is"
+          "klein": "small"
+  "af-1458":
+    native: "grandchild"
+    notes:
+      "n1": "Kleinkind is 'grandchild'. Its plural is kleinkinders."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is my kleinkind.":
+        native: "This is my grandchild."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "kleinkind": "grandchild"
+      "Die kleinkind is klein.":
+        native: "The grandchild is small."
+        bases:
+          "Die": "the"
+          "kleinkind": "grandchild"
+          "is": "is"
+          "klein": "small"
+  "af-1459":
+    native: "twin"
+    notes:
+      "n1": "Tweeling is 'twin'. Its plural is tweelinge."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is my tweeling.":
+        native: "He is my twin."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "tweeling": "twin"
+      "Die tweeling is hier.":
+        native: "The twin is here."
+        bases:
+          "Die": "the"
+          "tweeling": "twin"
+          "is": "is"
+          "hier": "here"
+  "af-1460":
+    native: "baby"
+    notes:
+      "n1": "Baba is 'baby'. Its plural is babas."
+    forms: { "pl": "plural" }
+    examples:
+      "Die baba is klein.":
+        native: "The baby is small."
+        bases:
+          "Die": "the"
+          "baba": "baby"
+          "is": "is"
+          "klein": "small"
+      "Dit is my baba.":
+        native: "This is my baby."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "baba": "baby"
+  "af-1461":
+    native: "brother-in-law"
+    notes:
+      "n1": "Swaer is 'brother-in-law'. Its plural is swaers."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is my swaer.":
+        native: "He is my brother-in-law."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "my": "my; me"
+          "swaer": "brother-in-law"
+      "Dit is my swaer.":
+        native: "This is my brother-in-law."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "swaer": "brother-in-law"
+  "af-1462":
+    native: "younger sister"
+    notes:
+      "n1": "Kleinsus is 'younger sister', from klein (small) and sus (sister). Its plural is kleinsusse."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy is my kleinsus.":
+        native: "She is my younger sister."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "my": "my; me"
+          "kleinsus": "younger sister"
+      "Dit is my kleinsus.":
+        native: "This is my younger sister."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "kleinsus": "younger sister"
+  "af-1463":
+    native: "older sister"
+    notes:
+      "n1": "Ousus is 'older sister', from ou (old) and sus (sister). Its plural is oususse."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy is my ousus.":
+        native: "She is my older sister."
+        bases:
+          "Sy": "she"
+          "is": "is"
+          "my": "my; me"
+          "ousus": "older sister"
+      "Dit is my ousus.":
+        native: "This is my older sister."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "ousus": "older sister"

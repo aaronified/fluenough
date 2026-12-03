@@ -1,0 +1,101 @@
+schema: 1
+id: "af-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["positive", "with-more", "one-nie", "two-nie"]
+  entries:
+    - lemma: "eet"
+      key: "eet"
+      ipa: "iət"
+      forms:
+        "positive": "Hy eet."
+        "with-more": "Hy eet brood."
+        "one-nie": "Hy eet nie."
+        "two-nie": "Hy eet nie brood nie."
+      ipas:
+        "positive": "ɦəi iət"
+        "with-more": "ɦəi iət bruət"
+        "one-nie": "ɦəi iət ni"
+        "two-nie": "ɦəi iət ni bruət ni"
+    - lemma: "slaap"
+      key: "slaap"
+      ipa: "slɑːp"
+      forms:
+        "positive": "Hy slaap."
+        "with-more": "Hy slaap hier."
+        "one-nie": "Hy slaap nie."
+        "two-nie": "Hy slaap nie hier nie."
+      ipas:
+        "positive": "ɦəi slɑːp"
+        "with-more": "ɦəi slɑːp ɦir"
+        "one-nie": "ɦəi slɑːp ni"
+        "two-nie": "ɦəi slɑːp ni ɦir ni"
+    - lemma: "werk"
+      key: "werk"
+      ipa: "vɛrk"
+      forms:
+        "positive": "Hy werk."
+        "with-more": "Hy werk vandag."
+        "one-nie": "Hy werk nie."
+        "two-nie": "Hy werk nie vandag nie."
+      ipas:
+        "positive": "ɦəi vɛrk"
+        "with-more": "ɦəi vɛrk fənˈdax"
+        "one-nie": "ɦəi vɛrk ni"
+        "two-nie": "ɦəi vɛrk ni fənˈdax ni"
+    - lemma: "drink"
+      key: "drink"
+      ipa: "drəŋk"
+      forms:
+        "positive": "Hy drink."
+        "with-more": "Hy drink koffie."
+        "one-nie": "Hy drink nie."
+        "two-nie": "Hy drink nie koffie nie."
+      ipas:
+        "positive": "ɦəi drəŋk"
+        "with-more": "ɦəi drəŋk ˈkɔfi"
+        "one-nie": "ɦəi drəŋk ni"
+        "two-nie": "ɦəi drəŋk ni ˈkɔfi ni"
+    - lemma: "kom"
+      key: "kom"
+      ipa: "kɔm"
+      forms:
+        "positive": "Hy kom."
+        "with-more": "Hy kom vandag."
+        "one-nie": "Hy kom nie."
+        "two-nie": "Hy kom nie vandag nie."
+      ipas:
+        "positive": "ɦəi kɔm"
+        "with-more": "ɦəi kɔm fənˈdax"
+        "one-nie": "ɦəi kɔm ni"
+        "two-nie": "ɦəi kɔm ni fənˈdax ni"
+    - lemma: "lees"
+      key: "lees"
+      ipa: "liəs"
+      forms:
+        "positive": "Hy lees."
+        "with-more": "Hy lees die vraag."
+        "one-nie": "Hy lees nie."
+        "two-nie": "Hy lees nie die vraag nie."
+      ipas:
+        "positive": "ɦəi liəs"
+        "with-more": "ɦəi liəs di frɑːx"
+        "one-nie": "ɦəi liəs ni"
+        "two-nie": "ɦəi liəs ni di frɑːx ni"
+    - lemma: "speel"
+      key: "speel"
+      ipa: "spiəl"
+      forms:
+        "positive": "Hy speel."
+        "with-more": "Hy speel hier."
+        "one-nie": "Hy speel nie."
+        "two-nie": "Hy speel nie hier nie."
+      ipas:
+        "positive": "ɦəi spiəl"
+        "with-more": "ɦəi spiəl ɦir"
+        "one-nie": "ɦəi spiəl ni"
+        "two-nie": "ɦəi spiəl ni ɦir ni"

@@ -1,0 +1,45 @@
+schema: 1
+id: "af-en-grammar-negation-words"
+kind: "layer"
+core: "af-grammar-negation-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Words for saying no"
+description: "Two small words for not and do not: nie and moenie. Read from the Wiktionary entries nie and moenie and Wikipedia's page on Afrikaans grammar. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "af-0640":
+    native: "not"
+    notes:
+      "n1": "Nie makes a sentence negative, and a second nie usually closes it: Hy kan nie Afrikaans praat nie, lit. he can not Afrikaans speak not (Wikipedia's page on Afrikaans grammar). Source: Wiktionary, nie."
+    examples:
+      "Ek eet nie.":
+        native: "I do not eat."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "nie": "not"
+      "Hy werk nie hier nie.":
+        native: "He does not work here."
+        bases:
+          "Hy": "he"
+          "werk": "to work"
+          "nie": "not"
+          "hier": "here"
+  "af-0641":
+    native: "do not; don't"
+    notes:
+      "n1": "Moenie is moet and nie joined into one word. Wiktionary says it is used with the infinitive of any verb to say do not. Source: Wiktionary, moenie."
+    examples:
+      "Moenie huil nie.":
+        native: "Do not cry."
+        bases:
+          "Moenie": "do not; don't"
+          "huil": "to cry; to weep"
+          "nie": "not"
+      "Moenie werk nie.":
+        native: "Do not work."
+        bases:
+          "Moenie": "do not; don't"
+          "werk": "to work"
+          "nie": "not"

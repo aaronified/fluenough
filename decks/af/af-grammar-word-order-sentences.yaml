@@ -1,0 +1,208 @@
+schema: 1
+id: "af-grammar-word-order-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-4100"
+    target: "Ons drink koffie."
+    ipa: "ɔns drəŋk ˈkɔfi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "drink", ref: "af-1656" }, { word: "koffie", ref: "af-2340" }]
+    confusables:
+      - { id: "c1", word: "wyn", kind: "word" }
+      - { id: "c2", word: "tee", kind: "word" }
+  - id: "af-4101"
+    target: "Sy lees die vraag."
+    ipa: "səi liəs di frɑːx"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "lees", ref: "af-1670" }, { word: "die", ref: "af-0460" }, { word: "vraag", ref: "af-1307" }]
+    confusables:
+      - { id: "c1", word: "skryf", kind: "word" }
+      - { id: "c2", word: "sien", kind: "word" }
+  - id: "af-4102"
+    target: "Vandag werk ek."
+    ipa: "fənˈdax vɛrk ɛk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Vandag", ref: "af-1943" }, { word: "werk", ref: "af-1674" }, { word: "ek", ref: "af-0103" }]
+    confusables:
+      - { id: "c1", word: "gister", kind: "word" }
+      - { id: "c2", word: "môre", kind: "word" }
+  - id: "af-4103"
+    target: "Dan slaap hy."
+    ipa: "dan slɑːp ɦəi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Dan", ref: "af-1732" }, { word: "slaap", ref: "af-1678" }, { word: "hy", ref: "af-0105" }]
+    confusables:
+      - { id: "c1", word: "nou", kind: "word" }
+      - { id: "c2", word: "soms", kind: "word" }
+  - id: "af-4104"
+    target: "Môre werk ons."
+    ipa: "ˈmɔːrə vɛrk ɔns"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Môre", ref: "af-1945" }, { word: "werk", ref: "af-1674" }, { word: "ons", ref: "af-0107" }]
+    confusables:
+      - { id: "c1", word: "gister", kind: "word" }
+      - { id: "c2", word: "vandag", kind: "word" }
+  - id: "af-4105"
+    target: "Eet jy kaas?"
+    ipa: "iət jəi kɑːs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Eet", ref: "af-1655" }, { word: "jy", ref: "af-0104" }, { word: "kaas", ref: "af-2289" }]
+    confusables:
+      - { id: "c1", word: "vis", kind: "word" }
+      - { id: "c2", word: "brood", kind: "word" }
+  - id: "af-4106"
+    target: "Waar is jy?"
+    ipa: "vɑːr əs jəi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Waar", ref: "af-1303" }, { word: "is", ref: "af-0464" }, { word: "jy", ref: "af-0104" }]
+    confusables:
+      - { id: "c1", word: "hoe", kind: "word" }
+      - { id: "c2", word: "wie", kind: "word" }
+  - id: "af-4107"
+    target: "Wat doen sy?"
+    ipa: "vat dun səi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wat", ref: "af-0129" }, { word: "doen", ref: "af-1652" }, { word: "sy", ref: "af-0106" }]
+    confusables:
+      - { id: "c1", word: "waar", kind: "word" }
+      - { id: "c2", word: "wanneer", kind: "word" }
+  - id: "af-4108"
+    target: "Wie is daar?"
+    ipa: "vi əs dɑːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wie", ref: "af-1305" }, { word: "is", ref: "af-0464" }, { word: "daar", ref: "af-0128" }]
+    confusables:
+      - { id: "c1", word: "hier", kind: "word" }
+      - { id: "c2", word: "hoe", kind: "word" }
+  - id: "af-4109"
+    target: "Ek het dit gebreek."
+    ipa: "ɛk ɦɛt dət xəˈbriək"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "dit", ref: "af-1376" }, { word: "gebreek", base: "breek" }]
+    confusables:
+      - { id: "c1", word: "maak", kind: "word" }
+      - { id: "c2", word: "bring", kind: "word" }
+  - id: "af-4110"
+    target: "Ek het my werk gedoen."
+    ipa: "ɛk ɦɛt məi vɛrk xəˈdun"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "my", ref: "af-1370" }, { word: "werk", ref: "af-1674" }, { word: "gedoen", base: "doen" }]
+    confusables:
+      - { id: "c1", word: "jou", kind: "word" }
+      - { id: "c2", word: "sy", kind: "word" }
+  - id: "af-4111"
+    target: "Hy het 'n huis gekoop."
+    ipa: "ɦəi ɦɛt ə ɦœis xəˈkuəp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "het", ref: "af-0465" }, { word: "n", ref: "af-0461" }, { word: "huis", ref: "af-0123" }, { word: "gekoop", base: "koop" }]
+    confusables:
+      - { id: "c1", word: "kantoor", kind: "word" }
+      - { id: "c2", word: "winkel", kind: "word" }
+  - id: "af-4112"
+    target: "Ons het water gedrink."
+    ipa: "ɔns ɦɛt ˈvɑːtər xəˈdrəŋk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "het", ref: "af-0465" }, { word: "water", ref: "af-0121" }, { word: "gedrink", base: "drink" }]
+    confusables:
+      - { id: "c1", word: "melk", kind: "word" }
+      - { id: "c2", word: "tee", kind: "word" }
+  - id: "af-4113"
+    target: "Gister het ek brood gekoop."
+    ipa: "ˈxəstər ɦɛt ɛk bruət xəˈkuəp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Gister", ref: "af-1944" }, { word: "het", ref: "af-0465" }, { word: "ek", ref: "af-0103" }, { word: "brood", ref: "af-2287" }, { word: "gekoop", base: "koop" }]
+    confusables:
+      - { id: "c1", word: "vandag", kind: "word" }
+      - { id: "c2", word: "kaas", kind: "word" }
+  - id: "af-4114"
+    target: "Ek weet dat hy hier bly."
+    ipa: "ɛk viət dat ɦəi ɦir bləi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "weet", ref: "af-1662" }, { word: "dat", ref: "af-0466" }, { word: "hy", ref: "af-0105" }, { word: "hier", ref: "af-0127" }, { word: "bly", ref: "af-1675" }]
+    confusables:
+      - { id: "c1", word: "daar", kind: "word" }
+      - { id: "c2", word: "nou", kind: "word" }
+  - id: "af-4115"
+    target: "Ek weet dat hy brood koop."
+    ipa: "ɛk viət dat ɦəi bruət kuəp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "weet", ref: "af-1662" }, { word: "dat", ref: "af-0466" }, { word: "hy", ref: "af-0105" }, { word: "brood", ref: "af-2287" }, { word: "koop", ref: "af-1667" }]
+    confusables:
+      - { id: "c1", word: "kaas", kind: "word" }
+      - { id: "c2", word: "melk", kind: "word" }
+  - id: "af-4116"
+    target: "Ek dink dat hy môre kom."
+    ipa: "ɛk dəŋk dat ɦəi ˈmɔːrə kɔm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "dink", ref: "af-1682" }, { word: "dat", ref: "af-0466" }, { word: "hy", ref: "af-0105" }, { word: "môre", ref: "af-1945" }, { word: "kom", ref: "af-1651" }]
+    confusables:
+      - { id: "c1", word: "gister", kind: "word" }
+      - { id: "c2", word: "vandag", kind: "word" }
+  - id: "af-4117"
+    target: "Ek weet dat hy brood gekoop het."
+    ipa: "ɛk viət dat ɦəi bruət xəˈkuəp ɦɛt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "weet", ref: "af-1662" }, { word: "dat", ref: "af-0466" }, { word: "hy", ref: "af-0105" }, { word: "brood", ref: "af-2287" }, { word: "gekoop", base: "koop" }, { word: "het", ref: "af-0465" }]
+    confusables:
+      - { id: "c1", word: "kaas", kind: "word" }
+      - { id: "c2", word: "melk", kind: "word" }
+  - id: "af-4118"
+    target: "Hy slaap, omdat dit nag is."
+    ipa: "ɦəi slɑːp ɔmˈdat dət nax əs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "slaap", ref: "af-1678" }, { word: "omdat", ref: "af-0467" }, { word: "dit", ref: "af-1376" }, { word: "nag", ref: "af-1941" }, { word: "is", ref: "af-0464" }]
+    confusables:
+      - { id: "c1", word: "dag", kind: "word" }
+      - { id: "c2", word: "aand", kind: "word" }
+  - id: "af-4119"
+    target: "Ek werk, maar hy slaap."
+    ipa: "ɛk vɛrk mɑːr ɦəi slɑːp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "werk", ref: "af-1674" }, { word: "maar", ref: "af-0463" }, { word: "hy", ref: "af-0105" }, { word: "slaap", ref: "af-1678" }]
+    confusables:
+      - { id: "c1", word: "speel", kind: "word" }
+      - { id: "c2", word: "drink", kind: "word" }

@@ -1,0 +1,68 @@
+schema: 1
+id: "af-en-about-me"
+kind: "layer"
+core: "af-about-me"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "About me"
+license: "CC-BY-SA-4.0"
+description: "Talking about yourself: your name, your age, and how to ask what a thing is called. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1580":
+    native: "name"
+    notes:
+      "n1": "Naam is 'name'. Wat is jou naam? (phrasebook) asks someone's name, and my naam is gives yours."
+    examples:
+      "Dit is my naam.":
+        native: "This is my name."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "my": "my; me"
+          "naam": "name"
+      "Dit is jou naam.":
+        native: "This is your name."
+        bases:
+          "Dit": "it; this"
+          "is": "is"
+          "jou": "your; you"
+          "naam": "name"
+  "af-1581":
+    native: "old"
+    notes:
+      "n1": "Oud is 'old'. Hoe oud is jy? asks someone's age."
+    examples:
+      "Hoe oud is jy?":
+        native: "How old are you?"
+        bases:
+          "Hoe": "how"
+          "oud": "old"
+          "is": "is"
+          "jy": "you"
+      "Die huis is oud.":
+        native: "The house is old."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "oud": "old"
+  "af-1582":
+    native: "to call; to name"
+    notes:
+      "n1": "Noem is 'to call' or 'to name'. Afrikaans verbs do not change for the person: ek noem, jy noem, hy noem."
+    examples:
+      "Hoe noem jy dit?":
+        native: "What do you call it?"
+        bases:
+          "Hoe": "how"
+          "noem": "call; name"
+          "jy": "you"
+          "dit": "it; this"
+      "Hoe noem hulle dit?":
+        native: "What do they call it?"
+        bases:
+          "Hoe": "how"
+          "noem": "call; name"
+          "hulle": "they; them"
+          "dit": "it; this"
