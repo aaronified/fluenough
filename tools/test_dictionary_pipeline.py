@@ -375,6 +375,18 @@ class IndexTest(unittest.TestCase):
             (root / "index.json").write_text("{}\n", encoding="utf-8")
             self.assertEqual(dv.validate_all(root), 1)            # a stale index
 
+    def test_build_report_reads_the_steps_reports(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            cfg, manifest, report, out = build_fixture_pack(root)
+            work = root / "work"
+            work.mkdir()
+            (work / "build-report.json").write_text(json.dumps(report), encoding="utf-8")
+            text = di.build_report(work, out)
+            self.assertIn("Build report: Spanish dictionary, version 2026-10-30", text)
+            self.assertIn("| `ipa` |", text)
+            self.assertIn("Skipped by the converter", text)
+
     def test_spotcheck_is_seeded(self):
         with tempfile.TemporaryDirectory() as d:
             _, _, _, out = build_fixture_pack(Path(d))

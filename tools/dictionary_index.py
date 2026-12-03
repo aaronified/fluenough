@@ -6,6 +6,7 @@ reviewer's spot-check sheet, and the "is a rebuild wanted" test
     python3 tools/dictionary_index.py index --root dictionaries
     python3 tools/dictionary_index.py spotcheck es --pack dictionaries/es --out sheet.md
     python3 tools/dictionary_index.py stale es --root dictionaries      # exit 0: rebuild wanted
+    python3 tools/dictionary_index.py report es --work W --pack dictionaries/es --out report.md
 
 `index` writes `<root>/index.json` from the manifests of the pack folders under
 `<root>` (one folder per language). It lists, per language, the name, version
@@ -97,6 +98,71 @@ def spotcheck(pack_dir: Path, count: int, seed: int) -> str:
     return "\n".join(out)
 
 
+def _load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+
+
+def build_report(work: Path, pack_dir: Path) -> str:
+    """The build report as Markdown, from the reports the steps left in the
+    work folder and the pack's manifest: what was built, what it cost, how much
+    of each field is there, and everything that was skipped, by reason."""
+    m = dp.Pack(pack_dir).manifest
+    src = _load(work / "sources.json")
+    conv = _load(work / "convert-report.json")
+    norm = _load(work / "normalise-report.json")
+    bld = _load(work / "build-report.json")
+    val = _load(work / "validate-report.json").get("stats", {})
+    w = src.get("sources", {}).get("wiktionary", {})
+    e = m["counts"]["entries"]
+    out = [f"# Build report: {m['name']} dictionary, version {m['version']}", "",
+           f"Format {m['format']}, licence {m['licence']}, `min_app` {m['min_app']} (placeholder until the "
+           f"Words tab ships), reviewed: {'yes' if m['reviewed'] else 'not yet'}.", "",
+           "## Sources", "",
+           f"* Wiktionary through kaikki.org: `{w.get('url')}`, {w.get('bytes')} bytes, Last-Modified "
+           f"{w.get('last_modified')}, fetched {w.get('fetched')}; {w.get('lines_read')} lines read, "
+           f"{w.get('lines_kept')} kept for their part of speech and language.",
+           "* Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); "
+           "Wiktionary's own is not read.", "", "## Measured", "",
+           "| Step | Wall time | Peak memory |", "|---|---|---|"]
+    for name, rep in (("fetch (streams the dump)", src), ("convert", conv), ("normalise", norm),
+                      ("validate entries", val), ("build", bld)):
+        ms = rep.get("measure")
+        if ms:
+            out.append(f"| {name} | {ms['wall_seconds']} s | {ms['peak_memory_mb']} MB |")
+    out += ["", "## Counts", "",
+            f"* Entries: {e}; forms rows: {m['counts']['forms']}; search keys: {m['counts']['index_keys']}; "
+            f"English gloss words: {m['counts']['gloss_words']}.",
+            f"* From the converter: {conv.get('stats')}", ""]
+    out += ["## Size", "",
+            f"* Pack: {bld.get('total_bytes')} bytes in {bld.get('files')} files; largest file "
+            f"{bld.get('largest_file')}.",
+            f"* By part (bytes): {bld.get('bytes_by_part')}.", "",
+            "## Coverage (entries with the field)", "", "| Field | Entries | Share |", "|---|---|---|"]
+    cov = bld.get("coverage_entries_with_field", {})
+    for k in ("h", "p", "s", "g", "ipa", "ph", "rd", "fm", "ety", "rel"):
+        if k in cov:
+            out.append(f"| `{k}` | {cov[k]} | {cov[k] * 100 / e:.1f}% |")
+    st = cov.get("sense_total", 0)
+    for k, label in (("sense_with_example", "senses with an example"), ("sense_with_tags", "senses with tags"),
+                     ("sense_with_synonyms", "senses with synonyms")):
+        if k in cov and st:
+            out.append(f"| {label} | {cov[k]} of {st} | {cov[k] * 100 / st:.1f}% |")
+    out += ["", f"Links to words the pack lacks, dropped: {bld.get('links_dropped_not_an_entry')}.", "",
+            "## Skipped by the converter, by reason", ""]
+    for reason, d in conv.get("skipped", {}).items():
+        out.append(f"* {d['count']}: {reason} (e.g. {', '.join(map(str, d['examples'][:5]))})")
+    out += ["", "## Not covered by the engines", ""]
+    miss = norm.get("missing", {})
+    if not miss:
+        out.append("* None: every entry has `ipa`.")
+    for reason, d in miss.items():
+        out.append(f"* {d['count']}: {reason} (e.g. {', '.join(d['examples'][:10])})")
+    out += ["", "## Gates", "", f"* Entry gates: {val.get('errors', 'not run')} errors; share with a gloss "
+            f"{val.get('share_with_gloss')}.", "* Pack gates and the test searches: run by "
+            "`tools/dictionary_validate.py --all dictionaries` in decks-live CI.", ""]
+    return "\n".join(out)
+
+
 def stale(lang: str, root: Path) -> int:
     import dictionary_fetch as df  # noqa: PLC0415
     cfg = dl.load_config(lang)
@@ -123,7 +189,17 @@ def main(argv: list[str]) -> int:
     c = sub.add_parser("stale")
     c.add_argument("lang")
     c.add_argument("--root", required=True)
+    r = sub.add_parser("report")
+    r.add_argument("lang")
+    r.add_argument("--work", required=True)
+    r.add_argument("--pack", required=True)
+    r.add_argument("--out", required=True)
     args = ap.parse_args(argv)
+    if args.cmd == "report":
+        Path(args.out).write_text(build_report(Path(args.work) / args.lang, Path(args.pack)),
+                                  encoding="utf-8")
+        print(f"report: {args.out}")
+        return 0
     if args.cmd == "index":
         root = Path(args.root)
         idx = build_index(root)
