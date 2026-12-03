@@ -1,0 +1,219 @@
+schema: 1
+id: "ne-grammar-gender-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-0580"
+    target: "यो सानो केटा हो।"
+    reading: "yo sāno keṭā ho."
+    ipa: "jo saːno keʈaː ɦo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "सानो", ref: "ne-0132" }
+      - { word: "केटा", base: "केटा", reading: "keṭā" }
+      - { word: "हो", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "सानी", reading: "sānī", kind: "form" }
+      - { id: "c2", word: "साना", reading: "sānā", kind: "form" }
+  - id: "ne-0581"
+    target: "यो सानी केटी हो।"
+    reading: "yo sānī keṭī ho."
+    ipa: "jo saːni keʈi ɦo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "सानी", base: "सानो", reading: "sāno" }
+      - { word: "केटी", base: "केटी", reading: "keṭī" }
+      - { word: "हो", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "सानो", reading: "sāno", kind: "form" }
+      - { id: "c2", word: "साना", reading: "sānā", kind: "form" }
+  - id: "ne-0582"
+    target: "ती साना केटाहरू हुन्।"
+    reading: "tī sānā keṭāharū hun."
+    ipa: "t̪i saːnaː keʈaːɦʌru ɦun"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ती", base: "ती", reading: "tī" }
+      - { word: "साना", base: "सानो", reading: "sāno" }
+      - { word: "केटाहरू", base: "केटा", reading: "keṭā" }
+      - { word: "हुन्", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "सानो", reading: "sāno", kind: "form" }
+      - { id: "c2", word: "सानी", reading: "sānī", kind: "form" }
+  - id: "ne-0583"
+    target: "मेरो भाइ ठूलो छ।"
+    reading: "mero bhāi ṭhūlo cha."
+    ipa: "mero bʱaːi ʈʰulo t͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरो", base: "मेरो", reading: "mero" }
+      - { word: "भाइ", ref: "ne-0120" }
+      - { word: "ठूलो", ref: "ne-0131" }
+      - { word: "छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "ठूली", reading: "ṭhūlī", kind: "form" }
+      - { id: "c2", word: "ठूला", reading: "ṭhūlā", kind: "form" }
+  - id: "ne-0584"
+    target: "मेरी बहिनी सानी छे।"
+    reading: "merī bahinī sānī che."
+    ipa: "meri bʌɦini saːni t͡sʰe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरी", base: "मेरो", reading: "mero" }
+      - { word: "बहिनी", ref: "ne-0121" }
+      - { word: "सानी", base: "सानो", reading: "sāno" }
+      - { word: "छे", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "सानो", reading: "sāno", kind: "form" }
+      - { id: "c2", word: "मेरो", reading: "mero", kind: "form" }
+      - { id: "c3", word: "छ", reading: "cha", kind: "form" }
+  - id: "ne-0585"
+    target: "मेरी आमा राम्री हुनुहुन्छ।"
+    reading: "merī āmā rāmrī hunuhuncha."
+    ipa: "meri aːmaː raːmri ɦunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरी", base: "मेरो", reading: "mero" }
+      - { word: "आमा", ref: "ne-0118" }
+      - { word: "राम्री", base: "राम्रो", reading: "rāmro" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "राम्रो", reading: "rāmro", kind: "form" }
+      - { id: "c2", word: "मेरो", reading: "mero", kind: "form" }
+  - id: "ne-0586"
+    target: "मेरो घर ठूलो छ।"
+    reading: "mero ghar ṭhūlo cha."
+    ipa: "mero ɡʱʌr ʈʰulo t͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरो", base: "मेरो", reading: "mero" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "ठूलो", ref: "ne-0131" }
+      - { word: "छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "ठूली", reading: "ṭhūlī", kind: "form" }
+      - { id: "c2", word: "मेरी", reading: "merī", kind: "form" }
+  - id: "ne-0587"
+    target: "मेरी छोरी राम्री छे।"
+    reading: "merī chorī rāmrī che."
+    ipa: "meri t͡sʰori raːmri t͡sʰe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरी", base: "मेरो", reading: "mero" }
+      - { word: "छोरी", base: "छोरी", reading: "chorī" }
+      - { word: "राम्री", base: "राम्रो", reading: "rāmro" }
+      - { word: "छे", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "राम्रो", reading: "rāmro", kind: "form" }
+      - { id: "c2", word: "मेरो", reading: "mero", kind: "form" }
+  - id: "ne-0588"
+    target: "तिम्री बहिनी कहाँ छे?"
+    reading: "timrī bahinī kahām̐ che?"
+    ipa: "t̪imri bʌɦini kʌɦãː t͡sʰe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिम्री", base: "तिम्रो", reading: "timro" }
+      - { word: "बहिनी", ref: "ne-0121" }
+      - { word: "कहाँ", ref: "ne-0137" }
+      - { word: "छे", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "तिम्रो", reading: "timro", kind: "form" }
+      - { id: "c2", word: "तिम्रा", reading: "timrā", kind: "form" }
+      - { id: "c3", word: "छ", reading: "cha", kind: "form" }
+  - id: "ne-0589"
+    target: "ऊ राम्री केटी हो।"
+    reading: "ū rāmrī keṭī ho."
+    ipa: "u raːmri keʈi ɦo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ऊ", base: "ऊ", reading: "ū" }
+      - { word: "राम्री", base: "राम्रो", reading: "rāmro" }
+      - { word: "केटी", base: "केटी", reading: "keṭī" }
+      - { word: "हो", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "राम्रो", reading: "rāmro", kind: "form" }
+      - { id: "c2", word: "राम्रा", reading: "rāmrā", kind: "form" }
+  - id: "ne-0590"
+    target: "हाम्री आमा घरमा हुनुहुन्छ।"
+    reading: "hāmrī āmā gharmā hunuhuncha."
+    ipa: "ɦaːmri aːmaː ɡʱʌrmaː ɦunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हाम्री", base: "हाम्रो", reading: "hāmro" }
+      - { word: "आमा", ref: "ne-0118" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हाम्रो", reading: "hāmro", kind: "form" }
+      - { id: "c2", word: "हाम्रा", reading: "hāmrā", kind: "form" }
+  - id: "ne-0591"
+    target: "मेरा बुबा घरमा हुनुहुन्छ।"
+    reading: "merā bubā gharmā hunuhuncha."
+    ipa: "meraː bubaː ɡʱʌrmaː ɦunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरा", base: "मेरो", reading: "mero" }
+      - { word: "बुबा", ref: "ne-0119" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "मेरो", reading: "mero", kind: "form" }
+      - { id: "c2", word: "मेरी", reading: "merī", kind: "form" }
+  - id: "ne-0592"
+    target: "बच्चा सानो छ।"
+    reading: "baccā sāno cha."
+    ipa: "bʌt͡st͡saː saːno t͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "बच्चा", ref: "ne-0122" }
+      - { word: "सानो", ref: "ne-0132" }
+      - { word: "छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "सानी", reading: "sānī", kind: "form" }
+      - { id: "c2", word: "साना", reading: "sānā", kind: "form" }
+  - id: "ne-0593"
+    target: "ती केटीहरू राम्रा छन्।"
+    reading: "tī keṭīharū rāmrā chan."
+    ipa: "t̪i keʈiɦʌru raːmraː t͡sʰʌn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ती", base: "ती", reading: "tī" }
+      - { word: "केटीहरू", base: "केटी", reading: "keṭī" }
+      - { word: "राम्रा", base: "राम्रो", reading: "rāmro" }
+      - { word: "छन्", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "राम्री", reading: "rāmrī", kind: "form" }
+      - { id: "c2", word: "राम्रो", reading: "rāmro", kind: "form" }

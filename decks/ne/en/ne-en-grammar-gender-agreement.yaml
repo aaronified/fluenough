@@ -1,0 +1,28 @@
+schema: 1
+id: "ne-en-grammar-gender-agreement"
+kind: "layer"
+core: "ne-grammar-gender-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adjectives that change for a girl or a group"
+license: "CC-BY-SA-4.0"
+description: "Nepali nouns have no gender, but many adjectives end in -o for a boy or a thing, -ī for a girl or woman and -ā for more than one. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Adjectives that change for a girl or a group"
+  slot_name: "form"
+  slots:
+    "m": "for a boy, a man or a thing (-ो)"
+    "f": "for a girl or a woman (-ी)"
+    "pl": "for more than one, or a respected person (-ा)"
+  entries:
+    "saano": "small"
+    "thuulo": "big"
+    "raamro": "good, nice, beautiful"
+    "kaalo": "black"
+    "aglo": "tall"
+    "moto": "fat"
+    "mero": "my"
+    "timro": "your (friendly)"
+    "haamro": "our"
+    "ko": "of (it agrees with the thing owned)"
+  notes: "Nepali nouns are not masculine or feminine, but adjectives that end in -ो (-o) change to match a person or an animal: सानो (sāno) for a boy or any thing, सानी (sānī) for a girl or woman, साना (sānā) for more than one, and for a respected person. So सानो केटा (sāno keṭā) is a small boy, सानी केटी (sānī keṭī) a small girl and साना केटाहरू (sānā keṭāharū) small boys. Things stay on the -ो (-o) form: ठूलो घर (ṭhūlo ghar), a big house. को (ko), 'of', and 'my', 'your' and 'our' follow the thing owned in the same way: मेरो भाइ (mero bhāi), my brother, मेरी बहिनी (merī bahinī), my sister, मेरा बुबा (merā bubā), my father, who is spoken of with respect. Adjectives that do not end in -ो (-o), such as सुन्दर (sundar) and नयाँ (nayām̐), do not change."

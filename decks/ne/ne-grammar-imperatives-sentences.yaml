@@ -1,0 +1,191 @@
+schema: 1
+id: "ne-grammar-imperatives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-0660"
+    target: "यहाँ आउनुहोस्।"
+    reading: "yahām̐ āunuhos."
+    ipa: "jʌɦãː aːunuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "आउनुहोस्", base: "आउनु", reading: "āunu" }
+    confusables:
+      - { id: "c1", word: "आऊ", reading: "āū", kind: "form" }
+      - { id: "c2", word: "आ", reading: "ā", kind: "form" }
+  - id: "ne-0661"
+    target: "घर जाऊ।"
+    reading: "ghar jāū."
+    ipa: "ɡʱʌr d͡zaːu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "जाऊ", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जा", reading: "jā", kind: "form" }
+      - { id: "c2", word: "जानुहोस्", reading: "jānuhos", kind: "form" }
+  - id: "ne-0662"
+    target: "घर जा।"
+    reading: "ghar jā."
+    ipa: "ɡʱʌr d͡zaː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "जा", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जाऊ", reading: "jāū", kind: "form" }
+      - { id: "c2", word: "जानुहोस्", reading: "jānuhos", kind: "form" }
+  - id: "ne-0663"
+    target: "पानी पिउनुहोस्।"
+    reading: "pānī piunuhos."
+    ipa: "paːni piunuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "पानी", ref: "ne-0125" }
+      - { word: "पिउनुहोस्", base: "पिउनु", reading: "piunu" }
+    confusables:
+      - { id: "c1", word: "खानुहोस्", reading: "khānuhos", kind: "word" }
+      - { id: "c2", word: "पिउनुहुन्छ", reading: "piunuhuncha", kind: "form" }
+  - id: "ne-0664"
+    target: "यहाँ बस्नुहोस्।"
+    reading: "yahām̐ basnuhos."
+    ipa: "jʌɦãː bʌsnuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "बस्नुहोस्", base: "बस्नु", reading: "basnu" }
+    confusables:
+      - { id: "c1", word: "बस्नुहुन्छ", reading: "basnuhuncha", kind: "form" }
+      - { id: "c2", word: "उठ्नुहोस्", reading: "uṭhnuhos", kind: "word" }
+  - id: "ne-0665"
+    target: "नेपाली बोल्नुहोस्।"
+    reading: "nepālī bolnuhos."
+    ipa: "nepaːli bolnuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+      - { word: "बोल्नुहोस्", base: "बोल्नु", reading: "bolnu" }
+    confusables:
+      - { id: "c1", word: "बोल्छु", reading: "bolchu", kind: "form" }
+      - { id: "c2", word: "बोल्नुहुन्छ", reading: "bolnuhuncha", kind: "form" }
+  - id: "ne-0666"
+    target: "बिस्तारै जानुहोस्।"
+    reading: "bistārai jānuhos."
+    ipa: "bist̪aːrʌi d͡zaːnuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "बिस्तारै", base: "बिस्तारै", reading: "bistārai" }
+      - { word: "जानुहोस्", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जानुहुन्छ", reading: "jānuhuncha", kind: "form" }
+      - { id: "c2", word: "जाऊ", reading: "jāū", kind: "form" }
+  - id: "ne-0667"
+    target: "यो नखानुहोस्।"
+    reading: "yo nakhānuhos."
+    ipa: "jo nʌkʰaːnuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "नखानुहोस्", base: "खानु", reading: "khānu" }
+    confusables:
+      - { id: "c1", word: "खानुहोस्", reading: "khānuhos", kind: "form" }
+      - { id: "c2", word: "नखाऊ", reading: "nakhāū", kind: "form" }
+  - id: "ne-0668"
+    target: "त्यहाँ नजानुहोस्।"
+    reading: "tyahām̐ najānuhos."
+    ipa: "t̪jʌɦãː nʌd͡zaːnuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "त्यहाँ", ref: "ne-0134" }
+      - { word: "नजानुहोस्", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जानुहोस्", reading: "jānuhos", kind: "form" }
+      - { id: "c2", word: "नजाऊ", reading: "najāū", kind: "form" }
+  - id: "ne-0669"
+    target: "खाना खाऊ।"
+    reading: "khānā khāū."
+    ipa: "kʰaːnaː kʰaːu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "खाना", ref: "ne-0126" }
+      - { word: "खाऊ", base: "खानु", reading: "khānu" }
+    confusables:
+      - { id: "c1", word: "खा", reading: "khā", kind: "form" }
+      - { id: "c2", word: "खानुहोस्", reading: "khānuhos", kind: "form" }
+  - id: "ne-0670"
+    target: "काम गर।"
+    reading: "kām gara."
+    ipa: "kaːm ɡʌrʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "काम", base: "काम", reading: "kām" }
+      - { word: "गर", base: "गर्नु", reading: "garnu" }
+    confusables:
+      - { id: "c1", word: "गर्", reading: "gar", kind: "form" }
+      - { id: "c2", word: "गर्नुहोस्", reading: "garnuhos", kind: "form" }
+  - id: "ne-0671"
+    target: "यहाँ आ।"
+    reading: "yahām̐ ā."
+    ipa: "jʌɦãː aː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "आ", base: "आउनु", reading: "āunu" }
+    confusables:
+      - { id: "c1", word: "आऊ", reading: "āū", kind: "form" }
+      - { id: "c2", word: "आउनुहोस्", reading: "āunuhos", kind: "form" }
+  - id: "ne-0672"
+    target: "यो नखा।"
+    reading: "yo nakhā."
+    ipa: "jo nʌkʰaː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "नखा", base: "खानु", reading: "khānu" }
+    confusables:
+      - { id: "c1", word: "खा", reading: "khā", kind: "form" }
+      - { id: "c2", word: "नखाऊ", reading: "nakhāū", kind: "form" }
+  - id: "ne-0673"
+    target: "मेरो कुरा सुन्नुहोस्।"
+    reading: "mero kurā sunnuhos."
+    ipa: "mero kuraː sunnuɦos"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मेरो", base: "मेरो", reading: "mero" }
+      - { word: "कुरा", base: "कुरा", reading: "kurā" }
+      - { word: "सुन्नुहोस्", base: "सुन्नु", reading: "sunnu" }
+    confusables:
+      - { id: "c1", word: "बोल्नुहोस्", reading: "bolnuhos", kind: "word" }
+      - { id: "c2", word: "सुन्नुहुन्छ", reading: "sunnuhuncha", kind: "form" }
