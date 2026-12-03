@@ -16,14 +16,6 @@ cards:
     tags: ["numbers-big"]
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-  - id: "uk-2211"
-    target: "двадцять"
-    reading: "dvadtsiat"
-    ipa: "ˈdʋɑdʲtsʲɑtʲ"
-    pos: "other"
-    tags: ["numbers-big"]
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
   - id: "uk-2212"
     target: "тридцять"
     reading: "trydtsiat"
@@ -126,3 +118,14 @@ cards:
     bases: "self"
     examples:
       - { target: "Це мільйон.", reading: "Tse milion.", ipa: "tsɛ milʲˈjɔn", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мільйон", base: "мільйон", reading: "milion" }] }
+  - id: "uk-2224"
+    target: "мільярд"
+    reading: "miliard"
+    ipa: "miˈlʲɑrd"
+    pos: "noun"
+    gender: "m"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це мільярд.", reading: "Tse miliard.", ipa: "tsɛ miˈlʲɑrd", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мільярд", base: "мільярд", reading: "miliard" }] }
