@@ -1,0 +1,140 @@
+schema: 1
+id: "af-transport"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2560"
+    target: "bus"
+    ipa: "bœs"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "busse" }]
+    examples:
+      - { target: "Die bus is hier.", ipa: "di bœs əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "bus", base: "bus" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+      - { target: "Ek wag vir die bus.", ipa: "ɛk vax fər di bœs", bases: [{ word: "Ek", base: "ek" }, { word: "wag", base: "wag" }, { word: "vir", base: "vir" }, { word: "die", base: "die" }, { word: "bus", base: "bus" }] }
+  - id: "af-2561"
+    target: "trein"
+    ipa: "trəin"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "treine" }]
+    examples:
+      - { target: "Die trein is groot.", ipa: "di trəin əs xruət", bases: [{ word: "Die", base: "die" }, { word: "trein", base: "trein" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ons wag vir die trein.", ipa: "ɔns vax fər di trəin", bases: [{ word: "Ons", base: "ons" }, { word: "wag", base: "wag" }, { word: "vir", base: "vir" }, { word: "die", base: "die" }, { word: "trein", base: "trein" }] }
+  - id: "af-2562"
+    target: "vliegtuig"
+    ipa: "ˈflixtœix"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vliegtuie" }]
+    examples:
+      - { target: "Ek sien die vliegtuig.", ipa: "ɛk sin di ˈflixtœix", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "vliegtuig", base: "vliegtuig" }] }
+      - { target: "Die vliegtuig is groot.", ipa: "di ˈflixtœix əs xruət", bases: [{ word: "Die", base: "die" }, { word: "vliegtuig", base: "vliegtuig" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2563"
+    target: "fiets"
+    ipa: "fits"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "fietse" }]
+    examples:
+      - { target: "Ek het 'n fiets.", ipa: "ɛk ɦɛt ə fits", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "fiets", base: "fiets" }] }
+      - { target: "Die kind ry fiets.", ipa: "di kənt rəi fits", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "ry", base: "ry" }, { word: "fiets", base: "fiets" }] }
+  - id: "af-2564"
+    target: "boot"
+    ipa: "buət"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bote" }]
+    examples:
+      - { target: "Die boot is klein.", ipa: "di buət əs kləin", bases: [{ word: "Die", base: "die" }, { word: "boot", base: "boot" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ons is op die boot.", ipa: "ɔns əs ɔp di buət", bases: [{ word: "Ons", base: "ons" }, { word: "is", base: "wees" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "boot", base: "boot" }] }
+  - id: "af-2565"
+    target: "motor"
+    ipa: "ˈmuətɔr"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "motors" }]
+    examples:
+      - { target: "Ek koop 'n motor.", ipa: "ɛk kuəp ə ˈmuətɔr", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "motor", base: "motor" }] }
+      - { target: "Die motor is groot.", ipa: "di ˈmuətɔr əs xruət", bases: [{ word: "Die", base: "die" }, { word: "motor", base: "motor" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2566"
+    target: "bakkie"
+    ipa: "ˈbaki"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bakkies" }]
+    examples:
+      - { target: "Ons het 'n bakkie.", ipa: "ɔns ɦɛt ə ˈbaki", bases: [{ word: "Ons", base: "ons" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "bakkie", base: "bakkie" }] }
+      - { target: "Die bakkie is groot.", ipa: "di ˈbaki əs xruət", bases: [{ word: "Die", base: "die" }, { word: "bakkie", base: "bakkie" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2567"
+    target: "stasie"
+    ipa: "ˈstɑːsi"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stasies" }]
+    examples:
+      - { target: "Waar is die stasie?", ipa: "vɑːr əs di ˈstɑːsi", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "stasie", base: "stasie" }] }
+      - { target: "Die trein is by die stasie.", ipa: "di trəin əs bəi di ˈstɑːsi", bases: [{ word: "Die", base: "die" }, { word: "trein", base: "trein" }, { word: "is", base: "wees" }, { word: "by", base: "by" }, { word: "stasie", base: "stasie" }] }
+  - id: "af-2568"
+    target: "lughawe"
+    ipa: "ˈlœxɦavə"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lughawes" }]
+    examples:
+      - { target: "Waar is die lughawe?", ipa: "vɑːr əs di ˈlœxɦavə", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "lughawe", base: "lughawe" }] }
+      - { target: "Die vliegtuig is by die lughawe.", ipa: "di ˈflixtœix əs bəi di ˈlœxɦavə", bases: [{ word: "Die", base: "die" }, { word: "vliegtuig", base: "vliegtuig" }, { word: "is", base: "wees" }, { word: "by", base: "by" }, { word: "lughawe", base: "lughawe" }] }
+  - id: "af-2569"
+    target: "reis"
+    ipa: "rəis"
+    pos: "noun"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "reise" }]
+    examples:
+      - { target: "Die reis is lekker.", ipa: "di rəis əs ˈlɛkər", bases: [{ word: "Die", base: "die" }, { word: "reis", base: "reis" }, { word: "is", base: "wees" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ek is op 'n reis.", ipa: "ɛk əs ɔp ə rəis", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "wees" }, { word: "op", base: "op" }, { word: "n", base: "'n" }, { word: "reis", base: "reis" }] }
+  - id: "af-2570"
+    target: "ry"
+    ipa: "rəi"
+    pos: "verb"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons ry in die motor.", ipa: "ɔns rəi ən di ˈmuətɔr", bases: [{ word: "Ons", base: "ons" }, { word: "ry", base: "ry" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "motor", base: "motor" }] }
+      - { target: "Ek ry fiets.", ipa: "ɛk rəi fits", bases: [{ word: "Ek", base: "ek" }, { word: "ry", base: "ry" }, { word: "fiets", base: "fiets" }] }
+  - id: "af-2571"
+    target: "vlieg"
+    ipa: "flix"
+    pos: "verb"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die vliegtuig vlieg.", ipa: "di ˈflixtœix flix", bases: [{ word: "Die", base: "die" }, { word: "vliegtuig", base: "vliegtuig" }, { word: "vlieg", base: "vlieg" }] }
+      - { target: "Ons vlieg nie.", ipa: "ɔns flix ni", bases: [{ word: "Ons", base: "ons" }, { word: "vlieg", base: "vlieg" }, { word: "nie", base: "nie" }] }
