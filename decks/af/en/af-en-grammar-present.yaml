@@ -1,0 +1,32 @@
+schema: 1
+id: "af-en-grammar-present"
+kind: "layer"
+core: "af-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present tense: one form"
+description: "Ten verbs and the verb to be, each shown with all six persons, to show that the present tense has one form for everyone. Written from Wikipedia's page on Afrikaans grammar and the Wiktionary entries of the verbs. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The present tense: one form"
+  slot_name: "person"
+  slots:
+    "ek": "ek (I)"
+    "jy": "jy (you)"
+    "hy": "hy (he)"
+    "ons": "ons (we)"
+    "julle": "julle (you, plural)"
+    "hulle": "hulle (they)"
+  entries:
+    "werk": "to work. The form werk stays the same for I, you, he, we, you all and they"
+    "speel": "to play. The form speel stays the same for all six persons"
+    "lees": "to read. The form lees stays the same for all six persons"
+    "skryf": "to write. The form skryf stays the same for all six persons"
+    "drink": "to drink. The form drink stays the same for all six persons"
+    "slaap": "to sleep. The form slaap stays the same for all six persons"
+    "praat": "to talk. The form praat stays the same for all six persons"
+    "kom": "to come. The form kom stays the same for all six persons"
+    "gaan": "to go. The form gaan stays the same for all six persons"
+    "help": "to help. The form help stays the same for all six persons"
+    "wees": "to be. The one present form is is, for all six persons: ek is, jy is, hy is, ons is, julle is, hulle is"
+  notes: "Afrikaans verbs do not change for the person: Wikipedia's page on Afrikaans grammar says that verbs do not conjugate differently depending on the subject, and gives ek is, jy is, hy is, ons is, julle is and hulle is. The present form is the same as the infinitive, the form a dictionary gives: skryf, to write, and ons skryf, we write. The one exception on this page is wees, to be, whose present is is, and hê, to have, whose present is het (the be-and-have unit). The present can also speak of tomorrow: Wikipedia gives Ons skryf môre toets next to Ons gaan môre toets skryf. Sources: Wikipedia, Afrikaans grammar; Wiktionary entries werk, speel, lees, skryf, drink, slaap, praat, kom, gaan, help, wees."
