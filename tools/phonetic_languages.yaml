@@ -503,3 +503,18 @@
     # with a `normalise` list and an `agree` guard.
     name: "Southern Pashto (Kandahar); no Wiktionary form is taken (rules only)"
     untagged: false
+
+"af":
+  dump: "Afrikaans"
+  variety:
+    # Rules only, as Indonesian, German and Dutch: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Afrikaans card takes its narrow form from decks/af/af-phonetics.yaml
+    # (written, on decks-live), in one convention. The few narrow `[ ]` forms
+    # in the kaikki.org dump (about 200, mixed styles: [ɐ] and [a] for the
+    # same word, [ɾ] and [r]) are not a standard variety, and its broad `/ /`
+    # forms use other conventions (χ, ʊə) than the course's broad `ipa`. This
+    # entry was not measured against the dump: flip `untagged` to true only
+    # after such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Afrikaans; no Wiktionary form is taken (rules only)"
+    untagged: false
