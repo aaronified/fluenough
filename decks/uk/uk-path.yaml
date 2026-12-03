@@ -185,7 +185,8 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Ukrainian on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Ukrainian on the theme transport" } }
-  - planned: { id: "uk-body", theme: "body", words: 30 }
+  - decks: ["uk-body", "*"]
+    words: 30
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Ukrainian on the theme body" } }
     reading_passages:
