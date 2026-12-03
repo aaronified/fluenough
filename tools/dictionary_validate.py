@@ -103,6 +103,9 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         for k in ("t", "syn"):
             if k in s and not _strs(s[k]):
                 err.add(f"{sw}: {k} must be a list of text")
+        leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
+        if leaked:
+            err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
         for j, ex in enumerate(s.get("ex") or []):
             if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
                     or not isinstance(ex.get("t"), str) or not ex["t"]
@@ -241,7 +244,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
     for shard in m["index"]:
         for line in pack._lines(shard["f"]):
             key, hs, fs = line.split("\t")
-            if prev_key is not None and key <= prev_key:
+            if prev_key is not None and dl.ukey(key) <= dl.ukey(prev_key):
                 err.add(f"index key {key!r} is out of order")
             prev_key = key
             for kind, text in (("h", hs), ("f", fs)):

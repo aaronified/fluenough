@@ -105,9 +105,23 @@ def head(url: str) -> dict:
                 "bytes": int(r.headers.get("Content-Length") or 0)}
 
 
+def _expected_total(r, offset: int) -> int | None:
+    """The whole file's size, from Content-Range (a resumed response) or
+    Content-Length (a whole one), when the server says."""
+    rng = r.headers.get("Content-Range")
+    if rng and "/" in rng and rng.rsplit("/", 1)[1].isdigit():
+        return int(rng.rsplit("/", 1)[1])
+    n = r.headers.get("Content-Length")
+    if n and n.isdigit() and not r.headers.get("Content-Encoding"):
+        return offset + int(n)
+    return None
+
+
 def stream_lines(url: str, retries: int = 8):
     """The lines of [url] as bytes, resuming from the last whole line when the
-    connection is cut."""
+    connection is cut. When the server states the file's size, a stream that
+    ends before it is a cut connection too (resumed, and a failure after the
+    retries), never a quietly short file."""
     offset = 0
     failures = 0
     while True:
@@ -115,11 +129,14 @@ def stream_lines(url: str, retries: int = 8):
             with _open(url, offset) as r:
                 if offset and r.status != 206:
                     raise OSError(f"server ignored the Range request ({r.status})")
+                total = _expected_total(r, offset)
                 for line in r:
                     if not line.endswith(b"\n"):
                         raise OSError("cut off inside a line")
                     offset += len(line)
                     yield line
+            if total is not None and offset != total:
+                raise OSError(f"the stream ended at byte {offset} of {total}")
             return
         except (OSError, urllib.error.URLError) as e:
             failures += 1

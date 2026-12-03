@@ -69,8 +69,12 @@ filters:
     adv_phrase: "phrase"
     postp: "postp"
   # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags.
   drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
-                    "ethnic-slur", "slur", "vulgar", "misspelling", "nonstandard"]
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
   # A form row with any of these tags is dropped.
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical"]

@@ -161,7 +161,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                              "first": entries[start]["h"], "bytes": f["bytes"],
                              "sha256": f["sha256"]})
     # Index shards (keys sorted by code point; the reader does the same).
-    keys = sorted(index)
+    keys = sorted(index, key=dl.ukey)
     per = pack_cfg["index_shard_keys"]
     idx_chunks, idx_first = [], []
     for i in range(0, len(keys), per):
@@ -174,7 +174,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                      "bytes": f["bytes"], "sha256": f["sha256"]} for i, f in enumerate(idx_files)]
     # Gloss index shards.
     cap = cfg["search"]["gloss_max_entries_per_word"]
-    gwords = sorted(gloss_hits)
+    gwords = sorted(gloss_hits, key=dl.ukey)
     gl_lines, gl_first_keys = [], []
     for w in gwords:
         ranked = sorted(gloss_hits[w].items(), key=lambda kv: (kv[1], kv[0]))[:cap]

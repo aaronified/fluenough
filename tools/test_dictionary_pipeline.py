@@ -178,6 +178,79 @@ class ConvertTest(unittest.TestCase):
         self.assertLessEqual(len(dc.clean_etymology(long, "x", "Spanish", 100)), 100)
 
 
+class DroppedTagsTest(unittest.TestCase):
+    def setUp(self):
+        self.cfg = dl.load_config("es")
+
+    def sense(self, **kw):
+        return {"glosses": ["a thing"], **kw}
+
+    def convert_one(self, sense):
+        rec = {"word": "cosa", "pos": "noun", "lang_code": "es", "forms": [], "senses": [sense]}
+        entries, report = dc.convert(self.cfg, [rec])
+        return entries, report
+
+    def test_every_dropped_tag_drops_the_sense(self):
+        for tag in ("pejorative", "proscribed", "offensive", "ethnic-slur", "vulgar"):
+            entries, _ = self.convert_one(self.sense(tags=[tag]))
+            self.assertEqual(entries, [], tag)
+
+    def test_raw_tags_are_judged_like_tags(self):
+        entries, _ = self.convert_one(self.sense(raw_tags=["Offensive"]))
+        self.assertEqual(entries, [])
+        entries, _ = self.convert_one(self.sense(raw_tags=["colloquial, vulgar"]))
+        self.assertEqual(entries, [])
+
+    def test_a_tag_is_matched_by_its_words(self):
+        self.assertEqual(dl.dropped_tags(["ethnic-slur"], ["slur"]), ["slur"])
+        self.assertEqual(dl.dropped_tags(["Offensive term"], ["offensive"]), ["offensive"])
+        self.assertEqual(dl.dropped_tags(["dated", "uncommon"], self.cfg["filters"]["drop_sense_tags"]), [])
+
+    def test_dated_and_uncommon_senses_are_kept_with_their_tag(self):
+        entries, _ = self.convert_one(self.sense(tags=["dated"]))
+        self.assertEqual(entries[0]["s"][0]["t"], ["dated"])
+
+    def test_the_gate_catches_a_leaked_tag(self):
+        entries, _ = self.convert_one(self.sense(tags=["colloquial"]))
+        entries[0]["s"][0]["t"] = ["pejorative"]
+        err, _ = dv.validate_entries(self.cfg, entries)
+        self.assertTrue(any("pejorative" in m for m in err.items))
+
+
+class FetchLengthTest(unittest.TestCase):
+    class Resp:
+        def __init__(self, lines, headers, status=200):
+            self.lines, self.headers, self.status = lines, headers, status
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def __iter__(self):
+            return iter(self.lines)
+
+    def test_a_short_stream_is_resumed_and_a_stream_that_stays_short_fails(self):
+        import unittest.mock as mock
+        data = [b"a\n", b"bb\n", b"ccc\n"]
+        calls = []
+
+        def fake(url, offset):
+            calls.append(offset)
+            if offset == 0:
+                return self.Resp(data[:1], {"Content-Length": "9"})
+            return self.Resp(data[1:], {"Content-Range": "bytes 2-8/9"}, 206)
+
+        with mock.patch.object(df, "_open", fake), mock.patch.object(df.time, "sleep", lambda s: None):
+            self.assertEqual(list(df.stream_lines("u")), data)
+        self.assertEqual(calls, [0, 2])
+        with mock.patch.object(df, "_open", lambda url, off: self.Resp(data[:1], {"Content-Length": "9"})), \
+                mock.patch.object(df.time, "sleep", lambda s: None):
+            with self.assertRaises(OSError):
+                list(df.stream_lines("u", retries=1))
+
+
 class NormaliseTest(unittest.TestCase):
     def test_ipa_comes_from_the_apps_engine(self):
         cfg = dl.load_config("es")

@@ -119,15 +119,16 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str):
     """(senses, redirects, gender set) of one record. A sense that is a form
     of another word is a redirect: (base word, kind, tags)."""
     flt = cfg["filters"]
-    drop = set(flt["drop_sense_tags"])
+    drop = flt["drop_sense_tags"]
     senses: list[dict] = []
     redirects: list[tuple[str, str, list[str]]] = []
     genders: set[str] = set()
     for s in rec.get("senses") or []:
         tags = [t for t in s.get("tags") or [] if isinstance(t, str)]
-        bad = drop & set(tags)
+        # Tags and the raw tags (the source's own words) are judged alike.
+        bad = dl.dropped_tags(tags + [t for t in s.get("raw_tags") or [] if isinstance(t, str)], drop)
         if bad:
-            skips.add(f"sense dropped: tagged {sorted(bad)[0]}", word)
+            skips.add(f"sense dropped: tagged {bad[0]}", word)
             continue
         for key, kind in (("form_of", "form"), ("alt_of", "alt")):
             if s.get(key):
