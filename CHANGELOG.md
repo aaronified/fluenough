@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **A language that did not load now says so and offers to try again.** Pages such as a language's culture, topics and script guides no longer look empty when its decks could not be read; they show Try again.
 - **Badges count only your own answers.** After you merge a backup from another phone, words that phone placed no longer count as answers, days of a streak or words known for your badges.
 - **Installing an update backs up your latest reviews first.** If you downloaded an update earlier and install it later, the app takes a fresh backup right before installing, so reviews done in between are kept.
+- **Placed words count toward your badges.** Words that Find my level placed now count toward the level, set and Master badges, so a level you tested out of can be earned without reviewing it again.
+- **Your added decks are in your backups.** Decks you added from a file or a link are now saved in the app's backups and come back when you restore one.
 
 ## [0.13.2] - 2026-12-01
 
