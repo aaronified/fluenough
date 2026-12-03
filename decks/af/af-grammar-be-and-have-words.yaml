@@ -1,0 +1,28 @@
+schema: 1
+id: "af-grammar-be-and-have-words"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-0580"
+    target: "hê"
+    ipa: "ɦɛː"
+    pos: "verb"
+    tags: ["grammar", "verb"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek wil 'n huis hê.", ipa: "ɛk vəl ə ɦœis ɦɛː", bases: [{ word: "Ek", base: "ek" }, { word: "wil", base: "wil" }, { word: "n", base: "'n" }, { word: "huis", base: "huis" }, { word: "hê", base: "hê" }] }
+      - { target: "Ons wil kos hê.", ipa: "ɔns vəl kɔs ɦɛː", bases: [{ word: "Ons", base: "ons" }, { word: "wil", base: "wil" }, { word: "kos", base: "kos" }, { word: "hê", base: "hê" }] }
+  - id: "af-0581"
+    target: "was"
+    ipa: "vas"
+    pos: "verb"
+    tags: ["grammar", "verb"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek was gister tuis.", ipa: "ɛk vas ˈxəstər tœis", bases: [{ word: "Ek", base: "ek" }, { word: "was", base: "was" }, { word: "gister", base: "gister" }, { word: "tuis", base: "tuis" }] }
+      - { target: "Hulle was daar.", ipa: "ˈɦœlə vas dɑːr", bases: [{ word: "Hulle", base: "hulle" }, { word: "was", base: "was" }, { word: "daar", base: "daar" }] }

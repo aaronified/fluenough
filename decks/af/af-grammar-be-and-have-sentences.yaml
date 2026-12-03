@@ -1,0 +1,188 @@
+schema: 1
+id: "af-grammar-be-and-have-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-4300"
+    target: "Dit is my huis."
+    ipa: "dət əs məi ɦœis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Dit", ref: "af-1376" }, { word: "is", ref: "af-0464" }, { word: "my", ref: "af-1370" }, { word: "huis", ref: "af-0123" }]
+    confusables:
+      - { id: "c1", word: "jou", kind: "word" }
+      - { id: "c2", word: "haar", kind: "word" }
+  - id: "af-4301"
+    target: "Hy is my broer."
+    ipa: "ɦəi əs məi bruːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "is", ref: "af-0464" }, { word: "my", ref: "af-1370" }, { word: "broer", ref: "af-1449" }]
+    confusables:
+      - { id: "c1", word: "pa", kind: "word" }
+      - { id: "c2", word: "oom", kind: "word" }
+  - id: "af-4302"
+    target: "Sy is my suster."
+    ipa: "səi əs məi ˈsœstər"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "is", ref: "af-0464" }, { word: "my", ref: "af-1370" }, { word: "suster", ref: "af-1450" }]
+    confusables:
+      - { id: "c1", word: "ma", kind: "word" }
+      - { id: "c2", word: "tante", kind: "word" }
+  - id: "af-4303"
+    target: "Ons is gelukkig."
+    ipa: "ɔns əs xəˈlœkəx"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "is", ref: "af-0464" }, { word: "gelukkig", ref: "af-1904" }]
+    confusables:
+      - { id: "c1", word: "sterk", kind: "word" }
+      - { id: "c2", word: "groot", kind: "word" }
+  - id: "af-4304"
+    target: "Julle is vriendelik."
+    ipa: "ˈjœlə əs ˈfrindələk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Julle", ref: "af-1372" }, { word: "is", ref: "af-0464" }, { word: "vriendelik", ref: "af-1903" }]
+    confusables:
+      - { id: "c1", word: "sterk", kind: "word" }
+      - { id: "c2", word: "oud", kind: "word" }
+  - id: "af-4305"
+    target: "Die kos is lekker."
+    ipa: "di kɔs əs ˈlɛkər"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "kos", ref: "af-0122" }, { word: "is", ref: "af-0464" }, { word: "lekker", ref: "af-1738" }]
+    confusables:
+      - { id: "c1", word: "goed", kind: "word" }
+      - { id: "c2", word: "vars", kind: "word" }
+  - id: "af-4306"
+    target: "Die huis is groot."
+    ipa: "di ɦœis əs xruət"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "huis", ref: "af-0123" }, { word: "is", ref: "af-0464" }, { word: "groot", ref: "af-0125" }]
+    confusables:
+      - { id: "c1", word: "klein", kind: "word" }
+      - { id: "c2", word: "mooi", kind: "word" }
+  - id: "af-4307"
+    target: "Ek was gister tuis."
+    ipa: "ɛk vas ˈxəstər tœis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "was", ref: "af-0581" }, { word: "gister", ref: "af-1944" }, { word: "tuis", ref: "af-1755" }]
+    confusables:
+      - { id: "c1", word: "vandag", kind: "word" }
+      - { id: "c2", word: "hier", kind: "word" }
+  - id: "af-4308"
+    target: "Hy was gister hier."
+    ipa: "ɦəi vas ˈxəstər ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "was", ref: "af-0581" }, { word: "gister", ref: "af-1944" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "môre", kind: "word" }
+      - { id: "c2", word: "daar", kind: "word" }
+  - id: "af-4309"
+    target: "Die water was koud."
+    ipa: "di ˈvɑːtər vas kœut"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "water", ref: "af-0121" }, { word: "was", ref: "af-0581" }, { word: "koud", ref: "af-1899" }]
+    confusables:
+      - { id: "c1", word: "warm", kind: "word" }
+      - { id: "c2", word: "vol", kind: "word" }
+  - id: "af-4310"
+    target: "Hulle was daar."
+    ipa: "ˈɦœlə vas dɑːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "was", ref: "af-0581" }, { word: "daar", ref: "af-0128" }]
+    confusables:
+      - { id: "c1", word: "hier", kind: "word" }
+      - { id: "c2", word: "tuis", kind: "word" }
+  - id: "af-4311"
+    target: "Ek het 'n klein huis."
+    ipa: "ɛk ɦɛt ə kləin ɦœis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "n", ref: "af-0461" }, { word: "klein", ref: "af-0126" }, { word: "huis", ref: "af-0123" }]
+    confusables:
+      - { id: "c1", word: "kantoor", kind: "word" }
+      - { id: "c2", word: "winkel", kind: "word" }
+  - id: "af-4312"
+    target: "Hy het 'n broer."
+    ipa: "ɦəi ɦɛt ə bruːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "het", ref: "af-0465" }, { word: "n", ref: "af-0461" }, { word: "broer", ref: "af-1449" }]
+    confusables:
+      - { id: "c1", word: "pa", kind: "word" }
+      - { id: "c2", word: "suster", kind: "word" }
+  - id: "af-4313"
+    target: "Ons het kos."
+    ipa: "ɔns ɦɛt kɔs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "het", ref: "af-0465" }, { word: "kos", ref: "af-0122" }]
+    confusables:
+      - { id: "c1", word: "water", kind: "word" }
+      - { id: "c2", word: "brood", kind: "word" }
+  - id: "af-4314"
+    target: "Hulle het twee kinders."
+    ipa: "ˈɦœlə ɦɛt tviə ˈkəndərs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "het", ref: "af-0465" }, { word: "twee", ref: "af-0110" }, { word: "kinders", base: "kind" }]
+    confusables:
+      - { id: "c1", word: "drie", kind: "word" }
+      - { id: "c2", word: "vier", kind: "word" }
+  - id: "af-4315"
+    target: "Jy het 'n mooi huis."
+    ipa: "jəi ɦɛt ə moːi ɦœis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jy", ref: "af-0104" }, { word: "het", ref: "af-0465" }, { word: "n", ref: "af-0461" }, { word: "mooi", ref: "af-1879" }, { word: "huis", ref: "af-0123" }]
+    confusables:
+      - { id: "c1", word: "groot", kind: "word" }
+      - { id: "c2", word: "klein", kind: "word" }
+  - id: "af-4316"
+    target: "Ek het brood gekoop."
+    ipa: "ɛk ɦɛt bruət xəˈkuəp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "brood", ref: "af-2287" }, { word: "gekoop", base: "koop" }]
+    confusables:
+      - { id: "c1", word: "kaas", kind: "word" }
+      - { id: "c2", word: "melk", kind: "word" }
+  - id: "af-4317"
+    target: "Sy het my gehelp."
+    ipa: "səi ɦɛt məi xəˈɦɛlp"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "het", ref: "af-0465" }, { word: "my", ref: "af-1370" }, { word: "gehelp", base: "help" }]
+    confusables:
+      - { id: "c1", word: "jou", kind: "word" }
+      - { id: "c2", word: "hom", kind: "word" }

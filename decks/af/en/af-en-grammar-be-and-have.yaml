@@ -1,0 +1,25 @@
+schema: 1
+id: "af-en-grammar-be-and-have"
+kind: "layer"
+core: "af-grammar-be-and-have"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be and to have"
+description: "The verbs wees, to be, and hê, to have, with all six persons, in the present and the past: is, was, het and het gehad. Written from Wikipedia's page on Afrikaans grammar and the Wiktionary entries wees, hê, was and gehad. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "To be and to have"
+  slot_name: "person"
+  slots:
+    "ek": "ek (I)"
+    "jy": "jy (you)"
+    "hy": "hy (he)"
+    "ons": "ons (we)"
+    "julle": "julle (you, plural)"
+    "hulle": "hulle (they)"
+  entries:
+    "wees-is": "to be, present: is, the same for every person"
+    "wees-was": "to be, past: was, the same for every person"
+    "he-het": "to have, present: het, the same for every person"
+    "he-gehad": "to have, perfect: het gehad, had; the same for every person"
+  notes: "Wees, to be, has the present is and the past was, with no change for the person (Wikipedia's page on Afrikaans grammar: ek is, jy is, hy is; Wiktionary, wees: is present, was past, gewees participle). Hê, to have, has the present het (Wikipedia: hê, het; Wiktionary says the present differs from the infinitive, so the verb is highly irregular) and the past participle gehad, so the past of to have is made with het as its helper: ek het gehad. English be and have also change for the person (I am, he is; I have, he has); here nothing changes. Sources: Wikipedia, Afrikaans grammar; Wiktionary entries wees, hê, was, gehad, het, is."
