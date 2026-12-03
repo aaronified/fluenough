@@ -7,7 +7,7 @@ Facets a deck builder doubts, for an Afrikaans reviewer. See [README](README.md)
 | course-wide | all units | meaning | Glosses and notes are read from the en.wiktionary (kaikki) entries by builders, not by a speaker; check each for the everyday learner sense | AF-wave1 | 2026-12-03 |
 | course-wide | all word units | example | Examples are composed from fixed frames of taught words (Ek koop X; Die X is Y; My X is hier) and are not from a corpus; several are odd for abstract or mass nouns; South African words (rand, braai, stoep) appear in examples and need a check | AF-wave1 | 2026-12-03 |
 | course-wide | all units | ipa | Every ipa comes from tools/transcribe.py af, with known limits: w after a consonant is written v, ek/lekker/perd are read with the dialect æ in the dump but written ɛ, and loan-word stress is read by a table; check each against the dump or a speaker | AF-wave1 | 2026-12-03 |
-| course-wide | grammar units | note | nie after niks, niemand and geen: no read source says whether a closing nie is needed, so the sentences use them without one; is besig om te is left out for lack of a read example | AF-wave1 | 2026-12-03 |
+| course-wide | grammar units | note | nie after niks, niemand and geen: the notes say a closing nie often follows; some sentences (Daar is niemand., Dit is niks.) are written without it, so check both forms; is besig om te is left out for lack of a read example | AF-wave1 | 2026-12-03 |
 | course-wide | quantities, time | meaning | Quantities is short because the dump has no lemmas for half, double, most, few, less or dozen; months and seasons are not built (candidates ready); add them with another source | AF-wave1 | 2026-12-03 |
 | af-0103 | first-words | ipa | ek: written ɛk (standard); the dump has /æk/ in the dialect reading | AF-wave1 | 2026-12-03 |
 | af-1738 | adverbs | ipa | lekker: ˈlɛkər against the dump /ˈlækər/ (dialect æ); also check the register of the gloss nice; tasty | AF-wave1 | 2026-12-03 |
@@ -78,3 +78,10 @@ Each unit's dropped words with the reason, so a reviewer can add them later. Wor
 **things:** hyphenated e-boek, e-leser, kiek (rare); compounds and technical words (kookboek, resepteboek, speelkaart, foonnommer); doos, deurtrekker (vulgar or derogatory senses); halssnoer (ketting covers it); keyword matches through other senses (klip, hamer, kis, munt, pas).
 **animals:** esel, donkie, uil, arend, akkedis, rot, mug, buffel, kwagga, tier (ambiguous: tiger or leopard), beer (bear or boar), haas (hare or rabbit meat), ot, swyn (pig words), teef, reun, woef (trimmed or baby talk); specific species and compounds (aasvoël, hamerkop, kameel, likkewaan, vlermuis); bek (derogatory), kikvors (dated).
 **market and transport:** botjie, dokgeld, lobôla, vlooimark, prysverhoging (rare or cultural); idioms (tyd is geld); halte, bushalte (no IPA); kar, wa, kombi (loan-word stress), vragmotor, trem, sloep (other vehicles, trimmed); drywer, busbestuurder, vlieënier (work unit); compounds and technical words (grootpad, karwassery, spaarwiel).
+| af-2722 | places | ipa | teater: engine writes first-syllable stress, Wiktionary has final stress | AF-wave1 | 2026-12-03 |
+| af-2711 | places | ipa | moskee: engine writes first-syllable stress, Wiktionary has final stress | AF-wave1 | 2026-12-03 |
+| af-2709 | places | ipa | universiteit: engine writes first-syllable stress, Wiktionary has final stress | AF-wave1 | 2026-12-03 |
+| af-2729 | places | ipa | oseaan: engine writes first-syllable stress, Wiktionary has final stress | AF-wave1 | 2026-12-03 |
+| af-2158 | work | ipa | salaris: engine writes first-syllable stress, Wiktionary has final stress | AF-wave1 | 2026-12-03 |
+| af-2861 | home | ipa | spieël: ipa comes from the engine; check the vowel and length | AF-wave1 | 2026-12-03 |
+| af-1796 | quantities | note | geen, niemand, niks: a closing nie often follows (ek het geen idee nie); check how often the short form without nie is used | AF-wave1 | 2026-12-03 |
