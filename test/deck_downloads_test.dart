@@ -745,10 +745,7 @@ void main() {
         await first.open();
         expect(await first.ensureIndex(), isTrue);
         final before = first.index!.language('hi')!.filesFor(english);
-        final order = <String>[
-          for (final f in before)
-            if (f.deck case final deck?) deck,
-        ].toSet().toList();
+        final order = <String>{for (final f in before) ?f.deck}.toList();
         final moved = before.lastWhere((f) => f.deck == order.last);
         final newPath = moved.path.replaceFirst('.yaml', '-moved.yaml');
         final text = remote.files.remove(moved.path)!;
@@ -760,10 +757,8 @@ void main() {
         final d = downloads();
         await d.open();
         expect(await d.ensureIndex(), isTrue);
-        final after = <String>[
-          for (final f in d.index!.language('hi')!.filesFor(english))
-            if (f.deck case final deck?) deck,
-        ].toSet().toList();
+        final files = d.index!.language('hi')!.filesFor(english);
+        final after = <String>{for (final f in files) ?f.deck}.toList();
         expect(
           after.indexOf(order.last),
           greaterThanOrEqualTo(DeckDownloads.decksPerWrite),
