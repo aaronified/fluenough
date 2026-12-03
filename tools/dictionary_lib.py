@@ -116,6 +116,8 @@ def check_config(cfg: object, where: object = "config") -> None:
         tbx = ex.get("tatoeba")
         if tbx is not None:
             need(isinstance(tbx.get("skip_pos", []), list), "examples.tatoeba.skip_pos must be a list")
+            need(isinstance(tbx.get("require_gloss_match", False), bool),
+                 "examples.tatoeba.require_gloss_match must be true or false")
     flt = cfg.get("filters")
     need(isinstance(flt, dict) and isinstance(flt.get("pos"), dict) and flt["pos"],
          "filters.pos must map kaikki's parts of speech to short codes")
@@ -196,6 +198,45 @@ def words(text: str, lower: bool = True) -> list[str]:
         out.append("".join(cur))
     return out
 
+
+GLOSS_STOP = set("""a an the of to in on at for and or with by from as is are be been being was were it its
+this that these those one who whom whose which what any some not no used use uses using
+into onto over under up down out off than then there their they them he she his her we you
+your i me my our can may might will would shall should do does did done has have had having
+such very more most also other another each either neither both about among between per via
+etc eg ie something someone somebody thing things way kind sort type""".split())
+PAREN = re.compile(r"\([^)]*\)")
+SUFFIXES = ("s", "es", "ed", "d", "ing", "er", "ers", "ly", "ies", "ied")
+
+
+def gloss_content_words(gloss: str, min_len: int = 2) -> set[str]:
+    """The meaning-bearing English words of a gloss: lower case, without the
+    parenthesised explanation and without stop words."""
+    return {w for w in words(PAREN.sub(" ", gloss)) if len(w) >= min_len and w not in GLOSS_STOP}
+
+
+def _variants(w: str) -> set[str]:
+    out = {w}
+    out.update(w + x for x in SUFFIXES)
+    if w.endswith("e"):
+        out.update({w[:-1] + "ing", w[:-1] + "er", w[:-1] + "ers"})
+    if w.endswith("y"):
+        out.update({w[:-1] + "ies", w[:-1] + "ied"})
+    out.update({w + w[-1] + "ing", w + w[-1] + "ed", w + w[-1] + "er"})
+    return out
+
+
+def gloss_matches(gloss_words: set[str], translation_words: set[str]) -> bool:
+    """Whether the English translation of a sentence says what a gloss of the
+    entry says: some content word of the gloss is a word of the translation, or
+    differs from it by a regular ending (talk, talking; house, houses). The
+    check ties a linked sentence to the sense of the entry it is shown with."""
+    for g in gloss_words:
+        v = _variants(g)
+        for t in translation_words:
+            if t == g or t in v or g in _variants(t):
+                return True
+    return False
 
 BLOCK_EN = Path(__file__).resolve().parent / "dictionary_block_en.yaml"
 EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")

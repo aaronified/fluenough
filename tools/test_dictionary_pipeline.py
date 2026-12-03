@@ -182,7 +182,7 @@ class ConvertTest(unittest.TestCase):
 
 class ExamplesTest(unittest.TestCase):
     def setUp(self):
-        self.cfg = dl.load_config("es")
+        self.cfg = nogloss(dl.load_config("es"))
         self.entries, _ = dc.convert(self.cfg, lean())
         self.before = copy.deepcopy(self.entries)
         self.stats = dx.link(self.cfg, self.entries, pairs())
@@ -194,7 +194,7 @@ class ExamplesTest(unittest.TestCase):
     def test_sentences_are_linked_by_headword_and_by_form(self):
         self.assertIn("¿Por qué no nos vamos a casa?", self.texts("casa#noun"))
         self.assertIn("Mi mamá se fijó que mis pies no estaban limpios.", self.texts("pie#noun"))
-        self.assertIn("Hablé por teléfono.", self.texts("hablar#verb"))
+        self.assertIn("Ella no habla solamente inglés, también habla francés.", self.texts("hablar#verb"))
 
     def test_a_headword_match_wins_over_a_form_match(self):
         # niña's table has the row `niño` (masculine); a sentence with niño is niño's.
@@ -232,6 +232,14 @@ class ExamplesTest(unittest.TestCase):
         self.assertLessEqual(self.stats["entries_with_any_example"], len(self.entries))
 
 
+def nogloss(cfg: dict) -> dict:
+    """The config with the gloss-and-translation check off, for tests of the
+    other linking rules, whose fake entries and sentences say nothing alike."""
+    c = copy.deepcopy(cfg)
+    c["examples"]["tatoeba"]["require_gloss_match"] = False
+    return c
+
+
 def fake(h, pos, forms=(), senses=None, **kw):
     """A converter-shaped entry for the linking tests."""
     e = {"id": f"{h}#{pos}", "h": h, "p": pos, "s": senses or [{"g": "x"}]}
@@ -247,7 +255,7 @@ def pair(i, text, tr="A sentence.", by="Ann"):
 
 class LinkingPrecisionTest(unittest.TestCase):
     def setUp(self):
-        self.cfg = dl.load_config("es")
+        self.cfg = nogloss(dl.load_config("es"))
 
     def linked(self, entries, sentences):
         dx.link(self.cfg, entries, sentences)
@@ -284,13 +292,29 @@ class LinkingPrecisionTest(unittest.TestCase):
         got = self.linked(entries, [pair(1, "Le gustan las peleas de gallos y la pelea de gallos.")])
         self.assertTrue(got["pelea de gallos#phrase"])
 
-    def test_a_capitalised_word_inside_a_sentence_is_a_name(self):
+    def test_a_capitalised_word_is_a_name_or_a_sentence_start_and_is_not_linked(self):
         entries = [fake("isa", "noun"), fake("lunes", "noun")]
         got = self.linked(entries, [pair(1, "Los musulmanes llaman Isa a Jesús."),
                                     pair(2, "Isa es una danza canaria muy antigua."),
-                                    pair(3, "Nos vemos el lunes por la tarde.")])
-        self.assertEqual(got["isa#noun"], ["Isa es una danza canaria muy antigua."])
-        self.assertEqual(got["lunes#noun"], ["Nos vemos el lunes por la tarde."])
+                                    pair(3, "Dicen que la isa es una danza antigua."),
+                                    pair(4, "Lunes es el primer día de la semana.")])
+        self.assertEqual(got["isa#noun"], ["Dicen que la isa es una danza antigua."])
+        self.assertEqual(got["lunes#noun"], [])
+
+    def test_a_capitalised_headword_still_links(self):
+        entries = [fake("Internet", "noun")]
+        got = self.linked(entries, [pair(1, "Mucha gente usa Internet cada día.")])
+        self.assertTrue(got["Internet#noun"])
+
+    def test_a_sentence_with_the_word_once_beats_one_with_it_twice(self):
+        cfg = nogloss(self.cfg)
+        cfg["examples"]["tatoeba"]["max_per_entry"] = 1
+        entries = [fake("casa", "noun")]
+        dx.link(cfg, entries, [pair(1, "Vi la casa y otra casa muy bonita."),
+                               pair(2, "Vi la casa y otra amiga muy bonita."),
+                               pair(3, "Mi amiga vive aquí con otra amiga."),
+                               pair(4, "Tu amiga vive allí con otra amiga.")])
+        self.assertEqual([x["id"] for x in entries[0]["ex"]], [2])
 
     def test_an_unaccented_word_is_a_headword_not_a_form_of_another(self):
         entries = [fake("máquina", "noun"), fake("maquinar", "verb", ["maquina"])]
@@ -315,6 +339,40 @@ class LinkingPrecisionTest(unittest.TestCase):
         entries = [fake("polla", "noun", ["pollas"], sx=True), fake("gallina", "noun", ["pollas"])]
         got = self.linked(entries, [pair(1, "Ellos compraron dos pollas hoy mismo.")])
         self.assertEqual(got, {"polla#noun": [], "gallina#noun": []})
+
+
+class GlossMatchTest(unittest.TestCase):
+    def setUp(self):
+        self.cfg = dl.load_config("es")
+
+    def link(self, entries, sentence, translation):
+        dx.link(self.cfg, entries, [pair(1, sentence, translation)])
+        return {e["id"]: [x["t"] for x in e.get("ex", [])] for e in entries}
+
+    def test_the_translation_must_say_what_the_entry_says(self):
+        joke = fake("vaya", "noun", senses=[{"g": "joke; taunt"}])
+        self.assertEqual(self.link([joke], "Espero que os vaya bien a todos.", "I hope you are all well."),
+                         {"vaya#noun": []})
+        joke = fake("vaya", "noun", senses=[{"g": "joke; taunt"}])
+        self.assertTrue(self.link([joke], "Fue una vaya muy buena de Tom.", "That was a good joke by Tom.")["vaya#noun"])
+
+    def test_a_regular_ending_is_allowed_and_a_synonym_is_not(self):
+        talk = fake("hablar", "verb", ["habla"], senses=[{"g": "to talk; to speak"}])
+        self.assertTrue(self.link([talk], "Mi madre siempre habla mucho.", "My mother is always talking a lot.")["hablar#verb"])
+        house = fake("casa", "noun", senses=[{"g": "house"}])
+        self.assertEqual(self.link([house], "Voy a casa ahora mismo.", "I am going home right now.")["casa#noun"], [])
+
+    def test_the_parenthesised_explanation_does_not_count(self):
+        foot = fake("pie", "noun", senses=[{"g": "foot (a part of the body)"}])
+        self.assertEqual(self.link([foot], "Mi pie está en la cama.", "My body is in bed.")["pie#noun"], [])
+
+    def test_the_matching_function(self):
+        self.assertTrue(dl.gloss_matches({"talk"}, {"talking"}))
+        self.assertTrue(dl.gloss_matches({"hope"}, {"hoping"}))
+        self.assertTrue(dl.gloss_matches({"stop"}, {"stopped"}))
+        self.assertFalse(dl.gloss_matches({"star"}, {"start"}))
+        self.assertFalse(dl.gloss_matches({"term"}, {"terminal"}))
+        self.assertEqual(dl.gloss_content_words("to talk (about things) and the house"), {"talk", "house"})
 
 
 class BlockerTest(unittest.TestCase):
@@ -346,7 +404,7 @@ class BlockerTest(unittest.TestCase):
 
     def test_a_blocked_sentence_is_never_linked_and_is_counted(self):
         entries = [fake("casa", "noun")]
-        stats = dx.link(self.cfg, entries, [pair(1, "Tom vive en una casa grande."),
+        stats = dx.link(nogloss(self.cfg), entries, [pair(1, "Tom vive en una casa grande."),
                                             pair(2, "Esa casa es un burdel.", "That house is a mess."),
                                             pair(3, "Una casa bonita y grande.", "Tatoeba has a house.")])
         self.assertEqual([x["t"] for x in entries[0]["ex"]], ["Tom vive en una casa grande."])

@@ -29,12 +29,7 @@ import dictionary_lib as dl  # noqa: E402
 POS_ORDER = ["noun", "verb", "adj", "adv", "pron", "det", "art", "prep", "postp", "conj",
              "intj", "num", "part", "contr", "phrase", "proverb"]
 # Words too common to find a meaning by.
-STOP = set("""a an the of to in on at for and or with by from as is are be been being was were it its
-this that these those one who whom whose which what any some not no used use uses using
-into onto over under up down out off than then there their they them he she his her we you
-your i me my our can may might will would shall should do does did done has have had having
-such very more most also other another each either neither both about among between per via
-etc eg ie something someone somebody thing things way kind sort type""".split())
+STOP = dl.GLOSS_STOP
 WORD = re.compile(r"[^\W\d_]+")
 PAREN = re.compile(r"\([^)]*\)")
 

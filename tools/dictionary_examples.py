@@ -28,8 +28,13 @@ a word is meant:
   * a word inside a longer run that matched (`a ciegas`) is not linked alone;
   * a lone word of a part of speech in `examples.tatoeba.skip_pos` is never
     linked by itself (the interjection `nombre`);
-  * a word written with a capital inside the sentence is a name, and is not
-    linked to a lower-case headword;
+  * a word written with a capital (inside the sentence, or its first word: a
+    name cannot be told from it) is not linked to a lower-case headword;
+  * the English translation must say what the entry says (`require_gloss_match`):
+    some content word of one of the entry's glosses is a word of the translation,
+    up to a regular ending (talk, talking). `vaya`, "a joke", is not linked to
+    "I hope you are all well"; a sentence is tied to the sense it is shown with;
+  * of several sentences, one where the word appears once is preferred;
   * a word with no accents at all is also looked up by the search key, as a
     headword only; an accented word is never folded into another word.
 A sentence says nothing about which sense it shows, so Tatoeba examples are an
@@ -129,13 +134,14 @@ class Linker:
             return None if (single and self.pos[i] in self.skip_pos) else [i]
         return None
 
-    def hits(self, ws: list[str], caps: list[bool] | None = None) -> dict[int, int]:
-        """Entry index to how it matched (0 exact, 1 by the folded key) for
+    def hits(self, ws: list[str], caps: list[bool] | None = None) -> dict[int, tuple[int, int]]:
+        """Entry index to (how it matched: 0 exact, 1 by the folded key, and in how many places) for
         the words and runs of words of the sentence, longest runs first: a word
         inside a run that matched is not looked up on its own. [caps] says which
         words are written with a capital inside the sentence: such a word is a
-        name, and is not linked to an entry whose headword is lower case."""
-        out: dict[int, int] = {}
+        name (or a sentence's first word, which cannot be told from one), and is
+        not linked to an entry whose headword is lower case."""
+        out: dict[int, tuple[int, int]] = {}
         covered: set[int] = set()
         n = len(ws)
         for size in range(min(self.max_ngram, n), 0, -1):
@@ -160,8 +166,10 @@ class Linker:
                 if not single:
                     covered.update(range(a, a + size))
                 for i in got:
-                    if i not in self.sensitive and (i not in out or how < out[i]):
-                        out[i] = how
+                    if i in self.sensitive:
+                        continue
+                    old = out.get(i)
+                    out[i] = (how if old is None else min(how, old[0]), 1 if old is None else old[1] + 1)
         return out
 
 
@@ -186,10 +194,21 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
         orig = dl.words(p["t"], lower=False)
         toks.append(ws)
         freq.update(ws)
-        caps_list.append([w[:1].isupper() and k > 0 for k, w in enumerate(orig)]
-                         if len(orig) == len(ws) else [False] * len(ws))
+        caps_list.append([w[:1].isupper() for w in orig] if len(orig) == len(ws) else [False] * len(ws))
     linker = Linker(cfg, entries)
     cap = ex["max_per_entry"]
+    need_gloss = bool(ex.get("require_gloss_match"))
+    gloss_cache: dict[int, set[str]] = {}
+    gloss_dropped = 0
+
+    def gloss_of(i: int) -> set[str]:
+        if i not in gloss_cache:
+            ws: set[str] = set()
+            for s in entries[i]["s"]:
+                ws |= dl.gloss_content_words(s["g"])
+            gloss_cache[i] = ws
+        return gloss_cache[i]
+
     best: dict[int, list[tuple]] = {}
     usable = linked = 0
     for p, ws, caps in zip(pairs, toks, caps_list):
@@ -199,10 +218,15 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
         rare = sum(1 for w in ws if freq[w] < RARE_BELOW)
         base = abs(len(ws) - ex["ideal_words"]) + 2 * rare
         found = linker.hits(ws, caps)
+        if found and need_gloss:
+            tw = set(words(p["tr"]))
+            kept = {i: v for i, v in found.items() if dl.gloss_matches(gloss_of(i), tw)}
+            gloss_dropped += len(found) - len(kept)
+            found = kept
         if found:
             linked += 1
-        for i, how in found.items():
-            score = base + 3 * how
+        for i, (how, count) in found.items():
+            score = base + 3 * how + 2 * (count - 1)
             lst = best.setdefault(i, [])
             if any(x[2]["t"] == p["t"] for x in lst):
                 continue
@@ -229,6 +253,7 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
             "pairs_blocked_by_reason": dict(blocked.most_common(25)),
             "pairs_in_length_range": usable,
             "pairs_linked_to_an_entry": linked,
+            "links_dropped_translation_does_not_say_the_gloss": gloss_dropped,
             "entries": len(entries),
             "entries_sensitive_without_tatoeba": sum(1 for e in entries if e.get("sx")),
             "entries_with_tatoeba_examples": n_with,

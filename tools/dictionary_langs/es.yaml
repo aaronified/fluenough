@@ -139,6 +139,9 @@ examples:
     # A single word of these parts of speech is never linked by itself: it
     # would match any homograph in running text (`nombre` the interjection).
     skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
 # The reading and IPA come only from the app's own engines, never from the
 # source. `ipa` is tools/transcribe.py's broad IPA for the language (its
 # `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
