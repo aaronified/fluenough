@@ -91,6 +91,14 @@ def check_config(cfg: object, where: object = "config") -> None:
     wk = srcs["wiktionary"]
     for key in ("dump", "url", "lang_code", "page_url", "licence_url"):
         need(isinstance(wk.get(key), str) and wk[key], f"sources.wiktionary.{key} is required")
+    tb = srcs.get("tatoeba")
+    if tb is not None:
+        for key in ("lang", "translation", "base_url", "licence_url", "page_url"):
+            need(isinstance(tb.get(key), str) and tb[key], f"sources.tatoeba.{key} is required")
+        exs = (cfg.get("examples") or {}).get("tatoeba")
+        need(isinstance(exs, dict), "sources.tatoeba needs an examples.tatoeba block")
+        for key in ("max_per_entry", "max_chars", "min_words", "ideal_words", "max_words", "max_ngram"):
+            need(isinstance(exs.get(key), int) and exs[key] > 0, f"examples.tatoeba.{key} must be a number")
     flt = cfg.get("filters")
     need(isinstance(flt, dict) and isinstance(flt.get("pos"), dict) and flt["pos"],
          "filters.pos must map kaikki's parts of speech to short codes")

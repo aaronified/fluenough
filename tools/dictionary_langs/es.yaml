@@ -36,6 +36,16 @@ sources:
     licence: "CC BY-SA 4.0"
     licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
     page_url: "https://en.wiktionary.org/wiki/{title}#Spanish"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "spa"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
 # What the converter keeps.
 filters:
   # Parts of speech kept, by kaikki's name, to the pack's short code.
@@ -71,6 +81,19 @@ filters:
   max_forms: 320
   max_related: 12
   etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
 # The reading and IPA come only from the app's own engines, never from the
 # source. `ipa` is tools/transcribe.py's broad IPA for the language (its
 # `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
