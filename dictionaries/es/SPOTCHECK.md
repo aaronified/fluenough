@@ -1,313 +1,307 @@
 # Spot check: Spanish dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 105564. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 105533. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. alguerés (adj)
-Source page: https://en.wiktionary.org/wiki/alguerés#Spanish
-IPA /alɡeˈɾes/ [alɣeˈɾes]
-1. Algherese (of, from or relating to the city of Alghero, province of Sassari, Sardinia, Italy)
-Forms (3): algueresa (feminine); alguereses (masculine plural); algueresas (feminine plural)
+## 1. algún día (adv)
+Source page: https://en.wiktionary.org/wiki/algún_día#Spanish
+IPA /alˈɡun ˈdia/ [alˈɣun ˈd̪ia]
+1. someday, one day (sometime; at some time in the future)
 
-## 2. altimétrico (adj)
-Source page: https://en.wiktionary.org/wiki/altimétrico#Spanish
-IPA /altiˈmetɾiko/ [alt̪iˈmet̪ɾiko]
-1. altimetric (pertaining to or involving altimetry)
-Forms (3): altimétrica (feminine); altimétricos (masculine plural); altimétricas (feminine plural)
+## 2. al tiro (adv)
+Source page: https://en.wiktionary.org/wiki/al_tiro#Spanish
+IPA /al ˈtiɾo/ [al ˈt̪iɾo]
+1. straight away (Chile)
 
-## 3. autodefienda (verb)
-Source page: https://en.wiktionary.org/wiki/autodefienda#Spanish
-IPA /awtodeˈfjenda/ [awt̪oðeˈfjen̪d̪a]
-1. only used in me autodefienda, first-person singular present subjunctive of autodefenderse: only used in se ... autodefienda, syntactic variant of autodefiéndase, third-person singular imperative of autodefenderse
+## 3. autodefiní (verb)
+Source page: https://en.wiktionary.org/wiki/autodefiní#Spanish
+IPA /awtodefiˈni/ [awt̪oðefiˈni]
+1. only used in me autodefiní, first-person singular preterite indicative of autodefinirse: only used in te ... autodefiní, syntactic variant of autodefinite, second-person singular voseo imperative of autodefinirse
 
-## 4. autodescripción (noun, f)
-Source page: https://en.wiktionary.org/wiki/autodescripción#Spanish
-IPA /awtodeskɾipˈθjon/ [awt̪oðeskɾipˈθjon]
-1. self-description
-Forms (1): autodescripciones (plural)
+## 4. autodestrucción (noun, f)
+Source page: https://en.wiktionary.org/wiki/autodestrucción#Spanish
+IPA /awtodestɾukˈθjon/ [awt̪oðest̪ɾukˈθjon]
+1. self-destruction
+Forms (1): autodestrucciones (plural)
 
-## 5. azulear (verb)
-Source page: https://en.wiktionary.org/wiki/azulear#Spanish
-IPA /aθuleˈaɾ/ [aθuleˈaɾ]
-1. to turn blue (intransitive)
-Forms (188): azuleo (first-person present singular); azuleé (first-person preterite singular); azuleado (participle past); azulear (infinitive); azuleando (gerund); azuleado (masculine participle past singular) ...
+## 5. azuleño (noun, m)
+Source page: https://en.wiktionary.org/wiki/azuleño#Spanish
+IPA /aθuˈleɲo/ [aθuˈleɲo]
+1. native or inhabitant of Azul (usually male)
+Forms (3): azuleños (plural); azuleña (feminine); azuleñas (feminine plural)
 
-## 6. barloventeño (adj)
-Source page: https://en.wiktionary.org/wiki/barloventeño#Spanish
-IPA /baɾlobenˈteɲo/ [baɾloβen̪ˈt̪eɲo]
-1. of, from or relating to Barlovento, Venezuela (region in Venezuela)
-Forms (3): barloventeña (feminine); barloventeños (masculine plural); barloventeñas (feminine plural)
+## 6. barnacla cariblanca (noun, f)
+Source page: https://en.wiktionary.org/wiki/barnacla_cariblanca#Spanish
+IPA /baɾˈnakla kaɾiˈblanka/ [baɾˈnakla kaɾiˈβlaŋka]
+1. the barnacle goose, a freshwater bird
+Forms (1): barnaclas cariblancas (plural)
 
-## 7. carpintero gigante (noun, m)
-Source page: https://en.wiktionary.org/wiki/carpintero_gigante#Spanish
-IPA /kaɾpinˈteɾo xiˈɡante/ [kaɾpin̪ˈt̪eɾo xiˈɣan̪t̪e]
-1. Magellanic woodpecker
-Forms (1): carpinteros gigantes (plural)
+## 7. carpo (noun, m)
+Source page: https://en.wiktionary.org/wiki/carpo#Spanish
+IPA /ˈkaɾpo/ [ˈkaɾpo]
+1. carpus
+2. wrist (anatomy, medicine, sciences)
+Forms (1): carpos (plural)
 
-## 8. chacota (noun, f)
-Source page: https://en.wiktionary.org/wiki/chacota#Spanish
-IPA /tʃaˈkota/ [tʃaˈkot̪a]
-1. joke (something said or done for amusement)
-Forms (1): chacotas (plural)
+## 8. chacuatete (noun, m)
+Source page: https://en.wiktionary.org/wiki/chacuatete#Spanish
+IPA /tʃakwaˈtete/ [tʃakwaˈt̪et̪e]
+1. grasshopper (El-Salvador)
+Forms (1): chacuatetes (plural)
 
-## 9. chuponeo (noun, m)
-Source page: https://en.wiktionary.org/wiki/chuponeo#Spanish
-IPA /tʃupoˈneo/ [tʃupoˈneo]
-1. eavesdropping (on a phone call) (Peru)
-Forms (1): chuponeos (plural)
+## 9. chura (noun, f)
+Source page: https://en.wiktionary.org/wiki/chura#Spanish
+IPA /ˈtʃuɾa/ [ˈtʃuɾa]
+1. viscera; guts (Paraguay)
+Forms (1): churas (plural)
 
-## 10. coelenteracina (noun, f)
-Source page: https://en.wiktionary.org/wiki/coelenteracina#Spanish
-IPA /koelenteɾaˈθina/ [koelen̪t̪eɾaˈθina]
-1. coelenterazine
-Forms (1): coelenteracinas (plural)
+## 10. coerción (noun, f)
+Source page: https://en.wiktionary.org/wiki/coerción#Spanish
+IPA /koeɾˈθjon/ [koeɾˈθjon]
+1. coercion
+Forms (1): coerciones (plural)
 
-## 11. correctamente (adv)
-Source page: https://en.wiktionary.org/wiki/correctamente#Spanish
-IPA /korektaˈmente/ [korekt̪aˈmen̪t̪e]
-1. correctly
+## 11. corrector ortográfico (noun, m)
+Source page: https://en.wiktionary.org/wiki/corrector_ortográfico#Spanish
+IPA /korekˈtoɾ oɾtoˈɡɾafiko/ [korekˈt̪oɾ oɾt̪oˈɣɾafiko]
+1. spell checker
+Forms (1): correctores ortográficos (plural)
 
-## 12. dignificante (adj, mf)
-Source page: https://en.wiktionary.org/wiki/dignificante#Spanish
-IPA /diɡnifiˈkante/ [d̪iɣnifiˈkan̪t̪e]
-1. dignifying
-Forms (1): dignificantes (feminine masculine plural)
+## 12. digüeñe (noun, m)
+Source page: https://en.wiktionary.org/wiki/digüeñe#Spanish
+IPA /diˈɡweɲe/ [d̪iˈɣweɲe]
+1. dihueñe
+Forms (1): digüeñes (plural)
 
-## 13. dormidina (noun, f)
-Source page: https://en.wiktionary.org/wiki/dormidina#Spanish
-IPA /doɾmiˈdina/ [d̪oɾmiˈðina]
-1. sleeping pill
-Forms (1): dormidinas (plural)
+## 13. dormir como un ceporro (verb)
+Source page: https://en.wiktionary.org/wiki/dormir_como_un_ceporro#Spanish
+IPA /doɾˈmiɾ ˈkomo un θeˈporo/ [d̪oɾˈmiɾ ˈkomo un θeˈporo]
+1. to sleep like a log
+Forms (3): duermo como un ceporro (first-person present singular); dormí como un ceporro (first-person preterite singular); dormido como un ceporro (participle past)
 
-## 14. encomendar (verb)
-Source page: https://en.wiktionary.org/wiki/encomendar#Spanish
-IPA /enkomenˈdaɾ/ [eŋkomen̪ˈd̪aɾ]
-1. to entrust
-   - Encomendó la organización del evento a su asistente. / She entrusted the organisation of the event to her assistant.
-Forms (188): encomiendo (first-person present singular); encomendé (first-person preterite singular); encomendado (participle past); encomendar (infinitive); encomendando (gerund); encomendado (masculine participle past singular) ...
+## 14. enconadamente (adv)
+Source page: https://en.wiktionary.org/wiki/enconadamente#Spanish
+IPA /enkonadaˈmente/ [eŋkonaðaˈmen̪t̪e]
+1. angrily
 
-## 15. excremental (adj, mf)
-Source page: https://en.wiktionary.org/wiki/excremental#Spanish
-IPA /ekskɾemenˈtal/ [ekskɾemen̪ˈt̪al]
-1. fecal, excremental
-Forms (1): excrementales (feminine masculine plural)
+## 15. excura (noun, m)
+Source page: https://en.wiktionary.org/wiki/excura#Spanish
+IPA /eksˈkuɾa/ [eksˈkuɾa]
+1. former priest
+Forms (1): excuras (plural)
 
-## 16. expelotero (noun, m)
-Source page: https://en.wiktionary.org/wiki/expelotero#Spanish
-IPA /ekspeloˈteɾo/ [ekspeloˈt̪eɾo]
-1. former baseball player
-Forms (3): expeloteros (plural); expelotera (feminine); expeloteras (feminine plural)
+## 16. experimentador (noun, m)
+Source page: https://en.wiktionary.org/wiki/experimentador#Spanish
+IPA /ekspeɾimentaˈdoɾ/ [ekspeɾimen̪t̪aˈðoɾ]
+1. experimenter
+Forms (3): experimentadores (plural); experimentadora (feminine); experimentadoras (feminine plural)
 
-## 17. facturar (verb)
-Source page: https://en.wiktionary.org/wiki/facturar#Spanish
-IPA /faktuˈɾaɾ/ [fakt̪uˈɾaɾ]
-1. to bill
-2. to check in (transitive)
-   - facturar en línea / on-line check in
-Forms (188): facturo (first-person present singular); facturé (first-person preterite singular); facturado (participle past); facturar (infinitive); facturando (gerund); facturado (masculine participle past singular) ...
+## 17. faenero (noun, m)
+Source page: https://en.wiktionary.org/wiki/faenero#Spanish
+IPA /faeˈneɾo/ [faeˈneɾo]
+1. fisherman
+2. labourer / laborer, farm worker
+Forms (3): faeneros (plural); faenera (feminine); faeneras (feminine plural)
 
-## 18. filatelia (noun, f)
-Source page: https://en.wiktionary.org/wiki/filatelia#Spanish
-IPA /filaˈtelja/ [filaˈt̪elja]
-1. philately (stamp collecting) (uncountable)
+## 18. filfa (noun, f)
+Source page: https://en.wiktionary.org/wiki/filfa#Spanish
+IPA /ˈfilfa/ [ˈfilfa]
+1. hoax (Spain, colloquial)
+Forms (1): filfas (plural)
 
-## 19. florentino (adj)
-Source page: https://en.wiktionary.org/wiki/florentino#Spanish
-IPA /floɾenˈtino/ [floɾen̪ˈt̪ino]
-1. Florentine (of, from or relating to the city of Florence, Tuscany, Italy)
-2. of, from or relating to Florencia, Caquetá
-Forms (3): florentina (feminine); florentinos (masculine plural); florentinas (feminine plural)
+## 19. floridano (adj)
+Source page: https://en.wiktionary.org/wiki/floridano#Spanish
+IPA /floɾiˈdano/ [floɾiˈðano]
+1. of, from or relating to the state of Florida, United States
+2. Floridian descended from the original Spanish settlers of Florida
+Forms (4): floridana (feminine); floridanos (masculine plural); floridanas (feminine plural); floridiano (alternative)
 
-## 20. intrahospitalario (adj)
-Source page: https://en.wiktionary.org/wiki/intrahospitalario#Spanish
-IPA /intɾaospitaˈlaɾjo/ [in̪t̪ɾaospit̪aˈlaɾjo]
-1. intrahospital
-Forms (3): intrahospitalaria (feminine); intrahospitalarios (masculine plural); intrahospitalarias (feminine plural)
+## 20. intransable (adj, mf)
+Source page: https://en.wiktionary.org/wiki/intransable#Spanish
+IPA /intɾanˈsable/ [in̪t̪ɾanˈsaβle]
+1. non-negotiable
+Forms (1): intransables (feminine masculine plural)
 
-## 21. limerencia (noun, f)
-Source page: https://en.wiktionary.org/wiki/limerencia#Spanish
-IPA /limeˈɾenθja/ [limeˈɾen̪θja]
-1. limerence
-Forms (1): limerencias (plural)
+## 21. límnico (adj)
+Source page: https://en.wiktionary.org/wiki/límnico#Spanish
+IPA /ˈlimniko/ [ˈlimniko]
+1. limnic
+Forms (3): límnica (feminine); límnicos (masculine plural); límnicas (feminine plural)
 
-## 22. llevarse el gato al agua (verb)
-Source page: https://en.wiktionary.org/wiki/llevarse_el_gato_al_agua#Spanish
-IPA /ʝeˈbaɾse el ˈɡato al ˈaɡwa/ [ʝeˈβaɾse el ˈɣat̪o al ˈaɣwa]
-1. to pull it off (succeed) (idiomatic)
-Forms (3): me llevo el gato al agua (first-person present singular); me llevé el gato al agua (first-person preterite singular); llevado el gato al agua (participle past)
+## 22. llorón (noun, m)
+Source page: https://en.wiktionary.org/wiki/llorón#Spanish
+IPA /ʝoˈɾon/ [ʝoˈɾon]
+1. crybaby, whiner
+Forms (3): llorones (plural); llorona (feminine); lloronas (feminine plural)
 
-## 23. maquetación (noun, f)
-Source page: https://en.wiktionary.org/wiki/maquetación#Spanish
-IPA /maketaˈθjon/ [maket̪aˈθjon]
-1. layout
-2. typesetting
-Forms (1): maquetaciones (plural)
+## 23. maquinación (noun, f)
+Source page: https://en.wiktionary.org/wiki/maquinación#Spanish
+IPA /makinaˈθjon/ [makinaˈθjon]
+1. plot, machination
+Forms (1): maquinaciones (plural)
 
-## 24. meeting (noun, m)
-Source page: https://en.wiktionary.org/wiki/meeting#Spanish
-IPA /meeˈtinɡ/ [meeˈt̪iŋɡ]
-1. meeting
-Forms (1): meetings (plural)
+## 24. megacomisión (noun, f)
+Source page: https://en.wiktionary.org/wiki/megacomisión#Spanish
+IPA /meɡakomiˈsjon/ [meɣakomiˈsjon]
+1. large commission
+Forms (1): megacomisiones (plural)
 
-## 25. metronómico (adj)
-Source page: https://en.wiktionary.org/wiki/metronómico#Spanish
-IPA /metɾoˈnomiko/ [met̪ɾoˈnomiko]
-1. metronomic
-Forms (3): metronómica (feminine); metronómicos (masculine plural); metronómicas (feminine plural)
+## 25. mexicanero (noun, m)
+Source page: https://en.wiktionary.org/wiki/mexicanero#Spanish
+IPA /meksikaˈneɾo/ [meksikaˈneɾo]
+1. a member of the Mexicaneros
+2. Mexicanero (language) (uncountable)
+Forms (3): mexicaneros (plural); mexicanera (feminine); mexicaneras (feminine plural)
 
-## 26. mitzvá (noun, f)
-Source page: https://en.wiktionary.org/wiki/mitzvá#Spanish
-IPA /mitθˈba/ [mit̪θˈβa]
-1. mitzvah
-Forms (1): mitzvot (plural)
+## 26. mixteco (noun, m)
+Source page: https://en.wiktionary.org/wiki/mixteco#Spanish
+IPA /miksˈteko/ [miksˈt̪eko]
+1. Mixtec
+Forms (3): mixtecos (plural); mixteca (feminine); mixtecas (feminine plural)
 
-## 27. mojeño (adj)
-Source page: https://en.wiktionary.org/wiki/mojeño#Spanish
-IPA /moˈxeɲo/ [moˈxeɲo]
-1. Mojeño
-Forms (3): mojeña (feminine); mojeños (masculine plural); mojeñas (feminine plural)
+## 27. molcajete (noun, m)
+Source page: https://en.wiktionary.org/wiki/molcajete#Spanish
+IPA /molkaˈxete/ [molkaˈxet̪e]
+1. a small mortar, typically carved from vesicular basalt and used in traditional Mexican cuisine
+Forms (1): molcajetes (plural)
 
-## 28. mujerona (noun, f)
-Source page: https://en.wiktionary.org/wiki/mujerona#Spanish
-IPA /muxeˈɾona/ [muxeˈɾona]
-1. BBW, large woman (slang)
-Forms (1): mujeronas (plural)
+## 28. muléolo (noun, f)
+Source page: https://en.wiktionary.org/wiki/muléolo#Spanish
+IPA /muˈleolo/ [muˈleolo]
+1. synonym of múleo (historical)
+Forms (1): muléolos (plural)
 
-## 29. neohumanismo (noun, m)
-Source page: https://en.wiktionary.org/wiki/neohumanismo#Spanish
-IPA /neowmaˈnismo/ [neowmaˈnizmo]
-1. neohumanism
-Forms (1): neohumanismos (plural)
+## 29. neolítico (adj)
+Source page: https://en.wiktionary.org/wiki/neolítico#Spanish
+IPA /neoˈlitiko/ [neoˈlit̪iko]
+1. Neolithic
+Forms (3): neolítica (feminine); neolíticos (masculine plural); neolíticas (feminine plural)
 
-## 30. objetivador (adj)
-Source page: https://en.wiktionary.org/wiki/objetivador#Spanish
-IPA /obxetibaˈdoɾ/ [oβxet̪iβaˈðoɾ]
-1. objectifying
-Forms (3): objetivadora (feminine); objetivadores (masculine plural); objetivadoras (feminine plural)
+## 30. oblicuidad de la eclíptica (noun, f)
+Source page: https://en.wiktionary.org/wiki/oblicuidad_de_la_eclíptica#Spanish
+IPA /oblikwiˈdad de la eˈkliptika/ [oβlikwiˈðað d̪e la eˈklipt̪ika]
+1. axial tilt
+Forms (1): oblicuidades de la eclíptica (plural)
 
-## 31. panihue (noun, m)
-Source page: https://en.wiktionary.org/wiki/panihue#Spanish
-IPA /ˈpanjwe/ [ˈpanjwe]
-1. eczema (Chile, uncountable)
-Forms (1): pagnihue (alternative)
+## 31. panóptico (adj)
+Source page: https://en.wiktionary.org/wiki/panóptico#Spanish
+IPA /paˈnoptiko/ [paˈnopt̪iko]
+1. panoptic
+Forms (3): panóptica (feminine); panópticos (masculine plural); panópticas (feminine plural)
 
-## 32. patrimonialista (noun, mf)
-Source page: https://en.wiktionary.org/wiki/patrimonialista#Spanish
-IPA /patɾimonjaˈlista/ [pat̪ɾimonjaˈlist̪a]
-1. patrimonialist (by-personal-gender)
-Forms (1): patrimonialistas (plural)
+## 32. patrocinador (noun, m)
+Source page: https://en.wiktionary.org/wiki/patrocinador#Spanish
+IPA /patɾoθinaˈdoɾ/ [pat̪ɾoθinaˈðoɾ]
+1. sponsor (person or organisation that pays part of the cost of an event or service)
+Forms (3): patrocinadores (plural); patrocinadora (feminine); patrocinadoras (feminine plural)
 
-## 33. pianissimo (noun, m)
-Source page: https://en.wiktionary.org/wiki/pianissimo#Spanish
-IPA /pjanisˈsimo/ [pjanisˈsimo]
-1. pianissimo (entertainment, lifestyle, music)
-Forms (2): pianissimos (plural); pianísimo (alternative)
+## 33. pibá (noun, m)
+Source page: https://en.wiktionary.org/wiki/pibá#Spanish
+IPA /piˈba/ [piˈβa]
+1. a peach palm (Bactris gasipaes) and its edible fruit (Panama)
+Forms (1): pibás (plural)
 
-## 34. pistilodio (noun, m)
-Source page: https://en.wiktionary.org/wiki/pistilodio#Spanish
-IPA /pistiˈlodjo/ [pist̪iˈloðjo]
-1. pistillody
-Forms (1): pistilodios (plural)
+## 34. pitador (adj)
+Source page: https://en.wiktionary.org/wiki/pitador#Spanish
+IPA /pitaˈdoɾ/ [pit̪aˈðoɾ]
+1. puffing
+Forms (3): pitadora (feminine); pitadores (masculine plural); pitadoras (feminine plural)
 
-## 35. plusvalor (noun, m)
-Source page: https://en.wiktionary.org/wiki/plusvalor#Spanish
-IPA /plusbaˈloɾ/ [pluzβaˈloɾ]
-1. synonym of plusvalía (“surplus value”) (Marxism)
-Forms (1): plusvalores (plural)
+## 35. pm (adv)
+Source page: https://en.wiktionary.org/wiki/pm#Spanish
+IPA /pm/ [pm]
+1. p.m. (after noon)
 
-## 36. procreador (noun, m)
-Source page: https://en.wiktionary.org/wiki/procreador#Spanish
-IPA /pɾokɾeaˈdoɾ/ [pɾokɾeaˈðoɾ]
-1. procreator
-Forms (3): procreadores (plural); procreadora (feminine); procreadoras (feminine plural)
+## 36. prodigio (noun, m)
+Source page: https://en.wiktionary.org/wiki/prodigio#Spanish
+IPA /pɾoˈdixjo/ [pɾoˈðixjo]
+1. prodigy (an especially gifted or talented person)
+2. miracle
+Forms (1): prodigios (plural)
 
-## 37. reguero (noun, m)
-Source page: https://en.wiktionary.org/wiki/reguero#Spanish
-IPA /reˈɡeɾo/ [reˈɣeɾo]
-1. trickle
-2. trail, wake, string, series
-3. mess, clutter (group of things in a disorganised state) (Bolivia, Canary-Islands, Caribbean, Central-America, Colombia, Ecuador, Mexico, Rioplatense, Venezuela, colloquial)
-4. disorder (Dominican-Republic, Mexico, colloquial)
-5. irrigation ditch
-Forms (1): regueros (plural)
+## 37. rehabilitador (noun, m)
+Source page: https://en.wiktionary.org/wiki/rehabilitador#Spanish
+IPA /reabilitaˈdoɾ/ [reaβilit̪aˈðoɾ]
+1. rehabilitator
+Forms (1): rehabilitadores (plural)
 
-## 38. representación política (noun, f)
-Source page: https://en.wiktionary.org/wiki/representación_política#Spanish
-IPA /repɾesentaˈθjon poˈlitika/ [repɾesen̪t̪aˈθjon poˈlit̪ika]
-1. political representation
-Forms (1): representaciones políticas (plural)
+## 38. reprocesamiento (noun, m)
+Source page: https://en.wiktionary.org/wiki/reprocesamiento#Spanish
+IPA /repɾoθesaˈmjento/ [repɾoθesaˈmjen̪t̪o]
+1. reprocessing
+Forms (1): reprocesamientos (plural)
 
-## 39. retitular (verb)
-Source page: https://en.wiktionary.org/wiki/retitular#Spanish
-IPA /retituˈlaɾ/ [ret̪it̪uˈlaɾ]
-1. to retitle, rename
-Forms (188): retitulo (first-person present singular); retitulé (first-person preterite singular); retitulado (participle past); retitular (infinitive); retitulando (gerund); retitulado (masculine participle past singular) ...
+## 39. retozar (verb)
+Source page: https://en.wiktionary.org/wiki/retozar#Spanish
+IPA /retoˈθaɾ/ [ret̪oˈθaɾ]
+1. to frolic, to cavort
+2. to become aroused
+3. to toss and turn (in bed)
+   - retozar en la cama / toss and turn in bed
+Forms (188): retozo (first-person present singular); retocé (first-person preterite singular); retozado (participle past); retozar (infinitive); retozando (gerund); retozado (masculine participle past singular) ...
 
-## 40. retrotransposón (noun, m)
-Source page: https://en.wiktionary.org/wiki/retrotransposón#Spanish
-IPA /retɾotɾanspoˈson/ [ret̪ɾot̪ɾanspoˈson]
-1. retrotransposon
-Forms (1): retrotransposones (plural)
+## 40. reumatismo (noun, m)
+Source page: https://en.wiktionary.org/wiki/reumatismo#Spanish
+IPA /rewmaˈtismo/ [rewmaˈt̪izmo]
+1. rheumatism (medicine, pathology, sciences)
+Forms (1): reumatismos (plural)
 
-## 41. saraguro (adj)
-Source page: https://en.wiktionary.org/wiki/saraguro#Spanish
-IPA /saɾaˈɡuɾo/ [saɾaˈɣuɾo]
-1. of the Saraguro group of people (relational)
-2. of, from or relating to Saraguro (canton of Ecuador)
-Forms (3): saragura (feminine); saraguros (masculine plural); saraguras (feminine plural)
+## 41. sarcómero (noun, m)
+Source page: https://en.wiktionary.org/wiki/sarcómero#Spanish
+IPA /saɾˈkomeɾo/ [saɾˈkomeɾo]
+1. sarcomere
+Forms (1): sarcómeros (plural)
 
-## 42. sasánida (noun, mf)
-Source page: https://en.wiktionary.org/wiki/sasánida#Spanish
-IPA /saˈsanida/ [saˈsaniða]
-1. Sasanian, Sasanid (by-personal-gender, historical)
-Forms (1): sasánidas (plural)
+## 42. satinar (verb)
+Source page: https://en.wiktionary.org/wiki/satinar#Spanish
+IPA /satiˈnaɾ/ [sat̪iˈnaɾ]
+1. to make glossy (transitive)
+Forms (81): satino (first-person present singular); satiné (first-person preterite singular); satinado (participle past); satinar (infinitive); satinando (gerund); satinado (masculine participle past singular) ...
 
-## 43. seducción (noun, f)
-Source page: https://en.wiktionary.org/wiki/seducción#Spanish
-IPA /sedukˈθjon/ [seðukˈθjon]
-1. seduction
-Forms (1): seducciones (plural)
+## 43. segobricense (adj, mf)
+Source page: https://en.wiktionary.org/wiki/segobricense#Spanish
+IPA /seɡobɾiˈθense/ [seɣoβɾiˈθense]
+1. of, from or relating to Segorbe
+Forms (1): segobricenses (feminine masculine plural)
 
-## 44. tarjetahabiente (noun, mf)
-Source page: https://en.wiktionary.org/wiki/tarjetahabiente#Spanish
-IPA /taɾxetaaˈbjente/ [t̪aɾxet̪aaˈβjen̪t̪e]
-1. cardholder (by-personal-gender)
-Forms (1): tarjetahabientes (plural)
+## 44. tarrasense (adj, mf)
+Source page: https://en.wiktionary.org/wiki/tarrasense#Spanish
+IPA /taraˈsense/ [t̪araˈsense]
+1. of, from or relating to Terrassa
+Forms (1): tarrasenses (feminine masculine plural)
 
-## 45. telomérico (adj)
-Source page: https://en.wiktionary.org/wiki/telomérico#Spanish
-IPA /teloˈmeɾiko/ [t̪eloˈmeɾiko]
-1. telomeric
-Forms (3): telomérica (feminine); teloméricos (masculine plural); teloméricas (feminine plural)
+## 45. tematizar (verb)
+Source page: https://en.wiktionary.org/wiki/tematizar#Spanish
+IPA /tematiˈθaɾ/ [t̪emat̪iˈθaɾ]
+1. to bring up (convert into the topic of a discussion) (transitive)
+2. synonym of topicalizar (transitive, human-sciences, linguistics, sciences)
+Forms (188): tematizo (first-person present singular); tematicé (first-person preterite singular); tematizado (participle past); tematizar (infinitive); tematizando (gerund); tematizado (masculine participle past singular) ...
 
-## 46. transhumanismo (noun, m)
-Source page: https://en.wiktionary.org/wiki/transhumanismo#Spanish
-IPA /tɾansumaˈnismo/ [t̪ɾansumaˈnizmo]
-1. transhumanism
-Forms (1): transhumanismos (plural)
+## 46. translatino (adj)
+Source page: https://en.wiktionary.org/wiki/translatino#Spanish
+IPA /tɾanslaˈtino/ [t̪ɾanzlaˈt̪ino]
+1. trans-Latino
+Forms (3): translatina (feminine); translatinos (masculine plural); translatinas (feminine plural)
 
-## 47. violinista (noun, mf)
-Source page: https://en.wiktionary.org/wiki/violinista#Spanish
-IPA /bjoliˈnista/ [bjoliˈnist̪a]
-1. violinist (by-personal-gender)
-2. third wheel (An unwanted third party accompanying two people on a date) (by-personal-gender)
-Forms (1): violinistas (plural)
+## 47. virgen (noun, mf)
+Source page: https://en.wiktionary.org/wiki/virgen#Spanish
+IPA /ˈbiɾxen/ [ˈbiɾxen]
+1. virgin (by-personal-gender)
+2. Our Lady, Virgin (Christianity)
+Forms (2): vírgenes (plural); virgencito (diminutive)
 
-## 48. vívido (adj)
-Source page: https://en.wiktionary.org/wiki/vívido#Spanish
-IPA /ˈbibido/ [ˈbiβiðo]
-1. vivid (clear, detailed or powerful)
-2. vivid (bright, intense or colourful)
-3. vivid (full of life)
-Forms (3): vívida (feminine); vívidos (masculine plural); vívidas (feminine plural)
+## 48. vizcondado (noun, m)
+Source page: https://en.wiktionary.org/wiki/vizcondado#Spanish
+IPA /biθkonˈdado/ [biθkon̪ˈd̪aðo]
+1. viscounty
+Forms (1): vizcondados (plural)
 
-## 49. widget (noun, m)
-Source page: https://en.wiktionary.org/wiki/widget#Spanish
-IPA /widˈxet/ [wiðˈxet̪]
-1. widget (computing, engineering, mathematics, natural-sciences, physical-sciences, sciences)
-Forms (1): widgets (plural)
+## 49. wok (noun, m)
+Source page: https://en.wiktionary.org/wiki/wok#Spanish
+IPA /wok/ [wok]
+1. wok
+Forms (1): woks (plural)
 
-## 50. yeli (noun, f)
-Source page: https://en.wiktionary.org/wiki/yeli#Spanish
-IPA /ˈʝeli/ [ˈʝeli]
-1. jelly (US)
-Forms (1): yelis (plural)
+## 50. yes (intj)
+Source page: https://en.wiktionary.org/wiki/yes#Spanish
+IPA /ʝes/ [ʝes]
+1. yes (colloquial)
