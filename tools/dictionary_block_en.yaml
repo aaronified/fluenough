@@ -4,8 +4,8 @@
 # language's own words are `examples.block_words` in its config. Whole words
 # after lower-casing and removing accents; `patterns` are regular expressions
 # searched in each such word. Sexual and explicit terms, slurs, obscenities, and
-# explicit violence against persons (rape, suicide); ordinary words such as
-# "kill" are left alone. Tool data only: the app does not read it.
+# explicit violence against persons (rape, suicide, self-harm and cruelty
+# phrases under `phrases`); ordinary words such as "kill" are left alone. Tool data only: the app does not read it.
 words:
   - "fuck"
   - "fucks"
@@ -87,3 +87,12 @@ patterns:
   - "^pedophil"
   - "^paedophil"
   - "^pornogr"
+# Regular expressions searched in the whole translation (lower case, single spaces):
+# self-harm, hanging and strangling.
+phrases:
+  - "\\b(hang|hangs|hanged|hanging|hung) (yourself|himself|herself|themselves|myself|ourselves)\\b"
+  - "\\bhanged\\b"
+  - "\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\b"
+  - "\\b(took|take|takes|taking|take) (his|her|their|my|your|our) own li(fe|ves)\\b"
+  - "\\bstrangl"
+  - "\\bchok(e|ed|es|ing) (to death|the life)"

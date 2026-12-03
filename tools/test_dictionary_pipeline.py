@@ -396,6 +396,26 @@ class BlockerTest(unittest.TestCase):
         self.assertIsNone(self.b.reason("I will kill time.", "tr"))
         self.assertIsNone(self.b.reason("Take the sexton's key.", "tr"))
 
+    def test_self_harm_and_cruelty_are_blocked_in_both_languages(self):
+        for text in ("Tom se ahorcó en su celda.", "El Hombre de Jengibre se colgó de un árbol.",
+                     "Estaba a punto de quitarse la vida.", "Ahorcó a un gato.",
+                     "Quiere matarse.", "Se mató anoche."):
+            self.assertIsNotNone(self.b.reason(text, "t"), text)
+        for text in ("Tom hanged himself in his cell.", "He was about to kill himself.",
+                     "Go kill yourself.", "She took her own life.", "He strangled a cat.",
+                     "The Gingerbread Man hanged himself."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+        for text in ("Cuelga la ropa en el armario.", "Voy a matar el tiempo."):
+            self.assertIsNone(self.b.reason(text, "t"), text)
+        for text in ("They hung the picture on the wall.", "He killed the engine.", "Don't choke on the bone."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+    def test_the_link_domains_come_from_the_config(self):
+        self.assertIsNone(dl.Blocker({**self.cfg, "examples": {**self.cfg["examples"], "link_tlds": []}})
+                          .reason("Visita ejemplo.mx hoy.", "t"))
+        self.assertIsNotNone(self.b.reason("Visita ejemplo.mx hoy.", "t"))
+        self.assertIsNotNone(self.b.reason("Visit example.com today.", "tr"))
+
     def test_addresses_links_and_numbers_are_blocked(self):
         for text in ("Escribe a tom@example.com ahora.", "Visita www.ejemplo.org hoy.",
                      "Mira https://x.y/z ahora.", "Llama al 1234-1234 ya.", "Cuesta 12345 euros."):

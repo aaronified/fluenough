@@ -103,14 +103,14 @@ def check_config(cfg: object, where: object = "config") -> None:
     ex = cfg.get("examples")
     if ex is not None:
         need(isinstance(ex, dict), "examples must be a mapping")
-        for key in ("block_words", "block_patterns", "sensitive_tags"):
+        for key in ("block_words", "block_patterns", "block_phrases", "link_tlds", "sensitive_tags"):
             need(isinstance(ex.get(key, []), list) and all(isinstance(x, str) for x in ex.get(key, [])),
                  f"examples.{key} must be a list of text")
-        for pat in ex.get("block_patterns", []):
+        for pat in [*ex.get("block_patterns", []), *ex.get("block_phrases", [])]:
             try:
                 re.compile(pat)
             except re.error as e:
-                raise ConfigError(f"{where}: examples.block_patterns {pat!r}: {e}") from e
+                raise ConfigError(f"{where}: examples block pattern {pat!r}: {e}") from e
         need(isinstance(ex.get("max_digits", 4), int), "examples.max_digits must be a number")
         need(isinstance(ex.get("sensitive_share", 0.5), (int, float)), "examples.sensitive_share must be a number")
         tbx = ex.get("tatoeba")
@@ -240,8 +240,14 @@ def gloss_matches(gloss_words: set[str], translation_words: set[str]) -> bool:
 
 BLOCK_EN = Path(__file__).resolve().parent / "dictionary_block_en.yaml"
 EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")
-LINK = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|org|net|edu|gov|info|io|co|es|mx|ar|cl|bd|in)\b",
-                  re.IGNORECASE)
+GENERIC_TLDS = ("com", "org", "net", "edu", "gov", "info", "io", "co")
+
+
+def link_regex(extra_tlds=()) -> re.Pattern:
+    """A link: a scheme or www form, or a bare domain under a generic top-level
+    domain or one the language config adds (`examples.link_tlds`)."""
+    tlds = "|".join(re.escape(t) for t in (*GENERIC_TLDS, *extra_tlds))
+    return re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:" + tlds + r")\b", re.IGNORECASE)
 
 
 class Blocker:
@@ -263,18 +269,28 @@ class Blocker:
                       "tr": {fold(w, self.en_cfg) for w in en["words"]}}
         self.patterns = {"t": [re.compile(p) for p in ex.get("block_patterns", [])],
                          "tr": [re.compile(p) for p in en["patterns"]]}
+        # Phrases: regular expressions searched in the whole text, folded and
+        # with single spaces, for what a word list cannot say (a self-harm
+        # phrase whose words are all ordinary: "quitarse la vida").
+        self.phrases = {"t": [re.compile(p) for p in ex.get("block_phrases", [])],
+                        "tr": [re.compile(p) for p in en.get("phrases", [])]}
+        self.link = link_regex(ex.get("link_tlds", []))
         self.max_digits = ex.get("max_digits", 4)
 
     def reason(self, text: str, side: str = "t") -> str | None:
-        if EMAIL.search(text) or LINK.search(text):
+        if EMAIL.search(text) or self.link.search(text):
             return "an e-mail address or a link"
         if sum(1 for c in text if c.isdigit()) > self.max_digits:
             return "too many digits"
         fcfg = self.cfg if side == "t" else self.en_cfg
-        for w in words(text):
-            fw = fold(w, fcfg)
+        folded = [fold(w, fcfg) for w in words(text)]
+        for fw in folded:
             if fw in self.words[side] or any(p.search(fw) for p in self.patterns[side]):
                 return f"the word {fw!r}"
+        joined = " ".join(folded)
+        for p in self.phrases[side]:
+            if p.search(joined):
+                return f"the phrase {p.pattern!r}"
         return None
 
 

@@ -119,7 +119,16 @@ examples:
        "tatoeba"]
   block_patterns:
       ["^suicid", "^pedofil", "^pederast", "^masturb", "^eyacul", "^pornogr", "^prostitu",
-       "^incest", "^ching", "^tatoeba"]
+       "^incest", "^ching", "^tatoeba", "^ahorc", "^estrangul", "^asfixi"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary.
+  block_phrases:
+      ["\\bquit\\w* (la|su|mi|tu) vida\\b", "\\bmat(arse|arme|arte|arnos|andose|andome|andote)\\b",
+       "\\b(me|te|se|nos) (mato|matas|mata|matamos|matan|mate|mates|maten|mataron|mataste)\\b",
+       "\\b(me|te|se) (colgo|colgaste|colgaron|colgue)\\b", "\\bcolgarse\\b",
+       "\\bsuicid", "\\bacabar con (su|mi|tu) vida\\b", "\\bpon\\w* fin a (su|mi|tu) vida\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["es", "mx", "ar", "cl"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
   # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
   # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
