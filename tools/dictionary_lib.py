@@ -133,6 +133,36 @@ def fold(text: str, cfg: dict) -> str:
     return unicodedata.normalize("NFC", s)
 
 
+def ukey(text: str) -> bytes:
+    """The sort key of an index key: its UTF-16 code units, big-endian. This is
+    the order of Dart's `String.compareTo` and JavaScript's `<`, so a reader in
+    either reproduces the shards' order (Python's own `str` order is by code
+    point and differs only above U+FFFF)."""
+    return text.encode("utf-16-be", "surrogatepass")
+
+
+def tag_words(tags: object) -> set[str]:
+    """[tags] as lower-case words: each tag, with spaces and commas turned into
+    hyphens, and the hyphen-separated words of it."""
+    out: set[str] = set()
+    for t in tags if isinstance(tags, list) else []:
+        if not isinstance(t, str):
+            continue
+        for part in t.split(","):
+            norm = "-".join(part.lower().split())
+            if norm:
+                out.add(norm)
+                out.update(w for w in norm.split("-") if w)
+    return out
+
+
+def dropped_tags(tags: object, drop: object) -> list[str]:
+    """The members of [drop] that [tags] hold, as a tag or as one of its words
+    (`ethnic-slur` is dropped by `slur`). Used by the converter to drop a sense
+    and by the validator to prove none is left."""
+    return sorted(set(drop) & tag_words(tags))
+
+
 def script_ok(word: str, cfg: dict) -> bool:
     """Every letter of [word] is in one of the config's scripts. Marks, digits,
     spaces and punctuation are free; a word with no letter is not a headword."""

@@ -42,8 +42,8 @@ class Pack:
             raise PackError(f"format {self.manifest.get('format')!r} is not {dl.FORMAT_VERSION}")
         self._cfg = {"search": self.manifest["search"]}
         self._entry_starts = [s["n"] for s in self.manifest["entries"]]
-        self._idx_first = [s["first"] for s in self.manifest["index"]]
-        self._gl_first = [s["first"] for s in self.manifest["gloss"]]
+        self._idx_first = [dl.ukey(s["first"]) for s in self.manifest["index"]]
+        self._gl_first = [dl.ukey(s["first"]) for s in self.manifest["gloss"]]
         self._cache: dict[str, list] = {}
         self.shards_read = 0
 
@@ -79,11 +79,11 @@ class Pack:
 
     def _rows(self, shards: list[dict], firsts: list[str], key: str, prefix: bool):
         """Index rows whose key equals [key], or starts with it."""
-        i = max(0, bisect.bisect_right(firsts, key) - 1)
+        i = max(0, bisect.bisect_right(firsts, dl.ukey(key)) - 1)
         while i < len(shards):
             for line in self._lines(shards[i]["f"]):
                 row = line.split("\t")
-                if row[0] < key:
+                if dl.ukey(row[0]) < dl.ukey(key):
                     continue
                 if row[0] == key or (prefix and row[0].startswith(key)):
                     yield row

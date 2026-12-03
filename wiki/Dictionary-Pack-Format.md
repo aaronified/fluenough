@@ -10,7 +10,7 @@ A pack is the dictionary of one language: a folder `dictionaries/<lang>/` on the
 |---|---|---|
 | `manifest.json` | Small (under 100 KB for Spanish): everything a reader needs except the data | Once, on open |
 | `e0000.jsonl.gz`, `e0001...` | **Entry shards**: 1,000 entries each (config `pack.shard_entries`), one JSON object per line, in collation order | An entry opens: only its shard |
-| `i0000.tsv.gz`, ... | **Index shards**: sorted search keys with the entries they find (headwords and forms) | A search: one shard per key |
+| `i0000.tsv.gz`, ... | **Index shards**: sorted (UTF-16 code unit order) search keys with the entries they find (headwords and forms) | A search: one shard per key |
 | `g0000.tsv.gz`, ... | **Gloss index shards**: sorted English words with the entries whose glosses hold them | An English search |
 | `NOTICE.md`, `LICENSE.txt` | Licence and credits | The Sources screen |
 
@@ -50,7 +50,7 @@ One JSON object per line. Short keys; a field that is empty is absent.
 
 ## Search keys
 
-The **key** of a text is: Unicode NFKD, the combining marks removed (only if `manifest.search.strip_marks`), lower-cased (only if `manifest.search.lowercase`), NFC. Spanish strips marks (so `nino` finds `niño`); a language whose marks are letters (the Indic scripts) sets `strip_marks` false. A reader folds the learner's text the same way, and the keys are compared by **code point** (the order the shards are sorted in, `str` ordering in Python, `String.compareTo` in Dart). The app may rank an exact accented match above its folded siblings: the entry has the true headword.
+The **key** of a text is: Unicode NFKD, the combining marks removed (only if `manifest.search.strip_marks`), lower-cased (only if `manifest.search.lowercase`), NFC. Spanish strips marks (so `nino` finds `niño`); a language whose marks are letters (the Indic scripts) sets `strip_marks` false. A reader folds the learner's text the same way, and the keys are compared by **UTF-16 code unit** (big-endian code units, the order of Dart's `String.compareTo` and JavaScript's `<`; Python's own `str` order is by code point and differs only above U+FFFF, so the tools sort with `dictionary_lib.ukey`). The shards are sorted in that order and `first` is compared in it. The app may rank an exact accented match above its folded siblings: the entry has the true headword.
 
 **Index shard lines:** `key<TAB>h<TAB>f`, each of `h` and `f` a comma-separated list of entry numbers (possibly empty): `h` the entries whose headword (or `hf`, or `rd`) has this key, `f` the entries whose forms table has a row with this key (the key of the headword itself is not repeated in `f`). A form that is also a headword (`casa`, a noun, and `casa`, a form of `casar`) has both lists. `manifest.index[k]` has the shard's `first` key and key count; the shard for a key is the last one whose `first` is not above it; a prefix search continues into following shards while keys start with the prefix.
 
