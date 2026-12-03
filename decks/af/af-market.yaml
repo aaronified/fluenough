@@ -1,0 +1,96 @@
+schema: 1
+id: "af-market"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2420"
+    target: "mark"
+    ipa: "mark"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "markte" }]
+    examples:
+      - { target: "Ek is by die mark.", ipa: "ɛk əs bəi di mark", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "wees" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "mark", base: "mark" }] }
+      - { target: "Die mark is groot.", ipa: "di mark əs xruət", bases: [{ word: "Die", base: "die" }, { word: "mark", base: "mark" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2421"
+    target: "geld"
+    ipa: "xɛlt"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek het geld.", ipa: "ɛk ɦɛt xɛlt", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "geld", base: "geld" }] }
+      - { target: "Ek het nie geld nie.", ipa: "ɛk ɦɛt ni xɛlt ni", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "nie", base: "nie" }, { word: "geld", base: "geld" }] }
+  - id: "af-2422"
+    target: "klant"
+    ipa: "klant"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klante" }]
+    examples:
+      - { target: "Ek is 'n klant.", ipa: "ɛk əs ə klant", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "klant", base: "klant" }] }
+      - { target: "Die klant koop brood.", ipa: "di klant kuəp bruət", bases: [{ word: "Die", base: "die" }, { word: "klant", base: "klant" }, { word: "koop", base: "koop" }, { word: "brood", base: "brood" }] }
+  - id: "af-2423"
+    target: "prys"
+    ipa: "prəis"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pryse" }]
+    examples:
+      - { target: "Wat is die prys?", ipa: "vat əs di prəis", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "prys", base: "prys" }] }
+      - { target: "Die prys is goed.", ipa: "di prəis əs xut", bases: [{ word: "Die", base: "die" }, { word: "prys", base: "prys" }, { word: "is", base: "wees" }, { word: "goed", base: "goed" }] }
+  - id: "af-2424"
+    target: "duur"
+    ipa: "dyr"
+    pos: "adj"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die vleis is duur.", ipa: "di fləis əs dyr", bases: [{ word: "Die", base: "die" }, { word: "vleis", base: "vleis" }, { word: "is", base: "wees" }, { word: "duur", base: "duur" }] }
+      - { target: "Dit is nie duur nie.", ipa: "dət əs ni dyr ni", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "nie", base: "nie" }, { word: "duur", base: "duur" }] }
+  - id: "af-2425"
+    target: "muntstuk"
+    ipa: "ˈmœntstœk"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "muntstukke" }]
+    examples:
+      - { target: "Ek het 'n muntstuk.", ipa: "ɛk ɦɛt ə ˈmœntstœk", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "muntstuk", base: "muntstuk" }] }
+      - { target: "Die muntstuk is klein.", ipa: "di ˈmœntstœk əs kləin", bases: [{ word: "Die", base: "die" }, { word: "muntstuk", base: "muntstuk" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2426"
+    target: "slippie"
+    ipa: "ˈsləpi"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "slippies" }]
+    examples:
+      - { target: "Ek het die slippie.", ipa: "ɛk ɦɛt di ˈsləpi", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "die", base: "die" }, { word: "slippie", base: "slippie" }] }
+      - { target: "Waar is die slippie?", ipa: "vɑːr əs di ˈsləpi", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "slippie", base: "slippie" }] }
+  - id: "af-2427"
+    target: "winskoop"
+    ipa: "ˈvənskuəp"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winskope" }]
+    examples:
+      - { target: "Dit is 'n winskoop.", ipa: "dət əs ə ˈvənskuəp", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "winskoop", base: "winskoop" }] }
+      - { target: "Die brood is 'n winskoop.", ipa: "di bruət əs ə ˈvənskuəp", bases: [{ word: "Die", base: "die" }, { word: "brood", base: "brood" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "winskoop", base: "winskoop" }] }
