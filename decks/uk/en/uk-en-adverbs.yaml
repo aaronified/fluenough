@@ -5,7 +5,7 @@ core: "uk-adverbs"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Adverbs"
 license: "CC-BY-SA-4.0"
-description: "Common adverbs: how something is done (quietly, slowly, well), how often (always, often, never), when (now, then, in the morning), where to (up, down, home), and words such as very, too, also, only, again and finally. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+description: "Common adverbs: how something is done (quietly, slowly, well), how often (always, often, never), when (now, then, in the morning), where to (up, down, home), and words such as very, too, also, only, again and finally. Also too (me too), it is boring, nicely, and at once. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -632,3 +632,48 @@ cards:
           "взагалі": "in general, at all"
           "не": "not"
           "знаю": "know"
+  "uk-1774":
+    native: "also, too"
+    notes:
+      "n1": "теж comes after the word it adds to: Я теж means 'me too'."
+    examples:
+      "Я теж.":
+        native: "Me too."
+        bases:
+          "Я": "me"
+          "теж": "too"
+      "Ти теж?":
+        native: "You too?"
+        bases:
+          "Ти": "you"
+          "теж": "too"
+  "uk-1775":
+    native: "it is boring"
+    notes:
+      "n1": "Used like an adjective: Мені нудно means 'I am bored'. The dump also has an adverb sense, 'boringly', which is not carded."
+    examples:
+      "Мені нудно.":
+        native: "I am bored."
+        bases:
+          "Мені": "me"
+          "нудно": "bored"
+  "uk-1776":
+    native: "beautifully, well"
+    notes:
+      "n1": "Це гарно means 'this is nice'. Use гарно for how something is done."
+    examples:
+      "Це гарно.":
+        native: "This is nice."
+        bases:
+          "Це": "this"
+          "гарно": "nice"
+  "uk-1777":
+    native: "immediately, at once"
+    notes:
+      "n1": "негайно means 'at once'. It often goes with a verb: Йдемо негайно (we are going at once)."
+    examples:
+      "Йдемо негайно.":
+        native: "We are going at once."
+        bases:
+          "Йдемо": "we go"
+          "негайно": "at once"

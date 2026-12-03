@@ -102,3 +102,7 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1692 | everyday-verbs | ipa | знахо́джу: stress written by the builder from the infinitive pattern, not read from a source | UK-4 | 2026-12-03 |
 | uk-1693 | everyday-verbs | ipa | повертаюся: stress written by the builder from the infinitive pattern, not read from a source | UK-4 | 2026-12-03 |
 | unit-level | everyday-verbs | word | вчити left out: the dump gives both 'to teach' and 'to learn' as first senses, so the single gloss would mislead | UK-4 | 2026-12-03 |
+| uk-1775 | adverbs | meaning | нудно: the card uses the predicate sense 'it is boring' (Мені нудно), the dump's adverb sense 'boringly, tediously' is left out; check the choice | UK-4 | 2026-12-03 |
+| uk-1775 | adverbs | ipa | мені: stress written by the builder, not read from a source | UK-4 | 2026-12-03 |
+| uk-1776 | adverbs | meaning | гарно: the dump gives 'beautifully' and 'well'; the example uses the predicate Це гарно, check the sense | UK-4 | 2026-12-03 |
+| uk-1777 | adverbs | ipa | йдемо: stress written by the builder, not read from a source | UK-4 | 2026-12-03 |
