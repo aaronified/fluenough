@@ -539,11 +539,12 @@
     # taken (untagged: false, no notes, no tags), nothing is imported, and
     # every Punjabi card takes its narrow form from decks/pa/pa-phonetics.yaml
     # (to be written, on decks-live), in one convention. The teaching variety
-    # is Standard Punjabi of the Majhi dialect (Lahore and Amritsar), in the
-    # Gurmukhi or the Shahmukhi script. The broad `ipa` is written in the
-    # deck by hand (there is no `punjabi_ipa()` in tools/transcribe.py).
+    # is Eastern Punjabi, the Majhi-based standard of Indian Punjab; the
+    # course offers Gurmukhi and, as a second script of the same course,
+    # Shahmukhi. The broad `ipa` is written by `python3 tools/transcribe.py pa`
+    # (the `pa` engine of tools/transcribe.py, PR #1847).
     # This entry was not measured against the kaikki dump: flip `untagged` to
     # true only after such a measurement, with a `normalise` list and an
     # `agree` guard.
-    name: "Standard Punjabi (Majhi); no Wiktionary form is taken (rules only)"
+    name: "Eastern Punjabi (Majhi-based standard); no Wiktionary form is taken (rules only)"
     untagged: false
