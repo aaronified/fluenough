@@ -76,6 +76,14 @@ SCRIPTS = {
 # (ADR-0043). Neither is spoken, so neither has a tts tag, and neither is
 # taught towards a level, so neither path has a B1 plan.
 NOTATION_SCRIPTS = {"ipa", "braille", "morse"}
+# The scripts that run right to left: the app's `LanguageInfo.rtlScripts`
+# (lib/core/models/deck.dart). A language block in one of them says
+# `rtl: true`, because releases before the app asked `rightToLeft` read the raw
+# flag (APP-TOOLS-009).
+RTL_SCRIPTS = {
+    "arabic", "perso_arabic", "shahmukhi", "hebrew", "thaana", "syriac",
+    "nko", "adlam",
+}
 # Scripts whose cards need no reading: they are read as written. The
 # notations are read as written, and their courses are no languages with a
 # romanisation: a braille cell's print equivalent is its meaning.
@@ -1296,6 +1304,10 @@ def check_langblock(r: Report, where: str, block: object, *, full: bool) -> None
         r.warn(where, "no tts tag; the device will pick a default regional voice")
     if "rtl" in block and not isinstance(block["rtl"], bool):
         r.error(where, "rtl must be a boolean")
+    elif full and script in RTL_SCRIPTS and block.get("rtl") is not True:
+        r.warn(where, f"script {script!r} runs right to left: add `rtl: true` "
+                      f"to the language block (apps before the fix of "
+                      f"APP-UI-001 lay words out from the flag alone)")
     # `typed: false` marks a language whose answers cannot be typed, so
     # production is asked by choosing (ADR-0041).
     if "typed" in block and not isinstance(block["typed"], bool):
