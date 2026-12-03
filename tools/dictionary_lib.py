@@ -100,6 +100,22 @@ def check_config(cfg: object, where: object = "config") -> None:
         need(isinstance(exs, dict), "sources.tatoeba needs an examples.tatoeba block")
         for key in ("max_per_entry", "max_chars", "min_words", "ideal_words", "max_words", "max_ngram"):
             need(isinstance(exs.get(key), int) and exs[key] > 0, f"examples.tatoeba.{key} must be a number")
+    ex = cfg.get("examples")
+    if ex is not None:
+        need(isinstance(ex, dict), "examples must be a mapping")
+        for key in ("block_words", "block_patterns", "sensitive_tags"):
+            need(isinstance(ex.get(key, []), list) and all(isinstance(x, str) for x in ex.get(key, [])),
+                 f"examples.{key} must be a list of text")
+        for pat in ex.get("block_patterns", []):
+            try:
+                re.compile(pat)
+            except re.error as e:
+                raise ConfigError(f"{where}: examples.block_patterns {pat!r}: {e}") from e
+        need(isinstance(ex.get("max_digits", 4), int), "examples.max_digits must be a number")
+        need(isinstance(ex.get("sensitive_share", 0.5), (int, float)), "examples.sensitive_share must be a number")
+        tbx = ex.get("tatoeba")
+        if tbx is not None:
+            need(isinstance(tbx.get("skip_pos", []), list), "examples.tatoeba.skip_pos must be a list")
     flt = cfg.get("filters")
     need(isinstance(flt, dict) and isinstance(flt.get("pos"), dict) and flt["pos"],
          "filters.pos must map kaikki's parts of speech to short codes")
@@ -159,6 +175,66 @@ def reading_keys(reading: str, cfg: dict) -> list[str]:
     a learner types without them (`bhat`, `pore`), so both keys are indexed."""
     plain = fold(reading, {"search": {**cfg["search"], "strip_marks": True}})
     return list(dict.fromkeys([fold(reading, cfg), plain]))
+
+
+def words(text: str, lower: bool = True) -> list[str]:
+    """The lower-case words of [text]: runs of letters and of the combining
+    marks that belong to them. In the Indic scripts the vowel signs, the virama
+    and the nukta are marks (categories Mc and Mn, which `\\w` does not match),
+    so a letters-only pattern would cut a Bengali word at every sign; a mark
+    with no letter before it ends nothing and starts nothing."""
+    out: list[str] = []
+    cur: list[str] = []
+    for c in (nfc(text).lower() if lower else nfc(text)):
+        cat = unicodedata.category(c)
+        if cat[0] == "L" or (cat[0] == "M" and cur):
+            cur.append(c)
+        elif cur:
+            out.append("".join(cur))
+            cur = []
+    if cur:
+        out.append("".join(cur))
+    return out
+
+
+BLOCK_EN = Path(__file__).resolve().parent / "dictionary_block_en.yaml"
+EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")
+LINK = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|org|net|edu|gov|info|io|co|es|mx|ar|cl|bd|in)\b",
+                  re.IGNORECASE)
+
+
+class Blocker:
+    """Which example sentences may not ship (wiki/Dictionary-Pack-Format.md,
+    "Examples are filtered"): a word of the sentence (or of its English
+    translation) on the config's `examples.block_words` or matching one of its
+    `block_patterns` (the translation side uses `tools/dictionary_block_en.yaml`),
+    an e-mail address, a link, or more than `examples.max_digits` digits. Words
+    are compared after the language's own folding (lower case, accents removed
+    where the config removes them). `reason(text, side)` is None for a text that
+    may ship, else why not; side is `t` for the language, `tr` for English."""
+
+    def __init__(self, cfg: dict) -> None:
+        ex = cfg.get("examples") or {}
+        self.cfg = cfg
+        self.en_cfg = {"search": {"strip_marks": True, "lowercase": True}}
+        en = yaml.safe_load(BLOCK_EN.read_text(encoding="utf-8"))
+        self.words = {"t": {fold(w, cfg) for w in ex.get("block_words", [])},
+                      "tr": {fold(w, self.en_cfg) for w in en["words"]}}
+        self.patterns = {"t": [re.compile(p) for p in ex.get("block_patterns", [])],
+                         "tr": [re.compile(p) for p in en["patterns"]]}
+        self.max_digits = ex.get("max_digits", 4)
+
+    def reason(self, text: str, side: str = "t") -> str | None:
+        if EMAIL.search(text) or LINK.search(text):
+            return "an e-mail address or a link"
+        if sum(1 for c in text if c.isdigit()) > self.max_digits:
+            return "too many digits"
+        fcfg = self.cfg if side == "t" else self.en_cfg
+        for w in words(text):
+            fw = fold(w, fcfg)
+            if fw in self.words[side] or any(p.search(fw) for p in self.patterns[side]):
+                return f"the word {fw!r}"
+        return None
 
 
 def ukey(text: str) -> bytes:

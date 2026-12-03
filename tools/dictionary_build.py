@@ -166,7 +166,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         entry_shards.append({"f": f["f"], "n": start, "count": len(chunks[i]),
                              "first": entries[start]["h"], "bytes": f["bytes"],
                              "sha256": f["sha256"]})
-    # Index shards (keys sorted by code point; the reader does the same).
+    # Index shards (keys sorted by UTF-16 code unit, `dl.ukey`; the reader does the same).
     keys = sorted(index, key=dl.ukey)
     per = pack_cfg["index_shard_keys"]
     idx_chunks, idx_first = [], []
@@ -259,13 +259,18 @@ def notice(cfg: dict, m: dict) -> str:
                    f"translation and the name of the contributor who wrote each (`id`, `by`, `tid`, `tby`); "
                    f"the sentence's page is `{t['page_url']}` with its id for `{{id}}`. The sentences are "
                    f"unchanged; they are chosen and linked to entries by the tools.\n")
+    keep = ""
+    if t:
+        keep = (f"\nThe Tatoeba sentences (the `ex` lists) are included unmodified as separate items and "
+                f"remain under {t['licence']}: this pack's {m['licence']} does not relicense them. "
+                f"Anyone reusing them needs to credit their contributors as that licence requires.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a
 separate work from the Fluenough app code and decks, whose licences are
 unaffected. Sharing it again, adapted or not, requires the same licence and
 the credits below.
-
+{keep}
 ## Sources and credits
 
 * **Wiktionary**, the English edition (https://en.wiktionary.org/), licensed

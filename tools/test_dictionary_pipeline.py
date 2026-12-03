@@ -232,6 +232,192 @@ class ExamplesTest(unittest.TestCase):
         self.assertLessEqual(self.stats["entries_with_any_example"], len(self.entries))
 
 
+def fake(h, pos, forms=(), senses=None, **kw):
+    """A converter-shaped entry for the linking tests."""
+    e = {"id": f"{h}#{pos}", "h": h, "p": pos, "s": senses or [{"g": "x"}]}
+    if forms:
+        e["fm"] = [[f, ["plural"]] for f in forms]
+    e.update(kw)
+    return e
+
+
+def pair(i, text, tr="A sentence.", by="Ann"):
+    return {"id": i, "t": text, "tid": i + 1000, "tr": tr, "by": by}
+
+
+class LinkingPrecisionTest(unittest.TestCase):
+    def setUp(self):
+        self.cfg = dl.load_config("es")
+
+    def linked(self, entries, sentences):
+        dx.link(self.cfg, entries, sentences)
+        return {e["id"]: [x["t"] for x in e.get("ex", [])] for e in entries}
+
+    def test_a_form_held_by_two_entries_links_to_neither(self):
+        entries = [fake("pie", "noun", ["pies"]), fake("piar", "verb", ["pies"])]
+        got = self.linked(entries, [pair(1, "Tengo los pies muy fríos hoy.")])
+        self.assertEqual(got, {"pie#noun": [], "piar#verb": []})
+
+    def test_a_form_held_by_one_entry_links(self):
+        entries = [fake("pie", "noun", ["pies"]), fake("piar", "verb", ["pían"])]
+        got = self.linked(entries, [pair(1, "Tengo los pies muy fríos hoy.")])
+        self.assertEqual(got["pie#noun"], ["Tengo los pies muy fríos hoy."])
+
+    def test_a_word_inside_a_longer_match_is_not_linked_on_its_own(self):
+        entries = [fake("a ciegas", "adv"), fake("ciegas", "adj"), fake("cegar", "verb", ["ciegas"])]
+        got = self.linked(entries, [pair(1, "Siempre cita a ciegas a los autores.")])
+        self.assertEqual(got["a ciegas#adv"], ["Siempre cita a ciegas a los autores."])
+        self.assertEqual(got["ciegas#adj"], [])
+        self.assertEqual(got["cegar#verb"], [])
+
+    def test_a_lone_interjection_or_particle_is_not_linked_by_its_headword(self):
+        entries = [fake("nombre", "intj"), fake("nombrar", "verb", ["nombre"]), fake("casa", "noun")]
+        got = self.linked(entries, [pair(1, "Su nombre no está en la lista."),
+                                    pair(2, "Vamos a casa ahora mismo.")])
+        self.assertEqual(got["nombre#intj"], [])
+        # `nombre` is a headword, so it does not fall through to being a form of nombrar.
+        self.assertEqual(got["nombrar#verb"], [])
+        self.assertEqual(got["casa#noun"], ["Vamos a casa ahora mismo."])
+
+    def test_a_multi_word_phrase_is_still_linked(self):
+        entries = [fake("pelea de gallos", "phrase")]
+        got = self.linked(entries, [pair(1, "Le gustan las peleas de gallos y la pelea de gallos.")])
+        self.assertTrue(got["pelea de gallos#phrase"])
+
+    def test_a_capitalised_word_inside_a_sentence_is_a_name(self):
+        entries = [fake("isa", "noun"), fake("lunes", "noun")]
+        got = self.linked(entries, [pair(1, "Los musulmanes llaman Isa a Jesús."),
+                                    pair(2, "Isa es una danza canaria muy antigua."),
+                                    pair(3, "Nos vemos el lunes por la tarde.")])
+        self.assertEqual(got["isa#noun"], ["Isa es una danza canaria muy antigua."])
+        self.assertEqual(got["lunes#noun"], ["Nos vemos el lunes por la tarde."])
+
+    def test_an_unaccented_word_is_a_headword_not_a_form_of_another(self):
+        entries = [fake("máquina", "noun"), fake("maquinar", "verb", ["maquina"])]
+        got = self.linked(entries, [pair(1, "Sabes quien inventó esta maquina hoy.")])
+        self.assertEqual(got["maquinar#verb"], [])
+        self.assertEqual(len(got["máquina#noun"]), 1)
+
+    def test_homographs_of_several_parts_of_speech_go_to_the_fullest_entry(self):
+        entries = [fake("mayor", "noun", senses=[{"g": "major"}]),
+                   fake("mayor", "adj", senses=[{"g": "older"}, {"g": "bigger"}, {"g": "main"}])]
+        got = self.linked(entries, [pair(1, "Mi hermana mayor se casó ayer mismo.")])
+        self.assertEqual(got["mayor#noun"], [])
+        self.assertTrue(got["mayor#adj"])
+
+    def test_an_accented_word_is_not_folded_into_another_word(self):
+        entries = [fake("alquilo", "noun")]
+        got = self.linked(entries, [pair(1, "Tom alquiló una oficina grande."),
+                                    pair(2, "Tom compró un alquilo muy raro.")])
+        self.assertEqual(got["alquilo#noun"], ["Tom compró un alquilo muy raro."])
+
+    def test_a_sensitive_entry_gets_no_tatoeba_and_still_makes_a_form_ambiguous(self):
+        entries = [fake("polla", "noun", ["pollas"], sx=True), fake("gallina", "noun", ["pollas"])]
+        got = self.linked(entries, [pair(1, "Ellos compraron dos pollas hoy mismo.")])
+        self.assertEqual(got, {"polla#noun": [], "gallina#noun": []})
+
+
+class BlockerTest(unittest.TestCase):
+    def setUp(self):
+        self.cfg = dl.load_config("es")
+        self.b = dl.Blocker(self.cfg)
+
+    def test_the_languages_words_are_blocked_after_folding(self):
+        for text in ("Tom es un maricón.", "¡Me ha agarrado el CULO!", "Él tiene una polla gigante.",
+                     "Chinga tu madre.", "Me encanta el sexo anal.", "Habló del suicidio de su amigo."):
+            self.assertIsNotNone(self.b.reason(text, "t"), text)
+
+    def test_ordinary_words_stay(self):
+        for text in ("Voy a matar el tiempo.", "Los huevos están fríos.", "El tren está retrasado.",
+                     "Tom compró una verdura.", "Siente vergüenza.", "Mi madre es profesora."):
+            self.assertIsNone(self.b.reason(text, "t"), text)
+
+    def test_the_translation_is_checked_in_english(self):
+        self.assertIsNotNone(self.b.reason("He was raped.", "tr"))
+        self.assertIsNotNone(self.b.reason("Tatoeba is a great site.", "tr"))
+        self.assertIsNone(self.b.reason("I will kill time.", "tr"))
+        self.assertIsNone(self.b.reason("Take the sexton's key.", "tr"))
+
+    def test_addresses_links_and_numbers_are_blocked(self):
+        for text in ("Escribe a tom@example.com ahora.", "Visita www.ejemplo.org hoy.",
+                     "Mira https://x.y/z ahora.", "Llama al 1234-1234 ya.", "Cuesta 12345 euros."):
+            self.assertIsNotNone(self.b.reason(text, "t"), text)
+        self.assertIsNone(self.b.reason("Nació en 1999 y vive aquí.", "t"))
+
+    def test_a_blocked_sentence_is_never_linked_and_is_counted(self):
+        entries = [fake("casa", "noun")]
+        stats = dx.link(self.cfg, entries, [pair(1, "Tom vive en una casa grande."),
+                                            pair(2, "Esa casa es un burdel.", "That house is a mess."),
+                                            pair(3, "Una casa bonita y grande.", "Tatoeba has a house.")])
+        self.assertEqual([x["t"] for x in entries[0]["ex"]], ["Tom vive en una casa grande."])
+        self.assertEqual(stats["pairs_blocked"], 2)
+
+    def test_the_converter_drops_a_blocked_wiktionary_example(self):
+        rec = {"word": "cosa", "pos": "noun", "lang_code": "es", "forms": [], "senses": [{
+            "glosses": ["thing"], "examples": [
+                {"text": "Qué puta cosa tan rara.", "translation": "What a weird thing.", "type": "example"},
+                {"text": "La cosa está en la mesa.", "translation": "The thing is on the table.",
+                 "type": "example"}]}]}
+        entries, report = dc.convert(self.cfg, [rec])
+        self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["La cosa está en la mesa."])
+        self.assertIn("example dropped: a blocked word, link or number", report["skipped"])
+
+    def test_an_entry_of_mostly_vulgar_senses_is_sensitive_and_a_word_with_one_is_not(self):
+        def rec(word, tag_list):
+            return {"word": word, "pos": "noun", "lang_code": "es", "forms": [],
+                    "senses": [{"glosses": [f"g{i}"], "tags": t} for i, t in enumerate(tag_list)]}
+        entries, _ = dc.convert(self.cfg, [rec("zorro", [["vulgar"], [], ["slur"]]),
+                                           rec("perro", [["derogatory"], [], [], []])])
+        by = {e["id"]: e for e in entries}
+        self.assertTrue(by["zorro#noun"].get("sx"))
+        self.assertNotIn("sx", by["perro#noun"])
+
+    def test_the_gate_catches_a_blocked_example_and_a_sensitive_entry_with_tatoeba(self):
+        entries, _ = dc.convert(self.cfg, lean())
+        dx.link(self.cfg, entries, pairs())
+        e = next(e for e in entries if "ex" in e)
+        e["ex"][0]["t"] = "Tom es un maricón."
+        sense_e = next(x for x in entries if any("ex" in s for s in x["s"]))
+        sense_e["s"][0].setdefault("ex", [{"t": "Mira www.x.org ya.", "tr": "Look.", "s": "w"}])
+        sense_e["s"][0]["ex"][0]["t"] = "Mira www.x.org ya."
+        entries[2]["sx"] = True
+        entries[2]["ex"] = [{"t": "Una casa.", "tr": "A house.", "s": "t", "id": 1, "tid": 2}]
+        err, _ = dv.validate_entries(self.cfg, entries)
+        text = " | ".join(err.items)
+        self.assertIn("which no example may", text)
+        self.assertIn("e-mail address or a link", text)
+        self.assertIn("sensitive entry carries", text)
+
+
+class KeyOrderTest(unittest.TestCase):
+    def test_keys_sort_by_utf16_code_unit_not_by_code_point(self):
+        emoji, bmp = "\U0001F600", "\uffff"
+        self.assertGreater(emoji, bmp)                       # Python: by code point
+        self.assertLess(dl.ukey(emoji), dl.ukey(bmp))        # Dart and JavaScript: surrogates first
+        self.assertEqual(sorted(["b", "a", "\u00e9"], key=dl.ukey), ["a", "b", "\u00e9"])
+
+
+class Bz2StreamTest(unittest.TestCase):
+    def lines(self, data: bytes):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "x.bz2"
+            p.write_bytes(data)
+            return list(df.stream_bz2_lines(str(p), retries=0))
+
+    def test_a_whole_file_and_a_multi_stream_file_are_read_to_the_end(self):
+        a = bz2.compress(b"one\ntwo\n")
+        b = bz2.compress(b"three\nfour\n")
+        self.assertEqual(self.lines(a), ["one", "two"])
+        self.assertEqual(self.lines(a + b), ["one", "two", "three", "four"])
+
+    def test_a_truncated_file_fails_loudly(self):
+        big = bz2.compress("".join(f"line {i}\n" for i in range(200000)).encode())
+        with self.assertRaises(OSError):
+            self.lines(big[: len(big) // 2])
+        with self.assertRaises(OSError):
+            self.lines(bz2.compress(b"one\ntwo\n")[:-3])
+
+
 class TatoebaFetchTest(unittest.TestCase):
     def test_pairs_are_read_from_the_three_exports(self):
         cfg = dl.load_config("es")

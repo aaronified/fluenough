@@ -58,7 +58,19 @@ def _strs(v: object) -> bool:
     return isinstance(v, list) and all(isinstance(x, str) and x for x in v)
 
 
-def check_examples(exs: object, where: str, sources: set[str], err: Errors) -> None:
+_BLOCKERS: dict[int, dl.Blocker] = {}
+
+
+def blocker_for(cfg: dict) -> dl.Blocker:
+    """The config's Blocker, built once per config object."""
+    if id(cfg) not in _BLOCKERS:
+        _BLOCKERS.clear()
+        _BLOCKERS[id(cfg)] = dl.Blocker(cfg)
+    return _BLOCKERS[id(cfg)]
+
+
+def check_examples(exs: object, where: str, sources: set[str], err: Errors,
+                   blocker: dl.Blocker | None = None) -> None:
     """A list of examples (a sense's, or the entry's own): text and
     translation, a source in the table, and for Tatoeba the credit its licence
     needs (the sentence id and its translation's id)."""
@@ -79,6 +91,10 @@ def check_examples(exs: object, where: str, sources: set[str], err: Errors) -> N
             err.add(f"{w}: a Tatoeba example needs the ids of the sentence and its translation")
         elif any(k in ex and not (isinstance(ex[k], str) and ex[k]) for k in ("by", "tby")):
             err.add(f"{w}: by and tby must be the contributor's name")
+        elif blocker is not None:
+            why = blocker.reason(ex["t"], "t") or blocker.reason(ex["tr"], "tr")
+            if why:
+                err.add(f"{w}: holds {why}, which no example may (examples.block_words and the link and digit rules)")
 
 
 def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[str],
@@ -90,7 +106,7 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         return
     h = e.get("h")
     where = where or f"entry {h!r}"
-    extra = set(e) - ENTRY_KEYS - (set() if packed else {"id"})
+    extra = set(e) - ENTRY_KEYS - (set() if packed else {"id", "sx"})
     if extra:
         err.add(f"{where}: unknown fields {sorted(extra)}")
     if not isinstance(h, str) or not h or h != dl.nfc(h) or h != h.strip():
@@ -129,8 +145,10 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        check_examples(s.get("ex"), sw, sources, err)
-    check_examples(e.get("ex"), where, sources, err)
+        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg))
+    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg))
+    if e.get("sx") and e.get("ex"):
+        err.add(f"{where}: a sensitive entry carries Tatoeba examples")
     for j, row in enumerate(e.get("fm") or []):
         ok = (isinstance(row, list) and len(row) == 2 and isinstance(row[0], str) and row[0]
               and (isinstance(row[1], int) if packed else _strs(row[1])))

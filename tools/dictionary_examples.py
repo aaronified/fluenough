@@ -8,14 +8,30 @@ Reads `<work>/<lang>/entries.jsonl.gz` (from `dictionary_convert.py`) and
 `<work>/<lang>/tatoeba.jsonl.gz` (from `dictionary_fetch.py --source tatoeba`);
 writes `<work>/<lang>/entries-examples.jsonl.gz` and `examples-report.json`.
 
-How a sentence finds an entry. The sentence is cut into lower-case words. Each
-word, and each run of up to `max_ngram` words, is looked up exactly (lower
-case, accents kept) in two tables built from the entries: the headwords, and
-the rows of the forms tables. A headword match wins over a form match: `casa`
-in a sentence is the noun `casa`, not a form of the verb `casar` (without a
-part-of-speech tagger the other reading cannot be told apart, so precision is
-chosen over recall). Only a word with no exact match at all is looked up again
-by the search key (accents folded), for sentences written without accents.
+Sentences first. A pair whose sentence or translation holds a blocked word, an
+e-mail address, a link or too many digits is dropped (`dictionary_lib.Blocker`,
+the config's `examples.block_words`), and an entry marked `sx` (sensitive) is
+never given a sentence.
+
+How a sentence finds an entry. The sentence is cut into words. Each word, and
+each run of up to `max_ngram` words, longest runs first, is looked up exactly
+(lower case, accents kept) in two tables built from the entries: the
+headwords, and the rows of the forms tables. Precision is chosen over recall,
+because without a part-of-speech tagger a sentence cannot say which reading of
+a word is meant:
+  * a headword match wins over a form match (`casa` is the noun, not a form of
+    `casar`) and blocks it; a form matches only when exactly one entry holds it
+    (`pies`, of `pie` and `piar`, links to neither), and not when the word
+    without its accents is a headword (`maquina`, máquina);
+  * of several entries with one headword (`mayor`, noun and adjective) only the
+    fullest is linked;
+  * a word inside a longer run that matched (`a ciegas`) is not linked alone;
+  * a lone word of a part of speech in `examples.tatoeba.skip_pos` is never
+    linked by itself (the interjection `nombre`);
+  * a word written with a capital inside the sentence is a name, and is not
+    linked to a lower-case headword;
+  * a word with no accents at all is also looked up by the search key, as a
+    headword only; an accented word is never folded into another word.
 A sentence says nothing about which sense it shows, so Tatoeba examples are an
 entry-level list `ex`, after the examples Wiktionary gave the senses.
 
@@ -34,9 +50,7 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import sys
-import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -47,32 +61,23 @@ import dictionary_lib as dl  # noqa: E402
 RARE_BELOW = 3
 
 
-def words(text: str) -> list[str]:
-    """The lower-case words of [text]: runs of letters and of the combining
-    marks that belong to them. In the Indic scripts the vowel signs, the virama
-    and the nukta are marks (categories Mc and Mn, which `\\w` does not match),
-    so a letters-only pattern would cut a Bengali word at every sign; a mark
-    with no letter before it ends nothing and starts nothing."""
-    out: list[str] = []
-    cur: list[str] = []
-    for c in dl.nfc(text).lower():
-        cat = unicodedata.category(c)
-        if cat[0] == "L" or (cat[0] == "M" and cur):
-            cur.append(c)
-        elif cur:
-            out.append("".join(cur))
-            cur = []
-    if cur:
-        out.append("".join(cur))
-    return out
+words = dl.words
 
 
 class Linker:
-    """The entries' words, in the two tables the sentences are looked up in."""
+    """The entries' words, in the tables the sentences are looked up in."""
 
     def __init__(self, cfg: dict, entries: list[dict]) -> None:
         self.cfg = cfg
-        self.max_ngram = cfg["examples"]["tatoeba"]["max_ngram"]
+        tb = cfg["examples"]["tatoeba"]
+        self.max_ngram = tb["max_ngram"]
+        self.skip_pos = set(tb.get("skip_pos", []))
+        self.pos = [e["p"] for e in entries]
+        self.upper = [e["h"][:1].isupper() for e in entries]
+        self.size = [(len(e["s"]), len(e.get("fm", []))) for e in entries]
+        # A sensitive entry is in the tables (so it still makes a form
+        # ambiguous) but is never given a sentence.
+        self.sensitive = {i for i, e in enumerate(entries) if e.get("sx")}
         self.head: dict[str, list[int]] = {}
         self.form: dict[str, list[int]] = {}
         self.head_f: dict[str, list[int]] = {}
@@ -91,55 +96,109 @@ class Linker:
         lst = exact.setdefault(key, [])
         if i not in lst:
             lst.append(i)
-        fkey = dl.fold(key, self.cfg)
-        lst = folded.setdefault(fkey, [])
+        lst = folded.setdefault(dl.fold(key, self.cfg), [])
         if i not in lst:
             lst.append(i)
 
-    def hits(self, ws: list[str]) -> dict[int, int]:
+    def _primary(self, found: list[int]) -> list[int]:
+        """Of homographs (one string, several parts of speech) the one with the
+        most senses, then forms, then the earliest part of speech: a sentence
+        does not say which, and the commonest reading is the likeliest."""
+        if len(found) < 2:
+            return found
+        best = max(found, key=lambda i: (self.size[i], -i))
+        return [best]
+
+    def _pick(self, heads: dict, forms: dict, key: str, single: bool,
+              exact: bool = True) -> list[int] | None:
+        """The entries a key stands for, or None when it stands for none. A
+        headword match is taken first (all its homographs, except a lone word
+        of a part of speech in `skip_pos`); a headword blocks any form reading
+        of the same word. A form match is taken only when exactly one entry
+        holds that form: an ambiguous form (`pies`, of `pie` and `piar`) links
+        to nobody."""
+        found = heads.get(key)
+        if found is not None:
+            keep = [i for i in found if not (single and self.pos[i] in self.skip_pos)]
+            return self._primary(keep) if keep else None
+        found = forms.get(key)
+        if found is not None and len(found) == 1:
+            if exact and dl.fold(key, self.cfg) in self.head_f:
+                return None       # also a headword once its accents are gone (`maquina`, máquina)
+            i = found[0]
+            return None if (single and self.pos[i] in self.skip_pos) else [i]
+        return None
+
+    def hits(self, ws: list[str], caps: list[bool] | None = None) -> dict[int, int]:
         """Entry index to how it matched (0 exact, 1 by the folded key) for
-        every word and run of words of the sentence."""
+        the words and runs of words of the sentence, longest runs first: a word
+        inside a run that matched is not looked up on its own. [caps] says which
+        words are written with a capital inside the sentence: such a word is a
+        name, and is not linked to an entry whose headword is lower case."""
         out: dict[int, int] = {}
+        covered: set[int] = set()
         n = len(ws)
-        for a in range(n):
-            for b in range(a + 1, min(n, a + self.max_ngram) + 1):
-                key = " ".join(ws[a:b])
-                found = self.head.get(key)
-                if found is None:
-                    found = self.form.get(key)
+        for size in range(min(self.max_ngram, n), 0, -1):
+            single = size == 1
+            for a in range(0, n - size + 1):
+                if single and a in covered:
+                    continue
+                key = " ".join(ws[a:a + size])
+                got = self._pick(self.head, self.form, key, single)
                 how = 0
-                if found is None and b == a + 1:
-                    fk = dl.fold(key, self.cfg)
-                    found = self.head_f.get(fk)
-                    if found is None:
-                        found = self.form_f.get(fk)
+                if got is None and single and key not in self.head and dl.fold(key, self.cfg) == key:
+                    # A word written with no accents at all (a sentence typed
+                    # without them) is looked up by the folded key, as a headword
+                    # only, never as a form; an accented word (`alquiló`) is not
+                    # folded into another word (`alquilo`).
+                    got = self._pick(self.head_f, {}, dl.fold(key, self.cfg), single, False)
                     how = 1
-                for i in found or ():
-                    if i not in out or how < out[i]:
+                if got and single and caps and caps[a]:
+                    got = [i for i in got if self.upper[i]]
+                if not got:
+                    continue
+                if not single:
+                    covered.update(range(a, a + size))
+                for i in got:
+                    if i not in self.sensitive and (i not in out or how < out[i]):
                         out[i] = how
         return out
 
 
 def link(cfg: dict, entries: list[dict], pairs) -> dict:
     ex = cfg["examples"]["tatoeba"]
+    blocker = dl.Blocker(cfg)
     pairs = list(pairs)
+    blocked: Counter[str] = Counter()
+    safe = []
+    for p in pairs:
+        why = blocker.reason(p["t"], "t") or blocker.reason(p["tr"], "tr")
+        if why:
+            blocked[why] += 1
+        else:
+            safe.append(p)
+    pairs = safe
     freq: Counter[str] = Counter()
     toks: list[list[str]] = []
+    caps_list: list[list[bool]] = []
     for p in pairs:
         ws = words(p["t"])
+        orig = dl.words(p["t"], lower=False)
         toks.append(ws)
         freq.update(ws)
+        caps_list.append([w[:1].isupper() and k > 0 for k, w in enumerate(orig)]
+                         if len(orig) == len(ws) else [False] * len(ws))
     linker = Linker(cfg, entries)
     cap = ex["max_per_entry"]
     best: dict[int, list[tuple]] = {}
     usable = linked = 0
-    for p, ws in zip(pairs, toks):
+    for p, ws, caps in zip(pairs, toks, caps_list):
         if not ex["min_words"] <= len(ws) <= ex["max_words"]:
             continue
         usable += 1
         rare = sum(1 for w in ws if freq[w] < RARE_BELOW)
         base = abs(len(ws) - ex["ideal_words"]) + 2 * rare
-        found = linker.hits(ws)
+        found = linker.hits(ws, caps)
         if found:
             linked += 1
         for i, how in found.items():
@@ -165,15 +224,18 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
     per = Counter(len(v) for v in best.values())
     sense_ex = sum(1 for e in entries if any("ex" in s for s in e["s"]))
     any_ex = sum(1 for e in entries if "ex" in e or any("ex" in s for s in e["s"]))
-    return {"pairs_read": len(pairs), "pairs_in_length_range": usable,
+    return {"pairs_read": len(pairs) + sum(blocked.values()),
+            "pairs_blocked": sum(blocked.values()),
+            "pairs_blocked_by_reason": dict(blocked.most_common(25)),
+            "pairs_in_length_range": usable,
             "pairs_linked_to_an_entry": linked,
-            "entries": len(entries), "entries_with_tatoeba_examples": n_with,
+            "entries": len(entries),
+            "entries_sensitive_without_tatoeba": sum(1 for e in entries if e.get("sx")),
+            "entries_with_tatoeba_examples": n_with,
             "entries_with_a_wiktionary_sense_example": sense_ex,
             "entries_with_any_example": any_ex,
             "share_entries_with_any_example": round(any_ex / len(entries), 4) if entries else 0,
-            "entries_by_number_of_tatoeba_examples": dict(sorted(per.items())),
-            "mean_log2_sentence_words": round(
-                sum(math.log2(max(1, len(w))) for w in toks) / max(1, len(toks)), 2)}
+            "entries_by_number_of_tatoeba_examples": dict(sorted(per.items()))}
 
 
 def main(argv: list[str]) -> int:
