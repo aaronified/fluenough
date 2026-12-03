@@ -7804,9 +7804,12 @@ def nepali(text: str, hint: str | None = None) -> Transcription:
             ipa.append(i)
         else:
             reading.append(QUOTES.get(t, DANDA.get(t, t)))
-    return Transcription("".join(reading).strip(),
-                         re.sub(" +", " ", "".join(ipa)).strip(),
-                         not hint or bool(hints))
+    # The validator requires NFC: ã ĩ ũ compose, the tie bar and the dental
+    # sign (t͡s, t̪) stay as they are.
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        not hint or bool(hints))
 
 
 def main(argv: list[str]) -> int:

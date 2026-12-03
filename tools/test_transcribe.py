@@ -5,6 +5,7 @@ import contextlib
 import io
 import re
 import tempfile
+import unicodedata
 import unittest
 from pathlib import Path
 
@@ -3306,6 +3307,15 @@ class NepaliTest(unittest.TestCase):
     def test_o_signs_of_english_loans_are_o(self):
         self.assertEqual(transcribe("ऑफिस", "ne").ipa, "opʰis")
         self.assertEqual(transcribe("डॉक्टर", "ne").reading, "ḍokṭar")
+
+    def test_the_ipa_and_reading_are_nfc_with_nasal_vowels(self):
+        for text in ("कहाँ", "आउँछु", "तपाईं", "हौं", "आएँ"):
+            with self.subTest(text=text):
+                t = transcribe(text, "ne")
+                for out in (t.ipa, t.reading):
+                    self.assertEqual(out, unicodedata.normalize("NFC", out))
+        self.assertEqual(transcribe("कहाँ", "ne").ipa, "kʌɦ\u00e3ː")
+        self.assertIn("t͡s", transcribe("आउँछु", "ne").ipa)
 
     def test_devanagari_digits_are_read_as_digits(self):
         self.assertEqual(transcribe("१२ घर", "ne").reading, "12 ghar")
