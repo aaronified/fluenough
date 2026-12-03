@@ -351,10 +351,12 @@ class UpdateChecker extends ChangeNotifier {
   }
 
   /// Install on the downloaded row, and on Installing's: opens Android's
-  /// installer on the file already kept, with no download and no second
-  /// backup (#487). If the file no longer checks out (gone, another
-  /// version, or not the size or checksum of the download) it is deleted
-  /// and the update is downloaded again.
+  /// installer on the file already kept, with no download. The backup made
+  /// when the download started can be days old, so a fresh one is started
+  /// as the installer opens, as a download does (#487, APP-LAYER-005). If
+  /// the file no longer checks out (gone, another version, or not the size
+  /// or checksum of the download) it is deleted and the update is
+  /// downloaded again, with its own backup.
   Future<void> installDownloaded() => _installing ??= _installDownloaded()
       .whenComplete(() => _installing = null);
 
@@ -369,6 +371,9 @@ class UpdateChecker extends ChangeNotifier {
     }
     settings.pendingUpdate = version;
     _installFailure = null;
+    _backupFailed = false;
+    final backUp = _backUp;
+    if (backUp != null) unawaited(_backup(backUp, version));
     await _run(_installer.installFile(apkFileName), version);
   }
 

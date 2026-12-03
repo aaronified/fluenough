@@ -67,10 +67,17 @@ class BackupInfo {
   /// (#1017), for the restore screen; empty for a backup without any.
   final List<String> privateLanguages;
 
-  /// The manifest of the backup file [bytes]. Throws what
-  /// [AppBackup.decode] throws for a file it would refuse.
-  static BackupInfo peek(List<int> bytes) =>
-      AppBackup._manifestOf(ZipFiles.decode(bytes)).info;
+  /// The manifest of the backup file [bytes], read from its one entry, the
+  /// rest left packed (APP-LAYER-004): the list of backups reads this of
+  /// each, and a long log is not unpacked and checked for it. Throws what
+  /// [AppBackup.decode] throws for a file that is not a backup, or one a
+  /// newer app made; a damaged part other than the manifest is found when
+  /// the backup is read to be restored, before anything changes.
+  static BackupInfo peek(List<int> bytes) {
+    final manifest = ZipFiles.readEntry(bytes, 'manifest.json');
+    final files = <String, Uint8List>{'manifest.json': ?manifest};
+    return AppBackup._manifestOf(files).info;
+  }
 }
 
 /// A private language package a backup holds (#1017, Plan-Private-Languages

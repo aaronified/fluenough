@@ -1273,6 +1273,40 @@ pattern:
                     fresh.doCleanups()
 
 
+class RightToLeftFlag(unittest.TestCase):
+    """A language block in a right-to-left script says `rtl: true`
+    (APP-TOOLS-009): a warning, not an error."""
+
+    def setUp(self) -> None:
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+
+    def report(self, script: str, rtl: str = "") -> validate_decks.Report:
+        text = deck().replace(
+            "script: latin, tts: es-ES", f"script: {script}, {rtl}tts: es-ES")
+        path = self.tmp / "es-en-probe.yaml"
+        path.write_text(text, encoding="utf-8")
+        return validate_decks.validate(path)
+
+    def flagged(self, report: validate_decks.Report) -> list[str]:
+        return [w for w in report.warnings if "rtl: true" in w]
+
+    def test_a_right_to_left_script_without_the_flag_is_warned(self) -> None:
+        for script in ("perso_arabic", "hebrew", "arabic", "shahmukhi"):
+            with self.subTest(script=script):
+                report = self.report(script)
+                self.assertEqual(len(self.flagged(report)), 1)
+                self.assertFalse(any("rtl" in e for e in report.errors))
+
+    def test_the_flag_or_a_left_to_right_script_is_not_warned(self) -> None:
+        self.assertEqual(self.flagged(self.report("hebrew", "rtl: true, ")), [])
+        self.assertEqual(self.flagged(self.report("latin")), [])
+        self.assertEqual(self.flagged(self.report("devanagari")), [])
+        # `rtl: false` on a right-to-left script is no flag either.
+        self.assertEqual(
+            len(self.flagged(self.report("hebrew", "rtl: false, "))), 1)
+
+
 class IsoMacronReadings(unittest.TestCase):
     """A Telugu reading of the long vocalic l or r keeps its combining macron
     (U+0304) after the ring below: l̥̄ (ౡ, ౣ), kl̥̄ti (#1442)."""
