@@ -36,18 +36,24 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--out", required=True, help="the pack goes to <out>/<lang>/")
     ap.add_argument("--skip-fetch", action="store_true")
     ap.add_argument("--input", help="a local kaikki file instead of the URL (tests)")
+    ap.add_argument("--tatoeba-dir", help="a local copy of Tatoeba's per_language folder (tests)")
     args = ap.parse_args(argv)
     lang, work, out = args.lang, args.work, args.out
     pack = Path(out) / lang
+    cfg = dl.load_config(lang)
     py = [sys.executable, "-I"]
     steps = []
     if not args.skip_fetch:
         fetch = [*py, str(HERE / "dictionary_fetch.py"), lang, "--work", work]
         if args.input:
             fetch += ["--input", args.input]
+        if args.tatoeba_dir:
+            fetch += ["--tatoeba-dir", args.tatoeba_dir]
         steps.append(("fetch", fetch))
     steps += [
         ("convert", [*py, str(HERE / "dictionary_convert.py"), lang, "--work", work]),
+        *([("examples", [*py, str(HERE / "dictionary_examples.py"), lang, "--work", work])]
+          if "tatoeba" in cfg["sources"] else []),
         ("normalise", [*py, str(HERE / "dictionary_normalise.py"), lang, "--work", work]),
         ("validate-entries", [*py, str(HERE / "dictionary_validate.py"), lang, "--work", work]),
         ("build", [*py, str(HERE / "dictionary_build.py"), lang, "--work", work, "--out", out]),

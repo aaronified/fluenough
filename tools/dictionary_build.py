@@ -29,12 +29,7 @@ import dictionary_lib as dl  # noqa: E402
 POS_ORDER = ["noun", "verb", "adj", "adv", "pron", "det", "art", "prep", "postp", "conj",
              "intj", "num", "part", "contr", "phrase", "proverb"]
 # Words too common to find a meaning by.
-STOP = set("""a an the of to in on at for and or with by from as is are be been being was were it its
-this that these those one who whom whose which what any some not no used use uses using
-into onto over under up down out off than then there their they them he she his her we you
-your i me my our can may might will would shall should do does did done has have had having
-such very more most also other another each either neither both about among between per via
-etc eg ie something someone somebody thing things way kind sort type""".split())
+STOP = dl.GLOSS_STOP
 WORD = re.compile(r"[^\W\d_]+")
 PAREN = re.compile(r"\([^)]*\)")
 
@@ -108,6 +103,8 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         if "fm" in e:
             d["fm"] = [[f, tagset_id[tuple(t)]] for f, t in e["fm"]]
             n_forms += len(e["fm"])
+        if "ex" in e:
+            d["ex"] = e["ex"]
         if "ety" in e:
             d["ety"] = e["ety"]
         if "rel" in e:
@@ -121,6 +118,10 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                 d["rel"] = rel
         for k in d:
             coverage[k] += 1
+        if "ex" in e:
+            coverage["entry_tatoeba_examples"] += len(e["ex"])
+        if "ex" in e or any("ex" in s for s in senses):
+            coverage["entry_with_any_example"] += 1
         coverage["sense_total"] += len(senses)
         coverage["sense_with_example"] += sum(1 for s in senses if "ex" in s)
         coverage["sense_with_tags"] += sum(1 for s in senses if "t" in s)
@@ -129,7 +130,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         hk = dl.fold(e["h"], cfg)
         hkeys = [hk] + [dl.fold(x, cfg) for x in e.get("hf", [])]
         if "rd" in e:
-            hkeys.append(dl.fold(e["rd"], cfg))
+            hkeys.extend(dl.reading_keys(e["rd"], cfg))
         for k in dict.fromkeys(hkeys):
             if n not in key_rows(k)[0]:
                 key_rows(k)[0].append(n)
@@ -160,7 +161,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         entry_shards.append({"f": f["f"], "n": start, "count": len(chunks[i]),
                              "first": entries[start]["h"], "bytes": f["bytes"],
                              "sha256": f["sha256"]})
-    # Index shards (keys sorted by code point; the reader does the same).
+    # Index shards (keys sorted by UTF-16 code unit, `dl.ukey`; the reader does the same).
     keys = sorted(index, key=dl.ukey)
     per = pack_cfg["index_shard_keys"]
     idx_chunks, idx_first = [], []
@@ -193,14 +194,23 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
              "e": {"name": "Fluenough engines", "via": "tools/transcribe.py and the language's phonetic rules",
                    "licence": pack_cfg["licence"], "licence_url": pack_cfg["licence_url"],
                    "adapted": False, "variety": cfg["engines"].get("variety", "")}}
+    tsrc = sources["sources"].get("tatoeba")
+    field_sources = {"h": "w", "p": "w", "g": "w", "s": "w", "s.ex": "w", "fm": "w",
+                     "ety": "w", "rel": "w", "ipa": "e", "ph": "e", "rd": "e"}
+    if "tatoeba" in cfg["sources"] and tsrc:
+        tb = cfg["sources"]["tatoeba"]
+        table["t"] = {"name": "Tatoeba", "via": "tatoeba.org exports (per language)",
+                      "licence": tb["licence"], "licence_url": tb["licence_url"],
+                      "url": tb["base_url"], "page_url": tb["page_url"],
+                      "dump": tsrc.get("date"), "adapted": False}
+        field_sources["ex"] = "t"
     manifest = {
         "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
         "version": wsrc.get("date"), "state": "complete", "reviewed": False,
         "licence": pack_cfg["licence"], "licence_url": pack_cfg["licence_url"],
         "min_app": pack_cfg["min_app"],
         "sources": table,
-        "field_sources": {"h": "w", "p": "w", "g": "w", "s": "w", "ex": "w", "fm": "w",
-                          "ety": "w", "rel": "w", "ipa": "e", "ph": "e", "rd": "e"},
+        "field_sources": field_sources,
         "search": {"strip_marks": cfg["search"]["strip_marks"],
                    "lowercase": cfg["search"]["lowercase"]},
         "alphabet": cfg["collation"]["alphabet"],
@@ -235,13 +245,27 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
 
 def notice(cfg: dict, m: dict) -> str:
     w = m["sources"]["w"]
+    t = m["sources"].get("t")
+    tatoeba = ""
+    if t:
+        tatoeba = (f"* **Tatoeba** (https://tatoeba.org/), example sentences and their English translations, "
+                   f"licensed {t['licence']} ({t['licence_url']}), from its per-language exports of "
+                   f"{t['dump']} ({t['url']}). Each example keeps the id of the sentence and of its "
+                   f"translation and the name of the contributor who wrote each (`id`, `by`, `tid`, `tby`); "
+                   f"the sentence's page is `{t['page_url']}` with its id for `{{id}}`. The sentences are "
+                   f"unchanged; they are chosen and linked to entries by the tools.\n")
+    keep = ""
+    if t:
+        keep = (f"\nThe Tatoeba sentences (the `ex` lists) are included unmodified as separate items and "
+                f"remain under {t['licence']}: this pack's {m['licence']} does not relicense them. "
+                f"Anyone reusing them needs to credit their contributors as that licence requires.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a
 separate work from the Fluenough app code and decks, whose licences are
 unaffected. Sharing it again, adapted or not, requires the same licence and
 the credits below.
-
+{keep}
 ## Sources and credits
 
 * **Wiktionary**, the English edition (https://en.wiktionary.org/), licensed
@@ -253,7 +277,7 @@ the credits below.
   repository; no entry was written or edited by hand. Each entry's page is
   `{w['page_url']}` with the headword for `{{title}}`; the page history there
   lists its authors.
-* **Pronunciation** (`ipa`, `ph`, `rd`) is generated by Fluenough's own rule
+{tatoeba}* **Pronunciation** (`ipa`, `ph`, `rd`) is generated by Fluenough's own rule
   engines (`tools/transcribe.py` and the language's phonetic rules), not
   copied from Wiktionary, and is released under the same licence as the pack.
   Variety: {cfg['engines'].get('variety', '')}.

@@ -91,6 +91,8 @@ def spotcheck(pack_dir: Path, count: int, seed: int) -> str:
             out.append(f"{j}. {s['g']}{tags}")
             for ex in s.get("ex", []):
                 out.append(f"   - {ex['t']} / {ex['tr']}")
+        for ex in e.get("ex", []):
+            out.append(f"   - [Tatoeba #{ex['id']}, {ex.get('by', '')}] {ex['t']} / {ex['tr']}")
         if e.get("fm"):
             out.append(f"Forms ({len(e['fm'])}): " + "; ".join(f"{f} ({' '.join(t)})" for f, t in e["fm"][:6])
                        + (" ..." if len(e["fm"]) > 6 else ""))
@@ -110,6 +112,7 @@ def build_report(work: Path, pack_dir: Path) -> str:
     src = _load(work / "sources.json")
     conv = _load(work / "convert-report.json")
     norm = _load(work / "normalise-report.json")
+    exr = _load(work / "examples-report.json")
     bld = _load(work / "build-report.json")
     val = _load(work / "validate-report.json").get("stats", {})
     w = src.get("sources", {}).get("wiktionary", {})
@@ -121,10 +124,15 @@ def build_report(work: Path, pack_dir: Path) -> str:
            f"* Wiktionary through kaikki.org: `{w.get('url')}`, {w.get('bytes')} bytes, Last-Modified "
            f"{w.get('last_modified')}, fetched {w.get('fetched')}; {w.get('lines_read')} lines read, "
            f"{w.get('lines_kept')} kept for their part of speech and language.",
+           ] + ([f"* Tatoeba: `{src['sources']['tatoeba']['url']}` (per-language exports), dump "
+                 f"{src['sources']['tatoeba'].get('date')}, licence {src['sources']['tatoeba']['licence']}; "
+                 f"{src['sources']['tatoeba'].get('sentences_read')} sentences read, "
+                 f"{src['sources']['tatoeba'].get('pairs_kept')} with a translation and short enough."]
+                if "tatoeba" in src.get("sources", {}) else []) + [
            "* Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); "
            "Wiktionary's own is not read.", "", "## Measured", "",
            "| Step | Wall time | Peak memory |", "|---|---|---|"]
-    for name, rep in (("fetch (streams the dump)", src), ("convert", conv), ("normalise", norm),
+    for name, rep in (("fetch (streams the dump)", src), ("convert", conv), ("link examples", exr), ("normalise", norm),
                       ("validate entries", val), ("build", bld)):
         ms = rep.get("measure")
         if ms:
@@ -139,7 +147,7 @@ def build_report(work: Path, pack_dir: Path) -> str:
             f"* By part (bytes): {bld.get('bytes_by_part')}.", "",
             "## Coverage (entries with the field)", "", "| Field | Entries | Share |", "|---|---|---|"]
     cov = bld.get("coverage_entries_with_field", {})
-    for k in ("h", "p", "s", "g", "ipa", "ph", "rd", "fm", "ety", "rel"):
+    for k in ("h", "p", "s", "g", "ipa", "ph", "rd", "fm", "ex", "ety", "rel"):
         if k in cov:
             out.append(f"| `{k}` | {cov[k]} | {cov[k] * 100 / e:.1f}% |")
     st = cov.get("sense_total", 0)
@@ -147,6 +155,11 @@ def build_report(work: Path, pack_dir: Path) -> str:
                      ("sense_with_synonyms", "senses with synonyms")):
         if k in cov and st:
             out.append(f"| {label} | {cov[k]} of {st} | {cov[k] * 100 / st:.1f}% |")
+    if "entry_with_any_example" in cov:
+        out.append(f"| entries with any example (sense or Tatoeba) | {cov['entry_with_any_example']} | "
+                   f"{cov['entry_with_any_example'] * 100 / e:.1f}% |")
+    if exr.get("stats"):
+        out += ["", f"Examples: {exr['stats']}"]
     out += ["", f"Links to words the pack lacks, dropped: {bld.get('links_dropped_not_an_entry')}.", "",
             "## Skipped by the converter, by reason", ""]
     for reason, d in conv.get("skipped", {}).items():

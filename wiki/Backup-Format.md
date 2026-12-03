@@ -13,10 +13,12 @@ entries stored, not compressed, and reads stored or deflated entries, so a
 backup unzipped and zipped again by hand still restores. No encryption, no
 zip64, no multi-disk archives.
 
-A backup never holds deck files, nor anything that restricts a profile,
-**except the learner's own private language packages** (#1017), which exist
-nowhere else. After a restore the languages it lists download again, and the
-private packages it holds are installed again.
+A backup never holds the app's deck files, nor anything that restricts a
+profile, **except the learner's own private language packages** (#1017) and
+**the decks the learner added by file or link** (APP-LAYER-003; owner, Q3 of
+the app audit), which exist nowhere else. After a restore the languages it
+lists download again, and the private packages and added decks it holds are
+added again.
 
 ## Parts
 
@@ -29,9 +31,15 @@ private packages it holds are installed again.
 | `downloads.json` | `{"languages": ["bn", "hi"]}`: the languages whose decks were on the phone. |
 | `own-decks.json` | Only when the learner has private language packages, or removed some: `{"packages": [{"id": "fnpd-qaa", "name": "Tiny", "revision": 2, "kind": "new-language", "active": true, "retired": ["fnpd-qaa-0003"], "file": "own-decks/fnpd-qaa.fnzip"}], "tombstones": {"fnpd-qab": ["fnpd-qab-0001"]}}`. `retired` are the card ids an update dropped; `tombstones` are those of packages the learner removed. Both keep a later revision from reusing an id. |
 | `own-decks/<package id>.fnzip` | Each private package as the learner imported it ([Private-Language-Package](Private-Language-Package)). Already compressed, so the backup stores it as it is. |
+| `added-decks.json` | Only when the learner added decks by file or link: `{"decks": [{"id": "hi-en-my-words", "file": "added-decks/hi-en-my-words.yaml"}]}`. |
+| `added-decks/<deck id>.yaml` | Each added deck's file, as it was added. The app reads it by the id, never by `file`; an id that is not letters, digits and single `-` or `_` between them is never written, and is skipped when read. |
 
 A part that is missing reads as empty, and a setting that is not there
-takes its default. A file or key the app does not know is ignored: an older
+takes its default, unless the manifest lists it in `parts`: then the backup
+is not whole and is refused before anything changes (APP-LAYER-002). A deck
+that `added-decks.json` lists whose file is missing makes the backup not
+whole too. A backup from before added decks has no `added-decks.json` and
+restores as before, leaving the added decks on the phone as they are. A file or key the app does not know is ignored: an older
 app restores the log and settings of a backup that has `own-decks`, and leaves
 the packages out. The format `version` stays `1`.
 
@@ -41,6 +49,11 @@ import, so one that no longer passes them (or whose manifest is another
 package than the index says) is left out and logged, and the others come back. A
 restore adds to the packages on the phone, never removes one, and installs a
 package off when turning it on would make a fourth active.
+
+A restore adds each added deck through the same checks as adding it from a
+file: one that no longer passes them (an id the app's own decks now use, a
+card id another deck has) is left out and logged, and the others come back,
+replacing an added deck of the same id.
 
 ## `manifest.json`
 
@@ -59,7 +72,7 @@ package off when turning it on would make a fourth active.
 | `forVersion` | For an `update` backup, the version being downloaded. |
 | `reviews` | How many reviews `log.jsonl` holds, so Recent backups can say without reading the log. |
 | `privateLanguages` | When there are private packages: their names, so the restore screen can say what comes back. |
-| `parts` | The other files in the zip (the `.fnzip` files are listed in `own-decks.json`). |
+| `parts` | The other files in the zip (the `.fnzip` files are listed in `own-decks.json`, the added decks' files in `added-decks.json`). |
 
 ## Kept on the phone
 

@@ -5,7 +5,8 @@ owner decision 9).
 
     python3 tools/dictionary_normalise.py es --work /tmp/dict-work
 
-Reads `<work>/<lang>/entries.jsonl.gz`, writes
+Reads `<work>/<lang>/entries.jsonl.gz` (`entries-examples.jsonl.gz` when the
+language has a Tatoeba source), writes
 `<work>/<lang>/entries-normalised.jsonl.gz` and `normalise-report.json`.
 
 * `ipa`: the broad IPA, from `tools/transcribe.py` (`transcribe(headword,
@@ -127,7 +128,7 @@ def main(argv: list[str]) -> int:
         print(e, file=sys.stderr)
         return 2
     work = dl.work_dir(args.work, cfg["language"])
-    entries, report = normalise(cfg, dl.read_jsonl_gz(work / "entries.jsonl.gz"))
+    entries, report = normalise(cfg, dl.read_jsonl_gz(dl.entries_path(work, cfg)))
     dl.gz_write(work / "entries-normalised.jsonl.gz",
                 "".join(dl.jdump(e) + "\n" for e in entries).encode("utf-8"))
     report["measure"] = m.done()
