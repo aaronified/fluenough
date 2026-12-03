@@ -176,6 +176,20 @@ void main() {
       expect(report['other-answers-1000']!.have, 0);
       expect(report['level-a1']!.have, 0);
     });
+
+    test('placement credit merged from another phone after an answer is no '
+        'answer, no streak day and no knowledge', () {
+      final facts = courseFacts();
+      final log = FixtureLog(_start);
+      log.answer('zz-201', log.day(0));
+      log.mergedCredit('zz-201', log.day(1));
+      log.mergedCredit('zz-201', log.day(2));
+      final report = _evaluate(log, facts);
+      expect(report['other-answers-1000']!.have, 1);
+      expect(report['other-streak-3']!.have, 1);
+      expect(report['other-streak-3']!.isEarned, isFalse);
+      expect(KnownHistory.of(log.events).cardKnownAt('zz-201'), isNull);
+    });
   });
 
   group('word counts', () {
@@ -539,10 +553,12 @@ void main() {
       final log = FixtureLog(_start);
       _knowAll(log, facts.cardIdsUpTo(20));
       log.answer('yy-1', log.day(3));
+      log.answer('zz-201', log.day(40), script: 'latn');
+      log.mergedCredit('zz-201', log.day(41));
       final job = AchievementJob(
         language: 'zz',
         facts: facts,
-        log: log.events,
+        log: PackedLog.of(log.events),
         parameters: const <DrillMode, List<double>>{},
       );
       final inPlace = await achievementsInPlace(job);
@@ -552,6 +568,8 @@ void main() {
           (x.def.id, x.status, x.have, x.need, x.earnedAt),
       ];
       expect(shown(onIsolate), shown(inPlace));
+      // Packed for the trip, the log gives the report the events give.
+      expect(shown(inPlace), shown(_evaluate(log, facts)));
       expect(inPlace['level-a1']!.status, AchievementStatus.earned);
     });
   });

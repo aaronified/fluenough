@@ -176,6 +176,27 @@ class FixtureLog {
     answer(card, day(onDay + 1, hour), mode: mode);
   }
 
+  /// Placement credit for [card] from another phone's log, merged after the
+  /// answers this one gave: the shape of credit, with the state before it.
+  void mergedCredit(String card, DateTime at) {
+    final key = '$card|${DrillMode.recognition.name}';
+    final before = _states[key];
+    final after = Fsrs.next(before, 5, now: at);
+    _states[key] = after;
+    _events.add(
+      ReviewEvent(
+        at: at,
+        deckId: 'zz-core',
+        cardId: card,
+        mode: DrillMode.recognition,
+        grade: 5,
+        elapsed: Duration.zero,
+        before: before,
+        after: after,
+      ),
+    );
+  }
+
   /// A placement credit for [card]: grade 5, no time taken, no answer.
   void credit(String card, DateTime at) {
     _events.add(

@@ -42,8 +42,8 @@ class AchievementJob {
 
   /// Every answer in every language, oldest first: streaks and answer counts
   /// are the app's, and a language's own reviews are cut from it by the
-  /// evaluator.
-  final List<ReviewEvent> log;
+  /// evaluator. Packed, so that it crosses to the isolate as a few blocks.
+  final PackedLog log;
 
   /// The parameters that schedule each mode in [language], so that "known"
   /// here is Progress's known.
@@ -60,7 +60,7 @@ class AchievementJob {
 AchievementReport computeAchievements(AchievementJob job) {
   List<double> parametersOf(ReviewEvent e) => job.parameters[e.mode] ?? Fsrs.w;
   return evaluateAchievements(
-    log: job.log,
+    log: job.log.events,
     facts: job.facts,
     parametersOf: parametersOf,
     earnedBefore: job.earnedBefore,
@@ -95,9 +95,9 @@ Future<AchievementReport> achievementsInIsolate(AchievementJob job) async {
 /// and notifies when done. Until the first is back [of] returns null. One job
 /// runs at a time for each language: asked again while one runs, the holder
 /// works out only the latest once it ends. Nothing here walks the log or the
-/// cards on the UI isolate except the one pass that copies the log into the
-/// job, and the facts, built once for as long as the language's decks are the
-/// same ones.
+/// cards on the UI isolate except the pass that packs the answers given since
+/// the last job ([PackedLog]), and the facts, built once for as long as the
+/// language's decks are the same ones.
 ///
 /// **Rate limit (#323).** Nothing here listens to the review log: a report is
 /// worked out only when a screen asks for it with [of], and the screens that
@@ -255,13 +255,51 @@ class AchievementsHolder extends ChangeNotifier {
         if (language != null) ...settings.achievementsEarnedOf(language),
       },
       facts: language == null ? null : achievementFactsOf(_state, language),
-      log: <ReviewEvent>[...progress.log.answered],
+      log: _packedLog(),
       parameters: <DrillMode, List<double>>{
         if (language != null)
           for (final mode in DrillMode.values)
             mode: progress.parameters.of(language, mode),
       },
     );
+  }
+
+  // The answers packed for the jobs (APP-LAYER-007), kept so that a new
+  // answer packs only itself: the log grows at its end, and anything else
+  // (an import, a restore, a replay) makes new events, which packs it again.
+  final PackedLogBuilder _packed = PackedLogBuilder();
+  Object? _packedStore;
+  int _packedSeen = 0;
+  ReviewEvent? _packedLast;
+  int _packedEvents = 0;
+
+  /// How many answers were packed for a job so far, for the tests: an answer
+  /// adds one, never the whole log again.
+  @visibleForTesting
+  int get packedEvents => _packedEvents;
+
+  PackedLog _packedLog() {
+    final progress = _state.progress;
+    final log = progress.log;
+    final seen = _packedSeen;
+    final grown =
+        identical(progress, _packedStore) &&
+        log.length >= seen &&
+        (seen == 0 || identical(log[seen - 1], _packedLast));
+    if (!grown) {
+      _packed.clear();
+      _packedStore = progress;
+      _packedSeen = 0;
+    }
+    for (var i = _packedSeen; i < log.length; i++) {
+      final e = log[i];
+      if (e.isView) continue;
+      _packed.add(e);
+      _packedEvents++;
+    }
+    _packedSeen = log.length;
+    _packedLast = log.isEmpty ? null : log.last;
+    return _packed.build();
   }
 
   @override
@@ -375,4 +413,192 @@ AchievementDeck _deckFacts(DeckEntry entry, bool isScript) {
 int _modeMask(Card card) {
   final modes = card.modesIn(ttsAvailable: true, speechAvailable: true);
   return AchievementCard.maskOf(modes.where(DrillMode.vocabulary.contains));
+}
+
+/// The answers the achievements read, packed for the trip to an isolate
+/// (APP-LAYER-007): a few typed lists, each copied as one block, in place of
+/// a graph of events and their states, copied object by object on the UI
+/// isolate. Only what the rules read is kept: the card, its skill and
+/// script, the moment, the grade, whether it has the shape of placement
+/// credit, and the stability and last review of the state before it.
+///
+/// The web build packs too (in place, on the one isolate there), so every
+/// list must be one JavaScript has: no `Int64List` or `Uint64List`. The
+/// moments are kept as doubles, exact for any microsecond count below 2^53
+/// (the year 2255).
+class PackedLog {
+  const PackedLog._({
+    required this.cardIds,
+    required this.scripts,
+    required this.card,
+    required this.script,
+    required this.mode,
+    required this.grade,
+    required this.flags,
+    required this.at,
+    required this.stability,
+    required this.lastReviewAt,
+  });
+
+  /// [events], packed at once.
+  factory PackedLog.of(Iterable<ReviewEvent> events) =>
+      (PackedLogBuilder()..addAll(events)).build();
+
+  /// The card ids, each once; [card] indexes them.
+  final List<String> cardIds;
+
+  /// The scripts, each once; [script] indexes them, -1 for none.
+  final List<String> scripts;
+
+  final Int32List card;
+  final Int32List script;
+
+  /// [DrillMode.index].
+  final Uint8List mode;
+  final Uint8List grade;
+
+  /// [_credit], [_before], [_atUtc] and [_lastUtc].
+  final Uint8List flags;
+
+  /// Microseconds since the epoch, as doubles (web-safe; exact).
+  final Float64List at;
+
+  /// Of the state before, where [_before] is set; [lastReviewAt] in
+  /// microseconds since the epoch, as [at] is.
+  final Float64List stability;
+  final Float64List lastReviewAt;
+
+  static const int _credit = 1;
+  static const int _before = 2;
+  static const int _atUtc = 4;
+  static const int _lastUtc = 8;
+  static const Duration _aMoment = Duration(milliseconds: 1);
+
+  /// How many answers it holds.
+  int get length => card.length;
+
+  /// The answers as events the evaluator reads. What the rules do not read
+  /// is left empty: no deck, and no state after.
+  List<ReviewEvent> get events => <ReviewEvent>[
+    for (var i = 0; i < length; i++) _event(i),
+  ];
+
+  ReviewEvent _event(int i) {
+    final f = flags[i];
+    FsrsState? before;
+    if ((f & _before) != 0) {
+      final last = DateTime.fromMicrosecondsSinceEpoch(
+        lastReviewAt[i].toInt(),
+        isUtc: (f & _lastUtc) != 0,
+      );
+      before = FsrsState(
+        stability: stability[i],
+        difficulty: 0,
+        intervalDays: 0,
+        dueAt: last,
+        lastReviewAt: last,
+      );
+    }
+    final s = script[i];
+    final utc = (f & _atUtc) != 0;
+    // No time and no answer is the shape of credit; any other answer is
+    // given a moment, which is all the rules read of its time.
+    final credit = (f & _credit) != 0;
+    return ReviewEvent(
+      at: DateTime.fromMicrosecondsSinceEpoch(at[i].toInt(), isUtc: utc),
+      deckId: '',
+      cardId: cardIds[card[i]],
+      mode: DrillMode.values[mode[i]],
+      grade: grade[i],
+      elapsed: credit ? Duration.zero : _aMoment,
+      script: s < 0 ? null : scripts[s],
+      before: before,
+      after: before ?? _noState,
+    );
+  }
+}
+
+final FsrsState _noState = FsrsState(
+  stability: 0,
+  difficulty: 0,
+  intervalDays: 0,
+  dueAt: DateTime.utc(1970),
+  lastReviewAt: DateTime.utc(1970),
+);
+
+/// Packs answers one at a time into a [PackedLog].
+class PackedLogBuilder {
+  final Map<String, int> _cardIndex = <String, int>{};
+  final List<String> _cards = <String>[];
+  final Map<String, int> _scriptIndex = <String, int>{};
+  final List<String> _scripts = <String>[];
+  final List<int> _card = <int>[];
+  final List<int> _script = <int>[];
+  final List<int> _mode = <int>[];
+  final List<int> _grade = <int>[];
+  final List<int> _flags = <int>[];
+  final List<double> _at = <double>[];
+  final List<double> _stability = <double>[];
+  final List<double> _last = <double>[];
+
+  int _cardAt(String id) => _cardIndex[id] ??= (_cards..add(id)).length - 1;
+
+  int _scriptAt(String s) => _scriptIndex[s] ??= (_scripts..add(s)).length - 1;
+
+  void add(ReviewEvent e) {
+    final before = e.before;
+    final script = e.script;
+    _card.add(_cardAt(e.cardId));
+    _script.add(script == null ? -1 : _scriptAt(script));
+    _mode.add(e.mode.index);
+    _grade.add(e.grade);
+    var flags = 0;
+    if (e.hasCreditShape) flags |= PackedLog._credit;
+    if (before != null) flags |= PackedLog._before;
+    if (e.at.isUtc) flags |= PackedLog._atUtc;
+    if (before?.lastReviewAt.isUtc ?? false) flags |= PackedLog._lastUtc;
+    _flags.add(flags);
+    _at.add(e.at.microsecondsSinceEpoch.toDouble());
+    _stability.add(before?.stability ?? 0);
+    _last.add(before?.lastReviewAt.microsecondsSinceEpoch.toDouble() ?? 0);
+  }
+
+  void addAll(Iterable<ReviewEvent> events) {
+    for (final e in events) {
+      add(e);
+    }
+  }
+
+  void clear() {
+    for (final list in <List<Object>>[
+      _cards,
+      _scripts,
+      _card,
+      _script,
+      _mode,
+      _grade,
+      _flags,
+      _at,
+      _stability,
+      _last,
+    ]) {
+      list.clear();
+    }
+    _cardIndex.clear();
+    _scriptIndex.clear();
+  }
+
+  /// What was added so far, as a [PackedLog] of its own.
+  PackedLog build() => PackedLog._(
+    cardIds: List<String>.of(_cards),
+    scripts: List<String>.of(_scripts),
+    card: Int32List.fromList(_card),
+    script: Int32List.fromList(_script),
+    mode: Uint8List.fromList(_mode),
+    grade: Uint8List.fromList(_grade),
+    flags: Uint8List.fromList(_flags),
+    at: Float64List.fromList(_at),
+    stability: Float64List.fromList(_stability),
+    lastReviewAt: Float64List.fromList(_last),
+  );
 }
