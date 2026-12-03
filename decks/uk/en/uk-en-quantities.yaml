@@ -1,0 +1,352 @@
+schema: 1
+id: "uk-en-quantities"
+kind: "layer"
+core: "uk-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Quantities"
+license: "CC-BY-SA-4.0"
+description: "Amounts and measures: quantity, a lot, a little, several, more, less, most, enough, half, a pair, and the units of weight, length and volume: a kilogram, a meter, a liter, a bottle, a glass. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-1790":
+    native: "quantity, number, amount"
+    notes:
+      "n1": "кількість (kilkist) is 'quantity, number, amount' (feminine). Яка кількість (Yaka kilkist)? asks 'what amount?'."
+    examples:
+      "Яка кількість?":
+        native: "What quantity?"
+        bases:
+          "Яка": "which, what"
+          "кількість": "quantity"
+  "uk-1791":
+    native: "maximum"
+    notes:
+      "n1": "максимум (maksymum) is 'maximum' (masculine). Its opposite is мінімум (minimum)."
+    examples:
+      "Це максимум.":
+        native: "This is the maximum."
+        bases:
+          "Це": "this"
+          "максимум": "maximum"
+  "uk-1792":
+    native: "minimum"
+    notes:
+      "n1": "мінімум (minimum) is 'minimum' (masculine). Its opposite is максимум (maximum)."
+    examples:
+      "Це мінімум.":
+        native: "This is the minimum."
+        bases:
+          "Це": "this"
+          "мінімум": "minimum"
+  "uk-1793":
+    native: "centimeter"
+    notes:
+      "n1": "сантиметр (santymetr) is 'centimeter' (masculine). A metre is метр (metr), in this unit."
+    examples:
+      "Це сантиметр.":
+        native: "This is a centimeter."
+        bases:
+          "Це": "this"
+          "сантиметр": "centimeter"
+  "uk-1794":
+    native: "ton"
+    notes:
+      "n1": "тонна (tonna) is 'ton' (feminine)."
+    examples:
+      "Це тонна.":
+        native: "This is a ton."
+        bases:
+          "Це": "this"
+          "тонна": "ton"
+  "uk-1795":
+    native: "dozen"
+    notes:
+      "n1": "дюжина (diuzhyna) is 'dozen' (feminine)."
+    examples:
+      "Це дюжина.":
+        native: "This is a dozen."
+        bases:
+          "Це": "this"
+          "дюжина": "dozen"
+  "uk-1796":
+    native: "several, a few"
+    notes:
+      "n1": "кілька (kilka) is 'several, a few'. It takes a noun in the genitive: кілька слів (a few words). Alone it means 'a few of them'."
+    examples:
+      "Я знаю кілька.":
+        native: "I know a few."
+        bases:
+          "Я": "I"
+          "знаю": "know"
+          "кілька": "several, a few"
+  "uk-1797":
+    native: "much, a lot"
+    notes:
+      "n1": "багато (bahato) is 'much, a lot'. With a noun it takes the genitive: багато води (a lot of water)."
+    examples:
+      "Я багато думаю.":
+        native: "I think a lot."
+        bases:
+          "Я": "I"
+          "багато": "much, a lot"
+          "думаю": "think"
+  "uk-1798":
+    native: "a little, few"
+    notes:
+      "n1": "мало (malo) is 'a little, few'. Compare трохи (a little), an adverb in the adverbs unit."
+    examples:
+      "Я мало їм.":
+        native: "I eat little."
+        bases:
+          "Я": "I"
+          "мало": "a little, few"
+          "їм": "eat"
+  "uk-1799":
+    native: "so much, so many"
+    notes:
+      "n1": "стільки (stilky) is 'so much, so many'."
+    examples:
+      "Я їм стільки.":
+        native: "I eat so much."
+        bases:
+          "Я": "I"
+          "їм": "eat"
+          "стільки": "so much"
+  "uk-1800":
+    native: "enough"
+    notes:
+      "n1": "достатньо (dostatno) is 'enough'. With a noun it takes the genitive."
+    examples:
+      "Це достатньо.":
+        native: "This is enough."
+        bases:
+          "Це": "this"
+          "достатньо": "enough"
+  "uk-1801":
+    native: "half"
+    notes:
+      "n1": "половина (polovyna) is 'half' (feminine)."
+    examples:
+      "Це половина.":
+        native: "This is half."
+        bases:
+          "Це": "this"
+          "половина": "half"
+  "uk-1802":
+    native: "quarter, fourth"
+    notes:
+      "n1": "чверть (chvert) is 'quarter', one of four equal parts (feminine)."
+    examples:
+      "Це чверть.":
+        native: "This is a quarter."
+        bases:
+          "Це": "this"
+          "чверть": "quarter"
+  "uk-1803":
+    native: "pair, couple"
+    notes:
+      "n1": "пара (para) is 'pair, couple' (feminine)."
+    examples:
+      "Це пара.":
+        native: "This is a pair."
+        bases:
+          "Це": "this"
+          "пара": "pair, couple"
+  "uk-1804":
+    native: "more"
+    notes:
+      "n1": "більше (bilshe) is 'more'. Its opposite is менше (less)."
+    examples:
+      "Я їм більше.":
+        native: "I eat more."
+        bases:
+          "Я": "I"
+          "їм": "eat"
+          "більше": "more"
+  "uk-1805":
+    native: "less, fewer"
+    notes:
+      "n1": "менше (menshe) is 'less, fewer'. Its opposite is більше (more)."
+    examples:
+      "Я п'ю менше.":
+        native: "I drink less."
+        bases:
+          "Я": "I"
+          "п'ю": "drink"
+          "менше": "less"
+  "uk-1806":
+    native: "the most"
+    notes:
+      "n1": "найбільше (naibilshe) is 'the most'. It is the superlative of багато (bahato)."
+    examples:
+      "Я їм найбільше.":
+        native: "I eat the most."
+        bases:
+          "Я": "I"
+          "їм": "eat"
+          "найбільше": "the most"
+  "uk-1807":
+    native: "all, everyone"
+    notes:
+      "n1": "усі (usi) is the plural 'all, everyone'. The pronouns unit has весь (all, the whole) and усе (all, everything)."
+    examples:
+      "Усі тут.":
+        native: "Everyone is here."
+        bases:
+          "Усі": "all, everyone"
+          "тут": "here"
+  "uk-1808":
+    native: "portion, serving"
+    notes:
+      "n1": "порція (portsiia) is 'portion, serving' (feminine)."
+    examples:
+      "Це порція їжі.":
+        native: "This is a portion of food."
+        bases:
+          "Це": "this"
+          "порція": "portion"
+          "їжі": "food"
+  "uk-1809":
+    native: "liter"
+    notes:
+      "n1": "літр (litr) is 'liter' (masculine). Літр води (Litr vody) is a liter of water; води (vody) is the genitive of вода (voda)."
+    examples:
+      "Це літр води.":
+        native: "This is a liter of water."
+        bases:
+          "Це": "this"
+          "літр": "liter"
+          "води": "water"
+  "uk-1810":
+    native: "kilogram"
+    notes:
+      "n1": "кілограм (kilohram) is 'kilogram' (masculine)."
+    examples:
+      "Це кілограм.":
+        native: "This is a kilogram."
+        bases:
+          "Це": "this"
+          "кілограм": "kilogram"
+  "uk-1811":
+    native: "gram"
+    notes:
+      "n1": "грам (hram) is 'gram' (masculine)."
+    examples:
+      "Це грам.":
+        native: "This is a gram."
+        bases:
+          "Це": "this"
+          "грам": "gram"
+  "uk-1812":
+    native: "meter"
+    notes:
+      "n1": "метр (metr) is 'meter' (masculine). Compare сантиметр (centimeter)."
+    examples:
+      "Це метр.":
+        native: "This is a meter."
+        bases:
+          "Це": "this"
+          "метр": "meter"
+  "uk-1813":
+    native: "kilometer"
+    notes:
+      "n1": "кілометр (kilometr) is 'kilometer' (masculine)."
+    examples:
+      "Це кілометр.":
+        native: "This is a kilometer."
+        bases:
+          "Це": "this"
+          "кілометр": "kilometer"
+  "uk-1814":
+    native: "glass (for drinking)"
+    notes:
+      "n1": "склянка (sklianka) is a drinking glass (feminine). Склянка води (Sklianka vody) is a glass of water."
+    examples:
+      "Це склянка води.":
+        native: "This is a glass of water."
+        bases:
+          "Це": "this"
+          "склянка": "glass"
+          "води": "water"
+  "uk-1815":
+    native: "bottle"
+    notes:
+      "n1": "пляшка (pliashka) is 'bottle' (feminine). Пляшка порожня (Pliashka porozhnia) is 'the bottle is empty'."
+    examples:
+      "Це пляшка.":
+        native: "This is a bottle."
+        bases:
+          "Це": "this"
+          "пляшка": "bottle"
+  "uk-1816":
+    native: "piece, bit"
+    notes:
+      "n1": "шматок (shmatok) is 'piece, bit' (masculine). Шматок їжі (Shmatok yizhi) is a piece of food; їжі (yizhi) is the genitive of їжа (yizha)."
+    examples:
+      "Це шматок їжі.":
+        native: "This is a piece of food."
+        bases:
+          "Це": "this"
+          "шматок": "piece"
+          "їжі": "food"
+  "uk-1817":
+    native: "box"
+    notes:
+      "n1": "коробка (korobka) is 'box' (feminine), mostly one made of cardboard."
+    examples:
+      "Це коробка.":
+        native: "This is a box."
+        bases:
+          "Це": "this"
+          "коробка": "box"
+  "uk-1818":
+    native: "heap, pile"
+    notes:
+      "n1": "купа (kupa) is 'heap, pile' (feminine), a large amount piled up."
+    examples:
+      "Це купа.":
+        native: "This is a pile."
+        bases:
+          "Це": "this"
+          "купа": "heap, pile"
+  "uk-1819":
+    native: "part"
+    notes:
+      "n1": "частина (chastyna) is 'part' (feminine)."
+    examples:
+      "Це частина.":
+        native: "This is a part."
+        bases:
+          "Це": "this"
+          "частина": "part"
+  "uk-1820":
+    native: "percent"
+    notes:
+      "n1": "відсоток (vidsotok) is 'percent' (masculine)."
+    examples:
+      "Це відсоток.":
+        native: "This is a percent."
+        bases:
+          "Це": "this"
+          "відсоток": "percent"
+  "uk-1821":
+    native: "full"
+    notes:
+      "n1": "повний (povnyi) is 'full'. The feminine is повна (povna): Склянка повна (the glass is full)."
+    examples:
+      "Склянка повна.":
+        native: "The glass is full."
+        bases:
+          "Склянка": "glass"
+          "повна": "full"
+  "uk-1822":
+    native: "empty"
+    notes:
+      "n1": "порожній (porozhnii) is 'empty'. The feminine is порожня (porozhnia): Пляшка порожня (the bottle is empty)."
+    examples:
+      "Пляшка порожня.":
+        native: "The bottle is empty."
+        bases:
+          "Пляшка": "bottle"
+          "порожня": "empty"

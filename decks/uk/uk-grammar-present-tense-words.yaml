@@ -1,0 +1,69 @@
+# Unit 19 (uk-grammar-present-tense). Verbs the present-tense table needs that no earlier unit teaches. Sources read: en.wikipedia.org 'Ukrainian grammar' (the present endings of the first and second conjugation) and each verb's en.wiktionary.org entry (headword stress, conjugation table, aspect partner).
+schema: 1
+id: "uk-grammar-present-tense-words"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "uk-0520"
+    target: "розуміти"
+    reading: "rozumity"
+    ipa: "rɔzuˈmitɪ"
+    pos: "verb"
+    tags: ["grammar", "present"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B7%D1%83%D0%BC%D1%96%D1%82%D0%B8" }
+    bases: "self"
+    examples:
+      - { target: "Я розумію.", reading: "Ya rozumiiu.", ipa: "jɑ rɔzuˈmiju", bases: [{ word: "Я", ref: "uk-0103" }, { word: "розумію", base: "розуміти", reading: "rozumity" }] }
+      - { target: "Ти розумієш?", reading: "Ty rozumiiesh?", ipa: "tɪ rɔzuˈmijɛʃ", bases: [{ word: "Ти", ref: "uk-0104" }, { word: "розумієш", base: "розуміти", reading: "rozumity" }] }
+  - id: "uk-0521"
+    target: "робити"
+    reading: "robyty"
+    ipa: "rɔˈbɪtɪ"
+    pos: "verb"
+    tags: ["grammar", "present"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B1%D0%B8%D1%82%D0%B8" }
+    bases: "self"
+    examples:
+      - { target: "Що ти робиш?", reading: "Shcho ty robysh?", ipa: "ʃtʃɔ tɪ ˈrɔbɪʃ", bases: [{ word: "Що", ref: "uk-0130" }, { word: "ти", ref: "uk-0104" }, { word: "робиш", base: "робити", reading: "robyty" }] }
+      - { target: "Він робить.", reading: "Vin robyt.", ipa: "ʋin ˈrɔbɪtʲ", bases: [{ word: "Він", ref: "uk-0105" }, { word: "робить", base: "робити", reading: "robyty" }] }
+  - id: "uk-0522"
+    target: "читати"
+    reading: "chytaty"
+    ipa: "tʃɪˈtɑtɪ"
+    pos: "verb"
+    tags: ["grammar", "present"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D1%87%D0%B8%D1%82%D0%B0%D1%82%D0%B8" }
+    bases: "self"
+    examples:
+      - { target: "Я читаю.", reading: "Ya chytaiu.", ipa: "jɑ tʃɪˈtɑju", bases: [{ word: "Я", ref: "uk-0103" }, { word: "читаю", base: "читати", reading: "chytaty" }] }
+      - { target: "Ми читаємо.", reading: "My chytaiemo.", ipa: "mɪ tʃɪˈtɑjɛmɔ", bases: [{ word: "Ми", ref: "uk-0107" }, { word: "читаємо", base: "читати", reading: "chytaty" }] }
+  - id: "uk-0523"
+    target: "хотіти"
+    reading: "khotity"
+    ipa: "xɔˈtʲitɪ"
+    pos: "verb"
+    tags: ["grammar", "present"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D1%85%D0%BE%D1%82%D1%96%D1%82%D0%B8" }
+    bases: "self"
+    examples:
+      - { target: "Я хочу.", reading: "Ya khochu.", ipa: "jɑ ˈxɔtʃu", bases: [{ word: "Я", ref: "uk-0103" }, { word: "хочу", base: "хотіти", reading: "khotity" }] }
+      - { target: "Вона хоче.", reading: "Vona khoche.", ipa: "ʋɔˈnɑ ˈxɔtʃɛ", bases: [{ word: "Вона", ref: "uk-0106" }, { word: "хоче", base: "хотіти", reading: "khotity" }] }
+  - id: "uk-0524"
+    target: "могти"
+    reading: "mohty"
+    ipa: "mɔɦˈtɪ"
+    pos: "verb"
+    tags: ["grammar", "present"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%BC%D0%BE%D0%B3%D1%82%D0%B8" }
+    bases: "self"
+    examples:
+      - { target: "Я можу.", reading: "Ya mozhu.", ipa: "jɑ ˈmɔʒu", bases: [{ word: "Я", ref: "uk-0103" }, { word: "можу", base: "могти", reading: "mohty" }] }
+      - { target: "Ми можемо.", reading: "My mozhemo.", ipa: "mɪ ˈmɔʒɛmɔ", bases: [{ word: "Ми", ref: "uk-0107" }, { word: "можемо", base: "могти", reading: "mohty" }] }

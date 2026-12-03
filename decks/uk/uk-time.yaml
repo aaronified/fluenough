@@ -1,0 +1,270 @@
+schema: 1
+id: "uk-time"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-1930"
+    target: "час"
+    reading: "chas"
+    ipa: "tʃɑs"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Який зараз час?", reading: "Yakyi zaraz chas?", ipa: "jɑˈkɪj ˈzɑrɑz tʃɑs", bases: [{ word: "Який", base: "який", reading: "yakyi" }, { word: "зараз", base: "зараз", reading: "zaraz" }, { word: "час", base: "час", reading: "chas" }] }
+  - id: "uk-1931"
+    target: "година"
+    reading: "hodyna"
+    ipa: "ɦɔˈdɪnɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це година.", reading: "Tse hodyna.", ipa: "tsɛ ɦɔˈdɪnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "година", base: "година", reading: "hodyna" }] }
+      - { target: "Яка година?", reading: "Yaka hodyna?", ipa: "jɑˈkɑ ɦɔˈdɪnɑ", bases: [{ word: "Яка", base: "який", reading: "yaka" }, { word: "година", base: "година", reading: "hodyna" }] }
+  - id: "uk-1932"
+    target: "хвилина"
+    reading: "khvylyna"
+    ipa: "xʋɪˈlɪnɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це хвилина.", reading: "Tse khvylyna.", ipa: "tsɛ xʋɪˈlɪnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "хвилина", base: "хвилина", reading: "khvylyna" }] }
+  - id: "uk-1933"
+    target: "секунда"
+    reading: "sekunda"
+    ipa: "sɛˈkundɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це секунда.", reading: "Tse sekunda.", ipa: "tsɛ sɛˈkundɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "секунда", base: "секунда", reading: "sekunda" }] }
+  - id: "uk-1934"
+    target: "день"
+    reading: "den"
+    ipa: "dɛnʲ"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це добрий день.", reading: "Tse dobryi den.", ipa: "tsɛ ˈdɔbrɪj dɛnʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "добрий", base: "добрий", reading: "dobryi" }, { word: "день", base: "день", reading: "den" }] }
+  - id: "uk-1935"
+    target: "ніч"
+    reading: "nich"
+    ipa: "nʲitʃ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Добра ніч.", reading: "Dobra nich.", ipa: "dɔbˈrɑ nʲitʃ", bases: [{ word: "Добра", base: "добрий", reading: "dobra" }, { word: "ніч", base: "ніч", reading: "nich" }] }
+  - id: "uk-1936"
+    target: "ранок"
+    reading: "ranok"
+    ipa: "ˈrɑnɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це ранок.", reading: "Tse ranok.", ipa: "tsɛ ˈrɑnɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ранок", base: "ранок", reading: "ranok" }] }
+  - id: "uk-1937"
+    target: "вечір"
+    reading: "vechir"
+    ipa: "ˈʋɛtʃir"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Добрий вечір.", reading: "Dobryi vechir.", ipa: "ˈdɔbrɪj ˈʋɛtʃir", bases: [{ word: "Добрий", base: "добрий", reading: "dobryi" }, { word: "вечір", base: "вечір", reading: "vechir" }] }
+  - id: "uk-1938"
+    target: "тиждень"
+    reading: "tyzhden"
+    ipa: "ˈtɪʒdɛnʲ"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це тиждень.", reading: "Tse tyzhden.", ipa: "tsɛ ˈtɪʒdɛnʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "тиждень", base: "тиждень", reading: "tyzhden" }] }
+  - id: "uk-1939"
+    target: "місяць"
+    reading: "misiats"
+    ipa: "ˈmisʲɑtsʲ"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це місяць.", reading: "Tse misiats.", ipa: "tsɛ ˈmisʲɑtsʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "місяць", base: "місяць", reading: "misiats" }] }
+  - id: "uk-1940"
+    target: "рік"
+    reading: "rik"
+    ipa: "rʲik"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це рік.", reading: "Tse rik.", ipa: "tsɛ rʲik", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "рік", base: "рік", reading: "rik" }] }
+  - id: "uk-1941"
+    target: "сьогодні"
+    reading: "sohodni"
+    ipa: "sʲɔˈɦɔdʲnʲi"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я тут сьогодні.", reading: "Ya tut sohodni.", ipa: "jɑ tut sʲɔˈɦɔdʲnʲi", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "тут", base: "тут", reading: "tut" }, { word: "сьогодні", base: "сьогодні", reading: "sohodni" }] }
+  - id: "uk-1942"
+    target: "вчора"
+    reading: "vchora"
+    ipa: "ˈʋtʃɔrɑ"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Сьогодні, вчора, завтра.", reading: "Sohodni, vchora, zavtra.", ipa: "sʲɔˈɦɔdʲnʲi ˈʋtʃɔrɑ ˈzɑʋtrɑ", bases: [{ word: "Сьогодні", base: "сьогодні", reading: "sohodni" }, { word: "вчора", base: "вчора", reading: "vchora" }, { word: "завтра", base: "завтра", reading: "zavtra" }] }
+  - id: "uk-1943"
+    target: "завтра"
+    reading: "zavtra"
+    ipa: "ˈzɑʋtrɑ"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Завтра я тут.", reading: "Zavtra ya tut.", ipa: "ˈzɑʋtrɑ jɑ tut", bases: [{ word: "Завтра", base: "завтра", reading: "zavtra" }, { word: "я", base: "я", reading: "ya" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1944"
+    target: "пізно"
+    reading: "pizno"
+    ipa: "ˈpiznɔ"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я сплю пізно.", reading: "Ya spliu pizno.", ipa: "jɑ splʲu ˈpiznɔ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "сплю", base: "спати", reading: "spliu" }, { word: "пізно", base: "пізно", reading: "pizno" }] }
+  - id: "uk-1945"
+    target: "рано"
+    reading: "rano"
+    ipa: "ˈrɑnɔ"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я іду рано.", reading: "Ya idu rano.", ipa: "jɑ iˈdu ˈrɑnɔ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "іду", base: "іти", reading: "idu" }, { word: "рано", base: "рано", reading: "rano" }] }
+  - id: "uk-1946"
+    target: "понеділок"
+    reading: "ponedilok"
+    ipa: "pɔnɛˈdʲilɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це понеділок.", reading: "Tse ponedilok.", ipa: "tsɛ pɔnɛˈdʲilɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "понеділок", base: "понеділок", reading: "ponedilok" }] }
+  - id: "uk-1947"
+    target: "неділя"
+    reading: "nedilia"
+    ipa: "nɛˈdʲilʲɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це неділя.", reading: "Tse nedilia.", ipa: "tsɛ nɛˈdʲilʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "неділя", base: "неділя", reading: "nedilia" }] }
+  - id: "uk-1948"
+    target: "вихідний"
+    reading: "vykhidnyi"
+    ipa: "ʋɪxʲidˈnɪj"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Сьогодні вихідний.", reading: "Sohodni vykhidnyi.", ipa: "sʲɔˈɦɔdʲnʲi ʋɪxʲidˈnɪj", bases: [{ word: "Сьогодні", base: "сьогодні", reading: "sohodni" }, { word: "вихідний", base: "вихідний", reading: "vykhidnyi" }] }
+  - id: "uk-1949"
+    target: "вівторок"
+    reading: "vivtorok"
+    ipa: "ʋiʋˈtɔrɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Сьогодні вівторок.", reading: "Sohodni vivtorok.", ipa: "sʲɔˈɦɔdʲnʲi ʋiʋˈtɔrɔk", bases: [{ word: "Сьогодні", base: "сьогодні", reading: "sohodni" }, { word: "вівторок", base: "вівторок", reading: "vivtorok" }] }
+  - id: "uk-1950"
+    target: "середа"
+    reading: "sereda"
+    ipa: "sɛrɛˈdɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Завтра середа.", reading: "Zavtra sereda.", ipa: "ˈzɑʋtrɑ sɛrɛˈdɑ", bases: [{ word: "Завтра", base: "завтра", reading: "zavtra" }, { word: "середа", base: "середа", reading: "sereda" }] }
+  - id: "uk-1951"
+    target: "четвер"
+    reading: "chetver"
+    ipa: "tʃɛtˈʋɛr"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Сьогодні четвер.", reading: "Sohodni chetver.", ipa: "sʲɔˈɦɔdʲnʲi tʃɛtˈʋɛr", bases: [{ word: "Сьогодні", base: "сьогодні", reading: "sohodni" }, { word: "четвер", base: "четвер", reading: "chetver" }] }
+  - id: "uk-1952"
+    target: "субота"
+    reading: "subota"
+    ipa: "suˈbɔtɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Сьогодні субота.", reading: "Sohodni subota.", ipa: "sʲɔˈɦɔdʲnʲi suˈbɔtɑ", bases: [{ word: "Сьогодні", base: "сьогодні", reading: "sohodni" }, { word: "субота", base: "субота", reading: "subota" }] }
+  - id: "uk-1953"
+    target: "доба"
+    reading: "doba"
+    ipa: "dɔˈbɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Доба — це день і ніч.", reading: "Doba — tse den i nich.", ipa: "ˈdɔbɑ tsɛ dɛnʲ i nʲitʃ", bases: [{ word: "Доба", base: "доба", reading: "doba" }, { word: "це", base: "це", reading: "tse" }, { word: "день", base: "день", reading: "den" }, { word: "і", base: "і", reading: "i" }, { word: "ніч", base: "ніч", reading: "nich" }] }

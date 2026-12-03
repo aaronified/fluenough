@@ -1,0 +1,134 @@
+schema: 1
+id: "uk-questions"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-1300"
+    target: "хто"
+    reading: "khto"
+    ipa: "xtɔ"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Хто це?", reading: "Khto tse?", ipa: "xtɔ tsɛ", bases: [{ word: "Хто", base: "хто", reading: "khto" }, { word: "це", base: "це", reading: "tse" }] }
+      - { target: "Хто ти?", reading: "Khto ty?", ipa: "xtɔ tɪ", bases: [{ word: "Хто", base: "хто", reading: "khto" }, { word: "ти", base: "ти", reading: "ty" }] }
+  - id: "uk-1301"
+    target: "який"
+    reading: "yakyi"
+    ipa: "jɑˈkɪj"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Який це будинок?", reading: "Yakyi tse budynok?", ipa: "jɑˈkɪj tsɛ buˈdɪnɔk", bases: [{ word: "Який", base: "який", reading: "yakyi" }, { word: "це", base: "це", reading: "tse" }, { word: "будинок", base: "будинок", reading: "budynok" }] }
+      - { target: "Який він?", reading: "Yakyi vin?", ipa: "jɑˈkɪj ʋin", bases: [{ word: "Який", base: "який", reading: "yakyi" }, { word: "він", base: "він", reading: "vin" }] }
+  - id: "uk-1302"
+    target: "де"
+    reading: "de"
+    ipa: "dɛ"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Де туалет?", reading: "De tualet?", ipa: "dɛ tuɑˈlɛt", bases: [{ word: "Де", base: "де", reading: "de" }, { word: "туалет", base: "туалет", reading: "tualet" }] }
+      - { target: "Де ти?", reading: "De ty?", ipa: "dɛ tɪ", bases: [{ word: "Де", base: "де", reading: "de" }, { word: "ти", base: "ти", reading: "ty" }] }
+  - id: "uk-1303"
+    target: "коли"
+    reading: "koly"
+    ipa: "kɔˈlɪ"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Коли ти тут?", reading: "Koly ty tut?", ipa: "kɔˈlɪ tɪ tut", bases: [{ word: "Коли", base: "коли", reading: "koly" }, { word: "ти", base: "ти", reading: "ty" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1304"
+    target: "чому"
+    reading: "chomu"
+    ipa: "tʃɔˈmu"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Чому ти тут?", reading: "Chomu ty tut?", ipa: "tʃɔˈmu tɪ tut", bases: [{ word: "Чому", base: "чому", reading: "chomu" }, { word: "ти", base: "ти", reading: "ty" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1305"
+    target: "навіщо"
+    reading: "navishcho"
+    ipa: "nɑˈʋiʃtʃɔ"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Навіщо це?", reading: "Navishcho tse?", ipa: "nɑˈʋiʃtʃɔ tsɛ", bases: [{ word: "Навіщо", base: "навіщо", reading: "navishcho" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1306"
+    target: "як"
+    reading: "yak"
+    ipa: "jɑk"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Як ти?", reading: "Yak ty?", ipa: "jɑk tɪ", bases: [{ word: "Як", base: "як", reading: "yak" }, { word: "ти", base: "ти", reading: "ty" }] }
+      - { target: "Як справи?", reading: "Yak spravy?", ipa: "jɑk ˈsprɑʋɪ", bases: [{ word: "Як", base: "як", reading: "yak" }, { word: "справи", base: "справа", reading: "spravy" }] }
+  - id: "uk-1307"
+    target: "чий"
+    reading: "chyi"
+    ipa: "tʃɪj"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Чий це будинок?", reading: "Chyi tse budynok?", ipa: "tʃɪj tsɛ buˈdɪnɔk", bases: [{ word: "Чий", base: "чий", reading: "chyi" }, { word: "це", base: "це", reading: "tse" }, { word: "будинок", base: "будинок", reading: "budynok" }] }
+  - id: "uk-1308"
+    target: "скільки"
+    reading: "skilky"
+    ipa: "ˈskʲilʲkɪ"
+    pos: "adj"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Скільки це?", reading: "Skilky tse?", ipa: "ˈskʲilʲkɪ tsɛ", bases: [{ word: "Скільки", base: "скільки", reading: "skilky" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1309"
+    target: "чи"
+    reading: "chy"
+    ipa: "tʃɪ"
+    pos: "particle"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Чи ти тут?", reading: "Chy ty tut?", ipa: "tʃɪ tɪ tut", bases: [{ word: "Чи", base: "чи", reading: "chy" }, { word: "ти", base: "ти", reading: "ty" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1310"
+    target: "або"
+    reading: "abo"
+    ipa: "ɑˈbɔ"
+    pos: "other"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Так або ні?", reading: "Tak abo ni?", ipa: "tɑk ɑˈbɔ nʲi", bases: [{ word: "Так", base: "так", reading: "tak" }, { word: "або", base: "або", reading: "abo" }, { word: "ні", base: "ні", reading: "ni" }] }
+  - id: "uk-1311"
+    target: "можливо"
+    reading: "mozhlyvo"
+    ipa: "mɔʒˈlɪʋɔ"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Можливо, так.", reading: "Mozhlyvo, tak.", ipa: "mɔʒˈlɪʋɔ tɑk", bases: [{ word: "Можливо", base: "можливо", reading: "mozhlyvo" }, { word: "так", base: "так", reading: "tak" }] }

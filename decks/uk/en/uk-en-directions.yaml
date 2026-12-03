@@ -1,0 +1,117 @@
+schema: 1
+id: "uk-en-directions"
+kind: "layer"
+core: "uk-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Directions"
+license: "CC-BY-SA-4.0"
+description: "Finding your way: left, right and straight on, the turn, the crossroads, the street and the road, the bridge, the four compass points, and the verb to turn. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-2490":
+    native: "on the left"
+    notes:
+      "n1": "ліво́руч (livoruch) means on the left."
+  "uk-2491":
+    native: "on the right"
+    notes:
+      "n1": "право́руч (pravoruch) means on the right."
+  "uk-2492":
+    native: "straight ahead"
+    notes:
+      "n1": "пря́мо (priamo) means straight ahead."
+  "uk-2493":
+    native: "turn"
+    notes:
+      "n1": "поворо́т (povorot) is a masculine noun."
+    examples:
+      "Це поворот.":
+        native: "This is a turn."
+        bases:
+          "Це": "this is"
+          "поворот": "turn"
+  "uk-2494":
+    native: "crossroads"
+    notes:
+      "n1": "перехре́стя (perekhrestia) is a neuter noun."
+    examples:
+      "Це перехрестя.":
+        native: "This is a crossroads."
+        bases:
+          "Це": "this is"
+          "перехрестя": "crossroads"
+  "uk-2495":
+    native: "street"
+    notes:
+      "n1": "ву́лиця (vulytsia) is a feminine noun."
+    examples:
+      "Це вулиця.":
+        native: "This is a street."
+        bases:
+          "Це": "this is"
+          "вулиця": "street"
+  "uk-2496":
+    native: "road"
+    notes:
+      "n1": "доро́га (doroha) is a feminine noun."
+    examples:
+      "Це дорога.":
+        native: "This is a road."
+        bases:
+          "Це": "this is"
+          "дорога": "road"
+  "uk-2497":
+    native: "bridge"
+    notes:
+      "n1": "міст (mist) is a masculine noun."
+    examples:
+      "Це міст.":
+        native: "This is a bridge."
+        bases:
+          "Це": "this is"
+          "міст": "bridge"
+  "uk-2498":
+    native: "north"
+    notes:
+      "n1": "пі́вніч (pivnich) is a feminine noun; the same word also means midnight."
+    examples:
+      "Це північ.":
+        native: "This is the north."
+        bases:
+          "Це": "this is"
+          "північ": "north"
+  "uk-2499":
+    native: "south"
+    notes:
+      "n1": "пі́вдень (pivden) is a masculine noun."
+    examples:
+      "Це південь.":
+        native: "This is the south."
+        bases:
+          "Це": "this is"
+          "південь": "south"
+  "uk-2500":
+    native: "east"
+    notes:
+      "n1": "схід (skhid) is a masculine noun."
+    examples:
+      "Це схід.":
+        native: "This is the east."
+        bases:
+          "Це": "this is"
+          "схід": "east"
+  "uk-2501":
+    native: "west"
+    notes:
+      "n1": "за́хід (zakhid) is a masculine noun."
+    examples:
+      "Це захід.":
+        native: "This is the west."
+        bases:
+          "Це": "this is"
+          "захід": "west"
+  "uk-2502":
+    native: "to turn"
+    notes:
+      "n1": "поверта́ти (povertaty) is imperfective; its perfective partner is поверну́ти (povernuty)."

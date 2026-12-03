@@ -1,0 +1,46 @@
+schema: 1
+id: "uk-en-grammar-be-verb-words"
+kind: "layer"
+core: "uk-grammar-be-verb-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Words for to be"
+license: "CC-BY-SA-4.0"
+description: "3 words for the verb to be: бути (buty) itself, є (there is) and нема (there is no). Taken from each word's Wiktionary entry. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "uk-0640":
+    native: "to be"
+    notes:
+      "n1": "The verb of being. In the present tense it is left out: я тут (ya tut) is I am here, він мій друг (vin mii druh) is he is my friend. Only the form є (ye) is still used, for there is and there are and for having (є вода (ye voda), у мене є книга (u mene ye knyha)). The past tense changes by gender and number: був (buv), була (bula), було (bulo), були (buly). The future has its own forms: буду (budu), будеш (budesh), буде (bude), будемо (budemo), будете (budete), будуть (budut). The verb is imperfective: it also makes the future of other imperfective verbs, as in я буду читати (ya budu chytaty)."
+    examples:
+      "Я був тут.":
+        native: "I was here (a man speaking)."
+        bases:
+          "був": "was (he)"
+      "Ми будемо там.":
+        native: "We will be there."
+        bases:
+          "будемо": "we will be"
+  "uk-0641":
+    native: "there is; there are"
+    notes:
+      "n1": "є (ye) is the one present form of бути (buty) that is still used, and it is the same for every person and for a plural thing. It says that something exists (є вода (ye voda), there is water) and, with у (u) and the genitive of a person, that the person has it (у мене є книга (u mene ye knyha), I have a book). It is not used between a subject and a noun or an adjective: Ukrainian says я тут (ya tut) and not я є тут (ya ye tut). є (ye) is also the name of a letter."
+    examples:
+      "Є вода.":
+        native: "There is water."
+        bases:
+          "Є": "there is; there are"
+      "Тут є школа.":
+        native: "There is a school here."
+        bases:
+          "є": "there is; there are"
+  "uk-0642":
+    native: "there is no; there are no"
+    notes:
+      "n1": "нема (nema) is the opposite of є (ye): it says that something is missing, and the thing missing is put in the genitive: книга (knyha) becomes книги (knyhy), so у мене немає книги (u mene nemaie knyhy) is I do not have a book. немає (nemaie) is the same word in a longer form. This course teaches the genitive of книга (knyha) as a fixed phrase for now."
+    examples:
+      "У мене немає книги.":
+        native: "I do not have a book."
+        bases:
+          "У": "at; by; in the possession of (with the genitive)"
+          "немає": "there is no"

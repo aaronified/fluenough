@@ -1,0 +1,253 @@
+schema: 1
+id: "uk-location"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2000"
+    target: "місце"
+    reading: "mistse"
+    ipa: "ˈmistsɛ"
+    pos: "noun"
+    gender: "n"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це гарне місце.", reading: "Tse harne mistse.", ipa: "tsɛ ˈɦɑrnɛ ˈmistsɛ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "гарне", base: "гарний", reading: "harne" }, { word: "місце", base: "місце", reading: "mistse" }] }
+  - id: "uk-2001"
+    target: "у"
+    reading: "u"
+    ipa: "u"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Мама у будинку.", reading: "Mama u budynku.", ipa: "ˈmɑmɑ u buˈdɪnku", bases: [{ word: "Мама", base: "мама", reading: "mama" }, { word: "у", base: "у", reading: "u" }, { word: "будинку", base: "будинок", reading: "budynku" }] }
+      - { target: "Я у місті.", reading: "Ya u misti.", ipa: "jɑ u ˈmisʲtʲi", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "у", base: "у", reading: "u" }, { word: "місті", base: "місто", reading: "misti" }] }
+  - id: "uk-2002"
+    target: "в"
+    reading: "v"
+    ipa: "ʋ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я в Україні.", reading: "Ya v Ukraini.", ipa: "jɑ ʋ ukrɑˈjinʲi", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "в", base: "в", reading: "v" }, { word: "Україні", base: "Україна", reading: "ukraini" }] }
+  - id: "uk-2003"
+    target: "на"
+    reading: "na"
+    ipa: "nɑ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Їжа на місці.", reading: "Yizha na mistsi.", ipa: "ˈjiʒɑ nɑ ˈmisʲtsʲi", bases: [{ word: "Їжа", base: "їжа", reading: "yizha" }, { word: "на", base: "на", reading: "na" }, { word: "місці", base: "місце", reading: "mistsi" }] }
+  - id: "uk-2004"
+    target: "до"
+    reading: "do"
+    ipa: "dɔ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я іду до мами.", reading: "Ya idu do mamy.", ipa: "jɑ iˈdu dɔ ˈmɑmɪ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "іду", base: "іти", reading: "idu" }, { word: "до", base: "до", reading: "do" }, { word: "мами", base: "мама", reading: "mamy" }] }
+  - id: "uk-2005"
+    target: "з"
+    reading: "z"
+    ipa: "z"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я з України.", reading: "Ya z Ukrainy.", ipa: "jɑ z ukrɑˈjinɪ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "з", base: "з", reading: "z" }, { word: "України", base: "Україна", reading: "ukrainy" }] }
+  - id: "uk-2006"
+    target: "від"
+    reading: "vid"
+    ipa: "ʋid"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це від брата.", reading: "Tse vid brata.", ipa: "tsɛ ʋid ˈbrɑtɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "від", base: "від", reading: "vid" }, { word: "брата", base: "брат", reading: "brata" }] }
+  - id: "uk-2007"
+    target: "біля"
+    reading: "bilia"
+    ipa: "ˈbilʲɑ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я біля будинку.", reading: "Ya bilia budynku.", ipa: "jɑ ˈbilʲɑ buˈdɪnku", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "біля", base: "біля", reading: "bilia" }, { word: "будинку", base: "будинок", reading: "budynku" }] }
+  - id: "uk-2008"
+    target: "між"
+    reading: "mizh"
+    ipa: "miʒ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це між нами.", reading: "Tse mizh namy.", ipa: "tsɛ miʒ ˈnɑmɪ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "між", base: "між", reading: "mizh" }, { word: "нами", base: "ми", reading: "namy" }] }
+  - id: "uk-2009"
+    target: "над"
+    reading: "nad"
+    ipa: "nɑd"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це над будинком.", reading: "Tse nad budynkom.", ipa: "tsɛ nɑd buˈdɪnkɔm", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "над", base: "над", reading: "nad" }, { word: "будинком", base: "будинок", reading: "budynkom" }] }
+  - id: "uk-2010"
+    target: "під"
+    reading: "pid"
+    ipa: "pid"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це під будинком.", reading: "Tse pid budynkom.", ipa: "tsɛ pid buˈdɪnkɔm", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "під", base: "під", reading: "pid" }, { word: "будинком", base: "будинок", reading: "budynkom" }] }
+  - id: "uk-2011"
+    target: "перед"
+    reading: "pered"
+    ipa: "ˈpɛrɛd"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Перед будинком дід.", reading: "Pered budynkom did.", ipa: "ˈpɛrɛd buˈdɪnkɔm dʲid", bases: [{ word: "Перед", base: "перед", reading: "pered" }, { word: "будинком", base: "будинок", reading: "budynkom" }, { word: "дід", base: "дід", reading: "did" }] }
+  - id: "uk-2012"
+    target: "всередині"
+    reading: "vseredyni"
+    ipa: "ʋsɛˈrɛdɪnʲi"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Мама всередині.", reading: "Mama vseredyni.", ipa: "ˈmɑmɑ ʋsɛˈrɛdɪnʲi", bases: [{ word: "Мама", base: "мама", reading: "mama" }, { word: "всередині", base: "всередині", reading: "vseredyni" }] }
+  - id: "uk-2013"
+    target: "зовні"
+    reading: "zovni"
+    ipa: "ˈzɔʋnʲi"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Брат зовні.", reading: "Brat zovni.", ipa: "brɑt ˈzɔʋnʲi", bases: [{ word: "Брат", base: "брат", reading: "brat" }, { word: "зовні", base: "зовні", reading: "zovni" }] }
+  - id: "uk-2014"
+    target: "вдома"
+    reading: "vdoma"
+    ipa: "ˈʋdɔmɑ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я вдома.", reading: "Ya vdoma.", ipa: "jɑ ˈʋdɔmɑ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "вдома", base: "вдома", reading: "vdoma" }] }
+      - { target: "Мама вдома.", reading: "Mama vdoma.", ipa: "ˈmɑmɑ ˈʋdɔmɑ", bases: [{ word: "Мама", base: "мама", reading: "mama" }, { word: "вдома", base: "вдома", reading: "vdoma" }] }
+  - id: "uk-2015"
+    target: "навпроти"
+    reading: "navproty"
+    ipa: "nɑʋpˈrɔtɪ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Він навпроти.", reading: "Vin navproty.", ipa: "ʋin nɑʋpˈrɔtɪ", bases: [{ word: "Він", base: "він", reading: "vin" }, { word: "навпроти", base: "навпроти", reading: "navproty" }] }
+  - id: "uk-2016"
+    target: "поруч"
+    reading: "poruch"
+    ipa: "ˈpɔrutʃ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Він поруч.", reading: "Vin poruch.", ipa: "ʋin ˈpɔrutʃ", bases: [{ word: "Він", base: "він", reading: "vin" }, { word: "поруч", base: "поруч", reading: "poruch" }] }
+  - id: "uk-2017"
+    target: "ніде"
+    reading: "nide"
+    ipa: "nʲiˈdɛ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я ніде не бачу.", reading: "Ya nide ne bachu.", ipa: "jɑ ˈnʲidɛ nɛ ˈbɑtʃu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "ніде", base: "ніде", reading: "nide" }, { word: "не", base: "не", reading: "ne" }, { word: "бачу", base: "бачити", reading: "bachu" }] }
+  - id: "uk-2018"
+    target: "десь"
+    reading: "des"
+    ipa: "dɛsʲ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Він десь тут.", reading: "Vin des tut.", ipa: "ʋin dɛsʲ tut", bases: [{ word: "Він", base: "він", reading: "vin" }, { word: "десь", base: "десь", reading: "des" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-2019"
+    target: "всюди"
+    reading: "vsiudy"
+    ipa: "ˈʋsʲudɪ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2020"
+    target: "скрізь"
+    reading: "skriz"
+    ipa: "skrʲizʲ"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2021"
+    target: "без"
+    reading: "bez"
+    ipa: "bɛz"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2022"
+    target: "для"
+    reading: "dlia"
+    ipa: "dʲlʲɑ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це для тебе.", reading: "Tse dlia tebe.", ipa: "tsɛ dʲlʲɑ ˈtɛbɛ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "для", base: "для", reading: "dlia" }, { word: "тебе", base: "ти", reading: "tebe" }] }
+  - id: "uk-2023"
+    target: "через"
+    reading: "cherez"
+    ipa: "ˈtʃɛrɛz"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2024"
+    target: "коло"
+    reading: "kolo"
+    ipa: "ˈkɔlɔ"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

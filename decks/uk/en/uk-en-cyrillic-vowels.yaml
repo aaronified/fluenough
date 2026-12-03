@@ -1,0 +1,57 @@
+schema: 1
+id: "uk-en-cyrillic-vowels"
+kind: "layer"
+core: "uk-cyrillic-vowels"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Ukrainian vowels"
+license: "CC-BY-SA-4.0"
+description: "The ten vowel letters of Ukrainian, in hard and soft pairs: а (a) and я (ya), е (e) and є (ye), и (y) and і (i), у (u) and ю (yu), with ї (yi) (always /ji/) and о (o) (whose soft partner is the two letters ьо (yo)). The letters є (ye), і (i) and ї (yi) are found only in Ukrainian. The soft one of a pair softens the consonant before it, or adds a quick 'y' at the start of a word. Taken from Wikipedia's pages on the Ukrainian alphabet and Ukrainian phonology. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "uk-0300":
+    native: "a, as in 'father'"
+    notes:
+      "n1": "The letter а (a) is the hard vowel /ɑ/, like the 'a' of 'father', as in так (tak), yes. It is the hard partner of я (ya). Ukrainian does not weaken an unstressed vowel: every vowel keeps its sound."
+  "uk-0301":
+    native: "ya, as in 'yard'"
+    notes:
+      "n1": "The letter я (ya) is the soft partner of а (a). After a consonant it softens that consonant and says /ɑ/: ряд (riad), row, has a soft р (r). At the start of a word, after a vowel or after the apostrophe it says /jɑ/: я (ya), I."
+      "look-a": "Not а (a): я (ya) is a backwards R. The two are the same vowel, but я (ya) adds a quick 'y' or softens the consonant before it."
+  "uk-0302":
+    native: "e, as in 'bet'"
+    notes:
+      "n1": "The letter е (e) is the hard vowel /ɛ/, like the 'e' of 'bet', as in не (ne), not. It looks like the Latin E. It is the hard partner of є (ye)."
+      "look-ye": "Not є (ye): є (ye) is a different letter, found only in Ukrainian, that says /jɛ/, with a quick 'y'."
+  "uk-0303":
+    native: "ye, as in 'yet'"
+    notes:
+      "n1": "The letter є (ye) is found only in Ukrainian, not in Russian. It is the soft partner of е (e). At the start of a word, after a vowel or after the apostrophe it says /jɛ/: є (ye) itself is a word, is or there is. After a consonant it softens it and says /ɛ/."
+      "look-e": "Not е (e): є (ye) says /jɛ/, with a quick 'y', while е (e) says a plain /ɛ/."
+  "uk-0304":
+    native: "i, as in 'bit'"
+    notes:
+      "n1": "The letter и (y) is the hard vowel /ɪ/, a short sound between the vowels of 'bit' and 'bet', as in ти (ty), you. It looks like a backwards N. It is the hard partner of і (i)."
+      "look-i": "Not і (i): и (y) says /ɪ/ and leaves the consonant before it hard, while і (i) says a clear /i/ and softens it."
+  "uk-0305":
+    native: "ee, as in 'see'"
+    notes:
+      "n1": "The letter і (i) is found only in Ukrainian, not in Russian. It looks like the Latin I and says /i/, like the 'ee' of 'see', as in ні (ni), no. It is the soft partner of и (y): it softens the consonant before it."
+      "look-yi": "Not ї (yi): ї (yi) is і (i) with two dots and says /ji/, with a quick 'y' in front."
+  "uk-0306":
+    native: "yi, as in 'yeast'"
+    notes:
+      "n1": "The letter ї (yi) is found only in Ukrainian. It always says /ji/, a quick 'y' and a clear 'ee', whatever comes before it: їжа (yizha), food, and Україна (Ukraina)."
+      "look-i": "ї (yi) is і (i) with two dots. Without the dots, і (i) says /i/ and has no 'y' in front."
+  "uk-0307":
+    native: "o, as in 'more'"
+    notes:
+      "n1": "The letter о (o) is the hard vowel /ɔ/, like the 'o' of 'more' without the glide of English 'go', as in вода (voda), water, where the unstressed о (o) is still a clear /ɔ/. Its soft partner is written with two letters, ьо (yo)."
+  "uk-0308":
+    native: "oo, as in 'boot'"
+    notes:
+      "n1": "The letter у (u) is the hard vowel /u/, like the 'oo' of 'boot', as in тут (tut), here. It is the hard partner of ю (yu)."
+  "uk-0309":
+    native: "yu, as in 'you'"
+    notes:
+      "n1": "The letter ю (yu) is the soft partner of у (u). After a consonant it softens that consonant and says /u/: люк (liuk), hatch. At the start of a word, after a vowel or after the apostrophe it says /ju/: дякую (diakuiu), thank you."
+      "look-u": "Not у (u): ю (yu) adds a quick 'y' or softens the consonant before it, then says the same /u/."

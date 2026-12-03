@@ -1,0 +1,167 @@
+# Unit 24 grammar topic accusative. Sources read: en.wikipedia.org 'Ukrainian grammar' (the declension tables: the accusative of feminine nouns in а or я is -у or -ю; of masculine nouns that name a person or an animal it is the genitive; of masculine things, neuter nouns and feminine nouns in a consonant it is the nominative) and the en.wiktionary.org declension tables of the nouns (stress). A form is written only when the table has it.
+schema: 1
+id: "uk-grammar-accusative"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["nominative", "accusative"]
+  entries:
+    - lemma: "стіл"
+      key: "stil"
+      reading: "stil"
+      ipa: "sʲtʲil"
+      forms:
+        "nominative": "стіл"
+        "accusative": "стіл"
+      readings:
+        "nominative": "stil"
+        "accusative": "stil"
+      ipas:
+        "nominative": "sʲtʲil"
+        "accusative": "sʲtʲil"
+    - lemma: "будинок"
+      key: "budynok"
+      reading: "budynok"
+      ipa: "buˈdɪnɔk"
+      forms:
+        "nominative": "будинок"
+        "accusative": "будинок"
+      readings:
+        "nominative": "budynok"
+        "accusative": "budynok"
+      ipas:
+        "nominative": "buˈdɪnɔk"
+        "accusative": "buˈdɪnɔk"
+    - lemma: "брат"
+      key: "brat"
+      reading: "brat"
+      ipa: "brɑt"
+      forms:
+        "nominative": "брат"
+        "accusative": "брата"
+      readings:
+        "nominative": "brat"
+        "accusative": "brata"
+      ipas:
+        "nominative": "brɑt"
+        "accusative": "ˈbrɑtɑ"
+    - lemma: "друг"
+      key: "druh"
+      reading: "druh"
+      ipa: "druɦ"
+      forms:
+        "nominative": "друг"
+        "accusative": "друга"
+      readings:
+        "nominative": "druh"
+        "accusative": "druha"
+      ipas:
+        "nominative": "druɦ"
+        "accusative": "ˈdruɦɑ"
+    - lemma: "книга"
+      key: "knyha"
+      reading: "knyha"
+      ipa: "ˈknɪɦɑ"
+      forms:
+        "nominative": "книга"
+        "accusative": "книгу"
+      readings:
+        "nominative": "knyha"
+        "accusative": "knyhu"
+      ipas:
+        "nominative": "ˈknɪɦɑ"
+        "accusative": "ˈknɪɦu"
+    - lemma: "вода"
+      key: "voda"
+      reading: "voda"
+      ipa: "ʋɔˈdɑ"
+      forms:
+        "nominative": "вода"
+        "accusative": "воду"
+      readings:
+        "nominative": "voda"
+        "accusative": "vodu"
+      ipas:
+        "nominative": "ʋɔˈdɑ"
+        "accusative": "ˈʋɔdu"
+    - lemma: "сестра"
+      key: "sestra"
+      reading: "sestra"
+      ipa: "sɛstˈrɑ"
+      forms:
+        "nominative": "сестра"
+        "accusative": "сестру"
+      readings:
+        "nominative": "sestra"
+        "accusative": "sestru"
+      ipas:
+        "nominative": "sɛstˈrɑ"
+        "accusative": "sɛstˈru"
+    - lemma: "мама"
+      key: "mama"
+      reading: "mama"
+      ipa: "ˈmɑmɑ"
+      forms:
+        "nominative": "мама"
+        "accusative": "маму"
+      readings:
+        "nominative": "mama"
+        "accusative": "mamu"
+      ipas:
+        "nominative": "ˈmɑmɑ"
+        "accusative": "ˈmɑmu"
+    - lemma: "сім'я"
+      key: "simia"
+      reading: "simia"
+      ipa: "sʲimˈjɑ"
+      forms:
+        "nominative": "сім'я"
+        "accusative": "сім'ю"
+      readings:
+        "nominative": "simia"
+        "accusative": "simiu"
+      ipas:
+        "nominative": "sʲimˈjɑ"
+        "accusative": "sʲimˈju"
+    - lemma: "ніч"
+      key: "nich"
+      reading: "nich"
+      ipa: "nʲitʃ"
+      forms:
+        "nominative": "ніч"
+        "accusative": "ніч"
+      readings:
+        "nominative": "nich"
+        "accusative": "nich"
+      ipas:
+        "nominative": "nʲitʃ"
+        "accusative": "nʲitʃ"
+    - lemma: "вікно"
+      key: "vikno"
+      reading: "vikno"
+      ipa: "ʋikˈnɔ"
+      forms:
+        "nominative": "вікно"
+        "accusative": "вікно"
+      readings:
+        "nominative": "vikno"
+        "accusative": "vikno"
+      ipas:
+        "nominative": "ʋikˈnɔ"
+        "accusative": "ʋikˈnɔ"
+    - lemma: "молоко"
+      key: "moloko"
+      reading: "moloko"
+      ipa: "mɔlɔˈkɔ"
+      forms:
+        "nominative": "молоко"
+        "accusative": "молоко"
+      readings:
+        "nominative": "moloko"
+        "accusative": "moloko"
+      ipas:
+        "nominative": "mɔlɔˈkɔ"
+        "accusative": "mɔlɔˈkɔ"

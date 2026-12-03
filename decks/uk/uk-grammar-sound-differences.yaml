@@ -1,0 +1,63 @@
+# Unit 2 grammar topic sound-differences. Sources read: en.wikipedia.org 'Ukrainian phonology' (hard and soft consonants; the vowel letters as hard and soft partners) and the Wiktionary entries of the eight words. Rows use only words the unit teaches (uk-sound-differences).
+schema: 1
+id: "uk-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["hard", "soft"]
+  entries:
+    - lemma: "лис"
+      key: "lys"
+      reading: "lys"
+      ipa: "lɪs"
+      forms:
+        "hard": "лис"
+        "soft": "ліс"
+      readings:
+        "hard": "lys"
+        "soft": "lis"
+      ipas:
+        "hard": "lɪs"
+        "soft": "lʲis"
+    - lemma: "лук"
+      key: "luk"
+      reading: "luk"
+      ipa: "luk"
+      forms:
+        "hard": "лук"
+        "soft": "люк"
+      readings:
+        "hard": "luk"
+        "soft": "liuk"
+      ipas:
+        "hard": "luk"
+        "soft": "lʲuk"
+    - lemma: "кит"
+      key: "kyt"
+      reading: "kyt"
+      ipa: "kɪt"
+      forms:
+        "hard": "кит"
+        "soft": "кіт"
+      readings:
+        "hard": "kyt"
+        "soft": "kit"
+      ipas:
+        "hard": "kɪt"
+        "soft": "kʲit"
+    - lemma: "бик"
+      key: "byk"
+      reading: "byk"
+      ipa: "bɪk"
+      forms:
+        "hard": "бик"
+        "soft": "бік"
+      readings:
+        "hard": "byk"
+        "soft": "bik"
+      ipas:
+        "hard": "bɪk"
+        "soft": "bik"
