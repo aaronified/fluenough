@@ -1,0 +1,1070 @@
+schema: 1
+id: "pa-describing"
+part: "core"
+kind: "vocab"
+language:
+  code: "pa"
+  iso639_3: "pan"
+  name: "Punjabi"
+  script: "gurmukhi"
+  scripts: ["gurmukhi", "shahmukhi"]
+  tts: "pa-IN"
+  icon: "ਪੰ"
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-1111"
+    target: "ਛੋਟਾ"
+    target_scripts:
+      shahmukhi: "چھوٹا"
+    reading: "choṭā"
+    ipa: "tʃʰoːʈaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਘਰ ਛੋਟਾ ਹੈ।"
+        reading: "merā ghar choṭā hai."
+        ipa: "meːɾaː kə˥˩ɾ tʃʰoːʈaː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਘਰ", "ref": "pa-0009" }
+          - { "word": "ਛੋਟਾ", "base": "ਛੋਟਾ", "reading": "choṭā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਛੋਟੀ ਕੁੜੀ ਮੇਰੀ ਭੈਣ ਹੈ।"
+        reading: "ih choṭī kuṛī merī bhaiṇ hai."
+        ipa: "eː˥ tʃʰoːʈiː kʊɽiː meːɾiː pɛː˥˩ɳ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਛੋਟੀ", "base": "ਛੋਟਾ", "reading": "choṭā" }
+          - { "word": "ਕੁੜੀ", "ref": "pa-1017" }
+          - { "word": "ਮੇਰੀ", "ref": "pa-0003" }
+          - { "word": "ਭੈਣ", "base": "ਭੈਣ", "reading": "bhaiṇ" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1112"
+    target: "ਲੰਮਾ"
+    reading: "lammā"
+    ipa: "ləmːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸੜਕ ਲੰਮੀ ਹੈ।"
+        reading: "ih saṛak lammī hai."
+        ipa: "eː˥ səɽək ləmːiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਸੜਕ", "base": "ਸੜਕ", "reading": "saṛak" }
+          - { "word": "ਲੰਮੀ", "base": "ਲੰਮਾ", "reading": "lammā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਉਹ ਲੰਮਾ ਮੁੰਡਾ ਮੇਰਾ ਦੋਸਤ ਹੈ।"
+        reading: "uh lammā muṇḍā merā dost hai."
+        ipa: "oː˥ ləmːaː mʊɳɖaː meːɾaː d̪oːst̪ ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਲੰਮਾ", "base": "ਲੰਮਾ", "reading": "lammā" }
+          - { "word": "ਮੁੰਡਾ", "ref": "pa-1016" }
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਦੋਸਤ", "base": "ਦੋਸਤ", "reading": "dost" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1113"
+    target: "ਉੱਚਾ"
+    target_scripts:
+      shahmukhi: "اُچّا"
+    reading: "uccā"
+    ipa: "ʊtʃːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪਹਾੜ ਉੱਚਾ ਹੈ।"
+        reading: "ih pahāṛ uccā hai."
+        ipa: "eː˥ pəaː˥˩ɽ ʊtʃːaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਪਹਾੜ", "base": "ਪਹਾੜ", "reading": "pahāṛ" }
+          - { "word": "ਉੱਚਾ", "base": "ਉੱਚਾ", "reading": "uccā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਇਮਾਰਤ ਉੱਚੀ ਹੈ।"
+        reading: "ih imārat uccī hai."
+        ipa: "eː˥ ɪmaːɾət̪ ʊtʃːiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਇਮਾਰਤ", "base": "ਇਮਾਰਤ", "reading": "imārat" }
+          - { "word": "ਉੱਚੀ", "base": "ਉੱਚਾ", "reading": "uccā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1114"
+    target: "ਨੀਵਾਂ"
+    target_scripts:
+      shahmukhi: "نیواں"
+    reading: "nīvāṁ"
+    ipa: "niːʋãː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਜ਼ ਨੀਵਾਂ ਹੈ।"
+        reading: "ih mez nīvāṁ hai."
+        ipa: "eː˥ meːz niːʋãː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਮੇਜ਼", "base": "ਮੇਜ਼", "reading": "mez" }
+          - { "word": "ਨੀਵਾਂ", "base": "ਨੀਵਾਂ", "reading": "nīvāṁ" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਕੰਧ ਨੀਵੀਂ ਹੈ।"
+        reading: "ih kandh nīvīṁ hai."
+        ipa: "eː˥ kə˥nd̪ niːʋĩː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕੰਧ", "base": "ਕੰਧ", "reading": "kandh" }
+          - { "word": "ਨੀਵੀਂ", "base": "ਨੀਵਾਂ", "reading": "nīvāṁ" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1115"
+    target: "ਮੋਟਾ"
+    target_scripts:
+      shahmukhi: "موٹا"
+    reading: "moṭā"
+    ipa: "moːʈaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੋਟਾ ਕੱਪੜਾ ਹੈ।"
+        reading: "ih moṭā kappaṛā hai."
+        ipa: "eː˥ moːʈaː kəpːəɽaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਮੋਟਾ", "base": "ਮੋਟਾ", "reading": "moṭā" }
+          - { "word": "ਕੱਪੜਾ", "base": "ਕੱਪੜਾ", "reading": "kappaṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਕਿਤਾਬ ਬਹੁਤ ਮੋਟੀ ਹੈ।"
+        reading: "ih kitāb bahut moṭī hai."
+        ipa: "eː˥ kɪt̪aːb bɔː˥t̪ moːʈiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕਿਤਾਬ", "base": "ਕਿਤਾਬ", "reading": "kitāb" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਮੋਟੀ", "base": "ਮੋਟਾ", "reading": "moṭā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1116"
+    target: "ਪਤਲਾ"
+    target_scripts:
+      shahmukhi: "پتلا"
+    reading: "patlā"
+    ipa: "pət̪laː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪਤਲੀ ਕਿਤਾਬ ਹੈ।"
+        reading: "ih patlī kitāb hai."
+        ipa: "eː˥ pət̪liː kɪt̪aːb ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਪਤਲੀ", "base": "ਪਤਲਾ", "reading": "patlā" }
+          - { "word": "ਕਿਤਾਬ", "base": "ਕਿਤਾਬ", "reading": "kitāb" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਮੇਰਾ ਭਰਾ ਪਤਲਾ ਹੈ।"
+        reading: "merā bharā patlā hai."
+        ipa: "meːɾaː pə˥˩ɾaː pət̪laː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਭਰਾ", "base": "ਭਰਾ", "reading": "bharā" }
+          - { "word": "ਪਤਲਾ", "base": "ਪਤਲਾ", "reading": "patlā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1117"
+    target: "ਭਾਰਾ"
+    target_scripts:
+      shahmukhi: "بھارا"
+    reading: "bhārā"
+    ipa: "paː˥˩ɾaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਬੈਗ ਬਹੁਤ ਭਾਰਾ ਹੈ।"
+        reading: "merā baig bahut bhārā hai."
+        ipa: "meːɾaː bɛːɡ bɔː˥t̪ paː˥˩ɾaː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਬੈਗ", "base": "ਬੈਗ", "reading": "baig" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਭਾਰਾ", "base": "ਭਾਰਾ", "reading": "bhārā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਮੇਜ਼ ਭਾਰੀ ਹੈ।"
+        reading: "ih mez bhārī hai."
+        ipa: "eː˥ meːz paː˥˩ɾiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਮੇਜ਼", "base": "ਮੇਜ਼", "reading": "mez" }
+          - { "word": "ਭਾਰੀ", "base": "ਭਾਰਾ", "reading": "bhārā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1118"
+    target: "ਨਵਾਂ"
+    target_scripts:
+      shahmukhi: "نوَاں"
+    reading: "navāṁ"
+    ipa: "nəʋãː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਨਵਾਂ ਘਰ ਹੈ।"
+        reading: "ih navāṁ ghar hai."
+        ipa: "eː˥ nəʋãː kə˥˩ɾ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਨਵਾਂ", "base": "ਨਵਾਂ", "reading": "navāṁ" }
+          - { "word": "ਘਰ", "ref": "pa-0009" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਮੇਰੀ ਨਵੀਂ ਕਿਤਾਬ ਇੱਥੇ ਹੈ।"
+        reading: "merī navīṁ kitāb itthe hai."
+        ipa: "meːɾiː nəʋĩː kɪt̪aːb ɪt̪ʰːeː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰੀ", "ref": "pa-0003" }
+          - { "word": "ਨਵੀਂ", "base": "ਨਵਾਂ", "reading": "navāṁ" }
+          - { "word": "ਕਿਤਾਬ", "base": "ਕਿਤਾਬ", "reading": "kitāb" }
+          - { "word": "ਇੱਥੇ", "ref": "pa-1059" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1119"
+    target: "ਪੁਰਾਣਾ"
+    target_scripts:
+      shahmukhi: "پُرانا"
+    reading: "purāṇā"
+    ipa: "pʊɾaːɳaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪੁਰਾਣਾ ਘਰ ਹੈ।"
+        reading: "ih purāṇā ghar hai."
+        ipa: "eː˥ pʊɾaːɳaː kə˥˩ɾ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਪੁਰਾਣਾ", "base": "ਪੁਰਾਣਾ", "reading": "purāṇā" }
+          - { "word": "ਘਰ", "ref": "pa-0009" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਸ਼ਹਿਰ ਬਹੁਤ ਪੁਰਾਣਾ ਹੈ।"
+        reading: "ih śahir bahut purāṇā hai."
+        ipa: "eː˥ ʃɛː˥ɾ bɔː˥t̪ pʊɾaːɳaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਸ਼ਹਿਰ", "ref": "pa-1012" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਪੁਰਾਣਾ", "base": "ਪੁਰਾਣਾ", "reading": "purāṇā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1120"
+    target: "ਬੁੱਢਾ"
+    target_scripts:
+      shahmukhi: "بُڈّھا"
+    reading: "buḍḍhā"
+    ipa: "bʊ˥ɖːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਦਾਦਾ ਬੁੱਢਾ ਹੈ।"
+        reading: "merā dādā buḍḍhā hai."
+        ipa: "meːɾaː d̪aːd̪aː bʊ˥ɖːaː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਦਾਦਾ", "base": "ਦਾਦਾ", "reading": "dādā" }
+          - { "word": "ਬੁੱਢਾ", "base": "ਬੁੱਢਾ", "reading": "buḍḍhā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਉਹ ਬੁੱਢੀ ਔਰਤ ਪੰਜਾਬੀ ਬੋਲਦੀ ਹੈ।"
+        reading: "uh buḍḍhī aurat pañjābī boldī hai."
+        ipa: "oː˥ bʊ˥ɖːiː ɔːɾət̪ pəɲdʒaːbiː boːld̪iː ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਬੁੱਢੀ", "base": "ਬੁੱਢਾ", "reading": "buḍḍhā" }
+          - { "word": "ਔਰਤ", "ref": "pa-1015" }
+          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1005" }
+          - { "word": "ਬੋਲਦੀ", "ref": "pa-1028" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1121"
+    target: "ਸੋਹਣਾ"
+    target_scripts:
+      shahmukhi: "سوہݨا"
+    reading: "sohṇā"
+    ipa: "soː˥ɳaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਪੰਜਾਬ ਬਹੁਤ ਸੋਹਣਾ ਹੈ।"
+        reading: "pañjāb bahut sohṇā hai."
+        ipa: "pəɲdʒaːb bɔː˥t̪ soː˥ɳaː ɦɛː"
+        bases:
+          - { "word": "ਪੰਜਾਬ", "ref": "pa-1007" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਸੋਹਣਾ", "base": "ਸੋਹਣਾ", "reading": "sohṇā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਕੁੜੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ।"
+        reading: "ih kuṛī bahut sohṇī hai."
+        ipa: "eː˥ kʊɽiː bɔː˥t̪ soː˥ɳiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕੁੜੀ", "ref": "pa-1017" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਸੋਹਣੀ", "base": "ਸੋਹਣਾ", "reading": "sohṇā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1122"
+    target: "ਭੈੜਾ"
+    target_scripts:
+      shahmukhi: "بھیڑا"
+    reading: "bhaiṛā"
+    ipa: "pɛː˥˩ɽaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਗੱਲ ਭੈੜੀ ਹੈ।"
+        reading: "ih gall bhaiṛī hai."
+        ipa: "eː˥ ɡəlː pɛː˥˩ɽiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਗੱਲ", "base": "ਗੱਲ", "reading": "gall" }
+          - { "word": "ਭੈੜੀ", "base": "ਭੈੜਾ", "reading": "bhaiṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਅੱਜ ਮੌਸਮ ਭੈੜਾ ਹੈ।"
+        reading: "ajj mausam bhaiṛā hai."
+        ipa: "ədʒː mɔːsəm pɛː˥˩ɽaː ɦɛː"
+        bases:
+          - { "word": "ਅੱਜ", "ref": "pa-1054" }
+          - { "word": "ਮੌਸਮ", "base": "ਮੌਸਮ", "reading": "mausam" }
+          - { "word": "ਭੈੜਾ", "base": "ਭੈੜਾ", "reading": "bhaiṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1123"
+    target: "ਮਾੜਾ"
+    target_scripts:
+      shahmukhi: "ماڑا"
+    reading: "māṛā"
+    ipa: "maːɽaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਚਾਹ ਮਾੜੀ ਹੈ।"
+        reading: "ih cāh māṛī hai."
+        ipa: "eː˥ tʃaː˥ maːɽiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਚਾਹ", "base": "ਚਾਹ", "reading": "cāh" }
+          - { "word": "ਮਾੜੀ", "base": "ਮਾੜਾ", "reading": "māṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਮਾੜੀ ਗੱਲ ਨਹੀਂ ਹੈ।"
+        reading: "ih māṛī gall nahīṁ hai."
+        ipa: "eː˥ maːɽiː ɡəlː nəɦĩː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਮਾੜੀ", "base": "ਮਾੜਾ", "reading": "māṛā" }
+          - { "word": "ਗੱਲ", "base": "ਗੱਲ", "reading": "gall" }
+          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1124"
+    target: "ਗਰਮ"
+    target_scripts:
+      shahmukhi: "گرم"
+    reading: "garam"
+    ipa: "ɡəɾəm"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਚਾਹ ਗਰਮ ਹੈ।"
+        reading: "cāh garam hai."
+        ipa: "tʃaː˥ ɡəɾəm ɦɛː"
+        bases:
+          - { "word": "ਚਾਹ", "base": "ਚਾਹ", "reading": "cāh" }
+          - { "word": "ਗਰਮ", "base": "ਗਰਮ", "reading": "garam" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਗਰਮ ਪਾਣੀ ਦਿਓ।"
+        reading: "garam pāṇī dio."
+        ipa: "ɡəɾəm paːɳiː d̪ɪoː"
+        bases:
+          - { "word": "ਗਰਮ", "base": "ਗਰਮ", "reading": "garam" }
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਦਿਓ", "ref": "pa-1024" }
+  - id: "pa-1125"
+    target: "ਠੰਡਾ"
+    target_scripts:
+      shahmukhi: "ٹھنڈا"
+    reading: "ṭhaṇḍā"
+    ipa: "ʈʰəɳɖaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਪਾਣੀ ਠੰਡਾ ਹੈ।"
+        reading: "pāṇī ṭhaṇḍā hai."
+        ipa: "paːɳiː ʈʰəɳɖaː ɦɛː"
+        bases:
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਠੰਡਾ", "base": "ਠੰਡਾ", "reading": "ṭhaṇḍā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਠੰਡਾ ਦੁੱਧ ਪੀਓ।"
+        reading: "ṭhaṇḍā duddh pīo."
+        ipa: "ʈʰəɳɖaː d̪ʊ˥d̪ː piːoː"
+        bases:
+          - { "word": "ਠੰਡਾ", "base": "ਠੰਡਾ", "reading": "ṭhaṇḍā" }
+          - { "word": "ਦੁੱਧ", "base": "ਦੁੱਧ", "reading": "duddh" }
+          - { "word": "ਪੀਓ", "ref": "pa-1023" }
+  - id: "pa-1126"
+    target: "ਸਾਫ਼"
+    target_scripts:
+      shahmukhi: "صاف"
+    reading: "sāf"
+    ipa: "saːf"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਮਰਾ ਸਾਫ਼ ਹੈ।"
+        reading: "ih kamrā sāf hai."
+        ipa: "eː˥ kəmɾaː saːf ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕਮਰਾ", "base": "ਕਮਰਾ", "reading": "kamrā" }
+          - { "word": "ਸਾਫ਼", "base": "ਸਾਫ਼", "reading": "sāf" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਪਾਣੀ ਸਾਫ਼ ਨਹੀਂ ਹੈ।"
+        reading: "pāṇī sāf nahīṁ hai."
+        ipa: "paːɳiː saːf nəɦĩː ɦɛː"
+        bases:
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਸਾਫ਼", "base": "ਸਾਫ਼", "reading": "sāf" }
+          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1127"
+    target: "ਗੰਦਾ"
+    target_scripts:
+      shahmukhi: "گندہ"
+    reading: "gandā"
+    ipa: "ɡənd̪aː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪਾਣੀ ਗੰਦਾ ਹੈ।"
+        reading: "ih pāṇī gandā hai."
+        ipa: "eː˥ paːɳiː ɡənd̪aː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਗੰਦਾ", "base": "ਗੰਦਾ", "reading": "gandā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਮੇਰੇ ਹੱਥ ਗੰਦੇ ਹਨ।"
+        reading: "mere hatth gande han."
+        ipa: "meːɾeː ɦət̪ʰː ɡənd̪eː ɦən"
+        bases:
+          - { "word": "ਮੇਰੇ", "ref": "pa-0003" }
+          - { "word": "ਹੱਥ", "base": "ਹੱਥ", "reading": "hatth" }
+          - { "word": "ਗੰਦੇ", "base": "ਗੰਦਾ", "reading": "gandā" }
+          - { "word": "ਹਨ", "ref": "pa-1019" }
+  - id: "pa-1128"
+    target: "ਮਹਿੰਗਾ"
+    target_scripts:
+      shahmukhi: "مہنگا"
+    reading: "mahiṅgā"
+    ipa: "mɛː˥ŋɡaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਘਰ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।"
+        reading: "ih ghar bahut mahiṅgā hai."
+        ipa: "eː˥ kə˥˩ɾ bɔː˥t̪ mɛː˥ŋɡaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਘਰ", "ref": "pa-0009" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਮਹਿੰਗਾ", "base": "ਮਹਿੰਗਾ", "reading": "mahiṅgā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਸ਼ਹਿਰ ਵਿੱਚ ਸਭ ਕੁਝ ਮਹਿੰਗਾ ਹੈ।"
+        reading: "śahir vicc sabh kujh mahiṅgā hai."
+        ipa: "ʃɛː˥ɾ ʋɪtʃː sə˥b kʊ˥dʒ mɛː˥ŋɡaː ɦɛː"
+        bases:
+          - { "word": "ਸ਼ਹਿਰ", "ref": "pa-1012" }
+          - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
+          - { "word": "ਸਭ", "ref": "pa-1095" }
+          - { "word": "ਕੁਝ", "ref": "pa-1093" }
+          - { "word": "ਮਹਿੰਗਾ", "base": "ਮਹਿੰਗਾ", "reading": "mahiṅgā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1129"
+    target: "ਸਸਤਾ"
+    reading: "sastā"
+    ipa: "səst̪aː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਿਤਾਬ ਸਸਤੀ ਹੈ।"
+        reading: "ih kitāb sastī hai."
+        ipa: "eː˥ kɪt̪aːb səst̪iː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕਿਤਾਬ", "base": "ਕਿਤਾਬ", "reading": "kitāb" }
+          - { "word": "ਸਸਤੀ", "base": "ਸਸਤਾ", "reading": "sastā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇੱਥੇ ਰੋਟੀ ਸਸਤੀ ਹੈ।"
+        reading: "itthe roṭī sastī hai."
+        ipa: "ɪt̪ʰːeː ɾoːʈiː səst̪iː ɦɛː"
+        bases:
+          - { "word": "ਇੱਥੇ", "ref": "pa-1059" }
+          - { "word": "ਰੋਟੀ", "base": "ਰੋਟੀ", "reading": "roṭī" }
+          - { "word": "ਸਸਤੀ", "base": "ਸਸਤਾ", "reading": "sastā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1130"
+    target: "ਆਸਾਨ"
+    target_scripts:
+      shahmukhi: "آسان"
+    reading: "āsān"
+    ipa: "aːsaːn"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਪੰਜਾਬੀ ਆਸਾਨ ਹੈ।"
+        reading: "pañjābī āsān hai."
+        ipa: "pəɲdʒaːbiː aːsaːn ɦɛː"
+        bases:
+          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1005" }
+          - { "word": "ਆਸਾਨ", "base": "ਆਸਾਨ", "reading": "āsān" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਕੰਮ ਆਸਾਨ ਹੈ।"
+        reading: "ih kamm āsān hai."
+        ipa: "eː˥ kəmː aːsaːn ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕੰਮ", "ref": "pa-1209" }
+          - { "word": "ਆਸਾਨ", "base": "ਆਸਾਨ", "reading": "āsān" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1131"
+    target: "ਔਖਾ"
+    target_scripts:
+      shahmukhi: "اوکھا"
+    reading: "aukhā"
+    ipa: "ɔːkʰaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਗੱਲ ਔਖੀ ਹੈ।"
+        reading: "ih gall aukhī hai."
+        ipa: "eː˥ ɡəlː ɔːkʰiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਗੱਲ", "base": "ਗੱਲ", "reading": "gall" }
+          - { "word": "ਔਖੀ", "base": "ਔਖਾ", "reading": "aukhā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਕੰਮ ਬਹੁਤ ਔਖਾ ਹੈ।"
+        reading: "ih kamm bahut aukhā hai."
+        ipa: "eː˥ kəmː bɔː˥t̪ ɔːkʰaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕੰਮ", "ref": "pa-1209" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਔਖਾ", "base": "ਔਖਾ", "reading": "aukhā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1132"
+    target: "ਸਹੀ"
+    target_scripts:
+      shahmukhi: "صحیح"
+    reading: "sahī"
+    ipa: "səɦiː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸਹੀ ਹੈ।"
+        reading: "ih sahī hai."
+        ipa: "eː˥ səɦiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਸਹੀ", "base": "ਸਹੀ", "reading": "sahī" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਤੁਸੀਂ ਸਹੀ ਕਹਿੰਦੇ ਹੋ।"
+        reading: "tusīṁ sahī kahinde ho."
+        ipa: "t̪ʊsĩː səɦiː kɛː˥nd̪eː ɦoː"
+        bases:
+          - { "word": "ਤੁਸੀਂ", "ref": "pa-0004" }
+          - { "word": "ਸਹੀ", "base": "ਸਹੀ", "reading": "sahī" }
+          - { "word": "ਕਹਿੰਦੇ", "ref": "pa-1029" }
+          - { "word": "ਹੋ", "ref": "pa-1019" }
+  - id: "pa-1133"
+    target: "ਗ਼ਲਤ"
+    target_scripts:
+      shahmukhi: "غلط"
+    reading: "ġalat"
+    ipa: "ɣələt̪"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਗ਼ਲਤ ਹੈ।"
+        reading: "ih ġalat hai."
+        ipa: "eː˥ ɣələt̪ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਗ਼ਲਤ", "base": "ਗ਼ਲਤ", "reading": "ġalat" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਮੈਂ ਗ਼ਲਤ ਨਹੀਂ ਹਾਂ।"
+        reading: "maiṁ ġalat nahīṁ hāṁ."
+        ipa: "mɛ̃ː ɣələt̪ nəɦĩː ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਗ਼ਲਤ", "base": "ਗ਼ਲਤ", "reading": "ġalat" }
+          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+  - id: "pa-1134"
+    target: "ਠੀਕ"
+    reading: "ṭhīk"
+    ipa: "ʈʰiːk"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਮਾਂ ਹੁਣ ਠੀਕ ਹੈ।"
+        reading: "merī māṁ huṇ ṭhīk hai."
+        ipa: "meːɾiː mãː ɦʊɳ ʈʰiːk ɦɛː"
+        bases:
+          - { "word": "ਮੇਰੀ", "ref": "pa-0003" }
+          - { "word": "ਮਾਂ", "base": "ਮਾਂ", "reading": "māṁ" }
+          - { "word": "ਹੁਣ", "ref": "pa-1052" }
+          - { "word": "ਠੀਕ", "base": "ਠੀਕ", "reading": "ṭhīk" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਠੀਕ ਹੈ, ਮੈਂ ਆਵਾਂਗਾ।"
+        reading: "ṭhīk hai, maiṁ āvāṁgā."
+        ipa: "ʈʰiːk ɦɛː mɛ̃ː aːʋaːŋɡaː"
+        bases:
+          - { "word": "ਠੀਕ", "base": "ਠੀਕ", "reading": "ṭhīk" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਆਵਾਂਗਾ", "ref": "pa-1021" }
+  - id: "pa-1135"
+    target: "ਖ਼ੁਸ਼"
+    target_scripts:
+      shahmukhi: "خوش"
+    reading: "k͟huś"
+    ipa: "xʊʃ"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।"
+        reading: "maiṁ bahut k͟huś hāṁ."
+        ipa: "mɛ̃ː bɔː˥t̪ xʊʃ ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਖ਼ੁਸ਼", "base": "ਖ਼ੁਸ਼", "reading": "k͟huś" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+      - target: "ਬੱਚਾ ਖ਼ੁਸ਼ ਹੈ।"
+        reading: "baccā k͟huś hai."
+        ipa: "bətʃːaː xʊʃ ɦɛː"
+        bases:
+          - { "word": "ਬੱਚਾ", "base": "ਬੱਚਾ", "reading": "baccā" }
+          - { "word": "ਖ਼ੁਸ਼", "base": "ਖ਼ੁਸ਼", "reading": "k͟huś" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1136"
+    target: "ਉਦਾਸ"
+    target_scripts:
+      shahmukhi: "اُداس"
+    reading: "udās"
+    ipa: "ʊd̪aːs"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਅੱਜ ਉਦਾਸ ਹੈ।"
+        reading: "uh ajj udās hai."
+        ipa: "oː˥ ədʒː ʊd̪aːs ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਅੱਜ", "ref": "pa-1054" }
+          - { "word": "ਉਦਾਸ", "base": "ਉਦਾਸ", "reading": "udās" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਤੁਸੀਂ ਉਦਾਸ ਕਿਉਂ ਹੋ?"
+        reading: "tusīṁ udās kiuṁ ho?"
+        ipa: "t̪ʊsĩː ʊd̪aːs kɪʊ̃ ɦoː"
+        bases:
+          - { "word": "ਤੁਸੀਂ", "ref": "pa-0004" }
+          - { "word": "ਉਦਾਸ", "base": "ਉਦਾਸ", "reading": "udās" }
+          - { "word": "ਕਿਉਂ", "base": "ਕਿਉਂ", "reading": "kiuṁ" }
+          - { "word": "ਹੋ", "ref": "pa-1019" }
+  - id: "pa-1137"
+    target: "ਮਿੱਠਾ"
+    target_scripts:
+      shahmukhi: "مَٹّھا"
+    reading: "miṭṭhā"
+    ipa: "mɪʈʰːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਚਾਹ ਮਿੱਠੀ ਹੈ।"
+        reading: "ih cāh miṭṭhī hai."
+        ipa: "eː˥ tʃaː˥ mɪʈʰːiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਚਾਹ", "base": "ਚਾਹ", "reading": "cāh" }
+          - { "word": "ਮਿੱਠੀ", "base": "ਮਿੱਠਾ", "reading": "miṭṭhā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਮਿੱਠਾ ਬੋਲੋ।"
+        reading: "miṭṭhā bolo."
+        ipa: "mɪʈʰːaː boːloː"
+        bases:
+          - { "word": "ਮਿੱਠਾ", "base": "ਮਿੱਠਾ", "reading": "miṭṭhā" }
+          - { "word": "ਬੋਲੋ", "ref": "pa-1028" }
+  - id: "pa-1138"
+    target: "ਕੌੜਾ"
+    target_scripts:
+      shahmukhi: "کَوڑا"
+    reading: "kauṛā"
+    ipa: "kɔːɽaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਦਵਾਈ ਕੌੜੀ ਹੈ।"
+        reading: "ih davāī kauṛī hai."
+        ipa: "eː˥ d̪əʋaːiː kɔːɽiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਦਵਾਈ", "base": "ਦਵਾਈ", "reading": "davāī" }
+          - { "word": "ਕੌੜੀ", "base": "ਕੌੜਾ", "reading": "kauṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਕਰੇਲਾ ਕੌੜਾ ਹੁੰਦਾ ਹੈ।"
+        reading: "karelā kauṛā hundā hai."
+        ipa: "kəɾeːlaː kɔːɽaː ɦʊnd̪aː ɦɛː"
+        bases:
+          - { "word": "ਕਰੇਲਾ", "base": "ਕਰੇਲਾ", "reading": "karelā" }
+          - { "word": "ਕੌੜਾ", "base": "ਕੌੜਾ", "reading": "kauṛā" }
+          - { "word": "ਹੁੰਦਾ", "ref": "pa-1019" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1139"
+    target: "ਖੱਟਾ"
+    target_scripts:
+      shahmukhi: "کھَٹّا"
+    reading: "khaṭṭā"
+    ipa: "kʰəʈːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਦਹੀਂ ਖੱਟਾ ਹੈ।"
+        reading: "ih dahīṁ khaṭṭā hai."
+        ipa: "eː˥ d̪əɦĩː kʰəʈːaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਦਹੀਂ", "base": "ਦਹੀਂ", "reading": "dahīṁ" }
+          - { "word": "ਖੱਟਾ", "base": "ਖੱਟਾ", "reading": "khaṭṭā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਨਿੰਬੂ ਖੱਟਾ ਹੁੰਦਾ ਹੈ।"
+        reading: "nimbū khaṭṭā hundā hai."
+        ipa: "nɪmbuː kʰəʈːaː ɦʊnd̪aː ɦɛː"
+        bases:
+          - { "word": "ਨਿੰਬੂ", "base": "ਨਿੰਬੂ", "reading": "nimbū" }
+          - { "word": "ਖੱਟਾ", "base": "ਖੱਟਾ", "reading": "khaṭṭā" }
+          - { "word": "ਹੁੰਦਾ", "ref": "pa-1019" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1140"
+    target: "ਤਾਜ਼ਾ"
+    target_scripts:
+      shahmukhi: "تازه"
+    reading: "tāzā"
+    ipa: "t̪aːzaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਦੁੱਧ ਤਾਜ਼ਾ ਹੈ।"
+        reading: "ih duddh tāzā hai."
+        ipa: "eː˥ d̪ʊ˥d̪ː t̪aːzaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਦੁੱਧ", "base": "ਦੁੱਧ", "reading": "duddh" }
+          - { "word": "ਤਾਜ਼ਾ", "base": "ਤਾਜ਼ਾ", "reading": "tāzā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਤਾਜ਼ੀ ਰੋਟੀ ਖਾਓ।"
+        reading: "tāzī roṭī khāo."
+        ipa: "t̪aːziː ɾoːʈiː kʰaːoː"
+        bases:
+          - { "word": "ਤਾਜ਼ੀ", "base": "ਤਾਜ਼ਾ", "reading": "tāzā" }
+          - { "word": "ਰੋਟੀ", "base": "ਰੋਟੀ", "reading": "roṭī" }
+          - { "word": "ਖਾਓ", "ref": "pa-1022" }
+  - id: "pa-1141"
+    target: "ਸੁੱਕਾ"
+    target_scripts:
+      shahmukhi: "سُکّا"
+    reading: "sukkā"
+    ipa: "sʊkːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕੱਪੜਾ ਸੁੱਕਾ ਹੈ।"
+        reading: "ih kappaṛā sukkā hai."
+        ipa: "eː˥ kəpːəɽaː sʊkːaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕੱਪੜਾ", "base": "ਕੱਪੜਾ", "reading": "kappaṛā" }
+          - { "word": "ਸੁੱਕਾ", "base": "ਸੁੱਕਾ", "reading": "sukkā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਰੋਟੀ ਸੁੱਕੀ ਹੈ।"
+        reading: "ih roṭī sukkī hai."
+        ipa: "eː˥ ɾoːʈiː sʊkːiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਰੋਟੀ", "base": "ਰੋਟੀ", "reading": "roṭī" }
+          - { "word": "ਸੁੱਕੀ", "base": "ਸੁੱਕਾ", "reading": "sukkā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1142"
+    target: "ਗਿੱਲਾ"
+    target_scripts:
+      shahmukhi: "گلا"
+    reading: "gillā"
+    ipa: "ɡɪlːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਕੱਪੜਾ ਗਿੱਲਾ ਹੈ।"
+        reading: "merā kappaṛā gillā hai."
+        ipa: "meːɾaː kəpːəɽaː ɡɪlːaː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਕੱਪੜਾ", "base": "ਕੱਪੜਾ", "reading": "kappaṛā" }
+          - { "word": "ਗਿੱਲਾ", "base": "ਗਿੱਲਾ", "reading": "gillā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਜ਼ਮੀਨ ਗਿੱਲੀ ਹੈ।"
+        reading: "zamīn gillī hai."
+        ipa: "zəmiːn ɡɪlːiː ɦɛː"
+        bases:
+          - { "word": "ਜ਼ਮੀਨ", "base": "ਜ਼ਮੀਨ", "reading": "zamīn" }
+          - { "word": "ਗਿੱਲੀ", "base": "ਗਿੱਲਾ", "reading": "gillā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1143"
+    target: "ਚੌੜਾ"
+    target_scripts:
+      shahmukhi: "چوڑا"
+    reading: "cauṛā"
+    ipa: "tʃɔːɽaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸੜਕ ਚੌੜੀ ਹੈ।"
+        reading: "ih saṛak cauṛī hai."
+        ipa: "eː˥ səɽək tʃɔːɽiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਸੜਕ", "base": "ਸੜਕ", "reading": "saṛak" }
+          - { "word": "ਚੌੜੀ", "base": "ਚੌੜਾ", "reading": "cauṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਕਮਰਾ ਚੌੜਾ ਹੈ।"
+        reading: "ih kamrā cauṛā hai."
+        ipa: "eː˥ kəmɾaː tʃɔːɽaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕਮਰਾ", "base": "ਕਮਰਾ", "reading": "kamrā" }
+          - { "word": "ਚੌੜਾ", "base": "ਚੌੜਾ", "reading": "cauṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1144"
+    target: "ਮਜ਼ਬੂਤ"
+    target_scripts:
+      shahmukhi: "مَضْبُوط"
+    reading: "mazbūt"
+    ipa: "məzbuːt̪"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਜ਼ ਮਜ਼ਬੂਤ ਹੈ।"
+        reading: "ih mez mazbūt hai."
+        ipa: "eː˥ meːz məzbuːt̪ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਮੇਜ਼", "base": "ਮੇਜ਼", "reading": "mez" }
+          - { "word": "ਮਜ਼ਬੂਤ", "base": "ਮਜ਼ਬੂਤ", "reading": "mazbūt" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਮੇਰਾ ਭਰਾ ਬਹੁਤ ਮਜ਼ਬੂਤ ਹੈ।"
+        reading: "merā bharā bahut mazbūt hai."
+        ipa: "meːɾaː pə˥˩ɾaː bɔː˥t̪ məzbuːt̪ ɦɛː"
+        bases:
+          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਭਰਾ", "base": "ਭਰਾ", "reading": "bharā" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਮਜ਼ਬੂਤ", "base": "ਮਜ਼ਬੂਤ", "reading": "mazbūt" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1145"
+    target: "ਕਮਜ਼ੋਰ"
+    target_scripts:
+      shahmukhi: "کمزور"
+    reading: "kamzor"
+    ipa: "kəmzoːɾ"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਅੱਜ ਕਮਜ਼ੋਰ ਹਾਂ।"
+        reading: "maiṁ ajj kamzor hāṁ."
+        ipa: "mɛ̃ː ədʒː kəmzoːɾ ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਅੱਜ", "ref": "pa-1054" }
+          - { "word": "ਕਮਜ਼ੋਰ", "base": "ਕਮਜ਼ੋਰ", "reading": "kamzor" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+      - target: "ਇਹ ਕੰਧ ਕਮਜ਼ੋਰ ਹੈ।"
+        reading: "ih kandh kamzor hai."
+        ipa: "eː˥ kə˥nd̪ kəmzoːɾ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਕੰਧ", "base": "ਕੰਧ", "reading": "kandh" }
+          - { "word": "ਕਮਜ਼ੋਰ", "base": "ਕਮਜ਼ੋਰ", "reading": "kamzor" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1146"
+    target: "ਅਮੀਰ"
+    target_scripts:
+      shahmukhi: "امیر"
+    reading: "amīr"
+    ipa: "əmiːɾ"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਬਹੁਤ ਅਮੀਰ ਹੈ।"
+        reading: "uh bahut amīr hai."
+        ipa: "oː˥ bɔː˥t̪ əmiːɾ ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਅਮੀਰ", "base": "ਅਮੀਰ", "reading": "amīr" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਸ਼ਹਿਰ ਅਮੀਰ ਹੈ।"
+        reading: "ih śahir amīr hai."
+        ipa: "eː˥ ʃɛː˥ɾ əmiːɾ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਸ਼ਹਿਰ", "ref": "pa-1012" }
+          - { "word": "ਅਮੀਰ", "base": "ਅਮੀਰ", "reading": "amīr" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1147"
+    target: "ਗ਼ਰੀਬ"
+    target_scripts:
+      shahmukhi: "غَرِیب"
+    reading: "ġarīb"
+    ipa: "ɣəɾiːb"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਗ਼ਰੀਬ ਹੈ ਪਰ ਖ਼ੁਸ਼ ਹੈ।"
+        reading: "uh ġarīb hai par k͟huś hai."
+        ipa: "oː˥ ɣəɾiːb ɦɛː pəɾ xʊʃ ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਗ਼ਰੀਬ", "base": "ਗ਼ਰੀਬ", "reading": "ġarīb" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਪਰ", "base": "ਪਰ", "reading": "par" }
+          - { "word": "ਖ਼ੁਸ਼", "ref": "pa-1135" }
+      - target: "ਅਸੀਂ ਗ਼ਰੀਬ ਨਹੀਂ ਹਾਂ।"
+        reading: "asīṁ ġarīb nahīṁ hāṁ."
+        ipa: "əsĩː ɣəɾiːb nəɦĩː ɦãː"
+        bases:
+          - { "word": "ਅਸੀਂ", "base": "ਅਸੀਂ", "reading": "asīṁ" }
+          - { "word": "ਗ਼ਰੀਬ", "base": "ਗ਼ਰੀਬ", "reading": "ġarīb" }
+          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+  - id: "pa-1148"
+    target: "ਸੱਚਾ"
+    target_scripts:
+      shahmukhi: "سَچّا"
+    reading: "saccā"
+    ipa: "sətʃːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਬਹੁਤ ਸੱਚਾ ਆਦਮੀ ਹੈ।"
+        reading: "uh bahut saccā ādmī hai."
+        ipa: "oː˥ bɔː˥t̪ sətʃːaː aːd̪miː ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-1100" }
+          - { "word": "ਸੱਚਾ", "base": "ਸੱਚਾ", "reading": "saccā" }
+          - { "word": "ਆਦਮੀ", "base": "ਆਦਮੀ", "reading": "ādmī" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਇਹ ਗੱਲ ਸੱਚੀ ਹੈ।"
+        reading: "ih gall saccī hai."
+        ipa: "eː˥ ɡəlː sətʃːiː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਗੱਲ", "base": "ਗੱਲ", "reading": "gall" }
+          - { "word": "ਸੱਚੀ", "base": "ਸੱਚਾ", "reading": "saccā" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+  - id: "pa-1149"
+    target: "ਅੱਛਾ"
+    target_scripts:
+      shahmukhi: "اچھا"
+    reading: "acchā"
+    ipa: "ətʃʰːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਅੱਛਾ ਘਰ ਹੈ।"
+        reading: "ih acchā ghar hai."
+        ipa: "eː˥ ətʃʰːaː kə˥˩ɾ ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਅੱਛਾ", "base": "ਅੱਛਾ", "reading": "acchā" }
+          - { "word": "ਘਰ", "ref": "pa-0009" }
+          - { "word": "ਹੈ", "ref": "pa-1019" }
+      - target: "ਅੱਛਾ, ਫਿਰ ਮਿਲਾਂਗੇ।"
+        reading: "acchā, phir milāṁge."
+        ipa: "ətʃʰːaː pʰɪɾ mɪlaːŋɡeː"
+        bases:
+          - { "word": "ਅੱਛਾ", "base": "ਅੱਛਾ", "reading": "acchā" }
+          - { "word": "ਫਿਰ", "ref": "pa-1053" }
+          - { "word": "ਮਿਲਾਂਗੇ", "ref": "pa-1042" }
