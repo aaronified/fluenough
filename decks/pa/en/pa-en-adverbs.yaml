@@ -1,0 +1,589 @@
+schema: 1
+id: "pa-en-adverbs"
+kind: "layer"
+core: "pa-adverbs"
+native:
+  code: "en"
+  iso639_3: "eng"
+  name: "English"
+name: "Adverbs: how often, how well, when"
+description: "Small words that say when, how often, where and how: now, always, here, there, near, far, quickly and more. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "pa-1052":
+    native: "now"
+    notes:
+      n1: "ਹੁਣ (huṇ) is \"now\". It usually comes early in the sentence, and with ਫਿਰ (phir, then) it sets two moments side by side. The ਹ (h) at the start is said h."
+    examples:
+      "ਤੁਸੀਂ ਹੁਣ ਕਿੱਥੇ ਹੋ?":
+        native: "Where are you now?"
+        bases:
+          "ਹੁਣ": "now"
+          "ਕਿੱਥੇ": "where"
+      "ਮੈਂ ਹੁਣ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ।":
+        native: "I am going home now."
+        bases:
+          "ਹੁਣ": "now"
+  "pa-1053":
+    native: "then; again; later"
+    notes:
+      n1: "ਫਿਰ (phir) means both \"then\" (next) and \"again\". The phrasebook has ਫਿਰ ਮਿਲਾਂਗੇ (phir milāṁge), see you later. The spoken variant ਫੇਰ (pher) is common too."
+    examples:
+      "ਪਹਿਲਾਂ ਚਾਹ, ਫਿਰ ਰੋਟੀ।":
+        native: "First tea, then bread."
+        bases:
+          "ਚਾਹ": "tea"
+          "ਫਿਰ": "then"
+          "ਰੋਟੀ": "bread; meal"
+      "ਫਿਰ ਕੀ ਹੋਇਆ?":
+        native: "What happened then?"
+        bases:
+          "ਫਿਰ": "then"
+          "ਕੀ": "what; (question marker)"
+  "pa-1054":
+    native: "today"
+    notes:
+      n1: "ਅੱਜ (ajj) is \"today\". The doubled ੱ () shows that the j is held: ਅੱਜ (ajj)."
+    examples:
+      "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।":
+        native: "Today I am at home."
+        bases:
+          "ਅੱਜ": "today"
+          "ਵਿੱਚ": "in"
+      "ਅੱਜ ਮੌਸਮ ਚੰਗਾ ਹੈ।":
+        native: "The weather is good today."
+        bases:
+          "ਅੱਜ": "today"
+          "ਮੌਸਮ": "weather"
+  "pa-1055":
+    native: "yesterday; tomorrow"
+    notes:
+      n1: "One word covers both yesterday and tomorrow, and the verb tells you which: ਕੱਲ੍ਹ ਉਹ ਸਕੂਲ ਗਈ (kallh uh sakūl gaī, she went) is yesterday, ਕੱਲ੍ਹ ਮੈਂ ਤੁਹਾਨੂੰ ਮਿਲਾਂਗਾ (kallh maiṁ tuhānūṁ milāṁgā, I will meet) is tomorrow. For the day after tomorrow say ਪਰਸੋਂ (parsoṁ)."
+    examples:
+      "ਕੱਲ੍ਹ ਉਹ ਸਕੂਲ ਗਈ।":
+        native: "Yesterday she went to school."
+        bases:
+          "ਕੱਲ੍ਹ": "yesterday; tomorrow"
+          "ਉਹ": "that; he; she; it"
+          "ਸਕੂਲ": "school"
+      "ਕੱਲ੍ਹ ਮੈਂ ਤੁਹਾਨੂੰ ਮਿਲਾਂਗਾ।":
+        native: "Tomorrow I will meet you."
+        bases:
+          "ਕੱਲ੍ਹ": "yesterday; tomorrow"
+  "pa-1056":
+    native: "always"
+    notes:
+      n1: "ਹਮੇਸ਼ਾ (hameśā) is the everyday word for \"always\". The more formal ਸਦਾ (sadā) means the same."
+    examples:
+      "ਉਹ ਹਮੇਸ਼ਾ ਹੱਸਦਾ ਹੈ।":
+        native: "He always laughs."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਹਮੇਸ਼ਾ": "always"
+      "ਮੈਂ ਹਮੇਸ਼ਾ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।":
+        native: "I always drink tea."
+        bases:
+          "ਹਮੇਸ਼ਾ": "always"
+          "ਚਾਹ": "tea"
+  "pa-1057":
+    native: "sometime; ever"
+    notes:
+      n1: "With ਨਹੀਂ ਕਦੇ (nahīṁ kade) means never: ਕਦੇ ਨਹੀਂ (kade nahīṁ). Said twice, ਕਦੇ ਕਦੇ (kade kade), it means sometimes. The spelling ਕਦੀ (kadī) is the same word."
+    examples:
+      "ਉਹ ਕਦੇ ਨਹੀਂ ਹੱਸਦਾ।":
+        native: "He never laughs."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਕਦੇ": "sometime"
+      "ਕਦੇ ਕਦੇ ਮੈਂ ਪਿੰਡ ਜਾਂਦਾ ਹਾਂ।":
+        native: "Sometimes I go to the village."
+        bases:
+          "ਕਦੇ": "sometime"
+  "pa-1058":
+    native: "often"
+    notes:
+      n1: "ਅਕਸਰ (akasar) is \"often\". It goes before the verb, like most adverbs of frequency."
+    examples:
+      "ਉਹ ਅਕਸਰ ਸਾਡੇ ਘਰ ਆਉਂਦਾ ਹੈ।":
+        native: "He often comes to our house."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਅਕਸਰ": "often"
+          "ਸਾਡੇ": "we"
+      "ਅਸੀਂ ਅਕਸਰ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹਾਂ।":
+        native: "We often speak Punjabi."
+        bases:
+          "ਅਸੀਂ": "we"
+          "ਅਕਸਰ": "often"
+  "pa-1059":
+    native: "here"
+    notes:
+      n1: "ਇੱਥੇ (itthe) is \"here\" and ਉੱਥੇ (utthe) is \"there\". They are a pair: the doubled ੱ () shows a held th in both."
+    examples:
+      "ਇੱਥੇ ਆਓ।":
+        native: "Come here."
+        bases:
+          "ਇੱਥੇ": "here"
+      "ਮੈਂ ਇੱਥੇ ਰਹਿੰਦਾ ਹਾਂ।":
+        native: "I live here."
+        bases:
+          "ਇੱਥੇ": "here"
+  "pa-1060":
+    native: "there"
+    notes:
+      n1: "ਉੱਥੇ (utthe, there) pairs with ਇੱਥੇ (itthe, here). Add ਤੋਂ (toṁ) for \"from there\": ਉੱਥੋਂ (utthoṁ)."
+    examples:
+      "ਉੱਥੇ ਕੌਣ ਹੈ?":
+        native: "Who is there?"
+        bases:
+          "ਉੱਥੇ": "there"
+          "ਕੌਣ": "who"
+      "ਮੇਰਾ ਘਰ ਉੱਥੇ ਹੈ।":
+        native: "My house is there."
+        bases:
+          "ਉੱਥੇ": "there"
+  "pa-1061":
+    native: "also; too"
+    notes:
+      n1: "ਵੀ (vī) follows the word it adds: ਮੈਂ ਵੀ (maiṁ vī), me too; ਤੁਸੀਂ ਵੀ (tusīṁ vī), you too. It is not the same as ਹੀ (hī, only)."
+    examples:
+      "ਮੈਂ ਵੀ ਆਉਂਦਾ ਹਾਂ।":
+        native: "I am coming too."
+        bases:
+          "ਵੀ": "also; too"
+      "ਤੁਸੀਂ ਵੀ ਚਾਹ ਪੀਓ।":
+        native: "Have some tea too."
+        bases:
+          "ਵੀ": "also; too"
+          "ਚਾਹ": "tea"
+  "pa-1062":
+    native: "only; just; (emphasis)"
+    notes:
+      n1: "ਹੀ (hī) stresses the word before it: ਮੈਂ ਹੀ (maiṁ hī), only me; ਇੱਥੇ ਹੀ (itthe hī), right here. It has no meaning of its own, so English uses stress, \"only\" or \"just\"."
+    examples:
+      "ਮੈਂ ਹੀ ਜਾਵਾਂਗਾ।":
+        native: "I am the one who will go."
+        bases:
+          "ਹੀ": "only; just (adds emphasis)"
+      "ਉਹ ਇੱਥੇ ਹੀ ਹੈ।":
+        native: "He is right here."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਹੀ": "only; just (adds emphasis)"
+  "pa-1063":
+    native: "only; merely"
+    notes:
+      n1: "ਸਿਰਫ਼ (sirf) comes from Arabic and is more careful than ਹੀ (hī): it goes before the word it limits, ਸਿਰਫ਼ ਚਾਹ (sirf cāh), only tea. The last letter ਫ਼ (f) has a dot below and is said f."
+    examples:
+      "ਮੈਂ ਸਿਰਫ਼ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।":
+        native: "I drink only tea."
+        bases:
+          "ਸਿਰਫ਼": "only"
+          "ਚਾਹ": "tea"
+      "ਸਿਰਫ਼ ਇੱਕ ਮਿੰਟ।":
+        native: "Just one minute."
+        bases:
+          "ਸਿਰਫ਼": "only"
+  "pa-1064":
+    native: "enough; that is all"
+    notes:
+      n1: "ਬਸ (bas) ends a matter: ਬਸ (bas), ਹੋਰ ਨਹੀਂ (hor nahīṁ), enough, no more. It is also what you say to stop someone pouring."
+    examples:
+      "ਬਸ, ਹੁਣ ਚੱਲੀਏ।":
+        native: "Enough, let us go now."
+        bases:
+          "ਬਸ": "enough"
+      "ਬਸ, ਹੋਰ ਨਹੀਂ।":
+        native: "That is enough, no more."
+        bases:
+          "ਬਸ": "enough"
+          "ਹੋਰ": "more; other"
+  "pa-1065":
+    native: "quickly; soon"
+    notes:
+      n1: "ਛੇਤੀ (chetī) means both quickly and soon: ਛੇਤੀ ਆਓ (chetī āo), come quickly; ਉਹ ਛੇਤੀ ਆਵੇਗਾ (uh chetī āvegā), he will come soon."
+    examples:
+      "ਛੇਤੀ ਆਓ।":
+        native: "Come quickly."
+        bases:
+          "ਛੇਤੀ": "quickly"
+      "ਉਹ ਛੇਤੀ ਆਵੇਗਾ।":
+        native: "He will come soon."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਛੇਤੀ": "quickly"
+  "pa-1066":
+    native: "fast; sharp"
+    notes:
+      n1: "ਤੇਜ਼ (tez) does not change with the noun: ਤੇਜ਼ ਗੱਡੀ (tez gaḍḍī), a fast train; ਤੇਜ਼ ਮੁੰਡਾ (tez muṇḍā), a sharp boy. It is also used as an adverb: ਤੇਜ਼ ਬੋਲਣਾ (tez bolṇā), to speak fast."
+    examples:
+      "ਇਹ ਗੱਡੀ ਤੇਜ਼ ਹੈ।":
+        native: "This train is fast."
+        bases:
+          "ਇਹ": "this; he; she; it"
+          "ਗੱਡੀ": "car; train"
+          "ਤੇਜ਼": "fast"
+      "ਹੌਲੀ ਬੋਲੋ, ਤੇਜ਼ ਨਹੀਂ।":
+        native: "Speak slowly, not fast."
+        bases:
+          "ਹੌਲੀ": "slow; slowly"
+          "ਤੇਜ਼": "fast"
+  "pa-1067":
+    native: "before; first"
+    notes:
+      n1: "ਪਹਿਲਾਂ (pahilāṁ) is \"first\" or \"earlier\". The ਹ (h) gives the vowel before it a high tone. ਪਹਿਲਾ (pahilā) without the nasal mark is the adjective \"first\" (masculine)."
+    examples:
+      "ਪਹਿਲਾਂ ਚਾਹ ਪੀਓ।":
+        native: "Have tea first."
+        bases:
+          "ਪਹਿਲਾਂ": "before"
+          "ਚਾਹ": "tea"
+      "ਪਹਿਲਾਂ ਮੈਂ ਘਰ ਜਾਵਾਂਗਾ, ਫਿਰ ਦਫ਼ਤਰ।":
+        native: "First I will go home, then to the office."
+        bases:
+          "ਪਹਿਲਾਂ": "before"
+  "pa-1068":
+    native: "after; afterwards"
+    notes:
+      n1: "ਬਾਅਦ (bāad) goes after the word it follows, with ਤੋਂ (toṁ): ਰੋਟੀ ਤੋਂ ਬਾਅਦ (roṭī toṁ bāad), after the meal. Alone it means later: ਬਾਅਦ ਵਿੱਚ (bāad vicc)."
+    examples:
+      "ਬਾਅਦ ਵਿੱਚ ਮਿਲਾਂਗੇ।":
+        native: "We will meet later."
+        bases:
+          "ਬਾਅਦ": "after"
+          "ਵਿੱਚ": "in"
+      "ਰੋਟੀ ਤੋਂ ਬਾਅਦ ਚਾਹ ਪੀਓ।":
+        native: "Have tea after the meal."
+        bases:
+          "ਰੋਟੀ": "bread; meal"
+          "ਤੋਂ": "from; since"
+          "ਬਾਅਦ": "after"
+          "ਚਾਹ": "tea"
+  "pa-1069":
+    native: "still; yet"
+    notes:
+      n1: "ਅਜੇ (aje) means \"still\" or \"not yet\" depending on the sentence: ਉਹ ਅਜੇ ਇੱਥੇ ਹੈ (uh aje itthe hai), he is still here; ਅਜੇ ਨਹੀਂ (aje nahīṁ), not yet. ਹਾਲੇ (hāle) means the same."
+    examples:
+      "ਉਹ ਅਜੇ ਇੱਥੇ ਹੈ।":
+        native: "He is still here."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਅਜੇ": "still"
+      "ਮੈਂ ਅਜੇ ਨਹੀਂ ਜਾ ਰਿਹਾ।":
+        native: "I am not going yet."
+        bases:
+          "ਅਜੇ": "still"
+  "pa-1070":
+    native: "maybe; perhaps"
+    notes:
+      n1: "ਸ਼ਾਇਦ (śāid) starts the sentence: ਸ਼ਾਇਦ ਉਹ ਕੱਲ੍ਹ ਆਵੇਗਾ (śāid uh kallh āvegā), perhaps he will come tomorrow. The first letter is the dotted ਸ਼ (ś)."
+    examples:
+      "ਸ਼ਾਇਦ ਉਹ ਕੱਲ੍ਹ ਆਵੇਗਾ।":
+        native: "Maybe he will come tomorrow."
+        bases:
+          "ਸ਼ਾਇਦ": "maybe"
+          "ਉਹ": "that; he; she; it"
+      "ਸ਼ਾਇਦ ਇਹ ਠੀਕ ਹੈ।":
+        native: "Maybe this is right."
+        bases:
+          "ਸ਼ਾਇਦ": "maybe"
+          "ਇਹ": "this; he; she; it"
+  "pa-1071":
+    native: "certainly; of course"
+    notes:
+      n1: "ਜ਼ਰੂਰ (zarūr) is a firm yes: ਜ਼ਰੂਰ ਆਵਾਂਗਾ (zarūr āvāṁgā), I will certainly come. It starts with the dotted ਜ਼ (z), said z."
+    examples:
+      "ਮੈਂ ਜ਼ਰੂਰ ਆਵਾਂਗਾ।":
+        native: "I will certainly come."
+        bases:
+          "ਜ਼ਰੂਰ": "certainly"
+      "ਜ਼ਰੂਰ, ਤੁਸੀਂ ਬੈਠੋ।":
+        native: "Of course, please sit down."
+        bases:
+          "ਜ਼ਰੂਰ": "certainly"
+  "pa-1072":
+    native: "completely; exactly; absolutely"
+    notes:
+      n1: "ਬਿਲਕੁਲ (bilkul) strengthens a word: ਬਿਲਕੁਲ ਠੀਕ (bilkul ṭhīk), quite right. With ਨਹੀਂ (nahīṁ) it means not at all: ਬਿਲਕੁਲ ਨਹੀਂ (bilkul nahīṁ)."
+    examples:
+      "ਇਹ ਬਿਲਕੁਲ ਠੀਕ ਹੈ।":
+        native: "This is quite right."
+        bases:
+          "ਇਹ": "this; he; she; it"
+          "ਬਿਲਕੁਲ": "completely"
+      "ਬਿਲਕੁਲ ਨਹੀਂ।":
+        native: "Not at all."
+        bases:
+          "ਬਿਲਕੁਲ": "completely"
+  "pa-1073":
+    native: "quite; enough"
+    notes:
+      n1: "ਕਾਫ਼ੀ (kāfī) means \"enough\" (ਇਹ ਕਾਫ਼ੀ ਹੈ (ih kāfī hai)) and also \"quite\" before an adjective (ਕਾਫ਼ੀ ਵੱਡਾ (kāfī vaḍḍā))."
+    examples:
+      "ਇਹ ਕਾਫ਼ੀ ਹੈ।":
+        native: "This is enough."
+        bases:
+          "ਇਹ": "this; he; she; it"
+          "ਕਾਫ਼ੀ": "quite"
+      "ਇਹ ਸ਼ਹਿਰ ਕਾਫ਼ੀ ਵੱਡਾ ਹੈ।":
+        native: "This city is quite big."
+        bases:
+          "ਇਹ": "this; he; she; it"
+          "ਕਾਫ਼ੀ": "quite"
+  "pa-1074":
+    native: "inside; in"
+    notes:
+      n1: "ਅੰਦਰ (andar) is \"inside\" and ਬਾਹਰ (bāhr) is \"outside\". After a noun it takes ਦੇ (de): ਘਰ ਦੇ ਅੰਦਰ (ghar de andar), inside the house."
+    examples:
+      "ਅੰਦਰ ਆਓ।":
+        native: "Come in."
+        bases:
+          "ਅੰਦਰ": "inside"
+      "ਬੱਚਾ ਘਰ ਦੇ ਅੰਦਰ ਹੈ।":
+        native: "The child is inside the house."
+        bases:
+          "ਬੱਚਾ": "child"
+          "ਅੰਦਰ": "inside"
+  "pa-1075":
+    native: "outside; out"
+    notes:
+      n1: "The ਹ (h) in ਬਾਹਰ (bāhr) gives the vowel before it a high tone. ਘਰ ਤੋਂ ਬਾਹਰ (ghar toṁ bāhr) is \"outside the house\"."
+    examples:
+      "ਬਾਹਰ ਕੌਣ ਹੈ?":
+        native: "Who is outside?"
+        bases:
+          "ਬਾਹਰ": "outside"
+          "ਕੌਣ": "who"
+      "ਮੈਂ ਘਰ ਤੋਂ ਬਾਹਰ ਹਾਂ।":
+        native: "I am outside the house."
+        bases:
+          "ਤੋਂ": "from; since"
+          "ਬਾਹਰ": "outside"
+  "pa-1076":
+    native: "above; up; upstairs"
+    notes:
+      n1: "ਉੱਪਰ (uppar) is \"up\" or \"on top of\", and ਹੇਠਾਂ (heṭhāṁ) is \"down\". After a noun it takes ਦੇ (de): ਮੇਜ਼ ਦੇ ਉੱਪਰ (mez de uppar), on the table."
+    examples:
+      "ਉੱਪਰ ਆਓ।":
+        native: "Come up."
+        bases:
+          "ਉੱਪਰ": "above"
+      "ਕਿਤਾਬ ਮੇਜ਼ ਦੇ ਉੱਪਰ ਹੈ।":
+        native: "The book is on the table."
+        bases:
+          "ਕਿਤਾਬ": "book"
+          "ਮੇਜ਼": "table"
+          "ਉੱਪਰ": "above"
+  "pa-1077":
+    native: "below; down; downstairs"
+    notes:
+      n1: "ਹੇਠਾਂ (heṭhāṁ) is the opposite of ਉੱਪਰ (uppar). The ਠ (ṭh) is a tongue-curled th."
+    examples:
+      "ਹੇਠਾਂ ਬੈਠੋ।":
+        native: "Sit down below."
+        bases:
+          "ਹੇਠਾਂ": "below"
+      "ਮੈਂ ਹੇਠਾਂ ਹਾਂ।":
+        native: "I am downstairs."
+        bases:
+          "ਹੇਠਾਂ": "below"
+  "pa-1078":
+    native: "near; close"
+    notes:
+      n1: "ਨੇੜੇ (neṛe) is \"near\" and ਦੂਰ (dūr) is \"far\". Add ਦੇ (de) for \"near something\": ਸਕੂਲ ਦੇ ਨੇੜੇ (sakūl de neṛe), near the school."
+    examples:
+      "ਮੇਰਾ ਘਰ ਨੇੜੇ ਹੈ।":
+        native: "My house is near."
+        bases:
+          "ਨੇੜੇ": "near"
+      "ਸਕੂਲ ਇੱਥੇ ਨੇੜੇ ਹੈ।":
+        native: "The school is near here."
+        bases:
+          "ਸਕੂਲ": "school"
+          "ਨੇੜੇ": "near"
+  "pa-1079":
+    native: "far; far away"
+    notes:
+      n1: "ਦੂਰ (dūr) does not change. With ਤੋਂ (toṁ) it says from where: ਇੱਥੋਂ ਦੂਰ (itthoṁ dūr), far from here."
+    examples:
+      "ਮੇਰਾ ਪਿੰਡ ਦੂਰ ਹੈ।":
+        native: "My village is far."
+        bases:
+          "ਦੂਰ": "far"
+      "ਸ਼ਹਿਰ ਇੱਥੋਂ ਦੂਰ ਹੈ।":
+        native: "The city is far from here."
+        bases:
+          "ਦੂਰ": "far"
+  "pa-1080":
+    native: "ahead; in front; forward"
+    notes:
+      n1: "ਅੱਗੇ (agge) means in front of or ahead, and ਪਿੱਛੇ (picche) means behind. The doubled ੱ () shows a held g."
+    examples:
+      "ਤੁਸੀਂ ਅੱਗੇ ਚੱਲੋ।":
+        native: "You go ahead."
+        bases:
+          "ਅੱਗੇ": "ahead"
+      "ਸਕੂਲ ਅੱਗੇ ਹੈ।":
+        native: "The school is ahead."
+        bases:
+          "ਸਕੂਲ": "school"
+          "ਅੱਗੇ": "ahead"
+  "pa-1081":
+    native: "behind; back"
+    notes:
+      n1: "ਪਿੱਛੇ (picche) is \"behind\" and the opposite of ਅੱਗੇ (agge). After a noun use ਦੇ (de): ਮੇਰੇ ਪਿੱਛੇ (mere picche), behind me."
+    examples:
+      "ਮੈਂ ਪਿੱਛੇ ਬੈਠਦਾ ਹਾਂ।":
+        native: "I sit at the back."
+        bases:
+          "ਪਿੱਛੇ": "behind"
+      "ਉਹ ਮੇਰੇ ਪਿੱਛੇ ਹੈ।":
+        native: "He is behind me."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਪਿੱਛੇ": "behind"
+  "pa-1082":
+    native: "in the morning; early"
+    notes:
+      n1: "ਸਵੇਰੇ (savere) is the form of the noun ਸਵੇਰ (saver, morning) used to say \"in the morning\". It needs no postposition: ਸਵੇਰੇ ਉੱਠਦਾ ਹਾਂ (savere uṭṭhdā hāṁ)."
+    examples:
+      "ਮੈਂ ਸਵੇਰੇ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।":
+        native: "I drink tea in the morning."
+        bases:
+          "ਸਵੇਰੇ": "in the morning"
+          "ਚਾਹ": "tea"
+      "ਕੱਲ੍ਹ ਸਵੇਰੇ ਮਿਲਾਂਗੇ।":
+        native: "We will meet tomorrow morning."
+        bases:
+          "ਸਵੇਰੇ": "in the morning"
+  "pa-1083":
+    native: "again; back"
+    notes:
+      n1: "ਮੁੜ (muṛ) means again or back, and is close to ਫਿਰ (phir). It is also the stem of the verb ਮੁੜਨਾ (muṛnā), to turn back."
+    examples:
+      "ਮੁੜ ਆਓ।":
+        native: "Come again."
+        bases:
+          "ਮੁੜ": "again"
+      "ਉਹ ਮੁੜ ਆਇਆ।":
+        native: "He came back."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਮੁੜ": "again"
+  "pa-1084":
+    native: "always; for ever"
+    notes:
+      n1: "ਸਦਾ (sadā) is a formal or warm word for \"always\", used in blessings: ਸਦਾ ਖ਼ੁਸ਼ ਰਹੋ (sadā k͟huś raho), stay happy always. In ordinary speech people say ਹਮੇਸ਼ਾ (hameśā)."
+    examples:
+      "ਸਦਾ ਖ਼ੁਸ਼ ਰਹੋ।":
+        native: "Stay happy always."
+        bases:
+          "ਸਦਾ": "always"
+      "ਉਹ ਸਦਾ ਸੱਚ ਬੋਲਦਾ ਹੈ।":
+        native: "He always tells the truth."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਸਦਾ": "always"
+          "ਸੱਚ": "truth"
+  "pa-1085":
+    native: "straight; directly"
+    notes:
+      n1: "ਸਿੱਧਾ (siddhā) changes with the noun like ਚੰਗਾ (caṅgā): ਸਿੱਧੀ ਸੜਕ (siddhī saṛak), a straight road. ਸਿੱਧਾ ਜਾਓ (siddhā jāo) is \"go straight\". In ਸਿੱਧਾ (siddhā) the ਧ (dh) is said as d, with a high tone on the vowel before it."
+    examples:
+      "ਸਿੱਧਾ ਜਾਓ।":
+        native: "Go straight."
+        bases:
+          "ਸਿੱਧਾ": "straight"
+      "ਇਹ ਸੜਕ ਸਿੱਧੀ ਹੈ।":
+        native: "This road is straight."
+        bases:
+          "ਇਹ": "this; he; she; it"
+          "ਸੜਕ": "road"
+          "ਸਿੱਧੀ": "straight"
+  "pa-1086":
+    native: "suddenly"
+    notes:
+      n1: "ਅਚਾਨਕ (acānak) is \"suddenly\" or \"unexpectedly\" and does not change."
+    examples:
+      "ਅਚਾਨਕ ਬੱਚਾ ਰੋਂਦਾ ਹੈ।":
+        native: "Suddenly the child cries."
+        bases:
+          "ਅਚਾਨਕ": "suddenly"
+          "ਬੱਚਾ": "child"
+      "ਉਹ ਅਚਾਨਕ ਆਇਆ।":
+        native: "He came suddenly."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਅਚਾਨਕ": "suddenly"
+  "pa-1087":
+    native: "somewhere; anywhere"
+    notes:
+      n1: "ਕਿਤੇ (kite) is \"somewhere\" in a statement and \"anywhere\" in a negative: ਕਿਤੇ ਨਹੀਂ (kite nahīṁ), nowhere. It is not the question word ਕਿੱਥੇ (kitthe, where)."
+    examples:
+      "ਉਹ ਕਿਤੇ ਜਾਂਦਾ ਹੈ।":
+        native: "He goes somewhere."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਕਿਤੇ": "somewhere"
+      "ਮੈਂ ਕਿਤੇ ਨਹੀਂ ਜਾ ਰਿਹਾ।":
+        native: "I am not going anywhere."
+        bases:
+          "ਕਿਤੇ": "somewhere"
+  "pa-1088":
+    native: "a little; just"
+    notes:
+      n1: "ਜ਼ਰਾ (zarā) softens a request: ਜ਼ਰਾ ਇੱਥੇ ਆਓ (zarā itthe āo), come here a moment. It also means \"a little\" in ਜ਼ਰਾ ਹੌਲੀ (zarā haulī)."
+    examples:
+      "ਜ਼ਰਾ ਇੱਥੇ ਆਓ।":
+        native: "Come here a moment."
+        bases:
+          "ਜ਼ਰਾ": "a little"
+      "ਜ਼ਰਾ ਹੌਲੀ ਬੋਲੋ।":
+        native: "Speak a bit more slowly."
+        bases:
+          "ਜ਼ਰਾ": "a little"
+          "ਹੌਲੀ": "slow; slowly"
+  "pa-1089":
+    native: "very; quite"
+    notes:
+      n1: "ਬੜਾ (baṛā) changes with the noun like an adjective: ਬੜਾ ਸੋਹਣਾ ਮੁੰਡਾ (baṛā sohṇā muṇḍā), a very handsome boy; ਬੜੀ ਸੋਹਣੀ ਕੁੜੀ (baṛī sohṇī kuṛī), a very pretty girl. It is warmer than ਬਹੁਤ (bahut)."
+    examples:
+      "ਇਹ ਘਰ ਬੜਾ ਸੋਹਣਾ ਹੈ।":
+        native: "This house is very beautiful."
+        bases:
+          "ਇਹ": "this; he; she; it"
+          "ਬੜਾ": "very"
+      "ਉਹ ਬੜਾ ਚੰਗਾ ਮੁੰਡਾ ਹੈ।":
+        native: "He is a very good boy."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਬੜਾ": "very"
+  "pa-1090":
+    native: "for no reason; just like that"
+    notes:
+      n1: "ਐਵੇਂ (aiveṁ) means \"without a reason\": ਐਵੇਂ ਪੁੱਛਦਾ ਹਾਂ (aiveṁ pucchdā hāṁ), I am just asking. It can also be a mild reproach: ਐਵੇਂ ਨਾ ਹੱਸੋ (aiveṁ nā hasso), do not laugh for nothing."
+    examples:
+      "ਮੈਂ ਐਵੇਂ ਪੁੱਛਦਾ ਹਾਂ।":
+        native: "I am just asking."
+        bases:
+          "ਐਵੇਂ": "for no reason"
+      "ਐਵੇਂ ਨਾ ਹੱਸੋ।":
+        native: "Do not laugh for no reason."
+        bases:
+          "ਐਵੇਂ": "for no reason"
+          "ਨਾ": "not; no; (used before a command to say do not)"
+  "pa-1091":
+    native: "at once; immediately"
+    notes:
+      n1: "ਤੁਰਤ (turat) is \"at once\". The longer form ਤੁਰੰਤ (turant) is more common in writing."
+    examples:
+      "ਤੁਰਤ ਆਓ।":
+        native: "Come at once."
+        bases:
+          "ਤੁਰਤ": "at once"
+      "ਉਹ ਤੁਰਤ ਆਵੇਗਾ।":
+        native: "He will come at once."
+        bases:
+          "ਉਹ": "that; he; she; it"
+          "ਤੁਰਤ": "at once"
