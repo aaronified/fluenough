@@ -69,3 +69,13 @@ Facets a deck builder doubts, for a Nepali reviewer. See [README](README.md). Ro
 | course-wide | all units | ipa | The older cards' hand-written reading and ipa values were replaced by the engine's output: confirm no regression in common words | NE-wave1 | 2026-12-03 |
 | course-wide | all units | note | Variety: Nepal standard Nepali is assumed throughout, not the Nepali of India (Darjeeling, Sikkim, Assam): confirm the choice and whether Indian usage needs notes | NE-wave1 | 2026-12-03 |
 | course-wide | all units | note | No noun has a gender field, so no noun reaches the filled status: a speaker could supply genders where Nepali has them (mostly natural gender) | NE-wave1 | 2026-12-03 |
+| ne-3113 | home | meaning | डेउडि (porch) is spelt as the en.wiktionary Nepali entry has it; a reviewer suggested डेउढी, which could not be verified: confirm the standard spelling | NE-wave1 | 2026-12-03 |
+| ne-3114 | home | meaning | घर्रा (drawer) is as the en.wiktionary entry has it; a reviewer suggested दराज, which could not be verified: confirm the usual word | NE-wave1 | 2026-12-03 |
+| ne-3112 | home | meaning | चकटी is glossed cushion as in en.wiktionary; a reviewer says it is a straw sitting mat: confirm the sense | NE-wave1 | 2026-12-03 |
+| ne-2508 | groceries | meaning | सुत्लि is as the en.wiktionary entry has it; the usual spelling may be सुतली (verified only for Hindi): confirm | NE-wave1 | 2026-12-03 |
+| ne-2450 | food | meaning | बदाम् is written with the final halant as en.wiktionary does; confirm whether the usual spelling is बदाम | NE-wave1 | 2026-12-03 |
+| ne-0417 | sound-differences | note | The note says साप is another spelling of साँप (both are in the en.wiktionary data): confirm | NE-wave1 | 2026-12-03 |
+| unit-level | grammar-present | form | The feminine plain negative for ऊ (f) is खाँदिने, जाँदिने, हुँदिने as en.wiktionary lists it; a reviewer expected खाँदिन: confirm the standard form | NE-wave1 | 2026-12-03 |
+| ne-1900 | time | example | The examples हो ('it is morning today') on ne-1900 to ne-1903, ne-1908 and ne-1909 were unnatural: ne-1900 to ne-1902 and ne-1909 now have everyday sentences, and the examples of ne-1903 and ne-1908 were dropped: a speaker could suggest plain examples for them | NE-wave1 | 2026-12-03 |
+| ne-0629 | grammar-present | example | आमा now takes the very respectful -नुहुन्छ form, not -छिन्: confirm which a learner should meet | NE-wave1 | 2026-12-03 |
+| ne-0008 | phrasebook | meaning | स्वागत छ is glossed 'welcome' and the note gives केही होइन as the usual reply to thanks: confirm | NE-wave1 | 2026-12-03 |
