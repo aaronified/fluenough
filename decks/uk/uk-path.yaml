@@ -206,7 +206,8 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Ukrainian showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Ukrainian showing be verb" } }
-  - planned: { id: "uk-things", theme: "things", words: 42 }
+  - decks: ["uk-things", "*"]
+    words: 42
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Ukrainian on the theme things" } }
     reading_passages:
