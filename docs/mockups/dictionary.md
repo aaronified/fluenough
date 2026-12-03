@@ -9,7 +9,7 @@ Owner decisions (2026-12-02):
 - Inflected forms: rows in the base word only, with redirects: a form is searchable and lands on the base word; no separate entries.
 - Pills: "Use the app's word: Known". The pills are **New, Learning and Known**.
 
-**Decided by default (the owner may override):** the tab label "Dictionary" with the 10sp rule and a short-label fallback, after Progress; "Add to My words" is out of the first build; Wi-Fi-only download is on by default; offline only apart from the browser link; no "Common first" sort in the first build; no storage cap, with the size shown per dictionary and Delete offered; quality gates are the validator plus a spot-check report for a native reviewer, as deck reviews have.
+**Decided by default (the owner may override):** the tab label "Dictionary" with the 10sp rule and a short-label fallback, after Progress; "Add to My words" is out of the first build; offline only apart from the browser link; no "Common first" sort in the first build; no storage cap, with the size shown per dictionary and Delete offered; quality gates are the validator plus a spot-check report for a native reviewer, as deck reviews have.
 
 The full plan is `wiki/Plan-Dictionary.md`. Nothing is built. Example words, counts and sizes are illustrative, not read from a pack; the data tool measures the real ones.
 
@@ -36,8 +36,8 @@ Considered and not chosen (kept as small frames): a row under search on Decks (t
 1. Placement: the bar on Decks, the tab's first look, the language sheet, the bar in three languages, the two rejected placements.
 2. Home: search (script, romanisation, English), five filter pills with counts, sort, jump to a letter in the language's own order (a 4-column grid of 48 px cells), a list with headword, reading and IPA, part of speech, a one-line gloss, a source badge, the status pill and a quiet "In a deck" or "Not in any deck" marker. The info button explains the pills.
 3. Entry (opens over the tabs, like a unit page): headword, speaker (the app's TTS), reading and IPA with the info dot, part of speech, numbered meanings, examples (your decks first, then open sources), forms table, notes (including the deck card's stem-change note), origin, related words, the learner's standing with Open the card (a word in no deck has no label and no action in the first build), a sources and licence footer and Report a problem.
-4. The tab's own states: first run (download with size, offline note, licence, Wi-Fi-only switch), waiting for Wi-Fi, downloading, stopped with Try again, opening, no dictionary for this language yet (Ask for it opens the mail app, as content reports do; nothing is sent from the app), a small dictionary offered, partial and "still growing", a newer pack (an "Update ready" pill and a banner, the old pack keeps working), no results with a browser-only Wiktionary link, an inflected form pointing to its base word.
-5. Settings: a new row **Dictionaries** next to Languages I'm learning (`settings_page.dart` lists section rows: Languages, Activities, Look, and so on). The page lists every language with its size, words, version and date, an update pill and button, Delete (which asks first and says what stays), a Wi-Fi-only switch, a check for updates and a link to Sources. There is no dictionary row in the Decks download flow or in Languages I'm learning: the two downloads are separate. A Wi-Fi-only setting does not exist in the app today (no match in `lib`), so it is new, and it could later cover decks too.
+4. The tab's own states: first run (download with size, offline note, licence), downloading, stopped with Try again, opening, no dictionary for this language yet (Ask for it opens the mail app, as content reports do; nothing is sent from the app), a small dictionary offered, partial and "still growing", a newer pack (an "Update ready" pill and a banner, the old pack keeps working), no results with a browser-only Wiktionary link, an inflected form pointing to its base word.
+5. Settings: a new row **Dictionaries** next to Languages I'm learning (`settings_page.dart` lists section rows: Languages, Activities, Look, and so on). The page lists every language with its size, words, version and date, an update pill and button, Delete (which asks first and says what stays), a check for updates and a link to Sources. There is no dictionary row in the Decks download flow or in Languages I'm learning: the two downloads are separate. There is no Wi-Fi-only switch: the owner decided the downloads are puny anyway.
 6. Light and dark pair, and a worst case at 1.4x.
 
 ## 3. What the pills mean (no new thresholds)
@@ -50,7 +50,10 @@ The app already has one rule of known, and the pills reuse it.
 - **New** = `MasteryLevel.fresh` for a word that is in a deck. A word in no deck has no label.
 - The three are exclusive, so New + Learning + Known = In my decks (996 + 214 + 96 = 1,306 in the Hindustani example). "In my decks" is a membership filter, not a standing.
 - These are the app's own words, so the dictionary matches the deck and unit chips (the owner chose Known over Mastered).
+- **Any deck counts** (owner, 2026-12-03): the join uses every deck's cards of the language (core, sentence, reading, culture, any kind), not only core decks, so New, Learning and Known and "In my decks" count a word that appears in any of them.
 - Join: dictionary entry to card by language, then NFC-normalised headword equal to `card.target` or a `target_scripts` form (Hindustani's Urdu script). A word in several decks takes its best standing, and forms of one word are one word, as `Unlocks.baseOf` treats them. Computed on open from the review log; nothing new is stored.
+
+**Hindustani is one pack for both scripts** (owner, 2026-12-03). An entry's headword forms list holds the Devanagari and the Perso-Arabic (Urdu) form; both are in the search index, so a search in either script finds the same entry (frame 2h: کتاب finds किताब). The list and the entry show the headword in the learner's script (tweak "Hindustani script") with the other form beside the reading; the reading is Latin by the deck convention, the jump letters follow the learner's script. The card join uses `card.target` or `target_scripts`.
 
 ## 4. How dictionaries are made: procedurally, by orchestration only
 
@@ -70,13 +73,15 @@ The owner's model: like decks, dictionaries are generated by agents, but with mu
 
 **How a language is added:** copy a config from a similar language, set its sources and filters, run the pipeline, read the reports, open the PR. This is a Haiku-sized orchestration task. A language with no usable source stays "coming soon" in the app.
 
-**QA gates (CI, deterministic):** schema validity of every entry; every headword is in the language's script; no duplicate headword and part of speech; share of entries with a reading and an IPA at or above a per-language threshold; share with a gloss; licence and source present on every field; size under budget; the pack opens and answers a fixed set of test searches; a report of what was skipped and why. Thresholds live in the config and are tuned from the first languages. **A spot-check report** (a seeded random sample of entries with their source links) is attached to the PR for a native reviewer, as decks use reviewers; the reviewer reports problems, and the fix is a config or tool change.
+**QA gates (CI, deterministic):** schema validity of every entry; every headword is in the language's script; no duplicate headword and part of speech; share with a gloss; licence and source present on every field; every redirect resolves to a base entry; size under budget; the pack opens and answers a fixed set of test searches; a report of what was skipped and why. **No IPA threshold:** source IPA (Wiktionary's) is never trusted or copied. Every IPA and reading in a pack comes from the app's own engines (`tools/transcribe.py` and the registered engines); an entry whose engine output cannot be produced ships without IPA and is listed in the build report.
+
+**Review (decided, no question):** the reviewers are the same native-speaker reviewers who check the deck review queues. After each pack build they get a short spot-check sample sheet per language (about 50 random entries, each with its source link). If nobody has reviewed a language, its pack ships marked "not yet reviewed", as decks do. A problem found becomes a config or tool change.
 
 **Update cadence:** rebuilt when a newer extract is wanted, about monthly at most, each pack versioned by source date. An unchanged language is not rebuilt. The app shows "Update ready" with the size of the new pack.
 
 **Where packs live:** a `dictionaries/` path beside `decks/` on `decks-live`, with its own index (`dictionaries/index.json`: language, version, size, hash, word count, `min_app`, state `complete` or `partial`), generated by workflow like the deck index. Deck PRs and dictionary PRs are separate, and so are their downloads (ADR-0062 lazy loading, `DeckDownloads` as the model for a second, separate downloader).
 
-**Sources (owner, 2026-12-02):** Wiktionary (kaikki.org wiktextract, CC BY-SA 4.0) is the base; Wikidata lexemes (CC0) add senses and links; Tatoeba (CC BY 2.0 FR) supplies example sentences after the language's own decks. CC BY-SA 4.0 on the packs is acceptable. FreeDict, Apertium and Open English WordNet are not in the first build. **Forms** are rows in the base word's table, and each form is also in the search index as a redirect that lands on the base word: no entry of its own (frames 4k and 4l).
+**Sources (owner, 2026-12-02):** Wiktionary (kaikki.org wiktextract, CC BY-SA 4.0) is the base; Wikidata lexemes (CC0) add senses and links; Tatoeba (CC BY 2.0 FR) supplies example sentences after the language's own decks. Network (tested 2026-12-03): kaikki.org, dumps.wikimedia.org, wikidata.org and en.wiktionary.org are reachable from agent sessions, and Tatoeba after its hosts were allowed; see the plan. CC BY-SA 4.0 on the packs is acceptable. FreeDict, Apertium and Open English WordNet are not in the first build. **Forms** are rows in the base word's table, and each form is also in the search index as a redirect that lands on the base word: no entry of its own (frames 4j and 4k).
 
 **Licensing duties:** every entry shows its source, licence, a link to the original page and an "adapted" note; the Sources screen carries the same line (as it does for `phonetic`); the **packs are published under CC BY-SA 4.0** (share-alike), apart from the app code and the deck licences, which are unaffected. Tatoeba sentences keep their credit and a link to the contributors.
 
@@ -94,7 +99,7 @@ The owner's model: like decks, dictionaries are generated by agents, but with mu
 3. Pack builder with the collation keys, search index and size budget (M, Sonnet).
 4. `dictionaries/` on `decks-live`: index generator and workflow, then the first language by orchestration (S each, Haiku orchestration).
 5. Pack reader and on-device search, pure Dart in `lib/core` (M, Sonnet).
-6. Separate downloader and the Settings Dictionaries page, with the new Wi-Fi-only setting (M).
+6. Separate downloader and the Settings Dictionaries page (M).
 7. The tab: `ShellTab.dictionary`, the five-tab bar and its label rules (S), then home with pills and the jump and info sheets (M), the entry page (M), the states (S).
 8. Pill counts and per-entry standing from `RecentAnswers` (S).
 9. Sources screen line, content report subject, wiki page and ADR (S).
@@ -121,15 +126,11 @@ No cue is colour alone: every status is a word (New, Learning, Known, Partial, U
 - **Text size:** every frame is drawn at 1.4x, the app's cap. Chromium at 360 dp, light and dark, found no horizontal overflow in any of the 38 phones and no page scroll. Long glosses and headwords wrap (worst-case frame); the pill row wraps to rows instead of scrolling.
 - **Bar:** see section 1: five 72 dp cells, labels at 10sp inside them, no overlap in English, Spanish, Hindi or the short label.
 - **Touch targets:** every control is at least 48 px. Pills are 32 px tall with a 48 px hit area (the Material chip pattern), 12 px apart; the jump grid cells, sort and jump buttons, settings rows, switch rows, speaker, info and link rows are 48 px or more; related-word chips are 40 px with a hit area to 48.
-- **Semantics:** native `input type=search`, `nav`, buttons, `role=switch` rows, `table` with `th scope` for forms, `ol` for meanings, `role=progressbar` for the download, a `status` line while opening; script text carries `lang`. Skeleton rows pause under `prefers-reduced-motion`.
+- **Semantics:** native `input type=search`, `nav`, buttons, `table` with `th scope` for forms, `ol` for meanings, `role=progressbar` for the download, a `status` line while opening; script text carries `lang`. Skeleton rows pause under `prefers-reduced-motion`.
 - Checked in Chromium (Playwright), light and dark, and every section's screenshot was looked at; no screenshots are committed.
 
 ## 7. Open questions for the owner
 
-Answered (2026-12-02): placement (a separate tab), the separate download, the generation model, the first languages (by code, Spanish pilot, Bengali proof), the sources, inflected forms (rows with redirects), and the pill names. Defaults decided by the orchestrator are listed at the top.
+Answered: placement (a separate tab), the separate download, the generation model, the first languages (by code, Spanish pilot, Bengali proof), the sources, inflected forms (rows with redirects), the pill names, Hindustani as one pack for both scripts, any deck counting for the pills, and no Wi-Fi-only switch. Defaults decided by the orchestrator are at the top (the tab label and order, no Add to My words, offline only, no Common first, no storage cap, reviewers and IPA as stated in section 4).
 
-1. Is Hindustani one pack for both scripts (Devanagari and Perso-Arabic headwords)?
-2. Should a word seen only in sentence decks count towards Learning and Known?
-3. Who is the native reviewer of each language's spot-check report, and what share of entries lacking an IPA is acceptable?
-4. Should the Wi-Fi-only switch also cover decks?
-5. Assumption to verify in the pilot: source extracts (kaikki.org, Wikidata, Tatoeba) are not reachable from agent sessions, so fetching runs in a GitHub Actions workflow (see the plan).
+There is no open question that blocks the build.

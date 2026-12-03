@@ -297,6 +297,7 @@ body,.ph,.script{font-family:Roboto,"Noto Sans Devanagari","Noto Sans Bengali","
  <div class="tg">Theme <span class="seg" data-k="theme"><button data-v="light">Light</button><button data-v="dark">Dark</button></span></div>
  <div class="tg">Highlight what is new on existing screens <span class="seg" data-k="hl"><button data-v="1">On</button><button data-v="0">Off</button></span></div>
  <div class="tg">Tab label <span class="seg" data-k="lab"><button data-v="fit">Dictionary (fitted)</button><button data-v="short">Words (short)</button></span></div>
+ <div class="tg">Hindustani script <span class="seg" data-k="hs"><button data-v="dev">Devanagari</button><button data-v="ur">Perso-Arabic</button></span></div>
  <div class="tg">Tab order <span class="seg" data-k="ord"><button data-v="a">After Progress</button><button data-v="b">After Decks</button></span></div>
  <div class="tg">Sort <span class="seg" data-k="sort"><button data-v="az">A to Z</button><button data-v="st">Your words first</button></span></div>
  <div class="tg">Entry shown <span class="seg" data-k="entry"><button data-v="kitab">किताब: noun, forms</button><button data-v="kal">कल: several meanings</button><button data-v="pakhi">পাখি: in no deck</button></span></div>
@@ -328,7 +329,7 @@ Object.assign(IC,{
  refresh:"M17.65 6.35A7.958 7.958 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"
 });
 const vars=p=>Object.entries(p).map(([k,v])=>`--${k}:${v}`).join(';');
-const S={theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',hl:'1',lab:'fit',ord:'a',sort:'az',entry:'kitab'};
+const S={hs:'dev',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',hl:'1',lab:'fit',ord:'a',sort:'az',entry:'kitab'};
 const H={hi:{f:'all',q:''},bn:{f:'m',q:''}};
 const sp=(l,t)=>`<span class="script" lang="${l}">${t}</span>`;
 const nav5=(on,five)=>{const t=[['Today','today'],['Decks','deck'],['Progress','star'],['Settings','tune']];if(five)t.splice(3,0,['Dictionary','book']);
@@ -356,18 +357,18 @@ const LG={
 // h headword, r reading, i ipa, p part of speech, g gloss, s status (m known, l learning, n new, null = in no deck), f frequency rank, x extra search text, L section letter
 const E={
 hi:[
- {h:'अच्छा',r:'acchā',i:'ətʃtʃʰaː',p:'adjective',g:'good; fine; okay',s:'m',f:3,L:'अ',x:'ok well nice'},
- {h:'आदमी',r:'ādmī',i:'aːd̪miː',p:'noun, m.',g:'man; person',s:'l',f:7,L:'आ',x:'human'},
- {h:'आम',r:'ām',i:'aːm',p:'noun, m.',g:'mango; (adj.) common, ordinary',s:null,f:11,L:'आ',x:'fruit'},
- {h:'कल',r:'kal',i:'kəl',p:'adverb, noun',g:'yesterday; tomorrow',s:'l',f:2,L:'क',x:''},
- {h:'किताब',r:'kitāb',i:'kɪt̪aːb',p:'noun, f.',g:'book',s:'m',f:6,L:'क',x:''},
- {h:'खिड़की',r:'khiṛkī',i:'kʰɪɽkiː',p:'noun, f.',g:'window',s:null,f:12,L:'ख',x:''},
- {h:'घर',r:'ghar',i:'gʱər',p:'noun, m.',g:'house; home',s:'n',f:1,L:'घ',x:''},
- {h:'चलना',r:'calnā',i:'tʃəlnaː',p:'verb',g:'to walk; to go; to work (function)',s:'l',f:5,L:'च',x:'move run'},
- {h:'दोस्त',r:'dōst',i:'d̪oːst̪',p:'noun, m./f.',g:'friend',s:'m',f:8,L:'द',x:''},
- {h:'पानी',r:'pānī',i:'paːniː',p:'noun, m.',g:'water',s:'m',f:4,L:'प',x:'drink'},
- {h:'रोटी',r:'rōṭī',i:'ɾoːʈiː',p:'noun, f.',g:'flatbread; bread; food',s:'n',f:9,L:'र',x:''},
- {h:'सुबह',r:'subah',i:'sʊbəɦ',p:'noun, f.',g:'morning',s:'n',f:10,L:'स',x:''}],
+ {h:'अच्छा',u:'اچھا',r:'acchā',i:'ətʃtʃʰaː',p:'adjective',g:'good; fine; okay',s:'m',f:3,L:'अ',x:'ok well nice'},
+ {h:'आदमी',u:'آدمی',r:'ādmī',i:'aːd̪miː',p:'noun, m.',g:'man; person',s:'l',f:7,L:'आ',x:'human'},
+ {h:'आम',u:'آم',r:'ām',i:'aːm',p:'noun, m.',g:'mango; (adj.) common, ordinary',s:null,f:11,L:'आ',x:'fruit'},
+ {h:'कल',u:'کل',r:'kal',i:'kəl',p:'adverb, noun',g:'yesterday; tomorrow',s:'l',f:2,L:'क',x:''},
+ {h:'किताब',u:'کتاب',r:'kitāb',i:'kɪt̪aːb',p:'noun, f.',g:'book',s:'m',f:6,L:'क',x:''},
+ {h:'खिड़की',u:'کھڑکی',r:'khiṛkī',i:'kʰɪɽkiː',p:'noun, f.',g:'window',s:null,f:12,L:'ख',x:''},
+ {h:'घर',u:'گھر',r:'ghar',i:'gʱər',p:'noun, m.',g:'house; home',s:'n',f:1,L:'घ',x:''},
+ {h:'चलना',u:'چلنا',r:'calnā',i:'tʃəlnaː',p:'verb',g:'to walk; to go; to work (function)',s:'l',f:5,L:'च',x:'move run'},
+ {h:'दोस्त',u:'دوست',r:'dōst',i:'d̪oːst̪',p:'noun, m./f.',g:'friend',s:'m',f:8,L:'द',x:''},
+ {h:'पानी',u:'پانی',r:'pānī',i:'paːniː',p:'noun, m.',g:'water',s:'m',f:4,L:'प',x:'drink'},
+ {h:'रोटी',u:'روٹی',r:'rōṭī',i:'ɾoːʈiː',p:'noun, f.',g:'flatbread; bread; food',s:'n',f:9,L:'र',x:''},
+ {h:'सुबह',u:'صبح',r:'subah',i:'sʊbəɦ',p:'noun, f.',g:'morning',s:'n',f:10,L:'स',x:''}],
 bn:[
  {h:'অনেক',r:'ônek',i:'ɔnek',p:'adjective',g:'many; much; a lot',s:'m',f:2,L:'অ',x:''},
  {h:'আজ',r:'āj',i:'adʒ',p:'adverb',g:'today; now',s:'m',f:3,L:'আ',x:''},
@@ -391,14 +392,16 @@ const SORTN={az:'A to Z',st:'Your words first'};
 function rowsOf(lang){
  const h=H[lang];let r=E[lang].slice();const q=fold(h.q.trim());
  if(h.f=='deck')r=r.filter(e=>e.s);else if(h.f!='all')r=r.filter(e=>e.s==h.f);
- if(q)r=r.filter(e=>e.h.includes(h.q.trim())||fold(e.r).includes(q)||fold(e.g).includes(q)||fold(e.x).includes(q));
+ if(q)r=r.filter(e=>e.h.includes(h.q.trim())||(e.u&&e.u.includes(h.q.trim()))||fold(e.r).includes(q)||fold(e.g).includes(q)||fold(e.x).includes(q));
  if(S.sort=='freq')r.sort((a,b)=>a.f-b.f);
  if(S.sort=='st')r.sort((a,b)=>'mln'.indexOf(a.s??'z')-'mln'.indexOf(b.s??'z'));
  return r;
 }
 function rowHtml(e,lang){
- const lg=LG[lang].lang;
- return `<button class="drow"><span class="w script" lang="${lg}">${e.h}</span><span class="rd">${e.r} · /${e.i}/ · ${e.p}</span><span class="gl">${e.g}</span><span class="bd"><span class="stag">Wiktionary</span>${stTag(e.s)}${deckMk(e.s)}</span>${ic('chev')}</button>`;
+ const lg=LG[lang].lang;const ur=lang=='hi'&&S.hs=='ur'&&e.u;
+ const main=ur?`<span class="w script" lang="ur" dir="rtl" style="text-align:right">${e.u}</span>`:`<span class="w script" lang="${lg}">${e.h}</span>`;
+ const other=lang=='hi'&&e.u?` · <span class="script" lang="${ur?'hi':'ur'}"${ur?'':' dir="rtl"'}>${ur?e.h:e.u}</span>`:'';
+ return `<button class="drow">${main}<span class="rd">${e.r} · /${e.i}/ · ${e.p}${other}</span><span class="gl">${e.g}</span><span class="bd"><span class="stag">Wiktionary</span>${stTag(e.s)}${deckMk(e.s)}</span>${ic('chev')}</button>`;
 }
 function emptyFor(lang){
  const h=H[lang],L=LG[lang],q=h.q.trim();
@@ -448,8 +451,8 @@ function jumpSheet(lang){
 }
 function meaningsSheet(lang){
  const L=LG[lang];
- const rows=[['In my decks','The word is a card in a deck of a course you have downloaded.'],['New','In your decks, but you have not answered it yet.'],['Learning','You have answered it, and not every skill you answered it in is known yet. The deck chip shows how far, as Learning 64% does on a deck.'],['Known','Your last answer was right and you were 85% likely to remember, in every skill you answered it in. The same rule as Known on Progress and in your units.']];
- const over=`<div class="scrim"></div><div class="sheet"><div class="grab"></div><div class="scroll"><h3>What the labels mean</h3><p class="t-sm">A word in several decks shows its best standing. Words in no deck have no label.</p>${rows.map(r=>`<p class="t-lab" style="margin-bottom:2px">${r[0]}</p><p class="t-body">${r[1]}</p>`).join('')}<button class="btn tonal full" style="margin-top:16px">Got it</button></div></div>`;
+ const rows=[['In my decks','The word is a card in any deck of the language: core, sentences, reading, culture, any of them.'],['New','In your decks, but you have not answered it yet.'],['Learning','You have answered it, and not every skill you answered it in is known yet. The deck chip shows how far, as Learning 64% does on a deck.'],['Known','Your last answer was right and you were 85% likely to remember, in every skill you answered it in. The same rule as Known on Progress and in your units.']];
+ const over=`<div class="scrim"></div><div class="sheet"><div class="grab"></div><div class="scroll"><h3>What the labels mean</h3><p class="t-sm">A word in several decks shows its best standing. Words in no deck have no label. Hindustani words are found in either script, and shown in yours.</p>${rows.map(r=>`<p class="t-lab" style="margin-bottom:2px">${r[0]}</p><p class="t-body">${r[1]}</p>`).join('')}<button class="btn tonal full" style="margin-top:16px">Got it</button></div></div>`;
  return homeFrame(lang,'2d · The info button explains the pills',{over});
 }
 // ---------- Entry detail ----------
@@ -523,23 +526,18 @@ function progressFrame(cap){
  return `<div class="ph mini"><div class="appbar"><span style="width:8px"></span><span class="ttl">Progress</span></div>${lbarx('hi','ह','Hindustani')}<div class="scroll">${body}</div>${nav5('Progress',false)}</div>`;
 }
 // ---------- States ----------
-const wifi=`<button class="opt-row" role="switch" aria-checked="true"><span class="tx">Wi-Fi only<small>Wait for Wi-Fi before downloading</small></span><span class="sw2 on"></span></button>`;
 function firstRun(cap,k){
  const a={
   hi:{c:'hi',o:'ह',n:'Hindustani',nm:'48,212 words',sz:'about 31 MB',extra:''},
   as:{c:'as',o:'অ',n:'Assamese',nm:'4,860 words, still growing',sz:'about 2 MB',extra:`<div class="inf"><span style="color:var(--pl)">${ic('info')}</span><div><p class="t-h">A small dictionary</p><p class="t-sm" style="margin-top:2px">It grows with each update. A word you look for may be missing: the app says so and points to Wiktionary.</p></div></div>`}}[k];
  const body=`<div class="heroic"><span class="bubble">${ic('book')}</span><p class="big">Download the ${a.n} dictionary</p><p class="t-sm">Meanings, examples and notes, separate from your decks.</p>
- <dl class="facts"><dt>Words</dt><dd>${a.nm}</dd><dt>Size</dt><dd>${a.sz}</dd><dt>Offline</dt><dd>Yes. Searches stay on your phone.</dd><dt>Licence</dt><dd>CC BY-SA 4.0</dd></dl></div>${a.extra}${wifi}<button class="btn fill full" style="margin-top:8px">${ic('dl',20)} Download (${a.sz})</button>`;
+ <dl class="facts"><dt>Words</dt><dd>${a.nm}</dd><dt>Size</dt><dd>${a.sz}</dd><dt>Offline</dt><dd>Yes. Searches stay on your phone.</dd><dt>Licence</dt><dd>CC BY-SA 4.0</dd></dl></div>${a.extra}<button class="btn fill full" style="margin-top:8px">${ic('dl',20)} Download (${a.sz})</button>`;
  return tf(cap,a.c,a.o,a.n,body);
 }
 function progFrame(cap,failed){
  const body=failed
   ?`<div class="heroic"><span class="bubble" style="background:var(--E);color:var(--onE)">${ic('close')}</span><p class="big">The download stopped</p><p class="t-body">The connection dropped at 41%. What arrived is kept, so Try again carries on from there.</p><button class="btn fill full" style="margin-top:8px">${ic('refresh',20)} Try again</button><button class="btn text">Cancel</button></div>`
   :`<div class="heroic"><span class="bubble">${ic('dl')}</span><p class="big">Downloading the Hindustani dictionary</p><div style="width:100%"><div class="progress" role="progressbar" aria-valuenow="41" aria-valuemin="0" aria-valuemax="100" aria-label="Download progress"><i style="width:41%"></i></div><p class="t-sm" style="text-align:left">12.8 of 31 MB · 41%</p></div><p class="t-sm">You can leave this tab. The download carries on, and the dictionary opens when it is ready.</p><button class="btn out full" style="margin-top:8px">Cancel</button></div>`;
- return tf(cap,'hi','ह','Hindustani',body);
-}
-function wifiWait(cap){
- const body=`<div class="heroic"><span class="bubble">${ic('dl')}</span><p class="big">Waiting for Wi-Fi</p><p class="t-body">The Hindustani dictionary (about 31 MB) will download when you are on Wi-Fi.</p><button class="btn tonal full" style="margin-top:8px">Download now on mobile data</button><button class="btn text">Cancel</button></div>`;
  return tf(cap,'hi','ह','Hindustani',body);
 }
 function loadingFrame(cap){
@@ -579,7 +577,7 @@ function settingsRow(){
 function dictsPage(over,cap){
  const row=(o,n,line,tag,acts)=>`<div class="card" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;gap:8px;align-items:center;justify-content:space-between"><span class="t-h"><span class="script">${o}</span> ${n}</span>${tag||''}</div><span class="t-sm">${line}</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">${acts}</div></div>`;
  const del='<button class="btn text sm" style="color:var(--E)">Delete</button>';
- const body=`<p class="t-sm">Separate from your decks. 43 MB on this phone.</p>${wifi}<button class="opt-row"><span class="tx">Check for dictionary updates<small>Last checked today, 08:12</small></span>${ic('refresh')}</button><div class="sep"></div>
+ const body=`<p class="t-sm">Separate from your decks. 43 MB on this phone.</p><button class="opt-row"><span class="tx">Check for dictionary updates<small>Last checked today, 08:12</small></span>${ic('refresh')}</button><div class="sep"></div>
  ${row('ह','Hindustani','31 MB · 48,212 words · version 2026-11, updated 14 Nov','<span class="tag kind">Up to date</span>',del)}
  ${row('অ','Bengali','12 MB · 17,940 words · version 2026-10, updated 2 Oct','<span class="tag pro">Update ready</span>',`<button class="btn tonal sm">Update (1.8 MB)</button>${del}`)}
  ${row('অ','Assamese','2 MB · 4,860 words, still growing · version 2026-11','<span class="tag lv">Partial</span>',del)}
@@ -613,10 +611,11 @@ function build(){
   jumpSheet('hi'),meaningsSheet('hi'),
   stateHome('hi','2e · Reading search: "pani" finds पानी','pani'),
   stateHome('hi','2f · English search: "water"','water'),
+  stateHome('hi','2h · Searching in the Perso-Arabic script: کتاب finds किताब','کتاب'),
   stateHome('bn','2g · The Known pill with nothing known yet','','m',true)];
- const states=[firstRun('4a · First run: not downloaded yet','hi'),wifiWait('4b · Waiting for Wi-Fi (the switch is on)'),progFrame('4c · Downloading'),progFrame('4d · Download stopped',true),loadingFrame('4e · Opening (loading)'),
-  comingFrame('4f · No dictionary for this language yet'),firstRun('4g · A small dictionary offered','as'),partialFrame('4h · Downloaded, still growing'),stateHome('hi','4i · A newer pack: the update pill and banner','','all',false,true),
-  stateHome('hi','4j · No results, and the way out to Wiktionary','qwxz'),stateHome('hi','4k · An inflected form: the base word is offered','किताबों'),stateHome('bn','4l · Same, Bengali','বইগুলো')];
+ const states=[firstRun('4a · First run: not downloaded yet','hi'),progFrame('4b · Downloading'),progFrame('4c · Download stopped',true),loadingFrame('4d · Opening (loading)'),
+  comingFrame('4e · No dictionary for this language yet'),firstRun('4f · A small dictionary offered','as'),partialFrame('4g · Downloaded, still growing'),stateHome('hi','4h · A newer pack: the update pill and banner','','all',false,true),
+  stateHome('hi','4i · No results, and the way out to Wiktionary','qwxz'),stateHome('hi','4j · An inflected form: the base word is offered','किताबों'),stateHome('bn','4k · Same, Bengali','বইগুলো')];
  const sets=[settingsRow(),dictsPage(null,'5b · Settings, Dictionaries: size, version, update, delete'),deleteSheet()];
  const pair=(fn)=>`<div style="display:contents;${vars(PAL.light)}">${fn('light')}</div><div style="display:contents;${vars(PAL.dark)}">${fn('dark')}</div>`;
  const d=D[S.entry];
@@ -626,9 +625,9 @@ function build(){
  sec('s2','2 · The Dictionary tab','Counts are for the whole dictionary, the list is a sample. Try the search box and the pills. Sort, tab label and tab order are tweaks above.',homes)+
  sec('s3','3 · An entry','Opens over the tabs, like a unit page; back returns to the list. The Entry tweak swaps a noun with a forms table, a word with several meanings and a word that is in none of your decks.',[detailFrames()])+
  sec('s4','4 · First run, download and the states of a language\'s dictionary','Its own download, not part of the Decks download flow. Nothing here goes online except a link that opens the browser.',states)+
- sec('s5','5 · Settings: Dictionaries','A list of every language\'s dictionary with its size, version, update and delete, and the Wi-Fi switch. Wi-Fi only does not exist in the app today, so it is new.',sets)+
+ sec('s5','5 · Settings: Dictionaries','A list of every language\'s dictionary with its size, version, update and delete, and a check for updates. Downloads are small, so there is no Wi-Fi-only switch.',sets)+
  sec('s6','6 · Light and dark, and 1.4x','Every frame is drawn at the app\'s 1.4x text. The pair shows both themes at once, whatever the Theme tweak says.',five)+
- `<section class="qs"><b>Owner decisions applied</b> (2026-12-02): the pills are New, Learning and Known, the app's own words; first languages are the first list, by code, with Spanish as the pilot and Bengali as the proof; sources are Wiktionary, Wikidata and Tatoeba, packs CC BY-SA 4.0; a form is a row in its base word and redirects to it. <b>Decided by default, the owner may override:</b> the tab label "Dictionary" with the 10sp rule and short-label fallback, after Progress; Add to My words is out of the first build; Wi-Fi only is on by default; offline only apart from the browser link; no Common first sort; no storage cap, sizes shown and delete offered; the validator plus a spot-check report as the gate.<br><b>Still open</b> (dictionary.md): one Hindustani pack for both scripts; words seen only in sentence decks; native reviewers and the IPA threshold; whether Wi-Fi only should also cover decks.</section>`;
+ `<section class="qs"><b>Owner decisions applied</b> (2026-12-02 and 03): the pills are New, Learning and Known, the app's own words, counting a word that is in any deck of the language; Hindustani is one pack found in either script; first languages are the first list, by code (Spanish pilot, Bengali proof); sources are Wiktionary, Wikidata and Tatoeba, packs CC BY-SA 4.0; a form is a row in its base word and redirects to it; no Wi-Fi-only switch. <b>Decided by default, the owner may override:</b> the tab label "Dictionary" with the 10sp rule and short-label fallback, after Progress; no Add to My words in the first build; offline only apart from the browser link; no Common first sort; no storage cap, sizes shown and delete offered; reviewers are the deck reviewers, shown about 50 random entries per pack, and a language nobody has reviewed ships marked not yet reviewed; every IPA and reading comes from the app's own engines, none is copied from a source, and an entry whose engine gives nothing ships without one and is listed in the build report.<br><b>Still open:</b> nothing blocks the build; the defaults stand unless overridden.</section>`;
  sync(S);
 }
 // the controls that do not rebuild the page
