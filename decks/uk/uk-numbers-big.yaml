@@ -1,0 +1,131 @@
+schema: 1
+id: "uk-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2210"
+    target: "сто"
+    reading: "sto"
+    ipa: "stɔ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2212"
+    target: "тридцять"
+    reading: "trydtsiat"
+    ipa: "ˈtrɪdʲtsʲɑtʲ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2213"
+    target: "сорок"
+    reading: "sorok"
+    ipa: "ˈsɔrɔk"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2214"
+    target: "п'ятдесят"
+    reading: "piatdesiat"
+    ipa: "pjɑddɛˈsʲɑt"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2215"
+    target: "шістдесят"
+    reading: "shistdesiat"
+    ipa: "ʃizddɛˈsʲɑt"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2216"
+    target: "сімдесят"
+    reading: "simdesiat"
+    ipa: "sʲimdɛˈsʲɑt"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2217"
+    target: "вісімдесят"
+    reading: "visimdesiat"
+    ipa: "ʋisʲimdɛˈsʲɑt"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2218"
+    target: "дев'яносто"
+    reading: "devianosto"
+    ipa: "dɛʋjɑˈnɔstɔ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2219"
+    target: "двісті"
+    reading: "dvisti"
+    ipa: "ˈdʋisʲtʲi"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2220"
+    target: "триста"
+    reading: "trysta"
+    ipa: "ˈtrɪstɑ"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2221"
+    target: "п'ятсот"
+    reading: "piatsot"
+    ipa: "pjɑtˈsɔt"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2222"
+    target: "тисяча"
+    reading: "tysiacha"
+    ipa: "ˈtɪsʲɑtʃɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це тисяча.", reading: "Tse tysiacha.", ipa: "tsɛ ˈtɪsʲɑtʃɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "тисяча", base: "тисяча", reading: "tysiacha" }] }
+  - id: "uk-2223"
+    target: "мільйон"
+    reading: "milion"
+    ipa: "milʲˈjɔn"
+    pos: "noun"
+    gender: "m"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це мільйон.", reading: "Tse milion.", ipa: "tsɛ milʲˈjɔn", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мільйон", base: "мільйон", reading: "milion" }] }
+  - id: "uk-2224"
+    target: "мільярд"
+    reading: "miliard"
+    ipa: "miˈlʲɑrd"
+    pos: "noun"
+    gender: "m"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це мільярд.", reading: "Tse miliard.", ipa: "tsɛ miˈlʲɑrd", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мільярд", base: "мільярд", reading: "miliard" }] }

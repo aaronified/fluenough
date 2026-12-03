@@ -1,0 +1,75 @@
+# Unit 14 (uk-grammar-grammatical-gender). Words the gender table needs that no earlier unit teaches. Sources read: en.wikipedia.org 'Ukrainian grammar' (the declension of nouns by gender: masculine in a consonant, feminine in а or я, neuter in о, е or я) and each word's en.wiktionary.org entry (headword stress, gender, genitive and plural).
+schema: 1
+id: "uk-grammar-grammatical-gender-words"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "uk-0460"
+    target: "стіл"
+    reading: "stil"
+    ipa: "sʲtʲil"
+    pos: "noun"
+    gender: "m"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D1%81%D1%82%D1%96%D0%BB" }
+    bases: "self"
+    examples:
+      - { target: "Це стіл.", reading: "Tse stil.", ipa: "tsɛ sʲtʲil", bases: [{ word: "Це", ref: "uk-1378" }, { word: "стіл", base: "стіл", reading: "stil" }] }
+      - { target: "Це мій стіл.", reading: "Tse mii stil.", ipa: "tsɛ mij sʲtʲil", bases: [{ word: "Це", ref: "uk-1378" }, { word: "мій", ref: "uk-1372" }, { word: "стіл", base: "стіл", reading: "stil" }] }
+  - id: "uk-0461"
+    target: "ніч"
+    reading: "nich"
+    ipa: "nʲitʃ"
+    pos: "noun"
+    gender: "f"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%BD%D1%96%D1%87" }
+    bases: "self"
+    examples:
+      - { target: "Це ніч.", reading: "Tse nich.", ipa: "tsɛ nʲitʃ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "ніч", base: "ніч", reading: "nich" }] }
+      - { target: "Це моя ніч.", reading: "Tse moia nich.", ipa: "tsɛ mɔˈjɑ nʲitʃ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "моя", ref: "uk-1372" }, { word: "ніч", base: "ніч", reading: "nich" }] }
+  - id: "uk-0462"
+    target: "мати"
+    reading: "maty"
+    ipa: "ˈmɑtɪ"
+    pos: "noun"
+    gender: "f"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%BC%D0%B0%D1%82%D0%B8" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%D0%B0%D1%82%D0%B8" }
+    bases: "self"
+    examples:
+      - { target: "Це моя мати.", reading: "Tse moia maty.", ipa: "tsɛ mɔˈjɑ ˈmɑtɪ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "моя", ref: "uk-1372" }, { word: "мати", base: "мати", reading: "maty" }] }
+      - { target: "Моя мати там.", reading: "Moia maty tam.", ipa: "mɔˈjɑ ˈmɑtɪ tɑm", bases: [{ word: "Моя", ref: "uk-1372" }, { word: "мати", base: "мати", reading: "maty" }, { word: "там", ref: "uk-0129" }] }
+  - id: "uk-0463"
+    target: "вікно"
+    reading: "vikno"
+    ipa: "ʋikˈnɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%B2%D1%96%D0%BA%D0%BD%D0%BE" }
+    bases: "self"
+    examples:
+      - { target: "Це вікно.", reading: "Tse vikno.", ipa: "tsɛ ʋikˈnɔ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "вікно", base: "вікно", reading: "vikno" }] }
+      - { target: "Це моє вікно.", reading: "Tse moie vikno.", ipa: "tsɛ mɔˈjɛ ʋikˈnɔ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "моє", ref: "uk-1372" }, { word: "вікно", base: "вікно", reading: "vikno" }] }
+  - id: "uk-0464"
+    target: "море"
+    reading: "more"
+    ipa: "ˈmɔrɛ"
+    pos: "noun"
+    gender: "n"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%BC%D0%BE%D1%80%D0%B5" }
+    bases: "self"
+    examples:
+      - { target: "Це море.", reading: "Tse more.", ipa: "tsɛ ˈmɔrɛ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "море", base: "море", reading: "more" }] }
+      - { target: "Це твоє море.", reading: "Tse tvoie more.", ipa: "tsɛ tʋɔˈjɛ ˈmɔrɛ", bases: [{ word: "Це", ref: "uk-1378" }, { word: "твоє", ref: "uk-1374" }, { word: "море", base: "море", reading: "more" }] }

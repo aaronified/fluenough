@@ -1,0 +1,79 @@
+schema: 1
+id: "uk-en-grammar-cases-1-words"
+kind: "layer"
+core: "uk-grammar-cases-1-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nouns for the first cases"
+license: "CC-BY-SA-4.0"
+description: "5 nouns the case tables need: a book, a school, a garden, a friend and a street, with their accusative and locative forms. Taken from Wikipedia's page on Ukrainian grammar and each word's Wiktionary entry. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "uk-0580":
+    native: "book"
+    notes:
+      "n1": "книга (knyha) is feminine in а (a): the accusative is книгу (knyhu) and the plural is книги (knyhy). In the locative the г (h) becomes з (z) before the ending і (i): у книзі (u knyzi). The stress stays on the first syllable."
+    examples:
+      "Це книга.":
+        native: "This is a book."
+        bases:
+          "книга": "book"
+      "Я читаю книгу.":
+        native: "I am reading a book."
+        bases:
+          "книгу": "book (the object)"
+  "uk-0581":
+    native: "school"
+    notes:
+      "n1": "школа (shkola) is feminine in а (a): the accusative is школу (shkolu), the plural is школи (shkoly) and the locative is школі (shkoli). With у (u) it means at school or in the school: у школі (u shkoli)."
+    examples:
+      "Це школа.":
+        native: "This is a school."
+        bases:
+          "школа": "school"
+      "Моя сестра в школі.":
+        native: "My sister is at school."
+        bases:
+          "в": "in; at"
+          "школі": "school (locative)"
+  "uk-0582":
+    native: "garden"
+    notes:
+      "n1": "сад (sad) is masculine and ends in a consonant. Its plural is сади (sady), with the stress on the ending, and its locative is саду (sadu), in у саду (u sadu): a masculine noun takes the ending у (u) or і (i) in the locative."
+    examples:
+      "Це сад.":
+        native: "This is a garden."
+        bases:
+          "сад": "garden"
+      "Мама в саду.":
+        native: "Mum is in the garden."
+        bases:
+          "в": "in; at"
+          "саду": "garden (locative)"
+  "uk-0583":
+    native: "friend"
+    notes:
+      "n1": "друг (druh) names a person, so its accusative is the same as its genitive: друга (druha). The plural is друзі (druzi), with з (z) in place of г (h)."
+      "n2": "To call a friend, Ukrainian uses the vocative: друже! (druzhe!)."
+    examples:
+      "Це мій друг.":
+        native: "This is my friend."
+        bases:
+          "друг": "friend"
+      "Я знаю друга.":
+        native: "I know the friend."
+        bases:
+          "друга": "friend (the object)"
+  "uk-0584":
+    native: "street"
+    notes:
+      "n1": "вулиця (vulytsia) is feminine in я (ya) after ц (ts): the accusative is вулицю (vulytsiu), and the locative and the plural are both вулиці (vulytsi). With на (na) it means on the street: на вулиці (na vulytsi)."
+    examples:
+      "Це вулиця.":
+        native: "This is a street."
+        bases:
+          "вулиця": "street"
+      "Мій друг на вулиці.":
+        native: "My friend is on the street."
+        bases:
+          "на": "on; at"
+          "вулиці": "street (locative)"

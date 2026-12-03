@@ -1,0 +1,445 @@
+# Unit 2 of the Ukrainian A1 path (uk-sound-differences). Sources read: en.wikipedia.org 'Ukrainian phonology' (the vowels и and і, the hard and soft consonants, г /ɦ/ and ґ /ɡ/, the apostrophe, the absence of vowel reduction, щ ч ж дз дж) and each word's own en.wiktionary.org page (stress as its headword shows it, senses, gender).
+# Readings and IPA come from tools/transcribe.py (the uk engine), never by hand; stress comes from the Wiktionary headword and is not marked in `target`.
+schema: 1
+id: "uk-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "uk-0400"
+    target: "лис"
+    reading: "lys"
+    ipa: "lɪs"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-contrast"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BB%D0%B8%D1%81" }
+      - { id: "pair", kind: "pair", ref: "uk-0401", source: "https://en.wiktionary.org/wiki/%D0%BB%D0%B8%D1%81" }
+    bases: "self"
+    examples:
+      - { target: "Це лис.", reading: "Tse lys.", ipa: "tsɛ lɪs", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "лис", base: "лис", reading: "lys" }] }
+      - { target: "Там лис.", reading: "Tam lys.", ipa: "tɑm lɪs", bases: [{ word: "Там", ref: "uk-0129" }, { word: "лис", base: "лис", reading: "lys" }] }
+  - id: "uk-0401"
+    target: "ліс"
+    reading: "lis"
+    ipa: "lʲis"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-contrast"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BB%D1%96%D1%81" }
+      - { id: "pair", kind: "pair", ref: "uk-0400", source: "https://en.wiktionary.org/wiki/%D0%BB%D1%96%D1%81" }
+    bases: "self"
+    examples:
+      - { target: "Це ліс.", reading: "Tse lis.", ipa: "tsɛ lʲis", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ліс", base: "ліс", reading: "lis" }] }
+      - { target: "Там ліс.", reading: "Tam lis.", ipa: "tɑm lʲis", bases: [{ word: "Там", ref: "uk-0129" }, { word: "ліс", base: "ліс", reading: "lis" }] }
+  - id: "uk-0402"
+    target: "кит"
+    reading: "kyt"
+    ipa: "kɪt"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-contrast"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BA%D0%B8%D1%82" }
+      - { id: "pair", kind: "pair", ref: "uk-0403", source: "https://en.wiktionary.org/wiki/%D0%BA%D0%B8%D1%82" }
+    bases: "self"
+    examples:
+      - { target: "Це кит.", reading: "Tse kyt.", ipa: "tsɛ kɪt", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "кит", base: "кит", reading: "kyt" }] }
+      - { target: "Там кит.", reading: "Tam kyt.", ipa: "tɑm kɪt", bases: [{ word: "Там", ref: "uk-0129" }, { word: "кит", base: "кит", reading: "kyt" }] }
+  - id: "uk-0403"
+    target: "кіт"
+    reading: "kit"
+    ipa: "kʲit"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-contrast"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BA%D1%96%D1%82" }
+      - { id: "pair", kind: "pair", ref: "uk-0402", source: "https://en.wiktionary.org/wiki/%D0%BA%D1%96%D1%82" }
+    bases: "self"
+    examples:
+      - { target: "Це кіт.", reading: "Tse kit.", ipa: "tsɛ kʲit", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "кіт", base: "кіт", reading: "kit" }] }
+      - { target: "Там кіт.", reading: "Tam kit.", ipa: "tɑm kʲit", bases: [{ word: "Там", ref: "uk-0129" }, { word: "кіт", base: "кіт", reading: "kit" }] }
+  - id: "uk-0404"
+    target: "бик"
+    reading: "byk"
+    ipa: "bɪk"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-contrast"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B1%D0%B8%D0%BA" }
+      - { id: "pair", kind: "pair", ref: "uk-0405", source: "https://en.wiktionary.org/wiki/%D0%B1%D0%B8%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це бик.", reading: "Tse byk.", ipa: "tsɛ bɪk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "бик", base: "бик", reading: "byk" }] }
+      - { target: "Там бик.", reading: "Tam byk.", ipa: "tɑm bɪk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "бик", base: "бик", reading: "byk" }] }
+  - id: "uk-0405"
+    target: "бік"
+    reading: "bik"
+    ipa: "bik"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-contrast"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B1%D1%96%D0%BA" }
+      - { id: "pair", kind: "pair", ref: "uk-0404", source: "https://en.wiktionary.org/wiki/%D0%B1%D1%96%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це бік.", reading: "Tse bik.", ipa: "tsɛ bik", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "бік", base: "бік", reading: "bik" }] }
+      - { target: "Це не бік.", reading: "Tse ne bik.", ipa: "tsɛ nɛ bik", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "не", base: "не", reading: "ne" }, { word: "бік", base: "бік", reading: "bik" }] }
+  - id: "uk-0406"
+    target: "лук"
+    reading: "luk"
+    ipa: "luk"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-u"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BB%D1%83%D0%BA" }
+      - { id: "pair", kind: "pair", ref: "uk-0407", source: "https://en.wiktionary.org/wiki/%D0%BB%D1%83%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це лук.", reading: "Tse luk.", ipa: "tsɛ luk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "лук", base: "лук", reading: "luk" }] }
+      - { target: "Там лук.", reading: "Tam luk.", ipa: "tɑm luk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "лук", base: "лук", reading: "luk" }] }
+  - id: "uk-0407"
+    target: "люк"
+    reading: "liuk"
+    ipa: "lʲuk"
+    pos: "noun"
+    gender: "m"
+    tags: ["hard-soft", "vowel-u"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BB%D1%8E%D0%BA" }
+      - { id: "pair", kind: "pair", ref: "uk-0406", source: "https://en.wiktionary.org/wiki/%D0%BB%D1%8E%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це люк.", reading: "Tse liuk.", ipa: "tsɛ lʲuk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "люк", base: "люк", reading: "liuk" }] }
+      - { target: "Там люк.", reading: "Tam liuk.", ipa: "tɑm lʲuk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "люк", base: "люк", reading: "liuk" }] }
+  - id: "uk-0408"
+    target: "день"
+    reading: "den"
+    ipa: "dɛnʲ"
+    pos: "noun"
+    gender: "m"
+    tags: ["soft-sign"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BD%D1%8C" }
+      - { id: "n2", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%B4%D0%B5%D0%BD%D1%8C" }
+    bases: "self"
+    examples:
+      - { target: "Це день.", reading: "Tse den.", ipa: "tsɛ dɛnʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "день", base: "день", reading: "den" }] }
+      - { target: "Добрий день!", reading: "Dobryi den!", ipa: "ˈdɔbrɪj dɛnʲ", bases: [{ word: "Добрий", ref: "uk-0125" }, { word: "день", base: "день", reading: "den" }] }
+  - id: "uk-0409"
+    target: "кінь"
+    reading: "kin"
+    ipa: "kʲinʲ"
+    pos: "noun"
+    gender: "m"
+    tags: ["soft-sign"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BA%D1%96%D0%BD%D1%8C" }
+      - { id: "n2", kind: "behaviour", source: "https://en.wiktionary.org/wiki/%D0%BA%D1%96%D0%BD%D1%8C" }
+    bases: "self"
+    examples:
+      - { target: "Це кінь.", reading: "Tse kin.", ipa: "tsɛ kʲinʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "кінь", base: "кінь", reading: "kin" }] }
+      - { target: "Там кінь.", reading: "Tam kin.", ipa: "tɑm kʲinʲ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "кінь", base: "кінь", reading: "kin" }] }
+  - id: "uk-0410"
+    target: "сіль"
+    reading: "sil"
+    ipa: "sʲilʲ"
+    pos: "noun"
+    gender: "f"
+    tags: ["soft-sign"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D1%81%D1%96%D0%BB%D1%8C" }
+    bases: "self"
+    examples:
+      - { target: "Це сіль.", reading: "Tse sil.", ipa: "tsɛ sʲilʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "сіль", base: "сіль", reading: "sil" }] }
+      - { target: "Тут сіль.", reading: "Tut sil.", ipa: "tut sʲilʲ", bases: [{ word: "Тут", ref: "uk-0128" }, { word: "сіль", base: "сіль", reading: "sil" }] }
+  - id: "uk-0411"
+    target: "гора"
+    reading: "hora"
+    ipa: "ɦɔˈrɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["letter-g"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D1%80%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це гора.", reading: "Tse hora.", ipa: "tsɛ ɦɔˈrɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "гора", base: "гора", reading: "hora" }] }
+      - { target: "Там гора.", reading: "Tam hora.", ipa: "tɑm ɦɔˈrɑ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "гора", base: "гора", reading: "hora" }] }
+  - id: "uk-0412"
+    target: "ґанок"
+    reading: "ganok"
+    ipa: "ˈɡɑnɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["letter-g"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D2%91%D0%B0%D0%BD%D0%BE%D0%BA" }
+      - { id: "look-g", kind: "lookalike", ref: "uk-0411", source: "https://en.wiktionary.org/wiki/%D2%91%D0%B0%D0%BD%D0%BE%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це ґанок.", reading: "Tse ganok.", ipa: "tsɛ ˈɡɑnɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ґанок", base: "ґанок", reading: "ganok" }] }
+      - { target: "Там ґанок.", reading: "Tam ganok.", ipa: "tɑm ˈɡɑnɔk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "ґанок", base: "ґанок", reading: "ganok" }] }
+  - id: "uk-0413"
+    target: "ґудзик"
+    reading: "gudzyk"
+    ipa: "ˈɡudzɪk"
+    pos: "noun"
+    gender: "m"
+    tags: ["letter-g"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D2%91%D1%83%D0%B4%D0%B7%D0%B8%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це ґудзик.", reading: "Tse gudzyk.", ipa: "tsɛ ˈɡudzɪk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ґудзик", base: "ґудзик", reading: "gudzyk" }] }
+      - { target: "Там ґудзик.", reading: "Tam gudzyk.", ipa: "tɑm ˈɡudzɪk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "ґудзик", base: "ґудзик", reading: "gudzyk" }] }
+  - id: "uk-0414"
+    target: "м'ясо"
+    reading: "miaso"
+    ipa: "ˈmjɑsɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["apostrophe"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%27%D1%8F%D1%81%D0%BE" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%27%D1%8F%D1%81%D0%BE" }
+    bases: "self"
+    examples:
+      - { target: "Це м'ясо.", reading: "Tse miaso.", ipa: "tsɛ ˈmjɑsɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "м'ясо", base: "м'ясо", reading: "miaso" }] }
+      - { target: "Тут м'ясо.", reading: "Tut miaso.", ipa: "tut ˈmjɑsɔ", bases: [{ word: "Тут", ref: "uk-0128" }, { word: "м'ясо", base: "м'ясо", reading: "miaso" }] }
+  - id: "uk-0415"
+    target: "м'ята"
+    reading: "miata"
+    ipa: "ˈmjɑtɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["apostrophe"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%27%D1%8F%D1%82%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це м'ята.", reading: "Tse miata.", ipa: "tsɛ ˈmjɑtɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "м'ята", base: "м'ята", reading: "miata" }] }
+      - { target: "Там м'ята.", reading: "Tam miata.", ipa: "tɑm ˈmjɑtɑ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "м'ята", base: "м'ята", reading: "miata" }] }
+  - id: "uk-0416"
+    target: "комп'ютер"
+    reading: "kompiuter"
+    ipa: "kɔmpˈjutɛr"
+    pos: "noun"
+    gender: "m"
+    tags: ["apostrophe"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80" }
+    bases: "self"
+    examples:
+      - { target: "Це комп'ютер.", reading: "Tse kompiuter.", ipa: "tsɛ kɔmpˈjutɛr", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "комп'ютер", base: "комп'ютер", reading: "kompiuter" }] }
+      - { target: "Там комп'ютер.", reading: "Tam kompiuter.", ipa: "tɑm kɔmpˈjutɛr", bases: [{ word: "Там", ref: "uk-0129" }, { word: "комп'ютер", base: "комп'ютер", reading: "kompiuter" }] }
+  - id: "uk-0417"
+    target: "п'ятниця"
+    reading: "piatnytsia"
+    ipa: "ˈpjɑtnɪtsʲɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["apostrophe"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BF%27%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D1%8F" }
+    bases: "self"
+    examples:
+      - { target: "Це п'ятниця.", reading: "Tse piatnytsia.", ipa: "tsɛ ˈpjɑtnɪtsʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "п'ятниця", base: "п'ятниця", reading: "piatnytsia" }] }
+  - id: "uk-0418"
+    target: "молоко"
+    reading: "moloko"
+    ipa: "mɔlɔˈkɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["no-reduction"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE" }
+    bases: "self"
+    examples:
+      - { target: "Це молоко.", reading: "Tse moloko.", ipa: "tsɛ mɔlɔˈkɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "молоко", base: "молоко", reading: "moloko" }] }
+      - { target: "Тут молоко.", reading: "Tut moloko.", ipa: "tut mɔlɔˈkɔ", bases: [{ word: "Тут", ref: "uk-0128" }, { word: "молоко", base: "молоко", reading: "moloko" }] }
+  - id: "uk-0419"
+    target: "дорога"
+    reading: "doroha"
+    ipa: "dɔˈrɔɦɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["no-reduction"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це дорога.", reading: "Tse doroha.", ipa: "tsɛ dɔˈrɔɦɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "дорога", base: "дорога", reading: "doroha" }] }
+      - { target: "Там дорога.", reading: "Tam doroha.", ipa: "tɑm dɔˈrɔɦɑ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "дорога", base: "дорога", reading: "doroha" }] }
+  - id: "uk-0420"
+    target: "голова"
+    reading: "holova"
+    ipa: "ɦɔlɔˈʋɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["no-reduction"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це голова.", reading: "Tse holova.", ipa: "tsɛ ɦɔlɔˈʋɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "голова", base: "голова", reading: "holova" }] }
+      - { target: "Це моя голова.", reading: "Tse moia holova.", ipa: "tsɛ mɔˈjɑ ɦɔlɔˈʋɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "моя", base: "мій", reading: "mii" }, { word: "голова", base: "голова", reading: "holova" }] }
+  - id: "uk-0421"
+    target: "Україна"
+    reading: "Ukraina"
+    ipa: "ukrɑˈjinɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["letter-yi"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це Україна.", reading: "Tse Ukraina.", ipa: "tsɛ ukrɑˈjinɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "Україна", base: "Україна", reading: "Ukraina" }] }
+      - { target: "Це не Україна.", reading: "Tse ne Ukraina.", ipa: "tsɛ nɛ ukrɑˈjinɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "не", base: "не", reading: "ne" }, { word: "Україна", base: "Україна", reading: "Ukraina" }] }
+  - id: "uk-0422"
+    target: "яблуко"
+    reading: "yabluko"
+    ipa: "ˈjɑblukɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["letter-ya"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D1%8F%D0%B1%D0%BB%D1%83%D0%BA%D0%BE" }
+    bases: "self"
+    examples:
+      - { target: "Це яблуко.", reading: "Tse yabluko.", ipa: "tsɛ ˈjɑblukɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "яблуко", base: "яблуко", reading: "yabluko" }] }
+      - { target: "Там яблуко.", reading: "Tam yabluko.", ipa: "tɑm ˈjɑblukɔ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "яблуко", base: "яблуко", reading: "yabluko" }] }
+  - id: "uk-0423"
+    target: "їжак"
+    reading: "yizhak"
+    ipa: "jiˈʒɑk"
+    pos: "noun"
+    gender: "m"
+    tags: ["letter-yi"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D1%97%D0%B6%D0%B0%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це їжак.", reading: "Tse yizhak.", ipa: "tsɛ jiˈʒɑk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "їжак", base: "їжак", reading: "yizhak" }] }
+      - { target: "Там їжак.", reading: "Tam yizhak.", ipa: "tɑm jiˈʒɑk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "їжак", base: "їжак", reading: "yizhak" }] }
+  - id: "uk-0424"
+    target: "щастя"
+    reading: "shchastia"
+    ipa: "ˈʃtʃɑsʲtʲɑ"
+    pos: "noun"
+    gender: "n"
+    tags: ["hushing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D1%89%D0%B0%D1%81%D1%82%D1%8F" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%D1%89%D0%B0%D1%81%D1%82%D1%8F" }
+    bases: "self"
+    examples:
+      - { target: "Це щастя.", reading: "Tse shchastia.", ipa: "tsɛ ˈʃtʃɑsʲtʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "щастя", base: "щастя", reading: "shchastia" }] }
+      - { target: "Тут щастя.", reading: "Tut shchastia.", ipa: "tut ˈʃtʃɑsʲtʲɑ", bases: [{ word: "Тут", ref: "uk-0128" }, { word: "щастя", base: "щастя", reading: "shchastia" }] }
+  - id: "uk-0425"
+    target: "чай"
+    reading: "chai"
+    ipa: "tʃɑj"
+    pos: "noun"
+    gender: "m"
+    tags: ["hushing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D1%87%D0%B0%D0%B9" }
+    bases: "self"
+    examples:
+      - { target: "Це чай.", reading: "Tse chai.", ipa: "tsɛ tʃɑj", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "чай", base: "чай", reading: "chai" }] }
+      - { target: "Тут чай.", reading: "Tut chai.", ipa: "tut tʃɑj", bases: [{ word: "Тут", ref: "uk-0128" }, { word: "чай", base: "чай", reading: "chai" }] }
+  - id: "uk-0426"
+    target: "жінка"
+    reading: "zhinka"
+    ipa: "ˈʒinkɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["hushing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B6%D1%96%D0%BD%D0%BA%D0%B0" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B6%D1%96%D0%BD%D0%BA%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це жінка.", reading: "Tse zhinka.", ipa: "tsɛ ˈʒinkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "жінка", base: "жінка", reading: "zhinka" }] }
+      - { target: "Там жінка.", reading: "Tam zhinka.", ipa: "tɑm ˈʒinkɑ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "жінка", base: "жінка", reading: "zhinka" }] }
+  - id: "uk-0427"
+    target: "дзеркало"
+    reading: "dzerkalo"
+    ipa: "ˈdzɛrkɑlɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["affricate"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B4%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE" }
+    bases: "self"
+    examples:
+      - { target: "Це дзеркало.", reading: "Tse dzerkalo.", ipa: "tsɛ ˈdzɛrkɑlɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "дзеркало", base: "дзеркало", reading: "dzerkalo" }] }
+      - { target: "Там дзеркало.", reading: "Tam dzerkalo.", ipa: "tɑm ˈdzɛrkɑlɔ", bases: [{ word: "Там", ref: "uk-0129" }, { word: "дзеркало", base: "дзеркало", reading: "dzerkalo" }] }
+  - id: "uk-0428"
+    target: "замок"
+    reading: "zamok"
+    ipa: "ˈzɑmɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["stress-meaning"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA" }
+      - { id: "homo", kind: "homograph", ref: "uk-0429", source: "https://en.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це замок.", reading: "Tse zamok.", ipa: "tsɛ ˈzɑmɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "замок", base: "замок", reading: "zamok" }] }
+      - { target: "Там замок.", reading: "Tam zamok.", ipa: "tɑm ˈzɑmɔk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "замок", base: "замок", reading: "zamok" }] }
+  - id: "uk-0429"
+    target: "замок"
+    reading: "zamok"
+    ipa: "zɑˈmɔk"
+    pos: "noun"
+    gender: "m"
+    tags: ["stress-meaning"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA" }
+      - { id: "homo", kind: "homograph", ref: "uk-0428", source: "https://en.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA" }
+    bases: "self"
+    examples:
+      - { target: "Це замок.", reading: "Tse zamok.", ipa: "tsɛ zɑˈmɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "замок", base: "замок", reading: "zamok" }] }
+      - { target: "Там замок.", reading: "Tam zamok.", ipa: "tɑm zɑˈmɔk", bases: [{ word: "Там", ref: "uk-0129" }, { word: "замок", base: "замок", reading: "zamok" }] }
+  - id: "uk-0430"
+    target: "мука"
+    reading: "muka"
+    ipa: "ˈmukɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["stress-meaning"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%D1%83%D0%BA%D0%B0" }
+      - { id: "homo", kind: "homograph", ref: "uk-0431", source: "https://en.wiktionary.org/wiki/%D0%BC%D1%83%D0%BA%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це мука.", reading: "Tse muka.", ipa: "tsɛ ˈmukɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мука", base: "мука", reading: "muka" }] }
+  - id: "uk-0431"
+    target: "мука"
+    reading: "muka"
+    ipa: "muˈkɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["stress-meaning"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D0%BC%D1%83%D0%BA%D0%B0" }
+      - { id: "homo", kind: "homograph", ref: "uk-0430", source: "https://en.wiktionary.org/wiki/%D0%BC%D1%83%D0%BA%D0%B0" }
+    bases: "self"
+    examples:
+      - { target: "Це мука.", reading: "Tse muka.", ipa: "tsɛ muˈkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мука", base: "мука", reading: "muka" }] }
+      - { target: "Тут мука.", reading: "Tut muka.", ipa: "tut muˈkɑ", bases: [{ word: "Тут", ref: "uk-0128" }, { word: "мука", base: "мука", reading: "muka" }] }

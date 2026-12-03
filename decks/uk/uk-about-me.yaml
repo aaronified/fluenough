@@ -1,0 +1,95 @@
+schema: 1
+id: "uk-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-1580"
+    target: "вік"
+    reading: "vik"
+    ipa: "ʋik"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Який твій вік?", reading: "Yakyi tvii vik?", ipa: "jɑˈkɪj tʋij ʋik", bases: [{ word: "Який", base: "який", reading: "yakyi" }, { word: "твій", base: "твій", reading: "tvii" }, { word: "вік", base: "вік", reading: "vik" }] }
+  - id: "uk-1581"
+    target: "жити"
+    reading: "zhyty"
+    ipa: "ˈʒɪtɪ"
+    pos: "verb"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я живу тут.", reading: "Ya zhyvu tut.", ipa: "jɑ ʒɪˈʋu tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "живу", base: "жити", reading: "zhyvu" }, { word: "тут", base: "тут", reading: "tut" }] }
+      - { target: "Де ти живеш?", reading: "De ty zhyvesh?", ipa: "dɛ tɪ ʒɪˈʋɛʃ", bases: [{ word: "Де", base: "де", reading: "de" }, { word: "ти", base: "ти", reading: "ty" }, { word: "живеш", base: "жити", reading: "zhyvesh" }] }
+  - id: "uk-1582"
+    target: "країна"
+    reading: "kraina"
+    ipa: "krɑˈjinɑ"
+    pos: "noun"
+    gender: "f"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це моя країна.", reading: "Tse moia kraina.", ipa: "tsɛ mɔˈjɑ krɑˈjinɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "моя", base: "мій", reading: "moia" }, { word: "країна", base: "країна", reading: "kraina" }] }
+  - id: "uk-1583"
+    target: "місто"
+    reading: "misto"
+    ipa: "ˈmistɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це велике місто.", reading: "Tse velyke misto.", ipa: "tsɛ ʋɛˈlɪkɛ ˈmistɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "велике", base: "великий", reading: "velyke" }, { word: "місто", base: "місто", reading: "misto" }] }
+  - id: "uk-1584"
+    target: "працювати"
+    reading: "pratsiuvaty"
+    ipa: "prɑtsʲuˈʋɑtɪ"
+    pos: "verb"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я працюю тут.", reading: "Ya pratsiuiu tut.", ipa: "jɑ prɑˈtsʲuju tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "працюю", base: "працювати", reading: "pratsiuiu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1585"
+    target: "говорити"
+    reading: "hovoryty"
+    ipa: "ɦɔʋɔˈrɪtɪ"
+    pos: "verb"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ви говорите англійською?", reading: "Vy hovoryte anhliiskoiu?", ipa: "ʋɪ ɦɔʋɔˈrɪtɛ ɑnɦˈlʲijsʲkɔju", bases: [{ word: "Ви", base: "ви", reading: "vy" }, { word: "говорите", base: "говорити", reading: "hovoryte" }, { word: "англійською", base: "англійська", reading: "anhliiskoiu" }] }
+  - id: "uk-1586"
+    target: "любити"
+    reading: "liubyty"
+    ipa: "lʲuˈbɪtɪ"
+    pos: "verb"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я люблю це.", reading: "Ya liubliu tse.", ipa: "jɑ lʲubˈlʲu tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "люблю", base: "любити", reading: "liubliu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1587"
+    target: "хобі"
+    reading: "khobi"
+    ipa: "ˈxɔbi"
+    pos: "noun"
+    gender: "n"
+    tags: ["about-me"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це моє хобі.", reading: "Tse moie khobi.", ipa: "tsɛ mɔˈjɛ ˈxɔbi", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "моє", base: "мій", reading: "moie" }, { word: "хобі", base: "хобі", reading: "khobi" }] }

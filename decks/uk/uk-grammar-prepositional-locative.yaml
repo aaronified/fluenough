@@ -1,0 +1,147 @@
+# Unit 24 grammar topic prepositional-locative. Sources read: en.wikipedia.org 'Ukrainian grammar' (the locative, used after в or у, на and по; the endings -і and -ї of feminine and neuter nouns and -у, -і or -ові of masculine nouns) and the en.wiktionary.org declension tables of the nouns (locative singular, stress). A form is written only when the table has it; where a table lists several locatives the first listed in -у or -і is used.
+schema: 1
+id: "uk-grammar-prepositional-locative"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["v", "na"]
+  entries:
+    - lemma: "будинок"
+      key: "budynok"
+      reading: "budynok"
+      ipa: "buˈdɪnɔk"
+      forms:
+        "v": "у будинку"
+        "na": null
+      readings:
+        "v": "u budynku"
+      ipas:
+        "v": "u buˈdɪnku"
+    - lemma: "сад"
+      key: "sad"
+      reading: "sad"
+      ipa: "sɑd"
+      forms:
+        "v": "у саду"
+        "na": null
+      readings:
+        "v": "u sadu"
+      ipas:
+        "v": "u sɑˈdu"
+    - lemma: "ліс"
+      key: "lis"
+      reading: "lis"
+      ipa: "lʲis"
+      forms:
+        "v": "у лісі"
+        "na": null
+      readings:
+        "v": "u lisi"
+      ipas:
+        "v": "u ˈlʲisʲi"
+    - lemma: "місто"
+      key: "misto"
+      reading: "misto"
+      ipa: "ˈmistɔ"
+      forms:
+        "v": "у місті"
+        "na": null
+      readings:
+        "v": "u misti"
+      ipas:
+        "v": "u ˈmisʲtʲi"
+    - lemma: "школа"
+      key: "shkola"
+      reading: "shkola"
+      ipa: "ˈʃkɔlɑ"
+      forms:
+        "v": "у школі"
+        "na": null
+      readings:
+        "v": "u shkoli"
+      ipas:
+        "v": "u ˈʃkɔlʲi"
+    - lemma: "Україна"
+      key: "ukraina"
+      reading: "Ukraina"
+      ipa: "ukrɑˈjinɑ"
+      forms:
+        "v": "в Україні"
+        "na": null
+      readings:
+        "v": "v Ukraini"
+      ipas:
+        "v": "ʋ ukrɑˈjinʲi"
+    - lemma: "сім'я"
+      key: "simia"
+      reading: "simia"
+      ipa: "sʲimˈjɑ"
+      forms:
+        "v": "у сім'ї"
+        "na": null
+      readings:
+        "v": "u simi"
+      ipas:
+        "v": "u sʲimˈji"
+    - lemma: "стіл"
+      key: "stil"
+      reading: "stil"
+      ipa: "sʲtʲil"
+      forms:
+        "v": null
+        "na": "на столі"
+      readings:
+        "na": "na stoli"
+      ipas:
+        "na": "nɑ stɔˈlʲi"
+    - lemma: "вулиця"
+      key: "vulytsia"
+      reading: "vulytsia"
+      ipa: "ˈʋulɪtsʲɑ"
+      forms:
+        "v": null
+        "na": "на вулиці"
+      readings:
+        "na": "na vulytsi"
+      ipas:
+        "na": "nɑ ˈʋulɪtsʲi"
+    - lemma: "земля"
+      key: "zemlia"
+      reading: "zemlia"
+      ipa: "zɛmˈlʲɑ"
+      forms:
+        "v": null
+        "na": "на землі"
+      readings:
+        "na": "na zemli"
+      ipas:
+        "na": "nɑ zɛmˈlʲi"
+    - lemma: "вікно"
+      key: "vikno"
+      reading: "vikno"
+      ipa: "ʋikˈnɔ"
+      forms:
+        "v": "у вікні"
+        "na": "на вікні"
+      readings:
+        "v": "u vikni"
+        "na": "na vikni"
+      ipas:
+        "v": "u ʋikˈnʲi"
+        "na": "nɑ ʋikˈnʲi"
+    - lemma: "море"
+      key: "more"
+      reading: "more"
+      ipa: "ˈmɔrɛ"
+      forms:
+        "v": "у морі"
+        "na": "на морі"
+      readings:
+        "v": "u mori"
+        "na": "na mori"
+      ipas:
+        "v": "u ˈmɔrʲi"
+        "na": "nɑ ˈmɔrʲi"

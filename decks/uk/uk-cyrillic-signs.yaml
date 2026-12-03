@@ -1,0 +1,22 @@
+# Unit 7 of the Ukrainian A1 path (the letters of the alphabet). Sources read: en.wikipedia.org 'Ukrainian alphabet' (the hard and soft vowel pairs, the letters found only in Ukrainian ґ є і ї, the soft sign and the apostrophe) and 'Ukrainian phonology'.
+# The reading and IPA of a letter come from tools/transcribe.py (a consonant by its syllable with а, the а then taken off), never by hand.
+schema: 1
+id: "uk-cyrillic-signs"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "uk-0332"
+    target: "ь"
+    pos: "letter"
+    tags: ["sign", "silent"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0333"
+    target: "ʼ"
+    pos: "letter"
+    tags: ["sign", "silent", "ukrainian-only"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }

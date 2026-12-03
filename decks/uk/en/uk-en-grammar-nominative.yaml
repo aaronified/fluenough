@@ -1,0 +1,25 @@
+schema: 1
+id: "uk-en-grammar-nominative"
+kind: "layer"
+core: "uk-grammar-nominative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The nominative: the subject and the plural"
+license: "CC-BY-SA-4.0"
+description: "Eight nouns in the nominative singular and plural. The nominative is the case of the subject and the dictionary form. Each row gives the singular and the plural. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The nominative: the subject and the plural"
+  slot_name: "number"
+  slots:
+    "singular": "one (the dictionary form)"
+    "plural": "more than one"
+  entries:
+    "stil": "table (masculine: the ending и (y))"
+    "budynok": "house (masculine in ок (ok): the ending ки (ky))"
+    "sad": "garden (masculine: the ending и (y); the stress moves to the ending)"
+    "druh": "friend (masculine: the г (h) becomes з (z) before the ending і (i))"
+    "knyha": "book (feminine: а (a) becomes и (y))"
+    "shkola": "school (feminine: а (a) becomes и (y))"
+    "vikno": "window (neuter: о (o) becomes а (a))"
+    "misto": "town (neuter: о (o) becomes а (a); the stress moves to the ending)"
+  notes: "The nominative is the case of the subject and the form a noun has in the dictionary: книга (knyha), стіл (stil). The plural is made by changing the ending. A masculine noun adds и (y) (стіл (stil), столи (stoly); сад (sad), сади (sady)), or і (i) after a consonant that changes (друг (druh), друзі (druzi), with г (h) becoming з (z)). A feminine noun in а (a) changes it to и (y) (книга (knyha), книги (knyhy); школа (shkola), школи (shkoly)). A neuter noun in о (o) changes it to а (a) (вікно (vikno), вікна (vikna); місто (misto), міста (mista)). Some plurals move the stress (сад (sad), сади (sady); місто (misto), міста (mista)) or lose a vowel (будинок (budynok), будинки (budynky)), so the plural is learnt with the word. Ukrainian has a seventh case for calling someone, the vocative, which is only mentioned here: мамо! (mamo!), сестро! (sestro!), брате! (brate!), друже! (druzhe!)."

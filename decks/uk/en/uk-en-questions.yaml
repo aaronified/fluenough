@@ -1,0 +1,157 @@
+schema: 1
+id: "uk-en-questions"
+kind: "layer"
+core: "uk-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Question words"
+license: "CC-BY-SA-4.0"
+description: "The question words and the short answers: who, which, where, when, why, what for, how, whose, how much, the question particle, or, and maybe. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-1300":
+    native: "who"
+    notes:
+      "n1": "хто (khto) asks about a person: Хто це? (who is this?). For a thing, use що (what), from the first words."
+    examples:
+      "Хто це?":
+        native: "Who is this?"
+        bases:
+          "Хто": "who"
+          "це": "this"
+      "Хто ти?":
+        native: "Who are you?"
+        bases:
+          "Хто": "who"
+          "ти": "you"
+  "uk-1301":
+    native: "which, what kind of"
+    notes:
+      "n1": "який (yakyi) agrees with the noun in gender and number, and asks which one or what kind: Який він? (what is he like?)."
+    examples:
+      "Який це будинок?":
+        native: "Which house is this?"
+        bases:
+          "Який": "which"
+          "це": "this"
+          "будинок": "house"
+      "Який він?":
+        native: "What is he like?"
+        bases:
+          "Який": "what"
+          "він": "he"
+  "uk-1302":
+    native: "where"
+    notes:
+      "n1": "де (de) asks where something is: Де туалет? (where is the toilet?)."
+    examples:
+      "Де туалет?":
+        native: "Where is the toilet?"
+        bases:
+          "Де": "where"
+          "туалет": "toilet"
+      "Де ти?":
+        native: "Where are you?"
+        bases:
+          "Де": "where"
+          "ти": "you"
+  "uk-1303":
+    native: "when"
+    notes:
+      "n1": "коли (koly) asks about a time: Коли ти тут? (when are you here?)."
+    examples:
+      "Коли ти тут?":
+        native: "When are you here?"
+        bases:
+          "Коли": "when"
+          "ти": "you"
+          "тут": "here"
+  "uk-1304":
+    native: "why"
+    notes:
+      "n1": "чому (chomu) asks why something is so, for a reason: Чому ти тут? (why are you here?). For what something is for, use навіщо (navishcho)."
+    examples:
+      "Чому ти тут?":
+        native: "Why are you here?"
+        bases:
+          "Чому": "why"
+          "ти": "you"
+          "тут": "here"
+  "uk-1305":
+    native: "what for, to what end"
+    notes:
+      "n1": "навіщо (navishcho) asks what something is for, its purpose: Навіщо це? (what is this for?). Compare чому (chomu), why."
+    examples:
+      "Навіщо це?":
+        native: "What is this for?"
+        bases:
+          "Навіщо": "what for"
+          "це": "this"
+  "uk-1306":
+    native: "how"
+    notes:
+      "n1": "як (yak) asks how. Як справи? (how are things?) is the everyday greeting, from the phrasebook."
+    examples:
+      "Як ти?":
+        native: "How are you?"
+        bases:
+          "Як": "how"
+          "ти": "you"
+      "Як справи?":
+        native: "How are things?"
+        bases:
+          "Як": "how"
+          "справи": "things"
+  "uk-1307":
+    native: "whose"
+    notes:
+      "n1": "чий (chyi) agrees with the thing owned: чий (masculine), чия (feminine), чиє (neuter), чиї (plural). Only the masculine is shown here."
+    examples:
+      "Чий це будинок?":
+        native: "Whose house is this?"
+        bases:
+          "Чий": "whose"
+          "це": "this"
+          "будинок": "house"
+  "uk-1308":
+    native: "how much, how many"
+    notes:
+      "n1": "скільки (skilky) asks an amount: Скільки це? (how much is this?). It is used on its own in this way, before a noun it takes the genitive."
+    examples:
+      "Скільки це?":
+        native: "How much is this?"
+        bases:
+          "Скільки": "how much"
+          "це": "this"
+  "uk-1309":
+    native: "question particle: whether"
+    notes:
+      "n1": "чи (chy) goes at the start of a yes or no question: Чи ти тут? (are you here?). It asks, it does not answer; the answer is так (tak) or ні (ni)."
+    examples:
+      "Чи ти тут?":
+        native: "Are you here?"
+        bases:
+          "Чи": "(question marker)"
+          "ти": "you"
+          "тут": "here"
+  "uk-1310":
+    native: "or"
+    notes:
+      "n1": "або (abo) is 'or' between two choices: Так або ні? (yes or no?)."
+    examples:
+      "Так або ні?":
+        native: "Yes or no?"
+        bases:
+          "Так": "yes"
+          "або": "or"
+          "ні": "no"
+  "uk-1311":
+    native: "maybe, possibly"
+    notes:
+      "n1": "можливо (mozhlyvo) is 'maybe'. In speech it is set off with a comma: Можливо (Mozhlyvo), так. (maybe, yes.)"
+    examples:
+      "Можливо, так.":
+        native: "Maybe, yes."
+        bases:
+          "Можливо": "maybe"
+          "так": "yes"

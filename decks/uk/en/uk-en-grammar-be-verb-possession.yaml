@@ -1,0 +1,24 @@
+schema: 1
+id: "uk-en-grammar-be-verb-possession"
+kind: "layer"
+core: "uk-grammar-be-verb-possession"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "I have: у мене є (u mene ye)"
+license: "CC-BY-SA-4.0"
+description: "Seven ways of saying who has a book: у мене є книга (u mene ye knyha) and, for no book, у мене немає книги (u mene nemaie knyhy). Ukrainian has no verb for have here: it says 'by me there is a book'. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "I have: у мене є (u mene ye)"
+  slot_name: "sentence"
+  slots:
+    "have": "has a book (є (ye))"
+    "not": "has no book (немає (nemaie))"
+  entries:
+    "u-mene": "I have (by me)"
+    "u-tebe": "you have (one person)"
+    "u-noho": "he has"
+    "u-neyi": "she has"
+    "u-nas": "we have"
+    "u-vas": "you have (more than one person, or polite)"
+    "u-nykh": "they have"
+  notes: "Ukrainian says I have with у (u), the genitive form of the person, and є (ye): у мене є книга (u mene ye knyha), literally 'by me there is a book'. The words after у (u) are the genitive forms мене (mene), тебе (tebe), нього (noho), неї (nei), нас (nas), вас (vas) and них (nykh). A third-person pronoun starts with н (n) after a preposition: у нього (u noho), у неї (u nei), у них (u nykh). є (ye) is the same for every person and for a plural thing. To say that the person does not have something, є (ye) is replaced by немає (nemaie) (also written нема (nema)), and the thing changes to the genitive: книга (knyha) becomes книги (knyhy), so у мене немає книги (u mene nemaie knyhy). This course teaches немає (nemaie) with the genitive as a fixed phrase for now. The thing that is owned stays in the nominative after є (ye)."
