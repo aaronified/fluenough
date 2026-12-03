@@ -1,0 +1,25 @@
+schema: 1
+id: "uk-en-grammar-be-verb"
+kind: "layer"
+core: "uk-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: past and future"
+license: "CC-BY-SA-4.0"
+description: "Eight subjects, each with бути (buty), to be, in the past and in the future. The past agrees with the gender of the subject: був (buv), була (bula), було (bulo), були (buly). The future has one form for each person: буду (budu), будеш (budesh), буде (bude), будемо (budemo), будете (budete), будуть (budut). Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "To be: past and future"
+  slot_name: "tense"
+  slots:
+    "past": "was or were (past)"
+    "future": "will be (future)"
+  entries:
+    "ya": "I (a man says я був (ya buv), a woman я була (ya bula))"
+    "ty": "you, one person (to a man ти був (ty buv), to a woman ти була (ty bula))"
+    "vin": "he"
+    "vona": "she"
+    "vono": "it"
+    "my": "we"
+    "vy": "you, more than one person or polite"
+    "vony": "they"
+  notes: "Ukrainian has no word for am, is or are in the present tense: the verb бути (buty) is left out, and a sentence is just two parts, as in я тут (ya tut) (I am here) or він мій друг (vin mii druh) (he is my friend). In the past tense the verb is used, and it takes the ending of the gender and number of the subject: був (buv) for a masculine subject, була (bula) for a feminine one, було (bulo) for a neuter one and були (buly) for a plural one, for every person: a man says я був (ya buv) and a woman says я була (ya bula). ви (vy) takes були (buly) even when it means one person. In the future tense бути (buty) has its own forms: буду (budu), будеш (budesh), буде (bude), будемо (budemo), будете (budete), будуть (budut). The wiktionary table also lists the shorter будем (budem) for we; this course writes будемо (budemo). With an imperfective verb these forms make the future: я буду читати (ya budu chytaty), I will read, or I will be reading."

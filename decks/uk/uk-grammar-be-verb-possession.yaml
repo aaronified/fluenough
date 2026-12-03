@@ -1,0 +1,102 @@
+# Unit 29 grammar, the possession frame. Sources read: the en.wiktionary.org entries у (sense 'at, by, near, in the possession of', example у ме́не є пита́ння, I have a question), є (used to express possession), нема and немає (there is no, with the genitive), the genitive forms мене, тебе, нього, неї, нас, вас, них of the personal pronouns (each entry's 'genitive/accusative of ...'; the third-person forms are listed with н), and книга (genitive кни́ги). The genitive of книга is the only genitive noun in these tables.
+schema: 1
+id: "uk-grammar-be-verb-possession"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["have", "not"]
+  entries:
+    - lemma: "у мене"
+      key: "u-mene"
+      reading: "u mene"
+      ipa: "u mɛˈnɛ"
+      forms:
+        "have": "у мене є книга"
+        "not": "у мене немає книги"
+      readings:
+        "have": "u mene ye knyha"
+        "not": "u mene nemaie knyhy"
+      ipas:
+        "have": "u mɛˈnɛ jɛ ˈknɪɦɑ"
+        "not": "u mɛˈnɛ nɛˈmɑjɛ ˈknɪɦɪ"
+    - lemma: "у тебе"
+      key: "u-tebe"
+      reading: "u tebe"
+      ipa: "u tɛˈbɛ"
+      forms:
+        "have": "у тебе є книга"
+        "not": "у тебе немає книги"
+      readings:
+        "have": "u tebe ye knyha"
+        "not": "u tebe nemaie knyhy"
+      ipas:
+        "have": "u tɛˈbɛ jɛ ˈknɪɦɑ"
+        "not": "u tɛˈbɛ nɛˈmɑjɛ ˈknɪɦɪ"
+    - lemma: "у нього"
+      key: "u-noho"
+      reading: "u noho"
+      ipa: "u ˈnʲɔɦɔ"
+      forms:
+        "have": "у нього є книга"
+        "not": "у нього немає книги"
+      readings:
+        "have": "u noho ye knyha"
+        "not": "u noho nemaie knyhy"
+      ipas:
+        "have": "u ˈnʲɔɦɔ jɛ ˈknɪɦɑ"
+        "not": "u ˈnʲɔɦɔ nɛˈmɑjɛ ˈknɪɦɪ"
+    - lemma: "у неї"
+      key: "u-neyi"
+      reading: "u nei"
+      ipa: "u ˈnɛji"
+      forms:
+        "have": "у неї є книга"
+        "not": "у неї немає книги"
+      readings:
+        "have": "u nei ye knyha"
+        "not": "u nei nemaie knyhy"
+      ipas:
+        "have": "u ˈnɛji jɛ ˈknɪɦɑ"
+        "not": "u ˈnɛji nɛˈmɑjɛ ˈknɪɦɪ"
+    - lemma: "у нас"
+      key: "u-nas"
+      reading: "u nas"
+      ipa: "u nɑs"
+      forms:
+        "have": "у нас є книга"
+        "not": "у нас немає книги"
+      readings:
+        "have": "u nas ye knyha"
+        "not": "u nas nemaie knyhy"
+      ipas:
+        "have": "u nɑs jɛ ˈknɪɦɑ"
+        "not": "u nɑs nɛˈmɑjɛ ˈknɪɦɪ"
+    - lemma: "у вас"
+      key: "u-vas"
+      reading: "u vas"
+      ipa: "u ʋɑs"
+      forms:
+        "have": "у вас є книга"
+        "not": "у вас немає книги"
+      readings:
+        "have": "u vas ye knyha"
+        "not": "u vas nemaie knyhy"
+      ipas:
+        "have": "u ʋɑs jɛ ˈknɪɦɑ"
+        "not": "u ʋɑs nɛˈmɑjɛ ˈknɪɦɪ"
+    - lemma: "у них"
+      key: "u-nykh"
+      reading: "u nykh"
+      ipa: "u nɪx"
+      forms:
+        "have": "у них є книга"
+        "not": "у них немає книги"
+      readings:
+        "have": "u nykh ye knyha"
+        "not": "u nykh nemaie knyhy"
+      ipas:
+        "have": "u nɪx jɛ ˈknɪɦɑ"
+        "not": "u nɪx nɛˈmɑjɛ ˈknɪɦɪ"

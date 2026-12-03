@@ -187,7 +187,9 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Ukrainian on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Ukrainian on the theme places" } }
-  - planned: { id: "uk-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["uk-grammar-be-verb", "uk-grammar-be-verb-possession", "uk-grammar-be-verb-words", "uk-grammar-be-verb-sentences"]
+    grammar: ["be-verb"]
+    words: 3
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Ukrainian showing be verb" } }
     reading_passages:
