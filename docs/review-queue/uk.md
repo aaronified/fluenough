@@ -106,3 +106,4 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1775 | adverbs | ipa | мені: stress written by the builder, not read from a source | UK-4 | 2026-12-03 |
 | uk-1776 | adverbs | meaning | гарно: the dump gives 'beautifully' and 'well'; the example uses the predicate Це гарно, check the sense | UK-4 | 2026-12-03 |
 | uk-1777 | adverbs | ipa | йдемо: stress written by the builder, not read from a source | UK-4 | 2026-12-03 |
+| uk-2172 | work | gender | колега: grammatically masculine (gender m, since 'c' is not allowed); the note says it is used for women too; check the wording | UK-4 | 2026-12-03 |
