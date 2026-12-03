@@ -243,29 +243,24 @@ BACKUP_INCLUDES = """\
     <include domain="root" path="app_flutter/fluenough-default.sqlite-wal"/>
     <include domain="root" path="app_flutter/fluenough-default.sqlite-journal"/>
 """
-# Named as well, though an <include> already leaves them out, so that a later
-# widening of the includes does not take them in by accident.
-BACKUP_EXCLUDES = """\
-    <exclude domain="file" path="downloaded"/>
-    <exclude domain="file" path="ota_update"/>
-    <exclude domain="file" path="backups"/>
-    <exclude domain="file" path="logs"/>
-    <exclude domain="file" path="culture-images"/>
-"""
+# No <exclude> lines: an <include> already leaves out everything it does not
+# name (downloaded decks, ota_update, backups, logs, culture-images), and
+# Android lint (FullBackupContent) rejects an exclude whose path is not inside
+# an included path, which failed the 0.13.3 release build.
 FULL_BACKUP_XML = f'''<?xml version="1.0" encoding="utf-8"?>
 <!-- Written by tools/brand_android.py: what Android's automatic backup copies
      before Android 12 (APP-CROSS-002). -->
 <full-backup-content>
-{BACKUP_INCLUDES}{BACKUP_EXCLUDES}</full-backup-content>
+{BACKUP_INCLUDES}</full-backup-content>
 '''
 DATA_EXTRACTION_XML = f'''<?xml version="1.0" encoding="utf-8"?>
 <!-- Written by tools/brand_android.py: what Android's automatic backup and a
      device-to-device transfer copy from Android 12 (APP-CROSS-002). -->
 <data-extraction-rules>
     <cloud-backup>
-{BACKUP_INCLUDES}{BACKUP_EXCLUDES}    </cloud-backup>
+{BACKUP_INCLUDES}    </cloud-backup>
     <device-transfer>
-{BACKUP_INCLUDES}{BACKUP_EXCLUDES}    </device-transfer>
+{BACKUP_INCLUDES}    </device-transfer>
 </data-extraction-rules>
 '''
 BACKUP_ATTRIBUTES = (
