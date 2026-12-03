@@ -5,6 +5,7 @@
 // failed one leaves the decks as they were; a stale index is read again;
 // proposals; fonts; added decks; repeated failures offer the app update.
 
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
@@ -19,6 +20,7 @@ import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/script_fonts.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/decks/app_version.dart';
 import 'package:fluenough/core/decks/deck_fetch.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
 import 'package:fluenough/core/decks/sha256.dart';
@@ -736,6 +738,44 @@ void main() {
         expect(d.missing('hi', english), isEmpty);
       });
 
+      test('a download cut short never leaves a deck with neither its old '
+          'file nor its new one', () async {
+        // A deck late in the language, which GitHub moves to a new path.
+        final first = downloads();
+        await first.open();
+        expect(await first.ensureIndex(), isTrue);
+        final before = first.index!.language('hi')!.filesFor(english);
+        final order = <String>{for (final f in before) ?f.deck}.toList();
+        final moved = before.lastWhere((f) => f.deck == order.last);
+        final newPath = moved.path.replaceFirst('.yaml', '-moved.yaml');
+        final text = remote.files.remove(moved.path)!;
+        remote.files[newPath] = text;
+        // The phone has the old file only; the new one does not come.
+        phone = MemoryDownloadedDecks(<IndexFile, String>{moved: text});
+        remote.failures[newPath] = FetchFailure.offline;
+
+        final d = downloads();
+        await d.open();
+        expect(await d.ensureIndex(), isTrue);
+        final files = d.index!.language('hi')!.filesFor(english);
+        final after = <String>{for (final f in files) ?f.deck}.toList();
+        expect(
+          after.indexOf(order.last),
+          greaterThanOrEqualTo(DeckDownloads.decksPerWrite),
+          reason: 'the moved deck comes in a later write than the first',
+        );
+        expect(
+          await d.downloadRest('hi', english),
+          DeckDownloadFailure.offline,
+        );
+        expect(phone.files.length, greaterThan(1), reason: 'a write was kept');
+        expect(
+          phone.files.containsKey(moved.path),
+          isTrue,
+          reason: 'the old file stays until the new one is in',
+        );
+      });
+
       test('throws away a file that does not match its hash', () async {
         final path = remote.files.keys.firstWhere(
           (p) => p.endsWith('hi-path.yaml'),
@@ -1159,29 +1199,84 @@ void main() {
 
   group('the index', () {
     group('parsing', () {
-      test('refuses a path outside a language folder, and a bad hash', () {
-        for (final path in <String>[
-          'decks/zz/../../evil.yaml',
-          '/etc/passwd',
-          'decks/zz/a.json',
-          'decks/zz/en/fr/a.yaml',
-          'decks/themes.yaml',
-        ]) {
-          expect(
-            () => DeckIndex.parse(_index(<Map<String, Object?>>[_file(path)])),
-            throwsFormatException,
-            reason: path,
-          );
+      test('leaves out a bad entry and keeps the rest, naming it', () {
+        const good = 'decks/zz/zz-a.yaml';
+        final bad = <Map<String, Object?>>[
+          for (final path in <String>[
+            'decks/zz/../../evil.yaml',
+            '/etc/passwd',
+            'decks/zz/a.json',
+            'decks/zz/en/fr/a.yaml',
+            'decks/themes.yaml',
+            'decks/yy/yy-a.yaml',
+          ])
+            _file(path),
+          _file('decks/zz/zz-bad-hash.yaml', sha: 'nothex'),
+        ];
+        final index = DeckIndex.parse(
+          _index(<Map<String, Object?>>[_file(good), ...bad]),
+        );
+
+        expect(index.language('zz')!.files.map((f) => f.path), <String>[good]);
+        expect(index.problems, hasLength(bad.length));
+        expect(index.problems.first, contains('a files entry was left out'));
+      });
+
+      test('a bad entry under media, script_guides or situations costs '
+          'itself, and a bad language costs only itself', () {
+        Map<String, Object?> language(String code, Map<String, Object?> more) {
+          return <String, Object?>{
+            'code': code,
+            'name': code,
+            'files': <Object?>[_file('decks/$code/$code-a.yaml')],
+            ...more,
+          };
         }
 
-        expect(
-          () => DeckIndex.parse(
-            _index(<Map<String, Object?>>[
-              _file('decks/zz/zz-en-a.yaml', sha: 'nothex'),
-            ]),
-          ),
-          throwsFormatException,
+        final index = DeckIndex.parse(
+          jsonEncode(<String, Object?>{
+            'version': 1,
+            'languages': <Object?>[
+              language('zz', <String, Object?>{
+                'media': <Object?>[
+                  <String, Object?>{'path': 'decks/zz/a.mp3'},
+                ],
+                'script_guides': <Object?>[7],
+                'situations': <Object?>[_file('decks/zz/zz_situations.yaml')],
+              }),
+              <String, Object?>{'code': 'NOPE', 'name': 'Bad'},
+              language('yy', const <String, Object?>{}),
+            ],
+          }),
         );
+
+        expect(index.languages.map((l) => l.code), <String>['zz', 'yy']);
+        expect(index.language('zz')!.files.map((f) => f.path), <String>[
+          'decks/zz/zz-a.yaml',
+        ]);
+        expect(index.language('zz')!.media, isEmpty);
+        expect(index.language('yy')!.files, hasLength(1));
+        expect(
+          index.problems.where((p) => p.contains('left out')),
+          hasLength(4),
+        );
+      });
+
+      test('a version number too long for an int is no requirement', () {
+        expect(parseAppVersion('0.99999999999999999999.0'), isNull);
+        expect(cleanMinApp('0.99999999999999999999.0'), isNull);
+        final index = DeckIndex.parse(
+          _index(<Map<String, Object?>>[
+            <String, Object?>{
+              ..._file('decks/zz/zz-a.yaml'),
+              'min_app': '0.99999999999999999999.0',
+            },
+          ]),
+          appVersion: '0.1.0',
+        );
+        final file = index.language('zz')!.files.single;
+        expect(file.minApp, isNull);
+        expect(file.appTooOld, isFalse);
       });
 
       test('asks for an app update for a newer index', () {
@@ -1260,6 +1355,50 @@ void main() {
       expect(await store.list(), isEmpty);
       await store.clean();
       expect(part.existsSync(), isFalse);
+    });
+
+    test('removing one language while another downloads leaves both as the '
+        'learner asked, and the file list as the disk has it', () async {
+      const english = <String>['en'];
+      final remote = FakeDeckRemote(repoFiles(const <String>['hi', 'es']));
+      final phone = _PausingStore(Directory('${dir.path}/downloaded'));
+      final d = DeckDownloads(
+        fetcher: remote,
+        files: phone,
+        clock: () => DateTime(2026, 10, 9, 9),
+      );
+      await d.open();
+      expect(await d.downloadFirst('hi', english), isNull);
+
+      // The download of es stops just after it read the file list, the way
+      // a write of ten decks takes its time.
+      final gate = phone.pause = Completer<void>();
+      final downloading = d.downloadFirst('es', english);
+      await phone.paused.future;
+      final removing = d.remove('hi');
+      await Future<void>.delayed(Duration.zero);
+      gate.complete();
+      expect(await downloading, isNull);
+      await removing;
+
+      expect(d.languagesOnPhone, contains('es'));
+      expect(d.languagesOnPhone, isNot(contains('hi')));
+      // Read again from the disk alone, the list is the same.
+      final fresh = FileDownloadedDecks(phone.directory);
+      await fresh.clean();
+      expect(
+        (await fresh.manifest()).keys.toSet(),
+        (await phone.manifest()).keys.toSet(),
+      );
+      expect(await phone.list(), isNot(contains(startsWith('decks/hi/'))));
+    });
+
+    test('two writes of one note at once both land', () async {
+      await Future.wait(<Future<void>>[
+        store.writeNote('state.json', 'a'),
+        store.writeNote('state.json', 'b'),
+      ]);
+      expect(await store.readNote('state.json'), anyOf('a', 'b'));
     });
   });
 
@@ -1559,5 +1698,30 @@ class _Traffic implements DeckFetcher {
     final result = await inner.fetch(path, fresh: fresh);
     _inFlight[code] = _inFlight[code]! - 1;
     return result;
+  }
+}
+
+/// The files on the phone, on disk, whose next read of the file list after
+/// [pause] is set waits for it, having taken its copy: a write of the list
+/// held up between reading it and saving it.
+class _PausingStore extends FileDownloadedDecks {
+  _PausingStore(super.directory);
+
+  /// While set, the next [manifest] waits for it once.
+  Completer<void>? pause;
+
+  /// Completes when a [manifest] has stopped at [pause].
+  final Completer<void> paused = Completer<void>();
+
+  @override
+  Future<Map<String, IndexFile>> manifest() async {
+    final copy = await super.manifest();
+    final wait = pause;
+    if (wait != null) {
+      pause = null;
+      paused.complete();
+      await wait.future;
+    }
+    return copy;
   }
 }

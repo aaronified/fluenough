@@ -49,6 +49,8 @@ class Backups extends ChangeNotifier {
     this._restoreMarks = _keepMarks,
     this._privateSnapshot = _noPrivate,
     this._restorePrivate = _keepPrivate,
+    this._addedSnapshot = _noAdded,
+    this._restoreAdded = _keepAdded,
     this.appVersion = AppInfo.version,
   });
 
@@ -90,6 +92,17 @@ class Backups extends ChangeNotifier {
   List<String> get privateSkipped => _privateSkipped;
   List<String> _privateSkipped = const <String>[];
 
+  /// The decks the learner added from a file or a link, by id, for a backup
+  /// to carry (APP-LAYER-003), and what a restore does with the ones of the
+  /// backup it restores: the ids of those it left out.
+  final Future<Map<String, String>> Function() _addedSnapshot;
+  final Future<List<String>> Function(Map<String, String> decks) _restoreAdded;
+
+  /// The ids of the added decks the last restore left out, because they no
+  /// longer pass the checks of adding a deck.
+  List<String> get addedSkipped => _addedSkipped;
+  List<String> _addedSkipped = const <String>[];
+
   /// This build's version, which a backup records.
   final String appVersion;
 
@@ -107,6 +120,10 @@ class Backups extends ChangeNotifier {
     List<BackupPrivatePackage> _,
     Map<String, List<String>> _,
   ) async => const <String>[];
+  static Future<Map<String, String>> _noAdded() async =>
+      const <String, String>{};
+  static Future<List<String>> _keepAdded(Map<String, String> _) async =>
+      const <String>[];
 
   /// The backups kept on the phone, newest first. Empty until [load].
   List<StoredBackup> get recent => _recent;
@@ -129,22 +146,30 @@ class Backups extends ChangeNotifier {
     forVersion: forVersion,
   );
 
-  /// [snapshot] with the private language packages (#1017): they exist
-  /// nowhere else, so every backup carries them. One that cannot be read is
-  /// logged and left out, never a failed backup.
+  /// [snapshot] with the private language packages (#1017) and the decks the
+  /// learner added (APP-LAYER-003): they exist nowhere else, so every backup
+  /// carries them. What cannot be read is logged and left out, never a
+  /// failed backup.
   Future<AppBackup> _snapshotWithPrivate(
     BackupKind kind, {
     String? forVersion,
   }) async {
-    final base = snapshot(kind, forVersion: forVersion);
+    var backup = snapshot(kind, forVersion: forVersion);
     try {
       final own = await _privateSnapshot();
-      if (own.packages.isEmpty && own.tombstones.isEmpty) return base;
-      return base.withPrivate(own.packages, own.tombstones);
+      if (own.packages.isNotEmpty || own.tombstones.isNotEmpty) {
+        backup = backup.withPrivate(own.packages, own.tombstones);
+      }
     } on Object catch (e) {
       _log.warning('Private languages not in the backup: ${e.runtimeType}');
-      return base;
     }
+    try {
+      final added = await _addedSnapshot();
+      if (added.isNotEmpty) backup = backup.withAdded(added);
+    } on Object catch (e) {
+      _log.warning('Added decks not in the backup: ${e.runtimeType}');
+    }
+    return backup;
   }
 
   /// Offers [bytes] to the learner to save as [fileName] (a private language
@@ -163,19 +188,35 @@ class Backups extends ChangeNotifier {
     );
     await _prune();
     _log.event('Backup kept: ${kind.name}');
+    if (!progress.persists) {
+      // Kept all the same, as the copy a restore or a deletion names; the
+      // newest one with reviews is never pruned for it ([_prune]).
+      _log.warning('Backup kept while progress is in memory only');
+    }
     return stored;
   }
 
+  /// Forgets the backups past the limits, from one list of them, which is
+  /// then [recent] without them (APP-LAYER-004). The newest backup that
+  /// holds reviews is never forgotten (APP-LAYER-009): backups of nothing,
+  /// made while progress was kept in memory only (a database that could
+  /// not be opened), never push the learner's last real one out.
   Future<void> _prune() async {
     final all = await _store.list();
+    final newestReal = all.where((b) => b.info.reviews > 0).firstOrNull;
+    final kept = <StoredBackup>[];
     var updates = 0;
     for (final (i, backup) in all.indexed) {
       final tooMany = i >= keepRecent;
       final tooManyUpdates =
           backup.kind == BackupKind.update && ++updates > keepUpdate;
-      if (tooMany || tooManyUpdates) await _store.delete(backup);
+      if ((tooMany || tooManyUpdates) && !identical(backup, newestReal)) {
+        await _store.delete(backup);
+      } else {
+        kept.add(backup);
+      }
     }
-    _recent = await _store.list();
+    _recent = kept;
     notifyListeners();
   }
 
@@ -262,6 +303,18 @@ class Backups extends ChangeNotifier {
         _privateSkipped = <String>[
           for (final p in backup.privatePackages) p.name,
         ];
+      }
+    }
+    // The decks the learner added come back too, each checked as adding it
+    // would be (APP-LAYER-003). A backup without any leaves the added decks
+    // on the phone as they are.
+    _addedSkipped = const <String>[];
+    if (backup.addedDecks.isNotEmpty) {
+      try {
+        _addedSkipped = await _restoreAdded(backup.addedDecks);
+      } on Object catch (e) {
+        _log.warning('Added decks not restored: ${e.runtimeType}');
+        _addedSkipped = backup.addedDecks.keys.toList();
       }
     }
     // The marks of completed works are not part of the append-only log: the

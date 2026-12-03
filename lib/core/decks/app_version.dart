@@ -10,7 +10,14 @@ final RegExp _version = RegExp(r'^(\d+)\.(\d+)\.(\d+)$');
 List<int>? parseAppVersion(String text) {
   final match = _version.firstMatch(text);
   if (match == null) return null;
-  return <int>[for (var i = 1; i <= 3; i++) int.parse(match.group(i)!)];
+  final parts = <int>[];
+  for (var i = 1; i <= 3; i++) {
+    // A number too long for an int is no version, never an exception.
+    final part = int.tryParse(match.group(i)!);
+    if (part == null) return null;
+    parts.add(part);
+  }
+  return parts;
 }
 
 /// Compares two versions of the form `major.minor.patch`: negative when [a]

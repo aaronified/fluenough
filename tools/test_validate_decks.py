@@ -1052,7 +1052,16 @@ class Transliteration(Validated):
         self.assertEqual(validate_decks._untransliterated("брат", "ru", own), [])
         self.assertEqual(validate_decks._untransliterated("брат", "en"), ["брат"])
 
+    def _a_ukrainian_word_keeps_its_apostrophe_and_letters(self) -> None:
+        for word in ("п'ять", "імʼя", "дев’ять", "ї́жа", "ґанок"):
+            self.assertEqual(
+                validate_decks._untransliterated(f"{word} (x)", "en"), [])
+            self.assertEqual(validate_decks._untransliterated(word, "en"), [word])
+        own = validate_decks._SCRIPT_BLOCK["cyrillic"]
+        self.assertEqual(validate_decks._untransliterated("п'ять", "uk", own), [])
+
     def test_cyrillic_and_stress_marks(self) -> None:
+        self._a_ukrainian_word_keeps_its_apostrophe_and_letters()
         self._a_stress_mark_stays_inside_a_cyrillic_word()
         self._a_russian_core_reads_cyrillic_as_written()
 
@@ -1262,6 +1271,40 @@ pattern:
                     getattr(fresh, case.__name__)()
                 finally:
                     fresh.doCleanups()
+
+
+class RightToLeftFlag(unittest.TestCase):
+    """A language block in a right-to-left script says `rtl: true`
+    (APP-TOOLS-009): a warning, not an error."""
+
+    def setUp(self) -> None:
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+
+    def report(self, script: str, rtl: str = "") -> validate_decks.Report:
+        text = deck().replace(
+            "script: latin, tts: es-ES", f"script: {script}, {rtl}tts: es-ES")
+        path = self.tmp / "es-en-probe.yaml"
+        path.write_text(text, encoding="utf-8")
+        return validate_decks.validate(path)
+
+    def flagged(self, report: validate_decks.Report) -> list[str]:
+        return [w for w in report.warnings if "rtl: true" in w]
+
+    def test_a_right_to_left_script_without_the_flag_is_warned(self) -> None:
+        for script in ("perso_arabic", "hebrew", "arabic", "shahmukhi"):
+            with self.subTest(script=script):
+                report = self.report(script)
+                self.assertEqual(len(self.flagged(report)), 1)
+                self.assertFalse(any("rtl" in e for e in report.errors))
+
+    def test_the_flag_or_a_left_to_right_script_is_not_warned(self) -> None:
+        self.assertEqual(self.flagged(self.report("hebrew", "rtl: true, ")), [])
+        self.assertEqual(self.flagged(self.report("latin")), [])
+        self.assertEqual(self.flagged(self.report("devanagari")), [])
+        # `rtl: false` on a right-to-left script is no flag either.
+        self.assertEqual(
+            len(self.flagged(self.report("hebrew", "rtl: false, "))), 1)
 
 
 class IsoMacronReadings(unittest.TestCase):

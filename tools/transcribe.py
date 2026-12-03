@@ -821,6 +821,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return Transcription(text, swahili_ipa(text), True)
     if lang == "id":
         return _indonesian(text, hint)
+    if lang == "af":
+        return _afrikaans(text, hint)
     if lang == "ps":
         return _pashto(text, hint)
     if lang == "it":
@@ -831,6 +833,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return _dutch(text, hint)
     if lang == "ru":
         return _russian(text, hint)
+    if lang == "uk":
+        return _ukrainian(text, hint)
     if lang == "el":
         return _greek(text, hint)
     if lang == "pl":
@@ -2223,6 +2227,278 @@ def _id_word(w: str, hint: str) -> str:
                 take = 2
         start = nuc[target] - take
     return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
+
+
+# --- Afrikaans ---------------------------------------------------------------
+
+# Standard Afrikaans, broad. The conventions are Wiktionary's Afrikaans
+# entries (read 2026-12-01 from the kaikki.org dump) with one spelling of each
+# sound where those entries vary: x for g and ch (Wiktionary writes x or χ), iə
+# for ee, uə for oo and iø for eu (Wiktionary writes ɪə or eə, ʊə or oə, ɪø or
+# eø), œu for ou and au, œi for ui, əi for ei and y, and v for w (the labial
+# approximant of a w after a consonant is not marked). Long vowels carry ː
+# (aa ɑː, ê ɛː, ô ɔː, and a single a in a stressed open syllable ɑː); the
+# short a is a, which is how Wiktionary writes it (the first cards of
+# decks/af write ɑ).
+#
+# Letters: a a, aa ɑː, ae ɑːə (ɑː before r), au œu, b b, c k (s before
+# e i y), ch x, d d, e ɛ (stressed) or ə (unstressed) or iə (stressed, open),
+# ee iə, eeu iu, ei əi, eu iø, f f, g x, gh ɡ, h ɦ, i ə (ie i), j j, k k,
+# l l, m m, n n, ng ŋ, nk ŋk, o ɔ (oo uə, open stressed uə, oe u, oei ui,
+# ooi oːi, ou œu, oi ɔi, oer uːr), p p, q k, r r, s s, sch sk, sj ʃ,
+# t t, tj k (tʃ at the start of a word, tsj tʃ), u œ (uu y, ui œi), v f,
+# w v, x ks, y əi, z z,
+# ê ɛː, ô ɔː, é e, è ɛ, and the diaeresis ë after a vowel (oë uə, eë iə, ië iə,
+# aë ɑːə). 'n, ʼn and ŉ (the article) is ə.
+#
+# Rules: a word is stressed on its first syllable, or on the first syllable
+# after one of the prefixes be-, ge-, ver-, ont-, her- (said bə- xə- fər-
+# ɔnt- ɦər-); the mark ˈ is put before a word of two syllables or more. A
+# single vowel letter in an unstressed syllable is reduced: e and i to ə, a
+# to a, o to ɔ, u to œ. A single a, e or o before one consonant and a vowel
+# (or at the end of the word) is long (water, sewe, lewe, ja). b and d at the
+# end of a word or before a final s or t are voiceless (aand ɑːnt, lands).
+# The suffixes -ig, -lik, -ing, -heid, -er, -el, -e follow the unstressed
+# vowel rule (-ig əx, -lik lək, -ing əŋ, -heid ɦəit).
+#
+# Limits, which a hint or an entry of _AF_WORDS covers: the stress of a loan
+# word (hallo, asseblief, totsiens, rivier; no ending predicts it in the
+# entries of the dump, so only the listed words are read right), a gh inside
+# a word is g and h (veiligheid), not the ɡ of ghong, an apostrophe between
+# letters is dropped (hy's ɦəis) and the listed contractions are by hand,
+# a root that begins like a prefix
+# (hertog), the quality of an unstressed vowel that is not ə or a, a compound
+# (the second part keeps no stress of its own), a word that Wiktionary
+# reads with a lengthened vowel before r and a consonant (werk ʋɛːrk), the
+# dialect variants (the ɐ of kat, the ɦɔɪ̯ŋki of hondjie, the dropped r of
+# hierdie), an i that is not ə (taxi, ski), an e that is æ (ek, lekker; the
+# standard is ɛ), and a letter Afrikaans spelling does not use.
+#
+# A hint is the Wiktionary IPA of the text, one piece for each word, with its
+# slashes or brackets, ˌ, dots and the tie and length marks of the narrow
+# forms removed and χ ʊə ɪə eə ɪø written as x uə iə iə iø. It is used only
+# if it has the text's words and only IPA letters of this section. It
+# stands for the word.
+_AF_WORDS = {
+    # stress, or a vowel the rules do not read (Wiktionary entries)
+    "baie": "ˈbɑjə", "hallo": "ɦaˈləu", "asseblief": "asəˈblif",
+    "totsiens": "tɔtˈsins", "vandag": "fənˈdax", "omdat": "ɔmˈdat",
+    "begin": "bəˈxən", "verder": "ˈfɛrdər", "hierdie": "ˈɦirdi",
+    "daardie": "ˈdɑːrdi", "altyd": "ˈaltəit", "gister": "ˈxəstər",
+    "meisie": "ˈməisi", "tafel": "ˈtɑːfəl", "dié": "di",
+    "ek": "ɛk", "en": "ɛn", "nou": "nœu", "my": "məi",
+    "te": "tə", "se": "sə", "die": "di", "nie": "ni", "is": "əs",
+    "dit": "dət", "wat": "vat", "dis": "dəs",
+    # loan-word stress, read from the entries (2026-12-01)
+    "lemoen": "ləˈmun", "tamatie": "taˈmɑːti", "rivier": "rəˈfiːr",
+    "polisie": "puəˈlisi", "kombuis": "kɔmˈbœis", "hospitaal": "ˈɦɔspitɑːl",
+    "restaurant": "rɛstuˈrant", "lughawe": "ˈlœxɦavə",
+    # contractions: Wiktionary's s'n sən, g'n χən, 'is əs, ma' ma, vi' fə
+    "s'n": "sən", "g'n": "xən", "'is": "əs", "ma'": "ma", "vi'": "fə",
+}
+_AF_VOWELS3 = {"eeu": "iu", "ooi": "oːi", "oei": "ui", "aai": "ɑːi"}
+_AF_VOWELS2 = {"aa": "ɑː", "ee": "iə", "oo": "uə", "uu": "y", "ie": "i",
+               "oe": "u", "eu": "iø", "ei": "əi", "ou": "œu", "au": "œu",
+               "ui": "œi", "oi": "ɔi", "ae": "ɑːə", "ij": "əi", "oë": "uə",
+               "eë": "iə", "ië": "iə", "aë": "ɑːə"}
+_AF_VOWELS1 = {"a": "a", "e": "ɛ", "i": "ə", "o": "ɔ", "u": "œ", "y": "əi",
+               "ê": "ɛː", "ô": "ɔː", "é": "e", "è": "ɛ", "ë": "ə",
+               "ï": "i"}
+_AF_CONS = {"b": "b", "c": "k", "d": "d", "f": "f", "g": "x", "h": "ɦ",
+            "j": "j", "k": "k", "l": "l", "m": "m", "n": "n", "p": "p",
+            "q": "k", "r": "r", "s": "s", "t": "t", "v": "f", "w": "v",
+            "x": "ks", "z": "z"}
+_AF_CONS2 = {"ch": "x", "sj": "ʃ", "ng": "ŋ", "nk": "ŋk"}
+_AF_PREFIXES = {"be": "bə", "ge": "xə", "ver": "fər", "ont": "ɔnt",
+                "her": "ɦər"}
+_AF_ONSETS = ("pl", "pr", "bl", "br", "fl", "fr", "kl", "kr", "gl", "gr",
+              "dr", "tr", "sk", "st", "sp", "sl", "sm", "sn", "sw", "sch",
+              "vr", "wr", "tw", "dw", "kw", "kn", "gn", "ps", "ts", "sj")
+_AF_UNSTRESSED = {"ɛ": "ə", "ə": "ə", "a": "a", "ɔ": "ɔ", "œ": "œ"}
+_AF_LONG = {"a": "ɑː", "ɛ": "iə", "ɔ": "uə", "œ": "y"}
+_AF_PUNCT = set(".,?!;:\"“”()…")
+_AF_IPA = set("abdefghijklmnoprstuvwxyzɑɔəɛœøɦŋʃʒɡɪʊcɲːˈ")
+_AF_HINT_DROP = str.maketrans({"χ": "x", "ˌ": None, ".": None, "̯": None,
+                               "ˑ": None, "‿": None, "/": None, "[": None,
+                               "]": None})
+
+
+def afrikaans_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Afrikaans, broad, with ˈ before the stressed syllable of
+    each word of two syllables or more. [hint] is the Wiktionary IPA of the
+    text, one piece for each word (see the section header); it is used only
+    if it fits. The limits are the section header's. Raises CannotRead for a
+    letter, digit or sign that Afrikaans spelling does not use."""
+    words = _af_words(text)
+    hints = _af_hint_words(words, hint)
+    return " ".join(h if h else _af_word(w)
+                    for w, h in zip(words, hints or [""] * len(words)))
+
+
+def _af_words(text: str) -> list[str]:
+    text = unicodedata.normalize("NFC", text.lower())
+    text = text.replace("ŉ", "'n").replace("ʼ", "'").replace("’", "'")
+    out = []
+    for raw in re.split(r"[\s\-–—]+", text):
+        w = "".join(c for c in raw if c not in _AF_PUNCT)
+        if not w:
+            continue
+        if "'" in w and w != "'n" and w not in _AF_WORDS:
+            # hy's, dit's: the apostrophe between letters is dropped
+            if w.startswith("'") or w.endswith("'"):
+                raise CannotRead("not an Afrikaans letter: \"'\"")
+            w = w.replace("'", "")
+        for c in w.replace("'n", "n"):
+            if c not in _AF_VOWELS1 and c not in _AF_CONS:
+                raise CannotRead(f"not an Afrikaans letter: {c!r}")
+        out.append(w)
+    return out
+
+
+def _af_hint_words(words: list[str], hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    hw = [w for w in unicodedata.normalize("NFC", hint).translate(
+        _AF_HINT_DROP).split() if w]
+    if len(hw) != len(words) or any(
+            c not in _AF_IPA for w in hw for c in w):
+        return []
+    return hw
+
+
+def _afrikaans(text: str, hint: str | None) -> Transcription:
+    ipa = afrikaans_ipa(text, hint)
+    fitted = not hint or bool(_af_hint_words(_af_words(text), hint))
+    return Transcription(text, ipa, fitted)
+
+
+def _af_prefix(w: str) -> str:
+    """The prefix of [w] that is said without stress, or ''."""
+    for p in _AF_PREFIXES:
+        if not w.startswith(p) or w in _AF_WORDS:
+            continue
+        rest = w[len(p):]
+        if not any(c in _AF_VOWELS1 for c in rest):
+            continue
+        onset = re.match(r"[^aeiouyêôëï]*", rest).group()
+        if len(onset) >= 2 and not onset.startswith(_AF_ONSETS):
+            continue                # bergwind, bedkussing: not a prefix
+        if p in ("be", "ge") and rest[0] in "aeiouyêôë" and \
+                not rest.startswith(("a", "in")):
+            continue                # geel, beer, beit: not a prefix
+        if p == "ver" and rest[0] in "aeiou" and w == "veer":
+            continue
+        return p
+    return ""
+
+
+def _af_word(w: str) -> str:
+    if w == "'n":
+        return "ə"
+    if w in _AF_WORDS:
+        return _AF_WORDS[w]
+    prefix = _af_prefix(w)
+    root = w[len(prefix):]
+    toks = _af_tokens(root)
+    # toks: [kind, ipa, letters, single-vowel-letter]
+    first = next((k for k, t in enumerate(toks) if t[0] == "V"), None)
+    nuclei = [k for k, t in enumerate(toks) if t[0] == "V"]
+    total = len(nuclei) + (1 if prefix else 0)
+    out = []
+    for k, t in enumerate(toks):
+        ipa = t[1]
+        if t[0] == "V" and t[3]:
+            if k == first:
+                if _af_open(toks, k):
+                    ipa = _AF_LONG.get(ipa, ipa)
+            else:
+                ipa = _AF_UNSTRESSED.get(ipa, ipa)
+        if t[0] == "V" and t[3] and k == nuclei[-1] and k != first and \
+                k == len(toks) - 1:
+            if t[2] == "i":
+                ipa = "i"                           # kombi
+            elif t[2] == "o":
+                ipa = "uə"                          # foto
+        out.append(ipa)
+    # b and d are voiceless at the end of a word and before s t k f x p b
+    for j, t in enumerate(toks):
+        if t[1] in ("b", "d") and (j == len(toks) - 1 or (
+                toks[j + 1][0] == "C" and toks[j + 1][1] in
+                ("s", "t", "k", "f", "x", "p", "b", "ks"))):
+            out[j] = "p" if t[1] == "b" else "t"
+        elif t[1] in ("b", "d") and all(
+                u[0] == "C" and u[1] in ("s", "t") for u in toks[j + 1:]):
+            out[j] = "p" if t[1] == "b" else "t"
+    mark = "ˈ" if total >= 2 else ""
+    return _AF_PREFIXES.get(prefix, "") + mark + "".join(out)
+
+
+def _af_open(toks: list, k: int) -> bool:
+    """Whether the vowel at toks[k] ends its syllable: it is the last token,
+    or one consonant and a vowel follow."""
+    rest = toks[k + 1:]
+    if not rest:
+        return True
+    return len(rest) >= 2 and rest[0][0] == "C" and rest[1][0] == "V" and \
+        len(rest[0][2]) == 1
+
+
+def _af_tokens(w: str) -> list:
+    toks: list = []
+    i = 0
+    n = len(w)
+    while i < n:
+        if w[i:i + 3] == "oer":             # boer, voer: a long u
+            toks.append(["V", "uː", "oe", False])
+            i += 2
+            continue
+        if w[i:i + 3] == "aer":             # maer, laer: no second vowel
+            toks.append(["V", "ɑː", "ae", False])
+            i += 2
+            continue
+        for size, table in ((3, _AF_VOWELS3), (2, _AF_VOWELS2)):
+            if w[i:i + size] in table:
+                toks.append(["V", table[w[i:i + size]], w[i:i + size],
+                             False])
+                i += size
+                break
+        else:
+            c = w[i]
+            if c in _AF_VOWELS1:
+                toks.append(["V", _AF_VOWELS1[c], c, c in "aeiou"])
+                i += 1
+            elif w[i:i + 3] == "sch":
+                toks.extend([["C", "s", "s", False], ["C", "k", "k", False]])
+                i += 3
+            elif w[i:i + 3] == "tsj":
+                toks.append(["C", "tʃ", "tsj", False])
+                i += 3
+            elif w[i:i + 2] in ("tj", "dj"):
+                if i == 0:
+                    toks.append(["C", "tʃ" if c == "t" else "dʒ", c + "j",
+                                 False])
+                else:
+                    toks.append(["C", "k", c + "j", False])
+                i += 2
+            elif w[i:i + 2] == "gh" and i == 0:
+                toks.append(["C", "ɡ", "gh", False])   # ghong; not lug|hawe
+                i += 2
+            elif w[i:i + 2] in _AF_CONS2:
+                toks.append(["C", _AF_CONS2[w[i:i + 2]], w[i:i + 2], False])
+                i += 2
+            elif c == "c":
+                toks.append(["C", "s" if w[i + 1:i + 2] in ("e", "i", "y")
+                             else "k", c, False])
+                i += 1
+            elif c in _AF_CONS:
+                toks.append(["C", _AF_CONS[c], c, False])
+                i += 1
+                if i < n and w[i] == c:     # a double letter, said once
+                    toks[-1][2] = c + c     # and it closes the syllable
+                    i += 1
+            else:
+                raise CannotRead(f"not an Afrikaans letter: {c!r}")
+    return toks
 
 
 # --- Pashto ------------------------------------------------------------------
@@ -3943,6 +4219,234 @@ def _ru_word(letters: str, stress: int | None, clitic: bool
                 break
         atoms.insert(pos, ("M", "ˈ"))
     return "".join(a[1] for a in atoms), guessed
+
+
+# --- Ukrainian ---------------------------------------------------------------
+
+# Standard Ukrainian, broad, in the symbols of the decks/uk cards. Sources
+# (CC BY-SA, read 2026-12-01): en.wikipedia.org "Ukrainian phonology" and
+# "Romanization of Ukrainian" (the 2010 national system).
+#
+# IPA. Vowels: а ɑ, е ɛ, и ɪ, і i, о ɔ, у u; є ɛ, ю u, я ɑ, with a glide or a
+# soft consonant before them (below); ї is always ji. No vowel reduction: the
+# unstressed allophones the page lists ([e], [ɐ], [o], [ʊ]) are not written.
+# Consonants: г ɦ, ґ ɡ, в ʋ ([w] in a coda and before a consonant on the
+# page; not written), л l (the page's ɫ is not written), ж ʒ, ч tʃ, ш ʃ,
+# щ ʃtʃ, ц ts, х x, дж dʒ and дз dz as one sound. A consonant is soft (ʲ)
+# before ь, before є ю я, and before і (the page: "typically palatalized
+# before /i/"); the labials п б м ф в are soft before є ю я and ь only (the
+# page: their palatalization is debated) and ж ч ш щ й are never soft. The
+# apostrophe keeps the consonant hard and the following я ю є is j plus the
+# vowel; a я ю є after a vowel, or at the start of a word, is j plus the
+# vowel. A dental (н т д ц с з л р) is soft before a soft dental (the page).
+# A doubled consonant letter is long before a vowel (the page: па́на, па́нна).
+# A voiceless obstruent (п т к с ш ц ч) is voiced before a voiced one (б д ґ
+# з ж дз дж г) inside the word (the page: "наш дід"); a voiced final is not
+# devoiced, as the page says.
+# Stress is lexical, so, as in Russian, it comes from an acute U+0301 in the
+# text, or from a hint (the text with its stress marked, used only if it is
+# the text); a word of one vowel is stressed (and gets no ˈ); else the
+# second-last syllable is a guess, named in the Transcription's `notes`. ˈ
+# goes before the whole onset of a first syllable, else before the one
+# consonant (with its ʲ, or the j of я ю є ї) that stands before the stressed
+# vowel.
+# Reading: the national 2010 system as the decks write it: я ю є ї й are
+# ya yu ye yi y at the start of a word and ia iu ie i i elsewhere, г h, ґ g,
+# и y, х kh, ц ts, ч ch, ш sh, щ shch, ж zh, зг zgh; ь and the apostrophe are
+# not written. A capital stays a capital.
+# Known limits: stress (the guess); the exceptions to "no devoicing" (легко,
+# нігті); a д before ж or з across a prefix (відзначити) is read as дз; the
+# [w] and ɫ allophones; unstressed vowel allophones; no assimilation across
+# a word boundary or of х ф; the softness of р and the velars before є ю я
+# is not checked; a ь before a vowel letter is not made a j.
+
+_UK_VOWELS = "аеєиіїоуюя"
+_UK_CONS = "бвгґджзйклмнпрстфхцчшщ"
+_UK_APOS = "'’ʼ‘`"
+_UK_BASE = {"б": "b", "в": "ʋ", "г": "ɦ", "ґ": "ɡ", "д": "d", "ж": "ʒ",
+            "з": "z", "й": "j", "к": "k", "л": "l", "м": "m", "н": "n",
+            "п": "p", "р": "r", "с": "s", "т": "t", "ф": "f", "х": "x",
+            "ц": "ts", "ч": "tʃ", "ш": "ʃ", "щ": "ʃtʃ"}
+_UK_VOWEL_IPA = {"а": "ɑ", "е": "ɛ", "є": "ɛ", "и": "ɪ", "і": "i", "о": "ɔ",
+                 "у": "u", "ю": "u", "я": "ɑ", "ї": "i"}
+_UK_HARD = set("жчшщй")
+_UK_LABIAL = {"p", "b", "m", "f", "ʋ"}
+_UK_DENTAL = {"n", "t", "d", "ts", "dz", "s", "z", "l", "r"}
+_UK_VOICE = {"p": "b", "t": "d", "k": "ɡ", "s": "z", "ʃ": "ʒ", "ts": "dz",
+             "tʃ": "dʒ"}
+_UK_VOICED_OBS = {"b", "d", "ɡ", "z", "ʒ", "dz", "dʒ", "ɦ"}
+_UK_ROMAN = {
+    "а": "a", "б": "b", "в": "v", "г": "h", "ґ": "g", "д": "d", "е": "e",
+    "ж": "zh", "з": "z", "и": "y", "і": "i", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+    "ф": "f", "х": "kh", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "shch"}
+_UK_ROMAN_IOTATED = {"є": ("ye", "ie"), "ї": ("yi", "i"), "й": ("y", "i"),
+                     "ю": ("yu", "iu"), "я": ("ya", "ia")}
+# Unit fields.
+_UK_KIND, _UK_IPA, _UK_SOFT, _UK_LONG, _UK_STRESSED, _UK_LETTER = range(6)
+
+
+def _uk_norm(text: str) -> str:
+    text = unicodedata.normalize("NFC", text).lower()
+    return "".join("'" if c in _UK_APOS else c for c in text)
+
+
+def _uk_check(text: str) -> None:
+    for c in text:
+        if (c.isspace() or c in _RU_PUNCT or c == _RU_ACUTE or c == "'"
+                or c in _UK_VOWELS or c in _UK_CONS or c == "ь"):
+            continue
+        raise CannotRead(f"not a Ukrainian letter: {c!r}")
+
+
+def ukrainian_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Ukrainian, broad. [hint] is the text with its words' stress
+    marked (an acute U+0301 after the stressed vowel); it is used only if,
+    with its marks removed, it is the text. The rules and limits are the
+    section header's. Raises CannotRead for a letter Ukrainian spelling does
+    not use."""
+    return _uk_ipa(text, hint)[0]
+
+
+def _uk_ipa(text: str, hint: str | None) -> tuple[str, list[str]]:
+    text = _uk_norm(text)
+    _uk_check(text)
+    words = _ru_words(text)
+    hints = _ru_hint_words(words, _uk_norm(hint) if hint else None)
+    out: list[str] = []
+    notes: list[str] = []
+    for k, raw in enumerate(words):
+        letters, stress = _ru_parse(raw)
+        if stress is None and hints:
+            stress = _ru_parse(hints[k])[1]
+        ipa, guess = _uk_word(letters, stress)
+        if guess:
+            notes.append(f"{letters}: stress guessed (second-last "
+                         f"syllable); mark it with an acute or give a hint")
+        out.append(ipa)
+    return " ".join(w for w in out if w), notes
+
+
+def _ukrainian(text: str, hint: str | None) -> Transcription:
+    ipa, notes = _uk_ipa(text, hint)
+    words = _ru_words(_uk_norm(text))
+    fitted = not hint or bool(_ru_hint_words(words, _uk_norm(hint)))
+    return Transcription(ukrainian_reading(text), ipa, fitted, notes)
+
+
+def ukrainian_reading(text: str) -> str:
+    """[text] in the decks' transliteration (see the section header). Raises
+    CannotRead for a letter Ukrainian spelling does not use."""
+    text = unicodedata.normalize("NFC", text).replace(_RU_ACUTE, "")
+    _uk_check(_uk_norm(text))
+    out: list[str] = []
+    for m in re.finditer(r"[^\W\d_]+(?:['’ʼ‘`][^\W\d_]+)*|[\W\d_]", text):
+        w = m.group()
+        if not w[0].isalpha():
+            out.append(w)
+            continue
+        low = _uk_norm(w)
+        parts: list[str] = []
+        for i, c in enumerate(low):
+            if c in "ь'":
+                continue
+            if c == "г" and i and low[i - 1] == "з":
+                parts.append("gh")
+            elif c in _UK_ROMAN_IOTATED:
+                parts.append(_UK_ROMAN_IOTATED[c][0 if i == 0 else 1])
+            else:
+                parts.append(_UK_ROMAN[c])
+        r = "".join(parts)
+        if len(w) > 1 and w.isupper():
+            r = r.upper()
+        elif w[0].isupper():
+            r = r[0].upper() + r[1:]
+        out.append(r)
+    return "".join(out)
+
+
+def _uk_units(letters: str, stress: int | None) -> list[list]:
+    """The word as units [kind, ipa, soft, long, stressed, letter]; kind is
+    C or V, and the letter of a doubled consonant is its first."""
+    units: list[list] = []
+    apos = False
+    i = 0
+    while i < len(letters):
+        c = letters[i]
+        prev = units[-1] if units else None
+        if c == "'":
+            apos = True
+        elif c == "ь":
+            if prev and prev[0] == "C" and prev[5] not in _UK_HARD:
+                prev[2] = True
+        elif c in _UK_CONS:
+            nxt = letters[i + 1] if i + 1 < len(letters) else ""
+            if c == "д" and nxt in ("ж", "з"):
+                units.append(["C", "dʒ" if nxt == "ж" else "dz", False,
+                              False, False, "д" + nxt])
+                i += 1
+            else:
+                units.append(["C", _UK_BASE[c], False, False, False, c])
+            apos = False
+        else:
+            iotated = c in "єюяї"
+            after_cons = bool(prev) and prev[0] == "C"
+            if iotated and (c == "ї" or apos or not after_cons):
+                units.append(["C", "j", False, False, False, "й"])
+            elif (after_cons and prev[5] not in _UK_HARD
+                  and (iotated or c == "і")
+                  and not (c == "і" and prev[1] in _UK_LABIAL)):
+                prev[2] = True
+            units.append(["V", _UK_VOWEL_IPA[c], False, False,
+                          i == stress, c])
+            apos = False
+        i += 1
+    merged: list[list] = []
+    for k, u in enumerate(units):
+        if (u[0] == "C" and merged and merged[-1][0] == "C"
+                and merged[-1][5] == u[5] and u[5] != "й"):
+            if k + 1 < len(units) and units[k + 1][0] == "V":
+                merged[-1][3] = True
+            merged[-1][2] = merged[-1][2] or u[2]
+            continue
+        merged.append(u)
+    return merged
+
+
+def _uk_word(letters: str, stress: int | None) -> tuple[str, bool]:
+    """The IPA of one word, and whether its stress was guessed."""
+    units = _uk_units(letters, stress)
+    for j in range(len(units) - 2, -1, -1):
+        u, nxt = units[j], units[j + 1]
+        if u[0] != "C" or nxt[0] != "C":
+            continue
+        if u[1] in _UK_DENTAL and nxt[1] in _UK_DENTAL and nxt[2]:
+            u[2] = True                 # soft before a soft dental
+        if u[1] in _UK_VOICE and nxt[1] in _UK_VOICED_OBS:
+            u[1] = _UK_VOICE[u[1]]      # наш дід
+    vowels = [j for j, u in enumerate(units) if u[0] == "V"]
+    marked = [k for k, j in enumerate(vowels) if units[j][4]]
+    guessed = False
+    s: int | None = None
+    if marked:
+        s = marked[0]
+    elif len(vowels) == 1:
+        s = 0
+    elif len(vowels) >= 2:
+        s = len(vowels) - 2
+        guessed = True
+    atoms: list[str] = []
+    for u in units:
+        if u[0] == "V":
+            atoms.append(u[1])
+        else:
+            soft = "ʲ" if u[2] and u[5] not in _UK_HARD else ""
+            atoms.append(u[1] + soft + ("ː" if u[3] else ""))
+    if s is not None and len(vowels) >= 2:
+        at = vowels[s]
+        pos = 0 if s == 0 else (at - 1 if units[at - 1][0] == "C" else at)
+        atoms.insert(pos, "ˈ")
+    return "".join(atoms), guessed
 
 
 # --- Modern Greek ------------------------------------------------------------

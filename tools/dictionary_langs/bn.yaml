@@ -1,0 +1,136 @@
+# The Bengali dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Written from the documentation and es.yaml alone, as the proof run of the
+# pipeline: the only input an orchestrating agent supplies for a language.
+# Quote every scalar (YAML reads an unquoted `no:` as false). Tool data only:
+# the app does not read it; it reads the pack the tools build from it.
+schema: 1
+language: "bn"
+name: "Bengali"
+# Scripts the headwords are written in (Unicode name prefixes of their letters).
+scripts: ["BENGALI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Bengali"
+    url: "https://kaikki.org/dictionary/Bengali/kaikki.org-dictionary-Bengali.jsonl"
+    lang_code: "bn"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Bengali"
+  # Tatoeba's own codes: Bengali is `ben`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ben"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Bengali's extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `punct`: not kept, as for
+  # Spanish. `classifier` is Bengali's own (the measure words tā, jan, khāna).
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+    classifier: "clf"
+  # The same safety set as Spanish (the validator's gate); `dated` and
+  # `uncommon` stay. Nothing Bengali-specific was added: the extract's other
+  # tags (Hinduism, literary, poetic, dialectal, Varendra, euphemistic) are
+  # register, region or topic, which a sense shows as tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # Bengali's declension tables write a note after some forms, with a Latin
+  # reading in it (`মাসটি (maśṭa (colloquial), maśṭi (formal))`): about 9,800
+  # rows. The form is the Bengali text before the bracket; the note is cut.
+  # The same tables give `তারাকে / tarake`: the slash and what follows go too.
+  form_strip: ["\\s*\\(.*$", "\\s*/.*$"]
+  # And table notes (`Objective Note: In some dialects`, `-রে marks this case
+  # instead of -কে`): a form with a letter outside Bengali script is dropped.
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+# IPA and reading only from the app's own engines (tools/transcribe.py, the
+# Bengali engine; the readings are the decks' ISO 15919-based convention such
+# as `pôṛe`, `bhāt`). The narrow form comes from decks/bn/bn-phonetics.yaml.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/bn/bn-phonetics.yaml"
+  reading: true
+  variety: "Standard Colloquial Bengali of Kolkata, as the decks write it (Wiktionary's Rarh)"
+# Test searches of the built pack: headword in script (single letter and
+# conjunct keys), a form, the Latin reading, an English gloss.
+checks:
+  - {query: "ভাত", id: "ভাত#noun", via: "h"}
+  - {query: "পড়া", id: "পড়া#verb", via: "h"}
+  - {query: "পড়ে", id: "পড়া#verb", via: "f"}
+  - {query: "ক্ষমা", id: "ক্ষমা#noun", via: "h"}
+  - {query: "bhāt", id: "ভাত#noun", via: "h"}
+  - {query: "bhat", id: "ভাত#noun", via: "h"}
+  - {query: "rice", id: "ভাত#noun", via: "g"}
+# Standard Bengali alphabetical order: vowels, then anusvara, visarga and
+# candrabindu, then the consonants with khanda-ta after ta and the nukta
+# letters after their base letters (CLDR's bn order). A letter with a nukta
+# is written as base + U+09BC (NFC: U+09DC, U+09DD, U+09DF are composition
+# exclusions, so the text never holds them). Vowel signs and the virama are
+# not listed: the collator puts them after the letters by code point, which is
+# the standard order of the signs (a i ii u uu r e ai o au), and a conjunct
+# (consonant + virama + consonant) after the plain consonant sequence.
+collation:
+  alphabet: ["অ", "আ", "ই", "ঈ", "উ", "ঊ", "ঋ", "এ", "ঐ", "ও", "ঔ",
+             "ং", "ঃ", "ঁ",
+             "ক", "খ", "গ", "ঘ", "ঙ",
+             "চ", "ছ", "জ", "ঝ", "ঞ",
+             "ট", "ঠ", "ড", "ড়", "ঢ", "ঢ়", "ণ",
+             "ত", "ৎ", "থ", "দ", "ধ", "ন",
+             "প", "ফ", "ব", "ভ", "ম",
+             "য", "য়", "র", "ল", "শ", "ষ", "স", "হ"]
+search:
+  # Bengali's marks (vowel signs, virama, nukta, candrabindu) are letters:
+  # they are kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

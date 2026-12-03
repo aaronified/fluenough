@@ -50,7 +50,7 @@ class RearrangeDrill extends StatelessWidget {
     // The tiles lay out in the direction of what they are written in, not
     // the interface's: an Urdu sentence reads from the right in an English
     // app (#619). Latin letters read from the left whatever the deck.
-    final direction = !latin && writing.rtl
+    final direction = !latin && writing.rightToLeft
         ? TextDirection.rtl
         : TextDirection.ltr;
 

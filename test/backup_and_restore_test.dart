@@ -11,6 +11,7 @@ import 'dart:io';
 
 import 'package:drift/drift.dart' hide isNull, isNotNull;
 import 'package:drift/native.dart';
+import 'package:fluenough/app/added_decks.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/backup_files.dart';
 import 'package:fluenough/app/backup_store.dart';
@@ -292,9 +293,15 @@ void main() {
           expect(back.reviews.first.answerGiven, 'बाज़ार');
           expect(back.leechActions.single.kind, LeechActionKind.reset);
 
+          // An older backup, whose manifest lists no parts and counts no
+          // reviews: what it lacks is read as the default.
           {
             final back = AppBackup.decode(
               file(<String, String?>{
+                'manifest.json': manifestWith(<String, Object?>{
+                  'parts': null,
+                  'reviews': null,
+                }),
                 'settings.json': null,
                 'reviewer.json': null,
                 'downloads.json': null,
@@ -307,6 +314,80 @@ void main() {
           }
         },
       );
+    });
+
+    group('the decks the learner added (APP-LAYER-003)', () {
+      const deck = 'schema: 1\nid: hi-en-mine\n';
+      const added = <String, String>{'hi-en-mine': deck};
+
+      test('come back whole, each listed as a part; an older backup has '
+          'none', () {
+        final bytes = make().withAdded(added).encode();
+        final files = ZipFiles.decode(bytes);
+        expect(files.keys, contains('added-decks/hi-en-mine.yaml'));
+        final manifest =
+            jsonDecode(utf8.decode(files['manifest.json']!)) as Map;
+        expect(manifest['parts'] as List, contains(AppBackup.addedPart));
+        final back = AppBackup.decode(bytes);
+        expect(back.addedDecks, <String, String>{'hi-en-mine': deck});
+        final copy = back.copyAs(BackupKind.file, at);
+        expect(copy.addedDecks, back.addedDecks);
+
+        expect(AppBackup.decode(make().encode()).addedDecks, isEmpty);
+      });
+
+      test('one whose deck file, or whose list, is missing is not whole', () {
+        final bytes = make().withAdded(added).encode();
+        for (final part in <String>[
+          'added-decks/hi-en-mine.yaml',
+          AppBackup.addedPart,
+        ]) {
+          final files = <String, List<int>>{...ZipFiles.decode(bytes)}
+            ..remove(part);
+          expect(
+            () => AppBackup.decode(ZipFiles.encode(files)),
+            throwsFormatException,
+            reason: part,
+          );
+        }
+      });
+
+      test('an id that is no file name is never written', () {
+        const unsafe = <String, String>{'../evil': deck};
+        final bytes = make().withAdded(unsafe).encode();
+        expect(AppBackup.decode(bytes).addedDecks, isEmpty);
+      });
+    });
+
+    group('a backup that is not whole is refused (APP-LAYER-002)', () {
+      test('a part its manifest lists is missing: the log, or a settings '
+          'part', () {
+        for (final part in <String>['log.jsonl', 'settings.json']) {
+          expect(
+            () => AppBackup.decode(file(<String, String?>{part: null})),
+            throwsA(
+              isA<FormatException>().having(
+                (e) => e.message,
+                'message',
+                contains('$part is missing'),
+              ),
+            ),
+            reason: part,
+          );
+        }
+      });
+
+      test('its log holds another number of reviews than the manifest '
+          'says', () {
+        expect(
+          () => AppBackup.decode(
+            file(<String, String?>{
+              'manifest.json': manifestWith(<String, Object?>{'reviews': 5}),
+            }),
+          ),
+          throwsFormatException,
+        );
+      });
     });
 
     group('versions', () {
@@ -371,6 +452,42 @@ void main() {
           expect(() => ZipFiles.decode(bytes), throwsFormatException);
         }
       });
+    });
+  });
+
+  group('the list of backups', () {
+    test('reads each from its manifest alone: one whose log is damaged is '
+        'listed with its count, and refused when it is restored', () {
+      final bytes = Uint8List.fromList(make().encode());
+      final at = _indexOf(bytes, utf8.encode('बाज़ार'));
+      expect(at, isNonNegative);
+      bytes[at + 1] ^= 0x01;
+      expect(BackupInfo.peek(bytes).reviews, 2);
+      expect(() => AppBackup.decode(bytes), throwsFormatException);
+      expect(
+        () => ZipFiles.readEntry(bytes, 'log.jsonl'),
+        throwsFormatException,
+      );
+      expect(ZipFiles.readEntry(bytes, 'no-such-part.json'), isNull);
+    });
+
+    test('a half-written backup is cleared once it is stale, and never '
+        'listed', () async {
+      final dir = Directory.systemTemp.createTempSync('fluenough-backups');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final store = FileBackupStore(dir);
+      final kept = await store.add(make());
+      final twoDaysAgo = DateTime.now().subtract(const Duration(days: 2));
+      final stale = File('${dir.path}/fluenough-backup-old.fnbackup.part')
+        ..writeAsBytesSync(<int>[1, 2, 3])
+        ..setLastModifiedSync(twoDaysAgo);
+      final fresh = File('${dir.path}/fluenough-backup-new.fnbackup.part')
+        ..writeAsBytesSync(<int>[1, 2, 3]);
+      final list = await store.list();
+      expect(list.map((b) => b.id), <String>[kept.id]);
+      expect(list.single.info.reviews, kept.info.reviews);
+      expect(stale.existsSync(), isFalse);
+      expect(fresh.existsSync(), isTrue, reason: 'a write may be going on');
     });
   });
 
@@ -455,6 +572,31 @@ void main() {
           );
           expect(list.where((b) => b.kind == BackupKind.you), hasLength(1));
         }
+      });
+
+      test('backups of nothing never push out the last one with reviews, and '
+          'keeping one lists the backups once', () async {
+        final store = _CountingStore();
+        final real = AppState.test(backupStore: store, now: _now);
+        addTearDown(real.dispose);
+        answer(real.progress, 'hi-0231', 4, _now);
+        await real.backups.keep(BackupKind.you);
+        var t = _now;
+        for (var i = 0; i < 7; i++) {
+          final empty = AppState.test(
+            backupStore: store,
+            now: t = t.add(const Duration(minutes: 1)),
+          );
+          addTearDown(empty.dispose);
+          store.lists = 0;
+          await empty.backups.keep(BackupKind.you);
+          expect(store.lists, 1, reason: 'one list for a prune');
+        }
+        final list = await store.list();
+        expect(list, hasLength(Backups.keepRecent + 1));
+        expect(list.last.info.reviews, 1, reason: 'the real one stays');
+        final newest = list.take(Backups.keepRecent);
+        expect(newest.every((b) => b.info.reviews == 0), isTrue);
       });
     });
 
@@ -543,6 +685,26 @@ void main() {
       },
     );
 
+    test('a deck the learner added comes back with a restore', () async {
+      final text = File('assets/deck-template.yaml').readAsStringSync();
+      final source = AppState.test(
+        addedDecks: MemoryDeckStore(<String, String>{'hi-en-my-words': text}),
+      );
+      addTearDown(source.dispose);
+      await source.load();
+      final kept = await source.backups.keep(BackupKind.you);
+      final backup = await source.backups.read(kept);
+      expect(backup.addedDecks, <String, String>{'hi-en-my-words': text});
+
+      final other = AppState.test();
+      addTearDown(other.dispose);
+      await other.load();
+      expect(other.deckById('hi-en-my-words'), isNull);
+      await other.backups.restore(backup, fromFile: true);
+      expect(other.backups.addedSkipped, isEmpty);
+      expect(other.deckById('hi-en-my-words')?.bundled, isFalse);
+    });
+
     group('a file that cannot be restored changes nothing', () {
       test('a file that is not a backup, or from a newer Fluenough, changes '
           'nothing', () async {
@@ -572,6 +734,33 @@ void main() {
             throwsA(isA<NewerBackupException>()),
           );
         }
+      });
+
+      test('a backup that lost its log is refused before anything changes, '
+          'and the same backup whole restores', () async {
+        final source = app();
+        answer(source.state.progress, 'hi-0231', 4, _now);
+        answer(source.state.progress, 'hi-0230', 3, _now);
+        final whole = source.state.backups.snapshot(BackupKind.you).encode();
+        final parts = <String, List<int>>{...ZipFiles.decode(whole)}
+          ..remove('log.jsonl');
+
+        final a = app();
+        answer(a.state.progress, 'hi-0231', 5, _now);
+        final before = a.state.progress.exportJsonl();
+        a.files.toOpen = ZipFiles.encode(parts);
+        await expectLater(
+          a.state.backups.pick(title: 'Pick'),
+          throwsFormatException,
+        );
+        expect(a.state.progress.exportJsonl(), before);
+        expect(a.store.length, 0);
+
+        a.files.toOpen = whole;
+        final backup = await a.state.backups.pick(title: 'Pick');
+        expect(backup!.reviews, hasLength(2));
+        await a.state.backups.restore(backup, fromFile: true);
+        expect(a.state.progress.log, hasLength(2));
       });
     });
   });
@@ -1287,4 +1476,27 @@ void main() {
       expect(failing.updates.backupFailed, isTrue);
     });
   });
+}
+
+/// Where [part] first starts in [bytes], or -1.
+int _indexOf(List<int> bytes, List<int> part) {
+  for (var i = 0; i + part.length <= bytes.length; i++) {
+    var same = true;
+    for (var j = 0; j < part.length && same; j++) {
+      same = bytes[i + j] == part[j];
+    }
+    if (same) return i;
+  }
+  return -1;
+}
+
+/// A store that counts how often it is listed.
+class _CountingStore extends MemoryBackupStore {
+  int lists = 0;
+
+  @override
+  Future<List<StoredBackup>> list() {
+    lists++;
+    return super.list();
+  }
 }

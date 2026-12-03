@@ -67,10 +67,17 @@ class BackupInfo {
   /// (#1017), for the restore screen; empty for a backup without any.
   final List<String> privateLanguages;
 
-  /// The manifest of the backup file [bytes]. Throws what
-  /// [AppBackup.decode] throws for a file it would refuse.
-  static BackupInfo peek(List<int> bytes) =>
-      AppBackup._manifestOf(ZipFiles.decode(bytes)).info;
+  /// The manifest of the backup file [bytes], read from its one entry, the
+  /// rest left packed (APP-LAYER-004): the list of backups reads this of
+  /// each, and a long log is not unpacked and checked for it. Throws what
+  /// [AppBackup.decode] throws for a file that is not a backup, or one a
+  /// newer app made; a damaged part other than the manifest is found when
+  /// the backup is read to be restored, before anything changes.
+  static BackupInfo peek(List<int> bytes) {
+    final manifest = ZipFiles.readEntry(bytes, 'manifest.json');
+    final files = <String, Uint8List>{'manifest.json': ?manifest};
+    return AppBackup._manifestOf(files).info;
+  }
 }
 
 /// A private language package a backup holds (#1017, Plan-Private-Languages
@@ -135,6 +142,7 @@ class AppBackup {
     this.forVersion,
     this.privatePackages = const <BackupPrivatePackage>[],
     this.privateTombstones = const <String, List<String>>{},
+    this.addedDecks = const <String, String>{},
   });
 
   /// The manifest's `format`.
@@ -201,6 +209,25 @@ class AppBackup {
   /// The folder of the packages' files.
   static const String privateFolder = 'own-decks/';
 
+  /// The decks the learner added from a file or a link (APP-LAYER-003),
+  /// each its file's text by deck id: like the private packages, they
+  /// exist nowhere else.
+  final Map<String, String> addedDecks;
+
+  /// The part that lists [addedDecks]; written only when there are any, so
+  /// that a backup from before them has none, and listed in the manifest's
+  /// `parts` like every other part.
+  static const String addedPart = 'added-decks.json';
+
+  /// The folder of the added decks' files, `<id>.yaml` each.
+  static const String addedFolder = 'added-decks/';
+
+  /// Whether [id] is a deck id a backup's added deck may have: letters,
+  /// digits and single hyphens or underscores between them, so that no
+  /// file is ever named outside its folder.
+  static bool isAddedDeckId(String id) =>
+      RegExp(r'^[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)*$').hasMatch(id);
+
   late final ({
     List<LoggedReview> reviews,
     List<LeechAction> leechActions,
@@ -239,6 +266,12 @@ class AppBackup {
         if (!reviewerKeys.contains(key)) key: value,
     };
     String json(Object? value) => jsonEncode(value);
+    // Only a deck whose id is safe as a file name is written: any other
+    // would make the whole backup one that no restore can read.
+    final added = <String, String>{
+      for (final MapEntry(:key, :value) in addedDecks.entries)
+        if (isAddedDeckId(key)) key: value,
+    };
     final parts = <String, String>{
       'log.jsonl': log,
       'settings.json': json(rest),
@@ -260,6 +293,13 @@ class AppBackup {
           ],
           if (privateTombstones.isNotEmpty) 'tombstones': privateTombstones,
         }),
+      if (added.isNotEmpty)
+        addedPart: json(<String, Object?>{
+          'decks': <Object?>[
+            for (final id in added.keys)
+              <String, Object?>{'id': id, 'file': '$addedFolder$id.yaml'},
+          ],
+        }),
     };
     final manifest = json(<String, Object?>{
       'format': format,
@@ -280,17 +320,31 @@ class AppBackup {
         key: utf8.encode(value),
       // A `.fnzip` is deflated already: stored here, not squeezed twice.
       for (final p in privatePackages) '$privateFolder${p.id}.fnzip': p.archive,
+      for (final MapEntry(key: id, value: text) in added.entries)
+        '$addedFolder$id.yaml': utf8.encode(text),
     }, at: createdAt.toUtc());
   }
 
   /// The backup in [bytes]. Throws [NewerBackupException] for one a newer
   /// app made, and [FormatException] for a file that is not a backup, or
-  /// has a damaged part. A part that is missing, and a setting that is not
-  /// there, are left to their defaults; a file or key it does not know is
-  /// ignored.
+  /// has a damaged part. It is not whole, and is refused as damaged, when a
+  /// part its manifest lists is missing, or its log holds another number of
+  /// reviews than the manifest says (APP-LAYER-002): a restore would put an
+  /// empty history in place of the learner's. A part the manifest does not
+  /// list that is missing (a backup with no list), and a setting that is
+  /// not there, are left to their defaults; a file or key it does not know
+  /// is ignored.
   static AppBackup decode(List<int> bytes) {
     final files = ZipFiles.decode(bytes);
     final (:manifest, :info) = _manifestOf(files);
+    final parts = manifest['parts'];
+    if (parts is List<Object?>) {
+      for (final part in parts) {
+        if (part is String && !files.containsKey(part)) {
+          throw FormatException('not a whole backup: $part is missing');
+        }
+      }
+    }
     final logBytes = files['log.jsonl'];
     final String log;
     if (logBytes == null) {
@@ -324,9 +378,18 @@ class AppBackup {
       forVersion: info.forVersion,
       privatePackages: _privateOf(files),
       privateTombstones: _tombstonesOf(files),
+      addedDecks: _addedOf(files),
     );
-    // A log that does not read fails here, before anything is changed.
-    backup.reviews;
+    // A log that does not read fails here, before anything is changed, and
+    // so does one with fewer or more reviews than the manifest counted, so
+    // that Recent backups and the restore question say the same number.
+    final held = backup.reviews.length;
+    final counted = manifest['reviews'];
+    if (counted is int && counted != held) {
+      throw FormatException(
+        'not a whole backup: $counted reviews listed, $held in the log',
+      );
+    }
     return backup;
   }
 
@@ -346,6 +409,23 @@ class AppBackup {
     forVersion: forVersion,
     privatePackages: packages,
     privateTombstones: tombstones,
+    addedDecks: addedDecks,
+  );
+
+  /// This backup with [decks], the decks the learner added, by id
+  /// (APP-LAYER-003).
+  AppBackup withAdded(Map<String, String> decks) => AppBackup(
+    appVersion: appVersion,
+    schemaVersion: schemaVersion,
+    createdAt: createdAt,
+    log: log,
+    settings: settings,
+    downloads: downloads,
+    kind: kind,
+    forVersion: forVersion,
+    privatePackages: privatePackages,
+    privateTombstones: privateTombstones,
+    addedDecks: decks,
   );
 
   /// This backup as another [kind], made now: the copy a restore keeps of
@@ -360,7 +440,35 @@ class AppBackup {
     kind: kind,
     privatePackages: privatePackages,
     privateTombstones: privateTombstones,
+    addedDecks: addedDecks,
   );
+
+  /// The added decks [files] hold, by id. A backup without [addedPart]
+  /// has none. A deck the part lists whose file is missing or is not
+  /// UTF-8 makes the backup one that is not whole, refused before anything
+  /// changes; an entry whose id is not a deck id is left out. Whether each
+  /// deck can still be added is for the restore to check.
+  static Map<String, String> _addedOf(Map<String, Uint8List> files) {
+    if (!files.containsKey(addedPart)) return const <String, String>{};
+    final list = _object(files, addedPart)['decks'];
+    if (list is! List<Object?>) return const <String, String>{};
+    final decks = <String, String>{};
+    for (final item in list) {
+      if (item is! Map<String, Object?>) continue;
+      final id = item['id'];
+      if (id is! String || !isAddedDeckId(id)) continue;
+      final bytes = files['$addedFolder$id.yaml'];
+      if (bytes == null) {
+        throw FormatException('not a whole backup: added deck $id is missing');
+      }
+      try {
+        decks[id] = utf8.decode(bytes);
+      } on FormatException {
+        throw FormatException('added deck $id is damaged');
+      }
+    }
+    return decks;
+  }
 
   /// The private packages [files] hold. A package the index lists whose file
   /// is not there, or whose id is not a package id, is left out: a part

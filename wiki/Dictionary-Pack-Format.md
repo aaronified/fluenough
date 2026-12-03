@@ -1,0 +1,111 @@
+# Dictionary pack format
+
+Source of truth: this wiki page. Format version **1**. The plan is [Plan-Dictionary](Plan-Dictionary); the tools that write a pack are `tools/dictionary_*.py` ([Deck-Tools](Deck-Tools) style, stdlib and PyYAML only); `tools/dictionary_pack.py` is the reference reader, and the app's reader is written against this page and that file, not against the builder.
+
+A pack is the dictionary of one language: a folder `dictionaries/<lang>/` on the `decks-live` branch, with an entry in `dictionaries/index.json`. It is built by tools from open sources and never typed or edited by hand. The pack is published under **CC BY-SA 4.0**; the folder carries `NOTICE.md` and `LICENSE.txt`, apart from the app code and the deck licences.
+
+## Files
+
+| File | What | Read when |
+|---|---|---|
+| `manifest.json` | Small (under 100 KB for Spanish): everything a reader needs except the data | Once, on open |
+| `e0000.jsonl.gz`, `e0001...` | **Entry shards**: 1,000 entries each (config `pack.shard_entries`), one JSON object per line, in collation order | An entry opens: only its shard |
+| `i0000.tsv.gz`, ... | **Index shards**: sorted (UTF-16 code unit order) search keys with the entries they find (headwords and forms) | A search: one shard per key |
+| `g0000.tsv.gz`, ... | **Gloss index shards**: sorted English words with the entries whose glosses hold them | An English search |
+| `NOTICE.md`, `LICENSE.txt` | Licence and credits | The Sources screen |
+
+Every `.gz` file is plain gzip (stdlib), written with no file name and no time, so the same input gives the same bytes. Each file is under 20 MB (config `pack.budget_file_bytes`) and the whole pack under its budget (Spanish: 40 MB); the build fails above either.
+
+Nothing is loaded whole. A reader opens the manifest, finds the one index shard a key belongs to by binary search on the shards' `first` keys, reads it, and reads the entry's own shard. Measured on the Spanish pack: a lookup reads one index shard (about 25 ms in Python).
+
+## Entries and numbers
+
+An **entry** is a base word of one part of speech. Entries are numbered `0 ... entries-1` in collation order over the whole pack; the number `n` is stable inside one pack version only (use the entry's `id`, `headword#pos`, for anything that must last: a content report, a link). Entry shard `k` holds entries `n .. n+count-1` (`manifest.entries[k].n` and `.count`); entry `n` is line `n - shard.n` of its shard (binary search `entries[].n`).
+
+Inflected forms are **not entries** (owner decision, 2026-12-02). Each form is a row of its base word's `fm` table and a `f` row in the index that lands on the base word.
+
+## Entry object
+
+One JSON object per line. Short keys; a field that is empty is absent.
+
+| Key | Type | Meaning |
+|---|---|---|
+| `h` | text | Headword, NFC |
+| `p` | text | Part of speech: `noun verb adj adv pron det art prep postp conj intj num part contr phrase proverb` (the config's list) |
+| `g` | text | Gender letters of `m f n`, sorted by that order (`m`, `f`, `mf`) |
+| `ipa` | text | Broad IPA from the app's engine, no slashes |
+| `ph` | text | Narrow IPA in square brackets, from the language's phonetic rules |
+| `rd` | text | Reading in Latin letters (only languages whose engine gives one and it differs from `h`) |
+| `hf` | list of text | Other script forms of the headword (Hindustani's second script); each is also a search key |
+| `s` | list of sense | At least one; see below |
+| `fm` | list of `[form, tagset]` | The forms table; `tagset` is an index into `manifest.tagsets` |
+| `ex` | list of example | Example sentences that are not tied to one sense (Tatoeba's, at most 3, short and common first); a sense's own examples (Wiktionary's) are in `s[].ex` and come first on screen |
+| `ety` | text | Etymology, cut to a sentence end |
+| `rel` | object | `rel` (related), `der` (derived) and `ant` (antonyms), lists of headwords **that are entries of this pack** (a link to a word the pack lacks is dropped by the build) |
+
+**Sense:** `g` gloss (the English gloss; a gloss with a parent reads `parent: child`); `t` tags (register, region, topic: `colloquial`, `Mexico`, `anatomy`; text as the source writes them); `ex` examples; `syn` synonyms (headwords of the pack).
+
+**Example:** `{"t": text, "tr": its English translation, "s": source code}`; for Tatoeba (`s` is `t`) also `id` and `by` (the sentence's id and contributor) and `tid` and `tby` (its translation's), the credit CC BY 2.0 FR needs. Tatoeba sentences are linked to entries by the words they hold (the headword, or a row of the forms table; a headword match wins over a form match; see `tools/dictionary_examples.py`); a sentence says nothing about which sense it shows, so they are entry-level.
+
+**Forms row:** `["pies", 3]` with `manifest.tagsets[3] == ["plural"]`. Tags are the source's grammar tags (`first-person`, `present`, `singular`, `subjunctive`, ...), sorted. A reader prints a row as the form and its tags, and a redirect as "pies is a form of pie".
+
+## Search keys
+
+The **key** of a text is: Unicode NFKD, the combining marks removed (only if `manifest.search.strip_marks`), lower-cased (only if `manifest.search.lowercase`), NFC. Spanish strips marks (so `nino` finds `niño`); a language whose marks are letters (the Indic scripts) sets `strip_marks` false. A reader folds the learner's text the same way, and the keys are compared by **UTF-16 code unit** (big-endian code units, the order of Dart's `String.compareTo` and JavaScript's `<`; Python's own `str` order is by code point and differs only above U+FFFF, so the tools sort with `dictionary_lib.ukey`). The shards are sorted in that order and `first` is compared in it. The app may rank an exact accented match above its folded siblings: the entry has the true headword.
+
+**Reading keys.** An entry's Latin reading `rd` is indexed under two keys: the reading folded as above, and the reading with its marks removed whatever `strip_marks` says (a reading is Latin text with diacritics, `bhāt`, `pôṛe`, that a learner types without them, `bhat`, `pore`; `dictionary_lib.reading_keys`). Where marks are stripped anyway the two are one key. Forms rows have no reading of their own, so a form is found by its script, not by a typed reading.
+
+**Index shard lines:** `key<TAB>h<TAB>f`, each of `h` and `f` a comma-separated list of entry numbers (possibly empty): `h` the entries whose headword (or `hf`, or `rd`) has this key, `f` the entries whose forms table has a row with this key (the key of the headword itself is not repeated in `f`). A form that is also a headword (`casa`, a noun, and `casa`, a form of `casar`) has both lists. `manifest.index[k]` has the shard's `first` key and key count; the shard for a key is the last one whose `first` is not above it; a prefix search continues into following shards while keys start with the prefix.
+
+**Gloss shard lines:** `word<TAB>n,n,...`, English words (folded as above, three letters or more, without stop words, parenthesised text ignored) from the first three senses' glosses, best first (an earlier sense, a shorter gloss, a one-word headword), at most 60 entries per word.
+
+**Order of a search** (as `dictionary_pack.Pack.search`): exact headwords, exact forms (landing on the base word), headword prefixes, then English glosses.
+
+## Manifest
+
+| Key | Meaning |
+|---|---|
+| `format` | 1; a reader refuses a major number it does not know |
+| `language`, `name` | Code and English name |
+| `version` | The source dump's date (`YYYY-MM-DD`): a pack is versioned by its sources; an unchanged language is not rebuilt |
+| `state` | `complete` or `partial` |
+| `reviewed` | `false` until a native reviewer has read the spot-check sheet (the app shows "not yet reviewed") |
+| `licence`, `licence_url`, `min_app` | The pack's licence and the oldest app that reads it |
+| `sources` | Source table by code: `w` Wiktionary (name, via kaikki.org, licence and its link, the extract's URL, `page_url` template with `{title}`, `dump` date, `adapted: true`), `e` the app's engines; stage 2 adds `t` Tatoeba (`page_url` template with `{id}`) (Wikidata `d` is reserved: measured and not used for Spanish, see the build report) |
+| `field_sources` | Entry field to source code: where each field comes from (`s.ex` is a sense's examples, `ex` the entry's). An example names its own `s`. This is the per-field attribution the entry screen's footer prints |
+| `search` | `strip_marks`, `lowercase` |
+| `alphabet`, `jump` | The language's letters in order, and `[{l, n}]`: the first entry of each letter (`#` for others), so the app needs no collation of its own |
+| `counts` | `entries`, `forms`, `index_keys`, `gloss_words` |
+| `tagsets` | The distinct forms tag lists, most used first |
+| `entries`, `index`, `gloss` | Shard lists: `f` file, `bytes`, `sha256`, and `n`, `count`, `first` (headword) for entries; `first` key and `keys` for the others |
+
+## Index of packs: `dictionaries/index.json`
+
+Beside the deck index, generated by `tools/dictionary_index.py index --root dictionaries` and checked in CI. Per language: `name`, `version`, `state`, `reviewed`, `words`, `forms`, `licence`, `licence_url`, `min_app`, `sources` (each source's name, licence and dump date), `format`, `bytes` (the download size) and `files`: every file with `path` (relative to `dictionaries/`), `bytes` and `sha256`, so a downloader can verify each. `min_app` is a placeholder until the Words tab is released.
+
+## Attribution
+
+Every entry is Wiktionary's work, adapted (shortened, filtered, re-arranged) by the tools: its page is `sources.w.page_url` with the headword for `{title}`, which lists the authors; the extract carries no page revision, so the dump date is the version. Pronunciation (`ipa`, `ph`, `rd`) is the app's own engines' output, never Wiktionary's. Tatoeba examples carry the sentence `id` and author `by` and its translation's `tid` and `tby`, and are CC BY 2.0 FR; the NOTICE credits Tatoeba and its contributors. The Sources screen and [Sources-and-Attributions](Sources-and-Attributions) carry the same lines.
+
+## The config (`tools/dictionary_langs/<code>.yaml`)
+
+The only input an agent supplies for a language; Spanish is `es.yaml`. Blocks: `language`, `name`, `scripts` (Unicode script prefixes a headword's letters must belong to); `pack` (licence, `min_app`, shard sizes, budgets); `sources` (each source's kind, URL, licence, page URL template); `filters` (`pos` map from the source's parts of speech to codes, sense and form tags dropped, and caps: senses, examples, forms, related words, etymology length; optional `form_strip`, regular expressions cut from a form's text, and `forms_in_script`, drop a form with a letter outside `scripts`, for a source that writes notes or romanisations in its forms); `engines` (`ipa: "transcribe"`, `phonetic_rules`, `reading`, `variety`); `collation.alphabet`; `search`; `checks` (test searches the built pack must answer). A new language is a copy of a similar config with its own values; the recipe is [Dictionary-New-Language](Dictionary-New-Language) (written from the Bengali proof run).
+
+## Pipeline
+
+`dictionary_run.py <lang> --work W --out O` runs, and stops at the first failing gate: `dictionary_fetch` (stream the source, keep a lean extract, record versions), `dictionary_convert` (entries, forms as rows, filters, report of skips), `dictionary_examples` (Tatoeba sentences linked to entries, when the config has a `tatoeba` source), `dictionary_normalise` (IPA and reading from the engines, report of what they could not cover), `dictionary_validate` (entry gates), `dictionary_build` (the pack, the budget), `dictionary_validate --pack` (the pack gates and the test searches), and a spot-check sheet. `dictionary_validate.py --all dictionaries` is the decks-live CI step: every pack against its config, and the index against the packs. The work folder holds each step's report with wall time and peak memory.
+
+See also: [Plan-Dictionary](Plan-Dictionary) · [Sources-and-Attributions](Sources-and-Attributions).
+
+## Wikidata lexemes: measured for Spanish, not used
+
+Measured 2026-12-03 on `latest-lexemes.json.bz2` (dump of 2026-12-02, 497,650,322 bytes, streamed in 174 s, never stored): 1,776,330 lexemes, 68,385 of them Spanish (language Q1321). Of those, 43,057 have a lemma equal to a headword of the pack. What they would add that Wiktionary lacks is small: forms not already in the pack's tables for 2,208 lexemes (5,596 forms, against 1.5 million in the pack), English glosses for 3,226 lexemes (Wiktionary has senses for all 105,533 entries), and a lexeme id (a link out) that the app does not show. Grammatical features are Q-ids needing a mapping table per language, and lexeme and entry match only by lemma and part of speech. The value is low and the noise (a second source's senses and forms to reconcile) is real, so the pack does not use Wikidata and the `d` source code stays reserved. Revisit for a language whose Wiktionary extract is thin.
+
+## Examples are filtered, and linked with care
+
+No example sentence ships unfiltered (Wiktionary's and Tatoeba's alike), and a sentence is attached to an entry only when the link is safe.
+
+- **Block lists.** The config's `examples.block_words` (whole words after lower-casing and removing accents) and `examples.block_patterns` (regular expressions searched in each word) cover sexual and explicit terms, slurs, obscenities, explicit violence against persons (rape, suicide), self-harm and cruelty (hanging, strangling, "quitarse la vida", "kill yourself") and the word Tatoeba; phrases whose words are all ordinary go in `examples.block_phrases` (regular expressions searched in the whole folded sentence; the English list has a `phrases` key too); the translation is checked against the shared English list `tools/dictionary_block_en.yaml`. A sentence with an e-mail address, a link (a scheme or `www` form, or a bare domain under a generic top-level domain or one of the config's `examples.link_tlds`), or more than `examples.max_digits` digits is dropped too. Ordinary words (`matar`, `huevos`) are left alone. The converter applies this to Wiktionary's examples, the example step to Tatoeba's, and `dictionary_validate` proves none is left in an entry set or a pack (the gate reads the same config).
+- **Sensitive entries.** An entry with at least `examples.sensitive_share` of its senses dropped for a `sensitive_tags` tag (vulgar, slur, derogatory, offensive, pejorative), or a headword the block list refuses, is marked `sx` in the work files and gets no Tatoeba example. `sx` is not in the pack. A word with one vulgar sense among many (`para`, `perro`) is not sensitive.
+- **Linking.** A headword match is taken first and blocks a form reading of the same word; a form matches only when exactly one entry holds that form (`pies` of `pie` and `piar` links to neither); a word inside a longer matched phrase is not linked on its own; a lone word of a part of speech in `examples.tatoeba.skip_pos` (interjections, particles, determiners, phrases, contractions) is never linked by itself. A sentence does not say which sense it shows, and an unambiguous form can still be a different word than the sentence means: the examples are illustrations, not a proof of the sense. Three more rules raise precision (`examples.tatoeba.require_gloss_match`): the English translation must hold a content word of one of the entry's glosses (up to a regular ending), so a sentence is tied to the sense it is shown with; a capitalised token (a name, or a sentence's first word) is never linked to a lower-case headword; and of several sentences, one holding the word once is preferred. The pilot measured 2 clearly wrong links and 3 sense-order mismatches in a hand-checked sample of 100 (Spanish), at 15.7% of entries with an example.
+- **Licence.** Tatoeba sentences remain under CC BY 2.0 FR; the pack's CC BY-SA 4.0 does not relicense them (stated in NOTICE.md).

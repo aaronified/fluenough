@@ -1,0 +1,191 @@
+# The Spanish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "es"
+name: "Spanish"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Spanish"
+    url: "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl"
+    lang_code: "es"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Spanish"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "spa"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # A form row with any of these tags is dropped.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words after lower-casing and removing accents (so `coño` is `cono`), and
+  # `block_patterns` (regular expressions searched in each such word). Ordinary
+  # words (`matar`, `huevos`, `retrasado`) are left alone. The validator proves
+  # none is left in a pack.
+  max_digits: 4
+  block_words:
+      ["pene", "penes", "vagina", "vaginas", "clitoris", "vulva", "polla", "pollas", "pollon",
+       "verga", "vergas", "pija", "pijas", "picha", "pichas", "cono", "conos", "culo", "culos",
+       "culito", "culazo", "tetas", "tetona", "tetonas", "mamada", "mamadas", "follar", "follando",
+       "folla", "follan", "follame", "follada", "follado", "coito", "orgasmo", "orgasmos",
+       "erecto", "ereccion", "masturbacion", "masturbarse", "masturbar", "masturba", "eyacular",
+       "eyaculacion", "semen", "porno", "pornos", "pornografia", "pornografico", "pornografica",
+       "sexo", "sexos", "sexual", "sexuales", "sexualmente", "sexualidad", "anal", "anales",
+       "prostituta", "prostitutas", "prostituto", "prostitucion", "burdel", "burdeles", "putero",
+       "puta", "putas", "puto", "putos", "putita", "putito", "putear", "putada", "putadas",
+       "puton", "maricon", "maricones", "marica", "maricas", "mariconada", "joto", "jotos",
+       "sodomita", "sudaca", "sudacas", "panchito", "cabron", "cabrones", "cabrona", "cabronas",
+       "cabronazo", "pendejo", "pendeja", "pendejos", "pendejas", "pendejada", "gilipollas",
+       "gilipollez", "gilipolleces", "jodido", "jodida", "jodidos", "joder", "jodete", "jodan",
+       "jodiendo", "chingar", "chinga", "chingas", "chingado", "chingada", "chingados",
+       "chingadera", "chingon", "chingona", "mierda", "mierdas", "mierdoso", "cagar", "cagada",
+       "cagado", "cagon", "carajo", "carajos", "cojones", "cojon", "huevon", "pajero", "pajera",
+       "violacion", "violaciones", "violador", "violadores", "violadora", "violada", "violadas",
+       "tatoeba"]
+  block_patterns:
+      ["^suicid", "^pedofil", "^pederast", "^masturb", "^eyacul", "^pornogr", "^prostitu",
+       "^incest", "^ching", "^tatoeba", "^ahorc", "^estrangul", "^asfixi"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary.
+  block_phrases:
+      ["\\bquit\\w* (la|su|mi|tu) vida\\b", "\\bmat(arse|arme|arte|arnos|andose|andome|andote)\\b",
+       "\\b(me|te|se|nos) (mato|matas|mata|matamos|matan|mate|mates|maten|mataron|mataste)\\b",
+       "\\b(me|te|se) (colgo|colgaste|colgaron|colgue)\\b", "\\bcolgarse\\b",
+       "\\bsuicid", "\\bacabar con (su|mi|tu) vida\\b", "\\bpon\\w* fin a (su|mi|tu) vida\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["es", "mx", "ar", "cl"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many (`para`, `perro`, `madre`, `ir`) is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text (`nombre` the interjection).
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# The reading and IPA come only from the app's own engines, never from the
+# source. `ipa` is tools/transcribe.py's broad IPA for the language (its
+# `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
+# which derives the narrow [ ] form from the broad one (tools/derive_phonetic.py).
+# An engine that gives nothing leaves the field out and the report lists the
+# entry.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/es/es-phonetics.yaml"
+  reading: false
+  # What the IPA is, for the pack's notice (the decks' course variety).
+  variety: "Standard Spanish as the decks write it: Castilian, with distincion (theta)"
+# Searches the built pack must answer (a gate of dictionary_validate.py): the
+# query, the entry id it must find, and how (headword `h`, a form of it `f`,
+# an English gloss `g`).
+checks:
+  - {query: "casa", id: "casa#noun", via: "h"}
+  - {query: "Niño", id: "niño#noun", via: "h"}
+  - {query: "nino", id: "niño#noun", via: "h"}
+  - {query: "pies", id: "pie#noun", via: "f"}
+  - {query: "hablé", id: "hablar#verb", via: "f"}
+  - {query: "hable", id: "hablar#verb", via: "f"}
+  - {query: "foot", id: "pie#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Primary letters in order; a longer unit wins; accents are secondary.
+  # Spanish since 2010: ch and ll are not letters of their own; n-tilde follows n.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "ñ", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Where marks are letters (Indic scripts) set `strip_marks` to false.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

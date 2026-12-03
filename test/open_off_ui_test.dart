@@ -116,6 +116,28 @@ void main() {
       }
     });
 
+    test('a file list that cannot be read is rebuilt by the hasher given, '
+        'which reads and hashes the files off the UI isolate', () async {
+      put(deck, 'schema: 1\n');
+      put('files.json', 'not json');
+      final asked = <List<String>>[];
+      final store = FileDownloadedDecks(
+        dir,
+        hashFiles: (root, paths) {
+          asked.add(paths);
+          return hashFilesInPlace(root, paths);
+        },
+      );
+      final manifest = await store.manifest();
+      expect(asked.single, <String>[deck]);
+      expect(manifest[deck]!.sha256, sha256Hex(utf8.encode('schema: 1\n')));
+
+      // And on an isolate, the same.
+      final onIsolate = await hashFilesInIsolate(dir.path, <String>[deck]);
+      expect(onIsolate[deck]!.sha256, manifest[deck]!.sha256);
+      expect(onIsolate[deck]!.size, 10);
+    });
+
     test('is the manifest a walk of its own gives', () async {
       put(deck, 'schema: 1\n');
       put('decks/es/es-en-a.yaml', 'schema: 1\nid: x\n');

@@ -29,9 +29,12 @@ List<double> _defaultParameters(ReviewEvent event) => Fsrs.w;
 /// its reviews: the course rules read only [facts]'s language's reviews, the
 /// streaks and answer counts read all of them (decision 3).
 ///
-/// Placement credit is no answer: it counts for no streak, answer count or
-/// first lesson, and it never makes a card known. [parametersOf] gives the
-/// parameters that schedule a review's pair, as Progress does.
+/// Placement credit is no answer: it counts for no streak, answer count,
+/// first lesson, word count or skill Start. A placed card (credit that is
+/// its first review) counts as known from its placement for the level, set
+/// and Master badges (owner, Q4 of the app audit: APP-CORE-012), so that a
+/// course placed with "No reviews" can still earn them. [parametersOf] gives
+/// the parameters that schedule a review's pair, as Progress does.
 ///
 /// [earnedBefore] holds the ids and dates of badges already earned, such as
 /// a previous report's [AchievementReport.earnedDates]: they stay earned,
@@ -94,7 +97,9 @@ class _Evaluator {
 
   void _countAnswers(List<ReviewEvent> answered) {
     for (final e in answered) {
-      if (e.isPlaced) continue;
+      // Placement credit, even credit merged from another phone's log after
+      // an answer, which then has a state before it (APP-CORE-010).
+      if (e.hasCreditShape) continue;
       _answerTimes.add(e.at);
       final day = _dayNumber(e.at);
       final first = _dayStart[day];
@@ -167,14 +172,14 @@ class _Evaluator {
     }
   }
 
-  /// Earned when every card of [ids] has been known; dated when the last
-  /// was.
+  /// Earned when every card of [ids] has been known, a placed card from its
+  /// placement (owner, Q4: APP-CORE-012); dated when the last was.
   AchievementResult _allKnown(AchievementDef def, Set<String> ids) {
     DateTime? last;
     var have = 0;
     final rest = <String>[];
     for (final id in ids) {
-      final at = history.cardKnownAt(id);
+      final at = history.cardReachedAt(id);
       if (at == null) {
         if (rest.length < kShownCards) rest.add(id);
         continue;
@@ -352,7 +357,8 @@ class _Evaluator {
         var known = true;
         DateTime? at;
         for (final mode in modes) {
-          final when = history.pairKnownAt(card.id, mode);
+          // A placed pair counts, from its placement (owner, Q4).
+          final when = history.pairReachedAt(card.id, mode);
           if (when == null) {
             known = false;
             break;
@@ -377,7 +383,7 @@ class _Evaluator {
       case AchievementOther.firstLesson:
         DateTime? first;
         for (final e in courseLog) {
-          if (e.isPlaced) continue;
+          if (e.hasCreditShape) continue;
           if (first == null || e.at.isBefore(first)) first = e.at;
         }
         return _result(def, first == null ? 0 : 1, 1, first);

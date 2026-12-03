@@ -207,6 +207,35 @@ void main() {
       expect(again.settings.todaySummary, 'kept');
     });
 
+    test('a setting that could not be saved is saved with the next '
+        'change', () async {
+      final db = AppDatabase(NativeDatabase.memory());
+      addTearDown(db.close);
+      final stored = await StoredSettings.open(db);
+      await stored.flush();
+      var reports = 0;
+      final previous = FlutterError.onError;
+      FlutterError.onError = (_) => reports++;
+      addTearDown(() => FlutterError.onError = previous);
+
+      // The disk is full: the write fails.
+      await db.customStatement(
+        'CREATE TRIGGER no_room BEFORE INSERT ON settings '
+        "BEGIN SELECT RAISE(ABORT, 'disk full'); END",
+      );
+      stored.settings.todaySummary = 'kept';
+      await stored.flush();
+      expect(reports, greaterThan(0));
+
+      // There is room again, and the learner changes another setting.
+      await db.customStatement('DROP TRIGGER no_room');
+      stored.settings.themeMode = ThemeMode.dark;
+      await stored.flush();
+      final again = await StoredSettings.open(db);
+      expect(again.settings.todaySummary, 'kept');
+      expect(again.settings.themeMode, ThemeMode.dark);
+    });
+
     test('a store from before per-language culture is migrated and saved '
         'at once', () async {
       final db = AppDatabase(NativeDatabase.memory());

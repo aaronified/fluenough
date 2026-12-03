@@ -7,8 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.3] - 2026-12-03
+
+- **A damaged backup is refused instead of restoring an empty history.** A backup file that has lost part of itself is now reported as damaged before anything changes, so your reviews and settings stay as they are.
+- **German nouns keep their capital letter in fill-in-the-word sentences.** The choices and the finished sentence now spell a noun the way German writes it, such as Hund, not hund.
 - **Decks opens faster.** The Decks tab no longer works out every unit of your course each time it opens, and the app no longer builds it behind your taps.
 - **Updating no longer makes the next start slow.** Your decks are not read again from scratch after an app update unless the update changes how they are read.
+- **Right-to-left sentences build right to left.** In Persian, Pashto and Yiddish drills the word tiles now start on the right, and a quoted word keeps its punctuation on the correct side.
+- **Speaking no longer marks a right sentence wrong for its comma.** A sentence you say is checked without its punctuation, typed answers may leave off any closing mark such as ؟ or …, and a Greek accent or the Russian ё left off counts as right but flagged.
+- **Today no longer fails to open in a rare case.** If the only words you had reviewed in a course were forms of a word, such as its endings, Today could not build your session; now it does.
+- **Your answers are no longer lost silently when saving fails.** If your phone cannot save your reviews, for example when its storage is full, Today says so, and the app saves them as soon as it can again.
+- **A language that did not load now says so and offers to try again.** Pages such as a language's culture, topics and script guides no longer look empty when its decks could not be read; they show Try again.
+- **Badges count only your own answers.** After you merge a backup from another phone, words that phone placed no longer count as answers, days of a streak or words known for your badges.
+- **Installing an update backs up your latest reviews first.** If you downloaded an update earlier and install it later, the app takes a fresh backup right before installing, so reviews done in between are kept.
+- **Placed words count toward your badges.** Words that Find my level placed now count toward the level, set and Master badges, so a level you tested out of can be earned without reviewing it again.
+- **Your added decks are in your backups.** Decks you added from a file or a link are now saved in the app's backups and come back when you restore one.
 
 ## [0.13.2] - 2026-12-01
 
