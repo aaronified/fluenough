@@ -3195,5 +3195,107 @@ class PolishTest(unittest.TestCase):
                 polish_ipa(bad)
 
 
+class NepaliTest(unittest.TestCase):
+    """Nepali (ne): the reading in ISO 15919 letters and broad IPA. The rules
+    are those of en.wikipedia.org's "Nepali language" (Phonology) and
+    "Help:IPA/Nepali" and of en.wiktionary.org's Nepali pronunciations (read
+    2026-12-03), set out in the section header in transcribe.py; the words
+    are checked by hand against them."""
+
+    WORDS = (
+        ("घर", "ghar", "ɡʱʌr"),
+        ("नेपाल", "nepāl", "nepaːl"),
+        ("नेपाली", "nepālī", "nepaːli"),
+        ("किताब", "kitāb", "kit̪aːb"),
+        ("पानी", "pānī", "paːni"),
+        ("केटी", "keṭī", "keʈi"),
+        ("खान्छु", "khānchu", "kʰaːnt͡sʰu"),
+        ("भात", "bhāt", "bʱaːt̪"),
+        ("दाल", "dāl", "d̪aːl"),
+        ("तिमी", "timī", "t̪imi"),
+        ("तपाईं", "tapāīṁ", "t̪ʌpaːĩ"),
+        ("तपाईंको", "tapāīṁko", "t̪ʌpaːĩko"),
+        ("आउँछु", "āũchu", "aːũt͡sʰu"),
+        ("होइन", "hoina", "ɦoinʌ"),
+        ("हो", "ho", "ɦo"),
+        ("म", "ma", "mʌ"),
+        ("आमा", "āmā", "aːmaː"),
+        ("छ", "cha", "t͡sʰʌ"),
+        ("हुन्छ", "huncha", "ɦunt͡sʰʌ"),
+        ("चिया", "ciyā", "t͡sijaː"),
+        ("छोरा", "chorā", "t͡sʰoraː"),
+        ("कृपया", "kripayā", "kripʌjaː"),
+        ("ज्ञान", "gyān", "ɡjaːn"),
+        ("क्षेत्र", "kṣetra", "t͡sʰet̪rʌ"),
+        ("विद्यार्थी", "vidyārthī", "bid̪jaːrt̪ʰi"),
+        ("अंग्रेजी", "aṅgrejī", "ʌŋɡred͡zi"),
+        ("घरमा", "gharmā", "ɡʱʌrmaː"),
+        ("घरहरू", "gharharū", "ɡʱʌrɦʌru"),
+        ("मित्र", "mitra", "mit̪rʌ"),
+        ("अन्त", "anta", "ʌnt̪ʌ"),
+        ("मञ्च", "mañc", "mʌɲt͡s"),
+        ("दुःख", "duḥkha", "d̪ukkʰʌ"),
+        ("अब", "aba", "ʌbʌ"),
+        ("कहाँ", "kahām̐", "kʌɦãː"),
+        ("पाँच", "pām̐c", "pãːt͡s"),
+        ("सम्म", "samma", "sʌmmʌ"),
+        ("धन्यवाद", "dhanyavād", "d̪ʱʌnjʌwaːd̪"),
+        ("नमस्ते", "namaste", "nʌmʌst̪e"),
+        ("आउँदैन", "āũdaina", "aːũd̪ʌinʌ"),
+        ("फ़ोन", "fon", "fon"),
+        ("गर्नुहोस्", "garnuhos", "ɡʌrnuɦos"),
+        ("बच्चा", "baccā", "bʌt͡st͡saː"),
+        ("सुन्छु", "sunchu", "sunt͡sʰu"),
+    )
+
+    def test_words_read_as_they_are_said(self):
+        for text, reading, ipa in self.WORDS:
+            with self.subTest(text=text):
+                t = transcribe(text, "ne")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+                self.assertTrue(t.fitted)
+
+    def test_a_final_schwa_is_dropped_from_a_noun_but_not_after_a_conjunct(self):
+        self.assertEqual(transcribe("नेपाल", "ne").reading, "nepāl")
+        self.assertEqual(transcribe("मित्र", "ne").reading, "mitra")
+        # ञ्च is the exception Wikipedia names
+        self.assertEqual(transcribe("मञ्च", "ne").reading, "mañc")
+
+    def test_a_verb_ending_and_a_one_letter_word_keep_their_schwa(self):
+        self.assertEqual(transcribe("हुन्छ", "ne").ipa, "ɦunt͡sʰʌ")
+        self.assertEqual(transcribe("म", "ne").ipa, "mʌ")
+        self.assertEqual(transcribe("हुन्", "ne").ipa, "ɦun")
+
+    def test_a_hint_decides_the_final_schwa(self):
+        self.assertEqual(transcribe("घर", "ne", "ghara").ipa, "ɡʱʌrʌ")
+        self.assertEqual(transcribe("घर", "ne", "ghar").ipa, "ɡʱʌr")
+        self.assertEqual(transcribe("घरमा", "ne", "gharamā").ipa, "ɡʱʌrʌmaː")
+        self.assertEqual(transcribe("घरमा", "ne", "gharmā").ipa, "ɡʱʌrmaː")
+
+    def test_a_hint_with_another_number_of_words_is_not_used(self):
+        t = transcribe("घर", "ne", "ghar ghar")
+        self.assertFalse(t.fitted)
+        self.assertEqual(t.ipa, "ɡʱʌr")
+
+    def test_a_sentence_keeps_its_punctuation_in_the_reading_only(self):
+        t = transcribe("म ठीक छु।", "ne")
+        self.assertEqual(t.reading, "ma ṭhīk chu.")
+        self.assertEqual(t.ipa, "mʌ ʈʰik t͡sʰu")
+        t = transcribe("तपाईं कहाँ हुनुहुन्छ?", "ne")
+        self.assertEqual(t.reading, "tapāīṁ kahām̐ hunuhuncha?")
+
+    def test_sibilants_are_s_and_va_is_b_beside_i(self):
+        self.assertEqual(transcribe("शिक्षक", "ne").ipa, "sit͡sʰʌk")
+        self.assertEqual(transcribe("स्वागत", "ne").ipa, "swaːɡʌt̪")
+
+    def test_devanagari_digits_are_read_as_digits(self):
+        self.assertEqual(transcribe("१२ घर", "ne").reading, "12 ghar")
+
+    def test_other_scripts_and_letters_nepali_does_not_use_are_refused(self):
+        for bad in ("ghar", "घर a", "ॐ", "ऑफिस", "家"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                transcribe(bad, "ne")
+
+
 if __name__ == "__main__":
     unittest.main()

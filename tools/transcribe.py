@@ -857,6 +857,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return santali(text)
     if lang in ("sa", "vsn"):
         return sanskrit(text, lang)
+    if lang == "ne":
+        return nepali(text, hint)
     if (lang, text) in WORDS:
         reading, ipa = WORDS[(lang, text)]
         return Transcription(reading, ipa, True)
@@ -7439,6 +7441,347 @@ def _dutch(text: str, hint: str | None) -> Transcription:
     words = _nl_words(unicodedata.normalize("NFC", text.lower()))
     fitted = not hint or bool(_nl_hint_words(words, hint))
     return Transcription(text, ipa, fitted)
+
+
+# --- Nepali ------------------------------------------------------------------
+
+# Nepali (ne) in Devanagari: the reading in ISO 15919's letters as the decks
+# write it, and broad IPA. Sources (all CC BY-SA, read 2026-12-03):
+# en.wikipedia.org "Nepali language" (Phonology) and "Help:IPA/Nepali";
+# en.wiktionary.org Nepali entries (pronunciations, read through kaikki.org).
+#
+#   Vowels: inherent अ ʌ (written a), आ aː, ए e, ओ o, ऐ ʌi, औ ʌu, ऋ ri. ि ी
+#     and ु ू are one quality in speech, so the IPA has i and u (no length)
+#     while the reading keeps ISO's length (i ī u ū). A chandrabindu or an
+#     anusvara that is not before a consonant nasalises the vowel (ũ, ãː).
+#   Consonants: the affricates are t͡s t͡sʰ d͡z d͡zʱ (च छ ज झ), as both
+#     sources give them (the course's first 39 cards wrote t͡ʃ: that
+#     is a decision recorded in the pull request); श ष स are all s, which is
+#     the sources' one phoneme (ʃ is a loanword variant and is not written);
+#     त थ द ध are dental t̪ t̪ʰ d̪ d̪ʱ, ट ठ ड ढ retroflex; ण is n, the native
+#     phoneme that Wikipedia says replaces ɳ; ह ɦ; ङ ŋ; ञ ɲ; व w, but b
+#     beside i, e, o and ai ("constrained", Help:IPA/Nepali: विद्यार्थी
+#     bid̪jaːrt̪ʰi); क्ष t͡sʰ and ज्ञ ɡj (Wiktionary: क्षेत्र t͡sʰet̪rʌ, ज्ञान
+#     ɡjan); murmured stops are ɡʱ bʱ d̪ʱ and so on, as Wikipedia writes them.
+#   Schwa: Nepali spelling writes a halanta where a schwa is not said, so a
+#     medial अ is always said (सरकार sʌrkaːr), unlike Hindi. A word-final one
+#     is dropped (घर ɡʱʌr is ghar, नेपाल nepāl) except where Wikipedia says
+#     it is kept: after a conjunct (अन्त anta), in a verb form, in adverbs
+#     and postpositions. The engine knows a verb only by its endings (छ, and
+#     the negative -इन -एन -ऐन) and the words in _NE_KEEP_A; any other word
+#     is read as a noun. A hint (the word typed) overrides it: `ghara` keeps
+#     the schwa, `ghar` drops it.
+#   Not marked: stress (Nepali stress is not written in broad IPA here, as
+#     for Hindi and Marathi), intervocalic h-deletion and the fricative
+#     variants of aspirates (Wikipedia's [x ɸ ɣ β]).
+#   The reading: च c, छ ch, श ś, ष ṣ, ण ṇ, व v (always), a retroflex or
+#     dental letter as ISO; ए ओ are e o; ऐ औ are ai au; ऋ is ri; ज्ञ is gy;
+#     a chandrabindu is ũ where the nasal vowel has its own letter (ĩ ũ ẽ õ
+#     ã) and m̐ otherwise (hām̐); an anusvara is ṁ at the end of a word or
+#     before y r l v s h, and the nasal of the next stop's class before a stop
+#     (aṅgrejī).
+
+_NE_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡s"), 0x1B: ("ch", "t͡sʰ"), 0x1C: ("j", "d͡z"),
+    0x1D: ("jh", "d͡zʱ"), 0x1E: ("ñ", "ɲ"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "n"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("y", "j"), 0x30: ("r", "r"), 0x32: ("l", "l"), 0x35: ("v", "w"),
+    0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
+}
+# क़ ख़ ग़ ज़ ड़ ढ़ फ़ य़ (precomposed, or with a nukta after the letter).
+_NE_NUKTA = {0x15: ("q", "q"), 0x16: ("k͟h", "x"), 0x17: ("ġ", "ɣ"),
+             0x1C: ("z", "z"), 0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"),
+             0x2B: ("f", "f"), 0x2F: ("ẏ", "j")}
+_NE_PRECOMPOSED = {0x58: 0x15, 0x59: 0x16, 0x5A: 0x17, 0x5B: 0x1C,
+                   0x5C: 0x21, 0x5D: 0x22, 0x5E: 0x2B, 0x5F: 0x2F}
+# Vowel name to (reading, IPA).
+_NE_V = {"a": ("a", "ʌ"), "aa": ("ā", "aː"), "i": ("i", "i"),
+         "ii": ("ī", "i"), "u": ("u", "u"), "uu": ("ū", "u"),
+         "r": ("ri", "ri"), "e": ("e", "e"), "ai": ("ai", "ʌi"),
+         "o": ("o", "o"), "au": ("au", "ʌu")}
+_NE_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+             0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x10: "ai", 0x13: "o",
+             0x14: "au"}
+_NE_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+            0x43: "r", 0x47: "e", 0x48: "ai", 0x4B: "o", 0x4C: "au"}
+_NE_NASAL_OF = {"k": "ṅ", "kh": "ṅ", "g": "ṅ", "gh": "ṅ", "ṅ": "ṅ",
+                "c": "ñ", "ch": "ñ", "j": "ñ", "jh": "ñ", "ñ": "ñ",
+                "ṭ": "ṇ", "ṭh": "ṇ", "ḍ": "ṇ", "ḍh": "ṇ", "ṇ": "ṇ",
+                "t": "n", "th": "n", "d": "n", "dh": "n", "n": "n",
+                "p": "m", "ph": "m", "b": "m", "bh": "m", "m": "m"}
+_NE_NASAL_IPA = {"ṅ": "ŋ", "ñ": "ɲ", "ṇ": "n", "n": "n", "m": "m"}
+# Words that keep a final schwa (Wikipedia: adverbs and postpositions, and a
+# few nouns): the engine cannot tell them from nouns by their letters.
+_NE_KEEP_A = {"अब", "तिर", "किन", "जब", "तब", "सुख", "दुख", "दुःख",
+              "सँग", "संग", "बाट", "भर"}
+# Postpositions and the plural that follow a noun: the noun's own final
+# schwa is dropped before them as it is at the end of a word (घरमा gharmā,
+# नेपालमा nepālmā, घरहरू gharharū), which the letters do not show.
+_NE_SUFFIXES = ("मा", "को", "का", "की", "ले", "लाई", "बाट", "देखि", "सम्म",
+                "हरू", "सँग", "संग")
+_NE_TOKEN = re.compile(
+    "[ऀ-ॣ॰-ॿ‌‍]+|[।॥]|"
+    "[०-९]+|\\s+|.", re.S)
+_NE_TILDE = {"a": "ã", "e": "ẽ", "i": "ĩ", "o": "õ", "u": "ũ"}
+
+
+@dataclass
+class _NeSeg:
+    kind: str                 # C consonant, V independent vowel, N mark
+    iso: str = ""
+    ipa: str = ""
+    letter: str = ""          # a consonant's plain ISO letter
+    vowel: str | None = None  # a consonant's vowel: a (inherent) ... or None
+    inherent: bool = False
+    cluster: bool = False     # member of a conjunct after the first
+    mark: str = ""            # N: can, anu or vis
+    gem: bool = False         # a visarga before: said doubled
+
+
+def _ne_parse(word: str) -> list[_NeSeg]:
+    segs: list[_NeSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    after_virama = False
+    while i < n:
+        c = chars[i]
+        o = ord(c) - 0x900
+        if o in _NE_C or o in _NE_PRECOMPOSED:
+            if o in _NE_PRECOMPOSED:
+                iso, ipa = _NE_NUKTA[_NE_PRECOMPOSED[o]]
+                o = _NE_PRECOMPOSED[o]
+            else:
+                iso, ipa = _NE_C[o]
+            i += 1
+            if i < n and ord(chars[i]) - 0x900 == NUKTA_SIGN:
+                if o not in _NE_NUKTA:
+                    raise CannotRead(f"{word}: no Nepali letter {c}+nukta")
+                iso, ipa = _NE_NUKTA[o]
+                i += 1
+            seg = _NeSeg("C", iso, ipa, iso, cluster=after_virama)
+            if i < n and ord(chars[i]) - 0x900 == VIRAMA:
+                i += 1
+                seg.vowel = None
+                after_virama = True
+            else:
+                after_virama = False
+                if i < n and (ord(chars[i]) - 0x900) in _NE_SIGN:
+                    seg.vowel = _NE_SIGN[ord(chars[i]) - 0x900]
+                    i += 1
+                else:
+                    seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        after_virama = False
+        if o in _NE_INDEP:
+            segs.append(_NeSeg("V", vowel=_NE_INDEP[o]))
+        elif o == ANUSVARA:
+            segs.append(_NeSeg("N", mark="anu"))
+        elif o == CANDRABINDU:
+            segs.append(_NeSeg("N", mark="can"))
+        elif o == VISARGA:
+            segs.append(_NeSeg("N", mark="vis"))
+        else:
+            raise CannotRead(f"{word}: {c!r} is not read in Nepali")
+        i += 1
+    # ज्ञ and क्ष are said as one sound.
+    out: list[_NeSeg] = []
+    for s in segs:
+        p = out[-1] if out else None
+        if s.kind == "C" and p and p.kind == "C" and p.vowel is None \
+                and ((p.letter, s.letter) in (("j", "ñ"), ("k", "ṣ"))):
+            p.iso, p.letter = ("gy", "gy") if p.letter == "j" else \
+                ("kṣ", "kṣ")
+            p.ipa = "ɡj" if p.letter == "gy" else "t͡sʰ"
+            p.vowel, p.inherent = s.vowel, s.inherent
+            continue
+        out.append(s)
+    return out
+
+
+def _ne_keeps_final(segs: list[_NeSeg], word: str, hint: str | None) -> bool:
+    """Whether the word's final inherent vowel is said (see the section
+    header). [hint] is the typed word, if any."""
+    if hint is not None:
+        return hint.endswith("a")
+    last = segs[-1]
+    prev = segs[-2] if len(segs) > 1 else None
+    if word in _NE_KEEP_A or len(segs) == 1:   # म, र: one syllable
+        return True
+    if last.cluster or last.letter in ("gy", "kṣ"):
+        # a conjunct: kept, but not ञ्च ञ्ज (मञ्च mañc)
+        return not (prev is not None and prev.letter == "ñ"
+                    and last.letter in ("c", "j"))
+    if last.letter == "ch":
+        return True
+    if last.letter == "n" and prev is not None:
+        if prev.kind == "V" and prev.vowel in ("i", "e", "ai"):
+            return True
+        if prev.kind == "C" and prev.vowel in ("e", "ai"):
+            return True
+    return False
+
+
+def _ne_nasalise(iso: list[str], ipa: list[str], iso_at: int, ipa_at: int,
+                 plain: str | None) -> None:
+    """A chandrabindu or an anusvara said on the vowel written at iso[iso_at]
+    and ipa[ipa_at]."""
+    s = ipa[ipa_at]
+    ipa[ipa_at] = s[:-1] + "̃ː" if s.endswith("ː") else s + "̃"
+    if plain in _NE_TILDE:
+        iso[iso_at] = unicodedata.normalize("NFC", iso[iso_at] + "̃")
+    else:
+        iso[iso_at] += "m̐"
+
+
+def _ne_word(word: str, hint: str | None) -> tuple[str, str]:
+    segs = _ne_parse(word)
+    if not segs:
+        return "", ""
+    last = segs[-1]
+    if last.kind == "C" and last.inherent and \
+            not _ne_keeps_final(segs, word, hint):
+        last.vowel, last.inherent = None, False
+    else:
+        for sfx in _NE_SUFFIXES:
+            if not word.endswith(sfx) or len(word) == len(sfx):
+                continue
+            stem = segs[:len(segs) - len(_ne_parse(sfx))]
+            if len(stem) < 2 or stem[-1].kind != "C" or \
+                    not stem[-1].inherent or stem[-1].letter == "h":
+                continue
+            keep = _ne_keeps_final(stem, word[:-len(sfx)], None)
+            if hint is not None:
+                # The typed word keeps the schwa if it has a between the
+                # stem's last consonant and the suffix's first.
+                f = _ne_fold(hint)
+                nxt_iso = _ne_fold(_ne_parse(sfx)[0].iso)
+                keep = (_ne_fold(stem[-1].iso) + "a" + nxt_iso) in f
+            if not keep:
+                stem[-1].vowel, stem[-1].inherent = None, False
+            break
+    iso: list[str] = []
+    ipa: list[str] = []
+    vow: tuple[int, int, str | None] | None = None   # the last vowel said
+    for k, s in enumerate(segs):
+        nxt = segs[k + 1] if k + 1 < len(segs) else None
+        if s.kind == "C":
+            i_iso, i_ipa = s.iso, s.ipa
+            if s.letter == "v" and s.vowel in ("i", "ii", "e", "ai", "o"):
+                i_ipa = "b"
+            # A doubled consonant is said doubled; its first half is not
+            # aspirated (ठ्ठ ṭṭh).
+            if nxt is not None and nxt.kind == "C" and s.vowel is None \
+                    and nxt.letter == s.letter:
+                i_iso = i_iso.rstrip("h") if len(i_iso) > 1 and \
+                    i_iso.endswith("h") else i_iso
+                i_ipa = i_ipa.rstrip("ʰʱ")
+            if s.gem:
+                iso.append("")
+                ipa.append(i_ipa.rstrip("ʰʱ"))
+            iso.append(i_iso)
+            ipa.append(i_ipa)
+            vow = None
+            if s.vowel is not None:
+                v_iso, v_ipa = _NE_V[s.vowel]
+                iso.append(v_iso)
+                ipa.append(v_ipa)
+                vow = (len(iso) - 1, len(ipa) - 1,
+                       None if s.inherent else v_iso)
+        elif s.kind == "V":
+            v_iso, v_ipa = _NE_V[s.vowel]
+            iso.append(v_iso)
+            ipa.append(v_ipa)
+            vow = (len(iso) - 1, len(ipa) - 1, v_iso)
+        else:
+            if s.mark == "vis":
+                iso.append("ḥ")
+                if nxt is None:
+                    ipa.append("ɦ")
+                elif nxt.kind == "C":
+                    nxt.gem = True
+                continue
+            # After a long vowel an anusvara only nasalises it (तपाईंको
+            # tapāīṁko); after a short one it is the next stop's nasal.
+            long_before = vow is not None and vow[2] in (
+                "ā", "ī", "ū", "e", "ai", "o", "au")
+            before_stop = nxt is not None and nxt.kind == "C" and \
+                nxt.letter in _NE_NASAL_OF and not long_before
+            if s.mark == "anu" and before_stop:
+                nas = _NE_NASAL_OF[nxt.letter]
+                iso.append(nas)
+                ipa.append(_NE_NASAL_IPA[nas])
+            elif vow is None:
+                iso.append("ṁ" if s.mark == "anu" else "m̐")
+            elif s.mark == "anu":
+                s0 = ipa[vow[1]]
+                ipa[vow[1]] = s0[:-1] + "\u0303ː" if s0.endswith("ː") \
+                    else s0 + "\u0303"
+                iso.append("ṁ")
+            else:
+                _ne_nasalise(iso, ipa, vow[0], vow[1], vow[2])
+    return "".join(iso), "".join(ipa)
+
+
+def _ne_fold(text: str) -> str:
+    """Lower-case Latin letters without diacritics."""
+    d = unicodedata.normalize("NFD", text.lower())
+    return "".join(c for c in d if not unicodedata.category(c).startswith("M"))
+
+
+def _ne_hint_words(text_words: list[str], hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    folded = unicodedata.normalize("NFD", hint.lower())
+    folded = "".join(c for c in folded
+                     if not unicodedata.category(c).startswith("M") or c in
+                     "ँं")
+    words = re.findall(r"[^\W\d_]+", folded)
+    return words if len(words) == len(text_words) else []
+
+
+def nepali(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Devanagari's letters and the rules
+    in the section header. [hint] is the text typed in Latin letters, word
+    for word; it decides only whether each word's final schwa is said.
+    Raises CannotRead on a letter that is not Devanagari or that Nepali
+    does not use."""
+    text = unicodedata.normalize("NFC", text)
+    tokens = _NE_TOKEN.findall(text)
+    dev = [t for t in tokens if "ऀ" <= t[0] <= "ॿ"
+           and t[0] not in "।॥" and not t[0].isdigit()]
+    hints = _ne_hint_words(dev, hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif t[0].isdigit():
+            reading.append("".join(str(int(d)) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif t[0].isalpha() or "ऀ" <= t[0] <= "ॿ":
+            if not (t[0].isalpha() and "ऀ" <= t[0] <= "ॿ") and \
+                    not unicodedata.category(t[0]).startswith("M"):
+                raise CannotRead(f"{t!r} is not Nepali Devanagari")
+            r, i = _ne_word(t, hints[k] if hints else None)
+            k += 1
+            reading.append(r)
+            ipa.append(i)
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
+    return Transcription("".join(reading).strip(),
+                         re.sub(" +", " ", "".join(ipa)).strip(),
+                         not hint or bool(hints))
 
 
 def main(argv: list[str]) -> int:
