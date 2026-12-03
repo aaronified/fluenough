@@ -140,7 +140,8 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Ukrainian showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Ukrainian showing present tense" } }
-  - planned: { id: "uk-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["uk-numbers-big", "*"]
+    words: 14
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Ukrainian on the theme tens and big numbers" } }
     reading_passages:

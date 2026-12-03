@@ -1,0 +1,79 @@
+schema: 1
+id: "uk-en-numbers-big"
+kind: "layer"
+core: "uk-numbers-big"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Numbers: tens and big numbers"
+license: "CC-BY-SA-4.0"
+description: "Tens from twenty to ninety, the hundreds from two hundred to five hundred, one hundred, a thousand and a million. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-2210":
+    native: "one hundred"
+    notes:
+      "n1": "сто (sto) means one hundred."
+  "uk-2211":
+    native: "twenty"
+    notes:
+      "n1": "два́дцять (dvadtsiat) is written as one word; the number is said with the stress on its first syllable."
+  "uk-2212":
+    native: "thirty"
+    notes:
+      "n1": "три́дцять (trydtsiat) has its stress on the first syllable."
+  "uk-2213":
+    native: "forty"
+    notes:
+      "n1": "со́рок (sorok) has its stress on the first syllable."
+  "uk-2214":
+    native: "fifty"
+    notes:
+      "n1": "п'ятдеся́т (piatdesiat) has its stress on the last syllable."
+  "uk-2215":
+    native: "sixty"
+    notes:
+      "n1": "шістдеся́т (shistdesiat) has its stress on the last syllable."
+  "uk-2216":
+    native: "seventy"
+    notes:
+      "n1": "сімдеся́т (simdesiat) has its stress on the last syllable."
+  "uk-2217":
+    native: "eighty"
+    notes:
+      "n1": "вісімдеся́т (visimdesiat) has its stress on the last syllable."
+  "uk-2218":
+    native: "ninety"
+    notes:
+      "n1": "дев'яно́сто (devianosto) has its stress on the middle syllable."
+  "uk-2219":
+    native: "two hundred"
+    notes:
+      "n1": "дві́сті (dvisti) has its stress on the first syllable."
+  "uk-2220":
+    native: "three hundred"
+    notes:
+      "n1": "три́ста (trysta) has its stress on the first syllable."
+  "uk-2221":
+    native: "five hundred"
+    notes:
+      "n1": "п'ятсо́т (piatsot) has its stress on the last syllable."
+  "uk-2222":
+    native: "thousand"
+    notes:
+      "n1": "ти́сяча (tysiacha) is a feminine noun, the word for a thousand; its plural is ти́сячі (tysiachi)."
+    examples:
+      "Це тисяча.":
+        native: "This is a thousand."
+        bases:
+          "Це": "this is"
+          "тисяча": "thousand"
+  "uk-2223":
+    native: "million"
+    notes:
+      "n1": "мільйо́н (milion) is a masculine noun, the word for a million; its plural is мільйо́ни (miliony)."
+    examples:
+      "Це мільйон.":
+        native: "This is a million."
+        bases:
+          "Це": "this is"
+          "мільйон": "million"
