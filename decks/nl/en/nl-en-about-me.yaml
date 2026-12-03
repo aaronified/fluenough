@@ -1,0 +1,195 @@
+schema: 1
+id: "nl-en-about-me"
+kind: "layer"
+core: "nl-about-me"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "About me"
+license: "CC-BY-SA-4.0"
+description: "Talking about yourself: where you live, where and when you were born, your age, your first name, your language and nationality, your hobby, and the word old. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-1700":
+    native: "to live"
+    notes:
+      "n1": "Wonen is to live, meaning to live in a place. Ik woon hier means I live here."
+      "n2": "The forms are ik woon, jij woont, hij woont; the past is woonde and the participle gewoond."
+    examples:
+      "Ik woon hier.":
+        native: "I live here."
+        bases:
+          "Ik": "I"
+          "woon": "live"
+          "hier": "here"
+      "Mijn zus woont hier.":
+        native: "My sister lives here."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "woont": "lives"
+          "hier": "here"
+  "nl-1701":
+    native: "born"
+    notes:
+      "n1": "Geboren is born. It goes with zijn (to be), as in Hij is geboren (He was born)."
+    examples:
+      "Mijn dochter is hier geboren.":
+        native: "My daughter was born here."
+        bases:
+          "Mijn": "my"
+          "dochter": "daughter"
+          "is": "is"
+          "hier": "here"
+          "geboren": "born"
+      "Hij is geboren.":
+        native: "He was born."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "geboren": "born"
+  "nl-1702":
+    native: "age"
+    notes:
+      "n1": "Leeftijd is age, a de-word, de leeftijd, with the plural leeftijden. Wat is je leeftijd? asks someone's age."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is je leeftijd?":
+        native: "What is your age?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "je": "you"
+          "leeftijd": "age"
+      "Wat is de leeftijd van je zoon?":
+        native: "What is your son's age?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "de": "the"
+          "leeftijd": "age"
+          "van": "from"
+          "je": "you"
+          "zoon": "son"
+  "nl-1703":
+    native: "year"
+    notes:
+      "n1": "Jaar is year, a het-word, het jaar, with the plural jaren. To say how old you are, Ik ben twintig jaar oud means I am twenty years old; oud, old, ends the sentence."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik ben twintig jaar oud.":
+        native: "I am twenty years old."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "twintig": "twenty"
+          "jaar": "year"
+          "oud": "old"
+      "Het jaar is goed.":
+        native: "The year is good."
+        bases:
+          "Het": "it"
+          "jaar": "year"
+          "is": "is"
+          "goed": "good"
+  "nl-1704":
+    native: "nationality"
+    notes:
+      "n1": "Nationaliteit is nationality, a de-word, de nationaliteit, with the plural nationaliteiten."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is je nationaliteit?":
+        native: "What is your nationality?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "je": "you"
+          "nationaliteit": "nationality"
+      "Mijn nationaliteit is Nederlands.":
+        native: "My nationality is Dutch."
+        bases:
+          "Mijn": "my"
+          "nationaliteit": "nationality"
+          "is": "is"
+          "Nederlands": "Dutch"
+  "nl-1705":
+    native: "language"
+    notes:
+      "n1": "Taal is language, a de-word, de taal, with the plural talen. Nederlands is Dutch, both the language and the adjective."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is je taal?":
+        native: "What is your language?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "je": "you"
+          "taal": "language"
+      "Mijn taal is Nederlands.":
+        native: "My language is Dutch."
+        bases:
+          "Mijn": "my"
+          "taal": "language"
+          "is": "is"
+          "Nederlands": "Dutch"
+  "nl-1706":
+    native: "hobby"
+    notes:
+      "n1": "Hobby is hobby, a de-word, de hobby, and its plural is hobby's."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is je hobby?":
+        native: "What is your hobby?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "je": "you"
+          "hobby": "hobby"
+      "Eten is mijn hobby.":
+        native: "Eating is my hobby."
+        bases:
+          "Eten": "food"
+          "is": "is"
+          "mijn": "my"
+          "hobby": "hobby"
+  "nl-1707":
+    native: "old"
+    notes:
+      "n1": "Oud is old. Before a noun after de, het, mijn and so on it takes -e, as in het oude huis (the old house), but een oud huis has none; after a verb it stays oud, as in Ik ben oud. To ask someone's age, Hoe oud ben je? is the usual question."
+    examples:
+      "Ik ben oud.":
+        native: "I am old."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "oud": "old"
+      "Mijn oude huis is groot.":
+        native: "My old house is big."
+        bases:
+          "Mijn": "my"
+          "oude": "old"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+  "nl-1708":
+    native: "first name"
+    notes:
+      "n1": "Voornaam is first name, a de-word, de voornaam, with the plural voornamen."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is je voornaam?":
+        native: "What is your first name?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "je": "you"
+          "voornaam": "first name"
+      "Wat is de voornaam van je zus?":
+        native: "What is your sister's first name?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "de": "the"
+          "voornaam": "first name"
+          "van": "from"
+          "je": "you"
+          "zus": "sister"

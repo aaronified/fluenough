@@ -1,0 +1,1076 @@
+schema: 1
+id: "nl-en-adverbs"
+kind: "layer"
+core: "nl-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adverbs of time, place and degree"
+license: "CC-BY-SA-4.0"
+description: "Words for how often and when (always, sometimes, now, later, yesterday, today, tomorrow), where (everywhere, somewhere, nowhere), how much (very, too, enough, almost), and the small connecting words (also, still, then, so, actually, again). Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-1900":
+    native: "already"
+    notes:
+      "n1": "Al is already. In a question it asks whether something has happened yet, as in Heb je het al? (Do you have it yet?)."
+    examples:
+      "Ik ben al thuis.":
+        native: "I am already at home."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "al": "already"
+          "thuis": "at home"
+      "Heb je het al?":
+        native: "Do you have it yet?"
+        bases:
+          "Heb": "have"
+          "je": "you"
+          "het": "it"
+          "al": "already"
+  "nl-1901":
+    native: "still"
+    notes:
+      "n1": "Nog is still or yet; it also means more, as in nog water (more water). Nog niet means not yet, as in Ik ben nog niet thuis (I am not at home yet)."
+    examples:
+      "Ik eet nog.":
+        native: "I am still eating."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "nog": "still"
+      "Hij is nog hier.":
+        native: "He is still here."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "nog": "still"
+          "hier": "here"
+  "nl-1902":
+    native: "also"
+    notes:
+      "n1": "Ook is also or too. It stands after the verb or the subject, as in Ik ben ook student (I am a student too)."
+    examples:
+      "Ik ben ook student.":
+        native: "I am a student too."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "ook": "also"
+          "student": "student"
+      "Zij is ook hier.":
+        native: "She is here too."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "ook": "also"
+          "hier": "here"
+  "nl-1903":
+    native: "very"
+    notes:
+      "n1": "Heel is very, and it is used before an adjective, as in heel groot (very big)."
+    examples:
+      "Het huis is heel groot.":
+        native: "The house is very big."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "heel": "very"
+          "groot": "big"
+      "Het water is heel goed.":
+        native: "The water is very good."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "heel": "very"
+          "goed": "good"
+  "nl-1904":
+    native: "very"
+    notes:
+      "n1": "Erg is very, a more everyday word than zeer. It is used before an adjective, as in erg goed (very good)."
+    examples:
+      "Het is erg klein.":
+        native: "It is very small."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "erg": "very"
+          "klein": "small"
+      "Dat is erg goed.":
+        native: "That is very good."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "erg": "very"
+          "goed": "good"
+  "nl-1905":
+    native: "too"
+    notes:
+      "n1": "Te is too, before an adjective: te groot (too big). Te veel means too much."
+    examples:
+      "Het is te groot.":
+        native: "It is too big."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "te": "too"
+          "groot": "big"
+      "Ik eet te veel.":
+        native: "I eat too much."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "te": "too"
+          "veel": "much"
+  "nl-1906":
+    native: "much, many"
+    notes:
+      "n1": "Veel is much or many, and before a noun it has no ending: veel water (much water)."
+    examples:
+      "Ik heb veel water.":
+        native: "I have a lot of water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "veel": "much, many"
+          "water": "water"
+      "Ik eet veel.":
+        native: "I eat a lot."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "veel": "much, many"
+  "nl-1907":
+    native: "little"
+    notes:
+      "n1": "Weinig is little or few, the opposite of veel."
+    examples:
+      "Ik heb weinig water.":
+        native: "I have little water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "weinig": "little"
+          "water": "water"
+      "Ik eet weinig.":
+        native: "I eat little."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "weinig": "little"
+  "nl-1908":
+    native: "always"
+    notes:
+      "n1": "Altijd is always. In a simple sentence it comes after the verb, as in Ik eet altijd thuis (I always eat at home)."
+    examples:
+      "Ik eet altijd thuis.":
+        native: "I always eat at home."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "altijd": "always"
+          "thuis": "at home"
+      "Hij is altijd hier.":
+        native: "He is always here."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "altijd": "always"
+          "hier": "here"
+  "nl-1909":
+    native: "never"
+    notes:
+      "n1": "Nooit is never. Dutch uses it without niet, so Ik ben nooit thuis means I am never at home."
+    examples:
+      "Hij is nooit thuis.":
+        native: "He is never at home."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "nooit": "never"
+          "thuis": "at home"
+      "Ik ben nooit hier.":
+        native: "I am never here."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "nooit": "never"
+          "hier": "here"
+  "nl-1910":
+    native: "sometimes"
+    notes:
+      "n1": "Soms is sometimes. It can start a sentence, as in Soms eet ik thuis (Sometimes I eat at home)."
+    examples:
+      "Soms eet ik thuis.":
+        native: "Sometimes I eat at home."
+        bases:
+          "Soms": "sometimes"
+          "eet": "eat"
+          "ik": "I"
+          "thuis": "at home"
+      "Hij is soms hier.":
+        native: "He is here sometimes."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "soms": "sometimes"
+          "hier": "here"
+  "nl-1911":
+    native: "often"
+    notes:
+      "n1": "Vaak is often, a more frequent word than soms (sometimes)."
+    examples:
+      "Ik ben vaak thuis.":
+        native: "I am often at home."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "vaak": "often"
+          "thuis": "at home"
+      "Jij bent vaak hier.":
+        native: "You are often here."
+        bases:
+          "Jij": "you"
+          "bent": "are"
+          "vaak": "often"
+          "hier": "here"
+  "nl-1912":
+    native: "today"
+    notes:
+      "n1": "Vandaag is today."
+    examples:
+      "Het is vandaag goed.":
+        native: "It is good today."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "vandaag": "today"
+          "goed": "good"
+      "Ik ben vandaag thuis.":
+        native: "I am at home today."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "vandaag": "today"
+          "thuis": "at home"
+  "nl-1913":
+    native: "tomorrow"
+    notes:
+      "n1": "Morgen is tomorrow, as in Morgen ben ik hier (Tomorrow I am here)."
+      "n2": "Morgen is also a noun, the morning, as in goedemorgen (good morning)."
+    examples:
+      "Morgen ben ik hier.":
+        native: "Tomorrow I am here."
+        bases:
+          "Morgen": "tomorrow"
+          "ben": "am"
+          "ik": "I"
+          "hier": "here"
+      "Ik ben morgen thuis.":
+        native: "I am at home tomorrow."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "morgen": "tomorrow"
+          "thuis": "at home"
+  "nl-1914":
+    native: "yesterday"
+    notes:
+      "n1": "Gisteren is yesterday. It refers to the past, so the verb is in the past: Gisteren was ik thuis (Yesterday I was at home), with was, the past of zijn."
+    examples:
+      "Gisteren was ik thuis.":
+        native: "Yesterday I was at home."
+        bases:
+          "Gisteren": "yesterday"
+          "was": "wash"
+          "ik": "I"
+          "thuis": "at home"
+      "Hij was gisteren hier.":
+        native: "He was here yesterday."
+        bases:
+          "Hij": "he"
+          "was": "wash"
+          "gisteren": "yesterday"
+          "hier": "here"
+  "nl-1915":
+    native: "now"
+    notes:
+      "n1": "Nu is now. It can start a sentence or come after the verb."
+    examples:
+      "Ik ben nu thuis.":
+        native: "I am at home now."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "nu": "now"
+          "thuis": "at home"
+      "Nu eet ik.":
+        native: "Now I eat."
+        bases:
+          "Nu": "now"
+          "eet": "eat"
+          "ik": "I"
+  "nl-1916":
+    native: "later today"
+    notes:
+      "n1": "Straks is later today or in a little while. It is used for an arrangement that is soon."
+    examples:
+      "Ik ben straks hier.":
+        native: "I will be here later."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "straks": "later today"
+          "hier": "here"
+      "Tot straks.":
+        native: "See you later."
+        bases:
+          "Tot": "see"
+          "straks": "later today"
+  "nl-1917":
+    native: "everywhere"
+    notes:
+      "n1": "Overal is everywhere."
+    examples:
+      "Water is overal.":
+        native: "Water is everywhere."
+        bases:
+          "Water": "water"
+          "is": "is"
+          "overal": "everywhere"
+      "Ik zoek overal.":
+        native: "I search everywhere."
+        bases:
+          "Ik": "I"
+          "zoek": "search"
+          "overal": "everywhere"
+  "nl-1918":
+    native: "somewhere"
+    notes:
+      "n1": "Ergens is somewhere."
+    examples:
+      "Ik eet ergens.":
+        native: "I eat somewhere."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "ergens": "somewhere"
+      "Ergens is er water.":
+        native: "Somewhere there is water."
+        bases:
+          "Ergens": "somewhere"
+          "is": "is"
+          "er": "there"
+          "water": "water"
+  "nl-1919":
+    native: "nowhere"
+    notes:
+      "n1": "Nergens is nowhere. Like nooit, it takes no niet."
+    examples:
+      "Ik ben nergens.":
+        native: "I am nowhere."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "nergens": "nowhere"
+      "Ik zie nergens water.":
+        native: "I see water nowhere."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "nergens": "nowhere"
+          "water": "water"
+  "nl-1920":
+    native: "so"
+    notes:
+      "n1": "Zo means so, or like this. It is used before an adjective or on its own, as in Zo is het (That is how it is)."
+    examples:
+      "Het is zo goed.":
+        native: "It is so good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "zo": "so"
+          "goed": "good"
+      "Zo is het.":
+        native: "That is how it is."
+        bases:
+          "Zo": "so"
+          "is": "is"
+          "het": "it"
+  "nl-1921":
+    native: "very"
+    notes:
+      "n1": "Zeer is very, a more formal word than heel or erg."
+    examples:
+      "Dat is zeer groot.":
+        native: "That is very big."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "zeer": "very"
+          "groot": "big"
+      "Het water is zeer goed.":
+        native: "The water is very good."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "zeer": "very"
+          "goed": "good"
+  "nl-1922":
+    native: "really"
+    notes:
+      "n1": "Echt is really, or genuine. It is used before an adjective, as in echt goed (really good)."
+    examples:
+      "Het is echt goed.":
+        native: "It is really good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "echt": "really"
+          "goed": "good"
+      "Dat is echt groot.":
+        native: "That is really big."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "echt": "really"
+          "groot": "big"
+  "nl-1923":
+    native: "alone; only"
+    notes:
+      "n1": "Alleen is alone, or only. It comes before the word it limits."
+    examples:
+      "Ik ben alleen.":
+        native: "I am alone."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "alleen": "only"
+      "Alleen hij is hier.":
+        native: "Only he is here."
+        bases:
+          "Alleen": "only"
+          "hij": "he"
+          "is": "is"
+          "hier": "here"
+  "nl-1924":
+    native: "together"
+    notes:
+      "n1": "Samen is together. It is used with the verb, as in Wij zijn samen thuis (We are at home together)."
+    examples:
+      "Wij zijn samen thuis.":
+        native: "We are at home together."
+        bases:
+          "Wij": "we"
+          "zijn": "are"
+          "samen": "together"
+          "thuis": "at home"
+      "Jullie eten samen.":
+        native: "You eat together."
+        bases:
+          "Jullie": "you"
+          "eten": "eat"
+          "samen": "together"
+  "nl-1925":
+    native: "actually"
+    notes:
+      "n1": "Eigenlijk is actually, or really, when you say what you really mean."
+    examples:
+      "Ik ben eigenlijk student.":
+        native: "I am actually a student."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "eigenlijk": "actually"
+          "student": "student"
+      "Eigenlijk is het goed.":
+        native: "Actually it is good."
+        bases:
+          "Eigenlijk": "actually"
+          "is": "is"
+          "het": "it"
+          "goed": "good"
+  "nl-1926":
+    native: "exactly; correct"
+    notes:
+      "n1": "Juist means exactly or just; as an adjective it means correct, as in Dat is juist (That is correct)."
+    examples:
+      "Dat is juist.":
+        native: "That is correct."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "juist": "right"
+      "Juist hier is het goed.":
+        native: "Right here it is good."
+        bases:
+          "Juist": "right"
+          "hier": "here"
+          "is": "is"
+          "het": "it"
+          "goed": "good"
+  "nl-1927":
+    native: "just"
+    notes:
+      "n1": "Net is just, in the sense of just now: ik ben net thuis. Hij is er net, with er, there, says he has only just got there."
+    examples:
+      "Ik ben net thuis.":
+        native: "I have just got home."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "net": "just"
+          "thuis": "at home"
+      "Hij is er net.":
+        native: "He has only just got there."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "er": "there"
+          "net": "just"
+  "nl-1928":
+    native: "almost"
+    notes:
+      "n1": "Bijna is almost or nearly."
+    examples:
+      "Ik ben bijna thuis.":
+        native: "I am almost at home."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "bijna": "almost"
+          "thuis": "at home"
+      "Het is bijna goed.":
+        native: "It is almost good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "bijna": "almost"
+          "goed": "good"
+  "nl-1929":
+    native: "enough"
+    notes:
+      "n1": "Genoeg is enough. It can come after the word, as in Dat is genoeg (That is enough)."
+    examples:
+      "Dat is genoeg.":
+        native: "That is enough."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "genoeg": "enough"
+      "Ik heb genoeg water.":
+        native: "I have enough water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "genoeg": "enough"
+          "water": "water"
+  "nl-1930":
+    native: "about"
+    notes:
+      "n1": "Ongeveer is about or approximately, as in ongeveer tien euro (about ten euros)."
+    examples:
+      "Het kost ongeveer tien euro.":
+        native: "It costs about ten euros."
+        bases:
+          "Het": "it"
+          "kost": "costs"
+          "ongeveer": "about"
+          "tien": "ten"
+          "euro": "euro"
+      "Ik ben ongeveer twintig.":
+        native: "I am about twenty."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "ongeveer": "about"
+          "twintig": "twenty"
+  "nl-1931":
+    native: "anyway; after all"
+    notes:
+      "n1": "Toch is still, after all, or yet. It softens a statement, as in Het is toch goed (It is good, after all)."
+    examples:
+      "Het is toch goed.":
+        native: "It is good, after all."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "toch": "still"
+          "goed": "good"
+      "Ik ben toch hier.":
+        native: "I am here after all."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "toch": "still"
+          "hier": "here"
+  "nl-1932":
+    native: "then"
+    notes:
+      "n1": "Dan is then. It starts a sentence, and the verb follows it straight away."
+    examples:
+      "Dan eet ik.":
+        native: "Then I eat."
+        bases:
+          "Dan": "then"
+          "eet": "eat"
+          "ik": "I"
+      "Dan ben ik thuis.":
+        native: "Then I am at home."
+        bases:
+          "Dan": "then"
+          "ben": "am"
+          "ik": "I"
+          "thuis": "at home"
+  "nl-1933":
+    native: "first"
+    notes:
+      "n1": "Eerst is first, or at first, as in Eerst eet ik (First I eat)."
+    examples:
+      "Eerst eet ik.":
+        native: "First I eat."
+        bases:
+          "Eerst": "first"
+          "eet": "eat"
+          "ik": "I"
+      "Ik ben eerst thuis.":
+        native: "I am at home first."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "eerst": "first"
+          "thuis": "at home"
+  "nl-1934":
+    native: "later"
+    notes:
+      "n1": "Later is later, in the future or later in the day."
+    examples:
+      "Ik eet later.":
+        native: "I eat later."
+        bases:
+          "Ik": "I"
+          "eet": "eats"
+          "later": "later"
+      "Later is het goed.":
+        native: "Later it is good."
+        bases:
+          "Later": "later"
+          "is": "is"
+          "het": "it"
+          "goed": "good"
+  "nl-1935":
+    native: "earlier"
+    notes:
+      "n1": "Eerder is earlier or sooner, as in Ik ben eerder thuis (I am home earlier)."
+    examples:
+      "Ik ben eerder thuis.":
+        native: "I am home earlier."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "eerder": "earlier"
+          "thuis": "at home"
+      "Hij is eerder hier.":
+        native: "He is here earlier."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "eerder": "earlier"
+          "hier": "here"
+  "nl-1936":
+    native: "for a moment"
+    notes:
+      "n1": "Even is for a moment or just, as in Ik ben even thuis (I am at home for a moment). It also means equally, as in even groot (equally big)."
+    examples:
+      "Ik ben even thuis.":
+        native: "I am at home for a moment."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "even": "shortly"
+          "thuis": "at home"
+      "Ik ben even hier.":
+        native: "I am here for a moment."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "even": "shortly"
+          "hier": "here"
+  "nl-1937":
+    native: "again"
+    notes:
+      "n1": "Weer is again. It comes after the verb, as in Ik ben weer thuis (I am home again)."
+    examples:
+      "Ik ben weer thuis.":
+        native: "I am home again."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "weer": "again"
+          "thuis": "at home"
+      "Hij is weer hier.":
+        native: "He is here again."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "weer": "again"
+          "hier": "here"
+  "nl-1938":
+    native: "fast"
+    notes:
+      "n1": "Snel is fast, or quick. It is used as an adverb, as in Hij eet snel (He eats fast)."
+    examples:
+      "Hij eet snel.":
+        native: "He eats fast."
+        bases:
+          "Hij": "he"
+          "eet": "eat"
+          "snel": "fast"
+      "Dat is snel.":
+        native: "That is fast."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "snel": "fast"
+  "nl-1939":
+    native: "hard, loud"
+    notes:
+      "n1": "Hard is hard, and as an adverb it means loudly (Hij praat hard, He talks loudly) and in speech also quickly (Ik loop hard, I walk fast)."
+    examples:
+      "Ik loop hard.":
+        native: "I walk fast."
+        bases:
+          "Ik": "I"
+          "loop": "walk"
+          "hard": "fast"
+      "Hij praat hard.":
+        native: "He talks loudly."
+        bases:
+          "Hij": "he"
+          "praat": "speak"
+          "hard": "hard"
+  "nl-1940":
+    native: "early"
+    notes:
+      "n1": "Vroeg is early. It is used as an adjective and as an adverb."
+      "n2": "Vroeg is also the past of vragen (to ask), as in Hij vroeg niets (He asked nothing)."
+    examples:
+      "Ik eet vroeg.":
+        native: "I eat early."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "vroeg": "early"
+      "Het is vroeg.":
+        native: "It is early."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "vroeg": "early"
+  "nl-1941":
+    native: "late"
+    notes:
+      "n1": "Laat is late, the opposite of vroeg (early)."
+    examples:
+      "Ik eet laat.":
+        native: "I eat late."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "laat": "late"
+      "Het is laat.":
+        native: "It is late."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "laat": "late"
+  "nl-1942":
+    native: "mostly"
+    notes:
+      "n1": "Meestal is mostly or usually, from meest (most). It is not the same as vaak (often)."
+    examples:
+      "Ik ben meestal thuis.":
+        native: "I am mostly at home."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "meestal": "most of the time"
+          "thuis": "at home"
+      "Jullie zijn meestal hier.":
+        native: "You are mostly here."
+        bases:
+          "Jullie": "you"
+          "zijn": "are"
+          "meestal": "most of the time"
+          "hier": "here"
+  "nl-1943":
+    native: "especially"
+    notes:
+      "n1": "Vooral is especially, and in speech often mainly."
+    examples:
+      "Ik eet vooral thuis.":
+        native: "I eat mainly at home."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "vooral": "especially"
+          "thuis": "at home"
+      "Ik drink vooral water.":
+        native: "I mainly drink water."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "vooral": "especially"
+          "water": "water"
+  "nl-1944":
+    native: "simultaneously"
+    notes:
+      "n1": "Tegelijk is at the same time, or simultaneously."
+    examples:
+      "Wij eten tegelijk.":
+        native: "We eat at the same time."
+        bases:
+          "Wij": "we"
+          "eten": "eat"
+          "tegelijk": "simultaneously"
+      "Wij zijn tegelijk hier.":
+        native: "We are here at the same time."
+        bases:
+          "Wij": "we"
+          "zijn": "are"
+          "tegelijk": "simultaneously"
+          "hier": "here"
+  "nl-1945":
+    native: "tonight"
+    notes:
+      "n1": "Vanavond is tonight, this evening."
+    examples:
+      "Ik ben vanavond thuis.":
+        native: "I am at home tonight."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "vanavond": "tonight"
+          "thuis": "at home"
+      "Vanavond eet ik hier.":
+        native: "Tonight I eat here."
+        bases:
+          "Vanavond": "tonight"
+          "eet": "eat"
+          "ik": "I"
+          "hier": "here"
+  "nl-1946":
+    native: "this afternoon"
+    notes:
+      "n1": "Vanmiddag is this afternoon."
+    examples:
+      "Ik ben vanmiddag thuis.":
+        native: "I am at home this afternoon."
+        bases:
+          "Ik": "I"
+          "ben": "am"
+          "vanmiddag": "this afternoon"
+          "thuis": "at home"
+      "Vanmiddag eet ik hier.":
+        native: "This afternoon I eat here."
+        bases:
+          "Vanmiddag": "this afternoon"
+          "eet": "eat"
+          "ik": "I"
+          "hier": "here"
+  "nl-1947":
+    native: "in the past"
+    notes:
+      "n1": "Vroeger is formerly, in the past, as in Vroeger woonde ik hier (I used to live here)."
+    examples:
+      "Vroeger woonde ik hier.":
+        native: "I used to live here."
+        bases:
+          "Vroeger": "formerly"
+          "woonde": "lived"
+          "ik": "I"
+          "hier": "here"
+      "Vroeger was ik klein.":
+        native: "In the past I was small."
+        bases:
+          "Vroeger": "formerly"
+          "was": "wash"
+          "ik": "I"
+          "klein": "small"
+  "nl-1948":
+    native: "then"
+    notes:
+      "n1": "Toen is then, or when, about a time in the past, as in Toen woonde ik hier (Then I lived here). The verb is in the past tense."
+    examples:
+      "Toen woonde ik hier.":
+        native: "Then I lived here."
+        bases:
+          "Toen": "then"
+          "woonde": "lived"
+          "ik": "I"
+          "hier": "here"
+      "Toen at ik thuis.":
+        native: "Then I ate at home."
+        bases:
+          "Toen": "then"
+          "at": "ate"
+          "ik": "I"
+          "thuis": "at home"
+  "nl-1949":
+    native: "immediately"
+    notes:
+      "n1": "Meteen is at once, or right away."
+    examples:
+      "Ik kom meteen.":
+        native: "I am coming right away."
+        bases:
+          "Ik": "I"
+          "kom": "come"
+          "meteen": "immediately"
+      "Hij eet meteen.":
+        native: "He eats right away."
+        bases:
+          "Hij": "he"
+          "eet": "eats"
+          "meteen": "immediately"
+  "nl-1950":
+    native: "again and again"
+    notes:
+      "n1": "Steeds means again and again or all the time; with a verb it often means keep doing it: Ik eet steeds means I keep eating."
+    examples:
+      "Hij vraagt steeds.":
+        native: "He keeps asking."
+        bases:
+          "Hij": "he"
+          "vraagt": "asks"
+          "steeds": "always"
+      "Ik eet steeds.":
+        native: "I keep eating."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "steeds": "always"
+  "nl-1951":
+    native: "completely"
+    notes:
+      "n1": "Helemaal is completely, all the way, as in helemaal goed (completely good)."
+    examples:
+      "Het is helemaal goed.":
+        native: "It is completely good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "helemaal": "completely"
+          "goed": "good"
+      "Het is helemaal niet groot.":
+        native: "It is not big at all."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "helemaal": "completely"
+          "niet": "not"
+          "groot": "big"
+  "nl-1952":
+    native: "fairly"
+    notes:
+      "n1": "Vrij is fairly or quite. It is used before an adjective, as in vrij groot (fairly big)."
+    examples:
+      "Het is vrij goed.":
+        native: "It is fairly good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "vrij": "fairly"
+          "goed": "good"
+      "Hij is vrij groot.":
+        native: "He is fairly big."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "vrij": "fairly"
+          "groot": "big"
+  "nl-1953":
+    native: "further"
+    notes:
+      "n1": "Verder is further, or else. It is used in a sentence like Verder is het goed (Otherwise it is good)."
+    examples:
+      "Ik heb verder niets.":
+        native: "I have nothing else."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "verder": "further"
+          "niets": "nothing"
+      "Verder is het goed.":
+        native: "Otherwise it is good."
+        bases:
+          "Verder": "further"
+          "is": "is"
+          "het": "it"
+          "goed": "good"
+  "nl-1954":
+    native: "by the way"
+    notes:
+      "n1": "Trouwens is by the way, or besides. It adds a remark to what you have said."
+    examples:
+      "Trouwens, ik ben thuis.":
+        native: "By the way, I am at home."
+        bases:
+          "Trouwens": "besides"
+          "ik": "I"
+          "ben": "am"
+          "thuis": "at home"
+      "Het is trouwens goed.":
+        native: "By the way, it is good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "trouwens": "besides"
+          "goed": "good"
+  "nl-1955":
+    native: "then, next"
+    notes:
+      "n1": "Vervolgens is then, next, in a sequence of steps."
+    examples:
+      "Eerst eet ik, vervolgens ben ik thuis.":
+        native: "First I eat, then I am at home."
+        bases:
+          "Eerst": "first"
+          "eet": "eat"
+          "ik": "I"
+          "vervolgens": "subsequently"
+          "ben": "am"
+          "thuis": "at home"
+      "Vervolgens ben ik hier.":
+        native: "Then I am here."
+        bases:
+          "Vervolgens": "subsequently"
+          "ben": "am"
+          "ik": "I"
+          "hier": "here"
+  "nl-1956":
+    native: "so"
+    notes:
+      "n1": "Dus is so, therefore. It starts a clause that follows from what was said, and the word order stays as usual: Het is laat, dus ik ben thuis (It is late, so I am at home)."
+    examples:
+      "Het is laat, dus ik ben thuis.":
+        native: "It is late, so I am at home."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "laat": "let"
+          "dus": "so"
+          "ik": "I"
+          "ben": "am"
+          "thuis": "at home"
+      "Het is dus goed.":
+        native: "So it is good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "dus": "so"
+          "goed": "good"

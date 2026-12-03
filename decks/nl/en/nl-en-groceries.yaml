@@ -1,0 +1,409 @@
+schema: 1
+id: "nl-en-groceries"
+kind: "layer"
+core: "nl-groceries"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Shopping for groceries"
+license: "CC-BY-SA-4.0"
+description: "Words for the supermarket, the shopping cart and basket, the checkout, bags and packages, prices and discounts, paying by card, and money. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2800":
+    native: "supermarket"
+    notes:
+      "n1": "Supermarkt is supermarket, a de-word, de supermarkt, with the plural supermarkten."
+    forms: { "pl": "plural" }
+    examples:
+      "De supermarkt is groot.":
+        native: "The supermarket is big."
+        bases:
+          "De": "the"
+          "supermarkt": "supermarket"
+          "is": "is"
+          "groot": "big"
+      "Ik koop brood in de supermarkt.":
+        native: "I buy bread at the supermarket."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "brood": "bread"
+          "in": "at"
+          "de": "the"
+          "supermarkt": "supermarket"
+  "nl-2801":
+    native: "shopping cart"
+    notes:
+      "n1": "Winkelwagen is shopping cart, a de-word, de winkelwagen, with the plural winkelwagens."
+    forms: { "pl": "plural" }
+    examples:
+      "De winkelwagen is zwaar.":
+        native: "The shopping cart is heavy."
+        bases:
+          "De": "the"
+          "winkelwagen": "shopping cart"
+          "is": "is"
+          "zwaar": "heavy"
+      "Ik duw de winkelwagen.":
+        native: "I push the shopping cart."
+        bases:
+          "Ik": "I"
+          "duw": "push"
+          "de": "the"
+          "winkelwagen": "shopping cart"
+  "nl-2802":
+    native: "checkout"
+    notes:
+      "n1": "Kassa is checkout or cash desk, a de-word, de kassa, with the plural kassa's. You pay bij de kassa, at the checkout."
+    forms: { "pl": "plural" }
+    examples:
+      "De kassa is druk.":
+        native: "The checkout is busy."
+        bases:
+          "De": "the"
+          "kassa": "cash desk"
+          "is": "is"
+          "druk": "busy"
+      "Ik betaal bij de kassa.":
+        native: "I pay at the checkout."
+        bases:
+          "Ik": "I"
+          "betaal": "pay"
+          "bij": "at"
+          "de": "the"
+          "kassa": "cash desk"
+  "nl-2803":
+    native: "bag"
+    notes:
+      "n1": "Tas is bag, a de-word, de tas, with the plural tassen."
+    forms: { "pl": "plural" }
+    examples:
+      "De tas is zwaar.":
+        native: "The bag is heavy."
+        bases:
+          "De": "the"
+          "tas": "bag"
+          "is": "is"
+          "zwaar": "heavy"
+      "Ik heb een tas met brood.":
+        native: "I have a bag with bread."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "tas": "bag"
+          "met": "with"
+          "brood": "bread"
+  "nl-2804":
+    native: "bag"
+    notes:
+      "n1": "Zak is bag or sack, and also pocket. It is a de-word, de zak, with the plural zakken; een zak rijst is a bag of rice."
+    forms: { "pl": "plural" }
+    examples:
+      "De zak is leeg.":
+        native: "The sack is empty."
+        bases:
+          "De": "the"
+          "zak": "sack"
+          "is": "is"
+          "leeg": "empty"
+      "Ik koop een zak rijst.":
+        native: "I buy a bag of rice."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "een": "a"
+          "zak": "sack"
+          "rijst": "rice"
+  "nl-2805":
+    native: "package"
+    notes:
+      "n1": "Pak is package, a het-word, het pak, with the plural pakken. A pak melk is a carton of milk. Pak is also a suit."
+    forms: { "pl": "plural" }
+    examples:
+      "Het pak is klein.":
+        native: "The package is small."
+        bases:
+          "Het": "it"
+          "pak": "package"
+          "is": "is"
+          "klein": "small"
+      "Ik koop een pak melk.":
+        native: "I buy a carton of milk."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "een": "one"
+          "pak": "package"
+          "melk": "milk"
+  "nl-2806":
+    native: "can"
+    notes:
+      "n1": "Blik is can or tin, a het-word, het blik, with the plural blikken. De blik, with de, is a different word meaning a look or glance."
+    forms: { "pl": "plural" }
+    examples:
+      "Het blik is leeg.":
+        native: "The can is empty."
+        bases:
+          "Het": "it"
+          "blik": "can"
+          "is": "is"
+          "leeg": "empty"
+      "Ik koop een blik soep.":
+        native: "I buy a can of soup."
+        bases:
+          "Ik": "I"
+          "koop": "buy"
+          "een": "a"
+          "blik": "can"
+          "soep": "soup"
+  "nl-2807":
+    native: "errand, shopping"
+    notes:
+      "n1": "Boodschap is an errand or a message. The plural boodschappen means the shopping, and the usual phrase is boodschappen doen (to do the shopping)."
+    forms: { "pl": "plural" }
+    examples:
+      "De boodschappen zijn zwaar.":
+        native: "The shopping is heavy."
+        bases:
+          "De": "the"
+          "boodschappen": "shopping"
+          "zijn": "His"
+          "zwaar": "heavy"
+      "Ik doe boodschappen.":
+        native: "I do the shopping."
+        bases:
+          "Ik": "I"
+          "doe": "do"
+          "boodschappen": "shopping"
+  "nl-2808":
+    native: "price"
+    notes:
+      "n1": "Prijs is price, a de-word, de prijs, with the plural prijzen."
+    forms: { "pl": "plural" }
+    examples:
+      "De prijs is hoog.":
+        native: "The price is high."
+        bases:
+          "De": "the"
+          "prijs": "price"
+          "is": "is"
+          "hoog": "high"
+      "De prijs is goed.":
+        native: "The price is good."
+        bases:
+          "De": "the"
+          "prijs": "price"
+          "is": "is"
+          "goed": "good"
+  "nl-2809":
+    native: "discount"
+    notes:
+      "n1": "Korting is discount, a de-word, de korting, with the plural kortingen. Er is korting means there is a discount."
+    forms: { "pl": "plural" }
+    examples:
+      "De korting is groot.":
+        native: "The discount is big."
+        bases:
+          "De": "the"
+          "korting": "discount"
+          "is": "is"
+          "groot": "big"
+      "Er is korting op de melk.":
+        native: "There is a discount on the milk."
+        bases:
+          "Er": "there"
+          "is": "is"
+          "korting": "discount"
+          "op": "on"
+          "de": "the"
+          "melk": "milk"
+  "nl-2810":
+    native: "cent"
+    notes:
+      "n1": "Cent is cent, a de-word, de cent, with the plural centen. Een cent is a small coin of euro."
+    forms: { "pl": "plural" }
+    examples:
+      "Een cent is klein.":
+        native: "A cent is small."
+        bases:
+          "Een": "one"
+          "cent": "cent"
+          "is": "is"
+          "klein": "small"
+      "Ik heb geen cent.":
+        native: "I do not have a cent."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "geen": "no"
+          "cent": "cent"
+  "nl-2811":
+    native: "receipt"
+    notes:
+      "n1": "Bon is receipt, a de-word, de bon, with the plural bonnen. It is the paper that shows what you bought, and it also means a voucher."
+    forms: { "pl": "plural" }
+    examples:
+      "De bon is klein.":
+        native: "The receipt is small."
+        bases:
+          "De": "the"
+          "bon": "receipt"
+          "is": "is"
+          "klein": "small"
+      "Ik krijg een bon.":
+        native: "I get a receipt."
+        bases:
+          "Ik": "I"
+          "krijg": "get"
+          "een": "one"
+          "bon": "receipt"
+  "nl-2812":
+    native: "to pay by card"
+    notes:
+      "n1": "Pinnen is to pay by debit card. Its past is pinde and its participle gepind."
+      "n2": "The forms are ik pin, jij pint, hij pint; the past is pinde and the participle gepind."
+    examples:
+      "Ik pin met de pinpas.":
+        native: "I pay with my bank card."
+        bases:
+          "Ik": "I"
+          "pin": "pay"
+          "met": "with"
+          "de": "the"
+          "pinpas": "PIN card"
+      "Mijn zus pint de boodschappen.":
+        native: "My sister pays for the shopping by card."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "pint": "pays"
+          "de": "the"
+          "boodschappen": "shopping"
+  "nl-2813":
+    native: "bank card"
+    notes:
+      "n1": "Pinpas is bank card, the card you pay with at a PIN terminal, a de-word, de pinpas, with the plural pinpassen."
+    forms: { "pl": "plural" }
+    examples:
+      "De pinpas is klein.":
+        native: "The PIN card is small."
+        bases:
+          "De": "the"
+          "pinpas": "PIN card"
+          "is": "is"
+          "klein": "small"
+      "Ik betaal met de pinpas.":
+        native: "I pay with the PIN card."
+        bases:
+          "Ik": "I"
+          "betaal": "pay"
+          "met": "with"
+          "de": "the"
+          "pinpas": "PIN card"
+  "nl-2814":
+    native: "money"
+    notes:
+      "n1": "Geld is money, a het-word, het geld. It is a mass noun, used without a plural."
+    examples:
+      "Ik heb geen geld.":
+        native: "I have no money."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "geen": "no"
+          "geld": "money"
+      "Het geld is van mijn zoon.":
+        native: "The money is my son's."
+        bases:
+          "Het": "it"
+          "geld": "money"
+          "is": "is"
+          "van": "of"
+          "mijn": "my"
+          "zoon": "son"
+  "nl-2815":
+    native: "coin"
+    notes:
+      "n1": "Munt is coin, a de-word, de munt, with the plural munten."
+    forms: { "pl": "plural" }
+    examples:
+      "De munt is klein.":
+        native: "The coin is small."
+        bases:
+          "De": "the"
+          "munt": "coin"
+          "is": "is"
+          "klein": "small"
+      "Ik heb een munt.":
+        native: "I have a coin."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "munt": "coin"
+  "nl-2816":
+    native: "wallet"
+    notes:
+      "n1": "Portemonnee is wallet, a de-word, de portemonnee, with the plural portemonnees."
+    forms: { "pl": "plural" }
+    examples:
+      "De portemonnee is zwaar.":
+        native: "The wallet is heavy."
+        bases:
+          "De": "the"
+          "portemonnee": "wallet"
+          "is": "is"
+          "zwaar": "heavy"
+      "Mijn geld is in mijn portemonnee.":
+        native: "My money is in my wallet."
+        bases:
+          "Mijn": "my"
+          "geld": "money"
+          "is": "is"
+          "in": "in"
+          "portemonnee": "wallet"
+  "nl-2817":
+    native: "packaging"
+    notes:
+      "n1": "Verpakking is packaging, a de-word, de verpakking, with the plural verpakkingen."
+    forms: { "pl": "plural" }
+    examples:
+      "De verpakking is groot.":
+        native: "The packaging is big."
+        bases:
+          "De": "the"
+          "verpakking": "packaging"
+          "is": "is"
+          "groot": "big"
+      "Ik eet de verpakking niet.":
+        native: "I do not eat the packaging."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "de": "the"
+          "verpakking": "packaging"
+          "niet": "not"
+  "nl-2818":
+    native: "shopping basket"
+    notes:
+      "n1": "Winkelmand is shopping basket, a de-word, de winkelmand, with the plural winkelmanden."
+    forms: { "pl": "plural" }
+    examples:
+      "De winkelmand is zwaar.":
+        native: "The shopping basket is heavy."
+        bases:
+          "De": "the"
+          "winkelmand": "shopping basket"
+          "is": "is"
+          "zwaar": "heavy"
+      "Ik leg het brood in de winkelmand.":
+        native: "I put the bread in the shopping basket."
+        bases:
+          "Ik": "I"
+          "leg": "put"
+          "het": "it"
+          "brood": "bread"
+          "in": "in"
+          "de": "the"
+          "winkelmand": "shopping basket"

@@ -1,0 +1,29 @@
+schema: 1
+id: "nl-en-grammar-word-order"
+kind: "layer"
+core: "nl-grammar-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order: verb second, questions and omdat"
+license: "CC-BY-SA-4.0"
+description: "Ten verbs, each in a statement, with something else first, in a yes or no question, with a question word and after omdat, to show the verb in second place, first place and last place. Not yet checked by a Dutch speaker: please report any mistake."
+pattern:
+  name: "Verb position"
+  slot_name: "sentence"
+  slots:
+    "statement": "a statement, the subject first"
+    "other-first": "a statement, something else first (the verb is still second)"
+    "yes-no": "a yes or no question (the verb first)"
+    "question-word": "a question with a question word (the verb second)"
+    "subordinate": "a clause with omdat (the verb last)"
+  entries:
+    "wonen": "to live (somewhere)"
+    "werken": "to work"
+    "komen": "to come"
+    "eten": "to eat"
+    "kopen": "to buy"
+    "slapen": "to sleep"
+    "zien": "to see"
+    "wachten": "to wait"
+    "spelen": "to play"
+    "drinken": "to drink"
+  notes: "In a Dutch statement the verb is always the second element. The subject usually comes first (ik woon hier), but when something else comes first, such as hier, vandaag or thuis, the subject moves behind the verb: hier woon ik, not hier ik woon. A yes or no question starts with the verb: woon jij hier? A question with a question word starts with it, and the verb comes second: waar woon jij? After jij the verb loses its -t when the verb comes first: jij woont, but woon jij. In a clause that starts with omdat or dat the verb goes to the end: omdat ik hier woon, dat hij hier woont. The last column gives only that clause. Sources: en.wiktionary entries for the words, and Wiktionary's entry for omdat, a subordinating conjunction."
