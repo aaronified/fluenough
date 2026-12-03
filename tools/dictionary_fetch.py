@@ -23,6 +23,7 @@ Stdlib and PyYAML only.
 from __future__ import annotations
 
 import argparse
+import bz2
 import gzip
 import json
 import sys
@@ -173,11 +174,139 @@ def fetch_wiktionary(cfg: dict, out: Path, source: str | None) -> dict:
     return {"lines_read": seen, "lines_kept": kept, "lines_unreadable": bad}
 
 
+def stream_bz2_lines(url: str, retries: int = 4):
+    """The lines of a .bz2 file at [url] (or a local path), decompressed as it
+    arrives. Every stream of a multi-stream file is read (pbzip2 writes
+    several), and the file must end exactly at the end of a stream and, when
+    the server states its size, at that many bytes: a cut connection or a
+    truncated file raises OSError. Before the first line has been given out the
+    transfer starts over (up to [retries] times); after it, the error goes to
+    the caller, so a short file is never taken for the whole one."""
+    for attempt in range(retries + 1):
+        n = 0
+        try:
+            src = open(url, "rb") if "://" not in url else _open(url, 0)
+            with src as r:
+                total = None
+                if "://" in url:
+                    cl = r.headers.get("Content-Length")
+                    if cl and cl.isdigit() and not r.headers.get("Content-Encoding"):
+                        total = int(cl)
+                dec = bz2.BZ2Decompressor()
+                fed = 0          # bytes given to the current stream's decompressor
+                got = 0          # bytes read from the source
+                buf = b""
+                while True:
+                    chunk = r.read(1 << 20)
+                    if not chunk:
+                        break
+                    got += len(chunk)
+                    data = chunk
+                    while data:
+                        fed += len(data)
+                        buf += dec.decompress(data)
+                        if dec.eof:
+                            data = dec.unused_data
+                            dec = bz2.BZ2Decompressor()
+                            fed = 0
+                        else:
+                            data = b""
+                    parts = buf.split(b"\n")
+                    buf = parts.pop()
+                    for line in parts:
+                        n += 1
+                        yield line.decode("utf-8")
+                if fed:
+                    raise OSError("the .bz2 stream is cut off before its end")
+                if total is not None and got != total:
+                    raise OSError(f"the transfer ended at byte {got} of {total}")
+            if buf:
+                yield buf.decode("utf-8")
+            return
+        except (OSError, urllib.error.URLError, EOFError, ValueError) as e:
+            if n or attempt == retries:
+                raise OSError(str(e)) from e
+            dl.say(f"fetch: {e}; trying again ({attempt + 1}/{retries})")
+            time.sleep(2 * (attempt + 1))
+
+
+def tatoeba_urls(cfg: dict, local: str | None) -> dict:
+    tb = cfg["sources"]["tatoeba"]
+    base = local or tb["base_url"]
+    a, b = tb["lang"], tb["translation"]
+    return {"links": f"{base}/{a}/{a}-{b}_links.tsv.bz2",
+            "sentences": f"{base}/{a}/{a}_sentences_detailed.tsv.bz2",
+            "translations": f"{base}/{b}/{b}_sentences_detailed.tsv.bz2"}
+
+
+def fetch_tatoeba(cfg: dict, out: Path, local: str | None = None) -> dict:
+    """Tatoeba's sentences of the language that have a translation, as pairs.
+    Three streams, none stored: the links (sentence id to translation id), the
+    language's sentences (id, text, author), the translation language's
+    sentences (only the ids the links name). A sentence is kept when it is
+    short enough and has a translation; its translation is the oldest linked
+    one. Each pair keeps the sentence id and author of both sides (CC BY 2.0 FR
+    needs the credit)."""
+    ex = cfg["examples"]["tatoeba"]
+    urls = tatoeba_urls(cfg, local)
+    link: dict[int, int] = {}
+    for line in stream_bz2_lines(urls["links"]):
+        a, _, b = line.partition("\t")
+        if a.isdigit() and b.isdigit():
+            ia, ib = int(a), int(b)
+            if ia not in link or ib < link[ia]:
+                link[ia] = ib
+    sentences: dict[int, tuple[str, str]] = {}
+    read = 0
+    for line in stream_bz2_lines(urls["sentences"]):
+        f = line.split("\t")
+        if len(f) < 4 or not f[0].isdigit():
+            continue
+        read += 1
+        sid = int(f[0])
+        text = dl.nfc(f[2]).strip()
+        if sid in link and 0 < len(text) <= ex["max_chars"]:
+            sentences[sid] = (text, "" if f[3] == "\\N" else f[3])
+    want = {link[i] for i in sentences}
+    trans: dict[int, tuple[str, str]] = {}
+    for line in stream_bz2_lines(urls["translations"]):
+        f = line.split("\t")
+        if len(f) >= 4 and f[0].isdigit() and int(f[0]) in want:
+            trans[int(f[0])] = (dl.nfc(f[2]).strip(), "" if f[3] == "\\N" else f[3])
+    n = 0
+    with open(out, "wb") as raw, gzip.GzipFile(
+            filename="", mode="wb", fileobj=raw, compresslevel=6, mtime=0) as gz:
+        for sid in sorted(sentences):
+            tid = link[sid]
+            if tid not in trans or not trans[tid][0]:
+                continue
+            rec = {"id": sid, "t": sentences[sid][0], "tid": tid, "tr": trans[tid][0]}
+            if sentences[sid][1]:
+                rec["by"] = sentences[sid][1]
+            if trans[tid][1]:
+                rec["tby"] = trans[tid][1]
+            gz.write((dl.jdump(rec) + "\n").encode("utf-8"))
+            n += 1
+    return {"sentences_read": read, "linked": len(link), "short_enough": len(sentences),
+            "pairs_kept": n}
+
+
+def _source_info(url: str, local: str | None) -> dict:
+    if local or "://" not in url:
+        st = Path(url).stat()
+        return {"last_modified": None, "date": time.strftime("%Y-%m-%d", time.gmtime(st.st_mtime)),
+                "bytes": st.st_size}
+    return head(url)
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("lang", help="language code, like es")
     ap.add_argument("--work", required=True, help="working folder (never inside the repo)")
     ap.add_argument("--input", help="a local kaikki JSONL file to read instead of the URL")
+    ap.add_argument("--tatoeba-dir", help="a local copy of Tatoeba's per_language folder (tests)")
+    ap.add_argument("--source", choices=["all", "wiktionary", "tatoeba"], default="all",
+                    help="which source to fetch (default: every one the config names)")
     ap.add_argument("--config", help="a config file (default tools/dictionary_langs/<lang>.yaml)")
     args = ap.parse_args(argv)
     m = dl.Measure()
@@ -187,23 +316,35 @@ def main(argv: list[str]) -> int:
         print(e, file=sys.stderr)
         return 2
     work = dl.work_dir(args.work, cfg["language"])
-    wk = cfg["sources"]["wiktionary"]
-    if args.input:
-        st = Path(args.input).stat()
-        info = {"last_modified": None, "date": time.strftime("%Y-%m-%d", time.gmtime(st.st_mtime)),
-                "bytes": st.st_size}
-    else:
-        info = head(wk["url"])
-    counts = fetch_wiktionary(cfg, work / "wiktionary.jsonl.gz", args.input)
-    sources = {"wiktionary": {"url": wk["url"], "licence": wk["licence"],
-                              "licence_url": wk["licence_url"],
-                              "fetched": time.strftime("%Y-%m-%d", time.gmtime()),
-                              "local_input": bool(args.input), **info, **counts}}
-    (work / "sources.json").write_text(
-        json.dumps({"language": cfg["language"], "sources": sources, "measure": m.done()},
-                   indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"fetch {cfg['language']}: {counts['lines_read']} lines read, "
-          f"{counts['lines_kept']} kept, {m.done()}")
+    path = work / "sources.json"
+    prev = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    sources = dict(prev.get("sources", {}))
+    measure = dict(prev.get("measure_by_source", {}))
+    fetched = time.strftime("%Y-%m-%d", time.gmtime())
+    if args.source in ("all", "wiktionary"):
+        t = dl.Measure()
+        wk = cfg["sources"]["wiktionary"]
+        info = _source_info(args.input or wk["url"], bool(args.input))
+        counts = fetch_wiktionary(cfg, work / "wiktionary.jsonl.gz", args.input)
+        sources["wiktionary"] = {"url": wk["url"], "licence": wk["licence"],
+                                 "licence_url": wk["licence_url"], "fetched": fetched,
+                                 "local_input": bool(args.input), **info, **counts}
+        measure["wiktionary"] = t.done()
+        print(f"fetch {cfg['language']} wiktionary: {counts}, {measure['wiktionary']}")
+    if args.source in ("all", "tatoeba") and "tatoeba" in cfg["sources"]:
+        t = dl.Measure()
+        tb = cfg["sources"]["tatoeba"]
+        urls = tatoeba_urls(cfg, args.tatoeba_dir)
+        info = _source_info(urls["sentences"], bool(args.tatoeba_dir))
+        counts = fetch_tatoeba(cfg, work / "tatoeba.jsonl.gz", args.tatoeba_dir)
+        sources["tatoeba"] = {"url": tb["base_url"], "files": urls, "licence": tb["licence"],
+                              "licence_url": tb["licence_url"], "fetched": fetched,
+                              "local_input": bool(args.tatoeba_dir), **info, **counts}
+        measure["tatoeba"] = t.done()
+        print(f"fetch {cfg['language']} tatoeba: {counts}, {measure['tatoeba']}")
+    path.write_text(json.dumps({"language": cfg["language"], "sources": sources,
+                                "measure_by_source": measure, "measure": m.done()},
+                               indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     return 0
 
 

@@ -36,9 +36,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dictionary_lib as dl  # noqa: E402
 import dictionary_pack as dp  # noqa: E402
 
-ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ety", "rel"}
+ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ex", "ety", "rel"}
 SENSE_KEYS = {"g", "t", "ex", "syn"}
-EXAMPLE_KEYS = {"t", "tr", "s", "id", "by"}
+EXAMPLE_KEYS = {"t", "tr", "s", "id", "by", "tid", "tby"}
 REL_KEYS = {"rel", "der", "ant"}
 MAX_PRINT = 30
 
@@ -58,6 +58,45 @@ def _strs(v: object) -> bool:
     return isinstance(v, list) and all(isinstance(x, str) and x for x in v)
 
 
+_BLOCKERS: dict[int, dl.Blocker] = {}
+
+
+def blocker_for(cfg: dict) -> dl.Blocker:
+    """The config's Blocker, built once per config object."""
+    if id(cfg) not in _BLOCKERS:
+        _BLOCKERS.clear()
+        _BLOCKERS[id(cfg)] = dl.Blocker(cfg)
+    return _BLOCKERS[id(cfg)]
+
+
+def check_examples(exs: object, where: str, sources: set[str], err: Errors,
+                   blocker: dl.Blocker | None = None) -> None:
+    """A list of examples (a sense's, or the entry's own): text and
+    translation, a source in the table, and for Tatoeba the credit its licence
+    needs (the sentence id and its translation's id)."""
+    if exs is None:
+        return
+    if not isinstance(exs, list) or not exs:
+        err.add(f"{where}: ex must be a non-empty list")
+        return
+    for j, ex in enumerate(exs):
+        w = f"{where} example {j}"
+        if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
+                or not isinstance(ex.get("t"), str) or not ex["t"]
+                or not isinstance(ex.get("tr"), str) or not ex["tr"]):
+            err.add(f"{w}: needs t and tr text and nothing unknown")
+        elif ex.get("s") not in sources:
+            err.add(f"{w}: source {ex.get('s')!r} is not in the source table")
+        elif ex["s"] == "t" and not (isinstance(ex.get("id"), int) and isinstance(ex.get("tid"), int)):
+            err.add(f"{w}: a Tatoeba example needs the ids of the sentence and its translation")
+        elif any(k in ex and not (isinstance(ex[k], str) and ex[k]) for k in ("by", "tby")):
+            err.add(f"{w}: by and tby must be the contributor's name")
+        elif blocker is not None:
+            why = blocker.reason(ex["t"], "t") or blocker.reason(ex["tr"], "tr")
+            if why:
+                err.add(f"{w}: holds {why}, which no example may (examples.block_words and the link and digit rules)")
+
+
 def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[str],
                 where: str = "") -> None:
     """Schema of one entry. [packed] says the forms rows hold a tag-set number
@@ -67,7 +106,7 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         return
     h = e.get("h")
     where = where or f"entry {h!r}"
-    extra = set(e) - ENTRY_KEYS - (set() if packed else {"id"})
+    extra = set(e) - ENTRY_KEYS - (set() if packed else {"id", "sx"})
     if extra:
         err.add(f"{where}: unknown fields {sorted(extra)}")
     if not isinstance(h, str) or not h or h != dl.nfc(h) or h != h.strip():
@@ -106,13 +145,10 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        for j, ex in enumerate(s.get("ex") or []):
-            if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
-                    or not isinstance(ex.get("t"), str) or not ex["t"]
-                    or not isinstance(ex.get("tr"), str) or not ex["tr"]):
-                err.add(f"{sw} example {j}: needs t and tr text and nothing unknown")
-            elif ex.get("s") not in sources:
-                err.add(f"{sw} example {j}: source {ex.get('s')!r} is not in the source table")
+        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg))
+    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg))
+    if e.get("sx") and e.get("ex"):
+        err.add(f"{where}: a sensitive entry carries Tatoeba examples")
     for j, row in enumerate(e.get("fm") or []):
         ok = (isinstance(row, list) and len(row) == 2 and isinstance(row[0], str) and row[0]
               and (isinstance(row[1], int) if packed else _strs(row[1])))
@@ -130,7 +166,7 @@ def validate_entries(cfg: dict, entries) -> tuple[Errors, dict]:
     err = Errors()
     seen: set[str] = set()
     n = with_gloss = 0
-    sources = {"w"}
+    sources = {"w"} | ({"t"} if "tatoeba" in cfg["sources"] else set())
     for e in entries:
         n += 1
         check_entry(e, cfg, err, packed=False, sources=sources)
@@ -223,7 +259,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
             prev = key
             hk = [dl.fold(e["h"], fcfg)] + [dl.fold(x, fcfg) for x in e.get("hf", [])]
             if "rd" in e:
-                hk.append(dl.fold(e["rd"], fcfg))
+                hk.extend(dl.reading_keys(e["rd"], fcfg))
             for k in dict.fromkeys(hk):
                 expected.add((k, n, "h"))
             for form, t in e.get("fm", []):
