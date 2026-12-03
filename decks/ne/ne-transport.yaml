@@ -1,0 +1,175 @@
+schema: 1
+id: "ne-transport"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-2800"
+    target: "बस"
+    reading: "bas"
+    ipa: "bʌs"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बस हो।"
+        reading: "yo bas ho."
+        ipa: "jo bʌs ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बस", base: "बस", reading: "bas" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म बसमा छु।"
+        reading: "ma basmā chu."
+        ipa: "mʌ bʌsmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बसमा", base: "बस", reading: "bas" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-2801"
+    target: "कार"
+    reading: "kār"
+    ipa: "kaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो कार हो।"
+        reading: "yo kār ho."
+        ipa: "jo kaːr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कार", base: "कार", reading: "kār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म कारमा छु।"
+        reading: "ma kārmā chu."
+        ipa: "mʌ kaːrmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "कारमा", base: "कार", reading: "kār" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-2802"
+    target: "ट्याक्सी"
+    reading: "ṭyāksī"
+    ipa: "ʈjaːksi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो ट्याक्सी हो।"
+        reading: "yo ṭyāksī ho."
+        ipa: "jo ʈjaːksi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "ट्याक्सी", base: "ट्याक्सी", reading: "ṭyāksī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म ट्याक्सीमा छु।"
+        reading: "ma ṭyāksīmā chu."
+        ipa: "mʌ ʈjaːksimaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "ट्याक्सीमा", base: "ट्याक्सी", reading: "ṭyāksī" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-2803"
+    target: "साइकल"
+    reading: "sāikal"
+    ipa: "saːikʌl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो साइकल हो।"
+        reading: "yo sāikal ho."
+        ipa: "jo saːikʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "साइकल", base: "साइकल", reading: "sāikal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2804"
+    target: "मोटरसाइकल"
+    reading: "moṭarsāikal"
+    ipa: "moʈʌrsaːikʌl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मोटरसाइकल हो।"
+        reading: "yo moṭarsāikal ho."
+        ipa: "jo moʈʌrsaːikʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मोटरसाइकल", base: "मोटरसाइकल", reading: "moṭarsāikal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2805"
+    target: "जहाज"
+    reading: "jahāj"
+    ipa: "d͡zʌɦaːd͡z"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो जहाज हो।"
+        reading: "yo jahāj ho."
+        ipa: "jo d͡zʌɦaːd͡z ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "जहाज", base: "जहाज", reading: "jahāj" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2806"
+    target: "हवाईजहाज"
+    reading: "havāījahāj"
+    ipa: "ɦʌwaːid͡zʌɦaːd͡z"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो हवाईजहाज हो।"
+        reading: "yo havāījahāj ho."
+        ipa: "jo ɦʌwaːid͡zʌɦaːd͡z ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "हवाईजहाज", base: "हवाईजहाज", reading: "havāījahāj" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2807"
+    target: "डुङ्गा"
+    reading: "ḍuṅgā"
+    ipa: "ɖuŋɡaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो डुङ्गा हो।"
+        reading: "yo ḍuṅgā ho."
+        ipa: "jo ɖuŋɡaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "डुङ्गा", base: "डुङ्गा", reading: "ḍuṅgā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2808"
+    target: "यातायात"
+    reading: "yātāyāt"
+    ipa: "jaːt̪aːjaːt̪"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो यातायात हो।"
+        reading: "yo yātāyāt ho."
+        ipa: "jo jaːt̪aːjaːt̪ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "यातायात", base: "यातायात", reading: "yātāyāt" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }

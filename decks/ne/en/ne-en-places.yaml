@@ -1,0 +1,588 @@
+schema: 1
+id: "ne-en-places"
+kind: "layer"
+core: "ne-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places and nature"
+license: "CC-BY-SA-4.0"
+description: "Nepali words for places and the natural world: school, hospital, town, river and mountain, and the sky, the sun and the weather. Not yet checked by a Nepali speaker: please report any mistake."
+
+cards:
+  "ne-3000":
+    native: "school"
+    notes:
+      "n1": "A school. Place words take -मा (mā) for 'at': स्कुलमा (skulmā) छु (chu), I am at school."
+    examples:
+      "यो स्कुल हो।":
+        native: "This is a school."
+        bases:
+          "यो": "this"
+          "स्कुल": "school"
+          "हो": "is"
+      "म स्कुलमा छु।":
+        native: "I am at the school."
+        bases:
+          "म": "I"
+          "स्कुलमा": "at the school"
+          "छु": "am"
+  "ne-3001":
+    native: "hospital"
+    notes:
+      "n1": "A hospital, where ill people are treated."
+    examples:
+      "यो अस्पताल हो।":
+        native: "This is a hospital."
+        bases:
+          "यो": "this"
+          "अस्पताल": "hospital"
+          "हो": "is"
+      "म अस्पतालमा छु।":
+        native: "I am at the hospital."
+        bases:
+          "म": "I"
+          "अस्पतालमा": "at the hospital"
+          "छु": "am"
+  "ne-3002":
+    native: "hotel"
+    notes:
+      "n1": "A hotel, a word borrowed from English."
+    examples:
+      "यो होटल हो।":
+        native: "This is a hotel."
+        bases:
+          "यो": "this"
+          "होटल": "hotel"
+          "हो": "is"
+      "म होटलमा छु।":
+        native: "I am at the hotel."
+        bases:
+          "म": "I"
+          "होटलमा": "at the hotel"
+          "छु": "am"
+  "ne-3003":
+    native: "city; town"
+    notes:
+      "n1": "A city or town."
+    examples:
+      "यो नगर हो।":
+        native: "This is a city; town."
+        bases:
+          "यो": "this"
+          "नगर": "city; town"
+          "हो": "is"
+  "ne-3004":
+    native: "capital city"
+    notes:
+      "n1": "The capital city of a country."
+    examples:
+      "यो राजधानी हो।":
+        native: "This is a capital city."
+        bases:
+          "यो": "this"
+          "राजधानी": "capital city"
+          "हो": "is"
+  "ne-3005":
+    native: "district"
+    notes:
+      "n1": "A district, a region within a province."
+    examples:
+      "यो जिल्ला हो।":
+        native: "This is a district."
+        bases:
+          "यो": "this"
+          "जिल्ला": "district"
+          "हो": "is"
+  "ne-3006":
+    native: "library"
+    notes:
+      "n1": "A library, a place with books to read."
+    examples:
+      "यो पुस्तकालय हो।":
+        native: "This is a library."
+        bases:
+          "यो": "this"
+          "पुस्तकालय": "library"
+          "हो": "is"
+      "म पुस्तकालयमा छु।":
+        native: "I am at the library."
+        bases:
+          "म": "I"
+          "पुस्तकालयमा": "at the library"
+          "छु": "am"
+  "ne-3007":
+    native: "embassy"
+    notes:
+      "n1": "An embassy, the office of a foreign country."
+    examples:
+      "यो दूतावास हो।":
+        native: "This is a embassy."
+        bases:
+          "यो": "this"
+          "दूतावास": "embassy"
+          "हो": "is"
+  "ne-3008":
+    native: "palace"
+    notes:
+      "n1": "A palace, or a royal court."
+    examples:
+      "यो दरबार हो।":
+        native: "This is a palace."
+        bases:
+          "यो": "this"
+          "दरबार": "palace"
+          "हो": "is"
+  "ne-3009":
+    native: "cave"
+    notes:
+      "n1": "A cave."
+    examples:
+      "यो गुफा हो।":
+        native: "This is a cave."
+        bases:
+          "यो": "this"
+          "गुफा": "cave"
+          "हो": "is"
+      "म गुफामा छु।":
+        native: "I am at the cave."
+        bases:
+          "म": "I"
+          "गुफामा": "at the cave"
+          "छु": "am"
+  "ne-3010":
+    native: "mountain; hill"
+    notes:
+      "n1": "A mountain or a hill."
+    examples:
+      "यो पहाड हो।":
+        native: "This is a mountain; hill."
+        bases:
+          "यो": "this"
+          "पहाड": "mountain; hill"
+          "हो": "is"
+      "म पहाडमा छु।":
+        native: "I am at the mountain; hill."
+        bases:
+          "म": "I"
+          "पहाडमा": "at the mountain; hill"
+          "छु": "am"
+  "ne-3011":
+    native: "snow mountains; the Himalaya"
+    notes:
+      "n1": "The snow mountains, the Himalaya."
+    examples:
+      "यो हिमाल हो।":
+        native: "This is a snow mountains; the Himalaya."
+        bases:
+          "यो": "this"
+          "हिमाल": "snow mountains; the Himalaya"
+          "हो": "is"
+  "ne-3012":
+    native: "river"
+    notes:
+      "n1": "A large river."
+    examples:
+      "यो नदी हो।":
+        native: "This is a river."
+        bases:
+          "यो": "this"
+          "नदी": "river"
+          "हो": "is"
+      "म नदीमा छु।":
+        native: "I am at the river."
+        bases:
+          "म": "I"
+          "नदीमा": "at the river"
+          "छु": "am"
+  "ne-3013":
+    native: "stream"
+    notes:
+      "n1": "A small river, or a stream."
+    examples:
+      "यो खोला हो।":
+        native: "This is a stream."
+        bases:
+          "यो": "this"
+          "खोला": "stream"
+          "हो": "is"
+  "ne-3014":
+    native: "sea"
+    notes:
+      "n1": "The sea, or the ocean."
+    examples:
+      "यो समुद्र हो।":
+        native: "This is a sea."
+        bases:
+          "यो": "this"
+          "समुद्र": "sea"
+          "हो": "is"
+      "म समुद्रमा छु।":
+        native: "I am at the sea."
+        bases:
+          "म": "I"
+          "समुद्रमा": "at the sea"
+          "छु": "am"
+  "ne-3015":
+    native: "pond; lake"
+    notes:
+      "n1": "A pond, or a small lake."
+    examples:
+      "यो पोखरि हो।":
+        native: "This is a pond; lake."
+        bases:
+          "यो": "this"
+          "पोखरि": "pond; lake"
+          "हो": "is"
+  "ne-3016":
+    native: "waterfall"
+    notes:
+      "n1": "A waterfall."
+    examples:
+      "यो झरना हो।":
+        native: "This is a waterfall."
+        bases:
+          "यो": "this"
+          "झरना": "waterfall"
+          "हो": "is"
+  "ne-3017":
+    native: "forest"
+    notes:
+      "n1": "A forest, a large wooded area."
+    examples:
+      "यो वन हो।":
+        native: "This is a forest."
+        bases:
+          "यो": "this"
+          "वन": "forest"
+          "हो": "is"
+      "म वनमा छु।":
+        native: "I am at the forest."
+        bases:
+          "म": "I"
+          "वनमा": "at the forest"
+          "छु": "am"
+  "ne-3018":
+    native: "desert"
+    notes:
+      "n1": "A desert, a dry land with little rain."
+    examples:
+      "यो मरुभूमि हो।":
+        native: "This is a desert."
+        bases:
+          "यो": "this"
+          "मरुभूमि": "desert"
+          "हो": "is"
+  "ne-3019":
+    native: "garden"
+    notes:
+      "n1": "A garden, a place where plants and flowers grow."
+    examples:
+      "यो बगैंचा हो।":
+        native: "This is a garden."
+        bases:
+          "यो": "this"
+          "बगैंचा": "garden"
+          "हो": "is"
+      "म बगैंचामा छु।":
+        native: "I am at the garden."
+        bases:
+          "म": "I"
+          "बगैंचामा": "at the garden"
+          "छु": "am"
+  "ne-3020":
+    native: "field; ground"
+    notes:
+      "n1": "A field, or a flat open ground."
+    examples:
+      "यो मैदान हो।":
+        native: "This is a field; ground."
+        bases:
+          "यो": "this"
+          "मैदान": "field; ground"
+          "हो": "is"
+      "म मैदानमा छु।":
+        native: "I am at the field; ground."
+        bases:
+          "म": "I"
+          "मैदानमा": "at the field; ground"
+          "छु": "am"
+  "ne-3021":
+    native: "settlement; village"
+    notes:
+      "n1": "A settlement, a place where people live together."
+    examples:
+      "यो बस्ती हो।":
+        native: "This is a settlement; village."
+        bases:
+          "यो": "this"
+          "बस्ती": "settlement; village"
+          "हो": "is"
+  "ne-3022":
+    native: "cattle shed"
+    notes:
+      "n1": "A shed where cattle are kept."
+    examples:
+      "यो गोठ हो।":
+        native: "This is a cattle shed."
+        bases:
+          "यो": "this"
+          "गोठ": "cattle shed"
+          "हो": "is"
+  "ne-3023":
+    native: "well"
+    notes:
+      "n1": "A well, a hole dug to get water."
+    examples:
+      "यो इनार हो।":
+        native: "This is a well."
+        bases:
+          "यो": "this"
+          "इनार": "well"
+          "हो": "is"
+  "ne-3024":
+    native: "grave; cemetery"
+    notes:
+      "n1": "A grave, or a cemetery."
+    examples:
+      "यो चिहान हो।":
+        native: "This is a grave; cemetery."
+        bases:
+          "यो": "this"
+          "चिहान": "grave; cemetery"
+          "हो": "is"
+  "ne-3025":
+    native: "cliff"
+    notes:
+      "n1": "A cliff, a steep rock face."
+    examples:
+      "यो भीर हो।":
+        native: "This is a cliff."
+        bases:
+          "यो": "this"
+          "भीर": "cliff"
+          "हो": "is"
+  "ne-3026":
+    native: "earth; land"
+    notes:
+      "n1": "The earth, or the land we stand on."
+    examples:
+      "यो धर्ती हो।":
+        native: "This is a earth; land."
+        bases:
+          "यो": "this"
+          "धर्ती": "earth; land"
+          "हो": "is"
+  "ne-3027":
+    native: "the Earth"
+    notes:
+      "n1": "The Earth, the planet we live on."
+    examples:
+      "यो पृथ्वी हो।":
+        native: "This is a the Earth."
+        bases:
+          "यो": "this"
+          "पृथ्वी": "the Earth"
+          "हो": "is"
+  "ne-3028":
+    native: "room"
+    notes:
+      "n1": "A room in a house."
+    examples:
+      "यो कोठा हो।":
+        native: "This is a room."
+        bases:
+          "यो": "this"
+          "कोठा": "room"
+          "हो": "is"
+  "ne-3029":
+    native: "land; ground"
+    notes:
+      "n1": "Land, or the ground."
+    examples:
+      "यो जमिन हो।":
+        native: "This is a land; ground."
+        bases:
+          "यो": "this"
+          "जमिन": "land; ground"
+          "हो": "is"
+  "ne-3030":
+    native: "land; plot"
+    notes:
+      "n1": "A plot of land."
+    examples:
+      "यो जग्गा हो।":
+        native: "This is a land; plot."
+        bases:
+          "यो": "this"
+          "जग्गा": "land; plot"
+          "हो": "is"
+  "ne-3031":
+    native: "pit; valley"
+    notes:
+      "n1": "A pit, or a valley between hills."
+    examples:
+      "यो खाल्डो हो।":
+        native: "This is a pit; valley."
+        bases:
+          "यो": "this"
+          "खाल्डो": "pit; valley"
+          "हो": "is"
+  "ne-3032":
+    native: "ward"
+    notes:
+      "n1": "A ward, a small part of a city or village for local government."
+    examples:
+      "यो वडा हो।":
+        native: "This is a ward."
+        bases:
+          "यो": "this"
+          "वडा": "ward"
+          "हो": "is"
+  "ne-3033":
+    native: "country"
+    notes:
+      "n1": "A country, a nation."
+    examples:
+      "यो मुलुक हो।":
+        native: "This is a country."
+        bases:
+          "यो": "this"
+          "मुलुक": "country"
+          "हो": "is"
+  "ne-3034":
+    native: "area; region"
+    notes:
+      "n1": "An area or a region."
+    examples:
+      "यो क्षेत्र हो।":
+        native: "This is a area; region."
+        bases:
+          "यो": "this"
+          "क्षेत्र": "area; region"
+          "हो": "is"
+  "ne-3035":
+    native: "chautari; resting platform"
+    notes:
+      "n1": "A chautari, a raised stone or wooden platform under trees, where people rest."
+    examples:
+      "यो चौतारी हो।":
+        native: "This is a chautari; resting platform."
+        bases:
+          "यो": "this"
+          "चौतारी": "chautari; resting platform"
+          "हो": "is"
+  "ne-3036":
+    native: "irrigation canal"
+    notes:
+      "n1": "An irrigation canal that carries water to fields."
+    examples:
+      "यो कुलो हो।":
+        native: "This is a irrigation canal."
+        bases:
+          "यो": "this"
+          "कुलो": "irrigation canal"
+          "हो": "is"
+  "ne-3037":
+    native: "sky"
+    notes:
+      "n1": "The sky."
+    examples:
+      "यो आकाश हो।":
+        native: "This is a sky."
+        bases:
+          "यो": "this"
+          "आकाश": "sky"
+          "हो": "is"
+      "म आकाशमा छु।":
+        native: "I am at the sky."
+        bases:
+          "म": "I"
+          "आकाशमा": "at the sky"
+          "छु": "am"
+  "ne-3038":
+    native: "sun"
+    notes:
+      "n1": "The sun."
+    examples:
+      "यो सूर्य हो।":
+        native: "This is a sun."
+        bases:
+          "यो": "this"
+          "सूर्य": "sun"
+          "हो": "is"
+  "ne-3039":
+    native: "moon"
+    notes:
+      "n1": "The moon."
+    examples:
+      "यो चन्द्रमा हो।":
+        native: "This is a moon."
+        bases:
+          "यो": "this"
+          "चन्द्रमा": "moon"
+          "हो": "is"
+  "ne-3040":
+    native: "star"
+    notes:
+      "n1": "A star."
+    examples:
+      "यो तारा हो।":
+        native: "This is a star."
+        bases:
+          "यो": "this"
+          "तारा": "star"
+          "हो": "is"
+  "ne-3041":
+    native: "cloud"
+    notes:
+      "n1": "A cloud."
+    examples:
+      "यो बादल हो।":
+        native: "This is a cloud."
+        bases:
+          "यो": "this"
+          "बादल": "cloud"
+          "हो": "is"
+  "ne-3042":
+    native: "air; wind"
+    notes:
+      "n1": "Air, or the wind."
+    examples:
+      "यो हावा हो।":
+        native: "This is a air; wind."
+        bases:
+          "यो": "this"
+          "हावा": "air; wind"
+          "हो": "is"
+  "ne-3043":
+    native: "sunshine"
+    notes:
+      "n1": "Sunshine, or the heat of the sun."
+    examples:
+      "यो घाम हो।":
+        native: "This is a sunshine."
+        bases:
+          "यो": "this"
+          "घाम": "sunshine"
+          "हो": "is"
+  "ne-3044":
+    native: "ice"
+    notes:
+      "n1": "Ice."
+    examples:
+      "यो बरफ हो।":
+        native: "This is a ice."
+        bases:
+          "यो": "this"
+          "बरफ": "ice"
+          "हो": "is"
+  "ne-3045":
+    native: "snow"
+    notes:
+      "n1": "Snow."
+    examples:
+      "यो हिउँ हो।":
+        native: "This is a snow."
+        bases:
+          "यो": "this"
+          "हिउँ": "snow"
+          "हो": "is"

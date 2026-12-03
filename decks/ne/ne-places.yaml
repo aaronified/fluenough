@@ -1,0 +1,830 @@
+schema: 1
+id: "ne-places"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-3000"
+    target: "स्कुल"
+    reading: "skul"
+    ipa: "skul"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो स्कुल हो।"
+        reading: "yo skul ho."
+        ipa: "jo skul ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "स्कुल", base: "स्कुल", reading: "skul" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म स्कुलमा छु।"
+        reading: "ma skulmā chu."
+        ipa: "mʌ skulmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "स्कुलमा", base: "स्कुल", reading: "skul" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3001"
+    target: "अस्पताल"
+    reading: "aspatāl"
+    ipa: "ʌspʌt̪aːl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो अस्पताल हो।"
+        reading: "yo aspatāl ho."
+        ipa: "jo ʌspʌt̪aːl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अस्पताल", base: "अस्पताल", reading: "aspatāl" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म अस्पतालमा छु।"
+        reading: "ma aspatālmā chu."
+        ipa: "mʌ ʌspʌt̪aːlmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "अस्पतालमा", base: "अस्पताल", reading: "aspatāl" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3002"
+    target: "होटल"
+    reading: "hoṭal"
+    ipa: "ɦoʈʌl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो होटल हो।"
+        reading: "yo hoṭal ho."
+        ipa: "jo ɦoʈʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "होटल", base: "होटल", reading: "hoṭal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म होटलमा छु।"
+        reading: "ma hoṭalmā chu."
+        ipa: "mʌ ɦoʈʌlmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "होटलमा", base: "होटल", reading: "hoṭal" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3003"
+    target: "नगर"
+    reading: "nagar"
+    ipa: "nʌɡʌr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो नगर हो।"
+        reading: "yo nagar ho."
+        ipa: "jo nʌɡʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "नगर", base: "नगर", reading: "nagar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3004"
+    target: "राजधानी"
+    reading: "rājadhānī"
+    ipa: "raːd͡zʌd̪ʱaːni"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो राजधानी हो।"
+        reading: "yo rājadhānī ho."
+        ipa: "jo raːd͡zʌd̪ʱaːni ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "राजधानी", base: "राजधानी", reading: "rājadhānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3005"
+    target: "जिल्ला"
+    reading: "jillā"
+    ipa: "d͡zillaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो जिल्ला हो।"
+        reading: "yo jillā ho."
+        ipa: "jo d͡zillaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "जिल्ला", base: "जिल्ला", reading: "jillā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3006"
+    target: "पुस्तकालय"
+    reading: "pustakālaya"
+    ipa: "pust̪ʌkaːlʌjʌ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पुस्तकालय हो।"
+        reading: "yo pustakālaya ho."
+        ipa: "jo pust̪ʌkaːlʌjʌ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पुस्तकालय", base: "पुस्तकालय", reading: "pustakālaya" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म पुस्तकालयमा छु।"
+        reading: "ma pustakālayamā chu."
+        ipa: "mʌ pust̪ʌkaːlʌjʌmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पुस्तकालयमा", base: "पुस्तकालय", reading: "pustakālaya" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3007"
+    target: "दूतावास"
+    reading: "dūtāvās"
+    ipa: "d̪ut̪aːwaːs"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो दूतावास हो।"
+        reading: "yo dūtāvās ho."
+        ipa: "jo d̪ut̪aːwaːs ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "दूतावास", base: "दूतावास", reading: "dūtāvās" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3008"
+    target: "दरबार"
+    reading: "darabār"
+    ipa: "d̪ʌrʌbaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो दरबार हो।"
+        reading: "yo darabār ho."
+        ipa: "jo d̪ʌrʌbaːr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "दरबार", base: "दरबार", reading: "darabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3009"
+    target: "गुफा"
+    reading: "guphā"
+    ipa: "ɡupʰaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो गुफा हो।"
+        reading: "yo guphā ho."
+        ipa: "jo ɡupʰaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "गुफा", base: "गुफा", reading: "guphā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म गुफामा छु।"
+        reading: "ma guphāmā chu."
+        ipa: "mʌ ɡupʰaːmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "गुफामा", base: "गुफा", reading: "guphā" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3010"
+    target: "पहाड"
+    reading: "pahāḍ"
+    ipa: "pʌɦaːɖ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पहाड हो।"
+        reading: "yo pahāḍ ho."
+        ipa: "jo pʌɦaːɖ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पहाड", base: "पहाड", reading: "pahāḍ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म पहाडमा छु।"
+        reading: "ma pahāḍmā chu."
+        ipa: "mʌ pʌɦaːɖmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पहाडमा", base: "पहाड", reading: "pahāḍ" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3011"
+    target: "हिमाल"
+    reading: "himāl"
+    ipa: "ɦimaːl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो हिमाल हो।"
+        reading: "yo himāl ho."
+        ipa: "jo ɦimaːl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "हिमाल", base: "हिमाल", reading: "himāl" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3012"
+    target: "नदी"
+    reading: "nadī"
+    ipa: "nʌd̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो नदी हो।"
+        reading: "yo nadī ho."
+        ipa: "jo nʌd̪i ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "नदी", base: "नदी", reading: "nadī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म नदीमा छु।"
+        reading: "ma nadīmā chu."
+        ipa: "mʌ nʌd̪imaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नदीमा", base: "नदी", reading: "nadī" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3013"
+    target: "खोला"
+    reading: "kholā"
+    ipa: "kʰolaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खोला हो।"
+        reading: "yo kholā ho."
+        ipa: "jo kʰolaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खोला", base: "खोला", reading: "kholā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3014"
+    target: "समुद्र"
+    reading: "samudra"
+    ipa: "sʌmud̪rʌ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो समुद्र हो।"
+        reading: "yo samudra ho."
+        ipa: "jo sʌmud̪rʌ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "समुद्र", base: "समुद्र", reading: "samudra" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म समुद्रमा छु।"
+        reading: "ma samudramā chu."
+        ipa: "mʌ sʌmud̪rʌmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "समुद्रमा", base: "समुद्र", reading: "samudra" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3015"
+    target: "पोखरि"
+    reading: "pokhari"
+    ipa: "pokʰʌri"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पोखरि हो।"
+        reading: "yo pokhari ho."
+        ipa: "jo pokʰʌri ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पोखरि", base: "पोखरि", reading: "pokhari" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3016"
+    target: "झरना"
+    reading: "jharanā"
+    ipa: "d͡zʱʌrʌnaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो झरना हो।"
+        reading: "yo jharanā ho."
+        ipa: "jo d͡zʱʌrʌnaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "झरना", base: "झरना", reading: "jharanā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3017"
+    target: "वन"
+    reading: "van"
+    ipa: "wʌn"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो वन हो।"
+        reading: "yo van ho."
+        ipa: "jo wʌn ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "वन", base: "वन", reading: "van" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म वनमा छु।"
+        reading: "ma vanmā chu."
+        ipa: "mʌ wʌnmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "वनमा", base: "वन", reading: "van" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3018"
+    target: "मरुभूमि"
+    reading: "marubhūmi"
+    ipa: "mʌrubʱumi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मरुभूमि हो।"
+        reading: "yo marubhūmi ho."
+        ipa: "jo mʌrubʱumi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मरुभूमि", base: "मरुभूमि", reading: "marubhūmi" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3019"
+    target: "बगैंचा"
+    reading: "bagaiṁcā"
+    ipa: "bʌɡʌĩt͡saː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बगैंचा हो।"
+        reading: "yo bagaiṁcā ho."
+        ipa: "jo bʌɡʌĩt͡saː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बगैंचा", base: "बगैंचा", reading: "bagaiṁcā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म बगैंचामा छु।"
+        reading: "ma bagaiṁcāmā chu."
+        ipa: "mʌ bʌɡʌĩt͡saːmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बगैंचामा", base: "बगैंचा", reading: "bagaiṁcā" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3020"
+    target: "मैदान"
+    reading: "maidān"
+    ipa: "mʌid̪aːn"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मैदान हो।"
+        reading: "yo maidān ho."
+        ipa: "jo mʌid̪aːn ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मैदान", base: "मैदान", reading: "maidān" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म मैदानमा छु।"
+        reading: "ma maidānmā chu."
+        ipa: "mʌ mʌid̪aːnmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "मैदानमा", base: "मैदान", reading: "maidān" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3021"
+    target: "बस्ती"
+    reading: "bastī"
+    ipa: "bʌst̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बस्ती हो।"
+        reading: "yo bastī ho."
+        ipa: "jo bʌst̪i ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बस्ती", base: "बस्ती", reading: "bastī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3022"
+    target: "गोठ"
+    reading: "goṭh"
+    ipa: "ɡoʈʰ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो गोठ हो।"
+        reading: "yo goṭh ho."
+        ipa: "jo ɡoʈʰ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "गोठ", base: "गोठ", reading: "goṭh" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3023"
+    target: "इनार"
+    reading: "inār"
+    ipa: "inaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो इनार हो।"
+        reading: "yo inār ho."
+        ipa: "jo inaːr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "इनार", base: "इनार", reading: "inār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3024"
+    target: "चिहान"
+    reading: "cihān"
+    ipa: "t͡siɦaːn"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चिहान हो।"
+        reading: "yo cihān ho."
+        ipa: "jo t͡siɦaːn ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चिहान", base: "चिहान", reading: "cihān" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3025"
+    target: "भीर"
+    reading: "bhīr"
+    ipa: "bʱir"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो भीर हो।"
+        reading: "yo bhīr ho."
+        ipa: "jo bʱir ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "भीर", base: "भीर", reading: "bhīr" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3026"
+    target: "धर्ती"
+    reading: "dhartī"
+    ipa: "d̪ʱʌrt̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो धर्ती हो।"
+        reading: "yo dhartī ho."
+        ipa: "jo d̪ʱʌrt̪i ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "धर्ती", base: "धर्ती", reading: "dhartī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3027"
+    target: "पृथ्वी"
+    reading: "prithvī"
+    ipa: "prit̪ʰbi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पृथ्वी हो।"
+        reading: "yo prithvī ho."
+        ipa: "jo prit̪ʰbi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पृथ्वी", base: "पृथ्वी", reading: "prithvī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3028"
+    target: "कोठा"
+    reading: "koṭhā"
+    ipa: "koʈʰaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो कोठा हो।"
+        reading: "yo koṭhā ho."
+        ipa: "jo koʈʰaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कोठा", base: "कोठा", reading: "koṭhā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3029"
+    target: "जमिन"
+    reading: "jamin"
+    ipa: "d͡zʌmin"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो जमिन हो।"
+        reading: "yo jamin ho."
+        ipa: "jo d͡zʌmin ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "जमिन", base: "जमिन", reading: "jamin" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3030"
+    target: "जग्गा"
+    reading: "jaggā"
+    ipa: "d͡zʌɡɡaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो जग्गा हो।"
+        reading: "yo jaggā ho."
+        ipa: "jo d͡zʌɡɡaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "जग्गा", base: "जग्गा", reading: "jaggā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3031"
+    target: "खाल्डो"
+    reading: "khālḍo"
+    ipa: "kʰaːlɖo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाल्डो हो।"
+        reading: "yo khālḍo ho."
+        ipa: "jo kʰaːlɖo ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाल्डो", base: "खाल्डो", reading: "khālḍo" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3032"
+    target: "वडा"
+    reading: "vaḍā"
+    ipa: "wʌɖaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो वडा हो।"
+        reading: "yo vaḍā ho."
+        ipa: "jo wʌɖaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "वडा", base: "वडा", reading: "vaḍā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3033"
+    target: "मुलुक"
+    reading: "muluk"
+    ipa: "muluk"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मुलुक हो।"
+        reading: "yo muluk ho."
+        ipa: "jo muluk ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मुलुक", base: "मुलुक", reading: "muluk" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3034"
+    target: "क्षेत्र"
+    reading: "kṣetra"
+    ipa: "t͡sʰet̪rʌ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो क्षेत्र हो।"
+        reading: "yo kṣetra ho."
+        ipa: "jo t͡sʰet̪rʌ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "क्षेत्र", base: "क्षेत्र", reading: "kṣetra" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3035"
+    target: "चौतारी"
+    reading: "cautārī"
+    ipa: "t͡sʌut̪aːri"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चौतारी हो।"
+        reading: "yo cautārī ho."
+        ipa: "jo t͡sʌut̪aːri ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चौतारी", base: "चौतारी", reading: "cautārī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3036"
+    target: "कुलो"
+    reading: "kulo"
+    ipa: "kulo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो कुलो हो।"
+        reading: "yo kulo ho."
+        ipa: "jo kulo ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कुलो", base: "कुलो", reading: "kulo" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3037"
+    target: "आकाश"
+    reading: "ākāś"
+    ipa: "aːkaːs"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो आकाश हो।"
+        reading: "yo ākāś ho."
+        ipa: "jo aːkaːs ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "आकाश", base: "आकाश", reading: "ākāś" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म आकाशमा छु।"
+        reading: "ma ākāśmā chu."
+        ipa: "mʌ aːkaːsmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "आकाशमा", base: "आकाश", reading: "ākāś" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-3038"
+    target: "सूर्य"
+    reading: "sūrya"
+    ipa: "surjʌ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो सूर्य हो।"
+        reading: "yo sūrya ho."
+        ipa: "jo surjʌ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "सूर्य", base: "सूर्य", reading: "sūrya" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3039"
+    target: "चन्द्रमा"
+    reading: "candramā"
+    ipa: "t͡sʌnd̪rʌmaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चन्द्रमा हो।"
+        reading: "yo candramā ho."
+        ipa: "jo t͡sʌnd̪rʌmaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चन्द्रमा", base: "चन्द्रमा", reading: "candramā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3040"
+    target: "तारा"
+    reading: "tārā"
+    ipa: "t̪aːraː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो तारा हो।"
+        reading: "yo tārā ho."
+        ipa: "jo t̪aːraː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "तारा", base: "तारा", reading: "tārā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3041"
+    target: "बादल"
+    reading: "bādal"
+    ipa: "baːd̪ʌl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बादल हो।"
+        reading: "yo bādal ho."
+        ipa: "jo baːd̪ʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बादल", base: "बादल", reading: "bādal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3042"
+    target: "हावा"
+    reading: "hāvā"
+    ipa: "ɦaːwaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो हावा हो।"
+        reading: "yo hāvā ho."
+        ipa: "jo ɦaːwaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "हावा", base: "हावा", reading: "hāvā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3043"
+    target: "घाम"
+    reading: "ghām"
+    ipa: "ɡʱaːm"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घाम हो।"
+        reading: "yo ghām ho."
+        ipa: "jo ɡʱaːm ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घाम", base: "घाम", reading: "ghām" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3044"
+    target: "बरफ"
+    reading: "baraph"
+    ipa: "bʌrʌpʰ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बरफ हो।"
+        reading: "yo baraph ho."
+        ipa: "jo bʌrʌpʰ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बरफ", base: "बरफ", reading: "baraph" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-3045"
+    target: "हिउँ"
+    reading: "hiũ"
+    ipa: "ɦiũ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो हिउँ हो।"
+        reading: "yo hiũ ho."
+        ipa: "jo ɦiũ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "हिउँ", base: "हिउँ", reading: "hiũ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
