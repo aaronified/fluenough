@@ -169,3 +169,33 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-4609 | grammar-likes-sentences | note | A verb in its ਣਾ form as the thing liked, with ਹੈ; confirm | PA-W4A | 2026-12-03 |
 | pa-4640 | grammar-sentences | note | The note says ਦੋਸਤ is the same for a boy and a girl; confirm | PA-W4A | 2026-12-03 |
 | pa-4729 | grammar-continuous-sentences | meaning | Composed continuous sentence with ਉਡੀਕ ਰਿਹਾ; confirm the stem and the use of ਤੁਹਾਨੂੰ | PA-W4A | 2026-12-03 |
+| pa-5000 | transport | gender | The dictionary lists bus as masculine or feminine; taught as feminine; confirm | PA-W4B | 2026-12-03 |
+| pa-5312 | things | meaning | Glossed mirror; the dictionary entry reads glass; confirm the mirror sense | PA-W4B | 2026-12-03 |
+| pa-5219 | places | meaning | Glossed lake; the dictionary entry found for this spelling is a given name; confirm the lake sense | PA-W4B | 2026-12-03 |
+| pa-5324 | things | meaning | Glossed electricity and lightning; the dictionary lists only lightning first; confirm both senses | PA-W4B | 2026-12-03 |
+| pa-5409 | home | word | Courtyard is spelled as the dictionary has it; ਵਿਹੜਾ is not in the dictionary; confirm which to teach | PA-W4B | 2026-12-03 |
+| pa-5408 | home | meaning | Glossed ladder and stairs; the dictionary gives ladder; confirm the stairs sense | PA-W4B | 2026-12-03 |
+| pa-5419 | home | word | The dictionary calls ਕਿਰਾਇਆ a form of ਕਰਾਇਆ; confirm which is usual | PA-W4B | 2026-12-03 |
+| pa-5229 | places | meaning | The dictionary glosses dispensary and hospital; taught as dispensary or clinic; confirm | PA-W4B | 2026-12-03 |
+| pa-5614 | animals | meaning | Glossed lion; the dictionary gives lion and tiger; ਬਾਘ is taught for tiger; confirm | PA-W4B | 2026-12-03 |
+| pa-5603 | animals | note | The note says buffalo milk is common in Punjab; confirm it is worth stating | PA-W4B | 2026-12-03 |
+| pa-5418 | home | note | The note says the word is used for a man or a woman; confirm | PA-W4B | 2026-12-03 |
+| pa-5402 | home | note | The note calls ਬੂਹਾ a village word for a door; confirm its register | PA-W4B | 2026-12-03 |
+| pa-5404 | home | note | The note gives ਬਾਰੀ as a second word for a window; confirm it is common | PA-W4B | 2026-12-03 |
+| pa-5524 | clothes | word | Taught with ਲ਼ as the dictionary headword; no Shahmukhi given as the dictionary spelling is unusual; confirm both | PA-W4B | 2026-12-03 |
+| pa-5503 | clothes | word | Shahmukhi spelling is the dictionary's; the dictionary gloss differs from ours; confirm | PA-W4B | 2026-12-03 |
+| pa-5510 | clothes | word | Shahmukhi spelling is the dictionary's; the dictionary gloss differs from ours; confirm | PA-W4B | 2026-12-03 |
+| pa-5520 | clothes | word | Shahmukhi spelling is the dictionary's and uses an unusual mark; confirm | PA-W4B | 2026-12-03 |
+| pa-5625 | animals | word | Shahmukhi spelling is the dictionary's; the dictionary gloss differs from ours; confirm | PA-W4B | 2026-12-03 |
+| pa-5114 | body | word | Left out of the noun table as its oblique plural is not checked; confirm the plural forms | PA-W4B | 2026-12-03 |
+| pa-5515 | clothes | note | The note says Sikhs wear the kara as one of the five Ks; confirm | PA-W4B | 2026-12-03 |
+| pa-5504 | clothes | note | The note describes a salwar suit as a kameez, a salwar and a scarf; confirm | PA-W4B | 2026-12-03 |
+| pa-5101 | body | note | The note says ਵਾਲ takes a plural verb as a whole; confirm | PA-W4B | 2026-12-03 |
+| pa-5236 | places | example | Composed example; Chandigarh is also the capital of Haryana; confirm the wording | PA-W4B | 2026-12-03 |
+| pa-0060 | grammar-future | word | Future forms of ਪੜ੍ਹਨਾ, ਫੜਨਾ, ਸੁੱਟਣਾ, ਤੋੜਨਾ, ਖੜ੍ਹਨਾ follow the regular pattern; the dictionary lists none; confirm | PA-W4B | 2026-12-03 |
+| pa-1020 | grammar-future | word | The future ਪੀਆਂਗਾ and ਪੀਏਗਾ follow the dictionary; confirm they are usual | PA-W4B | 2026-12-03 |
+| pa-5750 | grammar-future-sentences | example | Composed future sentences use ਭਲਕੇ for tomorrow; confirm it is natural | PA-W4B | 2026-12-03 |
+| pa-5753 | grammar-future-sentences | example | A question with a rising voice and no question word; confirm it is natural | PA-W4B | 2026-12-03 |
+| pa-5700 | grammar-articles | note | The articles note says a bare noun is a known thing and ਇੱਕ is a; confirm | PA-W4B | 2026-12-03 |
+| pa-5714 | grammar-articles | example | Composed example of ਕੋਈ with ਨਹੀਂ for nobody; confirm | PA-W4B | 2026-12-03 |
+| pa-5712 | grammar-articles | note | The note says a job takes no word for a; confirm | PA-W4B | 2026-12-03 |

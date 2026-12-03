@@ -1,0 +1,168 @@
+# Punjabi wave 4b (transport). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-transport"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-5000"
+    target: "ਬੱਸ"
+    target_scripts: { shahmukhi: "بس" }
+    reading: "bass"
+    ipa: "bəsː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬੱਸ ਪਿੰਡ ਨੂੰ ਜਾਂਦੀ ਹੈ।"
+        reading: "bass piṇḍ nūṁ jāṁdī hai."
+        ipa: "bəsː pɪɳɖ nũː dʒaːnd̪iː ɦɛː"
+        bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਬੱਸ ਵਿੱਚ ਹਾਂ।"
+        reading: "maiṁ bass vicc hāṁ."
+        ipa: "mɛ̃ː bəsː ʋɪtʃː ɦãː"
+        bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5001"
+    target: "ਰੇਲਗੱਡੀ"
+    reading: "relgaḍḍī"
+    ipa: "ɾeːlɡəɖːiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਰੇਲਗੱਡੀ ਬਹੁਤ ਤੇਜ਼ ਹੈ।"
+        reading: "relgaḍḍī bahut tez hai."
+        ipa: "ɾeːlɡəɖːiː bɔː˥t̪ t̪eːz ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਰੇਲਗੱਡੀ ਸ਼ਹਿਰ ਨੂੰ ਜਾਂਦੀ ਹੈ।"
+        reading: "relgaḍḍī śahir nūṁ jāṁdī hai."
+        ipa: "ɾeːlɡəɖːiː ʃɛː˥ɾ nũː dʒaːnd̪iː ɦɛː"
+        bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5002"
+    target: "ਗੱਡੀ"
+    target_scripts: { shahmukhi: "گڈّی" }
+    reading: "gaḍḍī"
+    ipa: "ɡəɖːiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਗੱਡੀ ਨਵੀਂ ਹੈ।"
+        reading: "merī gaḍḍī navīṁ hai."
+        ipa: "meːɾiː ɡəɖːiː nəʋĩː ɦɛː"
+        bases: [{ word: "ਨਵੀਂ", ref: "pa-1111" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਗੱਡੀ ਘਰ ਦੇ ਬਾਹਰ ਹੈ।"
+        reading: "gaḍḍī ghar de bāhr hai."
+        ipa: "ɡəɖːiː kə˥˩ɾ d̪eː baː˥ɾ ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5003"
+    target: "ਸਾਈਕਲ"
+    reading: "sāīkal"
+    ipa: "saːiːkəl"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਸਾਈਕਲ ਹੈ।"
+        reading: "mere kol sāīkal hai."
+        ipa: "meːɾeː koːl saːiːkəl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਸਾਈਕਲ ਪੁਰਾਣੀ ਹੈ।"
+        reading: "ih sāīkal purāṇī hai."
+        ipa: "eː˥ saːiːkəl pʊɾaːɳiː ɦɛː"
+        bases: [{ word: "ਪੁਰਾਣੀ", ref: "pa-1112" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5004"
+    target: "ਟੈਕਸੀ"
+    reading: "ṭaiksī"
+    ipa: "ʈɛːksiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਟੈਕਸੀ ਮਹਿੰਗੀ ਹੈ।"
+        reading: "ṭaiksī mahiṅgī hai."
+        ipa: "ʈɛːksiː mɛː˥ŋɡiː ɦɛː"
+        bases: [{ word: "ਮਹਿੰਗੀ", ref: "pa-1121" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਅਸੀਂ ਟੈਕਸੀ ਵਿੱਚ ਹਾਂ।"
+        reading: "asīṁ ṭaiksī vicc hāṁ."
+        ipa: "əsĩː ʈɛːksiː ʋɪtʃː ɦãː"
+        bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5005"
+    target: "ਜਹਾਜ਼"
+    target_scripts: { shahmukhi: "جہاز" }
+    reading: "jahāz"
+    ipa: "dʒəaː˥˩z"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਜਹਾਜ਼ ਬਹੁਤ ਤੇਜ਼ ਹੈ।"
+        reading: "jahāz bahut tez hai."
+        ipa: "dʒəaː˥˩z bɔː˥t̪ t̪eːz ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਜਹਾਜ਼ ਦੇਖਦਾ ਹਾਂ।"
+        reading: "maiṁ jahāz dekhdā hāṁ."
+        ipa: "mɛ̃ː dʒəaː˥˩z d̪eːkʰd̪aː ɦãː"
+        bases: [{ word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5006"
+    target: "ਸਟੇਸ਼ਨ"
+    target_scripts: { shahmukhi: "سٹیشن" }
+    reading: "saṭeśan"
+    ipa: "səʈeːʃən"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸਟੇਸ਼ਨ ਨੇੜੇ ਹੈ।"
+        reading: "saṭeśan neṛe hai."
+        ipa: "səʈeːʃən neːɽeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸਟੇਸ਼ਨ ਤੋਂ ਗੱਡੀ ਜਾਂਦੀ ਹੈ।"
+        reading: "saṭeśan toṁ gaḍḍī jāṁdī hai."
+        ipa: "səʈeːʃən t̪õː ɡəɖːiː dʒaːnd̪iː ɦɛː"
+        bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5007"
+    target: "ਸਫ਼ਰ"
+    target_scripts: { shahmukhi: "سفر" }
+    reading: "safar"
+    ipa: "səfəɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸਫ਼ਰ ਲੰਮਾ ਹੈ।"
+        reading: "safar lammā hai."
+        ipa: "səfəɾ ləmːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸਾਡਾ ਸਫ਼ਰ ਚੰਗਾ ਹੈ।"
+        reading: "sāḍā safar caṅgā hai."
+        ipa: "saːɖaː səfəɾ tʃəŋɡaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5008"
+    target: "ਟਰੱਕ"
+    reading: "ṭarakk"
+    ipa: "ʈəɾəkː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਟਰੱਕ ਵੱਡਾ ਹੈ।"
+        reading: "ṭarakk vaḍḍā hai."
+        ipa: "ʈəɾəkː ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਟਰੱਕ ਸੜਕ ਉੱਤੇ ਹੈ।"
+        reading: "ṭarakk saṛak utte hai."
+        ipa: "ʈəɾəkː səɽək ʊt̪ːeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]

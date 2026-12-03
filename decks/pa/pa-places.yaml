@@ -1,0 +1,643 @@
+# Punjabi wave 4b (places). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-places"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+cards:
+  - ref: "pa-1010"
+    notes: [{ id: "n1", kind: "note" }]
+  - ref: "pa-0058"
+    notes: [{ id: "n1", kind: "note" }]
+  - ref: "pa-4200"
+    notes: [{ id: "n1", kind: "note" }]
+  - ref: "pa-1211"
+    notes: [{ id: "n1", kind: "note" }]
+  - ref: "pa-1201"
+    notes: [{ id: "n1", kind: "note" }]
+  - ref: "pa-1202"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5206"
+    target: "ਸਕੂਲ"
+    target_scripts: { shahmukhi: "سَکُول" }
+    reading: "sakūl"
+    ipa: "səkuːl"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸਕੂਲ ਪਿੰਡ ਵਿੱਚ ਹੈ।"
+        reading: "sakūl piṇḍ vicc hai."
+        ipa: "səkuːl pɪɳɖ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਭੈਣ ਸਕੂਲ ਜਾਂਦੀ ਹੈ।"
+        reading: "merī bhaiṇ sakūl jāṁdī hai."
+        ipa: "meːɾiː pɛː˥˩ɳ səkuːl dʒaːnd̪iː ɦɛː"
+        bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5207"
+    target: "ਕਾਲਜ"
+    target_scripts: { shahmukhi: "کالج" }
+    reading: "kālaj"
+    ipa: "kaːlədʒ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕਾਲਜ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+        reading: "kālaj śahir vicc hai."
+        ipa: "kaːlədʒ ʃɛː˥ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰਾ ਭਰਾ ਕਾਲਜ ਜਾਂਦਾ ਹੈ।"
+        reading: "merā bharā kālaj jāṁdā hai."
+        ipa: "meːɾaː pə˥˩ɾaː kaːlədʒ dʒaːnd̪aː ɦɛː"
+        bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5208"
+    target: "ਹਸਪਤਾਲ"
+    target_scripts: { shahmukhi: "ہسپتال" }
+    reading: "hasptāl"
+    ipa: "ɦəspt̪aːl"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹਸਪਤਾਲ ਵੱਡਾ ਹੈ।"
+        reading: "hasptāl vaḍḍā hai."
+        ipa: "ɦəspt̪aːl ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਡਾਕਟਰ ਹਸਪਤਾਲ ਵਿੱਚ ਹੈ।"
+        reading: "ḍākṭar hasptāl vicc hai."
+        ipa: "ɖaːkʈəɾ ɦəspt̪aːl ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5209"
+    target: "ਡਾਕਖ਼ਾਨਾ"
+    target_scripts: { shahmukhi: "ڈاک خانا" }
+    reading: "ḍākk͟hānā"
+    ipa: "ɖaːkxaːnaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਡਾਕਖ਼ਾਨਾ ਬਾਜ਼ਾਰ ਦੇ ਨੇੜੇ ਹੈ।"
+        reading: "ḍākk͟hānā bāzār de neṛe hai."
+        ipa: "ɖaːkxaːnaː baːzaːɾ d̪eː neːɽeː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਡਾਕਖ਼ਾਨੇ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ ḍākk͟hāne jāṁdā hāṁ."
+        ipa: "mɛ̃ː ɖaːkxaːneː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਡਾਕਖ਼ਾਨੇ", base: "ਡਾਕਖ਼ਾਨਾ", reading: "ḍākk͟hānā" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5210"
+    target: "ਥਾਣਾ"
+    reading: "thāṇā"
+    ipa: "t̪ʰaːɳaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਥਾਣਾ ਪਿੰਡ ਤੋਂ ਦੂਰ ਹੈ।"
+        reading: "thāṇā piṇḍ toṁ dūr hai."
+        ipa: "t̪ʰaːɳaː pɪɳɖ t̪õː d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸਿਪਾਹੀ ਥਾਣੇ ਵਿੱਚ ਹੈ।"
+        reading: "sipāhī thāṇe vicc hai."
+        ipa: "sɪpaːɦiː t̪ʰaːɳeː ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਥਾਣੇ", base: "ਥਾਣਾ", reading: "thāṇā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5211"
+    target: "ਗੁਰਦੁਆਰਾ"
+    target_scripts: { shahmukhi: "گردوارہ" }
+    reading: "gurduārā"
+    ipa: "ɡʊɾd̪ʊaːɾaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਗੁਰਦੁਆਰਾ ਸਾਡੇ ਪਿੰਡ ਵਿੱਚ ਹੈ।"
+        reading: "gurduārā sāḍe piṇḍ vicc hai."
+        ipa: "ɡʊɾd̪ʊaːɾaː saːɖeː pɪɳɖ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਸਾਡੇ", ref: "pa-0089" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਅਸੀਂ ਗੁਰਦੁਆਰੇ ਜਾਂਦੇ ਹਾਂ।"
+        reading: "asīṁ gurduāre jāṁde hāṁ."
+        ipa: "əsĩː ɡʊɾd̪ʊaːɾeː dʒaːnd̪eː ɦãː"
+        bases: [{ word: "ਗੁਰਦੁਆਰੇ", base: "ਗੁਰਦੁਆਰਾ", reading: "gurduārā" }, { word: "ਜਾਂਦੇ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5212"
+    target: "ਮੰਦਰ"
+    reading: "mandar"
+    ipa: "mənd̪əɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੰਦਰ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+        reading: "mandar śahir vicc hai."
+        ipa: "mənd̪əɾ ʃɛː˥ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਮੰਦਰ ਜਾਂਦੀ ਹੈ।"
+        reading: "uh mandar jāṁdī hai."
+        ipa: "oː˥ mənd̪əɾ dʒaːnd̪iː ɦɛː"
+        bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5213"
+    target: "ਮਸੀਤ"
+    target_scripts: { shahmukhi: "مَسِیت" }
+    reading: "masīt"
+    ipa: "məsiːt̪"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮਸੀਤ ਪੁਰਾਣੀ ਹੈ।"
+        reading: "masīt purāṇī hai."
+        ipa: "məsiːt̪ pʊɾaːɳiː ɦɛː"
+        bases: [{ word: "ਪੁਰਾਣੀ", ref: "pa-1112" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮਸੀਤ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+        reading: "masīt śahir vicc hai."
+        ipa: "məsiːt̪ ʃɛː˥ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5214"
+    target: "ਗਿਰਜਾ"
+    target_scripts: { shahmukhi: "گرجا" }
+    reading: "girjā"
+    ipa: "ɡɪɾdʒaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਗਿਰਜਾ ਵੱਡਾ ਹੈ।"
+        reading: "girjā vaḍḍā hai."
+        ipa: "ɡɪɾdʒaː ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਗਿਰਜਾ ਬਾਜ਼ਾਰ ਦੇ ਨੇੜੇ ਹੈ।"
+        reading: "girjā bāzār de neṛe hai."
+        ipa: "ɡɪɾdʒaː baːzaːɾ d̪eː neːɽeː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5215"
+    target: "ਬਾਗ਼"
+    target_scripts: { shahmukhi: "باغ" }
+    reading: "bāġ"
+    ipa: "baːɣ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬਾਗ਼ ਵੱਡਾ ਹੈ।"
+        reading: "bāġ vaḍḍā hai."
+        ipa: "baːɣ ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਚੇ ਬਾਗ਼ ਵਿੱਚ ਖੇਡਦੇ ਹਨ।"
+        reading: "bacce bāġ vicc kheḍde han."
+        ipa: "bətʃːeː baːɣ ʋɪtʃː kʰeːɖd̪eː ɦən"
+        bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਖੇਡਦੇ", ref: "pa-1174" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5216"
+    target: "ਖੇਤ"
+    target_scripts: { shahmukhi: "کھیت" }
+    reading: "khet"
+    ipa: "kʰeːt̪"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕਿਸਾਨ ਖੇਤ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ।"
+        reading: "kisān khet vicc kamm kardā hai."
+        ipa: "kɪsaːn kʰeːt̪ ʋɪtʃː kəmː kəɾd̪aː ɦɛː"
+        bases: [{ word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸਾਡੇ ਖੇਤ ਪਿੰਡ ਦੇ ਨੇੜੇ ਹਨ।"
+        reading: "sāḍe khet piṇḍ de neṛe han."
+        ipa: "saːɖeː kʰeːt̪ pɪɳɖ d̪eː neːɽeː ɦən"
+        bases: [{ word: "ਸਾਡੇ", ref: "pa-0089" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5217"
+    target: "ਜੰਗਲ"
+    reading: "jaṅgal"
+    ipa: "dʒəŋɡəl"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਜੰਗਲ ਵੱਡਾ ਹੈ।"
+        reading: "jaṅgal vaḍḍā hai."
+        ipa: "dʒəŋɡəl ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਜੰਗਲ ਪਿੰਡ ਤੋਂ ਦੂਰ ਹੈ।"
+        reading: "jaṅgal piṇḍ toṁ dūr hai."
+        ipa: "dʒəŋɡəl pɪɳɖ t̪õː d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5218"
+    target: "ਨਦੀ"
+    target_scripts: { shahmukhi: "ندی" }
+    reading: "nadī"
+    ipa: "nəd̪iː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਨਦੀ ਪਿੰਡ ਦੇ ਕੋਲ ਹੈ।"
+        reading: "nadī piṇḍ de kol hai."
+        ipa: "nəd̪iː pɪɳɖ d̪eː koːl ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਨਦੀ ਦਾ ਪਾਣੀ ਠੰਡਾ ਹੈ।"
+        reading: "nadī dā pāṇī ṭhaṇḍā hai."
+        ipa: "nəd̪iː d̪aː paːɳiː ʈʰəɳɖaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5219"
+    target: "ਝੀਲ"
+    target_scripts: { shahmukhi: "جھِیل" }
+    reading: "jhīl"
+    ipa: "tʃiː˥˩l"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਝੀਲ ਵੱਡੀ ਹੈ।"
+        reading: "jhīl vaḍḍī hai."
+        ipa: "tʃiː˥˩l ʋəɖːiː ɦɛː"
+        bases: [{ word: "ਵੱਡੀ", ref: "pa-0008" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਝੀਲ ਦਾ ਪਾਣੀ ਸਾਫ਼ ਹੈ।"
+        reading: "jhīl dā pāṇī sāf hai."
+        ipa: "tʃiː˥˩l d̪aː paːɳiː saːf ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5220"
+    target: "ਸਮੁੰਦਰ"
+    target_scripts: { shahmukhi: "سمندر" }
+    reading: "samundar"
+    ipa: "səmʊnd̪əɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸਮੁੰਦਰ ਬਹੁਤ ਵੱਡਾ ਹੈ।"
+        reading: "samundar bahut vaḍḍā hai."
+        ipa: "səmʊnd̪əɾ bɔː˥t̪ ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸਮੁੰਦਰ ਪਿੰਡ ਤੋਂ ਬਹੁਤ ਦੂਰ ਹੈ।"
+        reading: "samundar piṇḍ toṁ bahut dūr hai."
+        ipa: "səmʊnd̪əɾ pɪɳɖ t̪õː bɔː˥t̪ d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5221"
+    target: "ਪਹਾੜ"
+    target_scripts: { shahmukhi: "پہاڑ" }
+    reading: "pahāṛ"
+    ipa: "pəaː˥˩ɽ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਹਾੜ ਉੱਚਾ ਹੈ।"
+        reading: "pahāṛ uccā hai."
+        ipa: "pəaː˥˩ɽ ʊtʃːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਪਹਾੜ ਪਿੰਡ ਦੇ ਉੱਤਰ ਵਿੱਚ ਹੈ।"
+        reading: "pahāṛ piṇḍ de uttar vicc hai."
+        ipa: "pəaː˥˩ɽ pɪɳɖ d̪eː ʊt̪ːəɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5222"
+    target: "ਮਾਰੂਥਲ"
+    reading: "mārūthal"
+    ipa: "maːɾuːt̪ʰəl"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮਾਰੂਥਲ ਵੱਡਾ ਅਤੇ ਗਰਮ ਹੈ।"
+        reading: "mārūthal vaḍḍā ate garam hai."
+        ipa: "maːɾuːt̪ʰəl ʋəɖːaː ət̪eː ɡəɾəm ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮਾਰੂਥਲ ਵਿੱਚ ਪਾਣੀ ਘੱਟ ਹੈ।"
+        reading: "mārūthal vicc pāṇī ghaṭṭ hai."
+        ipa: "maːɾuːt̪ʰəl ʋɪtʃː paːɳiː kə˥˩ʈː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5223"
+    target: "ਟਾਪੂ"
+    target_scripts: { shahmukhi: "ٹاپو" }
+    reading: "ṭāpū"
+    ipa: "ʈaːpuː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਟਾਪੂ ਸਮੁੰਦਰ ਵਿੱਚ ਹੈ।"
+        reading: "ṭāpū samundar vicc hai."
+        ipa: "ʈaːpuː səmʊnd̪əɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਟਾਪੂ ਛੋਟਾ ਹੈ।"
+        reading: "ṭāpū choṭā hai."
+        ipa: "ʈaːpuː tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5224"
+    target: "ਲਾਇਬ੍ਰੇਰੀ"
+    target_scripts: { shahmukhi: "لائبریری" }
+    reading: "lāibrerī"
+    ipa: "laːɪbɾeːɾiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਲਾਇਬ੍ਰੇਰੀ ਸਕੂਲ ਦੇ ਕੋਲ ਹੈ।"
+        reading: "lāibrerī sakūl de kol hai."
+        ipa: "laːɪbɾeːɾiː səkuːl d̪eː koːl ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਪੜ੍ਹਦਾ ਹਾਂ।"
+        reading: "maiṁ lāibrerī vicc paṛhdā hāṁ."
+        ipa: "mɛ̃ː laːɪbɾeːɾiː ʋɪtʃː pə˥ɽd̪aː ɦãː"
+        bases: [{ word: "ਪੜ੍ਹਦਾ", ref: "pa-0060" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5225"
+    target: "ਕਿਲ੍ਹਾ"
+    target_scripts: { shahmukhi: "قلعہ" }
+    reading: "kilhā"
+    ipa: "kɪ˥laː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕਿਲ੍ਹਾ ਪੁਰਾਣਾ ਹੈ।"
+        reading: "kilhā purāṇā hai."
+        ipa: "kɪ˥laː pʊɾaːɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕਿਲ੍ਹਾ ਸ਼ਹਿਰ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+        reading: "kilhā śahir de vickār hai."
+        ipa: "kɪ˥laː ʃɛː˥ɾ d̪eː ʋɪtʃkaːɾ ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5226"
+    target: "ਮਹਿਲ"
+    target_scripts: { shahmukhi: "محل" }
+    reading: "mahil"
+    ipa: "mɛː˥l"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮਹਿਲ ਵੱਡਾ ਅਤੇ ਸੋਹਣਾ ਹੈ।"
+        reading: "mahil vaḍḍā ate sohṇā hai."
+        ipa: "mɛː˥l ʋəɖːaː ət̪eː soː˥ɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮਹਿਲ ਬਾਗ਼ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+        reading: "mahil bāġ de vickār hai."
+        ipa: "mɛː˥l baːɣ d̪eː ʋɪtʃkaːɾ ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5227"
+    target: "ਮੈਦਾਨ"
+    target_scripts: { shahmukhi: "میدان" }
+    reading: "maidān"
+    ipa: "mɛːd̪aːn"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬੱਚੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡਦੇ ਹਨ।"
+        reading: "bacce maidān vicc kheḍde han."
+        ipa: "bətʃːeː mɛːd̪aːn ʋɪtʃː kʰeːɖd̪eː ɦən"
+        bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਖੇਡਦੇ", ref: "pa-1174" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਦਾਨ ਵੱਡਾ ਹੈ।"
+        reading: "maidān vaḍḍā hai."
+        ipa: "mɛːd̪aːn ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5228"
+    target: "ਕਮਰਾ"
+    target_scripts: { shahmukhi: "کمرہ" }
+    reading: "kamrā"
+    ipa: "kəmɾaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕਮਰਾ ਛੋਟਾ ਹੈ।"
+        reading: "kamrā choṭā hai."
+        ipa: "kəmɾaː tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੇ ਘਰ ਵਿੱਚ ਤਿੰਨ ਕਮਰੇ ਹਨ।"
+        reading: "mere ghar vicc tinn kamre han."
+        ipa: "meːɾeː kə˥˩ɾ ʋɪtʃː t̪ɪnː kəmɾeː ɦən"
+        bases: [{ word: "ਕਮਰੇ", base: "ਕਮਰਾ", reading: "kamrā" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5229"
+    target: "ਦਵਾਖ਼ਾਨਾ"
+    target_scripts: { shahmukhi: "دَواخانہ" }
+    reading: "davāk͟hānā"
+    ipa: "d̪əʋaːxaːnaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਦਵਾਖ਼ਾਨਾ ਛੋਟਾ ਹੈ।"
+        reading: "davāk͟hānā choṭā hai."
+        ipa: "d̪əʋaːxaːnaː tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਇੱਕ ਦਵਾਖ਼ਾਨਾ ਹੈ।"
+        reading: "piṇḍ vicc ikk davāk͟hānā hai."
+        ipa: "pɪɳɖ ʋɪtʃː ɪkː d̪əʋaːxaːnaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5230"
+    target: "ਛੱਪੜ"
+    reading: "chappaṛ"
+    ipa: "tʃʰəpːəɽ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਛੱਪੜ ਪਿੰਡ ਦੇ ਕੋਲ ਹੈ।"
+        reading: "chappaṛ piṇḍ de kol hai."
+        ipa: "tʃʰəpːəɽ pɪɳɖ d̪eː koːl ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਛੱਪੜ ਵਿੱਚ ਪਾਣੀ ਹੈ।"
+        reading: "chappaṛ vicc pāṇī hai."
+        ipa: "tʃʰəpːəɽ ʋɪtʃː paːɳiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5231"
+    target: "ਮੇਲਾ"
+    target_scripts: { shahmukhi: "میلہ" }
+    reading: "melā"
+    ipa: "meːlaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਮੇਲਾ ਹੈ।"
+        reading: "piṇḍ vicc melā hai."
+        ipa: "pɪɳɖ ʋɪtʃː meːlaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਮੇਲੇ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ mele jāṁdā hāṁ."
+        ipa: "mɛ̃ː meːleː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਮੇਲੇ", base: "ਮੇਲਾ", reading: "melā" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5232"
+    target: "ਨਗਰ"
+    reading: "nagar"
+    ipa: "nəɡəɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਨਗਰ ਵੱਡਾ ਹੈ।"
+        reading: "ih nagar vaḍḍā hai."
+        ipa: "eː˥ nəɡəɾ ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਨਗਰ ਪੰਜਾਬ ਵਿੱਚ ਹੈ।"
+        reading: "nagar pañjāb vicc hai."
+        ipa: "nəɡəɾ pəɲdʒaːb ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5233"
+    target: "ਰਾਜਧਾਨੀ"
+    reading: "rājdhānī"
+    ipa: "ɾaː˥dʒd̪aːniː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਦਿੱਲੀ ਭਾਰਤ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।"
+        reading: "dillī bhārat dī rājdhānī hai."
+        ipa: "d̪ɪlːiː paː˥˩ɾət̪ d̪iː ɾaː˥dʒd̪aːniː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰਾ ਭਰਾ ਰਾਜਧਾਨੀ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ।"
+        reading: "merā bharā rājdhānī vicc kamm kardā hai."
+        ipa: "meːɾaː pə˥˩ɾaː ɾaː˥dʒd̪aːniː ʋɪtʃː kəmː kəɾd̪aː ɦɛː"
+        bases: [{ word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5234"
+    target: "ਸੂਬਾ"
+    target_scripts: { shahmukhi: "صُوبہ" }
+    reading: "sūbā"
+    ipa: "suːbaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪੰਜਾਬ ਇੱਕ ਸੂਬਾ ਹੈ।"
+        reading: "pañjāb ikk sūbā hai."
+        ipa: "pəɲdʒaːb ɪkː suːbaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਸੂਬਾ ਵੱਡਾ ਹੈ।"
+        reading: "ih sūbā vaḍḍā hai."
+        ipa: "eː˥ suːbaː ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5235"
+    target: "ਅੰਮ੍ਰਿਤਸਰ"
+    target_scripts: { shahmukhi: "امرتسر" }
+    reading: "ammritsar"
+    ipa: "əmːɾɪt̪səɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਅੰਮ੍ਰਿਤਸਰ ਪੰਜਾਬ ਵਿੱਚ ਹੈ।"
+        reading: "ammritsar pañjāb vicc hai."
+        ipa: "əmːɾɪt̪səɾ pəɲdʒaːb ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ ammritsar jāṁdā hāṁ."
+        ipa: "mɛ̃ː əmːɾɪt̪səɾ dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5236"
+    target: "ਚੰਡੀਗੜ੍ਹ"
+    target_scripts: { shahmukhi: "چنڈی گڑھ" }
+    reading: "caṇḍīgaṛh"
+    ipa: "tʃəɳɖiːɡə˥ɽ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚੰਡੀਗੜ੍ਹ ਸੋਹਣਾ ਸ਼ਹਿਰ ਹੈ।"
+        reading: "caṇḍīgaṛh sohṇā śahir hai."
+        ipa: "tʃəɳɖiːɡə˥ɽ soː˥ɳaː ʃɛː˥ɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।"
+        reading: "caṇḍīgaṛh pañjāb dī rājdhānī hai."
+        ipa: "tʃəɳɖiːɡə˥ɽ pəɲdʒaːb d̪iː ɾaː˥dʒd̪aːniː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5237"
+    target: "ਲੁਧਿਆਣਾ"
+    target_scripts: { shahmukhi: "لُدِھیاݨَہ" }
+    reading: "ludhiāṇā"
+    ipa: "lʊ˥d̪ɪaːɳaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਲੁਧਿਆਣਾ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ।"
+        reading: "ludhiāṇā vaḍḍā śahir hai."
+        ipa: "lʊ˥d̪ɪaːɳaː ʋəɖːaː ʃɛː˥ɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਲੁਧਿਆਣੇ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ ludhiāṇe jāṁdā hāṁ."
+        ipa: "mɛ̃ː lʊ˥d̪ɪaːɳeː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਲੁਧਿਆਣੇ", base: "ਲੁਧਿਆਣਾ", reading: "ludhiāṇā" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5238"
+    target: "ਜਲੰਧਰ"
+    reading: "jalandhar"
+    ipa: "dʒələ˥nd̪əɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਜਲੰਧਰ ਪੰਜਾਬ ਵਿੱਚ ਹੈ।"
+        reading: "jalandhar pañjāb vicc hai."
+        ipa: "dʒələ˥nd̪əɾ pəɲdʒaːb ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਜਲੰਧਰ ਇੱਕ ਸ਼ਹਿਰ ਹੈ।"
+        reading: "jalandhar ikk śahir hai."
+        ipa: "dʒələ˥nd̪əɾ ɪkː ʃɛː˥ɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5239"
+    target: "ਪਟਿਆਲਾ"
+    reading: "paṭiālā"
+    ipa: "pəʈɪaːlaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਟਿਆਲਾ ਪੰਜਾਬ ਦਾ ਸ਼ਹਿਰ ਹੈ।"
+        reading: "paṭiālā pañjāb dā śahir hai."
+        ipa: "pəʈɪaːlaː pəɲdʒaːb d̪aː ʃɛː˥ɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਪਟਿਆਲੇ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ paṭiāle jāṁdā hāṁ."
+        ipa: "mɛ̃ː pəʈɪaːleː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਪਟਿਆਲੇ", base: "ਪਟਿਆਲਾ", reading: "paṭiālā" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5240"
+    target: "ਦਿੱਲੀ"
+    target_scripts: { shahmukhi: "دِلّی" }
+    reading: "dillī"
+    ipa: "d̪ɪlːiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਦਿੱਲੀ ਬਹੁਤ ਵੱਡੀ ਹੈ।"
+        reading: "dillī bahut vaḍḍī hai."
+        ipa: "d̪ɪlːiː bɔː˥t̪ ʋəɖːiː ɦɛː"
+        bases: [{ word: "ਵੱਡੀ", ref: "pa-0008" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਦਿੱਲੀ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ dillī jāṁdā hāṁ."
+        ipa: "mɛ̃ː d̪ɪlːiː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]

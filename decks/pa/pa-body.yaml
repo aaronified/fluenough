@@ -1,0 +1,617 @@
+# Punjabi wave 4b (body). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-body"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "body"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-5100"
+    target: "ਸਿਰ"
+    target_scripts: { shahmukhi: "سِر" }
+    reading: "sir"
+    ipa: "sɪɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਸਿਰ ਵੱਡਾ ਹੈ।"
+        reading: "merā sir vaḍḍā hai."
+        ipa: "meːɾaː sɪɾ ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਸਿਰ ਉੱਤੇ ਹੱਥ ਰੱਖਦਾ ਹੈ।"
+        reading: "uh sir utte hatth rakkhdā hai."
+        ipa: "oː˥ sɪɾ ʊt̪ːeː ɦət̪ʰː ɾəkʰːd̪aː ɦɛː"
+        bases: [{ word: "ਰੱਖਦਾ", ref: "pa-1039" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5101"
+    target: "ਵਾਲ"
+    target_scripts: { shahmukhi: "وال" }
+    reading: "vāl"
+    ipa: "ʋaːl"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਵਾਲ ਲੰਮੇ ਹਨ।"
+        reading: "mere vāl lamme han."
+        ipa: "meːɾeː ʋaːl ləmːeː ɦən"
+        bases: [{ word: "ਲੰਮੇ", ref: "pa-1105" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੇ ਵਾਲ ਕਾਲ਼ੇ ਹਨ।"
+        reading: "us de vāl kāḷe han."
+        ipa: "ʊs d̪eː ʋaːl kaːɭeː ɦən"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਕਾਲ਼ੇ", ref: "pa-0044" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5102"
+    target: "ਚਿਹਰਾ"
+    target_scripts: { shahmukhi: "چہرہ" }
+    reading: "cihrā"
+    ipa: "tʃeː˥ɾaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦਾ ਚਿਹਰਾ ਸੋਹਣਾ ਹੈ।"
+        reading: "us dā cihrā sohṇā hai."
+        ipa: "ʊs d̪aː tʃeː˥ɾaː soː˥ɳaː ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਚਿਹਰਾ ਧੋਂਦਾ ਹਾਂ।"
+        reading: "maiṁ cihrā dhoṁdā hāṁ."
+        ipa: "mɛ̃ː tʃeː˥ɾaː t̪oː˥˩nd̪aː ɦãː"
+        bases: [{ word: "ਧੋਂਦਾ", ref: "pa-1176" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5103"
+    target: "ਅੱਖ"
+    target_scripts: { shahmukhi: "اَکّھ" }
+    reading: "akkh"
+    ipa: "əkʰː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਅੱਖਾਂ ਨਾਲ ਦੇਖਦਾ ਹਾਂ।"
+        reading: "maiṁ akkhāṁ nāl dekhdā hāṁ."
+        ipa: "mɛ̃ː əkʰːãː naːl d̪eːkʰd̪aː ɦãː"
+        bases: [{ word: "ਅੱਖਾਂ", base: "ਅੱਖ", reading: "akkh" }, { word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀਆਂ ਅੱਖਾਂ ਕਾਲ਼ੀਆਂ ਹਨ।"
+        reading: "us dīāṁ akkhāṁ kāḷīāṁ han."
+        ipa: "ʊs d̪iːãː əkʰːãː kaːɭiːãː ɦən"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀਆਂ", ref: "pa-3006" }, { word: "ਅੱਖਾਂ", base: "ਅੱਖ", reading: "akkh" }, { word: "ਕਾਲ਼ੀਆਂ", ref: "pa-0044" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - ref: "pa-0038"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5105"
+    target: "ਨੱਕ"
+    target_scripts: { shahmukhi: "نَکّ" }
+    reading: "nakk"
+    ipa: "nəkː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਨੱਕ ਛੋਟਾ ਹੈ।"
+        reading: "merā nakk choṭā hai."
+        ipa: "meːɾaː nəkː tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦਾ ਨੱਕ ਲੰਮਾ ਹੈ।"
+        reading: "us dā nakk lammā hai."
+        ipa: "ʊs d̪aː nəkː ləmːaː ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0056"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5107"
+    target: "ਦੰਦ"
+    target_scripts: { shahmukhi: "دند" }
+    reading: "dand"
+    ipa: "d̪ənd̪"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਦੰਦ ਠੀਕ ਹਨ।"
+        reading: "mere dand ṭhīk han."
+        ipa: "meːɾeː d̪ənd̪ ʈʰiːk ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਦੰਦ ਸਾਫ਼ ਕਰਦਾ ਹਾਂ।"
+        reading: "maiṁ dand sāf kardā hāṁ."
+        ipa: "mɛ̃ː d̪ənd̪ saːf kəɾd̪aː ɦãː"
+        bases: [{ word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5108"
+    target: "ਜੀਭ"
+    target_scripts: { shahmukhi: "جِیبھ" }
+    reading: "jībh"
+    ipa: "dʒiː˥b"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਜੀਭ ਮੂੰਹ ਵਿੱਚ ਹੈ।"
+        reading: "jībh mūṁh vicc hai."
+        ipa: "dʒiː˥b mũː˥ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਚੇ ਦੀ ਜੀਭ ਛੋਟੀ ਹੈ।"
+        reading: "bacce dī jībh choṭī hai."
+        ipa: "bətʃːeː d̪iː dʒiː˥b tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5109"
+    target: "ਗਰਦਨ"
+    target_scripts: { shahmukhi: "گَرْدَن" }
+    reading: "gardan"
+    ipa: "ɡəɾd̪ən"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਗਰਦਨ ਲੰਮੀ ਹੈ।"
+        reading: "merī gardan lammī hai."
+        ipa: "meːɾiː ɡəɾd̪ən ləmːiː ɦɛː"
+        bases: [{ word: "ਲੰਮੀ", ref: "pa-1105" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਗਰਦਨ ਉੱਤੇ ਹੱਥ ਰੱਖਦੀ ਹੈ।"
+        reading: "uh gardan utte hatth rakkhdī hai."
+        ipa: "oː˥ ɡəɾd̪ən ʊt̪ːeː ɦət̪ʰː ɾəkʰːd̪iː ɦɛː"
+        bases: [{ word: "ਰੱਖਦੀ", ref: "pa-1039" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5110"
+    target: "ਮੋਢਾ"
+    target_scripts: { shahmukhi: "موڈھا" }
+    reading: "moḍhā"
+    ipa: "moː˥ɖaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਮੋਢੇ ਚੌੜੇ ਹਨ।"
+        reading: "mere moḍhe cauṛe han."
+        ipa: "meːɾeː moː˥ɖeː tʃɔːɽeː ɦən"
+        bases: [{ word: "ਮੋਢੇ", base: "ਮੋਢਾ", reading: "moḍhā" }, { word: "ਚੌੜੇ", ref: "pa-1136" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਥੈਲਾ ਮੋਢੇ ਉੱਤੇ ਚੁੱਕਦਾ ਹੈ।"
+        reading: "uh thailā moḍhe utte cukkdā hai."
+        ipa: "oː˥ t̪ʰɛːlaː moː˥ɖeː ʊt̪ːeː tʃʊkːd̪aː ɦɛː"
+        bases: [{ word: "ਮੋਢੇ", base: "ਮੋਢਾ", reading: "moḍhā" }, { word: "ਚੁੱਕਦਾ", ref: "pa-1183" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5111"
+    target: "ਬਾਂਹ"
+    target_scripts: { shahmukhi: "بانہہ" }
+    reading: "bāṁh"
+    ipa: "bãː˥"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਬਾਂਹ ਲੰਮੀ ਹੈ।"
+        reading: "merī bāṁh lammī hai."
+        ipa: "meːɾiː bãː˥ ləmːiː ɦɛː"
+        bases: [{ word: "ਲੰਮੀ", ref: "pa-1105" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਬਾਂਹ ਮਜ਼ਬੂਤ ਹੈ।"
+        reading: "us dī bāṁh mazbūt hai."
+        ipa: "ʊs d̪iː bãː˥ məzbuːt̪ ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0061"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5113"
+    target: "ਉਂਗਲ"
+    target_scripts: { shahmukhi: "انگل" }
+    reading: "uṁgal"
+    ipa: "ʊŋɡəl"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹੱਥ ਵਿੱਚ ਪੰਜ ਉਂਗਲਾਂ ਹਨ।"
+        reading: "hatth vicc pañj uṁglāṁ han."
+        ipa: "ɦət̪ʰː ʋɪtʃː pəɲdʒ ʊŋɡlãː ɦən"
+        bases: [{ word: "ਉਂਗਲਾਂ", base: "ਉਂਗਲ", reading: "uṁgal" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਇੱਕ ਉਂਗਲ ਛੋਟੀ ਹੈ।"
+        reading: "merī ikk uṁgal choṭī hai."
+        ipa: "meːɾiː ɪkː ʊŋɡəl tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5114"
+    target: "ਨਹੁੰ"
+    target_scripts: { shahmukhi: "نَون٘ہہ" }
+    alt_target: ["ਨਹੂੰ"]
+    reading: "nahuṁ"
+    ipa: "nɔ̃ː˥"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਨਹੁੰ ਛੋਟੇ ਹਨ।"
+        reading: "mere nahuṁ choṭe han."
+        ipa: "meːɾeː nɔ̃ː˥ tʃʰoːʈeː ɦən"
+        bases: [{ word: "ਛੋਟੇ", ref: "pa-0043" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਨਹੁੰ ਕੱਟਦਾ ਹੈ।"
+        reading: "uh nahuṁ kaṭṭdā hai."
+        ipa: "oː˥ nɔ̃ː˥ kəʈːd̪aː ɦɛː"
+        bases: [{ word: "ਕੱਟਦਾ", ref: "pa-1186" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5115"
+    target: "ਛਾਤੀ"
+    reading: "chātī"
+    ipa: "tʃʰaːt̪iː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਛਾਤੀ ਚੌੜੀ ਹੈ।"
+        reading: "merī chātī cauṛī hai."
+        ipa: "meːɾiː tʃʰaːt̪iː tʃɔːɽiː ɦɛː"
+        bases: [{ word: "ਚੌੜੀ", ref: "pa-1136" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਛਾਤੀ ਉੱਤੇ ਹੱਥ ਰੱਖਦਾ ਹੈ।"
+        reading: "uh chātī utte hatth rakkhdā hai."
+        ipa: "oː˥ tʃʰaːt̪iː ʊt̪ːeː ɦət̪ʰː ɾəkʰːd̪aː ɦɛː"
+        bases: [{ word: "ਰੱਖਦਾ", ref: "pa-1039" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5116"
+    target: "ਪੇਟ"
+    target_scripts: { shahmukhi: "پیٹ" }
+    reading: "peṭ"
+    ipa: "peːʈ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਪੇਟ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "merā peṭ k͟hālī hai."
+        ipa: "meːɾaː peːʈ xaːliː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਚੇ ਦਾ ਪੇਟ ਵੱਡਾ ਹੈ।"
+        reading: "bacce dā peṭ vaḍḍā hai."
+        ipa: "bətʃːeː d̪aː peːʈ ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0050"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5118"
+    target: "ਪਿੱਠ"
+    target_scripts: { shahmukhi: "پٹھ" }
+    reading: "piṭṭh"
+    ipa: "pɪʈʰː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਪਿੱਠ ਚੌੜੀ ਹੈ।"
+        reading: "merī piṭṭh cauṛī hai."
+        ipa: "meːɾiː pɪʈʰː tʃɔːɽiː ɦɛː"
+        bases: [{ word: "ਚੌੜੀ", ref: "pa-1136" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਪਿੱਠ ਉੱਤੇ ਥੈਲਾ ਚੁੱਕਦਾ ਹੈ।"
+        reading: "uh piṭṭh utte thailā cukkdā hai."
+        ipa: "oː˥ pɪʈʰː ʊt̪ːeː t̪ʰɛːlaː tʃʊkːd̪aː ɦɛː"
+        bases: [{ word: "ਚੁੱਕਦਾ", ref: "pa-1183" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5119"
+    target: "ਕਮਰ"
+    target_scripts: { shahmukhi: "کمر" }
+    reading: "kamar"
+    ipa: "kəməɾ"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਕਮਰ ਪਤਲੀ ਹੈ।"
+        reading: "merī kamar patlī hai."
+        ipa: "meːɾiː kəməɾ pət̪liː ɦɛː"
+        bases: [{ word: "ਪਤਲੀ", ref: "pa-1109" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਕਮਰ ਮਜ਼ਬੂਤ ਹੈ।"
+        reading: "us dī kamar mazbūt hai."
+        ipa: "ʊs d̪iː kəməɾ məzbuːt̪ ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0035"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5121"
+    target: "ਗੋਡਾ"
+    target_scripts: { shahmukhi: "گوڈا" }
+    reading: "goḍā"
+    ipa: "ɡoːɖaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਗੋਡੇ ਮਜ਼ਬੂਤ ਹਨ।"
+        reading: "mere goḍe mazbūt han."
+        ipa: "meːɾeː ɡoːɖeː məzbuːt̪ ɦən"
+        bases: [{ word: "ਗੋਡੇ", base: "ਗੋਡਾ", reading: "goḍā" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੇਰਾ ਗੋਡਾ ਠੀਕ ਹੈ।"
+        reading: "merā goḍā ṭhīk hai."
+        ipa: "meːɾaː ɡoːɖaː ʈʰiːk ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0062"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5123"
+    target: "ਅੰਗੂਠਾ"
+    target_scripts: { shahmukhi: "انگوٹھا" }
+    reading: "aṅgūṭhā"
+    ipa: "əŋɡuːʈʰaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਅੰਗੂਠਾ ਹੈ।"
+        reading: "ih merā aṅgūṭhā hai."
+        ipa: "eː˥ meːɾaː əŋɡuːʈʰaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਅੰਗੂਠਾ ਉਂਗਲ ਤੋਂ ਮੋਟਾ ਹੈ।"
+        reading: "aṅgūṭhā uṁgal toṁ moṭā hai."
+        ipa: "əŋɡuːʈʰaː ʊŋɡəl t̪õː moːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5124"
+    target: "ਦਿਲ"
+    target_scripts: { shahmukhi: "دِل" }
+    reading: "dil"
+    ipa: "d̪ɪl"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦਾ ਦਿਲ ਵੱਡਾ ਹੈ।"
+        reading: "us dā dil vaḍḍā hai."
+        ipa: "ʊs d̪aː d̪ɪl ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਦਿਲ ਛਾਤੀ ਵਿੱਚ ਹੈ।"
+        reading: "dil chātī vicc hai."
+        ipa: "d̪ɪl tʃʰaːt̪iː ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5125"
+    target: "ਖ਼ੂਨ"
+    target_scripts: { shahmukhi: "خون" }
+    alt_target: ["ਖੂਨ"]
+    reading: "k͟hūn"
+    ipa: "xuːn"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹੱਥ ਉੱਤੇ ਖ਼ੂਨ ਹੈ।"
+        reading: "hatth utte k͟hūn hai."
+        ipa: "ɦət̪ʰː ʊt̪ːeː xuːn ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸਰੀਰ ਵਿੱਚ ਖ਼ੂਨ ਹੈ।"
+        reading: "sarīr vicc k͟hūn hai."
+        ipa: "səɾiːɾ ʋɪtʃː xuːn ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5126"
+    target: "ਹੱਡੀ"
+    target_scripts: { shahmukhi: "ہَڈّی" }
+    reading: "haḍḍī"
+    ipa: "ɦəɖːiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬੁੱਢੇ ਦੀਆਂ ਹੱਡੀਆਂ ਕਮਜ਼ੋਰ ਹਨ।"
+        reading: "buḍḍhe dīāṁ haḍḍīāṁ kamzor han."
+        ipa: "bʊ˥ɖːeː d̪iːãː ɦəɖːiːãː kəmzoːɾ ɦən"
+        bases: [{ word: "ਬੁੱਢੇ", ref: "pa-1113" }, { word: "ਦੀਆਂ", ref: "pa-3006" }, { word: "ਹੱਡੀਆਂ", base: "ਹੱਡੀ", reading: "haḍḍī" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਹੱਡੀ ਮਜ਼ਬੂਤ ਹੈ।"
+        reading: "haḍḍī mazbūt hai."
+        ipa: "ɦəɖːiː məzbuːt̪ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5127"
+    target: "ਚਮੜੀ"
+    target_scripts: { shahmukhi: "چَمْڑِی" }
+    reading: "camṛī"
+    ipa: "tʃəmɽiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਚਮੜੀ ਗਰਮ ਹੈ।"
+        reading: "merī camṛī garam hai."
+        ipa: "meːɾiː tʃəmɽiː ɡəɾəm ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਚੇ ਦੀ ਚਮੜੀ ਸਾਫ਼ ਹੈ।"
+        reading: "bacce dī camṛī sāf hai."
+        ipa: "bətʃːeː d̪iː tʃəmɽiː saːf ɦɛː"
+        bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5128"
+    target: "ਦਿਮਾਗ਼"
+    target_scripts: { shahmukhi: "دماغ" }
+    reading: "dimāġ"
+    ipa: "d̪ɪmaːɣ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦਾ ਦਿਮਾਗ਼ ਤੇਜ਼ ਹੈ।"
+        reading: "us dā dimāġ tez hai."
+        ipa: "ʊs d̪aː d̪ɪmaːɣ t̪eːz ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਦਿਮਾਗ਼ ਸਿਰ ਵਿੱਚ ਹੈ।"
+        reading: "dimāġ sir vicc hai."
+        ipa: "d̪ɪmaːɣ sɪɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5129"
+    target: "ਸਰੀਰ"
+    target_scripts: { shahmukhi: "سریر" }
+    reading: "sarīr"
+    ipa: "səɾiːɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਸਰੀਰ ਮਜ਼ਬੂਤ ਹੈ।"
+        reading: "merā sarīr mazbūt hai."
+        ipa: "meːɾaː səɾiːɾ məzbuːt̪ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦਾ ਸਰੀਰ ਕਮਜ਼ੋਰ ਹੈ।"
+        reading: "us dā sarīr kamzor hai."
+        ipa: "ʊs d̪aː səɾiːɾ kəmzoːɾ ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5130"
+    target: "ਠੋਡੀ"
+    target_scripts: { shahmukhi: "ٹھوڈی" }
+    reading: "ṭhoḍī"
+    ipa: "ʈʰoːɖiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਠੋਡੀ ਛੋਟੀ ਹੈ।"
+        reading: "us dī ṭhoḍī choṭī hai."
+        ipa: "ʊs d̪iː ʈʰoːɖiː tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਠੋਡੀ ਮੂੰਹ ਦੇ ਹੇਠਾਂ ਹੈ।"
+        reading: "ṭhoḍī mūṁh de heṭhāṁ hai."
+        ipa: "ʈʰoːɖiː mũː˥ d̪eː ɦeːʈʰãː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5131"
+    target: "ਮੱਥਾ"
+    target_scripts: { shahmukhi: "متّھا" }
+    reading: "matthā"
+    ipa: "mət̪ʰːaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਮੱਥਾ ਚੌੜਾ ਹੈ।"
+        reading: "merā matthā cauṛā hai."
+        ipa: "meːɾaː mət̪ʰːaː tʃɔːɽaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੱਥਾ ਅੱਖਾਂ ਦੇ ਉੱਪਰ ਹੈ।"
+        reading: "matthā akkhāṁ de uppar hai."
+        ipa: "mət̪ʰːaː əkʰːãː d̪eː ʊpːəɾ ɦɛː"
+        bases: [{ word: "ਅੱਖਾਂ", ref: "pa-5103" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5132"
+    target: "ਗੱਲ੍ਹ"
+    target_scripts: { shahmukhi: "گلھّ" }
+    reading: "gallh"
+    ipa: "ɡə˥lː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀਆਂ ਗੱਲ੍ਹਾਂ ਮੋਟੀਆਂ ਹਨ।"
+        reading: "us dīāṁ gallhāṁ moṭīāṁ han."
+        ipa: "ʊs d̪iːãː ɡə˥lːãː moːʈiːãː ɦən"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀਆਂ", ref: "pa-3006" }, { word: "ਗੱਲ੍ਹਾਂ", base: "ਗੱਲ੍ਹ", reading: "gallh" }, { word: "ਮੋਟੀਆਂ", ref: "pa-1108" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਗੱਲ੍ਹ ਗਰਮ ਹੈ।"
+        reading: "merī gallh garam hai."
+        ipa: "meːɾiː ɡə˥lː ɡəɾəm ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5133"
+    target: "ਦਾੜ੍ਹੀ"
+    target_scripts: { shahmukhi: "داڑھی" }
+    reading: "dāṛhī"
+    ipa: "d̪aː˥ɽiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਦਾੜ੍ਹੀ ਲੰਮੀ ਹੈ।"
+        reading: "us dī dāṛhī lammī hai."
+        ipa: "ʊs d̪iː d̪aː˥ɽiː ləmːiː ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਲੰਮੀ", ref: "pa-1105" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰਾ ਭਰਾ ਦਾੜ੍ਹੀ ਰੱਖਦਾ ਹੈ।"
+        reading: "merā bharā dāṛhī rakkhdā hai."
+        ipa: "meːɾaː pə˥˩ɾaː d̪aː˥ɽiː ɾəkʰːd̪aː ɦɛː"
+        bases: [{ word: "ਰੱਖਦਾ", ref: "pa-1039" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5134"
+    target: "ਮੁੱਛ"
+    target_scripts: { shahmukhi: "مُچھّ" }
+    reading: "mucch"
+    ipa: "mʊtʃʰː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਮੁੱਛ ਮੋਟੀ ਹੈ।"
+        reading: "us dī mucch moṭī hai."
+        ipa: "ʊs d̪iː mʊtʃʰː moːʈiː ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਮੋਟੀ", ref: "pa-1108" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੇ ਪਿਤਾ ਦੀ ਮੁੱਛ ਹੈ।"
+        reading: "mere pitā dī mucch hai."
+        ipa: "meːɾeː pɪt̪aː d̪iː mʊtʃʰː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5135"
+    target: "ਕੂਹਣੀ"
+    target_scripts: { shahmukhi: "کُوہݨِی" }
+    reading: "kūhṇī"
+    ipa: "kuː˥ɳiː"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕੂਹਣੀ ਬਾਂਹ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+        reading: "kūhṇī bāṁh de vickār hai."
+        ipa: "kuː˥ɳiː bãː˥ d̪eː ʋɪtʃkaːɾ ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਕੂਹਣੀ ਕਮਜ਼ੋਰ ਹੈ।"
+        reading: "us dī kūhṇī kamzor hai."
+        ipa: "ʊs d̪iː kuː˥ɳiː kəmzoːɾ ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5136"
+    target: "ਗਿੱਟਾ"
+    target_scripts: { shahmukhi: "گِٹّا" }
+    reading: "giṭṭā"
+    ipa: "ɡɪʈːaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਗਿੱਟਾ ਪੈਰ ਦੇ ਉੱਪਰ ਹੈ।"
+        reading: "giṭṭā pair de uppar hai."
+        ipa: "ɡɪʈːaː pɛːɾ d̪eː ʊpːəɾ ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦਾ ਗਿੱਟਾ ਠੀਕ ਹੈ।"
+        reading: "us dā giṭṭā ṭhīk hai."
+        ipa: "ʊs d̪aː ɡɪʈːaː ʈʰiːk ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5137"
+    target: "ਬੁੱਲ੍ਹ"
+    target_scripts: { shahmukhi: "بلھ" }
+    reading: "bullh"
+    ipa: "bʊ˥lː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਬੁੱਲ੍ਹ ਪਤਲੇ ਹਨ।"
+        reading: "mere bullh patle han."
+        ipa: "meːɾeː bʊ˥lː pət̪leː ɦən"
+        bases: [{ word: "ਪਤਲੇ", ref: "pa-1109" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੇ ਬੁੱਲ੍ਹ ਮੋਟੇ ਹਨ।"
+        reading: "us de bullh moṭe han."
+        ipa: "ʊs d̪eː bʊ˥lː moːʈeː ɦən"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਮੋਟੇ", ref: "pa-1108" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5138"
+    target: "ਭਰਵੱਟਾ"
+    target_scripts: { shahmukhi: "بَھرْوَٹّا" }
+    reading: "bharvaṭṭā"
+    ipa: "pə˥˩ɾʋəʈːaː"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਭਰਵੱਟੇ ਮੋਟੇ ਹਨ।"
+        reading: "mere bharvaṭṭe moṭe han."
+        ipa: "meːɾeː pə˥˩ɾʋəʈːeː moːʈeː ɦən"
+        bases: [{ word: "ਭਰਵੱਟੇ", base: "ਭਰਵੱਟਾ", reading: "bharvaṭṭā" }, { word: "ਮੋਟੇ", ref: "pa-1108" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਭਰਵੱਟੇ ਅੱਖਾਂ ਦੇ ਉੱਪਰ ਹਨ।"
+        reading: "bharvaṭṭe akkhāṁ de uppar han."
+        ipa: "pə˥˩ɾʋəʈːeː əkʰːãː d̪eː ʊpːəɾ ɦən"
+        bases: [{ word: "ਭਰਵੱਟੇ", base: "ਭਰਵੱਟਾ", reading: "bharvaṭṭā" }, { word: "ਅੱਖਾਂ", ref: "pa-5103" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਹਨ", ref: "pa-1016" }]
