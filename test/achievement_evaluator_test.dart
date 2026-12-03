@@ -167,14 +167,42 @@ void main() {
       expect(family.earnedAt, log.day(103));
     });
 
-    test('placement credit is no knowledge and no lesson', () {
+    test('placement credit is no answer and no lesson, but a placed card '
+        'counts towards its level (owner, Q4)', () {
       final facts = courseFacts();
       final log = FixtureLog(_start);
       log.credit('zz-201', log.day(1));
       final report = _evaluate(log, facts);
       expect(report['other-first-lesson']!.status, AchievementStatus.locked);
       expect(report['other-answers-1000']!.have, 0);
-      expect(report['level-a1']!.have, 0);
+      expect(report['level-a1']!.have, 1);
+      expect(report['words-100']!.have, 0);
+    });
+
+    test('placed cards earn a set badge from their placement, never as an '
+        'answer, a streak day or a word, and count once when answered '
+        'later', () {
+      final facts = courseFacts();
+      final log = FixtureLog(_start);
+      for (final id in <String>['zz-301', 'zz-302', 'zz-401', 'zz-402']) {
+        log.credit(id, log.day(1));
+      }
+      var report = _evaluate(log, facts);
+      final family = report['set-family']!;
+      expect(family.status, AchievementStatus.earned);
+      expect(family.earnedAt, log.day(1));
+      expect(report['level-a1']!.have, 4);
+      expect(report['other-answers-1000']!.have, 0);
+      expect(report['other-streak-3']!.have, 0);
+      expect(report['other-first-lesson']!.status, AchievementStatus.locked);
+      expect(report['words-100']!.have, 0);
+
+      log.know('zz-301', 10);
+      report = _evaluate(log, facts);
+      expect(report['level-a1']!.have, 4, reason: 'one card, counted once');
+      expect(report['set-family']!.earnedAt, log.day(1));
+      expect(report['words-100']!.have, 1, reason: 'known by answers');
+      expect(report['other-answers-1000']!.have, 2);
     });
 
     test('placement credit merged from another phone after an answer is no '
