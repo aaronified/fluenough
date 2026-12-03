@@ -1,0 +1,188 @@
+schema: 1
+id: "ne-location"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-2000"
+    target: "मा"
+    reading: "mā"
+    ipa: "maː"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घरमा पानी छ।"
+        reading: "gharmā pānī cha."
+        ipa: "ɡʱʌrmaː paːni t͡sʰʌ"
+        bases:
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2001"
+    target: "देखि"
+    reading: "dekhi"
+    ipa: "d̪ekʰi"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-2002"
+    target: "सम्म"
+    reading: "samma"
+    ipa: "sʌmmʌ"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-2003"
+    target: "तिर"
+    reading: "tira"
+    ipa: "t̪irʌ"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-2004"
+    target: "नजिक"
+    reading: "najik"
+    ipa: "nʌd͡zik"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर नजिक छ।"
+        reading: "ghar najik cha."
+        ipa: "ɡʱʌr nʌd͡zik t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "नजिक", base: "नजिक", reading: "najik" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2005"
+    target: "ठाउँ"
+    reading: "ṭhāũ"
+    ipa: "ʈʰaːũ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो ठाउँ राम्रो छ।"
+        reading: "yo ṭhāũ rāmro cha."
+        ipa: "jo ʈʰaːũ raːmro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "ठाउँ", base: "ठाउँ", reading: "ṭhāũ" }
+          - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2006"
+    target: "दिशा"
+    reading: "diśā"
+    ipa: "d̪isaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-2007"
+    target: "भुइँ"
+    reading: "bhuĩ"
+    ipa: "bʱuĩ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "भुइँमा पानी छ।"
+        reading: "bhuĩmā pānī cha."
+        ipa: "bʱuĩmaː paːni t͡sʰʌ"
+        bases:
+          - { word: "भुइँमा", base: "भुइँ", reading: "bhuĩ" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2008"
+    target: "सँग"
+    reading: "sam̐ga"
+    ipa: "sʌ̃ɡʌ"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तपाईंसँग पानी छ।"
+        reading: "tapāīṁsam̐ga pānī cha."
+        ipa: "t̪ʌpaːĩsʌ̃ɡʌ paːni t͡sʰʌ"
+        bases:
+          - { word: "तपाईंसँग", base: "तपाईं", reading: "tapāīṁ" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2009"
+    target: "लागि"
+    reading: "lāgi"
+    ipa: "laːɡi"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तपाईंको लागि पानी हो।"
+        reading: "tapāīṁko lāgi pānī ho."
+        ipa: "t̪ʌpaːĩko laːɡi paːni ɦo"
+        bases:
+          - { word: "तपाईंको", base: "तपाईं", reading: "tapāīṁ" }
+          - { word: "लागि", base: "लागि", reading: "lāgi" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2010"
+    target: "लाई"
+    reading: "lāī"
+    ipa: "laːi"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "बच्चालाई पानी छ।"
+        reading: "baccālāī pānī cha."
+        ipa: "bʌt͡st͡saːlaːi paːni t͡sʰʌ"
+        bases:
+          - { word: "बच्चालाई", base: "बच्चा", reading: "baccā" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2011"
+    target: "भन्दा"
+    reading: "bhandā"
+    ipa: "bʱʌnd̪aː"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर त्यो भन्दा ठूलो छ।"
+        reading: "yo ghar tyo bhandā ṭhūlo cha."
+        ipa: "jo ɡʱʌr t̪jo bʱʌnd̪aː ʈʰulo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
+          - { word: "भन्दा", base: "भन्दा", reading: "bhandā" }
+          - { word: "ठूलो", base: "ठूलो", reading: "ṭhūlo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2012"
+    target: "ले"
+    reading: "le"
+    ipa: "le"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
