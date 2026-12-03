@@ -1,0 +1,357 @@
+schema: 1
+id: "ne-time"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1900"
+    target: "बिहान"
+    reading: "bihān"
+    ipa: "biɦaːn"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज बिहान हो।"
+        reading: "āj bihān ho."
+        ipa: "aːd͡z biɦaːn ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "बिहान", base: "बिहान", reading: "bihān" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1901"
+    target: "दिउँसो"
+    reading: "diũso"
+    ipa: "d̪iũso"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज दिउँसो हो।"
+        reading: "āj diũso ho."
+        ipa: "aːd͡z d̪iũso ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "दिउँसो", base: "दिउँसो", reading: "diũso" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1902"
+    target: "बेलुका"
+    reading: "belukā"
+    ipa: "belukaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज बेलुका हो।"
+        reading: "āj belukā ho."
+        ipa: "aːd͡z belukaː ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "बेलुका", base: "बेलुका", reading: "belukā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1903"
+    target: "रात"
+    reading: "rāt"
+    ipa: "raːt̪"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "रात हो।"
+        reading: "rāt ho."
+        ipa: "raːt̪ ɦo"
+        bases:
+          - { word: "रात", base: "रात", reading: "rāt" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1904"
+    target: "दिन"
+    reading: "din"
+    ipa: "d̪in"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1905"
+    target: "हप्ता"
+    reading: "haptā"
+    ipa: "ɦʌpt̪aː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो हप्ता राम्रो छ।"
+        reading: "yo haptā rāmro cha."
+        ipa: "jo ɦʌpt̪aː raːmro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "हप्ता", base: "हप्ता", reading: "haptā" }
+          - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1906"
+    target: "महिना"
+    reading: "mahinā"
+    ipa: "mʌɦinaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो महिना राम्रो छ।"
+        reading: "yo mahinā rāmro cha."
+        ipa: "jo mʌɦinaː raːmro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "महिना", base: "महिना", reading: "mahinā" }
+          - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1907"
+    target: "बर्ष"
+    reading: "barṣa"
+    ipa: "bʌrsʌ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बर्ष राम्रो छ।"
+        reading: "yo barṣa rāmro cha."
+        ipa: "jo bʌrsʌ raːmro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बर्ष", base: "बर्ष", reading: "barṣa" }
+          - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1908"
+    target: "घण्टा"
+    reading: "ghaṇṭā"
+    ipa: "ɡʱʌnʈaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "एक घण्टा छ।"
+        reading: "ek ghaṇṭā cha."
+        ipa: "ek ɡʱʌnʈaː t͡sʰʌ"
+        bases:
+          - { word: "एक", base: "एक", reading: "ek" }
+          - { word: "घण्टा", base: "घण्टा", reading: "ghaṇṭā" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1909"
+    target: "समय"
+    reading: "samaya"
+    ipa: "sʌmʌjʌ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "समय हो।"
+        reading: "samaya ho."
+        ipa: "sʌmʌjʌ ɦo"
+        bases:
+          - { word: "समय", base: "समय", reading: "samaya" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1910"
+    target: "घडी"
+    reading: "ghaḍī"
+    ipa: "ɡʱʌɖi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घडी हो।"
+        reading: "yo ghaḍī ho."
+        ipa: "jo ɡʱʌɖi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घडी", base: "घडी", reading: "ghaḍī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1911"
+    target: "बजे"
+    reading: "baje"
+    ipa: "bʌd͡ze"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तीन बजे हो।"
+        reading: "tīn baje ho."
+        ipa: "t̪in bʌd͡ze ɦo"
+        bases:
+          - { word: "तीन", base: "तीन", reading: "tīn" }
+          - { word: "बजे", base: "बजे", reading: "baje" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1912"
+    target: "सोमबार"
+    reading: "sombār"
+    ipa: "sombaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज सोमबार हो।"
+        reading: "āj sombār ho."
+        ipa: "aːd͡z sombaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "सोमबार", base: "सोमबार", reading: "sombār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज सोमबार हो?"
+        reading: "āj sombār ho?"
+        ipa: "aːd͡z sombaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "सोमबार", base: "सोमबार", reading: "sombār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1913"
+    target: "मङ्गलबार"
+    reading: "maṅgalbār"
+    ipa: "mʌŋɡʌlbaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज मङ्गलबार हो।"
+        reading: "āj maṅgalbār ho."
+        ipa: "aːd͡z mʌŋɡʌlbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "मङ्गलबार", base: "मङ्गलबार", reading: "maṅgalbār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज मङ्गलबार हो?"
+        reading: "āj maṅgalbār ho?"
+        ipa: "aːd͡z mʌŋɡʌlbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "मङ्गलबार", base: "मङ्गलबार", reading: "maṅgalbār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1914"
+    target: "बुधबार"
+    reading: "budhabār"
+    ipa: "bud̪ʱʌbaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज बुधबार हो।"
+        reading: "āj budhabār ho."
+        ipa: "aːd͡z bud̪ʱʌbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "बुधबार", base: "बुधबार", reading: "budhabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज बुधबार हो?"
+        reading: "āj budhabār ho?"
+        ipa: "aːd͡z bud̪ʱʌbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "बुधबार", base: "बुधबार", reading: "budhabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1915"
+    target: "बिहिबार"
+    reading: "bihibār"
+    ipa: "biɦibaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज बिहिबार हो।"
+        reading: "āj bihibār ho."
+        ipa: "aːd͡z biɦibaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "बिहिबार", base: "बिहिबार", reading: "bihibār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज बिहिबार हो?"
+        reading: "āj bihibār ho?"
+        ipa: "aːd͡z biɦibaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "बिहिबार", base: "बिहिबार", reading: "bihibār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1916"
+    target: "शुक्रबार"
+    reading: "śukrabār"
+    ipa: "sukrʌbaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज शुक्रबार हो।"
+        reading: "āj śukrabār ho."
+        ipa: "aːd͡z sukrʌbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "शुक्रबार", base: "शुक्रबार", reading: "śukrabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज शुक्रबार हो?"
+        reading: "āj śukrabār ho?"
+        ipa: "aːd͡z sukrʌbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "शुक्रबार", base: "शुक्रबार", reading: "śukrabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1917"
+    target: "शनिबार"
+    reading: "śanibār"
+    ipa: "sʌnibaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज शनिबार हो।"
+        reading: "āj śanibār ho."
+        ipa: "aːd͡z sʌnibaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "शनिबार", base: "शनिबार", reading: "śanibār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज शनिबार हो?"
+        reading: "āj śanibār ho?"
+        ipa: "aːd͡z sʌnibaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "शनिबार", base: "शनिबार", reading: "śanibār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1918"
+    target: "आइतबार"
+    reading: "āitabār"
+    ipa: "aːit̪ʌbaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज आइतबार हो।"
+        reading: "āj āitabār ho."
+        ipa: "aːd͡z aːit̪ʌbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "आइतबार", base: "आइतबार", reading: "āitabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "आज आइतबार हो?"
+        reading: "āj āitabār ho?"
+        ipa: "aːd͡z aːit̪ʌbaːr ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "आइतबार", base: "आइतबार", reading: "āitabār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
