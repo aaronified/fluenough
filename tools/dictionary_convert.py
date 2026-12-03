@@ -95,13 +95,28 @@ def _form_tags(tags: object) -> list[str]:
     return sorted({t for t in tags if isinstance(t, str)}) if isinstance(tags, list) else []
 
 
-def convert_forms(rec: dict, cfg: dict, word: str) -> list[list]:
+def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[list]:
     """The forms table rows of one record: [form, [tags]]."""
     drop = set(cfg["filters"]["drop_form_tags"])
+    # `filters.form_strip` (optional): patterns removed from a form's text, for
+    # a source that writes a note after the form (Bengali's `মাসটি (maśṭa
+    # (colloquial), maśṭi (formal))`).
+    strip = [re.compile(p) for p in cfg["filters"].get("form_strip", [])]
+    # `filters.forms_in_script` (optional, default false): a form with a letter
+    # outside the config's scripts is dropped (table notes and romanisations a
+    # source writes in the forms list).
+    in_script = bool(cfg["filters"].get("forms_in_script"))
     rows: list[list] = []
     seen = set()
     for f in rec.get("forms") or []:
-        form = dl.nfc(f.get("form", "")).strip()
+        form = dl.nfc(f.get("form", ""))
+        for pat in strip:
+            form = pat.sub("", form)
+        form = form.strip()
+        if in_script and form and not dl.script_ok(form, cfg):
+            if skips is not None:
+                skips.add("form dropped: not in the language's script", form)
+            continue
         tags = _form_tags(f.get("tags"))
         if not form or form == "-" or form == word and not tags:
             continue
@@ -200,7 +215,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         e["s"].extend(senses)
         e["_gender"] |= genders
         have = {(f[0], tuple(f[1])) for f in e["fm"]}
-        for row in convert_forms(rec, cfg, word):
+        for row in convert_forms(rec, cfg, word, skips):
             if (row[0], tuple(row[1])) not in have:
                 e["fm"].append(row)
                 have.add((row[0], tuple(row[1])))

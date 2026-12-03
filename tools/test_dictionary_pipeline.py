@@ -377,6 +377,46 @@ def build_fixture_pack(tmp: Path, cfg: dict | None = None):
     return cfg, manifest, report, out
 
 
+class BengaliTest(unittest.TestCase):
+    """The proof run of the pipeline: a second language, with only its config
+    (tools/dictionary_langs/bn.yaml). What it needed beyond a config is tested
+    here: an Indic script's marks are letters."""
+
+    def setUp(self):
+        self.cfg = dl.load_config("bn")
+
+    def test_collation_orders_syllables_and_keeps_the_nukta_letter_together(self):
+        col = dl.Collator(self.cfg)
+        words = ["কাল", "কলম", "কখন", "অংশ", "অক্ষর", "পড়া", "পথ", "আম"]
+        self.assertEqual(sorted(words, key=col.key),
+                         ["অংশ", "অক্ষর", "আম", "কখন", "কলম", "কাল", "পড়া", "পথ"])
+        # The nukta letter is one unit (base + U+09BC), so পড়া has the letter ড়.
+        self.assertEqual(col.letter("ড়াক"), "ড়")
+        self.assertEqual(col.letter("ক্ষমা"), "ক")
+
+    def test_search_keys_keep_marks_and_a_latin_reading_is_found_without_its_marks(self):
+        self.assertEqual(dl.fold("পড়ে", self.cfg), "পড়ে")
+        self.assertEqual(dl.reading_keys("bhāt", self.cfg), ["bhāt", "bhat"])
+        self.assertEqual(dl.reading_keys("pôṛe", self.cfg), ["pôṛe", "pore"])
+        # Where marks are stripped anyway there is one key.
+        self.assertEqual(dl.reading_keys("Niño", dl.load_config("es")), ["nino"])
+
+    def test_a_bengali_word_is_not_cut_at_its_vowel_signs(self):
+        self.assertEqual(dx.words("আমি ভাত খাই, পড়া হয়!"), ["আমি", "ভাত", "খাই", "পড়া", "হয়"])
+        self.assertEqual(dx.words("¿Por qué?"), ["por", "qué"])
+
+    def test_forms_lose_their_notes_and_romanisations(self):
+        rec = {"forms": [
+            {"form": "মাসটি (maśṭa (colloquial), maśṭi (formal))", "tags": ["definite", "singular"]},
+            {"form": "তারাকে  / tarake", "tags": ["objective"]},
+            {"form": "Objective Note: In some dialects"},
+            {"form": "maś", "tags": ["romanization"]},
+            {"form": "মাসের", "tags": ["genitive"]}]}
+        rows = dc.convert_forms(rec, self.cfg, "মাস")
+        self.assertEqual(rows, [["মাসটি", ["definite", "singular"]], ["তারাকে", ["objective"]],
+                                ["মাসের", ["genitive"]]])
+
+
 class PackTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

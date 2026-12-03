@@ -15,6 +15,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+import re
 import resource
 import sys
 import time
@@ -104,6 +105,15 @@ def check_config(cfg: object, where: object = "config") -> None:
          "filters.pos must map kaikki's parts of speech to short codes")
     for key in ("drop_sense_tags", "drop_form_tags"):
         need(isinstance(flt.get(key), list), f"filters.{key} must be a list")
+    need(isinstance(flt.get("forms_in_script", False), bool), "filters.forms_in_script must be true or false")
+    strip = flt.get("form_strip", [])
+    need(isinstance(strip, list) and all(isinstance(x, str) for x in strip),
+         "filters.form_strip must be a list of regular expressions")
+    for pat in strip:
+        try:
+            re.compile(pat)
+        except re.error as e:
+            raise ConfigError(f"{where}: filters.form_strip {pat!r}: {e}") from e
     for key in ("max_senses", "max_examples_per_sense", "max_examples_per_entry",
                 "example_max_chars", "max_forms", "max_related",
                 "etymology_max_chars"):
@@ -139,6 +149,16 @@ def fold(text: str, cfg: dict) -> str:
     if cfg["search"]["lowercase"]:
         s = s.lower()
     return unicodedata.normalize("NFC", s)
+
+
+def reading_keys(reading: str, cfg: dict) -> list[str]:
+    """The search keys of an entry's Latin reading: the reading as the language
+    folds text, and the reading with its marks removed. `strip_marks` is for
+    the headword's script (false for the Indic scripts, whose marks are
+    letters), but a reading is Latin text with diacritics (`bhāt`, `pôṛe`) that
+    a learner types without them (`bhat`, `pore`), so both keys are indexed."""
+    plain = fold(reading, {"search": {**cfg["search"], "strip_marks": True}})
+    return list(dict.fromkeys([fold(reading, cfg), plain]))
 
 
 def ukey(text: str) -> bytes:

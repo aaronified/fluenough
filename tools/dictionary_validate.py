@@ -241,7 +241,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
             prev = key
             hk = [dl.fold(e["h"], fcfg)] + [dl.fold(x, fcfg) for x in e.get("hf", [])]
             if "rd" in e:
-                hk.append(dl.fold(e["rd"], fcfg))
+                hk.extend(dl.reading_keys(e["rd"], fcfg))
             for k in dict.fromkeys(hk):
                 expected.add((k, n, "h"))
             for form, t in e.get("fm", []):
