@@ -176,30 +176,56 @@ def fetch_wiktionary(cfg: dict, out: Path, source: str | None) -> dict:
 
 def stream_bz2_lines(url: str, retries: int = 4):
     """The lines of a .bz2 file at [url] (or a local path), decompressed as it
-    arrives; a failed transfer starts over (these files are small)."""
+    arrives. Every stream of a multi-stream file is read (pbzip2 writes
+    several), and the file must end exactly at the end of a stream and, when
+    the server states its size, at that many bytes: a cut connection or a
+    truncated file raises OSError. Before the first line has been given out the
+    transfer starts over (up to [retries] times); after it, the error goes to
+    the caller, so a short file is never taken for the whole one."""
     for attempt in range(retries + 1):
         n = 0
         try:
-            dec = bz2.BZ2Decompressor()
-            buf = b""
             src = open(url, "rb") if "://" not in url else _open(url, 0)
             with src as r:
-                while not dec.eof:
+                total = None
+                if "://" in url:
+                    cl = r.headers.get("Content-Length")
+                    if cl and cl.isdigit() and not r.headers.get("Content-Encoding"):
+                        total = int(cl)
+                dec = bz2.BZ2Decompressor()
+                fed = 0          # bytes given to the current stream's decompressor
+                got = 0          # bytes read from the source
+                buf = b""
+                while True:
                     chunk = r.read(1 << 20)
                     if not chunk:
                         break
-                    buf += dec.decompress(chunk)
+                    got += len(chunk)
+                    data = chunk
+                    while data:
+                        fed += len(data)
+                        buf += dec.decompress(data)
+                        if dec.eof:
+                            data = dec.unused_data
+                            dec = bz2.BZ2Decompressor()
+                            fed = 0
+                        else:
+                            data = b""
                     parts = buf.split(b"\n")
                     buf = parts.pop()
                     for line in parts:
                         n += 1
                         yield line.decode("utf-8")
+                if fed:
+                    raise OSError("the .bz2 stream is cut off before its end")
+                if total is not None and got != total:
+                    raise OSError(f"the transfer ended at byte {got} of {total}")
             if buf:
                 yield buf.decode("utf-8")
             return
-        except (OSError, urllib.error.URLError, EOFError) as e:
+        except (OSError, urllib.error.URLError, EOFError, ValueError) as e:
             if n or attempt == retries:
-                raise
+                raise OSError(str(e)) from e
             dl.say(f"fetch: {e}; trying again ({attempt + 1}/{retries})")
             time.sleep(2 * (attempt + 1))
 

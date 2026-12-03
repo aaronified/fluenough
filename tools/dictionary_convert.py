@@ -130,20 +130,29 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     return rows
 
 
-def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str):
-    """(senses, redirects, gender set) of one record. A sense that is a form
-    of another word is a redirect: (base word, kind, tags)."""
+def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
+    """(senses, redirects, gender set, (senses seen, senses dropped for a
+    sensitive tag)) of one record. A sense that is a form of another word is a
+    redirect: (base word, kind, tags). An example the blocker refuses is dropped
+    (see `dl.Blocker`); the sense stays."""
     flt = cfg["filters"]
     drop = flt["drop_sense_tags"]
+    sensitive = (cfg.get("examples") or {}).get("sensitive_tags", [])
+    n_seen = n_sensitive = 0
     senses: list[dict] = []
     redirects: list[tuple[str, str, list[str]]] = []
     genders: set[str] = set()
     for s in rec.get("senses") or []:
         tags = [t for t in s.get("tags") or [] if isinstance(t, str)]
         # Tags and the raw tags (the source's own words) are judged alike.
-        bad = dl.dropped_tags(tags + [t for t in s.get("raw_tags") or [] if isinstance(t, str)], drop)
+        all_tags = tags + [t for t in s.get("raw_tags") or [] if isinstance(t, str)]
+        bad = dl.dropped_tags(all_tags, drop)
+        if not (s.get("form_of") or s.get("alt_of")):
+            n_seen += 1
         if bad:
             skips.add(f"sense dropped: tagged {bad[0]}", word)
+            if dl.dropped_tags(all_tags, sensitive):
+                n_sensitive += 1
             continue
         for key, kind in (("form_of", "form"), ("alt_of", "alt")):
             if s.get(key):
@@ -172,6 +181,11 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str):
                     continue
                 if len(text) > flt["example_max_chars"] or len(tr) > flt["example_max_chars"] * 1.3:
                     continue
+                if blocker is not None:
+                    why = blocker.reason(text, "t") or blocker.reason(tr, "tr")
+                    if why:
+                        skips.add("example dropped: a blocked word, link or number", word)
+                        continue
                 exs.append({"t": text, "tr": tr, "s": "w"})
             if exs:
                 sense["ex"] = exs[:flt["max_examples_per_sense"]]
@@ -182,16 +196,20 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str):
         for t in tags:
             if t in GENDER:
                 genders.add(GENDER[t])
-    return senses, redirects, genders
+    return senses, redirects, genders, (n_seen, n_sensitive)
 
 
 def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     flt = cfg["filters"]
     lang_name = cfg["sources"]["wiktionary"]["dump"]
     skips = Skips()
+    blocker = dl.Blocker(cfg)
+    share = (cfg.get("examples") or {}).get("sensitive_share", 0.5)
     entries: dict[tuple[str, str], dict] = {}
     redirects: list[tuple[str, str, str, str, list[str]]] = []   # (form, pos, base, kind, tags)
     n_records = 0
+    seen_n: dict[tuple[str, str], int] = {}
+    sens_n: dict[tuple[str, str], int] = {}
     for rec in records:
         n_records += 1
         word = dl.nfc(rec.get("word", "")).strip()
@@ -202,7 +220,9 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         if not dl.script_ok(word, cfg):
             skips.add("record dropped: headword not in the language's script", word)
             continue
-        senses, reds, genders = convert_senses(rec, cfg, skips, word)
+        senses, reds, genders, counts = convert_senses(rec, cfg, skips, word, blocker)
+        seen_n[(word, pos)] = seen_n.get((word, pos), 0) + counts[0]
+        sens_n[(word, pos)] = sens_n.get((word, pos), 0) + counts[1]
         for base, kind, tags in reds:
             redirects.append((word, pos, base, kind, tags))
         if not senses:
@@ -250,7 +270,11 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         e["fm"].append([form, row_tags])
         added += 1
     out: list[dict] = []
-    for e in entries.values():
+    for key, e in entries.items():
+        # Sensitive: mostly vulgar, slur or derogatory senses, or a headword the
+        # blocker would refuse. It keeps its Wiktionary content, no Tatoeba.
+        if (sens_n.get(key, 0) and sens_n[key] >= share * seen_n[key]) or blocker.reason(e["h"], "t"):
+            e["sx"] = True
         e["s"] = e["s"][:flt["max_senses"]]
         if not e["s"]:
             skips.add("entry dropped: no sense left", e["h"])

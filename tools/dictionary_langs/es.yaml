@@ -88,6 +88,53 @@ filters:
 # Tatoeba sentences linked to entries by the words they hold (the entry's
 # headword, or a row of its forms table). Short, common sentences first.
 examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words after lower-casing and removing accents (so `coño` is `cono`), and
+  # `block_patterns` (regular expressions searched in each such word). Ordinary
+  # words (`matar`, `huevos`, `retrasado`) are left alone. The validator proves
+  # none is left in a pack.
+  max_digits: 4
+  block_words:
+      ["pene", "penes", "vagina", "vaginas", "clitoris", "vulva", "polla", "pollas", "pollon",
+       "verga", "vergas", "pija", "pijas", "picha", "pichas", "cono", "conos", "culo", "culos",
+       "culito", "culazo", "tetas", "tetona", "tetonas", "mamada", "mamadas", "follar", "follando",
+       "folla", "follan", "follame", "follada", "follado", "coito", "orgasmo", "orgasmos",
+       "erecto", "ereccion", "masturbacion", "masturbarse", "masturbar", "masturba", "eyacular",
+       "eyaculacion", "semen", "porno", "pornos", "pornografia", "pornografico", "pornografica",
+       "sexo", "sexos", "sexual", "sexuales", "sexualmente", "sexualidad", "anal", "anales",
+       "prostituta", "prostitutas", "prostituto", "prostitucion", "burdel", "burdeles", "putero",
+       "puta", "putas", "puto", "putos", "putita", "putito", "putear", "putada", "putadas",
+       "puton", "maricon", "maricones", "marica", "maricas", "mariconada", "joto", "jotos",
+       "sodomita", "sudaca", "sudacas", "panchito", "cabron", "cabrones", "cabrona", "cabronas",
+       "cabronazo", "pendejo", "pendeja", "pendejos", "pendejas", "pendejada", "gilipollas",
+       "gilipollez", "gilipolleces", "jodido", "jodida", "jodidos", "joder", "jodete", "jodan",
+       "jodiendo", "chingar", "chinga", "chingas", "chingado", "chingada", "chingados",
+       "chingadera", "chingon", "chingona", "mierda", "mierdas", "mierdoso", "cagar", "cagada",
+       "cagado", "cagon", "carajo", "carajos", "cojones", "cojon", "huevon", "pajero", "pajera",
+       "violacion", "violaciones", "violador", "violadores", "violadora", "violada", "violadas",
+       "tatoeba"]
+  block_patterns:
+      ["^suicid", "^pedofil", "^pederast", "^masturb", "^eyacul", "^pornogr", "^prostitu",
+       "^incest", "^ching", "^tatoeba", "^ahorc", "^estrangul", "^asfixi"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary.
+  block_phrases:
+      ["\\bquit\\w* (la|su|mi|tu) vida\\b", "\\bmat(arse|arme|arte|arnos|andose|andome|andote)\\b",
+       "\\b(me|te|se|nos) (mato|matas|mata|matamos|matan|mate|mates|maten|mataron|mataste)\\b",
+       "\\b(me|te|se) (colgo|colgaste|colgaron|colgue)\\b", "\\bcolgarse\\b",
+       "\\bsuicid", "\\bacabar con (su|mi|tu) vida\\b", "\\bpon\\w* fin a (su|mi|tu) vida\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["es", "mx", "ar", "cl"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many (`para`, `perro`, `madre`, `ir`) is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
   tatoeba:
     # Per entry, over and above the examples Wiktionary gave its senses.
     max_per_entry: 3
@@ -98,6 +145,12 @@ examples:
     max_words: 14
     # The longest multi-word headword or form looked for (words).
     max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text (`nombre` the interjection).
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
 # The reading and IPA come only from the app's own engines, never from the
 # source. `ipa` is tools/transcribe.py's broad IPA for the language (its
 # `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
