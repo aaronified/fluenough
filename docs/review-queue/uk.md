@@ -76,3 +76,5 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-2331 | food | meaning | макарони is glossed pasta; the dump gives macaroni, plural only; confirm pasta is the learner word | UK-3 | 2026-12-03 |
 | uk-2280 | food | meaning | печиво is glossed cookies; the dump gives cookies, biscuits, small sweet baked goods: confirm the English word for a learner | UK-3 | 2026-12-03 |
 | unit-level | things (k=21) | word | подушка (pillow) is left out: en.wiktionary gives both поду́шка and по́душка with no preference, so the stress is not settled; add it when a source settles the stress | UK-3 | 2026-12-03 |
+| uk-2982 | animals | meaning | кіт is glossed male cat (tomcat) because the dump gives only that sense; confirm кіт is not the everyday word for a cat of either sex for a learner | UK-3 | 2026-12-03 |
+| uk-2987 | animals | meaning | вівця is glossed sheep; the dump gives sheep and ewe, the female: confirm sheep is the learner word | UK-3 | 2026-12-03 |

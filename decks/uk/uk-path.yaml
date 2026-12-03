@@ -225,7 +225,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Ukrainian on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Ukrainian on the theme clothes" } }
-  - planned: { id: "uk-animals", theme: "animals", words: 32 }
+  - decks: ["uk-animals", "*"]
+    words: 32
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Ukrainian on the theme animals" } }
     reading_passages:
