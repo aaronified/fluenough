@@ -518,8 +518,10 @@ String manifestJson(Iterable<IndexFile> files) {
 typedef FileHashes = Map<String, ({int size, String sha256})>;
 
 /// Reads and hashes the files at [paths], each relative to [root].
-typedef FileHasher =
-    Future<FileHashes> Function(String root, List<String> paths);
+typedef FileHasher = Future<FileHashes> Function(
+  String root,
+  List<String> paths,
+);
 
 /// [FileHasher] on the isolate it is called on, one file at a time.
 Future<FileHashes> hashFilesInPlace(String root, List<String> paths) async =>
