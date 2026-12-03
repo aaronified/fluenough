@@ -1,0 +1,143 @@
+schema: 1
+id: "pa-en-questions"
+kind: "layer"
+core: "pa-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes, no and questions"
+description: "The question words you need first: what, who, where, when, why, how, how much and which. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "pa-0066":
+    native: "what"
+    notes:
+      "n1": "Also turns a statement into a yes-or-no question when it comes first: ਕੀ ਇਹ ਪਾਣੀ ਹੈ (kī ih pāṇī hai)? means 'Is this water?'. Punjabi does not change the word order."
+    examples:
+      "ਇਹ ਕੀ ਹੈ?":
+        native: "What is this?"
+        bases:
+          "ਹੈ": "to be"
+      "ਕੀ ਇਹ ਚਾਹ ਹੈ?":
+        native: "Is this tea?"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0067":
+    native: "who"
+    notes:
+      "n1": "Only for people: ਕੌਣ ਹੈ (kauṇ hai)? is 'Who is it?'. It stays the same for one or many people, and ਕੌਣ (kauṇ) is said as 'kauṇ' with the tongue curled back at the end."
+    examples:
+      "ਇਹ ਕੌਣ ਹੈ?":
+        native: "Who is this?"
+        bases:
+          "ਹੈ": "to be"
+      "ਉਹ ਕੌਣ ਹੈ?":
+        native: "Who is that?"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0068":
+    native: "where"
+    notes:
+      "n1": "The doubled t is held and has a puff of breath: kit-the. The question word goes just before the verb: ਘਰ ਕਿੱਥੇ ਹੈ (ghar kitthe hai)?"
+    examples:
+      "ਘਰ ਕਿੱਥੇ ਹੈ?":
+        native: "Where is the house?"
+        bases:
+          "ਹੈ": "to be"
+      "ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ?":
+        native: "Where are you?"
+        bases:
+          "ਹੋ": "to be"
+  "pa-0069":
+    native: "when"
+    notes:
+      "n1": "Used for a point in time: ਤੁਸੀਂ ਕਦੋਂ ਆਓਗੇ (tusīṁ kadoṁ āoge)? is 'When will you come?'. The nasal ੋਂ (õ) at the end is a long o through the nose."
+    examples:
+      "ਇਹ ਕਦੋਂ ਹੈ?":
+        native: "When is this?"
+        bases:
+          "ਹੈ": "to be"
+      "ਸਕੂਲ ਕਦੋਂ ਹੈ?":
+        native: "When is school?"
+        bases:
+          "ਸਕੂਲ": "school"
+          "ਹੈ": "to be"
+  "pa-0070":
+    native: "why"
+    notes:
+      "n1": "Why: ਕਿਉਂ (kiuṁ)? alone is a full short question. It is said close to 'kiũ', with the nasal at the end."
+    examples:
+      "ਇਹ ਕਿਉਂ ਹੈ?":
+        native: "Why is this?"
+        bases:
+          "ਹੈ": "to be"
+      "ਇਹ ਛੋਟਾ ਕਿਉਂ ਹੈ?":
+        native: "Why is this small?"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0071":
+    native: "how"
+    notes:
+      "n1": "How or in what way: ਇਹ ਕਿਵੇਂ ਹੈ (ih kiveṁ hai)? is 'How is this?'. For 'how are you?' people often say ਕਿੱਦਾਂ (kiddāṁ)।"
+    examples:
+      "ਇਹ ਕਿਵੇਂ ਹੈ?":
+        native: "How is this?"
+        bases:
+          "ਹੈ": "to be"
+      "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?":
+        native: "How are you?"
+        bases:
+          "ਹੋ": "to be"
+  "pa-0072":
+    native: "how (informal)"
+    notes:
+      "n1": "The everyday 'how?': ਕਿੱਦਾਂ ਹੋ (kiddāṁ ho)? is 'How are you?' among friends. ਕਿਵੇਂ (kiveṁ) is the same word in a more careful style."
+    examples:
+      "ਤੁਸੀਂ ਕਿੱਦਾਂ ਹੋ?":
+        native: "How are you?"
+        bases:
+          "ਹੋ": "to be"
+      "ਇਹ ਕਿੱਦਾਂ ਹੈ?":
+        native: "How is this?"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0073":
+    native: "how much; how many"
+    notes:
+      "n1": "It agrees with its noun: ਕਿੰਨਾ (kinnā) [masculine singular], ਕਿੰਨੀ (kinnī) [feminine], ਕਿੰਨੇ (kinne) [masculine plural]. So ਕਿੰਨਾ ਪਾਣੀ (kinnā pāṇī) is 'how much water' and ਕਿੰਨੀਆਂ ਕੁੜੀਆਂ (kinnīāṁ kuṛīāṁ) is 'how many girls'."
+    examples:
+      "ਕਿੰਨਾ ਪਾਣੀ ਹੈ?":
+        native: "How much water is there?"
+        bases:
+          "ਹੈ": "to be"
+      "ਇਹ ਕਿੰਨਾ ਵੱਡਾ ਹੈ?":
+        native: "How big is this?"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0074":
+    native: "which; which one"
+    notes:
+      "n1": "It agrees with its noun: ਕਿਹੜਾ (kihṛā), ਕਿਹੜੀ (kihṛī), ਕਿਹੜੇ (kihṛe). The ਹ (ha) is silent and gives the first vowel a high tone. For example, ਕਿਹੜਾ ਘਰ ਹੈ (kihṛā ghar hai)? is 'Which house is it?'."
+    examples:
+      "ਕਿਹੜਾ ਘਰ ਵੱਡਾ ਹੈ?":
+        native: "Which house is big?"
+        bases:
+          "ਹੈ": "to be"
+      "ਕਿਹੜਾ ਚੰਗਾ ਹੈ?":
+        native: "Which one is good?"
+        bases:
+          "ਹੈ": "to be"
+  "pa-0075":
+    native: "whom; whose; which (before a postposition)"
+    notes:
+      "n1": "This is the form ਕੌਣ (kauṇ) and ਕੀ (kī) take before a postposition: ਕਿਸ ਨੂੰ (kis nūṁ) is 'to whom', ਕਿਸ ਦਾ (kis dā) is 'whose', ਕਿਸ ਨਾਲ (kis nāl) is 'with whom'. It does not stand alone as 'who'."
+    examples:
+      "ਇਹ ਕਿਸ ਦਾ ਘਰ ਹੈ?":
+        native: "Whose house is this?"
+        bases:
+          "ਦਾ": "of (masculine singular)"
+          "ਹੈ": "to be"
+      "ਤੁਸੀਂ ਕਿਸ ਨਾਲ ਹੋ?":
+        native: "Who are you with?"
+        bases:
+          "ਨਾਲ": "with"
+          "ਹੋ": "to be"

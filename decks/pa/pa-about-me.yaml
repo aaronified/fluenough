@@ -31,18 +31,18 @@ cards:
         reading: "merā nām gurprīt hai."
         ipa: "meːɾaː naːm ɡʊɾpɾiːt̪ ɦɛː"
         bases:
-          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਮੇਰਾ", "ref": "pa-0084" }
           - { "word": "ਨਾਮ", "base": "ਨਾਮ", "reading": "nām" }
           - { "word": "ਗੁਰਪ੍ਰੀਤ", "base": "ਗੁਰਪ੍ਰੀਤ", "reading": "gurprīt" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?"
         reading: "tuhāḍā nām kī hai?"
         ipa: "t̪ʊaː˥˩ɖaː naːm kiː ɦɛː"
         bases:
-          - { "word": "ਤੁਹਾਡਾ", "ref": "pa-0004" }
+          - { "word": "ਤੁਹਾਡਾ", "ref": "pa-0088" }
           - { "word": "ਨਾਮ", "base": "ਨਾਮ", "reading": "nām" }
-          - { "word": "ਕੀ", "base": "ਕੀ", "reading": "kī" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਕੀ", "ref": "pa-0066" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
   - id: "pa-1001"
     target: "ਉਮਰ"
     target_scripts:
@@ -61,51 +61,21 @@ cards:
         bases:
           - { "word": "ਤੁਹਾਡੀ", "ref": "pa-0004" }
           - { "word": "ਉਮਰ", "base": "ਉਮਰ", "reading": "umar" }
-          - { "word": "ਕਿੰਨੀ", "base": "ਕਿੰਨਾ", "reading": "kinnā" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਕਿੰਨੀ", "ref": "pa-0073" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਮੇਰੀ ਉਮਰ ਵੀਹ ਸਾਲ ਹੈ।"
         reading: "merī umar vīh sāl hai."
         ipa: "meːɾiː ʊməɾ ʋiː˥ saːl ɦɛː"
         bases:
-          - { "word": "ਮੇਰੀ", "ref": "pa-0003" }
+          - { "word": "ਮੇਰੀ", "ref": "pa-0085" }
           - { "word": "ਉਮਰ", "base": "ਉਮਰ", "reading": "umar" }
-          - { "word": "ਵੀਹ", "base": "ਵੀਹ", "reading": "vīh" }
-          - { "word": "ਸਾਲ", "ref": "pa-1002" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1002"
-    target: "ਸਾਲ"
-    target_scripts:
-      shahmukhi: "سال"
-    reading: "sāl"
-    ipa: "saːl"
-    pos: "noun"
-    gender: "m"
+          - { "word": "ਵੀਹ", "ref": "pa-0325" }
+          - { "word": "ਸਾਲ", "ref": "pa-0039" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - ref: "pa-0039"
     notes:
-      - { "id": "n1", "kind": "note" }
-    bases: "self"
-    examples:
-      - target: "ਇਹ ਬੱਚਾ ਪੰਜ ਸਾਲ ਦਾ ਹੈ।"
-        reading: "ih baccā pañj sāl dā hai."
-        ipa: "eː˥ bətʃːaː pəɲdʒ saːl d̪aː ɦɛː"
-        bases:
-          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
-          - { "word": "ਬੱਚਾ", "base": "ਬੱਚਾ", "reading": "baccā" }
-          - { "word": "ਪੰਜ", "base": "ਪੰਜ", "reading": "pañj" }
-          - { "word": "ਸਾਲ", "base": "ਸਾਲ", "reading": "sāl" }
-          - { "word": "ਦਾ", "base": "ਦਾ", "reading": "dā" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-      - target: "ਮੈਂ ਇੱਕ ਸਾਲ ਤੋਂ ਇੱਥੇ ਰਹਿੰਦਾ ਹਾਂ।"
-        reading: "maiṁ ikk sāl toṁ itthe rahindā hāṁ."
-        ipa: "mɛ̃ː ɪkː saːl t̪õː ɪt̪ʰːeː ɾɛː˥nd̪aː ɦãː"
-        bases:
-          - { "word": "ਮੈਂ", "ref": "pa-0003" }
-          - { "word": "ਇੱਕ", "ref": "pa-0007" }
-          - { "word": "ਸਾਲ", "base": "ਸਾਲ", "reading": "sāl" }
-          - { "word": "ਤੋਂ", "base": "ਤੋਂ", "reading": "toṁ" }
-          - { "word": "ਇੱਥੇ", "ref": "pa-1059" }
-          - { "word": "ਰਹਿੰਦਾ", "ref": "pa-1034" }
-          - { "word": "ਹਾਂ", "ref": "pa-0001" }
-  - id: "pa-1003"
+      - { "id": "w2", "kind": "note" }
+  - id: "pa-1002"
     target: "ਦੇਸ਼"
     target_scripts:
       shahmukhi: "دیش"
@@ -121,19 +91,19 @@ cards:
         reading: "bhārat merā deś hai."
         ipa: "paː˥˩ɾət̪ meːɾaː d̪eːʃ ɦɛː"
         bases:
-          - { "word": "ਭਾਰਤ", "ref": "pa-1008" }
-          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਭਾਰਤ", "ref": "pa-1007" }
+          - { "word": "ਮੇਰਾ", "ref": "pa-0084" }
           - { "word": "ਦੇਸ਼", "base": "ਦੇਸ਼", "reading": "deś" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਤੁਹਾਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?"
         reading: "tuhāḍā deś kihṛā hai?"
         ipa: "t̪ʊaː˥˩ɖaː d̪eːʃ keː˥ɽaː ɦɛː"
         bases:
-          - { "word": "ਤੁਹਾਡਾ", "ref": "pa-0004" }
+          - { "word": "ਤੁਹਾਡਾ", "ref": "pa-0088" }
           - { "word": "ਦੇਸ਼", "base": "ਦੇਸ਼", "reading": "deś" }
-          - { "word": "ਕਿਹੜਾ", "base": "ਕਿਹੜਾ", "reading": "kihṛā" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1004"
+          - { "word": "ਕਿਹੜਾ", "ref": "pa-0074" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1003"
     target: "ਭਾਸ਼ਾ"
     target_scripts:
       shahmukhi: "بھاشا"
@@ -149,19 +119,19 @@ cards:
         reading: "pañjābī merī bhāśā hai."
         ipa: "pəɲdʒaːbiː meːɾiː paː˥˩ʃaː ɦɛː"
         bases:
-          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1005" }
-          - { "word": "ਮੇਰੀ", "ref": "pa-0003" }
+          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1004" }
+          - { "word": "ਮੇਰੀ", "ref": "pa-0085" }
           - { "word": "ਭਾਸ਼ਾ", "base": "ਭਾਸ਼ਾ", "reading": "bhāśā" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?"
         reading: "tuhāḍī bhāśā kihṛī hai?"
         ipa: "t̪ʊaː˥˩ɖiː paː˥˩ʃaː keː˥ɽiː ɦɛː"
         bases:
           - { "word": "ਤੁਹਾਡੀ", "ref": "pa-0004" }
           - { "word": "ਭਾਸ਼ਾ", "base": "ਭਾਸ਼ਾ", "reading": "bhāśā" }
-          - { "word": "ਕਿਹੜੀ", "base": "ਕਿਹੜਾ", "reading": "kihṛā" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1005"
+          - { "word": "ਕਿਹੜੀ", "ref": "pa-0074" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1004"
     target: "ਪੰਜਾਬੀ"
     target_scripts:
       shahmukhi: "پنجابی"
@@ -179,18 +149,18 @@ cards:
         bases:
           - { "word": "ਮੈਂ", "ref": "pa-0003" }
           - { "word": "ਪੰਜਾਬੀ", "base": "ਪੰਜਾਬੀ", "reading": "pañjābī" }
-          - { "word": "ਬੋਲਦਾ", "ref": "pa-1028" }
+          - { "word": "ਬੋਲਦਾ", "ref": "pa-1025" }
           - { "word": "ਹਾਂ", "ref": "pa-0001" }
       - target: "ਕੀ ਤੁਸੀਂ ਪੰਜਾਬੀ ਪੜ੍ਹਦੇ ਹੋ?"
-        reading: "kī tusīṁ pañjābī paṛhde ho?"
-        ipa: "kiː t̪ʊsĩː pəɲdʒaːbiː pə˥ɽd̪eː ɦoː"
+        reading: "kī tusīṁ pañjābī paṛhade ho?"
+        ipa: "kiː t̪ʊsĩː pəɲdʒaːbiː pə˥ɽəd̪eː ɦoː"
         bases:
-          - { "word": "ਕੀ", "base": "ਕੀ", "reading": "kī" }
+          - { "word": "ਕੀ", "ref": "pa-0066" }
           - { "word": "ਤੁਸੀਂ", "ref": "pa-0004" }
           - { "word": "ਪੰਜਾਬੀ", "base": "ਪੰਜਾਬੀ", "reading": "pañjābī" }
-          - { "word": "ਪੜ੍ਹਦੇ", "ref": "pa-1039" }
-          - { "word": "ਹੋ", "ref": "pa-1019" }
-  - id: "pa-1006"
+          - { "word": "ਪੜ੍ਹਦੇ", "ref": "pa-0060" }
+          - { "word": "ਹੋ", "ref": "pa-1016" }
+  - id: "pa-1005"
     target: "ਅੰਗਰੇਜ਼ੀ"
     target_scripts:
       shahmukhi: "انگریزی"
@@ -206,20 +176,20 @@ cards:
         reading: "mainūṁ aṅgrezī āuṁdī hai."
         ipa: "mɛːnũː əŋɡɾeːziː aːʊnd̪iː ɦɛː"
         bases:
-          - { "word": "ਮੈਨੂੰ", "ref": "pa-0003" }
+          - { "word": "ਮੈਨੂੰ", "ref": "pa-0090" }
           - { "word": "ਅੰਗਰੇਜ਼ੀ", "base": "ਅੰਗਰੇਜ਼ੀ", "reading": "aṅgrezī" }
-          - { "word": "ਆਉਂਦੀ", "ref": "pa-1021" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਆਉਂਦੀ", "ref": "pa-1018" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ?"
         reading: "kī tusīṁ aṅgrezī samajhde ho?"
         ipa: "kiː t̪ʊsĩː əŋɡɾeːziː səmə˥dʒd̪eː ɦoː"
         bases:
-          - { "word": "ਕੀ", "base": "ਕੀ", "reading": "kī" }
+          - { "word": "ਕੀ", "ref": "pa-0066" }
           - { "word": "ਤੁਸੀਂ", "ref": "pa-0004" }
           - { "word": "ਅੰਗਰੇਜ਼ੀ", "base": "ਅੰਗਰੇਜ਼ੀ", "reading": "aṅgrezī" }
-          - { "word": "ਸਮਝਦੇ", "ref": "pa-1032" }
-          - { "word": "ਹੋ", "ref": "pa-1019" }
-  - id: "pa-1007"
+          - { "word": "ਸਮਝਦੇ", "ref": "pa-1029" }
+          - { "word": "ਹੋ", "ref": "pa-1016" }
+  - id: "pa-1006"
     target: "ਪੰਜਾਬ"
     target_scripts:
       shahmukhi: "پنجاب"
@@ -238,18 +208,18 @@ cards:
           - { "word": "ਮੈਂ", "ref": "pa-0003" }
           - { "word": "ਪੰਜਾਬ", "base": "ਪੰਜਾਬ", "reading": "pañjāb" }
           - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
-          - { "word": "ਰਹਿੰਦਾ", "ref": "pa-1034" }
+          - { "word": "ਰਹਿੰਦਾ", "ref": "pa-1031" }
           - { "word": "ਹਾਂ", "ref": "pa-0001" }
       - target: "ਕੀ ਤੁਸੀਂ ਪੰਜਾਬ ਤੋਂ ਹੋ?"
         reading: "kī tusīṁ pañjāb toṁ ho?"
         ipa: "kiː t̪ʊsĩː pəɲdʒaːb t̪õː ɦoː"
         bases:
-          - { "word": "ਕੀ", "base": "ਕੀ", "reading": "kī" }
+          - { "word": "ਕੀ", "ref": "pa-0066" }
           - { "word": "ਤੁਸੀਂ", "ref": "pa-0004" }
           - { "word": "ਪੰਜਾਬ", "base": "ਪੰਜਾਬ", "reading": "pañjāb" }
           - { "word": "ਤੋਂ", "base": "ਤੋਂ", "reading": "toṁ" }
-          - { "word": "ਹੋ", "ref": "pa-1019" }
-  - id: "pa-1008"
+          - { "word": "ਹੋ", "ref": "pa-1016" }
+  - id: "pa-1007"
     target: "ਭਾਰਤ"
     target_scripts:
       shahmukhi: "بھارت"
@@ -276,9 +246,9 @@ cards:
           - { "word": "ਭਾਰਤ", "base": "ਭਾਰਤ", "reading": "bhārat" }
           - { "word": "ਇੱਕ", "ref": "pa-0007" }
           - { "word": "ਵੱਡਾ", "ref": "pa-0008" }
-          - { "word": "ਦੇਸ਼", "ref": "pa-1003" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1009"
+          - { "word": "ਦੇਸ਼", "ref": "pa-1002" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1008"
     target: "ਵਿਦਿਆਰਥੀ"
     reading: "vidiārthī"
     ipa: "ʋɪd̪ɪaːɾt̪ʰiː"
@@ -299,11 +269,11 @@ cards:
         reading: "ih muṇḍā vidiārthī hai."
         ipa: "eː˥ mʊɳɖaː ʋɪd̪ɪaːɾt̪ʰiː ɦɛː"
         bases:
-          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
-          - { "word": "ਮੁੰਡਾ", "ref": "pa-1016" }
+          - { "word": "ਇਹ", "ref": "pa-0078" }
+          - { "word": "ਮੁੰਡਾ", "ref": "pa-1013" }
           - { "word": "ਵਿਦਿਆਰਥੀ", "base": "ਵਿਦਿਆਰਥੀ", "reading": "vidiārthī" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1010"
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1009"
     target: "ਅਧਿਆਪਕ"
     target_scripts:
       shahmukhi: "ادھیاپک"
@@ -319,18 +289,18 @@ cards:
         reading: "uh adhiāpak hai."
         ipa: "oː˥ ə˥d̪ɪaːpək ɦɛː"
         bases:
-          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਉਹ", "ref": "pa-0079" }
           - { "word": "ਅਧਿਆਪਕ", "base": "ਅਧਿਆਪਕ", "reading": "adhiāpak" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਮੇਰਾ ਅਧਿਆਪਕ ਚੰਗਾ ਹੈ।"
         reading: "merā adhiāpak caṅgā hai."
         ipa: "meːɾaː ə˥d̪ɪaːpək tʃəŋɡaː ɦɛː"
         bases:
-          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਮੇਰਾ", "ref": "pa-0084" }
           - { "word": "ਅਧਿਆਪਕ", "base": "ਅਧਿਆਪਕ", "reading": "adhiāpak" }
           - { "word": "ਚੰਗਾ", "ref": "pa-0006" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1011"
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1010"
     target: "ਪਿੰਡ"
     target_scripts:
       shahmukhi: "پنڈ"
@@ -346,10 +316,10 @@ cards:
         reading: "merā piṇḍ choṭā hai."
         ipa: "meːɾaː pɪɳɖ tʃʰoːʈaː ɦɛː"
         bases:
-          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
+          - { "word": "ਮੇਰਾ", "ref": "pa-0084" }
           - { "word": "ਪਿੰਡ", "base": "ਪਿੰਡ", "reading": "piṇḍ" }
-          - { "word": "ਛੋਟਾ", "ref": "pa-1111" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਛੋਟਾ", "ref": "pa-0043" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਮੈਂ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।"
         reading: "maiṁ piṇḍ vicc rahindā hāṁ."
         ipa: "mɛ̃ː pɪɳɖ ʋɪtʃː ɾɛː˥nd̪aː ɦãː"
@@ -357,69 +327,15 @@ cards:
           - { "word": "ਮੈਂ", "ref": "pa-0003" }
           - { "word": "ਪਿੰਡ", "base": "ਪਿੰਡ", "reading": "piṇḍ" }
           - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
-          - { "word": "ਰਹਿੰਦਾ", "ref": "pa-1034" }
+          - { "word": "ਰਹਿੰਦਾ", "ref": "pa-1031" }
           - { "word": "ਹਾਂ", "ref": "pa-0001" }
-  - id: "pa-1012"
-    target: "ਸ਼ਹਿਰ"
-    target_scripts:
-      shahmukhi: "شہر"
-    reading: "śahir"
-    ipa: "ʃɛː˥ɾ"
-    pos: "noun"
-    gender: "m"
+  - ref: "pa-0058"
     notes:
-      - { "id": "n1", "kind": "note" }
-    bases: "self"
-    examples:
-      - target: "ਇਹ ਸ਼ਹਿਰ ਵੱਡਾ ਹੈ।"
-        reading: "ih śahir vaḍḍā hai."
-        ipa: "eː˥ ʃɛː˥ɾ ʋəɖːaː ɦɛː"
-        bases:
-          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
-          - { "word": "ਸ਼ਹਿਰ", "base": "ਸ਼ਹਿਰ", "reading": "śahir" }
-          - { "word": "ਵੱਡਾ", "ref": "pa-0008" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-      - target: "ਮੈਂ ਸ਼ਹਿਰ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹਾਂ।"
-        reading: "maiṁ śahir vicc kamm kardā hāṁ."
-        ipa: "mɛ̃ː ʃɛː˥ɾ ʋɪtʃː kəmː kəɾd̪aː ɦãː"
-        bases:
-          - { "word": "ਮੈਂ", "ref": "pa-0003" }
-          - { "word": "ਸ਼ਹਿਰ", "base": "ਸ਼ਹਿਰ", "reading": "śahir" }
-          - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
-          - { "word": "ਕੰਮ", "ref": "pa-1209" }
-          - { "word": "ਕਰਦਾ", "ref": "pa-1018" }
-          - { "word": "ਹਾਂ", "ref": "pa-0001" }
-  - id: "pa-1013"
-    target: "ਪਤਾ"
-    target_scripts:
-      shahmukhi: "پتہ"
-    reading: "patā"
-    ipa: "pət̪aː"
-    pos: "noun"
-    gender: "m"
+      - { "id": "w2", "kind": "note" }
+  - ref: "pa-0031"
     notes:
-      - { "id": "n1", "kind": "note" }
-    bases: "self"
-    examples:
-      - target: "ਤੁਹਾਡਾ ਪਤਾ ਕੀ ਹੈ?"
-        reading: "tuhāḍā patā kī hai?"
-        ipa: "t̪ʊaː˥˩ɖaː pət̪aː kiː ɦɛː"
-        bases:
-          - { "word": "ਤੁਹਾਡਾ", "ref": "pa-0004" }
-          - { "word": "ਪਤਾ", "base": "ਪਤਾ", "reading": "patā" }
-          - { "word": "ਕੀ", "base": "ਕੀ", "reading": "kī" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-      - target: "ਮੈਨੂੰ ਉਸ ਦਾ ਪਤਾ ਨਹੀਂ ਹੈ।"
-        reading: "mainūṁ us dā patā nahīṁ hai."
-        ipa: "mɛːnũː ʊs d̪aː pət̪aː nəɦĩː ɦɛː"
-        bases:
-          - { "word": "ਮੈਨੂੰ", "ref": "pa-0003" }
-          - { "word": "ਉਸ", "base": "ਉਹ", "reading": "uh" }
-          - { "word": "ਦਾ", "base": "ਦਾ", "reading": "dā" }
-          - { "word": "ਪਤਾ", "base": "ਪਤਾ", "reading": "patā" }
-          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1014"
+      - { "id": "w2", "kind": "note" }
+  - id: "pa-1011"
     target: "ਮਰਦ"
     target_scripts:
       shahmukhi: "مرد"
@@ -435,20 +351,20 @@ cards:
         reading: "uh marad kauṇ hai?"
         ipa: "oː˥ məɾəd̪ kɔːɳ ɦɛː"
         bases:
-          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਉਹ", "ref": "pa-0079" }
           - { "word": "ਮਰਦ", "base": "ਮਰਦ", "reading": "marad" }
-          - { "word": "ਕੌਣ", "base": "ਕੌਣ", "reading": "kauṇ" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਕੌਣ", "ref": "pa-0067" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਇਹ ਮਰਦ ਮੇਰਾ ਅਧਿਆਪਕ ਹੈ।"
         reading: "ih marad merā adhiāpak hai."
         ipa: "eː˥ məɾəd̪ meːɾaː ə˥d̪ɪaːpək ɦɛː"
         bases:
-          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਇਹ", "ref": "pa-0078" }
           - { "word": "ਮਰਦ", "base": "ਮਰਦ", "reading": "marad" }
-          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
-          - { "word": "ਅਧਿਆਪਕ", "ref": "pa-1010" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1015"
+          - { "word": "ਮੇਰਾ", "ref": "pa-0084" }
+          - { "word": "ਅਧਿਆਪਕ", "ref": "pa-1009" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1012"
     target: "ਔਰਤ"
     target_scripts:
       shahmukhi: "عورت"
@@ -464,19 +380,19 @@ cards:
         reading: "uh aurat kauṇ hai?"
         ipa: "oː˥ ɔːɾət̪ kɔːɳ ɦɛː"
         bases:
-          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਉਹ", "ref": "pa-0079" }
           - { "word": "ਔਰਤ", "base": "ਔਰਤ", "reading": "aurat" }
-          - { "word": "ਕੌਣ", "base": "ਕੌਣ", "reading": "kauṇ" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਕੌਣ", "ref": "pa-0067" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਇਹ ਔਰਤ ਡਾਕਟਰ ਹੈ।"
         reading: "ih aurat ḍākṭar hai."
         ipa: "eː˥ ɔːɾət̪ ɖaːkʈəɾ ɦɛː"
         bases:
-          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਇਹ", "ref": "pa-0078" }
           - { "word": "ਔਰਤ", "base": "ਔਰਤ", "reading": "aurat" }
-          - { "word": "ਡਾਕਟਰ", "ref": "pa-1212" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1016"
+          - { "word": "ਡਾਕਟਰ", "ref": "pa-1203" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1013"
     target: "ਮੁੰਡਾ"
     target_scripts:
       shahmukhi: "مُنڈا"
@@ -492,20 +408,20 @@ cards:
         reading: "ih muṇḍā merā dost hai."
         ipa: "eː˥ mʊɳɖaː meːɾaː d̪oːst̪ ɦɛː"
         bases:
-          - { "word": "ਇਹ", "base": "ਇਹ", "reading": "ih" }
+          - { "word": "ਇਹ", "ref": "pa-0078" }
           - { "word": "ਮੁੰਡਾ", "base": "ਮੁੰਡਾ", "reading": "muṇḍā" }
-          - { "word": "ਮੇਰਾ", "ref": "pa-0003" }
-          - { "word": "ਦੋਸਤ", "base": "ਦੋਸਤ", "reading": "dost" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਮੇਰਾ", "ref": "pa-0084" }
+          - { "word": "ਦੋਸਤ", "ref": "pa-0136" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਮੁੰਡਾ ਸਕੂਲ ਜਾਂਦਾ ਹੈ।"
         reading: "muṇḍā sakūl jāṁdā hai."
         ipa: "mʊɳɖaː səkuːl dʒaːnd̪aː ɦɛː"
         bases:
           - { "word": "ਮੁੰਡਾ", "base": "ਮੁੰਡਾ", "reading": "muṇḍā" }
           - { "word": "ਸਕੂਲ", "base": "ਸਕੂਲ", "reading": "sakūl" }
-          - { "word": "ਜਾਂਦਾ", "ref": "pa-1020" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
-  - id: "pa-1017"
+          - { "word": "ਜਾਂਦਾ", "ref": "pa-1017" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1014"
     target: "ਕੁੜੀ"
     target_scripts:
       shahmukhi: "کُڑی"
@@ -518,19 +434,19 @@ cards:
     bases: "self"
     examples:
       - target: "ਕੁੜੀ ਪੰਜਾਬੀ ਪੜ੍ਹਦੀ ਹੈ।"
-        reading: "kuṛī pañjābī paṛhdī hai."
-        ipa: "kʊɽiː pəɲdʒaːbiː pə˥ɽd̪iː ɦɛː"
+        reading: "kuṛī pañjābī paṛhadī hai."
+        ipa: "kʊɽiː pəɲdʒaːbiː pə˥ɽəd̪iː ɦɛː"
         bases:
           - { "word": "ਕੁੜੀ", "base": "ਕੁੜੀ", "reading": "kuṛī" }
-          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1005" }
-          - { "word": "ਪੜ੍ਹਦੀ", "ref": "pa-1039" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1004" }
+          - { "word": "ਪੜ੍ਹਦੀ", "ref": "pa-0060" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
       - target: "ਉਹ ਕੁੜੀ ਸਕੂਲ ਜਾਂਦੀ ਹੈ।"
         reading: "uh kuṛī sakūl jāṁdī hai."
         ipa: "oː˥ kʊɽiː səkuːl dʒaːnd̪iː ɦɛː"
         bases:
-          - { "word": "ਉਹ", "base": "ਉਹ", "reading": "uh" }
+          - { "word": "ਉਹ", "ref": "pa-0079" }
           - { "word": "ਕੁੜੀ", "base": "ਕੁੜੀ", "reading": "kuṛī" }
           - { "word": "ਸਕੂਲ", "base": "ਸਕੂਲ", "reading": "sakūl" }
-          - { "word": "ਜਾਂਦੀ", "ref": "pa-1020" }
-          - { "word": "ਹੈ", "ref": "pa-1019" }
+          - { "word": "ਜਾਂਦੀ", "ref": "pa-1017" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }

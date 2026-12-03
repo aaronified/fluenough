@@ -83,14 +83,11 @@
 # - Numbers 1-100 are irregular (the scheme, for Hindi), so they are learnt
 #   as words: 20 in pa-numbers-1-20, the rest in pa-numbers-big.
 #
-# No Punjabi deck is written yet, so the path lists no deck and `alphabet`
-# is empty: the validator takes only written decks there. When the script
-# decks are written, `alphabet` lists pa-script-vowels,
-# pa-script-consonants, pa-script-reading, pa-script-vowel-signs,
-# pa-script-subjoined, pa-spelling and the first reader, and the three
-# script units become lists of them, as Hindi's are. Until then each script
-# unit is planned with grammar topics, since a planned unit names a theme or
-# a grammar topic. Spelling and the first reader come after B1, as Hindi's
+# The script decks of units 7 to 9 are written: Gurmukhi's vowels,
+# consonants, vowel signs, subjoined and nukta letters, the tone spelling and
+# the digits, and Shahmukhi's letters, shapes and a reading deck. They are
+# listed in `alphabet`; the third script unit also holds the Shahmukhi decks
+# and the digits. Spelling and the first reader come after B1, as Hindi's
 # do; they are added to the path when written, since nothing is planned
 # after B1.
 schema: 1
@@ -118,9 +115,19 @@ regions:
     name: { "en": "Malwa (Ludhiana, Patiala, Bathinda, Sangrur, Moga)" }
   - id: "puadhi"
     name: { "en": "Puadh (Mohali, Rupnagar, Fatehgarh Sahib, Ambala)" }
-# The decks that need the alphabet: empty until the script decks are
-# written (see above).
-alphabet: []
+# The decks that need the alphabet: the script decks (see above).
+alphabet:
+  - "pa-script-vowels"
+  - "pa-script-consonants"
+  - "pa-script-reading"
+  - "pa-script-vowel-signs"
+  - "pa-script-subjoined"
+  - "pa-script-nukta"
+  - "pa-script-tone-spelling"
+  - "pa-script-digits"
+  - "pa-script-shahmukhi-letters"
+  - "pa-script-shahmukhi-shapes"
+  - "pa-script-shahmukhi-reading"
 units:
   # 1. The phrasebook, taught whole from the first lesson. pa-first-words
   # joins this unit.
@@ -129,58 +136,28 @@ units:
   - decks: ["pa-phrasebook", "pa-first-words", "*"]
     words: 10
   # 2. The first word units: the sounds, the tones, then the first words.
-  - planned: { id: "pa-sound-differences", grammar: "sound-differences", words: 12 }
-    listening_passages:
-      - { id: "sound-pairs", text: { "en": "Pairs of words that differ in one sound, said slowly: breath, tongue curled back, a doubled consonant" } }
-    reading_passages:
-      - { id: "sound-pairs-list", text: { "en": "A list of word pairs with their readings" } }
-  - planned: { id: "pa-tones", grammar: "tones", words: 10 }
-    listening_passages:
-      - { id: "high-low-level", text: { "en": "Words said with a high, a low and a level tone, and a horse and a whip told apart" } }
-    reading_passages:
-      - { id: "tone-pairs-list", text: { "en": "A list of words grouped by their tone, with their readings" } }
-  - planned: { id: "pa-questions", theme: "questions", words: 11 }
-    listening_passages:
-      - { id: "yes-or-no", text: { "en": "Short questions answered with yes and no" } }
-    reading_passages:
-      - { id: "question-cards", text: { "en": "Cards with who, what, where and when" } }
+  - decks: ["pa-sound-differences", "*"]
+    words: 14
+  - decks: ["pa-tones", "*"]
+    words: 21
+  - decks: ["pa-questions", "*"]
+    words: 10
   # pa-addressing joins this unit.
-  - planned: { id: "pa-pronouns", theme: "pronouns", words: 26 }
-    listening_passages:
-      - { id: "who-is-who", text: { "en": "Pointing out who is who at a family gathering: he, she, they" } }
-    reading_passages:
-      - { id: "seating-chart", text: { "en": "A seating chart for a wedding lunch, with names and who is related to whom" } }
-  - planned: { id: "pa-family", theme: "family", words: 25 }
-    listening_passages:
-      - { id: "family-photo", text: { "en": "Someone names the people in a family photo: father's and mother's side" } }
-    reading_passages:
-      - { id: "family-tree", text: { "en": "A family tree with its labels" } }
+  - decks: ["pa-pronouns", "*"]
+    words: 27
+  - decks: ["pa-family", "*"]
+    words: 38
   # 3. The script, after the first six units (#554: skipped by a learner
   # who already reads it). pa-script-consonants and pa-script-reading join
   # the first unit.
-  - planned: { id: "pa-script-vowels", grammar: "script-letters", words: 0 }
-    listening_passages:
-      - { id: "letter-names", text: { "en": "The 35 letters said in order, by their names" } }
-    reading_passages:
-      - { id: "first-signs", text: { "en": "Short words on shop signs, letter by letter" } }
-  - planned: { id: "pa-script-vowel-signs", grammar: ["script-vowel-signs", "script-nasals", "script-addak"], words: 0 }
-    listening_passages:
-      - { id: "syllable-rows", text: { "en": "One consonant with each vowel sign, said in a row, then with tippi, bindi and addak" } }
-    reading_passages:
-      - { id: "name-boards", text: { "en": "Name boards with nasal vowels and doubled consonants" } }
+  - ["pa-script-vowels", "pa-script-consonants", "pa-script-reading"]
+  - ["pa-script-vowel-signs"]
   # pa-script-subjoined: the subjoined letters, the nukta letters and how
   # the spelling marks the tone.
-  - planned: { id: "pa-script-subjoined", grammar: ["script-subjoined", "script-nukta", "script-tone-spelling"], words: 0 }
-    listening_passages:
-      - { id: "spelled-and-said", text: { "en": "Words read aloud whose spelling shows a breath but whose sound is a tone" } }
-    reading_passages:
-      - { id: "school-board", text: { "en": "A school notice board with borrowed words and subjoined letters" } }
+  - ["pa-script-subjoined", "pa-script-nukta", "pa-script-tone-spelling", "pa-script-digits", "pa-script-shahmukhi-letters", "pa-script-shahmukhi-shapes", "pa-script-shahmukhi-reading"]
   # Numbers 1-20 follow the script, as Hindi's do.
-  - planned: { id: "pa-numbers-1-20", theme: "numbers-1-20", words: 20 }
-    listening_passages:
-      - { id: "phone-number", text: { "en": "Someone reads out a phone number" } }
-    reading_passages:
-      - { id: "price-tags", text: { "en": "Price tags on small things" } }
+  - decks: ["pa-numbers-1-20", "*"]
+    words: 21
   # 4. The core: about 200 common words, most common first (by judgement
   # until the Wikipedia counts are written, #516).
   - decks: ["pa-about-me", "*"]
