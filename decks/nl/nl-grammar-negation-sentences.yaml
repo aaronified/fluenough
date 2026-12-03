@@ -1,0 +1,144 @@
+schema: 1
+id: "nl-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "nl-4300"
+    target: "Ik weet het niet."
+    ipa: "ɪk ʋeːt ɦɛt nit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "weet", base: "weten" }, { word: "het", base: "het" }, { word: "niet", base: "niet" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4301"
+    target: "Ik begrijp het niet."
+    ipa: "ɪk bəˈɣrɛip ɦɛt nit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "begrijp", base: "begrijpen" }, { word: "het", base: "het" }, { word: "niet", base: "niet" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "nog", kind: "word" }]
+  - id: "nl-4302"
+    target: "Hij is niet klein."
+    ipa: "ɦɛi ɪs nit klɛin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "niet", base: "niet" }, { word: "klein", base: "klein" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4303"
+    target: "Het huis is niet groot."
+    ipa: "ɦɛt ɦœys ɪs nit ɣroːt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "niet", base: "niet" }, { word: "groot", base: "groot" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "heel", kind: "word" }]
+  - id: "nl-4304"
+    target: "Zij is niet thuis."
+    ipa: "zɛi ɪs nit tœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "niet", base: "niet" }, { word: "thuis", base: "thuis" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4305"
+    target: "Dit is niet mijn huis."
+    ipa: "dɪt ɪs nit mɛin ɦœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "niet", base: "niet" }, { word: "mijn", base: "mijn" }, { word: "huis", base: "huis" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "hier", kind: "word" }]
+  - id: "nl-4306"
+    target: "Het kind slaapt niet."
+    ipa: "ɦɛt kɪnt slaːpt nit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "slaapt", base: "slapen" }, { word: "niet", base: "niet" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4307"
+    target: "Wij wonen hier niet."
+    ipa: "ʋɛi ˈʋoːnən ɦir nit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "wonen", base: "wonen" }, { word: "hier", base: "hier" }, { word: "niet", base: "niet" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4308"
+    target: "Ik heb een hond."
+    ipa: "ɪk ɦɛp ən ɦɔnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "hond", base: "hond" }]
+    confusables: [{ id: "c1", word: "geen", kind: "word" }, { id: "c2", word: "twee", kind: "word" }]
+  - id: "nl-4309"
+    target: "Ik heb geen hond."
+    ipa: "ɪk ɦɛp ɣeːn ɦɔnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "hond", base: "hond" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4310"
+    target: "Ik heb geen zus."
+    ipa: "ɪk ɦɛp ɣeːn zʏs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "zus", base: "zus" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nog", kind: "word" }]
+  - id: "nl-4311"
+    target: "Dat is geen hond."
+    ipa: "dɑt ɪs ɣeːn ɦɔnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "geen", base: "geen" }, { word: "hond", base: "hond" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4312"
+    target: "Ik ben geen student."
+    ipa: "ɪk bɛn ɣeːn styˈdɛnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "geen", base: "geen" }, { word: "student", base: "student" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4313"
+    target: "Wij hebben geen kinderen."
+    ipa: "ʋɛi ˈɦɛbən ɣeːn ˈkɪndərən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "hebben", base: "hebben" }, { word: "geen", base: "geen" }, { word: "kinderen", base: "kind" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4314"
+    target: "Ik drink geen water."
+    ipa: "ɪk drɪŋk ɣeːn ˈʋaːtər"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "geen", base: "geen" }, { word: "water", base: "water" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4315"
+    target: "Hij heeft geen tijd."
+    ipa: "ɦɛi ɦeːft ɣeːn tɛit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "heeft", base: "hebben" }, { word: "geen", base: "geen" }, { word: "tijd", base: "tijd" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]
+  - id: "nl-4316"
+    target: "Zij spreekt geen Engels."
+    ipa: "zɛi spreːkt ɣeːn ˈɛŋəls"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "spreekt", base: "spreken" }, { word: "geen", base: "geen" }, { word: "Engels", base: "engels" }]
+    confusables: [{ id: "c1", word: "niet", kind: "word" }, { id: "c2", word: "nooit", kind: "word" }]

@@ -1,0 +1,404 @@
+schema: 1
+id: "nl-body"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "body"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3200"
+    target: "hoofd"
+    ipa: "ɦoːft"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoofden" }]
+    examples:
+      - { target: "Mijn hoofd is groot.", ipa: "mɛin ɦoːft ɪs ɣroːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "hoofd", base: "hoofd" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Dit is mijn hoofd.", ipa: "dɪt ɪs mɛin ɦoːft", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "hoofd", base: "hoofd" }] }
+  - id: "nl-3201"
+    target: "gezicht"
+    ipa: "ɣəˈzɪxt"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gezichten" }]
+    examples:
+      - { target: "Ik zie haar gezicht.", ipa: "ɪk zi ɦaːr ɣəˈzɪxt", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "haar", base: "haar" }, { word: "gezicht", base: "gezicht" }] }
+      - { target: "Zijn gezicht is rood.", ipa: "zɛin ɣəˈzɪxt ɪs roːt", bases: [{ word: "Zijn", base: "zijn" }, { word: "gezicht", base: "gezicht" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+  - id: "nl-3202"
+    target: "oog"
+    ipa: "oːx"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ogen" }]
+    examples:
+      - { target: "Ik heb twee ogen.", ipa: "ɪk ɦɛp tʋeː ˈoːɣən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "ogen", base: "oog" }] }
+      - { target: "Mijn oog is rood.", ipa: "mɛin oːx ɪs roːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "oog", base: "oog" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+  - id: "nl-3203"
+    target: "oor"
+    ipa: "oːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oren" }]
+    examples:
+      - { target: "Ik heb twee oren.", ipa: "ɪk ɦɛp tʋeː ˈoːrən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "oren", base: "oor" }] }
+      - { target: "Mijn oor is klein.", ipa: "mɛin oːr ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "oor", base: "oor" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3204"
+    target: "neus"
+    ipa: "nøːs"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "neuzen" }]
+    examples:
+      - { target: "Mijn neus is klein.", ipa: "mɛin nøːs ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "neus", base: "neus" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik heb pijn in mijn neus.", ipa: "ɪk ɦɛp pɛin ɪn mɛin nøːs", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "neus", base: "neus" }] }
+  - id: "nl-3205"
+    target: "mond"
+    ipa: "mɔnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "monden" }]
+    examples:
+      - { target: "Ik open mijn mond.", ipa: "ɪk ˈoːpən mɛin mɔnt", bases: [{ word: "Ik", base: "ik" }, { word: "open", base: "open" }, { word: "mijn", base: "mijn" }, { word: "mond", base: "mond" }] }
+      - { target: "Mijn mond is droog.", ipa: "mɛin mɔnt ɪs droːx", bases: [{ word: "Mijn", base: "mijn" }, { word: "mond", base: "mond" }, { word: "is", base: "zijn" }, { word: "droog", base: "droog" }] }
+  - id: "nl-3206"
+    target: "tand"
+    ipa: "tɑnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tanden" }]
+    examples:
+      - { target: "Ik heb witte tanden.", ipa: "ɪk ɦɛp ˈʋɪtə ˈtɑndən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "witte", base: "wit" }, { word: "tanden", base: "tand" }] }
+      - { target: "Mijn tanden zijn wit.", ipa: "mɛin ˈtɑndən zɛin ʋɪt", bases: [{ word: "Mijn", base: "mijn" }, { word: "tanden", base: "tand" }, { word: "zijn", base: "zijn" }, { word: "wit", base: "wit" }] }
+  - id: "nl-3207"
+    target: "hand"
+    ipa: "ɦɑnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "handen" }]
+    examples:
+      - { target: "Ik heb twee handen.", ipa: "ɪk ɦɛp tʋeː ˈɦɑndən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "handen", base: "hand" }] }
+      - { target: "Mijn hand is koud.", ipa: "mɛin ɦɑnt ɪs kɑut", bases: [{ word: "Mijn", base: "mijn" }, { word: "hand", base: "hand" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-3208"
+    target: "vinger"
+    ipa: "ˈvɪŋər"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vingers" }]
+    examples:
+      - { target: "Ik heb tien vingers.", ipa: "ɪk ɦɛp tin ˈvɪŋərs", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "tien", base: "tien" }, { word: "vingers", base: "vinger" }] }
+      - { target: "Ik heb pijn in mijn vinger.", ipa: "ɪk ɦɛp pɛin ɪn mɛin ˈvɪŋər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "vinger", base: "vinger" }] }
+  - id: "nl-3209"
+    target: "arm"
+    ipa: "ɑrm"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "armen" }]
+    examples:
+      - { target: "Ik heb pijn in mijn arm.", ipa: "ɪk ɦɛp pɛin ɪn mɛin ɑrm", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "arm", base: "arm" }] }
+      - { target: "Ik heb twee armen.", ipa: "ɪk ɦɛp tʋeː ˈɑrmən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "armen", base: "arm" }] }
+  - id: "nl-3210"
+    target: "been"
+    ipa: "beːn"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "benen" }]
+    examples:
+      - { target: "Ik heb twee benen.", ipa: "ɪk ɦɛp tʋeː ˈbeːnən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "benen", base: "been" }] }
+      - { target: "Mijn been is lang.", ipa: "mɛin beːn ɪs lɑŋ", bases: [{ word: "Mijn", base: "mijn" }, { word: "been", base: "been" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+  - id: "nl-3211"
+    target: "voet"
+    ipa: "vut"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voeten" }]
+    examples:
+      - { target: "Ik heb twee voeten.", ipa: "ɪk ɦɛp tʋeː ˈvutən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "voeten", base: "voet" }] }
+      - { target: "Mijn voet is klein.", ipa: "mɛin vut ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "voet", base: "voet" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3212"
+    target: "knie"
+    ipa: "kni"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "knieën" }]
+    examples:
+      - { target: "Ik heb pijn in mijn knie.", ipa: "ɪk ɦɛp pɛin ɪn mɛin kni", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "knie", base: "knie" }] }
+      - { target: "Mijn knieën zijn koud.", ipa: "mɛin ˈkniən zɛin kɑut", bases: [{ word: "Mijn", base: "mijn" }, { word: "knieën", base: "knie" }, { word: "zijn", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-3213"
+    target: "buik"
+    ipa: "bœyk"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "buiken" }]
+    examples:
+      - { target: "Mijn buik is vol.", ipa: "mɛin bœyk ɪs vɔl", bases: [{ word: "Mijn", base: "mijn" }, { word: "buik", base: "buik" }, { word: "is", base: "zijn" }, { word: "vol", base: "vol" }] }
+      - { target: "Ik heb pijn in mijn buik.", ipa: "ɪk ɦɛp pɛin ɪn mɛin bœyk", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "buik", base: "buik" }] }
+  - id: "nl-3214"
+    target: "rug"
+    ipa: "rʏx"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ruggen" }]
+    examples:
+      - { target: "Ik heb pijn in mijn rug.", ipa: "ɪk ɦɛp pɛin ɪn mɛin rʏx", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "rug", base: "rug" }] }
+      - { target: "Mijn rug is moe.", ipa: "mɛin rʏx ɪs mu", bases: [{ word: "Mijn", base: "mijn" }, { word: "rug", base: "rug" }, { word: "is", base: "zijn" }, { word: "moe", base: "moe" }] }
+  - id: "nl-3215"
+    target: "schouder"
+    ipa: "ˈsxɑudər"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "schouders" }]
+    examples:
+      - { target: "Hij legt een hand op mijn schouder.", ipa: "ɦɛi lɛxt ən ɦɑnt ɔp mɛin ˈsxɑudər", bases: [{ word: "Hij", base: "hij" }, { word: "legt", base: "leggen" }, { word: "een", base: "een" }, { word: "hand", base: "hand" }, { word: "op", base: "op" }, { word: "mijn", base: "mijn" }, { word: "schouder", base: "schouder" }] }
+      - { target: "Mijn schouders zijn breed.", ipa: "mɛin ˈsxɑudərs zɛin breːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "schouders", base: "schouder" }, { word: "zijn", base: "zijn" }, { word: "breed", base: "breed" }] }
+  - id: "nl-3216"
+    target: "lichaam"
+    ipa: "ˈlixaːm"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lichamen" }]
+    examples:
+      - { target: "Het lichaam heeft armen en benen.", ipa: "ɦɛt ˈlixaːm ɦeːft ˈɑrmən ɛn ˈbeːnən", bases: [{ word: "Het", base: "het" }, { word: "lichaam", base: "lichaam" }, { word: "heeft", base: "hebben" }, { word: "armen", base: "arm" }, { word: "en", base: "en" }, { word: "benen", base: "been" }] }
+      - { target: "Mijn lichaam is moe.", ipa: "mɛin ˈlixaːm ɪs mu", bases: [{ word: "Mijn", base: "mijn" }, { word: "lichaam", base: "lichaam" }, { word: "is", base: "zijn" }, { word: "moe", base: "moe" }] }
+  - id: "nl-3217"
+    target: "huid"
+    ipa: "ɦœyt"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "huiden" }]
+    examples:
+      - { target: "De huid is koud.", ipa: "də ɦœyt ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "huid", base: "huid" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Mijn huid is droog.", ipa: "mɛin ɦœyt ɪs droːx", bases: [{ word: "Mijn", base: "mijn" }, { word: "huid", base: "huid" }, { word: "is", base: "zijn" }, { word: "droog", base: "droog" }] }
+  - id: "nl-3218"
+    target: "nek"
+    ipa: "nɛk"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nekken" }]
+    examples:
+      - { target: "Ik heb pijn in mijn nek.", ipa: "ɪk ɦɛp pɛin ɪn mɛin nɛk", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "nek", base: "nek" }] }
+      - { target: "Mijn nek is koud.", ipa: "mɛin nɛk ɪs kɑut", bases: [{ word: "Mijn", base: "mijn" }, { word: "nek", base: "nek" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-3219"
+    target: "keel"
+    ipa: "keːl"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kelen" }]
+    examples:
+      - { target: "Ik heb pijn in mijn keel.", ipa: "ɪk ɦɛp pɛin ɪn mɛin keːl", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "keel", base: "keel" }] }
+      - { target: "Mijn keel is droog.", ipa: "mɛin keːl ɪs droːx", bases: [{ word: "Mijn", base: "mijn" }, { word: "keel", base: "keel" }, { word: "is", base: "zijn" }, { word: "droog", base: "droog" }] }
+  - id: "nl-3220"
+    target: "borst"
+    ipa: "bɔrst"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "borsten" }]
+    examples:
+      - { target: "Zijn borst is breed.", ipa: "zɛin bɔrst ɪs breːt", bases: [{ word: "Zijn", base: "zijn" }, { word: "borst", base: "borst" }, { word: "is", base: "zijn" }, { word: "breed", base: "breed" }] }
+      - { target: "Ik heb pijn op mijn borst.", ipa: "ɪk ɦɛp pɛin ɔp mɛin bɔrst", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "op", base: "op" }, { word: "mijn", base: "mijn" }, { word: "borst", base: "borst" }] }
+  - id: "nl-3221"
+    target: "bloed"
+    ipa: "blut"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het bloed is rood.", ipa: "ɦɛt blut ɪs roːt", bases: [{ word: "Het", base: "het" }, { word: "bloed", base: "bloed" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Ik zie bloed.", ipa: "ɪk zi blut", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "bloed", base: "bloed" }] }
+  - id: "nl-3222"
+    target: "pijn"
+    ipa: "pɛin"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pijnen" }]
+    examples:
+      - { target: "Ik heb pijn.", ipa: "ɪk ɦɛp pɛin", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }] }
+      - { target: "Dat is veel pijn.", ipa: "dɑt ɪs veːl pɛin", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "veel", base: "veel" }, { word: "pijn", base: "pijn" }] }
+  - id: "nl-3223"
+    target: "maag"
+    ipa: "maːx"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "magen" }]
+    examples:
+      - { target: "Ik heb pijn in mijn maag.", ipa: "ɪk ɦɛp pɛin ɪn mɛin maːx", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "maag", base: "maag" }] }
+      - { target: "Mijn maag is leeg.", ipa: "mɛin maːx ɪs leːx", bases: [{ word: "Mijn", base: "mijn" }, { word: "maag", base: "maag" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
+  - id: "nl-3224"
+    target: "wang"
+    ipa: "ʋɑŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wangen" }]
+    examples:
+      - { target: "Mijn wang is rood.", ipa: "mɛin ʋɑŋ ɪs roːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "wang", base: "wang" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Mijn wangen zijn warm.", ipa: "mɛin ˈʋɑŋən zɛin ʋɑrm", bases: [{ word: "Mijn", base: "mijn" }, { word: "wangen", base: "wang" }, { word: "zijn", base: "zijn" }, { word: "warm", base: "warm" }] }
+  - id: "nl-3225"
+    target: "lip"
+    ipa: "lɪp"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lippen" }]
+    examples:
+      - { target: "Ik heb twee lippen.", ipa: "ɪk ɦɛp tʋeː ˈlɪpən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "lippen", base: "lip" }] }
+      - { target: "Mijn lip is droog.", ipa: "mɛin lɪp ɪs droːx", bases: [{ word: "Mijn", base: "mijn" }, { word: "lip", base: "lip" }, { word: "is", base: "zijn" }, { word: "droog", base: "droog" }] }
+  - id: "nl-3226"
+    target: "tong"
+    ipa: "tɔŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tongen" }]
+    examples:
+      - { target: "Mijn tong is rood.", ipa: "mɛin tɔŋ ɪs roːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "tong", base: "tong" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Mijn tong is droog.", ipa: "mɛin tɔŋ ɪs droːx", bases: [{ word: "Mijn", base: "mijn" }, { word: "tong", base: "tong" }, { word: "is", base: "zijn" }, { word: "droog", base: "droog" }] }
+  - id: "nl-3227"
+    target: "hals"
+    ipa: "ɦɑls"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "halzen" }]
+    examples:
+      - { target: "Zij heeft een lange hals.", ipa: "zɛi ɦeːft ən ˈlɑŋə ɦɑls", bases: [{ word: "Zij", base: "zij" }, { word: "heeft", base: "hebben" }, { word: "een", base: "een" }, { word: "lange", base: "lang" }, { word: "hals", base: "hals" }] }
+      - { target: "Zijn hals is rood.", ipa: "zɛin ɦɑls ɪs roːt", bases: [{ word: "Zijn", base: "zijn" }, { word: "hals", base: "hals" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+  - id: "nl-3228"
+    target: "elleboog"
+    ipa: "ˈɛləboːx"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ellebogen" }]
+    examples:
+      - { target: "Ik heb pijn in mijn elleboog.", ipa: "ɪk ɦɛp pɛin ɪn mɛin ˈɛləboːx", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "pijn", base: "pijn" }, { word: "in", base: "in" }, { word: "mijn", base: "mijn" }, { word: "elleboog", base: "elleboog" }] }
+      - { target: "Ik heb twee ellebogen.", ipa: "ɪk ɦɛp tʋeː ˈɛləboːɣən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "ellebogen", base: "elleboog" }] }
+  - id: "nl-3229"
+    target: "teen"
+    ipa: "teːn"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tenen" }]
+    examples:
+      - { target: "Ik heb tien tenen.", ipa: "ɪk ɦɛp tin ˈteːnən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "tien", base: "tien" }, { word: "tenen", base: "teen" }] }
+      - { target: "Mijn teen is klein.", ipa: "mɛin teːn ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "teen", base: "teen" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3230"
+    target: "hoofdpijn"
+    ipa: "ɦoːftˈpɛin"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb hoofdpijn.", ipa: "ɪk ɦɛp ɦoːftˈpɛin", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "hoofdpijn", base: "hoofdpijn" }] }
+      - { target: "Ik heb veel hoofdpijn.", ipa: "ɪk ɦɛp veːl ɦoːftˈpɛin", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "veel", base: "veel" }, { word: "hoofdpijn", base: "hoofdpijn" }] }
+  - id: "nl-3231"
+    target: "hart"
+    ipa: "ɦɑrt"
+    pos: "noun"
+    gender: "n"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "harten" }]
+    examples:
+      - { target: "Het hart zit in de borst.", ipa: "ɦɛt ɦɑrt zɪt ɪn də bɔrst", bases: [{ word: "Het", base: "het" }, { word: "hart", base: "hart" }, { word: "zit", base: "zitten" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "borst", base: "borst" }] }
+      - { target: "Het hart van een kind is klein.", ipa: "ɦɛt ɦɑrt vɑn ən kɪnt ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "hart", base: "hart" }, { word: "van", base: "van" }, { word: "een", base: "een" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-3232"
+    target: "kin"
+    ipa: "kɪn"
+    pos: "noun"
+    gender: "common"
+    tags: ["body"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kinnen" }]
+    examples:
+      - { target: "Mijn kin is koud.", ipa: "mɛin kɪn ɪs kɑut", bases: [{ word: "Mijn", base: "mijn" }, { word: "kin", base: "kin" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Hij heeft een kleine kin.", ipa: "ɦɛi ɦeːft ən ˈklɛinə kɪn", bases: [{ word: "Hij", base: "hij" }, { word: "heeft", base: "hebben" }, { word: "een", base: "een" }, { word: "kleine", base: "klein" }, { word: "kin", base: "kin" }] }

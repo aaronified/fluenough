@@ -1,0 +1,745 @@
+schema: 1
+id: "nl-en-quantities"
+kind: "layer"
+core: "nl-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Quantities, measures and sizes"
+license: "CC-BY-SA-4.0"
+description: "Amounts and measures: a little, a few, a pair, a half, double, a gram, a kilo, a litre, a piece, a group, a total, the rest, the number, plus no, so much, at least, at most, on average, and the words for height, width, size, weight and length. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2000":
+    native: "a little"
+    notes:
+      "n1": "Beetje is a little or a bit, a het-word, het beetje, as in een beetje water (a little water)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een beetje water.":
+        native: "I have a little water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "beetje": "small amount"
+          "water": "water"
+      "Het is een beetje groot.":
+        native: "It is a bit big."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "een": "one"
+          "beetje": "small amount"
+          "groot": "big"
+  "nl-2001":
+    native: "pair"
+    notes:
+      "n1": "Paar is pair. In everyday speech een paar means a few or a couple, as in een paar euro (a few euros)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een paar euro.":
+        native: "I have a couple of euros."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "paar": "pair"
+          "euro": "euro"
+      "Een paar is twee.":
+        native: "A pair is two."
+        bases:
+          "Een": "one"
+          "paar": "pair"
+          "is": "is"
+          "twee": "two"
+  "nl-2002":
+    native: "half"
+    notes:
+      "n1": "Half is half. Before a time, half tien means half past nine, not half ten."
+    examples:
+      "Het is half tien.":
+        native: "It is half past nine."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "half": "half"
+          "tien": "ten"
+      "Het is half twaalf.":
+        native: "It is half past eleven."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "half": "half"
+          "twaalf": "twelve"
+  "nl-2003":
+    native: "half"
+    notes:
+      "n1": "Helft is half, a de-word, de helft, with the plural helften. It is the noun for one half of something."
+    forms: { "pl": "plural" }
+    examples:
+      "De helft is hier.":
+        native: "Half of them are here."
+        bases:
+          "De": "the"
+          "helft": "half"
+          "is": "is"
+          "hier": "here"
+      "Ik eet de helft.":
+        native: "I eat half of it."
+        bases:
+          "Ik": "I"
+          "eet": "eats"
+          "de": "the"
+          "helft": "half"
+  "nl-2004":
+    native: "double"
+    notes:
+      "n1": "Dubbel is double. Dubbel zo groot means twice as big, and Dat kost dubbel means that costs double."
+    examples:
+      "Het huis is dubbel zo groot.":
+        native: "The house is twice as big."
+        bases:
+          "Het": "it"
+          "huis": "house"
+          "is": "is"
+          "dubbel": "double"
+          "zo": "so"
+          "groot": "big"
+      "Dat kost dubbel.":
+        native: "That costs double."
+        bases:
+          "Dat": "that"
+          "kost": "costs"
+          "dubbel": "double"
+  "nl-2005":
+    native: "gram"
+    notes:
+      "n1": "Gram is gram, usually het gram (de gram is also heard), with the plural grammen. After a number it stays singular: tien gram, as in Dutch shops. It is the unit of weight, a thousandth of a kilo."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is tien gram.":
+        native: "That is ten grams."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "tien": "ten"
+          "gram": "gram"
+      "Het gewicht is tien gram.":
+        native: "The weight is ten grams."
+        bases:
+          "Het": "it"
+          "gewicht": "weight"
+          "is": "is"
+          "tien": "ten"
+          "gram": "gram"
+  "nl-2006":
+    native: "kilogram"
+    notes:
+      "n1": "Kilo is kilo, a het-word, het kilo, short for kilogram."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is tien kilo.":
+        native: "That is ten kilos."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "tien": "ten"
+          "kilo": "kilogram"
+      "Het gewicht is een kilo.":
+        native: "The weight is one kilo."
+        bases:
+          "Het": "it"
+          "gewicht": "weight"
+          "is": "is"
+          "een": "one"
+          "kilo": "kilogram"
+  "nl-2007":
+    native: "litre"
+    notes:
+      "n1": "Liter is litre, a de-word, de liter, with the plural liters."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een liter water.":
+        native: "I have a litre of water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "liter": "litre"
+          "water": "water"
+      "Dat kost twee euro per liter.":
+        native: "That costs two euros per litre."
+        bases:
+          "Dat": "that"
+          "kost": "costs"
+          "twee": "two"
+          "euro": "euro"
+          "per": "for each"
+          "liter": "litre"
+  "nl-2008":
+    native: "piece"
+    notes:
+      "n1": "Stuk is piece, a het-word, het stuk, with the plural stukken. Per stuk means each."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat kost tien euro per stuk.":
+        native: "That costs ten euros each."
+        bases:
+          "Dat": "that"
+          "kost": "costs"
+          "tien": "ten"
+          "euro": "euro"
+          "per": "for each"
+          "stuk": "piece"
+      "Ik heb een stuk.":
+        native: "I have a piece."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "stuk": "piece"
+  "nl-2009":
+    native: "group"
+    notes:
+      "n1": "Groep is group, a de-word, de groep, with the plural groepen."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn groep is klein.":
+        native: "My group is small."
+        bases:
+          "Mijn": "my"
+          "groep": "group"
+          "is": "is"
+          "klein": "small"
+      "Dat is een groep.":
+        native: "That is a group."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "one"
+          "groep": "group"
+  "nl-2010":
+    native: "a lot, a heap"
+    notes:
+      "n1": "Hoop is a heap, and in speech een hoop means a lot, as in een hoop water (a lot of water). The plural is hopen."
+      "n2": "Hoop is also the noun hope (de hoop), which has no plural."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is een hoop water.":
+        native: "That is a lot of water."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "a"
+          "hoop": "hope"
+          "water": "water"
+      "Ik eet een hoop.":
+        native: "I eat a lot."
+        bases:
+          "Ik": "I"
+          "eet": "eats"
+          "een": "a"
+          "hoop": "hope"
+  "nl-2011":
+    native: "total"
+    notes:
+      "n1": "Totaal is total, a het-word, het totaal, with the plural totalen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het totaal is tien euro.":
+        native: "The total is ten euros."
+        bases:
+          "Het": "it"
+          "totaal": "total"
+          "is": "is"
+          "tien": "ten"
+          "euro": "euro"
+      "Het totaal is groot.":
+        native: "The total is big."
+        bases:
+          "Het": "it"
+          "totaal": "total"
+          "is": "is"
+          "groot": "big"
+  "nl-2012":
+    native: "extra"
+    notes:
+      "n1": "Extra is extra. It never takes an ending, and it goes before the word it describes: extra water, extra goed."
+    examples:
+      "Ik heb extra water.":
+        native: "I have extra water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "extra": "something extra"
+          "water": "water"
+      "Het water is extra goed.":
+        native: "The water is extra good."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "extra": "extra"
+          "goed": "good"
+  "nl-2013":
+    native: "part"
+    notes:
+      "n1": "Deel is part, a het-word, het deel, with the plural delen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het deel is groot.":
+        native: "The part is big."
+        bases:
+          "Het": "it"
+          "deel": "part"
+          "is": "is"
+          "groot": "big"
+      "Ik heb een deel.":
+        native: "I have a part."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "deel": "part"
+  "nl-2014":
+    native: "rest"
+    notes:
+      "n1": "Rest is rest, what is left over, a de-word, de rest, with the plural resten."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik eet de rest.":
+        native: "I eat the rest."
+        bases:
+          "Ik": "I"
+          "eet": "eats"
+          "de": "the"
+          "rest": "rest"
+      "De rest is hier.":
+        native: "The rest are here."
+        bases:
+          "De": "the"
+          "rest": "rest"
+          "is": "is"
+          "hier": "here"
+  "nl-2015":
+    native: "number (of)"
+    notes:
+      "n1": "Aantal is number, or an amount you can count, a het-word, het aantal, with the plural aantallen. Een aantal means a number of."
+    forms: { "pl": "plural" }
+    examples:
+      "Het aantal is groot.":
+        native: "The number is big."
+        bases:
+          "Het": "it"
+          "aantal": "amount"
+          "is": "is"
+          "groot": "big"
+      "Een aantal zijn hier.":
+        native: "A number of them are here."
+        bases:
+          "Een": "one"
+          "aantal": "amount"
+          "zijn": "are"
+          "hier": "here"
+  "nl-2016":
+    native: "metre"
+    notes:
+      "n1": "Meter is metre, a de-word, de meter, with the plural meters."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is tien meter.":
+        native: "That is ten metres."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "tien": "ten"
+          "meter": "metre"
+      "Het huis is vijf meter breed.":
+        native: "The house is five metres wide."
+        bases:
+          "Het": "the"
+          "huis": "house"
+          "is": "is"
+          "vijf": "five"
+          "meter": "metre"
+          "breed": "wide"
+  "nl-2017":
+    native: "no, not any"
+    notes:
+      "n1": "Geen is no or not any. It comes before a noun and replaces een plus niet: Ik heb geen water means I have no water."
+    examples:
+      "Ik heb geen water.":
+        native: "I have no water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "geen": "no, not any"
+          "water": "water"
+      "Ik heb geen huis.":
+        native: "I have no house."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "geen": "no, not any"
+          "huis": "house"
+  "nl-2018":
+    native: "so much, so many"
+    notes:
+      "n1": "Zoveel is so much or so many. It can stand alone."
+    examples:
+      "Ik heb zoveel water.":
+        native: "I have so much water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "zoveel": "so many"
+          "water": "water"
+      "Zoveel is het niet.":
+        native: "It is not that much."
+        bases:
+          "Zoveel": "so many"
+          "is": "is"
+          "het": "it"
+          "niet": "not"
+  "nl-2019":
+    native: "average"
+    notes:
+      "n1": "Gemiddeld is average. It is an adjective, and it often appears with a verb: het kost gemiddeld (it costs on average)."
+    examples:
+      "Het kost gemiddeld tien euro.":
+        native: "It costs ten euros on average."
+        bases:
+          "Het": "it"
+          "kost": "costs"
+          "gemiddeld": "average"
+          "tien": "ten"
+          "euro": "euro"
+      "Het is gemiddeld groot.":
+        native: "It is of average size."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "gemiddeld": "average"
+          "groot": "big"
+  "nl-2020":
+    native: "complete"
+    notes:
+      "n1": "Volledig is complete, or completely, as an adjective before a noun."
+    examples:
+      "Het is volledig goed.":
+        native: "It is completely good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "volledig": "complete"
+          "goed": "good"
+      "Dat is niet volledig.":
+        native: "That is not complete."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "niet": "not"
+          "volledig": "complete"
+  "nl-2021":
+    native: "at most, maximum"
+    notes:
+      "n1": "Maximaal is at most, maximum. It is an adjective and an adverb, as in maximaal tien euro (at most ten euros)."
+    examples:
+      "Het kost maximaal tien euro.":
+        native: "It costs at most ten euros."
+        bases:
+          "Het": "it"
+          "kost": "costs"
+          "maximaal": "maximal"
+          "tien": "ten"
+          "euro": "euro"
+      "Ik heb maximaal twee euro.":
+        native: "I have two euros at most."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "maximaal": "maximal"
+          "twee": "two"
+          "euro": "euro"
+  "nl-2022":
+    native: "at least, minimum"
+    notes:
+      "n1": "Minimaal is at least, minimum. It is used with a number to give a lowest amount."
+    examples:
+      "Het kost minimaal tien euro.":
+        native: "It costs at least ten euros."
+        bases:
+          "Het": "it"
+          "kost": "costs"
+          "minimaal": "minimal"
+          "tien": "ten"
+          "euro": "euro"
+      "Ik heb minimaal twee euro.":
+        native: "I have at least two euros."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "minimaal": "minimal"
+          "twee": "two"
+          "euro": "euro"
+  "nl-2023":
+    native: "a few, some"
+    notes:
+      "n1": "Enkele is a few or some, of a small number. It can stand alone or before a noun."
+    examples:
+      "Enkele zijn hier.":
+        native: "A few are here."
+        bases:
+          "Enkele": "few"
+          "zijn": "are"
+          "hier": "here"
+      "Ik heb enkele euro's.":
+        native: "I have a few euros."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "enkele": "few"
+          "euro's": "euros"
+  "nl-2024":
+    native: "quarter"
+    notes:
+      "n1": "Kwart is a quarter, a het-word, het kwart, with the plural kwarten. For the time Dutch says kwart over negen (quarter past nine) and kwart voor tien (quarter to ten)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een kwart.":
+        native: "I have a quarter."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "a"
+          "kwart": "quarter"
+      "Ik heb een kwart liter water.":
+        native: "I have a quarter of a litre of water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "a"
+          "kwart": "quarter"
+          "liter": "litre"
+          "water": "water"
+  "nl-2025":
+    native: "weight"
+    notes:
+      "n1": "Gewicht is weight, a het-word, het gewicht, with the plural gewichten."
+    forms: { "pl": "plural" }
+    examples:
+      "Het gewicht is groot.":
+        native: "The weight is big."
+        bases:
+          "Het": "it"
+          "gewicht": "weight"
+          "is": "is"
+          "groot": "big"
+      "Het gewicht is tien kilo.":
+        native: "The weight is ten kilos."
+        bases:
+          "Het": "it"
+          "gewicht": "weight"
+          "is": "is"
+          "tien": "ten"
+          "kilo": "kilogram"
+  "nl-2026":
+    native: "length"
+    notes:
+      "n1": "Lengte is length, or height for a person, a de-word, de lengte, with the plural lengten."
+    forms: { "pl": "plural" }
+    examples:
+      "De lengte is tien meter.":
+        native: "The length is ten metres."
+        bases:
+          "De": "the"
+          "lengte": "length"
+          "is": "is"
+          "tien": "ten"
+          "meter": "metre"
+      "Wat is je lengte?":
+        native: "What is your height?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "je": "you"
+          "lengte": "length"
+  "nl-2027":
+    native: "quantity"
+    notes:
+      "n1": "Hoeveelheid is quantity, an amount of something, a de-word, de hoeveelheid, with the plural hoeveelheden."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb een hoeveelheid water.":
+        native: "I have a quantity of water."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "een": "one"
+          "hoeveelheid": "quantity"
+          "water": "water"
+      "De hoeveelheid water is klein.":
+        native: "The amount of water is small."
+        bases:
+          "De": "the"
+          "hoeveelheid": "quantity"
+          "water": "water"
+          "is": "is"
+          "klein": "small"
+  "nl-2028":
+    native: "mass, crowd"
+    notes:
+      "n1": "Massa is mass, and in everyday speech een massa means a large amount, as in een massa water. It is a de-word, de massa, with the plural massa's."
+    forms: { "pl": "plural" }
+    examples:
+      "Dat is een massa water.":
+        native: "That is a mass of water."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "een": "a"
+          "massa": "mass"
+          "water": "water"
+      "De massa is groot.":
+        native: "The mass is big."
+        bases:
+          "De": "the"
+          "massa": "mass"
+          "is": "is"
+          "groot": "big"
+  "nl-2029":
+    native: "size"
+    notes:
+      "n1": "Grootte is size, a de-word, de grootte, with the plural grootten. It is used for how big something is."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is de grootte van het huis?":
+        native: "What is the size of the house?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "de": "the"
+          "grootte": "size"
+          "van": "from"
+          "het": "it"
+          "huis": "house"
+      "De grootte is goed.":
+        native: "The size is good."
+        bases:
+          "De": "the"
+          "grootte": "size"
+          "is": "is"
+          "goed": "good"
+  "nl-2030":
+    native: "height"
+    notes:
+      "n1": "Hoogte is height, how high something is, a de-word, de hoogte, with the plural hoogtes."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is de hoogte van het huis?":
+        native: "What is the height of the house?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "de": "the"
+          "hoogte": "height"
+          "van": "from"
+          "het": "it"
+          "huis": "house"
+      "De hoogte is tien meter.":
+        native: "The height is ten metres."
+        bases:
+          "De": "the"
+          "hoogte": "height"
+          "is": "is"
+          "tien": "ten"
+          "meter": "metre"
+  "nl-2031":
+    native: "width"
+    notes:
+      "n1": "Breedte is width, how wide something is, a de-word, de breedte, with the plural breedtes."
+    forms: { "pl": "plural" }
+    examples:
+      "De breedte is twee meter.":
+        native: "The width is two metres."
+        bases:
+          "De": "the"
+          "breedte": "width"
+          "is": "is"
+          "twee": "two"
+          "meter": "metre"
+      "Wat is de breedte van het huis?":
+        native: "What is the width of the house?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "de": "the"
+          "breedte": "width"
+          "van": "from"
+          "het": "it"
+          "huis": "house"
+  "nl-2032":
+    native: "at least"
+    notes:
+      "n1": "Minstens is at least. It is used with a number, as in minstens tien euro."
+    examples:
+      "Het kost minstens tien euro.":
+        native: "It costs at least ten euros."
+        bases:
+          "Het": "it"
+          "kost": "costs"
+          "minstens": "at least"
+          "tien": "ten"
+          "euro": "euro"
+      "Ik heb minstens twee euro.":
+        native: "I have at least two euros."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "minstens": "at least"
+          "twee": "two"
+          "euro": "euro"
+  "nl-2033":
+    native: "per, for each"
+    notes:
+      "n1": "Per means for each, or per. It is used with a unit, as in per liter (per litre)."
+    examples:
+      "Dat kost tien euro per stuk.":
+        native: "That costs ten euros each."
+        bases:
+          "Dat": "that"
+          "kost": "costs"
+          "tien": "ten"
+          "euro": "euro"
+          "per": "for each"
+          "stuk": "piece"
+      "Dat kost twee euro per liter.":
+        native: "That costs two euros per litre."
+        bases:
+          "Dat": "that"
+          "kost": "costs"
+          "twee": "two"
+          "euro": "euro"
+          "per": "for each"
+          "liter": "litre"
+  "nl-2034":
+    native: "limited"
+    notes:
+      "n1": "Beperkt is limited, or restricted, an adjective with -e before a noun."
+    examples:
+      "Het water is beperkt.":
+        native: "The water is limited."
+        bases:
+          "Het": "it"
+          "water": "water"
+          "is": "is"
+          "beperkt": "restricted"
+      "Het is beperkt.":
+        native: "It is limited."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "beperkt": "restricted"
+  "nl-2035":
+    native: "Units of measure"
+    explanation: "The units of weight, volume and length: gram, kilo, liter and meter. After a number they stay singular, as in tien gram and twee meter."
