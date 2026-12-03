@@ -94,3 +94,5 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-2091 | more-verbs | note | No aspect partner is given: the dump's partner is not usable. Confirm the gloss to try hard. | UK-2 | 2026-12-03 |
 | uk-2148 | work | note | The note calls студент the male student; confirm the feminine студентка as the learner's form. | UK-2 | 2026-12-03 |
 | unit-level | location | word | посеред was left out: the candidate report gives three stress variants and en.wiktionary has no entry for it; add it once its stress is confirmed | UK-2 | 2026-12-03 |
+| unit-level | time | word | п'ятниця left out: already carded in uk-sound-differences.yaml; the card there is kept, so the word is not repeated | UK-4 | 2026-12-03 |
+| uk-1953 | time | meaning | доба: the dump gives 'day, nychthemeron, day and night' first and 'time' and 'epoch' after; the card uses the 24-hour sense only, check it reads right for learners | UK-4 | 2026-12-03 |

@@ -5,7 +5,7 @@ core: "uk-time"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Time and days"
 license: "CC-BY-SA-4.0"
-description: "Time words: the hour, the minute, the second, day, night, morning, evening, week, month and year; today, yesterday and tomorrow; early and late; the weekdays Monday and Sunday; and a day off. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+description: "Time words: the hour, the minute, the second, day, night, morning, evening, week, month and year; today, yesterday and tomorrow; early and late; the weekdays Monday and Sunday; and a day off. Also the weekdays Tuesday to Saturday, and доба (a day and a night, 24 hours). Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -211,3 +211,56 @@ cards:
         bases:
           "Сьогодні": "today"
           "вихідний": "day off"
+  "uk-1949":
+    native: "Tuesday"
+    notes:
+      "n1": "вівторок is masculine. Сьогодні вівторок means 'today is Tuesday'."
+    examples:
+      "Сьогодні вівторок.":
+        native: "Today is Tuesday."
+        bases:
+          "Сьогодні": "today"
+          "вівторок": "Tuesday"
+  "uk-1950":
+    native: "Wednesday"
+    notes:
+      "n1": "середа is feminine. The stress is on the last syllable."
+    examples:
+      "Завтра середа.":
+        native: "Tomorrow is Wednesday."
+        bases:
+          "Завтра": "tomorrow"
+          "середа": "Wednesday"
+  "uk-1951":
+    native: "Thursday"
+    notes:
+      "n1": "четвер is masculine. The stress is on the last syllable."
+    examples:
+      "Сьогодні четвер.":
+        native: "Today is Thursday."
+        bases:
+          "Сьогодні": "today"
+          "четвер": "Thursday"
+  "uk-1952":
+    native: "Saturday"
+    notes:
+      "n1": "субота is feminine. The stress is on о."
+    examples:
+      "Сьогодні субота.":
+        native: "Today is Saturday."
+        bases:
+          "Сьогодні": "today"
+          "субота": "Saturday"
+  "uk-1953":
+    native: "day and night (24 hours)"
+    notes:
+      "n1": "доба is a period of 24 hours: a day and a night. Its plural is доби́."
+    examples:
+      "Доба — це день і ніч.":
+        native: "A doba is a day and a night."
+        bases:
+          "Доба": "doba"
+          "це": "is"
+          "день": "day"
+          "і": "and"
+          "ніч": "night"
