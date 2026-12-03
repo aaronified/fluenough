@@ -17,13 +17,14 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "आज बिहान हो।"
-        reading: "āj bihān ho."
-        ipa: "aːd͡z biɦaːn ɦo"
+      - target: "म बिहान चिया खान्छु।"
+        reading: "ma bihān ciyā khānchu."
+        ipa: "mʌ biɦaːn t͡sijaː kʰaːnt͡sʰu"
         bases:
-          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "म", base: "म", reading: "ma" }
           - { word: "बिहान", base: "बिहान", reading: "bihān" }
-          - { word: "हो", base: "हुनु", reading: "hunu" }
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
   - id: "ne-1901"
     target: "दिउँसो"
     reading: "diũso"
@@ -33,13 +34,14 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "आज दिउँसो हो।"
-        reading: "āj diũso ho."
-        ipa: "aːd͡z d̪iũso ɦo"
+      - target: "म दिउँसो काम गर्छु।"
+        reading: "ma diũso kām garchu."
+        ipa: "mʌ d̪iũso kaːm ɡʌrt͡sʰu"
         bases:
-          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "म", base: "म", reading: "ma" }
           - { word: "दिउँसो", base: "दिउँसो", reading: "diũso" }
-          - { word: "हो", base: "हुनु", reading: "hunu" }
+          - { word: "काम", base: "काम", reading: "kām" }
+          - { word: "गर्छु", base: "गर्नु", reading: "garnu" }
   - id: "ne-1902"
     target: "बेलुका"
     reading: "belukā"
@@ -49,13 +51,14 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "आज बेलुका हो।"
-        reading: "āj belukā ho."
-        ipa: "aːd͡z belukaː ɦo"
+      - target: "म बेलुका घर जान्छु।"
+        reading: "ma belukā ghar jānchu."
+        ipa: "mʌ belukaː ɡʱʌr d͡zaːnt͡sʰu"
         bases:
-          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "म", base: "म", reading: "ma" }
           - { word: "बेलुका", base: "बेलुका", reading: "belukā" }
-          - { word: "हो", base: "हुनु", reading: "hunu" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "जान्छु", base: "जानु", reading: "jānu" }
   - id: "ne-1903"
     target: "रात"
     reading: "rāt"
@@ -64,13 +67,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-    examples:
-      - target: "रात हो।"
-        reading: "rāt ho."
-        ipa: "raːt̪ ɦo"
-        bases:
-          - { word: "रात", base: "रात", reading: "rāt" }
-          - { word: "हो", base: "हुनु", reading: "hunu" }
   - id: "ne-1904"
     target: "दिन"
     reading: "din"
@@ -139,14 +135,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-    examples:
-      - target: "एक घण्टा छ।"
-        reading: "ek ghaṇṭā cha."
-        ipa: "ek ɡʱʌnʈaː t͡sʰʌ"
-        bases:
-          - { word: "एक", base: "एक", reading: "ek" }
-          - { word: "घण्टा", base: "घण्टा", reading: "ghaṇṭā" }
-          - { word: "छ", base: "हुनु", reading: "hunu" }
   - id: "ne-1909"
     target: "समय"
     reading: "samaya"
@@ -156,12 +144,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "समय हो।"
-        reading: "samaya ho."
-        ipa: "sʌmʌjʌ ɦo"
+      - target: "मसँग समय छ।"
+        reading: "masam̐ga samay cha."
+        ipa: "mʌsʌ̃ɡ sʌmʌj t͡sʰʌ"
         bases:
+          - { word: "मसँग", base: "म", reading: "ma" }
           - { word: "समय", base: "समय", reading: "samaya" }
-          - { word: "हो", base: "हुनु", reading: "hunu" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
   - id: "ne-1910"
     target: "घडी"
     reading: "ghaḍī"
