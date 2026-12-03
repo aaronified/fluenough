@@ -137,9 +137,6 @@ Forms (3): límnica (feminine); límnicos (masculine plural); límnicas (feminin
 Source page: https://en.wiktionary.org/wiki/llorón#Spanish
 IPA /ʝoˈɾon/ [ʝoˈɾon]
 1. crybaby, whiner
-   - [Tatoeba #2661419, Shishir] Deja de ser así de llorón. / Don't be such a baby.
-   - [Tatoeba #10181760, Shishir] Sé que Tom es un llorón. / I know Tom is a crybaby.
-   - [Tatoeba #5046065, don_ramon] ¡No seas un nene llorón! / Don't be a crybaby!
 Forms (3): llorones (plural); llorona (feminine); lloronas (feminine plural)
 
 ## 23. maquinación (noun, f)
@@ -231,7 +228,6 @@ IPA /pɾoˈdixjo/ [pɾoˈðixjo]
 1. prodigy (an especially gifted or talented person)
 2. miracle
    - [Tatoeba #9770039, Eremon] El prodigio de cuatro años compuso una sinfonía. / The four-year old prodigy composed a symphony.
-   - [Tatoeba #2127846, al_ex_an_der] ¿Eres un niño prodigio? / Are you a wunderkind?
 Forms (1): prodigios (plural)
 
 ## 37. rehabilitador (noun, m)

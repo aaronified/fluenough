@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 17.7 s | 244.4 MB |
-| convert | 44.3 s | 2351.2 MB |
-| link examples | 35.6 s | 2247.9 MB |
-| normalise | 22.6 s | 2211.2 MB |
-| validate entries | 4.4 s | 32.2 MB |
-| build | 32.7 s | 1692.9 MB |
+| fetch (streams the dump) | 103.7 s | 239.8 MB |
+| convert | 47.4 s | 2442.5 MB |
+| link examples | 49.9 s | 2233.1 MB |
+| normalise | 21.0 s | 2189.6 MB |
+| validate entries | 6.9 s | 32.5 MB |
+| build | 32.0 s | 1682.6 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 17997172 bytes in 137 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 486712}.
-* By part (bytes): {'i': 3131018, 'e': 13930820, 'NOTICE.md': 2105, 'manifest.json': 85280, 'g': 847620, 'LICENSE.txt': 329}.
+* Pack: 17742465 bytes in 137 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 486712}.
+* By part (bytes): {'i': 3131018, 'e': 13675871, 'NOTICE.md': 2349, 'manifest.json': 85278, 'g': 847620, 'LICENSE.txt': 329}.
 
 ## Coverage (entries with the field)
 
@@ -40,15 +40,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ipa` | 105533 | 100.0% |
 | `ph` | 105533 | 100.0% |
 | `fm` | 92876 | 88.0% |
-| `ex` | 23007 | 21.8% |
+| `ex` | 18920 | 17.9% |
 | `ety` | 55868 | 52.9% |
 | `rel` | 8107 | 7.7% |
-| senses with an example | 4242 of 133539 | 3.2% |
+| senses with an example | 4179 of 133539 | 3.1% |
 | senses with tags | 45146 of 133539 | 33.8% |
 | senses with synonyms | 23168 of 133539 | 17.3% |
-| entries with any example (sense or Tatoeba) | 23969 | 22.7% |
+| entries with any example (sense or Tatoeba) | 20159 | 19.1% |
 
-Examples: {'pairs_read': 257142, 'pairs_in_length_range': 241641, 'pairs_linked_to_an_entry': 241638, 'entries': 105533, 'entries_with_tatoeba_examples': 23007, 'entries_with_a_wiktionary_sense_example': 3268, 'entries_with_any_example': 23969, 'share_entries_with_any_example': 0.2271, 'entries_by_number_of_tatoeba_examples': {'1': 6565, '2': 2988, '3': 13454}, 'mean_log2_sentence_words': 2.51}
+Examples: {'pairs_read': 257142, 'pairs_blocked': 1389, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 274, 'too many digits': 200, "the word 'mierda'": 90, "the word 'sexo'": 45, "the word 'suicido'": 44, "the word 'puta'": 35, "the word 'fuck'": 31, "the word 'culo'": 31, "the word 'carajo'": 30, "the word 'shit'": 25, "the word 'dick'": 24, "the word 'sexual'": 23, "the word 'suicidarse'": 23, "the word 'suicidio'": 21, "the word 'ass'": 20, "the word 'fucking'": 19, "the word 'bitch'": 17, "the word 'cojones'": 16, "the word 'pene'": 16, "the word 'bullshit'": 14, "the word 'sexuales'": 14, "the word 'tetas'": 12, "the word 'cono'": 12, "the word 'fucked'": 12, "the word 'joder'": 10}, 'pairs_in_length_range': 240385, 'pairs_linked_to_an_entry': 240308, 'entries': 105533, 'entries_sensitive_without_tatoeba': 429, 'entries_with_tatoeba_examples': 18920, 'entries_with_a_wiktionary_sense_example': 3215, 'entries_with_any_example': 20159, 'share_entries_with_any_example': 0.191, 'entries_by_number_of_tatoeba_examples': {'1': 5835, '2': 2519, '3': 10566}}
 
 Links to words the pack lacks, dropped: 9671.
 
@@ -66,6 +66,7 @@ Links to words the pack lacks, dropped: 9671.
 * 191: record dropped: headword not in the language's script (e.g. &, 24/7, ª, 1º, 1ª)
 * 138: sense dropped: tagged proscribed (e.g. fatwa, estado, top, top, top)
 * 135: sense dropped: no gloss (e.g. angular, vergüenza, seco, basto, congeries)
+* 80: example dropped: a blocked word, link or number (e.g. dar, cola, porno, porno, porno)
 * 75: sense dropped: tagged offensive (e.g. español, niche, polaco, trans, castellano)
 * 8: sense dropped: tagged slur (e.g. gabacho, sudaca, panchito, brazuca, brazuca)
 * 4: sense dropped: tagged pejorative (e.g. cola, gabacho, mariconcito, hermanísimo)

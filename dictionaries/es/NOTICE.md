@@ -5,6 +5,8 @@ separate work from the Fluenough app code and decks, whose licences are
 unaffected. Sharing it again, adapted or not, requires the same licence and
 the credits below.
 
+The Tatoeba sentences (the `ex` lists) are included unmodified as separate items and remain under CC BY 2.0 FR: this pack's CC BY-SA 4.0 does not relicense them. Anyone reusing them needs to credit their contributors as that licence requires.
+
 ## Sources and credits
 
 * **Wiktionary**, the English edition (https://en.wiktionary.org/), licensed
