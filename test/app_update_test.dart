@@ -495,33 +495,30 @@ void main() {
           expect(installer.reopened, <String>[apk]);
         });
 
-        test(
-          'the backup runs with the download, and afresh on each Install of '
-          'the kept file',
-          () async {
-            final backedUp = <String>[];
-            final files = MemoryDownloadStore();
-            final installer = FixedApkInstaller(const <InstallEvent>[
-              InstallEvent.installing(),
-            ], files: files);
-            final updates = UpdateChecker(
-              engine: FixedReleaseCheck(LatestRelease(_newer)),
-              settings: SettingsNotifier(),
-              clock: () => _now,
-              installer: installer,
-              downloads: files,
-              backUp: (version) async => backedUp.add(version),
-            );
-            addTearDown(updates.dispose);
-            addTearDown(updates.settings.dispose);
-            await updates.checkAndInstall();
-            updates.appResumed();
-            await updates.installDownloaded();
-            await updates.installDownloaded();
-            expect(backedUp, <String>[_newer, _newer, _newer]);
-            expect(installer.reopened, hasLength(2));
-          },
-        );
+        test('the backup runs with the download, and afresh on each Install of '
+            'the kept file', () async {
+          final backedUp = <String>[];
+          final files = MemoryDownloadStore();
+          final installer = FixedApkInstaller(const <InstallEvent>[
+            InstallEvent.installing(),
+          ], files: files);
+          final updates = UpdateChecker(
+            engine: FixedReleaseCheck(LatestRelease(_newer)),
+            settings: SettingsNotifier(),
+            clock: () => _now,
+            installer: installer,
+            downloads: files,
+            backUp: (version) async => backedUp.add(version),
+          );
+          addTearDown(updates.dispose);
+          addTearDown(updates.settings.dispose);
+          await updates.checkAndInstall();
+          updates.appResumed();
+          await updates.installDownloaded();
+          await updates.installDownloaded();
+          expect(backedUp, <String>[_newer, _newer, _newer]);
+          expect(installer.reopened, hasLength(2));
+        });
 
         test(
           'a kept file of another size is deleted and downloaded again',
