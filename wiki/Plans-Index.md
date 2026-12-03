@@ -15,6 +15,7 @@ Every live plan in the wiki, one line each. Each plan has its own wiki page. Fin
 - [Decks Repo Split](Plan-Decks-Repo-Split): decks-live moves to a separate public repository, with whole-deck NC support (planned, not scheduled; #1677)
 - [Deck Browser](Plan-Deck-Browser): reviewing decks in the app, sent by mail
 - [Decks Branch](Plan-Decks-Branch): decks in a branch of their own, audit and migration plan
+- [Dictionary](Plan-Dictionary): a per-language dictionary as its own tab and download, built by an orchestration-only, code-based pipeline (proposed, mockup PR #1826)
 - [Fsrs Recent Fit](Plan-Fsrs-Recent-Fit): a recent fit for FSRS, with the window chosen from the learner's own reviews
 - [Explain Mistakes](Plan-Explain-Mistakes): explain the mistake on a wrong grammar answer
 - [Handwriting](Plan-Handwriting): handwriting the script, stroke by stroke

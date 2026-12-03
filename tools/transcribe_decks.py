@@ -49,6 +49,16 @@ value is kept character for character except its nasals, which take the
 recomputed ones (listed as "nasals only"). A stored ṇḍ whose target has ంద
 (ఉందా) becomes the dental nd. The other differences stay untouched.
 
+`--fix --all` is refused (exit 2) for a language in `LEXICAL` (below): its
+spelling does not show what the engine would have to know (stress, vowel
+length or vowel quality), so the stored value is the right one and the
+engine's is a guess. Fix the listed cards by id, or give `--force-lexical`
+when a rewrite of every value is really meant (APP-TOOLS-001). For such a
+language `--check` lists the differences that are only that (the two values
+are equal once stress marks, length marks and vowel quality are folded) apart
+from the others, under "lexical-only differences", so that the real
+differences stand out; the total still counts both.
+
 `--propagate` carries the corrections to the places `--fix` does not read:
 paradigm `readings: { ... }` maps, prose in the English layer (`en/`), and
 files with no `part` key (`te-en-reading-*.yaml`, ...). It builds old -> new
@@ -158,9 +168,41 @@ class Report:
     skipped: list[str] = field(default_factory=list)
     # every reading checked: (file, line, start, stored, computed)
     readings: list[tuple] = field(default_factory=list)
+    lang: str = ""
 
 
 _NASAL_LETTERS = {"NA", "MA", "NNA", "NYA", "NGA"}
+
+# Languages whose spelling does not show what the engine would need: for
+# these `--fix --all` is refused without `--force-lexical`, and `--check`
+# counts the differences that are only that apart (APP-TOOLS-001).
+LEXICAL = {
+    "ru": "stress and vowel reduction",
+    "it": "open and close e and o, and stress",
+    "de": "vowel length and quality",
+    "pl": "stress",
+    "nl": "phrase stress",
+}
+
+_FOLD = str.maketrans({
+    "ˈ": None, "ˌ": None, "ː": None,
+    "ɛ": "e", "ɔ": "o", "ʏ": "y", "ɪ": "i", "ʊ": "u", "ɐ": "a", "ə": "a",
+})
+
+
+def _fold(text: str) -> str:
+    """[text] without stress marks and length marks, with the vowel
+    qualities that spelling does not show folded together, and in lower
+    case (a reading's capital)."""
+    return unicodedata.normalize("NFC", text).lower().translate(_FOLD)
+
+
+def lexical_only(lang: str, d: "Difference") -> bool:
+    """Whether [d] is a difference of a [LEXICAL] language that is only
+    stress, length or vowel quality."""
+    return (lang in LEXICAL and not d.anusvara and not d.unsafe
+            and not d.partial and d.stored != d.computed
+            and _fold(d.stored) == _fold(d.computed))
 
 
 def _nasal_sources(target: str) -> list[bool]:
@@ -474,7 +516,7 @@ def deck_files(directory: Path, report: Report | None = None) -> list[Path]:
 
 
 def run(directory: Path, lang: str, citations: bool = False) -> Report:
-    report = Report()
+    report = Report(lang=lang)
     for p in deck_files(directory, report):
         report.files += 1
         scan(p, lang, report, citations)
@@ -737,14 +779,21 @@ def _print_propagation(mapping, ambiguous, per_file, skipped, verb) -> None:
 
 def _print(report: Report) -> None:
     diffs = [d for d in report.differences]
-    groups = (
+    lexical = [d for d in diffs if lexical_only(report.lang, d)]
+    groups = [
         ("anusvara differences",
          [d for d in diffs if d.anusvara]),
         ("other differences",
-         [d for d in diffs if not d.anusvara and not d.unsafe]),
+         [d for d in diffs if not d.anusvara and not d.unsafe
+          and d not in lexical]),
+    ]
+    if report.lang in LEXICAL:
+        groups.append((
+            f"lexical-only differences ({LEXICAL[report.lang]}: the engine "
+            "cannot know it, the stored value is probably right)", lexical))
+    groups.append(
         ("skipped (not the deck's script / suffix)",
-         [d for d in diffs if not d.anusvara and d.unsafe]),
-    )
+         [d for d in diffs if not d.anusvara and d.unsafe]))
     for title, rows in groups:
         print(f"{title}: {len(rows)}")
         for d in rows:
@@ -769,6 +818,9 @@ def main(argv: list[str]) -> int:
     mode.add_argument("--fix", action="store_true")
     ap.add_argument("--all", action="store_true",
                     help="with --fix, also fix the other differences")
+    ap.add_argument("--force-lexical", action="store_true",
+                    help="with --fix --all, allow it for a language whose "
+                    "spelling does not show stress, length or vowel quality")
     ap.add_argument("--propagate", action="store_true",
                     help="also replace the old readings elsewhere (other "
                     "value kinds, English layers, files without a part)")
@@ -784,6 +836,12 @@ def main(argv: list[str]) -> int:
     args = ap.parse_args(argv[1:])
     if not args.directory.is_dir():
         print(f"not a directory: {args.directory}", file=sys.stderr)
+        return 2
+    if (args.fix and args.all and args.lang in LEXICAL
+            and not args.force_lexical):
+        print(f"the engine cannot know {LEXICAL[args.lang]} for "
+              f"{args.lang}; fix the listed cards by id (see --check), or "
+              "give --force-lexical to rewrite every value", file=sys.stderr)
         return 2
     if args.propagate and args.all:
         print("--propagate is for plain --fix only: with --all the map "
