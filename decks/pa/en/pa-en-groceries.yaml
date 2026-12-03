@@ -1,0 +1,106 @@
+schema: 1
+id: "pa-en-groceries"
+kind: "layer"
+core: "pa-groceries"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Groceries"
+description: "Words for going shopping for food: market, bag, box, bottle, list, goods and the sweet maker. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "pa-4200":
+    native: "market; bazaar"
+    notes:
+      "n1": "ਬਾਜ਼ਾਰ (bāzār) is masculine. The dictionary entry is spelled ਬਾਜਾਰ (bājār); the dot below the ਜ਼ (za) shows the z sound."
+    examples:
+      "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਹਾਂ।": "I go to the market."
+      "ਬਾਜ਼ਾਰ ਪਿੰਡ ਤੋਂ ਦੂਰ ਹੈ।": "The market is far from the village."
+  "pa-4201":
+    native: "bag; sack"
+    notes:
+      "n1": "ਥੈਲਾ (thailā) is a bag for carrying shopping. It is masculine; its plural is ਥੈਲੇ (thaile)."
+    examples:
+      "ਮੇਰਾ ਥੈਲਾ ਵੱਡਾ ਹੈ।": "My bag is big."
+      "ਥੈਲੇ ਵਿੱਚ ਸਬਜ਼ੀ ਹੈ।":
+        native: "There are vegetables in the bag."
+        bases:
+          "ਥੈਲੇ": "bag"
+  "pa-4202":
+    native: "box; tin"
+    notes:
+      "n1": "ਡੱਬਾ (ḍabbā) is a box or a tin with a lid. It is masculine."
+    examples:
+      "ਡੱਬੇ ਵਿੱਚ ਬਿਸਕੁਟ ਹਨ।":
+        native: "There are biscuits in the box."
+        bases:
+          "ਡੱਬੇ": "box"
+      "ਇਹ ਡੱਬਾ ਖ਼ਾਲੀ ਹੈ।": "This box is empty."
+  "pa-4203":
+    native: "bottle"
+    notes:
+      "n1": "ਬੋਤਲ (botal) is a word taken from another language. The dictionary marks it masculine."
+    examples:
+      "ਬੋਤਲ ਵਿੱਚ ਪਾਣੀ ਹੈ।": "There is water in the bottle."
+      "ਇਹ ਬੋਤਲ ਖ਼ਾਲੀ ਹੈ।": "This bottle is empty."
+  "pa-4204":
+    native: "thing; item"
+    notes:
+      "n1": "ਚੀਜ਼ (cīz) is feminine: its plural is ਚੀਜ਼ਾਂ (cīzāṁ). In a shop it is any item you buy."
+    examples:
+      "ਇਹ ਚੀਜ਼ ਸਸਤੀ ਹੈ।": "This thing is cheap."
+      "ਬਾਜ਼ਾਰ ਵਿੱਚ ਬਹੁਤ ਚੀਜ਼ਾਂ ਹਨ।":
+        native: "There are many things in the market."
+        bases:
+          "ਚੀਜ਼ਾਂ": "thing"
+  "pa-4205":
+    native: "list"
+    notes:
+      "n1": "ਸੂਚੀ (sūcī) is a written list, such as a list of things to buy. The dictionary marks it masculine."
+    examples:
+      "ਮੈਂ ਸੂਚੀ ਲਿਖਦਾ ਹਾਂ।": "I write a list."
+      "ਸੂਚੀ ਵਿੱਚ ਆਟਾ ਹੈ।": "There is flour on the list."
+  "pa-4206":
+    native: "goods; wares"
+    notes:
+      "n1": "ਮਾਲ (māl) is the goods a shop sells. It is masculine and is not counted."
+    examples:
+      "ਇਹ ਮਾਲ ਚੰਗਾ ਹੈ।": "These goods are good."
+      "ਦੁਕਾਨ ਵਿੱਚ ਬਹੁਤ ਮਾਲ ਹੈ।": "There are many goods in the shop."
+  "pa-4207":
+    native: "goods; luggage"
+    notes:
+      "n1": "ਸਾਮਾਨ (sāmān) is the things you carry or buy together. It is masculine."
+    examples:
+      "ਮੇਰਾ ਸਾਮਾਨ ਘਰ ਵਿੱਚ ਹੈ।": "My things are at home."
+      "ਇਹ ਸਾਮਾਨ ਭਾਰਾ ਹੈ।": "This load is heavy."
+  "pa-4208":
+    native: "purse; wallet"
+    notes:
+      "n1": "ਬਟੂਆ (baṭūā) is masculine; its plural is ਬਟੂਏ (baṭūe)."
+    examples:
+      "ਮੇਰਾ ਬਟੂਆ ਖ਼ਾਲੀ ਹੈ।": "My purse is empty."
+      "ਇਹ ਬਟੂਆ ਨਵਾਂ ਹੈ।": "This purse is new."
+  "pa-4209":
+    native: "vessel; dish; pot"
+    notes:
+      "n1": "ਭਾਂਡਾ (bhāṁḍā) is any vessel used in the kitchen. Its plural is ਭਾਂਡੇ (bhāṁḍe)."
+    examples:
+      "ਇਹ ਭਾਂਡਾ ਸਾਫ਼ ਹੈ।": "This vessel is clean."
+      "ਮਾਂ ਭਾਂਡੇ ਧੋਂਦੀ ਹੈ।":
+        native: "Mother washes the dishes."
+        bases:
+          "ਭਾਂਡੇ": "vessel"
+  "pa-4210":
+    native: "sweet maker; confectioner"
+    notes:
+      "n1": "ਹਲਵਾਈ (halvāī) is the man who makes and sells sweets. It is masculine."
+    examples:
+      "ਹਲਵਾਈ ਜਲੇਬੀ ਬਣਾਉਂਦਾ ਹੈ।": "The sweet maker makes jalebi."
+      "ਹਲਵਾਈ ਦੀ ਦੁਕਾਨ ਪਿੰਡ ਵਿੱਚ ਹੈ।": "The sweet maker's shop is in the village."
+  "pa-4211":
+    native: "shopping; goods bought"
+    notes:
+      "n1": "ਸੌਦਾ (saudā) is masculine. It is the goods you buy, and the word can also mean a deal."
+    examples:
+      "ਮੈਂ ਬਾਜ਼ਾਰ ਤੋਂ ਸੌਦਾ ਲੈਂਦਾ ਹਾਂ।": "I get my shopping from the market."
+      "ਸੌਦਾ ਥੈਲੇ ਵਿੱਚ ਹੈ।": "The shopping is in the bag."

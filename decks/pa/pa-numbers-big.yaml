@@ -1,0 +1,1424 @@
+# Punjabi wave 4a (numbers-big). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-4000"
+    target: "ਇੱਕੀ"
+    target_scripts: { shahmukhi: "اِکّی" }
+    reading: "ikkī"
+    ipa: "ɪkːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਇੱਕੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh ikkī sāl dā hai."
+        ipa: "oː˥ ɪkːiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਇੱਕੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe ikkī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː ɪkːiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4001"
+    target: "ਬਾਈ"
+    target_scripts: { shahmukhi: "بائی" }
+    reading: "bāī"
+    ipa: "baːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਬਾਈ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc bāī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː baːiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਬਾਈ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ bāī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː baːiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4002"
+    target: "ਤੇਈ"
+    target_scripts: { shahmukhi: "تيئى" }
+    reading: "teī"
+    ipa: "t̪eːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਤੇਈ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe teī muṇḍe han."
+        ipa: "ɪt̪ʰːeː t̪eːiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਤੇਈ ਸਾਲ ਹੈ।"
+        reading: "us dī umar teī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ t̪eːiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4003"
+    target: "ਚੌਵੀ"
+    target_scripts: { shahmukhi: "چوھی" }
+    reading: "cauvī"
+    ipa: "tʃɔːʋiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਚੌਵੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe cauvī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː tʃɔːʋiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਚੌਵੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh cauvī sāl dā hai."
+        ipa: "oː˥ tʃɔːʋiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4004"
+    target: "ਪੱਚੀ"
+    target_scripts: { shahmukhi: "پچیہہ" }
+    alt_target: ["ਪੰਝੀ"]
+    reading: "paccī"
+    ipa: "pətʃːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਪੱਚੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ paccī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː pətʃːiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਪੱਚੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc paccī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː pətʃːiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4005"
+    target: "ਛੱਬੀ"
+    target_scripts: { shahmukhi: "چھبّی" }
+    reading: "chabbī"
+    ipa: "tʃʰəbːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਛੱਬੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar chabbī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ tʃʰəbːiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਛੱਬੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe chabbī muṇḍe han."
+        ipa: "ɪt̪ʰːeː tʃʰəbːiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4006"
+    target: "ਸਤਾਈ"
+    target_scripts: { shahmukhi: "ستائی" }
+    reading: "satāī"
+    ipa: "sət̪aːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਸਤਾਈ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh satāī sāl dā hai."
+        ipa: "oː˥ sət̪aːiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਸਤਾਈ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe satāī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː sət̪aːiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4007"
+    target: "ਅਠਾਈ"
+    target_scripts: { shahmukhi: "اٹھائی" }
+    reading: "aṭhāī"
+    ipa: "əʈʰaːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਅਠਾਈ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc aṭhāī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː əʈʰaːiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਅਠਾਈ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ aṭhāī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː əʈʰaːiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4008"
+    target: "ਉਣੱਤੀ"
+    target_scripts: { shahmukhi: "اُݨتّی" }
+    reading: "uṇattī"
+    ipa: "ʊɳət̪ːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਉਣੱਤੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe uṇattī muṇḍe han."
+        ipa: "ɪt̪ʰːeː ʊɳət̪ːiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਉਣੱਤੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar uṇattī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ ʊɳət̪ːiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4009"
+    target: "ਤੀਹ"
+    target_scripts: { shahmukhi: "تیہہ" }
+    reading: "tīh"
+    ipa: "t̪iː˥"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਤੀਹ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe tīh kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː t̪iː˥ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਤੀਹ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh tīh sāl dā hai."
+        ipa: "oː˥ t̪iː˥ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4010"
+    target: "ਇਕੱਤੀ"
+    target_scripts: { shahmukhi: "اکتی" }
+    reading: "ikattī"
+    ipa: "ɪkət̪ːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਇਕੱਤੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ ikattī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː ɪkət̪ːiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਇਕੱਤੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc ikattī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː ɪkət̪ːiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4011"
+    target: "ਬੱਤੀ"
+    target_scripts: { shahmukhi: "بَتّی" }
+    reading: "battī"
+    ipa: "bət̪ːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਬੱਤੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar battī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ bət̪ːiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਬੱਤੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe battī muṇḍe han."
+        ipa: "ɪt̪ʰːeː bət̪ːiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4012"
+    target: "ਤੇਤੀ"
+    target_scripts: { shahmukhi: "تیتی" }
+    reading: "tetī"
+    ipa: "t̪eːt̪iː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਤੇਤੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh tetī sāl dā hai."
+        ipa: "oː˥ t̪eːt̪iː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਤੇਤੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe tetī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː t̪eːt̪iː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4013"
+    target: "ਚੌਤੀ"
+    target_scripts: { shahmukhi: "چوتی" }
+    reading: "cautī"
+    ipa: "tʃɔːt̪iː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਚੌਤੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc cautī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː tʃɔːt̪iː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਚੌਤੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ cautī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː tʃɔːt̪iː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4014"
+    target: "ਪੈਂਤੀ"
+    target_scripts: { shahmukhi: "پَینتی" }
+    reading: "paiṁtī"
+    ipa: "pɛːnt̪iː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਪੈਂਤੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe paiṁtī muṇḍe han."
+        ipa: "ɪt̪ʰːeː pɛːnt̪iː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਪੈਂਤੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar paiṁtī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ pɛːnt̪iː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4015"
+    target: "ਛੱਤੀ"
+    target_scripts: { shahmukhi: "چھتّی" }
+    reading: "chattī"
+    ipa: "tʃʰət̪ːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਛੱਤੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe chattī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː tʃʰət̪ːiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਛੱਤੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh chattī sāl dā hai."
+        ipa: "oː˥ tʃʰət̪ːiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4016"
+    target: "ਸੈਂਤੀ"
+    target_scripts: { shahmukhi: "سَینتی" }
+    reading: "saiṁtī"
+    ipa: "sɛːnt̪iː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਸੈਂਤੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ saiṁtī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː sɛːnt̪iː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਸੈਂਤੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc saiṁtī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː sɛːnt̪iː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4017"
+    target: "ਅਠੱਤੀ"
+    target_scripts: { shahmukhi: "اٹھتّی" }
+    reading: "aṭhattī"
+    ipa: "əʈʰət̪ːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਅਠੱਤੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar aṭhattī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ əʈʰət̪ːiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਅਠੱਤੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe aṭhattī muṇḍe han."
+        ipa: "ɪt̪ʰːeː əʈʰət̪ːiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4018"
+    target: "ਉਣਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "اُݨتاࣇی" }
+    reading: "uṇtāḷī"
+    ipa: "ʊɳt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਉਣਤਾਲ਼ੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh uṇtāḷī sāl dā hai."
+        ipa: "oː˥ ʊɳt̪aːɭiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਉਣਤਾਲ਼ੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe uṇtāḷī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː ʊɳt̪aːɭiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4019"
+    target: "ਚਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "چاࣇی" }
+    alt_target: ["ਚਾਲ੍ਹੀ"]
+    reading: "cāḷī"
+    ipa: "tʃaːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਚਾਲ਼ੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc cāḷī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː tʃaːɭiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਚਾਲ਼ੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ cāḷī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː tʃaːɭiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4020"
+    target: "ਇਕਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "اِکتاࣇی" }
+    reading: "iktāḷī"
+    ipa: "ɪkt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਇਕਤਾਲ਼ੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe iktāḷī muṇḍe han."
+        ipa: "ɪt̪ʰːeː ɪkt̪aːɭiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਇਕਤਾਲ਼ੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar iktāḷī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ ɪkt̪aːɭiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4021"
+    target: "ਬਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "بتاࣇی" }
+    reading: "batāḷī"
+    ipa: "bət̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਬਤਾਲ਼ੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe batāḷī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː bət̪aːɭiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਬਤਾਲ਼ੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh batāḷī sāl dā hai."
+        ipa: "oː˥ bət̪aːɭiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4022"
+    target: "ਤਰਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "ترتاࣇی" }
+    reading: "tartāḷī"
+    ipa: "t̪əɾt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਤਰਤਾਲ਼ੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ tartāḷī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː t̪əɾt̪aːɭiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਤਰਤਾਲ਼ੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc tartāḷī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː t̪əɾt̪aːɭiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4023"
+    target: "ਚੁਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "چُتاࣇی" }
+    reading: "cutāḷī"
+    ipa: "tʃʊt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਚੁਤਾਲ਼ੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar cutāḷī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ tʃʊt̪aːɭiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਚੁਤਾਲ਼ੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe cutāḷī muṇḍe han."
+        ipa: "ɪt̪ʰːeː tʃʊt̪aːɭiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4024"
+    target: "ਪੰਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "پنتاࣇی" }
+    alt_target: ["ਪੰਜਤਾਲੀ"]
+    reading: "pantāḷī"
+    ipa: "pənt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਪੰਤਾਲ਼ੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh pantāḷī sāl dā hai."
+        ipa: "oː˥ pənt̪aːɭiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਪੰਤਾਲ਼ੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe pantāḷī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː pənt̪aːɭiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4025"
+    target: "ਛਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "چھتاࣇی" }
+    reading: "chatāḷī"
+    ipa: "tʃʰət̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਛਤਾਲ਼ੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc chatāḷī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː tʃʰət̪aːɭiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਛਤਾਲ਼ੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ chatāḷī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː tʃʰət̪aːɭiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4026"
+    target: "ਸੰਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "سنتاࣇی" }
+    reading: "santāḷī"
+    ipa: "sənt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਸੰਤਾਲ਼ੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe santāḷī muṇḍe han."
+        ipa: "ɪt̪ʰːeː sənt̪aːɭiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਸੰਤਾਲ਼ੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar santāḷī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ sənt̪aːɭiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4027"
+    target: "ਅਠਤਾਲ਼ੀ"
+    target_scripts: { shahmukhi: "اٹھتاࣇی" }
+    reading: "aṭhtāḷī"
+    ipa: "əʈʰt̪aːɭiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਅਠਤਾਲ਼ੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe aṭhtāḷī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː əʈʰt̪aːɭiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਅਠਤਾਲ਼ੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh aṭhtāḷī sāl dā hai."
+        ipa: "oː˥ əʈʰt̪aːɭiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4028"
+    target: "ਉਣੰਜਾ"
+    target_scripts: { shahmukhi: "اُݨنجا" }
+    reading: "uṇañjā"
+    ipa: "ʊɳəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਉਣੰਜਾ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ uṇañjā dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː ʊɳəɲdʒaː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਉਣੰਜਾ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc uṇañjā ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː ʊɳəɲdʒaː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4029"
+    target: "ਪੰਜਾਹ"
+    target_scripts: { shahmukhi: "پنجاہ" }
+    reading: "pañjāh"
+    ipa: "pəɲdʒaː˥"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਪੰਜਾਹ ਸਾਲ ਹੈ।"
+        reading: "us dī umar pañjāh sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ pəɲdʒaː˥ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਪੰਜਾਹ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe pañjāh muṇḍe han."
+        ipa: "ɪt̪ʰːeː pəɲdʒaː˥ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4030"
+    target: "ਇਕਵੰਜਾ"
+    target_scripts: { shahmukhi: "اِکوَنجا" }
+    reading: "ikvañjā"
+    ipa: "ɪkʋəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਇਕਵੰਜਾ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh ikvañjā sāl dā hai."
+        ipa: "oː˥ ɪkʋəɲdʒaː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਇਕਵੰਜਾ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe ikvañjā kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː ɪkʋəɲdʒaː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4031"
+    target: "ਬਵੰਜਾ"
+    target_scripts: { shahmukhi: "بَوَنجا" }
+    reading: "bavañjā"
+    ipa: "bəʋəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਬਵੰਜਾ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc bavañjā ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː bəʋəɲdʒaː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਬਵੰਜਾ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ bavañjā dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː bəʋəɲdʒaː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4032"
+    target: "ਤਰਵੰਜਾ"
+    target_scripts: { shahmukhi: "تَروَنجا" }
+    reading: "tarvañjā"
+    ipa: "t̪əɾʋəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਤਰਵੰਜਾ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe tarvañjā muṇḍe han."
+        ipa: "ɪt̪ʰːeː t̪əɾʋəɲdʒaː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਤਰਵੰਜਾ ਸਾਲ ਹੈ।"
+        reading: "us dī umar tarvañjā sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ t̪əɾʋəɲdʒaː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4033"
+    target: "ਚੁਰੰਜਾ"
+    target_scripts: { shahmukhi: "چُرَنجا" }
+    reading: "curañjā"
+    ipa: "tʃʊɾəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਚੁਰੰਜਾ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe curañjā kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː tʃʊɾəɲdʒaː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਚੁਰੰਜਾ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh curañjā sāl dā hai."
+        ipa: "oː˥ tʃʊɾəɲdʒaː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4034"
+    target: "ਪਚਵੰਜਾ"
+    target_scripts: { shahmukhi: "پَچوَنجا" }
+    reading: "pacvañjā"
+    ipa: "pətʃʋəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਪਚਵੰਜਾ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ pacvañjā dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː pətʃʋəɲdʒaː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਪਚਵੰਜਾ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc pacvañjā ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː pətʃʋəɲdʒaː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4035"
+    target: "ਛਪੰਜਾ"
+    target_scripts: { shahmukhi: "چھپنجا" }
+    reading: "chapañjā"
+    ipa: "tʃʰəpəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਛਪੰਜਾ ਸਾਲ ਹੈ।"
+        reading: "us dī umar chapañjā sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ tʃʰəpəɲdʒaː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਛਪੰਜਾ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe chapañjā muṇḍe han."
+        ipa: "ɪt̪ʰːeː tʃʰəpəɲdʒaː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4036"
+    target: "ਸਤਵੰਜਾ"
+    target_scripts: { shahmukhi: "سَتوَنجا" }
+    reading: "satvañjā"
+    ipa: "sət̪ʋəɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਸਤਵੰਜਾ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh satvañjā sāl dā hai."
+        ipa: "oː˥ sət̪ʋəɲdʒaː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਸਤਵੰਜਾ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe satvañjā kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː sət̪ʋəɲdʒaː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4037"
+    target: "ਅਠਵੰਝਾ"
+    target_scripts: { shahmukhi: "اٹھوَنجھا" }
+    reading: "aṭhvañjhā"
+    ipa: "əʈʰʋə˥ɲdʒaː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਅਠਵੰਝਾ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc aṭhvañjhā ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː əʈʰʋə˥ɲdʒaː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਅਠਵੰਝਾ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ aṭhvañjhā dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː əʈʰʋə˥ɲdʒaː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4038"
+    target: "ਉਣਾਹਠ"
+    target_scripts: { shahmukhi: "اُݨاہٹھ" }
+    reading: "uṇāhṭh"
+    ipa: "ʊɳaː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਉਣਾਹਠ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe uṇāhṭh muṇḍe han."
+        ipa: "ɪt̪ʰːeː ʊɳaː˥ʈʰ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਉਣਾਹਠ ਸਾਲ ਹੈ।"
+        reading: "us dī umar uṇāhṭh sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ ʊɳaː˥ʈʰ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4039"
+    target: "ਸੱਠ"
+    target_scripts: { shahmukhi: "سَٹّھ" }
+    reading: "saṭṭh"
+    ipa: "səʈʰː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਸੱਠ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe saṭṭh kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː səʈʰː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਸੱਠ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh saṭṭh sāl dā hai."
+        ipa: "oː˥ səʈʰː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4040"
+    target: "ਇਕਾਹਠ"
+    target_scripts: { shahmukhi: "اِکاہٹھ" }
+    reading: "ikāhṭh"
+    ipa: "ɪkaː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਇਕਾਹਠ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ ikāhṭh dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː ɪkaː˥ʈʰ d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਇਕਾਹਠ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc ikāhṭh ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː ɪkaː˥ʈʰ kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4041"
+    target: "ਬਾਹਠ"
+    target_scripts: { shahmukhi: "باہٹھ" }
+    reading: "bāhṭh"
+    ipa: "baː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਬਾਹਠ ਸਾਲ ਹੈ।"
+        reading: "us dī umar bāhṭh sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ baː˥ʈʰ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਬਾਹਠ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe bāhṭh muṇḍe han."
+        ipa: "ɪt̪ʰːeː baː˥ʈʰ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4042"
+    target: "ਤ੍ਰੇਹਠ"
+    target_scripts: { shahmukhi: "تریہٹھ" }
+    reading: "trehṭh"
+    ipa: "t̪ɾeː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਤ੍ਰੇਹਠ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh trehṭh sāl dā hai."
+        ipa: "oː˥ t̪ɾeː˥ʈʰ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਤ੍ਰੇਹਠ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe trehṭh kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː t̪ɾeː˥ʈʰ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4043"
+    target: "ਚੌਹਠ"
+    target_scripts: { shahmukhi: "چَوہٹھ" }
+    reading: "cauhṭh"
+    ipa: "tʃɔː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਚੌਹਠ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc cauhṭh ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː tʃɔː˥ʈʰ kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਚੌਹਠ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ cauhṭh dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː tʃɔː˥ʈʰ d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4044"
+    target: "ਪੈਂਹਠ"
+    target_scripts: { shahmukhi: "پَینہٹھ" }
+    reading: "paiṁhaṭh"
+    ipa: "pɛ̃ːɦəʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਪੈਂਹਠ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe paiṁhaṭh muṇḍe han."
+        ipa: "ɪt̪ʰːeː pɛ̃ːɦəʈʰ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਪੈਂਹਠ ਸਾਲ ਹੈ।"
+        reading: "us dī umar paiṁhaṭh sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ pɛ̃ːɦəʈʰ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4045"
+    target: "ਛਿਆਹਠ"
+    target_scripts: { shahmukhi: "چھِیاہٹھ" }
+    reading: "chiāhṭh"
+    ipa: "tʃʰɪaː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਛਿਆਹਠ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe chiāhṭh kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː tʃʰɪaː˥ʈʰ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਛਿਆਹਠ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh chiāhṭh sāl dā hai."
+        ipa: "oː˥ tʃʰɪaː˥ʈʰ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4046"
+    target: "ਸਤਾਹਠ"
+    target_scripts: { shahmukhi: "سَتاہٹھ" }
+    reading: "satāhṭh"
+    ipa: "sət̪aː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਸਤਾਹਠ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ satāhṭh dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː sət̪aː˥ʈʰ d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਸਤਾਹਠ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc satāhṭh ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː sət̪aː˥ʈʰ kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4047"
+    target: "ਅਠਾਹਠ"
+    target_scripts: { shahmukhi: "اَٹھاہٹھ" }
+    reading: "aṭhāhṭh"
+    ipa: "əʈʰaː˥ʈʰ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਅਠਾਹਠ ਸਾਲ ਹੈ।"
+        reading: "us dī umar aṭhāhṭh sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ əʈʰaː˥ʈʰ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਅਠਾਹਠ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe aṭhāhṭh muṇḍe han."
+        ipa: "ɪt̪ʰːeː əʈʰaː˥ʈʰ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4048"
+    target: "ਉਣ੍ਹੱਤਰ"
+    target_scripts: { shahmukhi: "اُݨھتّر" }
+    reading: "uṇhattar"
+    ipa: "ʊ˥ɳət̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਉਣ੍ਹੱਤਰ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh uṇhattar sāl dā hai."
+        ipa: "oː˥ ʊ˥ɳət̪ːəɾ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਉਣ੍ਹੱਤਰ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe uṇhattar kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː ʊ˥ɳət̪ːəɾ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4049"
+    target: "ਸੱਤਰ"
+    target_scripts: { shahmukhi: "ستر" }
+    reading: "sattar"
+    ipa: "sət̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਸੱਤਰ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc sattar ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː sət̪ːəɾ kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਸੱਤਰ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ sattar dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː sət̪ːəɾ d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4050"
+    target: "ਇਕ੍ਹੱਤਰ"
+    target_scripts: { shahmukhi: "اِکْہَتّر" }
+    reading: "ikhattar"
+    ipa: "ɪ˥kət̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਇਕ੍ਹੱਤਰ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe ikhattar muṇḍe han."
+        ipa: "ɪt̪ʰːeː ɪ˥kət̪ːəɾ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਇਕ੍ਹੱਤਰ ਸਾਲ ਹੈ।"
+        reading: "us dī umar ikhattar sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ ɪ˥kət̪ːəɾ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4051"
+    target: "ਬਹੱਤਰ"
+    target_scripts: { shahmukhi: "بَہَتّر" }
+    reading: "bahttar"
+    ipa: "baː˥t̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਬਹੱਤਰ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe bahttar kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː baː˥t̪ːəɾ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਬਹੱਤਰ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh bahttar sāl dā hai."
+        ipa: "oː˥ baː˥t̪ːəɾ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4052"
+    target: "ਤਿਹੱਤਰ"
+    target_scripts: { shahmukhi: "تِہَتّر" }
+    reading: "tihttar"
+    ipa: "t̪eː˥t̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਤਿਹੱਤਰ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ tihttar dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː t̪eː˥t̪ːəɾ d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਤਿਹੱਤਰ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc tihttar ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː t̪eː˥t̪ːəɾ kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4053"
+    target: "ਚੁਹੱਤਰ"
+    target_scripts: { shahmukhi: "چُہَتّر" }
+    reading: "cuhttar"
+    ipa: "tʃoː˥t̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਚੁਹੱਤਰ ਸਾਲ ਹੈ।"
+        reading: "us dī umar cuhttar sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ tʃoː˥t̪ːəɾ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਚੁਹੱਤਰ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe cuhttar muṇḍe han."
+        ipa: "ɪt̪ʰːeː tʃoː˥t̪ːəɾ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4054"
+    target: "ਪੰਝੱਤਰ"
+    target_scripts: { shahmukhi: "پَنجھَتّر" }
+    reading: "pañjhattar"
+    ipa: "pə˥ɲdʒət̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਪੰਝੱਤਰ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh pañjhattar sāl dā hai."
+        ipa: "oː˥ pə˥ɲdʒət̪ːəɾ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਪੰਝੱਤਰ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe pañjhattar kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː pə˥ɲdʒət̪ːəɾ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4055"
+    target: "ਛਿਹੱਤਰ"
+    target_scripts: { shahmukhi: "چھِہَتّر" }
+    reading: "chihttar"
+    ipa: "tʃʰeː˥t̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਛਿਹੱਤਰ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc chihttar ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː tʃʰeː˥t̪ːəɾ kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਛਿਹੱਤਰ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ chihttar dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː tʃʰeː˥t̪ːəɾ d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4056"
+    target: "ਸਤੱਤਰ"
+    target_scripts: { shahmukhi: "سَتَتّر" }
+    reading: "satattar"
+    ipa: "sət̪ət̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਸਤੱਤਰ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe satattar muṇḍe han."
+        ipa: "ɪt̪ʰːeː sət̪ət̪ːəɾ mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਸਤੱਤਰ ਸਾਲ ਹੈ।"
+        reading: "us dī umar satattar sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ sət̪ət̪ːəɾ saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4057"
+    target: "ਅਠੱਤਰ"
+    target_scripts: { shahmukhi: "اَٹھَتّر" }
+    reading: "aṭhattar"
+    ipa: "əʈʰət̪ːəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਅਠੱਤਰ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe aṭhattar kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː əʈʰət̪ːəɾ kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਅਠੱਤਰ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh aṭhattar sāl dā hai."
+        ipa: "oː˥ əʈʰət̪ːəɾ saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4058"
+    target: "ਉਣਾਸੀ"
+    target_scripts: { shahmukhi: "اُݨاسی" }
+    reading: "uṇāsī"
+    ipa: "ʊɳaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਉਣਾਸੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ uṇāsī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː ʊɳaːsiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਉਣਾਸੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc uṇāsī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː ʊɳaːsiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4059"
+    target: "ਅੱਸੀ"
+    target_scripts: { shahmukhi: "اسّی" }
+    reading: "assī"
+    ipa: "əsːiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਅੱਸੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar assī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ əsːiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਅੱਸੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe assī muṇḍe han."
+        ipa: "ɪt̪ʰːeː əsːiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4060"
+    target: "ਇਕਾਸੀ"
+    target_scripts: { shahmukhi: "اِکاسی" }
+    reading: "ikāsī"
+    ipa: "ɪkaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਇਕਾਸੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh ikāsī sāl dā hai."
+        ipa: "oː˥ ɪkaːsiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਇਕਾਸੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe ikāsī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː ɪkaːsiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4061"
+    target: "ਬਿਆਸੀ"
+    target_scripts: { shahmukhi: "بِیاسی" }
+    reading: "biāsī"
+    ipa: "bɪaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਬਿਆਸੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc biāsī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː bɪaːsiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਬਿਆਸੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ biāsī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː bɪaːsiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4062"
+    target: "ਤਿਰਾਸੀ"
+    target_scripts: { shahmukhi: "تِراسی" }
+    reading: "tirāsī"
+    ipa: "t̪ɪɾaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਤਿਰਾਸੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe tirāsī muṇḍe han."
+        ipa: "ɪt̪ʰːeː t̪ɪɾaːsiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਤਿਰਾਸੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar tirāsī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ t̪ɪɾaːsiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4063"
+    target: "ਚੁਰਾਸੀ"
+    target_scripts: { shahmukhi: "چُراسی" }
+    reading: "curāsī"
+    ipa: "tʃʊɾaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਚੁਰਾਸੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe curāsī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː tʃʊɾaːsiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਚੁਰਾਸੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh curāsī sāl dā hai."
+        ipa: "oː˥ tʃʊɾaːsiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4064"
+    target: "ਪੰਜਾਸੀ"
+    target_scripts: { shahmukhi: "پَنجاسی" }
+    reading: "pañjāsī"
+    ipa: "pəɲdʒaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਪੰਜਾਸੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ pañjāsī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː pəɲdʒaːsiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਪੰਜਾਸੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc pañjāsī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː pəɲdʒaːsiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4065"
+    target: "ਛਿਆਸੀ"
+    target_scripts: { shahmukhi: "چھِیاسی" }
+    reading: "chiāsī"
+    ipa: "tʃʰɪaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਛਿਆਸੀ ਸਾਲ ਹੈ।"
+        reading: "us dī umar chiāsī sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ tʃʰɪaːsiː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਛਿਆਸੀ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe chiāsī muṇḍe han."
+        ipa: "ɪt̪ʰːeː tʃʰɪaːsiː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4066"
+    target: "ਸਤਾਸੀ"
+    target_scripts: { shahmukhi: "سَتاسی" }
+    reading: "satāsī"
+    ipa: "sət̪aːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਸਤਾਸੀ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh satāsī sāl dā hai."
+        ipa: "oː˥ sət̪aːsiː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਸਤਾਸੀ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe satāsī kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː sət̪aːsiː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4067"
+    target: "ਅਠਾਸੀ"
+    target_scripts: { shahmukhi: "اَٹھاسی" }
+    reading: "aṭhāsī"
+    ipa: "əʈʰaːsiː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਅਠਾਸੀ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc aṭhāsī ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː əʈʰaːsiː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਅਠਾਸੀ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ aṭhāsī dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː əʈʰaːsiː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4068"
+    target: "ਉਣਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "اُݨانویں" }
+    reading: "uṇānveṁ"
+    ipa: "ʊɳaːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਉਣਾਨਵੇਂ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe uṇānveṁ muṇḍe han."
+        ipa: "ɪt̪ʰːeː ʊɳaːnʋẽː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਉਣਾਨਵੇਂ ਸਾਲ ਹੈ।"
+        reading: "us dī umar uṇānveṁ sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ ʊɳaːnʋẽː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4069"
+    target: "ਨੱਬੇ"
+    target_scripts: { shahmukhi: "نَبّے" }
+    reading: "nabbe"
+    ipa: "nəbːeː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਨੱਬੇ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe nabbe kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː nəbːeː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਨੱਬੇ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh nabbe sāl dā hai."
+        ipa: "oː˥ nəbːeː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4070"
+    target: "ਇਕਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "اِکانویں" }
+    reading: "ikānveṁ"
+    ipa: "ɪkaːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਇਕਾਨਵੇਂ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ ikānveṁ dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː ɪkaːnʋẽː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਇਕਾਨਵੇਂ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc ikānveṁ ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː ɪkaːnʋẽː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4071"
+    target: "ਬਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "بانْویں" }
+    reading: "bānveṁ"
+    ipa: "baːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਬਾਨਵੇਂ ਸਾਲ ਹੈ।"
+        reading: "us dī umar bānveṁ sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ baːnʋẽː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਬਾਨਵੇਂ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe bānveṁ muṇḍe han."
+        ipa: "ɪt̪ʰːeː baːnʋẽː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4072"
+    target: "ਤਿਰਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "تِرانْویں" }
+    reading: "tirānveṁ"
+    ipa: "t̪ɪɾaːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਤਿਰਾਨਵੇਂ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh tirānveṁ sāl dā hai."
+        ipa: "oː˥ t̪ɪɾaːnʋẽː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਤਿਰਾਨਵੇਂ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe tirānveṁ kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː t̪ɪɾaːnʋẽː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4073"
+    target: "ਚੁਰ੍ਹਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "چُرھانْویں" }
+    reading: "curhānveṁ"
+    ipa: "tʃʊ˥ɾaːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਚੁਰ੍ਹਾਨਵੇਂ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc curhānveṁ ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː tʃʊ˥ɾaːnʋẽː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਚੁਰ੍ਹਾਨਵੇਂ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ curhānveṁ dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː tʃʊ˥ɾaːnʋẽː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4074"
+    target: "ਪਚਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "پَچانْویں" }
+    reading: "pacānveṁ"
+    ipa: "pətʃaːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਪਚਾਨਵੇਂ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe pacānveṁ muṇḍe han."
+        ipa: "ɪt̪ʰːeː pətʃaːnʋẽː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਸ ਦੀ ਉਮਰ ਪਚਾਨਵੇਂ ਸਾਲ ਹੈ।"
+        reading: "us dī umar pacānveṁ sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ pətʃaːnʋẽː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4075"
+    target: "ਸਤਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "سَتانْویں" }
+    reading: "satānveṁ"
+    ipa: "sət̪aːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇੱਥੇ ਸਤਾਨਵੇਂ ਕੁੜੀਆਂ ਹਨ।"
+        reading: "itthe satānveṁ kuṛīāṁ han."
+        ipa: "ɪt̪ʰːeː sət̪aːnʋẽː kʊɽiːãː ɦən"
+        bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਉਹ ਸਤਾਨਵੇਂ ਸਾਲ ਦਾ ਹੈ।"
+        reading: "uh satānveṁ sāl dā hai."
+        ipa: "oː˥ sət̪aːnʋẽː saːl d̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4076"
+    target: "ਅਠਾਨਵੇਂ"
+    target_scripts: { shahmukhi: "اَٹھانْویں" }
+    reading: "aṭhānveṁ"
+    ipa: "əʈʰaːnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਅਠਾਨਵੇਂ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ aṭhānveṁ dināṁ vicc āuṁdā hāṁ."
+        ipa: "mɛ̃ː əʈʰaːnʋẽː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਅਠਾਨਵੇਂ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc aṭhānveṁ ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː əʈʰaːnʋẽː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4077"
+    target: "ਨੜ੍ਹਿਨਵੇਂ"
+    target_scripts: { shahmukhi: "نَڑھِنْویں" }
+    reading: "naṛhinveṁ"
+    ipa: "nə˥ɽɪnʋẽː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਸ ਦੀ ਉਮਰ ਨੜ੍ਹਿਨਵੇਂ ਸਾਲ ਹੈ।"
+        reading: "us dī umar naṛhinveṁ sāl hai."
+        ipa: "ʊs d̪iː ʊməɾ nə˥ɽɪnʋẽː saːl ɦɛː"
+        bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਨੜ੍ਹਿਨਵੇਂ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe naṛhinveṁ muṇḍe han."
+        ipa: "ɪt̪ʰːeː nə˥ɽɪnʋẽː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4078"
+    target: "ਸੌ"
+    target_scripts: { shahmukhi: "سَو" }
+    reading: "sau"
+    ipa: "sɔː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਵਿੱਚ ਸੌ ਘਰ ਹਨ।"
+        reading: "piṇḍ vicc sau ghar han."
+        ipa: "pɪɳɖ ʋɪtʃː sɔː kə˥˩ɾ ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਇੱਥੇ ਸੌ ਮੁੰਡੇ ਹਨ।"
+        reading: "itthe sau muṇḍe han."
+        ipa: "ɪt̪ʰːeː sɔː mʊɳɖeː ɦən"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4079"
+    target: "ਪਹਿਲਾ"
+    target_scripts: { shahmukhi: "پہلا" }
+    reading: "pahilā"
+    ipa: "pɛː˥laː"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }, { id: "look", kind: "lookalike", ref: "pa-1063" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਪਹਿਲਾ ਦਿਨ ਹੈ।"
+        reading: "ih merā pahilā din hai."
+        ipa: "eː˥ meːɾaː pɛː˥laː d̪ɪn ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਪਹਿਲੀ ਕੁੜੀ ਹੈ।"
+        reading: "uh pahilī kuṛī hai."
+        ipa: "oː˥ pɛː˥liː kʊɽiː ɦɛː"
+        bases: [{ word: "ਪਹਿਲੀ", base: "ਪਹਿਲਾ", reading: "pahilā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4080"
+    target: "ਤੀਜਾ"
+    target_scripts: { shahmukhi: "تِیجا" }
+    reading: "tījā"
+    ipa: "t̪iːdʒaː"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਤੀਜਾ ਭਰਾ ਛੋਟਾ ਹੈ।"
+        reading: "merā tījā bharā choṭā hai."
+        ipa: "meːɾaː t̪iːdʒaː pə˥˩ɾaː tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਤੀਜੀ ਗੱਲ ਹੈ।"
+        reading: "ih tījī gall hai."
+        ipa: "eː˥ t̪iːdʒiː ɡəlː ɦɛː"
+        bases: [{ word: "ਤੀਜੀ", base: "ਤੀਜਾ", reading: "tījā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4081"
+    target: "ਚੌਥਾ"
+    target_scripts: { shahmukhi: "چوتھا" }
+    reading: "cauthā"
+    ipa: "tʃɔːt̪ʰaː"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਚੌਥਾ ਮੁੰਡਾ ਹੈ।"
+        reading: "uh cauthā muṇḍā hai."
+        ipa: "oː˥ tʃɔːt̪ʰaː mʊɳɖaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਚੌਥਾ ਦਿਨ ਹੈ।"
+        reading: "ih cauthā din hai."
+        ipa: "eː˥ tʃɔːt̪ʰaː d̪ɪn ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4082"
+    target: "ਪੰਜਵਾਂ"
+    target_scripts: { shahmukhi: "پنجواں" }
+    reading: "pañjvāṁ"
+    ipa: "pəɲdʒʋãː"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪੰਜਵਾਂ ਦਿਨ ਹੈ।"
+        reading: "ih pañjvāṁ din hai."
+        ipa: "eː˥ pəɲdʒʋãː d̪ɪn ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਪੰਜਵੀਂ ਕੁੜੀ ਹੈ।"
+        reading: "uh pañjvīṁ kuṛī hai."
+        ipa: "oː˥ pəɲdʒʋĩː kʊɽiː ɦɛː"
+        bases: [{ word: "ਪੰਜਵੀਂ", base: "ਪੰਜਵਾਂ", reading: "pañjvāṁ" }, { word: "ਹੈ", ref: "pa-1016" }]

@@ -1,0 +1,28 @@
+schema: 1
+id: "pa-en-grammar-continuous"
+kind: "layer"
+core: "pa-grammar-continuous"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs: happening now, for every person"
+description: "Every verb the course teaches, as an action that is happening right now, for each person and for a man or a woman. The stem of the verb comes first, then ਰਿਹਾ (rihā), ਰਹੀ (rahī), ਰਹੇ (rahe) or ਰਹੀਆਂ (rahīāṁ) agreeing with the one who acts, then a form of to be. The verb to sleep is left out. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "person"
+  slots:
+    "main-m": "I, a man, doing it now"
+    "main-f": "I, a woman, doing it now"
+    "tu-m": "you (to a man, intimate), doing it now"
+    "tu-f": "you (to a woman, intimate), doing it now"
+    "oh-m": "he, doing it now"
+    "oh-f": "she, doing it now"
+    "asi-m": "we (men or a mixed group), doing it now"
+    "asi-f": "we (women), doing it now"
+    "tusi-m": "you (polite or many; men or a mixed group), doing it now"
+    "tusi-f": "you (polite or many; women), doing it now"
+    "ohpl-m": "they (men or a mixed group), doing it now"
+    "ohpl-f": "they (women), doing it now"
+rules:
+  "pa-rule-continuous":
+    name: "stem + ਰਿਹਾ (rihā), ਰਹੀ (rahī), ਰਹੇ (rahe), ਰਹੀਆਂ (rahīāṁ) + to be: happening now"
+    explanation: "To say what is happening now, take the stem of the verb, which is the infinitive without its ending: {1}, to do, has the stem ਕਰ (kar), and {4}, to go, has the stem ਜਾ (jā). Then add a form of {16}, to stay, that agrees with the one who acts: {7} for a man who is one person, {8} for a woman who is one person, {9} for more than one man or a mixed group, and {10} for more than one woman. Last comes a form of to be: {11} for I and we, {12} for you (intimate), {13} for he and she, {14} for you (polite) and {15} for they. So a man says {2} and a woman says {3}, for I am doing, and they are doing is {6}. The same endings are used for every verb."
