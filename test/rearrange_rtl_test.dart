@@ -20,7 +20,8 @@ import 'support/harness.dart';
 
 const String _sentence = 'خانه من بزرگ است.';
 
-const String _core = '''
+const String _core =
+    '''
 schema: 1
 id: "fa-rtl"
 part: "core"
