@@ -146,7 +146,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Ukrainian on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Ukrainian on the theme tens and big numbers" } }
-  - planned: { id: "uk-food", theme: "food", words: 69 }
+  - decks: ["uk-food", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Ukrainian on the theme food" } }
     reading_passages:

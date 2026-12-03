@@ -72,3 +72,6 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-0642 | be-verb | word | нема (there is no) is the headword and немає its alternative form; the table and sentences write немає because the dump lists it as a verb form: confirm which is more usual in speech and writing | UK-100b | 2026-12-03 |
 | uk-grammar-be-verb-possession | be-verb | note | Only у мене is taught (в мене is also heard); no source was read for the в/у choice before мене (the dump says у before a consonant, в before a vowel); у мене is the only form taught | UK-100b | 2026-12-03 |
 | uk-4171 | be-verb | meaning | У мене немає книги: genitive книги taught as a fixed phrase; confirm the stress кни́ги and the genitive form | UK-100b | 2026-12-03 |
+| uk-2304 | food | note | картопля is glossed potato as a collective (potatoes in general); the dump gives potato with no plural: confirm the collective note for a learner | UK-3 | 2026-12-03 |
+| uk-2331 | food | meaning | макарони is glossed pasta; the dump gives macaroni, plural only; confirm pasta is the learner word | UK-3 | 2026-12-03 |
+| uk-2280 | food | meaning | печиво is glossed cookies; the dump gives cookies, biscuits, small sweet baked goods: confirm the English word for a learner | UK-3 | 2026-12-03 |
