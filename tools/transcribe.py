@@ -7461,16 +7461,22 @@ def _dutch(text: str, hint: str | None) -> Transcription:
 #     त थ द ध are dental t̪ t̪ʰ d̪ d̪ʱ, ट ठ ड ढ retroflex; ण is n, the native
 #     phoneme that Wikipedia says replaces ɳ; ह ɦ; ङ ŋ; ञ ɲ; व w, but b
 #     beside i, e, o and ai ("constrained", Help:IPA/Nepali: विद्यार्थी
-#     bid̪jaːrt̪ʰi); क्ष t͡sʰ and ज्ञ ɡj (Wiktionary: क्षेत्र t͡sʰet̪rʌ, ज्ञान
+#     bid̪jaːrt̪ʰi; a heuristic: Wikipedia lists more contexts than the
+#     engine can tell); क्ष t͡sʰ and ज्ञ ɡj (Wiktionary: क्षेत्र t͡sʰet̪rʌ, ज्ञान
 #     ɡjan); murmured stops are ɡʱ bʱ d̪ʱ and so on, as Wikipedia writes them.
-#   Schwa: Nepali spelling writes a halanta where a schwa is not said, so a
-#     medial अ is always said (सरकार sʌrkaːr), unlike Hindi. A word-final one
+#   Schwa: a medial inherent vowel between two syllables is dropped, as in
+#     Hindi, right to left (सरकार sarkār, तरकारी, दरबार; Wiktionary
+#     [sʌrkär] [t̪ʌrkäɾi] [d̪ʌrbär]), but not in a conjunct (चन्द्रमा keeps
+#     the a of the cluster), not after ह, not before a vowel-less syllable,
+#     and not where the next consonant is r l y v (कसरी kasarī: Wiktionary
+#     [kʌsʌɾi]); a hint that types the a keeps it. A word-final one
 #     is dropped (घर ɡʱʌr is ghar, नेपाल nepāl) except where Wikipedia says
 #     it is kept: after a conjunct (अन्त anta), in a verb form, in adverbs
 #     and postpositions. The engine knows a verb only by its endings (छ, and
 #     the negative -इन -एन -ऐन) and the words in _NE_KEEP_A; any other word
-#     is read as a noun. A hint (the word typed) overrides it: `ghara` keeps
-#     the schwa, `ghar` drops it.
+#     is read as a noun (verb detection is by ending only). A hint (the word
+#     typed) overrides it: `ghara` keeps the schwa, `ghar` drops it, and it
+#     is what decides for a bare imperative stem (गर, जा).
 #   Not marked: stress (Nepali stress is not written in broad IPA here, as
 #     for Hindi and Marathi), intervocalic h-deletion and the fricative
 #     variants of aspirates (Wikipedia's [x ɸ ɣ β]).
@@ -7507,10 +7513,11 @@ _NE_V = {"a": ("a", "ʌ"), "aa": ("ā", "aː"), "i": ("i", "i"),
          "r": ("ri", "ri"), "e": ("e", "e"), "ai": ("ai", "ʌi"),
          "o": ("o", "o"), "au": ("au", "ʌu")}
 _NE_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
-             0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x10: "ai", 0x13: "o",
+             0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x10: "ai", 0x11: "o", 0x13: "o",
              0x14: "au"}
 _NE_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
-            0x43: "r", 0x47: "e", 0x48: "ai", 0x4B: "o", 0x4C: "au"}
+            0x43: "r", 0x45: "o", 0x47: "e", 0x48: "ai", 0x49: "o", 0x4B: "o",
+            0x4C: "au"}
 _NE_NASAL_OF = {"k": "ṅ", "kh": "ṅ", "g": "ṅ", "gh": "ṅ", "ṅ": "ṅ",
                 "c": "ñ", "ch": "ñ", "j": "ñ", "jh": "ñ", "ñ": "ñ",
                 "ṭ": "ṇ", "ṭh": "ṇ", "ḍ": "ṇ", "ḍh": "ṇ", "ṇ": "ṇ",
@@ -7667,6 +7674,24 @@ def _ne_word(word: str, hint: str | None) -> tuple[str, str]:
             if not keep:
                 stem[-1].vowel, stem[-1].inherent = None, False
             break
+    # Medial deletion, Hindi-style, right to left: an inherent vowel between
+    # two syllables is dropped (सरकार sarkār). Not in a conjunct, not after
+    # a ह, not before a nasal mark, and not where the next consonant is r l
+    # y v (कसरी kasarī, Wiktionary kʌsʌɾi: the cluster would not be said);
+    # a hint that types the vowel keeps it.
+    for k in range(len(segs) - 2, 0, -1):
+        s, p, n = segs[k], segs[k - 1], segs[k + 1]
+        if s.kind != "C" or not s.inherent or s.cluster or s.letter == "h":
+            continue
+        if not (p.kind == "V" or (p.kind == "C" and p.vowel is not None)):
+            continue
+        if n.kind != "C" or n.vowel is None or \
+                n.letter in ("r", "l", "y", "v"):
+            continue
+        if hint is not None and (_ne_fold(s.iso) + "a" + _ne_fold(n.iso)
+                                 in _ne_fold(hint)):
+            continue
+        s.vowel, s.inherent = None, False
     iso: list[str] = []
     ipa: list[str] = []
     vow: tuple[int, int, str | None] | None = None   # the last vowel said

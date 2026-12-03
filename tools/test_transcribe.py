@@ -3246,6 +3246,16 @@ class NepaliTest(unittest.TestCase):
         ("गर्नुहोस्", "garnuhos", "ɡʌrnuɦos"),
         ("बच्चा", "baccā", "bʌt͡st͡saː"),
         ("सुन्छु", "sunchu", "sunt͡sʰu"),
+        ("सरकार", "sarkār", "sʌrkaːr"),  # wiktionary
+        ("तरकारी", "tarkārī", "t̪ʌrkaːri"),  # wiktionary
+        ("दरबार", "darbār", "d̪ʌrbaːr"),  # wiktionary
+        ("कसरी", "kasarī", "kʌsʌri"),  # wiktionary
+        ("चन्द्रमा", "candramā", "t͡sʌnd̪rʌmaː"),  # wiktionary
+        ("उनीहरू", "unīharū", "uniɦʌru"),  # wiktionary
+        ("खबर", "khabar", "kʰʌbʌr"),  # wiktionary
+        ("परिवार", "parivār", "pʌriwaːr"),  # wiktionary
+        ("मौसम", "mausam", "mʌusʌm"),  # wiktionary
+        ("पसल", "pasal", "pʌsʌl"),  # wiktionary
     )
 
     def test_words_read_as_they_are_said(self):
@@ -3288,11 +3298,20 @@ class NepaliTest(unittest.TestCase):
         self.assertEqual(transcribe("शिक्षक", "ne").ipa, "sit͡sʰʌk")
         self.assertEqual(transcribe("स्वागत", "ne").ipa, "swaːɡʌt̪")
 
+    def test_a_medial_schwa_between_syllables_is_dropped_unless_typed(self):
+        self.assertEqual(transcribe("सरकार", "ne").reading, "sarkār")
+        self.assertEqual(transcribe("सरकार", "ne", "sarakar").ipa, "sʌrʌkaːr")
+        self.assertEqual(transcribe("सरकार", "ne", "sarkar").ipa, "sʌrkaːr")
+
+    def test_o_signs_of_english_loans_are_o(self):
+        self.assertEqual(transcribe("ऑफिस", "ne").ipa, "opʰis")
+        self.assertEqual(transcribe("डॉक्टर", "ne").reading, "ḍokṭar")
+
     def test_devanagari_digits_are_read_as_digits(self):
         self.assertEqual(transcribe("१२ घर", "ne").reading, "12 ghar")
 
     def test_other_scripts_and_letters_nepali_does_not_use_are_refused(self):
-        for bad in ("ghar", "घर a", "ॐ", "ऑफिस", "家"):
+        for bad in ("ghar", "घर a", "ॐ", "家"):
             with self.subTest(bad=bad), self.assertRaises(CannotRead):
                 transcribe(bad, "ne")
 
