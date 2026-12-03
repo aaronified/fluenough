@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/catalog_set.dart' show LoadPhase;
 import '../../l10n/app_localizations.dart';
+import 'page_parts.dart';
 
 /// Reads the unit of [language] when a page of it opens, and draws a spinner
 /// in the page's place until it is there (ADR-0062,
@@ -12,8 +14,9 @@ import '../../l10n/app_localizations.dart';
 /// may open them for a language the bar is not on.
 ///
 /// Draws [child] at once when the catalog is read whole, when the language is
-/// not on the phone and when its unit is read; a unit that failed shows the
-/// page with what it has, as the review pages do.
+/// not on the phone and when its unit is read. A unit that failed says so and
+/// offers Try again, which reads it again (APP-UI-002); the page is never
+/// drawn as a language with nothing in it.
 class LanguageUnitLoader extends StatefulWidget {
   const LanguageUnitLoader({
     super.key,
@@ -29,6 +32,8 @@ class LanguageUnitLoader extends StatefulWidget {
 }
 
 class _LanguageUnitLoaderState extends State<LanguageUnitLoader> {
+  bool _retrying = false;
+
   @override
   void initState() {
     super.initState();
@@ -38,17 +43,42 @@ class _LanguageUnitLoaderState extends State<LanguageUnitLoader> {
     }
   }
 
+  Future<void> _retry() async {
+    final state = AppScope.read(context);
+    setState(() => _retrying = true);
+    await state.ensureLoaded(widget.language);
+    if (!mounted) return;
+    setState(() => _retrying = false);
+  }
+
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
-    if (!state.isLanguageReading(widget.language)) return widget.child;
-    return Scaffold(
-      appBar: AppBar(),
-      body: Center(
-        child: CircularProgressIndicator(
-          semanticsLabel: AppLocalizations.of(context)!.commonLoadingDecks,
+    final l10n = AppLocalizations.of(context)!;
+    if (_retrying || state.isLanguageReading(widget.language)) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: Center(
+          child: CircularProgressIndicator(
+            semanticsLabel: l10n.commonLoadingDecks,
+          ),
         ),
-      ),
-    );
+      );
+    }
+    if (state.languageLoad(widget.language).phase == LoadPhase.failed) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: EmptyState(
+          icon: Icons.error_outline,
+          title: l10n.commonDecksFailed,
+          body: l10n.commonLanguageFailedBody,
+          action: FilledButton(
+            onPressed: _retry,
+            child: Text(l10n.commonRetry),
+          ),
+        ),
+      );
+    }
+    return widget.child;
   }
 }

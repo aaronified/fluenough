@@ -26,11 +26,8 @@ Card _sentence(String lang, String id, String target, List<CardBase> bases) =>
       bases: bases,
     );
 
-ClozeBank _bank(List<Card> cards) => ClozeBank(
-  cards: cards,
-  isKnown: (id) => true,
-  minKnown: kClozeMinKnown,
-);
+ClozeBank _bank(List<Card> cards) =>
+    ClozeBank(cards: cards, isKnown: (id) => true, minKnown: kClozeMinKnown);
 
 void main() {
   final german = <Card>[

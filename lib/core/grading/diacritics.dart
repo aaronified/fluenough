@@ -3,13 +3,15 @@
 /// anywhere.
 library;
 
+import '../review/fix_text.dart' show canonicalDecomposition;
+
 /// [input] with each Latin letter's diacritics stripped, by the table below:
-/// `niño` is `nino`, `kitnā` is `kitna`.
+/// `niño` is `nino`, `kitnā` is `kitna`. A Greek letter loses its accents
+/// and breathings too: `καλημέρα` is `καλημερα`.
 String foldDiacritics(String input) {
   final buffer = StringBuffer();
   for (final rune in input.runes) {
-    final char = String.fromCharCode(rune);
-    buffer.write(_diacriticFolding[char] ?? char);
+    buffer.write(foldCharacter(String.fromCharCode(rune)));
   }
   return buffer.toString();
 }
@@ -17,7 +19,26 @@ String foldDiacritics(String input) {
 /// [char], one character, with its diacritics folded away as
 /// [foldDiacritics] folds them: itself when it has none, and possibly
 /// empty or two letters long.
-String foldCharacter(String char) => _diacriticFolding[char] ?? char;
+String foldCharacter(String char) =>
+    _diacriticFolding[char] ?? _greekBase(char) ?? char;
+
+/// [char] without its accents, breathings and diaeresis when it is one
+/// Greek letter that carries any (APP-CORE-011), by its canonical
+/// decomposition: `ώ` is `ω`, `ἄ` is `α`. Null for any other character.
+/// Only Greek: an Indic vowel sign is a mark too, and another letter.
+String? _greekBase(String char) {
+  final runes = char.runes;
+  if (runes.length != 1) return null;
+  final rune = runes.first;
+  final basic = rune >= 0x0370 && rune <= 0x03FF;
+  final extended = rune >= 0x1F00 && rune <= 0x1FFF;
+  if (!basic && !extended) return null;
+  final parts = canonicalDecomposition(rune);
+  if (parts == null) return null;
+  return String.fromCharCodes(
+    parts.where((part) => part < 0x0300 || part > 0x036F),
+  );
+}
 
 /// Diacritic folding for Latin and Cyrillic-adjacent scripts, for the
 /// letters ISO 15919 adds, which the Indic readings use (ADR-0025), for
@@ -28,11 +49,11 @@ String foldCharacter(String char) => _diacriticFolding[char] ?? char;
 /// The apostrophe-like letters ʾ ʿ ʼ ʻ are not here: [RomanisedSpelling.key]
 /// drops everything but letters and digits, so they cost nothing to leave off.
 ///
-/// Dart's core library has no Unicode normalisation, so this is an explicit
-/// table rather than an NFD decomposition. It covers Latin-1 Supplement and
-/// Latin Extended-A, which is every language Fluenough currently ships a deck
-/// for. Scripts needing real NFD handling will need a normalisation package;
-/// tracked in the roadmap.
+/// It is an explicit table rather than an NFD decomposition, because some
+/// letters fold to something else (ß, æ, ḫ) and others must not fold at
+/// all. Greek, whose accented letters all fold to their base, is folded
+/// by decomposition instead ([foldCharacter]). Cyrillic folds ё only: it
+/// is commonly written е, while й is a letter of its own.
 final Map<String, String> _diacriticFolding = _buildFolding({
   'a': 'áàâäãåāăąǎǻꜥ',
   'c': 'çćĉċč',
@@ -54,6 +75,8 @@ final Map<String, String> _diacriticFolding = _buildFolding({
   'w': 'ŵʷ',
   'y': 'ýÿŷẏ',
   'z': 'źżž',
+  // Cyrillic: ё, which Russian commonly writes as е.
+  'е': 'ё',
   // Subscript digits, for the sign indices of cuneiform (du₃) and the
   // laryngeals of Proto-Indo-European (h₂): typed as plain digits. The 3
   // is also Egyptian ꜣ, as ASCII Egyptology types it.
