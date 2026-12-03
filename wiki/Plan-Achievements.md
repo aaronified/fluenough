@@ -121,7 +121,9 @@ and draws nothing:
   is a rule over the review log, replayed oldest first. A card counts once it has
   ever been known (the Progress star's rule, `leavesKnown`), so a lapse never
   takes a badge away; the date is the first time the rule was met; placement
-  credit counts for nothing. The rules are not stored; the dates they find are
+  credit counts as known for the level, set and Master badges, dated at the
+  placement, but for nothing else (not streaks, answer counts or word counts).
+  The rules are not stored; the dates they find are
   kept (see "Earned badges are kept" below).
 - **Sets** are chosen in the path file with the optional `achievement_sets:` key
   ([Deck-Format](Deck-Format#paths)); a language that chooses none has none.
