@@ -1,0 +1,223 @@
+schema: 1
+id: "af-en-quantities"
+kind: "layer"
+core: "af-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Quantities"
+license: "CC-BY-SA-4.0"
+description: "Words for how much and how many: more, some, every, no, a piece, a number, more than. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-1790":
+    native: "more"
+    notes:
+      "n1": "Meer is 'more': ek wil meer water means 'I want more water'. It is also a noun meaning 'lake', a different word that sounds the same."
+    examples:
+      "Ek wil meer water.":
+        native: "I want more water."
+        bases:
+          "Ek": "I"
+          "wil": "to want"
+          "meer": "more"
+          "water": "water"
+      "Ons het meer kos.":
+        native: "We have more food."
+        bases:
+          "Ons": "we; our"
+          "het": "have; has"
+          "meer": "more"
+          "kos": "food"
+  "af-1791":
+    native: "some; a few"
+    notes:
+      "n1": "Party before a plural noun means 'some' or 'a few': party kinders means 'some children'. As a noun the same word is 'a political party'."
+    examples:
+      "Party kinders speel hier.":
+        native: "Some children play here."
+        bases:
+          "Party": "some; a few"
+          "kinders": "children"
+          "speel": "to play"
+          "hier": "here"
+      "Party kinders slaap.":
+        native: "Some children are sleeping."
+        bases:
+          "Party": "some; a few"
+          "kinders": "children"
+          "slaap": "to sleep"
+  "af-1792":
+    native: "some"
+    notes:
+      "n1": "Sommige is 'some', about the same as party: sommige kinders means 'some of the children'."
+    examples:
+      "Sommige kinders is hier.":
+        native: "Some children are here."
+        bases:
+          "Sommige": "some"
+          "kinders": "children"
+          "is": "is"
+          "hier": "here"
+      "Sommige is groot.":
+        native: "Some are big."
+        bases:
+          "Sommige": "some"
+          "is": "is"
+          "groot": "big"
+  "af-1793":
+    native: "some; certain"
+    notes:
+      "n1": "Sekere is 'some' or 'certain' with a plural noun: sekere kinders means 'certain children'. It is a little more specific than party."
+    examples:
+      "Sekere kinders speel hier.":
+        native: "Certain children play here."
+        bases:
+          "Sekere": "some; certain"
+          "kinders": "children"
+          "speel": "to play"
+          "hier": "here"
+      "Sekere kinders is klein.":
+        native: "Certain children are small."
+        bases:
+          "Sekere": "some; certain"
+          "kinders": "children"
+          "is": "is"
+          "klein": "small"
+  "af-1794":
+    native: "every; each"
+    notes:
+      "n1": "Elke is 'every' or 'each' with one noun: elke kind means 'every child'. The noun stays singular."
+    examples:
+      "Elke kind is hier.":
+        native: "Every child is here."
+        bases:
+          "Elke": "every; each"
+          "kind": "child"
+          "is": "is"
+          "hier": "here"
+      "Ek sien elke kind.":
+        native: "I see every child."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "elke": "every; each"
+          "kind": "child"
+  "af-1795":
+    native: "every; each"
+    notes:
+      "n1": "Iedere is 'every', the same as elke in use: iedere kind means 'every child'. Elke is the shorter, more common word."
+    examples:
+      "Iedere kind speel hier.":
+        native: "Every child plays here."
+        bases:
+          "Iedere": "every; each"
+          "kind": "child"
+          "speel": "to play"
+          "hier": "here"
+      "Ek help iedere kind.":
+        native: "I help every child."
+        bases:
+          "Ek": "I"
+          "help": "to help"
+          "iedere": "every; each"
+          "kind": "child"
+  "af-1796":
+    native: "no; not any"
+    notes:
+      "n1": "Geen is 'no' or 'not any' before a noun: ek het geen water means 'I have no water'. A sentence with geen takes no nie. The g is said like the ch in Scottish 'loch'."
+    examples:
+      "Ek het geen water.":
+        native: "I have no water."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "geen": "no; not any"
+          "water": "water"
+      "Hy het geen kos.":
+        native: "He has no food."
+        bases:
+          "Hy": "he"
+          "het": "have; has"
+          "geen": "no; not any"
+          "kos": "food"
+  "af-1797":
+    native: "number (a count)"
+    notes:
+      "n1": "Getal is a number as an amount or count. Its plural is getalle and its diminutive getalletjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die getal is groot.":
+        native: "The number is big."
+        bases:
+          "Die": "the"
+          "getal": "number (a count)"
+          "is": "is"
+          "groot": "big"
+      "Ek skryf die getal.":
+        native: "I write the number."
+        bases:
+          "Ek": "I"
+          "skryf": "to write"
+          "die": "the"
+          "getal": "number (a count)"
+  "af-1798":
+    native: "number (a numeral in a series); issue"
+    notes:
+      "n1": "Nommer is a number in a series: a house number, a phone number, an issue of a magazine. Its plural is nommers."
+    forms: { "pl": "plural" }
+    examples:
+      "My nommer is vyf.":
+        native: "My number is five."
+        bases:
+          "My": "my; me"
+          "nommer": "number (a numeral in a series); issue"
+          "is": "is"
+          "vyf": "five"
+      "Die nommer is tien.":
+        native: "The number is ten."
+        bases:
+          "Die": "the"
+          "nommer": "number (a numeral in a series); issue"
+          "is": "is"
+          "tien": "ten"
+  "af-1799":
+    native: "piece; part"
+    notes:
+      "n1": "Stuk is 'a piece' or 'a part'. Its plural is stukke."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek eet een stuk kos.":
+        native: "I eat one piece of food."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "een": "one"
+          "stuk": "piece; part"
+          "kos": "food"
+      "Ek het twee stukke.":
+        native: "I have two pieces."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "twee": "two"
+          "stukke": "pieces"
+  "af-1800":
+    native: "more than; over"
+    notes:
+      "n1": "Ruim before a number means 'more than': ruim twintig is 'more than twenty'. As an adjective the same word means 'roomy'."
+    examples:
+      "Daar is ruim twintig kinders.":
+        native: "There are more than twenty children."
+        bases:
+          "Daar": "there"
+          "is": "is"
+          "ruim": "more than; over"
+          "twintig": "twenty"
+          "kinders": "children"
+      "Ons is ruim tien.":
+        native: "We are more than ten."
+        bases:
+          "Ons": "we; our"
+          "is": "is"
+          "ruim": "more than; over"
+          "tien": "ten"
