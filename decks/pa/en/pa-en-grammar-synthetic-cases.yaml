@@ -1,0 +1,26 @@
+schema: 1
+id: "pa-en-grammar-synthetic-cases"
+kind: "layer"
+core: "pa-grammar-synthetic-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Case endings kept on a few nouns"
+description: "A few nouns keep an old case ending in place of a postposition: -ੋਂ (-õ) for from, -ੇ (-e) for at, and -ੀਂ (-īṁ) for at or in, with more than one. They are common in a small set of words, such as ਘਰੋਂ (gharõ), from home, and ਘਰੇ (ghare), at home. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Case endings kept on a few nouns"
+  slot_name: "ending"
+  slots:
+    "from": "from (ending -ੋਂ (-oṁ))"
+    "at": "at or in, by (ending -ੇ (-e))"
+    "in-pl": "at or in, with more than one (ending -ੀਂ (-īṁ))"
+  entries:
+    "ghar": "house or home (ਘਰ (ghar))"
+    "pind": "village (ਪਿੰਡ (piṇḍ))"
+    "shahir": "city (ਸ਼ਹਿਰ (śahir))"
+    "din": "day (ਦਿਨ (din))"
+    "raat": "night (ਰਾਤ (rāt))"
+    "hath": "hand (ਹੱਥ (hatth))"
+    "muh": "mouth (ਮੂੰਹ (mūṁh))"
+    "kann": "ear (ਕੰਨ (kann))"
+  notes: "Besides the postpositions ਤੋਂ (toṁ), ਵਿੱਚ (vicc) and ਨਾਲ (nāl), Punjabi keeps case endings on some nouns: -ੋਂ (-oṁ), from, as in ਘਰੋਂ (gharoṁ) and ਪਿੰਡੋਂ (piṇḍoṁ); -ੇ (-e), at or in, as in ਘਰੇ (ghare) and ਦਿਨੇ (dine), by day; and -ੀਂ (-īṁ), as in ਰਾਤੀਂ (rātīṁ), at night, and ਹੱਥੀਂ (hatthīṁ), with one's own hands. Only some nouns have each ending, so learn them as words: where a cell is empty the noun has no such form in use, and it takes a postposition instead."

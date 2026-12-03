@@ -1,0 +1,212 @@
+# Punjabi wave 3 (unit present). Every verb the path teaches, in the habitual present for each person and for a man or a woman. The stem takes -ਦਾ (-dā) and a form of ਹੋਣਾ (hoṇā), as the en.wiktionary pa-conj tables show; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-present"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-0010"]
+  slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]
+  rows:
+    - word: "pa-0054"
+      forms: { "main-m": "ਭੱਜਦਾ ਹਾਂ", "main-f": "ਭੱਜਦੀ ਹਾਂ", "tu-m": "ਭੱਜਦਾ ਹੈਂ", "tu-f": "ਭੱਜਦੀ ਹੈਂ", "oh-m": "ਭੱਜਦਾ ਹੈ", "oh-f": "ਭੱਜਦੀ ਹੈ", "asi-m": "ਭੱਜਦੇ ਹਾਂ", "asi-f": "ਭੱਜਦੀਆਂ ਹਾਂ", "tusi-m": "ਭੱਜਦੇ ਹੋ", "tusi-f": "ਭੱਜਦੀਆਂ ਹੋ", "ohpl-m": "ਭੱਜਦੇ ਹਨ", "ohpl-f": "ਭੱਜਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "bhajjdā hāṁ", "main-f": "bhajjdī hāṁ", "tu-m": "bhajjdā haiṁ", "tu-f": "bhajjdī haiṁ", "oh-m": "bhajjdā hai", "oh-f": "bhajjdī hai", "asi-m": "bhajjde hāṁ", "asi-f": "bhajjdīāṁ hāṁ", "tusi-m": "bhajjde ho", "tusi-f": "bhajjdīāṁ ho", "ohpl-m": "bhajjde han", "ohpl-f": "bhajjdīāṁ han" }
+    - word: "pa-0060"
+      forms: { "main-m": "ਪੜ੍ਹਦਾ ਹਾਂ", "main-f": "ਪੜ੍ਹਦੀ ਹਾਂ", "tu-m": "ਪੜ੍ਹਦਾ ਹੈਂ", "tu-f": "ਪੜ੍ਹਦੀ ਹੈਂ", "oh-m": "ਪੜ੍ਹਦਾ ਹੈ", "oh-f": "ਪੜ੍ਹਦੀ ਹੈ", "asi-m": "ਪੜ੍ਹਦੇ ਹਾਂ", "asi-f": "ਪੜ੍ਹਦੀਆਂ ਹਾਂ", "tusi-m": "ਪੜ੍ਹਦੇ ਹੋ", "tusi-f": "ਪੜ੍ਹਦੀਆਂ ਹੋ", "ohpl-m": "ਪੜ੍ਹਦੇ ਹਨ", "ohpl-f": "ਪੜ੍ਹਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "paṛhdā hāṁ", "main-f": "paṛhdī hāṁ", "tu-m": "paṛhdā haiṁ", "tu-f": "paṛhdī haiṁ", "oh-m": "paṛhdā hai", "oh-f": "paṛhdī hai", "asi-m": "paṛhde hāṁ", "asi-f": "paṛhdīāṁ hāṁ", "tusi-m": "paṛhde ho", "tusi-f": "paṛhdīāṁ ho", "ohpl-m": "paṛhde han", "ohpl-f": "paṛhdīāṁ han" }
+    - word: "pa-1015"
+      forms: { "main-m": "ਕਰਦਾ ਹਾਂ", "main-f": "ਕਰਦੀ ਹਾਂ", "tu-m": "ਕਰਦਾ ਹੈਂ", "tu-f": "ਕਰਦੀ ਹੈਂ", "oh-m": "ਕਰਦਾ ਹੈ", "oh-f": "ਕਰਦੀ ਹੈ", "asi-m": "ਕਰਦੇ ਹਾਂ", "asi-f": "ਕਰਦੀਆਂ ਹਾਂ", "tusi-m": "ਕਰਦੇ ਹੋ", "tusi-f": "ਕਰਦੀਆਂ ਹੋ", "ohpl-m": "ਕਰਦੇ ਹਨ", "ohpl-f": "ਕਰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "kardā hāṁ", "main-f": "kardī hāṁ", "tu-m": "kardā haiṁ", "tu-f": "kardī haiṁ", "oh-m": "kardā hai", "oh-f": "kardī hai", "asi-m": "karde hāṁ", "asi-f": "kardīāṁ hāṁ", "tusi-m": "karde ho", "tusi-f": "kardīāṁ ho", "ohpl-m": "karde han", "ohpl-f": "kardīāṁ han" }
+    - word: "pa-1016"
+      forms: { "main-m": "ਹੁੰਦਾ ਹਾਂ", "main-f": "ਹੁੰਦੀ ਹਾਂ", "tu-m": "ਹੁੰਦਾ ਹੈਂ", "tu-f": "ਹੁੰਦੀ ਹੈਂ", "oh-m": "ਹੁੰਦਾ ਹੈ", "oh-f": "ਹੁੰਦੀ ਹੈ", "asi-m": "ਹੁੰਦੇ ਹਾਂ", "asi-f": "ਹੁੰਦੀਆਂ ਹਾਂ", "tusi-m": "ਹੁੰਦੇ ਹੋ", "tusi-f": "ਹੁੰਦੀਆਂ ਹੋ", "ohpl-m": "ਹੁੰਦੇ ਹਨ", "ohpl-f": "ਹੁੰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "hundā hāṁ", "main-f": "hundī hāṁ", "tu-m": "hundā haiṁ", "tu-f": "hundī haiṁ", "oh-m": "hundā hai", "oh-f": "hundī hai", "asi-m": "hunde hāṁ", "asi-f": "hundīāṁ hāṁ", "tusi-m": "hunde ho", "tusi-f": "hundīāṁ ho", "ohpl-m": "hunde han", "ohpl-f": "hundīāṁ han" }
+    - word: "pa-1017"
+      forms: { "main-m": "ਜਾਂਦਾ ਹਾਂ", "main-f": "ਜਾਂਦੀ ਹਾਂ", "tu-m": "ਜਾਂਦਾ ਹੈਂ", "tu-f": "ਜਾਂਦੀ ਹੈਂ", "oh-m": "ਜਾਂਦਾ ਹੈ", "oh-f": "ਜਾਂਦੀ ਹੈ", "asi-m": "ਜਾਂਦੇ ਹਾਂ", "asi-f": "ਜਾਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਜਾਂਦੇ ਹੋ", "tusi-f": "ਜਾਂਦੀਆਂ ਹੋ", "ohpl-m": "ਜਾਂਦੇ ਹਨ", "ohpl-f": "ਜਾਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "jāṁdā hāṁ", "main-f": "jāṁdī hāṁ", "tu-m": "jāṁdā haiṁ", "tu-f": "jāṁdī haiṁ", "oh-m": "jāṁdā hai", "oh-f": "jāṁdī hai", "asi-m": "jāṁde hāṁ", "asi-f": "jāṁdīāṁ hāṁ", "tusi-m": "jāṁde ho", "tusi-f": "jāṁdīāṁ ho", "ohpl-m": "jāṁde han", "ohpl-f": "jāṁdīāṁ han" }
+    - word: "pa-1018"
+      forms: { "main-m": "ਆਉਂਦਾ ਹਾਂ", "main-f": "ਆਉਂਦੀ ਹਾਂ", "tu-m": "ਆਉਂਦਾ ਹੈਂ", "tu-f": "ਆਉਂਦੀ ਹੈਂ", "oh-m": "ਆਉਂਦਾ ਹੈ", "oh-f": "ਆਉਂਦੀ ਹੈ", "asi-m": "ਆਉਂਦੇ ਹਾਂ", "asi-f": "ਆਉਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਆਉਂਦੇ ਹੋ", "tusi-f": "ਆਉਂਦੀਆਂ ਹੋ", "ohpl-m": "ਆਉਂਦੇ ਹਨ", "ohpl-f": "ਆਉਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "āuṁdā hāṁ", "main-f": "āuṁdī hāṁ", "tu-m": "āuṁdā haiṁ", "tu-f": "āuṁdī haiṁ", "oh-m": "āuṁdā hai", "oh-f": "āuṁdī hai", "asi-m": "āuṁde hāṁ", "asi-f": "āuṁdīāṁ hāṁ", "tusi-m": "āuṁde ho", "tusi-f": "āuṁdīāṁ ho", "ohpl-m": "āuṁde han", "ohpl-f": "āuṁdīāṁ han" }
+    - word: "pa-1019"
+      forms: { "main-m": "ਖਾਂਦਾ ਹਾਂ", "main-f": "ਖਾਂਦੀ ਹਾਂ", "tu-m": "ਖਾਂਦਾ ਹੈਂ", "tu-f": "ਖਾਂਦੀ ਹੈਂ", "oh-m": "ਖਾਂਦਾ ਹੈ", "oh-f": "ਖਾਂਦੀ ਹੈ", "asi-m": "ਖਾਂਦੇ ਹਾਂ", "asi-f": "ਖਾਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਖਾਂਦੇ ਹੋ", "tusi-f": "ਖਾਂਦੀਆਂ ਹੋ", "ohpl-m": "ਖਾਂਦੇ ਹਨ", "ohpl-f": "ਖਾਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "khāṁdā hāṁ", "main-f": "khāṁdī hāṁ", "tu-m": "khāṁdā haiṁ", "tu-f": "khāṁdī haiṁ", "oh-m": "khāṁdā hai", "oh-f": "khāṁdī hai", "asi-m": "khāṁde hāṁ", "asi-f": "khāṁdīāṁ hāṁ", "tusi-m": "khāṁde ho", "tusi-f": "khāṁdīāṁ ho", "ohpl-m": "khāṁde han", "ohpl-f": "khāṁdīāṁ han" }
+    - word: "pa-1020"
+      forms: { "main-m": "ਪੀਂਦਾ ਹਾਂ", "main-f": "ਪੀਂਦੀ ਹਾਂ", "tu-m": "ਪੀਂਦਾ ਹੈਂ", "tu-f": "ਪੀਂਦੀ ਹੈਂ", "oh-m": "ਪੀਂਦਾ ਹੈ", "oh-f": "ਪੀਂਦੀ ਹੈ", "asi-m": "ਪੀਂਦੇ ਹਾਂ", "asi-f": "ਪੀਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਪੀਂਦੇ ਹੋ", "tusi-f": "ਪੀਂਦੀਆਂ ਹੋ", "ohpl-m": "ਪੀਂਦੇ ਹਨ", "ohpl-f": "ਪੀਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "pīṁdā hāṁ", "main-f": "pīṁdī hāṁ", "tu-m": "pīṁdā haiṁ", "tu-f": "pīṁdī haiṁ", "oh-m": "pīṁdā hai", "oh-f": "pīṁdī hai", "asi-m": "pīṁde hāṁ", "asi-f": "pīṁdīāṁ hāṁ", "tusi-m": "pīṁde ho", "tusi-f": "pīṁdīāṁ ho", "ohpl-m": "pīṁde han", "ohpl-f": "pīṁdīāṁ han" }
+    - word: "pa-1021"
+      forms: { "main-m": "ਦਿੰਦਾ ਹਾਂ", "main-f": "ਦਿੰਦੀ ਹਾਂ", "tu-m": "ਦਿੰਦਾ ਹੈਂ", "tu-f": "ਦਿੰਦੀ ਹੈਂ", "oh-m": "ਦਿੰਦਾ ਹੈ", "oh-f": "ਦਿੰਦੀ ਹੈ", "asi-m": "ਦਿੰਦੇ ਹਾਂ", "asi-f": "ਦਿੰਦੀਆਂ ਹਾਂ", "tusi-m": "ਦਿੰਦੇ ਹੋ", "tusi-f": "ਦਿੰਦੀਆਂ ਹੋ", "ohpl-m": "ਦਿੰਦੇ ਹਨ", "ohpl-f": "ਦਿੰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "dindā hāṁ", "main-f": "dindī hāṁ", "tu-m": "dindā haiṁ", "tu-f": "dindī haiṁ", "oh-m": "dindā hai", "oh-f": "dindī hai", "asi-m": "dinde hāṁ", "asi-f": "dindīāṁ hāṁ", "tusi-m": "dinde ho", "tusi-f": "dindīāṁ ho", "ohpl-m": "dinde han", "ohpl-f": "dindīāṁ han" }
+    - word: "pa-1022"
+      forms: { "main-m": "ਲੈਂਦਾ ਹਾਂ", "main-f": "ਲੈਂਦੀ ਹਾਂ", "tu-m": "ਲੈਂਦਾ ਹੈਂ", "tu-f": "ਲੈਂਦੀ ਹੈਂ", "oh-m": "ਲੈਂਦਾ ਹੈ", "oh-f": "ਲੈਂਦੀ ਹੈ", "asi-m": "ਲੈਂਦੇ ਹਾਂ", "asi-f": "ਲੈਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਲੈਂਦੇ ਹੋ", "tusi-f": "ਲੈਂਦੀਆਂ ਹੋ", "ohpl-m": "ਲੈਂਦੇ ਹਨ", "ohpl-f": "ਲੈਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "laiṁdā hāṁ", "main-f": "laiṁdī hāṁ", "tu-m": "laiṁdā haiṁ", "tu-f": "laiṁdī haiṁ", "oh-m": "laiṁdā hai", "oh-f": "laiṁdī hai", "asi-m": "laiṁde hāṁ", "asi-f": "laiṁdīāṁ hāṁ", "tusi-m": "laiṁde ho", "tusi-f": "laiṁdīāṁ ho", "ohpl-m": "laiṁde han", "ohpl-f": "laiṁdīāṁ han" }
+    - word: "pa-1023"
+      forms: { "main-m": "ਦੇਖਦਾ ਹਾਂ", "main-f": "ਦੇਖਦੀ ਹਾਂ", "tu-m": "ਦੇਖਦਾ ਹੈਂ", "tu-f": "ਦੇਖਦੀ ਹੈਂ", "oh-m": "ਦੇਖਦਾ ਹੈ", "oh-f": "ਦੇਖਦੀ ਹੈ", "asi-m": "ਦੇਖਦੇ ਹਾਂ", "asi-f": "ਦੇਖਦੀਆਂ ਹਾਂ", "tusi-m": "ਦੇਖਦੇ ਹੋ", "tusi-f": "ਦੇਖਦੀਆਂ ਹੋ", "ohpl-m": "ਦੇਖਦੇ ਹਨ", "ohpl-f": "ਦੇਖਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "dekhdā hāṁ", "main-f": "dekhdī hāṁ", "tu-m": "dekhdā haiṁ", "tu-f": "dekhdī haiṁ", "oh-m": "dekhdā hai", "oh-f": "dekhdī hai", "asi-m": "dekhde hāṁ", "asi-f": "dekhdīāṁ hāṁ", "tusi-m": "dekhde ho", "tusi-f": "dekhdīāṁ ho", "ohpl-m": "dekhde han", "ohpl-f": "dekhdīāṁ han" }
+    - word: "pa-1024"
+      forms: { "main-m": "ਸੁਣਦਾ ਹਾਂ", "main-f": "ਸੁਣਦੀ ਹਾਂ", "tu-m": "ਸੁਣਦਾ ਹੈਂ", "tu-f": "ਸੁਣਦੀ ਹੈਂ", "oh-m": "ਸੁਣਦਾ ਹੈ", "oh-f": "ਸੁਣਦੀ ਹੈ", "asi-m": "ਸੁਣਦੇ ਹਾਂ", "asi-f": "ਸੁਣਦੀਆਂ ਹਾਂ", "tusi-m": "ਸੁਣਦੇ ਹੋ", "tusi-f": "ਸੁਣਦੀਆਂ ਹੋ", "ohpl-m": "ਸੁਣਦੇ ਹਨ", "ohpl-f": "ਸੁਣਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "suṇdā hāṁ", "main-f": "suṇdī hāṁ", "tu-m": "suṇdā haiṁ", "tu-f": "suṇdī haiṁ", "oh-m": "suṇdā hai", "oh-f": "suṇdī hai", "asi-m": "suṇde hāṁ", "asi-f": "suṇdīāṁ hāṁ", "tusi-m": "suṇde ho", "tusi-f": "suṇdīāṁ ho", "ohpl-m": "suṇde han", "ohpl-f": "suṇdīāṁ han" }
+    - word: "pa-1025"
+      forms: { "main-m": "ਬੋਲਦਾ ਹਾਂ", "main-f": "ਬੋਲਦੀ ਹਾਂ", "tu-m": "ਬੋਲਦਾ ਹੈਂ", "tu-f": "ਬੋਲਦੀ ਹੈਂ", "oh-m": "ਬੋਲਦਾ ਹੈ", "oh-f": "ਬੋਲਦੀ ਹੈ", "asi-m": "ਬੋਲਦੇ ਹਾਂ", "asi-f": "ਬੋਲਦੀਆਂ ਹਾਂ", "tusi-m": "ਬੋਲਦੇ ਹੋ", "tusi-f": "ਬੋਲਦੀਆਂ ਹੋ", "ohpl-m": "ਬੋਲਦੇ ਹਨ", "ohpl-f": "ਬੋਲਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "boldā hāṁ", "main-f": "boldī hāṁ", "tu-m": "boldā haiṁ", "tu-f": "boldī haiṁ", "oh-m": "boldā hai", "oh-f": "boldī hai", "asi-m": "bolde hāṁ", "asi-f": "boldīāṁ hāṁ", "tusi-m": "bolde ho", "tusi-f": "boldīāṁ ho", "ohpl-m": "bolde han", "ohpl-f": "boldīāṁ han" }
+    - word: "pa-1026"
+      forms: { "main-m": "ਕਹਿੰਦਾ ਹਾਂ", "main-f": "ਕਹਿੰਦੀ ਹਾਂ", "tu-m": "ਕਹਿੰਦਾ ਹੈਂ", "tu-f": "ਕਹਿੰਦੀ ਹੈਂ", "oh-m": "ਕਹਿੰਦਾ ਹੈ", "oh-f": "ਕਹਿੰਦੀ ਹੈ", "asi-m": "ਕਹਿੰਦੇ ਹਾਂ", "asi-f": "ਕਹਿੰਦੀਆਂ ਹਾਂ", "tusi-m": "ਕਹਿੰਦੇ ਹੋ", "tusi-f": "ਕਹਿੰਦੀਆਂ ਹੋ", "ohpl-m": "ਕਹਿੰਦੇ ਹਨ", "ohpl-f": "ਕਹਿੰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "kahindā hāṁ", "main-f": "kahindī hāṁ", "tu-m": "kahindā haiṁ", "tu-f": "kahindī haiṁ", "oh-m": "kahindā hai", "oh-f": "kahindī hai", "asi-m": "kahinde hāṁ", "asi-f": "kahindīāṁ hāṁ", "tusi-m": "kahinde ho", "tusi-f": "kahindīāṁ ho", "ohpl-m": "kahinde han", "ohpl-f": "kahindīāṁ han" }
+    - word: "pa-1027"
+      forms: { "main-m": "ਪੁੱਛਦਾ ਹਾਂ", "main-f": "ਪੁੱਛਦੀ ਹਾਂ", "tu-m": "ਪੁੱਛਦਾ ਹੈਂ", "tu-f": "ਪੁੱਛਦੀ ਹੈਂ", "oh-m": "ਪੁੱਛਦਾ ਹੈ", "oh-f": "ਪੁੱਛਦੀ ਹੈ", "asi-m": "ਪੁੱਛਦੇ ਹਾਂ", "asi-f": "ਪੁੱਛਦੀਆਂ ਹਾਂ", "tusi-m": "ਪੁੱਛਦੇ ਹੋ", "tusi-f": "ਪੁੱਛਦੀਆਂ ਹੋ", "ohpl-m": "ਪੁੱਛਦੇ ਹਨ", "ohpl-f": "ਪੁੱਛਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "pucchdā hāṁ", "main-f": "pucchdī hāṁ", "tu-m": "pucchdā haiṁ", "tu-f": "pucchdī haiṁ", "oh-m": "pucchdā hai", "oh-f": "pucchdī hai", "asi-m": "pucchde hāṁ", "asi-f": "pucchdīāṁ hāṁ", "tusi-m": "pucchde ho", "tusi-f": "pucchdīāṁ ho", "ohpl-m": "pucchde han", "ohpl-f": "pucchdīāṁ han" }
+    - word: "pa-1028"
+      forms: { "main-m": "ਜਾਣਦਾ ਹਾਂ", "main-f": "ਜਾਣਦੀ ਹਾਂ", "tu-m": "ਜਾਣਦਾ ਹੈਂ", "tu-f": "ਜਾਣਦੀ ਹੈਂ", "oh-m": "ਜਾਣਦਾ ਹੈ", "oh-f": "ਜਾਣਦੀ ਹੈ", "asi-m": "ਜਾਣਦੇ ਹਾਂ", "asi-f": "ਜਾਣਦੀਆਂ ਹਾਂ", "tusi-m": "ਜਾਣਦੇ ਹੋ", "tusi-f": "ਜਾਣਦੀਆਂ ਹੋ", "ohpl-m": "ਜਾਣਦੇ ਹਨ", "ohpl-f": "ਜਾਣਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "jāṇdā hāṁ", "main-f": "jāṇdī hāṁ", "tu-m": "jāṇdā haiṁ", "tu-f": "jāṇdī haiṁ", "oh-m": "jāṇdā hai", "oh-f": "jāṇdī hai", "asi-m": "jāṇde hāṁ", "asi-f": "jāṇdīāṁ hāṁ", "tusi-m": "jāṇde ho", "tusi-f": "jāṇdīāṁ ho", "ohpl-m": "jāṇde han", "ohpl-f": "jāṇdīāṁ han" }
+    - word: "pa-1029"
+      forms: { "main-m": "ਸਮਝਦਾ ਹਾਂ", "main-f": "ਸਮਝਦੀ ਹਾਂ", "tu-m": "ਸਮਝਦਾ ਹੈਂ", "tu-f": "ਸਮਝਦੀ ਹੈਂ", "oh-m": "ਸਮਝਦਾ ਹੈ", "oh-f": "ਸਮਝਦੀ ਹੈ", "asi-m": "ਸਮਝਦੇ ਹਾਂ", "asi-f": "ਸਮਝਦੀਆਂ ਹਾਂ", "tusi-m": "ਸਮਝਦੇ ਹੋ", "tusi-f": "ਸਮਝਦੀਆਂ ਹੋ", "ohpl-m": "ਸਮਝਦੇ ਹਨ", "ohpl-f": "ਸਮਝਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "samjhdā hāṁ", "main-f": "samjhdī hāṁ", "tu-m": "samjhdā haiṁ", "tu-f": "samjhdī haiṁ", "oh-m": "samjhdā hai", "oh-f": "samjhdī hai", "asi-m": "samjhde hāṁ", "asi-f": "samjhdīāṁ hāṁ", "tusi-m": "samjhde ho", "tusi-f": "samjhdīāṁ ho", "ohpl-m": "samjhde han", "ohpl-f": "samjhdīāṁ han" }
+    - word: "pa-1030"
+      forms: { "main-m": "ਚਾਹੁੰਦਾ ਹਾਂ", "main-f": "ਚਾਹੁੰਦੀ ਹਾਂ", "tu-m": "ਚਾਹੁੰਦਾ ਹੈਂ", "tu-f": "ਚਾਹੁੰਦੀ ਹੈਂ", "oh-m": "ਚਾਹੁੰਦਾ ਹੈ", "oh-f": "ਚਾਹੁੰਦੀ ਹੈ", "asi-m": "ਚਾਹੁੰਦੇ ਹਾਂ", "asi-f": "ਚਾਹੁੰਦੀਆਂ ਹਾਂ", "tusi-m": "ਚਾਹੁੰਦੇ ਹੋ", "tusi-f": "ਚਾਹੁੰਦੀਆਂ ਹੋ", "ohpl-m": "ਚਾਹੁੰਦੇ ਹਨ", "ohpl-f": "ਚਾਹੁੰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "cāhundā hāṁ", "main-f": "cāhundī hāṁ", "tu-m": "cāhundā haiṁ", "tu-f": "cāhundī haiṁ", "oh-m": "cāhundā hai", "oh-f": "cāhundī hai", "asi-m": "cāhunde hāṁ", "asi-f": "cāhundīāṁ hāṁ", "tusi-m": "cāhunde ho", "tusi-f": "cāhundīāṁ ho", "ohpl-m": "cāhunde han", "ohpl-f": "cāhundīāṁ han" }
+    - word: "pa-1031"
+      forms: { "main-m": "ਰਹਿੰਦਾ ਹਾਂ", "main-f": "ਰਹਿੰਦੀ ਹਾਂ", "tu-m": "ਰਹਿੰਦਾ ਹੈਂ", "tu-f": "ਰਹਿੰਦੀ ਹੈਂ", "oh-m": "ਰਹਿੰਦਾ ਹੈ", "oh-f": "ਰਹਿੰਦੀ ਹੈ", "asi-m": "ਰਹਿੰਦੇ ਹਾਂ", "asi-f": "ਰਹਿੰਦੀਆਂ ਹਾਂ", "tusi-m": "ਰਹਿੰਦੇ ਹੋ", "tusi-f": "ਰਹਿੰਦੀਆਂ ਹੋ", "ohpl-m": "ਰਹਿੰਦੇ ਹਨ", "ohpl-f": "ਰਹਿੰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "rahindā hāṁ", "main-f": "rahindī hāṁ", "tu-m": "rahindā haiṁ", "tu-f": "rahindī haiṁ", "oh-m": "rahindā hai", "oh-f": "rahindī hai", "asi-m": "rahinde hāṁ", "asi-f": "rahindīāṁ hāṁ", "tusi-m": "rahinde ho", "tusi-f": "rahindīāṁ ho", "ohpl-m": "rahinde han", "ohpl-f": "rahindīāṁ han" }
+    - word: "pa-1032"
+      forms: { "main-m": "ਬੈਠਦਾ ਹਾਂ", "main-f": "ਬੈਠਦੀ ਹਾਂ", "tu-m": "ਬੈਠਦਾ ਹੈਂ", "tu-f": "ਬੈਠਦੀ ਹੈਂ", "oh-m": "ਬੈਠਦਾ ਹੈ", "oh-f": "ਬੈਠਦੀ ਹੈ", "asi-m": "ਬੈਠਦੇ ਹਾਂ", "asi-f": "ਬੈਠਦੀਆਂ ਹਾਂ", "tusi-m": "ਬੈਠਦੇ ਹੋ", "tusi-f": "ਬੈਠਦੀਆਂ ਹੋ", "ohpl-m": "ਬੈਠਦੇ ਹਨ", "ohpl-f": "ਬੈਠਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "baiṭhdā hāṁ", "main-f": "baiṭhdī hāṁ", "tu-m": "baiṭhdā haiṁ", "tu-f": "baiṭhdī haiṁ", "oh-m": "baiṭhdā hai", "oh-f": "baiṭhdī hai", "asi-m": "baiṭhde hāṁ", "asi-f": "baiṭhdīāṁ hāṁ", "tusi-m": "baiṭhde ho", "tusi-f": "baiṭhdīāṁ ho", "ohpl-m": "baiṭhde han", "ohpl-f": "baiṭhdīāṁ han" }
+    - word: "pa-1033"
+      forms: { "main-m": "ਉੱਠਦਾ ਹਾਂ", "main-f": "ਉੱਠਦੀ ਹਾਂ", "tu-m": "ਉੱਠਦਾ ਹੈਂ", "tu-f": "ਉੱਠਦੀ ਹੈਂ", "oh-m": "ਉੱਠਦਾ ਹੈ", "oh-f": "ਉੱਠਦੀ ਹੈ", "asi-m": "ਉੱਠਦੇ ਹਾਂ", "asi-f": "ਉੱਠਦੀਆਂ ਹਾਂ", "tusi-m": "ਉੱਠਦੇ ਹੋ", "tusi-f": "ਉੱਠਦੀਆਂ ਹੋ", "ohpl-m": "ਉੱਠਦੇ ਹਨ", "ohpl-f": "ਉੱਠਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "uṭṭhdā hāṁ", "main-f": "uṭṭhdī hāṁ", "tu-m": "uṭṭhdā haiṁ", "tu-f": "uṭṭhdī haiṁ", "oh-m": "uṭṭhdā hai", "oh-f": "uṭṭhdī hai", "asi-m": "uṭṭhde hāṁ", "asi-f": "uṭṭhdīāṁ hāṁ", "tusi-m": "uṭṭhde ho", "tusi-f": "uṭṭhdīāṁ ho", "ohpl-m": "uṭṭhde han", "ohpl-f": "uṭṭhdīāṁ han" }
+    - word: "pa-1034"
+      forms: { "main-m": "ਸੌਂਦਾ ਹਾਂ", "main-f": "ਸੌਂਦੀ ਹਾਂ", "tu-m": "ਸੌਂਦਾ ਹੈਂ", "tu-f": "ਸੌਂਦੀ ਹੈਂ", "oh-m": "ਸੌਂਦਾ ਹੈ", "oh-f": "ਸੌਂਦੀ ਹੈ", "asi-m": "ਸੌਂਦੇ ਹਾਂ", "asi-f": "ਸੌਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਸੌਂਦੇ ਹੋ", "tusi-f": "ਸੌਂਦੀਆਂ ਹੋ", "ohpl-m": "ਸੌਂਦੇ ਹਨ", "ohpl-f": "ਸੌਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "sauṁdā hāṁ", "main-f": "sauṁdī hāṁ", "tu-m": "sauṁdā haiṁ", "tu-f": "sauṁdī haiṁ", "oh-m": "sauṁdā hai", "oh-f": "sauṁdī hai", "asi-m": "sauṁde hāṁ", "asi-f": "sauṁdīāṁ hāṁ", "tusi-m": "sauṁde ho", "tusi-f": "sauṁdīāṁ ho", "ohpl-m": "sauṁde han", "ohpl-f": "sauṁdīāṁ han" }
+    - word: "pa-1035"
+      forms: { "main-m": "ਚੱਲਦਾ ਹਾਂ", "main-f": "ਚੱਲਦੀ ਹਾਂ", "tu-m": "ਚੱਲਦਾ ਹੈਂ", "tu-f": "ਚੱਲਦੀ ਹੈਂ", "oh-m": "ਚੱਲਦਾ ਹੈ", "oh-f": "ਚੱਲਦੀ ਹੈ", "asi-m": "ਚੱਲਦੇ ਹਾਂ", "asi-f": "ਚੱਲਦੀਆਂ ਹਾਂ", "tusi-m": "ਚੱਲਦੇ ਹੋ", "tusi-f": "ਚੱਲਦੀਆਂ ਹੋ", "ohpl-m": "ਚੱਲਦੇ ਹਨ", "ohpl-f": "ਚੱਲਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "calldā hāṁ", "main-f": "calldī hāṁ", "tu-m": "calldā haiṁ", "tu-f": "calldī haiṁ", "oh-m": "calldā hai", "oh-f": "calldī hai", "asi-m": "callde hāṁ", "asi-f": "calldīāṁ hāṁ", "tusi-m": "callde ho", "tusi-f": "calldīāṁ ho", "ohpl-m": "callde han", "ohpl-f": "calldīāṁ han" }
+    - word: "pa-1036"
+      forms: { "main-m": "ਲਿਖਦਾ ਹਾਂ", "main-f": "ਲਿਖਦੀ ਹਾਂ", "tu-m": "ਲਿਖਦਾ ਹੈਂ", "tu-f": "ਲਿਖਦੀ ਹੈਂ", "oh-m": "ਲਿਖਦਾ ਹੈ", "oh-f": "ਲਿਖਦੀ ਹੈ", "asi-m": "ਲਿਖਦੇ ਹਾਂ", "asi-f": "ਲਿਖਦੀਆਂ ਹਾਂ", "tusi-m": "ਲਿਖਦੇ ਹੋ", "tusi-f": "ਲਿਖਦੀਆਂ ਹੋ", "ohpl-m": "ਲਿਖਦੇ ਹਨ", "ohpl-f": "ਲਿਖਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "likhdā hāṁ", "main-f": "likhdī hāṁ", "tu-m": "likhdā haiṁ", "tu-f": "likhdī haiṁ", "oh-m": "likhdā hai", "oh-f": "likhdī hai", "asi-m": "likhde hāṁ", "asi-f": "likhdīāṁ hāṁ", "tusi-m": "likhde ho", "tusi-f": "likhdīāṁ ho", "ohpl-m": "likhde han", "ohpl-f": "likhdīāṁ han" }
+    - word: "pa-1037"
+      forms: { "main-m": "ਸਿੱਖਦਾ ਹਾਂ", "main-f": "ਸਿੱਖਦੀ ਹਾਂ", "tu-m": "ਸਿੱਖਦਾ ਹੈਂ", "tu-f": "ਸਿੱਖਦੀ ਹੈਂ", "oh-m": "ਸਿੱਖਦਾ ਹੈ", "oh-f": "ਸਿੱਖਦੀ ਹੈ", "asi-m": "ਸਿੱਖਦੇ ਹਾਂ", "asi-f": "ਸਿੱਖਦੀਆਂ ਹਾਂ", "tusi-m": "ਸਿੱਖਦੇ ਹੋ", "tusi-f": "ਸਿੱਖਦੀਆਂ ਹੋ", "ohpl-m": "ਸਿੱਖਦੇ ਹਨ", "ohpl-f": "ਸਿੱਖਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "sikkhdā hāṁ", "main-f": "sikkhdī hāṁ", "tu-m": "sikkhdā haiṁ", "tu-f": "sikkhdī haiṁ", "oh-m": "sikkhdā hai", "oh-f": "sikkhdī hai", "asi-m": "sikkhde hāṁ", "asi-f": "sikkhdīāṁ hāṁ", "tusi-m": "sikkhde ho", "tusi-f": "sikkhdīāṁ ho", "ohpl-m": "sikkhde han", "ohpl-f": "sikkhdīāṁ han" }
+    - word: "pa-1038"
+      forms: { "main-m": "ਮਿਲਦਾ ਹਾਂ", "main-f": "ਮਿਲਦੀ ਹਾਂ", "tu-m": "ਮਿਲਦਾ ਹੈਂ", "tu-f": "ਮਿਲਦੀ ਹੈਂ", "oh-m": "ਮਿਲਦਾ ਹੈ", "oh-f": "ਮਿਲਦੀ ਹੈ", "asi-m": "ਮਿਲਦੇ ਹਾਂ", "asi-f": "ਮਿਲਦੀਆਂ ਹਾਂ", "tusi-m": "ਮਿਲਦੇ ਹੋ", "tusi-f": "ਮਿਲਦੀਆਂ ਹੋ", "ohpl-m": "ਮਿਲਦੇ ਹਨ", "ohpl-f": "ਮਿਲਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "mildā hāṁ", "main-f": "mildī hāṁ", "tu-m": "mildā haiṁ", "tu-f": "mildī haiṁ", "oh-m": "mildā hai", "oh-f": "mildī hai", "asi-m": "milde hāṁ", "asi-f": "mildīāṁ hāṁ", "tusi-m": "milde ho", "tusi-f": "mildīāṁ ho", "ohpl-m": "milde han", "ohpl-f": "mildīāṁ han" }
+    - word: "pa-1039"
+      forms: { "main-m": "ਰੱਖਦਾ ਹਾਂ", "main-f": "ਰੱਖਦੀ ਹਾਂ", "tu-m": "ਰੱਖਦਾ ਹੈਂ", "tu-f": "ਰੱਖਦੀ ਹੈਂ", "oh-m": "ਰੱਖਦਾ ਹੈ", "oh-f": "ਰੱਖਦੀ ਹੈ", "asi-m": "ਰੱਖਦੇ ਹਾਂ", "asi-f": "ਰੱਖਦੀਆਂ ਹਾਂ", "tusi-m": "ਰੱਖਦੇ ਹੋ", "tusi-f": "ਰੱਖਦੀਆਂ ਹੋ", "ohpl-m": "ਰੱਖਦੇ ਹਨ", "ohpl-f": "ਰੱਖਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "rakkhdā hāṁ", "main-f": "rakkhdī hāṁ", "tu-m": "rakkhdā haiṁ", "tu-f": "rakkhdī haiṁ", "oh-m": "rakkhdā hai", "oh-f": "rakkhdī hai", "asi-m": "rakkhde hāṁ", "asi-f": "rakkhdīāṁ hāṁ", "tusi-m": "rakkhde ho", "tusi-f": "rakkhdīāṁ ho", "ohpl-m": "rakkhde han", "ohpl-f": "rakkhdīāṁ han" }
+    - word: "pa-1040"
+      forms: { "main-m": "ਹੱਸਦਾ ਹਾਂ", "main-f": "ਹੱਸਦੀ ਹਾਂ", "tu-m": "ਹੱਸਦਾ ਹੈਂ", "tu-f": "ਹੱਸਦੀ ਹੈਂ", "oh-m": "ਹੱਸਦਾ ਹੈ", "oh-f": "ਹੱਸਦੀ ਹੈ", "asi-m": "ਹੱਸਦੇ ਹਾਂ", "asi-f": "ਹੱਸਦੀਆਂ ਹਾਂ", "tusi-m": "ਹੱਸਦੇ ਹੋ", "tusi-f": "ਹੱਸਦੀਆਂ ਹੋ", "ohpl-m": "ਹੱਸਦੇ ਹਨ", "ohpl-f": "ਹੱਸਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "hassdā hāṁ", "main-f": "hassdī hāṁ", "tu-m": "hassdā haiṁ", "tu-f": "hassdī haiṁ", "oh-m": "hassdā hai", "oh-f": "hassdī hai", "asi-m": "hassde hāṁ", "asi-f": "hassdīāṁ hāṁ", "tusi-m": "hassde ho", "tusi-f": "hassdīāṁ ho", "ohpl-m": "hassde han", "ohpl-f": "hassdīāṁ han" }
+    - word: "pa-1041"
+      forms: { "main-m": "ਰੋਂਦਾ ਹਾਂ", "main-f": "ਰੋਂਦੀ ਹਾਂ", "tu-m": "ਰੋਂਦਾ ਹੈਂ", "tu-f": "ਰੋਂਦੀ ਹੈਂ", "oh-m": "ਰੋਂਦਾ ਹੈ", "oh-f": "ਰੋਂਦੀ ਹੈ", "asi-m": "ਰੋਂਦੇ ਹਾਂ", "asi-f": "ਰੋਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਰੋਂਦੇ ਹੋ", "tusi-f": "ਰੋਂਦੀਆਂ ਹੋ", "ohpl-m": "ਰੋਂਦੇ ਹਨ", "ohpl-f": "ਰੋਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "roṁdā hāṁ", "main-f": "roṁdī hāṁ", "tu-m": "roṁdā haiṁ", "tu-f": "roṁdī haiṁ", "oh-m": "roṁdā hai", "oh-f": "roṁdī hai", "asi-m": "roṁde hāṁ", "asi-f": "roṁdīāṁ hāṁ", "tusi-m": "roṁde ho", "tusi-f": "roṁdīāṁ ho", "ohpl-m": "roṁde han", "ohpl-f": "roṁdīāṁ han" }
+    - word: "pa-1042"
+      forms: { "main-m": "ਗਾਉਂਦਾ ਹਾਂ", "main-f": "ਗਾਉਂਦੀ ਹਾਂ", "tu-m": "ਗਾਉਂਦਾ ਹੈਂ", "tu-f": "ਗਾਉਂਦੀ ਹੈਂ", "oh-m": "ਗਾਉਂਦਾ ਹੈ", "oh-f": "ਗਾਉਂਦੀ ਹੈ", "asi-m": "ਗਾਉਂਦੇ ਹਾਂ", "asi-f": "ਗਾਉਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਗਾਉਂਦੇ ਹੋ", "tusi-f": "ਗਾਉਂਦੀਆਂ ਹੋ", "ohpl-m": "ਗਾਉਂਦੇ ਹਨ", "ohpl-f": "ਗਾਉਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "gāuṁdā hāṁ", "main-f": "gāuṁdī hāṁ", "tu-m": "gāuṁdā haiṁ", "tu-f": "gāuṁdī haiṁ", "oh-m": "gāuṁdā hai", "oh-f": "gāuṁdī hai", "asi-m": "gāuṁde hāṁ", "asi-f": "gāuṁdīāṁ hāṁ", "tusi-m": "gāuṁde ho", "tusi-f": "gāuṁdīāṁ ho", "ohpl-m": "gāuṁde han", "ohpl-f": "gāuṁdīāṁ han" }
+    - word: "pa-1043"
+      forms: { "main-m": "ਨੱਚਦਾ ਹਾਂ", "main-f": "ਨੱਚਦੀ ਹਾਂ", "tu-m": "ਨੱਚਦਾ ਹੈਂ", "tu-f": "ਨੱਚਦੀ ਹੈਂ", "oh-m": "ਨੱਚਦਾ ਹੈ", "oh-f": "ਨੱਚਦੀ ਹੈ", "asi-m": "ਨੱਚਦੇ ਹਾਂ", "asi-f": "ਨੱਚਦੀਆਂ ਹਾਂ", "tusi-m": "ਨੱਚਦੇ ਹੋ", "tusi-f": "ਨੱਚਦੀਆਂ ਹੋ", "ohpl-m": "ਨੱਚਦੇ ਹਨ", "ohpl-f": "ਨੱਚਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "naccdā hāṁ", "main-f": "naccdī hāṁ", "tu-m": "naccdā haiṁ", "tu-f": "naccdī haiṁ", "oh-m": "naccdā hai", "oh-f": "naccdī hai", "asi-m": "naccde hāṁ", "asi-f": "naccdīāṁ hāṁ", "tusi-m": "naccde ho", "tusi-f": "naccdīāṁ ho", "ohpl-m": "naccde han", "ohpl-f": "naccdīāṁ han" }
+    - word: "pa-1044"
+      forms: { "main-m": "ਸੋਚਦਾ ਹਾਂ", "main-f": "ਸੋਚਦੀ ਹਾਂ", "tu-m": "ਸੋਚਦਾ ਹੈਂ", "tu-f": "ਸੋਚਦੀ ਹੈਂ", "oh-m": "ਸੋਚਦਾ ਹੈ", "oh-f": "ਸੋਚਦੀ ਹੈ", "asi-m": "ਸੋਚਦੇ ਹਾਂ", "asi-f": "ਸੋਚਦੀਆਂ ਹਾਂ", "tusi-m": "ਸੋਚਦੇ ਹੋ", "tusi-f": "ਸੋਚਦੀਆਂ ਹੋ", "ohpl-m": "ਸੋਚਦੇ ਹਨ", "ohpl-f": "ਸੋਚਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "socdā hāṁ", "main-f": "socdī hāṁ", "tu-m": "socdā haiṁ", "tu-f": "socdī haiṁ", "oh-m": "socdā hai", "oh-f": "socdī hai", "asi-m": "socde hāṁ", "asi-f": "socdīāṁ hāṁ", "tusi-m": "socde ho", "tusi-f": "socdīāṁ ho", "ohpl-m": "socde han", "ohpl-f": "socdīāṁ han" }
+    - word: "pa-1045"
+      forms: { "main-m": "ਭੁੱਲਦਾ ਹਾਂ", "main-f": "ਭੁੱਲਦੀ ਹਾਂ", "tu-m": "ਭੁੱਲਦਾ ਹੈਂ", "tu-f": "ਭੁੱਲਦੀ ਹੈਂ", "oh-m": "ਭੁੱਲਦਾ ਹੈ", "oh-f": "ਭੁੱਲਦੀ ਹੈ", "asi-m": "ਭੁੱਲਦੇ ਹਾਂ", "asi-f": "ਭੁੱਲਦੀਆਂ ਹਾਂ", "tusi-m": "ਭੁੱਲਦੇ ਹੋ", "tusi-f": "ਭੁੱਲਦੀਆਂ ਹੋ", "ohpl-m": "ਭੁੱਲਦੇ ਹਨ", "ohpl-f": "ਭੁੱਲਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "bhulldā hāṁ", "main-f": "bhulldī hāṁ", "tu-m": "bhulldā haiṁ", "tu-f": "bhulldī haiṁ", "oh-m": "bhulldā hai", "oh-f": "bhulldī hai", "asi-m": "bhullde hāṁ", "asi-f": "bhulldīāṁ hāṁ", "tusi-m": "bhullde ho", "tusi-f": "bhulldīāṁ ho", "ohpl-m": "bhullde han", "ohpl-f": "bhulldīāṁ han" }
+    - word: "pa-1046"
+      forms: { "main-m": "ਦੱਸਦਾ ਹਾਂ", "main-f": "ਦੱਸਦੀ ਹਾਂ", "tu-m": "ਦੱਸਦਾ ਹੈਂ", "tu-f": "ਦੱਸਦੀ ਹੈਂ", "oh-m": "ਦੱਸਦਾ ਹੈ", "oh-f": "ਦੱਸਦੀ ਹੈ", "asi-m": "ਦੱਸਦੇ ਹਾਂ", "asi-f": "ਦੱਸਦੀਆਂ ਹਾਂ", "tusi-m": "ਦੱਸਦੇ ਹੋ", "tusi-f": "ਦੱਸਦੀਆਂ ਹੋ", "ohpl-m": "ਦੱਸਦੇ ਹਨ", "ohpl-f": "ਦੱਸਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "dassdā hāṁ", "main-f": "dassdī hāṁ", "tu-m": "dassdā haiṁ", "tu-f": "dassdī haiṁ", "oh-m": "dassdā hai", "oh-f": "dassdī hai", "asi-m": "dassde hāṁ", "asi-f": "dassdīāṁ hāṁ", "tusi-m": "dassde ho", "tusi-f": "dassdīāṁ ho", "ohpl-m": "dassde han", "ohpl-f": "dassdīāṁ han" }
+    - word: "pa-1047"
+      forms: { "main-m": "ਦੌੜਦਾ ਹਾਂ", "main-f": "ਦੌੜਦੀ ਹਾਂ", "tu-m": "ਦੌੜਦਾ ਹੈਂ", "tu-f": "ਦੌੜਦੀ ਹੈਂ", "oh-m": "ਦੌੜਦਾ ਹੈ", "oh-f": "ਦੌੜਦੀ ਹੈ", "asi-m": "ਦੌੜਦੇ ਹਾਂ", "asi-f": "ਦੌੜਦੀਆਂ ਹਾਂ", "tusi-m": "ਦੌੜਦੇ ਹੋ", "tusi-f": "ਦੌੜਦੀਆਂ ਹੋ", "ohpl-m": "ਦੌੜਦੇ ਹਨ", "ohpl-f": "ਦੌੜਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "dauṛdā hāṁ", "main-f": "dauṛdī hāṁ", "tu-m": "dauṛdā haiṁ", "tu-f": "dauṛdī haiṁ", "oh-m": "dauṛdā hai", "oh-f": "dauṛdī hai", "asi-m": "dauṛde hāṁ", "asi-f": "dauṛdīāṁ hāṁ", "tusi-m": "dauṛde ho", "tusi-f": "dauṛdīāṁ ho", "ohpl-m": "dauṛde han", "ohpl-f": "dauṛdīāṁ han" }
+    - word: "pa-1174"
+      forms: { "main-m": "ਖੇਡਦਾ ਹਾਂ", "main-f": "ਖੇਡਦੀ ਹਾਂ", "tu-m": "ਖੇਡਦਾ ਹੈਂ", "tu-f": "ਖੇਡਦੀ ਹੈਂ", "oh-m": "ਖੇਡਦਾ ਹੈ", "oh-f": "ਖੇਡਦੀ ਹੈ", "asi-m": "ਖੇਡਦੇ ਹਾਂ", "asi-f": "ਖੇਡਦੀਆਂ ਹਾਂ", "tusi-m": "ਖੇਡਦੇ ਹੋ", "tusi-f": "ਖੇਡਦੀਆਂ ਹੋ", "ohpl-m": "ਖੇਡਦੇ ਹਨ", "ohpl-f": "ਖੇਡਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "kheḍdā hāṁ", "main-f": "kheḍdī hāṁ", "tu-m": "kheḍdā haiṁ", "tu-f": "kheḍdī haiṁ", "oh-m": "kheḍdā hai", "oh-f": "kheḍdī hai", "asi-m": "kheḍde hāṁ", "asi-f": "kheḍdīāṁ hāṁ", "tusi-m": "kheḍde ho", "tusi-f": "kheḍdīāṁ ho", "ohpl-m": "kheḍde han", "ohpl-f": "kheḍdīāṁ han" }
+    - word: "pa-1175"
+      forms: { "main-m": "ਪਕਾਉਂਦਾ ਹਾਂ", "main-f": "ਪਕਾਉਂਦੀ ਹਾਂ", "tu-m": "ਪਕਾਉਂਦਾ ਹੈਂ", "tu-f": "ਪਕਾਉਂਦੀ ਹੈਂ", "oh-m": "ਪਕਾਉਂਦਾ ਹੈ", "oh-f": "ਪਕਾਉਂਦੀ ਹੈ", "asi-m": "ਪਕਾਉਂਦੇ ਹਾਂ", "asi-f": "ਪਕਾਉਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਪਕਾਉਂਦੇ ਹੋ", "tusi-f": "ਪਕਾਉਂਦੀਆਂ ਹੋ", "ohpl-m": "ਪਕਾਉਂਦੇ ਹਨ", "ohpl-f": "ਪਕਾਉਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "pakāuṁdā hāṁ", "main-f": "pakāuṁdī hāṁ", "tu-m": "pakāuṁdā haiṁ", "tu-f": "pakāuṁdī haiṁ", "oh-m": "pakāuṁdā hai", "oh-f": "pakāuṁdī hai", "asi-m": "pakāuṁde hāṁ", "asi-f": "pakāuṁdīāṁ hāṁ", "tusi-m": "pakāuṁde ho", "tusi-f": "pakāuṁdīāṁ ho", "ohpl-m": "pakāuṁde han", "ohpl-f": "pakāuṁdīāṁ han" }
+    - word: "pa-1176"
+      forms: { "main-m": "ਧੋਂਦਾ ਹਾਂ", "main-f": "ਧੋਂਦੀ ਹਾਂ", "tu-m": "ਧੋਂਦਾ ਹੈਂ", "tu-f": "ਧੋਂਦੀ ਹੈਂ", "oh-m": "ਧੋਂਦਾ ਹੈ", "oh-f": "ਧੋਂਦੀ ਹੈ", "asi-m": "ਧੋਂਦੇ ਹਾਂ", "asi-f": "ਧੋਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਧੋਂਦੇ ਹੋ", "tusi-f": "ਧੋਂਦੀਆਂ ਹੋ", "ohpl-m": "ਧੋਂਦੇ ਹਨ", "ohpl-f": "ਧੋਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "dhoṁdā hāṁ", "main-f": "dhoṁdī hāṁ", "tu-m": "dhoṁdā haiṁ", "tu-f": "dhoṁdī haiṁ", "oh-m": "dhoṁdā hai", "oh-f": "dhoṁdī hai", "asi-m": "dhoṁde hāṁ", "asi-f": "dhoṁdīāṁ hāṁ", "tusi-m": "dhoṁde ho", "tusi-f": "dhoṁdīāṁ ho", "ohpl-m": "dhoṁde han", "ohpl-f": "dhoṁdīāṁ han" }
+    - word: "pa-1177"
+      forms: { "main-m": "ਪਹਿਨਦਾ ਹਾਂ", "main-f": "ਪਹਿਨਦੀ ਹਾਂ", "tu-m": "ਪਹਿਨਦਾ ਹੈਂ", "tu-f": "ਪਹਿਨਦੀ ਹੈਂ", "oh-m": "ਪਹਿਨਦਾ ਹੈ", "oh-f": "ਪਹਿਨਦੀ ਹੈ", "asi-m": "ਪਹਿਨਦੇ ਹਾਂ", "asi-f": "ਪਹਿਨਦੀਆਂ ਹਾਂ", "tusi-m": "ਪਹਿਨਦੇ ਹੋ", "tusi-f": "ਪਹਿਨਦੀਆਂ ਹੋ", "ohpl-m": "ਪਹਿਨਦੇ ਹਨ", "ohpl-f": "ਪਹਿਨਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "pahindā hāṁ", "main-f": "pahindī hāṁ", "tu-m": "pahindā haiṁ", "tu-f": "pahindī haiṁ", "oh-m": "pahindā hai", "oh-f": "pahindī hai", "asi-m": "pahinde hāṁ", "asi-f": "pahindīāṁ hāṁ", "tusi-m": "pahinde ho", "tusi-f": "pahindīāṁ ho", "ohpl-m": "pahinde han", "ohpl-f": "pahindīāṁ han" }
+    - word: "pa-1178"
+      forms: { "main-m": "ਖ਼ਰੀਦਦਾ ਹਾਂ", "main-f": "ਖ਼ਰੀਦਦੀ ਹਾਂ", "tu-m": "ਖ਼ਰੀਦਦਾ ਹੈਂ", "tu-f": "ਖ਼ਰੀਦਦੀ ਹੈਂ", "oh-m": "ਖ਼ਰੀਦਦਾ ਹੈ", "oh-f": "ਖ਼ਰੀਦਦੀ ਹੈ", "asi-m": "ਖ਼ਰੀਦਦੇ ਹਾਂ", "asi-f": "ਖ਼ਰੀਦਦੀਆਂ ਹਾਂ", "tusi-m": "ਖ਼ਰੀਦਦੇ ਹੋ", "tusi-f": "ਖ਼ਰੀਦਦੀਆਂ ਹੋ", "ohpl-m": "ਖ਼ਰੀਦਦੇ ਹਨ", "ohpl-f": "ਖ਼ਰੀਦਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "k͟harīddā hāṁ", "main-f": "k͟harīddī hāṁ", "tu-m": "k͟harīddā haiṁ", "tu-f": "k͟harīddī haiṁ", "oh-m": "k͟harīddā hai", "oh-f": "k͟harīddī hai", "asi-m": "k͟harīdde hāṁ", "asi-f": "k͟harīddīāṁ hāṁ", "tusi-m": "k͟harīdde ho", "tusi-f": "k͟harīddīāṁ ho", "ohpl-m": "k͟harīdde han", "ohpl-f": "k͟harīddīāṁ han" }
+    - word: "pa-1179"
+      forms: { "main-m": "ਵੇਚਦਾ ਹਾਂ", "main-f": "ਵੇਚਦੀ ਹਾਂ", "tu-m": "ਵੇਚਦਾ ਹੈਂ", "tu-f": "ਵੇਚਦੀ ਹੈਂ", "oh-m": "ਵੇਚਦਾ ਹੈ", "oh-f": "ਵੇਚਦੀ ਹੈ", "asi-m": "ਵੇਚਦੇ ਹਾਂ", "asi-f": "ਵੇਚਦੀਆਂ ਹਾਂ", "tusi-m": "ਵੇਚਦੇ ਹੋ", "tusi-f": "ਵੇਚਦੀਆਂ ਹੋ", "ohpl-m": "ਵੇਚਦੇ ਹਨ", "ohpl-f": "ਵੇਚਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "vecdā hāṁ", "main-f": "vecdī hāṁ", "tu-m": "vecdā haiṁ", "tu-f": "vecdī haiṁ", "oh-m": "vecdā hai", "oh-f": "vecdī hai", "asi-m": "vecde hāṁ", "asi-f": "vecdīāṁ hāṁ", "tusi-m": "vecde ho", "tusi-f": "vecdīāṁ ho", "ohpl-m": "vecde han", "ohpl-f": "vecdīāṁ han" }
+    - word: "pa-1180"
+      forms: { "main-m": "ਫੜਦਾ ਹਾਂ", "main-f": "ਫੜਦੀ ਹਾਂ", "tu-m": "ਫੜਦਾ ਹੈਂ", "tu-f": "ਫੜਦੀ ਹੈਂ", "oh-m": "ਫੜਦਾ ਹੈ", "oh-f": "ਫੜਦੀ ਹੈ", "asi-m": "ਫੜਦੇ ਹਾਂ", "asi-f": "ਫੜਦੀਆਂ ਹਾਂ", "tusi-m": "ਫੜਦੇ ਹੋ", "tusi-f": "ਫੜਦੀਆਂ ਹੋ", "ohpl-m": "ਫੜਦੇ ਹਨ", "ohpl-f": "ਫੜਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "phaṛdā hāṁ", "main-f": "phaṛdī hāṁ", "tu-m": "phaṛdā haiṁ", "tu-f": "phaṛdī haiṁ", "oh-m": "phaṛdā hai", "oh-f": "phaṛdī hai", "asi-m": "phaṛde hāṁ", "asi-f": "phaṛdīāṁ hāṁ", "tusi-m": "phaṛde ho", "tusi-f": "phaṛdīāṁ ho", "ohpl-m": "phaṛde han", "ohpl-f": "phaṛdīāṁ han" }
+    - word: "pa-1181"
+      forms: { "main-m": "ਸੁੱਟਦਾ ਹਾਂ", "main-f": "ਸੁੱਟਦੀ ਹਾਂ", "tu-m": "ਸੁੱਟਦਾ ਹੈਂ", "tu-f": "ਸੁੱਟਦੀ ਹੈਂ", "oh-m": "ਸੁੱਟਦਾ ਹੈ", "oh-f": "ਸੁੱਟਦੀ ਹੈ", "asi-m": "ਸੁੱਟਦੇ ਹਾਂ", "asi-f": "ਸੁੱਟਦੀਆਂ ਹਾਂ", "tusi-m": "ਸੁੱਟਦੇ ਹੋ", "tusi-f": "ਸੁੱਟਦੀਆਂ ਹੋ", "ohpl-m": "ਸੁੱਟਦੇ ਹਨ", "ohpl-f": "ਸੁੱਟਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "suṭṭdā hāṁ", "main-f": "suṭṭdī hāṁ", "tu-m": "suṭṭdā haiṁ", "tu-f": "suṭṭdī haiṁ", "oh-m": "suṭṭdā hai", "oh-f": "suṭṭdī hai", "asi-m": "suṭṭde hāṁ", "asi-f": "suṭṭdīāṁ hāṁ", "tusi-m": "suṭṭde ho", "tusi-f": "suṭṭdīāṁ ho", "ohpl-m": "suṭṭde han", "ohpl-f": "suṭṭdīāṁ han" }
+    - word: "pa-1182"
+      forms: { "main-m": "ਡਿੱਗਦਾ ਹਾਂ", "main-f": "ਡਿੱਗਦੀ ਹਾਂ", "tu-m": "ਡਿੱਗਦਾ ਹੈਂ", "tu-f": "ਡਿੱਗਦੀ ਹੈਂ", "oh-m": "ਡਿੱਗਦਾ ਹੈ", "oh-f": "ਡਿੱਗਦੀ ਹੈ", "asi-m": "ਡਿੱਗਦੇ ਹਾਂ", "asi-f": "ਡਿੱਗਦੀਆਂ ਹਾਂ", "tusi-m": "ਡਿੱਗਦੇ ਹੋ", "tusi-f": "ਡਿੱਗਦੀਆਂ ਹੋ", "ohpl-m": "ਡਿੱਗਦੇ ਹਨ", "ohpl-f": "ਡਿੱਗਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "ḍiggdā hāṁ", "main-f": "ḍiggdī hāṁ", "tu-m": "ḍiggdā haiṁ", "tu-f": "ḍiggdī haiṁ", "oh-m": "ḍiggdā hai", "oh-f": "ḍiggdī hai", "asi-m": "ḍiggde hāṁ", "asi-f": "ḍiggdīāṁ hāṁ", "tusi-m": "ḍiggde ho", "tusi-f": "ḍiggdīāṁ ho", "ohpl-m": "ḍiggde han", "ohpl-f": "ḍiggdīāṁ han" }
+    - word: "pa-1183"
+      forms: { "main-m": "ਚੁੱਕਦਾ ਹਾਂ", "main-f": "ਚੁੱਕਦੀ ਹਾਂ", "tu-m": "ਚੁੱਕਦਾ ਹੈਂ", "tu-f": "ਚੁੱਕਦੀ ਹੈਂ", "oh-m": "ਚੁੱਕਦਾ ਹੈ", "oh-f": "ਚੁੱਕਦੀ ਹੈ", "asi-m": "ਚੁੱਕਦੇ ਹਾਂ", "asi-f": "ਚੁੱਕਦੀਆਂ ਹਾਂ", "tusi-m": "ਚੁੱਕਦੇ ਹੋ", "tusi-f": "ਚੁੱਕਦੀਆਂ ਹੋ", "ohpl-m": "ਚੁੱਕਦੇ ਹਨ", "ohpl-f": "ਚੁੱਕਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "cukkdā hāṁ", "main-f": "cukkdī hāṁ", "tu-m": "cukkdā haiṁ", "tu-f": "cukkdī haiṁ", "oh-m": "cukkdā hai", "oh-f": "cukkdī hai", "asi-m": "cukkde hāṁ", "asi-f": "cukkdīāṁ hāṁ", "tusi-m": "cukkde ho", "tusi-f": "cukkdīāṁ ho", "ohpl-m": "cukkde han", "ohpl-f": "cukkdīāṁ han" }
+    - word: "pa-1184"
+      forms: { "main-m": "ਖਿੱਚਦਾ ਹਾਂ", "main-f": "ਖਿੱਚਦੀ ਹਾਂ", "tu-m": "ਖਿੱਚਦਾ ਹੈਂ", "tu-f": "ਖਿੱਚਦੀ ਹੈਂ", "oh-m": "ਖਿੱਚਦਾ ਹੈ", "oh-f": "ਖਿੱਚਦੀ ਹੈ", "asi-m": "ਖਿੱਚਦੇ ਹਾਂ", "asi-f": "ਖਿੱਚਦੀਆਂ ਹਾਂ", "tusi-m": "ਖਿੱਚਦੇ ਹੋ", "tusi-f": "ਖਿੱਚਦੀਆਂ ਹੋ", "ohpl-m": "ਖਿੱਚਦੇ ਹਨ", "ohpl-f": "ਖਿੱਚਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "khiccdā hāṁ", "main-f": "khiccdī hāṁ", "tu-m": "khiccdā haiṁ", "tu-f": "khiccdī haiṁ", "oh-m": "khiccdā hai", "oh-f": "khiccdī hai", "asi-m": "khiccde hāṁ", "asi-f": "khiccdīāṁ hāṁ", "tusi-m": "khiccde ho", "tusi-f": "khiccdīāṁ ho", "ohpl-m": "khiccde han", "ohpl-f": "khiccdīāṁ han" }
+    - word: "pa-1185"
+      forms: { "main-m": "ਧੱਕਦਾ ਹਾਂ", "main-f": "ਧੱਕਦੀ ਹਾਂ", "tu-m": "ਧੱਕਦਾ ਹੈਂ", "tu-f": "ਧੱਕਦੀ ਹੈਂ", "oh-m": "ਧੱਕਦਾ ਹੈ", "oh-f": "ਧੱਕਦੀ ਹੈ", "asi-m": "ਧੱਕਦੇ ਹਾਂ", "asi-f": "ਧੱਕਦੀਆਂ ਹਾਂ", "tusi-m": "ਧੱਕਦੇ ਹੋ", "tusi-f": "ਧੱਕਦੀਆਂ ਹੋ", "ohpl-m": "ਧੱਕਦੇ ਹਨ", "ohpl-f": "ਧੱਕਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "dhakkdā hāṁ", "main-f": "dhakkdī hāṁ", "tu-m": "dhakkdā haiṁ", "tu-f": "dhakkdī haiṁ", "oh-m": "dhakkdā hai", "oh-f": "dhakkdī hai", "asi-m": "dhakkde hāṁ", "asi-f": "dhakkdīāṁ hāṁ", "tusi-m": "dhakkde ho", "tusi-f": "dhakkdīāṁ ho", "ohpl-m": "dhakkde han", "ohpl-f": "dhakkdīāṁ han" }
+    - word: "pa-1186"
+      forms: { "main-m": "ਕੱਟਦਾ ਹਾਂ", "main-f": "ਕੱਟਦੀ ਹਾਂ", "tu-m": "ਕੱਟਦਾ ਹੈਂ", "tu-f": "ਕੱਟਦੀ ਹੈਂ", "oh-m": "ਕੱਟਦਾ ਹੈ", "oh-f": "ਕੱਟਦੀ ਹੈ", "asi-m": "ਕੱਟਦੇ ਹਾਂ", "asi-f": "ਕੱਟਦੀਆਂ ਹਾਂ", "tusi-m": "ਕੱਟਦੇ ਹੋ", "tusi-f": "ਕੱਟਦੀਆਂ ਹੋ", "ohpl-m": "ਕੱਟਦੇ ਹਨ", "ohpl-f": "ਕੱਟਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "kaṭṭdā hāṁ", "main-f": "kaṭṭdī hāṁ", "tu-m": "kaṭṭdā haiṁ", "tu-f": "kaṭṭdī haiṁ", "oh-m": "kaṭṭdā hai", "oh-f": "kaṭṭdī hai", "asi-m": "kaṭṭde hāṁ", "asi-f": "kaṭṭdīāṁ hāṁ", "tusi-m": "kaṭṭde ho", "tusi-f": "kaṭṭdīāṁ ho", "ohpl-m": "kaṭṭde han", "ohpl-f": "kaṭṭdīāṁ han" }
+    - word: "pa-1187"
+      forms: { "main-m": "ਤੋੜਦਾ ਹਾਂ", "main-f": "ਤੋੜਦੀ ਹਾਂ", "tu-m": "ਤੋੜਦਾ ਹੈਂ", "tu-f": "ਤੋੜਦੀ ਹੈਂ", "oh-m": "ਤੋੜਦਾ ਹੈ", "oh-f": "ਤੋੜਦੀ ਹੈ", "asi-m": "ਤੋੜਦੇ ਹਾਂ", "asi-f": "ਤੋੜਦੀਆਂ ਹਾਂ", "tusi-m": "ਤੋੜਦੇ ਹੋ", "tusi-f": "ਤੋੜਦੀਆਂ ਹੋ", "ohpl-m": "ਤੋੜਦੇ ਹਨ", "ohpl-f": "ਤੋੜਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "toṛdā hāṁ", "main-f": "toṛdī hāṁ", "tu-m": "toṛdā haiṁ", "tu-f": "toṛdī haiṁ", "oh-m": "toṛdā hai", "oh-f": "toṛdī hai", "asi-m": "toṛde hāṁ", "asi-f": "toṛdīāṁ hāṁ", "tusi-m": "toṛde ho", "tusi-f": "toṛdīāṁ ho", "ohpl-m": "toṛde han", "ohpl-f": "toṛdīāṁ han" }
+    - word: "pa-1188"
+      forms: { "main-m": "ਬਣਾਉਂਦਾ ਹਾਂ", "main-f": "ਬਣਾਉਂਦੀ ਹਾਂ", "tu-m": "ਬਣਾਉਂਦਾ ਹੈਂ", "tu-f": "ਬਣਾਉਂਦੀ ਹੈਂ", "oh-m": "ਬਣਾਉਂਦਾ ਹੈ", "oh-f": "ਬਣਾਉਂਦੀ ਹੈ", "asi-m": "ਬਣਾਉਂਦੇ ਹਾਂ", "asi-f": "ਬਣਾਉਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਬਣਾਉਂਦੇ ਹੋ", "tusi-f": "ਬਣਾਉਂਦੀਆਂ ਹੋ", "ohpl-m": "ਬਣਾਉਂਦੇ ਹਨ", "ohpl-f": "ਬਣਾਉਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "baṇāuṁdā hāṁ", "main-f": "baṇāuṁdī hāṁ", "tu-m": "baṇāuṁdā haiṁ", "tu-f": "baṇāuṁdī haiṁ", "oh-m": "baṇāuṁdā hai", "oh-f": "baṇāuṁdī hai", "asi-m": "baṇāuṁde hāṁ", "asi-f": "baṇāuṁdīāṁ hāṁ", "tusi-m": "baṇāuṁde ho", "tusi-f": "baṇāuṁdīāṁ ho", "ohpl-m": "baṇāuṁde han", "ohpl-f": "baṇāuṁdīāṁ han" }
+    - word: "pa-1189"
+      forms: { "main-m": "ਲੱਭਦਾ ਹਾਂ", "main-f": "ਲੱਭਦੀ ਹਾਂ", "tu-m": "ਲੱਭਦਾ ਹੈਂ", "tu-f": "ਲੱਭਦੀ ਹੈਂ", "oh-m": "ਲੱਭਦਾ ਹੈ", "oh-f": "ਲੱਭਦੀ ਹੈ", "asi-m": "ਲੱਭਦੇ ਹਾਂ", "asi-f": "ਲੱਭਦੀਆਂ ਹਾਂ", "tusi-m": "ਲੱਭਦੇ ਹੋ", "tusi-f": "ਲੱਭਦੀਆਂ ਹੋ", "ohpl-m": "ਲੱਭਦੇ ਹਨ", "ohpl-f": "ਲੱਭਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "labbhdā hāṁ", "main-f": "labbhdī hāṁ", "tu-m": "labbhdā haiṁ", "tu-f": "labbhdī haiṁ", "oh-m": "labbhdā hai", "oh-f": "labbhdī hai", "asi-m": "labbhde hāṁ", "asi-f": "labbhdīāṁ hāṁ", "tusi-m": "labbhde ho", "tusi-f": "labbhdīāṁ ho", "ohpl-m": "labbhde han", "ohpl-f": "labbhdīāṁ han" }
+    - word: "pa-1190"
+      forms: { "main-m": "ਗੁਆਉਂਦਾ ਹਾਂ", "main-f": "ਗੁਆਉਂਦੀ ਹਾਂ", "tu-m": "ਗੁਆਉਂਦਾ ਹੈਂ", "tu-f": "ਗੁਆਉਂਦੀ ਹੈਂ", "oh-m": "ਗੁਆਉਂਦਾ ਹੈ", "oh-f": "ਗੁਆਉਂਦੀ ਹੈ", "asi-m": "ਗੁਆਉਂਦੇ ਹਾਂ", "asi-f": "ਗੁਆਉਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਗੁਆਉਂਦੇ ਹੋ", "tusi-f": "ਗੁਆਉਂਦੀਆਂ ਹੋ", "ohpl-m": "ਗੁਆਉਂਦੇ ਹਨ", "ohpl-f": "ਗੁਆਉਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "guāuṁdā hāṁ", "main-f": "guāuṁdī hāṁ", "tu-m": "guāuṁdā haiṁ", "tu-f": "guāuṁdī haiṁ", "oh-m": "guāuṁdā hai", "oh-f": "guāuṁdī hai", "asi-m": "guāuṁde hāṁ", "asi-f": "guāuṁdīāṁ hāṁ", "tusi-m": "guāuṁde ho", "tusi-f": "guāuṁdīāṁ ho", "ohpl-m": "guāuṁde han", "ohpl-f": "guāuṁdīāṁ han" }
+    - word: "pa-1191"
+      forms: { "main-m": "ਉਡੀਕਦਾ ਹਾਂ", "main-f": "ਉਡੀਕਦੀ ਹਾਂ", "tu-m": "ਉਡੀਕਦਾ ਹੈਂ", "tu-f": "ਉਡੀਕਦੀ ਹੈਂ", "oh-m": "ਉਡੀਕਦਾ ਹੈ", "oh-f": "ਉਡੀਕਦੀ ਹੈ", "asi-m": "ਉਡੀਕਦੇ ਹਾਂ", "asi-f": "ਉਡੀਕਦੀਆਂ ਹਾਂ", "tusi-m": "ਉਡੀਕਦੇ ਹੋ", "tusi-f": "ਉਡੀਕਦੀਆਂ ਹੋ", "ohpl-m": "ਉਡੀਕਦੇ ਹਨ", "ohpl-f": "ਉਡੀਕਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "uḍīkdā hāṁ", "main-f": "uḍīkdī hāṁ", "tu-m": "uḍīkdā haiṁ", "tu-f": "uḍīkdī haiṁ", "oh-m": "uḍīkdā hai", "oh-f": "uḍīkdī hai", "asi-m": "uḍīkde hāṁ", "asi-f": "uḍīkdīāṁ hāṁ", "tusi-m": "uḍīkde ho", "tusi-f": "uḍīkdīāṁ ho", "ohpl-m": "uḍīkde han", "ohpl-f": "uḍīkdīāṁ han" }
+    - word: "pa-1192"
+      forms: { "main-m": "ਰੁਕਦਾ ਹਾਂ", "main-f": "ਰੁਕਦੀ ਹਾਂ", "tu-m": "ਰੁਕਦਾ ਹੈਂ", "tu-f": "ਰੁਕਦੀ ਹੈਂ", "oh-m": "ਰੁਕਦਾ ਹੈ", "oh-f": "ਰੁਕਦੀ ਹੈ", "asi-m": "ਰੁਕਦੇ ਹਾਂ", "asi-f": "ਰੁਕਦੀਆਂ ਹਾਂ", "tusi-m": "ਰੁਕਦੇ ਹੋ", "tusi-f": "ਰੁਕਦੀਆਂ ਹੋ", "ohpl-m": "ਰੁਕਦੇ ਹਨ", "ohpl-f": "ਰੁਕਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "rukdā hāṁ", "main-f": "rukdī hāṁ", "tu-m": "rukdā haiṁ", "tu-f": "rukdī haiṁ", "oh-m": "rukdā hai", "oh-f": "rukdī hai", "asi-m": "rukde hāṁ", "asi-f": "rukdīāṁ hāṁ", "tusi-m": "rukde ho", "tusi-f": "rukdīāṁ ho", "ohpl-m": "rukde han", "ohpl-f": "rukdīāṁ han" }
+    - word: "pa-1193"
+      forms: { "main-m": "ਪਹੁੰਚਦਾ ਹਾਂ", "main-f": "ਪਹੁੰਚਦੀ ਹਾਂ", "tu-m": "ਪਹੁੰਚਦਾ ਹੈਂ", "tu-f": "ਪਹੁੰਚਦੀ ਹੈਂ", "oh-m": "ਪਹੁੰਚਦਾ ਹੈ", "oh-f": "ਪਹੁੰਚਦੀ ਹੈ", "asi-m": "ਪਹੁੰਚਦੇ ਹਾਂ", "asi-f": "ਪਹੁੰਚਦੀਆਂ ਹਾਂ", "tusi-m": "ਪਹੁੰਚਦੇ ਹੋ", "tusi-f": "ਪਹੁੰਚਦੀਆਂ ਹੋ", "ohpl-m": "ਪਹੁੰਚਦੇ ਹਨ", "ohpl-f": "ਪਹੁੰਚਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "pahuñcdā hāṁ", "main-f": "pahuñcdī hāṁ", "tu-m": "pahuñcdā haiṁ", "tu-f": "pahuñcdī haiṁ", "oh-m": "pahuñcdā hai", "oh-f": "pahuñcdī hai", "asi-m": "pahuñcde hāṁ", "asi-f": "pahuñcdīāṁ hāṁ", "tusi-m": "pahuñcde ho", "tusi-f": "pahuñcdīāṁ ho", "ohpl-m": "pahuñcde han", "ohpl-f": "pahuñcdīāṁ han" }
+    - word: "pa-1194"
+      forms: { "main-m": "ਵਰਤਦਾ ਹਾਂ", "main-f": "ਵਰਤਦੀ ਹਾਂ", "tu-m": "ਵਰਤਦਾ ਹੈਂ", "tu-f": "ਵਰਤਦੀ ਹੈਂ", "oh-m": "ਵਰਤਦਾ ਹੈ", "oh-f": "ਵਰਤਦੀ ਹੈ", "asi-m": "ਵਰਤਦੇ ਹਾਂ", "asi-f": "ਵਰਤਦੀਆਂ ਹਾਂ", "tusi-m": "ਵਰਤਦੇ ਹੋ", "tusi-f": "ਵਰਤਦੀਆਂ ਹੋ", "ohpl-m": "ਵਰਤਦੇ ਹਨ", "ohpl-f": "ਵਰਤਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "vartdā hāṁ", "main-f": "vartdī hāṁ", "tu-m": "vartdā haiṁ", "tu-f": "vartdī haiṁ", "oh-m": "vartdā hai", "oh-f": "vartdī hai", "asi-m": "vartde hāṁ", "asi-f": "vartdīāṁ hāṁ", "tusi-m": "vartde ho", "tusi-f": "vartdīāṁ ho", "ohpl-m": "vartde han", "ohpl-f": "vartdīāṁ han" }
+    - word: "pa-1195"
+      forms: { "main-m": "ਬੁਲਾਉਂਦਾ ਹਾਂ", "main-f": "ਬੁਲਾਉਂਦੀ ਹਾਂ", "tu-m": "ਬੁਲਾਉਂਦਾ ਹੈਂ", "tu-f": "ਬੁਲਾਉਂਦੀ ਹੈਂ", "oh-m": "ਬੁਲਾਉਂਦਾ ਹੈ", "oh-f": "ਬੁਲਾਉਂਦੀ ਹੈ", "asi-m": "ਬੁਲਾਉਂਦੇ ਹਾਂ", "asi-f": "ਬੁਲਾਉਂਦੀਆਂ ਹਾਂ", "tusi-m": "ਬੁਲਾਉਂਦੇ ਹੋ", "tusi-f": "ਬੁਲਾਉਂਦੀਆਂ ਹੋ", "ohpl-m": "ਬੁਲਾਉਂਦੇ ਹਨ", "ohpl-f": "ਬੁਲਾਉਂਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "bulāuṁdā hāṁ", "main-f": "bulāuṁdī hāṁ", "tu-m": "bulāuṁdā haiṁ", "tu-f": "bulāuṁdī haiṁ", "oh-m": "bulāuṁdā hai", "oh-f": "bulāuṁdī hai", "asi-m": "bulāuṁde hāṁ", "asi-f": "bulāuṁdīāṁ hāṁ", "tusi-m": "bulāuṁde ho", "tusi-f": "bulāuṁdīāṁ ho", "ohpl-m": "bulāuṁde han", "ohpl-f": "bulāuṁdīāṁ han" }
+    - word: "pa-1196"
+      forms: { "main-m": "ਜਿੱਤਦਾ ਹਾਂ", "main-f": "ਜਿੱਤਦੀ ਹਾਂ", "tu-m": "ਜਿੱਤਦਾ ਹੈਂ", "tu-f": "ਜਿੱਤਦੀ ਹੈਂ", "oh-m": "ਜਿੱਤਦਾ ਹੈ", "oh-f": "ਜਿੱਤਦੀ ਹੈ", "asi-m": "ਜਿੱਤਦੇ ਹਾਂ", "asi-f": "ਜਿੱਤਦੀਆਂ ਹਾਂ", "tusi-m": "ਜਿੱਤਦੇ ਹੋ", "tusi-f": "ਜਿੱਤਦੀਆਂ ਹੋ", "ohpl-m": "ਜਿੱਤਦੇ ਹਨ", "ohpl-f": "ਜਿੱਤਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "jittdā hāṁ", "main-f": "jittdī hāṁ", "tu-m": "jittdā haiṁ", "tu-f": "jittdī haiṁ", "oh-m": "jittdā hai", "oh-f": "jittdī hai", "asi-m": "jittde hāṁ", "asi-f": "jittdīāṁ hāṁ", "tusi-m": "jittde ho", "tusi-f": "jittdīāṁ ho", "ohpl-m": "jittde han", "ohpl-f": "jittdīāṁ han" }
+    - word: "pa-1197"
+      forms: { "main-m": "ਹਾਰਦਾ ਹਾਂ", "main-f": "ਹਾਰਦੀ ਹਾਂ", "tu-m": "ਹਾਰਦਾ ਹੈਂ", "tu-f": "ਹਾਰਦੀ ਹੈਂ", "oh-m": "ਹਾਰਦਾ ਹੈ", "oh-f": "ਹਾਰਦੀ ਹੈ", "asi-m": "ਹਾਰਦੇ ਹਾਂ", "asi-f": "ਹਾਰਦੀਆਂ ਹਾਂ", "tusi-m": "ਹਾਰਦੇ ਹੋ", "tusi-f": "ਹਾਰਦੀਆਂ ਹੋ", "ohpl-m": "ਹਾਰਦੇ ਹਨ", "ohpl-f": "ਹਾਰਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "hārdā hāṁ", "main-f": "hārdī hāṁ", "tu-m": "hārdā haiṁ", "tu-f": "hārdī haiṁ", "oh-m": "hārdā hai", "oh-f": "hārdī hai", "asi-m": "hārde hāṁ", "asi-f": "hārdīāṁ hāṁ", "tusi-m": "hārde ho", "tusi-f": "hārdīāṁ ho", "ohpl-m": "hārde han", "ohpl-f": "hārdīāṁ han" }
+    - word: "pa-1198"
+      forms: { "main-m": "ਮੰਗਦਾ ਹਾਂ", "main-f": "ਮੰਗਦੀ ਹਾਂ", "tu-m": "ਮੰਗਦਾ ਹੈਂ", "tu-f": "ਮੰਗਦੀ ਹੈਂ", "oh-m": "ਮੰਗਦਾ ਹੈ", "oh-f": "ਮੰਗਦੀ ਹੈ", "asi-m": "ਮੰਗਦੇ ਹਾਂ", "asi-f": "ਮੰਗਦੀਆਂ ਹਾਂ", "tusi-m": "ਮੰਗਦੇ ਹੋ", "tusi-f": "ਮੰਗਦੀਆਂ ਹੋ", "ohpl-m": "ਮੰਗਦੇ ਹਨ", "ohpl-f": "ਮੰਗਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "maṅgdā hāṁ", "main-f": "maṅgdī hāṁ", "tu-m": "maṅgdā haiṁ", "tu-f": "maṅgdī haiṁ", "oh-m": "maṅgdā hai", "oh-f": "maṅgdī hai", "asi-m": "maṅgde hāṁ", "asi-f": "maṅgdīāṁ hāṁ", "tusi-m": "maṅgde ho", "tusi-f": "maṅgdīāṁ ho", "ohpl-m": "maṅgde han", "ohpl-f": "maṅgdīāṁ han" }
+    - word: "pa-1199"
+      forms: { "main-m": "ਖੜ੍ਹਦਾ ਹਾਂ", "main-f": "ਖੜ੍ਹਦੀ ਹਾਂ", "tu-m": "ਖੜ੍ਹਦਾ ਹੈਂ", "tu-f": "ਖੜ੍ਹਦੀ ਹੈਂ", "oh-m": "ਖੜ੍ਹਦਾ ਹੈ", "oh-f": "ਖੜ੍ਹਦੀ ਹੈ", "asi-m": "ਖੜ੍ਹਦੇ ਹਾਂ", "asi-f": "ਖੜ੍ਹਦੀਆਂ ਹਾਂ", "tusi-m": "ਖੜ੍ਹਦੇ ਹੋ", "tusi-f": "ਖੜ੍ਹਦੀਆਂ ਹੋ", "ohpl-m": "ਖੜ੍ਹਦੇ ਹਨ", "ohpl-f": "ਖੜ੍ਹਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "khaṛhdā hāṁ", "main-f": "khaṛhdī hāṁ", "tu-m": "khaṛhdā haiṁ", "tu-f": "khaṛhdī haiṁ", "oh-m": "khaṛhdā hai", "oh-f": "khaṛhdī hai", "asi-m": "khaṛhde hāṁ", "asi-f": "khaṛhdīāṁ hāṁ", "tusi-m": "khaṛhde ho", "tusi-f": "khaṛhdīāṁ ho", "ohpl-m": "khaṛhde han", "ohpl-f": "khaṛhdīāṁ han" }
+rules:
+  - id: "pa-rule-present-first"
+    slots: ["main-m", "main-f", "asi-m", "asi-f"]
+    words: [{ word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਦਾ ਹਾਂ", reading: "kardā hāṁ" }, { word: "ਕਰਦੀ ਹਾਂ", reading: "kardī hāṁ" }, { word: "ਜਾਣਾ", reading: "jāṇā" }, { word: "ਜਾਂਦਾ ਹਾਂ", reading: "jāṁdā hāṁ" }, { word: "ਕਰਦੇ ਹਾਂ", reading: "karde hāṁ" }, { word: "ਹਾਂ", reading: "hāṁ" }, { word: "-ਦਾ", reading: "-dā" }, { word: "-ਦੀ", reading: "-dī" }, { word: "-ਦੇ", reading: "-de" }, { word: "-ਦੀਆਂ", reading: "-dīāṁ" }]
+  - id: "pa-rule-present-second"
+    slots: ["tu-m", "tu-f", "tusi-m", "tusi-f"]
+    words: [{ word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਦਾ ਹੈਂ", reading: "kardā haiṁ" }, { word: "ਕਰਦੀ ਹੈਂ", reading: "kardī haiṁ" }, { word: "ਕਰਦੇ ਹੋ", reading: "karde ho" }, { word: "ਕਰਦੀਆਂ ਹੋ", reading: "kardīāṁ ho" }, { word: "ਹੈਂ", reading: "haiṁ" }, { word: "ਹੋ", reading: "ho" }, { word: "ਤੂੰ", reading: "tūṁ" }, { word: "ਤੁਸੀਂ", reading: "tusīṁ" }]
+  - id: "pa-rule-present-third"
+    slots: ["oh-m", "oh-f"]
+    words: [{ word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਦਾ ਹੈ", reading: "kardā hai" }, { word: "ਕਰਦੀ ਹੈ", reading: "kardī hai" }, { word: "ਹੈ", reading: "hai" }, { word: "ਉਹ", reading: "uh" }]
+  - id: "pa-rule-present-plural"
+    slots: ["ohpl-m", "ohpl-f"]
+    words: [{ word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਦੇ ਹਨ", reading: "karde han" }, { word: "ਕਰਦੀਆਂ ਹਨ", reading: "kardīāṁ han" }, { word: "ਹਨ", reading: "han" }, { word: "ਉਹ", reading: "uh" }]

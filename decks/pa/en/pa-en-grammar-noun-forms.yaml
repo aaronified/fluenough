@@ -1,0 +1,22 @@
+schema: 1
+id: "pa-en-grammar-noun-forms"
+kind: "layer"
+core: "pa-grammar-noun-forms"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nouns: more than one, and before a postposition"
+description: "Every noun the course teaches, in its plural and in the forms it takes before a postposition (a word like in, from or to that follows the noun): the oblique singular and the oblique plural. Names of languages and places, and words for stuff such as water, milk and tea, have no plural and are left out. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "form"
+  slots:
+    "pl": "plural"
+    "obl-sg": "singular, before a postposition"
+    "obl-pl": "plural, before a postposition"
+rules:
+  "pa-rule-plural":
+    name: "-ੇ (-e), -ਆਂ (-āṁ), -ਾਂ (-āṁ), -ਵਾਂ (-vāṁ): more than one"
+    explanation: "Punjabi nouns are masculine or feminine, and the plural depends on how the noun ends. A masculine noun in {12} changes it to {13}: {1}, boy, becomes {2}. A feminine noun in {14} adds {15}: {3}, girl, becomes {4}. Most other feminine nouns add {16}: {5}, woman, becomes {6}. A feminine noun in {12} adds {17}: {8}, language, becomes {9}, and {10}, mother, becomes {11}. A masculine noun that ends in a consonant does not change: {7}, house, is one house or many, and the verb and the other words show the number."
+  "pa-rule-oblique":
+    name: "-ੇ (-e), -ਿਆਂ (-iāṁ), -ਾਂ (-āṁ): before a postposition"
+    explanation: "Before a postposition such as {8}, to, or {9}, in, a noun takes its oblique form. A masculine noun in -ਾ (-ā) changes to {10} in the singular: {1}, boy, becomes {2}, as in {2} {8}. In the plural it takes {11}: {3}. Every other masculine noun takes {12} in the plural: {4}, house, becomes {5}, and stays {4} in the singular. A feminine noun does not change in the singular, and its plural is the same as the plural you already know: {6}, girl, stays {6}, and {7}, girls, stays {7}."

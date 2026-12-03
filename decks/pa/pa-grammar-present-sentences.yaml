@@ -1,0 +1,200 @@
+# Punjabi wave 3 (unit 25 (present)). Sentences composed by the builder from words the path teaches, each checked against the unit's tables. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-present-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3600"
+    target: "ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।"
+    reading: "maiṁ cāh pīṁdā hāṁ."
+    ipa: "mɛ̃ː tʃaː˥ piːnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਂਦਾ", ref: "pa-1020" }]
+  - id: "pa-3601"
+    target: "ਮੈਂ ਚਾਹ ਪੀਂਦੀ ਹਾਂ।"
+    reading: "maiṁ cāh pīṁdī hāṁ."
+    ipa: "mɛ̃ː tʃaː˥ piːnd̪iː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਂਦੀ", ref: "pa-1020" }]
+  - id: "pa-3602"
+    target: "ਤੂੰ ਕੀ ਖਾਂਦਾ ਹੈਂ?"
+    reading: "tūṁ kī khāṁdā haiṁ?"
+    ipa: "t̪ũː kiː kʰaːnd̪aː ɦɛ̃ː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-second"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖਾਂਦਾ", ref: "pa-1019" }, { word: "ਹੈਂ", ref: "pa-1016" }]
+  - id: "pa-3603"
+    target: "ਉਹ ਸਵੇਰੇ ਉੱਠਦਾ ਹੈ।"
+    reading: "uh savere uṭṭhdā hai."
+    ipa: "oː˥ səʋeːɾeː ʊʈʰːd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਠਦਾ", ref: "pa-1033" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3604"
+    target: "ਉਹ ਸਵੇਰੇ ਉੱਠਦੀ ਹੈ।"
+    reading: "uh savere uṭṭhdī hai."
+    ipa: "oː˥ səʋeːɾeː ʊʈʰːd̪iː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਠਦੀ", ref: "pa-1033" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3605"
+    target: "ਅਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹਾਂ।"
+    reading: "asīṁ pañjābī bolde hāṁ."
+    ipa: "əsĩː pəɲdʒaːbiː boːld̪eː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੋਲਦੇ", ref: "pa-1025" }]
+  - id: "pa-3606"
+    target: "ਤੁਸੀਂ ਕਿੱਥੇ ਰਹਿੰਦੇ ਹੋ?"
+    reading: "tusīṁ kitthe rahinde ho?"
+    ipa: "t̪ʊsĩː kɪt̪ʰːeː ɾɛː˥nd̪eː ɦoː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-second"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਰਹਿੰਦੇ", ref: "pa-1031" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-3607"
+    target: "ਉਹ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+    reading: "uh piṇḍ vicc rahinde han."
+    ipa: "oː˥ pɪɳɖ ʋɪtʃː ɾɛː˥nd̪eː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਰਹਿੰਦੇ", ref: "pa-1031" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3608"
+    target: "ਕੁੜੀਆਂ ਹਰ ਦਿਨ ਪੜ੍ਹਦੀਆਂ ਹਨ।"
+    reading: "kuṛīāṁ har din paṛhdīāṁ han."
+    ipa: "kʊɽiːãː ɦəɾ d̪ɪn pə˥ɽd̪iːãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਪੜ੍ਹਦੀਆਂ", ref: "pa-0060" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3609"
+    target: "ਕਿਸਾਨ ਸਵੇਰੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
+    reading: "kisān savere kamm kardā hai."
+    ipa: "kɪsaːn səʋeːɾeː kəmː kəɾd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3610"
+    target: "ਮਾਂ ਚਾਹ ਬਣਾਉਂਦੀ ਹੈ।"
+    reading: "māṁ cāh baṇāuṁdī hai."
+    ipa: "mãː tʃaː˥ bəɳaːʊnd̪iː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬਣਾਉਂਦੀ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3611"
+    target: "ਮੈਂ ਰਾਤ ਨੂੰ ਸੌਂਦਾ ਹਾਂ।"
+    reading: "maiṁ rāt nūṁ sauṁdā hāṁ."
+    ipa: "mɛ̃ː ɾaːt̪ nũː sɔːnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸੌਂਦਾ", ref: "pa-1034" }]
+  - id: "pa-3612"
+    target: "ਉਹ ਹਮੇਸ਼ਾ ਹੱਸਦਾ ਹੈ।"
+    reading: "uh hameśā hassdā hai."
+    ipa: "oː˥ ɦəmeːʃaː ɦəsːd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੱਸਦਾ", ref: "pa-1040" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3613"
+    target: "ਉਹ ਦੁੱਧ ਨਹੀਂ ਪੀਂਦੀ।"
+    reading: "uh duddh nahīṁ pīṁdī."
+    ipa: "oː˥ d̪ʊ˥d̪ː nəɦĩː piːnd̪iː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਂਦੀ", ref: "pa-1020" }]
+  - id: "pa-3614"
+    target: "ਕੀ ਤੂੰ ਪੰਜਾਬੀ ਸਮਝਦੀ ਹੈਂ?"
+    reading: "kī tūṁ pañjābī samjhdī haiṁ?"
+    ipa: "kiː t̪ũː pəɲdʒaːbiː sə˥mdʒd̪iː ɦɛ̃ː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-second"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਮਝਦੀ", ref: "pa-1029" }, { word: "ਹੈਂ", ref: "pa-1016" }]
+  - id: "pa-3615"
+    target: "ਅਸੀਂ ਹਰ ਹਫ਼ਤੇ ਮਿਲਦੇ ਹਾਂ।"
+    reading: "asīṁ har hafte milde hāṁ."
+    ipa: "əsĩː ɦəɾ ɦəft̪eː mɪld̪eː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਫ਼ਤੇ", ref: "pa-1150" }, { word: "ਮਿਲਦੇ", ref: "pa-1038" }]
+  - id: "pa-3616"
+    target: "ਮੁੰਡੇ ਪਾਣੀ ਪੀਂਦੇ ਹਨ।"
+    reading: "muṇḍe pāṇī pīṁde han."
+    ipa: "mʊɳɖeː paːɳiː piːnd̪eː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਪੀਂਦੇ", ref: "pa-1020" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3617"
+    target: "ਤੁਸੀਂ ਕੀ ਚਾਹੁੰਦੇ ਹੋ?"
+    reading: "tusīṁ kī cāhunde ho?"
+    ipa: "t̪ʊsĩː kiː tʃaːɦʊnd̪eː ɦoː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-second"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚਾਹੁੰਦੇ", ref: "pa-1030" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-3618"
+    target: "ਡਾਕਟਰ ਦਫ਼ਤਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
+    reading: "ḍākṭar daftar vicc hundā hai."
+    ipa: "ɖaːkʈəɾ d̪əft̪əɾ ʋɪtʃː ɦʊnd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੁੰਦਾ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3619"
+    target: "ਉਹ ਹਰ ਦਿਨ ਦੌੜਦਾ ਹੈ।"
+    reading: "uh har din dauṛdā hai."
+    ipa: "oː˥ ɦəɾ d̪ɪn d̪ɔːɽd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੌੜਦਾ", ref: "pa-1047" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3620"
+    target: "ਭਰਾ ਖੇਡਦਾ ਹੈ ਤੇ ਭੈਣ ਪੜ੍ਹਦੀ ਹੈ।"
+    reading: "bharā kheḍdā hai te bhaiṇ paṛhdī hai."
+    ipa: "pə˥˩ɾaː kʰeːɖd̪aː ɦɛː t̪eː pɛː˥˩ɳ pə˥ɽd̪iː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖੇਡਦਾ", ref: "pa-1174" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਪੜ੍ਹਦੀ", ref: "pa-0060" }]

@@ -1,0 +1,23 @@
+schema: 1
+id: "pa-en-grammar-adjective-forms"
+kind: "layer"
+core: "pa-grammar-adjective-forms"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adjectives: agreeing with the noun"
+description: "Every adjective the course teaches, in the forms it takes for more than one masculine noun, for a feminine noun, and before a postposition. An adjective in -ਾ (-ā) changes with the noun it describes; the others never change. The word for both has no singular and is left out. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "form"
+  slots:
+    "m-pl": "masculine plural, or singular before a postposition"
+    "f-sg": "feminine singular"
+    "f-pl": "feminine plural"
+    "m-obl-pl": "masculine plural, before a postposition"
+rules:
+  "pa-rule-gender-agreement":
+    name: "-ੀ (-ī), -ੀਆਂ (-īāṁ): a feminine noun"
+    explanation: "An adjective in {4} changes its ending to agree with the noun it describes. With a feminine noun it takes {5} for one and {6} for more than one: {1}, good, becomes {2} in {2} {7}, a good girl, and {3} in {3} {8}, good girls. An adjective that does not end in {4}, such as {9}, hot, stays the same for every noun."
+  "pa-rule-adjectives":
+    name: "-ੇ (-e), -ਿਆਂ (-iāṁ): masculine plural and before a postposition"
+    explanation: "With more than one masculine noun, and with a masculine singular noun that is followed by a postposition, an adjective in {4} changes to {5}: {1}, good, becomes {2}, as in {2} {7}, good boys. Before a postposition and a plural masculine noun it takes {6}: {3} {8} ਨੂੰ (nūṁ), to the good boys. An adjective that does not end in {4}, such as {9}, hot, or {10}, fast, stays the same."
