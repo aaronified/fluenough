@@ -5,7 +5,7 @@ core: "uk-location"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Location and place"
 license: "CC-BY-SA-4.0"
-description: "Place words and the small prepositions of place: the place, in, at, on, to, from, next to, between, above, under, in front of, inside, outside and at home. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+description: "Place words and the small prepositions of place: the place, in, at, on, to, from, next to, between, above, under, in front of, inside, outside and at home. Also opposite, nearby, nowhere, somewhere, everywhere, without, for, across and around. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -183,3 +183,77 @@ cards:
         bases:
           "Мама": "mom"
           "вдома": "at home"
+  "uk-2015":
+    native: "opposite, across the way"
+    notes:
+      "n1": "навпроти also works as a preposition before a noun, as in навпроти школи (opposite the school). Both uses mean 'opposite'."
+    examples:
+      "Він навпроти.":
+        native: "He is across the way."
+        bases:
+          "Він": "he"
+          "навпроти": "across the way"
+  "uk-2016":
+    native: "near, nearby, close by"
+    notes:
+      "n1": "поруч з кимсь means 'beside someone'; the з is used with it."
+    examples:
+      "Він поруч.":
+        native: "He is nearby."
+        bases:
+          "Він": "he"
+          "поруч": "nearby"
+  "uk-2017":
+    native: "nowhere"
+    notes:
+      "n1": "ніде is used with не: Я ніде не ба́чу means 'I can't see it anywhere'. Two negatives are normal in Ukrainian."
+    examples:
+      "Я ніде не бачу.":
+        native: "I can't see it anywhere."
+        bases:
+          "Я": "I"
+          "ніде": "nowhere"
+          "не": "not"
+          "бачу": "see"
+  "uk-2018":
+    native: "somewhere"
+    notes:
+      "n1": "десь is used for a place that is not known or not named: Він десь тут means 'he is somewhere here'."
+    examples:
+      "Він десь тут.":
+        native: "He is somewhere here."
+        bases:
+          "Він": "he"
+          "десь": "somewhere"
+          "тут": "here"
+  "uk-2019":
+    native: "everywhere"
+    notes:
+      "n1": "всюди and скрізь both mean 'everywhere'. The two are close in use."
+  "uk-2020":
+    native: "everywhere"
+    notes:
+      "n1": "скрізь is close in meaning to всюди. The dump also gives 'anywhere' for it."
+  "uk-2021":
+    native: "without"
+    notes:
+      "n1": "без means 'without' (not having something), as in без тебе (without you)."
+  "uk-2022":
+    native: "for"
+    notes:
+      "n1": "для means 'for', for a person or a purpose: Це для тебе means 'this is for you'."
+    examples:
+      "Це для тебе.":
+        native: "This is for you."
+        bases:
+          "Це": "this"
+          "для": "for"
+          "тебе": "you"
+  "uk-2023":
+    native: "across, over (from one side to the other)"
+    notes:
+      "n1": "через means 'across' or 'over' when you go from one side to the other. It also has 'through' and 'because of' senses in the dump."
+  "uk-2024":
+    native: "near, around"
+    notes:
+      "n1": "коло (near, around) has the same spelling as the noun коло (circle, wheel). Only the preposition is carded here."

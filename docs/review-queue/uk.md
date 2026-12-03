@@ -96,3 +96,5 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | unit-level | location | word | посеред was left out: the candidate report gives three stress variants and en.wiktionary has no entry for it; add it once its stress is confirmed | UK-2 | 2026-12-03 |
 | unit-level | time | word | п'ятниця left out: already carded in uk-sound-differences.yaml; the card there is kept, so the word is not repeated | UK-4 | 2026-12-03 |
 | uk-1953 | time | meaning | доба: the dump gives 'day, nychthemeron, day and night' first and 'time' and 'epoch' after; the card uses the 24-hour sense only, check it reads right for learners | UK-4 | 2026-12-03 |
+| uk-2015 | location | pos | навпроти: the dump has an adverb and a preposition with the same sense; only the adverb is carded, the preposition use is in the note | UK-4 | 2026-12-03 |
+| uk-2024 | location | meaning | коло: the preposition and the noun share the spelling and stress; the card is the preposition ('around, near'); check that a learner can tell them apart | UK-4 | 2026-12-03 |
