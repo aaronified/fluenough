@@ -1,0 +1,224 @@
+schema: 1
+id: "pa-en-about-me"
+kind: "layer"
+core: "pa-about-me"
+native:
+  code: "en"
+  iso639_3: "eng"
+  name: "English"
+name: "About me"
+description: "Words for telling someone about yourself: your name, age, country, languages and where you live. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "pa-1000":
+    native: "name"
+    notes:
+      n1: "ਨਾਮ (nām) is masculine, so it takes ਮੇਰਾ (merā), not ਮੇਰੀ (merī): ਮੇਰਾ ਨਾਮ (merā nām), my name. The shorter spelling ਨਾਂ (nāṁ) means the same and is said the same way."
+    examples:
+      "ਮੇਰਾ ਨਾਮ ਗੁਰਪ੍ਰੀਤ ਹੈ।":
+        native: "My name is Gurpreet."
+        bases:
+          "ਨਾਮ": "name"
+          "ਗੁਰਪ੍ਰੀਤ": "Gurpreet (a boy's name)"
+      "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?":
+        native: "What is your name?"
+        bases:
+          "ਨਾਮ": "name"
+  "pa-1001":
+    native: "age"
+    notes:
+      n1: "ਉਮਰ (umar) is feminine, so the words with it take the feminine form: ਮੇਰੀ ਉਮਰ (merī umar), my age; ਤੁਹਾਡੀ ਉਮਰ ਕਿੰਨੀ ਹੈ (tuhāḍī umar kinnī hai), how old are you (literally: how much is your age)."
+    examples:
+      "ਤੁਹਾਡੀ ਉਮਰ ਕਿੰਨੀ ਹੈ?":
+        native: "How old are you?"
+        bases:
+          "ਉਮਰ": "age"
+      "ਮੇਰੀ ਉਮਰ ਵੀਹ ਸਾਲ ਹੈ।":
+        native: "I am twenty years old."
+        bases:
+          "ਉਮਰ": "age"
+  "pa-0039":
+    notes:
+      w2: "The word for a year stays the same after a number: ਪੰਜ ਸਾਲ (pañj sāl), five years. ਸਾਲ (sāl, year) differs from ਸ਼ਾਲ (śāl, shawl) only by the dot under ਸ਼ (ś)."
+  "pa-1002":
+    native: "country"
+    notes:
+      n1: "ਦੇਸ਼ (deś) is masculine: ਮੇਰਾ ਦੇਸ਼ (merā deś), my country. The last letter ਸ਼ (ś) has a dot below and is said sh."
+    examples:
+      "ਭਾਰਤ ਮੇਰਾ ਦੇਸ਼ ਹੈ।":
+        native: "India is my country."
+        bases:
+          "ਦੇਸ਼": "country"
+      "ਤੁਹਾਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?":
+        native: "Which is your country?"
+        bases:
+          "ਦੇਸ਼": "country"
+  "pa-1003":
+    native: "language"
+    notes:
+      n1: "ਭਾਸ਼ਾ (bhāśā) is feminine: ਮੇਰੀ ਭਾਸ਼ਾ (merī bhāśā), my language. It starts with ਭ (bh), which at the start of a word is said p with a low tone."
+    examples:
+      "ਪੰਜਾਬੀ ਮੇਰੀ ਭਾਸ਼ਾ ਹੈ।":
+        native: "Punjabi is my language."
+        bases:
+          "ਭਾਸ਼ਾ": "language"
+      "ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?":
+        native: "Which is your language?"
+        bases:
+          "ਭਾਸ਼ਾ": "language"
+  "pa-1004":
+    native: "Punjabi (the language)"
+    notes:
+      n1: "As a language ਪੰਜਾਬੀ (pañjābī) is feminine, which is why ਮੈਨੂੰ ਪੰਜਾਬੀ ਆਉਂਦੀ ਹੈ (mainūṁ pañjābī āuṁdī hai) ends in the feminine ਆਉਂਦੀ (āuṁdī). It is also an adjective (ਪੰਜਾਬੀ ਮੁੰਡਾ (pañjābī muṇḍā), a Punjabi boy) and means a Punjabi person."
+    examples:
+      "ਮੈਂ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।":
+        native: "I speak Punjabi."
+        bases:
+          "ਪੰਜਾਬੀ": "Punjabi (the language)"
+      "ਕੀ ਤੁਸੀਂ ਪੰਜਾਬੀ ਪੜ੍ਹਦੇ ਹੋ?":
+        native: "Do you read Punjabi?"
+        bases:
+          "ਪੰਜਾਬੀ": "Punjabi (the language)"
+  "pa-1005":
+    native: "English (the language)"
+    notes:
+      n1: "Like ਪੰਜਾਬੀ (pañjābī), ਅੰਗਰੇਜ਼ੀ (aṅgrezī) is a feminine language name: ਮੈਨੂੰ ਅੰਗਰੇਜ਼ੀ ਆਉਂਦੀ ਹੈ (mainūṁ aṅgrezī āuṁdī hai), I know English. The letter ਜ਼ (z) has a dot below and is said z."
+    examples:
+      "ਮੈਨੂੰ ਅੰਗਰੇਜ਼ੀ ਆਉਂਦੀ ਹੈ।":
+        native: "I know English."
+        bases:
+          "ਅੰਗਰੇਜ਼ੀ": "English (the language)"
+      "ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਸਮਝਦੇ ਹੋ?":
+        native: "Do you understand English?"
+        bases:
+          "ਅੰਗਰੇਜ਼ੀ": "English (the language)"
+  "pa-1006":
+    native: "Punjab"
+    notes:
+      n1: "The name of the region. To say where you live or are from, use ਵਿੱਚ (vicc, in) or ਤੋਂ (toṁ, from): ਪੰਜਾਬ ਵਿੱਚ (pañjāb vicc), in Punjab."
+    examples:
+      "ਮੈਂ ਪੰਜਾਬ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।":
+        native: "I live in Punjab."
+        bases:
+          "ਪੰਜਾਬ": "Punjab"
+          "ਵਿੱਚ": "in"
+      "ਕੀ ਤੁਸੀਂ ਪੰਜਾਬ ਤੋਂ ਹੋ?":
+        native: "Are you from Punjab?"
+        bases:
+          "ਪੰਜਾਬ": "Punjab"
+          "ਤੋਂ": "from; since"
+  "pa-1007":
+    native: "India"
+    notes:
+      n1: "The name of the country, masculine. At the start of the word ਭ (bh) is said p with a low tone."
+    examples:
+      "ਮੈਂ ਭਾਰਤ ਤੋਂ ਹਾਂ।":
+        native: "I am from India."
+        bases:
+          "ਭਾਰਤ": "India"
+          "ਤੋਂ": "from; since"
+      "ਭਾਰਤ ਇੱਕ ਵੱਡਾ ਦੇਸ਼ ਹੈ।":
+        native: "India is a big country."
+        bases:
+          "ਭਾਰਤ": "India"
+  "pa-1008":
+    native: "student"
+    notes:
+      n1: "The word stays the same for a man or a boy. For a woman or a girl say ਵਿਦਿਆਰਥਣ (vidiārthaṇ)."
+    examples:
+      "ਮੈਂ ਵਿਦਿਆਰਥੀ ਹਾਂ।":
+        native: "I am a student."
+        bases:
+          "ਵਿਦਿਆਰਥੀ": "student"
+      "ਇਹ ਮੁੰਡਾ ਵਿਦਿਆਰਥੀ ਹੈ।":
+        native: "This boy is a student."
+        bases:
+          "ਵਿਦਿਆਰਥੀ": "student"
+  "pa-1009":
+    native: "teacher"
+    notes:
+      n1: "ਅਧਿਆਪਕ (adhiāpak) starts with ਅ (a) followed by ਧ (dh): ਧ (dh) in the middle of a word is said d, with the high tone on the vowel before it."
+    examples:
+      "ਉਹ ਅਧਿਆਪਕ ਹੈ।":
+        native: "He is a teacher."
+        bases:
+          "ਅਧਿਆਪਕ": "teacher"
+      "ਮੇਰਾ ਅਧਿਆਪਕ ਚੰਗਾ ਹੈ।":
+        native: "My teacher is good."
+        bases:
+          "ਅਧਿਆਪਕ": "teacher"
+  "pa-1010":
+    native: "village"
+    notes:
+      n1: "A village in the countryside; ਪਿੰਡ ਵਿੱਚ (piṇḍ vicc) is \"in the village\". Many Punjabis say where their family comes from by naming their ਪਿੰਡ (piṇḍ)."
+    examples:
+      "ਮੇਰਾ ਪਿੰਡ ਛੋਟਾ ਹੈ।":
+        native: "My village is small."
+        bases:
+          "ਪਿੰਡ": "village"
+      "ਮੈਂ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।":
+        native: "I live in the village."
+        bases:
+          "ਪਿੰਡ": "village"
+          "ਵਿੱਚ": "in"
+  "pa-0058":
+    notes:
+      w2: "The ਹ (h) in ਸ਼ਹਿਰ (śahir) is not said as a separate h: it gives the vowel before it a high tone and the word sounds like \"shair\" with a rising tone. It starts with the dotted letter ਸ਼ (ś)."
+  "pa-0031":
+    notes:
+      w2: "ਪਤਾ (patā) is both an address and the word for knowing, in ਮੈਨੂੰ ਪਤਾ ਹੈ (mainūṁ patā hai), I know (it is known to me). With a doubled ਤ (t) the word ਪੱਤਾ (pattā) is a leaf."
+  "pa-1011":
+    native: "man"
+    notes:
+      n1: "A man, as opposed to a woman. For a boy or son use ਮੁੰਡਾ (muṇḍā)."
+    examples:
+      "ਉਹ ਮਰਦ ਕੌਣ ਹੈ?":
+        native: "Who is that man?"
+        bases:
+          "ਮਰਦ": "man"
+      "ਇਹ ਮਰਦ ਮੇਰਾ ਅਧਿਆਪਕ ਹੈ।":
+        native: "This man is my teacher."
+        bases:
+          "ਮਰਦ": "man"
+  "pa-1012":
+    native: "woman"
+    notes:
+      n1: "ਔਰਤ (aurat) is feminine, so the verb and adjective with it take the feminine ending: ਔਰਤ ਬੋਲਦੀ ਹੈ (aurat boldī hai), the woman speaks."
+    examples:
+      "ਉਹ ਔਰਤ ਕੌਣ ਹੈ?":
+        native: "Who is that woman?"
+        bases:
+          "ਔਰਤ": "woman"
+      "ਇਹ ਔਰਤ ਡਾਕਟਰ ਹੈ।":
+        native: "This woman is a doctor."
+        bases:
+          "ਔਰਤ": "woman"
+  "pa-1013":
+    native: "boy; son"
+    notes:
+      n1: "ਮੁੰਡਾ (muṇḍā) ends in -ਆ (ā), so the plural and the form before a postposition end in -ਏ (e): ਮੁੰਡੇ (muṇḍe), boys; ਮੁੰਡੇ ਨੂੰ (muṇḍe nūṁ), to the boy. It also means a son in everyday speech."
+    examples:
+      "ਇਹ ਮੁੰਡਾ ਮੇਰਾ ਦੋਸਤ ਹੈ।":
+        native: "This boy is my friend."
+        bases:
+          "ਮੁੰਡਾ": "boy"
+      "ਮੁੰਡਾ ਸਕੂਲ ਜਾਂਦਾ ਹੈ।":
+        native: "The boy goes to school."
+        bases:
+          "ਮੁੰਡਾ": "boy"
+          "ਸਕੂਲ": "school"
+  "pa-1014":
+    native: "girl; daughter"
+    notes:
+      n1: "The plural is ਕੁੜੀਆਂ (kuṛīāṁ). In everyday speech ਕੁੜੀ (kuṛī) also means a daughter. The letter ੜ (ṛ) is a tongue-curled r, as in the word for horse."
+    examples:
+      "ਕੁੜੀ ਪੰਜਾਬੀ ਪੜ੍ਹਦੀ ਹੈ।":
+        native: "The girl studies Punjabi."
+        bases:
+          "ਕੁੜੀ": "girl"
+      "ਉਹ ਕੁੜੀ ਸਕੂਲ ਜਾਂਦੀ ਹੈ।":
+        native: "That girl goes to school."
+        bases:
+          "ਕੁੜੀ": "girl"
+          "ਸਕੂਲ": "school"
