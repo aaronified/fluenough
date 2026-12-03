@@ -12,24 +12,30 @@ Request: "Also add a dictionary feature. Which will hold all words in the langua
 4. Inflected forms: rows in the base word only, with redirects. A form is searchable and lands on the base word; no separate entries.
 5. Pills: "Use the app's word: Known". The status pills are **New, Learning and Known** (the earlier Learnt and Mastered are dropped).
 
+### More owner answers (2026-12-03)
+
+6. Hindustani is **one pack for both scripts** (Devanagari and Perso-Arabic headwords). Each entry has a headword forms list holding both; both scripts are in the search index, so a search in either finds the entry; the list and entry show the headword in the learner's script with the other form beside the reading, and the reading follows the deck convention (Latin).
+7. Known and Learning count a word if it appears in **any deck** of that language (core, sentence, reading, culture, any kind), not only core decks: the join to cards uses every deck's cards of the language.
+8. **No Wi-Fi-only switch.** Owner: "The downloads are puny anyway." Download, progress and stopped with Try again stay.
+9. **Reviewers and IPA** (decided default, no question): the reviewers are the same native-speaker reviewers who check the deck review queues, shown a short spot-check sample sheet per language (about 50 random entries) after each pack build; a language nobody has reviewed ships marked "not yet reviewed", as decks do. There is **no IPA threshold**: source IPA (Wiktionary's) is never trusted or copied; every IPA and reading in a pack comes from the app's own engines (`tools/transcribe.py` and the registered engines), and an entry whose engine output cannot be produced ships without IPA and is listed in the build report.
+
 ### Decided by default (the owner may override)
 
 - Tab label "Dictionary", with the 10sp label rule and a short-label fallback per language; the tab goes after Progress (Today, Decks, Progress, Dictionary, Settings).
 - "Add to My words" is out of the first build.
-- Wi-Fi-only download is on by default (a new setting).
 - Offline only: no online fallback beyond a link that opens the browser.
 - No "Common first" sort in the first build.
 - No storage cap: each dictionary's size is shown and the learner can delete it.
-- Quality gate: the validator plus a spot-check report for a native reviewer, as deck reviews have.
+- Quality gate: the validator plus the spot-check sheet described in answer 9.
 
 ## Design summary
 
 - **A fifth bottom tab, Dictionary** (`ShellTab.dictionary`), after Progress. The language bar is the same as on Today, Decks and Progress and switches the dictionary; each language remembers its search and pill. At 1.4x on 360 dp a cell is 72 dp and "Dictionary" is 75 px at 11sp, so with five tabs every label is 10sp (68 px); a translation needing under 0.85 of that uses its short label. Checked in Chromium in the mockup.
 - **Home:** search (script, romanisation, English), pills All, In my decks, New, Learning, Known, each with a count, sort (A to Z, Your words first), jump to a letter in the language's own order, and a list with headword, reading and IPA, part of speech, a gloss, a source badge, the status pill and a quiet "In a deck" or "Not in any deck" marker.
-- **Pills reuse the app's rule, no new thresholds.** `MasteryLevel { fresh, learning, known }` in `lib/core/progress/recent_answers.dart`, read through `RecentAnswers.of(cardId)`: New is `fresh` (in a deck, never answered), Learning is `learning` (answered, not every skill known), Known is `known` (every answered skill's last review right with FSRS recall at least `kKnownRecall`, 0.85, `lib/core/progress/mastery.dart`). They are exclusive: New + Learning + Known = In my decks. A word in no deck has no pill. The entry joins to cards by language and NFC-normalised headword (`card.target` or a `target_scripts` form); a word in several decks takes its best standing, and forms of one word are one word (`Unlocks.baseOf`). Computed on open from the review log; nothing new is stored.
+- **Pills reuse the app's rule, no new thresholds.** `MasteryLevel { fresh, learning, known }` in `lib/core/progress/recent_answers.dart`, read through `RecentAnswers.of(cardId)`: New is `fresh` (in a deck, never answered), Learning is `learning` (answered, not every skill known), Known is `known` (every answered skill's last review right with FSRS recall at least `kKnownRecall`, 0.85, `lib/core/progress/mastery.dart`). They are exclusive: New + Learning + Known = In my decks. A word in no deck has no pill. The entry joins to cards by language and NFC-normalised headword (`card.target` or a `target_scripts` form); the join uses every deck's cards of the language, whatever the deck kind; a word in several decks takes its best standing, and forms of one word are one word (`Unlocks.baseOf`). Computed on open from the review log; nothing new is stored.
 - **Entry** (opens over the tabs like a unit page): headword, speaker (the app's TTS), reading and IPA, part of speech, numbered senses, examples, forms table, notes (including a deck card's stem-change note), origin, related words, the learner's standing with Open the card, a sources and licence footer, and Report a problem.
-- **Separate download.** The first run of the tab offers "Download the language dictionary (about N MB)" with size, offline note, the Wi-Fi-only switch, progress and retry. There is no dictionary row in the Decks download flow.
-- **Settings, Dictionaries:** a new row next to Languages I'm learning, and a page listing each language's dictionary with size, words, version and date, "Update ready", Delete (asks first, says what stays), the Wi-Fi switch and a check for updates. States: no dictionary yet ("Ask for it" opens the mail app), partial ("N words, still growing"), outdated pack, waiting for Wi-Fi, failed with Try again.
+- **Separate download.** The first run of the tab offers "Download the language dictionary (about N MB)" with size, offline note, progress and retry. There is no dictionary row in the Decks download flow.
+- **Settings, Dictionaries:** a new row next to Languages I'm learning, and a page listing each language's dictionary with size, words, version and date, "Update ready", Delete (asks first, says what stays), and a check for updates. States: no dictionary yet ("Ask for it" opens the mail app), partial ("N words, still growing"), outdated pack, failed with Try again.
 
 ## Data model
 
@@ -56,9 +62,26 @@ All tools live in `tools/` as `dictionary_*.py`, with tests in CI. An agent only
 
 **Orchestrating agent, must not:** hand-type, edit or "fix" an entry; add a word the tools did not produce; change a tool to make a report pass (a tool bug is its own coder PR); write translations or examples.
 
-### Network constraint (assumption to verify in the pilot)
+### Network: tested and verified (2026-12-03)
 
-Agent sessions can reach only GitHub. The source extracts (kaikki.org wiktextract dumps, Wikidata, Tatoeba) are **not reachable from agent sessions**. So the fetch step must run in a **GitHub Actions workflow** (`workflow_dispatch`, input: the language code; the runner has network access) that runs the pipeline and commits or uploads the built pack and its reports as a workflow artifact or a commit on a dictionaries branch, and the agent then reads the reports from GitHub and opens the PR. **This is an assumption**: the pilot must confirm that the runner can download the dumps, that their size fits the runner's time and disk, and where the built pack is stored. If it does not hold, the fallback is the owner running the fetch step and committing the extract's filtered subset, which breaks "agents orchestrate everything" and is to be decided then.
+The owner asked "Test it". From an agent session on 2026-12-03:
+
+| Source | Result |
+|---|---|
+| kaikki.org | HTTP 200. Spanish JSONL extract 1,119,672,965 bytes (1.1 GB); Bengali 40,392,785 bytes (40 MB). Last-Modified for Spanish 2026-10-30 (kaikki regenerates the dumps monthly). |
+| dumps.wikimedia.org | HTTP 200. Wikidata lexemes `latest-lexemes.json.bz2`: 497,650,322 bytes (498 MB). |
+| www.wikidata.org, en.wiktionary.org, raw.githubusercontent.com | HTTP 200. |
+| Wikidata query API | HTTP 429 (rate-limited) on a probe: **use the bulk dumps, not the live API**. |
+| Tatoeba | **Blocked** by the agent network allowlist (403 "no rule allows this host"). The orchestrator added `tatoeba.org` and `downloads.tatoeba.org` to the environment's allowed hosts; `downloads.tatoeba.org/exports/sentences.tar.bz2` then answered 200 (220,214,759 bytes, 220 MB). |
+
+The earlier assumption that only GitHub is reachable is **replaced: the network assumption is verified.** Consequences:
+
+- The fetch step can run **inside an agent session or in a GitHub Actions run** (`workflow_dispatch`, language as input): both reach the sources.
+- **Tatoeba needs the environment change.** It was done for the owner's personal environment; any other environment, and any CI runner that fetches Tatoeba, needs `tatoeba.org` and `downloads.tatoeba.org` allowed too.
+- **Stream, never store.** The Spanish file is 1.1 GB and the working disk is limited: `dictionary_fetch.py` streams each download through the converter and keeps only the extracted per-language subset. A whole dump is never committed to the repo or kept on disk.
+- The Spanish pilot must **measure converter time and memory** on the full file (line by line, constant memory) before the other languages are planned.
+- **Record the dump date in the pack** (the `Last-Modified` or dump date of each source) and in the index entry. Dumps regenerate monthly, so a pack's source date says how fresh it is and drives the update cadence; the fetch step can skip a rebuild when the date has not changed.
+- Wikidata and Tatoeba are bulk files too (498 MB and 220 MB): stream them once and keep only the rows for the languages being built.
 
 ## Language roll-out
 
@@ -68,7 +91,7 @@ Agent sessions can reach only GitHub. The source extracts (kaikki.org wiktextrac
 
 ## CI gates
 
-Schema validity of every entry; every headword in the language's script; no duplicate headword plus part of speech; share of entries with a reading and an IPA at or above a per-language threshold; share with a gloss; every field has its source and licence; redirects all resolve to a base entry; size under budget; the pack opens and answers a fixed set of test searches (including a form that lands on its base); a report of what was skipped and why. A native reviewer reads the spot-check report, as deck reviews do; problems become config or tool changes.
+Schema validity of every entry; every headword in the language's script; no duplicate headword plus part of speech; share with a gloss; every field has its source and licence; redirects all resolve to a base entry; size under budget; the pack opens and answers a fixed set of test searches (including a form that lands on its base); a report of what was skipped and why. There is no IPA threshold: source IPA is never copied, and an entry whose engine gives none ships without and is listed in the report. A native reviewer reads the spot-check sheet (about 50 entries) as deck reviews do; problems become config or tool changes.
 
 ## Update cadence
 
@@ -79,14 +102,14 @@ Rebuilt when a newer extract is wanted, about monthly at most; each pack is vers
 | # | Work | Size | Owner |
 |---|---|---|---|
 | 1 | Entry format, config schema, validator | M | Sonnet |
-| 2 | The GitHub Actions workflow and the fetch step; verify the network assumption on Spanish | S to M | Sonnet |
+| 2 | The streaming fetch step (agent session or a GitHub Actions workflow); measure converter time and memory on the full Spanish file | S to M | Sonnet |
 | 3 | Convert and normalise (existing IPA and reading engines) | M | Sonnet |
 | 4 | Pack builder, collation keys, search index, redirects, size budget | M | Sonnet |
 | 5 | `dictionaries/` on `decks-live`, index generator workflow | S | Sonnet |
 | 6 | Spanish pilot run, reports, native review | S | Haiku orchestration |
 | 7 | Bengali proof run; fix the code if needed | S to M | Haiku orchestration, Sonnet for fixes |
 | 8 | Pack reader and on-device search (pure Dart in `lib/core`) | M | Sonnet |
-| 9 | Separate downloader (on the `DeckDownloads` model), Wi-Fi-only setting, Settings Dictionaries page | M | Sonnet |
+| 9 | Separate downloader (on the `DeckDownloads` model), Settings Dictionaries page | M | Sonnet |
 | 10 | The tab: `ShellTab.dictionary`, five-tab bar and its label rules; home with pills, jump and info sheets; the entry page; the states | M, split in several PRs | Sonnet, simple pieces Haiku |
 | 11 | Pill counts and per-entry standing from `RecentAnswers` | S | Sonnet |
 | 12 | Sources screen line, a content report subject `entry`, wiki pages, an ADR | S | Sonnet |
@@ -106,7 +129,8 @@ Editing entries, the learner's own notes, cross-language search, recordings, a C
 
 ## Risks
 
-- The network assumption above does not hold in the runner (size, time, access).
+- The Spanish file (1.1 GB) is slow or memory-hungry to convert; measured in the pilot, with streaming as the design.
+- Tatoeba is blocked in any environment that has not allowed its hosts.
 - Source quality varies by language: some have few entries, little IPA or no senses; the partial state and the thresholds exist for this, but a language may stay "coming soon".
 - Wiktionary's structure differs by language and by edition (Hindustani is "Hindi" there); the converter needs per-language rules in the config, and Bengali may reveal gaps.
 - Pack size and open time on low-end phones (the budget and the search index are the answer; measured in the pilot).
@@ -115,10 +139,6 @@ Editing entries, the learner's own notes, cross-language search, recordings, a C
 
 ## Open questions
 
-1. Is Hindustani one pack for both scripts (Devanagari and Perso-Arabic headwords)?
-2. Should a word seen only in sentence decks count towards Learning and Known?
-3. Who is the native reviewer of each language's spot-check report, and what share of entries lacking an IPA is acceptable?
-4. Should the Wi-Fi-only switch also cover decks?
-5. Confirm the defaults above, in particular the tab label and order.
+None blocks the build. The defaults above stand unless the owner overrides them (the tab label and order in particular).
 
 See also: [Plan-Deck-Owned-Data](Plan-Deck-Owned-Data) · [Plan-Lazy-Language-Loading](Plan-Lazy-Language-Loading) · [Sources-and-Attributions](Sources-and-Attributions) · [Deck-Tools](Deck-Tools).
