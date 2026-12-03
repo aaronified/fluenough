@@ -819,12 +819,31 @@ class IndexLanguage {
         problems.add('$code: a topics entry was left out: $e');
       }
     }
+    // A file entry that cannot be read, or that is not in this language's
+    // folder, costs itself and is named for the log, never the whole index
+    // (APP-CORE-004).
+    List<IndexFile> readFiles(String key, {bool media = false}) {
+      final read = <IndexFile>[];
+      for (final item in _list(json[key])) {
+        try {
+          final file = parse(item, media: media);
+          if (file.language != code) {
+            throw FormatException('${file.path} is not in decks/$code/');
+          }
+          read.add(file);
+        } on Object catch (e) {
+          problems.add('$code: a $key entry was left out: $e');
+        }
+      }
+      return read;
+    }
+
     final files = <IndexFile>[
-      for (final file in _list(json['files'])) parse(file),
-      for (final file in _list(json['script_guides'])) parse(file),
+      ...readFiles('files'),
+      ...readFiles('script_guides'),
       // The situations file (#724) is listed under its own key for the same
       // reason: the released app has no case for its kind.
-      for (final file in _list(json['situations'])) parse(file),
+      ...readFiles('situations'),
       // A language's topics file (deck-kinds plan, D6) downloads with the
       // language, as the situations file does; the entries already read
       // above (a bad one cost itself).
@@ -834,14 +853,7 @@ class IndexLanguage {
       for (final shelf in shelves)
         if (!shelf.hidden) shelf.file,
     ];
-    final media = <IndexFile>[
-      for (final file in _list(json['media'])) parse(file, media: true),
-    ];
-    for (final file in <IndexFile>[...files, ...media]) {
-      if (file.language != code) {
-        throw FormatException('${file.path} is not in decks/$code/');
-      }
-    }
+    final media = readFiles('media', media: true);
     final natives = <IndexNative>[
       for (final n in _list(json['natives']))
         if (n is Map && n['code'] is String)
@@ -905,7 +917,8 @@ class DeckIndex {
   /// theme list (owner, 2026-11-11). Empty for an index that lists none.
   final List<SharedFile> shared;
 
-  /// Why entries of the index's `shared` list were left out, for the log.
+  /// Why entries of the index's `shared` list, or a whole language, were
+  /// left out, for the log.
   final List<String> sharedProblems;
 
   /// The creators' images (`shared_media`), downloaded on demand and checked
@@ -956,10 +969,17 @@ class DeckIndex {
       throw const FormatException('the index has no version');
     }
     if (version > supportedIndexVersion) throw IndexTooNewException(version);
-    final languages = <IndexLanguage>[
-      for (final language in _list(json['languages']))
-        IndexLanguage._parse(language, appVersion: appVersion),
-    ];
+    // A language that cannot be read costs itself, never the other
+    // languages (APP-CORE-004); it is named for the log.
+    final languages = <IndexLanguage>[];
+    final languageProblems = <String>[];
+    for (final language in _list(json['languages'])) {
+      try {
+        languages.add(IndexLanguage._parse(language, appVersion: appVersion));
+      } on Object catch (e) {
+        languageProblems.add('a language entry was left out: $e');
+      }
+    }
     final codes = <String>{};
     for (final language in languages) {
       if (!codes.add(language.code)) {
@@ -993,7 +1013,11 @@ class DeckIndex {
       version: version,
       languages: languages,
       shared: shared.files,
-      sharedProblems: <String>[...shared.problems, ...mediaProblems],
+      sharedProblems: <String>[
+        ...languageProblems,
+        ...shared.problems,
+        ...mediaProblems,
+      ],
       sharedMedia: List<SharedMediaFile>.unmodifiable(media),
     );
   }

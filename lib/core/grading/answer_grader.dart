@@ -307,15 +307,18 @@ class AnswerGrader {
 
 final RegExp _spaces = RegExp(r'\s+');
 
-/// Punctuation at either end of an answer, by Unicode class (APP-CORE-003):
-/// the full stop, the danda । and ॥, the Arabic ؟ and ، and the Urdu ۔,
-/// the ellipsis, the Japanese 。, quotes, brackets and guillemets, none of
-/// which a recogniser writes (#130). Kept: the marks that carry meaning,
-/// `%`, `#`, `&`, `@`, `*` (a reconstructed form), `/`, the backslash, and
-/// the Hebrew geresh and gershayim, which are part of a letter (ג׳ is not
-/// ג).
+/// The marks around a typed answer that are not part of it. At its end,
+/// any punctuation, by Unicode class (APP-CORE-003): the full stop, the
+/// danda । and ॥, the Arabic ؟ and ، and the Urdu ۔, the ellipsis, the
+/// Japanese 。, closing quotes and brackets, none of which a recogniser
+/// writes (#130). Kept there: the marks that carry meaning, `%`, `#`, `&`,
+/// `@`, `*`, `/`, the backslash, and the Hebrew geresh and gershayim,
+/// which are part of a letter (ג׳ is not ג). At its start, only what opens
+/// a sentence: an opening bracket or quote (classes Ps and Pi), ¿, ¡ and
+/// the plain quotes. A leading `.`, `-` or `…` stays, being part of the
+/// answer outside Lojban (`.ui` is not `ui`), as `*` does in `*bʰer-`.
 final RegExp _endMarks = RegExp(
-  r'^(?:(?![%#&@*/\\\u05F3\u05F4])[\p{P}\s])+'
+  r'''^[\p{Ps}\p{Pi}¿¡"'\s]+'''
   r'|(?:(?![%#&@*/\\\u05F3\u05F4])[\p{P}\s])+$',
   unicode: true,
 );
