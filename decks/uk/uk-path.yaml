@@ -173,7 +173,8 @@ units:
       - { id: "grammar-cases-1-heard", text: { "en": "A short spoken passage in Ukrainian showing nominative, accusative, prepositional locative" } }
     reading_passages:
       - { id: "grammar-cases-1-text", text: { "en": "A short written text in Ukrainian showing nominative, accusative, prepositional locative" } }
-  - planned: { id: "uk-directions", theme: "directions", words: 13 }
+  - decks: ["uk-directions", "*"]
+    words: 13
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Ukrainian on the theme directions" } }
     reading_passages:
