@@ -10,6 +10,7 @@ Stdlib `unittest` plus PyYAML, like the tools.
 
 from __future__ import annotations
 
+import bz2
 import copy
 import gzip
 import json
@@ -22,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import dictionary_build as db  # noqa: E402
 import dictionary_convert as dc  # noqa: E402
+import dictionary_examples as dx  # noqa: E402
 import dictionary_fetch as df  # noqa: E402
 import dictionary_index as di  # noqa: E402
 import dictionary_lib as dl  # noqa: E402
@@ -178,6 +180,90 @@ class ConvertTest(unittest.TestCase):
         self.assertLessEqual(len(dc.clean_etymology(long, "x", "Spanish", 100)), 100)
 
 
+class ExamplesTest(unittest.TestCase):
+    def setUp(self):
+        self.cfg = dl.load_config("es")
+        self.entries, _ = dc.convert(self.cfg, lean())
+        self.before = copy.deepcopy(self.entries)
+        self.stats = dx.link(self.cfg, self.entries, pairs())
+        self.by_id = {e["id"]: e for e in self.entries}
+
+    def texts(self, id_):
+        return [x["t"] for x in self.by_id[id_].get("ex", [])]
+
+    def test_sentences_are_linked_by_headword_and_by_form(self):
+        self.assertIn("¿Por qué no nos vamos a casa?", self.texts("casa#noun"))
+        self.assertIn("Mi mamá se fijó que mis pies no estaban limpios.", self.texts("pie#noun"))
+        self.assertIn("Hablé por teléfono.", self.texts("hablar#verb"))
+
+    def test_a_headword_match_wins_over_a_form_match(self):
+        # niña's table has the row `niño` (masculine); a sentence with niño is niño's.
+        self.assertTrue(self.texts("niño#noun"))
+        self.assertEqual(self.texts("niña#noun"), [])
+
+    def test_at_most_the_cap_and_each_keeps_its_credit(self):
+        cap = self.cfg["examples"]["tatoeba"]["max_per_entry"]
+        for e in self.entries:
+            self.assertLessEqual(len(e.get("ex", [])), cap)
+            for x in e.get("ex", []):
+                self.assertEqual(x["s"], "t")
+                self.assertIsInstance(x["id"], int)
+                self.assertIsInstance(x["tid"], int)
+                self.assertTrue(x["by"] and x["tr"])
+
+    def test_wiktionarys_own_examples_stay_where_they_were(self):
+        for old, new in zip(self.before, self.entries):
+            self.assertEqual(old["s"], new["s"])
+        self.assertTrue(any("ex" in s for s in self.by_id["pie#noun"]["s"]))
+
+    def test_the_same_input_gives_the_same_examples(self):
+        again, _ = dc.convert(self.cfg, lean())
+        dx.link(self.cfg, again, list(reversed(pairs())))
+        self.assertEqual([e.get("ex") for e in again], [e.get("ex") for e in self.entries])
+
+    def test_a_word_with_no_exact_match_is_found_by_its_folded_key(self):
+        entries, _ = dc.convert(self.cfg, lean())
+        dx.link(self.cfg, entries, [{"id": 1, "t": "Mi nino come pan hoy.", "tid": 2, "tr": "x", "by": "a"}])
+        self.assertEqual([e["id"] for e in entries if "ex" in e], ["niño#noun"])
+
+    def test_the_report_counts_coverage(self):
+        self.assertEqual(self.stats["entries"], len(self.entries))
+        self.assertGreater(self.stats["entries_with_tatoeba_examples"], 0)
+        self.assertLessEqual(self.stats["entries_with_any_example"], len(self.entries))
+
+
+class TatoebaFetchTest(unittest.TestCase):
+    def test_pairs_are_read_from_the_three_exports(self):
+        cfg = dl.load_config("es")
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "spa").mkdir()
+            (root / "eng").mkdir()
+
+            def put(path: Path, rows: list[str]) -> None:
+                path.write_bytes(bz2.compress("".join(r + "\n" for r in rows).encode("utf-8")))
+
+            put(root / "spa" / "spa-eng_links.tsv.bz2", ["1\t10", "1\t11", "2\t12", "3\t13", "9\t14"])
+            put(root / "spa" / "spa_sentences_detailed.tsv.bz2", [
+                "1\tspa\tLa casa es grande.\tAna\t\\N\t2020-01-01",
+                "2\tspa\tHola.\t\\N\t\\N\t2020-01-01",
+                "3\tspa\t" + "x" * 150 + "\tBo\t\\N\t2020-01-01",
+                "4\tspa\tSin traduccion.\tCy\t\\N\t2020-01-01"])
+            put(root / "eng" / "eng_sentences_detailed.tsv.bz2", [
+                "10\teng\tThe house is big.\tCK\t\\N\t2020-01-01",
+                "11\teng\tThe house is large.\tDee\t\\N\t2020-01-01",
+                "12\teng\tHello.\t\\N\t\\N\t2020-01-01"])
+            out = root / "t.jsonl.gz"
+            counts = df.fetch_tatoeba(cfg, out, str(root))
+            got = list(dl.read_jsonl_gz(out))
+        # The oldest translation; an orphan sentence has no author; too long and
+        # untranslated sentences are left out.
+        self.assertEqual(got, [
+            {"id": 1, "t": "La casa es grande.", "tid": 10, "tr": "The house is big.", "by": "Ana", "tby": "CK"},
+            {"id": 2, "t": "Hola.", "tid": 12, "tr": "Hello."}])
+        self.assertEqual(counts["pairs_kept"], 2)
+
+
 class DroppedTagsTest(unittest.TestCase):
     def setUp(self):
         self.cfg = dl.load_config("es")
@@ -275,11 +361,17 @@ class NormaliseTest(unittest.TestCase):
         self.assertEqual(entries[0].get("ipa"), None)
 
 
+def pairs() -> list[dict]:
+    return [json.loads(line) for line in
+            (FIX / "tatoeba-pairs.jsonl").read_text(encoding="utf-8").splitlines()]
+
+
 def build_fixture_pack(tmp: Path, cfg: dict | None = None):
     cfg = cfg or dl.load_config("es")
     entries, _ = dc.convert(cfg, lean())
+    dx.link(cfg, entries, pairs())
     entries, _ = dn.normalise(cfg, entries)
-    sources = {"sources": {"wiktionary": {"date": "2026-10-30"}}}
+    sources = {"sources": {"wiktionary": {"date": "2026-10-30"}, "tatoeba": {"date": "2026-11-28"}}}
     out = tmp / "es"
     manifest, report = db.build(cfg, entries, sources, out)
     return cfg, manifest, report, out
@@ -295,6 +387,17 @@ class PackTest(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.tmp.cleanup()
+
+    def test_tatoeba_examples_are_credited_in_the_manifest_and_the_notice(self):
+        self.assertEqual(self.manifest["field_sources"]["ex"], "t")
+        self.assertEqual(self.manifest["field_sources"]["s.ex"], "w")
+        t = self.manifest["sources"]["t"]
+        self.assertEqual((t["licence"], t["dump"]), ("CC BY 2.0 FR", "2026-11-28"))
+        text = (self.out / "NOTICE.md").read_text(encoding="utf-8")
+        self.assertIn("Tatoeba", text)
+        self.assertIn("CC BY 2.0 FR", text)
+        e = self.pack.entry(self.pack.lookup("casa")[0]["n"])
+        self.assertTrue(e["ex"][0]["id"] and e["ex"][0]["by"])
 
     def test_the_pack_has_the_documented_files(self):
         names = {p.name for p in self.out.iterdir()}
@@ -402,6 +505,14 @@ class GatesTest(unittest.TestCase):
         (self.out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
         err, _ = dv.validate_pack(self.cfg, self.out)
         self.assertTrue(any("out of range" in m or "not searchable" in m for m in err.items))
+
+    def test_a_tatoeba_example_without_its_credit_ids_fails(self):
+        entries, _ = dc.convert(self.cfg, lean())
+        dx.link(self.cfg, entries, pairs())
+        e = next(e for e in entries if "ex" in e)
+        del e["ex"][0]["tid"]
+        err, _ = dv.validate_entries(self.cfg, entries)
+        self.assertTrue(any("ids of the sentence" in m for m in err.items))
 
     def test_entry_gates(self):
         entries, _ = dc.convert(self.cfg, lean())

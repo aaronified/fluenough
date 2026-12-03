@@ -274,6 +274,13 @@ class Measure:
                 "cpu_seconds": round(ru.ru_utime + ru.ru_stime, 1)}
 
 
+def entries_path(work: Path, cfg: dict) -> Path:
+    """The entries the next step reads: the converter's, or, when the language
+    has a Tatoeba source, the ones `dictionary_examples.py` added examples to."""
+    p = work / "entries-examples.jsonl.gz"
+    return p if "tatoeba" in cfg["sources"] else work / "entries.jsonl.gz"
+
+
 def work_dir(base: str | Path, lang: str) -> Path:
     d = Path(base) / lang
     d.mkdir(parents=True, exist_ok=True)

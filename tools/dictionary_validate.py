@@ -36,9 +36,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dictionary_lib as dl  # noqa: E402
 import dictionary_pack as dp  # noqa: E402
 
-ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ety", "rel"}
+ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ex", "ety", "rel"}
 SENSE_KEYS = {"g", "t", "ex", "syn"}
-EXAMPLE_KEYS = {"t", "tr", "s", "id", "by"}
+EXAMPLE_KEYS = {"t", "tr", "s", "id", "by", "tid", "tby"}
 REL_KEYS = {"rel", "der", "ant"}
 MAX_PRINT = 30
 
@@ -56,6 +56,29 @@ class Errors:
 
 def _strs(v: object) -> bool:
     return isinstance(v, list) and all(isinstance(x, str) and x for x in v)
+
+
+def check_examples(exs: object, where: str, sources: set[str], err: Errors) -> None:
+    """A list of examples (a sense's, or the entry's own): text and
+    translation, a source in the table, and for Tatoeba the credit its licence
+    needs (the sentence id and its translation's id)."""
+    if exs is None:
+        return
+    if not isinstance(exs, list) or not exs:
+        err.add(f"{where}: ex must be a non-empty list")
+        return
+    for j, ex in enumerate(exs):
+        w = f"{where} example {j}"
+        if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
+                or not isinstance(ex.get("t"), str) or not ex["t"]
+                or not isinstance(ex.get("tr"), str) or not ex["tr"]):
+            err.add(f"{w}: needs t and tr text and nothing unknown")
+        elif ex.get("s") not in sources:
+            err.add(f"{w}: source {ex.get('s')!r} is not in the source table")
+        elif ex["s"] == "t" and not (isinstance(ex.get("id"), int) and isinstance(ex.get("tid"), int)):
+            err.add(f"{w}: a Tatoeba example needs the ids of the sentence and its translation")
+        elif any(k in ex and not (isinstance(ex[k], str) and ex[k]) for k in ("by", "tby")):
+            err.add(f"{w}: by and tby must be the contributor's name")
 
 
 def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[str],
@@ -106,13 +129,8 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        for j, ex in enumerate(s.get("ex") or []):
-            if (not isinstance(ex, dict) or set(ex) - EXAMPLE_KEYS
-                    or not isinstance(ex.get("t"), str) or not ex["t"]
-                    or not isinstance(ex.get("tr"), str) or not ex["tr"]):
-                err.add(f"{sw} example {j}: needs t and tr text and nothing unknown")
-            elif ex.get("s") not in sources:
-                err.add(f"{sw} example {j}: source {ex.get('s')!r} is not in the source table")
+        check_examples(s.get("ex"), sw, sources, err)
+    check_examples(e.get("ex"), where, sources, err)
     for j, row in enumerate(e.get("fm") or []):
         ok = (isinstance(row, list) and len(row) == 2 and isinstance(row[0], str) and row[0]
               and (isinstance(row[1], int) if packed else _strs(row[1])))
@@ -130,7 +148,7 @@ def validate_entries(cfg: dict, entries) -> tuple[Errors, dict]:
     err = Errors()
     seen: set[str] = set()
     n = with_gloss = 0
-    sources = {"w"}
+    sources = {"w"} | ({"t"} if "tatoeba" in cfg["sources"] else set())
     for e in entries:
         n += 1
         check_entry(e, cfg, err, packed=False, sources=sources)
