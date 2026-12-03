@@ -11,6 +11,7 @@ import 'dart:io';
 
 import 'package:drift/drift.dart' hide isNull, isNotNull;
 import 'package:drift/native.dart';
+import 'package:fluenough/app/added_decks.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/backup_files.dart';
 import 'package:fluenough/app/backup_store.dart';
@@ -313,6 +314,49 @@ void main() {
           }
         },
       );
+    });
+
+    group('the decks the learner added (APP-LAYER-003)', () {
+      const deck = 'schema: 1\nid: hi-en-mine\n';
+      const added = <String, String>{'hi-en-mine': deck};
+
+      test('come back whole, each listed as a part; an older backup has '
+          'none', () {
+        final bytes = make().withAdded(added).encode();
+        final files = ZipFiles.decode(bytes);
+        expect(files.keys, contains('added-decks/hi-en-mine.yaml'));
+        final manifest =
+            jsonDecode(utf8.decode(files['manifest.json']!)) as Map;
+        expect(manifest['parts'] as List, contains(AppBackup.addedPart));
+        final back = AppBackup.decode(bytes);
+        expect(back.addedDecks, <String, String>{'hi-en-mine': deck});
+        final copy = back.copyAs(BackupKind.file, at);
+        expect(copy.addedDecks, back.addedDecks);
+
+        expect(AppBackup.decode(make().encode()).addedDecks, isEmpty);
+      });
+
+      test('one whose deck file, or whose list, is missing is not whole', () {
+        final bytes = make().withAdded(added).encode();
+        for (final part in <String>[
+          'added-decks/hi-en-mine.yaml',
+          AppBackup.addedPart,
+        ]) {
+          final files = <String, List<int>>{...ZipFiles.decode(bytes)}
+            ..remove(part);
+          expect(
+            () => AppBackup.decode(ZipFiles.encode(files)),
+            throwsFormatException,
+            reason: part,
+          );
+        }
+      });
+
+      test('an id that is no file name is never written', () {
+        const unsafe = <String, String>{'../evil': deck};
+        final bytes = make().withAdded(unsafe).encode();
+        expect(AppBackup.decode(bytes).addedDecks, isEmpty);
+      });
     });
 
     group('a backup that is not whole is refused (APP-LAYER-002)', () {
@@ -640,6 +684,26 @@ void main() {
         });
       },
     );
+
+    test('a deck the learner added comes back with a restore', () async {
+      final text = File('assets/deck-template.yaml').readAsStringSync();
+      final source = AppState.test(
+        addedDecks: MemoryDeckStore(<String, String>{'hi-en-my-words': text}),
+      );
+      addTearDown(source.dispose);
+      await source.load();
+      final kept = await source.backups.keep(BackupKind.you);
+      final backup = await source.backups.read(kept);
+      expect(backup.addedDecks, <String, String>{'hi-en-my-words': text});
+
+      final other = AppState.test();
+      addTearDown(other.dispose);
+      await other.load();
+      expect(other.deckById('hi-en-my-words'), isNull);
+      await other.backups.restore(backup, fromFile: true);
+      expect(other.backups.addedSkipped, isEmpty);
+      expect(other.deckById('hi-en-my-words')?.bundled, isFalse);
+    });
 
     group('a file that cannot be restored changes nothing', () {
       test('a file that is not a backup, or from a newer Fluenough, changes '

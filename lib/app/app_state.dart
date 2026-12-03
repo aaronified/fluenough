@@ -599,6 +599,8 @@ class AppState extends ChangeNotifier {
     privateSnapshot: () => privateBackupSnapshot(),
     restorePrivate: (packages, tombstones) =>
         restorePrivatePackages(packages, tombstones),
+    addedSnapshot: addedDecksSnapshot,
+    restoreAdded: restoreAddedDecks,
   );
 
   /// After a restore, the languages the backup lists that are not on the
@@ -1675,6 +1677,61 @@ class AppState extends ChangeNotifier {
     await deckCatalog.added!.save(deck.id, text);
     log.event('Deck added: ${deck.id}');
     await _reloadDecks();
+  }
+
+  /// The decks the learner added, each its file's text by deck id, as a
+  /// backup carries them (APP-LAYER-003). One that cannot be read is
+  /// logged and left out.
+  Future<Map<String, String>> addedDecksSnapshot() async {
+    final store = deckCatalog.added;
+    if (store == null) return const <String, String>{};
+    final found = <String, String>{};
+    for (final path in await store.list()) {
+      try {
+        if (!path.startsWith(addedDeckPrefix) || !path.endsWith('.yaml')) {
+          continue;
+        }
+        final id = path.substring(
+          addedDeckPrefix.length,
+          path.length - '.yaml'.length,
+        );
+        found[id] = await store.read(path);
+      } on Object catch (e) {
+        log.warning('Added deck not backed up: ${e.runtimeType}');
+      }
+    }
+    return found;
+  }
+
+  /// Adds back the decks of a backup being restored ([decks], text by id),
+  /// each checked as adding it from a file is ([checkDeck]); a deck that no
+  /// longer passes, or whose file names another id, is left out and its id
+  /// returned. The catalog is read again once.
+  Future<List<String>> restoreAddedDecks(Map<String, String> decks) async {
+    final store = deckCatalog.added;
+    if (store == null) {
+      log.warning('Added decks in a backup; none can be kept here');
+      return decks.keys.toList();
+    }
+    final skipped = <String>[];
+    var kept = 0;
+    for (final MapEntry(key: id, value: text) in decks.entries) {
+      try {
+        final check = checkDeck(text, '$id.yaml');
+        if (check is DeckAccepted && check.deck.id == id) {
+          await store.save(id, text);
+          kept++;
+        } else {
+          log.warning('Added deck $id from a backup was left out');
+          skipped.add(id);
+        }
+      } on Object catch (e) {
+        log.warning('Added deck $id not restored: ${e.runtimeType}');
+        skipped.add(id);
+      }
+    }
+    if (kept > 0) await _reloadDecks(cause: 'added decks restored');
+    return skipped;
   }
 
   /// Forgets the added deck [deckId]. Its cards' history stays, and comes
