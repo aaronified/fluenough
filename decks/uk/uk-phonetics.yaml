@@ -34,7 +34,7 @@ rules:
   replace: ""
   source: "Bookkeeping, no sound change: removes the temporary § that the first rule put after each stressed vowel."
 - id: "uk-v-w-in-coda"
-  pattern: "ʋ(?=[bpdtkɡɦxfszʃʒmnlrj ]|$)"
+  pattern: "ʋ(?=[bpdtkɡɦxfszʃʒmnlrjˈ ]|$)"
   replace: "w"
   source: "Wikipedia, \"Ukrainian phonology\", read 2026-12-03 (CC BY-SA 4.0), Consonants, /ʋ/: realised as [ʋ], [β] or [w], \"most commonly pronounced as [w]\" in codas and word-initially before a consonant, віз [ˈʋ⁽ʲ⁾iz]. Written w before a consonant or at the end of a word; ʋ before a vowel (onset) stays ʋ, as does a soft ʋʲ."
 - id: "uk-l-hard-velarised"
