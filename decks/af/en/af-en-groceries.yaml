@@ -1,0 +1,238 @@
+schema: 1
+id: "af-en-groceries"
+kind: "layer"
+core: "af-groceries"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Groceries"
+license: "CC-BY-SA-4.0"
+description: "Shopping for groceries: the shop, a basket, a bottle, a cup, a box, a tin, paper, the baker and the butcher, cents and paying. The food words themselves are in the food unit. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2350":
+    native: "shop"
+    notes:
+      "n1": "Winkel is 'shop'. Its plural is winkels and its small form is winkeltjie. The w is said like English v."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die winkel?":
+        native: "Where is the shop?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "winkel": "shop"
+      "Ek is in die winkel.":
+        native: "I am in the shop."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "in": "in"
+          "die": "the"
+          "winkel": "shop"
+  "af-2351":
+    native: "basket"
+    notes:
+      "n1": "Mandjie is 'basket'. Its plural is mandjies. The ending -djie is said like -ki: MAN-ki."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n mandjie.":
+        native: "I have a basket."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "mandjie": "basket"
+      "Die brood is in die mandjie.":
+        native: "The bread is in the basket."
+        bases:
+          "Die": "the"
+          "brood": "bread"
+          "is": "is"
+          "in": "in"
+          "mandjie": "basket"
+  "af-2352":
+    native: "bottle"
+    notes:
+      "n1": "Bottel is 'bottle'. Its plural is bottels. The tt shows that the o is short."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop 'n bottel melk.":
+        native: "I buy a bottle of milk."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "bottel": "bottle"
+          "melk": "milk"
+      "Die bottel is klein.":
+        native: "The bottle is small."
+        bases:
+          "Die": "the"
+          "bottel": "bottle"
+          "is": "is"
+          "klein": "small"
+  "af-2353":
+    native: "cup; beaker"
+    notes:
+      "n1": "Beker is 'cup' or 'beaker', a drinking cup with no handle. Its plural is bekers and its small form is bekertjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek drink water uit 'n beker.":
+        native: "I drink water from a cup."
+        bases:
+          "Ek": "I"
+          "drink": "to drink"
+          "water": "water"
+          "uit": "out; from"
+          "n": "a"
+          "beker": "cup; beaker"
+      "Die beker is hier.":
+        native: "The cup is here."
+        bases:
+          "Die": "the"
+          "beker": "cup; beaker"
+          "is": "is"
+          "hier": "here"
+  "af-2354":
+    native: "box"
+    notes:
+      "n1": "Boks is 'box'. Its plural is bokse and its small form is boksie. The same word is also 'boxing', the sport."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop 'n boks eiers.":
+        native: "I buy a box of eggs."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "boks": "box"
+          "eiers": "egg (plural)"
+      "Die boks is groot.":
+        native: "The box is big."
+        bases:
+          "Die": "the"
+          "boks": "box"
+          "is": "is"
+          "groot": "big"
+  "af-2355":
+    native: "tin"
+    notes:
+      "n1": "Tin is 'tin', the metal and a tin can. The dump marks it as uncountable and gives no plural."
+    examples:
+      "Ek koop 'n tin tamaties.":
+        native: "I buy a tin of tomatoes."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "tin": "tin"
+          "tamaties": "tomato (plural)"
+      "Die tin is klein.":
+        native: "The tin is small."
+        bases:
+          "Die": "the"
+          "tin": "tin"
+          "is": "is"
+          "klein": "small"
+  "af-2356":
+    native: "paper"
+    notes:
+      "n1": "Papier is 'paper', or a piece of paper. Its plural is papiere and its small form is papiertjie. The ie is said like the ee of 'see'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop papier.":
+        native: "I buy paper."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "papier": "paper"
+      "Die papier is hier.":
+        native: "The paper is here."
+        bases:
+          "Die": "the"
+          "papier": "paper"
+          "is": "is"
+          "hier": "here"
+  "af-2357":
+    native: "baker"
+    notes:
+      "n1": "Bakker is 'baker', a person who bakes. Its plural is bakkers. It is built from bak (to bake) with -er, and the k is doubled to keep the vowel short."
+    forms: { "pl": "plural" }
+    examples:
+      "My pa is 'n bakker.":
+        native: "My dad is a baker."
+        bases:
+          "My": "my; me"
+          "pa": "dad"
+          "is": "is"
+          "n": "a"
+          "bakker": "baker"
+      "Die bakker bak brood.":
+        native: "The baker bakes bread."
+        bases:
+          "Die": "the"
+          "bakker": "baker"
+          "bak": "to bake; to fry"
+          "brood": "bread"
+  "af-2358":
+    native: "butcher"
+    notes:
+      "n1": "Slagter is 'butcher'. Its plural is slagters. The g is said like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop vleis by die slagter.":
+        native: "I buy meat at the butcher."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "vleis": "meat"
+          "by": "at; with"
+          "die": "the"
+          "slagter": "butcher"
+      "Die slagter is hier.":
+        native: "The butcher is here."
+        bases:
+          "Die": "the"
+          "slagter": "butcher"
+          "is": "is"
+          "hier": "here"
+  "af-2359":
+    native: "cent"
+    notes:
+      "n1": "Sent is 'cent', one hundredth of a rand. Its plural is sente."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is vyftig sent.":
+        native: "It is fifty cents."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "vyftig": "fifty"
+          "sent": "cent"
+      "Een rand is honderd sent.":
+        native: "One rand is a hundred cents."
+        bases:
+          "Een": "one"
+          "rand": "rand (South African currency)"
+          "is": "is"
+          "honderd": "hundred"
+          "sent": "cent"
+  "af-2360":
+    native: "to pay"
+    notes:
+      "n1": "Betaal is 'to pay'. The prefix be- is not stressed, so the stress falls on the second syllable. The verb has one form for every person."
+    examples:
+      "Ek betaal vyftig rand.":
+        native: "I pay fifty rand."
+        bases:
+          "Ek": "I"
+          "betaal": "to pay"
+          "vyftig": "fifty"
+          "rand": "rand (South African currency)"
+      "Ek betaal nie.":
+        native: "I do not pay."
+        bases:
+          "Ek": "I"
+          "betaal": "to pay"
+          "nie": "not"
