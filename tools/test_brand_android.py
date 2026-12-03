@@ -332,10 +332,9 @@ class ApplyTest(unittest.TestCase):
             }
             self.assertEqual(included, databases)
             self.assertEqual(len(rules.findall("include")), 3)
-            left_out = {e.get("path") for e in rules.findall("exclude")}
-            self.assertTrue(
-                {"downloaded", "ota_update", "backups", "logs"} <= left_out
-            )
+            # Lint rejects an exclude outside an included path; the include
+            # list alone leaves every other folder out.
+            self.assertEqual(rules.findall("exclude"), [])
 
     def _a_manifest_that_already_says_something_about_backup_is_corrected(
         self,
