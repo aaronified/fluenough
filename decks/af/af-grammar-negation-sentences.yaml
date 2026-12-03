@@ -1,0 +1,218 @@
+schema: 1
+id: "af-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-4400"
+    target: "Ek eet nie."
+    ipa: "ɛk iət ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "eet", ref: "af-1655" }, { word: "nie", ref: "af-0640" }]
+    confusables:
+      - { id: "c1", word: "nooit", kind: "word" }
+      - { id: "c2", word: "niks", kind: "word" }
+  - id: "af-4401"
+    target: "Ek eet nie brood nie."
+    ipa: "ɛk iət ni bruət ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "eet", ref: "af-1655" }, { word: "nie", ref: "af-0640" }, { word: "brood", ref: "af-2287" }]
+    confusables:
+      - { id: "c1", word: "niks", kind: "word" }
+      - { id: "c2", word: "geen", kind: "word" }
+  - id: "af-4402"
+    target: "Hy slaap nie."
+    ipa: "ɦəi slɑːp ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "slaap", ref: "af-1678" }, { word: "nie", ref: "af-0640" }]
+    confusables:
+      - { id: "c1", word: "nooit", kind: "word" }
+      - { id: "c2", word: "niemand", kind: "word" }
+  - id: "af-4403"
+    target: "Hy werk nie hier nie."
+    ipa: "ɦəi vɛrk ni ɦir ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "werk", ref: "af-1674" }, { word: "nie", ref: "af-0640" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "daar", kind: "word" }
+      - { id: "c2", word: "tuis", kind: "word" }
+  - id: "af-4404"
+    target: "Sy drink nie koffie nie."
+    ipa: "səi drəŋk ni ˈkɔfi ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "drink", ref: "af-1656" }, { word: "nie", ref: "af-0640" }, { word: "koffie", ref: "af-2340" }]
+    confusables:
+      - { id: "c1", word: "tee", kind: "word" }
+      - { id: "c2", word: "wyn", kind: "word" }
+  - id: "af-4405"
+    target: "Ons kom nie vandag nie."
+    ipa: "ɔns kɔm ni fənˈdax ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "kom", ref: "af-1651" }, { word: "nie", ref: "af-0640" }, { word: "vandag", ref: "af-1943" }]
+    confusables:
+      - { id: "c1", word: "gister", kind: "word" }
+      - { id: "c2", word: "môre", kind: "word" }
+  - id: "af-4406"
+    target: "Hulle speel nie hier nie."
+    ipa: "ˈɦœlə spiəl ni ɦir ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "speel", ref: "af-1673" }, { word: "nie", ref: "af-0640" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "daar", kind: "word" }
+      - { id: "c2", word: "buite", kind: "word" }
+  - id: "af-4407"
+    target: "Ek het nie 'n huis nie."
+    ipa: "ɛk ɦɛt ni ə ɦœis ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "nie", ref: "af-0640" }, { word: "n", ref: "af-0461" }, { word: "huis", ref: "af-0123" }]
+    confusables:
+      - { id: "c1", word: "kantoor", kind: "word" }
+      - { id: "c2", word: "winkel", kind: "word" }
+  - id: "af-4408"
+    target: "Ek is nie hier nie."
+    ipa: "ɛk əs ni ɦir ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "is", ref: "af-0464" }, { word: "nie", ref: "af-0640" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "daar", kind: "word" }
+      - { id: "c2", word: "tuis", kind: "word" }
+  - id: "af-4409"
+    target: "Hy is nie my broer nie."
+    ipa: "ɦəi əs ni məi bruːr ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "is", ref: "af-0464" }, { word: "nie", ref: "af-0640" }, { word: "my", ref: "af-1370" }, { word: "broer", ref: "af-1449" }]
+    confusables:
+      - { id: "c1", word: "pa", kind: "word" }
+      - { id: "c2", word: "oom", kind: "word" }
+  - id: "af-4410"
+    target: "Dit is nie groot nie."
+    ipa: "dət əs ni xruət ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Dit", ref: "af-1376" }, { word: "is", ref: "af-0464" }, { word: "nie", ref: "af-0640" }, { word: "groot", ref: "af-0125" }]
+    confusables:
+      - { id: "c1", word: "klein", kind: "word" }
+      - { id: "c2", word: "mooi", kind: "word" }
+  - id: "af-4411"
+    target: "Ek verstaan nie."
+    ipa: "ɛk fərˈstɑːn ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "verstaan", ref: "af-1683" }, { word: "nie", ref: "af-0640" }]
+    confusables:
+      - { id: "c1", word: "weet", kind: "word" }
+      - { id: "c2", word: "ken", kind: "word" }
+  - id: "af-4412"
+    target: "Ek het nie brood gekoop nie."
+    ipa: "ɛk ɦɛt ni bruət xəˈkuəp ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "nie", ref: "af-0640" }, { word: "brood", ref: "af-2287" }, { word: "gekoop", base: "koop" }]
+    confusables:
+      - { id: "c1", word: "kaas", kind: "word" }
+      - { id: "c2", word: "melk", kind: "word" }
+  - id: "af-4413"
+    target: "Ek weet dat hy nie kom nie."
+    ipa: "ɛk viət dat ɦəi ni kɔm ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "weet", ref: "af-1662" }, { word: "dat", ref: "af-0466" }, { word: "hy", ref: "af-0105" }, { word: "nie", ref: "af-0640" }, { word: "kom", ref: "af-1651" }]
+    confusables:
+      - { id: "c1", word: "hier", kind: "word" }
+      - { id: "c2", word: "vandag", kind: "word" }
+  - id: "af-4414"
+    target: "Sy sing nooit."
+    ipa: "səi səŋ noːit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Sy", ref: "af-0106" }, { word: "sing", ref: "af-2091" }, { word: "nooit", ref: "af-1721" }]
+    confusables:
+      - { id: "c1", word: "altyd", kind: "word" }
+      - { id: "c2", word: "soms", kind: "word" }
+  - id: "af-4415"
+    target: "Hy eet nooit vis."
+    ipa: "ɦəi iət noːit fəs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "eet", ref: "af-1655" }, { word: "nooit", ref: "af-1721" }, { word: "vis", ref: "af-2308" }]
+    confusables:
+      - { id: "c1", word: "altyd", kind: "word" }
+      - { id: "c2", word: "dikwels", kind: "word" }
+  - id: "af-4416"
+    target: "Hy weet niks."
+    ipa: "ɦəi viət nəks"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "weet", ref: "af-1662" }, { word: "niks", ref: "af-1384" }]
+    confusables:
+      - { id: "c1", word: "alles", kind: "word" }
+      - { id: "c2", word: "iets", kind: "word" }
+  - id: "af-4417"
+    target: "Niemand is hier."
+    ipa: "ˈnimant əs ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Niemand", ref: "af-1383" }, { word: "is", ref: "af-0464" }, { word: "hier", ref: "af-0127" }]
+    confusables:
+      - { id: "c1", word: "almal", kind: "word" }
+      - { id: "c2", word: "iemand", kind: "word" }
+  - id: "af-4418"
+    target: "Ek sien niemand."
+    ipa: "ɛk sin ˈnimant"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "sien", ref: "af-1657" }, { word: "niemand", ref: "af-1383" }]
+    confusables:
+      - { id: "c1", word: "almal", kind: "word" }
+      - { id: "c2", word: "iemand", kind: "word" }
+  - id: "af-4419"
+    target: "Hy het geen kinders."
+    ipa: "ɦəi ɦɛt xiən ˈkəndərs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "het", ref: "af-0465" }, { word: "geen", ref: "af-1796" }, { word: "kinders", base: "kind" }]
+    confusables:
+      - { id: "c1", word: "party", kind: "word" }
+      - { id: "c2", word: "baie", kind: "word" }
+  - id: "af-4420"
+    target: "Moenie huil nie."
+    ipa: "ˈmuni ɦœil ni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Moenie", ref: "af-0641" }, { word: "huil", ref: "af-2084" }, { word: "nie", ref: "af-0640" }]
+    confusables:
+      - { id: "c1", word: "jy", kind: "word" }
+      - { id: "c2", word: "asseblief", kind: "word" }

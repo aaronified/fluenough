@@ -1,0 +1,26 @@
+schema: 1
+id: "af-en-grammar-negation"
+kind: "layer"
+core: "af-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no: nie ... nie"
+description: "Seven verbs, each shown in four ways: a plain sentence, one with an extra word, and the two negative forms with one nie and with two nie. Written from Wikipedia's page on Afrikaans grammar and the Wiktionary entries of the words. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Saying no: nie ... nie"
+  slot_name: "kind of sentence"
+  slots:
+    "positive": "a plain sentence"
+    "with-more": "a plain sentence with an extra word"
+    "one-nie": "the negative, one nie after the verb"
+    "two-nie": "the negative with the extra word: nie before it and nie at the end"
+  entries:
+    "eet": "to eat. He eats; He eats bread; He does not eat; He does not eat bread"
+    "slaap": "to sleep. He sleeps; He sleeps here; He does not sleep; He does not sleep here"
+    "werk": "to work. He works; He works today; He does not work; He does not work today"
+    "drink": "to drink. He drinks; He drinks coffee; He does not drink; He does not drink coffee"
+    "kom": "to come. He comes; He comes today; He does not come; He does not come today"
+    "lees": "to read. He reads; He reads the question; He does not read; He does not read the question"
+    "speel": "to play. He plays; He plays here; He does not play; He does not play here"
+  notes: "Afrikaans says no with nie, and usually a second nie closes the sentence: Hy kan nie Afrikaans praat nie, lit. he can not Afrikaans speak not (Wikipedia's page on Afrikaans grammar). When nothing comes after the verb there is only one nie: Hy is in die hospitaal, maar hy eet nie (Wikipedia). The first nie stands after the verb; the second goes at the end of the clause, after everything that follows the verb. The double nie also appears inside a clause that hangs on another: Ek het nie geweet dat hy sou kom nie (Wikipedia). Other negative words (nooit, niks, niemand, geen) are taught in the sentences. Sources: Wikipedia, Afrikaans grammar (the section on the double negative); Wiktionary entries nie, eet, slaap, werk, drink, kom, lees, speel."
