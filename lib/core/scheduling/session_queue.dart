@@ -376,7 +376,10 @@ class SessionQueue {
       for (final MapEntry(key: deck, value: items) in knownDue.entries) {
         final count = sampleCount(
           <FsrsState>[for (final i in items) i.state!],
-          byDeck[deck]!,
+          // A deck whose only reviewed pairs are in modes the count above
+          // does not allow (a word's forms, asked only beside its siblings)
+          // has no entry: it has had nothing today (APP-CORE-006).
+          byDeck[deck] ?? const <FsrsState>[],
           now: now,
         );
         // Longest since reviewed first; the due order breaks ties.
