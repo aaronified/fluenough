@@ -233,45 +233,16 @@ abstract final class ZipFiles {
           throw const FormatException('unsafe zip: compression ratio too high');
         }
       }
-      if (local + 30 > data.length ||
-          view.getUint32(local, Endian.little) != _localSignature) {
-        throw const FormatException('not a backup file: damaged zip');
-      }
-      final start =
-          local +
-          30 +
-          view.getUint16(local + 26, Endian.little) +
-          view.getUint16(local + 28, Endian.little);
-      if (start + packed > data.length) {
-        throw const FormatException('not a backup file: cut short');
-      }
-      final raw = Uint8List.sublistView(data, start, start + packed);
-      final Uint8List content;
-      switch (method) {
-        case 0:
-          content = Uint8List.fromList(raw);
-        case 8:
-          // Unpacked in pieces and stopped at the size the entry declares,
-          // so a lying header cannot ask for more memory than it says.
-          final sink = _CappedSink(size);
-          try {
-            final input = ZLibDecoder(raw: true).startChunkedConversion(sink);
-            for (var from = 0; from < raw.length; from += 16384) {
-              final to = from + 16384 < raw.length ? from + 16384 : raw.length;
-              input.add(Uint8List.sublistView(raw, from, to));
-            }
-            input.close();
-          } on Object {
-            throw const FormatException('not a backup file: damaged zip');
-          }
-          content = sink.takeBytes();
-        default:
-          throw FormatException('not a backup file: zip method $method');
-      }
-      if (content.length != size || crc32(content) != crc) {
-        throw FormatException('not a backup file: $name is damaged');
-      }
-      files[name] = content;
+      files[name] = _unpack(
+        data,
+        view,
+        name: name,
+        method: method,
+        crc: crc,
+        packed: packed,
+        size: size,
+        local: local,
+      );
     }
     if (limits != null &&
         unpacked > 4 * limits.ratioFloorBytes &&
@@ -279,6 +250,111 @@ abstract final class ZipFiles {
       throw const FormatException('unsafe zip: compression ratio too high');
     }
     return files;
+  }
+
+  /// The file [name] of the zip [bytes], unpacked and checked against its
+  /// checksum, or null when the zip holds no such file (APP-LAYER-004). Only
+  /// the central directory and that one entry are read: what the list of
+  /// backups needs of each, its manifest, without unpacking the rest. Throws
+  /// [FormatException] as [decode] does for bytes that are not a zip, or a
+  /// damaged directory or entry.
+  static Uint8List? readEntry(List<int> bytes, String name) {
+    final data = bytes is Uint8List ? bytes : Uint8List.fromList(bytes);
+    final view = ByteData.sublistView(data);
+    final end = _findEnd(data, view);
+    final entries = view.getUint16(end + 10, Endian.little);
+    var at = view.getUint32(end + 16, Endian.little);
+    for (var i = 0; i < entries; i++) {
+      if (at + 46 > data.length ||
+          view.getUint32(at, Endian.little) != _centralSignature) {
+        throw const FormatException('not a backup file: damaged zip');
+      }
+      final flags = view.getUint16(at + 8, Endian.little);
+      final nameLength = view.getUint16(at + 28, Endian.little);
+      final extraLength = view.getUint16(at + 30, Endian.little);
+      final commentLength = view.getUint16(at + 32, Endian.little);
+      if (at + 46 + nameLength > data.length) {
+        throw const FormatException('not a backup file: damaged zip');
+      }
+      final found = utf8.decode(
+        Uint8List.sublistView(data, at + 46, at + 46 + nameLength),
+        allowMalformed: true,
+      );
+      if (found == name) {
+        if ((flags & 1) != 0) {
+          throw const FormatException('not a backup file: encrypted zip');
+        }
+        final size = view.getUint32(at + 24, Endian.little);
+        if (size > maxEntryBytes) {
+          throw const FormatException('not a backup file: entry too large');
+        }
+        return _unpack(
+          data,
+          view,
+          name: name,
+          method: view.getUint16(at + 10, Endian.little),
+          crc: view.getUint32(at + 16, Endian.little),
+          packed: view.getUint32(at + 20, Endian.little),
+          size: size,
+          local: view.getUint32(at + 42, Endian.little),
+        );
+      }
+      at += 46 + nameLength + extraLength + commentLength;
+    }
+    return null;
+  }
+
+  /// The entry [name] whose local header is at [local], unpacked ([method]
+  /// 0, stored, or 8, deflated) and checked against its [size] and [crc].
+  static Uint8List _unpack(
+    Uint8List data,
+    ByteData view, {
+    required String name,
+    required int method,
+    required int crc,
+    required int packed,
+    required int size,
+    required int local,
+  }) {
+    if (local + 30 > data.length ||
+        view.getUint32(local, Endian.little) != _localSignature) {
+      throw const FormatException('not a backup file: damaged zip');
+    }
+    final start =
+        local +
+        30 +
+        view.getUint16(local + 26, Endian.little) +
+        view.getUint16(local + 28, Endian.little);
+    if (start + packed > data.length) {
+      throw const FormatException('not a backup file: cut short');
+    }
+    final raw = Uint8List.sublistView(data, start, start + packed);
+    final Uint8List content;
+    switch (method) {
+      case 0:
+        content = Uint8List.fromList(raw);
+      case 8:
+        // Unpacked in pieces and stopped at the size the entry declares,
+        // so a lying header cannot ask for more memory than it says.
+        final sink = _CappedSink(size);
+        try {
+          final input = ZLibDecoder(raw: true).startChunkedConversion(sink);
+          for (var from = 0; from < raw.length; from += 16384) {
+            final to = from + 16384 < raw.length ? from + 16384 : raw.length;
+            input.add(Uint8List.sublistView(raw, from, to));
+          }
+          input.close();
+        } on Object {
+          throw const FormatException('not a backup file: damaged zip');
+        }
+        content = sink.takeBytes();
+      default:
+        throw FormatException('not a backup file: zip method $method');
+    }
+    if (content.length != size || crc32(content) != crc) {
+      throw FormatException('not a backup file: $name is damaged');
+    }
+    return content;
   }
 
   /// Refuses a name that could land outside the folder it is unpacked into.

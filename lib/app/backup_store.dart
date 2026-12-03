@@ -40,11 +40,26 @@ class FileBackupStore implements BackupStore {
 
   int _count = 0;
 
+  /// What a backup is written as before it is moved into place.
+  static const String _partial = '.part';
+
+  /// How old a half-written backup must be to be deleted: older than any
+  /// write still going on.
+  static const Duration stalePart = Duration(days: 1);
+
+  /// Every backup kept, newest first, each read from its manifest alone.
+  /// A half-written backup older than [stalePart], left when the app was
+  /// stopped during the write (APP-LAYER-005), is deleted on the way: it is
+  /// the store's own temporary file, and nothing else would ever remove it.
   @override
   Future<List<StoredBackup>> list() async {
     if (!await directory.exists()) return const <StoredBackup>[];
     final found = <StoredBackup>[];
     await for (final entity in directory.list()) {
+      if (entity is File && entity.path.endsWith(_partial)) {
+        await _removeIfStale(entity);
+        continue;
+      }
       if (entity is! File || !entity.path.endsWith('.${AppBackup.extension}')) {
         continue;
       }
@@ -62,6 +77,15 @@ class FileBackupStore implements BackupStore {
     return _newestFirst(found);
   }
 
+  static Future<void> _removeIfStale(File part) async {
+    try {
+      final age = DateTime.now().difference(await part.lastModified());
+      if (age > stalePart) await part.delete();
+    } on FileSystemException {
+      // Gone already, or not ours to delete: listed as nothing either way.
+    }
+  }
+
   @override
   Future<StoredBackup> add(AppBackup backup) async {
     await directory.create(recursive: true);
@@ -76,13 +100,13 @@ class FileBackupStore implements BackupStore {
         '${AppBackup.extension}';
     final file = File('${directory.path}/$name');
     // Written beside, then moved in: a backup cut short is never listed.
-    final partial = File('${file.path}.part');
-    await partial.writeAsBytes(backup.encode(), flush: true);
+    final partial = File('${file.path}$_partial');
+    final bytes = backup.encode();
+    await partial.writeAsBytes(bytes, flush: true);
     await partial.rename(file.path);
-    return StoredBackup(
-      id: name,
-      info: BackupInfo.peek(await file.readAsBytes()),
-    );
+    // Its manifest, from the bytes in hand: the file is not read back
+    // (APP-LAYER-004).
+    return StoredBackup(id: name, info: BackupInfo.peek(bytes));
   }
 
   @override
