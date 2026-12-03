@@ -1,0 +1,358 @@
+schema: 1
+id: "af-en-directions"
+kind: "layer"
+core: "af-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Directions"
+license: "CC-BY-SA-4.0"
+description: "Finding your way: north, south, east and west, straight on, right, the left-hand and right-hand side, streets and roads, a corner, a map, a bridge, a traffic light, near and far, and the verb to turn. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2490":
+    native: "north"
+    notes:
+      "n1": "Noord is 'north'. The dump lists it as an adverb: ons gaan noord. The oo is a long vowel."
+    examples:
+      "Ons gaan noord.":
+        native: "We go north."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "noord": "north"
+      "Die huis is noord.":
+        native: "The house is north."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "noord": "north"
+  "af-2491":
+    native: "south"
+    notes:
+      "n1": "Suid is 'south'. The ui is a rounded vowel, like ee said with rounded lips, and the d at the end is said as t."
+    examples:
+      "Ons gaan suid.":
+        native: "We go south."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "suid": "south"
+      "Die winkel is suid.":
+        native: "The shop is south."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "suid": "south"
+  "af-2492":
+    native: "east"
+    notes:
+      "n1": "Oos is 'east'. The oo is a long vowel."
+    examples:
+      "Ons gaan oos.":
+        native: "We go east."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "oos": "east"
+      "Die mark is oos.":
+        native: "The market is east."
+        bases:
+          "Die": "the"
+          "mark": "market"
+          "is": "is"
+          "oos": "east"
+  "af-2493":
+    native: "west"
+    notes:
+      "n1": "Wes is 'west'. The w is said like English v."
+    examples:
+      "Ons gaan wes.":
+        native: "We go west."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "wes": "west"
+      "Die huis is wes.":
+        native: "The house is west."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "is"
+          "wes": "west"
+  "af-2494":
+    native: "straight on"
+    notes:
+      "n1": "Reguit is 'straight' or 'straight on', one word. It is how you tell someone to carry on without turning: gaan reguit."
+    examples:
+      "Gaan reguit.":
+        native: "Go straight on."
+        bases:
+          "Gaan": "to go"
+          "reguit": "straight on"
+      "Ons gaan reguit.":
+        native: "We go straight on."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "reguit": "straight on"
+  "af-2495":
+    native: "on the right; to the right"
+    notes:
+      "n1": "Regs is 'on the right' or 'to the right'. It is a direction word like noord: gaan regs. The g is said like the ch in Scottish 'loch'."
+    examples:
+      "Draai regs.":
+        native: "Turn right."
+        bases:
+          "Draai": "to turn; to throw"
+          "regs": "on the right; to the right"
+      "Die winkel is regs.":
+        native: "The shop is on the right."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "regs": "on the right; to the right"
+  "af-2496":
+    native: "left-hand side"
+    notes:
+      "n1": "Linkerkant is 'left-hand side', made of linker (left) and kant (side). Its plural is linkerkante. Afrikaans says aan die linkerkant for 'on the left'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die winkel is aan die linkerkant.":
+        native: "The shop is on the left-hand side."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "aan": "on; at"
+          "linkerkant": "left-hand side"
+      "Die straat is aan die linkerkant.":
+        native: "The street is on the left-hand side."
+        bases:
+          "Die": "the"
+          "straat": "street; road"
+          "is": "is"
+          "aan": "on; at"
+          "linkerkant": "left-hand side"
+  "af-2497":
+    native: "right-hand side"
+    notes:
+      "n1": "Regterkant is 'right-hand side', made of regter (right) and kant (side). Its plural is regterkante. Afrikaans says aan die regterkant for 'on the right'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die mark is aan die regterkant.":
+        native: "The market is on the right-hand side."
+        bases:
+          "Die": "the"
+          "mark": "market"
+          "is": "is"
+          "aan": "on; at"
+          "regterkant": "right-hand side"
+      "Die brug is aan die regterkant.":
+        native: "The bridge is on the right-hand side."
+        bases:
+          "Die": "the"
+          "brug": "bridge"
+          "is": "is"
+          "aan": "on; at"
+          "regterkant": "right-hand side"
+  "af-2498":
+    native: "street; road"
+    notes:
+      "n1": "Straat is 'street' or 'road'. Its plural is strate. The aa is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Die winkel is in die straat.":
+        native: "The shop is in the street."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "in": "in"
+          "straat": "street; road"
+      "Die straat is groot.":
+        native: "The street is big."
+        bases:
+          "Die": "the"
+          "straat": "street; road"
+          "is": "is"
+          "groot": "big"
+  "af-2499":
+    native: "path; way; road"
+    notes:
+      "n1": "Pad is 'path', 'way' or 'road'. Its plural is paaie, with a long aa, and its small form is paadjie. The d at the end is said as t."
+    forms: { "pl": "plural" }
+    examples:
+      "Die pad is klein.":
+        native: "The road is small."
+        bases:
+          "Die": "the"
+          "pad": "path; way; road"
+          "is": "is"
+          "klein": "small"
+      "Waar is die pad?":
+        native: "Where is the road?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "pad": "path; way; road"
+  "af-2500":
+    native: "corner"
+    notes:
+      "n1": "Hoek is 'corner'. The dump lists the other senses 'angle' and 'hook'. Its plural is hoeke. The oe is like the oo of 'moon'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die winkel is by die hoek.":
+        native: "The shop is at the corner."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "by": "at; with"
+          "hoek": "corner"
+      "Ek wag by die hoek.":
+        native: "I wait at the corner."
+        bases:
+          "Ek": "I"
+          "wag": "to wait"
+          "by": "at; with"
+          "die": "the"
+          "hoek": "corner"
+  "af-2501":
+    native: "map; card"
+    notes:
+      "n1": "Kaart is 'map' and also 'card'. Its plural is kaarte. The aa is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n kaart.":
+        native: "I have a map."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "kaart": "map; card"
+      "Waar is die kaart?":
+        native: "Where is the map?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "kaart": "map; card"
+  "af-2502":
+    native: "bridge"
+    notes:
+      "n1": "Brug is 'bridge'. Its plural is brûe, with an accent on the u that you do not find in the singular, and its small form is bruggie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die winkel is by die brug.":
+        native: "The shop is at the bridge."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "by": "at; with"
+          "brug": "bridge"
+      "Die brug is groot.":
+        native: "The bridge is big."
+        bases:
+          "Die": "the"
+          "brug": "bridge"
+          "is": "is"
+          "groot": "big"
+  "af-2503":
+    native: "direction"
+    notes:
+      "n1": "Rigting is 'direction'. Its plural is rigtings. The g in the first syllable is said like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Watter rigting is dit?":
+        native: "Which direction is it?"
+        bases:
+          "Watter": "which"
+          "rigting": "direction"
+          "is": "is"
+          "dit": "it; this; that"
+      "Die rigting is noord.":
+        native: "The direction is north."
+        bases:
+          "Die": "the"
+          "rigting": "direction"
+          "is": "is"
+          "noord": "north"
+  "af-2504":
+    native: "traffic light; robot"
+    notes:
+      "n1": "Robot is 'robot', and in South Africa it is also the word for a traffic light. Its plural is robotte, with the t doubled."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek wag by die robot.":
+        native: "I wait at the traffic light."
+        bases:
+          "Ek": "I"
+          "wag": "to wait"
+          "by": "at; with"
+          "die": "the"
+          "robot": "traffic light; robot"
+      "Die robot is daar.":
+        native: "The traffic light is there."
+        bases:
+          "Die": "the"
+          "robot": "traffic light; robot"
+          "is": "is"
+          "daar": "there"
+  "af-2505":
+    native: "to turn; to throw"
+    notes:
+      "n1": "Draai is 'to turn', as in draai regs (turn right). The dump also lists 'to throw'. The verb has one form for every person."
+    examples:
+      "Draai regs.":
+        native: "Turn right."
+        bases:
+          "Draai": "to turn; to throw"
+          "regs": "on the right; to the right"
+      "Ek draai hier.":
+        native: "I turn here."
+        bases:
+          "Ek": "I"
+          "draai": "to turn; to throw"
+          "hier": "here"
+  "af-2506":
+    native: "far"
+    notes:
+      "n1": "Ver is 'far' or 'distant': is dit ver? means 'is it far?'."
+    examples:
+      "Is dit ver?":
+        native: "Is it far?"
+        bases:
+          "Is": "is"
+          "dit": "it; this; that"
+          "ver": "far"
+      "Die winkel is nie ver nie.":
+        native: "The shop is not far."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "nie": "not"
+          "ver": "far"
+  "af-2507":
+    native: "near; nearby"
+    notes:
+      "n1": "Naby is 'near' or 'nearby', as in die winkel is naby. It also works as a particle before a noun, meaning 'near'."
+    examples:
+      "Is dit naby?":
+        native: "Is it near?"
+        bases:
+          "Is": "is"
+          "dit": "it; this; that"
+          "naby": "near; nearby"
+      "Die winkel is naby.":
+        native: "The shop is near."
+        bases:
+          "Die": "the"
+          "winkel": "shop"
+          "is": "is"
+          "naby": "near; nearby"
