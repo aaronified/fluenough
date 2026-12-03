@@ -137,7 +137,7 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-4020 | numbers-big | word | The forties are spelled with ਲ਼ as in the dictionary; confirm the spelling of 41 to 48 against everyday writing | PA-W4A | 2026-12-03 |
 | pa-4024 | numbers-big | word | The dictionary lists ਪੰਤਾਲ਼ੀ and ਪੰਜਤਾਲੀ for 45; confirm which is usual | PA-W4A | 2026-12-03 |
 | pa-4008 | numbers-big | note | The note says ਉਣ- at the start means one short of the next ten; confirm | PA-W4A | 2026-12-03 |
-| pa-4037 | numbers-big | word | Spelling of 58 is the dictionary's; confirm it is the usual form | PA-W4A | 2026-12-03 |
+| pa-4037 | numbers-big | word | Spelling of 58 is the dictionary's and may be a typo for ਅਠਵੰਜਾ, which was not found; confirm | PA-W4A | 2026-12-03 |
 | pa-4042 | numbers-big | word | Spelling of 63 with a subjoined ਰ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
 | pa-4048 | numbers-big | word | Spelling of 69 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
 | pa-4050 | numbers-big | word | Spelling of 71 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
@@ -160,7 +160,7 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-4211 | groceries | meaning | Glossed shopping; the dictionary gives merchandise and a deal; confirm the shopping sense | PA-W4A | 2026-12-03 |
 | pa-4301 | market | word | The dictionary entry is spelled ਕ਼ੀਮਤ with a nukta; taught without it; confirm which is usual | PA-W4A | 2026-12-03 |
 | pa-4307 | market | note | The note says ਰੁਪਏ is the form after a number, as in ਪੰਜ ਰੁਪਏ; not in the dictionary entry; confirm | PA-W4A | 2026-12-03 |
-| pa-4405 | directions | meaning | The dictionary gives to turn and to wander; the turn-left sense in the examples is unconfirmed, ਮੁੜਨਾ may be usual | PA-W4A | 2026-12-03 |
+| pa-4405 | directions | meaning | Glossed to wander or go around from the dictionary; the turn sense is left out and ਮੁੜਨਾ was not found, confirm the gloss and examples | PA-W4A | 2026-12-03 |
 | pa-4401 | directions | word | Taught with ਲ਼ as the dictionary headword; the plain spelling ਗਲੀ is also common; confirm which to teach | PA-W4A | 2026-12-03 |
 | pa-4500 | grammar-likes | note | The note says to like is said with ਮੈਨੂੰ and the thing liked; confirm the construction | PA-W4A | 2026-12-03 |
 | pa-4520 | grammar-needs-sentences | note | The note says ਚਾਹੀਦਾ agrees with the thing needed and is a form of ਚਾਹੁਣਾ; confirm | PA-W4A | 2026-12-03 |
@@ -199,3 +199,5 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-5700 | grammar-articles | note | The articles note says a bare noun is a known thing and ਇੱਕ is a; confirm | PA-W4B | 2026-12-03 |
 | pa-5714 | grammar-articles | example | Composed example of ਕੋਈ with ਨਹੀਂ for nobody; confirm | PA-W4B | 2026-12-03 |
 | pa-5712 | grammar-articles | note | The note says a job takes no word for a; confirm | PA-W4B | 2026-12-03 |
+| pa-4083 | numbers-big | word | 96 is spelled ਛਿਆਨਵੇਂ from the pattern of 95 and 97; the dictionary spelling was malformed, confirm | PA-W4A | 2026-12-03 |
+| pa-4103 | food | meaning | Gender of ਦਹੀਂ taken from the dictionary; native check of gender needed | PA-W4A | 2026-12-03 |
