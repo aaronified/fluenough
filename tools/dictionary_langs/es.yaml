@@ -1,0 +1,111 @@
+# The Spanish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "es"
+name: "Spanish"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Spanish"
+    url: "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl"
+    lang_code: "es"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Spanish"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "ethnic-slur", "slur", "vulgar", "misspelling", "nonstandard"]
+  # A form row with any of these tags is dropped.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# The reading and IPA come only from the app's own engines, never from the
+# source. `ipa` is tools/transcribe.py's broad IPA for the language (its
+# `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
+# which derives the narrow [ ] form from the broad one (tools/derive_phonetic.py).
+# An engine that gives nothing leaves the field out and the report lists the
+# entry.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/es/es-phonetics.yaml"
+  reading: false
+  # What the IPA is, for the pack's notice (the decks' course variety).
+  variety: "Standard Spanish as the decks write it: Castilian, with distincion (theta)"
+# Searches the built pack must answer (a gate of dictionary_validate.py): the
+# query, the entry id it must find, and how (headword `h`, a form of it `f`,
+# an English gloss `g`).
+checks:
+  - {query: "casa", id: "casa#noun", via: "h"}
+  - {query: "Niño", id: "niño#noun", via: "h"}
+  - {query: "nino", id: "niño#noun", via: "h"}
+  - {query: "pies", id: "pie#noun", via: "f"}
+  - {query: "hablé", id: "hablar#verb", via: "f"}
+  - {query: "hable", id: "hablar#verb", via: "f"}
+  - {query: "foot", id: "pie#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Primary letters in order; a longer unit wins; accents are secondary.
+  # Spanish since 2010: ch and ll are not letters of their own; n-tilde follows n.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "ñ", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Where marks are letters (Indic scripts) set `strip_marks` to false.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

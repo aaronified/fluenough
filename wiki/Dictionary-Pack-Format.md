@@ -1,0 +1,95 @@
+# Dictionary pack format
+
+Source of truth: this wiki page. Format version **1**. The plan is [Plan-Dictionary](Plan-Dictionary); the tools that write a pack are `tools/dictionary_*.py` ([Deck-Tools](Deck-Tools) style, stdlib and PyYAML only); `tools/dictionary_pack.py` is the reference reader, and the app's reader is written against this page and that file, not against the builder.
+
+A pack is the dictionary of one language: a folder `dictionaries/<lang>/` on the `decks-live` branch, with an entry in `dictionaries/index.json`. It is built by tools from open sources and never typed or edited by hand. The pack is published under **CC BY-SA 4.0**; the folder carries `NOTICE.md` and `LICENSE.txt`, apart from the app code and the deck licences.
+
+## Files
+
+| File | What | Read when |
+|---|---|---|
+| `manifest.json` | Small (under 100 KB for Spanish): everything a reader needs except the data | Once, on open |
+| `e0000.jsonl.gz`, `e0001...` | **Entry shards**: 1,000 entries each (config `pack.shard_entries`), one JSON object per line, in collation order | An entry opens: only its shard |
+| `i0000.tsv.gz`, ... | **Index shards**: sorted search keys with the entries they find (headwords and forms) | A search: one shard per key |
+| `g0000.tsv.gz`, ... | **Gloss index shards**: sorted English words with the entries whose glosses hold them | An English search |
+| `NOTICE.md`, `LICENSE.txt` | Licence and credits | The Sources screen |
+
+Every `.gz` file is plain gzip (stdlib), written with no file name and no time, so the same input gives the same bytes. Each file is under 20 MB (config `pack.budget_file_bytes`) and the whole pack under its budget (Spanish: 40 MB); the build fails above either.
+
+Nothing is loaded whole. A reader opens the manifest, finds the one index shard a key belongs to by binary search on the shards' `first` keys, reads it, and reads the entry's own shard. Measured on the Spanish pack: a lookup reads one index shard (about 25 ms in Python).
+
+## Entries and numbers
+
+An **entry** is a base word of one part of speech. Entries are numbered `0 ... entries-1` in collation order over the whole pack; the number `n` is stable inside one pack version only (use the entry's `id`, `headword#pos`, for anything that must last: a content report, a link). Entry shard `k` holds entries `n .. n+count-1` (`manifest.entries[k].n` and `.count`); entry `n` is line `n - shard.n` of its shard (binary search `entries[].n`).
+
+Inflected forms are **not entries** (owner decision, 2026-12-02). Each form is a row of its base word's `fm` table and a `f` row in the index that lands on the base word.
+
+## Entry object
+
+One JSON object per line. Short keys; a field that is empty is absent.
+
+| Key | Type | Meaning |
+|---|---|---|
+| `h` | text | Headword, NFC |
+| `p` | text | Part of speech: `noun verb adj adv pron det art prep postp conj intj num part contr phrase proverb` (the config's list) |
+| `g` | text | Gender letters of `m f n`, sorted by that order (`m`, `f`, `mf`) |
+| `ipa` | text | Broad IPA from the app's engine, no slashes |
+| `ph` | text | Narrow IPA in square brackets, from the language's phonetic rules |
+| `rd` | text | Reading in Latin letters (only languages whose engine gives one and it differs from `h`) |
+| `hf` | list of text | Other script forms of the headword (Hindustani's second script); each is also a search key |
+| `s` | list of sense | At least one; see below |
+| `fm` | list of `[form, tagset]` | The forms table; `tagset` is an index into `manifest.tagsets` |
+| `ety` | text | Etymology, cut to a sentence end |
+| `rel` | object | `rel` (related), `der` (derived) and `ant` (antonyms), lists of headwords **that are entries of this pack** (a link to a word the pack lacks is dropped by the build) |
+
+**Sense:** `g` gloss (the English gloss; a gloss with a parent reads `parent: child`); `t` tags (register, region, topic: `colloquial`, `Mexico`, `anatomy`; text as the source writes them); `ex` examples; `syn` synonyms (headwords of the pack).
+
+**Example:** `{"t": text, "tr": its English translation, "s": source code}` and, for a source that credits a person, `id` and `by` (the stage 2 Tatoeba sentences: sentence id and author).
+
+**Forms row:** `["pies", 3]` with `manifest.tagsets[3] == ["plural"]`. Tags are the source's grammar tags (`first-person`, `present`, `singular`, `subjunctive`, ...), sorted. A reader prints a row as the form and its tags, and a redirect as "pies is a form of pie".
+
+## Search keys
+
+The **key** of a text is: Unicode NFKD, the combining marks removed (only if `manifest.search.strip_marks`), lower-cased (only if `manifest.search.lowercase`), NFC. Spanish strips marks (so `nino` finds `niño`); a language whose marks are letters (the Indic scripts) sets `strip_marks` false. A reader folds the learner's text the same way, and the keys are compared by **code point** (the order the shards are sorted in, `str` ordering in Python, `String.compareTo` in Dart). The app may rank an exact accented match above its folded siblings: the entry has the true headword.
+
+**Index shard lines:** `key<TAB>h<TAB>f`, each of `h` and `f` a comma-separated list of entry numbers (possibly empty): `h` the entries whose headword (or `hf`, or `rd`) has this key, `f` the entries whose forms table has a row with this key (the key of the headword itself is not repeated in `f`). A form that is also a headword (`casa`, a noun, and `casa`, a form of `casar`) has both lists. `manifest.index[k]` has the shard's `first` key and key count; the shard for a key is the last one whose `first` is not above it; a prefix search continues into following shards while keys start with the prefix.
+
+**Gloss shard lines:** `word<TAB>n,n,...`, English words (folded as above, three letters or more, without stop words, parenthesised text ignored) from the first three senses' glosses, best first (an earlier sense, a shorter gloss, a one-word headword), at most 60 entries per word.
+
+**Order of a search** (as `dictionary_pack.Pack.search`): exact headwords, exact forms (landing on the base word), headword prefixes, then English glosses.
+
+## Manifest
+
+| Key | Meaning |
+|---|---|
+| `format` | 1; a reader refuses a major number it does not know |
+| `language`, `name` | Code and English name |
+| `version` | The source dump's date (`YYYY-MM-DD`): a pack is versioned by its sources; an unchanged language is not rebuilt |
+| `state` | `complete` or `partial` |
+| `reviewed` | `false` until a native reviewer has read the spot-check sheet (the app shows "not yet reviewed") |
+| `licence`, `licence_url`, `min_app` | The pack's licence and the oldest app that reads it |
+| `sources` | Source table by code: `w` Wiktionary (name, via kaikki.org, licence and its link, the extract's URL, `page_url` template with `{title}`, `dump` date, `adapted: true`), `e` the app's engines; stage 2 adds `t` Tatoeba and `d` Wikidata |
+| `field_sources` | Entry field to source code: where each field comes from. An example may name its own `s`. This is the per-field attribution the entry screen's footer prints |
+| `search` | `strip_marks`, `lowercase` |
+| `alphabet`, `jump` | The language's letters in order, and `[{l, n}]`: the first entry of each letter (`#` for others), so the app needs no collation of its own |
+| `counts` | `entries`, `forms`, `index_keys`, `gloss_words` |
+| `tagsets` | The distinct forms tag lists, most used first |
+| `entries`, `index`, `gloss` | Shard lists: `f` file, `bytes`, `sha256`, and `n`, `count`, `first` (headword) for entries; `first` key and `keys` for the others |
+
+## Index of packs: `dictionaries/index.json`
+
+Beside the deck index, generated by `tools/dictionary_index.py index --root dictionaries` and checked in CI. Per language: `name`, `version`, `state`, `reviewed`, `words`, `forms`, `licence`, `licence_url`, `min_app`, `sources` (each source's name, licence and dump date), `format`, `bytes` (the download size) and `files`: every file with `path` (relative to `dictionaries/`), `bytes` and `sha256`, so a downloader can verify each. `min_app` is a placeholder until the Words tab is released.
+
+## Attribution
+
+Every entry is Wiktionary's work, adapted (shortened, filtered, re-arranged) by the tools: its page is `sources.w.page_url` with the headword for `{title}`, which lists the authors; the extract carries no page revision, so the dump date is the version. Pronunciation (`ipa`, `ph`, `rd`) is the app's own engines' output, never Wiktionary's. Tatoeba examples (stage 2) carry the sentence `id` and its author `by` and are CC BY 2.0 FR; Wikidata lexemes are CC0. The Sources screen and [Sources-and-Attributions](Sources-and-Attributions) carry the same lines.
+
+## The config (`tools/dictionary_langs/<code>.yaml`)
+
+The only input an agent supplies for a language; Spanish is `es.yaml`. Blocks: `language`, `name`, `scripts` (Unicode script prefixes a headword's letters must belong to); `pack` (licence, `min_app`, shard sizes, budgets); `sources` (each source's kind, URL, licence, page URL template); `filters` (`pos` map from the source's parts of speech to codes, sense and form tags dropped, and caps: senses, examples, forms, related words, etymology length); `engines` (`ipa: "transcribe"`, `phonetic_rules`, `reading`, `variety`); `collation.alphabet`; `search`; `checks` (test searches the built pack must answer). A new language is a copy of a similar config with its own values.
+
+## Pipeline
+
+`dictionary_run.py <lang> --work W --out O` runs, and stops at the first failing gate: `dictionary_fetch` (stream the source, keep a lean extract, record versions), `dictionary_convert` (entries, forms as rows, filters, report of skips), `dictionary_normalise` (IPA and reading from the engines, report of what they could not cover), `dictionary_validate` (entry gates), `dictionary_build` (the pack, the budget), `dictionary_validate --pack` (the pack gates and the test searches), and a spot-check sheet. `dictionary_validate.py --all dictionaries` is the decks-live CI step: every pack against its config, and the index against the packs. The work folder holds each step's report with wall time and peak memory.
+
+See also: [Plan-Dictionary](Plan-Dictionary) · [Sources-and-Attributions](Sources-and-Attributions).

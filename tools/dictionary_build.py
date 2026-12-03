@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Step 5 of the dictionary pipeline: build the pack (wiki/Dictionary-Pack-Format.md).
+
+    python3 tools/dictionary_build.py es --work /tmp/dict-work [--out DIR]
+
+Reads `<work>/<lang>/entries-normalised.jsonl.gz` (after the validator's entry
+gates) and `sources.json`; writes the pack to `<out>/<lang>/` (default
+`<work>/out/<lang>/`): `manifest.json`, the entry shards `e0000.jsonl.gz ...`,
+the index shards `i0000.tsv.gz ...`, the gloss index shards `g0000.tsv.gz ...`,
+`NOTICE.md` and `LICENSE.txt`. Fails (exit 1) when the pack or one file is above
+the config's budget. The same input gives the same bytes.
+
+Stdlib and PyYAML only.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import dictionary_lib as dl  # noqa: E402
+
+POS_ORDER = ["noun", "verb", "adj", "adv", "pron", "det", "art", "prep", "postp", "conj",
+             "intj", "num", "part", "contr", "phrase", "proverb"]
+# Words too common to find a meaning by.
+STOP = set("""a an the of to in on at for and or with by from as is are be been being was were it its
+this that these those one who whom whose which what any some not no used use uses using
+into onto over under up down out off than then there their they them he she his her we you
+your i me my our can may might will would shall should do does did done has have had having
+such very more most also other another each either neither both about among between per via
+etc eg ie something someone somebody thing things way kind sort type""".split())
+WORD = re.compile(r"[^\W\d_]+")
+PAREN = re.compile(r"\([^)]*\)")
+
+
+def gloss_words(gloss: str, min_len: int, cfg: dict) -> list[str]:
+    out = []
+    for w in WORD.findall(PAREN.sub(" ", gloss)):
+        k = dl.fold(w, cfg)
+        if len(k) >= min_len and k not in STOP and k not in out:
+            out.append(k)
+    return out
+
+
+def shard_name(prefix: str, i: int, ext: str) -> str:
+    return f"{prefix}{i:04d}.{ext}"
+
+
+def write_shards(out: Path, prefix: str, ext: str, chunks: list[list[str]]) -> list[dict]:
+    files = []
+    for i, lines in enumerate(chunks):
+        name = shard_name(prefix, i, ext)
+        data = "".join(ln + "\n" for ln in lines).encode("utf-8")
+        dl.gz_write(out / name, data)
+        files.append({"f": name, "bytes": (out / name).stat().st_size,
+                      "sha256": dl.sha256_file(out / name), "raw": len(data)})
+    return files
+
+
+def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dict, dict]:
+    """Writes the pack; returns (manifest, report)."""
+    col = dl.Collator(cfg)
+    pack_cfg = cfg["pack"]
+    flt = cfg["filters"]
+    pos_rank = {p: i for i, p in enumerate(POS_ORDER)}
+    entries.sort(key=lambda e: (col.key(e["h"]), pos_rank.get(e["p"], 99), e["p"]))
+    headwords = {e["h"] for e in entries}
+    # Forms: one table of tag sets, rows refer to it.
+    tagset_count: Counter[tuple] = Counter()
+    for e in entries:
+        for _, tags in e.get("fm", []):
+            tagset_count[tuple(tags)] += 1
+    tagsets = [list(t) for t, _ in sorted(tagset_count.items(), key=lambda kv: (-kv[1], kv[0]))]
+    tagset_id = {tuple(t): i for i, t in enumerate(tagsets)}
+    dropped_links = 0
+    lines: list[str] = []
+    index: dict[str, tuple[list[int], list[int]]] = {}
+    gloss_hits: dict[str, dict[int, tuple[int, int]]] = defaultdict(dict)
+    jump: dict[str, int] = {}
+    n_forms = 0
+    coverage: Counter[str] = Counter()
+    gl_senses = cfg["search"]["gloss_senses"]
+    gl_min = cfg["search"]["gloss_min_len"]
+
+    def key_rows(key: str) -> tuple[list[int], list[int]]:
+        return index.setdefault(key, ([], []))
+
+    for n, e in enumerate(entries):
+        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf") if k in e}
+        senses = []
+        for s in e["s"]:
+            s = dict(s)
+            if "syn" in s:
+                kept = [w for w in s["syn"] if w in headwords]
+                dropped_links += len(s["syn"]) - len(kept)
+                if kept:
+                    s["syn"] = kept
+                else:
+                    del s["syn"]
+            senses.append(s)
+        d["s"] = senses
+        if "fm" in e:
+            d["fm"] = [[f, tagset_id[tuple(t)]] for f, t in e["fm"]]
+            n_forms += len(e["fm"])
+        if "ety" in e:
+            d["ety"] = e["ety"]
+        if "rel" in e:
+            rel = {}
+            for k, words in e["rel"].items():
+                kept = [w for w in words if w in headwords]
+                dropped_links += len(words) - len(kept)
+                if kept:
+                    rel[k] = kept
+            if rel:
+                d["rel"] = rel
+        for k in d:
+            coverage[k] += 1
+        coverage["sense_total"] += len(senses)
+        coverage["sense_with_example"] += sum(1 for s in senses if "ex" in s)
+        coverage["sense_with_tags"] += sum(1 for s in senses if "t" in s)
+        coverage["sense_with_synonyms"] += sum(1 for s in senses if "syn" in s)
+        lines.append(dl.jdump(d))
+        hk = dl.fold(e["h"], cfg)
+        hkeys = [hk] + [dl.fold(x, cfg) for x in e.get("hf", [])]
+        if "rd" in e:
+            hkeys.append(dl.fold(e["rd"], cfg))
+        for k in dict.fromkeys(hkeys):
+            if n not in key_rows(k)[0]:
+                key_rows(k)[0].append(n)
+        for form, _ in e.get("fm", []):
+            fk = dl.fold(form, cfg)
+            if fk not in hkeys and n not in key_rows(fk)[1]:
+                key_rows(fk)[1].append(n)
+        letter = col.letter(e["h"])
+        jump.setdefault(letter, n)
+        for si, s in enumerate(e["s"][:gl_senses]):
+            words = gloss_words(s["g"], gl_min, cfg)
+            for w in words:
+                # Best first: an earlier sense, a shorter gloss, a one-word headword.
+                score = (si, len(words), " " in e["h"], len(e["h"]))
+                old = gloss_hits[w].get(n)
+                if old is None or score < old:
+                    gloss_hits[w][n] = score
+    # Entry shards.
+    size = pack_cfg["shard_entries"]
+    chunks = [lines[i:i + size] for i in range(0, len(lines), size)]
+    out.mkdir(parents=True, exist_ok=True)
+    for old in list(out.glob("*.gz")) + list(out.glob("manifest.json")):
+        old.unlink()
+    files = write_shards(out, "e", "jsonl.gz", chunks)
+    entry_shards = []
+    for i, f in enumerate(files):
+        start = i * size
+        entry_shards.append({"f": f["f"], "n": start, "count": len(chunks[i]),
+                             "first": entries[start]["h"], "bytes": f["bytes"],
+                             "sha256": f["sha256"]})
+    # Index shards (keys sorted by code point; the reader does the same).
+    keys = sorted(index)
+    per = pack_cfg["index_shard_keys"]
+    idx_chunks, idx_first = [], []
+    for i in range(0, len(keys), per):
+        part = keys[i:i + per]
+        idx_first.append(part[0])
+        idx_chunks.append([f"{k}\t{','.join(map(str, index[k][0]))}\t{','.join(map(str, index[k][1]))}"
+                           for k in part])
+    idx_files = write_shards(out, "i", "tsv.gz", idx_chunks)
+    index_shards = [{"f": f["f"], "first": idx_first[i], "keys": len(idx_chunks[i]),
+                     "bytes": f["bytes"], "sha256": f["sha256"]} for i, f in enumerate(idx_files)]
+    # Gloss index shards.
+    cap = cfg["search"]["gloss_max_entries_per_word"]
+    gwords = sorted(gloss_hits)
+    gl_lines, gl_first_keys = [], []
+    for w in gwords:
+        ranked = sorted(gloss_hits[w].items(), key=lambda kv: (kv[1], kv[0]))[:cap]
+        gl_lines.append(f"{w}\t{','.join(str(n) for n, _ in ranked)}")
+    gl_chunks = [gl_lines[i:i + per] for i in range(0, len(gl_lines), per)]
+    gl_first_keys = [gwords[i] for i in range(0, len(gwords), per)]
+    gl_files = write_shards(out, "g", "tsv.gz", gl_chunks)
+    gloss_shards = [{"f": f["f"], "first": gl_first_keys[i], "keys": len(gl_chunks[i]),
+                     "bytes": f["bytes"], "sha256": f["sha256"]} for i, f in enumerate(gl_files)]
+    wk = cfg["sources"]["wiktionary"]
+    wsrc = sources["sources"]["wiktionary"]
+    table = {"w": {"name": "Wiktionary", "via": "kaikki.org (wiktextract)",
+                   "licence": wk["licence"], "licence_url": wk["licence_url"],
+                   "url": wk["url"], "page_url": wk["page_url"],
+                   "dump": wsrc.get("date"), "adapted": True},
+             "e": {"name": "Fluenough engines", "via": "tools/transcribe.py and the language's phonetic rules",
+                   "licence": pack_cfg["licence"], "licence_url": pack_cfg["licence_url"],
+                   "adapted": False, "variety": cfg["engines"].get("variety", "")}}
+    manifest = {
+        "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
+        "version": wsrc.get("date"), "state": "complete", "reviewed": False,
+        "licence": pack_cfg["licence"], "licence_url": pack_cfg["licence_url"],
+        "min_app": pack_cfg["min_app"],
+        "sources": table,
+        "field_sources": {"h": "w", "p": "w", "g": "w", "s": "w", "ex": "w", "fm": "w",
+                          "ety": "w", "rel": "w", "ipa": "e", "ph": "e", "rd": "e"},
+        "search": {"strip_marks": cfg["search"]["strip_marks"],
+                   "lowercase": cfg["search"]["lowercase"]},
+        "alphabet": cfg["collation"]["alphabet"],
+        "jump": [{"l": l, "n": jump[l]} for l in cfg["collation"]["alphabet"] + ["#"] if l in jump],
+        "counts": {"entries": len(entries), "forms": n_forms, "index_keys": len(keys),
+                   "gloss_words": len(gwords)},
+        "tagsets": tagsets,
+        "entries": entry_shards, "index": index_shards, "gloss": gloss_shards,
+    }
+    (out / "manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    (out / "NOTICE.md").write_text(notice(cfg, manifest), encoding="utf-8")
+    (out / "LICENSE.txt").write_text(licence_text(cfg), encoding="utf-8")
+    total = sum(p.stat().st_size for p in out.iterdir() if p.is_file())
+    biggest = max((p.stat().st_size, p.name) for p in out.iterdir() if p.is_file())
+    problems = []
+    if total > pack_cfg["budget_pack_bytes"]:
+        problems.append(f"pack is {total} bytes, above the budget {pack_cfg['budget_pack_bytes']}")
+    if biggest[0] > pack_cfg["budget_file_bytes"]:
+        problems.append(f"{biggest[1]} is {biggest[0]} bytes, above the file budget "
+                        f"{pack_cfg['budget_file_bytes']}")
+    sizes: dict[str, int] = defaultdict(int)
+    for p in out.iterdir():
+        if p.is_file():
+            sizes[p.name[0] if p.name[0] in "eig" else p.name] += p.stat().st_size
+    report = {"total_bytes": total, "largest_file": {"name": biggest[1], "bytes": biggest[0]},
+              "bytes_by_part": dict(sizes), "files": len(list(out.iterdir())),
+              "links_dropped_not_an_entry": dropped_links, "problems": problems,
+              "coverage_entries_with_field": dict(sorted(coverage.items()))}
+    return manifest, report
+
+
+def notice(cfg: dict, m: dict) -> str:
+    w = m["sources"]["w"]
+    return f"""# {cfg['name']} dictionary pack: notice
+
+This pack is published under **{m['licence']}** ({m['licence_url']}). It is a
+separate work from the Fluenough app code and decks, whose licences are
+unaffected. Sharing it again, adapted or not, requires the same licence and
+the credits below.
+
+## Sources and credits
+
+* **Wiktionary**, the English edition (https://en.wiktionary.org/), licensed
+  {w['licence']} ({w['licence_url']}). Headwords, parts of speech, senses,
+  examples, inflected forms, etymologies and related words are adapted from
+  Wiktionary's pages as extracted by wiktextract and published by kaikki.org
+  ({w['url']}), dump of {w['dump']}. The entries were shortened, filtered and
+  re-arranged by the tools in `tools/dictionary_*.py` of the Fluenough
+  repository; no entry was written or edited by hand. Each entry's page is
+  `{w['page_url']}` with the headword for `{{title}}`; the page history there
+  lists its authors.
+* **Pronunciation** (`ipa`, `ph`, `rd`) is generated by Fluenough's own rule
+  engines (`tools/transcribe.py` and the language's phonetic rules), not
+  copied from Wiktionary, and is released under the same licence as the pack.
+  Variety: {cfg['engines'].get('variety', '')}.
+
+Report an error in an entry's meaning to Wiktionary, where it is fixed at the
+source, and to Fluenough through the app's Report a problem.
+"""
+
+
+def licence_text(cfg: dict) -> str:
+    return f"""The {cfg['name']} dictionary pack is licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by-sa/4.0/
+
+See NOTICE.md for the attribution each source requires.
+"""
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("lang")
+    ap.add_argument("--work", required=True)
+    ap.add_argument("--out", help="where the pack goes (default <work>/out); the pack is in <out>/<lang>/")
+    ap.add_argument("--config")
+    args = ap.parse_args(argv)
+    m = dl.Measure()
+    try:
+        cfg = dl.load_config(args.config or args.lang)
+    except dl.ConfigError as e:
+        print(e, file=sys.stderr)
+        return 2
+    work = dl.work_dir(args.work, cfg["language"])
+    out = Path(args.out or Path(args.work) / "out") / cfg["language"]
+    sources = json.loads((work / "sources.json").read_text(encoding="utf-8"))
+    entries = list(dl.read_jsonl_gz(work / "entries-normalised.jsonl.gz"))
+    manifest, report = build(cfg, entries, sources, out)
+    report["counts"] = manifest["counts"]
+    report["measure"] = m.done()
+    (work / "build-report.json").write_text(
+        json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"build {cfg['language']}: {manifest['counts']}, {report['total_bytes']} bytes in "
+          f"{report['files']} files, {m.done()}")
+    for p in report["problems"]:
+        print("FAIL:", p, file=sys.stderr)
+    return 1 if report["problems"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

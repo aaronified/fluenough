@@ -1,0 +1,300 @@
+#!/usr/bin/env python3
+"""Step 2 of the dictionary pipeline: convert the fetched extract to the
+normalised entries (wiki/Plan-Dictionary.md, wiki/Dictionary-Pack-Format.md).
+
+    python3 tools/dictionary_convert.py es --work /tmp/dict-work
+
+Reads `<work>/<lang>/wiktionary.jsonl.gz` (from `dictionary_fetch.py`) and
+writes `<work>/<lang>/entries.jsonl.gz` (one entry per line, sorted by nothing
+yet) and `<work>/<lang>/convert-report.json`.
+
+An **entry** is a base word and one part of speech. A record of the extract that
+is only a form of another word (a plural, a conjugated form, an alternative
+spelling) is never an entry: its form becomes a row of the base word's forms
+table, which is also how the form becomes a search redirect. Several records
+of one word and part of speech (Wiktionary's numbered etymologies) are merged
+into one entry. Everything dropped is counted by reason in the report, with a
+few examples, never silently.
+
+No text is written or changed here: glosses, examples, etymology and forms are
+the source's own, cut to the config's limits. Pronunciation is not read from
+the source at all (`dictionary_normalise.py` fills it from the app's engines).
+
+Stdlib and PyYAML only.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import dictionary_lib as dl  # noqa: E402
+
+# Sense tags that say something the entry level already says, or nothing.
+NOT_A_TAG = {"masculine", "feminine", "neuter", "form-of", "alt-of", "gloss-only"}
+GENDER = {"masculine": "m", "feminine": "f", "neuter": "n"}
+SKIP_EXAMPLES_PER_REASON = 12
+
+
+class Skips:
+    """Counts of what was dropped, by reason, with a few examples each."""
+
+    def __init__(self) -> None:
+        self.counts: Counter[str] = Counter()
+        self.examples: dict[str, list[str]] = defaultdict(list)
+
+    def add(self, reason: str, what: str) -> None:
+        self.counts[reason] += 1
+        if len(self.examples[reason]) < SKIP_EXAMPLES_PER_REASON:
+            self.examples[reason].append(what)
+
+    def report(self) -> dict:
+        return {r: {"count": n, "examples": self.examples[r]}
+                for r, n in self.counts.most_common()}
+
+
+def clean_etymology(text: str | None, word: str, lang_name: str, limit: int) -> str | None:
+    """The etymology's own sentences. Wiktionary's extract starts many with an
+    "Etymology tree" outline (one line per ancestor, ending with the word
+    itself); that outline is removed, the sentences after it kept, cut at a
+    sentence end under [limit] characters."""
+    if not text:
+        return None
+    lines = [ln.strip() for ln in text.split("\n")]
+    if lines and lines[0] == "Etymology tree":
+        end = -1
+        for i, ln in enumerate(lines[:60]):
+            if ln == f"{lang_name} {word}":
+                end = i
+        if end >= 0:
+            lines = lines[end + 1:]
+        else:
+            # No clear end of the outline: the text starts at the first line
+            # that reads as a sentence.
+            start = next((i for i, ln in enumerate(lines)
+                          if len(ln.split()) >= 4 and ln.endswith(".")), len(lines))
+            lines = lines[start:]
+    out = " ".join(ln for ln in lines if ln)
+    out = re.sub(r"\s+", " ", out).strip()
+    if len(out) < 3:
+        return None
+    if len(out) > limit:
+        cut = out[:limit]
+        stop = max(cut.rfind(". "), cut.rfind("; "))
+        out = cut[:stop + 1] if stop > limit // 3 else cut.rstrip() + "..."
+    return out
+
+
+def _form_tags(tags: object) -> list[str]:
+    return sorted({t for t in tags if isinstance(t, str)}) if isinstance(tags, list) else []
+
+
+def convert_forms(rec: dict, cfg: dict, word: str) -> list[list]:
+    """The forms table rows of one record: [form, [tags]]."""
+    drop = set(cfg["filters"]["drop_form_tags"])
+    rows: list[list] = []
+    seen = set()
+    for f in rec.get("forms") or []:
+        form = dl.nfc(f.get("form", "")).strip()
+        tags = _form_tags(f.get("tags"))
+        if not form or form == "-" or form == word and not tags:
+            continue
+        if drop & set(tags):
+            continue
+        key = (form, tuple(tags))
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append([form, tags])
+    return rows
+
+
+def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str):
+    """(senses, redirects, gender set) of one record. A sense that is a form
+    of another word is a redirect: (base word, kind, tags)."""
+    flt = cfg["filters"]
+    drop = set(flt["drop_sense_tags"])
+    senses: list[dict] = []
+    redirects: list[tuple[str, str, list[str]]] = []
+    genders: set[str] = set()
+    for s in rec.get("senses") or []:
+        tags = [t for t in s.get("tags") or [] if isinstance(t, str)]
+        bad = drop & set(tags)
+        if bad:
+            skips.add(f"sense dropped: tagged {sorted(bad)[0]}", word)
+            continue
+        for key, kind in (("form_of", "form"), ("alt_of", "alt")):
+            if s.get(key):
+                for tgt in s[key]:
+                    base = tgt.get("word") if isinstance(tgt, dict) else None
+                    if isinstance(base, str) and base:
+                        rtags = [t for t in tags if t not in NOT_A_TAG]
+                        redirects.append((dl.nfc(base), kind, rtags))
+                break
+        else:
+            glosses = [g.strip() for g in s.get("glosses") or [] if isinstance(g, str) and g.strip()]
+            if not glosses:
+                skips.add("sense dropped: no gloss", word)
+                continue
+            gloss = ": ".join(glosses[-2:]) if len(glosses) > 1 else glosses[0]
+            sense = {"g": gloss[:300]}
+            stags = [t for t in tags if t not in NOT_A_TAG]
+            stags += [t for t in s.get("topics") or [] if isinstance(t, str) and t not in stags]
+            if stags:
+                sense["t"] = stags
+            exs = []
+            for e in s.get("examples") or []:
+                text = (e.get("text") or "").strip()
+                tr = (e.get("translation") or e.get("english") or "").strip()
+                if e.get("type") not in (None, "example") or not text or not tr:
+                    continue
+                if len(text) > flt["example_max_chars"] or len(tr) > flt["example_max_chars"] * 1.3:
+                    continue
+                exs.append({"t": text, "tr": tr, "s": "w"})
+            if exs:
+                sense["ex"] = exs[:flt["max_examples_per_sense"]]
+            syn = [w for w in s.get("synonyms") or [] if isinstance(w, str)][:5]
+            if syn:
+                sense["syn"] = syn
+            senses.append(sense)
+        for t in tags:
+            if t in GENDER:
+                genders.add(GENDER[t])
+    return senses, redirects, genders
+
+
+def convert(cfg: dict, records) -> tuple[list[dict], dict]:
+    flt = cfg["filters"]
+    lang_name = cfg["sources"]["wiktionary"]["dump"]
+    skips = Skips()
+    entries: dict[tuple[str, str], dict] = {}
+    redirects: list[tuple[str, str, str, str, list[str]]] = []   # (form, pos, base, kind, tags)
+    n_records = 0
+    for rec in records:
+        n_records += 1
+        word = dl.nfc(rec.get("word", "")).strip()
+        pos = flt["pos"].get(rec.get("pos"))
+        if not word or pos is None:
+            skips.add("record dropped: no word or part of speech not kept", word or "?")
+            continue
+        if not dl.script_ok(word, cfg):
+            skips.add("record dropped: headword not in the language's script", word)
+            continue
+        senses, reds, genders = convert_senses(rec, cfg, skips, word)
+        for base, kind, tags in reds:
+            redirects.append((word, pos, base, kind, tags))
+        if not senses:
+            if not reds:
+                skips.add("record dropped: no usable sense", word)
+            continue
+        e = entries.setdefault((word, pos), {
+            "id": f"{word}#{pos}", "h": word, "p": pos, "s": [], "fm": [], "ety": [],
+            "_gender": set(), "_der": [], "_rel": [], "_ant": []})
+        e["s"].extend(senses)
+        e["_gender"] |= genders
+        have = {(f[0], tuple(f[1])) for f in e["fm"]}
+        for row in convert_forms(rec, cfg, word):
+            if (row[0], tuple(row[1])) not in have:
+                e["fm"].append(row)
+                have.add((row[0], tuple(row[1])))
+        ety = clean_etymology(rec.get("etymology_text"), word, lang_name, flt["etymology_max_chars"])
+        if ety and ety not in e["ety"]:
+            e["ety"].append(ety)
+        for src, dst in (("derived", "_der"), ("related", "_rel"), ("antonyms", "_ant")):
+            for w in rec.get(src) or []:
+                if w not in e[dst] and w != word:
+                    e[dst].append(dl.nfc(w))
+        for w in rec.get("synonyms") or []:
+            if w not in e["_rel"] and w != word:
+                e["_rel"].append(dl.nfc(w))
+    # Redirects: each form becomes a row of its base word.
+    by_word: dict[str, list[dict]] = defaultdict(list)
+    for (w, _), e in entries.items():
+        by_word[w].append(e)
+    added = unresolved = already = 0
+    for form, pos, base, kind, tags in redirects:
+        targets = [e for e in by_word.get(base, []) if e["p"] == pos] or by_word.get(base, [])
+        if not targets:
+            unresolved += 1
+            skips.add("form not kept: its base word is not an entry", f"{form} -> {base}")
+            continue
+        if form == base:
+            continue
+        e = targets[0]
+        if any(f[0] == form for f in e["fm"]):
+            already += 1
+            continue
+        row_tags = tags if kind == "form" else sorted(set(tags) | {"alternative"})
+        e["fm"].append([form, row_tags])
+        added += 1
+    out: list[dict] = []
+    for e in entries.values():
+        e["s"] = e["s"][:flt["max_senses"]]
+        if not e["s"]:
+            skips.add("entry dropped: no sense left", e["h"])
+            continue
+        g = e.pop("_gender")
+        if g:
+            e["g"] = "".join(sorted(g, key="mfn".index))
+        e["fm"] = e["fm"][:flt["max_forms"]]
+        if not e["fm"]:
+            del e["fm"]
+        ety = " ".join(e.pop("ety"))
+        if ety:
+            e["ety"] = ety[:flt["etymology_max_chars"] * 2]
+        rel = {}
+        for key, name in (("_rel", "rel"), ("_der", "der"), ("_ant", "ant")):
+            vals = e.pop(key)[:flt["max_related"]]
+            if vals:
+                rel[name] = vals
+        if rel:
+            e["rel"] = rel
+        # Examples: at most max_examples_per_entry across the senses.
+        left = flt["max_examples_per_entry"]
+        for s in e["s"]:
+            if "ex" in s:
+                s["ex"] = s["ex"][:left]
+                left -= len(s["ex"])
+                if not s["ex"]:
+                    del s["ex"]
+        out.append(e)
+    stats = {"records_read": n_records, "entries": len(out),
+             "form_rows_added_from_form_records": added,
+             "form_records_already_in_table": already,
+             "form_records_unresolved": unresolved}
+    return out, {"stats": stats, "skipped": skips.report()}
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("lang")
+    ap.add_argument("--work", required=True)
+    ap.add_argument("--config")
+    ap.add_argument("--input", help="extract to read (default <work>/<lang>/wiktionary.jsonl.gz)")
+    args = ap.parse_args(argv)
+    m = dl.Measure()
+    try:
+        cfg = dl.load_config(args.config or args.lang)
+    except dl.ConfigError as e:
+        print(e, file=sys.stderr)
+        return 2
+    work = dl.work_dir(args.work, cfg["language"])
+    src = Path(args.input) if args.input else work / "wiktionary.jsonl.gz"
+    entries, report = convert(cfg, dl.read_jsonl_gz(src))
+    dl.gz_write(work / "entries.jsonl.gz",
+                "".join(dl.jdump(e) + "\n" for e in entries).encode("utf-8"))
+    report["measure"] = m.done()
+    (work / "convert-report.json").write_text(
+        json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"convert {cfg['language']}: {report['stats']}, {m.done()}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
