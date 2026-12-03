@@ -163,19 +163,35 @@ class Backups extends ChangeNotifier {
     );
     await _prune();
     _log.event('Backup kept: ${kind.name}');
+    if (!progress.persists) {
+      // Kept all the same, as the copy a restore or a deletion names; the
+      // newest one with reviews is never pruned for it ([_prune]).
+      _log.warning('Backup kept while progress is in memory only');
+    }
     return stored;
   }
 
+  /// Forgets the backups past the limits, from one list of them, which is
+  /// then [recent] without them (APP-LAYER-004). The newest backup that
+  /// holds reviews is never forgotten (APP-LAYER-009): backups of nothing,
+  /// made while progress was kept in memory only (a database that could
+  /// not be opened), never push the learner's last real one out.
   Future<void> _prune() async {
     final all = await _store.list();
+    final newestReal = all.where((b) => b.info.reviews > 0).firstOrNull;
+    final kept = <StoredBackup>[];
     var updates = 0;
     for (final (i, backup) in all.indexed) {
       final tooMany = i >= keepRecent;
       final tooManyUpdates =
           backup.kind == BackupKind.update && ++updates > keepUpdate;
-      if (tooMany || tooManyUpdates) await _store.delete(backup);
+      if ((tooMany || tooManyUpdates) && !identical(backup, newestReal)) {
+        await _store.delete(backup);
+      } else {
+        kept.add(backup);
+      }
     }
-    _recent = await _store.list();
+    _recent = kept;
     notifyListeners();
   }
 
