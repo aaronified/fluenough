@@ -1,0 +1,126 @@
+schema: 1
+id: "nl-en-sound-differences-sentences"
+kind: "layer"
+core: "nl-sound-differences-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds in sentences"
+license: "CC-BY-SA-4.0"
+description: "Ten short sentences that use the sounds of the unit on spelling and sound. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-4000":
+    native: "The child is small."
+    notes:
+      "n1": "Kind ends in a d that is said [t]: [kɪnt]. Klein has ei, said [ɛi], the same sound as ij in wij."
+    bases:
+      "Het": "the; it"
+      "kind": "child"
+      "is": "to be"
+      "klein": "small"
+    confusables:
+      "c1": { why: "Vijf has ij and is said [vɛif], which has the same vowel sound as klein." }
+      "c2": { why: "Vier is said with a long ie [i]; klein has the diphthong [ɛi]." }
+  "nl-4001":
+    native: "My house is big."
+    notes:
+      "n1": "Mijn has ij [ɛi]; huis has ui [œy], a sound that has no English match; groot has a long oo [oː] and a throaty g."
+    bases:
+      "Mijn": "my"
+      "huis": "house"
+      "is": "to be"
+      "groot": "big"
+    confusables:
+      "c1": { why: "Hoe has oe [u], not ui [œy]." }
+      "c2": { why: "Klein has ei [ɛi], not ui [œy]." }
+  "nl-4002":
+    native: "We are here."
+    notes:
+      "n1": "Wij has the soft w [ʋ] and ij [ɛi]; the z of zijn is voiced, [z], as in English zoo."
+    bases:
+      "Wij": "we"
+      "zijn": "to be"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Vijf starts with v [v]; wij starts with w [ʋ]." }
+      "c2": { why: "Zes has a short e, not the diphthong of zijn." }
+  "nl-4003":
+    native: "The toilet is there."
+    notes:
+      "n1": "Daar has a long aa [aː], written double; compare dat with a short a."
+    bases:
+      "Het": "the; it"
+      "toilet": "toilet"
+      "is": "to be"
+      "daar": "there"
+    confusables:
+      "c1": { why: "Dat has a short a [ɑ]; daar has the long aa [aː]." }
+      "c2": { why: "Waar also has a long aa, but it starts with the soft w [ʋ]." }
+  "nl-4004":
+    native: "I do not know."
+    notes:
+      "n1": "Weet has a long ee [eː], written double. Wel, indeed, has a short e [ɛ]."
+    bases:
+      "Ik": "I"
+      "weet": "to know"
+      "het": "the; it"
+      "niet": "not"
+    confusables:
+      "c1": { why: "Wel has a short e [ɛ]; weet has a long ee [eː]." }
+      "c2": { why: "Wij starts with w [ʋ] like weet, but it has ij [ɛi]." }
+  "nl-4005":
+    native: "This is good."
+    notes:
+      "n1": "Goed has oe [u], the vowel of English food, after a throaty g. The final d is said [t]."
+    bases:
+      "Dit": "this"
+      "is": "to be"
+      "goed": "good"
+    confusables:
+      "c1": { why: "Goedemorgen starts like goed, but is the greeting good morning." }
+      "c2": { why: "Acht has ch [x], a rough sound; goed starts with g." }
+  "nl-4006":
+    native: "I have a dog."
+    notes:
+      "n1": "Hond ends in a d that is said [t]: [ɦɔnt]. The h is a soft [ɦ] in the Netherlands standard."
+    bases:
+      "Ik": "I"
+      "heb": "to have"
+      "een": "a; an"
+      "hond": "dog"
+    confusables:
+      "c1": { why: "Honden is the plural, and its d is said [d] because it is no longer at the end." }
+      "c2": { why: "Hoe is how; it only starts like hond." }
+  "nl-4007":
+    native: "I have two dogs."
+    notes:
+      "n1": "In honden the d sits inside the word and is said [d]: [ˈɦɔndən]. The singular hond ends in [t]."
+    bases:
+      "Ik": "I"
+      "heb": "to have"
+      "twee": "two"
+      "honden": "dog"
+    confusables:
+      "c1": { why: "Hond is the singular, with a final d said [t]." }
+      "c2": { why: "Drie is three; it starts with the same d, but is no form of hond." }
+  "nl-4008":
+    native: "Do you speak English?"
+    notes:
+      "n1": "The word u is said with the rounded vowel [y], like French u: [y]. Spreekt has a long ee."
+    bases:
+      "Spreekt": "to speak"
+      "u": "you (formal)"
+      "Engels": "English"
+    confusables:
+      "c1": { why: "Goed has oe [u], not the rounded vowel [y] of u." }
+      "c2": { why: "Je is the informal you, said [jə]; u is formal and said [y]." }
+  "nl-4009":
+    native: "We have four dogs."
+    notes:
+      "n1": "Wij starts with w [ʋ] and vier with v [v]; the two are different sounds."
+    bases:
+      "Wij": "we"
+      "hebben": "to have"
+      "vier": "four"
+      "honden": "dog"
+    confusables:
+      "c1": { why: "Vijf is five, also with v, but a different number." }
+      "c2": { why: "Acht is eight." }

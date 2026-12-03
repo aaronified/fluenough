@@ -1,0 +1,287 @@
+schema: 1
+id: "nl-en-questions"
+kind: "layer"
+core: "nl-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Question words"
+license: "CC-BY-SA-4.0"
+description: "Question words and answer words: who, why, when, how much, which, whose, what for, and the small words that answer and agree (perhaps, certainly, of course, indeed, exactly, OK). Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-1300":
+    native: "who"
+    notes:
+      "n1": "Wie means who. It asks about a person, as in Wie is dat? (Who is that?)."
+    examples:
+      "Wie is dat?":
+        native: "Who is that?"
+        bases:
+          "Wie": "who"
+          "is": "is"
+          "dat": "that"
+      "Wie is hier?":
+        native: "Who is here?"
+        bases:
+          "Wie": "who"
+          "is": "is"
+          "hier": "here"
+  "nl-1301":
+    native: "why"
+    notes:
+      "n1": "Waarom means why. It starts a question about the reason, and the verb or the subject follows it in the usual question order."
+    examples:
+      "Waarom is het niet goed?":
+        native: "Why is it not good?"
+        bases:
+          "Waarom": "why"
+          "is": "is"
+          "het": "it"
+          "niet": "not"
+          "goed": "good"
+      "Waarom praat je niet?":
+        native: "Why are you not speaking?"
+        bases:
+          "Waarom": "why"
+          "praat": "speak"
+          "je": "you"
+          "niet": "not"
+  "nl-1302":
+    native: "when"
+    notes:
+      "n1": "Wanneer means when. It asks about a time, and it is used for dates and hours alike."
+    examples:
+      "Wanneer eet je?":
+        native: "When do you eat?"
+        bases:
+          "Wanneer": "when"
+          "eet": "eat"
+          "je": "you"
+      "Wanneer ben je thuis?":
+        native: "When are you at home?"
+        bases:
+          "Wanneer": "when"
+          "ben": "am"
+          "je": "you"
+          "thuis": "at home"
+  "nl-1303":
+    native: "how much"
+    notes:
+      "n1": "Hoeveel asks how much or how many. It goes before the noun it counts or measures, and on its own before a verb: Hoeveel kost dat? asks the price."
+    examples:
+      "Hoeveel kost dat?":
+        native: "How much does that cost?"
+        bases:
+          "Hoeveel": "how much"
+          "kost": "costs"
+          "dat": "that"
+      "Hoeveel water heb je?":
+        native: "How much water do you have?"
+        bases:
+          "Hoeveel": "how much"
+          "water": "water"
+          "heb": "have"
+          "je": "you"
+  "nl-1304":
+    native: "which"
+    notes:
+      "n1": "Welk asks which one, from a group. It sits before a het-word (welk huis, which house); before a de-word it becomes welke."
+    examples:
+      "Welk huis is groot?":
+        native: "Which house is big?"
+        bases:
+          "Welk": "which"
+          "huis": "house"
+          "is": "is"
+          "groot": "big"
+      "Welk water is goed?":
+        native: "Which water is good?"
+        bases:
+          "Welk": "which"
+          "water": "water"
+          "is": "is"
+          "goed": "good"
+  "nl-1305":
+    native: "perhaps"
+    notes:
+      "n1": "Misschien means perhaps or maybe. It can start a sentence or stand before the verb."
+    examples:
+      "Misschien kom ik.":
+        native: "Perhaps I will come."
+        bases:
+          "Misschien": "perhaps"
+          "kom": "come"
+          "ik": "I"
+      "Misschien is het goed.":
+        native: "Perhaps it is good."
+        bases:
+          "Misschien": "perhaps"
+          "is": "is"
+          "het": "it"
+          "goed": "good"
+  "nl-1306":
+    native: "certainly"
+    notes:
+      "n1": "Zeker means certainly or sure. On its own, Zeker! is a friendly yes, and before the verb it adds certainty."
+    examples:
+      "Zeker, dank je.":
+        native: "Sure, thank you."
+        bases:
+          "Zeker": "certainly"
+          "dank": "thanks"
+          "je": "you"
+      "Het is zeker goed.":
+        native: "It is certainly good."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "zeker": "certainly"
+          "goed": "good"
+  "nl-1307":
+    native: "of course"
+    notes:
+      "n1": "Natuurlijk is the everyday way to say of course; it also means naturally. It is used both to agree and to say that something is obvious."
+    examples:
+      "Natuurlijk, dank je.":
+        native: "Of course, thank you."
+        bases:
+          "Natuurlijk": "naturally"
+          "dank": "thanks"
+          "je": "you"
+      "Natuurlijk eet ik thuis.":
+        native: "Of course I eat at home."
+        bases:
+          "Natuurlijk": "naturally"
+          "eet": "eat"
+          "ik": "I"
+          "thuis": "at home"
+  "nl-1308":
+    native: "indeed"
+    notes:
+      "n1": "Inderdaad means indeed. It is used to agree with what someone has just said, often in a short answer."
+    examples:
+      "Inderdaad, het is groot.":
+        native: "Indeed, it is big."
+        bases:
+          "Inderdaad": "indeed"
+          "het": "it"
+          "is": "is"
+          "groot": "big"
+      "Het is inderdaad klein.":
+        native: "It is indeed small."
+        bases:
+          "Het": "it"
+          "is": "is"
+          "inderdaad": "indeed"
+          "klein": "small"
+  "nl-1309":
+    native: "OK"
+    notes:
+      "n1": "Oké is the everyday word for OK. It is a short answer, and it is written with an accent on the e."
+    examples:
+      "Oké, dank je.":
+        native: "OK, thank you."
+        bases:
+          "Oké": "OK"
+          "dank": "thanks"
+          "je": "you"
+      "Oké, ik kom.":
+        native: "OK, I'll come."
+        bases:
+          "Oké": "OK"
+          "ik": "I"
+          "kom": "come"
+  "nl-1310":
+    native: "exactly"
+    notes:
+      "n1": "Precies means exactly or precisely. As a reply, Precies! means exactly, that is it."
+    examples:
+      "Precies, dat is het.":
+        native: "Exactly, that is it."
+        bases:
+          "Precies": "exactly"
+          "dat": "that"
+          "is": "is"
+          "het": "it"
+      "Dat is precies goed.":
+        native: "That is exactly right."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "precies": "exactly"
+          "goed": "good"
+  "nl-1311":
+    native: "how come"
+    notes:
+      "n1": "Hoezo asks how come or what do you mean, often with surprise. It is a short question word, as in Hoezo? (How come?)."
+    examples:
+      "Hoezo? Ik ben hier.":
+        native: "How come? I am here."
+        bases:
+          "Hoezo": "in what way"
+          "Ik": "I"
+          "ben": "am"
+          "hier": "here"
+      "Hoezo praat je niet?":
+        native: "How come you are not speaking?"
+        bases:
+          "Hoezo": "in what way"
+          "praat": "speak"
+          "je": "you"
+          "niet": "not"
+  "nl-1312":
+    native: "whose"
+    notes:
+      "n1": "Wiens asks whose, about a possession. It comes before the noun, as in Wiens huis is dat? (Whose house is that?)."
+    examples:
+      "Wiens huis is dat?":
+        native: "Whose house is that?"
+        bases:
+          "Wiens": "whose"
+          "huis": "house"
+          "is": "is"
+          "dat": "that"
+      "Wiens kind is dat?":
+        native: "Whose child is that?"
+        bases:
+          "Wiens": "whose"
+          "kind": "child"
+          "is": "is"
+          "dat": "that"
+  "nl-1313":
+    native: "what for"
+    notes:
+      "n1": "Waarvoor asks what for, about the purpose of something. It is one word, and it starts the question."
+    examples:
+      "Waarvoor is dit?":
+        native: "What is this for?"
+        bases:
+          "Waarvoor": "what for"
+          "is": "is"
+          "dit": "this"
+      "Waarvoor is dat?":
+        native: "What is that for?"
+        bases:
+          "Waarvoor": "what for"
+          "is": "is"
+          "dat": "that"
+  "nl-1315":
+    native: "which"
+    notes:
+      "n1": "Welke is which before a de-word or a plural, as in welke man (which man); before a singular het-word the form is welk. On its own it means which one."
+    examples:
+      "Welke is groot?":
+        native: "Which one is big?"
+        bases:
+          "Welke": "which"
+          "is": "is"
+          "groot": "big"
+      "Welke is hier?":
+        native: "Which one is here?"
+        bases:
+          "Welke": "which"
+          "is": "is"
+          "hier": "here"
+  "nl-1314":
+    native: "Question words"
+    explanation: "The Dutch question words: who, why, when, how much, which, whose, what for, how come, and what."

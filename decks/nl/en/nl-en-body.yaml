@@ -1,0 +1,700 @@
+schema: 1
+id: "nl-en-body"
+kind: "layer"
+core: "nl-body"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The body"
+license: "CC-BY-SA-4.0"
+description: "Parts of the body from head to toe: the head, face, eyes, ears, nose, mouth, teeth, hands, arms, legs, feet, knees, back, shoulders, chest, neck, throat, skin, blood, pain, a headache, a stomachache, the heart and the chin. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-3200":
+    native: "head"
+    notes:
+      "n1": "Hoofd is head, a het-word, het hoofd, with the plural hoofden. The head is the usual word for the part of the body above the neck."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn hoofd is groot.":
+        native: "My head is big."
+        bases:
+          "Mijn": "my"
+          "hoofd": "head"
+          "is": "is"
+          "groot": "big"
+      "Dit is mijn hoofd.":
+        native: "This is my head."
+        bases:
+          "Dit": "this"
+          "is": "is"
+          "mijn": "my"
+          "hoofd": "head"
+  "nl-3201":
+    native: "face"
+    notes:
+      "n1": "Gezicht is face, a het-word, het gezicht, with the plural gezichten. It is the front of the head, not the power of sight."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik zie haar gezicht.":
+        native: "I see her face."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "haar": "her"
+          "gezicht": "face"
+      "Zijn gezicht is rood.":
+        native: "His face is red."
+        bases:
+          "Zijn": "His"
+          "gezicht": "face"
+          "is": "is"
+          "rood": "red"
+  "nl-3202":
+    native: "eye"
+    notes:
+      "n1": "Oog is eye, a het-word, het oog, with the plural ogen. You say ik heb twee ogen (I have two eyes)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb twee ogen.":
+        native: "I have two eyes."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "ogen": "eyes"
+      "Mijn oog is rood.":
+        native: "My eye is red."
+        bases:
+          "Mijn": "my"
+          "oog": "eye"
+          "is": "is"
+          "rood": "red"
+  "nl-3203":
+    native: "ear"
+    notes:
+      "n1": "Oor is ear, a het-word, het oor, with the plural oren. The double o of the singular becomes a single o in the plural: oren."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb twee oren.":
+        native: "I have two ears."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "oren": "ears"
+      "Mijn oor is klein.":
+        native: "My ear is small."
+        bases:
+          "Mijn": "my"
+          "oor": "ear"
+          "is": "is"
+          "klein": "small"
+  "nl-3204":
+    native: "nose"
+    notes:
+      "n1": "Neus is nose, a de-word, de neus, with the plural neuzen. Ik heb pijn in mijn neus means my nose hurts."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn neus is klein.":
+        native: "My nose is small."
+        bases:
+          "Mijn": "my"
+          "neus": "nose"
+          "is": "is"
+          "klein": "small"
+      "Ik heb pijn in mijn neus.":
+        native: "My nose hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "neus": "nose"
+  "nl-3205":
+    native: "mouth"
+    notes:
+      "n1": "Mond is mouth, a de-word, de mond, with the plural monden. It is the word for the mouth you eat and speak with."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik open mijn mond.":
+        native: "I open my mouth."
+        bases:
+          "Ik": "I"
+          "open": "open"
+          "mijn": "my"
+          "mond": "mouth"
+      "Mijn mond is droog.":
+        native: "My mouth is dry."
+        bases:
+          "Mijn": "My"
+          "mond": "mouth"
+          "is": "is"
+          "droog": "dry"
+  "nl-3206":
+    native: "tooth"
+    notes:
+      "n1": "Tand is tooth, a de-word, de tand, with the plural tanden. Use the plural when you mean several teeth, as in mijn tanden (my teeth)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb witte tanden.":
+        native: "I have white teeth."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "witte": "white"
+          "tanden": "teeth"
+      "Mijn tanden zijn wit.":
+        native: "My teeth are white."
+        bases:
+          "Mijn": "my"
+          "tanden": "teeth"
+          "zijn": "are"
+          "wit": "white"
+  "nl-3207":
+    native: "hand"
+    notes:
+      "n1": "Hand is hand, a de-word, de hand, with the plural handen. It is the part of the arm you use to hold things."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb twee handen.":
+        native: "I have two hands."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "handen": "hands"
+      "Mijn hand is koud.":
+        native: "My hand is cold."
+        bases:
+          "Mijn": "my"
+          "hand": "hand"
+          "is": "is"
+          "koud": "cold"
+  "nl-3208":
+    native: "finger"
+    notes:
+      "n1": "Vinger is finger, a de-word, de vinger, with the plural vingers. Ik heb tien vingers means I have ten fingers."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb tien vingers.":
+        native: "I have ten fingers."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "tien": "ten"
+          "vingers": "fingers"
+      "Ik heb pijn in mijn vinger.":
+        native: "My finger hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "vinger": "finger"
+  "nl-3209":
+    native: "arm"
+    notes:
+      "n1": "Arm is arm, a de-word, de arm, with the plural armen. The same word also means poor, but in the body sense it is arm."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn arm.":
+        native: "My arm hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "arm": "arm"
+      "Ik heb twee armen.":
+        native: "I have two arms."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "armen": "arms"
+  "nl-3210":
+    native: "leg"
+    notes:
+      "n1": "Been is leg, a het-word, het been, with the plural benen. The same word also means bone, but then the plural is beenderen."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb twee benen.":
+        native: "I have two legs."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "benen": "legs"
+      "Mijn been is lang.":
+        native: "My leg is long."
+        bases:
+          "Mijn": "my"
+          "been": "leg"
+          "is": "is"
+          "lang": "long"
+  "nl-3211":
+    native: "foot"
+    notes:
+      "n1": "Voet is foot, a de-word, de voet, with the plural voeten. Ik heb twee voeten means I have two feet."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb twee voeten.":
+        native: "I have two feet."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "voeten": "feet"
+      "Mijn voet is klein.":
+        native: "My foot is small."
+        bases:
+          "Mijn": "my"
+          "voet": "foot"
+          "is": "is"
+          "klein": "small"
+  "nl-3212":
+    native: "knee"
+    notes:
+      "n1": "Knie is knee, a de-word, de knie, with the plural knieën. The plural adds -ën, as in knieën (knees)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn knie.":
+        native: "My knee hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "knie": "knee"
+      "Mijn knieën zijn koud.":
+        native: "My knees are cold."
+        bases:
+          "Mijn": "my"
+          "knieën": "knees"
+          "zijn": "are"
+          "koud": "cold"
+  "nl-3213":
+    native: "belly"
+    notes:
+      "n1": "Buik is belly or stomach as the front of the body, a de-word, de buik, with the plural buiken."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn buik is vol.":
+        native: "My stomach is full."
+        bases:
+          "Mijn": "My"
+          "buik": "stomach"
+          "is": "is"
+          "vol": "full"
+      "Ik heb pijn in mijn buik.":
+        native: "My stomach hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "buik": "belly"
+  "nl-3214":
+    native: "back"
+    notes:
+      "n1": "Rug is back, a de-word, de rug, with the plural ruggen. It is the back of the body, the part you lean on."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn rug.":
+        native: "My back hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "rug": "back"
+      "Mijn rug is moe.":
+        native: "My back is tired."
+        bases:
+          "Mijn": "My"
+          "rug": "back"
+          "is": "is"
+          "moe": "tired"
+  "nl-3215":
+    native: "shoulder"
+    notes:
+      "n1": "Schouder is shoulder, a de-word, de schouder, with the plural schouders. It is the joint between the arm and the body."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij legt een hand op mijn schouder.":
+        native: "He puts a hand on my shoulder."
+        bases:
+          "Hij": "he"
+          "legt": "puts"
+          "een": "a"
+          "hand": "hand"
+          "op": "on"
+          "mijn": "my"
+          "schouder": "shoulder"
+      "Mijn schouders zijn breed.":
+        native: "My shoulders are broad."
+        bases:
+          "Mijn": "my"
+          "schouders": "shoulders"
+          "zijn": "are"
+          "breed": "broad"
+  "nl-3216":
+    native: "body"
+    notes:
+      "n1": "Lichaam is body, a het-word, het lichaam, with the plural lichamen. It is the whole body, the physical person."
+    forms: { "pl": "plural" }
+    examples:
+      "Het lichaam heeft armen en benen.":
+        native: "The body has arms and legs."
+        bases:
+          "Het": "The"
+          "lichaam": "body"
+          "heeft": "has"
+          "armen": "arms"
+          "en": "and"
+          "benen": "legs"
+      "Mijn lichaam is moe.":
+        native: "My body is tired."
+        bases:
+          "Mijn": "my"
+          "lichaam": "body"
+          "is": "is"
+          "moe": "tired"
+  "nl-3217":
+    native: "skin"
+    notes:
+      "n1": "Huid is skin, a de-word, de huid, with the plural huiden. It is the outside layer of the body."
+    forms: { "pl": "plural" }
+    examples:
+      "De huid is koud.":
+        native: "The skin is cold."
+        bases:
+          "De": "the"
+          "huid": "skin"
+          "is": "is"
+          "koud": "cold"
+      "Mijn huid is droog.":
+        native: "My skin is dry."
+        bases:
+          "Mijn": "my"
+          "huid": "skin"
+          "is": "is"
+          "droog": "dry"
+  "nl-3218":
+    native: "back of the neck"
+    notes:
+      "n1": "Nek is the back of the neck, a de-word, de nek, with the plural nekken. Hals is the neck as a whole."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn nek.":
+        native: "My neck hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "nek": "neck"
+      "Mijn nek is koud.":
+        native: "The back of my neck is cold."
+        bases:
+          "Mijn": "My"
+          "nek": "neck"
+          "is": "is"
+          "koud": "cold"
+  "nl-3219":
+    native: "throat"
+    notes:
+      "n1": "Keel is throat, a de-word, de keel, with the plural kelen. The plural is kelen, without the double e."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn keel.":
+        native: "My throat hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "keel": "throat"
+      "Mijn keel is droog.":
+        native: "My throat is dry."
+        bases:
+          "Mijn": "my"
+          "keel": "throat"
+          "is": "is"
+          "droog": "dry"
+  "nl-3220":
+    native: "chest"
+    notes:
+      "n1": "Borst is chest, a de-word, de borst, with the plural borsten. It is the front of the upper body, around the heart and lungs."
+    forms: { "pl": "plural" }
+    examples:
+      "Zijn borst is breed.":
+        native: "His chest is broad."
+        bases:
+          "Zijn": "His"
+          "borst": "chest"
+          "is": "is"
+          "breed": "broad"
+      "Ik heb pijn op mijn borst.":
+        native: "My chest hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "op": "on"
+          "mijn": "my"
+          "borst": "chest"
+  "nl-3221":
+    native: "blood"
+    notes:
+      "n1": "Bloed is blood, a het-word, het bloed. It is a word for a substance, so you use it without a plural."
+    examples:
+      "Het bloed is rood.":
+        native: "The blood is red."
+        bases:
+          "Het": "it"
+          "bloed": "blood"
+          "is": "is"
+          "rood": "red"
+      "Ik zie bloed.":
+        native: "I see blood."
+        bases:
+          "Ik": "I"
+          "zie": "see"
+          "bloed": "blood"
+  "nl-3222":
+    native: "pain"
+    notes:
+      "n1": "Pijn is pain, a de-word, de pijn, with the plural pijnen. Ik heb pijn in mijn ... is the usual way to say where something hurts."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn.":
+        native: "I am in pain."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+      "Dat is veel pijn.":
+        native: "That is a lot of pain."
+        bases:
+          "Dat": "that"
+          "is": "is"
+          "veel": "a lot of"
+          "pijn": "pain"
+  "nl-3223":
+    native: "stomach"
+    notes:
+      "n1": "Maag is stomach, a de-word, de maag, with the plural magen. It is the organ inside the body where food goes, as in ik heb pijn in mijn maag (my stomach hurts)."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn maag.":
+        native: "My stomach hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "maag": "stomach"
+      "Mijn maag is leeg.":
+        native: "My stomach is empty."
+        bases:
+          "Mijn": "my"
+          "maag": "stomach"
+          "is": "is"
+          "leeg": "empty"
+  "nl-3224":
+    native: "cheek"
+    notes:
+      "n1": "Wang is cheek, a de-word, de wang, with the plural wangen. It is the soft part of the face under the eye."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn wang is rood.":
+        native: "My cheek is red."
+        bases:
+          "Mijn": "my"
+          "wang": "cheek"
+          "is": "is"
+          "rood": "red"
+      "Mijn wangen zijn warm.":
+        native: "My cheeks are warm."
+        bases:
+          "Mijn": "My"
+          "wangen": "cheeks"
+          "zijn": "are"
+          "warm": "warm"
+  "nl-3225":
+    native: "lip"
+    notes:
+      "n1": "Lip is lip, a de-word, de lip, with the plural lippen."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb twee lippen.":
+        native: "I have two lips."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "lippen": "lips"
+      "Mijn lip is droog.":
+        native: "My lip is dry."
+        bases:
+          "Mijn": "my"
+          "lip": "lip"
+          "is": "is"
+          "droog": "dry"
+  "nl-3226":
+    native: "tongue"
+    notes:
+      "n1": "Tong is tongue, a de-word, de tong, with the plural tongen. The same word is also the name of a fish, the sole."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn tong is rood.":
+        native: "My tongue is red."
+        bases:
+          "Mijn": "my"
+          "tong": "tongue"
+          "is": "is"
+          "rood": "red"
+      "Mijn tong is droog.":
+        native: "My tongue is dry."
+        bases:
+          "Mijn": "My"
+          "tong": "tongue"
+          "is": "is"
+          "droog": "dry"
+  "nl-3227":
+    native: "neck"
+    notes:
+      "n1": "Hals is neck, a de-word, de hals, with the plural halzen. It is the neck as a whole, between the head and the shoulders; nek is the back of it, and keel is the throat inside."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij heeft een lange hals.":
+        native: "She has a long neck."
+        bases:
+          "Zij": "She"
+          "heeft": "has"
+          "een": "a"
+          "lange": "long"
+          "hals": "neck"
+      "Zijn hals is rood.":
+        native: "His neck is red."
+        bases:
+          "Zijn": "His"
+          "hals": "neck"
+          "is": "is"
+          "rood": "red"
+  "nl-3228":
+    native: "elbow"
+    notes:
+      "n1": "Elleboog is elbow, a de-word, de elleboog, with the plural ellebogen. It is the joint in the middle of the arm."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb pijn in mijn elleboog.":
+        native: "My elbow hurts."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "pijn": "pain"
+          "in": "in"
+          "mijn": "my"
+          "elleboog": "elbow"
+      "Ik heb twee ellebogen.":
+        native: "I have two elbows."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "ellebogen": "elbows"
+  "nl-3229":
+    native: "toe"
+    notes:
+      "n1": "Teen is toe, a de-word, de teen, with the plural tenen. The same word is a clove of garlic, as in een teentje knoflook."
+    forms: { "pl": "plural" }
+    examples:
+      "Ik heb tien tenen.":
+        native: "I have ten toes."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "tien": "ten"
+          "tenen": "toes"
+      "Mijn teen is klein.":
+        native: "My toe is small."
+        bases:
+          "Mijn": "my"
+          "teen": "toe"
+          "is": "is"
+          "klein": "small"
+  "nl-3230":
+    native: "headache"
+    notes:
+      "n1": "Hoofdpijn is headache, a de-word, de hoofdpijn. It is made from hoofd (head) and pijn (pain), and you say ik heb hoofdpijn."
+    examples:
+      "Ik heb hoofdpijn.":
+        native: "I have a headache."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "hoofdpijn": "headache"
+      "Ik heb veel hoofdpijn.":
+        native: "I get a lot of headaches."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "veel": "a lot of"
+          "hoofdpijn": "headache"
+  "nl-3231":
+    native: "heart"
+    notes:
+      "n1": "Hart is heart, a het-word, het hart, with the plural harten. It is the muscle that pumps blood, and also the word for the centre or for feelings."
+    forms: { "pl": "plural" }
+    examples:
+      "Het hart zit in de borst.":
+        native: "The heart is in the chest."
+        bases:
+          "Het": "The"
+          "hart": "heart"
+          "zit": "sits"
+          "in": "in"
+          "de": "the"
+          "borst": "chest"
+      "Het hart van een kind is klein.":
+        native: "The heart of a child is small."
+        bases:
+          "Het": "The"
+          "hart": "heart"
+          "van": "of"
+          "een": "a"
+          "kind": "child"
+          "is": "is"
+          "klein": "small"
+  "nl-3232":
+    native: "chin"
+    notes:
+      "n1": "Kin is chin, a de-word, de kin, with the plural kinnen. It is the part of the face below the mouth."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn kin is koud.":
+        native: "My chin is cold."
+        bases:
+          "Mijn": "My"
+          "kin": "chin"
+          "is": "is"
+          "koud": "cold"
+      "Hij heeft een kleine kin.":
+        native: "He has a small chin."
+        bases:
+          "Hij": "He"
+          "heeft": "has"
+          "een": "a"
+          "kleine": "small"
+          "kin": "chin"

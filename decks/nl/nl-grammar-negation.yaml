@@ -1,0 +1,154 @@
+schema: 1
+id: "nl-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["positive", "negative"]
+  entries:
+    - lemma: "wonen"
+      key: "wonen"
+      ipa: "ˈʋoːnən"
+      forms:
+        "positive": "Wij wonen hier."
+        "negative": "Wij wonen hier niet."
+      ipas:
+        "positive": "ʋɛi ˈʋoːnən ɦir"
+        "negative": "ʋɛi ˈʋoːnən ɦir nit"
+    - lemma: "werken"
+      key: "werken"
+      ipa: "ˈʋɛrkən"
+      forms:
+        "positive": "Hij werkt."
+        "negative": "Hij werkt niet."
+      ipas:
+        "positive": "ɦɛi ʋɛrkt"
+        "negative": "ɦɛi ʋɛrkt nit"
+    - lemma: "weten"
+      key: "weten"
+      ipa: "ˈʋeːtən"
+      forms:
+        "positive": "Ik weet het."
+        "negative": "Ik weet het niet."
+      ipas:
+        "positive": "ɪk ʋeːt ɦɛt"
+        "negative": "ɪk ʋeːt ɦɛt nit"
+    - lemma: "begrijpen"
+      key: "begrijpen"
+      ipa: "bəˈɣrɛipən"
+      forms:
+        "positive": "Ik begrijp het."
+        "negative": "Ik begrijp het niet."
+      ipas:
+        "positive": "ɪk bəˈɣrɛip ɦɛt"
+        "negative": "ɪk bəˈɣrɛip ɦɛt nit"
+    - lemma: "slapen"
+      key: "slapen"
+      ipa: "ˈslaːpən"
+      forms:
+        "positive": "Het kind slaapt."
+        "negative": "Het kind slaapt niet."
+      ipas:
+        "positive": "ɦɛt kɪnt slaːpt"
+        "negative": "ɦɛt kɪnt slaːpt nit"
+    - lemma: "klein"
+      key: "klein"
+      ipa: "klɛin"
+      forms:
+        "positive": "Hij is klein."
+        "negative": "Hij is niet klein."
+      ipas:
+        "positive": "ɦɛi ɪs klɛin"
+        "negative": "ɦɛi ɪs nit klɛin"
+    - lemma: "thuis"
+      key: "thuis"
+      ipa: "tœys"
+      forms:
+        "positive": "Zij is thuis."
+        "negative": "Zij is niet thuis."
+      ipas:
+        "positive": "zɛi ɪs tœys"
+        "negative": "zɛi ɪs nit tœys"
+    - lemma: "goed"
+      key: "goed"
+      ipa: "ɣut"
+      forms:
+        "positive": "Dat is goed."
+        "negative": "Dat is niet goed."
+      ipas:
+        "positive": "dɑt ɪs ɣut"
+        "negative": "dɑt ɪs nit ɣut"
+    - lemma: "huis"
+      key: "huis"
+      ipa: "ɦœys"
+      forms:
+        "positive": "Dit is mijn huis."
+        "negative": "Dit is niet mijn huis."
+      ipas:
+        "positive": "dɪt ɪs mɛin ɦœys"
+        "negative": "dɪt ɪs nit mɛin ɦœys"
+    - lemma: "hond"
+      key: "hond"
+      ipa: "ɦɔnt"
+      forms:
+        "positive": "Ik heb een hond."
+        "negative": "Ik heb geen hond."
+      ipas:
+        "positive": "ɪk ɦɛp ən ɦɔnt"
+        "negative": "ɪk ɦɛp ɣeːn ɦɔnt"
+    - lemma: "zus"
+      key: "zus"
+      ipa: "zʏs"
+      forms:
+        "positive": "Ik heb een zus."
+        "negative": "Ik heb geen zus."
+      ipas:
+        "positive": "ɪk ɦɛp ən zʏs"
+        "negative": "ɪk ɦɛp ɣeːn zʏs"
+    - lemma: "student"
+      key: "student"
+      ipa: "styˈdɛnt"
+      forms:
+        "positive": "Ik ben student."
+        "negative": "Ik ben geen student."
+      ipas:
+        "positive": "ɪk bɛn styˈdɛnt"
+        "negative": "ɪk bɛn ɣeːn styˈdɛnt"
+    - lemma: "kinderen"
+      key: "kinderen"
+      ipa: "ˈkɪndərən"
+      forms:
+        "positive": "Wij hebben kinderen."
+        "negative": "Wij hebben geen kinderen."
+      ipas:
+        "positive": "ʋɛi ˈɦɛbən ˈkɪndərən"
+        "negative": "ʋɛi ˈɦɛbən ɣeːn ˈkɪndərən"
+    - lemma: "water"
+      key: "water"
+      ipa: "ˈʋaːtər"
+      forms:
+        "positive": "Ik drink water."
+        "negative": "Ik drink geen water."
+      ipas:
+        "positive": "ɪk drɪŋk ˈʋaːtər"
+        "negative": "ɪk drɪŋk ɣeːn ˈʋaːtər"
+    - lemma: "tijd"
+      key: "tijd"
+      ipa: "tɛit"
+      forms:
+        "positive": "Hij heeft tijd."
+        "negative": "Hij heeft geen tijd."
+      ipas:
+        "positive": "ɦɛi ɦeːft tɛit"
+        "negative": "ɦɛi ɦeːft ɣeːn tɛit"
+    - lemma: "Engels"
+      key: "engels"
+      ipa: "ˈɛŋəls"
+      forms:
+        "positive": "Zij spreekt Engels."
+        "negative": "Zij spreekt geen Engels."
+      ipas:
+        "positive": "zɛi spreːkt ˈɛŋəls"
+        "negative": "zɛi spreːkt ɣeːn ˈɛŋəls"

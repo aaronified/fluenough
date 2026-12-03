@@ -1,0 +1,32 @@
+schema: 1
+id: "nl-en-grammar-negation"
+kind: "layer"
+core: "nl-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no: niet and geen"
+license: "CC-BY-SA-4.0"
+description: "Sixteen sentences each said in the positive and in the negative, with niet for verbs, adjectives and definite things and geen for nouns with een or no article. Not yet checked by a Dutch speaker: please report any mistake."
+pattern:
+  name: "Niet and geen"
+  slot_name: "sentence"
+  slots:
+    "positive": "a positive sentence"
+    "negative": "the same sentence made negative"
+  entries:
+    "wonen": "to live: niet comes after the place word hier"
+    "werken": "to work: niet comes at the end"
+    "weten": "to know: niet comes at the end, after het"
+    "begrijpen": "to understand: niet comes at the end, after het"
+    "slapen": "to sleep: niet comes at the end"
+    "klein": "small: niet comes before the adjective"
+    "thuis": "at home: niet comes before thuis"
+    "goed": "good: niet comes before the adjective"
+    "huis": "house: niet comes before the thing you deny, mijn huis"
+    "hond": "dog: een becomes geen"
+    "zus": "sister: een becomes geen"
+    "student": "student: a noun with no article takes geen too"
+    "kinderen": "children: a plural with no article takes geen"
+    "water": "water: a noun with no article takes geen"
+    "tijd": "time: a noun with no article takes geen"
+    "engels": "English: a language with no article takes geen"
+  notes: "Dutch has two words for not. Geen negates a noun that has een or no article: ik heb een hond becomes ik heb geen hond, and wij hebben kinderen becomes wij hebben geen kinderen. Wiktionary gives geen the meaning no, not any. Geen has one form for every noun, singular and plural, de-word and het-word. Niet negates everything else: a verb, an adjective, an adverb, or a noun with a definite article or mijn. It goes at the end of a short sentence (ik weet het niet, hij werkt niet), before an adjective or a word like thuis (hij is niet klein, zij is niet thuis) and before the thing you deny (dit is niet mijn huis). Dutch has no word for do in a negative: the verb stays where it is. Sources: en.wiktionary entries for niet and geen."

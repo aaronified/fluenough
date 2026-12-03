@@ -1,0 +1,160 @@
+schema: 1
+id: "nl-grammar-word-order-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "nl-4200"
+    target: "Ik woon hier."
+    ipa: "ɪk ʋoːn ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "woon", base: "wonen" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "woont", kind: "word" }, { id: "c2", word: "wonen", kind: "word" }]
+  - id: "nl-4201"
+    target: "Hier woon ik."
+    ipa: "ɦir ʋoːn ɪk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hier", base: "hier" }, { word: "woon", base: "wonen" }, { word: "ik", base: "ik" }]
+    confusables: [{ id: "c1", word: "woont", kind: "word" }, { id: "c2", word: "niet", kind: "word" }]
+  - id: "nl-4202"
+    target: "Woon jij hier?"
+    ipa: "ʋoːn jɛi ɦir"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Woon", base: "wonen" }, { word: "jij", base: "jij" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "woont", kind: "word" }, { id: "c2", word: "waar", kind: "word" }]
+  - id: "nl-4203"
+    target: "Waar woon jij?"
+    ipa: "ʋaːr ʋoːn jɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Waar", base: "waar" }, { word: "woon", base: "wonen" }, { word: "jij", base: "jij" }]
+    confusables: [{ id: "c1", word: "hier", kind: "word" }, { id: "c2", word: "woont", kind: "word" }]
+  - id: "nl-4204"
+    target: "Hij werkt vandaag."
+    ipa: "ɦɛi ʋɛrkt vɑnˈdaːx"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "werkt", base: "werken" }, { word: "vandaag", base: "vandaag" }]
+    confusables: [{ id: "c1", word: "werk", kind: "word" }, { id: "c2", word: "morgen", kind: "word" }]
+  - id: "nl-4205"
+    target: "Vandaag werkt hij."
+    ipa: "vɑnˈdaːx ʋɛrkt ɦɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Vandaag", base: "vandaag" }, { word: "werkt", base: "werken" }, { word: "hij", base: "hij" }]
+    confusables: [{ id: "c1", word: "morgen", kind: "word" }, { id: "c2", word: "werk", kind: "word" }]
+  - id: "nl-4206"
+    target: "Werkt hij vandaag?"
+    ipa: "ʋɛrkt ɦɛi vɑnˈdaːx"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Werkt", base: "werken" }, { word: "hij", base: "hij" }, { word: "vandaag", base: "vandaag" }]
+    confusables: [{ id: "c1", word: "waar", kind: "word" }, { id: "c2", word: "niet", kind: "word" }]
+  - id: "nl-4207"
+    target: "Wanneer werkt hij?"
+    ipa: "ˈʋɑneːr ʋɛrkt ɦɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wanneer", base: "wanneer" }, { word: "werkt", base: "werken" }, { word: "hij", base: "hij" }]
+    confusables: [{ id: "c1", word: "waar", kind: "word" }, { id: "c2", word: "morgen", kind: "word" }]
+  - id: "nl-4208"
+    target: "Wij eten thuis."
+    ipa: "ʋɛi ˈeːtən tœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "eten", base: "eten" }, { word: "thuis", base: "thuis" }]
+    confusables: [{ id: "c1", word: "eet", kind: "word" }, { id: "c2", word: "hier", kind: "word" }]
+  - id: "nl-4209"
+    target: "Thuis eten wij."
+    ipa: "tœys ˈeːtən ʋɛi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Thuis", base: "thuis" }, { word: "eten", base: "eten" }, { word: "wij", base: "wij" }]
+    confusables: [{ id: "c1", word: "eet", kind: "word" }, { id: "c2", word: "hier", kind: "word" }]
+  - id: "nl-4210"
+    target: "Eten jullie thuis?"
+    ipa: "ˈeːtən ˈjʏli tœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Eten", base: "eten" }, { word: "jullie", base: "jullie" }, { word: "thuis", base: "thuis" }]
+    confusables: [{ id: "c1", word: "eet", kind: "word" }, { id: "c2", word: "hier", kind: "word" }]
+  - id: "nl-4211"
+    target: "Waar eten jullie?"
+    ipa: "ʋaːr ˈeːtən ˈjʏli"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Waar", base: "waar" }, { word: "eten", base: "eten" }, { word: "jullie", base: "jullie" }]
+    confusables: [{ id: "c1", word: "thuis", kind: "word" }, { id: "c2", word: "wat", kind: "word" }]
+  - id: "nl-4212"
+    target: "Ik weet dat hij hier woont."
+    ipa: "ɪk ʋeːt dɑt ɦɛi ɦir ʋoːnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "weet", base: "weten" }, { word: "dat", base: "dat" }, { word: "hij", base: "hij" }, { word: "hier", base: "hier" }, { word: "woont", base: "wonen" }]
+    confusables: [{ id: "c1", word: "woon", kind: "word" }, { id: "c2", word: "waar", kind: "word" }]
+  - id: "nl-4213"
+    target: "Hij zegt dat wij hier wachten."
+    ipa: "ɦɛi zɛxt dɑt ʋɛi ɦir ˈʋɑxtən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "zegt", base: "zeggen" }, { word: "dat", base: "dat" }, { word: "wij", base: "wij" }, { word: "hier", base: "hier" }, { word: "wachten", base: "wachten" }]
+    confusables: [{ id: "c1", word: "wacht", kind: "word" }, { id: "c2", word: "niet", kind: "word" }]
+  - id: "nl-4214"
+    target: "Ik denk dat zij morgen komt."
+    ipa: "ɪk dɛŋk dɑt zɛi ˈmɔrɣən kɔmt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "denk", base: "denken" }, { word: "dat", base: "dat" }, { word: "zij", base: "zij" }, { word: "morgen", base: "morgen" }, { word: "komt", base: "komen" }]
+    confusables: [{ id: "c1", word: "kom", kind: "word" }, { id: "c2", word: "vandaag", kind: "word" }]
+  - id: "nl-4215"
+    target: "Ik blijf thuis, omdat ik moe ben."
+    ipa: "ɪk blɛif tœys ɔmˈdɑt ɪk mu bɛn"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "blijf", base: "blijven" }, { word: "thuis", base: "thuis" }, { word: "omdat", base: "omdat" }, { word: "moe", base: "moe" }, { word: "ben", base: "zijn" }]
+    confusables: [{ id: "c1", word: "bent", kind: "word" }, { id: "c2", word: "maar", kind: "word" }]
+  - id: "nl-4216"
+    target: "Zij komt niet, omdat zij werkt."
+    ipa: "zɛi kɔmt nit ɔmˈdɑt zɛi ʋɛrkt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "komt", base: "komen" }, { word: "niet", base: "niet" }, { word: "omdat", base: "omdat" }, { word: "werkt", base: "werken" }]
+    confusables: [{ id: "c1", word: "werk", kind: "word" }, { id: "c2", word: "maar", kind: "word" }]
+  - id: "nl-4217"
+    target: "Waarom werkt hij vandaag?"
+    ipa: "ʋaːˈrɔm ʋɛrkt ɦɛi vɑnˈdaːx"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Waarom", base: "waarom" }, { word: "werkt", base: "werken" }, { word: "hij", base: "hij" }, { word: "vandaag", base: "vandaag" }]
+    confusables: [{ id: "c1", word: "waar", kind: "word" }, { id: "c2", word: "omdat", kind: "word" }]
+  - id: "nl-4218"
+    target: "Morgen werk ik thuis."
+    ipa: "ˈmɔrɣən ʋɛrk ɪk tœys"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Morgen", base: "morgen" }, { word: "werk", base: "werken" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }]
+    confusables: [{ id: "c1", word: "werkt", kind: "word" }, { id: "c2", word: "vandaag", kind: "word" }]

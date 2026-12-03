@@ -1,0 +1,455 @@
+schema: 1
+id: "nl-en-grammar-core-words"
+kind: "layer"
+core: "nl-grammar-core-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Small words of the grammar units"
+license: "CC-BY-SA-4.0"
+description: "Twenty-two small words the early units need: de, en, maar, of, omdat, in, naar, van, voor, het, mijn, je, dit, dat, niet, met, waar, zijn, hebben, thuis, komen and gaan. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-0820":
+    native: "the"
+    notes:
+      "n1": "De is the word for the with de-words and with every plural; het is the word for the with het-words: de vader, het huis, de honden. Wiktionary calls de the definite article for masculine and feminine singular and plural, with het for the neuter."
+    examples:
+      "De vader is hier.":
+        native: "The father is here."
+        bases:
+          "De": "the"
+          "vader": "father"
+          "is": "to be"
+          "hier": "here"
+      "De moeder is klein.":
+        native: "The mother is small."
+        bases:
+          "De": "the"
+          "moeder": "mother"
+          "is": "to be"
+          "klein": "small"
+  "nl-0821":
+    native: "and"
+    notes:
+      "n1": "En joins two words or two sentences, as and does in English: water en eten."
+    examples:
+      "Wij zijn hier en zij zijn daar.":
+        native: "We are here and they are there."
+        bases:
+          "Wij": "we"
+          "zijn": "to be"
+          "hier": "here"
+          "en": "and"
+          "zij": "she; they"
+          "daar": "there"
+      "Water en eten.":
+        native: "Water and food."
+        bases:
+          "Water": "water"
+          "en": "and"
+          "eten": "to eat"
+  "nl-0822":
+    native: "but"
+    notes:
+      "n1": "Maar joins two sentences that contrast: hij is klein, maar ik ben groot. It stands outside the word order of the second sentence, which keeps the verb second."
+    examples:
+      "Hij is klein, maar ik ben groot.":
+        native: "He is small, but I am big."
+        bases:
+          "Hij": "he"
+          "is": "to be"
+          "klein": "small"
+          "maar": "but"
+          "ik": "I"
+          "ben": "to be"
+          "groot": "big"
+      "Ik spreek Engels, maar niet Nederlands.":
+        native: "I speak English, but not Dutch."
+        bases:
+          "Ik": "I"
+          "spreek": "to speak"
+          "Engels": "English"
+          "maar": "but"
+          "niet": "not"
+          "Nederlands": "Dutch"
+  "nl-0823":
+    native: "or"
+    notes:
+      "n1": "Of is or. It also means whether or if in a question inside a sentence, which comes later."
+    examples:
+      "Water of eten?":
+        native: "Water or food?"
+        bases:
+          "Water": "water"
+          "of": "or"
+          "eten": "to eat"
+      "Is het groot of klein?":
+        native: "Is it big or small?"
+        bases:
+          "Is": "to be"
+          "het": "the; it"
+          "groot": "big"
+          "of": "or"
+          "klein": "small"
+  "nl-0824":
+    native: "because"
+    notes:
+      "n1": "Omdat starts a clause that gives a reason, and in that clause the verb goes to the end: ik praat Engels, omdat ik student ben."
+    examples:
+      "Ik praat Engels, omdat ik student ben.":
+        native: "I speak English, because I am a student."
+        bases:
+          "Ik": "I"
+          "praat": "to speak"
+          "Engels": "English"
+          "omdat": "because"
+          "student": "student"
+          "ben": "to be"
+      "Hij is hier, omdat ik hier ben.":
+        native: "He is here, because I am here."
+        bases:
+          "Hij": "he"
+          "is": "to be"
+          "hier": "here"
+          "omdat": "because"
+          "ik": "I"
+          "ben": "to be"
+  "nl-0825":
+    native: "in"
+    notes:
+      "n1": "In is in, said of a place or a thing that holds something: in het huis, in het glas."
+    examples:
+      "Mijn moeder is in het huis.":
+        native: "My mother is in the house."
+        bases:
+          "Mijn": "my"
+          "moeder": "mother"
+          "is": "to be"
+          "in": "in"
+          "het": "the; it"
+          "huis": "house"
+      "Het water is in het glas.":
+        native: "The water is in the glass."
+        bases:
+          "Het": "the; it"
+          "water": "water"
+          "is": "to be"
+          "in": "in"
+          "glas": "glass"
+  "nl-0826":
+    native: "to"
+    notes:
+      "n1": "Naar is to, towards, said with a verb of going: ik ga naar huis, to home. Naar huis, with no article, means home as a direction; thuis means at home."
+    examples:
+      "Ik ga naar huis.":
+        native: "I am going home."
+        bases:
+          "Ik": "I"
+          "ga": "to go"
+          "naar": "to"
+          "huis": "house"
+      "Wij gaan naar het huis.":
+        native: "We are going to the house."
+        bases:
+          "Wij": "we"
+          "gaan": "to go"
+          "naar": "to"
+          "het": "the; it"
+          "huis": "house"
+  "nl-0827":
+    native: "of; from"
+    notes:
+      "n1": "Van says whose something is, or where it is from: het huis van mijn vader, the house of my father."
+    examples:
+      "Het huis van mijn vader.":
+        native: "My father's house."
+        bases:
+          "Het": "the; it"
+          "huis": "house"
+          "van": "of; from"
+          "mijn": "my"
+          "vader": "father"
+      "Dit is van mijn moeder.":
+        native: "This is my mother's."
+        bases:
+          "Dit": "this"
+          "is": "to be"
+          "van": "of; from"
+          "mijn": "my"
+          "moeder": "mother"
+  "nl-0828":
+    native: "for"
+    notes:
+      "n1": "Voor is for, said of the person or thing something is meant for: water voor het kind."
+    examples:
+      "Dit is voor mijn moeder.":
+        native: "This is for my mother."
+        bases:
+          "Dit": "this"
+          "is": "to be"
+          "voor": "for"
+          "mijn": "my"
+          "moeder": "mother"
+      "Water voor het kind.":
+        native: "Water for the child."
+        bases:
+          "Water": "water"
+          "voor": "for"
+          "het": "the; it"
+          "kind": "child"
+  "nl-0829":
+    native: "the; it"
+    notes:
+      "n1": "Het is the word for the with het-words (het huis, het water) and the word for it: ik weet het, it is here. Wiktionary calls it the neuter singular of de, and also the third-person singular neuter pronoun."
+    examples:
+      "Het huis is groot.":
+        native: "The house is big."
+        bases:
+          "Het": "the; it"
+          "huis": "house"
+          "is": "to be"
+          "groot": "big"
+      "Ik weet het.":
+        native: "I know it."
+        bases:
+          "Ik": "I"
+          "weet": "to know"
+          "het": "the; it"
+  "nl-0830":
+    native: "my"
+    notes:
+      "n1": "Mijn is my and stands before the noun, with de-words and het-words alike: mijn vader, mijn huis. The short spoken form is m'n."
+      "n2": "The same spelling is also a noun, mijn, a mine under the ground; the sentence tells them apart."
+    examples:
+      "Dit is mijn huis.":
+        native: "This is my house."
+        bases:
+          "Dit": "this"
+          "is": "to be"
+          "mijn": "my"
+          "huis": "house"
+      "Mijn moeder is hier.":
+        native: "My mother is here."
+        bases:
+          "Mijn": "my"
+          "moeder": "mother"
+          "is": "to be"
+          "hier": "here"
+  "nl-0831":
+    native: "you; your"
+    notes:
+      "n1": "Je is the everyday unstressed form of jij, you: je bent hier, hoe heet je? Wiktionary lists it for both the subject and the object."
+      "n2": "Before a noun je means your: je moeder, je huis. Jij is the stressed form, used to point at the person."
+    examples:
+      "Je bent hier.":
+        native: "You are here."
+        bases:
+          "Je": "you"
+          "bent": "to be"
+          "hier": "here"
+      "Is dit je huis?":
+        native: "Is this your house?"
+        bases:
+          "Is": "to be"
+          "dit": "this"
+          "je": "your"
+          "huis": "house"
+  "nl-0832":
+    native: "this"
+    notes:
+      "n1": "Dit is this, said of a thing or a person that is close by: dit is mijn huis. Wiktionary gives it as the neuter singular of deze, so dit goes with het-words (dit huis) and deze with de-words."
+    examples:
+      "Dit is mijn vader.":
+        native: "This is my father."
+        bases:
+          "Dit": "this"
+          "is": "to be"
+          "mijn": "my"
+          "vader": "father"
+      "Dit water is goed.":
+        native: "This water is good."
+        bases:
+          "Dit": "this"
+          "water": "water"
+          "is": "to be"
+          "goed": "good"
+  "nl-0833":
+    native: "that"
+    notes:
+      "n1": "Dat is that, said of a thing or a person further away: dat is mijn huis. Dit is the near one, dat the far one."
+      "n2": "Dat is also a conjunction, that, and then the verb goes to the end of its clause: ik weet dat hij hier is."
+    examples:
+      "Dat is mijn moeder.":
+        native: "That is my mother."
+        bases:
+          "Dat": "that"
+          "is": "to be"
+          "mijn": "my"
+          "moeder": "mother"
+      "Ik weet dat hij hier is.":
+        native: "I know that he is here."
+        bases:
+          "Ik": "I"
+          "weet": "to know"
+          "dat": "that"
+          "hij": "he"
+          "hier": "here"
+          "is": "to be"
+  "nl-0834":
+    native: "not"
+    notes:
+      "n1": "Niet is not, the word that makes a sentence negative: ik begrijp het niet, ik weet het niet. It usually comes after the verb and after short words such as het."
+    examples:
+      "Ik ben niet groot.":
+        native: "I am not big."
+        bases:
+          "Ik": "I"
+          "ben": "to be"
+          "niet": "not"
+          "groot": "big"
+      "Mijn vader is niet hier.":
+        native: "My father is not here."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "is": "to be"
+          "niet": "not"
+          "hier": "here"
+  "nl-0835":
+    native: "with"
+    notes:
+      "n1": "Met is with, said of the person you are with or the thing you use: kom met mij, with me. Hij is hier met mijn vader."
+      "n2": "Answering the telephone, met followed by your name is how you say who is speaking."
+    examples:
+      "Ik ben hier met mijn moeder.":
+        native: "I am here with my mother."
+        bases:
+          "Ik": "I"
+          "ben": "to be"
+          "hier": "here"
+          "met": "with"
+          "mijn": "my"
+          "moeder": "mother"
+      "Hij is met mijn vader.":
+        native: "He is with my father."
+        bases:
+          "Hij": "he"
+          "is": "to be"
+          "met": "with"
+          "mijn": "my"
+          "vader": "father"
+  "nl-0836":
+    native: "where"
+    notes:
+      "n1": "Waar is where, the word for asking about a place: waar is het toilet? waar is mijn vader?"
+      "n2": "The same spelling is also an adjective, waar, true: dat is waar, that is true."
+    examples:
+      "Waar is mijn vader?":
+        native: "Where is my father?"
+        bases:
+          "Waar": "where"
+          "is": "to be"
+          "mijn": "my"
+          "vader": "father"
+      "Waar is het huis?":
+        native: "Where is the house?"
+        bases:
+          "Waar": "where"
+          "is": "to be"
+          "het": "the; it"
+          "huis": "house"
+  "nl-0837":
+    native: "to be"
+    notes:
+      "n1": "Zijn is to be, and it is irregular: ik ben, jij bent, hij is, wij zijn. The past is was, and the participle geweest. A later grammar unit sets out the whole present."
+      "n2": "The same spelling is also the possessive his or its: zijn huis, his house; the sentence tells them apart."
+    examples:
+      "Ik ben hier.":
+        native: "I am here."
+        bases:
+          "Ik": "I"
+          "ben": "to be"
+          "hier": "here"
+      "Wij zijn in het huis.":
+        native: "We are in the house."
+        bases:
+          "Wij": "we"
+          "zijn": "to be"
+          "in": "in"
+          "het": "the; it"
+          "huis": "house"
+  "nl-0838":
+    native: "to have"
+    notes:
+      "n1": "Hebben is to have, and it is irregular: ik heb, jij hebt, hij heeft, wij hebben. The past is had, and the participle gehad. A later grammar unit sets out the whole present."
+    examples:
+      "Ik heb water.":
+        native: "I have water."
+        bases:
+          "Ik": "I"
+          "heb": "to have"
+          "water": "water"
+      "Hij heeft een huis.":
+        native: "He has a house."
+        bases:
+          "Hij": "he"
+          "heeft": "to have"
+          "een": "a"
+          "huis": "house"
+  "nl-0839":
+    native: "at home"
+    notes:
+      "n1": "Thuis is at home, the place where you live: mijn moeder is thuis. For going home Dutch says naar huis, with huis and no article; thuis says only where you are."
+    examples:
+      "Mijn moeder is thuis.":
+        native: "My mother is at home."
+        bases:
+          "Mijn": "my"
+          "moeder": "mother"
+          "is": "to be"
+          "thuis": "at home"
+      "Ik ben niet thuis.":
+        native: "I am not at home."
+        bases:
+          "Ik": "I"
+          "ben": "to be"
+          "niet": "not"
+          "thuis": "at home"
+  "nl-0840":
+    native: "to come"
+    notes:
+      "n1": "Komen is to come. The present is regular, with the stem kom: ik kom, jij komt, hij komt, wij komen."
+      "n2": "The past is irregular: kwam, and the participle is gekomen."
+    examples:
+      "Ik kom naar huis.":
+        native: "I am coming home."
+        bases:
+          "Ik": "I"
+          "kom": "to come"
+          "naar": "to"
+          "huis": "house"
+      "Mijn vader komt hier.":
+        native: "My father is coming here."
+        bases:
+          "Mijn": "my"
+          "vader": "father"
+          "komt": "to come"
+          "hier": "here"
+  "nl-0841":
+    native: "to go"
+    notes:
+      "n1": "Gaan is to go, and it is irregular: ik ga, jij gaat, hij gaat, wij gaan. The past is ging, and the participle gegaan."
+      "n2": "Hoe gaat het? uses it too, literally how goes it; the answer is het gaat goed."
+    examples:
+      "Wij gaan naar mijn moeder.":
+        native: "We are going to my mother."
+        bases:
+          "Wij": "we"
+          "gaan": "to go"
+          "naar": "to"
+          "mijn": "my"
+          "moeder": "mother"
+      "Het gaat goed.":
+        native: "It is going well."
+        bases:
+          "Het": "the; it"
+          "gaat": "to go"
+          "goed": "good"

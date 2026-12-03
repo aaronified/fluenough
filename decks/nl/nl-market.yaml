@@ -1,0 +1,138 @@
+schema: 1
+id: "nl-market"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2900"
+    target: "markt"
+    ipa: "mɑrkt"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "markten" }]
+    examples:
+      - { target: "Ik ga naar de markt.", ipa: "ɪk ɣaː naːr də mɑrkt", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "de", base: "de" }, { word: "markt", base: "markt" }] }
+      - { target: "Op de markt is het druk.", ipa: "ɔp də mɑrkt ɪs ɦɛt drʏk", bases: [{ word: "Op", base: "op" }, { word: "de", base: "de" }, { word: "markt", base: "markt" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "druk", base: "druk" }] }
+  - id: "nl-2901"
+    target: "kraam"
+    ipa: "kraːm"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kramen" }]
+    examples:
+      - { target: "Er staat een kraam met fruit.", ipa: "ɛr staːt ən kraːm mɛt frœyt", bases: [{ word: "Er", base: "er" }, { word: "staat", base: "staan" }, { word: "een", base: "een" }, { word: "kraam", base: "kraam" }, { word: "met", base: "met" }, { word: "fruit", base: "fruit" }] }
+      - { target: "De kraam is open.", ipa: "də kraːm ɪs ˈoːpən", bases: [{ word: "De", base: "de" }, { word: "kraam", base: "kraam" }, { word: "is", base: "zijn" }, { word: "open", base: "open" }] }
+  - id: "nl-2902"
+    target: "verkoper"
+    ipa: "vərˈkoːpər"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verkopers" }]
+    examples:
+      - { target: "De verkoper is vriendelijk.", ipa: "də vərˈkoːpər ɪs ˈvrindələk", bases: [{ word: "De", base: "de" }, { word: "verkoper", base: "verkoper" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }
+      - { target: "De verkoper wil graag helpen.", ipa: "də vərˈkoːpər ʋɪl ɣraːx ˈɦɛlpən", bases: [{ word: "De", base: "de" }, { word: "verkoper", base: "verkoper" }, { word: "wil", base: "willen" }, { word: "graag", base: "graag" }, { word: "helpen", base: "helpen" }] }
+  - id: "nl-2903"
+    target: "aanbieding"
+    ipa: "ˈaːnbidɪŋ"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aanbiedingen" }]
+    examples:
+      - { target: "Dit brood is in de aanbieding.", ipa: "dɪt broːt ɪs ɪn də ˈaːnbidɪŋ", bases: [{ word: "Dit", base: "dit" }, { word: "brood", base: "brood" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "aanbieding", base: "aanbieding" }] }
+      - { target: "Er is een aanbieding voor melk.", ipa: "ɛr ɪs ən ˈaːnbidɪŋ voːr mɛlk", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "aanbieding", base: "aanbieding" }, { word: "voor", base: "voor" }, { word: "melk", base: "melk" }] }
+  - id: "nl-2904"
+    target: "vers"
+    ipa: "vɛrs"
+    pos: "adj"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De tomaten zijn vers.", ipa: "də ˈtoːmaːtən zɛin vɛrs", bases: [{ word: "De", base: "de" }, { word: "tomaten", base: "tomaat" }, { word: "zijn", base: "zijn" }, { word: "vers", base: "vers" }] }
+      - { target: "Verse groenten zijn gezond.", ipa: "ˈvɛrsə ˈɣruntən zɛin ɣəˈzɔnt", bases: [{ word: "Verse", base: "vers" }, { word: "groenten", base: "groente" }, { word: "zijn", base: "zijn" }, { word: "gezond", base: "gezond" }] }
+  - id: "nl-2905"
+    target: "handelaar"
+    ipa: "ˈɦɑndəlaːr"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "handelaars" }]
+    examples:
+      - { target: "De handelaar is op de markt.", ipa: "də ˈɦɑndəlaːr ɪs ɔp də mɑrkt", bases: [{ word: "De", base: "de" }, { word: "handelaar", base: "handelaar" }, { word: "is", base: "zijn" }, { word: "op", base: "op" }, { word: "markt", base: "markt" }] }
+      - { target: "Hij is een handelaar in fruit.", ipa: "ɦɛi ɪs ən ˈɦɑndəlaːr ɪn frœyt", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "handelaar", base: "handelaar" }, { word: "in", base: "in" }, { word: "fruit", base: "fruit" }] }
+  - id: "nl-2906"
+    target: "biologisch"
+    ipa: "bioːˈloːɣis"
+    pos: "adj"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Biologische appels zijn duur.", ipa: "ˈbioːloːɣisxə ˈɑpəls zɛin dyr", bases: [{ word: "Biologische", base: "biologisch" }, { word: "appels", base: "appel" }, { word: "zijn", base: "zijn" }, { word: "duur", base: "duur" }] }
+      - { target: "Dit is biologisch.", ipa: "dɪt ɪs bioːˈloːɣis", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "biologisch", base: "biologisch" }] }
+  - id: "nl-2907"
+    target: "groenteboer"
+    ipa: "ˈɣruntəbur"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "groenteboeren" }]
+    examples:
+      - { target: "De groenteboer heeft verse groenten.", ipa: "də ˈɣruntəbur ɦeːft ˈvɛrsə ˈɣruntən", bases: [{ word: "De", base: "de" }, { word: "groenteboer", base: "groenteboer" }, { word: "heeft", base: "hebben" }, { word: "verse", base: "vers" }, { word: "groenten", base: "groente" }] }
+      - { target: "Ik koop groente van de groenteboer.", ipa: "ɪk koːp ˈɣruntə vɑn də ˈɣruntəbur", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "groente", base: "groente" }, { word: "van", base: "van" }, { word: "de", base: "de" }, { word: "groenteboer", base: "groenteboer" }] }
+  - id: "nl-2908"
+    target: "koper"
+    ipa: "ˈkoːpər"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kopers" }]
+    examples:
+      - { target: "De koper betaalt met geld.", ipa: "də ˈkoːpər bəˈtaːlt mɛt ɣɛlt", bases: [{ word: "De", base: "de" }, { word: "koper", base: "koper" }, { word: "betaalt", base: "betalen" }, { word: "met", base: "met" }, { word: "geld", base: "geld" }] }
+      - { target: "De koper kijkt naar de prijs.", ipa: "də ˈkoːpər kɛikt naːr də prɛis", bases: [{ word: "De", base: "de" }, { word: "koper", base: "koper" }, { word: "kijkt", base: "kijken" }, { word: "naar", base: "naar" }, { word: "prijs", base: "prijs" }] }
+  - id: "nl-2909"
+    target: "klant"
+    ipa: "klɑnt"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klanten" }]
+    examples:
+      - { target: "De klant wil vers brood.", ipa: "də klɑnt ʋɪl vɛrs broːt", bases: [{ word: "De", base: "de" }, { word: "klant", base: "klant" }, { word: "wil", base: "willen" }, { word: "vers", base: "vers" }, { word: "brood", base: "brood" }] }
+      - { target: "De klant betaalt voor het fruit.", ipa: "də klɑnt bəˈtaːlt voːr ɦɛt frœyt", bases: [{ word: "De", base: "de" }, { word: "klant", base: "klant" }, { word: "betaalt", base: "betalen" }, { word: "voor", base: "voor" }, { word: "het", base: "het" }, { word: "fruit", base: "fruit" }] }
+  - id: "nl-2910"
+    target: "euro"
+    ipa: "ˈøːroː"
+    pos: "noun"
+    gender: "common"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "euro's" }]
+    examples:
+      - { target: "Dat kost vijf euro.", ipa: "dɑt kɔst vɛif ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "vijf", base: "vijf" }, { word: "euro", base: "euro" }] }
+      - { target: "Het brood kost twee euro.", ipa: "ɦɛt broːt kɔst tʋeː ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "brood", base: "brood" }, { word: "kost", base: "kosten" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }] }

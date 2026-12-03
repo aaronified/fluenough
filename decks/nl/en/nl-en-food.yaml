@@ -1,0 +1,1430 @@
+schema: 1
+id: "nl-en-food"
+kind: "layer"
+core: "nl-food"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Food and drink"
+license: "CC-BY-SA-4.0"
+description: "Bread, dairy, meat and fish, fruit and vegetables, drinks, meals, sweets and kitchen words. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-2700":
+    native: "bread"
+    notes:
+      "n1": "Brood is bread, a het-word, het brood, with the plural broden. A loaf or a slice of bread is often a boterham."
+    forms: { "pl": "plural" }
+    examples:
+      "Het brood is lekker.":
+        native: "The bread is nice."
+        bases:
+          "Het": "it"
+          "brood": "bread"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet brood.":
+        native: "I eat bread."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "brood": "bread"
+  "nl-2701":
+    native: "butter"
+    notes:
+      "n1": "Boter is butter, a de-word, de boter. Its plural is boters, but the word is usually used without one."
+    forms: { "pl": "plural" }
+    examples:
+      "De boter is koud.":
+        native: "The butter is cold."
+        bases:
+          "De": "the"
+          "boter": "butter"
+          "is": "is"
+          "koud": "cold"
+      "Ik doe boter op het brood.":
+        native: "I put butter on the bread."
+        bases:
+          "Ik": "I"
+          "doe": "put"
+          "boter": "butter"
+          "op": "on"
+          "het": "it"
+          "brood": "bread"
+  "nl-2702":
+    native: "cheese"
+    notes:
+      "n1": "Kaas is cheese, a de-word, de kaas, with the plural kazen."
+    forms: { "pl": "plural" }
+    examples:
+      "De kaas is lekker.":
+        native: "The cheese is nice."
+        bases:
+          "De": "the"
+          "kaas": "cheese"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet kaas op het brood.":
+        native: "I eat cheese on the bread."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "kaas": "cheese"
+          "op": "on"
+          "het": "it"
+          "brood": "bread"
+  "nl-2703":
+    native: "milk"
+    notes:
+      "n1": "Melk is milk, a de-word, de melk. It names a substance, so it is normally used without a plural."
+    examples:
+      "De melk is koud.":
+        native: "The milk is cold."
+        bases:
+          "De": "the"
+          "melk": "milk"
+          "is": "is"
+          "koud": "cold"
+      "Ik drink melk.":
+        native: "I drink milk."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "melk": "milk"
+  "nl-2704":
+    native: "egg"
+    notes:
+      "n1": "Ei is egg, a het-word, het ei, with the plural eieren."
+    forms: { "pl": "plural" }
+    examples:
+      "Het ei is warm.":
+        native: "The egg is warm."
+        bases:
+          "Het": "it"
+          "ei": "egg"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet een ei.":
+        native: "I eat an egg."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "ei": "egg"
+  "nl-2705":
+    native: "meat"
+    notes:
+      "n1": "Vlees is meat, a het-word, het vlees. It names a substance, so it is normally used without a plural."
+    examples:
+      "Het vlees is lekker.":
+        native: "The meat is nice."
+        bases:
+          "Het": "it"
+          "vlees": "meat"
+          "is": "is"
+          "lekker": "nice"
+      "Het vlees is koud.":
+        native: "The meat is cold."
+        bases:
+          "Het": "it"
+          "vlees": "meat"
+          "is": "is"
+          "koud": "cold"
+  "nl-2706":
+    native: "chicken"
+    notes:
+      "n1": "Kip is chicken, a de-word, de kip, with the plural kippen. Kip is also the word for the hen."
+    forms: { "pl": "plural" }
+    examples:
+      "De kip is warm.":
+        native: "The chicken is warm."
+        bases:
+          "De": "the"
+          "kip": "chicken"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet kip.":
+        native: "I eat chicken."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "kip": "chicken"
+  "nl-2707":
+    native: "fish"
+    notes:
+      "n1": "Vis is fish, a de-word, de vis, with the plural vissen."
+    forms: { "pl": "plural" }
+    examples:
+      "De vis is lekker.":
+        native: "The fish is nice."
+        bases:
+          "De": "the"
+          "vis": "fish"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet vis.":
+        native: "I eat fish."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "vis": "fish"
+  "nl-2708":
+    native: "sausage"
+    notes:
+      "n1": "Worst is sausage, a de-word, de worst, with the plural worsten."
+    forms: { "pl": "plural" }
+    examples:
+      "De worst is lekker.":
+        native: "The sausage is nice."
+        bases:
+          "De": "the"
+          "worst": "sausage"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet een worst.":
+        native: "I eat a sausage."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "worst": "sausage"
+  "nl-2709":
+    native: "ham"
+    notes:
+      "n1": "Ham is ham, a de-word, de ham, with the plural hammen."
+    forms: { "pl": "plural" }
+    examples:
+      "De ham is koud.":
+        native: "The ham is cold."
+        bases:
+          "De": "the"
+          "ham": "ham"
+          "is": "is"
+          "koud": "cold"
+      "Ik eet ham op het brood.":
+        native: "I eat ham on the bread."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "ham": "ham"
+          "op": "on"
+          "het": "it"
+          "brood": "bread"
+  "nl-2710":
+    native: "rice"
+    notes:
+      "n1": "Rijst is rice, a de-word, de rijst. It names a substance, so it is normally used without a plural."
+    examples:
+      "De rijst is warm.":
+        native: "The rice is warm."
+        bases:
+          "De": "the"
+          "rijst": "rice"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet rijst.":
+        native: "I eat rice."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "rijst": "rice"
+  "nl-2711":
+    native: "pasta"
+    notes:
+      "n1": "Pasta is the food, a de-word, de pasta, with the plural pasta's."
+    forms: { "pl": "plural" }
+    examples:
+      "De pasta is warm.":
+        native: "The pasta is warm."
+        bases:
+          "De": "the"
+          "pasta": "pasta"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet pasta.":
+        native: "I eat pasta."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "pasta": "pasta"
+  "nl-2712":
+    native: "potato"
+    notes:
+      "n1": "Aardappel is potato, a de-word, de aardappel, with the plural aardappelen. The short word is also used as aardappels in speech."
+    forms: { "pl": "plural" }
+    examples:
+      "De aardappel is warm.":
+        native: "The potato is warm."
+        bases:
+          "De": "the"
+          "aardappel": "potato"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet aardappelen.":
+        native: "I eat potatoes."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "aardappelen": "potatoes"
+  "nl-2713":
+    native: "vegetable"
+    notes:
+      "n1": "Groente is vegetable, and in the plural it means vegetables. It is a de-word, de groente, with the plural groenten."
+    forms: { "pl": "plural" }
+    examples:
+      "De groente is lekker.":
+        native: "The vegetable is nice."
+        bases:
+          "De": "the"
+          "groente": "vegetables"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet groenten.":
+        native: "I eat vegetables."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "groenten": "vegetables"
+  "nl-2714":
+    native: "fruit"
+    notes:
+      "n1": "Fruit is fruit, a het-word, het fruit. It names a substance, so it is normally used without a plural."
+    examples:
+      "Het fruit is lekker.":
+        native: "The fruit is nice."
+        bases:
+          "Het": "it"
+          "fruit": "fruit"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet fruit.":
+        native: "I eat fruit."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "fruit": "fruit"
+  "nl-2715":
+    native: "apple"
+    notes:
+      "n1": "Appel is apple, a de-word, de appel, with the plural appels."
+    forms: { "pl": "plural" }
+    examples:
+      "De appel is lekker.":
+        native: "The apple is nice."
+        bases:
+          "De": "the"
+          "appel": "apple"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet een appel.":
+        native: "I eat an apple."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "appel": "apple"
+  "nl-2716":
+    native: "pear"
+    notes:
+      "n1": "Peer is pear, a de-word, de peer, with the plural peren."
+    forms: { "pl": "plural" }
+    examples:
+      "De peer is klein.":
+        native: "The pear is small."
+        bases:
+          "De": "the"
+          "peer": "pear"
+          "is": "is"
+          "klein": "small"
+      "Ik eet een peer.":
+        native: "I eat a pear."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "peer": "pear"
+  "nl-2717":
+    native: "banana"
+    notes:
+      "n1": "Banaan is banana, a de-word, de banaan, with the plural bananen."
+    forms: { "pl": "plural" }
+    examples:
+      "De banaan is lekker.":
+        native: "The banana is nice."
+        bases:
+          "De": "the"
+          "banaan": "banana"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet een banaan.":
+        native: "I eat a banana."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "banaan": "banana"
+  "nl-2718":
+    native: "orange"
+    notes:
+      "n1": "Sinaasappel is orange, the fruit, a de-word, de sinaasappel, with the plural sinaasappelen."
+    forms: { "pl": "plural" }
+    examples:
+      "De sinaasappel is groot.":
+        native: "The orange is big."
+        bases:
+          "De": "the"
+          "sinaasappel": "orange"
+          "is": "is"
+          "groot": "big"
+      "Ik eet een sinaasappel.":
+        native: "I eat an orange."
+        bases:
+          "Ik": "I"
+          "eet": "eats"
+          "een": "a"
+          "sinaasappel": "orange"
+  "nl-2719":
+    native: "grape"
+    notes:
+      "n1": "Druif is grape, a de-word, de druif, with the plural druiven."
+    forms: { "pl": "plural" }
+    examples:
+      "De druif is klein.":
+        native: "The grape is small."
+        bases:
+          "De": "the"
+          "druif": "grape"
+          "is": "is"
+          "klein": "small"
+      "Ik eet druiven.":
+        native: "I eat grapes."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "druiven": "grapes"
+  "nl-2720":
+    native: "strawberry"
+    notes:
+      "n1": "Aardbei is strawberry, a de-word, de aardbei, with the plural aardbeien."
+    forms: { "pl": "plural" }
+    examples:
+      "De aardbei is lekker.":
+        native: "The strawberry is nice."
+        bases:
+          "De": "the"
+          "aardbei": "strawberry"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet aardbeien.":
+        native: "I eat strawberries."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "aardbeien": "strawberries"
+  "nl-2721":
+    native: "tomato"
+    notes:
+      "n1": "Tomaat is tomato, a de-word, de tomaat, with the plural tomaten."
+    forms: { "pl": "plural" }
+    examples:
+      "De tomaat is rood.":
+        native: "The tomato is red."
+        bases:
+          "De": "the"
+          "tomaat": "tomato"
+          "is": "is"
+          "rood": "red"
+      "Ik eet een tomaat.":
+        native: "I eat a tomato."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "tomaat": "tomato"
+  "nl-2722":
+    native: "onion"
+    notes:
+      "n1": "Ui is onion, a de-word, de ui, with the plural uien."
+    forms: { "pl": "plural" }
+    examples:
+      "De ui is wit.":
+        native: "The onion is white."
+        bases:
+          "De": "the"
+          "ui": "onion"
+          "is": "is"
+          "wit": "white"
+      "Ik eet een ui.":
+        native: "I eat an onion."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "ui": "onion"
+  "nl-2723":
+    native: "carrot"
+    notes:
+      "n1": "Wortel is carrot, and also root. It is a de-word, de wortel, with the plural wortels."
+    forms: { "pl": "plural" }
+    examples:
+      "De wortel is lang.":
+        native: "The carrot is long."
+        bases:
+          "De": "the"
+          "wortel": "carrot"
+          "is": "is"
+          "lang": "long"
+      "Ik eet een wortel.":
+        native: "I eat a carrot."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "wortel": "carrot"
+  "nl-2724":
+    native: "lettuce"
+    notes:
+      "n1": "Sla is lettuce, and also salad leaves, a de-word, de sla. It names a substance, so it is normally used without a plural."
+    examples:
+      "De sla is nat.":
+        native: "The lettuce is wet."
+        bases:
+          "De": "the"
+          "sla": "lettuce"
+          "is": "is"
+          "nat": "wet"
+      "Ik eet sla.":
+        native: "I eat lettuce."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "sla": "lettuce"
+  "nl-2725":
+    native: "cucumber"
+    notes:
+      "n1": "Komkommer is cucumber, a de-word, de komkommer, with the plural komkommers."
+    forms: { "pl": "plural" }
+    examples:
+      "De komkommer is groen.":
+        native: "The cucumber is green."
+        bases:
+          "De": "the"
+          "komkommer": "cucumber"
+          "is": "is"
+          "groen": "green"
+      "Ik eet een komkommer.":
+        native: "I eat a cucumber."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "komkommer": "cucumber"
+  "nl-2726":
+    native: "sweet pepper"
+    notes:
+      "n1": "Paprika is sweet pepper, a de-word, de paprika, with the plural paprika's."
+    forms: { "pl": "plural" }
+    examples:
+      "De paprika is rood.":
+        native: "The sweet pepper is red."
+        bases:
+          "De": "the"
+          "paprika": "sweet pepper"
+          "is": "is"
+          "rood": "red"
+      "Ik eet een paprika.":
+        native: "I eat a sweet pepper."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "paprika": "sweet pepper"
+  "nl-2727":
+    native: "pea"
+    notes:
+      "n1": "Erwt is pea, a de-word, de erwt, with the plural erwten."
+    forms: { "pl": "plural" }
+    examples:
+      "De erwt is groen.":
+        native: "The pea is green."
+        bases:
+          "De": "the"
+          "erwt": "pea"
+          "is": "is"
+          "groen": "green"
+      "Ik eet erwten.":
+        native: "I eat peas."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "erwten": "peas"
+  "nl-2728":
+    native: "soup"
+    notes:
+      "n1": "Soep is soup, a de-word, de soep, with the plural soepen."
+    forms: { "pl": "plural" }
+    examples:
+      "De soep is warm.":
+        native: "The soup is warm."
+        bases:
+          "De": "the"
+          "soep": "soup"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet soep.":
+        native: "I eat soup."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "soep": "soup"
+  "nl-2729":
+    native: "salad"
+    notes:
+      "n1": "Salade is salad, a de-word, de salade, with the plural salades."
+    forms: { "pl": "plural" }
+    examples:
+      "De salade is koud.":
+        native: "The salad is cold."
+        bases:
+          "De": "the"
+          "salade": "salad"
+          "is": "is"
+          "koud": "cold"
+      "Ik eet een salade.":
+        native: "I eat a salad."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "salade": "salad"
+  "nl-2730":
+    native: "juice"
+    notes:
+      "n1": "Sap is juice, a het-word, het sap, with the plural sappen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het sap is koud.":
+        native: "The juice is cold."
+        bases:
+          "Het": "it"
+          "sap": "juice"
+          "is": "is"
+          "koud": "cold"
+      "Ik drink het sap.":
+        native: "I drink the juice."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "het": "it"
+          "sap": "juice"
+  "nl-2731":
+    native: "coffee"
+    notes:
+      "n1": "Koffie is coffee, a de-word, de koffie, with the plural koffies."
+    forms: { "pl": "plural" }
+    examples:
+      "De koffie is warm.":
+        native: "The coffee is hot."
+        bases:
+          "De": "the"
+          "koffie": "coffee"
+          "is": "is"
+          "warm": "hot"
+      "Ik drink koffie.":
+        native: "I drink coffee."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "koffie": "coffee"
+  "nl-2732":
+    native: "tea"
+    notes:
+      "n1": "Thee is tea, a de-word, de thee, with the plural theeën. In everyday speech the plural is hardly used."
+    forms: { "pl": "plural" }
+    examples:
+      "De thee is warm.":
+        native: "The tea is hot."
+        bases:
+          "De": "the"
+          "thee": "tea"
+          "is": "is"
+          "warm": "hot"
+      "Ik drink thee.":
+        native: "I drink tea."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "thee": "tea"
+  "nl-2733":
+    native: "beer"
+    notes:
+      "n1": "Bier is beer, a het-word, het bier, with the plural bieren."
+    forms: { "pl": "plural" }
+    examples:
+      "Het bier is koud.":
+        native: "The beer is cold."
+        bases:
+          "Het": "it"
+          "bier": "beer"
+          "is": "is"
+          "koud": "cold"
+      "Ik drink geen bier.":
+        native: "I do not drink beer."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "geen": "no"
+          "bier": "beer"
+  "nl-2734":
+    native: "wine"
+    notes:
+      "n1": "Wijn is wine, a de-word, de wijn, with the plural wijnen."
+    forms: { "pl": "plural" }
+    examples:
+      "De wijn is lekker.":
+        native: "The wine is nice."
+        bases:
+          "De": "the"
+          "wijn": "wine"
+          "is": "is"
+          "lekker": "nice"
+      "Ik drink wijn.":
+        native: "I drink wine."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "wijn": "wine"
+  "nl-2735":
+    native: "lemonade"
+    notes:
+      "n1": "Limonade is lemonade, a sweet soft drink. It is a de-word, de limonade, with the plural limonades. The fruit is the citroen."
+    forms: { "pl": "plural" }
+    examples:
+      "De limonade is koud.":
+        native: "The lemonade is cold."
+        bases:
+          "De": "the"
+          "limonade": "sweetened drink"
+          "is": "is"
+          "koud": "cold"
+      "Ik drink limonade.":
+        native: "I drink lemonade."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "limonade": "sweetened drink"
+  "nl-2736":
+    native: "sugar"
+    notes:
+      "n1": "Suiker is sugar, a de-word, de suiker, with the plural suikers."
+    forms: { "pl": "plural" }
+    examples:
+      "De suiker is wit.":
+        native: "The sugar is white."
+        bases:
+          "De": "the"
+          "suiker": "sugar"
+          "is": "is"
+          "wit": "white"
+      "Ik drink koffie met suiker.":
+        native: "I drink coffee with sugar."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "koffie": "coffee"
+          "met": "with"
+          "suiker": "sugar"
+  "nl-2737":
+    native: "salt"
+    notes:
+      "n1": "Zout is salt, a het-word, het zout, with the plural zouten."
+    forms: { "pl": "plural" }
+    examples:
+      "Het zout is wit.":
+        native: "The salt is white."
+        bases:
+          "Het": "it"
+          "zout": "salt"
+          "is": "is"
+          "wit": "white"
+      "Het eten is lekker met zout.":
+        native: "The food is nice with salt."
+        bases:
+          "Het": "it"
+          "eten": "food"
+          "is": "is"
+          "lekker": "tasty"
+          "met": "with"
+          "zout": "salt"
+  "nl-2738":
+    native: "pepper"
+    notes:
+      "n1": "Peper is pepper, a de-word, de peper, with the plural pepers."
+    forms: { "pl": "plural" }
+    examples:
+      "De peper is zwart.":
+        native: "The pepper is black."
+        bases:
+          "De": "the"
+          "peper": "pepper"
+          "is": "is"
+          "zwart": "black"
+      "Ik doe peper op de soep.":
+        native: "I put pepper on the soup."
+        bases:
+          "Ik": "I"
+          "doe": "put"
+          "peper": "pepper"
+          "op": "on"
+          "de": "the"
+          "soep": "soup"
+  "nl-2739":
+    native: "breakfast"
+    notes:
+      "n1": "Ontbijt is breakfast, a het-word, het ontbijt, with the plural ontbijten. Ik ontbijt means I have breakfast."
+    forms: { "pl": "plural" }
+    examples:
+      "Het ontbijt is lekker.":
+        native: "Breakfast is nice."
+        bases:
+          "Het": "it"
+          "ontbijt": "breakfast"
+          "is": "is"
+          "lekker": "nice"
+      "Het ontbijt is om zeven uur.":
+        native: "Breakfast is at seven o'clock."
+        bases:
+          "Het": "it"
+          "ontbijt": "breakfast"
+          "is": "is"
+          "om": "around"
+          "zeven": "seven"
+          "uur": "o'clock"
+  "nl-2740":
+    native: "lunch"
+    notes:
+      "n1": "Lunch is lunch, a de-word, de lunch, with the plural lunchen."
+    forms: { "pl": "plural" }
+    examples:
+      "De lunch is kort.":
+        native: "The lunch is short."
+        bases:
+          "De": "the"
+          "lunch": "lunch"
+          "is": "is"
+          "kort": "short"
+      "De lunch is om twaalf uur.":
+        native: "Lunch is at twelve o'clock."
+        bases:
+          "De": "the"
+          "lunch": "lunch"
+          "is": "is"
+          "om": "around"
+          "twaalf": "twelve"
+          "uur": "o'clock"
+  "nl-2741":
+    native: "dinner"
+    notes:
+      "n1": "Diner is dinner or the main evening meal, a het-word, het diner, with the plural diners."
+    forms: { "pl": "plural" }
+    examples:
+      "Het diner is lekker.":
+        native: "Dinner is nice."
+        bases:
+          "Het": "it"
+          "diner": "dinner"
+          "is": "is"
+          "lekker": "nice"
+      "Het diner is om zes uur.":
+        native: "Dinner is at six o'clock."
+        bases:
+          "Het": "it"
+          "diner": "dinner"
+          "is": "is"
+          "om": "around"
+          "zes": "six"
+          "uur": "o'clock"
+  "nl-2742":
+    native: "meal"
+    notes:
+      "n1": "Maaltijd is meal, a de-word, de maaltijd, with the plural maaltijden."
+    forms: { "pl": "plural" }
+    examples:
+      "De maaltijd is warm.":
+        native: "The meal is hot."
+        bases:
+          "De": "the"
+          "maaltijd": "meal"
+          "is": "is"
+          "warm": "hot"
+      "De maaltijd is lekker.":
+        native: "The meal is nice."
+        bases:
+          "De": "the"
+          "maaltijd": "meal"
+          "is": "is"
+          "lekker": "tasty"
+  "nl-2743":
+    native: "cake, pie"
+    notes:
+      "n1": "Taart is pie or cake, a de-word, de taart, with the plural taarten."
+    forms: { "pl": "plural" }
+    examples:
+      "De taart is lekker.":
+        native: "The cake is nice."
+        bases:
+          "De": "the"
+          "taart": "pie"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet taart.":
+        native: "I eat cake."
+        bases:
+          "Ik": "I"
+          "eet": "eats"
+          "taart": "pie"
+  "nl-2744":
+    native: "cookie"
+    notes:
+      "n1": "Koek is cookie, biscuit or cake, a de-word, de koek, with the plural koeken."
+    forms: { "pl": "plural" }
+    examples:
+      "De koek is klein.":
+        native: "The cookie is small."
+        bases:
+          "De": "the"
+          "koek": "cookie"
+          "is": "is"
+          "klein": "small"
+      "Ik eet een koek met thee.":
+        native: "I eat a cookie with tea."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "koek": "cookie"
+          "met": "with"
+          "thee": "tea"
+  "nl-2745":
+    native: "sweets"
+    notes:
+      "n1": "Snoep is sweets or candy, a het-word, het snoep. It names a substance, so it is normally used without a plural."
+    examples:
+      "Het snoep is lekker.":
+        native: "The sweets are nice."
+        bases:
+          "Het": "it"
+          "snoep": "sweets"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet snoep.":
+        native: "I eat sweets."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "snoep": "sweets"
+  "nl-2746":
+    native: "chocolate"
+    notes:
+      "n1": "Chocolade is chocolate, a de-word, de chocolade. It names a substance, so it is normally used without a plural."
+    examples:
+      "De chocolade is lekker.":
+        native: "The chocolate is nice."
+        bases:
+          "De": "the"
+          "chocolade": "chocolate"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet chocolade.":
+        native: "I eat chocolate."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "chocolade": "chocolate"
+  "nl-2747":
+    native: "ice cream"
+    notes:
+      "n1": "IJs is ice, and in everyday speech also ice cream. It is a het-word, het ijs, and the ij is capitalised as one letter: IJs. It is a substance, so it has no plural here."
+    examples:
+      "Het ijs is koud.":
+        native: "The ice cream is cold."
+        bases:
+          "Het": "it"
+          "ijs": "ice cream"
+          "is": "is"
+          "koud": "cold"
+      "Ik eet ijs.":
+        native: "I eat ice cream."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "ijs": "ice cream"
+  "nl-2748":
+    native: "fries"
+    notes:
+      "n1": "Patat is fries, the Dutch word for chips or french fries. It is a de-word, de patat; a portion is een patatje."
+    forms: { "pl": "plural" }
+    examples:
+      "De patat is warm.":
+        native: "The chips are hot."
+        bases:
+          "De": "the"
+          "patat": "chips"
+          "is": "is"
+          "warm": "hot"
+      "Ik eet patat.":
+        native: "I eat chips."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "patat": "chips"
+  "nl-2749":
+    native: "pizza"
+    notes:
+      "n1": "Pizza is pizza, a de-word, de pizza, with the plural pizza's."
+    forms: { "pl": "plural" }
+    examples:
+      "De pizza is warm.":
+        native: "The pizza is hot."
+        bases:
+          "De": "the"
+          "pizza": "pizza"
+          "is": "is"
+          "warm": "hot"
+      "Ik eet een pizza.":
+        native: "I eat a pizza."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "pizza": "pizza"
+  "nl-2750":
+    native: "sandwich"
+    notes:
+      "n1": "Broodje is sandwich or bread roll, a het-word, het broodje, with the plural broodjes. It is the small form of brood."
+    forms: { "pl": "plural" }
+    examples:
+      "Het broodje is lekker.":
+        native: "The sandwich is nice."
+        bases:
+          "Het": "it"
+          "broodje": "sandwich"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet een broodje.":
+        native: "I eat a sandwich."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "broodje": "sandwich"
+  "nl-2751":
+    native: "slice of bread"
+    notes:
+      "n1": "Boterham is slice of bread with butter or a topping, a de-word, de boterham, with the plural boterhammen."
+    forms: { "pl": "plural" }
+    examples:
+      "De boterham is lekker.":
+        native: "The sandwich is nice."
+        bases:
+          "De": "the"
+          "boterham": "slice of bread"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet een boterham met kaas.":
+        native: "I eat a sandwich with cheese."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "boterham": "slice of bread"
+          "met": "with"
+          "kaas": "cheese"
+  "nl-2752":
+    native: "minced meat"
+    notes:
+      "n1": "Gehakt is minced meat, a het-word, het gehakt. It names a substance, so it is normally used without a plural."
+    examples:
+      "Het gehakt is warm.":
+        native: "The mince is hot."
+        bases:
+          "Het": "it"
+          "gehakt": "mince"
+          "is": "is"
+          "warm": "hot"
+      "Ik eet het gehakt.":
+        native: "I eat the mince."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "het": "it"
+          "gehakt": "mince"
+  "nl-2753":
+    native: "nut"
+    notes:
+      "n1": "Noot is nut, a de-word, de noot, with the plural noten."
+    forms: { "pl": "plural" }
+    examples:
+      "De noot is klein.":
+        native: "The nut is small."
+        bases:
+          "De": "the"
+          "noot": "nut"
+          "is": "is"
+          "klein": "small"
+      "Ik eet een noot.":
+        native: "I eat a nut."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "noot": "nut"
+  "nl-2754":
+    native: "lemon"
+    notes:
+      "n1": "Citroen is lemon, a de-word, de citroen, with the plural citroenen."
+    forms: { "pl": "plural" }
+    examples:
+      "De citroen is geel.":
+        native: "The lemon is yellow."
+        bases:
+          "De": "the"
+          "citroen": "lemon"
+          "is": "is"
+          "geel": "yellow"
+      "Ik drink water met citroen.":
+        native: "I drink water with lemon."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "water": "water"
+          "met": "with"
+          "citroen": "lemon"
+  "nl-2755":
+    native: "cherry"
+    notes:
+      "n1": "Kers is cherry, the fruit. It is a de-word, de kers, with the plural kersen."
+    forms: { "pl": "plural" }
+    examples:
+      "De kers is rood.":
+        native: "The cherry is red."
+        bases:
+          "De": "the"
+          "kers": "cherry"
+          "is": "is"
+          "rood": "red"
+      "Ik eet kersen.":
+        native: "I eat cherries."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "kersen": "cherries"
+  "nl-2756":
+    native: "spinach"
+    notes:
+      "n1": "Spinazie is spinach, a de-word, de spinazie, with the plural spinazies."
+    forms: { "pl": "plural" }
+    examples:
+      "De spinazie is groen.":
+        native: "The spinach is green."
+        bases:
+          "De": "the"
+          "spinazie": "spinach"
+          "is": "is"
+          "groen": "green"
+      "Ik eet spinazie.":
+        native: "I eat spinach."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "spinazie": "spinach"
+  "nl-2757":
+    native: "button mushroom"
+    notes:
+      "n1": "Champignon is button mushroom, a de-word, de champignon, with the plural champignons."
+    forms: { "pl": "plural" }
+    examples:
+      "De champignon is wit.":
+        native: "The mushroom is white."
+        bases:
+          "De": "the"
+          "champignon": "button mushroom"
+          "is": "is"
+          "wit": "white"
+      "Ik eet een champignon.":
+        native: "I eat a mushroom."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "champignon": "button mushroom"
+  "nl-2758":
+    native: "cream"
+    notes:
+      "n1": "Room is cream, the dairy cream, a de-word, de room. It names a substance, so it is normally used without a plural."
+    examples:
+      "De room is koud.":
+        native: "The cream is cold."
+        bases:
+          "De": "the"
+          "room": "cream"
+          "is": "is"
+          "koud": "cold"
+      "Ik doe room op de taart.":
+        native: "I put cream on the cake."
+        bases:
+          "Ik": "I"
+          "doe": "put"
+          "room": "cream"
+          "op": "on"
+          "de": "the"
+          "taart": "pie"
+  "nl-2759":
+    native: "yogurt"
+    notes:
+      "n1": "Yoghurt is yogurt, a de-word, de yoghurt, with the plural yoghurts."
+    forms: { "pl": "plural" }
+    examples:
+      "De yoghurt is koud.":
+        native: "The yogurt is cold."
+        bases:
+          "De": "the"
+          "yoghurt": "yogurt"
+          "is": "is"
+          "koud": "cold"
+      "Ik eet yoghurt.":
+        native: "I eat yogurt."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "yoghurt": "yogurt"
+  "nl-2760":
+    native: "honey"
+    notes:
+      "n1": "Honing is honey, a de-word, de honing. It names a substance, so it is normally used without a plural."
+    examples:
+      "De honing is lekker.":
+        native: "The honey is nice."
+        bases:
+          "De": "the"
+          "honing": "honey"
+          "is": "is"
+          "lekker": "nice"
+      "Ik eet brood met honing.":
+        native: "I eat bread with honey."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "brood": "bread"
+          "met": "with"
+          "honing": "honey"
+  "nl-2761":
+    native: "mustard"
+    notes:
+      "n1": "Mosterd is mustard, a de-word, de mosterd, with the plural mosterds."
+    forms: { "pl": "plural" }
+    examples:
+      "De mosterd is geel.":
+        native: "The mustard is yellow."
+        bases:
+          "De": "the"
+          "mosterd": "mustard"
+          "is": "is"
+          "geel": "yellow"
+      "Ik doe mosterd op de worst.":
+        native: "I put mustard on the sausage."
+        bases:
+          "Ik": "I"
+          "doe": "put"
+          "mosterd": "mustard"
+          "op": "on"
+          "de": "the"
+          "worst": "sausage"
+  "nl-2762":
+    native: "ketchup"
+    notes:
+      "n1": "Ketchup is ketchup, a de-word, de ketchup, with the plural ketchups."
+    forms: { "pl": "plural" }
+    examples:
+      "De ketchup is rood.":
+        native: "The ketchup is red."
+        bases:
+          "De": "the"
+          "ketchup": "ketchup"
+          "is": "is"
+          "rood": "red"
+      "Ik doe ketchup op de patat.":
+        native: "I put ketchup on the fries."
+        bases:
+          "Ik": "I"
+          "doe": "put"
+          "ketchup": "ketchup"
+          "op": "on"
+          "de": "the"
+          "patat": "chips"
+  "nl-2763":
+    native: "mayonnaise"
+    notes:
+      "n1": "Mayonaise is mayonnaise, a de-word, de mayonaise, with the plural mayonaises."
+    forms: { "pl": "plural" }
+    examples:
+      "De mayonaise is wit.":
+        native: "The mayonnaise is white."
+        bases:
+          "De": "the"
+          "mayonaise": "mayonnaise"
+          "is": "is"
+          "wit": "white"
+      "Ik doe mayonaise op de patat.":
+        native: "I put mayonnaise on the fries."
+        bases:
+          "Ik": "I"
+          "doe": "put"
+          "mayonaise": "mayonnaise"
+          "op": "on"
+          "de": "the"
+          "patat": "chips"
+  "nl-2764":
+    native: "plate"
+    notes:
+      "n1": "Bord is plate, a het-word, het bord, with the plural borden."
+    forms: { "pl": "plural" }
+    examples:
+      "Het bord is groot.":
+        native: "The plate is big."
+        bases:
+          "Het": "it"
+          "bord": "plate"
+          "is": "is"
+          "groot": "big"
+      "Het eten staat op het bord.":
+        native: "The food is on the plate."
+        bases:
+          "Het": "it"
+          "eten": "food"
+          "staat": "is"
+          "op": "on"
+          "bord": "plate"
+  "nl-2765":
+    native: "knife"
+    notes:
+      "n1": "Mes is knife, a het-word, het mes, with the plural messen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het mes is groot.":
+        native: "The knife is big."
+        bases:
+          "Het": "it"
+          "mes": "knife"
+          "is": "is"
+          "groot": "big"
+      "Ik eet niet met het mes.":
+        native: "I do not eat with the knife."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "niet": "not"
+          "met": "with"
+          "het": "it"
+          "mes": "knife"
+  "nl-2766":
+    native: "spoon"
+    notes:
+      "n1": "Lepel is spoon, a de-word, de lepel, with the plural lepels."
+    forms: { "pl": "plural" }
+    examples:
+      "De lepel is klein.":
+        native: "The spoon is small."
+        bases:
+          "De": "the"
+          "lepel": "spoon"
+          "is": "is"
+          "klein": "small"
+      "Ik eet soep met een lepel.":
+        native: "I eat soup with a spoon."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "soep": "soup"
+          "met": "with"
+          "een": "one"
+          "lepel": "spoon"
+  "nl-2767":
+    native: "bottle"
+    notes:
+      "n1": "Fles is bottle, a de-word, de fles, with the plural flessen."
+    forms: { "pl": "plural" }
+    examples:
+      "De fles is leeg.":
+        native: "The bottle is empty."
+        bases:
+          "De": "the"
+          "fles": "bottle"
+          "is": "is"
+          "leeg": "empty"
+      "Ik drink water uit de fles.":
+        native: "I drink water from the bottle."
+        bases:
+          "Ik": "I"
+          "drink": "drink"
+          "water": "water"
+          "uit": "from"
+          "de": "the"
+          "fles": "bottle"
+  "nl-2768":
+    native: "pancake"
+    notes:
+      "n1": "Pannenkoek is pancake, a de-word, de pannenkoek, with the plural pannenkoeken."
+    forms: { "pl": "plural" }
+    examples:
+      "De pannenkoek is warm.":
+        native: "The pancake is warm."
+        bases:
+          "De": "the"
+          "pannenkoek": "pancake"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet een pannenkoek.":
+        native: "I eat a pancake."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "een": "one"
+          "pannenkoek": "pancake"
+  "nl-2769":
+    native: "flour"
+    notes:
+      "n1": "Meel is flour, a het-word, het meel. It names a substance, so it is normally used without a plural."
+    examples:
+      "Het meel is wit.":
+        native: "The flour is white."
+        bases:
+          "Het": "it"
+          "meel": "flour"
+          "is": "is"
+          "wit": "white"
+      "Het brood is van meel.":
+        native: "The bread is made of flour."
+        bases:
+          "Het": "it"
+          "brood": "bread"
+          "is": "is"
+          "van": "from"
+          "meel": "flour"
+  "nl-2770":
+    native: "oatmeal"
+    notes:
+      "n1": "Havermout is oatmeal, a de-word, de havermout. It names a substance, so it is normally used without a plural."
+    examples:
+      "De havermout is warm.":
+        native: "The oatmeal is warm."
+        bases:
+          "De": "the"
+          "havermout": "oatmeal"
+          "is": "is"
+          "warm": "warm"
+      "Ik eet havermout.":
+        native: "I eat oatmeal."
+        bases:
+          "Ik": "I"
+          "eet": "eat"
+          "havermout": "oatmeal"
