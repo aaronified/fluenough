@@ -98,3 +98,7 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1953 | time | meaning | доба: the dump gives 'day, nychthemeron, day and night' first and 'time' and 'epoch' after; the card uses the 24-hour sense only, check it reads right for learners | UK-4 | 2026-12-03 |
 | uk-2015 | location | pos | навпроти: the dump has an adverb and a preposition with the same sense; only the adverb is carded, the preposition use is in the note | UK-4 | 2026-12-03 |
 | uk-2024 | location | meaning | коло: the preposition and the noun share the spelling and stress; the card is the preposition ('around, near'); check that a learner can tell them apart | UK-4 | 2026-12-03 |
+| uk-1688 | everyday-verbs | ipa | миєш: the stress on миє́ш was written by the builder from the infinitive pattern, not read from a source | UK-4 | 2026-12-03 |
+| uk-1692 | everyday-verbs | ipa | знахо́джу: stress written by the builder from the infinitive pattern, not read from a source | UK-4 | 2026-12-03 |
+| uk-1693 | everyday-verbs | ipa | повертаюся: stress written by the builder from the infinitive pattern, not read from a source | UK-4 | 2026-12-03 |
+| unit-level | everyday-verbs | word | вчити left out: the dump gives both 'to teach' and 'to learn' as first senses, so the single gloss would mislead | UK-4 | 2026-12-03 |
