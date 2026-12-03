@@ -1,0 +1,213 @@
+schema: 1
+id: "uk-en-time"
+kind: "layer"
+core: "uk-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time and days"
+license: "CC-BY-SA-4.0"
+description: "Time words: the hour, the minute, the second, day, night, morning, evening, week, month and year; today, yesterday and tomorrow; early and late; the weekdays Monday and Sunday; and a day off. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-1930":
+    native: "time"
+    notes:
+      "n1": "час is 'time' as a period or a moment (masculine). Який зараз час? asks 'what time is it now?'."
+    examples:
+      "Який зараз час?":
+        native: "What time is it now?"
+        bases:
+          "Який": "which, what"
+          "зараз": "now"
+          "час": "time"
+  "uk-1931":
+    native: "hour"
+    notes:
+      "n1": "година is 'hour' (feminine), and also 'the time on the clock': Яка година? (what time is it?)."
+    examples:
+      "Це година.":
+        native: "This is an hour."
+        bases:
+          "Це": "this"
+          "година": "hour"
+      "Яка година?":
+        native: "What time is it?"
+        bases:
+          "Яка": "which, what"
+          "година": "hour"
+  "uk-1932":
+    native: "minute"
+    notes:
+      "n1": "хвилина is 'minute' (feminine)."
+    examples:
+      "Це хвилина.":
+        native: "This is a minute."
+        bases:
+          "Це": "this"
+          "хвилина": "minute"
+  "uk-1933":
+    native: "second"
+    notes:
+      "n1": "секунда is 'second' (feminine), a unit of time."
+    examples:
+      "Це секунда.":
+        native: "This is a second."
+        bases:
+          "Це": "this"
+          "секунда": "second"
+  "uk-1934":
+    native: "day"
+    notes:
+      "n1": "день is 'day' (masculine). Добрий день is also the greeting 'good day'."
+    examples:
+      "Це добрий день.":
+        native: "This is a good day."
+        bases:
+          "Це": "this"
+          "добрий": "good"
+          "день": "day"
+  "uk-1935":
+    native: "night"
+    notes:
+      "n1": "ніч is 'night' (feminine). Добраніч (good night) is in the phrasebook."
+    examples:
+      "Добра ніч.":
+        native: "Good night."
+        bases:
+          "Добра": "good"
+          "ніч": "night"
+  "uk-1936":
+    native: "morning"
+    notes:
+      "n1": "ранок is 'morning' (masculine). Добрий ранок is 'good morning'."
+    examples:
+      "Це ранок.":
+        native: "This is the morning."
+        bases:
+          "Це": "this"
+          "ранок": "morning"
+  "uk-1937":
+    native: "evening"
+    notes:
+      "n1": "вечір is 'evening' (masculine). Добрий вечір is 'good evening'."
+    examples:
+      "Добрий вечір.":
+        native: "Good evening."
+        bases:
+          "Добрий": "good"
+          "вечір": "evening"
+  "uk-1938":
+    native: "week"
+    notes:
+      "n1": "тиждень is 'week' (masculine)."
+    examples:
+      "Це тиждень.":
+        native: "This is a week."
+        bases:
+          "Це": "this"
+          "тиждень": "week"
+  "uk-1939":
+    native: "month"
+    notes:
+      "n1": "місяць is 'month' (masculine). The same word also means 'moon'."
+    examples:
+      "Це місяць.":
+        native: "This is a month."
+        bases:
+          "Це": "this"
+          "місяць": "month"
+  "uk-1940":
+    native: "year"
+    notes:
+      "n1": "рік is 'year' (masculine)."
+    examples:
+      "Це рік.":
+        native: "This is a year."
+        bases:
+          "Це": "this"
+          "рік": "year"
+  "uk-1941":
+    native: "today"
+    notes:
+      "n1": "сьогодні is 'today'."
+    examples:
+      "Я тут сьогодні.":
+        native: "I am here today."
+        bases:
+          "Я": "I"
+          "тут": "here"
+          "сьогодні": "today"
+  "uk-1942":
+    native: "yesterday"
+    notes:
+      "n1": "вчора is 'yesterday'. The three day words are often said together: Сьогодні, вчора, завтра."
+    examples:
+      "Сьогодні, вчора, завтра.":
+        native: "Today, yesterday, tomorrow."
+        bases:
+          "Сьогодні": "today"
+          "вчора": "yesterday"
+          "завтра": "tomorrow"
+  "uk-1943":
+    native: "tomorrow"
+    notes:
+      "n1": "завтра is 'tomorrow'. Ukrainians often use the present tense with it: Завтра я тут (I'll be here tomorrow)."
+    examples:
+      "Завтра я тут.":
+        native: "I'll be here tomorrow."
+        bases:
+          "Завтра": "tomorrow"
+          "я": "I"
+          "тут": "here"
+  "uk-1944":
+    native: "late"
+    notes:
+      "n1": "пізно is 'late'. Its opposite is рано (early)."
+    examples:
+      "Я сплю пізно.":
+        native: "I sleep late."
+        bases:
+          "Я": "I"
+          "сплю": "sleep"
+          "пізно": "late"
+  "uk-1945":
+    native: "early"
+    notes:
+      "n1": "рано is 'early'. Its opposite is пізно (late)."
+    examples:
+      "Я іду рано.":
+        native: "I am going early."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "рано": "early"
+  "uk-1946":
+    native: "Monday"
+    notes:
+      "n1": "понеділок is 'Monday' (masculine). Weekday names are not capitalised in Ukrainian."
+    examples:
+      "Це понеділок.":
+        native: "This is Monday."
+        bases:
+          "Це": "this"
+          "понеділок": "Monday"
+  "uk-1947":
+    native: "Sunday"
+    notes:
+      "n1": "неділя is 'Sunday' (feminine)."
+    examples:
+      "Це неділя.":
+        native: "This is Sunday."
+        bases:
+          "Це": "this"
+          "неділя": "Sunday"
+  "uk-1948":
+    native: "day off"
+    notes:
+      "n1": "вихідний is 'day off' (masculine), and also 'weekend' in some uses."
+    examples:
+      "Сьогодні вихідний.":
+        native: "Today is a day off."
+        bases:
+          "Сьогодні": "today"
+          "вихідний": "day off"

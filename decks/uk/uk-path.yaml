@@ -116,7 +116,8 @@ units:
       - { id: "grammar-gender-heard", text: { "en": "A short spoken passage in Ukrainian showing grammatical gender" } }
     reading_passages:
       - { id: "grammar-gender-text", text: { "en": "A short written text in Ukrainian showing grammatical gender" } }
-  - planned: { id: "uk-time", theme: "time", words: 19 }
+  - decks: ["uk-time", "*"]
+    words: 19
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Ukrainian on the theme time" } }
     reading_passages:
