@@ -94,7 +94,9 @@ class _Evaluator {
 
   void _countAnswers(List<ReviewEvent> answered) {
     for (final e in answered) {
-      if (e.isPlaced) continue;
+      // Placement credit, even credit merged from another phone's log after
+      // an answer, which then has a state before it (APP-CORE-010).
+      if (e.hasCreditShape) continue;
       _answerTimes.add(e.at);
       final day = _dayNumber(e.at);
       final first = _dayStart[day];
@@ -377,7 +379,7 @@ class _Evaluator {
       case AchievementOther.firstLesson:
         DateTime? first;
         for (final e in courseLog) {
-          if (e.isPlaced) continue;
+          if (e.hasCreditShape) continue;
           if (first == null || e.at.isBefore(first)) first = e.at;
         }
         return _result(def, first == null ? 0 : 1, 1, first);

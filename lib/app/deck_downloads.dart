@@ -1154,8 +1154,11 @@ class DeckDownloads extends ChangeNotifier {
     fonts.unload(script);
     if (paths.isEmpty) return;
     try {
-      await files.removeFonts(paths);
-      _fontsOnPhone = await files.fontManifest();
+      // Under the write lock, as every change to the phone's files is.
+      await _writing(() async {
+        await files.removeFonts(paths);
+        _fontsOnPhone = await files.fontManifest();
+      });
     } on Object catch (e) {
       _log?.warning('Deck downloads: could not remove fonts: $e');
     }
@@ -1508,7 +1511,15 @@ class DeckDownloads extends ChangeNotifier {
     );
     _notify();
     final batches = groups ? _batches(fetch) : <List<IndexFile>>[fetch];
-    var remove = changes.remove;
+    // A file replaced under another path goes with the write that brings
+    // the file of its role, and any left over with the last write
+    // (APP-LAYER-011): a download cut short never leaves a deck with
+    // neither its old file nor its new one.
+    final replaced = <String, List<String>>{};
+    for (final path in changes.remove) {
+      final role = _onPhone[path]?.role ?? 'file:$path';
+      (replaced[role] ??= <String>[]).add(path);
+    }
     final fetched = _fetched[language] = <String>{};
     void kept(IndexFont font) {
       done++;
@@ -1525,7 +1536,12 @@ class DeckDownloads extends ChangeNotifier {
     try {
       final fontFailure = await _downloadFonts(language, fonts, kept);
       if (fontFailure != null) return fontFailure;
-      for (final batch in batches) {
+      for (final (i, batch) in batches.indexed) {
+        final remove = <String>[
+          for (final file in batch) ...?replaced.remove(file.role),
+          if (i == batches.length - 1)
+            for (final rest in replaced.values) ...rest,
+        ];
         final result = await _fetchFiles(language, batch, (file) {
           fetched.add(file.path);
           done++;
@@ -1547,7 +1563,6 @@ class DeckDownloads extends ChangeNotifier {
         }
         final failure = await _keep(language, got, remove);
         if (failure != null) return _failed(language, failure);
-        remove = const <String>[];
       }
     } finally {
       _progress.remove(language);
@@ -2238,8 +2253,13 @@ class DeckDownloads extends ChangeNotifier {
   /// log, and comes back if it is downloaded again.
   Future<void> remove(String language) async {
     await _job(language, () async {
-      await files.removeLanguage(language);
-      _onPhone = await files.manifest();
+      // Under the write lock (APP-LAYER-006): a download of another
+      // language that read the file list before this removal saved it
+      // would write the removed files back into it.
+      await _writing(() async {
+        await files.removeLanguage(language);
+        _onPhone = await files.manifest();
+      });
       _complete.remove(language);
       _failures.remove(language);
       // Nothing of it is left to finish: no longer cancelled.
@@ -2275,8 +2295,10 @@ class DeckDownloads extends ChangeNotifier {
     ];
     if (unused.isEmpty) return;
     try {
-      await files.removeFonts(unused);
-      _fontsOnPhone = await files.fontManifest();
+      await _writing(() async {
+        await files.removeFonts(unused);
+        _fontsOnPhone = await files.fontManifest();
+      });
     } on Object catch (e) {
       _log?.warning('Deck downloads: could not remove fonts: $e');
     }
