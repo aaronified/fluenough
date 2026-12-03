@@ -122,7 +122,8 @@ units:
       - { id: "time-heard", text: { "en": "A short spoken passage in Ukrainian on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Ukrainian on the theme time" } }
-  - planned: { id: "uk-location", theme: "location", words: 15 }
+  - decks: ["uk-location", "*"]
+    words: 15
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Ukrainian on the theme location" } }
     reading_passages:
