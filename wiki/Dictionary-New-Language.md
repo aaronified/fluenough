@@ -81,3 +81,11 @@ Config only: everything in `bn.yaml`. Two tool defects were found, both language
 * `filters.form_strip` and `filters.forms_in_script` (optional, off by default, so Spanish is unchanged): Bengali's declension tables put notes and romanisations in about 10,000 forms rows.
 
 See also: [Plan-Dictionary](Plan-Dictionary) · [Dictionary-Pack-Format](Dictionary-Pack-Format).
+
+## Owner rule: script and language (2026-12-04)
+
+Owner, 2026-12-04, verbatim: "Stop deck work after the current ones complete. Instead do the dictionaries of all first list languages first. And remember, even when script is not learnt, the dictionary will be in the language's script only. All meanings in english. If a language has two scripts, the dictionary will be in the first script (like devnagari for Hindustani)."
+
+For a new language this means: `scripts` in the config is the first script of the language entry in `assets/languages.yaml` only (Hindustani `["DEVANAGARI"]`, Chinese Simplified Han only, Japanese kana and Han), `forms_in_script: true` so no romanised form is kept, and `engines.reading: false` unless the reading is in the language's own script (Japanese kana). The page of each language says which script was taken and why. Order and the rest: [Plan-Dictionary](Plan-Dictionary#owner-order-first-list-dictionaries-own-script-only-2026-12-04).
+
+Correction (2026-12-04, owner, relayed): "Dictionary entries will have all scripts, btw." The headword is in the first script; sourced spellings in the other scripts are kept as other forms (so `scripts` lists the first script for the headword, and the other-script forms are carried and searchable). See [Plan-Dictionary](Plan-Dictionary#owner-order-first-list-dictionaries-own-script-only-2026-12-04). Whether the pack format can carry them is checked first; if not, report it.
