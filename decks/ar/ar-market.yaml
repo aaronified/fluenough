@@ -20,7 +20,7 @@ cards:
     bases: "self"
     examples:
       - { target: "هذه سوق.", reading: "hādhihi sūq.", ipa: "haːðihi suːq", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "سوق", base: "سوق", reading: "sūq" }] }
-      - { target: "أين السوق؟", reading: "ayna as-sūq?", ipa: "ʔajna ʔassuːq", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "السوق", base: "سوق", reading: "sūq" }] }
+      - { target: "أين السوق؟", reading: "ayna as-sūq?", ipa: "ʔajna ʔassuːq", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السوق", base: "سوق", reading: "sūq" }] }
   - id: "ar-2601"
     target: "سعر"
     reading: "siʿr"
@@ -46,7 +46,7 @@ cards:
     bases: "self"
     examples:
       - { target: "عندي نقود.", reading: "ʿindī nuqūd.", ipa: "ʕindiː nuquːd", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "نقود", base: "نقود", reading: "nuqūd" }] }
-      - { target: "أين النقود؟", reading: "ayna an-nuqūd?", ipa: "ʔajna ʔannuquːd", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "النقود", base: "نقود", reading: "nuqūd" }] }
+      - { target: "أين النقود؟", reading: "ayna an-nuqūd?", ipa: "ʔajna ʔannuquːd", bases: [{ word: "أين", ref: "ar-1008" }, { word: "النقود", base: "نقود", reading: "nuqūd" }] }
   - id: "ar-2603"
     target: "زبون"
     reading: "zabūn"
@@ -59,7 +59,7 @@ cards:
     bases: "self"
     examples:
       - { target: "هذا زبون جيد.", reading: "hādhā zabūn jayyid.", ipa: "haːðaː zabuːn dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "زبون", base: "زبون", reading: "zabūn" }, { word: "جيد", ref: "ar-0008" }] }
-      - { target: "أين الزبون؟", reading: "ayna az-zabūn?", ipa: "ʔajna ʔazzabuːn", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الزبون", base: "زبون", reading: "zabūn" }] }
+      - { target: "أين الزبون؟", reading: "ayna az-zabūn?", ipa: "ʔajna ʔazzabuːn", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الزبون", base: "زبون", reading: "zabūn" }] }
   - id: "ar-2604"
     target: "تخفيض"
     reading: "takhfīḍ"
@@ -97,17 +97,17 @@ cards:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B3%D8%A7%D8%A8" }
     bases: "self"
     examples:
-      - { target: "الحساب, من فضلك.", reading: "al-ḥisāb, man faḍluka.", ipa: "ʔalħisaːb man fadˤluka", bases: [{ word: "الحساب", base: "حساب", reading: "ḥisāb" }, { word: "من", ref: "ar-1002" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
+      - { target: "الحساب, من فضلك.", reading: "al-ḥisāb, min faḍlika.", ipa: "ʔalħisaːb min fadˤlika", bases: [{ word: "الحساب", base: "حساب", reading: "ḥisāb" }, { word: "من", ref: "ar-2012" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
       - { target: "هذا الحساب كبير.", reading: "hādhā al-ḥisāb kabīr.", ipa: "haːðaː ʔalħisaːb kabiːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "الحساب", base: "حساب", reading: "ḥisāb" }, { word: "كبير", ref: "ar-1800" }] }
   - id: "ar-2607"
     target: "غالي"
-    reading: "ghālin"
-    ipa: "ɣaːlin"
+    reading: "ghālī"
+    ipa: "ɣaːliː"
     pos: "adj"
     tags: ["market"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%D9%84%D9%8A" }
     bases: "self"
     examples:
-      - { target: "هذه غرفة غالية.", reading: "hādhihi ghurfa ghāliya.", ipa: "haːðihi ɣurfa ɣaːlija", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "غالية", base: "غالي", reading: "ghālin" }] }
-      - { target: "هذا كتاب غالي.", reading: "hādhā kitāb ghālin.", ipa: "haːðaː kitaːb ɣaːlin", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "غالي", base: "غالي", reading: "ghālin" }] }
+      - { target: "هذه غرفة غالية.", reading: "hādhihi ghurfa ghāliya.", ipa: "haːðihi ɣurfa ɣaːlija", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "غالية", base: "غالي", reading: "ghālī" }] }
+      - { target: "هذا كتاب غالي.", reading: "hādhā kitāb ghālī.", ipa: "haːðaː kitaːb ɣaːliː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "غالي", base: "غالي", reading: "ghālī" }] }

@@ -104,3 +104,39 @@ cards:
     examples:
       - { target: "أي قلم؟", reading: "ayy qalam?", ipa: "ʔajj qalam", bases: [{ word: "أي", base: "أي", reading: "ayy" }, { word: "قلم", ref: "ar-0420" }] }
       - { target: "أي ولد؟", reading: "ayy walad?", ipa: "ʔajj walad", bases: [{ word: "أي", base: "أي", reading: "ayy" }, { word: "ولد", ref: "ar-0440" }] }
+  - id: "ar-1008"
+    target: "أين"
+    reading: "ayna"
+    ipa: "ʔajna"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أين الكتاب؟", reading: "ayna al-kitāb?", ipa: "ʔajna ʔalkitaːb", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "أين أنت؟", reading: "ayna anta?", ipa: "ʔajna ʔanta", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "أنت", ref: "ar-0004" }] }
+  - id: "ar-1009"
+    target: "بكم"
+    reading: "bi-kam"
+    ipa: "bikam"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%83%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "بكم هذا؟", reading: "bi-kam hādhā?", ipa: "bikam haːðaː", bases: [{ word: "بكم", base: "بكم", reading: "bi-kam" }, { word: "هذا", base: "هذا", reading: "hādhā" }] }
+      - { target: "بكم القلم؟", reading: "bi-kam al-qalam?", ipa: "bikam ʔalqalam", bases: [{ word: "بكم", base: "بكم", reading: "bi-kam" }, { word: "القلم", base: "قلم", reading: "qalam" }] }
+  - id: "ar-1010"
+    target: "لمن"
+    reading: "li-man"
+    ipa: "liman"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%85%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "لمن هذا الكتاب؟", reading: "li-man hādhā al-kitāb?", ipa: "liman haːðaː ʔalkitaːb", bases: [{ word: "لمن", base: "لمن", reading: "li-man" }, { word: "هذا", base: "هذا", reading: "hādhā" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "لمن القلم؟", reading: "li-man al-qalam?", ipa: "liman ʔalqalam", bases: [{ word: "لمن", base: "لمن", reading: "li-man" }, { word: "القلم", base: "قلم", reading: "qalam" }] }

@@ -42,7 +42,7 @@ cards:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AB%D9%8A%D8%B1%D8%A7%D9%8B" }
     bases: "self"
     examples:
-      - { target: "أنا أحب القهوة كثيراً.", reading: "anā aḥabba al-qahwa kathīran.", ipa: "ʔanaː ʔaħabba ʔalqahwa kaθiːran", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", ref: "ar-1520" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "كثيراً", base: "كثيراً", reading: "kathīran" }] }
+      - { target: "أنا أحب القهوة كثيراً.", reading: "anā uḥibb al-qahwa kathīran.", ipa: "ʔanaː ʔuħibb ʔalqahwa kaθiːran", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "كثيراً", base: "كثيراً", reading: "kathīran" }] }
       - { target: "هو يأكل كثيراً.", reading: "huwa yaʾkul kathīran.", ipa: "huwa jaʔkul kaθiːran", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يأكل", base: "أكل", reading: "akala" }, { word: "كثيراً", base: "كثيراً", reading: "kathīran" }] }
   - id: "ar-1603"
     target: "دائماً"
@@ -150,8 +150,8 @@ cards:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%85%D8%B3" }
     bases: "self"
     examples:
-      - { target: "أنا أمس هنا.", reading: "anā ams hunā.", ipa: "ʔanaː ʔams hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أمس", base: "أمس", reading: "ams" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
-      - { target: "هو وصل أمس.", reading: "huwa waṣala ams.", ipa: "huwa wasˤala ʔams", bases: [{ word: "هو", ref: "ar-1100" }, { word: "وصل", ref: "ar-1528" }, { word: "أمس", base: "أمس", reading: "ams" }] }
+      - { target: "هل وصل أمس؟", reading: "hal waṣala ams?", ipa: "hal wasˤala ʔams", bases: [{ word: "هل", ref: "ar-0437" }, { word: "وصل", ref: "ar-1528" }, { word: "أمس", base: "أمس", reading: "ams" }] }
+      - { target: "هل جاء أمس؟", reading: "hal jāʾa ams?", ipa: "hal dʒaːʔa ʔams", bases: [{ word: "هل", ref: "ar-0437" }, { word: "جاء", ref: "ar-1505" }, { word: "أمس", base: "أمس", reading: "ams" }] }
   - id: "ar-1612"
     target: "قريباً"
     reading: "qarīban"
@@ -331,7 +331,7 @@ cards:
     bases: "self"
     examples:
       - { target: "هل هو هنا حقاً؟", reading: "hal huwa hunā ḥaqqan?", ipa: "hal huwa hunaː ħaqqan", bases: [{ word: "هل", ref: "ar-0437" }, { word: "هو", ref: "ar-1100" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "حقاً", base: "حقاً", reading: "ḥaqqan" }] }
-      - { target: "أنا أحب القهوة حقاً.", reading: "anā aḥabba al-qahwa ḥaqqan.", ipa: "ʔanaː ʔaħabba ʔalqahwa ħaqqan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", ref: "ar-1520" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "حقاً", base: "حقاً", reading: "ḥaqqan" }] }
+      - { target: "أنا أحب القهوة حقاً.", reading: "anā uḥibb al-qahwa ḥaqqan.", ipa: "ʔanaː ʔuħibb ʔalqahwa ħaqqan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "حقاً", base: "حقاً", reading: "ḥaqqan" }] }
   - id: "ar-1627"
     target: "أولاً"
     reading: "awwalan"

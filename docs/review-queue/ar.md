@@ -61,6 +61,8 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | unit-level | ar-home | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | unit-level | ar-clothes | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | unit-level | ar-animals | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| ar-1009 | ar-questions | reading | بكم (bi-kam) and لمن (li-man) are written as one word; the readings join the prefix with a hyphen; check | AR-200 | 2026-12-04 |
+| ar-1131 | ar-pronouns | note | Relative pronouns (alladhī, allatī) and the dual pronouns are new here; the note on agreement is simplified; check | AR-200 | 2026-12-04 |
 | ar-1606 | ar-adverbs | meaning | غالباً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1613 | ar-adverbs | meaning | لاحقاً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1615 | ar-adverbs | meaning | متأخراً is glossed late; the dictionary's first senses are: accusative singular of مُتَأَخِّر (mutaʔaḵḵir); check the gloss | AR-200 | 2026-12-04 |
@@ -74,6 +76,7 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | ar-2404 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2405 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2411 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2413 | ar-food | reading | خضار reading khuḍār is the builder's (the dictionary entry found was a greengrocer); it is a collective, plural خضروات; check | AR-200 | 2026-12-04 |
 | ar-2415 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2416 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2417 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
@@ -90,6 +93,7 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | ar-2430 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2431 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2433 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2437 | ar-food | meaning | لبن is glossed laban (milk or soured milk); in Egypt and the Levant it is also yogurt; check the gloss | AR-200 | 2026-12-04 |
 | ar-3109 | ar-things | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
 | ar-3132 | ar-things | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
 | ar-3314 | ar-clothes | meaning | ملابس is the plural of a word for garment; the grammatical gender m is a choice; check | AR-200 | 2026-12-04 |

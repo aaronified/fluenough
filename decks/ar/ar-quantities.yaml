@@ -67,7 +67,7 @@ cards:
     bases: "self"
     examples:
       - { target: "أريد أكثر.", reading: "urīd akthar.", ipa: "ʔuriːd ʔakθar", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "أكثر", base: "أكثر", reading: "akthar" }] }
-      - { target: "أنا أحب القهوة أكثر.", reading: "anā aḥabba al-qahwa akthar.", ipa: "ʔanaː ʔaħabba ʔalqahwa ʔakθar", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", ref: "ar-1520" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "أكثر", base: "أكثر", reading: "akthar" }] }
+      - { target: "أنا أحب القهوة أكثر.", reading: "anā uḥibb al-qahwa akthar.", ipa: "ʔanaː ʔuħibb ʔalqahwa ʔakθar", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "أكثر", base: "أكثر", reading: "akthar" }] }
   - id: "ar-1705"
     target: "أقل"
     reading: "aqall"
@@ -249,16 +249,16 @@ cards:
       - { target: "الكوب فارغ.", reading: "al-kūb fārigh.", ipa: "ʔalkuːb faːriɣ", bases: [{ word: "الكوب", base: "كوب", reading: "kūb" }, { word: "فارغ", base: "فارغ", reading: "fārigh" }] }
   - id: "ar-1719"
     target: "كاف"
-    reading: "kāfin"
-    ipa: "kaːfin"
+    reading: "kāf"
+    ipa: "kaːf"
     pos: "adj"
     tags: ["quantities"]
     notes:
       - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A7%D9%81" }
     bases: "self"
     examples:
-      - { target: "هذا كاف.", reading: "hādhā kāfin.", ipa: "haːðaː kaːfin", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كاف", base: "كاف", reading: "kāfin" }] }
-      - { target: "الماء كاف.", reading: "al-māʾ kāfin.", ipa: "ʔalmaːʔ kaːfin", bases: [{ word: "الماء", base: "ماء", reading: "māʾ" }, { word: "كاف", base: "كاف", reading: "kāfin" }] }
+      - { target: "هذا كاف.", reading: "hādhā kāf.", ipa: "haːðaː kaːf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كاف", base: "كاف", reading: "kāf" }] }
+      - { target: "الماء كاف.", reading: "al-māʾ kāf.", ipa: "ʔalmaːʔ kaːf", bases: [{ word: "الماء", base: "ماء", reading: "māʾ" }, { word: "كاف", base: "كاف", reading: "kāf" }] }
   - id: "ar-1720"
     target: "عدد"
     reading: "ʿadad"
@@ -271,7 +271,7 @@ cards:
     bases: "self"
     examples:
       - { target: "ما هذا العدد؟", reading: "mā hādhā al-ʿadad?", ipa: "maː haːðaː ʔalʕadad", bases: [{ word: "ما", ref: "ar-1000" }, { word: "هذا", ref: "ar-1107" }, { word: "العدد", base: "عدد", reading: "ʿadad" }] }
-      - { target: "أين العدد؟", reading: "ayna al-ʿadad?", ipa: "ʔajna ʔalʕadad", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "العدد", base: "عدد", reading: "ʿadad" }] }
+      - { target: "أين العدد؟", reading: "ayna al-ʿadad?", ipa: "ʔajna ʔalʕadad", bases: [{ word: "أين", ref: "ar-1008" }, { word: "العدد", base: "عدد", reading: "ʿadad" }] }
   - id: "ar-1721"
     target: "مجموعة"
     reading: "majmūʿa"
@@ -284,7 +284,7 @@ cards:
     bases: "self"
     examples:
       - { target: "هذه مجموعة جيدة.", reading: "hādhihi majmūʿa jayyida.", ipa: "haːðihi madʒmuːʕa dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مجموعة", base: "مجموعة", reading: "majmūʿa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
-      - { target: "أين المجموعة؟", reading: "ayna al-majmūʿa?", ipa: "ʔajna ʔalmadʒmuːʕa", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المجموعة", base: "مجموعة", reading: "majmūʿa" }] }
+      - { target: "أين المجموعة؟", reading: "ayna al-majmūʿa?", ipa: "ʔajna ʔalmadʒmuːʕa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "المجموعة", base: "مجموعة", reading: "majmūʿa" }] }
   - id: "ar-1722"
     target: "شيء"
     reading: "shayʾ"
