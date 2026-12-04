@@ -13,21 +13,21 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | Step | Wall time | Peak memory |
 |---|---|---|
 | fetch (streams the dump) | 15.8 s | 80.7 MB |
-| convert | 5.8 s | 320.7 MB |
-| link examples | 4.1 s | 314.6 MB |
-| normalise | 2.9 s | 313.4 MB |
-| validate entries | 0.7 s | 20.6 MB |
-| build | 6.4 s | 322.8 MB |
+| convert | 6.0 s | 320.7 MB |
+| link examples | 4.4 s | 314.7 MB |
+| normalise | 2.9 s | 313.6 MB |
+| validate entries | 0.7 s | 20.7 MB |
+| build | 7.3 s | 322.5 MB |
 
 ## Counts
 
-* Entries: 9720; forms rows: 276443; search keys: 259666; English gloss words: 12119.
+* Entries: 9720; forms rows: 276430; search keys: 259656; English gloss words: 12119.
 * From the converter: {'records_read': 12437, 'entries': 9720, 'form_rows_added_from_form_records': 206, 'form_records_already_in_table': 1139, 'form_records_unresolved': 133}
 
 ## Size
 
-* Pack: 3295660 bytes in 21 files; largest file {'name': 'e0004.jsonl.gz', 'bytes': 241829}.
-* By part (bytes): {'e': 2223734, 'i': 914567, 'NOTICE.md': 2380, 'manifest.json': 15443, 'g': 139209, 'LICENSE.txt': 327}.
+* Pack: 3295439 bytes in 21 files; largest file {'name': 'e0004.jsonl.gz', 'bytes': 241794}.
+* By part (bytes): {'e': 2223616, 'i': 914494, 'NOTICE.md': 2380, 'manifest.json': 15413, 'g': 139209, 'LICENSE.txt': 327}.
 
 ## Coverage (entries with the field)
 
@@ -47,7 +47,7 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | senses with synonyms | 8945 of 23362 | 38.3% |
 | entries with any example (sense or Tatoeba) | 843 | 8.7% |
 
-Examples: {'pairs_read': 557, 'pairs_blocked': 3, 'pairs_blocked_by_reason': {"the word 'faggot'": 1, "the word 'shit'": 1, 'too many digits': 1}, 'pairs_in_length_range': 397, 'pairs_linked_to_an_entry': 281, 'links_dropped_translation_does_not_say_the_gloss': 765, 'entries': 9720, 'entries_sensitive_without_tatoeba': 36, 'entries_with_tatoeba_examples': 240, 'entries_with_a_wiktionary_sense_example': 650, 'entries_with_any_example': 843, 'share_entries_with_any_example': 0.0867, 'entries_by_number_of_tatoeba_examples': {'1': 153, '2': 51, '3': 36}}
+Examples: {'pairs_read': 557, 'pairs_blocked': 4, 'pairs_blocked_by_reason': {"the word 'மயிர்'": 2, "the word 'shit'": 1, 'too many digits': 1}, 'pairs_in_length_range': 397, 'pairs_linked_to_an_entry': 281, 'links_dropped_translation_does_not_say_the_gloss': 765, 'entries': 9720, 'entries_sensitive_without_tatoeba': 38, 'entries_with_tatoeba_examples': 240, 'entries_with_a_wiktionary_sense_example': 650, 'entries_with_any_example': 843, 'share_entries_with_any_example': 0.0867, 'entries_by_number_of_tatoeba_examples': {'1': 153, '2': 51, '3': 36}}
 
 Links to words the pack lacks, dropped: 9057.
 
