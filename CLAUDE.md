@@ -201,6 +201,7 @@ contributor.
 
 ## Content and decks
 
+- **Dictionaries: own script only** (owner, 2026-12-04: "Stop deck work after the current ones complete. Instead do the dictionaries of all first list languages first. And remember, even when script is not learnt, the dictionary will be in the language's script only. All meanings in english. If a language has two scripts, the dictionary will be in the first script (like devnagari for Hindustani)."). First-list dictionary packs come before deck work; headwords and forms are in the language's first script, meanings in English ([Plan-Dictionary](wiki/Plan-Dictionary.md)).
 - **Content.** Keep transliteration in deck prose, and say in a card's notes
   when its base word changes its stem (`wiki/Deck-Format.md`).
   Telugu readings write a word-final anusvara (ం) as `ṁ`, course-wide
