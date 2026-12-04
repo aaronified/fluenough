@@ -86,16 +86,12 @@
 # Devanagari as Hindi's do, with Maithili's own mark: the avagraha ऽ, which
 # marks a final a that is said, as in कऽ (ka).
 #
-# No Maithili deck is written yet, so the path lists no deck and `alphabet`
-# is empty: the validator takes only written decks there. When the script
-# decks are written, `alphabet` lists mai-script-vowels,
-# mai-script-consonants, mai-script-reading, mai-script-vowel-signs,
-# mai-script-conjuncts, mai-spelling and the first reader, and the two
-# script units become lists of them, as Hindi's are. Until then each script
-# unit is planned with grammar topics, since a planned unit names a theme or
-# a grammar topic. Spelling and the first reader come after B1, as Hindi's
-# do; they are added to the path when written, since nothing is planned
-# after B1.
+# The A1 script decks are written: `alphabet` lists mai-script-letters,
+# mai-script-vowel-signs and mai-script-conjuncts, and the two script units
+# list them. The avagraha has no card, since the engine has no reading for it;
+# the vowel-sign deck's description explains it. Spelling and the first
+# reader come after B1, as Hindi's do; they are added to the path when
+# written, since nothing is planned after B1.
 schema: 1
 kind: "path"
 id: "mai-path"
@@ -141,9 +137,12 @@ regions:
     name: { "en": "Western, Bajjika (Muzaffarpur, Sitamarhi, Sheohar, Vaishali)" }
   - id: "south-eastern"
     name: { "en": "South-eastern, Angika (Bhagalpur, Banka, and Godda in Jharkhand)" }
-# The decks that need the alphabet: empty until the script decks are
-# written (see above).
-alphabet: []
+# The decks that need the alphabet: the script decks (letters, vowel signs and
+# nasal marks, joined letters).
+alphabet:
+  - "mai-script-letters"
+  - "mai-script-vowel-signs"
+  - "mai-script-conjuncts"
 units:
   # 1. The phrasebook, taught whole from the first lesson. mai-first-words
   # joins this unit.
@@ -156,7 +155,8 @@ units:
   # nasal vowels of अहाँ (ahā̃), the short final -i of अछि (achi), and the
   # a Maithili keeps inside a word where Hindi drops it, देखलहुँ
   # (dekhalahũ).
-  - planned: { id: "mai-sound-differences", grammar: "sound-differences", words: 10 }
+  - decks: ["mai-sound-differences"]
+    words: 10
     listening_passages:
       - { id: "sound-pairs", text: { "en": "Pairs of words that differ in one sound, said slowly" } }
     reading_passages:
@@ -190,12 +190,14 @@ units:
   # who already reads Devanagari). mai-script-consonants and
   # mai-script-reading join the first; mai-script-conjuncts joins the
   # second, with the avagraha ऽ.
-  - planned: { id: "mai-script-vowels", grammar: "script-letters", words: 0 }
+  - decks: ["mai-script-letters"]
+    words: 0
     listening_passages:
       - { id: "letter-names", text: { "en": "The vowels and consonants said in order" } }
     reading_passages:
       - { id: "first-signs", text: { "en": "Short words on shop signs, letter by letter" } }
-  - planned: { id: "mai-script-vowel-signs", grammar: ["script-vowel-signs", "script-conjuncts", "avagraha"], words: 0 }
+  - decks: ["mai-script-vowel-signs", "mai-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "syllable-rows", text: { "en": "One consonant with each vowel sign, said in a row" } }
     reading_passages:
@@ -256,21 +258,27 @@ units:
   # honoured) and the endings -केँ (-kẽ) for the object and the dative, -क
   # (-k) or केर (ker) for the genitive, one form for every noun, -मे (-me)
   # for "in" and -सँ (-sã) for "from", "with" and "by".
-  - planned: { id: "mai-grammar-noun-forms", grammar: ["plural", "ke", "genitive", "me", "san"], words: 0 }
+  - decks: ["mai-grammar-noun-forms", "mai-grammar-noun-forms-sentences"]
+    words: 0
+    grammar: ["noun-forms"]
     listening_passages:
       - { id: "which-way-home", text: { "en": "Two people say where they go, with whom, and where from" } }
     reading_passages:
       - { id: "class-notice", text: { "en": "A class notice: where, with whom and when" } }
   # पर (par, "on"), लेल (lel, "for"), लग (lag, "near"), संग (saṅg, "with")
   # and धरि (dhari, "until").
-  - planned: { id: "mai-grammar-postpositions", grammar: "postpositions", words: 6 }
+  - decks: ["mai-grammar-postpositions", "mai-grammar-postpositions-words", "mai-grammar-postpositions-sentences"]
+    words: 4
+    grammar: ["postpositions"]
     listening_passages:
       - { id: "by-bus-for-whom", text: { "en": "Saying how and for whom things are done: by bus, for mother, near the temple" } }
     reading_passages:
       - { id: "route-note", text: { "en": "A note on how to reach a house: past, behind and near" } }
   # आ (ā, "and"), मुदा (mudā, "but"), वा (vā, "or"), तेँ (tẽ, "so") and जे
   # (je, "that").
-  - planned: { id: "mai-grammar-conjunctions", grammar: "conjunctions", words: 8 }
+  - decks: ["mai-grammar-conjunctions"]
+    words: 6
+    grammar: ["conjunctions"]
     listening_passages:
       - { id: "this-and-that", text: { "en": "Choosing this or that, and saying but and so" } }
     reading_passages:
@@ -279,14 +287,18 @@ units:
   # अहाँ (ahā̃) and अपने (apane), and of "he" and "she", ऊ (ū) and ओ (o);
   # the genitives हमर (hamar), अहाँक (ahā̃k), हुनकर (hunkar), and the object
   # forms हमरा (hamarā), हुनका (hunkā), ओकरा (okarā).
-  - planned: { id: "mai-grammar-pronoun-forms", grammar: ["pronouns", "honorific-levels", "pronoun-gen", "pronoun-obj"], words: 0 }
+  - decks: ["mai-grammar-pronoun-forms", "mai-grammar-pronoun-forms-sentences"]
+    words: 0
+    grammar: ["pronoun-forms"]
     listening_passages:
       - { id: "whose-is-it", text: { "en": "Asking whose things are whose, to a friend and to an elder" } }
     reading_passages:
       - { id: "we-and-you", text: { "en": "A message to a group: we, all of us, and you" } }
   # Be: अछि (achi), छी (chī), छथि (chathi), छै (chai); the negative नहि
   # (nahi), and नहि अछि (nahi achi), "is not there".
-  - planned: { id: "mai-grammar-be", grammar: ["be", "be-negative"], words: 0 }
+  - decks: ["mai-grammar-be", "mai-grammar-be-sentences"]
+    words: 0
+    grammar: ["be"]
     listening_passages:
       - { id: "who-and-where", text: { "en": "Saying who someone is and where they are, and who they are not" } }
     reading_passages:
@@ -294,19 +306,25 @@ units:
   # mai-grammar-present joins this unit: the present in -ैत (-ait) with छी
   # (chī), देखैत छी (dekhait chī, "I see"), in each person and each level
   # of honour of the subject.
-  - planned: { id: "mai-grammar-verb-present", grammar: ["present", "present-first", "present-second", "present-third"], words: 0 }
+  - decks: ["mai-grammar-verb-present", "mai-grammar-verb-present-sentences"]
+    words: 0
+    grammar: ["verb-present"]
     listening_passages:
       - { id: "morning-at-home", text: { "en": "A family member says what she does every morning" } }
     reading_passages:
       - { id: "note-on-the-fridge", text: { "en": "A short note: what to eat and drink" } }
   # ई (ī, "this"), ऊ (ū, "that"), and their honoured forms ए (e) and ओ
   # (o); एतय (etay, "here") and ओतय (otay, "there").
-  - planned: { id: "mai-grammar-demonstratives", grammar: "demonstratives", words: 0 }
+  - decks: ["mai-grammar-demonstratives", "mai-grammar-demonstratives-sentences"]
+    words: 0
+    grammar: ["demonstratives"]
     listening_passages:
       - { id: "this-one-that-one", text: { "en": "Pointing at things: this one, that one, which one" } }
     reading_passages:
       - { id: "shop-labels", text: { "en": "Labels in a shop: this here, that there" } }
-  - planned: { id: "mai-grammar-adjectives", grammar: "adjectives", words: 10 }
+  - decks: ["mai-grammar-adjectives", "mai-grammar-adjectives-sentences"]
+    words: 0
+    grammar: ["adjectives"]
     listening_passages:
       - { id: "a-new-house", text: { "en": "A friend describes a new house: new, big, clean and bright" } }
     reading_passages:
@@ -339,7 +357,9 @@ units:
       - { id: "what-we-need", text: { "en": "Two people say what they need from the shop" } }
     reading_passages:
       - { id: "grocery-list", text: { "en": "A grocery list" } }
-  - planned: { id: "mai-grammar-needs", grammar: "needs" }
+  - decks: ["mai-grammar-needs", "mai-grammar-needs-sentences"]
+    words: 0
+    grammar: ["needs"]
     listening_passages:
       - { id: "needs-heard", text: { "en": "A short exchange that uses needs, after the groceries unit" } }
     reading_passages:
@@ -352,27 +372,35 @@ units:
       - { id: "at-the-market", text: { "en": "Buying vegetables at a market" } }
     reading_passages:
       - { id: "market-board", text: { "en": "A market stall's board" } }
-  - planned: { id: "mai-grammar-nouns", grammar: "nouns" }
+  - decks: ["mai-grammar-nouns", "mai-grammar-nouns-sentences"]
+    words: 0
+    grammar: ["nouns"]
     listening_passages:
       - { id: "nouns-heard", text: { "en": "A short exchange that uses nouns, after the market unit" } }
     reading_passages:
       - { id: "nouns-read", text: { "en": "A short text that uses nouns, after the market unit" } }
   # की (kī, "what"), के (ke, "who"), कतय (katay, "where"), कहिया (kahiyā,
   # "when"), किएक (kiek, "why"), कोना (konā, "how").
-  - planned: { id: "mai-grammar-questions", grammar: "questions", words: 0 }
+  - decks: ["mai-grammar-questions"]
+    words: 0
+    grammar: ["questions"]
     listening_passages:
       - { id: "asking-a-stranger", text: { "en": "Asking a stranger short questions" } }
     reading_passages:
       - { id: "a-form-to-fill", text: { "en": "A short form: name, age and where you live" } }
   # नीक लगैत अछि (nīk lagait achi, "it seems good", "I like").
-  - planned: { id: "mai-grammar-likes", grammar: "likes", words: 2 }
+  - decks: ["mai-grammar-likes", "mai-grammar-likes-sentences"]
+    words: 0
+    grammar: ["likes"]
     listening_passages:
       - { id: "what-do-you-like", text: { "en": "Friends say what they like and do not like" } }
     reading_passages:
       - { id: "likes-poll", text: { "en": "A poll of favourite foods" } }
   # mai-pronouns-sentences, mai-verbs-sentences and mai-noun-forms-sentences
   # join this unit.
-  - planned: { id: "mai-grammar-sentences", grammar: "sentences", words: 0 }
+  - decks: ["mai-grammar-sentences"]
+    words: 0
+    grammar: ["sentences"]
     listening_passages:
       - { id: "introducing-friends", text: { "en": "Introducing two friends: who is who, and what they do" } }
     reading_passages:
@@ -385,7 +413,9 @@ units:
       - { id: "turn-left", text: { "en": "Directions to a temple: left, right and straight on" } }
     reading_passages:
       - { id: "street-signs", text: { "en": "Street signs and an arrow board" } }
-  - planned: { id: "mai-grammar-continuous", grammar: "continuous" }
+  - decks: ["mai-grammar-continuous", "mai-grammar-continuous-sentences"]
+    words: 0
+    grammar: ["continuous"]
     listening_passages:
       - { id: "continuous-heard", text: { "en": "A short exchange that uses continuous, after the directions unit" } }
     reading_passages:
@@ -424,7 +454,9 @@ units:
     reading_passages:
       - { id: "how-to-card", text: { "en": "A short card on how to make tea" } }
   # mai-quantities-sentences joins this unit.
-  - planned: { id: "mai-grammar-differences", grammar: "differences", words: 5 }
+  - decks: ["mai-grammar-differences", "mai-grammar-differences-words"]
+    words: 3
+    grammar: ["differences"]
     listening_passages:
       - { id: "how-much-how-many", text: { "en": "Asking how much and how many at a stall" } }
     reading_passages:
@@ -432,7 +464,9 @@ units:
   # In place of Hindi's gender and number: the classifiers टा (ṭā) and गोट
   # (goṭ), एकटा (ekṭā), दूटा (dūṭā), and natural gender, with the optional
   # feminine verb and adjective a woman may take (see `genders`).
-  - planned: { id: "mai-grammar-classifiers", grammar: ["classifiers", "natural-gender"], words: 6 }
+  - decks: ["mai-grammar-classifiers", "mai-grammar-natural-gender"]
+    words: 4
+    grammar: ["classifiers", "natural-gender"]
     listening_passages:
       - { id: "two-people-three-things", text: { "en": "Counting people and things: two people, three mangoes, one sheet of paper" } }
     reading_passages:
@@ -453,7 +487,9 @@ units:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
   # The future in -ब (-b): देखब (dekhab, "I will see"), देखताह (dekhatāh,
   # "he will see", honoured).
-  - planned: { id: "mai-grammar-future", grammar: "future", words: 0 }
+  - decks: ["mai-grammar-future", "mai-grammar-future-sentences"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "tomorrows-plans", text: { "en": "Friends say what they will do tomorrow" } }
     reading_passages:
