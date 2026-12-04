@@ -1,0 +1,403 @@
+# Unit 12 of the Arabic A1 path (ar-quantities): how much and how many, parts and containers. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1700"
+    target: "كل"
+    reading: "kull"
+    ipa: "kull"
+    phonetic: "[kʰulː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "كل ولد هنا.", reading: "kull walad hunā.", ipa: "kull walad hunaː", bases: [{ word: "كل", base: "كل", reading: "kull" }, { word: "ولد", ref: "ar-0440" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "أنا آكل كل الخبز.", reading: "anā ākul kull al-khubz.", ipa: "ʔanaː ʔaːkul kull ʔalxubz", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "كل", base: "كل", reading: "kull" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+  - id: "ar-1701"
+    target: "بعض"
+    reading: "baʿḍ"
+    ipa: "baʕdˤ"
+    phonetic: "[baʕdˤ]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D8%B6" }
+    bases: "self"
+    examples:
+      - { target: "بعض الأولاد هنا.", reading: "baʿḍ al-ʾawlād hunā.", ipa: "baʕdˤ ʔalʔawlaːd hunaː", bases: [{ word: "بعض", base: "بعض", reading: "baʿḍ" }, { word: "الأولاد", base: "ولد", reading: "walad" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "أنا آكل بعض الخبز.", reading: "anā ākul baʿḍ al-khubz.", ipa: "ʔanaː ʔaːkul baʕdˤ ʔalxubz", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "بعض", base: "بعض", reading: "baʿḍ" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+  - id: "ar-1702"
+    target: "كثير"
+    reading: "kathīr"
+    ipa: "kaθiːr"
+    phonetic: "[kʰaθiːr]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AB%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "عندي ماء كثير.", reading: "ʿindī māʾ kathīr.", ipa: "ʕindiː maːʔ kaθiːr", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ماء", ref: "ar-0010" }, { word: "كثير", base: "كثير", reading: "kathīr" }] }
+      - { target: "هنا ناس كثيرون.", reading: "hunā nās kathīrūn.", ipa: "hunaː naːs kaθiːruːn", bases: [{ word: "هنا", base: "هنا", reading: "hunā" }, { word: "ناس", ref: "ar-1118" }, { word: "كثيرون", base: "كثير", reading: "kathīr" }] }
+  - id: "ar-1703"
+    target: "قليل"
+    reading: "qalīl"
+    ipa: "qaliːl"
+    phonetic: "[qɑliːl]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%8A%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "عندي ماء قليل.", reading: "ʿindī māʾ qalīl.", ipa: "ʕindiː maːʔ qaliːl", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ماء", ref: "ar-0010" }, { word: "قليل", base: "قليل", reading: "qalīl" }] }
+      - { target: "الخبز قليل.", reading: "al-khubz qalīl.", ipa: "ʔalxubz qaliːl", bases: [{ word: "الخبز", base: "خبز", reading: "khubz" }, { word: "قليل", base: "قليل", reading: "qalīl" }] }
+  - id: "ar-1704"
+    target: "أكثر"
+    reading: "akthar"
+    ipa: "ʔakθar"
+    phonetic: "[ʔakθar]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%83%D8%AB%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أريد أكثر.", reading: "urīd akthar.", ipa: "ʔuriːd ʔakθar", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "أكثر", base: "أكثر", reading: "akthar" }] }
+      - { target: "أنا أحب القهوة أكثر.", reading: "anā uḥibb al-qahwa akthar.", ipa: "ʔanaː ʔuħibb ʔalqahwa ʔakθar", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "أكثر", base: "أكثر", reading: "akthar" }] }
+  - id: "ar-1705"
+    target: "أقل"
+    reading: "aqall"
+    ipa: "ʔaqall"
+    phonetic: "[ʔɑqɑlː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%82%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "أريد أقل.", reading: "urīd aqall.", ipa: "ʔuriːd ʔaqall", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "أقل", base: "أقل", reading: "aqall" }] }
+      - { target: "أنا أشرب أقل.", reading: "anā ashrab aqall.", ipa: "ʔanaː ʔaʃrab ʔaqall", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "أقل", base: "أقل", reading: "aqall" }] }
+  - id: "ar-1706"
+    target: "نصف"
+    reading: "niṣf"
+    ipa: "nisˤf"
+    phonetic: "[nisˤf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B5%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "أريد نصف الخبز.", reading: "urīd niṣf al-khubz.", ipa: "ʔuriːd nisˤf ʔalxubz", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "نصف", base: "نصف", reading: "niṣf" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "أنا آكل نصف التين.", reading: "anā ākul niṣf at-tīn.", ipa: "ʔanaː ʔaːkul nisˤf ʔattiːn", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "نصف", base: "نصف", reading: "niṣf" }, { word: "التين", base: "تين", reading: "tīn" }] }
+  - id: "ar-1707"
+    target: "ربع"
+    reading: "rubuʿ"
+    ipa: "rubuʕ"
+    phonetic: "[rubuʕ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A8%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "أريد ربع الخبز.", reading: "urīd rubuʿ al-khubz.", ipa: "ʔuriːd rubuʕ ʔalxubz", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "ربع", base: "ربع", reading: "rubuʿ" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "أنا آكل ربع التين.", reading: "anā ākul rubuʿ at-tīn.", ipa: "ʔanaː ʔaːkul rubuʕ ʔattiːn", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "ربع", base: "ربع", reading: "rubuʿ" }, { word: "التين", base: "تين", reading: "tīn" }] }
+  - id: "ar-1708"
+    target: "ثلث"
+    reading: "thuluth"
+    ipa: "θuluθ"
+    phonetic: "[θuluθ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%84%D8%AB" }
+    bases: "self"
+    examples:
+      - { target: "أريد ثلث الخبز.", reading: "urīd thuluth al-khubz.", ipa: "ʔuriːd θuluθ ʔalxubz", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "ثلث", base: "ثلث", reading: "thuluth" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "أنا آكل ثلث التين.", reading: "anā ākul thuluth at-tīn.", ipa: "ʔanaː ʔaːkul θuluθ ʔattiːn", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "ثلث", base: "ثلث", reading: "thuluth" }, { word: "التين", base: "تين", reading: "tīn" }] }
+  - id: "ar-1709"
+    target: "قطعة"
+    reading: "qiṭʿa"
+    ipa: "qitˤʕa"
+    phonetic: "[qitˤʕa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أريد قطعة خبز.", reading: "urīd qiṭʿa khubz.", ipa: "ʔuriːd qitˤʕa xubz", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "قطعة", base: "قطعة", reading: "qiṭʿa" }, { word: "خبز", ref: "ar-0426" }] }
+      - { target: "هذه قطعة جيدة.", reading: "hādhihi qiṭʿa jayyida.", ipa: "haːðihi qitˤʕa dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "قطعة", base: "قطعة", reading: "qiṭʿa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+  - id: "ar-1710"
+    target: "كوب"
+    reading: "kūb"
+    ipa: "kuːb"
+    phonetic: "[kʰuːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "أريد كوب ماء.", reading: "urīd kūb māʾ.", ipa: "ʔuriːd kuːb maːʔ", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "كوب", base: "كوب", reading: "kūb" }, { word: "ماء", ref: "ar-0010" }] }
+      - { target: "هذا كوب شاي.", reading: "hādhā kūb shāy.", ipa: "haːðaː kuːb ʃaːj", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كوب", base: "كوب", reading: "kūb" }, { word: "شاي", base: "شاي", reading: "shāy" }] }
+  - id: "ar-1711"
+    target: "كأس"
+    reading: "kaʾs"
+    ipa: "kaʔs"
+    phonetic: "[kʰaʔs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A3%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "أريد كأس حليب.", reading: "urīd kaʾs ḥalīb.", ipa: "ʔuriːd kaʔs ħaliːb", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "كأس", base: "كأس", reading: "kaʾs" }, { word: "حليب", ref: "ar-0425" }] }
+      - { target: "هذا كأس ماء.", reading: "hādhā kaʾs māʾ.", ipa: "haːðaː kaʔs maːʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كأس", base: "كأس", reading: "kaʾs" }, { word: "ماء", ref: "ar-0010" }] }
+  - id: "ar-1712"
+    target: "زجاجة"
+    reading: "zujāja"
+    ipa: "zudʒaːdʒa"
+    phonetic: "[zudʒaːdʒa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أريد زجاجة ماء.", reading: "urīd zujāja māʾ.", ipa: "ʔuriːd zudʒaːdʒa maːʔ", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "زجاجة", base: "زجاجة", reading: "zujāja" }, { word: "ماء", ref: "ar-0010" }] }
+      - { target: "هذه زجاجة زيت.", reading: "hādhihi zujāja zayt.", ipa: "haːðihi zudʒaːdʒa zajt", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "زجاجة", base: "زجاجة", reading: "zujāja" }, { word: "زيت", ref: "ar-0432" }] }
+  - id: "ar-1713"
+    target: "علبة"
+    reading: "ʿulba"
+    ipa: "ʕulba"
+    phonetic: "[ʕulba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أريد علبة شاي.", reading: "urīd ʿulba shāy.", ipa: "ʔuriːd ʕulba ʃaːj", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "علبة", base: "علبة", reading: "ʿulba" }, { word: "شاي", base: "شاي", reading: "shāy" }] }
+      - { target: "هذه علبة قهوة.", reading: "hādhihi ʿulba qahwa.", ipa: "haːðihi ʕulba qahwa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "علبة", base: "علبة", reading: "ʿulba" }, { word: "قهوة", base: "قهوة", reading: "qahwa" }] }
+  - id: "ar-1714"
+    target: "كيلو"
+    reading: "kīlū"
+    ipa: "kiːluː"
+    phonetic: "[kʰiːluː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%8A%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "أريد كيلو خبز.", reading: "urīd kīlū khubz.", ipa: "ʔuriːd kiːluː xubz", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "كيلو", base: "كيلو", reading: "kīlū" }, { word: "خبز", ref: "ar-0426" }] }
+      - { target: "عندي كيلو تين.", reading: "ʿindī kīlū tīn.", ipa: "ʕindiː kiːluː tiːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "كيلو", base: "كيلو", reading: "kīlū" }, { word: "تين", ref: "ar-0429" }] }
+  - id: "ar-1715"
+    target: "لتر"
+    reading: "litr"
+    ipa: "litr"
+    phonetic: "[litr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أريد لتر ماء.", reading: "urīd litr māʾ.", ipa: "ʔuriːd litr maːʔ", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "لتر", base: "لتر", reading: "litr" }, { word: "ماء", ref: "ar-0010" }] }
+      - { target: "عندي لتر حليب.", reading: "ʿindī litr ḥalīb.", ipa: "ʕindiː litr ħaliːb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "لتر", base: "لتر", reading: "litr" }, { word: "حليب", ref: "ar-0425" }] }
+  - id: "ar-1716"
+    target: "متر"
+    reading: "mitr"
+    ipa: "mitr"
+    phonetic: "[mitr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا متر.", reading: "hādhā mitr.", ipa: "haːðaː mitr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "متر", base: "متر", reading: "mitr" }] }
+      - { target: "عندي متر.", reading: "ʿindī mitr.", ipa: "ʕindiː mitr", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "متر", base: "متر", reading: "mitr" }] }
+  - id: "ar-1717"
+    target: "مليء"
+    reading: "malīʾ"
+    ipa: "maliːʔ"
+    phonetic: "[maliːʔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%D9%8A%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "الكأس مليء.", reading: "al-kaʾs malīʾ.", ipa: "ʔalkaʔs maliːʔ", bases: [{ word: "الكأس", base: "كأس", reading: "kaʾs" }, { word: "مليء", base: "مليء", reading: "malīʾ" }] }
+      - { target: "الكوب مليء.", reading: "al-kūb malīʾ.", ipa: "ʔalkuːb maliːʔ", bases: [{ word: "الكوب", base: "كوب", reading: "kūb" }, { word: "مليء", base: "مليء", reading: "malīʾ" }] }
+  - id: "ar-1718"
+    target: "فارغ"
+    reading: "fārigh"
+    ipa: "faːriɣ"
+    phonetic: "[faːriɣ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D8%B1%D8%BA" }
+    bases: "self"
+    examples:
+      - { target: "الكأس فارغ.", reading: "al-kaʾs fārigh.", ipa: "ʔalkaʔs faːriɣ", bases: [{ word: "الكأس", base: "كأس", reading: "kaʾs" }, { word: "فارغ", base: "فارغ", reading: "fārigh" }] }
+      - { target: "الكوب فارغ.", reading: "al-kūb fārigh.", ipa: "ʔalkuːb faːriɣ", bases: [{ word: "الكوب", base: "كوب", reading: "kūb" }, { word: "فارغ", base: "فارغ", reading: "fārigh" }] }
+  - id: "ar-1719"
+    target: "كاف"
+    reading: "kāf"
+    ipa: "kaːf"
+    phonetic: "[kʰaːf]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A7%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا كاف.", reading: "hādhā kāf.", ipa: "haːðaː kaːf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كاف", base: "كاف", reading: "kāf" }] }
+      - { target: "الماء كاف.", reading: "al-māʾ kāf.", ipa: "ʔalmaːʔ kaːf", bases: [{ word: "الماء", base: "ماء", reading: "māʾ" }, { word: "كاف", base: "كاف", reading: "kāf" }] }
+  - id: "ar-1720"
+    target: "عدد"
+    reading: "ʿadad"
+    ipa: "ʕadad"
+    phonetic: "[ʕadad]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%AF%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "ما هذا العدد؟", reading: "mā hādhā al-ʿadad?", ipa: "maː haːðaː ʔalʕadad", bases: [{ word: "ما", ref: "ar-1000" }, { word: "هذا", ref: "ar-1107" }, { word: "العدد", base: "عدد", reading: "ʿadad" }] }
+      - { target: "أين العدد؟", reading: "ayna al-ʿadad?", ipa: "ʔajna ʔalʕadad", bases: [{ word: "أين", ref: "ar-1008" }, { word: "العدد", base: "عدد", reading: "ʿadad" }] }
+  - id: "ar-1721"
+    target: "مجموعة"
+    reading: "majmūʿa"
+    ipa: "madʒmuːʕa"
+    phonetic: "[madʒmuːʕa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه مجموعة جيدة.", reading: "hādhihi majmūʿa jayyida.", ipa: "haːðihi madʒmuːʕa dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مجموعة", base: "مجموعة", reading: "majmūʿa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+      - { target: "أين المجموعة؟", reading: "ayna al-majmūʿa?", ipa: "ʔajna ʔalmadʒmuːʕa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "المجموعة", base: "مجموعة", reading: "majmūʿa" }] }
+  - id: "ar-1722"
+    target: "شيء"
+    reading: "shayʾ"
+    ipa: "ʃajʔ"
+    phonetic: "[ʃajʔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "هذا شيء جيد.", reading: "hādhā shayʾ jayyid.", ipa: "haːðaː ʃajʔ dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "شيء", base: "شيء", reading: "shayʾ" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "عندي شيء.", reading: "ʿindī shayʾ.", ipa: "ʕindiː ʃajʔ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "شيء", base: "شيء", reading: "shayʾ" }] }
+  - id: "ar-1723"
+    target: "آخر"
+    reading: "ākhar"
+    ipa: "ʔaːxar"
+    phonetic: "[ʔaːxar]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D8%AE%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أريد قلماً آخر.", reading: "urīd qalaman ākhar.", ipa: "ʔuriːd qalaman ʔaːxar", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "قلماً", base: "قلم", reading: "qalam" }, { word: "آخر", base: "آخر", reading: "ākhar" }] }
+      - { target: "هذا كتاب آخر.", reading: "hādhā kitāb ākhar.", ipa: "haːðaː kitaːb ʔaːxar", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "آخر", base: "آخر", reading: "ākhar" }] }
+  - id: "ar-1724"
+    target: "نفس"
+    reading: "nafs"
+    ipa: "nafs"
+    phonetic: "[nafs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%81%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هذا نفس الكتاب.", reading: "hādhā nafs al-kitāb.", ipa: "haːðaː nafs ʔalkitaːb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "نفس", base: "نفس", reading: "nafs" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "أنا أشرب نفس القهوة.", reading: "anā ashrab nafs al-qahwa.", ipa: "ʔanaː ʔaʃrab nafs ʔalqahwa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "نفس", base: "نفس", reading: "nafs" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+  - id: "ar-1725"
+    target: "كامل"
+    reading: "kāmil"
+    ipa: "kaːmil"
+    phonetic: "[kʰaːmil]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A7%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا الكتاب كامل.", reading: "hādhā al-kitāb kāmil.", ipa: "haːðaː ʔalkitaːb kaːmil", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "كامل", base: "كامل", reading: "kāmil" }] }
+      - { target: "أنا آكل الخبز كاملاً.", reading: "anā ākul al-khubz kāmilan.", ipa: "ʔanaː ʔaːkul ʔalxubz kaːmilan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "الخبز", base: "خبز", reading: "khubz" }, { word: "كاملاً", base: "كامل", reading: "kāmil" }] }
+  - id: "ar-1726"
+    target: "زائد"
+    reading: "zāʾid"
+    ipa: "zaːʔid"
+    phonetic: "[zaːʔid]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%D8%A6%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا زائد.", reading: "hādhā zāʾid.", ipa: "haːðaː zaːʔid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "زائد", base: "زائد", reading: "zāʾid" }] }
+      - { target: "أريد خبزاً زائداً.", reading: "urīd khubzan zāʾidan.", ipa: "ʔuriːd xubzan zaːʔidan", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "خبزاً", base: "خبز", reading: "khubz" }, { word: "زائداً", base: "زائد", reading: "zāʾid" }] }

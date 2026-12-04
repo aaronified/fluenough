@@ -83,14 +83,11 @@
 # - Numbers 1-100 are irregular (the scheme, for Hindi), so they are learnt
 #   as words: 20 in pa-numbers-1-20, the rest in pa-numbers-big.
 #
-# No Punjabi deck is written yet, so the path lists no deck and `alphabet`
-# is empty: the validator takes only written decks there. When the script
-# decks are written, `alphabet` lists pa-script-vowels,
-# pa-script-consonants, pa-script-reading, pa-script-vowel-signs,
-# pa-script-subjoined, pa-spelling and the first reader, and the three
-# script units become lists of them, as Hindi's are. Until then each script
-# unit is planned with grammar topics, since a planned unit names a theme or
-# a grammar topic. Spelling and the first reader come after B1, as Hindi's
+# The script decks of units 7 to 9 are written: Gurmukhi's vowels,
+# consonants, vowel signs, subjoined and nukta letters, the tone spelling and
+# the digits, and Shahmukhi's letters, shapes and a reading deck. They are
+# listed in `alphabet`; the third script unit also holds the Shahmukhi decks
+# and the digits. Spelling and the first reader come after B1, as Hindi's
 # do; they are added to the path when written, since nothing is planned
 # after B1.
 schema: 1
@@ -118,9 +115,19 @@ regions:
     name: { "en": "Malwa (Ludhiana, Patiala, Bathinda, Sangrur, Moga)" }
   - id: "puadhi"
     name: { "en": "Puadh (Mohali, Rupnagar, Fatehgarh Sahib, Ambala)" }
-# The decks that need the alphabet: empty until the script decks are
-# written (see above).
-alphabet: []
+# The decks that need the alphabet: the script decks (see above).
+alphabet:
+  - "pa-script-vowels"
+  - "pa-script-consonants"
+  - "pa-script-reading"
+  - "pa-script-vowel-signs"
+  - "pa-script-subjoined"
+  - "pa-script-nukta"
+  - "pa-script-tone-spelling"
+  - "pa-script-digits"
+  - "pa-script-shahmukhi-letters"
+  - "pa-script-shahmukhi-shapes"
+  - "pa-script-shahmukhi-reading"
 units:
   # 1. The phrasebook, taught whole from the first lesson. pa-first-words
   # joins this unit.
@@ -129,101 +136,80 @@ units:
   - decks: ["pa-phrasebook", "pa-first-words", "*"]
     words: 10
   # 2. The first word units: the sounds, the tones, then the first words.
-  - planned: { id: "pa-sound-differences", grammar: "sound-differences", words: 12 }
-    listening_passages:
-      - { id: "sound-pairs", text: { "en": "Pairs of words that differ in one sound, said slowly: breath, tongue curled back, a doubled consonant" } }
-    reading_passages:
-      - { id: "sound-pairs-list", text: { "en": "A list of word pairs with their readings" } }
-  - planned: { id: "pa-tones", grammar: "tones", words: 10 }
-    listening_passages:
-      - { id: "high-low-level", text: { "en": "Words said with a high, a low and a level tone, and a horse and a whip told apart" } }
-    reading_passages:
-      - { id: "tone-pairs-list", text: { "en": "A list of words grouped by their tone, with their readings" } }
-  - planned: { id: "pa-questions", theme: "questions", words: 11 }
-    listening_passages:
-      - { id: "yes-or-no", text: { "en": "Short questions answered with yes and no" } }
-    reading_passages:
-      - { id: "question-cards", text: { "en": "Cards with who, what, where and when" } }
+  - decks: ["pa-sound-differences", "*"]
+    words: 14
+  - decks: ["pa-tones", "*"]
+    words: 21
+  - decks: ["pa-questions", "*"]
+    words: 10
   # pa-addressing joins this unit.
-  - planned: { id: "pa-pronouns", theme: "pronouns", words: 26 }
-    listening_passages:
-      - { id: "who-is-who", text: { "en": "Pointing out who is who at a family gathering: he, she, they" } }
-    reading_passages:
-      - { id: "seating-chart", text: { "en": "A seating chart for a wedding lunch, with names and who is related to whom" } }
-  - planned: { id: "pa-family", theme: "family", words: 25 }
-    listening_passages:
-      - { id: "family-photo", text: { "en": "Someone names the people in a family photo: father's and mother's side" } }
-    reading_passages:
-      - { id: "family-tree", text: { "en": "A family tree with its labels" } }
+  - decks: ["pa-pronouns", "*"]
+    words: 27
+  - decks: ["pa-family", "*"]
+    words: 38
   # 3. The script, after the first six units (#554: skipped by a learner
   # who already reads it). pa-script-consonants and pa-script-reading join
   # the first unit.
-  - planned: { id: "pa-script-vowels", grammar: "script-letters", words: 0 }
-    listening_passages:
-      - { id: "letter-names", text: { "en": "The 35 letters said in order, by their names" } }
-    reading_passages:
-      - { id: "first-signs", text: { "en": "Short words on shop signs, letter by letter" } }
-  - planned: { id: "pa-script-vowel-signs", grammar: ["script-vowel-signs", "script-nasals", "script-addak"], words: 0 }
-    listening_passages:
-      - { id: "syllable-rows", text: { "en": "One consonant with each vowel sign, said in a row, then with tippi, bindi and addak" } }
-    reading_passages:
-      - { id: "name-boards", text: { "en": "Name boards with nasal vowels and doubled consonants" } }
+  - ["pa-script-vowels", "pa-script-consonants", "pa-script-reading"]
+  - ["pa-script-vowel-signs"]
   # pa-script-subjoined: the subjoined letters, the nukta letters and how
   # the spelling marks the tone.
-  - planned: { id: "pa-script-subjoined", grammar: ["script-subjoined", "script-nukta", "script-tone-spelling"], words: 0 }
-    listening_passages:
-      - { id: "spelled-and-said", text: { "en": "Words read aloud whose spelling shows a breath but whose sound is a tone" } }
-    reading_passages:
-      - { id: "school-board", text: { "en": "A school notice board with borrowed words and subjoined letters" } }
+  - ["pa-script-subjoined", "pa-script-nukta", "pa-script-tone-spelling", "pa-script-digits", "pa-script-shahmukhi-letters", "pa-script-shahmukhi-shapes", "pa-script-shahmukhi-reading"]
   # Numbers 1-20 follow the script, as Hindi's do.
-  - planned: { id: "pa-numbers-1-20", theme: "numbers-1-20", words: 20 }
-    listening_passages:
-      - { id: "phone-number", text: { "en": "Someone reads out a phone number" } }
-    reading_passages:
-      - { id: "price-tags", text: { "en": "Price tags on small things" } }
+  - decks: ["pa-numbers-1-20", "*"]
+    words: 21
   # 4. The core: about 200 common words, most common first (by judgement
   # until the Wikipedia counts are written, #516).
-  - planned: { id: "pa-about-me", theme: "about-me", words: 7 }
+  - decks: ["pa-about-me", "*"]
+    words: 18
     listening_passages:
       - { id: "introducing-myself", text: { "en": "Someone says their name, village or town, and work" } }
     reading_passages:
       - { id: "profile-card", text: { "en": "A short profile card" } }
-  - planned: { id: "pa-verbs", theme: "everyday-verbs", words: 30 }
+  - decks: ["pa-verbs", "*"]
+    words: 34
     listening_passages:
       - { id: "morning-routine", text: { "en": "A mother says what each person in the house does in the morning" } }
     reading_passages:
       - { id: "fridge-note", text: { "en": "A note on the fridge: what to eat, what to drink and where things are" } }
-  - planned: { id: "pa-adverbs", theme: "adverbs", words: 45 }
+  - decks: ["pa-adverbs", "*"]
+    words: 45
     listening_passages:
       - { id: "how-often", text: { "en": "Saying how often and how well things are done" } }
     reading_passages:
       - { id: "habit-survey", text: { "en": "A short survey about everyday habits" } }
-  - planned: { id: "pa-quantities", theme: "quantities", words: 23 }
+  - decks: ["pa-quantities", "*"]
+    words: 23
     listening_passages:
       - { id: "at-the-grocers", text: { "en": "Asking how much and how many at a grocer's" } }
     reading_passages:
       - { id: "shopping-amounts", text: { "en": "A shopping list with amounts" } }
-  - planned: { id: "pa-describing", theme: "describing", words: 28 }
+  - decks: ["pa-describing", "*"]
+    words: 39
     listening_passages:
       - { id: "how-are-you-feeling", text: { "en": "A friend asks how you feel today, and you answer" } }
     reading_passages:
       - { id: "postcard-from-the-hills", text: { "en": "A short postcard: the weather and the food" } }
-  - planned: { id: "pa-time", theme: "time", words: 17 }
+  - decks: ["pa-time", "*"]
+    words: 17
     listening_passages:
       - { id: "what-time", text: { "en": "Asking and telling the time" } }
     reading_passages:
       - { id: "opening-hours", text: { "en": "A shop's opening hours" } }
-  - planned: { id: "pa-location", theme: "location", words: 14 }
+  - decks: ["pa-location", "*"]
+    words: 15
     listening_passages:
       - { id: "where-is-it", text: { "en": "Saying where things are in a room" } }
     reading_passages:
       - { id: "room-labels", text: { "en": "Labels: on, under, inside and near" } }
-  - planned: { id: "pa-more-verbs", theme: "more-verbs", words: 25 }
+  - decks: ["pa-more-verbs", "*"]
+    words: 27
     listening_passages:
       - { id: "kitchen-help", text: { "en": "Someone tells a helper what to do in the kitchen" } }
     reading_passages:
       - { id: "how-to-make-tea", text: { "en": "A short card on how to make tea" } }
-  - planned: { id: "pa-work", theme: "work", words: 19 }
+  - decks: ["pa-work", "*"]
+    words: 19
     listening_passages:
       - { id: "what-do-you-do", text: { "en": "People say what work they do" } }
     reading_passages:
@@ -232,44 +218,58 @@ units:
   # postpositions first, then pronoun and verb forms.
   # pa-grammar-nouns: the plural and the oblique, ਮੁੰਡਾ (muṇḍā) → ਮੁੰਡੇ
   # (muṇḍe) → ਮੁੰਡਿਆਂ (muṇḍiā̃), as a step of its own (the scheme).
-  - planned: { id: "pa-grammar-nouns", grammar: ["plural", "oblique"], words: 0 }
+  - decks: ["pa-grammar-noun-forms", "pa-grammar-nouns-sentences"]
+    words: 0
+    grammar: ["plural", "oblique"]
     listening_passages:
       - { id: "one-boy-two-boys", text: { "en": "Counting children in a playground: one boy, two boys, to the boys" } }
     reading_passages:
       - { id: "class-list", text: { "en": "A class list of boys and girls" } }
-  - planned: { id: "pa-grammar-postpositions", grammar: ["postpositions", "genitive", "synthetic-cases"], words: 6 }
+  - decks: ["pa-grammar-postpositions", "pa-grammar-genitive", "pa-grammar-synthetic-cases", "pa-grammar-postpositions-sentences"]
+    words: 8
+    grammar: ["postpositions", "genitive", "synthetic-cases"]
     listening_passages:
       - { id: "from-home-to-school", text: { "en": "A child says where they go from home, with whom, and whose bag it is" } }
     reading_passages:
       - { id: "route-note", text: { "en": "A note on how to reach a house: from the bus stop, near the gurdwara, in the lane" } }
-  - planned: { id: "pa-grammar-conjunctions", grammar: "conjunctions", words: 8 }
+  - decks: ["pa-grammar-conjunctions", "pa-grammar-conjunctions-sentences"]
+    words: 8
+    grammar: ["conjunctions"]
     listening_passages:
       - { id: "this-and-that", text: { "en": "Choosing this or that, and saying but and so" } }
     reading_passages:
       - { id: "two-plans", text: { "en": "A note with two plans joined by and, or and but" } }
-  # pa-grammar-possessives joins this unit.
-  - planned: { id: "pa-grammar-pronouns", grammar: ["pronouns", "possessives"], words: 0 }
+  - decks: ["pa-grammar-pronouns", "pa-grammar-possessives", "pa-grammar-pronouns-sentences"]
+    words: 0
+    grammar: ["pronouns", "possessives"]
     listening_passages:
       - { id: "whose-is-it", text: { "en": "Asking whose things are whose: mine, yours, ours" } }
     reading_passages:
       - { id: "we-and-you", text: { "en": "A message to a group: we, you and they" } }
-  - planned: { id: "pa-grammar-be", grammar: "be", words: 0 }
+  - decks: ["pa-grammar-be", "pa-grammar-be-sentences"]
+    words: 0
+    grammar: ["be"]
     listening_passages:
       - { id: "who-and-where", text: { "en": "Saying who someone is and where they are" } }
     reading_passages:
       - { id: "is-there", text: { "en": "A note: what there is at home and what there is not" } }
-  - planned: { id: "pa-grammar-present", grammar: "present", words: 0 }
+  - decks: ["pa-grammar-present", "pa-grammar-present-sentences"]
+    words: 0
+    grammar: ["present-first", "present-second", "present-third", "present-plural"]
     listening_passages:
       - { id: "every-day", text: { "en": "A farmer says what he does every day, and his daughter what she does" } }
     reading_passages:
       - { id: "weekly-routine", text: { "en": "A weekly routine pinned to a wall" } }
-  # pa-grammar-adjectives joins this unit.
-  - planned: { id: "pa-grammar-gender-agreement", grammar: ["gender-agreement", "adjectives"], words: 0 }
+  - decks: ["pa-grammar-adjective-forms", "pa-grammar-gender-agreement-sentences"]
+    words: 0
+    grammar: ["gender-agreement", "adjectives"]
     listening_passages:
       - { id: "good-boy-good-girl", text: { "en": "Describing a boy, a girl and their friends: how the endings change" } }
     reading_passages:
       - { id: "for-sale-note", text: { "en": "A note describing things for sale: a big table, a small chair" } }
-  - planned: { id: "pa-grammar-demonstratives", grammar: "demonstratives", words: 0 }
+  - decks: ["pa-grammar-demonstratives", "pa-grammar-demonstratives-sentences"]
+    words: 0
+    grammar: ["demonstratives"]
     listening_passages:
       - { id: "this-one-that-one", text: { "en": "Pointing at things: this one, that one, which one" } }
     reading_passages:

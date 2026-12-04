@@ -1,0 +1,129 @@
+schema: 1
+id: "ar-en-grammar-gender-agreement-sentences"
+kind: "layer"
+core: "ar-grammar-gender-agreement-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Masculine and feminine in sentences"
+license: "CC-BY-SA-4.0"
+description: "18 short sentences that show masculine and feminine: a noun with its adjective, he and she, and you to a man or a woman. Each pair changes one word. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "ar-4050":
+    native: "This is a new book."
+    notes:
+      "n1": "كتاب (kitāb), book, is masculine, so هذا (hādhā) and the adjective جديد (jadīd) have no ending."
+    bases:
+      "هذا": "this"
+      "كتاب": "book"
+      "جديد": "new"
+  "ar-4051":
+    native: "This is a new room."
+    notes:
+      "n1": "غرفة (ghurfa), room, is feminine, so هذه (hādhihi) and the adjective جديدة (jadīda) take the feminine ending ة (tāʾ marbūṭa)."
+    bases:
+      "هذه": "this (feminine)"
+      "جديدة": "new"
+  "ar-4052":
+    native: "The dog is big."
+    notes:
+      "n1": "كلب (kalb), dog, is masculine, so the adjective كبير (kabīr) is masculine; الكلب (al-kalb) is كلب (kalb) with the article ال (al)."
+    bases:
+      "كبير": "big"
+  "ar-4053":
+    native: "The room is big."
+    notes:
+      "n1": "غرفة (ghurfa), room, is feminine, so the adjective is كبيرة (kabīra); الغرفة (al-ghurfa) is غرفة (ghurfa) with the article ال (al)."
+    bases:
+      "كبيرة": "big"
+  "ar-4054":
+    native: "The boy is small."
+    notes:
+      "n1": "ولد (walad), boy, is masculine, so the adjective is صغير (ṣaghīr); الولد (al-walad) is ولد (walad) with the article ال (al)."
+    bases:
+      "صغير": "small"
+  "ar-4055":
+    native: "The sun is hot."
+    notes:
+      "n1": "شمس (shams), sun, is feminine in Arabic, so the adjective is حارة (ḥārra); الشمس (ash-shams) is شمس (shams) with the article ال (al), whose ل (lām) is not said before the sun letter ش (shīn)."
+    bases:
+      "حارة": "hot"
+  "ar-4056":
+    native: "The milk is cold."
+    notes:
+      "n1": "حليب (ḥalīb), milk, is masculine, so the adjective is بارد (bārid); الحليب (al-ḥalīb) is حليب (ḥalīb) with the article ال (al)."
+    bases:
+      "بارد": "cold"
+  "ar-4057":
+    native: "The water is cold."
+    notes:
+      "n1": "ماء (māʾ), water, is masculine, so the adjective is بارد (bārid); الماء (al-māʾ) is ماء (māʾ) with the article ال (al)."
+    bases:
+      "بارد": "cold"
+  "ar-4058":
+    native: "He is happy."
+    notes:
+      "n1": "هو (huwa), he, takes the masculine adjective سعيد (saʿīd)."
+    bases:
+      "هو": "he"
+      "سعيد": "happy"
+  "ar-4059":
+    native: "She is happy."
+    notes:
+      "n1": "هي (hiya), she, takes the feminine adjective سعيدة (saʿīda)."
+    bases:
+      "هي": "she"
+      "سعيدة": "happy"
+  "ar-4060":
+    native: "Are you happy? (to a man)"
+    notes:
+      "n1": "أنت (anta), you to a man, takes the masculine adjective سعيد (saʿīd)."
+    bases:
+      "سعيد": "happy"
+  "ar-4061":
+    native: "Are you happy? (to a woman)"
+    notes:
+      "n1": "أنت (anti), you to a woman, is spelled the same as to a man; the feminine adjective سعيدة (saʿīda) shows who is spoken to."
+    bases:
+      "سعيدة": "happy"
+  "ar-4062":
+    native: "This is a good teacher. (male)"
+    notes:
+      "n1": "معلم (muʿallim) is a male teacher, so the adjective جيد (jayyid) is masculine."
+    bases:
+      "هذا": "this"
+      "معلم": "teacher"
+  "ar-4063":
+    native: "This is a good teacher. (female)"
+    notes:
+      "n1": "معلمة (muʿallima) is a female teacher, so the adjective جيدة (jayyida) is feminine."
+    bases:
+      "هذه": "this (feminine)"
+      "معلمة": "teacher"
+  "ar-4064":
+    native: "This is a good friend. (male)"
+    notes:
+      "n1": "صديق (ṣadīq) is a male friend, so the adjective جيد (jayyid) is masculine."
+    bases:
+      "هذا": "this"
+      "صديق": "friend"
+  "ar-4065":
+    native: "This is a good friend. (female)"
+    notes:
+      "n1": "صديقة (ṣadīqa) is a female friend, so the adjective جيدة (jayyida) is feminine."
+    bases:
+      "هذه": "this (feminine)"
+      "صديقة": "friend"
+  "ar-4066":
+    native: "He is a doctor."
+    notes:
+      "n1": "طبيب (ṭabīb) is a male doctor. There is no word for is here: هو طبيب (huwa ṭabīb) is simply he and doctor."
+    bases:
+      "هو": "he"
+      "طبيب": "doctor"
+  "ar-4067":
+    native: "She is a doctor."
+    notes:
+      "n1": "طبيبة (ṭabība) is a female doctor: the feminine ending ة (tāʾ marbūṭa) is added to طبيب (ṭabīb)."
+    bases:
+      "هي": "she"
+      "طبيبة": "doctor"

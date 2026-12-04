@@ -1,0 +1,421 @@
+schema: 1
+id: "ar-en-quantities"
+kind: "layer"
+core: "ar-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic quantities"
+license: "CC-BY-SA-4.0"
+description: "How much and how many in Modern Standard Arabic: all, some, many, half, a cup, a kilo, full and empty. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1700":
+    native: "all; every"
+    notes:
+      "n1": "Before a singular noun with no article it means every; before a noun with the article it means all: كل الخبز (kull al-khubz) all the bread."
+    examples:
+      "كل ولد هنا.":
+        native: "Every boy is here."
+        bases:
+          "كل": "all; every"
+          "هنا": "here"
+      "أنا آكل كل الخبز.":
+        native: "I eat all the bread."
+        bases:
+          "آكل": "to eat"
+          "كل": "all; every"
+          "الخبز": "bread"
+  "ar-1701":
+    native: "some"
+    notes:
+      "n1": "It is a noun used as a word for some, and the next word is in the possessive: بعض الخبز (baʿḍ al-khubz) some of the bread."
+    examples:
+      "بعض الأولاد هنا.":
+        native: "Some of the boys are here."
+        bases:
+          "بعض": "some"
+          "الأولاد": "boy"
+          "هنا": "here"
+      "أنا آكل بعض الخبز.":
+        native: "I eat some of the bread."
+        bases:
+          "آكل": "to eat"
+          "بعض": "some"
+          "الخبز": "bread"
+  "ar-1702":
+    native: "many; much"
+    notes:
+      "n1": "Feminine: كثيرة (kathīra). It comes after the noun it describes: ماء كثير (māʾ kathīr) a lot of water."
+    examples:
+      "عندي ماء كثير.":
+        native: "I have a lot of water."
+        bases:
+          "عندي": "at; with (to have)"
+          "كثير": "many; much"
+      "هنا ناس كثيرون.":
+        native: "There are many people here."
+        bases:
+          "هنا": "here"
+          "كثيرون": "many; much"
+  "ar-1703":
+    native: "few; little"
+    notes:
+      "n1": "Feminine: قليلة (qalīla)."
+    examples:
+      "عندي ماء قليل.":
+        native: "I have little water."
+        bases:
+          "عندي": "at; with (to have)"
+          "قليل": "few; little"
+      "الخبز قليل.":
+        native: "The bread is little."
+        bases:
+          "الخبز": "bread"
+          "قليل": "few; little"
+  "ar-1704":
+    native: "more"
+    notes:
+      "n1": "The form of more is the same for men and women."
+    examples:
+      "أريد أكثر.":
+        native: "I want more."
+        bases:
+          "أريد": "to want"
+          "أكثر": "more"
+      "أنا أحب القهوة أكثر.":
+        native: "I like coffee more."
+        bases:
+          "أحب": "to love"
+          "القهوة": "coffee"
+          "أكثر": "more"
+  "ar-1705":
+    native: "less"
+    notes:
+      "n1": "أقل (aqall) has no other form to learn at this level."
+    examples:
+      "أريد أقل.":
+        native: "I want less."
+        bases:
+          "أريد": "to want"
+          "أقل": "less"
+      "أنا أشرب أقل.":
+        native: "I drink less."
+        bases:
+          "أشرب": "to drink"
+          "أقل": "less"
+  "ar-1706":
+    native: "half"
+    notes:
+      "n1": "Plural: أنصاف (anṣāf). Used with a noun after it: نصف كتاب (niṣf kitāb) half a book."
+    examples:
+      "أريد نصف الخبز.":
+        native: "I want half of the bread."
+        bases:
+          "أريد": "to want"
+          "نصف": "half"
+          "الخبز": "bread"
+      "أنا آكل نصف التين.":
+        native: "I eat half of the figs."
+        bases:
+          "آكل": "to eat"
+          "نصف": "half"
+          "التين": "fig; figs"
+  "ar-1707":
+    native: "quarter"
+    notes:
+      "n1": "Plural: أرباع (arbāʿ)."
+    examples:
+      "أريد ربع الخبز.":
+        native: "I want a quarter of the bread."
+        bases:
+          "أريد": "to want"
+          "ربع": "quarter"
+          "الخبز": "bread"
+      "أنا آكل ربع التين.":
+        native: "I eat a quarter of the figs."
+        bases:
+          "آكل": "to eat"
+          "ربع": "quarter"
+          "التين": "fig; figs"
+  "ar-1708":
+    native: "third"
+    notes:
+      "n1": "Plural: أثلاث (athlāth)."
+    examples:
+      "أريد ثلث الخبز.":
+        native: "I want a third of the bread."
+        bases:
+          "أريد": "to want"
+          "ثلث": "third"
+          "الخبز": "bread"
+      "أنا آكل ثلث التين.":
+        native: "I eat a third of the figs."
+        bases:
+          "آكل": "to eat"
+          "ثلث": "third"
+          "التين": "fig; figs"
+  "ar-1709":
+    native: "piece"
+    notes:
+      "n1": "Plural: قطع (qiṭaʿ)."
+    examples:
+      "أريد قطعة خبز.":
+        native: "I want a piece of bread."
+        bases:
+          "أريد": "to want"
+          "قطعة": "piece"
+      "هذه قطعة جيدة.":
+        native: "This is a good piece."
+        bases:
+          "قطعة": "piece"
+          "جيدة": "good"
+  "ar-1710":
+    native: "cup; mug"
+    notes:
+      "n1": "Plural: أكواب (akwāb)."
+    examples:
+      "أريد كوب ماء.":
+        native: "I want a cup of water."
+        bases:
+          "أريد": "to want"
+          "كوب": "cup; mug"
+      "هذا كوب شاي.":
+        native: "This is a cup of tea."
+        bases:
+          "كوب": "cup; mug"
+          "شاي": "tea"
+  "ar-1711":
+    native: "glass"
+    notes:
+      "n1": "Plural: كؤوس (kuʾūs). A drinking glass; the word is also used for a cup in sport, like the World Cup: كأس العالم (kaʾs al-ʿālam)."
+    examples:
+      "أريد كأس حليب.":
+        native: "I want a glass of milk."
+        bases:
+          "أريد": "to want"
+          "كأس": "glass"
+      "هذا كأس ماء.":
+        native: "This is a glass of water."
+        bases:
+          "كأس": "glass"
+  "ar-1712":
+    native: "bottle"
+    notes:
+      "n1": "With the article: الزجاجة (az-zujāja), the bottle."
+    examples:
+      "أريد زجاجة ماء.":
+        native: "I want a bottle of water."
+        bases:
+          "أريد": "to want"
+          "زجاجة": "bottle"
+      "هذه زجاجة زيت.":
+        native: "This is a bottle of oil."
+        bases:
+          "زجاجة": "bottle"
+  "ar-1713":
+    native: "box; can"
+    notes:
+      "n1": "Plural: علب (reading ʿulab)."
+    examples:
+      "أريد علبة شاي.":
+        native: "I want a box of tea."
+        bases:
+          "أريد": "to want"
+          "علبة": "box; can"
+          "شاي": "tea"
+      "هذه علبة قهوة.":
+        native: "This is a box of coffee."
+        bases:
+          "علبة": "box; can"
+          "قهوة": "coffee"
+  "ar-1714":
+    native: "kilo"
+    notes:
+      "n1": "With the article: الكيلو (al-kīlū), the kilo. Short for كيلوغرام (kīlūghrām) kilogram; it takes the noun after it like كوب (kūb): كيلو خبز (kīlū khubz) a kilo of bread."
+    examples:
+      "أريد كيلو خبز.":
+        native: "I want a kilo of bread."
+        bases:
+          "أريد": "to want"
+          "كيلو": "kilo"
+      "عندي كيلو تين.":
+        native: "I have a kilo of figs."
+        bases:
+          "عندي": "at; with (to have)"
+          "كيلو": "kilo"
+  "ar-1715":
+    native: "litre"
+    notes:
+      "n1": "With the article: اللتر (al-litr), the litre."
+    examples:
+      "أريد لتر ماء.":
+        native: "I want a litre of water."
+        bases:
+          "أريد": "to want"
+          "لتر": "litre"
+      "عندي لتر حليب.":
+        native: "I have a litre of milk."
+        bases:
+          "عندي": "at; with (to have)"
+          "لتر": "litre"
+  "ar-1716":
+    native: "metre"
+    notes:
+      "n1": "Plural: أمتار (amtār)."
+    examples:
+      "هذا متر.":
+        native: "This is a metre."
+        bases:
+          "متر": "metre"
+      "عندي متر.":
+        native: "I have a metre."
+        bases:
+          "عندي": "at; with (to have)"
+          "متر": "metre"
+  "ar-1717":
+    native: "full"
+    notes:
+      "n1": "Feminine: مليئة (malīʾa)."
+    examples:
+      "الكأس مليء.":
+        native: "The glass is full."
+        bases:
+          "الكأس": "glass"
+          "مليء": "full"
+      "الكوب مليء.":
+        native: "The cup is full."
+        bases:
+          "الكوب": "cup; mug"
+          "مليء": "full"
+  "ar-1718":
+    native: "empty"
+    notes:
+      "n1": "Feminine: فارغة (fārigha)."
+    examples:
+      "الكأس فارغ.":
+        native: "The glass is empty."
+        bases:
+          "الكأس": "glass"
+          "فارغ": "empty"
+      "الكوب فارغ.":
+        native: "The cup is empty."
+        bases:
+          "الكوب": "cup; mug"
+          "فارغ": "empty"
+  "ar-1719":
+    native: "enough"
+    notes:
+      "n1": "The final ي (ī) is dropped in the plain form kāf, and comes back with an ending: كافية (kāfiya) is the feminine."
+    examples:
+      "هذا كاف.":
+        native: "This is enough."
+        bases:
+          "كاف": "enough"
+      "الماء كاف.":
+        native: "The water is enough."
+        bases:
+          "الماء": "water"
+          "كاف": "enough"
+  "ar-1720":
+    native: "number; quantity"
+    notes:
+      "n1": "Plural: أعداد (aʿdād). Used for a count of things, unlike رقم (raqam), the written figure."
+    examples:
+      "ما هذا العدد؟":
+        native: "What is this number?"
+        bases:
+          "العدد": "number; quantity"
+      "أين العدد؟":
+        native: "Where is the number?"
+        bases:
+          "العدد": "number; quantity"
+  "ar-1721":
+    native: "group"
+    notes:
+      "n1": "Plural: مجموعات (majmūʿāt)."
+    examples:
+      "هذه مجموعة جيدة.":
+        native: "This is a good group."
+        bases:
+          "مجموعة": "group"
+          "جيدة": "good"
+      "أين المجموعة؟":
+        native: "Where is the group?"
+        bases:
+          "المجموعة": "group"
+  "ar-1722":
+    native: "thing; something"
+    notes:
+      "n1": "Plural: أشياء (ashyāʾ)."
+    examples:
+      "هذا شيء جيد.":
+        native: "This is a good thing."
+        bases:
+          "شيء": "thing; something"
+      "عندي شيء.":
+        native: "I have something."
+        bases:
+          "عندي": "at; with (to have)"
+          "شيء": "thing; something"
+  "ar-1723":
+    native: "other; another"
+    notes:
+      "n1": "Feminine: أخرى (ukhrā). Feminine أخرى (ukhrā): غرفة أخرى (ghurfa ukhrā) another room."
+    examples:
+      "أريد قلماً آخر.":
+        native: "I want another pen."
+        bases:
+          "أريد": "to want"
+          "قلماً": "pen"
+          "آخر": "other; another"
+      "هذا كتاب آخر.":
+        native: "This is another book."
+        bases:
+          "كتاب": "book"
+          "آخر": "other; another"
+  "ar-1724":
+    native: "same; self"
+    notes:
+      "n1": "Plural: نفوس (nufūs). Feminine, although it has no ة (tāʾ marbūṭa) ending. Used before a noun for same: نفس الكتاب (nafs al-kitāb) the same book; also the soul."
+    examples:
+      "هذا نفس الكتاب.":
+        native: "This is the same book."
+        bases:
+          "نفس": "same; self"
+          "الكتاب": "book"
+      "أنا أشرب نفس القهوة.":
+        native: "I drink the same coffee."
+        bases:
+          "أشرب": "to drink"
+          "نفس": "same; self"
+          "القهوة": "coffee"
+  "ar-1725":
+    native: "whole; complete"
+    notes:
+      "n1": "Feminine: كاملة (kāmila)."
+    examples:
+      "هذا الكتاب كامل.":
+        native: "This book is complete."
+        bases:
+          "الكتاب": "book"
+          "كامل": "whole; complete"
+      "أنا آكل الخبز كاملاً.":
+        native: "I eat the whole bread."
+        bases:
+          "آكل": "to eat"
+          "الخبز": "bread"
+          "كاملاً": "whole; complete"
+  "ar-1726":
+    native: "extra"
+    notes:
+      "n1": "Feminine: زائدة (zāʾida)."
+    examples:
+      "هذا زائد.":
+        native: "This is extra."
+        bases:
+          "زائد": "extra"
+      "أريد خبزاً زائداً.":
+        native: "I want extra bread."
+        bases:
+          "أريد": "to want"
+          "خبزاً": "bread"
+          "زائداً": "extra"

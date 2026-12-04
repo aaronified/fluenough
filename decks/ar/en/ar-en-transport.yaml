@@ -1,0 +1,128 @@
+schema: 1
+id: "ar-en-transport"
+kind: "layer"
+core: "ar-transport"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic transport"
+license: "CC-BY-SA-4.0"
+description: "Car, bus, train, plane, bicycle, taxi, airport, station and ticket in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-2800":
+    native: "car"
+    notes:
+      "n1": "Plural: سيارات (sayyārāt)."
+    examples:
+      "هذه سيارة.":
+        native: "This is a car."
+        bases:
+          "سيارة": "car"
+      "أنا في السيارة.":
+        native: "I am in the car."
+        bases:
+          "السيارة": "car"
+  "ar-2801":
+    native: "bus"
+    notes:
+      "n1": "Plural: حافلات (ḥāfilāt)."
+    examples:
+      "أنا في الحافلة.":
+        native: "I am in the bus."
+        bases:
+          "الحافلة": "bus"
+      "هذه حافلة.":
+        native: "This is a bus."
+        bases:
+          "حافلة": "bus"
+  "ar-2802":
+    native: "train"
+    notes:
+      "n1": "Plural: قطارات (qiṭārāt)."
+    examples:
+      "هذا قطار.":
+        native: "This is a train."
+        bases:
+          "قطار": "train"
+      "أنا في القطار.":
+        native: "I am in the train."
+        bases:
+          "القطار": "train"
+  "ar-2803":
+    native: "plane"
+    notes:
+      "n1": "Plural: طائرات (ṭāʾirāt)."
+    examples:
+      "أنا في الطائرة.":
+        native: "I am in the plane."
+        bases:
+          "الطائرة": "plane"
+      "هذه طائرة.":
+        native: "This is a plane."
+        bases:
+          "طائرة": "plane"
+  "ar-2804":
+    native: "bicycle"
+    notes:
+      "n1": "Plural: دراجات (darrājāt)."
+    examples:
+      "هذه دراجة.":
+        native: "This is a bicycle."
+        bases:
+          "دراجة": "bicycle"
+      "أنا في الدراجة.":
+        native: "I am in the bicycle."
+        bases:
+          "الدراجة": "bicycle"
+  "ar-2805":
+    native: "taxi"
+    notes:
+      "n1": "Plural: تاكسيات (tāksiyāt)."
+    examples:
+      "أنا في التاكسي.":
+        native: "I am in the taxi."
+        bases:
+          "التاكسي": "taxi"
+      "هذا تاكسي.":
+        native: "This is a taxi."
+        bases:
+          "تاكسي": "taxi"
+  "ar-2806":
+    native: "airport"
+    notes:
+      "n1": "Plural: مطارات (maṭārāt)."
+    examples:
+      "هذا مطار.":
+        native: "This is an airport."
+        bases:
+          "مطار": "airport"
+      "أنا في المطار.":
+        native: "I am in the airport."
+        bases:
+          "المطار": "airport"
+  "ar-2807":
+    native: "station"
+    notes:
+      "n1": "Plural: محطات (maḥaṭṭāt)."
+    examples:
+      "أنا في المحطة.":
+        native: "I am in the station."
+        bases:
+          "المحطة": "station"
+      "هذه محطة.":
+        native: "This is a station."
+        bases:
+          "محطة": "station"
+  "ar-2808":
+    native: "ticket"
+    notes:
+      "n1": "Plural: تذاكر (tadhākir)."
+    examples:
+      "هذه تذكرة.":
+        native: "This is a ticket."
+        bases:
+          "تذكرة": "ticket"
+      "عندي تذكرة.":
+        native: "I have a ticket."
+        bases:
+          "عندي": "at; with (to have)"
+          "تذكرة": "ticket"

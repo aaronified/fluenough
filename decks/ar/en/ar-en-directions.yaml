@@ -1,0 +1,192 @@
+schema: 1
+id: "ar-en-directions"
+kind: "layer"
+core: "ar-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic directions"
+license: "CC-BY-SA-4.0"
+description: "Left, right, straight, the compass points, road, street, corner and map, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-2700":
+    native: "right"
+    notes:
+      "n1": "Plural: أيمن (aymun)."
+    examples:
+      "الكتاب على اليمين.":
+        native: "The book is on the right."
+        bases:
+          "الكتاب": "book"
+          "اليمين": "right"
+      "أنا أذهب إلى اليمين.":
+        native: "I go to the right."
+        bases:
+          "أذهب": "to go"
+          "اليمين": "right"
+  "ar-2701":
+    native: "left"
+    notes:
+      "n1": "With the article: اليسار (al-yasār), the left."
+    examples:
+      "الكتاب على اليسار.":
+        native: "The book is on the left."
+        bases:
+          "الكتاب": "book"
+          "اليسار": "left"
+      "أنا أذهب إلى اليسار.":
+        native: "I go to the left."
+        bases:
+          "أذهب": "to go"
+          "اليسار": "left"
+  "ar-2702":
+    native: "north"
+    notes:
+      "n1": "With the article: الشمال (ash-shamāl), the north."
+    examples:
+      "هو في الشمال.":
+        native: "He is in the north."
+        bases:
+          "الشمال": "north"
+      "أنا أذهب إلى الشمال.":
+        native: "I go to the north."
+        bases:
+          "أذهب": "to go"
+          "الشمال": "north"
+  "ar-2703":
+    native: "south"
+    notes:
+      "n1": "With the article: الجنوب (al-janūb), the south."
+    examples:
+      "هو في الجنوب.":
+        native: "He is in the south."
+        bases:
+          "الجنوب": "south"
+      "أنا أذهب إلى الجنوب.":
+        native: "I go to the south."
+        bases:
+          "أذهب": "to go"
+          "الجنوب": "south"
+  "ar-2704":
+    native: "east"
+    notes:
+      "n1": "With the article: الشرق (ash-sharq), the east."
+    examples:
+      "الشمس في الشرق.":
+        native: "The sun is in the east."
+        bases:
+          "الشمس": "sun"
+          "الشرق": "east"
+      "أنا أذهب إلى الشرق.":
+        native: "I go to the east."
+        bases:
+          "أذهب": "to go"
+          "الشرق": "east"
+  "ar-2705":
+    native: "west"
+    notes:
+      "n1": "With the article: الغرب (al-gharb), the west."
+    examples:
+      "الشمس في الغرب.":
+        native: "The sun is in the west."
+        bases:
+          "الشمس": "sun"
+          "الغرب": "west"
+      "أنا أذهب إلى الغرب.":
+        native: "I go to the west."
+        bases:
+          "أذهب": "to go"
+          "الغرب": "west"
+  "ar-2706":
+    native: "road"
+    notes:
+      "n1": "Plural: طرق (ṭuruq)."
+    examples:
+      "هذا طريق.":
+        native: "This is a road."
+        bases:
+          "طريق": "road"
+      "أين الطريق؟":
+        native: "Where is the road?"
+        bases:
+          "الطريق": "road"
+  "ar-2707":
+    native: "street"
+    notes:
+      "n1": "Plural: شوارع (shawāriʿ)."
+    examples:
+      "أين الشارع؟":
+        native: "Where is the street?"
+        bases:
+          "الشارع": "street"
+      "هذا شارع.":
+        native: "This is a street."
+        bases:
+          "شارع": "street"
+  "ar-2708":
+    native: "corner"
+    notes:
+      "n1": "Plural: زوايا (zawāyā)."
+    examples:
+      "هذه زاوية.":
+        native: "This is a corner."
+        bases:
+          "زاوية": "corner"
+      "أين الزاوية؟":
+        native: "Where is the corner?"
+        bases:
+          "الزاوية": "corner"
+  "ar-2709":
+    native: "map"
+    notes:
+      "n1": "Plural: خرائط (kharāʾiṭ)."
+    examples:
+      "أين الخريطة؟":
+        native: "Where is the map?"
+        bases:
+          "الخريطة": "map"
+      "هذه خريطة.":
+        native: "This is a map."
+        bases:
+          "خريطة": "map"
+  "ar-2710":
+    native: "direction"
+    notes:
+      "n1": "Plural: اتجاهات (ittijāhāt)."
+    examples:
+      "هذا اتجاه.":
+        native: "This is a direction."
+        bases:
+          "اتجاه": "direction"
+      "أين الاتجاه؟":
+        native: "Where is the direction?"
+        bases:
+          "الاتجاه": "direction"
+  "ar-2711":
+    native: "straight"
+    notes:
+      "n1": "Feminine: مستقيمة (mustaqīma)."
+    examples:
+      "هذه غرفة مستقيمة.":
+        native: "This is a straight room."
+        bases:
+          "مستقيمة": "straight"
+      "هذا كتاب مستقيم.":
+        native: "This is a straight book."
+        bases:
+          "كتاب": "book"
+          "مستقيم": "straight"
+  "ar-2712":
+    native: "far"
+    notes:
+      "n1": "Feminine: بعيدة (baʿīda)."
+    examples:
+      "الكتاب بعيد.":
+        native: "The book is far."
+        bases:
+          "الكتاب": "book"
+          "بعيد": "far"
+      "الغرفة بعيدة.":
+        native: "The room is far."
+        bases:
+          "الغرفة": "room"
+          "بعيدة": "far"
