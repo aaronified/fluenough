@@ -169,8 +169,8 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg), strict_tr(cfg))
-    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg), strict_tr(cfg))
+        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg))
+    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg))
     if e.get("sx") and e.get("ex"):
         err.add(f"{where}: a sensitive entry carries Tatoeba examples")
     for j, row in enumerate(e.get("fm") or []):
@@ -378,7 +378,43 @@ def validate_all(root: Path) -> int:
     return 1 if bad else 0
 
 
+def audit_blocklist(root: Path, out=print) -> int:
+    """Non-failing audit: every pack's example sentences (the language's and
+    the translation) against the language config's block lists and
+    `dictionary_block_en.yaml`. The block lists apply when entries are built;
+    the pack gate does not re-check shipped packs against them, so a list that
+    grew later never fails `--all`. Prints, per language, the hit count and up
+    to 5 (entry id, text). Always returns 0."""
+    for folder in sorted(p for p in root.iterdir() if (p / "manifest.json").is_file()):
+        try:
+            cfg = dl.load_config(folder.name)
+            pack = dp.Pack(folder)
+        except (dl.ConfigError, dp.PackError) as e:
+            out(f"audit {folder.name}: skipped ({e})")
+            continue
+        blocker = dl.Blocker(cfg)
+        hits: list[str] = []
+        total = 0
+        for shard in pack.manifest["entries"]:
+            for line in pack._lines(shard["f"]):
+                e = json.loads(line)
+                exs = list(e.get("ex") or []) + [x for s in e.get("s", []) for x in s.get("ex") or []]
+                for x in exs:
+                    why = blocker.reason(x.get("t", ""), "t") or blocker.reason(x.get("tr", ""), "tr")
+                    if why:
+                        total += 1
+                        if len(hits) < 5:
+                            hits.append(f"{e['h']}#{e['p']}: {x.get('t', '')} / {x.get('tr', '')} ({why})")
+            pack._cache.clear()
+        out(f"audit {folder.name}: {total} example(s) hit the block lists")
+        for h in hits:
+            out(f"  {h}")
+    return 0
+
+
 def main(argv: list[str]) -> int:
+    if len(argv) == 2 and argv[0] == "--audit-blocklist":
+        return audit_blocklist(Path(argv[1]))
     if len(argv) == 2 and argv[0] == "--all":
         return validate_all(Path(argv[1]))
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])

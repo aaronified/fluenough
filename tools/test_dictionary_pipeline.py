@@ -1650,5 +1650,37 @@ class BlockListBatchTest(unittest.TestCase):
         self.assertIsNone(self.b.reason("Una butt de vino.", "t"))
 
 
+class BlocklistAuditTest(unittest.TestCase):
+    """The block lists apply at build time; a shipped pack that holds a hit
+    does not fail the pack gate, and the audit reports it."""
+
+    def make(self, root: Path):
+        cfg = dl.load_config("es")
+        entries = [{"id": "casa#noun", "h": "casa", "p": "noun", "s": [{"g": "house", "ex": [
+                        {"t": "Mi casa.", "tr": "My bastard house.", "s": "w"}]}]},
+                   {"id": "mesa#noun", "h": "mesa", "p": "noun", "s": [{"g": "table"}]}]
+        db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, root / "es")
+        return cfg
+
+    def test_the_pack_gate_does_not_fail_on_a_block_list_hit_but_the_entry_gate_does(self):
+        with tempfile.TemporaryDirectory() as d:
+            cfg = self.make(Path(d))
+            err, _ = dv.validate_pack(dict(cfg, checks=[]), Path(d) / "es")
+            self.assertEqual(err.items, [])
+            entries = [{"id": "casa#noun", "h": "casa", "p": "noun", "s": [{"g": "house", "ex": [
+                {"t": "Mi casa.", "tr": "My bastard house.", "s": "w"}]}]}]
+            err, _ = dv.validate_entries(cfg, entries)
+            self.assertTrue(any("which no example may" in i for i in err.items))
+
+    def test_the_audit_lists_the_hit_and_always_exits_zero(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.make(Path(d))
+            lines: list[str] = []
+            self.assertEqual(dv.audit_blocklist(Path(d), lines.append), 0)
+            self.assertEqual(lines[0], "audit es: 1 example(s) hit the block lists")
+            self.assertIn("casa#noun: Mi casa. / My bastard house.", lines[1])
+            self.assertEqual(dv.main(["--audit-blocklist", d]), 0)
+
+
 if __name__ == "__main__":
     unittest.main()
