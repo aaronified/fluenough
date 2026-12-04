@@ -5,6 +5,10 @@ import '../review/fix_text.dart' show nfc;
 import 'dictionary_entry.dart';
 import 'pack_reader.dart';
 
+/// How a card has a word: it is the word, or holds it in a phrase or in a
+/// sentence (four words or more, or a card that is rearranged).
+enum CardFit { word, phrase, sentence }
+
 /// Where the learner stands with the words of a language, by spelling, for
 /// the dictionary's pills (docs/mockups/dictionary.md, "What the pills
 /// mean"): the app's own [MasteryLevel], read through [RecentAnswers] from
@@ -15,6 +19,10 @@ import 'pack_reader.dart';
 /// `target_scripts` spellings, NFC. A word in several decks takes its best
 /// standing, and the forms of a word count for the word they are a form of
 /// ([Unlocks.baseOf]), as the unlock gate counts them.
+///
+/// A word that only occurs inside a card's phrase or sentence, or is the
+/// written base of a card, is in the decks but is never more than New: its
+/// level comes only from a card whose whole spelling is that word.
 class DictionaryStanding {
   /// The standing of the words of [cards] (one language's), from [answers].
   DictionaryStanding(Iterable<Card> cards, RecentAnswers answers) {
@@ -23,6 +31,10 @@ class DictionaryStanding {
     for (final card in all) {
       final level = answers.of(card.id).level;
       _credit(card, level);
+      for (final base in card.bases) {
+        final written = base.base;
+        if (written != null) _creditInside(written, null);
+      }
       final base = Unlocks.baseOf(card);
       final baseCard = base == card.id ? null : byId[base];
       if (baseCard != null) _credit(baseCard, level);
@@ -31,6 +43,10 @@ class DictionaryStanding {
 
   final Map<String, MasteryLevel> _byWord = <String, MasteryLevel>{};
   final Map<String, List<Card>> _cardsOf = <String, List<Card>>{};
+
+  /// The cards whose text contains a word without being that word, by word.
+  final Map<String, List<({Card card, CardFit fit})>> _inside =
+      <String, List<({Card card, CardFit fit})>>{};
 
   void _credit(Card card, MasteryLevel level) {
     for (final spelling in <String>[
@@ -42,26 +58,91 @@ class DictionaryStanding {
       final old = _byWord[word];
       if (old == null || level.index > old.index) _byWord[word] = level;
       (_cardsOf[word] ??= <Card>[]).add(card);
+      _creditInside(spelling, card);
     }
   }
+
+  /// Credits each word [spelling] is written with (see [tokensOf]) as in the
+  /// decks, at New unless a card that is the word gives it a level. [card],
+  /// when given, is listed under each word it contains.
+  void _creditInside(String spelling, Card? card) {
+    final tokens = tokensOf(spelling);
+    final whole = nfc(spelling.trim().toLowerCase());
+    final fit = tokens.length < 4 && !(card?.rearranges ?? false)
+        ? CardFit.phrase
+        : CardFit.sentence;
+    for (final token in tokens) {
+      if (token == whole && card != null) continue;
+      _byWord.putIfAbsent(token, () => MasteryLevel.fresh);
+      if (card == null) continue;
+      final list = _inside[token] ??= <({Card card, CardFit fit})>[];
+      if (!list.any(
+        (e) => e.card.id == card.id && e.card.deckId == card.deckId,
+      )) {
+        list.add((card: card, fit: fit));
+      }
+    }
+  }
+
+  /// The words [spelling] is written with: split on white space, punctuation
+  /// and symbols (apostrophes and hyphens included, in any script), NFC and
+  /// lower case, none empty. A spelling written without spaces is one token.
+  static List<String> tokensOf(String spelling) => <String>[
+    for (final part in nfc(spelling).split(_separators))
+      if (part.isNotEmpty) nfc(part.toLowerCase()),
+  ];
+
+  static final RegExp _separators = RegExp(
+    r'[\s\p{P}\p{S}]+',
+    unicode: true,
+  );
 
   /// The standing of [word] (as a deck spells it), or null for a word that is
   /// in no deck, which has no pill.
   MasteryLevel? ofWord(String word) => _byWord[nfc(word.trim())];
 
-  /// The cards of the decks that spell [entry]'s headword, or its other-script
-  /// headword: where a deck's notes and examples for the word come from.
-  List<Card> cardsOf(DictionaryEntry entry) => <Card>{
-    for (final spelling in <String>{entry.headword, ...entry.otherForms})
-      ...?_cardsOf[nfc(spelling)],
-  }.toList();
+  /// The spellings of [entry] as the standing keys them.
+  Set<String> _spellingsOf(DictionaryEntry entry) => <String>{
+    for (final spelling in <String>{entry.headword, ...entry.otherForms}) ...[
+      nfc(spelling),
+      nfc(spelling.toLowerCase()),
+    ],
+  };
+
+  /// Every card that has [entry]'s word, with how: the cards that are the
+  /// word first, then the cards that hold it in a phrase, then in a
+  /// sentence, each card once.
+  List<({Card card, CardFit fit})> cardsContaining(DictionaryEntry entry) {
+    final seen = <String>{};
+    bool fresh(Card c) => seen.add('${c.deckId}/${c.id}');
+    final spellings = _spellingsOf(entry);
+    final found = <({Card card, CardFit fit})>[
+      for (final s in spellings)
+        for (final c in _cardsOf[s] ?? const <Card>[])
+          if (fresh(c)) (card: c, fit: CardFit.word),
+    ];
+    final inside = <({Card card, CardFit fit})>[
+      for (final s in spellings)
+        for (final e in _inside[s] ?? const <({Card card, CardFit fit})>[])
+          if (fresh(e.card)) e,
+    ];
+    for (final fit in <CardFit>[CardFit.phrase, CardFit.sentence]) {
+      found.addAll(inside.where((e) => e.fit == fit));
+    }
+    return found;
+  }
+
+  /// The cards of [cardsContaining], without how.
+  List<Card> cardsOf(DictionaryEntry entry) => <Card>[
+    for (final e in cardsContaining(entry)) e.card,
+  ];
 
   /// The standing of [entry]: the best of its spellings', or null when it is
   /// in no deck.
   MasteryLevel? ofEntry(DictionaryEntry entry) {
     MasteryLevel? best;
-    for (final spelling in <String>{entry.headword, ...entry.otherForms}) {
-      final level = _byWord[nfc(spelling)];
+    for (final spelling in _spellingsOf(entry)) {
+      final level = _byWord[spelling];
       if (level != null && (best == null || level.index > best.index)) {
         best = level;
       }

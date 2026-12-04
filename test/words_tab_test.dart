@@ -62,6 +62,9 @@ void main() {
       find.text(l10n.wordsPillWithCount(l10n.wordsPillAll, '3')),
       findsOneWidget,
     );
+    // The pill says what it counts: words that appear in the decks.
+    expect(l10n.wordsPillInDecks, 'Matched in decks');
+    expect(onWords(find.textContaining(l10n.wordsPillInDecks)), findsOneWidget);
   });
 
   testWidgets('searching by the reading finds the Bengali word', (

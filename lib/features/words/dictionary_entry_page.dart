@@ -1,16 +1,19 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
 import '../../app/unlocks.dart';
 import '../../core/dictionary/dictionary_entry.dart';
 import '../../core/dictionary/dictionary_standing.dart';
 import '../../core/dictionary/pack_reader.dart';
 import '../../core/feedback/content_report.dart';
+import '../../core/models/card.dart';
 import '../../l10n/app_localizations.dart';
+import '../review/review_sheets.dart' show CardFace;
 import '../../ui/theme.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/content_report.dart';
@@ -132,6 +135,8 @@ class _EntryViewState extends State<_EntryView> {
 
   DictionaryStanding? _standing;
   String? _standingKey;
+  bool _allCards = false;
+  static const int _shownCards = 5;
 
   /// The learner's standing with the words of the decks, worked out again
   /// only when the answers or the decks change, not on each build.
@@ -221,7 +226,7 @@ class _EntryViewState extends State<_EntryView> {
     final manifest = loaded.reader.manifest;
     final standing = _standingOf(state);
     final level = standing.ofEntry(entry);
-    final inDecks = standing.cardsOf(entry);
+    final inDecks = standing.cardsContaining(entry);
     final muted = theme.textTheme.bodyMedium!.copyWith(
       color: scheme.onSurfaceVariant,
     );
@@ -408,13 +413,30 @@ class _EntryViewState extends State<_EntryView> {
                 ),
             ]),
           if (inDecks.isNotEmpty)
-            section(l10n.wordsEntryInDecks, <Widget>[
-              for (final card in inDecks.take(5))
-                Padding(
-                  padding: const EdgeInsetsDirectional.only(bottom: 4),
-                  child: Text(card.native, style: theme.textTheme.bodyMedium),
-                ),
-            ]),
+            section(
+              l10n.wordsEntryInDecks(wordCount(l10n, inDecks.length)),
+              <Widget>[
+                for (final found
+                    in _allCards ? inDecks : inDecks.take(_shownCards))
+                  _CardRow(
+                    card: found.card,
+                    fit: found.fit,
+                    word: entry.headword,
+                    deck: state.deckById(found.card.deckId),
+                  ),
+                if (inDecks.length > _shownCards)
+                  TextButton(
+                    onPressed: () => setState(() => _allCards = !_allCards),
+                    child: Text(
+                      _allCards
+                          ? l10n.wordsEntryShowFewer
+                          : l10n.wordsEntryShowAll(
+                              wordCount(l10n, inDecks.length),
+                            ),
+                    ),
+                  ),
+              ],
+            ),
           if (entry.examples.isNotEmpty)
             section(l10n.wordsEntryExamples, <Widget>[
               for (final e in entry.examples)
@@ -484,6 +506,109 @@ class _EntryViewState extends State<_EntryView> {
               ),
           ]),
         ],
+      ),
+    );
+  }
+}
+
+/// A deck card that is, or holds, the entry's word: its text with the word
+/// in bold, its meaning, and the deck and how it has the word. Opens the card.
+class _CardRow extends StatelessWidget {
+  const _CardRow({
+    required this.card,
+    required this.fit,
+    required this.word,
+    required this.deck,
+  });
+
+  final Card card;
+  final CardFit fit;
+  final String word;
+  final DeckEntry? deck;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final muted = theme.textTheme.bodySmall!.copyWith(
+      color: theme.colorScheme.onSurfaceVariant,
+    );
+    final deckName = deck?.deck.name ?? card.deckId;
+    final fitName = switch (fit) {
+      CardFit.word => l10n.wordsCardFitWord,
+      CardFit.phrase => l10n.wordsCardFitPhrase,
+      CardFit.sentence => l10n.wordsCardFitSentence,
+    };
+    final text = card.target;
+    final at = text.toLowerCase().indexOf(word.toLowerCase());
+    final style = theme.textTheme.bodyLarge!;
+    final bold = style.copyWith(fontWeight: FontWeight.w700);
+    return Semantics(
+      button: deck != null,
+      excludeSemantics: true,
+      label: l10n.wordsCardRow(text, deckName),
+      child: InkWell(
+        onTap: deck == null ? null : () => _open(context),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.symmetric(vertical: 6),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              // Lower-casing can change a text's length in a few scripts;
+              // then the word is simply not marked.
+              if (at >= 0 &&
+                  text.toLowerCase().length == text.length &&
+                  at + word.length <= text.length)
+                Text.rich(
+                  TextSpan(
+                    style: style,
+                    children: <InlineSpan>[
+                      TextSpan(text: text.substring(0, at)),
+                      TextSpan(
+                        text: text.substring(at, at + word.length),
+                        style: bold,
+                      ),
+                      TextSpan(text: text.substring(at + word.length)),
+                    ],
+                  ),
+                )
+              else
+                Text(text, style: style),
+              Text(card.native, style: theme.textTheme.bodyMedium),
+              Text(l10n.wordsCardMeta(fitName, deckName), style: muted),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  void _open(BuildContext context) {
+    final entry = deck!;
+    final l10n = AppLocalizations.of(context)!;
+    showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      useSafeArea: true,
+      builder: (sheet) => SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 24),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              CardFace(card: card, language: entry.language),
+              const SizedBox(height: 16),
+              TextButton(
+                onPressed: () {
+                  Navigator.of(sheet).pop();
+                  AppNavigator.openDeck(context, entry.id);
+                },
+                child: Text(l10n.wordsCardOpenDeck),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }

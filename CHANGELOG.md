@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Words tab counts the words in your decks properly.** The "In my decks" filter is now "Matched in decks" and also counts words that appear inside your phrases and sentences, a word that only appears there stays New, and a word's page lists every card that has it.
+
 ## [0.14.0] - 2026-12-04
 
 - **Look up any word.** A new Words tab holds a dictionary for the language you are learning, with meanings, examples and forms, and tells you which words are New, Learning or Known; download each dictionary from the tab or from Settings, Dictionaries.

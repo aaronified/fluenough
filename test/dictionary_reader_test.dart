@@ -303,6 +303,105 @@ void main() {
       },
     );
 
+    group('a word inside a phrase or sentence', () {
+      Card card(String id, String target, {List<CardBase>? bases}) => Card(
+        id: id,
+        deckId: 'es-core',
+        target: target,
+        native: id,
+        bases: bases ?? const <CardBase>[],
+      );
+
+      test('is in the decks at New, however much the sentence is known', () {
+        final progress = MemoryProgress();
+        answer(progress, 'es-0001', <int>[4, 4, 4]); // known sentence
+        final standing = DictionaryStanding(<Card>[
+          card('es-0001', 'el desayuno es bueno'),
+        ], RecentAnswers(progress.log));
+        expect(standing.ofWord('desayuno'), MasteryLevel.fresh);
+        expect(standing.ofWord('el'), MasteryLevel.fresh);
+        expect(standing.ofWord('bueno'), MasteryLevel.fresh);
+        expect(standing.ofWord('nothing'), isNull);
+      });
+
+      test('a card that is the word gives the level, in any order', () {
+        final progress = MemoryProgress();
+        answer(progress, 'es-0001', <int>[4, 4, 4]); // known word
+        answer(progress, 'es-0002', <int>[4, 4, 1]); // learning sentence
+        for (final cards in <List<Card>>[
+          <Card>[card('es-0001', 'agua'), card('es-0002', 'el agua fría')],
+          <Card>[card('es-0002', 'el agua fría'), card('es-0001', 'agua')],
+        ]) {
+          final standing = DictionaryStanding(
+            cards,
+            RecentAnswers(progress.log),
+          );
+          expect(standing.ofWord('agua'), MasteryLevel.known);
+          expect(standing.ofWord('fría'), MasteryLevel.fresh);
+        }
+      });
+
+      test('splits on punctuation, apostrophes, hyphens and Unicode '
+          'punctuation, and lowers the case', () {
+        expect(DictionaryStanding.tokensOf("L'eau, s'il vous plaît!"), <String>[
+          'l',
+          'eau',
+          's',
+          'il',
+          'vous',
+          'plaît',
+        ]);
+        expect(DictionaryStanding.tokensOf('¿Cómo está-s?'), <String>[
+          'cómo',
+          'está',
+          's',
+        ]);
+        expect(DictionaryStanding.tokensOf('ঘর। বই'), <String>['ঘর', 'বই']);
+        expect(DictionaryStanding.tokensOf('你好,世界。'), <String>['你好', '世界']);
+        expect(DictionaryStanding.tokensOf('日本語'), <String>['日本語']);
+        expect(DictionaryStanding.tokensOf('  ¡! '), isEmpty);
+      });
+
+      test('a written base is in the decks at New, never at its form\'s '
+          'level', () {
+        final progress = MemoryProgress();
+        answer(progress, 'es-0001', <int>[4, 4, 4]);
+        final standing = DictionaryStanding(<Card>[
+          card(
+            'es-0001',
+            'comiendo',
+            bases: const <CardBase>[CardBase(word: 'comiendo', base: 'comer')],
+          ),
+        ], RecentAnswers(progress.log));
+        expect(standing.ofWord('comiendo'), MasteryLevel.known);
+        expect(standing.ofWord('comer'), MasteryLevel.fresh);
+      });
+
+      test('an entry lists the cards that are the word, then phrases, then '
+          'sentences', () async {
+        final reader = await _open('es');
+        final standing = DictionaryStanding(<Card>[
+          card('es-0001', 'Quiero beber mucha agua fría hoy'),
+          card('es-0002', 'agua con gas'),
+          card('es-0003', 'agua'),
+          card('es-0004', 'casa'),
+        ], RecentAnswers(MemoryProgress().log));
+        final entry = (await reader.byHeadword('agua')).single;
+        final found = standing.cardsContaining(entry);
+        expect(found.map((e) => e.card.id), <String>[
+          'es-0003',
+          'es-0002',
+          'es-0001',
+        ]);
+        expect(found.map((e) => e.fit), <CardFit>[
+          CardFit.word,
+          CardFit.phrase,
+          CardFit.sentence,
+        ]);
+        expect(standing.ofEntry(entry), MasteryLevel.fresh);
+      });
+    });
+
     test('a capital the pack does not have is the same word', () async {
       final reader = await _open('es');
       final progress = MemoryProgress();

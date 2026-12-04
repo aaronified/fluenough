@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
 import '../../app/unlocks.dart';
 import '../../app/shell_tab.dart';
@@ -456,6 +457,20 @@ class _DictionaryViewState extends State<_DictionaryView> {
     return _numbers = numbers;
   }
 
+  /// The words the course plans up to B1, when the course's path is known
+  /// and gives a number; null otherwise, and the line is left out.
+  int? _coursePlanned(AppState state) {
+    final code = widget.language;
+    final native = state.courseNative(code);
+    final entries = <DeckEntry>[
+      for (final e in state.decksOf(code))
+        if (e.language.code == code && e.deck.native.code == native) e,
+    ];
+    if (entries.isEmpty) return null;
+    final planned = state.pathOf(entries.first)?.plannedWords ?? 0;
+    return planned > 0 ? planned : null;
+  }
+
   int _count(_Pill pill, DictionaryPackReader reader) {
     final levels = _levels;
     if (pill == _Pill.all) return reader.manifest.entryCount;
@@ -501,6 +516,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
                 MasteryLevel.known,
                 l10n.unitKnownMeans((kKnownRecall * 100).round()),
               ),
+              const SizedBox(height: 8),
+              Text(l10n.wordsInfoMatched, style: theme.textTheme.bodyMedium),
               const SizedBox(height: 8),
               Text(l10n.wordsInfoNoDeck, style: theme.textTheme.bodyMedium),
               const SizedBox(height: 16),
@@ -761,6 +778,22 @@ class _DictionaryViewState extends State<_DictionaryView> {
             ),
           ),
         ),
+        if (_coursePlanned(state) case final planned?)
+          if (_levels != null)
+            SliverToBoxAdapter(
+              child: Padding(
+                padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 0),
+                child: Text(
+                  l10n.wordsCourseLine(
+                    wordCount(l10n, planned),
+                    wordCount(l10n, _count(_Pill.decks, reader)),
+                  ),
+                  style: theme.textTheme.bodySmall!.copyWith(
+                    color: theme.colorScheme.onSurfaceVariant,
+                  ),
+                ),
+              ),
+            ),
         if (!searching)
           SliverToBoxAdapter(
             child: Padding(
