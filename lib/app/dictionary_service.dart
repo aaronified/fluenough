@@ -1,3 +1,5 @@
+// ignore_for_file: prefer_initializing_formals
+// (a named parameter cannot start with an underscore)
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
@@ -24,9 +26,7 @@ class DictionaryService extends ChangeNotifier {
     required DictionaryPacks packs,
     this.available = true,
     void Function(String message)? log,
-  }) : // ignore: prefer_initializing_formals
-       _packs = packs,
-       // ignore: prefer_initializing_formals
+  }) : _packs = packs,
        _log = log;
 
   /// A service with no network and memory for storage: the default of tests
