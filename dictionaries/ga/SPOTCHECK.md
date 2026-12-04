@@ -35,7 +35,7 @@ Forms (10): aoibhill (genitive singular); an t-aoibheall (definite nominative si
 ## 7. athbhreithnigh (verb)
 Source page: https://en.wiktionary.org/wiki/athbhreithnigh#Irish
 1. review, revise, reconsider (transitive)
-Forms (162): athbhreithníonn (analytic present); athbhreithneoidh (analytic future); athbhreithniú (noun-from-verb); athbhreithnithe (participle past); athbhreithním (first-person indicative present singular); athbhreithníonn tú (indicative present second-person singular) ...
+Forms (154): athbhreithníonn (analytic present); athbhreithneoidh (analytic future); athbhreithniú (noun-from-verb); athbhreithnithe (participle past); athbhreithním (first-person indicative present singular); athbhreithníonn tú (indicative present second-person singular) ...
 
 ## 8. bainisteoireach (adj)
 Source page: https://en.wiktionary.org/wiki/bainisteoireach#Irish
@@ -82,7 +82,7 @@ Forms (12): frithfhórsa (genitive singular); frithfhórsaí (nominative plural)
 ## 16. gnéasaigh (verb)
 Source page: https://en.wiktionary.org/wiki/gnéasaigh#Irish
 1. to sexualize
-Forms (147): gnéasaíonn (analytic present); gnéasóidh (analytic future); gnéasú (noun-from-verb); gnéasaithe (participle past); gnéasaím (first-person indicative present singular); gnéasaíonn tú (indicative present second-person singular) ...
+Forms (139): gnéasaíonn (analytic present); gnéasóidh (analytic future); gnéasú (noun-from-verb); gnéasaithe (participle past); gnéasaím (first-person indicative present singular); gnéasaíonn tú (indicative present second-person singular) ...
 
 ## 17. Gotach (noun, m)
 Source page: https://en.wiktionary.org/wiki/Gotach#Irish
@@ -96,7 +96,7 @@ Source page: https://en.wiktionary.org/wiki/i_dtír#Irish
 ## 19. imlínigh (verb)
 Source page: https://en.wiktionary.org/wiki/imlínigh#Irish
 1. to outline (transitive)
-Forms (162): imlíníonn (analytic present); imlíneoidh (analytic future); imlíniú (noun-from-verb); imlínithe (participle past); imlíním (first-person indicative present singular); imlíníonn tú (indicative present second-person singular) ...
+Forms (154): imlíníonn (analytic present); imlíneoidh (analytic future); imlíniú (noun-from-verb); imlínithe (participle past); imlíním (first-person indicative present singular); imlíníonn tú (indicative present second-person singular) ...
 
 ## 20. iomramh (noun, m)
 Source page: https://en.wiktionary.org/wiki/iomramh#Irish
@@ -148,7 +148,7 @@ Source page: https://en.wiktionary.org/wiki/taobhaigh#Irish
 4. to entrust to
 5. to approach (come or go near)
 6. to enjoin (lay on, as a command)
-Forms (151): taobhaíonn (analytic present); taobhóidh (analytic future); taobhú (noun-from-verb); taobhaithe (participle past); taobhaím (first-person indicative present singular); taobhaíonn tú (indicative present second-person singular) ...
+Forms (143): taobhaíonn (analytic present); taobhóidh (analytic future); taobhú (noun-from-verb); taobhaithe (participle past); taobhaím (first-person indicative present singular); taobhaíonn tú (indicative present second-person singular) ...
 
 ## 29. tuar ceatha (noun, m)
 Source page: https://en.wiktionary.org/wiki/tuar_ceatha#Irish

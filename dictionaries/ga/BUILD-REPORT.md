@@ -12,22 +12,22 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 17.7 s | 82.4 MB |
-| convert | 4.9 s | 380.6 MB |
-| link examples | 4.8 s | 361.5 MB |
-| normalise | 2.1 s | 352.3 MB |
-| validate entries | 1.1 s | 25.2 MB |
-| build | 6.0 s | 351.3 MB |
+| fetch (streams the dump) | 17.1 s | 82.6 MB |
+| convert | 4.5 s | 372.8 MB |
+| link examples | 4.6 s | 352.4 MB |
+| normalise | 2.1 s | 345.0 MB |
+| validate entries | 1.0 s | 25.4 MB |
+| build | 5.7 s | 346.7 MB |
 
 ## Counts
 
-* Entries: 19988; forms rows: 358389; search keys: 285569; English gloss words: 19406.
+* Entries: 19988; forms rows: 348693; search keys: 285584; English gloss words: 19406.
 * From the converter: {'records_read': 36576, 'entries': 19988, 'form_rows_added_from_form_records': 2373, 'form_records_already_in_table': 12294, 'form_records_unresolved': 2818}
 
 ## Size
 
-* Pack: 3946365 bytes in 32 files; largest file {'name': 'i0004.tsv.gz', 'bytes': 220096}.
-* By part (bytes): {'e': 2425076, 'i': 1302826, 'NOTICE.md': 2267, 'manifest.json': 24601, 'g': 191268, 'LICENSE.txt': 327}.
+* Pack: 3934894 bytes in 32 files; largest file {'name': 'i0004.tsv.gz', 'bytes': 220069}.
+* By part (bytes): {'e': 2417098, 'i': 1299222, 'NOTICE.md': 2267, 'manifest.json': 24712, 'g': 191268, 'LICENSE.txt': 327}.
 
 ## Coverage (entries with the field)
 
@@ -38,15 +38,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `s` | 19988 | 100.0% |
 | `g` | 13494 | 67.5% |
 | `fm` | 18986 | 95.0% |
-| `ex` | 913 | 4.6% |
+| `ex` | 912 | 4.6% |
 | `ety` | 14581 | 72.9% |
 | `rel` | 2682 | 13.4% |
-| senses with an example | 1364 of 29629 | 4.6% |
+| senses with an example | 1356 of 29629 | 4.6% |
 | senses with tags | 7968 of 29629 | 26.9% |
 | senses with synonyms | 5039 of 29629 | 17.0% |
-| entries with any example (sense or Tatoeba) | 1812 | 9.1% |
+| entries with any example (sense or Tatoeba) | 1804 | 9.0% |
 
-Examples: {'pairs_read': 2447, 'pairs_blocked': 10, 'pairs_blocked_by_reason': {"the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 2, "the word 'feinmharu'": 1, "the phrase '\\\\blamh\\\\w*\\\\b.{0,30}\\\\bb(h|m)?as fein\\\\b'": 1, "the word 'arse'": 1, "the word 'dick'": 1, "the word 'bullshit'": 1, "the word 'fucking'": 1, "the word 'foc'": 1, "the word 'peidifileach'": 1}, 'pairs_in_length_range': 2282, 'pairs_linked_to_an_entry': 1783, 'links_dropped_translation_does_not_say_the_gloss': 5071, 'entries': 19988, 'entries_sensitive_without_tatoeba': 66, 'entries_with_tatoeba_examples': 913, 'entries_with_a_wiktionary_sense_example': 1084, 'entries_with_any_example': 1812, 'share_entries_with_any_example': 0.0907, 'entries_by_number_of_tatoeba_examples': {'1': 482, '2': 156, '3': 275}}
+Examples: {'pairs_read': 2447, 'pairs_blocked': 11, 'pairs_blocked_by_reason': {"the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 2, "the word 'feinmharu'": 1, "the phrase '\\\\blamh\\\\w*\\\\b.{0,30}\\\\bb(h|m)?as fein\\\\b'": 1, "the word 'arse'": 1, "the word 'dick'": 1, "the word 'bullshit'": 1, "the word 'fucking'": 1, "the word 'foc'": 1, "the word 'peidifileach'": 1, "the phrase '\\\\bciocha (\\\\w+ ){0,2}mora\\\\b'": 1}, 'pairs_in_length_range': 2281, 'pairs_linked_to_an_entry': 1782, 'links_dropped_translation_does_not_say_the_gloss': 5071, 'entries': 19988, 'entries_sensitive_without_tatoeba': 66, 'entries_with_tatoeba_examples': 912, 'entries_with_a_wiktionary_sense_example': 1076, 'entries_with_any_example': 1804, 'share_entries_with_any_example': 0.0903, 'entries_by_number_of_tatoeba_examples': {'1': 481, '2': 156, '3': 275}}
 
 Links to words the pack lacks, dropped: 8240.
 
@@ -59,7 +59,7 @@ Links to words the pack lacks, dropped: 8240.
 * 120: sense dropped: tagged nonstandard (e.g. san, na, siúil, sinn, dé)
 * 42: sense dropped: tagged derogatory (e.g. cab, gall, amadán, óinseach, cailleach)
 * 26: sense dropped: tagged rare (e.g. fara, fara, altra, beart, prae)
-* 10: example dropped: a blocked word, link or number (e.g. breast, breast, breast, madra, rialtas)
+* 21: example dropped: a blocked word, link or number (e.g. breast, breast, breast, madra, rialtas)
 * 9: sense dropped: tagged vulgar (e.g. slat, cac, cac, gléas, coinín)
 * 7: sense dropped: tagged offensive (e.g. cam, allait, foc, cac, Páidín)
 * 4: sense dropped: tagged initialism (e.g. TD, DDR, BBB, LADT)
