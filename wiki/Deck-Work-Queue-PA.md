@@ -22,4 +22,27 @@ Status (2026-12-03): owner order: Punjabi (`pa`, tracker #351) to the A1 mark of
 
 ## 3. Final state
 
-(filled in when A1 is complete)
+A1 stops here by the owner's order. Every PR had CI green and one Sonnet review; none is merged by this session (the orchestrator merges). Merge order: #1847 and #1852 to main first, then #1848, #1849, #1851, #1853, #1854, #1858 to decks-live in that order (each is stacked on the one before).
+
+| PR | Base | What |
+|---|---|---|
+| #1847 | main | `pa` engine in `tools/transcribe.py` (Gurmukhi tokenizer, tippi/bindi/addak, tone marks ˥˩ low and ˥ high, hint-driven inherent vowel) and `tools/test_transcribe_pa.py` |
+| #1852 | main | `pa` entry in `tools/phonetic_languages.yaml` (rules only) |
+| #1848 | decks-live | units 2 to 10: sounds, tones, questions, pronouns, family, Gurmukhi script decks, Shahmukhi letters, shapes and reading, numbers 1-20; ids pa-0031..0326 |
+| #1849 | decks-live | units 11 to 19 word units; ids pa-1000..1214 |
+| #1851 | decks-live | units 20 to 27 grammar (noun, genitive, case, pronoun, be, present, adjective, demonstrative tables and 161 sentences); ids pa-3000..3823 |
+| #1853 | decks-live | units 28 to 38 (numbers 21-99, food, groceries, market, directions, needs, questions, likes, sentences, differences, continuous); ids pa-4000..4729 |
+| #1854 | decks-live | units 39 to 47 (transport, body, places, things, home, articles, clothes, animals, future; A1 mark on unit 47); ids pa-5000.. |
+| #1858 | decks-live | `decks/pa/pa-phonetics.yaml` (6 rules), `phonetic` on all 1,209 cards with a broad `ipa`, the 30 oldest cards' `ipa` regenerated from the engine |
+
+Review findings repaired before merge: garbled notes and a wrong number rule (#1848); stale Shahmukhi readings and `ipa` punctuation found by CI (#1848); malformed noun-table rows (stray vowel signs), the missing number 96 and ਫਿਰਨਾ used for "turn" (#1853); the plural of ਤਸਵੀਰ (#1854); a nasal-vowel rule that never fired and six stored readings that disagreed with the spelling (#1858).
+
+Left for the owner:
+- A Punjabi speaker's review of `docs/review-queue/pa.md`: every composed example sentence, the tone marks and silent-ਹ vowel qualities, gender of ਦਹੀਂ, ਬੋਤਲ, ਸੂਚੀ, ਸਵੇਰ, ਦੁਪਹਿਰ, the dictionary spellings of 58, 69, 71, 75, 85, 94, 99, number 96 (spelled by pattern, not in the dictionary), ਦਾਲ (added without a dictionary entry), the rule-built case and plural forms (ਪਿੰਡੋਂ, ਸ਼ਹਿਰੋਂ, ਤਾਏ, ਰਸੋਈਏ, ਨੀਵਾਂ) and the tables' absent forms.
+- The Shahmukhi decks (letters, shapes, reading) and the 160 attested word spellings: the letter notes and shape groupings are not checked by a Shahmukhi reader; cards without an attested spelling carry none (many common words, so Shahmukhi coverage is partial).
+- A phonetician's review of the 6 narrow rules and the tone spelling (one fixed convention; Wiktionary's own marks vary).
+- Words left out for lack of a dictionary entry or a sure gloss: ਮੁੜਨਾ, ਚੌਕ, ਮੋੜ, ਅੱਧਾ, ਹੌਲੀ, ਨੌਕਰੀ, ਡਰਾਈਵਰ, ਖੁੰਬ, ਕਿਲੋ and the items per unit in the review queue; planned sizes of groceries, market, directions, adverbs, quantities and work were not reached.
+- Units 48 to 121 (A2, B1) and every genre deck are out of scope.
+- Branches `tools/pa-transcribe`, `phonetics/pa-registry`, `decks/pa-a1-wave1`, `-wave2`, `-wave3`, `-wave4a`, `-wave4b` and `decks/pa-phonetics-wave1` are left to delete after their PRs merge.
+
+Lessons: write the Shahmukhi-letter readings and drop punctuation from sentence `ipa` while writing (87 CI errors in the first wave); noun, adjective and verb tables must get a row for every word a later wave teaches; a script scan for vowel-sign pile-ups and Gurmukhi characters inside readings catches malformed forms the validator misses; a mid-stack branch should be re-merged before its PR; the old hand-written `ipa` of the first 30 cards differed from the engine and was regenerated.
