@@ -143,7 +143,13 @@ examples:
        "^سکس", "^پورن", "^ارو[تط]یک", "^شهوت", "^فاحشه", "^روسپی", "^روسپي", "^تن ?فروش",
        "^مقارب", "^نعوظ", "^انزال", "^همجنس ?(?:گرا|باز)", "^لواط", "^اغتصاب",
        "^خود ?کش(?:ی|ت)", "^خود ?سوز(?:ی|ان)", "^خود ?ارضا", "^استمنا", "^کاندوم", "^کاندم",
-       "^زناکار", "^بدکار(?:ه|گی)", "^قحبه", "^جهود", "^tatoeba"]
+       "^زناکار", "^بدکار(?:ه|گی)", "^قحبه", "^جهود", "^tatoeba",
+       "[a-z]"]
+  # The last pattern, `[a-z]`, drops any example whose Persian side holds a Latin
+  # letter: Wiktionary examples carry a romanisation line after the sentence
+  # (`...\nDiruz yek zan-e berahne didam.`) or are wholly romanised. It is
+  # searched only in the Persian side (the English side uses
+  # tools/dictionary_block_en.yaml), so English translations are not affected.
   # Regular expressions searched in the whole sentence (folded, single spaces).
   # U+200C is kept in a sentence, so compounds written with it are matched here
   # (`حرام‌زاده`, `کس‌کش`, `حلق‌آویز`), and the self-harm phrases whose words are
