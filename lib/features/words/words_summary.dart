@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../core/dictionary/pack_manifest.dart';
 import '../../core/models/deck.dart' show LanguageInfo;
 import '../../l10n/app_localizations.dart';
+import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
 import 'words_text.dart';
 
@@ -58,7 +59,7 @@ class WordsSummary extends StatelessWidget {
       padding: const EdgeInsetsDirectional.all(16),
       decoration: BoxDecoration(
         color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(AppRadii.field),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -190,7 +191,7 @@ class _Bar extends StatelessWidget {
                 DecoratedBox(
                   decoration: BoxDecoration(
                     color: scheme.primary,
-                    borderRadius: BorderRadius.circular(5),
+                    borderRadius: BorderRadius.circular(AppRadii.mark),
                   ),
                 ),
               ),
@@ -206,7 +207,7 @@ class _Bar extends StatelessWidget {
                 DecoratedBox(
                   decoration: BoxDecoration(
                     color: scheme.outlineVariant,
-                    borderRadius: BorderRadius.circular(5),
+                    borderRadius: BorderRadius.circular(AppRadii.mark),
                   ),
                 ),
               ),
@@ -229,7 +230,7 @@ class _Stripes extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final box = RRect.fromRectAndRadius(
       Offset.zero & size,
-      const Radius.circular(5),
+      const Radius.circular(AppRadii.mark),
     );
     canvas.save();
     canvas.clipRRect(box);

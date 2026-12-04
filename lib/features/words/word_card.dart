@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../core/dictionary/dictionary_entry.dart';
 import '../../core/progress/recent_answers.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
 import 'words_parts.dart';
 import 'words_text.dart';
@@ -66,7 +67,7 @@ class WordCard extends StatelessWidget {
       padding: const EdgeInsetsDirectional.only(bottom: 8),
       child: Material(
         color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(AppRadii.field),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: () => onTap(first.number),
@@ -182,7 +183,7 @@ class WordCard extends StatelessWidget {
         ),
         decoration: BoxDecoration(
           border: Border.all(color: scheme.outline),
-          borderRadius: BorderRadius.circular(12),
+          borderRadius: BorderRadius.circular(AppRadii.chip),
         ),
         child: Text(
           l10n.wordsInDecksNew,
@@ -211,7 +212,7 @@ class _PosChip extends StatelessWidget {
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 7, vertical: 1),
       decoration: BoxDecoration(
         border: Border.all(color: scheme.outlineVariant),
-        borderRadius: BorderRadius.circular(6),
+        borderRadius: BorderRadius.circular(AppRadii.mark),
       ),
       child: Text(
         posLine(l10n, entry.pos, entry.gender),

@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../core/dictionary/rail_letters.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/theme.dart';
 import 'words_text.dart';
 
 /// The alphabet fast-scroll rail of the Words tab (the approved mockup,
@@ -178,7 +179,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
                         color: scheme.primary,
-                        borderRadius: BorderRadius.circular(16),
+                        borderRadius: BorderRadius.circular(AppRadii.field),
                       ),
                       child: Text(
                         section.letter,
@@ -217,7 +218,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                       decoration: BoxDecoration(
                         color: _awake ? Colors.transparent : scheme.outline,
                         borderRadius: const BorderRadiusDirectional.horizontal(
-                          start: Radius.circular(3),
+                          start: Radius.circular(AppRadii.mark),
                         ),
                       ),
                     ),
@@ -261,7 +262,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                               color: _dragging
                                   ? scheme.surfaceContainerHigh
                                   : null,
-                              borderRadius: BorderRadius.circular(13),
+                              borderRadius: BorderRadius.circular(AppRadii.chip),
                             ),
                             child: ExcludeSemantics(
                               child: Column(

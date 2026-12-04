@@ -203,7 +203,7 @@ class _DownloadPane extends StatelessWidget {
           padding: const EdgeInsetsDirectional.all(16),
           decoration: BoxDecoration(
             color: scheme.surfaceContainerLow,
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(AppRadii.field),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -844,35 +844,35 @@ class _DictionaryViewState extends State<_DictionaryView> {
     }
     final scaler = MediaQuery.textScalerOf(context);
     final headerExtent =
-        scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18;
+        (scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18)
+            .ceilToDouble();
     return <Widget>[
-      for (final (i, section) in _sections.indexed)
-        SliverMainAxisGroup(
-          slivers: <Widget>[
-            SliverPersistentHeader(
-              pinned: true,
-              delegate: _LetterHeader(
-                extent: headerExtent,
-                background: scheme.surface,
-                child: KeyedSubtree(
-                  key: _headerKeys.putIfAbsent(i, GlobalKey.new),
-                  child: _LetterHeaderText(
-                    letter: section.letter,
-                    words: letterWords(l10n, section.count),
-                  ),
-                ),
-                signature: '${section.letter}/${section.count}/$headerExtent',
+      for (final (i, section) in _sections.indexed) ...<Widget>[
+        // Pinned headers stack at the top; the latest paints over the one
+        // before, so each letter takes the place of the last as it arrives.
+        SliverPersistentHeader(
+          pinned: true,
+          delegate: _LetterHeader(
+            extent: headerExtent,
+            background: scheme.surface,
+            child: KeyedSubtree(
+              key: _headerKeys.putIfAbsent(i, GlobalKey.new),
+              child: _LetterHeaderText(
+                letter: section.letter,
+                words: letterWords(l10n, section.count),
               ),
             ),
-            SliverPadding(
-              padding: padding,
-              sliver: SliverList.builder(
-                itemCount: section.count,
-                itemBuilder: (context, k) => _row(reader, section.start + k),
-              ),
-            ),
-          ],
+            signature: '${section.letter}/${section.count}/$headerExtent',
+          ),
         ),
+        SliverPadding(
+          padding: padding,
+          sliver: SliverList.builder(
+            itemCount: section.count,
+            itemBuilder: (context, k) => _row(reader, section.start + k),
+          ),
+        ),
+      ],
     ];
   }
 
