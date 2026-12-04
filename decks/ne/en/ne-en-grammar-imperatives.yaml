@@ -1,0 +1,25 @@
+schema: 1
+id: "ne-en-grammar-imperatives"
+kind: "layer"
+core: "ne-grammar-imperatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Telling someone to do something"
+license: "CC-BY-SA-4.0"
+description: "Commands in Nepali have one form for each level of respect, and a negative made by putting a short word in front. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Telling someone to do something"
+  slot_name: "level of respect"
+  slots:
+    "तँ": "to a child or close friend"
+    "तिमी": "to a friend"
+    "तपाईं": "to someone you respect"
+    "तँ (not)": "do not, to a child or close friend"
+    "तिमी (not)": "do not, to a friend"
+    "तपाईं (not)": "please do not, to someone you respect"
+  entries:
+    "khaanu": "to eat"
+    "jaanu": "to go"
+    "garnu": "to do; to make"
+    "aaunu": "to come"
+  notes: "A command changes with how you address the person. To a child or a close friend, the bare stem: खा (khā), eat. To a friend, the stem with -ऊ (-ū): खाऊ (khāū). To anyone you owe respect, the stem with -नुहोस् (-nuhos): खानुहोस् (khānuhos), please eat; this is the polite form to use when unsure. The negative puts न (na) in front of the verb: नखा (nakhā), नखाऊ (nakhāū), नखानुहोस् (nakhānuhos). गर् (gar) and गर (gara) are the plain and the friendly forms of 'do'; गर्नुहोस् (garnuhos) is the respectful one."

@@ -1,0 +1,145 @@
+schema: 1
+id: "ne-en-grammar-postpositions-sentences"
+kind: "layer"
+core: "ne-grammar-postpositions-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Postpositions: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences with the words that follow a noun: of, to, with, in, from, until, towards. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-0540":
+    native: "Mother is at home."
+    notes:
+      "n1": "मा (mā) means 'in' or 'at' and is written joined to the noun: घरमा (gharmā)."
+    bases:
+      "घरमा": "house, home"
+      "हुनुहुन्छ": "to be"
+    confusables:
+      "c1": { why: "लाई (lāī) means 'to' a person, not 'in' a place." }
+      "c2": { why: "को (ko) means 'of' the house." }
+  "ne-0541":
+    native: "This is my younger brother's house."
+    notes:
+      "n1": "को (ko) means 'of'. भाइको (bhāiko) is 'younger brother's', and the owned thing, घर (ghar), comes next."
+    bases:
+      "यो": "this"
+      "मेरो": "my"
+      "भाइको": "younger brother"
+      "हो": "to be"
+    confusables:
+      "c1": { why: "लाई (lāī) means 'to' or 'for'; it does not show who owns something." }
+      "c2": { why: "सँग (sam̐ga) means 'with'." }
+  "ne-0542":
+    native: "Mother gives the younger sister some tea."
+    notes:
+      "n1": "लाई (lāī) marks the person who receives: बहिनीलाई (bahinīlāī), to the younger sister."
+    bases:
+      "बहिनीलाई": "younger sister"
+      "दिनुहुन्छ": "to give"
+    confusables:
+      "c1": { why: "को (ko) means 'of' and would make this 'the younger sister's tea'." }
+      "c2": { why: "सँग (sam̐ga) means 'with'; it does not mark who receives." }
+      "c3": { why: "मा (mā) means 'in' or 'at'." }
+  "ne-0543":
+    native: "I go with you."
+    notes:
+      "n1": "सँग (sam̐ga) means 'with' a person and is written joined to the pronoun: तिमीसँग (timīsam̐ga)."
+    bases:
+      "तिमीसँग": "you (friendly)"
+      "जान्छु": "to go"
+    confusables:
+      "c1": { why: "लाई (lāī) means 'to' or 'for', not 'with'." }
+      "c2": { why: "को (ko) means 'of'; the 'of you' form of तिमी (timī) is तिम्रो (timro)." }
+  "ne-0544":
+    native: "He or she is with us (said with respect)."
+    notes:
+      "n1": "हामीसँग (hāmīsam̐ga) is 'with us'. The respectful उहाँ (uhām̐) takes the long verb हुनुहुन्छ (hunuhuncha)."
+    bases:
+      "हामीसँग": "we"
+      "हुनुहुन्छ": "to be"
+    confusables:
+      "c1": { why: "लाई (lāī) means 'to us' or 'for us'." }
+      "c2": { why: "'Of us' is हाम्रो (hāmro), not हामीको (hāmīko)." }
+  "ne-0545":
+    native: "From today I learn Nepali."
+    notes:
+      "n1": "देखि (dekhi) means 'from' or 'since' a time: आजदेखि (ājdekhi), from today."
+    bases:
+      "आजदेखि": "today"
+      "नेपाली": "Nepali (language or person)"
+      "सिक्छु": "to learn"
+    confusables:
+      "c1": { why: "सम्म (samma) means 'until', the opposite end of the time." }
+      "c2": { why: "मा (mā) means 'in' or 'at', and does not say 'from'." }
+  "ne-0546":
+    native: "I am here until tomorrow."
+    notes:
+      "n1": "सम्म (samma) means 'until' or 'as far as': भोलिसम्म (bholisamma), until tomorrow."
+    bases:
+      "भोलिसम्म": "tomorrow"
+      "छु": "to be"
+    confusables:
+      "c1": { why: "देखि (dekhi) means 'from', not 'until'." }
+      "c2": { why: "मा (mā) means 'in' or 'at'." }
+  "ne-0547":
+    native: "They go towards home."
+    notes:
+      "n1": "तिर (tira) means 'towards': घरतिर (ghartira), in the direction of home."
+    bases:
+      "घरतिर": "house, home"
+      "जान्छन्": "to go"
+    confusables:
+      "c1": { why: "मा (mā) means 'in' or 'at' the house; here the people are on the way." }
+      "c2": { why: "सम्म (samma) means 'as far as' the house." }
+  "ne-0548":
+    native: "This tea is for you."
+    notes:
+      "n1": "लाई (lāī) also means 'for'. The respectful तपाईं (tapāīṁ) takes it as तपाईंलाई (tapāīṁlāī)."
+    bases:
+      "यो": "this"
+      "तपाईंलाई": "you (respectful)"
+      "हो": "to be"
+    confusables:
+      "c1": { why: "को (ko) means 'of you', that is, 'your'." }
+      "c2": { why: "सँग (sam̐ga) means 'with you'." }
+  "ne-0549":
+    native: "What is his name?"
+    notes:
+      "n1": "उसको (usko) is 'his' or 'her': ऊ (ū) changes to उस (usa) before the joined word."
+    bases:
+      "उसको": "his, her"
+      "हो": "to be"
+    confusables:
+      "c1": { why: "लाई (lāī) means 'to him' or 'her'." }
+      "c2": { why: "ले (le) marks the one who does something, not who owns something." }
+  "ne-0550":
+    native: "Where is your house?"
+    notes:
+      "n1": "The 'of you' form of तिमी (timī) is तिम्रो (timro), not तिमीको (timīko)."
+    bases:
+      "तिम्रो": "your (friendly)"
+      "छ": "to be"
+    confusables:
+      "c1": { why: "तिमी (timī) has its own 'your': तिम्रो (timro)." }
+      "c2": { why: "तिम्री (timrī) goes with a girl or woman's word, such as बहिनी (bahinī)." }
+  "ne-0551":
+    native: "I come from home."
+    notes:
+      "n1": "बाट (bāṭa) means 'from' or 'through' a place: घरबाट (gharbāṭa), from home."
+    bases:
+      "घरबाट": "house, home"
+      "आउँछु": "to come"
+    confusables:
+      "c1": { why: "मा (mā) means 'in' or 'at'." }
+      "c2": { why: "लाई (lāī) means 'to' a person or for something." }
+  "ne-0552":
+    native: "My younger brother is at home with mother."
+    notes:
+      "n1": "Two joined words: आमासँग (āmāsam̐ga) is 'with mother', घरमा (gharmā) is 'at home'."
+    bases:
+      "आमासँग": "mother"
+      "घरमा": "house, home"
+      "छ": "to be"
+    confusables:
+      "c1": { why: "लाई (lāī) means 'to' or 'for' mother." }
+      "c2": { why: "को (ko) means 'of' mother." }

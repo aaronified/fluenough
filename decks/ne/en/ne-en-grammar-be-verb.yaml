@@ -1,0 +1,25 @@
+schema: 1
+id: "ne-en-grammar-be-verb"
+kind: "layer"
+core: "ne-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: two verbs for the present"
+license: "CC-BY-SA-4.0"
+description: "The two Nepali words for 'to be' in the present, by person: one for what something is, one for how or where it is, with their negatives. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "To be: two verbs for the present"
+  slot_name: "person"
+  slots:
+    "म": "I"
+    "हामी": "we"
+    "तिमी": "you (friendly)"
+    "ऊ": "he, she (plain)"
+    "उनी / उनीहरू": "he, she (respectful); they"
+    "तपाईं / उहाँ": "you, he, she (very respectful)"
+  entries:
+    "ho": "is, am, are: says what something is"
+    "cha": "is, am, are: says how something is or where it is"
+    "hoina": "is not, am not, are not: the negative of हो (ho)"
+    "chaina": "is not (there), am not, are not: the negative of छ (cha)"
+  notes: "Nepali has two 'to be' verbs in the present. हो (ho) names or identifies: म शिक्षक हुँ (ma śikṣak hũ)। I am a teacher. छ (cha) says how or where: म घरमा छु (ma gharmā chu)। I am at home. Both change with the person and the level of respect: तिमी (timī) takes हौ (hau) and छौ (chau), and तपाईं (tapāīṁ) and उहाँ (uhām̐) take हुनुहुन्छ (hunuhuncha) for both. The negatives are होइन (hoina) and छैन (chaina); the very respectful negative is हुनुहुन्न (hunuhunna) for both."

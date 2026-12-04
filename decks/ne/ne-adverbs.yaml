@@ -1,0 +1,611 @@
+schema: 1
+id: "ne-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1600"
+    target: "अब"
+    reading: "aba"
+    ipa: "ʌbʌ"
+    phonetic: "[ʌbʌ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "अब पानी छ।"
+        reading: "aba pānī cha."
+        ipa: "ʌbʌ paːni t͡sʰʌ"
+        bases:
+          - { word: "अब", base: "अब", reading: "aba" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1601"
+    target: "पनि"
+    reading: "pani"
+    ipa: "pʌni"
+    phonetic: "[pʌni]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पनि नेपाली हुँ।"
+        reading: "ma pani nepālī hũ."
+        ipa: "mʌ pʌni nepaːli ɦũ"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पनि", base: "पनि", reading: "pani" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "हुँ", base: "हुनु", reading: "hunu" }
+      - target: "पानी पनि छ।"
+        reading: "pānī pani cha."
+        ipa: "paːni pʌni t͡sʰʌ"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पनि", base: "पनि", reading: "pani" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1602"
+    target: "नै"
+    reading: "nai"
+    ipa: "nʌi"
+    phonetic: "[nʌi]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1603"
+    target: "एकदम"
+    reading: "ekdam"
+    ipa: "ekd̪ʌm"
+    phonetic: "[ekd̪ʌm]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म एकदम ठीक छु।"
+        reading: "ma ekdam ṭhīk chu."
+        ipa: "mʌ ekd̪ʌm ʈʰik t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "एकदम", base: "एकदम", reading: "ekdam" }
+          - { word: "ठीक", base: "ठीक", reading: "ṭhīk" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+      - target: "एकदम राम्रो छ।"
+        reading: "ekdam rāmro cha."
+        ipa: "ekd̪ʌm raːmro t͡sʰʌ"
+        bases:
+          - { word: "एकदम", base: "एकदम", reading: "ekdam" }
+          - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1604"
+    target: "प्राय"
+    reading: "prāya"
+    ipa: "praːjʌ"
+    phonetic: "[praːjʌ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म प्राय घरमा हुन्छु।"
+        reading: "ma prāya gharmā hunchu."
+        ipa: "mʌ praːjʌ ɡʱʌrmaː ɦunt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "प्राय", base: "प्राय", reading: "prāya" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "हुन्छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-1605"
+    target: "पहिले"
+    reading: "pahile"
+    ipa: "pʌɦile"
+    phonetic: "[pʌɦile]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "पहिले पानी पिउनुहोस्।"
+        reading: "pahile pānī piunuhos."
+        ipa: "pʌɦile paːni piunuɦos"
+        bases:
+          - { word: "पहिले", base: "पहिले", reading: "pahile" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पिउनुहोस्", base: "पिउनु", reading: "piunu" }
+  - id: "ne-1606"
+    target: "अहिले"
+    reading: "ahile"
+    ipa: "ʌɦile"
+    phonetic: "[ʌɦile]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "अहिले म यहाँ छु।"
+        reading: "ahile ma yahām̐ chu."
+        ipa: "ʌɦile mʌ jʌɦãː t͡sʰu"
+        bases:
+          - { word: "अहिले", base: "अहिले", reading: "ahile" }
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "यहाँ", base: "यहाँ", reading: "yahām̐" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-1607"
+    target: "पछि"
+    reading: "pachi"
+    ipa: "pʌt͡sʰi"
+    phonetic: "[pʌt͡sʰi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "पछि पानी पिउनुहोस्।"
+        reading: "pachi pānī piunuhos."
+        ipa: "pʌt͡sʰi paːni piunuɦos"
+        bases:
+          - { word: "पछि", base: "पछि", reading: "pachi" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पिउनुहोस्", base: "पिउनु", reading: "piunu" }
+  - id: "ne-1608"
+    target: "अघि"
+    reading: "aghi"
+    ipa: "ʌɡʱi"
+    phonetic: "[ʌɡʱi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1609"
+    target: "छिटो"
+    reading: "chiṭo"
+    ipa: "t͡sʰiʈo"
+    phonetic: "[t͡sʰiʈo]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "छिटो बोल्नुहोस्।"
+        reading: "chiṭo bolnuhos."
+        ipa: "t͡sʰiʈo bolnuɦos"
+        bases:
+          - { word: "छिटो", base: "छिटो", reading: "chiṭo" }
+          - { word: "बोल्नुहोस्", base: "बोल्नु", reading: "bolnu" }
+  - id: "ne-1610"
+    target: "जरूर"
+    reading: "jarūra"
+    ipa: "d͡zʌrurʌ"
+    phonetic: "[d͡zʌɾuɾʌ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म जरूर आउँछु।"
+        reading: "ma jarūra āũchu."
+        ipa: "mʌ d͡zʌrurʌ aːũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "जरूर", base: "जरूर", reading: "jarūra" }
+          - { word: "आउँछु", base: "आउनु", reading: "āunu" }
+  - id: "ne-1611"
+    target: "पुनः"
+    reading: "punaḥ"
+    ipa: "punʌɦ"
+    phonetic: "[punʌɦ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "पुनः भन्नुहोस्।"
+        reading: "punaḥ bhannuhos."
+        ipa: "punʌɦ bʱʌnnuɦos"
+        bases:
+          - { word: "पुनः", base: "पुनः", reading: "punaḥ" }
+          - { word: "भन्नुहोस्", base: "भन्नु", reading: "bhannu" }
+  - id: "ne-1612"
+    target: "यसरी"
+    reading: "yasarī"
+    ipa: "jʌsʌri"
+    phonetic: "[jʌsʌɾi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यसरी लेख्नुहोस्।"
+        reading: "yasarī lekhnuhos."
+        ipa: "jʌsʌri lekʰnuɦos"
+        bases:
+          - { word: "यसरी", base: "यसरी", reading: "yasarī" }
+          - { word: "लेख्नुहोस्", base: "लेख्नु", reading: "lekhnu" }
+  - id: "ne-1613"
+    target: "जहाँ"
+    reading: "jahām̐"
+    ipa: "d͡zʌɦãː"
+    phonetic: "[d͡zʌɦãː]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1614"
+    target: "अनि"
+    reading: "ani"
+    ipa: "ʌni"
+    phonetic: "[ʌni]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1615"
+    target: "तर"
+    reading: "tara"
+    ipa: "t̪ʌrʌ"
+    phonetic: "[t̪ʌɾʌ]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "पानी छ तर चिया छैन।"
+        reading: "pānī cha tara ciyā chaina."
+        ipa: "paːni t͡sʰʌ t̪ʌrʌ t͡sijaː t͡sʰʌinʌ"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+          - { word: "तर", base: "तर", reading: "tara" }
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "छैन", base: "हुनु", reading: "hunu" }
+  - id: "ne-1616"
+    target: "अथवा"
+    reading: "athavā"
+    ipa: "ʌt̪ʰʌwaː"
+    phonetic: "[ʌt̪ʰʌwaː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1617"
+    target: "भने"
+    reading: "bhane"
+    ipa: "bʱʌne"
+    phonetic: "[bʱʌne]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1618"
+    target: "किनभने"
+    reading: "kinabhane"
+    ipa: "kinʌbʱʌne"
+    phonetic: "[kinʌbʱʌne]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1619"
+    target: "किनकि"
+    reading: "kinaki"
+    ipa: "kinʌki"
+    phonetic: "[kinʌki]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1620"
+    target: "यदि"
+    reading: "yadi"
+    ipa: "jʌd̪i"
+    phonetic: "[jʌd̪i]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1621"
+    target: "तथा"
+    reading: "tathā"
+    ipa: "t̪ʌt̪ʰaː"
+    phonetic: "[t̪ʌt̪ʰaː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1622"
+    target: "राम्ररी"
+    reading: "rāmrarī"
+    ipa: "raːmrʌri"
+    phonetic: "[raːmrʌɾi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "राम्ररी बोल्नुहोस्।"
+        reading: "rāmrarī bolnuhos."
+        ipa: "raːmrʌri bolnuɦos"
+        bases:
+          - { word: "राम्ररी", base: "राम्ररी", reading: "rāmrarī" }
+          - { word: "बोल्नुहोस्", base: "बोल्नु", reading: "bolnu" }
+  - id: "ne-1623"
+    target: "यसै"
+    reading: "yasai"
+    ipa: "jʌsʌi"
+    phonetic: "[jʌsʌi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1624"
+    target: "आज कल"
+    reading: "āj kal"
+    ipa: "aːd͡z kʌl"
+    phonetic: "[aːd͡z kʌl]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "आज", base: "आज", reading: "āj" }
+      - { word: "कल", base: "कल", reading: "kal" }
+    examples: []
+  - id: "ne-1625"
+    target: "जम्मा"
+    reading: "jammā"
+    ipa: "d͡zʌmmaː"
+    phonetic: "[d͡zʌmmaː]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1626"
+    target: "ठीक"
+    reading: "ṭhīk"
+    ipa: "ʈʰik"
+    phonetic: "[ʈʰik]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो ठीक हो।"
+        reading: "yo ṭhīk ho."
+        ipa: "jo ʈʰik ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "ठीक", base: "ठीक", reading: "ṭhīk" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1627"
+    target: "अतः"
+    reading: "ataḥ"
+    ipa: "ʌt̪ʌɦ"
+    phonetic: "[ʌt̪ʌɦ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1628"
+    target: "यस्तो"
+    reading: "yasto"
+    ipa: "jʌst̪o"
+    phonetic: "[jʌst̪o]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यस्तो घर छ।"
+        reading: "yasto ghar cha."
+        ipa: "jʌst̪o ɡʱʌr t͡sʰʌ"
+        bases:
+          - { word: "यस्तो", base: "यस्तो", reading: "yasto" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1629"
+    target: "बारेमा"
+    reading: "bāremā"
+    ipa: "baːremaː"
+    phonetic: "[baːɾemaː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1630"
+    target: "तथापि"
+    reading: "tathāpi"
+    ipa: "t̪ʌt̪ʰaːpi"
+    phonetic: "[t̪ʌt̪ʰaːpi]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1631"
+    target: "ढिलो"
+    reading: "ḍhilo"
+    ipa: "ɖʱilo"
+    phonetic: "[ɖʱilo]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म ढिलो आउँछु।"
+        reading: "ma ḍhilo āũchu."
+        ipa: "mʌ ɖʱilo aːũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "ढिलो", base: "ढिलो", reading: "ḍhilo" }
+          - { word: "आउँछु", base: "आउनु", reading: "āunu" }
+  - id: "ne-1632"
+    target: "भोलि"
+    reading: "bholi"
+    ipa: "bʱoli"
+    phonetic: "[bʱoli]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "भोलि पानी पर्छ।"
+        reading: "bholi pānī parcha."
+        ipa: "bʱoli paːni pʌrt͡sʰʌ"
+        bases:
+          - { word: "भोलि", base: "भोलि", reading: "bholi" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पर्छ", base: "पर्नु", reading: "parnu" }
+  - id: "ne-1633"
+    target: "हिजो"
+    reading: "hijo"
+    ipa: "ɦid͡zo"
+    phonetic: "[ɦid͡zo]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हिजो पानी पर्यो।"
+        reading: "hijo pānī paryo."
+        ipa: "ɦid͡zo paːni pʌrjo"
+        bases:
+          - { word: "हिजो", base: "हिजो", reading: "hijo" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पर्यो", base: "पर्नु", reading: "parnu" }
+  - id: "ne-1634"
+    target: "अस्ति"
+    reading: "asti"
+    ipa: "ʌst̪i"
+    phonetic: "[ʌst̪i]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1635"
+    target: "बाहिर"
+    reading: "bāhira"
+    ipa: "baːɦirʌ"
+    phonetic: "[baːɦiɾʌ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म बाहिर छु।"
+        reading: "ma bāhira chu."
+        ipa: "mʌ baːɦirʌ t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बाहिर", base: "बाहिर", reading: "bāhira" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-1636"
+    target: "भित्र"
+    reading: "bhitra"
+    ipa: "bʱit̪rʌ"
+    phonetic: "[bʱit̪rʌ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म भित्र छु।"
+        reading: "ma bhitra chu."
+        ipa: "mʌ bʱit̪rʌ t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "भित्र", base: "भित्र", reading: "bhitra" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-1637"
+    target: "टाढा"
+    reading: "ṭāḍhā"
+    ipa: "ʈaːɖʱaː"
+    phonetic: "[ʈaːɖʱaː]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर टाढा छ।"
+        reading: "ghar ṭāḍhā cha."
+        ipa: "ɡʱʌr ʈaːɖʱaː t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "टाढा", base: "टाढा", reading: "ṭāḍhā" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1638"
+    target: "या"
+    reading: "yā"
+    ipa: "jaː"
+    phonetic: "[jaː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "चिया या पानी?"
+        reading: "ciyā yā pānī?"
+        ipa: "t͡sijaː jaː paːni"
+        bases:
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "या", base: "या", reading: "yā" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
