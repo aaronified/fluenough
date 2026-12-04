@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 52.8 s | 493.7 MB |
-| convert | 49.1 s | 2069.6 MB |
-| link examples | 228.4 s | 2195.6 MB |
-| normalise | 11.8 s | 1526.4 MB |
-| validate entries | 4.6 s | 26.6 MB |
-| build | 23.7 s | 1401.2 MB |
+| fetch (streams the dump) | 55.4 s | 493.5 MB |
+| convert | 47.3 s | 2069.5 MB |
+| link examples | 226.0 s | 2196.7 MB |
+| normalise | 11.4 s | 1526.3 MB |
+| validate entries | 4.9 s | 27.0 MB |
+| build | 22.6 s | 1401.4 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 12360413 bytes in 57 files; largest file {'name': 'e0019.jsonl.gz', 'bytes': 452121}.
-* By part (bytes): {'i': 3250372, 'e': 8825705, 'NOTICE.md': 2275, 'manifest.json': 28342, 'g': 253390, 'LICENSE.txt': 329}.
+* Pack: 12359554 bytes in 57 files; largest file {'name': 'e0019.jsonl.gz', 'bytes': 452022}.
+* By part (bytes): {'i': 3250372, 'e': 8824846, 'NOTICE.md': 2275, 'manifest.json': 28342, 'g': 253390, 'LICENSE.txt': 329}.
 
 ## Coverage (entries with the field)
 
@@ -38,15 +38,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `s` | 21967 | 100.0% |
 | `g` | 10 | 0.0% |
 | `fm` | 16683 | 75.9% |
-| `ex` | 9159 | 41.7% |
+| `ex` | 9156 | 41.7% |
 | `ety` | 18943 | 86.2% |
 | `rel` | 2646 | 12.0% |
-| senses with an example | 2325 of 30366 | 7.7% |
+| senses with an example | 2316 of 30366 | 7.6% |
 | senses with tags | 8321 of 30366 | 27.4% |
 | senses with synonyms | 6293 of 30366 | 20.7% |
-| entries with any example (sense or Tatoeba) | 9828 | 44.7% |
+| entries with any example (sense or Tatoeba) | 9821 | 44.7% |
 
-Examples: {'pairs_read': 658105, 'pairs_blocked': 2772, 'pairs_blocked_by_reason': {'too many digits': 522, "the word 'tatoeba'": 388, "the word 'intihar'": 192, "the word 'cıplak'": 163, "the phrase '\\\\bkendi(?:ni|mi|ne|n)\\\\b (?:\\\\w+ ){0,2}oldur\\\\w*'": 159, "the word 'cinsel'": 97, "the word 'seks'": 90, "the word 'fuck'": 47, "the word 'seksi'": 47, "the word 'ass'": 45, "the word 'shit'": 45, "the word 'dick'": 41, "the word 'tecavuz'": 34, "the word 'fucking'": 32, "the phrase '\\\\bstrangl'": 32, "the phrase '\\\\bkendi(?:ni|mi|ne|n)\\\\b (?:\\\\w+ ){0,2}vur(?:m\\\\w*|d\\\\w*|ur\\\\b|ac\\\\w*|uy\\\\w*)'": 30, "the word 'porno'": 27, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 26, "the word 'bok'": 24, "the phrase '\\\\bkendi(?:ni|mi|ne|n)\\\\b (?:\\\\w+ ){0,2}yak(?:m\\\\w*|[tı]\\\\w*|ar\\\\b|ac\\\\w*|ıy\\\\w*)'": 24, "the word 'fahise'": 24, "the word 'sex'": 20, "the word 'prezervatif'": 19, 'an e-mail address or a link': 18, "the word 'intihara'": 17}, 'pairs_in_length_range': 614515, 'pairs_linked_to_an_entry': 499525, 'links_dropped_translation_does_not_say_the_gloss': 979696, 'entries': 21967, 'entries_sensitive_without_tatoeba': 125, 'entries_with_tatoeba_examples': 9159, 'entries_with_a_wiktionary_sense_example': 1811, 'entries_with_any_example': 9828, 'share_entries_with_any_example': 0.4474, 'entries_by_number_of_tatoeba_examples': {'1': 1698, '2': 932, '3': 6529}}
+Examples: {'pairs_read': 658105, 'pairs_blocked': 2807, 'pairs_blocked_by_reason': {'too many digits': 522, "the word 'tatoeba'": 388, "the word 'intihar'": 192, "the word 'cıplak'": 163, "the phrase '\\\\bkendi(?:ni|mi|ne|n)\\\\b (?:\\\\w+ ){0,2}oldur\\\\w*'": 159, "the word 'cinsel'": 97, "the word 'seks'": 90, "the word 'fuck'": 47, "the word 'seksi'": 47, "the word 'shit'": 45, "the word 'ass'": 44, "the word 'dick'": 41, "the word 'tecavuz'": 34, "the word 'fucking'": 32, "the phrase '\\\\bstrangl'": 32, "the phrase '\\\\bkendi(?:ni|mi|ne|n)\\\\b (?:\\\\w+ ){0,2}vur(?:m\\\\w*|d\\\\w*|ur\\\\b|ac\\\\w*|uy\\\\w*)'": 30, "the word 'porno'": 27, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 26, "the word 'bok'": 24, "the phrase '\\\\bkendi(?:ni|mi|ne|n)\\\\b (?:\\\\w+ ){0,2}yak(?:m\\\\w*|[tı]\\\\w*|ar\\\\b|ac\\\\w*|ıy\\\\w*)'": 24, "the word 'fahise'": 24, "the word 'prezervatif'": 19, 'an e-mail address or a link': 18, "the word 'sex'": 18, "the word 'intihara'": 17}, 'pairs_in_length_range': 614483, 'pairs_linked_to_an_entry': 499497, 'links_dropped_translation_does_not_say_the_gloss': 979641, 'entries': 21967, 'entries_sensitive_without_tatoeba': 133, 'entries_with_tatoeba_examples': 9156, 'entries_with_a_wiktionary_sense_example': 1805, 'entries_with_any_example': 9821, 'share_entries_with_any_example': 0.4471, 'entries_by_number_of_tatoeba_examples': {'1': 1698, '2': 931, '3': 6527}}
 
 Links to words the pack lacks, dropped: 11929.
 
@@ -62,8 +62,8 @@ Links to words the pack lacks, dropped: 11929.
 * 144: sense dropped: tagged vulgar (e.g. mal, nah, nah, am, bok)
 * 120: sense dropped: tagged misspelling (e.g. dilbilgisi, ala, ayle, TC, emir)
 * 79: sense dropped: tagged rare (e.g. planet, tin, su, yurt, cet)
+* 58: example dropped: a blocked word, link or number (e.g. penis, alan, ulan, ulan, ki)
 * 50: sense dropped: tagged regional (e.g. yurt, yurt, maya, maya, dene)
-* 48: example dropped: a blocked word, link or number (e.g. penis, alan, ki, hela, kurmak)
 * 48: sense dropped: no gloss (e.g. damper, agami, kolay, fason, amfibi)
 * 43: sense dropped: tagged adana (e.g. dal, dal, tat, dalga, bile)
 * 31: sense dropped: tagged offensive (e.g. avel, avel, kömür, keçi, göt)
