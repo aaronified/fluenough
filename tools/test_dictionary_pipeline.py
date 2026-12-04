@@ -1721,5 +1721,35 @@ class RedirectRowTagsTest(unittest.TestCase):
         self.assertEqual(self.rows(entries), ["cas"])
 
 
+class RelatedWordShapesTest(unittest.TestCase):
+    """`derived`, `related`, `synonyms`, `antonyms` are lists of strings or of
+    objects with a `word` (the Tagalog extract)."""
+
+    def record(self, shape):
+        mk = (lambda w: w) if shape == "str" else (lambda w: {"word": w, "tags": ["x"], "_dis1": "0 0"})
+        r = rec("casa", derived=[mk("casita")], related=[mk("hogar")], synonyms=[mk("vivienda")],
+                antonyms=[mk("calle")])
+        r["senses"][0]["synonyms"] = [mk("hogar")]
+        return r
+
+    def test_both_shapes_give_the_same_entry(self):
+        a, _ = dc.convert(batch_cfg(), [self.record("str")])
+        b, _ = dc.convert(batch_cfg(), [self.record("dict")])
+        self.assertEqual(a, b)
+        self.assertEqual(a[0]["rel"], {"rel": ["hogar", "vivienda"], "der": ["casita"], "ant": ["calle"]})
+        self.assertEqual(a[0]["s"][0]["syn"], ["hogar"])
+
+    def test_an_item_with_no_usable_word_is_skipped_and_counted(self):
+        r = rec("casa", related=[{"tags": ["x"]}, {"word": ""}, 5, {"word": "hogar"}])
+        entries, report = dc.convert(batch_cfg(), [r])
+        self.assertEqual(entries[0]["rel"], {"rel": ["hogar"]})
+        self.assertEqual(report["skipped"]["related word dropped: no usable word"]["count"], 3)
+
+    def test_fetch_keeps_words_of_either_shape(self):
+        raw = {"word": "casa", "pos": "noun", "lang_code": "es", "senses": [{"glosses": ["x"]}],
+               "derived": [{"word": "casita", "tags": ["x"]}, "casona", {"tags": []}]}
+        self.assertEqual(df.prune(raw, batch_cfg())["derived"], ["casita", "casona"])
+
+
 if __name__ == "__main__":
     unittest.main()

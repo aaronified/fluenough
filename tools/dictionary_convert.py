@@ -92,6 +92,22 @@ def clean_etymology(text: str | None, word: str, lang_name: str, limit: int) -> 
     return out
 
 
+def word_list(items: object, skips: "Skips | None", where: str) -> list[str]:
+    """The words of a `derived`, `related`, `synonyms` or `antonyms` list. The
+    source gives strings or, in newer extracts, objects (`{"word": ..., "tags":
+    ...}`): the object's `word`. An item with no usable word is dropped and
+    counted."""
+    out: list[str] = []
+    for w in items if isinstance(items, list) else []:
+        if isinstance(w, dict):
+            w = w.get("word")
+        if isinstance(w, str) and w.strip():
+            out.append(w)
+        elif skips is not None:
+            skips.add("related word dropped: no usable word", where)
+    return out
+
+
 def _form_tags(tags: object) -> list[str]:
     return sorted({t for t in tags if isinstance(t, str)}) if isinstance(tags, list) else []
 
@@ -385,7 +401,7 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 exs.append({"t": text, "tr": tr, "s": "w"})
             if exs:
                 sense["ex"] = exs[:flt["max_examples_per_sense"]]
-            syn = [w for w in s.get("synonyms") or [] if isinstance(w, str)][:5]
+            syn = word_list(s.get("synonyms"), skips, word)[:5]
             if syn:
                 sense["syn"] = syn
             senses.append(sense)
@@ -477,10 +493,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         if ety and ety not in e["ety"]:
             e["ety"].append(ety)
         for src, dst in (("derived", "_der"), ("related", "_rel"), ("antonyms", "_ant")):
-            for w in rec.get(src) or []:
+            for w in word_list(rec.get(src), skips, word):
                 if w not in e[dst] and w != word:
                     e[dst].append(dl.nfc(w))
-        for w in rec.get("synonyms") or []:
+        for w in word_list(rec.get("synonyms"), skips, word):
             if w not in e["_rel"] and w != word:
                 e["_rel"].append(dl.nfc(w))
     # Redirects: each form becomes a row of its base word.

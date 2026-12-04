@@ -53,10 +53,11 @@ USER_AGENT = "fluenough-dictionary-tools (open-source, wiktextract reader)"
 
 
 def _words(items: object) -> list[str]:
-    """kaikki's `synonyms`, `derived` and so on are lists of {word, ...}."""
+    """kaikki's `synonyms`, `derived` and so on are lists of {word, ...} (or of
+    plain strings in some extracts)."""
     out = []
     for it in items if isinstance(items, list) else []:
-        w = it.get("word") if isinstance(it, dict) else None
+        w = it.get("word") if isinstance(it, dict) else it
         if isinstance(w, str) and w and w not in out:
             out.append(w)
     return out
