@@ -1,0 +1,289 @@
+# Unit 7 of the Arabic A1 path (the letters): the 28 letters of the Arabic alphabet in alphabet order, alif to yāʾ, one card each in its alone form. Sources read: en.wikipedia.org 'Arabic alphabet' and 'Arabic phonology'. The ipa of every card comes from tools/transcribe.py (the ar engine, read from the reading); the reading is the letter with a (a consonant) or its long vowel (alif).
+schema: 1
+id: "ar-script-letters"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "ar-0300"
+    target: "ا"
+    reading: "ā"
+    ipa: "ʔaː"
+    phonetic: "[ʔaː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0301"
+    target: "ب"
+    reading: "ba"
+    ipa: "ba"
+    phonetic: "[ba]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0302"
+    target: "ت"
+    reading: "ta"
+    ipa: "ta"
+    phonetic: "[tʰa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0303"
+    target: "ث"
+    reading: "tha"
+    ipa: "θa"
+    phonetic: "[θa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0304"
+    target: "ج"
+    reading: "ja"
+    ipa: "dʒa"
+    phonetic: "[dʒa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0305"
+    target: "ح"
+    reading: "ḥa"
+    ipa: "ħa"
+    phonetic: "[ħa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0306"
+    target: "خ"
+    reading: "kha"
+    ipa: "xa"
+    phonetic: "[xa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0307"
+    target: "د"
+    reading: "da"
+    ipa: "da"
+    phonetic: "[da]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0308"
+    target: "ذ"
+    reading: "dha"
+    ipa: "ða"
+    phonetic: "[ða]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0309"
+    target: "ر"
+    reading: "ra"
+    ipa: "ra"
+    phonetic: "[ra]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0310"
+    target: "ز"
+    reading: "za"
+    ipa: "za"
+    phonetic: "[za]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0311"
+    target: "س"
+    reading: "sa"
+    ipa: "sa"
+    phonetic: "[sa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0312"
+    target: "ش"
+    reading: "sha"
+    ipa: "ʃa"
+    phonetic: "[ʃa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0313"
+    target: "ص"
+    reading: "ṣa"
+    ipa: "sˤa"
+    phonetic: "[sˤɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0314"
+    target: "ض"
+    reading: "ḍa"
+    ipa: "dˤa"
+    phonetic: "[dˤɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0315"
+    target: "ط"
+    reading: "ṭa"
+    ipa: "tˤa"
+    phonetic: "[tˤɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0316"
+    target: "ظ"
+    reading: "ẓa"
+    ipa: "ðˤa"
+    phonetic: "[ðˤɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0317"
+    target: "ع"
+    reading: "ʿa"
+    ipa: "ʕa"
+    phonetic: "[ʕa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0318"
+    target: "غ"
+    reading: "gha"
+    ipa: "ɣa"
+    phonetic: "[ɣa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0319"
+    target: "ف"
+    reading: "fa"
+    ipa: "fa"
+    phonetic: "[fa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0320"
+    target: "ق"
+    reading: "qa"
+    ipa: "qa"
+    phonetic: "[qɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0321"
+    target: "ك"
+    reading: "ka"
+    ipa: "ka"
+    phonetic: "[kʰa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0322"
+    target: "ل"
+    reading: "la"
+    ipa: "la"
+    phonetic: "[la]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0323"
+    target: "م"
+    reading: "ma"
+    ipa: "ma"
+    phonetic: "[ma]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0324"
+    target: "ن"
+    reading: "na"
+    ipa: "na"
+    phonetic: "[na]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0325"
+    target: "ه"
+    reading: "ha"
+    ipa: "ha"
+    phonetic: "[ha]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0326"
+    target: "و"
+    reading: "wa"
+    ipa: "wa"
+    phonetic: "[wa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-none-forward"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0327"
+    target: "ي"
+    reading: "ya"
+    ipa: "ja"
+    phonetic: "[ja]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["letter", "joins-both"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }

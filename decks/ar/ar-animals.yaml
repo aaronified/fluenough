@@ -1,0 +1,475 @@
+# Unit 34 of the Arabic A1 path (ar-animals): animals, the A1 mark of the path. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-animals"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-3400"
+    target: "قطة"
+    reading: "qiṭṭa"
+    ipa: "qitˤtˤa"
+    phonetic: "[qitˤːɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه قطة.", reading: "hādhihi qiṭṭa.", ipa: "haːðihi qitˤtˤa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "قطة", base: "قطة", reading: "qiṭṭa" }] }
+      - { target: "أين القطة؟", reading: "ayna al-qiṭṭa?", ipa: "ʔajna ʔalqitˤtˤa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "القطة", base: "قطة", reading: "qiṭṭa" }] }
+  - id: "ar-3401"
+    target: "حصان"
+    reading: "ḥiṣān"
+    ipa: "ħisˤaːn"
+    phonetic: "[ħisˤɑːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B5%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أين الحصان؟", reading: "ayna al-ḥiṣān?", ipa: "ʔajna ʔalħisˤaːn", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الحصان", base: "حصان", reading: "ḥiṣān" }] }
+      - { target: "هذا حصان.", reading: "hādhā ḥiṣān.", ipa: "haːðaː ħisˤaːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حصان", base: "حصان", reading: "ḥiṣān" }] }
+  - id: "ar-3402"
+    target: "بقرة"
+    reading: "baqara"
+    ipa: "baqara"
+    phonetic: "[bɑqɑra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%82%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه بقرة.", reading: "hādhihi baqara.", ipa: "haːðihi baqara", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بقرة", base: "بقرة", reading: "baqara" }] }
+      - { target: "أين البقرة؟", reading: "ayna al-baqara?", ipa: "ʔajna ʔalbaqara", bases: [{ word: "أين", ref: "ar-1008" }, { word: "البقرة", base: "بقرة", reading: "baqara" }] }
+  - id: "ar-3403"
+    target: "خروف"
+    reading: "kharūf"
+    ipa: "xaruːf"
+    phonetic: "[xaruːf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D9%88%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "أين الخروف؟", reading: "ayna al-kharūf?", ipa: "ʔajna ʔalxaruːf", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الخروف", base: "خروف", reading: "kharūf" }] }
+      - { target: "هذا خروف.", reading: "hādhā kharūf.", ipa: "haːðaː xaruːf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "خروف", base: "خروف", reading: "kharūf" }] }
+  - id: "ar-3404"
+    target: "ماعز"
+    reading: "māʿiz"
+    ipa: "maːʕiz"
+    phonetic: "[maːʕiz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%B9%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "هذا ماعز.", reading: "hādhā māʿiz.", ipa: "haːðaː maːʕiz", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ماعز", base: "ماعز", reading: "māʿiz" }] }
+      - { target: "أين الماعز؟", reading: "ayna al-māʿiz?", ipa: "ʔajna ʔalmaːʕiz", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الماعز", base: "ماعز", reading: "māʿiz" }] }
+  - id: "ar-3405"
+    target: "حمار"
+    reading: "ḥimār"
+    ipa: "ħimaːr"
+    phonetic: "[ħimaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%85%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين الحمار؟", reading: "ayna al-ḥimār?", ipa: "ʔajna ʔalħimaːr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الحمار", base: "حمار", reading: "ḥimār" }] }
+      - { target: "هذا حمار.", reading: "hādhā ḥimār.", ipa: "haːðaː ħimaːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حمار", base: "حمار", reading: "ḥimār" }] }
+  - id: "ar-3406"
+    target: "ديك"
+    reading: "dīk"
+    ipa: "diːk"
+    phonetic: "[diːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%8A%D9%83" }
+    bases: "self"
+    examples:
+      - { target: "هذا ديك.", reading: "hādhā dīk.", ipa: "haːðaː diːk", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ديك", base: "ديك", reading: "dīk" }] }
+      - { target: "أين الديك؟", reading: "ayna ad-dīk?", ipa: "ʔajna ʔaddiːk", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الديك", base: "ديك", reading: "dīk" }] }
+  - id: "ar-3407"
+    target: "بط"
+    reading: "baṭṭ"
+    ipa: "batˤtˤ"
+    phonetic: "[bɑtˤː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B7" }
+    bases: "self"
+    examples:
+      - { target: "أين البط؟", reading: "ayna al-baṭṭ?", ipa: "ʔajna ʔalbatˤtˤ", bases: [{ word: "أين", ref: "ar-1008" }, { word: "البط", base: "بط", reading: "baṭṭ" }] }
+      - { target: "هذا بط.", reading: "hādhā baṭṭ.", ipa: "haːðaː batˤtˤ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بط", base: "بط", reading: "baṭṭ" }] }
+  - id: "ar-3408"
+    target: "أرنب"
+    reading: "arnab"
+    ipa: "ʔarnab"
+    phonetic: "[ʔarnab]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B1%D9%86%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذه أرنب.", reading: "hādhihi arnab.", ipa: "haːðihi ʔarnab", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "أرنب", base: "أرنب", reading: "arnab" }] }
+      - { target: "أين الأرنب؟", reading: "ayna al-ʾarnab?", ipa: "ʔajna ʔalʔarnab", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الأرنب", base: "أرنب", reading: "arnab" }] }
+  - id: "ar-3409"
+    target: "فأر"
+    reading: "faʾr"
+    ipa: "faʔr"
+    phonetic: "[faʔr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%A3%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين الفأر؟", reading: "ayna al-faʾr?", ipa: "ʔajna ʔalfaʔr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الفأر", base: "فأر", reading: "faʾr" }] }
+      - { target: "هذا فأر.", reading: "hādhā faʾr.", ipa: "haːðaː faʔr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "فأر", base: "فأر", reading: "faʾr" }] }
+  - id: "ar-3410"
+    target: "أسد"
+    reading: "asad"
+    ipa: "ʔasad"
+    phonetic: "[ʔasad]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B3%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا أسد.", reading: "hādhā asad.", ipa: "haːðaː ʔasad", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "أسد", base: "أسد", reading: "asad" }] }
+      - { target: "أين الأسد؟", reading: "ayna al-ʾasad?", ipa: "ʔajna ʔalʔasad", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الأسد", base: "أسد", reading: "asad" }] }
+  - id: "ar-3411"
+    target: "نمر"
+    reading: "namir"
+    ipa: "namir"
+    phonetic: "[namir]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%85%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين النمر؟", reading: "ayna an-namir?", ipa: "ʔajna ʔannamir", bases: [{ word: "أين", ref: "ar-1008" }, { word: "النمر", base: "نمر", reading: "namir" }] }
+      - { target: "هذا نمر.", reading: "hādhā namir.", ipa: "haːðaː namir", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "نمر", base: "نمر", reading: "namir" }] }
+  - id: "ar-3412"
+    target: "فيل"
+    reading: "fīl"
+    ipa: "fiːl"
+    phonetic: "[fiːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%8A%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا فيل.", reading: "hādhā fīl.", ipa: "haːðaː fiːl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "فيل", base: "فيل", reading: "fīl" }] }
+      - { target: "أين الفيل؟", reading: "ayna al-fīl?", ipa: "ʔajna ʔalfiːl", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الفيل", base: "فيل", reading: "fīl" }] }
+  - id: "ar-3413"
+    target: "قرد"
+    reading: "qird"
+    ipa: "qird"
+    phonetic: "[qird]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "أين القرد؟", reading: "ayna al-qird?", ipa: "ʔajna ʔalqird", bases: [{ word: "أين", ref: "ar-1008" }, { word: "القرد", base: "قرد", reading: "qird" }] }
+      - { target: "هذا قرد.", reading: "hādhā qird.", ipa: "haːðaː qird", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "قرد", base: "قرد", reading: "qird" }] }
+  - id: "ar-3414"
+    target: "ذئب"
+    reading: "dhiʾb"
+    ipa: "ðiʔb"
+    phonetic: "[ðiʔb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D8%A6%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا ذئب.", reading: "hādhā dhiʾb.", ipa: "haːðaː ðiʔb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ذئب", base: "ذئب", reading: "dhiʾb" }] }
+      - { target: "أين الذئب؟", reading: "ayna adh-dhiʾb?", ipa: "ʔajna ʔaððiʔb", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الذئب", base: "ذئب", reading: "dhiʾb" }] }
+  - id: "ar-3415"
+    target: "ثعلب"
+    reading: "thaʿlab"
+    ipa: "θaʕlab"
+    phonetic: "[θaʕlab]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D8%B9%D9%84%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "أين الثعلب؟", reading: "ayna ath-thaʿlab?", ipa: "ʔajna ʔaθθaʕlab", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الثعلب", base: "ثعلب", reading: "thaʿlab" }] }
+      - { target: "هذا ثعلب.", reading: "hādhā thaʿlab.", ipa: "haːðaː θaʕlab", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ثعلب", base: "ثعلب", reading: "thaʿlab" }] }
+  - id: "ar-3416"
+    target: "دب"
+    reading: "dubb"
+    ipa: "dubb"
+    phonetic: "[dubː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا دب.", reading: "hādhā dubb.", ipa: "haːðaː dubb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "دب", base: "دب", reading: "dubb" }] }
+      - { target: "أين الدب؟", reading: "ayna ad-dubb?", ipa: "ʔajna ʔaddubb", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الدب", base: "دب", reading: "dubb" }] }
+  - id: "ar-3417"
+    target: "زرافة"
+    reading: "zarāfa"
+    ipa: "zaraːfa"
+    phonetic: "[zaraːfa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين الزرافة؟", reading: "ayna az-zarāfa?", ipa: "ʔajna ʔazzaraːfa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الزرافة", base: "زرافة", reading: "zarāfa" }] }
+      - { target: "هذه زرافة.", reading: "hādhihi zarāfa.", ipa: "haːðihi zaraːfa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "زرافة", base: "زرافة", reading: "zarāfa" }] }
+  - id: "ar-3418"
+    target: "ثعبان"
+    reading: "thuʿbān"
+    ipa: "θuʕbaːn"
+    phonetic: "[θuʕbaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا ثعبان.", reading: "hādhā thuʿbān.", ipa: "haːðaː θuʕbaːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ثعبان", base: "ثعبان", reading: "thuʿbān" }] }
+      - { target: "أين الثعبان؟", reading: "ayna ath-thuʿbān?", ipa: "ʔajna ʔaθθuʕbaːn", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الثعبان", base: "ثعبان", reading: "thuʿbān" }] }
+  - id: "ar-3419"
+    target: "سمكة"
+    reading: "samaka"
+    ipa: "samaka"
+    phonetic: "[samakʰa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D9%83%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين السمكة؟", reading: "ayna as-samaka?", ipa: "ʔajna ʔassamaka", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السمكة", base: "سمكة", reading: "samaka" }] }
+      - { target: "هذه سمكة.", reading: "hādhihi samaka.", ipa: "haːðihi samaka", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "سمكة", base: "سمكة", reading: "samaka" }] }
+  - id: "ar-3420"
+    target: "طائر"
+    reading: "ṭāʾir"
+    ipa: "tˤaːʔir"
+    phonetic: "[tˤɑːʔir]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا طائر.", reading: "hādhā ṭāʾir.", ipa: "haːðaː tˤaːʔir", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "طائر", base: "طائر", reading: "ṭāʾir" }] }
+      - { target: "أين الطائر؟", reading: "ayna aṭ-ṭāʾir?", ipa: "ʔajna ʔatˤtˤaːʔir", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الطائر", base: "طائر", reading: "ṭāʾir" }] }
+  - id: "ar-3421"
+    target: "عصفور"
+    reading: "ʿuṣfūr"
+    ipa: "ʕusˤfuːr"
+    phonetic: "[ʕusˤfuːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B5%D9%81%D9%88%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين العصفور؟", reading: "ayna al-ʿuṣfūr?", ipa: "ʔajna ʔalʕusˤfuːr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "العصفور", base: "عصفور", reading: "ʿuṣfūr" }] }
+      - { target: "هذا عصفور.", reading: "hādhā ʿuṣfūr.", ipa: "haːðaː ʕusˤfuːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "عصفور", base: "عصفور", reading: "ʿuṣfūr" }] }
+  - id: "ar-3422"
+    target: "فراشة"
+    reading: "farāsha"
+    ipa: "faraːʃa"
+    phonetic: "[faraːʃa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%A7%D8%B4%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه فراشة.", reading: "hādhihi farāsha.", ipa: "haːðihi faraːʃa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "فراشة", base: "فراشة", reading: "farāsha" }] }
+      - { target: "أين الفراشة؟", reading: "ayna al-farāsha?", ipa: "ʔajna ʔalfaraːʃa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الفراشة", base: "فراشة", reading: "farāsha" }] }
+  - id: "ar-3423"
+    target: "نحلة"
+    reading: "naḥla"
+    ipa: "naħla"
+    phonetic: "[naħla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%AD%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين النحلة؟", reading: "ayna an-naḥla?", ipa: "ʔajna ʔannaħla", bases: [{ word: "أين", ref: "ar-1008" }, { word: "النحلة", base: "نحلة", reading: "naḥla" }] }
+      - { target: "هذه نحلة.", reading: "hādhihi naḥla.", ipa: "haːðihi naħla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "نحلة", base: "نحلة", reading: "naḥla" }] }
+  - id: "ar-3424"
+    target: "ذبابة"
+    reading: "dhubāba"
+    ipa: "ðubaːba"
+    phonetic: "[ðubaːba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D8%A8%D8%A7%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه ذبابة.", reading: "hādhihi dhubāba.", ipa: "haːðihi ðubaːba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ذبابة", base: "ذبابة", reading: "dhubāba" }] }
+      - { target: "أين الذبابة؟", reading: "ayna adh-dhubāba?", ipa: "ʔajna ʔaððubaːba", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الذبابة", base: "ذبابة", reading: "dhubāba" }] }
+  - id: "ar-3425"
+    target: "نملة"
+    reading: "namla"
+    ipa: "namla"
+    phonetic: "[namla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%85%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين النملة؟", reading: "ayna an-namla?", ipa: "ʔajna ʔannamla", bases: [{ word: "أين", ref: "ar-1008" }, { word: "النملة", base: "نملة", reading: "namla" }] }
+      - { target: "هذه نملة.", reading: "hādhihi namla.", ipa: "haːðihi namla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "نملة", base: "نملة", reading: "namla" }] }
+  - id: "ar-3426"
+    target: "عقرب"
+    reading: "ʿaqrab"
+    ipa: "ʕaqrab"
+    phonetic: "[ʕɑqrab]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%82%D8%B1%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا عقرب.", reading: "hādhā ʿaqrab.", ipa: "haːðaː ʕaqrab", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "عقرب", base: "عقرب", reading: "ʿaqrab" }] }
+      - { target: "أين العقرب؟", reading: "ayna al-ʿaqrab?", ipa: "ʔajna ʔalʕaqrab", bases: [{ word: "أين", ref: "ar-1008" }, { word: "العقرب", base: "عقرب", reading: "ʿaqrab" }] }
+  - id: "ar-3427"
+    target: "حيوان"
+    reading: "ḥayawān"
+    ipa: "ħajawaːn"
+    phonetic: "[ħajawaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%8A%D9%88%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أين الحيوان؟", reading: "ayna al-ḥayawān?", ipa: "ʔajna ʔalħajawaːn", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الحيوان", base: "حيوان", reading: "ḥayawān" }] }
+      - { target: "هذا حيوان.", reading: "hādhā ḥayawān.", ipa: "haːðaː ħajawaːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حيوان", base: "حيوان", reading: "ḥayawān" }] }
+  - id: "ar-3428"
+    target: "حمامة"
+    reading: "ḥamāma"
+    ipa: "ħamaːma"
+    phonetic: "[ħamaːma]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%85%D8%A7%D9%85%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه حمامة.", reading: "hādhihi ḥamāma.", ipa: "haːðihi ħamaːma", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "حمامة", base: "حمامة", reading: "ḥamāma" }] }
+      - { target: "أين الحمامة؟", reading: "ayna al-ḥamāma?", ipa: "ʔajna ʔalħamaːma", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الحمامة", base: "حمامة", reading: "ḥamāma" }] }
+  - id: "ar-3429"
+    target: "نسر"
+    reading: "nasr"
+    ipa: "nasr"
+    phonetic: "[nasr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B3%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين النسر؟", reading: "ayna an-nasr?", ipa: "ʔajna ʔannasr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "النسر", base: "نسر", reading: "nasr" }] }
+      - { target: "هذا نسر.", reading: "hādhā nasr.", ipa: "haːðaː nasr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "نسر", base: "نسر", reading: "nasr" }] }
+  - id: "ar-3430"
+    target: "تمساح"
+    reading: "timsāḥ"
+    ipa: "timsaːħ"
+    phonetic: "[tʰimsaːħ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["animals"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا تمساح.", reading: "hādhā timsāḥ.", ipa: "haːðaː timsaːħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "تمساح", base: "تمساح", reading: "timsāḥ" }] }
+      - { target: "أين التمساح؟", reading: "ayna at-timsāḥ?", ipa: "ʔajna ʔattimsaːħ", bases: [{ word: "أين", ref: "ar-1008" }, { word: "التمساح", base: "تمساح", reading: "timsāḥ" }] }

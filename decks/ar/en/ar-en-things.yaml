@@ -1,0 +1,570 @@
+schema: 1
+id: "ar-en-things"
+kind: "layer"
+core: "ar-things"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic things"
+license: "CC-BY-SA-4.0"
+description: "Things around you in Modern Standard Arabic: book, chair, table, key, door, window, bag, computer and more. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-3100":
+    native: "book"
+    notes:
+      "n1": "Plural: كتب (kutub)."
+    examples:
+      "هذا كتاب.":
+        native: "This is a book."
+        bases:
+          "كتاب": "book"
+      "عندي كتاب.":
+        native: "I have a book."
+        bases:
+          "عندي": "at; with (to have)"
+          "كتاب": "book"
+  "ar-3101":
+    native: "chair"
+    notes:
+      "n1": "Plural: كراسي (karāsī)."
+    examples:
+      "عندي كرسي.":
+        native: "I have a chair."
+        bases:
+          "عندي": "at; with (to have)"
+          "كرسي": "chair"
+      "هذا كرسي.":
+        native: "This is a chair."
+        bases:
+          "كرسي": "chair"
+  "ar-3102":
+    native: "table"
+    notes:
+      "n1": "Plural: طاولات (ṭāwilāt)."
+    examples:
+      "هذه طاولة.":
+        native: "This is a table."
+        bases:
+          "طاولة": "table"
+      "عندي طاولة.":
+        native: "I have a table."
+        bases:
+          "عندي": "at; with (to have)"
+          "طاولة": "table"
+  "ar-3103":
+    native: "key"
+    notes:
+      "n1": "Plural: مفاتيح (mafātīḥ)."
+    examples:
+      "عندي مفتاح.":
+        native: "I have a key."
+        bases:
+          "عندي": "at; with (to have)"
+          "مفتاح": "key"
+      "هذا مفتاح.":
+        native: "This is a key."
+        bases:
+          "مفتاح": "key"
+  "ar-3104":
+    native: "door"
+    notes:
+      "n1": "Plural: أبواب (abwāb)."
+    examples:
+      "هذا باب.":
+        native: "This is a door."
+        bases:
+          "باب": "door"
+      "عندي باب.":
+        native: "I have a door."
+        bases:
+          "عندي": "at; with (to have)"
+          "باب": "door"
+  "ar-3105":
+    native: "window"
+    notes:
+      "n1": "Plural: نوافذ (nawāfidh)."
+    examples:
+      "عندي نافذة.":
+        native: "I have a window."
+        bases:
+          "عندي": "at; with (to have)"
+          "نافذة": "window"
+      "هذه نافذة.":
+        native: "This is a window."
+        bases:
+          "نافذة": "window"
+  "ar-3106":
+    native: "bag"
+    notes:
+      "n1": "Plural: حقائب (ḥaqāʾib)."
+    examples:
+      "هذه حقيبة.":
+        native: "This is a bag."
+        bases:
+          "حقيبة": "bag"
+      "عندي حقيبة.":
+        native: "I have a bag."
+        bases:
+          "عندي": "at; with (to have)"
+          "حقيبة": "bag"
+  "ar-3107":
+    native: "umbrella"
+    notes:
+      "n1": "Plural: مظلات (maẓallāt)."
+    examples:
+      "عندي مظلة.":
+        native: "I have an umbrella."
+        bases:
+          "عندي": "at; with (to have)"
+          "مظلة": "umbrella"
+      "هذه مظلة.":
+        native: "This is an umbrella."
+        bases:
+          "مظلة": "umbrella"
+  "ar-3108":
+    native: "glasses"
+    notes:
+      "n1": "Plural: نظارات (naẓẓārāt)."
+    examples:
+      "هذه نظارة.":
+        native: "This is a pair of glasses."
+        bases:
+          "نظارة": "glasses"
+      "عندي نظارة.":
+        native: "I have a pair of glasses."
+        bases:
+          "عندي": "at; with (to have)"
+          "نظارة": "glasses"
+  "ar-3109":
+    native: "sheet of paper"
+    notes:
+      "n1": "With the article: الورقة (al-waraqa), the sheet of paper."
+    examples:
+      "عندي ورقة.":
+        native: "I have a sheet of paper."
+        bases:
+          "عندي": "at; with (to have)"
+          "ورقة": "sheet of paper"
+      "هذه ورقة.":
+        native: "This is a sheet of paper."
+        bases:
+          "ورقة": "sheet of paper"
+  "ar-3110":
+    native: "notebook"
+    notes:
+      "n1": "Plural: دفاتر (dafātir)."
+    examples:
+      "هذا دفتر.":
+        native: "This is a notebook."
+        bases:
+          "دفتر": "notebook"
+      "عندي دفتر.":
+        native: "I have a notebook."
+        bases:
+          "عندي": "at; with (to have)"
+          "دفتر": "notebook"
+  "ar-3111":
+    native: "picture"
+    notes:
+      "n1": "Plural: صور (ṣuwar)."
+    examples:
+      "عندي صورة.":
+        native: "I have a picture."
+        bases:
+          "عندي": "at; with (to have)"
+          "صورة": "picture"
+      "هذه صورة.":
+        native: "This is a picture."
+        bases:
+          "صورة": "picture"
+  "ar-3112":
+    native: "mirror"
+    notes:
+      "n1": "Plural: مرايا (marāyā)."
+    examples:
+      "هذه مرآة.":
+        native: "This is a mirror."
+        bases:
+          "مرآة": "mirror"
+      "عندي مرآة.":
+        native: "I have a mirror."
+        bases:
+          "عندي": "at; with (to have)"
+          "مرآة": "mirror"
+  "ar-3113":
+    native: "computer"
+    notes:
+      "n1": "Plural: حواسيب (ḥawāsīb)."
+    examples:
+      "عندي حاسوب.":
+        native: "I have a computer."
+        bases:
+          "عندي": "at; with (to have)"
+          "حاسوب": "computer"
+      "هذا حاسوب.":
+        native: "This is a computer."
+        bases:
+          "حاسوب": "computer"
+  "ar-3114":
+    native: "television"
+    notes:
+      "n1": "Plural: تلفازات (tilfāzāt)."
+    examples:
+      "هذا تلفاز.":
+        native: "This is a television."
+        bases:
+          "تلفاز": "television"
+      "عندي تلفاز.":
+        native: "I have a television."
+        bases:
+          "عندي": "at; with (to have)"
+          "تلفاز": "television"
+  "ar-3115":
+    native: "camera"
+    notes:
+      "n1": "Feminine, although it has no ة (tāʾ marbūṭa) ending. With the article: الكاميرا (al-kāmīrā), the camera."
+    examples:
+      "عندي كاميرا.":
+        native: "I have a camera."
+        bases:
+          "عندي": "at; with (to have)"
+          "كاميرا": "camera"
+      "هذه كاميرا.":
+        native: "This is a camera."
+        bases:
+          "كاميرا": "camera"
+  "ar-3116":
+    native: "wallet"
+    notes:
+      "n1": "Plural: محافظ (maḥāfiẓ)."
+    examples:
+      "هذه محفظة.":
+        native: "This is a wallet."
+        bases:
+          "محفظة": "wallet"
+      "عندي محفظة.":
+        native: "I have a wallet."
+        bases:
+          "عندي": "at; with (to have)"
+          "محفظة": "wallet"
+  "ar-3117":
+    native: "battery"
+    notes:
+      "n1": "Plural: بطاريات (baṭṭāriyyāt)."
+    examples:
+      "عندي بطارية.":
+        native: "I have a battery."
+        bases:
+          "عندي": "at; with (to have)"
+          "بطارية": "battery"
+      "هذه بطارية.":
+        native: "This is a battery."
+        bases:
+          "بطارية": "battery"
+  "ar-3118":
+    native: "toy"
+    notes:
+      "n1": "Plural: لعب (luʿab)."
+    examples:
+      "هذه لعبة.":
+        native: "This is a toy."
+        bases:
+          "لعبة": "toy"
+      "عندي لعبة.":
+        native: "I have a toy."
+        bases:
+          "عندي": "at; with (to have)"
+          "لعبة": "toy"
+  "ar-3119":
+    native: "rope"
+    notes:
+      "n1": "Plural: حبال (ḥibāl)."
+    examples:
+      "عندي حبل.":
+        native: "I have a rope."
+        bases:
+          "عندي": "at; with (to have)"
+          "حبل": "rope"
+      "هذا حبل.":
+        native: "This is a rope."
+        bases:
+          "حبل": "rope"
+  "ar-3120":
+    native: "lamp"
+    notes:
+      "n1": "Plural: مصابيح (maṣābīḥ)."
+    examples:
+      "هذا مصباح.":
+        native: "This is a lamp."
+        bases:
+          "مصباح": "lamp"
+      "عندي مصباح.":
+        native: "I have a lamp."
+        bases:
+          "عندي": "at; with (to have)"
+          "مصباح": "lamp"
+  "ar-3121":
+    native: "flag"
+    notes:
+      "n1": "Plural: أعلام (aʿlām)."
+    examples:
+      "عندي علم.":
+        native: "I have a flag."
+        bases:
+          "عندي": "at; with (to have)"
+          "علم": "flag"
+      "هذا علم.":
+        native: "This is a flag."
+        bases:
+          "علم": "flag"
+  "ar-3122":
+    native: "fire"
+    notes:
+      "n1": "Plural: نيران (nīrān). Feminine, although it has no ة (tāʾ marbūṭa) ending."
+    examples:
+      "هذه نار.":
+        native: "This is fire."
+        bases:
+          "نار": "fire"
+      "عندي نار.":
+        native: "I have fire."
+        bases:
+          "عندي": "at; with (to have)"
+          "نار": "fire"
+  "ar-3123":
+    native: "light"
+    notes:
+      "n1": "Plural: أضواء (aḍwāʾ)."
+    examples:
+      "عندي ضوء.":
+        native: "I have light."
+        bases:
+          "عندي": "at; with (to have)"
+          "ضوء": "light"
+      "هذا ضوء.":
+        native: "This is light."
+        bases:
+          "ضوء": "light"
+  "ar-3124":
+    native: "sound"
+    notes:
+      "n1": "Plural: أصوات (aṣwāt)."
+    examples:
+      "هذا صوت.":
+        native: "This is a sound."
+        bases:
+          "صوت": "sound"
+      "عندي صوت.":
+        native: "I have a sound."
+        bases:
+          "عندي": "at; with (to have)"
+          "صوت": "sound"
+  "ar-3125":
+    native: "colour"
+    notes:
+      "n1": "Plural: ألوان (alwān)."
+    examples:
+      "عندي لون.":
+        native: "I have a colour."
+        bases:
+          "عندي": "at; with (to have)"
+          "لون": "colour"
+      "هذا لون.":
+        native: "This is a colour."
+        bases:
+          "لون": "colour"
+  "ar-3126":
+    native: "letter"
+    notes:
+      "n1": "Plural: رسائل (rasāʾil)."
+    examples:
+      "هذه رسالة.":
+        native: "This is a letter."
+        bases:
+          "رسالة": "letter"
+      "عندي رسالة.":
+        native: "I have a letter."
+        bases:
+          "عندي": "at; with (to have)"
+          "رسالة": "letter"
+  "ar-3127":
+    native: "newspaper"
+    notes:
+      "n1": "Plural: جرائد (jarāʾid)."
+    examples:
+      "عندي جريدة.":
+        native: "I have a newspaper."
+        bases:
+          "عندي": "at; with (to have)"
+          "جريدة": "newspaper"
+      "هذه جريدة.":
+        native: "This is a newspaper."
+        bases:
+          "جريدة": "newspaper"
+  "ar-3128":
+    native: "magazine"
+    notes:
+      "n1": "Plural: مجلات (majallāt)."
+    examples:
+      "هذه مجلة.":
+        native: "This is a magazine."
+        bases:
+          "مجلة": "magazine"
+      "عندي مجلة.":
+        native: "I have a magazine."
+        bases:
+          "عندي": "at; with (to have)"
+          "مجلة": "magazine"
+  "ar-3129":
+    native: "card"
+    notes:
+      "n1": "Plural: بطاقات (biṭāqāt)."
+    examples:
+      "عندي بطاقة.":
+        native: "I have a card."
+        bases:
+          "عندي": "at; with (to have)"
+          "بطاقة": "card"
+      "هذه بطاقة.":
+        native: "This is a card."
+        bases:
+          "بطاقة": "card"
+  "ar-3130":
+    native: "scissors"
+    notes:
+      "n1": "Plural: مقصات (miqaṣṣāt)."
+    examples:
+      "هذا مقص.":
+        native: "This is a scissors."
+        bases:
+          "مقص": "scissors"
+      "عندي مقص.":
+        native: "I have a scissors."
+        bases:
+          "عندي": "at; with (to have)"
+          "مقص": "scissors"
+  "ar-3131":
+    native: "needle"
+    notes:
+      "n1": "Plural: إبر (ibar)."
+    examples:
+      "عندي إبرة.":
+        native: "I have a needle."
+        bases:
+          "عندي": "at; with (to have)"
+          "إبرة": "needle"
+      "هذه إبرة.":
+        native: "This is a needle."
+        bases:
+          "إبرة": "needle"
+  "ar-3132":
+    native: "candle"
+    notes:
+      "n1": "With the article: الشمعة (ash-shamʿa), the candle."
+    examples:
+      "هذه شمعة.":
+        native: "This is a candle."
+        bases:
+          "شمعة": "candle"
+      "عندي شمعة.":
+        native: "I have a candle."
+        bases:
+          "عندي": "at; with (to have)"
+          "شمعة": "candle"
+  "ar-3133":
+    native: "file"
+    notes:
+      "n1": "Plural: ملفات (milaffāt)."
+    examples:
+      "عندي ملف.":
+        native: "I have a file."
+        bases:
+          "عندي": "at; with (to have)"
+          "ملف": "file"
+      "هذا ملف.":
+        native: "This is a file."
+        bases:
+          "ملف": "file"
+  "ar-3134":
+    native: "machine"
+    notes:
+      "n1": "Plural: آلات (ālāt)."
+    examples:
+      "هذه آلة.":
+        native: "This is a machine."
+        bases:
+          "آلة": "machine"
+      "عندي آلة.":
+        native: "I have a machine."
+        bases:
+          "عندي": "at; with (to have)"
+          "آلة": "machine"
+  "ar-3135":
+    native: "lock"
+    notes:
+      "n1": "With the article: القفل (al-qafl), the lock."
+    examples:
+      "عندي قفل.":
+        native: "I have a lock."
+        bases:
+          "عندي": "at; with (to have)"
+          "قفل": "lock"
+      "هذا قفل.":
+        native: "This is a lock."
+        bases:
+          "قفل": "lock"
+  "ar-3136":
+    native: "soap"
+    notes:
+      "n1": "With the article: الصابون (aṣ-ṣābūn), the soap."
+    examples:
+      "هذا صابون.":
+        native: "This is soap."
+        bases:
+          "صابون": "soap"
+      "عندي صابون.":
+        native: "I have soap."
+        bases:
+          "عندي": "at; with (to have)"
+          "صابون": "soap"
+  "ar-3137":
+    native: "brush"
+    notes:
+      "n1": "With the article: الفرشاة (al-furshāh), the brush."
+    examples:
+      "عندي فرشاة.":
+        native: "I have a brush."
+        bases:
+          "عندي": "at; with (to have)"
+          "فرشاة": "brush"
+      "هذه فرشاة.":
+        native: "This is a brush."
+        bases:
+          "فرشاة": "brush"
+  "ar-3138":
+    native: "comb"
+    notes:
+      "n1": "Plural: أمشاط (amshāṭ)."
+    examples:
+      "هذا مشط.":
+        native: "This is a comb."
+        bases:
+          "مشط": "comb"
+      "عندي مشط.":
+        native: "I have a comb."
+        bases:
+          "عندي": "at; with (to have)"
+          "مشط": "comb"
+  "ar-3139":
+    native: "towel"
+    notes:
+      "n1": "Plural: منشفات (minshafāt)."
+    examples:
+      "عندي منشفة.":
+        native: "I have a towel."
+        bases:
+          "عندي": "at; with (to have)"
+          "منشفة": "towel"
+      "هذه منشفة.":
+        native: "This is a towel."
+        bases:
+          "منشفة": "towel"

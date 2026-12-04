@@ -1,0 +1,27 @@
+schema: 1
+id: "ar-en-grammar-root-and-pattern"
+kind: "layer"
+core: "ar-grammar-root-and-pattern"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Roots and patterns"
+license: "CC-BY-SA-4.0"
+description: "Seven roots of three consonants, each shown in the patterns that Arabic words are built on: the verb he did, the doer, the thing done, the place, and a related noun. The root carries the meaning and the pattern carries the role, so one root gives a family of words. Taken from Wikipedia's pages on Arabic verbs and templatic morphology. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Roots and patterns"
+  slot_name: "pattern"
+  slots:
+    "verb": "the verb: he did it (pattern faʿala)"
+    "doer": "the doer: one who does it (pattern fāʿil)"
+    "done": "the thing done: what is done (pattern mafʿūl)"
+    "place": "the place: where it is done (pattern mafʿal)"
+    "noun": "a related noun"
+  entries:
+    "k-t-b": "ك ت ب (k-t-b) is the root of writing: كتب (kataba), he wrote; كاتب (kātib), writer; مكتوب (maktūb), written; مكتب (maktab), office or desk; كتاب (kitāb), book"
+    "ayn-m-l": "ع م ل (reading ʿ-m-l) is the root of work and doing: عمل (reading ʿamila), he worked; عامل (reading ʿāmil), worker; معمول (maʿmūl), done, in force; معمل (maʿmal), laboratory or workshop"
+    "s-k-n": "س ك ن (s-k-n) is the root of dwelling and staying still: سكن (sakana), he lived; ساكن (sākin), resident; مسكون (maskūn), inhabited; مسكن (maskan), dwelling"
+    "q-r-hamza": "ق ر ء (q-r-ʾ) is the root of reading: قرأ (qaraʾa), he read; قارئ (qāriʾ), reader; مقروء (maqrūʾ), read, readable; قراءة (qirāʾa), reading"
+    "d-kh-l": "د خ ل (d-kh-l) is the root of entering: دخل (dakhala), he entered; داخل (dākhil), inside, entering; مدخل (madkhal), entrance; دخول (dukhūl), entering"
+    "f-t-h": "ف ت ح (f-t-ḥ) is the root of opening: فتح (fataḥa), he opened; فاتح (fātiḥ), opener, light in colour; مفتوح (maftūḥ), open; مفتاح (miftāḥ), key"
+    "j-l-s": "ج ل س (j-l-s) is the root of sitting: جلس (jalasa), he sat; جالس (jālis), sitting; مجلس (majlis), sitting place, council; جلوس (julūs), sitting"
+  notes: "Most Arabic words are built from a root of three consonants, such as ك ت ب (k-t-b, writing), and a pattern of vowels and added letters that goes round it. The pattern fāʿil gives the doer, as in كاتب (kātib, writer); mafʿūl gives the thing done, as in مكتوب (maktūb, written); mafʿal gives the place, as in مكتب (maktab, office). Learn the patterns once and every new root opens a family of words at a glance. A blank cell means the root has no everyday word in that pattern; patterns are not filled in just to complete a table. In the sentences the vowels follow the course's pausal reading, without case endings."

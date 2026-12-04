@@ -1,0 +1,219 @@
+# Unit 9 of the Arabic A1 path (the vowel marks and other signs): the long vowels written with letters (ā with ا and آ, ū with و, ī with ي), the short-vowel marks fatḥa, kasra and ḍamma that ordinary text leaves out, sukūn, shadda, tanwīn, the hamza and its seats, tāʾ marbūṭa, alif maqṣūra and the two diphthongs. Sources read: en.wikipedia.org 'Arabic alphabet' (diacritics) and 'Arabic phonology'. The ipa of every card comes from tools/transcribe.py (the ar engine, read from the reading).
+schema: 1
+id: "ar-script-vowel-marks"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "ar-0380"
+    target: "آ"
+    reading: "ā"
+    ipa: "ʔaː"
+    phonetic: "[ʔaː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0381"
+    target: "با"
+    reading: "bā"
+    ipa: "baː"
+    phonetic: "[baː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0382"
+    target: "بو"
+    reading: "bū"
+    ipa: "buː"
+    phonetic: "[buː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0383"
+    target: "بي"
+    reading: "bī"
+    ipa: "biː"
+    phonetic: "[biː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-letter", "long"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0384"
+    target: "بَ"
+    reading: "ba"
+    ipa: "ba"
+    phonetic: "[ba]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0385"
+    target: "بِ"
+    reading: "bi"
+    ipa: "bi"
+    phonetic: "[bi]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0386"
+    target: "بُ"
+    reading: "bu"
+    ipa: "bu"
+    phonetic: "[bu]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "short"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0387"
+    target: "بَدْ"
+    reading: "bad"
+    ipa: "bad"
+    phonetic: "[bad]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "sukun"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0388"
+    target: "جَيِّد"
+    reading: "jayyid"
+    ipa: "dʒajjid"
+    phonetic: "[dʒajːid]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "shadda"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0389"
+    target: "شُكْراً"
+    reading: "shukran"
+    ipa: "ʃukran"
+    phonetic: "[ʃukran]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "tanwin"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0390"
+    target: "كِتَابٌ"
+    reading: "kitābun"
+    ipa: "kitaːbun"
+    phonetic: "[kʰitʰaːbun]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "tanwin"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0391"
+    target: "كِتَابٍ"
+    reading: "kitābin"
+    ipa: "kitaːbin"
+    phonetic: "[kʰitʰaːbin]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel-mark", "tanwin"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0392"
+    target: "أخ"
+    reading: "akh"
+    ipa: "ʔax"
+    phonetic: "[ʔax]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["hamza", "hamza-on-alif"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0393"
+    target: "إلى"
+    reading: "ilā"
+    ipa: "ʔilaː"
+    phonetic: "[ʔilaː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["hamza", "hamza-under-alif"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0394"
+    target: "سؤال"
+    reading: "suʾāl"
+    ipa: "suʔaːl"
+    phonetic: "[suʔaːl]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["hamza", "hamza-on-waw"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0395"
+    target: "بئر"
+    reading: "biʾr"
+    ipa: "biʔr"
+    phonetic: "[biʔr]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["hamza", "hamza-on-yaa"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0396"
+    target: "سماء"
+    reading: "samāʾ"
+    ipa: "samaːʔ"
+    phonetic: "[samaːʔ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["hamza", "hamza-alone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0397"
+    target: "مدرسة"
+    reading: "madrasa"
+    ipa: "madrasa"
+    phonetic: "[madrasa]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["other-sign", "taa-marbuta"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0398"
+    target: "على"
+    reading: "ʿalā"
+    ipa: "ʕalaː"
+    phonetic: "[ʕalaː]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["other-sign", "alif-maqsura"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0399"
+    target: "بَيْت"
+    reading: "bayt"
+    ipa: "bajt"
+    phonetic: "[bajt]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["diphthong"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }
+  - id: "ar-0400"
+    target: "يَوْم"
+    reading: "yawm"
+    ipa: "jawm"
+    phonetic: "[jawm]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["diphthong"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Arabic_alphabet" }

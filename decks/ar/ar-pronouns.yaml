@@ -1,0 +1,499 @@
+# Unit 4 of the Arabic A1 path (ar-pronouns): pronouns, this and that, the word for having, and the words for people. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1100"
+    target: "هو"
+    reading: "huwa"
+    ipa: "huwa"
+    phonetic: "[huwa]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "هو والدي.", reading: "huwa wālidī.", ipa: "huwa waːlidiː", bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "والدي", base: "والد", reading: "wālid" }] }
+      - { target: "من هو؟", reading: "man huwa?", ipa: "man huwa", bases: [{ word: "من", ref: "ar-1002" }, { word: "هو", base: "هو", reading: "huwa" }] }
+  - id: "ar-1101"
+    target: "هي"
+    reading: "hiya"
+    ipa: "hija"
+    phonetic: "[hija]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هي أمي.", reading: "hiya ummī.", ipa: "hija ʔummiː", bases: [{ word: "هي", base: "هي", reading: "hiya" }, { word: "أمي", base: "أم", reading: "umm" }] }
+      - { target: "من هي؟", reading: "man hiya?", ipa: "man hija", bases: [{ word: "من", ref: "ar-1002" }, { word: "هي", base: "هي", reading: "hiya" }] }
+  - id: "ar-1102"
+    target: "نحن"
+    reading: "naḥnu"
+    ipa: "naħnu"
+    phonetic: "[naħnu]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%AD%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "نحن هنا.", reading: "naḥnu hunā.", ipa: "naħnu hunaː", bases: [{ word: "نحن", base: "نحن", reading: "naḥnu" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل نحن هنا؟", reading: "hal naḥnu hunā?", ipa: "hal naħnu hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "نحن", base: "نحن", reading: "naḥnu" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1103"
+    target: "أنتم"
+    reading: "antum"
+    ipa: "ʔantum"
+    phonetic: "[ʔantʰum]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%86%D8%AA%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هل أنتم هنا؟", reading: "hal antum hunā?", ipa: "hal ʔantum hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنتم", base: "أنتم", reading: "antum" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "أنتم هنا.", reading: "antum hunā.", ipa: "ʔantum hunaː", bases: [{ word: "أنتم", base: "أنتم", reading: "antum" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1104"
+    target: "أنتن"
+    reading: "antunna"
+    ipa: "ʔantunna"
+    phonetic: "[ʔantʰunːa]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%86%D8%AA%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أنتن هنا.", reading: "antunna hunā.", ipa: "ʔantunna hunaː", bases: [{ word: "أنتن", base: "أنتن", reading: "antunna" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل أنتن هنا؟", reading: "hal antunna hunā?", ipa: "hal ʔantunna hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنتن", base: "أنتن", reading: "antunna" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1105"
+    target: "هم"
+    reading: "hum"
+    ipa: "hum"
+    phonetic: "[hum]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هم هنا.", reading: "hum hunā.", ipa: "hum hunaː", bases: [{ word: "هم", base: "هم", reading: "hum" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل هم هنا؟", reading: "hal hum hunā?", ipa: "hal hum hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "هم", base: "هم", reading: "hum" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1106"
+    target: "هن"
+    reading: "hunna"
+    ipa: "hunna"
+    phonetic: "[hunːa]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هن هنا.", reading: "hunna hunā.", ipa: "hunna hunaː", bases: [{ word: "هن", base: "هن", reading: "hunna" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل هن هنا؟", reading: "hal hunna hunā?", ipa: "hal hunna hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "هن", base: "هن", reading: "hunna" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1107"
+    target: "هذا"
+    reading: "hādhā"
+    ipa: "haːðaː"
+    phonetic: "[haːðaː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B0%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "هذا قلم.", reading: "hādhā qalam.", ipa: "haːðaː qalam", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "قلم", ref: "ar-0420" }] }
+      - { target: "ما هذا؟", reading: "mā hādhā?", ipa: "maː haːðaː", bases: [{ word: "ما", ref: "ar-1000" }, { word: "هذا", base: "هذا", reading: "hādhā" }] }
+  - id: "ar-1108"
+    target: "هذه"
+    reading: "hādhihi"
+    ipa: "haːðihi"
+    phonetic: "[haːðihi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B0%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة.", reading: "hādhihi ghurfa.", ipa: "haːðihi ɣurfa", bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "غرفة", ref: "ar-0424" }] }
+      - { target: "ما هذه؟", reading: "mā hādhihi?", ipa: "maː haːðihi", bases: [{ word: "ما", ref: "ar-1000" }, { word: "هذه", base: "هذه", reading: "hādhihi" }] }
+  - id: "ar-1109"
+    target: "ذلك"
+    reading: "dhālika"
+    ipa: "ðaːlika"
+    phonetic: "[ðaːlikʰa]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D9%84%D9%83" }
+    bases: "self"
+    examples:
+      - { target: "ذلك كلب.", reading: "dhālika kalb.", ipa: "ðaːlika kalb", bases: [{ word: "ذلك", base: "ذلك", reading: "dhālika" }, { word: "كلب", ref: "ar-0422" }] }
+      - { target: "ذلك قلم جيد.", reading: "dhālika qalam jayyid.", ipa: "ðaːlika qalam dʒajjid", bases: [{ word: "ذلك", base: "ذلك", reading: "dhālika" }, { word: "قلم", ref: "ar-0420" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1110"
+    target: "تلك"
+    reading: "tilka"
+    ipa: "tilka"
+    phonetic: "[tʰilkʰa]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D9%83" }
+    bases: "self"
+    examples:
+      - { target: "تلك غرفة.", reading: "tilka ghurfa.", ipa: "tilka ɣurfa", bases: [{ word: "تلك", base: "تلك", reading: "tilka" }, { word: "غرفة", ref: "ar-0424" }] }
+      - { target: "تلك أم جيدة.", reading: "tilka umm jayyida.", ipa: "tilka ʔumm dʒajjida", bases: [{ word: "تلك", base: "تلك", reading: "tilka" }, { word: "أم", ref: "ar-0445" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+  - id: "ar-1111"
+    target: "هؤلاء"
+    reading: "hāʾulāʾ"
+    ipa: "haːʔulaːʔ"
+    phonetic: "[haːʔulaːʔ]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%A4%D9%84%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "هؤلاء هنا.", reading: "hāʾulāʾ hunā.", ipa: "haːʔulaːʔ hunaː", bases: [{ word: "هؤلاء", base: "هؤلاء", reading: "hāʾulāʾ" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "من هؤلاء؟", reading: "man hāʾulāʾ?", ipa: "man haːʔulaːʔ", bases: [{ word: "من", ref: "ar-1002" }, { word: "هؤلاء", base: "هؤلاء", reading: "hāʾulāʾ" }] }
+  - id: "ar-1112"
+    target: "عند"
+    reading: "ʿinda"
+    ipa: "ʕinda"
+    phonetic: "[ʕinda]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%86%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "عندي كتاب.", reading: "ʿindī kitāb.", ipa: "ʕindiː kitaːb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "هل عندك قلم؟", reading: "hal ʿindaka qalam?", ipa: "hal ʕindaka qalam", bases: [{ word: "هل", ref: "ar-0437" }, { word: "عندك", base: "عند", reading: "ʿinda" }, { word: "قلم", ref: "ar-0420" }] }
+  - id: "ar-1113"
+    target: "رجل"
+    reading: "rajul"
+    ipa: "radʒul"
+    phonetic: "[radʒul]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AC%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا رجل.", reading: "hādhā rajul.", ipa: "haːðaː radʒul", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "رجل", base: "رجل", reading: "rajul" }] }
+      - { target: "أين الرجل؟", reading: "ayna ar-rajul?", ipa: "ʔajna ʔarradʒul", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الرجل", base: "رجل", reading: "rajul" }] }
+  - id: "ar-1114"
+    target: "امرأة"
+    reading: "imraʾa"
+    ipa: "ʔimraʔa"
+    phonetic: "[ʔimraʔa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%B1%D8%A3%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه امرأة.", reading: "hādhihi imraʾa.", ipa: "haːðihi ʔimraʔa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "امرأة", base: "امرأة", reading: "imraʾa" }] }
+      - { target: "أين المرأة؟", reading: "ayna al-marʾa?", ipa: "ʔajna ʔalmarʔa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "المرأة", base: "امرأة", reading: "imraʾa" }] }
+  - id: "ar-1115"
+    target: "بنت"
+    reading: "bint"
+    ipa: "bint"
+    phonetic: "[bint]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هذه بنت.", reading: "hādhihi bint.", ipa: "haːðihi bint", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بنت", base: "بنت", reading: "bint" }] }
+      - { target: "أين البنت؟", reading: "ayna al-bint?", ipa: "ʔajna ʔalbint", bases: [{ word: "أين", ref: "ar-1008" }, { word: "البنت", base: "بنت", reading: "bint" }] }
+  - id: "ar-1116"
+    target: "طفل"
+    reading: "ṭifl"
+    ipa: "tˤifl"
+    phonetic: "[tˤifl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D9%81%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا طفل.", reading: "hādhā ṭifl.", ipa: "haːðaː tˤifl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "طفل", base: "طفل", reading: "ṭifl" }] }
+      - { target: "أين الطفل؟", reading: "ayna aṭ-ṭifl?", ipa: "ʔajna ʔatˤtˤifl", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الطفل", base: "طفل", reading: "ṭifl" }] }
+  - id: "ar-1117"
+    target: "شخص"
+    reading: "shakhṣ"
+    ipa: "ʃaxsˤ"
+    phonetic: "[ʃaxsˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%AE%D8%B5" }
+    bases: "self"
+    examples:
+      - { target: "هذا شخص جيد.", reading: "hādhā shakhṣ jayyid.", ipa: "haːðaː ʃaxsˤ dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "شخص", base: "شخص", reading: "shakhṣ" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "من هذا الشخص؟", reading: "man hādhā ash-shakhṣ?", ipa: "man haːðaː ʔaʃʃaxsˤ", bases: [{ word: "من", ref: "ar-1002" }, { word: "هذا", ref: "ar-1107" }, { word: "الشخص", base: "شخص", reading: "shakhṣ" }] }
+  - id: "ar-1118"
+    target: "ناس"
+    reading: "nās"
+    ipa: "naːs"
+    phonetic: "[naːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هؤلاء ناس.", reading: "hāʾulāʾ nās.", ipa: "haːʔulaːʔ naːs", bases: [{ word: "هؤلاء", ref: "ar-1111" }, { word: "ناس", base: "ناس", reading: "nās" }] }
+      - { target: "أين الناس؟", reading: "ayna an-nās?", ipa: "ʔajna ʔannaːs", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الناس", base: "ناس", reading: "nās" }] }
+  - id: "ar-1119"
+    target: "صديق"
+    reading: "ṣadīq"
+    ipa: "sˤadiːq"
+    phonetic: "[sˤɑdiːq]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AF%D9%8A%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هو صديقي.", reading: "huwa ṣadīqī.", ipa: "huwa sˤadiːqiː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "صديقي", base: "صديق", reading: "ṣadīq" }] }
+      - { target: "هذا صديق جيد.", reading: "hādhā ṣadīq jayyid.", ipa: "haːðaː sˤadiːq dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "صديق", base: "صديق", reading: "ṣadīq" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1120"
+    target: "صديقة"
+    reading: "ṣadīqa"
+    ipa: "sˤadiːqa"
+    phonetic: "[sˤɑdiːqɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AF%D9%8A%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هي صديقتي.", reading: "hiya ṣadīqatī.", ipa: "hija sˤadiːqatiː", bases: [{ word: "هي", ref: "ar-1101" }, { word: "صديقتي", base: "صديقة", reading: "ṣadīqa" }] }
+      - { target: "هذه صديقة جيدة.", reading: "hādhihi ṣadīqa jayyida.", ipa: "haːðihi sˤadiːqa dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "صديقة", base: "صديقة", reading: "ṣadīqa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+  - id: "ar-1121"
+    target: "جار"
+    reading: "jār"
+    ipa: "dʒaːr"
+    phonetic: "[dʒaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هو جاري.", reading: "huwa jārī.", ipa: "huwa dʒaːriː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "جاري", base: "جار", reading: "jār" }] }
+      - { target: "أين الجار؟", reading: "ayna al-jār?", ipa: "ʔajna ʔaldʒaːr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الجار", base: "جار", reading: "jār" }] }
+  - id: "ar-1122"
+    target: "سيد"
+    reading: "sayyid"
+    ipa: "sajjid"
+    phonetic: "[sajːid]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا السيد.", reading: "hādhā as-sayyid.", ipa: "haːðaː ʔassajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "السيد", base: "سيد", reading: "sayyid" }] }
+      - { target: "أين السيد؟", reading: "ayna as-sayyid?", ipa: "ʔajna ʔassajjid", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السيد", base: "سيد", reading: "sayyid" }] }
+  - id: "ar-1123"
+    target: "سيدة"
+    reading: "sayyida"
+    ipa: "sajjida"
+    phonetic: "[sajːida]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%AF%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه السيدة.", reading: "hādhihi as-sayyida.", ipa: "haːðihi ʔassajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "السيدة", base: "سيدة", reading: "sayyida" }] }
+      - { target: "أين السيدة؟", reading: "ayna as-sayyida?", ipa: "ʔajna ʔassajjida", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السيدة", base: "سيدة", reading: "sayyida" }] }
+  - id: "ar-1124"
+    target: "شاب"
+    reading: "shābb"
+    ipa: "ʃaːbb"
+    phonetic: "[ʃaːbː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا شاب جيد.", reading: "hādhā shābb jayyid.", ipa: "haːðaː ʃaːbb dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "شاب", base: "شاب", reading: "shābb" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الشاب؟", reading: "ayna ash-shābb?", ipa: "ʔajna ʔaʃʃaːbb", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الشاب", base: "شاب", reading: "shābb" }] }
+  - id: "ar-1125"
+    target: "فتاة"
+    reading: "fatāh"
+    ipa: "fataːh"
+    phonetic: "[fatʰaːh]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%AA%D8%A7%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه فتاة.", reading: "hādhihi fatāh.", ipa: "haːðihi fataːh", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "فتاة", base: "فتاة", reading: "fatāh" }] }
+      - { target: "أين الفتاة؟", reading: "ayna al-fatāh?", ipa: "ʔajna ʔalfataːh", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الفتاة", base: "فتاة", reading: "fatāh" }] }
+  - id: "ar-1126"
+    target: "أنتما"
+    reading: "antumā"
+    ipa: "ʔantumaː"
+    phonetic: "[ʔantʰumaː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%86%D8%AA%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "أنتما هنا.", reading: "antumā hunā.", ipa: "ʔantumaː hunaː", bases: [{ word: "أنتما", base: "أنتما", reading: "antumā" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل أنتما هنا؟", reading: "hal antumā hunā?", ipa: "hal ʔantumaː hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنتما", base: "أنتما", reading: "antumā" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1127"
+    target: "هما"
+    reading: "humā"
+    ipa: "humaː"
+    phonetic: "[humaː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "هما هنا.", reading: "humā hunā.", ipa: "humaː hunaː", bases: [{ word: "هما", base: "هما", reading: "humā" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل هما هنا؟", reading: "hal humā hunā?", ipa: "hal humaː hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "هما", base: "هما", reading: "humā" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1128"
+    target: "أولئك"
+    reading: "ulāʾika"
+    ipa: "ʔulaːʔika"
+    phonetic: "[ʔulaːʔikʰa]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%88%D9%84%D8%A6%D9%83" }
+    bases: "self"
+    examples:
+      - { target: "أولئك أولاد.", reading: "ulāʾika awlād.", ipa: "ʔulaːʔika ʔawlaːd", bases: [{ word: "أولئك", base: "أولئك", reading: "ulāʾika" }, { word: "أولاد", base: "ولد", reading: "walad" }] }
+      - { target: "من أولئك؟", reading: "man ulāʾika?", ipa: "man ʔulaːʔika", bases: [{ word: "من", ref: "ar-1002" }, { word: "أولئك", base: "أولئك", reading: "ulāʾika" }] }
+  - id: "ar-1129"
+    target: "هذان"
+    reading: "hādhāni"
+    ipa: "haːðaːni"
+    phonetic: "[haːðaːni]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B0%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذان هنا.", reading: "hādhāni hunā.", ipa: "haːðaːni hunaː", bases: [{ word: "هذان", base: "هذان", reading: "hādhāni" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "من هذان؟", reading: "man hādhāni?", ipa: "man haːðaːni", bases: [{ word: "من", ref: "ar-1002" }, { word: "هذان", base: "هذان", reading: "hādhāni" }] }
+  - id: "ar-1130"
+    target: "هاتان"
+    reading: "hātāni"
+    ipa: "haːtaːni"
+    phonetic: "[haːtʰaːni]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%A7%D8%AA%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هاتان هنا.", reading: "hātāni hunā.", ipa: "haːtaːni hunaː", bases: [{ word: "هاتان", base: "هاتان", reading: "hātāni" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "من هاتان؟", reading: "man hātāni?", ipa: "man haːtaːni", bases: [{ word: "من", ref: "ar-1002" }, { word: "هاتان", base: "هاتان", reading: "hātāni" }] }
+  - id: "ar-1131"
+    target: "الذي"
+    reading: "alladhī"
+    ipa: "ʔallaðiː"
+    phonetic: "[ʔalːaðiː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%B0%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "الولد الذي هنا صديق.", reading: "al-walad alladhī hunā ṣadīq.", ipa: "ʔalwalad ʔallaðiː hunaː sˤadiːq", bases: [{ word: "الولد", base: "ولد", reading: "walad" }, { word: "الذي", base: "الذي", reading: "alladhī" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "صديق", ref: "ar-1119" }] }
+      - { target: "الكتاب الذي هنا جديد.", reading: "al-kitāb alladhī hunā jadīd.", ipa: "ʔalkitaːb ʔallaðiː hunaː dʒadiːd", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "الذي", base: "الذي", reading: "alladhī" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "جديد", base: "جديد", reading: "jadīd" }] }
+  - id: "ar-1132"
+    target: "التي"
+    reading: "allatī"
+    ipa: "ʔallatiː"
+    phonetic: "[ʔalːatʰiː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%AA%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "الغرفة التي هنا كبيرة.", reading: "al-ghurfa allatī hunā kabīra.", ipa: "ʔalɣurfa ʔallatiː hunaː kabiːra", bases: [{ word: "الغرفة", base: "غرفة", reading: "ghurfa" }, { word: "التي", base: "التي", reading: "allatī" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }] }
+      - { target: "الفتاة التي هنا صديقة.", reading: "al-fatāh allatī hunā ṣadīqa.", ipa: "ʔalfataːh ʔallatiː hunaː sˤadiːqa", bases: [{ word: "الفتاة", base: "فتاة", reading: "fatāh" }, { word: "التي", base: "التي", reading: "allatī" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "صديقة", ref: "ar-1120" }] }
+  - id: "ar-1133"
+    target: "أحد"
+    reading: "aḥad"
+    ipa: "ʔaħad"
+    phonetic: "[ʔaħad]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AD%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هل أحد هنا؟", reading: "hal aḥad hunā?", ipa: "hal ʔaħad hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "أحد", base: "أحد", reading: "aḥad" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "أحد الأولاد هنا.", reading: "aḥad al-ʾawlād hunā.", ipa: "ʔaħad ʔalʔawlaːd hunaː", bases: [{ word: "أحد", base: "أحد", reading: "aḥad" }, { word: "الأولاد", base: "ولد", reading: "walad" }, { word: "هنا", base: "هنا", reading: "hunā" }] }

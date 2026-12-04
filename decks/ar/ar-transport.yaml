@@ -1,0 +1,145 @@
+# Unit 27 of the Arabic A1 path (ar-transport): vehicles and travel places. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-transport"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-2800"
+    target: "سيارة"
+    reading: "sayyāra"
+    ipa: "sajjaːra"
+    phonetic: "[sajːaːra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه سيارة.", reading: "hādhihi sayyāra.", ipa: "haːðihi sajjaːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "سيارة", base: "سيارة", reading: "sayyāra" }] }
+      - { target: "أنا في السيارة.", reading: "anā fī as-sayyāra.", ipa: "ʔanaː fiː ʔassajjaːra", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "السيارة", base: "سيارة", reading: "sayyāra" }] }
+  - id: "ar-2801"
+    target: "حافلة"
+    reading: "ḥāfila"
+    ipa: "ħaːfila"
+    phonetic: "[ħaːfila]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%A7%D9%81%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الحافلة.", reading: "anā fī al-ḥāfila.", ipa: "ʔanaː fiː ʔalħaːfila", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الحافلة", base: "حافلة", reading: "ḥāfila" }] }
+      - { target: "هذه حافلة.", reading: "hādhihi ḥāfila.", ipa: "haːðihi ħaːfila", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "حافلة", base: "حافلة", reading: "ḥāfila" }] }
+  - id: "ar-2802"
+    target: "قطار"
+    reading: "qiṭār"
+    ipa: "qitˤaːr"
+    phonetic: "[qitˤɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا قطار.", reading: "hādhā qiṭār.", ipa: "haːðaː qitˤaːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "قطار", base: "قطار", reading: "qiṭār" }] }
+      - { target: "أنا في القطار.", reading: "anā fī al-qiṭār.", ipa: "ʔanaː fiː ʔalqitˤaːr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "القطار", base: "قطار", reading: "qiṭār" }] }
+  - id: "ar-2803"
+    target: "طائرة"
+    reading: "ṭāʾira"
+    ipa: "tˤaːʔira"
+    phonetic: "[tˤɑːʔira]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الطائرة.", reading: "anā fī aṭ-ṭāʾira.", ipa: "ʔanaː fiː ʔatˤtˤaːʔira", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الطائرة", base: "طائرة", reading: "ṭāʾira" }] }
+      - { target: "هذه طائرة.", reading: "hādhihi ṭāʾira.", ipa: "haːðihi tˤaːʔira", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "طائرة", base: "طائرة", reading: "ṭāʾira" }] }
+  - id: "ar-2804"
+    target: "دراجة"
+    reading: "darrāja"
+    ipa: "darraːdʒa"
+    phonetic: "[darːaːdʒa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه دراجة.", reading: "hādhihi darrāja.", ipa: "haːðihi darraːdʒa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "دراجة", base: "دراجة", reading: "darrāja" }] }
+      - { target: "أنا في الدراجة.", reading: "anā fī ad-darrāja.", ipa: "ʔanaː fiː ʔaddarraːdʒa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الدراجة", base: "دراجة", reading: "darrāja" }] }
+  - id: "ar-2805"
+    target: "تاكسي"
+    reading: "tāksī"
+    ipa: "taːksiː"
+    phonetic: "[tʰaːksiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D9%83%D8%B3%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "أنا في التاكسي.", reading: "anā fī at-tāksī.", ipa: "ʔanaː fiː ʔattaːksiː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "التاكسي", base: "تاكسي", reading: "tāksī" }] }
+      - { target: "هذا تاكسي.", reading: "hādhā tāksī.", ipa: "haːðaː taːksiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "تاكسي", base: "تاكسي", reading: "tāksī" }] }
+  - id: "ar-2806"
+    target: "مطار"
+    reading: "maṭār"
+    ipa: "matˤaːr"
+    phonetic: "[mɑtˤɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا مطار.", reading: "hādhā maṭār.", ipa: "haːðaː matˤaːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مطار", base: "مطار", reading: "maṭār" }] }
+      - { target: "أنا في المطار.", reading: "anā fī al-maṭār.", ipa: "ʔanaː fiː ʔalmatˤaːr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المطار", base: "مطار", reading: "maṭār" }] }
+  - id: "ar-2807"
+    target: "محطة"
+    reading: "maḥaṭṭa"
+    ipa: "maħatˤtˤa"
+    phonetic: "[maħɑtˤːɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المحطة.", reading: "anā fī al-maḥaṭṭa.", ipa: "ʔanaː fiː ʔalmaħatˤtˤa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المحطة", base: "محطة", reading: "maḥaṭṭa" }] }
+      - { target: "هذه محطة.", reading: "hādhihi maḥaṭṭa.", ipa: "haːðihi maħatˤtˤa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "محطة", base: "محطة", reading: "maḥaṭṭa" }] }
+  - id: "ar-2808"
+    target: "تذكرة"
+    reading: "tadhkira"
+    ipa: "taðkira"
+    phonetic: "[tʰaðkʰira]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B0%D9%83%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه تذكرة.", reading: "hādhihi tadhkira.", ipa: "haːðihi taðkira", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "تذكرة", base: "تذكرة", reading: "tadhkira" }] }
+      - { target: "عندي تذكرة.", reading: "ʿindī tadhkira.", ipa: "ʕindiː taðkira", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "تذكرة", base: "تذكرة", reading: "tadhkira" }] }

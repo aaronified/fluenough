@@ -1,0 +1,203 @@
+# Punjabi wave 3 (unit postpositions). The genitive postposition ਦਾ (dā), which agrees with the thing owned, after a noun in its oblique form. Forms follow the en.wiktionary noun tables; readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-genitive"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["m-sg", "m-pl", "f-sg", "f-pl"]
+  entries:
+    - lemma: "ਮੁੰਡਾ"
+      key: "munda"
+      reading: "muṇḍā"
+      ipa: "mʊɳɖaː"
+      forms:
+        "m-sg": "ਮੁੰਡੇ ਦਾ"
+        "m-pl": "ਮੁੰਡੇ ਦੇ"
+        "f-sg": "ਮੁੰਡੇ ਦੀ"
+        "f-pl": "ਮੁੰਡੇ ਦੀਆਂ"
+      readings:
+        "m-sg": "muṇḍe dā"
+        "m-pl": "muṇḍe de"
+        "f-sg": "muṇḍe dī"
+        "f-pl": "muṇḍe dīāṁ"
+      ipas:
+        "m-sg": "mʊɳɖeː d̪aː"
+        "m-pl": "mʊɳɖeː d̪eː"
+        "f-sg": "mʊɳɖeː d̪iː"
+        "f-pl": "mʊɳɖeː d̪iːãː"
+    - lemma: "ਕੁੜੀ"
+      key: "kuri"
+      reading: "kuṛī"
+      ipa: "kʊɽiː"
+      forms:
+        "m-sg": "ਕੁੜੀ ਦਾ"
+        "m-pl": "ਕੁੜੀ ਦੇ"
+        "f-sg": "ਕੁੜੀ ਦੀ"
+        "f-pl": "ਕੁੜੀ ਦੀਆਂ"
+      readings:
+        "m-sg": "kuṛī dā"
+        "m-pl": "kuṛī de"
+        "f-sg": "kuṛī dī"
+        "f-pl": "kuṛī dīāṁ"
+      ipas:
+        "m-sg": "kʊɽiː d̪aː"
+        "m-pl": "kʊɽiː d̪eː"
+        "f-sg": "kʊɽiː d̪iː"
+        "f-pl": "kʊɽiː d̪iːãː"
+    - lemma: "ਮਾਂ"
+      key: "maa"
+      reading: "māṁ"
+      ipa: "mãː"
+      forms:
+        "m-sg": "ਮਾਂ ਦਾ"
+        "m-pl": "ਮਾਂ ਦੇ"
+        "f-sg": "ਮਾਂ ਦੀ"
+        "f-pl": "ਮਾਂ ਦੀਆਂ"
+      readings:
+        "m-sg": "māṁ dā"
+        "m-pl": "māṁ de"
+        "f-sg": "māṁ dī"
+        "f-pl": "māṁ dīāṁ"
+      ipas:
+        "m-sg": "mãː d̪aː"
+        "m-pl": "mãː d̪eː"
+        "f-sg": "mãː d̪iː"
+        "f-pl": "mãː d̪iːãː"
+    - lemma: "ਭਰਾ"
+      key: "bhra"
+      reading: "bharā"
+      ipa: "pə˥˩ɾaː"
+      forms:
+        "m-sg": "ਭਰਾ ਦਾ"
+        "m-pl": "ਭਰਾ ਦੇ"
+        "f-sg": "ਭਰਾ ਦੀ"
+        "f-pl": "ਭਰਾ ਦੀਆਂ"
+      readings:
+        "m-sg": "bharā dā"
+        "m-pl": "bharā de"
+        "f-sg": "bharā dī"
+        "f-pl": "bharā dīāṁ"
+      ipas:
+        "m-sg": "pə˥˩ɾaː d̪aː"
+        "m-pl": "pə˥˩ɾaː d̪eː"
+        "f-sg": "pə˥˩ɾaː d̪iː"
+        "f-pl": "pə˥˩ɾaː d̪iːãː"
+    - lemma: "ਅਧਿਆਪਕ"
+      key: "adhiapak"
+      reading: "adhiāpak"
+      ipa: "ə˥d̪ɪaːpək"
+      forms:
+        "m-sg": "ਅਧਿਆਪਕ ਦਾ"
+        "m-pl": "ਅਧਿਆਪਕ ਦੇ"
+        "f-sg": "ਅਧਿਆਪਕ ਦੀ"
+        "f-pl": "ਅਧਿਆਪਕ ਦੀਆਂ"
+      readings:
+        "m-sg": "adhiāpak dā"
+        "m-pl": "adhiāpak de"
+        "f-sg": "adhiāpak dī"
+        "f-pl": "adhiāpak dīāṁ"
+      ipas:
+        "m-sg": "ə˥d̪ɪaːpək d̪aː"
+        "m-pl": "ə˥d̪ɪaːpək d̪eː"
+        "f-sg": "ə˥d̪ɪaːpək d̪iː"
+        "f-pl": "ə˥d̪ɪaːpək d̪iːãː"
+    - lemma: "ਦੋਸਤ"
+      key: "dost"
+      reading: "dost"
+      ipa: "d̪oːst̪"
+      forms:
+        "m-sg": "ਦੋਸਤ ਦਾ"
+        "m-pl": "ਦੋਸਤ ਦੇ"
+        "f-sg": "ਦੋਸਤ ਦੀ"
+        "f-pl": "ਦੋਸਤ ਦੀਆਂ"
+      readings:
+        "m-sg": "dost dā"
+        "m-pl": "dost de"
+        "f-sg": "dost dī"
+        "f-pl": "dost dīāṁ"
+      ipas:
+        "m-sg": "d̪oːst̪ d̪aː"
+        "m-pl": "d̪oːst̪ d̪eː"
+        "f-sg": "d̪oːst̪ d̪iː"
+        "f-pl": "d̪oːst̪ d̪iːãː"
+    - lemma: "ਪਿੰਡ"
+      key: "pind"
+      reading: "piṇḍ"
+      ipa: "pɪɳɖ"
+      forms:
+        "m-sg": "ਪਿੰਡ ਦਾ"
+        "m-pl": "ਪਿੰਡ ਦੇ"
+        "f-sg": "ਪਿੰਡ ਦੀ"
+        "f-pl": "ਪਿੰਡ ਦੀਆਂ"
+      readings:
+        "m-sg": "piṇḍ dā"
+        "m-pl": "piṇḍ de"
+        "f-sg": "piṇḍ dī"
+        "f-pl": "piṇḍ dīāṁ"
+      ipas:
+        "m-sg": "pɪɳɖ d̪aː"
+        "m-pl": "pɪɳɖ d̪eː"
+        "f-sg": "pɪɳɖ d̪iː"
+        "f-pl": "pɪɳɖ d̪iːãː"
+    - lemma: "ਘਰ"
+      key: "ghar"
+      reading: "ghar"
+      ipa: "kə˥˩ɾ"
+      forms:
+        "m-sg": "ਘਰ ਦਾ"
+        "m-pl": "ਘਰ ਦੇ"
+        "f-sg": "ਘਰ ਦੀ"
+        "f-pl": "ਘਰ ਦੀਆਂ"
+      readings:
+        "m-sg": "ghar dā"
+        "m-pl": "ghar de"
+        "f-sg": "ghar dī"
+        "f-pl": "ghar dīāṁ"
+      ipas:
+        "m-sg": "kə˥˩ɾ d̪aː"
+        "m-pl": "kə˥˩ɾ d̪eː"
+        "f-sg": "kə˥˩ɾ d̪iː"
+        "f-pl": "kə˥˩ɾ d̪iːãː"
+    - lemma: "ਮੁੰਡੇ"
+      key: "munde"
+      reading: "muṇḍe"
+      ipa: "mʊɳɖeː"
+      forms:
+        "m-sg": "ਮੁੰਡਿਆਂ ਦਾ"
+        "m-pl": "ਮੁੰਡਿਆਂ ਦੇ"
+        "f-sg": "ਮੁੰਡਿਆਂ ਦੀ"
+        "f-pl": "ਮੁੰਡਿਆਂ ਦੀਆਂ"
+      readings:
+        "m-sg": "muṇḍiāṁ dā"
+        "m-pl": "muṇḍiāṁ de"
+        "f-sg": "muṇḍiāṁ dī"
+        "f-pl": "muṇḍiāṁ dīāṁ"
+      ipas:
+        "m-sg": "mʊɳɖɪãː d̪aː"
+        "m-pl": "mʊɳɖɪãː d̪eː"
+        "f-sg": "mʊɳɖɪãː d̪iː"
+        "f-pl": "mʊɳɖɪãː d̪iːãː"
+    - lemma: "ਕੁੜੀਆਂ"
+      key: "kuriaan"
+      reading: "kuṛīāṁ"
+      ipa: "kʊɽiːãː"
+      forms:
+        "m-sg": "ਕੁੜੀਆਂ ਦਾ"
+        "m-pl": "ਕੁੜੀਆਂ ਦੇ"
+        "f-sg": "ਕੁੜੀਆਂ ਦੀ"
+        "f-pl": "ਕੁੜੀਆਂ ਦੀਆਂ"
+      readings:
+        "m-sg": "kuṛīāṁ dā"
+        "m-pl": "kuṛīāṁ de"
+        "f-sg": "kuṛīāṁ dī"
+        "f-pl": "kuṛīāṁ dīāṁ"
+      ipas:
+        "m-sg": "kʊɽiːãː d̪aː"
+        "m-pl": "kʊɽiːãː d̪eː"
+        "f-sg": "kʊɽiːãː d̪iː"
+        "f-pl": "kʊɽiːãː d̪iːãː"

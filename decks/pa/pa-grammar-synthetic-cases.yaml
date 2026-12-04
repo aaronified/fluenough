@@ -1,0 +1,117 @@
+# Punjabi wave 3 (unit postpositions). Case endings that Punjabi keeps on a few nouns in place of a postposition. Forms follow the ablative and locative cells of the en.wiktionary noun tables; only forms in common use are given, the rest are null. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-synthetic-cases"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["from", "at", "in-pl"]
+  entries:
+    - lemma: "ਘਰ"
+      key: "ghar"
+      reading: "ghar"
+      ipa: "kə˥˩ɾ"
+      forms:
+        "from": "ਘਰੋਂ"
+        "at": "ਘਰੇ"
+        "in-pl": "ਘਰੀਂ"
+      readings:
+        "from": "gharoṁ"
+        "at": "ghare"
+        "in-pl": "gharīṁ"
+      ipas:
+        "from": "kə˥˩ɾõː"
+        "at": "kə˥˩ɾeː"
+        "in-pl": "kə˥˩ɾĩː"
+    - lemma: "ਪਿੰਡ"
+      key: "pind"
+      reading: "piṇḍ"
+      ipa: "pɪɳɖ"
+      forms:
+        "from": "ਪਿੰਡੋਂ"
+        "at": null
+        "in-pl": null
+      readings:
+        "from": "piṇḍoṁ"
+      ipas:
+        "from": "pɪɳɖõː"
+    - lemma: "ਸ਼ਹਿਰ"
+      key: "shahir"
+      reading: "śahir"
+      ipa: "ʃɛː˥ɾ"
+      forms:
+        "from": "ਸ਼ਹਿਰੋਂ"
+        "at": null
+        "in-pl": null
+      readings:
+        "from": "śahiroṁ"
+      ipas:
+        "from": "ʃɛː˥ɾõː"
+    - lemma: "ਦਿਨ"
+      key: "din"
+      reading: "din"
+      ipa: "d̪ɪn"
+      forms:
+        "from": null
+        "at": "ਦਿਨੇ"
+        "in-pl": "ਦਿਨੀਂ"
+      readings:
+        "at": "dine"
+        "in-pl": "dinīṁ"
+      ipas:
+        "at": "d̪ɪneː"
+        "in-pl": "d̪ɪnĩː"
+    - lemma: "ਰਾਤ"
+      key: "raat"
+      reading: "rāt"
+      ipa: "ɾaːt̪"
+      forms:
+        "from": null
+        "at": null
+        "in-pl": "ਰਾਤੀਂ"
+      readings:
+        "in-pl": "rātīṁ"
+      ipas:
+        "in-pl": "ɾaːt̪ĩː"
+    - lemma: "ਹੱਥ"
+      key: "hath"
+      reading: "hatth"
+      ipa: "ɦət̪ʰː"
+      forms:
+        "from": "ਹੱਥੋਂ"
+        "at": null
+        "in-pl": "ਹੱਥੀਂ"
+      readings:
+        "from": "hatthoṁ"
+        "in-pl": "hatthīṁ"
+      ipas:
+        "from": "ɦət̪ʰːõː"
+        "in-pl": "ɦət̪ʰːĩː"
+    - lemma: "ਮੂੰਹ"
+      key: "muh"
+      reading: "mūṁh"
+      ipa: "mũː˥"
+      forms:
+        "from": "ਮੂੰਹੋਂ"
+        "at": null
+        "in-pl": null
+      readings:
+        "from": "mūṁhoṁ"
+      ipas:
+        "from": "mũːɦõː"
+    - lemma: "ਕੰਨ"
+      key: "kann"
+      reading: "kann"
+      ipa: "kənː"
+      forms:
+        "from": null
+        "at": null
+        "in-pl": "ਕੰਨੀਂ"
+      readings:
+        "in-pl": "kannīṁ"
+      ipas:
+        "in-pl": "kənːĩː"

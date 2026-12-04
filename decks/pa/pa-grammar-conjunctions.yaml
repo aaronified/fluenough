@@ -1,0 +1,147 @@
+# Punjabi wave 3 (unit conjunctions). The conjunctions as word cards. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-conjunctions"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3008"
+    target: "ਅਤੇ"
+    target_scripts: { shahmukhi: "اتے" }
+    reading: "ate"
+    ipa: "ət̪eː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਅਤੇ ਤੂੰ ਦੋਸਤ ਹਾਂ।"
+        reading: "maiṁ ate tūṁ dost hāṁ."
+        ipa: "mɛ̃ː ət̪eː t̪ũː d̪oːst̪ ɦãː"
+        bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਹਿਲਾਂ ਮੈਂ ਖਾਂਦਾ ਹਾਂ ਅਤੇ ਫਿਰ ਮੈਂ ਪੜ੍ਹਦਾ ਹਾਂ।"
+        reading: "pahilāṁ maiṁ khāṁdā hāṁ ate phir maiṁ paṛhdā hāṁ."
+        ipa: "pɛː˥lãː mɛ̃ː kʰaːnd̪aː ɦãː ət̪eː pʰɪɾ mɛ̃ː pə˥ɽd̪aː ɦãː"
+        bases: [{ word: "ਖਾਂਦਾ", ref: "pa-1019" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਪੜ੍ਹਦਾ", ref: "pa-0060" }]
+  - id: "pa-3009"
+    target: "ਤੇ"
+    target_scripts: { shahmukhi: "تے" }
+    reading: "te"
+    ipa: "t̪eː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "usage" }]
+    bases: "self"
+    examples:
+      - target: "ਮੁੰਡਾ ਤੇ ਕੁੜੀ ਘਰ ਵਿੱਚ ਹਨ।"
+        reading: "muṇḍā te kuṛī ghar vicc han."
+        ipa: "mʊɳɖaː t̪eː kʊɽiː kə˥˩ɾ ʋɪtʃː ɦən"
+        bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮਾਂ ਤੇ ਪਿਤਾ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+        reading: "māṁ te pitā piṇḍ vicc rahinde han."
+        ipa: "mãː t̪eː pɪt̪aː pɪɳɖ ʋɪtʃː ɾɛː˥nd̪eː ɦən"
+        bases: [{ word: "ਰਹਿੰਦੇ", ref: "pa-1031" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3010"
+    target: "ਜਾਂ"
+    target_scripts: { shahmukhi: "جاں" }
+    reading: "jāṁ"
+    ipa: "dʒãː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਤੁਸੀਂ ਚਾਹ ਪੀਂਦੇ ਹੋ ਜਾਂ ਪਾਣੀ?"
+        reading: "tusīṁ cāh pīṁde ho jāṁ pāṇī?"
+        ipa: "t̪ʊsĩː tʃaː˥ piːnd̪eː ɦoː dʒãː paːɳiː"
+        bases: [{ word: "ਪੀਂਦੇ", ref: "pa-1020" }, { word: "ਹੋ", ref: "pa-1016" }]
+      - target: "ਇਹ ਮੁੰਡਾ ਹੈ ਜਾਂ ਕੁੜੀ?"
+        reading: "ih muṇḍā hai jāṁ kuṛī?"
+        ipa: "eː˥ mʊɳɖaː ɦɛː dʒãː kʊɽiː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3011"
+    target: "ਪਰ"
+    target_scripts: { shahmukhi: "پر" }
+    reading: "par"
+    ipa: "pəɾ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚਾਹ ਗਰਮ ਹੈ ਪਰ ਦੁੱਧ ਠੰਡਾ ਹੈ।"
+        reading: "cāh garam hai par duddh ṭhaṇḍā hai."
+        ipa: "tʃaː˥ ɡəɾəm ɦɛː pəɾ d̪ʊ˥d̪ː ʈʰəɳɖaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਛੋਟਾ ਹੈ ਪਰ ਬਹੁਤ ਤੇਜ਼ ਹੈ।"
+        reading: "uh choṭā hai par bahut tez hai."
+        ipa: "oː˥ tʃʰoːʈaː ɦɛː pəɾ bɔː˥t̪ t̪eːz ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3012"
+    target: "ਕਿਉਂਕਿ"
+    target_scripts: { shahmukhi: "کیونکہ" }
+    reading: "kiuṁki"
+    ipa: "kɪʊŋkɪ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ ਕਿਉਂਕਿ ਮੈਂ ਠੀਕ ਨਹੀਂ ਹਾਂ।"
+        reading: "maiṁ ghar vicc hāṁ kiuṁki maiṁ ṭhīk nahīṁ hāṁ."
+        ipa: "mɛ̃ː kə˥˩ɾ ʋɪtʃː ɦãː kɪʊŋkɪ mɛ̃ː ʈʰiːk nəɦĩː ɦãː"
+        bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਉਹ ਖ਼ੁਸ਼ ਹੈ ਕਿਉਂਕਿ ਉਹ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "uh k͟huś hai kiuṁki uh ghar vicc hai."
+        ipa: "oː˥ xʊʃ ɦɛː kɪʊŋkɪ oː˥ kə˥˩ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3013"
+    target: "ਕਿ"
+    target_scripts: { shahmukhi: "کہ" }
+    reading: "ki"
+    ipa: "kɪ"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਉਹ ਕਹਿੰਦਾ ਹੈ ਕਿ ਉਹ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "uh kahindā hai ki uh ghar vicc hai."
+        ipa: "oː˥ kɛː˥nd̪aː ɦɛː kɪ oː˥ kə˥˩ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਕਹਿੰਦਾ", ref: "pa-1026" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਸੋਚਦਾ ਹਾਂ ਕਿ ਇਹ ਠੀਕ ਹੈ।"
+        reading: "maiṁ socdā hāṁ ki ih ṭhīk hai."
+        ipa: "mɛ̃ː soːtʃd̪aː ɦãː kɪ eː˥ ʈʰiːk ɦɛː"
+        bases: [{ word: "ਸੋਚਦਾ", ref: "pa-1044" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3014"
+    target: "ਜੇ"
+    target_scripts: { shahmukhi: "جے" }
+    reading: "je"
+    ipa: "dʒeː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਜੇ ਤੂੰ ਘਰ ਹੈਂ, ਤਾਂ ਮੈਂ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "je tūṁ ghar haiṁ, tāṁ maiṁ āuṁdā hāṁ."
+        ipa: "dʒeː t̪ũː kə˥˩ɾ ɦɛ̃ː t̪ãː mɛ̃ː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਹੈਂ", ref: "pa-1016" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਜੇ ਉਹ ਘਰ ਵਿੱਚ ਹੈ, ਤਾਂ ਮੈਂ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "je uh ghar vicc hai, tāṁ maiṁ jāṁdā hāṁ."
+        ipa: "dʒeː oː˥ kə˥˩ɾ ʋɪtʃː ɦɛː t̪ãː mɛ̃ː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3015"
+    target: "ਤਾਂ"
+    target_scripts: { shahmukhi: "تاں" }
+    reading: "tāṁ"
+    ipa: "t̪ãː"
+    pos: "other"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਜੇ ਤੂੰ ਘਰ ਹੈਂ, ਤਾਂ ਮੈਂ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "je tūṁ ghar haiṁ, tāṁ maiṁ āuṁdā hāṁ."
+        ipa: "dʒeː t̪ũː kə˥˩ɾ ɦɛ̃ː t̪ãː mɛ̃ː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਹੈਂ", ref: "pa-1016" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਜੇ ਉਹ ਘਰ ਵਿੱਚ ਹੈ, ਤਾਂ ਮੈਂ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "je uh ghar vicc hai, tāṁ maiṁ jāṁdā hāṁ."
+        ipa: "dʒeː oː˥ kə˥˩ɾ ʋɪtʃː ɦɛː t̪ãː mɛ̃ː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]

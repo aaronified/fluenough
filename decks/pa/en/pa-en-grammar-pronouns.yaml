@@ -1,0 +1,26 @@
+schema: 1
+id: "pa-en-grammar-pronouns"
+kind: "layer"
+core: "pa-grammar-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns: to, with, from"
+description: "The pronouns as they stand with a postposition: to me, with me, from me, and the same for you, we, he or she, and they. Before ਨੂੰ (nūṁ), ਨਾਲ (nāl) and ਤੋਂ (toṁ) the pronoun changes its form, and for I, you and we it often joins ਨੂੰ (nūṁ) into one word. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Pronouns: to, with, from"
+  slot_name: "postposition"
+  slots:
+    "to": "to or for (ਨੂੰ (nūṁ))"
+    "with": "with (ਨਾਲ (nāl))"
+    "from": "from (ਤੋਂ (toṁ))"
+  entries:
+    "main": "I (ਮੈਂ (maiṁ))"
+    "tu": "you, intimate (ਤੂੰ (tūṁ))"
+    "asi": "we (ਅਸੀਂ (asīṁ))"
+    "tusi": "you, polite or many (ਤੁਸੀਂ (tusīṁ))"
+    "ih": "this one, he or she near (ਇਹ (ih))"
+    "uh": "that one, he or she away (ਉਹ (uh))"
+    "ih-pl": "these, they near (ਇਹ (ih))"
+    "uh-pl": "those, they away (ਉਹ (uh))"
+  notes: "Most pronouns change before a postposition. I, you and we join ਨੂੰ (nūṁ) into one word: ਮੈਨੂੰ (mainūṁ), ਤੈਨੂੰ (tainūṁ), ਸਾਨੂੰ (sānūṁ), ਤੁਹਾਨੂੰ (tuhānūṁ). With ਨਾਲ (nāl) and ਤੋਂ (toṁ) they take the form of my, your and our: ਮੇਰੇ ਨਾਲ (mere nāl), with me. For this and that, the singular is ਇਸ (is) and ਉਸ (us), and the plural is ਇਹਨਾਂ (ihnāṁ) and ਉਹਨਾਂ (uhnāṁ). ਇਹਨੂੰ (ihnūṁ) and ਉਹਨੂੰ (uhnūṁ) are the short spoken forms of ਇਸ ਨੂੰ (is nūṁ) and ਉਸ ਨੂੰ (us nūṁ)."
