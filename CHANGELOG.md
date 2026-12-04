@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-04
+
+- **Look up any word.** A new Words tab holds a dictionary for the language you are learning, with meanings, examples and forms, and tells you which words are New, Learning or Known; download each dictionary from the tab or from Settings, Dictionaries.
+
 ## [0.13.4] - 2026-12-03
 
 - `Release rebuild after the 0.13.3 Android build failure (backup rules lint fix); no change for learners.`

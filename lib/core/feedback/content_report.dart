@@ -16,7 +16,10 @@ enum ContentSubject {
   topic('Topic'),
 
   /// A culture item, from its page.
-  item('Item');
+  item('Item'),
+
+  /// A dictionary entry, from its page.
+  entry('Entry');
 
   const ContentSubject(this.label);
 

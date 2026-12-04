@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../../app/app_info.dart';
@@ -144,6 +146,29 @@ class SettingsPage extends StatelessWidget {
         title: l10n.settingsRowLanguages,
         line: learning,
         route: AppRoutes.settingsLanguages,
+      ),
+      ListenableBuilder(
+        listenable: state.dictionaries,
+        builder: (context, _) {
+          final service = state.dictionaries;
+          unawaited(service.readInstalled());
+          final count = service.installed.length;
+          return GroupedTile(
+            leading: const Icon(Icons.menu_book_outlined),
+            title: l10n.settingsRowDictionaries,
+            // Nothing is said until what is on the phone has been read.
+            subtitle: !service.installedKnown
+                ? null
+                : count == 0
+                ? l10n.settingsSumDictionariesNone
+                : l10n.settingsSumDictionaries(count),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => AppNavigator.openSettingsPage(
+              context,
+              AppRoutes.settingsDictionaries,
+            ),
+          );
+        },
       ),
       _row(
         context,

@@ -35,6 +35,7 @@ import 'package:fluenough/features/placement/placement_page.dart';
 import 'package:fluenough/features/profiles/spoken_languages_picker.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/stats/stats_page.dart';
+import 'package:fluenough/features/words/words_page.dart';
 import 'package:fluenough/features/today/today_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/fluenough_mark.dart';
@@ -80,6 +81,7 @@ void main() {
 
           for (final (label, page, tab) in <(String, Type, ShellTab)>[
             (l10n.navDecks, DecksPage, ShellTab.decks),
+            (l10n.navWords, WordsPage, ShellTab.words),
             (l10n.navProgress, StatsPage, ShellTab.progress),
             (l10n.navSettings, SettingsPage, ShellTab.settings),
             (l10n.navToday, TodayPage, ShellTab.today),
@@ -329,8 +331,9 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 200));
       expect(tester.getTopLeft(find.byType(StatsPage)).dx, closeTo(caught, 1));
-      // Stats is the third page: its left edge is two pages less the offset.
-      final nearest = ShellTab.values[((2 * width - caught) / width).round()];
+      // Stats is the fourth page: its left edge is three pages less the
+      // offset.
+      final nearest = ShellTab.values[((3 * width - caught) / width).round()];
       await gesture.up();
       await tester.pumpAndSettle(const Duration(seconds: 2));
       expect(state.shellTab.value, nearest);
@@ -338,7 +341,11 @@ void main() {
       expect(
         tester
             .getTopLeft(
-              find.byType(nearest == ShellTab.decks ? DecksPage : StatsPage),
+              find.byType(switch (nearest) {
+                ShellTab.decks => DecksPage,
+                ShellTab.words => WordsPage,
+                _ => StatsPage,
+              }),
             )
             .dx,
         0,

@@ -1,6 +1,6 @@
 # Plan: the Dictionary
 
-Source of truth: this wiki page. Status: **the pipeline and the pack format are built (Spanish pilot, 2026-12-03; format in [Dictionary-Pack-Format](Dictionary-Pack-Format), tools `tools/dictionary_*.py`, config `tools/dictionary_langs/es.yaml`); the app side is not built.** The mockup is `docs/mockups/dictionary.html` with its notes `dictionary.md` (PR #1826), which stay until the feature is built.
+Source of truth: this wiki page. Status: **the pipeline and the pack format are built (Spanish pilot, 2026-12-03; format in [Dictionary-Pack-Format](Dictionary-Pack-Format), tools `tools/dictionary_*.py`, config `tools/dictionary_langs/es.yaml`); the app side is built (core reader and installer in `lib/core/dictionary/`, PR 1; the Words tab, entry page and Settings, Dictionaries page, PR 2).** The mockup (`docs/mockups/dictionary.html` and `dictionary.md`, PR #1826) is removed now that the feature is built. Defaults chosen in the build: the list has one order (the language's own, A to Z), with no sort control and no source badge; "jump to a letter" starts the list from that letter; the list and entry show a deck's standing through the card join of every deck; the entry page lists the learner's deck cards by meaning only.
 
 ## Owner's decisions (2026-12-02)
 
