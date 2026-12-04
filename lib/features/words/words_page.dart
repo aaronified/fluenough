@@ -304,7 +304,13 @@ class _DictionaryViewState extends State<_DictionaryView> {
     final state = AppScope.read(context);
     // The decks of the language are read lazily: the standing needs them.
     unawaited(state.ensureLoaded(widget.language));
-    final reader = await state.dictionaries.reader(widget.language);
+    DictionaryPackReader? reader;
+    try {
+      reader = await state.dictionaries.reader(widget.language);
+    } on Object catch (e) {
+      // A pack that cannot be read: the tab offers to download it again.
+      state.log.warning('Dictionary ${widget.language}: cannot be read: $e');
+    }
     if (!mounted) return;
     setState(() {
       _reader = reader;
