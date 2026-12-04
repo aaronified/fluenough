@@ -166,10 +166,13 @@ def build_report(work: Path, pack_dir: Path) -> str:
         out.append(f"* {d['count']}: {reason} (e.g. {', '.join(map(str, d['examples'][:5]))})")
     out += ["", "## Not covered by the engines", ""]
     miss = norm.get("missing", {})
-    if not miss:
-        out.append("* None: every entry has `ipa`.")
-    for reason, d in miss.items():
-        out.append(f"* {d['count']}: {reason} (e.g. {', '.join(d['examples'][:10])})")
+    if "no ipa engine configured" in miss or ("ipa" not in cov and not miss):
+        out.append("* No IPA engine configured: no entry has `ipa`.")
+    else:
+        if not miss:
+            out.append("* None: every entry has `ipa`.")
+        for reason, d in miss.items():
+            out.append(f"* {d['count']}: {reason} (e.g. {', '.join(d['examples'][:10])})")
     out += ["", "## Gates", "", f"* Entry gates: {val.get('errors', 'not run')} errors; share with a gloss "
             f"{val.get('share_with_gloss')}.", "* Pack gates and the test searches: run by "
             "`tools/dictionary_validate.py --all dictionaries` in decks-live CI.", ""]

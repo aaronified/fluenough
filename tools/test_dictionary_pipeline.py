@@ -1058,5 +1058,597 @@ class OtherScriptKeysTest(unittest.TestCase):
             self.assertEqual(err.items, [])
 
 
+# --- The batch of 2026-12: language-neutral tool options (all optional) ----------
+
+def batch_cfg(**over) -> dict:
+    """A copy of the Spanish config for the batch tests: `scripts`, `filters`,
+    `engines`, `search` and `examples.tatoeba` keys in [over] are merged in,
+    `language` is replaced."""
+    cfg = copy.deepcopy(dl.load_config("es"))
+    cfg["checks"] = []
+    cfg["engines"].pop("phonetic_rules", None)
+    for block, vals in over.items():
+        if block in ("language", "scripts"):
+            cfg[block] = vals
+        elif block == "tatoeba":
+            cfg["examples"]["tatoeba"].update(vals)
+        else:
+            cfg.setdefault(block, {}).update(vals)
+    return cfg
+
+
+def rec(word, pos="noun", gloss="x", **kw):
+    r = {"word": word, "pos": pos, "lang_code": "xx", "forms": [], "senses": [{"glosses": [gloss]}]}
+    r.update(kw)
+    return r
+
+
+def form_of(word, target, pos="noun"):
+    return {"word": word, "pos": pos, "lang_code": "xx", "forms": [],
+            "senses": [{"glosses": [f"form of {target}"], "form_of": [{"word": target}]}]}
+
+
+class TargetFoldTest(unittest.TestCase):
+    ACUTE = "́"
+
+    def convert(self, records, **flt):
+        cfg = batch_cfg(scripts=["CYRILLIC", "DEVANAGARI", "LATIN"], filters=flt,
+                        search={"strip_marks": False})
+        return dc.convert(cfg, records)
+
+    def forms_of(self, entries, word):
+        return [f[0] for f in next(e for e in entries if e["h"] == word).get("fm", [])]
+
+    def test_a_stressed_target_is_found_with_target_fold_marks(self):
+        recs = [rec("вода"), form_of("воды", "вода" + self.ACUTE)]
+        entries, report = self.convert(recs, target_fold="marks")
+        self.assertEqual(self.forms_of(entries, "вода"), ["воды"])
+        self.assertEqual(report["stats"]["form_records_resolved_by_folded_key"], 1)
+
+    def test_the_search_key_alone_does_not_remove_marks_a_language_keeps(self):
+        recs = [rec("вода"), form_of("воды", "вода" + self.ACUTE)]
+        entries, report = self.convert(recs, target_fold="search")
+        self.assertEqual(self.forms_of(entries, "вода"), [])
+        self.assertIn("form not kept: its base word is not an entry", report["skipped"])
+
+    def test_without_the_key_nothing_is_resolved_by_folding(self):
+        recs = [rec("Wien"), form_of("Wiens", "wien")]
+        entries, report = self.convert(recs)
+        self.assertEqual(self.forms_of(entries, "Wien"), [])
+        self.assertNotIn("form_records_resolved_by_folded_key", report["stats"])
+
+    def test_an_exact_headword_wins_and_an_ambiguous_key_is_not_guessed(self):
+        recs = [rec("Wien"), rec("wien", gloss="y"), form_of("Wiens", "Wien"), form_of("wiens", "WIEN")]
+        entries, report = self.convert(recs, target_fold="search")
+        self.assertEqual(self.forms_of(entries, "Wien"), ["Wiens"])
+        # `WIEN` folds to the key of two headwords: it names neither.
+        self.assertEqual(self.forms_of(entries, "wien"), [])
+        self.assertEqual(report["skipped"]["form not kept: its base word is not an entry"]["count"], 1)
+
+    def test_target_equiv_makes_candrabindu_and_anusvara_one(self):
+        recs = [rec("संसार"), form_of("संसारों", "सँसार")]
+        entries, _ = self.convert(recs, target_fold="search", target_equiv=[["ं", "ँ"]])
+        self.assertEqual(self.forms_of(entries, "संसार"), ["संसारों"])
+        entries, _ = self.convert(recs, target_fold="search")
+        self.assertEqual(self.forms_of(entries, "संसार"), [])
+
+    def test_form_strip_is_applied_to_the_target(self):
+        recs = [rec("wort"), form_of("worte", "wort (note)")]
+        entries, _ = self.convert(recs, form_strip=[r" \(.*\)$"])
+        self.assertEqual(self.forms_of(entries, "wort"), ["worte"])
+
+    def test_headwords_are_never_folded(self):
+        entries, _ = self.convert([rec("вода")], target_fold="marks")
+        self.assertEqual([e["h"] for e in entries], ["вода"])
+
+    def test_bad_values_are_config_errors(self):
+        for flt in ({"target_fold": "all"}, {"target_equiv": [["a", "b"]]},
+                    {"target_fold": "marks", "target_equiv": [["a"]]}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters=flt), "t")
+
+
+class FoldRulesTest(unittest.TestCase):
+    def search(self, **kw):
+        return {"search": {"strip_marks": True, "lowercase": True, **kw}}
+
+    def test_fold_map_applies_after_lower_case_and_before_marks(self):
+        cfg = self.search(fold_map={"ß": "ss", "ł": "l", "ς": "σ", "ي": "ی", "ك": "ک"})
+        self.assertEqual(dl.fold("Straße", cfg), "strasse")
+        self.assertEqual(dl.fold("ŁÓDŹ", cfg), "lodz")
+        self.assertEqual(dl.fold("ΛΟΓΟς", cfg), "λογοσ")
+        self.assertEqual(dl.fold("كتاب", cfg), dl.fold("کتاب", cfg))
+
+    def test_fold_map_is_one_pass_longest_key_first_and_nfkd_keyed(self):
+        cfg = self.search(fold_map={"a": "b", "b": "c", "ab": "x"})
+        self.assertEqual(dl.fold("ab", cfg), "x")
+        self.assertEqual(dl.fold("ba", cfg), "cb")
+        # a precomposed key still matches: the text is NFKD when the map is applied
+        self.assertEqual(dl.fold("Köln", {"search": {"strip_marks": False, "lowercase": True,
+                                                    "fold_map": {"ö": "oe"}}}), "koeln")
+
+    def test_drop_chars_removes_the_zero_width_non_joiner(self):
+        cfg = self.search(drop_chars=["‌"])
+        self.assertEqual(dl.fold("می‌خواهم", cfg), "میخواهم")
+        self.assertEqual(dl.fold("می‌خواهم", self.search()), "می‌خواهم")
+
+    def test_kana_fold_makes_hiragana_and_katakana_one_key(self):
+        cfg = self.search(strip_marks=False, kana_fold=True)
+        self.assertEqual(dl.fold("サクラ", cfg), "さくら")
+        self.assertEqual(dl.fold("ガッコウ", cfg), "がっこう")
+        self.assertEqual(dl.fold("ｻｸﾗ", cfg), "さくら")        # half-width, by NFKD
+
+    def test_without_the_keys_the_fold_is_what_it_was(self):
+        es = dl.load_config("es")
+        self.assertEqual(dl.fold("Niño ÁRBOL ß", es), "nino arbol ß")
+
+    def test_words_keep_a_joiner_between_letters_only_when_asked(self):
+        t = "می‌خواهم ‌ a‌ b"
+        self.assertEqual(dl.words(t), ["می", "خواهم", "a", "b"])
+        self.assertEqual(dl.words(t, zwnj=True), ["می‌خواهم", "a", "b"])
+        self.assertTrue(dl.keeps_zwnj(self.search(drop_chars=["‌"])))
+        self.assertFalse(dl.keeps_zwnj(self.search()))
+
+    def test_bad_values_are_config_errors(self):
+        for kw in ({"fold_map": ["ß"]}, {"fold_map": {"": "x"}}, {"drop_chars": "x"}, {"kana_fold": 1}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(search=kw), "t")
+
+    def test_the_pack_folds_and_validates_with_the_map_and_the_manifest_carries_it(self):
+        cfg = batch_cfg(search={"fold_map": {"ß": "ss"}, "drop_chars": ["‌"]})
+        entries = [{"id": "Straße#noun", "h": "Straße", "p": "noun", "s": [{"g": "street"}]},
+                   {"id": "casa#noun", "h": "casa", "p": "noun", "s": [{"g": "house"}],
+                    "fm": [["ca‌sas", ["plural"]]]}]
+        with tempfile.TemporaryDirectory() as d:
+            manifest, _ = db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, Path(d) / "p")
+            self.assertEqual(manifest["search"]["fold_map"], {"ß": "ss"})
+            self.assertEqual(manifest["search"]["drop_chars"], ["‌"])
+            pack = dp.Pack(Path(d) / "p")
+            for q in ("strasse", "Straße", "STRASSE"):
+                self.assertEqual([pack.entry(r["n"])["h"] for r in pack.lookup(q)], ["Straße"])
+            self.assertEqual([pack.entry(r["n"])["h"] for r in pack.lookup("casas")], ["casa"])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+    def test_a_config_without_the_keys_has_the_same_manifest_search(self):
+        with tempfile.TemporaryDirectory() as d:
+            _, manifest, _, _ = build_fixture_pack(Path(d))
+            self.assertEqual(manifest["search"], {"strip_marks": True, "lowercase": True})
+
+
+class IpaHintsTest(unittest.TestCase):
+    ACUTE = "́"
+
+    def ru_cfg(self, **eng):
+        return batch_cfg(language="ru", scripts=["CYRILLIC"], engines=eng)
+
+    def test_the_stressed_canonical_form_is_kept_as_a_hint_and_not_shipped(self):
+        r = rec("вода", forms=[{"form": "вода" + self.ACUTE, "tags": ["canonical"]},
+                               {"form": "voda", "tags": ["romanization"]}])
+        cfg = self.ru_cfg(ipa_input="stressed_form")
+        entries, _ = dc.convert(cfg, [r])
+        self.assertEqual(entries[0]["ih"], "вода" + self.ACUTE)
+        out, _ = dn.normalise(cfg, entries)
+        self.assertNotIn("ih", out[0])
+        import transcribe
+        self.assertEqual(out[0]["ipa"], transcribe.transcribe("вода", "ru", "вода" + self.ACUTE).ipa)
+        # the stress moves the IPA: without the hint the engine guesses the second-last syllable
+        self.assertNotEqual(out[0]["ipa"], transcribe.transcribe("вода", "ru").ipa)
+
+    def test_a_canonical_row_that_is_another_word_is_not_a_hint(self):
+        r = rec("вода", forms=[{"form": "земля" + self.ACUTE, "tags": ["canonical"]}])
+        entries, _ = dc.convert(self.ru_cfg(ipa_input="stressed_form"), [r])
+        self.assertNotIn("ih", entries[0])
+
+    def test_without_the_key_the_converter_adds_nothing(self):
+        r = rec("вода", forms=[{"form": "вода" + self.ACUTE, "tags": ["canonical"]}],
+                head_templates=[{"name": "x", "args": {"tr": "voda"}}])
+        entries, _ = dc.convert(self.ru_cfg(), [r])
+        self.assertEqual({k for k in entries[0]} & {"ih", "ht", "rs"}, set())
+
+    def test_the_head_template_romanisation_is_a_hint_only(self):
+        r = rec("آب", head_templates=[{"name": "fa-noun", "args": {"head": "آب", "tr": "âb"}}])
+        cfg = batch_cfg(language="fa", scripts=["ARABIC"], engines={"ipa_hint": "head_template_tr"})
+        entries, _ = dc.convert(cfg, [r])
+        self.assertEqual(entries[0]["ht"], "âb")
+        import unittest.mock as mock
+        seen = []
+        eng = dn.Engines(cfg)
+        eng.transcribe = lambda word, lang, hint=None: seen.append((word, hint)) or type(
+            "T", (), {"ipa": "ɒːb", "reading": ""})()
+        with mock.patch.object(dn, "Engines", lambda c: eng):
+            out, _ = dn.normalise(cfg, entries)
+        self.assertEqual(seen, [("آب", "âb")])
+        self.assertNotIn("ht", out[0])
+        self.assertNotIn("rd", out[0])
+
+    def test_fetch_keeps_the_head_template_arguments_and_ruby_only_when_asked(self):
+        raw = {"word": "桜", "pos": "noun", "lang_code": "es",
+               "head_templates": [{"name": "ja-noun", "args": {"1": "さくら", "junk": "z"}, "expansion": "..."}],
+               "forms": [{"form": "桜", "tags": ["canonical"], "ruby": [["桜", "さくら"]]}],
+               "senses": [{"glosses": ["cherry"]}], "redirects": ["x"], "sounds": [{"ipa": "y"}]}
+        plain = batch_cfg()
+        self.assertNotIn("head_templates", df.prune(raw, plain))
+        self.assertNotIn("ruby", df.prune(raw, plain)["forms"][0])
+        self.assertNotIn("redirects", df.prune(raw, plain))
+        cfg = batch_cfg(engines={"reading_source": "head_template"})
+        cfg["filters"]["headword_form"] = {"tag": "simplified-chinese", "scripts": ["CJK"]}
+        lean_rec = df.prune(raw, cfg)
+        self.assertEqual(lean_rec["head_templates"], [{"name": "ja-noun", "args": {"1": "さくら"}}])
+        self.assertEqual(lean_rec["forms"][0]["ruby"], [["桜", "さくら"]])
+        self.assertEqual(lean_rec["redirects"], ["x"])
+        self.assertNotIn("sounds", lean_rec)
+
+
+class ReadingSourceTest(unittest.TestCase):
+    def cfg(self):
+        return batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"],
+                         engines={"reading_source": "head_template", "reading": True},
+                         search={"strip_marks": False, "kana_fold": True})
+
+    def ja(self, word, head=None, forms=(), pos="noun"):
+        return rec(word, pos, head_templates=[{"name": "ja-noun", "args": head}] if head is not None else [],
+                   forms=list(forms))
+
+    def test_the_reading_is_the_templates_kana_else_the_headwords_ruby_else_none(self):
+        cfg = self.cfg()
+        entries, _ = dc.convert(cfg, [
+            self.ja("桜", {"1": "さくら"}),
+            self.ja("日本", {"1": "-"}, [{"form": "日本", "tags": ["canonical"],
+                                         "ruby": [["日", "に"], ["本", "ほん"]]}]),
+            self.ja("私", {"1": "わたし%"}, [{"form": "私様", "ruby": [["私", "x"]]}]),
+            self.ja("猫", None, [{"form": "猫", "ruby": [["猫", "ねこ"]]}]),
+            self.ja("犬"),
+        ])
+        got = {e["h"]: e.get("rs") for e in entries}
+        self.assertEqual(got, {"桜": "さくら", "日本": "にほん", "私": None, "猫": "ねこ", "犬": None})
+
+    def test_normalise_ships_the_source_reading_and_makes_the_ipa_from_it(self):
+        import transcribe
+        cfg = self.cfg()
+        entries, _ = dc.convert(cfg, [self.ja("桜", {"1": "さくら"}), self.ja("さくら", {"1": "さくら"})])
+        out, report = dn.normalise(cfg, entries)
+        by = {e["h"]: e for e in out}
+        self.assertEqual(by["桜"]["rd"], "さくら")
+        self.assertEqual(by["桜"]["ipa"], transcribe.transcribe("さくら", "ja").ipa)
+        self.assertNotIn("rd", by["さくら"])             # equal to the headword: no reading
+        self.assertEqual(report["stats"]["with ipa"], 2)
+        self.assertNotIn("rs", by["桜"])
+
+    def test_an_entry_with_no_reading_is_listed_not_guessed(self):
+        cfg = self.cfg()
+        entries, _ = dc.convert(cfg, [self.ja("犬")])
+        out, report = dn.normalise(cfg, entries)
+        self.assertNotIn("ipa", out[0])
+        self.assertEqual(report["stats"]["without ipa"], 1)
+
+    def test_a_kana_reading_is_searchable_in_either_kana_and_the_pack_validates(self):
+        cfg = self.cfg()
+        cfg["engines"]["ipa"] = "transcribe"
+        entries, _ = dc.convert(cfg, [self.ja("桜", {"1": "さくら"}), self.ja("学校", {"1": "がっこう"})])
+        entries, _ = dn.normalise(cfg, entries)
+        with tempfile.TemporaryDirectory() as d:
+            manifest, _ = db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, Path(d) / "p")
+            self.assertEqual(manifest["field_sources"]["rd"], "w")
+            self.assertEqual(manifest["search"]["kana_fold"], True)
+            self.assertIn("Reading", (Path(d) / "p" / "NOTICE.md").read_text(encoding="utf-8"))
+            pack = dp.Pack(Path(d) / "p")
+            for q in ("さくら", "サクラ"):
+                self.assertEqual([pack.entry(r["n"])["h"] for r in pack.lookup(q)], ["桜"])
+            # the dakuten is not stripped: が is not か
+            self.assertEqual([pack.entry(r["n"])["h"] for r in pack.lookup("ガッコウ")], ["学校"])
+            self.assertEqual(pack.lookup("かっこう"), [])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+    def test_reading_keys_of_a_non_latin_reading_are_the_one_as_written_key(self):
+        cfg = {"search": {"strip_marks": True, "lowercase": True, "kana_fold": True}}
+        self.assertEqual(dl.reading_keys("ガッコウ", cfg), ["がっこう"])
+        # a Latin reading keeps the two keys
+        self.assertEqual(dl.reading_keys("bhāt", {"search": {"strip_marks": False, "lowercase": True}}),
+                         ["bhāt", "bhat"])
+
+
+class HeadwordFormTest(unittest.TestCase):
+    RULE = {"tag": "simplified-chinese", "scripts": ["CJK"]}
+
+    def convert(self, records, rule=RULE):
+        cfg = batch_cfg(scripts=["CJK"], filters={"pos": {"noun": "noun", "character": "char"},
+                                                  "headword_form": rule})
+        return dc.convert(cfg, records)
+
+    def lemma(self, title, simp=None, pos="noun", extra=(), gloss="x"):
+        forms = [{"form": simp, "tags": ["Simplified-Chinese"]}] if simp else []
+        return rec(title, pos, gloss, forms=[*forms, *extra])
+
+    def test_the_simplified_form_is_the_headword_and_the_title_an_other_script_form(self):
+        entries, report = self.convert([self.lemma("學習", "学习", extra=[
+            {"form": "學习", "tags": ["Traditional-Chinese"]}])])
+        e = entries[0]
+        self.assertEqual((e["h"], e["id"], e["hf"]), ("学习", "学习#noun", ["學習"]))
+        # a Traditional variant is neither the headword nor an hf; the routed row is not a form
+        self.assertEqual([f[0] for f in e.get("fm", [])], ["學习"])
+        self.assertEqual(report["stats"]["headwords_replaced_by_the_tagged_form"], 1)
+
+    def test_without_a_tagged_form_the_title_stays(self):
+        entries, _ = self.convert([self.lemma("你好")])
+        self.assertEqual((entries[0]["h"], entries[0].get("hf")), ("你好", None))
+
+    def test_a_form_outside_the_listed_scripts_is_no_headword(self):
+        entries, _ = self.convert([self.lemma("學習", "xuexi")])
+        self.assertEqual(entries[0]["h"], "學習")
+
+    def test_a_soft_redirect_page_becomes_hf_of_every_entry_it_points_at(self):
+        soft = {"word": "发", "pos": "character", "lang_code": "xx", "forms": [], "senses": [],
+                "redirects": ["髮", "發"]}
+        entries, report = self.convert([self.lemma("髮", pos="character"), self.lemma("發", pos="character"),
+                                        self.lemma("頭髮", "头发"), soft])
+        by = {e["h"]: e for e in entries}
+        self.assertEqual(by["髮"]["hf"], ["发"])
+        self.assertEqual(by["發"]["hf"], ["发"])
+        self.assertEqual(by["髮"]["p"], "char")
+        self.assertEqual(report["stats"]["soft_redirect_spellings_added"], 2)
+        self.assertNotIn("发", by)
+
+    def test_two_simplified_pages_may_point_at_one_traditional_entry(self):
+        a = {"word": "后", "pos": "character", "lang_code": "xx", "forms": [], "senses": [], "redirects": ["後"]}
+        entries, _ = self.convert([self.lemma("後", pos="character"), a])
+        self.assertEqual(entries[0]["hf"], ["后"])
+
+    def test_a_soft_redirect_to_a_missing_entry_is_counted_not_added(self):
+        soft = {"word": "发", "pos": "character", "lang_code": "xx", "forms": [], "senses": [], "redirects": ["髮"]}
+        entries, report = self.convert([soft])
+        self.assertEqual(entries, [])
+        self.assertIn("soft redirect not kept: its target is not an entry", report["skipped"])
+
+    def test_a_form_of_record_finds_its_entry_by_the_old_title(self):
+        records = [self.lemma("學習", "学习"), form_of("學習了", "學習")]
+        entries, _ = self.convert(records)
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["學習了"])
+
+    def test_without_the_key_nothing_changes(self):
+        cfg = batch_cfg(scripts=["CJK"], filters={"pos": {"noun": "noun"}})
+        entries, report = dc.convert(cfg, [self.lemma("學習", "学习")])
+        self.assertEqual(entries[0]["h"], "學習")
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["学习"])
+        self.assertNotIn("headwords_replaced_by_the_tagged_form", report["stats"])
+
+    def test_the_other_script_spellings_are_search_keys_and_link_examples(self):
+        entries, _ = self.convert([self.lemma("學習", "学习")])
+        cfg = batch_cfg(scripts=["CJK"])
+        self.assertEqual(dl.other_script_keys(entries[0]["hf"], cfg), ["學習"])
+        self.assertIn("學習", dx.Linker(batch_cfg(), entries).head)
+
+    def test_bad_rules_are_config_errors(self):
+        for bad in ("simplified", {"tag": "x"}, {"tag": "", "scripts": ["CJK"]}, {"tag": "x", "scripts": []}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters={"headword_form": bad}), "t")
+
+    def test_the_char_part_of_speech_is_a_pos_the_pack_accepts(self):
+        cfg = batch_cfg(scripts=["CJK"], filters={"pos": {"character": "char"}})
+        entries = [{"id": "髮#char", "h": "髮", "p": "char", "s": [{"g": "hair"}]}]
+        err, _ = dv.validate_entries(cfg, entries)
+        self.assertEqual(err.items, [])
+        entries[0]["p"] = "noun"
+        entries[0]["id"] = "髮#noun"
+        err, _ = dv.validate_entries(cfg, entries)
+        self.assertTrue(err.items)
+
+
+class SegmenterTest(unittest.TestCase):
+    def setUp(self):
+        self.cfg = batch_cfg(scripts=["CJK"], tatoeba={"segmenter": "longest-match", "require_gloss_match": False,
+                                                       "min_words": 2, "max_words": 12})
+        self.entries = [fake("学生", "noun", senses=[{"g": "student"}]),
+                        fake("老师", "noun", senses=[{"g": "teacher"}]),
+                        fake("老", "adj", senses=[{"g": "old"}]),
+                        fake("喜欢", "verb", forms=["喜欢了"], senses=[{"g": "to like"}])]
+
+    def test_tokens_are_the_longest_known_words_left_to_right(self):
+        lk = dx.Linker(self.cfg, self.entries)
+        self.assertEqual(lk.tokens("我喜欢老师和学生。")[0], ["我", "喜欢", "老师", "和", "学生"])
+        self.assertEqual(lk.tokens("我喜欢了iPhone")[0], ["我", "喜欢了", "iphone"])
+
+    def test_without_the_option_a_run_of_han_is_one_word_and_links_nothing(self):
+        off = batch_cfg(scripts=["CJK"], tatoeba={"require_gloss_match": False, "min_words": 1})
+        entries = copy.deepcopy(self.entries)
+        dx.link(off, entries, [pair(1, "我喜欢老师和学生。")])
+        self.assertEqual([e for e in entries if "ex" in e], [])
+
+    def test_a_sentence_is_linked_by_its_segmented_words(self):
+        dx.link(self.cfg, self.entries, [pair(1, "我喜欢老师和学生。", "I like the teacher and the student.")])
+        self.assertEqual([e["h"] for e in self.entries if "ex" in e], ["学生", "老师", "喜欢"])
+
+    def test_the_longest_match_wins_over_a_shorter_headword(self):
+        dx.link(self.cfg, self.entries, [pair(1, "我喜欢老师。", "I like the teacher.")])
+        self.assertEqual(sorted(e["h"] for e in self.entries if "ex" in e), ["喜欢", "老师"])   # not 老
+
+    def test_the_gloss_rule_still_applies(self):
+        cfg = copy.deepcopy(self.cfg)
+        cfg["examples"]["tatoeba"]["require_gloss_match"] = True
+        dx.link(cfg, self.entries, [pair(1, "我喜欢老师和学生。", "The teacher is here.")])
+        self.assertEqual([e["h"] for e in self.entries if "ex" in e], ["老师"])
+
+    def test_a_blocked_sentence_and_a_sensitive_entry_still_get_nothing(self):
+        self.entries[0]["sx"] = True
+        dx.link(self.cfg, self.entries, [pair(1, "学生和老师。", "The student and the teacher."),
+                                         pair(2, "老师来了。", "The teacher fucks up.")])
+        self.assertEqual([e["h"] for e in self.entries if "ex" in e], ["老师"])
+        self.assertEqual(len(self.entries[1]["ex"]), 1)
+
+    def test_a_bad_value_is_a_config_error(self):
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(batch_cfg(tatoeba={"segmenter": "jieba"}), "t")
+
+    def test_persian_joiner_words_link_as_one_word(self):
+        cfg = batch_cfg(scripts=["ARABIC"], search={"drop_chars": ["‌"]},
+                        tatoeba={"require_gloss_match": False, "min_words": 1})
+        entries = [fake("می‌خواهم", "verb", senses=[{"g": "I want"}])]
+        dx.link(cfg, entries, [pair(1, "من می‌خواهم آب")])
+        self.assertEqual(len(entries[0]["ex"]), 1)
+
+
+class SmallFiltersTest(unittest.TestCase):
+    def convert(self, records, **flt):
+        return dc.convert(batch_cfg(scripts=["LATIN", "DEVANAGARI", "CYRILLIC"], filters=flt), records)
+
+    def test_headword_drop_counts_what_it_drops(self):
+        entries, report = self.convert([rec("casa"), rec("x-"), rec("-y")], headword_drop=[r"^-", r"-$"])
+        self.assertEqual([e["h"] for e in entries], ["casa"])
+        self.assertEqual(report["skipped"]["record dropped: headword matches filters.headword_drop"]["count"], 2)
+
+    def test_form_split_makes_one_row_per_alternate_with_the_same_tags(self):
+        r = rec("casa", forms=[{"form": "casas - casitas", "tags": ["plural"]},
+                               {"form": "a، b", "tags": ["x"]}])
+        rows = dc.convert_forms(r, batch_cfg(filters={"form_split": {"separator": [" - ", "،"]}}), "casa")
+        self.assertEqual(rows, [["casas", ["plural"]], ["casitas", ["plural"]], ["a", ["x"]], ["b", ["x"]]])
+        rows = dc.convert_forms(r, batch_cfg(filters={"form_split": {"separator": " - "}}), "casa")
+        self.assertEqual([f[0] for f in rows], ["casas", "casitas", "a، b"])
+        self.assertEqual([f[0] for f in dc.convert_forms(r, batch_cfg(), "casa")], ["casas - casitas", "a، b"])
+
+    def test_drop_gloss_patterns_judge_the_first_gloss(self):
+        r = {"word": "color", "pos": "noun", "forms": [], "senses": [
+            {"glosses": ["pre-reform spelling of colour"]}, {"glosses": ["obsolete spelling of color"]},
+            {"glosses": ["hue", "pre-reform spelling of x"]}, {"glosses": ["a hue"]}]}
+        entries, report = self.convert([r], drop_gloss_patterns=["^pre-reform spelling", "^obsolete spelling of"])
+        self.assertEqual([s["g"] for s in entries[0]["s"]], ["hue: pre-reform spelling of x", "a hue"])
+        reason = "sense dropped: its gloss matches filters.drop_gloss_patterns"
+        self.assertEqual(report["skipped"][reason]["count"], 2)
+
+    def test_no_forms_pos_keeps_forms_off_those_entries(self):
+        recs = [rec("yo", "pron", forms=[{"form": "me", "tags": ["objective"]}]),
+                form_of("mi", "yo", "pron"), rec("casa", forms=[{"form": "casas", "tags": ["plural"]}])]
+        recs[0]["pos"] = recs[1]["pos"] = "adj"
+        entries, report = self.convert(recs, no_forms_pos=["adj"], pos={"noun": "noun", "adj": "adj"})
+        by = {e["h"]: e for e in entries}
+        self.assertNotIn("fm", by["yo"])
+        self.assertEqual([f[0] for f in by["casa"]["fm"]], ["casas"])
+        self.assertIn("form not kept: its base word's part of speech takes no forms (filters.no_forms_pos)",
+                      report["skipped"])
+
+    def test_error_tags_drop_a_form_row_and_are_removed_from_a_sense(self):
+        r = {"word": "casa", "pos": "noun", "forms": [{"form": "bad", "tags": ["error-unrecognized-form"]},
+                                                      {"form": "casas", "tags": ["plural"]}],
+             "senses": [{"glosses": ["house"], "tags": ["error-unknown-tag", "colloquial"],
+                         "raw_tags": ["Error-x"]}]}
+        entries, report = self.convert([r])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["casas"])
+        self.assertEqual(entries[0]["s"][0]["t"], ["colloquial"])
+        self.assertIn("form dropped: the source marked it with an error- tag", report["skipped"])
+
+    def test_a_combining_mark_after_a_space_is_a_notation_fragment(self):
+        r = rec("पुरुष", forms=[{"form": "पुरुष ी", "tags": ["x"]}, {"form": "पुरुषों", "tags": ["y"]}])
+        entries, report = self.convert([r])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["पुरुषों"])
+        self.assertEqual(report["skipped"]["form dropped: a combining mark after a space (notation fragment)"]
+                         ["examples"], ["पुरुष ी"])
+
+    def test_a_leading_byte_order_mark_is_stripped_from_headwords_forms_and_targets(self):
+        recs = [rec("﻿casa", forms=[{"form": "﻿casas", "tags": ["plural"]}]), form_of("cas", "﻿casa")]
+        entries, _ = self.convert(recs)
+        self.assertEqual(entries[0]["h"], "casa")
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["casas", "cas"])
+
+    def test_config_tags_are_lower_cased_on_load_and_where_they_are_compared(self):
+        self.assertEqual(dl.dropped_tags(["Vulgar", "slang"], ["VULGAR", "Rare"]), ["vulgar"])
+        import yaml
+        raw = yaml.safe_load((dl.LANGS_DIR / "es.yaml").read_text(encoding="utf-8"))
+        raw["filters"]["drop_sense_tags"] = ["ARCHAIC", "Rare"]
+        raw["examples"]["sensitive_tags"] = ["Vulgar"]
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "x.yaml").write_text(yaml.safe_dump(raw, allow_unicode=True), encoding="utf-8")
+            cfg = dl.load_config(Path(d) / "x.yaml")
+            self.assertEqual(cfg["filters"]["drop_sense_tags"], ["archaic", "rare"])
+            self.assertEqual(cfg["examples"]["sensitive_tags"], ["vulgar"])
+        cfg = batch_cfg(filters={"drop_form_tags": ["Obsolete"]})
+        rows = dc.convert_forms(rec("casa", forms=[{"form": "x", "tags": ["obsolete"]}]), cfg, "casa")
+        self.assertEqual(rows, [])
+
+    def test_bad_values_are_config_errors(self):
+        for flt in ({"headword_drop": ["("]}, {"drop_gloss_patterns": "x"}, {"no_forms_pos": "pron"},
+                    {"form_split": " - "}, {"form_split": {"separator": ""}}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters=flt), "t")
+
+
+class TranslationIpaGateTest(unittest.TestCase):
+    def entry(self, tr, h="casa"):
+        return {"id": f"{h}#noun", "h": h, "p": "noun",
+                "s": [{"g": "house", "ex": [{"t": "Mi casa.", "tr": tr, "s": "w"}]}]}
+
+    def test_ipa_in_a_translation_is_a_warning_not_an_error(self):
+        cfg = batch_cfg()
+        err, _ = dv.validate_entries(cfg, [self.entry("My house [ˈhaʊs]"), self.entry("My /ˈhaʊs/ house", "casita")])
+        self.assertEqual(err.items, [])
+        self.assertEqual(err.warn_total, 2)
+        self.assertIn("IPA", err.warnings[0])
+
+    def test_ordinary_brackets_and_slashes_are_not_ipa(self):
+        err, _ = dv.validate_entries(batch_cfg(), [self.entry("He/she [laughs] and/or cries (fast)")])
+        self.assertEqual((err.items, err.warnings), ([], []))
+
+    def test_the_gate_can_be_made_strict(self):
+        cfg = batch_cfg(gates={"strict_tr": True})
+        err, _ = dv.validate_entries(cfg, [self.entry("My house [ˈhaʊs]")])
+        self.assertEqual(err.total, 1)
+        self.assertEqual(err.warn_total, 0)
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(batch_cfg(gates={"strict_tr": "yes"}), "t")
+
+    def test_a_built_pack_reports_the_warning_too(self):
+        cfg = batch_cfg()
+        entries = [self.entry("My house [ˈhaʊs]")]
+        with tempfile.TemporaryDirectory() as d:
+            db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, Path(d) / "p")
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual((err.items, err.warn_total), ([], 1))
+
+
+class BuildReportIpaTest(unittest.TestCase):
+    def report(self, cfg):
+        with tempfile.TemporaryDirectory() as d:
+            work = Path(d) / "work" / cfg["language"]
+            work.mkdir(parents=True)
+            entries, _ = dc.convert(cfg, lean())
+            entries, norm = dn.normalise(cfg, entries)
+            (work / "normalise-report.json").write_text(json.dumps(norm), encoding="utf-8")
+            sources = {"sources": {"wiktionary": {"date": "2026-10-30"}}}
+            manifest, bld = db.build(cfg, entries, sources, Path(d) / "p")
+            (work / "build-report.json").write_text(json.dumps(bld), encoding="utf-8")
+            return di.build_report(work, Path(d) / "p")
+
+    def test_a_pack_with_no_ipa_engine_says_so(self):
+        cfg = batch_cfg()
+        cfg["engines"] = {"variety": "none"}
+        text = self.report(cfg)
+        self.assertIn("No IPA engine configured", text)
+        self.assertNotIn("every entry has", text)
+
+    def test_a_pack_with_ipa_everywhere_still_says_every_entry_has_it(self):
+        text = self.report(batch_cfg())
+        self.assertIn("every entry has `ipa`", text)
+        self.assertNotIn("No IPA engine configured", text)
+
+
+class BlockListBatchTest(unittest.TestCase):
+    def setUp(self):
+        self.b = dl.Blocker(dl.load_config("es"))
+
+    def test_the_new_terms_block_a_translation(self):
+        for text in ("He bought condoms.", "A condom.", "She wore a sexy dress.", "An erotic novel.",
+                     "Piss off!", "Don't piss on it.", "He is retarded.", "She copulated.", "They were copulating.",
+                     "You shithead.", "You bastard!", "Kiss my butt.", "Her nipples hurt.", "A nipple.",
+                     "She is a hooker.", "He is horny.", "Screw you!", "An erect penis.", "The nipple is erect."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+
+    def test_ordinary_words_that_share_letters_are_left_alone(self):
+        for text in ("Butter and bread.", "The bastion fell.", "He erected a statue.", "Screw the lid on.",
+                     "A hook and a cook.", "Sexton rang the bell.", "The butte is high.", "Erecting a tent."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+    def test_the_language_side_is_not_affected(self):
+        self.assertIsNone(self.b.reason("Una butt de vino.", "t"))
+
+
 if __name__ == "__main__":
     unittest.main()

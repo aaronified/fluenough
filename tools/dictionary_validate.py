@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -47,11 +48,25 @@ class Errors:
     def __init__(self) -> None:
         self.items: list[str] = []
         self.total = 0
+        self.warnings: list[str] = []
+        self.warn_total = 0
 
     def add(self, msg: str) -> None:
         self.total += 1
         if len(self.items) < MAX_PRINT * 4:
             self.items.append(msg)
+
+    def warn(self, msg: str) -> None:
+        self.warn_total += 1
+        if len(self.warnings) < MAX_PRINT * 4:
+            self.warnings.append(msg)
+
+
+# IPA written inside an example's English translation: [..] or /../ that holds a
+# letter only IPA uses (IPA Extensions, Spacing Modifier Letters, Phonetic
+# Extensions). `he/she`, `[laughs]` and `and/or` hold none and never match.
+_IPA_LETTERS = "\u0250-\u02ff\u1d00-\u1dbf"
+TR_IPA = re.compile(rf"\[[^\]\[]*[{_IPA_LETTERS}][^\]\[]*\]|/[^/\s][^/]*[{_IPA_LETTERS}][^/]*/")
 
 
 def _strs(v: object) -> bool:
@@ -70,7 +85,7 @@ def blocker_for(cfg: dict) -> dl.Blocker:
 
 
 def check_examples(exs: object, where: str, sources: set[str], err: Errors,
-                   blocker: dl.Blocker | None = None) -> None:
+                   blocker: dl.Blocker | None = None, strict: bool = False) -> None:
     """A list of examples (a sense's, or the entry's own): text and
     translation, a source in the table, and for Tatoeba the credit its licence
     needs (the sentence id and its translation's id)."""
@@ -95,6 +110,15 @@ def check_examples(exs: object, where: str, sources: set[str], err: Errors,
             why = blocker.reason(ex["t"], "t") or blocker.reason(ex["tr"], "tr")
             if why:
                 err.add(f"{w}: holds {why}, which no example may (examples.block_words and the link and digit rules)")
+        if isinstance(ex, dict) and isinstance(ex.get("tr"), str) and TR_IPA.search(ex["tr"]):
+            # A translation is English: IPA in brackets or slashes is a source's
+            # transcription that leaked in. A warning, an error with gates.strict_tr.
+            msg = f"{w}: the translation holds IPA in brackets or slashes ({ex['tr'][:60]!r})"
+            (err.add if strict else err.warn)(msg)
+
+
+def strict_tr(cfg: dict) -> bool:
+    return bool((cfg.get("gates") or {}).get("strict_tr"))
 
 
 def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[str],
@@ -145,8 +169,8 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg))
-    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg))
+        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg), strict_tr(cfg))
+    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg), strict_tr(cfg))
     if e.get("sx") and e.get("ex"):
         err.add(f"{where}: a sensitive entry carries Tatoeba examples")
     for j, row in enumerate(e.get("fm") or []):
@@ -340,6 +364,10 @@ def validate_all(root: Path) -> int:
         err, stats = validate_pack(cfg, folder)
         for line in err.items[:MAX_PRINT]:
             print(f"error: {folder.name}: {line}")
+        for line in err.warnings[:MAX_PRINT]:
+            print(f"warning: {folder.name}: {line}")
+        if err.warn_total:
+            stats["warnings"] = err.warn_total
         print(f"validate {folder.name} pack: {'FAILED' if err.total else 'ok'}, {stats}")
         bad += err.total
     idx = root / "index.json"
@@ -377,12 +405,17 @@ def main(argv: list[str]) -> int:
         err, stats = validate_pack(cfg, Path(args.pack))
         name, report_path = "pack", Path(args.report) if args.report else None
     stats["errors"] = err.total
+    if err.warn_total:
+        stats["warnings"] = err.warn_total
     stats["measure"] = m.done()
     if report_path:
-        report_path.write_text(json.dumps({"stats": stats, "errors": err.items}, indent=1,
+        report_path.write_text(json.dumps({"stats": stats, "errors": err.items,
+                                           "warnings": err.warnings}, indent=1,
                                           ensure_ascii=False) + "\n", encoding="utf-8")
     for line in err.items[:MAX_PRINT]:
         print("error:", line)
+    for line in err.warnings[:MAX_PRINT]:
+        print("warning:", line)
     print(f"validate {cfg['language']} {name}: {'FAILED' if err.total else 'ok'}, {stats}")
     return 1 if err.total else 0
 
