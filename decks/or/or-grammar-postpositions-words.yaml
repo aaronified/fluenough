@@ -1,0 +1,148 @@
+schema: 1
+id: "or-grammar-postpositions-words"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-3000"
+    target: "ପାଇଁ"
+    reading: "pāĩ"
+    ipa: "paĩ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ମୋ ପାଇଁ।"
+        reading: "ehā mo pāĩ."
+        ipa: "eɦa mo paĩ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୁଁ ମା ପାଇଁ ପାଣି ଆଣେ।"
+        reading: "mũ mā pāĩ pāṇi āṇe."
+        ipa: "mũ ma paĩ paɳi aɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଆଣେ", ref: "or-1011" }
+  - id: "or-3001"
+    target: "ସହିତ"
+    reading: "sahita"
+    ipa: "sɔɦit̪ɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଭାଇ ସହିତ ଯାଏ।"
+        reading: "mũ bhāi sahita jāe."
+        ipa: "mũ bʱai sɔɦit̪ɔ d͡ʒae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ସେ ମୋ ସହିତ ଆସେ।"
+        reading: "se mo sahita āse."
+        ipa: "se mo sɔɦit̪ɔ ase"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଆସେ", ref: "or-1003" }
+  - id: "or-3002"
+    target: "ସଙ୍ଗେ"
+    reading: "saṅge"
+    ipa: "sɔŋɡe"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତୁମେ ମୋ ସଙ୍ଗେ ଆସ।"
+        reading: "tume mo saṅge āsa."
+        ipa: "t̪ume mo sɔŋɡe asɔ"
+        bases:
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଆସ", ref: "or-0010" }
+      - target: "ସେ ବାପା ସଙ୍ଗେ ଯାଏ।"
+        reading: "se bāpā saṅge jāe."
+        ipa: "se bapa sɔŋɡe d͡ʒae"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ବାପା", ref: "or-0502" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+  - id: "or-3003"
+    target: "ପରି"
+    reading: "pari"
+    ipa: "pɔɾi"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ମୋ ଭାଇ ପରି।"
+        reading: "se mo bhāi pari."
+        ipa: "se mo bʱai pɔɾi"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+      - target: "ଏହା ପାଣି ପରି ଥଣ୍ଡା।"
+        reading: "ehā pāṇi pari thaṇḍā."
+        ipa: "eɦa paɳi pɔɾi t̪ʰɔɳɖa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+  - id: "or-3004"
+    target: "ପ୍ରତି"
+    reading: "prati"
+    ipa: "pɾɔt̪i"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ପିଲାମାନଙ୍କ ପ୍ରତି ଭଲ।"
+        reading: "se pilāmānaṅka prati bhala."
+        ipa: "se pilaman̪ɔŋkɔ pɾɔt̪i bʱɔlɔ"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ପିଲାମାନଙ୍କ", ref: "or-0511" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୁଁ ମା ପ୍ରତି ଭଲ।"
+        reading: "mũ mā prati bhala."
+        ipa: "mũ ma pɾɔt̪i bʱɔlɔ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-3005"
+    target: "ବିନା"
+    reading: "binā"
+    ipa: "bin̪a"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମା ବିନା ଘରକୁ ଯାଏ ନାହିଁ।"
+        reading: "mũ mā binā gharaku jāe nāhĩ."
+        ipa: "mũ ma bin̪a ɡʱɔɾɔku d͡ʒae n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ଘରକୁ", ref: "or-0009" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+          - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+      - target: "ଭାଇ ବିନା ଘର ଖାଲି।"
+        reading: "bhāi binā ghara khāli."
+        ipa: "bʱai bin̪a ɡʱɔɾɔ kʰali"
+        bases:
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଖାଲି", ref: "or-1116" }

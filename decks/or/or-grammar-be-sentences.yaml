@@ -1,0 +1,164 @@
+schema: 1
+id: "or-grammar-be-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-3500"
+    target: "ମୁଁ ଘରେ ଅଛି।"
+    reading: "mũ ghare achi."
+    ipa: "mũ ɡʱɔɾe ɔt͡ʃʰi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଘରେ", ref: "or-0009" }
+      - { word: "ଅଛି", base: "ଅଛି", reading: "achi" }
+  - id: "or-3501"
+    target: "ତୁମେ କେଉଁଠି ଅଛ?"
+    reading: "tume keũṭhi acha?"
+    ipa: "t̪ume keũʈʰi ɔt͡ʃʰɔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତୁମେ", ref: "or-0452" }
+      - { word: "କେଉଁଠି", ref: "or-0402" }
+      - { word: "ଅଛ", base: "ଅଛି", reading: "achi" }
+  - id: "or-3502"
+    target: "ଆପଣ କେମିତି ଅଛନ୍ତି?"
+    reading: "āpaṇa kemiti achanti?"
+    ipa: "apɔɳɔ kemit̪i ɔt͡ʃʰɔn̪t̪i"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଆପଣ", ref: "or-0004" }
+      - { word: "କେମିତି", ref: "or-0405" }
+      - { word: "ଅଛନ୍ତି", base: "ଅଛି", reading: "achi" }
+  - id: "or-3503"
+    target: "ବାପା ଘରେ ଅଛନ୍ତି।"
+    reading: "bāpā ghare achanti."
+    ipa: "bapa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ବାପା", ref: "or-0502" }
+      - { word: "ଘରେ", ref: "or-0009" }
+      - { word: "ଅଛନ୍ତି", base: "ଅଛି", reading: "achi" }
+  - id: "or-3504"
+    target: "ଘରେ ପାଣି ନାହିଁ।"
+    reading: "ghare pāṇi nāhĩ."
+    ipa: "ɡʱɔɾe paɳi n̪aɦĩ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଘରେ", ref: "or-0009" }
+      - { word: "ପାଣି", ref: "or-0005" }
+      - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+  - id: "or-3505"
+    target: "ଭାଇ ଘରେ ନାହିଁ।"
+    reading: "bhāi ghare nāhĩ."
+    ipa: "bʱai ɡʱɔɾe n̪aɦĩ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଭାଇ", ref: "or-0503" }
+      - { word: "ଘରେ", ref: "or-0009" }
+      - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+  - id: "or-3506"
+    target: "ସେମାନେ ଗାଁରେ ନାହାନ୍ତି।"
+    reading: "semāne gām̐re nāhānti."
+    ipa: "seman̪e ɡãɾe n̪aɦan̪t̪i"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେମାନେ", ref: "or-0454" }
+      - { word: "ଗାଁରେ", ref: "or-0603" }
+      - { word: "ନାହାନ୍ତି", base: "ନାହିଁ", reading: "nāhĩ" }
+  - id: "or-3507"
+    target: "ମୁଁ ଓଡ଼ିଆ ଅଟେ।"
+    reading: "mũ oṛiā aṭe."
+    ipa: "mũ oɽia ɔʈe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+      - { word: "ଅଟେ", base: "ଅଟେ", reading: "aṭe" }
+  - id: "or-3508"
+    target: "ସେ ମୋ ଭାଇ ନୁହେଁ।"
+    reading: "se mo bhāi nuhẽ."
+    ipa: "se mo bʱai n̪uɦẽ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେ", ref: "or-0453" }
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଭାଇ", ref: "or-0503" }
+      - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-3509"
+    target: "ସେ ମୋର ଶ୍ୱଶୁର ଅଟନ୍ତି।"
+    reading: "se mora śwaśura aṭanti."
+    ipa: "se moɾɔ swɔsuɾɔ ɔʈɔn̪t̪i"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେ", ref: "or-0453" }
+      - { word: "ମୋର", ref: "or-0460" }
+      - { word: "ଶ୍ୱଶୁର", ref: "or-0523" }
+      - { word: "ଅଟନ୍ତି", base: "ଅଟେ", reading: "aṭe" }
+  - id: "or-3510"
+    target: "ଏହା ଘର ନୁହେଁ।"
+    reading: "ehā ghara nuhẽ."
+    ipa: "eɦa ɡʱɔɾɔ n̪uɦẽ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହା", ref: "or-0456" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-3511"
+    target: "ମୁଁ ଭଲ ଅଛି।"
+    reading: "mũ bhala achi."
+    ipa: "mũ bʱɔlɔ ɔt͡ʃʰi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଭଲ", ref: "or-0006" }
+      - { word: "ଅଛି", base: "ଅଛି", reading: "achi" }
+  - id: "or-3512"
+    target: "ଆମେ ଭଲ ଅଛୁ।"
+    reading: "āme bhala achu."
+    ipa: "ame bʱɔlɔ ɔt͡ʃʰu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଆମେ", ref: "or-0450" }
+      - { word: "ଭଲ", ref: "or-0006" }
+      - { word: "ଅଛୁ", base: "ଅଛି", reading: "achi" }
+  - id: "or-3513"
+    target: "ତୁ ଘରେ ଅଛୁ।"
+    reading: "tu ghare achu."
+    ipa: "t̪u ɡʱɔɾe ɔt͡ʃʰu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତୁ", ref: "or-0451" }
+      - { word: "ଘରେ", ref: "or-0009" }
+      - { word: "ଅଛୁ", base: "ଅଛି", reading: "achi" }

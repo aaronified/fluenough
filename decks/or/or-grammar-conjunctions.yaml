@@ -1,0 +1,203 @@
+schema: 1
+id: "or-grammar-conjunctions"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-3010"
+    target: "ଏବଂ"
+    reading: "ebaṁ"
+    ipa: "ebɔ̃"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭାଇ ଏବଂ ଭଉଣୀ ଆସନ୍ତି।"
+        reading: "bhāi ebaṁ bhauṇī āsanti."
+        ipa: "bʱai ebɔ̃ bʱɔuɳi asɔn̪t̪i"
+        bases:
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଭଉଣୀ", ref: "or-0504" }
+          - { word: "ଆସନ୍ତି", ref: "or-1003" }
+      - target: "ମୁଁ ଘରକୁ ଯାଏ ଏବଂ ସେ ଆସେ।"
+        reading: "mũ gharaku jāe ebaṁ se āse."
+        ipa: "mũ ɡʱɔɾɔku d͡ʒae ebɔ̃ se ase"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରକୁ", ref: "or-0009" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସେ", ref: "or-1003" }
+  - id: "or-3011"
+    target: "ବା"
+    reading: "bā"
+    ipa: "ba"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ବା କାଲି ଆସ।"
+        reading: "āji bā kāli āsa."
+        ipa: "ad͡ʒi ba kali asɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+          - { word: "କାଲି", ref: "or-1102" }
+          - { word: "ଆସ", ref: "or-0010" }
+      - target: "ମୁଁ ଭାଇ ବା ଭଉଣୀକୁ ଡାକେ।"
+        reading: "mũ bhāi bā bhauṇīku ḍāke."
+        ipa: "mũ bʱai ba bʱɔuɳiku ɖake"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଭଉଣୀକୁ", ref: "or-0504" }
+          - { word: "ଡାକେ", ref: "or-1611" }
+  - id: "or-3012"
+    target: "କିନ୍ତୁ"
+    reading: "kintu"
+    ipa: "kin̪t̪u"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଯାଏ, କିନ୍ତୁ ସେ ଆସେ ନାହିଁ।"
+        reading: "mũ jāe, kintu se āse nāhĩ."
+        ipa: "mũ d͡ʒae kin̪t̪u se ase n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସେ", ref: "or-1003" }
+          - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+      - target: "ଘର ଛୋଟ, କିନ୍ତୁ ସୁନ୍ଦର।"
+        reading: "ghara choṭa, kintu sundara."
+        ipa: "ɡʱɔɾɔ t͡ʃʰoʈɔ kin̪t̪u sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଛୋଟ", ref: "or-1300" }
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-3013"
+    target: "ଯଦି"
+    reading: "jadi"
+    ipa: "d͡ʒɔd̪i"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଯଦି ସେ ଆସେ, ମୁଁ ଖୁସି।"
+        reading: "jadi se āse, mũ khusi."
+        ipa: "d͡ʒɔd̪i se ase mũ kʰusi"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସେ", ref: "or-1003" }
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖୁସି", ref: "or-1330" }
+      - target: "ଯଦି ପାଣି ନାହିଁ, ଆମେ ଘରକୁ ଯାଉ।"
+        reading: "jadi pāṇi nāhĩ, āme gharaku jāu."
+        ipa: "d͡ʒɔd̪i paɳi n̪aɦĩ ame ɡʱɔɾɔku d͡ʒau"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ଘରକୁ", ref: "or-0009" }
+          - { word: "ଯାଉ", ref: "or-1002" }
+  - id: "or-3014"
+    target: "ତେବେ"
+    reading: "tebe"
+    ipa: "t̪ebe"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଯଦି ତୁମେ ଯାଅ, ତେବେ ମୁଁ ଯାଏ।"
+        reading: "jadi tume jāa, tebe mũ jāe."
+        ipa: "d͡ʒɔd̪i t̪ume d͡ʒaɔ t̪ebe mũ d͡ʒae"
+        bases:
+          - { word: "ଯଦି", ref: "or-3013" }
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "ଯାଅ", ref: "or-1002" }
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ତେବେ ଆସ।"
+        reading: "tebe āsa."
+        ipa: "t̪ebe asɔ"
+        bases:
+          - { word: "ଆସ", ref: "or-0010" }
+  - id: "or-3015"
+    target: "ତେଣୁ"
+    reading: "teṇu"
+    ipa: "t̪eɳu"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଖୁସି, ତେଣୁ ହସେ।"
+        reading: "mũ khusi, teṇu hase."
+        ipa: "mũ kʰusi t̪eɳu ɦɔse"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖୁସି", ref: "or-1330" }
+          - { word: "ହସେ", ref: "or-1019" }
+      - target: "ସେ ଭୋକିଲା, ତେଣୁ ଖାଏ।"
+        reading: "se bhokilā, teṇu khāe."
+        ipa: "se bʱokila t̪eɳu kʰae"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଭୋକିଲା", ref: "or-1331" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-3016"
+    target: "କାରଣ"
+    reading: "kāraṇa"
+    ipa: "kaɾɔɳɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଖାଏ, କାରଣ ମୁଁ ଭୋକିଲା।"
+        reading: "mũ khāe, kāraṇa mũ bhokilā."
+        ipa: "mũ kʰae kaɾɔɳɔ mũ bʱokila"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+          - { word: "ଭୋକିଲା", ref: "or-1331" }
+      - target: "ସେ ଆସେ ନାହିଁ, କାରଣ ସେ ବେମାରିଆ।"
+        reading: "se āse nāhĩ, kāraṇa se bemāriā."
+        ipa: "se ase n̪aɦĩ kaɾɔɳɔ se bemaɾia"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସେ", ref: "or-1003" }
+          - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+          - { word: "ବେମାରିଆ", ref: "or-1332" }
+  - id: "or-3017"
+    target: "ଯେ"
+    reading: "je"
+    ipa: "d͡ʒe"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଜାଣେ ଯେ ସେ ଭଲ।"
+        reading: "mũ jāṇe je se bhala."
+        ipa: "mũ d͡ʒaɳe d͡ʒe se bʱɔlɔ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଜାଣେ", ref: "or-1017" }
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୁଁ ଭାବେ ଯେ ସେ ଆସେ।"
+        reading: "mũ bhābe je se āse."
+        ipa: "mũ bʱabe d͡ʒe se ase"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭାବେ", ref: "or-1018" }
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସେ", ref: "or-1003" }

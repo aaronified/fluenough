@@ -1,0 +1,136 @@
+schema: 1
+id: "or-grammar-adjectives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-3800"
+    target: "ଏହା ବଡ଼ ଘର।"
+    reading: "ehā baṛa ghara."
+    ipa: "eɦa bɔɽɔ ɡʱɔɾɔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହା", ref: "or-0456" }
+      - { word: "ବଡ଼", ref: "or-0008" }
+      - { word: "ଘର", ref: "or-0009" }
+  - id: "or-3801"
+    target: "ମୋ ଘର ନୂଆ।"
+    reading: "mo ghara nūā."
+    ipa: "mo ɡʱɔɾɔ n̪ua"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ନୂଆ", ref: "or-1307" }
+  - id: "or-3802"
+    target: "ପାଣି ଥଣ୍ଡା।"
+    reading: "pāṇi thaṇḍā."
+    ipa: "paɳi t̪ʰɔɳɖa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ପାଣି", ref: "or-0005" }
+      - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+  - id: "or-3803"
+    target: "ସେହି ଘର ମୋ ଘର ଠାରୁ ବଡ଼।"
+    reading: "sehi ghara mo ghara ṭhāru baṛa."
+    ipa: "seɦi ɡʱɔɾɔ mo ɡʱɔɾɔ ʈʰaɾu bɔɽɔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେହି", ref: "or-0458" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଠାରୁ", base: "ଠାରୁ", reading: "ṭhāru" }
+      - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-3804"
+    target: "ଭାଇ ମୋ ଠାରୁ ଲମ୍ବା।"
+    reading: "bhāi mo ṭhāru lambā."
+    ipa: "bʱai mo ʈʰaɾu lɔmba"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଭାଇ", ref: "or-0503" }
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଠାରୁ", base: "ଠାରୁ", reading: "ṭhāru" }
+      - { word: "ଲମ୍ବା", ref: "or-1301" }
+  - id: "or-3805"
+    target: "ବାପା ସବୁ ଠାରୁ ଲମ୍ବା।"
+    reading: "bāpā sabu ṭhāru lambā."
+    ipa: "bapa sɔbu ʈʰaɾu lɔmba"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ବାପା", ref: "or-0502" }
+      - { word: "ସବୁ", ref: "or-0468" }
+      - { word: "ଠାରୁ", base: "ଠାରୁ", reading: "ṭhāru" }
+      - { word: "ଲମ୍ବା", ref: "or-1301" }
+  - id: "or-3806"
+    target: "ଏହି ପିଲା ଖୁବ୍ ଖୁସି।"
+    reading: "ehi pilā khub khusi."
+    ipa: "eɦi pila kʰub kʰusi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହି", ref: "or-0457" }
+      - { word: "ପିଲା", ref: "or-0511" }
+      - { word: "ଖୁବ୍", ref: "or-1118" }
+      - { word: "ଖୁସି", ref: "or-1330" }
+  - id: "or-3807"
+    target: "ମୋ ଘରର ରଙ୍ଗ ନୀଳ।"
+    reading: "mo gharara raṅga nīḷa."
+    ipa: "mo ɡʱɔɾɔɾɔ ɾɔŋɡɔ n̪iɭɔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଘରର", ref: "or-0009" }
+      - { word: "ରଙ୍ଗ", ref: "or-3029" }
+      - { word: "ନୀଳ", ref: "or-3026" }
+  - id: "or-3808"
+    target: "ଗାଁ ଛୋଟ, କିନ୍ତୁ ସୁନ୍ଦର।"
+    reading: "gām̐ choṭa, kintu sundara."
+    ipa: "ɡã t͡ʃʰoʈɔ kin̪t̪u sun̪d̪ɔɾɔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଗାଁ", ref: "or-0603" }
+      - { word: "ଛୋଟ", ref: "or-1300" }
+      - { word: "କିନ୍ତୁ", ref: "or-3012" }
+      - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-3809"
+    target: "ଆଜି ଖୁବ୍ ଗରମ।"
+    reading: "āji khub garama."
+    ipa: "ad͡ʒi kʰub ɡɔɾɔmɔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଆଜି", ref: "or-1100" }
+      - { word: "ଖୁବ୍", ref: "or-1118" }
+      - { word: "ଗରମ", ref: "or-1311" }
+  - id: "or-3810"
+    target: "ସେହି ଘର ଟିକିଏ ମଇଳା।"
+    reading: "sehi ghara ṭikie maiḷā."
+    ipa: "seɦi ɡʱɔɾɔ ʈikie mɔiɭa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେହି", ref: "or-0458" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ଟିକିଏ", ref: "or-1122" }
+      - { word: "ମଇଳା", ref: "or-1319" }
