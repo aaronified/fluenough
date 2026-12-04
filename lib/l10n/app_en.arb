@@ -19228,10 +19228,6 @@
   "@wordsPartial": {
     "description": "Banner: the dictionary does not hold every word yet."
   },
-  "wordsNotReviewed": "Not yet checked by a native speaker.",
-  "@wordsNotReviewed": {
-    "description": "Banner: no native speaker has reviewed the dictionary."
-  },
   "wordsDownloadButton": "Download ({size})",
   "@wordsDownloadButton": {
     "description": "Words tab: downloads the dictionary.",
@@ -19328,6 +19324,90 @@
   "@wordsSearchClear": {
     "description": "Tooltip of the button that clears the search field."
   },
+  "wordsRailLabel": "Alphabet scroller",
+  "@wordsRailLabel": {
+    "description": "Screen-reader label of the alphabet rail on the Words tab."
+  },
+  "wordsRailValue": "{letter}, letter {position} of {total}",
+  "@wordsRailValue": {
+    "description": "Screen-reader value of the alphabet rail: the letter it is at.",
+    "placeholders": {
+      "letter": {"type": "String", "example": "Ñ"},
+      "position": {"type": "int", "example": "15"},
+      "total": {"type": "int", "example": "27"}
+    }
+  },
+  "wordsLetterWords": "{count, plural, =1{1 word} other{{formatted} words}}",
+  "@wordsLetterWords": {
+    "description": "Sticky letter header on the Words tab: how many words start with the letter.",
+    "placeholders": {
+      "count": {"type": "int", "example": "5"},
+      "formatted": {"type": "String", "example": "1,205"}
+    }
+  },
+  "wordsSummaryTitle": "{name} dictionary",
+  "@wordsSummaryTitle": {
+    "description": "Title of the summary card at the top of the Words tab.",
+    "placeholders": {"name": {"type": "String", "example": "Spanish"}}
+  },
+  "wordsSummaryHeadwords": "{count} words in the dictionary",
+  "@wordsSummaryHeadwords": {
+    "description": "Summary card: how many headwords the dictionary has.",
+    "placeholders": {"count": {"type": "String", "example": "105,533"}}
+  },
+  "wordsSummaryInDecks": "{count} are in your decks",
+  "@wordsSummaryInDecks": {
+    "description": "Summary card: how many dictionary words appear in the learner's decks, alone or inside a phrase or sentence.",
+    "placeholders": {"count": {"type": "String", "example": "1,021"}}
+  },
+  "wordsBarLabel": "Known {known}, learning {learning}, new {fresh}",
+  "@wordsBarLabel": {
+    "description": "Screen-reader text of the bar of deck words by standing.",
+    "placeholders": {
+      "known": {"type": "int", "example": "40"},
+      "learning": {"type": "int", "example": "12"},
+      "fresh": {"type": "int", "example": "900"}
+    }
+  },
+  "wordsLegendItem": "{name} {count}",
+  "@wordsLegendItem": {
+    "description": "Legend of the standing bar: a level and its count.",
+    "placeholders": {
+      "name": {"type": "String", "example": "Known"},
+      "count": {"type": "String", "example": "40"}
+    }
+  },
+  "wordsInDecksNew": "In decks · New",
+  "@wordsInDecksNew": {
+    "description": "Pill on a word that appears in the decks only inside a phrase or sentence: no card is that word yet."
+  },
+  "wordsSourceWords": "Words and meanings from {source}",
+  "@wordsSourceWords": {
+    "description": "Summary card: where the dictionary's words and meanings come from, with the licence.",
+    "placeholders": {"source": {"type": "String", "example": "Wiktionary (CC BY-SA 4.0)"}}
+  },
+  "wordsSourceExamples": "examples from {source}",
+  "@wordsSourceExamples": {
+    "description": "Summary card, after the words source: where the examples come from.",
+    "placeholders": {"source": {"type": "String", "example": "Tatoeba (CC BY 2.0 FR)"}}
+  },
+  "wordsSourceExamplesOnly": "Examples from {source}",
+  "@wordsSourceExamplesOnly": {
+    "description": "Summary card, when the pack has only examples: where they come from.",
+    "placeholders": {"source": {"type": "String", "example": "Tatoeba (CC BY 2.0 FR)"}}
+  },
+  "wordsSourceBoth": "{words}; {examples}",
+  "@wordsSourceBoth": {
+    "description": "Summary card: the words source and the examples source in one line.",
+    "placeholders": {
+      "words": {"type": "String", "example": "Words and meanings from Wiktionary (CC BY-SA 4.0)"},
+      "examples": {"type": "String", "example": "examples from Tatoeba (CC BY 2.0 FR)"}
+    }
+  },
+  "wordsSearchDisabled": "Download to search",
+  "@wordsSearchDisabled": {
+    "description": "Hint of the disabled search field before a dictionary is downloaded."
+  },
   "wordsInfoTooltip": "What the labels mean",
   "@wordsInfoTooltip": {
     "description": "Tooltip of the info button on the Words tab."
@@ -19385,28 +19465,6 @@
   "wordsPillEmpty": "No words here yet.",
   "@wordsPillEmpty": {
     "description": "Words tab: the chosen filter has no words."
-  },
-  "wordsJumpButton": "Jump to a letter",
-  "@wordsJumpButton": {
-    "description": "Words tab: opens the letter picker."
-  },
-  "wordsJumpTitle": "Jump to a letter",
-  "@wordsJumpTitle": {
-    "description": "Title of the letter picker sheet."
-  },
-  "wordsJumpFrom": "From {letter}",
-  "@wordsJumpFrom": {
-    "description": "Chip showing the letter the list starts from.",
-    "placeholders": {
-      "letter": {
-        "type": "String",
-        "example": "k"
-      }
-    }
-  },
-  "wordsJumpClear": "From the start",
-  "@wordsJumpClear": {
-    "description": "Goes back to the start of the list."
   },
   "wordsInDeck": "Matched in your decks",
   "@wordsInDeck": {
@@ -19518,13 +19576,39 @@
       }
     }
   },
-  "wordsEntryInDecks": "Cards with this word ({count})",
+  "wordsEntryInDecks": "Cards with this word",
   "@wordsEntryInDecks": {
-    "description": "Entry page heading: how many of the learner's deck cards are the word or have it in a phrase or sentence.",
+    "description": "Entry page heading: the learner's deck cards that are the word or have it in a phrase or sentence."
+  },
+  "wordsEntryCardCount": "{count, plural, =1{1 card} other{{formatted} cards}}",
+  "@wordsEntryCardCount": {
+    "description": "Entry page: how many cards in the learner's decks have the word, whatever is shown.",
     "placeholders": {
-      "count": {"type": "String", "example": "12"}
+      "count": {"type": "int", "example": "12"},
+      "formatted": {"type": "String", "example": "12"}
     }
   },
+  "wordsEntryNoCards": "No card in your decks has this word yet.",
+  "@wordsEntryNoCards": {
+    "description": "Entry page: no card in the learner's decks is or holds the word."
+  },
+  "wordsEntryNoCardsHint": "The course may teach it later.",
+  "@wordsEntryNoCardsHint": {
+    "description": "Entry page, under the no-cards line."
+  },
+  "wordsEntryOpenCourse": "Open the {language} course",
+  "@wordsEntryOpenCourse": {
+    "description": "Entry page button, when no card has the word: goes to the course in Decks.",
+    "placeholders": {"language": {"type": "String", "example": "Hindustani"}}
+  },
+  "wordsGroupWords": "Words",
+  "@wordsGroupWords": {"description": "Entry page: label over the cards that are the word."},
+  "wordsGroupPhrases": "Phrases",
+  "@wordsGroupPhrases": {"description": "Entry page: label over the cards that hold the word in a phrase."},
+  "wordsGroupSentences": "Sentences",
+  "@wordsGroupSentences": {"description": "Entry page: label over the cards that hold the word in a sentence."},
+  "wordsCardFitCulture": "Culture",
+  "@wordsCardFitCulture": {"description": "Entry page: a card of a culture deck."},
   "wordsEntryShowAll": "Show all {count} cards",
   "@wordsEntryShowAll": {
     "description": "Entry page: shows the rest of the cards that have the word.",
