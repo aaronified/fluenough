@@ -1,0 +1,467 @@
+schema: 1
+id: "ar-en-adverbs"
+kind: "layer"
+core: "ar-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic adverbs"
+license: "CC-BY-SA-4.0"
+description: "Adverbs of how much, how often, how well and when in Modern Standard Arabic: very, always, never, now, today, tomorrow and the rest. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1600":
+    native: "very"
+    notes:
+      "n1": "Written جداً (jiddan) with the tanwin sign; the final -an is the ending of adverbs. It comes after the word it strengthens."
+    examples:
+      "هذا الكتاب جديد جداً.":
+        native: "This book is very new."
+        bases:
+          "الكتاب": "book"
+          "جديد": "new"
+          "جداً": "very"
+      "أنا سعيد جداً.":
+        native: "I am very happy."
+        bases:
+          "سعيد": "happy"
+          "جداً": "very"
+  "ar-1601":
+    native: "a little"
+    notes:
+      "n1": "قليلاً (qalīlan) has no other form to learn at this level."
+    examples:
+      "أنا أفهم قليلاً.":
+        native: "I understand a little."
+        bases:
+          "أفهم": "to understand"
+          "قليلاً": "a little"
+      "هو يشرب قليلاً.":
+        native: "He drinks a little."
+        bases:
+          "يشرب": "to drink"
+          "قليلاً": "a little"
+  "ar-1602":
+    native: "a lot"
+    notes:
+      "n1": "كثيراً (kathīran) has no other form to learn at this level."
+    examples:
+      "أنا أحب القهوة كثيراً.":
+        native: "I like coffee a lot."
+        bases:
+          "القهوة": "coffee"
+          "كثيراً": "a lot"
+      "هو يأكل كثيراً.":
+        native: "He eats a lot."
+        bases:
+          "يأكل": "to eat"
+          "كثيراً": "a lot"
+  "ar-1603":
+    native: "always"
+    notes:
+      "n1": "دائماً (dāʾiman) has no other form to learn at this level."
+    examples:
+      "هو دائماً هنا.":
+        native: "He is always here."
+        bases:
+          "دائماً": "always"
+          "هنا": "here"
+      "أنا أشرب القهوة دائماً.":
+        native: "I always drink coffee."
+        bases:
+          "أشرب": "to drink"
+          "القهوة": "coffee"
+          "دائماً": "always"
+  "ar-1604":
+    native: "sometimes"
+    notes:
+      "n1": "أحياناً (aḥyānan) has no other form to learn at this level."
+    examples:
+      "أحياناً أشرب الشاي.":
+        native: "Sometimes I drink tea."
+        bases:
+          "أحياناً": "sometimes"
+          "أشرب": "to drink"
+          "الشاي": "tea"
+      "هو يلعب أحياناً.":
+        native: "He plays sometimes."
+        bases:
+          "يلعب": "to play"
+          "أحياناً": "sometimes"
+  "ar-1605":
+    native: "never; ever"
+    notes:
+      "n1": "With لا (lā) it means never: لا أشرب القهوة أبداً (lā ashrab al-qahwa abadan) I never drink coffee."
+    examples:
+      "لا أشرب القهوة أبداً.":
+        native: "I never drink coffee."
+        bases:
+          "أشرب": "to drink"
+          "القهوة": "coffee"
+          "أبداً": "never; ever"
+      "هو لا يأكل أبداً.":
+        native: "He never eats."
+        bases:
+          "يأكل": "to eat"
+          "أبداً": "never; ever"
+  "ar-1606":
+    native: "often"
+    notes:
+      "n1": "غالباً (ghāliban) has no other form to learn at this level."
+    examples:
+      "غالباً أشرب الشاي.":
+        native: "I often drink tea."
+        bases:
+          "غالباً": "often"
+          "أشرب": "to drink"
+          "الشاي": "tea"
+      "هو غالباً هنا.":
+        native: "He is often here."
+        bases:
+          "غالباً": "often"
+          "هنا": "here"
+  "ar-1607":
+    native: "rarely"
+    notes:
+      "n1": "نادراً (nādiran) has no other form to learn at this level."
+    examples:
+      "أنا نادراً أشرب القهوة.":
+        native: "I rarely drink coffee."
+        bases:
+          "نادراً": "rarely"
+          "أشرب": "to drink"
+          "القهوة": "coffee"
+      "هو نادراً هنا.":
+        native: "He is rarely here."
+        bases:
+          "نادراً": "rarely"
+          "هنا": "here"
+  "ar-1608":
+    native: "now"
+    notes:
+      "n1": "The article ال (al) is part of the word, so it is learned with it, as in اليوم (al-yawm) today."
+    examples:
+      "أنا هنا الآن.":
+        native: "I am here now."
+        bases:
+          "هنا": "here"
+          "الآن": "now"
+      "هل تأكل الآن؟":
+        native: "Are you eating now?"
+        bases:
+          "تأكل": "to eat"
+          "الآن": "now"
+  "ar-1609":
+    native: "today"
+    notes:
+      "n1": "اليوم (al-yawm) has no other form to learn at this level."
+    examples:
+      "اليوم جيد.":
+        native: "Today is good."
+        bases:
+          "اليوم": "today"
+      "هل تذهب اليوم؟":
+        native: "Are you going today?"
+        bases:
+          "تذهب": "to go"
+          "اليوم": "today"
+  "ar-1610":
+    native: "tomorrow"
+    notes:
+      "n1": "غداً (ghadan) has no other form to learn at this level."
+    examples:
+      "هل تجيء غداً؟":
+        native: "Are you coming tomorrow?"
+        bases:
+          "تجيء": "to come"
+          "غداً": "tomorrow"
+      "أنا أسافر غداً.":
+        native: "I travel tomorrow."
+        bases:
+          "أسافر": "to travel"
+          "غداً": "tomorrow"
+  "ar-1611":
+    native: "yesterday"
+    notes:
+      "n1": "It is the same for every ending; it is also the day before today in the past tense."
+    examples:
+      "أنا أمس هنا.":
+        native: "I was here yesterday."
+        bases:
+          "أمس": "yesterday"
+          "هنا": "here"
+      "هو وصل أمس.":
+        native: "He arrived yesterday."
+        bases:
+          "أمس": "yesterday"
+  "ar-1612":
+    native: "soon"
+    notes:
+      "n1": "The adjective قريب (qarīb) near, with the adverb ending -an: so near, soon."
+    examples:
+      "هو يصل قريباً.":
+        native: "He arrives soon."
+        bases:
+          "يصل": "to arrive"
+          "قريباً": "soon"
+      "أنا أسافر قريباً.":
+        native: "I travel soon."
+        bases:
+          "أسافر": "to travel"
+          "قريباً": "soon"
+  "ar-1613":
+    native: "later"
+    notes:
+      "n1": "لاحقاً (lāḥiqan) has no other form to learn at this level."
+    examples:
+      "أنا آكل لاحقاً.":
+        native: "I eat later."
+        bases:
+          "آكل": "to eat"
+          "لاحقاً": "later"
+      "هل تجيء لاحقاً؟":
+        native: "Are you coming later?"
+        bases:
+          "تجيء": "to come"
+          "لاحقاً": "later"
+  "ar-1614":
+    native: "early"
+    notes:
+      "n1": "مبكراً (mubakkiran) has no other form to learn at this level."
+    examples:
+      "أنا أنام مبكراً.":
+        native: "I sleep early."
+        bases:
+          "أنام": "to sleep"
+          "مبكراً": "early"
+      "هو يصل مبكراً.":
+        native: "He arrives early."
+        bases:
+          "يصل": "to arrive"
+          "مبكراً": "early"
+  "ar-1615":
+    native: "late"
+    notes:
+      "n1": "متأخراً (mutaʾakhkhiran) has no other form to learn at this level."
+    examples:
+      "هو يصل متأخراً.":
+        native: "He arrives late."
+        bases:
+          "يصل": "to arrive"
+          "متأخراً": "late"
+      "أنا أنام متأخراً.":
+        native: "I sleep late."
+        bases:
+          "أنام": "to sleep"
+          "متأخراً": "late"
+  "ar-1616":
+    native: "then"
+    notes:
+      "n1": "ثم (thumma) has no other form to learn at this level."
+    examples:
+      "أكتب ثم أقرأ.":
+        native: "I write, then I read."
+        bases:
+          "أكتب": "to write"
+          "ثم": "then"
+          "أقرأ": "to read"
+      "هو يأكل ثم ينام.":
+        native: "He eats, then he sleeps."
+        bases:
+          "يأكل": "to eat"
+          "ثم": "then"
+          "ينام": "to sleep"
+  "ar-1617":
+    native: "also"
+    notes:
+      "n1": "أيضاً (aydan) has no other form to learn at this level."
+    examples:
+      "أنا أيضاً هنا.":
+        native: "I am here too."
+        bases:
+          "أيضاً": "also"
+          "هنا": "here"
+      "هو أيضاً يشرب القهوة.":
+        native: "He also drinks coffee."
+        bases:
+          "أيضاً": "also"
+          "يشرب": "to drink"
+          "القهوة": "coffee"
+  "ar-1618":
+    native: "only"
+    notes:
+      "n1": "فقط (faqaṭ) has no other form to learn at this level."
+    examples:
+      "ماء فقط.":
+        native: "Only water."
+        bases:
+          "فقط": "only"
+      "هو يشرب الماء فقط.":
+        native: "He drinks only water."
+        bases:
+          "يشرب": "to drink"
+          "الماء": "water"
+          "فقط": "only"
+  "ar-1619":
+    native: "together"
+    notes:
+      "n1": "معاً (maʿan) has no other form to learn at this level."
+    examples:
+      "نحن هنا معاً.":
+        native: "We are here together."
+        bases:
+          "هنا": "here"
+          "معاً": "together"
+      "هم يأكلون معاً.":
+        native: "They eat together."
+        bases:
+          "يأكلون": "to eat"
+          "معاً": "together"
+  "ar-1620":
+    native: "quickly"
+    notes:
+      "n1": "بسرعة (bi-surʿa) has no other form to learn at this level."
+    examples:
+      "هو يمشي بسرعة.":
+        native: "He walks quickly."
+        bases:
+          "يمشي": "to walk"
+          "بسرعة": "quickly"
+      "هي تأكل بسرعة.":
+        native: "She eats quickly."
+        bases:
+          "تأكل": "to eat"
+          "بسرعة": "quickly"
+  "ar-1621":
+    native: "slowly"
+    notes:
+      "n1": "ببطء (bi-buṭʾ) has no other form to learn at this level."
+    examples:
+      "هو يمشي ببطء.":
+        native: "He walks slowly."
+        bases:
+          "يمشي": "to walk"
+          "ببطء": "slowly"
+      "أنا أتكلم ببطء.":
+        native: "I speak slowly."
+        bases:
+          "أتكلم": "to speak"
+          "ببطء": "slowly"
+  "ar-1622":
+    native: "well"
+    notes:
+      "n1": "جيداً (jayyidan) has no other form to learn at this level."
+    examples:
+      "أنا أفهم جيداً.":
+        native: "I understand well."
+        bases:
+          "أفهم": "to understand"
+          "جيداً": "well"
+      "هو يتكلم جيداً.":
+        native: "He speaks well."
+        bases:
+          "يتكلم": "to speak"
+          "جيداً": "well"
+  "ar-1623":
+    native: "about; almost"
+    notes:
+      "n1": "تقريباً (taqrīban) has no other form to learn at this level."
+    examples:
+      "أنا أفهم تقريباً.":
+        native: "I almost understand."
+        bases:
+          "أفهم": "to understand"
+          "تقريباً": "about; almost"
+      "هو هنا تقريباً.":
+        native: "He is almost here."
+        bases:
+          "هنا": "here"
+          "تقريباً": "about; almost"
+  "ar-1624":
+    native: "of course"
+    notes:
+      "n1": "طبعاً (ṭabʿan) has no other form to learn at this level."
+    examples:
+      "طبعاً, أنا أفهم.":
+        native: "Of course, I understand."
+        bases:
+          "طبعاً": "of course"
+          "أفهم": "to understand"
+      "نعم, طبعاً.":
+        native: "Yes, of course."
+        bases:
+          "طبعاً": "of course"
+  "ar-1625":
+    native: "maybe"
+    notes:
+      "n1": "ربما (rubbamā) has no other form to learn at this level."
+    examples:
+      "ربما هو هنا.":
+        native: "Maybe he is here."
+        bases:
+          "ربما": "maybe"
+          "هنا": "here"
+      "ربما أسافر غداً.":
+        native: "Maybe I travel tomorrow."
+        bases:
+          "ربما": "maybe"
+          "أسافر": "to travel"
+  "ar-1626":
+    native: "really"
+    notes:
+      "n1": "حقاً (ḥaqqan) has no other form to learn at this level."
+    examples:
+      "هل هو هنا حقاً؟":
+        native: "Is he really here?"
+        bases:
+          "هنا": "here"
+          "حقاً": "really"
+      "أنا أحب القهوة حقاً.":
+        native: "I really like coffee."
+        bases:
+          "القهوة": "coffee"
+          "حقاً": "really"
+  "ar-1627":
+    native: "first"
+    notes:
+      "n1": "أولاً (awwalan) has no other form to learn at this level."
+    examples:
+      "أولاً أشرب القهوة.":
+        native: "First I drink coffee."
+        bases:
+          "أولاً": "first"
+          "أشرب": "to drink"
+          "القهوة": "coffee"
+      "أولاً أكتب.":
+        native: "First I write."
+        bases:
+          "أولاً": "first"
+          "أكتب": "to write"
+  "ar-1628":
+    native: "finally"
+    notes:
+      "n1": "أخيراً (akhīran) has no other form to learn at this level."
+    examples:
+      "هو يصل أخيراً.":
+        native: "He finally arrives."
+        bases:
+          "يصل": "to arrive"
+          "أخيراً": "finally"
+      "أخيراً أنام.":
+        native: "Finally I sleep."
+        bases:
+          "أخيراً": "finally"
+          "أنام": "to sleep"
+  "ar-1629":
+    native: "suddenly"
+    notes:
+      "n1": "فجأة (fajʾatan) has no other form to learn at this level."
+    examples:
+      "هو يخرج فجأة.":
+        native: "He goes out suddenly."
+        bases:
+          "يخرج": "to go out"
+          "فجأة": "suddenly"
+      "هي تجيء فجأة.":
+        native: "She comes suddenly."
+        bases:
+          "تجيء": "to come"
+          "فجأة": "suddenly"

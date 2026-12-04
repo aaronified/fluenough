@@ -89,22 +89,26 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Arabic on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Arabic on the theme talking about yourself" } }
-  - planned: { id: "ar-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["ar-everyday-verbs", "*"]
+    words: 38
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Arabic on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Arabic on the theme everyday verbs" } }
-  - planned: { id: "ar-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["ar-adverbs", "*"]
+    words: 30
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Arabic on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Arabic on the theme adverbs" } }
-  - planned: { id: "ar-quantities", theme: "quantities", words: 33 }
+  - decks: ["ar-quantities", "*"]
+    words: 27
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Arabic on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Arabic on the theme quantities" } }
-  - planned: { id: "ar-describing", theme: "describing", words: 43 }
+  - decks: ["ar-describing", "*"]
+    words: 43
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Arabic on the theme describing things and feelings" } }
     reading_passages:
@@ -116,7 +120,8 @@ units:
       - { id: "grammar-roots-heard", text: { "en": "A short spoken passage in Arabic showing root and pattern" } }
     reading_passages:
       - { id: "grammar-roots-text", text: { "en": "A short written text in Arabic showing root and pattern" } }
-  - planned: { id: "ar-time", theme: "time", words: 19 }
+  - decks: ["ar-time", "*"]
+    words: 21
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Arabic on the theme time" } }
     reading_passages:

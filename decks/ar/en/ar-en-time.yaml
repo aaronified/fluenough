@@ -1,0 +1,298 @@
+schema: 1
+id: "ar-en-time"
+kind: "layer"
+core: "ar-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic time and days"
+license: "CC-BY-SA-4.0"
+description: "Hour, minute, week, month, year, the parts of the day and the seven days of the week, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1900":
+    native: "hour; clock; watch"
+    notes:
+      "n1": "Plural: ساعات (sāʿāt). The same word means hour, clock and watch; the time is told with الساعة (as-sāʿa) and the number: الساعة واحدة (as-sāʿa wāḥida) it is one o'clock."
+    examples:
+      "الساعة واحدة.":
+        native: "It is one o'clock."
+        bases:
+          "الساعة": "hour; clock; watch"
+          "واحدة": "one"
+      "هذه ساعة جديدة.":
+        native: "This is a new watch."
+        bases:
+          "ساعة": "hour; clock; watch"
+          "جديدة": "new"
+  "ar-1901":
+    native: "minute"
+    notes:
+      "n1": "Plural: دقائق (daqāʾiq)."
+    examples:
+      "دقيقة واحدة, من فضلك.":
+        native: "One minute, please."
+        bases:
+          "دقيقة": "minute"
+          "واحدة": "one"
+          "فضلك": "favour"
+      "هذه دقيقة جيدة.":
+        native: "This is a good minute."
+        bases:
+          "دقيقة": "minute"
+          "جيدة": "good"
+  "ar-1902":
+    native: "second"
+    notes:
+      "n1": "Plural: ثوان (thawānin, construct state ثَوَانِي (thawānī). Also the feminine of ثان (thānin) second, so the word means both a second of time and the second one."
+    examples:
+      "ثانية واحدة.":
+        native: "One second."
+        bases:
+          "ثانية": "second"
+          "واحدة": "one"
+      "هذه ثانية.":
+        native: "This is a second."
+        bases:
+          "ثانية": "second"
+  "ar-1903":
+    native: "week"
+    notes:
+      "n1": "Plural: أسابيع (asābīʿ)."
+    examples:
+      "أسبوع واحد.":
+        native: "One week."
+        bases:
+          "أسبوع": "week"
+      "هذا أسبوع جيد.":
+        native: "This is a good week."
+        bases:
+          "أسبوع": "week"
+  "ar-1904":
+    native: "month"
+    notes:
+      "n1": "Plural: أشهر (ashhur)."
+    examples:
+      "شهر واحد.":
+        native: "One month."
+        bases:
+          "شهر": "month"
+      "هذا شهر جيد.":
+        native: "This is a good month."
+        bases:
+          "شهر": "month"
+  "ar-1905":
+    native: "year"
+    notes:
+      "n1": "Plural: سنوات (sanawāt). It is also written عام (reading ʿām), with the same meaning; the plural سنوات (sanawāt) is the usual one after a number from 3 to 10."
+    examples:
+      "سنة واحدة.":
+        native: "One year."
+        bases:
+          "سنة": "year"
+          "واحدة": "one"
+      "عمري عشرون سنة.":
+        native: "I am twenty years old."
+        bases:
+          "عمري": "age"
+          "سنة": "year"
+  "ar-1906":
+    native: "morning"
+    notes:
+      "n1": "صباح (ṣabāḥ) has no other form to learn at this level."
+    examples:
+      "هذا صباح جيد.":
+        native: "This is a good morning."
+        bases:
+          "صباح": "morning"
+      "الصباح جيد.":
+        native: "The morning is good."
+        bases:
+          "الصباح": "morning"
+  "ar-1907":
+    native: "noon"
+    notes:
+      "n1": "Plural: أظهار (aẓhār). The same spelling ظهر (ẓahr) also means back, the part of the body; noon is the time when the sun is at its back."
+    examples:
+      "هذا ظهر جيد.":
+        native: "This is a good noon."
+        bases:
+          "ظهر": "noon"
+      "أين الظهر؟":
+        native: "Where is the noon?"
+        bases:
+          "أين": "where"
+          "الظهر": "noon"
+  "ar-1908":
+    native: "evening"
+    notes:
+      "n1": "Plural: أمسية (amsiya)."
+    examples:
+      "هذا مساء جيد.":
+        native: "This is a good evening."
+        bases:
+          "مساء": "evening"
+      "المساء جيد.":
+        native: "The evening is good."
+        bases:
+          "المساء": "evening"
+  "ar-1909":
+    native: "night"
+    notes:
+      "n1": "ليل (layl) is night in general; ليلة (layla) is one night."
+    examples:
+      "الليل جيد.":
+        native: "The night is good."
+        bases:
+          "الليل": "night"
+      "هذا ليل جيد.":
+        native: "This is a good night."
+        bases:
+          "ليل": "night"
+  "ar-1910":
+    native: "night; one night"
+    notes:
+      "n1": "Plural: ليلات (laylāt)."
+    examples:
+      "ليلة واحدة.":
+        native: "One night."
+        bases:
+          "ليلة": "night; one night"
+          "واحدة": "one"
+      "هذه ليلة جيدة.":
+        native: "This is a good night."
+        bases:
+          "ليلة": "night; one night"
+          "جيدة": "good"
+  "ar-1911":
+    native: "time"
+    notes:
+      "n1": "Plural: أوقات (awqāt)."
+    examples:
+      "هل عندك وقت؟":
+        native: "Do you have time?"
+        bases:
+          "عندك": "at; with (to have)"
+          "وقت": "time"
+      "عندي وقت.":
+        native: "I have time."
+        bases:
+          "عندي": "at; with (to have)"
+          "وقت": "time"
+  "ar-1912":
+    native: "appointment"
+    notes:
+      "n1": "Plural: مواعد (mawāʿidu)."
+    examples:
+      "عندي موعد.":
+        native: "I have an appointment."
+        bases:
+          "عندي": "at; with (to have)"
+          "موعد": "appointment"
+      "أين الموعد؟":
+        native: "Where is the appointment?"
+        bases:
+          "أين": "where"
+          "الموعد": "appointment"
+  "ar-1913":
+    native: "date; history"
+    notes:
+      "n1": "Plural: تواريخ (tawārīkh)."
+    examples:
+      "ما التاريخ؟":
+        native: "What is the date?"
+        bases:
+          "التاريخ": "date; history"
+      "هذا تاريخ جيد.":
+        native: "This is a good date."
+        bases:
+          "تاريخ": "date; history"
+  "ar-1914":
+    native: "Sunday"
+    notes:
+      "n1": "Its root is the number one: the first day. The days run الأحد (al-aḥad), الاثنين (al-ithnayn), الثلاثاء (ath-thulāthāʾ), الأربعاء (al-arbiʿāʾ), الخميس (al-khamīs), الجمعة (al-jumʿa), السبت (as-sabt)."
+    examples:
+      "اليوم الأحد.":
+        native: "Today is Sunday."
+        bases:
+          "الأحد": "Sunday"
+      "غداً الأحد.":
+        native: "Tomorrow is Sunday."
+        bases:
+          "الأحد": "Sunday"
+  "ar-1915":
+    native: "Monday"
+    notes:
+      "n1": "الاثنين (al-ithnayn) has no other form to learn at this level."
+    examples:
+      "اليوم الاثنين.":
+        native: "Today is Monday."
+        bases:
+          "الاثنين": "Monday"
+      "غداً الاثنين.":
+        native: "Tomorrow is Monday."
+        bases:
+          "الاثنين": "Monday"
+  "ar-1916":
+    native: "Tuesday"
+    notes:
+      "n1": "الثلاثاء (ath-thulāthāʾ) has no other form to learn at this level."
+    examples:
+      "اليوم الثلاثاء.":
+        native: "Today is Tuesday."
+        bases:
+          "الثلاثاء": "Tuesday"
+      "غداً الثلاثاء.":
+        native: "Tomorrow is Tuesday."
+        bases:
+          "الثلاثاء": "Tuesday"
+  "ar-1917":
+    native: "Wednesday"
+    notes:
+      "n1": "الأربعاء (al-arbiʿāʾ) has no other form to learn at this level."
+    examples:
+      "اليوم الأربعاء.":
+        native: "Today is Wednesday."
+        bases:
+          "الأربعاء": "Wednesday"
+      "غداً الأربعاء.":
+        native: "Tomorrow is Wednesday."
+        bases:
+          "الأربعاء": "Wednesday"
+  "ar-1918":
+    native: "Thursday"
+    notes:
+      "n1": "الخميس (al-khamīs) has no other form to learn at this level."
+    examples:
+      "اليوم الخميس.":
+        native: "Today is Thursday."
+        bases:
+          "الخميس": "Thursday"
+      "غداً الخميس.":
+        native: "Tomorrow is Thursday."
+        bases:
+          "الخميس": "Thursday"
+  "ar-1919":
+    native: "Friday"
+    notes:
+      "n1": "Friday is the day of the Muslim noon prayer and the weekly day off in many Arab countries."
+    examples:
+      "اليوم الجمعة.":
+        native: "Today is Friday."
+        bases:
+          "الجمعة": "Friday"
+      "غداً الجمعة.":
+        native: "Tomorrow is Friday."
+        bases:
+          "الجمعة": "Friday"
+  "ar-1920":
+    native: "Saturday"
+    notes:
+      "n1": "السبت (as-sabt) has no other form to learn at this level."
+    examples:
+      "اليوم السبت.":
+        native: "Today is Saturday."
+        bases:
+          "السبت": "Saturday"
+      "غداً السبت.":
+        native: "Tomorrow is Saturday."
+        bases:
+          "السبت": "Saturday"

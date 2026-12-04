@@ -1,0 +1,526 @@
+# Unit 13 of the Arabic A1 path (ar-describing): adjectives for things and for feelings. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-describing"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1800"
+    target: "كبير"
+    reading: "kabīr"
+    ipa: "kabiːr"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A8%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب كبير.", reading: "hādhā kitāb kabīr.", ipa: "haːðaː kitaːb kabiːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "كبير", base: "كبير", reading: "kabīr" }] }
+      - { target: "هذه غرفة كبيرة.", reading: "hādhihi ghurfa kabīra.", ipa: "haːðihi ɣurfa kabiːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }] }
+  - id: "ar-1801"
+    target: "صغير"
+    reading: "ṣaghīr"
+    ipa: "sˤaɣiːr"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%BA%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة صغيرة.", reading: "hādhihi ghurfa ṣaghīra.", ipa: "haːðihi ɣurfa sˤaɣiːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "صغيرة", base: "صغير", reading: "ṣaghīr" }] }
+      - { target: "هذا كتاب صغير.", reading: "hādhā kitāb ṣaghīr.", ipa: "haːðaː kitaːb sˤaɣiːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "صغير", base: "صغير", reading: "ṣaghīr" }] }
+  - id: "ar-1802"
+    target: "جديد"
+    reading: "jadīd"
+    ipa: "dʒadiːd"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%AF%D9%8A%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب جديد.", reading: "hādhā kitāb jadīd.", ipa: "haːðaː kitaːb dʒadiːd", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "جديد", base: "جديد", reading: "jadīd" }] }
+      - { target: "هذه غرفة جديدة.", reading: "hādhihi ghurfa jadīda.", ipa: "haːðihi ɣurfa dʒadiːda", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "جديدة", base: "جديد", reading: "jadīd" }] }
+  - id: "ar-1803"
+    target: "قديم"
+    reading: "qadīm"
+    ipa: "qadiːm"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%AF%D9%8A%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة قديمة.", reading: "hādhihi ghurfa qadīma.", ipa: "haːðihi ɣurfa qadiːma", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "قديمة", base: "قديم", reading: "qadīm" }] }
+      - { target: "هذا كتاب قديم.", reading: "hādhā kitāb qadīm.", ipa: "haːðaː kitaːb qadiːm", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "قديم", base: "قديم", reading: "qadīm" }] }
+  - id: "ar-1804"
+    target: "جميل"
+    reading: "jamīl"
+    ipa: "dʒamiːl"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%85%D9%8A%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب جميل.", reading: "hādhā kitāb jamīl.", ipa: "haːðaː kitaːb dʒamiːl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "جميل", base: "جميل", reading: "jamīl" }] }
+      - { target: "هذه غرفة جميلة.", reading: "hādhihi ghurfa jamīla.", ipa: "haːðihi ɣurfa dʒamiːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "جميلة", base: "جميل", reading: "jamīl" }] }
+  - id: "ar-1805"
+    target: "طويل"
+    reading: "ṭawīl"
+    ipa: "tˤawiːl"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D9%88%D9%8A%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة طويلة.", reading: "hādhihi ghurfa ṭawīla.", ipa: "haːðihi ɣurfa tˤawiːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "طويلة", base: "طويل", reading: "ṭawīl" }] }
+      - { target: "هذا كتاب طويل.", reading: "hādhā kitāb ṭawīl.", ipa: "haːðaː kitaːb tˤawiːl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "طويل", base: "طويل", reading: "ṭawīl" }] }
+  - id: "ar-1806"
+    target: "قصير"
+    reading: "qaṣīr"
+    ipa: "qasˤiːr"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B5%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب قصير.", reading: "hādhā kitāb qaṣīr.", ipa: "haːðaː kitaːb qasˤiːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "قصير", base: "قصير", reading: "qaṣīr" }] }
+      - { target: "هذه غرفة قصيرة.", reading: "hādhihi ghurfa qaṣīra.", ipa: "haːðihi ɣurfa qasˤiːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "قصيرة", base: "قصير", reading: "qaṣīr" }] }
+  - id: "ar-1807"
+    target: "سريع"
+    reading: "sarīʿ"
+    ipa: "sariːʕ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%8A%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة سريعة.", reading: "hādhihi ghurfa sarīʿa.", ipa: "haːðihi ɣurfa sariːʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "سريعة", base: "سريع", reading: "sarīʿ" }] }
+      - { target: "هذا كتاب سريع.", reading: "hādhā kitāb sarīʿ.", ipa: "haːðaː kitaːb sariːʕ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "سريع", base: "سريع", reading: "sarīʿ" }] }
+  - id: "ar-1808"
+    target: "بطيء"
+    reading: "baṭīʾ"
+    ipa: "batˤiːʔ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B7%D9%8A%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب بطيء.", reading: "hādhā kitāb baṭīʾ.", ipa: "haːðaː kitaːb batˤiːʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "بطيء", base: "بطيء", reading: "baṭīʾ" }] }
+      - { target: "هذه غرفة بطيءة.", reading: "hādhihi ghurfa baṭīʾa.", ipa: "haːðihi ɣurfa batˤiːʔa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "بطيءة", base: "بطيء", reading: "baṭīʾ" }] }
+  - id: "ar-1809"
+    target: "ثقيل"
+    reading: "thaqīl"
+    ipa: "θaqiːl"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%82%D9%8A%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة ثقيلة.", reading: "hādhihi ghurfa thaqīla.", ipa: "haːðihi ɣurfa θaqiːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "ثقيلة", base: "ثقيل", reading: "thaqīl" }] }
+      - { target: "هذا كتاب ثقيل.", reading: "hādhā kitāb thaqīl.", ipa: "haːðaː kitaːb θaqiːl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "ثقيل", base: "ثقيل", reading: "thaqīl" }] }
+  - id: "ar-1810"
+    target: "خفيف"
+    reading: "khafīf"
+    ipa: "xafiːf"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%81%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب خفيف.", reading: "hādhā kitāb khafīf.", ipa: "haːðaː kitaːb xafiːf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "خفيف", base: "خفيف", reading: "khafīf" }] }
+      - { target: "هذه غرفة خفيفة.", reading: "hādhihi ghurfa khafīfa.", ipa: "haːðihi ɣurfa xafiːfa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "خفيفة", base: "خفيف", reading: "khafīf" }] }
+  - id: "ar-1811"
+    target: "سهل"
+    reading: "sahl"
+    ipa: "sahl"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%87%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة سهلة.", reading: "hādhihi ghurfa sahla.", ipa: "haːðihi ɣurfa sahla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "سهلة", base: "سهل", reading: "sahl" }] }
+      - { target: "هذا كتاب سهل.", reading: "hādhā kitāb sahl.", ipa: "haːðaː kitaːb sahl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "سهل", base: "سهل", reading: "sahl" }] }
+  - id: "ar-1812"
+    target: "صعب"
+    reading: "ṣaʿb"
+    ipa: "sˤaʕb"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%B9%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب صعب.", reading: "hādhā kitāb ṣaʿb.", ipa: "haːðaː kitaːb sˤaʕb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "صعب", base: "صعب", reading: "ṣaʿb" }] }
+      - { target: "هذه غرفة صعبة.", reading: "hādhihi ghurfa ṣaʿba.", ipa: "haːðihi ɣurfa sˤaʕba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "صعبة", base: "صعب", reading: "ṣaʿb" }] }
+  - id: "ar-1813"
+    target: "رخيص"
+    reading: "rakhīṣ"
+    ipa: "raxiːsˤ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AE%D9%8A%D8%B5" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة رخيصة.", reading: "hādhihi ghurfa rakhīṣa.", ipa: "haːðihi ɣurfa raxiːsˤa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "رخيصة", base: "رخيص", reading: "rakhīṣ" }] }
+      - { target: "هذا كتاب رخيص.", reading: "hādhā kitāb rakhīṣ.", ipa: "haːðaː kitaːb raxiːsˤ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "رخيص", base: "رخيص", reading: "rakhīṣ" }] }
+  - id: "ar-1814"
+    target: "دافئ"
+    reading: "dāfiʾ"
+    ipa: "daːfiʔ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%81%D8%A6" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب دافئ.", reading: "hādhā kitāb dāfiʾ.", ipa: "haːðaː kitaːb daːfiʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "دافئ", base: "دافئ", reading: "dāfiʾ" }] }
+      - { target: "هذه غرفة دافئة.", reading: "hādhihi ghurfa dāfiʾa.", ipa: "haːðihi ɣurfa daːfiʔa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "دافئة", base: "دافئ", reading: "dāfiʾ" }] }
+  - id: "ar-1815"
+    target: "نظيف"
+    reading: "naẓīf"
+    ipa: "naðˤiːf"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B8%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة نظيفة.", reading: "hādhihi ghurfa naẓīfa.", ipa: "haːðihi ɣurfa naðˤiːfa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "نظيفة", base: "نظيف", reading: "naẓīf" }] }
+      - { target: "هذا كتاب نظيف.", reading: "hādhā kitāb naẓīf.", ipa: "haːðaː kitaːb naðˤiːf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "نظيف", base: "نظيف", reading: "naẓīf" }] }
+  - id: "ar-1816"
+    target: "قذر"
+    reading: "qadhir"
+    ipa: "qaðir"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B0%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب قذر.", reading: "hādhā kitāb qadhir.", ipa: "haːðaː kitaːb qaðir", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "قذر", base: "قذر", reading: "qadhir" }] }
+      - { target: "هذه غرفة قذرة.", reading: "hādhihi ghurfa qadhira.", ipa: "haːðihi ɣurfa qaðira", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "قذرة", base: "قذر", reading: "qadhir" }] }
+  - id: "ar-1817"
+    target: "حلو"
+    reading: "ḥulw"
+    ipa: "ħulw"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%84%D9%88" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة حلوة.", reading: "hādhihi ghurfa ḥulwa.", ipa: "haːðihi ɣurfa ħulwa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "حلوة", base: "حلو", reading: "ḥulw" }] }
+      - { target: "هذا كتاب حلو.", reading: "hādhā kitāb ḥulw.", ipa: "haːðaː kitaːb ħulw", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "حلو", base: "حلو", reading: "ḥulw" }] }
+  - id: "ar-1818"
+    target: "ساخن"
+    reading: "sākhin"
+    ipa: "saːxin"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AE%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب ساخن.", reading: "hādhā kitāb sākhin.", ipa: "haːðaː kitaːb saːxin", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "ساخن", base: "ساخن", reading: "sākhin" }] }
+      - { target: "هذه غرفة ساخنة.", reading: "hādhihi ghurfa sākhina.", ipa: "haːðihi ɣurfa saːxina", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "ساخنة", base: "ساخن", reading: "sākhin" }] }
+  - id: "ar-1819"
+    target: "بارد"
+    reading: "bārid"
+    ipa: "baːrid"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B1%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة باردة.", reading: "hādhihi ghurfa bārida.", ipa: "haːðihi ɣurfa baːrida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "باردة", base: "بارد", reading: "bārid" }] }
+      - { target: "هذا كتاب بارد.", reading: "hādhā kitāb bārid.", ipa: "haːðaː kitaːb baːrid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "بارد", base: "بارد", reading: "bārid" }] }
+  - id: "ar-1820"
+    target: "قوي"
+    reading: "qawiyy"
+    ipa: "qawijj"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%88%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب قوي.", reading: "hādhā kitāb qawiyy.", ipa: "haːðaː kitaːb qawijj", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "قوي", base: "قوي", reading: "qawiyy" }] }
+      - { target: "هذه غرفة قوية.", reading: "hādhihi ghurfa qawiyya.", ipa: "haːðihi ɣurfa qawijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "قوية", base: "قوي", reading: "qawiyy" }] }
+  - id: "ar-1821"
+    target: "ضعيف"
+    reading: "ḍaʿīf"
+    ipa: "dˤaʕiːf"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B6%D8%B9%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة ضعيفة.", reading: "hādhihi ghurfa ḍaʿīfa.", ipa: "haːðihi ɣurfa dˤaʕiːfa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "ضعيفة", base: "ضعيف", reading: "ḍaʿīf" }] }
+      - { target: "هذا كتاب ضعيف.", reading: "hādhā kitāb ḍaʿīf.", ipa: "haːðaː kitaːb dˤaʕiːf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "ضعيف", base: "ضعيف", reading: "ḍaʿīf" }] }
+  - id: "ar-1822"
+    target: "مهم"
+    reading: "muhimm"
+    ipa: "muhimm"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب مهم.", reading: "hādhā kitāb muhimm.", ipa: "haːðaː kitaːb muhimm", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "مهم", base: "مهم", reading: "muhimm" }] }
+      - { target: "هذه غرفة مهمة.", reading: "hādhihi ghurfa muhimma.", ipa: "haːðihi ɣurfa muhimma", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "مهمة", base: "مهم", reading: "muhimm" }] }
+  - id: "ar-1823"
+    target: "ممتاز"
+    reading: "mumtāz"
+    ipa: "mumtaːz"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%85%D8%AA%D8%A7%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة ممتازة.", reading: "hādhihi ghurfa mumtāza.", ipa: "haːðihi ɣurfa mumtaːza", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "ممتازة", base: "ممتاز", reading: "mumtāz" }] }
+      - { target: "هذا كتاب ممتاز.", reading: "hādhā kitāb mumtāz.", ipa: "haːðaː kitaːb mumtaːz", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "ممتاز", base: "ممتاز", reading: "mumtāz" }] }
+  - id: "ar-1824"
+    target: "رائع"
+    reading: "rāʾiʿ"
+    ipa: "raːʔiʕ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%A6%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب رائع.", reading: "hādhā kitāb rāʾiʿ.", ipa: "haːðaː kitaːb raːʔiʕ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "رائع", base: "رائع", reading: "rāʾiʿ" }] }
+      - { target: "هذه غرفة رائعة.", reading: "hādhihi ghurfa rāʾiʿa.", ipa: "haːðihi ɣurfa raːʔiʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "رائعة", base: "رائع", reading: "rāʾiʿ" }] }
+  - id: "ar-1825"
+    target: "سيئ"
+    reading: "sayyiʾ"
+    ipa: "sajjiʔ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%A6" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة سيئة.", reading: "hādhihi ghurfa sayyiʾa.", ipa: "haːðihi ɣurfa sajjiʔa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "سيئة", base: "سيئ", reading: "sayyiʾ" }] }
+      - { target: "هذا كتاب سيئ.", reading: "hādhā kitāb sayyiʾ.", ipa: "haːðaː kitaːb sajjiʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "سيئ", base: "سيئ", reading: "sayyiʾ" }] }
+  - id: "ar-1826"
+    target: "غني"
+    reading: "ghaniyy"
+    ipa: "ɣanijj"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D9%86%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب غني.", reading: "hādhā kitāb ghaniyy.", ipa: "haːðaː kitaːb ɣanijj", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "غني", base: "غني", reading: "ghaniyy" }] }
+      - { target: "هذه غرفة غنية.", reading: "hādhihi ghurfa ghaniyya.", ipa: "haːðihi ɣurfa ɣanijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "غنية", base: "غني", reading: "ghaniyy" }] }
+  - id: "ar-1827"
+    target: "فقير"
+    reading: "faqīr"
+    ipa: "faqiːr"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%82%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة فقيرة.", reading: "hādhihi ghurfa faqīra.", ipa: "haːðihi ɣurfa faqiːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "فقيرة", base: "فقير", reading: "faqīr" }] }
+      - { target: "هذا كتاب فقير.", reading: "hādhā kitāb faqīr.", ipa: "haːðaː kitaːb faqiːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "فقير", base: "فقير", reading: "faqīr" }] }
+  - id: "ar-1828"
+    target: "صحيح"
+    reading: "ṣaḥīḥ"
+    ipa: "sˤaħiːħ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D9%8A%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب صحيح.", reading: "hādhā kitāb ṣaḥīḥ.", ipa: "haːðaː kitaːb sˤaħiːħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "صحيح", base: "صحيح", reading: "ṣaḥīḥ" }] }
+      - { target: "هذه غرفة صحيحة.", reading: "hādhihi ghurfa ṣaḥīḥa.", ipa: "haːðihi ɣurfa sˤaħiːħa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "صحيحة", base: "صحيح", reading: "ṣaḥīḥ" }] }
+  - id: "ar-1829"
+    target: "مفتوح"
+    reading: "maftūḥ"
+    ipa: "maftuːħ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%81%D8%AA%D9%88%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة مفتوحة.", reading: "hādhihi ghurfa maftūḥa.", ipa: "haːðihi ɣurfa maftuːħa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "مفتوحة", base: "مفتوح", reading: "maftūḥ" }] }
+      - { target: "هذا كتاب مفتوح.", reading: "hādhā kitāb maftūḥ.", ipa: "haːðaː kitaːb maftuːħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "مفتوح", base: "مفتوح", reading: "maftūḥ" }] }
+  - id: "ar-1830"
+    target: "مغلق"
+    reading: "mughlaq"
+    ipa: "muɣlaq"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%BA%D9%84%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب مغلق.", reading: "hādhā kitāb mughlaq.", ipa: "haːðaː kitaːb muɣlaq", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "مغلق", base: "مغلق", reading: "mughlaq" }] }
+      - { target: "هذه غرفة مغلقة.", reading: "hādhihi ghurfa mughlaqa.", ipa: "haːðihi ɣurfa muɣlaqa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "مغلقة", base: "مغلق", reading: "mughlaq" }] }
+  - id: "ar-1831"
+    target: "سعيد"
+    reading: "saʿīd"
+    ipa: "saʕiːd"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B9%D9%8A%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هي سعيدة.", reading: "hiya saʿīda.", ipa: "hija saʕiːda", bases: [{ word: "هي", ref: "ar-1101" }, { word: "سعيدة", base: "سعيد", reading: "saʿīd" }] }
+      - { target: "هو سعيد.", reading: "huwa saʿīd.", ipa: "huwa saʕiːd", bases: [{ word: "هو", ref: "ar-1100" }, { word: "سعيد", base: "سعيد", reading: "saʿīd" }] }
+  - id: "ar-1832"
+    target: "حزين"
+    reading: "ḥazīn"
+    ipa: "ħaziːn"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B2%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هو حزين.", reading: "huwa ḥazīn.", ipa: "huwa ħaziːn", bases: [{ word: "هو", ref: "ar-1100" }, { word: "حزين", base: "حزين", reading: "ḥazīn" }] }
+      - { target: "هي حزينة.", reading: "hiya ḥazīna.", ipa: "hija ħaziːna", bases: [{ word: "هي", ref: "ar-1101" }, { word: "حزينة", base: "حزين", reading: "ḥazīn" }] }
+  - id: "ar-1833"
+    target: "متعب"
+    reading: "mutʿab"
+    ipa: "mutʕab"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%B9%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هي متعبة.", reading: "hiya mutʿaba.", ipa: "hija mutʕaba", bases: [{ word: "هي", ref: "ar-1101" }, { word: "متعبة", base: "متعب", reading: "mutʿab" }] }
+      - { target: "هو متعب.", reading: "huwa mutʿab.", ipa: "huwa mutʕab", bases: [{ word: "هو", ref: "ar-1100" }, { word: "متعب", base: "متعب", reading: "mutʿab" }] }
+  - id: "ar-1834"
+    target: "جائع"
+    reading: "jāʾiʿ"
+    ipa: "dʒaːʔiʕ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هو جائع.", reading: "huwa jāʾiʿ.", ipa: "huwa dʒaːʔiʕ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "جائع", base: "جائع", reading: "jāʾiʿ" }] }
+      - { target: "هي جائعة.", reading: "hiya jāʾiʿa.", ipa: "hija dʒaːʔiʕa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "جائعة", base: "جائع", reading: "jāʾiʿ" }] }
+  - id: "ar-1835"
+    target: "عطشان"
+    reading: "ʿaṭshān"
+    ipa: "ʕatˤʃaːn"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B7%D8%B4%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هي عطشى.", reading: "hiya ʿaṭshā.", ipa: "hija ʕatˤʃaː", bases: [{ word: "هي", ref: "ar-1101" }, { word: "عطشى", base: "عطشان", reading: "ʿaṭshān" }] }
+      - { target: "هو عطشان.", reading: "huwa ʿaṭshān.", ipa: "huwa ʕatˤʃaːn", bases: [{ word: "هو", ref: "ar-1100" }, { word: "عطشان", base: "عطشان", reading: "ʿaṭshān" }] }
+  - id: "ar-1836"
+    target: "غاضب"
+    reading: "ghāḍib"
+    ipa: "ɣaːdˤib"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%D8%B6%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هو غاضب.", reading: "huwa ghāḍib.", ipa: "huwa ɣaːdˤib", bases: [{ word: "هو", ref: "ar-1100" }, { word: "غاضب", base: "غاضب", reading: "ghāḍib" }] }
+      - { target: "هي غاضبة.", reading: "hiya ghāḍiba.", ipa: "hija ɣaːdˤiba", bases: [{ word: "هي", ref: "ar-1101" }, { word: "غاضبة", base: "غاضب", reading: "ghāḍib" }] }
+  - id: "ar-1837"
+    target: "خائف"
+    reading: "khāʾif"
+    ipa: "xaːʔif"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D8%A6%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هي خائفة.", reading: "hiya khāʾifa.", ipa: "hija xaːʔifa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "خائفة", base: "خائف", reading: "khāʾif" }] }
+      - { target: "هو خائف.", reading: "huwa khāʾif.", ipa: "huwa xaːʔif", bases: [{ word: "هو", ref: "ar-1100" }, { word: "خائف", base: "خائف", reading: "khāʾif" }] }
+  - id: "ar-1838"
+    target: "مريض"
+    reading: "marīḍ"
+    ipa: "mariːdˤ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D9%8A%D8%B6" }
+    bases: "self"
+    examples:
+      - { target: "هو مريض.", reading: "huwa marīḍ.", ipa: "huwa mariːdˤ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "مريض", base: "مريض", reading: "marīḍ" }] }
+      - { target: "هي مريضة.", reading: "hiya marīḍa.", ipa: "hija mariːdˤa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "مريضة", base: "مريض", reading: "marīḍ" }] }
+  - id: "ar-1839"
+    target: "مشغول"
+    reading: "mashghūl"
+    ipa: "maʃɣuːl"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D8%BA%D9%88%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هي مشغولة.", reading: "hiya mashghūla.", ipa: "hija maʃɣuːla", bases: [{ word: "هي", ref: "ar-1101" }, { word: "مشغولة", base: "مشغول", reading: "mashghūl" }] }
+      - { target: "هو مشغول.", reading: "huwa mashghūl.", ipa: "huwa maʃɣuːl", bases: [{ word: "هو", ref: "ar-1100" }, { word: "مشغول", base: "مشغول", reading: "mashghūl" }] }
+  - id: "ar-1840"
+    target: "مسرور"
+    reading: "masrūr"
+    ipa: "masruːr"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%B1%D9%88%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هو مسرور.", reading: "huwa masrūr.", ipa: "huwa masruːr", bases: [{ word: "هو", ref: "ar-1100" }, { word: "مسرور", base: "مسرور", reading: "masrūr" }] }
+      - { target: "هي مسرورة.", reading: "hiya masrūra.", ipa: "hija masruːra", bases: [{ word: "هي", ref: "ar-1101" }, { word: "مسرورة", base: "مسرور", reading: "masrūr" }] }
+  - id: "ar-1841"
+    target: "قلق"
+    reading: "qaliq"
+    ipa: "qaliq"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هي قلقة.", reading: "hiya qaliqa.", ipa: "hija qaliqa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "قلقة", base: "قلق", reading: "qaliq" }] }
+      - { target: "هو قلق.", reading: "huwa qaliq.", ipa: "huwa qaliq", bases: [{ word: "هو", ref: "ar-1100" }, { word: "قلق", base: "قلق", reading: "qaliq" }] }
+  - id: "ar-1842"
+    target: "هادئ"
+    reading: "hādiʾ"
+    ipa: "haːdiʔ"
+    pos: "adj"
+    tags: ["describing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%A7%D8%AF%D8%A6" }
+    bases: "self"
+    examples:
+      - { target: "هو هادئ.", reading: "huwa hādiʾ.", ipa: "huwa haːdiʔ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "هادئ", base: "هادئ", reading: "hādiʾ" }] }
+      - { target: "هي هادئة.", reading: "hiya hādiʾa.", ipa: "hija haːdiʔa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "هادئة", base: "هادئ", reading: "hādiʾ" }] }
