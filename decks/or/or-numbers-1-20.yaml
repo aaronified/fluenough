@@ -1,0 +1,473 @@
+schema: 1
+id: "or-numbers-1-20"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-1-20"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-0550"
+    target: "ଶୂନ୍ୟ"
+    reading: "śūnya"
+    ipa: "sun̪jɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଶୂନ୍ୟ।"
+        reading: "ehā śūnya."
+        ipa: "eɦa sun̪jɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+      - target: "ଏହା ଶୂନ୍ୟ ନୁହେଁ।"
+        reading: "ehā śūnya nuhẽ."
+        ipa: "eɦa sun̪jɔ n̪uɦẽ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-0551"
+    target: "ଗୋଟିଏ"
+    reading: "goṭie"
+    ipa: "ɡoʈie"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ଘର।"
+        reading: "ehā goṭie ghara."
+        ipa: "eɦa ɡoʈie ɡʱɔɾɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଘର", ref: "or-0009" }
+      - target: "ମୋତେ ଗୋଟିଏ ଚା ଦିଅନ୍ତୁ।"
+        reading: "mote goṭie cā diantu."
+        ipa: "mot̪e ɡoʈie t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", base: "ଦେବା", reading: "debā" }
+  - id: "or-0552"
+    target: "ଦୁଇ"
+    reading: "dui"
+    ipa: "d̪ui"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଦୁଇ ଟଙ୍କା।"
+        reading: "ehā dui ṭaṅkā."
+        ipa: "eɦa d̪ui ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଦୁଇ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare dui jaṇa achanti."
+        ipa: "ɡʱɔɾe d̪ui d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0553"
+    target: "ତିନି"
+    reading: "tini"
+    ipa: "t̪in̪i"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ତିନି ଟଙ୍କା।"
+        reading: "ehā tini ṭaṅkā."
+        ipa: "eɦa t̪in̪i ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ତିନି ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare tini jaṇa achanti."
+        ipa: "ɡʱɔɾe t̪in̪i d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0554"
+    target: "ଚାରି"
+    reading: "cāri"
+    ipa: "t͡ʃaɾi"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଚାରି ଟଙ୍କା।"
+        reading: "ehā cāri ṭaṅkā."
+        ipa: "eɦa t͡ʃaɾi ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଚାରି ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare cāri jaṇa achanti."
+        ipa: "ɡʱɔɾe t͡ʃaɾi d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0555"
+    target: "ପାଞ୍ଚ"
+    reading: "pāñca"
+    ipa: "pan̪t͡ʃɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ପାଞ୍ଚ ଟଙ୍କା।"
+        reading: "ehā pāñca ṭaṅkā."
+        ipa: "eɦa pan̪t͡ʃɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ପାଞ୍ଚ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare pāñca jaṇa achanti."
+        ipa: "ɡʱɔɾe pan̪t͡ʃɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0556"
+    target: "ଛଅ"
+    reading: "chaa"
+    ipa: "t͡ʃʰɔɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଛଅ ଟଙ୍କା।"
+        reading: "ehā chaa ṭaṅkā."
+        ipa: "eɦa t͡ʃʰɔɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଛଅ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare chaa jaṇa achanti."
+        ipa: "ɡʱɔɾe t͡ʃʰɔɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0557"
+    target: "ସାତ"
+    reading: "sāta"
+    ipa: "sat̪ɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ସାତ ଟଙ୍କା।"
+        reading: "ehā sāta ṭaṅkā."
+        ipa: "eɦa sat̪ɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ସାତ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare sāta jaṇa achanti."
+        ipa: "ɡʱɔɾe sat̪ɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0558"
+    target: "ଆଠ"
+    reading: "āṭha"
+    ipa: "aʈʰɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଆଠ ଟଙ୍କା।"
+        reading: "ehā āṭha ṭaṅkā."
+        ipa: "eɦa aʈʰɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଆଠ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare āṭha jaṇa achanti."
+        ipa: "ɡʱɔɾe aʈʰɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0559"
+    target: "ନଅ"
+    reading: "naa"
+    ipa: "n̪ɔɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ନଅ ଟଙ୍କା।"
+        reading: "ehā naa ṭaṅkā."
+        ipa: "eɦa n̪ɔɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ନଅ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare naa jaṇa achanti."
+        ipa: "ɡʱɔɾe n̪ɔɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0560"
+    target: "ଦଶ"
+    reading: "daśa"
+    ipa: "d̪ɔsɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଦଶ ଟଙ୍କା।"
+        reading: "ehā daśa ṭaṅkā."
+        ipa: "eɦa d̪ɔsɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଦଶ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare daśa jaṇa achanti."
+        ipa: "ɡʱɔɾe d̪ɔsɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0561"
+    target: "ଏଗାର"
+    reading: "egāra"
+    ipa: "eɡaɾɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଏଗାର ଟଙ୍କା।"
+        reading: "ehā egāra ṭaṅkā."
+        ipa: "eɦa eɡaɾɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଏଗାର ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare egāra jaṇa achanti."
+        ipa: "ɡʱɔɾe eɡaɾɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0562"
+    target: "ବାର"
+    reading: "bāra"
+    ipa: "baɾɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ବାର ଟଙ୍କା।"
+        reading: "ehā bāra ṭaṅkā."
+        ipa: "eɦa baɾɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ବାର ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare bāra jaṇa achanti."
+        ipa: "ɡʱɔɾe baɾɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0563"
+    target: "ତେର"
+    reading: "tera"
+    ipa: "t̪eɾɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ତେର ଟଙ୍କା।"
+        reading: "ehā tera ṭaṅkā."
+        ipa: "eɦa t̪eɾɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ତେର ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare tera jaṇa achanti."
+        ipa: "ɡʱɔɾe t̪eɾɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0564"
+    target: "ଚଉଦ"
+    reading: "cauda"
+    ipa: "t͡ʃɔud̪ɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଚଉଦ ଟଙ୍କା।"
+        reading: "ehā cauda ṭaṅkā."
+        ipa: "eɦa t͡ʃɔud̪ɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଚଉଦ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare cauda jaṇa achanti."
+        ipa: "ɡʱɔɾe t͡ʃɔud̪ɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0565"
+    target: "ପନ୍ଦର"
+    reading: "pandara"
+    ipa: "pɔn̪d̪ɔɾɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ପନ୍ଦର ଟଙ୍କା।"
+        reading: "ehā pandara ṭaṅkā."
+        ipa: "eɦa pɔn̪d̪ɔɾɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ପନ୍ଦର ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare pandara jaṇa achanti."
+        ipa: "ɡʱɔɾe pɔn̪d̪ɔɾɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0566"
+    target: "ଶୋଳ"
+    reading: "śoḷa"
+    ipa: "soɭɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଶୋଳ ଟଙ୍କା।"
+        reading: "ehā śoḷa ṭaṅkā."
+        ipa: "eɦa soɭɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଶୋଳ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare śoḷa jaṇa achanti."
+        ipa: "ɡʱɔɾe soɭɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0567"
+    target: "ସତର"
+    reading: "satara"
+    ipa: "sɔt̪ɔɾɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ସତର ଟଙ୍କା।"
+        reading: "ehā satara ṭaṅkā."
+        ipa: "eɦa sɔt̪ɔɾɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ସତର ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare satara jaṇa achanti."
+        ipa: "ɡʱɔɾe sɔt̪ɔɾɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0568"
+    target: "ଅଠର"
+    reading: "aṭhara"
+    ipa: "ɔʈʰɔɾɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଅଠର ଟଙ୍କା।"
+        reading: "ehā aṭhara ṭaṅkā."
+        ipa: "eɦa ɔʈʰɔɾɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଅଠର ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare aṭhara jaṇa achanti."
+        ipa: "ɡʱɔɾe ɔʈʰɔɾɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0569"
+    target: "ଉଣେଇଶ"
+    reading: "uṇeiśa"
+    ipa: "uɳeisɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଉଣେଇଶ ଟଙ୍କା।"
+        reading: "ehā uṇeiśa ṭaṅkā."
+        ipa: "eɦa uɳeisɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ ଉଣେଇଶ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare uṇeiśa jaṇa achanti."
+        ipa: "ɡʱɔɾe uɳeisɔ d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0570"
+    target: "କୋଡ଼ିଏ"
+    reading: "koṛie"
+    ipa: "koɽie"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା କୋଡ଼ିଏ ଟଙ୍କା।"
+        reading: "ehā koṛie ṭaṅkā."
+        ipa: "eɦa koɽie ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଘରେ କୋଡ଼ିଏ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare koṛie jaṇa achanti."
+        ipa: "ɡʱɔɾe koɽie d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଜଣ", ref: "or-0474" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0590"
+    kind: "set"
+    members: [{ ref: "or-0007" }, { ref: "or-0552" }, { ref: "or-0553" }, { ref: "or-0554" }, { ref: "or-0555" }, { ref: "or-0556" }, { ref: "or-0557" }, { ref: "or-0558" }, { ref: "or-0559" }, { ref: "or-0560" }]

@@ -1,0 +1,228 @@
+schema: 1
+id: "or-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-0600"
+    target: "ନାମ"
+    reading: "nāma"
+    ipa: "n̪amɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ନାମ।"
+        reading: "e mo nāma."
+        ipa: "e mo n̪amɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ତୁମର ନାମ କଣ?"
+        reading: "tumara nāma kaṇa?"
+        ipa: "t̪umɔɾɔ n̪amɔ kɔɳɔ"
+        bases:
+          - { word: "ତୁମର", ref: "or-0464" }
+          - { word: "କଣ", ref: "or-0401" }
+  - id: "or-0601"
+    target: "ବୟସ"
+    reading: "bayasa"
+    ipa: "bɔjɔsɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତୁମର ବୟସ କେତେ?"
+        reading: "tumara bayasa kete?"
+        ipa: "t̪umɔɾɔ bɔjɔsɔ ket̪e"
+        bases:
+          - { word: "ତୁମର", ref: "or-0464" }
+          - { word: "କେତେ", ref: "or-0407" }
+      - target: "ମୋ ବୟସ କୋଡ଼ିଏ ବର୍ଷ।"
+        reading: "mo bayasa koṛie barṣa."
+        ipa: "mo bɔjɔsɔ koɽie bɔɾsɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "କୋଡ଼ିଏ", ref: "or-0570" }
+          - { word: "ବର୍ଷ", base: "ବର୍ଷ", reading: "barṣa" }
+  - id: "or-0602"
+    target: "ଦେଶ"
+    reading: "deśa"
+    ipa: "d̪esɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଦେଶ।"
+        reading: "e mo deśa."
+        ipa: "e mo d̪esɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ଭାରତ ଏକ ବଡ଼ ଦେଶ।"
+        reading: "bhārata eka baṛa deśa."
+        ipa: "bʱaɾɔt̪ɔ ekɔ bɔɽɔ d̪esɔ"
+        bases:
+          - { word: "ଭାରତ", ref: "or-0609" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-0603"
+    target: "ଗାଁ"
+    reading: "gām̐"
+    ipa: "ɡã"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଗାଁ।"
+        reading: "e mo gām̐."
+        ipa: "e mo ɡã"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଗାଁ ଓଡ଼ିଶାରେ ଅଛି।"
+        reading: "mo gām̐ oṛiśāre achi."
+        ipa: "mo ɡã oɽisaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଓଡ଼ିଶାରେ", ref: "or-0608" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0604"
+    target: "ସହର"
+    reading: "sahara"
+    ipa: "sɔɦɔɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ଏକ ବଡ଼ ସହର।"
+        reading: "e eka baṛa sahara."
+        ipa: "e ekɔ bɔɽɔ sɔɦɔɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୋ ଘର ସହରରେ ଅଛି।"
+        reading: "mo ghara saharare achi."
+        ipa: "mo ɡʱɔɾɔ sɔɦɔɾɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ସହରରେ", base: "ସହର", reading: "sahara" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0605"
+    target: "କାମ"
+    reading: "kāma"
+    ipa: "kamɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ କାମ କରୁଛି।"
+        reading: "mũ kāma karuchi."
+        ipa: "mũ kamɔ kɔɾut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କରୁଛି", base: "କରିବା", reading: "karibā" }
+      - target: "ଏ ମୋ କାମ।"
+        reading: "e mo kāma."
+        ipa: "e mo kamɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+  - id: "or-0606"
+    target: "ଭାଷା"
+    reading: "bhāṣā"
+    ipa: "bʱasa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଓଡ଼ିଆ ଏକ ଭାଷା।"
+        reading: "oṛiā eka bhāṣā."
+        ipa: "oɽia ekɔ bʱasa"
+        bases:
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ଏକ", ref: "or-0007" }
+      - target: "ଏ ମୋ ଭାଷା।"
+        reading: "e mo bhāṣā."
+        ipa: "e mo bʱasa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+  - id: "or-0607"
+    target: "ଓଡ଼ିଆ"
+    reading: "oṛiā"
+    ipa: "oɽia"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଓଡ଼ିଆ ଜାଣେ।"
+        reading: "mũ oṛiā jāṇe."
+        ipa: "mũ oɽia d͡ʒaɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଜାଣେ", base: "ଜାଣିବା", reading: "jāṇibā" }
+      - target: "ଏ ଓଡ଼ିଆ ଭାଷା।"
+        reading: "e oṛiā bhāṣā."
+        ipa: "e oɽia bʱasa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଭାଷା", ref: "or-0606" }
+  - id: "or-0608"
+    target: "ଓଡ଼ିଶା"
+    reading: "oṛiśā"
+    ipa: "oɽisa"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଓଡ଼ିଶାରେ ଅଛି।"
+        reading: "mũ oṛiśāre achi."
+        ipa: "mũ oɽisaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଓଡ଼ିଶାରେ", base: "ଓଡ଼ିଶା", reading: "oṛiśā" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଓଡ଼ିଶା ଭାରତରେ ଅଛି।"
+        reading: "oṛiśā bhāratare achi."
+        ipa: "oɽisa bʱaɾɔt̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭାରତରେ", ref: "or-0609" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0609"
+    target: "ଭାରତ"
+    reading: "bhārata"
+    ipa: "bʱaɾɔt̪ɔ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଭାରତରେ ଅଛି।"
+        reading: "mũ bhāratare achi."
+        ipa: "mũ bʱaɾɔt̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭାରତରେ", base: "ଭାରତ", reading: "bhārata" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଭାରତ ମୋ ଦେଶ।"
+        reading: "bhārata mo deśa."
+        ipa: "bʱaɾɔt̪ɔ mo d̪esɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଦେଶ", ref: "or-0602" }
