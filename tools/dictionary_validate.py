@@ -5,6 +5,7 @@
     python3 tools/dictionary_validate.py es --work /tmp/dict-work     # the entries
     python3 tools/dictionary_validate.py es --pack dictionaries/es    # a built pack
     python3 tools/dictionary_validate.py --all dictionaries           # CI on decks-live
+    python3 tools/dictionary_validate.py --all dictionaries --index skip  # PR runs: packs only
 
 The entry gates read `<work>/<lang>/entries-normalised.jsonl.gz`: schema
 validity of every entry; every headword in the language's script; no duplicate
@@ -353,9 +354,11 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
     return err, stats
 
 
-def validate_all(root: Path) -> int:
+def validate_all(root: Path, index: str = "check") -> int:
     """Every pack under [root] against its own config, and the index against
-    the packs (the CI step on decks-live). Exit code like main's."""
+    the packs (the CI step on decks-live). Exit code like main's. With
+    `index="skip"` (pull-request runs: the index is regenerated after a merge)
+    every pack is still validated but index.json is not compared."""
     import dictionary_index as di  # noqa: PLC0415
     bad = 0
     packs = sorted(p for p in root.iterdir() if (p / "manifest.json").is_file())
@@ -375,6 +378,8 @@ def validate_all(root: Path) -> int:
             stats["warnings"] = err.warn_total
         print(f"validate {folder.name} pack: {'FAILED' if err.total else 'ok'}, {stats}")
         bad += err.total
+    if index == "skip":
+        return 1 if bad else 0
     idx = root / "index.json"
     want = json.dumps(di.build_index(root), ensure_ascii=False, indent=1) + "\n"
     if not idx.is_file() or idx.read_text(encoding="utf-8") != want:
@@ -420,8 +425,17 @@ def audit_blocklist(root: Path, out=print) -> int:
 def main(argv: list[str]) -> int:
     if len(argv) == 2 and argv[0] == "--audit-blocklist":
         return audit_blocklist(Path(argv[1]))
-    if len(argv) == 2 and argv[0] == "--all":
-        return validate_all(Path(argv[1]))
+    if argv and argv[0] == "--all":
+        rest = argv[1:]
+        index = "check"
+        if len(rest) == 3 and rest[1] == "--index":
+            rest, index = rest[:1], rest[2]
+        elif len(rest) == 2 and rest[1].startswith("--index="):
+            rest, index = rest[:1], rest[1].split("=", 1)[1]
+        if len(rest) != 1 or index not in ("check", "skip"):
+            print("usage: dictionary_validate.py --all ROOT [--index {check,skip}]")
+            return 2
+        return validate_all(Path(rest[0]), index)
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("lang")
     ap.add_argument("--work", help="the work folder: validate the entries")

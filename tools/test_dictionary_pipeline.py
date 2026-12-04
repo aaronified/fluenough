@@ -2180,5 +2180,29 @@ class BlockListBatch2Test(unittest.TestCase):
             self.assertIsNotNone(self.b.reason(text, "tr"), text)
 
 
+class ValidateAllIndexOptionTest(unittest.TestCase):
+    def test_skip_ignores_a_missing_or_stale_index_but_default_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            build_fixture_pack(root)
+            self.assertEqual(dv.validate_all(root), 1)                    # missing index
+            self.assertEqual(dv.validate_all(root, "skip"), 0)
+            (root / "index.json").write_text("{}\n", encoding="utf-8")
+            self.assertEqual(dv.validate_all(root), 1)                    # stale index
+            self.assertEqual(dv.validate_all(root, "skip"), 0)
+            self.assertEqual(dv.main(["--all", str(root)]), 1)
+            self.assertEqual(dv.main(["--all", str(root), "--index", "check"]), 1)
+            self.assertEqual(dv.main(["--all", str(root), "--index", "skip"]), 0)
+            self.assertEqual(dv.main(["--all", str(root), "--index=skip"]), 0)
+            self.assertEqual(dv.main(["--all", str(root), "--index", "bogus"]), 2)
+
+    def test_skip_still_validates_every_pack(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            build_fixture_pack(root)
+            (root / "es" / "e0000.jsonl.gz").write_bytes(b"corrupt")
+            self.assertEqual(dv.validate_all(root, "skip"), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
