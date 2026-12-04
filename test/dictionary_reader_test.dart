@@ -1,0 +1,280 @@
+// The dictionary's pack reader: lookups and searches over a tiny pack built
+// by the real pack builder (test/fixtures/dictionary), and the join of a
+// language's words to the learner's standing.
+
+import 'dart:io';
+import 'dart:typed_data';
+
+import 'package:fluenough/app/memory_progress.dart';
+import 'package:fluenough/core/dictionary/dictionary_entry.dart';
+import 'package:fluenough/core/dictionary/dictionary_key.dart';
+import 'package:fluenough/core/dictionary/dictionary_standing.dart';
+import 'package:fluenough/core/dictionary/pack_reader.dart';
+import 'package:fluenough/core/models/card.dart';
+import 'package:fluenough/core/models/drill_mode.dart';
+import 'package:fluenough/core/progress/recent_answers.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+PackFileRead _fixture(String language) => (file) async {
+  final f = File('test/fixtures/dictionary/$language/$file');
+  return f.existsSync() ? f.readAsBytesSync() : null;
+};
+
+Future<DictionaryPackReader> _open(String language) =>
+    DictionaryPackReader.open(_fixture(language));
+
+Future<List<String>> _ids(
+  DictionaryPackReader reader,
+  String query, {
+  DictionaryMatch? match,
+}) async => <String>[
+  for (final hit in await reader.search(query))
+    if (match == null || hit.match == match) hit.entry.id,
+];
+
+void main() {
+  group('searching', () {
+    test('an accent is optional, and the spelling typed comes first', () async {
+      final reader = await _open('es');
+      expect(await _ids(reader, 'nino'), <String>['nino#noun', 'niño#noun']);
+      expect(await _ids(reader, 'niño'), <String>['niño#noun', 'nino#noun']);
+    });
+
+    test(
+      'an inflected form lands on its base word and says which form',
+      () async {
+        final reader = await _open('es');
+        final hits = await reader.search('niños');
+        expect(hits, hasLength(1));
+        expect(hits.single.entry.id, 'niño#noun');
+        expect(hits.single.match, DictionaryMatch.form);
+        expect(hits.single.form?.form, 'niños');
+        expect(hits.single.form?.tags, <String>['plural']);
+        // A form two words share lands on both.
+        expect(
+          await _ids(reader, 'pies'),
+          unorderedEquals(<String>['pie#noun', 'piar#verb']),
+        );
+      },
+    );
+
+    test('a word that is a headword and a form of another is both', () async {
+      final reader = await _open('es');
+      expect(await _ids(reader, 'casa'), <String>['casa#noun', 'casar#verb']);
+      final hits = await reader.search('casa');
+      expect(hits[0].match, DictionaryMatch.headword);
+      expect(hits[1].match, DictionaryMatch.form);
+    });
+
+    test('a prefix finds headwords, and English finds the word', () async {
+      final reader = await _open('es');
+      expect(await _ids(reader, 'ca', match: DictionaryMatch.prefix), <String>[
+        'casa#noun',
+        'casar#verb',
+      ]);
+      expect(await _ids(reader, 'water'), <String>['agua#noun']);
+      expect(await _ids(reader, 'to marry'), <String>['casar#verb']);
+      expect(await reader.search('xyzzy'), isEmpty);
+      expect(await reader.search('   '), isEmpty);
+    });
+
+    test('marks that are letters are kept, a reading and a second script '
+        'find the same entry', () async {
+      final reader = await _open('bn');
+      expect(await _ids(reader, 'বই'), <String>['বই#noun', 'বইমেলা#noun']);
+      expect(await _ids(reader, 'boi'), <String>['বই#noun', 'বইমেলা#noun']);
+      expect(await _ids(reader, 'kitab'), <String>['কিতাব#noun']);
+      expect(await _ids(reader, 'كتاب'), <String>['কিতাব#noun']);
+    });
+  });
+
+  group('an entry', () {
+    test('has its senses, forms, examples, origin and related words', () async {
+      final reader = await _open('es');
+      final entry = (await reader.byHeadword('niño')).single;
+      expect(entry.gender, 'm');
+      expect(entry.ipa, 'niɲo');
+      expect(entry.narrowIpa, '[ˈni.ɲo]');
+      expect(entry.senses.single.gloss, 'child; boy');
+      expect(entry.senses.single.tags, <String>['colloquial']);
+      expect(entry.senses.single.examples.single.translation, 'The boy plays.');
+      expect(entry.forms.map((f) => f.form), <String>['niños', 'niña']);
+      expect(entry.forms.last.tags, <String>['feminine']);
+      expect(entry.etymology, 'From Latin ninnus.');
+      expect(entry.related, <String>['pie']);
+      final tatoeba = entry.examples.single;
+      expect((tatoeba.source, tatoeba.id, tatoeba.by), ('t', 1, 'ana'));
+      expect((tatoeba.translationId, tatoeba.translationBy), (2, 'ben'));
+    });
+
+    test('a headword that is only a form of another has no entry', () async {
+      final reader = await _open('es');
+      expect((await reader.byHeadword('casa')).map((e) => e.pos), <String>[
+        'noun',
+      ]);
+      expect(await reader.byHeadword('niños'), isEmpty);
+    });
+
+    test(
+      'the language order and its jump letters need no collation here',
+      () async {
+        final reader = await _open('es');
+        final words = await reader.range(0, 8);
+        expect(words.map((e) => e.headword), <String>[
+          'a',
+          'agua',
+          'casa',
+          'casar',
+          'nino',
+          'niño',
+          'piar',
+          'pie',
+        ]);
+        expect(
+          reader.manifest.jump.map((j) => (j.letter, j.entry)),
+          <(String, int)>[('a', 0), ('c', 2), ('n', 4), ('p', 6)],
+        );
+        expect(await reader.notice(), contains('CC BY-SA 4.0'));
+      },
+    );
+  });
+
+  group('a pack that cannot be read', () {
+    test('is refused with a reason, never a crash', () async {
+      Future<Uint8List?> without(String name) async =>
+          name == 'manifest.json' ? null : _fixture('es')(name);
+      await expectLater(
+        DictionaryPackReader.open(without),
+        throwsA(isA<DictionaryFormatException>()),
+      );
+      final reader = await DictionaryPackReader.open(
+        (file) async => file.startsWith('i') ? null : _fixture('es')(file),
+      );
+      await expectLater(
+        reader.search('casa'),
+        throwsA(isA<DictionaryFormatException>()),
+      );
+      await expectLater(
+        DictionaryPackReader.open(
+          (file) async => Uint8List.fromList('{"format":9}'.codeUnits),
+        ),
+        throwsA(isA<DictionaryFormatException>()),
+      );
+    });
+  });
+
+  test('keys fold marks only where the language says so', () {
+    String key(String s, {required bool marks}) =>
+        foldKey(s, stripMarks: marks, lowercase: true);
+    expect(key('Niño', marks: true), 'nino');
+    expect(key('Niño', marks: false), 'niño');
+    expect(key('bhāt', marks: true), 'bhat');
+    expect(key('বই', marks: false), 'বই');
+  });
+
+  group('the learner\'s standing with the words', () {
+    Card word(String id, String target) =>
+        Card(id: id, deckId: 'es-core', target: target, native: id);
+
+    void answer(MemoryProgress progress, String id, List<int> grades) {
+      for (final (i, grade) in grades.indexed) {
+        progress.record(
+          deckId: 'es-core',
+          cardId: id,
+          mode: DrillMode.recognition,
+          grade: grade,
+          now: DateTime(2026, 9, 1, 9).add(Duration(minutes: i)),
+        );
+      }
+    }
+
+    test('a word in a deck is new, learning or known; a word in no deck '
+        'has no standing', () async {
+      final reader = await _open('es');
+      final progress = MemoryProgress();
+      answer(progress, 'es-0001', <int>[4, 4, 4]); // known
+      answer(progress, 'es-0002', <int>[4, 4, 1]); // learning
+      final standing = DictionaryStanding(<Card>[
+        word('es-0001', 'casa'),
+        word('es-0002', 'agua'),
+        word('es-0003', 'a'), // never answered
+        word('es-0004', 'niño'),
+        word('es-0005', 'unknown-to-the-pack'),
+      ], RecentAnswers(progress.log));
+      final joined = await standing.join(reader);
+      final byWord = <String, MasteryLevel>{
+        for (final e in joined.entries)
+          (await reader.entry(e.key)).headword: e.value,
+      };
+      expect(byWord, <String, MasteryLevel>{
+        'casa': MasteryLevel.known,
+        'agua': MasteryLevel.learning,
+        'a': MasteryLevel.fresh,
+        'niño': MasteryLevel.fresh,
+      });
+      // An accent-folded sibling is not in a deck: spelling must match.
+      expect(byWord.containsKey('nino'), isFalse);
+    });
+
+    Future<Map<String, MasteryLevel>> byHeadword(
+      DictionaryPackReader reader,
+      DictionaryStanding standing,
+    ) async => <String, MasteryLevel>{
+      for (final e in (await standing.join(reader)).entries)
+        (await reader.entry(e.key)).headword: e.value,
+    };
+
+    test(
+      'the best of the decks counts, and a form counts for its word',
+      () async {
+        final reader = await _open('bn');
+        final progress = MemoryProgress();
+        answer(progress, 'bn-0001', <int>[4, 4, 4]); // known
+        answer(progress, 'bn-0005', <int>[4, 4, 1]); // learning
+        final standing = DictionaryStanding(<Card>[
+          word('bn-0001', 'বই'),
+          // The same card in a second deck, never answered here.
+          const Card(
+            id: 'bn-0001',
+            deckId: 'bn-more',
+            target: 'বই',
+            native: 'book',
+          ),
+          word('bn-0004', 'কিতাব'),
+          const Card(
+            id: 'bn-0005',
+            deckId: 'es-core',
+            target: 'কিতাবের',
+            native: 'of the book',
+            bases: <CardBase>[CardBase(word: 'কিতাব', ref: 'bn-0004')],
+          ),
+        ], RecentAnswers(progress.log));
+        expect(standing.ofWord('বই'), MasteryLevel.known);
+        expect(standing.ofWord('nothing'), isNull);
+        expect(await byHeadword(reader, standing), <String, MasteryLevel>{
+          'বই': MasteryLevel.known,
+          'কিতাব': MasteryLevel.learning,
+        });
+      },
+    );
+
+    test('a second script of a word is the same word', () async {
+      final reader = await _open('bn');
+      final progress = MemoryProgress();
+      answer(progress, 'bn-0006', <int>[4, 4, 4]);
+      final standing = DictionaryStanding(<Card>[
+        const Card(
+          id: 'bn-0006',
+          deckId: 'es-core',
+          target: 'কিতাব',
+          native: 'book',
+          targetScripts: <String, String>{'arab': 'كتاب'},
+        ),
+      ], RecentAnswers(progress.log));
+      expect(standing.ofWord('كتاب'), MasteryLevel.known);
+      expect(await byHeadword(reader, standing), <String, MasteryLevel>{
+        'কিতাব': MasteryLevel.known,
+      });
+    });
+  });
+}
