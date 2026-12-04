@@ -67,7 +67,9 @@ filters:
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
                     "misspelling", "nonstandard"]
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
-                   "inflection-template", "class", "romanization", "canonical"]
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "error-unrecognized-form", "error-unknown-tag",
+                   "hypercorrect", "pronunciation-spelling"]
   # Bengali's declension tables write a note after some forms, with a Latin
   # reading in it (`মাসটি (maśṭa (colloquial), maśṭi (formal))`): about 9,800
   # rows. The form is the Bengali text before the bracket; the note is cut.
@@ -84,6 +86,20 @@ filters:
   max_related: 12
   etymology_max_chars: 500
 examples:
+  # Kept out of every example (tools/dictionary_lib.py `Blocker`): `block_words` is
+  # derived from this corpus (wiki/Dictionary-Lang-bn.md): headwords whose
+  # Wiktionary senses are mostly tagged vulgar, slur, ethnic-slur or offensive,
+  # with their forms, and the Bengali tokens of Tatoeba sentences whose English
+  # the shared list refuses (three or more, at least half of their sentences).
+  # `[a-z]` drops a native-side example holding a Latin letter, so the example
+  # is in Bengali script only. The English side is tools/dictionary_block_en.yaml.
+  max_digits: 4
+  block_words: ["beśśa", "bhoda", "bãṛa", "bōkacōda", "cuda", "cōda", "cōdacōdi", "daiẏus", "dehobbobśaẏi", "ganḍu", "gãṛ", "jaroj", "khanki", "khaŗadhôn", "leōṛa", "malaun", "maṅ", "muta", "nunutontro", "pajito", "puṭki", "puṭkicuda", "puṭkicōda", "আত্মহত্যা", "খাংকি", "খাঙ্কি", "খাড়াধন", "খানকি", "গাঁড়", "গাণ্ডু", "চুদছ", "চুদছি", "চুদছিল", "চুদছিলাম", "চুদছিলি", "চুদছিলে", "চুদছিলেন", "চুদছিস", "চুদছে", "চুদছেন", "চুদত", "চুদতাম", "চুদতি", "চুদতিস", "চুদতে", "চুদতেন", "চুদব", "চুদবি", "চুদবে", "চুদবেন", "চুদবো", "চুদল", "চুদলাম", "চুদলি", "চুদলে", "চুদলেন", "চুদা", "চুদি", "চুদিস", "চুদে", "চুদেছ", "চুদেছি", "চুদেছিল", "চুদেছিলাম", "চুদেছিলি", "চুদেছিলে", "চুদেছিলেন", "চুদেছিস", "চুদেছে", "চুদেছেন", "চোদা", "চোদাচোদি", "চোদে", "চোদেন", "চোদো", "জারজ", "দাইয়ুস", "দেহব্যবসায়ী", "ধর্ষণ", "নুনুতন্ত্র", "পাছা", "পাজিত", "পাজিৎ", "পুটকি", "পুটকিচুদা", "পুটকিচোদা", "বাঁড়া", "বাঁড়াকে", "বাঁড়াটা", "বাঁড়াটাকে", "বাঁড়াটার", "বাঁড়াদের", "বাঁড়ার", "বাঁড়ারা", "বীর্য", "বেশ্যা", "বোকচোদ", "বোকাচোদ", "বোকাচোদা", "ভোদা", "মাং", "মাঙ", "মাদারচোদ", "মালওয়ান", "মালাউন", "মালু", "মুতছ", "মুতছি", "মুতছিল", "মুতছিলাম", "মুতছিলি", "মুতছিলে", "মুতছিলেন", "মুতছিস", "মুতছে", "মুতছেন", "মুতত", "মুততাম", "মুততি", "মুততিস", "মুততে", "মুততেন", "মুতব", "মুতবি", "মুতবে", "মুতবেন", "মুতল", "মুতলাম", "মুতলি", "মুতলে", "মুতলেন", "মুতা", "মুতি", "মুতিস", "মুতে", "মুতেছ", "মুতেছি", "মুতেছিল", "মুতেছিলাম", "মুতেছিলি", "মুতেছিলে", "মুতেছিলেন", "মুতেছিস", "মুতেছে", "মুতেছেন", "মূতা", "মোতা", "যোনী", "যৌন", "যৌনকর্মী", "যৌনমিলন", "লেওড়া", "শিশ্ন", "শিশ্নটি", "সহবাস"]
+  block_patterns: ["[a-z]", "^tatoeba"]
+  block_phrases: ["please add the primary text"]
+  link_tlds: ["in", "bd"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
   tatoeba:
     max_per_entry: 3
     max_chars: 100
@@ -91,6 +107,8 @@ examples:
     ideal_words: 7
     max_words: 14
     max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    require_gloss_match: true
 # IPA and reading only from the app's own engines (tools/transcribe.py, the
 # Bengali engine; the readings are the decks' ISO 15919-based convention such
 # as `pôṛe`, `bhāt`). The narrow form comes from decks/bn/bn-phonetics.yaml.
