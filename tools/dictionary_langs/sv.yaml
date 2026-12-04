@@ -1,0 +1,268 @@
+# The Swedish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "sv"
+name: "Swedish"
+# Swedish's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. A headword with a letter outside it is skipped
+# and listed (the extract has none: every Swedish headword is Latin). No
+# other-script spelling exists for Swedish in the source, so
+# `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Swedish"
+    url: "https://kaikki.org/dictionary/Swedish/kaikki.org-dictionary-Swedish.jsonl"
+    lang_code: "sv"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Swedish"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "swe"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Left out:
+  # proper nouns (`name`, 4,459), `suffix`, `prefix`, `interfix`, `circumpos`,
+  # `character`, `symbol` and `punct`, as for German and Dutch.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive). SENSE
+  # tags are lower case here (the converter lower-cases the source's). The
+  # standard safety set, plus the senses of the local Swedish dialects a
+  # learner of the standard language is not taught: `dialectal`, `regional`,
+  # and the places Gothenburg, Gotland, Västergötland, Piteå, west-Sweden.
+  # `finland` (Finland Swedish, 107 senses), `dated` and `uncommon` senses are
+  # kept, shown with their tag. Tags are matched as words too (`slur` drops
+  # `ethnic-slur`), and the source's raw tags are judged like its tags. The tag
+  # `taboo` does not occur in the extract.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "regional",
+                    "impolite", "gothenburg", "gotland", "västergötland",
+                    "piteå", "west-sweden", "hypercorrect", "misconstruction"]
+  # A form row with any of these tags is dropped: the source's table markers
+  # (`canonical` also drops the rows that re-spell the headword), plus
+  # `abbreviation`, `initialism`, `acronym` (one-letter keys) and `dialectal`.
+  # Swedish verb tables carry many `archaic` plural rows (`gingo`, `gån`) and
+  # `obsolete` spellings: dropped. `dated` rows (the subjunctive) stay.
+  # `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "abbreviation", "initialism", "acronym", "dialectal",
+                   "pronunciation-spelling", "nonstandard"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself, cutting the wrists), condoms, the word Tatoeba,
+  # e-mail addresses, links, and more than `max_digits` digits. Whole words after
+  # lower-casing. Swedish å, ä, ö are letters of their own and search.strip_marks
+  # is false, so the block lists KEEP them (NFC); a word without them is another
+  # word (`rova` is not `röva`). `block_patterns` are regular expressions
+  # searched in each word, for stems and compounds.
+  #
+  # `sex` is the number SIX and is never blocked (`sex barn`, `sextio`, `sexton`,
+  # `sexa`); only its sexual compounds are (the translation side blocks
+  # English `sex`). The obscenity `jävla`, `jävel`, `jävlar`, `jävlig` family
+  # is blocked as a curse, but `jävlas` (to tease) is not.
+  #
+  # Left out on purpose, because they have an ordinary sense or are mild
+  # (not blocked, may appear), listed for the architect:
+  #   helvete (hell), satan, jävlas (to tease; `jävla` and every compound of
+  #   jävl- are blocked), pissoar (a urinal), kuka (see `^kuk` below),
+  #   skit and skita and skitig (dirt, mess; also crap), förbannad, fasen,
+  #   mutta (to bribe; also vulgar for vagina), snippa (childish vagina),
+  #   slida (scabbard; also vagina), pung (purse; also scrotum), ollon
+  #   (acorn; also glans), häck and häcken (hedge), ligga (to lie down; also
+  #   to have sex), luder (also slut), kärring (old woman), homo and lesbisk
+  #   (ordinary words for orientation), bröst and bröstvårta (breast), naken
+  #   (naked), gummi (rubber; also condom), preventivmedel (contraceptive),
+  #   hångla (to make out), ihjäl and döda (to kill; blocked only reflexively,
+  #   below), hängning, hängd (hanged; also pictures), hänga sig (a computer
+  #   hangs; blocked only with a rope, a tree, a ceiling), snara, övergrepp
+  #   (abuse of anything), pissoar and pissig (annoyed; only the verb `pissa`
+  #   is blocked), runkelbeta (a beet; only the verb `runka` is blocked),
+  #   rövare (robber; only `röv` and `rövhål` are blocked), kines, idiot.
+  max_digits: 4
+  block_words:
+      ["sexuell", "sexuella", "sexuellt", "sexualitet", "sexualiteten", "sexig", "sexiga",
+       "sexigt", "sexigare", "sexigast", "sexliv", "sexlivet", "sexbrott", "sexbrottet",
+       "sexbrottsling", "sexbrottslingar", "sexköp", "sexhandel", "sexshop", "sexleksak",
+       "sexleksaker", "sexfilm", "sexslav", "sexslavar", "sexarbete", "sexarbetare",
+       "sexövergrepp", "sexskandal", "sexsymbol", "sexpartner", "sexmissbruk",
+       "penis", "penisen", "penisar", "snopp", "snoppen", "kuk", "kuken", "kukar", "kukarna",
+       "kuksugare", "kukhuvud", "fitta", "fittan", "fittor", "fittorna", "vagina", "vaginan",
+       "vaginor", "klitoris", "klitorisen", "testikel", "testiklar", "testiklarna",
+       "arsle", "arslet", "arsel", "röv", "röven", "rövhål", "rövhålet", "rövhålen", "anus",
+       "analsex", "sperma", "spermier", "spermie", "ejakulation", "ejakulera", "ejakulerar",
+       "ejakulerade", "orgasm", "orgasmen", "orgasmer", "erektion", "erektionen",
+       "erektioner", "onani", "onanera", "onanerar", "onanerade", "onanerat", "runka",
+       "runkar", "runkade", "runkat", "kåt", "kåta", "kåthet", "kåtare", "erotik",
+       "erotiken", "erotisk", "erotiska", "erotiskt", "dildo", "dildon", "dildos",
+       "porr", "porren", "porrfilm", "porrfilmer", "porrig", "porriga", "porrstjärna",
+       "porrstjärnor", "porrtidning", "porrbutik", "pornografi", "pornografin",
+       "pornografisk", "pornografiska", "pornografiskt", "prostituerad", "prostituerade",
+       "prostituerat", "prostitution", "prostitutionen", "bordell", "bordellen",
+       "bordeller", "hallick", "hallicken", "hallickar", "knulla", "knullar", "knullade",
+       "knullat", "knull", "knullet", "knullande", "hora", "horan", "horor", "hororna",
+       "horunge", "horungen", "horungar", "horbock", "horson", "horsöner", "slampa",
+       "slampan", "slampor", "subba", "subban", "subbor", "bög", "bögen", "bögar",
+       "bögarna", "bögig", "bögiga", "bögigt", "lebbe", "lebbar", "lebbarna", "neger",
+       "negern", "negrer", "negrerna", "negerboll", "zigenare", "zigenaren", "zigenarna",
+       "zigenarlägret", "tattare", "tattaren", "tattarna", "blatte", "blatten", "blattar",
+       "blattarna", "svartskalle", "svartskallar", "svartskallen", "mongo", "mongon",
+       "mongos", "mongoloid", "mongoloida", "krympling", "krymplingar", "krymplingen",
+       "våldta", "våldtar", "våldtog", "våldtagit", "våldtagen", "våldtagna", "våldtäkt",
+       "våldtäkten", "våldtäkter", "våldtäktsman", "våldtäktsmän", "våldtäktsmannen",
+       "incest", "incesten", "pedofil", "pedofilen", "pedofiler", "pedofili",
+       "kondom", "kondomen", "kondomer", "kondomerna", "kondomens",
+       "jävla", "jävel", "jävelen", "jävlar", "jävlarna", "jävlig", "jävliga", "jävligt",
+       "piss", "pissa", "pissar", "pissade", "pissat", "skitstövel", "skitstövlar",
+       "shit", "shitty", "fuck", "fucka", "fuckar", "fucking", "fucked", "fucker", "motherfucker", "bitch",
+       "cunt", "pussy", "dick", "cock",
+       "självmord", "självmordet", "självmorden", "självmordsbenägen", "självmordsförsök",
+       "självmordsbombare", "självmordsbomb", "självmördare", "självmördaren",
+       "suicid", "suicidal", "suicidförsök", "pulsåder", "pulsådern", "pulsådrorna",
+       "pulsådror", "tatoeba"]
+  block_patterns:
+      ["^sexual", "^sexuell", "^sexig", "^sexliv", "^sexbrott", "^sexköp", "^sexhandel",
+       "^sexshop", "^sexleksak", "^sexfilm", "^sexslav", "^sexarbet", "^sexövergrepp",
+       "^sexskandal", "^sexsymbol", "^sexpartner", "^sexmiss", "^knull", "^pornogr",
+       "^pornofil", "^porrfilm", "^porrst", "^barnporr", "^prostitu", "^våldt", "^pedofil",
+       "^incest", "^masturb", "^onaner", "^ejakul", "kondom", "^självmord", "^självmörd",
+       "^suicid", "^pulsåd", "^hallick", "jävl(?!as$|ades$|ats$|ande$)", "^piss(?!oar)",
+       "bög", "^kuk(?!eliku)", "^kåt", "fitta$", "sexualis", "^hypersex", "^shit", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (take one's own life, hang,
+  # drown, shoot, poison, burn oneself, cut the wrists, throw oneself in front of
+  # a train, a reflexive verb with the reflexive pronoun up to two words from
+  # it), and the curse `fan` (blocked in every sentence except `fan av`, a fan of
+  # a team or a band: `ta mig fan`, `fy fan`, `visst fan`, `Fan vad ...`).
+  block_phrases:
+      ["\\bfan\\b(?! av\\b)",
+       "\\blivet av (?:mig|dig|sig|oss|er)\\b",
+       "\\b(?:ta|tar|tog|tagit|tagen|tagna|tänker ta|ska ta)\\b (?:\\w+ ){0,2}(?:mitt|ditt|sitt|vårt|ert) (?:egna )?liv\\b",
+       "\\b(?:ta|tar|tog|tagit)\\b (?:\\w+ ){0,2}(?:mitt|ditt|sitt) (?:eget )?liv\\b",
+       "\\bhäng(?:a|er|de|t|d)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss) (?:\\w+ ){0,4}(?:i|från|med|upp i|upp från) (?:\\w+ ){0,2}(?:träd|trädet|snara|snaran|rep|repet|taket|galge|galgen|bjälke|bjälken|krok|kroken)\\b",
+       "\\bdränk(?:a|er|te|t)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss)\\b",
+       "\\bdrunkna\\b (?:\\w+ ){0,2}(?:med|av) flit\\b",
+       "\\bskj(?:uta|uter|öt|utit)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss)\\b",
+       "\\bförgift(?:a|ar|ade|at)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss)\\b",
+       "\\bkast(?:a|ar|ade|at)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss) (?:\\w+ ){0,3}(?:tåget|tåg|bron|bro|taket|balkongen|klippan)\\b",
+       "\\bskär(?:a|er|de|t)?\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss) (?:\\w+ ){0,3}(?:handled|handleden|handlederna|handlederna|pulsåd)\\w*",
+       "\\bskar (?:\\w+ ){0,2}(?:mig|dig|sig|oss) (?:\\w+ ){0,3}(?:handled|handleden|handlederna|pulsåd)\\w*",
+       "\\b(?:tänd|tänder|tände|tänt|tända|sätta|satte|satt|sätter)\\b (?:\\w+ ){0,3}(?:eld|brand) (?:på|åt) (?:mig|dig|sig|oss) (?:själv|själva)\\b",
+       "\\bvad fan\\b", "\\bfan ta\\b", "\\bför fan\\b", "\\bfan i\\b",
+       "\\b(?:gå|dra|far|fara|gick|drog) åt helvete\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["se"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA (omitted rather than shipped wrong): tools/transcribe.py has no Swedish
+# engine (it handles de and nl among the Germanic languages, not sv) and
+# `decks/sv/` has no `sv-phonetics.yaml` on main or decks-live. Wiktionary's own
+# IPA, which marks the pitch accent, is not copied. The Latin headword is its
+# own reading, so `reading` is false (owner, 2026-12-04).
+engines:
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "hus", id: "hus#noun", via: "h"}
+  - {query: "Hus", id: "hus#noun", via: "h"}
+  - {query: "gå", id: "gå#verb", via: "h"}
+  - {query: "gick", id: "gå#verb", via: "f"}
+  - {query: "house", id: "hus#noun", via: "g"}
+  - {query: "får", id: "får#noun", via: "h"}
+  - {query: "över", id: "över#prep", via: "h"}
+# How headwords sort and are searched.
+collation:
+  # Swedish alphabet: a to z, then å, ä, ö as letters of their own (NFC), in
+  # that order. They are NOT folded into a and o in sorting.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z",
+             "å", "ä", "ö"]
+search:
+  # The search key of a word: NFKD, lower case, marks KEPT (`false`) because å,
+  # ä and ö are letters of their own: `får` (gets) and `far` (father), `över`
+  # and `over` stay different keys. Consequence: a learner who types `over`
+  # does not find `över`, and `cafe` does not find `café`.
+  strip_marks: false
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
