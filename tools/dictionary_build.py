@@ -128,7 +128,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         coverage["sense_with_synonyms"] += sum(1 for s in senses if "syn" in s)
         lines.append(dl.jdump(d))
         hk = dl.fold(e["h"], cfg)
-        hkeys = [hk] + [dl.fold(x, cfg) for x in e.get("hf", [])]
+        hkeys = [hk] + dl.other_script_keys(e.get("hf", []), cfg)
         if "rd" in e:
             hkeys.extend(dl.reading_keys(e["rd"], cfg))
         for k in dict.fromkeys(hkeys):

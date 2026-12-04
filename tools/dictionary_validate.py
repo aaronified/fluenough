@@ -258,7 +258,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
             if prev is not None and key < prev:
                 err.add(f"entry {n} {e['h']!r} is out of collation order")
             prev = key
-            hk = [dl.fold(e["h"], fcfg)] + [dl.fold(x, fcfg) for x in e.get("hf", [])]
+            hk = [dl.fold(e["h"], fcfg)] + dl.other_script_keys(e.get("hf", []), fcfg)
             if "rd" in e:
                 hk.extend(dl.reading_keys(e["rd"], fcfg))
             for k in dict.fromkeys(hk):
