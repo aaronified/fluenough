@@ -1,0 +1,26 @@
+schema: 1
+id: "or-en-grammar-likes-people"
+kind: "layer"
+core: "or-grammar-likes-people"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Likes: each person"
+license: "CC-BY-SA-4.0"
+description: "I like tea, we like tea, you like tea: the two ways of liking, in each person. Not yet checked by an Odia speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Likes: each person"
+  slot_name: "person"
+  slots:
+    "obj": "the one who likes, with ତେ (te) or କୁ (ku)"
+    "lage": "ଭଲ ଲାଗେ (bhala lāge): the verb stays the same"
+    "pae": "ଭଲ ପାଏ (bhala pāe): the verb agrees with the person"
+    "not": "not: ନାହିଁ (nāhĩ) after the verb"
+  entries:
+    "mu": "I"
+    "ame": "we"
+    "tu": "you (intimate)"
+    "tume": "you (familiar)"
+    "apana": "you (polite)"
+    "se": "he, she (plain)"
+    "semane": "they; a respected person"
+  notes: "With ଭଲ ଲାଗେ (bhala lāge) the verb never changes, because the thing liked is the doer: only the person takes a different form, ମୋତେ (mote), ଆମକୁ (āmaku), ତୁମକୁ (tumaku). With ଭଲ ପାଏ (bhala pāe) the person is the doer and the verb agrees with the level of respect, as in the present: ମୁଁ ପାଏ (mũ pāe), ଆମେ ପାଉ (āme pāu), ତୁମେ ପାଅ (tume pāa), ଆପଣ ପାଆନ୍ତି (āpaṇa pāānti). In the table the thing liked is tea."

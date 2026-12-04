@@ -1,0 +1,156 @@
+schema: 1
+id: "or-market"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-4400"
+    target: "ବିକାଳି"
+    reading: "bikāḷi"
+    ipa: "bikaɭi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବିକାଳି ବଜାରରେ ଅଛି।"
+        reading: "bikāḷi bajārare achi."
+        ipa: "bikaɭi bɔd͡ʒaɾɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଜାରରେ", ref: "or-4300" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ମାମୁଁ ବିକାଳି।"
+        reading: "mo māmũ bikāḷi."
+        ipa: "mo mamũ bikaɭi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ମାମୁଁ", ref: "or-0517" }
+  - id: "or-4401"
+    target: "ବଣିଜାର"
+    reading: "baṇijāra"
+    ipa: "bɔɳid͡ʒaɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବଣିଜାର ଧନୀ।"
+        reading: "baṇijāra dhanī."
+        ipa: "bɔɳid͡ʒaɾɔ d̪ʱɔn̪i"
+        bases:
+          - { word: "ଧନୀ", ref: "or-1328" }
+      - target: "ବଣିଜାର ଦୋକାନରେ ଅଛି।"
+        reading: "baṇijāra dokānare achi."
+        ipa: "bɔɳid͡ʒaɾɔ d̪okan̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଦୋକାନରେ", ref: "or-4017" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4402"
+    target: "ହାଟୁଆ"
+    reading: "hāṭuā"
+    ipa: "ɦaʈua"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହାଟୁଆ ହାଟରେ ଅଛି।"
+        reading: "hāṭuā hāṭare achi."
+        ipa: "ɦaʈua ɦaʈɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ହାଟରେ", ref: "or-0047" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ମାମୁଁ ହାଟୁଆ।"
+        reading: "mo māmũ hāṭuā."
+        ipa: "mo mamũ ɦaʈua"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ମାମୁଁ", ref: "or-0517" }
+  - id: "or-4403"
+    target: "ଗ୍ରାହକ"
+    reading: "grāhaka"
+    ipa: "ɡɾaɦɔkɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗ୍ରାହକ ଦୋକାନକୁ ଆସନ୍ତି।"
+        reading: "grāhaka dokānaku āsanti."
+        ipa: "ɡɾaɦɔkɔ d̪okan̪ɔku asɔn̪t̪i"
+        bases:
+          - { word: "ଦୋକାନକୁ", ref: "or-4017" }
+          - { word: "ଆସନ୍ତି", ref: "or-1003" }
+      - target: "ଦୋକାନରେ ଗ୍ରାହକ ଅଛନ୍ତି।"
+        reading: "dokānare grāhaka achanti."
+        ipa: "d̪okan̪ɔɾe ɡɾaɦɔkɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଦୋକାନରେ", ref: "or-4017" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4404"
+    target: "ଦର"
+    reading: "dara"
+    ipa: "d̪ɔɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ଦର ବେଶି।"
+        reading: "āji dara beśi."
+        ipa: "ad͡ʒi d̪ɔɾɔ besi"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+          - { word: "ବେଶି", ref: "or-1119" }
+      - target: "ଆଳୁ ଦର କେତେ?"
+        reading: "āḷu dara kete?"
+        ipa: "aɭu d̪ɔɾɔ ket̪e"
+        bases:
+          - { word: "ଆଳୁ", ref: "or-4230" }
+          - { word: "କେତେ", ref: "or-0407" }
+  - id: "or-4405"
+    target: "ସଉଦା"
+    reading: "saudā"
+    ipa: "sɔud̪a"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସଉଦା କିଣେ।"
+        reading: "mũ saudā kiṇe."
+        ipa: "mũ sɔud̪a kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ମା ସଉଦା ଆଣନ୍ତି।"
+        reading: "mā saudā āṇanti."
+        ipa: "ma sɔud̪a aɳɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ଆଣନ୍ତି", ref: "or-1011" }
+  - id: "or-4406"
+    target: "ଲାଭ"
+    reading: "lābha"
+    ipa: "labʱɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଦୋକାନରେ ଲାଭ ଅଛି।"
+        reading: "dokānare lābha achi."
+        ipa: "d̪okan̪ɔɾe labʱɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଦୋକାନରେ", ref: "or-4017" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ବଜାରରେ ଲାଭ ନାହିଁ।"
+        reading: "bajārare lābha nāhĩ."
+        ipa: "bɔd͡ʒaɾɔɾe labʱɔ n̪aɦĩ"
+        bases:
+          - { word: "ବଜାରରେ", ref: "or-4300" }
+          - { word: "ନାହିଁ", ref: "or-0002" }

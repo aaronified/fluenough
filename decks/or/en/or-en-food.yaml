@@ -1,0 +1,638 @@
+schema: 1
+id: "or-en-food"
+kind: "layer"
+core: "or-food"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Food"
+license: "CC-BY-SA-4.0"
+description: "Odia words for food and drink: rice, dalma, fish, vegetables, fruit, spices, sweets and drinks. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-4200":
+    native: "cooked rice; a meal"
+    notes:
+      "n1": "Boiled rice, and by extension the main meal: ଭାତ ଖାଇବା (bhāta khāibā) is to eat a meal. Do not confuse the ଭ (bha) with ବ (ba): ବାତ (bāta) means wind."
+    examples:
+      "ମୁଁ ଭାତ ଖାଏ।": "I eat rice."
+      "ଭାତ ଗରମ ଅଛି।":
+        native: "The rice is hot."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4201":
+    native: "rice (uncooked)"
+    notes:
+      "n1": "Rice before it is cooked. Once it is cooked it is called ଭାତ (bhāta)."
+    examples:
+      "ଘରେ ଚାଉଳ ଅଛି।":
+        native: "There is rice at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ଚାଉଳ ଆଣେ।": "I bring rice."
+  "or-4202":
+    native: "pakhala (rice soaked in water)"
+    notes:
+      "n1": "Pakhala, cooked rice soaked in water and left to ferment a little. It is the best known Odia dish, eaten cold, most often in the hot months."
+    examples:
+      "ମୁଁ ପଖାଳ ଖାଏ।": "I eat pakhala."
+      "ପଖାଳ ଥଣ୍ଡା।": "Pakhala is cold."
+  "or-4203":
+    native: "dalma (lentils cooked with vegetables)"
+    notes:
+      "n1": "Dalma, an Odia dish of lentils cooked with vegetables. It is eaten with rice and is also made for temple offerings."
+    examples:
+      "ଡାଲମା ଭଲ।": "Dalma is good."
+      "ମୋ ମା ଡାଲମା ରାନ୍ଧନ୍ତି।": "My mother cooks dalma."
+  "or-4204":
+    native: "lentils; dal"
+    notes:
+      "n1": "Lentils, cooked into a thick soup that is eaten with rice. ଡାଲମା (ḍālamā) is a dish made with it."
+    examples:
+      "ମୁଁ ଡାଲି ଖାଏ।": "I eat dal."
+      "ଘରେ ଡାଲି ନାହିଁ।": "There is no dal at home."
+  "or-4205":
+    native: "bread; roti"
+    notes:
+      "n1": "Flat bread, usually of wheat. Rice is the staple of Odisha, and bread is eaten less."
+    examples:
+      "ମୁଁ ରୁଟି ଖାଏ।": "I eat bread."
+      "ମୋତେ ରୁଟି ଭଲ ଲାଗେ।":
+        native: "I like bread."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4206":
+    native: "wheat flour"
+    notes:
+      "n1": "Wheat flour, for making bread. Do not confuse the ଅଟା (aṭā) with ଅଦା (adā), ginger: the ଟ (ṭa) is a retroflex t."
+    examples:
+      "ଘରେ ଅଟା ଅଛି।":
+        native: "There is flour at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ଅଟା କିଣେ।": "I buy flour."
+  "or-4207":
+    native: "maida; fine white flour"
+    notes:
+      "n1": "Fine white wheat flour, used for sweets and fried snacks."
+    examples:
+      "ମଇଦା ଧଳା।": "Maida is white."
+      "ମୁଁ ମଇଦା କିଣେ।": "I buy maida."
+  "or-4208":
+    native: "wheat"
+    notes:
+      "n1": "Wheat, the grain. The flour made from it is ଅଟା (aṭā)."
+    examples:
+      "ଏହା ଗହମ।": "This is wheat."
+      "ଘରେ ଗହମ ଅଛି।":
+        native: "There is wheat at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4209":
+    native: "flattened rice"
+    notes:
+      "n1": "Flattened rice, eaten with curd or jaggery. It has ଡ଼ (ṛa), a ଡ (ḍa) with a dot below."
+    examples:
+      "ମୁଁ ଚୁଡ଼ା ଖାଏ।": "I eat flattened rice."
+      "ମୋତେ ଚୁଡ଼ା ଭଲ ଲାଗେ।":
+        native: "I like flattened rice."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4210":
+    native: "puffed rice"
+    notes:
+      "n1": "Puffed rice, a light snack eaten in the evening. The ଢ଼ (ṛha) is a ଢ (ḍha) with a dot below."
+    examples:
+      "ମୁଁ ମୁଢ଼ି ଖାଏ।": "I eat puffed rice."
+      "ମୁଢ଼ି ଧଳା।": "Puffed rice is white."
+  "or-4211":
+    native: "green gram; mung"
+    notes:
+      "n1": "Green gram, the bean that ମୁଗ ଡାଲି (muga ḍāli), mung dal, is made from."
+    examples:
+      "ମୁଁ ମୁଗ ଖାଏ।": "I eat mung."
+      "ମୁଗ ଡାଲି ଭଲ।": "Mung dal is good."
+  "or-4212":
+    native: "vegetable curry"
+    notes:
+      "n1": "A cooked dish of vegetables. The raw vegetables are ପରିବା (paribā)."
+    examples:
+      "ତରକାରି ଗରମ ଅଛି।":
+        native: "The curry is hot."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମା ତରକାରି ରାନ୍ଧନ୍ତି।": "Mother cooks a curry."
+  "or-4213":
+    native: "vegetables"
+    notes:
+      "n1": "Vegetables, as they are bought. Once cooked they are ତରକାରି (tarakāri). It stays the same for one or many."
+    examples:
+      "ମୁଁ ପରିବା କିଣେ।": "I buy vegetables."
+      "ପରିବା ଶସ୍ତା।": "Vegetables are cheap."
+  "or-4214":
+    native: "fish"
+    notes:
+      "n1": "Fish, a food of Odisha and Bengal alike. The ଛ (cha) has a puff of air."
+    examples:
+      "ମୁଁ ମାଛ ଖାଏ।": "I eat fish."
+      "ମାଛ ଶସ୍ତା ନୁହେଁ।":
+        native: "Fish is not cheap."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+  "or-4215":
+    native: "prawn; shrimp"
+    notes:
+      "n1": "A prawn. The ଙ୍ଗ (ṅga) is the nasal and g together, and the ଡ଼ (ṛa) a flap."
+    examples:
+      "ଚିଙ୍ଗୁଡ଼ି ମହଙ୍ଗା।": "Prawns are expensive."
+      "ମୋତେ ଚିଙ୍ଗୁଡ଼ି ଭଲ ଲାଗେ।":
+        native: "I like prawns."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4216":
+    native: "meat"
+    notes:
+      "n1": "Meat. The nasal sound in it is written with a small mark above the line, the anusvāra."
+    examples:
+      "ମୁଁ ମାଂସ ଖାଏ ନାହିଁ।": "I do not eat meat."
+      "ମାଂସ ମହଙ୍ଗା।": "Meat is expensive."
+  "or-4217":
+    native: "egg"
+    notes:
+      "n1": "An egg. ଗୋଟିଏ ଅଣ୍ଡା (goṭie aṇḍā) is one egg."
+    examples:
+      "ମୁଁ ଅଣ୍ଡା ଖାଏ।": "I eat eggs."
+      "ଏହା ଗୋଟିଏ ଅଣ୍ଡା।": "This is one egg."
+  "or-4218":
+    native: "chicken (meat)"
+    notes:
+      "n1": "Chicken as food. It is the English word; the general word for meat is ମାଂସ (māṁsa)."
+    examples:
+      "ମୁଁ ଚିକେନ୍ ଖାଏ ନାହିଁ।": "I do not eat chicken."
+      "ଚିକେନ୍ ଗରମ ଅଛି।":
+        native: "The chicken is hot."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4219":
+    native: "milk"
+    notes:
+      "n1": "Milk. The ଧ (dha) is a d said with breathy voice."
+    examples:
+      "ମୁଁ ଦୁଧ ପିଏ।": "I drink milk."
+      "ଦୁଧ ଥଣ୍ଡା ଅଛି।":
+        native: "The milk is cold."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4220":
+    native: "curd; yoghurt"
+    notes:
+      "n1": "Curd. Curd is mixed with ପଖାଳ (pakhāḷa) and eaten with ଚୁଡ଼ା (cuṛā)."
+    examples:
+      "ମୁଁ ଦହି ଖାଏ।": "I eat curd."
+      "ମୋତେ ଦହି ଭଲ ଲାଗେ।":
+        native: "I like curd."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4221":
+    native: "ghee; clarified butter"
+    notes:
+      "n1": "Ghee, clarified butter, put on rice and used in sweets."
+    examples:
+      "ଘରେ ଘିଅ ଅଛି।":
+        native: "There is ghee at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଭାତରେ ଘିଅ ଦିଅ।": "Put ghee on the rice."
+  "or-4222":
+    native: "butter"
+    notes:
+      "n1": "Butter, the fresh kind. Ghee is ଘିଅ (ghia)."
+    examples:
+      "ମୁଁ ମାଖନ କିଣେ।": "I buy butter."
+      "ମାଖନ ଥଣ୍ଡା ଅଛି।":
+        native: "The butter is cold."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4223":
+    native: "chhena; fresh cottage cheese"
+    notes:
+      "n1": "Fresh cottage cheese, the base of many Odia sweets, such as ରସଗୋଲା (rasagolā)."
+    examples:
+      "ମୁଁ ଛେନା କିଣେ।": "I buy chhena."
+      "ଛେନା ଧଳା।": "Chhena is white."
+  "or-4224":
+    native: "rasagola (a sweet of chhena in syrup)"
+    notes:
+      "n1": "The well-known sweet of soft chhena balls in syrup, made in Odisha. It is built on ଛେନା (chenā), and is eaten at festivals."
+    examples:
+      "ମୋତେ ରସଗୋଲା ଭଲ ଲାଗେ।":
+        native: "I like rasagola."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+      "ରସଗୋଲା ମିଠା।": "Rasagola is sweet."
+  "or-4225":
+    native: "honey"
+    notes:
+      "n1": "Honey. It is one of the sweet things, like ଚିନି (cini), sugar."
+    examples:
+      "ମହୁ ମିଠା।": "Honey is sweet."
+      "ମୁଁ ମହୁ ଖାଏ।": "I eat honey."
+  "or-4226":
+    native: "sugar"
+    notes:
+      "n1": "Sugar, the white sugar. Jaggery is ଗୁଡ଼ (guṛa)."
+    examples:
+      "ଘରେ ଚିନି ନାହିଁ।": "There is no sugar at home."
+      "ଚାରେ ଚିନି ଦିଅ।": "Put sugar in the tea."
+  "or-4227":
+    native: "jaggery"
+    notes:
+      "n1": "Jaggery, a brown sugar made from sugarcane or palm sap. It has ଡ଼ (ṛa), a flap, and not ଡ (ḍa)."
+    examples:
+      "ମୁଁ ଗୁଡ଼ ଖାଏ।": "I eat jaggery."
+      "ଗୁଡ଼ ମିଠା।": "Jaggery is sweet."
+  "or-4228":
+    native: "salt"
+    notes:
+      "n1": "Salt. The ଣ (ṇa) is a retroflex n. The adjective ଲୁଣିଆ (luṇiā), salty, is built on it."
+    examples:
+      "ଲୁଣ ଟିକିଏ ଦିଅ।": "Give me a little salt."
+      "ଏହା ଲୁଣିଆ।": "This is salty."
+  "or-4229":
+    native: "oil"
+    notes:
+      "n1": "Oil, for cooking and for the hair. ସୋରିଷ ତେଲ (soriṣa tela) is mustard oil."
+    examples:
+      "ମୁଁ ତେଲ କିଣେ।": "I buy oil."
+      "ଘରେ ତେଲ ନାହିଁ।": "There is no oil at home."
+  "or-4230":
+    native: "potato"
+    notes:
+      "n1": "A potato. It has ଳ (ḷa), the retroflex l, and not ଲ (la)."
+    examples:
+      "ମୋତେ ଆଳୁ ଭଲ ଲାଗେ।":
+        native: "I like potatoes."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+      "ଆଳୁ ଶସ୍ତା।": "Potatoes are cheap."
+  "or-4231":
+    native: "onion"
+    notes:
+      "n1": "An onion. The word is the same for one onion or many."
+    examples:
+      "ମୁଁ ପିଆଜ କିଣେ।": "I buy onions."
+      "ପିଆଜ ମହଙ୍ଗା।": "Onions are expensive."
+  "or-4232":
+    native: "chilli"
+    notes:
+      "n1": "A chilli, the hot green or red pod. It is the same word as the name of Lanka."
+    examples:
+      "ଲଙ୍କା ଲାଲ।": "The chilli is red."
+      "ମୁଁ ଲଙ୍କା ଖାଏ ନାହିଁ।": "I do not eat chilli."
+  "or-4233":
+    native: "brinjal; aubergine"
+    notes:
+      "n1": "Brinjal, a vegetable used in many curries."
+    examples:
+      "ମୁଁ ବାଇଗଣ କିଣେ।": "I buy brinjal."
+      "ବାଇଗଣ ବଡ଼ ଅଛି।":
+        native: "The brinjal is big."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4234":
+    native: "tomato"
+    notes:
+      "n1": "A tomato. It is the English word, written in Odia."
+    examples:
+      "ଟମାଟୋ ଲାଲ।": "The tomato is red."
+      "ମୁଁ ଟମାଟୋ କିଣେ।": "I buy tomatoes."
+  "or-4235":
+    native: "carrot"
+    notes:
+      "n1": "A carrot."
+    examples:
+      "ଗାଜର ଲାଲ।": "The carrot is red."
+      "ମୋତେ ଗାଜର ଭଲ ଲାଗେ।":
+        native: "I like carrots."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4236":
+    native: "pumpkin"
+    notes:
+      "n1": "A pumpkin, cooked as a vegetable. Pumpkin is a common vegetable in Odisha."
+    examples:
+      "କଖାରୁ ବଡ଼।": "The pumpkin is big."
+      "ମୁଁ କଖାରୁ କିଣେ।": "I buy pumpkin."
+  "or-4237":
+    native: "spinach"
+    notes:
+      "n1": "Spinach, a leafy green. In Odisha leafy greens are called ଶାଗ (śāga)."
+    examples:
+      "ପାଳଙ୍ଗ ସବୁଜ।": "Spinach is green."
+      "ମୁଁ ପାଳଙ୍ଗ ଖାଏ।": "I eat spinach."
+  "or-4238":
+    native: "bottle gourd"
+    notes:
+      "n1": "A bottle gourd, a long pale green vegetable."
+    examples:
+      "ଅଲାବୁ ବଡ଼ ଅଛି।":
+        native: "The bottle gourd is big."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ଅଲାବୁ କିଣେ।": "I buy bottle gourd."
+  "or-4239":
+    native: "mustard"
+    notes:
+      "n1": "Mustard seed. ସୋରିଷ ତେଲ (soriṣa tela) is mustard oil, the oil of eastern India."
+    examples:
+      "ଘରେ ସୋରିଷ ଅଛି।":
+        native: "There is mustard at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ସୋରିଷ ତେଲ କିଣେ।": "I buy mustard oil."
+  "or-4240":
+    native: "cumin"
+    notes:
+      "n1": "Cumin seed. The ଜୀ (jī) has the long i sign."
+    examples:
+      "ଘରେ ଜୀରା ଅଛି।":
+        native: "There is cumin at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଜୀରା ଟିକିଏ ଦିଅ।": "Give me a little cumin."
+  "or-4241":
+    native: "turmeric"
+    notes:
+      "n1": "Turmeric, the formal word. In everyday speech it is called ହଳଦୀ (haḷadī)."
+    examples:
+      "ଘରେ ହରିଦ୍ରା ଅଛି।":
+        native: "There is turmeric at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ହରିଦ୍ରା ହଳଦିଆ।": "Turmeric is yellow."
+  "or-4242":
+    native: "clove"
+    notes:
+      "n1": "A clove, the spice."
+    examples:
+      "ଘରେ ଲବଙ୍ଗ ଅଛି।":
+        native: "There are cloves at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ଲବଙ୍ଗ କିଣେ।": "I buy cloves."
+  "or-4243":
+    native: "cardamom"
+    notes:
+      "n1": "Cardamom. It has ଳ (ḷa), the retroflex l, and goes into tea and sweets."
+    examples:
+      "ଚାରେ ଅଳାଇଚ ଦିଅ।": "Put cardamom in the tea."
+      "ଘରେ ଅଳାଇଚ ଅଛି।":
+        native: "There is cardamom at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4244":
+    native: "spice; spices"
+    notes:
+      "n1": "Spice, the mixture put in a dish. It stays the same for one or many."
+    examples:
+      "ଘରେ ମସଲା ଅଛି।":
+        native: "There are spices at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ମସଲା କିଣେ।": "I buy spices."
+  "or-4245":
+    native: "fruit"
+    notes:
+      "n1": "Fruit. Add ଗୁଡ଼ିକ (guṛika) for many: ଫଳଗୁଡ଼ିକ (phaḷaguṛika), the fruits."
+    examples:
+      "ମୁଁ ଫଳ ଖାଏ।": "I eat fruit."
+      "ଫଳ ମହଙ୍ଗା।": "Fruit is expensive."
+  "or-4246":
+    native: "mango"
+    notes:
+      "n1": "A mango. The sign ମ୍ବ (mba) joins m and b."
+    examples:
+      "ଆମ୍ବ ମିଠା।": "The mango is sweet."
+      "ମୋତେ ଆମ୍ବ ଭଲ ଲାଗେ।":
+        native: "I like mangoes."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4247":
+    native: "banana"
+    notes:
+      "n1": "A banana. Do not confuse it with କଳା (kaḷā), black, which is a different word."
+    examples:
+      "ମୁଁ କଦଳୀ ଖାଏ।": "I eat a banana."
+      "କଦଳୀ ହଳଦିଆ।": "The banana is yellow."
+  "or-4248":
+    native: "sugarcane"
+    notes:
+      "n1": "Sugarcane, chewed or pressed for its juice."
+    examples:
+      "ଆଖୁ ମିଠା।": "Sugarcane is sweet."
+      "ମୁଁ ଆଖୁ ଖାଏ।": "I eat sugarcane."
+  "or-4249":
+    native: "apple"
+    notes:
+      "n1": "An apple. The spelling ସେଉ (seu) is also seen."
+    examples:
+      "ସେଓ ଲାଲ।": "The apple is red."
+      "ସେଓ ମହଙ୍ଗା।": "Apples are expensive."
+  "or-4250":
+    native: "coconut"
+    notes:
+      "n1": "A coconut. ନଡ଼ିଆ ପାଣି (naṛiā pāṇi) is coconut water. It has ଡ଼ (ṛa), a flap."
+    examples:
+      "ନଡ଼ିଆ ପାଣି ଥଣ୍ଡା।": "Coconut water is cold."
+      "ମୁଁ ନଡ଼ିଆ କିଣେ।": "I buy a coconut."
+  "or-4251":
+    native: "grape"
+    notes:
+      "n1": "A grape. The word is the same for one or many."
+    examples:
+      "ଅଙ୍ଗୁର ମିଠା।": "Grapes are sweet."
+      "ମୁଁ ଅଙ୍ଗୁର କିଣେ।": "I buy grapes."
+  "or-4252":
+    native: "watermelon"
+    notes:
+      "n1": "A watermelon, eaten in the hot months."
+    examples:
+      "ତରଭୁଜ ବଡ଼।": "The watermelon is big."
+      "ତରଭୁଜ ମିଠା।": "Watermelon is sweet."
+  "or-4253":
+    native: "date (fruit)"
+    notes:
+      "n1": "A date, the fruit."
+    examples:
+      "ଖଜୁର ମିଠା।": "Dates are sweet."
+      "ମୁଁ ଖଜୁର କିଣେ।": "I buy dates."
+  "or-4254":
+    native: "cashew"
+    notes:
+      "n1": "A cashew nut. Cashew is grown in Odisha."
+    examples:
+      "କାଜୁ ମହଙ୍ଗା।": "Cashews are expensive."
+      "ମୁଁ କାଜୁ କିଣେ।": "I buy cashews."
+  "or-4255":
+    native: "orange (fruit)"
+    notes:
+      "n1": "An orange. It is also a girl's name."
+    examples:
+      "କମଳା ଖଟା।": "The orange is sour."
+      "ମୁଁ କମଳା କିଣେ।": "I buy oranges."
+  "or-4256":
+    native: "guava"
+    notes:
+      "n1": "A guava. It has ଡ଼ (ṛa), a flap."
+    examples:
+      "ପିଜୁଡ଼ି ମିଠା।": "The guava is sweet."
+      "ମୁଁ ପିଜୁଡ଼ି ଖାଏ।": "I eat guava."
+  "or-4257":
+    native: "papaya"
+    notes:
+      "n1": "A papaya. It is a long word made of two: ଅମୃତ (amruta), nectar, and ଭଣ୍ଡା (bhaṇḍā)."
+    examples:
+      "ଅମୃତଭଣ୍ଡା ଭଲ।": "Papaya is good."
+      "ମୁଁ ଅମୃତଭଣ୍ଡା ଖାଏ।": "I eat papaya."
+  "or-4258":
+    native: "pomegranate"
+    notes:
+      "n1": "A pomegranate. It has ଳ (ḷa), the retroflex l."
+    examples:
+      "ଡାଳିମ୍ବ ଲାଲ।": "The pomegranate is red."
+      "ମୋତେ ଡାଳିମ୍ବ ଭଲ ଲାଗେ।":
+        native: "I like pomegranates."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4259":
+    native: "tamarind"
+    notes:
+      "n1": "Tamarind, a sour pod used in curries."
+    examples:
+      "ତେନ୍ତୁଳି ଖଟା।": "Tamarind is sour."
+      "ଘରେ ତେନ୍ତୁଳି ଅଛି।":
+        native: "There is tamarind at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4260":
+    native: "lemon; lime"
+    notes:
+      "n1": "A lemon or a lime. The juice is put in water."
+    examples:
+      "ଲେମୁ ଖଟା।": "The lemon is sour."
+      "ଲେମୁ ପାଣି ଥଣ୍ଡା।": "Lemon water is cold."
+  "or-4261":
+    native: "pitha; rice cake"
+    notes:
+      "n1": "Pitha, rice-flour cakes made for festivals, steamed, fried or baked. Do not confuse the ଠ (ṭha) with ଥ (tha)."
+    examples:
+      "ମୁଁ ପିଠା ଖାଏ।": "I eat pitha."
+      "ମା ପିଠା ରାନ୍ଧନ୍ତି।": "Mother makes pitha."
+  "or-4262":
+    native: "manda (a steamed rice-flour cake)"
+    notes:
+      "n1": "A steamed cake, one of the pithas, filled with coconut and jaggery. The ଣ୍ଡ (ṇḍa) joins ṇ and ḍ."
+    examples:
+      "ମଣ୍ଡା ଗରମ ଅଛି।":
+        native: "The manda is hot."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୋତେ ମଣ୍ଡା ଭଲ ଲାଗେ।":
+        native: "I like manda."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+  "or-4263":
+    native: "kheer; rice pudding"
+    notes:
+      "n1": "A sweet pudding of rice cooked in milk with sugar, made for festivals."
+    examples:
+      "ମୋତେ ଖିରି ଭଲ ଲାଗେ।":
+        native: "I like kheer."
+        bases:
+          "ଲାଗେ": "to feel; to seem (used to say you like something)"
+      "ଖିରି ମିଠା।": "Kheer is sweet."
+  "or-4264":
+    native: "papad"
+    notes:
+      "n1": "A thin crisp disc of lentil flour, fried or roasted. It has ଡ଼ (ṛa), a flap."
+    examples:
+      "ମୁଁ ପାପଡ଼ ଖାଏ।": "I eat papad."
+      "ପାପଡ଼ ଗରମ ଅଛି।":
+        native: "The papad is hot."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4265":
+    native: "samosa"
+    notes:
+      "n1": "A samosa, a fried pastry with a filling of potato."
+    examples:
+      "ମୁଁ ସିଙ୍ଗଡ଼ା କିଣେ।": "I buy a samosa."
+      "ସିଙ୍ଗଡ଼ା ଗରମ।": "The samosa is hot."
+  "or-4266":
+    native: "breakfast; a light meal"
+    notes:
+      "n1": "Breakfast, or a light snack at any time. The ଳ (ḷa) is the retroflex l."
+    examples:
+      "ମୁଁ ସକାଳେ ଜଳଖିଆ ଖାଏ।": "I eat breakfast in the morning."
+      "ଜଳଖିଆ ଭଲ।": "The breakfast is good."
+  "or-4267":
+    native: "food"
+    notes:
+      "n1": "Food in general, the formal word. ଖାଦ୍ୟ (khādya) is more careful than ଭାତ (bhāta), which also means a meal."
+    examples:
+      "ଏହା ଭଲ ଖାଦ୍ୟ।": "This is good food."
+      "ଘରେ ଖାଦ୍ୟ ଅଛି।":
+        native: "There is food at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4268":
+    native: "taste; flavour"
+    notes:
+      "n1": "Taste. The first letter joins ସ (sa) and ୱ (wa): ସ୍ୱ (swa)."
+    examples:
+      "ଏହାର ସ୍ୱାଦ ଭଲ।": "The taste of this is good."
+      "ସ୍ୱାଦ ମିଠା।": "The taste is sweet."
+  "or-4269":
+    native: "hunger"
+    notes:
+      "n1": "Hunger. To say you are hungry the verb ଲାଗିବା (lāgibā) is used: ମୋତେ ଭୋକ ଲାଗୁଛି (mote bhoka lāguchi), hunger is felt by me. The adjective ଭୋକିଲା (bhokilā) is also taught."
+    examples:
+      "ମୋତେ ଭୋକ ଲାଗୁଛି।":
+        native: "I am hungry."
+        bases:
+          "ଲାଗୁଛି": "to stick"
+      "ମୋ ଭାଇକୁ ଭୋକ ଲାଗୁଛି।":
+        native: "My brother is hungry."
+        bases:
+          "ଲାଗୁଛି": "to stick"
+  "or-4270":
+    native: "thirst"
+    notes:
+      "n1": "Thirst. It is used with ଲାଗିବା (lāgibā) like ଭୋକ (bhoka): ମୋତେ ଶୋଷ ଲାଗୁଛି (mote śoṣa lāguchi), I am thirsty."
+    examples:
+      "ମୋତେ ଶୋଷ ଲାଗୁଛି।":
+        native: "I am thirsty."
+        bases:
+          "ଲାଗୁଛି": "to stick"
+      "ମୋ ଭଉଣୀକୁ ଶୋଷ ଲାଗୁଛି।":
+        native: "My sister is thirsty."
+        bases:
+          "ଲାଗୁଛି": "to stick"
+  "or-4271":
+    native: "tea"
+    notes:
+      "n1": "Tea, the drink. It comes after ଗୋଟିଏ (goṭie) to order one: ଗୋଟିଏ ଚା (goṭie cā) is one tea, as in the phrasebook."
+    examples:
+      "ମୁଁ ଚା ପିଏ।": "I drink tea."
+      "ଆଉ ଚା ଦିଅନ୍ତୁ।": "Please give me more tea."
+  "or-4272":
+    native: "juice"
+    notes:
+      "n1": "Juice. It is put after the fruit: ଆମ୍ବ ରସ (āmba rasa) is mango juice."
+    examples:
+      "ଆମ୍ବ ରସ ମିଠା।": "Mango juice is sweet."
+      "ମୁଁ ରସ ପିଏ।": "I drink juice."
+  "or-4273":
+    native: "water (formal)"
+    notes:
+      "n1": "Water, the formal word, used in writing and in speeches. In everyday speech use ପାଣି (pāṇi)."
+    examples:
+      "ଜଳ ଥଣ୍ଡା।": "The water is cold."
+      "ମୁଁ ଜଳ ପିଏ।": "I drink water."

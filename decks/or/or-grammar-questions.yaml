@@ -1,0 +1,2631 @@
+schema: 1
+id: "or-grammar-questions"
+part: "core"
+kind: "grammar"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["which", "how-many", "where", "price"]
+  entries:
+    - lemma: "ମା"
+      key: "ma"
+      reading: "mā"
+      ipa: "ma"
+      forms:
+        "which": "କେଉଁ ମା"
+        "how-many": "କେତେ ମା"
+        "where": "ମା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ mā"
+        "how-many": "kete mā"
+        "where": "mā keũṭhi"
+      ipas:
+        "which": "keũ ma"
+        "how-many": "ket̪e ma"
+        "where": "ma keũʈʰi"
+    - lemma: "ବାପା"
+      key: "bapa"
+      reading: "bāpā"
+      ipa: "bapa"
+      forms:
+        "which": "କେଉଁ ବାପା"
+        "how-many": "କେତେ ବାପା"
+        "where": "ବାପା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bāpā"
+        "how-many": "kete bāpā"
+        "where": "bāpā keũṭhi"
+      ipas:
+        "which": "keũ bapa"
+        "how-many": "ket̪e bapa"
+        "where": "bapa keũʈʰi"
+    - lemma: "ଭାଇ"
+      key: "bhai"
+      reading: "bhāi"
+      ipa: "bʱai"
+      forms:
+        "which": "କେଉଁ ଭାଇ"
+        "how-many": "କେତେ ଭାଇ"
+        "where": "ଭାଇ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bhāi"
+        "how-many": "kete bhāi"
+        "where": "bhāi keũṭhi"
+      ipas:
+        "which": "keũ bʱai"
+        "how-many": "ket̪e bʱai"
+        "where": "bʱai keũʈʰi"
+    - lemma: "ଭଉଣୀ"
+      key: "bhauni"
+      reading: "bhauṇī"
+      ipa: "bʱɔuɳi"
+      forms:
+        "which": "କେଉଁ ଭଉଣୀ"
+        "how-many": "କେତେ ଭଉଣୀ"
+        "where": "ଭଉଣୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bhauṇī"
+        "how-many": "kete bhauṇī"
+        "where": "bhauṇī keũṭhi"
+      ipas:
+        "which": "keũ bʱɔuɳi"
+        "how-many": "ket̪e bʱɔuɳi"
+        "where": "bʱɔuɳi keũʈʰi"
+    - lemma: "ପୁଅ"
+      key: "pua"
+      reading: "pua"
+      ipa: "puɔ"
+      forms:
+        "which": "କେଉଁ ପୁଅ"
+        "how-many": "କେତେ ପୁଅ"
+        "where": "ପୁଅ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ pua"
+        "how-many": "kete pua"
+        "where": "pua keũṭhi"
+      ipas:
+        "which": "keũ puɔ"
+        "how-many": "ket̪e puɔ"
+        "where": "puɔ keũʈʰi"
+    - lemma: "ଝିଅ"
+      key: "jhia"
+      reading: "jhia"
+      ipa: "d͡ʒʱiɔ"
+      forms:
+        "which": "କେଉଁ ଝିଅ"
+        "how-many": "କେତେ ଝିଅ"
+        "where": "ଝିଅ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ jhia"
+        "how-many": "kete jhia"
+        "where": "jhia keũṭhi"
+      ipas:
+        "which": "keũ d͡ʒʱiɔ"
+        "how-many": "ket̪e d͡ʒʱiɔ"
+        "where": "d͡ʒʱiɔ keũʈʰi"
+    - lemma: "ସ୍ୱାମୀ"
+      key: "swami"
+      reading: "swāmī"
+      ipa: "swami"
+      forms:
+        "which": "କେଉଁ ସ୍ୱାମୀ"
+        "how-many": "କେତେ ସ୍ୱାମୀ"
+        "where": "ସ୍ୱାମୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ swāmī"
+        "how-many": "kete swāmī"
+        "where": "swāmī keũṭhi"
+      ipas:
+        "which": "keũ swami"
+        "how-many": "ket̪e swami"
+        "where": "swami keũʈʰi"
+    - lemma: "ସ୍ତ୍ରୀ"
+      key: "stri"
+      reading: "strī"
+      ipa: "st̪ɾi"
+      forms:
+        "which": "କେଉଁ ସ୍ତ୍ରୀ"
+        "how-many": "କେତେ ସ୍ତ୍ରୀ"
+        "where": "ସ୍ତ୍ରୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ strī"
+        "how-many": "kete strī"
+        "where": "strī keũṭhi"
+      ipas:
+        "which": "keũ st̪ɾi"
+        "how-many": "ket̪e st̪ɾi"
+        "where": "st̪ɾi keũʈʰi"
+    - lemma: "ପରିବାର"
+      key: "paribara"
+      reading: "paribāra"
+      ipa: "pɔɾibaɾɔ"
+      forms:
+        "which": "କେଉଁ ପରିବାର"
+        "how-many": "କେତେ ପରିବାର"
+        "where": "ପରିବାର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ paribāra"
+        "how-many": "kete paribāra"
+        "where": "paribāra keũṭhi"
+      ipas:
+        "which": "keũ pɔɾibaɾɔ"
+        "how-many": "ket̪e pɔɾibaɾɔ"
+        "where": "pɔɾibaɾɔ keũʈʰi"
+    - lemma: "ପିଲା"
+      key: "pila"
+      reading: "pilā"
+      ipa: "pila"
+      forms:
+        "which": "କେଉଁ ପିଲା"
+        "how-many": "କେତେ ପିଲା"
+        "where": "ପିଲା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ pilā"
+        "how-many": "kete pilā"
+        "where": "pilā keũṭhi"
+      ipas:
+        "which": "keũ pila"
+        "how-many": "ket̪e pila"
+        "where": "pila keũʈʰi"
+    - lemma: "ଆଈ"
+      key: "ai"
+      reading: "āī"
+      ipa: "ai"
+      forms:
+        "which": "କେଉଁ ଆଈ"
+        "how-many": "କେତେ ଆଈ"
+        "where": "ଆଈ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ āī"
+        "how-many": "kete āī"
+        "where": "āī keũṭhi"
+      ipas:
+        "which": "keũ ai"
+        "how-many": "ket̪e ai"
+        "where": "ai keũʈʰi"
+    - lemma: "ଅଜା"
+      key: "aja"
+      reading: "ajā"
+      ipa: "ɔd͡ʒa"
+      forms:
+        "which": "କେଉଁ ଅଜା"
+        "how-many": "କେତେ ଅଜା"
+        "where": "ଅଜା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ ajā"
+        "how-many": "kete ajā"
+        "where": "ajā keũṭhi"
+      ipas:
+        "which": "keũ ɔd͡ʒa"
+        "how-many": "ket̪e ɔd͡ʒa"
+        "where": "ɔd͡ʒa keũʈʰi"
+    - lemma: "ନାତି"
+      key: "nati"
+      reading: "nāti"
+      ipa: "n̪at̪i"
+      forms:
+        "which": "କେଉଁ ନାତି"
+        "how-many": "କେତେ ନାତି"
+        "where": "ନାତି କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ nāti"
+        "how-many": "kete nāti"
+        "where": "nāti keũṭhi"
+      ipas:
+        "which": "keũ n̪at̪i"
+        "how-many": "ket̪e n̪at̪i"
+        "where": "n̪at̪i keũʈʰi"
+    - lemma: "ନାତୁଣୀ"
+      key: "natuni"
+      reading: "nātuṇī"
+      ipa: "n̪at̪uɳi"
+      forms:
+        "which": "କେଉଁ ନାତୁଣୀ"
+        "how-many": "କେତେ ନାତୁଣୀ"
+        "where": "ନାତୁଣୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ nātuṇī"
+        "how-many": "kete nātuṇī"
+        "where": "nātuṇī keũṭhi"
+      ipas:
+        "which": "keũ n̪at̪uɳi"
+        "how-many": "ket̪e n̪at̪uɳi"
+        "where": "n̪at̪uɳi keũʈʰi"
+    - lemma: "ମାମୁଁ"
+      key: "mamu"
+      reading: "māmũ"
+      ipa: "mamũ"
+      forms:
+        "which": "କେଉଁ ମାମୁଁ"
+        "how-many": "କେତେ ମାମୁଁ"
+        "where": "ମାମୁଁ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ māmũ"
+        "how-many": "kete māmũ"
+        "where": "māmũ keũṭhi"
+      ipas:
+        "which": "keũ mamũ"
+        "how-many": "ket̪e mamũ"
+        "where": "mamũ keũʈʰi"
+    - lemma: "ମାଉସୀ"
+      key: "mausi"
+      reading: "māusī"
+      ipa: "mausi"
+      forms:
+        "which": "କେଉଁ ମାଉସୀ"
+        "how-many": "କେତେ ମାଉସୀ"
+        "where": "ମାଉସୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ māusī"
+        "how-many": "kete māusī"
+        "where": "māusī keũṭhi"
+      ipas:
+        "which": "keũ mausi"
+        "how-many": "ket̪e mausi"
+        "where": "mausi keũʈʰi"
+    - lemma: "ମଉସା"
+      key: "mausa"
+      reading: "mausā"
+      ipa: "mɔusa"
+      forms:
+        "which": "କେଉଁ ମଉସା"
+        "how-many": "କେତେ ମଉସା"
+        "where": "ମଉସା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ mausā"
+        "how-many": "kete mausā"
+        "where": "mausā keũṭhi"
+      ipas:
+        "which": "keũ mɔusa"
+        "how-many": "ket̪e mɔusa"
+        "where": "mɔusa keũʈʰi"
+    - lemma: "ପିଉସୀ"
+      key: "piusi"
+      reading: "piusī"
+      ipa: "piusi"
+      forms:
+        "which": "କେଉଁ ପିଉସୀ"
+        "how-many": "କେତେ ପିଉସୀ"
+        "where": "ପିଉସୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ piusī"
+        "how-many": "kete piusī"
+        "where": "piusī keũṭhi"
+      ipas:
+        "which": "keũ piusi"
+        "how-many": "ket̪e piusi"
+        "where": "piusi keũʈʰi"
+    - lemma: "ପିଉସା"
+      key: "piusa"
+      reading: "piusā"
+      ipa: "piusa"
+      forms:
+        "which": "କେଉଁ ପିଉସା"
+        "how-many": "କେତେ ପିଉସା"
+        "where": "ପିଉସା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ piusā"
+        "how-many": "kete piusā"
+        "where": "piusā keũṭhi"
+      ipas:
+        "which": "keũ piusa"
+        "how-many": "ket̪e piusa"
+        "where": "piusa keũʈʰi"
+    - lemma: "ଭାଉଜ"
+      key: "bhauja"
+      reading: "bhāuja"
+      ipa: "bʱaud͡ʒɔ"
+      forms:
+        "which": "କେଉଁ ଭାଉଜ"
+        "how-many": "କେତେ ଭାଉଜ"
+        "where": "ଭାଉଜ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bhāuja"
+        "how-many": "kete bhāuja"
+        "where": "bhāuja keũṭhi"
+      ipas:
+        "which": "keũ bʱaud͡ʒɔ"
+        "how-many": "ket̪e bʱaud͡ʒɔ"
+        "where": "bʱaud͡ʒɔ keũʈʰi"
+    - lemma: "ଶ୍ୱଶୁର"
+      key: "swasura"
+      reading: "śwaśura"
+      ipa: "swɔsuɾɔ"
+      forms:
+        "which": "କେଉଁ ଶ୍ୱଶୁର"
+        "how-many": "କେତେ ଶ୍ୱଶୁର"
+        "where": "ଶ୍ୱଶୁର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ śwaśura"
+        "how-many": "kete śwaśura"
+        "where": "śwaśura keũṭhi"
+      ipas:
+        "which": "keũ swɔsuɾɔ"
+        "how-many": "ket̪e swɔsuɾɔ"
+        "where": "swɔsuɾɔ keũʈʰi"
+    - lemma: "ଜ୍ୱାଇଁ"
+      key: "jwai"
+      reading: "jwāĩ"
+      ipa: "d͡ʒwaĩ"
+      forms:
+        "which": "କେଉଁ ଜ୍ୱାଇଁ"
+        "how-many": "କେତେ ଜ୍ୱାଇଁ"
+        "where": "ଜ୍ୱାଇଁ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ jwāĩ"
+        "how-many": "kete jwāĩ"
+        "where": "jwāĩ keũṭhi"
+      ipas:
+        "which": "keũ d͡ʒwaĩ"
+        "how-many": "ket̪e d͡ʒwaĩ"
+        "where": "d͡ʒwaĩ keũʈʰi"
+    - lemma: "ବଧୂ"
+      key: "badhu"
+      reading: "badhū"
+      ipa: "bɔd̪ʱu"
+      forms:
+        "which": "କେଉଁ ବଧୂ"
+        "how-many": "କେତେ ବଧୂ"
+        "where": "ବଧୂ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ badhū"
+        "how-many": "kete badhū"
+        "where": "badhū keũṭhi"
+      ipas:
+        "which": "keũ bɔd̪ʱu"
+        "how-many": "ket̪e bɔd̪ʱu"
+        "where": "bɔd̪ʱu keũʈʰi"
+    - lemma: "ମିତ"
+      key: "mita"
+      reading: "mita"
+      ipa: "mit̪ɔ"
+      forms:
+        "which": "କେଉଁ ମିତ"
+        "how-many": "କେତେ ମିତ"
+        "where": "ମିତ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ mita"
+        "how-many": "kete mita"
+        "where": "mita keũṭhi"
+      ipas:
+        "which": "keũ mit̪ɔ"
+        "how-many": "ket̪e mit̪ɔ"
+        "where": "mit̪ɔ keũʈʰi"
+    - lemma: "ଶିକ୍ଷକ"
+      key: "siksaka"
+      reading: "śikṣaka"
+      ipa: "siksɔkɔ"
+      forms:
+        "which": "କେଉଁ ଶିକ୍ଷକ"
+        "how-many": "କେତେ ଶିକ୍ଷକ"
+        "where": "ଶିକ୍ଷକ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ śikṣaka"
+        "how-many": "kete śikṣaka"
+        "where": "śikṣaka keũṭhi"
+      ipas:
+        "which": "keũ siksɔkɔ"
+        "how-many": "ket̪e siksɔkɔ"
+        "where": "siksɔkɔ keũʈʰi"
+    - lemma: "ମାଷ୍ଟର"
+      key: "mastara"
+      reading: "māṣṭara"
+      ipa: "masʈɔɾɔ"
+      forms:
+        "which": "କେଉଁ ମାଷ୍ଟର"
+        "how-many": "କେତେ ମାଷ୍ଟର"
+        "where": "ମାଷ୍ଟର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ māṣṭara"
+        "how-many": "kete māṣṭara"
+        "where": "māṣṭara keũṭhi"
+      ipas:
+        "which": "keũ masʈɔɾɔ"
+        "how-many": "ket̪e masʈɔɾɔ"
+        "where": "masʈɔɾɔ keũʈʰi"
+    - lemma: "ଛାତ୍ର"
+      key: "chatra"
+      reading: "chātra"
+      ipa: "t͡ʃʰat̪ɾɔ"
+      forms:
+        "which": "କେଉଁ ଛାତ୍ର"
+        "how-many": "କେତେ ଛାତ୍ର"
+        "where": "ଛାତ୍ର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ chātra"
+        "how-many": "kete chātra"
+        "where": "chātra keũṭhi"
+      ipas:
+        "which": "keũ t͡ʃʰat̪ɾɔ"
+        "how-many": "ket̪e t͡ʃʰat̪ɾɔ"
+        "where": "t͡ʃʰat̪ɾɔ keũʈʰi"
+    - lemma: "ଛାତ୍ରୀ"
+      key: "chatri"
+      reading: "chātrī"
+      ipa: "t͡ʃʰat̪ɾi"
+      forms:
+        "which": "କେଉଁ ଛାତ୍ରୀ"
+        "how-many": "କେତେ ଛାତ୍ରୀ"
+        "where": "ଛାତ୍ରୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ chātrī"
+        "how-many": "kete chātrī"
+        "where": "chātrī keũṭhi"
+      ipas:
+        "which": "keũ t͡ʃʰat̪ɾi"
+        "how-many": "ket̪e t͡ʃʰat̪ɾi"
+        "where": "t͡ʃʰat̪ɾi keũʈʰi"
+    - lemma: "ଡାକ୍ତର"
+      key: "daktara"
+      reading: "ḍāktara"
+      ipa: "ɖakt̪ɔɾɔ"
+      forms:
+        "which": "କେଉଁ ଡାକ୍ତର"
+        "how-many": "କେତେ ଡାକ୍ତର"
+        "where": "ଡାକ୍ତର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ ḍāktara"
+        "how-many": "kete ḍāktara"
+        "where": "ḍāktara keũṭhi"
+      ipas:
+        "which": "keũ ɖakt̪ɔɾɔ"
+        "how-many": "ket̪e ɖakt̪ɔɾɔ"
+        "where": "ɖakt̪ɔɾɔ keũʈʰi"
+    - lemma: "ପୁଲିସ୍"
+      key: "pulis"
+      reading: "pulis"
+      ipa: "pulis"
+      forms:
+        "which": "କେଉଁ ପୁଲିସ୍"
+        "how-many": "କେତେ ପୁଲିସ୍"
+        "where": "ପୁଲିସ୍ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ pulis"
+        "how-many": "kete pulis"
+        "where": "pulis keũṭhi"
+      ipas:
+        "which": "keũ pulis"
+        "how-many": "ket̪e pulis"
+        "where": "pulis keũʈʰi"
+    - lemma: "ଦୋକାନି"
+      key: "dokani"
+      reading: "dokāni"
+      ipa: "d̪okan̪i"
+      forms:
+        "which": "କେଉଁ ଦୋକାନି"
+        "how-many": "କେତେ ଦୋକାନି"
+        "where": "ଦୋକାନି କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ dokāni"
+        "how-many": "kete dokāni"
+        "where": "dokāni keũṭhi"
+      ipas:
+        "which": "keũ d̪okan̪i"
+        "how-many": "ket̪e d̪okan̪i"
+        "where": "d̪okan̪i keũʈʰi"
+    - lemma: "ଶିକାରୀ"
+      key: "sikari"
+      reading: "śikārī"
+      ipa: "sikaɾi"
+      forms:
+        "which": "କେଉଁ ଶିକାରୀ"
+        "how-many": "କେତେ ଶିକାରୀ"
+        "where": "ଶିକାରୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ śikārī"
+        "how-many": "kete śikārī"
+        "where": "śikārī keũṭhi"
+      ipas:
+        "which": "keũ sikaɾi"
+        "how-many": "ket̪e sikaɾi"
+        "where": "sikaɾi keũʈʰi"
+    - lemma: "ହଳିଆ"
+      key: "halia"
+      reading: "haḷiā"
+      ipa: "ɦɔɭia"
+      forms:
+        "which": "କେଉଁ ହଳିଆ"
+        "how-many": "କେତେ ହଳିଆ"
+        "where": "ହଳିଆ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ haḷiā"
+        "how-many": "kete haḷiā"
+        "where": "haḷiā keũṭhi"
+      ipas:
+        "which": "keũ ɦɔɭia"
+        "how-many": "ket̪e ɦɔɭia"
+        "where": "ɦɔɭia keũʈʰi"
+    - lemma: "କାଠୁରିଆ"
+      key: "kathuria"
+      reading: "kāṭhuriā"
+      ipa: "kaʈʰuɾia"
+      forms:
+        "which": "କେଉଁ କାଠୁରିଆ"
+        "how-many": "କେତେ କାଠୁରିଆ"
+        "where": "କାଠୁରିଆ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ kāṭhuriā"
+        "how-many": "kete kāṭhuriā"
+        "where": "kāṭhuriā keũṭhi"
+      ipas:
+        "which": "keũ kaʈʰuɾia"
+        "how-many": "ket̪e kaʈʰuɾia"
+        "where": "kaʈʰuɾia keũʈʰi"
+    - lemma: "ଡାକବାଲା"
+      key: "dakabala"
+      reading: "ḍākabālā"
+      ipa: "ɖakɔbala"
+      forms:
+        "which": "କେଉଁ ଡାକବାଲା"
+        "how-many": "କେତେ ଡାକବାଲା"
+        "where": "ଡାକବାଲା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ ḍākabālā"
+        "how-many": "kete ḍākabālā"
+        "where": "ḍākabālā keũṭhi"
+      ipas:
+        "which": "keũ ɖakɔbala"
+        "how-many": "ket̪e ɖakɔbala"
+        "where": "ɖakɔbala keũʈʰi"
+    - lemma: "ଗାଡ଼ିବାଲା"
+      key: "garibala"
+      reading: "gāṛibālā"
+      ipa: "ɡaɽibala"
+      forms:
+        "which": "କେଉଁ ଗାଡ଼ିବାଲା"
+        "how-many": "କେତେ ଗାଡ଼ିବାଲା"
+        "where": "ଗାଡ଼ିବାଲା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ gāṛibālā"
+        "how-many": "kete gāṛibālā"
+        "where": "gāṛibālā keũṭhi"
+      ipas:
+        "which": "keũ ɡaɽibala"
+        "how-many": "ket̪e ɡaɽibala"
+        "where": "ɡaɽibala keũʈʰi"
+    - lemma: "ବିଜ୍ଞାନୀ"
+      key: "bijnani"
+      reading: "bijñānī"
+      ipa: "bid͡ʒn̪an̪i"
+      forms:
+        "which": "କେଉଁ ବିଜ୍ଞାନୀ"
+        "how-many": "କେତେ ବିଜ୍ଞାନୀ"
+        "where": "ବିଜ୍ଞାନୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bijñānī"
+        "how-many": "kete bijñānī"
+        "where": "bijñānī keũṭhi"
+      ipas:
+        "which": "keũ bid͡ʒn̪an̪i"
+        "how-many": "ket̪e bid͡ʒn̪an̪i"
+        "where": "bid͡ʒn̪an̪i keũʈʰi"
+    - lemma: "ଅଧ୍ୟାପକ"
+      key: "adhyapaka"
+      reading: "adhyāpaka"
+      ipa: "ɔd̪ʱjapɔkɔ"
+      forms:
+        "which": "କେଉଁ ଅଧ୍ୟାପକ"
+        "how-many": "କେତେ ଅଧ୍ୟାପକ"
+        "where": "ଅଧ୍ୟାପକ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ adhyāpaka"
+        "how-many": "kete adhyāpaka"
+        "where": "adhyāpaka keũṭhi"
+      ipas:
+        "which": "keũ ɔd̪ʱjapɔkɔ"
+        "how-many": "ket̪e ɔd̪ʱjapɔkɔ"
+        "where": "ɔd̪ʱjapɔkɔ keũʈʰi"
+    - lemma: "ଚାଷୀ"
+      key: "casi"
+      reading: "cāṣī"
+      ipa: "t͡ʃasi"
+      forms:
+        "which": "କେଉଁ ଚାଷୀ"
+        "how-many": "କେତେ ଚାଷୀ"
+        "where": "ଚାଷୀ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ cāṣī"
+        "how-many": "kete cāṣī"
+        "where": "cāṣī keũṭhi"
+      ipas:
+        "which": "keũ t͡ʃasi"
+        "how-many": "ket̪e t͡ʃasi"
+        "where": "t͡ʃasi keũʈʰi"
+    - lemma: "ନର୍ସ"
+      key: "narsa"
+      reading: "narsa"
+      ipa: "n̪ɔɾsɔ"
+      forms:
+        "which": "କେଉଁ ନର୍ସ"
+        "how-many": "କେତେ ନର୍ସ"
+        "where": "ନର୍ସ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ narsa"
+        "how-many": "kete narsa"
+        "where": "narsa keũṭhi"
+      ipas:
+        "which": "keũ n̪ɔɾsɔ"
+        "how-many": "ket̪e n̪ɔɾsɔ"
+        "where": "n̪ɔɾsɔ keũʈʰi"
+    - lemma: "ବିକାଳି"
+      key: "bikali"
+      reading: "bikāḷi"
+      ipa: "bikaɭi"
+      forms:
+        "which": "କେଉଁ ବିକାଳି"
+        "how-many": "କେତେ ବିକାଳି"
+        "where": "ବିକାଳି କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bikāḷi"
+        "how-many": "kete bikāḷi"
+        "where": "bikāḷi keũṭhi"
+      ipas:
+        "which": "keũ bikaɭi"
+        "how-many": "ket̪e bikaɭi"
+        "where": "bikaɭi keũʈʰi"
+    - lemma: "ବଣିଜାର"
+      key: "banijara"
+      reading: "baṇijāra"
+      ipa: "bɔɳid͡ʒaɾɔ"
+      forms:
+        "which": "କେଉଁ ବଣିଜାର"
+        "how-many": "କେତେ ବଣିଜାର"
+        "where": "ବଣିଜାର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ baṇijāra"
+        "how-many": "kete baṇijāra"
+        "where": "baṇijāra keũṭhi"
+      ipas:
+        "which": "keũ bɔɳid͡ʒaɾɔ"
+        "how-many": "ket̪e bɔɳid͡ʒaɾɔ"
+        "where": "bɔɳid͡ʒaɾɔ keũʈʰi"
+    - lemma: "ହାଟୁଆ"
+      key: "hatua"
+      reading: "hāṭuā"
+      ipa: "ɦaʈua"
+      forms:
+        "which": "କେଉଁ ହାଟୁଆ"
+        "how-many": "କେତେ ହାଟୁଆ"
+        "where": "ହାଟୁଆ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ hāṭuā"
+        "how-many": "kete hāṭuā"
+        "where": "hāṭuā keũṭhi"
+      ipas:
+        "which": "keũ ɦaʈua"
+        "how-many": "ket̪e ɦaʈua"
+        "where": "ɦaʈua keũʈʰi"
+    - lemma: "ଗ୍ରାହକ"
+      key: "grahaka"
+      reading: "grāhaka"
+      ipa: "ɡɾaɦɔkɔ"
+      forms:
+        "which": "କେଉଁ ଗ୍ରାହକ"
+        "how-many": "କେତେ ଗ୍ରାହକ"
+        "where": "ଗ୍ରାହକ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ grāhaka"
+        "how-many": "kete grāhaka"
+        "where": "grāhaka keũṭhi"
+      ipas:
+        "which": "keũ ɡɾaɦɔkɔ"
+        "how-many": "ket̪e ɡɾaɦɔkɔ"
+        "where": "ɡɾaɦɔkɔ keũʈʰi"
+    - lemma: "ଲୋକ"
+      key: "loka"
+      reading: "loka"
+      ipa: "lokɔ"
+      forms:
+        "which": "କେଉଁ ଲୋକ"
+        "how-many": "କେତେ ଲୋକ"
+        "where": "ଲୋକ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ loka"
+        "how-many": "kete loka"
+        "where": "loka keũṭhi"
+      ipas:
+        "which": "keũ lokɔ"
+        "how-many": "ket̪e lokɔ"
+        "where": "lokɔ keũʈʰi"
+    - lemma: "ଘର"
+      key: "ghara"
+      reading: "ghara"
+      ipa: "ɡʱɔɾɔ"
+      forms:
+        "which": "କେଉଁ ଘର"
+        "how-many": "କେତେ ଘର"
+        "where": "ଘର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ ghara"
+        "how-many": "kete ghara"
+        "where": "ghara keũṭhi"
+      ipas:
+        "which": "keũ ɡʱɔɾɔ"
+        "how-many": "ket̪e ɡʱɔɾɔ"
+        "where": "ɡʱɔɾɔ keũʈʰi"
+    - lemma: "ଗାଁ"
+      key: "gam"
+      reading: "gām̐"
+      ipa: "ɡã"
+      forms:
+        "which": "କେଉଁ ଗାଁ"
+        "how-many": "କେତେ ଗାଁ"
+        "where": "ଗାଁ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ gām̐"
+        "how-many": "kete gām̐"
+        "where": "gām̐ keũṭhi"
+      ipas:
+        "which": "keũ ɡã"
+        "how-many": "ket̪e ɡã"
+        "where": "ɡã keũʈʰi"
+    - lemma: "ସହର"
+      key: "sahara"
+      reading: "sahara"
+      ipa: "sɔɦɔɾɔ"
+      forms:
+        "which": "କେଉଁ ସହର"
+        "how-many": "କେତେ ସହର"
+        "where": "ସହର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ sahara"
+        "how-many": "kete sahara"
+        "where": "sahara keũṭhi"
+      ipas:
+        "which": "keũ sɔɦɔɾɔ"
+        "how-many": "ket̪e sɔɦɔɾɔ"
+        "where": "sɔɦɔɾɔ keũʈʰi"
+    - lemma: "ଦେଶ"
+      key: "desa"
+      reading: "deśa"
+      ipa: "d̪esɔ"
+      forms:
+        "which": "କେଉଁ ଦେଶ"
+        "how-many": "କେତେ ଦେଶ"
+        "where": "ଦେଶ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ deśa"
+        "how-many": "kete deśa"
+        "where": "deśa keũṭhi"
+      ipas:
+        "which": "keũ d̪esɔ"
+        "how-many": "ket̪e d̪esɔ"
+        "where": "d̪esɔ keũʈʰi"
+    - lemma: "ଅଫିସ୍"
+      key: "aphis"
+      reading: "aphis"
+      ipa: "ɔpʰis"
+      forms:
+        "which": "କେଉଁ ଅଫିସ୍"
+        "how-many": "କେତେ ଅଫିସ୍"
+        "where": "ଅଫିସ୍ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ aphis"
+        "how-many": "kete aphis"
+        "where": "aphis keũṭhi"
+      ipas:
+        "which": "keũ ɔpʰis"
+        "how-many": "ket̪e ɔpʰis"
+        "where": "ɔpʰis keũʈʰi"
+    - lemma: "ଦୋକାନ"
+      key: "dokana"
+      reading: "dokāna"
+      ipa: "d̪okan̪ɔ"
+      forms:
+        "which": "କେଉଁ ଦୋକାନ"
+        "how-many": "କେତେ ଦୋକାନ"
+        "where": "ଦୋକାନ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ dokāna"
+        "how-many": "kete dokāna"
+        "where": "dokāna keũṭhi"
+      ipas:
+        "which": "keũ d̪okan̪ɔ"
+        "how-many": "ket̪e d̪okan̪ɔ"
+        "where": "d̪okan̪ɔ keũʈʰi"
+    - lemma: "ବିଦ୍ୟାଳୟ"
+      key: "bidyalaya"
+      reading: "bidyāḷaya"
+      ipa: "bid̪jaɭɔjɔ"
+      forms:
+        "which": "କେଉଁ ବିଦ୍ୟାଳୟ"
+        "how-many": "କେତେ ବିଦ୍ୟାଳୟ"
+        "where": "ବିଦ୍ୟାଳୟ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bidyāḷaya"
+        "how-many": "kete bidyāḷaya"
+        "where": "bidyāḷaya keũṭhi"
+      ipas:
+        "which": "keũ bid̪jaɭɔjɔ"
+        "how-many": "ket̪e bid̪jaɭɔjɔ"
+        "where": "bid̪jaɭɔjɔ keũʈʰi"
+    - lemma: "ବ୍ୟାଙ୍କ୍"
+      key: "byank"
+      reading: "byāṅk"
+      ipa: "bjaŋk"
+      forms:
+        "which": "କେଉଁ ବ୍ୟାଙ୍କ୍"
+        "how-many": "କେତେ ବ୍ୟାଙ୍କ୍"
+        "where": "ବ୍ୟାଙ୍କ୍ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ byāṅk"
+        "how-many": "kete byāṅk"
+        "where": "byāṅk keũṭhi"
+      ipas:
+        "which": "keũ bjaŋk"
+        "how-many": "ket̪e bjaŋk"
+        "where": "bjaŋk keũʈʰi"
+    - lemma: "ବଜାର"
+      key: "bajara"
+      reading: "bajāra"
+      ipa: "bɔd͡ʒaɾɔ"
+      forms:
+        "which": "କେଉଁ ବଜାର"
+        "how-many": "କେତେ ବଜାର"
+        "where": "ବଜାର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ bajāra"
+        "how-many": "kete bajāra"
+        "where": "bajāra keũṭhi"
+      ipas:
+        "which": "keũ bɔd͡ʒaɾɔ"
+        "how-many": "ket̪e bɔd͡ʒaɾɔ"
+        "where": "bɔd͡ʒaɾɔ keũʈʰi"
+    - lemma: "ହାଟ"
+      key: "hata"
+      reading: "hāṭa"
+      ipa: "ɦaʈɔ"
+      forms:
+        "which": "କେଉଁ ହାଟ"
+        "how-many": "କେତେ ହାଟ"
+        "where": "ହାଟ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ hāṭa"
+        "how-many": "kete hāṭa"
+        "where": "hāṭa keũṭhi"
+      ipas:
+        "which": "keũ ɦaʈɔ"
+        "how-many": "ket̪e ɦaʈɔ"
+        "where": "ɦaʈɔ keũʈʰi"
+    - lemma: "ମନ୍ଦିର"
+      key: "mandira"
+      reading: "mandira"
+      ipa: "mɔn̪d̪iɾɔ"
+      forms:
+        "which": "କେଉଁ ମନ୍ଦିର"
+        "how-many": "କେତେ ମନ୍ଦିର"
+        "where": "ମନ୍ଦିର କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ mandira"
+        "how-many": "kete mandira"
+        "where": "mandira keũṭhi"
+      ipas:
+        "which": "keũ mɔn̪d̪iɾɔ"
+        "how-many": "ket̪e mɔn̪d̪iɾɔ"
+        "where": "mɔn̪d̪iɾɔ keũʈʰi"
+    - lemma: "ପୋଲ"
+      key: "pola"
+      reading: "pola"
+      ipa: "polɔ"
+      forms:
+        "which": "କେଉଁ ପୋଲ"
+        "how-many": "କେତେ ପୋଲ"
+        "where": "ପୋଲ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ pola"
+        "how-many": "kete pola"
+        "where": "pola keũṭhi"
+      ipas:
+        "which": "keũ polɔ"
+        "how-many": "ket̪e polɔ"
+        "where": "polɔ keũʈʰi"
+    - lemma: "ରାସ୍ତା"
+      key: "rasta"
+      reading: "rāstā"
+      ipa: "ɾast̪a"
+      forms:
+        "which": "କେଉଁ ରାସ୍ତା"
+        "how-many": "କେତେ ରାସ୍ତା"
+        "where": "ରାସ୍ତା କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ rāstā"
+        "how-many": "kete rāstā"
+        "where": "rāstā keũṭhi"
+      ipas:
+        "which": "keũ ɾast̪a"
+        "how-many": "ket̪e ɾast̪a"
+        "where": "ɾast̪a keũʈʰi"
+    - lemma: "ସଡ଼କ"
+      key: "saraka"
+      reading: "saṛaka"
+      ipa: "sɔɽɔkɔ"
+      forms:
+        "which": "କେଉଁ ସଡ଼କ"
+        "how-many": "କେତେ ସଡ଼କ"
+        "where": "ସଡ଼କ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ saṛaka"
+        "how-many": "kete saṛaka"
+        "where": "saṛaka keũṭhi"
+      ipas:
+        "which": "keũ sɔɽɔkɔ"
+        "how-many": "ket̪e sɔɽɔkɔ"
+        "where": "sɔɽɔkɔ keũʈʰi"
+    - lemma: "ଛକ"
+      key: "chaka"
+      reading: "chaka"
+      ipa: "t͡ʃʰɔkɔ"
+      forms:
+        "which": "କେଉଁ ଛକ"
+        "how-many": "କେତେ ଛକ"
+        "where": "ଛକ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ chaka"
+        "how-many": "kete chaka"
+        "where": "chaka keũṭhi"
+      ipas:
+        "which": "keũ t͡ʃʰɔkɔ"
+        "how-many": "ket̪e t͡ʃʰɔkɔ"
+        "where": "t͡ʃʰɔkɔ keũʈʰi"
+    - lemma: "ରାଜମାର୍ଗ"
+      key: "rajamarga"
+      reading: "rājamārga"
+      ipa: "ɾad͡ʒɔmaɾɡɔ"
+      forms:
+        "which": "କେଉଁ ରାଜମାର୍ଗ"
+        "how-many": "କେତେ ରାଜମାର୍ଗ"
+        "where": "ରାଜମାର୍ଗ କେଉଁଠି"
+        "price": null
+      readings:
+        "which": "keũ rājamārga"
+        "how-many": "kete rājamārga"
+        "where": "rājamārga keũṭhi"
+      ipas:
+        "which": "keũ ɾad͡ʒɔmaɾɡɔ"
+        "how-many": "ket̪e ɾad͡ʒɔmaɾɡɔ"
+        "where": "ɾad͡ʒɔmaɾɡɔ keũʈʰi"
+    - lemma: "ଦିନ"
+      key: "dina"
+      reading: "dina"
+      ipa: "d̪in̪ɔ"
+      forms:
+        "which": "କେଉଁ ଦିନ"
+        "how-many": "କେତେ ଦିନ"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ dina"
+        "how-many": "kete dina"
+      ipas:
+        "which": "keũ d̪in̪ɔ"
+        "how-many": "ket̪e d̪in̪ɔ"
+    - lemma: "ରାତି"
+      key: "rati"
+      reading: "rāti"
+      ipa: "ɾat̪i"
+      forms:
+        "which": "କେଉଁ ରାତି"
+        "how-many": "କେତେ ରାତି"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ rāti"
+        "how-many": "kete rāti"
+      ipas:
+        "which": "keũ ɾat̪i"
+        "how-many": "ket̪e ɾat̪i"
+    - lemma: "ସପ୍ତାହ"
+      key: "saptaha"
+      reading: "saptāha"
+      ipa: "sɔpt̪aɦɔ"
+      forms:
+        "which": "କେଉଁ ସପ୍ତାହ"
+        "how-many": "କେତେ ସପ୍ତାହ"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ saptāha"
+        "how-many": "kete saptāha"
+      ipas:
+        "which": "keũ sɔpt̪aɦɔ"
+        "how-many": "ket̪e sɔpt̪aɦɔ"
+    - lemma: "ମାସ"
+      key: "masa"
+      reading: "māsa"
+      ipa: "masɔ"
+      forms:
+        "which": "କେଉଁ ମାସ"
+        "how-many": "କେତେ ମାସ"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ māsa"
+        "how-many": "kete māsa"
+      ipas:
+        "which": "keũ masɔ"
+        "how-many": "ket̪e masɔ"
+    - lemma: "ବର୍ଷ"
+      key: "barsa"
+      reading: "barṣa"
+      ipa: "bɔɾsɔ"
+      forms:
+        "which": "କେଉଁ ବର୍ଷ"
+        "how-many": "କେତେ ବର୍ଷ"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ barṣa"
+        "how-many": "kete barṣa"
+      ipas:
+        "which": "keũ bɔɾsɔ"
+        "how-many": "ket̪e bɔɾsɔ"
+    - lemma: "ଘଣ୍ଟା"
+      key: "ghanta"
+      reading: "ghaṇṭā"
+      ipa: "ɡʱɔɳʈa"
+      forms:
+        "which": "କେଉଁ ଘଣ୍ଟା"
+        "how-many": "କେତେ ଘଣ୍ଟା"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ ghaṇṭā"
+        "how-many": "kete ghaṇṭā"
+      ipas:
+        "which": "keũ ɡʱɔɳʈa"
+        "how-many": "ket̪e ɡʱɔɳʈa"
+    - lemma: "ମିନିଟ୍"
+      key: "minit"
+      reading: "miniṭ"
+      ipa: "min̪iʈ"
+      forms:
+        "which": "କେଉଁ ମିନିଟ୍"
+        "how-many": "କେତେ ମିନିଟ୍"
+        "where": null
+        "price": null
+      readings:
+        "which": "keũ miniṭ"
+        "how-many": "kete miniṭ"
+      ipas:
+        "which": "keũ min̪iʈ"
+        "how-many": "ket̪e min̪iʈ"
+    - lemma: "ଓଡ଼ିଶା"
+      key: "orisa"
+      reading: "oṛiśā"
+      ipa: "oɽisa"
+      forms:
+        "which": null
+        "how-many": null
+        "where": "ଓଡ଼ିଶା କେଉଁଠି"
+        "price": null
+      readings:
+        "where": "oṛiśā keũṭhi"
+      ipas:
+        "where": "oɽisa keũʈʰi"
+    - lemma: "ଭାରତ"
+      key: "bharata"
+      reading: "bhārata"
+      ipa: "bʱaɾɔt̪ɔ"
+      forms:
+        "which": null
+        "how-many": null
+        "where": "ଭାରତ କେଉଁଠି"
+        "price": null
+      readings:
+        "where": "bhārata keũṭhi"
+      ipas:
+        "where": "bʱaɾɔt̪ɔ keũʈʰi"
+    - lemma: "ଭାତ"
+      key: "bhata"
+      reading: "bhāta"
+      ipa: "bʱat̪ɔ"
+      forms:
+        "which": "କେଉଁ ଭାତ"
+        "how-many": null
+        "where": "ଭାତ କେଉଁଠି"
+        "price": "ଭାତ କେତେ"
+      readings:
+        "which": "keũ bhāta"
+        "where": "bhāta keũṭhi"
+        "price": "bhāta kete"
+      ipas:
+        "which": "keũ bʱat̪ɔ"
+        "where": "bʱat̪ɔ keũʈʰi"
+        "price": "bʱat̪ɔ ket̪e"
+    - lemma: "ଚାଉଳ"
+      key: "caula"
+      reading: "cāuḷa"
+      ipa: "t͡ʃauɭɔ"
+      forms:
+        "which": "କେଉଁ ଚାଉଳ"
+        "how-many": null
+        "where": "ଚାଉଳ କେଉଁଠି"
+        "price": "ଚାଉଳ କେତେ"
+      readings:
+        "which": "keũ cāuḷa"
+        "where": "cāuḷa keũṭhi"
+        "price": "cāuḷa kete"
+      ipas:
+        "which": "keũ t͡ʃauɭɔ"
+        "where": "t͡ʃauɭɔ keũʈʰi"
+        "price": "t͡ʃauɭɔ ket̪e"
+    - lemma: "ପଖାଳ"
+      key: "pakhala"
+      reading: "pakhāḷa"
+      ipa: "pɔkʰaɭɔ"
+      forms:
+        "which": "କେଉଁ ପଖାଳ"
+        "how-many": "କେତେ ପଖାଳ"
+        "where": "ପଖାଳ କେଉଁଠି"
+        "price": "ପଖାଳ କେତେ"
+      readings:
+        "which": "keũ pakhāḷa"
+        "how-many": "kete pakhāḷa"
+        "where": "pakhāḷa keũṭhi"
+        "price": "pakhāḷa kete"
+      ipas:
+        "which": "keũ pɔkʰaɭɔ"
+        "how-many": "ket̪e pɔkʰaɭɔ"
+        "where": "pɔkʰaɭɔ keũʈʰi"
+        "price": "pɔkʰaɭɔ ket̪e"
+    - lemma: "ଡାଲମା"
+      key: "dalama"
+      reading: "ḍālamā"
+      ipa: "ɖalɔma"
+      forms:
+        "which": "କେଉଁ ଡାଲମା"
+        "how-many": "କେତେ ଡାଲମା"
+        "where": "ଡାଲମା କେଉଁଠି"
+        "price": "ଡାଲମା କେତେ"
+      readings:
+        "which": "keũ ḍālamā"
+        "how-many": "kete ḍālamā"
+        "where": "ḍālamā keũṭhi"
+        "price": "ḍālamā kete"
+      ipas:
+        "which": "keũ ɖalɔma"
+        "how-many": "ket̪e ɖalɔma"
+        "where": "ɖalɔma keũʈʰi"
+        "price": "ɖalɔma ket̪e"
+    - lemma: "ଡାଲି"
+      key: "dali"
+      reading: "ḍāli"
+      ipa: "ɖali"
+      forms:
+        "which": "କେଉଁ ଡାଲି"
+        "how-many": null
+        "where": "ଡାଲି କେଉଁଠି"
+        "price": "ଡାଲି କେତେ"
+      readings:
+        "which": "keũ ḍāli"
+        "where": "ḍāli keũṭhi"
+        "price": "ḍāli kete"
+      ipas:
+        "which": "keũ ɖali"
+        "where": "ɖali keũʈʰi"
+        "price": "ɖali ket̪e"
+    - lemma: "ରୁଟି"
+      key: "ruti"
+      reading: "ruṭi"
+      ipa: "ɾuʈi"
+      forms:
+        "which": "କେଉଁ ରୁଟି"
+        "how-many": "କେତେ ରୁଟି"
+        "where": "ରୁଟି କେଉଁଠି"
+        "price": "ରୁଟି କେତେ"
+      readings:
+        "which": "keũ ruṭi"
+        "how-many": "kete ruṭi"
+        "where": "ruṭi keũṭhi"
+        "price": "ruṭi kete"
+      ipas:
+        "which": "keũ ɾuʈi"
+        "how-many": "ket̪e ɾuʈi"
+        "where": "ɾuʈi keũʈʰi"
+        "price": "ɾuʈi ket̪e"
+    - lemma: "ଅଟା"
+      key: "ata"
+      reading: "aṭā"
+      ipa: "ɔʈa"
+      forms:
+        "which": "କେଉଁ ଅଟା"
+        "how-many": null
+        "where": "ଅଟା କେଉଁଠି"
+        "price": "ଅଟା କେତେ"
+      readings:
+        "which": "keũ aṭā"
+        "where": "aṭā keũṭhi"
+        "price": "aṭā kete"
+      ipas:
+        "which": "keũ ɔʈa"
+        "where": "ɔʈa keũʈʰi"
+        "price": "ɔʈa ket̪e"
+    - lemma: "ମଇଦା"
+      key: "maida"
+      reading: "maidā"
+      ipa: "mɔid̪a"
+      forms:
+        "which": "କେଉଁ ମଇଦା"
+        "how-many": null
+        "where": "ମଇଦା କେଉଁଠି"
+        "price": "ମଇଦା କେତେ"
+      readings:
+        "which": "keũ maidā"
+        "where": "maidā keũṭhi"
+        "price": "maidā kete"
+      ipas:
+        "which": "keũ mɔid̪a"
+        "where": "mɔid̪a keũʈʰi"
+        "price": "mɔid̪a ket̪e"
+    - lemma: "ଗହମ"
+      key: "gahama"
+      reading: "gahama"
+      ipa: "ɡɔɦɔmɔ"
+      forms:
+        "which": "କେଉଁ ଗହମ"
+        "how-many": "କେତେ ଗହମ"
+        "where": "ଗହମ କେଉଁଠି"
+        "price": "ଗହମ କେତେ"
+      readings:
+        "which": "keũ gahama"
+        "how-many": "kete gahama"
+        "where": "gahama keũṭhi"
+        "price": "gahama kete"
+      ipas:
+        "which": "keũ ɡɔɦɔmɔ"
+        "how-many": "ket̪e ɡɔɦɔmɔ"
+        "where": "ɡɔɦɔmɔ keũʈʰi"
+        "price": "ɡɔɦɔmɔ ket̪e"
+    - lemma: "ଚୁଡ଼ା"
+      key: "cura"
+      reading: "cuṛā"
+      ipa: "t͡ʃuɽa"
+      forms:
+        "which": "କେଉଁ ଚୁଡ଼ା"
+        "how-many": "କେତେ ଚୁଡ଼ା"
+        "where": "ଚୁଡ଼ା କେଉଁଠି"
+        "price": "ଚୁଡ଼ା କେତେ"
+      readings:
+        "which": "keũ cuṛā"
+        "how-many": "kete cuṛā"
+        "where": "cuṛā keũṭhi"
+        "price": "cuṛā kete"
+      ipas:
+        "which": "keũ t͡ʃuɽa"
+        "how-many": "ket̪e t͡ʃuɽa"
+        "where": "t͡ʃuɽa keũʈʰi"
+        "price": "t͡ʃuɽa ket̪e"
+    - lemma: "ମୁଢ଼ି"
+      key: "murhi"
+      reading: "muṛhi"
+      ipa: "muɽʱi"
+      forms:
+        "which": "କେଉଁ ମୁଢ଼ି"
+        "how-many": "କେତେ ମୁଢ଼ି"
+        "where": "ମୁଢ଼ି କେଉଁଠି"
+        "price": "ମୁଢ଼ି କେତେ"
+      readings:
+        "which": "keũ muṛhi"
+        "how-many": "kete muṛhi"
+        "where": "muṛhi keũṭhi"
+        "price": "muṛhi kete"
+      ipas:
+        "which": "keũ muɽʱi"
+        "how-many": "ket̪e muɽʱi"
+        "where": "muɽʱi keũʈʰi"
+        "price": "muɽʱi ket̪e"
+    - lemma: "ମୁଗ"
+      key: "muga"
+      reading: "muga"
+      ipa: "muɡɔ"
+      forms:
+        "which": "କେଉଁ ମୁଗ"
+        "how-many": "କେତେ ମୁଗ"
+        "where": "ମୁଗ କେଉଁଠି"
+        "price": "ମୁଗ କେତେ"
+      readings:
+        "which": "keũ muga"
+        "how-many": "kete muga"
+        "where": "muga keũṭhi"
+        "price": "muga kete"
+      ipas:
+        "which": "keũ muɡɔ"
+        "how-many": "ket̪e muɡɔ"
+        "where": "muɡɔ keũʈʰi"
+        "price": "muɡɔ ket̪e"
+    - lemma: "ତରକାରି"
+      key: "tarakari"
+      reading: "tarakāri"
+      ipa: "t̪ɔɾɔkaɾi"
+      forms:
+        "which": "କେଉଁ ତରକାରି"
+        "how-many": "କେତେ ତରକାରି"
+        "where": "ତରକାରି କେଉଁଠି"
+        "price": "ତରକାରି କେତେ"
+      readings:
+        "which": "keũ tarakāri"
+        "how-many": "kete tarakāri"
+        "where": "tarakāri keũṭhi"
+        "price": "tarakāri kete"
+      ipas:
+        "which": "keũ t̪ɔɾɔkaɾi"
+        "how-many": "ket̪e t̪ɔɾɔkaɾi"
+        "where": "t̪ɔɾɔkaɾi keũʈʰi"
+        "price": "t̪ɔɾɔkaɾi ket̪e"
+    - lemma: "ପରିବା"
+      key: "pariba"
+      reading: "paribā"
+      ipa: "pɔɾiba"
+      forms:
+        "which": "କେଉଁ ପରିବା"
+        "how-many": null
+        "where": "ପରିବା କେଉଁଠି"
+        "price": "ପରିବା କେତେ"
+      readings:
+        "which": "keũ paribā"
+        "where": "paribā keũṭhi"
+        "price": "paribā kete"
+      ipas:
+        "which": "keũ pɔɾiba"
+        "where": "pɔɾiba keũʈʰi"
+        "price": "pɔɾiba ket̪e"
+    - lemma: "ମାଛ"
+      key: "macha"
+      reading: "mācha"
+      ipa: "mat͡ʃʰɔ"
+      forms:
+        "which": "କେଉଁ ମାଛ"
+        "how-many": null
+        "where": "ମାଛ କେଉଁଠି"
+        "price": "ମାଛ କେତେ"
+      readings:
+        "which": "keũ mācha"
+        "where": "mācha keũṭhi"
+        "price": "mācha kete"
+      ipas:
+        "which": "keũ mat͡ʃʰɔ"
+        "where": "mat͡ʃʰɔ keũʈʰi"
+        "price": "mat͡ʃʰɔ ket̪e"
+    - lemma: "ଚିଙ୍ଗୁଡ଼ି"
+      key: "cinguri"
+      reading: "ciṅguṛi"
+      ipa: "t͡ʃiŋɡuɽi"
+      forms:
+        "which": "କେଉଁ ଚିଙ୍ଗୁଡ଼ି"
+        "how-many": "କେତେ ଚିଙ୍ଗୁଡ଼ି"
+        "where": "ଚିଙ୍ଗୁଡ଼ି କେଉଁଠି"
+        "price": "ଚିଙ୍ଗୁଡ଼ି କେତେ"
+      readings:
+        "which": "keũ ciṅguṛi"
+        "how-many": "kete ciṅguṛi"
+        "where": "ciṅguṛi keũṭhi"
+        "price": "ciṅguṛi kete"
+      ipas:
+        "which": "keũ t͡ʃiŋɡuɽi"
+        "how-many": "ket̪e t͡ʃiŋɡuɽi"
+        "where": "t͡ʃiŋɡuɽi keũʈʰi"
+        "price": "t͡ʃiŋɡuɽi ket̪e"
+    - lemma: "ମାଂସ"
+      key: "mamsa"
+      reading: "māṁsa"
+      ipa: "mãsɔ"
+      forms:
+        "which": "କେଉଁ ମାଂସ"
+        "how-many": null
+        "where": "ମାଂସ କେଉଁଠି"
+        "price": "ମାଂସ କେତେ"
+      readings:
+        "which": "keũ māṁsa"
+        "where": "māṁsa keũṭhi"
+        "price": "māṁsa kete"
+      ipas:
+        "which": "keũ mãsɔ"
+        "where": "mãsɔ keũʈʰi"
+        "price": "mãsɔ ket̪e"
+    - lemma: "ଅଣ୍ଡା"
+      key: "anda"
+      reading: "aṇḍā"
+      ipa: "ɔɳɖa"
+      forms:
+        "which": "କେଉଁ ଅଣ୍ଡା"
+        "how-many": "କେତେ ଅଣ୍ଡା"
+        "where": "ଅଣ୍ଡା କେଉଁଠି"
+        "price": "ଅଣ୍ଡା କେତେ"
+      readings:
+        "which": "keũ aṇḍā"
+        "how-many": "kete aṇḍā"
+        "where": "aṇḍā keũṭhi"
+        "price": "aṇḍā kete"
+      ipas:
+        "which": "keũ ɔɳɖa"
+        "how-many": "ket̪e ɔɳɖa"
+        "where": "ɔɳɖa keũʈʰi"
+        "price": "ɔɳɖa ket̪e"
+    - lemma: "ଚିକେନ୍"
+      key: "ciken"
+      reading: "ciken"
+      ipa: "t͡ʃiken̪"
+      forms:
+        "which": "କେଉଁ ଚିକେନ୍"
+        "how-many": "କେତେ ଚିକେନ୍"
+        "where": "ଚିକେନ୍ କେଉଁଠି"
+        "price": "ଚିକେନ୍ କେତେ"
+      readings:
+        "which": "keũ ciken"
+        "how-many": "kete ciken"
+        "where": "ciken keũṭhi"
+        "price": "ciken kete"
+      ipas:
+        "which": "keũ t͡ʃiken̪"
+        "how-many": "ket̪e t͡ʃiken̪"
+        "where": "t͡ʃiken̪ keũʈʰi"
+        "price": "t͡ʃiken̪ ket̪e"
+    - lemma: "ଦୁଧ"
+      key: "dudha"
+      reading: "dudha"
+      ipa: "d̪ud̪ʱɔ"
+      forms:
+        "which": "କେଉଁ ଦୁଧ"
+        "how-many": null
+        "where": "ଦୁଧ କେଉଁଠି"
+        "price": "ଦୁଧ କେତେ"
+      readings:
+        "which": "keũ dudha"
+        "where": "dudha keũṭhi"
+        "price": "dudha kete"
+      ipas:
+        "which": "keũ d̪ud̪ʱɔ"
+        "where": "d̪ud̪ʱɔ keũʈʰi"
+        "price": "d̪ud̪ʱɔ ket̪e"
+    - lemma: "ଦହି"
+      key: "dahi"
+      reading: "dahi"
+      ipa: "d̪ɔɦi"
+      forms:
+        "which": "କେଉଁ ଦହି"
+        "how-many": null
+        "where": "ଦହି କେଉଁଠି"
+        "price": "ଦହି କେତେ"
+      readings:
+        "which": "keũ dahi"
+        "where": "dahi keũṭhi"
+        "price": "dahi kete"
+      ipas:
+        "which": "keũ d̪ɔɦi"
+        "where": "d̪ɔɦi keũʈʰi"
+        "price": "d̪ɔɦi ket̪e"
+    - lemma: "ଘିଅ"
+      key: "ghia"
+      reading: "ghia"
+      ipa: "ɡʱiɔ"
+      forms:
+        "which": "କେଉଁ ଘିଅ"
+        "how-many": null
+        "where": "ଘିଅ କେଉଁଠି"
+        "price": "ଘିଅ କେତେ"
+      readings:
+        "which": "keũ ghia"
+        "where": "ghia keũṭhi"
+        "price": "ghia kete"
+      ipas:
+        "which": "keũ ɡʱiɔ"
+        "where": "ɡʱiɔ keũʈʰi"
+        "price": "ɡʱiɔ ket̪e"
+    - lemma: "ମାଖନ"
+      key: "makhana"
+      reading: "mākhana"
+      ipa: "makʰɔn̪ɔ"
+      forms:
+        "which": "କେଉଁ ମାଖନ"
+        "how-many": null
+        "where": "ମାଖନ କେଉଁଠି"
+        "price": "ମାଖନ କେତେ"
+      readings:
+        "which": "keũ mākhana"
+        "where": "mākhana keũṭhi"
+        "price": "mākhana kete"
+      ipas:
+        "which": "keũ makʰɔn̪ɔ"
+        "where": "makʰɔn̪ɔ keũʈʰi"
+        "price": "makʰɔn̪ɔ ket̪e"
+    - lemma: "ଛେନା"
+      key: "chena"
+      reading: "chenā"
+      ipa: "t͡ʃʰen̪a"
+      forms:
+        "which": "କେଉଁ ଛେନା"
+        "how-many": "କେତେ ଛେନା"
+        "where": "ଛେନା କେଉଁଠି"
+        "price": "ଛେନା କେତେ"
+      readings:
+        "which": "keũ chenā"
+        "how-many": "kete chenā"
+        "where": "chenā keũṭhi"
+        "price": "chenā kete"
+      ipas:
+        "which": "keũ t͡ʃʰen̪a"
+        "how-many": "ket̪e t͡ʃʰen̪a"
+        "where": "t͡ʃʰen̪a keũʈʰi"
+        "price": "t͡ʃʰen̪a ket̪e"
+    - lemma: "ରସଗୋଲା"
+      key: "rasagola"
+      reading: "rasagolā"
+      ipa: "ɾɔsɔɡola"
+      forms:
+        "which": "କେଉଁ ରସଗୋଲା"
+        "how-many": "କେତେ ରସଗୋଲା"
+        "where": "ରସଗୋଲା କେଉଁଠି"
+        "price": "ରସଗୋଲା କେତେ"
+      readings:
+        "which": "keũ rasagolā"
+        "how-many": "kete rasagolā"
+        "where": "rasagolā keũṭhi"
+        "price": "rasagolā kete"
+      ipas:
+        "which": "keũ ɾɔsɔɡola"
+        "how-many": "ket̪e ɾɔsɔɡola"
+        "where": "ɾɔsɔɡola keũʈʰi"
+        "price": "ɾɔsɔɡola ket̪e"
+    - lemma: "ମହୁ"
+      key: "mahu"
+      reading: "mahu"
+      ipa: "mɔɦu"
+      forms:
+        "which": "କେଉଁ ମହୁ"
+        "how-many": null
+        "where": "ମହୁ କେଉଁଠି"
+        "price": "ମହୁ କେତେ"
+      readings:
+        "which": "keũ mahu"
+        "where": "mahu keũṭhi"
+        "price": "mahu kete"
+      ipas:
+        "which": "keũ mɔɦu"
+        "where": "mɔɦu keũʈʰi"
+        "price": "mɔɦu ket̪e"
+    - lemma: "ଚିନି"
+      key: "cini"
+      reading: "cini"
+      ipa: "t͡ʃin̪i"
+      forms:
+        "which": "କେଉଁ ଚିନି"
+        "how-many": null
+        "where": "ଚିନି କେଉଁଠି"
+        "price": "ଚିନି କେତେ"
+      readings:
+        "which": "keũ cini"
+        "where": "cini keũṭhi"
+        "price": "cini kete"
+      ipas:
+        "which": "keũ t͡ʃin̪i"
+        "where": "t͡ʃin̪i keũʈʰi"
+        "price": "t͡ʃin̪i ket̪e"
+    - lemma: "ଗୁଡ଼"
+      key: "gura"
+      reading: "guṛa"
+      ipa: "ɡuɽɔ"
+      forms:
+        "which": "କେଉଁ ଗୁଡ଼"
+        "how-many": null
+        "where": "ଗୁଡ଼ କେଉଁଠି"
+        "price": "ଗୁଡ଼ କେତେ"
+      readings:
+        "which": "keũ guṛa"
+        "where": "guṛa keũṭhi"
+        "price": "guṛa kete"
+      ipas:
+        "which": "keũ ɡuɽɔ"
+        "where": "ɡuɽɔ keũʈʰi"
+        "price": "ɡuɽɔ ket̪e"
+    - lemma: "ଲୁଣ"
+      key: "luna"
+      reading: "luṇa"
+      ipa: "luɳɔ"
+      forms:
+        "which": "କେଉଁ ଲୁଣ"
+        "how-many": null
+        "where": "ଲୁଣ କେଉଁଠି"
+        "price": "ଲୁଣ କେତେ"
+      readings:
+        "which": "keũ luṇa"
+        "where": "luṇa keũṭhi"
+        "price": "luṇa kete"
+      ipas:
+        "which": "keũ luɳɔ"
+        "where": "luɳɔ keũʈʰi"
+        "price": "luɳɔ ket̪e"
+    - lemma: "ତେଲ"
+      key: "tela"
+      reading: "tela"
+      ipa: "t̪elɔ"
+      forms:
+        "which": "କେଉଁ ତେଲ"
+        "how-many": null
+        "where": "ତେଲ କେଉଁଠି"
+        "price": "ତେଲ କେତେ"
+      readings:
+        "which": "keũ tela"
+        "where": "tela keũṭhi"
+        "price": "tela kete"
+      ipas:
+        "which": "keũ t̪elɔ"
+        "where": "t̪elɔ keũʈʰi"
+        "price": "t̪elɔ ket̪e"
+    - lemma: "ଆଳୁ"
+      key: "alu"
+      reading: "āḷu"
+      ipa: "aɭu"
+      forms:
+        "which": "କେଉଁ ଆଳୁ"
+        "how-many": "କେତେ ଆଳୁ"
+        "where": "ଆଳୁ କେଉଁଠି"
+        "price": "ଆଳୁ କେତେ"
+      readings:
+        "which": "keũ āḷu"
+        "how-many": "kete āḷu"
+        "where": "āḷu keũṭhi"
+        "price": "āḷu kete"
+      ipas:
+        "which": "keũ aɭu"
+        "how-many": "ket̪e aɭu"
+        "where": "aɭu keũʈʰi"
+        "price": "aɭu ket̪e"
+    - lemma: "ପିଆଜ"
+      key: "piaja"
+      reading: "piāja"
+      ipa: "piad͡ʒɔ"
+      forms:
+        "which": "କେଉଁ ପିଆଜ"
+        "how-many": "କେତେ ପିଆଜ"
+        "where": "ପିଆଜ କେଉଁଠି"
+        "price": "ପିଆଜ କେତେ"
+      readings:
+        "which": "keũ piāja"
+        "how-many": "kete piāja"
+        "where": "piāja keũṭhi"
+        "price": "piāja kete"
+      ipas:
+        "which": "keũ piad͡ʒɔ"
+        "how-many": "ket̪e piad͡ʒɔ"
+        "where": "piad͡ʒɔ keũʈʰi"
+        "price": "piad͡ʒɔ ket̪e"
+    - lemma: "ଲଙ୍କା"
+      key: "lanka"
+      reading: "laṅkā"
+      ipa: "lɔŋka"
+      forms:
+        "which": "କେଉଁ ଲଙ୍କା"
+        "how-many": "କେତେ ଲଙ୍କା"
+        "where": "ଲଙ୍କା କେଉଁଠି"
+        "price": "ଲଙ୍କା କେତେ"
+      readings:
+        "which": "keũ laṅkā"
+        "how-many": "kete laṅkā"
+        "where": "laṅkā keũṭhi"
+        "price": "laṅkā kete"
+      ipas:
+        "which": "keũ lɔŋka"
+        "how-many": "ket̪e lɔŋka"
+        "where": "lɔŋka keũʈʰi"
+        "price": "lɔŋka ket̪e"
+    - lemma: "ବାଇଗଣ"
+      key: "baigana"
+      reading: "bāigaṇa"
+      ipa: "baiɡɔɳɔ"
+      forms:
+        "which": "କେଉଁ ବାଇଗଣ"
+        "how-many": "କେତେ ବାଇଗଣ"
+        "where": "ବାଇଗଣ କେଉଁଠି"
+        "price": "ବାଇଗଣ କେତେ"
+      readings:
+        "which": "keũ bāigaṇa"
+        "how-many": "kete bāigaṇa"
+        "where": "bāigaṇa keũṭhi"
+        "price": "bāigaṇa kete"
+      ipas:
+        "which": "keũ baiɡɔɳɔ"
+        "how-many": "ket̪e baiɡɔɳɔ"
+        "where": "baiɡɔɳɔ keũʈʰi"
+        "price": "baiɡɔɳɔ ket̪e"
+    - lemma: "ଟମାଟୋ"
+      key: "tamato"
+      reading: "ṭamāṭo"
+      ipa: "ʈɔmaʈo"
+      forms:
+        "which": "କେଉଁ ଟମାଟୋ"
+        "how-many": "କେତେ ଟମାଟୋ"
+        "where": "ଟମାଟୋ କେଉଁଠି"
+        "price": "ଟମାଟୋ କେତେ"
+      readings:
+        "which": "keũ ṭamāṭo"
+        "how-many": "kete ṭamāṭo"
+        "where": "ṭamāṭo keũṭhi"
+        "price": "ṭamāṭo kete"
+      ipas:
+        "which": "keũ ʈɔmaʈo"
+        "how-many": "ket̪e ʈɔmaʈo"
+        "where": "ʈɔmaʈo keũʈʰi"
+        "price": "ʈɔmaʈo ket̪e"
+    - lemma: "ଗାଜର"
+      key: "gajara"
+      reading: "gājara"
+      ipa: "ɡad͡ʒɔɾɔ"
+      forms:
+        "which": "କେଉଁ ଗାଜର"
+        "how-many": "କେତେ ଗାଜର"
+        "where": "ଗାଜର କେଉଁଠି"
+        "price": "ଗାଜର କେତେ"
+      readings:
+        "which": "keũ gājara"
+        "how-many": "kete gājara"
+        "where": "gājara keũṭhi"
+        "price": "gājara kete"
+      ipas:
+        "which": "keũ ɡad͡ʒɔɾɔ"
+        "how-many": "ket̪e ɡad͡ʒɔɾɔ"
+        "where": "ɡad͡ʒɔɾɔ keũʈʰi"
+        "price": "ɡad͡ʒɔɾɔ ket̪e"
+    - lemma: "କଖାରୁ"
+      key: "kakharu"
+      reading: "kakhāru"
+      ipa: "kɔkʰaɾu"
+      forms:
+        "which": "କେଉଁ କଖାରୁ"
+        "how-many": "କେତେ କଖାରୁ"
+        "where": "କଖାରୁ କେଉଁଠି"
+        "price": "କଖାରୁ କେତେ"
+      readings:
+        "which": "keũ kakhāru"
+        "how-many": "kete kakhāru"
+        "where": "kakhāru keũṭhi"
+        "price": "kakhāru kete"
+      ipas:
+        "which": "keũ kɔkʰaɾu"
+        "how-many": "ket̪e kɔkʰaɾu"
+        "where": "kɔkʰaɾu keũʈʰi"
+        "price": "kɔkʰaɾu ket̪e"
+    - lemma: "ପାଳଙ୍ଗ"
+      key: "palanga"
+      reading: "pāḷaṅga"
+      ipa: "paɭɔŋɡɔ"
+      forms:
+        "which": "କେଉଁ ପାଳଙ୍ଗ"
+        "how-many": "କେତେ ପାଳଙ୍ଗ"
+        "where": "ପାଳଙ୍ଗ କେଉଁଠି"
+        "price": "ପାଳଙ୍ଗ କେତେ"
+      readings:
+        "which": "keũ pāḷaṅga"
+        "how-many": "kete pāḷaṅga"
+        "where": "pāḷaṅga keũṭhi"
+        "price": "pāḷaṅga kete"
+      ipas:
+        "which": "keũ paɭɔŋɡɔ"
+        "how-many": "ket̪e paɭɔŋɡɔ"
+        "where": "paɭɔŋɡɔ keũʈʰi"
+        "price": "paɭɔŋɡɔ ket̪e"
+    - lemma: "ଅଲାବୁ"
+      key: "alabu"
+      reading: "alābu"
+      ipa: "ɔlabu"
+      forms:
+        "which": "କେଉଁ ଅଲାବୁ"
+        "how-many": "କେତେ ଅଲାବୁ"
+        "where": "ଅଲାବୁ କେଉଁଠି"
+        "price": "ଅଲାବୁ କେତେ"
+      readings:
+        "which": "keũ alābu"
+        "how-many": "kete alābu"
+        "where": "alābu keũṭhi"
+        "price": "alābu kete"
+      ipas:
+        "which": "keũ ɔlabu"
+        "how-many": "ket̪e ɔlabu"
+        "where": "ɔlabu keũʈʰi"
+        "price": "ɔlabu ket̪e"
+    - lemma: "ସୋରିଷ"
+      key: "sorisa"
+      reading: "soriṣa"
+      ipa: "soɾisɔ"
+      forms:
+        "which": "କେଉଁ ସୋରିଷ"
+        "how-many": "କେତେ ସୋରିଷ"
+        "where": "ସୋରିଷ କେଉଁଠି"
+        "price": "ସୋରିଷ କେତେ"
+      readings:
+        "which": "keũ soriṣa"
+        "how-many": "kete soriṣa"
+        "where": "soriṣa keũṭhi"
+        "price": "soriṣa kete"
+      ipas:
+        "which": "keũ soɾisɔ"
+        "how-many": "ket̪e soɾisɔ"
+        "where": "soɾisɔ keũʈʰi"
+        "price": "soɾisɔ ket̪e"
+    - lemma: "ଜୀରା"
+      key: "jira"
+      reading: "jīrā"
+      ipa: "d͡ʒiɾa"
+      forms:
+        "which": "କେଉଁ ଜୀରା"
+        "how-many": null
+        "where": "ଜୀରା କେଉଁଠି"
+        "price": "ଜୀରା କେତେ"
+      readings:
+        "which": "keũ jīrā"
+        "where": "jīrā keũṭhi"
+        "price": "jīrā kete"
+      ipas:
+        "which": "keũ d͡ʒiɾa"
+        "where": "d͡ʒiɾa keũʈʰi"
+        "price": "d͡ʒiɾa ket̪e"
+    - lemma: "ହରିଦ୍ରା"
+      key: "haridra"
+      reading: "haridrā"
+      ipa: "ɦɔɾid̪ɾa"
+      forms:
+        "which": "କେଉଁ ହରିଦ୍ରା"
+        "how-many": "କେତେ ହରିଦ୍ରା"
+        "where": "ହରିଦ୍ରା କେଉଁଠି"
+        "price": "ହରିଦ୍ରା କେତେ"
+      readings:
+        "which": "keũ haridrā"
+        "how-many": "kete haridrā"
+        "where": "haridrā keũṭhi"
+        "price": "haridrā kete"
+      ipas:
+        "which": "keũ ɦɔɾid̪ɾa"
+        "how-many": "ket̪e ɦɔɾid̪ɾa"
+        "where": "ɦɔɾid̪ɾa keũʈʰi"
+        "price": "ɦɔɾid̪ɾa ket̪e"
+    - lemma: "ଲବଙ୍ଗ"
+      key: "labanga"
+      reading: "labaṅga"
+      ipa: "lɔbɔŋɡɔ"
+      forms:
+        "which": "କେଉଁ ଲବଙ୍ଗ"
+        "how-many": "କେତେ ଲବଙ୍ଗ"
+        "where": "ଲବଙ୍ଗ କେଉଁଠି"
+        "price": "ଲବଙ୍ଗ କେତେ"
+      readings:
+        "which": "keũ labaṅga"
+        "how-many": "kete labaṅga"
+        "where": "labaṅga keũṭhi"
+        "price": "labaṅga kete"
+      ipas:
+        "which": "keũ lɔbɔŋɡɔ"
+        "how-many": "ket̪e lɔbɔŋɡɔ"
+        "where": "lɔbɔŋɡɔ keũʈʰi"
+        "price": "lɔbɔŋɡɔ ket̪e"
+    - lemma: "ଅଳାଇଚ"
+      key: "alaica"
+      reading: "aḷāica"
+      ipa: "ɔɭait͡ʃɔ"
+      forms:
+        "which": "କେଉଁ ଅଳାଇଚ"
+        "how-many": "କେତେ ଅଳାଇଚ"
+        "where": "ଅଳାଇଚ କେଉଁଠି"
+        "price": "ଅଳାଇଚ କେତେ"
+      readings:
+        "which": "keũ aḷāica"
+        "how-many": "kete aḷāica"
+        "where": "aḷāica keũṭhi"
+        "price": "aḷāica kete"
+      ipas:
+        "which": "keũ ɔɭait͡ʃɔ"
+        "how-many": "ket̪e ɔɭait͡ʃɔ"
+        "where": "ɔɭait͡ʃɔ keũʈʰi"
+        "price": "ɔɭait͡ʃɔ ket̪e"
+    - lemma: "ମସଲା"
+      key: "masala"
+      reading: "masalā"
+      ipa: "mɔsɔla"
+      forms:
+        "which": "କେଉଁ ମସଲା"
+        "how-many": null
+        "where": "ମସଲା କେଉଁଠି"
+        "price": "ମସଲା କେତେ"
+      readings:
+        "which": "keũ masalā"
+        "where": "masalā keũṭhi"
+        "price": "masalā kete"
+      ipas:
+        "which": "keũ mɔsɔla"
+        "where": "mɔsɔla keũʈʰi"
+        "price": "mɔsɔla ket̪e"
+    - lemma: "ଫଳ"
+      key: "phala"
+      reading: "phaḷa"
+      ipa: "pʰɔɭɔ"
+      forms:
+        "which": "କେଉଁ ଫଳ"
+        "how-many": "କେତେ ଫଳ"
+        "where": "ଫଳ କେଉଁଠି"
+        "price": "ଫଳ କେତେ"
+      readings:
+        "which": "keũ phaḷa"
+        "how-many": "kete phaḷa"
+        "where": "phaḷa keũṭhi"
+        "price": "phaḷa kete"
+      ipas:
+        "which": "keũ pʰɔɭɔ"
+        "how-many": "ket̪e pʰɔɭɔ"
+        "where": "pʰɔɭɔ keũʈʰi"
+        "price": "pʰɔɭɔ ket̪e"
+    - lemma: "ଆମ୍ବ"
+      key: "amba"
+      reading: "āmba"
+      ipa: "ambɔ"
+      forms:
+        "which": "କେଉଁ ଆମ୍ବ"
+        "how-many": "କେତେ ଆମ୍ବ"
+        "where": "ଆମ୍ବ କେଉଁଠି"
+        "price": "ଆମ୍ବ କେତେ"
+      readings:
+        "which": "keũ āmba"
+        "how-many": "kete āmba"
+        "where": "āmba keũṭhi"
+        "price": "āmba kete"
+      ipas:
+        "which": "keũ ambɔ"
+        "how-many": "ket̪e ambɔ"
+        "where": "ambɔ keũʈʰi"
+        "price": "ambɔ ket̪e"
+    - lemma: "କଦଳୀ"
+      key: "kadali"
+      reading: "kadaḷī"
+      ipa: "kɔd̪ɔɭi"
+      forms:
+        "which": "କେଉଁ କଦଳୀ"
+        "how-many": "କେତେ କଦଳୀ"
+        "where": "କଦଳୀ କେଉଁଠି"
+        "price": "କଦଳୀ କେତେ"
+      readings:
+        "which": "keũ kadaḷī"
+        "how-many": "kete kadaḷī"
+        "where": "kadaḷī keũṭhi"
+        "price": "kadaḷī kete"
+      ipas:
+        "which": "keũ kɔd̪ɔɭi"
+        "how-many": "ket̪e kɔd̪ɔɭi"
+        "where": "kɔd̪ɔɭi keũʈʰi"
+        "price": "kɔd̪ɔɭi ket̪e"
+    - lemma: "ଆଖୁ"
+      key: "akhu"
+      reading: "ākhu"
+      ipa: "akʰu"
+      forms:
+        "which": "କେଉଁ ଆଖୁ"
+        "how-many": "କେତେ ଆଖୁ"
+        "where": "ଆଖୁ କେଉଁଠି"
+        "price": "ଆଖୁ କେତେ"
+      readings:
+        "which": "keũ ākhu"
+        "how-many": "kete ākhu"
+        "where": "ākhu keũṭhi"
+        "price": "ākhu kete"
+      ipas:
+        "which": "keũ akʰu"
+        "how-many": "ket̪e akʰu"
+        "where": "akʰu keũʈʰi"
+        "price": "akʰu ket̪e"
+    - lemma: "ସେଓ"
+      key: "seo"
+      reading: "seo"
+      ipa: "seo"
+      forms:
+        "which": "କେଉଁ ସେଓ"
+        "how-many": "କେତେ ସେଓ"
+        "where": "ସେଓ କେଉଁଠି"
+        "price": "ସେଓ କେତେ"
+      readings:
+        "which": "keũ seo"
+        "how-many": "kete seo"
+        "where": "seo keũṭhi"
+        "price": "seo kete"
+      ipas:
+        "which": "keũ seo"
+        "how-many": "ket̪e seo"
+        "where": "seo keũʈʰi"
+        "price": "seo ket̪e"
+    - lemma: "ନଡ଼ିଆ"
+      key: "naria"
+      reading: "naṛiā"
+      ipa: "n̪ɔɽia"
+      forms:
+        "which": "କେଉଁ ନଡ଼ିଆ"
+        "how-many": "କେତେ ନଡ଼ିଆ"
+        "where": "ନଡ଼ିଆ କେଉଁଠି"
+        "price": "ନଡ଼ିଆ କେତେ"
+      readings:
+        "which": "keũ naṛiā"
+        "how-many": "kete naṛiā"
+        "where": "naṛiā keũṭhi"
+        "price": "naṛiā kete"
+      ipas:
+        "which": "keũ n̪ɔɽia"
+        "how-many": "ket̪e n̪ɔɽia"
+        "where": "n̪ɔɽia keũʈʰi"
+        "price": "n̪ɔɽia ket̪e"
+    - lemma: "ଅଙ୍ଗୁର"
+      key: "angura"
+      reading: "aṅgura"
+      ipa: "ɔŋɡuɾɔ"
+      forms:
+        "which": "କେଉଁ ଅଙ୍ଗୁର"
+        "how-many": "କେତେ ଅଙ୍ଗୁର"
+        "where": "ଅଙ୍ଗୁର କେଉଁଠି"
+        "price": "ଅଙ୍ଗୁର କେତେ"
+      readings:
+        "which": "keũ aṅgura"
+        "how-many": "kete aṅgura"
+        "where": "aṅgura keũṭhi"
+        "price": "aṅgura kete"
+      ipas:
+        "which": "keũ ɔŋɡuɾɔ"
+        "how-many": "ket̪e ɔŋɡuɾɔ"
+        "where": "ɔŋɡuɾɔ keũʈʰi"
+        "price": "ɔŋɡuɾɔ ket̪e"
+    - lemma: "ତରଭୁଜ"
+      key: "tarabhuja"
+      reading: "tarabhuja"
+      ipa: "t̪ɔɾɔbʱud͡ʒɔ"
+      forms:
+        "which": "କେଉଁ ତରଭୁଜ"
+        "how-many": "କେତେ ତରଭୁଜ"
+        "where": "ତରଭୁଜ କେଉଁଠି"
+        "price": "ତରଭୁଜ କେତେ"
+      readings:
+        "which": "keũ tarabhuja"
+        "how-many": "kete tarabhuja"
+        "where": "tarabhuja keũṭhi"
+        "price": "tarabhuja kete"
+      ipas:
+        "which": "keũ t̪ɔɾɔbʱud͡ʒɔ"
+        "how-many": "ket̪e t̪ɔɾɔbʱud͡ʒɔ"
+        "where": "t̪ɔɾɔbʱud͡ʒɔ keũʈʰi"
+        "price": "t̪ɔɾɔbʱud͡ʒɔ ket̪e"
+    - lemma: "ଖଜୁର"
+      key: "khajura"
+      reading: "khajura"
+      ipa: "kʰɔd͡ʒuɾɔ"
+      forms:
+        "which": "କେଉଁ ଖଜୁର"
+        "how-many": "କେତେ ଖଜୁର"
+        "where": "ଖଜୁର କେଉଁଠି"
+        "price": "ଖଜୁର କେତେ"
+      readings:
+        "which": "keũ khajura"
+        "how-many": "kete khajura"
+        "where": "khajura keũṭhi"
+        "price": "khajura kete"
+      ipas:
+        "which": "keũ kʰɔd͡ʒuɾɔ"
+        "how-many": "ket̪e kʰɔd͡ʒuɾɔ"
+        "where": "kʰɔd͡ʒuɾɔ keũʈʰi"
+        "price": "kʰɔd͡ʒuɾɔ ket̪e"
+    - lemma: "କାଜୁ"
+      key: "kaju"
+      reading: "kāju"
+      ipa: "kad͡ʒu"
+      forms:
+        "which": "କେଉଁ କାଜୁ"
+        "how-many": "କେତେ କାଜୁ"
+        "where": "କାଜୁ କେଉଁଠି"
+        "price": "କାଜୁ କେତେ"
+      readings:
+        "which": "keũ kāju"
+        "how-many": "kete kāju"
+        "where": "kāju keũṭhi"
+        "price": "kāju kete"
+      ipas:
+        "which": "keũ kad͡ʒu"
+        "how-many": "ket̪e kad͡ʒu"
+        "where": "kad͡ʒu keũʈʰi"
+        "price": "kad͡ʒu ket̪e"
+    - lemma: "କମଳା"
+      key: "kamala"
+      reading: "kamaḷā"
+      ipa: "kɔmɔɭa"
+      forms:
+        "which": "କେଉଁ କମଳା"
+        "how-many": "କେତେ କମଳା"
+        "where": "କମଳା କେଉଁଠି"
+        "price": "କମଳା କେତେ"
+      readings:
+        "which": "keũ kamaḷā"
+        "how-many": "kete kamaḷā"
+        "where": "kamaḷā keũṭhi"
+        "price": "kamaḷā kete"
+      ipas:
+        "which": "keũ kɔmɔɭa"
+        "how-many": "ket̪e kɔmɔɭa"
+        "where": "kɔmɔɭa keũʈʰi"
+        "price": "kɔmɔɭa ket̪e"
+    - lemma: "ପିଜୁଡ଼ି"
+      key: "pijuri"
+      reading: "pijuṛi"
+      ipa: "pid͡ʒuɽi"
+      forms:
+        "which": "କେଉଁ ପିଜୁଡ଼ି"
+        "how-many": "କେତେ ପିଜୁଡ଼ି"
+        "where": "ପିଜୁଡ଼ି କେଉଁଠି"
+        "price": "ପିଜୁଡ଼ି କେତେ"
+      readings:
+        "which": "keũ pijuṛi"
+        "how-many": "kete pijuṛi"
+        "where": "pijuṛi keũṭhi"
+        "price": "pijuṛi kete"
+      ipas:
+        "which": "keũ pid͡ʒuɽi"
+        "how-many": "ket̪e pid͡ʒuɽi"
+        "where": "pid͡ʒuɽi keũʈʰi"
+        "price": "pid͡ʒuɽi ket̪e"
+    - lemma: "ଅମୃତଭଣ୍ଡା"
+      key: "amrutabhanda"
+      reading: "amrutabhaṇḍā"
+      ipa: "ɔmɾut̪ɔbʱɔɳɖa"
+      forms:
+        "which": "କେଉଁ ଅମୃତଭଣ୍ଡା"
+        "how-many": "କେତେ ଅମୃତଭଣ୍ଡା"
+        "where": "ଅମୃତଭଣ୍ଡା କେଉଁଠି"
+        "price": "ଅମୃତଭଣ୍ଡା କେତେ"
+      readings:
+        "which": "keũ amrutabhaṇḍā"
+        "how-many": "kete amrutabhaṇḍā"
+        "where": "amrutabhaṇḍā keũṭhi"
+        "price": "amrutabhaṇḍā kete"
+      ipas:
+        "which": "keũ ɔmɾut̪ɔbʱɔɳɖa"
+        "how-many": "ket̪e ɔmɾut̪ɔbʱɔɳɖa"
+        "where": "ɔmɾut̪ɔbʱɔɳɖa keũʈʰi"
+        "price": "ɔmɾut̪ɔbʱɔɳɖa ket̪e"
+    - lemma: "ଡାଳିମ୍ବ"
+      key: "dalimba"
+      reading: "ḍāḷimba"
+      ipa: "ɖaɭimbɔ"
+      forms:
+        "which": "କେଉଁ ଡାଳିମ୍ବ"
+        "how-many": "କେତେ ଡାଳିମ୍ବ"
+        "where": "ଡାଳିମ୍ବ କେଉଁଠି"
+        "price": "ଡାଳିମ୍ବ କେତେ"
+      readings:
+        "which": "keũ ḍāḷimba"
+        "how-many": "kete ḍāḷimba"
+        "where": "ḍāḷimba keũṭhi"
+        "price": "ḍāḷimba kete"
+      ipas:
+        "which": "keũ ɖaɭimbɔ"
+        "how-many": "ket̪e ɖaɭimbɔ"
+        "where": "ɖaɭimbɔ keũʈʰi"
+        "price": "ɖaɭimbɔ ket̪e"
+    - lemma: "ତେନ୍ତୁଳି"
+      key: "tentuli"
+      reading: "tentuḷi"
+      ipa: "t̪en̪t̪uɭi"
+      forms:
+        "which": "କେଉଁ ତେନ୍ତୁଳି"
+        "how-many": "କେତେ ତେନ୍ତୁଳି"
+        "where": "ତେନ୍ତୁଳି କେଉଁଠି"
+        "price": "ତେନ୍ତୁଳି କେତେ"
+      readings:
+        "which": "keũ tentuḷi"
+        "how-many": "kete tentuḷi"
+        "where": "tentuḷi keũṭhi"
+        "price": "tentuḷi kete"
+      ipas:
+        "which": "keũ t̪en̪t̪uɭi"
+        "how-many": "ket̪e t̪en̪t̪uɭi"
+        "where": "t̪en̪t̪uɭi keũʈʰi"
+        "price": "t̪en̪t̪uɭi ket̪e"
+    - lemma: "ଲେମୁ"
+      key: "lemu"
+      reading: "lemu"
+      ipa: "lemu"
+      forms:
+        "which": "କେଉଁ ଲେମୁ"
+        "how-many": "କେତେ ଲେମୁ"
+        "where": "ଲେମୁ କେଉଁଠି"
+        "price": "ଲେମୁ କେତେ"
+      readings:
+        "which": "keũ lemu"
+        "how-many": "kete lemu"
+        "where": "lemu keũṭhi"
+        "price": "lemu kete"
+      ipas:
+        "which": "keũ lemu"
+        "how-many": "ket̪e lemu"
+        "where": "lemu keũʈʰi"
+        "price": "lemu ket̪e"
+    - lemma: "ପିଠା"
+      key: "pitha"
+      reading: "piṭhā"
+      ipa: "piʈʰa"
+      forms:
+        "which": "କେଉଁ ପିଠା"
+        "how-many": "କେତେ ପିଠା"
+        "where": "ପିଠା କେଉଁଠି"
+        "price": "ପିଠା କେତେ"
+      readings:
+        "which": "keũ piṭhā"
+        "how-many": "kete piṭhā"
+        "where": "piṭhā keũṭhi"
+        "price": "piṭhā kete"
+      ipas:
+        "which": "keũ piʈʰa"
+        "how-many": "ket̪e piʈʰa"
+        "where": "piʈʰa keũʈʰi"
+        "price": "piʈʰa ket̪e"
+    - lemma: "ମଣ୍ଡା"
+      key: "manda"
+      reading: "maṇḍā"
+      ipa: "mɔɳɖa"
+      forms:
+        "which": "କେଉଁ ମଣ୍ଡା"
+        "how-many": "କେତେ ମଣ୍ଡା"
+        "where": "ମଣ୍ଡା କେଉଁଠି"
+        "price": "ମଣ୍ଡା କେତେ"
+      readings:
+        "which": "keũ maṇḍā"
+        "how-many": "kete maṇḍā"
+        "where": "maṇḍā keũṭhi"
+        "price": "maṇḍā kete"
+      ipas:
+        "which": "keũ mɔɳɖa"
+        "how-many": "ket̪e mɔɳɖa"
+        "where": "mɔɳɖa keũʈʰi"
+        "price": "mɔɳɖa ket̪e"
+    - lemma: "ଖିରି"
+      key: "khiri"
+      reading: "khiri"
+      ipa: "kʰiɾi"
+      forms:
+        "which": "କେଉଁ ଖିରି"
+        "how-many": "କେତେ ଖିରି"
+        "where": "ଖିରି କେଉଁଠି"
+        "price": "ଖିରି କେତେ"
+      readings:
+        "which": "keũ khiri"
+        "how-many": "kete khiri"
+        "where": "khiri keũṭhi"
+        "price": "khiri kete"
+      ipas:
+        "which": "keũ kʰiɾi"
+        "how-many": "ket̪e kʰiɾi"
+        "where": "kʰiɾi keũʈʰi"
+        "price": "kʰiɾi ket̪e"
+    - lemma: "ପାପଡ଼"
+      key: "papara"
+      reading: "pāpaṛa"
+      ipa: "papɔɽɔ"
+      forms:
+        "which": "କେଉଁ ପାପଡ଼"
+        "how-many": "କେତେ ପାପଡ଼"
+        "where": "ପାପଡ଼ କେଉଁଠି"
+        "price": "ପାପଡ଼ କେତେ"
+      readings:
+        "which": "keũ pāpaṛa"
+        "how-many": "kete pāpaṛa"
+        "where": "pāpaṛa keũṭhi"
+        "price": "pāpaṛa kete"
+      ipas:
+        "which": "keũ papɔɽɔ"
+        "how-many": "ket̪e papɔɽɔ"
+        "where": "papɔɽɔ keũʈʰi"
+        "price": "papɔɽɔ ket̪e"
+    - lemma: "ସିଙ୍ଗଡ଼ା"
+      key: "singara"
+      reading: "siṅgaṛā"
+      ipa: "siŋɡɔɽa"
+      forms:
+        "which": "କେଉଁ ସିଙ୍ଗଡ଼ା"
+        "how-many": "କେତେ ସିଙ୍ଗଡ଼ା"
+        "where": "ସିଙ୍ଗଡ଼ା କେଉଁଠି"
+        "price": "ସିଙ୍ଗଡ଼ା କେତେ"
+      readings:
+        "which": "keũ siṅgaṛā"
+        "how-many": "kete siṅgaṛā"
+        "where": "siṅgaṛā keũṭhi"
+        "price": "siṅgaṛā kete"
+      ipas:
+        "which": "keũ siŋɡɔɽa"
+        "how-many": "ket̪e siŋɡɔɽa"
+        "where": "siŋɡɔɽa keũʈʰi"
+        "price": "siŋɡɔɽa ket̪e"
+    - lemma: "ଜଳଖିଆ"
+      key: "jalakhia"
+      reading: "jaḷakhiā"
+      ipa: "d͡ʒɔɭɔkʰia"
+      forms:
+        "which": "କେଉଁ ଜଳଖିଆ"
+        "how-many": "କେତେ ଜଳଖିଆ"
+        "where": "ଜଳଖିଆ କେଉଁଠି"
+        "price": "ଜଳଖିଆ କେତେ"
+      readings:
+        "which": "keũ jaḷakhiā"
+        "how-many": "kete jaḷakhiā"
+        "where": "jaḷakhiā keũṭhi"
+        "price": "jaḷakhiā kete"
+      ipas:
+        "which": "keũ d͡ʒɔɭɔkʰia"
+        "how-many": "ket̪e d͡ʒɔɭɔkʰia"
+        "where": "d͡ʒɔɭɔkʰia keũʈʰi"
+        "price": "d͡ʒɔɭɔkʰia ket̪e"
+    - lemma: "ଖାଦ୍ୟ"
+      key: "khadya"
+      reading: "khādya"
+      ipa: "kʰad̪jɔ"
+      forms:
+        "which": "କେଉଁ ଖାଦ୍ୟ"
+        "how-many": null
+        "where": "ଖାଦ୍ୟ କେଉଁଠି"
+        "price": "ଖାଦ୍ୟ କେତେ"
+      readings:
+        "which": "keũ khādya"
+        "where": "khādya keũṭhi"
+        "price": "khādya kete"
+      ipas:
+        "which": "keũ kʰad̪jɔ"
+        "where": "kʰad̪jɔ keũʈʰi"
+        "price": "kʰad̪jɔ ket̪e"
+    - lemma: "ଚା"
+      key: "ca"
+      reading: "cā"
+      ipa: "t͡ʃa"
+      forms:
+        "which": "କେଉଁ ଚା"
+        "how-many": null
+        "where": "ଚା କେଉଁଠି"
+        "price": "ଚା କେତେ"
+      readings:
+        "which": "keũ cā"
+        "where": "cā keũṭhi"
+        "price": "cā kete"
+      ipas:
+        "which": "keũ t͡ʃa"
+        "where": "t͡ʃa keũʈʰi"
+        "price": "t͡ʃa ket̪e"
+    - lemma: "ରସ"
+      key: "rasa"
+      reading: "rasa"
+      ipa: "ɾɔsɔ"
+      forms:
+        "which": "କେଉଁ ରସ"
+        "how-many": null
+        "where": "ରସ କେଉଁଠି"
+        "price": "ରସ କେତେ"
+      readings:
+        "which": "keũ rasa"
+        "where": "rasa keũṭhi"
+        "price": "rasa kete"
+      ipas:
+        "which": "keũ ɾɔsɔ"
+        "where": "ɾɔsɔ keũʈʰi"
+        "price": "ɾɔsɔ ket̪e"
+    - lemma: "ଜଳ"
+      key: "jala"
+      reading: "jaḷa"
+      ipa: "d͡ʒɔɭɔ"
+      forms:
+        "which": "କେଉଁ ଜଳ"
+        "how-many": null
+        "where": "ଜଳ କେଉଁଠି"
+        "price": "ଜଳ କେତେ"
+      readings:
+        "which": "keũ jaḷa"
+        "where": "jaḷa keũṭhi"
+        "price": "jaḷa kete"
+      ipas:
+        "which": "keũ d͡ʒɔɭɔ"
+        "where": "d͡ʒɔɭɔ keũʈʰi"
+        "price": "d͡ʒɔɭɔ ket̪e"
+    - lemma: "ବସ୍ତା"
+      key: "basta"
+      reading: "bastā"
+      ipa: "bɔst̪a"
+      forms:
+        "which": "କେଉଁ ବସ୍ତା"
+        "how-many": "କେତେ ବସ୍ତା"
+        "where": "ବସ୍ତା କେଉଁଠି"
+        "price": "ବସ୍ତା କେତେ"
+      readings:
+        "which": "keũ bastā"
+        "how-many": "kete bastā"
+        "where": "bastā keũṭhi"
+        "price": "bastā kete"
+      ipas:
+        "which": "keũ bɔst̪a"
+        "how-many": "ket̪e bɔst̪a"
+        "where": "bɔst̪a keũʈʰi"
+        "price": "bɔst̪a ket̪e"
+    - lemma: "ବାକ୍ସ"
+      key: "baksa"
+      reading: "bāksa"
+      ipa: "baksɔ"
+      forms:
+        "which": "କେଉଁ ବାକ୍ସ"
+        "how-many": "କେତେ ବାକ୍ସ"
+        "where": "ବାକ୍ସ କେଉଁଠି"
+        "price": "ବାକ୍ସ କେତେ"
+      readings:
+        "which": "keũ bāksa"
+        "how-many": "kete bāksa"
+        "where": "bāksa keũṭhi"
+        "price": "bāksa kete"
+      ipas:
+        "which": "keũ baksɔ"
+        "how-many": "ket̪e baksɔ"
+        "where": "baksɔ keũʈʰi"
+        "price": "baksɔ ket̪e"
+    - lemma: "ଟୋକେଇ"
+      key: "tokei"
+      reading: "ṭokei"
+      ipa: "ʈokei"
+      forms:
+        "which": "କେଉଁ ଟୋକେଇ"
+        "how-many": "କେତେ ଟୋକେଇ"
+        "where": "ଟୋକେଇ କେଉଁଠି"
+        "price": "ଟୋକେଇ କେତେ"
+      readings:
+        "which": "keũ ṭokei"
+        "how-many": "kete ṭokei"
+        "where": "ṭokei keũṭhi"
+        "price": "ṭokei kete"
+      ipas:
+        "which": "keũ ʈokei"
+        "how-many": "ket̪e ʈokei"
+        "where": "ʈokei keũʈʰi"
+        "price": "ʈokei ket̪e"
+    - lemma: "ତରାଜୁ"
+      key: "taraju"
+      reading: "tarāju"
+      ipa: "t̪ɔɾad͡ʒu"
+      forms:
+        "which": "କେଉଁ ତରାଜୁ"
+        "how-many": "କେତେ ତରାଜୁ"
+        "where": "ତରାଜୁ କେଉଁଠି"
+        "price": "ତରାଜୁ କେତେ"
+      readings:
+        "which": "keũ tarāju"
+        "how-many": "kete tarāju"
+        "where": "tarāju keũṭhi"
+        "price": "tarāju kete"
+      ipas:
+        "which": "keũ t̪ɔɾad͡ʒu"
+        "how-many": "ket̪e t̪ɔɾad͡ʒu"
+        "where": "t̪ɔɾad͡ʒu keũʈʰi"
+        "price": "t̪ɔɾad͡ʒu ket̪e"
+    - lemma: "କାଗଜ"
+      key: "kagaja"
+      reading: "kāgaja"
+      ipa: "kaɡɔd͡ʒɔ"
+      forms:
+        "which": "କେଉଁ କାଗଜ"
+        "how-many": "କେତେ କାଗଜ"
+        "where": "କାଗଜ କେଉଁଠି"
+        "price": "କାଗଜ କେତେ"
+      readings:
+        "which": "keũ kāgaja"
+        "how-many": "kete kāgaja"
+        "where": "kāgaja keũṭhi"
+        "price": "kāgaja kete"
+      ipas:
+        "which": "keũ kaɡɔd͡ʒɔ"
+        "how-many": "ket̪e kaɡɔd͡ʒɔ"
+        "where": "kaɡɔd͡ʒɔ keũʈʰi"
+        "price": "kaɡɔd͡ʒɔ ket̪e"
+    - lemma: "ଲଫାଫା"
+      key: "laphapha"
+      reading: "laphāphā"
+      ipa: "lɔpʰapʰa"
+      forms:
+        "which": "କେଉଁ ଲଫାଫା"
+        "how-many": "କେତେ ଲଫାଫା"
+        "where": "ଲଫାଫା କେଉଁଠି"
+        "price": "ଲଫାଫା କେତେ"
+      readings:
+        "which": "keũ laphāphā"
+        "how-many": "kete laphāphā"
+        "where": "laphāphā keũṭhi"
+        "price": "laphāphā kete"
+      ipas:
+        "which": "keũ lɔpʰapʰa"
+        "how-many": "ket̪e lɔpʰapʰa"
+        "where": "lɔpʰapʰa keũʈʰi"
+        "price": "lɔpʰapʰa ket̪e"
+    - lemma: "ଥଳି"
+      key: "thali"
+      reading: "thaḷi"
+      ipa: "t̪ʰɔɭi"
+      forms:
+        "which": "କେଉଁ ଥଳି"
+        "how-many": "କେତେ ଥଳି"
+        "where": "ଥଳି କେଉଁଠି"
+        "price": "ଥଳି କେତେ"
+      readings:
+        "which": "keũ thaḷi"
+        "how-many": "kete thaḷi"
+        "where": "thaḷi keũṭhi"
+        "price": "thaḷi kete"
+      ipas:
+        "which": "keũ t̪ʰɔɭi"
+        "how-many": "ket̪e t̪ʰɔɭi"
+        "where": "t̪ʰɔɭi keũʈʰi"
+        "price": "t̪ʰɔɭi ket̪e"
+    - lemma: "ପାଣି"
+      key: "pani"
+      reading: "pāṇi"
+      ipa: "paɳi"
+      forms:
+        "which": "କେଉଁ ପାଣି"
+        "how-many": null
+        "where": "ପାଣି କେଉଁଠି"
+        "price": "ପାଣି କେତେ"
+      readings:
+        "which": "keũ pāṇi"
+        "where": "pāṇi keũṭhi"
+        "price": "pāṇi kete"
+      ipas:
+        "which": "keũ paɳi"
+        "where": "paɳi keũʈʰi"
+        "price": "paɳi ket̪e"
