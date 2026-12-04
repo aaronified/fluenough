@@ -1,0 +1,177 @@
+# The Thai dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+#
+# Owner, 2026-12-04: headword in the language's first script, meanings in English,
+# no romanised headwords or readings. Thai's only script in assets/languages.yaml
+# is `thai`. Status of the pack: "Sourced: Wiktionary" (no Tatoeba, see below).
+schema: 1
+language: "th"
+name: "Thai"
+scripts: ["THAI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Thai"
+    url: "https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl"
+    lang_code: "th"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Thai"
+  # No Tatoeba block. Thai has no spaces between words, so the example linker
+  # (dictionary_lib.words) reads a sentence as one word: of Tatoeba's 6,864 Thai
+  # sentences 6,369 are a single "word" and only 282 of 7,513 "words" are a
+  # headword, so nothing links (as for Japanese and Chinese). Tool change needed
+  # for th: a Thai word segmenter, or a substring linker. Only Wiktionary's own
+  # sense examples ship.
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns),
+  # `character` (the 44 consonant letters and punctuation: the pack has no
+  # code for a letter), `prefix`, `suffix`, `infix`, `punct`, `symbol`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    prep_phrase: "phrase"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    classifier: "clf"
+    phrase: "phrase"
+    proverb: "proverb"
+  # The Spanish safety set (the validator's gate) plus `abbreviation` and
+  # `initialism`: a redirect row of an alt-of sense never passes drop_form_tags, and
+  # Thai's abbreviation senses made rows such as ฆตต. -> ฆ่าตัวตาย (Internet
+  # initialism of "to commit suicide") and ฝ -> ฝรั่ง. Cost: every real
+  # abbreviation sense goes (counts in the build report). Other tags in the extract
+  # (formal, slang, colloquial, poetic, humorous, Internet, ...) are register
+  # or topic, which a sense shows as tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard",
+                    "abbreviation", "initialism"]
+  # The source's table markers, its romanisation rows, and `classifier`: a
+  # noun's classifier (ตัว on หมา) is a form row in the source, not an inflection,
+  # and would make a search for the classifier land on every noun it counts.
+  # Also dropped: `abstract-noun` (5,011 rows: the template's mechanical การ+verb and
+  # ความ+adjective, which makes non-words such as การคน and การจาน); the form rows
+  # tagged misspelling, nonstandard or proscribed (the source lists them in the
+  # table of the correct word); and `interjection` (the table of สัตว์ lists its
+  # vulgar spelling variants สัส สัด สาด... under that tag). Kept: `alternative`.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "transcription", "transliteration", "classifier",
+                   "abstract-noun", "misspelling", "nonstandard", "proscribed",
+                   "interjection"]
+  # The extract's forms carry a romanisation (RTGS-like) on nearly every
+  # entry: a form with a letter outside Thai script is dropped, so no romanised
+  # form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example (Wiktionary's) and its English translation (the
+  # translation side uses tools/dictionary_block_en.yaml): sexual and explicit
+  # terms, slurs, obscenities, rape, suicide and self-harm, condoms, links, the
+  # word Tatoeba, and more than `max_digits` digits.
+  #
+  # Thai has no spaces, so the example splitter reads a whole clause as one
+  # "word": `block_words` match only a one-word text, and the real work is done
+  # by `block_patterns`, regular expressions searched as SUBSTRINGS of the
+  # folded text. The fold is NFKD, which splits sara am (ำ U+0E33) into
+  # nikhahit + sara aa (ํา U+0E4D U+0E32): the patterns and phrases below are
+  # written in that folded form (a pattern typed with ำ would never match).
+  # Each pattern was checked against every Thai headword and form of the
+  # extract: only the intended words match, and the few ordinary words that
+  # contain a stem carry a lookahead (กะหรี่ปั๊บ curry puff, ถุงยางพารา,
+  # แม่งาน; กระดอ is a whole-word block only, because of กระดอง shell). The impolite
+  # pronoun มึง and the breast word เต้านม are blocked too, after the leak scan
+  # found them in examples. Left out as ambiguous with everyday words, and so not blocked:
+  # หี (หีบ chest), เหี้ย (monitor lizard, เหี้ยม), สัส
+  # (สัสดี), แรด (rhinoceros), ลึงค์ (grammatical gender), ตูด, ตัณหา, กาม
+  # (กามเทพ), ไอ้ and อี (ordinary male and female titles, only vulgar as a form of
+  # address), นม, หัวนม (a bottle's teat), ชักว่าว (also to fly a kite), ช่วยตัวเอง,
+  # คิดสั้น (also short-sighted), ตุ๊ด, จมน้ำตาย (accidental drowning), ผูกคอ.
+  max_digits: 4
+  block_words:
+      ["tatoeba", "ควย", "หี", "เย็ด", "จิ๋ม", "กระดอ", "เซ็กส์", "เซ็กซ์", "เพศสัมพันธ์",
+      "โสเภณี", "ลามก", "อนาจาร", "ข่มขืน", "ถุงยางอนามัย", "ถุงยาง", "ฆ่าตัวตาย", "ตอแหล",
+      "ดอกทอง", "ส้นตีน", "แม่ง", "แขวนคอ"]
+  block_patterns:
+      ["tatoeba", "ควย", "เย็ด", "จิ๋ม", "เซ็กส์", "เซ็กซ์", "เพศสัมพันธ์", "ร่วมเพศ",
+      "ร่วมประเวณี", "ประเวณี", "สังวาส", "อวัยวะเพศ", "องคชาต", "อัณฑะ", "ช่องคลอด",
+      "น้ําอสุจิ", "อสุจิ", "น้ํากาม", "สําเร็จความใคร่", "กามารมณ์", "ลามก", "อนาจาร",
+      "หนังโป๊", "ภาพโป๊", "รูปโป๊", "โป๊เปลือย", "โสเภณี", "ขายตัว", "กะ?หรี่(?!ปั๊บ)",
+      "กระหรี่(?!ปั๊บ)", "ดอกทอง", "ตอแหล", "ส้นตีน", "ไอ้สัตว์", "อีสัตว์", "ไอ้เหี้ย",
+      "อีเหี้ย", "ไอ้ควย", "ชาติหมา", "แม่ง(?!าน)", "(?<!ห)มึง", "เต้านม", "เซ็กซี่", "ข่มขืน",
+      "กระทําชําเรา", "รุมโทรม", "ล่วงละเมิดทางเพศ", "ละเมิดทางเพศ", "ล่วงเกินทางเพศ",
+      "คุกคามทางเพศ", "ถุงยางอนามัย", "ถุงยาง(?!พารา)", "ถุงอนามัย", "ฆ่าตัวตาย", "ฆ่าตัวเอง",
+      "ฆ่าตนเอง", "อัตวินิบาต", "ผูกคอตาย", "แขวนคอ", "กรีดข้อมือ", "กรีดแขนตัวเอง",
+      "กรีดตัวเอง", "เผาตัวตาย", "เผาตัวเอง", "โดดน้ําตาย", "กระโดดน้ําตาย", "จมน้ําตัวเอง",
+      "ปลิดชีพตัวเอง", "ปลิดชีวิตตัวเอง", "ปลิดชีวิตตนเอง", "จบชีวิตตัวเอง", "จบชีวิตตนเอง",
+      "ทําร้ายตัวเอง", "ไอ้เจ๊ก", "ไอ้แขก", "[a-z]"]
+  block_phrases:
+      ["ผูก\\s?คอ\\s?ตัว\\s?เอง", "แขวน\\s?คอ\\s?ตัว\\s?เอง", "ฆ่า\\s?ตัว\\s?ตาย",
+      "กรีด\\s?ข้อ\\s?มือ", "เผา\\s?ตัว\\s?ตาย", "โดด\\s?น้ํา\\s?ตาย",
+      "จบ\\s?ชีวิต\\s?ตัว\\s?เอง", "ปลิด\\s?ชีวิต\\s?ตัว\\s?เอง", "ฆ่า\\s?ตัว\\s?เอง"]
+  link_tlds: ["th"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+# No IPA and no reading: tools/transcribe.py has no Thai engine (`transcribe('น้ำ','th')`
+# raises KeyError) and decks/th has no phonetics file; the extract's romanisation is
+# not Thai script (owner, 2026-12-04: own script only).
+engines:
+  reading: false
+  variety: "Standard Thai (Central Thai); no pronunciation is shipped"
+checks:
+  # headwords (one with sara am ำ, which the NFKD fold splits, one with the vowel ๅ, one with
+  # a leading vowel), forms that land on their base word, English glosses.
+  - {query: "น้ำ", id: "น้ำ#noun", via: "h"}
+  - {query: "นำ", id: "นำ#verb", via: "h"}
+  - {query: "ภาษา", id: "ภาษา#noun", via: "h"}
+  - {query: "ฤๅษี", id: "ฤๅษี#noun", via: "h"}
+  - {query: "เก้าอี้", id: "เก้าอี้#noun", via: "h"}
+  - {query: "ใหม่", id: "ใหม่#adj", via: "h"}
+  - {query: "ฉะบับ", id: "ฉบับ#noun", via: "f"}
+  - {query: "ฤษี", id: "ฤๅษี#noun", via: "f"}
+  - {query: "water", id: "น้ำ#noun", via: "g"}
+  - {query: "teacher", id: "ครู#noun", via: "g"}
+# The 44 consonants in dictionary order (ฤ and ฦ where Thai dictionaries put them,
+# after ร and ล), then the leading vowels. Thai dictionaries sort a word that starts
+# with a leading vowel (เ แ โ ใ ไ) by the CONSONANT after it; the collator keys on
+# the first letter only, so เ-, แ-, โ-, ใ- and ไ-words are grouped under their own
+# letters after ฮ, not among the consonants. Vowel signs, tone marks and the
+# other vowel letters (ะ า ำ) are not listed: they sort after the letters by
+# code point.
+collation:
+  alphabet: ["ก", "ข", "ฃ", "ค", "ฅ", "ฆ", "ง", "จ", "ฉ", "ช", "ซ", "ฌ", "ญ", "ฎ", "ฏ",
+             "ฐ", "ฑ", "ฒ", "ณ", "ด", "ต", "ถ", "ท", "ธ", "น", "บ", "ป", "ผ", "ฝ", "พ",
+             "ฟ", "ภ", "ม", "ย", "ร", "ฤ", "ล", "ฦ", "ว", "ศ", "ษ", "ส", "ห", "ฬ", "อ",
+             "ฮ", "เ", "แ", "โ", "ใ", "ไ"]
+search:
+  # Thai's marks (vowel signs, tone marks) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
