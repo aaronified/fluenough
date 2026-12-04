@@ -82,12 +82,13 @@ filters:
   # tags `Medan`, `Riau`, `Banten`, `Bima`, `Sumbawa`, `Borneo`, `West-Sumatra`
   # and `West-Java`. `Jakarta` (colloquial Jakartan, the everyday informal
   # register: gue, lu) is kept, shown with its tag. The extract has no `taboo`
-  # tag.
+  # tag. A sense tag is compared in lower case (the converter lower-cases the
+  # source's tags), so every entry here is written in lower case.
   drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
                     "misspelling", "nonstandard", "dialectal", "regional",
-                    "Prokem", "Medan", "Riau", "Banten", "Bima", "Sumbawa",
-                    "Borneo", "West-Sumatra", "West-Java"]
+                    "prokem", "medan", "riau", "banten", "bima", "sumbawa",
+                    "borneo", "west-sumatra", "west-java"]
   # A form row with any of these tags is dropped. Spanish's table markers
   # (`canonical` also drops the 7,100 rows that re-spell the headword with
   # pronunciation marks, `bêrjalan`), and the abbreviation rows (`initialism`,
