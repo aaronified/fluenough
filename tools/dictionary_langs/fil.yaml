@@ -102,9 +102,9 @@ examples:
        "^kantot", "^kantut", "^salsal", "^jakol", "b(?:in)?igti", "^pagtatalik", "^nagtatalik", "^nagtalik", "^magtalik", "^makipagtalik", "^nakipagtalik", "^pakikipagtalik", "^kondom",
        "^patiwakal", "^magpatiwakal", "^nagpatiwakal", "^pagpapatiwakal"]
   block_phrases:
-      ["\\b\\w*laslas\\w*\\b (?:\\w+ ){0,3}(?:sarili|lalamunan|pulso|leeg)",
-       "\\b(?:binaril|bumaril|babarilin|barilin|sinaksak|sumaksak|saksakin|nagsaksak|tinaga|taga[ -]?in|hiniwa|nahiwa|hihiwain|hiwain|sinugatan|sugatan) (?:\\w+ ){0,3}sarili\\b",
-       "\\bsarili (?:\\w+ ){0,3}(?:binaril|sinaksak|hiniwa|nilaslas|pinatay)\\b",
+      ["\\b\\w*laslas\\w*\\b (?:\\w+ ){0,5}(?:sarili|lalamunan|pulso|leeg)",
+       "\\b(?:binaril|bumaril|babarilin|barilin|sinaksak|sumaksak|saksakin|nagsaksak|tinaga|taga[ -]?in|hiniwa|nahiwa|hihiwain|hiwain|sinugatan|sugatan) (?:\\w+ ){0,5}sarili\\b",
+       "\\bsarili (?:\\w+ ){0,5}(?:binaril|sinaksak|hiniwa|nilaslas|pinatay)\\b",
        "\\b(gago|gaga|ulol|tarantado) ka\\b",
        "\\b(pinatay|papatayin|pumatay|nilunod|lunurin|nilason|lalasunin) (ko|mo|niya|nila|namin|natin)? ?(ang )?(aking |iyong |kanyang |kaniyang |ating )?(sarili|sarili ko|sarili mo|sarili niya)\\b",
        "\\bnagpapakamatay\\b", "\\bkalapating mababa ang lipad\\b",
