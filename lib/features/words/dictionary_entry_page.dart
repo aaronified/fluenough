@@ -328,9 +328,8 @@ class _EntryViewState extends State<_EntryView> {
                     ? l10n.wordsEntryFormNote(form)
                     : l10n.wordsEntryFormNoteTags(
                         form,
-                        shownFormTags(typed.tags).join(
-                          l10n.commonListSeparator,
-                        ),
+                        shownFormTags(typed.tags)
+                            .join(l10n.commonListSeparator),
                       ),
                 style: muted,
               ),
@@ -432,22 +431,19 @@ class _EntryViewState extends State<_EntryView> {
                 ),
               ),
             ] else ...<Widget>[
-              for (final (i, found) in (_allCards
-                  ? inDecks
-                  : inDecks.take(_shownCards).toList()).indexed) ...<Widget>[
+              for (final (i, found)
+                  in (_allCards ? inDecks : inDecks.take(_shownCards).toList())
+                      .indexed) ...<Widget>[
                 if (i == 0 || found.fit != inDecks[i - 1].fit)
                   Padding(
                     padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 8),
                     child: Semantics(
                       header: true,
-                      child: Text(
-                        switch (found.fit) {
-                          CardFit.word => l10n.wordsGroupWords,
-                          CardFit.phrase => l10n.wordsGroupPhrases,
-                          CardFit.sentence => l10n.wordsGroupSentences,
-                        },
-                        style: muted,
-                      ),
+                      child: Text(switch (found.fit) {
+                        CardFit.word => l10n.wordsGroupWords,
+                        CardFit.phrase => l10n.wordsGroupPhrases,
+                        CardFit.sentence => l10n.wordsGroupSentences,
+                      }, style: muted),
                     ),
                   ),
                 _CardRow(
@@ -577,10 +573,10 @@ class _CardRow extends StatelessWidget {
     final fitName = deck?.deck.genre == 'culture'
         ? l10n.wordsCardFitCulture
         : switch (fit) {
-      CardFit.word => l10n.wordsCardFitWord,
-      CardFit.phrase => l10n.wordsCardFitPhrase,
-      CardFit.sentence => l10n.wordsCardFitSentence,
-    };
+            CardFit.word => l10n.wordsCardFitWord,
+            CardFit.phrase => l10n.wordsCardFitPhrase,
+            CardFit.sentence => l10n.wordsCardFitSentence,
+          };
     final text = card.target;
     final spans = DictionaryStanding.wordSpansIn(text, word);
     final style = theme.textTheme.bodyLarge!;

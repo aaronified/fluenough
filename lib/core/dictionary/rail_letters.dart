@@ -4,7 +4,10 @@ import 'pack_manifest.dart';
 /// mockup, words-tab.md, "Letter sets"): the letters the rail shows, in the
 /// language's order, and where each letter it does not show goes.
 class RailSet {
-  const RailSet({required this.letters, this.groups = const <String, String>{}});
+  const RailSet({
+    required this.letters,
+    this.groups = const <String, String>{},
+  });
 
   /// The letters the rail shows, in order.
   final List<String> letters;

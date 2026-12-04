@@ -26,18 +26,23 @@ void main() {
       expect(sections, isNotEmpty);
       final starts = sections.map((s) => s.start).toList();
       expect(starts, orderedEquals(<int>[...starts]..sort()));
-      expect(sections.first.start + sections.fold(0, (a, s) => a + s.count),
-          reader.manifest.entryCount);
-    });
-
-    test('a language with no set falls back to the pack\'s own letters', () async {
-      final reader = await _open('bn');
-      final sections = railSections(reader.manifest, null);
       expect(
-        sections.map((s) => s.letter),
-        reader.manifest.jump.map((j) => j.letter),
+        sections.first.start + sections.fold(0, (a, s) => a + s.count),
+        reader.manifest.entryCount,
       );
     });
+
+    test(
+      'a language with no set falls back to the pack\'s own letters',
+      () async {
+        final reader = await _open('bn');
+        final sections = railSections(reader.manifest, null);
+        expect(
+          sections.map((s) => s.letter),
+          reader.manifest.jump.map((j) => j.letter),
+        );
+      },
+    );
 
     test('es, bn and hi have sets of the sizes the mockup draws', () {
       expect(railSets['es']!.letters, hasLength(27));
@@ -62,11 +67,7 @@ void main() {
       await pumpScreen(
         tester,
         Scaffold(
-          body: AlphabetRail(
-            sections: sections,
-            active: 1,
-            onPick: picked.add,
-          ),
+          body: AlphabetRail(sections: sections, active: 1, onPick: picked.add),
         ),
       );
       return picked;

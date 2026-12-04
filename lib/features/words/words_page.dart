@@ -749,11 +749,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
         if (before != null && before.headword == first.headword) return null;
       }
       final group = <DictionaryEntry>[first];
-      for (
-        var k = n + 1;
-        k < n + 8 && k < reader.manifest.entryCount;
-        k++
-      ) {
+      for (var k = n + 1; k < n + 8 && k < reader.manifest.entryCount; k++) {
         final next = await _entry(reader, k);
         if (next == null || next.headword != first.headword) break;
         group.add(next);
@@ -1162,35 +1158,34 @@ class _WordRow extends StatelessWidget {
   final void Function(int number, {String? form}) onTap;
 
   @override
-  Widget build(BuildContext context) =>
-      FutureBuilder<List<DictionaryEntry>?>(
-        future: group,
-        builder: (context, snapshot) {
-          final entries = snapshot.data;
-          if (entries == null) {
-            return SizedBox(
-              height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
-            );
-          }
-          MasteryLevel? level;
-          for (final e in entries) {
-            final at = levels?[e.number];
-            if (at != null && (level == null || at.index > level.index)) {
-              level = at;
-            }
-          }
-          return WordCard(
-            entries: entries,
-            level: level,
-            standingKnown: levels != null,
-            onlyInside:
-                level == MasteryLevel.fresh &&
-                standing != null &&
-                !entries.any(standing!.hasWordCard),
-            onTap: (n) => onTap(n),
-          );
-        },
+  Widget build(BuildContext context) => FutureBuilder<List<DictionaryEntry>?>(
+    future: group,
+    builder: (context, snapshot) {
+      final entries = snapshot.data;
+      if (entries == null) {
+        return SizedBox(
+          height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
+        );
+      }
+      MasteryLevel? level;
+      for (final e in entries) {
+        final at = levels?[e.number];
+        if (at != null && (level == null || at.index > level.index)) {
+          level = at;
+        }
+      }
+      return WordCard(
+        entries: entries,
+        level: level,
+        standingKnown: levels != null,
+        onlyInside:
+            level == MasteryLevel.fresh &&
+            standing != null &&
+            !entries.any(standing!.hasWordCard),
+        onTap: (n) => onTap(n),
       );
+    },
+  );
 }
 
 /// The sticky header of a letter, pinned under the search while its words
@@ -1219,7 +1214,10 @@ class _LetterHeader extends SliverPersistentHeaderDelegate {
     BuildContext context,
     double shrinkOffset,
     bool overlapsContent,
-  ) => ColoredBox(color: background, child: child);
+  ) => SizedBox(
+    height: extent,
+    child: ColoredBox(color: background, child: child),
+  );
 
   @override
   bool shouldRebuild(_LetterHeader old) =>

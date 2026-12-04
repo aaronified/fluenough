@@ -142,22 +142,20 @@ class _AlphabetRailState extends State<AlphabetRail> {
       slider: true,
       label: l10n.wordsRailLabel,
       value: l10n.wordsRailValue(section.letter, index + 1, _count),
-      increasedValue: index + 1 < _count
-          ? l10n.wordsRailValue(
-              widget.sections[index + 1].letter,
-              index + 2,
-              _count,
-            )
-          : null,
-      decreasedValue: index > 0
-          ? l10n.wordsRailValue(
-              widget.sections[index - 1].letter,
-              index,
-              _count,
-            )
-          : null,
-      onIncrease: () => _step(1),
-      onDecrease: () => _step(-1),
+      // The value, and what it becomes a step either way: at an end the step
+      // is not offered, and its value is the current one.
+      increasedValue: l10n.wordsRailValue(
+        widget.sections[math.min(index + 1, _count - 1)].letter,
+        math.min(index + 2, _count),
+        _count,
+      ),
+      decreasedValue: l10n.wordsRailValue(
+        widget.sections[math.max(index - 1, 0)].letter,
+        math.max(index, 1),
+        _count,
+      ),
+      onIncrease: index + 1 < _count ? () => _step(1) : null,
+      onDecrease: index > 0 ? () => _step(-1) : null,
       child: LayoutBuilder(
         builder: (context, box) {
           final height = box.maxHeight;
