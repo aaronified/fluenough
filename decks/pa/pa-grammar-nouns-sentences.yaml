@@ -1,0 +1,178 @@
+# Punjabi wave 3 (unit 20 (nouns)). Sentences composed by the builder from words the path teaches, each checked against the unit's tables. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-nouns-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3100"
+    target: "ਇਹ ਮੁੰਡਾ ਹੈ।"
+    reading: "ih muṇḍā hai."
+    ipa: "eː˥ mʊɳɖaː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3101"
+    target: "ਇਹ ਮੁੰਡੇ ਹਨ।"
+    reading: "ih muṇḍe han."
+    ipa: "eː˥ mʊɳɖeː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3102"
+    target: "ਇਹ ਕੁੜੀ ਹੈ।"
+    reading: "ih kuṛī hai."
+    ipa: "eː˥ kʊɽiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3103"
+    target: "ਇਹ ਕੁੜੀਆਂ ਹਨ।"
+    reading: "ih kuṛīāṁ han."
+    ipa: "eː˥ kʊɽiːãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3104"
+    target: "ਇਹ ਔਰਤ ਹੈ।"
+    reading: "ih aurat hai."
+    ipa: "eː˥ ɔːɾət̪ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3105"
+    target: "ਇਹ ਔਰਤਾਂ ਹਨ।"
+    reading: "ih aurtāṁ han."
+    ipa: "eː˥ ɔːɾt̪ãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਔਰਤਾਂ", ref: "pa-1012" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3106"
+    target: "ਮੇਰੇ ਦੋ ਭਰਾ ਹਨ।"
+    reading: "mere do bharā han."
+    ipa: "meːɾeː d̪oː pə˥˩ɾaː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3107"
+    target: "ਮੇਰੀਆਂ ਦੋ ਭੈਣਾਂ ਹਨ।"
+    reading: "merīāṁ do bhaiṇāṁ han."
+    ipa: "meːɾiːãː d̪oː pɛː˥˩ɳãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੇਰੀਆਂ", ref: "pa-0084" }, { word: "ਭੈਣਾਂ", ref: "pa-0108" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3108"
+    target: "ਘਰ ਵਿੱਚ ਦੋ ਬੱਚੇ ਹਨ।"
+    reading: "ghar vicc do bacce han."
+    ipa: "kə˥˩ɾ ʋɪtʃː d̪oː bətʃːeː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3109"
+    target: "ਪਿੰਡ ਵਿੱਚ ਘਰ ਹਨ।"
+    reading: "piṇḍ vicc ghar han."
+    ipa: "pɪɳɖ ʋɪtʃː kə˥˩ɾ ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3110"
+    target: "ਮੁੰਡੇ ਪਿੰਡ ਵਿੱਚ ਹਨ।"
+    reading: "muṇḍe piṇḍ vicc han."
+    ipa: "mʊɳɖeː pɪɳɖ ʋɪtʃː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3111"
+    target: "ਕੁੜੀ ਘਰ ਵਿੱਚ ਹੈ।"
+    reading: "kuṛī ghar vicc hai."
+    ipa: "kʊɽiː kə˥˩ɾ ʋɪtʃː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3112"
+    target: "ਮੈਂ ਮੁੰਡੇ ਨੂੰ ਦੇਖਦਾ ਹਾਂ।"
+    reading: "maiṁ muṇḍe nūṁ dekhdā hāṁ."
+    ipa: "mɛ̃ː mʊɳɖeː nũː d̪eːkʰd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3113"
+    target: "ਮੈਂ ਮੁੰਡਿਆਂ ਨੂੰ ਦੇਖਦਾ ਹਾਂ।"
+    reading: "maiṁ muṇḍiāṁ nūṁ dekhdā hāṁ."
+    ipa: "mɛ̃ː mʊɳɖɪãː nũː d̪eːkʰd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡਿਆਂ", ref: "pa-1013" }, { word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3114"
+    target: "ਅਧਿਆਪਕ ਕੁੜੀਆਂ ਨੂੰ ਬੁਲਾਉਂਦਾ ਹੈ।"
+    reading: "adhiāpak kuṛīāṁ nūṁ bulāuṁdā hai."
+    ipa: "ə˥d̪ɪaːpək kʊɽiːãː nũː bʊlaːʊnd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਬੁਲਾਉਂਦਾ", ref: "pa-1195" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3115"
+    target: "ਮੈਂ ਦੋਸਤਾਂ ਨੂੰ ਮਿਲਦਾ ਹਾਂ।"
+    reading: "maiṁ dostāṁ nūṁ mildā hāṁ."
+    ipa: "mɛ̃ː d̪oːst̪ãː nũː mɪld̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੋਸਤਾਂ", ref: "pa-0136" }, { word: "ਮਿਲਦਾ", ref: "pa-1038" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3116"
+    target: "ਮੈਂ ਭਰਾਵਾਂ ਨਾਲ ਖੇਡਦਾ ਹਾਂ।"
+    reading: "maiṁ bharāvāṁ nāl kheḍdā hāṁ."
+    ipa: "mɛ̃ː pə˥˩ɾaːʋãː naːl kʰeːɖd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਭਰਾਵਾਂ", ref: "pa-0107" }, { word: "ਖੇਡਦਾ", ref: "pa-1174" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3117"
+    target: "ਮੈਂ ਦੋ ਦਿਨਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ।"
+    reading: "maiṁ do dināṁ vicc āuṁdā hāṁ."
+    ipa: "mɛ̃ː d̪oː d̪ɪnãː ʋɪtʃː aːʊnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿਨਾਂ", ref: "pa-0063" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3118"
+    target: "ਉਹ ਸਾਲਾਂ ਤੋਂ ਇੱਥੇ ਰਹਿੰਦਾ ਹੈ।"
+    reading: "uh sālāṁ toṁ itthe rahindā hai."
+    ipa: "oː˥ saːlãː t̪õː ɪt̪ʰːeː ɾɛː˥nd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਾਲਾਂ", ref: "pa-0039" }, { word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
