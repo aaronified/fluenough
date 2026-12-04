@@ -78,12 +78,13 @@ filters:
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
                     "misspelling", "nonstandard"]
   # A form row with any of these tags is dropped.
-  # German tables also carry article-bearing and periphrastic rows (der freie,
+  # The `auxiliary` rows (the haben/sein row of every verb) are dropped too: they
+  # would put every verb under "haben" and "sein". German tables also carry article-bearing and periphrastic rows (der freie,
   # ich werde gehen): includes-article and multiword-construction rows are
   # dropped, the single-word forms stay.
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical",
-                   "includes-article", "multiword-construction"]
+                   "includes-article", "multiword-construction", "auxiliary"]
   forms_in_script: true
   # Superlative rows are written "am freiesten": the "am " is cut.
   form_strip:
@@ -106,7 +107,9 @@ examples:
   # words after lower-casing and removing accents (a-umlaut is `a`; the sharp s
   # is kept by the folding, so it is listed both ways), and `block_patterns`
   # (regular expressions searched in each such word, for compounds and endings).
-  # Left alone on purpose because they have an everyday sense: schwanz (tail),
+  # Left alone on purpose because they have an everyday sense (also gummi, rubber,
+  # and pariser, Parisian, though both can mean a condom; 4 shipped examples use
+  # Pariser for condoms, found only by their English side): schwanz (tail),
   # muschi (cat), geil (cool, also horny), schwul and lesbisch (ordinary words
   # for orientation), blasen (blow), puff (the sound), freier (suitor, free),
   # missbrauch (abuse of anything), aufhangen (hang up a picture), strick
@@ -127,7 +130,8 @@ examples:
        "vogeln", "vogelt", "vogelte", "gevogelt", "wichsen", "wichser", "wichse", "wichst",
        "wixen", "wixer", "hure", "huren", "hurensohn", "hurensohne", "nutte", "nutten",
        "prostituierte", "prostituierten", "prostituierter", "prostitution", "bordell", "bordelle",
-       "stricher", "kacke", "kacken", "kackt", "scheisse", "scheiße", "scheiss", "scheiß",
+       "stricher", "praservativ", "praservative", "praservativen", "lummeltute", "lummeltuten",
+       "nekrophil", "nekrophile", "nekrophilie", "kacke", "kacken", "kackt", "scheisse", "scheiße", "scheiss", "scheiß",
        "scheissen", "scheißen", "scheisst", "scheißt", "beschissen", "beschissene", "pisse",
        "pissen", "pisst", "pisser", "schwuchtel", "schwuchteln", "tunte", "tunten", "neger",
        "negerin", "negern", "negers", "zigeuner", "zigeunerin", "zigeunern", "zigeuners",
@@ -141,8 +145,8 @@ examples:
        "^masturb", "^onani", "^ejakul", "^pornogr", "^pornog", "^prostitu", "^inzest",
        "^vergewalt", "^notzucht", "^padophil", "^suizid", "^selbstmord", "^selbsttotung",
        "^freitod", "^erhang", "^erdross", "^strangul", "^kindesmissbrauch", "^kindermissbrauch",
-       "^scheiss", "^scheiß", "^beschiss", "^arschl", "^fick", "^gefick", "^verfick",
-       "^wichs", "^wixe", "^tatoeba", "^hodens", "^analv", "^analsex"]
+       "scheiss", "scheiß", "kondom", "praservativ", "^beschiss", "^arschl", "^fick", "^gefick", "^verfick",
+       "^wichs", "^wixe", "^tatoeba", "^brustwarz", "^nekrophil", "^pulsader", "^ertrank", "^hodens", "^analv", "^analsex"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary (take one's life, kill or
   # hang oneself, shoot oneself). `sich aufhangen` is left out: a computer hangs.
@@ -154,6 +158,12 @@ examples:
        "\\b(?:totet|totete|toten|tote|totest) (?:\\w+ ){0,2}(?:mich|dich|sich) (?:selbst)?\\b",
        "\\bsich (?:\\w+ ){0,2}(?:umbringen|toten|erhangen|erhangt|erschiessen|erschie\u00dfen|erschossen|vergiften)\\b",
        "\\b(?:mich|dich|sich) (?:\\w+ ){0,2}(?:erhangt|erhangen)\\b",
+       "\\bsich (?:\\w+ ){0,2}(?:zu )?ertrank",
+       "\\b(?:geh|gehe|gehst|geht|ging|gingen|gegangen)\\b (?:\\w+ ){0,2}ins wasser\\b",
+       "\\bins wasser (?:zu )?(?:gehen|gegangen)\\b",
+       "\\bzundet\\w* sich (?:selbst )?an\\b", "\\bsich (?:selbst )?(?:an|zu)?zunden\\b",
+       "\\bsich (?:selbst )?(?:an|auf)?gezundet\\b", "\\bsich (?:selbst )?in brand\\b",
+       "\\bgeil(?:er|e|es|en|em)? wie\\b",
        "\\bsuizid", "\\bselbstmord", "\\bselbsttotung"]
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["de", "at", "ch"]
@@ -202,7 +212,8 @@ collation:
   # Primary letters in order; a longer unit wins; accents are secondary.
   # German dictionaries sort a-umlaut with a, o-umlaut with o, u-umlaut with u
   # (the umlaut is a secondary difference, as for Spanish accents). The sharp s
-  # is listed right after s, so Straße sorts between Strasse and Strate (ss).
+  # is its own primary letter right after s: Straße sorts after every word that
+  # starts Strass... and before Strat..., not mixed in with the ss spellings.
   alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
              "n", "o", "p", "q", "r", "s", "ß", "t", "u", "v", "w", "x", "y", "z"]
 search:
