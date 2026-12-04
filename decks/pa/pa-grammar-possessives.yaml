@@ -1,0 +1,184 @@
+# Punjabi wave 3 (unit pronouns). My, your, our, own, his, her and their, each in the four forms of a word that agrees with the thing owned. Forms follow the en.wiktionary adjective and pronoun entries; readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-possessives"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["m-sg", "m-pl", "f-sg", "f-pl"]
+  entries:
+    - lemma: "ਮੇਰਾ"
+      key: "mera"
+      reading: "merā"
+      ipa: "meːɾaː"
+      forms:
+        "m-sg": "ਮੇਰਾ"
+        "m-pl": "ਮੇਰੇ"
+        "f-sg": "ਮੇਰੀ"
+        "f-pl": "ਮੇਰੀਆਂ"
+      readings:
+        "m-sg": "merā"
+        "m-pl": "mere"
+        "f-sg": "merī"
+        "f-pl": "merīāṁ"
+      ipas:
+        "m-sg": "meːɾaː"
+        "m-pl": "meːɾeː"
+        "f-sg": "meːɾiː"
+        "f-pl": "meːɾiːãː"
+    - lemma: "ਤੇਰਾ"
+      key: "tera"
+      reading: "terā"
+      ipa: "t̪eːɾaː"
+      forms:
+        "m-sg": "ਤੇਰਾ"
+        "m-pl": "ਤੇਰੇ"
+        "f-sg": "ਤੇਰੀ"
+        "f-pl": "ਤੇਰੀਆਂ"
+      readings:
+        "m-sg": "terā"
+        "m-pl": "tere"
+        "f-sg": "terī"
+        "f-pl": "terīāṁ"
+      ipas:
+        "m-sg": "t̪eːɾaː"
+        "m-pl": "t̪eːɾeː"
+        "f-sg": "t̪eːɾiː"
+        "f-pl": "t̪eːɾiːãː"
+    - lemma: "ਸਾਡਾ"
+      key: "sada"
+      reading: "sāḍā"
+      ipa: "saːɖaː"
+      forms:
+        "m-sg": "ਸਾਡਾ"
+        "m-pl": "ਸਾਡੇ"
+        "f-sg": "ਸਾਡੀ"
+        "f-pl": "ਸਾਡੀਆਂ"
+      readings:
+        "m-sg": "sāḍā"
+        "m-pl": "sāḍe"
+        "f-sg": "sāḍī"
+        "f-pl": "sāḍīāṁ"
+      ipas:
+        "m-sg": "saːɖaː"
+        "m-pl": "saːɖeː"
+        "f-sg": "saːɖiː"
+        "f-pl": "saːɖiːãː"
+    - lemma: "ਤੁਹਾਡਾ"
+      key: "tuhada"
+      reading: "tuhāḍā"
+      ipa: "t̪ʊaː˥˩ɖaː"
+      forms:
+        "m-sg": "ਤੁਹਾਡਾ"
+        "m-pl": "ਤੁਹਾਡੇ"
+        "f-sg": "ਤੁਹਾਡੀ"
+        "f-pl": "ਤੁਹਾਡੀਆਂ"
+      readings:
+        "m-sg": "tuhāḍā"
+        "m-pl": "tuhāḍe"
+        "f-sg": "tuhāḍī"
+        "f-pl": "tuhāḍīāṁ"
+      ipas:
+        "m-sg": "t̪ʊaː˥˩ɖaː"
+        "m-pl": "t̪ʊaː˥˩ɖeː"
+        "f-sg": "t̪ʊaː˥˩ɖiː"
+        "f-pl": "t̪ʊaː˥˩ɖiːãː"
+    - lemma: "ਆਪਣਾ"
+      key: "apna"
+      reading: "āpṇā"
+      ipa: "aːpɳaː"
+      forms:
+        "m-sg": "ਆਪਣਾ"
+        "m-pl": "ਆਪਣੇ"
+        "f-sg": "ਆਪਣੀ"
+        "f-pl": "ਆਪਣੀਆਂ"
+      readings:
+        "m-sg": "āpṇā"
+        "m-pl": "āpṇe"
+        "f-sg": "āpṇī"
+        "f-pl": "āpṇīāṁ"
+      ipas:
+        "m-sg": "aːpɳaː"
+        "m-pl": "aːpɳeː"
+        "f-sg": "aːpɳiː"
+        "f-pl": "aːpɳiːãː"
+    - lemma: "ਉਸ ਦਾ"
+      key: "us-da"
+      reading: "us dā"
+      ipa: "ʊs d̪aː"
+      forms:
+        "m-sg": "ਉਸ ਦਾ"
+        "m-pl": "ਉਸ ਦੇ"
+        "f-sg": "ਉਸ ਦੀ"
+        "f-pl": "ਉਸ ਦੀਆਂ"
+      readings:
+        "m-sg": "us dā"
+        "m-pl": "us de"
+        "f-sg": "us dī"
+        "f-pl": "us dīāṁ"
+      ipas:
+        "m-sg": "ʊs d̪aː"
+        "m-pl": "ʊs d̪eː"
+        "f-sg": "ʊs d̪iː"
+        "f-pl": "ʊs d̪iːãː"
+    - lemma: "ਇਸ ਦਾ"
+      key: "is-da"
+      reading: "is dā"
+      ipa: "ɪs d̪aː"
+      forms:
+        "m-sg": "ਇਸ ਦਾ"
+        "m-pl": "ਇਸ ਦੇ"
+        "f-sg": "ਇਸ ਦੀ"
+        "f-pl": "ਇਸ ਦੀਆਂ"
+      readings:
+        "m-sg": "is dā"
+        "m-pl": "is de"
+        "f-sg": "is dī"
+        "f-pl": "is dīāṁ"
+      ipas:
+        "m-sg": "ɪs d̪aː"
+        "m-pl": "ɪs d̪eː"
+        "f-sg": "ɪs d̪iː"
+        "f-pl": "ɪs d̪iːãː"
+    - lemma: "ਉਹਨਾਂ ਦਾ"
+      key: "uhna-da"
+      reading: "uhnāṁ dā"
+      ipa: "oː˥nãː d̪aː"
+      forms:
+        "m-sg": "ਉਹਨਾਂ ਦਾ"
+        "m-pl": "ਉਹਨਾਂ ਦੇ"
+        "f-sg": "ਉਹਨਾਂ ਦੀ"
+        "f-pl": "ਉਹਨਾਂ ਦੀਆਂ"
+      readings:
+        "m-sg": "uhnāṁ dā"
+        "m-pl": "uhnāṁ de"
+        "f-sg": "uhnāṁ dī"
+        "f-pl": "uhnāṁ dīāṁ"
+      ipas:
+        "m-sg": "oː˥nãː d̪aː"
+        "m-pl": "oː˥nãː d̪eː"
+        "f-sg": "oː˥nãː d̪iː"
+        "f-pl": "oː˥nãː d̪iːãː"
+    - lemma: "ਇਹਨਾਂ ਦਾ"
+      key: "ihna-da"
+      reading: "ihnāṁ dā"
+      ipa: "eː˥nãː d̪aː"
+      forms:
+        "m-sg": "ਇਹਨਾਂ ਦਾ"
+        "m-pl": "ਇਹਨਾਂ ਦੇ"
+        "f-sg": "ਇਹਨਾਂ ਦੀ"
+        "f-pl": "ਇਹਨਾਂ ਦੀਆਂ"
+      readings:
+        "m-sg": "ihnāṁ dā"
+        "m-pl": "ihnāṁ de"
+        "f-sg": "ihnāṁ dī"
+        "f-pl": "ihnāṁ dīāṁ"
+      ipas:
+        "m-sg": "eː˥nãː d̪aː"
+        "m-pl": "eː˥nãː d̪eː"
+        "f-sg": "eː˥nãː d̪iː"
+        "f-pl": "eː˥nãː d̪iːãː"

@@ -1,0 +1,151 @@
+# Punjabi wave 3 (unit 27 (demonstratives)). Sentences composed by the builder from words the path teaches, each checked against the unit's tables. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-demonstratives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3800"
+    target: "ਇਹ ਘਰ ਵੱਡਾ ਹੈ।"
+    reading: "ih ghar vaḍḍā hai."
+    ipa: "eː˥ kə˥˩ɾ ʋəɖːaː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3801"
+    target: "ਉਹ ਘਰ ਛੋਟਾ ਹੈ।"
+    reading: "uh ghar choṭā hai."
+    ipa: "oː˥ kə˥˩ɾ tʃʰoːʈaː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3802"
+    target: "ਇਹ ਮੁੰਡੇ ਚੰਗੇ ਹਨ।"
+    reading: "ih muṇḍe caṅge han."
+    ipa: "eː˥ mʊɳɖeː tʃəŋɡeː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਚੰਗੇ", ref: "pa-0006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3803"
+    target: "ਉਹ ਕੁੜੀਆਂ ਸੋਹਣੀਆਂ ਹਨ।"
+    reading: "uh kuṛīāṁ sohṇīāṁ han."
+    ipa: "oː˥ kʊɽiːãː soː˥ɳiːãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਸੋਹਣੀਆਂ", ref: "pa-1114" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3804"
+    target: "ਇਸ ਘਰ ਵਿੱਚ ਪਾਣੀ ਹੈ।"
+    reading: "is ghar vicc pāṇī hai."
+    ipa: "ɪs kə˥˩ɾ ʋɪtʃː paːɳiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3805"
+    target: "ਉਸ ਪਿੰਡ ਵਿੱਚ ਮੇਰਾ ਭਰਾ ਰਹਿੰਦਾ ਹੈ।"
+    reading: "us piṇḍ vicc merā bharā rahindā hai."
+    ipa: "ʊs pɪɳɖ ʋɪtʃː meːɾaː pə˥˩ɾaː ɾɛː˥nd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3806"
+    target: "ਇਹਨਾਂ ਘਰਾਂ ਵਿੱਚ ਪਾਣੀ ਹੈ।"
+    reading: "ihnāṁ gharāṁ vicc pāṇī hai."
+    ipa: "eː˥nãː kə˥˩ɾãː ʋɪtʃː paːɳiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਘਰਾਂ", ref: "pa-0009" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3807"
+    target: "ਉਹਨਾਂ ਮੁੰਡਿਆਂ ਨੂੰ ਮੈਂ ਜਾਣਦਾ ਹਾਂ।"
+    reading: "uhnāṁ muṇḍiāṁ nūṁ maiṁ jāṇdā hāṁ."
+    ipa: "oː˥nãː mʊɳɖɪãː nũː mɛ̃ː dʒaːɳd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡਿਆਂ", ref: "pa-1013" }, { word: "ਜਾਣਦਾ", ref: "pa-1028" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3808"
+    target: "ਇਹ ਕੌਣ ਹੈ?"
+    reading: "ih kauṇ hai?"
+    ipa: "eː˥ kɔːɳ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3809"
+    target: "ਉਹ ਕੌਣ ਹਨ?"
+    reading: "uh kauṇ han?"
+    ipa: "oː˥ kɔːɳ ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3810"
+    target: "ਇਹ ਕਿਹੜਾ ਘਰ ਹੈ?"
+    reading: "ih kihṛā ghar hai?"
+    ipa: "eː˥ keː˥ɽaː kə˥˩ɾ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3811"
+    target: "ਕਿਹੜੀ ਕੁੜੀ ਤੁਹਾਡੀ ਭੈਣ ਹੈ?"
+    reading: "kihṛī kuṛī tuhāḍī bhaiṇ hai?"
+    ipa: "keː˥ɽiː kʊɽiː t̪ʊaː˥˩ɖiː pɛː˥˩ɳ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਿਹੜੀ", ref: "pa-0074" }, { word: "ਤੁਹਾਡੀ", ref: "pa-0088" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3812"
+    target: "ਇਸ ਮੁੰਡੇ ਦਾ ਨਾਮ ਕੀ ਹੈ?"
+    reading: "is muṇḍe dā nām kī hai?"
+    ipa: "ɪs mʊɳɖeː d̪aː naːm kiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3813"
+    target: "ਉਸ ਕੁੜੀ ਦਾ ਨਾਮ ਕੀ ਹੈ?"
+    reading: "us kuṛī dā nām kī hai?"
+    ipa: "ʊs kʊɽiː d̪aː naːm kiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3814"
+    target: "ਇਸ ਕੁੜੀ ਨੂੰ ਮੈਂ ਜਾਣਦਾ ਹਾਂ।"
+    reading: "is kuṛī nūṁ maiṁ jāṇdā hāṁ."
+    ipa: "ɪs kʊɽiː nũː mɛ̃ː dʒaːɳd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਜਾਣਦਾ", ref: "pa-1028" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3815"
+    target: "ਇਹ ਕਿਸ ਦਾ ਘਰ ਹੈ?"
+    reading: "ih kis dā ghar hai?"
+    ipa: "eː˥ kɪs d̪aː kə˥˩ɾ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3816"
+    target: "ਇਹ ਕਿਸ ਦੀ ਮਾਂ ਹੈ?"
+    reading: "ih kis dī māṁ hai?"
+    ipa: "eː˥ kɪs d̪iː mãː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
