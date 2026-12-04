@@ -1,0 +1,77 @@
+# The Manipuri (Meitei) dictionary's config (wiki/Plan-Dictionary.md, Dictionary-New-Language.md).
+# Owner rule 2026-12-04: the headword is in the FIRST script of the language's entry in
+# assets/languages.yaml (`bengali`, Unicode prefix BENGALI); Meitei Mayek (prefix MEETEI) is the
+# second script. The Wiktionary extract is the reverse: 878 of 898 headwords are Meitei Mayek and
+# only 3 are Bengali script (all "Bengali script form of ..." redirects with no gloss of their own).
+# Taken exactly as the rule says the pack is (almost) empty. The headword script is not switched
+# here: the owner decides (see the run report).
+# Measured: scripts ["BENGALI"] gives 0 entries (749 records read, 747 Meitei Mayek skipped, 2 redirects);
+# scripts ["MEETEI"] with script_forms {tag "Bengali", scripts ["BENGALI"]} gives 611 entries, 23 forms,
+# 5 entries with a sourced Bengali-script spelling.
+# No Tatoeba (the 11 `mni` sentences are romanised), no IPA engine for `mni`, no reading.
+# Block lists omitted: examples are not shipped (no Tatoeba, the extract has none), so nothing
+# is checked against them; no native obscenity could be vouched for.
+schema: 1
+language: "mni"
+name: "Manipuri"
+scripts: ["BENGALI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Manipuri"
+    url: "https://kaikki.org/dictionary/Manipuri/kaikki.org-dictionary-Manipuri.jsonl"
+    lang_code: "mni"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Manipuri"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+  # Sense tags lowercase. `euphemistic` stays (a register note).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+engines:
+  reading: false
+checks: []
+collation:
+  alphabet: ["অ", "আ", "ই", "ঈ", "উ", "ঊ", "ঋ", "এ", "ঐ", "ও", "ঔ",
+             "ং", "ঃ", "ঁ",
+             "ক", "খ", "গ", "ঘ", "ঙ",
+             "চ", "ছ", "জ", "ঝ", "ঞ",
+             "ট", "ঠ", "ড", "ড়", "ঢ", "ঢ়", "ণ",
+             "ত", "ৎ", "থ", "দ", "ধ", "ন",
+             "প", "ফ", "ব", "ভ", "ম",
+             "য", "য়", "র", "ল", "শ", "ষ", "স", "হ"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
