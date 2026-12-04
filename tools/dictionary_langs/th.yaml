@@ -112,6 +112,10 @@ examples:
   # (กามเทพ), ไอ้ and อี (ordinary male and female titles, only vulgar as a form of
   # address), นม, หัวนม (a bottle's teat), ชักว่าว (also to fly a kite), ช่วยตัวเอง,
   # คิดสั้น (also short-sighted), ตุ๊ด, จมน้ำตาย (accidental drowning), ผูกคอ.
+  # Batch-3 review: the one example whose English line is a romanisation, not a
+  # translation (`ชักภาพ`: "ao sà-máat-foon maa chák-pâap gan nɔ̀i sí"), is blocked
+  # by a phrase of its Thai text (`มาชักภาพกัน`); the English side cannot be
+  # tested for romanisation by config (the scan found no other such example).
   max_digits: 4
   block_words:
       ["tatoeba", "ควย", "หี", "เย็ด", "จิ๋ม", "กระดอ", "เซ็กส์", "เซ็กซ์", "เพศสัมพันธ์",
@@ -129,7 +133,8 @@ examples:
       "ฆ่าตนเอง", "อัตวินิบาต", "ผูกคอตาย", "แขวนคอ", "กรีดข้อมือ", "กรีดแขนตัวเอง",
       "กรีดตัวเอง", "เผาตัวตาย", "เผาตัวเอง", "โดดน้ําตาย", "กระโดดน้ําตาย", "จมน้ําตัวเอง",
       "ปลิดชีพตัวเอง", "ปลิดชีวิตตัวเอง", "ปลิดชีวิตตนเอง", "จบชีวิตตัวเอง", "จบชีวิตตนเอง",
-      "ทําร้ายตัวเอง", "ไอ้เจ๊ก", "ไอ้แขก", "[a-z]"]
+      "ทําร้ายตัวเอง", "ไอ้เจ๊ก", "ไอ้แขก", "[a-z]",
+      "มาชักภาพกัน"]
   block_phrases:
       ["ผูก\\s?คอ\\s?ตัว\\s?เอง", "แขวน\\s?คอ\\s?ตัว\\s?เอง", "ฆ่า\\s?ตัว\\s?ตาย",
       "กรีด\\s?ข้อ\\s?มือ", "เผา\\s?ตัว\\s?ตาย", "โดด\\s?น้ํา\\s?ตาย",
