@@ -51,6 +51,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-0047 | sound-differences | meaning | Market from the data; confirm it is the weekly market, and the contrast with ହାତ is heard in ordinary speech | OR-wave1 | 2026-12-04 |
 | or-0041 | sound-differences | meaning | To press down from the data (press downwards, squeeze); confirm the gloss | OR-wave1 | 2026-12-04 |
 | or-0031 | sound-differences | note | Confirm every pair here is a contrast speakers hear, not only one kept in spelling | OR-wave1 | 2026-12-04 |
+| or-0039 | sound-differences | note | The note calls କାକ literary and gives କାଉ (kāu) as the everyday word; confirm | OR-wave1 | 2026-12-04 |
 | or-0120 | script-letters | ipa | Read as a dental n as in every Wiktionary entry, so there is no palatal nasal; confirm | OR-wave1 | 2026-12-04 |
 | or-0140 | script-letters | ipa | ଶ, ଷ and ସ are all read s in standard Odia, as in the Wiktionary entries; confirm | OR-wave1 | 2026-12-04 |
 | or-0141 | script-letters | ipa | Read s like ଶ and ସ; Wikipedia also lists other values in some clusters; confirm | OR-wave1 | 2026-12-04 |
@@ -63,7 +64,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-0108 | script-letters | ipa | Read ɔi and ɔu for ଐ and ଔ by the engine; confirm the vowel quality | OR-wave1 | 2026-12-04 |
 | or-0201 | script-vowel-signs | note | The shape of each vowel sign is described from a rendering in Noto Sans Oriya; a speaker should check | OR-wave1 | 2026-12-04 |
 | or-0202 | script-vowel-signs | note | The note says ୀ is an upright stroke after the letter; confirm against handwriting and print | OR-wave1 | 2026-12-04 |
-| or-0207 | script-vowel-signs | note | The note describes ୈ as a doubled curl over the letter and uses the first month of the Odia year as the example | OR-wave1 | 2026-12-04 |
+| or-0207 | script-vowel-signs | note | The note describes ୈ as a doubled curl over the letter and uses Caitra as the example | OR-wave1 | 2026-12-04 |
 | or-0209 | script-vowel-signs | note | The shape of ୌ is described from a rendering; the example word is from the phrasebook | OR-wave1 | 2026-12-04 |
 | or-0211 | script-vowel-signs | ipa | The engine nasalises the vowel before ଂ, as the Wiktionary entries do, not a nasal matching the next letter; confirm | OR-wave1 | 2026-12-04 |
 | or-0212 | script-vowel-signs | note | The note says the visarga is a breath of h and rare; confirm | OR-wave1 | 2026-12-04 |
