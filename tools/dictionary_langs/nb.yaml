@@ -94,9 +94,9 @@ filters:
 # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs, obscenities,
 # explicit violence against persons (rape, suicide, self-harm), the word
 # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
-# words after lower-casing and the NFKD fold (a-ring folds to `a`; ae and
-# o-slash do NOT decompose and survive, so words holding them are written with
-# them), and `block_patterns` (regular expressions searched in each such word).
+# words after lower-casing. a-ring, ae and o-slash are letters of their own and
+# search.strip_marks is false (as for Swedish), so the block lists KEEP them
+# (NFC); a word without them is another word. `block_patterns` (regular expressions searched in each such word).
 # Left alone on purpose because they have an everyday sense or are not sure:
 # seks (six), bryst (breast, medical), rompe and rumpe (bottom), pung (purse,
 # also scrotum), kneppe (to button, also vulgar), bolle (bun, also vulgar),
@@ -105,8 +105,7 @@ filters:
 # skitt (dirt), baesj, promp, overgrep and misbruk (abuse of anything), homo
 # (ordinary), tisse, naken (naked), testikler
 # (medical), ræv (fox in Danish and Nynorsk, vulgar elsewhere; unsure), kåt
-# (horny; folds to `kat`, a Danish word for cat, so it cannot be listed
-# unambiguously: left out), kåte (folds to `kate`), håndledd (wrist, ordinary;
+# (horny; now blocked, with kåte and the ^kåt stem), håndledd (wrist, ordinary;
 # only the cutting phrases below are blocked). The validator proves none is
 # left.
 examples:
@@ -116,7 +115,7 @@ examples:
        "penis", "penisen", "peniser", "vagina", "vaginaen", "vaginaer", "klitoris", "vulva",
        "pikk", "pikken", "pikker", "pikkene", "kuk", "kuken", "kuker", "kukene",
        "fitte", "fitta", "fitter", "fittene", "pupp", "pupper", "puppene",
-       "rasshøl", "rasshull", "anus", "analsex", "oralsex", "sexleketøy",
+       "rasshøl", "rasshull", "kåt", "kåte", "kåta", "kåthet", "kåtere", "kåteste", "anus", "analsex", "oralsex", "sexleketøy",
        "samleie", "samleier", "samleiet", "orgasme", "orgasmer", "orgasmen",
        "ereksjon", "ereksjoner", "ejakulasjon", "ejakulere", "ejakulerer", "ejakulerte",
        "sæd", "sæden", "sædavgang", "sædceller",
@@ -143,7 +142,7 @@ examples:
       ["^sex", "^seksu", "^masturb", "^mastrub", "^onani", "^ejakul", "^pornogr", "^porno",
        "^prostitu", "^incest", "^insest", "^voldt", "^pedofil", "^selvmord", "^suicid",
        "kondom", "^knull", "^dritt", "^jæv", "^faen", "^neger", "^sigøyn", "^samleie",
-       "^shit", "^fuck", "^orgasm", "^ereks", "^bordell", "^rassh", "^pulsare", "^tatoeba"]
+       "^shit", "^fuck", "^orgasm", "^ereks", "^bordell", "^rassh", "^kåt", "^pulsår", "^tatoeba"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary (take one's own life, hang,
   # drown, shoot, burn or kill oneself, cut the wrists).
@@ -155,9 +154,9 @@ examples:
        "\\b(?:drukne|drukner|druknet)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
        "\\b(?:skyte|skyter|skjøt|skutt)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
        "\\b(?:drepe|dreper|drepte|drept)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
-       "\\b(?:kutte|kutter|kuttet|skjære|skjærer|skar|skaret)\\b (?:\\w+ ){0,3}(?:handledd\\w*|pulsar\\w*)",
-       "\\b(?:sette|setter|satte|satt)\\b (?:\\w+ ){0,2}fyr pa (?:meg|deg|seg|oss)\\b",
-       "\\b(?:tente|tenne|tenner|tent)\\b (?:\\w+ ){0,2}pa (?:meg|deg|seg|oss) selv\\b",
+       "\\b(?:kutte|kutter|kuttet|skjære|skjærer|skar|skåret)\\b (?:\\w+ ){0,3}(?:håndledd\\w*|pulsår\\w*)",
+       "\\b(?:sette|setter|satte|satt)\\b (?:\\w+ ){0,2}fyr på (?:meg|deg|seg|oss)\\b",
+       "\\b(?:tente|tenne|tenner|tent)\\b (?:\\w+ ){0,2}på (?:meg|deg|seg|oss) selv\\b",
        "\\b(?:brenne|brant|brent|brenner)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss) (?:selv )?ihjel\\b",
        "\\bselvmord", "\\bsuicid"]
   # Bare domains under these top-level domains are links, besides the generic ones.
@@ -184,7 +183,6 @@ checks:
   - {query: "Hus", id: "hus#noun", via: "h"}
   - {query: "øl", id: "øl#noun", via: "h"}
   - {query: "gå", id: "gå#verb", via: "h"}
-  - {query: "ga", id: "gå#verb", via: "h"}
   - {query: "gikk", id: "gå#verb", via: "f"}
   - {query: "house", id: "hus#noun", via: "g"}
 collation:
@@ -194,11 +192,11 @@ collation:
              "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z",
              "æ", "ø", "å"]
 search:
-  # NFKD, marks removed, lower case: a-ring folds to `a` (so `ga` finds `gå`),
-  # while ae and o-slash do not decompose and survive (`ol` does not find `øl`;
-  # search `øl`). Same choice as Swedish would make (a-ring and a-umlaut fold,
-  # o-umlaut folds; Norwegian has no a-umlaut or o-umlaut).
-  strip_marks: true
+  # a-ring, ae and o-slash are letters of their own (as Swedish's a-ring, a-umlaut
+  # and o-umlaut): `strip_marks` is false, so `gå` and `ga` (past of gi) stay
+  # different keys. Consequence: a learner who types `ga` does not find `gå`,
+  # and `cafe` does not find `café` (accented loanwords e, u, o keep their marks).
+  strip_marks: false
   lowercase: true
   gloss_senses: 3
   gloss_min_len: 3
