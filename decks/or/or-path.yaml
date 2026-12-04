@@ -448,10 +448,10 @@ units:
   # In place of Bengali's gender and number unit: the classifiers ṭā, ṭi,
   # jaṇa and khaṇḍa, and the plural's split between people and things. The
   # tables count people with jaṇa and -māne, things with ṭā and -guṛika, and
-  # pieces with khaṇḍa.
+  # pieces with khaṇḍa; the plural's split is shown in the same tables.
   - decks: ["or-grammar-classifiers-words", "or-grammar-classifiers", "or-grammar-classifiers-things", "or-grammar-classifiers-pieces", "or-grammar-classifiers-sentences"]
     words: 6
-    grammar: ["classifiers", "number-animacy"]
+    grammar: ["classifiers"]
     listening_passages:
       - { id: "two-people-three-things", text: { "en": "Counting people and things: two people, three mangoes, one sheet of paper" } }
     reading_passages:

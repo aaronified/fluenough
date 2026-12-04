@@ -565,7 +565,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5009 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5010 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5010 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5011 | transport | word | Spelling of ବସ ଷ୍ଟପ as two words or one: confirm | OR-wave5 | 2026-12-04 |
+| or-5011 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5011 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5012 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5012 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
@@ -913,7 +913,7 @@ Course-wide and unit-level doubts, in the older table.
 | unit-level | food | The foods and fruits not in the data are from the architect's knowledge; confirm the spelling of ଦହି, ଘିଅ, ଲଙ୍କା, ବାଇଗଣ, ଟମାଟୋ, ମସଲା, ରସଗୋଲା, ଖିରି, ମୁଢ଼ି and ଗୁଡ଼ | OR-wave4 | 2026-12-04 |
 | unit-level | work | ଚାଷୀ, ନର୍ସ and ଛାତ୍ରୀ are not in the data; caste-linked trade names were left out on purpose. Confirm the list is fit for a first course | OR-wave4 | 2026-12-04 |
 | unit-level | directions | ମୋଡ଼, ଛକ and ଘୁରିବା are not in the data; ସୋଜା and ସିଧା both mean straight. Confirm which is usual in giving directions | OR-wave4 | 2026-12-04 |
-| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
+| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ରିକ୍ସା, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
 | unit-level | body | ଯନ୍ତ୍ରଣା, pain, is not in the data; ଅଛି is used for having a fever, cough or pain, as in ମୋତେ ଜ୍ୱର ଅଛି. Confirm this is the usual way and not ହୋଇଛି | OR-wave5 | 2026-12-04 |
 | unit-level | body | ପାଦ and ଗୋଡ଼ are both given as foot and leg; the data glosses ପାଦ wrongly. Confirm the split of leg and foot, and ବାଳ against କେଶ for hair | OR-wave5 | 2026-12-04 |
 | unit-level | places | The city names ଭୁବନେଶ୍ୱର, କଟକ, ପୁରୀ and ସମ୍ବଲପୁର are given as nouns. Confirm that names belong in a word deck, and that ପୁରୀ and the spelling of the others are right | OR-wave5 | 2026-12-04 |
