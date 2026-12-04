@@ -9,6 +9,7 @@
     python3 tools/transcribe.py or "ଘର" ghara           # Odia script
     python3 tools/transcribe.py sa "संस्कृतम्"          # IAST reading and IPA
     python3 tools/transcribe.py ur "کتنا" kitna       # Urdu script (also `hi`)
+    python3 tools/transcribe.py ar "شكراً" shukran    # Arabic, from the reading
 
 ISO 15919 writes letters, not sounds: कितना is `kitanā` letter for letter.
 The decks write the word as it is said, in ISO 15919's letters: `kitnā`.
@@ -843,6 +844,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return _polish(text, hint)
     if lang == "fa":
         return _persian(text, hint)
+    if lang == "ar":
+        return _arabic(text, hint)
     if lang == "ja":
         return japanese(text)
     if lang == "ko":
@@ -4916,6 +4919,118 @@ def _persian(text: str, hint: str | None) -> Transcription:
     if not fitted:
         notes.append(f"{len(ours)} words in the text, {len(theirs)} in the reading")
     return Transcription(hint, persian_ipa(hint), fitted, notes)
+
+
+# --- Arabic ------------------------------------------------------------------
+
+# Modern Standard Arabic (arb), broad, in the pausal style a beginner is
+# taught: no case or mood endings (the reading does not write them, except
+# tanwin -an as in shukran), and the ta marbuta is read -a. Arabic script
+# leaves its short vowels unwritten, so the IPA cannot be read from the
+# target. Like Persian it is read from the card's `reading`, a Latin
+# romanisation with every vowel written: [text] is only checked (the same
+# number of words) and [hint], the reading, is the source. Without a reading
+# there is no IPA (CannotRead).
+#
+# The reading's letters (lowercase):
+#   vowels   a a | i i | u u | ā aː | ī iː | ū uː  (a diphthong is a vowel
+#            and w or y: aw aw, ay aj)
+#   plain    b t d r z s f k l m n h w, y j, q q, j dʒ
+#   digraphs sh ʃ, kh x, gh ɣ, th θ, dh ð: each is ONE letter. To write two
+#            letters that look like a digraph (s and h in mas-had) put a
+#            hyphen between them.
+#   dotted   ṣ sˤ, ḍ dˤ, ṭ tˤ, ẓ ðˤ, ḥ ħ   (emphatic and pharyngeal)
+#   ʿ ʕ (ayn); ʾ or ' or ʼ or ’ ʔ (hamza). A word that starts with a vowel
+#            gets a glottal stop (anā ʔana), so a written ʾ there is not
+#            doubled.
+#   x c e o g p v ch zh and any other letter are refused, so a mistake cannot
+#   hide (j is MSA dʒ, never g).
+#   a doubled letter is a geminate, written doubled in the IPA (shukkar
+#   ʃukkar; a doubled digraph too: shsh ʃʃ).
+# The definite article is written al- with a hyphen, assimilated before a sun
+# letter exactly as it is said: ash-shams ʔaʃʃams, an-nās ʔannaːs, al-qamar
+# ʔalqamar. A hyphen is only a boundary: it joins what is on both sides into
+# one word. The elision of the article's hamza after another word (hamzat
+# al-wasl) is NOT modelled: each word is read on its own, so the article
+# always keeps its glottal stop.
+# Not marked: stress (a broad transcription leaves out Arabic's rule) and the
+# spread of emphasis to the vowels around ṣ ḍ ṭ ẓ q, which stay a i u.
+# Two vowels side by side are refused (write the hamza), and so is a word
+# without a vowel.
+_AR_VOWELS = {"a": "a", "i": "i", "u": "u", "ā": "aː", "ī": "iː", "ū": "uː"}
+_AR_CONSONANTS = {
+    "b": "b", "t": "t", "d": "d", "r": "r", "z": "z", "s": "s", "f": "f",
+    "k": "k", "l": "l", "m": "m", "n": "n", "h": "h", "w": "w", "y": "j",
+    "q": "q", "j": "dʒ", "ṣ": "sˤ", "ḍ": "dˤ", "ṭ": "tˤ", "ẓ": "ðˤ",
+    "ḥ": "ħ", "ʿ": "ʕ", "sh": "ʃ", "kh": "x", "gh": "ɣ", "th": "θ",
+    "dh": "ð"}
+_AR_DIGRAPHS = {"sh", "kh", "gh", "th", "dh"}
+_AR_PUNCT = set(".,;:?!()\"“”«»…،؛؟–—")
+_AR_APOS = set("'’ʼʾ")
+
+
+def _ar_word(raw: str) -> str:
+    word = "".join(c for c in raw if c not in _AR_PUNCT)
+    word = unicodedata.normalize("NFC", word)
+    out: list[tuple[str, str]] = []     # (kind "C" or "V", ipa)
+    for seg in word.split("-"):
+        i = 0
+        while i < len(seg):
+            c = seg[i]
+            if seg[i:i + 2] in _AR_DIGRAPHS:
+                out.append(("C", _AR_CONSONANTS[seg[i:i + 2]]))
+                i += 2
+                continue
+            i += 1
+            if c in _AR_APOS:
+                out.append(("C", "ʔ"))
+            elif c in _AR_VOWELS:
+                if out and out[-1][0] == "V":
+                    raise CannotRead(
+                        f"two vowels side by side (write the hamza): {raw!r}")
+                out.append(("V", _AR_VOWELS[c]))
+            elif c in _AR_CONSONANTS:
+                out.append(("C", _AR_CONSONANTS[c]))
+            else:
+                hint = ""
+                if c in ("x", "c", "g", "e", "o", "p", "v"):
+                    hint = " (kh gh sh th dh are digraphs; j is dʒ)"
+                raise CannotRead(
+                    f"not a letter of the Arabic reading: {c!r}{hint}")
+    if not out:
+        return ""
+    if not any(k == "V" for k, _ in out):
+        raise CannotRead(f"an Arabic word has a vowel: {raw!r}")
+    if out[0][0] == "V":
+        out.insert(0, ("C", "ʔ"))   # a vowel-initial word's glottal onset
+    return "".join(p for _, p in out)
+
+
+def _ar_words(reading: str) -> list[str]:
+    return [w for w in (_ar_word(r) for r in
+                        unicodedata.normalize("NFC", reading.lower()).split())
+            if w]
+
+
+def arabic_ipa(reading: str) -> str:
+    """Modern Standard Arabic, broad and pausal, from a reading (see the
+    section header for the letters). Raises CannotRead for a letter the
+    reading does not use."""
+    return " ".join(_ar_words(reading))
+
+
+def _arabic(text: str, hint: str | None) -> Transcription:
+    if not hint or not hint.strip():
+        raise CannotRead(
+            f"Arabic short vowels are not written: {text!r} needs its reading")
+    notes: list[str] = []
+    ours = [w for w in text.split() if any(c.isalpha() for c in w)]
+    theirs = [w for w in unicodedata.normalize("NFC", hint).split()
+              if any(c.isalpha() for c in w)]
+    fitted = len(ours) == len(theirs)
+    if not fitted:
+        notes.append(f"{len(ours)} words in the text, {len(theirs)} in the reading")
+    return Transcription(hint, arabic_ipa(hint), fitted, notes)
 
 
 # --- Polish ------------------------------------------------------------------
