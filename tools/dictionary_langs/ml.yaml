@@ -84,7 +84,9 @@ examples:
   # obscenities, explicit violence against persons (rape, suicide), the word
   # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
   # words, and `block_patterns` (regular expressions searched in each word, so
-  # a stem blocks every case ending). Ordinary words are left alone.
+  # a stem blocks every case ending). Ordinary words are left alone: the words
+  # ലിംഗം (also "gender"), ബീജം (also "seed"), ശുക്ല- (ശുക്ലപക്ഷം) and നഗ്ന- stems are
+  # not blocked by prefix, only the obscene words themselves as whole words.
   max_digits: 4
   block_words:
       ["പൂർ", "പൂറ്", "പൂറി", "പൂറിമോൻ", "കുണ്ണ", "കുണ്ണകൾ",
@@ -93,23 +95,24 @@ examples:
        "പുലയാടി", "പൂലാടി", "പട്ടിത്തെണ്ടി", "നായിന്റെ", "നായിൻറെ", "ലൈംഗികം",
        "ലൈംഗിക", "ലൈംഗികത", "സെക്സ്", "സംഭോഗം", "രതി", "അശ്ലീലം",
        "അശ്ലീല", "വേശ്യ", "വേശ്യാവൃത്തി", "ബലാത്സംഗം", "ബലാൽസംഗം", "ബലാത്കാരം",
-       "മാനഭംഗം", "ലിംഗം", "യോനി", "ബീജം", "ശുക്ലം", "കോണ്ടം",
-       "ഗർഭനിരോധന", "മുല", "മുലകൾ", "മുലക്കണ്ണ്", "സ്തനം", "സ്തനങ്ങൾ",
-       "നഗ്ന", "നഗ്നത", "നഗ്നയായ", "ആത്മഹത്യ", "ആത്മഹത്യാ", "തൂങ്ങിമരണം",
-       "തൂങ്ങിമരിച്ച", "തൂങ്ങിമരിക്കുക", "tatoeba"]
+       "മാനഭംഗം", "യോനി", "ശുക്ലം", "കോണ്ടം", "ഗർഭനിരോധന", "മുല",
+       "മുലകൾ", "മുലക്കണ്ണ്", "സ്തനം", "സ്തനങ്ങൾ", "നഗ്ന", "നഗ്നത",
+       "നഗ്നയായ", "ആത്മഹത്യ", "ആത്മഹത്യാ", "തൂങ്ങിമരണം", "തൂങ്ങിമരിച്ച", "തൂങ്ങിമരിക്കുക",
+       "tatoeba", "കൂതി", "കൂത്തി", "പുണ്ട", "ചൂത്ത്", "തേവിടിച്ചി",
+       "തേവിടിശ്ശി", "കുലട", "ഇണചേരൽ", "ഉദ്ധാരണം", "വൃഷണം", "ശിശ്നം",
+       "ജനനേന്ദ്രിയം", "ഗുദം", "വേഴ്ച", "രതിമൂർച്ഛ", "രേതസ്", "അമ്മിഞ്ഞ"]
   block_patterns:
       ["^ആത്മഹത്യ", "^ബലാത്സംഗ", "^ബലാൽസംഗ", "^ബലാത്കാര", "^മാനഭംഗ", "^ലൈംഗിക",
-       "^അശ്ലീല", "^വേശ്യ", "^പൂറ്", "^പൂറി", "^കുണ്ണ",
-       "^മൈര", "^തായോളി", "^ഊമ്പ", "^പണ്ണ", "^കഴപ്പ്", "^പുലയാടി",
-       "^യോനി", "^ലിംഗ", "^ശുക്ല", "^ബീജ", "^കോണ്ടം", "^ഗർഭനിരോധന",
-       "^മുല(?!്)", "^സ്തന", "^നഗ്ന", "^സംഭോഗ", "^തൂങ്ങിമര", "^സെക്സ്",
-       "^tatoeba"]
+       "^അശ്ലീല", "^വേശ്യ", "^പൂറ്", "^പൂറി", "^കുണ്ണ", "^മൈര",
+       "^തായോളി", "^ഊമ്പ", "^പണ്ണ", "^കഴപ്പ്", "^പുലയാടി", "^യോനി",
+       "^കോണ്ടം", "^ഗർഭനിരോധന", "^മുല(?!്)", "^സ്തന", "^സംഭോഗ", "^തൂങ്ങിമര",
+       "^സെക്സ്", "^tatoeba"]
   # Regular expressions searched in the whole sentence: self-harm phrases whose
   # words are all ordinary (ending one's life, hanging oneself).
   block_phrases:
       ["ജീവനൊടുക്ക", "ജീവൻ ഒടുക്ക", "ജീവൻ അവസാനിപ്പി", "ജീവിതം അവസാനിപ്പി", "തൂങ്ങി മരി", "തൂങ്ങിച്ചാ",
        "തൂങ്ങി ചാ", "കഴുത്തിൽ കയർ", "കഴുത്ത് ഞെരി", "കഴുത്തറു", "കഴുത്ത് മുറി", "കെട്ടിത്തൂങ്ങ",
-       "കെട്ടി തൂങ്ങ"]
+       "കെട്ടി തൂങ്ങ", "കഴുത്ത് ഞെരു"]
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["in"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
