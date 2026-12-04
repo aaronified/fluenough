@@ -1,156 +1,155 @@
-# Spot check: Filipino dictionary, version 2026-12-04
+# Spot check: Filipino dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 25956. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. abduksiyon (noun)
-Source page: https://en.wiktionary.org/wiki/abduksiyon#Tagalog
-1. abduction
-Forms (1): abduksyon (alternative)
+## 1. ahuste (noun)
+Source page: https://en.wiktionary.org/wiki/ahuste#Tagalog
+1. adjustment
 
-## 2. aho (noun)
-Source page: https://en.wiktionary.org/wiki/aho#Tagalog
-1. garlic
-Forms (1): ahos (alternative)
+## 2. alpaka (noun)
+Source page: https://en.wiktionary.org/wiki/alpaka#Tagalog
+1. alpaca (camelid animal of the Andes)
+2. alpaca (wool)
 
-## 3. akrobasiya (noun)
-Source page: https://en.wiktionary.org/wiki/akrobasiya#Tagalog
-1. superseded, pre-2014 spelling of akrobasya
+## 3. astrologo (noun)
+Source page: https://en.wiktionary.org/wiki/astrologo#Tagalog
+1. astrologer
 
-## 4. balatok (noun)
-Source page: https://en.wiktionary.org/wiki/balatok#Tagalog
-1. act of hitting or striking with a piece of short and slender object
+## 4. bag (noun)
+Source page: https://en.wiktionary.org/wiki/bag#Tagalog
+1. ladies' bag; handbag
+2. backpack
+3. schoolbag
+4. paper or cloth bag
+5. jute sack (for grains, cereals, etc.)
+   - [Tatoeba #11739311, qwertzu] Masyado pong mabigat ang bag na ito. / This bag is too heavy.
+   - [Tatoeba #11806804, qwertzu] Ilagay niyo po ang mga bag doon. / Put the bags over there.
+   - [Tatoeba #11806806, qwertzu] Ilagay po ninyo ang mga bag doon. / Put the bags over there.
 
-## 5. bokya (noun)
-Source page: https://en.wiktionary.org/wiki/bokya#Tagalog
-1. nothing; zero; zilch (slang)
+## 5. balahakan (noun)
+Source page: https://en.wiktionary.org/wiki/balahakan#Tagalog
+1. metallurgy (neologism, geography, geology, natural-sciences)
 
-## 6. bungi (noun)
-Source page: https://en.wiktionary.org/wiki/bungi#Tagalog
-1. missing tooth; space left by a missing tooth
-2. jag; nick; dent; notch (of the edge of tools)
-3. harelip; cleft lip (uncommon)
-4. person with a missing tooth or teeth
+## 6. barong-tagalog (noun)
+Source page: https://en.wiktionary.org/wiki/barong-tagalog#Tagalog
+1. barong Tagalog (a Philippine embroidered long-sleeved formal shirt for men)
+Forms (1): barong Tagalog (alternative common)
 
-## 7. dawa (noun)
-Source page: https://en.wiktionary.org/wiki/dawa#Tagalog
-1. millet (Panicum miliaceum)
-Forms (1): daua (alternative)
+## 7. bawas (adj)
+Source page: https://en.wiktionary.org/wiki/bawas#Tagalog
+1. reduced; subtracted; decreased
+2. discounted
 
-## 8. des-esperasyon (noun)
-Source page: https://en.wiktionary.org/wiki/des-esperasyon#Tagalog
-1. desperation
-Forms (2): desperasyon (alternative); desesperasyon (alternative)
+## 8. di-likas (adj)
+Source page: https://en.wiktionary.org/wiki/di-likas#Tagalog
+1. unnatural
+Forms (1): dilikas (alternative)
 
-## 9. embriyon (noun)
-Source page: https://en.wiktionary.org/wiki/embriyon#Tagalog
-1. embryo
-Forms (2): embrion (alternative dated); embryon (alternative)
+## 9. geng-geng (noun)
+Source page: https://en.wiktionary.org/wiki/geng-geng#Tagalog
+1. chav; hipster; hypebeast (especially with hip-hop clothing) (slang)
 
-## 10. eskalador (noun)
-Source page: https://en.wiktionary.org/wiki/eskalador#Tagalog
-1. escalator
+## 10. jilbab (noun)
+Source page: https://en.wiktionary.org/wiki/jilbab#Tagalog
+1. jilbab (long, loose-fitting coat)
 
-## 11. espesipiko (adj)
-Source page: https://en.wiktionary.org/wiki/espesipiko#Tagalog
-1. specific; definite; particular
-2. patented (of medicine)
+## 11. kayrel (noun)
+Source page: https://en.wiktionary.org/wiki/kayrel#Tagalog
+1. fob or chain of a watch
+Forms (1): kairel (alternative)
 
-## 12. garahe (noun)
-Source page: https://en.wiktionary.org/wiki/garahe#Tagalog
-1. garage; storage place for automobiles
-2. private car for hire (colloquial)
-3. act of putting a car into a garage
-   - [Tatoeba #13883173, qwertzu] May tao sa loob ng garahe natin. / Someone's in our garage.
-   - [Tatoeba #13883174, qwertzu] May tao sa loob ng garahe namin. / Someone's in our garage.
-   - [Tatoeba #13883187, qwertzu] Tiningnan mo ba sa loob ng garahe? / Did you look in the garage?
+## 12. Kopino (noun)
+Source page: https://en.wiktionary.org/wiki/Kopino#Tagalog
+1. Kopino (a Filipino with Korean descent; usually one of mixed descent, and especially one who identifies as such) (informal)
+Forms (1): Kopina (feminine)
 
-## 13. gibang (noun)
-Source page: https://en.wiktionary.org/wiki/gibang#Tagalog
-1. swaying movement from one side to another (especially of a running vehicle)
+## 13. kortina (noun)
+Source page: https://en.wiktionary.org/wiki/kortina#Tagalog
+1. curtain
+   - [Tatoeba #8635498, artemio] Nagtago si Tom sa likod ng kurtina. / Tom was hiding behind the curtain.
+   - [Tatoeba #13887702, qwertzu] Buksan mo ang mga kurtina. / Open the curtains.
+   - [Tatoeba #13887703, qwertzu] Buksan niyo ang mga kurtina. / Open the curtains.
+Forms (1): kurtina (alternative)
 
-## 14. gurang (adj)
-Source page: https://en.wiktionary.org/wiki/gurang#Tagalog
-1. mature
-2. of age; full-fledged; adult; mature (of the right age)
-3. old; aged; senior; elderly; geriatric (having lived for relatively many years) (slang)
-4. forgetful (slang)
+## 14. liberal (adj)
+Source page: https://en.wiktionary.org/wiki/liberal#Tagalog
+1. liberal
+   - [Tatoeba #11575172, qwertzu] Ito ang kinabukasang hangad ng mga liberal. / This is the future that liberals want.
+   - [Tatoeba #11575173, qwertzu] Ito ang kinabukasang hinahangad ng mga liberal. / This is the future that liberals want.
 
-## 15. humaging (verb)
-Source page: https://en.wiktionary.org/wiki/humaging#Tagalog
-1. to whiz (from rushing through air)
-2. to experience tinnitus; to suddenly hear buzzing
-   - Humahaging ang tainga ng gutom. / The ear rings for the hungry.
-Forms (15): humaging (completive); humahaging (progressive); hahaging (contemplative); haging (error-unrecognized-form); humaging (infinitive); humaging (error-unrecognized-form) ...
+## 15. lohwa (noun)
+Source page: https://en.wiktionary.org/wiki/lohwa#Tagalog
+1. superseded, pre-2014 spelling of lohuwa
 
-## 16. kendeng (noun)
-Source page: https://en.wiktionary.org/wiki/kendeng#Tagalog
-1. intentional and exaggerated sway of hips (of a woman)
-Forms (2): quinding (alternative); kinding (alternative)
+## 16. magpakahulugan (verb)
+Source page: https://en.wiktionary.org/wiki/magpakahulugan#Tagalog
+1. to interpret; to construe; to give a meaning to
+Forms (3): nagpakahulugan (completive); nagpapakahulugan (progressive); magpapakahulugan (contemplative)
 
-## 17. kinigsipat (noun)
-Source page: https://en.wiktionary.org/wiki/kinigsipat#Tagalog
-1. vibroscope (neologism)
+## 17. magpanumbalik (verb)
+Source page: https://en.wiktionary.org/wiki/magpanumbalik#Tagalog
+1. to make something restore; to make something recover
+2. to make something revert
+Forms (3): nagpanumbalik (completive); nagpapanumbalik (progressive); magpapanumbalik (contemplative)
 
-## 18. lalaki (verb)
-Source page: https://en.wiktionary.org/wiki/lalaki#Tagalog
-1. contemplative aspect of lumaki
-Forms (1): lalake (alternative)
+## 18. mag-uuling (noun)
+Source page: https://en.wiktionary.org/wiki/mag-uuling#Tagalog
+1. charcoal burner (one who produces charcoal)
+Forms (1): magooling (alternative)
 
-## 19. limahi (noun)
-Source page: https://en.wiktionary.org/wiki/limahi#Tagalog
-1. messiness; slovenliness; untidiness
+## 19. mapang-abuso (adj)
+Source page: https://en.wiktionary.org/wiki/mapang-abuso#Tagalog
+1. abusive
+   - [Tatoeba #11447379, qwertzu] Naging mapang-abuso si Tom. / Tom became abusive.
+   - [Tatoeba #11447382, qwertzu] Mapang-abuso si Tom. / Tom was abusive.
+   - [Tatoeba #11447387, qwertzu] Mapang-abuso si Sami. / Sami was abusive.
 
-## 20. magulo (verb)
-Source page: https://en.wiktionary.org/wiki/magulo#Tagalog
-1. to be disordered; to be messed up
-Forms (3): nagulo (completive); nagugulo (progressive); magugulo (contemplative)
+## 20. mitsa (noun)
+Source page: https://en.wiktionary.org/wiki/mitsa#Tagalog
+1. wick; candlewick
 
-## 21. menor (noun)
-Source page: https://en.wiktionary.org/wiki/menor#Tagalog
-1. child of minor age
-2. minor key (entertainment, lifestyle, music)
-3. medium-rate acceleration (while driving a vehicle)
-4. slowing down (figuratively)
+## 21. opresyon (noun)
+Source page: https://en.wiktionary.org/wiki/opresyon#Tagalog
+1. oppression
+Forms (1): opresiyon (alternative)
 
-## 22. miyel-de-abehas (noun)
-Source page: https://en.wiktionary.org/wiki/miyel-de-abehas#Tagalog
-1. honey
+## 22. pagpapraktis (noun)
+Source page: https://en.wiktionary.org/wiki/pagpapraktis#Tagalog
+1. training
 
-## 23. pakikipag-usap (noun)
-Source page: https://en.wiktionary.org/wiki/pakikipag-usap#Tagalog
-1. engagement in conversation
-   - Hindi ko nagustuhan ang pakikipag-usap mo sa kanya. / I didn't like how you talked to him.
+## 23. palikpik (noun)
+Source page: https://en.wiktionary.org/wiki/palikpik#Tagalog
+1. fin (of a fish) (biology, ichthyology, natural-sciences, zoology, zootomy)
 
-## 24. ratipika (noun)
-Source page: https://en.wiktionary.org/wiki/ratipika#Tagalog
-1. act of ratifying
+## 24. panuto (noun)
+Source page: https://en.wiktionary.org/wiki/panuto#Tagalog
+1. instruction; directive
 
-## 25. sabong panlaba (noun)
-Source page: https://en.wiktionary.org/wiki/sabong_panlaba#Tagalog
-1. laundry detergent; laundry soap
-   - [Tatoeba #11664694, qwertzu] Hindi ko gustong gumamit ng likidong sabong panlaba. / I don't like using liquid laundry detergent.
+## 25. patay (intj)
+Source page: https://en.wiktionary.org/wiki/patay#Tagalog
+1. oh no
+   - Patay! Nakalimutan ko yung sinaing! / Oh no! I forgot about the rice!
+2. expression when one is doomed to be severely punished: dead meat
+   - Patay ka sa nanay mo! / You're doomed from your mother!
 
-## 26. sakang (noun)
-Source page: https://en.wiktionary.org/wiki/sakang#Tagalog
-1. bowleggedness
-2. bow-legged person
+## 26. suhi (noun)
+Source page: https://en.wiktionary.org/wiki/suhi#Tagalog
+1. child born in a breech position
 
-## 27. tabang (adj)
-Source page: https://en.wiktionary.org/wiki/tabang#Tagalog
-1. fresh; not salty (of freshwater)
-2. freshwater (of fish, etc.)
-Forms (1): tab-ang (alternative)
+## 27. tagdan (noun)
+Source page: https://en.wiktionary.org/wiki/tagdan#Tagalog
+1. long shaft (as of flagpoles, spears, javelins, staffs, etc.)
 
-## 28. tuta (noun)
-Source page: https://en.wiktionary.org/wiki/tuta#Tagalog
-1. puppy; pup
+## 28. talsik (adj)
+Source page: https://en.wiktionary.org/wiki/talsik#Tagalog
+1. fired; dismissed (from a job, office, etc.)
 
-## 29. ulian (verb)
-Source page: https://en.wiktionary.org/wiki/ulian#Tagalog
-1. to buy or pay for something at the same price it was bought
-Forms (11): inulian (completive); inuulian (progressive); uulian (contemplative); uli (error-unrecognized-form); ulian (infinitive objective); inulian (error-unrecognized-form objective) ...
+## 29. tanghas (noun)
+Source page: https://en.wiktionary.org/wiki/tanghas#Tagalog
+1. joss stick; fumigation stick
+   - Pinandalangin ng aking ina ang tatlong patpat ng tanghas sa aming mga ninuno. / My mother used three pieces of joss stick to pray to our ancestors.
 
-## 30. upod (noun)
-Source page: https://en.wiktionary.org/wiki/upod#Tagalog
-1. condition of being already made blunt, worn-out, and shorter due to friction or constant use (of the end of elongated tools)
-2. wearing out or becoming worn-out at the business end (of a sole of a shoe, point of a pencil, etc.)
+## 30. wagi (noun)
+Source page: https://en.wiktionary.org/wiki/wagi#Tagalog
+1. triumph; victory; success
+Forms (1): uagui (alternative)
