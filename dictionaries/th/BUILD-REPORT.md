@@ -1,21 +1,21 @@
-# Build report: Thai dictionary, version 2026-12-04
+# Build report: Thai dictionary, version 2026-10-30
 
 Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words tab ships), reviewed: not yet.
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl`, 51094749 bytes, Last-Modified None, fetched 2026-12-04; 21085 lines read, 19295 kept for their part of speech and language.
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl`, 51094749 bytes, Last-Modified Fri, 30 Oct 2026 23:11:02 GMT, fetched 2026-12-04; 21085 lines read, 19295 kept for their part of speech and language.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
 ## Measured
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 1.3 s | 22.6 MB |
-| convert | 1.7 s | 90.2 MB |
-| normalise | 0.6 s | 69.5 MB |
-| validate entries | 0.5 s | 21.5 MB |
-| build | 1.4 s | 76.3 MB |
+| fetch (streams the dump) | 4.5 s | 27.2 MB |
+| convert | 1.5 s | 89.2 MB |
+| normalise | 0.7 s | 69.4 MB |
+| validate entries | 0.5 s | 21.0 MB |
+| build | 1.4 s | 76.0 MB |
 
 ## Counts
 
@@ -24,8 +24,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 1501222 bytes in 23 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 205826}.
-* By part (bytes): {'e': 1161341, 'NOTICE.md': 1504, 'manifest.json': 6334, 'g': 205826, 'i': 125891, 'LICENSE.txt': 326}.
+* Pack: 1501151 bytes in 23 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 205826}.
+* By part (bytes): {'e': 1161270, 'NOTICE.md': 1504, 'manifest.json': 6334, 'g': 205826, 'i': 125891, 'LICENSE.txt': 326}.
 
 ## Coverage (entries with the field)
 
@@ -38,10 +38,10 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `fm` | 1193 | 7.0% |
 | `ety` | 14107 | 82.4% |
 | `rel` | 1498 | 8.8% |
-| senses with an example | 1462 of 23128 | 6.3% |
+| senses with an example | 1461 of 23128 | 6.3% |
 | senses with tags | 6802 of 23128 | 29.4% |
 | senses with synonyms | 1303 of 23128 | 5.6% |
-| entries with any example (sense or Tatoeba) | 1138 | 6.7% |
+| entries with any example (sense or Tatoeba) | 1137 | 6.6% |
 
 Links to words the pack lacks, dropped: 9925.
 
@@ -60,7 +60,7 @@ Links to words the pack lacks, dropped: 9925.
 * 34: sense dropped: tagged rare (e.g. เรียก, ชาเย็น, ฤณ, ฤณ, ฤกษณะ)
 * 25: record dropped: headword not in the language's script (e.g. ๑, ๕, ๒, ๓, ๔)
 * 24: sense dropped: tagged nonstandard (e.g. ปฏิวัติ, ปฏิวัติ, โรฮิงยา, โรฮิงญา, เลสเบี้ยน)
-* 19: example dropped: a blocked word, link or number (e.g. ชน, นอน, ธนาคาร, เสพ, แตก)
+* 20: example dropped: a blocked word, link or number (e.g. ชน, นอน, ธนาคาร, เสพ, แตก)
 * 11: sense dropped: no gloss (e.g. ครั้งนั้น, ร่าย, ครุ, ครุ, ผวา)
 * 9: sense dropped: tagged proscribed (e.g. วุฒิสมาชิก, ฯพณฯ, ออเดอร์, ออเดอร์, ศาลอุทธรณ์)
 * 1: sense dropped: tagged slur (e.g. รถเจ๊ก)

@@ -11,7 +11,7 @@ the credits below.
   CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Headwords, parts of speech, senses,
   examples, inflected forms, etymologies and related words are adapted from
   Wiktionary's pages as extracted by wiktextract and published by kaikki.org
-  (https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl), dump of 2026-12-04. The entries were shortened, filtered and
+  (https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl), dump of 2026-10-30. The entries were shortened, filtered and
   re-arranged by the tools in `tools/dictionary_*.py` of the Fluenough
   repository; no entry was written or edited by hand. Each entry's page is
   `https://en.wiktionary.org/wiki/{title}#Thai` with the headword for `{title}`; the page history there
