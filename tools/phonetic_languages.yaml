@@ -557,6 +557,21 @@
     name: "Standard Afrikaans; no Wiktionary form is taken (rules only)"
     untagged: false
 
+"ar":
+  dump: "Arabic"
+  variety:
+    # Rules only, as Persian, Pashto, Nepali and Afrikaans: no Wiktionary
+    # form is taken (untagged: false, no notes, no tags), nothing is
+    # imported, and every Arabic card takes its narrow form from
+    # decks/ar/ar-phonetics.yaml (written, on decks-live), in one convention.
+    # The broad `ipa` comes from `arabic_ipa(reading)` in tools/transcribe.py
+    # (PR #1860), read from the card's `reading` (Arabic does not write its
+    # short vowels). This entry was not measured against the kaikki dump:
+    # flip `untagged` to true only after such a measurement, with a
+    # `normalise` list and an `agree` guard.
+    name: "Modern Standard Arabic; no Wiktionary form is taken (rules only)"
+    untagged: false
+
 "pa":
   dump: "Punjabi"
   variety:
