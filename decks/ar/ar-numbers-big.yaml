@@ -1,0 +1,165 @@
+# Unit 21 of the Arabic A1 path (ar-numbers-big): the tens from thirty and the big numbers. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-2300"
+    target: "ثلاثون"
+    reading: "thalāthūn"
+    ipa: "θalaːθuːn"
+    phonetic: "[θalaːθuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%84%D8%A7%D8%AB%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي ثلاثون.", reading: "ʿindī thalāthūn.", ipa: "ʕindiː θalaːθuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ثلاثون", base: "ثلاثون", reading: "thalāthūn" }] }
+      - { target: "ثلاثون وواحد.", reading: "thalāthūn wa-wāḥid.", ipa: "θalaːθuːn wawaːħid", bases: [{ word: "ثلاثون", base: "ثلاثون", reading: "thalāthūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2301"
+    target: "أربعون"
+    reading: "arbaʿūn"
+    ipa: "ʔarbaʕuːn"
+    phonetic: "[ʔarbaʕuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B1%D8%A8%D8%B9%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي أربعون.", reading: "ʿindī arbaʿūn.", ipa: "ʕindiː ʔarbaʕuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "أربعون", base: "أربعون", reading: "arbaʿūn" }] }
+      - { target: "أربعون وواحد.", reading: "arbaʿūn wa-wāḥid.", ipa: "ʔarbaʕuːn wawaːħid", bases: [{ word: "أربعون", base: "أربعون", reading: "arbaʿūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2302"
+    target: "خمسون"
+    reading: "khamsūn"
+    ipa: "xamsuːn"
+    phonetic: "[xamsuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%85%D8%B3%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي خمسون.", reading: "ʿindī khamsūn.", ipa: "ʕindiː xamsuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "خمسون", base: "خمسون", reading: "khamsūn" }] }
+      - { target: "خمسون وواحد.", reading: "khamsūn wa-wāḥid.", ipa: "xamsuːn wawaːħid", bases: [{ word: "خمسون", base: "خمسون", reading: "khamsūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2303"
+    target: "ستون"
+    reading: "sittūn"
+    ipa: "sittuːn"
+    phonetic: "[sitʰːuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي ستون.", reading: "ʿindī sittūn.", ipa: "ʕindiː sittuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ستون", base: "ستون", reading: "sittūn" }] }
+      - { target: "ستون وواحد.", reading: "sittūn wa-wāḥid.", ipa: "sittuːn wawaːħid", bases: [{ word: "ستون", base: "ستون", reading: "sittūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2304"
+    target: "سبعون"
+    reading: "sabʿūn"
+    ipa: "sabʕuːn"
+    phonetic: "[sabʕuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A8%D8%B9%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي سبعون.", reading: "ʿindī sabʿūn.", ipa: "ʕindiː sabʕuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "سبعون", base: "سبعون", reading: "sabʿūn" }] }
+      - { target: "سبعون وواحد.", reading: "sabʿūn wa-wāḥid.", ipa: "sabʕuːn wawaːħid", bases: [{ word: "سبعون", base: "سبعون", reading: "sabʿūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2305"
+    target: "ثمانون"
+    reading: "thamānūn"
+    ipa: "θamaːnuːn"
+    phonetic: "[θamaːnuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%85%D8%A7%D9%86%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي ثمانون.", reading: "ʿindī thamānūn.", ipa: "ʕindiː θamaːnuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ثمانون", base: "ثمانون", reading: "thamānūn" }] }
+      - { target: "ثمانون وواحد.", reading: "thamānūn wa-wāḥid.", ipa: "θamaːnuːn wawaːħid", bases: [{ word: "ثمانون", base: "ثمانون", reading: "thamānūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2306"
+    target: "تسعون"
+    reading: "tisʿūn"
+    ipa: "tisʕuːn"
+    phonetic: "[tʰisʕuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B3%D8%B9%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي تسعون.", reading: "ʿindī tisʿūn.", ipa: "ʕindiː tisʕuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "تسعون", base: "تسعون", reading: "tisʿūn" }] }
+      - { target: "تسعون وواحد.", reading: "tisʿūn wa-wāḥid.", ipa: "tisʕuːn wawaːħid", bases: [{ word: "تسعون", base: "تسعون", reading: "tisʿūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2307"
+    target: "مئة"
+    reading: "miʾa"
+    ipa: "miʔa"
+    phonetic: "[miʔa]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A6%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي مئة.", reading: "ʿindī miʾa.", ipa: "ʕindiː miʔa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مئة", base: "مئة", reading: "miʾa" }] }
+      - { target: "مئة وواحد.", reading: "miʾa wa-wāḥid.", ipa: "miʔa wawaːħid", bases: [{ word: "مئة", base: "مئة", reading: "miʾa" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2308"
+    target: "ألف"
+    reading: "alf"
+    ipa: "ʔalf"
+    phonetic: "[ʔalf]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%84%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "عندي ألف.", reading: "ʿindī alf.", ipa: "ʕindiː ʔalf", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ألف", base: "ألف", reading: "alf" }] }
+      - { target: "ألف وواحد.", reading: "alf wa-wāḥid.", ipa: "ʔalf wawaːħid", bases: [{ word: "ألف", base: "ألف", reading: "alf" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2309"
+    target: "مليون"
+    reading: "malyūn"
+    ipa: "maljuːn"
+    phonetic: "[maljuːn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%D9%8A%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي مليون.", reading: "ʿindī malyūn.", ipa: "ʕindiː maljuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مليون", base: "مليون", reading: "malyūn" }] }
+      - { target: "مليون وواحد.", reading: "malyūn wa-wāḥid.", ipa: "maljuːn wawaːħid", bases: [{ word: "مليون", base: "مليون", reading: "malyūn" }, { word: "وواحد", base: "واحد", reading: "wāḥid" }] }
+  - id: "ar-2310"
+    target: "عشرات"
+    reading: "ʿasharāt"
+    ipa: "ʕaʃaraːt"
+    phonetic: "[ʕaʃaraːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["numbers-big"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "عندي عشرات.", reading: "ʿindī ʿasharāt.", ipa: "ʕindiː ʕaʃaraːt", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "عشرات", base: "عشرات", reading: "ʿasharāt" }] }
+      - { target: "هذه عشرات.", reading: "hādhihi ʿasharāt.", ipa: "haːðihi ʕaʃaraːt", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عشرات", base: "عشرات", reading: "ʿasharāt" }] }

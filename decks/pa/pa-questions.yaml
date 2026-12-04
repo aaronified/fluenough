@@ -1,0 +1,208 @@
+# Punjabi wave 1 (unit questions). Readings and IPA come from tools/transcribe.py (the pa engine), never by hand.
+schema: 1
+id: "pa-questions"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-0066"
+    target: "ਕੀ"
+    target_scripts: { shahmukhi: "کیہہ" }
+    reading: "kī"
+    ipa: "kiː"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕੀ ਹੈ?"
+        reading: "ih kī hai?"
+        ipa: "eː˥ kiː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਕੀ ਇਹ ਚਾਹ ਹੈ?"
+        reading: "kī ih cāh hai?"
+        ipa: "kiː eː˥ tʃaː˥ ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0067"
+    target: "ਕੌਣ"
+    reading: "kauṇ"
+    ipa: "kɔːɳ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕੌਣ ਹੈ?"
+        reading: "ih kauṇ hai?"
+        ipa: "eː˥ kɔːɳ ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਉਹ ਕੌਣ ਹੈ?"
+        reading: "uh kauṇ hai?"
+        ipa: "oː˥ kɔːɳ ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0068"
+    target: "ਕਿੱਥੇ"
+    target_scripts: { shahmukhi: "کتھے" }
+    reading: "kitthe"
+    ipa: "kɪt̪ʰːeː"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਘਰ ਕਿੱਥੇ ਹੈ?"
+        reading: "ghar kitthe hai?"
+        ipa: "kə˥˩ɾ kɪt̪ʰːeː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ?"
+        reading: "tusīṁ kitthe ho?"
+        ipa: "t̪ʊsĩː kɪt̪ʰːeː ɦoː"
+        bases:
+          - { word: "ਹੋ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0069"
+    target: "ਕਦੋਂ"
+    target_scripts: { shahmukhi: "کدوں" }
+    reading: "kadoṁ"
+    ipa: "kəd̪õː"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਦੋਂ ਹੈ?"
+        reading: "ih kadoṁ hai?"
+        ipa: "eː˥ kəd̪õː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਸਕੂਲ ਕਦੋਂ ਹੈ?"
+        reading: "sakūl kadoṁ hai?"
+        ipa: "səkuːl kəd̪õː ɦɛː"
+        bases:
+          - { word: "ਸਕੂਲ", base: "ਸਕੂਲ", reading: "sakūl" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0070"
+    target: "ਕਿਉਂ"
+    target_scripts: { shahmukhi: "کیوں" }
+    reading: "kiuṁ"
+    ipa: "kɪʊ̃"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਿਉਂ ਹੈ?"
+        reading: "ih kiuṁ hai?"
+        ipa: "eː˥ kɪʊ̃ ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਇਹ ਛੋਟਾ ਕਿਉਂ ਹੈ?"
+        reading: "ih choṭā kiuṁ hai?"
+        ipa: "eː˥ tʃʰoːʈaː kɪʊ̃ ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0071"
+    target: "ਕਿਵੇਂ"
+    reading: "kiveṁ"
+    ipa: "kɪʋẽː"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਿਵੇਂ ਹੈ?"
+        reading: "ih kiveṁ hai?"
+        ipa: "eː˥ kɪʋẽː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?"
+        reading: "tusīṁ kiveṁ ho?"
+        ipa: "t̪ʊsĩː kɪʋẽː ɦoː"
+        bases:
+          - { word: "ਹੋ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0072"
+    target: "ਕਿੱਦਾਂ"
+    reading: "kiddāṁ"
+    ipa: "kɪd̪ːãː"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਤੁਸੀਂ ਕਿੱਦਾਂ ਹੋ?"
+        reading: "tusīṁ kiddāṁ ho?"
+        ipa: "t̪ʊsĩː kɪd̪ːãː ɦoː"
+        bases:
+          - { word: "ਹੋ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਇਹ ਕਿੱਦਾਂ ਹੈ?"
+        reading: "ih kiddāṁ hai?"
+        ipa: "eː˥ kɪd̪ːãː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0073"
+    target: "ਕਿੰਨਾ"
+    reading: "kinnā"
+    ipa: "kɪnːaː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਕਿੰਨਾ ਪਾਣੀ ਹੈ?"
+        reading: "kinnā pāṇī hai?"
+        ipa: "kɪnːaː paːɳiː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਇਹ ਕਿੰਨਾ ਵੱਡਾ ਹੈ?"
+        reading: "ih kinnā vaḍḍā hai?"
+        ipa: "eː˥ kɪnːaː ʋəɖːaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0074"
+    target: "ਕਿਹੜਾ"
+    reading: "kihṛā"
+    ipa: "keː˥ɽaː"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਕਿਹੜਾ ਘਰ ਵੱਡਾ ਹੈ?"
+        reading: "kihṛā ghar vaḍḍā hai?"
+        ipa: "keː˥ɽaː kə˥˩ɾ ʋəɖːaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਕਿਹੜਾ ਚੰਗਾ ਹੈ?"
+        reading: "kihṛā caṅgā hai?"
+        ipa: "keː˥ɽaː tʃəŋɡaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0075"
+    target: "ਕਿਸ"
+    target_scripts: { shahmukhi: "کس" }
+    reading: "kis"
+    ipa: "kɪs"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਿਸ ਦਾ ਘਰ ਹੈ?"
+        reading: "ih kis dā ghar hai?"
+        ipa: "eː˥ kɪs d̪aː kə˥˩ɾ ɦɛː"
+        bases:
+          - { word: "ਦਾ", base: "ਦਾ", reading: "dā" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਤੁਸੀਂ ਕਿਸ ਨਾਲ ਹੋ?"
+        reading: "tusīṁ kis nāl ho?"
+        ipa: "t̪ʊsĩː kɪs naːl ɦoː"
+        bases:
+          - { word: "ਨਾਲ", base: "ਨਾਲ", reading: "nāl" }
+          - { word: "ਹੋ", base: "ਹੋਣਾ", reading: "hoṇā" }

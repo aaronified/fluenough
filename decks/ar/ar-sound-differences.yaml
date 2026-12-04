@@ -1,0 +1,414 @@
+# Unit 2 of the Arabic A1 path (ar-sound-differences). 27 words for the sounds Arabic has and English lacks, or spells differently: the throat sounds ق غ ع ح خ, the emphatic letters ص ض ط ظ against their plain partners س د ت ذ, the two th sounds ث and ذ, short against long vowels, the doubled letter, and the sun and moon letters. Sources read: en.wikipedia.org 'Arabic phonology' and each word's own en.wiktionary.org entry (headword, gender and sense checked against the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of the first-words deck, the phrasebook, or this unit.
+schema: 1
+id: "ar-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-0420"
+    target: "قلم"
+    reading: "qalam"
+    ipa: "qalam"
+    phonetic: "[qɑlam]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذا قلم جيد.", reading: "hādhā qalam jayyid.", ipa: "haːðaː qalam dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "قلم", base: "قلم", reading: "qalam" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين القلم؟", reading: "ayna al-qalam?", ipa: "ʔajna ʔalqalam", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "القلم", base: "قلم", reading: "qalam" }] }
+  - id: "ar-0421"
+    target: "قلب"
+    reading: "qalb"
+    ipa: "qalb"
+    phonetic: "[qɑlb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا قلب جيد.", reading: "hādhā qalb jayyid.", ipa: "haːðaː qalb dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "قلب", base: "قلب", reading: "qalb" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين القلب؟", reading: "ayna al-qalb?", ipa: "ʔajna ʔalqalb", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "القلب", base: "قلب", reading: "qalb" }] }
+  - id: "ar-0422"
+    target: "كلب"
+    reading: "kalb"
+    ipa: "kalb"
+    phonetic: "[kʰalb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%84%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا كلب جيد.", reading: "hādhā kalb jayyid.", ipa: "haːðaː kalb dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "كلب", base: "كلب", reading: "kalb" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الكلب؟", reading: "ayna al-kalb?", ipa: "ʔajna ʔalkalb", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الكلب", base: "كلب", reading: "kalb" }] }
+  - id: "ar-0423"
+    target: "عين"
+    reading: "ʿayn"
+    ipa: "ʕajn"
+    phonetic: "[ʕajn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذه عين جيدة.", reading: "hādhihi ʿayn jayyida.", ipa: "haːðihi ʕajn dʒajjida", bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "عين", base: "عين", reading: "ʿayn" }, { word: "جيدة", ref: "ar-0008" }] }
+      - { target: "أين العين؟", reading: "ayna al-ʿayn?", ipa: "ʔajna ʔalʕajn", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "العين", base: "عين", reading: "ʿayn" }] }
+  - id: "ar-0424"
+    target: "غرفة"
+    reading: "ghurfa"
+    ipa: "ɣurfa"
+    phonetic: "[ɣurfa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%D9%81%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة جيدة.", reading: "hādhihi ghurfa jayyida.", ipa: "haːðihi ɣurfa dʒajjida", bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "غرفة", base: "غرفة", reading: "ghurfa" }, { word: "جيدة", ref: "ar-0008" }] }
+      - { target: "أين الغرفة؟", reading: "ayna al-ghurfa?", ipa: "ʔajna ʔalɣurfa", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+  - id: "ar-0425"
+    target: "حليب"
+    reading: "ḥalīb"
+    ipa: "ħaliːb"
+    phonetic: "[ħaliːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%84%D9%8A%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا حليب جيد.", reading: "hādhā ḥalīb jayyid.", ipa: "haːðaː ħaliːb dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "حليب", base: "حليب", reading: "ḥalīb" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الحليب؟", reading: "ayna al-ḥalīb?", ipa: "ʔajna ʔalħaliːb", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الحليب", base: "حليب", reading: "ḥalīb" }] }
+  - id: "ar-0426"
+    target: "خبز"
+    reading: "khubz"
+    ipa: "xubz"
+    phonetic: "[xubz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A8%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "هذا خبز جيد.", reading: "hādhā khubz jayyid.", ipa: "haːðaː xubz dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "خبز", base: "خبز", reading: "khubz" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الخبز؟", reading: "ayna al-khubz?", ipa: "ʔajna ʔalxubz", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+  - id: "ar-0427"
+    target: "سيف"
+    reading: "sayf"
+    ipa: "sajf"
+    phonetic: "[sajf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا سيف جيد.", reading: "hādhā sayf jayyid.", ipa: "haːðaː sajf dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "سيف", base: "سيف", reading: "sayf" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين السيف؟", reading: "ayna as-sayf?", ipa: "ʔajna ʔassajf", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "السيف", base: "سيف", reading: "sayf" }] }
+  - id: "ar-0428"
+    target: "صيف"
+    reading: "ṣayf"
+    ipa: "sˤajf"
+    phonetic: "[sˤɑjf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا صيف جيد.", reading: "hādhā ṣayf jayyid.", ipa: "haːðaː sˤajf dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "صيف", base: "صيف", reading: "ṣayf" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "الصيف جيد.", reading: "aṣ-ṣayf jayyid.", ipa: "ʔasˤsˤajf dʒajjid", bases: [{ word: "الصيف", base: "صيف", reading: "ṣayf" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-0429"
+    target: "تين"
+    reading: "tīn"
+    ipa: "tiːn"
+    phonetic: "[tʰiːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا تين جيد.", reading: "hādhā tīn jayyid.", ipa: "haːðaː tiːn dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "تين", base: "تين", reading: "tīn" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين التين؟", reading: "ayna at-tīn?", ipa: "ʔajna ʔattiːn", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "التين", base: "تين", reading: "tīn" }] }
+  - id: "ar-0430"
+    target: "طين"
+    reading: "ṭīn"
+    ipa: "tˤiːn"
+    phonetic: "[tˤiːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا طين.", reading: "hādhā ṭīn.", ipa: "haːðaː tˤiːn", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "طين", base: "طين", reading: "ṭīn" }] }
+      - { target: "أين الطين؟", reading: "ayna aṭ-ṭīn?", ipa: "ʔajna ʔatˤtˤiːn", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الطين", base: "طين", reading: "ṭīn" }] }
+  - id: "ar-0431"
+    target: "ذهب"
+    reading: "dhahab"
+    ipa: "ðahab"
+    phonetic: "[ðahab]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D9%87%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا ذهب.", reading: "hādhā dhahab.", ipa: "haːðaː ðahab", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "ذهب", base: "ذهب", reading: "dhahab" }] }
+      - { target: "أين الذهب؟", reading: "ayna adh-dhahab?", ipa: "ʔajna ʔaððahab", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الذهب", base: "ذهب", reading: "dhahab" }] }
+  - id: "ar-0432"
+    target: "زيت"
+    reading: "zayt"
+    ipa: "zajt"
+    phonetic: "[zajt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%8A%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هذا زيت جيد.", reading: "hādhā zayt jayyid.", ipa: "haːðaː zajt dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "زيت", base: "زيت", reading: "zayt" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الزيت؟", reading: "ayna az-zayt?", ipa: "ʔajna ʔazzajt", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الزيت", base: "زيت", reading: "zayt" }] }
+  - id: "ar-0433"
+    target: "ضيف"
+    reading: "ḍayf"
+    ipa: "dˤajf"
+    phonetic: "[dˤɑjf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B6%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا ضيف جيد.", reading: "hādhā ḍayf jayyid.", ipa: "haːðaː dˤajf dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "ضيف", base: "ضيف", reading: "ḍayf" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الضيف؟", reading: "ayna aḍ-ḍayf?", ipa: "ʔajna ʔadˤdˤajf", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الضيف", base: "ضيف", reading: "ḍayf" }] }
+  - id: "ar-0434"
+    target: "ظل"
+    reading: "ẓill"
+    ipa: "ðˤill"
+    phonetic: "[ðˤilː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B8%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا ظل.", reading: "hādhā ẓill.", ipa: "haːðaː ðˤill", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "ظل", base: "ظل", reading: "ẓill" }] }
+      - { target: "أين الظل؟", reading: "ayna aẓ-ẓill?", ipa: "ʔajna ʔaðˤðˤill", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الظل", base: "ظل", reading: "ẓill" }] }
+  - id: "ar-0435"
+    target: "أمل"
+    reading: "amal"
+    ipa: "ʔamal"
+    phonetic: "[ʔamal]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا أمل جيد.", reading: "hādhā amal jayyid.", ipa: "haːðaː ʔamal dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "أمل", base: "أمل", reading: "amal" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "الأمل جيد.", reading: "al-ʾamal jayyid.", ipa: "ʔalʔamal dʒajjid", bases: [{ word: "الأمل", base: "أمل", reading: "amal" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-0436"
+    target: "عمل"
+    reading: "ʿamal"
+    ipa: "ʕamal"
+    phonetic: "[ʕamal]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا عمل جيد.", reading: "hādhā ʿamal jayyid.", ipa: "haːðaː ʕamal dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "عمل", base: "عمل", reading: "ʿamal" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين العمل؟", reading: "ayna al-ʿamal?", ipa: "ʔajna ʔalʕamal", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "العمل", base: "عمل", reading: "ʿamal" }] }
+  - id: "ar-0437"
+    target: "هل"
+    reading: "hal"
+    ipa: "hal"
+    phonetic: "[hal]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هل هذا قلم؟", reading: "hal hādhā qalam?", ipa: "hal haːðaː qalam", bases: [{ word: "هل", base: "هل", reading: "hal" }, { word: "هذا", base: "هذا", reading: "hādhā" }, { word: "قلم", ref: "ar-0420" }] }
+      - { target: "هل هذا خبز؟", reading: "hal hādhā khubz?", ipa: "hal haːðaː xubz", bases: [{ word: "هل", base: "هل", reading: "hal" }, { word: "هذا", base: "هذا", reading: "hādhā" }, { word: "خبز", ref: "ar-0426" }] }
+  - id: "ar-0438"
+    target: "حل"
+    reading: "ḥall"
+    ipa: "ħall"
+    phonetic: "[ħalː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا حل جيد.", reading: "hādhā ḥall jayyid.", ipa: "haːðaː ħall dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "حل", base: "حل", reading: "ḥall" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الحل؟", reading: "ayna al-ḥall?", ipa: "ʔajna ʔalħall", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الحل", base: "حل", reading: "ḥall" }] }
+  - id: "ar-0439"
+    target: "جمل"
+    reading: "jamal"
+    ipa: "dʒamal"
+    phonetic: "[dʒamal]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا جمل.", reading: "hādhā jamal.", ipa: "haːðaː dʒamal", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "جمل", base: "جمل", reading: "jamal" }] }
+      - { target: "أين الجمل؟", reading: "ayna al-jamal?", ipa: "ʔajna ʔaldʒamal", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الجمل", base: "جمل", reading: "jamal" }] }
+  - id: "ar-0440"
+    target: "ولد"
+    reading: "walad"
+    ipa: "walad"
+    phonetic: "[walad]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D9%84%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا ولد جيد.", reading: "hādhā walad jayyid.", ipa: "haːðaː walad dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "ولد", base: "ولد", reading: "walad" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الولد؟", reading: "ayna al-walad?", ipa: "ʔajna ʔalwalad", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الولد", base: "ولد", reading: "walad" }] }
+  - id: "ar-0441"
+    target: "والد"
+    reading: "wālid"
+    ipa: "waːlid"
+    phonetic: "[waːlid]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D9%84%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا والد جيد.", reading: "hādhā wālid jayyid.", ipa: "haːðaː waːlid dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "والد", base: "والد", reading: "wālid" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الوالد؟", reading: "ayna al-wālid?", ipa: "ʔajna ʔalwaːlid", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الوالد", base: "والد", reading: "wālid" }] }
+  - id: "ar-0442"
+    target: "شمس"
+    reading: "shams"
+    ipa: "ʃams"
+    phonetic: "[ʃams]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هذه شمس.", reading: "hādhihi shams.", ipa: "haːðihi ʃams", bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "شمس", base: "شمس", reading: "shams" }] }
+      - { target: "أين الشمس؟", reading: "ayna ash-shams?", ipa: "ʔajna ʔaʃʃams", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الشمس", base: "شمس", reading: "shams" }] }
+  - id: "ar-0443"
+    target: "قمر"
+    reading: "qamar"
+    ipa: "qamar"
+    phonetic: "[qɑmar]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%85%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا قمر.", reading: "hādhā qamar.", ipa: "haːðaː qamar", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "قمر", base: "قمر", reading: "qamar" }] }
+      - { target: "أين القمر؟", reading: "ayna al-qamar?", ipa: "ʔajna ʔalqamar", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "القمر", base: "قمر", reading: "qamar" }] }
+  - id: "ar-0444"
+    target: "ثلج"
+    reading: "thalj"
+    ipa: "θaldʒ"
+    phonetic: "[θaldʒ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%84%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "هذا ثلج.", reading: "hādhā thalj.", ipa: "haːðaː θaldʒ", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "ثلج", base: "ثلج", reading: "thalj" }] }
+      - { target: "أين الثلج؟", reading: "ayna ath-thalj?", ipa: "ʔajna ʔaθθaldʒ", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الثلج", base: "ثلج", reading: "thalj" }] }
+  - id: "ar-0445"
+    target: "أم"
+    reading: "umm"
+    ipa: "ʔumm"
+    phonetic: "[ʔumː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذه أم جيدة.", reading: "hādhihi umm jayyida.", ipa: "haːðihi ʔumm dʒajjida", bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "أم", base: "أم", reading: "umm" }, { word: "جيدة", ref: "ar-0008" }] }
+      - { target: "أين الأم؟", reading: "ayna al-ʾumm?", ipa: "ʔajna ʔalʔumm", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الأم", base: "أم", reading: "umm" }] }
+  - id: "ar-0446"
+    target: "يوم"
+    reading: "yawm"
+    ipa: "jawm"
+    phonetic: "[jawm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["sound-differences"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%8A%D9%88%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذا يوم جيد.", reading: "hādhā yawm jayyid.", ipa: "haːðaː jawm dʒajjid", bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "يوم", base: "يوم", reading: "yawm" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "يوم واحد.", reading: "yawm wāḥid.", ipa: "jawm waːħid", bases: [{ word: "يوم", base: "يوم", reading: "yawm" }, { word: "واحد", ref: "ar-0009" }] }

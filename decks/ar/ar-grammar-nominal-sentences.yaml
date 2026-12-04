@@ -1,0 +1,139 @@
+# Unit 24 grammar topic nominal-sentences. Sources read: en.wikipedia.org 'Arabic grammar' (the nominal sentence has no verb to be in the present; the question particle hal; the negation with laysa, which changes with the subject) and the en.wiktionary.org entry of ليس. The row أنتَ أنتِ shares one spelling for both genders, so its forms differ only in the reading. The predicate is هنا (hunā), here, in every row.
+schema: 1
+id: "ar-grammar-nominal-sentences"
+part: "core"
+kind: "grammar"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["statement", "question", "negative"]
+  entries:
+    - lemma: "أنا"
+      key: "ana"
+      reading: "anā"
+      ipa: "ʔanaː"
+      forms:
+        "statement": "أنا هنا"
+        "question": "هل أنا هنا؟"
+        "negative": "لست هنا"
+      readings:
+        "statement": "anā hunā"
+        "question": "hal anā hunā?"
+        "negative": "lastu hunā"
+      ipas:
+        "statement": "ʔanaː hunaː"
+        "question": "hal ʔanaː hunaː"
+        "negative": "lastu hunaː"
+    - lemma: "أنتَ"
+      key: "anta"
+      reading: "anta"
+      ipa: "ʔanta"
+      forms:
+        "statement": "أنت هنا"
+        "question": "هل أنت هنا؟"
+        "negative": "لست هنا"
+      readings:
+        "statement": "anta hunā"
+        "question": "hal anta hunā?"
+        "negative": "lasta hunā"
+      ipas:
+        "statement": "ʔanta hunaː"
+        "question": "hal ʔanta hunaː"
+        "negative": "lasta hunaː"
+    - lemma: "أنتِ"
+      key: "anti"
+      reading: "anti"
+      ipa: "ʔanti"
+      forms:
+        "statement": "أنت هنا"
+        "question": "هل أنت هنا؟"
+        "negative": "لست هنا"
+      readings:
+        "statement": "anti hunā"
+        "question": "hal anti hunā?"
+        "negative": "lasti hunā"
+      ipas:
+        "statement": "ʔanti hunaː"
+        "question": "hal ʔanti hunaː"
+        "negative": "lasti hunaː"
+    - lemma: "هو"
+      key: "huwa"
+      reading: "huwa"
+      ipa: "huwa"
+      forms:
+        "statement": "هو هنا"
+        "question": "هل هو هنا؟"
+        "negative": "ليس هنا"
+      readings:
+        "statement": "huwa hunā"
+        "question": "hal huwa hunā?"
+        "negative": "laysa hunā"
+      ipas:
+        "statement": "huwa hunaː"
+        "question": "hal huwa hunaː"
+        "negative": "lajsa hunaː"
+    - lemma: "هي"
+      key: "hiya"
+      reading: "hiya"
+      ipa: "hija"
+      forms:
+        "statement": "هي هنا"
+        "question": "هل هي هنا؟"
+        "negative": "ليست هنا"
+      readings:
+        "statement": "hiya hunā"
+        "question": "hal hiya hunā?"
+        "negative": "laysat hunā"
+      ipas:
+        "statement": "hija hunaː"
+        "question": "hal hija hunaː"
+        "negative": "lajsat hunaː"
+    - lemma: "نحن"
+      key: "nahnu"
+      reading: "naḥnu"
+      ipa: "naħnu"
+      forms:
+        "statement": "نحن هنا"
+        "question": "هل نحن هنا؟"
+        "negative": "لسنا هنا"
+      readings:
+        "statement": "naḥnu hunā"
+        "question": "hal naḥnu hunā?"
+        "negative": "lasnā hunā"
+      ipas:
+        "statement": "naħnu hunaː"
+        "question": "hal naħnu hunaː"
+        "negative": "lasnaː hunaː"
+    - lemma: "أنتم"
+      key: "antum"
+      reading: "antum"
+      ipa: "ʔantum"
+      forms:
+        "statement": "أنتم هنا"
+        "question": "هل أنتم هنا؟"
+        "negative": "لستم هنا"
+      readings:
+        "statement": "antum hunā"
+        "question": "hal antum hunā?"
+        "negative": "lastum hunā"
+      ipas:
+        "statement": "ʔantum hunaː"
+        "question": "hal ʔantum hunaː"
+        "negative": "lastum hunaː"
+    - lemma: "هم"
+      key: "hum"
+      reading: "hum"
+      ipa: "hum"
+      forms:
+        "statement": "هم هنا"
+        "question": "هل هم هنا؟"
+        "negative": "ليسوا هنا"
+      readings:
+        "statement": "hum hunā"
+        "question": "hal hum hunā?"
+        "negative": "laysū hunā"
+      ipas:
+        "statement": "hum hunaː"
+        "question": "hal hum hunaː"
+        "negative": "lajsuː hunaː"

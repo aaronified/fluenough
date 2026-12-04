@@ -1,0 +1,21 @@
+schema: 1
+id: "pa-en-grammar-demonstratives"
+kind: "layer"
+core: "pa-grammar-demonstratives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "This, that and who: the forms before a postposition"
+description: "This and that point at what is near or away, and they change before a postposition: ਇਹ (ih) becomes ਇਸ (is) for one and ਇਹਨਾਂ (ihnāṁ) for more than one, and ਉਹ (uh) becomes ਉਸ (us) and ਉਹਨਾਂ (uhnāṁ). Who has the same oblique ਕਿਸ (kis). Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "This, that and who: the forms before a postposition"
+  slot_name: "form"
+  slots:
+    "direct": "by itself, before a verb"
+    "obl-sg": "one, before a postposition or a noun with one"
+    "obl-pl": "more than one, before a postposition"
+  entries:
+    "ih": "this, near (ਇਹ (ih))"
+    "uh": "that, away (ਉਹ (uh))"
+    "kaun": "who (ਕੌਣ (kauṇ))"
+  notes: "ਇਹ (ih) and ਉਹ (uh) are the same for one and for more than one: the verb shows which, ਇਹ ਘਰ ਹੈ (ih ghar hai), this is a house, and ਇਹ ਘਰ ਹਨ (ih ghar han), these are houses. Before a postposition, or before a noun that is followed by one, they change: ਇਸ ਘਰ ਵਿੱਚ (is ghar vicc), in this house, ਉਸ ਪਿੰਡ ਤੋਂ (us piṇḍ toṁ), from that village, ਇਹਨਾਂ ਘਰਾਂ ਵਿੱਚ (ihnāṁ gharāṁ vicc), in these houses. They go with the oblique form of the noun, as an adjective does. The same pair serves as he or she when pointing: ਉਹ ਮੇਰਾ ਭਰਾ ਹੈ (uh merā bharā hai)."

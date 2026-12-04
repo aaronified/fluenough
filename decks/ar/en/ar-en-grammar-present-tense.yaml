@@ -1,0 +1,35 @@
+schema: 1
+id: "ar-en-grammar-present-tense"
+kind: "layer"
+core: "ar-grammar-present-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present tense"
+license: "CC-BY-SA-4.0"
+description: "Twelve verbs in the present tense, each in eight forms: I, you (masculine), you (feminine), he, she, we, you (plural) and they. The present is made with a prefix that says who does it, أ (a), ت (ta), ي (ya) or ن (na), before the stem, and for you (feminine) and the plurals an ending as well. Taken from Wikipedia's page on Arabic verbs and the Wiktionary inflection tables. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The present tense"
+  slot_name: "person"
+  slots:
+    "1sg": "I"
+    "2sgm": "you (to a man)"
+    "2sgf": "you (to a woman)"
+    "3sgm": "he"
+    "3sgf": "she"
+    "1pl": "we"
+    "2plm": "you (several people)"
+    "3plm": "they"
+  entries:
+    "kataba": "كتب (kataba), to write: the stem is -ktub-, and the prefix says who writes"
+    "shariba": "شرب (shariba), to drink: the stem is -shrab-"
+    "fataha": "فتح (fataḥa), to open: the stem is -ftaḥ-"
+    "dakhala": "دخل (dakhala), to enter: the stem is -dkhul-"
+    "sakana": "سكن (sakana), to live, to dwell: the stem is -skun-"
+    "dhahaba": "ذهب (dhahaba), to go: the stem is -dhhab-"
+    "fahima": "فهم (fahima), to understand: the stem is -fham-"
+    "arafa": "عرف (reading ʿarafa), to know: the stem is -ʿrif-"
+    "amila": "عمل (reading ʿamila), to work or to do: the stem is -ʿmal-"
+    "jalasa": "جلس (jalasa), to sit: the stem is -jlis-"
+    "takallama": "تكلم (takallama), to speak: a verb of the pattern with a doubled middle consonant; the stem is -takallam-, so the prefix joins a ت (tāʾ) that is already there"
+    "laiba": "لعب (laʿiba), to play: the stem is -lʿab-"
+  notes: "The Arabic present tense is made from a stem and a prefix that tells who acts: أ (a) for I, ن (na) for we, ت (ta) for you and she, and ي (ya) for he and they. You (feminine) adds the ending ـين (īn), and you (several) and they add ـون (ūn). The forms for you (to a man) and for she are the same, taktub. A pausal reading leaves out the final vowel of the full form: taktub, not taktubu. The same prefixes and endings work for the regular verbs of the table. The dual (two people) and the feminine plural are left for later. The vowel of the stem is not always the same: yaktub, yashrab, yajlis; it is learned with each verb."

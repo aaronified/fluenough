@@ -1,0 +1,208 @@
+# Punjabi wave 3 (unit 21 (postpositions)). Sentences composed by the builder from words the path teaches, each checked against the unit's tables. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-postpositions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3200"
+    target: "ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।"
+    reading: "maiṁ ghar vicc hāṁ."
+    ipa: "mɛ̃ː kə˥˩ɾ ʋɪtʃː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3201"
+    target: "ਪਾਣੀ ਪੱਤੇ ਉੱਤੇ ਹੈ।"
+    reading: "pāṇī patte utte hai."
+    ipa: "paːɳiː pət̪ːeː ʊt̪ːeː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੱਤੇ", ref: "pa-0032" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3202"
+    target: "ਮੈਂ ਘੋੜੇ ਉੱਤੇ ਹਾਂ।"
+    reading: "maiṁ ghoṛe utte hāṁ."
+    ipa: "mɛ̃ː koː˥˩ɽeː ʊt̪ːeː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਘੋੜੇ", ref: "pa-0045" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3203"
+    target: "ਮੈਂ ਮਾਂ ਨਾਲ ਹਾਂ।"
+    reading: "maiṁ māṁ nāl hāṁ."
+    ipa: "mɛ̃ː mãː naːl ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3204"
+    target: "ਮੈਂ ਦੋਸਤ ਨਾਲ ਜਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ dost nāl jāṁdā hāṁ."
+    ipa: "mɛ̃ː d̪oːst̪ naːl dʒaːnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3205"
+    target: "ਮੈਂ ਪਿੰਡ ਤੋਂ ਆਉਂਦਾ ਹਾਂ।"
+    reading: "maiṁ piṇḍ toṁ āuṁdā hāṁ."
+    ipa: "mɛ̃ː pɪɳɖ t̪õː aːʊnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3206"
+    target: "ਮੇਰਾ ਘਰ ਸ਼ਹਿਰ ਤੋਂ ਦੂਰ ਹੈ।"
+    reading: "merā ghar śahir toṁ dūr hai."
+    ipa: "meːɾaː kə˥˩ɾ ʃɛː˥ɾ t̪õː d̪uːɾ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3207"
+    target: "ਮੈਂ ਦੋਸਤ ਨੂੰ ਦੱਸਦਾ ਹਾਂ।"
+    reading: "maiṁ dost nūṁ dassdā hāṁ."
+    ipa: "mɛ̃ː d̪oːst̪ nũː d̪əsːd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੱਸਦਾ", ref: "pa-1046" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3208"
+    target: "ਮੈਂ ਸ਼ਹਿਰ ਨੂੰ ਜਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ śahir nūṁ jāṁdā hāṁ."
+    ipa: "mɛ̃ː ʃɛː˥ɾ nũː dʒaːnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3209"
+    target: "ਮੇਰੇ ਕੋਲ ਪਾਣੀ ਹੈ।"
+    reading: "mere kol pāṇī hai."
+    ipa: "meːɾeː koːl paːɳiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3210"
+    target: "ਦਫ਼ਤਰ ਮੇਰੇ ਘਰ ਕੋਲ ਹੈ।"
+    reading: "daftar mere ghar kol hai."
+    ipa: "d̪əft̪əɾ meːɾeː kə˥˩ɾ koːl ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3211"
+    target: "ਇਹ ਮੁੰਡੇ ਦਾ ਘਰ ਹੈ।"
+    reading: "ih muṇḍe dā ghar hai."
+    ipa: "eː˥ mʊɳɖeː d̪aː kə˥˩ɾ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3212"
+    target: "ਇਹ ਕੁੜੀ ਦੀ ਮਾਂ ਹੈ।"
+    reading: "ih kuṛī dī māṁ hai."
+    ipa: "eː˥ kʊɽiː d̪iː mãː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3213"
+    target: "ਇਹ ਮੁੰਡੇ ਦੇ ਭਰਾ ਹਨ।"
+    reading: "ih muṇḍe de bharā han."
+    ipa: "eː˥ mʊɳɖeː d̪eː pə˥˩ɾaː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3214"
+    target: "ਇਹ ਕੁੜੀ ਦੀਆਂ ਭੈਣਾਂ ਹਨ।"
+    reading: "ih kuṛī dīāṁ bhaiṇāṁ han."
+    ipa: "eː˥ kʊɽiː d̪iːãː pɛː˥˩ɳãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀਆਂ", ref: "pa-3006" }, { word: "ਭੈਣਾਂ", ref: "pa-0108" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3215"
+    target: "ਇਹ ਚਾਹ ਮਾਂ ਲਈ ਹੈ।"
+    reading: "ih cāh māṁ laī hai."
+    ipa: "eː˥ tʃaː˥ mãː ləiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3216"
+    target: "ਇਹ ਪਾਣੀ ਤੇਰੇ ਲਈ ਹੈ।"
+    reading: "ih pāṇī tere laī hai."
+    ipa: "eː˥ paːɳiː t̪eːɾeː ləiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੇਰੇ", ref: "pa-0087" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3217"
+    target: "ਉਹ ਘਰੋਂ ਆਉਂਦਾ ਹੈ।"
+    reading: "uh gharoṁ āuṁdā hai."
+    ipa: "oː˥ kə˥˩ɾõː aːʊnd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਘਰੋਂ", ref: "pa-0009" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3218"
+    target: "ਮੈਂ ਘਰੇ ਹਾਂ।"
+    reading: "maiṁ ghare hāṁ."
+    ipa: "mɛ̃ː kə˥˩ɾeː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਘਰੇ", ref: "pa-0009" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3219"
+    target: "ਮੈਂ ਪਿੰਡੋਂ ਆਉਂਦਾ ਹਾਂ।"
+    reading: "maiṁ piṇḍoṁ āuṁdā hāṁ."
+    ipa: "mɛ̃ː pɪɳɖõː aːʊnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪਿੰਡੋਂ", ref: "pa-1010" }, { word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3220"
+    target: "ਮੈਂ ਦਿਨੇ ਕੰਮ ਕਰਦਾ ਹਾਂ।"
+    reading: "maiṁ dine kamm kardā hāṁ."
+    ipa: "mɛ̃ː d̪ɪneː kəmː kəɾd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿਨੇ", ref: "pa-0063" }, { word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3221"
+    target: "ਮੈਂ ਰਾਤੀਂ ਘਰੇ ਹੁੰਦਾ ਹਾਂ।"
+    reading: "maiṁ rātīṁ ghare hundā hāṁ."
+    ipa: "mɛ̃ː ɾaːt̪ĩː kə˥˩ɾeː ɦʊnd̪aː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਰਾਤੀਂ", ref: "pa-1146" }, { word: "ਘਰੇ", ref: "pa-0009" }, { word: "ਹੁੰਦਾ", ref: "pa-1016" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3222"
+    target: "ਉਸ ਦਾ ਭਰਾ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+    reading: "us dā bharā piṇḍ vicc rahindā hai."
+    ipa: "ʊs d̪aː pə˥˩ɾaː pɪɳɖ ʋɪtʃː ɾɛː˥nd̪aː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3223"
+    target: "ਉਹ ਆਪਣੇ ਹੱਥੀਂ ਚਾਹ ਬਣਾਉਂਦੀ ਹੈ।"
+    reading: "uh āpṇe hatthīṁ cāh baṇāuṁdī hai."
+    ipa: "oː˥ aːpɳeː ɦət̪ʰːĩː tʃaː˥ bəɳaːʊnd̪iː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆਪਣੇ", ref: "pa-0083" }, { word: "ਹੱਥੀਂ", ref: "pa-0061" }, { word: "ਬਣਾਉਂਦੀ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
