@@ -11,12 +11,13 @@ name: "Vietnamese"
 # outside it is skipped and counted: the extract has 5,875 entries whose
 # headword is Chữ Nôm or Hán Việt (Han characters, all `CJK`), 9,112
 # `character` pages (one Han character each) and 786 `romanization` pages.
-# The second script is Chữ Nôm. Wiktionary tags the Nôm spellings of a Latin
-# headword as a form row `CJK` (13,537 rows on 9,6xx entries: `ăn` has 𫗒, 咹,
-# 安), so `filters.script_forms` keeps them, sourced and unconverted, as the
-# entry's other-script spellings `hf`. A Nôm row that has a non-Han letter is
-# dropped and counted by the converter. Chữ Nôm is not taught by the app: it is
-# searchable and shown only.
+# Latin only (orchestrator, 2026-12-04): assets/languages.yaml lists only `latin`
+# for Vietnamese, and the owner rule is "every other script of the language
+# entry", so the Chữ Nôm spellings (form rows tagged `CJK`, 13,537 rows: `ăn`
+# has 𫗒, 咹, 安) are NOT shipped: `filters.script_forms` is removed, `CJK` is in
+# `drop_form_tags`, and `forms_in_script` drops any Han form that is left. The
+# script-bearing build is kept on branches dict/vi-config (earlier commit) and
+# dict/vi-pack-withscript.
 scripts: ["LATIN"]
 # Pack metadata (the index and the manifest carry them).
 pack:
@@ -86,11 +87,7 @@ filters:
   # `quỉ` for `quỷ`).
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical",
-                   "uppercase", "lowercase"]
-  # Chữ Nôm spellings of a Latin headword: form rows tagged `CJK`, written only
-  # in Han characters (the Unicode names start `CJK`, extensions included).
-  script_forms:
-    - {tag: "CJK", scripts: ["CJK"]}
+                   "uppercase", "lowercase", "CJK"]
   forms_in_script: true
   max_senses: 12
   max_examples_per_sense: 2
@@ -195,8 +192,6 @@ checks:
   - {query: "má", id: "má#noun", via: "h"}
   - {query: "con", id: "con#clf", via: "h"}
   - {query: "hóa", id: "hoá#verb", via: "f"}
-  - {query: "犬", id: "chó#noun", via: "h"}
-  - {query: "𫗒", id: "ăn#verb", via: "h"}
   - {query: "dog", id: "chó#noun", via: "g"}
 # How headwords sort and are searched. The Vietnamese alphabet in NFC order:
 # a ă â b c d đ e ê g h i k l m n o ô ơ p q r s t u ư v x y. The tone marks
