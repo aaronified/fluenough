@@ -8084,6 +8084,8 @@ def odia(text: str, hint: str | None = None) -> Transcription:
             fitted = fitted and ok
             reading.append(r)
             ipa.append(i)
+        elif t.isalnum():
+            raise CannotRead(f"{t!r} is not Odia")
         else:
             reading.append(QUOTES.get(t, DANDA.get(t, t)))
     return Transcription(
