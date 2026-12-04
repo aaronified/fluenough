@@ -226,7 +226,8 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
         return err, stats        # a missing or changed file: nothing more can be read
     # Entries.
     fcfg = {"search": m["search"]}
-    col = dl.Collator({"collation": {"alphabet": m["alphabet"]}})
+    col = dl.Collator({"collation": {"alphabet": m["alphabet"],
+                                    "sort": m.get("sort", "alphabet")}})
     count = m["counts"]["entries"]
     if cfg is None:
         cfg = {"scripts": [], "filters": {"pos": {}}}
@@ -257,7 +258,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
             if prev is not None and key < prev:
                 err.add(f"entry {n} {e['h']!r} is out of collation order")
             prev = key
-            hk = [dl.fold(e["h"], fcfg)] + [dl.fold(x, fcfg) for x in e.get("hf", [])]
+            hk = [dl.fold(e["h"], fcfg)] + dl.other_script_keys(e.get("hf", []), fcfg)
             if "rd" in e:
                 hk.extend(dl.reading_keys(e["rd"], fcfg))
             for k in dict.fromkeys(hk):

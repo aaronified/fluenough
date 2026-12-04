@@ -9,24 +9,24 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Language | Kaikki name | Extract | Script taken | State | Reason / note |
 |---|---|---|---|---|---|
 | **Second list** | | | | | |
-| Tamil (`ta`) | Tamil | 89.4 MB | tamil | building | |
-| Malayalam (`ml`) | Malayalam | 23.9 MB | malayalam | queued | |
-| Santali (`sat`) | Santali | 1.7 MB | ol_chiki | queued | |
-| Korean (`ko`) | Korean | 207.6 MB | hangul | queued | |
-| Swahili (`sw`) | Swahili | 86.5 MB | latin | queued | |
-| Italian (`it`) | Italian | 779.4 MB | latin | queued | |
-| German (`de`) | German | 1095.3 MB | latin | queued | |
-| Russian (`ru`) | Russian | 948.5 MB | cyrillic | queued | |
-| Greek (Modern) (`el`) | Greek | 221.3 MB | greek | queued | |
-| Polish (`pl`) | Polish | 897.5 MB | latin | queued | |
-| Classical Sanskrit (`sa`) | Sanskrit | 148.0 MB | devanagari | queued | |
+| Tamil (`ta`) | Tamil | 89.4 MB | tamil | config #1880 merged; pack #1881 + guard config #1912 open | 9,720 entries, IPA 100%, 3.3 MB |
+| Malayalam (`ml`) | Malayalam | 23.9 MB | malayalam | #1882 / #1883 open (ready) | 9,728 entries, IPA 100%, 0.8 MB |
+| Santali (`sat`) | Santali | 1.7 MB | ol_chiki | #1884 / #1885 open (ready) | 852 entries, IPA 99.6%, 0.1 MB; Ol Chiki only; minimal block list (a speaker should extend it) |
+| Korean (`ko`) | Korean | 207.6 MB | hangul | #1886 / #1887 open (ready) | 30,988 entries, IPA 99.8%, 5.9 MB; Hangul headwords, Hanja as sourced forms; collation.sort codepoint-nfc |
+| Swahili (`sw`) | Swahili | 86.5 MB | latin | #1890 / #1891 open (draft) | 10,655 entries; held for the gloss-markup cleaner (first-list tool PR #1894) |
+| Italian (`it`) | Italian | 779.4 MB | latin | #1892 / #1893 open (ready) | 140,434 entries, IPA 99.9%, 15.4 MB |
+| German (`de`) | German | 1095.3 MB | latin | config #1895 merged; pack #1896 open | 81,714 entries, IPA 99.7%, 16.8 MB |
+| Russian (`ru`) | Russian | 948.5 MB | cyrillic | #1897 / #1898 open (draft) | 51,547 entries; no IPA; held for the stress-mark lookup + IPA hint tool PR |
+| Greek (Modern) (`el`) | Greek | 221.3 MB | greek | #1899 / #1900 open (ready) | 26,647 entries, IPA 99.5%, 5.6 MB |
+| Polish (`pl`) | Polish | 897.5 MB | latin | #1904 / #1905 open (ready) | 69,497 entries, IPA 99.5%, 16.6 MB |
+| Classical Sanskrit (`sa`) | Sanskrit | 148.0 MB | devanagari | #1902 / #1903 open (ready) | 10,255 entries, IPA 99.8%, 3.4 MB; Devanagari only |
 | **Third list and other modern languages** | | | | | |
-| Indonesian (`id`) | Indonesian | 70.0 MB | latin | queued | |
-| Persian (`fa`) | Persian | 95.8 MB | perso_arabic | queued | |
-| Pashto (`ps`) | Pashto | 4.4 MB | perso_arabic | queued | |
-| Dutch (`nl`) | Dutch | 257.2 MB | latin | queued | |
-| Ukrainian (`uk`) | Ukrainian | 322.8 MB | cyrillic | queued | |
-| Afrikaans (`af`) | Afrikaans | 13.8 MB | latin | queued | |
+| Indonesian (`id`) | Indonesian | 70.0 MB | latin | #1906 / #1907 open (ready) | 30,883 entries; no IPA (engine disagrees with Wiktionary on 28% of words) |
+| Persian (`fa`) | Persian | 95.8 MB | perso_arabic | #1910 / #1911 open (ready) | 13,493 entries; no IPA (short vowels unwritten; needs a reading hint) |
+| Pashto (`ps`) | Pashto | 4.4 MB | perso_arabic | #1908 / #1909 open (ready) | 1,359 entries; sparse; no IPA (needs a reading hint) |
+| Dutch (`nl`) | Dutch | 257.2 MB | latin | #1913 / #1914 open (ready) | 54,906 entries; no IPA (engine wrong on 31%) |
+| Ukrainian (`uk`) | Ukrainian | 322.8 MB | cyrillic | building |  |
+| Afrikaans (`af`) | Afrikaans | 13.8 MB | latin | building |  |
 | Nepali (`ne`) | Nepali | 18.4 MB | devanagari | queued | |
 | Arabic (`ar`) | Arabic | 868.1 MB | arabic | queued | |
 | Portuguese (`pt`) | Portuguese | 610.1 MB | latin | queued | |

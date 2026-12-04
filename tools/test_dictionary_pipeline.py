@@ -52,6 +52,7 @@ class ConfigTest(unittest.TestCase):
         for mutate in (lambda c: c.pop("pack"),
                        lambda c: c["sources"].pop("wiktionary"),
                        lambda c: c["collation"].update(alphabet=["a", "a"]),
+                       lambda c: c["collation"].update(sort="reading"),
                        lambda c: c.update(scripts=["latin"]),
                        lambda c: c["filters"].pop("pos")):
             bad = copy.deepcopy(cfg)
@@ -91,6 +92,47 @@ class WordsTest(unittest.TestCase):
         self.assertEqual(col.letter("ñu"), "ñ")
         self.assertEqual(col.letter("Árbol"), "a")
         self.assertEqual(col.letter("1º"), "#")
+
+
+class CollationSortTest(unittest.TestCase):
+    def cfg(self, sort=None):
+        cfg = {"collation": {"alphabet": ["ᄀ", "ᄂ", "가"]}}
+        if sort:
+            cfg["collation"]["sort"] = sort
+        return cfg
+
+    def test_codepoint_nfc_sorts_hangul_by_syllable(self):
+        words = ["각", "가나", "나"]
+        self.assertEqual(sorted(words, key=dl.Collator(self.cfg("codepoint-nfc")).key),
+                         ["가나", "각", "나"])
+        # NFD: jamo code points, which put the final consonant after a vowel
+        self.assertEqual(sorted(words, key=dl.Collator(self.cfg("nfd")).key),
+                         ["가나", "각", "나"])
+        # the default is the initials-only order this key replaces
+        self.assertEqual(sorted(words, key=dl.Collator(self.cfg()).key)[0], "각")
+
+    def test_default_is_unchanged(self):
+        for cfg in (self.cfg(), self.cfg("alphabet")):
+            col = dl.Collator(cfg)
+            self.assertEqual(col.key("각"), dl.Collator(self.cfg()).key("각"))
+        es = dl.load_config("es")
+        self.assertEqual(sorted(["ñu", "nube", "oso"], key=dl.Collator(es).key),
+                         ["nube", "ñu", "oso"])
+
+    def test_jump_letter_ignores_the_sort_key(self):
+        cfg = {"collation": {"alphabet": ["a", "b"], "sort": "codepoint-nfc"}}
+        col = dl.Collator(cfg)
+        self.assertEqual(col.letter("banana"), "b")
+        self.assertEqual(col.letter("zebra"), "#")
+        self.assertEqual(col.letter("각"), "#")
+
+    def test_bad_sort_value_is_refused(self):
+        cfg = dl.load_config("es")
+        cfg["collation"]["sort"] = "unicode"
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(cfg)
+        cfg["collation"]["sort"] = "codepoint-nfc"
+        dl.check_config(cfg)
 
 
 class FetchTest(unittest.TestCase):
@@ -993,6 +1035,66 @@ class GlossMarkupTest(unittest.TestCase):
         self.assertEqual(rep["skipped"]["gloss holds unparsed markup"]["count"], 1)
         self.assertEqual(rep["stats"]["senses_bare_form_pointer"], 1)
         self.assertIn("perros#noun", by)
+
+
+class OtherScriptKeysTest(unittest.TestCase):
+    """`hf` spellings are indexed as written and with their combining marks
+    removed, for a language whose `strip_marks` is false (Hindustani)."""
+
+    POINTED = "\u067e\u064e\u0627\u0646\u0650\u06cc"
+    PLAIN = "\u067e\u0627\u0646\u06cc"
+
+    def cfg_keep_marks(self):
+        cfg = copy.deepcopy(dl.load_config("es"))
+        cfg["search"]["strip_marks"] = False
+        cfg["checks"] = []
+        return cfg
+
+    def build(self, tmp: Path, cfg: dict, hf: list[str] | None):
+        entries, _ = dc.convert(cfg, lean())
+        entries, _ = dn.normalise(cfg, entries)
+        target = next(e for e in entries if e["h"] == "casa")
+        if hf is not None:
+            target["hf"] = hf
+        manifest, _ = db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-10-30"}}}, tmp / "p")
+        return dp.Pack(tmp / "p"), manifest
+
+    def test_the_keys_are_as_written_and_without_marks(self):
+        cfg = self.cfg_keep_marks()
+        self.assertEqual(dl.other_script_keys([self.POINTED], cfg), [self.POINTED, self.PLAIN])
+        self.assertEqual(dl.other_script_keys([self.PLAIN], cfg), [self.PLAIN])
+        self.assertEqual(dl.other_script_keys([], cfg), [])
+        # Where marks are stripped anyway the two are one key.
+        self.assertEqual(dl.other_script_keys([self.POINTED], dl.load_config("es")), [self.PLAIN])
+
+    def test_an_indic_spelling_keeps_its_vowel_signs(self):
+        cfg = self.cfg_keep_marks()
+        pul = "\u092a\u0941\u0932"
+        self.assertEqual(dl.other_script_keys([pul], cfg), [pul])
+
+    def test_a_pointed_spelling_is_found_by_the_unpointed_and_the_pointed_query(self):
+        with tempfile.TemporaryDirectory() as d:
+            pack, _ = self.build(Path(d), self.cfg_keep_marks(), [self.POINTED])
+            for q in (self.PLAIN, self.POINTED):
+                ids = {pack.entry(r["n"])["id"] for r in pack.lookup(q) if r["via"] == "h"}
+                self.assertIn("casa#noun", ids)
+
+    def test_nothing_changes_without_hf(self):
+        cfg = self.cfg_keep_marks()
+        with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+            pack, without = self.build(Path(d1), cfg, None)
+            _, with_hf = self.build(Path(d2), cfg, [self.POINTED])
+            self.assertEqual(pack.lookup(self.PLAIN), [])
+            # The spelling adds exactly its two keys; no entry's keys change.
+            self.assertEqual(with_hf["counts"]["index_keys"], without["counts"]["index_keys"] + 2)
+            self.assertEqual(with_hf["counts"]["entries"], without["counts"]["entries"])
+
+    def test_the_validator_agrees_with_the_build(self):
+        cfg = self.cfg_keep_marks()
+        with tempfile.TemporaryDirectory() as d:
+            self.build(Path(d), cfg, [self.POINTED])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
 
 
 if __name__ == "__main__":

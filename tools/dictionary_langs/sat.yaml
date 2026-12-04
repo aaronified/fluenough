@@ -1,0 +1,150 @@
+# The Santali dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "sat"
+name: "Santali"
+# Santali's first script in assets/languages.yaml is `ol_chiki`: the headwords
+# are written in it (Unicode prefix `OL`; all 975 letter-headwords of the
+# extract are Ol Chiki, the 3 Latin ones are characters). Wiktionary's Santali
+# extract gives no other-script spelling of a headword (its non-Ol-Chiki forms
+# are romanisations and table notes), so `filters.script_forms` is empty.
+scripts: ["OL"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Santali"
+    url: "https://kaikki.org/dictionary/Santali/kaikki.org-dictionary-Santali.jsonl"
+    lang_code: "sat"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Santali"
+  # Tatoeba's own code: Santali is `sat`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "sat"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Santali's extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `interfix`, `symbol`:
+  # not kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    prep: "prep"
+    prep_phrase: "phrase"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (Hinduism, literary, poetic, dialectal, slang, colloquial, honorific,
+  # impolite)
+  # are register, region or topic, which a sense shows as tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # Santali's declension tables carry a romanisation for nearly every row
+  # and notes: a form with a letter outside Santali script is dropped, so no
+  # romanised form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so
+  # a stem blocks every case ending). Ordinary words are left alone.
+  max_digits: 4
+  # Santali blocks: the owner-facing list is deliberately short (only
+  # Ol Chiki spellings of loanwords that are certainly explicit: sex, porn,
+  # rape). The real protection is the English side (tools/dictionary_block_en.yaml)
+  # plus require_gloss_match: a sentence is kept only when its English translation
+  # passes the same blocker as every other language.
+  block_words: ["ᱥᱮᱠᱥ", "ᱯᱚᱨᱱ", "ᱨᱮᱯ", "tatoeba"]
+  block_patterns: ["^ᱥᱮᱠᱥ", "^ᱯᱚᱨᱱ", "^tatoeba"]
+  block_phrases: []
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Santali
+# engine (broad IPA, e.g. `santaɽi`). decks/sat/sat-phonetics.yaml (narrow [ ]
+# form) lives on decks-live; the path below resolves on the pack branch. The
+# engine's Latin reading (`santaṛi`) is not in Ol Chiki, so `reading` is false
+# (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  phonetic_rules: "decks/sat/sat-phonetics.yaml"
+  variety: "Standard Santali as tools/transcribe.py writes it (broad IPA, narrow [ ] form from the decks/sat phonetic rules)"
+# Test searches of the built pack (ids taken from the converter's output): a
+# headword, a chillu letter (ൽ), a conjunct (ക്ഷ), a vocalic ഋ, a noun case form
+# and a verb form that land on their base word, and English glosses.
+checks:
+  - {query: "ᱫᱟᱜ", id: "ᱫᱟᱜ#noun", via: "h"}
+  - {query: "ᱢᱮᱫ", id: "ᱢᱮᱫ#noun", via: "h"}
+  - {query: "ᱢᱮᱨᱳᱢ", id: "ᱢᱮᱨᱳᱢ#noun", via: "h"}
+  - {query: "ᱫᱟᱜᱠᱚ", id: "ᱫᱟᱜ#noun", via: "f"}
+  - {query: "water", id: "ᱫᱟᱜ#noun", via: "g"}
+  - {query: "goat", id: "ᱢᱮᱨᱳᱢ#noun", via: "g"}
+# Santali (Ol Chiki) traditional order is the code-point order of the letters
+# (Ol Chiki block U+1C5A..U+1C77): the six vowels ᱚ ᱟ ᱤ ᱩ ᱮ ᱳ interleave with the
+# consonants as the script's own alphabet (Ol Chemet') lists them. The
+# modifier signs (ᱹ ᱸ ᱺ ᱻ ᱼ ᱽ) are not letters and sort after by code point.
+collation:
+  alphabet: ["ᱚ", "ᱛ", "ᱜ", "ᱝ", "ᱞ", "ᱟ", "ᱠ", "ᱡ", "ᱢ", "ᱣ", "ᱤ", "ᱥ",
+             "ᱦ", "ᱧ", "ᱨ", "ᱩ", "ᱪ", "ᱫ", "ᱬ", "ᱭ", "ᱮ", "ᱯ", "ᱰ", "ᱱ",
+             "ᱲ", "ᱳ", "ᱴ", "ᱵ", "ᱶ", "ᱷ"]
+search:
+  # Santali's marks (the Ol Chiki modifier signs) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

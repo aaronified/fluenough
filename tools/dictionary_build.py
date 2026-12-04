@@ -128,7 +128,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         coverage["sense_with_synonyms"] += sum(1 for s in senses if "syn" in s)
         lines.append(dl.jdump(d))
         hk = dl.fold(e["h"], cfg)
-        hkeys = [hk] + [dl.fold(x, cfg) for x in e.get("hf", [])]
+        hkeys = [hk] + dl.other_script_keys(e.get("hf", []), cfg)
         if "rd" in e:
             hkeys.extend(dl.reading_keys(e["rd"], cfg))
         for k in dict.fromkeys(hkeys):
@@ -214,6 +214,8 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         "search": {"strip_marks": cfg["search"]["strip_marks"],
                    "lowercase": cfg["search"]["lowercase"]},
         "alphabet": cfg["collation"]["alphabet"],
+        **({"sort": cfg["collation"]["sort"]}
+           if cfg["collation"].get("sort", "alphabet") != "alphabet" else {}),
         "jump": [{"l": l, "n": jump[l]} for l in cfg["collation"]["alphabet"] + ["#"] if l in jump],
         "counts": {"entries": len(entries), "forms": n_forms, "index_keys": len(keys),
                    "gloss_words": len(gwords)},
