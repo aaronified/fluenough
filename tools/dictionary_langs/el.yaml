@@ -77,21 +77,25 @@ filters:
   # (the purist register, 270 senses), `polytonic` and `misconstruction`
   # (ancient accent spellings, wrong forms), `Kaliarda` (a slang), `impolite`,
   # `euphemistic` (30 senses, mostly sexual or death euphemisms) and the old
-  # stages of the language (`Early-Modern-Greek`, `Medieval-Greek`, `Medieval`,
-  # `Ancient-Greek`, `Ancient-Rome`). The extract has no `taboo` tag. `dated`,
-  # `uncommon`, `slang`, `colloquial` and `dialectal` senses are kept, shown with
-  # their tag. Tags are matched as words too (`slur` drops `ethnic-slur`).
+  # stages of the language (`Early-Modern-Greek`, `Medieval-Greek`,
+  # `Ancient-Greek`). The extract has no `taboo` tag. `dated`, `uncommon`,
+  # `slang`, `colloquial` and `dialectal` senses are kept, shown with their
+  # tag. A sense tag is compared in lower case (the converter lower-cases the
+  # source's tags), so every entry here is written in lower case; tags are
+  # matched as words too (`slur` drops `ethnic-slur`). Left out on purpose:
+  # `Medieval` and `Ancient-Rome`, which tag valid modern senses (`μονομάχος`
+  # "a gladiator", `Παναγιότατος` "All Holiness").
   drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
-                    "misspelling", "nonstandard", "Katharevousa", "polytonic",
-                    "misconstruction", "Kaliarda", "impolite", "euphemistic",
-                    "Early-Modern-Greek", "Medieval-Greek", "Medieval",
-                    "Ancient-Greek", "Ancient-Rome"]
+                    "misspelling", "nonstandard", "katharevousa", "polytonic",
+                    "misconstruction", "kaliarda", "impolite", "euphemistic",
+                    "early-modern-greek", "medieval-greek", "ancient-greek"]
   # A form row with any of these tags is dropped: Spanish's table markers, plus
   # `polytonic` (ancient-accent spellings: `ὁ`, `ἐν`), `Katharevousa` (purist
   # forms: `Ἑλλάς`, `αιξ`) and `dual` (an ancient number, only on a few learned
   # adjectives). `error-unrecognized-form` rows (valid forms the table tool could
-  # not tag) are kept.
+  # not tag) are kept. A form tag is compared exactly as the source writes it
+  # (`Katharevousa` keeps its capital here).
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical",
                    "polytonic", "Katharevousa", "dual", "misspelling", "nonstandard",
