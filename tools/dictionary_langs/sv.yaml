@@ -83,7 +83,15 @@ filters:
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
                     "misspelling", "nonstandard", "dialectal", "regional",
                     "impolite", "gothenburg", "gotland", "västergötland",
-                    "piteå", "west-sweden", "hypercorrect", "misconstruction"]
+                    "piteå", "west-sweden", "hypercorrect", "misconstruction",
+                    "abbreviation", "initialism", "acronym", "pronunciation-spelling"]
+  # The last four are here, as well as in drop_form_tags below, because the
+  # converter does not apply drop_form_tags to the rows it builds from an
+  # alt-of or form-of sense (`mån` -> `måndag`): such a row takes the tags of
+  # that sense (plus `alternative`), so only a SENSE tag can keep it out (351
+  # rows of this kind shipped before). Cost: 15 entries whose only senses are
+  # a pronunciation spelling (`haru`, `eru`) or an initialism (`s.a.s.`) go
+  # too; no entry kept an `abbreviation` sense of its own.
   # A form row with any of these tags is dropped: the source's table markers
   # (`canonical` also drops the rows that re-spell the headword), plus
   # `abbreviation`, `initialism`, `acronym` (one-letter keys) and `dialectal`.
@@ -185,7 +193,7 @@ examples:
        "^sexskandal", "^sexsymbol", "^sexpartner", "^sexmiss", "^knull", "^pornogr",
        "^pornofil", "^porrfilm", "^porrst", "^barnporr", "^prostitu", "^våldt", "^pedofil",
        "^incest", "^masturb", "^onaner", "^ejakul", "kondom", "^självmord", "^självmörd",
-       "^suicid", "^pulsåd", "^hallick", "jävl(?!as$|ades$|ats$|ande$)", "^piss(?!oar)",
+       "^suicid", "^pulsåd", "^hallick", "^bajshål", "jävl(?!as$|ades$|ats$|ande$)", "^piss(?!oar)",
        "bög", "^kuk(?!eliku)", "^kåt", "fitta$", "sexualis", "^hypersex", "^shit", "^tatoeba"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary (take one's own life, hang,
@@ -195,6 +203,9 @@ examples:
   # a team or a band: `ta mig fan`, `fy fan`, `visst fan`, `Fan vad ...`).
   block_phrases:
       ["\\bfan\\b(?! av\\b)",
+       "\\bförgr(?:iper|ep|ipit|ipa|ipande|ips)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss|er) på\\b",
+       "\\bblott(?:a|ar|ade|at|ande)\\b (?:\\w+ ){0,2}(?:mig|dig|sig|oss|er)\\b",
+       "\\bblott(?:a|ar|ade|at|ande)\\b (?:\\w+ ){0,2}(?:mitt|ditt|sitt|hans|hennes|deras) kön\\b",
        "\\blivet av (?:mig|dig|sig|oss|er)\\b",
        "\\b(?:ta|tar|tog|tagit|tagen|tagna|tänker ta|ska ta)\\b (?:\\w+ ){0,2}(?:mitt|ditt|sitt|vårt|ert) (?:egna )?liv\\b",
        "\\b(?:ta|tar|tog|tagit)\\b (?:\\w+ ){0,2}(?:mitt|ditt|sitt) (?:eget )?liv\\b",
