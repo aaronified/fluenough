@@ -3420,6 +3420,41 @@ class MaithiliTest(unittest.TestCase):
                     self.assertEqual(out, unicodedata.normalize("NFC", out))
         self.assertEqual(transcribe("पाँच", "mai").ipa, "pãːt͡ɕ")
 
+    def test_anusvara_exact_values(self):
+        # before a stop: the stop's nasal; before y r l v s h and at the
+        # end: ṁ in the reading and a nasalised vowel in the IPA
+        for text, reading, ipa in (
+            ("संग", "saṅg", "səŋɡ"),
+            ("पंच", "pañc", "pəɲt͡ɕ"),
+            ("संयोग", "saṁyog", "sə̃joːɡ"),
+            ("संरचना", "saṁracanā", "sə̃ɾət͡ɕᵊnaː"),
+            ("संलग्न", "saṁlagn", "sə̃ləɡn"),
+            ("संवाद", "saṁvād", "sə̃ʋaːd̪"),
+            ("वंश", "vaṁś", "ʋə̃s"),
+            ("हंस", "haṁs", "ɦə̃s"),
+            ("संसार", "saṁsār", "sə̃saːɾ"),
+            ("सिंह", "siṁh", "sɪ̃ɦ"),
+            ("तपाईं", "tapāīṁ", "t̪əpaːĩ̯"),
+        ):
+            with self.subTest(text=text):
+                t = transcribe(text, "mai")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+
+    def test_more_exact_values(self):
+        for text, reading, ipa in (
+            ("साँझ", "sā̃jh", "sãːd͡ʑʱ"),
+            ("ऊँच", "ū̃c", "ũːt͡ɕ"),
+            ("सह्य", "sahya", "səɦʑᵊ"),
+            ("ठ्ठ", "ṭṭh", "ʈʈʰ"),
+            ("दुःख", "duḥkh", "d̪ʊhkʰ"),
+            ("अक्षर", "akṣar", "ət̚t͡ɕʰəɾ"),
+            ("बड़", "baṛ", "bəɽ"),
+            ("फ़ोन", "fon", "foːn"),
+        ):
+            with self.subTest(text=text):
+                t = transcribe(text, "mai")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+
     def test_devanagari_digits_are_read_as_digits(self):
         self.assertEqual(transcribe("१२ घर", "mai").reading, "12 ghar")
 

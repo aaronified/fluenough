@@ -7906,6 +7906,7 @@ _MAI_C = {
 _MAI_NUKTA = {0x15: ("q", "q"), 0x16: ("k͟h", "x"), 0x17: ("ġ", "ɣ"),
               0x1C: ("z", "z"), 0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"),
               0x2B: ("f", "f"), 0x2F: ("ẏ", "j")}
+# ऋ is ri, ipa rɪ: Wiktionary's Module:mai-IPA maps r̥ to rɪ.
 _MAI_V = {"a": ("a", _MAI_A), "aa": ("ā", "aː"), "i": ("i", "ɪ"),
           "ii": ("ī", "iː"), "u": ("u", "ʊ"), "uu": ("ū", "uː"),
           "r": ("ri", "rɪ"), "e": ("e", "eː"), "se": ("e", "e"),
@@ -8133,7 +8134,9 @@ def _mai_word(word: str, hint: str | None) -> tuple[str, str]:
             elif vow is None:
                 iso.append("ṁ" if s.mark == "anu" else "m̐")
             elif s.mark == "anu":
-                _mai_nasalise(iso, ipa, vow[0], vow[1], vow[2])
+                # the IPA nasalises the vowel; the reading writes ṁ
+                _mai_nasalise(["x"], ipa, 0, vow[1], vow[2])
+                iso.append("ṁ")
             else:
                 _mai_nasalise(iso, ipa, vow[0], vow[1], vow[2])
     return "".join(iso), "".join(ipa)
