@@ -1,10 +1,10 @@
-# Build report: Arabic dictionary, version 2026-12-04
+# Build report: Arabic dictionary, version 2026-10-30
 
 Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words tab ships), reviewed: not yet.
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Arabic/kaikki.org-dictionary-Arabic.jsonl`, 868082330 bytes, Last-Modified None, fetched 2026-12-04; 233417 lines read, 230747 kept for their part of speech and language.
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Arabic/kaikki.org-dictionary-Arabic.jsonl`, 868082330 bytes, Last-Modified Fri, 30 Oct 2026 23:38:50 GMT, fetched 2026-12-04; 233417 lines read, 230747 kept for their part of speech and language.
 * Tatoeba: `https://downloads.tatoeba.org/exports/per_language` (per-language exports), dump 2026-11-28, licence CC BY 2.0 FR; 68920 sentences read, 46517 with a translation and short enough.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 29.8 s | 107.2 MB |
-| convert | 28.4 s | 1719.1 MB |
-| link examples | 32.5 s | 1745.8 MB |
-| normalise | 12.0 s | 1698.9 MB |
-| validate entries | 3.1 s | 23.4 MB |
-| build | 20.5 s | 1109.1 MB |
+| fetch (streams the dump) | 72.7 s | 108.3 MB |
+| convert | 29.3 s | 1719.1 MB |
+| link examples | 32.7 s | 1745.1 MB |
+| normalise | 12.2 s | 1698.6 MB |
+| validate entries | 3.2 s | 23.6 MB |
+| build | 22.0 s | 1108.9 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 9169896 bytes in 33 files; largest file {'name': 'e0001.jsonl.gz', 'bytes': 411072}.
-* By part (bytes): {'e': 7642353, 'i': 1079113, 'NOTICE.md': 2271, 'manifest.json': 154212, 'g': 291619, 'LICENSE.txt': 328}.
+* Pack: 9169687 bytes in 33 files; largest file {'name': 'e0001.jsonl.gz', 'bytes': 410988}.
+* By part (bytes): {'e': 7642144, 'i': 1079113, 'NOTICE.md': 2271, 'manifest.json': 154212, 'g': 291619, 'LICENSE.txt': 328}.
 
 ## Coverage (entries with the field)
 
@@ -38,15 +38,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `s` | 21246 | 100.0% |
 | `g` | 113 | 0.5% |
 | `fm` | 19900 | 93.7% |
-| `ex` | 2647 | 12.5% |
+| `ex` | 2646 | 12.5% |
 | `ety` | 11716 | 55.1% |
 | `rel` | 29 | 0.1% |
 | senses with an example | 2498 of 42323 | 5.9% |
 | senses with tags | 7763 of 42323 | 18.3% |
 | senses with synonyms | 40 of 42323 | 0.1% |
-| entries with any example (sense or Tatoeba) | 4153 | 19.5% |
+| entries with any example (sense or Tatoeba) | 4152 | 19.5% |
 
-Examples: {'pairs_read': 46517, 'pairs_blocked': 336, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 63, 'too many digits': 34, "the word 'fuck'": 17, "the word 'جنسيا'": 11, "the phrase 'قتل (?:ال)?نفس'": 9, "the phrase '(?:ممارس|مارس|يمارس|تمارس|نمارس|امارس)\\\\w* (?:ال)?جنس\\\\b'": 9, "the word 'الانتحار'": 8, "the word 'sex'": 8, "the word 'shit'": 8, "the word 'العاهرات'": 8, "the phrase '\\\\bstrangl'": 7, "the word 'انتحر'": 6, "the word 'fucking'": 6, "the word 'fucked'": 6, "the word 'انتحرت'": 5, 'an e-mail address or a link': 5, "the word 'bitch'": 5, "the phrase 'اريد (?:ان )?اموت'": 4, "the word 'عاهرة'": 4, "the word 'اغتصب'": 4, "the word 'الاباحية'": 4, "the word 'dick'": 3, "the word 'للاغتصاب'": 3, "the word 'asshole'": 3, "the word 'العاهرة'": 3}, 'pairs_in_length_range': 40258, 'pairs_linked_to_an_entry': 15706, 'links_dropped_translation_does_not_say_the_gloss': 61394, 'entries': 21246, 'entries_sensitive_without_tatoeba': 62, 'entries_with_tatoeba_examples': 2647, 'entries_with_a_wiktionary_sense_example': 2102, 'entries_with_any_example': 4153, 'share_entries_with_any_example': 0.1955, 'entries_by_number_of_tatoeba_examples': {'1': 1067, '2': 448, '3': 1132}}
+Examples: {'pairs_read': 46517, 'pairs_blocked': 338, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 63, 'too many digits': 34, "the word 'fuck'": 17, "the word 'جنسيا'": 11, "the phrase 'قتل (?:ال)?نفس'": 9, "the phrase '(?:ممارس|مارس|يمارس|تمارس|نمارس|امارس)\\\\w* (?:ال)?جنس\\\\b'": 9, "the word 'الانتحار'": 8, "the word 'sex'": 8, "the word 'shit'": 8, "the word 'العاهرات'": 8, "the phrase '\\\\bstrangl'": 7, "the word 'انتحر'": 6, "the word 'fucking'": 6, "the word 'fucked'": 6, "the word 'انتحرت'": 5, 'an e-mail address or a link': 5, "the word 'bitch'": 5, "the phrase 'اريد (?:ان )?اموت'": 4, "the word 'عاهرة'": 4, "the word 'اغتصب'": 4, "the word 'الاباحية'": 4, "the word 'dick'": 3, "the word 'للاغتصاب'": 3, "the word 'asshole'": 3, "the word 'العاهرة'": 3}, 'pairs_in_length_range': 40256, 'pairs_linked_to_an_entry': 15704, 'links_dropped_translation_does_not_say_the_gloss': 61389, 'entries': 21246, 'entries_sensitive_without_tatoeba': 62, 'entries_with_tatoeba_examples': 2646, 'entries_with_a_wiktionary_sense_example': 2102, 'entries_with_any_example': 4152, 'share_entries_with_any_example': 0.1954, 'entries_by_number_of_tatoeba_examples': {'1': 1067, '2': 447, '3': 1132}}
 
 Links to words the pack lacks, dropped: 9289.
 

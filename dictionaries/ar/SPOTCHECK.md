@@ -1,183 +1,189 @@
-# Spot check: Arabic dictionary, version 2026-12-04
+# Spot check: Arabic dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 21246. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. أبصر (adj)
-Source page: https://en.wiktionary.org/wiki/أبصر#Arabic
-1. elative degree of بَصِير (baṣīr)
-2. how seeing!
-3. how seeing!
-Forms (8): أَبْصَر (diptote indefinite informal masculine singular); الْأَبْصَر (definite diptote informal masculine singular); أَبْصَرُ (diptote indefinite masculine nominative singular); الْأَبْصَرُ (definite diptote masculine nominative singular); أَبْصَرَ (accusative diptote indefinite masculine singular); الْأَبْصَرَ (accusative definite diptote masculine singular) ...
+## 1. ارتجال (noun)
+Source page: https://en.wiktionary.org/wiki/ارتجال#Arabic
+1. improvisation
+Forms (12): اِرْتِجَال (indefinite informal singular triptote); الِارْتِجَال (definite informal singular triptote); اِرْتِجَال (construct informal singular triptote); اِرْتِجَالٌ (indefinite nominative singular triptote); الِارْتِجَالُ (definite nominative singular triptote); اِرْتِجَالُ (construct nominative singular triptote) ...
 
-## 2. استطبق (verb)
-Source page: https://en.wiktionary.org/wiki/استطبق#Arabic
-1. to gentrify
-Forms (138): يَسْتَطْبِقُ (non-past); اِسْتِطْبَاق (noun-from-verb); مُسْتَطْبِق (active participle); مُسْتَطْبَق (participle passive); اِسْتَطْبَقْتُ (active first-person indicative masculine past perfective singular); اِسْتَطْبَقْتَ (active indicative masculine past perfective second-person singular) ...
+## 2. ازدقم (verb)
+Source page: https://en.wiktionary.org/wiki/ازدقم#Arabic
+1. to swallow, gulp
+Forms (138): يَزْدَقِمُ (non-past); اِزْدِقَام (noun-from-verb); مُزْدَقِم (active participle); مُزْدَقَم (participle passive); اِزْدَقَمْتُ (active first-person indicative masculine past perfective singular); اِزْدَقَمْتَ (active indicative masculine past perfective second-person singular) ...
 
-## 3. أسود (adj)
-Source page: https://en.wiktionary.org/wiki/أسود#Arabic
-1. black
-   - رَجُل أَسْوَد / a black man
-   - عُصْفُورَة سَوْدَاء / a black bird
-2. elative degree of سَيِّد (sayyid):: more liberal, more generous; most liberal, most generous
-3. elative degree of سَيِّد (sayyid):: nobler, more high-born; noblest, most high-born
-4. elative degree of سَيِّد (sayyid):: wiser; wisest
-   - [Tatoeba #1578402, Amastan] هناك قط أسود نائم على الكرسي الأصفر. / There's one black cat sleeping on the yellow chair.
-   - [Tatoeba #9079962, alkhaldy] إنه يربي قطان، أحدهما أسود والآخر أبيض. / He keeps two cats: one is black, and the other white.
-   - [Tatoeba #965086, Samer] لديه قطان: أحدهما أسود والآخر أبيض. / He keeps two cats: one is black, and the other white.
-Forms (100): سَوْدَاء (feminine); سُود (common plural); سُودَان (common plural); أَسْوَد (diptote indefinite informal masculine singular); الْأَسْوَد (definite diptote informal masculine singular); سَوْدَاء (diptote feminine indefinite informal singular) ...
+## 3. استفتاء (noun)
+Source page: https://en.wiktionary.org/wiki/استفتاء#Arabic
+1. consulting, consultation
+2. referendum, plebiscite
+Forms (37): اِسْتِفْتَاءات (plural); اِسْتِفْتَاء (indefinite informal singular triptote); الِاسْتِفْتَاء (definite informal singular triptote); اِسْتِفْتَاء (construct informal singular triptote); اِسْتِفْتَاءٌ (indefinite nominative singular triptote); الِاسْتِفْتَاءُ (definite nominative singular triptote) ...
 
-## 4. أصنع (adj)
-Source page: https://en.wiktionary.org/wiki/أصنع#Arabic
-1. elative degree of صَانِع (ṣāniʕ):: more industrious; most industrious
-2. elative degree of صَانِع (ṣāniʕ):: more skillful; most skillful
-Forms (16): أَصْنَع (diptote indefinite informal masculine singular); الْأَصْنَع (definite diptote informal masculine singular); أَصْنَعُ (diptote indefinite masculine nominative singular); الْأَصْنَعُ (definite diptote masculine nominative singular); أَصْنَعَ (accusative diptote indefinite masculine singular); الْأَصْنَعَ (accusative definite diptote masculine singular) ...
+## 4. أفظ (adj)
+Source page: https://en.wiktionary.org/wiki/أفظ#Arabic
+1. elative degree of فَظّ (faẓẓ)
+2. elative degree of فَظّ (faẓẓ):: rougher/roughest, coarser/coarsest, more/most rude or the like, or more/most evil/difficult in disposition, ill-natured or perverse.
+Forms (40): أَفَظّ (diptote indefinite informal masculine singular); الْأَفَظّ (definite diptote informal masculine singular); فُظّى (feminine indefinite informal invariable singular); الْفُظّى (definite feminine informal invariable singular); أَفَظُّ (diptote indefinite masculine nominative singular); الْأَفَظُّ (definite diptote masculine nominative singular) ...
 
-## 5. أفاض (verb)
-Source page: https://en.wiktionary.org/wiki/أفاض#Arabic
-1. to pour out (transitive)
-Forms (138): يُفِيضُ (non-past); إِفَاضَة (noun-from-verb); مُفِيض (active participle); مُفَاض (participle passive); أَفَضْتُ (active first-person indicative masculine past perfective singular); أَفَضْتَ (active indicative masculine past perfective second-person singular) ...
+## 5. أملج (noun)
+Source page: https://en.wiktionary.org/wiki/أملج#Arabic
+1. tree or fruit of Phyllanthus emblica, emblic myrobalan or emblic
+Forms (14): أَمْلَج (indefinite informal singular triptote); الْأَمْلَج (definite informal singular triptote); أَمْلَج (construct informal singular triptote); أَمْلَجٌ (indefinite nominative singular triptote); الْأَمْلَجُ (definite nominative singular triptote); أَمْلَجُ (construct nominative singular triptote) ...
 
-## 6. أهدب (adj)
-Source page: https://en.wiktionary.org/wiki/أهدب#Arabic
-1. having long lashes, showing prominent fringes, frilly
-Forms (50): هَدْبَاء (feminine); هُدْب (common plural); أَهْدَب (diptote indefinite informal masculine singular); الْأَهْدَب (definite diptote informal masculine singular); هَدْبَاء (diptote feminine indefinite informal singular); الْهَدْبَاء (definite diptote feminine informal singular) ...
+## 6. أوأب (verb)
+Source page: https://en.wiktionary.org/wiki/أوأب#Arabic
+1. to anger
+2. to make shameful action toward
+Forms (154): يُوئِبُ (non-past); إِيئَاب (noun-from-verb); مُوئِب (active participle); مُوءَب (participle passive); أَوْأَبْتُ (active first-person indicative masculine past perfective singular); أَوْءَبْتُ (active first-person indicative masculine past perfective singular) ...
 
-## 7. أورى (verb)
-Source page: https://en.wiktionary.org/wiki/أورى#Arabic
-1. to kindle, to fire, to set fire
-2. to strike fire
-Forms (138): يُورِي (non-past); إِيرَاء (noun-from-verb); مُورٍ (active participle); مُورًى (participle passive); أَوْرَيْتُ (active first-person indicative masculine past perfective singular); أَوْرَيْتَ (active indicative masculine past perfective second-person singular) ...
+## 7. باحث (noun)
+Source page: https://en.wiktionary.org/wiki/باحث#Arabic
+1. researcher
+Forms (12): بَاحِث (indefinite informal singular triptote); الْبَاحِث (definite informal singular triptote); بَاحِث (construct informal singular triptote); بَاحِثٌ (indefinite nominative singular triptote); الْبَاحِثُ (definite nominative singular triptote); بَاحِثُ (construct nominative singular triptote) ...
 
-## 8. إياي (pron)
-Source page: https://en.wiktionary.org/wiki/إياي#Arabic
-1. me (first person singular object pronoun)
+## 8. برا (adv)
+Source page: https://en.wiktionary.org/wiki/برا#Arabic
+1. not in a seacraft or aircraft; by land, on land, overland
+2. outside, without
 
-## 9. بارع (adj)
-Source page: https://en.wiktionary.org/wiki/بارع#Arabic
-1. skillful, skilled
-   - [Tatoeba #10795009, Amghar] الجيش الجزائري بارع. / The Algerian army is skilled.
-   - [Tatoeba #12410849, dididodo] بينيديتو راع بارع و يعرف كيف يعتني بماعزه. / Benedito is a skilled herder who knows how to manage his goats.
-Forms (101): بَارِعَة (feminine); بَارِعُون (masculine plural); بُرَعَاء (masculine plural); بَارِعَات (feminine plural); بَوَارِع (feminine plural); بَارِع (indefinite informal masculine singular triptote) ...
+## 9. تعدد الأزواج (noun)
+Source page: https://en.wiktionary.org/wiki/تعدد_الأزواج#Arabic
+1. polygamy
+Forms (12): تَعَدُّد الأَزْوَاج (indefinite informal singular triptote); تَعَدُّد الْالأَزْوَاج (definite informal singular triptote); تَعَدُّد الأَزْوَاج (construct informal singular triptote); تَعَدُّدُ الأَزْوَاجٍ (indefinite nominative singular triptote); تَعَدُّدُ الْالأَزْوَاجِ (definite nominative singular triptote); تَعَدُّدُ الأَزْوَاجِ (construct nominative singular triptote) ...
 
-## 10. بين بين (adv)
-Source page: https://en.wiktionary.org/wiki/بين_بين#Arabic
-1. in-between, lying between, neither one thing nor the other
-   - هُوَ بَيْنَ وَبَيْنَ / He is so-so / average
-   - حَالُهُ بَيْنَ وَبَيْنَ / His condition is neither good nor bad
+## 10. حكى (verb)
+Source page: https://en.wiktionary.org/wiki/حكى#Arabic
+1. to tell, report, narrate, relate
+   - سَأَحْكِي لَكُمْ قِصَّةً قَصِيرَةً وَجَمِيلَةً. / I will tell you a short and beautiful story.
+2. to resemble
+3. to imitate
+4. to tie a knot firmly
+Forms (139): يَحْكِي (non-past); حِكَايَة (noun-from-verb); حَاكٍ (active participle); مَحْكِيّ (participle passive); حَكَيْتُ (active first-person indicative masculine past perfective singular); حَكَيْتَ (active indicative masculine past perfective second-person singular) ...
 
-## 11. تقشر (noun)
-Source page: https://en.wiktionary.org/wiki/تقشر#Arabic
-1. peeling off (becoming peeled off)
-2. exfoliation
-3. desquamation (medicine, sciences)
-Forms (12): تَقَشُّر (indefinite informal singular triptote); التَّقَشُّر (definite informal singular triptote); تَقَشُّر (construct informal singular triptote); تَقَشُّرٌ (indefinite nominative singular triptote); التَّقَشُّرُ (definite nominative singular triptote); تَقَشُّرُ (construct nominative singular triptote) ...
+## 11. حوصل (noun)
+Source page: https://en.wiktionary.org/wiki/حوصل#Arabic
+1. depression where water collects
+2. pocket, pouch, bladder
+3. stomach, craw, crop of a bird
+4. pelican
+Forms (13): حَوَاصِل (plural); حَوْصَل (indefinite informal singular triptote); الْحَوْصَل (definite informal singular triptote); حَوْصَل (construct informal singular triptote); حَوْصَلٌ (indefinite nominative singular triptote); الْحَوْصَلُ (definite nominative singular triptote) ...
 
-## 12. حاج (noun)
-Source page: https://en.wiktionary.org/wiki/حاج#Arabic
-1. pilgrim, especially to Mecca
-2. a title given to people who have performed the pilgrimage to Mecca (Islam, lifestyle, religion)
-3. a title given to people who have performed a pilgrimage to Jerusalem (Christianity)
-4. camelthorn, manna tree, Alhagi gen. et spp. (collective)
-Forms (221): حَاجُّون (plural); حُجَّاج (plural); حَجِيج (plural); حَاجَّة (feminine); حَاجّ (indefinite informal masculine singular triptote); الْحَاجّ (definite informal masculine singular triptote) ...
+## 12. خلود (noun)
+Source page: https://en.wiktionary.org/wiki/خلود#Arabic
+1. eternity
+2. immortality
+3. everlasting happiness
+4. vigorous old age
+Forms (12): خُلُود (indefinite informal singular triptote); الْخُلُود (definite informal singular triptote); خُلُود (construct informal singular triptote); خُلُودٌ (indefinite nominative singular triptote); الْخُلُودُ (definite nominative singular triptote); خُلُودُ (construct nominative singular triptote) ...
 
-## 13. ذائد (noun)
-Source page: https://en.wiktionary.org/wiki/ذائد#Arabic
-1. protector, defender
-Forms (100): ذُوَد (plural); ذُوّاد (plural); ذَادَة (plural); ذَائِدَة (feminine); ذَائِد (indefinite informal masculine singular triptote); الذَّائِد (definite informal masculine singular triptote) ...
+## 13. خوف (noun)
+Source page: https://en.wiktionary.org/wiki/خوف#Arabic
+1. fear (of sth مِن (min))
+Forms (12): خَوْف (indefinite informal singular triptote); الْخَوْف (definite informal singular triptote); خَوْف (construct informal singular triptote); خَوْفٌ (indefinite nominative singular triptote); الْخَوْفُ (definite nominative singular triptote); خَوْفُ (construct nominative singular triptote) ...
 
-## 14. زكي (verb)
-Source page: https://en.wiktionary.org/wiki/زكي#Arabic
-1. to thrive, yield increase, receive increase and blessings, augment, produce fruit
-2. to thirst
-Forms (79): يَزْكَى (non-past); زَكًى (noun-from-verb); زَكَاء (noun-from-verb); زَاكٍ (active participle); مَزْكِيّ (participle passive); زَكِيتُ (active first-person indicative masculine past perfective singular) ...
+## 14. رخصة سياقة (noun)
+Source page: https://en.wiktionary.org/wiki/رخصة_سياقة#Arabic
+1. driver's license
+Forms (13): رُخَص سِيَاقَة (plural); رُخْصَة سِيَاقَة (ar-infl-a indefinite informal singular triptote); رُخْصَة السِّيَاقَة (ar-infl-a definite informal singular triptote); رُخْصَة سِيَاقَة (ar-infl-a construct informal singular triptote); رُخْصَةُ سِيَاقَةٍ (ar-infl-a indefinite nominative singular triptote); رُخْصَةُ السِّيَاقَةِ (ar-infl-a definite nominative singular triptote) ...
 
-## 15. سمي (noun)
-Source page: https://en.wiktionary.org/wiki/سمي#Arabic
-1. namesake
-Forms (43): سَمِيُّون (plural); أَسْمِيَاء (plural); سَمِي (indefinite informal singular triptote); السَّمِي (definite informal singular triptote); سَمِي (construct informal singular triptote); سَمِيٌّ (indefinite nominative singular triptote) ...
+## 15. رخو (adj)
+Source page: https://en.wiktionary.org/wiki/رخو#Arabic
+1. slack, loose, yielding, flabby, soft
+2. fricative (human-sciences, linguistics, phonetics, phonology, sciences)
+Forms (82): رَخْوَة (feminine); رِخْوَة (feminine); رَخْو (indefinite informal masculine singular triptote); رِخْو (indefinite informal masculine singular triptote); الرَّخْو (definite informal masculine singular triptote); الرِّخْو (definite informal masculine singular triptote) ...
 
-## 16. صبصب (verb)
-Source page: https://en.wiktionary.org/wiki/صبصب#Arabic
-1. to annihilate, to pass away
-2. to disperse, to scatter
-Forms (138): يُصَبْصِبُ (non-past); صَبْصَبَة (noun-from-verb); مُصَبْصِب (active participle); مُصَبْصَب (participle passive); صَبْصَبْتُ (active first-person indicative masculine past perfective singular); صَبْصَبْتَ (active indicative masculine past perfective second-person singular) ...
+## 16. زجاجة (noun)
+Source page: https://en.wiktionary.org/wiki/زجاجة#Arabic
+1. piece of glass (singulative)
+2. glass vessel; bottle; flask (singulative)
+3. glass lamp (singulative)
+4. glassmaking (uncountable)
+   - [Tatoeba #11636507, dididodo] كانت لديه زجاجة مليئة بالماء. / He had a full bottle of water.
+   - [Tatoeba #1406738, alanood] حاول توم إيقاف ماري من شرب آخر زجاجة من النبيذ. / Tom tried to stop Mary from drinking the last bottle of wine.
+   - [Tatoeba #1894635, Asma] دعنا نحصل على زجاجة من الويسكي. / Let's get a bottle of whiskey.
+Forms (159): زُجَاج (collective masculine); زَجَاج (collective masculine); زِجَاج (collective masculine); زُجَاجَة (ar-infl-a indefinite informal singulative triptote); زَجَاجَة (ar-infl-a indefinite informal singulative triptote); زِجَاجَة (ar-infl-a indefinite informal singulative triptote) ...
 
-## 17. طيون (noun)
-Source page: https://en.wiktionary.org/wiki/طيون#Arabic
-1. Inula spp., particularly Inula viscosa (now Dittrichia viscosa)
-Forms (12): طَيُّون (indefinite informal singular triptote); الطَّيُّون (definite informal singular triptote); طَيُّون (construct informal singular triptote); طَيُّونٌ (indefinite nominative singular triptote); الطَّيُّونُ (definite nominative singular triptote); طَيُّونُ (construct nominative singular triptote) ...
+## 17. سابقة (noun)
+Source page: https://en.wiktionary.org/wiki/سابقة#Arabic
+1. a precedent (a past act used as example)
+2. prior misdeed, criminal record (law)
+3. prefix (grammar, human-sciences, linguistics, sciences)
+Forms (74): سَابِقَات (plural); سَوَابِق (plural); سَابِقَة (ar-infl-a indefinite informal singular triptote); السَّابِقَة (ar-infl-a definite informal singular triptote); سَابِقَة (ar-infl-a construct informal singular triptote); سَابِقَةٌ (ar-infl-a indefinite nominative singular triptote) ...
 
-## 18. عشيتئذ (adv)
-Source page: https://en.wiktionary.org/wiki/عشيتئذ#Arabic
-1. at that nightfall
+## 18. سالم (adj)
+Source page: https://en.wiktionary.org/wiki/سالم#Arabic
+1. safe, secure, safe and sound
+2. sound, whole, perfect, complete
+3. healthy, unimpaired, unhurt
+4. undamaged, intact, unblemished, flawless
+5. regular (verb) (grammar, human-sciences, linguistics, sciences)
+6. sound (plural) (grammar, human-sciences, linguistics, sciences)
+Forms (52): سَالِمَة (feminine); سَالِمُون (masculine plural); سَالِمَات (feminine plural); أَسْلَم (elative); سَالِم (indefinite informal masculine singular triptote); السَّالِم (definite informal masculine singular triptote) ...
 
-## 19. عفيف (adj)
-Source page: https://en.wiktionary.org/wiki/عفيف#Arabic
-1. chaste, pure, virtuous
-2. decent
-3. righteous
-Forms (85): عَفِيفَة (feminine); أَعِفَّاء (masculine plural); أَعِفَّة (masculine plural); عَفِيفَات (feminine plural); عَفَائِف (feminine plural); عَفِيف (indefinite informal masculine singular triptote) ...
+## 19. ظهيرة (noun)
+Source page: https://en.wiktionary.org/wiki/ظهيرة#Arabic
+1. noontime
+Forms (12): ظَهِيرَة (ar-infl-a indefinite informal singular triptote); الظَّهِيرَة (ar-infl-a definite informal singular triptote); ظَهِيرَة (ar-infl-a construct informal singular triptote); ظَهِيرَةٌ (ar-infl-a indefinite nominative singular triptote); الظَّهِيرَةُ (ar-infl-a definite nominative singular triptote); ظَهِيرَةُ (ar-infl-a construct nominative singular triptote) ...
 
-## 20. علندى (adj)
-Source page: https://en.wiktionary.org/wiki/علندى#Arabic
-1. great, tall, strong, robust
-Forms (98): عَلَانِد (common plural); عَلَادَى (common plural); عَلَنْدَى (indefinite informal invariable masculine singular); الْعَلَنْدَى (definite informal invariable masculine singular); عَلَنْدَاة (ar-infl-ah feminine indefinite informal singular triptote); الْعَلَنْدَاة (ar-infl-ah definite feminine informal singular triptote) ...
+## 20. عشاء (noun)
+Source page: https://en.wiktionary.org/wiki/عشاء#Arabic
+1. supper, dinner
+2. dusk, nightfall; evening
+3. maghrib and isha (Islam, lifestyle, religion)
+Forms (62): أَعْشِيَة (plural); عَشَاء (indefinite informal singular triptote); الْعَشَاء (definite informal singular triptote); عَشَاء (construct informal singular triptote); عَشَاءٌ (indefinite nominative singular triptote); الْعَشَاءُ (definite nominative singular triptote) ...
 
-## 21. عموما (adv)
-Source page: https://en.wiktionary.org/wiki/عموما#Arabic
-1. generally, in general, generally speaking
+## 21. غلطارية (noun)
+Source page: https://en.wiktionary.org/wiki/غلطارية#Arabic
+1. gaultheria (genus of shrubs) (biology, botany, natural-sciences)
+Forms (37): غُلْطَارِيَات (plural); غُلْطَارِيَة (ar-infl-a indefinite informal singular triptote); الْغُلْطَارِيَة (ar-infl-a definite informal singular triptote); غُلْطَارِيَة (ar-infl-a construct informal singular triptote); غُلْطَارِيَةٌ (ar-infl-a indefinite nominative singular triptote); الْغُلْطَارِيَةُ (ar-infl-a definite nominative singular triptote) ...
 
-## 22. فراسة (noun)
-Source page: https://en.wiktionary.org/wiki/فراسة#Arabic
-1. perspicacity, ingenuity, shrewdness, discernment, insight, sagacity
-Forms (12): فِرَاسَة (ar-infl-a indefinite informal singular triptote); الْفِرَاسَة (ar-infl-a definite informal singular triptote); فِرَاسَة (ar-infl-a construct informal singular triptote); فِرَاسَةٌ (ar-infl-a indefinite nominative singular triptote); الْفِرَاسَةُ (ar-infl-a definite nominative singular triptote); فِرَاسَةُ (ar-infl-a construct nominative singular triptote) ...
+## 22. غيهب (noun)
+Source page: https://en.wiktionary.org/wiki/غيهب#Arabic
+1. darkness, obscurity
+2. intense black
+3. intensely black, of peculiarly dark colour
+4. inadvertent, heedless, inattentive, inconsiderate
+5. inert, timid, dull
+Forms (86): غَيَاهِب (plural); غَيْهَب (indefinite informal singular triptote); الْغَيْهَب (definite informal singular triptote); غَيْهَب (construct informal singular triptote); غَيْهَبٌ (indefinite nominative singular triptote); الْغَيْهَبُ (definite nominative singular triptote) ...
 
-## 23. قتب (noun)
-Source page: https://en.wiktionary.org/wiki/قتب#Arabic
-1. a small saddle (for a camel)
-   - أَجْفَيْتُ القَتَبَ عَنْ ظَهْرِ البَعِيرِ / I raised the saddle from the back of the camel.
-2. inner organs, intestines
-   - فَتَنْدَلِقُ أَقْتَابُهُ / And his intestines would spill out.
-Forms (37): أَقْتَاب (plural); قَتَب (indefinite informal singular triptote); الْقَتَب (definite informal singular triptote); قَتَب (construct informal singular triptote); قَتَبٌ (indefinite nominative singular triptote); الْقَتَبُ (definite nominative singular triptote) ...
+## 23. كانون (noun)
+Source page: https://en.wiktionary.org/wiki/كانون#Arabic
+1. brazier, hearth
+Forms (37): كَوَانِين (plural); كَانُون (indefinite informal singular triptote); الْكَانُون (definite informal singular triptote); كَانُون (construct informal singular triptote); كَانُونٌ (indefinite nominative singular triptote); الْكَانُونُ (definite nominative singular triptote) ...
 
-## 24. لعل وعسى (phrase)
-Source page: https://en.wiktionary.org/wiki/لعل_وعسى#Arabic
-1. hopefully
+## 24. كمنة (noun)
+Source page: https://en.wiktionary.org/wiki/كمنة#Arabic
+1. amaurosis
+Forms (12): كُمْنَة (ar-infl-a indefinite informal singular triptote); الْكُمْنَة (ar-infl-a definite informal singular triptote); كُمْنَة (ar-infl-a construct informal singular triptote); كُمْنَةٌ (ar-infl-a indefinite nominative singular triptote); الْكُمْنَةُ (ar-infl-a definite nominative singular triptote); كُمْنَةُ (ar-infl-a construct nominative singular triptote) ...
 
-## 25. مخل (noun)
-Source page: https://en.wiktionary.org/wiki/مخل#Arabic
-1. crowbar, lever
-Forms (50): أَمْخَال (plural); مُخُول (plural); مُخْل (indefinite informal singular triptote); الْمُخْل (definite informal singular triptote); مُخْل (construct informal singular triptote); مُخْلٌ (indefinite nominative singular triptote) ...
+## 25. لبنة (noun)
+Source page: https://en.wiktionary.org/wiki/لبنة#Arabic
+1. labneh, labna, libna
+2. brick, adobe (singulative)
+Forms (172): لَبْنات (plural); لِبْنات (plural); لَبْنَة (ar-infl-a indefinite informal singular triptote); لِبْنَة (ar-infl-a indefinite informal singular triptote); اللَّبْنَة (ar-infl-a definite informal singular triptote); اللِّبْنَة (ar-infl-a definite informal singular triptote) ...
 
-## 26. مطير (adj)
-Source page: https://en.wiktionary.org/wiki/مطير#Arabic
-1. decorated with designs representing birds
-2. cracked, split
-Forms (40): مُطَيَّر (indefinite informal masculine singular triptote); الْمُطَيَّر (definite informal masculine singular triptote); مُطَيَّرَة (ar-infl-a feminine indefinite informal singular triptote); الْمُطَيَّرَة (ar-infl-a definite feminine informal singular triptote); مُطَيَّرٌ (indefinite masculine nominative singular triptote); الْمُطَيَّرُ (definite masculine nominative singular triptote) ...
+## 26. لله (phrase)
+Source page: https://en.wiktionary.org/wiki/لله#Arabic
+1. Used other than figuratively or idiomatically: see لِـ (li-), الله (allāh).
+2. Used other than figuratively or idiomatically: see لَـ (la-), الله (allāh).
 
-## 27. مهر (verb)
-Source page: https://en.wiktionary.org/wiki/مهر#Arabic
-1. to settle a dowry for (one's wife, etc.)
-2. to stamp, to imprint
-3. to be skilled or skillful
-4. to be proficient
-5. to be trained, expert especially at handling
-Forms (196): يَمْهُرُ (non-past); يَمْهَرُ (non-past); مَهْر (noun-from-verb); مَاهِر (active participle); مَمْهُور (participle passive); مَهَرْتُ (active first-person indicative masculine past perfective singular) ...
+## 27. ماورائيات (noun)
+Source page: https://en.wiktionary.org/wiki/ماورائيات#Arabic
+1. metaphysics
+Forms (12): مَاوَرَائِيَّات (feminine indefinite informal plural sound-form); الْمَاوَرَائِيَّات (definite feminine informal plural sound-form); مَاوَرَائِيَّات (construct feminine informal plural sound-form); مَاوَرَائِيَّاتٌ (feminine indefinite nominative plural sound-form); الْمَاوَرَائِيَّاتُ (definite feminine nominative plural sound-form); مَاوَرَائِيَّاتُ (construct feminine nominative plural sound-form) ...
 
-## 28. نضر (adj)
-Source page: https://en.wiktionary.org/wiki/نضر#Arabic
-1. shiny, glistening, of a fresh colour
-Forms (51): نَضِرَة (feminine); نَضِرُون (masculine plural); نَضِرَات (feminine plural); نَضِر (indefinite informal masculine singular triptote); النَّضِر (definite informal masculine singular triptote); نَضِرَة (ar-infl-a feminine indefinite informal singular triptote) ...
+## 28. مصوت (adj)
+Source page: https://en.wiktionary.org/wiki/مصوت#Arabic
+1. sonorous, resounding
+Forms (40): مُصَوِّت (indefinite informal masculine singular triptote); الْمُصَوِّت (definite informal masculine singular triptote); مُصَوِّتَة (ar-infl-a feminine indefinite informal singular triptote); الْمُصَوِّتَة (ar-infl-a definite feminine informal singular triptote); مُصَوِّتٌ (indefinite masculine nominative singular triptote); الْمُصَوِّتُ (definite masculine nominative singular triptote) ...
 
-## 29. نعار (adj)
-Source page: https://en.wiktionary.org/wiki/نعار#Arabic
-1. squawky, yowly
-2. spurting, gushing
-Forms (51): نَعَّارَة (feminine); نَعَّارُون (masculine plural); نَعَّارَات (feminine plural); نَعَّار (indefinite informal masculine singular triptote); النَّعَّار (definite informal masculine singular triptote); نَعَّارَة (ar-infl-a feminine indefinite informal singular triptote) ...
+## 29. نما (verb)
+Source page: https://en.wiktionary.org/wiki/نما#Arabic
+1. to grow, to develop
+2. to be attributed to
+3. to come to ears, to become known to
+Forms (80): يَنْمُو (non-past); نُمُوّ (noun-from-verb); نَمَاء (noun-from-verb); نَامٍ (active participle); مَنْمُوّ (participle passive); نَمَوْتُ (active first-person indicative masculine past perfective singular) ...
 
-## 30. هيام (noun)
-Source page: https://en.wiktionary.org/wiki/هيام#Arabic
-1. ardent love, loveaholism
-2. burning thirst
-Forms (24): هُيَام (indefinite informal singular triptote); هِيَام (indefinite informal singular triptote); الْهُيَام (definite informal singular triptote); الْهِيَام (definite informal singular triptote); هُيَام (construct informal singular triptote); هِيَام (construct informal singular triptote) ...
+## 30. نمية (noun)
+Source page: https://en.wiktionary.org/wiki/نمية#Arabic
+1. coin, piece of mintage
+Forms (37): نُمِّيّات (plural); نُمِّيَّة (ar-infl-a indefinite informal singular triptote); النُّمِّيَّة (ar-infl-a definite informal singular triptote); نُمِّيَّة (ar-infl-a construct informal singular triptote); نُمِّيَّةٌ (ar-infl-a indefinite nominative singular triptote); النُّمِّيَّةُ (ar-infl-a definite nominative singular triptote) ...
