@@ -126,17 +126,20 @@ units:
       - { id: "time-heard", text: { "en": "A short spoken passage in Arabic on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Arabic on the theme time" } }
-  - planned: { id: "ar-location", theme: "location", words: 15 }
+  - decks: ["ar-location", "*"]
+    words: 16
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Arabic on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Arabic on the theme location" } }
-  - planned: { id: "ar-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["ar-more-verbs", "*"]
+    words: 34
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Arabic on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Arabic on the theme more verbs" } }
-  - planned: { id: "ar-work", theme: "work", words: 21 }
+  - decks: ["ar-work", "*"]
+    words: 23
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Arabic on the theme work" } }
     reading_passages:
@@ -148,22 +151,26 @@ units:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Arabic showing gender agreement" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Arabic showing gender agreement" } }
-  - planned: { id: "ar-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["ar-numbers-big", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Arabic on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Arabic on the theme tens and big numbers" } }
-  - planned: { id: "ar-food", theme: "food", words: 69 }
+  - decks: ["ar-food", "*"]
+    words: 53
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Arabic on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Arabic on the theme food" } }
-  - planned: { id: "ar-groceries", theme: "groceries", words: 17 }
+  - decks: ["ar-groceries", "*"]
+    words: 14
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Arabic on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Arabic on the theme groceries" } }
-  - planned: { id: "ar-market", theme: "market", words: 8 }
+  - decks: ["ar-market", "*"]
+    words: 8
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Arabic on the theme market" } }
     reading_passages:

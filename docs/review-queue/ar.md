@@ -46,6 +46,13 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | unit-level | ar-quantities | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | unit-level | ar-describing | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | unit-level | ar-time | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-location | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-more-verbs | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-work | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-numbers-big | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-food | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-groceries | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-market | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | ar-1606 | ar-adverbs | meaning | غالباً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1613 | ar-adverbs | meaning | لاحقاً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1615 | ar-adverbs | meaning | متأخراً is glossed late; the dictionary's first senses are: accusative singular of مُتَأَخِّر (mutaʔaḵḵir); check the gloss | AR-200 | 2026-12-04 |
@@ -53,3 +60,25 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | ar-1622 | ar-adverbs | meaning | جيداً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1623 | ar-adverbs | meaning | تقريباً is glossed about; almost; the dictionary's first senses are: approximately; check the gloss | AR-200 | 2026-12-04 |
 | ar-1626 | ar-adverbs | meaning | حقاً is glossed really; the dictionary's first senses are: truly, verily, in truth; check the gloss | AR-200 | 2026-12-04 |
+| ar-2401 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2402 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2403 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2404 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2405 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2411 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2415 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2416 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2417 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2418 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2419 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2420 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2421 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2423 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2424 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2426 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2427 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2428 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2429 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2430 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2431 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-2433 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |

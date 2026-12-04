@@ -1,0 +1,192 @@
+# Unit 23 of the Arabic A1 path (ar-groceries): the grocery shop and what goes with it. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-2500"
+    target: "بقالة"
+    reading: "biqāla"
+    ipa: "biqaːla"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%82%D8%A7%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه بقالة.", reading: "hādhihi biqāla.", ipa: "haːðihi biqaːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بقالة", base: "بقالة", reading: "biqāla" }] }
+      - { target: "أين البقالة؟", reading: "ayna al-biqāla?", ipa: "ʔajna ʔalbiqaːla", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "البقالة", base: "بقالة", reading: "biqāla" }] }
+  - id: "ar-2501"
+    target: "بقال"
+    reading: "baqqāl"
+    ipa: "baqqaːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%82%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "أين البقال؟", reading: "ayna al-baqqāl?", ipa: "ʔajna ʔalbaqqaːl", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "البقال", base: "بقال", reading: "baqqāl" }] }
+      - { target: "هذا بقال.", reading: "hādhā baqqāl.", ipa: "haːðaː baqqaːl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بقال", base: "بقال", reading: "baqqāl" }] }
+  - id: "ar-2502"
+    target: "متجر"
+    reading: "matjar"
+    ipa: "matdʒar"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%AC%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا متجر.", reading: "hādhā matjar.", ipa: "haːðaː matdʒar", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "متجر", base: "متجر", reading: "matjar" }] }
+      - { target: "أين المتجر؟", reading: "ayna al-matjar?", ipa: "ʔajna ʔalmatdʒar", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المتجر", base: "متجر", reading: "matjar" }] }
+  - id: "ar-2503"
+    target: "محل"
+    reading: "maḥall"
+    ipa: "maħall"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "أين المحل؟", reading: "ayna al-maḥall?", ipa: "ʔajna ʔalmaħall", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المحل", base: "محل", reading: "maḥall" }] }
+      - { target: "هذا محل.", reading: "hādhā maḥall.", ipa: "haːðaː maħall", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "محل", base: "محل", reading: "maḥall" }] }
+  - id: "ar-2504"
+    target: "سوبرماركت"
+    reading: "sūbarmārkit"
+    ipa: "suːbarmaːrkit"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%A8%D8%B1%D9%85%D8%A7%D8%B1%D9%83%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هذا سوبرماركت.", reading: "hādhā sūbarmārkit.", ipa: "haːðaː suːbarmaːrkit", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "سوبرماركت", base: "سوبرماركت", reading: "sūbarmārkit" }] }
+      - { target: "أين السوبرماركت؟", reading: "ayna as-sūbarmārkit?", ipa: "ʔajna ʔassuːbarmaːrkit", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "السوبرماركت", base: "سوبرماركت", reading: "sūbarmārkit" }] }
+  - id: "ar-2505"
+    target: "كيس"
+    reading: "kīs"
+    ipa: "kiːs"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%8A%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "أين الكيس؟", reading: "ayna al-kīs?", ipa: "ʔajna ʔalkiːs", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الكيس", base: "كيس", reading: "kīs" }] }
+      - { target: "هذا كيس.", reading: "hādhā kīs.", ipa: "haːðaː kiːs", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كيس", base: "كيس", reading: "kīs" }] }
+  - id: "ar-2506"
+    target: "سلة"
+    reading: "salla"
+    ipa: "salla"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه سلة.", reading: "hādhihi salla.", ipa: "haːðihi salla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "سلة", base: "سلة", reading: "salla" }] }
+      - { target: "أين السلة؟", reading: "ayna as-salla?", ipa: "ʔajna ʔassalla", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "السلة", base: "سلة", reading: "salla" }] }
+  - id: "ar-2507"
+    target: "عربة"
+    reading: "ʿaraba"
+    ipa: "ʕaraba"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين العربة؟", reading: "ayna al-ʿaraba?", ipa: "ʔajna ʔalʕaraba", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "العربة", base: "عربة", reading: "ʿaraba" }] }
+      - { target: "هذه عربة.", reading: "hādhihi ʿaraba.", ipa: "haːðihi ʕaraba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عربة", base: "عربة", reading: "ʿaraba" }] }
+  - id: "ar-2508"
+    target: "قائمة"
+    reading: "qāʾima"
+    ipa: "qaːʔima"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه قائمة.", reading: "hādhihi qāʾima.", ipa: "haːðihi qaːʔima", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "قائمة", base: "قائمة", reading: "qāʾima" }] }
+      - { target: "أين القائمة؟", reading: "ayna al-qāʾima?", ipa: "ʔajna ʔalqaːʔima", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "القائمة", base: "قائمة", reading: "qāʾima" }] }
+  - id: "ar-2509"
+    target: "صندوق"
+    reading: "ṣundūq"
+    ipa: "sˤunduːq"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "أين الصندوق؟", reading: "ayna aṣ-ṣundūq?", ipa: "ʔajna ʔasˤsˤunduːq", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الصندوق", base: "صندوق", reading: "ṣundūq" }] }
+      - { target: "هذا صندوق.", reading: "hādhā ṣundūq.", ipa: "haːðaː sˤunduːq", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "صندوق", base: "صندوق", reading: "ṣundūq" }] }
+  - id: "ar-2510"
+    target: "رف"
+    reading: "raff"
+    ipa: "raff"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا رف.", reading: "hādhā raff.", ipa: "haːðaː raff", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "رف", base: "رف", reading: "raff" }] }
+      - { target: "أين الرف؟", reading: "ayna ar-raff?", ipa: "ʔajna ʔarraff", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الرف", base: "رف", reading: "raff" }] }
+  - id: "ar-2511"
+    target: "ميزان"
+    reading: "mīzān"
+    ipa: "miːzaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D8%B2%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أين الميزان؟", reading: "ayna al-mīzān?", ipa: "ʔajna ʔalmiːzaːn", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الميزان", base: "ميزان", reading: "mīzān" }] }
+      - { target: "هذا ميزان.", reading: "hādhā mīzān.", ipa: "haːðaː miːzaːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ميزان", base: "ميزان", reading: "mīzān" }] }
+  - id: "ar-2512"
+    target: "مخبز"
+    reading: "makhbiz"
+    ipa: "maxbiz"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AE%D8%A8%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "هذا مخبز.", reading: "hādhā makhbiz.", ipa: "haːðaː maxbiz", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مخبز", base: "مخبز", reading: "makhbiz" }] }
+      - { target: "أين المخبز؟", reading: "ayna al-makhbiz?", ipa: "ʔajna ʔalmaxbiz", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المخبز", base: "مخبز", reading: "makhbiz" }] }
+  - id: "ar-2513"
+    target: "جزار"
+    reading: "jazzār"
+    ipa: "dʒazzaːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B2%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين الجزار؟", reading: "ayna al-jazzār?", ipa: "ʔajna ʔaldʒazzaːr", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الجزار", base: "جزار", reading: "jazzār" }] }
+      - { target: "هذا جزار.", reading: "hādhā jazzār.", ipa: "haːðaː dʒazzaːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "جزار", base: "جزار", reading: "jazzār" }] }

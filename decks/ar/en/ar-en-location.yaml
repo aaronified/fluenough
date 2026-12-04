@@ -1,0 +1,270 @@
+schema: 1
+id: "ar-en-location"
+kind: "layer"
+core: "ar-location"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic location words"
+license: "CC-BY-SA-4.0"
+description: "Here, there, in, on, under, in front of, behind, between, from, to and with, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-2000":
+    native: "here"
+    notes:
+      "n1": "هنا (hunā) has no other form to learn at this level."
+    examples:
+      "أنا هنا.":
+        native: "I am here."
+        bases:
+          "هنا": "here"
+      "هل أنت هنا؟":
+        native: "Are you here?"
+        bases:
+          "هنا": "here"
+  "ar-2001":
+    native: "there"
+    notes:
+      "n1": "هناك (hunāka) has no other form to learn at this level."
+    examples:
+      "الكتاب هناك.":
+        native: "The book is there."
+        bases:
+          "الكتاب": "book"
+          "هناك": "there"
+      "هل القلم هناك؟":
+        native: "Is the pen there?"
+        bases:
+          "القلم": "pen"
+          "هناك": "there"
+  "ar-2002":
+    native: "in; at"
+    notes:
+      "n1": "Joined to the next word with the article it is written apart: في الغرفة (fī al-ghurfa) in the room. Before a pronoun it takes an ending: فيه (fīhi) in it."
+    examples:
+      "أنا في الغرفة.":
+        native: "I am in the room."
+        bases:
+          "في": "in; at"
+          "الغرفة": "room"
+      "الماء في الكأس.":
+        native: "The water is in the glass."
+        bases:
+          "الماء": "water"
+          "في": "in; at"
+          "الكأس": "glass"
+  "ar-2003":
+    native: "on"
+    notes:
+      "n1": "على (reading ʿalā) has no other form to learn at this level."
+    examples:
+      "القلم على الكتاب.":
+        native: "The pen is on the book."
+        bases:
+          "القلم": "pen"
+          "على": "on"
+          "الكتاب": "book"
+      "الكتاب على الغرفة.":
+        native: "The book is on the room."
+        bases:
+          "الكتاب": "book"
+          "على": "on"
+          "الغرفة": "room"
+  "ar-2004":
+    native: "under"
+    notes:
+      "n1": "تحت (taḥta) has no other form to learn at this level."
+    examples:
+      "القلم تحت الكتاب.":
+        native: "The pen is under the book."
+        bases:
+          "القلم": "pen"
+          "تحت": "under"
+          "الكتاب": "book"
+      "الكلب تحت الكتاب.":
+        native: "The dog is under the book."
+        bases:
+          "الكلب": "dog"
+          "تحت": "under"
+          "الكتاب": "book"
+  "ar-2005":
+    native: "above"
+    notes:
+      "n1": "فوق (fawqa) has no other form to learn at this level."
+    examples:
+      "الكتاب فوق القلم.":
+        native: "The book is above the pen."
+        bases:
+          "الكتاب": "book"
+          "فوق": "above"
+          "القلم": "pen"
+      "الكلب فوق الكتاب.":
+        native: "The dog is above the book."
+        bases:
+          "الكلب": "dog"
+          "فوق": "above"
+          "الكتاب": "book"
+  "ar-2006":
+    native: "in front of"
+    notes:
+      "n1": "أمام (amāma) has no other form to learn at this level."
+    examples:
+      "الطفل أمام الغرفة.":
+        native: "The child is in front of the room."
+        bases:
+          "الطفل": "child"
+          "أمام": "in front of"
+          "الغرفة": "room"
+      "أنا أمام الكتاب.":
+        native: "I am in front of the book."
+        bases:
+          "أمام": "in front of"
+          "الكتاب": "book"
+  "ar-2007":
+    native: "behind"
+    notes:
+      "n1": "خلف (khalfa) has no other form to learn at this level."
+    examples:
+      "الكلب خلف الغرفة.":
+        native: "The dog is behind the room."
+        bases:
+          "الكلب": "dog"
+          "خلف": "behind"
+          "الغرفة": "room"
+      "الولد خلف الأم.":
+        native: "The boy is behind the mother."
+        bases:
+          "الولد": "boy"
+          "خلف": "behind"
+          "الأم": "mother"
+  "ar-2008":
+    native: "next to"
+    notes:
+      "n1": "بجانب (bi-jānib) has no other form to learn at this level."
+    examples:
+      "الولد بجانب الأم.":
+        native: "The boy is next to the mother."
+        bases:
+          "الولد": "boy"
+          "بجانب": "next to"
+          "الأم": "mother"
+      "الكتاب بجانب القلم.":
+        native: "The book is next to the pen."
+        bases:
+          "الكتاب": "book"
+          "بجانب": "next to"
+          "القلم": "pen"
+  "ar-2009":
+    native: "between"
+    notes:
+      "n1": "بين (bayna) has no other form to learn at this level."
+    examples:
+      "أنا بين أمي وأبي.":
+        native: "I am between my mother and my father."
+        bases:
+          "بين": "between"
+          "أمي": "mother"
+          "وأبي": "father"
+      "القلم بين الكتاب والكأس.":
+        native: "The pen is between the book and the glass."
+        bases:
+          "القلم": "pen"
+          "بين": "between"
+          "الكتاب": "book"
+          "والكأس": "glass"
+  "ar-2010":
+    native: "inside"
+    notes:
+      "n1": "داخل (dākhila) has no other form to learn at this level."
+    examples:
+      "الكلب داخل الغرفة.":
+        native: "The dog is inside the room."
+        bases:
+          "الكلب": "dog"
+          "داخل": "inside"
+          "الغرفة": "room"
+      "القلم داخل الكتاب.":
+        native: "The pen is inside the book."
+        bases:
+          "القلم": "pen"
+          "داخل": "inside"
+          "الكتاب": "book"
+  "ar-2011":
+    native: "outside"
+    notes:
+      "n1": "خارج (khārija) has no other form to learn at this level."
+    examples:
+      "الولد خارج الغرفة.":
+        native: "The boy is outside the room."
+        bases:
+          "الولد": "boy"
+          "خارج": "outside"
+          "الغرفة": "room"
+      "أنا خارج الغرفة.":
+        native: "I am outside the room."
+        bases:
+          "خارج": "outside"
+          "الغرفة": "room"
+  "ar-2012":
+    native: "from"
+    notes:
+      "n1": "The same spelling as من (man) who; this one is min. من أين أنت؟ (min ayna anta?) means Where are you from?"
+    examples:
+      "أنا من مصر.":
+        native: "I am from Egypt."
+        bases:
+          "من": "from"
+          "مصر": "Egypt"
+      "هو من مصر.":
+        native: "He is from Egypt."
+        bases:
+          "من": "from"
+          "مصر": "Egypt"
+  "ar-2013":
+    native: "to"
+    notes:
+      "n1": "إلى (ilā) has no other form to learn at this level."
+    examples:
+      "أنا أذهب إلى الغرفة.":
+        native: "I go to the room."
+        bases:
+          "أذهب": "to go"
+          "إلى": "to"
+          "الغرفة": "room"
+      "هو يعود إلى أمه.":
+        native: "He returns to his mother."
+        bases:
+          "يعود": "to return"
+          "إلى": "to"
+          "أمه": "mother"
+  "ar-2014":
+    native: "with"
+    notes:
+      "n1": "مع (maʿa) has no other form to learn at this level."
+    examples:
+      "أنا مع أمي.":
+        native: "I am with my mother."
+        bases:
+          "مع": "with"
+          "أمي": "mother"
+      "هو مع الولد.":
+        native: "He is with the boy."
+        bases:
+          "مع": "with"
+          "الولد": "boy"
+  "ar-2015":
+    native: "about; from"
+    notes:
+      "n1": "عن (reading ʿan) goes with verbs of asking, talking and searching: يسأل عن (yasʾal ʿan) asks about."
+    examples:
+      "ماذا تقول عن الكتاب؟":
+        native: "What do you say about the book?"
+        bases:
+          "تقول": "to say"
+          "عن": "about; from"
+          "الكتاب": "book"
+      "هو يسأل عن القلم.":
+        native: "He asks about the pen."
+        bases:
+          "يسأل": "to ask"
+          "عن": "about; from"
+          "القلم": "pen"
