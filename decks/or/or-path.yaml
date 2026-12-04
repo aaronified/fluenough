@@ -65,7 +65,7 @@
 #   forms in A1, again with the imperatives in A2, and in full in B1's
 #   honorifics.
 # - Be: ଅଛି (achi) for being somewhere, ଅଟେ (aṭe) or nothing for being
-#   something, and their negatives ନାହିଁ (nāhim̐) and ନୁହେଁ (nuhem̐).
+#   something, and their negatives ନାହିଁ (nāhĩ) and ନୁହେଁ (nuhẽ).
 # - The classifiers ଟା (ṭā), ଟି (ṭi), ଜଣ (jaṇa) and ଖଣ୍ଡ (khaṇḍa), with
 #   the plural's split between people and things, take the place of
 #   Bengali's gender and number unit (gender-number).
@@ -76,16 +76,15 @@
 #   ("was doing", "used to do"), so one unit teaches both, where Bengali's
 #   path has two.
 #
-# No Odia deck is written yet, so the path lists no deck and `alphabet` is
-# empty: the validator takes only written decks there. When the script
-# decks are written, `alphabet` lists or-script-vowels,
-# or-script-consonants, or-script-reading, or-script-vowel-signs,
-# or-script-conjuncts, or-spelling and the first reader, and the two script
-# units become lists of them, as Bengali's are. Until then each script unit
-# is planned with grammar topics, since a planned unit names a theme or a
-# grammar topic. Spelling and the first reader come after B1, as Bengali's
-# do; they are added to the path when written, since nothing is planned
-# after B1.
+# The first Odia decks are written (the phrasebook, the first words and
+# units 2 to 10 up to or-about-me); the units after them are still planned.
+# `alphabet` lists the written script decks, or-script-letters (the vowels,
+# the consonants and the letters made with a nukta), or-script-vowel-signs
+# (the vowel signs, the nasal and other marks, and the digits) and
+# or-script-conjuncts, and the two script units are lists of them. A
+# written unit lists its decks, as Nepali's path does. Spelling and the
+# first reader come after B1, as Bengali's do; they are added to the path
+# when written, since nothing is planned after B1.
 schema: 1
 kind: "path"
 id: "or-path"
@@ -122,9 +121,11 @@ regions:
     name: { "en": "Western, Sambalpuri or Kosli (Sambalpur, Bargarh, Bolangir, Kalahandi)" }
   - id: "south-western"
     name: { "en": "South-western, Desia (Koraput, Rayagada, Nabarangpur)" }
-# The decks that need the alphabet: empty until the script decks are
-# written (see above).
-alphabet: []
+# The decks that need the alphabet: the three script decks (see above).
+alphabet:
+  - "or-script-letters"
+  - "or-script-vowel-signs"
+  - "or-script-conjuncts"
 units:
   # 1. The phrasebook, taught whole from the first lesson. or-first-words
   # joins this unit.
@@ -133,48 +134,58 @@ units:
   - decks: ["or-phrasebook", "or-first-words", "*"]
     words: 10
   # 2. The first word units.
-  - planned: { id: "or-sound-differences", grammar: "sound-differences", words: 10 }
+  - decks: ["or-sound-differences"]
+    words: 22
     listening_passages:
       - { id: "sound-pairs", text: { "en": "Pairs of words that differ in one sound, said slowly" } }
     reading_passages:
       - { id: "sound-pairs-list", text: { "en": "A list of word pairs with their readings" } }
-  - planned: { id: "or-questions", theme: "questions", words: 11 }
+  - decks: ["or-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "yes-or-no", text: { "en": "Short questions answered with yes and no" } }
     reading_passages:
       - { id: "question-cards", text: { "en": "Cards with who, what, where and when" } }
-  # or-addressing joins this unit.
-  - planned: { id: "or-pronouns", theme: "pronouns", words: 30 }
+  # or-addressing is not built yet; the three levels of you are in the
+  # notes of the pronoun cards.
+  - decks: ["or-pronouns", "*"]
+    words: 25
     listening_passages:
       - { id: "three-yous", text: { "en": "Speaking to a younger cousin, a friend and an elder: the three words for you" } }
     reading_passages:
       - { id: "who-to-call-what", text: { "en": "A short list of people and how to address them" } }
-  - planned: { id: "or-family", theme: "family", words: 25 }
+  - decks: ["or-family", "*"]
+    words: 27
     listening_passages:
       - { id: "family-photo", text: { "en": "Someone names the people in a family photo" } }
     reading_passages:
       - { id: "family-tree", text: { "en": "A family tree with its labels" } }
-  - planned: { id: "or-numbers-1-20", theme: "numbers-1-20", words: 20 }
+  - decks: ["or-numbers-1-20", "*"]
+    words: 21
     listening_passages:
       - { id: "phone-number", text: { "en": "Someone reads out a phone number" } }
     reading_passages:
       - { id: "price-tags", text: { "en": "Price tags on small things" } }
   # 3. The script, after the first six units (#554: skipped by a learner
-  # who already reads it). or-script-consonants and or-script-reading join
-  # the first; or-script-conjuncts joins the second.
-  - planned: { id: "or-script-vowels", grammar: "script-letters", words: 0 }
+  # who already reads it). The letters are one deck, the vowel signs with
+  # the marks and the digits another, and the conjuncts a third, which
+  # joins the second unit.
+  - decks: ["or-script-letters"]
+    words: 0
     listening_passages:
       - { id: "letter-names", text: { "en": "The vowels and consonants said in order" } }
     reading_passages:
       - { id: "first-signs", text: { "en": "Short words on shop signs, letter by letter" } }
-  - planned: { id: "or-script-vowel-signs", grammar: ["script-vowel-signs", "script-conjuncts"], words: 0 }
+  - decks: ["or-script-vowel-signs", "or-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "syllable-rows", text: { "en": "One consonant with each vowel sign, said in a row" } }
     reading_passages:
       - { id: "name-boards", text: { "en": "Name boards with joined letters, such as kṣa, and the nasal signs" } }
   # 4. The core: about 200 common words, most common first (by judgement
   # until the Wikipedia counts are written, #516).
-  - planned: { id: "or-about-me", theme: "about-me", words: 8 }
+  - decks: ["or-about-me", "*"]
+    words: 10
     listening_passages:
       - { id: "introducing-myself", text: { "en": "Someone says their name, home town and work" } }
     reading_passages:
@@ -241,7 +252,7 @@ units:
     reading_passages:
       - { id: "we-and-you", text: { "en": "A message to a group: we, all of us, and you" } }
   # Be: achi for being somewhere, aṭe or nothing for being something;
-  # nāhim̐ and nuhem̐ for their negatives.
+  # nāhĩ and nuhẽ for their negatives.
   - planned: { id: "or-grammar-be", grammar: ["be", "be-negative"], words: 0 }
     listening_passages:
       - { id: "who-and-where", text: { "en": "Saying who someone is and where they are, and who they are not" } }
@@ -394,7 +405,7 @@ units:
     milestone: "A1"
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences. or-grammar-negative follows the first unit: na before
-  # the verb, nāhim̐ after it, and the fused negative present, jāuni, "I do
+  # the verb, nāhĩ after it, and the fused negative present, jāuni, "I do
   # not go".
   - planned: { id: "or-daily-life", theme: "daily-life", words: 9 }
     listening_passages:
