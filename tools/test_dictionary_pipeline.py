@@ -1790,5 +1790,395 @@ class RelatedWordShapesTest(unittest.TestCase):
         self.assertEqual(df.prune(raw, batch_cfg())["derived"], ["casita", "casona"])
 
 
+# --- Tool PR 2: lower_map, word joiners, per-pos caps, tag keep, gloss form-of, vi sort, info-only forms ---
+
+def entries_pack(cfg, entries, d):
+    manifest, _ = db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, Path(d) / "p")
+    return manifest, dp.Pack(Path(d) / "p")
+
+
+class LowerMapTest(unittest.TestCase):
+    TR = {"I": "ı", "İ": "i"}
+
+    def cfg(self, **kw):
+        return {"search": {"strip_marks": False, "lowercase": True, "lower_map": self.TR, **kw}}
+
+    def test_fold_maps_before_lower_case(self):
+        cfg = self.cfg()
+        self.assertEqual(dl.fold("ISPARTA", cfg), "ısparta")
+        self.assertEqual(dl.fold("Işık", cfg), "ışık")
+        self.assertEqual(dl.fold("İstanbul", cfg), "istanbul")
+        self.assertEqual(dl.fold("ışık", cfg), "ışık")
+        # without the map Python's own lower case runs: I is i
+        plain = {"search": {"strip_marks": False, "lowercase": True}}
+        self.assertEqual(dl.fold("ISPARTA", plain), "isparta")
+
+    def test_words_map_too_and_a_language_without_the_key_is_unchanged(self):
+        self.assertEqual(dl.words("ISPARTA Işık İzmir", lower_map=self.TR), ["ısparta", "ışık", "izmir"])
+        self.assertEqual(dl.words("ISPARTA"), ["isparta"])
+        self.assertEqual(dl.word_options({"search": {}}), {})
+        self.assertEqual(dl.word_options(self.cfg()), {"lower_map": self.TR})
+
+    def test_the_block_matcher_uses_it(self):
+        cfg = batch_cfg(search={"lower_map": self.TR, "strip_marks": False}, examples={"block_words": ["ışık"]})
+        b = dl.Blocker(cfg)
+        self.assertIsNotNone(b.reason("Işık yandı.", "t"))
+        self.assertIsNotNone(b.reason("IŞIK yandı.", "t"))
+        self.assertIsNone(b.reason("Isık yandı.", "t"))
+
+    def test_config_check(self):
+        for bad in ({"lower_map": ["I"]}, {"lower_map": {"": "x"}}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(search=bad), "t")
+
+    def test_pack_manifest_carries_it_and_reader_and_validator_agree(self):
+        cfg = batch_cfg(search={"lower_map": self.TR, "strip_marks": False})
+        entries = [{"id": "ısparta#noun", "h": "ısparta", "p": "noun", "s": [{"g": "a city"}]},
+                   {"id": "Işık#noun", "h": "Işık", "p": "noun", "s": [{"g": "a name"}]}]
+        with tempfile.TemporaryDirectory() as d:
+            manifest, pack = entries_pack(cfg, entries, d)
+            self.assertEqual(manifest["search"]["lower_map"], self.TR)
+            self.assertEqual([pack.entry(r["n"])["h"] for r in pack.lookup("ISPARTA")], ["ısparta"])
+            self.assertEqual([pack.entry(r["n"])["h"] for r in pack.lookup("ışık")], ["Işık"])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+    def test_the_collation_maps_the_headword_too(self):
+        cfg = {"collation": {"alphabet": ["a", "b", "ı", "i", "j"]}, "search": {"lower_map": self.TR}}
+        col = dl.Collator(cfg)
+        self.assertLess(col.key("Işık"), col.key("ik"))      # I is ı, which sorts before i
+        plain = dl.Collator({"collation": cfg["collation"]})
+        self.assertGreater(plain.key("Işık"), plain.key("ik"))
+
+
+class WordJoinersTest(unittest.TestCase):
+    J = "׳״־'"
+
+    def test_joiners_stay_between_letters_only(self):
+        self.assertEqual(dl.words('צה"ל ג\'ינס', joiners=self.J + '"'), ['צה"ל', "ג'ינס"])
+        self.assertEqual(dl.words("a-b 'a b' a' a'b", joiners="'"), ["a", "b", "a", "b", "a", "a'b"])
+        self.assertEqual(dl.words("בית־ספר", joiners=self.J), ["בית־ספר"])
+        self.assertEqual(dl.words("ג׳ינס", joiners=self.J), ["ג׳ינס"])
+        self.assertEqual(dl.words("ג׳ינס"), ["ג", "ינס"])        # without the option: a separator as before
+
+    def test_options_from_the_config(self):
+        cfg = {"search": {"strip_marks": True, "lowercase": True, "word_joiners": ["׳", "'"], "drop_chars": ["‌"]}}
+        self.assertEqual(dl.word_options(cfg), {"zwnj": True, "joiners": "׳'"})
+
+    def test_block_word_does_not_hit_a_longer_word_that_holds_it(self):
+        cfg = batch_cfg(scripts=["HEBREW", "LATIN"], search={"word_joiners": ["'"], "strip_marks": False},
+                        examples={"block_words": ["אנס"]})
+        b = dl.Blocker(cfg)
+        self.assertIsNotNone(b.reason("הוא אנס אותה", "t"))
+        self.assertIsNone(b.reason("יש לו צ'אנס", "t"))
+        no_joiner = dl.Blocker(batch_cfg(scripts=["HEBREW", "LATIN"], search={"strip_marks": False},
+                                         examples={"block_words": ["אנס"]}))
+        self.assertIsNotNone(no_joiner.reason("יש לו צ'אנס", "t"))     # the old behaviour
+
+    def test_example_linking_matches_whole_words_with_joiners(self):
+        cfg = batch_cfg(scripts=["HEBREW", "LATIN"], search={"word_joiners": ["'", '"'], "strip_marks": False})
+        entries = [fake("ג'ינס", "noun"), fake("ג", "noun"), fake("צה\"ל", "noun")]
+        lk = dx.Linker(cfg, entries)
+        ws, _ = lk.tokens("קניתי ג'ינס חדשים של צה\"ל")
+        self.assertIn("ג'ינס", ws)
+        self.assertIn('צה"ל', ws)
+        self.assertEqual(set(lk.hits(ws)), {0, 2})
+
+    def test_config_check(self):
+        for bad in ({"word_joiners": "'"}, {"word_joiners": ["ab"]}, {"word_joiners": [1]}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(search=bad), "t")
+
+
+class TargetFirstAlternativeTest(unittest.TestCase):
+    def test_the_first_alternative_is_the_target(self):
+        cfg = batch_cfg(filters={"target_first_alternative": "\\"})
+        entries, report = dc.convert(cfg, [rec("casa"), form_of("cas", "casa\\casita")])
+        self.assertEqual(entries[0]["fm"], [["cas", []]])
+        self.assertEqual(report["skipped"][
+            "form-of target had alternatives: the first taken (filters.target_first_alternative)"]["count"], 1)
+
+    def test_alt_of_too_and_absent_key_is_unchanged(self):
+        alt = {"word": "cas", "pos": "noun", "forms": [],
+               "senses": [{"glosses": ["x"], "alt_of": [{"word": "casa\\b"}]}]}
+        entries, _ = dc.convert(batch_cfg(filters={"target_first_alternative": "\\"}), [rec("casa"), alt])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["cas"])
+        entries, report = dc.convert(batch_cfg(), [rec("casa"), alt])
+        self.assertNotIn("fm", entries[0])
+        self.assertIn("form not kept: its base word is not an entry", report["skipped"])
+
+    def test_config_check(self):
+        for bad in ("", 3, ["\\"]):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters={"target_first_alternative": bad}), "t")
+
+
+class MaxFormsByPosTest(unittest.TestCase):
+    def forms(self, n):
+        return [{"form": f"f{i}", "tags": ["x"]} for i in range(n)]
+
+    def test_the_pos_cap_overrides_the_global_one(self):
+        recs = [rec("a", pos="verb", forms=self.forms(30)), rec("b", pos="noun", forms=self.forms(30))]
+        entries, _ = dc.convert(batch_cfg(filters={"max_forms": 5, "max_forms_by_pos": {"verb": 20}}), recs)
+        got = {e["h"]: len(e["fm"]) for e in entries}
+        self.assertEqual(got, {"a": 20, "b": 5})
+
+    def test_without_the_key_the_global_cap_applies_and_a_big_cap_is_not_blocked(self):
+        entries, _ = dc.convert(batch_cfg(filters={"max_forms": 5}), [rec("a", pos="verb", forms=self.forms(30))])
+        self.assertEqual(len(entries[0]["fm"]), 5)
+        entries, _ = dc.convert(batch_cfg(filters={"max_forms": 5, "max_forms_by_pos": {"verb": 2000}}),
+                                [rec("a", pos="verb", forms=self.forms(1900))])
+        self.assertEqual(len(entries[0]["fm"]), 1900)
+
+    def test_a_big_table_builds_and_validates(self):
+        cfg = batch_cfg(filters={"max_forms": 5, "max_forms_by_pos": {"verb": 2000}})
+        entries, _ = dc.convert(cfg, [rec("a", pos="verb", forms=self.forms(1900))])
+        with tempfile.TemporaryDirectory() as d:
+            manifest, _ = entries_pack(cfg, entries, d)
+            self.assertEqual(manifest["counts"]["forms"], 1900)
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+    def test_config_check(self):
+        for bad in ({"verb": -1}, {"nope": 5}, {"verb": "x"}, ["verb"]):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters={"max_forms_by_pos": bad}), "t")
+
+
+class KeepSenseTagsTest(unittest.TestCase):
+    def sense(self, gloss, tags=(), raw=()):
+        return {"glosses": [gloss], "tags": list(tags), "raw_tags": list(raw)}
+
+    def test_only_senses_with_a_kept_tag_stay(self):
+        r = rec("x")
+        r["senses"] = [self.sense("mandarin only"), self.sense("canto", raw=["Cantonese"]),
+                       self.sense("both", tags=["colloquial", "Cantonese"])]
+        entries, report = dc.convert(batch_cfg(filters={"keep_sense_tags": ["Cantonese"]}), [r])
+        self.assertEqual([s["g"] for s in entries[0]["s"]], ["canto", "both"])
+        self.assertEqual(report["skipped"]["sense dropped: no tag of filters.keep_sense_tags"]["count"], 1)
+
+    def test_an_entry_with_no_such_sense_is_dropped_and_counted(self):
+        r = rec("x")
+        r["senses"] = [self.sense("mandarin only")]
+        entries, report = dc.convert(batch_cfg(filters={"keep_sense_tags": ["cantonese"]}), [r, rec("y")])
+        self.assertEqual(entries, [])
+        self.assertEqual(report["skipped"]["record dropped: no sense with a kept tag"]["count"], 2)
+
+    def test_the_tag_is_matched_as_a_word_like_dropped_tags(self):
+        r = rec("x")
+        r["senses"] = [self.sense("a", tags=["Hong-Kong-Cantonese"])]
+        entries, _ = dc.convert(batch_cfg(filters={"keep_sense_tags": ["cantonese"]}), [r])
+        self.assertEqual(len(entries), 1)
+
+    def test_a_form_of_sense_without_the_tag_makes_no_row(self):
+        fo = form_of("cas", "casa")
+        fo["senses"][0]["tags"] = ["cantonese"]
+        other = form_of("kasa", "casa")
+        entries, _ = dc.convert(batch_cfg(filters={"keep_sense_tags": ["cantonese"]}),
+                                [{**rec("casa"), "senses": [self.sense("h", tags=["cantonese"])]}, fo, other])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["cas"])
+
+    def test_the_tags_are_lower_cased_on_load_and_checked(self):
+        cfg = batch_cfg(filters={"keep_sense_tags": ["Cantonese"]})
+        dl.lowercase_tags(cfg)
+        self.assertEqual(cfg["filters"]["keep_sense_tags"], ["cantonese"])
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(batch_cfg(filters={"keep_sense_tags": "cantonese"}), "t")
+
+    def test_no_key_keeps_everything(self):
+        entries, _ = dc.convert(batch_cfg(), [rec("x")])
+        self.assertEqual(len(entries), 1)
+
+
+class GlossFormOfTest(unittest.TestCase):
+    RULE = {"pattern": r"^(.+?) of (\S+)$", "prefixes": ["third-person singular", "plural"]}
+
+    def convert(self, records, rules=None):
+        return dc.convert(batch_cfg(filters={"gloss_form_of": rules or [self.RULE]}), records)
+
+    def test_a_matching_gloss_becomes_a_form_row_with_its_description(self):
+        r = rec("halmom", gloss="third-person singular single-possession possessive of halom")
+        entries, report = self.convert([rec("halom"), r])
+        self.assertEqual([e["h"] for e in entries], ["halom"])
+        self.assertEqual(entries[0]["fm"], [["halmom", ["third-person singular single-possession possessive"]]])
+        self.assertIn("sense turned into a form row of its base word (filters.gloss_form_of; "
+                      "dropped later if the base word is not an entry)", report["skipped"])
+
+    def test_the_row_is_found_by_search(self):
+        cfg = batch_cfg(filters={"gloss_form_of": [self.RULE]})
+        entries, _ = dc.convert(cfg, [rec("halom"), rec("halmom", gloss="plural of halom")])
+        with tempfile.TemporaryDirectory() as d:
+            _, pack = entries_pack(cfg, entries, d)
+            hit = pack.lookup("halmom")
+            self.assertEqual([(r["via"], pack.entry(r["n"])["h"]) for r in hit], [("f", "halom")])
+            self.assertEqual(pack.entry(hit[0]["n"])["fm"], [["halmom", ["plural"]]])
+
+    def test_a_prefix_not_in_the_list_keeps_the_sense_as_it_is(self):
+        entries, _ = self.convert([rec("halom"), rec("x", gloss="diminutive of halom")])
+        self.assertEqual({e["h"] for e in entries}, {"halom", "x"})
+        self.assertNotIn("fm", entries[0])
+
+    def test_prefix_is_whole_words_and_case_insensitive(self):
+        entries, _ = self.convert([rec("halom"), rec("x", gloss="Plural of halom")])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["x"])
+        entries, _ = self.convert([rec("halom"), rec("y", gloss="pluralish of halom")])
+        self.assertEqual({e["h"] for e in entries}, {"halom", "y"})
+
+    def test_a_base_word_that_is_not_an_entry_drops_the_sense_and_counts(self):
+        entries, report = self.convert([rec("halmom", gloss="plural of nothere")])
+        self.assertEqual(entries, [])
+        self.assertEqual(report["skipped"]["form not kept: its base word is not an entry"]["count"], 1)
+
+    def test_other_senses_of_the_record_stay(self):
+        r = rec("halmom", gloss="plural of halom")
+        r["senses"].append({"glosses": ["a real meaning"]})
+        entries, _ = self.convert([rec("halom"), r])
+        by = {e["h"]: e for e in entries}
+        self.assertEqual([s["g"] for s in by["halmom"]["s"]], ["a real meaning"])
+        self.assertEqual([f[0] for f in by["halom"]["fm"]], ["halmom"])
+
+    def test_no_key_changes_nothing_and_bad_rules_are_refused(self):
+        entries, _ = dc.convert(batch_cfg(), [rec("halom"), rec("halmom", gloss="plural of halom")])
+        self.assertEqual(len(entries), 2)
+        for bad in ([{"pattern": "(["}], [{"pattern": "^(.+) of$"}],
+                    [{"pattern": "^(.+) of (.+)$", "prefixes": "x"}], {"a": 1}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters={"gloss_form_of": bad}), "t")
+
+
+class VietnameseSortTest(unittest.TestCase):
+    ALPHABET = list("aăâbcdđeêghiklmnoôơpqrstuưvxy")
+
+    def col(self):
+        return dl.Collator({"collation": {"alphabet": self.ALPHABET, "sort": "vi"}})
+
+    def test_letters_with_marks_are_their_own_letters(self):
+        c = self.col()
+        order = ["an", "ao", "ăn", "ân", "ba", "da", "dê", "đa", "ep", "êm", "ma", "on", "ôn", "ơn", "ua", "uy", "ưa"]
+        self.assertEqual(sorted(reversed(order), key=c.key), order)
+
+    def test_tones_break_ties_in_the_standard_order(self):
+        c = self.col()
+        tones = ["ma", "mà", "mả", "mã", "má", "mạ"]
+        self.assertEqual(sorted(reversed(tones), key=c.key), tones)
+        self.assertEqual(sorted(["ốc", "ộc", "ôn", "ốn"], key=c.key), ["ốc", "ộc", "ôn", "ốn"])
+        # a letter beats a tone: ă with a tone is still after plain a and before â
+        self.assertLess(c.key("ắn"), c.key("ân"))
+        self.assertLess(c.key("ao"), c.key("ắn"))
+
+    def test_decomposed_input_sorts_like_precomposed(self):
+        import unicodedata
+        c = self.col()
+        for w in ("ằn", "ộc", "Đức", "hoà", "ưởng"):
+            self.assertEqual(c.key(unicodedata.normalize("NFD", w))[:2], c.key(unicodedata.normalize("NFC", w))[:2])
+
+    def test_spaces_and_case_do_not_count(self):
+        c = self.col()
+        self.assertEqual(c.key("Ba Lô")[0], c.key("balô")[0])
+
+    def test_jump_letters(self):
+        c = self.col()
+        self.assertEqual([c.letter(w) for w in ("ằn", "ộc", "Đà", "ưa", "ba", "zoo", "1")],
+                         ["ă", "ô", "đ", "ư", "b", "#", "#"])
+
+    def test_the_mode_is_known_and_unknown_modes_are_still_refused(self):
+        self.assertIn("vi", dl.SORT_MODES)
+        cfg = batch_cfg()
+        cfg["collation"]["sort"] = "vi"
+        dl.check_config(cfg, "t")
+        cfg["collation"]["sort"] = "zz"
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(cfg, "t")
+
+    def test_pack_is_ordered_carries_the_sort_and_validates(self):
+        cfg = batch_cfg()
+        cfg["collation"] = {"alphabet": self.ALPHABET, "sort": "vi"}
+        heads = ["ơn", "ốc", "đa", "ba", "ân", "ăn", "an", "bà"]
+        entries = [{"id": f"{h}#noun", "h": h, "p": "noun", "s": [{"g": "x"}]} for h in heads]
+        with tempfile.TemporaryDirectory() as d:
+            manifest, pack = entries_pack(cfg, entries, d)
+            self.assertEqual(manifest["sort"], "vi")
+            self.assertEqual([pack.entry(n)["h"] for n in range(8)],
+                             ["an", "ăn", "ân", "ba", "bà", "đa", "ốc", "ơn"])
+            self.assertEqual([j["l"] for j in manifest["jump"]], ["a", "ă", "â", "b", "đ", "ô", "ơ"])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+
+class InfoOnlyFormsTest(unittest.TestCase):
+    def entries(self):
+        return [{"id": "书#noun", "h": "书", "p": "noun", "s": [{"g": "book"}],
+                 "fm": [["本", ["classifier"]], ["册", ["Classifier", "formal"]], ["書", ["traditional"]]]},
+                {"id": "本#noun", "h": "本", "p": "noun", "s": [{"g": "root"}]}]
+
+    def cfg(self, **flt):
+        return batch_cfg(scripts=["CJK", "LATIN"], filters=flt, search={"strip_marks": False})
+
+    def test_rows_stay_in_the_entry_but_have_no_index_key(self):
+        cfg = self.cfg(forms_info_only_tags=["classifier"])
+        dl.lowercase_tags(cfg)
+        with tempfile.TemporaryDirectory() as d:
+            manifest, pack = entries_pack(cfg, self.entries(), d)
+            self.assertEqual(manifest["search"]["forms_info_only_tags"], ["classifier"])
+            self.assertEqual(manifest["counts"]["forms"], 3)
+            book = next(pack.entry(n) for n in range(2) if pack.entry(n)["h"] == "书")
+            self.assertEqual([f[0] for f in book["fm"]], ["本", "册", "書"])
+            self.assertEqual(pack.lookup("册"), [])
+            self.assertEqual([(r["via"], pack.entry(r["n"])["h"]) for r in pack.lookup("書")], [("f", "书")])
+            # 本 is a headword of its own entry and is not also a form hit of 书
+            self.assertEqual([(r["via"], pack.entry(r["n"])["h"]) for r in pack.lookup("本")], [("h", "本")])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+    def test_the_validator_catches_a_pack_whose_index_disagrees(self):
+        cfg = self.cfg(forms_info_only_tags=["classifier"])
+        with tempfile.TemporaryDirectory() as d:
+            entries_pack(self.cfg(), self.entries(), d)          # built with every key
+            mpath = Path(d) / "p" / "manifest.json"
+            m = json.loads(mpath.read_text(encoding="utf-8"))
+            m["search"]["forms_info_only_tags"] = ["classifier"]
+            mpath.write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertTrue(any("index rows point at an entry that does not hold them" in x for x in err.items),
+                            err.items)
+
+    def test_no_key_has_no_manifest_key_and_indexes_every_form(self):
+        with tempfile.TemporaryDirectory() as d:
+            manifest, pack = entries_pack(self.cfg(), self.entries(), d)
+            self.assertNotIn("forms_info_only_tags", manifest["search"])
+            self.assertEqual([(r["via"], pack.entry(r["n"])["h"]) for r in pack.lookup("册")], [("f", "书")])
+
+    def test_sentences_are_not_linked_by_such_a_form(self):
+        cfg = self.cfg(forms_info_only_tags=["classifier"])
+        dl.lowercase_tags(cfg)
+        ents = [{"id": "书#noun", "h": "书", "p": "noun", "s": [{"g": "book"}], "fm": [["册", ["classifier"]]]}]
+        self.assertNotIn("册", dx.Linker(cfg, ents).form)
+        self.assertIn("册", dx.Linker(self.cfg(), ents).form)
+
+    def test_config_check(self):
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(batch_cfg(filters={"forms_info_only_tags": "classifier"}), "t")
+
+
+class BlockListBatch2Test(unittest.TestCase):
+    def setUp(self):
+        self.b = dl.Blocker(dl.load_config("es"))
+
+    def test_the_new_words_block_a_translation(self):
+        for text in ("He was naked.", "A nude painting.", "Chicken breasts.", "She was fondled.", "A virgin.",
+                     "He drowned.", "Cunnilingus."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+
+    def test_whole_words_only(self):
+        for text in ("A breast pocket.", "The nakedness of it.", "He fondly remembers.",
+                     "Virginia is a state.", "They drown slowly.", "A sexton rang the bell."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+    def test_known_overblocking_is_the_listed_words_themselves(self):
+        # Documented: these ordinary uses are blocked along with the rest.
+        for text in ("Virgin olive oil.", "The Virgin Mary.", "A naked eye.", "The sailor drowned at sea."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+
+
 if __name__ == "__main__":
     unittest.main()
