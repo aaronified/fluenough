@@ -998,6 +998,45 @@ class ScriptFormsTest(unittest.TestCase):
                 dl.check_config(self.cfg_with(bad), "test")
 
 
+class GlossMarkupTest(unittest.TestCase):
+    def test_noun_class_sample(self):
+        g = "third-person singular ([[Appendix:Swahili_noun_classes#M-wa class|m class_((I))]]) of -ngali"
+        self.assertEqual(dc.clean_gloss(g), "third-person singular (m class (I)) of -ngali")
+
+    def test_inflected_form_sample(self):
+        g = "[[Appendix:Swahili_noun_classes#Ki-vi class|ki class_((VII))]] inflected form of -a"
+        self.assertEqual(dc.clean_gloss(g), "ki class (VII) inflected form of -a")
+
+    def test_plain_link_and_category_link(self):
+        self.assertEqual(dc.clean_gloss("a [[house]] and [[:Category:x|a y]]"), "a house and a y")
+
+    def test_nested_links(self):
+        self.assertEqual(dc.clean_gloss("see [[a|[[b|c]]]] now"), "see c now")
+
+    def test_leftover_markup_is_dropped(self):
+        for g in ("half [[open link", "template {{x}} left", "stray }} here"):
+            self.assertIsNone(dc.clean_gloss(g))
+
+    def test_clean_gloss_is_untouched(self):
+        for g in ("to speak", "a  double  space kept", "(formal) hello; hi"):
+            self.assertEqual(dc.clean_gloss(g), g)
+
+    def test_sense_dropped_with_reason_and_pointer_counted(self):
+        cfg = dl.load_config("es")
+        rec = lambda w, gl: {"word": w, "pos": "noun", "senses": [{"glosses": [gl]}]}
+        entries, rep = dc.convert(cfg, [
+            rec("casa", "a [[house|home]]"),
+            rec("mesa", "broken [[link"),
+            rec("perros", "plural of perro"),
+        ])
+        by = {e["id"]: e for e in entries}
+        self.assertEqual(by["casa#noun"]["s"][0]["g"], "a home")
+        self.assertNotIn("mesa#noun", by)
+        self.assertEqual(rep["skipped"]["gloss holds unparsed markup"]["count"], 1)
+        self.assertEqual(rep["stats"]["senses_bare_form_pointer"], 1)
+        self.assertIn("perros#noun", by)
+
+
 class OtherScriptKeysTest(unittest.TestCase):
     """`hf` spellings are indexed as written and with their combining marks
     removed, for a language whose `strip_marks` is false (Hindustani)."""

@@ -47,6 +47,7 @@ class Skips:
     """Counts of what was dropped, by reason, with a few examples each."""
 
     def __init__(self) -> None:
+        self.bare_pointers = 0   # kept senses that only point at another word
         self.counts: Counter[str] = Counter()
         self.examples: dict[str, list[str]] = defaultdict(list)
 
@@ -58,6 +59,35 @@ class Skips:
     def report(self) -> dict:
         return {r: {"count": n, "examples": self.examples[r]}
                 for r, n in self.counts.most_common()}
+
+
+_WIKI_LINK = re.compile(r"\[\[([^\[\]]*)\]\]")
+_UNDERSCORE_PAREN = re.compile(r"_\(\(([^()]*)\)\)")
+_LEFTOVER_MARKUP = ("[[", "]]", "{{", "}}")
+_BARE_POINTER = re.compile(
+    r"^[^:;]{0,80}\b(?:form|plural|singular|participle|tense|diminutive|"
+    r"gerund|infinitive|person) of \S+$", re.IGNORECASE)
+
+
+def clean_gloss(gloss: str) -> str | None:
+    """A gloss without the source's wikitext residue, or None when markup is
+    left after cleaning (the sense is then dropped). Language-neutral. A gloss
+    with none of the residue is returned exactly as given."""
+    if any(m in gloss for m in _LEFTOVER_MARKUP) or "_((" in gloss:
+        prev = None
+        while prev != gloss:     # innermost links first, so nesting resolves
+            prev = gloss
+            gloss = _WIKI_LINK.sub(lambda m: m.group(1).split("|")[-1], gloss)
+        gloss = _UNDERSCORE_PAREN.sub(r" (\1)", gloss)
+        gloss = re.sub(r" {2,}", " ", gloss).strip()
+    if any(m in gloss for m in _LEFTOVER_MARKUP):
+        return None
+    return gloss
+
+
+def is_bare_pointer(gloss: str) -> bool:
+    """A gloss that is only a pointer such as "inflected form of -a"."""
+    return bool(_BARE_POINTER.match(gloss))
 
 
 def clean_etymology(text: str | None, word: str, lang_name: str, limit: int) -> str | None:
@@ -217,6 +247,12 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 skips.add("sense dropped: no gloss", word)
                 continue
             gloss = ": ".join(glosses[-2:]) if len(glosses) > 1 else glosses[0]
+            gloss = clean_gloss(gloss)
+            if not gloss:
+                skips.add("gloss holds unparsed markup", word)
+                continue
+            if is_bare_pointer(gloss):
+                skips.bare_pointers += 1
             sense = {"g": gloss[:300]}
             stags = [t for t in tags if t not in NOT_A_TAG]
             stags += [t for t in s.get("topics") or [] if isinstance(t, str) and t not in stags]
@@ -367,7 +403,8 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     stats = {"records_read": n_records, "entries": len(out),
              "form_rows_added_from_form_records": added,
              "form_records_already_in_table": already,
-             "form_records_unresolved": unresolved}
+             "form_records_unresolved": unresolved,
+             "senses_bare_form_pointer": skips.bare_pointers}
     if flt.get("script_forms"):
         # For native review: the source's spelling is kept as given, so some
         # other-script spellings carry vowel marks and some do not.
