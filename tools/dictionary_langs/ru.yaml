@@ -176,7 +176,10 @@ examples:
        "^(?:на|по|вы|за|об|у|ис|раз|пере)?сса(?:ть|л|ла|ли|ло|ться|к)",
        "^(?:вы|по|за|на|от)?дроч", "^(?:по|на|вы|у|за)?перд(?:еть|ел|ет|еж|уч|ун)",
        "^(?:вы|по|за|у|на|об|пере)?трах(?:ат|ну|ал|ае)",
-       "^херн", "^херов", "^херач"]
+       "^херн", "^херов", "^херач", "[a-z]"]
+  # `[a-z]` (above, searched after folding, so also upper case) drops every example
+  # whose Russian side holds a Latin letter: romanisation, source titles, English
+  # text in the Russian slot, brand names (wiki/Plan-Dictionary.md, owner 2026-12-04).
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary.
   block_phrases:
