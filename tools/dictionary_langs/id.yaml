@@ -1,0 +1,254 @@
+# The Indonesian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "id"
+name: "Indonesian"
+# Indonesian's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. A headword with a letter outside it is skipped
+# and listed. The extract holds no other-script spelling for Indonesian, so
+# `filters.script_forms` is not used. The `id` row is built on its own: the
+# Malay row (`ms`) is a separate language and is not mixed in.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Indonesian"
+    url: "https://kaikki.org/dictionary/Indonesian/kaikki.org-dictionary-Indonesian.jsonl"
+    lang_code: "id"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Indonesian"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ind"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Left out:
+  # proper nouns (`name`, 2,253), `prefix`, `suffix`, `infix`, `circumfix`,
+  # `character`, `symbol` and `root` (115 bound roots that exist only inside
+  # derived words). `classifier` is Indonesian's own measure-word class
+  # (buah, ekor, orang), as for Bengali.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    classifier: "clf"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags. Spanish's safety set,
+  # plus the regional and period tags the Indonesian extract uses for senses a
+  # learner of the standard language is not taught: `dialectal` (958 senses),
+  # `regional`, `Prokem` (the 1970s Jakarta secret slang), and the local-variety
+  # tags `Medan`, `Riau`, `Banten`, `Bima`, `Sumbawa`, `Borneo`, `West-Sumatra`
+  # and `West-Java`. `Jakarta` (colloquial Jakartan, the everyday informal
+  # register: gue, lu) is kept, shown with its tag. The extract has no `taboo`
+  # tag. A sense tag is compared in lower case (the converter lower-cases the
+  # source's tags), so every entry here is written in lower case.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "regional",
+                    "prokem", "medan", "riau", "banten", "bima", "sumbawa",
+                    "borneo", "west-sumatra", "west-java"]
+  # A form row with any of these tags is dropped. Spanish's table markers
+  # (`canonical` also drops the 7,100 rows that re-spell the headword with
+  # pronunciation marks, `bêrjalan`), and the abbreviation rows (`initialism`,
+  # `acronym`, `abbreviation`: 177 rows such as `B` for boron, a one-letter key
+  # that would send a search for `b` to one chemical element).
+  # `error-unrecognized-form` rows (a valid form the table tool could not tag:
+  # `ajar`'s `ajari`) are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "initialism", "acronym", "abbreviation"]
+  forms_in_script: true
+  # The comparative and superlative rows are written with their word
+  # (`lebih besar`, `paling besar`, 6,000 rows) and the plural of a few nouns
+  # with the marker `para` (`para Tunisia`): the particle is cut and the single
+  # word stays (`besar`). `& colloquial selak` is a table note, not a form.
+  form_strip:
+    - "^(?:lebih|paling|para) "
+    - "^&.*$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself, cutting the wrists), condoms, the word Tatoeba,
+  # e-mail addresses, links, and more than `max_digits` digits. Whole words after
+  # lower-casing (Indonesian has no accents in ordinary words), so every list is
+  # written in lower case. `block_patterns` are regular expressions searched in
+  # each such word, for stems (Indonesian is heavily affixed: `memperkosa`,
+  # `pemerkosaan`, `diperkosa` all hold `perkosa`).
+  #
+  # Left out on purpose, because they have an ordinary sense, are mild, or are
+  # everyday insults (the validator proves none of the words listed above is left
+  # in a shipped example; these are not blocked and may appear):
+  #   telanjang (naked), payudara (breast, anatomical), tetek (breast; also
+  #   `tetek bengek`, odds and ends), kelamin (also `jenis kelamin`, gender),
+  #   pantat and bokong (bottom), burung (bird, also penis slang), selangkangan
+  #   (crotch), testis, nafsu (appetite, desire), gairah (passion), selingkuh
+  #   (to cheat), pengaman (safety device, seat belt; also condom slang), karet (rubber), kontrasepsi (contraception),
+  #   tahi (also `tahi lalat`, mole), anjing and babi (dog, pig; also swearing),
+  #   asu, bajingan (rogue), brengsek, sialan, kampret, tolol, goblok, bego,
+  #   bodoh, dungu, idiot, gila (insults, mild), monyet (monkey; also a slur),
+  #   cina (China, Chinese; a slur only by tone), kafir (infidel; religious),
+  #   lesbi, lgbt, waria (neutral or self-chosen words), sipit, kampungan,
+  #   ndeso, udik, cebong (insults, mild), pelecehan (harassment), tenggelam
+  #   (to sink or drown; accident), gantung (to hang a thing) and hukuman mati
+  #   (the death penalty).
+  # Blocked although they have another sense (the examples lost are few):
+  # `seksi` (sexy, also a section of an office), `bugil` (naked, explicit),
+  # `wangy` (Internet slang for sexy, its only sense; a Wiktionary example said so
+  # in English only), `jalang` (a whore, also wild: `binatang jalang`), `bercinta` (to make love,
+  # also to be in love; a shipped Tatoeba sentence used it for sex), `coli` (masturbation, also
+  # E. coli), `mani` (semen), `homo` (a slur) and every word with the stem `seks`
+  # except `seksama` (careful).
+  max_digits: 4
+  block_words:
+      ["sex", "sexy", "sexi", "seksi", "bokep", "bokeb", "bugil", "porno", "pornos",
+       "penis", "vagina", "klitoris", "vulva", "zakar", "pelir", "kontol", "memek",
+       "pepek", "peju", "kemaluan", "dubur", "anus", "mani", "sperma", "toket",
+       "titit", "coli", "colmek", "sange", "ngaceng", "ereksi", "orgasme",
+       "ngentot", "entot", "entotin", "ngewe", "ngewek", "kondom", "kondomnya",
+       "bangsat", "keparat", "jancuk", "jancok", "diancuk", "dancok", "bacot",
+       "taik", "pantek", "pukimak", "puki", "cibai", "lancau", "bercinta", "wangy", "terwangy", "sewangy", "lonte", "sundal",
+       "sundel", "jalang", "jablay", "perek", "bispak", "pelacur", "germo",
+       "mucikari", "gigolo", "banci", "bencong", "homo", "keling", "negro",
+       "nigger", "nigga", "cokin", "suisid", "harakiri", "seppuku", "tatoeba"]
+  block_patterns:
+      ["^sex", "seks(?!ama)", "pornogra", "^porno", "masturb", "onani", "ejakul",
+       "orgasm", "ereksi", "perkosa", "pemerkosa", "setubuh", "senggama",
+       "sanggama", "cabul", "mesum", "birahi", "syahwat", "cumbu", "lacur",
+       "prostitu", "mucikari", "pedofil", "paedofil", "^inses", "kondom",
+       "kemaluan", "erotis", "erotik", "^sodomi", "^kontol", "^memek",
+       "^(?:ng|me|di|ke)?entot", "^(?:ber|per|mem?|pen?|di|ter)?zina",
+       "^bangsat", "^bercinta", "^suisid", "^bunuhdiri"]
+  # Regular expressions searched in the whole sentence (lower-cased, single
+  # spaces): self-harm phrases whose words are all ordinary (kill, hang,
+  # drown, burn or shoot oneself, cut one's wrists or veins, end one's life,
+  # want to die), and the intimate-contact phrases whose words are ordinary.
+  # `gantung`, `tenggelam` and `bakar` alone are left out (a thing hangs, a
+  # boat sinks, a cook grills); only with `diri` (oneself) are they blocked.
+  block_phrases:
+      ['\b\w*bunuh\w* (?:\w+ ){0,1}diri', '\b\w*gantung\w* (?:\w+ ){0,1}diri',
+       '\b\w*tenggelam\w* (?:\w+ ){0,1}diri', '\b\w*bakar\w* (?:\w+ ){0,1}diri',
+       '\b\w*(?:sayat|iris|potong|silet)\w* (?:\w+ ){0,2}(?:nadi|pergelangan)',
+       '\b\w*tembak\w* (?:\w+ ){0,2}(?:diri|kepala)\w* sendiri\b',
+       '\b\w*racun\w* (?:\w+ ){0,1}diri',
+       '\bmengakhiri (?:\w+ ){0,1}(?:hidup|nyawa)',
+       '\b(?:menghabisi|mencabut|mengambil|menghilangkan|merenggut) (?:\w+ ){0,2}nyawa\w* sendiri',
+       '\b(?:ingin|pengin) (?:\w+ ){0,1}mati\b',
+       '\b(?:tidak|tak|nggak|gak) (?:ingin|mau) hidup lagi', '\blebih baik (?:\w+ ){0,1}mati\b',
+       '\b(?:tidak|tak) peduli (?:\w+ ){0,3}(?:aku|saya) mati\b',
+       '\b(?:ber)?hubungan (?:intim|badan)', '\balat kelamin', '\borgan intim']
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["id"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA and no reading. tools/transcribe.py has an Indonesian engine
+# (`indonesian_ipa`), but Indonesian spelling does not say which `e` is the
+# schwa (ə) and which is the full vowel (ɛ, e), or which `o` is ɔ, and the
+# engine guesses (`planet` comes out `ˈplanət`; Wiktionary has `ˈplanɛt`).
+# Against Wiktionary's own pronunciation on 25,486 single-word nouns, verbs and
+# adjectives the engine's vowels differ, stress and the tie bar ignored, on
+# about 28 percent (18,268 agree). That is too many wrong sounds to ship, so
+# `engines.ipa` is omitted and the pack carries no pronunciation (owner rule:
+# never ship a wrong IPA; reported, 2026-12-04). The Latin headword is its own
+# reading, so `reading` is false.
+engines:
+  reading: false
+  variety: "No pronunciation is shipped: Indonesian spelling does not mark the schwa (ə) against the full e, so the app's engine would guess wrongly for about 28 percent of the words"
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "sekolah", id: "sekolah#noun", via: "h"}
+  - {query: "Sekolah", id: "sekolah#noun", via: "h"}
+  - {query: "makan", id: "makan#verb", via: "h"}
+  - {query: "selamat pagi", id: "selamat pagi#intj", via: "h"}
+  - {query: "dimakan", id: "makan#verb", via: "f"}
+  - {query: "buku-buku", id: "buku#noun", via: "f"}
+  - {query: "terbesar", id: "besar#adj", via: "f"}
+  - {query: "house", id: "rumah#noun", via: "g"}
+  - {query: "lunch", id: "makan siang#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # The 26 letters of the Latin alphabet in order; Indonesian has no letters of
+  # its own (ng, ny, kh and sy are digraphs for sounds but sort as their
+  # letters in Indonesian dictionaries).
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
