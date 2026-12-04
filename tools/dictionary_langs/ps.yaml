@@ -1,8 +1,7 @@
 # The Pashto dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
 # Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
 # as false). Tool data only: the app does not read it; it reads the pack the
-# tools build from it. Pashto is the second Arabic-script language of the
-# pipeline (Persian, `fa`, is built in parallel); this file is written on its own.
+# tools build from it.
 schema: 1
 language: "ps"
 name: "Pashto"
@@ -60,7 +59,7 @@ filters:
     num: "num"
     particle: "part"
     phrase: "phrase"
-  # Spanish's safety set, plus `dialectal` and `Wazirwola` (a regional
+  # Spanish's safety set, plus `dialectal` and `wazirwola` (lower case: the converter lower-cases a sense's tags before it compares; a regional
   # dialect, 3 senses): the app teaches Southern (Kandahar) Pashto and a
   # learner is not taught dialect-only senses. `Northern` and `Southern`
   # (14 senses, the two standard varieties) are kept and shown as tags. The
@@ -69,7 +68,7 @@ filters:
   # grammar or register and stay.
   drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
-                    "misspelling", "nonstandard", "dialectal", "Wazirwola"]
+                    "misspelling", "nonstandard", "dialectal", "wazirwola"]
   # Spanish's table markers; `romanization` rows are Latin and are dropped
   # twice over (here and by forms_in_script). `error-unrecognized-form` rows
   # (a valid form the table tool could not tag, 177 of them: kor's vocative
@@ -77,6 +76,11 @@ filters:
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical"]
   forms_in_script: true
+  # The adjective tables of a few entries (`غوره`) hold unfilled template
+  # arguments (`{{{3}}}وو`): a row with a brace is cut whole (an empty form is
+  # dropped). Only rows with a `{` are touched.
+  form_strip:
+    - "^.*\\{.*$"
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -128,7 +132,15 @@ examples:
   # burning (سوځ-) oneself, and oneself with "on the gallows" (په دار).
   block_phrases:
       ['(?:^| )ځان (?:\S+ ){0,2}وژ', '(?:^| )ځان (?:\S+ ){0,2}ډوب',
-       '(?:^| )ځان (?:\S+ ){0,2}سوځ', '(?:^| )ځان (?:\S+ ){0,3}په دار']
+       '(?:^| )ځان (?:\S+ ){0,2}سوځ', '(?:^| )ځان (?:\S+ ){0,3}په دار',
+       '^ښه يمه$']
+  # The last phrase drops one Wiktionary example (ښه's `ښه يمه`) whose English
+  # translation ships Wiktionary's IPA (`(/xə jəˈ.ma/, [χə jəˈ.ma])`): IPA only
+  # from the app's engines. Phrases see only letters (slashes and brackets are
+  # removed before they run) and the translation side is the shared English
+  # list, so a general IPA rule is not possible in a language config: tool
+  # change needed for ps (block an example whose translation holds `/.../` or
+  # `[...]` IPA). The other 12 examples hold no IPA.
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["af", "pk"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
