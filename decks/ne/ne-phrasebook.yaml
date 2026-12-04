@@ -9,7 +9,9 @@ cards:
   - id: "ne-0001"
     target: "नमस्ते"
     reading: "namaste"
-    ipa: "nəmaste"
+    ipa: "nʌmʌst̪e"
+    phonetic: "[nʌmʌst̪e]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["greeting"]
     phrasebook: true
@@ -20,7 +22,9 @@ cards:
   - id: "ne-0002"
     target: "शुभ प्रभात"
     reading: "śubha prabhāt"
-    ipa: "ʃubʰə prəbʰaːt"
+    ipa: "subʱʌ prʌbʱaːt̪"
+    phonetic: "[subʱʌ prʌbʱaːt̪]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["greeting"]
     phrasebook: true
@@ -32,7 +36,9 @@ cards:
   - id: "ne-0003"
     target: "शुभ सन्ध्या"
     reading: "śubha sandhyā"
-    ipa: "ʃubʰə sən̪d̪ʱjaː"
+    ipa: "subʱʌ sʌnd̪ʱjaː"
+    phonetic: "[subʱʌ sʌnd̪ʱjaː]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["greeting"]
     phrasebook: true
@@ -44,7 +50,9 @@ cards:
   - id: "ne-0004"
     target: "शुभ रात्री"
     reading: "śubha rātrī"
-    ipa: "ʃubʰə raːtri"
+    ipa: "subʱʌ raːt̪ri"
+    phonetic: "[subʱʌ raːt̪ri]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["greeting"]
     phrasebook: true
@@ -55,8 +63,10 @@ cards:
       - { word: "रात्री", base: "रात्री", reading: "rātrī" }
   - id: "ne-0005"
     target: "फेरि भेटौंला"
-    reading: "pheri bhetauṁlā"
-    ipa: "pʰeri bʰetəulaː"
+    reading: "pheri bheṭauṁlā"
+    ipa: "pʰeri bʱeʈʌũlaː"
+    phonetic: "[pʰeɾi bʱeʈʌũlaː]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["greeting"]
     phrasebook: true
@@ -64,22 +74,26 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "फेरि", base: "फेरि", reading: "pheri" }
-      - { word: "भेटौंला", base: "भेटौंला", reading: "bhetauṁlā" }
+      - { word: "भेटौंला", base: "भेटौंला", reading: "bheṭauṁlā" }
   - id: "ne-0006"
     target: "कृपया"
-    reading: "kṛpayā"
-    ipa: "krɪpəjaː"
+    reading: "kripayā"
+    ipa: "kripʌjaː"
+    phonetic: "[kripʌjaː]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["polite"]
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "कृपया", base: "कृपया", reading: "kṛpayā" }
+      - { word: "कृपया", base: "कृपया", reading: "kripayā" }
   - id: "ne-0007"
     target: "धन्यवाद"
     reading: "dhanyavād"
-    ipa: "d̪ʱənjəʋaːd̪"
+    ipa: "d̪ʱʌnjʌwaːd̪"
+    phonetic: "[d̪ʱʌnjʌwaːd̪]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["polite"]
     phrasebook: true
@@ -90,7 +104,9 @@ cards:
   - id: "ne-0008"
     target: "स्वागत छ"
     reading: "svāgat cha"
-    ipa: "səʋaːɡət t͡ʃʰə"
+    ipa: "swaːɡʌt̪ t͡sʰʌ"
+    phonetic: "[swaːɡʌt̪ t͡sʰʌ]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["polite", "doubtful"]
     phrasebook: true
@@ -101,7 +117,9 @@ cards:
   - id: "ne-0009"
     target: "माफ गर्नुहोस्"
     reading: "māph garnuhos"
-    ipa: "maːpʰ ɡərnuhos"
+    ipa: "maːpʰ ɡʌrnuɦos"
+    phonetic: "[maːpʰ ɡʌrnuɦos]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["polite"]
     phrasebook: true
@@ -113,7 +131,9 @@ cards:
   - id: "ne-0010"
     target: "सुन्नुहोस् है"
     reading: "sunnuhos hai"
-    ipa: "sunnuhos ɦɛ"
+    ipa: "sunnuɦos ɦʌi"
+    phonetic: "[sunnuɦos ɦʌi]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["polite", "doubtful"]
     phrasebook: true
@@ -125,7 +145,9 @@ cards:
   - id: "ne-0011"
     target: "मलाई बुझिनँ"
     reading: "malāī bujhinam̐"
-    ipa: "məlaːi bud͡ʑʱinə̃"
+    ipa: "mʌlaːi bud͡zʱinʌ̃"
+    phonetic: "[mʌlaːi bud͡zʱinʌ̃]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
@@ -137,7 +159,9 @@ cards:
   - id: "ne-0012"
     target: "मलाई नेपाली आउँदैन"
     reading: "malāī nepālī āũdaina"
-    ipa: "məlaːi nepaːli aːũdɛin"
+    ipa: "mʌlaːi nepaːli aːũd̪ʌinʌ"
+    phonetic: "[mʌlaːi nepaːli aːũd̪ʌinʌ]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
@@ -150,7 +174,9 @@ cards:
   - id: "ne-0013"
     target: "बिस्तारै बोल्नुहोस्"
     reading: "bistārai bolnuhos"
-    ipa: "bistaːrɛi bolnuhos"
+    ipa: "bist̪aːrʌi bolnuɦos"
+    phonetic: "[bist̪aːɾʌi bolnuɦos]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
@@ -161,8 +187,10 @@ cards:
       - { word: "बोल्नुहोस्", base: "बोल्नुहोस्", reading: "bolnuhos" }
   - id: "ne-0014"
     target: "तपाईं अंग्रेजी बोल्नुहुन्छ?"
-    reading: "tapāīm̐ aṅgrejī bolnuhunchha?"
-    ipa: "təpaːĩ əŋɡrɛd͡ʑi bolnuhunt͡ʃʰə"
+    reading: "tapāīṁ aṅgrejī bolnuhuncha?"
+    ipa: "t̪ʌpaːĩ ʌŋɡred͡zi bolnuɦunt͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩ ʌŋɡred͡zi bolnuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
@@ -170,11 +198,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "अंग्रेजी", base: "अंग्रेजी", reading: "aṅgrejī" }
-      - { word: "बोल्नुहुन्छ", base: "बोल्नुहुन्छ", reading: "bolnuhunchha" }
+      - { word: "बोल्नुहुन्छ", base: "बोल्नुहुन्छ", reading: "bolnuhuncha" }
   - id: "ne-0015"
     target: "तपाईं कस्तो हुनुहुन्छ?"
-    reading: "tapāīm̐ kasto hunuhunchha?"
-    ipa: "təpaːĩ kəsto hunuhunt͡ʃʰə"
+    reading: "tapāīṁ kasto hunuhuncha?"
+    ipa: "t̪ʌpaːĩ kʌst̪o ɦunuɦunt͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩ kʌst̪o ɦunuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["greeting"]
     phrasebook: true
@@ -182,11 +212,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "कस्तो", base: "कस्तो", reading: "kasto" }
-      - { word: "हुनुहुन्छ", base: "हुनुहुन्छ", reading: "hunuhunchha" }
+      - { word: "हुनुहुन्छ", base: "हुनुहुन्छ", reading: "hunuhuncha" }
   - id: "ne-0016"
     target: "म ठीक छु"
-    reading: "ma ṭhīk chhu"
-    ipa: "mə ʈʰik t͡ʃʰu"
+    reading: "ma ṭhīk chu"
+    ipa: "mʌ ʈʰik t͡sʰu"
+    phonetic: "[mʌ ʈʰik t͡sʰu]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["greeting"]
     phrasebook: true
@@ -194,22 +226,26 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "ठीक", base: "ठीक", reading: "ṭhīk" }
-      - { word: "छु", base: "छु", reading: "chhu" }
+      - { word: "छु", base: "छु", reading: "chu" }
   - id: "ne-0017"
     target: "तपाईंको नाम के हो?"
-    reading: "tapāīm̐ko nām ke ho?"
-    ipa: "təpaːĩko naːm ke ho"
+    reading: "tapāīṁko nām ke ho?"
+    ipa: "t̪ʌpaːĩko naːm ke ɦo"
+    phonetic: "[t̪ʌpaːĩko naːm ke ɦo]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "तपाईंको", base: "तपाईंको", reading: "tapāīm̐ko" }
+      - { word: "तपाईंको", base: "तपाईंको", reading: "tapāīṁko" }
   - id: "ne-0018"
     target: "मेरो नाम ... हो"
     reading: "mero nām ... ho"
-    ipa: "mero naːm ho"
+    ipa: "mero naːm ɦo"
+    phonetic: "[meɾo naːm ɦo]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
@@ -219,19 +255,23 @@ cards:
       - { word: "मेरो", base: "मेरो", reading: "mero" }
   - id: "ne-0019"
     target: "शौचालय कहाँ छ?"
-    reading: "śauchālaya kahām̐ cha?"
-    ipa: "ʃəut͡ʃʰaːləjə kəɦaːm̐ t͡ʃʰə"
+    reading: "śaucālaya kahām̐ cha?"
+    ipa: "sʌut͡saːlʌjʌ kʌɦãː t͡sʰʌ"
+    phonetic: "[sʌut͡saːlʌjʌ kʌɦãː t͡sʰʌ]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "शौचालय", base: "शौचालय", reading: "śauchālaya" }
+      - { word: "शौचालय", base: "शौचालय", reading: "śaucālaya" }
   - id: "ne-0020"
     target: "बचाउ!"
-    reading: "bachāu!"
-    ipa: "bət͡ʃʰaːu"
+    reading: "bacāu!"
+    ipa: "bʌt͡saːu"
+    phonetic: "[bʌt͡saːu]"
+    phonetic_source: "rules"
     pos: "phrase"
     tags: ["help"]
     phrasebook: true
@@ -239,4 +279,4 @@ cards:
       - { id: "n1", kind: "note" }
 
     bases:
-      - { word: "बचाउ", base: "बचाउ!", reading: "bachāu!" }
+      - { word: "बचाउ", base: "बचाउ!", reading: "bacāu!" }

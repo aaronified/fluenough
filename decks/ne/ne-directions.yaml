@@ -1,0 +1,250 @@
+schema: 1
+id: "ne-directions"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-2700"
+    target: "बाटो"
+    reading: "bāṭo"
+    ipa: "baːʈo"
+    phonetic: "[baːʈo]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बाटो हो।"
+        reading: "yo bāṭo ho."
+        ipa: "jo baːʈo ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बाटो", base: "बाटो", reading: "bāṭo" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2701"
+    target: "सडक"
+    reading: "saḍak"
+    ipa: "sʌɖʌk"
+    phonetic: "[sʌɽʌk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो सडक हो।"
+        reading: "yo saḍak ho."
+        ipa: "jo sʌɖʌk ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "सडक", base: "सडक", reading: "saḍak" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म सडकमा छु।"
+        reading: "ma saḍakmā chu."
+        ipa: "mʌ sʌɖʌkmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "सडकमा", base: "सडक", reading: "saḍak" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-2702"
+    target: "चोक"
+    reading: "cok"
+    ipa: "t͡sok"
+    phonetic: "[t͡sok]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चोक हो।"
+        reading: "yo cok ho."
+        ipa: "jo t͡sok ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चोक", base: "चोक", reading: "cok" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2703"
+    target: "राजमार्ग"
+    reading: "rājamārg"
+    ipa: "raːd͡zʌmaːrɡ"
+    phonetic: "[raːd͡zʌmaːrɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो राजमार्ग हो।"
+        reading: "yo rājamārg ho."
+        ipa: "jo raːd͡zʌmaːrɡ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "राजमार्ग", base: "राजमार्ग", reading: "rājamārg" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2704"
+    target: "दाहिने"
+    reading: "dāhine"
+    ipa: "d̪aːɦine"
+    phonetic: "[d̪aːɦine]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "दाहिने जानुहोस्।"
+        reading: "dāhine jānuhos."
+        ipa: "d̪aːɦine d͡zaːnuɦos"
+        bases:
+          - { word: "दाहिने", base: "दाहिने", reading: "dāhine" }
+          - { word: "जानुहोस्", base: "जानु", reading: "jānu" }
+  - id: "ne-2705"
+    target: "पूर्व"
+    reading: "pūrva"
+    ipa: "purwʌ"
+    phonetic: "[purwʌ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पूर्व हो।"
+        reading: "yo pūrva ho."
+        ipa: "jo purwʌ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पूर्व", base: "पूर्व", reading: "pūrva" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2706"
+    target: "पश्चिम"
+    reading: "paścim"
+    ipa: "pʌst͡sim"
+    phonetic: "[pʌst͡sim]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पश्चिम हो।"
+        reading: "yo paścim ho."
+        ipa: "jo pʌst͡sim ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पश्चिम", base: "पश्चिम", reading: "paścim" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2707"
+    target: "उत्तर"
+    reading: "uttar"
+    ipa: "ut̪t̪ʌr"
+    phonetic: "[ut̪t̪ʌr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो उत्तर हो।"
+        reading: "yo uttar ho."
+        ipa: "jo ut̪t̪ʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "उत्तर", base: "उत्तर", reading: "uttar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2708"
+    target: "दक्षिण"
+    reading: "dakṣiṇ"
+    ipa: "d̪ʌt͡sʰin"
+    phonetic: "[d̪ʌt͡sʰin]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो दक्षिण हो।"
+        reading: "yo dakṣiṇ ho."
+        ipa: "jo d̪ʌt͡sʰin ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "दक्षिण", base: "दक्षिण", reading: "dakṣiṇ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2709"
+    target: "नक्सा"
+    reading: "naksā"
+    ipa: "nʌksaː"
+    phonetic: "[nʌksaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो नक्सा हो।"
+        reading: "yo naksā ho."
+        ipa: "jo nʌksaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "नक्सा", base: "नक्सा", reading: "naksā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2710"
+    target: "सोजो"
+    reading: "sojo"
+    ipa: "sod͡zo"
+    phonetic: "[sod͡zo]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "बाटो सोजो छ।"
+        reading: "bāṭo sojo cha."
+        ipa: "baːʈo sod͡zo t͡sʰʌ"
+        bases:
+          - { word: "बाटो", base: "बाटो", reading: "bāṭo" }
+          - { word: "सोजो", base: "सोजो", reading: "sojo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-2711"
+    target: "बिसौनी"
+    reading: "bisaunī"
+    ipa: "bisʌuni"
+    phonetic: "[bisʌuni]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बिसौनी हो।"
+        reading: "yo bisaunī ho."
+        ipa: "jo bisʌuni ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बिसौनी", base: "बिसौनी", reading: "bisaunī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2712"
+    target: "केंद्र"
+    reading: "keṁdra"
+    ipa: "kẽd̪rʌ"
+    phonetic: "[kẽd̪rʌ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो केंद्र हो।"
+        reading: "yo keṁdra ho."
+        ipa: "jo kẽd̪rʌ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "केंद्र", base: "केंद्र", reading: "keṁdra" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }

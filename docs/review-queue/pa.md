@@ -4,6 +4,10 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
+| unit-level | wave 1 (pa-0031..pa-0326) | note | Ids used by this wave: pa-0031 to pa-0326, in the order sound-differences, tones, questions, pronouns, family, the script decks, then numbers-1-20; the English comparisons for each letter and sound (cut, bed, loch, sheep and so on) are the builder's: confirm they suit a learner from English | PA-100 | 2026-12-03 |
+| unit-level | wave 1 | ipa | Every reading and ipa comes from tools/transcribe.py pa. Check the engine's tone marks (˥˩ low, ˥ high) and its stress-free syllables on the tonal words (ਭਰਾ, ਭੂਆ, ਭਤੀਜਾ, ਭਰਜਾਈ, ਤੁਹਾਡਾ, ਪਹਿਲਾ), and the vowel before a silent ਹ in ਸ਼ਹਿਰ, ਬਹੁਤ, ਸਹੁਰਾ, ਵਹੁਟੀ | PA-100 | 2026-12-03 |
+| unit-level | wave 1 | example | Every example sentence is composed by the builder from words of the course; confirm each is natural, especially the plural and feminine agreements (ਮੇਰੀਆਂ ਤਿੰਨ ਭੈਣਾਂ ਹਨ), the polite and intimate you forms (ਤੂੰ ... ਹੈਂ, ਆਪ ... ਹੋ) and the possessive with a number (ਮੇਰੇ ਦੋ ਭਰਾ ਹਨ) | PA-100 | 2026-12-03 |
+| unit-level | wave 1 | shahmukhi | Shahmukhi spellings were taken from Wiktionary only where the page gave a plain spelling; those with diacritics (ਸੱਪ, ਗੱਲ, ਕੰਨ, ਦੁੱਧ, ਪੁੱਤਰ, ਦੂਜਾ, ਇਕੱਲਾ) or an odd glyph (ਕਾਲ਼ਾ), and the ones that looked wrong (ਤੇਰਾ, ਕਿਵੇਂ, ਕਿਹੜਾ) were left out. ਪੁੱਤ and ਉਹਨਾਂ were dropped for the same reason. Confirm the 66 spellings given, and that no card should carry one of the dropped words | PA-100 | 2026-12-03 |
 | pa-0044 | sound-differences | word | ਕਾਲ਼ਾ is written with ਲ਼ (nukta) from the dictionary, though everyday spelling is often ਕਾਲਾ; confirm which to teach, and its Shahmukhi spelling | PA-100 | 2026-12-03 |
 | pa-0031 | sound-differences | meaning | ਪਤਾ glossed 'address; whereabouts'; the dictionary also lists 'clue' and 'knowledge': confirm the gloss, and the note that ਮੈਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ is 'I don't know' | PA-100 | 2026-12-03 |
 | pa-0037 | sound-differences | meaning | ਗੱਲ glossed 'talk; matter; thing said' (the candidate list flagged the gloss); confirm | PA-100 | 2026-12-03 |
@@ -27,6 +31,7 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-0106 | family | word | ਬਾਪੂ glossed 'dad; father (informal)' (the candidate list flagged the gloss); confirm | PA-100 | 2026-12-03 |
 | pa-0113 | family | meaning | ਵਹੁਟੀ glossed 'wife; bride; young wife'; confirm the senses | PA-100 | 2026-12-03 |
 | pa-0125 | family | meaning | The note says ਭਤੀਜਾ is a brother's son only, with another word for a sister's son; confirm | PA-100 | 2026-12-03 |
+| unit-level | family | word | Dropped from the candidate list for want of a sure gloss or for register: ਦੋਹਤਾ, ਨਨਾਣ, ਪੇਕਾ, ਸਾਲਾ, ਬੀਬੀ; confirm whether any should return | PA-100 | 2026-12-03 |
 | pa-0321 | numbers-1-20 | word | ਸੋਲਾਂ written without the dot of ਸੋਲ਼ਾਂ (the dictionary headword); the note says so; confirm which to teach | PA-100 | 2026-12-03 |
 | pa-0324 | numbers-1-20 | note | The note says nineteen is built as 'one less than twenty'; confirm | PA-100 | 2026-12-03 |
 | pa-0314 | numbers-1-20 | ipa | The engine says nɔ̃ː for ਨੌਂ; check the vowel quality and nasalisation | PA-100 | 2026-12-03 |
@@ -130,3 +135,9 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-3013 | conjunctions | note | The note says ਕਿ differs from ਕੀ by its short vowel sign; check the claim | PA-W3 | 2026-12-03 |
 | pa-3005 | postpositions | note | The note says ਕੋਲ with a person says what they have with them; check | PA-W3 | 2026-12-03 |
 | pa-3004 | postpositions | note | The note gives ਘਰ ਦੇ ਉੱਤੇ as a longer form of ਘਰ ਉੱਤੇ; check | PA-W3 | 2026-12-03 |
+| unit-level | script-vowel-signs | note | Sign names (kannā, sihārī, bihārī, aunkaṛ, dulaiṅkaṛ, lāṅ, dulāṅ, hōṛā, kanauṛā, tippi, bindi, addak) are the builder's from the dictionary pages; confirm. Tippi, bindi and addak are taught through the words ਚੰਗਾ, ਹਾਂ, ਇੱਕ and ਵੱਡਾ, which are refs to earlier cards | PA-100 | 2026-12-03 |
+| unit-level | script-tone-spelling | note | The deck reuses nine tones cards as refs with a spelling note; confirm the rule as stated (low tone at the start for ਘ ਝ ਢ ਧ ਭ, high tone for ਹ after a vowel or after a breathy letter) | PA-100 | 2026-12-03 |
+| unit-level | script-shahmukhi-letters | shahmukhi | The Shahmukhi letters and the Gurmukhi equivalents are the builder's; ݨ (for ਣ) is said to be used by some writers, and ق (q) and ں and ھ as the aspirate mark are taught only in the notes or the digraph cards; confirm each note, and the letters said as ਸ ਜ਼ ਤ for the Arabic-origin ث ص ض ط ظ ذ | PA-100 | 2026-12-03 |
+| unit-level | script-shahmukhi-letters | tts | Shahmukhi decks are voiced with the Urdu voice (tts ur-PK), as Hindustani's Perso-Arabic decks are, since few devices have a Punjabi voice for it; confirm that is what a Shahmukhi reader should hear | PA-100 | 2026-12-03 |
+| unit-level | script-shahmukhi-shapes | shahmukhi | Shape groups list which letters share a shape, from standard descriptions of the Arabic script; check each group's note against Shahmukhi usage | PA-100 | 2026-12-03 |
+| unit-level | script-shahmukhi-reading | shahmukhi | The 24 words use the plain Shahmukhi spellings given by Wiktionary for the same Gurmukhi words; confirm each | PA-100 | 2026-12-03 |

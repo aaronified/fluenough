@@ -1,0 +1,226 @@
+schema: 1
+id: "ne-grammar-postpositions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-0540"
+    target: "आमा घरमा हुनुहुन्छ।"
+    reading: "āmā gharmā hunuhuncha."
+    ipa: "aːmaː ɡʱʌrmaː ɦunuɦunt͡sʰʌ"
+    phonetic: "[aːmaː ɡʱʌrmaː ɦunuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "आमा", ref: "ne-0118" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "घरलाई", reading: "gharlāī", kind: "form" }
+      - { id: "c2", word: "घरको", reading: "gharko", kind: "form" }
+  - id: "ne-0541"
+    target: "यो मेरो भाइको घर हो।"
+    reading: "yo mero bhāiko ghar ho."
+    ipa: "jo mero bʱaːiko ɡʱʌr ɦo"
+    phonetic: "[jo meɾo bʱaːiko ɡʱʌr ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "मेरो", base: "मेरो", reading: "mero" }
+      - { word: "भाइको", base: "भाइ", reading: "bhāi" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "हो", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "भाइलाई", reading: "bhāilāī", kind: "form" }
+      - { id: "c2", word: "भाइसँग", reading: "bhāisam̐ga", kind: "form" }
+  - id: "ne-0542"
+    target: "आमा बहिनीलाई चिया दिनुहुन्छ।"
+    reading: "āmā bahinīlāī ciyā dinuhuncha."
+    ipa: "aːmaː bʌɦinilaːi t͡sijaː d̪inuɦunt͡sʰʌ"
+    phonetic: "[aːmaː bʌɦinilaːi t͡sijaː d̪inuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "आमा", ref: "ne-0118" }
+      - { word: "बहिनीलाई", base: "बहिनी", reading: "bahinī" }
+      - { word: "चिया", ref: "ne-0127" }
+      - { word: "दिनुहुन्छ", base: "दिनु", reading: "dinu" }
+    confusables:
+      - { id: "c1", word: "बहिनीको", reading: "bahinīko", kind: "form" }
+      - { id: "c2", word: "बहिनीसँग", reading: "bahinīsam̐ga", kind: "form" }
+      - { id: "c3", word: "बहिनीमा", reading: "bahinīmā", kind: "form" }
+  - id: "ne-0543"
+    target: "म तिमीसँग जान्छु।"
+    reading: "ma timīsam̐ga jānchu."
+    ipa: "mʌ t̪imisʌ̃ɡʌ d͡zaːnt͡sʰu"
+    phonetic: "[mʌ t̪imisʌ̃ɡʌ d͡zaːnt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "तिमीसँग", base: "तिमी", reading: "timī" }
+      - { word: "जान्छु", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "तिमीलाई", reading: "timīlāī", kind: "form" }
+      - { id: "c2", word: "तिमीको", reading: "timīko", kind: "form" }
+  - id: "ne-0544"
+    target: "उहाँ हामीसँग हुनुहुन्छ।"
+    reading: "uhām̐ hāmīsam̐ga hunuhuncha."
+    ipa: "uɦãː ɦaːmisʌ̃ɡʌ ɦunuɦunt͡sʰʌ"
+    phonetic: "[uɦãː ɦaːmisʌ̃ɡʌ ɦunuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "हामीसँग", base: "हामी", reading: "hāmī" }
+      - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "हामीलाई", reading: "hāmīlāī", kind: "form" }
+      - { id: "c2", word: "हामीको", reading: "hāmīko", kind: "form" }
+  - id: "ne-0545"
+    target: "म आजदेखि नेपाली सिक्छु।"
+    reading: "ma ājdekhi nepālī sikchu."
+    ipa: "mʌ aːd͡zd̪ekʰi nepaːli sikt͡sʰu"
+    phonetic: "[mʌ aːd͡zd̪ekʰi nepaːli sikt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "आजदेखि", base: "आज", reading: "āj" }
+      - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+      - { word: "सिक्छु", base: "सिक्नु", reading: "siknu" }
+    confusables:
+      - { id: "c1", word: "आजसम्म", reading: "ājsamma", kind: "form" }
+      - { id: "c2", word: "आजमा", reading: "ājmā", kind: "form" }
+  - id: "ne-0546"
+    target: "म भोलिसम्म यहाँ छु।"
+    reading: "ma bholisamma yahām̐ chu."
+    ipa: "mʌ bʱolisʌmmʌ jʌɦãː t͡sʰu"
+    phonetic: "[mʌ bʱolisʌmmʌ jʌɦãː t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "भोलिसम्म", base: "भोलि", reading: "bholi" }
+      - { word: "यहाँ", ref: "ne-0133" }
+      - { word: "छु", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "भोलिदेखि", reading: "bholidekhi", kind: "form" }
+      - { id: "c2", word: "भोलिमा", reading: "bholimā", kind: "form" }
+  - id: "ne-0547"
+    target: "उनीहरू घरतिर जान्छन्।"
+    reading: "unīharū ghartira jānchan."
+    ipa: "uniɦʌru ɡʱʌrt̪irʌ d͡zaːnt͡sʰʌn"
+    phonetic: "[uniɦʌɾu ɡʱʌrt̪iɾʌ d͡zaːnt͡sʰʌn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उनीहरू", ref: "ne-0107" }
+      - { word: "घरतिर", base: "घर", reading: "ghar" }
+      - { word: "जान्छन्", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "घरमा", reading: "gharmā", kind: "form" }
+      - { id: "c2", word: "घरसम्म", reading: "gharsamma", kind: "form" }
+  - id: "ne-0548"
+    target: "यो चिया तपाईंलाई हो।"
+    reading: "yo ciyā tapāīṁlāī ho."
+    ipa: "jo t͡sijaː t̪ʌpaːĩlaːi ɦo"
+    phonetic: "[jo t͡sijaː t̪ʌpaːĩlaːi ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यो", base: "यो", reading: "yo" }
+      - { word: "चिया", ref: "ne-0127" }
+      - { word: "तपाईंलाई", base: "तपाईं", reading: "tapāīṁ" }
+      - { word: "हो", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "तपाईंको", reading: "tapāīṁko", kind: "form" }
+      - { id: "c2", word: "तपाईंसँग", reading: "tapāīṁsam̐ga", kind: "form" }
+  - id: "ne-0549"
+    target: "उसको नाम के हो?"
+    reading: "usko nām ke ho?"
+    ipa: "usko naːm ke ɦo"
+    phonetic: "[usko naːm ke ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उसको", base: "ऊ", reading: "ū" }
+      - { word: "नाम", ref: "ne-0129" }
+      - { word: "के", ref: "ne-0135" }
+      - { word: "हो", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "उसलाई", reading: "uslāī", kind: "form" }
+      - { id: "c2", word: "उसले", reading: "usle", kind: "form" }
+  - id: "ne-0550"
+    target: "तिम्रो घर कहाँ छ?"
+    reading: "timro ghar kahām̐ cha?"
+    ipa: "t̪imro ɡʱʌr kʌɦãː t͡sʰʌ"
+    phonetic: "[t̪imro ɡʱʌr kʌɦãː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिम्रो", base: "तिमी", reading: "timī" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "कहाँ", ref: "ne-0137" }
+      - { word: "छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "तिमीको", reading: "timīko", kind: "form" }
+      - { id: "c2", word: "तिम्री", reading: "timrī", kind: "form" }
+  - id: "ne-0551"
+    target: "म घरबाट आउँछु।"
+    reading: "ma gharbāṭa āũchu."
+    ipa: "mʌ ɡʱʌrbaːʈʌ aːũt͡sʰu"
+    phonetic: "[mʌ ɡʱʌrbaːʈʌ aːũt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "घरबाट", base: "घर", reading: "ghar" }
+      - { word: "आउँछु", base: "आउनु", reading: "āunu" }
+    confusables:
+      - { id: "c1", word: "घरमा", reading: "gharmā", kind: "form" }
+      - { id: "c2", word: "घरलाई", reading: "gharlāī", kind: "form" }
+  - id: "ne-0552"
+    target: "भाइ आमासँग घरमा छ।"
+    reading: "bhāi āmāsam̐ga gharmā cha."
+    ipa: "bʱaːi aːmaːsʌ̃ɡʌ ɡʱʌrmaː t͡sʰʌ"
+    phonetic: "[bʱaːi aːmaːsʌ̃ɡʌ ɡʱʌrmaː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "भाइ", ref: "ne-0120" }
+      - { word: "आमासँग", base: "आमा", reading: "āmā" }
+      - { word: "घरमा", base: "घर", reading: "ghar" }
+      - { word: "छ", base: "हुनु", reading: "hunu" }
+    confusables:
+      - { id: "c1", word: "आमालाई", reading: "āmālāī", kind: "form" }
+      - { id: "c2", word: "आमाको", reading: "āmāko", kind: "form" }
