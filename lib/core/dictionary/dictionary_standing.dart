@@ -51,10 +51,10 @@ class DictionaryStanding {
 
   /// The cards of the decks that spell [entry]'s headword, or its other-script
   /// headword: where a deck's notes and examples for the word come from.
-  List<Card> cardsOf(DictionaryEntry entry) => <Card>[
+  List<Card> cardsOf(DictionaryEntry entry) => <Card>{
     for (final spelling in <String>{entry.headword, ...entry.otherForms})
       ...?_cardsOf[nfc(spelling)],
-  ];
+  }.toList();
 
   /// The standing of [entry]: the best of its spellings', or null when it is
   /// in no deck.

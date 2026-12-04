@@ -84,10 +84,12 @@ void main() {
     usePhone(tester);
     await pumpScreen(
       tester,
-      Column(
-        children: <Widget>[
-          for (final level in MasteryLevel.values) StatusPill(level: level),
-        ],
+      Scaffold(
+        body: Column(
+          children: <Widget>[
+            for (final level in MasteryLevel.values) StatusPill(level: level),
+          ],
+        ),
       ),
     );
     final l10n = l10nOf(tester);
@@ -123,7 +125,10 @@ void main() {
     expect(find.text(l10n.wordsEntryMeanings), findsOneWidget);
     expect(find.textContaining('child; boy'), findsOneWidget);
     expect(find.text('The boy plays.'), findsWidgets);
-    expect(find.text(l10n.wordsEntryOrigin), findsOneWidget);
+    expect(
+      find.text(l10n.wordsEntryOrigin, skipOffstage: false),
+      findsOneWidget,
+    );
   });
 
   testWidgets('an entry that is not in the pack says so', (tester) async {
