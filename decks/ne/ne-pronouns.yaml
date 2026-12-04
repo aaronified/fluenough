@@ -1,0 +1,550 @@
+schema: 1
+id: "ne-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1100"
+    target: "तिमी"
+    reading: "timī"
+    ipa: "t̪imi"
+    phonetic: "[t̪imi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1101"
+    target: "तँ"
+    reading: "tam̐"
+    ipa: "t̪ʌ̃"
+    phonetic: "[t̪ʌ̃]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1102"
+    target: "ऊ"
+    reading: "ū"
+    ipa: "u"
+    phonetic: "[u]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1103"
+    target: "उनी"
+    reading: "unī"
+    ipa: "uni"
+    phonetic: "[uni]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1104"
+    target: "वहाँ"
+    reading: "vahām̐"
+    ipa: "wʌɦãː"
+    phonetic: "[wʌɦãː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1105"
+    target: "यो"
+    reading: "yo"
+    ipa: "jo"
+    phonetic: "[jo]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पानी हो।"
+        reading: "yo pānī ho."
+        ipa: "jo paːni ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "यो घर हो।"
+        reading: "yo ghar ho."
+        ipa: "jo ɡʱʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1106"
+    target: "त्यो"
+    reading: "tyo"
+    ipa: "t̪jo"
+    phonetic: "[t̪jo]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "त्यो पानी हो।"
+        reading: "tyo pānī ho."
+        ipa: "t̪jo paːni ɦo"
+        bases:
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "त्यो घर हो।"
+        reading: "tyo ghar ho."
+        ipa: "t̪jo ɡʱʌr ɦo"
+        bases:
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1107"
+    target: "यी"
+    reading: "yī"
+    ipa: "ji"
+    phonetic: "[ji]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1108"
+    target: "ती"
+    reading: "tī"
+    ipa: "t̪i"
+    phonetic: "[t̪i]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1109"
+    target: "तिम्रो"
+    reading: "timro"
+    ipa: "t̪imro"
+    phonetic: "[t̪imro]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "तिम्रो", base: "तिमी", reading: "timī" }
+    examples:
+      - target: "तिम्रो नाम के हो?"
+        reading: "timro nām ke ho?"
+        ipa: "t̪imro naːm ke ɦo"
+        bases:
+          - { word: "तिम्रो", base: "तिमी", reading: "timī" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "तिम्रो घर हो।"
+        reading: "timro ghar ho."
+        ipa: "t̪imro ɡʱʌr ɦo"
+        bases:
+          - { word: "तिम्रो", base: "तिमी", reading: "timī" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1110"
+    target: "तेरो"
+    reading: "tero"
+    ipa: "t̪ero"
+    phonetic: "[t̪eɾo]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "तेरो", base: "तँ", reading: "tam̐" }
+    examples:
+      - target: "तेरो नाम के हो?"
+        reading: "tero nām ke ho?"
+        ipa: "t̪ero naːm ke ɦo"
+        bases:
+          - { word: "तेरो", base: "तँ", reading: "tam̐" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "तेरो घर हो।"
+        reading: "tero ghar ho."
+        ipa: "t̪ero ɡʱʌr ɦo"
+        bases:
+          - { word: "तेरो", base: "तँ", reading: "tam̐" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1111"
+    target: "हाम्रो"
+    reading: "hāmro"
+    ipa: "ɦaːmro"
+    phonetic: "[ɦaːmro]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हाम्रो", ref: "ne-0106" }
+    examples:
+      - target: "हाम्रो घर हो।"
+        reading: "hāmro ghar ho."
+        ipa: "ɦaːmro ɡʱʌr ɦo"
+        bases:
+          - { word: "हाम्रो", base: "हामी", reading: "hāmī" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "हाम्रो पानी हो।"
+        reading: "hāmro pānī ho."
+        ipa: "ɦaːmro paːni ɦo"
+        bases:
+          - { word: "हाम्रो", base: "हामी", reading: "hāmī" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1112"
+    target: "तपाईंको"
+    reading: "tapāīṁko"
+    ipa: "t̪ʌpaːĩko"
+    phonetic: "[t̪ʌpaːĩko]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "तपाईंको", ref: "ne-0104" }
+    examples:
+      - target: "तपाईंको नाम के हो?"
+        reading: "tapāīṁko nām ke ho?"
+        ipa: "t̪ʌpaːĩko naːm ke ɦo"
+        bases:
+          - { word: "तपाईंको", base: "तपाईं", reading: "tapāīṁ" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "तपाईंको घर हो।"
+        reading: "tapāīṁko ghar ho."
+        ipa: "t̪ʌpaːĩko ɡʱʌr ɦo"
+        bases:
+          - { word: "तपाईंको", base: "तपाईं", reading: "tapāīṁ" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1113"
+    target: "उसको"
+    reading: "usko"
+    ipa: "usko"
+    phonetic: "[usko]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उसको", base: "ऊ", reading: "ū" }
+    examples:
+      - target: "उसको नाम के हो?"
+        reading: "usko nām ke ho?"
+        ipa: "usko naːm ke ɦo"
+        bases:
+          - { word: "उसको", base: "ऊ", reading: "ū" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "उसको घर हो।"
+        reading: "usko ghar ho."
+        ipa: "usko ɡʱʌr ɦo"
+        bases:
+          - { word: "उसको", base: "ऊ", reading: "ū" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1114"
+    target: "यसको"
+    reading: "yasko"
+    ipa: "jʌsko"
+    phonetic: "[jʌsko]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यसको", base: "यो", reading: "yo" }
+    examples:
+      - target: "यसको नाम के हो?"
+        reading: "yasko nām ke ho?"
+        ipa: "jʌsko naːm ke ɦo"
+        bases:
+          - { word: "यसको", base: "यो", reading: "yo" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1115"
+    target: "त्यसको"
+    reading: "tyasko"
+    ipa: "t̪jʌsko"
+    phonetic: "[t̪jʌsko]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "त्यसको", base: "त्यो", reading: "tyo" }
+    examples:
+      - target: "त्यसको नाम के हो?"
+        reading: "tyasko nām ke ho?"
+        ipa: "t̪jʌsko naːm ke ɦo"
+        bases:
+          - { word: "त्यसको", base: "त्यो", reading: "tyo" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1116"
+    target: "उहाँहरूको"
+    reading: "uhām̐harūko"
+    ipa: "uɦãːɦʌruko"
+    phonetic: "[uɦãːɦʌɾuko]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "उहाँहरूको", ref: "ne-0105" }
+    examples:
+      - target: "उहाँहरूको घर हो।"
+        reading: "uhām̐harūko ghar ho."
+        ipa: "uɦãːɦʌruko ɡʱʌr ɦo"
+        bases:
+          - { word: "उहाँहरूको", base: "उहाँ", reading: "uhām̐" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1117"
+    target: "मलाई"
+    reading: "malāī"
+    ipa: "mʌlaːi"
+    phonetic: "[mʌlaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मलाई", ref: "ne-0103" }
+    examples: []
+  - id: "ne-1118"
+    target: "तिमीलाई"
+    reading: "timīlāī"
+    ipa: "t̪imilaːi"
+    phonetic: "[t̪imilaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिमीलाई", base: "तिमी", reading: "timī" }
+    examples: []
+  - id: "ne-1119"
+    target: "तपाईंलाई"
+    reading: "tapāīṁlāī"
+    ipa: "t̪ʌpaːĩlaːi"
+    phonetic: "[t̪ʌpaːĩlaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "तपाईंलाई", ref: "ne-0104" }
+    examples: []
+  - id: "ne-1120"
+    target: "हामीलाई"
+    reading: "hāmīlāī"
+    ipa: "ɦaːmilaːi"
+    phonetic: "[ɦaːmilaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हामीलाई", ref: "ne-0106" }
+    examples: []
+  - id: "ne-1121"
+    target: "तँलाई"
+    reading: "tam̐lāī"
+    ipa: "t̪ʌ̃laːi"
+    phonetic: "[t̪ʌ̃laːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "तँलाई", base: "तँ", reading: "tam̐" }
+    examples: []
+  - id: "ne-1122"
+    target: "उसलाई"
+    reading: "uslāī"
+    ipa: "uslaːi"
+    phonetic: "[uslaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उसलाई", base: "ऊ", reading: "ū" }
+    examples: []
+  - id: "ne-1123"
+    target: "यसलाई"
+    reading: "yaslāī"
+    ipa: "jʌslaːi"
+    phonetic: "[jʌslaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यसलाई", base: "यो", reading: "yo" }
+    examples: []
+  - id: "ne-1124"
+    target: "त्यसलाई"
+    reading: "tyaslāī"
+    ipa: "t̪jʌslaːi"
+    phonetic: "[t̪jʌslaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "त्यसलाई", base: "त्यो", reading: "tyo" }
+    examples: []
+  - id: "ne-1125"
+    target: "मैले"
+    reading: "maile"
+    ipa: "mʌile"
+    phonetic: "[mʌile]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "मैले", ref: "ne-0103" }
+    examples: []
+  - id: "ne-1126"
+    target: "तिमीले"
+    reading: "timīle"
+    ipa: "t̪imile"
+    phonetic: "[t̪imile]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिमीले", base: "तिमी", reading: "timī" }
+    examples: []
+  - id: "ne-1127"
+    target: "तपाईंले"
+    reading: "tapāīṁle"
+    ipa: "t̪ʌpaːĩle"
+    phonetic: "[t̪ʌpaːĩle]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "तपाईंले", ref: "ne-0104" }
+    examples: []
+  - id: "ne-1128"
+    target: "हामीले"
+    reading: "hāmīle"
+    ipa: "ɦaːmile"
+    phonetic: "[ɦaːmile]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हामीले", ref: "ne-0106" }
+    examples: []
+  - id: "ne-1129"
+    target: "उसले"
+    reading: "usle"
+    ipa: "usle"
+    phonetic: "[usle]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उसले", base: "ऊ", reading: "ū" }
+    examples: []
+  - id: "ne-1130"
+    target: "यसले"
+    reading: "yasle"
+    ipa: "jʌsle"
+    phonetic: "[jʌsle]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "यसले", base: "यो", reading: "yo" }
+    examples: []
+  - id: "ne-1131"
+    target: "त्यसले"
+    reading: "tyasle"
+    ipa: "t̪jʌsle"
+    phonetic: "[t̪jʌsle]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "त्यसले", base: "त्यो", reading: "tyo" }
+    examples: []
+  - id: "ne-1132"
+    target: "आफ्नो"
+    reading: "āphno"
+    ipa: "aːpʰno"
+    phonetic: "[aːpʰno]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आफ्नो घर हो।"
+        reading: "āphno ghar ho."
+        ipa: "aːpʰno ɡʱʌr ɦo"
+        bases:
+          - { word: "आफ्नो", base: "आफ्नो", reading: "āphno" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1133"
+    target: "केही"
+    reading: "kehī"
+    ipa: "keɦi"
+    phonetic: "[keɦi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1134"
+    target: "सबै"
+    reading: "sabai"
+    ipa: "sʌbʌi"
+    phonetic: "[sʌbʌi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []

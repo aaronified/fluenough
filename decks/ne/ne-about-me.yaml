@@ -1,0 +1,172 @@
+schema: 1
+id: "ne-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1400"
+    target: "उमेर"
+    reading: "umer"
+    ipa: "umer"
+    phonetic: "[umer]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मेरो उमेर हो।"
+        reading: "yo mero umer ho."
+        ipa: "jo mero umer ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मेरो", base: "मेरो", reading: "mero" }
+          - { word: "उमेर", base: "उमेर", reading: "umer" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1401"
+    target: "देश"
+    reading: "deś"
+    ipa: "d̪es"
+    phonetic: "[d̪es]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मेरो देश हो।"
+        reading: "yo mero deś ho."
+        ipa: "jo mero d̪es ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मेरो", base: "मेरो", reading: "mero" }
+          - { word: "देश", base: "देश", reading: "deś" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1402"
+    target: "शहर"
+    reading: "śahar"
+    ipa: "sʌɦʌr"
+    phonetic: "[sʌɦʌr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "म शहरमा छु।"
+        reading: "ma śaharmā chu."
+        ipa: "mʌ sʌɦʌrmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "शहरमा", base: "शहर", reading: "śahar" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+      - target: "यो शहर हो।"
+        reading: "yo śahar ho."
+        ipa: "jo sʌɦʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "शहर", base: "शहर", reading: "śahar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1403"
+    target: "भाषा"
+    reading: "bhāṣā"
+    ipa: "bʱaːsaː"
+    phonetic: "[bʱaːsaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो नेपाली भाषा हो।"
+        reading: "yo nepālī bhāṣā ho."
+        ipa: "jo nepaːli bʱaːsaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "भाषा", base: "भाषा", reading: "bhāṣā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1404"
+    target: "नेपाली"
+    reading: "nepālī"
+    ipa: "nepaːli"
+    phonetic: "[nepaːli]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "म नेपाली हुँ।"
+        reading: "ma nepālī hũ."
+        ipa: "mʌ nepaːli ɦũ"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "हुँ", base: "हुनु", reading: "hunu" }
+      - target: "तपाईं नेपाली हुनुहुन्छ?"
+        reading: "tapāīṁ nepālī hunuhuncha?"
+        ipa: "t̪ʌpaːĩ nepaːli ɦunuɦunt͡sʰʌ"
+        bases:
+          - { word: "तपाईं", base: "तपाईं", reading: "tapāīṁ" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1405"
+    target: "परिचय"
+    reading: "paricaya"
+    ipa: "pʌrit͡sʌjʌ"
+    phonetic: "[pʌɾit͡sʌjʌ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "राम्रो परिचय।"
+        reading: "rāmro paricaya."
+        ipa: "raːmro pʌrit͡sʌjʌ"
+        bases:
+          - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
+          - { word: "परिचय", base: "परिचय", reading: "paricaya" }
+  - id: "ne-1406"
+    target: "जन्मदिन"
+    reading: "janmadin"
+    ipa: "d͡zʌnmʌd̪in"
+    phonetic: "[d͡zʌnmʌd̪in]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "आज मेरो जन्मदिन हो।"
+        reading: "āj mero janmadin ho."
+        ipa: "aːd͡z mero d͡zʌnmʌd̪in ɦo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "मेरो", base: "मेरो", reading: "mero" }
+          - { word: "जन्मदिन", base: "जन्मदिन", reading: "janmadin" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1407"
+    target: "थर"
+    reading: "thar"
+    ipa: "t̪ʰʌr"
+    phonetic: "[t̪ʰʌr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मेरो थर हो।"
+        reading: "yo mero thar ho."
+        ipa: "jo mero t̪ʰʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मेरो", base: "मेरो", reading: "mero" }
+          - { word: "थर", base: "थर", reading: "thar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }

@@ -11,193 +11,231 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
+# Units 1 to 35 (to the A1 mark) are written. Every other unit is planned,
+# so the course teaches each as "Coming" until its deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Nepali.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks (letters, conjuncts, accent marks).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "ne-path"
 language: "ne"
-description: "Nepali: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Nepali: the planned path to B1. Units to A1 written."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "ne-script-letters"
+  - "ne-script-conjuncts"
+  - "ne-script-accent-marks"
 units:
   - decks: ["ne-phrasebook", "ne-first-words", "*"]
     words: 39
-  - planned: { id: "ne-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["ne-sound-differences"]
+    words: 28
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Nepali showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Nepali showing sound differences" } }
-  - planned: { id: "ne-questions", theme: "questions", words: 12 }
+  - decks: ["ne-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Nepali on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Nepali on the theme yes, no and questions" } }
-  - planned: { id: "ne-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["ne-pronouns", "*"]
+    words: 35
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Nepali on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Nepali on the theme pronouns and people words" } }
-  - planned: { id: "ne-family", theme: "family", words: 27 }
+  - decks: ["ne-family", "*"]
+    words: 29
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Nepali on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Nepali on the theme family" } }
-  - planned: { id: "ne-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["ne-numbers-1-20", "*"]
+    words: 17
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Nepali on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Nepali on the theme numbers 1 to 20" } }
-  - planned: { id: "ne-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["ne-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Nepali showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Nepali showing devanagari letters" } }
-  - planned: { id: "ne-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["ne-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Nepali showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Nepali showing conjunct letters" } }
-  - planned: { id: "ne-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["ne-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Nepali showing accent marks" } }
     reading_passages:
       - { id: "script-accent-marks-text", text: { "en": "A short written text in Nepali showing accent marks" } }
-  - planned: { id: "ne-about-me", theme: "about-me", words: 8 }
+  - decks: ["ne-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Nepali on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Nepali on the theme talking about yourself" } }
-  - planned: { id: "ne-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["ne-everyday-verbs", "*"]
+    words: 34
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Nepali on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Nepali on the theme everyday verbs" } }
-  - planned: { id: "ne-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["ne-adverbs", "*"]
+    words: 39
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Nepali on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Nepali on the theme adverbs" } }
-  - planned: { id: "ne-quantities", theme: "quantities", words: 33 }
+  - decks: ["ne-quantities", "*"]
+    words: 35
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Nepali on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Nepali on the theme quantities" } }
-  - planned: { id: "ne-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["ne-grammar-be-verb", "ne-grammar-be-verb-sentences"]
+    words: 0
+    grammar: ["be-verb"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Nepali showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Nepali showing be verb" } }
-  - planned: { id: "ne-describing", theme: "describing", words: 43 }
+  - decks: ["ne-describing", "*"]
+    words: 43
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Nepali on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Nepali on the theme describing things and feelings" } }
-  - planned: { id: "ne-time", theme: "time", words: 19 }
+  - decks: ["ne-time", "*"]
+    words: 19
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Nepali on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Nepali on the theme time" } }
-  - planned: { id: "ne-location", theme: "location", words: 15 }
+  - decks: ["ne-location", "*"]
+    words: 13
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Nepali on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Nepali on the theme location" } }
-  - planned: { id: "ne-grammar-postpositions", grammar: ["postpositions"] }
+  - decks: ["ne-grammar-postpositions", "ne-grammar-postpositions-sentences"]
+    words: 0
+    grammar: ["postpositions"]
     listening_passages:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Nepali showing postpositions" } }
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Nepali showing postpositions" } }
-  - planned: { id: "ne-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["ne-more-verbs", "*"]
+    words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Nepali on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Nepali on the theme more verbs" } }
-  - planned: { id: "ne-work", theme: "work", words: 21 }
+  - decks: ["ne-work", "*"]
+    words: 21
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Nepali on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Nepali on the theme work" } }
-  - planned: { id: "ne-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["ne-numbers-big", "*"]
+    words: 13
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Nepali on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Nepali on the theme tens and big numbers" } }
-  - planned: { id: "ne-food", theme: "food", words: 69 }
+  - decks: ["ne-food", "*"]
+    words: 57
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Nepali on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Nepali on the theme food" } }
-  - planned: { id: "ne-grammar-gender-agreement", grammar: ["gender-agreement"] }
+  - decks: ["ne-grammar-gender-agreement", "ne-grammar-gender-agreement-sentences"]
+    words: 0
+    grammar: ["gender-agreement"]
     listening_passages:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Nepali showing gender agreement" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Nepali showing gender agreement" } }
-  - planned: { id: "ne-groceries", theme: "groceries", words: 17 }
+  - decks: ["ne-groceries", "*"]
+    words: 16
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Nepali on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Nepali on the theme groceries" } }
-  - planned: { id: "ne-market", theme: "market", words: 8 }
+  - decks: ["ne-market", "*"]
+    words: 8
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Nepali on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Nepali on the theme market" } }
-  - planned: { id: "ne-directions", theme: "directions", words: 13 }
+  - decks: ["ne-directions", "*"]
+    words: 13
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Nepali on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Nepali on the theme directions" } }
-  - planned: { id: "ne-grammar-present", grammar: ["present-tense"] }
+  - decks: ["ne-grammar-present", "ne-grammar-present-sentences"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Nepali showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Nepali showing present tense" } }
-  - planned: { id: "ne-transport", theme: "transport", words: 9 }
+  - decks: ["ne-transport", "*"]
+    words: 9
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Nepali on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Nepali on the theme transport" } }
-  - planned: { id: "ne-body", theme: "body", words: 30 }
+  - decks: ["ne-body", "*"]
+    words: 30
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Nepali on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Nepali on the theme body" } }
-  - planned: { id: "ne-places", theme: "places", words: 46 }
+  - decks: ["ne-places", "*"]
+    words: 46
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Nepali on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Nepali on the theme places" } }
-  - planned: { id: "ne-things", theme: "things", words: 42 }
+  - decks: ["ne-things", "*"]
+    words: 42
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Nepali on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Nepali on the theme things" } }
-  - planned: { id: "ne-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["ne-grammar-imperatives", "ne-grammar-imperatives-sentences"]
+    words: 0
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Nepali showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Nepali showing imperative" } }
-  - planned: { id: "ne-home", theme: "home", words: 21 }
+  - decks: ["ne-home", "*"]
+    words: 18
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Nepali on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Nepali on the theme home" } }
-  - planned: { id: "ne-clothes", theme: "clothes", words: 28 }
+  - decks: ["ne-clothes", "*"]
+    words: 18
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Nepali on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Nepali on the theme clothes" } }
-  - planned: { id: "ne-animals", theme: "animals", words: 32 }
+  - decks: ["ne-animals", "*"]
+    words: 32
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Nepali on the theme animals" } }
     reading_passages:
