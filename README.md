@@ -171,7 +171,7 @@ below is written from `decks/index.json` each time the decks change.
 
 | Language | Family | Subfamily | Scripts | Level reached |
 |---|---|---|---|---|
-| Afrikaans | Indo-European | Germanic | Latin | in progress |
+| Afrikaans | Indo-European | Germanic | Latin | A1 |
 | American Sign Language | Sign language | French Sign Language | SignWriting | in progress |
 | Arabic | Afro-Asiatic | Semitic | Arabic | in progress |
 | Aramaic (Imperial) | Afro-Asiatic | Semitic | Hebrew | in progress |
@@ -189,7 +189,7 @@ below is written from `decks/index.json` each time the decks change.
 | Classical Greek | Indo-European | Hellenic | Greek | in progress |
 | Classical Sanskrit | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Dutch | Indo-European | Germanic | Latin | in progress |
+| Dutch | Indo-European | Germanic | Latin | A1 |
 | Egyptian | Afro-Asiatic | Egyptian | Egyptian hieroglyphs | in progress |
 | Esperanto | Constructed | Romance | Latin | in progress |
 | Filipino | Austronesian | Malayo-Polynesian | Latin | in progress |
@@ -258,7 +258,7 @@ below is written from `decks/index.json` each time the decks change.
 | Toki Pona | Constructed | None | Latin, Sitelen pona | B1 |
 | Tulu | Dravidian | South | Kannada | in progress |
 | Turkish | Turkic | Oghuz | Latin | in progress |
-| Ukrainian | Indo-European | Slavic | Cyrillic | in progress |
+| Ukrainian | Indo-European | Slavic | Cyrillic | A1 |
 | Vedic Sanskrit | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Vietnamese | Austroasiatic | Vietic | Latin | in progress |
 | Yiddish | Indo-European | Germanic | Hebrew | in progress |
