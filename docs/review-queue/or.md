@@ -116,6 +116,11 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-1205 | quantities | example | ମୋତେ ଅଧା ଚା ଦିଅନ୍ତୁ for half a tea; confirm the wording | OR-wave2 | 2026-12-04 |
 | or-1209 | quantities | example | ଘରେ ଚଉଠ ପାଣି ଅଛି and ମୋତେ ଚଉଠ ଦିଅନ୍ତୁ for a quarter; confirm they are natural | OR-wave2 | 2026-12-04 |
 | or-1206 | quantities | example | ଦେଢ଼ ବର୍ଷ and the Wiktionary spelling with ଢ଼; confirm | OR-wave2 | 2026-12-04 |
+| or-1629 | more-verbs | word | ଥାକିବା was replaced by ରହିବା (stem ରହ) as the verb to stay, from the architect's knowledge; confirm ରହିବା is the everyday word and the examples are natural | OR-wave2 | 2026-12-04 |
+| or-1631 | more-verbs | word | The headword is spelled ଗାଧୋଇବା, with the variant ଗାଧେଇବା named in the note; confirm the usual spelling | OR-wave2 | 2026-12-04 |
+| or-1148 | adverbs | example | ମୁଁ ସହର ତକ ଯାଉଛି for I am going as far as the city; confirm it is natural, and that ଯାଏ is the usual word with ତକ also heard | OR-wave2 | 2026-12-04 |
+| or-1117 | adverbs | example | ମାତ୍ର after the word it limits, as in ଏହା ଦୁଇ ଟଙ୍କା ମାତ୍ର and ସେ ପିଲା ମାତ୍ର; confirm the position and that both are natural | OR-wave2 | 2026-12-04 |
+| or-1133 | adverbs | note | The note explains ସବୁଠି as ସବୁ with the ending ଠି, in a place, as in ଏଠି; confirm the analysis | OR-wave2 | 2026-12-04 |
 | or-1214 | quantities | example | ମୁଠାଏ and ଆଞ୍ଜୁଳାଏ for a fistful and a handful, from one Wiktionary example; confirm | OR-wave2 | 2026-12-04 |
 | or-1217 | quantities | note | The note says a flock or herd of animals or birds; confirm | OR-wave2 | 2026-12-04 |
 | or-1304 | describing | example | ମୋ ଭଉଣୀ ପତଳା for my sister is thin; confirm it is not rude | OR-wave2 | 2026-12-04 |
@@ -159,3 +164,4 @@ Course-wide and unit-level doubts, in the older table.
 | describing | describing | Not written: ବଡ଼ and ଭଲ (the first words), ନୂତନ, ବୁରା, ତୀକ୍ଷ୍ଣ, ଅନ୍ଧ, ବଧିର, ମୂକ, ଯୁବକ, ଦୀର୍ଘ, ପଚା, ଆଧୁନିକ and ଚିକ୍କଣ; colours are in the adjectives unit | OR-wave2 | 2026-12-04 |
 | time | time | Not written: ସନ୍ଧ୍ୟା (named in the note of ସଞ୍ଜ), the months, the seasons, ଯୁଗ and ଦିବସ, and the clock-time construction; ଆଜି, ଗତକାଲି and କାଲି are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
 | location | location | Not written: ବାମ and ଡାହାଣ (the directions unit), କୂଳ, and ଦୂର and ନିକଟ (the describing unit, where they come first); the examples use only people, a house, a village and a city, since the things unit comes later | OR-wave2 | 2026-12-04 |
+| unit-level | time | The word ସମୟ (time) is not taught yet; ବେଳ is taught first and the notes and examples avoid ସମୟ, though it may be the more usual word in some uses; confirm the order | OR-wave2 | 2026-12-04 |
