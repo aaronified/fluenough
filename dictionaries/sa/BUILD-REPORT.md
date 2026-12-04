@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 20.9 s | 80.7 MB |
-| convert | 6.0 s | 333.9 MB |
-| link examples | 3.8 s | 319.4 MB |
-| normalise | 2.7 s | 320.4 MB |
-| validate entries | 0.6 s | 20.6 MB |
-| build | 5.6 s | 312.6 MB |
+| fetch (streams the dump) | 21.0 s | 80.5 MB |
+| convert | 6.9 s | 333.6 MB |
+| link examples | 3.8 s | 318.2 MB |
+| normalise | 2.8 s | 320.4 MB |
+| validate entries | 0.6 s | 20.8 MB |
+| build | 5.7 s | 312.6 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 3380782 bytes in 21 files; largest file {'name': 'e0007.jsonl.gz', 'bytes': 259055}.
-* By part (bytes): {'e': 2465102, 'i': 735076, 'NOTICE.md': 2409, 'manifest.json': 19233, 'g': 158622, 'LICENSE.txt': 340}.
+* Pack: 3376337 bytes in 21 files; largest file {'name': 'e0007.jsonl.gz', 'bytes': 258643}.
+* By part (bytes): {'e': 2460657, 'i': 735076, 'NOTICE.md': 2409, 'manifest.json': 19233, 'g': 158622, 'LICENSE.txt': 340}.
 
 ## Coverage (entries with the field)
 
@@ -42,12 +42,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ex` | 32 | 0.3% |
 | `ety` | 9255 | 90.2% |
 | `rel` | 832 | 8.1% |
-| senses with an example | 288 of 25439 | 1.1% |
+| senses with an example | 221 of 25439 | 0.9% |
 | senses with tags | 6263 of 25439 | 24.6% |
 | senses with synonyms | 616 of 25439 | 2.4% |
-| entries with any example (sense or Tatoeba) | 258 | 2.5% |
+| entries with any example (sense or Tatoeba) | 215 | 2.1% |
 
-Examples: {'pairs_read': 134, 'pairs_blocked': 0, 'pairs_blocked_by_reason': {}, 'pairs_in_length_range': 53, 'pairs_linked_to_an_entry': 33, 'links_dropped_translation_does_not_say_the_gloss': 55, 'entries': 10255, 'entries_sensitive_without_tatoeba': 13, 'entries_with_tatoeba_examples': 32, 'entries_with_a_wiktionary_sense_example': 230, 'entries_with_any_example': 258, 'share_entries_with_any_example': 0.0252, 'entries_by_number_of_tatoeba_examples': {'1': 24, '2': 7, '3': 1}}
+Examples: {'pairs_read': 134, 'pairs_blocked': 0, 'pairs_blocked_by_reason': {}, 'pairs_in_length_range': 53, 'pairs_linked_to_an_entry': 33, 'links_dropped_translation_does_not_say_the_gloss': 55, 'entries': 10255, 'entries_sensitive_without_tatoeba': 13, 'entries_with_tatoeba_examples': 32, 'entries_with_a_wiktionary_sense_example': 186, 'entries_with_any_example': 215, 'share_entries_with_any_example': 0.021, 'entries_by_number_of_tatoeba_examples': {'1': 24, '2': 7, '3': 1}}
 
 Links to words the pack lacks, dropped: 5879.
 
@@ -56,13 +56,13 @@ Links to words the pack lacks, dropped: 5879.
 * 71805: form dropped: not in the language's script (e.g. विश्व  stem, víśva, no-table-tags, sa-decl-adj-mfn, a-stem)
 * 552: form not kept: its base word is not an entry (e.g. त -> ते, अस्मद् -> अ॒स्म, युष्मद् -> यु॒ष्म, राजा -> राज॑न्, पिता -> पि॒तृ)
 * 533: record dropped: headword not in the language's script (e.g. ભારત, ભારત, คุณ, ភូមិ, ពុទ្ធ)
+* 173: example dropped: a blocked word, link or number (e.g. ज, ज, ज, ज, ज)
 * 43: record dropped: no usable sense (e.g. गर्भावस्था, पद, बुध्न, शत, श्रीणति)
 * 40: sense dropped: tagged rare (e.g. पद, पद, पद, पद, पद)
 * 24: sense dropped: no gloss (e.g. गर्भावस्था, प्रतिनिधित्व, स्वर्णकार, हीर, कत्थति)
 * 8: sense dropped: tagged misspelling (e.g. बुध्न, श्रीणति, धारित, छत्रक, छत्रक)
 * 5: sense dropped: tagged derogatory (e.g. म्लेच्छ, म्लेच्छ, पुद्गल, शिश्नदेव, शिश्नदेव)
 * 4: sense dropped: tagged archaic (e.g. सृष्टि, सृष्टि, खण्ड, रिख्)
-* 3: example dropped: a blocked word, link or number (e.g. यभति, समर्थ, भी)
 * 2: sense dropped: tagged vulgar (e.g. कुक्कुर, सर्दिगृदि)
 
 ## Not covered by the engines
