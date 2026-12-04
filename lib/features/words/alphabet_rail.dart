@@ -238,7 +238,8 @@ class _AlphabetRailState extends State<AlphabetRail> {
                     duration: fade,
                     child: GestureDetector(
                       behavior: HitTestBehavior.opaque,
-                      onTapDown: (d) => _start(d.localPosition.dy - 8, railHeight),
+                      onTapDown: (d) =>
+                          _start(d.localPosition.dy - 8, railHeight),
                       onTapUp: (_) => _end(),
                       onTapCancel: _end,
                       onVerticalDragStart: (d) =>
@@ -262,7 +263,9 @@ class _AlphabetRailState extends State<AlphabetRail> {
                               color: _dragging
                                   ? scheme.surfaceContainerHigh
                                   : null,
-                              borderRadius: BorderRadius.circular(AppRadii.chip),
+                              borderRadius: BorderRadius.circular(
+                                AppRadii.chip,
+                              ),
                             ),
                             child: ExcludeSemantics(
                               child: Column(
@@ -270,7 +273,9 @@ class _AlphabetRailState extends State<AlphabetRail> {
                                   for (final (i, s) in widget.sections.indexed)
                                     Expanded(
                                       child: _Cell(
-                                        text: thin && i % 3 != 0 ? '·' : s.letter,
+                                        text: thin && i % 3 != 0
+                                            ? '·'
+                                            : s.letter,
                                         active: i == index,
                                       ),
                                     ),

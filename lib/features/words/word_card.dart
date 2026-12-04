@@ -209,7 +209,10 @@ class _PosChip extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     return Container(
-      padding: const EdgeInsetsDirectional.symmetric(horizontal: 7, vertical: 1),
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: 7,
+        vertical: 1,
+      ),
       decoration: BoxDecoration(
         border: Border.all(color: scheme.outlineVariant),
         borderRadius: BorderRadius.circular(AppRadii.mark),
