@@ -1,176 +1,204 @@
-# Spot check: Hungarian dictionary, version 2026-12-04
+# Spot check: Hungarian dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 35155. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. ablaka (noun)
-Source page: https://en.wiktionary.org/wiki/ablaka#Hungarian
-1. third-person singular single-possession possessive of ablak
-Forms (20): ablaka (nominative singular); ablakát (accusative singular); ablakának (dative singular); ablakával (instrumental singular); ablakáért (causal-final singular); ablakává (singular translative) ...
+## 1. atyaúristen (noun)
+Source page: https://en.wiktionary.org/wiki/atyaúristen#Hungarian
+1. God, the Father, the Lord (lifestyle, religion)
+2. Lord and Savior (in the workplace, or in the field of an art or science: a person with particularly great power or significant influence) (figuratively, humorous)
+Forms (51): atyaúristenek (plural); atyaúristen (nominative singular); atyaúristenek (nominative plural); atyaúristent (accusative singular); atyaúristeneket (accusative plural); atyaúristennek (dative singular) ...
 
-## 2. amfora (noun)
-Source page: https://en.wiktionary.org/wiki/amfora#Hungarian
-1. amphora
-   - [Tatoeba #5461626, maaster] Mi a különbség a metafora és az amfora között? / What is the difference between a metaphor and an amphora?
-Forms (52): amforák (plural); amfora (nominative singular); amforák (nominative plural); amforát (accusative singular); amforákat (accusative plural); amforának (dative singular) ...
+## 2. átlag (noun)
+Source page: https://en.wiktionary.org/wiki/átlag#Hungarian
+1. average (the arithmetic mean) (mathematics, sciences)
+2. average (any measure of central tendency, especially any mean, the median, or the mode) (mathematics, sciences, statistics)
+   - [Tatoeba #2306143, Aleksandro40] Naponta átlag két órát tanulok angolul. / I study English two hours a day on an average.
+   - [Tatoeba #4441708, Tarsolyos] Ez az átlag. / That's the average.
+   - [Tatoeba #10613854, kiseva33] Tom alacsonyabb az átlagnál. / Tom is shorter than average.
+Forms (51): átlagok (plural); átlag (nominative singular); átlagok (nominative plural); átlagot (accusative singular); átlagokat (accusative plural); átlagnak (dative singular) ...
 
-## 3. állja a szavát (verb)
-Source page: https://en.wiktionary.org/wiki/állja_a_szavát#Hungarian
-1. to abide by one's promise, to be as good as one's word (to be faithful to a promise one has made) (idiomatic)
-   - [Tatoeba #9302472, kiseva33] Ő soha nem állja a szavát. / He never keeps his word.
-   - [Tatoeba #4941096, maaster] Tomi mindig állja a szavát. / Tom always keeps his word.
-   - [Tatoeba #4381816, bandeirante] Állja a szavát. / He keeps his word.
+## 3. bagolytanya (noun)
+Source page: https://en.wiktionary.org/wiki/bagolytanya#Hungarian
+1. owlery
+Forms (51): bagolytanyák (plural); bagolytanya (nominative singular); bagolytanyák (nominative plural); bagolytanyát (accusative singular); bagolytanyákat (accusative plural); bagolytanyának (dative singular) ...
 
-## 4. átkozott (adv)
-Source page: https://en.wiktionary.org/wiki/átkozott#Hungarian
-1. synonym of átkozottul (“terribly”) (not-comparable)
+## 4. bolyong (verb)
+Source page: https://en.wiktionary.org/wiki/bolyong#Hungarian
+1. to wander, ramble, roam (to move without purpose or specified destination) (intransitive)
+   - [Tatoeba #4191616, bandeirante] Egy órán keresztül bolyongtam, amíg aztán rájöttem, merre kell menni. / I spent an hour wandering before I realised which way I needed to go.
+Forms (162): bolyongok (error-unrecognized-form indefinite informal second-person singular); bolyongasz (error-unrecognized-form formal indefinite second-person-semantically singular third-person); bolyongasz (error-unrecognized-form indefinite singular third-person); bolyong (error-unrecognized-form first-person indefinite plural); bolyongunk (error-unrecognized-form indefinite informal plural second-person); bolyongotok (error-unrecognized-form formal indefinite plural second-person-semantically third-person) ...
 
-## 5. belépődíj (noun)
-Source page: https://en.wiktionary.org/wiki/belépődíj#Hungarian
-1. admission, cover, cover charge (the cost or fee associated with attendance or entry)
-Forms (52): belépődíjak (plural); belépődíj (nominative singular); belépődíjak (nominative plural); belépődíjat (accusative singular); belépődíjakat (accusative plural); belépődíjnak (dative singular) ...
+## 5. családfánk (noun)
+Source page: https://en.wiktionary.org/wiki/családfánk#Hungarian
+1. first-person plural single-possession possessive of családfa
+Forms (20): családfánk (nominative singular); családfánkat (accusative singular); családfánknak (dative singular); családfánkkal (instrumental singular); családfánkért (causal-final singular); családfánkká (singular translative) ...
 
-## 6. dobostorta (noun)
-Source page: https://en.wiktionary.org/wiki/dobostorta#Hungarian
-1. Dobos torte, a Hungarian cake made from six layers of vanilla sponge cake, each saturated with chocolate butter-cream icing, and topped with wedges of caramel-glaze.
-Forms (51): dobostorták (plural); dobostorta (nominative singular); dobostorták (nominative plural); dobostortát (accusative singular); dobostortákat (accusative plural); dobostortának (dative singular) ...
+## 6. csalódott (adj)
+Source page: https://en.wiktionary.org/wiki/csalódott#Hungarian
+1. disappointed
+   - [Tatoeba #4838973, maaster] Ez úgy hangzik, mintha csalódott lennél. / You sound disappointed.
+   - [Tatoeba #14128149, maaster] Azt kell mondjam, kissé csalódott vagyok. / I must say I'm a bit disappointed.
+   - [Tatoeba #3678731, pernilla8] Tom biztos nagyon csalódott volt. / Tom must've been very disappointed.
+Forms (41): csalódottabb (comparative); legcsalódottabb (superlative); csalódott (nominative singular); csalódottak (nominative plural); csalódottat (accusative singular); csalódottakat (accusative plural) ...
 
-## 7. egyszavas (adj)
-Source page: https://en.wiktionary.org/wiki/egyszavas#Hungarian
-1. one-word, single-word (not-comparable, grammar, human-sciences, linguistics, sciences)
-   - [Tatoeba #8411031, Pandaa] Mennyi egyszavas magyar mondat van a korpuszon? / How many one-word Hungarian sentences are there in the corpus?
-Forms (39): egyszavas (nominative singular); egyszavasak (nominative plural); egyszavasat (accusative singular); egyszavast (accusative singular); egyszavasakat (accusative plural); egyszavasnak (dative singular) ...
+## 7. dolmányotok (noun)
+Source page: https://en.wiktionary.org/wiki/dolmányotok#Hungarian
+1. second-person plural single-possession possessive of dolmány
+Forms (20): dolmányotok (nominative singular); dolmányotokat (accusative singular); dolmányotoknak (dative singular); dolmányotokkal (instrumental singular); dolmányotokért (causal-final singular); dolmányotokká (singular translative) ...
 
-## 8. etnográfia (noun)
-Source page: https://en.wiktionary.org/wiki/etnográfia#Hungarian
-1. ethnography
-Forms (51): etnográfiák (plural); etnográfia (nominative singular); etnográfiák (nominative plural); etnográfiát (accusative singular); etnográfiákat (accusative plural); etnográfiának (dative singular) ...
+## 8. elhúz (verb)
+Source page: https://en.wiktionary.org/wiki/elhúz#Hungarian
+1. to drag away (transitive)
+2. to procrastinate on something (transitive)
+3. to pass something, to outdistance someone (-tól/-től, mellett, elől) (intransitive)
+4. to get out, to leave (ergative, informal, intransitive)
+   - [Tatoeba #9725873, maaster] Ha nem lesz itt tüstént, én elhúzok. / If he doesn't get here soon, I'm leaving.
+Forms (235): elhúzok (error-unrecognized-form indefinite informal second-person singular); elhúzol (error-unrecognized-form formal indefinite second-person-semantically singular third-person); elhúzol (error-unrecognized-form indefinite singular third-person); elhúz (error-unrecognized-form first-person indefinite plural); elhúzunk (error-unrecognized-form indefinite informal plural second-person); elhúztok (error-unrecognized-form formal indefinite plural second-person-semantically third-person) ...
 
-## 9. éter (noun)
-Source page: https://en.wiktionary.org/wiki/éter#Hungarian
-1. ether (poetic, uncountable, usually)
-   - [Tatoeba #11024452, H_Liliom] Úgy tűnt, mintha a repülőgép csak úgy eltűnt volna az éterben. / The plane seemed to just disappear into the ether.
-Forms (51): éterek (plural); éter (nominative singular); éterek (nominative plural); étert (accusative singular); étereket (accusative plural); éternek (dative singular) ...
+## 9. első világháború (noun)
+Source page: https://en.wiktionary.org/wiki/első_világháború#Hungarian
+1. World War I
+   - [Tatoeba #691829, gmed] Az első világháború 1914-ben kezdődött. / World War I began in the year 1914.
 
-## 10. félpótkocsi (noun)
-Source page: https://en.wiktionary.org/wiki/félpótkocsi#Hungarian
-1. semi-trailer (a trailer without front axle and with wheels only at the trailing end)
-Forms (45): félpótkocsik (plural); félpótkocsi (nominative singular); félpótkocsik (nominative plural); félpótkocsit (accusative singular); félpótkocsikat (accusative plural); félpótkocsinak (dative singular) ...
+## 10. elszántság (noun)
+Source page: https://en.wiktionary.org/wiki/elszántság#Hungarian
+1. resolve, resolution, determination (uncountable, usually)
+Forms (51): elszántságok (plural); elszántság (nominative singular); elszántságok (nominative plural); elszántságot (accusative singular); elszántságokat (accusative plural); elszántságnak (dative singular) ...
 
-## 11. fúr (verb)
-Source page: https://en.wiktionary.org/wiki/fúr#Hungarian
-1. to drill (transitive)
-2. to intrigue, scheme (to engage in secret schemes to harm someone) (ambitransitive, colloquial)
-Forms (235): fúrok (error-unrecognized-form indefinite informal second-person singular); fúrsz (error-unrecognized-form formal indefinite second-person-semantically singular third-person); fúrsz (error-unrecognized-form indefinite singular third-person); fúr (error-unrecognized-form first-person indefinite plural); fúrunk (error-unrecognized-form indefinite informal plural second-person); fúrtok (error-unrecognized-form formal indefinite plural second-person-semantically third-person) ...
+## 11. éppenhogy (adv)
+Source page: https://en.wiktionary.org/wiki/éppenhogy#Hungarian
+1. barely, just, hardly, narrowly (with focus on the positive) (not-comparable)
 
-## 12. hangfalai (noun)
-Source page: https://en.wiktionary.org/wiki/hangfalai#Hungarian
-1. third-person singular multiple-possession possessive of hangfal
-Forms (20): hangfalai (nominative plural); hangfalait (accusative plural); hangfalainak (dative plural); hangfalaival (instrumental plural); hangfalaiért (causal-final plural); hangfalaivá (plural translative) ...
+## 12. fakutyánk (noun)
+Source page: https://en.wiktionary.org/wiki/fakutyánk#Hungarian
+1. first-person plural single-possession possessive of fakutya
 
-## 13. hetes (noun)
-Source page: https://en.wiktionary.org/wiki/hetes#Hungarian
-1. a seven (figure, symbol)
-2. monitor, student on duty for a given week
-Forms (52): hetesek (plural); hetes (nominative singular); hetesek (nominative plural); hetest (accusative singular); heteseket (accusative plural); hetesnek (dative singular) ...
+## 13. fizikailag (adv)
+Source page: https://en.wiktionary.org/wiki/fizikailag#Hungarian
+1. physically (not-comparable)
+   - [Tatoeba #6202515, mraz] Tom fizikailag és szellemileg még nagyon aktív. / Tom is physically and mentally still very active.
+   - [Tatoeba #11803332, maaster] Én erre fizikailag képtelen vagyok. / I'm physically incapable of doing that.
+   - [Tatoeba #6883720, maaster] Szellemileg és fizikailag elfáradtam. / I was mentally and physically tired.
 
-## 14. ingerült (adj)
-Source page: https://en.wiktionary.org/wiki/ingerült#Hungarian
-1. irritated, exasperated
-   - [Tatoeba #7890513, mraz] Miért vagy ingerült? / Why are you irritated?
-Forms (40): ingerültebb (comparative); legingerültebb (superlative); ingerült (nominative singular); ingerültek (nominative plural); ingerültet (accusative singular); ingerülteket (accusative plural) ...
+## 14. foszfor (noun)
+Source page: https://en.wiktionary.org/wiki/foszfor#Hungarian
+1. phosphorus (chemical element) (uncountable, usually)
+   - [Tatoeba #4466336, juliusbear] A műtrágya tartalmaz foszfort? / Do fertilizers contain phosphorus?
+   - [Tatoeba #2805134, csom] A hidrogén, szén, nitrogén, foszfor, oxigén, kén és szelén nemfémes elemek. / Hydrogen, carbon, nitrogen, phosphorus, oxygen, sulfur and selenium are nonmetals.
+Forms (51): foszforok (plural); foszfor (nominative singular); foszforok (nominative plural); foszfort (accusative singular); foszforokat (accusative plural); foszfornak (dative singular) ...
 
-## 15. kapitány (noun)
-Source page: https://en.wiktionary.org/wiki/kapitány#Hungarian
-1. captain (a naval officer with a rank between commander and commodore and rear admiral)
-2. captain (one of the athletes on a sports team who is designated to make decisions, and is allowed to speak for his team with a referee or official.)
-3. commander of a fortress (historical)
-   - [Tatoeba #5372882, mraz] Minden hajónak szüksége van egy kapitányra. / Every ship needs a captain.
-   - [Tatoeba #7330995, H_Liliom] Ennek a hajónak ki a kapitánya? / Who's the captain of this ship?
-   - [Tatoeba #10053223, Cabo] Ki ennek a hajónak a kapitánya? / Who's the captain of this ship?
-Forms (51): kapitányok (plural); kapitány (nominative singular); kapitányok (nominative plural); kapitányt (accusative singular); kapitányokat (accusative plural); kapitánynak (dative singular) ...
+## 15. hamvad (verb)
+Source page: https://en.wiktionary.org/wiki/hamvad#Hungarian
+1. to be reduced to ashes, burn to ashes (intransitive, literary)
+Forms (133): hamvadok (error-unrecognized-form indefinite informal second-person singular); hamvadsz (error-unrecognized-form formal indefinite second-person-semantically singular third-person); hamvadsz (error-unrecognized-form indefinite singular third-person); hamvad (error-unrecognized-form first-person indefinite plural); hamvadunk (error-unrecognized-form indefinite informal plural second-person); hamvadtok (error-unrecognized-form formal indefinite plural second-person-semantically third-person) ...
 
-## 16. kérdése (noun)
-Source page: https://en.wiktionary.org/wiki/kérdése#Hungarian
-1. third-person singular single-possession possessive of kérdés
-Forms (20): kérdése (nominative singular); kérdését (accusative singular); kérdésének (dative singular); kérdésével (instrumental singular); kérdéséért (causal-final singular); kérdésévé (singular translative) ...
+## 16. hogy (conj)
+Source page: https://en.wiktionary.org/wiki/hogy#Hungarian
+1. that
+   - Látom, hogy itt vagy. / I see that you are here.
+   - Láttam, hogy jössz. / I saw you coming.
+2. if, whether (or not translated)
+   - Nem tudom, (hogy) akar-e jönni. / I don't know if s/he wants to come.
+   - Nem tudom, (hogy) mikor akar jönni. / I don't know when s/he wants to come.
+3. to (expressing imperative in reported speech)
+   - Mondtam neki, hogy maradjon otthon. / I told him/her to stay at home.
+4. so, so that, so as to, in order to, in order that (specifying the aim or goal of an action)
+   - [Tatoeba #732369, szaby78] Korábban jöttem, hogy jó ülőhelyet szerezzek. / I came early in order to get a good seat.
+   - [Tatoeba #1483525, zolcsi] Nagyon kétséges, hogy még életben van. / It is very doubtful whether he is still alive.
+   - [Tatoeba #2039462, Muelisto] Nem tudom, hogy lesz-e időm. / I don't know if I have the time.
+Forms (1): h (Internet abbreviation alternative)
 
-## 17. kvartett (noun)
-Source page: https://en.wiktionary.org/wiki/kvartett#Hungarian
-1. quartet (the set of four musicians who perform a piece of music together in four parts) (entertainment, lifestyle, music)
-2. quartet (a music composition in four parts) (entertainment, lifestyle, music)
-Forms (51): kvartettek (plural); kvartett (nominative singular); kvartettek (nominative plural); kvartettet (accusative singular); kvartetteket (accusative plural); kvartettnek (dative singular) ...
+## 17. illemhely (noun)
+Source page: https://en.wiktionary.org/wiki/illemhely#Hungarian
+1. toilet, bathroom, restroom, washroom, water closet, lavatory (room containing a flush toilet) (euphemistic)
+Forms (52): illemhelyek (plural); illemhely (nominative singular); illemhelyek (nominative plural); illemhelyet (accusative singular); illemhelyeket (accusative plural); illemhelynek (dative singular) ...
 
-## 18. majmaik (noun)
-Source page: https://en.wiktionary.org/wiki/majmaik#Hungarian
-1. third-person plural multiple-possession possessive of majom
-Forms (20): majmaik (nominative plural); majmaikat (accusative plural); majmaiknak (dative plural); majmaikkal (instrumental plural); majmaikért (causal-final plural); majmaikká (plural translative) ...
+## 18. koncertterem (noun)
+Source page: https://en.wiktionary.org/wiki/koncertterem#Hungarian
+1. concert hall
+   - [Tatoeba #957347, szaby78] A koncertterem első sorában ültek, és tisztán hallották a zenekart. / They sat in the front row of the concert hall and heard the orchestra clearly.
+Forms (51): koncerttermek (plural); koncertterem (nominative singular); koncerttermek (nominative plural); koncerttermet (accusative singular); koncerttermeket (accusative plural); koncertteremnek (dative singular) ...
 
-## 19. márpedig (adv)
-Source page: https://en.wiktionary.org/wiki/márpedig#Hungarian
-1. however, but, surely, certainly, truly, yet, still, I'm telling you (not-comparable)
-   - Márpedig én nem megyek innen sehová! / I will not go anywhere from here, I'm telling you!
-   - Márpedig ha elkapják, biztosan elítélik. / I'm sure, if they catch him, he will surely be convicted!
+## 19. kutatok (noun)
+Source page: https://en.wiktionary.org/wiki/kutatok#Hungarian
+1. second-person plural single-possession possessive of kút
+Forms (20): kutatok (nominative singular); kutatokat (accusative singular); kutatoknak (dative singular); kutatokkal (instrumental singular); kutatokért (causal-final singular); kutatokká (singular translative) ...
 
-## 20. másfajta (adj)
-Source page: https://en.wiktionary.org/wiki/másfajta#Hungarian
-1. another sort of, different kind of (not-comparable)
-Forms (38): másfajta (nominative singular); másfajták (nominative plural); másfajtát (accusative singular); másfajtákat (accusative plural); másfajtának (dative singular); másfajtáknak (dative plural) ...
+## 20. megjegyzés (noun)
+Source page: https://en.wiktionary.org/wiki/megjegyzés#Hungarian
+1. remark
+   - [Tatoeba #4745484, maaster] Tomi gyakran tesz elmés megjegyzéseket. / Tom frequently makes witty remarks.
+   - [Tatoeba #7566458, bandeirante] Nem rólad szólt a megjegyzés. / The remark was not directed to you.
+   - [Tatoeba #10865047, H_Liliom] Jó lenne, ha Tom nem tenne szükségtelen megjegyzéseket. / It would be nice if Tom didn't keep making unnecessary remarks.
+Forms (51): megjegyzések (plural); megjegyzés (nominative singular); megjegyzések (nominative plural); megjegyzést (accusative singular); megjegyzéseket (accusative plural); megjegyzésnek (dative singular) ...
 
-## 21. megváltoztatás (noun)
-Source page: https://en.wiktionary.org/wiki/megváltoztatás#Hungarian
-1. change, alteration, modification
-   - [Tatoeba #3409865, funbence] Az oktatás a legerősebb fegyver, amit a világ megváltoztatása végett tudunk használni. / Education is the most powerful weapon which you can use to change the world.
-Forms (51): megváltoztatások (plural); megváltoztatás (nominative singular); megváltoztatások (nominative plural); megváltoztatást (accusative singular); megváltoztatásokat (accusative plural); megváltoztatásnak (dative singular) ...
+## 21. piaca (noun)
+Source page: https://en.wiktionary.org/wiki/piaca#Hungarian
+1. third-person singular single-possession possessive of piac
+Forms (20): piaca (nominative singular); piacát (accusative singular); piacának (dative singular); piacával (instrumental singular); piacáért (causal-final singular); piacává (singular translative) ...
 
-## 22. méltánytalan (adj)
-Source page: https://en.wiktionary.org/wiki/méltánytalan#Hungarian
-1. unfair
-   - [Tatoeba #5639849, bandeirante] Most nagyon méltánytalan vagy velem. / You're being very unfair to me.
-Forms (41): méltánytalanabb (comparative); legméltánytalanabb (superlative); méltánytalan (nominative singular); méltánytalanok (nominative plural); méltánytalant (accusative singular); méltánytalanokat (accusative plural) ...
+## 22. postaláda (noun)
+Source page: https://en.wiktionary.org/wiki/postaláda#Hungarian
+1. mailbox, post box (for postal workers to collect letters from)
+2. letterbox (the box where a postal worker delivers letters for a recipient to collect) (informal)
+   - [Tatoeba #2787342, Muelisto] Apám vörösre festette a postaládát. / My father painted the mailbox red.
+   - [Tatoeba #3760941, tikopa] Apám pirosra festette a postaládát. / My father painted the mailbox red.
+   - [Tatoeba #4095327, bandeirante] Hol van a postaláda? / Where is the mailbox?
+Forms (51): postaládák (plural); postaláda (nominative singular); postaládák (nominative plural); postaládát (accusative singular); postaládákat (accusative plural); postaládának (dative singular) ...
 
-## 23. őrlemény (noun)
-Source page: https://en.wiktionary.org/wiki/őrlemény#Hungarian
-1. grist (ground grain, the product of milling)
-Forms (51): őrlemények (plural); őrlemény (nominative singular); őrlemények (nominative plural); őrleményt (accusative singular); őrleményeket (accusative plural); őrleménynek (dative singular) ...
+## 23. rabszolga (noun)
+Source page: https://en.wiktionary.org/wiki/rabszolga#Hungarian
+1. slave
+   - [Tatoeba #13607177, maaster] Miért érzem úgy, hogy rabszolgák vagyunk? / Why do I feel like we're slaves?
+   - [Tatoeba #10080229, Cabo] Egy szökevény rabszolga után kutatnak. / They are looking for a runaway slave.
+   - [Tatoeba #11281301, maaster] A rabszolgák a humán erőforrás. / Slaves are human resources.
+Forms (51): rabszolgák (plural); rabszolga (nominative singular); rabszolgák (nominative plural); rabszolgát (accusative singular); rabszolgákat (accusative plural); rabszolgának (dative singular) ...
 
-## 24. pedikűr (noun)
-Source page: https://en.wiktionary.org/wiki/pedikűr#Hungarian
-1. pedicure
-   - [Tatoeba #4223325, bandeirante] Mary pedikűrt akart csináltatni. / Mary wanted a pedicure.
-Forms (51): pedikűrök (plural); pedikűr (nominative singular); pedikűrök (nominative plural); pedikűrt (accusative singular); pedikűröket (accusative plural); pedikűrnek (dative singular) ...
+## 24. sámli (noun)
+Source page: https://en.wiktionary.org/wiki/sámli#Hungarian
+1. stool, cricket (a low wooden stool)
+Forms (45): sámlik (plural); sámli (nominative singular); sámlik (nominative plural); sámlit (accusative singular); sámlikat (accusative plural); sámlinak (dative singular) ...
 
-## 25. pilóta (noun)
-Source page: https://en.wiktionary.org/wiki/pilóta#Hungarian
-1. pilot (a person who is in charge of the controls of an aircraft)
-   - [Tatoeba #4292956, bandeirante] Úgy döntött, hogy pilóta lesz. / He made up his mind to be a pilot.
-   - [Tatoeba #4686648, felvideki] Van egy barátom, aki pilóta. / I have a friend who is a pilot.
-   - [Tatoeba #11507881, kiseva33] A pilóta vezette a repülőgépet. / The pilot flew the airplane.
-Forms (51): pilóták (plural); pilóta (nominative singular); pilóták (nominative plural); pilótát (accusative singular); pilótákat (accusative plural); pilótának (dative singular) ...
+## 25. szappantartó (noun)
+Source page: https://en.wiktionary.org/wiki/szappantartó#Hungarian
+1. soap dish (a dish-like container to hold a bar of soap)
+Forms (51): szappantartók (plural); szappantartó (nominative singular); szappantartók (nominative plural); szappantartót (accusative singular); szappantartókat (accusative plural); szappantartónak (dative singular) ...
 
-## 26. részem (noun)
-Source page: https://en.wiktionary.org/wiki/részem#Hungarian
-1. first-person singular single-possession possessive of rész
-Forms (20): részem (nominative singular); részemet (accusative singular); részemnek (dative singular); részemmel (instrumental singular); részemért (causal-final singular); részemmé (singular translative) ...
+## 26. szicíliai (noun)
+Source page: https://en.wiktionary.org/wiki/szicíliai#Hungarian
+1. Sicilian (person) (countable, uncountable)
+2. Sicilian (language) (countable, uncountable)
+   - [Tatoeba #10986841, H_Liliom] Láva- és hamuoszlopot lövellve a szicíliai égre kitört az Etna. / Mount Etna has erupted, sending lava and ash plumes into the Sicilian sky.
+Forms (46): szicíliaiak (plural); szicíliai (nominative singular); szicíliaiak (nominative plural); szicíliait (accusative singular); szicíliaiakat (accusative plural); szicíliainak (dative singular) ...
 
-## 27. szökött (adj)
-Source page: https://en.wiktionary.org/wiki/szökött#Hungarian
-1. runaway, fugitive, on the loose (not-comparable)
-Forms (38): szökött (nominative singular); szököttek (nominative plural); szököttet (accusative singular); szökötteket (accusative plural); szököttnek (dative singular); szökötteknek (dative plural) ...
+## 27. varázsszőnyeg (noun)
+Source page: https://en.wiktionary.org/wiki/varázsszőnyeg#Hungarian
+1. magic carpet
+Forms (51): varázsszőnyegek (plural); varázsszőnyeg (nominative singular); varázsszőnyegek (nominative plural); varázsszőnyeget (accusative singular); varázsszőnyegeket (accusative plural); varázsszőnyegnek (dative singular) ...
 
-## 28. tegnapom (noun)
-Source page: https://en.wiktionary.org/wiki/tegnapom#Hungarian
-1. first-person singular single-possession possessive of tegnap
-Forms (20): tegnapom (nominative singular); tegnapomat (accusative singular); tegnapomnak (dative singular); tegnapommal (instrumental singular); tegnapomért (causal-final singular); tegnapommá (singular translative) ...
+## 28. vasútvonal (noun)
+Source page: https://en.wiktionary.org/wiki/vasútvonal#Hungarian
+1. railway track, railway line (a track, consisting of parallel rails)
+   - [Tatoeba #11173941, maaster] Csak egy vasútvonal van a szigeten. / There's only one railway line on this island.
+   - [Tatoeba #9159451, maaster] A vasútvonal a hídon túl elágazik. / The railway line forks after the bridge.
+   - [Tatoeba #7001022, bandeirante] A vasútvonalon új vonatbefolyásoló rendszert telepítenek. / A new train control system is installed on the railway line.
+Forms (51): vasútvonalak (plural); vasútvonal (nominative singular); vasútvonalak (nominative plural); vasútvonalat (accusative singular); vasútvonalakat (accusative plural); vasútvonalnak (dative singular) ...
 
-## 29. teoretikus (noun)
-Source page: https://en.wiktionary.org/wiki/teoretikus#Hungarian
-1. theoretician (someone who is expert in the theory of a particular science)
-Forms (51): teoretikusok (plural); teoretikus (nominative singular); teoretikusok (nominative plural); teoretikust (accusative singular); teoretikusokat (accusative plural); teoretikusnak (dative singular) ...
+## 29. vekni (noun)
+Source page: https://en.wiktionary.org/wiki/vekni#Hungarian
+1. loaf (an elongated, egg-shaped block of bread) (colloquial)
+   - Négy veknit vettem a családi összejövetelre. / I bought four loaves for the family gathering.
+   - Vettem egy vekni kenyeret. / I bought a loaf of bread.
+   - [Tatoeba #10575991, kiseva33] Tom megevett egy egész vekni kenyeret. / Tom ate a whole loaf of bread.
+   - [Tatoeba #10575992, kiseva33] Tom elment venni egy vekni kenyeret. / Tom went out to buy a loaf of bread.
+   - [Tatoeba #10590568, kiseva33] Kérlek, emlékeztess, hogy vegyek egy vekni kenyeret! / Please remember to buy a loaf of bread.
+Forms (45): veknik (plural); vekni (nominative singular); veknik (nominative plural); veknit (accusative singular); vekniket (accusative plural); vekninek (dative singular) ...
 
-## 30. visz (verb)
-Source page: https://en.wiktionary.org/wiki/visz#Hungarian
-1. to take, carry (optionally, some object for someone: -nak/-nek) (transitive)
-   - [Tatoeba #591431, szaby78] Ez a busz a múzeumhoz visz. / This bus will take you to the museum.
-   - [Tatoeba #2661011, Muelisto] Azonnal kórházba kell vinnünk; súlyosan sérült! / We have to take him to the hospital immediately; he is seriously injured!
-   - [Tatoeba #2732715, Muelisto] Kérem, vigyen el erre a címre. / Please take me to this address.
-Forms (255): viszek (error-unrecognized-form indefinite informal second-person singular); viszel (error-unrecognized-form formal indefinite second-person-semantically singular third-person); viszel (error-unrecognized-form indefinite singular third-person); visz (error-unrecognized-form first-person indefinite plural); viszünk (error-unrecognized-form indefinite informal plural second-person); visztek (error-unrecognized-form formal indefinite plural second-person-semantically third-person) ...
+## 30. vele (pron)
+Source page: https://en.wiktionary.org/wiki/vele#Hungarian
+1. with him/her
+   - Menj vele. / Go with him/her.
+   - [Tatoeba #930884, szaby78] Biztos benne, hogy sosem találkozott vele? / Are you sure you've never met him?
+   - [Tatoeba #1484027, zolcsi] Az iskolából hazafelé menet találkoztam vele. / I met him on my way home from school.
+   - [Tatoeba #2007132, Muelisto] Nem tartott vele a kapcsolatom sokáig. / My association with him did not last long.
+Forms (14): velem (singular); énvelem (singular); velünk (plural); mivelünk (plural); veled (singular); teveled (singular) ...
