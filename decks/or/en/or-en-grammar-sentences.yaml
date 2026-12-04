@@ -1,0 +1,33 @@
+schema: 1
+id: "or-en-grammar-sentences"
+kind: "layer"
+core: "or-grammar-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sentences: word order"
+license: "CC-BY-SA-4.0"
+description: "Odia puts the verb last: the doer, the time, the place, then the verb. Not yet checked by an Odia speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Sentences: word order"
+  slot_name: "frame"
+  slots:
+    "go": "I go to the place"
+    "go-today": "the time comes before the place"
+    "not-go": "not: ନାହିଁ (nāhĩ) after the verb"
+    "ask": "a yes-or-no question with କି (ki)"
+    "be-at": "I am at the place"
+  entries:
+    "ghara": "house"
+    "gam": "village"
+    "sahara": "city"
+    "desa": "country"
+    "bajara": "market"
+    "hata": "market"
+    "dokana": "shop"
+    "aphis": "office"
+    "bidyalaya": "school"
+    "byank": "bank"
+    "mandira": "temple"
+    "orisa": "Odisha"
+    "bharata": "India"
+  notes: "The verb comes last in an Odia sentence: the doer, then the thing or the place, then the verb, 'I market-to go'. A time word such as ଆଜି (āji) comes early, before the place. To say not, put ନାହିଁ (nāhĩ) after the verb, and to ask yes or no, put କି (ki) at the end. The place takes କୁ (ku) for 'to' and ରେ (re) for 'at'; ଘର (ghara) makes ଘରକୁ (gharaku) and ଘରେ (ghare). The doer can be left out when the verb shows it, and between two nouns there is no word for 'is'."

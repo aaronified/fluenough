@@ -1,0 +1,211 @@
+schema: 1
+id: "or-en-directions"
+kind: "layer"
+core: "or-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Directions"
+license: "CC-BY-SA-4.0"
+description: "Odia words for finding the way: left, right, straight on, the four directions, roads and turns. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-4500":
+    native: "left"
+    notes:
+      "n1": "Left. It comes before a noun and takes the ending କୁ (ku) for to the left: ବାମକୁ ଯାଅ (bāmaku jāa) is go left."
+    examples:
+      "ମନ୍ଦିର ବାମ ପାଖରେ ଅଛି।":
+        native: "The temple is on the left side."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ବାମକୁ ଯାଅ।":
+        native: "Go left."
+        bases:
+          "ବାମକୁ": "left"
+  "or-4501":
+    native: "right"
+    notes:
+      "n1": "Right, the opposite of ବାମ (bāma). The ଣ (ṇa) is the retroflex n."
+    examples:
+      "ଘର ଡାହାଣ ପାଖରେ ଅଛି।":
+        native: "The house is on the right side."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଡାହାଣକୁ ଯାଅ।":
+        native: "Go right."
+        bases:
+          "ଡାହାଣକୁ": "right"
+  "or-4502":
+    native: "straight; straight on"
+    notes:
+      "n1": "Straight, straight on. ସୋଜା ଯାଅ (sojā jāa) is go straight on. ସିଧା (sidhā) means the same."
+    examples:
+      "ସୋଜା ଯାଅ।": "Go straight on."
+      "ମନ୍ଦିର ସୋଜା ଅଛି।":
+        native: "The temple is straight ahead."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4503":
+    native: "north; answer"
+    notes:
+      "n1": "North. The same word also means an answer, as the opposite of a question. The meaning comes from the sentence."
+    examples:
+      "ଉତ୍ତର ଆଡ଼କୁ ଯାଅ।":
+        native: "Go towards the north."
+        bases:
+          "ଆଡ଼କୁ": "direction"
+      "ସହର ଉତ୍ତରରେ ଅଛି।":
+        native: "The city is in the north."
+        bases:
+          "ଉତ୍ତରରେ": "north"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4504":
+    native: "south"
+    notes:
+      "n1": "South, one of the four directions."
+    examples:
+      "ଦକ୍ଷିଣ ଆଡ଼କୁ ଯାଅ।":
+        native: "Go towards the south."
+        bases:
+          "ଆଡ଼କୁ": "direction"
+      "ମୋ ଘର ଦକ୍ଷିଣରେ ଅଛି।":
+        native: "My house is in the south."
+        bases:
+          "ଦକ୍ଷିଣରେ": "south"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4505":
+    native: "east"
+    notes:
+      "n1": "East. The r in it is written above the line, over the letter that follows: ପୂର୍ବ (pūrba)."
+    examples:
+      "ଓଡ଼ିଶା ଭାରତର ପୂର୍ବରେ ଅଛି।":
+        native: "Odisha is in the east of India."
+        bases:
+          "ପୂର୍ବରେ": "east"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ପୂର୍ବ ଆଡ଼କୁ ଯାଅ।":
+        native: "Go towards the east."
+        bases:
+          "ଆଡ଼କୁ": "direction"
+  "or-4506":
+    native: "west"
+    notes:
+      "n1": "West. The conjunct ଶ୍ଚ (śca) joins ś and c."
+    examples:
+      "ଗାଁ ପଶ୍ଚିମରେ ଅଛି।":
+        native: "The village is in the west."
+        bases:
+          "ପଶ୍ଚିମରେ": "west"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ପଶ୍ଚିମ ଆଡ଼କୁ ଯାଅ।":
+        native: "Go towards the west."
+        bases:
+          "ଆଡ଼କୁ": "direction"
+  "or-4507":
+    native: "road; way"
+    notes:
+      "n1": "A road, a way, a street. The conjunct ସ୍ତ (sta) joins s and t."
+    examples:
+      "ରାସ୍ତା ବଡ଼।": "The road is big."
+      "ଏହି ରାସ୍ତା ଗାଁକୁ ଯାଏ।": "This road goes to the village."
+  "or-4508":
+    native: "road; highway"
+    notes:
+      "n1": "A paved road, a highway. It has ଡ଼ (ṛa), a flap."
+    examples:
+      "ସଡ଼କ ବଡ଼।": "The road is big."
+      "ସଡ଼କ ସହରକୁ ଯାଏ।": "The road goes to the city."
+  "or-4509":
+    native: "way; path"
+    notes:
+      "n1": "A way, a path, and the way you take: ବାଟ ଭଲ ନୁହେଁ (bāṭa bhala nuhẽ) is the way is not good. The ଟ (ṭa) is a retroflex t."
+    examples:
+      "ବାଟ ଭଲ ନୁହେଁ।":
+        native: "The way is not good."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+      "ଏହି ବାଟ ଗାଁକୁ ଯାଏ।": "This path goes to the village."
+  "or-4510":
+    native: "bridge"
+    notes:
+      "n1": "A bridge. It is the same word for a small footbridge or a big one."
+    examples:
+      "ପୋଲ ବଡ଼।": "The bridge is big."
+      "ପୋଲ ପାଖରେ ମନ୍ଦିର ଅଛି।":
+        native: "There is a temple near the bridge."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4511":
+    native: "to go around; to wander"
+    notes:
+      "n1": "To go around, to stroll or to wander. The stem is ବୁଲ (bula)."
+    examples:
+      "ମୁଁ ସହରରେ ବୁଲେ।":
+        native: "I walk around the city."
+        bases:
+          "ସହରରେ": "city"
+          "ବୁଲେ": "to go around"
+      "ଆମେ ଗାଁରେ ବୁଲୁ।":
+        native: "We wander in the village."
+        bases:
+          "ବୁଲୁ": "to go around"
+  "or-4512":
+    native: "temple"
+    notes:
+      "n1": "A temple. The conjunct ନ୍ଦ (nda) joins n and d. Odisha is known for its temples, such as the Jagannath temple at Puri."
+    examples:
+      "ମନ୍ଦିର ଏଠାରେ ଅଛି।":
+        native: "The temple is here."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ମନ୍ଦିରକୁ ଯାଏ।":
+        native: "I go to the temple."
+        bases:
+          "ମନ୍ଦିରକୁ": "temple"
+  "or-4513":
+    native: "highway; national road"
+    notes:
+      "n1": "A highway, a main road between cities. The first part, ରାଜ (rāja), means king."
+    examples:
+      "ରାଜମାର୍ଗ ବଡ଼।": "The highway is big."
+      "ରାଜମାର୍ଗ ସହର ପାଖରେ ଅଛି।":
+        native: "The highway is near the city."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4514":
+    native: "turn; bend"
+    notes:
+      "n1": "A turn, a bend in a road. The ଡ଼ (ṛa) is a flap, a ଡ (ḍa) with a dot below."
+    examples:
+      "ମନ୍ଦିର ମୋଡ଼ ପାଖରେ ଅଛି।":
+        native: "The temple is near the bend."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏଠାରେ ମୋଡ଼ ଅଛି।":
+        native: "There is a bend here."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4515":
+    native: "crossing; crossroads"
+    notes:
+      "n1": "A crossing, a place where roads meet. Many places are named after their ଛକ (chaka)."
+    examples:
+      "ଛକ ପାଖରେ ଦୋକାନ ଅଛି।":
+        native: "There is a shop near the crossing."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଛକ ବଡ଼ ଅଛି।":
+        native: "The crossing is big."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4516":
+    native: "to turn; to go round"
+    notes:
+      "n1": "To turn, as a vehicle or a person does at a corner. The stem is ଘୁର (ghura). It also means to wander, like ବୁଲିବା (bulibā)."
+    examples:
+      "ଛକରେ ବାମକୁ ଘୁର।":
+        native: "Turn left at the crossing."
+        bases:
+          "ଘୁର": "to turn"
+      "ମୁଁ ଡାହାଣକୁ ଘୁରେ।":
+        native: "I turn right."
+        bases:
+          "ଘୁରେ": "to turn"
