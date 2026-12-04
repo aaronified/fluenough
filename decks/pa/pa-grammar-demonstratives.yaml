@@ -1,0 +1,59 @@
+# Punjabi wave 3 (unit demonstratives). ਇਹ, ਉਹ and ਕੌਣ with their oblique forms before a postposition. Forms follow the en.wiktionary entries ਇਸ, ਉਸ, ਇਹਨਾਂ, ਉਹਨਾਂ and ਕਿਸ; readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-demonstratives"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["direct", "obl-sg", "obl-pl"]
+  entries:
+    - lemma: "ਇਹ"
+      key: "ih"
+      reading: "ih"
+      ipa: "eː˥"
+      forms:
+        "direct": "ਇਹ"
+        "obl-sg": "ਇਸ"
+        "obl-pl": "ਇਹਨਾਂ"
+      readings:
+        "direct": "ih"
+        "obl-sg": "is"
+        "obl-pl": "ihnāṁ"
+      ipas:
+        "direct": "eː˥"
+        "obl-sg": "ɪs"
+        "obl-pl": "eː˥nãː"
+    - lemma: "ਉਹ"
+      key: "uh"
+      reading: "uh"
+      ipa: "oː˥"
+      forms:
+        "direct": "ਉਹ"
+        "obl-sg": "ਉਸ"
+        "obl-pl": "ਉਹਨਾਂ"
+      readings:
+        "direct": "uh"
+        "obl-sg": "us"
+        "obl-pl": "uhnāṁ"
+      ipas:
+        "direct": "oː˥"
+        "obl-sg": "ʊs"
+        "obl-pl": "oː˥nãː"
+    - lemma: "ਕੌਣ"
+      key: "kaun"
+      reading: "kauṇ"
+      ipa: "kɔːɳ"
+      forms:
+        "direct": "ਕੌਣ"
+        "obl-sg": "ਕਿਸ"
+        "obl-pl": null
+      readings:
+        "direct": "kauṇ"
+        "obl-sg": "kis"
+      ipas:
+        "direct": "kɔːɳ"
+        "obl-sg": "kɪs"

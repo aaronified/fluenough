@@ -71,6 +71,111 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-1148 | time | word | Gender and the sense midday or afternoon taken from the Wiktionary entry; check | PA-W2 | 2026-12-03 |
 | pa-1168 | location | word | Wiktionary lists ਪੱਛਮ as a form of ਪੱਛੋਂ; check ਪੱਛਮ is the usual word for the west | PA-W2 | 2026-12-03 |
 | pa-1118 | describing | word | The spelling ਠੰਢਾ is given in the note only; check which spelling is usual | PA-W2 | 2026-12-03 |
+| pa-3100 | nouns | unit | Every sentence of this deck is composed from the noun tables; check the plural and oblique forms are natural | PA-W3 | 2026-12-03 |
+| pa-3200 | postpositions | unit | Every sentence of this deck is composed by the builder; check the postposition and case-ending uses are natural | PA-W3 | 2026-12-03 |
+| pa-3300 | conjunctions | unit | Every sentence of this deck is composed by the builder; check the joins and the verb agreement are natural | PA-W3 | 2026-12-03 |
+| pa-3400 | pronouns | unit | Every sentence of this deck is composed by the builder; check the pronoun and possessive forms are natural | PA-W3 | 2026-12-03 |
+| pa-3500 | be | unit | Every sentence of this deck is composed by the builder; check the forms of to be and the negatives are natural | PA-W3 | 2026-12-03 |
+| pa-3600 | present | unit | Every sentence of this deck is composed by the builder; check the present forms and the negatives are natural | PA-W3 | 2026-12-03 |
+| pa-3700 | gender-agreement | unit | Every sentence of this deck is composed by the builder; check each adjective form agrees naturally | PA-W3 | 2026-12-03 |
+| pa-3800 | demonstratives | unit | Every sentence of this deck is composed by the builder; check the oblique forms of this and that are natural | PA-W3 | 2026-12-03 |
+| pa-3117 | nouns | meaning | The present habitual is used for a near future, glossed I come in two days; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3118 | nouns | meaning | Glossed He has lived here for years; check the present habitual with ਤੋਂ is the usual way to say this | PA-W3 | 2026-12-03 |
+| pa-3202 | postpositions | meaning | Composed to show ਉੱਤੇ with a noun in the oblique; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3201 | postpositions | meaning | Composed to show ਉੱਤੇ with a noun in the oblique; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3221 | postpositions | meaning | Case endings ਰਾਤੀਂ and ਘਰੇ together with ਹੁੰਦਾ; check the sentence is natural | PA-W3 | 2026-12-03 |
+| pa-3220 | postpositions | meaning | ਦਿਨੇ used for by day; check it is the usual form | PA-W3 | 2026-12-03 |
+| pa-3223 | postpositions | meaning | ਹੱਥੀਂ (by hand) with ਆਪਣੇ; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3219 | postpositions | meaning | ਪਿੰਡੋਂ is from the generated noun table of Wiktionary, not a quoted use; check it is in use | PA-W3 | 2026-12-03 |
+| pa-3217 | postpositions | meaning | ਘਰੋਂ is in Wiktionary's noun table; check it is in everyday use | PA-W3 | 2026-12-03 |
+| pa-3303 | conjunctions | note | The note says a question with ਜਾਂ needs no ਕੀ at the start; check this | PA-W3 | 2026-12-03 |
+| pa-3307 | conjunctions | meaning | ਇਸ ਲਈ glossed so; check it is natural at the head of the result | PA-W3 | 2026-12-03 |
+| pa-3310 | conjunctions | meaning | A real condition in the present with ਜੇ and ਤਾਂ; check it is natural and the gloss fits | PA-W3 | 2026-12-03 |
+| pa-3311 | conjunctions | meaning | A real condition in the present with ਜੇ and ਤਾਂ; check it is natural and the gloss fits | PA-W3 | 2026-12-03 |
+| pa-3313 | conjunctions | note | The note says the negative present drops the verb to be; check the claim and the form ਨਹੀਂ ਪੀਂਦਾ | PA-W3 | 2026-12-03 |
+| pa-3505 | be | meaning | Glossed They are doctors, with a note that ਹਨ is also used for one respected person; check both | PA-W3 | 2026-12-03 |
+| pa-3513 | be | meaning | Short negative answer glossed No, there is not; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3508 | be | meaning | Glossed She is not at home; the sentence does not show he or she | PA-W3 | 2026-12-03 |
+| pa-3418 | pronouns | meaning | Glossed He is bigger than me; check this also reads as older than me | PA-W3 | 2026-12-03 |
+| pa-3407 | pronouns | meaning | Glossed She is with her own mother; check the reflexive ਆਪਣੀ and the gloss | PA-W3 | 2026-12-03 |
+| pa-3618 | present | meaning | ਹੁੰਦਾ ਹੈ glossed is in the office as the usual case; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3612 | present | meaning | Composed from the verb and adverb tables; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3613 | present | note | The note says the negative present drops the verb to be; check the claim and the form ਨਹੀਂ ਪੀਂਦੀ | PA-W3 | 2026-12-03 |
+| pa-3723 | gender-agreement | meaning | The adjective takes the oblique plural ਛੋਟਿਆਂ; check the form is natural in speech | PA-W3 | 2026-12-03 |
+| pa-3718 | gender-agreement | meaning | ਕਾਲ਼ਾ is written with ਲ਼ here as in the dictionary; check the spelling in use | PA-W3 | 2026-12-03 |
+| pa-3814 | demonstratives | meaning | The object comes first for emphasis; check it is natural | PA-W3 | 2026-12-03 |
+| pa-3811 | demonstratives | meaning | Composed with ਕਿਹੜੀ as which, in the feminine; check it is natural | PA-W3 | 2026-12-03 |
+| pa-0104 | nouns | word | ਪਿਤਾ is left out of the noun table: its plural was not verified | PA-W3 | 2026-12-03 |
+| pa-0105 | nouns | word | ਪਿਓ is left out of the noun table: Wiktionary calls it indeclinable | PA-W3 | 2026-12-03 |
+| pa-0106 | nouns | note | ਬਾਪੂ is left out of the noun table: Wiktionary calls it indeclinable | PA-W3 | 2026-12-03 |
+| pa-1143 | nouns | word | ਸਮਾਂ is left out of the noun table: its oblique form (ਸਮੇਂ) was not verified | PA-W3 | 2026-12-03 |
+| pa-1169 | nouns | word | ਸਾਮ੍ਹਣਾ is left out of the noun table: it is rarely plural as a noun | PA-W3 | 2026-12-03 |
+| pa-0133 | nouns | word | ਮਾਪੇ has only a plural; its oblique plural ਮਾਪਿਆਂ is from the Wiktionary noun table | PA-W3 | 2026-12-03 |
+| pa-0123 | nouns | word | ਤਾਇਆ plural ਤਾਏ and oblique plural ਤਾਇਆਂ follow the rule for nouns in ਇਆ and are not quoted from a source | PA-W3 | 2026-12-03 |
+| pa-1207 | nouns | word | ਰਸੋਈਆ plural ਰਸੋਈਏ and oblique plural ਰਸੋਈਆਂ follow the rule for nouns in ਈਆ and are not quoted from a source | PA-W3 | 2026-12-03 |
+| pa-1147 | nouns | note | ਸਵੇਰ is masculine in Wiktionary, so its plural is unchanged and its oblique plural ਸਵੇਰਾਂ is by rule; check | PA-W3 | 2026-12-03 |
+| pa-0107 | nouns | word | ਭਰਾ is unchanged in the plural and takes ਭਰਾਵਾਂ before a postposition, as in Wiktionary; check | PA-W3 | 2026-12-03 |
+| pa-1111 | gender-agreement | word | ਨਵਾਂ takes ਨਵੇਂ, ਨਵੀਂ and ਨਵੀਆਂ as in Wiktionary; check the forms and the oblique plural ਨਵਿਆਂ | PA-W3 | 2026-12-03 |
+| pa-1107 | gender-agreement | word | ਨੀਵਾਂ is declined like ਨਵਾਂ, by rule; check the four forms | PA-W3 | 2026-12-03 |
+| pa-1021 | present | word | The present is given as ਦਿੰਦਾ with ਦੇਂਦਾ accepted; Wiktionary has only the second; check which is usual | PA-W3 | 2026-12-03 |
+| pa-1022 | present | word | The present ਲੈਂਦਾ is from Wiktionary; check the forms for a woman | PA-W3 | 2026-12-03 |
+| pa-1016 | present | word | The habitual ਹੁੰਦਾ ਹਾਂ is given for every person as in Wiktionary; check it is natural for all | PA-W3 | 2026-12-03 |
+| pa-1176 | present | word | The present ਧੋਂਦਾ is by rule, with a nasal; Wiktionary shows ਧੋਦਾ without one; check the spelling | PA-W3 | 2026-12-03 |
+| pa-1034 | present | word | The present ਸੌਂਦਾ is by rule, with a nasal; check the spelling | PA-W3 | 2026-12-03 |
+| pa-1010 | postpositions | note | ਪਿੰਡੋਂ (from the village) is given as a case ending; check it is in common use | PA-W3 | 2026-12-03 |
+| pa-0058 | postpositions | note | ਸ਼ਹਿਰੋਂ (from the city) is given as a case ending; check it is in common use | PA-W3 | 2026-12-03 |
+| pa-0056 | postpositions | note | ਮੂੰਹੋਂ (from the mouth) is given as a case ending; check it is in common use | PA-W3 | 2026-12-03 |
+| pa-0061 | postpositions | note | ਹੱਥੋਂ and ਹੱਥੀਂ are given as case endings; check both are in common use | PA-W3 | 2026-12-03 |
+| pa-0038 | postpositions | note | ਕੰਨੀਂ is given as a case ending (in the ears); check it is in common use | PA-W3 | 2026-12-03 |
+| pa-0063 | postpositions | note | ਦਿਨੇ and ਦਿਨੀਂ are given as case endings; check both are in common use | PA-W3 | 2026-12-03 |
+| pa-1146 | postpositions | note | ਰਾਤੀਂ is given as a case ending (at night); check it is in common use | PA-W3 | 2026-12-03 |
+| pa-3000 | postpositions | word | Shahmukhi spellings of the eight postpositions are the builder's and were not checked against a source | PA-W3 | 2026-12-03 |
+| pa-3008 | conjunctions | word | Shahmukhi spellings of the eight conjunctions are the builder's and were not checked against a source | PA-W3 | 2026-12-03 |
+| pa-3009 | conjunctions | note | The note says ਤੇ is the everyday word for and and can also mean on; check | PA-W3 | 2026-12-03 |
+| pa-3013 | conjunctions | note | The note says ਕਿ differs from ਕੀ by its short vowel sign; check the claim | PA-W3 | 2026-12-03 |
+| pa-3005 | postpositions | note | The note says ਕੋਲ with a person says what they have with them; check | PA-W3 | 2026-12-03 |
+| pa-3004 | postpositions | note | The note gives ਘਰ ਦੇ ਉੱਤੇ as a longer form of ਘਰ ਉੱਤੇ; check | PA-W3 | 2026-12-03 |
+| pa-4004 | numbers-big | word | The dictionary lists both ਪੱਚੀ and ਪੰਝੀ for 25; confirm which is usual, and the Shahmukhi spelling | PA-W4A | 2026-12-03 |
+| pa-4002 | numbers-big | word | Shahmukhi spelling of 23 is the dictionary's and uses unusual letters; confirm | PA-W4A | 2026-12-03 |
+| pa-4003 | numbers-big | word | Shahmukhi spelling of 24 is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4019 | numbers-big | word | The dictionary lists ਚਾਲ਼ੀ and ਚਾਲ੍ਹੀ for 40; confirm which to teach | PA-W4A | 2026-12-03 |
+| pa-4020 | numbers-big | word | The forties are spelled with ਲ਼ as in the dictionary; confirm the spelling of 41 to 48 against everyday writing | PA-W4A | 2026-12-03 |
+| pa-4024 | numbers-big | word | The dictionary lists ਪੰਤਾਲ਼ੀ and ਪੰਜਤਾਲੀ for 45; confirm which is usual | PA-W4A | 2026-12-03 |
+| pa-4008 | numbers-big | note | The note says ਉਣ- at the start means one short of the next ten; confirm | PA-W4A | 2026-12-03 |
+| pa-4037 | numbers-big | word | Spelling of 58 is the dictionary's and may be a typo for ਅਠਵੰਜਾ, which was not found; confirm | PA-W4A | 2026-12-03 |
+| pa-4042 | numbers-big | word | Spelling of 63 with a subjoined ਰ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4048 | numbers-big | word | Spelling of 69 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4050 | numbers-big | word | Spelling of 71 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4073 | numbers-big | word | Spelling of 94 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4077 | numbers-big | word | Spelling of 99 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4000 | numbers-big | example | The examples of every number are composed from six patterns (age, houses, boys, girls, days); confirm they are natural | PA-W4A | 2026-12-03 |
+| pa-4078 | numbers-big | note | The note says ਸੌ comes before the noun, as in ਸੌ ਰੁਪਏ; confirm | PA-W4A | 2026-12-03 |
+| pa-4103 | food | word | Taught as feminine as in the dictionary; confirm gender | PA-W4A | 2026-12-03 |
+| pa-4106 | food | meaning | The dictionary glosses it cheese; taught as paneer, the fresh cheese; confirm | PA-W4A | 2026-12-03 |
+| pa-4116 | food | note | The note ties ਸਾਗ to mustard leaves, which the dictionary entry does not say; confirm | PA-W4A | 2026-12-03 |
+| pa-4123 | food | meaning | Glossed cauliflower and cabbage from a broad dictionary gloss; confirm | PA-W4A | 2026-12-03 |
+| pa-4135 | food | meaning | The dictionary glosses it lime; taught as lemon or lime; confirm | PA-W4A | 2026-12-03 |
+| pa-4151 | food | word | The dictionary's Shahmukhi spelling looked wrong and was left out; confirm the spelling | PA-W4A | 2026-12-03 |
+| pa-4153 | food | meaning | The dictionary glosses it uncooked rice; confirm the word is also used for cooked rice | PA-W4A | 2026-12-03 |
+| pa-4155 | food | word | Added from the builder's knowledge, not found in the dictionary dump; confirm the word, gender and meaning | PA-W4A | 2026-12-03 |
+| pa-4140 | food | note | The note gives ਨਾਸ਼ਤਾ ਕਰਨਾ for to have breakfast; not checked in the dictionary; confirm | PA-W4A | 2026-12-03 |
+| pa-4200 | groceries | word | The dictionary headword is ਬਾਜਾਰ; taught with the nukta spelling; confirm which is usual | PA-W4A | 2026-12-03 |
+| pa-4203 | groceries | word | Taught as masculine as in the dictionary; confirm gender | PA-W4A | 2026-12-03 |
+| pa-4205 | groceries | word | Taught as masculine as in the dictionary; confirm gender | PA-W4A | 2026-12-03 |
+| pa-4211 | groceries | meaning | Glossed shopping; the dictionary gives merchandise and a deal; confirm the shopping sense | PA-W4A | 2026-12-03 |
+| pa-4301 | market | word | The dictionary entry is spelled ਕ਼ੀਮਤ with a nukta; taught without it; confirm which is usual | PA-W4A | 2026-12-03 |
+| pa-4307 | market | note | The note says ਰੁਪਏ is the form after a number, as in ਪੰਜ ਰੁਪਏ; not in the dictionary entry; confirm | PA-W4A | 2026-12-03 |
+| pa-4405 | directions | meaning | Glossed to wander or go around from the dictionary; the turn sense is left out and ਮੁੜਨਾ was not found, confirm the gloss and examples | PA-W4A | 2026-12-03 |
+| pa-4401 | directions | word | Taught with ਲ਼ as the dictionary headword; the plain spelling ਗਲੀ is also common; confirm which to teach | PA-W4A | 2026-12-03 |
+| pa-4500 | grammar-likes | note | The note says to like is said with ਮੈਨੂੰ and the thing liked; confirm the construction | PA-W4A | 2026-12-03 |
+| pa-4520 | grammar-needs-sentences | note | The note says ਚਾਹੀਦਾ agrees with the thing needed and is a form of ਚਾਹੁਣਾ; confirm | PA-W4A | 2026-12-03 |
+| pa-4535 | grammar-needs-sentences | note | Must is said with the plain subject and ਜਾਣਾ ਹੈ, as the path plan states; confirm it is natural | PA-W4A | 2026-12-03 |
+| pa-4571 | grammar-questions-sentences | meaning | The price question for more than one thing is composed; confirm ਕਿੰਨੇ ਦੇ is natural | PA-W4A | 2026-12-03 |
+| pa-4609 | grammar-likes-sentences | note | A verb in its ਣਾ form as the thing liked, with ਹੈ; confirm | PA-W4A | 2026-12-03 |
+| pa-4640 | grammar-sentences | note | The note says ਦੋਸਤ is the same for a boy and a girl; confirm | PA-W4A | 2026-12-03 |
+| pa-4729 | grammar-continuous-sentences | meaning | Composed continuous sentence with ਉਡੀਕ ਰਿਹਾ; confirm the stem and the use of ਤੁਹਾਨੂੰ | PA-W4A | 2026-12-03 |
+| pa-4083 | numbers-big | word | 96 is spelled ਛਿਆਨਵੇਂ from the pattern of 95 and 97; the dictionary spelling was malformed, confirm | PA-W4A | 2026-12-03 |
+| pa-4103 | food | meaning | Gender of ਦਹੀਂ taken from the dictionary; native check of gender needed | PA-W4A | 2026-12-03 |
 | unit-level | script-vowel-signs | note | Sign names (kannā, sihārī, bihārī, aunkaṛ, dulaiṅkaṛ, lāṅ, dulāṅ, hōṛā, kanauṛā, tippi, bindi, addak) are the builder's from the dictionary pages; confirm. Tippi, bindi and addak are taught through the words ਚੰਗਾ, ਹਾਂ, ਇੱਕ and ਵੱਡਾ, which are refs to earlier cards | PA-100 | 2026-12-03 |
 | unit-level | script-tone-spelling | note | The deck reuses nine tones cards as refs with a spelling note; confirm the rule as stated (low tone at the start for ਘ ਝ ਢ ਧ ਭ, high tone for ਹ after a vowel or after a breathy letter) | PA-100 | 2026-12-03 |
 | unit-level | script-shahmukhi-letters | shahmukhi | The Shahmukhi letters and the Gurmukhi equivalents are the builder's; ݨ (for ਣ) is said to be used by some writers, and ق (q) and ں and ھ as the aspirate mark are taught only in the notes or the digraph cards; confirm each note, and the letters said as ਸ ਜ਼ ਤ for the Arabic-origin ث ص ض ط ظ ذ | PA-100 | 2026-12-03 |
