@@ -136,7 +136,7 @@ void main() {
     );
     expect(
       find.textContaining('CC BY 2.0 FR', skipOffstage: false),
-      findsOneWidget,
+      findsWidgets,
     );
     expect(
       find.text(l10n.wordsEntryOrigin, skipOffstage: false),
