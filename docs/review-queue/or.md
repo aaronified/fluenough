@@ -572,6 +572,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5013 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5014 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5014 | transport | example | ଚଢ଼େ and ଚଢ଼ନ୍ତି are built by the present rule from ଚଢ଼ିବା, a word not in the data; confirm the forms | OR-wave5 | 2026-12-04 |
+| or-5014 | transport | note | The stem is given as ଚଢ଼ with the flap ଢ଼; confirm the spelling and the reading | OR-wave5 | 2026-12-04 |
 | or-5100 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5101 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5102 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
@@ -579,43 +580,46 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5104 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5105 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5106 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5107 | body | example | ଦାନ୍ତ ଧୋଏ for brushing the teeth: confirm it is the usual verb, or whether another word is said | OR-wave5 | 2026-12-04 |
+| or-5107 | body | example | ଦାନ୍ତ ଧୋଏ is given as washing the teeth; ଦାନ୍ତ ମାଜେ may be the usual word for brushing; confirm | OR-wave5 | 2026-12-04 |
 | or-5108 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5109 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5109 | body | example | ମୋ ଗଳାରେ ଯନ୍ତ୍ରଣା ହେଉଛି for throat pain; confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5110 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5111 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5112 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5113 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5113 | body | example | ମୋ ପେଟ ଖରାପ ହେଉଛି for an upset stomach, with ହେଉଛି and not ଅଛି; confirm | OR-wave5 | 2026-12-04 |
 | or-5114 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5115 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5116 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5117 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5118 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5119 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5120 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5119 | body | example | ମୋ ଆଣ୍ଠୁରେ ଯନ୍ତ୍ରଣା ହେଉଛି, with ହେଉଛି and not ଅଛି; confirm it is the usual way to say it hurts | OR-wave5 | 2026-12-04 |
+| or-5120 | body | example | ମୋ କହୁଣିରେ ଯନ୍ତ୍ରଣା ହେଉଛି, with ହେଉଛି and not ଅଛି; confirm it is the usual way to say it hurts | OR-wave5 | 2026-12-04 |
 | or-5121 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5122 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5123 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5124 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5125 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5126 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5126 | body | example | ତାଙ୍କ ଚର୍ମ କୋମଳ uses କୋମଳ, a word not taught here; confirm it is the usual word for soft skin | OR-wave5 | 2026-12-04 |
 | or-5127 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5128 | body | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5128 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5129 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5130 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5131 | body | example | ମୋତେ ଜ୍ୱର ଅଛି and ପିଲାର ଜ୍ୱର ଅଛି: confirm the usual way to say someone has a fever, ଅଛି or ହୋଇଛି | OR-wave5 | 2026-12-04 |
-| or-5132 | body | example | ମୋତେ କାସ ଅଛି and ପିଲାର କାସ ଅଛି: confirm the usual way to say someone has a cough | OR-wave5 | 2026-12-04 |
+| or-5131 | body | example | ମୋତେ ଜ୍ୱର ହୋଇଛି is built with ହୋଇଛି, not ଅଛି, for having a fever; confirm it is the usual way | OR-wave5 | 2026-12-04 |
+| or-5132 | body | word | Spelled କାଶ with ଶ; the data has କାସ with ସ; confirm the spelling | OR-wave5 | 2026-12-04 |
+| or-5132 | body | example | ମୋତେ କାଶ ହେଉଛି with ହେଉଛି for a cough; confirm it is the usual way to say it | OR-wave5 | 2026-12-04 |
 | or-5133 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5134 | body | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
-| or-5134 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5134 | body | example | ଯନ୍ତ୍ରଣା ହେଉଛି is used for pain, not ଯନ୍ତ୍ରଣା ଅଛି; confirm it is the usual pattern | OR-wave5 | 2026-12-04 |
 | or-5200 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5201 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5202 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5203 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5204 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5205 | places | note | ପୁଲିସ ଥାନା as the full name of a police station; confirm | OR-wave5 | 2026-12-04 |
 | or-5205 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5206 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5207 | places | word | Spelled କଚେରୀ, as in speech; the data may have କଚିରି; ଅଦାଲତ is given as the formal word; confirm | OR-wave5 | 2026-12-04 |
 | or-5207 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5208 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5209 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
@@ -628,9 +632,11 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5212 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5213 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5213 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5214 | places | note | ବଣ as the native word and ଜଙ୍ଗଲ as the common one is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5214 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5215 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5216 | places | example | ବହୁତ is used as 'very' in ପର୍ବତ ବହୁତ ଉଚ୍ଚ though the course teaches ଖୁବ୍; confirm the sentence or replace | OR-wave5 | 2026-12-04 |
+| or-5217 | places | note | ନଈ as the shorter, spoken form of ନଦୀ is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5217 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5218 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5219 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
@@ -638,12 +644,14 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5221 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5222 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5223 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5224 | places | note | The split between a ଘର, possibly of mud, and a କୋଠା, a built house, is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5224 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5225 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5225 | places | example | ମୋ ଘରେ ତିନିଟି କୋଠରି ଅଛି uses the counting form ଟି after the number; confirm | OR-wave5 | 2026-12-04 |
 | or-5226 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5227 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5228 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5229 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5230 | places | note | The grounds of Cuttack and Bhubaneswar named ମଇଦାନ in the note are from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5230 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5231 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5232 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
@@ -682,6 +690,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5321 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5322 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5323 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5324 | things | word | Spelled ଝାଡ଼ୁ with the flap ଡ଼; confirm the spelling against ଝାଡୁ with a plain ଡ | OR-wave5 | 2026-12-04 |
 | or-5324 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5325 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5326 | things | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
@@ -699,12 +708,13 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5335 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5336 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5337 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5338 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5338 | things | example | ସାଇକେଲର ଦୁଇଟି ଚକ ଅଛି uses the counting form ଟି after the number; confirm | OR-wave5 | 2026-12-04 |
 | or-5339 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5400 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5401 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5402 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5403 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5404 | home | word | କାନ୍ଥ is the headword for wall, not in the data; ଦେୱାଲ୍ is the Hindi-leaning variant in the note; confirm | OR-wave5 | 2026-12-04 |
 | or-5404 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5405 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5406 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
@@ -716,11 +726,12 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5412 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5413 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5414 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
-| or-5415 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5415 | home | word | ନଳ for a pipe and a tap, and କଳ for a tap, are from the architect's knowledge; confirm which is usual | OR-wave5 | 2026-12-04 |
+| or-5415 | home | example | ନଳରୁ ପାଣି ଆସୁଛି for water from the tap; confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5416 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5417 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5418 | home | word | ଦୀପ spelling: the data has ଦିପ with a short vowel; ଦୀପ is the Sanskrit spelling; confirm | OR-wave5 | 2026-12-04 |
-| or-5418 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5418 | home | example | ଘରେ ଦୁଇଟି ଦୀପ ଅଛି uses the counting form ଟି after the number; confirm | OR-wave5 | 2026-12-04 |
 | or-5419 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5420 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5421 | home | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
@@ -766,6 +777,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5601 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5602 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5603 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5604 | animals | word | ଭେଡ଼ା is the headword for sheep, with ଭେଡ଼ି the ewe in the note; the data has ଭେଡ଼; confirm | OR-wave5 | 2026-12-04 |
 | or-5604 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5605 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5606 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
@@ -797,17 +809,22 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5630 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5700 | grammar-differences-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5700 | grammar-differences-words | example | ମୋ ଭାଇ ମୋ ସମାନ ଲମ୍ବା: confirm ସମାନ before the adjective means as tall as me | OR-wave5 | 2026-12-04 |
+| or-5700 | grammar-differences-words | note | ଏହା ତାହା ସହିତ ସମାନ for this is the same as that is composed; confirm | OR-wave5 | 2026-12-04 |
 | or-5701 | grammar-differences-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5701 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5702 | grammar-differences-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
-| or-5702 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5702 | grammar-differences-words | example | ଏହା ତାହା ଠାରୁ ଅଲଗା uses ତାହା for that on its own; confirm | OR-wave5 | 2026-12-04 |
+| or-5703 | grammar-differences-words | note | ଅପେକ୍ଷା as the written comparative, as in ମୋ ଅପେକ୍ଷା ସେ ବଡ଼, is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5703 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5704 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5750 | grammar-classifiers-words | note | Counting animals with ଟା, as in ଦୁଇଟା ଗାଈ, is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5750 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5751 | grammar-classifiers-words | note | Use of ଟି against ଟା, careful or small things, is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
 | or-5751 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5752 | grammar-classifiers-words | note | ଗୋଟିଏ before a noun and ଟିଏ after it, for things, with ଜଣେ for a person; confirm | OR-wave5 | 2026-12-04 |
 | or-5752 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5753 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5754 | grammar-classifiers-words | note | ଗୋଟିଏ as the plain one and ଗୋଟା as the whole of it; confirm | OR-wave5 | 2026-12-04 |
 | or-5754 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
 | or-5755 | grammar-classifiers-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5755 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
@@ -816,10 +833,10 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5802 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5803 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5804 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
-| or-5805 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5805 | differences | word | ତାହା stands for that on its own in a composed sentence, with ସେହି kept for that before a noun; native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5806 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5807 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
-| or-5808 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5808 | differences | word | ତାହା stands for that on its own in a composed sentence, with ସେହି kept for that before a noun; native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5809 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5810 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5811 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
@@ -848,7 +865,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5908 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5909 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5910 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
-| or-5911 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5911 | future | word | ସକାଳୁ for early in the morning is ସକାଳ with a final ୁ; composed sentence, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5912 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5913 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 
@@ -913,18 +930,19 @@ Course-wide and unit-level doubts, in the older table.
 | unit-level | food | The foods and fruits not in the data are from the architect's knowledge; confirm the spelling of ଦହି, ଘିଅ, ଲଙ୍କା, ବାଇଗଣ, ଟମାଟୋ, ମସଲା, ରସଗୋଲା, ଖିରି, ମୁଢ଼ି and ଗୁଡ଼ | OR-wave4 | 2026-12-04 |
 | unit-level | work | ଚାଷୀ, ନର୍ସ and ଛାତ୍ରୀ are not in the data; caste-linked trade names were left out on purpose. Confirm the list is fit for a first course | OR-wave4 | 2026-12-04 |
 | unit-level | directions | ମୋଡ଼, ଛକ and ଘୁରିବା are not in the data; ସୋଜା and ସିଧା both mean straight. Confirm which is usual in giving directions | OR-wave4 | 2026-12-04 |
-| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ରିକ୍ସା, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
-| unit-level | body | ଯନ୍ତ୍ରଣା, pain, is not in the data; ଅଛି is used for having a fever, cough or pain, as in ମୋତେ ଜ୍ୱର ଅଛି. Confirm this is the usual way and not ହୋଇଛି | OR-wave5 | 2026-12-04 |
+| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
+| unit-level | body | ଯନ୍ତ୍ରଣା, pain, is not in the data; ହେଉଛି is used for pain and cough, ହୋଇଛି for fever, as in ମୋତେ ଜ୍ୱର ହୋଇଛି. Confirm these are the usual patterns | OR-wave5 | 2026-12-04 |
 | unit-level | body | ପାଦ and ଗୋଡ଼ are both given as foot and leg; the data glosses ପାଦ wrongly. Confirm the split of leg and foot, and ବାଳ against କେଶ for hair | OR-wave5 | 2026-12-04 |
 | unit-level | places | The city names ଭୁବନେଶ୍ୱର, କଟକ, ପୁରୀ and ସମ୍ବଲପୁର are given as nouns. Confirm that names belong in a word deck, and that ପୁରୀ and the spelling of the others are right | OR-wave5 | 2026-12-04 |
 | unit-level | places | ହୋଟେଲ, ପାର୍କ, ଡାକଘର, ମସଜିଦ and ଗିର୍ଜା are not in the data; confirm the spellings and that ହୋଟେଲ also means a small eating place | OR-wave5 | 2026-12-04 |
 | unit-level | things | ସାବୁନ, ଚଷମା, ବୋତଲ, ମୋବାଇଲ୍ and ଘଡ଼ି are not in the data. The data glosses ଘଡ଼ି only as gong. Confirm the spellings, and ଛତା with the short vowel | OR-wave5 | 2026-12-04 |
 | unit-level | home | ରୋଷେଇଘର, ଚୁଲି, ବାଥରୁମ, ପଙ୍ଖା, ଦୀପ and ଆଲୋକ: the first four are not in the data; ଦୀପ is spelled with the long ī, the data has ଦିପ. Confirm | OR-wave5 | 2026-12-04 |
-| unit-level | differences | The table is built by rule: ପରି for as, ଅଧିକ and କମ୍ before the adjective. The unit name differences is read as comparison; confirm the reading and the cells | OR-wave5 | 2026-12-04 |
+| unit-level | differences | The table is built by rule: ତାହା ପରି for as, ତାହାଠାରୁ with ଅଧିକ and କମ୍ for more and less, and ସେ ତାଙ୍କ for ବୁଢ଼ା. Confirm the cells and ତାହା for that on its own | OR-wave5 | 2026-12-04 |
 | unit-level | differences | ସମାନ, ଭିନ୍ନ and ଅଲଗା are not in the data; confirm them, and ଟିକିଏ ଅଧିକ and ମୋ ସମାନ ଲମ୍ବା as natural | OR-wave5 | 2026-12-04 |
 | unit-level | classifiers | Counting with ଜଣେ, ଦୁଇ ଜଣ, ଦୁଇଟା, ଏକ ଖଣ୍ଡ and the plurals ମାନେ and ଗୁଡ଼ିକ is built by rule. Confirm each cell, and whether ଟିଏ joins every noun | OR-wave5 | 2026-12-04 |
+| unit-level | classifiers | ମାମୁଁମାନେ, uncles, is built by rule and looks like ମାମାନେ, mothers, from ମା; confirm ମାମୁଁମାନେ is the plural used | OR-wave5 | 2026-12-04 |
 | unit-level | classifiers | ଟି against ଟା, and ଗୋଟା as a counting word, are from the architect's knowledge and the data glosses only. Confirm the use of each | OR-wave5 | 2026-12-04 |
 | unit-level | clothes | ପ୍ୟାଣ୍ଟ, ଧୋତି, ଟୋପି, ଚପଲ, ଚୁଡ଼ି, ମାଳା, ବେଲ୍ଟ and ସାଇଜ are not in the data; confirm. ଅଞ୍ଚଳ is glossed end of cloth in the data; confirm end of a sari | OR-wave5 | 2026-12-04 |
-| unit-level | animals | ବାନର, ମଶା, ବେଙ୍ଗ and ଭେଡ଼ା are not in the data; the data has ଭେଡ଼ for sheep. The data's କାଉ and the taught କାକ are one bird; confirm both are said | OR-wave5 | 2026-12-04 |
+| unit-level | animals | ବାନର, ମଶା, ବେଙ୍ଗ and ଭେଡ଼ା are not in the data; the data has ଭେଡ଼ for sheep, and ଭେଡ଼ି is the ewe in the note. The data's କାଉ and the taught କାକ are one bird; confirm both are said | OR-wave5 | 2026-12-04 |
 | unit-level | future | Every cell is built by rule: the stem plus ି ୁ ୁ none େ none େ. Check ଆମେ and ତୁ with ୁ, ସେ with none, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା | OR-wave5 | 2026-12-04 |
 | unit-level | future | ମୁଁ କାଲି ଯିବି, with କାଲି for tomorrow, and the negative with ନାହିଁ after the verb are from the architect's knowledge; confirm the word order and ସେ ଯିବ against ସେ ଯିବେ | OR-wave5 | 2026-12-04 |

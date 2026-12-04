@@ -209,12 +209,14 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋ ଗଳା ଶୁଖିଲା।"
-        reading: "mo gaḷā śukhilā."
-        ipa: "mo ɡɔɭa sukʰila"
+      - target: "ମୋ ଗଳାରେ ଯନ୍ତ୍ରଣା ହେଉଛି।"
+        reading: "mo gaḷāre jantraṇā heuchi."
+        ipa: "mo ɡɔɭaɾe d͡ʒɔn̪t̪ɾɔɳa ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋ", ref: "or-0459" }
-          - { word: "ଶୁଖିଲା", ref: "or-1318" }
+          - { word: "ଗଳାରେ", base: "ଗଳା", reading: "gaḷā" }
+          - { word: "ଯନ୍ତ୍ରଣା", ref: "or-5134" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
       - target: "ମୋ ଗଳା ଖରାପ।"
         reading: "mo gaḷā kharāpa."
         ipa: "mo ɡɔɭa kʰɔɾapɔ"
@@ -298,13 +300,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋ ପେଟ ଖରାପ ଅଛି।"
-        reading: "mo peṭa kharāpa achi."
-        ipa: "mo peʈɔ kʰɔɾapɔ ɔt͡ʃʰi"
+      - target: "ମୋ ପେଟ ଖରାପ ହେଉଛି।"
+        reading: "mo peṭa kharāpa heuchi."
+        ipa: "mo peʈɔ kʰɔɾapɔ ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋ", ref: "or-0459" }
           - { word: "ଖରାପ", ref: "or-1310" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
       - target: "ମୁଁ ପେଟ ଧରେ।"
         reading: "mũ peṭa dhare."
         ipa: "mũ peʈɔ d̪ʱɔɾe"
@@ -429,14 +431,14 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋ ଆଣ୍ଠୁରେ ଯନ୍ତ୍ରଣା ଅଛି।"
-        reading: "mo āṇṭhure jantraṇā achi."
-        ipa: "mo aɳʈʰuɾe d͡ʒɔn̪t̪ɾɔɳa ɔt͡ʃʰi"
+      - target: "ମୋ ଆଣ୍ଠୁରେ ଯନ୍ତ୍ରଣା ହେଉଛି।"
+        reading: "mo āṇṭhure jantraṇā heuchi."
+        ipa: "mo aɳʈʰuɾe d͡ʒɔn̪t̪ɾɔɳa ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋ", ref: "or-0459" }
           - { word: "ଆଣ୍ଠୁରେ", base: "ଆଣ୍ଠୁ", reading: "āṇṭhu" }
           - { word: "ଯନ୍ତ୍ରଣା", ref: "or-5134" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
       - target: "ଆଣ୍ଠୁ ଉପରେ ହାତ ରଖ।"
         reading: "āṇṭhu upare hāta rakha."
         ipa: "aɳʈʰu upɔɾe ɦat̪ɔ ɾɔkʰɔ"
@@ -453,14 +455,14 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋ କହୁଣିରେ ଯନ୍ତ୍ରଣା ଅଛି।"
-        reading: "mo kahuṇire jantraṇā achi."
-        ipa: "mo kɔɦuɳiɾe d͡ʒɔn̪t̪ɾɔɳa ɔt͡ʃʰi"
+      - target: "ମୋ କହୁଣିରେ ଯନ୍ତ୍ରଣା ହେଉଛି।"
+        reading: "mo kahuṇire jantraṇā heuchi."
+        ipa: "mo kɔɦuɳiɾe d͡ʒɔn̪t̪ɾɔɳa ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋ", ref: "or-0459" }
           - { word: "କହୁଣିରେ", base: "କହୁଣି", reading: "kahuṇi" }
           - { word: "ଯନ୍ତ୍ରଣା", ref: "or-5134" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
       - target: "ଏହା ମୋ କହୁଣି।"
         reading: "ehā mo kahuṇi."
         ipa: "eɦa mo kɔɦuɳi"
@@ -582,12 +584,12 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ତାଙ୍କ ଚର୍ମ କଅଁଳ।"
-        reading: "tāṅka carma kaãḷa."
-        ipa: "t̪aŋkɔ t͡ʃɔɾmɔ kɔɔ̃ɭɔ"
+      - target: "ତାଙ୍କ ଚର୍ମ କୋମଳ।"
+        reading: "tāṅka carma komaḷa."
+        ipa: "t̪aŋkɔ t͡ʃɔɾmɔ komɔɭɔ"
         bases:
           - { word: "ତାଙ୍କ", ref: "or-0466" }
-          - { word: "କଅଁଳ", ref: "or-1326" }
+          - { word: "କୋମଳ", base: "କୋମଳ", reading: "komaḷa" }
       - target: "ମୋ ଚର୍ମ ଶୁଖିଲା।"
         reading: "mo carma śukhilā."
         ipa: "mo t͡ʃɔɾmɔ sukʰila"
@@ -688,39 +690,39 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋତେ ଜ୍ୱର ଅଛି।"
-        reading: "mote jwara achi."
-        ipa: "mot̪e d͡ʒwɔɾɔ ɔt͡ʃʰi"
+      - target: "ମୋତେ ଜ୍ୱର ହୋଇଛି।"
+        reading: "mote jwara hoichi."
+        ipa: "mot̪e d͡ʒwɔɾɔ ɦoit͡ʃʰi"
         bases:
           - { word: "ମୋତେ", ref: "or-0461" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
-      - target: "ପିଲାର ଜ୍ୱର ଅଛି।"
-        reading: "pilāra jwara achi."
-        ipa: "pilaɾɔ d͡ʒwɔɾɔ ɔt͡ʃʰi"
+          - { word: "ହୋଇଛି", ref: "or-1008" }
+      - target: "ପିଲାର ଜ୍ୱର ହୋଇଛି।"
+        reading: "pilāra jwara hoichi."
+        ipa: "pilaɾɔ d͡ʒwɔɾɔ ɦoit͡ʃʰi"
         bases:
           - { word: "ପିଲାର", ref: "or-0511" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "ହୋଇଛି", ref: "or-1008" }
   - id: "or-5132"
-    target: "କାସ"
-    reading: "kāsa"
+    target: "କାଶ"
+    reading: "kāśa"
     ipa: "kasɔ"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋତେ କାସ ଅଛି।"
-        reading: "mote kāsa achi."
-        ipa: "mot̪e kasɔ ɔt͡ʃʰi"
+      - target: "ମୋତେ କାଶ ହେଉଛି।"
+        reading: "mote kāśa heuchi."
+        ipa: "mot̪e kasɔ ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋତେ", ref: "or-0461" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
-      - target: "ପିଲାର କାସ ଅଛି।"
-        reading: "pilāra kāsa achi."
-        ipa: "pilaɾɔ kasɔ ɔt͡ʃʰi"
+          - { word: "ହେଉଛି", ref: "or-1008" }
+      - target: "ପିଲାର କାଶ ହେଉଛି।"
+        reading: "pilāra kāśa heuchi."
+        ipa: "pilaɾɔ kasɔ ɦeut͡ʃʰi"
         bases:
           - { word: "ପିଲାର", ref: "or-0511" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
   - id: "or-5133"
     target: "ଔଷଧ"
     reading: "auṣadha"
@@ -752,17 +754,17 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - target: "ମୋ ମୁଣ୍ଡରେ ଯନ୍ତ୍ରଣା ଅଛି।"
-        reading: "mo muṇḍare jantraṇā achi."
-        ipa: "mo muɳɖɔɾe d͡ʒɔn̪t̪ɾɔɳa ɔt͡ʃʰi"
+      - target: "ମୋ ମୁଣ୍ଡରେ ଯନ୍ତ୍ରଣା ହେଉଛି।"
+        reading: "mo muṇḍare jantraṇā heuchi."
+        ipa: "mo muɳɖɔɾe d͡ʒɔn̪t̪ɾɔɳa ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋ", ref: "or-0459" }
           - { word: "ମୁଣ୍ଡରେ", ref: "or-5101" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
-      - target: "ମୋ ପେଟରେ ଯନ୍ତ୍ରଣା ଅଛି।"
-        reading: "mo peṭare jantraṇā achi."
-        ipa: "mo peʈɔɾe d͡ʒɔn̪t̪ɾɔɳa ɔt͡ʃʰi"
+          - { word: "ହେଉଛି", ref: "or-1008" }
+      - target: "ମୋ ପେଟରେ ଯନ୍ତ୍ରଣା ହେଉଛି।"
+        reading: "mo peṭare jantraṇā heuchi."
+        ipa: "mo peʈɔɾe d͡ʒɔn̪t̪ɾɔɳa ɦeut͡ʃʰi"
         bases:
           - { word: "ମୋ", ref: "or-0459" }
           - { word: "ପେଟରେ", ref: "or-5113" }
-          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
