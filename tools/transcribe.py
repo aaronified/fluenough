@@ -859,6 +859,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return sanskrit(text, lang)
     if lang == "ne":
         return nepali(text, hint)
+    if lang == "mai":
+        return maithili(text, hint)
     if (lang, text) in WORDS:
         reading, ipa = WORDS[(lang, text)]
         return Transcription(reading, ipa, True)
@@ -7827,6 +7829,348 @@ def nepali(text: str, hint: str | None = None) -> Transcription:
             reading.append(QUOTES.get(t, DANDA.get(t, t)))
     # The validator requires NFC: ã ĩ ũ compose, the tie bar and the dental
     # sign (t͡s, t̪) stay as they are.
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        not hint or bool(hints))
+
+# --- Maithili ----------------------------------------------------------------
+
+# Maithili (mai) in Devanagari: the reading in ISO 15919's letters as the decks
+# write it, and broad IPA. Sources (all CC BY-SA, read 2026-12-04):
+# en.wikipedia.org "Maithili language" (Phonology, Orthography and the notes
+# on the vowel table) and en.wiktionary.org Module:mai-IPA and
+# Module:mai-translit (the code behind {{mai-IPA}} on Maithili entries).
+#
+#   Vowels: the inherent अ is ə (Wikipedia ə~ɐ, Wiktionary ə; ɔ is the
+#     separate short back vowel that the sources write with the Devanagari
+#     Extended sign, and Wikipedia adds that it is ə in northern dialects
+#     and o in the southernmost: the course's cards use ə, so does the
+#     engine, and _MAI_A is the one place to change it); इ ɪ and उ ʊ are
+#     short and ई iː ऊ uː long (so the IPA keeps the length that the Nepali
+#     engine drops); ए eː ओ oː (the short ॆ ॊ are e o); आ aː; ऐ əɪ̯ and
+#     औ əʊ̯ (Wikipedia's diphthongs; it adds that they and eː oː often
+#     swap, which the engine does not model); ऋ rɪ (Wiktionary); ऑ ɔ, ऍ æ.
+#     An independent vowel after a vowel is a glide: आइ aːi̯, आउ aːu̯,
+#     आए aːe̯, आओ aːo̯, as the diphthong list in Wikipedia has them.
+#     A chandrabindu, or an anusvara not before a stop, nasalises the vowel
+#     (ãː ĩː ə̃); Wikipedia's further rule that every vowel next to a nasal
+#     consonant is nasal is not modelled.
+#   Consonants: च छ ज झ are the alveolo-palatal affricates t͡ɕ t͡ɕʰ d͡ʑ d͡ʑʱ
+#     (both sources); श and ष are s, because Wikipedia says ɕ ʂ occur only
+#     marginally in tatsama words and "are typically pronounced as /s/",
+#     except ɕ before च छ and ʂ before ट ठ, which the engine writes; ष्प is
+#     ɸp and ह्य is ɦʑ (Wikipedia); क्ष is t͡ɕʰ, after a vowel t̚t͡ɕʰ
+#     (Wiktionary); ज्ञ is d͡ʑɲ (Wiktionary's letter by letter value; no
+#     source gives a special one); त थ द ध are dental, ट ठ ड ढ retroflex;
+#     ण ɳ and ञ ɲ as Wikipedia's table; र is ɾ; व ʋ everywhere (the
+#     sources also give b word-initially and w in clusters: not modelled);
+#     ह ɦ; the murmured stops are ɡʱ bʱ d̪ʱ and so on; ड़ ɽ and ढ़ ɽʱ; the
+#     Perso-Arabic letters q x ɣ z f as the other Devanagari engines here.
+#     Wikipedia's "ɖ and ɖʱ become ɽ ɽʱ after a vowel" is not modelled
+#     (it belongs in a deck's phonetic rules, as Nepali's does).
+#   Schwa: a final inherent vowel is not said (Wikipedia: "Final schwa is
+#     deleted in Maithili, though written": घर ɡʱər, हम ɦəm), except in a
+#     word of one consonant letter and after a conjunct ending in r l y v,
+#     where a weak ᵊ stays. A medial inherent vowel between two syllables,
+#     where Hindi would drop it (right to left, not in a conjunct), is
+#     weakened and not dropped, because Wikipedia says "Maithili weakens the
+#     non-final schwa, instead of deleting it" and Wiktionary writes
+#     हमरा ɦəmᵊraː; so सरकार is sərᵊkaːr. The reading keeps its a.
+#     _MAI_WEAK_MEDIAL = False drops the medial vowel instead. A hint (the
+#     word typed in Latin letters) that ends in a keeps the final one, and a
+#     hint that types the medial a keeps it whole (ə).
+#   Not marked: stress, and the "backward transposition" of a final i or u
+#     (अछि as əit͡ɕʰ), which Wikipedia calls a recent colloquial change.
+#   The reading: च c, छ ch, श ś, ष ṣ, ण ṇ, व v, ऋ ri, ए ओ e o (their long
+#     value is in the IPA), ऐ औ ai au; a nasal vowel has a tilde (hã, ahā̃);
+#     an anusvara is ṁ at the end of a word or before y r l v s h, and the
+#     nasal of the next stop's class before a stop.
+
+_MAI_A = "ə"
+_MAI_WEAK_MEDIAL = True
+_MAI_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡ɕ"), 0x1B: ("ch", "t͡ɕʰ"), 0x1C: ("j", "d͡ʑ"),
+    0x1D: ("jh", "d͡ʑʱ"), 0x1E: ("ñ", "ɲ"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "ɳ"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("y", "j"), 0x30: ("r", "ɾ"), 0x32: ("l", "l"), 0x35: ("v", "ʋ"),
+    0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
+}
+_MAI_NUKTA = {0x15: ("q", "q"), 0x16: ("k͟h", "x"), 0x17: ("ġ", "ɣ"),
+              0x1C: ("z", "z"), 0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"),
+              0x2B: ("f", "f"), 0x2F: ("ẏ", "j")}
+_MAI_V = {"a": ("a", _MAI_A), "aa": ("ā", "aː"), "i": ("i", "ɪ"),
+          "ii": ("ī", "iː"), "u": ("u", "ʊ"), "uu": ("ū", "uː"),
+          "r": ("ri", "rɪ"), "e": ("e", "eː"), "se": ("e", "e"),
+          "ai": ("ai", "əɪ̯"), "o": ("o", "oː"), "so": ("o", "o"),
+          "au": ("au", "əʊ̯"), "ae": ("ê", "æ"), "ao": ("ô", "ɔ")}
+# After a vowel an independent vowel is a glide (आइ aːi̯).
+_MAI_GLIDE = {"i": "i̯", "ii": "i̯", "u": "u̯", "uu": "u̯", "e": "e̯",
+              "se": "e̯", "o": "o̯", "so": "o̯"}
+_MAI_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+              0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x0E: "se", 0x10: "ai",
+              0x13: "o", 0x12: "so", 0x14: "au", 0x0D: "ae", 0x11: "ao"}
+_MAI_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+             0x43: "r", 0x47: "e", 0x46: "se", 0x48: "ai", 0x4B: "o",
+             0x4A: "so", 0x4C: "au", 0x45: "ae", 0x49: "ao"}
+_MAI_NASAL_OF = _NE_NASAL_OF
+_MAI_NASAL_IPA = {"ṅ": "ŋ", "ñ": "ɲ", "ṇ": "ɳ", "n": "n", "m": "m"}
+_MAI_TOKEN = _NE_TOKEN
+_MAI_TILDE = {"a": "ã", "e": "ẽ", "i": "ĩ", "o": "õ", "u": "ũ"}
+_MAI_SONORANT = ("r", "l", "y", "v")
+
+
+@dataclass
+class _MaiSeg:
+    kind: str                 # C consonant, V independent vowel, N mark
+    iso: str = ""
+    ipa: str = ""
+    letter: str = ""          # a consonant's plain ISO letter
+    vowel: str | None = None  # a consonant's vowel: a (inherent) ... or None
+    inherent: bool = False
+    weak: bool = False        # the inherent vowel is said weak (ᵊ)
+    cluster: bool = False     # member of a conjunct after the first
+    mark: str = ""            # N: can, anu or vis
+    ks: bool = False          # क्ष said as one sound
+
+
+def _mai_parse(word: str) -> list[_MaiSeg]:
+    segs: list[_MaiSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    after_virama = False
+    while i < n:
+        c = chars[i]
+        o = ord(c) - 0x900
+        if o in _MAI_C or o in _NE_PRECOMPOSED:
+            if o in _NE_PRECOMPOSED:
+                o = _NE_PRECOMPOSED[o]
+                iso, ipa = _MAI_NUKTA[o]
+            else:
+                iso, ipa = _MAI_C[o]
+            i += 1
+            if i < n and ord(chars[i]) - 0x900 == NUKTA_SIGN:
+                if o not in _MAI_NUKTA:
+                    raise CannotRead(f"{word}: no Maithili letter {c}+nukta")
+                iso, ipa = _MAI_NUKTA[o]
+                i += 1
+            seg = _MaiSeg("C", iso, ipa, iso, cluster=after_virama)
+            if i < n and ord(chars[i]) - 0x900 == VIRAMA:
+                i += 1
+                seg.vowel = None
+                after_virama = True
+            else:
+                after_virama = False
+                if i < n and (ord(chars[i]) - 0x900) in _MAI_SIGN:
+                    seg.vowel = _MAI_SIGN[ord(chars[i]) - 0x900]
+                    i += 1
+                else:
+                    seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        after_virama = False
+        if o in _MAI_INDEP:
+            segs.append(_MaiSeg("V", vowel=_MAI_INDEP[o]))
+        elif o == ANUSVARA:
+            segs.append(_MaiSeg("N", mark="anu"))
+        elif o == CANDRABINDU:
+            segs.append(_MaiSeg("N", mark="can"))
+        elif o == VISARGA:
+            segs.append(_MaiSeg("N", mark="vis"))
+        else:
+            raise CannotRead(f"{word}: {c!r} is not read in Maithili")
+        i += 1
+    # क्ष is said as one sound.
+    out: list[_MaiSeg] = []
+    for s in segs:
+        p = out[-1] if out else None
+        if s.kind == "C" and p and p.kind == "C" and p.vowel is None \
+                and (p.letter, s.letter) == ("k", "ṣ"):
+            p.iso = p.letter = "kṣ"
+            p.ipa, p.ks = "t͡ɕʰ", True
+            p.vowel, p.inherent = s.vowel, s.inherent
+            continue
+        out.append(s)
+    return out
+
+
+def _mai_keeps_final(segs: list[_MaiSeg], hint: str | None) -> str:
+    """How the word's final inherent vowel is said: "" not at all, "w" weak,
+    "a" whole."""
+    if hint is not None:
+        return "a" if hint.endswith("a") else ""
+    last = segs[-1]
+    if len(segs) == 1:
+        return "a"                      # one consonant letter: कहि क
+    if last.cluster and last.letter in _MAI_SONORANT:
+        return "w"                      # मित्र: a cluster that needs a vowel
+    return ""
+
+
+def _mai_nasalise(iso: list[str], ipa: list[str], at_iso: int, at_ipa: int,
+                  plain: str | None) -> None:
+    """A chandrabindu or an anusvara said on the vowel written at iso[at_iso]
+    and ipa[at_ipa]."""
+    s = ipa[at_ipa]
+    if s.endswith("̯") and len(s) == 2:   # a glide
+        ipa[at_ipa] = s + "\u0303"
+    elif s.endswith("̯"):             # a diphthong: both halves
+        ipa[at_ipa] = s[0] + "̃" + s[1:] + "̃"
+    elif s.endswith("ː"):
+        ipa[at_ipa] = s[:-1] + "̃ː"
+    else:
+        ipa[at_ipa] = s + "̃"
+    v = iso[at_iso]
+    if v in ("ai", "au"):
+        iso[at_iso] = v[0] + "̃" + v[1:]
+    elif v == "ri":
+        iso[at_iso] = v + "m̐"
+    else:
+        iso[at_iso] = v + "̃"
+    iso[at_iso] = unicodedata.normalize("NFC", iso[at_iso])
+
+
+def _mai_word(word: str, hint: str | None) -> tuple[str, str]:
+    segs = _mai_parse(word)
+    if not segs:
+        return "", ""
+    last = segs[-1]
+    if last.kind == "C" and last.inherent:
+        keep = _mai_keeps_final(segs, hint)
+        if keep != "a":
+            last.weak = keep == "w"
+            if keep == "":
+                last.vowel, last.inherent = None, False
+    # Medial: where Hindi drops an inherent vowel (between two syllables,
+    # right to left, not in a conjunct) it is said weak, or dropped when
+    # _MAI_WEAK_MEDIAL is off; before r l y v it is always weak.
+    for k in range(len(segs) - 2, 0, -1):
+        s, p, n = segs[k], segs[k - 1], segs[k + 1]
+        if s.kind != "C" or not s.inherent or s.cluster:
+            continue
+        if not (p.kind in ("V", "N") or (p.kind == "C" and p.vowel is not None)):
+            continue
+        # A weak vowel counts as dropped for the syllable before it, as in
+        # Hindi's right-to-left rule (बुझलहुँ bʊd͡ʑʱəlᵊɦʊ̃).
+        if n.kind != "C" or n.vowel is None or n.weak:
+            continue
+        if hint is not None and (_ne_fold(s.iso) + "a" + _ne_fold(n.iso)
+                                 in _ne_fold(hint)):
+            continue
+        if n.letter in _MAI_SONORANT or _MAI_WEAK_MEDIAL:
+            s.weak = True
+        else:
+            s.vowel, s.inherent = None, False
+    iso: list[str] = []
+    ipa: list[str] = []
+    vow: tuple[int, int, str | None] | None = None   # the last vowel said
+    for k, s in enumerate(segs):
+        nxt = segs[k + 1] if k + 1 < len(segs) else None
+        prv = segs[k - 1] if k else None
+        if s.kind == "C":
+            i_iso, i_ipa = s.iso, s.ipa
+            if s.vowel is None and nxt is not None and nxt.kind == "C":
+                if s.letter == "ś" and nxt.letter in ("c", "ch"):
+                    i_ipa = "ɕ"
+                elif s.letter == "ṣ" and nxt.letter in ("ṭ", "ṭh"):
+                    i_ipa = "ʂ"
+                elif s.letter == "ṣ" and nxt.letter == "p":
+                    i_ipa = "ɸ"
+            if s.letter == "y" and s.cluster and prv is not None and \
+                    prv.letter == "h":
+                i_ipa = "ʑ"
+            if s.ks and vow is not None:
+                i_ipa = "t̚" + i_ipa
+            # A doubled consonant is said doubled; its first half is not
+            # aspirated (ठ्ठ ṭṭh).
+            if nxt is not None and nxt.kind == "C" and s.vowel is None \
+                    and nxt.letter == s.letter:
+                i_iso = i_iso.rstrip("h") if len(i_iso) > 1 and \
+                    i_iso.endswith("h") else i_iso
+                i_ipa = i_ipa.rstrip("ʰʱ")
+            iso.append(i_iso)
+            ipa.append(i_ipa)
+            vow = None
+            if s.vowel is not None:
+                v_iso, v_ipa = _MAI_V[s.vowel]
+                if s.weak and s.inherent:
+                    v_ipa = "ᵊ"
+                iso.append(v_iso)
+                ipa.append(v_ipa)
+                vow = (len(iso) - 1, len(ipa) - 1,
+                       None if s.inherent else v_iso)
+        elif s.kind == "V":
+            v_iso, v_ipa = _MAI_V[s.vowel]
+            after_vowel = prv is not None and (
+                prv.kind == "V" or (prv.kind == "C" and prv.vowel is not None))
+            if after_vowel and s.vowel in _MAI_GLIDE:
+                v_ipa = _MAI_GLIDE[s.vowel]
+            iso.append(v_iso)
+            ipa.append(v_ipa)
+            vow = (len(iso) - 1, len(ipa) - 1, v_iso)
+        else:
+            if s.mark == "vis":
+                iso.append("ḥ")
+                ipa.append("h")
+                continue
+            # After a long vowel an anusvara only nasalises it; after a
+            # short one it is the next stop's nasal.
+            long_before = vow is not None and vow[2] in (
+                "ā", "ī", "ū", "e", "ai", "o", "au")
+            before_stop = nxt is not None and nxt.kind == "C" and \
+                nxt.letter in _MAI_NASAL_OF and not long_before
+            if s.mark == "anu" and before_stop:
+                nas = _MAI_NASAL_OF[nxt.letter]
+                iso.append(nas)
+                ipa.append(_MAI_NASAL_IPA[nas])
+            elif vow is None:
+                iso.append("ṁ" if s.mark == "anu" else "m̐")
+            elif s.mark == "anu":
+                _mai_nasalise(iso, ipa, vow[0], vow[1], vow[2])
+            else:
+                _mai_nasalise(iso, ipa, vow[0], vow[1], vow[2])
+    return "".join(iso), "".join(ipa)
+
+
+def maithili(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Devanagari's letters and the rules
+    in the section header. [hint] is the text typed in Latin letters, word
+    for word; it decides only whether each word's final schwa, and a medial
+    one, is said whole. Raises CannotRead on a letter that is not Devanagari
+    or that Maithili does not use."""
+    text = unicodedata.normalize("NFC", text)
+    tokens = _MAI_TOKEN.findall(text)
+    dev = [t for t in tokens if "ऀ" <= t[0] <= "ॿ"
+           and t[0] not in "।॥" and not t[0].isdigit()]
+    hints = _ne_hint_words(dev, hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif t[0].isdigit():
+            reading.append("".join(str(int(d)) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif t[0].isalpha() or "ऀ" <= t[0] <= "ॿ":
+            if not (t[0].isalpha() and "ऀ" <= t[0] <= "ॿ") and \
+                    not unicodedata.category(t[0]).startswith("M"):
+                raise CannotRead(f"{t!r} is not Maithili Devanagari")
+            r, i = _mai_word(t, hints[k] if hints else None)
+            k += 1
+            reading.append(r)
+            ipa.append(i)
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
     return Transcription(
         unicodedata.normalize("NFC", "".join(reading).strip()),
         unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
