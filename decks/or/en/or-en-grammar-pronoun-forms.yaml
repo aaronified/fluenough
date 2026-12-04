@@ -1,0 +1,27 @@
+schema: 1
+id: "or-en-grammar-pronoun-forms"
+kind: "layer"
+core: "or-grammar-pronoun-forms"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns: my, me, with me"
+license: "CC-BY-SA-4.0"
+description: "How I, we, you, he, she and they change before a noun, as the one acted on, and before 'with'. Not yet checked by an Odia speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Pronouns: my, me, with me"
+  slot_name: "form"
+  slots:
+    "gen": "my, your, his, her: the short form before a noun"
+    "gen-long": "my, your, his, her: the longer form"
+    "obj": "me, you, him, her: the one acted on or given to"
+    "with": "with me, with you, with him, with her"
+  entries:
+    "mu": "I"
+    "ame": "we"
+    "tu": "you (intimate)"
+    "tume": "you (familiar)"
+    "apana": "you (polite)"
+    "se": "he, she, it"
+    "se-resp": "he, she (respected person)"
+    "semane": "they"
+  notes: "The pronoun changes before a noun and before the ending of the one acted on. The short possessive, ମୋ (mo) or ତୋ (to), stands before a noun and before ସଙ୍ଗେ (saṅge); the longer one, ମୋର (mora) or ତୁମର (tumara), means the same. The one acted on takes କୁ (ku), or for 'me' ମୋତେ (mote); speech also says ମତେ (mate). For someone you respect the endings are ଙ୍କ (ṅka) and ଙ୍କୁ (ṅku): ଆପଣଙ୍କ (āpaṇaṅka) and ତାଙ୍କ (tāṅka). The three levels of 'you' are ତୁ (tu) (a child or a close friend), ତୁମେ (tume) (everyday) and ଆପଣ (āpaṇa) (polite), and the verb changes with them: see the 'be' and present tables. ସେ (se) has no gender."

@@ -1,0 +1,284 @@
+schema: 1
+id: "or-questions"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-0400"
+    target: "କିଏ"
+    reading: "kie"
+    ipa: "kie"
+    phonetic: "[kie]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ କିଏ?"
+        reading: "se kie?"
+        ipa: "se kie"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+      - target: "ଏ କିଏ?"
+        reading: "e kie?"
+        ipa: "e kie"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+  - id: "or-0401"
+    target: "କଣ"
+    reading: "kaṇa"
+    ipa: "kɔɳɔ"
+    phonetic: "[kɔɳɔ]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା କଣ?"
+        reading: "ehā kaṇa?"
+        ipa: "eɦa kɔɳɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+      - target: "ତୁମର ନାମ କଣ?"
+        reading: "tumara nāma kaṇa?"
+        ipa: "t̪umɔɾɔ n̪amɔ kɔɳɔ"
+        bases:
+          - { word: "ତୁମର", ref: "or-0464" }
+          - { word: "ନାମ", ref: "or-0600" }
+  - id: "or-0402"
+    target: "କେଉଁଠି"
+    reading: "keũṭhi"
+    ipa: "keũʈʰi"
+    phonetic: "[keũʈʰi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘର କେଉଁଠି?"
+        reading: "ghara keũṭhi?"
+        ipa: "ɡʱɔɾɔ keũʈʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+      - target: "ଶୌଚାଳୟ କେଉଁଠି?"
+        reading: "śaucāḷaya keũṭhi?"
+        ipa: "sɔut͡ʃaɭɔjɔ keũʈʰi"
+        bases:
+          - { word: "ଶୌଚାଳୟ", base: "ଶୌଚାଳୟ", reading: "śaucāḷaya" }
+  - id: "or-0403"
+    target: "କୁଆଡ଼େ"
+    reading: "kuāṛe"
+    ipa: "kuaɽe"
+    phonetic: "[kuaɽe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆପଣ କୁଆଡ଼େ ଯାଉଛନ୍ତି?"
+        reading: "āpaṇa kuāṛe jāuchanti?"
+        ipa: "apɔɳɔ kuaɽe d͡ʒaut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଯାଉଛନ୍ତି", base: "ଯିବା", reading: "jibā" }
+      - target: "ତୁମେ କୁଆଡ଼େ ଯାଉଛ?"
+        reading: "tume kuāṛe jāucha?"
+        ipa: "t̪ume kuaɽe d͡ʒaut͡ʃʰɔ"
+        bases:
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "ଯାଉଛ", base: "ଯିବା", reading: "jibā" }
+  - id: "or-0404"
+    target: "କେବେ"
+    reading: "kebe"
+    ipa: "kebe"
+    phonetic: "[kebe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆପଣ କେବେ ଆସିବେ?"
+        reading: "āpaṇa kebe āsibe?"
+        ipa: "apɔɳɔ kebe asibe"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଆସିବେ", ref: "or-0010" }
+      - target: "ସେ କେବେ ଆସିବ?"
+        reading: "se kebe āsiba?"
+        ipa: "se kebe asibɔ"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସିବ", ref: "or-0010" }
+  - id: "or-0405"
+    target: "କେମିତି"
+    reading: "kemiti"
+    ipa: "kemit̪i"
+    phonetic: "[kemit̪i]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆପଣ କେମିତି ଅଛନ୍ତି?"
+        reading: "āpaṇa kemiti achanti?"
+        ipa: "apɔɳɔ kemit̪i ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ପାଣି କେମିତି?"
+        reading: "pāṇi kemiti?"
+        ipa: "paɳi kemit̪i"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+  - id: "or-0406"
+    target: "କିପରି"
+    reading: "kipari"
+    ipa: "kipɔɾi"
+    phonetic: "[kipɔɾi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆପଣ କିପରି ଅଛନ୍ତି?"
+        reading: "āpaṇa kipari achanti?"
+        ipa: "apɔɳɔ kipɔɾi ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ଆପଣ କିପରି ଆସିଲେ?"
+        reading: "āpaṇa kipari āsile?"
+        ipa: "apɔɳɔ kipɔɾi asile"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଆସିଲେ", ref: "or-0010" }
+  - id: "or-0407"
+    target: "କେତେ"
+    reading: "kete"
+    ipa: "ket̪e"
+    phonetic: "[ket̪e]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା କେତେ?"
+        reading: "ehā kete?"
+        ipa: "eɦa ket̪e"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+      - target: "ଏହା କେତେ ଟଙ୍କା?"
+        reading: "ehā kete ṭaṅkā?"
+        ipa: "eɦa ket̪e ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+  - id: "or-0408"
+    target: "କାହିଁକି"
+    reading: "kāhĩki"
+    ipa: "kaɦĩki"
+    phonetic: "[kaɦĩki]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତୁମେ କାହିଁକି ଆସୁଛ?"
+        reading: "tume kāhĩki āsucha?"
+        ipa: "t̪ume kaɦĩki asut͡ʃʰɔ"
+        bases:
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "ଆସୁଛ", ref: "or-0010" }
+      - target: "ଆପଣ କାହିଁକି ଯାଉଛନ୍ତି?"
+        reading: "āpaṇa kāhĩki jāuchanti?"
+        ipa: "apɔɳɔ kaɦĩki d͡ʒaut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଯାଉଛନ୍ତି", base: "ଯିବା", reading: "jibā" }
+  - id: "or-0409"
+    target: "କେଉଁ"
+    reading: "keũ"
+    ipa: "keũ"
+    phonetic: "[keũ]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କେଉଁ ଘର ବଡ଼?"
+        reading: "keũ ghara baṛa?"
+        ipa: "keũ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏହା କେଉଁ ଘର?"
+        reading: "ehā keũ ghara?"
+        ipa: "eɦa keũ ɡʱɔɾɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-0410"
+    target: "କି"
+    reading: "ki"
+    ipa: "ki"
+    phonetic: "[ki]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆପଣ ଆସିବେ କି?"
+        reading: "āpaṇa āsibe ki?"
+        ipa: "apɔɳɔ asibe ki"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଆସିବେ", ref: "or-0010" }
+      - target: "ଆପଣ ପାଣି ପିଇବେ କି?"
+        reading: "āpaṇa pāṇi piibe ki?"
+        ipa: "apɔɳɔ paɳi piibe ki"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ପିଇବେ", base: "ପିଇବା", reading: "piibā" }
+  - id: "or-0411"
+    target: "ପ୍ରଶ୍ନ"
+    reading: "praśna"
+    ipa: "pɾɔsn̪ɔ"
+    phonetic: "[pɾɔsn̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ପ୍ରଶ୍ନ।"
+        reading: "ehā goṭie praśna."
+        ipa: "eɦa ɡoʈie pɾɔsn̪ɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ମୋର ଗୋଟିଏ ପ୍ରଶ୍ନ ଅଛି।"
+        reading: "mora goṭie praśna achi."
+        ipa: "moɾɔ ɡoʈie pɾɔsn̪ɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋର", ref: "or-0460" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0440"
+    kind: "set"
+    members: [{ ref: "or-0400" }, { ref: "or-0401" }, { ref: "or-0402" }, { ref: "or-0404" }, { ref: "or-0405" }, { ref: "or-0408" }, { ref: "or-0407" }, { ref: "or-0409" }]
