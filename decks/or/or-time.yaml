@@ -1,0 +1,448 @@
+schema: 1
+id: "or-time"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-1400"
+    target: "ଦିନ"
+    reading: "dina"
+    ipa: "d̪in̪ɔ"
+    phonetic: "[d̪in̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ଭଲ ଦିନ।"
+        reading: "āji bhala dina."
+        ipa: "ad͡ʒi bʱɔlɔ d̪in̪ɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୁଁ ଏଠାରେ ଦୁଇ ଦିନ ଅଛି।"
+        reading: "mũ eṭhāre dui dina achi."
+        ipa: "mũ eʈʰaɾe d̪ui d̪in̪ɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1401"
+    target: "ରାତି"
+    reading: "rāti"
+    ipa: "ɾat̪i"
+    phonetic: "[ɾat̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ରାତି ଥଣ୍ଡା।"
+        reading: "āji rāti thaṇḍā."
+        ipa: "ad͡ʒi ɾat̪i t̪ʰɔɳɖa"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+      - target: "ମୁଁ ରାତିରେ ଘରେ ଅଛି।"
+        reading: "mũ rātire ghare achi."
+        ipa: "mũ ɾat̪iɾe ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ରାତିରେ", base: "ରାତି", reading: "rāti" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1402"
+    target: "ସକାଳ"
+    reading: "sakāḷa"
+    ipa: "sɔkaɭɔ"
+    phonetic: "[sɔkaɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ସକାଳ ଭଲ।"
+        reading: "āji sakāḷa bhala."
+        ipa: "ad͡ʒi sɔkaɭɔ bʱɔlɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୁଁ ସକାଳେ ଘରେ ଅଛି।"
+        reading: "mũ sakāḷe ghare achi."
+        ipa: "mũ sɔkaɭe ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ସକାଳେ", base: "ସକାଳ", reading: "sakāḷa" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1403"
+    target: "ଭୋର"
+    reading: "bhora"
+    ipa: "bʱoɾɔ"
+    phonetic: "[bʱoɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ଭୋର ସୁନ୍ଦର।"
+        reading: "e bhora sundara."
+        ipa: "e bʱoɾɔ sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+      - target: "ମୁଁ ଭୋରରେ ଘରେ ଅଛି।"
+        reading: "mũ bhorare ghare achi."
+        ipa: "mũ bʱoɾɔɾe ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭୋରରେ", base: "ଭୋର", reading: "bhora" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1404"
+    target: "ସଞ୍ଜ"
+    reading: "sañja"
+    ipa: "sɔn̪d͡ʒɔ"
+    phonetic: "[sɔn̪d͡ʒɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ସଞ୍ଜ ସୁନ୍ଦର।"
+        reading: "e sañja sundara."
+        ipa: "e sɔn̪d͡ʒɔ sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+      - target: "ମୁଁ ସଞ୍ଜରେ ଘରେ ଅଛି।"
+        reading: "mũ sañjare ghare achi."
+        ipa: "mũ sɔn̪d͡ʒɔɾe ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ସଞ୍ଜରେ", base: "ସଞ୍ଜ", reading: "sañja" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1405"
+    target: "ଘଣ୍ଟା"
+    reading: "ghaṇṭā"
+    ipa: "ɡʱɔɳʈa"
+    phonetic: "[ɡʱɔɳʈa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଦୁଇ ଘଣ୍ଟା ଏଠାରେ ଅଛି।"
+        reading: "mũ dui ghaṇṭā eṭhāre achi."
+        ipa: "mũ d̪ui ɡʱɔɳʈa eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ଗୋଟିଏ ଘଣ୍ଟା।"
+        reading: "ehā goṭie ghaṇṭā."
+        ipa: "eɦa ɡoʈie ɡʱɔɳʈa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+  - id: "or-1406"
+    target: "ମିନିଟ୍"
+    reading: "miniṭ"
+    ipa: "min̪iʈ"
+    phonetic: "[min̪iʈ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଦଶ ମିନିଟ୍ ଏଠାରେ ଅଛି।"
+        reading: "mũ daśa miniṭ eṭhāre achi."
+        ipa: "mũ d̪ɔsɔ min̪iʈ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଦଶ", ref: "or-0560" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ପାଞ୍ଚ ମିନିଟ୍।"
+        reading: "ehā pāñca miniṭ."
+        ipa: "eɦa pan̪t͡ʃɔ min̪iʈ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ପାଞ୍ଚ", ref: "or-0555" }
+  - id: "or-1407"
+    target: "ସପ୍ତାହ"
+    reading: "saptāha"
+    ipa: "sɔpt̪aɦɔ"
+    phonetic: "[sɔpt̪aɦɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ସପ୍ତାହ ଭଲ।"
+        reading: "e saptāha bhala."
+        ipa: "e sɔpt̪aɦɔ bʱɔlɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୁଁ ଏକ ସପ୍ତାହ ଏଠାରେ ଅଛି।"
+        reading: "mũ eka saptāha eṭhāre achi."
+        ipa: "mũ ekɔ sɔpt̪aɦɔ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1408"
+    target: "ମାସ"
+    reading: "māsa"
+    ipa: "masɔ"
+    phonetic: "[masɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଦୁଇ ମାସ ଏଠାରେ ଅଛି।"
+        reading: "mũ dui māsa eṭhāre achi."
+        ipa: "mũ d̪ui masɔ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ଗୋଟିଏ ମାସ।"
+        reading: "ehā goṭie māsa."
+        ipa: "eɦa ɡoʈie masɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+  - id: "or-1409"
+    target: "ବର୍ଷ"
+    reading: "barṣa"
+    ipa: "bɔɾsɔ"
+    phonetic: "[bɔɾsɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଏଠାରେ ଦୁଇ ବର୍ଷ ଅଛି।"
+        reading: "mũ eṭhāre dui barṣa achi."
+        ipa: "mũ eʈʰaɾe d̪ui bɔɾsɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ପିଲା ଦଶ ବର୍ଷ।"
+        reading: "mo pilā daśa barṣa."
+        ipa: "mo pila d̪ɔsɔ bɔɾsɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପିଲା", ref: "or-0511" }
+          - { word: "ଦଶ", ref: "or-0560" }
+  - id: "or-1410"
+    target: "ବେଳ"
+    reading: "beḷa"
+    ipa: "beɭɔ"
+    phonetic: "[beɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଭଲ ବେଳ।"
+        reading: "ehā bhala beḷa."
+        ipa: "eɦa bʱɔlɔ beɭɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୋର ବେଳ ନାହିଁ।"
+        reading: "mora beḷa nāhĩ."
+        ipa: "moɾɔ beɭɔ n̪aɦĩ"
+        bases:
+          - { word: "ମୋର", ref: "or-0460" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1411"
+    target: "ସୋମବାର"
+    reading: "somabāra"
+    ipa: "somɔbaɾɔ"
+    phonetic: "[somɔbaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ସୋମବାର।"
+        reading: "āji somabāra."
+        ipa: "ad͡ʒi somɔbaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ସୋମବାର ଘରେ ଅଛି।"
+        reading: "mũ somabāra ghare achi."
+        ipa: "mũ somɔbaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1412"
+    target: "ମଙ୍ଗଳବାର"
+    reading: "maṅgaḷabāra"
+    ipa: "mɔŋɡɔɭɔbaɾɔ"
+    phonetic: "[mɔŋɡɔɭɔbaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ମଙ୍ଗଳବାର।"
+        reading: "āji maṅgaḷabāra."
+        ipa: "ad͡ʒi mɔŋɡɔɭɔbaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ମଙ୍ଗଳବାର ଘରେ ଅଛି।"
+        reading: "mũ maṅgaḷabāra ghare achi."
+        ipa: "mũ mɔŋɡɔɭɔbaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1413"
+    target: "ବୁଧବାର"
+    reading: "budhabāra"
+    ipa: "bud̪ʱɔbaɾɔ"
+    phonetic: "[bud̪ʱɔbaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ବୁଧବାର।"
+        reading: "āji budhabāra."
+        ipa: "ad͡ʒi bud̪ʱɔbaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ବୁଧବାର ଘରେ ଅଛି।"
+        reading: "mũ budhabāra ghare achi."
+        ipa: "mũ bud̪ʱɔbaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1414"
+    target: "ଗୁରୁବାର"
+    reading: "gurubāra"
+    ipa: "ɡuɾubaɾɔ"
+    phonetic: "[ɡuɾubaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ଗୁରୁବାର।"
+        reading: "āji gurubāra."
+        ipa: "ad͡ʒi ɡuɾubaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ଗୁରୁବାର ଘରେ ଅଛି।"
+        reading: "mũ gurubāra ghare achi."
+        ipa: "mũ ɡuɾubaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1415"
+    target: "ଶୁକ୍ରବାର"
+    reading: "śukrabāra"
+    ipa: "sukɾɔbaɾɔ"
+    phonetic: "[sukɾɔbaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ଶୁକ୍ରବାର।"
+        reading: "āji śukrabāra."
+        ipa: "ad͡ʒi sukɾɔbaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ଶୁକ୍ରବାର ଘରେ ଅଛି।"
+        reading: "mũ śukrabāra ghare achi."
+        ipa: "mũ sukɾɔbaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1416"
+    target: "ଶନିବାର"
+    reading: "śanibāra"
+    ipa: "sɔn̪ibaɾɔ"
+    phonetic: "[sɔn̪ibaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ଶନିବାର।"
+        reading: "āji śanibāra."
+        ipa: "ad͡ʒi sɔn̪ibaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ଶନିବାର ଘରେ ଅଛି।"
+        reading: "mũ śanibāra ghare achi."
+        ipa: "mũ sɔn̪ibaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1417"
+    target: "ରବିବାର"
+    reading: "rabibāra"
+    ipa: "ɾɔbibaɾɔ"
+    phonetic: "[ɾɔbibaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଜି ରବିବାର।"
+        reading: "āji rabibāra."
+        ipa: "ad͡ʒi ɾɔbibaɾɔ"
+        bases:
+          - { word: "ଆଜି", ref: "or-1100" }
+      - target: "ମୁଁ ରବିବାର ଘରେ ଅଛି।"
+        reading: "mũ rabibāra ghare achi."
+        ipa: "mũ ɾɔbibaɾɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1480"
+    kind: "set"
+    members: [{ ref: "or-1411" }, { ref: "or-1412" }, { ref: "or-1413" }, { ref: "or-1414" }, { ref: "or-1415" }, { ref: "or-1416" }, { ref: "or-1417" }]
