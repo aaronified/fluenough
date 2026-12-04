@@ -95,7 +95,8 @@ void main() {
       final all = await _ids(reader, 'cat', match: DictionaryMatch.prefix);
       expect(all, hasLength(5));
       final hits = await reader.search('cat', limit: 4);
-      expect(hits, hasLength(4));
+      // Two prefix hits (half the limit), then the one gloss hit.
+      expect(hits, hasLength(3));
       expect(
         hits.where((h) => h.match == DictionaryMatch.prefix),
         hasLength(2),

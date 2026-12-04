@@ -134,10 +134,12 @@ void main() {
       find.text(l10n.wordsEntryTatoebaTranslation('ben'), skipOffstage: false),
       findsOneWidget,
     );
-    expect(
-      find.textContaining('CC BY 2.0 FR', skipOffstage: false),
-      findsWidgets,
+    await tester.dragUntilVisible(
+      find.text(l10n.wordsEntrySources),
+      find.byType(ListView),
+      const Offset(0, -300),
     );
+    expect(find.textContaining('CC BY 2.0 FR'), findsWidgets);
     expect(
       find.text(l10n.wordsEntryOrigin, skipOffstage: false),
       findsOneWidget,
