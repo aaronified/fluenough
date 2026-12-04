@@ -2,165 +2,178 @@
 
 30 entries drawn at random (seed 1) from 30988. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. 고무오리 (noun)
-Source page: https://en.wiktionary.org/wiki/고무오리#Korean
-IPA /komuoɾi/ [komuoɾi]
-1. rubber duck
-Forms (1): 고무 오리 (alternative)
+## 1. 경량 (noun)
+Source page: https://en.wiktionary.org/wiki/경량#Korean
+IPA /kjʌŋnjaŋ/ [kjʌ̹ŋnjɐŋ]
+1. lightweight
 
-## 2. 가물치 (noun)
-Source page: https://en.wiktionary.org/wiki/가물치#Korean
-IPA /kamultɕʰi/ [kɐmultɕʰi]
-1. northern snakehead (Channa argus).
-2. a fish caught during a drought, when the water is low (North-Korea)
+## 2. 경비대 (noun)
+Source page: https://en.wiktionary.org/wiki/경비대#Korean
+IPA /kjʌŋpite/ [kjʌ̹ŋbide̞]
+1. guard
+2. garrison
 
-## 3. 귀환 불능 지점 (noun)
-Source page: https://en.wiktionary.org/wiki/귀환_불능_지점#Korean
-IPA /kwihwan pullɯŋ tɕitɕʌm/ [kɥiβʷɐn pulːɯŋ tɕidʑʌ̹m]
-1. point of no return (aeronautics, aerospace, aviation, business, engineering, natural-sciences, physical-sciences)
-2. point of no return (figuratively)
+## 3. 기차다 (adj)
+Source page: https://en.wiktionary.org/wiki/기차다#Korean
+IPA /kitɕʰata/ [kitɕʰɐdɐ]
+1. amazing; breathtaking; kickass (slang)
+   - 기차게 노래를 잘 한다. / [He] sings insanely well.
+Forms (76): 기차 (infinitive); 기차니 (sequential); 기차다 (formal indicative non-past); 기차 (indicative informal non-past); 기차요 (indicative informal non-past polite); 기찹니다 (formal indicative non-past polite) ...
 
-## 4. 난데없이 (adv)
-Source page: https://en.wiktionary.org/wiki/난데없이#Korean
-IPA /nanteʌps͈i/ [nɐnde̞ʌ̹p̚ɕ͈i]
-1. out of the blue, out of thin air, all of a sudden
-   - 난데없이 나타나다 / to appear out of the blue
-   - 난데없이 들려오다 / to be heard all of a sudden
+## 4. 남녀공학 (noun)
+Source page: https://en.wiktionary.org/wiki/남녀공학#Korean
+IPA /namnjʌkoŋhak/ [nɐmnjʌ̹ɡoŋɦɐk̚]
+1. coeducation
 
-## 5. 납북 (noun)
-Source page: https://en.wiktionary.org/wiki/납북#Korean
-IPA /napp͈uk/ [nɐp̚p͈uk̚]
-1. abduction to North Korea
-   - 납북되었던 어부들이 무사히 귀환했다. / The fishermen who had been abducted to North Korea returned home safely.
+## 5. 내후년 (noun)
+Source page: https://en.wiktionary.org/wiki/내후년#Korean
+IPA /nehunjʌn/ [ne̞βʷunjʌ̹n]
+1. three years from now
 
-## 6. 드라이 클리닝 (noun)
-Source page: https://en.wiktionary.org/wiki/드라이_클리닝#Korean
-IPA /tɯɾai kʰɯlliniŋ/ [tɯɾɐi kʰɯʎːiniŋ]
-1. dry cleaning (process of cleaning without water)
+## 6. 대서양연어 (noun)
+Source page: https://en.wiktionary.org/wiki/대서양연어#Korean
+IPA /tesʌjaŋjʌnʌ/ [te̞sʌ̹jɐŋjʌ̹nʌ̹]
+1. Atlantic salmon
 
-## 7. 러브호텔 (noun)
-Source page: https://en.wiktionary.org/wiki/러브호텔#Korean
-IPA /ɾʌpɯhotʰel/ [ɾʌ̹bɯβʷotʰe̞l]
-1. love hotel
+## 7. 레몬 치킨 (noun)
+Source page: https://en.wiktionary.org/wiki/레몬_치킨#Korean
+IPA /ɾemon tɕʰikʰin/ [ɾe̞mon tɕʰikʰin]
+1. lemon chicken
 
-## 8. 링어 (noun)
-Source page: https://en.wiktionary.org/wiki/링어#Korean
-IPA /ɾiŋʌ/ [ɾiŋʌ̹]
-1. The Koi, Cyprinus carpio.
+## 8. 례절 (noun)
+Source page: https://en.wiktionary.org/wiki/례절#Korean
+IPA /ɾjetɕʌl/ [ɾje̞dʑʌ̹l]
+1. North Korea standard spelling of 예절 (yejeol)
 
-## 9. 배앓이 (noun)
-Source page: https://en.wiktionary.org/wiki/배앓이#Korean
-IPA /peali/ [pe̞ɐli]
-1. stomachache, colic
+## 9. 부먹파 (noun)
+Source page: https://en.wiktionary.org/wiki/부먹파#Korean
+IPA /pumʌkpʰa/ [pumʌ̹k̚pʰɐ]
+1. people who prefer pouring and eating in sauce (neologism)
 
-## 10. 비표준어 (noun)
-Source page: https://en.wiktionary.org/wiki/비표준어#Korean
-IPA /pipʰjotɕunʌ/ [pipʰjodʑunʌ̹]
-1. nonstandard language
-   - 우리는 일상 생활에서 종종 의도치 않게 비표준어를 사용하곤 한다. / In our daily lives, we often unintentionally use nonstandard language.
+## 10. 비문 (noun)
+Source page: https://en.wiktionary.org/wiki/비문#Korean
+IPA /pimun/ [pimun]
+1. epigraph
+2. synonym of 콧구멍 (kotgumeong, “nostril”)
 
-## 11. 사두패모 (noun)
-Source page: https://en.wiktionary.org/wiki/사두패모#Korean
-IPA /satupʰemo/ [sʰɐdupʰe̞mo]
-1. snake's head fritillary (Fritillaria meleagris)
+## 11. 새색시 (noun)
+Source page: https://en.wiktionary.org/wiki/새색시#Korean
+IPA /seseks͈i/ [sʰe̞se̞k̚ɕ͈i]
+1. bride
+2. newlywed
 
-## 12. 샤발 (noun)
-Source page: https://en.wiktionary.org/wiki/샤발#Korean
-IPA /sjapal/ [ɕʰɐbɐl]
-1. leaving work, finishing work (Yanbian)
+## 12. 설교자 (noun)
+Source page: https://en.wiktionary.org/wiki/설교자#Korean
+IPA /sʌlkjotɕa/ [sʰʌ̹lɡjodʑɐ]
+1. preacher
 
-## 13. 십이 (num)
-Source page: https://en.wiktionary.org/wiki/십이#Korean
-IPA /sipi/ [ɕʰibi]
-1. twelve (Sino-Korean, numeral)
+## 13. 수감자 (noun)
+Source page: https://en.wiktionary.org/wiki/수감자#Korean
+IPA /sukamtɕa/ [sʰuɡɐmdʑɐ]
+1. prisoner, (prison) inmate, convict
 
-## 14. 온돌 (noun)
-Source page: https://en.wiktionary.org/wiki/온돌#Korean
-IPA /ontol/ [ondol]
-1. ondol, hypocaust (a Korean form of underfloor heating that uses direct heat transfer from wood smoke to the underside of a thick masonry floor)
+## 14. 야쿠자 (noun)
+Source page: https://en.wiktionary.org/wiki/야쿠자#Korean
+IPA /jakʰutɕa/ [jɐkʰudʑɐ]
+1. yakuza
 
-## 15. 요리사 (noun)
-Source page: https://en.wiktionary.org/wiki/요리사#Korean
-IPA /joɾisa/ [joɾisɐ]
-1. cook, chef
+## 15. 에클레어 (noun)
+Source page: https://en.wiktionary.org/wiki/에클레어#Korean
+IPA /ekʰɯlleʌ/ [e̞kʰɯlːe̞ʌ̹]
+1. éclair
 
-## 16. 오븐장갑 (noun)
-Source page: https://en.wiktionary.org/wiki/오븐장갑#Korean
-IPA /opɯntɕaŋkap/ [obɯndʑɐŋɡɐp̚]
-1. oven mitt, oven glove
+## 16. 예일 (noun)
+Source page: https://en.wiktionary.org/wiki/예일#Korean
+IPA /jeil/ [je̞il]
+1. Yale
 
-## 17. 영시 (noun)
-Source page: https://en.wiktionary.org/wiki/영시#Korean
-IPA /jʌŋsi/ [jʌ̹ŋɕi]
-1. English poetry
-2. midday, midnight
+## 17. 오벨리스크 (noun)
+Source page: https://en.wiktionary.org/wiki/오벨리스크#Korean
+IPA /opellisɯkʰɯ/ [obe̞ʎːisɯkʰɯ]
+1. obelisk
 
-## 18. 양잿물 (noun)
-Source page: https://en.wiktionary.org/wiki/양잿물#Korean
-IPA /jaŋtɕenmul/ [jɐŋdʑe̞nmul]
-1. lye
-2. caustic soda, sodium hydroxide
+## 18. 으스러지다 (verb)
+Source page: https://en.wiktionary.org/wiki/으스러지다#Korean
+IPA /ɯsɯɾʌtɕita/ [ɯsɯɾʌ̹dʑidɐ]
+1. to crushed; to smashed; to be shattered (intransitive)
+Forms (102): 으스러져 (infinitive); 으스러지어 (infinitive); 으스러지니 (sequential); 으스러진다 (formal indicative non-past); 으스러져 (indicative informal non-past); 으스러져요 (indicative informal non-past polite) ...
 
-## 19. 육필 (noun)
-Source page: https://en.wiktionary.org/wiki/육필#Korean
-IPA /jukpʰil/ [juk̚pʰil]
-1. handwriting
+## 19. 인명 (noun)
+Source page: https://en.wiktionary.org/wiki/인명#Korean
+IPA /inmjʌŋ/ [inmjʌ̹ŋ]
+1. person's name
+2. human life
 
-## 20. 의회주의 (noun)
-Source page: https://en.wiktionary.org/wiki/의회주의#Korean
-IPA /ɰihwetɕuɰi/ [ɰiβʷe̞dʑuɰi]
-1. parliamentarism (government, politics)
+## 20. 입단 (noun)
+Source page: https://en.wiktionary.org/wiki/입단#Korean
+IPA /ipt͈an/ [ip̚t͈ɐn]
+1. joining / entering an organization (e.g. a sports team)
 
-## 21. 장려금 (noun)
-Source page: https://en.wiktionary.org/wiki/장려금#Korean
-IPA /tɕaŋnjʌkɯm/ [tɕɐŋnjʌ̹ɡɯm]
-1. bounty, subsidy, incentive
+## 21. 적법하다 (adj)
+Source page: https://en.wiktionary.org/wiki/적법하다#Korean
+IPA /tɕʌkp͈ʌpʰata/ [tɕʌ̹k̚p͈ʌ̹pʰɐdɐ]
+1. to be in accordance with the law, to be in compliance with the law
+Forms (81): 적법해 (infinitive); 적법하여 (infinitive); 적법하니 (sequential); 적법하다 (formal indicative non-past); 적법해 (indicative informal non-past); 적법해요 (indicative informal non-past polite) ...
 
-## 22. 증손 (noun)
-Source page: https://en.wiktionary.org/wiki/증손#Korean
-IPA /tɕɯŋson/ [tɕɯŋson]
-1. great-grandson, great-grandchild
+## 22. 정월 (noun)
+Source page: https://en.wiktionary.org/wiki/정월#Korean
+IPA /tɕʌŋwʌl/ [tɕʌ̹ŋwʌ̹l]
+1. the first month of the traditional Korean calendar, analogous to January on the Gregorian calendar
 
-## 23. 제트 (noun)
-Source page: https://en.wiktionary.org/wiki/제트#Korean
-IPA /tɕetʰɯ/ [tɕe̞tʰɯ]
-1. jet (astronomy, mathematics, natural-sciences, physical-sciences, physics, sciences)
-2. jet plane (aeronautics, aerospace, aviation, business, engineering, natural-sciences, physical-sciences)
-3. jet (stream of fluid)
-4. The name of the Latin script letter Z/z.
+## 23. 지정 (noun)
+Source page: https://en.wiktionary.org/wiki/지정#Korean
+IPA /tɕitɕʌŋ/ [tɕidʑʌ̹ŋ]
+1. designation, appointment
+   - 사용자 지정 / user customization
+2. most sincere feelings, extremely genuine emotions
 
-## 24. 커피포트 (noun)
-Source page: https://en.wiktionary.org/wiki/커피포트#Korean
-IPA /kʰʌpʰipʰotʰɯ/ [kʰʌ̹pʰipʰotʰɯ]
-1. coffee pot
+## 24. 클린 (noun)
+Source page: https://en.wiktionary.org/wiki/클린#Korean
+IPA /kʰɯllin/ [kʰɯʎːin]
+1. clean (hobbies, lifestyle, sports, weightlifting)
 
-## 25. 펑 (noun)
-Source page: https://en.wiktionary.org/wiki/펑#Korean
-IPA /pʰʌŋ/ [pʰʌ̹ŋ]
-1. with a popping sound (onomatopoeic)
+## 25. 틀다 (verb)
+Source page: https://en.wiktionary.org/wiki/틀다#Korean
+IPA /tʰɯlta/ [tʰɯldɐ]
+1. to turn, twist, wrench
+2. to thwart
+3. to turn on a machine that produces sound
+   - 라디오를 틀다 / to turn on the radio
+Forms (92): 틀어 (infinitive); 트니 (sequential); 튼다 (formal indicative non-past); 틀어 (indicative informal non-past); 틀어요 (indicative informal non-past polite); 틉니다 (formal indicative non-past polite) ...
 
-## 26. 퐁당퐁당 (noun)
-Source page: https://en.wiktionary.org/wiki/퐁당퐁당#Korean
-IPA /pʰoŋtaŋpʰoŋtaŋ/ [pʰoŋdɐŋpʰoŋdɐŋ]
-1. falling repeatedly in water with small splashes
-   - 퐁당퐁당 돌을 던지자 / Splash, splash, let's throw the pebbles
+## 26. 팔방미인 (noun)
+Source page: https://en.wiktionary.org/wiki/팔방미인#Korean
+IPA /pʰalpaŋmiin/ [pʰɐlbɐŋmiin]
+1. perfection; a person seeming like a beauty or role model
+2. jack of all trades, all-rounder (a versatile person able to do many things well) (figuratively)
 
-## 27. 플라스티신 (noun)
-Source page: https://en.wiktionary.org/wiki/플라스티신#Korean
-IPA /pʰɯllasɯtʰisin/ [pʰɯlːɐsɯtʰiɕin]
-1. plasticine
+## 27. 펄 (noun)
+Source page: https://en.wiktionary.org/wiki/펄#Korean
+IPA /pʰʌl/ [pʰʌ̹l]
+1. mudflat, tideland (geography, natural-sciences)
+2. any wide expanse of land, vast plain, prairie
+3. slime along the bank of an inlet
+4. synonym of 벌 (beol, “bee”) (Gyeongsang, dialectal)
+5. synonym of 팔 (pal, “arm”) (Gyeongsang, dialectal)
+6. pearl (a material made from mica that gives something a shiny or sparkling sheen)
+   - 펄 하버 / Pearl Harbor
 
-## 28. 프리즘 (noun)
-Source page: https://en.wiktionary.org/wiki/프리즘#Korean
-IPA /pʰɯɾitɕɯm/ [pʰɯɾidʑɯm]
-1. prism
+## 28. 페어 (noun)
+Source page: https://en.wiktionary.org/wiki/페어#Korean
+IPA /pʰeʌ/ [pʰe̞ʌ̹]
+1. pair
+   - 시우랑 아직 페어에요? / Are you still a pair with Si-woo?
+2. fair
+3. fare
 
-## 29. 회덮밥 (noun)
-Source page: https://en.wiktionary.org/wiki/회덮밥#Korean
-IPA /hwetʌpp͈ap/ [ɸʷe̞dʌ̹p̚p͈ɐp̚]
-1. Hoe-deopbap, a Korean dish made by placing raw hoe on a bowl of rice and mixing it with seasoning
+## 29. 항 (noun)
+Source page: https://en.wiktionary.org/wiki/항#Korean
+IPA /haŋ/ [hɐŋ]
+1. clause, section; item (in a list)
+2. term (mathematics, sciences)
+3. harbour; port
 
-## 30. 해산물 (noun)
-Source page: https://en.wiktionary.org/wiki/해산물#Korean
-IPA /hesanmul/ [he̞sɐnmul]
-1. seafood; marine products
+## 30. 호신술 (noun)
+Source page: https://en.wiktionary.org/wiki/호신술#Korean
+IPA /hosinsul/ [ɸʷoɕinsul]
+1. the art of self-defense
