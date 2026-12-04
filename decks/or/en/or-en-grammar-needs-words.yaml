@@ -1,0 +1,47 @@
+schema: 1
+id: "or-en-grammar-needs-words"
+kind: "layer"
+core: "or-grammar-needs-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Needs: the words"
+license: "CC-BY-SA-4.0"
+description: "Four words for needing and wanting: need, necessary, right and to want. Not yet checked by an Odia speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "or-4600":
+    native: "need; necessary"
+    notes:
+      "n1": "Need, what is necessary. ମୋତେ ପାଣି ଦରକାର (mote pāṇi darakāra) is I need water: the one who needs takes the ending ତେ (te) or କୁ (ku), the thing needed comes next, and ଦରକାର (darakāra) stays the same."
+    examples:
+      "ମୋତେ ପାଣି ଦରକାର।": "I need water."
+      "ଆମକୁ ଚାଉଳ ଦରକାର।": "We need rice."
+  "or-4601":
+    native: "necessary; urgent"
+    notes:
+      "n1": "Necessary, urgent. It describes a thing and does not name who needs it, as ଦରକାର (darakāra) does. The ending ରୀ (rī) is a long ī."
+    examples:
+      "ଏହା ଜରୁରୀ।": "This is necessary."
+      "ଭାତ ମୋ ପାଇଁ ଜରୁରୀ।": "Rice is necessary for me."
+  "or-4602":
+    native: "right; proper"
+    notes:
+      "n1": "Right, proper, as it should be. ଏହା ଉଚିତ ନୁହେଁ (ehā ucita nuhẽ) is this is not right."
+    examples:
+      "ଏହା ଉଚିତ।": "This is right."
+      "ଏହା ଉଚିତ ନୁହେଁ।":
+        native: "This is not right."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+  "or-4603":
+    native: "to want; to look at"
+    notes:
+      "n1": "To want, and also to look at. The stem is ଚାହିଁ (cāhĩ), with the nasal mark ଁ (candrabindu): ଚାହେଁ (cāhẽ) is I want, ଚାହୁଁ (cāhũ) is we want."
+    examples:
+      "ମୁଁ ଚା ଚାହେଁ।":
+        native: "I want tea."
+        bases:
+          "ଚାହେଁ": "to want"
+      "ସେ ପାଣି ଚାହେଁ।":
+        native: "He or she wants water."
+        bases:
+          "ଚାହେଁ": "to want"

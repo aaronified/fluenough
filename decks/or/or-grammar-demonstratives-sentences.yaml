@@ -1,0 +1,155 @@
+schema: 1
+id: "or-grammar-demonstratives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-3700"
+    target: "ଏହି ଘର ବଡ଼।"
+    reading: "ehi ghara baṛa."
+    ipa: "eɦi ɡʱɔɾɔ bɔɽɔ"
+    phonetic: "[eɦi ɡʱɔɾɔ bɔɽɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହି", ref: "or-0457" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-3701"
+    target: "ସେହି ଗାଁ ଦୂର।"
+    reading: "sehi gām̐ dūra."
+    ipa: "seɦi ɡã d̪uɾɔ"
+    phonetic: "[seɦi ɡã d̪uɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେହି", ref: "or-0458" }
+      - { word: "ଗାଁ", ref: "or-0603" }
+      - { word: "ଦୂର", ref: "or-1322" }
+  - id: "or-3702"
+    target: "କେଉଁ ଘର ତୁମର?"
+    reading: "keũ ghara tumara?"
+    ipa: "keũ ɡʱɔɾɔ t̪umɔɾɔ"
+    phonetic: "[keũ ɡʱɔɾɔ t̪umɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "କେଉଁ", ref: "or-0409" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ତୁମର", ref: "or-0464" }
+  - id: "or-3703"
+    target: "ଏହା କଣ?"
+    reading: "ehā kaṇa?"
+    ipa: "eɦa kɔɳɔ"
+    phonetic: "[eɦa kɔɳɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହା", ref: "or-0456" }
+      - { word: "କଣ", ref: "or-0401" }
+  - id: "or-3704"
+    target: "ଏହା ମୋ ଘର।"
+    reading: "ehā mo ghara."
+    ipa: "eɦa mo ɡʱɔɾɔ"
+    phonetic: "[eɦa mo ɡʱɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହା", ref: "or-0456" }
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଘର", ref: "or-0009" }
+  - id: "or-3705"
+    target: "ସେହି ଘର ମୋର ନୁହେଁ।"
+    reading: "sehi ghara mora nuhẽ."
+    ipa: "seɦi ɡʱɔɾɔ moɾɔ n̪uɦẽ"
+    phonetic: "[seɦi ɡʱɔɾɔ moɾɔ n̪uɦẽ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେହି", ref: "or-0458" }
+      - { word: "ଘର", ref: "or-0009" }
+      - { word: "ମୋର", ref: "or-0460" }
+      - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-3706"
+    target: "ଏ ମୋ ଭାଇ।"
+    reading: "e mo bhāi."
+    ipa: "e mo bʱai"
+    phonetic: "[e mo bʱai]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏ", ref: "or-0455" }
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଭାଇ", ref: "or-0503" }
+  - id: "or-3707"
+    target: "ଭାଇ ଏଠାରେ ଅଛି, ଭଉଣୀ ସେଠାରେ ଅଛି।"
+    reading: "bhāi eṭhāre achi, bhauṇī seṭhāre achi."
+    ipa: "bʱai eʈʰaɾe ɔt͡ʃʰi bʱɔuɳi seʈʰaɾe ɔt͡ʃʰi"
+    phonetic: "[bʱai eʈʰaɾe ɔt͡ʃʰi bʱɔuɳi seʈʰaɾe ɔt͡ʃʰi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଭାଇ", ref: "or-0503" }
+      - { word: "ଏଠାରେ", ref: "or-1105" }
+      - { word: "ଅଛି", base: "ଅଛି", reading: "achi" }
+      - { word: "ଭଉଣୀ", ref: "or-0504" }
+      - { word: "ସେଠାରେ", ref: "or-1106" }
+  - id: "or-3708"
+    target: "କେଉଁ ଲୋକ ଆସନ୍ତି?"
+    reading: "keũ loka āsanti?"
+    ipa: "keũ lokɔ asɔn̪t̪i"
+    phonetic: "[keũ lokɔ asɔn̪t̪i]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "କେଉଁ", ref: "or-0409" }
+      - { word: "ଲୋକ", ref: "or-0471" }
+      - { word: "ଆସନ୍ତି", ref: "or-1003" }
+  - id: "or-3709"
+    target: "ଏହି ଲୋକ ମୋ ଭାଇ ନୁହେଁ।"
+    reading: "ehi loka mo bhāi nuhẽ."
+    ipa: "eɦi lokɔ mo bʱai n̪uɦẽ"
+    phonetic: "[eɦi lokɔ mo bʱai n̪uɦẽ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହି", ref: "or-0457" }
+      - { word: "ଲୋକ", ref: "or-0471" }
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ଭାଇ", ref: "or-0503" }
+      - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-3710"
+    target: "ଏହି ଦିନ ଗରମ।"
+    reading: "ehi dina garama."
+    ipa: "eɦi d̪in̪ɔ ɡɔɾɔmɔ"
+    phonetic: "[eɦi d̪in̪ɔ ɡɔɾɔmɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଏହି", ref: "or-0457" }
+      - { word: "ଦିନ", ref: "or-1400" }
+      - { word: "ଗରମ", ref: "or-1311" }

@@ -1,0 +1,458 @@
+schema: 1
+id: "or-en-adverbs"
+kind: "layer"
+core: "or-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adverbs"
+license: "CC-BY-SA-4.0"
+description: "Odia adverbs: today, here, soon, slowly, very, only, always, perhaps and more, each with example sentences. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-1100":
+    native: "today"
+    notes:
+      "n1": "Today. For yesterday see ଗତକାଲି (gatakāli) and for tomorrow କାଲି (kāli)."
+    examples:
+      "ମୁଁ ଆଜି ଘରେ ଅଛି।":
+        native: "I am at home today."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଆଜି ପାଣି ନାହିଁ।": "There is no water today."
+  "or-1101":
+    native: "yesterday"
+    notes:
+      "n1": "Yesterday. The word କାଲି (kāli) alone can mean yesterday or tomorrow, so ଗତକାଲି (gatakāli) is the clear word for yesterday. The past of ଅଛି (achi) is ଥିଲି (thili), I was."
+    examples:
+      "ମୁଁ ଗତକାଲି ଘରେ ଥିଲି।":
+        native: "I was at home yesterday."
+        bases:
+          "ଥିଲି": "to be (somewhere); to exist; to have"
+      "ତୁମେ ଗତକାଲି ଘରେ ଥିଲ କି?":
+        native: "Were you at home yesterday?"
+        bases:
+          "ଥିଲ": "to be (somewhere); to exist; to have"
+  "or-1102":
+    native: "tomorrow; yesterday"
+    notes:
+      "n1": "Tomorrow, and, depending on the sentence, yesterday: କାଲି (kāli) alone covers both days. To say yesterday clearly use ଗତକାଲି (gatakāli)."
+    examples:
+      "ମୁଁ କାଲି ଆସିବି।": "I will come tomorrow."
+      "ଆପଣ କାଲି ଆସିବେ କି?": "Will you come tomorrow?"
+  "or-1103":
+    native: "now"
+    notes:
+      "n1": "Now, the everyday word. The formal word is ଅଧୁନା (adhunā)."
+    examples:
+      "ମୁଁ ଏବେ ଘରେ ଅଛି।":
+        native: "I am at home now."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ଏବେ ଆସୁଛି।": "I am coming now."
+  "or-1104":
+    native: "again"
+    notes:
+      "n1": "Again, once more: ପୁଣି ଆସିବି (puṇi āsibi) is I will come again."
+    examples:
+      "ମୁଁ ପୁଣି ଆସିବି।": "I will come again."
+      "ଆପଣ ପୁଣି ଆସିବେ କି?": "Will you come again?"
+  "or-1105":
+    native: "here"
+    notes:
+      "n1": "Here. The ending ରେ (re) is the one that means in or at, so it is in this place."
+    examples:
+      "ମୁଁ ଏଠାରେ ଅଛି।":
+        native: "I am here."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏଠାରେ ପାଣି ଅଛି।":
+        native: "There is water here."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1106":
+    native: "there"
+    notes:
+      "n1": "There, in that place, away from the speaker."
+    examples:
+      "ମୋ ଭାଇ ସେଠାରେ ଅଛି।":
+        native: "My brother is there."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ସେଠାରେ ପାଣି ନାହିଁ।": "There is no water there."
+  "or-1107":
+    native: "near; nearby"
+    notes:
+      "n1": "Near and nearby, and also the noun side. Before a noun it means the one next door or nearby: ପାଖ ଘର (pākha ghara) is the house nearby."
+    examples:
+      "ପାଖ ଘର ବଡ଼।": "The house nearby is big."
+      "ମୋ ପାଖ ଘର ଭଲ।": "The house next to mine is good."
+  "or-1108":
+    native: "before; in front; first"
+    notes:
+      "n1": "Before, in front, and first: ଆଗ ଆପଣ (āga āpaṇa), ପରେ ମୁଁ (pare mũ) is You first, then me."
+    examples:
+      "ଆଗ ଆପଣ, ପରେ ମୁଁ।": "You first, then me."
+      "ମୁଁ ଆଗ ଯାଉଛି।": "I am going first."
+  "or-1109":
+    native: "after; later"
+    notes:
+      "n1": "After, afterwards or later. It also comes after a noun as a postposition, taught in the grammar units."
+    examples:
+      "ମୁଁ ପରେ ଆସିବି।": "I will come later."
+      "ଆଗ ଆପଣ, ପରେ ମୁଁ।": "You first, then me."
+  "or-1110":
+    native: "more; again; and"
+    notes:
+      "n1": "More, again and and. ଆଉ ଥରେ (āu thare) in the phrasebook is once more, and ଆଉ ଚା (āu cā) is more tea."
+    examples:
+      "ଆଉ ଚା ଦିଅନ୍ତୁ।":
+        native: "Give me more tea."
+        bases:
+          "ଚା": "tea"
+      "ଆଉ ପାଣି ଅଛି।":
+        native: "There is more water."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1111":
+    native: "even more"
+    notes:
+      "n1": "Even more, and moreover. It stresses a greater amount than ଆଉ (āu)."
+    examples:
+      "ମୋତେ ଆହୁରି ଚା ଦିଅନ୍ତୁ।":
+        native: "Give me even more tea."
+        bases:
+          "ଚା": "tea"
+      "ଏହା ଆହୁରି ବଡ଼।": "This is even bigger."
+  "or-1112":
+    native: "also; too"
+    notes:
+      "n1": "Also and too, a little formal. In everyday speech ବି (bi) is used."
+    examples:
+      "ମୁଁ ମଧ୍ୟ ଯାଉଛି।": "I am going too."
+      "ସେ ମଧ୍ୟ ଘରେ ଅଛନ୍ତି।":
+        native: "He or she is at home too."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1113":
+    native: "also; too"
+    notes:
+      "n1": "Also and too, the everyday word. It comes right after the word it stresses: ମୁଁ ବି (mũ bi) is me too."
+    examples:
+      "ମୁଁ ବି ଯାଉଛି।": "I am going too."
+      "ମୋ ଭାଇ ବି ଘରେ ଅଛି।":
+        native: "My brother is at home too."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1114":
+    native: "only; indeed (stress)"
+    notes:
+      "n1": "A small word that stresses what comes before it: ମୁଁ ହିଁ (mũ hĩ) is I myself, and ଏହା ହିଁ (ehā hĩ) is just this one."
+    examples:
+      "ମୁଁ ହିଁ ଯାଉଛି।": "I myself am going."
+      "ଏହା ହିଁ ମୋ ଘର।": "This very one is my house."
+  "or-1115":
+    native: "only; solely"
+    notes:
+      "n1": "Only, in a fairly formal way. It comes before the word it limits."
+    examples:
+      "କେବଳ ମୁଁ ଯାଉଛି।": "Only I am going."
+      "ଏହା କେବଳ ଦୁଇ ଟଙ୍କା।":
+        native: "This is only two rupees."
+        bases:
+          "ଟଙ୍କା": "rupee; money"
+  "or-1116":
+    native: "only; empty"
+    notes:
+      "n1": "Only, in everyday speech. It is also the adjective empty: ଖାଲି ଘର (khāli ghara) is an empty house."
+    examples:
+      "ଖାଲି ମୁଁ ଘରେ ଅଛି।":
+        native: "Only I am at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏହା ଖାଲି ପାଣି।": "This is only water."
+  "or-1117":
+    native: "only; merely"
+    notes:
+      "n1": "Only and merely: it comes after the word it limits."
+    examples:
+      "ଏହା ଦୁଇ ଟଙ୍କା ମାତ୍ର।":
+        native: "This is only two rupees."
+        bases:
+          "ଟଙ୍କା": "rupee; money"
+      "ସେ ପିଲା ମାତ୍ର।": "He is only a child."
+  "or-1118":
+    native: "very; a lot"
+    notes:
+      "n1": "Very, before the word it strengthens. It is also written ଖୁବ (khuba), without the hasanta."
+    examples:
+      "ଏହା ଖୁବ୍ ବଡ଼।": "This is very big."
+      "ମୁଁ ଖୁବ୍ ଭଲ ଅଛି।":
+        native: "I am very well."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1119":
+    native: "more; much"
+    notes:
+      "n1": "More and much: ବେଶି ଚା (beśi cā) is more tea. It is the everyday word; ଅଧିକ (adhika) is the formal one."
+    examples:
+      "ମୋତେ ବେଶି ଚା ଦିଅନ୍ତୁ।":
+        native: "Give me more tea."
+        bases:
+          "ଚା": "tea"
+      "ଏ ଘର ବେଶି ବଡ଼।": "This house is bigger."
+  "or-1120":
+    native: "more"
+    notes:
+      "n1": "More, in a more formal way than ବେଶି (beśi)."
+    examples:
+      "ମୋତେ ଅଧିକ ପାଣି ଦିଅନ୍ତୁ।": "Give me more water."
+      "ଏହା ଅଧିକ ବଡ଼।": "This is bigger."
+  "or-1121":
+    native: "less; little"
+    notes:
+      "n1": "Less and little. The hasanta under ମ (ma) means the word ends on the consonant, not on a vowel."
+    examples:
+      "ମୋତେ କମ୍ ଚା ଦିଅନ୍ତୁ।":
+        native: "Give me less tea."
+        bases:
+          "ଚା": "tea"
+      "ଏହା କମ୍ ବଡ଼।": "This is less big."
+  "or-1122":
+    native: "a little; a bit"
+    notes:
+      "n1": "A little, a bit. The ending ଏ (e) is the one meaning a, one. In speech it is often shortened to ଟିକେ (ṭike), as in the phrasebook."
+    examples:
+      "ମୋତେ ଟିକିଏ ପାଣି ଦିଅନ୍ତୁ।": "Give me a little water."
+      "ଏହା ଟିକିଏ ବଡ଼।": "This is a bit big."
+  "or-1123":
+    native: "a little; few"
+    notes:
+      "n1": "A little, and few: ଅଳ୍ପ ପାଣି (aḷpa pāṇi) is a little water and ଅଳ୍ପ ଲୋକ (aḷpa loka) is few people. The sign inside it, ଳ୍ପ (ḷpa), is a conjunct taught in the script decks."
+    examples:
+      "ଘରେ ଅଳ୍ପ ପାଣି ଅଛି।":
+        native: "There is a little water in the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ସେଠାରେ ଅଳ୍ପ ଲୋକ ଅଛନ୍ତି।":
+        native: "There are few people there."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1124":
+    native: "slowly; gently"
+    notes:
+      "n1": "Slowly and gently. It is in the phrasebook: ଦୟାକରି ଧୀରେ କୁହନ୍ତୁ (dayākari dhīre kuhantu), please speak slowly."
+    examples:
+      "ଦୟାକରି ଧୀରେ କୁହନ୍ତୁ।":
+        native: "Please speak slowly."
+        bases:
+          "ଦୟାକରି": "please"
+      "ମୁଁ ଧୀରେ ଯାଉଛି।": "I am going slowly."
+  "or-1125":
+    native: "slowly; softly"
+    notes:
+      "n1": "Slowly and softly, a more colloquial word than ଧୀରେ (dhīre)."
+    examples:
+      "ଆସ୍ତେ କୁହନ୍ତୁ।": "Speak slowly."
+      "ମୁଁ ଆସ୍ତେ ଯାଉଛି।": "I am going slowly."
+  "or-1126":
+    native: "quickly; soon"
+    notes:
+      "n1": "Quickly and soon, in a formal way. The letters ଘ୍ର (ghra) join into one conjunct shape."
+    examples:
+      "ମୁଁ ଶୀଘ୍ର ଆସିବି।": "I will come soon."
+      "ଆପଣ ଶୀଘ୍ର ଆସିବେ କି?": "Will you come soon?"
+  "or-1127":
+    native: "quickly; at once"
+    notes:
+      "n1": "Quickly and at once, a colloquial word. Odia has several for fast: ଶୀଘ୍ର (śīghra), ଝଟ୍ (jhaṭ), ଜଲଦି (jaladi), ବେଗି (begi) and ତୁରନ୍ତ (turanta)."
+    examples:
+      "ମୁଁ ଝଟ୍ ଆସୁଛି।": "I am coming right away."
+      "ସେ ଝଟ୍ ଯାଉଛନ୍ତି।": "He or she is going right away."
+  "or-1128":
+    native: "quickly"
+    notes:
+      "n1": "Quickly, a word shared with Hindustani."
+    examples:
+      "ମୁଁ ଜଲଦି ଯାଉଛି।": "I am going quickly."
+      "ମୁଁ ଜଲଦି ଆସିବି।": "I will come quickly."
+  "or-1129":
+    native: "soon; quickly"
+    notes:
+      "n1": "Soon and quickly."
+    examples:
+      "ମୁଁ ବେଗି ଆସିବି।": "I will come soon."
+      "ସେ ବେଗି ଆସିବେ।": "He or she will come soon."
+  "or-1130":
+    native: "immediately"
+    notes:
+      "n1": "Immediately, at once."
+    examples:
+      "ମୁଁ ତୁରନ୍ତ ଯାଉଛି।": "I am going at once."
+      "ସେ ତୁରନ୍ତ ଆସୁଛନ୍ତି।": "He or she is coming at once."
+  "or-1131":
+    native: "suddenly"
+    notes:
+      "n1": "Suddenly. The hasanta under ତ (ta) shows the word ends on the consonant."
+    examples:
+      "ସେ ହଠାତ୍ ଆସିଲେ।": "He or she came suddenly."
+      "ହଠାତ୍ ପାଣି ନାହିଁ।": "Suddenly there is no water."
+  "or-1132":
+    native: "always"
+    notes:
+      "n1": "Always: ସବୁ (sabu), all, and ବେଳେ (bele), at the time."
+    examples:
+      "ମୁଁ ସବୁବେଳେ ଘରେ ଅଛି।":
+        native: "I am always at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ସେ ସବୁବେଳେ ଭଲ ଅଛନ୍ତି।":
+        native: "He or she is always well."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1133":
+    native: "everywhere"
+    notes:
+      "n1": "Everywhere: ସବୁ (sabu), all, and the ending ଠି (ṭhi), in a place, as in ଏଠି (eṭhi)."
+    examples:
+      "ସବୁଠି ପାଣି ଅଛି।":
+        native: "There is water everywhere."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ସବୁଠି ଲୋକ ଅଛନ୍ତି।":
+        native: "There are people everywhere."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1134":
+    native: "again and again"
+    notes:
+      "n1": "Again and again, repeatedly. The nasal mark is the anusvara, taught in the script decks."
+    examples:
+      "ସେ ବାରଂବାର ଆସୁଛନ୍ତି।": "He or she keeps coming."
+      "ମୁଁ ବାରଂବାର ଆସୁଛି।": "I keep coming."
+  "or-1135":
+    native: "late; delay"
+    notes:
+      "n1": "Late, and also a delay as a noun."
+    examples:
+      "ମୁଁ ଡେରି ଆସୁଛି।": "I am coming late."
+      "ସେ ଡେରି ଆସିଲେ।": "He or she came late."
+  "or-1136":
+    native: "certainly; surely"
+    notes:
+      "n1": "Certainly and surely."
+    examples:
+      "ମୁଁ ନିଶ୍ଚୟ ଆସିବି।": "I will certainly come."
+      "ସେ ନିଶ୍ଚୟ ଘରେ ଅଛନ୍ତି।":
+        native: "He or she is surely at home."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1137":
+    native: "certainly; of course"
+    notes:
+      "n1": "Certainly and of course. It is the word to use for of course I will."
+    examples:
+      "ମୁଁ ଅବଶ୍ୟ ଆସିବି।": "Of course I will come."
+      "ଅବଶ୍ୟ ପାଣି ଅଛି।":
+        native: "Of course there is water."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1138":
+    native: "surely; definitely"
+    notes:
+      "n1": "Surely and definitely, without fail."
+    examples:
+      "ମୁଁ ନିହାତି ଯିବି।": "I will definitely go."
+      "ସେ ନିହାତି ଘରେ ଅଛନ୍ତି।":
+        native: "He or she is definitely at home."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1139":
+    native: "maybe; perhaps"
+    notes:
+      "n1": "Maybe and perhaps."
+    examples:
+      "ହୁଏତ ସେ ଘରେ ଅଛନ୍ତି।":
+        native: "Maybe he or she is at home."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+      "ହୁଏତ ମୁଁ ଆସିବି।": "Maybe I will come."
+  "or-1140":
+    native: "perhaps; it seems"
+    notes:
+      "n1": "Perhaps and it seems, a little less sure than ହୁଏତ (hueta)."
+    examples:
+      "ବୋଧେ ସେ ଘରେ ଅଛି।":
+        native: "Perhaps he or she is at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ବୋଧେ ଏହା ବଡ଼।": "I think this is big."
+  "or-1141":
+    native: "almost; nearly"
+    notes:
+      "n1": "Almost and nearly: ପ୍ରାୟ କୋଡ଼ିଏ (prāya koṛie) is nearly twenty."
+    examples:
+      "ପ୍ରାୟ ସବୁ ଘର ବଡ଼।": "Almost all the houses are big."
+      "ସେଠାରେ ପ୍ରାୟ କୋଡ଼ିଏ ଲୋକ ଅଛନ୍ତି।":
+        native: "There are about twenty people there."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1142":
+    native: "alone"
+    notes:
+      "n1": "Alone, by oneself."
+    examples:
+      "ମୁଁ ଏକୁଟିଆ ଘରେ ଅଛି।":
+        native: "I am at home alone."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ସେ ଏକୁଟିଆ ଯାଉଛନ୍ତି।": "He or she is going alone."
+  "or-1143":
+    native: "completely; at all"
+    notes:
+      "n1": "Completely and entirely, a colloquial word."
+    examples:
+      "ମୁଁ ଏକଦମ୍ ଭଲ ଅଛି।":
+        native: "I am completely well."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏହା ଏକଦମ୍ ଭଲ।": "This is quite good."
+  "or-1144":
+    native: "gradually"
+    notes:
+      "n1": "Gradually, little by little."
+    examples:
+      "ପିଲା କ୍ରମଶ ବଡ଼ ହେଉଛି।": "The child is gradually growing big."
+      "ସେ କ୍ରମଶ ଭଲ ହେଉଛନ୍ତି।": "He or she is gradually getting better."
+  "or-1145":
+    native: "each; every"
+    notes:
+      "n1": "Each and every, before a noun: ପ୍ରତ୍ୟେକ ଘର (pratyeka ghara) is every house."
+    examples:
+      "ପ୍ରତ୍ୟେକ ଘର ବଡ଼।": "Every house is big."
+      "ପ୍ରତ୍ୟେକ ଲୋକ ଭଲ ଅଛନ୍ତି।":
+        native: "Every person is well."
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-1146":
+    native: "up to; till"
+    notes:
+      "n1": "Up to and till, after a place or a time: ସହର ଯାଏ (sahara jāe) is as far as the city. It is also a form of the verb ଯିବା (to go), which a sentence tells apart."
+    examples:
+      "ମୁଁ ସହର ଯାଏ ଯାଉଛି।": "I am going as far as the city."
+      "ମୁଁ ଘର ଯାଏ ଯାଉଛି।": "I am going as far as the house."
+  "or-1147":
+    native: "even; up to"
+    notes:
+      "n1": "Even, after the word it stresses: ମୁଁ ସୁଦ୍ଧା (mũ suddhā) is even I."
+    examples:
+      "ମୁଁ ସୁଦ୍ଧା ଜାଣେ ନାହିଁ।": "Even I do not know."
+      "ପିଲା ସୁଦ୍ଧା ଜାଣେ।": "Even the child knows."
+  "or-1148":
+    native: "until; up to"
+    notes:
+      "n1": "Until and up to, after a time or a place: କାଲି ତକ (kāli taka) is until tomorrow. ଯାଏ (jāe) is the usual word; ତକ (taka) is also heard."
+    examples:
+      "ମୁଁ କାଲି ତକ ଏଠାରେ ଅଛି।":
+        native: "I am here until tomorrow."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ସହର ତକ ଯାଉଛି।":
+        native: "I am going as far as the city."

@@ -1,0 +1,129 @@
+schema: 1
+id: "or-grammar-differences-words"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-5700"
+    target: "ସମାନ"
+    reading: "samāna"
+    ipa: "sɔman̪ɔ"
+    phonetic: "[sɔman̪ɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହି ଦୁଇ ଘର ସମାନ।"
+        reading: "ehi dui ghara samāna."
+        ipa: "eɦi d̪ui ɡʱɔɾɔ sɔman̪ɔ"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଘର", ref: "or-0009" }
+      - target: "ମୋ ଭାଇ ମୋ ସମାନ ଲମ୍ବା।"
+        reading: "mo bhāi mo samāna lambā."
+        ipa: "mo bʱai mo sɔman̪ɔ lɔmba"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଲମ୍ବା", ref: "or-1301" }
+  - id: "or-5701"
+    target: "ଭିନ୍ନ"
+    reading: "bhinna"
+    ipa: "bʱin̪n̪ɔ"
+    phonetic: "[bʱin̪n̪ɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହି ଦୁଇ ଘର ଭିନ୍ନ।"
+        reading: "ehi dui ghara bhinna."
+        ipa: "eɦi d̪ui ɡʱɔɾɔ bʱin̪n̪ɔ"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଘର", ref: "or-0009" }
+      - target: "ମୋ ଭାଷା ଭିନ୍ନ।"
+        reading: "mo bhāṣā bhinna."
+        ipa: "mo bʱasa bʱin̪n̪ɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଷା", ref: "or-0606" }
+  - id: "or-5702"
+    target: "ଅଲଗା"
+    reading: "alagā"
+    ipa: "ɔlɔɡa"
+    phonetic: "[ɔlɔɡa]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ତାହା ଠାରୁ ଅଲଗା।"
+        reading: "ehā tāhā ṭhāru alagā."
+        ipa: "eɦa t̪aɦa ʈʰaɾu ɔlɔɡa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ତାହା", base: "ତାହା", reading: "tāhā" }
+          - { word: "ଠାରୁ", ref: "or-5703" }
+      - target: "ମୋ ଘର ଅଲଗା।"
+        reading: "mo ghara alagā."
+        ipa: "mo ɡʱɔɾɔ ɔlɔɡa"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-5703"
+    target: "ଠାରୁ"
+    reading: "ṭhāru"
+    ipa: "ʈʰaɾu"
+    phonetic: "[ʈʰaɾu]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭାଇ ମୋ ଠାରୁ ବଡ଼।"
+        reading: "bhāi mo ṭhāru baṛa."
+        ipa: "bʱai mo ʈʰaɾu bɔɽɔ"
+        bases:
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏହି ଘର ସେହି ଘର ଠାରୁ ଛୋଟ।"
+        reading: "ehi ghara sehi ghara ṭhāru choṭa."
+        ipa: "eɦi ɡʱɔɾɔ seɦi ɡʱɔɾɔ ʈʰaɾu t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ସେହି", ref: "or-0458" }
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5704"
+    target: "ସର୍ବୋତ୍ତମ"
+    reading: "sarbottama"
+    ipa: "sɔɾbot̪t̪ɔmɔ"
+    phonetic: "[sɔɾbot̪t̪ɔmɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ସର୍ବୋତ୍ତମ।"
+        reading: "ehā sarbottama."
+        ipa: "eɦa sɔɾbot̪t̪ɔmɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+      - target: "ମୋ ଶିକ୍ଷକ ସର୍ବୋତ୍ତମ।"
+        reading: "mo śikṣaka sarbottama."
+        ipa: "mo siksɔkɔ sɔɾbot̪t̪ɔmɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଶିକ୍ଷକ", ref: "or-4000" }
