@@ -1,0 +1,26 @@
+schema: 1
+id: "or-en-grammar-nouns-pairs"
+kind: "layer"
+core: "or-grammar-nouns-pairs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nouns: male and female words"
+license: "CC-BY-SA-4.0"
+description: "Odia has no grammatical gender; kin words and a few others come in pairs of their own. Not yet checked by an Odia speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Nouns: male and female words"
+  slot_name: "sex"
+  slots:
+    "male": "the male word"
+    "female": "the female word"
+  entries:
+    "pua": "son and daughter"
+    "bhai": "brother and sister"
+    "bapa": "father and mother"
+    "aja": "grandfather and grandmother"
+    "swami": "husband and wife"
+    "nati": "grandson and granddaughter"
+    "chatra": "student and student"
+    "mausa": "uncle (husband of mother's sister) and aunt (mother's sister)"
+    "piusa": "uncle (husband of father's sister) and aunt (father's sister)"
+  notes: "Odia nouns have no gender class, and verbs and adjectives do not change for it. Where the sex matters, the word itself says it: ପୁଅ (pua) and ଝିଅ (jhia), ଭାଇ (bhāi) and ଭଉଣୀ (bhauṇī). A few words made from Sanskrit take a feminine form with a long ī, as ଛାତ୍ର (chātra) and ଛାତ୍ରୀ (chātrī), and ନାତି (nāti) and ନାତୁଣୀ (nātuṇī); the verb stays the same."

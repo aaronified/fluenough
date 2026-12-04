@@ -1,0 +1,106 @@
+schema: 1
+id: "or-en-about-me"
+kind: "layer"
+core: "or-about-me"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "About me"
+license: "CC-BY-SA-4.0"
+description: "Words for talking about yourself: name, age, country, village, city, work, language, Odisha and India. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-0600":
+    native: "name"
+    notes:
+      "n1": "A name. To ask someone's name, say ତୁମର ନାମ କଣ (tumara nāma kaṇa)? and to give yours, say ମୋ ନାମ (mo nāma) and then your name."
+    examples:
+      "ଏ ମୋ ନାମ।": "This is my name."
+      "ତୁମର ନାମ କଣ?": "What is your name?"
+  "or-0601":
+    native: "age"
+    notes:
+      "n1": "The number of years a person has lived: ତୁମର ବୟସ କେତେ (tumara bayasa kete)? is How old are you?"
+    examples:
+      "ତୁମର ବୟସ କେତେ?": "How old are you?"
+      "ମୋ ବୟସ କୋଡ଼ିଏ ବର୍ଷ।":
+        native: "I am twenty years old."
+        bases:
+          "ବର୍ଷ": "year"
+  "or-0602":
+    native: "country"
+    notes:
+      "n1": "A country or nation: ମୋ ଦେଶ (mo deśa) is my country."
+    examples:
+      "ଏ ମୋ ଦେଶ।": "This is my country."
+      "ଭାରତ ଏକ ବଡ଼ ଦେଶ।": "India is a big country."
+  "or-0603":
+    native: "village"
+    notes:
+      "n1": "A village. The nasal mark on it, the candrabindu, is taught in the script decks. With the ending ରେ (re) it means in the village."
+    examples:
+      "ଏ ମୋ ଗାଁ।": "This is my village."
+      "ମୋ ଗାଁ ଓଡ଼ିଶାରେ ଅଛି।":
+        native: "My village is in Odisha."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-0604":
+    native: "city; town"
+    notes:
+      "n1": "A city or town. The ending ରେ (re) means in or at, so ସହରରେ (saharare) is in the city."
+    examples:
+      "ଏ ଏକ ବଡ଼ ସହର।": "This is a big city."
+      "ମୋ ଘର ସହରରେ ଅଛି।":
+        native: "My house is in the city."
+        bases:
+          "ସହରରେ": "city"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-0605":
+    native: "work; job"
+    notes:
+      "n1": "Work, a job or a task: ମୁଁ କାମ କରୁଛି (mũ kāma karuchi) means I am working."
+    examples:
+      "ମୁଁ କାମ କରୁଛି।":
+        native: "I am working."
+        bases:
+          "କରୁଛି": "to do"
+      "ଏ ମୋ କାମ।": "This is my work."
+  "or-0606":
+    native: "language"
+    notes:
+      "n1": "A language. Name a language by putting its name before it: ଓଡ଼ିଆ ଭାଷା (oṛiā bhāṣā) is the Odia language."
+    examples:
+      "ଓଡ଼ିଆ ଏକ ଭାଷା।": "Odia is a language."
+      "ଏ ମୋ ଭାଷା।": "This is my language."
+  "or-0607":
+    native: "Odia (language); Odia person"
+    notes:
+      "n1": "It names both the Odia language and a person from Odisha. It contains ଡ଼ (ṛa), a ଡ (ḍa) with a dot below (a nukta), a flap sound."
+    examples:
+      "ମୁଁ ଓଡ଼ିଆ ଜାଣେ।":
+        native: "I know Odia."
+        bases:
+          "ଜାଣେ": "to know"
+      "ଏ ଓଡ଼ିଆ ଭାଷା।": "This is the Odia language."
+  "or-0608":
+    native: "Odisha"
+    notes:
+      "n1": "The state in eastern India where Odia is spoken. The ending ରେ (re) gives in Odisha: ଓଡ଼ିଶାରେ (oṛiśāre)."
+    examples:
+      "ମୁଁ ଓଡ଼ିଶାରେ ଅଛି।":
+        native: "I am in Odisha."
+        bases:
+          "ଓଡ଼ିଶାରେ": "Odisha"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଓଡ଼ିଶା ଭାରତରେ ଅଛି।":
+        native: "Odisha is in India."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-0609":
+    native: "India"
+    notes:
+      "n1": "India. The ending ରେ (re) gives in India: ଭାରତରେ (bhāratare)."
+    examples:
+      "ମୁଁ ଭାରତରେ ଅଛି।":
+        native: "I am in India."
+        bases:
+          "ଭାରତରେ": "India"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଭାରତ ମୋ ଦେଶ।": "India is my country."
