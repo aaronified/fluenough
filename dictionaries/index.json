@@ -815,13 +815,13 @@
     }
    ]
   },
-  "hi": {
-   "name": "Hindustani",
+  "mr": {
+   "name": "Marathi",
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 20218,
-   "forms": 461067,
+   "words": 4939,
+   "forms": 29008,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -838,167 +838,57 @@
     }
    },
    "format": 1,
-   "bytes": 5235950,
+   "bytes": 982426,
    "files": [
     {
-     "path": "hi/manifest.json",
-     "bytes": 20462,
-     "sha256": "84de76f9c17bfdc6d2deabd05f8f4cdb0ba0f64743770f39bf6c8e2fcf51fab4"
+     "path": "mr/manifest.json",
+     "bytes": 5267,
+     "sha256": "560d3b54d74833d55dcdc59359258c904f39205737b7e4b49ca959dd3d9f7e7a"
     },
     {
-     "path": "hi/e0000.jsonl.gz",
-     "bytes": 159562,
-     "sha256": "6d13a3747a48b2e6be9cedb4672fba5e1a3a62977cf344f5d8cbc3fcb3496cc5"
+     "path": "mr/e0000.jsonl.gz",
+     "bytes": 167916,
+     "sha256": "2a7ccf1d497d9c0dc86baa403dd5df4df0a0f98c3e8ed6924412deac7b0405a9"
     },
     {
-     "path": "hi/e0001.jsonl.gz",
-     "bytes": 139316,
-     "sha256": "cb31c5485f7e280def928a3e5a0d3cf1aee572b90ae52699c020b475df24c395"
+     "path": "mr/e0001.jsonl.gz",
+     "bytes": 176720,
+     "sha256": "66c586318e1e7997cbb41c73cb8149b8525aeb31da546ff986cc7411d318c4f0"
     },
     {
-     "path": "hi/e0002.jsonl.gz",
-     "bytes": 205691,
-     "sha256": "2078eca8cbe18cb40dc20dcfffdae230e7e630c62a536d0f84768151504a7f95"
+     "path": "mr/e0002.jsonl.gz",
+     "bytes": 158711,
+     "sha256": "166a4ca178cbde3a68fa6940b7159b3c1cc89a19075f3d7f82d6f4ebb36af7a1"
     },
     {
-     "path": "hi/e0003.jsonl.gz",
-     "bytes": 165923,
-     "sha256": "94e76906d3caed6c1c20ff5dfba2e0d0220b37071e836985ecdb801f36ce003e"
+     "path": "mr/e0003.jsonl.gz",
+     "bytes": 161582,
+     "sha256": "220c0b06d9be34e8b7cb70ab21c8bef21472b3e2b692f24b8188f331df91fc0d"
     },
     {
-     "path": "hi/e0004.jsonl.gz",
-     "bytes": 190172,
-     "sha256": "a063c29711df7c03baa13504513380065d0f89293429ba58e110513392f0b9d5"
+     "path": "mr/e0004.jsonl.gz",
+     "bytes": 151393,
+     "sha256": "0956c463be9b4dac422a686ceed6099c884c9eb4c903cf14f3b4d8a27681593e"
     },
     {
-     "path": "hi/e0005.jsonl.gz",
-     "bytes": 227288,
-     "sha256": "481b3fac31ff1138e008a3913cf6d99c0e57ddab53d3f90e15b4238a66a963ec"
+     "path": "mr/i0000.tsv.gz",
+     "bytes": 95447,
+     "sha256": "a58d7c181f05dcc0c77ae2d54dc5d160fc64183ed575af5411a389dde723f30b"
     },
     {
-     "path": "hi/e0006.jsonl.gz",
-     "bytes": 263690,
-     "sha256": "02e9680d209a62932a03ab51e9dfb46a8c421ab068a601ec9cb7bced76ee27e9"
+     "path": "mr/g0000.tsv.gz",
+     "bytes": 62725,
+     "sha256": "a5204442c358c9d02066477d45855d10f90014cba7f87113404a5cadd8f36f38"
     },
     {
-     "path": "hi/e0007.jsonl.gz",
-     "bytes": 279006,
-     "sha256": "e330c023532b1301f2265bf4be724a1ab37be20d7d335d3ac83586844a2fe122"
+     "path": "mr/NOTICE.md",
+     "bytes": 2336,
+     "sha256": "62968d849d73087295ca6ab9541359b17af8565f40162d892517411dc7a06646"
     },
     {
-     "path": "hi/e0008.jsonl.gz",
-     "bytes": 209445,
-     "sha256": "fb1ba82312811e04d4e996093ddbf94753020fdcd60b2c115b55502a2c1dfa12"
-    },
-    {
-     "path": "hi/e0009.jsonl.gz",
-     "bytes": 193718,
-     "sha256": "3cd10be6bfc84e1edb210538110583f7d4d8181f37d8b5f87966dd1dcfaacb0b"
-    },
-    {
-     "path": "hi/e0010.jsonl.gz",
-     "bytes": 181762,
-     "sha256": "ade24f321e6fbdfe605bc9f93701e6c833325dd273d94dbf0229bbed7f82c123"
-    },
-    {
-     "path": "hi/e0011.jsonl.gz",
-     "bytes": 195764,
-     "sha256": "238abb3cac4a3d30d9a4b77eb2d078cb916d17068be7700e798162a94dddb384"
-    },
-    {
-     "path": "hi/e0012.jsonl.gz",
-     "bytes": 214649,
-     "sha256": "1893c375f576e4d0537781a73b0b4ce209b8a6530877be120a16cd6440973907"
-    },
-    {
-     "path": "hi/e0013.jsonl.gz",
-     "bytes": 228615,
-     "sha256": "f03bab7d1e3edc278e2bd7340c0ab9b921805795350281558d1e395821c9c776"
-    },
-    {
-     "path": "hi/e0014.jsonl.gz",
-     "bytes": 194640,
-     "sha256": "eaa0192627004b1a7b95ead22e816a7d2571baedeab3985de2e439dd635dbbb3"
-    },
-    {
-     "path": "hi/e0015.jsonl.gz",
-     "bytes": 166136,
-     "sha256": "8a6de0fea2ff0e9a2a1c518eff9ec1a8cb74ae21963eb6d4588cc693fee6a4a6"
-    },
-    {
-     "path": "hi/e0016.jsonl.gz",
-     "bytes": 203108,
-     "sha256": "b91bebadba7434f3d5bdba705a85e036f257b07607e6ac180bb3d62f75997ef5"
-    },
-    {
-     "path": "hi/e0017.jsonl.gz",
-     "bytes": 144079,
-     "sha256": "5b3713bf79a3f30c4817cde45dfe6ea3ea65cb7b2826e22afb61624f0f960b77"
-    },
-    {
-     "path": "hi/e0018.jsonl.gz",
-     "bytes": 191537,
-     "sha256": "0455f44c31f17c45b8d57aaaacbf6151cd0ac8c5137fa67b4f6a0411037920a1"
-    },
-    {
-     "path": "hi/e0019.jsonl.gz",
-     "bytes": 207062,
-     "sha256": "9eee48b36a2955bde25a5bca9fa0ec15fea39bdb1caecca81a9815de314293c6"
-    },
-    {
-     "path": "hi/e0020.jsonl.gz",
-     "bytes": 44747,
-     "sha256": "a976bf4c43db80191afea781a97c1cea6a4b76933355fb64519cb2f59b403dcc"
-    },
-    {
-     "path": "hi/i0000.tsv.gz",
-     "bytes": 177628,
-     "sha256": "cc538603d62c72f663596b6639426744597956a8d1650a08ce367a467adb3a1a"
-    },
-    {
-     "path": "hi/i0001.tsv.gz",
-     "bytes": 142502,
-     "sha256": "0938f5bd6af2d7ca2dc175cd7b43ac3467e79a6d6d1c90bb6b43abac95deb644"
-    },
-    {
-     "path": "hi/i0002.tsv.gz",
-     "bytes": 129193,
-     "sha256": "49201d188167725e80a39c9021b3b4fe928411d0ca1e5e0196b3f5ccaee2b2d6"
-    },
-    {
-     "path": "hi/i0003.tsv.gz",
-     "bytes": 142635,
-     "sha256": "b2ccbbb1b8df095a8345f2bf103f6672b03e2a78938235bd2a1342f97e99c5d6"
-    },
-    {
-     "path": "hi/i0004.tsv.gz",
-     "bytes": 140044,
-     "sha256": "18c5668029c39ea06217dcc91fe73fca802b86d84fcb2f493e56d5ac7347c51a"
-    },
-    {
-     "path": "hi/i0005.tsv.gz",
-     "bytes": 148821,
-     "sha256": "51b288e0cba798f093b3b8bcd3c7f0f29bd8832fe801241f7e0a04e759beced5"
-    },
-    {
-     "path": "hi/i0006.tsv.gz",
-     "bytes": 109558,
-     "sha256": "02d82177107322c0a59bdf55fe41e293f8c2f0906b0dfb8828a334e3654b74d7"
-    },
-    {
-     "path": "hi/g0000.tsv.gz",
-     "bytes": 216528,
-     "sha256": "8fabd4cf5a0b2f750b1a3ae45c8898879b0ddbfb4dea40e87864662deae09613"
-    },
-    {
-     "path": "hi/NOTICE.md",
-     "bytes": 2337,
-     "sha256": "f07b0643928ad24400e22eff18513a8bdf962d584ed40ac89f75c9265a69523c"
-    },
-    {
-     "path": "hi/LICENSE.txt",
-     "bytes": 332,
-     "sha256": "970360deb6de6660ea379fef68d1bd4b1983de98d0c92048bf21a449b1bfd96c"
+     "path": "mr/LICENSE.txt",
+     "bytes": 329,
+     "sha256": "6a21769eeb363cb5507509e4e67576c1041d8858a178028d45643525a4c46648"
     }
    ]
   }
