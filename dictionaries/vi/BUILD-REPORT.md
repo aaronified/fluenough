@@ -1,10 +1,10 @@
-# Build report: Vietnamese dictionary, version 2026-12-04
+# Build report: Vietnamese dictionary, version 2026-10-30
 
 Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words tab ships), reviewed: not yet.
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Vietnamese/kaikki.org-dictionary-Vietnamese.jsonl`, 83424329 bytes, Last-Modified None, fetched 2026-12-04; 52167 lines read, 38246 kept for their part of speech and language.
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Vietnamese/kaikki.org-dictionary-Vietnamese.jsonl`, 83424329 bytes, Last-Modified Fri, 30 Oct 2026 23:04:39 GMT, fetched 2026-12-04; 52167 lines read, 38246 kept for their part of speech and language.
 * Tatoeba: `https://downloads.tatoeba.org/exports/per_language` (per-language exports), dump 2026-11-28, licence CC BY 2.0 FR; 33327 sentences read, 21920 with a translation and short enough.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
@@ -12,22 +12,22 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 12.0 s | 107.4 MB |
-| convert | 2.8 s | 130.9 MB |
-| link examples | 10.1 s | 144.0 MB |
-| normalise | 1.0 s | 119.4 MB |
-| validate entries | 1.6 s | 23.9 MB |
-| build | 2.1 s | 128.7 MB |
+| fetch (streams the dump) | 17.0 s | 99.3 MB |
+| convert | 2.8 s | 127.4 MB |
+| link examples | 9.1 s | 138.7 MB |
+| normalise | 0.9 s | 112.5 MB |
+| validate entries | 1.6 s | 24.4 MB |
+| build | 2.0 s | 121.0 MB |
 
 ## Counts
 
-* Entries: 28596; forms rows: 8384; search keys: 36799; English gloss words: 20427.
-* From the converter: {'records_read': 38246, 'entries': 28596, 'form_rows_added_from_form_records': 601, 'form_records_already_in_table': 1020, 'form_records_unresolved': 261, 'other_script_entries': 5050, 'other_script_spellings': 12299, 'other_script_spellings_with_vowel_marks': 0}
+* Entries: 28596; forms rows: 8384; search keys: 27918; English gloss words: 20427.
+* From the converter: {'records_read': 38246, 'entries': 28596, 'form_rows_added_from_form_records': 601, 'form_records_already_in_table': 1020, 'form_records_unresolved': 261}
 
 ## Size
 
-* Pack: 2775944 bytes in 34 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 294150}.
-* By part (bytes): {'e': 2197624, 'NOTICE.md': 2287, 'manifest.json': 9700, 'g': 294150, 'i': 271851, 'LICENSE.txt': 332}.
+* Pack: 2647034 bytes in 34 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 294150}.
+* By part (bytes): {'e': 2128467, 'NOTICE.md': 2287, 'manifest.json': 9700, 'g': 294150, 'i': 212098, 'LICENSE.txt': 332}.
 
 ## Coverage (entries with the field)
 
@@ -52,6 +52,7 @@ Links to words the pack lacks, dropped: 6589.
 
 ## Skipped by the converter, by reason
 
+* 12409: form dropped: not in the language's script (e.g. 𦁼, 埋, 枚, 𢆧, 埋)
 * 5880: record dropped: headword not in the language's script (e.g. 馬, 馬, 馬, 馬, 馬)
 * 1294: record dropped: no usable sense (e.g. may, y, man, toe, qua)
 * 419: sense dropped: tagged obsolete (e.g. man, hay, hay, go, ni)
@@ -67,7 +68,6 @@ Links to words the pack lacks, dropped: 6589.
 * 30: sense dropped: tagged misspelling (e.g. set up, chuyện, chử, tuýp, sốt vang)
 * 30: sense dropped: tagged offensive (e.g. bóng, câm, cút, cút, khốn nạn)
 * 15: sense dropped: tagged proscribed (e.g. SCN, lầu, khóm, cứu cánh, cứu cánh)
-* 8: form dropped: not in the language's script (e.g. ⚡, 人, 人, 人, ~)
 * 4: sense dropped: tagged nonstandard (e.g. siêu virus, giâu, vô hình chung, bí thơ)
 * 3: sense dropped: tagged slur (e.g. Tàu, mọi cà lơ, Tây lông)
 

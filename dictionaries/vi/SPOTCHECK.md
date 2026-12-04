@@ -1,149 +1,158 @@
-# Spot check: Vietnamese dictionary, version 2026-12-04
+# Spot check: Vietnamese dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 28596. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. áo thun (noun)
-Source page: https://en.wiktionary.org/wiki/áo_thun#Vietnamese
-1. T-shirt (Southern, Vietnam)
-Forms (2): chiếc (classifier); cái (classifier)
+## 1. bảo tàng (noun)
+Source page: https://en.wiktionary.org/wiki/bảo_tàng#Vietnamese
+1. museum
+   - [Tatoeba #10703643, quoctrong018] Mary là người phụ trách bảo tàng. / Mary is a museum curator.
+   - [Tatoeba #10703644, quoctrong018] Tom là người phụ trách bảo tàng. / Tom is a museum curator.
+   - [Tatoeba #11373354, chaule3] Từ nhà bạn đến viện bảo tàng là bao xa? / How far is it from your home to the museum?
+Forms (2): nhà (classifier); viện (classifier)
 
-## 2. bẽ bàng (adj)
-Source page: https://en.wiktionary.org/wiki/bẽ_bàng#Vietnamese
-1. ashamed; confused
+## 2. bình thường (adj)
+Source page: https://en.wiktionary.org/wiki/bình_thường#Vietnamese
+1. normal; ordinary; usual
+   - [Tatoeba #5746, khoaharp] Đừng coi tôi như người "bình thường"! / Stop seeing me as a "normal" person!
+   - [Tatoeba #3839352, letuananh] Tôi chỉ muốn bình thường như mọi người. / I just want to be normal like everyone else.
+   - [Tatoeba #11295259, chaule3] Tuyết là không bình thường vào mùa hè. / Snow is not normal in summer.
 
-## 3. bích chương (noun)
-Source page: https://en.wiktionary.org/wiki/bích_chương#Vietnamese
-1. a poster
-Forms (2): tấm (classifier); tờ (classifier)
+## 3. chải (verb)
+Source page: https://en.wiktionary.org/wiki/chải#Vietnamese
+1. to comb or brush (hair)
+   - chải tóc / to comb one's hair
+   - chải lông / to brush an animal's hair
+2. to brush (teeth)
+   - Đừng quên chải răng mỗi ngày ít nhất hai lần. / Do not forget to brush your teeth at least twice a day.
+   - [Tatoeba #1563981, trieuho] Tôi chải tóc 100 lần mỗi tối. / I brush my hair 100 strokes every night.
+   - [Tatoeba #1542152, Aomori] Cô ta chải sạch cái nón của chồng mình. / She brushed her husband's hat.
+   - [Tatoeba #1563983, trieuho] Mỗi buổi tối, tôi chải tóc của tôi 100 lần. / I brush my hair 100 strokes every night.
 
-## 4. bú (verb)
-Source page: https://en.wiktionary.org/wiki/bú#Vietnamese
-1. to suck; to suckle
-2. to drink (humorous, informal)
-   - Bú hết cốc nước đi còn đi! / [Hurry and] finish drinking the cup so we can go!
+## 4. chủ nghĩa hiện sinh (noun)
+Source page: https://en.wiktionary.org/wiki/chủ_nghĩa_hiện_sinh#Vietnamese
+1. existentialism (human-sciences, philosophy, sciences)
 
-## 5. chũm choẹ (noun)
-Source page: https://en.wiktionary.org/wiki/chũm_choẹ#Vietnamese
-1. cymbal
-Forms (2): cái (classifier); chũm chọe (alternative)
+## 5. chưng diện (adj)
+Source page: https://en.wiktionary.org/wiki/chưng_diện#Vietnamese
+1. swanky; flaunty; flashy
+   - ăn mặc chưng diện / to sport swanky clothes
+   - nhà cửa chưng diện / a swanky house
 
-## 6. chụt (adv)
-Source page: https://en.wiktionary.org/wiki/chụt#Vietnamese
-1. smackingly
-   - bú mẹ chùn chụt / to suck one's mother's breast with continuous smacks
-   - mút tay chụt chụt / to loudly suck ones thumb
-Forms (1): chùn chụt (augmentative reduplication)
+## 6. cuồng nhiệt (adj)
+Source page: https://en.wiktionary.org/wiki/cuồng_nhiệt#Vietnamese
+1. fanatical; craved
+   - Niềm tâm tư cuồng nhiệt cứ thế dạt dào cho tha nhân. / The heart of utter fancy has still grown more and more intense for his only love.
+Forms (1): cuồng (abbreviation alternative)
 
-## 7. dẹp yên (verb)
-Source page: https://en.wiktionary.org/wiki/dẹp_yên#Vietnamese
-1. to pacify, to bring peace by destroying armed resistance
+## 7. cưng (verb)
+Source page: https://en.wiktionary.org/wiki/cưng#Vietnamese
+1. to indulge; to pamper; to spoil; to coddle excessively (especially a child or a pet)
+   - Mẹ nó cưng nó lắm. / His mother spoils him very much.
+Forms (1): câng (alternative)
 
-## 8. điều phối (verb)
-Source page: https://en.wiktionary.org/wiki/điều_phối#Vietnamese
-1. to coordinate
+## 8. dưa đỏ (noun)
+Source page: https://en.wiktionary.org/wiki/dưa_đỏ#Vietnamese
+1. watermelon
 
-## 9. đít (noun)
-Source page: https://en.wiktionary.org/wiki/đít#Vietnamese
-1. anus (informal)
-2. buttocks (informal)
-3. bottom of something (broadly, informal)
-   - đít chảo / bottom of a pan
-4. rear of a vehicle (broadly, informal)
-   - đít xe hơi; đít (xe) ô tô / rear of a car
+## 9. đĩa đơn (noun)
+Source page: https://en.wiktionary.org/wiki/đĩa_đơn#Vietnamese
+1. single (popular song released on its own) (entertainment, lifestyle, music)
 
-## 10. đối phương (noun)
-Source page: https://en.wiktionary.org/wiki/đối_phương#Vietnamese
-1. the opposite party; the opposite side
-2. the enemy
+## 10. động sản (noun)
+Source page: https://en.wiktionary.org/wiki/động_sản#Vietnamese
+1. chattel (movable property)
+   - hợp đồng thế chấp động sản / chattel mortgage agreement
 
-## 11. hiện (verb)
-Source page: https://en.wiktionary.org/wiki/hiện#Vietnamese
-1. to rise, to appear, come into sight
-   - Gõ vô YouTube, cái video đầu tiên hiện lên là nó đó. / Search on YouTube, and the first video that comes up will be the one I was talking about.
+## 11. đứt (verb)
+Source page: https://en.wiktionary.org/wiki/đứt#Vietnamese
+1. to break off, to be cut off (intransitive)
+   - Dây đàn lên căng quá thì sẽ đứt. / A guitar string would snap if it's under too much tension when tuning.
 
-## 12. hoại huyết (noun)
-Source page: https://en.wiktionary.org/wiki/hoại_huyết#Vietnamese
-1. hemolysis
-2. leukemia
-3. scurvy
+## 12. êtanol (noun)
+Source page: https://en.wiktionary.org/wiki/êtanol#Vietnamese
+1. ethanol
 
-## 13. huyết quản (noun)
-Source page: https://en.wiktionary.org/wiki/huyết_quản#Vietnamese
-1. blood vessel (anatomy, medicine, sciences)
+## 13. giảm sút (verb)
+Source page: https://en.wiktionary.org/wiki/giảm_sút#Vietnamese
+1. to become worse; to decrease
 
-## 14. huy hiệu (noun)
-Source page: https://en.wiktionary.org/wiki/huy_hiệu#Vietnamese
-1. emblem; badge; title of honour
+## 14. giá rét (adj)
+Source page: https://en.wiktionary.org/wiki/giá_rét#Vietnamese
+1. cold; frosty; chilly (generally speaking)
 
-## 15. kẻ cả (noun)
-Source page: https://en.wiktionary.org/wiki/kẻ_cả#Vietnamese
-1. an elder; senior (dated)
-2. a big shot; VIP; boss (figuratively)
+## 15. hoả (noun)
+Source page: https://en.wiktionary.org/wiki/hoả#Vietnamese
+1. Fire, one of the Wuxing
+Forms (1): hỏa (alternative)
 
-## 16. mơ tưởng (verb)
-Source page: https://en.wiktionary.org/wiki/mơ_tưởng#Vietnamese
-1. to dream of unrealistic fantasy
+## 16. kề (adj)
+Source page: https://en.wiktionary.org/wiki/kề#Vietnamese
+1. right next to
+   - (vai) kề vai / shoulder to shoulder
+   - kề vai sát cánh / shoulder to shoulder, wing to wing; always on standby; always there for each other
+2. adjacent (geometry, mathematics, sciences)
+   - cạnh kề / an adjacent side
+   - Sin bằng cạnh đối chia cho cạnh kề. / The sine is the length of the opposite side over that of the adjacent side.
 
-## 17. nguỵ quyền (noun)
-Source page: https://en.wiktionary.org/wiki/nguỵ_quyền#Vietnamese
-1. puppet government
+## 17. khổ công (adj)
+Source page: https://en.wiktionary.org/wiki/khổ_công#Vietnamese
+1. hard, labored, with much effort and concentration
 
-## 18. nước tương (noun)
-Source page: https://en.wiktionary.org/wiki/nước_tương#Vietnamese
-1. soy sauce (Southern, Vietnam)
+## 18. khom (verb)
+Source page: https://en.wiktionary.org/wiki/khom#Vietnamese
+1. to crouch, to bend (one's body)
+Forms (4): khom khom (diminutive reduplication); khum (alternative); khòm (alternative); khọm (alternative)
 
-## 19. phê bình (verb)
-Source page: https://en.wiktionary.org/wiki/phê_bình#Vietnamese
-1. to criticize
-   - nhà phê bình / a critic
-Forms (1): phê (abbreviation alternative colloquial)
+## 19. lục cục (adj)
+Source page: https://en.wiktionary.org/wiki/lục_cục#Vietnamese
+1. with a rattling sound as of many hard objects hitting each other
+2. uneven, lumpy
 
-## 20. quán cà phê (noun)
-Source page: https://en.wiktionary.org/wiki/quán_cà_phê#Vietnamese
-1. coffee shop, coffee bar, coffee house, café, an establishment selling mostly non-alcoholic beverages (such as tea, coffee, smoothies, yoghurt, etc.), with a facility to consume them on the premises
-   - [Tatoeba #11373433, chaule3] Quán cà phê cách đây bao xa? / How far is it to the coffee shop?
-   - [Tatoeba #11373435, chaule3] Quán cà phê cách đây khoảng 600 mét. / The coffee shop is about 600 metres from here.
-   - [Tatoeba #11357058, chaule3] Cô ấy là quản lý của một quán cà phê. / She is the manager of a coffee shop.
+## 20. lưu thủy (noun)
+Source page: https://en.wiktionary.org/wiki/lưu_thủy#Vietnamese
+1. Traditional tone placement spelling of lưu thuỷ.
 
-## 21. sư muội (noun)
-Source page: https://en.wiktionary.org/wiki/sư_muội#Vietnamese
-1. one's female kōhai (Chinese, especially, fiction, government, hobbies, lifestyle, literature, martial-arts, media, military, politics, publishing, sports, war)
+## 21. mạ (noun)
+Source page: https://en.wiktionary.org/wiki/mạ#Vietnamese
+1. rice seedlings
+2. mother; mom (Central, Vietnam)
 
-## 22. tà-vẹt (noun)
-Source page: https://en.wiktionary.org/wiki/tà-vẹt#Vietnamese
-1. railroad tie
-Forms (1): cái (classifier)
+## 22. mịt mùng (adj)
+Source page: https://en.wiktionary.org/wiki/mịt_mùng#Vietnamese
+1. greatly dim-lit
 
-## 23. tâm sự (noun)
-Source page: https://en.wiktionary.org/wiki/tâm_sự#Vietnamese
-1. inner thoughts and feelings
+## 23. nhân văn (adj)
+Source page: https://en.wiktionary.org/wiki/nhân_văn#Vietnamese
+1. humanist; humanistic
+2. compassionate, generous, charitable
+   - lòng nhân văn / generosity
 
-## 24. thành phẩm (noun)
-Source page: https://en.wiktionary.org/wiki/thành_phẩm#Vietnamese
-1. finished product; end product
+## 24. ổ đĩa mềm (noun)
+Source page: https://en.wiktionary.org/wiki/ổ_đĩa_mềm#Vietnamese
+1. floppy disk (computing, engineering, mathematics, natural-sciences, physical-sciences, sciences)
+Forms (1): ổ mềm (abbreviation alternative colloquial)
 
-## 25. thay (adv)
-Source page: https://en.wiktionary.org/wiki/thay#Vietnamese
-1. Used as a modifier to indicate surprise.
+## 25. phóng túng (noun)
+Source page: https://en.wiktionary.org/wiki/phóng_túng#Vietnamese
+1. self-indulgence, negligence
 
-## 26. thuyên tắc ối (noun)
-Source page: https://en.wiktionary.org/wiki/thuyên_tắc_ối#Vietnamese
-1. amniotic fluid embolism (medicine, pathology, sciences)
+## 26. pích (noun)
+Source page: https://en.wiktionary.org/wiki/pích#Vietnamese
+1. spades (card-games, games)
+Forms (1): bích (alternative)
 
-## 27. thương nhân (noun)
-Source page: https://en.wiktionary.org/wiki/thương_nhân#Vietnamese
-1. businessman; merchant; trader
+## 27. sủi dìn (noun)
+Source page: https://en.wiktionary.org/wiki/sủi_dìn#Vietnamese
+1. tangyuan
 
-## 28. tổng công ti (noun)
-Source page: https://en.wiktionary.org/wiki/tổng_công_ti#Vietnamese
-1. head office of a corporation
-2. corporation; parent company (law)
-Forms (1): tổng công ty (alternative)
+## 28. tai mắt (noun)
+Source page: https://en.wiktionary.org/wiki/tai_mắt#Vietnamese
+1. informants (figuratively)
 
-## 29. viễn dương (adj)
-Source page: https://en.wiktionary.org/wiki/viễn_dương#Vietnamese
-1. oceangoing
+## 29. viện dẫn (verb)
+Source page: https://en.wiktionary.org/wiki/viện_dẫn#Vietnamese
+1. to adduce, to cite in support of an argument
 
-## 30. xông pha (verb)
-Source page: https://en.wiktionary.org/wiki/xông_pha#Vietnamese
-1. to brave
+## 30. vui nhộn (adj)
+Source page: https://en.wiktionary.org/wiki/vui_nhộn#Vietnamese
+1. funny; hilarious; merry
