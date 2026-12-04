@@ -98,7 +98,10 @@ examples:
       ["^தற்கொலை", "^தேவடியா", "^தேவிடியா", "^விபச்சார", "^விபசார", "^கற்பழி",
        "^வன்புணர்", "^பாலியல்", "^உடலுறவு", "^ஆபாச", "^விந்து", "^ஆண்குறி",
        "^பெண்குறி", "^புண்டை", "^சுன்னி", "^தாயோளி", "^தாயோலி", "^ஓத்தா", "^ஓத்தை", "^ஓக்க", "^சூத்து",
-       "^குண்டி", "^முலை", "^மார்பக", "^பலாத்கார", "^ஆணுறை", "^tatoeba"]
+       "^குண்டி", "^முலை", "^மார்பக", "^பலாத்கார", "^ஆணுறை", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Tamil side holds a Latin letter: romanisation and source titles (the pack has
+  # no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
   # Regular expressions searched in the whole sentence: self-harm phrases whose
   # words are all ordinary (ending one's life, hanging oneself).
   block_phrases:
