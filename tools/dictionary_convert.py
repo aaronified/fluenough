@@ -102,6 +102,11 @@ def _script_rules(cfg: dict) -> list[tuple[str, tuple[str, ...]]]:
             for r in cfg["filters"].get("script_forms") or []]
 
 
+def _form_split(cfg: dict) -> list[str]:
+    sep = (cfg["filters"].get("form_split") or {}).get("separator")
+    return [sep] if isinstance(sep, str) else list(sep or [])
+
+
 def _in_scripts(text: str, scripts: tuple[str, ...]) -> bool:
     """Every letter of [text] is in one of [scripts]; at least one letter."""
     letters = 0
@@ -112,6 +117,118 @@ def _in_scripts(text: str, scripts: tuple[str, ...]) -> bool:
             if not any(name.startswith(x + " ") for x in scripts):
                 return False
     return letters > 0
+
+
+def clean_text(text: str) -> str:
+    """NFC, without a leading byte-order mark U+FEFF (a source's stray one)."""
+    return dl.nfc(text).lstrip("\ufeff")
+
+
+def strip_all_marks(text: str) -> str:
+    return dl.nfc("".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c)))
+
+
+def _mark_after_space(text: str) -> bool:
+    """A space followed by a combining mark: a notation fragment (`पुरुष ी`),
+    never a form."""
+    return any(text[i - 1] == " " and unicodedata.category(c)[0] == "M"
+               for i, c in enumerate(text) if i)
+
+
+def _is_kana(text: str) -> bool:
+    return bool(text) and all("\u3041" <= c <= "\u309f" or "\u30a1" <= c <= "\u30fa"
+                              or c == "\u30fc" for c in text)
+
+
+class TargetFold:
+    """How a form-of target is looked up when no headword is spelled like it
+    (`filters.target_fold`, `filters.target_equiv`). `search`: the language's
+    own search key (`dl.fold`). `marks`: that key with the combining marks
+    removed as well, for a language whose search keeps them (Russian stress
+    `вода\u0301`, Arabic harakat, Sanskrit accents); nukta and virama (combining
+    classes 7 and 9) stay, they are letters. `target_equiv` lists groups of
+    text a language writes either way (Nepali `\u0902` and `\u0901`): every
+    member becomes the group's first. Used for the lookup only, never for a
+    headword."""
+
+    def __init__(self, cfg: dict) -> None:
+        flt = cfg["filters"]
+        self.cfg = cfg
+        self.mode = flt.get("target_fold")
+        self.equiv = [[dl.nfc(x) for x in g] for g in flt.get("target_equiv", [])]
+
+    def key(self, text: str) -> str:
+        k = dl.fold(text, self.cfg)
+        if self.mode == "marks":
+            k = dl.nfc("".join(c for c in unicodedata.normalize("NFD", k)
+                               if not unicodedata.combining(c) or unicodedata.combining(c) in (7, 9)))
+        for group in self.equiv:
+            for member in group[1:]:
+                k = k.replace(member, group[0])
+        return k
+
+
+def _tag_set(f: dict) -> set[str]:
+    return {t.lower() for t in f.get("tags") or [] if isinstance(t, str)}
+
+
+def headword_from_form(rec: dict, cfg: dict, title: str) -> tuple[str, list[str]] | None:
+    """`filters.headword_form`: the form row of [rec] with the configured tag,
+    written in the listed scripts, is the headword; returns (headword, the
+    other spellings: the page title first, then further rows with the tag), or
+    None when the record has no such row (the title stays)."""
+    rule = cfg["filters"].get("headword_form")
+    if not rule:
+        return None
+    tag, scripts = rule["tag"].strip().lower(), tuple(rule["scripts"])
+    found: list[str] = []
+    for f in rec.get("forms") or []:
+        form = clean_text(f.get("form", "")).strip()
+        if tag in _tag_set(f) and form and _in_scripts(form, scripts) and form not in found:
+            found.append(form)
+    if not found or found[0] == title:
+        return None
+    return found[0], [x for x in [title, *found[1:]] if x != found[0]]
+
+
+def stressed_form(rec: dict, word: str) -> str | None:
+    """`engines.ipa_input: stressed_form`: the text of a canonical form row of
+    [rec] that is the headword with marks added (the Russian stress mark)."""
+    plain = strip_all_marks(word)
+    for f in rec.get("forms") or []:
+        form = clean_text(f.get("form", "")).strip()
+        if "canonical" in _tag_set(f) and form and form != word and strip_all_marks(form) == plain:
+            return form
+    return None
+
+
+def head_template_tr(rec: dict) -> str | None:
+    """`engines.ipa_hint: head_template_tr`: the romanisation (`tr`) the
+    source's head template gives, a hint for the IPA engine, never shipped."""
+    for t in rec.get("head_templates") or []:
+        tr = (t.get("args") or {}).get("tr") if isinstance(t, dict) else None
+        if isinstance(tr, str) and tr.strip():
+            return tr.strip()
+    return None
+
+
+def source_reading(rec: dict, word: str) -> str | None:
+    """`engines.reading_source: head_template` (Japanese): the first argument of
+    the head template when it is pure kana, else the ruby of the form row that
+    is the headword when that reads as pure kana, else None."""
+    for t in rec.get("head_templates") or []:
+        a = ((t.get("args") or {}).get("1") if isinstance(t, dict) else None)
+        if isinstance(a, str) and _is_kana(a.strip()):
+            return a.strip()
+    for f in rec.get("forms") or []:
+        ruby = f.get("ruby")
+        if clean_text(f.get("form", "")) == word and isinstance(ruby, list) and ruby:
+            parts = [r[1] if len(r) > 1 and r[1] else r[0]
+                     for r in ruby if isinstance(r, (list, tuple)) and r and isinstance(r[0], str)]
+            text = "".join(p for p in parts if isinstance(p, str))
+            if _is_kana(text):
+                return text
+    return None
 
 
 def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[str]:
@@ -142,7 +259,7 @@ def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" 
 
 def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[list]:
     """The forms table rows of one record: [form, [tags]]."""
-    drop = set(cfg["filters"]["drop_form_tags"])
+    drop = {t.lower() for t in cfg["filters"]["drop_form_tags"]}
     # `filters.form_strip` (optional): patterns removed from a form's text, for
     # a source that writes a note after the form (Bengali's `মাসটি (maśṭa
     # (colloquial), maśṭi (formal))`).
@@ -151,31 +268,48 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     # outside the config's scripts is dropped (table notes and romanisations a
     # source writes in the forms list).
     in_script = bool(cfg["filters"].get("forms_in_script"))
+    # `filters.form_split` (optional): a row that joins alternates (`a - b`,
+    # `a، b`) is several rows with the same tags.
+    seps = _form_split(cfg)
     routed = {tag for tag, _ in _script_rules(cfg)}
+    if cfg["filters"].get("headword_form"):
+        routed.add(cfg["filters"]["headword_form"]["tag"].strip().lower())
     rows: list[list] = []
     seen = set()
     for f in rec.get("forms") or []:
         # A row routed to the headword's other-script spellings is not a form.
-        if routed and routed & {t.lower() for t in f.get("tags") or [] if isinstance(t, str)}:
+        if routed and routed & _tag_set(f):
             continue
-        form = dl.nfc(f.get("form", ""))
+        form = clean_text(f.get("form", ""))
         for pat in strip:
             form = pat.sub("", form)
-        form = form.strip()
-        if in_script and form and not dl.script_ok(form, cfg):
-            if skips is not None:
-                skips.add("form dropped: not in the language's script", form)
-            continue
         tags = _form_tags(f.get("tags"))
-        if not form or form == "-" or form == word and not tags:
+        if any(t.lower().startswith("error-") for t in tags):
+            if skips is not None:
+                skips.add("form dropped: the source marked it with an error- tag", form.strip() or "?")
             continue
-        if drop & set(tags):
-            continue
-        key = (form, tuple(tags))
-        if key in seen:
-            continue
-        seen.add(key)
-        rows.append([form, tags])
+        pieces = [form]
+        for sep in seps:
+            pieces = [q for piece in pieces for q in piece.split(sep)]
+        for piece in pieces:
+            piece = piece.strip().lstrip("\ufeff")
+            if _mark_after_space(piece):
+                if skips is not None:
+                    skips.add("form dropped: a combining mark after a space (notation fragment)", piece)
+                continue
+            if in_script and piece and not dl.script_ok(piece, cfg):
+                if skips is not None:
+                    skips.add("form dropped: not in the language's script", piece)
+                continue
+            if not piece or piece == "-" or piece == word and not tags:
+                continue
+            if drop & {t.lower() for t in tags}:
+                continue
+            key = (piece, tuple(tags))
+            if key in seen:
+                continue
+            seen.add(key)
+            rows.append([piece, tags])
     return rows
 
 
@@ -187,14 +321,23 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     flt = cfg["filters"]
     drop = flt["drop_sense_tags"]
     sensitive = (cfg.get("examples") or {}).get("sensitive_tags", [])
+    gloss_drop = [re.compile(p) for p in flt.get("drop_gloss_patterns", [])]
     n_seen = n_sensitive = 0
     senses: list[dict] = []
     redirects: list[tuple[str, str, list[str]]] = []
     genders: set[str] = set()
     for s in rec.get("senses") or []:
         tags = [t for t in s.get("tags") or [] if isinstance(t, str)]
+        raw = [t for t in s.get("raw_tags") or [] if isinstance(t, str)]
+        # A tag the source's parser could not read (`error-unknown-tag`) is no
+        # tag: it is removed, the sense stays.
+        errs = [t for t in tags + raw if t.lower().startswith("error-")]
+        if errs:
+            skips.add("sense tag removed: an error- tag", f"{word}: {errs[0]}")
+            tags = [t for t in tags if t not in errs]
+            raw = [t for t in raw if t not in errs]
         # Tags and the raw tags (the source's own words) are judged alike.
-        all_tags = tags + [t for t in s.get("raw_tags") or [] if isinstance(t, str)]
+        all_tags = tags + raw
         bad = dl.dropped_tags(all_tags, drop)
         if not (s.get("form_of") or s.get("alt_of")):
             n_seen += 1
@@ -209,12 +352,16 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                     base = tgt.get("word") if isinstance(tgt, dict) else None
                     if isinstance(base, str) and base:
                         rtags = [t for t in tags if t not in NOT_A_TAG]
-                        redirects.append((dl.nfc(base), kind, rtags))
+                        redirects.append((clean_text(base), kind, rtags))
                 break
         else:
             glosses = [g.strip() for g in s.get("glosses") or [] if isinstance(g, str) and g.strip()]
             if not glosses:
                 skips.add("sense dropped: no gloss", word)
+                continue
+            bad_gloss = next((p.pattern for p in gloss_drop if p.search(glosses[0])), None)
+            if bad_gloss:
+                skips.add("sense dropped: its gloss matches filters.drop_gloss_patterns", f"{word}: {glosses[0][:60]}")
                 continue
             gloss = ": ".join(glosses[-2:]) if len(glosses) > 1 else glosses[0]
             sense = {"g": gloss[:300]}
@@ -250,21 +397,37 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
 
 def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     flt = cfg["filters"]
+    eng = cfg["engines"]
     lang_name = cfg["sources"]["wiktionary"]["dump"]
     skips = Skips()
     blocker = dl.Blocker(cfg)
     share = (cfg.get("examples") or {}).get("sensitive_share", 0.5)
+    hw_drop = [re.compile(p) for p in flt.get("headword_drop", [])]
+    no_forms = set(flt.get("no_forms_pos", []))
+    hform = flt.get("headword_form")
+    tf = TargetFold(cfg) if flt.get("target_fold") else None
+    strips = [re.compile(p) for p in flt.get("form_strip", [])]
     entries: dict[tuple[str, str], dict] = {}
     redirects: list[tuple[str, str, str, str, list[str]]] = []   # (form, pos, base, kind, tags)
-    n_records = 0
+    soft: list[tuple[str, str, list[str]]] = []                  # (page, pos, targets)
+    n_records = n_swapped = 0
     seen_n: dict[tuple[str, str], int] = {}
     sens_n: dict[tuple[str, str], int] = {}
     for rec in records:
         n_records += 1
-        word = dl.nfc(rec.get("word", "")).strip()
+        title = clean_text(rec.get("word", "")).strip()
+        word = title
         pos = flt["pos"].get(rec.get("pos"))
         if not word or pos is None:
             skips.add("record dropped: no word or part of speech not kept", word or "?")
+            continue
+        extra_hf: list[str] = []
+        swapped = headword_from_form(rec, cfg, title) if hform else None
+        if swapped:
+            word, extra_hf = swapped
+            n_swapped += 1
+        if hw_drop and any(p.search(word) for p in hw_drop):
+            skips.add("record dropped: headword matches filters.headword_drop", word)
             continue
         if not dl.script_ok(word, cfg):
             skips.add("record dropped: headword not in the language's script", word)
@@ -275,7 +438,12 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         for base, kind, tags in reds:
             redirects.append((word, pos, base, kind, tags))
         if not senses:
-            if not reds:
+            if hform and not reds and isinstance(rec.get("redirects"), list) and rec["redirects"] \
+                    and _in_scripts(word, tuple(hform["scripts"])):
+                # A soft-redirect page (Simplified Chinese `简`, "see 簡"): it
+                # becomes an other-script spelling of the entry it points at.
+                soft.append((word, pos, [clean_text(t) for t in rec["redirects"] if isinstance(t, str)]))
+            elif not reds:
                 skips.add("record dropped: no usable sense", word)
             continue
         e = entries.setdefault((word, pos), {
@@ -283,12 +451,25 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             "_gender": set(), "_der": [], "_rel": [], "_ant": []})
         e["s"].extend(senses)
         e["_gender"] |= genders
-        for hf in convert_script_forms(rec, cfg, word, skips):
+        for hf in [*extra_hf, *convert_script_forms(rec, cfg, word, skips)]:
             e.setdefault("_hf", [])
             if hf not in e["_hf"]:
                 e["_hf"].append(hf)
+        # Hints for the engines (never shipped; `dictionary_normalise.py` reads and removes them).
+        if eng.get("ipa_input") == "stressed_form" and "ih" not in e:
+            ih = stressed_form(rec, word)
+            if ih:
+                e["ih"] = ih
+        if eng.get("ipa_hint") == "head_template_tr" and "ht" not in e:
+            ht = head_template_tr(rec)
+            if ht:
+                e["ht"] = ht
+        if eng.get("reading_source") == "head_template" and "rs" not in e:
+            rs = source_reading(rec, word)
+            if rs:
+                e["rs"] = rs
         have = {(f[0], tuple(f[1])) for f in e["fm"]}
-        for row in convert_forms(rec, cfg, word, skips):
+        for row in ([] if pos in no_forms else convert_forms(rec, cfg, word, skips)):
             if (row[0], tuple(row[1])) not in have:
                 e["fm"].append(row)
                 have.add((row[0], tuple(row[1])))
@@ -306,16 +487,73 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     by_word: dict[str, list[dict]] = defaultdict(list)
     for (w, _), e in entries.items():
         by_word[w].append(e)
+    if hform:
+        # A page title that is no longer a headword (Traditional `簡`, whose
+        # entry is headed `简`) still finds its entry.
+        for e in list(entries.values()):
+            for t in e.get("_hf", []):
+                if not any(x is e for x in by_word[t]):
+                    by_word[t].append(e)
+    by_key: dict[str, dict[str, list[dict]]] = {}
+    if tf:
+        for w, lst in by_word.items():
+            by_key.setdefault(tf.key(w), {})[w] = lst
+    by_fold = 0
+
+    def find(base: str) -> list[dict]:
+        """The entries a base word names: exactly as written, then with the
+        source's own notes cut (`filters.form_strip`), then, when the config
+        asks (`filters.target_fold`), by the folded key, taken only when that
+        key is one headword's."""
+        nonlocal by_fold
+        cands = [base]
+        cut = base
+        for pat in strips:
+            cut = pat.sub("", cut)
+        cut = cut.strip()
+        if cut and cut != base:
+            cands.append(cut)
+        for b in cands:
+            if by_word.get(b):
+                return by_word[b]
+        if tf:
+            for b in cands:
+                heads = by_key.get(tf.key(b))
+                if heads and len(heads) == 1:
+                    by_fold += 1
+                    return next(iter(heads.values()))
+        return []
+
+    n_soft = 0
+    for sword, spos, targets in soft:
+        hit = False
+        for t in targets:
+            found = find(t)
+            ents = [e for e in found if e["p"] == spos] or found
+            if ents:
+                hit = True
+                e = ents[0]
+                lst = e.setdefault("_hf", [])
+                if sword != e["h"] and sword not in lst:
+                    lst.append(sword)
+                    n_soft += 1
+        if not hit:
+            skips.add("soft redirect not kept: its target is not an entry", f"{sword} -> {', '.join(targets[:3])}")
     added = unresolved = already = 0
     for form, pos, base, kind, tags in redirects:
-        targets = [e for e in by_word.get(base, []) if e["p"] == pos] or by_word.get(base, [])
+        found = find(base)
+        targets = [e for e in found if e["p"] == pos] or found
         if not targets:
             unresolved += 1
             skips.add("form not kept: its base word is not an entry", f"{form} -> {base}")
             continue
-        if form == base:
-            continue
         e = targets[0]
+        if form == e["h"] or form == base:
+            continue
+        if e["p"] in no_forms:
+            skips.add("form not kept: its base word's part of speech takes no forms (filters.no_forms_pos)",
+                      f"{form} -> {base}")
+            continue
         if any(f[0] == form for f in e["fm"]):
             already += 1
             continue
@@ -368,6 +606,11 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
              "form_rows_added_from_form_records": added,
              "form_records_already_in_table": already,
              "form_records_unresolved": unresolved}
+    if tf:
+        stats["form_records_resolved_by_folded_key"] = by_fold
+    if hform:
+        stats["headwords_replaced_by_the_tagged_form"] = n_swapped
+        stats["soft_redirect_spellings_added"] = n_soft
     if flt.get("script_forms"):
         # For native review: the source's spelling is kept as given, so some
         # other-script spellings carry vowel marks and some do not.
