@@ -1,0 +1,33 @@
+schema: 1
+id: "ne-en-grammar-present"
+kind: "layer"
+core: "ne-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "What you do: the present"
+license: "CC-BY-SA-4.0"
+description: "The Nepali present is for what is done now or usually, and also for what will be done. Its endings change with the person and the respect level. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "What you do: the present"
+  slot_name: "person"
+  slots:
+    "म": "I"
+    "हामी": "we"
+    "तँ (m)": "you (plain), a man"
+    "तँ (f)": "you (plain), a woman"
+    "तिमी (m)": "you (friendly), a man"
+    "तिमी (f)": "you (friendly), a woman"
+    "ऊ (m)": "he (plain)"
+    "ऊ (f)": "she (plain)"
+    "उनी / उनीहरू (m)": "he (respectful); they, men"
+    "उनी / उनीहरू (f)": "she (respectful); they, women"
+    "तपाईं / उहाँ": "you, he, she (very respectful)"
+  entries:
+    "khaanu": "to eat"
+    "jaanu": "to go"
+    "garnu": "to do; to make"
+    "hunu": "to become; to be (in future or habit)"
+    "khaanu-not": "to eat: not"
+    "jaanu-not": "to go: not"
+    "hunu-not": "to become: not"
+  notes: "Take the stem, drop -नु (-nu), and add -छ (-cha) and an ending that matches who does it: खान्छु (khānchu) (I eat), खान्छौ (khānchau) (you eat), खान्छ (khāncha) (he eats). The same form is the present and the future. The ending also shows the level of respect: तँ (tam̐), तिमी (timī) and तपाईं (tapāīṁ) take -छस् (-chas), -छौ (-chau) and -नुहुन्छ (-nuhuncha), and the last never changes with gender. For a woman as the one spoken to or about the ending changes: खान्छेस् (khānches), खान्छ्यौ (khānchyau), खान्छे (khānche) and खान्छिन् (khānchin). The negative is -दिनँ (-dinam̐), -दैन (-daina) and so on, and the stem of a verb that ends in a vowel takes a nasal: खाँदैन (khām̐daina). हुनु (hunu) here means 'become' or 'will be'; 'is' is छ (cha)."

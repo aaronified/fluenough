@@ -1,0 +1,175 @@
+schema: 1
+id: "ne-market"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-2600"
+    target: "बजार"
+    reading: "bajār"
+    ipa: "bʌd͡zaːr"
+    phonetic: "[bʌd͡zaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बजार हो।"
+        reading: "yo bajār ho."
+        ipa: "jo bʌd͡zaːr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बजार", base: "बजार", reading: "bajār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म बजारमा छु।"
+        reading: "ma bajārmā chu."
+        ipa: "mʌ bʌd͡zaːrmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बजारमा", base: "बजार", reading: "bajār" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-2601"
+    target: "पसल"
+    reading: "pasal"
+    ipa: "pʌsʌl"
+    phonetic: "[pʌsʌl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पसल हो।"
+        reading: "yo pasal ho."
+        ipa: "jo pʌsʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पसल", base: "पसल", reading: "pasal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म पसलमा छु।"
+        reading: "ma pasalmā chu."
+        ipa: "mʌ pʌsʌlmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पसलमा", base: "पसल", reading: "pasal" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
+  - id: "ne-2602"
+    target: "पैसा"
+    reading: "paisā"
+    ipa: "pʌisaː"
+    phonetic: "[pʌisaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पैसा हो।"
+        reading: "yo paisā ho."
+        ipa: "jo pʌisaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पैसा", base: "पैसा", reading: "paisā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2603"
+    target: "रुपियाँ"
+    reading: "rupiyām̐"
+    ipa: "rupijãː"
+    phonetic: "[rupijãː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो रुपियाँ हो।"
+        reading: "yo rupiyām̐ ho."
+        ipa: "jo rupijãː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "रुपियाँ", base: "रुपियाँ", reading: "rupiyām̐" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2604"
+    target: "भाडा"
+    reading: "bhāḍā"
+    ipa: "bʱaːɖaː"
+    phonetic: "[bʱaːɽaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो भाडा हो।"
+        reading: "yo bhāḍā ho."
+        ipa: "jo bʱaːɖaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "भाडा", base: "भाडा", reading: "bhāḍā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2605"
+    target: "टिकट"
+    reading: "ṭikaṭ"
+    ipa: "ʈikʌʈ"
+    phonetic: "[ʈikʌʈ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो टिकट हो।"
+        reading: "yo ṭikaṭ ho."
+        ipa: "jo ʈikʌʈ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "टिकट", base: "टिकट", reading: "ṭikaṭ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2606"
+    target: "रसिद"
+    reading: "rasid"
+    ipa: "rʌsid̪"
+    phonetic: "[rʌsid̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो रसिद हो।"
+        reading: "yo rasid ho."
+        ipa: "jo rʌsid̪ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "रसिद", base: "रसिद", reading: "rasid" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2607"
+    target: "बैंक"
+    reading: "baiṁk"
+    ipa: "bʌĩk"
+    phonetic: "[bʌĩk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बैंक हो।"
+        reading: "yo baiṁk ho."
+        ipa: "jo bʌĩk ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बैंक", base: "बैंक", reading: "baiṁk" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "म बैंकमा छु।"
+        reading: "ma baiṁkmā chu."
+        ipa: "mʌ bʌĩkmaː t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बैंकमा", base: "बैंक", reading: "baiṁk" }
+          - { word: "छु", base: "हुनु", reading: "hunu" }
