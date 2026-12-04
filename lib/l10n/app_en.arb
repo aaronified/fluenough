@@ -2589,8 +2589,8 @@
   "@reportOpen": {
     "description": "Screen reader label of a button that opens the general report: support, a bug or feedback. The long-press hint is hintReport."
   },
-  "contentReportTitle": "{subject, select, deck{Report a problem with this deck} unit{Report a problem with this unit} topic{Report a problem with this topic} item{Report a problem with this item} other{Report a problem with this card}}",
-  "@contentReportTitle": {"description": "Title of the content report sheet and screen reader label of the bug icon on content screens. {subject} is card, deck, unit, topic or item.", "placeholders": {"subject": {"type": "String"}}},
+  "contentReportTitle": "{subject, select, deck{Report a problem with this deck} unit{Report a problem with this unit} topic{Report a problem with this topic} item{Report a problem with this item} entry{Report a problem with this entry} other{Report a problem with this card}}",
+  "@contentReportTitle": {"description": "Title of the content report sheet and screen reader label of the bug icon on content screens. {subject} is card, deck, unit, topic, item or entry.", "placeholders": {"subject": {"type": "String"}}},
   "contentReportGroup": "What is wrong",
   "@contentReportGroup": {"description": "Screen reader label of the group of reasons in the content report sheet."},
   "contentReportWrongOptions": "Wrong options",
@@ -19003,6 +19003,664 @@
       "script": {
         "type": "String",
         "example": "Devanagari"
+      }
+    }
+  },
+  "navWords": "Words",
+  "@navWords": {
+    "description": "Bottom navigation: the dictionary tab."
+  },
+  "settingsRowDictionaries": "Dictionaries",
+  "@settingsRowDictionaries": {
+    "description": "Settings row that opens the page of downloadable dictionaries."
+  },
+  "settingsSumDictionariesNone": "None downloaded",
+  "@settingsSumDictionariesNone": {
+    "description": "Under Dictionaries on the Settings tab: no dictionary is on the phone."
+  },
+  "settingsSumDictionaries": "{count, plural, =1{1 downloaded} other{{count} downloaded}}",
+  "@settingsSumDictionaries": {
+    "description": "Under Dictionaries on the Settings tab: how many dictionaries are on the phone.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dictionariesIntro": "A dictionary is stored on your phone and works offline. Each language is downloaded on its own, and only when you ask.",
+  "@dictionariesIntro": {
+    "description": "Top of the Dictionaries page in Settings."
+  },
+  "dictionariesNone": "No dictionaries are on offer yet.",
+  "@dictionariesNone": {
+    "description": "Dictionaries page: the list of dictionaries is empty."
+  },
+  "dictionariesCheck": "Check for updates",
+  "@dictionariesCheck": {
+    "description": "Dictionaries page: asks GitHub whether newer dictionaries are out."
+  },
+  "dictionariesChecking": "Checking…",
+  "@dictionariesChecking": {
+    "description": "Dictionaries page: shown while it checks for updates."
+  },
+  "dictionariesSources": "Sources and licences",
+  "@dictionariesSources": {
+    "description": "Dictionaries page: opens the page that lists where texts come from."
+  },
+  "dictionariesDownload": "Download",
+  "@dictionariesDownload": {
+    "description": "Dictionaries page: downloads a language's dictionary."
+  },
+  "dictionariesRemove": "Remove",
+  "@dictionariesRemove": {
+    "description": "Dictionaries page: removes a downloaded dictionary."
+  },
+  "dictionariesRemoveTitle": "Remove the {name} dictionary?",
+  "@dictionariesRemoveTitle": {
+    "description": "Title of the question before a dictionary is removed.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
+  "dictionariesRemoveBody": "Your decks and progress stay. You can download the dictionary again.",
+  "@dictionariesRemoveBody": {
+    "description": "What stays when a dictionary is removed."
+  },
+  "dictionariesRowInstalled": "{size} on this phone, version {version}",
+  "@dictionariesRowInstalled": {
+    "description": "Dictionaries page: a downloaded dictionary's size and version.",
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "2.4 MB"
+      },
+      "version": {
+        "type": "String",
+        "example": "2026-12-01"
+      }
+    }
+  },
+  "dictionariesRowOffered": "{words} words, {size} to download",
+  "@dictionariesRowOffered": {
+    "description": "Dictionaries page: a dictionary on offer, with its word count and size.",
+    "placeholders": {
+      "words": {
+        "type": "String",
+        "example": "48,212"
+      },
+      "size": {
+        "type": "String",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "dictionariesUpdateReady": "Update ready: version {version}, {size}",
+  "@dictionariesUpdateReady": {
+    "description": "Dictionaries page: a newer dictionary is out. The old one keeps working until updated.",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "2026-12-01"
+      },
+      "size": {
+        "type": "String",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "wordsSizeKb": "{n} KB",
+  "@wordsSizeKb": {
+    "description": "A download size in kilobytes.",
+    "placeholders": {
+      "n": {
+        "type": "String",
+        "example": "820"
+      }
+    }
+  },
+  "wordsSizeMb": "{n} MB",
+  "@wordsSizeMb": {
+    "description": "A download size in megabytes.",
+    "placeholders": {
+      "n": {
+        "type": "String",
+        "example": "2.4"
+      }
+    }
+  },
+  "wordsLearning": "Learning",
+  "@wordsLearning": {
+    "description": "Pill on a dictionary word that has been answered but is not yet known."
+  },
+  "wordsUnavailableTitle": "Dictionaries are not available here",
+  "@wordsUnavailableTitle": {
+    "description": "Words tab: this build cannot read dictionaries."
+  },
+  "wordsUnavailableBody": "Dictionaries are stored on your phone, so they need the Android app.",
+  "@wordsUnavailableBody": {
+    "description": "Words tab: why dictionaries are not available."
+  },
+  "wordsNoLanguageTitle": "Choose a language first",
+  "@wordsNoLanguageTitle": {
+    "description": "Words tab: no language is being learned."
+  },
+  "wordsNoLanguageBody": "The dictionary follows the language shown at the top of the screen.",
+  "@wordsNoLanguageBody": {
+    "description": "Words tab: what to do with no language."
+  },
+  "wordsOpening": "Opening the dictionary…",
+  "@wordsOpening": {
+    "description": "Words tab: spoken label of the spinner while the dictionary opens."
+  },
+  "wordsIndexFailedTitle": "Could not check for dictionaries",
+  "@wordsIndexFailedTitle": {
+    "description": "Words tab: the list of dictionaries could not be fetched."
+  },
+  "wordsNoPackTitle": "No dictionary for {language} yet",
+  "@wordsNoPackTitle": {
+    "description": "Words tab: no dictionary is offered for the language.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
+  "wordsNoPackBody": "A dictionary is added once its words have been collected. Your decks and everything else still work.",
+  "@wordsNoPackBody": {
+    "description": "Words tab: why there is no dictionary."
+  },
+  "wordsDownloadTitle": "{language} dictionary",
+  "@wordsDownloadTitle": {
+    "description": "Words tab: heading before a dictionary is downloaded.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
+  "wordsDownloadBody": "{words} words with meanings, forms and examples. It works offline once downloaded ({size}).",
+  "@wordsDownloadBody": {
+    "description": "Words tab: what a dictionary holds and how big it is.",
+    "placeholders": {
+      "words": {
+        "type": "String",
+        "example": "48,212"
+      },
+      "size": {
+        "type": "String",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "wordsLicenceLine": "Made from {sources}.",
+  "@wordsLicenceLine": {
+    "description": "Words tab and entry page: where a dictionary's texts come from, with each source's licence.",
+    "placeholders": {
+      "sources": {
+        "type": "String",
+        "example": "Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR)"
+      }
+    }
+  },
+  "wordsSourceLicence": "{name} ({licence})",
+  "@wordsSourceLicence": {
+    "description": "A source of a dictionary and its licence.",
+    "placeholders": {
+      "name": {"type": "String", "example": "Tatoeba"},
+      "licence": {"type": "String", "example": "CC BY 2.0 FR"}
+    }
+  },
+  "wordsEntryTatoebaTranslation": "translation by {by}",
+  "@wordsEntryTatoebaTranslation": {
+    "description": "Credit under a Tatoeba example: who translated the sentence.",
+    "placeholders": {"by": {"type": "String", "example": "ben"}}
+  },
+  "wordsEntrySentenceLink": "View the sentence",
+  "@wordsEntrySentenceLink": {
+    "description": "Opens a Tatoeba sentence's page in the browser."
+  },
+  "wordsPartial": "Still growing: more words are added with each update.",
+  "@wordsPartial": {
+    "description": "Banner: the dictionary does not hold every word yet."
+  },
+  "wordsNotReviewed": "Not yet checked by a native speaker.",
+  "@wordsNotReviewed": {
+    "description": "Banner: no native speaker has reviewed the dictionary."
+  },
+  "wordsDownloadButton": "Download ({size})",
+  "@wordsDownloadButton": {
+    "description": "Words tab: downloads the dictionary.",
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "wordsDownloadingLabel": "Downloading the {language} dictionary",
+  "@wordsDownloadingLabel": {
+    "description": "Spoken label of the download progress bar.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
+  "wordsDownloadProgress": "{done} of {total} files",
+  "@wordsDownloadProgress": {
+    "description": "Words tab: how far a download has got.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "wordsUpdateBody": "A newer dictionary is ready ({size}). This one keeps working until you update.",
+  "@wordsUpdateBody": {
+    "description": "Banner on the Words tab: an update is out.",
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "wordsUpdateButton": "Update",
+  "@wordsUpdateButton": {
+    "description": "Downloads a newer dictionary."
+  },
+  "wordsBrokenTitle": "This dictionary could not be opened",
+  "@wordsBrokenTitle": {
+    "description": "Words tab: the downloaded files cannot be read."
+  },
+  "wordsBrokenBody": "The files on your phone may be damaged. Download it again.",
+  "@wordsBrokenBody": {
+    "description": "Words tab: what to do with a dictionary that cannot be read."
+  },
+  "wordsBrokenAction": "Download again",
+  "@wordsBrokenAction": {
+    "description": "Words tab: removes the damaged dictionary and downloads it again."
+  },
+  "wordsFailureOffline": "No connection. Check your internet and try again.",
+  "@wordsFailureOffline": {
+    "description": "A dictionary download failed: no connection."
+  },
+  "wordsFailureRateLimited": "GitHub asked us to wait. Try again in a few minutes.",
+  "@wordsFailureRateLimited": {
+    "description": "A dictionary download failed: rate limited."
+  },
+  "wordsFailureBadFile": "A downloaded file was not what was expected. Try again.",
+  "@wordsFailureBadFile": {
+    "description": "A dictionary download failed: a file was damaged."
+  },
+  "wordsFailureInvalid": "The dictionary's files could not be read. Try again later.",
+  "@wordsFailureInvalid": {
+    "description": "A dictionary download failed: the files are not valid."
+  },
+  "wordsFailureStorage": "There is not enough room on your phone to save it.",
+  "@wordsFailureStorage": {
+    "description": "A dictionary download failed: storage."
+  },
+  "wordsFailureAppTooOld": "This dictionary needs a newer version of Fluenough.",
+  "@wordsFailureAppTooOld": {
+    "description": "A dictionary needs a newer app."
+  },
+  "wordsSearchLabel": "Search {language} words",
+  "@wordsSearchLabel": {
+    "description": "Label of the dictionary's search field.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
+  "wordsSearchClear": "Clear the search",
+  "@wordsSearchClear": {
+    "description": "Tooltip of the button that clears the search field."
+  },
+  "wordsInfoTooltip": "What the labels mean",
+  "@wordsInfoTooltip": {
+    "description": "Tooltip of the info button on the Words tab."
+  },
+  "wordsInfoTitle": "What the labels mean",
+  "@wordsInfoTitle": {
+    "description": "Title of the sheet that explains New, Learning and Known."
+  },
+  "wordsInfoNew": "The word is in one of your decks and you have not answered it yet.",
+  "@wordsInfoNew": {
+    "description": "Words info sheet: what New means."
+  },
+  "wordsInfoLearning": "You have answered the word, but it is not known yet.",
+  "@wordsInfoLearning": {
+    "description": "Words info sheet: what Learning means."
+  },
+  "wordsInfoNoDeck": "A word that is in none of your decks has no label.",
+  "@wordsInfoNoDeck": {
+    "description": "Words info sheet: words in no deck."
+  },
+  "wordsPillAll": "All words",
+  "@wordsPillAll": {
+    "description": "Filter pill on the Words tab: every word."
+  },
+  "wordsPillInDecks": "In my decks",
+  "@wordsPillInDecks": {
+    "description": "Filter pill on the Words tab: words in any of the learner's decks."
+  },
+  "wordsPillWithCount": "{label} {count}",
+  "@wordsPillWithCount": {
+    "description": "Filter pill with the number of words.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Known"
+      },
+      "count": {
+        "type": "String",
+        "example": "96"
+      }
+    }
+  },
+  "wordsPillEmpty": "No words here yet.",
+  "@wordsPillEmpty": {
+    "description": "Words tab: the chosen filter has no words."
+  },
+  "wordsJumpButton": "Jump to a letter",
+  "@wordsJumpButton": {
+    "description": "Words tab: opens the letter picker."
+  },
+  "wordsJumpTitle": "Jump to a letter",
+  "@wordsJumpTitle": {
+    "description": "Title of the letter picker sheet."
+  },
+  "wordsJumpFrom": "From {letter}",
+  "@wordsJumpFrom": {
+    "description": "Chip showing the letter the list starts from.",
+    "placeholders": {
+      "letter": {
+        "type": "String",
+        "example": "k"
+      }
+    }
+  },
+  "wordsJumpClear": "From the start",
+  "@wordsJumpClear": {
+    "description": "Goes back to the start of the list."
+  },
+  "wordsInDeck": "In a deck",
+  "@wordsInDeck": {
+    "description": "Marker on a word that is in one of the learner's decks."
+  },
+  "wordsNotInDeck": "Not in any deck",
+  "@wordsNotInDeck": {
+    "description": "Marker on a word that is in none of the learner's decks."
+  },
+  "wordsMatchedForm": "{form}, a form of",
+  "@wordsMatchedForm": {
+    "description": "On a search result: the typed word is a form of the word shown.",
+    "placeholders": {
+      "form": {
+        "type": "String",
+        "example": "niños"
+      }
+    }
+  },
+  "wordsRowLine": "{pos}: {gloss}",
+  "@wordsRowLine": {
+    "description": "On a word's row: part of speech and first meaning.",
+    "placeholders": {
+      "pos": {
+        "type": "String",
+        "example": "noun"
+      },
+      "gloss": {
+        "type": "String",
+        "example": "child"
+      }
+    }
+  },
+  "wordsNoResultsTitle": "No words found",
+  "@wordsNoResultsTitle": {
+    "description": "Words tab: the search has no result."
+  },
+  "wordsNoResultsBody": "Nothing in this dictionary matches “{query}”.",
+  "@wordsNoResultsBody": {
+    "description": "Words tab: the search has no result.",
+    "placeholders": {
+      "query": {
+        "type": "String",
+        "example": "xyz"
+      }
+    }
+  },
+  "wordsSearchWiktionary": "Search Wiktionary online",
+  "@wordsSearchWiktionary": {
+    "description": "Opens the browser on Wiktionary."
+  },
+  "wordsEntryTitle": "Dictionary",
+  "@wordsEntryTitle": {
+    "description": "Title of a dictionary entry's page."
+  },
+  "wordsEntryNotFound": "This word is not in the dictionary any more.",
+  "@wordsEntryNotFound": {
+    "description": "Entry page: the entry was not found."
+  },
+  "wordsEntrySpeak": "Hear the word",
+  "@wordsEntrySpeak": {
+    "description": "Tooltip of the speaker button on an entry."
+  },
+  "wordsEntrySound": "Pronunciation: {sound}",
+  "@wordsEntrySound": {
+    "description": "Spoken label of an entry's reading and IPA.",
+    "placeholders": {
+      "sound": {
+        "type": "String",
+        "example": "niɲo"
+      }
+    }
+  },
+  "wordsEntryFormNote": "You searched for {form}, a form of this word.",
+  "@wordsEntryFormNote": {
+    "description": "Entry page: the typed word is a form of the entry.",
+    "placeholders": {
+      "form": {
+        "type": "String",
+        "example": "niños"
+      }
+    }
+  },
+  "wordsEntryFormNoteTags": "You searched for {form}: {tags}, a form of this word.",
+  "@wordsEntryFormNoteTags": {
+    "description": "Entry page: the typed form with its grammar tags.",
+    "placeholders": {
+      "form": {
+        "type": "String",
+        "example": "niños"
+      },
+      "tags": {
+        "type": "String",
+        "example": "plural"
+      }
+    }
+  },
+  "wordsEntryMeanings": "Meanings",
+  "@wordsEntryMeanings": {
+    "description": "Entry page heading."
+  },
+  "wordsEntrySynonyms": "Synonyms: {words}",
+  "@wordsEntrySynonyms": {
+    "description": "Entry page: a meaning's synonyms.",
+    "placeholders": {
+      "words": {
+        "type": "String",
+        "example": "a, b"
+      }
+    }
+  },
+  "wordsEntryInDecks": "In your decks",
+  "@wordsEntryInDecks": {
+    "description": "Entry page heading: the learner's deck cards for the word."
+  },
+  "wordsEntryExamples": "Examples",
+  "@wordsEntryExamples": {
+    "description": "Entry page heading."
+  },
+  "wordsEntryTatoeba": "From Tatoeba",
+  "@wordsEntryTatoeba": {
+    "description": "Credit under an example from Tatoeba."
+  },
+  "wordsEntryTatoebaBy": "From Tatoeba, by {by}",
+  "@wordsEntryTatoebaBy": {
+    "description": "Credit under an example from Tatoeba with its contributor.",
+    "placeholders": {
+      "by": {
+        "type": "String",
+        "example": "ana"
+      }
+    }
+  },
+  "wordsEntryForms": "Forms",
+  "@wordsEntryForms": {
+    "description": "Entry page heading: the inflected forms."
+  },
+  "wordsEntryOrigin": "Origin",
+  "@wordsEntryOrigin": {
+    "description": "Entry page heading: the word's etymology."
+  },
+  "wordsEntryRelated": "Related words",
+  "@wordsEntryRelated": {
+    "description": "Entry page heading."
+  },
+  "wordsEntryDerived": "Derived words",
+  "@wordsEntryDerived": {
+    "description": "Entry page heading."
+  },
+  "wordsEntryOpposites": "Opposites",
+  "@wordsEntryOpposites": {
+    "description": "Entry page heading."
+  },
+  "wordsEntryRelatedMissing": "“{word}” is not in this dictionary.",
+  "@wordsEntryRelatedMissing": {
+    "description": "Shown when a related word has no entry.",
+    "placeholders": {
+      "word": {
+        "type": "String",
+        "example": "pie"
+      }
+    }
+  },
+  "wordsEntrySources": "Sources and licence",
+  "@wordsEntrySources": {
+    "description": "Entry page heading."
+  },
+  "wordsEntryViewOriginal": "View on Wiktionary",
+  "@wordsEntryViewOriginal": {
+    "description": "Opens the original Wiktionary page in the browser."
+  },
+  "wordsEntryNotice": "Full credits",
+  "@wordsEntryNotice": {
+    "description": "Entry page: expands the pack's notice of sources and licences."
+  },
+  "wordsPosNoun": "noun",
+  "@wordsPosNoun": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosVerb": "verb",
+  "@wordsPosVerb": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosAdj": "adjective",
+  "@wordsPosAdj": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosAdv": "adverb",
+  "@wordsPosAdv": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosPron": "pronoun",
+  "@wordsPosPron": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosDet": "determiner",
+  "@wordsPosDet": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosArt": "article",
+  "@wordsPosArt": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosPrep": "preposition",
+  "@wordsPosPrep": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosPostp": "postposition",
+  "@wordsPosPostp": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosConj": "conjunction",
+  "@wordsPosConj": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosIntj": "interjection",
+  "@wordsPosIntj": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosNum": "numeral",
+  "@wordsPosNum": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosPart": "particle",
+  "@wordsPosPart": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosContr": "contraction",
+  "@wordsPosContr": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosPhrase": "phrase",
+  "@wordsPosPhrase": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsPosProverb": "proverb",
+  "@wordsPosProverb": {
+    "description": "A part of speech, in lower case."
+  },
+  "wordsGenderM": "masculine",
+  "@wordsGenderM": {
+    "description": "A grammatical gender."
+  },
+  "wordsGenderF": "feminine",
+  "@wordsGenderF": {
+    "description": "A grammatical gender."
+  },
+  "wordsGenderN": "neuter",
+  "@wordsGenderN": {
+    "description": "A grammatical gender."
+  },
+  "wordsGenderMF": "masculine or feminine",
+  "@wordsGenderMF": {
+    "description": "A grammatical gender."
+  },
+  "wordsPosGender": "{pos}, {gender}",
+  "@wordsPosGender": {
+    "description": "Part of speech and gender of an entry.",
+    "placeholders": {
+      "pos": {
+        "type": "String",
+        "example": "noun"
+      },
+      "gender": {
+        "type": "String",
+        "example": "masculine"
       }
     }
   }

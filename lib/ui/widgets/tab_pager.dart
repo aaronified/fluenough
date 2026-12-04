@@ -4,7 +4,7 @@ import 'package:flutter/physics.dart';
 import '../../app/app_scope.dart';
 import '../../app/shell_tab.dart';
 
-/// The four tabs side by side, which a sideways swipe moves between (#683).
+/// The five tabs side by side, which a sideways swipe moves between (#683).
 ///
 /// Built from the approved mockup (since removed), approved by the owner
 /// (2026-10-21: "400, 0.75 approved for tab swipe"):

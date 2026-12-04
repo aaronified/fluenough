@@ -88,6 +88,26 @@ void main() {
     });
   });
 
+  group('a short English query', () {
+    test('leaves room for the entries whose gloss it is', () async {
+      final reader = await _open('prefix');
+      // Five headwords start with cat; gato is the cat.
+      final all = await _ids(reader, 'cat', match: DictionaryMatch.prefix);
+      expect(all, hasLength(5));
+      final hits = await reader.search('cat', limit: 4);
+      // Two prefix hits (half the limit), then the one gloss hit.
+      expect(hits, hasLength(3));
+      expect(
+        hits.where((h) => h.match == DictionaryMatch.prefix),
+        hasLength(2),
+      );
+      expect(
+        hits.singleWhere((h) => h.match == DictionaryMatch.gloss).entry.id,
+        'gato#noun',
+      );
+    });
+  });
+
   group('an entry', () {
     test('has its senses, forms, examples, origin and related words', () async {
       final reader = await _open('es');
@@ -257,6 +277,43 @@ void main() {
         });
       },
     );
+
+    test(
+      'an entry has its standing and the deck cards that spell it',
+      () async {
+        final reader = await _open('bn');
+        final progress = MemoryProgress();
+        answer(progress, 'bn-0006', <int>[4, 4, 4]);
+        final standing = DictionaryStanding(<Card>[
+          const Card(
+            id: 'bn-0006',
+            deckId: 'es-core',
+            target: 'কিতাব',
+            native: 'book',
+            targetScripts: <String, String>{'arab': 'كتاب'},
+          ),
+          word('bn-0007', 'unrelated'),
+        ], RecentAnswers(progress.log));
+        final entry = (await reader.byHeadword('কিতাব')).single;
+        expect(standing.ofEntry(entry), MasteryLevel.known);
+        expect(standing.cardsOf(entry).map((c) => c.id), <String>['bn-0006']);
+        final other = (await reader.byHeadword('বই')).single;
+        expect(standing.ofEntry(other), isNull);
+        expect(standing.cardsOf(other), isEmpty);
+      },
+    );
+
+    test('a capital the pack does not have is the same word', () async {
+      final reader = await _open('es');
+      final progress = MemoryProgress();
+      answer(progress, 'es-0001', <int>[4, 4, 4]);
+      final standing = DictionaryStanding(<Card>[
+        word('es-0001', 'Casa'),
+      ], RecentAnswers(progress.log));
+      expect(await byHeadword(reader, standing), <String, MasteryLevel>{
+        'casa': MasteryLevel.known,
+      });
+    });
 
     test('a second script of a word is the same word', () async {
       final reader = await _open('bn');

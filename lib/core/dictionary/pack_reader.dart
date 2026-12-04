@@ -201,15 +201,20 @@ class DictionaryPackReader {
       found.putIfAbsent(n, () => DictionaryMatch.form);
     }
     if (found.length < limit) {
+      // Prefix hits stop at about half the limit, after the exact ones: a
+      // short English query ("cat") starts hundreds of headwords, and would
+      // leave no room for the entries whose gloss it is (gato).
+      final prefixCap = found.length + (limit + 1) ~/ 2;
       await _scan(
         manifest.index,
         key,
         prefix: true,
         visit: (row) {
           for (final n in _numbers(row, 1)) {
+            if (found.length >= prefixCap) break;
             found.putIfAbsent(n, () => DictionaryMatch.prefix);
           }
-          return found.length < limit;
+          return found.length < prefixCap;
         },
       );
     }

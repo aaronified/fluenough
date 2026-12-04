@@ -30,6 +30,8 @@ import '../features/fonts/script_fonts_page.dart';
 import '../features/settings/app_log_page.dart';
 import '../features/settings/activities_page.dart';
 import '../features/settings/appearance_page.dart';
+import '../features/settings/dictionaries_page.dart';
+import '../features/words/dictionary_entry_page.dart';
 import '../features/settings/profiles_privacy_page.dart';
 import '../features/settings/reminders_page.dart';
 import '../features/settings/reviewing_page.dart';
@@ -116,6 +118,12 @@ abstract final class AppRoutes {
   static const String settingsUpdates = '/settings/updates';
   static const String settingsSupport = '/settings/support';
   static const String settingsFonts = '/settings/fonts';
+
+  /// The dictionaries: what is downloaded, its size, updates and removing.
+  static const String settingsDictionaries = '/settings/dictionaries';
+
+  /// A dictionary entry's page. Argument: a [DictionaryEntryRequest].
+  static const String dictionaryEntry = '/dictionary-entry';
 
   /// Profiles and privacy, opened from the profile card.
   static const String settingsProfiles = '/settings/profiles';
@@ -221,6 +229,9 @@ abstract final class AppRoutes {
       settingsUpdates => const UpdatesPage(),
       settingsSupport => const SupportPage(),
       settingsFonts => const ScriptFontsPage(),
+      settingsDictionaries => const DictionariesPage(),
+      dictionaryEntry when args is DictionaryEntryRequest =>
+        DictionaryEntryPage(request: args),
       settingsProfiles => const ProfilesPrivacyPage(),
       spokenLanguages => const LanguagesPage(),
       learnLanguages => LanguagesPage(
@@ -503,6 +514,22 @@ abstract final class AppNavigator {
   /// Research and standards, with the decks' sources (#214).
   static Future<void> openResearch(BuildContext context) =>
       Navigator.of(context).pushNamed(AppRoutes.research);
+
+  /// The entry [number] of [language]'s dictionary, with the standing of its
+  /// word in the learner's decks.
+  static Future<void> openDictionaryEntry(
+    BuildContext context,
+    String language,
+    int number, {
+    String? typedForm,
+  }) => Navigator.of(context).pushNamed(
+    AppRoutes.dictionaryEntry,
+    arguments: DictionaryEntryRequest(
+      language: language,
+      number: number,
+      form: typedForm,
+    ),
+  );
 
   /// The app's own log, a line an entry.
   static Future<void> openAppLog(BuildContext context) =>

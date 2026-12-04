@@ -15,8 +15,9 @@ import '../theme.dart';
 import 'language_glyph.dart';
 import '../card_text_scale.dart';
 
-/// The three screens the language bar is on (#528).
-enum LanguageBarScreen { today, decks, progress }
+/// The four screens the language bar is on (#528): Today, Decks, Words (the
+/// dictionary) and Progress.
+enum LanguageBarScreen { today, decks, words, progress }
 
 /// The language bar at the top of [child], and the thin line under it
 /// once [child] scrolls under it (#528). [below] sits between the two and
@@ -67,7 +68,7 @@ class _LanguageBarFrameState extends State<LanguageBarFrame> {
   );
 }
 
-/// The language bar at the top of Today, Decks and Progress: a wheel of the
+/// The language bar at the top of Today, Decks, Words and Progress: a wheel of the
 /// languages the learner learns, turning under a fixed selection at its
 /// centre (#703, #682; `docs/mockups/language-wheel.html`, approved by the
 /// owner, 2026-10-21: "Works. Approved.", removed once built).

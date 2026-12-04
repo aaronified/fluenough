@@ -11,6 +11,7 @@ import '../core/widget/home_widget_summary.dart';
 import '../core/private/private_ids.dart' show languageOfId;
 import 'achievements_holder.dart';
 import 'blob_store.dart';
+import 'dictionary_service.dart';
 import 'placement_bank.dart';
 import '../core/feedback/report.dart';
 import '../core/haptics/haptic.dart';
@@ -245,6 +246,7 @@ class AppState extends ChangeNotifier {
     this._progressRunner = progressInIsolate,
     this._achievementsRunner = achievementsInIsolate,
     this.deckDownloads,
+    DictionaryService? dictionaries,
     this.marks,
     this.launchQuiet,
     BlobStore? bankStore,
@@ -258,6 +260,7 @@ class AppState extends ChangeNotifier {
     this._secureRandom,
   }) : assert(profiles.isNotEmpty, 'there is always a profile'),
        random = random ?? Random(),
+       dictionaries = dictionaries ?? DictionaryService.offline(),
        webInstall = webInstall ?? WebInstall.off(),
        wallpaper = WallpaperColours(wallpaperSource),
        volume = volume ?? FixedVolumeMonitor(),
@@ -475,6 +478,7 @@ class AppState extends ChangeNotifier {
     ProgressRunner progressRunner = progressInPlace,
     AchievementRunner achievementsRunner = achievementsInPlace,
     DeckDownloads? deckDownloads,
+    DictionaryService? dictionaries,
     Duration? launchQuiet,
     BlobStore? bankStore,
     BankRunner? bankRunner,
@@ -528,6 +532,7 @@ class AppState extends ChangeNotifier {
       progressRunner: progressRunner,
       achievementsRunner: achievementsRunner,
       deckDownloads: deckDownloads,
+      dictionaries: dictionaries,
       launchQuiet: launchQuiet,
       bankStore: bankStore,
       // A test's bank is never built unless the test says how: the real
@@ -763,6 +768,12 @@ class AppState extends ChangeNotifier {
   /// ADR-0037). Has its own notifier. Null where decks do not download, as
   /// in tests and the gallery: the catalog's decks are then all there is.
   final DeckDownloads? deckDownloads;
+
+  /// The dictionaries downloaded for the Words tab: which are offered, which
+  /// are on the phone, and the reader of each (wiki Plan-Dictionary). Has its
+  /// own notifier. Without a network, as in tests and the gallery, none is
+  /// ever offered.
+  final DictionaryService dictionaries;
 
   /// Start-up timing marks (#1699); null in tests.
   final StartupMarks? marks;
@@ -5740,6 +5751,7 @@ class AppState extends ChangeNotifier {
     deckDownloads
       ?..onFilesChanged = null
       ..onSharedChanged = null;
+    dictionaries.dispose();
     tuner.dispose();
     pacing.dispose();
     progressNumbers.dispose();
