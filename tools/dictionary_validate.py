@@ -226,7 +226,8 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
         return err, stats        # a missing or changed file: nothing more can be read
     # Entries.
     fcfg = {"search": m["search"]}
-    col = dl.Collator({"collation": {"alphabet": m["alphabet"]}})
+    col = dl.Collator({"collation": {"alphabet": m["alphabet"],
+                                    "sort": m.get("sort", "alphabet")}})
     count = m["counts"]["entries"]
     if cfg is None:
         cfg = {"scripts": [], "filters": {"pos": {}}}

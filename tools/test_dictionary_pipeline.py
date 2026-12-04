@@ -52,6 +52,7 @@ class ConfigTest(unittest.TestCase):
         for mutate in (lambda c: c.pop("pack"),
                        lambda c: c["sources"].pop("wiktionary"),
                        lambda c: c["collation"].update(alphabet=["a", "a"]),
+                       lambda c: c["collation"].update(sort="reading"),
                        lambda c: c.update(scripts=["latin"]),
                        lambda c: c["filters"].pop("pos")):
             bad = copy.deepcopy(cfg)
@@ -91,6 +92,47 @@ class WordsTest(unittest.TestCase):
         self.assertEqual(col.letter("ñu"), "ñ")
         self.assertEqual(col.letter("Árbol"), "a")
         self.assertEqual(col.letter("1º"), "#")
+
+
+class CollationSortTest(unittest.TestCase):
+    def cfg(self, sort=None):
+        cfg = {"collation": {"alphabet": ["ᄀ", "ᄂ", "가"]}}
+        if sort:
+            cfg["collation"]["sort"] = sort
+        return cfg
+
+    def test_codepoint_nfc_sorts_hangul_by_syllable(self):
+        words = ["각", "가나", "나"]
+        self.assertEqual(sorted(words, key=dl.Collator(self.cfg("codepoint-nfc")).key),
+                         ["가나", "각", "나"])
+        # NFD: jamo code points, which put the final consonant after a vowel
+        self.assertEqual(sorted(words, key=dl.Collator(self.cfg("nfd")).key),
+                         ["가나", "각", "나"])
+        # the default is the initials-only order this key replaces
+        self.assertEqual(sorted(words, key=dl.Collator(self.cfg()).key)[0], "각")
+
+    def test_default_is_unchanged(self):
+        for cfg in (self.cfg(), self.cfg("alphabet")):
+            col = dl.Collator(cfg)
+            self.assertEqual(col.key("각"), dl.Collator(self.cfg()).key("각"))
+        es = dl.load_config("es")
+        self.assertEqual(sorted(["ñu", "nube", "oso"], key=dl.Collator(es).key),
+                         ["nube", "ñu", "oso"])
+
+    def test_jump_letter_ignores_the_sort_key(self):
+        cfg = {"collation": {"alphabet": ["a", "b"], "sort": "codepoint-nfc"}}
+        col = dl.Collator(cfg)
+        self.assertEqual(col.letter("banana"), "b")
+        self.assertEqual(col.letter("zebra"), "#")
+        self.assertEqual(col.letter("각"), "#")
+
+    def test_bad_sort_value_is_refused(self):
+        cfg = dl.load_config("es")
+        cfg["collation"]["sort"] = "unicode"
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(cfg)
+        cfg["collation"]["sort"] = "codepoint-nfc"
+        dl.check_config(cfg)
 
 
 class FetchTest(unittest.TestCase):

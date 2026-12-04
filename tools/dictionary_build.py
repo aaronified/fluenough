@@ -214,6 +214,8 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         "search": {"strip_marks": cfg["search"]["strip_marks"],
                    "lowercase": cfg["search"]["lowercase"]},
         "alphabet": cfg["collation"]["alphabet"],
+        **({"sort": cfg["collation"]["sort"]}
+           if cfg["collation"].get("sort", "alphabet") != "alphabet" else {}),
         "jump": [{"l": l, "n": jump[l]} for l in cfg["collation"]["alphabet"] + ["#"] if l in jump],
         "counts": {"entries": len(entries), "forms": n_forms, "index_keys": len(keys),
                    "gloss_words": len(gwords)},
