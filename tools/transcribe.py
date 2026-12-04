@@ -6,6 +6,7 @@
     python3 tools/transcribe.py es "la casa"          # IPA
     python3 tools/transcribe.py fr "les enfants"      # IPA
     python3 tools/transcribe.py ml "ഞാൻ വരുന്നു"       # reading and IPA
+    python3 tools/transcribe.py pa "ਪਾਣੀ" paani        # Gurmukhi, with tone
     python3 tools/transcribe.py sa "संस्कृतम्"          # IAST reading and IPA
     python3 tools/transcribe.py ur "کتنا" kitna       # Urdu script (also `hi`)
 
@@ -37,7 +38,7 @@ from pathlib import Path
 # The Indic blocks share one layout: a letter's offset from its block's
 # start is the same in each script (ISCII order).
 BLOCKS = {"hi": 0x0900, "mr": 0x0900, "sa": 0x0900, "vsn": 0x0900, "bn": 0x0980, "as": 0x0980,
-          "gu": 0x0A80, "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80,
+          "gu": 0x0A80, "pa": 0x0A00, "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80,
           "ml": 0x0D00}
 
 # Offsets of the independent vowels, and the vowel signs, to a vowel name.
@@ -320,6 +321,12 @@ VOWEL_TABLES = {
            "se": ("e", "e"), "ai": ("ôi", "ɔi"), "o": ("u", "ʊ"),
            "so": ("u", "ʊ"), "au": ("ôu", "ɔu"), "ce": ("ê", "ɛ"),
            "co": ("ô", "ɔ")},
+    # Punjabi (punjabi() below): no short e or o, so ਏ and ਓ are written e and
+    # o, as the decks write them; the short vowels are ɪ ʊ and the schwa.
+    "pa": {"a": ("a", "ə"), "aa": ("ā", "aː"), "i": ("i", "ɪ"),
+           "ii": ("ī", "iː"), "u": ("u", "ʊ"), "uu": ("ū", "uː"),
+           "e": ("e", "eː"), "ai": ("ai", "ɛː"), "o": ("o", "oː"),
+           "au": ("au", "ɔː")},
     "te": _VOWELS_TE,
     "kn": _VOWELS_TE,
     # Tamil: five short and five long vowels and two diphthongs; the decks
@@ -353,6 +360,8 @@ CONSONANT_TABLES: dict[str, dict[str, tuple[str, str]]] = {
     "hi": {"ṣ": ("ś", "ʃ"), "ṟ": ("r", "r"), "ẏ": ("y", "j")},
     "mr": {"ṟ": ("r", "r")},
     "gu": {"ṣ": ("ś", "ʃ")},
+    # Punjabi: ਰ is the tap [ɾ] (the decks write it so), ਵ is [ʋ].
+    "pa": {"r": ("r", "ɾ"), "v": ("v", "ʋ")},
     "bn": {"ṇ": ("n", "n"), "ñ": ("n", "n"), "y": ("j", "dʒ"),
            "ẏ": ("y", "j"), "v": ("b", "b"), "ṣ": ("ś", "ʃ"),
            "ś": ("ś", "ʃ"), "s": ("ś", "ʃ"), "h": ("h", "ɦ"),
@@ -489,7 +498,11 @@ def choices(units: list[Unit], k: int, lang: str) -> list[Choice]:
         return [Choice("a", "ə", ["a", "u", "e", "o"]),
                 Choice("", "", [""], 0, "drop")]
     if u.kind == "N":
-        return [Choice("ṁ", "", ["n", "m", "ng", "nn", "mm", "nh", ""]),
+        typed = ["n", "m", "ng", "nn", "mm", "nh", ""]
+        if lang == "pa":
+            # a stored reading writes the tippi as its stop's nasal
+            typed += ["ṅ", "ñ", "ṇ", "ṁ"]
+        return [Choice("ṁ", "", typed),
                 Choice("", "", [""], 2, "silent")]
     if u.kind == "M":
         # Telugu's half nasal ఁ is no longer said.
@@ -855,6 +868,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return tamil(text)
     if lang == "sat":
         return santali(text)
+    if lang == "pa":
+        return punjabi(text, hint)
     if lang in ("sa", "vsn"):
         return sanskrit(text, lang)
     if (lang, text) in WORDS:
@@ -7460,6 +7475,396 @@ def _dutch(text: str, hint: str | None) -> Transcription:
     words = _nl_words(unicodedata.normalize("NFC", text.lower()))
     fitted = not hint or bool(_nl_hint_words(words, hint))
     return Transcription(text, ipa, fitted)
+
+
+# --- Punjabi (Gurmukhi) ------------------------------------------------------
+
+# Eastern Punjabi in Gurmukhi (U+0A00), read by punjabi() below. The decks'
+# conventions, from the first pa cards and wiki/Deck-Work-Queue-PA.md:
+#  - the reading keeps every letter, aspirates and h included (ghar, dhanvād,
+#    cāh, paṛh), and writes ੇ ੋ as e o (there is no short e or o): merā, bolo;
+#    ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼ ਲ਼ are ś k͟h ġ z f ḷ;
+#  - the bindi ਂ is ṁ everywhere (hāṁ, pīṁdā); the tippi ੰ is the nasal
+#    consonant of the stop after it (caṅgā, pañjābī, miṇṭ), n or m before a
+#    nasal (kinne, kamm), and ṁ before anything else (saṁsār);
+#  - the addak ੱ holds the next consonant: ikk, vicc, callīe, vaḍḍā;
+#  - the inherent vowel is a, said [ə]; a word's last one is not said.
+# Sounds (Wikipedia "Punjabi language", Phonology; Wiktionary's Punjabi
+# entries, read 2026-12-03):
+#  - vowels ɪ iː ʊ uː eː ɛː oː ɔː aː ə. A nasal sign after a long vowel
+#    nasalises it, before a stop too (ਹਾਂ ɦãː, ਪੀਂਦਾ pĩːd̪aː). After a short
+#    vowel it is a nasal consonant homorganic with the stop after it (ਚੰਗਾ
+#    tʃəŋɡaː, ਮੁੰਡਾ mʊɳɖaː, ਪੰਜਾਬੀ pəɲdʒaːbiː), n before ਸ (ਸੰਸਾਰ sənsaːɾ),
+#    and the same nasal held before a nasal (ਕਿੰਨਾ kɪnːaː, ਕੰਮ kəmː);
+#  - a consonant held by the addak is long (ː): ਇੱਕ ɪkː, ਵੱਡਾ ʋəɖːaː;
+#  - TONE. ਘ ਝ ਢ ਧ ਭ (gh jh ḍh dh bh) lost their breath and left a tone:
+#      * word-initial: said k tʃ ʈ t̪ p, and the vowel after them has the LOW
+#        tone, written ˥˩ (a falling contour: Wikipedia calls it "falling",
+#        Wiktionary writes ghoṛā koː˥˩ɽaː): ਘੋੜਾ koː˥˩ɽaː, ਘਰ kə˥˩ɾ,
+#        ਧੰਨਵਾਦ t̪ə˥˩nːʋaːd̪. ਕੋੜਾ, with ਕ, is level;
+#      * not word-initial: said as the plain voiced stop ɡ dʒ ɖ d̪ b, and the
+#        vowel before them has the HIGH tone, written ˥ (a rising contour:
+#        Wikipedia "rising", Wiktionary cāh t͡ʃäː˥): ਮੋਢਾ moː˥ɖaː, ਦੁੱਧ d̪ʊ˥d̪ː;
+#    ਹ is the other tonal consonant: after a vowel, or as the subjoined ੍ਹ, it
+#    is not said and the vowel before it has the high tone: ਚਾਹ tʃaː˥, ਮੂੰਹ
+#    mũː˥, ਚੜ੍ਹ tʃə˥ɽ, ਸੋਹਣਾ soː˥ɳaː. With ih, uh, ah, ahi and ahu the vowel
+#    becomes eː, oː, aː, ɛː and ɔː: ਇਹ eː˥, ਉਹ oː˥, ਸ਼ਹਿਰ ʃɛː˥ɾ, ਬਹੁਤ bɔː˥t̪.
+#    Before a long vowel it is ɦ (ਸਹੀ səɦiː, ਨਹੀਂ nəɦĩː, as the cards and most
+#    of Wiktionary's entries say), except in a short vowel and ਹਾ, where the
+#    h goes and the ā has the low tone (ਪਹਾੜ pəaː˥˩ɽ, ਤੁਹਾਡਾ t̪ʊaː˥˩ɖaː:
+#    Wikipedia's pahāṛ > păā̀ṛ). Word-initial ਹ is ɦ (ਹਾਂ ɦãː, ਹੈ ɦɛː). A
+#    level tone is not marked, and a
+#    tone mark follows the vowel with its length and nasal mark. Wiktionary's
+#    marks for the same words differ among themselves (˥˩ ˥ ˦ ˩ ˨ ˩˥, and a
+#    place after the syllable's last consonant: kəlː˥): this is one fixed
+#    spelling of them, not theirs.
+#  - not modelled: stress after the first syllable, the rising-falling
+#    fourth tone, the vowel lengthened before a final nasal (ਕਿਉਂ).
+# The hint (the word typed in Latin) decides which inherent vowels are said
+# (karnā: ਕਰਨਾ kərnaː); without one, Hindi's rule drops the middle ones.
+
+PA_BASE = {
+    "ਕ": "k", "ਖ": "kh", "ਗ": "g", "ਘ": "gh", "ਙ": "ṅ", "ਚ": "c", "ਛ": "ch",
+    "ਜ": "j", "ਝ": "jh", "ਞ": "ñ", "ਟ": "ṭ", "ਠ": "ṭh", "ਡ": "ḍ", "ਢ": "ḍh",
+    "ਣ": "ṇ", "ਤ": "t", "ਥ": "th", "ਦ": "d", "ਧ": "dh", "ਨ": "n", "ਪ": "p",
+    "ਫ": "ph", "ਬ": "b", "ਭ": "bh", "ਮ": "m", "ਯ": "y", "ਰ": "r", "ਲ": "l",
+    "ਵ": "v", "ਸ": "s", "ਹ": "h", "ੜ": "ṛ"}
+# A consonant with a nukta (ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼ ਲ਼), as NFC writes them: base and U+0A3C.
+PA_NUKTA = {"s": "ś", "kh": "k͟h", "g": "ġ", "j": "z", "ph": "f", "l": "ḷ",
+            "k": "q"}
+PA_SIGNS = {"ਾ": "aa", "ਿ": "i", "ੀ": "ii", "ੁ": "u", "ੂ": "uu", "ੇ": "e",
+            "ੈ": "ai", "ੋ": "o", "ੌ": "au"}
+PA_VOWELS = {"ਅ": "a", "ਆ": "aa", "ਇ": "i", "ਈ": "ii", "ਉ": "u", "ਊ": "uu",
+             "ਏ": "e", "ਐ": "ai", "ਓ": "o", "ਔ": "au"}
+# ਅ ੲ ੳ carry a vowel sign: ਅ+ਾ is ਆ, ੲ+ਿ is ਇ, ੳ+ੁ is ਉ.
+PA_CARRIERS = {"ਅ", "ੲ", "ੳ"}
+PA_TIPPI, PA_BINDI, PA_ADDAK, PA_CANDRA = "ੰ", "ਂ", "ੱ", "ਁ"
+PA_VIRAMA, PA_NUKTA_SIGN = "੍", "਼"
+PA_DIGITS = {chr(0x0A66 + n): str(n) for n in range(10)}
+PA_PUNCT = {"।": ".", "॥": ".", "…": "...", "—": " - ", "–": " - "}
+# ਘ ਝ ਢ ਧ ਭ: the plain stop said word-initially (voiceless) and elsewhere
+# (voiced).
+PA_TONAL = {"gh": ("k", "ɡ"), "jh": ("tʃ", "dʒ"), "ḍh": ("ʈ", "ɖ"),
+            "dh": ("t̪", "d̪"), "bh": ("p", "b")}
+PA_ASPIRATES = {"kh", "gh", "ch", "jh", "ṭh", "ḍh", "th", "dh", "ph", "bh"}
+PA_LOW, PA_HIGH = "˥˩", "˥"
+# The nasal consonant of the stop after a tippi (or a bindi on a short vowel).
+PA_NASAL_OF = {"k": "ṅ", "kh": "ṅ", "g": "ṅ", "gh": "ṅ", "ṅ": "ṅ",
+               "c": "ñ", "ch": "ñ", "j": "ñ", "jh": "ñ", "ñ": "ñ",
+               "ṭ": "ṇ", "ṭh": "ṇ", "ḍ": "ṇ", "ḍh": "ṇ", "ṇ": "ṇ", "ṛ": "ṇ",
+               "t": "n", "th": "n", "d": "n", "dh": "n", "n": "n",
+               "p": "m", "ph": "m", "b": "m", "bh": "m", "m": "m"}
+PA_NASAL_IPA = {"ṅ": "ŋ", "ñ": "ɲ", "ṇ": "ɳ", "n": "n", "m": "m"}
+# After a short vowel a tippi before these is an n (ਸੰਸਾਰ sənsaːɾ).
+PA_N_BEFORE = {"s", "ś", "z", "f", "k͟h", "ġ", "q", "h"}
+
+
+def _pa_units(word: str) -> list[Unit]:
+    """[word] (no spaces) as units: a consonant is `C`, a written vowel `V`
+    or `S` (a sign), the inherent vowel `I`, a nasal sign `N` (letter
+    "tippi" or "bindi"). A consonant held by the addak is two `C` units, the
+    first marked `gem` (it carries no sound of its own); a subjoined letter
+    (the ਰ of ਪ੍ਰ, the ਹ of ਪੜ੍ਹ) is a `C` marked `sub`."""
+    units: list[Unit] = []
+    chars = list(unicodedata.normalize("NFC", word))
+    i = 0
+    held = False
+
+    def consonant_at(i: int) -> tuple[str, int] | None:
+        c = chars[i] if i < len(chars) else ""
+        if c not in PA_BASE:
+            return None
+        letter = PA_BASE[c]
+        i += 1
+        if i < len(chars) and chars[i] == PA_NUKTA_SIGN:
+            letter = PA_NUKTA.get(letter, letter)
+            i += 1
+        return letter, i
+
+    while i < len(chars):
+        c = chars[i]
+        got = consonant_at(i)
+        if got is not None:
+            letter, i = got
+            if held:
+                first = Unit("C", letter[:-1] if letter in PA_ASPIRATES
+                             else letter)
+                first.gem = True
+                units.append(first)
+                held = False
+            units.append(Unit("C", letter))
+            # A subjoined letter: the ਰ of ਪ੍ਰ, the ਹ of ਪੜ੍ਹ.
+            if i < len(chars) and chars[i] == PA_VIRAMA:
+                sub = consonant_at(i + 1)
+                if sub is not None:
+                    letter, i = sub
+                    u = Unit("C", letter)
+                    u.sub = True
+                    units.append(u)
+            if i < len(chars) and chars[i] in PA_SIGNS:
+                units.append(Unit("S", PA_SIGNS[chars[i]]))
+                i += 1
+            else:
+                units.append(Unit("I", "a"))
+            continue
+        if c in PA_CARRIERS:
+            if i + 1 < len(chars) and chars[i + 1] in PA_SIGNS:
+                units.append(Unit("V", PA_SIGNS[chars[i + 1]]))
+                i += 2
+            else:
+                units.append(Unit("V", PA_VOWELS.get(c, "a")))
+                i += 1
+            continue
+        if c in PA_VOWELS:
+            units.append(Unit("V", PA_VOWELS[c]))
+        elif c == PA_ADDAK:
+            held = True
+        elif c in (PA_TIPPI, PA_BINDI, PA_CANDRA):
+            units.append(Unit("N", "tippi" if c == PA_TIPPI else "bindi"))
+        elif c in PA_DIGITS:
+            units.append(Unit("P", PA_DIGITS[c]))
+        elif c in PA_PUNCT:
+            units.append(Unit("P", PA_PUNCT[c]))
+        elif c in QUOTES:
+            units.append(Unit("P", QUOTES[c]))
+        elif c in ZW or c in (PA_NUKTA_SIGN, PA_VIRAMA):
+            pass
+        else:
+            units.append(Unit("P", c))
+        i += 1
+    return units
+
+
+def _pa_default_drops(units: list[Unit]) -> set[int]:
+    """The inherent vowels not said, with no hint that fits: a word's last
+    one, and Hindi's VC_CV middle ones (ਕਰਨਾ kərnaː). One before a vowel or a
+    nasal sign is always said, and one after a ਹ that follows a vowel is
+    not (ਸੋਹਣਾ)."""
+    drops: set[int] = set()
+    vowels = [u for u in units if u.kind in ("V", "S", "I")]
+    for k, u in enumerate(units):
+        if u.kind != "I":
+            continue
+        nxt = units[k + 1] if k + 1 < len(units) else None
+        if nxt is not None and nxt.kind in ("V", "N", "S"):
+            continue
+        if nxt is None or nxt.kind == "P":
+            # a word of one consonant keeps its vowel
+            if len(vowels) > 1:
+                drops.add(k)
+            continue
+        prev = units[k - 1]
+        if prev.kind == "C" and prev.letter == "h" and k >= 2 and \
+                not getattr(prev, "sub", False) and \
+                units[k - 2].kind in ("V", "S", "I"):
+            drops.add(k)
+        elif _pa_schwa_drops(units, k):
+            drops.add(k)
+    return drops
+
+
+def _pa_schwa_drops(units: list[Unit], k: int) -> bool:
+    """Hindi's VC_CV rule (`_schwa_drops`), where a nasal sign counts as the
+    vowel's: ਧੰਨਵਾਦ dhannvād."""
+    if k < 2 or k + 2 >= len(units):
+        return False
+    before, after_c, after_v = units[k - 2], units[k + 1], units[k + 2]
+    said_after = after_v.kind == "S" or (
+        after_v.kind == "I" and k + 3 < len(units)
+        and units[k + 3].kind not in ("SP", "P"))
+    return (before.kind in ("V", "S", "I", "N") and after_c.kind == "C"
+            and said_after)
+
+
+def _pa_pick(units: list[Unit], hint: str) -> tuple[set[int], bool]:
+    """The inherent vowels dropped (indexes into [units]) and whether the
+    hint fitted. A vowel before a vowel or a nasal sign is never dropped."""
+    drops = _pa_default_drops(units)
+    if not hint:
+        return drops, True
+    picked = align(units, hint, "pa")
+    if picked is None:
+        return drops, False
+    # A word's last inherent vowel is never said, whatever a hint types
+    # (riccha for ਰਿੱਛ), nor the one after a ਹ that follows a vowel.
+    out: set[int] = {k for k in drops if k + 1 >= len(units) or
+                     units[k + 1].kind == "P" or
+                     (units[k - 1].kind == "C" and units[k - 1].letter == "h")}
+    for k, (u, ch) in enumerate(zip(units, picked)):
+        if u.kind != "I":
+            continue
+        nxt = units[k + 1] if k + 1 < len(units) else None
+        if ch.tag == "drop" and (nxt is None or nxt.kind not in ("V", "N")):
+            out.add(k)
+    return out, True
+
+
+def punjabi(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Gurmukhi's letters and the rules in
+    the comment above. The narrow IPA (the `phonetic` field) is not made
+    here."""
+    words = text.split(" ")
+    hints = hint.split(" ") if hint else []
+    paired = len(hints) == len(words)
+    if not paired:
+        hints = [""] * len(words)
+    iso_out: list[str] = []
+    ipa_out: list[str] = []
+    fitted = paired or not hint
+    for w, h in zip(words, hints):
+        if not w:
+            continue
+        iso, ipa, ok = _pa_word(w, h)
+        fitted = fitted and ok
+        iso_out.append(iso)
+        if ipa:
+            ipa_out.append(ipa)
+    return Transcription(_tidy(" ".join(iso_out)),
+                         unicodedata.normalize("NFC", " ".join(ipa_out)),
+                         fitted)
+
+
+def _pa_word(word: str, hint: str) -> tuple[str, str, bool]:
+    units = _pa_units(word)
+    if not units:
+        return "", "", True
+    drops, fitted = _pa_pick(units, hint.lower())
+    iso: list[str] = []
+    # Pieces of the IPA: k is V (a vowel: it may be nasalised and take a
+    # tone) or C; a held consonant takes a ː.
+    segs: list[dict] = []
+    low_pending = False
+    hold = False
+    skip = 0
+    n = len(units)
+
+    def vowel_before() -> dict | None:
+        for s in reversed(segs):
+            if s["k"] == "V":
+                return s
+        return None
+
+    def put_vowel(ipa: str) -> None:
+        nonlocal low_pending
+        segs.append({"k": "V", "t": ipa, "tone": PA_LOW if low_pending
+                     else "", "nasal": False, "long": ipa.endswith("ː")})
+        low_pending = False
+
+    def next_said(j: int) -> int:
+        while j < n and units[j].kind == "I" and j in drops:
+            j += 1
+        return j
+
+    for k, u in enumerate(units):
+        if skip:
+            skip -= 1
+            continue
+        if u.kind == "P":
+            iso.append(u.letter if u.letter not in "'\"" else "'")
+        elif u.kind == "I":
+            if k not in drops:
+                iso.append("a")
+                put_vowel("ə")
+        elif u.kind in ("V", "S"):
+            i_iso, i_ipa = VOWEL_TABLES["pa"][u.letter]
+            iso.append(i_iso)
+            put_vowel(i_ipa)
+        elif u.kind == "N":
+            hold = _pa_nasal(units, k, iso, segs)
+        elif u.kind == "C" and getattr(u, "gem", False):
+            iso.append(u.letter)
+            hold = True
+        elif u.kind == "C":
+            letter = u.letter
+            i_iso, i_ipa = consonant(letter, "pa")
+            if letter in PA_TONAL:
+                if not segs:
+                    i_ipa = PA_TONAL[letter][0]
+                    low_pending = True
+                else:
+                    i_ipa = PA_TONAL[letter][1]
+                    v = vowel_before()
+                    if v is not None and not v["tone"]:
+                        v["tone"] = PA_HIGH
+            elif letter == "h":
+                sub = getattr(u, "sub", False)
+                v = vowel_before() if sub else \
+                    segs[-1] if segs and segs[-1]["k"] == "V" else None
+                j = next_said(k + 1)
+                follow = units[j] if j < n else None
+                ends = follow is None or follow.kind in ("P", "C")
+                merges = (not sub and v is not None and v["t"] == "ə" and
+                          follow is not None and follow.kind == "S" and
+                          follow.letter in ("i", "u"))
+                # Said as ɦ: at the start of a word or a syllable that is
+                # a long vowel's or after a consonant. Not said: after a
+                # vowel at the end of a word or before a consonant, and in
+                # ahi, ahu (ਸ਼ਹਿਰ, ਬਹੁਤ), or as the subjoined ੍ਹ.
+                # A short vowel and ਹਾ (ਪਹਾੜ, ਤੁਹਾਡਾ): the h goes, the ā has
+                # the low tone (Wikipedia: pahāṛ > păā̀ṛ).
+                blend = (not sub and v is not None and not v["long"] and
+                         follow is not None and follow.kind == "S" and
+                         follow.letter == "aa" and j == k + 1)
+                if blend:
+                    iso.append("h")
+                    low_pending = True
+                    continue
+                if v is None or not (sub or ends or merges):
+                    i_ipa = "ɦ"
+                else:
+                    iso.append("h")
+                    v["tone"] = PA_HIGH
+                    if sub:
+                        pass
+                    elif v["t"] == "ɪ" and ends:
+                        v["t"], v["long"] = "eː", True
+                    elif v["t"] == "ʊ" and ends:
+                        v["t"], v["long"] = "oː", True
+                    elif v["t"] == "ə" and ends:
+                        v["t"], v["long"] = "aː", True
+                    elif merges:
+                        v["t"], v["long"] = ("ɛː", True) if \
+                            follow.letter == "i" else ("ɔː", True)
+                        iso.append(VOWEL_TABLES["pa"][follow.letter][0])
+                        skip = j - k
+                    continue
+            iso.append(i_iso)
+            segs.append({"k": "C", "t": i_ipa + ("ː" if hold else "")})
+            hold = False
+    return "".join(iso), "".join(_pa_seg(s) for s in segs), fitted
+
+
+def _pa_seg(s: dict) -> str:
+    t = s["t"]
+    if s["k"] == "V":
+        if s["nasal"]:
+            t = t[0] + "̃" + t[1:]
+        return t + s["tone"]
+    return t
+
+
+def _pa_nasal(units: list[Unit], k: int, iso: list[str],
+              segs: list[dict]) -> bool:
+    """The tippi or bindi at [k]: its reading and its sound. True when it
+    is a nasal that holds the nasal after it (ਕਿੰਨਾ kɪnːaː)."""
+    u = units[k]
+    nxt = units[k + 1] if k + 1 < len(units) else None
+    target = nxt.letter if nxt is not None and nxt.kind == "C" else None
+    v = segs[-1] if segs and segs[-1]["k"] == "V" else None
+    short = v is not None and not v["long"]
+    if target in PA_NASAL_OF and v is not None:
+        letter = PA_NASAL_OF[target]
+        iso.append(letter if u.letter == "tippi" else "ṁ")
+        if target in ("n", "m", "ṇ", "ṅ", "ñ"):
+            return True
+        segs.append({"k": "C", "t": PA_NASAL_IPA[letter]})
+        return False
+    iso.append("ṁ")
+    if short and target in PA_N_BEFORE:
+        segs.append({"k": "C", "t": "n"})
+    elif v is not None:
+        v["nasal"] = True
+    return False
 
 
 def main(argv: list[str]) -> int:
