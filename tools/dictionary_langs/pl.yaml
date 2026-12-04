@@ -97,6 +97,7 @@ filters:
   # marker in front (`-(e)m wymagał`, `-(e)śmy wymagali`; the clitic alone,
   # `-am`, goes whole). `no derived adverb` and `equivalent ...` are the
   # source's notes, not forms. A footnote digit after a letter (`tą1`) is cut.
+  # The impersonal conditional rows end in `by` (`abdankowano by`): it is cut.
   # Applied in order.
   form_strip:
     - "^-\\S*$"
@@ -105,6 +106,7 @@ filters:
     - "^no derived adverb$"
     - "^equivalent .*$"
     - "(?<=[^\\W\\d_])\\d+$"
+    - " by$"
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -179,10 +181,10 @@ examples:
        "jeba", "jebi", "jebn", "jebu", "jebl", "jebo",
        "^pizd", "^chuj", "^huj", "^ciul",
        "^cip(?:a|e|y|ie|o|k[aeio]|ce|om|ami|ach)$",
-       "^[a-z]{0,3}sra(?:c|l|n|m|j|k|s)", "^sraj", "^sranie", "^sram", "^sraka",
+       "^[a-z]{0,3}sra(?:c|l|ł|n|m|j|k|s)", "^sraj", "^sranie", "^sram", "^sraka",
        "^gowno", "^gowna", "^gowni", "^gowien", "^gownia",
-       "ruch(?:ac|al|an|asz|aj)", "^rucham$", "^ruchamy$", "^ruchacie$",
-       "^szcza(?:c|m|sz|l|j|n)", "^szczyn", "^zbok", "^zboczenc", "^zboczency", "^molest",
+       "ruch(?:ac|a[lł]|an|asz|aj)", "^rucham$", "^ruchamy$", "^ruchacie$",
+       "^szcza(?:c|m|sz|l|ł|j|n)", "^szczyn", "^zbok", "^zboczenc", "^zboczency", "^molest",
        "^pedofil", "^pedofili", "^zoofil", "^kazirodz", "^nekrofil", "^zgwa[lł]c", "^gwa[lł]c",
        "^samoboj", "^samokalecz", "^samookalecz", "^samospal", "^targn",
        "^murzyn", "^cygan", "^moskal(?:$|a$|e$|i$|u$|em$|om$|ami$|ach$|ow$|ski)", "^kacap", "^czarnuch", "^pedryl", "^ciapat", "^arabus",
@@ -204,7 +206,7 @@ examples:
        '\b(?:podci|podcin|przeci|przecin|poderzn|poder)\w* (?:\w+ ){0,2}(?:zyl\w*|nadgarst\w*|gard[lł]\w*)',
        '\b(?:podci|podcin|przeci|przecin)\w* (?:\w+ ){0,2}sobie',
        '\b(?:strzeli|strzela|strzel|palna[lł]|palnac|palne|palne[lł]a)\w* (?:\w+ ){0,2}sobie (?:\w+ ){0,2}w (?:[lł]eb|g[lł]ow|skron|usta)\w*',
-       '\bstrzeli(?:c|ł|l)\w* (?:\w+ ){0,2}sie\b',
+       '\b\w*strzeli(?:c|ł|l)\w* (?:\w+ ){0,2}sie\b',
        '\bpodpal\w* (?:\w+ ){0,2}sie\b', '\b(?:spali|spala)\w* (?:\w+ ){0,2}zywcem\b',
        '\botru(?:c|ł|l|w|j)\w* (?:\w+ ){0,2}sie\b', '\bzatru(?:c|ł|l|w|j)\w* (?:\w+ ){0,2}sie\b',
        '\bskoczy\w* (?:\w+ ){0,3}pod (?:pociag|tramwaj|samochod)',
