@@ -1,0 +1,63 @@
+# Punjabi wave 4a (grammar-likes). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-grammar-likes"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-4500"
+    target: "ਪਸੰਦ"
+    target_scripts: { shahmukhi: "پسند" }
+    reading: "pasand"
+    ipa: "pəsənd̪"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ।"
+        reading: "mainūṁ cāh pasand hai."
+        ipa: "mɛːnũː tʃaː˥ pəsənd̪ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਤੁਹਾਨੂੰ ਕਿਹੜਾ ਫਲ ਪਸੰਦ ਹੈ?"
+        reading: "tuhānūṁ kihṛā phal pasand hai?"
+        ipa: "t̪ʊaː˥˩nũː keː˥ɽaː pʰəl pəsənd̪ ɦɛː"
+        bases: [{ word: "ਤੁਹਾਨੂੰ", ref: "pa-0004" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4501"
+    target: "ਪਿਆਰ"
+    target_scripts: { shahmukhi: "پیار" }
+    reading: "piār"
+    ipa: "pɪaːɾ"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮਾਂ ਬੱਚੇ ਨੂੰ ਪਿਆਰ ਕਰਦੀ ਹੈ।"
+        reading: "māṁ bacce nūṁ piār kardī hai."
+        ipa: "mãː bətʃːeː nũː pɪaːɾ kəɾd̪iː ɦɛː"
+        bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਕਰਦੀ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਨੂੰ ਆਪਣੇ ਪਿੰਡ ਨਾਲ ਪਿਆਰ ਹੈ।"
+        reading: "mainūṁ āpṇe piṇḍ nāl piār hai."
+        ipa: "mɛːnũː aːpɳeː pɪɳɖ naːl pɪaːɾ ɦɛː"
+        bases: [{ word: "ਆਪਣੇ", ref: "pa-0083" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4502"
+    target: "ਸ਼ੌਕ"
+    target_scripts: { shahmukhi: "شوق" }
+    reading: "śauk"
+    ipa: "ʃɔːk"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਸ਼ੌਕ ਗਾਉਣਾ ਹੈ।"
+        reading: "merā śauk gāuṇā hai."
+        ipa: "meːɾaː ʃɔːk ɡaːʊɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਨੂੰ ਪੜ੍ਹਨ ਦਾ ਸ਼ੌਕ ਹੈ।"
+        reading: "mainūṁ paṛhan dā śauk hai."
+        ipa: "mɛːnũː pə˥ɽən d̪aː ʃɔːk ɦɛː"
+        bases: [{ word: "ਪੜ੍ਹਨ", ref: "pa-0060" }, { word: "ਹੈ", ref: "pa-1016" }]

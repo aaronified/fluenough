@@ -1,0 +1,72 @@
+schema: 1
+id: "pa-en-market"
+kind: "layer"
+core: "pa-market"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Market"
+description: "Words for paying in a market: price, money, coin, cash, bill, rupee and free. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "pa-4300":
+    native: "price; worth"
+    notes:
+      "n1": "ਮੁੱਲ (mull) is masculine. It is the price of something."
+    examples:
+      "ਇਸ ਸੇਬ ਦਾ ਮੁੱਲ ਕੀ ਹੈ?": "What is the price of this apple?"
+      "ਮੁੱਲ ਘੱਟ ਹੈ।": "The price is low."
+  "pa-4301":
+    native: "price; cost"
+    notes:
+      "n1": "ਕੀਮਤ (kīmat) is feminine and means the same as ਮੁੱਲ (mull). It is also written ਕ਼ੀਮਤ (qīmat), with a dot below the first letter to show the q sound."
+    examples:
+      "ਇਸ ਦੀ ਕੀਮਤ ਕੀ ਹੈ?": "What is its price?"
+      "ਕੀਮਤ ਜ਼ਿਆਦਾ ਹੈ।": "The price is too high."
+  "pa-4302":
+    native: "money; paisa"
+    notes:
+      "n1": "ਪੈਸਾ (paisā) is masculine and means money; ਪੈਸੇ (paise) is the plural."
+    examples:
+      "ਮੇਰੇ ਕੋਲ ਪੈਸੇ ਹਨ।":
+        native: "I have money."
+        bases:
+          "ਪੈਸੇ": "money"
+      "ਮੇਰੇ ਕੋਲ ਪੈਸਾ ਨਹੀਂ ਹੈ।": "I do not have any money."
+  "pa-4303":
+    native: "coin"
+    notes:
+      "n1": "ਸਿੱਕਾ (sikkā) is masculine; its plural is ਸਿੱਕੇ (sikke)."
+    examples:
+      "ਮੇਰੇ ਕੋਲ ਇੱਕ ਸਿੱਕਾ ਹੈ।": "I have a coin."
+      "ਇਹ ਸਿੱਕਾ ਪੁਰਾਣਾ ਹੈ।": "This coin is old."
+  "pa-4304":
+    native: "cash"
+    notes:
+      "n1": "ਨਕਦ (nakad) is cash in hand, as against a card or a loan."
+    examples:
+      "ਮੈਂ ਨਕਦ ਦਿੰਦਾ ਹਾਂ।": "I pay in cash."
+      "ਮੇਰੇ ਕੋਲ ਨਕਦ ਨਹੀਂ ਹੈ।": "I do not have any cash."
+  "pa-4305":
+    native: "free; free of charge"
+    notes:
+      "n1": "ਮੁਫ਼ਤ (mufat) does not change for gender or number. The ਫ਼ (fa) has a dot below and is said f."
+    examples:
+      "ਇਹ ਚਾਹ ਮੁਫ਼ਤ ਹੈ।": "This tea is free."
+      "ਪਾਣੀ ਮੁਫ਼ਤ ਹੈ।": "The water is free."
+  "pa-4306":
+    native: "bill; invoice"
+    notes:
+      "n1": "ਬਿਲ (bil) is the bill you are given in a shop. It is masculine. The same spelling is also a different word, a hole in the ground."
+    examples:
+      "ਬਿਲ ਕਿੰਨਾ ਹੈ?": "How much is the bill?"
+      "ਮੈਂ ਬਿਲ ਦਿੰਦਾ ਹਾਂ।": "I pay the bill."
+  "pa-4307":
+    native: "rupee"
+    notes:
+      "n1": "ਰੁਪਈਆ (rupaīā) is masculine. After a number it is said ਰੁਪਏ (rupae): ਪੰਜ ਰੁਪਏ (pañj rupae) is five rupees."
+    examples:
+      "ਮੇਰੇ ਕੋਲ ਇੱਕ ਰੁਪਈਆ ਹੈ।": "I have one rupee."
+      "ਇਹ ਪੰਜ ਰੁਪਏ ਦਾ ਹੈ।":
+        native: "This costs five rupees."
+        bases:
+          "ਰੁਪਏ": "rupee"

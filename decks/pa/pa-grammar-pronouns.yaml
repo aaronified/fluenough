@@ -1,0 +1,141 @@
+# Punjabi wave 3 (unit pronouns). The pronouns before ਨੂੰ, ਨਾਲ and ਤੋਂ. Forms follow the en.wiktionary pronoun entries and the forms taught in pa-pronouns; readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["to", "with", "from"]
+  entries:
+    - lemma: "ਮੈਂ"
+      key: "main"
+      reading: "maiṁ"
+      ipa: "mɛ̃ː"
+      forms:
+        "to": "ਮੈਨੂੰ"
+        "with": "ਮੇਰੇ ਨਾਲ"
+        "from": "ਮੇਰੇ ਤੋਂ"
+      readings:
+        "to": "mainūṁ"
+        "with": "mere nāl"
+        "from": "mere toṁ"
+      ipas:
+        "to": "mɛːnũː"
+        "with": "meːɾeː naːl"
+        "from": "meːɾeː t̪õː"
+    - lemma: "ਤੂੰ"
+      key: "tu"
+      reading: "tūṁ"
+      ipa: "t̪ũː"
+      forms:
+        "to": "ਤੈਨੂੰ"
+        "with": "ਤੇਰੇ ਨਾਲ"
+        "from": "ਤੇਰੇ ਤੋਂ"
+      readings:
+        "to": "tainūṁ"
+        "with": "tere nāl"
+        "from": "tere toṁ"
+      ipas:
+        "to": "t̪ɛːnũː"
+        "with": "t̪eːɾeː naːl"
+        "from": "t̪eːɾeː t̪õː"
+    - lemma: "ਅਸੀਂ"
+      key: "asi"
+      reading: "asīṁ"
+      ipa: "əsĩː"
+      forms:
+        "to": "ਸਾਨੂੰ"
+        "with": "ਸਾਡੇ ਨਾਲ"
+        "from": "ਸਾਡੇ ਤੋਂ"
+      readings:
+        "to": "sānūṁ"
+        "with": "sāḍe nāl"
+        "from": "sāḍe toṁ"
+      ipas:
+        "to": "saːnũː"
+        "with": "saːɖeː naːl"
+        "from": "saːɖeː t̪õː"
+    - lemma: "ਤੁਸੀਂ"
+      key: "tusi"
+      reading: "tusīṁ"
+      ipa: "t̪ʊsĩː"
+      forms:
+        "to": "ਤੁਹਾਨੂੰ"
+        "with": "ਤੁਹਾਡੇ ਨਾਲ"
+        "from": "ਤੁਹਾਡੇ ਤੋਂ"
+      readings:
+        "to": "tuhānūṁ"
+        "with": "tuhāḍe nāl"
+        "from": "tuhāḍe toṁ"
+      ipas:
+        "to": "t̪ʊaː˥˩nũː"
+        "with": "t̪ʊaː˥˩ɖeː naːl"
+        "from": "t̪ʊaː˥˩ɖeː t̪õː"
+    - lemma: "ਇਹ"
+      key: "ih"
+      reading: "ih"
+      ipa: "eː˥"
+      forms:
+        "to": ["ਇਹਨੂੰ", "ਇਸ ਨੂੰ"]
+        "with": "ਇਸ ਨਾਲ"
+        "from": "ਇਸ ਤੋਂ"
+      readings:
+        "to": ["ihnūṁ", "is nūṁ"]
+        "with": "is nāl"
+        "from": "is toṁ"
+      ipas:
+        "to": "eː˥nũː"
+        "with": "ɪs naːl"
+        "from": "ɪs t̪õː"
+    - lemma: "ਉਹ"
+      key: "uh"
+      reading: "uh"
+      ipa: "oː˥"
+      forms:
+        "to": ["ਉਹਨੂੰ", "ਉਸ ਨੂੰ"]
+        "with": "ਉਸ ਨਾਲ"
+        "from": "ਉਸ ਤੋਂ"
+      readings:
+        "to": ["uhnūṁ", "us nūṁ"]
+        "with": "us nāl"
+        "from": "us toṁ"
+      ipas:
+        "to": "oː˥nũː"
+        "with": "ʊs naːl"
+        "from": "ʊs t̪õː"
+    - lemma: "ਇਹ (plural)"
+      key: "ih-pl"
+      reading: "ih"
+      ipa: "eː˥"
+      forms:
+        "to": "ਇਹਨਾਂ ਨੂੰ"
+        "with": "ਇਹਨਾਂ ਨਾਲ"
+        "from": "ਇਹਨਾਂ ਤੋਂ"
+      readings:
+        "to": "ihnāṁ nūṁ"
+        "with": "ihnāṁ nāl"
+        "from": "ihnāṁ toṁ"
+      ipas:
+        "to": "eː˥nãː nũː"
+        "with": "eː˥nãː naːl"
+        "from": "eː˥nãː t̪õː"
+    - lemma: "ਉਹ (plural)"
+      key: "uh-pl"
+      reading: "uh"
+      ipa: "oː˥"
+      forms:
+        "to": "ਉਹਨਾਂ ਨੂੰ"
+        "with": "ਉਹਨਾਂ ਨਾਲ"
+        "from": "ਉਹਨਾਂ ਤੋਂ"
+      readings:
+        "to": "uhnāṁ nūṁ"
+        "with": "uhnāṁ nāl"
+        "from": "uhnāṁ toṁ"
+      ipas:
+        "to": "oː˥nãː nũː"
+        "with": "oː˥nãː naːl"
+        "from": "oː˥nãː t̪õː"

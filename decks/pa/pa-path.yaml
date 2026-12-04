@@ -218,152 +218,194 @@ units:
   # postpositions first, then pronoun and verb forms.
   # pa-grammar-nouns: the plural and the oblique, ਮੁੰਡਾ (muṇḍā) → ਮੁੰਡੇ
   # (muṇḍe) → ਮੁੰਡਿਆਂ (muṇḍiā̃), as a step of its own (the scheme).
-  - planned: { id: "pa-grammar-nouns", grammar: ["plural", "oblique"], words: 0 }
+  - decks: ["pa-grammar-noun-forms", "pa-grammar-nouns-sentences"]
+    words: 0
+    grammar: ["plural", "oblique"]
     listening_passages:
       - { id: "one-boy-two-boys", text: { "en": "Counting children in a playground: one boy, two boys, to the boys" } }
     reading_passages:
       - { id: "class-list", text: { "en": "A class list of boys and girls" } }
-  - planned: { id: "pa-grammar-postpositions", grammar: ["postpositions", "genitive", "synthetic-cases"], words: 6 }
+  - decks: ["pa-grammar-postpositions", "pa-grammar-genitive", "pa-grammar-synthetic-cases", "pa-grammar-postpositions-sentences"]
+    words: 8
+    grammar: ["postpositions", "genitive", "synthetic-cases"]
     listening_passages:
       - { id: "from-home-to-school", text: { "en": "A child says where they go from home, with whom, and whose bag it is" } }
     reading_passages:
       - { id: "route-note", text: { "en": "A note on how to reach a house: from the bus stop, near the gurdwara, in the lane" } }
-  - planned: { id: "pa-grammar-conjunctions", grammar: "conjunctions", words: 8 }
+  - decks: ["pa-grammar-conjunctions", "pa-grammar-conjunctions-sentences"]
+    words: 8
+    grammar: ["conjunctions"]
     listening_passages:
       - { id: "this-and-that", text: { "en": "Choosing this or that, and saying but and so" } }
     reading_passages:
       - { id: "two-plans", text: { "en": "A note with two plans joined by and, or and but" } }
-  # pa-grammar-possessives joins this unit.
-  - planned: { id: "pa-grammar-pronouns", grammar: ["pronouns", "possessives"], words: 0 }
+  - decks: ["pa-grammar-pronouns", "pa-grammar-possessives", "pa-grammar-pronouns-sentences"]
+    words: 0
+    grammar: ["pronouns", "possessives"]
     listening_passages:
       - { id: "whose-is-it", text: { "en": "Asking whose things are whose: mine, yours, ours" } }
     reading_passages:
       - { id: "we-and-you", text: { "en": "A message to a group: we, you and they" } }
-  - planned: { id: "pa-grammar-be", grammar: "be", words: 0 }
+  - decks: ["pa-grammar-be", "pa-grammar-be-sentences"]
+    words: 0
+    grammar: ["be"]
     listening_passages:
       - { id: "who-and-where", text: { "en": "Saying who someone is and where they are" } }
     reading_passages:
       - { id: "is-there", text: { "en": "A note: what there is at home and what there is not" } }
-  - planned: { id: "pa-grammar-present", grammar: "present", words: 0 }
+  - decks: ["pa-grammar-present", "pa-grammar-present-sentences"]
+    words: 0
+    grammar: ["present-first", "present-second", "present-third", "present-plural"]
     listening_passages:
       - { id: "every-day", text: { "en": "A farmer says what he does every day, and his daughter what she does" } }
     reading_passages:
       - { id: "weekly-routine", text: { "en": "A weekly routine pinned to a wall" } }
-  # pa-grammar-adjectives joins this unit.
-  - planned: { id: "pa-grammar-gender-agreement", grammar: ["gender-agreement", "adjectives"], words: 0 }
+  - decks: ["pa-grammar-adjective-forms", "pa-grammar-gender-agreement-sentences"]
+    words: 0
+    grammar: ["gender-agreement", "adjectives"]
     listening_passages:
       - { id: "good-boy-good-girl", text: { "en": "Describing a boy, a girl and their friends: how the endings change" } }
     reading_passages:
       - { id: "for-sale-note", text: { "en": "A note describing things for sale: a big table, a small chair" } }
-  - planned: { id: "pa-grammar-demonstratives", grammar: "demonstratives", words: 0 }
+  - decks: ["pa-grammar-demonstratives", "pa-grammar-demonstratives-sentences"]
+    words: 0
+    grammar: ["demonstratives"]
     listening_passages:
       - { id: "this-one-that-one", text: { "en": "Pointing at things: this one, that one, which one" } }
     reading_passages:
       - { id: "shop-labels", text: { "en": "Labels in a shop: this here, that there" } }
   # 6. Sentences, each after its words and rules; then the other A1
   # themes, each its words, its rules, then its sentences.
-  - planned: { id: "pa-numbers-big", theme: "numbers-big", words: 83 }
+  - decks: ["pa-numbers-big", "*"]
+    words: 84
     listening_passages:
       - { id: "how-much-is-it", text: { "en": "Prices said aloud at a stall" } }
     reading_passages:
       - { id: "bill", text: { "en": "A shop bill with its total" } }
   # pa-food-sentences joins this unit.
-  - planned: { id: "pa-food", theme: "food", words: 59 }
+  - decks: ["pa-food", "*"]
+    words: 64
     listening_passages:
       - { id: "at-the-dhaba", text: { "en": "Ordering a meal at a roadside dhaba" } }
     reading_passages:
       - { id: "menu-card", text: { "en": "A dhaba's menu card with dishes and prices" } }
   # pa-grammar-needs follows this unit.
-  - planned: { id: "pa-groceries", theme: "groceries", words: 15 }
+  - decks: ["pa-groceries", "*"]
+    words: 15
     listening_passages:
       - { id: "what-we-need", text: { "en": "Two people say what they need from the shop" } }
     reading_passages:
       - { id: "grocery-list", text: { "en": "A grocery list" } }
-  - planned: { id: "pa-grammar-needs", grammar: "needs" }
+  - decks: ["pa-grammar-needs", "pa-grammar-needs-sentences"]
+    words: 0
+    grammar: ["needs"]
     listening_passages:
       - { id: "needs-heard", text: { "en": "A short exchange that uses needs, after the groceries unit" } }
     reading_passages:
       - { id: "needs-read", text: { "en": "A short text that uses needs, after the groceries unit" } }
-  - planned: { id: "pa-market", theme: "market", words: 9 }
+  - decks: ["pa-market", "*"]
+    words: 9
     listening_passages:
       - { id: "at-the-market", text: { "en": "Buying vegetables at a market" } }
     reading_passages:
       - { id: "market-board", text: { "en": "A market stall's board" } }
-  - planned: { id: "pa-grammar-questions", grammar: "questions", words: 0 }
+  - decks: ["pa-grammar-questions", "pa-grammar-questions-sentences"]
+    words: 0
+    grammar: ["questions"]
     listening_passages:
       - { id: "asking-the-way", text: { "en": "Asking a stranger short questions" } }
     reading_passages:
       - { id: "a-form-to-fill", text: { "en": "A short form: name, age and where you live" } }
-  - planned: { id: "pa-grammar-likes", grammar: "likes", words: 3 }
+  - decks: ["pa-grammar-likes", "pa-grammar-likes-sentences"]
+    words: 3
+    grammar: ["likes"]
     listening_passages:
       - { id: "what-do-you-like", text: { "en": "Friends say what they like and do not like" } }
     reading_passages:
       - { id: "likes-poll", text: { "en": "A poll of favourite foods" } }
   # pa-pronouns-sentences, pa-verbs-sentences and pa-nouns-sentences join
   # this unit.
-  - planned: { id: "pa-grammar-sentences", grammar: "sentences", words: 0 }
+  - decks: ["pa-grammar-sentences"]
+    words: 0
+    grammar: ["sentences"]
     listening_passages:
       - { id: "introducing-friends", text: { "en": "Introducing two friends: who is who, he and she" } }
     reading_passages:
       - { id: "a-short-diary", text: { "en": "A few lines about a day: who did what, and where" } }
-  - planned: { id: "pa-grammar-differences", grammar: "differences", words: 0 }
+  - decks: ["pa-grammar-differences"]
+    words: 0
+    grammar: ["differences"]
     listening_passages:
       - { id: "easy-to-mix-up", text: { "en": "Two words that are easy to mix up, each said in a sentence" } }
     reading_passages:
       - { id: "mix-up-note", text: { "en": "A note in which one word is used in its two senses" } }
   # pa-grammar-continuous follows this unit.
-  - planned: { id: "pa-directions", theme: "directions", words: 12 }
+  - decks: ["pa-directions", "*"]
+    words: 12
     listening_passages:
       - { id: "turn-left", text: { "en": "Directions to a gurdwara: left, right and straight on" } }
     reading_passages:
       - { id: "street-signs", text: { "en": "Street signs and an arrow board" } }
-  - planned: { id: "pa-grammar-continuous", grammar: "continuous" }
+  - decks: ["pa-grammar-continuous", "pa-grammar-continuous-sentences"]
+    words: 0
+    grammar: ["continuous"]
     listening_passages:
       - { id: "continuous-heard", text: { "en": "A short exchange that uses continuous, after the directions unit" } }
     reading_passages:
       - { id: "continuous-read", text: { "en": "A short text that uses continuous, after the directions unit" } }
-  - planned: { id: "pa-transport", theme: "transport", words: 8 }
+  - decks: ["pa-transport", "*"]
+    words: 9
     listening_passages:
       - { id: "auto-fare", text: { "en": "Agreeing a fare with an auto driver" } }
     reading_passages:
       - { id: "bus-board", text: { "en": "The destination board on a bus" } }
-  - planned: { id: "pa-body", theme: "body", words: 35 }
+  - decks: ["pa-body", "*"]
+    words: 39
     listening_passages:
       - { id: "at-the-doctors", text: { "en": "Telling a doctor where it hurts" } }
     reading_passages:
       - { id: "stretching-chart", text: { "en": "A chart of simple morning stretches" } }
-  - planned: { id: "pa-places", theme: "places", words: 45 }
+  - decks: ["pa-places", "*"]
+    words: 41
     listening_passages:
       - { id: "walk-to-the-market", text: { "en": "A neighbour names the places you pass on the way to the market" } }
     reading_passages:
       - { id: "map-labels", text: { "en": "Labels on a simple town map: pharmacy, school, bank, gurdwara" } }
-  - planned: { id: "pa-things", theme: "things", words: 32 }
+  - decks: ["pa-things", "*"]
+    words: 32
     listening_passages:
       - { id: "packing-for-a-trip", text: { "en": "Two people pack a bag for a trip to the hills" } }
     reading_passages:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
   # pa-things-sentences and pa-more-verbs-sentences join this unit.
-  - planned: { id: "pa-home", theme: "home", words: 21 }
+  - decks: ["pa-home", "*"]
+    words: 21
     listening_passages:
       - { id: "a-house-in-the-village", text: { "en": "Someone shows a visitor round a house in the village" } }
     reading_passages:
       - { id: "house-rules", text: { "en": "A short list of house rules" } }
-  - planned: { id: "pa-grammar-articles", grammar: "articles", words: 0 }
+  - decks: ["pa-grammar-articles"]
+    words: 0
+    grammar: ["articles"]
     listening_passages:
       - { id: "a-dog-the-dog", text: { "en": "Telling a story about a dog: one dog, then that dog" } }
     reading_passages:
       - { id: "small-ads", text: { "en": "Small adverts: a bicycle for sale, a room to let" } }
-  - planned: { id: "pa-clothes", theme: "clothes", words: 26 }
+  - decks: ["pa-clothes", "*"]
+    words: 29
     listening_passages:
       - { id: "choosing-a-suit", text: { "en": "Choosing a colour and a size for a salwar suit" } }
     reading_passages:
       - { id: "shop-offer-sign", text: { "en": "A clothes shop's sign with its offers" } }
-  - planned: { id: "pa-animals", theme: "animals", words: 26 }
+  - decks: ["pa-animals", "*"]
+    words: 30
     listening_passages:
       - { id: "village-visit", text: { "en": "A child names the animals seen on a visit to a village" } }
     reading_passages:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
-  - planned: { id: "pa-grammar-future", grammar: "future", words: 0 }
+  - decks: ["pa-grammar-future", "pa-grammar-future-sentences"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "tomorrows-plans", text: { "en": "A brother and a sister say what each will do tomorrow" } }
     reading_passages:
