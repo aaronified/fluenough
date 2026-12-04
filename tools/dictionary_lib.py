@@ -186,6 +186,21 @@ def reading_keys(reading: str, cfg: dict) -> list[str]:
     return list(dict.fromkeys([fold(reading, cfg), plain]))
 
 
+def other_script_keys(spellings: list[str], cfg: dict) -> list[str]:
+    """The search keys of an entry's other-script spellings `hf`: each spelling
+    as the language folds text, and with its combining marks removed (NFD, drop
+    category Mn, NFC), so the unpointed `\u067e\u0627\u0646\u06cc` finds the entry whose
+    spelling is pointed `\u067e\u064e\u0627\u0646\u0650\u06cc`. Where marks are stripped anyway the two
+    are one key. Headword keys are not touched: an Indic matra is a letter."""
+    out: list[str] = []
+    for x in spellings:
+        k = fold(x, cfg)
+        plain = unicodedata.normalize("NFC", "".join(
+            c for c in unicodedata.normalize("NFD", k) if unicodedata.category(c) != "Mn"))
+        out.extend([k, plain])
+    return list(dict.fromkeys(out))
+
+
 def words(text: str, lower: bool = True) -> list[str]:
     """The lower-case words of [text]: runs of letters and of the combining
     marks that belong to them. In the Indic scripts the vowel signs, the virama

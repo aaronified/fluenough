@@ -956,5 +956,60 @@ class ScriptFormsTest(unittest.TestCase):
                 dl.check_config(self.cfg_with(bad), "test")
 
 
+class OtherScriptKeysTest(unittest.TestCase):
+    """`hf` spellings are indexed as written and with their combining marks
+    removed, for a language whose `strip_marks` is false (Hindustani)."""
+
+    POINTED = "\u067e\u064e\u0627\u0646\u0650\u06cc"
+    PLAIN = "\u067e\u0627\u0646\u06cc"
+
+    def cfg_keep_marks(self):
+        cfg = copy.deepcopy(dl.load_config("es"))
+        cfg["search"]["strip_marks"] = False
+        cfg["checks"] = []
+        return cfg
+
+    def build(self, tmp: Path, cfg: dict, hf: list[str] | None):
+        entries, _ = dc.convert(cfg, lean())
+        entries, _ = dn.normalise(cfg, entries)
+        target = next(e for e in entries if e["h"] == "casa")
+        if hf is not None:
+            target["hf"] = hf
+        manifest, _ = db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-10-30"}}}, tmp / "p")
+        return dp.Pack(tmp / "p"), manifest
+
+    def test_the_keys_are_as_written_and_without_marks(self):
+        cfg = self.cfg_keep_marks()
+        self.assertEqual(dl.other_script_keys([self.POINTED], cfg), [self.POINTED, self.PLAIN])
+        self.assertEqual(dl.other_script_keys([self.PLAIN], cfg), [self.PLAIN])
+        self.assertEqual(dl.other_script_keys([], cfg), [])
+        # Where marks are stripped anyway the two are one key.
+        self.assertEqual(dl.other_script_keys([self.POINTED], dl.load_config("es")), [self.PLAIN])
+
+    def test_a_pointed_spelling_is_found_by_the_unpointed_and_the_pointed_query(self):
+        with tempfile.TemporaryDirectory() as d:
+            pack, _ = self.build(Path(d), self.cfg_keep_marks(), [self.POINTED])
+            for q in (self.PLAIN, self.POINTED):
+                ids = {pack.entry(r["n"])["id"] for r in pack.lookup(q) if r["via"] == "h"}
+                self.assertIn("casa#noun", ids)
+
+    def test_nothing_changes_without_hf(self):
+        cfg = self.cfg_keep_marks()
+        with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+            pack, without = self.build(Path(d1), cfg, None)
+            _, with_hf = self.build(Path(d2), cfg, [self.POINTED])
+            self.assertEqual(pack.lookup(self.PLAIN), [])
+            # The spelling adds exactly its two keys; no entry's keys change.
+            self.assertEqual(with_hf["counts"]["index_keys"], without["counts"]["index_keys"] + 2)
+            self.assertEqual(with_hf["counts"]["entries"], without["counts"]["entries"])
+
+    def test_the_validator_agrees_with_the_build(self):
+        cfg = self.cfg_keep_marks()
+        with tempfile.TemporaryDirectory() as d:
+            self.build(Path(d), cfg, [self.POINTED])
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
+
+
 if __name__ == "__main__":
     unittest.main()
