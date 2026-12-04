@@ -1,0 +1,38 @@
+schema: 1
+id: "ar-en-grammar-gender-agreement"
+kind: "layer"
+core: "ar-grammar-gender-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Masculine and feminine"
+license: "CC-BY-SA-4.0"
+description: "21 pairs of words that show masculine and feminine in Arabic: adjectives, nouns for people, and the words this, he or she and you. Most feminine words add the ending ة (tāʾ marbūṭa), said -a; an adjective takes the gender of the noun it describes. Taken from Wikipedia's page on Arabic grammar and the words' Wiktionary entries. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Masculine and feminine"
+  slot_name: "form"
+  slots:
+    "masculine": "the masculine form"
+    "feminine": "the feminine form"
+  entries:
+    "jadid": "جديد (jadīd) is new for a masculine noun; the feminine adds ة (tāʾ marbūṭa), said -a: جديدة (jadīda)"
+    "qadim": "قديم (qadīm) is old for a masculine noun; the feminine is قديمة (qadīma)"
+    "kabir": "كبير (kabīr) is big for a masculine noun; the feminine is كبيرة (kabīra)"
+    "saghir": "صغير (ṣaghīr) is small for a masculine noun; the feminine is صغيرة (ṣaghīra)"
+    "jamil": "جميل (jamīl) is beautiful for a masculine noun; the feminine is جميلة (jamīla)"
+    "said": "سعيد (saʿīd) is happy, said of a man; the feminine is سعيدة (saʿīda)"
+    "mashghul": "مشغول (mashghūl) is busy, said of a man; the feminine is مشغولة (mashghūla)"
+    "jayyid": "جيد (jayyid) is good for a masculine noun, a word of the first-words deck; the feminine is جيدة (jayyida)"
+    "barid": "بارد (bārid) is cold for a masculine noun; the feminine is باردة (bārida)"
+    "harr": "حار (ḥārr) is hot for a masculine noun, with a doubled r; the feminine is حارة (ḥārra), also with the doubled r"
+    "talib": "طالب (ṭālib) is a male student; the feminine طالبة (ṭāliba) is a female student"
+    "muallim": "معلم (muʿallim) is a male teacher; the feminine معلمة (muʿallima) is a female teacher"
+    "sadiq": "صديق (ṣadīq) is a male friend; the feminine صديقة (ṣadīqa) is a female friend"
+    "katib": "كاتب (kātib) is a male writer; the feminine كاتبة (kātiba) is a female writer"
+    "tabib": "طبيب (ṭabīb) is a male doctor; the feminine طبيبة (ṭabība) is a female doctor"
+    "malik": "ملك (malik) is a king; the feminine ملكة (malika) is a queen"
+    "ibn": "ابن (ibn) is a son; the feminine ابنة (ibna) is a daughter"
+    "akh": "أخ (akh) is a brother and أخت (ukht) is a sister: not a plain -a ending, but a different stem for the feminine, and its ending ت (tāʾ) is said -t, unlike the tāʾ marbūṭa, which is said -a."
+    "hadha": "هذا (hādhā) is this before a masculine word and هذه (hādhihi) is this before a feminine word"
+    "huwa": "هو (huwa) is he and هي (hiya) is she"
+    "anta": "أنتَ (anta) is you to a man and أنتِ (anti) is you to a woman; the two are spelled the same, أنت (anta, anti), and only the short final vowel tells them apart"
+  notes: "Every Arabic noun is masculine or feminine, and an adjective, a demonstrative and a verb take the gender of their noun. Most feminine words end in ة (tāʾ marbūṭa), said -a, and the feminine of a word for a person or an adjective is made by adding it: طالب (ṭālib) becomes طالبة (ṭāliba). Some feminine nouns have no ending, such as شمس (shams, sun), and a few words have a different stem for each gender, such as أخ (akh, brother) and أخت (ukht, sister). The word you has two forms, أنتَ (anta) and أنتِ (anti), spelled the same without the vowel marks."

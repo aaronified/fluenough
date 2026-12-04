@@ -1,0 +1,284 @@
+# Unit 19 grammar topic gender-agreement. Sources read: en.wikipedia.org 'Arabic grammar' (gender: the feminine ending ة, adjectives agree with their noun) and the en.wiktionary.org entries of the words (the feminine form of each checked against the kaikki dump). The forms are the unvowelled spelling, read as the pausal reading says; the pronoun row أنتَ أنتِ carries its vowel marks because the unmarked spelling is the same for both.
+schema: 1
+id: "ar-grammar-gender-agreement"
+part: "core"
+kind: "grammar"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["masculine", "feminine"]
+  entries:
+    - lemma: "جديد"
+      key: "jadid"
+      reading: "jadīd"
+      ipa: "dʒadiːd"
+      forms:
+        "masculine": "جديد"
+        "feminine": "جديدة"
+      readings:
+        "masculine": "jadīd"
+        "feminine": "jadīda"
+      ipas:
+        "masculine": "dʒadiːd"
+        "feminine": "dʒadiːda"
+    - lemma: "قديم"
+      key: "qadim"
+      reading: "qadīm"
+      ipa: "qadiːm"
+      forms:
+        "masculine": "قديم"
+        "feminine": "قديمة"
+      readings:
+        "masculine": "qadīm"
+        "feminine": "qadīma"
+      ipas:
+        "masculine": "qadiːm"
+        "feminine": "qadiːma"
+    - lemma: "كبير"
+      key: "kabir"
+      reading: "kabīr"
+      ipa: "kabiːr"
+      forms:
+        "masculine": "كبير"
+        "feminine": "كبيرة"
+      readings:
+        "masculine": "kabīr"
+        "feminine": "kabīra"
+      ipas:
+        "masculine": "kabiːr"
+        "feminine": "kabiːra"
+    - lemma: "صغير"
+      key: "saghir"
+      reading: "ṣaghīr"
+      ipa: "sˤaɣiːr"
+      forms:
+        "masculine": "صغير"
+        "feminine": "صغيرة"
+      readings:
+        "masculine": "ṣaghīr"
+        "feminine": "ṣaghīra"
+      ipas:
+        "masculine": "sˤaɣiːr"
+        "feminine": "sˤaɣiːra"
+    - lemma: "جميل"
+      key: "jamil"
+      reading: "jamīl"
+      ipa: "dʒamiːl"
+      forms:
+        "masculine": "جميل"
+        "feminine": "جميلة"
+      readings:
+        "masculine": "jamīl"
+        "feminine": "jamīla"
+      ipas:
+        "masculine": "dʒamiːl"
+        "feminine": "dʒamiːla"
+    - lemma: "سعيد"
+      key: "said"
+      reading: "saʿīd"
+      ipa: "saʕiːd"
+      forms:
+        "masculine": "سعيد"
+        "feminine": "سعيدة"
+      readings:
+        "masculine": "saʿīd"
+        "feminine": "saʿīda"
+      ipas:
+        "masculine": "saʕiːd"
+        "feminine": "saʕiːda"
+    - lemma: "مشغول"
+      key: "mashghul"
+      reading: "mashghūl"
+      ipa: "maʃɣuːl"
+      forms:
+        "masculine": "مشغول"
+        "feminine": "مشغولة"
+      readings:
+        "masculine": "mashghūl"
+        "feminine": "mashghūla"
+      ipas:
+        "masculine": "maʃɣuːl"
+        "feminine": "maʃɣuːla"
+    - lemma: "جيد"
+      key: "jayyid"
+      reading: "jayyid"
+      ipa: "dʒajjid"
+      forms:
+        "masculine": "جيد"
+        "feminine": "جيدة"
+      readings:
+        "masculine": "jayyid"
+        "feminine": "jayyida"
+      ipas:
+        "masculine": "dʒajjid"
+        "feminine": "dʒajjida"
+    - lemma: "بارد"
+      key: "barid"
+      reading: "bārid"
+      ipa: "baːrid"
+      forms:
+        "masculine": "بارد"
+        "feminine": "باردة"
+      readings:
+        "masculine": "bārid"
+        "feminine": "bārida"
+      ipas:
+        "masculine": "baːrid"
+        "feminine": "baːrida"
+    - lemma: "حار"
+      key: "harr"
+      reading: "ḥārr"
+      ipa: "ħaːrr"
+      forms:
+        "masculine": "حار"
+        "feminine": "حارة"
+      readings:
+        "masculine": "ḥārr"
+        "feminine": "ḥārra"
+      ipas:
+        "masculine": "ħaːrr"
+        "feminine": "ħaːrra"
+    - lemma: "طالب"
+      key: "talib"
+      reading: "ṭālib"
+      ipa: "tˤaːlib"
+      forms:
+        "masculine": "طالب"
+        "feminine": "طالبة"
+      readings:
+        "masculine": "ṭālib"
+        "feminine": "ṭāliba"
+      ipas:
+        "masculine": "tˤaːlib"
+        "feminine": "tˤaːliba"
+    - lemma: "معلم"
+      key: "muallim"
+      reading: "muʿallim"
+      ipa: "muʕallim"
+      forms:
+        "masculine": "معلم"
+        "feminine": "معلمة"
+      readings:
+        "masculine": "muʿallim"
+        "feminine": "muʿallima"
+      ipas:
+        "masculine": "muʕallim"
+        "feminine": "muʕallima"
+    - lemma: "صديق"
+      key: "sadiq"
+      reading: "ṣadīq"
+      ipa: "sˤadiːq"
+      forms:
+        "masculine": "صديق"
+        "feminine": "صديقة"
+      readings:
+        "masculine": "ṣadīq"
+        "feminine": "ṣadīqa"
+      ipas:
+        "masculine": "sˤadiːq"
+        "feminine": "sˤadiːqa"
+    - lemma: "كاتب"
+      key: "katib"
+      reading: "kātib"
+      ipa: "kaːtib"
+      forms:
+        "masculine": "كاتب"
+        "feminine": "كاتبة"
+      readings:
+        "masculine": "kātib"
+        "feminine": "kātiba"
+      ipas:
+        "masculine": "kaːtib"
+        "feminine": "kaːtiba"
+    - lemma: "طبيب"
+      key: "tabib"
+      reading: "ṭabīb"
+      ipa: "tˤabiːb"
+      forms:
+        "masculine": "طبيب"
+        "feminine": "طبيبة"
+      readings:
+        "masculine": "ṭabīb"
+        "feminine": "ṭabība"
+      ipas:
+        "masculine": "tˤabiːb"
+        "feminine": "tˤabiːba"
+    - lemma: "ملك"
+      key: "malik"
+      reading: "malik"
+      ipa: "malik"
+      forms:
+        "masculine": "ملك"
+        "feminine": "ملكة"
+      readings:
+        "masculine": "malik"
+        "feminine": "malika"
+      ipas:
+        "masculine": "malik"
+        "feminine": "malika"
+    - lemma: "ابن"
+      key: "ibn"
+      reading: "ibn"
+      ipa: "ʔibn"
+      forms:
+        "masculine": "ابن"
+        "feminine": "ابنة"
+      readings:
+        "masculine": "ibn"
+        "feminine": "ibna"
+      ipas:
+        "masculine": "ʔibn"
+        "feminine": "ʔibna"
+    - lemma: "أخ"
+      key: "akh"
+      reading: "akh"
+      ipa: "ʔax"
+      forms:
+        "masculine": "أخ"
+        "feminine": "أخت"
+      readings:
+        "masculine": "akh"
+        "feminine": "ukht"
+      ipas:
+        "masculine": "ʔax"
+        "feminine": "ʔuxt"
+    - lemma: "هذا"
+      key: "hadha"
+      reading: "hādhā"
+      ipa: "haːðaː"
+      forms:
+        "masculine": "هذا"
+        "feminine": "هذه"
+      readings:
+        "masculine": "hādhā"
+        "feminine": "hādhihi"
+      ipas:
+        "masculine": "haːðaː"
+        "feminine": "haːðihi"
+    - lemma: "هو"
+      key: "huwa"
+      reading: "huwa"
+      ipa: "huwa"
+      forms:
+        "masculine": "هو"
+        "feminine": "هي"
+      readings:
+        "masculine": "huwa"
+        "feminine": "hiya"
+      ipas:
+        "masculine": "huwa"
+        "feminine": "hija"
+    - lemma: "أنتَ"
+      key: "anta"
+      reading: "anta"
+      ipa: "ʔanta"
+      forms:
+        "masculine": "أنتَ"
+        "feminine": "أنتِ"
+      readings:
+        "masculine": "anta"
+        "feminine": "anti"
+      ipas:
+        "masculine": "ʔanta"
+        "feminine": "ʔanti"

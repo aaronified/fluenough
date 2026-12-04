@@ -1,0 +1,38 @@
+# Review queue: Arabic (ar)
+
+Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| course-wide | all new units | reading | Readings are pausal MSA without case or mood endings (kitāb, aktub, taktubūn), a ta marbuta is -a, accusative tanwin stays (jadīdan); the older phrasebook readings keep endings (lā afhamu, tatakallamu, ismuka); confirm the pausal choice | AR-100 | 2026-12-04 |
+| course-wide | all new units | ipa | IPA comes from the ar engine, not by hand: no stress, no vowel darkening near emphatics, a glottal stop before every vowel-initial word; the older phrasebook and first-words cards still carry hand-written IPA | AR-100 | 2026-12-04 |
+| course-wide | new sentences decks | example | Sentences are composed from fixed frames (hādhā X jayyid, ayna al-X?) so that they use only taught words; some are odd (this is a good hope, this is a good camel) | AR-100 | 2026-12-04 |
+| unit-level | ar-script-letters (ar-0300 to ar-0327) | reading | A consonant letter reads as the consonant plus a (ba, ta); the letter's name is in the English layer; confirm the scheme | AR-100 | 2026-12-04 |
+| ar-0300 | ar-script-letters | ipa | Alif reads ā and the engine gives ʔaː (a vowel-initial word gets a glottal stop); the same for آ (ar-0380) | AR-100 | 2026-12-04 |
+| ar-0303 | ar-script-letters | note | The note says th is often said t or s in Cairo and Damascus; check | AR-100 | 2026-12-04 |
+| ar-0320 | ar-script-letters | note | The note says qāf is a glottal stop in Cairo and Damascus and g in the Gulf; check | AR-100 | 2026-12-04 |
+| ar-0357 | ar-script-letter-forms | note | Shapes of ع غ in the middle and of ف ق at the end are described from the standard Naskh form; fonts differ | AR-100 | 2026-12-04 |
+| ar-0368 | ar-script-letter-forms | reading | The lām-alif ligature reads lā, the same as the word لا (ar-0002); check that a ligature card is useful | AR-100 | 2026-12-04 |
+| ar-0389 | ar-script-vowel-marks | reading | The tanwin cards (ar-0389 to ar-0391) read -an, -un, -in although the course reads without case endings; check the note is clear | AR-100 | 2026-12-04 |
+| ar-0393 | ar-script-vowel-marks | note | Hamza seat rules are stated loosely (usually u next to wāw); the full rules are for a later unit | AR-100 | 2026-12-04 |
+| ar-0398 | ar-script-vowel-marks | note | The note says alif maqṣūra and yāʾ look alike at the end in Egyptian printing; check | AR-100 | 2026-12-04 |
+| ar-0422 | ar-sound-differences | note | The example أين الكلب؟ and the note on قلب/كلب assume qāf is q; Cairo and Damascus say a glottal stop | AR-100 | 2026-12-04 |
+| ar-0423 | ar-sound-differences | meaning | عين is glossed eye (spring in the note); the feminine gender of body parts is stated as a tendency | AR-100 | 2026-12-04 |
+| ar-0426 | ar-sound-differences | note | The note says bread is عيش in Egypt; check it is not misleading for a learner | AR-100 | 2026-12-04 |
+| ar-0429 | ar-sound-differences | meaning | تين is a collective noun glossed fig; figs, gender m | AR-100 | 2026-12-04 |
+| ar-0431 | ar-sound-differences | note | ذهب is gold; the same spelling is the verb dhahaba (went); the note says only the vowels tell them apart | AR-100 | 2026-12-04 |
+| ar-0433 | ar-sound-differences | meaning | ضيف gender m (Wiktionary: m or f); check | AR-100 | 2026-12-04 |
+| ar-0435 | ar-sound-differences | meaning | أمل gender m (Wiktionary also lists it as a feminine name); check | AR-100 | 2026-12-04 |
+| ar-0438 | ar-sound-differences | ipa | حل is read ḥall with a doubled l, the shadda being unwritten in plain text; the same for ظل (ar-0434) and أم (ar-0445) | AR-100 | 2026-12-04 |
+| ar-0442 | ar-sound-differences | example | هذه شمس and أين الشمس؟ use the sun letter article ash-shams; check the readings | AR-100 | 2026-12-04 |
+| unit-level | ar-grammar-emphatics | unit | ذهب/ظل is not a minimal pair; درس/ضرس (dars, ḍirs) differ in the vowel too; check the pairs are fair | AR-100 | 2026-12-04 |
+| unit-level | ar-grammar-root-and-pattern | unit | Some cells use rarer participles (maʿmūl, maskūn, fātiḥ, maqrūʾ); check each is a word a learner should meet | AR-100 | 2026-12-04 |
+| ar-4003 | ar-grammar-root-and-pattern-sentences | example | المكتب مفتوح (the office is open) and أين المعمل؟ (the laboratory): check naturalness | AR-100 | 2026-12-04 |
+| unit-level | ar-grammar-gender-agreement | unit | The pair أخ/أخت is listed with the other pairs, though it has a different stem; the row أنتَ/أنتِ shows the vowel marks the plain spelling lacks | AR-100 | 2026-12-04 |
+| ar-4061 | ar-grammar-gender-agreement-sentences | reading | هل أنت سعيدة؟ reads anti where the spelling is the same as for a man; check the sentence is natural as a question to a woman | AR-100 | 2026-12-04 |
+| unit-level | ar-grammar-nominal-sentences | unit | Negation uses laysa only; the table gives its forms for eight persons, with هنا (here) as the predicate; check lastu/lasta/lasti, lasnā, lastum, laysū | AR-100 | 2026-12-04 |
+| ar-4109 | ar-grammar-nominal-sentences-sentences | note | الكتاب ليس جديداً reads laysa jadīdan; the accusative ending is kept in the pausal reading; check | AR-100 | 2026-12-04 |
+| ar-4115 | ar-grammar-nominal-sentences-sentences | example | لا, أنا مشغول: check naturalness; the comma is the ASCII comma, as in the phrasebook | AR-100 | 2026-12-04 |
+| unit-level | ar-grammar-present-tense | unit | Pausal present forms (aktub, taktubīn, taktubūn) drop the final -u and -a; the dual and the feminine plural are left out at A1; check | AR-100 | 2026-12-04 |
+| ar-4152 | ar-grammar-present-tense-sentences | example | هو يفتح المكتب (he opens the office) is the only object sentence for فتح; check naturalness | AR-100 | 2026-12-04 |
+| ar-4160 | ar-grammar-present-tense-sentences | note | أنت تتكلمين (you speak, to a woman) reads anti; the pronoun is spelled as for a man | AR-100 | 2026-12-04 |
