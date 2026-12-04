@@ -1,0 +1,124 @@
+# The Konkani dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar. Tool data only.
+#
+# Owner, 2026-12-04: the headword is in the language's first script. In
+# assets/languages.yaml `kok` lists devanagari, kannada, malayalam: Devanagari is first.
+# The Wiktionary "Konkani" extract (1,298 records) is Devanagari: 1,280 Devanagari
+# headwords, 2 Kannada-script headwords (skipped, listed by the converter), 4 Latin and
+# 12 affix-like (hyphen) titles (skipped). No Malayalam-script headword or form is in
+# the extract. Goan Konkani `gom` (Latin) has no Wiktionary page and is not built.
+# Each Devanagari noun and verb carries one Kannada-script spelling (a form row tagged
+# `Kannada`, written only in Kannada letters): the source's own, carried as the
+# headword's sourced spelling via `script_forms`, never converted by us. The Latin
+# rows (tagged `Latin`, `romanization`) are not a listed script and are dropped.
+schema: 1
+language: "kok"
+name: "Konkani"
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# No Tatoeba block: downloads.tatoeba.org has no `kok` export (404, checked 2026-12-04),
+# so the pack has Wiktionary's own examples only.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Konkani"
+    url: "https://kaikki.org/dictionary/Konkani/kaikki.org-dictionary-Konkani.jsonl"
+    lang_code: "kok"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Konkani"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns),
+  # `character`, `suffix`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+  # The same safety set as Spanish. The extract also tags a few senses `ethnic`
+  # (always together with `slur`) and `euphemistic` (a bell, to climb: ordinary
+  # words, kept).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # `character` is not dropped: the Kannada spelling row carries it.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  forms_in_script: true
+  script_forms:
+    - {tag: "Kannada", scripts: ["KANNADA"]}
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Devanagari Konkani blocks. Only words whose meaning is certain: the Sanskritic
+  # and loan terms Konkani shares with Marathi and Hindi (sex, intercourse, rape,
+  # prostitute, porn, penis, breast, suicide, condom), and the two vulgar words the
+  # extract itself tags (`झव्चे` to copulate, `फोदो` vulva). Native Konkani
+  # obscenities beyond those two cannot be vouched for by this run. Left out on
+  # purpose (ordinary words in other senses or not certain): लिंग, योनी, गू (tagged
+  # vulgar in the source, so already dropped as a sense, but an everyday child-talk
+  # word), फास, फांसी, नग्न, काम, वीर्य, घाटी (derogatory sense only in one meaning;
+  # also valley).
+  block_words: ["tatoeba"]
+  block_patterns: ["[a-z]", "^tatoeba", "^सेक्स", "^संभोग", "^सम्भोग", "^बलात्कार",
+                   "^आत्महत्या", "^आत्मघात", "^वेश्या", "^देहविक्रय", "^पॉर्न", "^पोर्न",
+                   "^शिश्न", "^स्तन", "^मैथुन", "^हस्तमैथुन", "^लैंगिक", "^कंडोम", "^निरोध$",
+                   "^झव", "^फोद"]
+  block_phrases: []
+  link_tlds: ["in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+# IPA: tools/transcribe.py has no Konkani engine and there is no decks/kok phonetics
+# file (decks/kok has only first-words, phrasebook and path), so the pack carries no
+# IPA. No Latin reading: the dictionary is in the first script only.
+engines:
+  reading: false
+  variety: "Konkani (Devanagari) as Wiktionary writes it"
+checks:
+  - {query: "घर", id: "घर#noun", via: "h"}
+  - {query: "आकाश", id: "आकाश#noun", via: "h"}
+  - {query: "करप", id: "करप#verb", via: "h"}
+  - {query: "लाल", id: "लाल#adj", via: "h"}
+  - {query: "आकाशाक", id: "आकाश#noun", via: "f"}
+  - {query: "house", id: "घर#noun", via: "g"}
+  - {query: "sky", id: "आकाश#noun", via: "g"}
+collation:
+  # Devanagari order, with ळ after ल and the conjuncts left to their letters. Nukta
+  # letters would be base + U+093C (NFC); Konkani headwords here use none.
+  alphabet: ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ए", "ऐ", "ऑ", "ओ", "औ",
+             "ं", "ः", "ँ",
+             "क", "ख", "ग", "घ", "ङ",
+             "च", "छ", "ज", "झ", "ञ",
+             "ट", "ठ", "ड", "ढ", "ण",
+             "त", "थ", "द", "ध", "न",
+             "प", "फ", "ब", "भ", "म",
+             "य", "र", "ल", "ळ", "व", "श", "ष", "स", "ह"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
