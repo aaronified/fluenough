@@ -1,0 +1,657 @@
+schema: 1
+id: "or-family"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-0500"
+    target: "ମା"
+    reading: "mā"
+    ipa: "ma"
+    phonetic: "[ma]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ମା।"
+        reading: "e mo mā."
+        ipa: "e mo ma"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ମା ଘରେ ଅଛନ୍ତି।"
+        reading: "mo mā ghare achanti."
+        ipa: "mo ma ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0501"
+    target: "ବୋଉ"
+    reading: "bou"
+    ipa: "bou"
+    phonetic: "[bou]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ବୋଉ।"
+        reading: "e mo bou."
+        ipa: "e mo bou"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ବୋଉ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo bou ghare achanti."
+        ipa: "mo bou ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0502"
+    target: "ବାପା"
+    reading: "bāpā"
+    ipa: "bapa"
+    phonetic: "[bapa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ବାପା।"
+        reading: "e mo bāpā."
+        ipa: "e mo bapa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ବାପା ଘରେ ଅଛନ୍ତି।"
+        reading: "mo bāpā ghare achanti."
+        ipa: "mo bapa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0503"
+    target: "ଭାଇ"
+    reading: "bhāi"
+    ipa: "bʱai"
+    phonetic: "[bʱai]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଭାଇ।"
+        reading: "e mo bhāi."
+        ipa: "e mo bʱai"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଭାଇ ଘରେ ଅଛି।"
+        reading: "mo bhāi ghare achi."
+        ipa: "mo bʱai ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0504"
+    target: "ଭଉଣୀ"
+    reading: "bhauṇī"
+    ipa: "bʱɔuɳi"
+    phonetic: "[bʱɔuɳi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଭଉଣୀ।"
+        reading: "e mo bhauṇī."
+        ipa: "e mo bʱɔuɳi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଭଉଣୀ ଘରେ ଅଛି।"
+        reading: "mo bhauṇī ghare achi."
+        ipa: "mo bʱɔuɳi ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0505"
+    target: "ପୁଅ"
+    reading: "pua"
+    ipa: "puɔ"
+    phonetic: "[puɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ପୁଅ।"
+        reading: "e mo pua."
+        ipa: "e mo puɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ପୁଅ ଘରେ ଅଛି।"
+        reading: "mo pua ghare achi."
+        ipa: "mo puɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0506"
+    target: "ଝିଅ"
+    reading: "jhia"
+    ipa: "d͡ʒʱiɔ"
+    phonetic: "[d͡ʒʱiɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଝିଅ।"
+        reading: "e mo jhia."
+        ipa: "e mo d͡ʒʱiɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଝିଅ ଘରେ ଅଛି।"
+        reading: "mo jhia ghare achi."
+        ipa: "mo d͡ʒʱiɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0507"
+    target: "ସ୍ୱାମୀ"
+    reading: "swāmī"
+    ipa: "swami"
+    phonetic: "[swami]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ସ୍ୱାମୀ।"
+        reading: "e mo swāmī."
+        ipa: "e mo swami"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ସ୍ୱାମୀ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo swāmī ghare achanti."
+        ipa: "mo swami ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0508"
+    target: "ସ୍ତ୍ରୀ"
+    reading: "strī"
+    ipa: "st̪ɾi"
+    phonetic: "[st̪ɾi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ସ୍ତ୍ରୀ।"
+        reading: "e mo strī."
+        ipa: "e mo st̪ɾi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ସ୍ତ୍ରୀ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo strī ghare achanti."
+        ipa: "mo st̪ɾi ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0509"
+    target: "ପତ୍ନୀ"
+    reading: "patnī"
+    ipa: "pɔt̪n̪i"
+    phonetic: "[pɔt̪n̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ପତ୍ନୀ।"
+        reading: "e mo patnī."
+        ipa: "e mo pɔt̪n̪i"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ପତ୍ନୀ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo patnī ghare achanti."
+        ipa: "mo pɔt̪n̪i ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0510"
+    target: "ପରିବାର"
+    reading: "paribāra"
+    ipa: "pɔɾibaɾɔ"
+    phonetic: "[pɔɾibaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ପରିବାର।"
+        reading: "e mo paribāra."
+        ipa: "e mo pɔɾibaɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ପରିବାର ବଡ଼।"
+        reading: "mo paribāra baṛa."
+        ipa: "mo pɔɾibaɾɔ bɔɽɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-0511"
+    target: "ପିଲା"
+    reading: "pilā"
+    ipa: "pila"
+    phonetic: "[pila]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ପିଲା।"
+        reading: "e mo pilā."
+        ipa: "e mo pila"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ପିଲା ଘରେ ଅଛି।"
+        reading: "mo pilā ghare achi."
+        ipa: "mo pila ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0512"
+    target: "ଆଈ"
+    reading: "āī"
+    ipa: "ai"
+    phonetic: "[ai]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଆଈ।"
+        reading: "e mo āī."
+        ipa: "e mo ai"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଆଈ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo āī ghare achanti."
+        ipa: "mo ai ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0513"
+    target: "ଅଜା"
+    reading: "ajā"
+    ipa: "ɔd͡ʒa"
+    phonetic: "[ɔd͡ʒa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଅଜା।"
+        reading: "e mo ajā."
+        ipa: "e mo ɔd͡ʒa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଅଜା ଘରେ ଅଛନ୍ତି।"
+        reading: "mo ajā ghare achanti."
+        ipa: "mo ɔd͡ʒa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0514"
+    target: "ଜେଜେବାପା"
+    reading: "jejebāpā"
+    ipa: "d͡ʒed͡ʒebapa"
+    phonetic: "[d͡ʒed͡ʒebapa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଜେଜେବାପା।"
+        reading: "e mo jejebāpā."
+        ipa: "e mo d͡ʒed͡ʒebapa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଜେଜେବାପା ଘରେ ଅଛନ୍ତି।"
+        reading: "mo jejebāpā ghare achanti."
+        ipa: "mo d͡ʒed͡ʒebapa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0515"
+    target: "ନାତି"
+    reading: "nāti"
+    ipa: "n̪at̪i"
+    phonetic: "[n̪at̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ନାତି।"
+        reading: "e mo nāti."
+        ipa: "e mo n̪at̪i"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ନାତି ଘରେ ଅଛି।"
+        reading: "mo nāti ghare achi."
+        ipa: "mo n̪at̪i ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0516"
+    target: "ନାତୁଣୀ"
+    reading: "nātuṇī"
+    ipa: "n̪at̪uɳi"
+    phonetic: "[n̪at̪uɳi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ନାତୁଣୀ।"
+        reading: "e mo nātuṇī."
+        ipa: "e mo n̪at̪uɳi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ନାତୁଣୀ ଘରେ ଅଛି।"
+        reading: "mo nātuṇī ghare achi."
+        ipa: "mo n̪at̪uɳi ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0517"
+    target: "ମାମୁଁ"
+    reading: "māmũ"
+    ipa: "mamũ"
+    phonetic: "[mamũ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ମାମୁଁ।"
+        reading: "e mo māmũ."
+        ipa: "e mo mamũ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ମାମୁଁ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo māmũ ghare achanti."
+        ipa: "mo mamũ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0518"
+    target: "ମାଉସୀ"
+    reading: "māusī"
+    ipa: "mausi"
+    phonetic: "[mausi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ମାଉସୀ।"
+        reading: "e mo māusī."
+        ipa: "e mo mausi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ମାଉସୀ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo māusī ghare achanti."
+        ipa: "mo mausi ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0519"
+    target: "ମଉସା"
+    reading: "mausā"
+    ipa: "mɔusa"
+    phonetic: "[mɔusa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ମଉସା।"
+        reading: "e mo mausā."
+        ipa: "e mo mɔusa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ମଉସା ଘରେ ଅଛନ୍ତି।"
+        reading: "mo mausā ghare achanti."
+        ipa: "mo mɔusa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0520"
+    target: "ପିଉସୀ"
+    reading: "piusī"
+    ipa: "piusi"
+    phonetic: "[piusi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ପିଉସୀ।"
+        reading: "e mo piusī."
+        ipa: "e mo piusi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ପିଉସୀ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo piusī ghare achanti."
+        ipa: "mo piusi ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0521"
+    target: "ପିଉସା"
+    reading: "piusā"
+    ipa: "piusa"
+    phonetic: "[piusa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ପିଉସା।"
+        reading: "e mo piusā."
+        ipa: "e mo piusa"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ପିଉସା ଘରେ ଅଛନ୍ତି।"
+        reading: "mo piusā ghare achanti."
+        ipa: "mo piusa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0522"
+    target: "ଭାଉଜ"
+    reading: "bhāuja"
+    ipa: "bʱaud͡ʒɔ"
+    phonetic: "[bʱaud͡ʒɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଭାଉଜ।"
+        reading: "e mo bhāuja."
+        ipa: "e mo bʱaud͡ʒɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଭାଉଜ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo bhāuja ghare achanti."
+        ipa: "mo bʱaud͡ʒɔ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0523"
+    target: "ଶ୍ୱଶୁର"
+    reading: "śwaśura"
+    ipa: "swɔsuɾɔ"
+    phonetic: "[swɔsuɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଶ୍ୱଶୁର।"
+        reading: "e mo śwaśura."
+        ipa: "e mo swɔsuɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଶ୍ୱଶୁର ଘରେ ଅଛନ୍ତି।"
+        reading: "mo śwaśura ghare achanti."
+        ipa: "mo swɔsuɾɔ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0524"
+    target: "ଜ୍ୱାଇଁ"
+    reading: "jwāĩ"
+    ipa: "d͡ʒwaĩ"
+    phonetic: "[d͡ʒwaĩ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଜ୍ୱାଇଁ।"
+        reading: "e mo jwāĩ."
+        ipa: "e mo d͡ʒwaĩ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ଜ୍ୱାଇଁ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo jwāĩ ghare achanti."
+        ipa: "mo d͡ʒwaĩ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0525"
+    target: "ବଧୂ"
+    reading: "badhū"
+    ipa: "bɔd̪ʱu"
+    phonetic: "[bɔd̪ʱu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ବଧୂ।"
+        reading: "e mo badhū."
+        ipa: "e mo bɔd̪ʱu"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ବଧୂ ଘରେ ଅଛନ୍ତି।"
+        reading: "mo badhū ghare achanti."
+        ipa: "mo bɔd̪ʱu ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0526"
+    target: "ମିତ"
+    reading: "mita"
+    ipa: "mit̪ɔ"
+    phonetic: "[mit̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ମିତ।"
+        reading: "e mo mita."
+        ipa: "e mo mit̪ɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ମୋ ମିତ ଘରେ ଅଛି।"
+        reading: "mo mita ghare achi."
+        ipa: "mo mit̪ɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
