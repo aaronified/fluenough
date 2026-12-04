@@ -1,0 +1,193 @@
+schema: 1
+id: "or-en-time"
+kind: "layer"
+core: "or-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time"
+license: "CC-BY-SA-4.0"
+description: "Odia words for time: parts of the day, hour, week, month, year and the seven days of the week. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-1400":
+    native: "day"
+    notes:
+      "n1": "A day. ଦୁଇ ଦିନ (dui dina) is two days."
+    examples:
+      "ଆଜି ଭଲ ଦିନ।": "Today is a good day."
+      "ମୁଁ ଏଠାରେ ଦୁଇ ଦିନ ଅଛି।":
+        native: "I am here for two days."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1401":
+    native: "night"
+    notes:
+      "n1": "Night. With the ending ରେ (re) it means at night: ରାତିରେ (rātire)."
+    examples:
+      "ଆଜି ରାତି ଥଣ୍ଡା।": "Tonight is cold."
+      "ମୁଁ ରାତିରେ ଘରେ ଅଛି।":
+        native: "I am at home at night."
+        bases:
+          "ରାତିରେ": "night"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1402":
+    native: "morning"
+    notes:
+      "n1": "Morning. With the ending ଏ (e) it means in the morning: ସକାଳେ (sakāḷe)."
+    examples:
+      "ଆଜି ସକାଳ ଭଲ।": "This morning is good."
+      "ମୁଁ ସକାଳେ ଘରେ ଅଛି।":
+        native: "I am at home in the morning."
+        bases:
+          "ସକାଳେ": "morning"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1403":
+    native: "dawn; early morning"
+    notes:
+      "n1": "Dawn and the early morning, before it is light. With the ending ରେ (re): ଭୋରରେ (bhorare), at dawn."
+    examples:
+      "ଏ ଭୋର ସୁନ୍ଦର।": "This dawn is beautiful."
+      "ମୁଁ ଭୋରରେ ଘରେ ଅଛି।":
+        native: "I am at home at dawn."
+        bases:
+          "ଭୋରରେ": "dawn"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1404":
+    native: "evening; dusk"
+    notes:
+      "n1": "Evening and dusk. ସନ୍ଧ୍ୟା (sandhyā) is the more formal word. With the ending ରେ (re): ସଞ୍ଜରେ (sañjare), in the evening."
+    examples:
+      "ଏ ସଞ୍ଜ ସୁନ୍ଦର।": "This evening is beautiful."
+      "ମୁଁ ସଞ୍ଜରେ ଘରେ ଅଛି।":
+        native: "I am at home in the evening."
+        bases:
+          "ସଞ୍ଜରେ": "evening"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1405":
+    native: "hour; clock; bell"
+    notes:
+      "n1": "An hour, and also a clock and a bell. ଦୁଇ ଘଣ୍ଟା (dui ghaṇṭā) is two hours."
+    examples:
+      "ମୁଁ ଦୁଇ ଘଣ୍ଟା ଏଠାରେ ଅଛି।":
+        native: "I am here for two hours."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏହା ଗୋଟିଏ ଘଣ୍ଟା।": "This is one hour."
+  "or-1406":
+    native: "minute"
+    notes:
+      "n1": "A minute. ଏକ ମିନିଟ୍ (eka miniṭ) is one minute, as in the phrasebook."
+    examples:
+      "ମୁଁ ଦଶ ମିନିଟ୍ ଏଠାରେ ଅଛି।":
+        native: "I am here for ten minutes."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏହା ପାଞ୍ଚ ମିନିଟ୍।": "This is five minutes."
+  "or-1407":
+    native: "week"
+    notes:
+      "n1": "A week. The letters ପ୍ତ (pta) join into one conjunct shape."
+    examples:
+      "ଏ ସପ୍ତାହ ଭଲ।": "This week is good."
+      "ମୁଁ ଏକ ସପ୍ତାହ ଏଠାରେ ଅଛି।":
+        native: "I am here for a week."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1408":
+    native: "month"
+    notes:
+      "n1": "A month. ଦୁଇ ମାସ (dui māsa) is two months."
+    examples:
+      "ମୁଁ ଦୁଇ ମାସ ଏଠାରେ ଅଛି।":
+        native: "I am here for two months."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏହା ଗୋଟିଏ ମାସ।": "This is one month."
+  "or-1409":
+    native: "year"
+    notes:
+      "n1": "A year. ଦୁଇ ବର୍ଷ (dui barṣa) is two years. It is also how age is counted: ମୋ ପିଲା ଦଶ ବର୍ଷ (mo pilā daśa barṣa)."
+    examples:
+      "ମୁଁ ଏଠାରେ ଦୁଇ ବର୍ଷ ଅଛି।":
+        native: "I have been here for two years."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୋ ପିଲା ଦଶ ବର୍ଷ।": "My child is ten years old."
+  "or-1410":
+    native: "time; a while"
+    notes:
+      "n1": "A time or a while: ଭଲ ବେଳ (bhala beḷa) is a good time. With the ending ରେ, ବେଳେ (bele), it means at the time of, as in ସବୁବେଳେ (sabubeḷe), always."
+    examples:
+      "ଏହା ଭଲ ବେଳ।": "This is a good time."
+      "ମୋର ବେଳ ନାହିଁ।": "I have no time."
+  "or-1411":
+    native: "Monday"
+    notes:
+      "n1": "Monday. The days of the week end in ବାର (bāra), day, and are named after the moon, ସୋମ (soma)."
+    examples:
+      "ଆଜି ସୋମବାର।": "Today is Monday."
+      "ମୁଁ ସୋମବାର ଘରେ ଅଛି।":
+        native: "I am at home on Monday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1412":
+    native: "Tuesday"
+    notes:
+      "n1": "Tuesday. The days of the week end in ବାର (bāra), day, and are named after Mars, ମଙ୍ଗଳ (maṅgaḷa)."
+    examples:
+      "ଆଜି ମଙ୍ଗଳବାର।": "Today is Tuesday."
+      "ମୁଁ ମଙ୍ଗଳବାର ଘରେ ଅଛି।":
+        native: "I am at home on Tuesday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1413":
+    native: "Wednesday"
+    notes:
+      "n1": "Wednesday. The days of the week end in ବାର (bāra), day, and are named after Mercury, ବୁଧ (budha)."
+    examples:
+      "ଆଜି ବୁଧବାର।": "Today is Wednesday."
+      "ମୁଁ ବୁଧବାର ଘରେ ଅଛି।":
+        native: "I am at home on Wednesday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1414":
+    native: "Thursday"
+    notes:
+      "n1": "Thursday. The days of the week end in ବାର (bāra), day, and are named after Jupiter, ଗୁରୁ (guru)."
+    examples:
+      "ଆଜି ଗୁରୁବାର।": "Today is Thursday."
+      "ମୁଁ ଗୁରୁବାର ଘରେ ଅଛି।":
+        native: "I am at home on Thursday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1415":
+    native: "Friday"
+    notes:
+      "n1": "Friday. The days of the week end in ବାର (bāra), day, and are named after Venus, ଶୁକ୍ର (śukra)."
+    examples:
+      "ଆଜି ଶୁକ୍ରବାର।": "Today is Friday."
+      "ମୁଁ ଶୁକ୍ରବାର ଘରେ ଅଛି।":
+        native: "I am at home on Friday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1416":
+    native: "Saturday"
+    notes:
+      "n1": "Saturday. The days of the week end in ବାର (bāra), day, and are named after Saturn, ଶନି (śani)."
+    examples:
+      "ଆଜି ଶନିବାର।": "Today is Saturday."
+      "ମୁଁ ଶନିବାର ଘରେ ଅଛି।":
+        native: "I am at home on Saturday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1417":
+    native: "Sunday"
+    notes:
+      "n1": "Sunday. The days of the week end in ବାର (bāra), day, and are named after the sun, ରବି (rabi)."
+    examples:
+      "ଆଜି ରବିବାର।": "Today is Sunday."
+      "ମୁଁ ରବିବାର ଘରେ ଅଛି।":
+        native: "I am at home on Sunday."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-1480":
+    native: "Days of the week"
+    explanation: "The seven days of the week, from Monday: ସୋମବାର (somabāra), ମଙ୍ଗଳବାର (maṅgaḷabāra), ବୁଧବାର (budhabāra), ଗୁରୁବାର (gurubāra), ଶୁକ୍ରବାର (śukrabāra), ଶନିବାର (śanibāra), ରବିବାର (rabibāra). Each ends in ବାର (bāra), day, so they are named after the sun, the moon and five planets."

@@ -71,6 +71,63 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-0300 | script-conjuncts | ipa | The engine reads କ୍ଷ as ks, and as kʰj at the start of a word, from one Wiktionary entry; confirm both | OR-wave1 | 2026-12-04 |
 | or-0332 | script-conjuncts | ipa | Read as a dental n plus c, as in the entry for ପାଞ୍ଚ; confirm | OR-wave1 | 2026-12-04 |
 | or-0301 | script-conjuncts | ipa | Read as j plus n, from the Wiktionary entry for ଜ୍ଞାନ; confirm for everyday speech | OR-wave1 | 2026-12-04 |
+| or-1002 | verbs | note | The stem change in the note comes from the architect's knowledge of standard Odia, not from the Wiktionary data; native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1007 | verbs | note | The stem change in the note comes from the architect's knowledge of standard Odia, not from the Wiktionary data; native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1008 | verbs | note | The stem change in the note comes from the architect's knowledge of standard Odia, not from the Wiktionary data; native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1009 | verbs | note | The stem change in the note comes from the architect's knowledge of standard Odia, not from the Wiktionary data; native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1010 | verbs | note | The stem change in the note comes from the architect's knowledge of standard Odia, not from the Wiktionary data; native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1012 | verbs | note | The stem change in the note comes from the architect's knowledge of standard Odia, not from the Wiktionary data; native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1101 | adverbs | example | ଥିଲି and ଥିଲ as the past of ଅଛି, from the architect's knowledge; confirm | OR-wave2 | 2026-12-04 |
+| or-1102 | adverbs | meaning | The data glosses it tomorrow; that it also means yesterday by context is from the architect's knowledge; confirm | OR-wave2 | 2026-12-04 |
+| or-1103 | adverbs | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1104 | adverbs | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1107 | adverbs | example | ପାଖ before a noun for the one nearby, as in ପାଖ ଘର: confirm; the usual location word is ପାଖରେ in the location unit | OR-wave2 | 2026-12-04 |
+| or-1131 | adverbs | meaning | The data glosses it accidentally as well as suddenly; the gloss suddenly is used; confirm | OR-wave2 | 2026-12-04 |
+| or-1135 | adverbs | note | Used as an adverb for late; the data gives it as an adjective and a noun; confirm | OR-wave2 | 2026-12-04 |
+| or-1141 | adverbs | meaning | The data glosses it like, similar to; the gloss almost is from the architect's knowledge; confirm | OR-wave2 | 2026-12-04 |
+| or-1146 | adverbs | note | ଯାଏ glossed up to, till from the data; the same spelling is a present form of ଯିବା; confirm the note | OR-wave2 | 2026-12-04 |
+| or-1204 | quantities | meaning | The data glosses it many and very much; the gloss most is from the architect's knowledge; confirm | OR-wave2 | 2026-12-04 |
+| or-1211 | quantities | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1211 | quantities | word | The Wiktionary headword is spelled ଜୋଡା, without the nukta; the spelling with ଡ଼ is used here; confirm | OR-wave2 | 2026-12-04 |
+| or-1218 | quantities | meaning | The data glosses it desired as well as enough; the gloss enough is used; confirm | OR-wave2 | 2026-12-04 |
+| or-1221 | quantities | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1222 | quantities | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1305 | describing | note | The note says ମୋଟା said of a person can be rude; confirm | OR-wave2 | 2026-12-04 |
+| or-1331 | describing | example | ପିଲା ଭୋକିଲା and ମୋ ଭାଇ ଭୋକିଲା ଅଛି for hungry; the idiom ମୋତେ ଭୋକ ଲାଗୁଛି may be the usual way to say I am hungry; confirm | OR-wave2 | 2026-12-04 |
+| or-1335 | describing | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1336 | describing | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1402 | time | meaning | The data glosses it seasonable; the standard sense morning is used; ଭୋର, dawn, is the other word | OR-wave2 | 2026-12-04 |
+| or-1405 | time | note | The note and the second example use ଘଣ୍ଟା for hour; the clock-time construction with ଟା is not taught here; confirm | OR-wave2 | 2026-12-04 |
+| or-1410 | time | example | ମୋର ବେଳ ନାହିଁ for I have no time: confirm it is natural, and not only ମୋ ପାଖରେ ସମୟ ନାହିଁ | OR-wave2 | 2026-12-04 |
+| or-1411 | time | example | ସୋମବାର without an ending for on Monday; confirm | OR-wave2 | 2026-12-04 |
+| or-1503 | location | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1510 | location | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1511 | location | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
+| or-1627 | more-verbs | example | ମୋତେ ଭଲ ଲାଗେ for I like it is from the architect's knowledge; ତୁମକୁ କେମିତି ଲାଗୁଛି is a Wiktionary example (spelled ତମକୁ there) | OR-wave2 | 2026-12-04 |
+| or-1630 | more-verbs | meaning | The data glosses it to sweep a place clean as well as to swim; swim is used; confirm | OR-wave2 | 2026-12-04 |
+| or-1003 | verbs | note | The listed form ଆସିବା has its own card beside the first-words card ଆସ, the stem; confirm both are worth teaching | OR-wave2 | 2026-12-04 |
+| or-1402 | time | note | The note gives ସକାଳେ for in the morning, with the ending ଏ and not ରେ; confirm | OR-wave2 | 2026-12-04 |
+| or-1507 | location | example | ମଝିରେ for in the middle, with ମୋ ଘର ଗାଁ ମଝିରେ ଅଛି; confirm | OR-wave2 | 2026-12-04 |
+| or-1509 | location | example | ଆଡ଼କୁ for towards and ସହର କେଉଁ ଆଡ଼ for which way is the city; confirm | OR-wave2 | 2026-12-04 |
+| or-1110 | adverbs | meaning | One word for more, again and and; confirm that the examples ଆଉ ଚା ଦିଅନ୍ତୁ and ଆଉ ପାଣି ଅଛି are natural | OR-wave2 | 2026-12-04 |
+| or-1114 | adverbs | note | The note on the stressing particle and its examples ମୁଁ ହିଁ ଯାଉଛି and ଏହା ହିଁ ମୋ ଘର; confirm | OR-wave2 | 2026-12-04 |
+| or-1116 | adverbs | meaning | The data gives only and empty in one entry; the card teaches only and mentions empty; confirm the examples | OR-wave2 | 2026-12-04 |
+| or-1205 | quantities | example | ମୋତେ ଅଧା ଚା ଦିଅନ୍ତୁ for half a tea; confirm the wording | OR-wave2 | 2026-12-04 |
+| or-1209 | quantities | example | ଘରେ ଚଉଠ ପାଣି ଅଛି and ମୋତେ ଚଉଠ ଦିଅନ୍ତୁ for a quarter; confirm they are natural | OR-wave2 | 2026-12-04 |
+| or-1206 | quantities | example | ଦେଢ଼ ବର୍ଷ and the Wiktionary spelling with ଢ଼; confirm | OR-wave2 | 2026-12-04 |
+| or-1214 | quantities | example | ମୁଠାଏ and ଆଞ୍ଜୁଳାଏ for a fistful and a handful, from one Wiktionary example; confirm | OR-wave2 | 2026-12-04 |
+| or-1217 | quantities | note | The note says a flock or herd of animals or birds; confirm | OR-wave2 | 2026-12-04 |
+| or-1304 | describing | example | ମୋ ଭଉଣୀ ପତଳା for my sister is thin; confirm it is not rude | OR-wave2 | 2026-12-04 |
+| or-1309 | describing | example | ମୋ ଅଜା ବୁଢ଼ା ଅଛନ୍ତି for my grandfather is old; confirm it is polite enough | OR-wave2 | 2026-12-04 |
+| or-1320 | describing | example | ଏ ଘର ଉଚ୍ଚ for this house is tall; confirm | OR-wave2 | 2026-12-04 |
+| or-1405 | time | example | ମୁଁ ଦୁଇ ଘଣ୍ଟା ଏଠାରେ ଅଛି for I am here for two hours; confirm | OR-wave2 | 2026-12-04 |
+| or-1409 | time | example | ମୋ ପିଲା ଦଶ ବର୍ଷ for my child is ten years old; confirm | OR-wave2 | 2026-12-04 |
+| or-1500 | location | example | The examples put a child on a house and water under a house because only people and a house are taught by now; confirm they are grammatical, and that ଘର ଉପରେ means on the roof | OR-wave2 | 2026-12-04 |
+| or-1504 | location | note | The note says ମୋ ପାଖରେ is beside me and also with me; confirm | OR-wave2 | 2026-12-04 |
+| or-1613 | more-verbs | note | The notes on the verbs made by adding ଆଇ (show, teach, wake) from the architect's knowledge and the Wiktionary entries; confirm the pattern | OR-wave2 | 2026-12-04 |
+| or-1601 | more-verbs | meaning | ଖୋଲିବା and ଖୋଳିବା differ only by ଲ and ଳ; confirm the note and the sound contrast | OR-wave2 | 2026-12-04 |
+| or-1025 | verbs | note | The note names ଦଉଡ଼ିବା as the other word for run; confirm which is usual | OR-wave2 | 2026-12-04 |
+| or-1018 | verbs | example | The frame ମୋତେ ଭାବିବାକୁ ଭଲ ଲାଗେ for I like to think; confirm it is natural | OR-wave2 | 2026-12-04 |
 
 Course-wide and unit-level doubts, in the older table.
 
@@ -90,3 +147,14 @@ Course-wide and unit-level doubts, in the older table.
 | unit-level | sound-differences | The pairs ବାତ and ଭାତ, କଳା and କଲା, ଛେଳି and ଛେଲି, ଗଦା and ଗଧା were left out: the dump glosses କଳା banana and କଲା black, which look swapped, and ବାତ as wind. A speaker could confirm the meanings | OR-wave1 | 2026-12-04 |
 | unit-level | script-letters | Not written: the obsolete letters ଌ ୠ ୡ, the loan-word letters with a nukta (ଜ଼ କ଼ ଖ଼ ଗ଼ ଫ଼ ଝ଼), the avagraha ଽ and the danda, which the engine cannot read. A speaker could say which a learner needs | OR-wave1 | 2026-12-04 |
 | unit-level | script-letters | The consonant notes describe each sound for an English learner (k of skin, the tongue curled back, breathy voice): a phonetician or speaker should check the descriptions | OR-wave1 | 2026-12-04 |
+| all verb cards | verbs and more-verbs | The examples use only the frame ମୋତେ ... ବାକୁ ଭଲ ଲାଗେ (I like to ...) and ତୁମକୁ ... ବାକୁ ଭଲ ଲାଗେ କି (do you like to ...?), since the Wiktionary data has no present or future verb forms and only these are attested: ଖାଅ, ଜାଣେ, ଯାଉଛି, ରାନ୍ଧୁଛି, ଲାଗୁଛି, ସାରିଛ, ବୁଝିପାରିଲି (these are used in the examples of their own cards). The ending କୁ on the listed form, and ଲାଗେ, are from the architect's knowledge: confirm the frame is natural for every verb, and whether ବାକୁ or a bare ବା is usual | OR-wave2 | 2026-12-04 |
+| verbs, adverbs | verbs, adverbs, time | Some examples use ଯାଉଛି, ଆସୁଛି, ଆସିବି, ଯିବି, ଆସିଲେ and ଥିଲି, ଥିଲ, ଥିଲେ, which the data does not attest; they are forms any speaker knows but from the architect's knowledge: confirm each | OR-wave2 | 2026-12-04 |
+| verbs | verbs | The stem changes in the notes (ଯା and ଗ, କର and କ, ହେ and ହୁ, ଦେ and ଦି, ନେ and ନି, ଶୋ and ଶୁ, କହ and କୁହ) are from the architect's knowledge, not from the data; confirm them | OR-wave2 | 2026-12-04 |
+| all word cards | wave 2 | Every example sentence is again composed by the builder from fixed frames of taught words, not from a corpus; every one needs a native speaker's check, and the standard coastal Odia is assumed | OR-wave2 | 2026-12-04 |
+| verbs | verbs | Not written: ଦଉଡ଼ିବା (run, named in the note of ଧାଇଁବା), ମରିବା and ବଞ୍ଚିବା; the verb of being ଅଛ is taught through ଅଛି in the first words | OR-wave2 | 2026-12-04 |
+| more-verbs | more-verbs | Not written: ଖୋଳିବା, ପିଟିବା, ଲୁଚିବା, ବାଛିବା, ଗଢ଼ିବା, ଜାଳିବା, ଜଳିବା, ଝୁଲିବା, ଡେଇଁବା, ଛୁଇଁବା, ବଦଳିବା, ଭରିବା, ପିନ୍ଧିବା (clothes unit) and ଚଲାଇବା, whose spelling with ଲ or ଳ the data gives both ways | OR-wave2 | 2026-12-04 |
+| adverbs | adverbs | Not written: ଅଧୁନା (formal now, named in the note of ଏବେ), ପରା and ସିନା (Odia emphatic particles whose glosses in the data are poor), ବେଳେ, ଆଗୁଁ, ବିଲ୍କୁଲ୍; ପାଖ and ଆଗ are here, so the location unit teaches ପାଖରେ and ଆଗରେ | OR-wave2 | 2026-12-04 |
+| quantities | quantities | Not written: ସବୁ (taught in the pronouns), ଖଣ୍ଡ (the classifiers unit), ଶହ, ହଜାର, ଲକ୍ଷ and କୋଟି (the big numbers unit), ଅଧ, which the data says only joins other words, and the fraction signs; ଟିକିଏ, ଅଳ୍ପ, କମ୍, ବେଶି, ଅଧିକ and ପ୍ରତ୍ୟେକ are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
+| describing | describing | Not written: ବଡ଼ and ଭଲ (the first words), ନୂତନ, ବୁରା, ତୀକ୍ଷ୍ଣ, ଅନ୍ଧ, ବଧିର, ମୂକ, ଯୁବକ, ଦୀର୍ଘ, ପଚା, ଆଧୁନିକ and ଚିକ୍କଣ; colours are in the adjectives unit | OR-wave2 | 2026-12-04 |
+| time | time | Not written: ସନ୍ଧ୍ୟା (named in the note of ସଞ୍ଜ), the months, the seasons, ଯୁଗ and ଦିବସ, and the clock-time construction; ଆଜି, ଗତକାଲି and କାଲି are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
+| location | location | Not written: ବାମ and ଡାହାଣ (the directions unit), କୂଳ, and ଦୂର and ନିକଟ (the describing unit, where they come first); the examples use only people, a house, a village and a city, since the things unit comes later | OR-wave2 | 2026-12-04 |

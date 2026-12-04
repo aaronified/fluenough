@@ -1,0 +1,880 @@
+schema: 1
+id: "or-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-1000"
+    target: "ଖାଇବା"
+    reading: "khāibā"
+    ipa: "kʰaiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତୁମେ କଣ ଖାଅ?"
+        reading: "tume kaṇa khāa?"
+        ipa: "t̪ume kɔɳɔ kʰaɔ"
+        bases:
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "କଣ", ref: "or-0401" }
+          - { word: "ଖାଅ", base: "ଖାଇବା", reading: "khāibā" }
+      - target: "ମୋତେ ଖାଇବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote khāibāku bhala lāge."
+        ipa: "mot̪e kʰaibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଖାଇବାକୁ", base: "ଖାଇବା", reading: "khāibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-1001"
+    target: "ପିଇବା"
+    reading: "piibā"
+    ipa: "piiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ପାଣି ପିଇବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote pāṇi piibāku bhala lāge."
+        ipa: "mot̪e paɳi piibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ପିଇବାକୁ", base: "ପିଇବା", reading: "piibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଚା ପିଇବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku cā piibāku bhala lāge ki?"
+        ipa: "t̪umɔku t͡ʃa piibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ପିଇବାକୁ", base: "ପିଇବା", reading: "piibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1002"
+    target: "ଯିବା"
+    reading: "jibā"
+    ipa: "d͡ʒiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଯାଉଛି।"
+        reading: "mũ jāuchi."
+        ipa: "mũ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", base: "ଯିବା", reading: "jibā" }
+      - target: "ମୋତେ ଯିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote jibāku bhala lāge."
+        ipa: "mot̪e d͡ʒibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଯିବାକୁ", base: "ଯିବା", reading: "jibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-1003"
+    target: "ଆସିବା"
+    reading: "āsibā"
+    ipa: "asiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଆସ", ref: "or-0010" }
+    examples:
+      - target: "ମୋତେ ଆସିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote āsibāku bhala lāge."
+        ipa: "mot̪e asibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଆସିବାକୁ", base: "ଆସିବା", reading: "āsibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଆସିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku āsibāku bhala lāge ki?"
+        ipa: "t̪umɔku asibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଆସିବାକୁ", base: "ଆସିବା", reading: "āsibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1004"
+    target: "ଦେଖିବା"
+    reading: "dekhibā"
+    ipa: "d̪ekʰiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଦେଖିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote dekhibāku bhala lāge."
+        ipa: "mot̪e d̪ekʰibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଦେଖିବାକୁ", base: "ଦେଖିବା", reading: "dekhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଦେଖିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku dekhibāku bhala lāge ki?"
+        ipa: "t̪umɔku d̪ekʰibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଦେଖିବାକୁ", base: "ଦେଖିବା", reading: "dekhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1005"
+    target: "ଶୁଣିବା"
+    reading: "śuṇibā"
+    ipa: "suɳiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଶୁଣିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote śuṇibāku bhala lāge."
+        ipa: "mot̪e suɳibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଶୁଣିବାକୁ", base: "ଶୁଣିବା", reading: "śuṇibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଶୁଣିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku śuṇibāku bhala lāge ki?"
+        ipa: "t̪umɔku suɳibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଶୁଣିବାକୁ", base: "ଶୁଣିବା", reading: "śuṇibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1006"
+    target: "କହିବା"
+    reading: "kahibā"
+    ipa: "kɔɦiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଓଡ଼ିଆ କହିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote oṛiā kahibāku bhala lāge."
+        ipa: "mot̪e oɽia kɔɦibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "କହିବାକୁ", base: "କହିବା", reading: "kahibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଓଡ଼ିଆ କହିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku oṛiā kahibāku bhala lāge ki?"
+        ipa: "t̪umɔku oɽia kɔɦibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "କହିବାକୁ", base: "କହିବା", reading: "kahibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1007"
+    target: "କରିବା"
+    reading: "karibā"
+    ipa: "kɔɾiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ କାମ କରୁଛି।"
+        reading: "mũ kāma karuchi."
+        ipa: "mũ kamɔ kɔɾut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କାମ", ref: "or-0605" }
+          - { word: "କରୁଛି", base: "କରିବା", reading: "karibā" }
+      - target: "ମୋତେ କାମ କରିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote kāma karibāku bhala lāge."
+        ipa: "mot̪e kamɔ kɔɾibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "କାମ", ref: "or-0605" }
+          - { word: "କରିବାକୁ", base: "କରିବା", reading: "karibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-1008"
+    target: "ହେବା"
+    reading: "hebā"
+    ipa: "ɦeba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ବଡ଼ ହେବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote baṛa hebāku bhala lāge."
+        ipa: "mot̪e bɔɽɔ ɦebaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ହେବାକୁ", base: "ହେବା", reading: "hebā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ବଡ଼ ହେବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku baṛa hebāku bhala lāge ki?"
+        ipa: "t̪umɔku bɔɽɔ ɦebaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ହେବାକୁ", base: "ହେବା", reading: "hebā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1009"
+    target: "ଦେବା"
+    reading: "debā"
+    ipa: "d̪eba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଟଙ୍କା ଦେବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote ṭaṅkā debāku bhala lāge."
+        ipa: "mot̪e ʈɔŋka d̪ebaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+          - { word: "ଦେବାକୁ", base: "ଦେବା", reading: "debā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଟଙ୍କା ଦେବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku ṭaṅkā debāku bhala lāge ki?"
+        ipa: "t̪umɔku ʈɔŋka d̪ebaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+          - { word: "ଦେବାକୁ", base: "ଦେବା", reading: "debā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1010"
+    target: "ନେବା"
+    reading: "nebā"
+    ipa: "n̪eba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଚା ନେବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote cā nebāku bhala lāge."
+        ipa: "mot̪e t͡ʃa n̪ebaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ନେବାକୁ", base: "ନେବା", reading: "nebā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଚା ନେବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku cā nebāku bhala lāge ki?"
+        ipa: "t̪umɔku t͡ʃa n̪ebaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ନେବାକୁ", base: "ନେବା", reading: "nebā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1011"
+    target: "ଆଣିବା"
+    reading: "āṇibā"
+    ipa: "aɳiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ପାଣି ଆଣିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote pāṇi āṇibāku bhala lāge."
+        ipa: "mot̪e paɳi aɳibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଆଣିବାକୁ", base: "ଆଣିବା", reading: "āṇibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ପାଣି ଆଣିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku pāṇi āṇibāku bhala lāge ki?"
+        ipa: "t̪umɔku paɳi aɳibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଆଣିବାକୁ", base: "ଆଣିବା", reading: "āṇibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1012"
+    target: "ଶୋଇବା"
+    reading: "śoibā"
+    ipa: "soiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଶୋଇବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote śoibāku bhala lāge."
+        ipa: "mot̪e soibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଶୋଇବାକୁ", base: "ଶୋଇବା", reading: "śoibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଶୋଇବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku śoibāku bhala lāge ki?"
+        ipa: "t̪umɔku soibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଶୋଇବାକୁ", base: "ଶୋଇବା", reading: "śoibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1013"
+    target: "ବସିବା"
+    reading: "basibā"
+    ipa: "bɔsiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ବସିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote basibāku bhala lāge."
+        ipa: "mot̪e bɔsibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ବସିବାକୁ", base: "ବସିବା", reading: "basibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ବସିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku basibāku bhala lāge ki?"
+        ipa: "t̪umɔku bɔsibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ବସିବାକୁ", base: "ବସିବା", reading: "basibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1014"
+    target: "ଉଠିବା"
+    reading: "uṭhibā"
+    ipa: "uʈʰiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଉଠିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote uṭhibāku bhala lāge."
+        ipa: "mot̪e uʈʰibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଉଠିବାକୁ", base: "ଉଠିବା", reading: "uṭhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଉଠିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku uṭhibāku bhala lāge ki?"
+        ipa: "t̪umɔku uʈʰibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଉଠିବାକୁ", base: "ଉଠିବା", reading: "uṭhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1015"
+    target: "ପଢ଼ିବା"
+    reading: "paṛhibā"
+    ipa: "pɔɽʱiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଓଡ଼ିଆ ପଢ଼ିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote oṛiā paṛhibāku bhala lāge."
+        ipa: "mot̪e oɽia pɔɽʱibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ପଢ଼ିବାକୁ", base: "ପଢ଼ିବା", reading: "paṛhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଓଡ଼ିଆ ପଢ଼ିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku oṛiā paṛhibāku bhala lāge ki?"
+        ipa: "t̪umɔku oɽia pɔɽʱibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ପଢ଼ିବାକୁ", base: "ପଢ଼ିବା", reading: "paṛhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1016"
+    target: "ଲେଖିବା"
+    reading: "lekhibā"
+    ipa: "lekʰiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ନାମ ଲେଖିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote nāma lekhibāku bhala lāge."
+        ipa: "mot̪e n̪amɔ lekʰibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ନାମ", ref: "or-0600" }
+          - { word: "ଲେଖିବାକୁ", base: "ଲେଖିବା", reading: "lekhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ନାମ ଲେଖିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku nāma lekhibāku bhala lāge ki?"
+        ipa: "t̪umɔku n̪amɔ lekʰibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ନାମ", ref: "or-0600" }
+          - { word: "ଲେଖିବାକୁ", base: "ଲେଖିବା", reading: "lekhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1017"
+    target: "ଜାଣିବା"
+    reading: "jāṇibā"
+    ipa: "d͡ʒaɳiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଓଡ଼ିଆ ଜାଣେ।"
+        reading: "mũ oṛiā jāṇe."
+        ipa: "mũ oɽia d͡ʒaɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ଜାଣେ", base: "ଜାଣିବା", reading: "jāṇibā" }
+      - target: "ମୁଁ ଜାଣେ ନାହିଁ।"
+        reading: "mũ jāṇe nāhĩ."
+        ipa: "mũ d͡ʒaɳe n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଜାଣେ", base: "ଜାଣିବା", reading: "jāṇibā" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1018"
+    target: "ଭାବିବା"
+    reading: "bhābibā"
+    ipa: "bʱabiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଭାବିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote bhābibāku bhala lāge."
+        ipa: "mot̪e bʱabibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭାବିବାକୁ", base: "ଭାବିବା", reading: "bhābibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଭାବିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku bhābibāku bhala lāge ki?"
+        ipa: "t̪umɔku bʱabibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଭାବିବାକୁ", base: "ଭାବିବା", reading: "bhābibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1019"
+    target: "ହସିବା"
+    reading: "hasibā"
+    ipa: "ɦɔsiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ହସିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote hasibāku bhala lāge."
+        ipa: "mot̪e ɦɔsibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ହସିବାକୁ", base: "ହସିବା", reading: "hasibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ହସିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku hasibāku bhala lāge ki?"
+        ipa: "t̪umɔku ɦɔsibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ହସିବାକୁ", base: "ହସିବା", reading: "hasibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1020"
+    target: "କାନ୍ଦିବା"
+    reading: "kāndibā"
+    ipa: "kan̪d̪iba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ କାନ୍ଦିବାକୁ ଭଲ ଲାଗେ ନାହିଁ।"
+        reading: "mote kāndibāku bhala lāge nāhĩ."
+        ipa: "mot̪e kan̪d̪ibaku bʱɔlɔ laɡe n̪aɦĩ"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "କାନ୍ଦିବାକୁ", base: "କାନ୍ଦିବା", reading: "kāndibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ମୋ ଭାଇକୁ କାନ୍ଦିବାକୁ ଭଲ ଲାଗେ ନାହିଁ।"
+        reading: "mo bhāiku kāndibāku bhala lāge nāhĩ."
+        ipa: "mo bʱaiku kan̪d̪ibaku bʱɔlɔ laɡe n̪aɦĩ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇକୁ", ref: "or-0503" }
+          - { word: "କାନ୍ଦିବାକୁ", base: "କାନ୍ଦିବା", reading: "kāndibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1021"
+    target: "ନାଚିବା"
+    reading: "nācibā"
+    ipa: "n̪at͡ʃiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ନାଚିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote nācibāku bhala lāge."
+        ipa: "mot̪e n̪at͡ʃibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ନାଚିବାକୁ", base: "ନାଚିବା", reading: "nācibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ନାଚିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku nācibāku bhala lāge ki?"
+        ipa: "t̪umɔku n̪at͡ʃibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ନାଚିବାକୁ", base: "ନାଚିବା", reading: "nācibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1022"
+    target: "ଗାଇବା"
+    reading: "gāibā"
+    ipa: "ɡaiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଗାଇବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote gāibāku bhala lāge."
+        ipa: "mot̪e ɡaibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଗାଇବାକୁ", base: "ଗାଇବା", reading: "gāibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଗାଇବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku gāibāku bhala lāge ki?"
+        ipa: "t̪umɔku ɡaibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଗାଇବାକୁ", base: "ଗାଇବା", reading: "gāibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1023"
+    target: "ଖେଳିବା"
+    reading: "kheḷibā"
+    ipa: "kʰeɭiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଖେଳିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote kheḷibāku bhala lāge."
+        ipa: "mot̪e kʰeɭibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଖେଳିବାକୁ", base: "ଖେଳିବା", reading: "kheḷibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଖେଳିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku kheḷibāku bhala lāge ki?"
+        ipa: "t̪umɔku kʰeɭibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଖେଳିବାକୁ", base: "ଖେଳିବା", reading: "kheḷibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1024"
+    target: "ଚାଲିବା"
+    reading: "cālibā"
+    ipa: "t͡ʃaliba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଚାଲିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote cālibāku bhala lāge."
+        ipa: "mot̪e t͡ʃalibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚାଲିବାକୁ", base: "ଚାଲିବା", reading: "cālibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଚାଲିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku cālibāku bhala lāge ki?"
+        ipa: "t̪umɔku t͡ʃalibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଚାଲିବାକୁ", base: "ଚାଲିବା", reading: "cālibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1025"
+    target: "ଧାଇଁବା"
+    reading: "dhāĩbā"
+    ipa: "d̪ʱaĩba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଧାଇଁବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote dhāĩbāku bhala lāge."
+        ipa: "mot̪e d̪ʱaĩbaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଧାଇଁବାକୁ", base: "ଧାଇଁବା", reading: "dhāĩbā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଧାଇଁବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku dhāĩbāku bhala lāge ki?"
+        ipa: "t̪umɔku d̪ʱaĩbaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଧାଇଁବାକୁ", base: "ଧାଇଁବା", reading: "dhāĩbā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1026"
+    target: "ଶିଖିବା"
+    reading: "śikhibā"
+    ipa: "sikʰiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଓଡ଼ିଆ ଶିଖିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote oṛiā śikhibāku bhala lāge."
+        ipa: "mot̪e oɽia sikʰibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ଶିଖିବାକୁ", base: "ଶିଖିବା", reading: "śikhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଓଡ଼ିଆ ଶିଖିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku oṛiā śikhibāku bhala lāge ki?"
+        ipa: "t̪umɔku oɽia sikʰibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ଶିଖିବାକୁ", base: "ଶିଖିବା", reading: "śikhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1027"
+    target: "ରାନ୍ଧିବା"
+    reading: "rāndhibā"
+    ipa: "ɾan̪d̪ʱiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ରାନ୍ଧୁଛି।"
+        reading: "mũ rāndhuchi."
+        ipa: "mũ ɾan̪d̪ʱut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ରାନ୍ଧୁଛି", base: "ରାନ୍ଧିବା", reading: "rāndhibā" }
+      - target: "ମୋତେ ରାନ୍ଧିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote rāndhibāku bhala lāge."
+        ipa: "mot̪e ɾan̪d̪ʱibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ରାନ୍ଧିବାକୁ", base: "ରାନ୍ଧିବା", reading: "rāndhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-1028"
+    target: "ଧୋଇବା"
+    reading: "dhoibā"
+    ipa: "d̪ʱoiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଧୋଇବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote dhoibāku bhala lāge."
+        ipa: "mot̪e d̪ʱoibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଧୋଇବାକୁ", base: "ଧୋଇବା", reading: "dhoibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଧୋଇବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku dhoibāku bhala lāge ki?"
+        ipa: "t̪umɔku d̪ʱoibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଧୋଇବାକୁ", base: "ଧୋଇବା", reading: "dhoibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1029"
+    target: "ପାଇବା"
+    reading: "pāibā"
+    ipa: "paiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଟଙ୍କା ପାଇବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote ṭaṅkā pāibāku bhala lāge."
+        ipa: "mot̪e ʈɔŋka paibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+          - { word: "ପାଇବାକୁ", base: "ପାଇବା", reading: "pāibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଟଙ୍କା ପାଇବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku ṭaṅkā pāibāku bhala lāge ki?"
+        ipa: "t̪umɔku ʈɔŋka paibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+          - { word: "ପାଇବାକୁ", base: "ପାଇବା", reading: "pāibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1030"
+    target: "ରଖିବା"
+    reading: "rakhibā"
+    ipa: "ɾɔkʰiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ପାଣି ରଖିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote pāṇi rakhibāku bhala lāge."
+        ipa: "mot̪e paɳi ɾɔkʰibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ରଖିବାକୁ", base: "ରଖିବା", reading: "rakhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ପାଣି ରଖିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku pāṇi rakhibāku bhala lāge ki?"
+        ipa: "t̪umɔku paɳi ɾɔkʰibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ରଖିବାକୁ", base: "ରଖିବା", reading: "rakhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1031"
+    target: "ଫେରିବା"
+    reading: "pheribā"
+    ipa: "pʰeɾiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଫେରିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote pheribāku bhala lāge."
+        ipa: "mot̪e pʰeɾibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଫେରିବାକୁ", base: "ଫେରିବା", reading: "pheribā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ତୁମକୁ ଫେରିବାକୁ ଭଲ ଲାଗେ କି?"
+        reading: "tumaku pheribāku bhala lāge ki?"
+        ipa: "t̪umɔku pʰeɾibaku bʱɔlɔ laɡe ki"
+        bases:
+          - { word: "ତୁମକୁ", ref: "or-0462" }
+          - { word: "ଫେରିବାକୁ", base: "ଫେରିବା", reading: "pheribā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1032"
+    target: "ବୁଝିବା"
+    reading: "bujhibā"
+    ipa: "bud͡ʒʱiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ବୁଝିପାରିଲି ନାହିଁ।"
+        reading: "mũ bujhipārili nāhĩ."
+        ipa: "mũ bud͡ʒʱipaɾili n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ବୁଝିପାରିଲି", base: "ବୁଝିପାରିବା", reading: "bujhipāribā" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ମୋତେ ଓଡ଼ିଆ ବୁଝିବାକୁ ଭଲ ଲାଗେ।"
+        reading: "mote oṛiā bujhibāku bhala lāge."
+        ipa: "mot̪e oɽia bud͡ʒʱibaku bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ବୁଝିବାକୁ", base: "ବୁଝିବା", reading: "bujhibā" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }

@@ -1,0 +1,300 @@
+schema: 1
+id: "or-location"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-1500"
+    target: "ଉପରେ"
+    reading: "upare"
+    ipa: "upɔɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପିଲା ଘର ଉପରେ ଅଛି।"
+        reading: "pilā ghara upare achi."
+        ipa: "pila ɡʱɔɾɔ upɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ପିଲା", ref: "or-0511" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଘର ଉପରେ ପାଣି ନାହିଁ।"
+        reading: "ghara upare pāṇi nāhĩ."
+        ipa: "ɡʱɔɾɔ upɔɾe paɳi n̪aɦĩ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1501"
+    target: "ତଳେ"
+    reading: "taḷe"
+    ipa: "t̪ɔɭe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘର ତଳେ ପାଣି ଅଛି।"
+        reading: "ghara taḷe pāṇi achi."
+        ipa: "ɡʱɔɾɔ t̪ɔɭe paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେ ଘର ତଳେ ନାହିଁ।"
+        reading: "se ghara taḷe nāhĩ."
+        ipa: "se ɡʱɔɾɔ t̪ɔɭe n̪aɦĩ"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1502"
+    target: "ଭିତରେ"
+    reading: "bhitare"
+    ipa: "bʱit̪ɔɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଭାଇ ଘର ଭିତରେ ଅଛି।"
+        reading: "mo bhāi ghara bhitare achi."
+        ipa: "mo bʱai ɡʱɔɾɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଘର ଭିତରେ ପାଣି ଅଛି।"
+        reading: "ghara bhitare pāṇi achi."
+        ipa: "ɡʱɔɾɔ bʱit̪ɔɾe paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1503"
+    target: "ବାହାରେ"
+    reading: "bāhāre"
+    ipa: "baɦaɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଭାଇ ଘର ବାହାରେ ଅଛି।"
+        reading: "mo bhāi ghara bāhāre achi."
+        ipa: "mo bʱai ɡʱɔɾɔ baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ପିଲା ଘର ବାହାରେ ନାହିଁ।"
+        reading: "pilā ghara bāhāre nāhĩ."
+        ipa: "pila ɡʱɔɾɔ baɦaɾe n̪aɦĩ"
+        bases:
+          - { word: "ପିଲା", ref: "or-0511" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1504"
+    target: "ପାଖରେ"
+    reading: "pākhare"
+    ipa: "pakʰɔɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘର ସହର ପାଖରେ ଅଛି।"
+        reading: "mo ghara sahara pākhare achi."
+        ipa: "mo ɡʱɔɾɔ sɔɦɔɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଭାଇ ମୋ ପାଖରେ ଅଛି।"
+        reading: "mo bhāi mo pākhare achi."
+        ipa: "mo bʱai mo pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1505"
+    target: "ନିକଟରେ"
+    reading: "nikaṭare"
+    ipa: "n̪ikɔʈɔɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘର ସହର ନିକଟରେ ଅଛି।"
+        reading: "mo ghara sahara nikaṭare achi."
+        ipa: "mo ɡʱɔɾɔ sɔɦɔɾɔ n̪ikɔʈɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଗାଁ ନିକଟରେ ପାଣି ଅଛି।"
+        reading: "mo gām̐ nikaṭare pāṇi achi."
+        ipa: "mo ɡã n̪ikɔʈɔɾe paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1506"
+    target: "ମଧ୍ୟରେ"
+    reading: "madhyare"
+    ipa: "mɔd̪ʱjɔɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘର ଗାଁ ମଧ୍ୟରେ ଅଛି।"
+        reading: "mo ghara gām̐ madhyare achi."
+        ipa: "mo ɡʱɔɾɔ ɡã mɔd̪ʱjɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଘର ସହର ମଧ୍ୟରେ ଅଛି।"
+        reading: "mo ghara sahara madhyare achi."
+        ipa: "mo ɡʱɔɾɔ sɔɦɔɾɔ mɔd̪ʱjɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1507"
+    target: "ମଝି"
+    reading: "majhi"
+    ipa: "mɔd͡ʒʱi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘର ଗାଁ ମଝିରେ ଅଛି।"
+        reading: "mo ghara gām̐ majhire achi."
+        ipa: "mo ɡʱɔɾɔ ɡã mɔd͡ʒʱiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ମଝିରେ", base: "ମଝି", reading: "majhi" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଭାଇ ମଝିରେ ଅଛି।"
+        reading: "mo bhāi majhire achi."
+        ipa: "mo bʱai mɔd͡ʒʱiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ମଝିରେ", base: "ମଝି", reading: "majhi" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1508"
+    target: "ପଛ"
+    reading: "pacha"
+    ipa: "pɔt͡ʃʰɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘର ସହର ପଛରେ ଅଛି।"
+        reading: "mo ghara sahara pachare achi."
+        ipa: "mo ɡʱɔɾɔ sɔɦɔɾɔ pɔt͡ʃʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ପଛରେ", base: "ପଛ", reading: "pacha" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଭାଇ ମୋ ପଛରେ ଅଛି।"
+        reading: "mo bhāi mo pachare achi."
+        ipa: "mo bʱai mo pɔt͡ʃʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ପଛରେ", base: "ପଛ", reading: "pacha" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1509"
+    target: "ଆଡ଼"
+    reading: "āṛa"
+    ipa: "aɽɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସହର ଆଡ଼କୁ ଯାଉଛି।"
+        reading: "mũ sahara āṛaku jāuchi."
+        ipa: "mũ sɔɦɔɾɔ aɽɔku d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଆଡ଼କୁ", base: "ଆଡ଼", reading: "āṛa" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ସହର କେଉଁ ଆଡ଼?"
+        reading: "sahara keũ āṛa?"
+        ipa: "sɔɦɔɾɔ keũ aɽɔ"
+        bases:
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "କେଉଁ", ref: "or-0409" }
+  - id: "or-1510"
+    target: "ସାମ୍ନାରେ"
+    reading: "sāmnāre"
+    ipa: "samn̪aɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଭାଇ ଘର ସାମ୍ନାରେ ଅଛି।"
+        reading: "mo bhāi ghara sāmnāre achi."
+        ipa: "mo bʱai ɡʱɔɾɔ samn̪aɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେ ମୋ ସାମ୍ନାରେ ଅଛନ୍ତି।"
+        reading: "se mo sāmnāre achanti."
+        ipa: "se mo samn̪aɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1511"
+    target: "ଆଗରେ"
+    reading: "āgare"
+    ipa: "aɡɔɾe"
+    pos: "postp"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଭାଇ ମୋ ଆଗରେ ଅଛି।"
+        reading: "mo bhāi mo āgare achi."
+        ipa: "mo bʱai mo aɡɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଘର ଆଗରେ ପାଣି ଅଛି।"
+        reading: "ghara āgare pāṇi achi."
+        ipa: "ɡʱɔɾɔ aɡɔɾe paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }

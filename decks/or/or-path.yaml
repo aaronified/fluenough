@@ -77,7 +77,8 @@
 #   path has two.
 #
 # The first Odia decks are written (the phrasebook, the first words and
-# units 2 to 10 up to or-about-me); the units after them are still planned.
+# units 2 to 10 up to or-about-me, then the word units to or-more-verbs);
+# the units after them, from the first grammar unit, are still planned.
 # `alphabet` lists the written script decks, or-script-letters (the vowels,
 # the consonants and the letters made with a nukta), or-script-vowel-signs
 # (the vowel signs, the nasal and other marks, and the digits) and
@@ -190,37 +191,44 @@ units:
       - { id: "introducing-myself", text: { "en": "Someone says their name, home town and work" } }
     reading_passages:
       - { id: "profile-card", text: { "en": "A short profile card" } }
-  - planned: { id: "or-verbs", theme: "everyday-verbs", words: 32 }
+  - decks: ["or-verbs", "*"]
+    words: 33
     listening_passages:
       - { id: "morning-routine", text: { "en": "A mother says what each person in the house does in the morning" } }
     reading_passages:
       - { id: "to-do-list", text: { "en": "A short to-do list" } }
-  - planned: { id: "or-adverbs", theme: "adverbs", words: 50 }
+  - decks: ["or-adverbs", "*"]
+    words: 49
     listening_passages:
       - { id: "how-often", text: { "en": "Saying how often and how well things are done" } }
     reading_passages:
       - { id: "habit-survey", text: { "en": "A short survey about everyday habits" } }
-  - planned: { id: "or-quantities", theme: "quantities", words: 28 }
+  - decks: ["or-quantities", "*"]
+    words: 23
     listening_passages:
       - { id: "a-little-more", text: { "en": "Asking for a little more and a little less" } }
     reading_passages:
       - { id: "shopping-amounts", text: { "en": "A shopping list with amounts" } }
-  - planned: { id: "or-describing", theme: "describing", words: 38 }
+  - decks: ["or-describing", "*"]
+    words: 37
     listening_passages:
       - { id: "big-and-small", text: { "en": "Describing things: big, small, hot and cold" } }
     reading_passages:
       - { id: "for-sale-note", text: { "en": "A note describing something for sale" } }
-  - planned: { id: "or-time", theme: "time", words: 18 }
+  - decks: ["or-time", "*"]
+    words: 18
     listening_passages:
       - { id: "what-time", text: { "en": "Asking and telling the time" } }
     reading_passages:
       - { id: "opening-hours", text: { "en": "A shop's opening hours" } }
-  - planned: { id: "or-location", theme: "location", words: 14 }
+  - decks: ["or-location", "*"]
+    words: 12
     listening_passages:
       - { id: "where-is-it", text: { "en": "Saying where things are in a room" } }
     reading_passages:
       - { id: "room-labels", text: { "en": "Labels: on, under, inside and near" } }
-  - planned: { id: "or-more-verbs", theme: "more-verbs", words: 30 }
+  - decks: ["or-more-verbs", "*"]
+    words: 32
     listening_passages:
       - { id: "helping-out", text: { "en": "Asking someone to bring, give and keep things" } }
     reading_passages:
