@@ -130,6 +130,9 @@ examples:
   # and the diaeresis (the config's folding; the final sigma stays `ς`, so a
   # list written in the folded spelling puts `ς` at a word's end), and
   # `block_patterns` (regular expressions searched in each such folded word).
+  # The last pattern, `[a-z]`, drops a Greek-side sentence with any Latin letter in a
+  # word (a quoted English title, or a Latin H typed for the Greek Η): 120 of
+  # about 13,300 examples on the 2026-12 extract.
   # Greek is inflected, so most are stems. Left alone on purpose because they
   # have an everyday sense (an ordinary one and an offensive one): κόλπος
   # (bay), πουλί (bird), βυζί, μαλακός (soft; `μαλακά`, `μαλακές` are plain
@@ -164,7 +167,7 @@ examples:
        "^νεκροφιλ", "^κατουρ", "^σαδομαζ", "^στριπτιζ", "^αντισυλληπτικ", "^καριολ", "^μπασταρδ",
        "^αδερφαρ", "^παλιοτσουλ", "^τουρκοσπορ", "^νεγρικ", "^βιασμ", "^μαλακισ", "^κωλοτρυπ",
        "^κωλοφαρδ", "^ξεκωλ", "^ξεσκατ", "^αυτοκτον", "^αυτοχειρ", "^αυτοπυρπολ",
-       "^αυτοτραυματ", "^απαγχον", "^tatoeba"]
+       "^αυτοτραυματ", "^απαγχον", "^tatoeba", "[a-z]"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary (kill, drown, hang, shoot,
   # burn or cut oneself, cut one's wrists, take one's life, end one's life).
