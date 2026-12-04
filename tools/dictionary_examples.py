@@ -48,6 +48,12 @@ translation are ever read. Each example keeps both sentences' ids and authors
 (`id`, `by`, `tid`, `tby`): Tatoeba is CC BY 2.0 FR and the credit is part of
 the licence.
 
+Languages written without spaces (Chinese): `examples.tatoeba.segmenter:
+"longest-match"` cuts each run of letters into the longest headwords and forms
+of the pack, left to right (a character no entry holds is a token of its own,
+a run of Latin letters one token); every rule above then applies to those
+tokens unchanged. Off by default.
+
 Nothing is written or translated here. Stdlib and PyYAML only.
 """
 
@@ -74,6 +80,7 @@ class Linker:
 
     def __init__(self, cfg: dict, entries: list[dict]) -> None:
         self.cfg = cfg
+        self.zwnj = dl.keeps_zwnj(cfg)
         tb = cfg["examples"]["tatoeba"]
         self.max_ngram = tb["max_ngram"]
         self.skip_pos = set(tb.get("skip_pos", []))
@@ -92,9 +99,37 @@ class Linker:
                 self._add(self.head, self.head_f, text, i)
             for f, _ in e.get("fm", []):
                 self._add(self.form, self.form_f, f, i)
+        self.segmenter = tb.get("segmenter")
+        if self.segmenter:
+            self.seg_max = max((len(k) for k in [*self.head, *self.form] if " " not in k), default=1)
+
+    def tokens(self, text: str) -> tuple[list[str], list[bool]]:
+        """The words of a sentence and which of them are written with a capital.
+        Normally the runs of letters; with `segmenter: longest-match` each run is
+        cut into the longest known headwords and forms, left to right."""
+        if not self.segmenter:
+            ws = words(text, zwnj=self.zwnj)
+            orig = dl.words(text, lower=False, zwnj=self.zwnj)
+            return ws, ([w[:1].isupper() for w in orig] if len(orig) == len(ws) else [False] * len(ws))
+        out: list[str] = []
+        for run in words(text, zwnj=self.zwnj):
+            i = 0
+            while i < len(run):
+                for n in range(min(self.seg_max, len(run) - i), 0, -1):
+                    if run[i:i + n] in self.head or run[i:i + n] in self.form:
+                        break
+                else:
+                    # Unknown: a run of Latin letters is one token, any other character its own.
+                    n = 1
+                    if run[i].isascii():
+                        while i + n < len(run) and run[i + n].isascii():
+                            n += 1
+                out.append(run[i:i + n])
+                i += n
+        return out, [False] * len(out)
 
     def _add(self, exact: dict, folded: dict, text: str, i: int) -> None:
-        ws = words(text)
+        ws = words(text, zwnj=self.zwnj)
         if not ws or len(ws) > self.max_ngram:
             return
         key = " ".join(ws)
@@ -189,13 +224,12 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
     freq: Counter[str] = Counter()
     toks: list[list[str]] = []
     caps_list: list[list[bool]] = []
+    linker = Linker(cfg, entries)
     for p in pairs:
-        ws = words(p["t"])
-        orig = dl.words(p["t"], lower=False)
+        ws, caps = linker.tokens(p["t"])
         toks.append(ws)
         freq.update(ws)
-        caps_list.append([w[:1].isupper() for w in orig] if len(orig) == len(ws) else [False] * len(ws))
-    linker = Linker(cfg, entries)
+        caps_list.append(caps)
     cap = ex["max_per_entry"]
     need_gloss = bool(ex.get("require_gloss_match"))
     gloss_cache: dict[int, set[str]] = {}
