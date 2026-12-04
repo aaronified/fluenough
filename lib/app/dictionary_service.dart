@@ -24,7 +24,9 @@ class DictionaryService extends ChangeNotifier {
     required DictionaryPacks packs,
     this.available = true,
     void Function(String message)? log,
-  }) : _packs = packs,
+  }) : // ignore: prefer_initializing_formals
+       _packs = packs,
+       // ignore: prefer_initializing_formals
        _log = log;
 
   /// A service with no network and memory for storage: the default of tests
@@ -162,7 +164,7 @@ class DictionaryService extends ChangeNotifier {
       _failed[language] = failure;
       _log?.call('Dictionary $language: download stopped: ${failure.name}');
     } else {
-      _readers.remove(language);
+      unawaited(_readers.remove(language));
       _log?.call('Dictionary $language: ${listing.version} installed');
     }
     try {
@@ -175,7 +177,7 @@ class DictionaryService extends ChangeNotifier {
 
   /// Removes [language]'s dictionary from the phone.
   Future<void> delete(String language) async {
-    _readers.remove(language);
+    unawaited(_readers.remove(language));
     _failed.remove(language);
     final removed = await _packs.remove(language);
     if (!removed) _log?.call('Dictionary $language: removing it failed');
