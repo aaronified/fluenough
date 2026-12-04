@@ -88,6 +88,25 @@ void main() {
     });
   });
 
+  group('a short English query', () {
+    test('leaves room for the entries whose gloss it is', () async {
+      final reader = await _open('prefix');
+      // Five headwords start with cat; gato is the cat.
+      final all = await _ids(reader, 'cat', match: DictionaryMatch.prefix);
+      expect(all, hasLength(5));
+      final hits = await reader.search('cat', limit: 4);
+      expect(hits, hasLength(4));
+      expect(
+        hits.where((h) => h.match == DictionaryMatch.prefix),
+        hasLength(2),
+      );
+      expect(
+        hits.singleWhere((h) => h.match == DictionaryMatch.gloss).entry.id,
+        'gato#noun',
+      );
+    });
+  });
+
   group('an entry', () {
     test('has its senses, forms, examples, origin and related words', () async {
       final reader = await _open('es');
@@ -282,6 +301,18 @@ void main() {
         expect(standing.cardsOf(other), isEmpty);
       },
     );
+
+    test('a capital the pack does not have is the same word', () async {
+      final reader = await _open('es');
+      final progress = MemoryProgress();
+      answer(progress, 'es-0001', <int>[4, 4, 4]);
+      final standing = DictionaryStanding(<Card>[
+        word('es-0001', 'Casa'),
+      ], RecentAnswers(progress.log));
+      expect(await byHeadword(reader, standing), <String, MasteryLevel>{
+        'casa': MasteryLevel.known,
+      });
+    });
 
     test('a second script of a word is the same word', () async {
       final reader = await _open('bn');

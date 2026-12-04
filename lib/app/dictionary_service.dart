@@ -60,6 +60,8 @@ class DictionaryService extends ChangeNotifier {
   DictionaryFailure? _indexFailure;
   Map<String, InstalledPack> _installed = const <String, InstalledPack>{};
   bool _loaded = false;
+  bool _installedRead = false;
+  Future<void>? _reading;
   Future<void>? _loading;
   final Map<String, DictionaryProgress> _progress =
       <String, DictionaryProgress>{};
@@ -71,6 +73,26 @@ class DictionaryService extends ChangeNotifier {
   /// Whether what is on the phone has been read: before it, a screen shows
   /// a spinner rather than "not downloaded".
   bool get loaded => _loaded;
+
+  /// Whether what is on the phone is known, from [load] or [readInstalled]
+  /// (always, for a build that cannot read dictionaries).
+  bool get installedKnown => !available || _loaded || _installedRead;
+
+  /// Reads only what is on the phone, never the network: for a row that
+  /// says how many dictionaries are downloaded before the Words tab or the
+  /// Dictionaries page was opened. Does nothing once it is known.
+  Future<void> readInstalled() {
+    if (installedKnown) return Future<void>.value();
+    return _reading ??= () async {
+      try {
+        _installed = await _packs.installed();
+      } on Object catch (e) {
+        _log?.call('Dictionaries: reading what is on the phone failed: $e');
+      }
+      _installedRead = true;
+      _notify();
+    }();
+  }
 
   /// Whether the index is being read now.
   bool get loadingIndex => _loading != null;

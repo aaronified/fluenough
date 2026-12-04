@@ -1,6 +1,7 @@
 import 'package:intl/intl.dart';
 
 import '../../core/dictionary/dictionary_packs.dart';
+import '../../core/dictionary/pack_manifest.dart';
 import '../../l10n/app_localizations.dart';
 
 /// A part of speech code of a pack (`noun`, `adj`) as the entry names it.
@@ -60,3 +61,17 @@ String dictionaryFailureText(
   DictionaryFailure.appTooOld => l10n.wordsFailureAppTooOld,
   DictionaryFailure.offline || null => l10n.wordsFailureOffline,
 };
+
+/// "Made from Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR).": each
+/// source of a pack with its own licence, as its notice names them, or null
+/// when the pack names none.
+String? sourcesLine(AppLocalizations l10n, Map<String, PackSource> sources) {
+  final parts = <String>[
+    for (final source in sources.values)
+      if (source.licence != null && source.licence!.isNotEmpty)
+        l10n.wordsSourceLicence(source.name, source.licence!),
+  ];
+  return parts.isEmpty
+      ? null
+      : l10n.wordsLicenceLine(parts.join(l10n.commonListSeparator));
+}

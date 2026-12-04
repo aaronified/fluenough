@@ -74,33 +74,64 @@ class DictionaryStanding {
 
   /// The entries of [reader]'s pack that are in a deck, by entry number, with
   /// the best standing of the deck words they are the headword of (or whose
-  /// other-script headword they are). One index lookup per deck word, and the
-  /// entry shards are read once each, in order, to check the spelling:
-  /// opening the Words tab never reads the whole pack for it.
-  Future<Map<int, MasteryLevel>> join(DictionaryPackReader reader) async {
+  /// other-script headword they are).
+  Future<Map<int, MasteryLevel>> join(DictionaryPackReader reader) async =>
+      levelsOf(await wordMap(reader));
+
+  /// Which deck spellings each entry of [reader]'s pack stands for, by entry
+  /// number. It depends on the words of the decks and the pack, never on the
+  /// answers: a screen keeps it and works out [levelsOf] again on each
+  /// answer. One index lookup per deck word, and the entry shards are read
+  /// once each, in order, to check the spelling: opening the Words tab never
+  /// reads the whole pack for it.
+  ///
+  /// A deck word written with a capital that the pack has in lower case
+  /// (Gracias, gracias) is the same word.
+  Future<Map<int, List<String>>> wordMap(DictionaryPackReader reader) async {
     final candidates = <int, List<String>>{};
     var looked = 0;
     for (final word in _byWord.keys) {
       // Hand the thread back now and then: a language's decks hold
       // thousands of words, and the lookups of cached shards never wait.
       if (++looked % 200 == 0) await Future<void>.delayed(Duration.zero);
-      for (final n in await reader.headwordNumbers(word)) {
+      var numbers = await reader.headwordNumbers(word);
+      if (numbers.isEmpty) {
+        final lower = nfc(word.toLowerCase());
+        if (lower != word) numbers = await reader.headwordNumbers(lower);
+      }
+      for (final n in numbers) {
         (candidates[n] ??= <String>[]).add(word);
       }
     }
     final numbers = candidates.keys.toList()..sort();
-    final joined = <int, MasteryLevel>{};
+    final mapped = <int, List<String>>{};
     for (final n in numbers) {
       final entry = await reader.entry(n);
       final spellings = <String>{
         nfc(entry.headword),
         for (final other in entry.otherForms) nfc(other),
       };
+      final words = <String>[
+        for (final word in candidates[n]!)
+          if (spellings.contains(word) ||
+              spellings.contains(nfc(word.toLowerCase())))
+            word,
+      ];
+      if (words.isNotEmpty) mapped[n] = words;
+    }
+    return mapped;
+  }
+
+  /// The best standing of each entry of [map] (from [wordMap]).
+  Map<int, MasteryLevel> levelsOf(Map<int, List<String>> map) {
+    final joined = <int, MasteryLevel>{};
+    for (final MapEntry(key: n, value: words) in map.entries) {
       MasteryLevel? best;
-      for (final word in candidates[n]!) {
-        if (!spellings.contains(word)) continue;
-        final level = _byWord[word]!;
-        if (best == null || level.index > best.index) best = level;
+      for (final word in words) {
+        final level = _byWord[word];
+        if (level != null && (best == null || level.index > best.index)) {
+          best = level;
+        }
       }
       if (best != null) joined[n] = best;
     }

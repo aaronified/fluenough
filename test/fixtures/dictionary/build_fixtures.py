@@ -61,12 +61,20 @@ BN = [
 ]
 
 
-def make(lang: str, entries: list[dict]) -> None:
+# Five headwords that start with "cat" and one whose English gloss is "cat":
+# a search for cat must show the gloss match among its first hits. Built
+# with the es rules into its own folder, which index.json does not list.
+PREFIX = [w("cata" + c, "noun", "made-up " + c) for c in "abcde"] + [
+    w("gato", "noun", "cat", g="m"),
+]
+
+
+def make(lang: str, entries: list[dict], folder: str | None = None) -> None:
     cfg = dl.load_config(lang)
     cfg["pack"]["shard_entries"] = 3
     cfg["pack"]["index_shard_keys"] = 8
     manifest, report = db.build(cfg, [dict(e) for e in entries], SOURCES,
-                                HERE / lang)
+                                HERE / (folder or lang))
     if report["problems"]:
         raise SystemExit(report["problems"])
     print(lang, manifest["counts"])
@@ -75,3 +83,4 @@ def make(lang: str, entries: list[dict]) -> None:
 if __name__ == "__main__":
     make("es", ES)
     make("bn", BN)
+    make("es", PREFIX, "prefix")

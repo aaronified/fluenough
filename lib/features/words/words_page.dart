@@ -132,6 +132,11 @@ class _WordsPageState extends State<WordsPage> {
     }
     final listing = service.listingOf(code);
     if (listing == null) {
+      if (service.loadingIndex && service.index == null) {
+        return Center(
+          child: CircularProgressIndicator(semanticsLabel: l10n.wordsOpening),
+        );
+      }
       if (service.index == null && service.indexFailure != null) {
         return EmptyState(
           icon: Icons.cloud_off_outlined,
@@ -195,12 +200,13 @@ class _DownloadPane extends StatelessWidget {
           style: theme.textTheme.bodyLarge,
         ),
         const SizedBox(height: 8),
-        Text(
-          l10n.wordsLicenceLine(listing.licence ?? 'CC BY-SA 4.0'),
-          style: theme.textTheme.bodySmall!.copyWith(
-            color: scheme.onSurfaceVariant,
+        if (sourcesLine(l10n, listing.sources) case final line?)
+          Text(
+            line,
+            style: theme.textTheme.bodySmall!.copyWith(
+              color: scheme.onSurfaceVariant,
+            ),
           ),
-        ),
         if (!listing.complete)
           Padding(
             padding: const EdgeInsetsDirectional.only(top: 8),
@@ -282,6 +288,10 @@ class _DictionaryViewState extends State<_DictionaryView> {
   Map<int, MasteryLevel>? _levels;
   String? _levelsKey;
   int _levelsRun = 0;
+  String? _pendingKey;
+  Timer? _standingTimer;
+  Map<int, List<String>>? _wordMap;
+  String? _wordMapKey;
 
   List<DictionaryHit>? _hits;
   int _searchRun = 0;
@@ -326,32 +336,60 @@ class _DictionaryViewState extends State<_DictionaryView> {
   @override
   void dispose() {
     _debounce?.cancel();
+    _standingTimer?.cancel();
     _controller.dispose();
     super.dispose();
   }
 
   /// Works out where each word of the pack stands, again when the answers or
-  /// the decks changed.
+  /// the decks changed, and only while the Words tab is the one shown: a
+  /// review answer on Today costs this tab nothing. A change waits a moment,
+  /// so that a run of answers is one pass, and a pass that a newer change
+  /// has passed by is dropped.
   void _refreshStanding(AppState state, DictionaryPackReader reader) {
+    if (state.shellTab.value != ShellTab.words) return;
     final key =
         '${state.progress.log.length}/'
         '${state.decksOf(widget.language).length}';
-    if (key == _levelsKey) return;
-    _levelsKey = key;
+    if (key == _levelsKey || key == _pendingKey) return;
+    _pendingKey = key;
+    _standingTimer?.cancel();
+    _standingTimer = Timer(
+      _levels == null ? Duration.zero : const Duration(milliseconds: 400),
+      () => unawaited(_recompute(state, reader, key)),
+    );
+  }
+
+  Future<void> _recompute(
+    AppState state,
+    DictionaryPackReader reader,
+    String key,
+  ) async {
     final run = ++_levelsRun;
-    final cards = [
-      for (final entry in state.decksOf(widget.language)) ...entry.cards,
-    ];
-    final standing = DictionaryStanding(cards, state.recentAnswers);
-    unawaited(() async {
-      try {
-        final levels = await standing.join(reader);
+    try {
+      final decks = state.decksOf(widget.language);
+      final cards = [for (final entry in decks) ...entry.cards];
+      final standing = DictionaryStanding(cards, state.recentAnswers);
+      // Which entries the deck words are depends on the words and the pack,
+      // not on the answers: worked out once per set of decks.
+      final mapKey = '${decks.length}/${cards.length}';
+      if (_wordMap == null || _wordMapKey != mapKey) {
+        final map = await standing.wordMap(reader);
         if (!mounted || run != _levelsRun) return;
-        setState(() => _levels = levels);
-      } on Object catch (e) {
-        state.log.warning('Dictionary: reading the standing failed: $e');
+        _wordMap = map;
+        _wordMapKey = mapKey;
       }
-    }());
+      final levels = standing.levelsOf(_wordMap!);
+      if (!mounted || run != _levelsRun) return;
+      setState(() {
+        _levels = levels;
+        _levelsKey = key;
+        _pendingKey = null;
+      });
+    } on Object catch (e) {
+      _pendingKey = null;
+      state.log.warning('Dictionary: reading the standing failed: $e');
+    }
   }
 
   void _onQuery(String text) {
@@ -551,7 +589,10 @@ class _DictionaryViewState extends State<_DictionaryView> {
     final reader = _reader;
     if (reader == null) return _broken(context, state);
     return ListenableBuilder(
-      listenable: state.progress,
+      listenable: Listenable.merge(<Listenable>[
+        state.progress,
+        state.shellTab,
+      ]),
       builder: (context, _) {
         _refreshStanding(state, reader);
         return _content(context, state, reader);
@@ -777,6 +818,14 @@ class _DictionaryViewState extends State<_DictionaryView> {
         ),
       );
     }
+    if (_view.pill != _Pill.all && _levels == null) {
+      return const SliverToBoxAdapter(
+        child: Padding(
+          padding: EdgeInsets.all(32),
+          child: Center(child: CircularProgressIndicator()),
+        ),
+      );
+    }
     final shown = <DictionaryHit>[
       for (final hit in hits)
         if (_view.pill == _Pill.all ||
@@ -948,53 +997,58 @@ class _EntryRow extends StatelessWidget {
     final muted = theme.textTheme.bodyMedium!.copyWith(
       color: scheme.onSurfaceVariant,
     );
-    return InkWell(
-      onTap: onTap,
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 56),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.symmetric(
-            horizontal: 16,
-            vertical: 8,
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              if (matchedForm != null)
-                Text(l10n.wordsMatchedForm(matchedForm!), style: muted),
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: <Widget>[
-                  Expanded(
-                    child: info == null
-                        ? Text(e.headword, style: theme.textTheme.titleLarge)
-                        : TargetText(
-                            e.headword,
-                            language: info,
-                            fontSize: 22,
-                            textAlign: TextAlign.start,
-                          ),
-                  ),
-                  if (level != null) StatusPill(level: level!),
-                ],
-              ),
-              if (sound.isNotEmpty) Text(sound, style: muted),
-              Text(
-                gloss.isEmpty
-                    ? posLine(l10n, e.pos, e.gender)
-                    : l10n.wordsRowLine(posLine(l10n, e.pos, e.gender), gloss),
-                style: theme.textTheme.bodyMedium,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-              ),
-              if (inDecksKnown)
-                Text(
-                  level != null ? l10n.wordsInDeck : l10n.wordsNotInDeck,
-                  style: theme.textTheme.labelSmall!.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
+    return MergeSemantics(
+      child: InkWell(
+        onTap: onTap,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 56),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: 16,
+              vertical: 8,
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                if (matchedForm != null)
+                  Text(l10n.wordsMatchedForm(matchedForm!), style: muted),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: <Widget>[
+                    Expanded(
+                      child: info == null
+                          ? Text(e.headword, style: theme.textTheme.titleLarge)
+                          : TargetText(
+                              e.headword,
+                              language: info,
+                              fontSize: 22,
+                              textAlign: TextAlign.start,
+                            ),
+                    ),
+                    if (level != null) StatusPill(level: level!),
+                  ],
                 ),
-            ],
+                if (sound.isNotEmpty) Text(sound, style: muted),
+                Text(
+                  gloss.isEmpty
+                      ? posLine(l10n, e.pos, e.gender)
+                      : l10n.wordsRowLine(
+                          posLine(l10n, e.pos, e.gender),
+                          gloss,
+                        ),
+                  style: theme.textTheme.bodyMedium,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
+                if (inDecksKnown)
+                  Text(
+                    level != null ? l10n.wordsInDeck : l10n.wordsNotInDeck,
+                    style: theme.textTheme.labelSmall!.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+                  ),
+              ],
+            ),
           ),
         ),
       ),

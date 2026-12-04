@@ -115,13 +115,37 @@ class _DictionaryEntryPageState extends State<DictionaryEntryPage> {
   }
 }
 
-class _EntryView extends StatelessWidget {
+class _EntryView extends StatefulWidget {
   const _EntryView({required this.request, required this.loaded});
 
   final DictionaryEntryRequest request;
   final _Loaded loaded;
 
+  @override
+  State<_EntryView> createState() => _EntryViewState();
+}
+
+class _EntryViewState extends State<_EntryView> {
+  DictionaryEntryRequest get request => widget.request;
+  _Loaded get loaded => widget.loaded;
   DictionaryEntry get entry => loaded.entry;
+
+  DictionaryStanding? _standing;
+  String? _standingKey;
+
+  /// The learner's standing with the words of the decks, worked out again
+  /// only when the answers or the decks change, not on each build.
+  DictionaryStanding _standingOf(AppState state) {
+    final decks = state.decksOf(request.language);
+    final key = '${state.progress.log.length}/${decks.length}';
+    if (_standing == null || key != _standingKey) {
+      _standingKey = key;
+      _standing = DictionaryStanding([
+        for (final deck in decks) ...deck.cards,
+      ], state.recentAnswers);
+    }
+    return _standing!;
+  }
 
   Future<void> _openRelated(BuildContext context, String word) async {
     final l10n = AppLocalizations.of(context)!;
@@ -148,6 +172,45 @@ class _EntryView extends StatelessWidget {
     }
   }
 
+  /// The credit Tatoeba's licence asks for under one of its sentences: who
+  /// wrote it, who translated it, and a link to the sentence.
+  Widget _tatoebaCredit(BuildContext context, DictionaryExample e) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final style = theme.textTheme.labelSmall!.copyWith(
+      color: theme.colorScheme.onSurfaceVariant,
+    );
+    final url = e.id == null
+        ? null
+        : loaded.reader.manifest.sources['t']?.sentenceFor(e.id!);
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(start: 4, bottom: 8),
+      child: Wrap(
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 8,
+        children: <Widget>[
+          Text(
+            e.by == null
+                ? l10n.wordsEntryTatoeba
+                : l10n.wordsEntryTatoebaBy(e.by!),
+            style: style,
+          ),
+          if (e.translationBy != null)
+            Text(
+              l10n.wordsEntryTatoebaTranslation(e.translationBy!),
+              style: style,
+            ),
+          if (url != null)
+            TextButton(
+              onPressed: () =>
+                  AppScope.read(context).links.open(url.toString()),
+              child: Text(l10n.wordsEntrySentenceLink),
+            ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
@@ -156,10 +219,7 @@ class _EntryView extends StatelessWidget {
     final state = AppScope.of(context);
     final info = state.languageByCode(request.language);
     final manifest = loaded.reader.manifest;
-    final cards = [
-      for (final deck in state.decksOf(request.language)) ...deck.cards,
-    ];
-    final standing = DictionaryStanding(cards, state.recentAnswers);
+    final standing = _standingOf(state);
     final level = standing.ofEntry(entry);
     final inDecks = standing.cardsOf(entry);
     final muted = theme.textTheme.bodyMedium!.copyWith(
@@ -362,21 +422,7 @@ class _EntryView extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
                     example(e),
-                    if (e.source == 't')
-                      Padding(
-                        padding: const EdgeInsetsDirectional.only(
-                          start: 4,
-                          bottom: 8,
-                        ),
-                        child: Text(
-                          e.by == null
-                              ? l10n.wordsEntryTatoeba
-                              : l10n.wordsEntryTatoebaBy(e.by!),
-                          style: theme.textTheme.labelSmall!.copyWith(
-                            color: scheme.onSurfaceVariant,
-                          ),
-                        ),
-                      ),
+                    if (e.source == 't') _tatoebaCredit(context, e),
                   ],
                 ),
             ]),
@@ -420,10 +466,8 @@ class _EntryView extends StatelessWidget {
           if (entry.antonyms.isNotEmpty)
             section(l10n.wordsEntryOpposites, <Widget>[chips(entry.antonyms)]),
           section(l10n.wordsEntrySources, <Widget>[
-            Text(
-              l10n.wordsLicenceLine(manifest.licence ?? 'CC BY-SA 4.0'),
-              style: muted,
-            ),
+            if (sourcesLine(l10n, manifest.sources) case final line?)
+              Text(line, style: muted),
             if (wiktionary != null)
               TextButton.icon(
                 onPressed: () => state.links.open(wiktionary.toString()),

@@ -125,6 +125,19 @@ void main() {
     expect(find.text(l10n.wordsEntryMeanings), findsOneWidget);
     expect(find.textContaining('child; boy'), findsOneWidget);
     expect(find.text('The boy plays.'), findsWidgets);
+    // Tatoeba's credit: the author, the translator, and each licence named.
+    expect(
+      find.text(l10n.wordsEntryTatoebaBy('ana'), skipOffstage: false),
+      findsOneWidget,
+    );
+    expect(
+      find.text(l10n.wordsEntryTatoebaTranslation('ben'), skipOffstage: false),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('CC BY 2.0 FR', skipOffstage: false),
+      findsOneWidget,
+    );
     expect(
       find.text(l10n.wordsEntryOrigin, skipOffstage: false),
       findsOneWidget,

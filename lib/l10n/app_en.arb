@@ -19197,15 +19197,32 @@
       }
     }
   },
-  "wordsLicenceLine": "Made from Wiktionary and Tatoeba, shared under {licence}.",
+  "wordsLicenceLine": "Made from {sources}.",
   "@wordsLicenceLine": {
-    "description": "Words tab: the licence of a dictionary.",
+    "description": "Words tab and entry page: where a dictionary's texts come from, with each source's licence.",
     "placeholders": {
-      "licence": {
+      "sources": {
         "type": "String",
-        "example": "CC BY-SA 4.0"
+        "example": "Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR)"
       }
     }
+  },
+  "wordsSourceLicence": "{name} ({licence})",
+  "@wordsSourceLicence": {
+    "description": "A source of a dictionary and its licence.",
+    "placeholders": {
+      "name": {"type": "String", "example": "Tatoeba"},
+      "licence": {"type": "String", "example": "CC BY 2.0 FR"}
+    }
+  },
+  "wordsEntryTatoebaTranslation": "translation by {by}",
+  "@wordsEntryTatoebaTranslation": {
+    "description": "Credit under a Tatoeba example: who translated the sentence.",
+    "placeholders": {"by": {"type": "String", "example": "ben"}}
+  },
+  "wordsEntrySentenceLink": "View the sentence",
+  "@wordsEntrySentenceLink": {
+    "description": "Opens a Tatoeba sentence's page in the browser."
   },
   "wordsPartial": "Still growing: more words are added with each update.",
   "@wordsPartial": {
