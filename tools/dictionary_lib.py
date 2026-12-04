@@ -60,7 +60,19 @@ def load_config(lang_or_path: str | Path) -> dict:
     except (OSError, yaml.YAMLError) as e:
         raise ConfigError(f"{p}: {e}") from e
     check_config(cfg, p)
+    lowercase_tags(cfg)
     return cfg
+
+
+def lowercase_tags(cfg: dict) -> None:
+    """The config's tag lists in lower case (tags are compared in lower case, so
+    `Slang` in a config would never match): `filters.drop_sense_tags`,
+    `filters.drop_form_tags`, `examples.sensitive_tags`. Done once on load."""
+    for block, key in (("filters", "drop_sense_tags"), ("filters", "drop_form_tags"),
+                       ("examples", "sensitive_tags")):
+        lst = (cfg.get(block) or {}).get(key)
+        if isinstance(lst, list):
+            cfg[block][key] = [t.lower() if isinstance(t, str) else t for t in lst]
 
 
 def check_config(cfg: object, where: object = "config") -> None:
@@ -121,6 +133,7 @@ def check_config(cfg: object, where: object = "config") -> None:
     flt = cfg.get("filters")
     need(isinstance(flt, dict) and isinstance(flt.get("pos"), dict) and flt["pos"],
          "filters.pos must map kaikki's parts of speech to short codes")
+    _check_filter_options(flt, where, need)
     for key in ("drop_sense_tags", "drop_form_tags"):
         need(isinstance(flt.get(key), list), f"filters.{key} must be a list")
     need(isinstance(flt.get("forms_in_script", False), bool), "filters.forms_in_script must be true or false")
@@ -158,6 +171,62 @@ def check_config(cfg: object, where: object = "config") -> None:
          and isinstance(sr.get("lowercase"), bool), "search.strip_marks and lowercase are required")
     for key in ("gloss_senses", "gloss_min_len", "gloss_max_entries_per_word"):
         need(isinstance(sr.get(key), int) and sr[key] > 0, f"search.{key} must be a number")
+    fm = sr.get("fold_map")
+    need(fm is None or (isinstance(fm, dict) and all(
+        isinstance(k, str) and k and isinstance(v, str) for k, v in fm.items())),
+         "search.fold_map must map text to text (a key is never empty)")
+    dc = sr.get("drop_chars")
+    need(dc is None or (isinstance(dc, list) and all(isinstance(x, str) and x for x in dc)),
+         "search.drop_chars must be a list of text")
+    need(isinstance(sr.get("kana_fold", False), bool), "search.kana_fold must be true or false")
+    eng = cfg["engines"]
+    need(eng.get("ipa_input") in (None, "stressed_form"),
+         "engines.ipa_input must be stressed_form")
+    need(eng.get("ipa_hint") in (None, "head_template_tr"),
+         "engines.ipa_hint must be head_template_tr")
+    need(eng.get("reading_source") in (None, "head_template"),
+         "engines.reading_source must be head_template")
+    seg = (cfg.get("examples") or {}).get("tatoeba") or {}
+    need(seg.get("segmenter") in (None, "longest-match"),
+         "examples.tatoeba.segmenter must be longest-match")
+    gates = cfg.get("gates")
+    need(gates is None or (isinstance(gates, dict) and isinstance(gates.get("strict_tr", False), bool)),
+         "gates.strict_tr must be true or false")
+
+
+def _check_filter_options(flt: dict, where: object, need) -> None:
+    """The optional `filters.*` keys of the batch of 2026-12 (all absent by default)."""
+    for key in ("headword_drop", "drop_gloss_patterns"):
+        pats = flt.get(key, [])
+        need(isinstance(pats, list) and all(isinstance(x, str) for x in pats),
+             f"filters.{key} must be a list of regular expressions")
+        for pat in pats:
+            try:
+                re.compile(pat)
+            except re.error as e:
+                raise ConfigError(f"{where}: filters.{key} {pat!r}: {e}") from e
+    need(isinstance(flt.get("no_forms_pos", []), list)
+         and all(isinstance(x, str) for x in flt.get("no_forms_pos", [])),
+         "filters.no_forms_pos must be a list of part-of-speech codes")
+    need(flt.get("target_fold") in (None, "search", "marks"),
+         "filters.target_fold must be search or marks")
+    eq = flt.get("target_equiv", [])
+    need(isinstance(eq, list) and all(isinstance(g, list) and len(g) >= 2
+                                      and all(isinstance(x, str) and x for x in g) for g in eq),
+         "filters.target_equiv must be a list of lists of equivalent text, like [[\"a\", \"b\"]]")
+    fs = flt.get("form_split")
+    if fs is not None:
+        sep = fs.get("separator") if isinstance(fs, dict) else None
+        need(isinstance(sep, str) and sep or (isinstance(sep, list) and sep
+                                              and all(isinstance(x, str) and x for x in sep)),
+             "filters.form_split must be {separator: <text or list of text>}")
+    need(not eq or flt.get("target_fold"), "filters.target_equiv needs filters.target_fold")
+    hf = flt.get("headword_form")
+    if hf is not None:
+        need(isinstance(hf, dict) and isinstance(hf.get("tag"), str) and hf["tag"].strip()
+             and isinstance(hf.get("scripts"), list) and hf["scripts"]
+             and all(isinstance(x, str) and x for x in hf["scripts"]),
+             "filters.headword_form must be {tag: <text>, scripts: [<script name>, ...]}")
 
 
 # --- Words ---------------------------------------------------------------------
@@ -166,16 +235,66 @@ def nfc(text: str) -> str:
     return unicodedata.normalize("NFC", text)
 
 
+_FOLD_MAPS: dict[int, tuple] = {}
+
+
+def _fold_map(fm: dict) -> tuple:
+    """(the map's object, its (key, value) pairs longest key first), cached per
+    map object: keys and values are NFKD, as the text they are matched in."""
+    hit = _FOLD_MAPS.get(id(fm))
+    if hit is None or hit[0] is not fm:
+        pairs = sorted(((unicodedata.normalize("NFKD", k), unicodedata.normalize("NFKD", v))
+                        for k, v in fm.items()), key=lambda kv: (-len(kv[0]), kv[0]))
+        hit = _FOLD_MAPS[id(fm)] = (fm, pairs)
+    return hit
+
+
+def _apply_fold_map(s: str, pairs: list) -> str:
+    out: list[str] = []
+    i = 0
+    while i < len(s):
+        for k, v in pairs:
+            if s.startswith(k, i):
+                out.append(v)
+                i += len(k)
+                break
+        else:
+            out.append(s[i])
+            i += 1
+    return "".join(out)
+
+
 def fold(text: str, cfg: dict) -> str:
     """The search key of [text]: what a learner's typing is reduced to, and
     what the index's keys are reduced to (Dictionary-Pack-Format.md,
-    "Search keys"). The app must do the same, so it is three steps and no more."""
+    "Search keys"). The app must do the same. The steps, in this order:
+    1. NFKD; 2. lower case (`search.lowercase`); 3. `search.kana_fold`
+    (katakana U+30A1..U+30F6 to hiragana, code point minus 0x60); 4.
+    `search.fold_map` (keys matched in the text from the left, longest key first,
+    one pass, the replacement is not looked at again); 5. `search.drop_chars`
+    removed; 6. combining marks (combining class not 0) removed
+    (`search.strip_marks`); 7. NFC. Steps 3 to 5 are skipped when the config
+    has no such key, which is the behaviour before they existed."""
+    sr = cfg["search"]
     s = unicodedata.normalize("NFKD", text)
-    if cfg["search"]["strip_marks"]:
-        s = "".join(c for c in s if not unicodedata.combining(c))
-    if cfg["search"]["lowercase"]:
+    if sr["lowercase"]:
         s = s.lower()
+    if sr.get("kana_fold"):
+        s = "".join(chr(ord(c) - 0x60) if "\u30a1" <= c <= "\u30f6" else c for c in s)
+    fm = sr.get("fold_map")
+    if fm:
+        s = _apply_fold_map(s, _fold_map(fm)[1])
+    dc = sr.get("drop_chars")
+    if dc:
+        for d in dc:
+            s = s.replace(unicodedata.normalize("NFKD", d), "")
+    if sr["strip_marks"]:
+        s = "".join(c for c in s if not unicodedata.combining(c))
     return unicodedata.normalize("NFC", s)
+
+
+def has_latin(text: str) -> bool:
+    return any(unicodedata.name(c, "").startswith("LATIN ") for c in text)
 
 
 def reading_keys(reading: str, cfg: dict) -> list[str]:
@@ -183,7 +302,14 @@ def reading_keys(reading: str, cfg: dict) -> list[str]:
     folds text, and the reading with its marks removed. `strip_marks` is for
     the headword's script (false for the Indic scripts, whose marks are
     letters), but a reading is Latin text with diacritics (`bhāt`, `pôṛe`) that
-    a learner types without them (`bhat`, `pore`), so both keys are indexed."""
+    a learner types without them (`bhat`, `pore`), so both keys are indexed.
+
+    A reading with letters but none of them Latin (Japanese kana) gets one key
+    only: the reading as written, folded with the marks kept (stripping them
+    would turn が into か); hiragana and katakana are one key by the config's
+    `search.kana_fold`."""
+    if not has_latin(reading) and any(unicodedata.category(c)[0] == "L" for c in reading):
+        return [fold(reading, {"search": {**cfg["search"], "strip_marks": False}})]
     plain = fold(reading, {"search": {**cfg["search"], "strip_marks": True}})
     return list(dict.fromkeys([fold(reading, cfg), plain]))
 
@@ -205,17 +331,32 @@ def other_script_keys(spellings: list[str], cfg: dict) -> list[str]:
     return list(dict.fromkeys(out))
 
 
-def words(text: str, lower: bool = True) -> list[str]:
+ZWNJ = "\u200c"
+
+
+def keeps_zwnj(cfg: dict) -> bool:
+    """Whether the language treats U+200C as part of a word (its
+    `search.drop_chars` lists it: Persian)."""
+    return ZWNJ in ((cfg.get("search") or {}).get("drop_chars") or [])
+
+
+def words(text: str, lower: bool = True, zwnj: bool = False) -> list[str]:
     """The lower-case words of [text]: runs of letters and of the combining
     marks that belong to them. In the Indic scripts the vowel signs, the virama
     and the nukta are marks (categories Mc and Mn, which `\\w` does not match),
     so a letters-only pattern would cut a Bengali word at every sign; a mark
-    with no letter before it ends nothing and starts nothing."""
+    with no letter before it ends nothing and starts nothing. With [zwnj] a
+    zero-width non-joiner with a letter on both sides stays inside the word
+    (Persian `\u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u0645`); anywhere else it is a separator as before."""
     out: list[str] = []
     cur: list[str] = []
-    for c in (nfc(text).lower() if lower else nfc(text)):
+    text = nfc(text).lower() if lower else nfc(text)
+    for i, c in enumerate(text):
         cat = unicodedata.category(c)
         if cat[0] == "L" or (cat[0] == "M" and cur):
+            cur.append(c)
+        elif (zwnj and c == ZWNJ and cur and i + 1 < len(text)
+              and unicodedata.category(text[i + 1])[0] == "L"):
             cur.append(c)
         elif cur:
             out.append("".join(cur))
@@ -302,6 +443,7 @@ class Blocker:
                         "tr": [re.compile(p) for p in en.get("phrases", [])]}
         self.link = link_regex(ex.get("link_tlds", []))
         self.max_digits = ex.get("max_digits", 4)
+        self.zwnj = keeps_zwnj(cfg)
 
     def reason(self, text: str, side: str = "t") -> str | None:
         if EMAIL.search(text) or self.link.search(text):
@@ -309,7 +451,7 @@ class Blocker:
         if sum(1 for c in text if c.isdigit()) > self.max_digits:
             return "too many digits"
         fcfg = self.cfg if side == "t" else self.en_cfg
-        folded = [fold(w, fcfg) for w in words(text)]
+        folded = [fold(w, fcfg) for w in words(text, zwnj=self.zwnj and side == "t")]
         for fw in folded:
             if fw in self.words[side] or any(p.search(fw) for p in self.patterns[side]):
                 return f"the word {fw!r}"
@@ -345,9 +487,9 @@ def tag_words(tags: object) -> set[str]:
 
 def dropped_tags(tags: object, drop: object) -> list[str]:
     """The members of [drop] that [tags] hold, as a tag or as one of its words
-    (`ethnic-slur` is dropped by `slur`). Used by the converter to drop a sense
-    and by the validator to prove none is left."""
-    return sorted(set(drop) & tag_words(tags))
+    (`ethnic-slur` is dropped by `slur`), compared in lower case. Used by the
+    converter to drop a sense and by the validator to prove none is left."""
+    return sorted({d.lower() for d in drop} & tag_words(tags))
 
 
 def script_ok(word: str, cfg: dict) -> bool:
