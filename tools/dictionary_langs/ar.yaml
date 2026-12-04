@@ -1,0 +1,210 @@
+# The Arabic (Modern Standard) dictionary's config (wiki/Plan-Dictionary.md,
+# Dictionary-Pack-Format.md, Dictionary-New-Language.md). Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+#
+# Code and source. The app's code is `ar` (ISO 639-3 `arb`). Wiktionary's
+# `Arabic` extract (kaikki.org) is Modern Standard Arabic plus the Classical
+# language (one L2 section `Arabic`; the colloquial varieties are separate
+# extracts and are not used). Tatoeba's `arb` is a 404; its macrolanguage
+# code `ara` answers (200) and holds the Modern Standard sentences, so
+# `ara` is used.
+# Script. The language entry (assets/languages.yaml) lists one script, `arabic`;
+# every letter is named `ARABIC LETTER ...`, prefix ARABIC. Not in script:
+# HEBREW, SYRIAC, LATIN and symbol headwords are skipped and counted.
+# Headwords. Wiktionary's Arabic page titles are written BARE (no short-vowel
+# marks): 233,404 of 233,417 records have none. The vowelled spelling
+# (كِتَاب) is only in the forms rows, where the `canonical` row is dropped
+# (Spanish's table-marker set) and the declension and conjugation rows are
+# vowelled. The pack's headword is the source's bare title; with
+# `strip_marks` a learner typing either way finds it.
+schema: 1
+language: "ar"
+name: "Arabic"
+scripts: ["ARABIC"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Arabic"
+    url: "https://kaikki.org/dictionary/Arabic/kaikki.org-dictionary-Arabic.jsonl"
+    lang_code: "ar"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Arabic"
+  # Tatoeba's `arb` is a 404; `ara` (the macrolanguage) answers.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ara"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns,
+  # 2,513), `character`, `symbol`, `punct`, `suffix`, `prefix`, `interfix`,
+  # `root`, `abbrev`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # Spanish's safety set (lower case: the converter lowercases sense tags), plus
+  # `dialectal` (76 senses of local varieties: the course teaches Modern
+  # Standard). The extract uses no `taboo`, `vulgar` or `slur` tag (their
+  # entries are listed in block lists below). `colloquial`, `figuratively`,
+  # `Classical`, `historical`, `dated`, `idiomatic` senses are kept and shown
+  # with their tag.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "taboo", "misspelling", "nonstandard", "dialectal"]
+  # Spanish's table markers, the romanisation rows (Latin) and the canonical
+  # row. The declension tables' own tags (`triptote`, `nominative`, ...) are
+  # not markers: they are real tags and stay on the form rows.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's. Whole words after
+  # the config's folding (NFKD, marks removed: the harakat are gone; أ إ آ fold
+  # to ا, so the words below are written with a bare alef). The patterns take
+  # the definite article and the one-letter prefixes (و ف ب ل ك) as an optional
+  # start and the letter variants ي/ى and ة/ه as classes, because Tatoeba
+  # sentences are often typed loosely.
+  # Only words that are certain, Modern Standard, sexual, rape, suicide,
+  # hanging, condom or slur terms. LEFT OUT on purpose (an ordinary sense next
+  # to the offensive one, or ambiguous): `جنس` (sex, also kind/gender),
+  # `جنسية` (nationality), `كس` and `زب`, `قضيب` (penis, also rod), `قواد`
+  # (pimp, also plural of leader), `شاذ` (gay, also odd), `مثلي`, `عبد`
+  # (slave, servant), `كافر`, `ملعون`, `فرج` (relief), `خصية`, `ثدي`, `صدر`,
+  # `عري`, `عارية`, `ساقطة`, `خليع`, `غرق`, `معصم`, `رقبة`, `حبل`, `ريب`,
+  # `زنجي` and `اسود` (descriptive too), `سافل`, `حقير`, `غشاء`.
+  max_digits: 4
+  block_words:
+      ["سكس", "سيكس", "سكسي", "سيكسي", "بورنو", "بورن", "بورنوغرافيا", "اباحي",
+       "اباحيه", "اباحية", "اباحيون", "جنسي", "جنسيه", "جنسيا", "جنسيون", "شهوه",
+       "شهوة", "شهواني", "شهوانية", "شهوات", "دعاره", "دعارة", "داعره", "داعرة",
+       "عاهره", "عاهرة", "عاهر", "عاهرات", "مومس", "مومسات", "بغاء",
+       "قحبه", "قحبة", "شرموطه", "شرموطة", "شرموط", "منيوك", "نيك", "ينيك",
+       "زنا", "زاني", "زانيه", "زانية", "زناة", "لواط", "لوطي", "استمناء", "جماع",
+       "مضاجعه", "مضاجعة", "مهبل", "بظر", "اغتصاب", "اغتصبت",
+       "اغتصبه", "اغتصبوا", "اغتصب", "مغتصب", "مغتصبه", "مغتصبة", "انتحار",
+       "انتحر", "انتحرت", "انتحروا", "منتحر", "منتحره", "منتحرة", "انتحاري",
+       "شنق", "شنقا", "شنقه", "شنقت", "شنقوا", "مشنقه", "مشنقة", "مشانق",
+       "كوندوم", "كندوم", "كوندومات", "tatoeba"]
+  block_patterns:
+      ["^(?:[وفبلك]?ال|لل|[وفبلك])?س[يى]?كس[يى]?", "^(?:[وفبلك]?ال|لل|[وفبلك])?بورن",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?اباح[يى]", "^(?:[وفبلك]?ال|لل|[وفبلك])?جنس[يى]$",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?شهو[ةه]", "^(?:[وفبلك]?ال|لل|[وفبلك])?دعار[ةه]", "^(?:[وفبلك]?ال|لل|[وفبلك])?داعر[ةه]",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?عاهر", "^(?:[وفبلك]?ال|لل|[وفبلك])?مومس", "^(?:[وفبلك]?ال|لل|[وفبلك])?بغاء",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?[قك]حب[ةه]", "^(?:[وفبلك]?ال|لل|[وفبلك])?شرموط", "^(?:[وفبلك]?ال|لل|[وفبلك])?منيوك",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?ن[يى]ك$", "^(?:[وفبلك]?ال|لل|[وفبلك])?زنا$", "^(?:[وفبلك]?ال|لل|[وفبلك])?زان[يى]",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?زان[ةه]$", "^(?:[وفبلك]?ال|لل|[وفبلك])?لواط", "^(?:[وفبلك]?ال|لل|[وفبلك])?لوط[يى]$",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?استمناء", "^(?:[وفبلك]?ال|لل|[وفبلك])?مضاجع", "^(?:[وفبلك]?ال|لل|[وفبلك])?مهبل",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?بظر", "^(?:[وفبلك]?ال|لل|[وفبلك])?اغتصاب", "^(?:[وفبلك]?ال|لل|[وفبلك])?[مي]?غتصب",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?اغتصب", "^(?:[وفبلك]?ال|لل|[وفبلك])?(?:ان|من)تحار", "^(?:[وفبلك]?ال|لل|[وفبلك])?(?:ان|من)تحر",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?شنق(?:ا|ه|ت|وا|ني|نا|ها|وه|ك|ة)?$", "^(?:[وفبلك]?ال|لل|[وفبلك])?مشنق[ةه]",
+       "^(?:[وفبلك]?ال|لل|[وفبلك])?مشانق", "^(?:[وفبلك]?ال|لل|[وفبلك])?[كق]ون?دوم", "^(?:[وفبلك]?ال|لل|[وفبلك])?[كق]ندوم",
+       "^tatoeba",
+       "[a-z]"]
+  # The last pattern, `[a-z]`, drops any example whose Arabic side holds a Latin
+  # letter: Wiktionary examples carry a romanisation line after the sentence or
+  # are wholly romanised. Searched only in the Arabic side.
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # sexual, rape, self-harm (killing, hanging, drowning, burning oneself,
+  # cutting the wrists), condom phrases.
+  block_phrases:
+      ["علاق\\w* جنسي", "(?:ممارس|مارس|يمارس|تمارس|نمارس|امارس)\\w* (?:ال)?جنس\\b", "اعتداء جنسي", "اعتداءات جنسي",
+       "تحرش جنسي", "تحرشا جنسي", "عنف جنسي", "جنس (?:فموي|شرجي)", "اتصال جنسي",
+       "عمل جنسي", "عضو (?:ال)?(?:تناسلي|ذكري)", "اعضاء (?:ال)?تناسلي", "اعضاء جنسي",
+       "عازل (?:ال)?ذكري", "واقي (?:ال)?ذكري",
+       "قتل (?:ال)?نفس", "قتل (?:نفس[هيكنا]\\w*)", 
+       "(?:قتلت|قتل|يقتل|تقتل|اقتل|قتلوا|قتلنا|اقتلي|اقتلوا) (?:نفس[هيكا]|نفس\\w*)",
+       "(?:شنق|شنقت|شنقوا|يشنق|اشنق|تشنق) (?:نفس|ذات)",
+       "(?:اغرق|اغرقت|يغرق|تغرق|اغرقوا|اغرقي|غرقت) (?:نفس|ذات)",
+       "(?:احرق|احرقت|يحرق|تحرق|حرق|احرقوا) (?:نفس|ذات)",
+       "(?:تسمم|سمم) (?:نفس|ذات)",
+       "(?:قطع|قطعت|يقطع|تقطع|اقطع|قطعوا|قطعن|قطعنا) (?:ال)?(?:معصم|شراي|شريان|وريد|اوردت)",
+       "(?:قطع|قطعت|يقطع|تقطع|اقطع|قطعوا) معاصم",
+       "القى (?:ب)?نفس\\w* من", "القت (?:ب)?نفس\\w* من", "رمت (?:ب)?نفس\\w* من",
+       "رمى (?:ب)?نفس\\w* من", "انهي حياتي", "انهاء حياتي", "انهى حياته", "انهت حياتها",
+       "انهي حياتك",
+       "مسدس\\w* (?:في|على) (?:فم|را[سأ]س|صدغ)", "(?:اطلق|اطلقت|يطلق|اطلقوا)\\w* (?:ال)?(?:نار|رصاص\\w*) (?:على|في) (?:نفس|را[سأ]س|صدغ|فم)\\w*", "(?:اقتل|اشنق|اغرق) نفسي", "اريد (?:ان )?اموت", "اتمنى (?:ان )?اموت"]
+  link_tlds: ["ae", "sa", "eg", "jo", "lb", "iq", "ma", "dz", "tn", "sy", "ly", "ps"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "prep"]
+    require_gloss_match: true
+# No IPA and no reading. tools/transcribe.py's Arabic engine (`_arabic`) refuses
+# the bare script: `CannotRead` "Arabic short vowels are not written ... needs
+# its reading" (checked on كتاب and كِتَاب). It reads only a Latin reading with
+# every vowel written (the card's `reading`), and the dictionary has none (a
+# romanised reading is not a headword or a script). Wiktionary's own IPA is not
+# copied. Tool change needed for ar: hand the engine the source's romanisation
+# row (`kitāb`, the forms row tagged `romanization`) as its reading.
+engines:
+  reading: false
+checks:
+  - {query: "كتاب", id: "كتاب#noun", via: "h"}
+  - {query: "كِتَاب", id: "كتاب#noun", via: "h"}
+  - {query: "ماء", id: "ماء#noun", via: "h"}
+  - {query: "آب", id: "آب#verb", via: "h"}
+  - {query: "اب", id: "آب#verb", via: "h"}
+  - {query: "ذهبت", id: "ذهب#verb", via: "f"}
+  - {query: "يذهب", id: "ذهب#verb", via: "f"}
+  - {query: "كتبت", id: "كتب#verb", via: "f"}
+  - {query: "water", id: "ماء#noun", via: "g"}
+  - {query: "book", id: "كتاب#noun", via: "g"}
+collation:
+  # The 28 letters of the Arabic alphabet in the standard order, NFC, with the
+  # hamza first (ء), alef madda (آ) after ا, and ة and ى last (they end a word,
+  # no headword starts with them; listed so they sort after ي rather than by
+  # code point).
+  alphabet: ["ء", "ا", "آ", "ب", "ت", "ث", "ج", "ح", "خ", "د", "ذ", "ر", "ز", "س",
+             "ش", "ص", "ض", "ط", "ظ", "ع", "غ", "ف", "ق", "ك", "ل", "م", "ن", "ه",
+             "و", "ي", "ة", "ى"]
+search:
+  # strip_marks true: the harakat (U+064B-0652) and the superscript alef
+  # (U+0670) are marks and a learner types none. NFKD also splits آ into ا +
+  # U+0653 (stripped), and أ إ into ا + hamza marks, so `اب` finds `آب` and
+  # `أب`: accepted (typing the bare alef is the usual way). ؤ ئ are not
+  # decomposed (own letters); ة/ه and ي/ى are not folded either.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
