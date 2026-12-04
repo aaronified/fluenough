@@ -168,7 +168,9 @@ class DictionaryPacks {
       final stored = await store.read(language, version, 'manifest.json');
       if (stored == null) return DictionaryFailure.badFile;
       final manifest = PackManifest.parse(utf8.decode(stored));
-      if (manifest.language != language || manifest.version != version) {
+      // The files are tied to the index by their hashes; the manifest only
+      // has to be about the same language.
+      if (manifest.language != language) {
         return DictionaryFailure.invalid;
       }
     } on DictionaryFormatException {
