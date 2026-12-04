@@ -1,0 +1,146 @@
+# The Middle English dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Middle English is an ancient language; the owner decided every listed language
+# gets a dictionary, sparse accepted. Status of the pack: Sourced: Wiktionary /
+# Tatoeba (no native check; there are no native speakers).
+# Middle English is written in the Latin script (assets/languages.yaml lists
+# only `latin`); thorn, eth, yogh and ae are Latin-script letters, so every
+# headword is taken. Most Wiktionary Middle English entries (about three in
+# four) are spelling variants that are only an alt-of redirect to a base word;
+# they become search forms of the base entry, not entries of their own.
+# Tool data only: the app does not read it; it reads the pack the tools build.
+schema: 1
+language: "enm"
+name: "Middle English"
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Middle English"
+    url: "https://kaikki.org/dictionary/Middle%20English/kaikki.org-dictionary-MiddleEnglish.jsonl"
+    lang_code: "enm"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Middle_English"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "enm"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept. Not kept: name (proper nouns), suffix, prefix,
+  # character.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    prep_phrase: "phrase"
+  # Sense tags are lower case here. `rare` also drops the rare spelling
+  # variants (alt-of redirects tagged rare); `Late-Middle-English`,
+  # `Early-Middle-English` and the dialect tags (Northern, Kent...) are kept and
+  # shown. `abbreviation` is not dropped (not measured as a risk).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "hypercorrect"]
+  # Exact spelling of the source's form tags.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "vulgar", "proscribed"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 400
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example (Wiktionary's and Tatoeba's), sentence and
+  # translation (the English side: tools/dictionary_block_en.yaml). Whole words
+  # after lower-casing and removing marks. Middle English spelling is not
+  # fixed, so the native lists are stems (patterns) of words that are sure:
+  # swive (to copulate), shit, piss, fart, cunt, fuck, whore, cuckold, lecher,
+  # brothel, sodomy, fornication, incest, masturbation, prostitute, and the
+  # self-harm phrases below.
+  # Left out as ambiguous ordinary words: rape (haste), ravisshen, harlot (a
+  # rogue), stewe (brothel or fish pond), queynte (cunt or quaint), ers (arse
+  # or other), bicche, bastard, avoutrye (adultery), pryve membres, hor/hore
+  # (grey or whore), leche (physician), sexe (sex or gender, blocked only as
+  # sexual), tarse, nothing, lust, wif, slee (to slay), drenchen.
+  max_digits: 4
+  block_words: ["sex", "tatoeba", "hoore", "hoores", "hoor"]
+  block_patterns:
+      ["^swiv", "^swyv", "^shit", "^shyt", "^pisse", "^pysse", "^fart", "^cunt",
+       "^fuck", "^whor", "^whoor", "^horeson", "^hordom",
+       "^cokewold", "^cokold", "^cukold", "^cuckold", "^lecher", "^lechour",
+       "^lecchour", "^lecchery", "^lechery", "^brothel", "^bordel", "^sodom",
+       "^fornic", "^incest", "^masturb", "^prostitut", "^pornogr", "^sexual",
+       "^suicid", "^tatoeba"]
+  # Self-harm phrases (kill, hang, drown, burn oneself; cut the wrists) in the
+  # Middle English spellings (-self, -selven, -selue, with or without a hyphen).
+  block_phrases:
+      ["\\b(?:sle[ea]?n?|slow\\w*|slew\\w*|sleth|slayn|slai\\w*|kill\\w*|hang\\w*|honge\\w*|dreynt\\w*|drown\\w*|drench\\w*|strangl\\w*|brenn\\w*|burn\\w*|stab\\w*|sticke\\w*) (?:\\w+ ){0,2}(?:hym|him|hir|her|hem|them|me|my|thy|thi|yow|you|vs|us) ?-?(?:self|selven|selue|selfe|selve|silf|seluen|owne)\\b",
+       "\\b(?:hym|him|hir|her|hem|them|me|my|thy|thi) ?-?(?:self|selven|selue|selfe|selve|seluen) (?:\\w+ ){0,2}(?:sle[ea]?n?|slow\\w*|slayn|kill\\w*|hang\\w*|honge\\w*|dreynt\\w*|drown\\w*|strangl\\w*)",
+       "\\b(?:hys|his|hire|hir|myn|my|thyn|thy) (?:\\w+ ){0,2}(?:wriste|wristes|wrist)\\b",
+       "\\b(?:take|took|taken|taketh) (?:\\w+ ){0,2}(?:lyf|lif|life) (?:\\w+ ){0,2}(?:hym|him|hir|her|me|my)\\b",
+       "\\bsuicid", "\\bunlyf"]
+  link_tlds: ["org", "uk"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No engine: tools/transcribe.py has no 'enm' and decks/enm has no phonetics
+# file, so the pack carries no IPA (and no reading: Middle English is written in
+# its own script).
+engines:
+  reading: false
+checks:
+  - {query: "water", id: "water#noun", via: "h"}
+  - {query: "þe", id: "þe#art", via: "h"}
+  - {query: "kyng", id: "king#noun", via: "f"}
+  - {query: "kinges", id: "king#noun", via: "f"}
+  - {query: "ȝift", id: "yifte#noun", via: "f"}
+  - {query: "daȝȝ", id: "day#noun", via: "f"}
+  - {query: "gift", id: "yifte#noun", via: "g"}
+collation:
+  # Middle English letters in the standard order: thorn after t, yogh after g,
+  # eth after d, ae after a. NFC. Capitals fold by lowercase.
+  alphabet: ["a", "æ", "b", "c", "d", "ð", "e", "f", "g", "ȝ", "h", "i", "j", "k",
+             "l", "m", "n", "o", "p", "q", "r", "s", "t", "þ", "u", "v", "w",
+             "x", "y", "z"]
+search:
+  # NFKD, marks removed, lower case: macrons and dots are marks, while thorn,
+  # eth, yogh and ae are letters that do not decompose and stay.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
