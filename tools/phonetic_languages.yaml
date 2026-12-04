@@ -504,6 +504,31 @@
     name: "Southern Pashto (Kandahar); no Wiktionary form is taken (rules only)"
     untagged: false
 
+"ne":
+  dump: "Nepali"
+  variety:
+    # Rules only, as Ukrainian, Russian and Pashto: no
+    # Wiktionary form is taken (untagged: false, no notes, no tags), nothing
+    # is imported, and every Nepali card takes its narrow form from
+    # decks/ne/ne-phonetics.yaml (written, on decks-live), in one convention.
+    # The broad `ipa` comes from `nepali()` in tools/transcribe.py. The rules
+    # file holds only what Wikipedia ("Nepali phonology", "Help:IPA/Nepali")
+    # states for standard Nepali as spoken in Nepal and the derive tool can
+    # express: the postvocalic flap ɽ for ɖ and the intervocalic tap ɾ for r.
+    # Left out, with the reason: the dental t̪ d̪ and the aspirates and
+    # murmured stops (already in the broad ipa), the fricativised aspirates
+    # [ɸ β x ɣ], the affricates realised as [s z] and s as [ʃ] (all free
+    # variation, "may" or "often", no context), the nasalising of a vowel after
+    # a nasal consonant ("can be", no context), the apical postalveolar
+    # [t̠ d̠ ɾ̠ n̠] for the retroflexes (the page's own transcriptions keep
+    # the retroflex letters), the loss of breathy voice and h-dropping with
+    # a long vowel (lexical, not regular), geminates, schwa deletion (the
+    # engine's job) and ʌ against ɐ (no source). This entry was not measured
+    # against the kaikki dump: flip `untagged` to true only after such a
+    # measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Nepali (Nepal); no Wiktionary form is taken (rules only)"
+    untagged: false
+
 "uk":
   dump: "Ukrainian"
   variety:
