@@ -1,0 +1,187 @@
+# The Afrikaans dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Modelled on Dutch. Quote every scalar. Tool data
+# only: the app does not read it; it reads the pack the tools build from it.
+schema: 1
+language: "af"
+name: "Afrikaans"
+# Afrikaans's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. The extract has 13 Arabic-script headwords
+# (Arabic Afrikaans, the Cape Muslim tradition): they are skipped and listed by
+# the converter, as the owner's rule is the first script only. No other-script
+# spelling of a Latin headword is given as a tagged form row, so
+# `filters.script_forms` is not used.
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Afrikaans"
+    url: "https://kaikki.org/dictionary/Afrikaans/kaikki.org-dictionary-Afrikaans.jsonl"
+    lang_code: "af"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Afrikaans"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "afr"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept. Left out: proper nouns (`name`, 825), `suffix`,
+  # `prefix`, `interfix`, `character` and the rest, as for Dutch and German.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # Spanish's safety set (sense tags are lowercase here: the converter lowercases
+  # the source's) plus `cape-afrikaans` (47 senses: the Cape variety, mostly
+  # respellings such as `hys`, `ik`, `djulle` and drug and prison slang) and
+  # `dialectal`, `regional`, as for Dutch's local varieties. `slang`, `informal`,
+  # `colloquial` and `humorous` are kept, shown with their tag. `namibia` and
+  # `south-africa` are kept.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "cape-afrikaans", "dialectal",
+                    "regional", "ethnic", "taboo", "impolite"]
+  # Form rows: the source's table markers (`canonical` also drops the rows that
+  # re-spell the headword), `romanization`, plus `abbreviation`, `initialism`,
+  # `acronym` and the unparsed `error-unknown-tag`. `error-unrecognized-form`
+  # rows are kept. Written as the source writes them (case-sensitive), so
+  # `Cape-Afrikaans` is the source's spelling.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "abbreviation", "initialism", "acronym", "dialectal",
+                   "misspelling", "nonstandard", "Cape-Afrikaans"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Whole words after lower-casing and removing accents (ê é ë è ï ô û fold to
+  # plain letters), so every list is plain lower case. The word splitter cuts at
+  # an apostrophe (`'n` is the word `n`, `foto's` is `foto`, `s`). A word of an
+  # example is blocked when listed or matched by a pattern. Stems that are also
+  # ordinary words are guarded (`seks` is not `seksie`, `sekstant`).
+  #
+  # Left out on purpose, because they have an ordinary sense or are mild or I am
+  # not certain of them (not blocked and may appear), listed for the architect:
+  #   poes (cat; also vagina and slur), doos (box; also vagina, idiot), kont
+  #   (bottom; also vulgar), gat (hole; also anus), naai (to sew; also vulgar),
+  #   naaier, fok (to breed; also vulgar), fokken, kakebeen (jaw), kakkerlak
+  #   (cockroach), bliksem, donner, vrek (to die; also derogatory), vuil, lul
+  #   (vulgar, not certain of its range in Afrikaans), tjorts (fart), jags
+  #   (kept blocked: only the sense horny), meid (maid; tagged offensive for the
+  #   sense non-white woman, ordinary otherwise), meisie, boesman (dated, ambiguous),
+  #   kleurling, bruin, bantoe, swart, wit, engelsman, japie, plaasjapie,
+  #   dikkerd, heks (witch), feeks, bek, snawel, gevreet, mof, naak (naked),
+  #   borste, bloot, homo, lesbies, dwelm (drug), tik (crystal meth; also to
+  #   tap), ganja, dagga, voorbehoedmiddel (contraceptive), euthanasie, strop,
+  #   galg, ophang (hang up; only reflexive forms are blocked, below),
+  #   misbruik (abuse of anything), verkoop, skaam, skaamte.
+  max_digits: 4
+  block_words:
+      ["seks", "seksueel", "seksuele", "seksualiteit", "sekslewe", "sex", "sexy",
+       "penis", "penisse", "vagina", "vaginas", "vaginale", "klitoris", "vulva",
+       "piel", "piele", "soutpiel", "soutpiele", "tiet", "tiete", "tietjie", "tietjies",
+       "fokkol", "fokol", "fokkof", "fuck", "fucked", "fucker", "fucking", "bitch",
+       "cunt", "pussy", "kak", "kakpraat", "kakstorie", "stront", "bokker", "bokkerol",
+       "hoer", "hoere", "hoertjie", "hoertjies", "hoerhuis", "snol", "snolle",
+       "moffie", "moffies", "draadtrek", "masturbeer", "masturbeert", "masturbasie",
+       "gemasturbeer", "jags", "orgasme", "orgasmes", "orgie", "ereksie", "ejakulasie",
+       "porno", "pornografie", "pornografies", "anaal", "anale", "dildo", "vibrator",
+       "prostituut", "prostitute", "prostitusie", "bordeel", "bordele", "gigolo",
+       "kondoom", "kondome", "kondoompie", "geslagsdeel", "geslagsdele", "geslagsorgaan",
+       "geslagsorgane", "geslagsiekte", "geslagsiektes", "geslagsverkeer",
+       "geslagsgemeenskap", "skaamhaar", "skaamlip", "skaamlippe", "skaamdele",
+       "kaffer", "kaffers", "kaffir", "kaffirs", "kaffertjie", "kaffertjies",
+       "koelie", "koelies", "klonkie", "klonkies", "hotnot", "hotnots", "witvel",
+       "nigger", "niggers", "neger", "negers", "nikker", "nikkers",
+       "pedofiel", "pedofiele", "pedofilie", "pedo", "incest", "bloedskande",
+       "verkragting", "verkragtings", "verkragter", "verkragters", "verkrag",
+       "verkrags", "aanranding", "aanrandings", "selfmoord", "selfmoorde",
+       "selfmoordenaar", "selfdood", "suisied", "polsare", "tatoeba"]
+  block_patterns:
+      ["^seks(?!t|ie)", "^sex(?!t)", "^masturb", "^ejakul", "^pornogra", "^porno",
+       "^prostitu", "^verkrag", "^aanrand", "^pedofi", "^incest", "^selfmoord",
+       "^selfdood", "^suisied", "kondoom", "^kondome", "^kaffer", "^kaffir",
+       "^hoer(?:e|tjie|tjies|huis)?$", "^geslagsdeel", "^geslagsorg", "^geslagsiek",
+       "^geslagsgemeen", "^geslagsverkeer", "^skaamlip", "^skaamhaar", "^skaamdele",
+       "^bloedskande", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (reflexive -self forms: hang,
+  # drown, shoot, poison, burn oneself; take one's own life; cut the wrists).
+  block_phrases:
+      ["\\b(?:homself|haarself|myself|jouself|onsself|hulself|hulleself|jyself|sigself) (?:\\w+ ){0,2}(?:opgehang|ophang|hang|hangs|verhang|opgehang|doodgeskiet|doodskiet|doodgesteek|doodsteek|doodmaak|doodgemaak|vergiftig|verdrink|opgeblaas|opblaas|afgemaak|afmaak|vermoor|gedood|verbrand|verbrand|aan die brand|in brand|in die brand)\\b",
+       "\\b(?:hang|hangs|opgehang|ophang|verhang|doodgeskiet|doodskiet|doodgesteek|doodsteek|doodgemaak|doodmaak|vergiftig|verdrink|vermoor|afgemaak|afmaak|gedood)\\b (?:\\w+ ){0,2}(?:homself|haarself|myself|jouself|onsself|hulself|hulleself|jyself)\\b",
+       "\\bvan kant (?:te )?(?:gemaak|maak|gemaakte)\\b",
+       "\\b(?:eie )?lewe (?:te )?(?:neem|geneem|ontneem|beeindig|beeindig)\\b",
+       "\\bpolse\\b (?:\\w+ ){0,3}(?:sny|gesny|oopgesny|oopsny|deurgesny|deursny)\\b",
+       "\\b(?:sny|gesny|oopgesny|deurgesny|sneed)\\b (?:\\w+ ){0,3}polse\\b",
+       "\\bma se poes\\b"]
+  link_tlds: ["za", "na"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No IPA (omitted rather than shipped wrong). tools/transcribe.py has an
+# Afrikaans engine, but on a random sample of 600 entries that have Wiktionary
+# IPA its sounds differed from Wiktionary's in 87 (14.5 percent: `lekker`
+# lɛkər for ˈlækər, `faset`, `vriendin`, `erken` ˈɛrkən for ɛrˈkɛn, `organisasie`,
+# `kapel`) and, of the 511 that matched in sounds, 42 (8 percent) put the stress
+# on another syllable (loanword and compound stress). The Latin headword is its
+# own reading, so `reading` is false (owner, 2026-12-04).
+engines:
+  reading: false
+checks:
+  - {query: "huis", id: "huis#noun", via: "h"}
+  - {query: "Huis", id: "huis#noun", via: "h"}
+  - {query: "huise", id: "huis#noun", via: "f"}
+  - {query: "loop", id: "loop#verb", via: "h"}
+  - {query: "house", id: "huis#noun", via: "g"}
+  - {query: "oe", id: "oog#noun", via: "f"}
+  - {query: "foto's", id: "foto#noun", via: "f"}
+  - {query: "'n", id: "'n#art", via: "h"}
+collation:
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
