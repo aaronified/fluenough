@@ -1,0 +1,190 @@
+# The Korean dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "ko"
+name: "Korean"
+# Korean's first (and only) script in assets/languages.yaml is `hangul`: the
+# headwords are written in it (Unicode prefix `HANGUL`). Wiktionary's Korean
+# extract also lists Hanja-only headwords (about 11,800 words such as 明日,
+# prefix `CJK`) and Latin ones; they are not taken as headwords (the Hanja
+# spelling of a Hangul word is carried on that word, below).
+scripts: ["HANGUL"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Korean"
+    url: "https://kaikki.org/dictionary/Korean/kaikki.org-dictionary-Korean.jsonl"
+    lang_code: "ko"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Korean"
+  # Tatoeba's own code: Korean is `kor`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "kor"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Korean's extract also has `name`
+  # (proper nouns), `character` (Hanja), `suffix`, `prefix`, `affix`,
+  # `interfix`, `root`, `syllable`, `punct`, `symbol`, `romanization`: not kept,
+  # as for Spanish. `counter` (classifier words) and `contraction` are the
+  # language's own and are kept.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    counter: "clf"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (North-Korea, South-Korea, dialect names, slang, colloquial,
+  # honorific, dated, literary, ideophone, Internet, ...) are register, region
+  # or topic, which a sense shows as tags. `dated`, `historical` stay: they say
+  # a word is old, they do not make it unsafe.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "McCune-Reischauer", "Yale", "revised", "eumhun", "hangeul"]
+  # Korean's conjugation tables carry romanisations (Revised, McCune-Reischauer,
+  # Yale) and the `hanja` rows: a form with a letter outside Hangul is dropped
+  # from the forms table, so no romanised form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  # The sourced Hanja spelling of a headword (Wiktionary's form row tagged
+  # `hanja`, e.g. 학교 -> 學校) is the entry's other-script spelling (`hf`),
+  # searchable, never converted by guess. `CJK` is the Unicode prefix of Han
+  # ideographs; a mixed Hanja-Hangul spelling the source gives (半시옷) passes
+  # as written. A row with a Latin letter in it is dropped and counted.
+  script_forms:
+    - {tag: "hanja", scripts: ["CJK", "HANGUL"]}
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging),
+  # the word Tatoeba, e-mail addresses, links, and more than `max_digits`
+  # digits. Whole words, and `block_patterns` (regular expressions searched in
+  # each word, so a stem blocks every particle ending). Ordinary words are left
+  # alone: 자지 and 보지 (also "do not sleep" and "do not see"), 성적 (grades),
+  # 새끼 (young animal), 걸레 (rag) and 놈 are not blocked on their own.
+  max_digits: 4
+  block_words:
+      ["섹스", "성교", "성기", "음경", "음부", "자위", "야동", "포르노",
+       "누드", "나체", "알몸", "콘돔", "정액", "유방", "젖꼭지", "젖가슴",
+       "좆", "씹", "씹새끼", "개새끼", "개자식", "병신", "븅신", "지랄",
+       "씨발", "시발", "씨팔", "시팔", "존나", "졸라", "염병", "썅",
+       "쌍놈", "쌍년", "등신", "창녀", "매춘", "성매매", "윤락", "강간",
+       "성폭행", "성추행", "성희롱", "자살", "자해", "교수형", "목매", "tatoeba"]
+  block_patterns:
+      ["^섹스", "^섹시", "^성교", "^성관계", "^성행위", "^성욕", "^성폭", "^성추행",
+       "^성희롱", "^성범죄", "^성매매", "^성기(?:가|를|는|은|의|에|도|와|과|로|$)",
+       "^음란", "^외설", "^음탕", "^음경", "^음부", "^음핵", "^자위(?!대|권|적)",
+       "^야동", "^야한", "^포르노", "^누드", "^나체", "^알몸", "^콘돔", "^피임",
+       "^정액", "^유방", "^유두", "^젖꼭지", "^젖가슴", "^발기(?!인)", "^항문",
+       "^오르가", "^변태", "^치한", "^몰카", "^간통", "^낙태", "^성병", "^창녀",
+       "^창부", "^매춘", "^윤락", "^갈보", "^강간", "^강제추행",
+       "^좆", "^조까", "^씹새", "^씹년", "^씹창", "^씹할", "^씹물", "^씨발",
+       "^시발", "^씨팔", "^시팔", "^씨바", "^개새", "^개자식", "^개년", "^병신",
+       "^븅신", "^지랄", "^염병", "^존나", "^졸라", "^썅", "^쌍놈", "^쌍년",
+       "^니미", "^느금", "^등신", "^머저리", "^빌어먹", "^미친(?:놈|년|새)",
+       "^또라이", "^쪽바리", "^쪽발이", "^짱깨", "^짱개", "^깜둥이", "^검둥이",
+       "^튀기", "^틀딱", "^한남", "^김치녀", "^된장녀", "^맘충", "^벙어리",
+       "^절름발이", "^앉은뱅이", "^꼽추", "^문둥이", "^후레", "^호로",
+       "^자살", "^자해", "^투신", "^목매", "^목맨", "^교수형", "^교수대", "^교살",
+       "^tatoeba"]
+  # Regular expressions searched in the whole sentence: self-harm and hanging
+  # phrases whose words are all ordinary (ending one's life, hanging oneself,
+  # strangling, beheading).
+  block_phrases:
+      ["목을 매", "목 매", "스스로 목숨", "목숨을 끊", "목숨을 버리", "극단적(?:인)? 선택",
+       "죽고 싶", "죽어 ?버리", "목을 졸", "목 졸", "목을 베", "목을 자르", "목이 잘",
+       "목을 치"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["kr"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 2
+    ideal_words: 4
+    max_words: 10
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Korean engine
+# (broad IPA, e.g. `hakk͈jo`). decks/ko/ko-phonetics.yaml (narrow [ ] form)
+# lives on decks-live; the path below resolves on the pack branch. The
+# engine's Latin reading (`hakgyo`) is not in Hangul, so `reading` is false
+# (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  phonetic_rules: "decks/ko/ko-phonetics.yaml"
+  variety: "Standard (Seoul) Korean as tools/transcribe.py writes it (broad IPA, narrow [ ] form from the decks/ko phonetic rules)"
+# Test searches of the built pack (ids taken from the converter's output).
+checks:
+  - {query: "학교", id: "학교#noun", via: "h"}
+  - {query: "한국어", id: "한국어#noun", via: "h"}
+  - {query: "물", id: "물#noun", via: "h"}
+  - {query: "예쁘다", id: "예쁘다#adj", via: "h"}
+  - {query: "學校", id: "학교#noun", via: "h"}
+  - {query: "먹었어요", id: "먹다#verb", via: "f"}
+  - {query: "먹습니다", id: "먹다#verb", via: "f"}
+  - {query: "school", id: "학교#noun", via: "g"}
+  - {query: "eat", id: "먹다#verb", via: "g"}
+# Korean dictionary order is by syllable (initial, vowel, final), but a letter
+# here must be a code point the sort can find in a composed syllable: the sort
+# splits an unlisted character into its NFD parts and takes the first as the
+# letter, so the alphabet is the 19 initial consonants as conjoining jamo
+# (U+1100 to U+1112, order: ㄱ ㄲ ㄴ ㄷ ㄸ ㄹ ㅁ ㅂ ㅃ ㅅ ㅆ ㅇ ㅈ ㅉ ㅊ ㅋ ㅌ ㅍ ㅎ).
+# The vowel and the final of each syllable sort as marks (secondary key).
+collation:
+  alphabet: ["ᄀ", "ᄁ", "ᄂ", "ᄃ", "ᄄ", "ᄅ",
+             "ᄆ", "ᄇ", "ᄈ", "ᄉ", "ᄊ", "ᄋ",
+             "ᄌ", "ᄍ", "ᄎ", "ᄏ", "ᄐ", "ᄑ",
+             "ᄒ"]
+search:
+  # Hangul syllables are letters, not accents: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
