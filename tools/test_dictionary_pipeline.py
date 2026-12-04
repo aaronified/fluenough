@@ -884,5 +884,77 @@ class IndexTest(unittest.TestCase):
             self.assertIn("https://en.wiktionary.org/wiki/", a)
 
 
+class ScriptFormsTest(unittest.TestCase):
+    """`filters.script_forms`: a form row with a configured tag, written in the
+    listed scripts, is an other-script spelling of the headword (`hf`)."""
+
+    RULE = [{"tag": "Urdu", "scripts": ["ARABIC"]}]
+
+    def cfg_with(self, rules):
+        cfg = copy.deepcopy(dl.load_config("es"))
+        cfg["scripts"] = ["DEVANAGARI"]
+        cfg["filters"]["script_forms"] = rules
+        return cfg
+
+    def rec(self, forms, word="करना"):
+        return {"word": word, "pos": "verb", "lang_code": "hi", "forms": forms,
+                "senses": [{"glosses": ["to do"]}]}
+
+    def test_an_urdu_row_becomes_hf_and_not_a_form(self):
+        rec = self.rec([{"form": "کرنا", "tags": ["Urdu"]},
+                        {"form": "करता", "tags": ["masculine"]}])
+        entries, report = dc.convert(self.cfg_with(self.RULE), [rec])
+        self.assertEqual(entries[0]["hf"], ["کرنا"])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["करता"])
+        self.assertNotIn("script form dropped", " ".join(report["skipped"]))
+
+    def test_tag_match_ignores_case_and_vowel_marks_are_kept_as_given(self):
+        rec = self.rec([{"form": "پَانِی", "tags": ["urdu"]}], word="पानी")
+        entries, report = dc.convert(self.cfg_with(self.RULE), [rec])
+        self.assertEqual(entries[0]["hf"], ["پَانِی"])
+        self.assertEqual(report["stats"]["other_script_spellings_with_vowel_marks"], 1)
+        self.assertNotIn("fm", entries[0])
+
+    def test_a_row_outside_the_listed_scripts_is_dropped_with_a_reason(self):
+        rec = self.rec([{"form": "karna", "tags": ["Urdu"]}, {"form": "کرنا", "tags": ["Urdu"]}])
+        entries, report = dc.convert(self.cfg_with(self.RULE), [rec])
+        self.assertEqual(entries[0]["hf"], ["کرنا"])
+        reasons = [r for r in report["skipped"] if r.startswith("script form dropped")]
+        self.assertEqual(len(reasons), 1)
+        self.assertEqual(report["skipped"][reasons[0]]["count"], 1)
+        self.assertEqual(report["skipped"][reasons[0]]["examples"], ["karna"])
+        self.assertNotIn("fm", entries[0])
+
+    def test_without_the_key_nothing_changes(self):
+        rec = self.rec([{"form": "کرنا", "tags": ["Urdu"]}])
+        plain = copy.deepcopy(self.cfg_with([]))
+        del plain["filters"]["script_forms"]
+        for cfg in (plain, self.cfg_with([])):
+            entries, report = dc.convert(cfg, [rec])
+            self.assertNotIn("hf", entries[0])
+            self.assertNotIn("other_script_entries", report["stats"])
+        self.assertEqual(dc.convert_forms(rec, plain, "करना"), [["کرنا", ["Urdu"]]])
+
+    def test_hf_is_deduplicated_across_rows_and_records_and_keeps_order(self):
+        recs = [self.rec([{"form": "کرنا", "tags": ["Urdu"]}, {"form": "کَرنا", "tags": ["Urdu"]},
+                          {"form": "کرنا", "tags": ["Urdu"]}]),
+                self.rec([{"form": "کرنا", "tags": ["Urdu"]}, {"form": "کر", "tags": ["Urdu"]}])]
+        entries, _ = dc.convert(self.cfg_with(self.RULE), recs)
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["hf"], ["کرنا", "کَرنا", "کر"])
+
+    def test_a_script_form_is_not_dropped_by_forms_in_script(self):
+        cfg = self.cfg_with(self.RULE)
+        cfg["filters"]["forms_in_script"] = True
+        entries, _ = dc.convert(cfg, [self.rec([{"form": "کرنا", "tags": ["Urdu"]}])])
+        self.assertEqual(entries[0]["hf"], ["کرنا"])
+
+    def test_a_bad_rule_is_a_config_error(self):
+        for bad in ("Urdu", [{"tag": "Urdu"}], [{"tag": "", "scripts": ["ARABIC"]}],
+                    [{"tag": "Urdu", "scripts": []}]):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(self.cfg_with(bad), "test")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -132,6 +132,13 @@ def check_config(cfg: object, where: object = "config") -> None:
             re.compile(pat)
         except re.error as e:
             raise ConfigError(f"{where}: filters.form_strip {pat!r}: {e}") from e
+    sf = flt.get("script_forms", [])
+    need(isinstance(sf, list), "filters.script_forms must be a list")
+    for i, item in enumerate(sf):
+        need(isinstance(item, dict) and isinstance(item.get("tag"), str) and item["tag"].strip()
+             and isinstance(item.get("scripts"), list) and item["scripts"]
+             and all(isinstance(x, str) and x for x in item["scripts"]),
+             f"filters.script_forms[{i}] must be {{tag: <text>, scripts: [<script name>, ...]}}")
     for key in ("max_senses", "max_examples_per_sense", "max_examples_per_entry",
                 "example_max_chars", "max_forms", "max_related",
                 "etymology_max_chars"):
