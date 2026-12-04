@@ -1,0 +1,120 @@
+schema: 1
+id: "ar-en-grammar-nominal-sentences-sentences"
+kind: "layer"
+core: "ar-grammar-nominal-sentences-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sentences without a verb to be"
+license: "CC-BY-SA-4.0"
+description: "16 short sentences without a verb to be: a pronoun and where someone is, a noun with its adjective, a question with هل (hal), and the negative with ليس (laysa). Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "ar-4100":
+    native: "I am here."
+    notes:
+      "n1": "There is no word for am: أنا هنا (anā hunā) is I and here."
+    bases:
+      "هنا": "here"
+  "ar-4101":
+    native: "Are you here?"
+    notes:
+      "n1": "هل (hal) at the start makes the sentence a yes-no question; the order of the other words does not change."
+    bases:
+      "هنا": "here"
+  "ar-4102":
+    native: "We are here."
+    notes:
+      "n1": "نحن (naḥnu), we, with هنا (hunā), here, and no word for are."
+    bases:
+      "نحن": "we"
+      "هنا": "here"
+  "ar-4103":
+    native: "He is a student."
+    notes:
+      "n1": "طالب (ṭālib) is a male student. There is no word for is: هو طالب (huwa ṭālib) is he and student."
+    bases:
+      "هو": "he"
+      "طالب": "student"
+  "ar-4104":
+    native: "She is a student."
+    notes:
+      "n1": "طالبة (ṭāliba) is a female student: the feminine ending ة (tāʾ marbūṭa) added to طالب (ṭālib)."
+    bases:
+      "هي": "she"
+      "طالبة": "student"
+  "ar-4105":
+    native: "The book is new."
+    notes:
+      "n1": "الكتاب (al-kitāb) is كتاب (kitāb) with the article ال (al). A noun with the article and a bare adjective is a sentence: the book new, so the book is new."
+    bases:
+      "الكتاب": "book"
+      "جديد": "new"
+  "ar-4106":
+    native: "The room is big."
+    notes:
+      "n1": "الغرفة (al-ghurfa) is غرفة (ghurfa) with the article ال (al); the adjective كبيرة (kabīra) is feminine to agree with the room."
+    bases:
+      "كبيرة": "big"
+  "ar-4107":
+    native: "Is the book new?"
+    notes:
+      "n1": "هل (hal) turns the sentence the book new into a question. الكتاب (al-kitāb) is كتاب (kitāb) with the article ال (al)."
+    bases:
+      "الكتاب": "book"
+      "جديد": "new"
+  "ar-4108":
+    native: "Is the room big?"
+    notes:
+      "n1": "هل (hal) makes the question; الغرفة (al-ghurfa) is غرفة (ghurfa) with the article ال (al), and كبيرة (kabīra) is feminine."
+    bases:
+      "كبيرة": "big"
+  "ar-4109":
+    native: "The book is not new."
+    notes:
+      "n1": "ليس (laysa) means is not. The adjective after it ends in -an, written جديداً (jadīdan), from جديد (jadīd): this is the one ending that the pausal reading keeps. الكتاب (al-kitāb) is كتاب (kitāb) with the article ال (al)."
+    bases:
+      "الكتاب": "book"
+      "ليس": "to be not"
+      "جديداً": "new"
+  "ar-4110":
+    native: "The room is not big."
+    notes:
+      "n1": "ليست (laysat) is the feminine of ليس (laysa), is not, because غرفة (ghurfa) is feminine. الغرفة (al-ghurfa) is غرفة (ghurfa) with the article ال (al)."
+    bases:
+      "ليست": "to be not"
+      "كبيرة": "big"
+  "ar-4111":
+    native: "The student is not here."
+    notes:
+      "n1": "ليس (laysa) is is not, with a masculine subject. الطالب (aṭ-ṭālib) is طالب (ṭālib) with the article ال (al), whose ل (lām) is not said before the sun letter ط (ṭāʾ)."
+    bases:
+      "الطالب": "student"
+      "ليس": "to be not"
+      "هنا": "here"
+  "ar-4112":
+    native: "The student is not here. (female)"
+    notes:
+      "n1": "ليست (laysat) is the feminine is not. الطالبة (aṭ-ṭāliba) is طالبة (ṭāliba), a female student, with the article ال (al)."
+    bases:
+      "الطالبة": "student"
+      "ليست": "to be not"
+      "هنا": "here"
+  "ar-4113":
+    native: "They are not here."
+    notes:
+      "n1": "ليسوا (laysū) is the plural is not, for they; it comes from ليس (laysa), is not. The ending ـوا (ū) is written with a silent ا (alif)."
+    bases:
+      "هم": "they"
+      "ليسوا": "to be not"
+      "هنا": "here"
+  "ar-4114":
+    native: "I am a good student."
+    notes:
+      "n1": "Here طالب جيد (ṭālib jayyid) is a noun with its adjective, a good student, and the sentence is I and a good student, with no word for am."
+    bases:
+      "طالب": "student"
+  "ar-4115":
+    native: "No, I am busy."
+    notes:
+      "n1": "لا (lā) answers no, and مشغول (mashghūl), busy, is masculine because a man is speaking; a woman says مشغولة (mashghūla)."
+    bases:
+      "مشغول": "busy"
