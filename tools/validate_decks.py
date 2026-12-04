@@ -182,7 +182,7 @@ _IPA_COMPOSED = "".join(sorted({
 IPA_RE = re.compile(
     f"[{_IPA_BASES}{_IPA_COMPOSED}ʰ-˿\u0300-\u036f ."
     "\u02e5-\u02e9\u203f|\u2016\u2191\u2193"
-    "\u01c0-\u01c3\u207f\u2c71\ua71c]+")
+    "\u01c0-\u01c3\u207f\u2c71\ua71c\u1d4a]+")
 CONTRAST_KEYS = {"id", "name", "pairs", "within_word"}
 SCRIPT_KEYS = {"schema", "kind", "id", "language", "name", "intro", "features"}
 FEATURE_KEYS = {"id", "name", "term", "reading", "ipa", "example", "text",
