@@ -12,22 +12,22 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 29.0 s | 126.4 MB |
-| convert | 44.8 s | 1715.1 MB |
-| link examples | 51.4 s | 1686.3 MB |
-| normalise | 16.2 s | 1658.9 MB |
-| validate entries | 7.1 s | 29.5 MB |
-| build | 28.1 s | 1462.2 MB |
+| fetch (streams the dump) | 29.6 s | 126.6 MB |
+| convert | 46.5 s | 1713.6 MB |
+| link examples | 52.3 s | 1685.6 MB |
+| normalise | 16.0 s | 1659.3 MB |
+| validate entries | 7.0 s | 29.4 MB |
+| build | 27.0 s | 1457.9 MB |
 
 ## Counts
 
-* Entries: 69897; forms rows: 1705459; search keys: 950952; English gloss words: 48168.
+* Entries: 69897; forms rows: 1705458; search keys: 939761; English gloss words: 48168.
 * From the converter: {'records_read': 168329, 'entries': 69897, 'form_rows_added_from_form_records': 2562, 'form_records_already_in_table': 90727, 'form_records_unresolved': 13193}
 
 ## Size
 
-* Pack: 16793313 bytes in 99 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 551537}.
-* By part (bytes): {'i': 2939924, 'e': 13142286, 'NOTICE.md': 2381, 'manifest.json': 43894, 'g': 664500, 'LICENSE.txt': 328}.
+* Pack: 16747111 bytes in 99 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 551537}.
+* By part (bytes): {'i': 2904384, 'e': 13131644, 'NOTICE.md': 2381, 'manifest.json': 43874, 'g': 664500, 'LICENSE.txt': 328}.
 
 ## Coverage (entries with the field)
 
@@ -43,12 +43,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ex` | 9180 | 13.1% |
 | `ety` | 66034 | 94.5% |
 | `rel` | 10291 | 14.7% |
-| senses with an example | 6236 of 113488 | 5.5% |
+| senses with an example | 6234 of 113488 | 5.5% |
 | senses with tags | 91605 of 113488 | 80.7% |
 | senses with synonyms | 32903 of 113488 | 29.0% |
-| entries with any example (sense or Tatoeba) | 13044 | 18.7% |
+| entries with any example (sense or Tatoeba) | 13042 | 18.7% |
 
-Examples: {'pairs_read': 78100, 'pairs_blocked': 440, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 62, 'too many digits': 54, "the word 'samobojstwo'": 18, "the word 'ass'": 15, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 14, "the word 'gowno'": 12, "the word 'bitch'": 12, "the word 'kurwa'": 8, "the word 'dick'": 7, "the word 'seks'": 7, "the phrase '\\\\bchce (?:mi sie )?umrzec\\\\b'": 6, "the word 'shit'": 5, "the word 'samobojstwa'": 5, "the word 'fuck'": 5, "the phrase '\\\\b(?:podci|podcin|przeci|przecin)\\\\w* (?:\\\\w+ ){0,2}sobie'": 5, "the word 'pierdnał'": 5, "the word 'pierdnełas'": 5, "the word 'seksu'": 4, "the phrase '\\\\bzabi(?:c|ł|l|j)\\\\w* (?:\\\\w+ ){0,2}sie\\\\b'": 4, "the word 'cipka'": 4, "the word 'cock'": 4, "the word 'sexy'": 3, "the word 'asshole'": 3, "the word 'wanker'": 3, 'an e-mail address or a link': 3}, 'pairs_in_length_range': 69266, 'pairs_linked_to_an_entry': 60049, 'links_dropped_translation_does_not_say_the_gloss': 130286, 'entries': 69897, 'entries_sensitive_without_tatoeba': 577, 'entries_with_tatoeba_examples': 9180, 'entries_with_a_wiktionary_sense_example': 5088, 'entries_with_any_example': 13044, 'share_entries_with_any_example': 0.1866, 'entries_by_number_of_tatoeba_examples': {'1': 3477, '2': 1374, '3': 4329}}
+Examples: {'pairs_read': 78100, 'pairs_blocked': 442, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 62, 'too many digits': 54, "the word 'samobojstwo'": 18, "the word 'ass'": 15, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 14, "the word 'gowno'": 12, "the word 'bitch'": 12, "the word 'kurwa'": 8, "the word 'dick'": 7, "the word 'seks'": 7, "the phrase '\\\\bchce (?:mi sie )?umrzec\\\\b'": 6, "the word 'shit'": 5, "the word 'samobojstwa'": 5, "the word 'fuck'": 5, "the phrase '\\\\b(?:podci|podcin|przeci|przecin)\\\\w* (?:\\\\w+ ){0,2}sobie'": 5, "the word 'pierdnał'": 5, "the word 'pierdnełas'": 5, "the word 'seksu'": 4, "the phrase '\\\\bzabi(?:c|ł|l|j)\\\\w* (?:\\\\w+ ){0,2}sie\\\\b'": 4, "the word 'cipka'": 4, "the word 'cock'": 4, "the word 'sexy'": 3, "the word 'asshole'": 3, "the word 'wanker'": 3, 'an e-mail address or a link': 3}, 'pairs_in_length_range': 69264, 'pairs_linked_to_an_entry': 60047, 'links_dropped_translation_does_not_say_the_gloss': 130283, 'entries': 69897, 'entries_sensitive_without_tatoeba': 578, 'entries_with_tatoeba_examples': 9180, 'entries_with_a_wiktionary_sense_example': 5086, 'entries_with_any_example': 13042, 'share_entries_with_any_example': 0.1866, 'entries_by_number_of_tatoeba_examples': {'1': 3477, '2': 1374, '3': 4329}}
 
 Links to words the pack lacks, dropped: 38175.
 
@@ -65,8 +65,8 @@ Links to words the pack lacks, dropped: 38175.
 * 147: sense dropped: tagged proscribed (e.g. familia, harmonia, genitalia, autor, ora)
 * 131: sense dropped: tagged offensive (e.g. krowa, kurwa, kurwa, dziwka, pizda)
 * 60: sense dropped: tagged nonstandard (e.g. pika, ogonek, huligan, ekstrema, perfum)
-* 56: example dropped: a blocked word, link or number (e.g. bank, po, murzyn, trzepać gruchę, ogon)
-* 44: form dropped: not in the language's script (e.g. 1., 2., 3., 4., 5.)
+* 58: example dropped: a blocked word, link or number (e.g. bank, po, murzyn, trzepać gruchę, ogon)
+* 45: form dropped: not in the language's script (e.g. 1., 2., 3., 4., 5.)
 * 35: sense dropped: no gloss (e.g. fit, tatar, mula, bardzo, lulek)
 * 12: sense dropped: tagged misspelling (e.g. huj, huj, napewno, dziubek, kociołek Panoramixa)
 * 3: sense dropped: tagged slur (e.g. papista, chaj, papistka)
