@@ -7840,7 +7840,10 @@ def nepali(text: str, hint: str | None = None) -> Transcription:
 # --- Odia --------------------------------------------------------------------
 
 # Odia (or) in the Odia script (U+0B00, the ISCII layout): the reading in
-# ISO 15919-based letters as the decks write it, and broad IPA. Sources (all
+# letters based on ISO 15919 (not strictly it), and broad IPA. The engine's
+# conventions stand (ଯ is j, ଁ nasalises the vowel); the 30 phrasebook and
+# first-words cards that predate the engine are regenerated from it.
+# Sources (all
 # CC BY-SA, read 2026-12-04): en.wikipedia.org "Odia language" (Phonology;
 # "Odia phonology" redirects there) and en.wiktionary.org Odia entries
 # (pronunciations, read through kaikki.org: about 2,000 words with an IPA).
@@ -7906,9 +7909,8 @@ _OR_C = {
     0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
     0x5F: ("y", "j"), 0x71: ("w", "w"),
 }
-# ଡ଼ ଢ଼ precomposed (NFC splits them into the letter and a nukta) and the
-# nukta forms: ଡ଼ ଢ଼ ଯ଼ (= ୟ).
-_OR_PRECOMPOSED = {0x5C: 0x21, 0x5D: 0x22}
+# The nukta forms: ଡ଼ ଢ଼ ଯ଼ (= ୟ). NFC splits the precomposed ଡ଼ ଢ଼ into the
+# letter and a nukta, so only the nukta is handled.
 _OR_NUKTA = {0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"), 0x2F: ("y", "j")}
 # Vowel name to (reading, IPA).
 _OR_V = {"a": ("a", "ɔ"), "aa": ("ā", "a"), "i": ("i", "i"),
@@ -7943,12 +7945,11 @@ def _or_parse(word: str) -> list[_OrSeg]:
     i, n = 0, len(chars)
     while i < n:
         o = ord(chars[i]) - 0xB00
-        if o in _OR_C or o in _OR_PRECOMPOSED:
-            if o in _OR_PRECOMPOSED:
-                o = _OR_PRECOMPOSED[o]
-                iso, ipa = _OR_NUKTA[o]
-            else:
-                iso, ipa = _OR_C[o]
+        if o in _OR_C:
+            if o == 0x2F and i > 0 and \
+                    ord(chars[i - 1]) - 0xB00 == VIRAMA:
+                o = 0x5F   # ya-phala: ଯ after a virama reads like ୟ
+            iso, ipa = _OR_C[o]
             c = chars[i]
             i += 1
             if i < n and ord(chars[i]) - 0xB00 == NUKTA_SIGN:
@@ -8062,6 +8063,7 @@ def odia(text: str, hint: str | None = None) -> Transcription:
     word; it decides only which inherent vowels are not said. Raises
     CannotRead on a letter that is not Odia."""
     text = unicodedata.normalize("NFC", text)
+    text = "".join(c for c in text if c not in ZW)
     tokens = _OR_TOKEN.findall(text)
     odia_words = [t for t in tokens if "଀" <= t[0] <= "ୱ"
                   and not "୦" <= t[0] <= "୯"]

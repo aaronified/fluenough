@@ -143,6 +143,18 @@ class OdiaReadingTest(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(odia(word)[0], reading)
 
+    def test_a_ya_after_a_virama_reads_like_ya_phala(self):
+        # ଯ (U+0B2F) after a hasanta is the same ya-phala as ୟ (U+0B5F).
+        self.assertEqual(odia("ଧନ୍ଯ"), odia("ଧନ୍ୟ"))
+        self.assertEqual(odia("ଧନ୍ଯ")[0], "dhanya")
+        self.assertEqual(odia("ଯାଏ")[0], "jāe")
+
+    def test_a_zero_width_joiner_is_not_read(self):
+        for word in ("\u200cଘର", "\u200dଘର", "ଘ\u200cର", "ଘର\u200d"):
+            with self.subTest(word=word):
+                self.assertEqual(odia(word), odia("ଘର"))
+        self.assertEqual(odia("ମୁଁ \u200cଘର")[0], "mũ ghara")
+
     def test_the_digits_and_the_danda(self):
         self.assertEqual(odia("୧୨୩")[0], "123")
         self.assertEqual(odia("ହଁ।")[0], "hã.")
