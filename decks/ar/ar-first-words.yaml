@@ -18,7 +18,7 @@ cards:
     bases: "self"
     examples:
       - { target: "نعم, شكراً.", reading: "naʿam, shukran.", ipa: "naʕam ʃukran", bases: [{ word: "شكراً", base: "شكر", reading: "shukr" }] }
-      - { target: "نعم, أنا أفهم.", reading: "naʿam, anā afhamu.", ipa: "naʕam ʔana ʔafhamu", bases: [{ word: "أفهم", base: "فهم", reading: "fahima" }] }
+      - { target: "نعم, أنا أفهم.", reading: "naʿam, anā afham.", ipa: "naʕam ʔanaː ʔafham", bases: [{ word: "أفهم", base: "فهم", reading: "fahima" }] }
   - id: "ar-0002"
     target: "لا"
     reading: "lā"
@@ -34,15 +34,15 @@ cards:
   - id: "ar-0003"
     target: "أنا"
     reading: "anā"
-    ipa: "ʔana"
+    ipa: "ʔanaː"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "أنا طالب.", reading: "anā ṭālib.", ipa: "ʔana ˈtˤaːlib", bases: [{ word: "طالب", base: "طالب", reading: "ṭālib" }] }
-      - { target: "أنا أتكلم قليلاً.", reading: "anā atakallamu qalīlan.", ipa: "ʔana ʔatakallam qaliːlan", bases: [{ word: "أتكلم", base: "تكلم", reading: "takallama" }, { word: "قليلاً", base: "قليل", reading: "qalīl" }] }
+      - { target: "أنا طالب.", reading: "anā ṭālib.", ipa: "ʔanaː tˤaːlib", bases: [{ word: "طالب", base: "طالب", reading: "ṭālib" }] }
+      - { target: "أنا أتكلم قليلاً.", reading: "anā atakallam qalīlan.", ipa: "ʔanaː ʔatakallam qaliːlan", bases: [{ word: "أتكلم", base: "تكلم", reading: "takallama" }, { word: "قليلاً", base: "قليل", reading: "qalīl" }] }
   - id: "ar-0004"
     target: "أنت"
     reading: "anta"
@@ -53,7 +53,7 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "أنت طالب؟", reading: "anta ṭālib?", ipa: "ʔanta ˈtˤaːlib", bases: [{ word: "طالب", base: "طالب", reading: "ṭālib" }] }
+      - { target: "أنت طالب؟", reading: "anta ṭālib?", ipa: "ʔanta tˤaːlib", bases: [{ word: "طالب", base: "طالب", reading: "ṭālib" }] }
       - { target: "أنت من مصر؟", reading: "anta min miṣr?", ipa: "ʔanta min misˤr", bases: [{ word: "من", base: "من", reading: "min" }, { word: "مصر", base: "مصر", reading: "miṣr" }] }
   - id: "ar-0005"
     target: "و"
@@ -65,8 +65,8 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "قهوة وشاي.", reading: "qahwa wa-shāy.", ipa: "qahwa wa ʃaːj", bases: [{ word: "قهوة", base: "قهوة", reading: "qahwa" }, { word: "وشاي", base: "شاي", reading: "shāy" }] }
-      - { target: "أنا وأنت.", reading: "anā wa-anta.", ipa: "ʔana wa ʔanta", bases: [{ word: "وأنت", base: "أنت", reading: "anta" }] }
+      - { target: "قهوة وشاي.", reading: "qahwa wa-shāy.", ipa: "qahwa waʃaːj", bases: [{ word: "قهوة", base: "قهوة", reading: "qahwa" }, { word: "وشاي", base: "شاي", reading: "shāy" }] }
+      - { target: "أنا وأنت.", reading: "anā wa-ʾanta.", ipa: "ʔanaː waʔanta", bases: [{ word: "وأنت", base: "أنت", reading: "anta" }] }
   - id: "ar-0006"
     target: "أو"
     reading: "aw"
@@ -78,7 +78,7 @@ cards:
     bases: "self"
     examples:
       - { target: "قهوة أو شاي؟", reading: "qahwa aw shāy?", ipa: "qahwa ʔaw ʃaːj", bases: [{ word: "قهوة", base: "قهوة", reading: "qahwa" }, { word: "شاي", base: "شاي", reading: "shāy" }] }
-      - { target: "اليوم أو غداً؟", reading: "al-yawm aw ghadan?", ipa: "alˈjawm ʔaw ɣadan", bases: [{ word: "اليوم", base: "يوم", reading: "yawm" }, { word: "غداً", base: "غد", reading: "ghad" }] }
+      - { target: "اليوم أو غداً؟", reading: "al-yawm aw ghadan?", ipa: "ʔaljawm ʔaw ɣadan", bases: [{ word: "اليوم", base: "يوم", reading: "yawm" }, { word: "غداً", base: "غد", reading: "ghad" }] }
   - id: "ar-0007"
     target: "لكن"
     reading: "lākinna"
@@ -89,8 +89,8 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "جيد, لكن غالٍ.", reading: "jayyid, lākinna ghālin.", ipa: "dʒajjid laːkinna ɣaːlin", bases: [{ word: "غالٍ", base: "غالي", reading: "ghālī" }] }
-      - { target: "لكن لا أفهم.", reading: "lākinna lā afhamu.", ipa: "laːkinna laː ʔafhamu", bases: [{ word: "أفهم", base: "فهم", reading: "fahima" }] }
+      - { target: "جيد, لكن غالٍ.", reading: "jayyid, lākinna ghāl.", ipa: "dʒajjid laːkinna ɣaːl", bases: [{ word: "غالٍ", base: "غالي", reading: "ghālī" }] }
+      - { target: "لكن لا أفهم.", reading: "lākinna lā afham.", ipa: "laːkinna laː ʔafham", bases: [{ word: "أفهم", base: "فهم", reading: "fahima" }] }
   - id: "ar-0008"
     target: "جيد"
     reading: "jayyid"
@@ -101,8 +101,8 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "القهوة جيدة.", reading: "al-qahwa jayyida.", ipa: "alˈqahwa dʒajjida", bases: [{ word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
-      - { target: "الشاي جيد جداً.", reading: "ash-shāy jayyid jiddan.", ipa: "aʃˈʃaːj dʒajjid dʒiddan", bases: [{ word: "الشاي", base: "شاي", reading: "shāy" }, { word: "جداً", base: "جد", reading: "jidd" }] }
+      - { target: "القهوة جيدة.", reading: "al-qahwa jayyida.", ipa: "ʔalqahwa dʒajjida", bases: [{ word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+      - { target: "الشاي جيد جداً.", reading: "ash-shāy jayyid jiddan.", ipa: "ʔaʃʃaːj dʒajjid dʒiddan", bases: [{ word: "الشاي", base: "شاي", reading: "shāy" }, { word: "جداً", base: "جد", reading: "jidd" }] }
   - id: "ar-0009"
     target: "واحد"
     reading: "wāḥid"
@@ -113,8 +113,8 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "قهوة واحدة, من فضلك.", reading: "qahwa wāḥida, min faḍlika.", ipa: "qahwa waːħida min faˈdˤlika", bases: [{ word: "قهوة", base: "قهوة", reading: "qahwa" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }, { word: "من", base: "من", reading: "min" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
-      - { target: "واحد, اثنان, ثلاثة.", reading: "wāḥid, ithnān, thalātha.", ipa: "waːħid itˈnaːn θalaːθa", bases: [{ word: "اثنان", base: "اثنان", reading: "ithnān" }, { word: "ثلاثة", base: "ثلاثة", reading: "thalātha" }] }
+      - { target: "قهوة واحدة, من فضلك.", reading: "qahwa wāḥida, min faḍlik.", ipa: "qahwa waːħida min fadˤlik", bases: [{ word: "قهوة", base: "قهوة", reading: "qahwa" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }, { word: "من", base: "من", reading: "min" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
+      - { target: "واحد, اثنان, ثلاثة.", reading: "wāḥid, ithnān, thalātha.", ipa: "waːħid ʔiθnaːn θalaːθa", bases: [{ word: "اثنان", base: "اثنان", reading: "ithnān" }, { word: "ثلاثة", base: "ثلاثة", reading: "thalātha" }] }
   - id: "ar-0010"
     target: "ماء"
     reading: "māʾ"
@@ -126,5 +126,5 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "ماء, من فضلك.", reading: "māʾ, min faḍlika.", ipa: "maːʔ min faˈdˤlika", bases: [{ word: "من", base: "من", reading: "min" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
-      - { target: "أريد ماءً بارداً.", reading: "urīdu māʾan bāridan.", ipa: "ʔuriːdu maːʔan baːridan", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "ماءً", base: "ماء", reading: "māʾ" }, { word: "بارداً", base: "بارد", reading: "bārid" }] }
+      - { target: "ماء, من فضلك.", reading: "māʾ, min faḍlik.", ipa: "maːʔ min fadˤlik", bases: [{ word: "من", base: "من", reading: "min" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
+      - { target: "أريد ماءً بارداً.", reading: "urīd māʾan bāridan.", ipa: "ʔuriːd maːʔan baːridan", bases: [{ word: "أريد", base: "أراد", reading: "arāda" }, { word: "ماءً", base: "ماء", reading: "māʾ" }, { word: "بارداً", base: "بارد", reading: "bārid" }] }
