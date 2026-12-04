@@ -1,0 +1,171 @@
+# Unit 19 sentences. Every word is a word of the first-words deck, of the ar-sound-differences deck, or a word of the ar-grammar-gender-agreement table. The sentences come in masculine and feminine pairs; the reading shows the gender where the script does not (anta, anti).
+schema: 1
+id: "ar-grammar-gender-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ar-4050"
+    target: "هذا كتاب جديد."
+    reading: "hādhā kitāb jadīd."
+    ipa: "haːðaː kitaːb dʒadiːd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "جديد", base: "جديد", reading: "jadīd" }]
+  - id: "ar-4051"
+    target: "هذه غرفة جديدة."
+    reading: "hādhihi ghurfa jadīda."
+    ipa: "haːðihi ɣurfa dʒadiːda"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "غرفة", ref: "ar-0424" }, { word: "جديدة", base: "جديد", reading: "jadīd" }]
+  - id: "ar-4052"
+    target: "الكلب كبير."
+    reading: "al-kalb kabīr."
+    ipa: "ʔalkalb kabiːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الكلب", ref: "ar-0422" }, { word: "كبير", base: "كبير", reading: "kabīr" }]
+  - id: "ar-4053"
+    target: "الغرفة كبيرة."
+    reading: "al-ghurfa kabīra."
+    ipa: "ʔalɣurfa kabiːra"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الغرفة", ref: "ar-0424" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }]
+  - id: "ar-4054"
+    target: "الولد صغير."
+    reading: "al-walad ṣaghīr."
+    ipa: "ʔalwalad sˤaɣiːr"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الولد", ref: "ar-0440" }, { word: "صغير", base: "صغير", reading: "ṣaghīr" }]
+  - id: "ar-4055"
+    target: "الشمس حارة."
+    reading: "ash-shams ḥārra."
+    ipa: "ʔaʃʃams ħaːrra"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الشمس", ref: "ar-0442" }, { word: "حارة", base: "حار", reading: "ḥārr" }]
+  - id: "ar-4056"
+    target: "الحليب بارد."
+    reading: "al-ḥalīb bārid."
+    ipa: "ʔalħaliːb baːrid"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الحليب", ref: "ar-0425" }, { word: "بارد", base: "بارد", reading: "bārid" }]
+  - id: "ar-4057"
+    target: "الماء بارد."
+    reading: "al-māʾ bārid."
+    ipa: "ʔalmaːʔ baːrid"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الماء", ref: "ar-0010" }, { word: "بارد", base: "بارد", reading: "bārid" }]
+  - id: "ar-4058"
+    target: "هو سعيد."
+    reading: "huwa saʿīd."
+    ipa: "huwa saʕiːd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "سعيد", base: "سعيد", reading: "saʿīd" }]
+  - id: "ar-4059"
+    target: "هي سعيدة."
+    reading: "hiya saʿīda."
+    ipa: "hija saʕiːda"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هي", base: "هي", reading: "hiya" }, { word: "سعيدة", base: "سعيد", reading: "saʿīd" }]
+  - id: "ar-4060"
+    target: "هل أنت سعيد؟"
+    reading: "hal anta saʿīd?"
+    ipa: "hal ʔanta saʕiːd"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنت", ref: "ar-0004" }, { word: "سعيد", base: "سعيد", reading: "saʿīd" }]
+  - id: "ar-4061"
+    target: "هل أنت سعيدة؟"
+    reading: "hal anti saʿīda?"
+    ipa: "hal ʔanti saʕiːda"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنت", ref: "ar-0004" }, { word: "سعيدة", base: "سعيد", reading: "saʿīd" }]
+  - id: "ar-4062"
+    target: "هذا معلم جيد."
+    reading: "hādhā muʿallim jayyid."
+    ipa: "haːðaː muʕallim dʒajjid"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "معلم", base: "معلم", reading: "muʿallim" }, { word: "جيد", ref: "ar-0008" }]
+  - id: "ar-4063"
+    target: "هذه معلمة جيدة."
+    reading: "hādhihi muʿallima jayyida."
+    ipa: "haːðihi muʕallima dʒajjida"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "معلمة", base: "معلم", reading: "muʿallim" }, { word: "جيدة", ref: "ar-0008" }]
+  - id: "ar-4064"
+    target: "هذا صديق جيد."
+    reading: "hādhā ṣadīq jayyid."
+    ipa: "haːðaː sˤadiːq dʒajjid"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "صديق", base: "صديق", reading: "ṣadīq" }, { word: "جيد", ref: "ar-0008" }]
+  - id: "ar-4065"
+    target: "هذه صديقة جيدة."
+    reading: "hādhihi ṣadīqa jayyida."
+    ipa: "haːðihi sˤadiːqa dʒajjida"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذه", base: "هذه", reading: "hādhihi" }, { word: "صديقة", base: "صديق", reading: "ṣadīq" }, { word: "جيدة", ref: "ar-0008" }]
+  - id: "ar-4066"
+    target: "هو طبيب."
+    reading: "huwa ṭabīb."
+    ipa: "huwa tˤabiːb"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "طبيب", base: "طبيب", reading: "ṭabīb" }]
+  - id: "ar-4067"
+    target: "هي طبيبة."
+    reading: "hiya ṭabība."
+    ipa: "hija tˤabiːba"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هي", base: "هي", reading: "hiya" }, { word: "طبيبة", base: "طبيب", reading: "ṭabīb" }]
