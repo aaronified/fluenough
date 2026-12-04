@@ -1,0 +1,317 @@
+# Punjabi wave 1 (unit sound-differences). Readings and IPA come from tools/transcribe.py (the pa engine), never by hand.
+schema: 1
+id: "pa-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-0031"
+    target: "ਪਤਾ"
+    target_scripts: { shahmukhi: "پتہ" }
+    reading: "patā"
+    ipa: "pət̪aː"
+    pos: "noun"
+    gender: "m"
+    tags: ["held-consonant"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "pa-0032" }
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਪਤਾ ਇਹ ਹੈ।"
+        reading: "merā patā ih hai."
+        ipa: "meːɾaː pət̪aː eː˥ ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਤੁਹਾਡਾ ਪਤਾ ਕੀ ਹੈ?"
+        reading: "tuhāḍā patā kī hai?"
+        ipa: "t̪ʊaː˥˩ɖaː pət̪aː kiː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0032"
+    target: "ਪੱਤਾ"
+    target_scripts: { shahmukhi: "پتا" }
+    reading: "pattā"
+    ipa: "pət̪ːaː"
+    pos: "noun"
+    gender: "m"
+    tags: ["held-consonant"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "pa-0031" }
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪੱਤਾ ਹੈ।"
+        reading: "ih pattā hai."
+        ipa: "eː˥ pət̪ːaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਪੱਤਾ ਵੱਡਾ ਹੈ।"
+        reading: "pattā vaḍḍā hai."
+        ipa: "pət̪ːaː ʋəɖːaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0033"
+    target: "ਕੱਚਾ"
+    target_scripts: { shahmukhi: "کچا" }
+    reading: "kaccā"
+    ipa: "kətʃːaː"
+    pos: "adj"
+    tags: ["held-consonant"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕੱਚਾ ਹੈ।"
+        reading: "ih kaccā hai."
+        ipa: "eː˥ kətʃːaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਉਹ ਕੱਚਾ ਨਹੀਂ ਹੈ।"
+        reading: "uh kaccā nahīṁ hai."
+        ipa: "oː˥ kətʃːaː nəɦĩː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0034"
+    target: "ਸੱਪ"
+    reading: "sapp"
+    ipa: "səpː"
+    pos: "noun"
+    gender: "m"
+    tags: ["held-consonant"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸੱਪ ਹੈ।"
+        reading: "ih sapp hai."
+        ipa: "eː˥ səpː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਸੱਪ ਵੱਡਾ ਹੈ।"
+        reading: "sapp vaḍḍā hai."
+        ipa: "səpː ʋəɖːaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0035"
+    target: "ਲੱਤ"
+    target_scripts: { shahmukhi: "لت" }
+    reading: "latt"
+    ipa: "lət̪ː"
+    pos: "noun"
+    gender: "f"
+    tags: ["held-consonant"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰੀ ਲੱਤ ਹੈ।"
+        reading: "ih merī latt hai."
+        ipa: "eː˥ meːɾiː lət̪ː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਲੱਤ ਚੰਗੀ ਨਹੀਂ ਹੈ।"
+        reading: "merī latt caṅgī nahīṁ hai."
+        ipa: "meːɾiː lət̪ː tʃəŋɡiː nəɦĩː ɦɛː"
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0036"
+    target: "ਮੱਛੀ"
+    reading: "macchī"
+    ipa: "mətʃʰːiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["held-consonant", "breath"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੱਛੀ ਹੈ।"
+        reading: "ih macchī hai."
+        ipa: "eː˥ mətʃʰːiː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੱਛੀ ਪਾਣੀ ਵਿੱਚ ਹੈ।"
+        reading: "macchī pāṇī vicc hai."
+        ipa: "mətʃʰːiː paːɳiː ʋɪtʃː ɦɛː"
+        bases:
+          - { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0037"
+    target: "ਗੱਲ"
+    reading: "gall"
+    ipa: "ɡəlː"
+    pos: "noun"
+    gender: "f"
+    tags: ["held-consonant"]
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਚੰਗੀ ਗੱਲ ਹੈ।"
+        reading: "ih caṅgī gall hai."
+        ipa: "eː˥ tʃəŋɡiː ɡəlː ɦɛː"
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਇਹ ਵੱਡੀ ਗੱਲ ਹੈ।"
+        reading: "ih vaḍḍī gall hai."
+        ipa: "eː˥ ʋəɖːiː ɡəlː ɦɛː"
+        bases:
+          - { word: "ਵੱਡੀ", ref: "pa-0008" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0038"
+    target: "ਕੰਨ"
+    reading: "kann"
+    ipa: "kənː"
+    pos: "noun"
+    gender: "m"
+    tags: ["held-consonant", "nasal"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੇਰਾ ਕੰਨ ਹੈ।"
+        reading: "ih merā kann hai."
+        ipa: "eː˥ meːɾaː kənː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਕੰਨ ਵੱਡਾ ਨਹੀਂ ਹੈ।"
+        reading: "merā kann vaḍḍā nahīṁ hai."
+        ipa: "meːɾaː kənː ʋəɖːaː nəɦĩː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0039"
+    target: "ਸਾਲ"
+    target_scripts: { shahmukhi: "سال" }
+    reading: "sāl"
+    ipa: "saːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["sh-s"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "pa-0040" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸਾਲ ਚੰਗਾ ਹੈ।"
+        reading: "ih sāl caṅgā hai."
+        ipa: "eː˥ saːl tʃəŋɡaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਇੱਕ ਸਾਲ।"
+        reading: "ikk sāl."
+        ipa: "ɪkː saːl"
+  - id: "pa-0040"
+    target: "ਸ਼ਾਲ"
+    target_scripts: { shahmukhi: "شال" }
+    reading: "śāl"
+    ipa: "ʃaːl"
+    pos: "noun"
+    gender: "f"
+    tags: ["sh-s"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "pa-0039" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸ਼ਾਲ ਚੰਗੀ ਹੈ।"
+        reading: "ih śāl caṅgī hai."
+        ipa: "eː˥ ʃaːl tʃəŋɡiː ɦɛː"
+        bases:
+          - { word: "ਚੰਗੀ", ref: "pa-0006" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰੀ ਸ਼ਾਲ ਵੱਡੀ ਹੈ।"
+        reading: "merī śāl vaḍḍī hai."
+        ipa: "meːɾiː ʃaːl ʋəɖːiː ɦɛː"
+        bases:
+          - { word: "ਵੱਡੀ", ref: "pa-0008" }
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0041"
+    target: "ਮਾਸ"
+    target_scripts: { shahmukhi: "ماس" }
+    reading: "mās"
+    ipa: "maːs"
+    pos: "noun"
+    gender: "m"
+    tags: ["sh-s"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮਾਸ ਹੈ।"
+        reading: "ih mās hai."
+        ipa: "eː˥ maːs ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮਾਸ ਚੰਗਾ ਹੈ।"
+        reading: "mās caṅgā hai."
+        ipa: "maːs tʃəŋɡaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0042"
+    target: "ਪਾਨ"
+    target_scripts: { shahmukhi: "پان" }
+    reading: "pān"
+    ipa: "paːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["long-vowel"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਪਾਨ ਹੈ।"
+        reading: "ih pān hai."
+        ipa: "eː˥ paːn ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਪਾਨ ਚੰਗਾ ਹੈ।"
+        reading: "pān caṅgā hai."
+        ipa: "paːn tʃəŋɡaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0043"
+    target: "ਛੋਟਾ"
+    target_scripts: { shahmukhi: "چھوٹا" }
+    reading: "choṭā"
+    ipa: "tʃʰoːʈaː"
+    pos: "adj"
+    tags: ["breath"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਘਰ ਛੋਟਾ ਹੈ।"
+        reading: "ih ghar choṭā hai."
+        ipa: "eː˥ kə˥˩ɾ tʃʰoːʈaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਘਰ ਛੋਟਾ ਨਹੀਂ ਹੈ।"
+        reading: "merā ghar choṭā nahīṁ hai."
+        ipa: "meːɾaː kə˥˩ɾ tʃʰoːʈaː nəɦĩː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+  - id: "pa-0044"
+    target: "ਕਾਲ਼ਾ"
+    reading: "kāḷā"
+    ipa: "kaːɭaː"
+    pos: "adj"
+    tags: ["retroflex"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਾਲ਼ਾ ਹੈ।"
+        reading: "ih kāḷā hai."
+        ipa: "eː˥ kaːɭaː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }
+      - target: "ਮੇਰਾ ਘਰ ਕਾਲ਼ਾ ਨਹੀਂ ਹੈ।"
+        reading: "merā ghar kāḷā nahīṁ hai."
+        ipa: "meːɾaː kə˥˩ɾ kaːɭaː nəɦĩː ɦɛː"
+        bases:
+          - { word: "ਹੈ", base: "ਹੋਣਾ", reading: "hoṇā" }

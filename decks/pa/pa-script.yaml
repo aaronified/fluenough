@@ -1,0 +1,24 @@
+# How Gurmukhi script works: the recurring features a learner from English misses, shown before the first letters and from a script deck's Tips. Not yet checked by a Punjabi speaker: please report any mistake.
+schema: 1
+kind: "script"
+part: "core"
+id: "pa-script"
+language: "pa"
+features:
+  - { id: "headline", example: "ਕ", letters: ["ਕ", "ਖ", "ਗ", "ਚ"] }
+  - id: "rows"
+    term: "ਪੈਂਤੀ"
+    reading: "paiṁtī"
+    ipa: "pɛːnt̪iː"
+    example: "ਕ"
+    letters: ["ਕ", "ਖ", "ਗ", "ਘ", "ਙ", "ਚ", "ਛ", "ਜ", "ਝ", "ਞ", "ਟ", "ਠ", "ਡ", "ਢ", "ਣ", "ਤ", "ਥ", "ਦ", "ਧ", "ਨ", "ਪ", "ਫ", "ਬ", "ਭ", "ਮ"]
+  - { id: "inherent-vowel", example: "ਕ", letters: ["ਕ", "ਕਰ", "ਕਮਲ"] }
+  - { id: "final-a", example: "ਘਰ", letters: ["ਘਰ", "ਦਸ", "ਕਮਲ"] }
+  - { id: "carriers", example: "ਅ", letters: ["ੳ", "ਅ", "ੲ"] }
+  - { id: "vowel-signs", example: "ਕਿ", letters: ["ਕਾ", "ਕਿ", "ਕੀ", "ਕੁ", "ਕੂ", "ਕੇ", "ਕੈ", "ਕੋ", "ਕੌ"] }
+  - { id: "nasals", example: "ਹਾਂ", letters: ["ਹਾਂ", "ਚੰਗਾ"] }
+  - { id: "addak", example: "ਵੱਡਾ", letters: ["ਇੱਕ", "ਵੱਡਾ", "ਪੱਤਾ"] }
+  - { id: "subjoined", example: "ਪ੍ਰ", letters: ["ਪ੍ਰ", "ਕ੍ਰ", "ਪੜ੍ਹ"] }
+  - { id: "nukta", example: "ਸ਼", letters: ["ਸ਼", "ਖ਼", "ਗ਼", "ਜ਼", "ਫ਼", "ਲ਼"] }
+  - { id: "tone-spelling", example: "ਘੋੜਾ", letters: ["ਘੋੜਾ", "ਚਾਹ", "ਦੁੱਧ"] }
+  - { id: "digits", example: "੪", letters: ["੦", "੧", "੨", "੩", "੪", "੫", "੬", "੭", "੮", "੯"] }
