@@ -1,0 +1,169 @@
+# The Odia dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "or"
+name: "Odia"
+# Odia's first (and only) script in assets/languages.yaml is `odia` (Unicode
+# prefix ORIYA): the headwords are written in it. Wiktionary's Odia extract (a
+# small one, 2284 records) gives no other-script spelling of a headword (its
+# non-Odia forms are romanisations and table notes), so `filters.script_forms`
+# is empty.
+scripts: ["ORIYA"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Odia"
+    url: "https://kaikki.org/dictionary/Odia/kaikki.org-dictionary-Odia.jsonl"
+    lang_code: "or"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Odia"
+  # Tatoeba's own code: Odia is `ori` (not `ory`; the ory file is a 404), a
+  # small set (about 400 sentences), translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ori"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Odia's extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `symbol`: not kept, as for
+  # Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    classifier: "clf"
+  # The same safety set as Spanish (the validator's gate). The extract has no
+  # vulgar or slur sense tags at all; its other tags (Hinduism, figuratively,
+  # honorific, formal, historical, Vedic, poetic) are register or topic, which a
+  # sense shows as tags. Sexual glosses without a tag stay (examples blocked only,
+  # as for Spanish).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # Odia's forms carry a romanisation for nearly every row and notes such as
+  # `equivalent ମାଇଁ` or `Ganjami-Berhampuria dialect`: a form with a letter
+  # outside Odia script is dropped, so no romanised form is kept (owner,
+  # 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so
+  # a stem blocks every case ending). Ordinary words are left alone.
+  # Left out because ambiguous (an everyday sense too), for a native reviewer:
+  # ଲିଙ୍ଗ (gender / penis), ଭଗ (fortune / vulva), ରତି (a weight / lust), କାମ (work /
+  # lust), ଛାତି (chest / breast), କୋଷ (cell / scrotum), ହୋଲ, ଧ୍ୱଜ (flag / penis),
+  # ଶାଳା and ଶାଳି (brother-in-law / abuse), ଗାଳି (scolding), ମାଗୀ and ରାଣ୍ଡି (woman,
+  # widow / slurs), ଫାଶୀ (noose, snare / hanging), ବୀର୍ଯ୍ୟ and ଶୁକ୍ର (valour, Venus /
+  # semen), ଲହୁଡ଼ା (rare).
+  max_digits: 4
+  block_words:
+      ["ଯୌନ", "ଯୌନତା", "ଯୌନିକ", "ସମ୍ଭୋଗ", "ସଂଭୋଗ", "ସହବାସ", "ମୈଥୁନ",
+       "ବଳାତ୍କାର", "ବଳାତ୍କାରୀ", "ଧର୍ଷଣ", "ଆତ୍ମହତ୍ୟା", "ବେଶ୍ୟା", "ବେଶ୍ୟାବୃତ୍ତି",
+       "ଅଶ୍ଳୀଳ", "ନଗ୍ନ", "ଉଲଙ୍ଗ", "ଲଙ୍ଗଳା", "ନଙ୍ଗଳା", "ଯୋନି", "ସ୍ତନ", "ଥନ",
+       "କଣ୍ଡୋମ", "ଗର୍ଭନିରୋଧକ", "ଲମ୍ପଟ", "ବ୍ୟଭିଚାର", "ଛିନାଳ", "ଛିନାଳୀ", "ଛିନାଳି",
+       "tatoeba"]
+  block_patterns:
+      ["^ଯୌନ", "^ସମ୍ଭୋଗ", "^ସଂଭୋଗ", "^ସହବାସ", "^ମୈଥୁନ", "^ବଳାତ୍କାର", "^ଧର୍ଷଣ",
+       "^ଆତ୍ମହତ୍ୟା", "^ବେଶ୍ୟା", "^ଅଶ୍ଳୀଳ", "^ଯୋନି", "^ସ୍ତନ", "^କଣ୍ଡୋମ",
+       "^ଗର୍ଭନିରୋଧ", "^ଲମ୍ପଟ", "^ବ୍ୟଭିଚାର", "^ଛିନାଳ", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Odia side holds a Latin letter: romanisation, brand names and source IPA (the
+  # pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence: self-harm phrases whose
+  # words are all ordinary (ending one's life, hanging oneself, drowning oneself,
+  # cutting wrists, setting oneself on fire, "I do not want to live").
+  block_phrases:
+      ["ବଞ୍ଚିବାକୁ ଚାହୁଁ", "ଜୀବନ ଶେଷ କର", "ନିଜକୁ ମାରି",
+       "ନିଜକୁ ହତ୍ୟା", "ଫାଶୀ ଲଗାଇ", "ଫାଶି ଲଗାଇ", "ଗଳାରେ ଦଉଡ଼ି", "ଝୁଲି ମର",
+       "ଝୁଲିପଡ଼ି ମର", "ପାଣିରେ ଡୁବି ମର", "ଡୁବି ମର", "ମଣିବନ୍ଧ କାଟ", "ହାତର ଶିରା କାଟ",
+       "ନିଜକୁ ଜାଳି", "ନିଜ ଦେହରେ ନିଆଁ", "ଗଳା ଚିପି", "ଗଳା କାଟ"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA: tools/transcribe.py has no Odia engine (`or` is not in BLOCKS, it
+# raises KeyError) and there is no decks/or/or-phonetics.yaml. Nothing is
+# guessed, so `engines.ipa` is left out. Odia has no Latin-free reading either,
+# so `reading` is false (owner, 2026-12-04).
+engines:
+  reading: false
+  variety: "Standard Odia (no IPA: tools/transcribe.py has no Odia engine)"
+# Test searches of the built pack (ids taken from the converter's output): headwords, a conjunct (କ୍ଷ), a nukta letter (ଡ଼), a verb, a form that lands on its base word, English glosses.
+checks:
+  - {query: "ପାଣି", id: "ପାଣି#noun", via: "h"}
+  - {query: "ଶିକ୍ଷକ", id: "ଶିକ୍ଷକ#noun", via: "h"}
+  - {query: "କ୍ଷମା", id: "କ୍ଷମା#noun", via: "h"}
+  - {query: "ଉଡ଼ିବା", id: "ଉଡ଼ିବା#verb", via: "h"}
+  - {query: "ଖାଇବା", id: "ଖାଇବା#verb", via: "h"}
+  - {query: "ନମାଜ୍", id: "ନମାଜ#noun", via: "f"}
+  - {query: "water", id: "ପାଣି#noun", via: "g"}
+  - {query: "teacher", id: "ଶିକ୍ଷକ#noun", via: "g"}
+# Odia order: vowels, then the consonants (stops by place, nasals, semivowels,
+# sibilants, ha), the nukta letters ଡ଼ ଢ଼ (base + U+0B3C, as NFC writes them: U+0B5C
+# and U+0B5D do not survive NFC) after ଡ and ଢ, and ୟ after ଯ. Anusvara, visarga,
+# candrabindu, vowel signs and the virama are not listed: they sort after the
+# letters by code point.
+collation:
+  alphabet: ["ଅ", "ଆ", "ଇ", "ଈ", "ଉ", "ଊ", "ଋ", "ୠ", "ଌ", "ୡ", "ଏ", "ଐ", "ଓ", "ଔ",
+             "କ", "ଖ", "ଗ", "ଘ", "ଙ", "ଚ", "ଛ", "ଜ", "ଝ", "ଞ", "ଟ", "ଠ", "ଡ", "ଡ଼",
+             "ଢ", "ଢ଼", "ଣ", "ତ", "ଥ", "ଦ", "ଧ", "ନ", "ପ", "ଫ", "ବ", "ଭ", "ମ",
+             "ଯ", "ୟ", "ର", "ଲ", "ଳ", "ଵ", "ୱ", "ଶ", "ଷ", "ସ", "ହ"]
+search:
+  # Odia's marks (vowel signs, virama) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
