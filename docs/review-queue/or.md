@@ -134,6 +134,131 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-1601 | more-verbs | meaning | ଖୋଲିବା and ଖୋଳିବା differ only by ଲ and ଳ; confirm the note and the sound contrast | OR-wave2 | 2026-12-04 |
 | or-1025 | verbs | note | The note names ଦଉଡ଼ିବା as the other word for run; confirm which is usual | OR-wave2 | 2026-12-04 |
 | or-1018 | verbs | example | The frame ମୋତେ ଭାବିବାକୁ ଭଲ ଲାଗେ for I like to think; confirm it is natural | OR-wave2 | 2026-12-04 |
+| or-3005 | grammar-postpositions-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave3 | 2026-12-04 |
+| or-3012 | grammar-conjunctions | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave3 | 2026-12-04 |
+| or-3014 | grammar-conjunctions | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave3 | 2026-12-04 |
+| or-3015 | grammar-conjunctions | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave3 | 2026-12-04 |
+| or-3026 | grammar-adjectives | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave3 | 2026-12-04 |
+| or-3028 | grammar-adjectives | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave3 | 2026-12-04 |
+| or-3100 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3101 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3102 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3103 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3104 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3105 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3106 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3107 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3108 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3109 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3110 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3111 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3112 | noun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3200 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3201 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3202 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3203 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3204 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3205 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3206 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3207 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3208 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3209 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3210 | postpositions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3300 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3301 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3302 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3303 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3304 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3305 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3306 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3307 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3308 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3309 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3310 | conjunctions | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3400 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3401 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3402 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3403 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3404 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3405 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3406 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3407 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3408 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3409 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3410 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3411 | pronoun-forms | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3500 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3501 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3502 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3503 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3504 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3505 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3506 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3507 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3508 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3509 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3510 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3511 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3512 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3513 | be | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3600 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3601 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3602 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3603 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3604 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3605 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3606 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3607 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3608 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3609 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3610 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3611 | verb-present | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3700 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3701 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3702 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3703 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3704 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3705 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3706 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3707 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3708 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3709 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3710 | demonstratives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3800 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3801 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3802 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3803 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3804 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3805 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3806 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3807 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3808 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3809 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3810 | adjectives | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave3 | 2026-12-04 |
+| or-3000 | postpositions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3001 | postpositions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3002 | postpositions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3003 | postpositions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3004 | postpositions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3005 | postpositions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3010 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3011 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3012 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3013 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3014 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3015 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3016 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3017 | conjunctions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3020 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3021 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3022 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3023 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3024 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3025 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3026 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3027 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3028 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
+| or-3029 | adjectives | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave3 | 2026-12-04 |
 
 Course-wide and unit-level doubts, in the older table.
 
@@ -165,3 +290,17 @@ Course-wide and unit-level doubts, in the older table.
 | time | time | Not written: ସନ୍ଧ୍ୟା (named in the note of ସଞ୍ଜ), the months, the seasons, ଯୁଗ and ଦିବସ, and the clock-time construction; ଆଜି, ଗତକାଲି and କାଲି are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
 | location | location | Not written: ବାମ and ଡାହାଣ (the directions unit), କୂଳ, and ଦୂର and ନିକଟ (the describing unit, where they come first); the examples use only people, a house, a village and a city, since the things unit comes later | OR-wave2 | 2026-12-04 |
 | unit-level | time | The word ସମୟ (time) is not taught yet; ବେଳ is taught first and the notes and examples avoid ସମୟ, though it may be the more usual word in some uses; confirm the order | OR-wave2 | 2026-12-04 |
+| unit-level | noun-forms | Every cell is built by rule from the noun and the ending, not read from a source: only ଘରେ, ଗାଁରୁ and ବେଳୁ are in the data. Check each ending on each noun, especially ମାନେ on kin words such as ମାମୁଁ and ଜ୍ୱାଇଁ, and ଙ୍କ on the elders chosen | OR-wave3 | 2026-12-04 |
+| unit-level | noun-forms | Left out on purpose: ରୁ after nouns ending in a consonant (ସହର, ଦେଶ, ପରିବାର, ଦିନ, ମାସ, ବର୍ଷ, ସପ୍ତାହ, ନାମ, କାମ, ପ୍ରଶ୍ନ, ସକାଳ, ସଞ୍ଜ, ବୟସ), since the data shows a contraction (ବେଳ + ରୁ = ବେଳୁ). ରେ after ସହର and ପରିବାର is written in full (ସହରରେ); confirm both | OR-wave3 | 2026-12-04 |
+| unit-level | noun-forms | ସକାଳେ is used in a sentence and ସକାଳରେ is in the table; say which one is usual for in the morning | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | The place words, ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା are written as separate words after the noun (ଘର ଭିତରେ); say whether standard writing joins any of them. The short possessives ଆମ and ତୁମ before ପାଇଁ and ସଙ୍ଗେ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | ବିନା is not in the data. The use of ପ୍ରତି for being good to someone is from the architect's knowledge; confirm it is natural at this level | OR-wave3 | 2026-12-04 |
+| unit-level | conjunctions | Which and is everyday, ଆଉ or ଏବଂ, and whether ଓ between nouns should be taught; ହେଲେ, ମାତ୍ର and ବୋଲି are not written. କିନ୍ତୁ, ତେବେ and ତେଣୁ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | pronoun-forms | Only ମୋ, ମୋତେ, ତୋ, ତା, ତାଙ୍କ, ତାକୁ and ତୁମକୁ are in the data. The rest are from the architect's knowledge: ଆମ, ଆମର, ଆମକୁ, ତୋର, ତୋତେ, ତୁମ, ଆପଣଙ୍କ, ଆପଣଙ୍କୁ, ତାର, ତାଙ୍କୁ, ସେମାନଙ୍କ, ସେମାନଙ୍କୁ, and the with phrases built on them | OR-wave3 | 2026-12-04 |
+| unit-level | be | Left out on purpose: ଆମେ, ତୁ and ତୁମେ with ନାହିଁ and ନୁହେଁ, and ତୁ with ଅଟେ, since the forms are not confirmed. Every filled cell except ସେ ଅଛି is from the architect's knowledge, as are ନାହାନ୍ତି, ନୁହନ୍ତି and the respectful ସେ with ଅଛନ୍ତି | OR-wave3 | 2026-12-04 |
+| unit-level | verb-present | Every cell is built by rule from the stem: only ଯାଏ, ଖାଅ and ଜାଣେ are in the data. Confirm the ତୁ form (ଖାଉ) and the forms of stems in ଆ such as ଓହ୍ଲା and ପଠା | OR-wave3 | 2026-12-04 |
+| unit-level | verb-present | Left out as irregular or unconfirmed: ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା, ଗାଧୋଇବା, ଧାଇଁବା and ଲାଗିବା. ପିଏ and ଦିଅ in the sentences are from the architect's knowledge. ଯାଏ is also the adverb up to | OR-wave3 | 2026-12-04 |
+| unit-level | demonstratives | ଏହି, ସେହି and କେଉଁ are taught; the everyday ଏଇ, ସେଇ and କୋଉ are not. Confirm which are usual in speech | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | The comparison with ଠାରୁ is written as a separate word, with ସବୁ ଠାରୁ for most; confirm that, and whether ସବୁଠାରୁ is joined. ନୀଳ and ଗୋଲାପୀ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | Every gradable adjective, colours included, has all four forms; confirm each makes sense. ଗୋଲ, ସିଧା and ଶୁଖିଲା are left out | OR-wave3 | 2026-12-04 |
+| unit-level | all grammar units | The grammar sentences use ଅଛି, ଅଟେ, ନାହିଁ, ନୁହେଁ and ଠାରୁ with inline bases, since no word card teaches them; the be and postposition units teach them as table rows | OR-wave3 | 2026-12-04 |
