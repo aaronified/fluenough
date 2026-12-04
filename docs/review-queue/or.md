@@ -18,11 +18,10 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-0461 | pronouns | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave1 | 2026-12-04 |
 | or-0462 | pronouns | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave1 | 2026-12-04 |
 | or-0464 | pronouns | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave1 | 2026-12-04 |
-| or-0467 | pronouns | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave1 | 2026-12-04 |
+| or-0467 | pronouns | word | Not in the Wiktionary data (architect's knowledge); spelled ନିଜ here, headword is ନିଜ୍ with final halanta; confirm word and spelling | OR-wave1 | 2026-12-04 |
 | or-0551 | numbers-1-20 | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave1 | 2026-12-04 |
 | or-0601 | about-me | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave1 | 2026-12-04 |
 | or-0508 | family | meaning | The data only glosses it woman; the wife sense is from the architect's knowledge as the usual everyday word | OR-wave1 | 2026-12-04 |
-| or-0467 | pronouns | word | Spelled ନିଜ here; the Wiktionary headword is ନିଜ୍ with a final halanta. Confirm the standard spelling | OR-wave1 | 2026-12-04 |
 | or-0526 | family | meaning | Glossed friend in the data; ସାଙ୍ଗ, not in the data, may be the everyday word for a friend | OR-wave1 | 2026-12-04 |
 | or-0512 | family | meaning | Which side of the family each grandparent word names varies by region; the glosses stay general | OR-wave1 | 2026-12-04 |
 | or-0513 | family | meaning | Which side of the family each grandparent word names varies by region; the glosses stay general | OR-wave1 | 2026-12-04 |
@@ -88,8 +87,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-1141 | adverbs | meaning | The data glosses it like, similar to; the gloss almost is from the architect's knowledge; confirm | OR-wave2 | 2026-12-04 |
 | or-1146 | adverbs | note | ଯାଏ glossed up to, till from the data; the same spelling is a present form of ଯିବା; confirm the note | OR-wave2 | 2026-12-04 |
 | or-1204 | quantities | meaning | The data glosses it many and very much; the gloss most is from the architect's knowledge; confirm | OR-wave2 | 2026-12-04 |
-| or-1211 | quantities | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
-| or-1211 | quantities | word | The Wiktionary headword is spelled ଜୋଡା, without the nukta; the spelling with ଡ଼ is used here; confirm | OR-wave2 | 2026-12-04 |
+| or-1211 | quantities | word | Not in the Wiktionary data (architect's knowledge); headword is ଜୋଡା without nukta, ଡ଼ used here; confirm word and spelling | OR-wave2 | 2026-12-04 |
 | or-1218 | quantities | meaning | The data glosses it desired as well as enough; the gloss enough is used; confirm | OR-wave2 | 2026-12-04 |
 | or-1221 | quantities | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
 | or-1222 | quantities | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave2 | 2026-12-04 |
@@ -116,7 +114,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-1205 | quantities | example | ମୋତେ ଅଧା ଚା ଦିଅନ୍ତୁ for half a tea; confirm the wording | OR-wave2 | 2026-12-04 |
 | or-1209 | quantities | example | ଘରେ ଚଉଠ ପାଣି ଅଛି and ମୋତେ ଚଉଠ ଦିଅନ୍ତୁ for a quarter; confirm they are natural | OR-wave2 | 2026-12-04 |
 | or-1206 | quantities | example | ଦେଢ଼ ବର୍ଷ and the Wiktionary spelling with ଢ଼; confirm | OR-wave2 | 2026-12-04 |
-| or-1629 | more-verbs | word | ଥାକିବା was replaced by ରହିବା (stem ରହ) as the verb to stay, from the architect's knowledge; confirm ରହିବା is the everyday word and the examples are natural | OR-wave2 | 2026-12-04 |
+| or-1629 | more-verbs | word | ଥାକିବା replaced by ରହିବା (stem ରହ), from the architect's knowledge; confirm it is the everyday 'stay' and the examples are natural | OR-wave2 | 2026-12-04 |
 | or-1631 | more-verbs | word | The headword is spelled ଗାଧୋଇବା, with the variant ଗାଧେଇବା named in the note; confirm the usual spelling | OR-wave2 | 2026-12-04 |
 | or-1148 | adverbs | example | ମୁଁ ସହର ତକ ଯାଉଛି for I am going as far as the city; confirm it is natural, and that ଯାଏ is the usual word with ତକ also heard | OR-wave2 | 2026-12-04 |
 | or-1117 | adverbs | example | ମାତ୍ର after the word it limits, as in ଏହା ଦୁଇ ଟଙ୍କା ମାତ୍ର and ସେ ପିଲା ମାତ୍ର; confirm the position and that both are natural | OR-wave2 | 2026-12-04 |
@@ -128,7 +126,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-1320 | describing | example | ଏ ଘର ଉଚ୍ଚ for this house is tall; confirm | OR-wave2 | 2026-12-04 |
 | or-1405 | time | example | ମୁଁ ଦୁଇ ଘଣ୍ଟା ଏଠାରେ ଅଛି for I am here for two hours; confirm | OR-wave2 | 2026-12-04 |
 | or-1409 | time | example | ମୋ ପିଲା ଦଶ ବର୍ଷ for my child is ten years old; confirm | OR-wave2 | 2026-12-04 |
-| or-1500 | location | example | The examples put a child on a house and water under a house because only people and a house are taught by now; confirm they are grammatical, and that ଘର ଉପରେ means on the roof | OR-wave2 | 2026-12-04 |
+| or-1500 | location | example | Examples put a child on a house and water under a house; confirm they are grammatical and that ଘର ଉପରେ means on the roof | OR-wave2 | 2026-12-04 |
 | or-1504 | location | note | The note says ମୋ ପାଖରେ is beside me and also with me; confirm | OR-wave2 | 2026-12-04 |
 | or-1613 | more-verbs | note | The notes on the verbs made by adding ଆଇ (show, teach, wake) from the architect's knowledge and the Wiktionary entries; confirm the pattern | OR-wave2 | 2026-12-04 |
 | or-1601 | more-verbs | meaning | ଖୋଲିବା and ଖୋଳିବା differ only by ଲ and ଳ; confirm the note and the sound contrast | OR-wave2 | 2026-12-04 |
@@ -291,16 +289,20 @@ Course-wide and unit-level doubts, in the older table.
 | location | location | Not written: ବାମ and ଡାହାଣ (the directions unit), କୂଳ, and ଦୂର and ନିକଟ (the describing unit, where they come first); the examples use only people, a house, a village and a city, since the things unit comes later | OR-wave2 | 2026-12-04 |
 | unit-level | time | The word ସମୟ (time) is not taught yet; ବେଳ is taught first and the notes and examples avoid ସମୟ, though it may be the more usual word in some uses; confirm the order | OR-wave2 | 2026-12-04 |
 | unit-level | noun-forms | Every cell is built by rule from the noun and the ending, not read from a source: only ଘରେ, ଗାଁରୁ and ବେଳୁ are in the data. Check each ending on each noun, especially ମାନେ on kin words such as ମାମୁଁ and ଜ୍ୱାଇଁ, and ଙ୍କ on the elders chosen | OR-wave3 | 2026-12-04 |
-| unit-level | noun-forms | Left out on purpose: ରୁ after nouns ending in a consonant (ସହର, ଦେଶ, ପରିବାର, ଦିନ, ମାସ, ବର୍ଷ, ସପ୍ତାହ, ନାମ, କାମ, ପ୍ରଶ୍ନ, ସକାଳ, ସଞ୍ଜ, ବୟସ), since the data shows a contraction (ବେଳ + ରୁ = ବେଳୁ). ରେ after ସହର and ପରିବାର is written in full (ସହରରେ); confirm both | OR-wave3 | 2026-12-04 |
+| unit-level | noun-forms | The ରୁ forms of consonant-final nouns (ସହରରୁ, ଦେଶରୁ, ପରିବାରରୁ, ଦିନରୁ, ମାସରୁ and others) are built by rule; the data shows a contraction (ବେଳ + ରୁ = ବେଳୁ), so confirm each | OR-wave3 | 2026-12-04 |
 | unit-level | noun-forms | ସକାଳେ is used in a sentence and ସକାଳରେ is in the table; say which one is usual for in the morning | OR-wave3 | 2026-12-04 |
 | unit-level | postpositions | The place words, ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା are written as separate words after the noun (ଘର ଭିତରେ); say whether standard writing joins any of them. The short possessives ଆମ and ତୁମ before ପାଇଁ and ସଙ୍ଗେ are not in the data | OR-wave3 | 2026-12-04 |
-| unit-level | postpositions | ବିନା is not in the data. The use of ପ୍ରତି for being good to someone is from the architect's knowledge; confirm it is natural at this level | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | ବିନା is not in the data. ପ୍ରତି for being good to someone takes the genitive (ମାଙ୍କ ପ୍ରତି); from the architect's knowledge, confirm | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | The row ଆପଣ uses ଆପଣଙ୍କ before ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା, built by rule; confirm | OR-wave3 | 2026-12-04 |
 | unit-level | conjunctions | Which and is everyday, ଆଉ or ଏବଂ, and whether ଓ between nouns should be taught; ହେଲେ, ମାତ୍ର and ବୋଲି are not written. କିନ୍ତୁ, ତେବେ and ତେଣୁ are not in the data | OR-wave3 | 2026-12-04 |
 | unit-level | pronoun-forms | Only ମୋ, ମୋତେ, ତୋ, ତା, ତାଙ୍କ, ତାକୁ and ତୁମକୁ are in the data. The rest are from the architect's knowledge: ଆମ, ଆମର, ଆମକୁ, ତୋର, ତୋତେ, ତୁମ, ଆପଣଙ୍କ, ଆପଣଙ୍କୁ, ତାର, ତାଙ୍କୁ, ସେମାନଙ୍କ, ସେମାନଙ୍କୁ, and the with phrases built on them | OR-wave3 | 2026-12-04 |
-| unit-level | be | Left out on purpose: ଆମେ, ତୁ and ତୁମେ with ନାହିଁ and ନୁହେଁ, and ତୁ with ଅଟେ, since the forms are not confirmed. Every filled cell except ସେ ଅଛି is from the architect's knowledge, as are ନାହାନ୍ତି, ନୁହନ୍ତି and the respectful ସେ with ଅଛନ୍ତି | OR-wave3 | 2026-12-04 |
+| unit-level | pronoun-forms | The long possessives ଆପଣଙ୍କର, ତାଙ୍କର and ସେମାନଙ୍କର are built from the short ones by adding ର; confirm they are in use | OR-wave3 | 2026-12-04 |
+| unit-level | be | Every filled cell except ସେ ଅଛି is from the architect's knowledge, as are ନାହାନ୍ତି, ନୁହନ୍ତି and the respectful ସେ with ଅଛନ୍ତି | OR-wave3 | 2026-12-04 |
+| unit-level | be | The cells ନାହିଁ for ଆମେ, ତୁ and ତୁମେ, ନୁହେଁ for ଆମେ and ତୁ, ନୁହ for ତୁମେ and ଅଟୁ for ତୁ are built by rule; confirm them | OR-wave3 | 2026-12-04 |
 | unit-level | verb-present | Every cell is built by rule from the stem: only ଯାଏ, ଖାଅ and ଜାଣେ are in the data. Confirm the ତୁ form (ଖାଉ) and the forms of stems in ଆ such as ଓହ୍ଲା and ପଠା | OR-wave3 | 2026-12-04 |
-| unit-level | verb-present | Left out as irregular or unconfirmed: ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା, ଗାଧୋଇବା, ଧାଇଁବା and ଲାଗିବା. ପିଏ and ଦିଅ in the sentences are from the architect's knowledge. ଯାଏ is also the adverb up to | OR-wave3 | 2026-12-04 |
+| unit-level | verb-present | Stem-changing verbs (ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା and more) wait for a later unit. ପିଏ and ଦିଅ in the sentences are from the architect's knowledge | OR-wave3 | 2026-12-04 |
 | unit-level | demonstratives | ଏହି, ସେହି and କେଉଁ are taught; the everyday ଏଇ, ସେଇ and କୋଉ are not. Confirm which are usual in speech | OR-wave3 | 2026-12-04 |
-| unit-level | adjectives | The comparison with ଠାରୁ is written as a separate word, with ସବୁ ଠାରୁ for most; confirm that, and whether ସବୁଠାରୁ is joined. ନୀଳ and ଗୋଲାପୀ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | ଠାରୁ is written as a separate word, with ସବୁ ଠାରୁ for most, though ମୋଠାରୁ and ସବୁଠାରୁ are often joined; confirm. ନୀଳ and ଗୋଲାପୀ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | Corrected: black is କଳା (retroflex ଳ); କଲା (ଲ) is 'did'. The colour cards and the degrees row use କଳା; confirm the spelling and the notes | OR-wave3 | 2026-12-04 |
 | unit-level | adjectives | Every gradable adjective, colours included, has all four forms; confirm each makes sense. ଗୋଲ, ସିଧା and ଶୁଖିଲା are left out | OR-wave3 | 2026-12-04 |
 | unit-level | all grammar units | The grammar sentences use ଅଛି, ଅଟେ, ନାହିଁ, ନୁହେଁ and ଠାରୁ with inline bases, since no word card teaches them; the be and postposition units teach them as table rows | OR-wave3 | 2026-12-04 |
