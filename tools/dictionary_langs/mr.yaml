@@ -1,0 +1,141 @@
+# The Marathi dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Owner, 2026-12-04: headwords and forms in the language's first script only
+# (Devanagari, its only script in assets/languages.yaml); all meanings in English.
+# Quote every scalar.
+schema: 1
+language: "mr"
+name: "Marathi"
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Marathi"
+    url: "https://kaikki.org/dictionary/Marathi/kaikki.org-dictionary-Marathi.jsonl"
+    lang_code: "mr"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Marathi"
+  # Tatoeba's own codes: Marathi is `mar`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "mar"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. the extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `punct`, `symbol`,
+  # `combining_form`, `interfix`: not kept, as for Spanish and Bengali.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # The same safety set as Spanish (the validator's gate); nothing
+  # language-specific was added.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  # Only forms in the first script are kept (owner, 2026-12-04); a Latin or other-script
+  # form row (romanisation, table note) is dropped.
+  forms_in_script: true
+  # The verb tables of the extract hold their column and row labels as forms with
+  # no tag (`धातू` stem, `एकवचन` singular, `अनेकवचन` plural, the pronouns
+  # `मी तू तो ती ते त्या हा ही हे तुम्ही ह्या या`): 3,500 rows. A form that is
+  # only such a label is cut to nothing and dropped.
+  form_strip: ["^(धातू|एकवचन|अनेकवचन|मी|तू|हा|ही|तो|ती|तुम्ही|हे|ह्या या|ते|त्या)$"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Marathi-side blocks (Devanagari), derived from the data: the Marathi words
+  # that occur in at least 4 Tatoeba `mar` sentences, over half of them
+  # sentences whose English translation the shared English list refuses
+  # (wiki/Dictionary-Lang-mr.md): sexual and explicit terms, rape, self-harm,
+  # cruelty, and the site's name in Devanagari. Prefixes, so inflected forms are
+  # caught. Conservative: a few ordinary words sharing a prefix lose their
+  # Tatoeba example only.
+  block_words: ["tatoeba"]
+  block_patterns: ["[a-z]", "^tatoeba", "^सेक्स", "^संभोग", "^बलात्कार", "^आत्महत्या", "^तातोएबा",
+                   "^वेश्या", "^देहविक्रय", "^पॉर्न", "^शिश्न", "^स्तन", "^लंड(?!न)", "^लवड", "^गांड",
+                   "^लैंगिक", "^मैथुन", "^हस्तमैथुन", "^मुखमैथुन", "^गुदमैथुन", "^झव", "^पुच्ची",
+                   "^योनी", "^योनि", "^वीर्य", "^चोख", "^चूत", "^डिक", "^छळ", "^लिंग"]
+  block_phrases: []
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp", "pron", "conj", "prep"]
+    require_gloss_match: true
+
+# IPA only from the app's own engine (tools/transcribe.py `mr`, with the typed
+# hint dropped: the headword alone). No Latin reading: the dictionary is in the
+# first script only (owner, 2026-12-04). The narrow form comes from
+# decks/mr/mr-phonetics.yaml.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/mr/mr-phonetics.yaml"
+  reading: false
+  variety: "Standard Marathi as the decks write it (Pune-Mumbai standard)"
+checks:
+  - {query: "पाणी", id: "पाणी#noun", via: "h"}
+  - {query: "ज्ञान", id: "ज्ञान#noun", via: "h"}
+  - {query: "क्षमा", id: "क्षमा#noun", via: "h"}
+  - {query: "करणे", id: "करणे#verb", via: "h"}
+  - {query: "घरे", id: "घर#noun", via: "f"}
+  - {query: "water", id: "पाणी#noun", via: "g"}
+collation:
+  # Marathi (Devanagari) order: vowels, anusvara, visarga, candrabindu, then the
+  # consonants with ळ after ल, then the conjuncts क्ष and ज्ञ as their own units come
+  # after ह in the Marathi order. Vowel signs and the virama are not listed.
+  alphabet: ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ए", "ऐ", "ऑ", "ओ", "औ",
+             "ं", "ः", "ँ",
+             "क", "ख", "ग", "घ", "ङ",
+             "च", "छ", "ज", "झ", "ञ",
+             "ट", "ठ", "ड", "ढ", "ण",
+             "त", "थ", "द", "ध", "न",
+             "प", "फ", "ब", "भ", "म",
+             "य", "र", "ल", "ळ", "व", "श", "ष", "स", "ह"]
+search:
+  # Devanagari marks (vowel signs, virama, nukta, candrabindu) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
