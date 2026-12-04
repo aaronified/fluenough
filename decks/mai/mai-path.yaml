@@ -161,23 +161,27 @@ units:
       - { id: "sound-pairs", text: { "en": "Pairs of words that differ in one sound, said slowly" } }
     reading_passages:
       - { id: "sound-pairs-list", text: { "en": "A list of word pairs with their readings" } }
-  - planned: { id: "mai-questions", theme: "questions", words: 11 }
+  - decks: ["mai-questions", "*"]
+    words: 10
     listening_passages:
       - { id: "yes-or-no", text: { "en": "Short questions answered with yes and no" } }
     reading_passages:
       - { id: "question-cards", text: { "en": "Cards with who, what, where and when" } }
   # mai-addressing joins this unit.
-  - planned: { id: "mai-pronouns", theme: "pronouns", words: 30 }
+  - decks: ["mai-pronouns", "*"]
+    words: 28
     listening_passages:
       - { id: "the-yous", text: { "en": "Speaking to a younger cousin, a friend and an elder: the words for you" } }
     reading_passages:
       - { id: "who-to-call-what", text: { "en": "A short list of people and how to address them" } }
-  - planned: { id: "mai-family", theme: "family", words: 25 }
+  - decks: ["mai-family", "*"]
+    words: 28
     listening_passages:
       - { id: "family-photo", text: { "en": "Someone names the people in a family photo" } }
     reading_passages:
       - { id: "family-tree", text: { "en": "A family tree with its labels" } }
-  - planned: { id: "mai-numbers-1-20", theme: "numbers-1-20", words: 20 }
+  - decks: ["mai-numbers-1-20", "*"]
+    words: 20
     listening_passages:
       - { id: "phone-number", text: { "en": "Someone reads out a phone number" } }
     reading_passages:
@@ -198,42 +202,50 @@ units:
       - { id: "name-boards", text: { "en": "Name boards with joined letters, the nasal signs and the avagraha" } }
   # 4. The core: about 200 common words, most common first (by judgement
   # until the Wikipedia counts are written, #516).
-  - planned: { id: "mai-about-me", theme: "about-me", words: 8 }
+  - decks: ["mai-about-me", "*"]
+    words: 10
     listening_passages:
       - { id: "introducing-myself", text: { "en": "Someone says their name, home town and work" } }
     reading_passages:
       - { id: "profile-card", text: { "en": "A short profile card" } }
-  - planned: { id: "mai-verbs", theme: "everyday-verbs", words: 32 }
+  - decks: ["mai-verbs", "*"]
+    words: 31
     listening_passages:
       - { id: "morning-routine", text: { "en": "A mother says what each person in the house does in the morning" } }
     reading_passages:
       - { id: "to-do-list", text: { "en": "A short to-do list" } }
-  - planned: { id: "mai-adverbs", theme: "adverbs", words: 50 }
+  - decks: ["mai-adverbs", "*"]
+    words: 36
     listening_passages:
       - { id: "how-often", text: { "en": "Saying how often and how well things are done" } }
     reading_passages:
       - { id: "habit-survey", text: { "en": "A short survey about everyday habits" } }
-  - planned: { id: "mai-quantities", theme: "quantities", words: 28 }
+  - decks: ["mai-quantities", "*"]
+    words: 12
     listening_passages:
       - { id: "a-little-more", text: { "en": "Asking for a little more and a little less" } }
     reading_passages:
       - { id: "shopping-amounts", text: { "en": "A shopping list with amounts" } }
-  - planned: { id: "mai-describing", theme: "describing", words: 38 }
+  - decks: ["mai-describing", "*"]
+    words: 36
     listening_passages:
       - { id: "big-and-small", text: { "en": "Describing things: big, small, hot and cold" } }
     reading_passages:
       - { id: "for-sale-note", text: { "en": "A note describing something for sale" } }
-  - planned: { id: "mai-time", theme: "time", words: 18 }
+  - decks: ["mai-time", "*"]
+    words: 17
     listening_passages:
       - { id: "what-time", text: { "en": "Asking and telling the time" } }
     reading_passages:
       - { id: "opening-hours", text: { "en": "A shop's opening hours" } }
-  - planned: { id: "mai-location", theme: "location", words: 14 }
+  - decks: ["mai-location", "*"]
+    words: 14
     listening_passages:
       - { id: "where-is-it", text: { "en": "Saying where things are in a room" } }
     reading_passages:
       - { id: "room-labels", text: { "en": "Labels: on, under, inside and near" } }
-  - planned: { id: "mai-more-verbs", theme: "more-verbs", words: 30 }
+  - decks: ["mai-more-verbs", "*"]
+    words: 18
     listening_passages:
       - { id: "helping-out", text: { "en": "Asking someone to bring, give and keep things" } }
     reading_passages:
@@ -301,24 +313,28 @@ units:
       - { id: "house-advert", text: { "en": "A short advert for a house" } }
   # 6. Sentences, each after its words and rules; then the other A1
   # themes, each its words, its rules, then its sentences.
-  - planned: { id: "mai-work", theme: "work", words: 19 }
+  - decks: ["mai-work", "*"]
+    words: 16
     listening_passages:
       - { id: "what-do-you-do", text: { "en": "People say what work they do" } }
     reading_passages:
       - { id: "name-tags", text: { "en": "Name tags at a meeting: who is who and what they do" } }
-  - planned: { id: "mai-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["mai-numbers-big", "*"]
+    words: 10
     listening_passages:
       - { id: "how-much-is-it", text: { "en": "Prices said aloud at a stall" } }
     reading_passages:
       - { id: "bill", text: { "en": "A shop bill with its total" } }
   # mai-food-sentences joins this unit.
-  - planned: { id: "mai-food", theme: "food", words: 64 }
+  - decks: ["mai-food", "*"]
+    words: 65
     listening_passages:
       - { id: "fish-and-makhana", text: { "en": "A family sits down to a meal of rice, fish curry and makhana, fox nuts" } }
     reading_passages:
       - { id: "menu-board", text: { "en": "A menu board with dishes and prices" } }
   # mai-grammar-needs follows this unit: चाही (cāhī), "is needed".
-  - planned: { id: "mai-groceries", theme: "groceries", words: 16 }
+  - decks: ["mai-groceries", "*"]
+    words: 11
     listening_passages:
       - { id: "what-we-need", text: { "en": "Two people say what they need from the shop" } }
     reading_passages:
@@ -330,7 +346,8 @@ units:
       - { id: "needs-read", text: { "en": "A short text that uses needs, after the groceries unit" } }
   # mai-grammar-nouns follows this unit: the bare noun, with no gender on
   # things and no article.
-  - planned: { id: "mai-market", theme: "market", words: 8 }
+  - decks: ["mai-market", "*"]
+    words: 4
     listening_passages:
       - { id: "at-the-market", text: { "en": "Buying vegetables at a market" } }
     reading_passages:
@@ -362,7 +379,8 @@ units:
       - { id: "a-short-diary", text: { "en": "A few lines about a day: who did what, and where" } }
   # mai-grammar-continuous follows this unit: देखि रहल छी (dekhi rahal chī),
   # "I am looking".
-  - planned: { id: "mai-directions", theme: "directions", words: 12 }
+  - decks: ["mai-directions", "*"]
+    words: 8
     listening_passages:
       - { id: "turn-left", text: { "en": "Directions to a temple: left, right and straight on" } }
     reading_passages:
@@ -372,30 +390,35 @@ units:
       - { id: "continuous-heard", text: { "en": "A short exchange that uses continuous, after the directions unit" } }
     reading_passages:
       - { id: "continuous-read", text: { "en": "A short text that uses continuous, after the directions unit" } }
-  - planned: { id: "mai-transport", theme: "transport", words: 9 }
+  - decks: ["mai-transport", "*"]
+    words: 9
     listening_passages:
       - { id: "rickshaw-fare", text: { "en": "Agreeing a fare with a rickshaw driver" } }
     reading_passages:
       - { id: "bus-board", text: { "en": "The destination board on a bus" } }
   # mai-body-sentences joins this unit.
-  - planned: { id: "mai-body", theme: "body", words: 30 }
+  - decks: ["mai-body", "*"]
+    words: 24
     listening_passages:
       - { id: "where-it-hurts", text: { "en": "Telling a doctor where it hurts" } }
     reading_passages:
       - { id: "exercise-poster", text: { "en": "A poster of simple morning stretches" } }
   # mai-places-sentences joins this unit.
-  - planned: { id: "mai-places", theme: "places", words: 48 }
+  - decks: ["mai-places", "*"]
+    words: 32
     listening_passages:
       - { id: "town-walk", text: { "en": "A neighbour names the places on the way to the market" } }
     reading_passages:
       - { id: "map-labels", text: { "en": "Labels on a simple town map" } }
-  - planned: { id: "mai-things", theme: "things", words: 38 }
+  - decks: ["mai-things", "*"]
+    words: 29
     listening_passages:
       - { id: "packing-a-bag", text: { "en": "Two people pack a bag for a trip to Janakpur" } }
     reading_passages:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
   # mai-things-sentences and mai-more-verbs-sentences join this unit.
-  - planned: { id: "mai-home", theme: "home", words: 20 }
+  - decks: ["mai-home", "*"]
+    words: 18
     listening_passages:
       - { id: "kitchen-instructions", text: { "en": "Someone tells a helper what to do in the kitchen" } }
     reading_passages:
@@ -415,13 +438,15 @@ units:
     reading_passages:
       - { id: "class-photo", text: { "en": "A caption under a class photo: how many boys, girls and teachers" } }
   # mai-clothes-sentences and mai-describing-sentences join this unit.
-  - planned: { id: "mai-clothes", theme: "clothes", words: 27 }
+  - decks: ["mai-clothes", "*"]
+    words: 10
     listening_passages:
       - { id: "choosing-a-sari", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
       - { id: "shop-sign", text: { "en": "A clothes shop's sign with its offers" } }
   # mai-animals-sentences joins this unit.
-  - planned: { id: "mai-animals", theme: "animals", words: 30 }
+  - decks: ["mai-animals", "*"]
+    words: 27
     listening_passages:
       - { id: "village-visit", text: { "en": "A child names the animals seen on a visit to a village by a pond" } }
     reading_passages:
