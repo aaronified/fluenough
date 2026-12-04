@@ -1,0 +1,351 @@
+schema: 1
+id: "ne-en-adverbs"
+kind: "layer"
+core: "ne-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adverbs: how often, how well, when"
+license: "CC-BY-SA-4.0"
+description: "Everyday Nepali adverbs and linking particles: now and before, how and how well, where and when, and words such as also, but and or, each with a meaning and simple examples. Not yet checked by a Nepali speaker: please report any mistake."
+
+cards:
+  "ne-1600":
+    native: "now"
+    notes:
+      "n1": "Now, at this moment. Use it for the present time, as in 'now there is water'."
+    examples:
+      "अब पानी छ।":
+        native: "There is water now."
+        bases:
+          "अब": "now"
+          "पानी": "water"
+          "छ": "is"
+  "ne-1601":
+    native: "also; too; even"
+    notes:
+      "n1": "Placed after the word it adds to. म (ma) पनि (pani) means 'I too'."
+    examples:
+      "म पनि नेपाली हुँ।":
+        native: "I am also Nepali."
+        bases:
+          "म": "I"
+          "पनि": "also"
+          "नेपाली": "Nepali"
+          "हुँ": "am"
+      "पानी पनि छ।":
+        native: "There is water too."
+        bases:
+          "पानी": "water"
+          "पनि": "too"
+          "छ": "is"
+  "ne-1602":
+    native: "only; indeed (emphasis)"
+    notes:
+      "n1": "An emphasis word, like 'only' or 'indeed'. It comes after the word it stresses."
+    examples: {}
+  "ne-1603":
+    native: "very; really; extremely"
+    notes:
+      "n1": "Very, or really, to make a word stronger. एकदम (ekdam) ठीक (ṭhīk) means 'perfectly fine'."
+    examples:
+      "म एकदम ठीक छु।":
+        native: "I am perfectly fine."
+        bases:
+          "म": "I"
+          "एकदम": "very"
+          "ठीक": "fine"
+          "छु": "am"
+      "एकदम राम्रो छ।":
+        native: "It is very good."
+        bases:
+          "एकदम": "very"
+          "राम्रो": "good"
+          "छ": "is"
+  "ne-1604":
+    native: "usually; mostly"
+    notes:
+      "n1": "Usually or mostly. It describes what happens most of the time."
+    examples:
+      "म प्राय घरमा हुन्छु।":
+        native: "I am usually at home."
+        bases:
+          "म": "I"
+          "प्राय": "usually"
+          "घरमा": "at home"
+          "हुन्छु": "am"
+  "ne-1605":
+    native: "before; first; earlier"
+    notes:
+      "n1": "Before, first, or earlier. It also refers to the past."
+    examples:
+      "पहिले पानी पिउनुहोस्।":
+        native: "Drink water first."
+        bases:
+          "पहिले": "first"
+          "पानी": "water"
+          "पिउनुहोस्": "drink"
+  "ne-1606":
+    native: "now; at present"
+    notes:
+      "n1": "Now, at present. It points to the current time, as opposed to earlier or later."
+    examples:
+      "अहिले म यहाँ छु।":
+        native: "I am here now."
+        bases:
+          "अहिले": "now"
+          "म": "I"
+          "यहाँ": "here"
+          "छु": "am"
+  "ne-1607":
+    native: "afterwards; later; after"
+    notes:
+      "n1": "Afterwards or later. It also comes after a noun, as a word meaning 'after'."
+    examples:
+      "पछि पानी पिउनुहोस्।":
+        native: "Drink water later."
+        bases:
+          "पछि": "later"
+          "पानी": "water"
+          "पिउनुहोस्": "drink"
+  "ne-1608":
+    native: "before; ago; previously"
+    notes:
+      "n1": "Before, or ago, for a time that has passed: दुई (duī) दिन (din) अघि (aghi) means two days ago."
+    examples: {}
+  "ne-1609":
+    native: "quickly"
+    notes:
+      "n1": "Quickly, fast. The opposite is बिस्तारै (bistārai), slowly."
+    examples:
+      "छिटो बोल्नुहोस्।":
+        native: "Speak quickly."
+        bases:
+          "छिटो": "quickly"
+          "बोल्नुहोस्": "speak"
+  "ne-1610":
+    native: "certainly; definitely"
+    notes:
+      "n1": "Certainly or definitely. It makes a promise or a yes stronger."
+    examples:
+      "म जरूर आउँछु।":
+        native: "I will certainly come."
+        bases:
+          "म": "I"
+          "जरूर": "certainly"
+          "आउँछु": "come"
+  "ne-1611":
+    native: "again"
+    notes:
+      "n1": "Again. It is a formal word; in speech people use फेरि (pheri), again."
+    examples:
+      "पुनः भन्नुहोस्।":
+        native: "Say it again."
+        bases:
+          "पुनः": "again"
+          "भन्नुहोस्": "say"
+  "ne-1612":
+    native: "in this way; thus"
+    notes:
+      "n1": "In this way, or as follows. It shows the manner of an action."
+    examples:
+      "यसरी लेख्नुहोस्।":
+        native: "Write it this way."
+        bases:
+          "यसरी": "this way"
+          "लेख्नुहोस्": "write"
+  "ne-1613":
+    native: "where (relative)"
+    notes:
+      "n1": "Where, used to link a place to another part of a sentence, as in 'where there is a house'."
+    examples: {}
+  "ne-1614":
+    native: "and; then; so"
+    notes:
+      "n1": "And then, or and so. It joins the next thing that happens."
+    examples: {}
+  "ne-1615":
+    native: "but"
+    notes:
+      "n1": "But. It joins two clauses that contrast with each other."
+    examples:
+      "पानी छ तर चिया छैन।":
+        native: "There is water but there is no tea."
+        bases:
+          "पानी": "water"
+          "छ": "is"
+          "तर": "but"
+          "चिया": "tea"
+          "छैन": "is not"
+  "ne-1616":
+    native: "or (formal)"
+    notes:
+      "n1": "Or, in formal writing. The spoken word is या (yā)."
+    examples: {}
+  "ne-1617":
+    native: "if; as for"
+    notes:
+      "n1": "If, after a clause: पानी (pānī) छ (cha) भने (bhane) means 'if there is water'. It can also mean 'as for'."
+    examples: {}
+  "ne-1618":
+    native: "because"
+    notes:
+      "n1": "Because. It introduces the reason for what was said."
+    examples: {}
+  "ne-1619":
+    native: "because"
+    notes:
+      "n1": "Because, a near synonym of किनभने (kinabhane)."
+    examples: {}
+  "ne-1620":
+    native: "if (formal)"
+    notes:
+      "n1": "If, in formal use. In speech, भने (bhane) is more common."
+    examples: {}
+  "ne-1621":
+    native: "and (formal)"
+    notes:
+      "n1": "And, a formal word for joining two things. In everyday speech use र (ra)."
+    examples: {}
+  "ne-1622":
+    native: "well; properly"
+    notes:
+      "n1": "Well, or properly. It describes how a thing is done."
+    examples:
+      "राम्ररी बोल्नुहोस्।":
+        native: "Speak properly."
+        bases:
+          "राम्ररी": "properly"
+          "बोल्नुहोस्": "speak"
+  "ne-1623":
+    native: "just; for no reason"
+    notes:
+      "n1": "Just, or for no particular reason, when something is done without a clear purpose."
+    examples: {}
+  "ne-1624":
+    native: "nowadays; these days"
+    notes:
+      "n1": "Nowadays, or these days, for the present period in general."
+    examples: {}
+  "ne-1625":
+    native: "in all; altogether"
+    notes:
+      "n1": "In all, or altogether. It is used to say a total."
+    examples: {}
+  "ne-1626":
+    native: "exactly; precisely"
+    notes:
+      "n1": "Exactly or precisely. As an adjective the same word means fine, as in म (ma) ठीक (ṭhīk) छु (chu)."
+    examples:
+      "यो ठीक हो।":
+        native: "This is exactly right."
+        bases:
+          "यो": "this"
+          "ठीक": "exactly"
+          "हो": "is"
+  "ne-1627":
+    native: "therefore; thus"
+    notes:
+      "n1": "Therefore, thus. A formal word for a conclusion."
+    examples: {}
+  "ne-1628":
+    native: "such; of this kind"
+    notes:
+      "n1": "Such, or of this kind. It goes before a noun: यस्तो (yasto) घर (ghar) is a house like this."
+    examples:
+      "यस्तो घर छ।":
+        native: "There is such a house."
+        bases:
+          "यस्तो": "such"
+          "घर": "house"
+          "छ": "is"
+  "ne-1629":
+    native: "about; concerning"
+    notes:
+      "n1": "About, or concerning. It comes after the topic."
+    examples: {}
+  "ne-1630":
+    native: "still; nevertheless"
+    notes:
+      "n1": "Still, nevertheless. A formal word for 'even so'."
+    examples: {}
+  "ne-1631":
+    native: "late; slowly"
+    notes:
+      "n1": "Late, or not on time. The opposite is छिटो (chiṭo), quick."
+    examples:
+      "म ढिलो आउँछु।":
+        native: "I come late."
+        bases:
+          "म": "I"
+          "ढिलो": "late"
+          "आउँछु": "come"
+  "ne-1632":
+    native: "tomorrow"
+    notes:
+      "n1": "Tomorrow, the day after today."
+    examples:
+      "भोलि पानी पर्छ।":
+        native: "It will rain tomorrow."
+        bases:
+          "भोलि": "tomorrow"
+          "पानी": "rain"
+          "पर्छ": "falls"
+  "ne-1633":
+    native: "yesterday"
+    notes:
+      "n1": "Yesterday, the day before today."
+    examples:
+      "हिजो पानी पर्यो।":
+        native: "It rained yesterday."
+        bases:
+          "हिजो": "yesterday"
+          "पानी": "rain"
+          "पर्यो": "fell"
+  "ne-1634":
+    native: "the day before yesterday"
+    notes:
+      "n1": "The day before yesterday. With the names of days it means 'last'."
+    examples: {}
+  "ne-1635":
+    native: "outside"
+    notes:
+      "n1": "Outside, or out of the house."
+    examples:
+      "म बाहिर छु।":
+        native: "I am outside."
+        bases:
+          "म": "I"
+          "बाहिर": "outside"
+          "छु": "am"
+  "ne-1636":
+    native: "inside"
+    notes:
+      "n1": "Inside, in a room or a building."
+    examples:
+      "म भित्र छु।":
+        native: "I am inside."
+        bases:
+          "म": "I"
+          "भित्र": "inside"
+          "छु": "am"
+  "ne-1637":
+    native: "far"
+    notes:
+      "n1": "Far, at a distance."
+    examples:
+      "घर टाढा छ।":
+        native: "The house is far."
+        bases:
+          "घर": "house"
+          "टाढा": "far"
+          "छ": "is"
+  "ne-1638":
+    native: "or"
+    notes:
+      "n1": "Or, in everyday speech. It offers a choice: चिया (ciyā) या (yā) पानी (pānī), tea or water."
+    examples:
+      "चिया या पानी?":
+        native: "Tea or water?"
+        bases:
+          "चिया": "tea"
+          "या": "or"
+          "पानी": "water"

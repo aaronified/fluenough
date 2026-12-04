@@ -1,0 +1,302 @@
+schema: 1
+id: "ne-en-pronouns"
+kind: "layer"
+core: "ne-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and people words"
+license: "CC-BY-SA-4.0"
+description: "Nepali pronouns in their respect levels, with the possessive, object and ergative forms. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-1100":
+    native: "you (medium respect)"
+    notes:
+      "n1": "Medium respect: the usual 'you' for friends, equals and children. For someone older or a stranger, use तपाईं (tapāīṁ)."
+  "ne-1101":
+    native: "you (low respect; intimate or rude)"
+    notes:
+      "n1": "Low respect: used with a very close friend, or with someone you look down on. It can sound rude. Compare तिमी (timī)."
+  "ne-1102":
+    native: "he, she (plain, non-honorific)"
+    notes:
+      "n1": "The plain 'he' or 'she', for someone you do not need to show respect to. The respectful forms are उनी (unī) and उहाँ (uhām̐)."
+  "ne-1103":
+    native: "he, she (middle respect)"
+    notes:
+      "n1": "Middle respect for 'he' or 'she': more polite than ऊ (ū), less polite than उहाँ (uhām̐)."
+  "ne-1104":
+    native: "he, she (highest respect); there"
+    notes:
+      "n1": "A variant spelling and pronunciation of उहाँ (uhām̐), the most respectful 'he' or 'she'; उहाँ (uhām̐) is the usual form. The same word is also an adverb meaning 'there', as in त्यहाँ (tyahām̐)."
+  "ne-1105":
+    native: "this; he, she, it"
+    notes:
+      "n1": "'This'. Before a noun it stays the same: यो (yo) घर (ghar) हो (ho), this is a house."
+    examples:
+      "यो पानी हो।":
+        native: "This is water."
+        bases:
+          "यो": "this"
+          "हो": "is"
+          "पानी": "water"
+      "यो घर हो।":
+        native: "This is a house."
+        bases:
+          "यो": "this"
+          "घर": "house"
+          "हो": "is"
+  "ne-1106":
+    native: "that; he, she, it"
+    notes:
+      "n1": "'That'. Before a noun it stays the same, as यो (yo) does for 'this'."
+    examples:
+      "त्यो पानी हो।":
+        native: "That is water."
+        bases:
+          "हो": "is"
+          "त्यो": "that"
+          "पानी": "water"
+      "त्यो घर हो।":
+        native: "That is a house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "त्यो": "that"
+  "ne-1107":
+    native: "these"
+    notes:
+      "n1": "The plural of यो (yo): these. It goes before a noun."
+  "ne-1108":
+    native: "those"
+    notes:
+      "n1": "The plural of त्यो (tyo): those. It goes before a noun."
+  "ne-1109":
+    native: "your (familiar)"
+    bases:
+      "तिम्रो": { meaning: "you (familiar)" }
+    notes:
+      "n1": "'Your', said to a friend or a child, from तिमी (timī). The stem changes to तिम्रो (timro)- before -को (ko). Use तपाईंको (tapāīṁko) for respect."
+    examples:
+      "तिम्रो नाम के हो?":
+        native: "What is your name?"
+        bases:
+          "तिम्रो": "your (familiar)"
+          "हो": "is"
+          "के": "what"
+          "नाम": "name"
+      "तिम्रो घर हो।":
+        native: "It is your house."
+        bases:
+          "घर": "house"
+          "तिम्रो": "your (familiar)"
+          "हो": "is"
+  "ne-1110":
+    native: "your (low respect)"
+    bases:
+      "तेरो": { meaning: "you (low respect)" }
+    notes:
+      "n1": "'Your' for a very close friend, or for someone you look down on, from तँ (tam̐). The stem changes to तेरो (tero)- before -को (ko)."
+    examples:
+      "तेरो नाम के हो?":
+        native: "What is your name?"
+        bases:
+          "के": "what"
+          "हो": "is"
+          "तेरो": "your (low respect)"
+          "नाम": "name"
+      "तेरो घर हो।":
+        native: "It is your house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "तेरो": "your (low respect)"
+  "ne-1111":
+    native: "our"
+    notes:
+      "n1": "'Our', from हामी (hāmī). The stem changes to हाम्रो (hāmro)- before -को (ko)."
+    examples:
+      "हाम्रो घर हो।":
+        native: "It is our house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "हाम्रो": "our"
+      "हाम्रो पानी हो।":
+        native: "It is our water."
+        bases:
+          "हो": "is"
+          "हाम्रो": "our"
+          "पानी": "water"
+  "ne-1112":
+    native: "your (honorific)"
+    notes:
+      "n1": "The respectful 'your', from तपाईं (tapāīṁ). Compare तिम्रो (timro) for a friend."
+    examples:
+      "तपाईंको नाम के हो?":
+        native: "What is your name?"
+        bases:
+          "हो": "is"
+          "तपाईंको": "your (honorific)"
+          "के": "what"
+          "नाम": "name"
+      "तपाईंको घर हो।":
+        native: "It is your house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "तपाईंको": "your (honorific)"
+  "ne-1113":
+    native: "his, her"
+    bases:
+      "उसको": { meaning: "he, she (plain)" }
+    notes:
+      "n1": "'His' or 'her', from ऊ (ū). The stem changes to उस (us)- before -को (ko)."
+    examples:
+      "उसको नाम के हो?":
+        native: "What is his name?"
+        bases:
+          "हो": "is"
+          "उसको": "his, her"
+          "के": "what"
+          "नाम": "name"
+      "उसको घर हो।":
+        native: "It is his house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "उसको": "his, her"
+  "ne-1114":
+    native: "its, this one's"
+    bases:
+      "यसको": { meaning: "this" }
+    notes:
+      "n1": "'Its' or 'this one's', from यो (yo). The stem changes to यस (yas)- before -को (ko)."
+    examples:
+      "यसको नाम के हो?":
+        native: "What is its name?"
+        bases:
+          "यसको": "its, this one's"
+          "हो": "is"
+          "के": "what"
+          "नाम": "name"
+  "ne-1115":
+    native: "its, that one's"
+    bases:
+      "त्यसको": { meaning: "that" }
+    notes:
+      "n1": "'That one's', from त्यो (tyo). The stem changes to त्यस (tyas)- before -को (ko)."
+    examples:
+      "त्यसको नाम के हो?":
+        native: "What is its name?"
+        bases:
+          "त्यसको": "its, that one's"
+          "हो": "is"
+          "के": "what"
+          "नाम": "name"
+  "ne-1116":
+    native: "their (honorific)"
+    notes:
+      "n1": "The respectful 'their', from उहाँ (uhām̐), with the plural ending -हरू (harū)."
+    examples:
+      "उहाँहरूको घर हो।":
+        native: "It is their house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "उहाँहरूको": "their (honorific)"
+  "ne-1117":
+    native: "to me; me"
+    notes:
+      "n1": "'To me', or 'me' as the object, from म (ma). The stem changes to मल (mal)- before -लाई (lāī)."
+  "ne-1118":
+    native: "to you; you"
+    bases:
+      "तिमीलाई": { meaning: "you (familiar)" }
+    notes:
+      "n1": "'To you', or 'you' as the object, from तिमी (timī). The -लाई (lāī) marks the object or the person something is given to."
+  "ne-1119":
+    native: "to you (honorific)"
+    notes:
+      "n1": "The respectful 'to you', from तपाईं (tapāīṁ)."
+  "ne-1120":
+    native: "to us; us"
+    notes:
+      "n1": "'To us', or 'us' as the object, from हामी (hāmī)."
+  "ne-1121":
+    native: "to you (low respect)"
+    bases:
+      "तँलाई": { meaning: "you (low respect)" }
+    notes:
+      "n1": "'To you' for a very close friend, from तँ (tam̐). It can sound rude."
+  "ne-1122":
+    native: "to him; to her"
+    bases:
+      "उसलाई": { meaning: "he, she (plain)" }
+    notes:
+      "n1": "'To him' or 'to her', from ऊ (ū). The stem changes to उस (us)- before -लाई (lāī)."
+  "ne-1123":
+    native: "to this; this (object)"
+    bases:
+      "यसलाई": { meaning: "this" }
+    notes:
+      "n1": "'To this one', or 'this' as the object, from यो (yo). The stem changes to यस (yas)- before -लाई (lāī)."
+  "ne-1124":
+    native: "to that; that (object)"
+    bases:
+      "त्यसलाई": { meaning: "that" }
+    notes:
+      "n1": "'To that one', or 'that' as the object, from त्यो (tyo). The stem changes to त्यस (tyas)- before -लाई (lāī)."
+  "ne-1125":
+    native: "I (ergative)"
+    notes:
+      "n1": "The ergative of म (ma): -ले (le) marks the doer of a past tense action that has an object. The stem changes to मै (mai)-."
+  "ne-1126":
+    native: "you (ergative)"
+    bases:
+      "तिमीले": { meaning: "you (familiar)" }
+    notes:
+      "n1": "The ergative of तिमी (timī): the doer of a past tense action that has an object."
+  "ne-1127":
+    native: "you (honorific, ergative)"
+    notes:
+      "n1": "The ergative of तपाईं (tapāīṁ), the respectful 'you' as the doer of a past tense action that has an object."
+  "ne-1128":
+    native: "we (ergative)"
+    notes:
+      "n1": "The ergative of हामी (hāmī): we as the doer of a past tense action that has an object."
+  "ne-1129":
+    native: "he, she (ergative)"
+    bases:
+      "उसले": { meaning: "he, she (plain)" }
+    notes:
+      "n1": "The ergative of ऊ (ū): he or she as the doer of a past tense action that has an object. The stem is उस (us)-."
+  "ne-1130":
+    native: "this (ergative)"
+    bases:
+      "यसले": { meaning: "this" }
+    notes:
+      "n1": "The ergative of यो (yo), with the stem यस (yas)-: this as the doer of a past tense action that has an object."
+  "ne-1131":
+    native: "that (ergative)"
+    bases:
+      "त्यसले": { meaning: "that" }
+    notes:
+      "n1": "The ergative of त्यो (tyo), with the stem त्यस (tyas)-: that as the doer of a past tense action that has an object."
+  "ne-1132":
+    native: "one's own (my, your, his, her own)"
+    notes:
+      "n1": "Reflexive: it refers back to the subject of the sentence, so it means 'my own', 'your own' or 'his own' as the subject requires."
+    examples:
+      "आफ्नो घर हो।":
+        native: "It is one's own house."
+        bases:
+          "घर": "house"
+          "हो": "is"
+          "आफ्नो": "one's own"
+  "ne-1133":
+    native: "something; some"
+    notes:
+      "n1": "'Some', or 'something'. Before a noun it means 'some'."
+  "ne-1134":
+    native: "everyone; everything; all"
+    notes:
+      "n1": "'All', 'everyone' or 'everything'. Before a noun it means 'all'."

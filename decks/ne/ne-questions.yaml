@@ -1,0 +1,214 @@
+schema: 1
+id: "ne-questions"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1000"
+    target: "कहिले"
+    reading: "kahile"
+    ipa: "kʌɦile"
+    phonetic: "[kʌɦile]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "कहिले हो?"
+        reading: "kahile ho?"
+        ipa: "kʌɦile ɦo"
+        bases:
+          - { word: "कहिले", base: "कहिले", reading: "kahile" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1001"
+    target: "किन"
+    reading: "kina"
+    ipa: "kinʌ"
+    phonetic: "[kinʌ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "किन होइन?"
+        reading: "kina hoina?"
+        ipa: "kinʌ ɦoinʌ"
+        bases:
+          - { word: "किन", base: "किन", reading: "kina" }
+          - { word: "होइन", base: "होइन", reading: "hoina" }
+  - id: "ne-1002"
+    target: "कसरी"
+    reading: "kasarī"
+    ipa: "kʌsʌri"
+    phonetic: "[kʌsʌɾi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1003"
+    target: "कस्तो"
+    reading: "kasto"
+    ipa: "kʌst̪o"
+    phonetic: "[kʌst̪o]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "कस्तो हो?"
+        reading: "kasto ho?"
+        ipa: "kʌst̪o ɦo"
+        bases:
+          - { word: "कस्तो", base: "कस्तो", reading: "kasto" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+      - target: "पानी कस्तो हो?"
+        reading: "pānī kasto ho?"
+        ipa: "paːni kʌst̪o ɦo"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "कस्तो", base: "कस्तो", reading: "kasto" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1004"
+    target: "कति"
+    reading: "kati"
+    ipa: "kʌt̪i"
+    phonetic: "[kʌt̪i]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो कति हो?"
+        reading: "yo kati ho?"
+        ipa: "jo kʌt̪i ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कति", base: "कति", reading: "kati" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1005"
+    target: "कुन"
+    reading: "kuna"
+    ipa: "kunʌ"
+    phonetic: "[kunʌ]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "कुन घर हो?"
+        reading: "kuna ghar ho?"
+        ipa: "kunʌ ɡʱʌr ɦo"
+        bases:
+          - { word: "कुन", base: "कुन", reading: "kuna" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1006"
+    target: "कसको"
+    reading: "kasko"
+    ipa: "kʌsko"
+    phonetic: "[kʌsko]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "कसको", ref: "ne-0136" }
+    examples:
+      - target: "यो कसको घर हो?"
+        reading: "yo kasko ghar ho?"
+        ipa: "jo kʌsko ɡʱʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कसको", base: "को", reading: "ko" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1007"
+    target: "कसलाई"
+    reading: "kaslāī"
+    ipa: "kʌslaːi"
+    phonetic: "[kʌslaːi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "कसलाई", ref: "ne-0136" }
+    examples: []
+  - id: "ne-1008"
+    target: "कसले"
+    reading: "kasle"
+    ipa: "kʌsle"
+    phonetic: "[kʌsle]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases:
+      - { word: "कसले", ref: "ne-0136" }
+    examples: []
+  - id: "ne-1009"
+    target: "अहँ"
+    reading: "aham̐"
+    ipa: "ʌɦʌ̃"
+    phonetic: "[ʌɦʌ̃]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "अहँ, म होइन।"
+        reading: "aham̐, ma hoina."
+        ipa: "ʌɦʌ̃ mʌ ɦoinʌ"
+        bases:
+          - { word: "अहँ", base: "अहँ", reading: "aham̐" }
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "होइन", base: "होइन", reading: "hoina" }
+  - id: "ne-1010"
+    target: "हजुर"
+    reading: "hajur"
+    ipa: "ɦʌd͡zur"
+    phonetic: "[ɦʌd͡zur]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "हजुर, के हो?"
+        reading: "hajur, ke ho?"
+        ipa: "ɦʌd͡zur ke ɦo"
+        bases:
+          - { word: "हजुर", base: "हजुर", reading: "hajur" }
+          - { word: "के", base: "के", reading: "ke" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1011"
+    target: "नि"
+    reading: "ni"
+    ipa: "ni"
+    phonetic: "[ni]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पानी हो नि?"
+        reading: "yo pānī ho ni?"
+        ipa: "jo paːni ɦo ni"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+          - { word: "नि", base: "नि", reading: "ni" }

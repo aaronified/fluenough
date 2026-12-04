@@ -1,0 +1,443 @@
+schema: 1
+id: "ne-en-family"
+kind: "layer"
+core: "ne-family"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Family"
+license: "CC-BY-SA-4.0"
+description: "Nepali words for family members and relatives, with an English meaning and example sentences. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-1200":
+    native: "elder sister; address for an older woman"
+    notes:
+      "n1": "Elder sister. It is also used to address an older woman who is not your sister, as दाजु (dāju) is used for an older man."
+    examples:
+      "यो दिदी हो।":
+        native: "This is an elder sister."
+        bases:
+          "हो": "is"
+          "दिदी": "elder sister"
+          "यो": "this"
+      "दिदी, पानी?":
+        native: "Sister, water?"
+        bases:
+          "पानी": "water"
+          "दिदी": "elder sister"
+  "ne-1201":
+    native: "elder brother; address for an older man"
+    notes:
+      "n1": "Elder brother. It is also used to address any man older than you, as दिदी (didī) is used for a woman."
+    examples:
+      "यो दाजु हो।":
+        native: "This is an elder brother."
+        bases:
+          "हो": "is"
+          "दाजु": "elder brother"
+          "यो": "this"
+      "दाजु, पानी?":
+        native: "Brother, water?"
+        bases:
+          "पानी": "water"
+          "दाजु": "elder brother"
+  "ne-1202":
+    native: "boy"
+    notes:
+      "n1": "A boy, in general. A girl is केटी (keṭī)."
+    examples:
+      "यो केटा हो।":
+        native: "This is a boy."
+        bases:
+          "केटा": "boy"
+          "हो": "is"
+          "यो": "this"
+      "केटा, पानी?":
+        native: "Boy, water?"
+        bases:
+          "पानी": "water"
+          "केटा": "boy"
+  "ne-1203":
+    native: "girl"
+    notes:
+      "n1": "A girl, in general. A boy is केटा (keṭā)."
+    examples:
+      "यो केटी हो।":
+        native: "This is a girl."
+        bases:
+          "हो": "is"
+          "केटी": "girl"
+          "यो": "this"
+      "केटी, पानी?":
+        native: "Girl, water?"
+        bases:
+          "पानी": "water"
+          "केटी": "girl"
+  "ne-1204":
+    native: "wife"
+    notes:
+      "n1": "The everyday word for a wife. The word for a husband is लोग्ने (logne)."
+    examples:
+      "यो स्वास्नी हो।":
+        native: "This is a wife."
+        bases:
+          "हो": "is"
+          "स्वास्नी": "wife"
+          "यो": "this"
+  "ne-1205":
+    native: "husband"
+    notes:
+      "n1": "The everyday word for a husband. The word for a wife is स्वास्नी (svāsnī)."
+    examples:
+      "यो लोग्ने हो।":
+        native: "This is a husband."
+        bases:
+          "हो": "is"
+          "लोग्ने": "husband"
+          "यो": "this"
+      "लोग्ने, पानी?":
+        native: "Husband, water?"
+        bases:
+          "पानी": "water"
+          "लोग्ने": "husband"
+  "ne-1206":
+    native: "family"
+    notes:
+      "n1": "The whole family. For one relative, use the word for that relative."
+    examples:
+      "यो परिवार हो।":
+        native: "This is a family."
+        bases:
+          "हो": "is"
+          "परिवार": "family"
+          "यो": "this"
+  "ne-1207":
+    native: "grandfather"
+    notes:
+      "n1": "Grandfather. The grandchildren's words are नाति (nāti) and नातिनी (nātinī)."
+    examples:
+      "यो हजुरबा हो।":
+        native: "This is a grandfather."
+        bases:
+          "हो": "is"
+          "हजुरबा": "grandfather"
+          "यो": "this"
+      "हजुरबा, पानी?":
+        native: "Grandfather, water?"
+        bases:
+          "पानी": "water"
+          "हजुरबा": "grandfather"
+  "ne-1208":
+    native: "uncle; father's younger brother"
+    notes:
+      "n1": "The father's younger brother. His wife is काकी (kākī)."
+    examples:
+      "यो काका हो।":
+        native: "This is an uncle."
+        bases:
+          "काका": "uncle"
+          "हो": "is"
+          "यो": "this"
+      "काका, पानी?":
+        native: "Uncle, water?"
+        bases:
+          "पानी": "water"
+          "काका": "uncle"
+  "ne-1209":
+    native: "aunt; father's younger brother's wife"
+    notes:
+      "n1": "The wife of a काका (kākā)."
+    examples:
+      "यो काकी हो।":
+        native: "This is an aunt."
+        bases:
+          "काकी": "aunt"
+          "हो": "is"
+          "यो": "this"
+      "काकी, पानी?":
+        native: "Aunt, water?"
+        bases:
+          "काकी": "aunt"
+          "पानी": "water"
+  "ne-1210":
+    native: "maternal uncle"
+    notes:
+      "n1": "The mother's brother."
+    examples:
+      "यो मामा हो।":
+        native: "This is a maternal uncle."
+        bases:
+          "मामा": "maternal uncle"
+          "हो": "is"
+          "यो": "this"
+      "मामा, पानी?":
+        native: "Uncle, water?"
+        bases:
+          "पानी": "water"
+          "मामा": "maternal uncle"
+  "ne-1211":
+    native: "paternal aunt; father's sister"
+    notes:
+      "n1": "The father's sister."
+    examples:
+      "यो फुपू हो।":
+        native: "This is a paternal aunt."
+        bases:
+          "हो": "is"
+          "फुपू": "paternal aunt"
+          "यो": "this"
+      "फुपू, पानी?":
+        native: "Aunt, water?"
+        bases:
+          "पानी": "water"
+          "फुपू": "paternal aunt"
+  "ne-1212":
+    native: "nephew; brother's son"
+    notes:
+      "n1": "A brother's son. For a sister's son, use भान्जा (bhānjā)."
+    examples:
+      "यो भतिजा हो।":
+        native: "This is a nephew."
+        bases:
+          "हो": "is"
+          "भतिजा": "nephew (brother's son)"
+          "यो": "this"
+      "भतिजा, पानी?":
+        native: "Nephew, water?"
+        bases:
+          "पानी": "water"
+          "भतिजा": "nephew (brother's son)"
+  "ne-1213":
+    native: "niece; brother's daughter"
+    notes:
+      "n1": "A brother's daughter. For a sister's daughter, use भान्जी (bhānjī)."
+    examples:
+      "यो भतिजी हो।":
+        native: "This is a niece."
+        bases:
+          "हो": "is"
+          "भतिजी": "niece (brother's daughter)"
+          "यो": "this"
+      "भतिजी, पानी?":
+        native: "Niece, water?"
+        bases:
+          "पानी": "water"
+          "भतिजी": "niece (brother's daughter)"
+  "ne-1214":
+    native: "nephew; sister's son"
+    notes:
+      "n1": "A sister's son. For a brother's son, use भतिजा (bhatijā)."
+    examples:
+      "यो भान्जा हो।":
+        native: "This is a nephew."
+        bases:
+          "हो": "is"
+          "भान्जा": "nephew (sister's son)"
+          "यो": "this"
+      "भान्जा, पानी?":
+        native: "Nephew, water?"
+        bases:
+          "पानी": "water"
+          "भान्जा": "nephew (sister's son)"
+  "ne-1215":
+    native: "niece; sister's daughter"
+    notes:
+      "n1": "A sister's daughter. For a brother's daughter, use भतिजी (bhatijī)."
+    examples:
+      "यो भान्जी हो।":
+        native: "This is a niece."
+        bases:
+          "हो": "is"
+          "भान्जी": "niece (sister's daughter)"
+          "यो": "this"
+      "भान्जी, पानी?":
+        native: "Niece, water?"
+        bases:
+          "पानी": "water"
+          "भान्जी": "niece (sister's daughter)"
+  "ne-1216":
+    native: "grandson"
+    notes:
+      "n1": "A grandson. A granddaughter is नातिनी (nātinī)."
+    examples:
+      "यो नाति हो।":
+        native: "This is a grandson."
+        bases:
+          "हो": "is"
+          "नाति": "grandson"
+          "यो": "this"
+      "नाति, पानी?":
+        native: "Grandson, water?"
+        bases:
+          "पानी": "water"
+          "नाति": "grandson"
+  "ne-1217":
+    native: "granddaughter"
+    notes:
+      "n1": "A granddaughter. A grandson is नाति (nāti)."
+    examples:
+      "यो नातिनी हो।":
+        native: "This is a granddaughter."
+        bases:
+          "नातिनी": "granddaughter"
+          "हो": "is"
+          "यो": "this"
+      "नातिनी, पानी?":
+        native: "Granddaughter, water?"
+        bases:
+          "पानी": "water"
+          "नातिनी": "granddaughter"
+  "ne-1218":
+    native: "father-in-law"
+    notes:
+      "n1": "The father of one's husband or wife. The mother-in-law is सासू (sāsū)."
+    examples:
+      "यो ससुरा हो।":
+        native: "This is a father-in-law."
+        bases:
+          "हो": "is"
+          "ससुरा": "father-in-law"
+          "यो": "this"
+      "ससुरा, पानी?":
+        native: "Father-in-law, water?"
+        bases:
+          "पानी": "water"
+          "ससुरा": "father-in-law"
+  "ne-1219":
+    native: "mother-in-law"
+    notes:
+      "n1": "The mother of one's husband or wife. The father-in-law is ससुरा (sasurā)."
+    examples:
+      "यो सासू हो।":
+        native: "This is a mother-in-law."
+        bases:
+          "हो": "is"
+          "सासू": "mother-in-law"
+          "यो": "this"
+      "सासू, पानी?":
+        native: "Mother-in-law, water?"
+        bases:
+          "पानी": "water"
+          "सासू": "mother-in-law"
+  "ne-1220":
+    native: "husband's younger brother"
+    notes:
+      "n1": "A husband's younger brother."
+    examples:
+      "यो देवर हो।":
+        native: "This is a husband's younger brother."
+        bases:
+          "देवर": "husband's younger brother"
+          "हो": "is"
+          "यो": "this"
+      "देवर, पानी?":
+        native: "Brother-in-law, water?"
+        bases:
+          "पानी": "water"
+          "देवर": "husband's younger brother"
+  "ne-1221":
+    native: "elder brother's wife"
+    notes:
+      "n1": "An elder brother's wife. It is also used to address her."
+    examples:
+      "यो भाउजू हो।":
+        native: "This is an elder brother's wife."
+        bases:
+          "हो": "is"
+          "भाउजू": "elder brother's wife"
+          "यो": "this"
+      "भाउजू, पानी?":
+        native: "Sister-in-law, water?"
+        bases:
+          "पानी": "water"
+          "भाउजू": "elder brother's wife"
+  "ne-1222":
+    native: "daughter-in-law"
+    notes:
+      "n1": "A son's wife."
+    examples:
+      "यो बुहारी हो।":
+        native: "This is a daughter-in-law."
+        bases:
+          "हो": "is"
+          "बुहारी": "daughter-in-law"
+          "यो": "this"
+      "बुहारी, पानी?":
+        native: "Daughter-in-law, water?"
+        bases:
+          "पानी": "water"
+          "बुहारी": "daughter-in-law"
+  "ne-1223":
+    native: "relative"
+    notes:
+      "n1": "A relative, by blood or by marriage."
+    examples:
+      "यो सम्बन्धी हो।":
+        native: "This is a relative."
+        bases:
+          "हो": "is"
+          "सम्बन्धी": "relative"
+          "यो": "this"
+  "ne-1224":
+    native: "great-grandson"
+    notes:
+      "n1": "A great-grandson: a grandson's son. Compare नाति (nāti)."
+    examples:
+      "यो पनाति हो।":
+        native: "This is a great-grandson."
+        bases:
+          "हो": "is"
+          "पनाति": "great-grandson"
+          "यो": "this"
+  "ne-1225":
+    native: "husband's elder brother's wife"
+    notes:
+      "n1": "The wife of a husband's elder brother. Compare देवर (devar), the husband's younger brother."
+    examples:
+      "यो जेठानी हो।":
+        native: "This is a husband's elder brother's wife."
+        bases:
+          "हो": "is"
+          "जेठानी": "husband's elder brother's wife"
+          "यो": "this"
+  "ne-1226":
+    native: "bride"
+    notes:
+      "n1": "A bride, at or before the wedding."
+    examples:
+      "यो दुलही हो।":
+        native: "This is a bride."
+        bases:
+          "हो": "is"
+          "दुलही": "bride"
+          "यो": "this"
+  "ne-1227":
+    native: "son"
+    notes:
+      "n1": "A son. For a boy in general, use केटा (keṭā)."
+    examples:
+      "यो छोरा हो।":
+        native: "This is a son."
+        bases:
+          "हो": "is"
+          "छोरा": "son"
+          "यो": "this"
+      "छोरा, पानी?":
+        native: "Son, water?"
+        bases:
+          "पानी": "water"
+          "छोरा": "son"
+  "ne-1228":
+    native: "daughter"
+    notes:
+      "n1": "A daughter. For a girl in general, use केटी (keṭī)."
+    examples:
+      "यो छोरी हो।":
+        native: "This is a daughter."
+        bases:
+          "छोरी": "daughter"
+          "हो": "is"
+          "यो": "this"
+      "छोरी, पानी?":
+        native: "Daughter, water?"
+        bases:
+          "पानी": "water"
+          "छोरी": "daughter"
