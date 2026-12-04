@@ -12,22 +12,22 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 137.3 s | 384.5 MB |
-| convert | 66.0 s | 1891.4 MB |
-| link examples | 267.8 s | 2062.3 MB |
-| normalise | 21.3 s | 1790.5 MB |
-| validate entries | 9.7 s | 32.7 MB |
-| build | 29.0 s | 1294.0 MB |
+| fetch (streams the dump) | 103.9 s | 383.8 MB |
+| convert | 70.5 s | 1887.1 MB |
+| link examples | 266.6 s | 2056.4 MB |
+| normalise | 19.5 s | 1785.5 MB |
+| validate entries | 9.3 s | 32.9 MB |
+| build | 24.8 s | 1290.8 MB |
 
 ## Counts
 
-* Entries: 81714; forms rows: 1556436; search keys: 479141; English gloss words: 45341.
+* Entries: 81714; forms rows: 1545672; search keys: 479139; English gloss words: 45341.
 * From the converter: {'records_read': 358995, 'entries': 81714, 'form_rows_added_from_form_records': 11036, 'form_records_already_in_table': 470307, 'form_records_unresolved': 27338}
 
 ## Size
 
-* Pack: 16873407 bytes in 99 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 623150}.
-* By part (bytes): {'e': 14193955, 'i': 1892442, 'NOTICE.md': 2395, 'manifest.json': 82014, 'g': 702273, 'LICENSE.txt': 328}.
+* Pack: 16809205 bytes in 99 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 623150}.
+* By part (bytes): {'e': 14157609, 'i': 1864775, 'NOTICE.md': 2395, 'manifest.json': 81825, 'g': 702273, 'LICENSE.txt': 328}.
 
 ## Coverage (entries with the field)
 
@@ -40,15 +40,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ipa` | 81478 | 99.7% |
 | `ph` | 81478 | 99.7% |
 | `fm` | 77370 | 94.7% |
-| `ex` | 22228 | 27.2% |
+| `ex` | 22222 | 27.2% |
 | `ety` | 66688 | 81.6% |
 | `rel` | 7141 | 8.7% |
-| senses with an example | 9592 of 103724 | 9.2% |
+| senses with an example | 9588 of 103724 | 9.2% |
 | senses with tags | 77555 of 103724 | 74.8% |
 | senses with synonyms | 18108 of 103724 | 17.5% |
-| entries with any example (sense or Tatoeba) | 25697 | 31.4% |
+| entries with any example (sense or Tatoeba) | 25688 | 31.4% |
 
-Examples: {'pairs_read': 487183, 'pairs_blocked': 2193, 'pairs_blocked_by_reason': {'too many digits': 559, "the word 'tatoeba'": 321, "the phrase '\\\\b(?:mich|dich|sich|uns|euch) (?:\\\\w+ ){0,2}(?:umzubringen|umgebracht|umbringen|toten|getotet|erschiessen|erschossen|erschoss|erschiesst|erschießen|erschießt)\\\\b'": 227, "the word 'sex'": 82, "the word 'selbstmord'": 78, "the word 'arsch'": 71, "the phrase '\\\\b(?:bringt|brachte|bringe|bringen|brachten|bringst|bringe) (?:\\\\w+ ){0,2}(?:mich|dich|sich|uns|euch) (?:\\\\w+ ){0,2}um\\\\b'": 58, "the word 'scheiße'": 48, "the word 'fuck'": 36, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 31, "the word 'dick'": 27, "the word 'sexy'": 25, "the phrase '\\\\b(?:mir|dir|sich|uns|euch) (?:\\\\w+ ){0,2}das leben (?:zu )?(?:nehmen|genommen)\\\\b'": 25, "the word 'ass'": 25, "the word 'shit'": 22, "the word 'arschloch'": 22, "the word 'scheiß'": 18, "the word 'bitch'": 18, "the word 'fucking'": 17, "the word 'kondom'": 16, 'an e-mail address or a link': 16, "the phrase '\\\\b(?:totet|totete|toten|tote|totest) (?:\\\\w+ ){0,2}(?:mich|dich|sich) (?:selbst)?\\\\b'": 13, "the word 'scheißegal'": 13, "the phrase '\\\\b(?:nahm|nahmen|nimmt|nehme|nehmen|nimmst|nehmt)\\\\b (?:\\\\w+ ){0,2}(?:mir|dir|sich|uns|euch) (?:\\\\w+ ){0,2}das leben\\\\b'": 12, "the word 'cock'": 12}, 'pairs_in_length_range': 464492, 'pairs_linked_to_an_entry': 412914, 'links_dropped_translation_does_not_say_the_gloss': 1303710, 'entries': 81714, 'entries_sensitive_without_tatoeba': 406, 'entries_with_tatoeba_examples': 22228, 'entries_with_a_wiktionary_sense_example': 6907, 'entries_with_any_example': 25697, 'share_entries_with_any_example': 0.3145, 'entries_by_number_of_tatoeba_examples': {'1': 6865, '2': 3039, '3': 12324}}
+Examples: {'pairs_read': 487183, 'pairs_blocked': 2256, 'pairs_blocked_by_reason': {'too many digits': 559, "the word 'tatoeba'": 321, "the phrase '\\\\b(?:mich|dich|sich|uns|euch) (?:\\\\w+ ){0,2}(?:umzubringen|umgebracht|umbringen|toten|getotet|erschiessen|erschossen|erschoss|erschiesst|erschießen|erschießt)\\\\b'": 227, "the word 'sex'": 82, "the word 'selbstmord'": 78, "the word 'arsch'": 71, "the phrase '\\\\b(?:bringt|brachte|bringe|bringen|brachten|bringst|bringe) (?:\\\\w+ ){0,2}(?:mich|dich|sich|uns|euch) (?:\\\\w+ ){0,2}um\\\\b'": 58, "the word 'scheiße'": 48, "the word 'fuck'": 36, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 31, "the word 'ertrank'": 28, "the word 'dick'": 27, "the word 'sexy'": 25, "the phrase '\\\\b(?:mir|dir|sich|uns|euch) (?:\\\\w+ ){0,2}das leben (?:zu )?(?:nehmen|genommen)\\\\b'": 25, "the word 'ass'": 25, "the word 'arschloch'": 22, "the word 'shit'": 19, "the word 'scheiß'": 18, "the word 'bitch'": 18, "the word 'fucking'": 17, "the word 'kondom'": 16, 'an e-mail address or a link': 16, "the phrase '\\\\b(?:totet|totete|toten|tote|totest) (?:\\\\w+ ){0,2}(?:mich|dich|sich) (?:selbst)?\\\\b'": 13, "the word 'scheißegal'": 13, "the phrase '\\\\b(?:nahm|nahmen|nimmt|nehme|nehmen|nimmst|nehmt)\\\\b (?:\\\\w+ ){0,2}(?:mir|dir|sich|uns|euch) (?:\\\\w+ ){0,2}das leben\\\\b'": 12}, 'pairs_in_length_range': 464436, 'pairs_linked_to_an_entry': 412865, 'links_dropped_translation_does_not_say_the_gloss': 1303589, 'entries': 81714, 'entries_sensitive_without_tatoeba': 417, 'entries_with_tatoeba_examples': 22222, 'entries_with_a_wiktionary_sense_example': 6905, 'entries_with_any_example': 25688, 'share_entries_with_any_example': 0.3144, 'entries_by_number_of_tatoeba_examples': {'1': 6862, '2': 3038, '3': 12322}}
 
 Links to words the pack lacks, dropped: 32643.
 
@@ -64,7 +64,7 @@ Links to words the pack lacks, dropped: 32643.
 * 278: sense dropped: tagged vulgar (e.g. Maus, fucking, prost, ficken, ficken)
 * 209: sense dropped: tagged nonstandard (e.g. ab, bei, n, ABC, Fr)
 * 113: sense dropped: tagged offensive (e.g. blond, rot, rot, neger, Zigeuner)
-* 91: example dropped: a blocked word, link or number (e.g. zählen, Seele, pro, c., zeigen)
+* 95: example dropped: a blocked word, link or number (e.g. zählen, Seele, pro, c., zeigen)
 * 71: sense dropped: tagged misspelling (e.g. sie, Disaster, ect., säkulär, Frohnleichnam)
 * 58: record dropped: headword not in the language's script (e.g. 1, @, 100, 0., 1.)
 * 55: sense dropped: tagged proscribed (e.g. tun, gleich, Mille, z.B., desto)

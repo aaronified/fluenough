@@ -6,7 +6,7 @@
 Source page: https://en.wiktionary.org/wiki/abmatten#German
 IPA /ˈapmatən/ [ˈʔapmatn̩]
 1. to weaken, wear down (weak)
-Forms (46): mattet ab (present singular third-person); mattete ab (past); abgemattet (participle past); haben (auxiliary); abmatten (infinitive); abmattend (participle present) ...
+Forms (45): mattet ab (present singular third-person); mattete ab (past); abgemattet (participle past); abmatten (infinitive); abmattend (participle present); abzumatten (infinitive infinitive-zu) ...
 
 ## 2. Abschub (noun, m)
 Source page: https://en.wiktionary.org/wiki/Abschub#German
@@ -30,13 +30,13 @@ Forms (7): Decas (genitive); Deca (genitive); Deca (nominative singular); Decas 
 Source page: https://en.wiktionary.org/wiki/deklassieren#German
 IPA /deklaˈsiːʁən/ [deklaˈsiːʁən]
 1. to downgrade (weak)
-Forms (27): deklassiert (present singular third-person); deklassierte (past); deklassiert (participle past); haben (auxiliary); deklassieren (infinitive); deklassierend (participle present) ...
+Forms (26): deklassiert (present singular third-person); deklassierte (past); deklassiert (participle past); deklassieren (infinitive); deklassierend (participle present); deklassiere (first-person indicative present singular) ...
 
 ## 6. demaskieren (verb)
 Source page: https://en.wiktionary.org/wiki/demaskieren#German
 IPA /demasˈkiːʁən/ [demasˈkʰiːʁən]
 1. to unmask someone (transitive, weak)
-Forms (27): demaskiert (present singular third-person); demaskierte (past); demaskiert (participle past); haben (auxiliary); demaskieren (infinitive); demaskierend (participle present) ...
+Forms (26): demaskiert (present singular third-person); demaskierte (past); demaskiert (participle past); demaskieren (infinitive); demaskierend (participle present); demaskiere (first-person indicative present singular) ...
 
 ## 7. Eingriff (noun, m)
 Source page: https://en.wiktionary.org/wiki/Eingriff#German
@@ -79,7 +79,7 @@ Forms (11): Geburtshelferin (genitive); Geburtshelferinnen (plural); Geburtshelf
 Source page: https://en.wiktionary.org/wiki/in_der_Weltgeschichte_herumgondeln#German
 IPA /ɪn deːɐ̯ ˈvɛltɡəʃɪçtə heˈʁʊmɡɔndəln/ [ʔɪn deːɐ̯ ˈvɛltɡəʃɪçtə heˈʁʊmɡɔndəln]
 1. To travel extensively (to different parts of the world); to be constantly on the move. (humorous, idiomatic, sometimes, weak)
-Forms (60): gondelt in der Weltgeschichte herum (present singular third-person); gondelte in der Weltgeschichte herum (past); in der Weltgeschichte herumgegondelt (participle past); sein (auxiliary); in der Weltgeschichte herumgondeln (infinitive); in der Weltgeschichte herumgondelnd (participle present) ...
+Forms (59): gondelt in der Weltgeschichte herum (present singular third-person); gondelte in der Weltgeschichte herum (past); in der Weltgeschichte herumgegondelt (participle past); in der Weltgeschichte herumgondeln (infinitive); in der Weltgeschichte herumgondelnd (participle present); in der Weltgeschichte herumzugondeln (infinitive infinitive-zu) ...
 
 ## 14. Lendenwirbel (noun, m)
 Source page: https://en.wiktionary.org/wiki/Lendenwirbel#German
@@ -132,7 +132,7 @@ Forms (11): Rotterdamerin (genitive); Rotterdamerinnen (plural); Rotterdamer (ma
 Source page: https://en.wiktionary.org/wiki/runterwürgen#German
 IPA /ˈʁʊntɐvʏʁɡən/ [ˈʁʊntɐvʏʁɡn̩]
 1. to choke down (colloquial, transitive, weak)
-Forms (48): würgt runter (present singular third-person); würgte runter (past); runtergewürgt (participle past); haben (auxiliary); runterwürgen (infinitive); runterwürgend (participle present) ...
+Forms (47): würgt runter (present singular third-person); würgte runter (past); runtergewürgt (participle past); runterwürgen (infinitive); runterwürgend (participle present); runterzuwürgen (infinitive infinitive-zu) ...
 
 ## 22. sachsen-anhaltinisch (adj)
 Source page: https://en.wiktionary.org/wiki/sachsen-anhaltinisch#German
@@ -180,7 +180,7 @@ IPA /fɛɐ̯ˈvøːnən/ [fɛɐ̯ˈvøːnən]
    - [Tatoeba #4882626, Pfirsichbaeumchen] Wir verwöhnen unsere jüngste Tochter. / We spoil our youngest daughter.
    - [Tatoeba #13902642, Ioan_Cristian] Meine Schwiegereltern verwöhnen meine Kinder zu viel. / My in-laws spoil my children too much.
    - [Tatoeba #12508488, Waldelfe] Warum verwöhnen Sie ihn? / Why do you spoil him?
-Forms (29): verwöhnt (present singular third-person); verwöhnte (past); verwöhnt (participle past); haben (auxiliary); verwöhnen (infinitive); verwöhnend (participle present) ...
+Forms (28): verwöhnt (present singular third-person); verwöhnte (past); verwöhnt (participle past); verwöhnen (infinitive); verwöhnend (participle present); verwöhne (first-person indicative present singular) ...
 
 ## 29. Wehgeschrei (noun, n)
 Source page: https://en.wiktionary.org/wiki/Wehgeschrei#German
