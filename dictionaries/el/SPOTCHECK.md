@@ -6,7 +6,6 @@
 Source page: https://en.wiktionary.org/wiki/αγκάλη#Greek
 IPA /aŋˈɡali/ [aŋˈɡali]
 1. embrace, arms, bosom
-   - H μητέρα έσφιξε το παιδί στη ζεστή αγκάλη της. / The mother held the child in her warm embrace.
 2. affection
    - μητρική αγκάλη / parental embrace
 3. bay (sea area enclosed by headlands)

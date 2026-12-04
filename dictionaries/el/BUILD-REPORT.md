@@ -13,11 +13,11 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | Step | Wall time | Peak memory |
 |---|---|---|
 | fetch (streams the dump) | 28.7 s | 99.4 MB |
-| convert | 12.1 s | 543.2 MB |
-| link examples | 13.1 s | 524.9 MB |
-| normalise | 4.5 s | 511.1 MB |
-| validate entries | 2.5 s | 23.5 MB |
-| build | 8.1 s | 445.3 MB |
+| convert | 13.3 s | 543.2 MB |
+| link examples | 13.6 s | 523.5 MB |
+| normalise | 4.7 s | 511.1 MB |
+| validate entries | 2.7 s | 23.6 MB |
+| build | 8.5 s | 445.2 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 5626099 bytes in 37 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 283628}.
-* By part (bytes): {'e': 4379603, 'i': 919091, 'NOTICE.md': 2392, 'manifest.json': 41049, 'g': 283628, 'LICENSE.txt': 336}.
+* Pack: 5619614 bytes in 37 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 283628}.
+* By part (bytes): {'e': 4373118, 'i': 919091, 'NOTICE.md': 2392, 'manifest.json': 41049, 'g': 283628, 'LICENSE.txt': 336}.
 
 ## Coverage (entries with the field)
 
@@ -40,15 +40,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ipa` | 26510 | 99.5% |
 | `ph` | 26510 | 99.5% |
 | `fm` | 23705 | 89.0% |
-| `ex` | 3911 | 14.7% |
+| `ex` | 3905 | 14.7% |
 | `ety` | 13130 | 49.3% |
 | `rel` | 5648 | 21.2% |
-| senses with an example | 4231 of 38249 | 11.1% |
+| senses with an example | 4153 of 38249 | 10.9% |
 | senses with tags | 13719 of 38249 | 35.9% |
 | senses with synonyms | 6049 of 38249 | 15.8% |
-| entries with any example (sense or Tatoeba) | 6068 | 22.8% |
+| entries with any example (sense or Tatoeba) | 6026 | 22.6% |
 
-Examples: {'pairs_read': 30707, 'pairs_blocked': 100, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 15, 'too many digits': 13, "the phrase '\\\\bθελω (?:\\\\w+ ){0,2}(?:να πεθανω|να πεθανει|να πεθανεις)\\\\b'": 8, "the word 'μαλακιες'": 4, "the word 'αυτοκτονησε'": 4, "the word 'σεξ'": 4, "the word 'σκατα'": 3, "the word 'πεος'": 3, "the word 'αρχιδια'": 2, "the word 'κατουρηθηκα'": 2, "the word 'αυτοκτονησει'": 2, "the word 'κατουρησε'": 2, "the word 'dick'": 2, "the word 'αυτοκτονια'": 2, "the phrase '\\\\b(hang|hangs|hanged|hanging|hung) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 2, "the word 'σεξι'": 2, "the word 'αρχιδι'": 2, "the word 'γαμησου'": 1, "the word 'χεστηκα'": 1, "the word 'τσιγγανους'": 1, "the word 'σεξουαλικοτητας'": 1, "the word 'γαμησω'": 1, "the word 'αυτοκτονησω'": 1, "the word 'αυτοκτονησεις'": 1, "the word 'κατουρησει'": 1}, 'pairs_in_length_range': 26772, 'pairs_linked_to_an_entry': 23172, 'links_dropped_translation_does_not_say_the_gloss': 58987, 'entries': 26647, 'entries_sensitive_without_tatoeba': 189, 'entries_with_tatoeba_examples': 3911, 'entries_with_a_wiktionary_sense_example': 3126, 'entries_with_any_example': 6068, 'share_entries_with_any_example': 0.2277, 'entries_by_number_of_tatoeba_examples': {'1': 1430, '2': 610, '3': 1871}}
+Examples: {'pairs_read': 30707, 'pairs_blocked': 179, 'pairs_blocked_by_reason': {"the word 'tatoeba'": 15, 'too many digits': 13, "the word 'tom'": 12, "the phrase '\\\\bθελω (?:\\\\w+ ){0,2}(?:να πεθανω|να πεθανει|να πεθανεις)\\\\b'": 8, "the word 'email'": 6, "the word 'facebook'": 5, "the word 'μαλακιες'": 4, "the word 'αυτοκτονησε'": 4, "the word 'σεξ'": 4, "the word 'cd'": 3, "the word 'σκατα'": 3, "the word 'πεος'": 3, "the word 'yankev'": 3, "the word 'αρχιδια'": 2, "the word 'κατουρηθηκα'": 2, "the word 'αυτοκτονησει'": 2, "the word 'e'": 2, "the word 'κατουρησε'": 2, "the word 'dick'": 2, "the word 'αυτοκτονια'": 2, "the word 'windows'": 2, "the phrase '\\\\b(hang|hangs|hanged|hanging|hung) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 2, "the word 'o'": 2, "the word 'σεξι'": 2, "the word 'αρχιδι'": 2}, 'pairs_in_length_range': 26701, 'pairs_linked_to_an_entry': 23119, 'links_dropped_translation_does_not_say_the_gloss': 58809, 'entries': 26647, 'entries_sensitive_without_tatoeba': 189, 'entries_with_tatoeba_examples': 3905, 'entries_with_a_wiktionary_sense_example': 3075, 'entries_with_any_example': 6026, 'share_entries_with_any_example': 0.2261, 'entries_by_number_of_tatoeba_examples': {'1': 1426, '2': 610, '3': 1869}}
 
 Links to words the pack lacks, dropped: 9478.
 
@@ -60,9 +60,9 @@ Links to words the pack lacks, dropped: 9478.
 * 383: sense dropped: tagged rare (e.g. αιγοβοσκός, σβύνω, τρελός, ιππότης, ότι)
 * 248: sense dropped: tagged derogatory (e.g. σκύλος, ψάρι, καμήλα, όχλος, Τούρκος)
 * 232: sense dropped: tagged katharevousa (e.g. οστούν, βασιλεύς, κάλιον, αλφάβητον, πατήρ)
+* 213: example dropped: a blocked word, link or number (e.g. κόκαλο, δυτικός, κόσμος, είναι, γράμμα)
 * 179: sense dropped: tagged archaic (e.g. εν, ευ, θείον, παν, τις)
 * 165: sense dropped: tagged vulgar (e.g. μαλάκας, μουνί, μουνί, να, χύσι)
-* 93: example dropped: a blocked word, link or number (e.g. ε, από, τρώω, κόμμα, φύλο)
 * 77: sense dropped: tagged obsolete (e.g. ιός, γαμβρός, κάθαρμα, δραχμή, τραπεζίτης)
 * 70: sense dropped: tagged nonstandard (e.g. παππάς, α΄, ͵α, β΄, ͵β)
 * 66: sense dropped: tagged offensive (e.g. μαλάκας, μουνί, γαμήσι, πούστης, γουρούνι)
