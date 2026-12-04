@@ -540,7 +540,7 @@ class _CardRow extends StatelessWidget {
       CardFit.sentence => l10n.wordsCardFitSentence,
     };
     final text = card.target;
-    final at = text.toLowerCase().indexOf(word.toLowerCase());
+    final spans = DictionaryStanding.wordSpansIn(text, word);
     final style = theme.textTheme.bodyLarge!;
     final bold = style.copyWith(fontWeight: FontWeight.w700);
     return Semantics(
@@ -554,21 +554,24 @@ class _CardRow extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
-              // Lower-casing can change a text's length in a few scripts;
-              // then the word is simply not marked.
-              if (at >= 0 &&
-                  text.toLowerCase().length == text.length &&
-                  at + word.length <= text.length)
+              // The word's own tokens are bold, never letters inside others.
+              if (spans.isNotEmpty)
                 Text.rich(
                   TextSpan(
                     style: style,
                     children: <InlineSpan>[
-                      TextSpan(text: text.substring(0, at)),
-                      TextSpan(
-                        text: text.substring(at, at + word.length),
-                        style: bold,
-                      ),
-                      TextSpan(text: text.substring(at + word.length)),
+                      TextSpan(text: text.substring(0, spans.first.start)),
+                      for (final (i, span) in spans.indexed) ...<InlineSpan>[
+                        if (i > 0)
+                          TextSpan(
+                            text: text.substring(spans[i - 1].end, span.start),
+                          ),
+                        TextSpan(
+                          text: text.substring(span.start, span.end),
+                          style: bold,
+                        ),
+                      ],
+                      TextSpan(text: text.substring(spans.last.end)),
                     ],
                   ),
                 )

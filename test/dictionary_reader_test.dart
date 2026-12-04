@@ -362,6 +362,52 @@ void main() {
         expect(DictionaryStanding.tokensOf('  ¡! '), isEmpty);
       });
 
+      test('a capitalised whole-word card is the word: listed, with its '
+          'level, as the list counts it', () async {
+        final reader = await _open('es');
+        final progress = MemoryProgress();
+        answer(progress, 'es-0001', <int>[4, 4, 4]);
+        final standing = DictionaryStanding(<Card>[
+          card('es-0001', 'Casa'),
+        ], RecentAnswers(progress.log));
+        final entry = (await reader.byHeadword('casa')).single;
+        expect(standing.ofEntry(entry), MasteryLevel.known);
+        expect(standing.ofWord('casa'), MasteryLevel.known);
+        final found = standing.cardsContaining(entry);
+        expect(found.map((e) => e.card.id), <String>['es-0001']);
+        expect(found.single.fit, CardFit.word);
+        expect(standing.levelsOf(await standing.wordMap(reader)), {
+          entry.number: MasteryLevel.known,
+        });
+      });
+
+      test('one word with punctuation after it is a word, not a phrase', () {
+        final progress = MemoryProgress();
+        answer(progress, 'es-0001', <int>[4, 4, 4]);
+        final standing = DictionaryStanding(<Card>[
+          card('es-0001', 'Gracias.'),
+        ], RecentAnswers(progress.log));
+        expect(standing.ofWord('gracias'), MasteryLevel.known);
+      });
+
+      test('the word is marked as a whole token only', () {
+        String marked(String text, String word) => <String>[
+          for (final s in DictionaryStanding.wordSpansIn(text, word))
+            text.substring(s.start, s.end),
+        ].join('|');
+        expect(marked('a la agua, a todo', 'a'), 'a|a');
+        expect(
+          DictionaryStanding.wordSpansIn(
+            'el bueno es el mejor',
+            'el',
+          ).map((s) => s.start),
+          <int>[0, 12],
+        );
+        expect(DictionaryStanding.wordSpansIn('agua', 'a'), isEmpty);
+        expect(marked('Quiero tener que ir', 'tener que'), 'tener|que');
+        expect(marked("L'eau est froide", 'EAU'), 'eau');
+      });
+
       test('a written base is in the decks at New, never at its form\'s '
           'level', () {
         final progress = MemoryProgress();
