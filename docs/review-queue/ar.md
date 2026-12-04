@@ -53,6 +53,14 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | unit-level | ar-food | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | unit-level | ar-groceries | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | unit-level | ar-market | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-directions | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-transport | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-body | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-places | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-things | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-home | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-clothes | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
+| unit-level | ar-animals | example | Examples are composed from short frames (this is X, where is the X, I have X, my X) so that they use only taught words; some are plain or odd; check naturalness and readings | AR-200 | 2026-12-04 |
 | ar-1606 | ar-adverbs | meaning | غالباً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1613 | ar-adverbs | meaning | لاحقاً was not found as a headword of this kind in the dictionary dump; the reading and the gloss are the builder's; check them | AR-200 | 2026-12-04 |
 | ar-1615 | ar-adverbs | meaning | متأخراً is glossed late; the dictionary's first senses are: accusative singular of مُتَأَخِّر (mutaʔaḵḵir); check the gloss | AR-200 | 2026-12-04 |
@@ -82,3 +90,16 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | ar-2430 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2431 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
 | ar-2433 | ar-food | reading | Reading and gender are the builder's because the dictionary entry is unvocalised or the word is a collective; check them | AR-200 | 2026-12-04 |
+| ar-3109 | ar-things | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3132 | ar-things | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3314 | ar-clothes | meaning | ملابس is the plural of a word for garment; the grammatical gender m is a choice; check | AR-200 | 2026-12-04 |
+| ar-3325 | ar-clothes | meaning | وردي is glossed pink; the dictionary's first senses are: pertaining to or made up of flowers, flower-, floral; pertaining to or made up of roses, rose-; rosaceous; check the gloss | AR-200 | 2026-12-04 |
+| ar-3402 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3407 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3409 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3419 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3422 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3423 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3424 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3425 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
+| ar-3428 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |

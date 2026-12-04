@@ -1,0 +1,465 @@
+# Unit 29 of the Arabic A1 path (ar-places): places in a town and in the country. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-places"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-3000"
+    target: "مدرسة"
+    reading: "madrasa"
+    ipa: "madrasa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه مدرسة.", reading: "hādhihi madrasa.", ipa: "haːðihi madrasa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مدرسة", base: "مدرسة", reading: "madrasa" }] }
+      - { target: "أنا في المدرسة.", reading: "anā fī al-madrasa.", ipa: "ʔanaː fiː ʔalmadrasa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المدرسة", base: "مدرسة", reading: "madrasa" }] }
+  - id: "ar-3001"
+    target: "جامعة"
+    reading: "jāmiʿa"
+    ipa: "dʒaːmiʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الجامعة.", reading: "anā fī al-jāmiʿa.", ipa: "ʔanaː fiː ʔaldʒaːmiʕa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الجامعة", base: "جامعة", reading: "jāmiʿa" }] }
+      - { target: "هذه جامعة.", reading: "hādhihi jāmiʿa.", ipa: "haːðihi dʒaːmiʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "جامعة", base: "جامعة", reading: "jāmiʿa" }] }
+  - id: "ar-3002"
+    target: "مستشفى"
+    reading: "mustashfan"
+    ipa: "mustaʃfan"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "هذا مستشفى.", reading: "hādhā mustashfan.", ipa: "haːðaː mustaʃfan", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مستشفى", base: "مستشفى", reading: "mustashfan" }] }
+      - { target: "أنا في المستشفى.", reading: "anā fī al-mustashfan.", ipa: "ʔanaː fiː ʔalmustaʃfan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المستشفى", base: "مستشفى", reading: "mustashfan" }] }
+  - id: "ar-3003"
+    target: "صيدلية"
+    reading: "ṣaydaliyya"
+    ipa: "sˤajdalijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الصيدلية.", reading: "anā fī aṣ-ṣaydaliyya.", ipa: "ʔanaː fiː ʔasˤsˤajdalijja", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الصيدلية", base: "صيدلية", reading: "ṣaydaliyya" }] }
+      - { target: "هذه صيدلية.", reading: "hādhihi ṣaydaliyya.", ipa: "haːðihi sˤajdalijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "صيدلية", base: "صيدلية", reading: "ṣaydaliyya" }] }
+  - id: "ar-3004"
+    target: "بنك"
+    reading: "bank"
+    ipa: "bank"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D9%83" }
+    bases: "self"
+    examples:
+      - { target: "هذا بنك.", reading: "hādhā bank.", ipa: "haːðaː bank", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بنك", base: "بنك", reading: "bank" }] }
+      - { target: "أنا في البنك.", reading: "anā fī al-bank.", ipa: "ʔanaː fiː ʔalbank", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "البنك", base: "بنك", reading: "bank" }] }
+  - id: "ar-3005"
+    target: "مطعم"
+    reading: "maṭʿam"
+    ipa: "matˤʕam"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B7%D8%B9%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المطعم.", reading: "anā fī al-maṭʿam.", ipa: "ʔanaː fiː ʔalmatˤʕam", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المطعم", base: "مطعم", reading: "maṭʿam" }] }
+      - { target: "هذا مطعم.", reading: "hādhā maṭʿam.", ipa: "haːðaː matˤʕam", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مطعم", base: "مطعم", reading: "maṭʿam" }] }
+  - id: "ar-3006"
+    target: "مقهى"
+    reading: "maqhan"
+    ipa: "maqhan"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%82%D9%87%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "هذا مقهى.", reading: "hādhā maqhan.", ipa: "haːðaː maqhan", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مقهى", base: "مقهى", reading: "maqhan" }] }
+      - { target: "أنا في المقهى.", reading: "anā fī al-maqhan.", ipa: "ʔanaː fiː ʔalmaqhan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المقهى", base: "مقهى", reading: "maqhan" }] }
+  - id: "ar-3007"
+    target: "فندق"
+    reading: "funduq"
+    ipa: "funduq"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%86%D8%AF%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الفندق.", reading: "anā fī al-funduq.", ipa: "ʔanaː fiː ʔalfunduq", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الفندق", base: "فندق", reading: "funduq" }] }
+      - { target: "هذا فندق.", reading: "hādhā funduq.", ipa: "haːðaː funduq", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "فندق", base: "فندق", reading: "funduq" }] }
+  - id: "ar-3008"
+    target: "متحف"
+    reading: "matḥaf"
+    ipa: "matħaf"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%AD%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا متحف.", reading: "hādhā matḥaf.", ipa: "haːðaː matħaf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "متحف", base: "متحف", reading: "matḥaf" }] }
+      - { target: "أنا في المتحف.", reading: "anā fī al-matḥaf.", ipa: "ʔanaː fiː ʔalmatħaf", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المتحف", base: "متحف", reading: "matḥaf" }] }
+  - id: "ar-3009"
+    target: "مسجد"
+    reading: "masjid"
+    ipa: "masdʒid"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المسجد.", reading: "anā fī al-masjid.", ipa: "ʔanaː fiː ʔalmasdʒid", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المسجد", base: "مسجد", reading: "masjid" }] }
+      - { target: "هذا مسجد.", reading: "hādhā masjid.", ipa: "haːðaː masdʒid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مسجد", base: "مسجد", reading: "masjid" }] }
+  - id: "ar-3010"
+    target: "كنيسة"
+    reading: "kanīsa"
+    ipa: "kaniːsa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه كنيسة.", reading: "hādhihi kanīsa.", ipa: "haːðihi kaniːsa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "كنيسة", base: "كنيسة", reading: "kanīsa" }] }
+      - { target: "أنا في الكنيسة.", reading: "anā fī al-kanīsa.", ipa: "ʔanaː fiː ʔalkaniːsa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الكنيسة", base: "كنيسة", reading: "kanīsa" }] }
+  - id: "ar-3011"
+    target: "حديقة"
+    reading: "ḥadīqa"
+    ipa: "ħadiːqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الحديقة.", reading: "anā fī al-ḥadīqa.", ipa: "ʔanaː fiː ʔalħadiːqa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الحديقة", base: "حديقة", reading: "ḥadīqa" }] }
+      - { target: "هذه حديقة.", reading: "hādhihi ḥadīqa.", ipa: "haːðihi ħadiːqa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "حديقة", base: "حديقة", reading: "ḥadīqa" }] }
+  - id: "ar-3012"
+    target: "ملعب"
+    reading: "malʿab"
+    ipa: "malʕab"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%D8%B9%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا ملعب.", reading: "hādhā malʿab.", ipa: "haːðaː malʕab", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ملعب", base: "ملعب", reading: "malʿab" }] }
+      - { target: "أنا في الملعب.", reading: "anā fī al-malʿab.", ipa: "ʔanaː fiː ʔalmalʕab", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الملعب", base: "ملعب", reading: "malʿab" }] }
+  - id: "ar-3013"
+    target: "مكتبة"
+    reading: "maktaba"
+    ipa: "maktaba"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المكتبة.", reading: "anā fī al-maktaba.", ipa: "ʔanaː fiː ʔalmaktaba", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المكتبة", base: "مكتبة", reading: "maktaba" }] }
+      - { target: "هذه مكتبة.", reading: "hādhihi maktaba.", ipa: "haːðihi maktaba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مكتبة", base: "مكتبة", reading: "maktaba" }] }
+  - id: "ar-3014"
+    target: "مسرح"
+    reading: "masraḥ"
+    ipa: "masraħ"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%B1%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا مسرح.", reading: "hādhā masraḥ.", ipa: "haːðaː masraħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مسرح", base: "مسرح", reading: "masraḥ" }] }
+      - { target: "أنا في المسرح.", reading: "anā fī al-masraḥ.", ipa: "ʔanaː fiː ʔalmasraħ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المسرح", base: "مسرح", reading: "masraḥ" }] }
+  - id: "ar-3015"
+    target: "سينما"
+    reading: "sīnamā"
+    ipa: "siːnamaː"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D9%86%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "أنا في السينما.", reading: "anā fī as-sīnamā.", ipa: "ʔanaː fiː ʔassiːnamaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "السينما", base: "سينما", reading: "sīnamā" }] }
+      - { target: "هذه سينما.", reading: "hādhihi sīnamā.", ipa: "haːðihi siːnamaː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "سينما", base: "سينما", reading: "sīnamā" }] }
+  - id: "ar-3016"
+    target: "مدينة"
+    reading: "madīna"
+    ipa: "madiːna"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه مدينة.", reading: "hādhihi madīna.", ipa: "haːðihi madiːna", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مدينة", base: "مدينة", reading: "madīna" }] }
+      - { target: "أنا في المدينة.", reading: "anā fī al-madīna.", ipa: "ʔanaː fiː ʔalmadiːna", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المدينة", base: "مدينة", reading: "madīna" }] }
+  - id: "ar-3017"
+    target: "قرية"
+    reading: "qarya"
+    ipa: "qarja"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في القرية.", reading: "anā fī al-qarya.", ipa: "ʔanaː fiː ʔalqarja", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "القرية", base: "قرية", reading: "qarya" }] }
+      - { target: "هذه قرية.", reading: "hādhihi qarya.", ipa: "haːðihi qarja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "قرية", base: "قرية", reading: "qarya" }] }
+  - id: "ar-3018"
+    target: "عاصمة"
+    reading: "ʿāṣima"
+    ipa: "ʕaːsˤima"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D8%B5%D9%85%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه عاصمة.", reading: "hādhihi ʿāṣima.", ipa: "haːðihi ʕaːsˤima", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عاصمة", base: "عاصمة", reading: "ʿāṣima" }] }
+      - { target: "أنا في العاصمة.", reading: "anā fī al-ʿāṣima.", ipa: "ʔanaː fiː ʔalʕaːsˤima", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "العاصمة", base: "عاصمة", reading: "ʿāṣima" }] }
+  - id: "ar-3019"
+    target: "شاطئ"
+    reading: "shāṭiʾ"
+    ipa: "ʃaːtˤiʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%B7%D8%A6" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الشاطئ.", reading: "anā fī ash-shāṭiʾ.", ipa: "ʔanaː fiː ʔaʃʃaːtˤiʔ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الشاطئ", base: "شاطئ", reading: "shāṭiʾ" }] }
+      - { target: "هذا شاطئ.", reading: "hādhā shāṭiʾ.", ipa: "haːðaː ʃaːtˤiʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "شاطئ", base: "شاطئ", reading: "shāṭiʾ" }] }
+  - id: "ar-3020"
+    target: "بحر"
+    reading: "baḥr"
+    ipa: "baħr"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%AD%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا بحر.", reading: "hādhā baḥr.", ipa: "haːðaː baħr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بحر", base: "بحر", reading: "baḥr" }] }
+      - { target: "أنا في البحر.", reading: "anā fī al-baḥr.", ipa: "ʔanaː fiː ʔalbaħr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "البحر", base: "بحر", reading: "baḥr" }] }
+  - id: "ar-3021"
+    target: "نهر"
+    reading: "nahr"
+    ipa: "nahr"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أنا في النهر.", reading: "anā fī an-nahr.", ipa: "ʔanaː fiː ʔannahr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "النهر", base: "نهر", reading: "nahr" }] }
+      - { target: "هذا نهر.", reading: "hādhā nahr.", ipa: "haːðaː nahr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "نهر", base: "نهر", reading: "nahr" }] }
+  - id: "ar-3022"
+    target: "جبل"
+    reading: "jabal"
+    ipa: "dʒabal"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A8%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا جبل.", reading: "hādhā jabal.", ipa: "haːðaː dʒabal", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "جبل", base: "جبل", reading: "jabal" }] }
+      - { target: "أنا في الجبل.", reading: "anā fī al-jabal.", ipa: "ʔanaː fiː ʔaldʒabal", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الجبل", base: "جبل", reading: "jabal" }] }
+  - id: "ar-3023"
+    target: "صحراء"
+    reading: "ṣaḥrāʾ"
+    ipa: "sˤaħraːʔ"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الصحراء.", reading: "anā fī aṣ-ṣaḥrāʾ.", ipa: "ʔanaː fiː ʔasˤsˤaħraːʔ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الصحراء", base: "صحراء", reading: "ṣaḥrāʾ" }] }
+      - { target: "هذه صحراء.", reading: "hādhihi ṣaḥrāʾ.", ipa: "haːðihi sˤaħraːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "صحراء", base: "صحراء", reading: "ṣaḥrāʾ" }] }
+  - id: "ar-3024"
+    target: "غابة"
+    reading: "ghāba"
+    ipa: "ɣaːba"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه غابة.", reading: "hādhihi ghāba.", ipa: "haːðihi ɣaːba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غابة", base: "غابة", reading: "ghāba" }] }
+      - { target: "أنا في الغابة.", reading: "anā fī al-ghāba.", ipa: "ʔanaː fiː ʔalɣaːba", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الغابة", base: "غابة", reading: "ghāba" }] }
+  - id: "ar-3025"
+    target: "جزيرة"
+    reading: "jazīra"
+    ipa: "dʒaziːra"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الجزيرة.", reading: "anā fī al-jazīra.", ipa: "ʔanaː fiː ʔaldʒaziːra", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الجزيرة", base: "جزيرة", reading: "jazīra" }] }
+      - { target: "هذه جزيرة.", reading: "hādhihi jazīra.", ipa: "haːðihi dʒaziːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "جزيرة", base: "جزيرة", reading: "jazīra" }] }
+  - id: "ar-3026"
+    target: "ميدان"
+    reading: "maydān"
+    ipa: "majdaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D8%AF%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا ميدان.", reading: "hādhā maydān.", ipa: "haːðaː majdaːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ميدان", base: "ميدان", reading: "maydān" }] }
+      - { target: "أنا في الميدان.", reading: "anā fī al-maydān.", ipa: "ʔanaː fiː ʔalmajdaːn", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الميدان", base: "ميدان", reading: "maydān" }] }
+  - id: "ar-3027"
+    target: "جسر"
+    reading: "jisr"
+    ipa: "dʒisr"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B3%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الجسر.", reading: "anā fī al-jisr.", ipa: "ʔanaː fiː ʔaldʒisr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الجسر", base: "جسر", reading: "jisr" }] }
+      - { target: "هذا جسر.", reading: "hādhā jisr.", ipa: "haːðaː dʒisr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "جسر", base: "جسر", reading: "jisr" }] }
+  - id: "ar-3028"
+    target: "مصنع"
+    reading: "maṣnaʿ"
+    ipa: "masˤnaʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D9%86%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هذا مصنع.", reading: "hādhā maṣnaʿ.", ipa: "haːðaː masˤnaʕ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مصنع", base: "مصنع", reading: "maṣnaʿ" }] }
+      - { target: "أنا في المصنع.", reading: "anā fī al-maṣnaʿ.", ipa: "ʔanaː fiː ʔalmasˤnaʕ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المصنع", base: "مصنع", reading: "maṣnaʿ" }] }
+  - id: "ar-3029"
+    target: "مزرعة"
+    reading: "mazraʿa"
+    ipa: "mazraʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المزرعة.", reading: "anā fī al-mazraʿa.", ipa: "ʔanaː fiː ʔalmazraʕa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المزرعة", base: "مزرعة", reading: "mazraʿa" }] }
+      - { target: "هذه مزرعة.", reading: "hādhihi mazraʿa.", ipa: "haːðihi mazraʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مزرعة", base: "مزرعة", reading: "mazraʿa" }] }
+  - id: "ar-3030"
+    target: "قلعة"
+    reading: "qalʿa"
+    ipa: "qalʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه قلعة.", reading: "hādhihi qalʿa.", ipa: "haːðihi qalʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "قلعة", base: "قلعة", reading: "qalʿa" }] }
+      - { target: "أنا في القلعة.", reading: "anā fī al-qalʿa.", ipa: "ʔanaː fiː ʔalqalʕa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "القلعة", base: "قلعة", reading: "qalʿa" }] }
+  - id: "ar-3031"
+    target: "ميناء"
+    reading: "mīnāʾ"
+    ipa: "miːnaːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D9%86%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الميناء.", reading: "anā fī al-mīnāʾ.", ipa: "ʔanaː fiː ʔalmiːnaːʔ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الميناء", base: "ميناء", reading: "mīnāʾ" }] }
+      - { target: "هذا ميناء.", reading: "hādhā mīnāʾ.", ipa: "haːðaː miːnaːʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ميناء", base: "ميناء", reading: "mīnāʾ" }] }
+  - id: "ar-3032"
+    target: "دولة"
+    reading: "dawla"
+    ipa: "dawla"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه دولة.", reading: "hādhihi dawla.", ipa: "haːðihi dawla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "دولة", base: "دولة", reading: "dawla" }] }
+      - { target: "أنا في الدولة.", reading: "anā fī ad-dawla.", ipa: "ʔanaː fiː ʔaddawla", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الدولة", base: "دولة", reading: "dawla" }] }
+  - id: "ar-3033"
+    target: "منطقة"
+    reading: "minṭaqa"
+    ipa: "mintˤaqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%B7%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المنطقة.", reading: "anā fī al-minṭaqa.", ipa: "ʔanaː fiː ʔalmintˤaqa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المنطقة", base: "منطقة", reading: "minṭaqa" }] }
+      - { target: "هذه منطقة.", reading: "hādhihi minṭaqa.", ipa: "haːðihi mintˤaqa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "منطقة", base: "منطقة", reading: "minṭaqa" }] }
+  - id: "ar-3034"
+    target: "حي"
+    reading: "ḥayy"
+    ipa: "ħajj"
+    pos: "noun"
+    gender: "m"
+    tags: ["places"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذا حي.", reading: "hādhā ḥayy.", ipa: "haːðaː ħajj", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حي", base: "حي", reading: "ḥayy" }] }
+      - { target: "أنا في الحي.", reading: "anā fī al-ḥayy.", ipa: "ʔanaː fiː ʔalħajj", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الحي", base: "حي", reading: "ḥayy" }] }
