@@ -1,0 +1,528 @@
+# Punjabi wave 4b (clothes). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-5500"
+    target: "ਕਮੀਜ਼"
+    target_scripts: { shahmukhi: "قمیض" }
+    reading: "kamīz"
+    ipa: "kəmiːz"
+    phonetic: "[kəmiːz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਕਮੀਜ਼ ਨਵੀਂ ਹੈ।"
+        reading: "merī kamīz navīṁ hai."
+        ipa: "meːɾiː kəmiːz nəʋĩː ɦɛː"
+        bases: [{ word: "ਨਵੀਂ", ref: "pa-1111" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਕਮੀਜ਼ ਪਹਿਨਦੀ ਹਾਂ।"
+        reading: "maiṁ kamīz pahindī hāṁ."
+        ipa: "mɛ̃ː kəmiːz pɛː˥nd̪iː ɦãː"
+        bases: [{ word: "ਪਹਿਨਦੀ", ref: "pa-1177" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5501"
+    target: "ਕੁੜਤਾ"
+    target_scripts: { shahmukhi: "کُڑتا" }
+    reading: "kuṛtā"
+    ipa: "kʊɽt̪aː"
+    phonetic: "[kʊɽt̪äː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਕੁੜਤਾ ਚਿੱਟਾ ਹੈ।"
+        reading: "merā kuṛtā ciṭṭā hai."
+        ipa: "meːɾaː kʊɽt̪aː tʃɪʈːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਪਿਤਾ ਕੁੜਤਾ ਪਹਿਨਦੇ ਹਨ।"
+        reading: "pitā kuṛtā pahinde han."
+        ipa: "pɪt̪aː kʊɽt̪aː pɛː˥nd̪eː ɦən"
+        bases: [{ word: "ਪਹਿਨਦੇ", ref: "pa-1177" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5502"
+    target: "ਪਜਾਮਾ"
+    target_scripts: { shahmukhi: "پاجامہ" }
+    reading: "pajāmā"
+    ipa: "pədʒaːmaː"
+    phonetic: "[pədʒäːmäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਜਾਮਾ ਲੰਮਾ ਹੈ।"
+        reading: "pajāmā lammā hai."
+        ipa: "pədʒaːmaː ləmːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਪਜਾਮਾ ਧੋਂਦਾ ਹਾਂ।"
+        reading: "maiṁ pajāmā dhoṁdā hāṁ."
+        ipa: "mɛ̃ː pədʒaːmaː t̪oː˥˩nd̪aː ɦãː"
+        bases: [{ word: "ਧੋਂਦਾ", ref: "pa-1176" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5503"
+    target: "ਸਲਵਾਰ"
+    target_scripts: { shahmukhi: "سلوار" }
+    reading: "salvār"
+    ipa: "səlʋaːɾ"
+    phonetic: "[səlʋäːɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸਲਵਾਰ ਨੀਲੀ ਹੈ।"
+        reading: "salvār nīlī hai."
+        ipa: "səlʋaːɾ niːliː ɦɛː"
+        bases: [{ word: "ਨੀਲੀ", ref: "pa-5523" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਸਲਵਾਰ ਪਹਿਨਦੀ ਹੈ।"
+        reading: "uh salvār pahindī hai."
+        ipa: "oː˥ səlʋaːɾ pɛː˥nd̪iː ɦɛː"
+        bases: [{ word: "ਪਹਿਨਦੀ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5504"
+    target: "ਸੂਟ"
+    target_scripts: { shahmukhi: "سوٹ" }
+    reading: "sūṭ"
+    ipa: "suːʈ"
+    phonetic: "[suːʈ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸੂਟ ਗੁਲਾਬੀ ਹੈ।"
+        reading: "ih sūṭ gulābī hai."
+        ipa: "eː˥ suːʈ ɡʊlaːbiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਸੂਟ ਖ਼ਰੀਦਦੀ ਹਾਂ।"
+        reading: "maiṁ sūṭ k͟harīddī hāṁ."
+        ipa: "mɛ̃ː suːʈ xəɾiːd̪d̪iː ɦãː"
+        bases: [{ word: "ਖ਼ਰੀਦਦੀ", ref: "pa-1178" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5505"
+    target: "ਚੁੰਨੀ"
+    target_scripts: { shahmukhi: "چنی" }
+    reading: "cunnī"
+    ipa: "tʃʊnːiː"
+    phonetic: "[tʃʊnːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚੁੰਨੀ ਲਾਲ ਹੈ।"
+        reading: "cunnī lāl hai."
+        ipa: "tʃʊnːiː laːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕੁੜੀ ਦੀ ਚੁੰਨੀ ਪੀਲ਼ੀ ਹੈ।"
+        reading: "kuṛī dī cunnī pīḷī hai."
+        ipa: "kʊɽiː d̪iː tʃʊnːiː piːɭiː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਪੀਲ਼ੀ", ref: "pa-5524" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5506"
+    target: "ਦੁਪੱਟਾ"
+    reading: "dupaṭṭā"
+    ipa: "d̪ʊpəʈːaː"
+    phonetic: "[d̪ʊpəʈːäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਦੁਪੱਟਾ ਲੰਮਾ ਹੈ।"
+        reading: "dupaṭṭā lammā hai."
+        ipa: "d̪ʊpəʈːaː ləmːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮਾਂ ਦਾ ਦੁਪੱਟਾ ਹਰਾ ਹੈ।"
+        reading: "māṁ dā dupaṭṭā harā hai."
+        ipa: "mãː d̪aː d̪ʊpəʈːaː ɦəɾaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5507"
+    target: "ਲਹਿੰਗਾ"
+    target_scripts: { shahmukhi: "لہنگا" }
+    reading: "lahiṅgā"
+    ipa: "lɛː˥ŋɡaː"
+    phonetic: "[lɛː˥ŋɡäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਲਹਿੰਗਾ ਮਹਿੰਗਾ ਹੈ।"
+        reading: "lahiṅgā mahiṅgā hai."
+        ipa: "lɛː˥ŋɡaː mɛː˥ŋɡaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਲਹਿੰਗਾ ਗੁਲਾਬੀ ਹੈ।"
+        reading: "lahiṅgā gulābī hai."
+        ipa: "lɛː˥ŋɡaː ɡʊlaːbiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5508"
+    target: "ਪੱਗ"
+    target_scripts: { shahmukhi: "پگّ" }
+    reading: "pagg"
+    ipa: "pəɡː"
+    phonetic: "[pəɡː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿਤਾ ਦੀ ਪੱਗ ਚਿੱਟੀ ਹੈ।"
+        reading: "pitā dī pagg ciṭṭī hai."
+        ipa: "pɪt̪aː d̪iː pəɡː tʃɪʈːiː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਚਿੱਟੀ", ref: "pa-5525" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੇ ਕੋਲ ਨੀਲੀ ਪੱਗ ਹੈ।"
+        reading: "mere kol nīlī pagg hai."
+        ipa: "meːɾeː koːl niːliː pəɡː ɦɛː"
+        bases: [{ word: "ਨੀਲੀ", ref: "pa-5523" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5509"
+    target: "ਜੁੱਤੀ"
+    target_scripts: { shahmukhi: "جُتّی" }
+    reading: "juttī"
+    ipa: "dʒʊt̪ːiː"
+    phonetic: "[dʒʊt̪ːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਜੁੱਤੀ ਪੁਰਾਣੀ ਹੈ।"
+        reading: "merī juttī purāṇī hai."
+        ipa: "meːɾiː dʒʊt̪ːiː pʊɾaːɳiː ɦɛː"
+        bases: [{ word: "ਪੁਰਾਣੀ", ref: "pa-1112" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਜੁੱਤੀ ਖ਼ਰੀਦਦਾ ਹਾਂ।"
+        reading: "maiṁ juttī k͟harīddā hāṁ."
+        ipa: "mɛ̃ː dʒʊt̪ːiː xəɾiːd̪d̪aː ɦãː"
+        bases: [{ word: "ਖ਼ਰੀਦਦਾ", ref: "pa-1178" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-5510"
+    target: "ਚੱਪਲ"
+    target_scripts: { shahmukhi: "چپّل" }
+    reading: "cappal"
+    ipa: "tʃəpːəl"
+    phonetic: "[tʃəpːəl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚੱਪਲ ਛੋਟੀ ਹੈ।"
+        reading: "cappal choṭī hai."
+        ipa: "tʃəpːəl tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਨੂੰ ਚੱਪਲ ਚਾਹੀਦੀ ਹੈ।"
+        reading: "mainūṁ cappal cāhīdī hai."
+        ipa: "mɛːnũː tʃəpːəl tʃaːɦiːd̪iː ɦɛː"
+        bases: [{ word: "ਚਾਹੀਦੀ", ref: "pa-1030" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5511"
+    target: "ਟੋਪੀ"
+    target_scripts: { shahmukhi: "ٹوپی" }
+    reading: "ṭopī"
+    ipa: "ʈoːpiː"
+    phonetic: "[ʈoːpiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਟੋਪੀ ਕਾਲ਼ੀ ਹੈ।"
+        reading: "ṭopī kāḷī hai."
+        ipa: "ʈoːpiː kaːɭiː ɦɛː"
+        bases: [{ word: "ਕਾਲ਼ੀ", ref: "pa-0044" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਚਾ ਟੋਪੀ ਪਹਿਨਦਾ ਹੈ।"
+        reading: "baccā ṭopī pahindā hai."
+        ipa: "bətʃːaː ʈoːpiː pɛː˥nd̪aː ɦɛː"
+        bases: [{ word: "ਪਹਿਨਦਾ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5512"
+    target: "ਰੁਮਾਲ"
+    target_scripts: { shahmukhi: "رومال" }
+    reading: "rumāl"
+    ipa: "ɾʊmaːl"
+    phonetic: "[ɾʊmäːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਰੁਮਾਲ ਚਿੱਟਾ ਹੈ।"
+        reading: "rumāl ciṭṭā hai."
+        ipa: "ɾʊmaːl tʃɪʈːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਜੇਬ ਵਿੱਚ ਰੁਮਾਲ ਹੈ।"
+        reading: "merī jeb vicc rumāl hai."
+        ipa: "meːɾiː dʒeːb ʋɪtʃː ɾʊmaːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5513"
+    target: "ਲੁੰਗੀ"
+    target_scripts: { shahmukhi: "لنگی" }
+    reading: "luṅgī"
+    ipa: "lʊŋɡiː"
+    phonetic: "[lʊŋɡiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਲੁੰਗੀ ਹਰੀ ਹੈ।"
+        reading: "luṅgī harī hai."
+        ipa: "lʊŋɡiː ɦəɾiː ɦɛː"
+        bases: [{ word: "ਹਰੀ", ref: "pa-5522" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕਿਸਾਨ ਲੁੰਗੀ ਪਹਿਨਦਾ ਹੈ।"
+        reading: "kisān luṅgī pahindā hai."
+        ipa: "kɪsaːn lʊŋɡiː pɛː˥nd̪aː ɦɛː"
+        bases: [{ word: "ਪਹਿਨਦਾ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5514"
+    target: "ਚੂੜੀ"
+    reading: "cūṛī"
+    ipa: "tʃuːɽiː"
+    phonetic: "[tʃuːɽiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚੂੜੀ ਲਾਲ ਹੈ।"
+        reading: "cūṛī lāl hai."
+        ipa: "tʃuːɽiː laːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕੁੜੀ ਚੂੜੀਆਂ ਪਹਿਨਦੀ ਹੈ।"
+        reading: "kuṛī cūṛīāṁ pahindī hai."
+        ipa: "kʊɽiː tʃuːɽiːãː pɛː˥nd̪iː ɦɛː"
+        bases: [{ word: "ਚੂੜੀਆਂ", base: "ਚੂੜੀ", reading: "cūṛī" }, { word: "ਪਹਿਨਦੀ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5515"
+    target: "ਕੜਾ"
+    target_scripts: { shahmukhi: "کڑا" }
+    reading: "kaṛā"
+    ipa: "kəɽaː"
+    phonetic: "[kəɽäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਕੜਾ ਪੁਰਾਣਾ ਹੈ।"
+        reading: "merā kaṛā purāṇā hai."
+        ipa: "meːɾaː kəɽaː pʊɾaːɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕੜਾ ਪਿਤਾ ਦੇ ਹੱਥ ਵਿੱਚ ਹੈ।"
+        reading: "kaṛā pitā de hatth vicc hai."
+        ipa: "kəɽaː pɪt̪aː d̪eː ɦət̪ʰː ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5516"
+    target: "ਜੇਬ"
+    target_scripts: { shahmukhi: "جیب" }
+    reading: "jeb"
+    ipa: "dʒeːb"
+    phonetic: "[dʒeːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਜੇਬ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "merī jeb k͟hālī hai."
+        ipa: "meːɾiː dʒeːb xaːliː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਜੇਬ ਵਿੱਚ ਪੈਸੇ ਹਨ।"
+        reading: "merī jeb vicc paise han."
+        ipa: "meːɾiː dʒeːb ʋɪtʃː pɛːseː ɦən"
+        bases: [{ word: "ਪੈਸੇ", ref: "pa-4302" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5517"
+    target: "ਪੇਟੀ"
+    target_scripts: { shahmukhi: "پیٹی" }
+    reading: "peṭī"
+    ipa: "peːʈiː"
+    phonetic: "[peːʈiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪੇਟੀ ਭੂਰੀ ਹੈ।"
+        reading: "peṭī bhūrī hai."
+        ipa: "peːʈiː puː˥˩ɾiː ɦɛː"
+        bases: [{ word: "ਭੂਰੀ", ref: "pa-0052" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਪੇਟੀ ਲੰਮੀ ਹੈ।"
+        reading: "merī peṭī lammī hai."
+        ipa: "meːɾiː peːʈiː ləmːiː ɦɛː"
+        bases: [{ word: "ਲੰਮੀ", ref: "pa-1105" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5518"
+    target: "ਕੱਪੜਾ"
+    target_scripts: { shahmukhi: "کپّڑا" }
+    reading: "kappaṛā"
+    ipa: "kəpːəɽaː"
+    phonetic: "[kəpːəɽäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕੱਪੜਾ ਨਵਾਂ ਹੈ।"
+        reading: "kappaṛā navāṁ hai."
+        ipa: "kəpːəɽaː nəʋãː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਬਾਜ਼ਾਰ ਤੋਂ ਕੱਪੜਾ ਖ਼ਰੀਦਦਾ ਹਾਂ।"
+        reading: "maiṁ bāzār toṁ kappaṛā k͟harīddā hāṁ."
+        ipa: "mɛ̃ː baːzaːɾ t̪õː kəpːəɽaː xəɾiːd̪d̪aː ɦãː"
+        bases: [{ word: "ਖ਼ਰੀਦਦਾ", ref: "pa-1178" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - ref: "pa-0040"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5520"
+    target: "ਰੰਗ"
+    target_scripts: { shahmukhi: "رَن٘گ" }
+    reading: "raṅg"
+    ipa: "ɾəŋɡ"
+    phonetic: "[ɾəŋɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਕਿਹੜਾ ਰੰਗ ਹੈ?"
+        reading: "ih kihṛā raṅg hai?"
+        ipa: "eː˥ keː˥ɽaː ɾəŋɡ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਨੂੰ ਇਹ ਰੰਗ ਪਸੰਦ ਹੈ।"
+        reading: "mainūṁ ih raṅg pasand hai."
+        ipa: "mɛːnũː eː˥ ɾəŋɡ pəsənd̪ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5521"
+    target: "ਲਾਲ"
+    target_scripts: { shahmukhi: "لال" }
+    reading: "lāl"
+    ipa: "laːl"
+    phonetic: "[läːl]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸੇਬ ਲਾਲ ਹੈ।"
+        reading: "seb lāl hai."
+        ipa: "seːb laːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਜੁੱਤੀ ਲਾਲ ਹੈ।"
+        reading: "merī juttī lāl hai."
+        ipa: "meːɾiː dʒʊt̪ːiː laːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5522"
+    target: "ਹਰਾ"
+    target_scripts: { shahmukhi: "ہَرا" }
+    reading: "harā"
+    ipa: "ɦəɾaː"
+    phonetic: "[ɦəɾäː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪੱਤਾ ਹਰਾ ਹੈ।"
+        reading: "pattā harā hai."
+        ipa: "pət̪ːaː ɦəɾaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਸੇਬ ਹਰਾ ਹੈ।"
+        reading: "ih seb harā hai."
+        ipa: "eː˥ seːb ɦəɾaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5523"
+    target: "ਨੀਲਾ"
+    target_scripts: { shahmukhi: "نیلا" }
+    reading: "nīlā"
+    ipa: "niːlaː"
+    phonetic: "[niːläː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਕੁੜਤਾ ਨੀਲਾ ਹੈ।"
+        reading: "merā kuṛtā nīlā hai."
+        ipa: "meːɾaː kʊɽt̪aː niːlaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਨੀਲਾ ਰੰਗ ਸੋਹਣਾ ਹੈ।"
+        reading: "nīlā raṅg sohṇā hai."
+        ipa: "niːlaː ɾəŋɡ soː˥ɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5524"
+    target: "ਪੀਲ਼ਾ"
+    alt_target: ["ਪੀਲਾ"]
+    reading: "pīḷā"
+    ipa: "piːɭaː"
+    phonetic: "[piːɭäː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕੇਲਾ ਪੀਲ਼ਾ ਹੈ।"
+        reading: "kelā pīḷā hai."
+        ipa: "keːlaː piːɭaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਨਿੰਬੂ ਪੀਲ਼ਾ ਹੈ।"
+        reading: "nimbū pīḷā hai."
+        ipa: "nɪmbuː piːɭaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5525"
+    target: "ਚਿੱਟਾ"
+    target_scripts: { shahmukhi: "چِٹّا" }
+    reading: "ciṭṭā"
+    ipa: "tʃɪʈːaː"
+    phonetic: "[tʃɪʈːäː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਦੁੱਧ ਚਿੱਟਾ ਹੈ।"
+        reading: "duddh ciṭṭā hai."
+        ipa: "d̪ʊ˥d̪ː tʃɪʈːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਪੱਗ ਚਿੱਟੀ ਹੈ।"
+        reading: "merī pagg ciṭṭī hai."
+        ipa: "meːɾiː pəɡː tʃɪʈːiː ɦɛː"
+        bases: [{ word: "ਚਿੱਟੀ", base: "ਚਿੱਟਾ", reading: "ciṭṭā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5526"
+    target: "ਗੁਲਾਬੀ"
+    target_scripts: { shahmukhi: "گلابی" }
+    reading: "gulābī"
+    ipa: "ɡʊlaːbiː"
+    phonetic: "[ɡʊläːbiː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਸੂਟ ਗੁਲਾਬੀ ਹੈ।"
+        reading: "ih sūṭ gulābī hai."
+        ipa: "eː˥ suːʈ ɡʊlaːbiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕੁੜੀ ਦੀ ਚੁੰਨੀ ਗੁਲਾਬੀ ਹੈ।"
+        reading: "kuṛī dī cunnī gulābī hai."
+        ipa: "kʊɽiː d̪iː tʃʊnːiː ɡʊlaːbiː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0044"
+    notes: [{ id: "n1", kind: "note" }]
+  - ref: "pa-0052"
+    notes: [{ id: "n1", kind: "note" }]

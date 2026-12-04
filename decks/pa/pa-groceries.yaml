@@ -1,0 +1,248 @@
+# Punjabi wave 4a (groceries). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-4200"
+    target: "ਬਾਜ਼ਾਰ"
+    target_scripts: { shahmukhi: "بازار" }
+    reading: "bāzār"
+    ipa: "baːzaːɾ"
+    phonetic: "[bäːzäːɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ bāzār jāṁdā hāṁ."
+        ipa: "mɛ̃ː baːzaːɾ dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਬਾਜ਼ਾਰ ਪਿੰਡ ਤੋਂ ਦੂਰ ਹੈ।"
+        reading: "bāzār piṇḍ toṁ dūr hai."
+        ipa: "baːzaːɾ pɪɳɖ t̪õː d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4201"
+    target: "ਥੈਲਾ"
+    reading: "thailā"
+    ipa: "t̪ʰɛːlaː"
+    phonetic: "[t̪ʰɛːläː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਥੈਲਾ ਵੱਡਾ ਹੈ।"
+        reading: "merā thailā vaḍḍā hai."
+        ipa: "meːɾaː t̪ʰɛːlaː ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਥੈਲੇ ਵਿੱਚ ਸਬਜ਼ੀ ਹੈ।"
+        reading: "thaile vicc sabzī hai."
+        ipa: "t̪ʰɛːleː ʋɪtʃː səbziː ɦɛː"
+        bases: [{ word: "ਥੈਲੇ", base: "ਥੈਲਾ", reading: "thailā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4202"
+    target: "ਡੱਬਾ"
+    reading: "ḍabbā"
+    ipa: "ɖəbːaː"
+    phonetic: "[ɖəbːäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਡੱਬੇ ਵਿੱਚ ਬਿਸਕੁਟ ਹਨ।"
+        reading: "ḍabbe vicc biskuṭ han."
+        ipa: "ɖəbːeː ʋɪtʃː bɪskʊʈ ɦən"
+        bases: [{ word: "ਡੱਬੇ", base: "ਡੱਬਾ", reading: "ḍabbā" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਇਹ ਡੱਬਾ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "ih ḍabbā k͟hālī hai."
+        ipa: "eː˥ ɖəbːaː xaːliː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4203"
+    target: "ਬੋਤਲ"
+    target_scripts: { shahmukhi: "بوتل" }
+    reading: "botal"
+    ipa: "boːt̪əl"
+    phonetic: "[boːt̪əl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬੋਤਲ ਵਿੱਚ ਪਾਣੀ ਹੈ।"
+        reading: "botal vicc pāṇī hai."
+        ipa: "boːt̪əl ʋɪtʃː paːɳiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਬੋਤਲ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "ih botal k͟hālī hai."
+        ipa: "eː˥ boːt̪əl xaːliː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4204"
+    target: "ਚੀਜ਼"
+    target_scripts: { shahmukhi: "چیز" }
+    reading: "cīz"
+    ipa: "tʃiːz"
+    phonetic: "[tʃiːz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਚੀਜ਼ ਸਸਤੀ ਹੈ।"
+        reading: "ih cīz sastī hai."
+        ipa: "eː˥ tʃiːz səst̪iː ɦɛː"
+        bases: [{ word: "ਸਸਤੀ", ref: "pa-1122" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬਾਜ਼ਾਰ ਵਿੱਚ ਬਹੁਤ ਚੀਜ਼ਾਂ ਹਨ।"
+        reading: "bāzār vicc bahut cīzāṁ han."
+        ipa: "baːzaːɾ ʋɪtʃː bɔː˥t̪ tʃiːzãː ɦən"
+        bases: [{ word: "ਚੀਜ਼ਾਂ", base: "ਚੀਜ਼", reading: "cīz" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4205"
+    target: "ਸੂਚੀ"
+    target_scripts: { shahmukhi: "سوچی" }
+    reading: "sūcī"
+    ipa: "suːtʃiː"
+    phonetic: "[suːtʃiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਸੂਚੀ ਲਿਖਦਾ ਹਾਂ।"
+        reading: "maiṁ sūcī likhdā hāṁ."
+        ipa: "mɛ̃ː suːtʃiː lɪkʰd̪aː ɦãː"
+        bases: [{ word: "ਲਿਖਦਾ", ref: "pa-1036" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਸੂਚੀ ਵਿੱਚ ਆਟਾ ਹੈ।"
+        reading: "sūcī vicc āṭā hai."
+        ipa: "suːtʃiː ʋɪtʃː aːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4206"
+    target: "ਮਾਲ"
+    target_scripts: { shahmukhi: "مال" }
+    reading: "māl"
+    ipa: "maːl"
+    phonetic: "[mäːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮਾਲ ਚੰਗਾ ਹੈ।"
+        reading: "ih māl caṅgā hai."
+        ipa: "eː˥ maːl tʃəŋɡaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਦੁਕਾਨ ਵਿੱਚ ਬਹੁਤ ਮਾਲ ਹੈ।"
+        reading: "dukān vicc bahut māl hai."
+        ipa: "d̪ʊkaːn ʋɪtʃː bɔː˥t̪ maːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4207"
+    target: "ਸਾਮਾਨ"
+    target_scripts: { shahmukhi: "سَامَان" }
+    reading: "sāmān"
+    ipa: "saːmaːn"
+    phonetic: "[säːmäːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਸਾਮਾਨ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "merā sāmān ghar vicc hai."
+        ipa: "meːɾaː saːmaːn kə˥˩ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਸਾਮਾਨ ਭਾਰਾ ਹੈ।"
+        reading: "ih sāmān bhārā hai."
+        ipa: "eː˥ saːmaːn paː˥˩ɾaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4208"
+    target: "ਬਟੂਆ"
+    target_scripts: { shahmukhi: "بٹوا" }
+    reading: "baṭūā"
+    ipa: "bəʈuːaː"
+    phonetic: "[bəʈuːäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਬਟੂਆ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "merā baṭūā k͟hālī hai."
+        ipa: "meːɾaː bəʈuːaː xaːliː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਬਟੂਆ ਨਵਾਂ ਹੈ।"
+        reading: "ih baṭūā navāṁ hai."
+        ipa: "eː˥ bəʈuːaː nəʋãː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4209"
+    target: "ਭਾਂਡਾ"
+    target_scripts: { shahmukhi: "بھانڈا" }
+    reading: "bhāṁḍā"
+    ipa: "paː˥˩ɳɖaː"
+    phonetic: "[päː˥˩ɳɖäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਭਾਂਡਾ ਸਾਫ਼ ਹੈ।"
+        reading: "ih bhāṁḍā sāf hai."
+        ipa: "eː˥ paː˥˩ɳɖaː saːf ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮਾਂ ਭਾਂਡੇ ਧੋਂਦੀ ਹੈ।"
+        reading: "māṁ bhāṁḍe dhoṁdī hai."
+        ipa: "mãː paː˥˩ɳɖeː t̪oː˥˩nd̪iː ɦɛː"
+        bases: [{ word: "ਭਾਂਡੇ", base: "ਭਾਂਡਾ", reading: "bhāṁḍā" }, { word: "ਧੋਂਦੀ", ref: "pa-1176" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4210"
+    target: "ਹਲਵਾਈ"
+    target_scripts: { shahmukhi: "ہلوائی" }
+    reading: "halvāī"
+    ipa: "ɦəlʋaːiː"
+    phonetic: "[ɦəlʋäːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹਲਵਾਈ ਜਲੇਬੀ ਬਣਾਉਂਦਾ ਹੈ।"
+        reading: "halvāī jalebī baṇāuṁdā hai."
+        ipa: "ɦəlʋaːiː dʒəleːbiː bəɳaːʊnd̪aː ɦɛː"
+        bases: [{ word: "ਬਣਾਉਂਦਾ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਹਲਵਾਈ ਦੀ ਦੁਕਾਨ ਪਿੰਡ ਵਿੱਚ ਹੈ।"
+        reading: "halvāī dī dukān piṇḍ vicc hai."
+        ipa: "ɦəlʋaːiː d̪iː d̪ʊkaːn pɪɳɖ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4211"
+    target: "ਸੌਦਾ"
+    target_scripts: { shahmukhi: "سودا" }
+    reading: "saudā"
+    ipa: "sɔːd̪aː"
+    phonetic: "[sɔːd̪äː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਬਾਜ਼ਾਰ ਤੋਂ ਸੌਦਾ ਲੈਂਦਾ ਹਾਂ।"
+        reading: "maiṁ bāzār toṁ saudā laiṁdā hāṁ."
+        ipa: "mɛ̃ː baːzaːɾ t̪õː sɔːd̪aː lɛːnd̪aː ɦãː"
+        bases: [{ word: "ਲੈਂਦਾ", ref: "pa-1022" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਸੌਦਾ ਥੈਲੇ ਵਿੱਚ ਹੈ।"
+        reading: "saudā thaile vicc hai."
+        ipa: "sɔːd̪aː t̪ʰɛːleː ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਥੈਲੇ", ref: "pa-4201" }, { word: "ਹੈ", ref: "pa-1016" }]

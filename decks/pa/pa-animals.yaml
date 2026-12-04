@@ -1,0 +1,537 @@
+# Punjabi wave 4b (animals). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-animals"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-5600"
+    target: "ਕੁੱਤਾ"
+    target_scripts: { shahmukhi: "کُتّا" }
+    reading: "kuttā"
+    ipa: "kʊt̪ːaː"
+    phonetic: "[kʊt̪ːäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕੁੱਤਾ ਘਰ ਦੇ ਬਾਹਰ ਹੈ।"
+        reading: "kuttā ghar de bāhr hai."
+        ipa: "kʊt̪ːaː kə˥˩ɾ d̪eː baː˥ɾ ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰਾ ਕੁੱਤਾ ਕਾਲ਼ਾ ਹੈ।"
+        reading: "merā kuttā kāḷā hai."
+        ipa: "meːɾaː kʊt̪ːaː kaːɭaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5601"
+    target: "ਬਿੱਲੀ"
+    target_scripts: { shahmukhi: "بِلّی" }
+    reading: "billī"
+    ipa: "bɪlːiː"
+    phonetic: "[bɪlːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬਿੱਲੀ ਦੁੱਧ ਪੀਂਦੀ ਹੈ।"
+        reading: "billī duddh pīṁdī hai."
+        ipa: "bɪlːiː d̪ʊ˥d̪ː piːnd̪iː ɦɛː"
+        bases: [{ word: "ਪੀਂਦੀ", ref: "pa-1020" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੇਰੀ ਬਿੱਲੀ ਛੋਟੀ ਹੈ।"
+        reading: "merī billī choṭī hai."
+        ipa: "meːɾiː bɪlːiː tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5602"
+    target: "ਗਾਂ"
+    target_scripts: { shahmukhi: "گاں" }
+    reading: "gāṁ"
+    ipa: "ɡãː"
+    phonetic: "[ɡä̃ː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਗਾਂ ਦੁੱਧ ਦਿੰਦੀ ਹੈ।"
+        reading: "gāṁ duddh dindī hai."
+        ipa: "ɡãː d̪ʊ˥d̪ː d̪ɪnd̪iː ɦɛː"
+        bases: [{ word: "ਦਿੰਦੀ", ref: "pa-1021" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਗਾਂ ਖੇਤ ਵਿੱਚ ਹੈ।"
+        reading: "gāṁ khet vicc hai."
+        ipa: "ɡãː kʰeːt̪ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5603"
+    target: "ਮੱਝ"
+    target_scripts: { shahmukhi: "مجھ" }
+    reading: "majjh"
+    ipa: "mə˥dʒː"
+    phonetic: "[mə˥dʒː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੱਝ ਦੁੱਧ ਦਿੰਦੀ ਹੈ।"
+        reading: "majjh duddh dindī hai."
+        ipa: "mə˥dʒː d̪ʊ˥d̪ː d̪ɪnd̪iː ɦɛː"
+        bases: [{ word: "ਦਿੰਦੀ", ref: "pa-1021" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੱਝ ਕਾਲ਼ੀ ਹੈ।"
+        reading: "majjh kāḷī hai."
+        ipa: "mə˥dʒː kaːɭiː ɦɛː"
+        bases: [{ word: "ਕਾਲ਼ੀ", ref: "pa-0044" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5604"
+    target: "ਊਠ"
+    target_scripts: { shahmukhi: "اُوٹھ" }
+    reading: "ūṭh"
+    ipa: "uːʈʰ"
+    phonetic: "[uːʈʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਊਠ ਮਾਰੂਥਲ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+        reading: "ūṭh mārūthal vicc rahindā hai."
+        ipa: "uːʈʰ maːɾuːt̪ʰəl ʋɪtʃː ɾɛː˥nd̪aː ɦɛː"
+        bases: [{ word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਊਠ ਬਹੁਤ ਉੱਚਾ ਹੈ।"
+        reading: "ūṭh bahut uccā hai."
+        ipa: "uːʈʰ bɔː˥t̪ ʊtʃːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5605"
+    target: "ਬੱਕਰੀ"
+    target_scripts: { shahmukhi: "بَکّری" }
+    reading: "bakkarī"
+    ipa: "bəkːəɾiː"
+    phonetic: "[bəkːəɾiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬੱਕਰੀ ਛੋਟੀ ਹੈ।"
+        reading: "bakkarī choṭī hai."
+        ipa: "bəkːəɾiː tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਕਰੀ ਦਾ ਦੁੱਧ ਚੰਗਾ ਹੈ।"
+        reading: "bakkarī dā duddh caṅgā hai."
+        ipa: "bəkːəɾiː d̪aː d̪ʊ˥d̪ː tʃəŋɡaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5606"
+    target: "ਭੇਡ"
+    target_scripts: { shahmukhi: "بھیڈ" }
+    reading: "bheḍ"
+    ipa: "peː˥˩ɖ"
+    phonetic: "[peː˥˩ɖ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਭੇਡ ਚਿੱਟੀ ਹੈ।"
+        reading: "bheḍ ciṭṭī hai."
+        ipa: "peː˥˩ɖ tʃɪʈːiː ɦɛː"
+        bases: [{ word: "ਚਿੱਟੀ", ref: "pa-5525" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਭੇਡਾਂ ਹਨ।"
+        reading: "piṇḍ vicc bheḍāṁ han."
+        ipa: "pɪɳɖ ʋɪtʃː peː˥˩ɖãː ɦən"
+        bases: [{ word: "ਭੇਡਾਂ", base: "ਭੇਡ", reading: "bheḍ" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5607"
+    target: "ਸੂਰ"
+    target_scripts: { shahmukhi: "سُور" }
+    reading: "sūr"
+    ipa: "suːɾ"
+    phonetic: "[suːɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸੂਰ ਮੋਟਾ ਹੈ।"
+        reading: "sūr moṭā hai."
+        ipa: "suːɾ moːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸੂਰ ਖੇਤ ਵਿੱਚ ਹੈ।"
+        reading: "sūr khet vicc hai."
+        ipa: "suːɾ kʰeːt̪ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0045"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5609"
+    target: "ਕਬੂਤਰ"
+    target_scripts: { shahmukhi: "کبوتر" }
+    reading: "kabūtar"
+    ipa: "kəbuːt̪əɾ"
+    phonetic: "[kəbuːt̪əɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਕਬੂਤਰ ਛੱਤ ਉੱਤੇ ਹੈ।"
+        reading: "kabūtar chatt utte hai."
+        ipa: "kəbuːt̪əɾ tʃʰət̪ː ʊt̪ːeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕਬੂਤਰ ਚਿੱਟਾ ਹੈ।"
+        reading: "kabūtar ciṭṭā hai."
+        ipa: "kəbuːt̪əɾ tʃɪʈːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5610"
+    target: "ਤੋਤਾ"
+    target_scripts: { shahmukhi: "طوطا" }
+    reading: "totā"
+    ipa: "t̪oːt̪aː"
+    phonetic: "[t̪oːt̪äː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਤੋਤਾ ਹਰਾ ਹੈ।"
+        reading: "totā harā hai."
+        ipa: "t̪oːt̪aː ɦəɾaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਤੋਤਾ ਬੋਲਦਾ ਹੈ।"
+        reading: "totā boldā hai."
+        ipa: "t̪oːt̪aː boːld̪aː ɦɛː"
+        bases: [{ word: "ਬੋਲਦਾ", ref: "pa-1025" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5611"
+    target: "ਚਿੜੀ"
+    reading: "ciṛī"
+    ipa: "tʃɪɽiː"
+    phonetic: "[tʃɪɽiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚਿੜੀ ਛੋਟੀ ਹੈ।"
+        reading: "ciṛī choṭī hai."
+        ipa: "tʃɪɽiː tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਚਿੜੀ ਛੱਤ ਉੱਤੇ ਹੈ।"
+        reading: "ciṛī chatt utte hai."
+        ipa: "tʃɪɽiː tʃʰət̪ː ʊt̪ːeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0195"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5613"
+    target: "ਮੋਰ"
+    target_scripts: { shahmukhi: "مور" }
+    reading: "mor"
+    ipa: "moːɾ"
+    phonetic: "[moːɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੋਰ ਨੱਚਦਾ ਹੈ।"
+        reading: "mor naccdā hai."
+        ipa: "moːɾ nətʃːd̪aː ɦɛː"
+        bases: [{ word: "ਨੱਚਦਾ", ref: "pa-1043" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੋਰ ਸੋਹਣਾ ਹੈ।"
+        reading: "mor sohṇā hai."
+        ipa: "moːɾ soː˥ɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5614"
+    target: "ਸ਼ੇਰ"
+    target_scripts: { shahmukhi: "شیر" }
+    reading: "śer"
+    ipa: "ʃeːɾ"
+    phonetic: "[ʃeːɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸ਼ੇਰ ਜੰਗਲ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+        reading: "śer jaṅgal vicc rahindā hai."
+        ipa: "ʃeːɾ dʒəŋɡəl ʋɪtʃː ɾɛː˥nd̪aː ɦɛː"
+        bases: [{ word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸ਼ੇਰ ਤੇਜ਼ ਹੈ।"
+        reading: "śer tez hai."
+        ipa: "ʃeːɾ t̪eːz ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5615"
+    target: "ਬਾਘ"
+    target_scripts: { shahmukhi: "باگھ" }
+    reading: "bāgh"
+    ipa: "baː˥ɡ"
+    phonetic: "[bäː˥ɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬਾਘ ਜੰਗਲ ਵਿੱਚ ਹੈ।"
+        reading: "bāgh jaṅgal vicc hai."
+        ipa: "baː˥ɡ dʒəŋɡəl ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬਾਘ ਬਹੁਤ ਤੇਜ਼ ਹੈ।"
+        reading: "bāgh bahut tez hai."
+        ipa: "baː˥ɡ bɔː˥t̪ t̪eːz ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5616"
+    target: "ਹਾਥੀ"
+    target_scripts: { shahmukhi: "ہاتھی" }
+    reading: "hāthī"
+    ipa: "ɦaːt̪ʰiː"
+    phonetic: "[ɦäːt̪ʰiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹਾਥੀ ਬਹੁਤ ਵੱਡਾ ਹੈ।"
+        reading: "hāthī bahut vaḍḍā hai."
+        ipa: "ɦaːt̪ʰiː bɔː˥t̪ ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਹਾਥੀ ਪਾਣੀ ਪੀਂਦਾ ਹੈ।"
+        reading: "hāthī pāṇī pīṁdā hai."
+        ipa: "ɦaːt̪ʰiː paːɳiː piːnd̪aː ɦɛː"
+        bases: [{ word: "ਪੀਂਦਾ", ref: "pa-1020" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5617"
+    target: "ਬਾਂਦਰ"
+    target_scripts: { shahmukhi: "باندر" }
+    reading: "bāṁdar"
+    ipa: "baːnd̪əɾ"
+    phonetic: "[bäːn̪d̪əɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬਾਂਦਰ ਛੱਤ ਉੱਤੇ ਹੈ।"
+        reading: "bāṁdar chatt utte hai."
+        ipa: "baːnd̪əɾ tʃʰət̪ː ʊt̪ːeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬਾਂਦਰ ਭੱਜਦਾ ਹੈ।"
+        reading: "bāṁdar bhajjdā hai."
+        ipa: "baːnd̪əɾ pə˥˩dʒːd̪aː ɦɛː"
+        bases: [{ word: "ਭੱਜਦਾ", ref: "pa-0054" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5618"
+    target: "ਹਿਰਨ"
+    target_scripts: { shahmukhi: "ہِرن" }
+    reading: "hiran"
+    ipa: "ɦɪɾən"
+    phonetic: "[ɦɪɾən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹਿਰਨ ਤੇਜ਼ ਹੈ।"
+        reading: "hiran tez hai."
+        ipa: "ɦɪɾən t̪eːz ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਹਿਰਨ ਜੰਗਲ ਵਿੱਚ ਹੈ।"
+        reading: "hiran jaṅgal vicc hai."
+        ipa: "ɦɪɾən dʒəŋɡəl ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5619"
+    target: "ਲੂੰਬੜੀ"
+    target_scripts: { shahmukhi: "لمبڑی" }
+    reading: "lūmbṛī"
+    ipa: "luːmbɽiː"
+    phonetic: "[luːmbɽiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਲੂੰਬੜੀ ਭੂਰੀ ਹੈ।"
+        reading: "lūmbṛī bhūrī hai."
+        ipa: "luːmbɽiː puː˥˩ɾiː ɦɛː"
+        bases: [{ word: "ਭੂਰੀ", ref: "pa-0052" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਲੂੰਬੜੀ ਜੰਗਲ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।"
+        reading: "lūmbṛī jaṅgal vicc rahindī hai."
+        ipa: "luːmbɽiː dʒəŋɡəl ʋɪtʃː ɾɛː˥nd̪iː ɦɛː"
+        bases: [{ word: "ਰਹਿੰਦੀ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5620"
+    target: "ਖ਼ਰਗੋਸ਼"
+    target_scripts: { shahmukhi: "خرگوش" }
+    reading: "k͟hargoś"
+    ipa: "xəɾɡoːʃ"
+    phonetic: "[xəɾɡoːʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਖ਼ਰਗੋਸ਼ ਚਿੱਟਾ ਹੈ।"
+        reading: "k͟hargoś ciṭṭā hai."
+        ipa: "xəɾɡoːʃ tʃɪʈːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਖ਼ਰਗੋਸ਼ ਛੋਟਾ ਹੈ।"
+        reading: "k͟hargoś choṭā hai."
+        ipa: "xəɾɡoːʃ tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5621"
+    target: "ਚੂਹਾ"
+    target_scripts: { shahmukhi: "چوہا" }
+    reading: "cūhā"
+    ipa: "tʃuːɦaː"
+    phonetic: "[tʃuːɦäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਚੂਹਾ ਛੋਟਾ ਹੈ।"
+        reading: "cūhā choṭā hai."
+        ipa: "tʃuːɦaː tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਚੂਹਾ ਘਰ ਵਿੱਚ ਹੈ।"
+        reading: "cūhā ghar vicc hai."
+        ipa: "tʃuːɦaː kə˥˩ɾ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0034"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5623"
+    target: "ਡੱਡੂ"
+    target_scripts: { shahmukhi: "ڈَڈُّو" }
+    reading: "ḍaḍḍū"
+    ipa: "ɖəɖːuː"
+    phonetic: "[ɖəɖːuː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਡੱਡੂ ਨਦੀ ਦੇ ਕੋਲ ਹੈ।"
+        reading: "ḍaḍḍū nadī de kol hai."
+        ipa: "ɖəɖːuː nəd̪iː d̪eː koːl ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਡੱਡੂ ਹਰਾ ਹੈ।"
+        reading: "ḍaḍḍū harā hai."
+        ipa: "ɖəɖːuː ɦəɾaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - ref: "pa-0036"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-5625"
+    target: "ਮੱਖੀ"
+    target_scripts: { shahmukhi: "مَکّھی" }
+    reading: "makkhī"
+    ipa: "məkʰːiː"
+    phonetic: "[məkʰːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੱਖੀ ਛੋਟੀ ਹੈ।"
+        reading: "makkhī choṭī hai."
+        ipa: "məkʰːiː tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੱਖੀ ਕਮਰੇ ਵਿੱਚ ਹੈ।"
+        reading: "makkhī kamre vicc hai."
+        ipa: "məkʰːiː kəmɾeː ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਕਮਰੇ", ref: "pa-5228" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5626"
+    target: "ਮੱਛਰ"
+    target_scripts: { shahmukhi: "مچھر" }
+    reading: "macchar"
+    ipa: "mətʃʰːəɾ"
+    phonetic: "[mətʃʰːəɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੱਛਰ ਛੋਟਾ ਹੈ।"
+        reading: "macchar choṭā hai."
+        ipa: "mətʃʰːəɾ tʃʰoːʈaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕਮਰੇ ਵਿੱਚ ਮੱਛਰ ਹਨ।"
+        reading: "kamre vicc macchar han."
+        ipa: "kəmɾeː ʋɪtʃː mətʃʰːəɾ ɦən"
+        bases: [{ word: "ਕਮਰੇ", ref: "pa-5228" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-5627"
+    target: "ਤਿਤਲੀ"
+    target_scripts: { shahmukhi: "تِتلی" }
+    reading: "titlī"
+    ipa: "t̪ɪt̪liː"
+    phonetic: "[t̪ɪt̪liː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਤਿਤਲੀ ਸੋਹਣੀ ਹੈ।"
+        reading: "titlī sohṇī hai."
+        ipa: "t̪ɪt̪liː soː˥ɳiː ɦɛː"
+        bases: [{ word: "ਸੋਹਣੀ", ref: "pa-1114" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਤਿਤਲੀ ਬਾਗ਼ ਵਿੱਚ ਹੈ।"
+        reading: "titlī bāġ vicc hai."
+        ipa: "t̪ɪt̪liː baːɣ ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5628"
+    target: "ਜਾਨਵਰ"
+    target_scripts: { shahmukhi: "جانور" }
+    reading: "jānvar"
+    ipa: "dʒaːnʋəɾ"
+    phonetic: "[dʒäːnʋəɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਹਾਥੀ ਵੱਡਾ ਜਾਨਵਰ ਹੈ।"
+        reading: "hāthī vaḍḍā jānvar hai."
+        ipa: "ɦaːt̪ʰiː ʋəɖːaː dʒaːnʋəɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਬੱਚਾ ਜਾਨਵਰ ਨੂੰ ਦੇਖਦਾ ਹੈ।"
+        reading: "baccā jānvar nūṁ dekhdā hai."
+        ipa: "bətʃːaː dʒaːnʋəɾ nũː d̪eːkʰd̪aː ɦɛː"
+        bases: [{ word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-5629"
+    target: "ਪੰਛੀ"
+    target_scripts: { shahmukhi: "پنچھی" }
+    reading: "pañchī"
+    ipa: "pəɲtʃʰiː"
+    phonetic: "[pəɲtʃʰiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਤੋਤਾ ਇੱਕ ਪੰਛੀ ਹੈ।"
+        reading: "totā ikk pañchī hai."
+        ipa: "t̪oːt̪aː ɪkː pəɲtʃʰiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਪੰਛੀ ਛੱਤ ਉੱਤੇ ਹੈ।"
+        reading: "pañchī chatt utte hai."
+        ipa: "pəɲtʃʰiː tʃʰət̪ː ʊt̪ːeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]

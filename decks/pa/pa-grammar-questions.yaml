@@ -1,0 +1,128 @@
+# Punjabi wave 4a (unit questions). Each question word with a question and its answer. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-questions"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["question", "answer"]
+  entries:
+    - lemma: "ਕੀ"
+      key: "ki"
+      reading: "kī"
+      ipa: "kiː"
+      forms:
+        "question": "ਇਹ ਕੀ ਹੈ"
+        "answer": "ਇਹ ਸੇਬ ਹੈ"
+      readings:
+        "question": "ih kī hai"
+        "answer": "ih seb hai"
+      ipas:
+        "question": "eː˥ kiː ɦɛː"
+        "answer": "eː˥ seːb ɦɛː"
+    - lemma: "ਕੌਣ"
+      key: "kaun"
+      reading: "kauṇ"
+      ipa: "kɔːɳ"
+      forms:
+        "question": "ਇਹ ਕੌਣ ਹੈ"
+        "answer": "ਇਹ ਮੇਰਾ ਭਰਾ ਹੈ"
+      readings:
+        "question": "ih kauṇ hai"
+        "answer": "ih merā bharā hai"
+      ipas:
+        "question": "eː˥ kɔːɳ ɦɛː"
+        "answer": "eː˥ meːɾaː pə˥˩ɾaː ɦɛː"
+    - lemma: "ਕਿੱਥੇ"
+      key: "kitthe"
+      reading: "kitthe"
+      ipa: "kɪt̪ʰːeː"
+      forms:
+        "question": "ਬਾਜ਼ਾਰ ਕਿੱਥੇ ਹੈ"
+        "answer": "ਬਾਜ਼ਾਰ ਪਿੰਡ ਵਿੱਚ ਹੈ"
+      readings:
+        "question": "bāzār kitthe hai"
+        "answer": "bāzār piṇḍ vicc hai"
+      ipas:
+        "question": "baːzaːɾ kɪt̪ʰːeː ɦɛː"
+        "answer": "baːzaːɾ pɪɳɖ ʋɪtʃː ɦɛː"
+    - lemma: "ਕਦੋਂ"
+      key: "kado"
+      reading: "kadoṁ"
+      ipa: "kəd̪õː"
+      forms:
+        "question": "ਤੁਸੀਂ ਕਦੋਂ ਆਉਂਦੇ ਹੋ"
+        "answer": "ਮੈਂ ਸਵੇਰੇ ਆਉਂਦਾ ਹਾਂ"
+      readings:
+        "question": "tusīṁ kadoṁ āuṁde ho"
+        "answer": "maiṁ savere āuṁdā hāṁ"
+      ipas:
+        "question": "t̪ʊsĩː kəd̪õː aːʊnd̪eː ɦoː"
+        "answer": "mɛ̃ː səʋeːɾeː aːʊnd̪aː ɦãː"
+    - lemma: "ਕਿਉਂ"
+      key: "kiun"
+      reading: "kiuṁ"
+      ipa: "kɪʊ̃"
+      forms:
+        "question": "ਤੁਸੀਂ ਕਿਉਂ ਹੱਸਦੇ ਹੋ"
+        "answer": "ਮੈਂ ਖ਼ੁਸ਼ ਹਾਂ"
+      readings:
+        "question": "tusīṁ kiuṁ hassde ho"
+        "answer": "maiṁ k͟huś hāṁ"
+      ipas:
+        "question": "t̪ʊsĩː kɪʊ̃ ɦəsːd̪eː ɦoː"
+        "answer": "mɛ̃ː xʊʃ ɦãː"
+    - lemma: "ਕਿਵੇਂ"
+      key: "kiven"
+      reading: "kiveṁ"
+      ipa: "kɪʋẽː"
+      forms:
+        "question": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ"
+        "answer": "ਮੈਂ ਠੀਕ ਹਾਂ"
+      readings:
+        "question": "tusīṁ kiveṁ ho"
+        "answer": "maiṁ ṭhīk hāṁ"
+      ipas:
+        "question": "t̪ʊsĩː kɪʋẽː ɦoː"
+        "answer": "mɛ̃ː ʈʰiːk ɦãː"
+    - lemma: "ਕਿੰਨਾ"
+      key: "kinna"
+      reading: "kinnā"
+      ipa: "kɪnːaː"
+      forms:
+        "question": "ਕਿੰਨੇ ਆਂਡੇ ਹਨ"
+        "answer": "ਪੰਜ ਆਂਡੇ ਹਨ"
+      readings:
+        "question": "kinne āṁḍe han"
+        "answer": "pañj āṁḍe han"
+      ipas:
+        "question": "kɪnːeː aːɳɖeː ɦən"
+        "answer": "pəɲdʒ aːɳɖeː ɦən"
+    - lemma: "ਕਿਹੜਾ"
+      key: "kihra"
+      reading: "kihṛā"
+      ipa: "keː˥ɽaː"
+      forms:
+        "question": "ਇਹ ਕਿਹੜਾ ਫਲ ਹੈ"
+        "answer": "ਇਹ ਅੰਬ ਹੈ"
+      readings:
+        "question": "ih kihṛā phal hai"
+        "answer": "ih amb hai"
+      ipas:
+        "question": "eː˥ keː˥ɽaː pʰəl ɦɛː"
+        "answer": "eː˥ əmb ɦɛː"
+    - lemma: "ਕੀ (yes or no)"
+      key: "ki-yesno"
+      reading: "kī"
+      ipa: "kiː"
+      forms:
+        "question": "ਕੀ ਤੁਸੀਂ ਚਾਹ ਪੀਂਦੇ ਹੋ"
+        "answer": "ਹਾਂ, ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ"
+      readings:
+        "question": "kī tusīṁ cāh pīṁde ho"
+        "answer": "hāṁ, maiṁ cāh pīṁdā hāṁ"
+      ipas:
+        "question": "kiː t̪ʊsĩː tʃaː˥ piːnd̪eː ɦoː"
+        "answer": "ɦãː mɛ̃ː tʃaː˥ piːnd̪aː ɦãː"

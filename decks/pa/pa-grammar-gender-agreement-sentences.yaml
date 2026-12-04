@@ -1,0 +1,265 @@
+# Punjabi wave 3 (unit 26 (gender-agreement)). Sentences composed by the builder from words the path teaches, each checked against the unit's tables. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-gender-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3700"
+    target: "ਮੁੰਡਾ ਚੰਗਾ ਹੈ।"
+    reading: "muṇḍā caṅgā hai."
+    ipa: "mʊɳɖaː tʃəŋɡaː ɦɛː"
+    phonetic: "[mʊɳɖäː tʃəŋɡäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3701"
+    target: "ਕੁੜੀ ਚੰਗੀ ਹੈ।"
+    reading: "kuṛī caṅgī hai."
+    ipa: "kʊɽiː tʃəŋɡiː ɦɛː"
+    phonetic: "[kʊɽiː tʃəŋɡiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3702"
+    target: "ਮੁੰਡੇ ਚੰਗੇ ਹਨ।"
+    reading: "muṇḍe caṅge han."
+    ipa: "mʊɳɖeː tʃəŋɡeː ɦən"
+    phonetic: "[mʊɳɖeː tʃəŋɡeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਚੰਗੇ", ref: "pa-0006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3703"
+    target: "ਕੁੜੀਆਂ ਚੰਗੀਆਂ ਹਨ।"
+    reading: "kuṛīāṁ caṅgīāṁ han."
+    ipa: "kʊɽiːãː tʃəŋɡiːãː ɦən"
+    phonetic: "[kʊɽiːä̃ː tʃəŋɡiːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਚੰਗੀਆਂ", ref: "pa-0006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3704"
+    target: "ਮੇਰਾ ਭਰਾ ਵੱਡਾ ਹੈ।"
+    reading: "merā bharā vaḍḍā hai."
+    ipa: "meːɾaː pə˥˩ɾaː ʋəɖːaː ɦɛː"
+    phonetic: "[meːɾäː pə˥˩ɾäː ʋəɖːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3705"
+    target: "ਮੇਰੀ ਭੈਣ ਵੱਡੀ ਹੈ।"
+    reading: "merī bhaiṇ vaḍḍī hai."
+    ipa: "meːɾiː pɛː˥˩ɳ ʋəɖːiː ɦɛː"
+    phonetic: "[meːɾiː pɛː˥˩ɳ ʋəɖːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵੱਡੀ", ref: "pa-0008" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3706"
+    target: "ਮੇਰੇ ਭਰਾ ਛੋਟੇ ਹਨ।"
+    reading: "mere bharā choṭe han."
+    ipa: "meːɾeː pə˥˩ɾaː tʃʰoːʈeː ɦən"
+    phonetic: "[meːɾeː pə˥˩ɾäː tʃʰoːʈeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਛੋਟੇ", ref: "pa-0043" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3707"
+    target: "ਮੇਰੀਆਂ ਭੈਣਾਂ ਛੋਟੀਆਂ ਹਨ।"
+    reading: "merīāṁ bhaiṇāṁ choṭīāṁ han."
+    ipa: "meːɾiːãː pɛː˥˩ɳãː tʃʰoːʈiːãː ɦən"
+    phonetic: "[meːɾiːä̃ː pɛː˥˩ɳä̃ː tʃʰoːʈiːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੇਰੀਆਂ", ref: "pa-0084" }, { word: "ਭੈਣਾਂ", ref: "pa-0108" }, { word: "ਛੋਟੀਆਂ", ref: "pa-0043" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3708"
+    target: "ਚਾਹ ਗਰਮ ਹੈ।"
+    reading: "cāh garam hai."
+    ipa: "tʃaː˥ ɡəɾəm ɦɛː"
+    phonetic: "[tʃäː˥ ɡəɾəm ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3709"
+    target: "ਦੁੱਧ ਠੰਡਾ ਹੈ।"
+    reading: "duddh ṭhaṇḍā hai."
+    ipa: "d̪ʊ˥d̪ː ʈʰəɳɖaː ɦɛː"
+    phonetic: "[d̪ʊ˥d̪ː ʈʰəɳɖäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3710"
+    target: "ਮੁੰਡਾ ਖ਼ੁਸ਼ ਹੈ।"
+    reading: "muṇḍā k͟huś hai."
+    ipa: "mʊɳɖaː xʊʃ ɦɛː"
+    phonetic: "[mʊɳɖäː xʊʃ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3711"
+    target: "ਕੁੜੀ ਖ਼ੁਸ਼ ਹੈ।"
+    reading: "kuṛī k͟huś hai."
+    ipa: "kʊɽiː xʊʃ ɦɛː"
+    phonetic: "[kʊɽiː xʊʃ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3712"
+    target: "ਇਹ ਘਰ ਨਵਾਂ ਹੈ।"
+    reading: "ih ghar navāṁ hai."
+    ipa: "eː˥ kə˥˩ɾ nəʋãː ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɾ nəʋä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3713"
+    target: "ਇਹ ਕੁੜੀ ਨਵੀਂ ਹੈ।"
+    reading: "ih kuṛī navīṁ hai."
+    ipa: "eː˥ kʊɽiː nəʋĩː ɦɛː"
+    phonetic: "[eː˥ kʊɽiː nəʋĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਵੀਂ", ref: "pa-1111" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3714"
+    target: "ਮੈਂ ਚੰਗੇ ਮੁੰਡੇ ਨੂੰ ਜਾਣਦਾ ਹਾਂ।"
+    reading: "maiṁ caṅge muṇḍe nūṁ jāṇdā hāṁ."
+    ipa: "mɛ̃ː tʃəŋɡeː mʊɳɖeː nũː dʒaːɳd̪aː ɦãː"
+    phonetic: "[mɛ̃ː tʃəŋɡeː mʊɳɖeː nũː dʒäːɳd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-adjectives", "pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੇ", ref: "pa-0006" }, { word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਜਾਣਦਾ", ref: "pa-1028" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3715"
+    target: "ਮੈਂ ਚੰਗੀ ਕੁੜੀ ਨੂੰ ਜਾਣਦਾ ਹਾਂ।"
+    reading: "maiṁ caṅgī kuṛī nūṁ jāṇdā hāṁ."
+    ipa: "mɛ̃ː tʃəŋɡiː kʊɽiː nũː dʒaːɳd̪aː ɦãː"
+    phonetic: "[mɛ̃ː tʃəŋɡiː kʊɽiː nũː dʒäːɳd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਜਾਣਦਾ", ref: "pa-1028" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3716"
+    target: "ਮੈਂ ਪੁਰਾਣੇ ਘਰ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।"
+    reading: "maiṁ purāṇe ghar vicc rahindā hāṁ."
+    ipa: "mɛ̃ː pʊɾaːɳeː kə˥˩ɾ ʋɪtʃː ɾɛː˥nd̪aː ɦãː"
+    phonetic: "[mɛ̃ː pʊɾäːɳeː kə˥˩ɾ ʋɪtʃː ɾɛː˥n̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੁਰਾਣੇ", ref: "pa-1112" }, { word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3717"
+    target: "ਕਾਲ਼ਾ ਘੋੜਾ ਤੇਜ਼ ਹੈ।"
+    reading: "kāḷā ghoṛā tez hai."
+    ipa: "kaːɭaː koː˥˩ɽaː t̪eːz ɦɛː"
+    phonetic: "[käːɭäː koː˥˩ɽäː t̪eːz ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3718"
+    target: "ਕਾਲ਼ੇ ਘੋੜੇ ਤੇਜ਼ ਹਨ।"
+    reading: "kāḷe ghoṛe tez han."
+    ipa: "kaːɭeː koː˥˩ɽeː t̪eːz ɦən"
+    phonetic: "[käːɭeː koː˥˩ɽeː t̪eːz ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-adjectives", "pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਾਲ਼ੇ", ref: "pa-0044" }, { word: "ਘੋੜੇ", ref: "pa-0045" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-3719"
+    target: "ਕਾਲ਼ੀ ਮੱਛੀ ਛੋਟੀ ਹੈ।"
+    reading: "kāḷī macchī choṭī hai."
+    ipa: "kaːɭiː mətʃʰːiː tʃʰoːʈiː ɦɛː"
+    phonetic: "[käːɭiː mətʃʰːiː tʃʰoːʈiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਾਲ਼ੀ", ref: "pa-0044" }, { word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3720"
+    target: "ਉਹ ਸੋਹਣੀ ਕੁੜੀ ਹੈ।"
+    reading: "uh sohṇī kuṛī hai."
+    ipa: "oː˥ soː˥ɳiː kʊɽiː ɦɛː"
+    phonetic: "[oː˥ soː˥ɳiː kʊɽiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸੋਹਣੀ", ref: "pa-1114" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3721"
+    target: "ਇਹ ਸੋਹਣਾ ਪਿੰਡ ਹੈ।"
+    reading: "ih sohṇā piṇḍ hai."
+    ipa: "eː˥ soː˥ɳaː pɪɳɖ ɦɛː"
+    phonetic: "[eː˥ soː˥ɳäː pɪɳɖ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3722"
+    target: "ਇਹ ਗੱਲ ਸਹੀ ਹੈ।"
+    reading: "ih gall sahī hai."
+    ipa: "eː˥ ɡəlː səɦiː ɦɛː"
+    phonetic: "[eː˥ ɡəlː səɦiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3723"
+    target: "ਮੈਂ ਛੋਟਿਆਂ ਬੱਚਿਆਂ ਨਾਲ ਖੇਡਦਾ ਹਾਂ।"
+    reading: "maiṁ choṭiāṁ bacciāṁ nāl kheḍdā hāṁ."
+    ipa: "mɛ̃ː tʃʰoːʈɪãː bətʃːɪãː naːl kʰeːɖd̪aː ɦãː"
+    phonetic: "[mɛ̃ː tʃʰoːʈɪä̃ː bətʃːɪä̃ː näːl kʰeːɖd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-adjectives", "pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਛੋਟਿਆਂ", ref: "pa-0043" }, { word: "ਬੱਚਿਆਂ", ref: "pa-0132" }, { word: "ਖੇਡਦਾ", ref: "pa-1174" }, { word: "ਹਾਂ", ref: "pa-1016" }]

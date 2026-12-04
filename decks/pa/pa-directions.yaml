@@ -1,0 +1,210 @@
+# Punjabi wave 4a (directions). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-directions"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-4400"
+    target: "ਸੜਕ"
+    target_scripts: { shahmukhi: "سَڑَک" }
+    reading: "saṛak"
+    ipa: "səɽək"
+    phonetic: "[səɽək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਸੜਕ ਪਿੰਡ ਤੋਂ ਸ਼ਹਿਰ ਨੂੰ ਜਾਂਦੀ ਹੈ।"
+        reading: "saṛak piṇḍ toṁ śahir nūṁ jāṁdī hai."
+        ipa: "səɽək pɪɳɖ t̪õː ʃɛː˥ɾ nũː dʒaːnd̪iː ɦɛː"
+        bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਸੜਕ ਚੌੜੀ ਹੈ।"
+        reading: "ih saṛak cauṛī hai."
+        ipa: "eː˥ səɽək tʃɔːɽiː ɦɛː"
+        bases: [{ word: "ਚੌੜੀ", ref: "pa-1136" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4401"
+    target: "ਗਲ਼ੀ"
+    target_scripts: { shahmukhi: "گلی" }
+    alt_target: ["ਗਲੀ"]
+    reading: "gaḷī"
+    ipa: "ɡəɭiː"
+    phonetic: "[ɡəɭiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰਾ ਘਰ ਇਸ ਗਲ਼ੀ ਵਿੱਚ ਹੈ।"
+        reading: "merā ghar is gaḷī vicc hai."
+        ipa: "meːɾaː kə˥˩ɾ ɪs ɡəɭiː ʋɪtʃː ɦɛː"
+        bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਗਲ਼ੀ ਛੋਟੀ ਹੈ।"
+        reading: "gaḷī choṭī hai."
+        ipa: "ɡəɭiː tʃʰoːʈiː ɦɛː"
+        bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4402"
+    target: "ਪੁਲ"
+    target_scripts: { shahmukhi: "پُل" }
+    reading: "pul"
+    ipa: "pʊl"
+    phonetic: "[pʊl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪੁਲ ਸ਼ਹਿਰ ਦੇ ਨੇੜੇ ਹੈ।"
+        reading: "pul śahir de neṛe hai."
+        ipa: "pʊl ʃɛː˥ɾ d̪eː neːɽeː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਪੁਲ ਪੁਰਾਣਾ ਹੈ।"
+        reading: "ih pul purāṇā hai."
+        ipa: "eː˥ pʊl pʊɾaːɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4403"
+    target: "ਨਕਸ਼ਾ"
+    target_scripts: { shahmukhi: "نقشه" }
+    reading: "nakśā"
+    ipa: "nəkʃaː"
+    phonetic: "[nəkʃäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਨਕਸ਼ਾ ਹੈ।"
+        reading: "mere kol nakśā hai."
+        ipa: "meːɾeː koːl nəkʃaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਨਕਸ਼ਾ ਵੱਡਾ ਹੈ।"
+        reading: "nakśā vaḍḍā hai."
+        ipa: "nəkʃaː ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4404"
+    target: "ਰਸਤਾ"
+    target_scripts: { shahmukhi: "رستہ" }
+    reading: "rastā"
+    ipa: "ɾəst̪aː"
+    phonetic: "[ɾəst̪äː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਰਸਤਾ ਸਿੱਧਾ ਹੈ।"
+        reading: "ih rastā siddhā hai."
+        ipa: "eː˥ ɾəst̪aː sɪ˥d̪ːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਰਸਤਾ ਲੰਮਾ ਹੈ।"
+        reading: "rastā lammā hai."
+        ipa: "ɾəst̪aː ləmːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4405"
+    target: "ਫਿਰਨਾ"
+    target_scripts: { shahmukhi: "پِھرْنا" }
+    reading: "phirnā"
+    ipa: "pʰɪɾnaː"
+    phonetic: "[pʰɪɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੁੰਡਾ ਪਿੰਡ ਵਿੱਚ ਫਿਰਦਾ ਹੈ।"
+        reading: "muṇḍā piṇḍ vicc phirdā hai."
+        ipa: "mʊɳɖaː pɪɳɖ ʋɪtʃː pʰɪɾd̪aː ɦɛː"
+        bases: [{ word: "ਫਿਰਦਾ", base: "ਫਿਰਨਾ", reading: "phirnā" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਉਹ ਸ਼ਹਿਰ ਵਿੱਚ ਫਿਰਦੀ ਹੈ।"
+        reading: "uh śahir vicc phirdī hai."
+        ipa: "oː˥ ʃɛː˥ɾ ʋɪtʃː pʰɪɾd̪iː ɦɛː"
+        bases: [{ word: "ਫਿਰਦੀ", base: "ਫਿਰਨਾ", reading: "phirnā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4406"
+    target: "ਮੰਜ਼ਿਲ"
+    target_scripts: { shahmukhi: "منزل" }
+    reading: "maṁzil"
+    ipa: "mənzɪl"
+    phonetic: "[mənzɪl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੀ ਮੰਜ਼ਿਲ ਦੂਰ ਹੈ।"
+        reading: "merī maṁzil dūr hai."
+        ipa: "meːɾiː mənzɪl d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੰਜ਼ਿਲ ਨੇੜੇ ਹੈ।"
+        reading: "maṁzil neṛe hai."
+        ipa: "mənzɪl neːɽeː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4407"
+    target: "ਫ਼ਾਸਲਾ"
+    target_scripts: { shahmukhi: "فاصلہ" }
+    reading: "fāslā"
+    ipa: "faːslaː"
+    phonetic: "[fäːsläː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਤੇ ਸ਼ਹਿਰ ਦੇ ਵਿਚਕਾਰ ਫ਼ਾਸਲਾ ਹੈ।"
+        reading: "piṇḍ te śahir de vickār fāslā hai."
+        ipa: "pɪɳɖ t̪eː ʃɛː˥ɾ d̪eː ʋɪtʃkaːɾ faːslaː ɦɛː"
+        bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਫ਼ਾਸਲਾ ਜ਼ਿਆਦਾ ਹੈ।"
+        reading: "fāslā ziādā hai."
+        ipa: "faːslaː zɪaːd̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4408"
+    target: "ਮੀਲ"
+    target_scripts: { shahmukhi: "مِیل" }
+    reading: "mīl"
+    ipa: "miːl"
+    phonetic: "[miːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਿੰਡ ਇੱਕ ਮੀਲ ਦੂਰ ਹੈ।"
+        reading: "piṇḍ ikk mīl dūr hai."
+        ipa: "pɪɳɖ ɪkː miːl d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਸ਼ਹਿਰ ਪੰਜ ਮੀਲ ਦੂਰ ਹੈ।"
+        reading: "śahir pañj mīl dūr hai."
+        ipa: "ʃɛː˥ɾ pəɲdʒ miːl d̪uːɾ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4409"
+    target: "ਇਮਾਰਤ"
+    target_scripts: { shahmukhi: "امارت" }
+    reading: "imārat"
+    ipa: "ɪmaːɾət̪"
+    phonetic: "[ɪmäːɾət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਇਮਾਰਤ ਵੱਡੀ ਹੈ।"
+        reading: "ih imārat vaḍḍī hai."
+        ipa: "eː˥ ɪmaːɾət̪ ʋəɖːiː ɦɛː"
+        bases: [{ word: "ਵੱਡੀ", ref: "pa-0008" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਇਮਾਰਤ ਪੁਰਾਣੀ ਹੈ।"
+        reading: "ih imārat purāṇī hai."
+        ipa: "eː˥ ɪmaːɾət̪ pʊɾaːɳiː ɦɛː"
+        bases: [{ word: "ਪੁਰਾਣੀ", ref: "pa-1112" }, { word: "ਹੈ", ref: "pa-1016" }]

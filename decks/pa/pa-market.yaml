@@ -1,0 +1,166 @@
+# Punjabi wave 4a (market). Readings and IPA come from tools/transcribe.py, never by hand. Shahmukhi spellings are the dictionary's.
+schema: 1
+id: "pa-market"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-4300"
+    target: "ਮੁੱਲ"
+    target_scripts: { shahmukhi: "مُلّ" }
+    reading: "mull"
+    ipa: "mʊlː"
+    phonetic: "[mʊlː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਸ ਸੇਬ ਦਾ ਮੁੱਲ ਕੀ ਹੈ?"
+        reading: "is seb dā mull kī hai?"
+        ipa: "ɪs seːb d̪aː mʊlː kiː ɦɛː"
+        bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੁੱਲ ਘੱਟ ਹੈ।"
+        reading: "mull ghaṭṭ hai."
+        ipa: "mʊlː kə˥˩ʈː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4301"
+    target: "ਕੀਮਤ"
+    target_scripts: { shahmukhi: "قیمت" }
+    reading: "kīmat"
+    ipa: "kiːmət̪"
+    phonetic: "[kiːmət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਸ ਦੀ ਕੀਮਤ ਕੀ ਹੈ?"
+        reading: "is dī kīmat kī hai?"
+        ipa: "ɪs d̪iː kiːmət̪ kiː ɦɛː"
+        bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਕੀਮਤ ਜ਼ਿਆਦਾ ਹੈ।"
+        reading: "kīmat ziādā hai."
+        ipa: "kiːmət̪ zɪaːd̪aː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4302"
+    target: "ਪੈਸਾ"
+    target_scripts: { shahmukhi: "پیسہ" }
+    reading: "paisā"
+    ipa: "pɛːsaː"
+    phonetic: "[pɛːsäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਪੈਸੇ ਹਨ।"
+        reading: "mere kol paise han."
+        ipa: "meːɾeː koːl pɛːseː ɦən"
+        bases: [{ word: "ਪੈਸੇ", base: "ਪੈਸਾ", reading: "paisā" }, { word: "ਹਨ", ref: "pa-1016" }]
+      - target: "ਮੇਰੇ ਕੋਲ ਪੈਸਾ ਨਹੀਂ ਹੈ।"
+        reading: "mere kol paisā nahīṁ hai."
+        ipa: "meːɾeː koːl pɛːsaː nəɦĩː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4303"
+    target: "ਸਿੱਕਾ"
+    reading: "sikkā"
+    ipa: "sɪkːaː"
+    phonetic: "[sɪkːäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਇੱਕ ਸਿੱਕਾ ਹੈ।"
+        reading: "mere kol ikk sikkā hai."
+        ipa: "meːɾeː koːl ɪkː sɪkːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਸਿੱਕਾ ਪੁਰਾਣਾ ਹੈ।"
+        reading: "ih sikkā purāṇā hai."
+        ipa: "eː˥ sɪkːaː pʊɾaːɳaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4304"
+    target: "ਨਕਦ"
+    target_scripts: { shahmukhi: "نقد" }
+    reading: "nakad"
+    ipa: "nəkəd̪"
+    phonetic: "[nəkəd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਨਕਦ ਦਿੰਦਾ ਹਾਂ।"
+        reading: "maiṁ nakad dindā hāṁ."
+        ipa: "mɛ̃ː nəkəd̪ d̪ɪnd̪aː ɦãː"
+        bases: [{ word: "ਦਿੰਦਾ", ref: "pa-1021" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਮੇਰੇ ਕੋਲ ਨਕਦ ਨਹੀਂ ਹੈ।"
+        reading: "mere kol nakad nahīṁ hai."
+        ipa: "meːɾeː koːl nəkəd̪ nəɦĩː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4305"
+    target: "ਮੁਫ਼ਤ"
+    reading: "mufat"
+    ipa: "mʊfət̪"
+    phonetic: "[mʊfət̪]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਚਾਹ ਮੁਫ਼ਤ ਹੈ।"
+        reading: "ih cāh mufat hai."
+        ipa: "eː˥ tʃaː˥ mʊfət̪ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਪਾਣੀ ਮੁਫ਼ਤ ਹੈ।"
+        reading: "pāṇī mufat hai."
+        ipa: "paːɳiː mʊfət̪ ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4306"
+    target: "ਬਿਲ"
+    reading: "bil"
+    ipa: "bɪl"
+    phonetic: "[bɪl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬਿਲ ਕਿੰਨਾ ਹੈ?"
+        reading: "bil kinnā hai?"
+        ipa: "bɪl kɪnːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਬਿਲ ਦਿੰਦਾ ਹਾਂ।"
+        reading: "maiṁ bil dindā hāṁ."
+        ipa: "mɛ̃ː bɪl d̪ɪnd̪aː ɦãː"
+        bases: [{ word: "ਦਿੰਦਾ", ref: "pa-1021" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4307"
+    target: "ਰੁਪਈਆ"
+    target_scripts: { shahmukhi: "روپیہ" }
+    reading: "rupaīā"
+    ipa: "ɾʊpəiːaː"
+    phonetic: "[ɾʊpəiːäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਇੱਕ ਰੁਪਈਆ ਹੈ।"
+        reading: "mere kol ikk rupaīā hai."
+        ipa: "meːɾeː koːl ɪkː ɾʊpəiːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਪੰਜ ਰੁਪਏ ਦਾ ਹੈ।"
+        reading: "ih pañj rupae dā hai."
+        ipa: "eː˥ pəɲdʒ ɾʊpəeː d̪aː ɦɛː"
+        bases: [{ word: "ਰੁਪਏ", base: "ਰੁਪਈਆ", reading: "rupaīā" }, { word: "ਹੈ", ref: "pa-1016" }]

@@ -1,0 +1,26 @@
+schema: 1
+id: "pa-en-grammar-questions"
+kind: "layer"
+core: "pa-grammar-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Questions and their answers"
+description: "Each question word, with a short question and its answer. In Punjabi the question word stands where the answer will stand, and the word order does not change. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Questions and their answers"
+  slot_name: "part"
+  slots:
+    "question": "a question"
+    "answer": "an answer"
+  entries:
+    "ki": "what (ਕੀ (kī))"
+    "kaun": "who (ਕੌਣ (kauṇ))"
+    "kitthe": "where (ਕਿੱਥੇ (kitthe))"
+    "kado": "when (ਕਦੋਂ (kadoṁ))"
+    "kiun": "why (ਕਿਉਂ (kiuṁ))"
+    "kiven": "how (ਕਿਵੇਂ (kiveṁ))"
+    "kinna": "how much, how many (ਕਿੰਨਾ (kinnā))"
+    "kihra": "which (ਕਿਹੜਾ (kihṛā))"
+    "ki-yesno": "a yes or no question (ਕੀ (kī))"
+  notes: "The question word goes where the answer will go: ਇਹ ਕੀ ਹੈ (ih kī hai), what is this, is answered ਇਹ ਸੇਬ ਹੈ (ih seb hai), this is an apple. A yes or no question starts with ਕੀ (kī), and the voice rises at the end. ਕਿੰਨਾ (kinnā) and ਕਿਹੜਾ (kihṛā) agree with the noun they ask about, as ਚੰਗਾ (caṅgā) does."

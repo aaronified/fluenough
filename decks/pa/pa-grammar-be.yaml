@@ -1,0 +1,63 @@
+# Punjabi wave 3 (unit be). The present of ਹੋਣਾ (hoṇā), to be, for each person, and its negative with ਨਹੀਂ (nahīṁ). Forms follow the en.wiktionary entries for ਹਾਂ, ਹੈਂ, ਹੈ, ਹੋ and ਹਨ; readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-be"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["main", "tu", "oh", "asi", "tusi", "ohpl"]
+  entries:
+    - lemma: "ਹੋਣਾ"
+      key: "hona"
+      reading: "hoṇā"
+      ipa: "ɦoːɳaː"
+      forms:
+        "main": "ਹਾਂ"
+        "tu": "ਹੈਂ"
+        "oh": "ਹੈ"
+        "asi": "ਹਾਂ"
+        "tusi": "ਹੋ"
+        "ohpl": "ਹਨ"
+      readings:
+        "main": "hāṁ"
+        "tu": "haiṁ"
+        "oh": "hai"
+        "asi": "hāṁ"
+        "tusi": "ho"
+        "ohpl": "han"
+      ipas:
+        "main": "ɦãː"
+        "tu": "ɦɛ̃ː"
+        "oh": "ɦɛː"
+        "asi": "ɦãː"
+        "tusi": "ɦoː"
+        "ohpl": "ɦən"
+    - lemma: "ਹੋਣਾ (not)"
+      key: "hona-not"
+      reading: "hoṇā"
+      ipa: "ɦoːɳaː"
+      forms:
+        "main": "ਨਹੀਂ ਹਾਂ"
+        "tu": "ਨਹੀਂ ਹੈਂ"
+        "oh": "ਨਹੀਂ ਹੈ"
+        "asi": "ਨਹੀਂ ਹਾਂ"
+        "tusi": "ਨਹੀਂ ਹੋ"
+        "ohpl": "ਨਹੀਂ ਹਨ"
+      readings:
+        "main": "nahīṁ hāṁ"
+        "tu": "nahīṁ haiṁ"
+        "oh": "nahīṁ hai"
+        "asi": "nahīṁ hāṁ"
+        "tusi": "nahīṁ ho"
+        "ohpl": "nahīṁ han"
+      ipas:
+        "main": "nəɦĩː ɦãː"
+        "tu": "nəɦĩː ɦɛ̃ː"
+        "oh": "nəɦĩː ɦɛː"
+        "asi": "nəɦĩː ɦãː"
+        "tusi": "nəɦĩː ɦoː"
+        "ohpl": "nəɦĩː ɦən"

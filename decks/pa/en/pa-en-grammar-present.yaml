@@ -1,0 +1,37 @@
+schema: 1
+id: "pa-en-grammar-present"
+kind: "layer"
+core: "pa-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs: the present, for every person"
+description: "Every verb the course teaches, in the present for habits and general facts, for each person and for a man or a woman. The ending agrees with the person who acts (-ਦਾ (-dā) for a man, -ਦੀ (-dī) for a woman), and a separate word, a form of to be, follows it. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "person"
+  slots:
+    "main-m": "I, a man, in the present"
+    "main-f": "I, a woman, in the present"
+    "tu-m": "you (to a man, intimate), in the present"
+    "tu-f": "you (to a woman, intimate), in the present"
+    "oh-m": "he, in the present"
+    "oh-f": "she, in the present"
+    "asi-m": "we (men or a mixed group), in the present"
+    "asi-f": "we (women), in the present"
+    "tusi-m": "you (polite or many; men or a mixed group), in the present"
+    "tusi-f": "you (polite or many; women), in the present"
+    "ohpl-m": "they (men or a mixed group), in the present"
+    "ohpl-f": "they (women), in the present"
+rules:
+  "pa-rule-present-first":
+    name: "-ਦਾ (-dā)/-ਦੀ (-dī) ਹਾਂ (hāṁ): I, we"
+    explanation: "For I and we the verb is followed by {7}. With I, the stem takes {8} for a man and {9} for a woman: {1}, to do, gives {2} or {3}; {4}, to go, gives {5}. With we it takes {10} for men or a mixed group and {11} for women: {6}. The present says what you do as a habit, or what is generally true."
+  "pa-rule-present-second":
+    name: "-ਦਾ (-dā)/-ਦੀ (-dī) ਹੈਂ (haiṁ), -ਦੇ (-de) ਹੋ (ho): you"
+    explanation: "With {8}, the intimate you, the stem takes -ਦਾ (-dā) for a man and -ਦੀ (-dī) for a woman and is followed by {6}: {1}, to do, gives {2} or {3}. With {9}, the polite or plural you, it takes -ਦੇ (-de) for men or a mixed group and -ਦੀਆਂ (-dīāṁ) for women, followed by {7}: {4} or {5}."
+  "pa-rule-present-third":
+    name: "-ਦਾ (-dā)/-ਦੀ (-dī) ਹੈ (hai): he, she"
+    explanation: "For one person, he or she, the stem takes -ਦਾ (-dā) for a man and -ਦੀ (-dī) for a woman, followed by {4}: {1}, to do, gives {2} or {3}. The word {5}, he or she, is the same for both; the ending shows who it is."
+  "pa-rule-present-plural":
+    name: "-ਦੇ (-de)/-ਦੀਆਂ (-dīāṁ) ਹਨ (han): they"
+    explanation: "For more than one person, the stem takes -ਦੇ (-de) for men or a mixed group and -ਦੀਆਂ (-dīāṁ) for women, followed by {4}: {1}, to do, gives {2} or {3}. The word {5} is also used for one respected person."

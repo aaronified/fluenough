@@ -1,0 +1,163 @@
+# Punjabi wave 3 (unit postpositions). The postpositions as word cards. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-postpositions"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-3000"
+    target: "ਨੂੰ"
+    target_scripts: { shahmukhi: "نوں" }
+    reading: "nūṁ"
+    ipa: "nũː"
+    phonetic: "[nũː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਮੁੰਡੇ ਨੂੰ ਦੇਖਦਾ ਹਾਂ।"
+        reading: "maiṁ muṇḍe nūṁ dekhdā hāṁ."
+        ipa: "mɛ̃ː mʊɳɖeː nũː d̪eːkʰd̪aː ɦãː"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਸ਼ਹਿਰ ਨੂੰ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ śahir nūṁ jāṁdā hāṁ."
+        ipa: "mɛ̃ː ʃɛː˥ɾ nũː dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3001"
+    target: "ਵਿੱਚ"
+    target_scripts: { shahmukhi: "وچ" }
+    reading: "vicc"
+    ipa: "ʋɪtʃː"
+    phonetic: "[ʋɪtʃː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।"
+        reading: "maiṁ ghar vicc hāṁ."
+        ipa: "mɛ̃ː kə˥˩ɾ ʋɪtʃː ɦãː"
+        bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਪਿੰਡ ਵਿੱਚ ਇੱਕ ਦੁਕਾਨ ਹੈ।"
+        reading: "piṇḍ vicc ikk dukān hai."
+        ipa: "pɪɳɖ ʋɪtʃː ɪkː d̪ʊkaːn ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3002"
+    target: "ਤੋਂ"
+    target_scripts: { shahmukhi: "توں" }
+    reading: "toṁ"
+    ipa: "t̪õː"
+    phonetic: "[t̪õː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਪਿੰਡ ਤੋਂ ਆਉਂਦਾ ਹਾਂ।"
+        reading: "maiṁ piṇḍ toṁ āuṁdā hāṁ."
+        ipa: "mɛ̃ː pɪɳɖ t̪õː aːʊnd̪aː ɦãː"
+        bases: [{ word: "ਆਉਂਦਾ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਉਹ ਮੇਰੇ ਤੋਂ ਵੱਡਾ ਹੈ।"
+        reading: "uh mere toṁ vaḍḍā hai."
+        ipa: "oː˥ meːɾeː t̪õː ʋəɖːaː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3003"
+    target: "ਨਾਲ"
+    target_scripts: { shahmukhi: "نال" }
+    reading: "nāl"
+    ipa: "naːl"
+    phonetic: "[näːl]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਮਾਂ ਨਾਲ ਹਾਂ।"
+        reading: "maiṁ māṁ nāl hāṁ."
+        ipa: "mɛ̃ː mãː naːl ɦãː"
+        bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਦੋਸਤ ਨਾਲ ਜਾਂਦਾ ਹਾਂ।"
+        reading: "maiṁ dost nāl jāṁdā hāṁ."
+        ipa: "mɛ̃ː d̪oːst̪ naːl dʒaːnd̪aː ɦãː"
+        bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3004"
+    target: "ਉੱਤੇ"
+    target_scripts: { shahmukhi: "اتے" }
+    reading: "utte"
+    ipa: "ʊt̪ːeː"
+    phonetic: "[ʊt̪ːeː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਪਾਣੀ ਪੱਤੇ ਉੱਤੇ ਹੈ।"
+        reading: "pāṇī patte utte hai."
+        ipa: "paːɳiː pət̪ːeː ʊt̪ːeː ɦɛː"
+        bases: [{ word: "ਪੱਤੇ", ref: "pa-0032" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਘੋੜੇ ਉੱਤੇ ਹਾਂ।"
+        reading: "maiṁ ghoṛe utte hāṁ."
+        ipa: "mɛ̃ː koː˥˩ɽeː ʊt̪ːeː ɦãː"
+        bases: [{ word: "ਘੋੜੇ", ref: "pa-0045" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-3005"
+    target: "ਕੋਲ"
+    target_scripts: { shahmukhi: "کول" }
+    reading: "kol"
+    ipa: "koːl"
+    phonetic: "[koːl]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "usage" }]
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਪਾਣੀ ਹੈ।"
+        reading: "mere kol pāṇī hai."
+        ipa: "meːɾeː koːl paːɳiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਦਫ਼ਤਰ ਮੇਰੇ ਘਰ ਕੋਲ ਹੈ।"
+        reading: "daftar mere ghar kol hai."
+        ipa: "d̪əft̪əɾ meːɾeː kə˥˩ɾ koːl ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3006"
+    target: "ਦਾ"
+    target_scripts: { shahmukhi: "دا" }
+    reading: "dā"
+    ipa: "d̪aː"
+    phonetic: "[d̪äː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "behaviour" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਮੁੰਡੇ ਦਾ ਘਰ ਹੈ।"
+        reading: "ih muṇḍe dā ghar hai."
+        ipa: "eː˥ mʊɳɖeː d̪aː kə˥˩ɾ ɦɛː"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਮੁੰਡੇ ਦਾ ਭਰਾ ਹੈ।"
+        reading: "ih muṇḍe dā bharā hai."
+        ipa: "eː˥ mʊɳɖeː d̪aː pə˥˩ɾaː ɦɛː"
+        bases: [{ word: "ਮੁੰਡੇ", ref: "pa-1013" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-3007"
+    target: "ਲਈ"
+    target_scripts: { shahmukhi: "لئی" }
+    reading: "laī"
+    ipa: "ləiː"
+    phonetic: "[ləiː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਚਾਹ ਮਾਂ ਲਈ ਹੈ।"
+        reading: "ih cāh māṁ laī hai."
+        ipa: "eː˥ tʃaː˥ mãː ləiː ɦɛː"
+        bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਇਹ ਪਾਣੀ ਤੇਰੇ ਲਈ ਹੈ।"
+        reading: "ih pāṇī tere laī hai."
+        ipa: "eː˥ paːɳiː t̪eːɾeː ləiː ɦɛː"
+        bases: [{ word: "ਤੇਰੇ", ref: "pa-0087" }, { word: "ਹੈ", ref: "pa-1016" }]

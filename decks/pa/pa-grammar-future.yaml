@@ -1,0 +1,206 @@
+# Punjabi wave 4b (unit future). Every verb the path teaches, in the future for each person and for a man or a woman: the stem, a sound that depends on the person, and -ਗਾ, -ਗੀ, -ਗੇ or -ਗੀਆਂ. Forms follow the en.wiktionary pa-conj tables where they list the verb; the others follow the same pattern. Readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-future"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-0010"]
+  slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]
+  rows:
+    - word: "pa-0054"
+      forms: { "main-m": "ਭੱਜਾਂਗਾ", "main-f": "ਭੱਜਾਂਗੀ", "tu-m": "ਭੱਜੇਂਗਾ", "tu-f": "ਭੱਜੇਂਗੀ", "oh-m": "ਭੱਜੇਗਾ", "oh-f": "ਭੱਜੇਗੀ", "asi-m": "ਭੱਜਾਂਗੇ", "asi-f": "ਭੱਜਾਂਗੀਆਂ", "tusi-m": "ਭੱਜੋਗੇ", "tusi-f": "ਭੱਜੋਗੀਆਂ", "ohpl-m": "ਭੱਜਣਗੇ", "ohpl-f": "ਭੱਜਣਗੀਆਂ" }
+      readings: { "main-m": "bhajjāṁgā", "main-f": "bhajjāṁgī", "tu-m": "bhajjeṁgā", "tu-f": "bhajjeṁgī", "oh-m": "bhajjegā", "oh-f": "bhajjegī", "asi-m": "bhajjāṁge", "asi-f": "bhajjāṁgīāṁ", "tusi-m": "bhajjoge", "tusi-f": "bhajjogīāṁ", "ohpl-m": "bhajjaṇge", "ohpl-f": "bhajjaṇgīāṁ" }
+    - word: "pa-0060"
+      forms: { "main-m": "ਪੜ੍ਹਾਂਗਾ", "main-f": "ਪੜ੍ਹਾਂਗੀ", "tu-m": "ਪੜ੍ਹੇਂਗਾ", "tu-f": "ਪੜ੍ਹੇਂਗੀ", "oh-m": "ਪੜ੍ਹੇਗਾ", "oh-f": "ਪੜ੍ਹੇਗੀ", "asi-m": "ਪੜ੍ਹਾਂਗੇ", "asi-f": "ਪੜ੍ਹਾਂਗੀਆਂ", "tusi-m": "ਪੜ੍ਹੋਗੇ", "tusi-f": "ਪੜ੍ਹੋਗੀਆਂ", "ohpl-m": "ਪੜ੍ਹਨਗੇ", "ohpl-f": "ਪੜ੍ਹਨਗੀਆਂ" }
+      readings: { "main-m": "paṛhāṁgā", "main-f": "paṛhāṁgī", "tu-m": "paṛheṁgā", "tu-f": "paṛheṁgī", "oh-m": "paṛhegā", "oh-f": "paṛhegī", "asi-m": "paṛhāṁge", "asi-f": "paṛhāṁgīāṁ", "tusi-m": "paṛhoge", "tusi-f": "paṛhogīāṁ", "ohpl-m": "paṛhange", "ohpl-f": "paṛhangīāṁ" }
+    - word: "pa-1015"
+      forms: { "main-m": "ਕਰਾਂਗਾ", "main-f": "ਕਰਾਂਗੀ", "tu-m": "ਕਰੇਂਗਾ", "tu-f": "ਕਰੇਂਗੀ", "oh-m": "ਕਰੇਗਾ", "oh-f": "ਕਰੇਗੀ", "asi-m": "ਕਰਾਂਗੇ", "asi-f": "ਕਰਾਂਗੀਆਂ", "tusi-m": "ਕਰੋਗੇ", "tusi-f": "ਕਰੋਗੀਆਂ", "ohpl-m": "ਕਰਨਗੇ", "ohpl-f": "ਕਰਨਗੀਆਂ" }
+      readings: { "main-m": "karāṁgā", "main-f": "karāṁgī", "tu-m": "kareṁgā", "tu-f": "kareṁgī", "oh-m": "karegā", "oh-f": "karegī", "asi-m": "karāṁge", "asi-f": "karāṁgīāṁ", "tusi-m": "karoge", "tusi-f": "karogīāṁ", "ohpl-m": "karnge", "ohpl-f": "karngīāṁ" }
+    - word: "pa-1016"
+      forms: { "main-m": "ਹੋਵਾਂਗਾ", "main-f": "ਹੋਵਾਂਗੀ", "tu-m": "ਹੋਵੇਂਗਾ", "tu-f": "ਹੋਵੇਂਗੀ", "oh-m": "ਹੋਵੇਗਾ", "oh-f": "ਹੋਵੇਗੀ", "asi-m": "ਹੋਵਾਂਗੇ", "asi-f": "ਹੋਵਾਂਗੀਆਂ", "tusi-m": "ਹੋਵੋਗੇ", "tusi-f": "ਹੋਵੋਗੀਆਂ", "ohpl-m": "ਹੋਣਗੇ", "ohpl-f": "ਹੋਣਗੀਆਂ" }
+      readings: { "main-m": "hovāṁgā", "main-f": "hovāṁgī", "tu-m": "hoveṁgā", "tu-f": "hoveṁgī", "oh-m": "hovegā", "oh-f": "hovegī", "asi-m": "hovāṁge", "asi-f": "hovāṁgīāṁ", "tusi-m": "hovoge", "tusi-f": "hovogīāṁ", "ohpl-m": "hoṇge", "ohpl-f": "hoṇgīāṁ" }
+    - word: "pa-1017"
+      forms: { "main-m": "ਜਾਵਾਂਗਾ", "main-f": "ਜਾਵਾਂਗੀ", "tu-m": "ਜਾਵੇਂਗਾ", "tu-f": "ਜਾਵੇਂਗੀ", "oh-m": "ਜਾਵੇਗਾ", "oh-f": "ਜਾਵੇਗੀ", "asi-m": "ਜਾਵਾਂਗੇ", "asi-f": "ਜਾਵਾਂਗੀਆਂ", "tusi-m": "ਜਾਓਗੇ", "tusi-f": "ਜਾਓਗੀਆਂ", "ohpl-m": "ਜਾਣਗੇ", "ohpl-f": "ਜਾਣਗੀਆਂ" }
+      readings: { "main-m": "jāvāṁgā", "main-f": "jāvāṁgī", "tu-m": "jāveṁgā", "tu-f": "jāveṁgī", "oh-m": "jāvegā", "oh-f": "jāvegī", "asi-m": "jāvāṁge", "asi-f": "jāvāṁgīāṁ", "tusi-m": "jāoge", "tusi-f": "jāogīāṁ", "ohpl-m": "jāṇge", "ohpl-f": "jāṇgīāṁ" }
+    - word: "pa-1018"
+      forms: { "main-m": "ਆਵਾਂਗਾ", "main-f": "ਆਵਾਂਗੀ", "tu-m": "ਆਵੇਂਗਾ", "tu-f": "ਆਵੇਂਗੀ", "oh-m": "ਆਵੇਗਾ", "oh-f": "ਆਵੇਗੀ", "asi-m": "ਆਵਾਂਗੇ", "asi-f": "ਆਵਾਂਗੀਆਂ", "tusi-m": "ਆਓਗੇ", "tusi-f": "ਆਓਗੀਆਂ", "ohpl-m": "ਆਉਣਗੇ", "ohpl-f": "ਆਉਣਗੀਆਂ" }
+      readings: { "main-m": "āvāṁgā", "main-f": "āvāṁgī", "tu-m": "āveṁgā", "tu-f": "āveṁgī", "oh-m": "āvegā", "oh-f": "āvegī", "asi-m": "āvāṁge", "asi-f": "āvāṁgīāṁ", "tusi-m": "āoge", "tusi-f": "āogīāṁ", "ohpl-m": "āuṇge", "ohpl-f": "āuṇgīāṁ" }
+    - word: "pa-1019"
+      forms: { "main-m": "ਖਾਵਾਂਗਾ", "main-f": "ਖਾਵਾਂਗੀ", "tu-m": "ਖਾਵੇਂਗਾ", "tu-f": "ਖਾਵੇਂਗੀ", "oh-m": "ਖਾਵੇਗਾ", "oh-f": "ਖਾਵੇਗੀ", "asi-m": "ਖਾਵਾਂਗੇ", "asi-f": "ਖਾਵਾਂਗੀਆਂ", "tusi-m": "ਖਾਓਗੇ", "tusi-f": "ਖਾਓਗੀਆਂ", "ohpl-m": "ਖਾਣਗੇ", "ohpl-f": "ਖਾਣਗੀਆਂ" }
+      readings: { "main-m": "khāvāṁgā", "main-f": "khāvāṁgī", "tu-m": "khāveṁgā", "tu-f": "khāveṁgī", "oh-m": "khāvegā", "oh-f": "khāvegī", "asi-m": "khāvāṁge", "asi-f": "khāvāṁgīāṁ", "tusi-m": "khāoge", "tusi-f": "khāogīāṁ", "ohpl-m": "khāṇge", "ohpl-f": "khāṇgīāṁ" }
+    - word: "pa-1020"
+      forms: { "main-m": "ਪੀਆਂਗਾ", "main-f": "ਪੀਆਂਗੀ", "tu-m": "ਪੀਏਂਗਾ", "tu-f": "ਪੀਏਂਗੀ", "oh-m": "ਪੀਏਗਾ", "oh-f": "ਪੀਏਗੀ", "asi-m": "ਪੀਆਂਗੇ", "asi-f": "ਪੀਆਂਗੀਆਂ", "tusi-m": "ਪੀਓਗੇ", "tusi-f": "ਪੀਓਗੀਆਂ", "ohpl-m": "ਪੀਣਗੇ", "ohpl-f": "ਪੀਣਗੀਆਂ" }
+      readings: { "main-m": "pīāṁgā", "main-f": "pīāṁgī", "tu-m": "pīeṁgā", "tu-f": "pīeṁgī", "oh-m": "pīegā", "oh-f": "pīegī", "asi-m": "pīāṁge", "asi-f": "pīāṁgīāṁ", "tusi-m": "pīoge", "tusi-f": "pīogīāṁ", "ohpl-m": "pīṇge", "ohpl-f": "pīṇgīāṁ" }
+    - word: "pa-1021"
+      forms: { "main-m": "ਦੇਵਾਂਗਾ", "main-f": "ਦੇਵਾਂਗੀ", "tu-m": "ਦੇਵੇਂਗਾ", "tu-f": "ਦੇਵੇਂਗੀ", "oh-m": "ਦੇਵੇਗਾ", "oh-f": "ਦੇਵੇਗੀ", "asi-m": "ਦੇਵਾਂਗੇ", "asi-f": "ਦੇਵਾਂਗੀਆਂ", "tusi-m": "ਦੇਓਗੇ", "tusi-f": "ਦੇਓਗੀਆਂ", "ohpl-m": "ਦੇਣਗੇ", "ohpl-f": "ਦੇਣਗੀਆਂ" }
+      readings: { "main-m": "devāṁgā", "main-f": "devāṁgī", "tu-m": "deveṁgā", "tu-f": "deveṁgī", "oh-m": "devegā", "oh-f": "devegī", "asi-m": "devāṁge", "asi-f": "devāṁgīāṁ", "tusi-m": "deoge", "tusi-f": "deogīāṁ", "ohpl-m": "deṇge", "ohpl-f": "deṇgīāṁ" }
+    - word: "pa-1022"
+      forms: { "main-m": "ਲਵਾਂਗਾ", "main-f": "ਲਵਾਂਗੀ", "tu-m": "ਲਵੇਂਗਾ", "tu-f": "ਲਵੇਂਗੀ", "oh-m": "ਲਵੇਗਾ", "oh-f": "ਲਵੇਗੀ", "asi-m": "ਲਵਾਂਗੇ", "asi-f": "ਲਵਾਂਗੀਆਂ", "tusi-m": "ਲਓਗੇ", "tusi-f": "ਲਓਗੀਆਂ", "ohpl-m": "ਲੈਣਗੇ", "ohpl-f": "ਲੈਣਗੀਆਂ" }
+      readings: { "main-m": "lavāṁgā", "main-f": "lavāṁgī", "tu-m": "laveṁgā", "tu-f": "laveṁgī", "oh-m": "lavegā", "oh-f": "lavegī", "asi-m": "lavāṁge", "asi-f": "lavāṁgīāṁ", "tusi-m": "laoge", "tusi-f": "laogīāṁ", "ohpl-m": "laiṇge", "ohpl-f": "laiṇgīāṁ" }
+    - word: "pa-1023"
+      forms: { "main-m": "ਦੇਖਾਂਗਾ", "main-f": "ਦੇਖਾਂਗੀ", "tu-m": "ਦੇਖੇਂਗਾ", "tu-f": "ਦੇਖੇਂਗੀ", "oh-m": "ਦੇਖੇਗਾ", "oh-f": "ਦੇਖੇਗੀ", "asi-m": "ਦੇਖਾਂਗੇ", "asi-f": "ਦੇਖਾਂਗੀਆਂ", "tusi-m": "ਦੇਖੋਗੇ", "tusi-f": "ਦੇਖੋਗੀਆਂ", "ohpl-m": "ਦੇਖਣਗੇ", "ohpl-f": "ਦੇਖਣਗੀਆਂ" }
+      readings: { "main-m": "dekhāṁgā", "main-f": "dekhāṁgī", "tu-m": "dekheṁgā", "tu-f": "dekheṁgī", "oh-m": "dekhegā", "oh-f": "dekhegī", "asi-m": "dekhāṁge", "asi-f": "dekhāṁgīāṁ", "tusi-m": "dekhoge", "tusi-f": "dekhogīāṁ", "ohpl-m": "dekhṇge", "ohpl-f": "dekhṇgīāṁ" }
+    - word: "pa-1024"
+      forms: { "main-m": "ਸੁਣਾਂਗਾ", "main-f": "ਸੁਣਾਂਗੀ", "tu-m": "ਸੁਣੇਂਗਾ", "tu-f": "ਸੁਣੇਂਗੀ", "oh-m": "ਸੁਣੇਗਾ", "oh-f": "ਸੁਣੇਗੀ", "asi-m": "ਸੁਣਾਂਗੇ", "asi-f": "ਸੁਣਾਂਗੀਆਂ", "tusi-m": "ਸੁਣੋਗੇ", "tusi-f": "ਸੁਣੋਗੀਆਂ", "ohpl-m": "ਸੁਣਨਗੇ", "ohpl-f": "ਸੁਣਨਗੀਆਂ" }
+      readings: { "main-m": "suṇāṁgā", "main-f": "suṇāṁgī", "tu-m": "suṇeṁgā", "tu-f": "suṇeṁgī", "oh-m": "suṇegā", "oh-f": "suṇegī", "asi-m": "suṇāṁge", "asi-f": "suṇāṁgīāṁ", "tusi-m": "suṇoge", "tusi-f": "suṇogīāṁ", "ohpl-m": "suṇnge", "ohpl-f": "suṇngīāṁ" }
+    - word: "pa-1025"
+      forms: { "main-m": "ਬੋਲਾਂਗਾ", "main-f": "ਬੋਲਾਂਗੀ", "tu-m": "ਬੋਲੇਂਗਾ", "tu-f": "ਬੋਲੇਂਗੀ", "oh-m": "ਬੋਲੇਗਾ", "oh-f": "ਬੋਲੇਗੀ", "asi-m": "ਬੋਲਾਂਗੇ", "asi-f": "ਬੋਲਾਂਗੀਆਂ", "tusi-m": "ਬੋਲੋਗੇ", "tusi-f": "ਬੋਲੋਗੀਆਂ", "ohpl-m": "ਬੋਲਣਗੇ", "ohpl-f": "ਬੋਲਣਗੀਆਂ" }
+      readings: { "main-m": "bolāṁgā", "main-f": "bolāṁgī", "tu-m": "boleṁgā", "tu-f": "boleṁgī", "oh-m": "bolegā", "oh-f": "bolegī", "asi-m": "bolāṁge", "asi-f": "bolāṁgīāṁ", "tusi-m": "bologe", "tusi-f": "bologīāṁ", "ohpl-m": "bolṇge", "ohpl-f": "bolṇgīāṁ" }
+    - word: "pa-1026"
+      forms: { "main-m": "ਕਹਾਂਗਾ", "main-f": "ਕਹਾਂਗੀ", "tu-m": "ਕਹੇਂਗਾ", "tu-f": "ਕਹੇਂਗੀ", "oh-m": "ਕਹੇਗਾ", "oh-f": "ਕਹੇਗੀ", "asi-m": "ਕਹਾਂਗੇ", "asi-f": "ਕਹਾਂਗੀਆਂ", "tusi-m": "ਕਹੋਗੇ", "tusi-f": "ਕਹੋਗੀਆਂ", "ohpl-m": "ਕਹਿਣਗੇ", "ohpl-f": "ਕਹਿਣਗੀਆਂ" }
+      readings: { "main-m": "kahāṁgā", "main-f": "kahāṁgī", "tu-m": "kaheṁgā", "tu-f": "kaheṁgī", "oh-m": "kahegā", "oh-f": "kahegī", "asi-m": "kahāṁge", "asi-f": "kahāṁgīāṁ", "tusi-m": "kahoge", "tusi-f": "kahogīāṁ", "ohpl-m": "kahiṇge", "ohpl-f": "kahiṇgīāṁ" }
+    - word: "pa-1027"
+      forms: { "main-m": "ਪੁੱਛਾਂਗਾ", "main-f": "ਪੁੱਛਾਂਗੀ", "tu-m": "ਪੁੱਛੇਂਗਾ", "tu-f": "ਪੁੱਛੇਂਗੀ", "oh-m": "ਪੁੱਛੇਗਾ", "oh-f": "ਪੁੱਛੇਗੀ", "asi-m": "ਪੁੱਛਾਂਗੇ", "asi-f": "ਪੁੱਛਾਂਗੀਆਂ", "tusi-m": "ਪੁੱਛੋਗੇ", "tusi-f": "ਪੁੱਛੋਗੀਆਂ", "ohpl-m": "ਪੁੱਛਣਗੇ", "ohpl-f": "ਪੁੱਛਣਗੀਆਂ" }
+      readings: { "main-m": "pucchāṁgā", "main-f": "pucchāṁgī", "tu-m": "puccheṁgā", "tu-f": "puccheṁgī", "oh-m": "pucchegā", "oh-f": "pucchegī", "asi-m": "pucchāṁge", "asi-f": "pucchāṁgīāṁ", "tusi-m": "pucchoge", "tusi-f": "pucchogīāṁ", "ohpl-m": "pucchaṇge", "ohpl-f": "pucchaṇgīāṁ" }
+    - word: "pa-1028"
+      forms: { "main-m": "ਜਾਣਾਂਗਾ", "main-f": "ਜਾਣਾਂਗੀ", "tu-m": "ਜਾਣੇਂਗਾ", "tu-f": "ਜਾਣੇਂਗੀ", "oh-m": "ਜਾਣੇਗਾ", "oh-f": "ਜਾਣੇਗੀ", "asi-m": "ਜਾਣਾਂਗੇ", "asi-f": "ਜਾਣਾਂਗੀਆਂ", "tusi-m": "ਜਾਣੋਗੇ", "tusi-f": "ਜਾਣੋਗੀਆਂ", "ohpl-m": "ਜਾਣਨਗੇ", "ohpl-f": "ਜਾਣਨਗੀਆਂ" }
+      readings: { "main-m": "jāṇāṁgā", "main-f": "jāṇāṁgī", "tu-m": "jāṇeṁgā", "tu-f": "jāṇeṁgī", "oh-m": "jāṇegā", "oh-f": "jāṇegī", "asi-m": "jāṇāṁge", "asi-f": "jāṇāṁgīāṁ", "tusi-m": "jāṇoge", "tusi-f": "jāṇogīāṁ", "ohpl-m": "jāṇnge", "ohpl-f": "jāṇngīāṁ" }
+    - word: "pa-1029"
+      forms: { "main-m": "ਸਮਝਾਂਗਾ", "main-f": "ਸਮਝਾਂਗੀ", "tu-m": "ਸਮਝੇਂਗਾ", "tu-f": "ਸਮਝੇਂਗੀ", "oh-m": "ਸਮਝੇਗਾ", "oh-f": "ਸਮਝੇਗੀ", "asi-m": "ਸਮਝਾਂਗੇ", "asi-f": "ਸਮਝਾਂਗੀਆਂ", "tusi-m": "ਸਮਝੋਗੇ", "tusi-f": "ਸਮਝੋਗੀਆਂ", "ohpl-m": "ਸਮਝਣਗੇ", "ohpl-f": "ਸਮਝਣਗੀਆਂ" }
+      readings: { "main-m": "samjhāṁgā", "main-f": "samjhāṁgī", "tu-m": "samjheṁgā", "tu-f": "samjheṁgī", "oh-m": "samjhegā", "oh-f": "samjhegī", "asi-m": "samjhāṁge", "asi-f": "samjhāṁgīāṁ", "tusi-m": "samjhoge", "tusi-f": "samjhogīāṁ", "ohpl-m": "samjhṇge", "ohpl-f": "samjhṇgīāṁ" }
+    - word: "pa-1030"
+      forms: { "main-m": "ਚਾਹਾਂਗਾ", "main-f": "ਚਾਹਾਂਗੀ", "tu-m": "ਚਾਹੇਂਗਾ", "tu-f": "ਚਾਹੇਂਗੀ", "oh-m": "ਚਾਹੇਗਾ", "oh-f": "ਚਾਹੇਗੀ", "asi-m": "ਚਾਹਾਂਗੇ", "asi-f": "ਚਾਹਾਂਗੀਆਂ", "tusi-m": "ਚਾਹੋਗੇ", "tusi-f": "ਚਾਹੋਗੀਆਂ", "ohpl-m": "ਚਾਹੁਣਗੇ", "ohpl-f": "ਚਾਹੁਣਗੀਆਂ" }
+      readings: { "main-m": "cāhāṁgā", "main-f": "cāhāṁgī", "tu-m": "cāheṁgā", "tu-f": "cāheṁgī", "oh-m": "cāhegā", "oh-f": "cāhegī", "asi-m": "cāhāṁge", "asi-f": "cāhāṁgīāṁ", "tusi-m": "cāhoge", "tusi-f": "cāhogīāṁ", "ohpl-m": "cāhuṇge", "ohpl-f": "cāhuṇgīāṁ" }
+    - word: "pa-1031"
+      forms: { "main-m": "ਰਹਾਂਗਾ", "main-f": "ਰਹਾਂਗੀ", "tu-m": "ਰਹੇਂਗਾ", "tu-f": "ਰਹੇਂਗੀ", "oh-m": "ਰਹੇਗਾ", "oh-f": "ਰਹੇਗੀ", "asi-m": "ਰਹਾਂਗੇ", "asi-f": "ਰਹਾਂਗੀਆਂ", "tusi-m": "ਰਹੋਗੇ", "tusi-f": "ਰਹੋਗੀਆਂ", "ohpl-m": "ਰਹਿਣਗੇ", "ohpl-f": "ਰਹਿਣਗੀਆਂ" }
+      readings: { "main-m": "rahāṁgā", "main-f": "rahāṁgī", "tu-m": "raheṁgā", "tu-f": "raheṁgī", "oh-m": "rahegā", "oh-f": "rahegī", "asi-m": "rahāṁge", "asi-f": "rahāṁgīāṁ", "tusi-m": "rahoge", "tusi-f": "rahogīāṁ", "ohpl-m": "rahiṇge", "ohpl-f": "rahiṇgīāṁ" }
+    - word: "pa-1032"
+      forms: { "main-m": "ਬੈਠਾਂਗਾ", "main-f": "ਬੈਠਾਂਗੀ", "tu-m": "ਬੈਠੇਂਗਾ", "tu-f": "ਬੈਠੇਂਗੀ", "oh-m": "ਬੈਠੇਗਾ", "oh-f": "ਬੈਠੇਗੀ", "asi-m": "ਬੈਠਾਂਗੇ", "asi-f": "ਬੈਠਾਂਗੀਆਂ", "tusi-m": "ਬੈਠੋਗੇ", "tusi-f": "ਬੈਠੋਗੀਆਂ", "ohpl-m": "ਬੈਠਣਗੇ", "ohpl-f": "ਬੈਠਣਗੀਆਂ" }
+      readings: { "main-m": "baiṭhāṁgā", "main-f": "baiṭhāṁgī", "tu-m": "baiṭheṁgā", "tu-f": "baiṭheṁgī", "oh-m": "baiṭhegā", "oh-f": "baiṭhegī", "asi-m": "baiṭhāṁge", "asi-f": "baiṭhāṁgīāṁ", "tusi-m": "baiṭhoge", "tusi-f": "baiṭhogīāṁ", "ohpl-m": "baiṭhṇge", "ohpl-f": "baiṭhṇgīāṁ" }
+    - word: "pa-1033"
+      forms: { "main-m": "ਉੱਠਾਂਗਾ", "main-f": "ਉੱਠਾਂਗੀ", "tu-m": "ਉੱਠੇਂਗਾ", "tu-f": "ਉੱਠੇਂਗੀ", "oh-m": "ਉੱਠੇਗਾ", "oh-f": "ਉੱਠੇਗੀ", "asi-m": "ਉੱਠਾਂਗੇ", "asi-f": "ਉੱਠਾਂਗੀਆਂ", "tusi-m": "ਉੱਠੋਗੇ", "tusi-f": "ਉੱਠੋਗੀਆਂ", "ohpl-m": "ਉੱਠਣਗੇ", "ohpl-f": "ਉੱਠਣਗੀਆਂ" }
+      readings: { "main-m": "uṭṭhāṁgā", "main-f": "uṭṭhāṁgī", "tu-m": "uṭṭheṁgā", "tu-f": "uṭṭheṁgī", "oh-m": "uṭṭhegā", "oh-f": "uṭṭhegī", "asi-m": "uṭṭhāṁge", "asi-f": "uṭṭhāṁgīāṁ", "tusi-m": "uṭṭhoge", "tusi-f": "uṭṭhogīāṁ", "ohpl-m": "uṭṭhaṇge", "ohpl-f": "uṭṭhaṇgīāṁ" }
+    - word: "pa-1034"
+      forms: { "main-m": "ਸੌਆਂਗਾ", "main-f": "ਸੌਆਂਗੀ", "tu-m": "ਸੌਏਂਗਾ", "tu-f": "ਸੌਏਂਗੀ", "oh-m": "ਸੌਏਗਾ", "oh-f": "ਸੌਏਗੀ", "asi-m": "ਸੌਆਂਗੇ", "asi-f": "ਸੌਆਂਗੀਆਂ", "tusi-m": "ਸੌਓਗੇ", "tusi-f": "ਸੌਓਗੀਆਂ", "ohpl-m": "ਸੌਣਗੇ", "ohpl-f": "ਸੌਣਗੀਆਂ" }
+      readings: { "main-m": "sauāṁgā", "main-f": "sauāṁgī", "tu-m": "saueṁgā", "tu-f": "saueṁgī", "oh-m": "sauegā", "oh-f": "sauegī", "asi-m": "sauāṁge", "asi-f": "sauāṁgīāṁ", "tusi-m": "sauoge", "tusi-f": "sauogīāṁ", "ohpl-m": "sauṇge", "ohpl-f": "sauṇgīāṁ" }
+    - word: "pa-1035"
+      forms: { "main-m": "ਚੱਲਾਂਗਾ", "main-f": "ਚੱਲਾਂਗੀ", "tu-m": "ਚੱਲੇਂਗਾ", "tu-f": "ਚੱਲੇਂਗੀ", "oh-m": "ਚੱਲੇਗਾ", "oh-f": "ਚੱਲੇਗੀ", "asi-m": "ਚੱਲਾਂਗੇ", "asi-f": "ਚੱਲਾਂਗੀਆਂ", "tusi-m": "ਚੱਲੋਗੇ", "tusi-f": "ਚੱਲੋਗੀਆਂ", "ohpl-m": "ਚੱਲਣਗੇ", "ohpl-f": "ਚੱਲਣਗੀਆਂ" }
+      readings: { "main-m": "callāṁgā", "main-f": "callāṁgī", "tu-m": "calleṁgā", "tu-f": "calleṁgī", "oh-m": "callegā", "oh-f": "callegī", "asi-m": "callāṁge", "asi-f": "callāṁgīāṁ", "tusi-m": "calloge", "tusi-f": "callogīāṁ", "ohpl-m": "callaṇge", "ohpl-f": "callaṇgīāṁ" }
+    - word: "pa-1036"
+      forms: { "main-m": "ਲਿਖਾਂਗਾ", "main-f": "ਲਿਖਾਂਗੀ", "tu-m": "ਲਿਖੇਂਗਾ", "tu-f": "ਲਿਖੇਂਗੀ", "oh-m": "ਲਿਖੇਗਾ", "oh-f": "ਲਿਖੇਗੀ", "asi-m": "ਲਿਖਾਂਗੇ", "asi-f": "ਲਿਖਾਂਗੀਆਂ", "tusi-m": "ਲਿਖੋਗੇ", "tusi-f": "ਲਿਖੋਗੀਆਂ", "ohpl-m": "ਲਿਖਣਗੇ", "ohpl-f": "ਲਿਖਣਗੀਆਂ" }
+      readings: { "main-m": "likhāṁgā", "main-f": "likhāṁgī", "tu-m": "likheṁgā", "tu-f": "likheṁgī", "oh-m": "likhegā", "oh-f": "likhegī", "asi-m": "likhāṁge", "asi-f": "likhāṁgīāṁ", "tusi-m": "likhoge", "tusi-f": "likhogīāṁ", "ohpl-m": "likhṇge", "ohpl-f": "likhṇgīāṁ" }
+    - word: "pa-1037"
+      forms: { "main-m": "ਸਿੱਖਾਂਗਾ", "main-f": "ਸਿੱਖਾਂਗੀ", "tu-m": "ਸਿੱਖੇਂਗਾ", "tu-f": "ਸਿੱਖੇਂਗੀ", "oh-m": "ਸਿੱਖੇਗਾ", "oh-f": "ਸਿੱਖੇਗੀ", "asi-m": "ਸਿੱਖਾਂਗੇ", "asi-f": "ਸਿੱਖਾਂਗੀਆਂ", "tusi-m": "ਸਿੱਖੋਗੇ", "tusi-f": "ਸਿੱਖੋਗੀਆਂ", "ohpl-m": "ਸਿੱਖਣਗੇ", "ohpl-f": "ਸਿੱਖਣਗੀਆਂ" }
+      readings: { "main-m": "sikkhāṁgā", "main-f": "sikkhāṁgī", "tu-m": "sikkheṁgā", "tu-f": "sikkheṁgī", "oh-m": "sikkhegā", "oh-f": "sikkhegī", "asi-m": "sikkhāṁge", "asi-f": "sikkhāṁgīāṁ", "tusi-m": "sikkhoge", "tusi-f": "sikkhogīāṁ", "ohpl-m": "sikkhaṇge", "ohpl-f": "sikkhaṇgīāṁ" }
+    - word: "pa-1038"
+      forms: { "main-m": "ਮਿਲਾਂਗਾ", "main-f": "ਮਿਲਾਂਗੀ", "tu-m": "ਮਿਲੇਂਗਾ", "tu-f": "ਮਿਲੇਂਗੀ", "oh-m": "ਮਿਲੇਗਾ", "oh-f": "ਮਿਲੇਗੀ", "asi-m": "ਮਿਲਾਂਗੇ", "asi-f": "ਮਿਲਾਂਗੀਆਂ", "tusi-m": "ਮਿਲੋਗੇ", "tusi-f": "ਮਿਲੋਗੀਆਂ", "ohpl-m": "ਮਿਲਣਗੇ", "ohpl-f": "ਮਿਲਣਗੀਆਂ" }
+      readings: { "main-m": "milāṁgā", "main-f": "milāṁgī", "tu-m": "mileṁgā", "tu-f": "mileṁgī", "oh-m": "milegā", "oh-f": "milegī", "asi-m": "milāṁge", "asi-f": "milāṁgīāṁ", "tusi-m": "miloge", "tusi-f": "milogīāṁ", "ohpl-m": "milṇge", "ohpl-f": "milṇgīāṁ" }
+    - word: "pa-1039"
+      forms: { "main-m": "ਰੱਖਾਂਗਾ", "main-f": "ਰੱਖਾਂਗੀ", "tu-m": "ਰੱਖੇਂਗਾ", "tu-f": "ਰੱਖੇਂਗੀ", "oh-m": "ਰੱਖੇਗਾ", "oh-f": "ਰੱਖੇਗੀ", "asi-m": "ਰੱਖਾਂਗੇ", "asi-f": "ਰੱਖਾਂਗੀਆਂ", "tusi-m": "ਰੱਖੋਗੇ", "tusi-f": "ਰੱਖੋਗੀਆਂ", "ohpl-m": "ਰੱਖਣਗੇ", "ohpl-f": "ਰੱਖਣਗੀਆਂ" }
+      readings: { "main-m": "rakkhāṁgā", "main-f": "rakkhāṁgī", "tu-m": "rakkheṁgā", "tu-f": "rakkheṁgī", "oh-m": "rakkhegā", "oh-f": "rakkhegī", "asi-m": "rakkhāṁge", "asi-f": "rakkhāṁgīāṁ", "tusi-m": "rakkhoge", "tusi-f": "rakkhogīāṁ", "ohpl-m": "rakkhaṇge", "ohpl-f": "rakkhaṇgīāṁ" }
+    - word: "pa-1040"
+      forms: { "main-m": "ਹੱਸਾਂਗਾ", "main-f": "ਹੱਸਾਂਗੀ", "tu-m": "ਹੱਸੇਂਗਾ", "tu-f": "ਹੱਸੇਂਗੀ", "oh-m": "ਹੱਸੇਗਾ", "oh-f": "ਹੱਸੇਗੀ", "asi-m": "ਹੱਸਾਂਗੇ", "asi-f": "ਹੱਸਾਂਗੀਆਂ", "tusi-m": "ਹੱਸੋਗੇ", "tusi-f": "ਹੱਸੋਗੀਆਂ", "ohpl-m": "ਹੱਸਣਗੇ", "ohpl-f": "ਹੱਸਣਗੀਆਂ" }
+      readings: { "main-m": "hassāṁgā", "main-f": "hassāṁgī", "tu-m": "hasseṁgā", "tu-f": "hasseṁgī", "oh-m": "hassegā", "oh-f": "hassegī", "asi-m": "hassāṁge", "asi-f": "hassāṁgīāṁ", "tusi-m": "hassoge", "tusi-f": "hassogīāṁ", "ohpl-m": "hassaṇge", "ohpl-f": "hassaṇgīāṁ" }
+    - word: "pa-1041"
+      forms: { "main-m": "ਰੋਵਾਂਗਾ", "main-f": "ਰੋਵਾਂਗੀ", "tu-m": "ਰੋਵੇਂਗਾ", "tu-f": "ਰੋਵੇਂਗੀ", "oh-m": "ਰੋਵੇਗਾ", "oh-f": "ਰੋਵੇਗੀ", "asi-m": "ਰੋਵਾਂਗੇ", "asi-f": "ਰੋਵਾਂਗੀਆਂ", "tusi-m": "ਰੋਵੋਗੇ", "tusi-f": "ਰੋਵੋਗੀਆਂ", "ohpl-m": "ਰੋਣਗੇ", "ohpl-f": "ਰੋਣਗੀਆਂ" }
+      readings: { "main-m": "rovāṁgā", "main-f": "rovāṁgī", "tu-m": "roveṁgā", "tu-f": "roveṁgī", "oh-m": "rovegā", "oh-f": "rovegī", "asi-m": "rovāṁge", "asi-f": "rovāṁgīāṁ", "tusi-m": "rovoge", "tusi-f": "rovogīāṁ", "ohpl-m": "roṇge", "ohpl-f": "roṇgīāṁ" }
+    - word: "pa-1042"
+      forms: { "main-m": "ਗਾਵਾਂਗਾ", "main-f": "ਗਾਵਾਂਗੀ", "tu-m": "ਗਾਵੇਂਗਾ", "tu-f": "ਗਾਵੇਂਗੀ", "oh-m": "ਗਾਵੇਗਾ", "oh-f": "ਗਾਵੇਗੀ", "asi-m": "ਗਾਵਾਂਗੇ", "asi-f": "ਗਾਵਾਂਗੀਆਂ", "tusi-m": "ਗਾਓਗੇ", "tusi-f": "ਗਾਓਗੀਆਂ", "ohpl-m": "ਗਾਉਣਗੇ", "ohpl-f": "ਗਾਉਣਗੀਆਂ" }
+      readings: { "main-m": "gāvāṁgā", "main-f": "gāvāṁgī", "tu-m": "gāveṁgā", "tu-f": "gāveṁgī", "oh-m": "gāvegā", "oh-f": "gāvegī", "asi-m": "gāvāṁge", "asi-f": "gāvāṁgīāṁ", "tusi-m": "gāoge", "tusi-f": "gāogīāṁ", "ohpl-m": "gāuṇge", "ohpl-f": "gāuṇgīāṁ" }
+    - word: "pa-1043"
+      forms: { "main-m": "ਨੱਚਾਂਗਾ", "main-f": "ਨੱਚਾਂਗੀ", "tu-m": "ਨੱਚੇਂਗਾ", "tu-f": "ਨੱਚੇਂਗੀ", "oh-m": "ਨੱਚੇਗਾ", "oh-f": "ਨੱਚੇਗੀ", "asi-m": "ਨੱਚਾਂਗੇ", "asi-f": "ਨੱਚਾਂਗੀਆਂ", "tusi-m": "ਨੱਚੋਗੇ", "tusi-f": "ਨੱਚੋਗੀਆਂ", "ohpl-m": "ਨੱਚਣਗੇ", "ohpl-f": "ਨੱਚਣਗੀਆਂ" }
+      readings: { "main-m": "naccāṁgā", "main-f": "naccāṁgī", "tu-m": "nacceṁgā", "tu-f": "nacceṁgī", "oh-m": "naccegā", "oh-f": "naccegī", "asi-m": "naccāṁge", "asi-f": "naccāṁgīāṁ", "tusi-m": "naccoge", "tusi-f": "naccogīāṁ", "ohpl-m": "naccaṇge", "ohpl-f": "naccaṇgīāṁ" }
+    - word: "pa-1044"
+      forms: { "main-m": "ਸੋਚਾਂਗਾ", "main-f": "ਸੋਚਾਂਗੀ", "tu-m": "ਸੋਚੇਂਗਾ", "tu-f": "ਸੋਚੇਂਗੀ", "oh-m": "ਸੋਚੇਗਾ", "oh-f": "ਸੋਚੇਗੀ", "asi-m": "ਸੋਚਾਂਗੇ", "asi-f": "ਸੋਚਾਂਗੀਆਂ", "tusi-m": "ਸੋਚੋਗੇ", "tusi-f": "ਸੋਚੋਗੀਆਂ", "ohpl-m": "ਸੋਚਣਗੇ", "ohpl-f": "ਸੋਚਣਗੀਆਂ" }
+      readings: { "main-m": "socāṁgā", "main-f": "socāṁgī", "tu-m": "soceṁgā", "tu-f": "soceṁgī", "oh-m": "socegā", "oh-f": "socegī", "asi-m": "socāṁge", "asi-f": "socāṁgīāṁ", "tusi-m": "socoge", "tusi-f": "socogīāṁ", "ohpl-m": "socṇge", "ohpl-f": "socṇgīāṁ" }
+    - word: "pa-1045"
+      forms: { "main-m": "ਭੁੱਲਾਂਗਾ", "main-f": "ਭੁੱਲਾਂਗੀ", "tu-m": "ਭੁੱਲੇਂਗਾ", "tu-f": "ਭੁੱਲੇਂਗੀ", "oh-m": "ਭੁੱਲੇਗਾ", "oh-f": "ਭੁੱਲੇਗੀ", "asi-m": "ਭੁੱਲਾਂਗੇ", "asi-f": "ਭੁੱਲਾਂਗੀਆਂ", "tusi-m": "ਭੁੱਲੋਗੇ", "tusi-f": "ਭੁੱਲੋਗੀਆਂ", "ohpl-m": "ਭੁੱਲਣਗੇ", "ohpl-f": "ਭੁੱਲਣਗੀਆਂ" }
+      readings: { "main-m": "bhullāṁgā", "main-f": "bhullāṁgī", "tu-m": "bhulleṁgā", "tu-f": "bhulleṁgī", "oh-m": "bhullegā", "oh-f": "bhullegī", "asi-m": "bhullāṁge", "asi-f": "bhullāṁgīāṁ", "tusi-m": "bhulloge", "tusi-f": "bhullogīāṁ", "ohpl-m": "bhullaṇge", "ohpl-f": "bhullaṇgīāṁ" }
+    - word: "pa-1046"
+      forms: { "main-m": "ਦੱਸਾਂਗਾ", "main-f": "ਦੱਸਾਂਗੀ", "tu-m": "ਦੱਸੇਂਗਾ", "tu-f": "ਦੱਸੇਂਗੀ", "oh-m": "ਦੱਸੇਗਾ", "oh-f": "ਦੱਸੇਗੀ", "asi-m": "ਦੱਸਾਂਗੇ", "asi-f": "ਦੱਸਾਂਗੀਆਂ", "tusi-m": "ਦੱਸੋਗੇ", "tusi-f": "ਦੱਸੋਗੀਆਂ", "ohpl-m": "ਦੱਸਣਗੇ", "ohpl-f": "ਦੱਸਣਗੀਆਂ" }
+      readings: { "main-m": "dassāṁgā", "main-f": "dassāṁgī", "tu-m": "dasseṁgā", "tu-f": "dasseṁgī", "oh-m": "dassegā", "oh-f": "dassegī", "asi-m": "dassāṁge", "asi-f": "dassāṁgīāṁ", "tusi-m": "dassoge", "tusi-f": "dassogīāṁ", "ohpl-m": "dassaṇge", "ohpl-f": "dassaṇgīāṁ" }
+    - word: "pa-1047"
+      forms: { "main-m": "ਦੌੜਾਂਗਾ", "main-f": "ਦੌੜਾਂਗੀ", "tu-m": "ਦੌੜੇਂਗਾ", "tu-f": "ਦੌੜੇਂਗੀ", "oh-m": "ਦੌੜੇਗਾ", "oh-f": "ਦੌੜੇਗੀ", "asi-m": "ਦੌੜਾਂਗੇ", "asi-f": "ਦੌੜਾਂਗੀਆਂ", "tusi-m": "ਦੌੜੋਗੇ", "tusi-f": "ਦੌੜੋਗੀਆਂ", "ohpl-m": "ਦੌੜਣਗੇ", "ohpl-f": "ਦੌੜਣਗੀਆਂ" }
+      readings: { "main-m": "dauṛāṁgā", "main-f": "dauṛāṁgī", "tu-m": "dauṛeṁgā", "tu-f": "dauṛeṁgī", "oh-m": "dauṛegā", "oh-f": "dauṛegī", "asi-m": "dauṛāṁge", "asi-f": "dauṛāṁgīāṁ", "tusi-m": "dauṛoge", "tusi-f": "dauṛogīāṁ", "ohpl-m": "dauṛṇge", "ohpl-f": "dauṛṇgīāṁ" }
+    - word: "pa-1174"
+      forms: { "main-m": "ਖੇਡਾਂਗਾ", "main-f": "ਖੇਡਾਂਗੀ", "tu-m": "ਖੇਡੇਂਗਾ", "tu-f": "ਖੇਡੇਂਗੀ", "oh-m": "ਖੇਡੇਗਾ", "oh-f": "ਖੇਡੇਗੀ", "asi-m": "ਖੇਡਾਂਗੇ", "asi-f": "ਖੇਡਾਂਗੀਆਂ", "tusi-m": "ਖੇਡੋਗੇ", "tusi-f": "ਖੇਡੋਗੀਆਂ", "ohpl-m": "ਖੇਡਣਗੇ", "ohpl-f": "ਖੇਡਣਗੀਆਂ" }
+      readings: { "main-m": "kheḍāṁgā", "main-f": "kheḍāṁgī", "tu-m": "kheḍeṁgā", "tu-f": "kheḍeṁgī", "oh-m": "kheḍegā", "oh-f": "kheḍegī", "asi-m": "kheḍāṁge", "asi-f": "kheḍāṁgīāṁ", "tusi-m": "kheḍoge", "tusi-f": "kheḍogīāṁ", "ohpl-m": "kheḍṇge", "ohpl-f": "kheḍṇgīāṁ" }
+    - word: "pa-1175"
+      forms: { "main-m": "ਪਕਾਵਾਂਗਾ", "main-f": "ਪਕਾਵਾਂਗੀ", "tu-m": "ਪਕਾਵੇਂਗਾ", "tu-f": "ਪਕਾਵੇਂਗੀ", "oh-m": "ਪਕਾਵੇਗਾ", "oh-f": "ਪਕਾਵੇਗੀ", "asi-m": "ਪਕਾਵਾਂਗੇ", "asi-f": "ਪਕਾਵਾਂਗੀਆਂ", "tusi-m": "ਪਕਾਓਗੇ", "tusi-f": "ਪਕਾਓਗੀਆਂ", "ohpl-m": "ਪਕਾਉਣਗੇ", "ohpl-f": "ਪਕਾਉਣਗੀਆਂ" }
+      readings: { "main-m": "pakāvāṁgā", "main-f": "pakāvāṁgī", "tu-m": "pakāveṁgā", "tu-f": "pakāveṁgī", "oh-m": "pakāvegā", "oh-f": "pakāvegī", "asi-m": "pakāvāṁge", "asi-f": "pakāvāṁgīāṁ", "tusi-m": "pakāoge", "tusi-f": "pakāogīāṁ", "ohpl-m": "pakāuṇge", "ohpl-f": "pakāuṇgīāṁ" }
+    - word: "pa-1176"
+      forms: { "main-m": "ਧੋਵਾਂਗਾ", "main-f": "ਧੋਵਾਂਗੀ", "tu-m": "ਧੋਵੇਂਗਾ", "tu-f": "ਧੋਵੇਂਗੀ", "oh-m": "ਧੋਵੇਗਾ", "oh-f": "ਧੋਵੇਗੀ", "asi-m": "ਧੋਵਾਂਗੇ", "asi-f": "ਧੋਵਾਂਗੀਆਂ", "tusi-m": "ਧੋਵੋਗੇ", "tusi-f": "ਧੋਵੋਗੀਆਂ", "ohpl-m": "ਧੋਣਗੇ", "ohpl-f": "ਧੋਣਗੀਆਂ" }
+      readings: { "main-m": "dhovāṁgā", "main-f": "dhovāṁgī", "tu-m": "dhoveṁgā", "tu-f": "dhoveṁgī", "oh-m": "dhovegā", "oh-f": "dhovegī", "asi-m": "dhovāṁge", "asi-f": "dhovāṁgīāṁ", "tusi-m": "dhovoge", "tusi-f": "dhovogīāṁ", "ohpl-m": "dhoṇge", "ohpl-f": "dhoṇgīāṁ" }
+    - word: "pa-1177"
+      forms: { "main-m": "ਪਹਿਨਾਂਗਾ", "main-f": "ਪਹਿਨਾਂਗੀ", "tu-m": "ਪਹਿਨੇਂਗਾ", "tu-f": "ਪਹਿਨੇਂਗੀ", "oh-m": "ਪਹਿਨੇਗਾ", "oh-f": "ਪਹਿਨੇਗੀ", "asi-m": "ਪਹਿਨਾਂਗੇ", "asi-f": "ਪਹਿਨਾਂਗੀਆਂ", "tusi-m": "ਪਹਿਨੋਗੇ", "tusi-f": "ਪਹਿਨੋਗੀਆਂ", "ohpl-m": "ਪਹਿਨਣਗੇ", "ohpl-f": "ਪਹਿਨਣਗੀਆਂ" }
+      readings: { "main-m": "pahināṁgā", "main-f": "pahināṁgī", "tu-m": "pahineṁgā", "tu-f": "pahineṁgī", "oh-m": "pahinegā", "oh-f": "pahinegī", "asi-m": "pahināṁge", "asi-f": "pahināṁgīāṁ", "tusi-m": "pahinoge", "tusi-f": "pahinogīāṁ", "ohpl-m": "pahinṇge", "ohpl-f": "pahinṇgīāṁ" }
+    - word: "pa-1178"
+      forms: { "main-m": "ਖ਼ਰੀਦਾਂਗਾ", "main-f": "ਖ਼ਰੀਦਾਂਗੀ", "tu-m": "ਖ਼ਰੀਦੇਂਗਾ", "tu-f": "ਖ਼ਰੀਦੇਂਗੀ", "oh-m": "ਖ਼ਰੀਦੇਗਾ", "oh-f": "ਖ਼ਰੀਦੇਗੀ", "asi-m": "ਖ਼ਰੀਦਾਂਗੇ", "asi-f": "ਖ਼ਰੀਦਾਂਗੀਆਂ", "tusi-m": "ਖ਼ਰੀਦੋਗੇ", "tusi-f": "ਖ਼ਰੀਦੋਗੀਆਂ", "ohpl-m": "ਖ਼ਰੀਦਣਗੇ", "ohpl-f": "ਖ਼ਰੀਦਣਗੀਆਂ" }
+      readings: { "main-m": "k͟harīdāṁgā", "main-f": "k͟harīdāṁgī", "tu-m": "k͟harīdeṁgā", "tu-f": "k͟harīdeṁgī", "oh-m": "k͟harīdegā", "oh-f": "k͟harīdegī", "asi-m": "k͟harīdāṁge", "asi-f": "k͟harīdāṁgīāṁ", "tusi-m": "k͟harīdoge", "tusi-f": "k͟harīdogīāṁ", "ohpl-m": "k͟harīdṇge", "ohpl-f": "k͟harīdṇgīāṁ" }
+    - word: "pa-1179"
+      forms: { "main-m": "ਵੇਚਾਂਗਾ", "main-f": "ਵੇਚਾਂਗੀ", "tu-m": "ਵੇਚੇਂਗਾ", "tu-f": "ਵੇਚੇਂਗੀ", "oh-m": "ਵੇਚੇਗਾ", "oh-f": "ਵੇਚੇਗੀ", "asi-m": "ਵੇਚਾਂਗੇ", "asi-f": "ਵੇਚਾਂਗੀਆਂ", "tusi-m": "ਵੇਚੋਗੇ", "tusi-f": "ਵੇਚੋਗੀਆਂ", "ohpl-m": "ਵੇਚਣਗੇ", "ohpl-f": "ਵੇਚਣਗੀਆਂ" }
+      readings: { "main-m": "vecāṁgā", "main-f": "vecāṁgī", "tu-m": "veceṁgā", "tu-f": "veceṁgī", "oh-m": "vecegā", "oh-f": "vecegī", "asi-m": "vecāṁge", "asi-f": "vecāṁgīāṁ", "tusi-m": "vecoge", "tusi-f": "vecogīāṁ", "ohpl-m": "vecṇge", "ohpl-f": "vecṇgīāṁ" }
+    - word: "pa-1180"
+      forms: { "main-m": "ਫੜਾਂਗਾ", "main-f": "ਫੜਾਂਗੀ", "tu-m": "ਫੜੇਂਗਾ", "tu-f": "ਫੜੇਂਗੀ", "oh-m": "ਫੜੇਗਾ", "oh-f": "ਫੜੇਗੀ", "asi-m": "ਫੜਾਂਗੇ", "asi-f": "ਫੜਾਂਗੀਆਂ", "tusi-m": "ਫੜੋਗੇ", "tusi-f": "ਫੜੋਗੀਆਂ", "ohpl-m": "ਫੜਨਗੇ", "ohpl-f": "ਫੜਨਗੀਆਂ" }
+      readings: { "main-m": "phaṛāṁgā", "main-f": "phaṛāṁgī", "tu-m": "phaṛeṁgā", "tu-f": "phaṛeṁgī", "oh-m": "phaṛegā", "oh-f": "phaṛegī", "asi-m": "phaṛāṁge", "asi-f": "phaṛāṁgīāṁ", "tusi-m": "phaṛoge", "tusi-f": "phaṛogīāṁ", "ohpl-m": "phaṛnge", "ohpl-f": "phaṛngīāṁ" }
+    - word: "pa-1181"
+      forms: { "main-m": "ਸੁੱਟਾਂਗਾ", "main-f": "ਸੁੱਟਾਂਗੀ", "tu-m": "ਸੁੱਟੇਂਗਾ", "tu-f": "ਸੁੱਟੇਂਗੀ", "oh-m": "ਸੁੱਟੇਗਾ", "oh-f": "ਸੁੱਟੇਗੀ", "asi-m": "ਸੁੱਟਾਂਗੇ", "asi-f": "ਸੁੱਟਾਂਗੀਆਂ", "tusi-m": "ਸੁੱਟੋਗੇ", "tusi-f": "ਸੁੱਟੋਗੀਆਂ", "ohpl-m": "ਸੁੱਟਣਗੇ", "ohpl-f": "ਸੁੱਟਣਗੀਆਂ" }
+      readings: { "main-m": "suṭṭāṁgā", "main-f": "suṭṭāṁgī", "tu-m": "suṭṭeṁgā", "tu-f": "suṭṭeṁgī", "oh-m": "suṭṭegā", "oh-f": "suṭṭegī", "asi-m": "suṭṭāṁge", "asi-f": "suṭṭāṁgīāṁ", "tusi-m": "suṭṭoge", "tusi-f": "suṭṭogīāṁ", "ohpl-m": "suṭṭaṇge", "ohpl-f": "suṭṭaṇgīāṁ" }
+    - word: "pa-1182"
+      forms: { "main-m": "ਡਿੱਗਾਂਗਾ", "main-f": "ਡਿੱਗਾਂਗੀ", "tu-m": "ਡਿੱਗੇਂਗਾ", "tu-f": "ਡਿੱਗੇਂਗੀ", "oh-m": "ਡਿੱਗੇਗਾ", "oh-f": "ਡਿੱਗੇਗੀ", "asi-m": "ਡਿੱਗਾਂਗੇ", "asi-f": "ਡਿੱਗਾਂਗੀਆਂ", "tusi-m": "ਡਿੱਗੋਗੇ", "tusi-f": "ਡਿੱਗੋਗੀਆਂ", "ohpl-m": "ਡਿੱਗਣਗੇ", "ohpl-f": "ਡਿੱਗਣਗੀਆਂ" }
+      readings: { "main-m": "ḍiggāṁgā", "main-f": "ḍiggāṁgī", "tu-m": "ḍiggeṁgā", "tu-f": "ḍiggeṁgī", "oh-m": "ḍiggegā", "oh-f": "ḍiggegī", "asi-m": "ḍiggāṁge", "asi-f": "ḍiggāṁgīāṁ", "tusi-m": "ḍiggoge", "tusi-f": "ḍiggogīāṁ", "ohpl-m": "ḍiggaṇge", "ohpl-f": "ḍiggaṇgīāṁ" }
+    - word: "pa-1183"
+      forms: { "main-m": "ਚੁੱਕਾਂਗਾ", "main-f": "ਚੁੱਕਾਂਗੀ", "tu-m": "ਚੁੱਕੇਂਗਾ", "tu-f": "ਚੁੱਕੇਂਗੀ", "oh-m": "ਚੁੱਕੇਗਾ", "oh-f": "ਚੁੱਕੇਗੀ", "asi-m": "ਚੁੱਕਾਂਗੇ", "asi-f": "ਚੁੱਕਾਂਗੀਆਂ", "tusi-m": "ਚੁੱਕੋਗੇ", "tusi-f": "ਚੁੱਕੋਗੀਆਂ", "ohpl-m": "ਚੁੱਕਣਗੇ", "ohpl-f": "ਚੁੱਕਣਗੀਆਂ" }
+      readings: { "main-m": "cukkāṁgā", "main-f": "cukkāṁgī", "tu-m": "cukkeṁgā", "tu-f": "cukkeṁgī", "oh-m": "cukkegā", "oh-f": "cukkegī", "asi-m": "cukkāṁge", "asi-f": "cukkāṁgīāṁ", "tusi-m": "cukkoge", "tusi-f": "cukkogīāṁ", "ohpl-m": "cukkaṇge", "ohpl-f": "cukkaṇgīāṁ" }
+    - word: "pa-1184"
+      forms: { "main-m": "ਖਿੱਚਾਂਗਾ", "main-f": "ਖਿੱਚਾਂਗੀ", "tu-m": "ਖਿੱਚੇਂਗਾ", "tu-f": "ਖਿੱਚੇਂਗੀ", "oh-m": "ਖਿੱਚੇਗਾ", "oh-f": "ਖਿੱਚੇਗੀ", "asi-m": "ਖਿੱਚਾਂਗੇ", "asi-f": "ਖਿੱਚਾਂਗੀਆਂ", "tusi-m": "ਖਿੱਚੋਗੇ", "tusi-f": "ਖਿੱਚੋਗੀਆਂ", "ohpl-m": "ਖਿੱਚਣਗੇ", "ohpl-f": "ਖਿੱਚਣਗੀਆਂ" }
+      readings: { "main-m": "khiccāṁgā", "main-f": "khiccāṁgī", "tu-m": "khicceṁgā", "tu-f": "khicceṁgī", "oh-m": "khiccegā", "oh-f": "khiccegī", "asi-m": "khiccāṁge", "asi-f": "khiccāṁgīāṁ", "tusi-m": "khiccoge", "tusi-f": "khiccogīāṁ", "ohpl-m": "khiccaṇge", "ohpl-f": "khiccaṇgīāṁ" }
+    - word: "pa-1185"
+      forms: { "main-m": "ਧੱਕਾਂਗਾ", "main-f": "ਧੱਕਾਂਗੀ", "tu-m": "ਧੱਕੇਂਗਾ", "tu-f": "ਧੱਕੇਂਗੀ", "oh-m": "ਧੱਕੇਗਾ", "oh-f": "ਧੱਕੇਗੀ", "asi-m": "ਧੱਕਾਂਗੇ", "asi-f": "ਧੱਕਾਂਗੀਆਂ", "tusi-m": "ਧੱਕੋਗੇ", "tusi-f": "ਧੱਕੋਗੀਆਂ", "ohpl-m": "ਧੱਕਣਗੇ", "ohpl-f": "ਧੱਕਣਗੀਆਂ" }
+      readings: { "main-m": "dhakkāṁgā", "main-f": "dhakkāṁgī", "tu-m": "dhakkeṁgā", "tu-f": "dhakkeṁgī", "oh-m": "dhakkegā", "oh-f": "dhakkegī", "asi-m": "dhakkāṁge", "asi-f": "dhakkāṁgīāṁ", "tusi-m": "dhakkoge", "tusi-f": "dhakkogīāṁ", "ohpl-m": "dhakkaṇge", "ohpl-f": "dhakkaṇgīāṁ" }
+    - word: "pa-1186"
+      forms: { "main-m": "ਕੱਟਾਂਗਾ", "main-f": "ਕੱਟਾਂਗੀ", "tu-m": "ਕੱਟੇਂਗਾ", "tu-f": "ਕੱਟੇਂਗੀ", "oh-m": "ਕੱਟੇਗਾ", "oh-f": "ਕੱਟੇਗੀ", "asi-m": "ਕੱਟਾਂਗੇ", "asi-f": "ਕੱਟਾਂਗੀਆਂ", "tusi-m": "ਕੱਟੋਗੇ", "tusi-f": "ਕੱਟੋਗੀਆਂ", "ohpl-m": "ਕੱਟਣਗੇ", "ohpl-f": "ਕੱਟਣਗੀਆਂ" }
+      readings: { "main-m": "kaṭṭāṁgā", "main-f": "kaṭṭāṁgī", "tu-m": "kaṭṭeṁgā", "tu-f": "kaṭṭeṁgī", "oh-m": "kaṭṭegā", "oh-f": "kaṭṭegī", "asi-m": "kaṭṭāṁge", "asi-f": "kaṭṭāṁgīāṁ", "tusi-m": "kaṭṭoge", "tusi-f": "kaṭṭogīāṁ", "ohpl-m": "kaṭṭaṇge", "ohpl-f": "kaṭṭaṇgīāṁ" }
+    - word: "pa-1187"
+      forms: { "main-m": "ਤੋੜਾਂਗਾ", "main-f": "ਤੋੜਾਂਗੀ", "tu-m": "ਤੋੜੇਂਗਾ", "tu-f": "ਤੋੜੇਂਗੀ", "oh-m": "ਤੋੜੇਗਾ", "oh-f": "ਤੋੜੇਗੀ", "asi-m": "ਤੋੜਾਂਗੇ", "asi-f": "ਤੋੜਾਂਗੀਆਂ", "tusi-m": "ਤੋੜੋਗੇ", "tusi-f": "ਤੋੜੋਗੀਆਂ", "ohpl-m": "ਤੋੜਨਗੇ", "ohpl-f": "ਤੋੜਨਗੀਆਂ" }
+      readings: { "main-m": "toṛāṁgā", "main-f": "toṛāṁgī", "tu-m": "toṛeṁgā", "tu-f": "toṛeṁgī", "oh-m": "toṛegā", "oh-f": "toṛegī", "asi-m": "toṛāṁge", "asi-f": "toṛāṁgīāṁ", "tusi-m": "toṛoge", "tusi-f": "toṛogīāṁ", "ohpl-m": "toṛnge", "ohpl-f": "toṛngīāṁ" }
+    - word: "pa-1188"
+      forms: { "main-m": "ਬਣਾਵਾਂਗਾ", "main-f": "ਬਣਾਵਾਂਗੀ", "tu-m": "ਬਣਾਵੇਂਗਾ", "tu-f": "ਬਣਾਵੇਂਗੀ", "oh-m": "ਬਣਾਵੇਗਾ", "oh-f": "ਬਣਾਵੇਗੀ", "asi-m": "ਬਣਾਵਾਂਗੇ", "asi-f": "ਬਣਾਵਾਂਗੀਆਂ", "tusi-m": "ਬਣਾਓਗੇ", "tusi-f": "ਬਣਾਓਗੀਆਂ", "ohpl-m": "ਬਣਾਉਣਗੇ", "ohpl-f": "ਬਣਾਉਣਗੀਆਂ" }
+      readings: { "main-m": "baṇāvāṁgā", "main-f": "baṇāvāṁgī", "tu-m": "baṇāveṁgā", "tu-f": "baṇāveṁgī", "oh-m": "baṇāvegā", "oh-f": "baṇāvegī", "asi-m": "baṇāvāṁge", "asi-f": "baṇāvāṁgīāṁ", "tusi-m": "baṇāoge", "tusi-f": "baṇāogīāṁ", "ohpl-m": "baṇāuṇge", "ohpl-f": "baṇāuṇgīāṁ" }
+    - word: "pa-1189"
+      forms: { "main-m": "ਲੱਭਾਂਗਾ", "main-f": "ਲੱਭਾਂਗੀ", "tu-m": "ਲੱਭੇਂਗਾ", "tu-f": "ਲੱਭੇਂਗੀ", "oh-m": "ਲੱਭੇਗਾ", "oh-f": "ਲੱਭੇਗੀ", "asi-m": "ਲੱਭਾਂਗੇ", "asi-f": "ਲੱਭਾਂਗੀਆਂ", "tusi-m": "ਲੱਭੋਗੇ", "tusi-f": "ਲੱਭੋਗੀਆਂ", "ohpl-m": "ਲੱਭਣਗੇ", "ohpl-f": "ਲੱਭਣਗੀਆਂ" }
+      readings: { "main-m": "labbhāṁgā", "main-f": "labbhāṁgī", "tu-m": "labbheṁgā", "tu-f": "labbheṁgī", "oh-m": "labbhegā", "oh-f": "labbhegī", "asi-m": "labbhāṁge", "asi-f": "labbhāṁgīāṁ", "tusi-m": "labbhoge", "tusi-f": "labbhogīāṁ", "ohpl-m": "labbhaṇge", "ohpl-f": "labbhaṇgīāṁ" }
+    - word: "pa-1190"
+      forms: { "main-m": "ਗੁਆਵਾਂਗਾ", "main-f": "ਗੁਆਵਾਂਗੀ", "tu-m": "ਗੁਆਵੇਂਗਾ", "tu-f": "ਗੁਆਵੇਂਗੀ", "oh-m": "ਗੁਆਵੇਗਾ", "oh-f": "ਗੁਆਵੇਗੀ", "asi-m": "ਗੁਆਵਾਂਗੇ", "asi-f": "ਗੁਆਵਾਂਗੀਆਂ", "tusi-m": "ਗੁਆਓਗੇ", "tusi-f": "ਗੁਆਓਗੀਆਂ", "ohpl-m": "ਗੁਆਉਣਗੇ", "ohpl-f": "ਗੁਆਉਣਗੀਆਂ" }
+      readings: { "main-m": "guāvāṁgā", "main-f": "guāvāṁgī", "tu-m": "guāveṁgā", "tu-f": "guāveṁgī", "oh-m": "guāvegā", "oh-f": "guāvegī", "asi-m": "guāvāṁge", "asi-f": "guāvāṁgīāṁ", "tusi-m": "guāoge", "tusi-f": "guāogīāṁ", "ohpl-m": "guāuṇge", "ohpl-f": "guāuṇgīāṁ" }
+    - word: "pa-1191"
+      forms: { "main-m": "ਉਡੀਕਾਂਗਾ", "main-f": "ਉਡੀਕਾਂਗੀ", "tu-m": "ਉਡੀਕੇਂਗਾ", "tu-f": "ਉਡੀਕੇਂਗੀ", "oh-m": "ਉਡੀਕੇਗਾ", "oh-f": "ਉਡੀਕੇਗੀ", "asi-m": "ਉਡੀਕਾਂਗੇ", "asi-f": "ਉਡੀਕਾਂਗੀਆਂ", "tusi-m": "ਉਡੀਕੋਗੇ", "tusi-f": "ਉਡੀਕੋਗੀਆਂ", "ohpl-m": "ਉਡੀਕਣਗੇ", "ohpl-f": "ਉਡੀਕਣਗੀਆਂ" }
+      readings: { "main-m": "uḍīkāṁgā", "main-f": "uḍīkāṁgī", "tu-m": "uḍīkeṁgā", "tu-f": "uḍīkeṁgī", "oh-m": "uḍīkegā", "oh-f": "uḍīkegī", "asi-m": "uḍīkāṁge", "asi-f": "uḍīkāṁgīāṁ", "tusi-m": "uḍīkoge", "tusi-f": "uḍīkogīāṁ", "ohpl-m": "uḍīkṇge", "ohpl-f": "uḍīkṇgīāṁ" }
+    - word: "pa-1192"
+      forms: { "main-m": "ਰੁਕਾਂਗਾ", "main-f": "ਰੁਕਾਂਗੀ", "tu-m": "ਰੁਕੇਂਗਾ", "tu-f": "ਰੁਕੇਂਗੀ", "oh-m": "ਰੁਕੇਗਾ", "oh-f": "ਰੁਕੇਗੀ", "asi-m": "ਰੁਕਾਂਗੇ", "asi-f": "ਰੁਕਾਂਗੀਆਂ", "tusi-m": "ਰੁਕੋਗੇ", "tusi-f": "ਰੁਕੋਗੀਆਂ", "ohpl-m": "ਰੁਕਣਗੇ", "ohpl-f": "ਰੁਕਣਗੀਆਂ" }
+      readings: { "main-m": "rukāṁgā", "main-f": "rukāṁgī", "tu-m": "rukeṁgā", "tu-f": "rukeṁgī", "oh-m": "rukegā", "oh-f": "rukegī", "asi-m": "rukāṁge", "asi-f": "rukāṁgīāṁ", "tusi-m": "rukoge", "tusi-f": "rukogīāṁ", "ohpl-m": "rukṇge", "ohpl-f": "rukṇgīāṁ" }
+    - word: "pa-1193"
+      forms: { "main-m": "ਪਹੁੰਚਾਂਗਾ", "main-f": "ਪਹੁੰਚਾਂਗੀ", "tu-m": "ਪਹੁੰਚੇਂਗਾ", "tu-f": "ਪਹੁੰਚੇਂਗੀ", "oh-m": "ਪਹੁੰਚੇਗਾ", "oh-f": "ਪਹੁੰਚੇਗੀ", "asi-m": "ਪਹੁੰਚਾਂਗੇ", "asi-f": "ਪਹੁੰਚਾਂਗੀਆਂ", "tusi-m": "ਪਹੁੰਚੋਗੇ", "tusi-f": "ਪਹੁੰਚੋਗੀਆਂ", "ohpl-m": "ਪਹੁੰਚਣਗੇ", "ohpl-f": "ਪਹੁੰਚਣਗੀਆਂ" }
+      readings: { "main-m": "pahuñcāṁgā", "main-f": "pahuñcāṁgī", "tu-m": "pahuñceṁgā", "tu-f": "pahuñceṁgī", "oh-m": "pahuñcegā", "oh-f": "pahuñcegī", "asi-m": "pahuñcāṁge", "asi-f": "pahuñcāṁgīāṁ", "tusi-m": "pahuñcoge", "tusi-f": "pahuñcogīāṁ", "ohpl-m": "pahuñcṇge", "ohpl-f": "pahuñcṇgīāṁ" }
+    - word: "pa-1194"
+      forms: { "main-m": "ਵਰਤਾਂਗਾ", "main-f": "ਵਰਤਾਂਗੀ", "tu-m": "ਵਰਤੇਂਗਾ", "tu-f": "ਵਰਤੇਂਗੀ", "oh-m": "ਵਰਤੇਗਾ", "oh-f": "ਵਰਤੇਗੀ", "asi-m": "ਵਰਤਾਂਗੇ", "asi-f": "ਵਰਤਾਂਗੀਆਂ", "tusi-m": "ਵਰਤੋਗੇ", "tusi-f": "ਵਰਤੋਗੀਆਂ", "ohpl-m": "ਵਰਤਣਗੇ", "ohpl-f": "ਵਰਤਣਗੀਆਂ" }
+      readings: { "main-m": "vartāṁgā", "main-f": "vartāṁgī", "tu-m": "varteṁgā", "tu-f": "varteṁgī", "oh-m": "vartegā", "oh-f": "vartegī", "asi-m": "vartāṁge", "asi-f": "vartāṁgīāṁ", "tusi-m": "vartoge", "tusi-f": "vartogīāṁ", "ohpl-m": "vartṇge", "ohpl-f": "vartṇgīāṁ" }
+    - word: "pa-1195"
+      forms: { "main-m": "ਬੁਲਾਵਾਂਗਾ", "main-f": "ਬੁਲਾਵਾਂਗੀ", "tu-m": "ਬੁਲਾਵੇਂਗਾ", "tu-f": "ਬੁਲਾਵੇਂਗੀ", "oh-m": "ਬੁਲਾਵੇਗਾ", "oh-f": "ਬੁਲਾਵੇਗੀ", "asi-m": "ਬੁਲਾਵਾਂਗੇ", "asi-f": "ਬੁਲਾਵਾਂਗੀਆਂ", "tusi-m": "ਬੁਲਾਓਗੇ", "tusi-f": "ਬੁਲਾਓਗੀਆਂ", "ohpl-m": "ਬੁਲਾਉਣਗੇ", "ohpl-f": "ਬੁਲਾਉਣਗੀਆਂ" }
+      readings: { "main-m": "bulāvāṁgā", "main-f": "bulāvāṁgī", "tu-m": "bulāveṁgā", "tu-f": "bulāveṁgī", "oh-m": "bulāvegā", "oh-f": "bulāvegī", "asi-m": "bulāvāṁge", "asi-f": "bulāvāṁgīāṁ", "tusi-m": "bulāoge", "tusi-f": "bulāogīāṁ", "ohpl-m": "bulāuṇge", "ohpl-f": "bulāuṇgīāṁ" }
+    - word: "pa-1196"
+      forms: { "main-m": "ਜਿੱਤਾਂਗਾ", "main-f": "ਜਿੱਤਾਂਗੀ", "tu-m": "ਜਿੱਤੇਂਗਾ", "tu-f": "ਜਿੱਤੇਂਗੀ", "oh-m": "ਜਿੱਤੇਗਾ", "oh-f": "ਜਿੱਤੇਗੀ", "asi-m": "ਜਿੱਤਾਂਗੇ", "asi-f": "ਜਿੱਤਾਂਗੀਆਂ", "tusi-m": "ਜਿੱਤੋਗੇ", "tusi-f": "ਜਿੱਤੋਗੀਆਂ", "ohpl-m": "ਜਿੱਤਣਗੇ", "ohpl-f": "ਜਿੱਤਣਗੀਆਂ" }
+      readings: { "main-m": "jittāṁgā", "main-f": "jittāṁgī", "tu-m": "jitteṁgā", "tu-f": "jitteṁgī", "oh-m": "jittegā", "oh-f": "jittegī", "asi-m": "jittāṁge", "asi-f": "jittāṁgīāṁ", "tusi-m": "jittoge", "tusi-f": "jittogīāṁ", "ohpl-m": "jittaṇge", "ohpl-f": "jittaṇgīāṁ" }
+    - word: "pa-1197"
+      forms: { "main-m": "ਹਾਰਾਂਗਾ", "main-f": "ਹਾਰਾਂਗੀ", "tu-m": "ਹਾਰੇਂਗਾ", "tu-f": "ਹਾਰੇਂਗੀ", "oh-m": "ਹਾਰੇਗਾ", "oh-f": "ਹਾਰੇਗੀ", "asi-m": "ਹਾਰਾਂਗੇ", "asi-f": "ਹਾਰਾਂਗੀਆਂ", "tusi-m": "ਹਾਰੋਗੇ", "tusi-f": "ਹਾਰੋਗੀਆਂ", "ohpl-m": "ਹਾਰਨਗੇ", "ohpl-f": "ਹਾਰਨਗੀਆਂ" }
+      readings: { "main-m": "hārāṁgā", "main-f": "hārāṁgī", "tu-m": "hāreṁgā", "tu-f": "hāreṁgī", "oh-m": "hāregā", "oh-f": "hāregī", "asi-m": "hārāṁge", "asi-f": "hārāṁgīāṁ", "tusi-m": "hāroge", "tusi-f": "hārogīāṁ", "ohpl-m": "hārnge", "ohpl-f": "hārngīāṁ" }
+    - word: "pa-1198"
+      forms: { "main-m": "ਮੰਗਾਂਗਾ", "main-f": "ਮੰਗਾਂਗੀ", "tu-m": "ਮੰਗੇਂਗਾ", "tu-f": "ਮੰਗੇਂਗੀ", "oh-m": "ਮੰਗੇਗਾ", "oh-f": "ਮੰਗੇਗੀ", "asi-m": "ਮੰਗਾਂਗੇ", "asi-f": "ਮੰਗਾਂਗੀਆਂ", "tusi-m": "ਮੰਗੋਗੇ", "tusi-f": "ਮੰਗੋਗੀਆਂ", "ohpl-m": "ਮੰਗਣਗੇ", "ohpl-f": "ਮੰਗਣਗੀਆਂ" }
+      readings: { "main-m": "maṅgāṁgā", "main-f": "maṅgāṁgī", "tu-m": "maṅgeṁgā", "tu-f": "maṅgeṁgī", "oh-m": "maṅgegā", "oh-f": "maṅgegī", "asi-m": "maṅgāṁge", "asi-f": "maṅgāṁgīāṁ", "tusi-m": "maṅgoge", "tusi-f": "maṅgogīāṁ", "ohpl-m": "maṅgṇge", "ohpl-f": "maṅgṇgīāṁ" }
+    - word: "pa-1199"
+      forms: { "main-m": "ਖੜ੍ਹਾਂਗਾ", "main-f": "ਖੜ੍ਹਾਂਗੀ", "tu-m": "ਖੜ੍ਹੇਂਗਾ", "tu-f": "ਖੜ੍ਹੇਂਗੀ", "oh-m": "ਖੜ੍ਹੇਗਾ", "oh-f": "ਖੜ੍ਹੇਗੀ", "asi-m": "ਖੜ੍ਹਾਂਗੇ", "asi-f": "ਖੜ੍ਹਾਂਗੀਆਂ", "tusi-m": "ਖੜ੍ਹੋਗੇ", "tusi-f": "ਖੜ੍ਹੋਗੀਆਂ", "ohpl-m": "ਖੜ੍ਹਨਗੇ", "ohpl-f": "ਖੜ੍ਹਨਗੀਆਂ" }
+      readings: { "main-m": "khaṛhāṁgā", "main-f": "khaṛhāṁgī", "tu-m": "khaṛheṁgā", "tu-f": "khaṛheṁgī", "oh-m": "khaṛhegā", "oh-f": "khaṛhegī", "asi-m": "khaṛhāṁge", "asi-f": "khaṛhāṁgīāṁ", "tusi-m": "khaṛhoge", "tusi-f": "khaṛhogīāṁ", "ohpl-m": "khaṛhange", "ohpl-f": "khaṛhangīāṁ" }
+    - word: "pa-4405"
+      forms: { "main-m": "ਫਿਰਾਂਗਾ", "main-f": "ਫਿਰਾਂਗੀ", "tu-m": "ਫਿਰੇਂਗਾ", "tu-f": "ਫਿਰੇਂਗੀ", "oh-m": "ਫਿਰੇਗਾ", "oh-f": "ਫਿਰੇਗੀ", "asi-m": "ਫਿਰਾਂਗੇ", "asi-f": "ਫਿਰਾਂਗੀਆਂ", "tusi-m": "ਫਿਰੋਗੇ", "tusi-f": "ਫਿਰੋਗੀਆਂ", "ohpl-m": "ਫਿਰਨਗੇ", "ohpl-f": "ਫਿਰਨਗੀਆਂ" }
+      readings: { "main-m": "phirāṁgā", "main-f": "phirāṁgī", "tu-m": "phireṁgā", "tu-f": "phireṁgī", "oh-m": "phiregā", "oh-f": "phiregī", "asi-m": "phirāṁge", "asi-f": "phirāṁgīāṁ", "tusi-m": "phiroge", "tusi-f": "phirogīāṁ", "ohpl-m": "phirnge", "ohpl-f": "phirngīāṁ" }
+rules:
+  - id: "pa-rule-future"
+    slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]
+    words: [{ word: "ਜਾਣਾ", reading: "jāṇā" }, { word: "ਜਾਵਾਂਗਾ", reading: "jāvāṁgā" }, { word: "ਜਾਵਾਂਗੀ", reading: "jāvāṁgī" }, { word: "ਕਰਨਾ", reading: "karnā" }, { word: "ਕਰਾਂਗਾ", reading: "karāṁgā" }, { word: "ਕਰਾਂਗੀ", reading: "karāṁgī" }, { word: "ਕਰੇਂਗਾ", reading: "kareṁgā" }, { word: "ਕਰੋਗੇ", reading: "karoge" }, { word: "ਕਰੇਗਾ", reading: "karegā" }, { word: "ਕਰਨਗੇ", reading: "karnge" }, { word: "ਜਾਵਾਂਗੇ", reading: "jāvāṁge" }, { word: "ਜਾਵੇਂਗਾ", reading: "jāveṁgā" }, { word: "ਜਾਓਗੇ", reading: "jāoge" }, { word: "ਜਾਵੇਗਾ", reading: "jāvegā" }, { word: "ਜਾਣਗੇ", reading: "jāṇge" }, { word: "-ਗਾ", reading: "-gā" }, { word: "-ਗੀ", reading: "-gī" }, { word: "-ਗੇ", reading: "-ge" }, { word: "-ਗੀਆਂ", reading: "-gīāṁ" }]
