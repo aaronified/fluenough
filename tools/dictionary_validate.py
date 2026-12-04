@@ -251,8 +251,10 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
     # Entries.
     fcfg = {"search": m["search"]}
     col = dl.Collator({"collation": {"alphabet": m["alphabet"],
-                                    "sort": m.get("sort", "alphabet")}})
+                                    "sort": m.get("sort", "alphabet")},
+                       "search": {k: m["search"][k] for k in ("lower_map",) if k in m["search"]}})
     count = m["counts"]["entries"]
+    info_only = m["search"].get("forms_info_only_tags") or []
     if cfg is None:
         cfg = {"scripts": [], "filters": {"pos": {}}}
         cfg_known = False
@@ -291,6 +293,9 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
                 nforms += 1
                 if not 0 <= t < len(m["tagsets"]):
                     err.add(f"entry {n}: tag set {t} out of range")
+                    continue
+                if info_only and dl.dropped_tags(m["tagsets"][t], info_only):
+                    continue        # shown in the entry, not a search key
                 fk = dl.fold(form, fcfg)
                 if fk not in hk:
                     expected.add((fk, n, "f"))

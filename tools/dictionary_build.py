@@ -74,6 +74,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
     tagsets = [list(t) for t, _ in sorted(tagset_count.items(), key=lambda kv: (-kv[1], kv[0]))]
     tagset_id = {tuple(t): i for i, t in enumerate(tagsets)}
     dropped_links = 0
+    info_only = flt.get("forms_info_only_tags") or []
     lines: list[str] = []
     index: dict[str, tuple[list[int], list[int]]] = {}
     gloss_hits: dict[str, dict[int, tuple[int, int]]] = defaultdict(dict)
@@ -134,7 +135,9 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         for k in dict.fromkeys(hkeys):
             if n not in key_rows(k)[0]:
                 key_rows(k)[0].append(n)
-        for form, _ in e.get("fm", []):
+        for form, ftags in e.get("fm", []):
+            if info_only and dl.dropped_tags(ftags, info_only):
+                continue        # shown in the entry, not a search key (filters.forms_info_only_tags)
             fk = dl.fold(form, cfg)
             if fk not in hkeys and n not in key_rows(fk)[1]:
                 key_rows(fk)[1].append(n)
@@ -218,8 +221,11 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                    "lowercase": cfg["search"]["lowercase"],
                    # Optional fold rules, in the manifest only when the config has them
                    # (Dictionary-Pack-Format.md, "Search keys"): the reader folds the same way.
-                   **{k: cfg["search"][k] for k in ("kana_fold", "fold_map", "drop_chars")
-                      if cfg["search"].get(k)}},
+                   **{k: cfg["search"][k] for k in ("kana_fold", "lower_map", "fold_map", "drop_chars")
+                      if cfg["search"].get(k)},
+                   # Form rows with one of these tags are not search keys (the validator
+                   # and readers expect no index row for them).
+                   **({"forms_info_only_tags": info_only} if info_only else {})},
         "alphabet": cfg["collation"]["alphabet"],
         **({"sort": cfg["collation"]["sort"]}
            if cfg["collation"].get("sort", "alphabet") != "alphabet" else {}),
