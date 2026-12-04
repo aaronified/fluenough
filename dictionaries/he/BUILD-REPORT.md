@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 18.6 s | 183.8 MB |
-| convert | 3.0 s | 202.9 MB |
-| link examples | 37.8 s | 422.8 MB |
-| normalise | 1.4 s | 210.4 MB |
-| validate entries | 1.8 s | 20.4 MB |
-| build | 3.2 s | 200.5 MB |
+| fetch (streams the dump) | 18.1 s | 184.0 MB |
+| convert | 2.9 s | 202.5 MB |
+| link examples | 38.5 s | 423.0 MB |
+| normalise | 1.4 s | 210.5 MB |
+| validate entries | 1.6 s | 20.8 MB |
+| build | 2.9 s | 200.9 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 2731155 bytes in 20 files; largest file {'name': 'e0007.jsonl.gz', 'bytes': 212087}.
-* By part (bytes): {'e': 2139514, 'i': 448226, 'NOTICE.md': 2271, 'manifest.json': 10121, 'g': 130695, 'LICENSE.txt': 328}.
+* Pack: 2730836 bytes in 20 files; largest file {'name': 'e0007.jsonl.gz', 'bytes': 212087}.
+* By part (bytes): {'e': 2139195, 'i': 448226, 'NOTICE.md': 2271, 'manifest.json': 10121, 'g': 130695, 'LICENSE.txt': 328}.
 
 ## Coverage (entries with the field)
 
@@ -38,15 +38,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `s` | 11757 | 100.0% |
 | `g` | 1462 | 12.4% |
 | `fm` | 8068 | 68.6% |
-| `ex` | 4931 | 41.9% |
+| `ex` | 4930 | 41.9% |
 | `ety` | 5511 | 46.9% |
 | `rel` | 461 | 3.9% |
-| senses with an example | 1211 of 16877 | 7.2% |
+| senses with an example | 1210 of 16877 | 7.2% |
 | senses with tags | 6811 of 16877 | 40.4% |
 | senses with synonyms | 360 of 16877 | 2.1% |
-| entries with any example (sense or Tatoeba) | 5332 | 45.4% |
+| entries with any example (sense or Tatoeba) | 5330 | 45.3% |
 
-Examples: {'pairs_read': 173046, 'pairs_blocked': 937, 'pairs_blocked_by_reason': {'too many digits': 134, "the word 'tatoeba'": 123, "the word 'shit'": 39, "the word 'fuck'": 26, "the word 'ass'": 22, "the word 'התאבד'": 21, "the word 'sex'": 20, "the word 'להתאבד'": 20, "the word 'התאבדה'": 17, "the word 'זין'": 16, "the word 'חרא'": 16, "the phrase '(?:רוצה|רוצים|רצה|רצתה|רציתי) למות'": 14, "the word 'אנס'": 12, "the word 'זונה'": 12, "the word 'bullshit'": 12, "the word 'fucking'": 11, "the word 'fbi'": 10, "the phrase '(?:^| )[והבלמכש]{0,3}(?:הרג|הרגה|הרגו|הרגתי|הרגת|הרגנו|הורג|הורגת|הורגים|הורגות|להרוג|יהרוג|תהרוג|אהרוג|נהרוג|רצח|רצחה|רצחו|רצחתי|רצחת|לרצוח|ירצח|תרצח|ארצח|נרצח) (?:את )?עצמ\\\\w*'": 9, "the word 'סקסי'": 8, "the word 'dick'": 8, "the word 'c'": 7, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 7, "the phrase '(?:^| )[והבלמכש]{0,3}(?:ירה|ירתה|ירו|ירתי|לירות|יירה|תירה|אירה) ב(?:עצמ\\\\w*)'": 7, "the word 'ryck'": 7, "the phrase '\\\\bstrangl'": 6}, 'pairs_in_length_range': 156083, 'pairs_linked_to_an_entry': 86434, 'links_dropped_translation_does_not_say_the_gloss': 315504, 'entries': 11757, 'entries_sensitive_without_tatoeba': 51, 'entries_with_tatoeba_examples': 4931, 'entries_with_a_wiktionary_sense_example': 1001, 'entries_with_any_example': 5332, 'share_entries_with_any_example': 0.4535, 'entries_by_number_of_tatoeba_examples': {'1': 1216, '2': 632, '3': 3083}}
+Examples: {'pairs_read': 173046, 'pairs_blocked': 939, 'pairs_blocked_by_reason': {'too many digits': 134, "the word 'tatoeba'": 123, "the word 'shit'": 39, "the word 'fuck'": 26, "the word 'ass'": 22, "the word 'התאבד'": 21, "the word 'sex'": 20, "the word 'להתאבד'": 20, "the word 'התאבדה'": 17, "the word 'זין'": 16, "the word 'חרא'": 16, "the phrase '(?:רוצה|רוצים|רצה|רצתה|רציתי) למות'": 14, "the word 'אנס'": 12, "the word 'זונה'": 12, "the word 'bullshit'": 12, "the word 'fucking'": 11, "the word 'fbi'": 10, "the phrase '(?:^| )[והבלמכש]{0,3}(?:הרג|הרגה|הרגו|הרגתי|הרגת|הרגנו|הורג|הורגת|הורגים|הורגות|להרוג|יהרוג|תהרוג|אהרוג|נהרוג|רצח|רצחה|רצחו|רצחתי|רצחת|לרצוח|ירצח|תרצח|ארצח|נרצח) (?:את )?עצמ\\\\w*'": 9, "the word 'סקסי'": 8, "the word 'dick'": 8, "the word 'c'": 7, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 7, "the phrase '(?:^| )[והבלמכש]{0,3}(?:ירה|ירתה|ירו|ירתי|לירות|יירה|תירה|אירה) ב(?:עצמ\\\\w*)'": 7, "the word 'ryck'": 7, "the phrase '\\\\bstrangl'": 6}, 'pairs_in_length_range': 156081, 'pairs_linked_to_an_entry': 86432, 'links_dropped_translation_does_not_say_the_gloss': 315501, 'entries': 11757, 'entries_sensitive_without_tatoeba': 52, 'entries_with_tatoeba_examples': 4930, 'entries_with_a_wiktionary_sense_example': 1000, 'entries_with_any_example': 5330, 'share_entries_with_any_example': 0.4533, 'entries_by_number_of_tatoeba_examples': {'1': 1215, '2': 633, '3': 3082}}
 
 Links to words the pack lacks, dropped: 4970.
 
@@ -62,7 +62,7 @@ Links to words the pack lacks, dropped: 4970.
 * 45: sense dropped: tagged obsolete (e.g. רב, רב, קרא, בד, בד)
 * 39: sense dropped: tagged derogatory (e.g. כלב, ז׳רגון, ילד, עלוקה, ירידה)
 * 34: sense dropped: tagged vulgar (e.g. חרא, חרא, תחת, ציצי, זין)
-* 24: example dropped: a blocked word, link or number (e.g. עבר, עלה, יא, פין, משפט)
+* 25: example dropped: a blocked word, link or number (e.g. עבר, עלה, יא, פין, משפט)
 * 17: sense dropped: tagged proscribed (e.g. הלך, נשר, ישראלי, ישראלי, נמר)
 * 15: sense dropped: no gloss (e.g. קרט, פ׳, מעי, ילדי, וידע)
 * 3: sense dropped: tagged offensive (e.g. רוסי, רוסי, עבודה שחורה)
