@@ -986,6 +986,11 @@ class OtherScriptKeysTest(unittest.TestCase):
         # Where marks are stripped anyway the two are one key.
         self.assertEqual(dl.other_script_keys([self.POINTED], dl.load_config("es")), [self.PLAIN])
 
+    def test_an_indic_spelling_keeps_its_vowel_signs(self):
+        cfg = self.cfg_keep_marks()
+        pul = "\u092a\u0941\u0932"
+        self.assertEqual(dl.other_script_keys([pul], cfg), [pul])
+
     def test_a_pointed_spelling_is_found_by_the_unpointed_and_the_pointed_query(self):
         with tempfile.TemporaryDirectory() as d:
             pack, _ = self.build(Path(d), self.cfg_keep_marks(), [self.POINTED])
