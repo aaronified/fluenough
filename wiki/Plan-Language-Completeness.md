@@ -203,7 +203,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Turkish | tr | #369 | third list and others (first words only) | no ranked priority | path of 84 units, 1 built; 3 core files |
 | Basque | eu | #372 | third list and others (first words only) | no ranked priority | path of 83 units, 1 built; 3 core files |
 | Irish | ga | #373 | third list and others (first words only) | no ranked priority | path of 85 units, 1 built; 3 core files |
-| Arabic | ar | #374 | third list and others (first words only) | no ranked priority | path of 91 units, 1 built; 3 core files |
+| Arabic | ar | #374 | third list (to A1) | no ranked priority | A1 built (2026-12-04, #1860, #1863, #1864, #1866, #1868, [Deck-Work-Queue-AR](Deck-Work-Queue-AR.md); all await the owner's merge): path units 1 to 34 written to the A1 mark (`ar-animals`): 3 script decks, 5 grammar units with sentences decks, 25 word units, 616 word cards plus the older 30, `phonetic` on 818; A2, B1 and genre decks out of scope |
 | Cantonese | yue | #377 | third list and others (first words only) | no ranked priority | path of 86 units, 1 built; 3 core files |
 | Thai | th | #381 | third list and others (first words only) | no ranked priority | path of 86 units, 1 built; 3 core files |
 | Vietnamese | vi | #380 | third list and others (first words only) | no ranked priority | path of 83 units, 1 built; 3 core files |
