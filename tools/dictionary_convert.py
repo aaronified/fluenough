@@ -554,6 +554,13 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             skips.add("form not kept: its base word's part of speech takes no forms (filters.no_forms_pos)",
                       f"{form} -> {base}")
             continue
+        # A redirect row is a forms row: the config's drop_form_tags and the
+        # always-on error- rule judge its tags too (abbreviation, misspelling).
+        bad = dl.dropped_tags(tags, flt["drop_form_tags"]) or [
+            t for t in tags if t.lower().startswith("error-")]
+        if bad:
+            skips.add(f"form not kept: its sense is tagged {bad[0]} (filters.drop_form_tags)", f"{form} -> {base}")
+            continue
         if any(f[0] == form for f in e["fm"]):
             already += 1
             continue

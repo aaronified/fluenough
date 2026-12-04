@@ -1682,5 +1682,44 @@ class BlocklistAuditTest(unittest.TestCase):
             self.assertEqual(dv.main(["--audit-blocklist", d]), 0)
 
 
+class RedirectRowTagsTest(unittest.TestCase):
+    def convert(self, tags, drop=("abbreviation", "misspelling")):
+        cfg = batch_cfg(filters={"drop_form_tags": list(drop)})
+        fo = form_of("cas", "casa")
+        fo["senses"][0]["tags"] = tags
+        return dc.convert(cfg, [rec("casa"), fo])
+
+    def rows(self, entries):
+        return [f[0] for f in entries[0].get("fm", [])]
+
+    def test_a_form_of_sense_tagged_with_a_dropped_form_tag_gives_no_row(self):
+        entries, report = self.convert(["abbreviation", "form-of"])
+        self.assertEqual(self.rows(entries), [])
+        self.assertIn("form not kept: its sense is tagged abbreviation (filters.drop_form_tags)", report["skipped"])
+
+    def test_the_comparison_is_in_lower_case_and_an_alt_of_row_is_judged_by_its_own_tags(self):
+        entries, report = self.convert(["Abbreviation"])
+        self.assertIn("form not kept: its sense is tagged abbreviation (filters.drop_form_tags)", report["skipped"])
+        self.assertEqual(self.rows(entries), [])
+        cfg = batch_cfg(filters={"drop_form_tags": ["alternative"]})
+        alt = {"word": "cas", "pos": "noun", "forms": [],
+               "senses": [{"glosses": ["x"], "alt_of": [{"word": "casa"}]}]}
+        entries, _ = dc.convert(cfg, [rec("casa"), alt])
+        self.assertEqual(self.rows(entries), ["cas"])      # the added `alternative` tag is not judged
+
+    def test_an_error_tag_drops_the_row_always(self):
+        cfg = batch_cfg()
+        fo = form_of("cas", "casa")
+        fo["senses"][0]["tags"] = ["error-unknown-tag"]
+        entries, _ = dc.convert(cfg, [rec("casa"), fo])
+        self.assertEqual(self.rows(entries), ["cas"])      # convert_senses removes it from the sense first
+
+    def test_an_untagged_form_of_gives_one_row_and_no_config_is_unchanged(self):
+        entries, _ = self.convert([])
+        self.assertEqual(self.rows(entries), ["cas"])
+        entries, _ = self.convert(["abbreviation"], drop=())
+        self.assertEqual(self.rows(entries), ["cas"])
+
+
 if __name__ == "__main__":
     unittest.main()
