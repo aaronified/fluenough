@@ -170,7 +170,8 @@ void main() {
       'Un niño ríe mucho en casa',
     ];
     final decks = MemoryDeckSource(<String, String>{
-      'decks/es/es-en-kids.yaml': '''
+      'decks/es/es-en-kids.yaml':
+          '''
 schema: 1
 id: es-en-kids
 name: "Kids"
@@ -207,11 +208,15 @@ ${[for (final (i, t) in sentences.indexed) '  - { id: es-en-kids-${(i + 3).toStr
       300,
       scrollable: scroll,
     );
+    await tester.ensureVisible(find.text(l10n.wordsEntryShowAll('7')));
+    await tester.pumpAndSettle();
     await tester.tap(find.text(l10n.wordsEntryShowAll('7')));
     await tester.pumpAndSettle();
     expect(find.text(meta(l10n.wordsCardFitSentence)), findsNWidgets(5));
     expect(find.text(l10n.wordsEntryShowFewer), findsOneWidget);
     // A card opens as a lesson shows it, with a way to its deck.
+    await tester.ensureVisible(find.text(meta(l10n.wordsCardFitWord)));
+    await tester.pumpAndSettle();
     await tester.tap(find.text(meta(l10n.wordsCardFitWord)));
     await tester.pumpAndSettle();
     expect(find.text(l10n.wordsCardOpenDeck), findsOneWidget);
