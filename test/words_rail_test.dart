@@ -82,8 +82,8 @@ void main() {
         find.bySemanticsLabel(l10n.wordsRailLabel),
       );
       expect(node.value, l10n.wordsRailValue('B', 2, 4));
-      tester.semantics.increase(find.bySemanticsLabel(l10n.wordsRailLabel));
-      tester.semantics.decrease(find.bySemanticsLabel(l10n.wordsRailLabel));
+      tester.semantics.increase(find.semantics.byLabel(l10n.wordsRailLabel));
+      tester.semantics.decrease(find.semantics.byLabel(l10n.wordsRailLabel));
       expect(picked, <int>[2, 0]);
       handle.dispose();
     });

@@ -801,7 +801,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final manifest = reader.manifest;
-    EdgeInsetsGeometry padding = EdgeInsetsDirectional.fromSTEB(
+    final EdgeInsetsGeometry padding = EdgeInsetsDirectional.fromSTEB(
       16,
       0,
       endPad,
