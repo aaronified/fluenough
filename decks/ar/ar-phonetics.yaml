@@ -1,0 +1,47 @@
+schema: 1
+kind: "phonetics"
+id: "ar-phonetics"
+language: "ar"
+variety: "Modern Standard Arabic, careful and pausal, as the course's broad ipa writes it (tools/transcribe.py arabic_ipa(): read from the card's reading; no stress mark; a a: i i: u u:; a doubled consonant for a geminate; sˤ dˤ tˤ ðˤ for ṣ ḍ ṭ ẓ; ħ ʕ q x ɣ θ ð ʃ dʒ; a glottal stop before every vowel-initial word), with the literary pronunciation of jīm as dʒ, not a regional dialect (Egyptian, Levantine, Gulf, Maghrebi)"
+description: "Rules that turn a card's broad ipa into its narrow [ ] form, in order. Written for tools/derive_phonetic.py, never read by the app. Each rule applies the regular expression to the whole ipa string and replaces every match; the next rule works on the result. Only attested Modern Standard Arabic allophony is here: a doubled consonant written long, the vowels a and aː retracted to ɑ and ɑː next to an emphatic consonant (ṣ ḍ ṭ ẓ) and next to q, emphasis passing to the coronal consonant next to an emphatic, and aspiration of t and k before a vowel. Wiktionary has no usable narrow Arabic variety, so none is imported and every card is derived by these rules (tools/phonetic_languages.yaml). Left out, on purpose: stress (the broad ipa leaves it out); the spread of the retracted vowels further than the next sound ('a fair distance in both directions', but how far is not a rule); the realisations of i and u near an emphatic ([ɪ ~ e ~ ɨ] and [ʊ ~ o ~ ʉ], a range, not a rule); pausal behaviour of a final geminate and of a final stop (the sources do not agree or are silent); the elision of the article's hamza after another word (hamzat al-wasl; the broad ipa keeps it in every word); the shortening of final long vowels (a dialect trait); the monophthongisation of aj and aw (a dialect trait, the course teaches the literary diphthongs); velar or uvular variants of x and ɣ (χ ʁ; regional); the dark l of Allah (no such card). Where a rule may misfire it is listed for the review queue (docs/review-queue/ar.md): the retraction of a next to q, how far emphasis passes to a neighbouring coronal, and the aspiration of t and k. The rules ship unreviewed: not verified by an Arabic phonetician. Source is Wikipedia 'Arabic phonology', read 2026-12-04."
+rules:
+  # A doubled affricate (dʒdʒ) is one long affricate. Before the single-sound rule, so d of dʒ is not read alone.
+  - id: "ar-geminate-affricate"
+    pattern: 'dʒdʒ'
+    replace: 'dʒː'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Consonants\", read 2026-12-04 (CC BY-SA 4.0): \"Long (geminate or double) consonants are pronounced exactly like short consonants, but last longer.\" The broad ipa writes a geminate as a doubled letter; the length mark ː after the affricate is the course's choice of symbol."
+  # A doubled consonant is one long consonant (kabbar becomes kabːar). The emphatic mark stays with the consonant (sˤsˤ becomes sˤː).
+  - id: "ar-geminate"
+    pattern: '([bdfhjklmnqrstwzðθʃxɣħʕʔ]ˤ?)\1(?!ː)'
+    replace: '\1ː'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Consonants\", read 2026-12-04 (CC BY-SA 4.0): \"Long (geminate or double) consonants are pronounced exactly like short consonants, but last longer.\" The length mark ː is written here instead of the doubled letter, as the course's other rules files do."
+  # a and aː are retracted before an emphatic consonant (tˤ dˤ sˤ ðˤ).
+  - id: "ar-emphatic-retraction-before"
+    pattern: 'a(ː?)(?=[sdtð]ˤ)'
+    replace: 'ɑ\1'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Vowels\", read 2026-12-04 (CC BY-SA 4.0): \"/a, aː/ retracted to [ɑ] in the environment of a neighboring emphatic consonant\"; on Literary Arabic the page says \"the backed or 'emphatic' vowel allophones spread a fair distance in both directions\". Only the vowel next to the emphatic is written (unreviewed)."
+  # a and aː are retracted after an emphatic consonant (the emphatic may be long).
+  - id: "ar-emphatic-retraction-after"
+    pattern: '(?:(?<=ˤ)|(?<=ˤː))a(ː?)'
+    replace: 'ɑ\1'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Vowels\", read 2026-12-04 (CC BY-SA 4.0): \"/a, aː/ retracted to [ɑ] in the environment of a neighboring emphatic consonant\"; \"the backed or 'emphatic' vowel allophones spread a fair distance in both directions\". Only the vowel next to the emphatic is written (unreviewed)."
+  # a and aː are retracted next to the uvular stop q. Uncertain: Wikipedia names q as the emphatic counterpart of k but does not state the retraction.
+  - id: "ar-uvular-retraction"
+    pattern: '(?:a(ː?)(?=q)|(?<=q)a(ː?)|(?<=qː)a(ː?))'
+    replace: 'ɑ\1\2'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Consonants\", read 2026-12-04 (CC BY-SA 4.0): \"/q ħ ʕ/ can be considered the emphatic counterparts to /k h ʔ/ respectively\", and section \"Vowels\": \"/a, aː/ retracted to [ɑ] in the environment of a neighboring emphatic consonant\". The page does not say outright that q retracts a; the rule applies the same retraction to q (unreviewed, on the review queue)."
+  # A coronal next to an emphatic takes its emphasis (a sound next to ṭ, ṣ, ḍ, ẓ is pharyngealised too).
+  - id: "ar-emphasis-spread-after"
+    pattern: '(?:(?<=ˤ)|(?<=ˤː))([tdszlnrθð])(?!ˤ)'
+    replace: '\1ˤ'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Consonants\", notes, read 2026-12-04 (CC BY-SA 4.0): \"The emphatic coronals /tˤ dˤ sˤ ðˤ/ cause assimilation of emphasis to adjacent non-emphatic coronal consonants.\" Only the next sound after the emphatic is written; how far and how strongly emphasis passes varies by speaker (unreviewed)."
+  # The same before an emphatic (the sound just before ṭ, ṣ, ḍ, ẓ).
+  - id: "ar-emphasis-spread-before"
+    pattern: '([tdszlnrθð])(?!ˤ)(?=[sdtð]ˤ)'
+    replace: '\1ˤ'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Consonants\", notes, read 2026-12-04 (CC BY-SA 4.0): \"The emphatic coronals /tˤ dˤ sˤ ðˤ/ cause assimilation of emphasis to adjacent non-emphatic coronal consonants.\" Only the sound just before the emphatic is written (unreviewed)."
+  # t and k are aspirated before a vowel (the start of a syllable); tˤ and q are not.
+  - id: "ar-aspiration"
+    pattern: '([tk])(ː?)(?=[aɑiu])'
+    replace: '\1ʰ\2'
+    source: "en.wikipedia.org, \"Arabic phonology\", section \"Consonants\", notes, read 2026-12-04 (CC BY-SA 4.0): \"/t k/ are aspirated [tʰ kʰ] while /tˤ q/ are not.\" The rule writes the aspiration only where the stop starts a syllable (before a vowel); the broad ipa does not mark syllables, so a stop before a consonant stays plain. The aspiration of Arabic t and k is light (unreviewed)."

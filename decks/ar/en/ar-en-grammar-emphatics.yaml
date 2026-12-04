@@ -1,0 +1,21 @@
+schema: 1
+id: "ar-en-grammar-emphatics"
+kind: "layer"
+core: "ar-grammar-emphatics"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Plain and emphatic letters"
+license: "CC-BY-SA-4.0"
+description: "Four pairs of words that show the emphatic letters ص (ṣād), ط (ṭāʾ), ض (ḍād) and ظ (ẓāʾ) against their plain partners س (sīn), ت (tāʾ), د (dāl) and ذ (dhāl). An emphatic letter is said with the back of the tongue raised and the throat tightened. Taken from Wikipedia's page on Arabic phonology. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Plain and emphatic letters"
+  slot_name: "word"
+  slots:
+    "plain": "with the plain letter"
+    "emphatic": "with the emphatic letter"
+  entries:
+    "s-sad": "سيف (sayf), sword, has the plain س (sīn); صيف (ṣayf), summer, has the emphatic ص (ṣād): the two words differ only by that letter"
+    "t-ta": "تين (tīn), fig, has the plain ت (tāʾ); طين (ṭīn), mud, has the emphatic ط (ṭāʾ): the two words differ only by that letter"
+    "d-dad": "درس (dars), lesson, has the plain د (dāl); ضرس (ḍirs), molar tooth, has the emphatic ض (ḍād); the vowel differs as well as the letter"
+    "dh-za": "ذهب (dhahab), gold, has the plain ذ (dhāl), the th of \"this\"; ظل (ẓill), shadow, has the emphatic ظ (ẓāʾ); not a minimal pair, but the two letters contrast in the same way"
+  notes: "An emphatic letter is said with the back of the tongue raised towards the soft palate and the throat tightened. The emphasis colours the vowels next to it, so a sounds darker near ṣ, ḍ, ṭ and ẓ than near s, d, t and dh, and the whole syllable seems lower. The four emphatics are ص (ṣād), ض (ḍād), ط (ṭāʾ) and ظ (ẓāʾ); ض (ḍād) is ص (ṣād) with a dot above and ظ (ẓāʾ) is ط (ṭāʾ) with a dot above; ص (ṣād) and ط (ṭāʾ) have their own shapes, different from س (sīn) and ت (tāʾ). Learn the pair by listening: only the emphatic changes the word's meaning, as in سيف (sayf, sword) and صيف (ṣayf, summer)."

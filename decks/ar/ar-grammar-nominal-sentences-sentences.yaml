@@ -1,0 +1,185 @@
+# Unit 24 sentences. Every word is a word of the first-words deck, of the ar-sound-differences deck, or a word of the ar-grammar-nominal-sentences, ar-grammar-gender-agreement or ar-grammar-root-and-pattern tables, which come earlier on the path. The article is written al- in the reading and assimilated before a sun letter, as the engine reads it.
+schema: 1
+id: "ar-grammar-nominal-sentences-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ar-4100"
+    target: "أنا هنا."
+    reading: "anā hunā."
+    ipa: "ʔanaː hunaː"
+    phonetic: "[ʔanaː hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4101"
+    target: "هل أنت هنا؟"
+    reading: "hal anta hunā?"
+    ipa: "hal ʔanta hunaː"
+    phonetic: "[hal ʔantʰa hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنت", ref: "ar-0004" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4102"
+    target: "نحن هنا."
+    reading: "naḥnu hunā."
+    ipa: "naħnu hunaː"
+    phonetic: "[naħnu hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "نحن", base: "نحن", reading: "naḥnu" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4103"
+    target: "هو طالب."
+    reading: "huwa ṭālib."
+    ipa: "huwa tˤaːlib"
+    phonetic: "[huwa tˤɑːlib]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "طالب", base: "طالب", reading: "ṭālib" }]
+  - id: "ar-4104"
+    target: "هي طالبة."
+    reading: "hiya ṭāliba."
+    ipa: "hija tˤaːliba"
+    phonetic: "[hija tˤɑːliba]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هي", base: "هي", reading: "hiya" }, { word: "طالبة", base: "طالب", reading: "ṭālib" }]
+  - id: "ar-4105"
+    target: "الكتاب جديد."
+    reading: "al-kitāb jadīd."
+    ipa: "ʔalkitaːb dʒadiːd"
+    phonetic: "[ʔalkʰitʰaːb dʒadiːd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "جديد", base: "جديد", reading: "jadīd" }]
+  - id: "ar-4106"
+    target: "الغرفة كبيرة."
+    reading: "al-ghurfa kabīra."
+    ipa: "ʔalɣurfa kabiːra"
+    phonetic: "[ʔalɣurfa kʰabiːra]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الغرفة", ref: "ar-0424" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }]
+  - id: "ar-4107"
+    target: "هل الكتاب جديد؟"
+    reading: "hal al-kitāb jadīd?"
+    ipa: "hal ʔalkitaːb dʒadiːd"
+    phonetic: "[hal ʔalkʰitʰaːb dʒadiːd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "جديد", base: "جديد", reading: "jadīd" }]
+  - id: "ar-4108"
+    target: "هل الغرفة كبيرة؟"
+    reading: "hal al-ghurfa kabīra?"
+    ipa: "hal ʔalɣurfa kabiːra"
+    phonetic: "[hal ʔalɣurfa kʰabiːra]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "الغرفة", ref: "ar-0424" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }]
+  - id: "ar-4109"
+    target: "الكتاب ليس جديداً."
+    reading: "al-kitāb laysa jadīdan."
+    ipa: "ʔalkitaːb lajsa dʒadiːdan"
+    phonetic: "[ʔalkʰitʰaːb lajsa dʒadiːdan]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "ليس", base: "ليس", reading: "laysa" }, { word: "جديداً", base: "جديد", reading: "jadīd" }]
+  - id: "ar-4110"
+    target: "الغرفة ليست كبيرة."
+    reading: "al-ghurfa laysat kabīra."
+    ipa: "ʔalɣurfa lajsat kabiːra"
+    phonetic: "[ʔalɣurfa lajsat kʰabiːra]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الغرفة", ref: "ar-0424" }, { word: "ليست", base: "ليس", reading: "laysa" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }]
+  - id: "ar-4111"
+    target: "الطالب ليس هنا."
+    reading: "aṭ-ṭālib laysa hunā."
+    ipa: "ʔatˤtˤaːlib lajsa hunaː"
+    phonetic: "[ʔɑtˤːɑːlib lajsa hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الطالب", base: "طالب", reading: "ṭālib" }, { word: "ليس", base: "ليس", reading: "laysa" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4112"
+    target: "الطالبة ليست هنا."
+    reading: "aṭ-ṭāliba laysat hunā."
+    ipa: "ʔatˤtˤaːliba lajsat hunaː"
+    phonetic: "[ʔɑtˤːɑːliba lajsat hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الطالبة", base: "طالب", reading: "ṭālib" }, { word: "ليست", base: "ليس", reading: "laysa" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4113"
+    target: "هم ليسوا هنا."
+    reading: "hum laysū hunā."
+    ipa: "hum lajsuː hunaː"
+    phonetic: "[hum lajsuː hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هم", base: "هم", reading: "hum" }, { word: "ليسوا", base: "ليس", reading: "laysa" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4114"
+    target: "أنا طالب جيد."
+    reading: "anā ṭālib jayyid."
+    ipa: "ʔanaː tˤaːlib dʒajjid"
+    phonetic: "[ʔanaː tˤɑːlib dʒajːid]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "طالب", base: "طالب", reading: "ṭālib" }, { word: "جيد", ref: "ar-0008" }]
+  - id: "ar-4115"
+    target: "لا, أنا مشغول."
+    reading: "lā, anā mashghūl."
+    ipa: "laː ʔanaː maʃɣuːl"
+    phonetic: "[laː ʔanaː maʃɣuːl]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "لا", ref: "ar-0002" }, { word: "أنا", ref: "ar-0003" }, { word: "مشغول", base: "مشغول", reading: "mashghūl" }]

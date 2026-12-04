@@ -1,0 +1,485 @@
+schema: 1
+id: "pa-quantities"
+part: "core"
+kind: "vocab"
+language:
+  code: "pa"
+  iso639_3: "pan"
+  name: "Punjabi"
+  script: "gurmukhi"
+  scripts: ["gurmukhi", "shahmukhi"]
+  tts: "pa-IN"
+  icon: "ਪੰ"
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-1088"
+    target: "ਥੋੜ੍ਹਾ"
+    target_scripts:
+      shahmukhi: "تھوڑھا"
+    alt_target: ["ਥੋੜਾ"]
+    reading: "thoṛhā"
+    ipa: "t̪ʰoː˥ɽaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੈਨੂੰ ਥੋੜ੍ਹਾ ਪਾਣੀ ਦਿਓ।"
+        reading: "mainūṁ thoṛhā pāṇī dio."
+        ipa: "mɛːnũː t̪ʰoː˥ɽaː paːɳiː d̪ɪoː"
+        bases:
+          - { "word": "ਮੈਨੂੰ", "ref": "pa-0090" }
+          - { "word": "ਥੋੜ੍ਹਾ", "base": "ਥੋੜ੍ਹਾ", "reading": "thoṛhā" }
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਦਿਓ", "ref": "pa-1021" }
+      - target: "ਮੇਰੇ ਕੋਲ ਥੋੜ੍ਹਾ ਸਮਾਂ ਹੈ।"
+        reading: "mere kol thoṛhā samāṁ hai."
+        ipa: "meːɾeː koːl t̪ʰoː˥ɽaː səmãː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰੇ", "ref": "pa-0086" }
+          - { "word": "ਕੋਲ", "base": "ਕੋਲ", "reading": "kol" }
+          - { "word": "ਥੋੜ੍ਹਾ", "base": "ਥੋੜ੍ਹਾ", "reading": "thoṛhā" }
+          - { "word": "ਸਮਾਂ", "ref": "pa-1143" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1089"
+    target: "ਕੁਝ"
+    target_scripts:
+      shahmukhi: "کُجھ"
+    reading: "kujh"
+    ipa: "kʊ˥dʒ"
+    pos: "pronoun"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੇਰੇ ਕੋਲ ਕੁਝ ਪਾਣੀ ਹੈ।"
+        reading: "mere kol kujh pāṇī hai."
+        ipa: "meːɾeː koːl kʊ˥dʒ paːɳiː ɦɛː"
+        bases:
+          - { "word": "ਮੇਰੇ", "ref": "pa-0086" }
+          - { "word": "ਕੋਲ", "base": "ਕੋਲ", "reading": "kol" }
+          - { "word": "ਕੁਝ", "base": "ਕੁਝ", "reading": "kujh" }
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+      - target: "ਇੱਥੇ ਕੁਝ ਨਹੀਂ ਹੈ।"
+        reading: "itthe kujh nahīṁ hai."
+        ipa: "ɪt̪ʰːeː kʊ˥dʒ nəɦĩː ɦɛː"
+        bases:
+          - { "word": "ਇੱਥੇ", "ref": "pa-1055" }
+          - { "word": "ਕੁਝ", "base": "ਕੁਝ", "reading": "kujh" }
+          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1090"
+    target: "ਕਈ"
+    target_scripts:
+      shahmukhi: "کئی"
+    reading: "kaī"
+    ipa: "kəiː"
+    pos: "other"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਕਈ ਬੱਚੇ ਸਕੂਲ ਜਾਂਦੇ ਹਨ।"
+        reading: "kaī bacce sakūl jāṁde han."
+        ipa: "kəiː bətʃːeː səkuːl dʒaːnd̪eː ɦən"
+        bases:
+          - { "word": "ਕਈ", "base": "ਕਈ", "reading": "kaī" }
+          - { "word": "ਬੱਚੇ", "ref": "pa-0132" }
+          - { "word": "ਸਕੂਲ", "base": "ਸਕੂਲ", "reading": "sakūl" }
+          - { "word": "ਜਾਂਦੇ", "ref": "pa-1017" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+      - target: "ਮੈਂ ਕਈ ਕਿਤਾਬਾਂ ਪੜ੍ਹਦਾ ਹਾਂ।"
+        reading: "maiṁ kaī kitābāṁ paṛhadā hāṁ."
+        ipa: "mɛ̃ː kəiː kɪt̪aːbãː pə˥ɽəd̪aː ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਕਈ", "base": "ਕਈ", "reading": "kaī" }
+          - { "word": "ਕਿਤਾਬਾਂ", "base": "ਕਿਤਾਬ", "reading": "kitāb" }
+          - { "word": "ਪੜ੍ਹਦਾ", "ref": "pa-0060" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+  - id: "pa-1091"
+    target: "ਸਭ"
+    target_scripts:
+      shahmukhi: "سبھ"
+    reading: "sabh"
+    ipa: "sə˥b"
+    pos: "pronoun"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਸਭ ਠੀਕ ਹੈ।"
+        reading: "sabh ṭhīk hai."
+        ipa: "sə˥b ʈʰiːk ɦɛː"
+        bases:
+          - { "word": "ਸਭ", "base": "ਸਭ", "reading": "sabh" }
+          - { "word": "ਠੀਕ", "ref": "pa-1127" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+      - target: "ਸਭ ਬੱਚੇ ਇੱਥੇ ਹਨ।"
+        reading: "sabh bacce itthe han."
+        ipa: "sə˥b bətʃːeː ɪt̪ʰːeː ɦən"
+        bases:
+          - { "word": "ਸਭ", "base": "ਸਭ", "reading": "sabh" }
+          - { "word": "ਬੱਚੇ", "ref": "pa-0132" }
+          - { "word": "ਇੱਥੇ", "ref": "pa-1055" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+  - id: "pa-1092"
+    target: "ਪੂਰਾ"
+    target_scripts:
+      shahmukhi: "پُورا"
+    reading: "pūrā"
+    ipa: "puːɾaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਗਿਲਾਸ ਪੂਰਾ ਹੈ।"
+        reading: "ih gilās pūrā hai."
+        ipa: "eː˥ ɡɪlaːs puːɾaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "ref": "pa-0078" }
+          - { "word": "ਗਿਲਾਸ", "base": "ਗਿਲਾਸ", "reading": "gilās" }
+          - { "word": "ਪੂਰਾ", "base": "ਪੂਰਾ", "reading": "pūrā" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+      - target: "ਮੈਂ ਪੂਰਾ ਦਿਨ ਕੰਮ ਕਰਦਾ ਹਾਂ।"
+        reading: "maiṁ pūrā din kamm kardā hāṁ."
+        ipa: "mɛ̃ː puːɾaː d̪ɪn kəmː kəɾd̪aː ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਪੂਰਾ", "base": "ਪੂਰਾ", "reading": "pūrā" }
+          - { "word": "ਦਿਨ", "ref": "pa-0063" }
+          - { "word": "ਕੰਮ", "ref": "pa-1200" }
+          - { "word": "ਕਰਦਾ", "ref": "pa-1015" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+  - id: "pa-1093"
+    target: "ਖ਼ਾਲੀ"
+    target_scripts:
+      shahmukhi: "خالی"
+    reading: "k͟hālī"
+    ipa: "xaːliː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਕਮਰਾ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "kamrā k͟hālī hai."
+        ipa: "kəmɾaː xaːliː ɦɛː"
+        bases:
+          - { "word": "ਕਮਰਾ", "base": "ਕਮਰਾ", "reading": "kamrā" }
+          - { "word": "ਖ਼ਾਲੀ", "base": "ਖ਼ਾਲੀ", "reading": "k͟hālī" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+      - target: "ਘਰ ਖ਼ਾਲੀ ਹੈ।"
+        reading: "ghar k͟hālī hai."
+        ipa: "kə˥˩ɾ xaːliː ɦɛː"
+        bases:
+          - { "word": "ਘਰ", "ref": "pa-0009" }
+          - { "word": "ਖ਼ਾਲੀ", "base": "ਖ਼ਾਲੀ", "reading": "k͟hālī" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1094"
+    target: "ਜ਼ਿਆਦਾ"
+    target_scripts:
+      shahmukhi: "زیادہ"
+    reading: "ziādā"
+    ipa: "zɪaːd̪aː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਜ਼ਿਆਦਾ ਚਾਹ ਨਹੀਂ ਪੀਂਦਾ।"
+        reading: "maiṁ ziādā cāh nahīṁ pīṁdā."
+        ipa: "mɛ̃ː zɪaːd̪aː tʃaː˥ nəɦĩː piːnd̪aː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਜ਼ਿਆਦਾ", "base": "ਜ਼ਿਆਦਾ", "reading": "ziādā" }
+          - { "word": "ਚਾਹ", "ref": "pa-0055" }
+          - { "word": "ਨਹੀਂ", "ref": "pa-0002" }
+          - { "word": "ਪੀਂਦਾ", "ref": "pa-1020" }
+      - target: "ਇਹ ਬਹੁਤ ਜ਼ਿਆਦਾ ਹੈ।"
+        reading: "ih bahut ziādā hai."
+        ipa: "eː˥ bɔː˥t̪ zɪaːd̪aː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "ref": "pa-0078" }
+          - { "word": "ਬਹੁਤ", "ref": "pa-0059" }
+          - { "word": "ਜ਼ਿਆਦਾ", "base": "ਜ਼ਿਆਦਾ", "reading": "ziādā" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - ref: "pa-0051"
+    notes:
+      - { "id": "w2", "kind": "note" }
+  - ref: "pa-0059"
+    notes:
+      - { "id": "w2", "kind": "note" }
+  - id: "pa-1095"
+    target: "ਹਜ਼ਾਰ"
+    target_scripts:
+      shahmukhi: "ہزار"
+    reading: "hazār"
+    ipa: "ɦəzaːɾ"
+    pos: "other"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇੱਕ ਹਜ਼ਾਰ।"
+        reading: "ikk hazār."
+        ipa: "ɪkː ɦəzaːɾ"
+        bases:
+          - { "word": "ਇੱਕ", "ref": "pa-0007" }
+          - { "word": "ਹਜ਼ਾਰ", "base": "ਹਜ਼ਾਰ", "reading": "hazār" }
+      - target: "ਇਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹਜ਼ਾਰਾਂ ਲੋਕ ਹਨ।"
+        reading: "is śahir vicc hazārāṁ lok han."
+        ipa: "ɪs ʃɛː˥ɾ ʋɪtʃː ɦəzaːɾãː loːk ɦən"
+        bases:
+          - { "word": "ਇਸ", "ref": "pa-0078" }
+          - { "word": "ਸ਼ਹਿਰ", "ref": "pa-0058" }
+          - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
+          - { "word": "ਹਜ਼ਾਰਾਂ", "base": "ਹਜ਼ਾਰ", "reading": "hazār" }
+          - { "word": "ਲੋਕ", "base": "ਲੋਕ", "reading": "lok" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+  - id: "pa-1096"
+    target: "ਲੱਖ"
+    target_scripts:
+      shahmukhi: "لکّھ"
+    reading: "lakkh"
+    ipa: "ləkʰː"
+    pos: "other"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇੱਕ ਲੱਖ।"
+        reading: "ikk lakkh."
+        ipa: "ɪkː ləkʰː"
+        bases:
+          - { "word": "ਇੱਕ", "ref": "pa-0007" }
+          - { "word": "ਲੱਖ", "base": "ਲੱਖ", "reading": "lakkh" }
+      - target: "ਪੰਜਾਬ ਵਿੱਚ ਲੱਖਾਂ ਲੋਕ ਰਹਿੰਦੇ ਹਨ।"
+        reading: "pañjāb vicc lakkhāṁ lok rahinde han."
+        ipa: "pəɲdʒaːb ʋɪtʃː ləkʰːãː loːk ɾɛː˥nd̪eː ɦən"
+        bases:
+          - { "word": "ਪੰਜਾਬ", "ref": "pa-1006" }
+          - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
+          - { "word": "ਲੱਖਾਂ", "base": "ਲੱਖ", "reading": "lakkh" }
+          - { "word": "ਲੋਕ", "base": "ਲੋਕ", "reading": "lok" }
+          - { "word": "ਰਹਿੰਦੇ", "ref": "pa-1031" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+  - id: "pa-1097"
+    target: "ਕਰੋੜ"
+    target_scripts:
+      shahmukhi: "کروڑ"
+    reading: "karoṛ"
+    ipa: "kəɾoːɽ"
+    pos: "other"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇੱਕ ਕਰੋੜ।"
+        reading: "ikk karoṛ."
+        ipa: "ɪkː kəɾoːɽ"
+        bases:
+          - { "word": "ਇੱਕ", "ref": "pa-0007" }
+          - { "word": "ਕਰੋੜ", "base": "ਕਰੋੜ", "reading": "karoṛ" }
+      - target: "ਭਾਰਤ ਵਿੱਚ ਕਰੋੜਾਂ ਲੋਕ ਹਨ।"
+        reading: "bhārat vicc karoṛāṁ lok han."
+        ipa: "paː˥˩ɾət̪ ʋɪtʃː kəɾoːɽãː loːk ɦən"
+        bases:
+          - { "word": "ਭਾਰਤ", "ref": "pa-1007" }
+          - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
+          - { "word": "ਕਰੋੜਾਂ", "base": "ਕਰੋੜ", "reading": "karoṛ" }
+          - { "word": "ਲੋਕ", "base": "ਲੋਕ", "reading": "lok" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+  - id: "pa-1098"
+    target: "ਜੋੜਾ"
+    target_scripts:
+      shahmukhi: "جوڑا"
+    reading: "joṛā"
+    ipa: "dʒoːɽaː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਇਹ ਜੁੱਤੀਆਂ ਦਾ ਜੋੜਾ ਹੈ।"
+        reading: "ih juttīāṁ dā joṛā hai."
+        ipa: "eː˥ dʒʊt̪ːiːãː d̪aː dʒoːɽaː ɦɛː"
+        bases:
+          - { "word": "ਇਹ", "ref": "pa-0078" }
+          - { "word": "ਜੁੱਤੀਆਂ", "base": "ਜੁੱਤੀਆਂ", "reading": "juttīāṁ" }
+          - { "word": "ਦਾ", "base": "ਦਾ", "reading": "dā" }
+          - { "word": "ਜੋੜਾ", "base": "ਜੋੜਾ", "reading": "joṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+      - target: "ਉਹ ਇੱਕ ਸੋਹਣਾ ਜੋੜਾ ਹੈ।"
+        reading: "uh ikk sohṇā joṛā hai."
+        ipa: "oː˥ ɪkː soː˥ɳaː dʒoːɽaː ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "ref": "pa-0079" }
+          - { "word": "ਇੱਕ", "ref": "pa-0007" }
+          - { "word": "ਸੋਹਣਾ", "ref": "pa-1114" }
+          - { "word": "ਜੋੜਾ", "base": "ਜੋੜਾ", "reading": "joṛā" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1099"
+    target: "ਗਿਣਤੀ"
+    target_scripts:
+      shahmukhi: "گݨتی"
+    reading: "giṇtī"
+    ipa: "ɡɪɳt̪iː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਗਿਣਤੀ ਸਿੱਖਦਾ ਹਾਂ।"
+        reading: "maiṁ giṇtī sikkhdā hāṁ."
+        ipa: "mɛ̃ː ɡɪɳt̪iː sɪkʰːd̪aː ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਗਿਣਤੀ", "base": "ਗਿਣਤੀ", "reading": "giṇtī" }
+          - { "word": "ਸਿੱਖਦਾ", "ref": "pa-1037" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+      - target: "ਬੱਚਿਆਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?"
+        reading: "bacciāṁ dī giṇtī kinnī hai?"
+        ipa: "bətʃːɪãː d̪iː ɡɪɳt̪iː kɪnːiː ɦɛː"
+        bases:
+          - { "word": "ਬੱਚਿਆਂ", "ref": "pa-0132" }
+          - { "word": "ਦੀ", "base": "ਦਾ", "reading": "dā" }
+          - { "word": "ਗਿਣਤੀ", "base": "ਗਿਣਤੀ", "reading": "giṇtī" }
+          - { "word": "ਕਿੰਨੀ", "ref": "pa-0073" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1100"
+    target: "ਦੋਵੇਂ"
+    reading: "doveṁ"
+    ipa: "d̪oːʋẽː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਅਸੀਂ ਦੋਵੇਂ ਪੰਜਾਬੀ ਹਾਂ।"
+        reading: "asīṁ doveṁ pañjābī hāṁ."
+        ipa: "əsĩː d̪oːʋẽː pəɲdʒaːbiː ɦãː"
+        bases:
+          - { "word": "ਅਸੀਂ", "ref": "pa-0076" }
+          - { "word": "ਦੋਵੇਂ", "base": "ਦੋਵੇਂ", "reading": "doveṁ" }
+          - { "word": "ਪੰਜਾਬੀ", "ref": "pa-1004" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+      - target: "ਦੋਵੇਂ ਬੱਚੇ ਸਕੂਲ ਵਿੱਚ ਹਨ।"
+        reading: "doveṁ bacce sakūl vicc han."
+        ipa: "d̪oːʋẽː bətʃːeː səkuːl ʋɪtʃː ɦən"
+        bases:
+          - { "word": "ਦੋਵੇਂ", "base": "ਦੋਵੇਂ", "reading": "doveṁ" }
+          - { "word": "ਬੱਚੇ", "ref": "pa-0132" }
+          - { "word": "ਸਕੂਲ", "base": "ਸਕੂਲ", "reading": "sakūl" }
+          - { "word": "ਵਿੱਚ", "base": "ਵਿੱਚ", "reading": "vicc" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+  - id: "pa-1101"
+    target: "ਹਰੇਕ"
+    reading: "harek"
+    ipa: "ɦəɾeːk"
+    pos: "pronoun"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਹਰੇਕ ਬੱਚਾ ਸਕੂਲ ਜਾਂਦਾ ਹੈ।"
+        reading: "harek baccā sakūl jāṁdā hai."
+        ipa: "ɦəɾeːk bətʃːaː səkuːl dʒaːnd̪aː ɦɛː"
+        bases:
+          - { "word": "ਹਰੇਕ", "base": "ਹਰੇਕ", "reading": "harek" }
+          - { "word": "ਬੱਚਾ", "ref": "pa-0132" }
+          - { "word": "ਸਕੂਲ", "base": "ਸਕੂਲ", "reading": "sakūl" }
+          - { "word": "ਜਾਂਦਾ", "ref": "pa-1017" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+      - target: "ਹਰੇਕ ਨੂੰ ਪਾਣੀ ਦਿਓ।"
+        reading: "harek nūṁ pāṇī dio."
+        ipa: "ɦəɾeːk nũː paːɳiː d̪ɪoː"
+        bases:
+          - { "word": "ਹਰੇਕ", "base": "ਹਰੇਕ", "reading": "harek" }
+          - { "word": "ਨੂੰ", "base": "ਨੂੰ", "reading": "nūṁ" }
+          - { "word": "ਪਾਣੀ", "ref": "pa-0005" }
+          - { "word": "ਦਿਓ", "ref": "pa-1021" }
+  - id: "pa-1102"
+    target: "ਕੁੱਲ"
+    target_scripts:
+      shahmukhi: "کُلّ"
+    reading: "kull"
+    ipa: "kʊlː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਕੁੱਲ ਕਿੰਨੇ ਹਨ?"
+        reading: "kull kinne han?"
+        ipa: "kʊlː kɪnːeː ɦən"
+        bases:
+          - { "word": "ਕੁੱਲ", "base": "ਕੁੱਲ", "reading": "kull" }
+          - { "word": "ਕਿੰਨੇ", "ref": "pa-0073" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+      - target: "ਕੁੱਲ ਪੰਜ ਬੱਚੇ ਹਨ।"
+        reading: "kull pañj bacce han."
+        ipa: "kʊlː pəɲdʒ bətʃːeː ɦən"
+        bases:
+          - { "word": "ਕੁੱਲ", "base": "ਕੁੱਲ", "reading": "kull" }
+          - { "word": "ਪੰਜ", "ref": "pa-0310" }
+          - { "word": "ਬੱਚੇ", "ref": "pa-0132" }
+          - { "word": "ਹਨ", "ref": "pa-1016" }
+  - id: "pa-1103"
+    target: "ਢਾਈ"
+    target_scripts:
+      shahmukhi: "ڈھائِی"
+    reading: "ḍhāī"
+    ipa: "ʈaː˥˩iː"
+    pos: "other"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਢਾਈ ਸਾਲ।"
+        reading: "ḍhāī sāl."
+        ipa: "ʈaː˥˩iː saːl"
+        bases:
+          - { "word": "ਢਾਈ", "base": "ਢਾਈ", "reading": "ḍhāī" }
+          - { "word": "ਸਾਲ", "ref": "pa-0039" }
+      - target: "ਉਹ ਢਾਈ ਘੰਟੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
+        reading: "uh ḍhāī ghaṇṭe kamm kardā hai."
+        ipa: "oː˥ ʈaː˥˩iː kə˥˩ɳʈeː kəmː kəɾd̪aː ɦɛː"
+        bases:
+          - { "word": "ਉਹ", "ref": "pa-0079" }
+          - { "word": "ਢਾਈ", "base": "ਢਾਈ", "reading": "ḍhāī" }
+          - { "word": "ਘੰਟੇ", "ref": "pa-1145" }
+          - { "word": "ਕੰਮ", "ref": "pa-1200" }
+          - { "word": "ਕਰਦਾ", "ref": "pa-1015" }
+          - { "word": "ਹੈ", "ref": "pa-1016" }
+  - id: "pa-1104"
+    target: "ਜਿੰਨਾ"
+    reading: "jinnā"
+    ipa: "dʒɪnːaː"
+    pos: "adj"
+    notes:
+      - { "id": "n1", "kind": "note" }
+    bases: "self"
+    examples:
+      - target: "ਜਿੰਨਾ ਚਾਹੋ ਖਾਓ।"
+        reading: "jinnā cāho khāo."
+        ipa: "dʒɪnːaː tʃaːɦoː kʰaːoː"
+        bases:
+          - { "word": "ਜਿੰਨਾ", "base": "ਜਿੰਨਾ", "reading": "jinnā" }
+          - { "word": "ਚਾਹੋ", "ref": "pa-1030" }
+          - { "word": "ਖਾਓ", "ref": "pa-1019" }
+      - target: "ਮੈਂ ਜਿੰਨਾ ਜਾਣਦਾ ਹਾਂ, ਦੱਸਦਾ ਹਾਂ।"
+        reading: "maiṁ jinnā jāṇdā hāṁ, dassdā hāṁ."
+        ipa: "mɛ̃ː dʒɪnːaː dʒaːɳd̪aː ɦãː d̪əsːd̪aː ɦãː"
+        bases:
+          - { "word": "ਮੈਂ", "ref": "pa-0003" }
+          - { "word": "ਜਿੰਨਾ", "base": "ਜਿੰਨਾ", "reading": "jinnā" }
+          - { "word": "ਜਾਣਦਾ", "ref": "pa-1028" }
+          - { "word": "ਹਾਂ", "ref": "pa-0001" }
+          - { "word": "ਦੱਸਦਾ", "ref": "pa-1046" }

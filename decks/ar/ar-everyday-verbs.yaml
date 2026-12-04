@@ -1,0 +1,542 @@
+# Unit 10 of the Arabic A1 path (ar-everyday-verbs): everyday verbs, each in the past he-form that dictionaries use, with its present stem in the note. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1500"
+    target: "أكل"
+    reading: "akala"
+    ipa: "ʔakala"
+    phonetic: "[ʔakʰala]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%83%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "أنا آكل الخبز.", reading: "anā ākul al-khubz.", ipa: "ʔanaː ʔaːkul ʔalxubz", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "هو يأكل التين.", reading: "huwa yaʾkul at-tīn.", ipa: "huwa jaʔkul ʔattiːn", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يأكل", base: "أكل", reading: "akala" }, { word: "التين", base: "تين", reading: "tīn" }] }
+  - id: "ar-1501"
+    target: "شرب"
+    reading: "shariba"
+    ipa: "ʃariba"
+    phonetic: "[ʃariba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "أنا أشرب الماء.", reading: "anā ashrab al-māʾ.", ipa: "ʔanaː ʔaʃrab ʔalmaːʔ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "الماء", base: "ماء", reading: "māʾ" }] }
+      - { target: "هي تشرب القهوة.", reading: "hiya tashrab al-qahwa.", ipa: "hija taʃrab ʔalqahwa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تشرب", base: "شرب", reading: "shariba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+  - id: "ar-1502"
+    target: "كتب"
+    reading: "kataba"
+    ipa: "kataba"
+    phonetic: "[kʰatʰaba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AA%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "أنا أكتب بقلم.", reading: "anā aktub bi-qalam.", ipa: "ʔanaː ʔaktub biqalam", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أكتب", base: "كتب", reading: "kataba" }, { word: "بقلم", base: "قلم", reading: "qalam" }] }
+      - { target: "هو يكتب الكتاب.", reading: "huwa yaktub al-kitāb.", ipa: "huwa jaktub ʔalkitaːb", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يكتب", base: "كتب", reading: "kataba" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-1503"
+    target: "قرأ"
+    reading: "qaraʾa"
+    ipa: "qaraʔa"
+    phonetic: "[qɑraʔa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D8%A3" }
+    bases: "self"
+    examples:
+      - { target: "أنا أقرأ الكتاب.", reading: "anā aqraʾ al-kitāb.", ipa: "ʔanaː ʔaqraʔ ʔalkitaːb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أقرأ", base: "قرأ", reading: "qaraʾa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "هي تقرأ الكتاب.", reading: "hiya taqraʾ al-kitāb.", ipa: "hija taqraʔ ʔalkitaːb", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تقرأ", base: "قرأ", reading: "qaraʾa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-1504"
+    target: "ذهب"
+    reading: "dhahaba"
+    ipa: "ðahaba"
+    phonetic: "[ðahaba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D9%87%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هل تذهب؟", reading: "hal tadhhab?", ipa: "hal taðhab", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تذهب", base: "ذهب", reading: "dhahaba" }] }
+      - { target: "نحن نذهب.", reading: "naḥnu nadhhab.", ipa: "naħnu naðhab", bases: [{ word: "نحن", ref: "ar-1102" }, { word: "نذهب", base: "ذهب", reading: "dhahaba" }] }
+  - id: "ar-1505"
+    target: "جاء"
+    reading: "jāʾa"
+    ipa: "dʒaːʔa"
+    phonetic: "[dʒaːʔa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "هو يجيء اليوم.", reading: "huwa yajīʾ al-yawm.", ipa: "huwa jadʒiːʔ ʔaljawm", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يجيء", base: "جاء", reading: "jāʾa" }, { word: "اليوم", base: "يوم", reading: "yawm" }] }
+      - { target: "هل تجيء؟", reading: "hal tajīʾ?", ipa: "hal tadʒiːʔ", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تجيء", base: "جاء", reading: "jāʾa" }] }
+  - id: "ar-1506"
+    target: "نام"
+    reading: "nāma"
+    ipa: "naːma"
+    phonetic: "[naːma]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "الطفل ينام.", reading: "aṭ-ṭifl yanām.", ipa: "ʔatˤtˤifl janaːm", bases: [{ word: "الطفل", base: "طفل", reading: "ṭifl" }, { word: "ينام", base: "نام", reading: "nāma" }] }
+      - { target: "أنا أنام هنا.", reading: "anā anām hunā.", ipa: "ʔanaː ʔanaːm hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أنام", base: "نام", reading: "nāma" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1507"
+    target: "جلس"
+    reading: "jalasa"
+    ipa: "dʒalasa"
+    phonetic: "[dʒalasa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%84%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "أنا أجلس هنا.", reading: "anā ajlis hunā.", ipa: "ʔanaː ʔadʒlis hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أجلس", base: "جلس", reading: "jalasa" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هو يجلس.", reading: "huwa yajlis.", ipa: "huwa jadʒlis", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يجلس", base: "جلس", reading: "jalasa" }] }
+  - id: "ar-1508"
+    target: "وقف"
+    reading: "waqafa"
+    ipa: "waqafa"
+    phonetic: "[wɑqɑfa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D9%82%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "الولد يقف هنا.", reading: "al-walad yaqif hunā.", ipa: "ʔalwalad jaqif hunaː", bases: [{ word: "الولد", base: "ولد", reading: "walad" }, { word: "يقف", base: "وقف", reading: "waqafa" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل تقف؟", reading: "hal taqif?", ipa: "hal taqif", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تقف", base: "وقف", reading: "waqafa" }] }
+  - id: "ar-1509"
+    target: "مشى"
+    reading: "mashā"
+    ipa: "maʃaː"
+    phonetic: "[maʃaː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "أنا أمشي.", reading: "anā amshī.", ipa: "ʔanaː ʔamʃiː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أمشي", base: "مشى", reading: "mashā" }] }
+      - { target: "هو يمشي هنا.", reading: "huwa yamshī hunā.", ipa: "huwa jamʃiː hunaː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يمشي", base: "مشى", reading: "mashā" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1510"
+    target: "رأى"
+    reading: "raʾā"
+    ipa: "raʔaː"
+    phonetic: "[raʔaː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A3%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "أنا أرى الكلب.", reading: "anā arā al-kalb.", ipa: "ʔanaː ʔaraː ʔalkalb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أرى", base: "رأى", reading: "raʾā" }, { word: "الكلب", base: "كلب", reading: "kalb" }] }
+      - { target: "هل ترى الولد؟", reading: "hal tarā al-walad?", ipa: "hal taraː ʔalwalad", bases: [{ word: "هل", ref: "ar-0437" }, { word: "ترى", base: "رأى", reading: "raʾā" }, { word: "الولد", base: "ولد", reading: "walad" }] }
+  - id: "ar-1511"
+    target: "سمع"
+    reading: "samiʿa"
+    ipa: "samiʕa"
+    phonetic: "[samiʕa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هل تسمع؟", reading: "hal tasmaʿ?", ipa: "hal tasmaʕ", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تسمع", base: "سمع", reading: "samiʿa" }] }
+      - { target: "أنا أسمع الأم.", reading: "anā asmaʿ al-ʾumm.", ipa: "ʔanaː ʔasmaʕ ʔalʔumm", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أسمع", base: "سمع", reading: "samiʿa" }, { word: "الأم", base: "أم", reading: "umm" }] }
+  - id: "ar-1512"
+    target: "قال"
+    reading: "qāla"
+    ipa: "qaːla"
+    phonetic: "[qɑːla]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "ماذا تقول؟", reading: "mādhā taqūl?", ipa: "maːðaː taquːl", bases: [{ word: "ماذا", ref: "ar-1001" }, { word: "تقول", base: "قال", reading: "qāla" }] }
+      - { target: "هو يقول لا.", reading: "huwa yaqūl lā.", ipa: "huwa jaquːl laː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يقول", base: "قال", reading: "qāla" }, { word: "لا", ref: "ar-0002" }] }
+  - id: "ar-1513"
+    target: "أخذ"
+    reading: "akhadha"
+    ipa: "ʔaxaða"
+    phonetic: "[ʔaxaða]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AE%D8%B0" }
+    bases: "self"
+    examples:
+      - { target: "أنا آخذ القلم.", reading: "anā ākhudh al-qalam.", ipa: "ʔanaː ʔaːxuð ʔalqalam", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آخذ", base: "أخذ", reading: "akhadha" }, { word: "القلم", base: "قلم", reading: "qalam" }] }
+      - { target: "هي تأخذ الكتاب.", reading: "hiya taʾkhudh al-kitāb.", ipa: "hija taʔxuð ʔalkitaːb", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تأخذ", base: "أخذ", reading: "akhadha" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-1514"
+    target: "أعطى"
+    reading: "aʿṭā"
+    ipa: "ʔaʕtˤaː"
+    phonetic: "[ʔaʕtˤɑː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B9%D8%B7%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "هو يعطي الطفل الخبز.", reading: "huwa yuʿṭī aṭ-ṭifl al-khubz.", ipa: "huwa juʕtˤiː ʔatˤtˤifl ʔalxubz", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يعطي", base: "أعطى", reading: "aʿṭā" }, { word: "الطفل", base: "طفل", reading: "ṭifl" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "أنا أعطي الولد القلم.", reading: "anā uʿṭī al-walad al-qalam.", ipa: "ʔanaː ʔuʕtˤiː ʔalwalad ʔalqalam", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أعطي", base: "أعطى", reading: "aʿṭā" }, { word: "الولد", base: "ولد", reading: "walad" }, { word: "القلم", base: "قلم", reading: "qalam" }] }
+  - id: "ar-1515"
+    target: "فتح"
+    reading: "fataḥa"
+    ipa: "fataħa"
+    phonetic: "[fatʰaħa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%AA%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "أنا أفتح الكتاب.", reading: "anā aftaḥ al-kitāb.", ipa: "ʔanaː ʔaftaħ ʔalkitaːb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أفتح", base: "فتح", reading: "fataḥa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "هو يفتح الغرفة.", reading: "huwa yaftaḥ al-ghurfa.", ipa: "huwa jaftaħ ʔalɣurfa", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يفتح", base: "فتح", reading: "fataḥa" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+  - id: "ar-1516"
+    target: "أغلق"
+    reading: "aghlaqa"
+    ipa: "ʔaɣlaqa"
+    phonetic: "[ʔaɣlɑqɑ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%BA%D9%84%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هي تغلق الكتاب.", reading: "hiya tughliq al-kitāb.", ipa: "hija tuɣliq ʔalkitaːb", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تغلق", base: "أغلق", reading: "aghlaqa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "أنا أغلق الغرفة.", reading: "anā ughliq al-ghurfa.", ipa: "ʔanaː ʔuɣliq ʔalɣurfa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أغلق", base: "أغلق", reading: "aghlaqa" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+  - id: "ar-1517"
+    target: "لعب"
+    reading: "laʿiba"
+    ipa: "laʕiba"
+    phonetic: "[laʕiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%B9%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "الولد يلعب.", reading: "al-walad yalʿab.", ipa: "ʔalwalad jalʕab", bases: [{ word: "الولد", base: "ولد", reading: "walad" }, { word: "يلعب", base: "لعب", reading: "laʿiba" }] }
+      - { target: "هل تلعب؟", reading: "hal talʿab?", ipa: "hal talʕab", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تلعب", base: "لعب", reading: "laʿiba" }] }
+  - id: "ar-1518"
+    target: "فهم"
+    reading: "fahima"
+    ipa: "fahima"
+    phonetic: "[fahima]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%87%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هل تفهم؟", reading: "hal tafham?", ipa: "hal tafham", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تفهم", base: "فهم", reading: "fahima" }] }
+      - { target: "أنا أفهم.", reading: "anā afham.", ipa: "ʔanaː ʔafham", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أفهم", base: "فهم", reading: "fahima" }] }
+  - id: "ar-1519"
+    target: "عرف"
+    reading: "ʿarafa"
+    ipa: "ʕarafa"
+    phonetic: "[ʕarafa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هل تعرف الولد؟", reading: "hal taʿrif al-walad?", ipa: "hal taʕrif ʔalwalad", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تعرف", base: "عرف", reading: "ʿarafa" }, { word: "الولد", base: "ولد", reading: "walad" }] }
+      - { target: "أنا أعرف أحمد.", reading: "anā aʿrif aḥmad.", ipa: "ʔanaː ʔaʕrif ʔaħmad", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أعرف", base: "عرف", reading: "ʿarafa" }, { word: "أحمد", base: "أحمد", reading: "aḥmad" }] }
+  - id: "ar-1520"
+    target: "أحب"
+    reading: "aḥabba"
+    ipa: "ʔaħabba"
+    phonetic: "[ʔaħabːa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AD%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "أنا أحب القهوة.", reading: "anā uḥibb al-qahwa.", ipa: "ʔanaː ʔuħibb ʔalqahwa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+      - { target: "هو يحب أمه.", reading: "huwa yuḥibb ummuhu.", ipa: "huwa juħibb ʔummuhu", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يحب", base: "أحب", reading: "aḥabba" }, { word: "أمه", base: "أم", reading: "umm" }] }
+  - id: "ar-1521"
+    target: "أراد"
+    reading: "arāda"
+    ipa: "ʔaraːda"
+    phonetic: "[ʔaraːda]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B1%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "أنا أريد ماء.", reading: "anā urīd māʾ.", ipa: "ʔanaː ʔuriːd maːʔ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أريد", base: "أراد", reading: "arāda" }, { word: "ماء", ref: "ar-0010" }] }
+      - { target: "ماذا تريد؟", reading: "mādhā turīd?", ipa: "maːðaː turiːd", bases: [{ word: "ماذا", ref: "ar-1001" }, { word: "تريد", base: "أراد", reading: "arāda" }] }
+  - id: "ar-1522"
+    target: "ساعد"
+    reading: "sāʿada"
+    ipa: "saːʕada"
+    phonetic: "[saːʕada]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%B9%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هل تساعد؟", reading: "hal tusāʿid?", ipa: "hal tusaːʕid", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تساعد", base: "ساعد", reading: "sāʿada" }] }
+      - { target: "أنا أساعد أمي.", reading: "anā usāʿid ummī.", ipa: "ʔanaː ʔusaːʕid ʔummiː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أساعد", base: "ساعد", reading: "sāʿada" }, { word: "أمي", base: "أم", reading: "umm" }] }
+  - id: "ar-1523"
+    target: "سأل"
+    reading: "saʾala"
+    ipa: "saʔala"
+    phonetic: "[saʔala]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A3%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هو يسأل الأم.", reading: "huwa yasʾal al-ʾumm.", ipa: "huwa jasʔal ʔalʔumm", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يسأل", base: "سأل", reading: "saʾala" }, { word: "الأم", base: "أم", reading: "umm" }] }
+      - { target: "أنا أسأل.", reading: "anā asʾal.", ipa: "ʔanaː ʔasʔal", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أسأل", base: "سأل", reading: "saʾala" }] }
+  - id: "ar-1524"
+    target: "أجاب"
+    reading: "ajāba"
+    ipa: "ʔadʒaːba"
+    phonetic: "[ʔadʒaːba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AC%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هو يجيب.", reading: "huwa yujīb.", ipa: "huwa judʒiːb", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يجيب", base: "أجاب", reading: "ajāba" }] }
+      - { target: "هل تجيب؟", reading: "hal tujīb?", ipa: "hal tudʒiːb", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تجيب", base: "أجاب", reading: "ajāba" }] }
+  - id: "ar-1525"
+    target: "دخل"
+    reading: "dakhala"
+    ipa: "daxala"
+    phonetic: "[daxala]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%AE%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هو يدخل الغرفة.", reading: "huwa yadkhul al-ghurfa.", ipa: "huwa jadxul ʔalɣurfa", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يدخل", base: "دخل", reading: "dakhala" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "أنا أدخل هنا.", reading: "anā adkhul hunā.", ipa: "ʔanaː ʔadxul hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أدخل", base: "دخل", reading: "dakhala" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1526"
+    target: "خرج"
+    reading: "kharaja"
+    ipa: "xaradʒa"
+    phonetic: "[xaradʒa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "هو يخرج.", reading: "huwa yakhruj.", ipa: "huwa jaxrudʒ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يخرج", base: "خرج", reading: "kharaja" }] }
+      - { target: "هل تخرج؟", reading: "hal takhruj?", ipa: "hal taxrudʒ", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تخرج", base: "خرج", reading: "kharaja" }] }
+  - id: "ar-1527"
+    target: "عاد"
+    reading: "ʿāda"
+    ipa: "ʕaːda"
+    phonetic: "[ʕaːda]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هو يعود.", reading: "huwa yaʿūd.", ipa: "huwa jaʕuːd", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يعود", base: "عاد", reading: "ʿāda" }] }
+      - { target: "أنا أعود اليوم.", reading: "anā aʿūd al-yawm.", ipa: "ʔanaː ʔaʕuːd ʔaljawm", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أعود", base: "عاد", reading: "ʿāda" }, { word: "اليوم", base: "يوم", reading: "yawm" }] }
+  - id: "ar-1528"
+    target: "وصل"
+    reading: "waṣala"
+    ipa: "wasˤala"
+    phonetic: "[wɑsˤɑla]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B5%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هو يصل اليوم.", reading: "huwa yaṣil al-yawm.", ipa: "huwa jasˤil ʔaljawm", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يصل", base: "وصل", reading: "waṣala" }, { word: "اليوم", base: "يوم", reading: "yawm" }] }
+      - { target: "هل تصل؟", reading: "hal taṣil?", ipa: "hal tasˤil", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تصل", base: "وصل", reading: "waṣala" }] }
+  - id: "ar-1529"
+    target: "سافر"
+    reading: "sāfara"
+    ipa: "saːfara"
+    phonetic: "[saːfara]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%81%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أنا أسافر.", reading: "anā usāfir.", ipa: "ʔanaː ʔusaːfir", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أسافر", base: "سافر", reading: "sāfara" }] }
+      - { target: "هل تسافر اليوم؟", reading: "hal tusāfir al-yawm?", ipa: "hal tusaːfir ʔaljawm", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تسافر", base: "سافر", reading: "sāfara" }, { word: "اليوم", base: "يوم", reading: "yawm" }] }
+  - id: "ar-1530"
+    target: "اشترى"
+    reading: "ishtarā"
+    ipa: "ʔiʃtaraː"
+    phonetic: "[ʔiʃtʰaraː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B4%D8%AA%D8%B1%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "أنا أشتري الخبز.", reading: "anā ashtarī al-khubz.", ipa: "ʔanaː ʔaʃtariː ʔalxubz", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أشتري", base: "اشترى", reading: "ishtarā" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "هي تشتري القهوة.", reading: "hiya tashtarī al-qahwa.", ipa: "hija taʃtariː ʔalqahwa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تشتري", base: "اشترى", reading: "ishtarā" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+  - id: "ar-1531"
+    target: "باع"
+    reading: "bāʿa"
+    ipa: "baːʕa"
+    phonetic: "[baːʕa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هو يبيع الخبز.", reading: "huwa yabīʿ al-khubz.", ipa: "huwa jabiːʕ ʔalxubz", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يبيع", base: "باع", reading: "bāʿa" }, { word: "الخبز", base: "خبز", reading: "khubz" }] }
+      - { target: "أنا أبيع الكتاب.", reading: "anā abīʿ al-kitāb.", ipa: "ʔanaː ʔabiːʕ ʔalkitaːb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أبيع", base: "باع", reading: "bāʿa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-1532"
+    target: "درس"
+    reading: "darasa"
+    ipa: "darasa"
+    phonetic: "[darasa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "أنا أدرس.", reading: "anā adrus.", ipa: "ʔanaː ʔadrus", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أدرس", base: "درس", reading: "darasa" }] }
+      - { target: "هو يدرس الكتاب.", reading: "huwa yadrus al-kitāb.", ipa: "huwa jadrus ʔalkitaːb", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يدرس", base: "درس", reading: "darasa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-1533"
+    target: "تعلم"
+    reading: "taʿallama"
+    ipa: "taʕallama"
+    phonetic: "[tʰaʕalːama]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B9%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هل تتعلم؟", reading: "hal tataʿallam?", ipa: "hal tataʕallam", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تتعلم", base: "تعلم", reading: "taʿallama" }] }
+      - { target: "أنا أتعلم.", reading: "anā ataʿallam.", ipa: "ʔanaː ʔataʕallam", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أتعلم", base: "تعلم", reading: "taʿallama" }] }
+  - id: "ar-1534"
+    target: "غسل"
+    reading: "ghasala"
+    ipa: "ɣasala"
+    phonetic: "[ɣasala]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B3%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هي تغسل الكلب.", reading: "hiya taghsil al-kalb.", ipa: "hija taɣsil ʔalkalb", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تغسل", base: "غسل", reading: "ghasala" }, { word: "الكلب", base: "كلب", reading: "kalb" }] }
+      - { target: "أنا أغسل الكتاب.", reading: "anā aghsil al-kitāb.", ipa: "ʔanaː ʔaɣsil ʔalkitaːb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أغسل", base: "غسل", reading: "ghasala" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-1535"
+    target: "طبخ"
+    reading: "ṭabakha"
+    ipa: "tˤabaxa"
+    phonetic: "[tˤɑbaxa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A8%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "هي تطبخ.", reading: "hiya taṭbukh.", ipa: "hija tatˤbux", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تطبخ", base: "طبخ", reading: "ṭabakha" }] }
+      - { target: "أنا أطبخ.", reading: "anā aṭbukh.", ipa: "ʔanaː ʔatˤbux", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أطبخ", base: "طبخ", reading: "ṭabakha" }] }
+  - id: "ar-1536"
+    target: "عمل"
+    reading: "ʿamila"
+    ipa: "ʕamila"
+    phonetic: "[ʕamila]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "ماذا تعمل؟", reading: "mādhā taʿmal?", ipa: "maːðaː taʕmal", bases: [{ word: "ماذا", ref: "ar-1001" }, { word: "تعمل", base: "عمل", reading: "ʿamila" }] }
+      - { target: "أنا أعمل.", reading: "anā aʿmal.", ipa: "ʔanaː ʔaʕmal", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أعمل", base: "عمل", reading: "ʿamila" }] }
+  - id: "ar-1537"
+    target: "سكن"
+    reading: "sakana"
+    ipa: "sakana"
+    phonetic: "[sakʰana]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%83%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أنا أسكن هنا.", reading: "anā askun hunā.", ipa: "ʔanaː ʔaskun hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أسكن", base: "سكن", reading: "sakana" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هو يسكن هنا.", reading: "huwa yaskun hunā.", ipa: "huwa jaskun hunaː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يسكن", base: "سكن", reading: "sakana" }, { word: "هنا", base: "هنا", reading: "hunā" }] }

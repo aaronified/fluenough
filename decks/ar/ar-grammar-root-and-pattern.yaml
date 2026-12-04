@@ -1,0 +1,165 @@
+# Unit 14 grammar topic root-and-pattern. Sources read: en.wikipedia.org 'Arabic verbs' and 'Templatic morphology' (the root of three consonants and the patterns fa'ala, fa'il, maf'ul, maf'al) and the en.wiktionary.org entries of the words (headword, vowels and sense checked against the kaikki dump). A null cell is a pattern that the root does not use in everyday Arabic. The verb's reading is the past tense he did; the readings are the pausal style of the course.
+schema: 1
+id: "ar-grammar-root-and-pattern"
+part: "core"
+kind: "grammar"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["verb", "doer", "done", "place", "noun"]
+  entries:
+    - lemma: "كتب"
+      key: "k-t-b"
+      reading: "kataba"
+      ipa: "kataba"
+      forms:
+        "verb": "كتب"
+        "doer": "كاتب"
+        "done": "مكتوب"
+        "place": "مكتب"
+        "noun": "كتاب"
+      readings:
+        "verb": "kataba"
+        "doer": "kātib"
+        "done": "maktūb"
+        "place": "maktab"
+        "noun": "kitāb"
+      ipas:
+        "verb": "kataba"
+        "doer": "kaːtib"
+        "done": "maktuːb"
+        "place": "maktab"
+        "noun": "kitaːb"
+    - lemma: "عمل"
+      key: "ayn-m-l"
+      reading: "ʿamila"
+      ipa: "ʕamila"
+      forms:
+        "verb": "عمل"
+        "doer": "عامل"
+        "done": "معمول"
+        "place": "معمل"
+        "noun": null
+      readings:
+        "verb": "ʿamila"
+        "doer": "ʿāmil"
+        "done": "maʿmūl"
+        "place": "maʿmal"
+        "noun": null
+      ipas:
+        "verb": "ʕamila"
+        "doer": "ʕaːmil"
+        "done": "maʕmuːl"
+        "place": "maʕmal"
+        "noun": null
+    - lemma: "سكن"
+      key: "s-k-n"
+      reading: "sakana"
+      ipa: "sakana"
+      forms:
+        "verb": "سكن"
+        "doer": "ساكن"
+        "done": "مسكون"
+        "place": "مسكن"
+        "noun": null
+      readings:
+        "verb": "sakana"
+        "doer": "sākin"
+        "done": "maskūn"
+        "place": "maskan"
+        "noun": null
+      ipas:
+        "verb": "sakana"
+        "doer": "saːkin"
+        "done": "maskuːn"
+        "place": "maskan"
+        "noun": null
+    - lemma: "قرأ"
+      key: "q-r-hamza"
+      reading: "qaraʾa"
+      ipa: "qaraʔa"
+      forms:
+        "verb": "قرأ"
+        "doer": "قارئ"
+        "done": "مقروء"
+        "place": null
+        "noun": "قراءة"
+      readings:
+        "verb": "qaraʾa"
+        "doer": "qāriʾ"
+        "done": "maqrūʾ"
+        "place": null
+        "noun": "qirāʾa"
+      ipas:
+        "verb": "qaraʔa"
+        "doer": "qaːriʔ"
+        "done": "maqruːʔ"
+        "place": null
+        "noun": "qiraːʔa"
+    - lemma: "دخل"
+      key: "d-kh-l"
+      reading: "dakhala"
+      ipa: "daxala"
+      forms:
+        "verb": "دخل"
+        "doer": "داخل"
+        "done": null
+        "place": "مدخل"
+        "noun": "دخول"
+      readings:
+        "verb": "dakhala"
+        "doer": "dākhil"
+        "done": null
+        "place": "madkhal"
+        "noun": "dukhūl"
+      ipas:
+        "verb": "daxala"
+        "doer": "daːxil"
+        "done": null
+        "place": "madxal"
+        "noun": "duxuːl"
+    - lemma: "فتح"
+      key: "f-t-h"
+      reading: "fataḥa"
+      ipa: "fataħa"
+      forms:
+        "verb": "فتح"
+        "doer": "فاتح"
+        "done": "مفتوح"
+        "place": null
+        "noun": "مفتاح"
+      readings:
+        "verb": "fataḥa"
+        "doer": "fātiḥ"
+        "done": "maftūḥ"
+        "place": null
+        "noun": "miftāḥ"
+      ipas:
+        "verb": "fataħa"
+        "doer": "faːtiħ"
+        "done": "maftuːħ"
+        "place": null
+        "noun": "miftaːħ"
+    - lemma: "جلس"
+      key: "j-l-s"
+      reading: "jalasa"
+      ipa: "dʒalasa"
+      forms:
+        "verb": "جلس"
+        "doer": "جالس"
+        "done": null
+        "place": "مجلس"
+        "noun": "جلوس"
+      readings:
+        "verb": "jalasa"
+        "doer": "jālis"
+        "done": null
+        "place": "majlis"
+        "noun": "julūs"
+      ipas:
+        "verb": "dʒalasa"
+        "doer": "dʒaːlis"
+        "done": null
+        "place": "madʒlis"
+        "noun": "dʒuluːs"

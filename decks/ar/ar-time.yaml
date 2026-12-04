@@ -1,0 +1,325 @@
+# Unit 15 of the Arabic A1 path (ar-time): time and the days of the week. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-time"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1900"
+    target: "ساعة"
+    reading: "sāʿa"
+    ipa: "saːʕa"
+    phonetic: "[saːʕa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "الساعة واحدة.", reading: "as-sāʿa wāḥida.", ipa: "ʔassaːʕa waːħida", bases: [{ word: "الساعة", base: "ساعة", reading: "sāʿa" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }] }
+      - { target: "هذه ساعة جديدة.", reading: "hādhihi sāʿa jadīda.", ipa: "haːðihi saːʕa dʒadiːda", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ساعة", base: "ساعة", reading: "sāʿa" }, { word: "جديدة", base: "جديد", reading: "jadīd" }] }
+  - id: "ar-1901"
+    target: "دقيقة"
+    reading: "daqīqa"
+    ipa: "daqiːqa"
+    phonetic: "[dɑqiːqɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%82%D9%8A%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "دقيقة واحدة, من فضلك.", reading: "daqīqa wāḥida, min faḍlik.", ipa: "daqiːqa waːħida min fadˤlik", bases: [{ word: "دقيقة", base: "دقيقة", reading: "daqīqa" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }, { word: "من", base: "من", reading: "min" }, { word: "فضلك", base: "فضل", reading: "faḍl" }] }
+      - { target: "هذه دقيقة جيدة.", reading: "hādhihi daqīqa jayyida.", ipa: "haːðihi daqiːqa dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "دقيقة", base: "دقيقة", reading: "daqīqa" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+  - id: "ar-1902"
+    target: "ثانية"
+    reading: "thāniya"
+    ipa: "θaːnija"
+    phonetic: "[θaːnija]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D8%A7%D9%86%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "ثانية واحدة.", reading: "thāniya wāḥida.", ipa: "θaːnija waːħida", bases: [{ word: "ثانية", base: "ثانية", reading: "thāniya" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }] }
+      - { target: "هذه ثانية.", reading: "hādhihi thāniya.", ipa: "haːðihi θaːnija", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ثانية", base: "ثانية", reading: "thāniya" }] }
+  - id: "ar-1903"
+    target: "أسبوع"
+    reading: "usbūʿ"
+    ipa: "ʔusbuːʕ"
+    phonetic: "[ʔusbuːʕ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B3%D8%A8%D9%88%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "أسبوع واحد.", reading: "usbūʿ wāḥid.", ipa: "ʔusbuːʕ waːħid", bases: [{ word: "أسبوع", base: "أسبوع", reading: "usbūʿ" }, { word: "واحد", ref: "ar-0009" }] }
+      - { target: "هذا أسبوع جيد.", reading: "hādhā usbūʿ jayyid.", ipa: "haːðaː ʔusbuːʕ dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "أسبوع", base: "أسبوع", reading: "usbūʿ" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1904"
+    target: "شهر"
+    reading: "shahr"
+    ipa: "ʃahr"
+    phonetic: "[ʃahr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "شهر واحد.", reading: "shahr wāḥid.", ipa: "ʃahr waːħid", bases: [{ word: "شهر", base: "شهر", reading: "shahr" }, { word: "واحد", ref: "ar-0009" }] }
+      - { target: "هذا شهر جيد.", reading: "hādhā shahr jayyid.", ipa: "haːðaː ʃahr dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "شهر", base: "شهر", reading: "shahr" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1905"
+    target: "سنة"
+    reading: "sana"
+    ipa: "sana"
+    phonetic: "[sana]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%86%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "سنة واحدة.", reading: "sana wāḥida.", ipa: "sana waːħida", bases: [{ word: "سنة", base: "سنة", reading: "sana" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }] }
+      - { target: "عمري عشرون سنة.", reading: "ʿumurī ʿishrūn sana.", ipa: "ʕumuriː ʕiʃruːn sana", bases: [{ word: "عمري", base: "عمر", reading: "ʿumur" }, { word: "عشرون", ref: "ar-1319" }, { word: "سنة", base: "سنة", reading: "sana" }] }
+  - id: "ar-1906"
+    target: "صباح"
+    reading: "ṣabāḥ"
+    ipa: "sˤabaːħ"
+    phonetic: "[sˤɑbaːħ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A8%D8%A7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا صباح جيد.", reading: "hādhā ṣabāḥ jayyid.", ipa: "haːðaː sˤabaːħ dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "صباح", base: "صباح", reading: "ṣabāḥ" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "الصباح جيد.", reading: "aṣ-ṣabāḥ jayyid.", ipa: "ʔasˤsˤabaːħ dʒajjid", bases: [{ word: "الصباح", base: "صباح", reading: "ṣabāḥ" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1907"
+    target: "ظهر"
+    reading: "ẓuhr"
+    ipa: "ðˤuhr"
+    phonetic: "[ðˤuhr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B8%D9%87%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا ظهر جيد.", reading: "hādhā ẓuhr jayyid.", ipa: "haːðaː ðˤuhr dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ظهر", base: "ظهر", reading: "ẓuhr" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الظهر؟", reading: "ayna aẓ-ẓuhr?", ipa: "ʔajna ʔaðˤðˤuhr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الظهر", base: "ظهر", reading: "ẓuhr" }] }
+  - id: "ar-1908"
+    target: "مساء"
+    reading: "masāʾ"
+    ipa: "masaːʔ"
+    phonetic: "[masaːʔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "هذا مساء جيد.", reading: "hādhā masāʾ jayyid.", ipa: "haːðaː masaːʔ dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مساء", base: "مساء", reading: "masāʾ" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "المساء جيد.", reading: "al-masāʾ jayyid.", ipa: "ʔalmasaːʔ dʒajjid", bases: [{ word: "المساء", base: "مساء", reading: "masāʾ" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1909"
+    target: "ليل"
+    reading: "layl"
+    ipa: "lajl"
+    phonetic: "[lajl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%8A%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "الليل جيد.", reading: "al-layl jayyid.", ipa: "ʔallajl dʒajjid", bases: [{ word: "الليل", base: "ليل", reading: "layl" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "هذا ليل جيد.", reading: "hādhā layl jayyid.", ipa: "haːðaː lajl dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ليل", base: "ليل", reading: "layl" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1910"
+    target: "ليلة"
+    reading: "layla"
+    ipa: "lajla"
+    phonetic: "[lajla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%8A%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "ليلة واحدة.", reading: "layla wāḥida.", ipa: "lajla waːħida", bases: [{ word: "ليلة", base: "ليلة", reading: "layla" }, { word: "واحدة", base: "واحد", reading: "wāḥid" }] }
+      - { target: "هذه ليلة جيدة.", reading: "hādhihi layla jayyida.", ipa: "haːðihi lajla dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ليلة", base: "ليلة", reading: "layla" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+  - id: "ar-1911"
+    target: "وقت"
+    reading: "waqt"
+    ipa: "waqt"
+    phonetic: "[wɑqt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D9%82%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هل عندك وقت؟", reading: "hal ʿindaka waqt?", ipa: "hal ʕindaka waqt", bases: [{ word: "هل", ref: "ar-0437" }, { word: "عندك", base: "عند", reading: "ʿinda" }, { word: "وقت", base: "وقت", reading: "waqt" }] }
+      - { target: "عندي وقت.", reading: "ʿindī waqt.", ipa: "ʕindiː waqt", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "وقت", base: "وقت", reading: "waqt" }] }
+  - id: "ar-1912"
+    target: "موعد"
+    reading: "mawʿid"
+    ipa: "mawʕid"
+    phonetic: "[mawʕid]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B9%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "عندي موعد.", reading: "ʿindī mawʿid.", ipa: "ʕindiː mawʕid", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "موعد", base: "موعد", reading: "mawʿid" }] }
+      - { target: "أين الموعد؟", reading: "ayna al-mawʿid?", ipa: "ʔajna ʔalmawʕid", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الموعد", base: "موعد", reading: "mawʿid" }] }
+  - id: "ar-1913"
+    target: "تاريخ"
+    reading: "tārīkh"
+    ipa: "taːriːx"
+    phonetic: "[tʰaːriːx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "ما التاريخ؟", reading: "mā at-tārīkh?", ipa: "maː ʔattaːriːx", bases: [{ word: "ما", ref: "ar-1000" }, { word: "التاريخ", base: "تاريخ", reading: "tārīkh" }] }
+      - { target: "هذا تاريخ جيد.", reading: "hādhā tārīkh jayyid.", ipa: "haːðaː taːriːx dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "تاريخ", base: "تاريخ", reading: "tārīkh" }, { word: "جيد", ref: "ar-0008" }] }
+  - id: "ar-1914"
+    target: "الأحد"
+    reading: "al-aḥad"
+    ipa: "ʔalaħad"
+    phonetic: "[ʔalaħad]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A3%D8%AD%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "اليوم الأحد.", reading: "al-yawm al-aḥad.", ipa: "ʔaljawm ʔalaħad", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "الأحد", base: "الأحد", reading: "al-aḥad" }] }
+      - { target: "غداً الأحد.", reading: "ghadan al-aḥad.", ipa: "ɣadan ʔalaħad", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "الأحد", base: "الأحد", reading: "al-aḥad" }] }
+  - id: "ar-1915"
+    target: "الاثنين"
+    reading: "al-ithnayn"
+    ipa: "ʔaliθnajn"
+    phonetic: "[ʔaliθnajn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "اليوم الاثنين.", reading: "al-yawm al-ithnayn.", ipa: "ʔaljawm ʔaliθnajn", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "الاثنين", base: "الاثنين", reading: "al-ithnayn" }] }
+      - { target: "غداً الاثنين.", reading: "ghadan al-ithnayn.", ipa: "ɣadan ʔaliθnajn", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "الاثنين", base: "الاثنين", reading: "al-ithnayn" }] }
+  - id: "ar-1916"
+    target: "الثلاثاء"
+    reading: "ath-thulāthāʾ"
+    ipa: "ʔaθθulaːθaːʔ"
+    phonetic: "[ʔaθːulaːθaːʔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "اليوم الثلاثاء.", reading: "al-yawm ath-thulāthāʾ.", ipa: "ʔaljawm ʔaθθulaːθaːʔ", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "الثلاثاء", base: "الثلاثاء", reading: "ath-thulāthāʾ" }] }
+      - { target: "غداً الثلاثاء.", reading: "ghadan ath-thulāthāʾ.", ipa: "ɣadan ʔaθθulaːθaːʔ", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "الثلاثاء", base: "الثلاثاء", reading: "ath-thulāthāʾ" }] }
+  - id: "ar-1917"
+    target: "الأربعاء"
+    reading: "al-arbiʿāʾ"
+    ipa: "ʔalarbiʕaːʔ"
+    phonetic: "[ʔalarbiʕaːʔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "اليوم الأربعاء.", reading: "al-yawm al-arbiʿāʾ.", ipa: "ʔaljawm ʔalarbiʕaːʔ", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "الأربعاء", base: "الأربعاء", reading: "al-arbiʿāʾ" }] }
+      - { target: "غداً الأربعاء.", reading: "ghadan al-arbiʿāʾ.", ipa: "ɣadan ʔalarbiʕaːʔ", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "الأربعاء", base: "الأربعاء", reading: "al-arbiʿāʾ" }] }
+  - id: "ar-1918"
+    target: "الخميس"
+    reading: "al-khamīs"
+    ipa: "ʔalxamiːs"
+    phonetic: "[ʔalxamiːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "اليوم الخميس.", reading: "al-yawm al-khamīs.", ipa: "ʔaljawm ʔalxamiːs", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "الخميس", base: "الخميس", reading: "al-khamīs" }] }
+      - { target: "غداً الخميس.", reading: "ghadan al-khamīs.", ipa: "ɣadan ʔalxamiːs", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "الخميس", base: "الخميس", reading: "al-khamīs" }] }
+  - id: "ar-1919"
+    target: "الجمعة"
+    reading: "al-jumʿa"
+    ipa: "ʔaldʒumʕa"
+    phonetic: "[ʔaldʒumʕa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "اليوم الجمعة.", reading: "al-yawm al-jumʿa.", ipa: "ʔaljawm ʔaldʒumʕa", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "الجمعة", base: "الجمعة", reading: "al-jumʿa" }] }
+      - { target: "غداً الجمعة.", reading: "ghadan al-jumʿa.", ipa: "ɣadan ʔaldʒumʕa", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "الجمعة", base: "الجمعة", reading: "al-jumʿa" }] }
+  - id: "ar-1920"
+    target: "السبت"
+    reading: "as-sabt"
+    ipa: "ʔassabt"
+    phonetic: "[ʔasːabt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["time"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%B3%D8%A8%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "اليوم السبت.", reading: "al-yawm as-sabt.", ipa: "ʔaljawm ʔassabt", bases: [{ word: "اليوم", ref: "ar-1609" }, { word: "السبت", base: "السبت", reading: "as-sabt" }] }
+      - { target: "غداً السبت.", reading: "ghadan as-sabt.", ipa: "ɣadan ʔassabt", bases: [{ word: "غداً", ref: "ar-1610" }, { word: "السبت", base: "السبت", reading: "as-sabt" }] }

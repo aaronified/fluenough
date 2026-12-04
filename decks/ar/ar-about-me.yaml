@@ -1,0 +1,130 @@
+# Unit 9 of the Arabic A1 path (ar-about-me): the words for talking about yourself. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1400"
+    target: "اسم"
+    reading: "ism"
+    ipa: "ʔism"
+    phonetic: "[ʔism]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "اسمي أحمد.", reading: "ismī aḥmad.", ipa: "ʔismiː ʔaħmad", bases: [{ word: "اسمي", base: "اسم", reading: "ism" }, { word: "أحمد", base: "أحمد", reading: "aḥmad" }] }
+      - { target: "ما اسمك؟", reading: "mā ismuk?", ipa: "maː ʔismuk", bases: [{ word: "ما", ref: "ar-1000" }, { word: "اسمك", base: "اسمك", reading: "ismuk" }] }
+  - id: "ar-1401"
+    target: "عمر"
+    reading: "ʿumur"
+    ipa: "ʕumur"
+    phonetic: "[ʕumur]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "كم عمرك؟", reading: "kam ʿumuruka?", ipa: "kam ʕumuruka", bases: [{ word: "كم", ref: "ar-1006" }, { word: "عمرك", base: "عمر", reading: "ʿumur" }] }
+      - { target: "عمري عشرون.", reading: "ʿumurī ʿishrūn.", ipa: "ʕumuriː ʕiʃruːn", bases: [{ word: "عمري", base: "عمر", reading: "ʿumur" }, { word: "عشرون", ref: "ar-1319" }] }
+  - id: "ar-1402"
+    target: "جنسية"
+    reading: "jinsiyya"
+    ipa: "dʒinsijja"
+    phonetic: "[dʒinsijːa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D8%B3%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "ما جنسيتك؟", reading: "mā jinsiyyatuka?", ipa: "maː dʒinsijjatuka", bases: [{ word: "ما", ref: "ar-1000" }, { word: "جنسيتك", base: "جنسية", reading: "jinsiyya" }] }
+      - { target: "جنسيتي مصرية.", reading: "jinsiyyatī miṣriyya.", ipa: "dʒinsijjatiː misˤrijja", bases: [{ word: "جنسيتي", base: "جنسية", reading: "jinsiyya" }, { word: "مصرية", base: "مصري", reading: "miṣrī" }] }
+  - id: "ar-1403"
+    target: "عنوان"
+    reading: "ʿunwān"
+    ipa: "ʕunwaːn"
+    phonetic: "[ʕunwaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%86%D9%88%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "ما عنوانك؟", reading: "mā ʿunwānuka?", ipa: "maː ʕunwaːnuka", bases: [{ word: "ما", ref: "ar-1000" }, { word: "عنوانك", base: "عنوان", reading: "ʿunwān" }] }
+      - { target: "هذا عنواني.", reading: "hādhā ʿunwānī.", ipa: "haːðaː ʕunwaːniː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "عنواني", base: "عنوان", reading: "ʿunwān" }] }
+  - id: "ar-1404"
+    target: "هاتف"
+    reading: "hātif"
+    ipa: "haːtif"
+    phonetic: "[haːtʰif]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%A7%D8%AA%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "ما هاتفك؟", reading: "mā hātifuka?", ipa: "maː haːtifuka", bases: [{ word: "ما", ref: "ar-1000" }, { word: "هاتفك", base: "هاتف", reading: "hātif" }] }
+      - { target: "هذا هاتفي.", reading: "hādhā hātifī.", ipa: "haːðaː haːtifiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "هاتفي", base: "هاتف", reading: "hātif" }] }
+  - id: "ar-1405"
+    target: "رقم"
+    reading: "raqm"
+    ipa: "raqm"
+    phonetic: "[rɑqm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%82%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "ما رقمك؟", reading: "mā raqmuka?", ipa: "maː raqmuka", bases: [{ word: "ما", ref: "ar-1000" }, { word: "رقمك", base: "رقم", reading: "raqm" }] }
+      - { target: "هذا رقمي.", reading: "hādhā raqmī.", ipa: "haːðaː raqmiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "رقمي", base: "رقم", reading: "raqm" }] }
+  - id: "ar-1406"
+    target: "بلد"
+    reading: "balad"
+    ipa: "balad"
+    phonetic: "[balad]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%84%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا بلدي.", reading: "hādhā baladī.", ipa: "haːðaː baladiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بلدي", base: "بلد", reading: "balad" }] }
+      - { target: "من أي بلد أنت؟", reading: "man ayy balad anta?", ipa: "man ʔajj balad ʔanta", bases: [{ word: "من", ref: "ar-1002" }, { word: "أي", ref: "ar-1007" }, { word: "بلد", base: "بلد", reading: "balad" }, { word: "أنت", ref: "ar-0004" }] }
+  - id: "ar-1407"
+    target: "لغة"
+    reading: "lugha"
+    ipa: "luɣa"
+    phonetic: "[luɣa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["about-me"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%BA%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه لغتي.", reading: "hādhihi lughatī.", ipa: "haːðihi luɣatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "لغتي", base: "لغة", reading: "lugha" }] }
+      - { target: "ما لغتك؟", reading: "mā lughatuka?", ipa: "maː luɣatuka", bases: [{ word: "ما", ref: "ar-1000" }, { word: "لغتك", base: "لغة", reading: "lugha" }] }

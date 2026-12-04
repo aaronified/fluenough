@@ -1,0 +1,610 @@
+# Unit 31 of the Arabic A1 path (ar-things): things around you. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-things"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "things"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-3100"
+    target: "كتاب"
+    reading: "kitāb"
+    ipa: "kitaːb"
+    phonetic: "[kʰitʰaːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب.", reading: "hādhā kitāb.", ipa: "haːðaː kitaːb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "عندي كتاب.", reading: "ʿindī kitāb.", ipa: "ʕindiː kitaːb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-3101"
+    target: "كرسي"
+    reading: "kursī"
+    ipa: "kursiː"
+    phonetic: "[kʰursiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%B1%D8%B3%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "عندي كرسي.", reading: "ʿindī kursī.", ipa: "ʕindiː kursiː", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "كرسي", base: "كرسي", reading: "kursī" }] }
+      - { target: "هذا كرسي.", reading: "hādhā kursī.", ipa: "haːðaː kursiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كرسي", base: "كرسي", reading: "kursī" }] }
+  - id: "ar-3102"
+    target: "طاولة"
+    reading: "ṭāwila"
+    ipa: "tˤaːwila"
+    phonetic: "[tˤɑːwila]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%88%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه طاولة.", reading: "hādhihi ṭāwila.", ipa: "haːðihi tˤaːwila", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "طاولة", base: "طاولة", reading: "ṭāwila" }] }
+      - { target: "عندي طاولة.", reading: "ʿindī ṭāwila.", ipa: "ʕindiː tˤaːwila", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "طاولة", base: "طاولة", reading: "ṭāwila" }] }
+  - id: "ar-3103"
+    target: "مفتاح"
+    reading: "miftāḥ"
+    ipa: "miftaːħ"
+    phonetic: "[miftʰaːħ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%81%D8%AA%D8%A7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "عندي مفتاح.", reading: "ʿindī miftāḥ.", ipa: "ʕindiː miftaːħ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مفتاح", base: "مفتاح", reading: "miftāḥ" }] }
+      - { target: "هذا مفتاح.", reading: "hādhā miftāḥ.", ipa: "haːðaː miftaːħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مفتاح", base: "مفتاح", reading: "miftāḥ" }] }
+  - id: "ar-3104"
+    target: "باب"
+    reading: "bāb"
+    ipa: "baːb"
+    phonetic: "[baːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا باب.", reading: "hādhā bāb.", ipa: "haːðaː baːb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "باب", base: "باب", reading: "bāb" }] }
+      - { target: "عندي باب.", reading: "ʿindī bāb.", ipa: "ʕindiː baːb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "باب", base: "باب", reading: "bāb" }] }
+  - id: "ar-3105"
+    target: "نافذة"
+    reading: "nāfidha"
+    ipa: "naːfiða"
+    phonetic: "[naːfiða]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%81%D8%B0%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي نافذة.", reading: "ʿindī nāfidha.", ipa: "ʕindiː naːfiða", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "نافذة", base: "نافذة", reading: "nāfidha" }] }
+      - { target: "هذه نافذة.", reading: "hādhihi nāfidha.", ipa: "haːðihi naːfiða", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "نافذة", base: "نافذة", reading: "nāfidha" }] }
+  - id: "ar-3106"
+    target: "حقيبة"
+    reading: "ḥaqība"
+    ipa: "ħaqiːba"
+    phonetic: "[ħɑqiːba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%82%D9%8A%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه حقيبة.", reading: "hādhihi ḥaqība.", ipa: "haːðihi ħaqiːba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "حقيبة", base: "حقيبة", reading: "ḥaqība" }] }
+      - { target: "عندي حقيبة.", reading: "ʿindī ḥaqība.", ipa: "ʕindiː ħaqiːba", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حقيبة", base: "حقيبة", reading: "ḥaqība" }] }
+  - id: "ar-3107"
+    target: "مظلة"
+    reading: "maẓalla"
+    ipa: "maðˤalla"
+    phonetic: "[mɑðˤɑlːa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B8%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي مظلة.", reading: "ʿindī maẓalla.", ipa: "ʕindiː maðˤalla", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مظلة", base: "مظلة", reading: "maẓalla" }] }
+      - { target: "هذه مظلة.", reading: "hādhihi maẓalla.", ipa: "haːðihi maðˤalla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مظلة", base: "مظلة", reading: "maẓalla" }] }
+  - id: "ar-3108"
+    target: "نظارة"
+    reading: "naẓẓāra"
+    ipa: "naðˤðˤaːra"
+    phonetic: "[nɑðˤːɑːra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B8%D8%A7%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه نظارة.", reading: "hādhihi naẓẓāra.", ipa: "haːðihi naðˤðˤaːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "نظارة", base: "نظارة", reading: "naẓẓāra" }] }
+      - { target: "عندي نظارة.", reading: "ʿindī naẓẓāra.", ipa: "ʕindiː naðˤðˤaːra", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "نظارة", base: "نظارة", reading: "naẓẓāra" }] }
+  - id: "ar-3109"
+    target: "ورقة"
+    reading: "waraqa"
+    ipa: "waraqa"
+    phonetic: "[warɑqɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي ورقة.", reading: "ʿindī waraqa.", ipa: "ʕindiː waraqa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ورقة", base: "ورقة", reading: "waraqa" }] }
+      - { target: "هذه ورقة.", reading: "hādhihi waraqa.", ipa: "haːðihi waraqa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ورقة", base: "ورقة", reading: "waraqa" }] }
+  - id: "ar-3110"
+    target: "دفتر"
+    reading: "daftar"
+    ipa: "daftar"
+    phonetic: "[daftʰar]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%81%D8%AA%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا دفتر.", reading: "hādhā daftar.", ipa: "haːðaː daftar", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "دفتر", base: "دفتر", reading: "daftar" }] }
+      - { target: "عندي دفتر.", reading: "ʿindī daftar.", ipa: "ʕindiː daftar", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "دفتر", base: "دفتر", reading: "daftar" }] }
+  - id: "ar-3111"
+    target: "صورة"
+    reading: "ṣūra"
+    ipa: "sˤuːra"
+    phonetic: "[sˤuːra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%88%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي صورة.", reading: "ʿindī ṣūra.", ipa: "ʕindiː sˤuːra", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "صورة", base: "صورة", reading: "ṣūra" }] }
+      - { target: "هذه صورة.", reading: "hādhihi ṣūra.", ipa: "haːðihi sˤuːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "صورة", base: "صورة", reading: "ṣūra" }] }
+  - id: "ar-3112"
+    target: "مرآة"
+    reading: "mirʾāh"
+    ipa: "mirʔaːh"
+    phonetic: "[mirʔaːh]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%A2%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه مرآة.", reading: "hādhihi mirʾāh.", ipa: "haːðihi mirʔaːh", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مرآة", base: "مرآة", reading: "mirʾāh" }] }
+      - { target: "عندي مرآة.", reading: "ʿindī mirʾāh.", ipa: "ʕindiː mirʔaːh", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مرآة", base: "مرآة", reading: "mirʾāh" }] }
+  - id: "ar-3113"
+    target: "حاسوب"
+    reading: "ḥāsūb"
+    ipa: "ħaːsuːb"
+    phonetic: "[ħaːsuːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%A7%D8%B3%D9%88%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "عندي حاسوب.", reading: "ʿindī ḥāsūb.", ipa: "ʕindiː ħaːsuːb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حاسوب", base: "حاسوب", reading: "ḥāsūb" }] }
+      - { target: "هذا حاسوب.", reading: "hādhā ḥāsūb.", ipa: "haːðaː ħaːsuːb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حاسوب", base: "حاسوب", reading: "ḥāsūb" }] }
+  - id: "ar-3114"
+    target: "تلفاز"
+    reading: "tilfāz"
+    ipa: "tilfaːz"
+    phonetic: "[tʰilfaːz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%84%D9%81%D8%A7%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "هذا تلفاز.", reading: "hādhā tilfāz.", ipa: "haːðaː tilfaːz", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "تلفاز", base: "تلفاز", reading: "tilfāz" }] }
+      - { target: "عندي تلفاز.", reading: "ʿindī tilfāz.", ipa: "ʕindiː tilfaːz", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "تلفاز", base: "تلفاز", reading: "tilfāz" }] }
+  - id: "ar-3115"
+    target: "كاميرا"
+    reading: "kāmīrā"
+    ipa: "kaːmiːraː"
+    phonetic: "[kʰaːmiːraː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "عندي كاميرا.", reading: "ʿindī kāmīrā.", ipa: "ʕindiː kaːmiːraː", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "كاميرا", base: "كاميرا", reading: "kāmīrā" }] }
+      - { target: "هذه كاميرا.", reading: "hādhihi kāmīrā.", ipa: "haːðihi kaːmiːraː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "كاميرا", base: "كاميرا", reading: "kāmīrā" }] }
+  - id: "ar-3116"
+    target: "محفظة"
+    reading: "miḥfaẓa"
+    ipa: "miħfaðˤa"
+    phonetic: "[miħfɑðˤɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D9%81%D8%B8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه محفظة.", reading: "hādhihi miḥfaẓa.", ipa: "haːðihi miħfaðˤa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "محفظة", base: "محفظة", reading: "miḥfaẓa" }] }
+      - { target: "عندي محفظة.", reading: "ʿindī miḥfaẓa.", ipa: "ʕindiː miħfaðˤa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "محفظة", base: "محفظة", reading: "miḥfaẓa" }] }
+  - id: "ar-3117"
+    target: "بطارية"
+    reading: "baṭṭāriyya"
+    ipa: "batˤtˤaːrijja"
+    phonetic: "[bɑtˤːɑːrijːa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي بطارية.", reading: "ʿindī baṭṭāriyya.", ipa: "ʕindiː batˤtˤaːrijja", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "بطارية", base: "بطارية", reading: "baṭṭāriyya" }] }
+      - { target: "هذه بطارية.", reading: "hādhihi baṭṭāriyya.", ipa: "haːðihi batˤtˤaːrijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بطارية", base: "بطارية", reading: "baṭṭāriyya" }] }
+  - id: "ar-3118"
+    target: "لعبة"
+    reading: "luʿba"
+    ipa: "luʕba"
+    phonetic: "[luʕba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه لعبة.", reading: "hādhihi luʿba.", ipa: "haːðihi luʕba", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "لعبة", base: "لعبة", reading: "luʿba" }] }
+      - { target: "عندي لعبة.", reading: "ʿindī luʿba.", ipa: "ʕindiː luʕba", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "لعبة", base: "لعبة", reading: "luʿba" }] }
+  - id: "ar-3119"
+    target: "حبل"
+    reading: "ḥabl"
+    ipa: "ħabl"
+    phonetic: "[ħabl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%A8%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "عندي حبل.", reading: "ʿindī ḥabl.", ipa: "ʕindiː ħabl", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حبل", base: "حبل", reading: "ḥabl" }] }
+      - { target: "هذا حبل.", reading: "hādhā ḥabl.", ipa: "haːðaː ħabl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حبل", base: "حبل", reading: "ḥabl" }] }
+  - id: "ar-3120"
+    target: "مصباح"
+    reading: "miṣbāḥ"
+    ipa: "misˤbaːħ"
+    phonetic: "[misˤbaːħ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا مصباح.", reading: "hādhā miṣbāḥ.", ipa: "haːðaː misˤbaːħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مصباح", base: "مصباح", reading: "miṣbāḥ" }] }
+      - { target: "عندي مصباح.", reading: "ʿindī miṣbāḥ.", ipa: "ʕindiː misˤbaːħ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مصباح", base: "مصباح", reading: "miṣbāḥ" }] }
+  - id: "ar-3121"
+    target: "علم"
+    reading: "ʿalam"
+    ipa: "ʕalam"
+    phonetic: "[ʕalam]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "عندي علم.", reading: "ʿindī ʿalam.", ipa: "ʕindiː ʕalam", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "علم", base: "علم", reading: "ʿalam" }] }
+      - { target: "هذا علم.", reading: "hādhā ʿalam.", ipa: "haːðaː ʕalam", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "علم", base: "علم", reading: "ʿalam" }] }
+  - id: "ar-3122"
+    target: "نار"
+    reading: "nār"
+    ipa: "naːr"
+    phonetic: "[naːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذه نار.", reading: "hādhihi nār.", ipa: "haːðihi naːr", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "نار", base: "نار", reading: "nār" }] }
+      - { target: "عندي نار.", reading: "ʿindī nār.", ipa: "ʕindiː naːr", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "نار", base: "نار", reading: "nār" }] }
+  - id: "ar-3123"
+    target: "ضوء"
+    reading: "ḍawʾ"
+    ipa: "dˤawʔ"
+    phonetic: "[dˤɑwʔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B6%D9%88%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "عندي ضوء.", reading: "ʿindī ḍawʾ.", ipa: "ʕindiː dˤawʔ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ضوء", base: "ضوء", reading: "ḍawʾ" }] }
+      - { target: "هذا ضوء.", reading: "hādhā ḍawʾ.", ipa: "haːðaː dˤawʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ضوء", base: "ضوء", reading: "ḍawʾ" }] }
+  - id: "ar-3124"
+    target: "صوت"
+    reading: "ṣawt"
+    ipa: "sˤawt"
+    phonetic: "[sˤɑwt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%88%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هذا صوت.", reading: "hādhā ṣawt.", ipa: "haːðaː sˤawt", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "صوت", base: "صوت", reading: "ṣawt" }] }
+      - { target: "عندي صوت.", reading: "ʿindī ṣawt.", ipa: "ʕindiː sˤawt", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "صوت", base: "صوت", reading: "ṣawt" }] }
+  - id: "ar-3125"
+    target: "لون"
+    reading: "lawn"
+    ipa: "lawn"
+    phonetic: "[lawn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "عندي لون.", reading: "ʿindī lawn.", ipa: "ʕindiː lawn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "لون", base: "لون", reading: "lawn" }] }
+      - { target: "هذا لون.", reading: "hādhā lawn.", ipa: "haːðaː lawn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "لون", base: "لون", reading: "lawn" }] }
+  - id: "ar-3126"
+    target: "رسالة"
+    reading: "risāla"
+    ipa: "risaːla"
+    phonetic: "[risaːla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه رسالة.", reading: "hādhihi risāla.", ipa: "haːðihi risaːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "رسالة", base: "رسالة", reading: "risāla" }] }
+      - { target: "عندي رسالة.", reading: "ʿindī risāla.", ipa: "ʕindiː risaːla", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "رسالة", base: "رسالة", reading: "risāla" }] }
+  - id: "ar-3127"
+    target: "جريدة"
+    reading: "jarīda"
+    ipa: "dʒariːda"
+    phonetic: "[dʒariːda]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي جريدة.", reading: "ʿindī jarīda.", ipa: "ʕindiː dʒariːda", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "جريدة", base: "جريدة", reading: "jarīda" }] }
+      - { target: "هذه جريدة.", reading: "hādhihi jarīda.", ipa: "haːðihi dʒariːda", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "جريدة", base: "جريدة", reading: "jarīda" }] }
+  - id: "ar-3128"
+    target: "مجلة"
+    reading: "majalla"
+    ipa: "madʒalla"
+    phonetic: "[madʒalːa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه مجلة.", reading: "hādhihi majalla.", ipa: "haːðihi madʒalla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مجلة", base: "مجلة", reading: "majalla" }] }
+      - { target: "عندي مجلة.", reading: "ʿindī majalla.", ipa: "ʕindiː madʒalla", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مجلة", base: "مجلة", reading: "majalla" }] }
+  - id: "ar-3129"
+    target: "بطاقة"
+    reading: "biṭāqa"
+    ipa: "bitˤaːqa"
+    phonetic: "[bitˤɑːqɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي بطاقة.", reading: "ʿindī biṭāqa.", ipa: "ʕindiː bitˤaːqa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "بطاقة", base: "بطاقة", reading: "biṭāqa" }] }
+      - { target: "هذه بطاقة.", reading: "hādhihi biṭāqa.", ipa: "haːðihi bitˤaːqa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بطاقة", base: "بطاقة", reading: "biṭāqa" }] }
+  - id: "ar-3130"
+    target: "مقص"
+    reading: "miqaṣṣ"
+    ipa: "miqasˤsˤ"
+    phonetic: "[miqɑsˤː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%B5" }
+    bases: "self"
+    examples:
+      - { target: "هذا مقص.", reading: "hādhā miqaṣṣ.", ipa: "haːðaː miqasˤsˤ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مقص", base: "مقص", reading: "miqaṣṣ" }] }
+      - { target: "عندي مقص.", reading: "ʿindī miqaṣṣ.", ipa: "ʕindiː miqasˤsˤ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مقص", base: "مقص", reading: "miqaṣṣ" }] }
+  - id: "ar-3131"
+    target: "إبرة"
+    reading: "ibra"
+    ipa: "ʔibra"
+    phonetic: "[ʔibra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي إبرة.", reading: "ʿindī ibra.", ipa: "ʕindiː ʔibra", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "إبرة", base: "إبرة", reading: "ibra" }] }
+      - { target: "هذه إبرة.", reading: "hādhihi ibra.", ipa: "haːðihi ʔibra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "إبرة", base: "إبرة", reading: "ibra" }] }
+  - id: "ar-3132"
+    target: "شمعة"
+    reading: "shamʿa"
+    ipa: "ʃamʕa"
+    phonetic: "[ʃamʕa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه شمعة.", reading: "hādhihi shamʿa.", ipa: "haːðihi ʃamʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "شمعة", base: "شمعة", reading: "shamʿa" }] }
+      - { target: "عندي شمعة.", reading: "ʿindī shamʿa.", ipa: "ʕindiː ʃamʕa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "شمعة", base: "شمعة", reading: "shamʿa" }] }
+  - id: "ar-3133"
+    target: "ملف"
+    reading: "milaff"
+    ipa: "milaff"
+    phonetic: "[milafː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "عندي ملف.", reading: "ʿindī milaff.", ipa: "ʕindiː milaff", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ملف", base: "ملف", reading: "milaff" }] }
+      - { target: "هذا ملف.", reading: "hādhā milaff.", ipa: "haːðaː milaff", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ملف", base: "ملف", reading: "milaff" }] }
+  - id: "ar-3134"
+    target: "آلة"
+    reading: "āla"
+    ipa: "ʔaːla"
+    phonetic: "[ʔaːla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه آلة.", reading: "hādhihi āla.", ipa: "haːðihi ʔaːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "آلة", base: "آلة", reading: "āla" }] }
+      - { target: "عندي آلة.", reading: "ʿindī āla.", ipa: "ʕindiː ʔaːla", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "آلة", base: "آلة", reading: "āla" }] }
+  - id: "ar-3135"
+    target: "قفل"
+    reading: "qafl"
+    ipa: "qafl"
+    phonetic: "[qɑfl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%81%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "عندي قفل.", reading: "ʿindī qafl.", ipa: "ʕindiː qafl", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "قفل", base: "قفل", reading: "qafl" }] }
+      - { target: "هذا قفل.", reading: "hādhā qafl.", ipa: "haːðaː qafl", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "قفل", base: "قفل", reading: "qafl" }] }
+  - id: "ar-3136"
+    target: "صابون"
+    reading: "ṣābūn"
+    ipa: "sˤaːbuːn"
+    phonetic: "[sˤɑːbuːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A7%D8%A8%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا صابون.", reading: "hādhā ṣābūn.", ipa: "haːðaː sˤaːbuːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "صابون", base: "صابون", reading: "ṣābūn" }] }
+      - { target: "عندي صابون.", reading: "ʿindī ṣābūn.", ipa: "ʕindiː sˤaːbuːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "صابون", base: "صابون", reading: "ṣābūn" }] }
+  - id: "ar-3137"
+    target: "فرشاة"
+    reading: "furshāh"
+    ipa: "furʃaːh"
+    phonetic: "[furʃaːh]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي فرشاة.", reading: "ʿindī furshāh.", ipa: "ʕindiː furʃaːh", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "فرشاة", base: "فرشاة", reading: "furshāh" }] }
+      - { target: "هذه فرشاة.", reading: "hādhihi furshāh.", ipa: "haːðihi furʃaːh", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "فرشاة", base: "فرشاة", reading: "furshāh" }] }
+  - id: "ar-3138"
+    target: "مشط"
+    reading: "mishṭ"
+    ipa: "miʃtˤ"
+    phonetic: "[miʃtˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D8%B7" }
+    bases: "self"
+    examples:
+      - { target: "هذا مشط.", reading: "hādhā mishṭ.", ipa: "haːðaː miʃtˤ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مشط", base: "مشط", reading: "mishṭ" }] }
+      - { target: "عندي مشط.", reading: "ʿindī mishṭ.", ipa: "ʕindiː miʃtˤ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "مشط", base: "مشط", reading: "mishṭ" }] }
+  - id: "ar-3139"
+    target: "منشفة"
+    reading: "minshafa"
+    ipa: "minʃafa"
+    phonetic: "[minʃafa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["things"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%B4%D9%81%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي منشفة.", reading: "ʿindī minshafa.", ipa: "ʕindiː minʃafa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "منشفة", base: "منشفة", reading: "minshafa" }] }
+      - { target: "هذه منشفة.", reading: "hādhihi minshafa.", ipa: "haːðihi minʃafa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "منشفة", base: "منشفة", reading: "minshafa" }] }

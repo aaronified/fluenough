@@ -1,0 +1,168 @@
+schema: 1
+id: "ar-en-questions"
+kind: "layer"
+core: "ar-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic questions"
+license: "CC-BY-SA-4.0"
+description: "The question words what, who, when, how, why, how many and which, with their short question sentences, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1000":
+    native: "what"
+    notes:
+      "n1": "Before a noun or a pronoun it asks what something is: ما هذا؟ (mā hādhā?) What is this? The longer ماذا (mādhā) is used before a verb. Cairo says إيه (reading ʾayh), Damascus شو (shū), the Gulf وش (wish)."
+    examples:
+      "ما هذا؟":
+        native: "What is this?"
+        bases:
+          "ما": "what"
+          "هذا": "this"
+      "ما اسمك؟":
+        native: "What is your name?"
+        bases:
+          "ما": "what"
+          "اسمك": "name"
+  "ar-1001":
+    native: "what"
+    notes:
+      "n1": "Used before a verb: ماذا تشرب؟ (mādhā tashrab?) What do you drink? It is ما (mā) plus ذا (dhā)."
+    examples:
+      "ماذا تشرب؟":
+        native: "What do you drink?"
+        bases:
+          "ماذا": "what"
+          "تشرب": "to drink"
+      "ماذا تكتب؟":
+        native: "What do you write?"
+        bases:
+          "ماذا": "what"
+          "تكتب": "to write"
+  "ar-1002":
+    native: "who"
+    notes:
+      "n1": "With the vowel fatha it is who; the same spelling مِن (min) is the word from. Only the vowels tell them apart, and ordinary text leaves them out."
+    examples:
+      "من هذا؟":
+        native: "Who is this?"
+        bases:
+          "من": "who"
+          "هذا": "this"
+      "من أنت؟":
+        native: "Who are you?"
+        bases:
+          "من": "who"
+  "ar-1003":
+    native: "when"
+    notes:
+      "n1": "متى (matā) has no other form to learn at this level."
+    examples:
+      "متى؟":
+        native: "When?"
+        bases:
+          "متى": "when"
+      "متى الصيف؟":
+        native: "When is summer?"
+        bases:
+          "متى": "when"
+          "الصيف": "summer"
+  "ar-1004":
+    native: "how"
+    notes:
+      "n1": "كيف حالك؟ (kayfa ḥāluka?) means How are you? Cairo says إزاي (reading ʾizzāy)."
+    examples:
+      "كيف القهوة؟":
+        native: "How is the coffee?"
+        bases:
+          "كيف": "how"
+          "القهوة": "coffee"
+      "كيف الشاي؟":
+        native: "How is the tea?"
+        bases:
+          "كيف": "how"
+          "الشاي": "tea"
+  "ar-1005":
+    native: "why"
+    notes:
+      "n1": "It is لـ (li) plus ماذا (mādhā), written as one word. Cairo says ليه (lēh)."
+    examples:
+      "لماذا لا؟":
+        native: "Why not?"
+        bases:
+          "لماذا": "why"
+      "لماذا هذا؟":
+        native: "Why this?"
+        bases:
+          "لماذا": "why"
+          "هذا": "this"
+  "ar-1006":
+    native: "how many"
+    notes:
+      "n1": "كم (kam) asks about a quantity; بكم (bi-kam), with بـ (bi), asks the price: بكم هذا؟ (bi-kam hādhā?) How much is this?"
+    examples:
+      "كم قلم؟":
+        native: "How many pens?"
+        bases:
+          "كم": "how many"
+      "كم كلب؟":
+        native: "How many dogs?"
+        bases:
+          "كم": "how many"
+  "ar-1007":
+    native: "which"
+    notes:
+      "n1": "أي (ayy) stands before a noun with no article: أي كتاب؟ (ayy kitāb?) Which book?"
+    examples:
+      "أي قلم؟":
+        native: "Which pen?"
+        bases:
+          "أي": "which"
+      "أي ولد؟":
+        native: "Which boy?"
+        bases:
+          "أي": "which"
+  "ar-1008":
+    native: "where"
+    notes:
+      "n1": "It asks for a place and takes the thing asked about right after it: أين الكتاب؟ (ayna al-kitāb?) Where is the book? Cairo says فين (fayn), Damascus وين (wēn)."
+    examples:
+      "أين الكتاب؟":
+        native: "Where is the book?"
+        bases:
+          "أين": "where"
+          "الكتاب": "book"
+      "أين أنت؟":
+        native: "Where are you?"
+        bases:
+          "أين": "where"
+  "ar-1009":
+    native: "how much (price)"
+    notes:
+      "n1": "It is بـ (bi) for and كم (kam) how much; the price question: بكم هذا؟ (bi-kam hādhā?) How much is this?"
+    examples:
+      "بكم هذا؟":
+        native: "How much is this?"
+        bases:
+          "بكم": "how much (price)"
+          "هذا": "this"
+      "بكم القلم؟":
+        native: "How much is the pen?"
+        bases:
+          "بكم": "how much (price)"
+          "القلم": "pen"
+  "ar-1010":
+    native: "whose"
+    notes:
+      "n1": "It is لـ (li) to and من (man) who, so literally to whom: لمن هذا الكتاب؟ (li-man hādhā al-kitāb?) Whose is this book?"
+    examples:
+      "لمن هذا الكتاب؟":
+        native: "Whose is this book?"
+        bases:
+          "لمن": "whose"
+          "هذا": "this"
+          "الكتاب": "book"
+      "لمن القلم؟":
+        native: "Whose is the pen?"
+        bases:
+          "لمن": "whose"
+          "القلم": "pen"
