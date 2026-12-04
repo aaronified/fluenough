@@ -109,23 +109,23 @@ examples:
     max_ngram: 4
     skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
     require_gloss_match: true
-# IPA and reading only from the app's own engines (tools/transcribe.py, the
+# IPA only from the app's own engines (tools/transcribe.py, the
 # Bengali engine; the readings are the decks' ISO 15919-based convention such
 # as `pôṛe`, `bhāt`). The narrow form comes from decks/bn/bn-phonetics.yaml.
 engines:
   ipa: "transcribe"
   phonetic_rules: "decks/bn/bn-phonetics.yaml"
-  reading: true
+  reading: false
   variety: "Standard Colloquial Bengali of Kolkata, as the decks write it (Wiktionary's Rarh)"
 # Test searches of the built pack: headword in script (single letter and
-# conjunct keys), a form, the Latin reading, an English gloss.
+# conjunct keys), forms, an English gloss.
 checks:
   - {query: "ভাত", id: "ভাত#noun", via: "h"}
   - {query: "পড়া", id: "পড়া#verb", via: "h"}
   - {query: "পড়ে", id: "পড়া#verb", via: "f"}
   - {query: "ক্ষমা", id: "ক্ষমা#noun", via: "h"}
-  - {query: "bhāt", id: "ভাত#noun", via: "h"}
-  - {query: "bhat", id: "ভাত#noun", via: "h"}
+  - {query: "রাস্তার", id: "রাস্তা#noun", via: "f"}
+  - {query: "রাস্তায়", id: "রাস্তা#noun", via: "f"}
   - {query: "rice", id: "ভাত#noun", via: "g"}
 # Standard Bengali alphabetical order: vowels, then anusvara, visarga and
 # candrabindu, then the consonants with khanda-ta after ta and the nukta
