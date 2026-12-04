@@ -68,6 +68,26 @@ class AfrikaansTest(unittest.TestCase):
                     ("s'n", "sən"), ("g'n", "xən"), ("hy's", "ɦəis"),
                     ("veiligheid", "ˈfəiləxɦəit"), ("ghong", "ɡɔŋ")))
 
+    def test_common_words_read_from_their_entries(self):
+        self.check((("oranje", "oˈrɑɲə"), ("korrek", "kɔˈrɛk"),
+                    ("presies", "prəˈsis"), ("eenvoudig", "iənˈfœudəx"),
+                    ("vanaand", "fəˈnɑːnt"), ("oormôre", "uərˈmɔːrə"),
+                    ("vandeesweek", "fənˈdiəsviək"),
+                    ("telefoneer", "tiələfuəˈniər"),
+                    ("arriveer", "ariˈfiər"), ("fabriek", "faˈbrik"),
+                    ("adres", "aˈdrɛs"), ("jogurt", "ˈjoxœrt"),
+                    ("aandete", "ˈɑːntiətə"), ("pampoen", "pamˈpun"),
+                    ("papier", "paˈpiːr"), ("motor", "ˈmuətər"),
+                    ("onderbroek", "ˈɔnərbruk"), ("vloer", "flur"),
+                    ("horlosie", "ɦɔrˈluəsi"), ("koerant", "kuˈrant"),
+                    ("sambreel", "samˈbriəl"), ("foto", "ˈfuətuə"),
+                    ("olifant", "ˈuəlifant"), ("arm", "ɑrm"),
+                    ("skootrekenaar", "ˈskuətriəkənɑːr")))
+
+    def test_kamer_is_long_in_a_compound_too(self):
+        self.check((("kamer", "ˈkɑːmər"), ("slaapkamer", "ˈslɑːpkɑːmər"),
+                    ("sitkamer", "ˈsətkɑːmər")))
+
     def test_a_hint_stands_for_the_word_if_it_fits(self):
         t = transcribe("natuur", "af", "/naˈtyr/")
         self.assertEqual((t.ipa, t.fitted), ("naˈtyr", True))

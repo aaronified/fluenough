@@ -2263,7 +2263,11 @@ def _id_word(w: str, hint: str) -> str:
 # The suffixes -ig, -lik, -ing, -heid, -er, -el, -e follow the unstressed
 # vowel rule (-ig əx, -lik lək, -ing əŋ, -heid ɦəit).
 #
-# Limits, which a hint or an entry of _AF_WORDS covers: the stress of a loan
+# Limits, which a hint or an entry of _AF_WORDS covers (no ending predicts
+# the stress of a loan word in the dump's entries: -eer is final in 10 of 13,
+# the other three being compounds, so only listed words are read right; a
+# compound is read by part only for -kamer, otherwise the second part keeps
+# no stress of its own): the stress of a loan
 # word (hallo, asseblief, totsiens, rivier; no ending predicts it in the
 # entries of the dump, so only the listed words are read right), a gh inside
 # a word is g and h (veiligheid), not the ɡ of ghong, an apostrophe between
@@ -2296,6 +2300,20 @@ _AF_WORDS = {
     "polisie": "puəˈlisi", "kombuis": "kɔmˈbœis", "hospitaal": "ˈɦɔspitɑːl",
     "restaurant": "rɛstuˈrant", "lughawe": "ˈlœxɦavə",
     # contractions: Wiktionary's s'n sən, g'n χən, 'is əs, ma' ma, vi' fə
+    # common A1 words the rules read wrongly, each from its dump entry
+    # (2026-12-03): written in the engine's convention (no ˌ, x for χ, v
+    # for w); an ɑ or o is the entry's own
+    "oranje": "oˈrɑɲə", "korrek": "kɔˈrɛk", "presies": "prəˈsis",
+    "eenvoudig": "iənˈfœudəx", "vanaand": "fəˈnɑːnt",
+    "vandeesweek": "fənˈdiəsviək", "oormôre": "uərˈmɔːrə",
+    "telefoneer": "tiələfuəˈniər", "arriveer": "ariˈfiər",
+    "fabriek": "faˈbrik", "adres": "aˈdrɛs", "jogurt": "ˈjoxœrt",
+    "aandete": "ˈɑːntiətə", "pampoen": "pamˈpun", "papier": "paˈpiːr",
+    "motor": "ˈmuətər", "onderbroek": "ˈɔnərbruk",
+    "aandrok": "ˈɑːntrɔk", "vloer": "flur", "horlosie": "ɦɔrˈluəsi",
+    "koerant": "kuˈrant", "sambreel": "samˈbriəl", "kameel": "kaˈmiəl",
+    "skootrekenaar": "ˈskuətriəkənɑːr", "foto": "ˈfuətuə",
+    "olifant": "ˈuəlifant", "arm": "ɑrm",
     "s'n": "sən", "g'n": "xən", "'is": "əs", "ma'": "ma", "vi'": "fə",
 }
 _AF_VOWELS3 = {"eeu": "iu", "ooi": "oːi", "oei": "ui", "aai": "ɑːi"}
@@ -2399,6 +2417,9 @@ def _af_word(w: str) -> str:
         return "ə"
     if w in _AF_WORDS:
         return _AF_WORDS[w]
+    if w.endswith("kamer") and len(w) > 5:     # slaapkamer: a compound
+        head = _af_word(w[:-5])
+        return (head if "ˈ" in head else "ˈ" + head) + "kɑːmər"
     prefix = _af_prefix(w)
     root = w[len(prefix):]
     toks = _af_tokens(root)
