@@ -10,6 +10,7 @@ import '../../app/shell_tab.dart';
 import '../../app/unlocks.dart';
 import '../../core/dictionary/dictionary_entry.dart';
 import '../../core/dictionary/dictionary_standing.dart';
+import '../../core/dictionary/form_tags.dart';
 import '../../core/dictionary/pack_reader.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
@@ -323,11 +324,13 @@ class _EntryViewState extends State<_EntryView> {
             Padding(
               padding: const EdgeInsetsDirectional.only(bottom: 8),
               child: Text(
-                typed == null || typed.tags.isEmpty
+                typed == null || shownFormTags(typed.tags).isEmpty
                     ? l10n.wordsEntryFormNote(form)
                     : l10n.wordsEntryFormNoteTags(
                         form,
-                        typed.tags.join(l10n.commonListSeparator),
+                        shownFormTags(typed.tags).join(
+                          l10n.commonListSeparator,
+                        ),
                       ),
                 style: muted,
               ),
@@ -508,7 +511,7 @@ class _EntryViewState extends State<_EntryView> {
                       Expanded(
                         flex: 3,
                         child: Text(
-                          f.tags.join(l10n.commonListSeparator),
+                          shownFormTags(f.tags).join(l10n.commonListSeparator),
                           style: muted,
                         ),
                       ),
