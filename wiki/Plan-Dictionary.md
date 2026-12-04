@@ -44,6 +44,14 @@ Rules that follow:
 - Each language's page says which script was taken and why. Sources, licences, and the no-invention rule are unchanged: nothing is invented; what cannot be sourced is dropped with a one-line reason.
 - Open question (reported to the orchestrator): the Latin reading field `rd` of the pack format is a derived field, not a headword; the order says reading fields are in the language's own script, so new packs set `reading: false` unless the owner confirms the Latin reading stays.
 
+### Owner order: dictionary packs need no review (2026-12-04)
+
+Owner, 2026-12-04, verbatim (relayed by the orchestrator session): "And since the dictionary is basically wikitionary with tatoeba content, it need not be checked or verified and related info in the decks can also be marked verified (with source as wiki or tatoeba)."
+
+- Dictionary packs need no native-speaker or reviewer check. A pack's status is **Sourced: Wiktionary / Tatoeba**, shown with its licence and attribution; it is never shown as "checked by a native speaker", and no page claims a check that did not happen. This replaces the "not yet reviewed" marking of answer 9 for packs (the spot-check sheet stays as a build aid, not a sign-off).
+- Sourced does not mean unfiltered: the block lists, `require_gloss_match`, once-preference and the safety tag sets stay.
+- Related deck fields exactly backed by a pack entry may be marked verified with source `wiktionary` or `tatoeba`: design in [Plan-Dictionary-Verified-Decks](Plan-Dictionary-Verified-Decks) (no tool built until the owner says).
+
 ## Design summary
 
 - **A fifth bottom tab, Words** (`ShellTab` gains a `words` value; a book icon), between Decks and Progress: Today, Decks, Words, Progress, Settings. The language is the app's own language bar, unchanged: the wheel with its centre pill, turning at detents with a tick, and its tap menu of every language; `LanguageBarScreen` gains `words`. It switches the learning language for all tabs, and each language keeps its own search and pill on this tab. The bar says nothing about dictionaries: a language's dictionary state (not downloaded, downloading, coming soon, still growing, update ready) is on the tab's own first-run states and in Settings, Dictionaries. At 1.4x on 360 dp a cell is 72 dp and the longest label, "Progress", is 67 px, so every label fits at the normal size with at least 8 px between neighbours; checked in Chromium in the mockup. The page inside the tab is titled Dictionary.
