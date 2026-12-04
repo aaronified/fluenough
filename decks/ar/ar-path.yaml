@@ -11,28 +11,32 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
+# Written so far: unit 1 (the phrasebook and the first words, 10 words), the
+# sounds and emphatics (unit 2), the three script units, and the grammar units
+# of root and pattern, gender agreement, nominal sentences and the present
+# tense. Every other unit is planned, so the course teaches each as "Coming"
+# until its deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: Choose dialect (Egyptian/Levantine) for speaking + MSA for reading; emphatics, ʿayn; script (RTL, letter forms).
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the three script decks (the letters, the letter forms, the
+# vowel marks and other signs).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "ar-path"
 language: "ar"
-description: "Arabic: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Arabic: the planned path to B1. Written so far: the phrasebook, the first words, the sounds, the script and the first grammar units; the units after them are planned."
 genders: ["m", "f"]
-alphabet: []
+alphabet: ["ar-script-letters", "ar-script-letter-forms", "ar-script-vowel-marks"]
 units:
   - decks: ["ar-phrasebook", "ar-first-words", "*"]
     words: 10
-  - planned: { id: "ar-sound-differences", grammar: ["sound-differences", "emphatics"] }
+  - decks: ["ar-sound-differences", "ar-grammar-sound-differences", "ar-grammar-emphatics"]
+    grammar: ["sound-differences", "emphatics"]
+    words: 27
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Arabic showing sound differences, emphatics" } }
     reading_passages:
@@ -57,17 +61,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Arabic on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Arabic on the theme numbers 1 to 20" } }
-  - planned: { id: "ar-script-letters", grammar: ["arabic-letters"] }
+  - decks: ["ar-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Arabic showing arabic letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Arabic showing arabic letters" } }
-  - planned: { id: "ar-script-letter-forms", grammar: ["letter-forms"] }
+  - decks: ["ar-script-letter-forms"]
+    words: 0
     listening_passages:
       - { id: "script-letter-forms-heard", text: { "en": "A short spoken passage in Arabic showing letter forms" } }
     reading_passages:
       - { id: "script-letter-forms-text", text: { "en": "A short written text in Arabic showing letter forms" } }
-  - planned: { id: "ar-script-vowel-marks", grammar: ["vowel-marks"] }
+  - decks: ["ar-script-vowel-marks"]
+    words: 0
     listening_passages:
       - { id: "script-vowel-marks-heard", text: { "en": "A short spoken passage in Arabic showing vowel marks" } }
     reading_passages:
@@ -97,7 +104,9 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Arabic on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Arabic on the theme describing things and feelings" } }
-  - planned: { id: "ar-grammar-roots", grammar: ["root-and-pattern"] }
+  - decks: ["ar-grammar-root-and-pattern", "ar-grammar-root-and-pattern-sentences"]
+    grammar: ["root-and-pattern"]
+    words: 0
     listening_passages:
       - { id: "grammar-roots-heard", text: { "en": "A short spoken passage in Arabic showing root and pattern" } }
     reading_passages:
@@ -122,7 +131,9 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Arabic on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Arabic on the theme work" } }
-  - planned: { id: "ar-grammar-gender-agreement", grammar: ["gender-agreement"] }
+  - decks: ["ar-grammar-gender-agreement", "ar-grammar-gender-agreement-sentences"]
+    grammar: ["gender-agreement"]
+    words: 0
     listening_passages:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Arabic showing gender agreement" } }
     reading_passages:
@@ -147,7 +158,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Arabic on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Arabic on the theme market" } }
-  - planned: { id: "ar-grammar-nominal-sentences", grammar: ["nominal-sentences"] }
+  - decks: ["ar-grammar-nominal-sentences", "ar-grammar-nominal-sentences-sentences"]
+    grammar: ["nominal-sentences"]
+    words: 0
     listening_passages:
       - { id: "grammar-nominal-sentences-heard", text: { "en": "A short spoken passage in Arabic showing nominal sentences" } }
     reading_passages:
@@ -172,7 +185,9 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Arabic on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Arabic on the theme places" } }
-  - planned: { id: "ar-grammar-present", grammar: ["present-tense"] }
+  - decks: ["ar-grammar-present-tense", "ar-grammar-present-tense-sentences"]
+    grammar: ["present-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Arabic showing present tense" } }
     reading_passages:
