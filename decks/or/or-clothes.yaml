@@ -1,0 +1,470 @@
+schema: 1
+id: "or-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-5500"
+    target: "ଲୁଗା"
+    reading: "lugā"
+    ipa: "luɡa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଲୁଗା ଧୋଏ।"
+        reading: "mũ lugā dhoe."
+        ipa: "mũ luɡa d̪ʱoe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଧୋଏ", ref: "or-1028" }
+      - target: "ଏହି ଲୁଗା ନୂଆ।"
+        reading: "ehi lugā nūā."
+        ipa: "eɦi luɡa n̪ua"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+  - id: "or-5501"
+    target: "ପୋଷାକ"
+    reading: "poṣāka"
+    ipa: "posakɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତାଙ୍କ ପୋଷାକ ସୁନ୍ଦର।"
+        reading: "tāṅka poṣāka sundara."
+        ipa: "t̪aŋkɔ posakɔ sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ତାଙ୍କ", ref: "or-0466" }
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+      - target: "ମୋ ପୋଷାକ ମଇଳା।"
+        reading: "mo poṣāka maiḷā."
+        ipa: "mo posakɔ mɔiɭa"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ମଇଳା", ref: "or-1319" }
+  - id: "or-5502"
+    target: "ଶାଢ଼ୀ"
+    reading: "śāṛhī"
+    ipa: "saɽʱi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମା ଶାଢ଼ୀ ପିନ୍ଧନ୍ତି।"
+        reading: "mā śāṛhī pindhanti."
+        ipa: "ma saɽʱi pin̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ପିନ୍ଧନ୍ତି", ref: "or-5519" }
+      - target: "ଏହି ଶାଢ଼ୀ ଲାଲ।"
+        reading: "ehi śāṛhī lāla."
+        ipa: "eɦi saɽʱi lalɔ"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "ଲାଲ", ref: "or-3022" }
+  - id: "or-5503"
+    target: "ଶାର୍ଟ"
+    reading: "śārṭa"
+    ipa: "saɾʈɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଶାର୍ଟ ନୀଳ।"
+        reading: "mo śārṭa nīḷa."
+        ipa: "mo saɾʈɔ n̪iɭɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ନୀଳ", ref: "or-3026" }
+      - target: "ମୁଁ ଶାର୍ଟ ପିନ୍ଧେ।"
+        reading: "mũ śārṭa pindhe."
+        ipa: "mũ saɾʈɔ pin̪d̪ʱe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିନ୍ଧେ", ref: "or-5519" }
+  - id: "or-5504"
+    target: "ପ୍ୟାଣ୍ଟ"
+    reading: "pyāṇṭa"
+    ipa: "pjaɳʈɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ପ୍ୟାଣ୍ଟ ଧଳା।"
+        reading: "mo pyāṇṭa dhaḷā."
+        ipa: "mo pjaɳʈɔ d̪ʱɔɭa"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଧଳା", ref: "or-3021" }
+      - target: "ମୁଁ ପ୍ୟାଣ୍ଟ ପିନ୍ଧେ।"
+        reading: "mũ pyāṇṭa pindhe."
+        ipa: "mũ pjaɳʈɔ pin̪d̪ʱe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିନ୍ଧେ", ref: "or-5519" }
+  - id: "or-5505"
+    target: "ଧୋତି"
+    reading: "dhoti"
+    ipa: "d̪ʱot̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଅଜା ଧୋତି ପିନ୍ଧନ୍ତି।"
+        reading: "ajā dhoti pindhanti."
+        ipa: "ɔd͡ʒa d̪ʱot̪i pin̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ଅଜା", ref: "or-0513" }
+          - { word: "ପିନ୍ଧନ୍ତି", ref: "or-5519" }
+      - target: "ଧୋତି ଧଳା।"
+        reading: "dhoti dhaḷā."
+        ipa: "d̪ʱot̪i d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+  - id: "or-5506"
+    target: "ମୋଜା"
+    reading: "mojā"
+    ipa: "mod͡ʒa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମୋଜା ପିନ୍ଧେ।"
+        reading: "mũ mojā pindhe."
+        ipa: "mũ mod͡ʒa pin̪d̪ʱe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିନ୍ଧେ", ref: "or-5519" }
+      - target: "ମୋ ମୋଜା ମଇଳା।"
+        reading: "mo mojā maiḷā."
+        ipa: "mo mod͡ʒa mɔiɭa"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ମଇଳା", ref: "or-1319" }
+  - id: "or-5507"
+    target: "ଚପଲ"
+    reading: "capala"
+    ipa: "t͡ʃɔpɔlɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଚପଲ ଘର ବାହାରେ ଅଛି।"
+        reading: "capala ghara bāhāre achi."
+        ipa: "t͡ʃɔpɔlɔ ɡʱɔɾɔ baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଚପଲ ନୂଆ।"
+        reading: "mo capala nūā."
+        ipa: "mo t͡ʃɔpɔlɔ n̪ua"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+  - id: "or-5508"
+    target: "ଟୋପି"
+    reading: "ṭopi"
+    ipa: "ʈopi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ଟୋପି ପିନ୍ଧେ।"
+        reading: "se ṭopi pindhe."
+        ipa: "se ʈopi pin̪d̪ʱe"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ପିନ୍ଧେ", ref: "or-5519" }
+      - target: "ଟୋପି ଛୋଟ।"
+        reading: "ṭopi choṭa."
+        ipa: "ʈopi t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5509"
+    target: "ପାଉଁଜି"
+    reading: "pāũji"
+    ipa: "paũd͡ʒi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଝିଅ ପାଉଁଜି ପିନ୍ଧେ।"
+        reading: "jhia pāũji pindhe."
+        ipa: "d͡ʒʱiɔ paũd͡ʒi pin̪d̪ʱe"
+        bases:
+          - { word: "ଝିଅ", ref: "or-0506" }
+          - { word: "ପିନ୍ଧେ", ref: "or-5519" }
+      - target: "ପାଉଁଜି ସୁନ୍ଦର।"
+        reading: "pāũji sundara."
+        ipa: "paũd͡ʒi sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-5510"
+    target: "ଚୁଡ଼ି"
+    reading: "cuṛi"
+    ipa: "t͡ʃuɽi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମା ଚୁଡ଼ି ପିନ୍ଧନ୍ତି।"
+        reading: "mā cuṛi pindhanti."
+        ipa: "ma t͡ʃuɽi pin̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ପିନ୍ଧନ୍ତି", ref: "or-5519" }
+      - target: "ଚୁଡ଼ି ଲାଲ।"
+        reading: "cuṛi lāla."
+        ipa: "t͡ʃuɽi lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+  - id: "or-5511"
+    target: "ମାଳା"
+    reading: "māḷā"
+    ipa: "maɭa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମନ୍ଦିରରେ ମାଳା ଅଛି।"
+        reading: "mandirare māḷā achi."
+        ipa: "mɔn̪d̪iɾɔɾe maɭa ɔt͡ʃʰi"
+        bases:
+          - { word: "ମନ୍ଦିରରେ", ref: "or-4512" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମାଳା ସୁନ୍ଦର।"
+        reading: "māḷā sundara."
+        ipa: "maɭa sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-5512"
+    target: "ଗାମୁଛା"
+    reading: "gāmuchā"
+    ipa: "ɡamut͡ʃʰa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଗାମୁଛା ନୂଆ।"
+        reading: "mo gāmuchā nūā."
+        ipa: "mo ɡamut͡ʃʰa n̪ua"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+      - target: "ଗାମୁଛା ଓଦା।"
+        reading: "gāmuchā odā."
+        ipa: "ɡamut͡ʃʰa od̪a"
+        bases:
+          - { word: "ଓଦା", ref: "or-1317" }
+  - id: "or-5513"
+    target: "ଅଞ୍ଚଳ"
+    reading: "añcaḷa"
+    ipa: "ɔn̪t͡ʃɔɭɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଶାଢ଼ୀର ଅଞ୍ଚଳ ଲମ୍ବା।"
+        reading: "śāṛhīra añcaḷa lambā."
+        ipa: "saɽʱiɾɔ ɔn̪t͡ʃɔɭɔ lɔmba"
+        bases:
+          - { word: "ଶାଢ଼ୀର", ref: "or-5502" }
+          - { word: "ଲମ୍ବା", ref: "or-1301" }
+      - target: "ମା ଅଞ୍ଚଳ ଧରନ୍ତି।"
+        reading: "mā añcaḷa dharanti."
+        ipa: "ma ɔn̪t͡ʃɔɭɔ d̪ʱɔɾɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ଧରନ୍ତି", ref: "or-1608" }
+  - id: "or-5514"
+    target: "ଅଳତା"
+    reading: "aḷatā"
+    ipa: "ɔɭɔt̪a"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଝିଅର ପାଦରେ ଅଳତା ଅଛି।"
+        reading: "jhiara pādare aḷatā achi."
+        ipa: "d͡ʒʱiɔɾɔ pad̪ɔɾe ɔɭɔt̪a ɔt͡ʃʰi"
+        bases:
+          - { word: "ଝିଅର", ref: "or-0506" }
+          - { word: "ପାଦରେ", ref: "or-5118" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଅଳତା ଲାଲ।"
+        reading: "aḷatā lāla."
+        ipa: "ɔɭɔt̪a lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+  - id: "or-5515"
+    target: "କଜଳ"
+    reading: "kajaḷa"
+    ipa: "kɔd͡ʒɔɭɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମା କଜଳ ଆଣନ୍ତି।"
+        reading: "mā kajaḷa āṇanti."
+        ipa: "ma kɔd͡ʒɔɭɔ aɳɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ଆଣନ୍ତି", ref: "or-1011" }
+      - target: "କଜଳ କଳା।"
+        reading: "kajaḷa kaḷā."
+        ipa: "kɔd͡ʒɔɭɔ kɔɭa"
+        bases:
+          - { word: "କଳା", ref: "or-3020" }
+  - id: "or-5516"
+    target: "କପା"
+    reading: "kapā"
+    ipa: "kɔpa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କପା ଧଳା।"
+        reading: "kapā dhaḷā."
+        ipa: "kɔpa d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+      - target: "ମୋ ଶାର୍ଟ କପାର।"
+        reading: "mo śārṭa kapāra."
+        ipa: "mo saɾʈɔ kɔpaɾɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଶାର୍ଟ", ref: "or-5503" }
+          - { word: "କପାର", base: "କପା", reading: "kapā" }
+  - id: "or-5517"
+    target: "ଉଲ"
+    reading: "ula"
+    ipa: "ulɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହି କମ୍ବଳ ଉଲର।"
+        reading: "ehi kambaḷa ulara."
+        ipa: "eɦi kɔmbɔɭɔ ulɔɾɔ"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "କମ୍ବଳ", ref: "or-5412" }
+          - { word: "ଉଲର", base: "ଉଲ", reading: "ula" }
+      - target: "ଉଲ ଗରମ।"
+        reading: "ula garama."
+        ipa: "ulɔ ɡɔɾɔmɔ"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+  - id: "or-5518"
+    target: "ପକେଟ"
+    reading: "pakeṭa"
+    ipa: "pɔkeʈɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଶାର୍ଟରେ ପକେଟ ଅଛି।"
+        reading: "mo śārṭare pakeṭa achi."
+        ipa: "mo saɾʈɔɾe pɔkeʈɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଶାର୍ଟରେ", ref: "or-5503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ପକେଟରେ ଟଙ୍କା ଅଛି।"
+        reading: "pakeṭare ṭaṅkā achi."
+        ipa: "pɔkeʈɔɾe ʈɔŋka ɔt͡ʃʰi"
+        bases:
+          - { word: "ପକେଟରେ", base: "ପକେଟ", reading: "pakeṭa" }
+          - { word: "ଟଙ୍କା", ref: "or-4112" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5519"
+    target: "ପିନ୍ଧିବା"
+    reading: "pindhibā"
+    ipa: "pin̪d̪ʱiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଶାର୍ଟ ପିନ୍ଧେ।"
+        reading: "mũ śārṭa pindhe."
+        ipa: "mũ saɾʈɔ pin̪d̪ʱe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଶାର୍ଟ", ref: "or-5503" }
+          - { word: "ପିନ୍ଧେ", base: "ପିନ୍ଧିବା", reading: "pindhibā" }
+      - target: "ସେମାନେ ନୂଆ ଲୁଗା ପିନ୍ଧନ୍ତି।"
+        reading: "semāne nūā lugā pindhanti."
+        ipa: "seman̪e n̪ua luɡa pin̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ସେମାନେ", ref: "or-0454" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+          - { word: "ଲୁଗା", ref: "or-5500" }
+          - { word: "ପିନ୍ଧନ୍ତି", base: "ପିନ୍ଧିବା", reading: "pindhibā" }
+  - id: "or-5520"
+    target: "ବେଲ୍ଟ"
+    reading: "belṭa"
+    ipa: "belʈɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ବେଲ୍ଟ କଳା।"
+        reading: "mo belṭa kaḷā."
+        ipa: "mo belʈɔ kɔɭa"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "କଳା", ref: "or-3020" }
+      - target: "ବେଲ୍ଟ ଲମ୍ବା।"
+        reading: "belṭa lambā."
+        ipa: "belʈɔ lɔmba"
+        bases:
+          - { word: "ଲମ୍ବା", ref: "or-1301" }
+  - id: "or-5521"
+    target: "ସାଇଜ"
+    reading: "sāija"
+    ipa: "said͡ʒɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହି ଶାର୍ଟ ମୋ ସାଇଜ।"
+        reading: "ehi śārṭa mo sāija."
+        ipa: "eɦi saɾʈɔ mo said͡ʒɔ"
+        bases:
+          - { word: "ଏହି", ref: "or-0457" }
+          - { word: "ଶାର୍ଟ", ref: "or-5503" }
+          - { word: "ମୋ", ref: "or-0459" }
+      - target: "ସାଇଜ କେତେ?"
+        reading: "sāija kete?"
+        ipa: "said͡ʒɔ ket̪e"
+        bases:
+          - { word: "କେତେ", ref: "or-0407" }

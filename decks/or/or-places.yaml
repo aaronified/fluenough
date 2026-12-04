@@ -1,0 +1,888 @@
+schema: 1
+id: "or-places"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-5200"
+    target: "ନଗର"
+    reading: "nagara"
+    ipa: "n̪ɔɡɔɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭୁବନେଶ୍ୱର ବଡ଼ ନଗର।"
+        reading: "bhubaneśwara baṛa nagara."
+        ipa: "bʱubɔn̪eswɔɾɔ bɔɽɔ n̪ɔɡɔɾɔ"
+        bases:
+          - { word: "ଭୁବନେଶ୍ୱର", ref: "or-5233" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୁଁ ନଗରକୁ ଯାଏ।"
+        reading: "mũ nagaraku jāe."
+        ipa: "mũ n̪ɔɡɔɾɔku d͡ʒae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ନଗରକୁ", base: "ନଗର", reading: "nagara" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+  - id: "or-5201"
+    target: "ରାଜ୍ୟ"
+    reading: "rājya"
+    ipa: "ɾad͡ʒjɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଓଡ଼ିଶା ଏକ ରାଜ୍ୟ।"
+        reading: "oṛiśā eka rājya."
+        ipa: "oɽisa ekɔ ɾad͡ʒjɔ"
+        bases:
+          - { word: "ଓଡ଼ିଶା", ref: "or-0608" }
+          - { word: "ଏକ", ref: "or-0007" }
+      - target: "ମୋ ରାଜ୍ୟ ବଡ଼।"
+        reading: "mo rājya baṛa."
+        ipa: "mo ɾad͡ʒjɔ bɔɽɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5202"
+    target: "ଡାକ୍ତରଖାନା"
+    reading: "ḍāktarakhānā"
+    ipa: "ɖakt̪ɔɾɔkʰan̪a"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଡାକ୍ତରଖାନା କେଉଁଠି?"
+        reading: "ḍāktarakhānā keũṭhi?"
+        ipa: "ɖakt̪ɔɾɔkʰan̪a keũʈʰi"
+        bases:
+          - { word: "କେଉଁଠି", ref: "or-0402" }
+      - target: "ମା ଡାକ୍ତରଖାନାକୁ ଯାଆନ୍ତି।"
+        reading: "mā ḍāktarakhānāku jāānti."
+        ipa: "ma ɖakt̪ɔɾɔkʰan̪aku d͡ʒaan̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ଡାକ୍ତରଖାନାକୁ", base: "ଡାକ୍ତରଖାନା", reading: "ḍāktarakhānā" }
+          - { word: "ଯାଆନ୍ତି", ref: "or-1002" }
+  - id: "or-5203"
+    target: "ଲାଇବ୍ରେରୀ"
+    reading: "lāibrerī"
+    ipa: "laibɾeɾi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଲାଇବ୍ରେରୀ ବଡ଼।"
+        reading: "lāibrerī baṛa."
+        ipa: "laibɾeɾi bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୁଁ ଲାଇବ୍ରେରୀକୁ ଯାଏ।"
+        reading: "mũ lāibrerīku jāe."
+        ipa: "mũ laibɾeɾiku d͡ʒae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଲାଇବ୍ରେରୀକୁ", base: "ଲାଇବ୍ରେରୀ", reading: "lāibrerī" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+  - id: "or-5204"
+    target: "ସିନେମା"
+    reading: "sinemā"
+    ipa: "sin̪ema"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସିନେମା ଏଠାରେ ଅଛି।"
+        reading: "sinemā eṭhāre achi."
+        ipa: "sin̪ema eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଆମେ ସିନେମାକୁ ଯାଉ।"
+        reading: "āme sinemāku jāu."
+        ipa: "ame sin̪emaku d͡ʒau"
+        bases:
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ସିନେମାକୁ", base: "ସିନେମା", reading: "sinemā" }
+          - { word: "ଯାଉ", ref: "or-1002" }
+  - id: "or-5205"
+    target: "ଥାନା"
+    reading: "thānā"
+    ipa: "t̪ʰan̪a"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଥାନା ଏଠାରେ ଅଛି।"
+        reading: "thānā eṭhāre achi."
+        ipa: "t̪ʰan̪a eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ପୁଲିସ ଥାନାରେ ଅଛନ୍ତି।"
+        reading: "pulisa thānāre achanti."
+        ipa: "pulisɔ t̪ʰan̪aɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ପୁଲିସ", ref: "or-4005" }
+          - { word: "ଥାନାରେ", base: "ଥାନା", reading: "thānā" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5206"
+    target: "ଜେଲ"
+    reading: "jela"
+    ipa: "d͡ʒelɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଜେଲ ସହର ବାହାରେ ଅଛି।"
+        reading: "jela sahara bāhāre achi."
+        ipa: "d͡ʒelɔ sɔɦɔɾɔ baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଜେଲ ବଡ଼।"
+        reading: "jela baṛa."
+        ipa: "d͡ʒelɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5207"
+    target: "କଚିରି"
+    reading: "kaciri"
+    ipa: "kɔt͡ʃiɾi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କଚିରି କେଉଁଠି?"
+        reading: "kaciri keũṭhi?"
+        ipa: "kɔt͡ʃiɾi keũʈʰi"
+        bases:
+          - { word: "କେଉଁଠି", ref: "or-0402" }
+      - target: "କଚିରି ସହର ଭିତରେ ଅଛି।"
+        reading: "kaciri sahara bhitare achi."
+        ipa: "kɔt͡ʃiɾi sɔɦɔɾɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5208"
+    target: "ବଗିଚା"
+    reading: "bagicā"
+    ipa: "bɔɡit͡ʃa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘର ପାଖରେ ବଗିଚା ଅଛି।"
+        reading: "mo ghara pākhare bagicā achi."
+        ipa: "mo ɡʱɔɾɔ pakʰɔɾe bɔɡit͡ʃa ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ବଗିଚା ସୁନ୍ଦର।"
+        reading: "bagicā sundara."
+        ipa: "bɔɡit͡ʃa sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-5209"
+    target: "ପାର୍କ"
+    reading: "pārka"
+    ipa: "paɾkɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପିଲାମାନେ ପାର୍କରେ ଖେଳନ୍ତି।"
+        reading: "pilāmāne pārkare kheḷanti."
+        ipa: "pilaman̪e paɾkɔɾe kʰeɭɔn̪t̪i"
+        bases:
+          - { word: "ପିଲାମାନେ", ref: "or-0511" }
+          - { word: "ପାର୍କରେ", base: "ପାର୍କ", reading: "pārka" }
+          - { word: "ଖେଳନ୍ତି", ref: "or-1023" }
+      - target: "ପାର୍କ ଘର ପାଖରେ ଅଛି।"
+        reading: "pārka ghara pākhare achi."
+        ipa: "paɾkɔ ɡʱɔɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5210"
+    target: "ହୋଟେଲ"
+    reading: "hoṭela"
+    ipa: "ɦoʈelɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହୋଟେଲ ବଜାର ପାଖରେ ଅଛି।"
+        reading: "hoṭela bajāra pākhare achi."
+        ipa: "ɦoʈelɔ bɔd͡ʒaɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଜାର", ref: "or-4300" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଆମେ ହୋଟେଲରେ ଖାଉ।"
+        reading: "āme hoṭelare khāu."
+        ipa: "ame ɦoʈelɔɾe kʰau"
+        bases:
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ହୋଟେଲରେ", base: "ହୋଟେଲ", reading: "hoṭela" }
+          - { word: "ଖାଉ", ref: "or-1000" }
+  - id: "or-5211"
+    target: "ଡାକଘର"
+    reading: "ḍākaghara"
+    ipa: "ɖakɔɡʱɔɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଡାକଘର କେଉଁଠି?"
+        reading: "ḍākaghara keũṭhi?"
+        ipa: "ɖakɔɡʱɔɾɔ keũʈʰi"
+        bases:
+          - { word: "କେଉଁଠି", ref: "or-0402" }
+      - target: "ମୁଁ ଡାକଘରକୁ ଯାଏ।"
+        reading: "mũ ḍākagharaku jāe."
+        ipa: "mũ ɖakɔɡʱɔɾɔku d͡ʒae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଡାକଘରକୁ", base: "ଡାକଘର", reading: "ḍākaghara" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+  - id: "or-5212"
+    target: "ମସଜିଦ"
+    reading: "masajida"
+    ipa: "mɔsɔd͡ʒid̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମସଜିଦ ସହର ଭିତରେ ଅଛି।"
+        reading: "masajida sahara bhitare achi."
+        ipa: "mɔsɔd͡ʒid̪ɔ sɔɦɔɾɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମସଜିଦ ବଡ଼।"
+        reading: "masajida baṛa."
+        ipa: "mɔsɔd͡ʒid̪ɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5213"
+    target: "ଗିର୍ଜା"
+    reading: "girjā"
+    ipa: "ɡiɾd͡ʒa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗିର୍ଜା ଛୋଟ।"
+        reading: "girjā choṭa."
+        ipa: "ɡiɾd͡ʒa t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ଗିର୍ଜା ମୋ ଘର ପାଖରେ ଅଛି।"
+        reading: "girjā mo ghara pākhare achi."
+        ipa: "ɡiɾd͡ʒa mo ɡʱɔɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5214"
+    target: "ଜଙ୍ଗଲ"
+    reading: "jaṅgala"
+    ipa: "d͡ʒɔŋɡɔlɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଜଙ୍ଗଲ ବଡ଼।"
+        reading: "jaṅgala baṛa."
+        ipa: "d͡ʒɔŋɡɔlɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଜଙ୍ଗଲ ଗାଁ ବାହାରେ ଅଛି।"
+        reading: "jaṅgala gām̐ bāhāre achi."
+        ipa: "d͡ʒɔŋɡɔlɔ ɡã baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5215"
+    target: "ପାହାଡ଼"
+    reading: "pāhāṛa"
+    ipa: "paɦaɽɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପାହାଡ଼ ଉଚ୍ଚ।"
+        reading: "pāhāṛa ucca."
+        ipa: "paɦaɽɔ ut͡ʃt͡ʃɔ"
+        bases:
+          - { word: "ଉଚ୍ଚ", ref: "or-1320" }
+      - target: "ଗାଁ ପାହାଡ଼ ପାଖରେ ଅଛି।"
+        reading: "gām̐ pāhāṛa pākhare achi."
+        ipa: "ɡã paɦaɽɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5216"
+    target: "ପର୍ବତ"
+    reading: "parbata"
+    ipa: "pɔɾbɔt̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପର୍ବତ ବହୁତ ଉଚ୍ଚ।"
+        reading: "parbata bahuta ucca."
+        ipa: "pɔɾbɔt̪ɔ bɔɦut̪ɔ ut͡ʃt͡ʃɔ"
+        bases:
+          - { word: "ବହୁତ", base: "ବହୁତ", reading: "bahuta" }
+          - { word: "ଉଚ୍ଚ", ref: "or-1320" }
+      - target: "ପର୍ବତ ଦୂର।"
+        reading: "parbata dūra."
+        ipa: "pɔɾbɔt̪ɔ d̪uɾɔ"
+        bases:
+          - { word: "ଦୂର", ref: "or-1322" }
+  - id: "or-5217"
+    target: "ନଦୀ"
+    reading: "nadī"
+    ipa: "n̪ɔd̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ନଦୀ ବଡ଼।"
+        reading: "nadī baṛa."
+        ipa: "n̪ɔd̪i bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ନଦୀ ଗାଁ ପାଖରେ ଅଛି।"
+        reading: "nadī gām̐ pākhare achi."
+        ipa: "n̪ɔd̪i ɡã pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5218"
+    target: "ସମୁଦ୍ର"
+    reading: "samudra"
+    ipa: "sɔmud̪ɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସମୁଦ୍ର ବଡ଼।"
+        reading: "samudra baṛa."
+        ipa: "sɔmud̪ɾɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ସମୁଦ୍ର ଦୂର ନୁହେଁ।"
+        reading: "samudra dūra nuhẽ."
+        ipa: "sɔmud̪ɾɔ d̪uɾɔ n̪uɦẽ"
+        bases:
+          - { word: "ଦୂର", ref: "or-1322" }
+          - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-5219"
+    target: "ହ୍ରଦ"
+    reading: "hrada"
+    ipa: "ɦɾɔd̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହ୍ରଦ ବଡ଼।"
+        reading: "hrada baṛa."
+        ipa: "ɦɾɔd̪ɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ହ୍ରଦ ଗଭୀର।"
+        reading: "hrada gabhīra."
+        ipa: "ɦɾɔd̪ɔ ɡɔbʱiɾɔ"
+        bases:
+          - { word: "ଗଭୀର", ref: "or-1321" }
+  - id: "or-5220"
+    target: "ପୋଖରୀ"
+    reading: "pokharī"
+    ipa: "pokʰɔɾi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗାଁରେ ପୋଖରୀ ଅଛି।"
+        reading: "gām̐re pokharī achi."
+        ipa: "ɡãɾe pokʰɔɾi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁରେ", ref: "or-0603" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ପୋଖରୀରେ ଗାଧୋଏ।"
+        reading: "mũ pokharīre gādhoe."
+        ipa: "mũ pokʰɔɾiɾe ɡad̪ʱoe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପୋଖରୀରେ", base: "ପୋଖରୀ", reading: "pokharī" }
+          - { word: "ଗାଧୋଏ", ref: "or-1631" }
+  - id: "or-5221"
+    target: "ବେଳାଭୂମି"
+    reading: "beḷābhūmi"
+    ipa: "beɭabʱumi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବେଳାଭୂମି ବଡ଼।"
+        reading: "beḷābhūmi baṛa."
+        ipa: "beɭabʱumi bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଆମେ ବେଳାଭୂମିକୁ ଯାଉ।"
+        reading: "āme beḷābhūmiku jāu."
+        ipa: "ame beɭabʱumiku d͡ʒau"
+        bases:
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ବେଳାଭୂମିକୁ", base: "ବେଳାଭୂମି", reading: "beḷābhūmi" }
+          - { word: "ଯାଉ", ref: "or-1002" }
+  - id: "or-5222"
+    target: "ଦ୍ୱୀପ"
+    reading: "dwīpa"
+    ipa: "d̪wipɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଦ୍ୱୀପ ଛୋଟ।"
+        reading: "dwīpa choṭa."
+        ipa: "d̪wipɔ t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ଦ୍ୱୀପ ସମୁଦ୍ରରେ ଅଛି।"
+        reading: "dwīpa samudrare achi."
+        ipa: "d̪wipɔ sɔmud̪ɾɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସମୁଦ୍ରରେ", ref: "or-5218" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5223"
+    target: "ଗୁହା"
+    reading: "guhā"
+    ipa: "ɡuɦa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗୁହା ପାହାଡ଼ ଭିତରେ ଅଛି।"
+        reading: "guhā pāhāṛa bhitare achi."
+        ipa: "ɡuɦa paɦaɽɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ପାହାଡ଼", ref: "or-5215" }
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଗୁହା ଅନ୍ଧାର।"
+        reading: "guhā andhāra."
+        ipa: "ɡuɦa ɔn̪d̪ʱaɾɔ"
+        bases:
+          - { word: "ଅନ୍ଧାର", ref: "or-1327" }
+  - id: "or-5224"
+    target: "କୋଠା"
+    reading: "koṭhā"
+    ipa: "koʈʰa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କୋଠା ବଡ଼ ଏବଂ ନୂଆ।"
+        reading: "koṭhā baṛa ebaṁ nūā."
+        ipa: "koʈʰa bɔɽɔ ebɔ̃ n̪ua"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଏବଂ", ref: "or-3010" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+      - target: "ସହରରେ ଅନେକ କୋଠା ଅଛି।"
+        reading: "saharare aneka koṭhā achi."
+        ipa: "sɔɦɔɾɔɾe ɔn̪ekɔ koʈʰa ɔt͡ʃʰi"
+        bases:
+          - { word: "ସହରରେ", base: "ସହର", reading: "sahara" }
+          - { word: "ଅନେକ", ref: "or-1202" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5225"
+    target: "କୋଠରି"
+    reading: "koṭhari"
+    ipa: "koʈʰɔɾi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଘରେ ତିନି କୋଠରି ଅଛି।"
+        reading: "mo ghare tini koṭhari achi."
+        ipa: "mo ɡʱɔɾe t̪in̪i koʈʰɔɾi ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ତିନି", ref: "or-0553" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "କୋଠରି ଛୋଟ।"
+        reading: "koṭhari choṭa."
+        ipa: "koʈʰɔɾi t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5226"
+    target: "ଅଗଣା"
+    reading: "agaṇā"
+    ipa: "ɔɡɔɳa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘର ଆଗରେ ଅଗଣା ଅଛି।"
+        reading: "ghara āgare agaṇā achi."
+        ipa: "ɡʱɔɾɔ aɡɔɾe ɔɡɔɳa ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଆଗରେ", ref: "or-1511" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ପିଲାମାନେ ଅଗଣାରେ ଖେଳନ୍ତି।"
+        reading: "pilāmāne agaṇāre kheḷanti."
+        ipa: "pilaman̪e ɔɡɔɳaɾe kʰeɭɔn̪t̪i"
+        bases:
+          - { word: "ପିଲାମାନେ", ref: "or-0511" }
+          - { word: "ଅଗଣାରେ", base: "ଅଗଣା", reading: "agaṇā" }
+          - { word: "ଖେଳନ୍ତି", ref: "or-1023" }
+  - id: "or-5227"
+    target: "ଗୋଶାଳା"
+    reading: "gośāḷā"
+    ipa: "ɡosaɭa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗୋଶାଳା ଘର ପାଖରେ ଅଛି।"
+        reading: "gośāḷā ghara pākhare achi."
+        ipa: "ɡosaɭa ɡʱɔɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଗୋଶାଳା ବଡ଼ ନୁହେଁ।"
+        reading: "gośāḷā baṛa nuhẽ."
+        ipa: "ɡosaɭa bɔɽɔ n̪uɦẽ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-5228"
+    target: "ତୀର୍ଥ"
+    reading: "tīrtha"
+    ipa: "t̪iɾt̪ʰɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପୁରୀ ତୀର୍ଥ।"
+        reading: "purī tīrtha."
+        ipa: "puɾi t̪iɾt̪ʰɔ"
+        bases:
+          - { word: "ପୁରୀ", ref: "or-5235" }
+      - target: "ଆମେ ତୀର୍ଥକୁ ଯାଉ।"
+        reading: "āme tīrthaku jāu."
+        ipa: "ame t̪iɾt̪ʰɔku d͡ʒau"
+        bases:
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ତୀର୍ଥକୁ", base: "ତୀର୍ଥ", reading: "tīrtha" }
+          - { word: "ଯାଉ", ref: "or-1002" }
+  - id: "or-5229"
+    target: "ଜମି"
+    reading: "jami"
+    ipa: "d͡ʒɔmi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଅଜାଙ୍କ ଜମି ବଡ଼।"
+        reading: "mo ajāṅka jami baṛa."
+        ipa: "mo ɔd͡ʒaŋkɔ d͡ʒɔmi bɔɽɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଅଜାଙ୍କ", ref: "or-0513" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ହଳିଆ ଜମିରେ ଅଛି।"
+        reading: "haḷiā jamire achi."
+        ipa: "ɦɔɭia d͡ʒɔmiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ହଳିଆ", ref: "or-4008" }
+          - { word: "ଜମିରେ", base: "ଜମି", reading: "jami" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5230"
+    target: "ମଇଦାନ"
+    reading: "maidāna"
+    ipa: "mɔid̪an̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପିଲାମାନେ ମଇଦାନରେ ଖେଳନ୍ତି।"
+        reading: "pilāmāne maidānare kheḷanti."
+        ipa: "pilaman̪e mɔid̪an̪ɔɾe kʰeɭɔn̪t̪i"
+        bases:
+          - { word: "ପିଲାମାନେ", ref: "or-0511" }
+          - { word: "ମଇଦାନରେ", base: "ମଇଦାନ", reading: "maidāna" }
+          - { word: "ଖେଳନ୍ତି", ref: "or-1023" }
+      - target: "ମଇଦାନ ବଡ଼।"
+        reading: "maidāna baṛa."
+        ipa: "mɔid̪an̪ɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5231"
+    target: "ଖଣି"
+    reading: "khaṇi"
+    ipa: "kʰɔɳi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଖଣି ଗଭୀର।"
+        reading: "khaṇi gabhīra."
+        ipa: "kʰɔɳi ɡɔbʱiɾɔ"
+        bases:
+          - { word: "ଗଭୀର", ref: "or-1321" }
+      - target: "ଖଣି ଗାଁ ବାହାରେ ଅଛି।"
+        reading: "khaṇi gām̐ bāhāre achi."
+        ipa: "kʰɔɳi ɡã baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5232"
+    target: "ବିମାନବନ୍ଦର"
+    reading: "bimānabandara"
+    ipa: "biman̪ɔbɔn̪d̪ɔɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବିମାନବନ୍ଦର ସହର ବାହାରେ ଅଛି।"
+        reading: "bimānabandara sahara bāhāre achi."
+        ipa: "biman̪ɔbɔn̪d̪ɔɾɔ sɔɦɔɾɔ baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ବିମାନବନ୍ଦର ବଡ଼।"
+        reading: "bimānabandara baṛa."
+        ipa: "biman̪ɔbɔn̪d̪ɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5233"
+    target: "ଭୁବନେଶ୍ୱର"
+    reading: "bhubaneśwara"
+    ipa: "bʱubɔn̪eswɔɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭୁବନେଶ୍ୱର ଓଡ଼ିଶାର ସହର।"
+        reading: "bhubaneśwara oṛiśāra sahara."
+        ipa: "bʱubɔn̪eswɔɾɔ oɽisaɾɔ sɔɦɔɾɔ"
+        bases:
+          - { word: "ଓଡ଼ିଶାର", ref: "or-0608" }
+          - { word: "ସହର", ref: "or-0604" }
+      - target: "ଭୁବନେଶ୍ୱର ବଡ଼ ସହର।"
+        reading: "bhubaneśwara baṛa sahara."
+        ipa: "bʱubɔn̪eswɔɾɔ bɔɽɔ sɔɦɔɾɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ସହର", ref: "or-0604" }
+  - id: "or-5234"
+    target: "କଟକ"
+    reading: "kaṭaka"
+    ipa: "kɔʈɔkɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କଟକ ଓଡ଼ିଶାର ସହର।"
+        reading: "kaṭaka oṛiśāra sahara."
+        ipa: "kɔʈɔkɔ oɽisaɾɔ sɔɦɔɾɔ"
+        bases:
+          - { word: "ଓଡ଼ିଶାର", ref: "or-0608" }
+          - { word: "ସହର", ref: "or-0604" }
+      - target: "କଟକ ପୁରୁଣା ସହର।"
+        reading: "kaṭaka puruṇā sahara."
+        ipa: "kɔʈɔkɔ puɾuɳa sɔɦɔɾɔ"
+        bases:
+          - { word: "ପୁରୁଣା", ref: "or-1308" }
+          - { word: "ସହର", ref: "or-0604" }
+  - id: "or-5235"
+    target: "ପୁରୀ"
+    reading: "purī"
+    ipa: "puɾi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପୁରୀ ସମୁଦ୍ର ପାଖରେ ଅଛି।"
+        reading: "purī samudra pākhare achi."
+        ipa: "puɾi sɔmud̪ɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସମୁଦ୍ର", ref: "or-5218" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ପୁରୀ ଖୁବ୍ ସୁନ୍ଦର।"
+        reading: "purī khub sundara."
+        ipa: "puɾi kʰub sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ଖୁବ୍", ref: "or-1118" }
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-5236"
+    target: "ସମ୍ବଲପୁର"
+    reading: "sambalapura"
+    ipa: "sɔmbɔlɔpuɾɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସମ୍ବଲପୁର ଓଡ଼ିଶାର ସହର।"
+        reading: "sambalapura oṛiśāra sahara."
+        ipa: "sɔmbɔlɔpuɾɔ oɽisaɾɔ sɔɦɔɾɔ"
+        bases:
+          - { word: "ଓଡ଼ିଶାର", ref: "or-0608" }
+          - { word: "ସହର", ref: "or-0604" }
+      - target: "ସମ୍ବଲପୁର ଦୂର।"
+        reading: "sambalapura dūra."
+        ipa: "sɔmbɔlɔpuɾɔ d̪uɾɔ"
+        bases:
+          - { word: "ଦୂର", ref: "or-1322" }
+  - id: "or-5237"
+    target: "ପୃଥିବୀ"
+    reading: "pruthibī"
+    ipa: "pɾut̪ʰibi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପୃଥିବୀ ବଡ଼।"
+        reading: "pruthibī baṛa."
+        ipa: "pɾut̪ʰibi bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଭାରତ ପୃଥିବୀରେ ଅଛି।"
+        reading: "bhārata pruthibīre achi."
+        ipa: "bʱaɾɔt̪ɔ pɾut̪ʰibiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭାରତ", ref: "or-0609" }
+          - { word: "ପୃଥିବୀରେ", base: "ପୃଥିବୀ", reading: "pruthibī" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5238"
+    target: "ଦୁନିଆ"
+    reading: "duniā"
+    ipa: "d̪un̪ia"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଦୁନିଆ ବଡ଼।"
+        reading: "duniā baṛa."
+        ipa: "d̪un̪ia bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଦୁନିଆରେ ଅନେକ ଲୋକ ଅଛନ୍ତି।"
+        reading: "duniāre aneka loka achanti."
+        ipa: "d̪un̪iaɾe ɔn̪ekɔ lokɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଦୁନିଆରେ", base: "ଦୁନିଆ", reading: "duniā" }
+          - { word: "ଅନେକ", ref: "or-1202" }
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5239"
+    target: "କୂଳ"
+    reading: "kūḷa"
+    ipa: "kuɭɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗାଁ ନଦୀ କୂଳରେ ଅଛି।"
+        reading: "gām̐ nadī kūḷare achi."
+        ipa: "ɡã n̪ɔd̪i kuɭɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ନଦୀ", ref: "or-5217" }
+          - { word: "କୂଳରେ", base: "କୂଳ", reading: "kūḷa" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ କୂଳରେ ବସେ।"
+        reading: "mũ kūḷare base."
+        ipa: "mũ kuɭɔɾe bɔse"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କୂଳରେ", base: "କୂଳ", reading: "kūḷa" }
+          - { word: "ବସେ", ref: "or-1013" }
+  - id: "or-5240"
+    target: "ମଣ୍ଡପ"
+    reading: "maṇḍapa"
+    ipa: "mɔɳɖɔpɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମନ୍ଦିର ଆଗରେ ମଣ୍ଡପ ଅଛି।"
+        reading: "mandira āgare maṇḍapa achi."
+        ipa: "mɔn̪d̪iɾɔ aɡɔɾe mɔɳɖɔpɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମନ୍ଦିର", ref: "or-4512" }
+          - { word: "ଆଗରେ", ref: "or-1511" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମଣ୍ଡପ ବଡ଼।"
+        reading: "maṇḍapa baṛa."
+        ipa: "mɔɳɖɔpɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }

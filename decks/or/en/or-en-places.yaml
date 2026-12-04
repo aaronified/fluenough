@@ -1,0 +1,434 @@
+schema: 1
+id: "or-en-places"
+kind: "layer"
+core: "or-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places"
+license: "CC-BY-SA-4.0"
+description: "Odia words for places: the town, the hospital, the river, the hill, the sea and the cities of Odisha. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-5200":
+    native: "city; town"
+    notes:
+      "n1": "A city, the formal word. ସହର (sahara) is the word of daily speech."
+    examples:
+      "ଭୁବନେଶ୍ୱର ବଡ଼ ନଗର।": "Bhubaneswar is a big city."
+      "ମୁଁ ନଗରକୁ ଯାଏ।":
+        native: "I go to the city."
+        bases:
+          "ନଗରକୁ": "city"
+  "or-5201":
+    native: "state; kingdom"
+    notes:
+      "n1": "A state of India, as ଓଡ଼ିଶା (oṛiśā) is, and a kingdom. The first letters ଜ୍ୟ (jya) are j and y joined."
+    examples:
+      "ଓଡ଼ିଶା ଏକ ରାଜ୍ୟ।": "Odisha is a state."
+      "ମୋ ରାଜ୍ୟ ବଡ଼।": "My state is big."
+  "or-5202":
+    native: "hospital"
+    notes:
+      "n1": "A hospital. ଖାନା (khānā) at the end means a place for, and joins ଡାକ୍ତର (ḍāktara), doctor: the place of the doctor."
+    examples:
+      "ଡାକ୍ତରଖାନା କେଉଁଠି?": "Where is the hospital?"
+      "ମା ଡାକ୍ତରଖାନାକୁ ଯାଆନ୍ତି।":
+        native: "Mother goes to the hospital."
+        bases:
+          "ଡାକ୍ତରଖାନାକୁ": "hospital"
+  "or-5203":
+    native: "library"
+    notes:
+      "n1": "A library, the English word, with a long ī at the end."
+    examples:
+      "ଲାଇବ୍ରେରୀ ବଡ଼।": "The library is big."
+      "ମୁଁ ଲାଇବ୍ରେରୀକୁ ଯାଏ।":
+        native: "I go to the library."
+        bases:
+          "ଲାଇବ୍ରେରୀକୁ": "library"
+  "or-5204":
+    native: "cinema; film"
+    notes:
+      "n1": "A cinema hall, and a film. The building can also be called ସିନେମା ହଲ୍ (sinemā hal)."
+    examples:
+      "ସିନେମା ଏଠାରେ ଅଛି।":
+        native: "The cinema is here."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଆମେ ସିନେମାକୁ ଯାଉ।":
+        native: "We go to the cinema."
+        bases:
+          "ସିନେମାକୁ": "cinema"
+  "or-5205":
+    native: "police station"
+    notes:
+      "n1": "A police station. Both ଥାନା (thānā) and a fuller name are used."
+    examples:
+      "ଥାନା ଏଠାରେ ଅଛି।":
+        native: "The police station is here."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ପୁଲିସ ଥାନାରେ ଅଛନ୍ତି।":
+        native: "The police are at the police station."
+        bases:
+          "ଥାନାରେ": "police station"
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-5206":
+    native: "jail"
+    notes:
+      "n1": "A jail, the English word."
+    examples:
+      "ଜେଲ ସହର ବାହାରେ ଅଛି।":
+        native: "The jail is outside the city."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଜେଲ ବଡ଼।": "The jail is big."
+  "or-5207":
+    native: "court"
+    notes:
+      "n1": "A court of law. In speech it is also used of a government office where cases are heard."
+    examples:
+      "କଚିରି କେଉଁଠି?": "Where is the court?"
+      "କଚିରି ସହର ଭିତରେ ଅଛି।":
+        native: "The court is inside the city."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5208":
+    native: "garden"
+    notes:
+      "n1": "A garden, with flowers or fruit trees."
+    examples:
+      "ମୋ ଘର ପାଖରେ ବଗିଚା ଅଛି।":
+        native: "There is a garden near my house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ବଗିଚା ସୁନ୍ଦର।": "The garden is beautiful."
+  "or-5209":
+    native: "park"
+    notes:
+      "n1": "A park for walking and for children, the English word."
+    examples:
+      "ପିଲାମାନେ ପାର୍କରେ ଖେଳନ୍ତି।":
+        native: "The children play in the park."
+        bases:
+          "ପାର୍କରେ": "park"
+      "ପାର୍କ ଘର ପାଖରେ ଅଛି।":
+        native: "The park is near the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5210":
+    native: "hotel; restaurant"
+    notes:
+      "n1": "A hotel, and a place to eat. In Odisha a small eating place is also called a hotel."
+    examples:
+      "ହୋଟେଲ ବଜାର ପାଖରେ ଅଛି।":
+        native: "The hotel is near the market."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଆମେ ହୋଟେଲରେ ଖାଉ।":
+        native: "We eat at the hotel."
+        bases:
+          "ହୋଟେଲରେ": "hotel"
+  "or-5211":
+    native: "post office"
+    notes:
+      "n1": "A post office: ଡାକ (ḍāka), the post, and ଘର (ghara), the house."
+    examples:
+      "ଡାକଘର କେଉଁଠି?": "Where is the post office?"
+      "ମୁଁ ଡାକଘରକୁ ଯାଏ।":
+        native: "I go to the post office."
+        bases:
+          "ଡାକଘରକୁ": "post office"
+  "or-5212":
+    native: "mosque"
+    notes:
+      "n1": "A mosque."
+    examples:
+      "ମସଜିଦ ସହର ଭିତରେ ଅଛି।":
+        native: "The mosque is in the city."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମସଜିଦ ବଡ଼।": "The mosque is big."
+  "or-5213":
+    native: "church"
+    notes:
+      "n1": "A church."
+    examples:
+      "ଗିର୍ଜା ଛୋଟ।": "The church is small."
+      "ଗିର୍ଜା ମୋ ଘର ପାଖରେ ଅଛି।":
+        native: "The church is near my house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5214":
+    native: "forest"
+    notes:
+      "n1": "A forest. ବଣ (baṇa) is the same word in other speech."
+    examples:
+      "ଜଙ୍ଗଲ ବଡ଼।": "The forest is big."
+      "ଜଙ୍ଗଲ ଗାଁ ବାହାରେ ଅଛି।":
+        native: "The forest is outside the village."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5215":
+    native: "hill"
+    notes:
+      "n1": "A hill. The ଡ଼ (ṛa) is the flap. A larger mountain is ପର୍ବତ (parbata)."
+    examples:
+      "ପାହାଡ଼ ଉଚ୍ଚ।": "The hill is high."
+      "ଗାଁ ପାହାଡ଼ ପାଖରେ ଅଛି।":
+        native: "The village is near the hill."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5216":
+    native: "mountain"
+    notes:
+      "n1": "A mountain, the high one. A smaller hill is ପାହାଡ଼ (pāhāṛa)."
+    examples:
+      "ପର୍ବତ ବହୁତ ଉଚ୍ଚ।":
+        native: "The mountain is very high."
+        bases:
+          "ବହୁତ": "very"
+      "ପର୍ବତ ଦୂର।": "The mountain is far."
+  "or-5217":
+    native: "river"
+    notes:
+      "n1": "A river. A longer form ନଈ (naī) is said in some speech."
+    examples:
+      "ନଦୀ ବଡ଼।": "The river is big."
+      "ନଦୀ ଗାଁ ପାଖରେ ଅଛି।":
+        native: "The river is near the village."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5218":
+    native: "sea"
+    notes:
+      "n1": "The sea. ସାଗର (sāgara) is a poetic word for it."
+    examples:
+      "ସମୁଦ୍ର ବଡ଼।": "The sea is big."
+      "ସମୁଦ୍ର ଦୂର ନୁହେଁ।":
+        native: "The sea is not far."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+  "or-5219":
+    native: "lake"
+    notes:
+      "n1": "A lake. The first letters ହ୍ର (hra) are h and r joined."
+    examples:
+      "ହ୍ରଦ ବଡ଼।": "The lake is big."
+      "ହ୍ରଦ ଗଭୀର।": "The lake is deep."
+  "or-5220":
+    native: "pond; tank"
+    notes:
+      "n1": "A pond or a tank of a village, where people bathe and wash."
+    examples:
+      "ଗାଁରେ ପୋଖରୀ ଅଛି।":
+        native: "There is a pond in the village."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ପୋଖରୀରେ ଗାଧୋଏ।":
+        native: "I bathe in the pond."
+        bases:
+          "ପୋଖରୀରେ": "pond"
+  "or-5221":
+    native: "beach"
+    notes:
+      "n1": "A beach: ବେଳା (beḷā), the shore, and ଭୂମି (bhūmi), land. A well-known one is at Puri."
+    examples:
+      "ବେଳାଭୂମି ବଡ଼।": "The beach is big."
+      "ଆମେ ବେଳାଭୂମିକୁ ଯାଉ।":
+        native: "We go to the beach."
+        bases:
+          "ବେଳାଭୂମିକୁ": "beach"
+  "or-5222":
+    native: "island"
+    notes:
+      "n1": "An island. The first letters ଦ୍ୱ (dwa) are d and w joined."
+    examples:
+      "ଦ୍ୱୀପ ଛୋଟ।": "The island is small."
+      "ଦ୍ୱୀପ ସମୁଦ୍ରରେ ଅଛି।":
+        native: "The island is in the sea."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5223":
+    native: "cave"
+    notes:
+      "n1": "A cave."
+    examples:
+      "ଗୁହା ପାହାଡ଼ ଭିତରେ ଅଛି।":
+        native: "The cave is inside the hill."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଗୁହା ଅନ୍ଧାର।": "The cave is dark."
+  "or-5224":
+    native: "building"
+    notes:
+      "n1": "A building made of brick and cement. A mud house is a ଘର (ghara); a building has several rooms."
+    examples:
+      "କୋଠା ବଡ଼ ଏବଂ ନୂଆ।": "The building is big and new."
+      "ସହରରେ ଅନେକ କୋଠା ଅଛି।":
+        native: "There are many buildings in the city."
+        bases:
+          "ସହରରେ": "city"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5225":
+    native: "room"
+    notes:
+      "n1": "A room of a house. It comes from କୋଠା (koṭhā)."
+    examples:
+      "ମୋ ଘରେ ତିନି କୋଠରି ଅଛି।":
+        native: "My house has three rooms."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "କୋଠରି ଛୋଟ।": "The room is small."
+  "or-5226":
+    native: "courtyard"
+    notes:
+      "n1": "The open yard in front of a house or inside it, where the family sits and the children play."
+    examples:
+      "ଘର ଆଗରେ ଅଗଣା ଅଛି।":
+        native: "There is a courtyard in front of the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ପିଲାମାନେ ଅଗଣାରେ ଖେଳନ୍ତି।":
+        native: "The children play in the courtyard."
+        bases:
+          "ଅଗଣାରେ": "courtyard"
+  "or-5227":
+    native: "cowshed"
+    notes:
+      "n1": "A shed for cattle. ଗୋ (go), a cow, and ଶାଳା (śāḷā), a hall."
+    examples:
+      "ଗୋଶାଳା ଘର ପାଖରେ ଅଛି।":
+        native: "The cowshed is near the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଗୋଶାଳା ବଡ଼ ନୁହେଁ।":
+        native: "The cowshed is not big."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+  "or-5228":
+    native: "holy place; pilgrimage site"
+    notes:
+      "n1": "A holy place that people visit on a pilgrimage. Puri is a great one."
+    examples:
+      "ପୁରୀ ତୀର୍ଥ।": "Puri is a holy place."
+      "ଆମେ ତୀର୍ଥକୁ ଯାଉ।":
+        native: "We go on a pilgrimage."
+        bases:
+          "ତୀର୍ଥକୁ": "holy place"
+  "or-5229":
+    native: "land; field"
+    notes:
+      "n1": "Land, a field, a plot that a family owns."
+    examples:
+      "ମୋ ଅଜାଙ୍କ ଜମି ବଡ଼।": "My grandfather's land is big."
+      "ହଳିଆ ଜମିରେ ଅଛି।":
+        native: "The ploughman is in the field."
+        bases:
+          "ଜମିରେ": "land"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5230":
+    native: "open ground; field"
+    notes:
+      "n1": "An open ground where children play and fairs are held. It is the same word as in the city park ମଇଦାନ (maidāna)."
+    examples:
+      "ପିଲାମାନେ ମଇଦାନରେ ଖେଳନ୍ତି।":
+        native: "The children play on the open ground."
+        bases:
+          "ମଇଦାନରେ": "open ground"
+      "ମଇଦାନ ବଡ଼।": "The ground is big."
+  "or-5231":
+    native: "mine"
+    notes:
+      "n1": "A mine in the ground. Odisha has many mines of coal and iron."
+    examples:
+      "ଖଣି ଗଭୀର।": "The mine is deep."
+      "ଖଣି ଗାଁ ବାହାରେ ଅଛି।":
+        native: "The mine is outside the village."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5232":
+    native: "airport"
+    notes:
+      "n1": "An airport: ବିମାନ (bimāna), aeroplane, and ବନ୍ଦର (bandara), a port."
+    examples:
+      "ବିମାନବନ୍ଦର ସହର ବାହାରେ ଅଛି।":
+        native: "The airport is outside the city."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ବିମାନବନ୍ଦର ବଡ଼।": "The airport is big."
+  "or-5233":
+    native: "Bhubaneswar"
+    notes:
+      "n1": "Bhubaneswar, the capital of Odisha. The name means lord of the world."
+    examples:
+      "ଭୁବନେଶ୍ୱର ଓଡ଼ିଶାର ସହର।": "Bhubaneswar is a city of Odisha."
+      "ଭୁବନେଶ୍ୱର ବଡ଼ ସହର।": "Bhubaneswar is a big city."
+  "or-5234":
+    native: "Cuttack"
+    notes:
+      "n1": "Cuttack, a city of Odisha and its old capital, on the river ମହାନଦୀ (mahānadī)."
+    examples:
+      "କଟକ ଓଡ଼ିଶାର ସହର।": "Cuttack is a city of Odisha."
+      "କଟକ ପୁରୁଣା ସହର।": "Cuttack is an old city."
+  "or-5235":
+    native: "Puri"
+    notes:
+      "n1": "Puri, the town of the great temple of Jagannath, on the sea."
+    examples:
+      "ପୁରୀ ସମୁଦ୍ର ପାଖରେ ଅଛି।":
+        native: "Puri is near the sea."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ପୁରୀ ଖୁବ୍ ସୁନ୍ଦର।": "Puri is very beautiful."
+  "or-5236":
+    native: "Sambalpur"
+    notes:
+      "n1": "Sambalpur, a city in the west of Odisha."
+    examples:
+      "ସମ୍ବଲପୁର ଓଡ଼ିଶାର ସହର।": "Sambalpur is a city of Odisha."
+      "ସମ୍ବଲପୁର ଦୂର।": "Sambalpur is far."
+  "or-5237":
+    native: "Earth; world"
+    notes:
+      "n1": "The Earth, the world. The word begins with the letters p and ṛ, and ends with a long ī."
+    examples:
+      "ପୃଥିବୀ ବଡ଼।": "The Earth is big."
+      "ଭାରତ ପୃଥିବୀରେ ଅଛି।":
+        native: "India is on the Earth."
+        bases:
+          "ପୃଥିବୀରେ": "Earth"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5238":
+    native: "world"
+    notes:
+      "n1": "The world, the everyday word, for all that is and all people. ପୃଥିବୀ (pruthibī) is the Earth itself."
+    examples:
+      "ଦୁନିଆ ବଡ଼।": "The world is big."
+      "ଦୁନିଆରେ ଅନେକ ଲୋକ ଅଛନ୍ତି।":
+        native: "There are many people in the world."
+        bases:
+          "ଦୁନିଆରେ": "world"
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+  "or-5239":
+    native: "bank; shore"
+    notes:
+      "n1": "The bank of a river and the shore of the sea. The vowel in it is the long ū."
+    examples:
+      "ଗାଁ ନଦୀ କୂଳରେ ଅଛି।":
+        native: "The village is on the river bank."
+        bases:
+          "କୂଳରେ": "bank"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ କୂଳରେ ବସେ।":
+        native: "I sit on the shore."
+        bases:
+          "କୂଳରେ": "bank"
+  "or-5240":
+    native: "pavilion; temple hall"
+    notes:
+      "n1": "A pillared hall, as in front of a temple, where people gather. The conjunct ଣ୍ଡ (ṇḍa) is ṇ and ḍ joined."
+    examples:
+      "ମନ୍ଦିର ଆଗରେ ମଣ୍ଡପ ଅଛି।":
+        native: "There is a hall in front of the temple."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମଣ୍ଡପ ବଡ଼।": "The hall is big."

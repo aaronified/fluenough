@@ -1,0 +1,149 @@
+schema: 1
+id: "or-grammar-classifiers-words"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-5750"
+    target: "ଟା"
+    reading: "ṭā"
+    ipa: "ʈa"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରଟା ବଡ଼।"
+        reading: "gharaṭā baṛa."
+        ipa: "ɡʱɔɾɔʈa bɔɽɔ"
+        bases:
+          - { word: "ଘରଟା", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୋତେ ତିନିଟା ଆମ୍ବ ଦିଅ।"
+        reading: "mote tiniṭā āmba dia."
+        ipa: "mot̪e t̪in̪iʈa ambɔ d̪iɔ"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ତିନିଟା", ref: "or-0553" }
+          - { word: "ଆମ୍ବ", ref: "or-4246" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+  - id: "or-5751"
+    target: "ଟି"
+    reading: "ṭi"
+    ipa: "ʈi"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରଟି ସୁନ୍ଦର।"
+        reading: "gharaṭi sundara."
+        ipa: "ɡʱɔɾɔʈi sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ଘରଟି", ref: "or-0009" }
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+      - target: "ମୋ ପାଖରେ ଦୁଇଟି ବହି ଅଛି।"
+        reading: "mo pākhare duiṭi bahi achi."
+        ipa: "mo pakʰɔɾe d̪uiʈi bɔɦi ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଦୁଇଟି", ref: "or-0552" }
+          - { word: "ବହି", ref: "or-5300" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5752"
+    target: "ଟିଏ"
+    reading: "ṭie"
+    ipa: "ʈie"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ପାଖରେ ବହିଟିଏ ଅଛି।"
+        reading: "mo pākhare bahiṭie achi."
+        ipa: "mo pakʰɔɾe bɔɦiʈie ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ବହିଟିଏ", ref: "or-5300" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ଆମ୍ବଟିଏ ଖାଏ।"
+        reading: "mũ āmbaṭie khāe."
+        ipa: "mũ ambɔʈie kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆମ୍ବଟିଏ", ref: "or-4246" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-5753"
+    target: "ଖଣ୍ଡ"
+    reading: "khaṇḍa"
+    ipa: "kʰɔɳɖɔ"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଏକ ଖଣ୍ଡ କାଗଜ ଦିଅ।"
+        reading: "mote eka khaṇḍa kāgaja dia."
+        ipa: "mot̪e ekɔ kʰɔɳɖɔ kaɡɔd͡ʒɔ d̪iɔ"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "କାଗଜ", ref: "or-4308" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+      - target: "ମୁଁ ଦୁଇ ଖଣ୍ଡ ମାଛ ଖାଏ।"
+        reading: "mũ dui khaṇḍa mācha khāe."
+        ipa: "mũ d̪ui kʰɔɳɖɔ mat͡ʃʰɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ମାଛ", ref: "or-4214" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-5754"
+    target: "ଗୋଟା"
+    reading: "goṭā"
+    ipa: "ɡoʈa"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଗୋଟା ଆମ୍ବ ଖାଏ।"
+        reading: "mũ goṭā āmba khāe."
+        ipa: "mũ ɡoʈa ambɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆମ୍ବ", ref: "or-4246" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଗୋଟା ଘର ବଡ଼।"
+        reading: "goṭā ghara baṛa."
+        ipa: "ɡoʈa ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5755"
+    target: "ଜଣେ"
+    reading: "jaṇe"
+    ipa: "d͡ʒɔɳe"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଜଣେ ଲୋକ ଆସନ୍ତି।"
+        reading: "jaṇe loka āsanti."
+        ipa: "d͡ʒɔɳe lokɔ asɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଆସନ୍ତି", ref: "or-1003" }
+      - target: "ମୋ ଘରେ ଜଣେ ଶିକ୍ଷକ ଅଛନ୍ତି।"
+        reading: "mo ghare jaṇe śikṣaka achanti."
+        ipa: "mo ɡʱɔɾe d͡ʒɔɳe siksɔkɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଶିକ୍ଷକ", ref: "or-4000" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }

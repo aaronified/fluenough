@@ -1,0 +1,339 @@
+schema: 1
+id: "or-transport"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-5000"
+    target: "ବସ"
+    reading: "basa"
+    ipa: "bɔsɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବସ ସହରକୁ ଯାଏ।"
+        reading: "basa saharaku jāe."
+        ipa: "bɔsɔ sɔɦɔɾɔku d͡ʒae"
+        bases:
+          - { word: "ସହରକୁ", ref: "or-0604" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ବସ ଏଠାରେ ଅଛି।"
+        reading: "basa eṭhāre achi."
+        ipa: "bɔsɔ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5001"
+    target: "ଗାଡ଼ି"
+    reading: "gāṛi"
+    ipa: "ɡaɽi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଭାଇର ଗାଡ଼ି ନୂଆ।"
+        reading: "mo bhāira gāṛi nūā."
+        ipa: "mo bʱaiɾɔ ɡaɽi n̪ua"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇର", ref: "or-0503" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+      - target: "ଗାଡ଼ି ଘର ପାଖରେ ଅଛି।"
+        reading: "gāṛi ghara pākhare achi."
+        ipa: "ɡaɽi ɡʱɔɾɔ pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5002"
+    target: "ଟ୍ରେନ"
+    reading: "ṭrena"
+    ipa: "ʈɾen̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଟ୍ରେନ ଆସୁଛି।"
+        reading: "ṭrena āsuchi."
+        ipa: "ʈɾen̪ɔ asut͡ʃʰi"
+        bases:
+          - { word: "ଆସୁଛି", ref: "or-1003" }
+      - target: "ଟ୍ରେନ ଲମ୍ବା।"
+        reading: "ṭrena lambā."
+        ipa: "ʈɾen̪ɔ lɔmba"
+        bases:
+          - { word: "ଲମ୍ବା", ref: "or-1301" }
+  - id: "or-5003"
+    target: "ଜାହାଜ"
+    reading: "jāhāja"
+    ipa: "d͡ʒaɦad͡ʒɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଜାହାଜ ବଡ଼।"
+        reading: "jāhāja baṛa."
+        ipa: "d͡ʒaɦad͡ʒɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଜାହାଜ ଏବେ ଏଠାରେ ଅଛି।"
+        reading: "jāhāja ebe eṭhāre achi."
+        ipa: "d͡ʒaɦad͡ʒɔ ebe eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଏବେ", ref: "or-1103" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5004"
+    target: "ଡଙ୍ଗା"
+    reading: "ḍaṅgā"
+    ipa: "ɖɔŋɡa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଡଙ୍ଗା ଛୋଟ।"
+        reading: "ḍaṅgā choṭa."
+        ipa: "ɖɔŋɡa t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ମୋ ଅଜା ଡଙ୍ଗା ଚଳାଆନ୍ତି।"
+        reading: "mo ajā ḍaṅgā caḷāānti."
+        ipa: "mo ɔd͡ʒa ɖɔŋɡa t͡ʃɔɭaan̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଅଜା", ref: "or-0513" }
+          - { word: "ଚଳାଆନ୍ତି", ref: "or-5013" }
+  - id: "or-5005"
+    target: "ରଥ"
+    reading: "ratha"
+    ipa: "ɾɔt̪ʰɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ରଥ ବଡ଼।"
+        reading: "ratha baṛa."
+        ipa: "ɾɔt̪ʰɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ରଥ ମନ୍ଦିର ସାମ୍ନାରେ ଅଛି।"
+        reading: "ratha mandira sāmnāre achi."
+        ipa: "ɾɔt̪ʰɔ mɔn̪d̪iɾɔ samn̪aɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମନ୍ଦିର", ref: "or-4512" }
+          - { word: "ସାମ୍ନାରେ", ref: "or-1510" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5006"
+    target: "ଟିକଟ"
+    reading: "ṭikaṭa"
+    ipa: "ʈikɔʈɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଏକ ଟିକଟ ଦରକାର।"
+        reading: "mote eka ṭikaṭa darakāra."
+        ipa: "mot̪e ekɔ ʈikɔʈɔ d̪ɔɾɔkaɾɔ"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ଦରକାର", ref: "or-4600" }
+      - target: "ଟିକଟ ମୋ ପାଖରେ ଅଛି।"
+        reading: "ṭikaṭa mo pākhare achi."
+        ipa: "ʈikɔʈɔ mo pakʰɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5007"
+    target: "ଅଟୋ"
+    reading: "aṭo"
+    ipa: "ɔʈo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଅଟୋ ବଜାରକୁ ଯାଏ।"
+        reading: "aṭo bajāraku jāe."
+        ipa: "ɔʈo bɔd͡ʒaɾɔku d͡ʒae"
+        bases:
+          - { word: "ବଜାରକୁ", ref: "or-4300" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ମୁଁ ଅଟୋ ଖୋଜେ।"
+        reading: "mũ aṭo khoje."
+        ipa: "mũ ɔʈo kʰod͡ʒe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖୋଜେ", ref: "or-1620" }
+  - id: "or-5008"
+    target: "ସାଇକେଲ"
+    reading: "sāikela"
+    ipa: "saikelɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ପୁଅର ସାଇକେଲ ନୂଆ।"
+        reading: "mo puara sāikela nūā."
+        ipa: "mo puɔɾɔ saikelɔ n̪ua"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପୁଅର", ref: "or-0505" }
+          - { word: "ନୂଆ", ref: "or-1307" }
+      - target: "ସାଇକେଲ ମୋ ଘର ଭିତରେ ଅଛି।"
+        reading: "sāikela mo ghara bhitare achi."
+        ipa: "saikelɔ mo ɡʱɔɾɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5009"
+    target: "ବିମାନ"
+    reading: "bimāna"
+    ipa: "biman̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବିମାନ ଶୀଘ୍ର ଯାଏ।"
+        reading: "bimāna śīghra jāe."
+        ipa: "biman̪ɔ siɡʱɾɔ d͡ʒae"
+        bases:
+          - { word: "ଶୀଘ୍ର", ref: "or-1126" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ବିମାନ ଏଠାରେ ନାହିଁ।"
+        reading: "bimāna eṭhāre nāhĩ."
+        ipa: "biman̪ɔ eʈʰaɾe n̪aɦĩ"
+        bases:
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-5010"
+    target: "ଷ୍ଟେସନ"
+    reading: "ṣṭesana"
+    ipa: "sʈesɔn̪ɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଷ୍ଟେସନ କେଉଁଠି?"
+        reading: "ṣṭesana keũṭhi?"
+        ipa: "sʈesɔn̪ɔ keũʈʰi"
+        bases:
+          - { word: "କେଉଁଠି", ref: "or-0402" }
+      - target: "ବାପା ଷ୍ଟେସନ ପାଖରେ ଅଛନ୍ତି।"
+        reading: "bāpā ṣṭesana pākhare achanti."
+        ipa: "bapa sʈesɔn̪ɔ pakʰɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ବାପା", ref: "or-0502" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5011"
+    target: "ବସ ଷ୍ଟପ"
+    reading: "basa ṣṭapa"
+    ipa: "bɔsɔ sʈɔpɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବସ ଷ୍ଟପ କେଉଁଠି?"
+        reading: "basa ṣṭapa keũṭhi?"
+        ipa: "bɔsɔ sʈɔpɔ keũʈʰi"
+        bases:
+          - { word: "ବସ", ref: "or-5000" }
+          - { word: "ଷ୍ଟପ", base: "ବସ ଷ୍ଟପ", reading: "basa ṣṭapa" }
+          - { word: "କେଉଁଠି", ref: "or-0402" }
+      - target: "ବସ ଷ୍ଟପ ଏଠାରେ ଅଛି।"
+        reading: "basa ṣṭapa eṭhāre achi."
+        ipa: "bɔsɔ sʈɔpɔ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ବସ", ref: "or-5000" }
+          - { word: "ଷ୍ଟପ", base: "ବସ ଷ୍ଟପ", reading: "basa ṣṭapa" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5012"
+    target: "ଭଡ଼ା"
+    reading: "bhaṛā"
+    ipa: "bʱɔɽa"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭଡ଼ା କେତେ?"
+        reading: "bhaṛā kete?"
+        ipa: "bʱɔɽa ket̪e"
+        bases:
+          - { word: "କେତେ", ref: "or-0407" }
+      - target: "ଅଟୋ ଭଡ଼ା ବେଶି ନୁହେଁ।"
+        reading: "aṭo bhaṛā beśi nuhẽ."
+        ipa: "ɔʈo bʱɔɽa besi n̪uɦẽ"
+        bases:
+          - { word: "ଅଟୋ", ref: "or-5007" }
+          - { word: "ବେଶି", ref: "or-1119" }
+          - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-5013"
+    target: "ଚଳାଇବା"
+    reading: "caḷāibā"
+    ipa: "t͡ʃɔɭaiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ବାପା ଗାଡ଼ି ଚଳାଆନ୍ତି।"
+        reading: "mo bāpā gāṛi caḷāānti."
+        ipa: "mo bapa ɡaɽi t͡ʃɔɭaan̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ବାପା", ref: "or-0502" }
+          - { word: "ଗାଡ଼ି", ref: "or-5001" }
+          - { word: "ଚଳାଆନ୍ତି", base: "ଚଳାଇବା", reading: "caḷāibā" }
+      - target: "ମୁଁ ଗାଡ଼ି ଚଳାଏ ନାହିଁ।"
+        reading: "mũ gāṛi caḷāe nāhĩ."
+        ipa: "mũ ɡaɽi t͡ʃɔɭae n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଗାଡ଼ି", ref: "or-5001" }
+          - { word: "ଚଳାଏ", base: "ଚଳାଇବା", reading: "caḷāibā" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-5014"
+    target: "ଚଢ଼ିବା"
+    reading: "caṛhibā"
+    ipa: "t͡ʃɔɽʱiba"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ବସ ଚଢ଼େ।"
+        reading: "mũ basa caṛhe."
+        ipa: "mũ bɔsɔ t͡ʃɔɽʱe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ବସ", ref: "or-5000" }
+          - { word: "ଚଢ଼େ", base: "ଚଢ଼ିବା", reading: "caṛhibā" }
+      - target: "ସେମାନେ ଟ୍ରେନ ଚଢ଼ନ୍ତି।"
+        reading: "semāne ṭrena caṛhanti."
+        ipa: "seman̪e ʈɾen̪ɔ t͡ʃɔɽʱɔn̪t̪i"
+        bases:
+          - { word: "ସେମାନେ", ref: "or-0454" }
+          - { word: "ଟ୍ରେନ", ref: "or-5002" }
+          - { word: "ଚଢ଼ନ୍ତି", base: "ଚଢ଼ିବା", reading: "caṛhibā" }

@@ -540,6 +540,309 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4960 | continuous | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave4 | 2026-12-04 |
 | or-4961 | continuous | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave4 | 2026-12-04 |
 | or-4962 | continuous | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave4 | 2026-12-04 |
+| or-5000 | transport | word | Spelled without the final halanta of the data's headword, as the loan is usually written; confirm | OR-wave5 | 2026-12-04 |
+| or-5000 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5001 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5002 | transport | word | Spelled without the final halanta of the data's headword, as the loan is usually written; confirm | OR-wave5 | 2026-12-04 |
+| or-5002 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5003 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5004 | transport | example | ଚଳାଆନ୍ତି is used for working a boat, as for a vehicle; confirm it is natural for a boat or whether another verb is used | OR-wave5 | 2026-12-04 |
+| or-5005 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5006 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5007 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5007 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5008 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5008 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5009 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5009 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5010 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5010 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5011 | transport | word | Spelling of ବସ ଷ୍ଟପ as two words or one: confirm | OR-wave5 | 2026-12-04 |
+| or-5011 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5012 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5012 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5013 | transport | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5014 | transport | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5014 | transport | example | ଚଢ଼େ and ଚଢ଼ନ୍ତି are built by the present rule from ଚଢ଼ିବା, a word not in the data; confirm the forms | OR-wave5 | 2026-12-04 |
+| or-5100 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5101 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5102 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5103 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5104 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5105 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5106 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5107 | body | example | ଦାନ୍ତ ଧୋଏ for brushing the teeth: confirm it is the usual verb, or whether another word is said | OR-wave5 | 2026-12-04 |
+| or-5108 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5109 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5110 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5111 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5112 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5113 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5114 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5115 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5116 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5117 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5118 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5119 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5120 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5121 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5122 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5123 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5124 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5125 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5126 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5127 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5128 | body | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5128 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5129 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5130 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5131 | body | example | ମୋତେ ଜ୍ୱର ଅଛି and ପିଲାର ଜ୍ୱର ଅଛି: confirm the usual way to say someone has a fever, ଅଛି or ହୋଇଛି | OR-wave5 | 2026-12-04 |
+| or-5132 | body | example | ମୋତେ କାସ ଅଛି and ପିଲାର କାସ ଅଛି: confirm the usual way to say someone has a cough | OR-wave5 | 2026-12-04 |
+| or-5133 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5134 | body | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5134 | body | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5200 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5201 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5202 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5203 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5204 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5205 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5206 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5207 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5208 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5209 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5209 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5210 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5210 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5211 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5211 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5212 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5212 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5213 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5213 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5214 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5215 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5216 | places | example | ବହୁତ is used as 'very' in ପର୍ବତ ବହୁତ ଉଚ୍ଚ though the course teaches ଖୁବ୍; confirm the sentence or replace | OR-wave5 | 2026-12-04 |
+| or-5217 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5218 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5219 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5220 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5221 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5222 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5223 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5224 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5225 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5226 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5227 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5228 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5229 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5230 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5231 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5232 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5232 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5233 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5234 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5235 | places | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5235 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5236 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5237 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5238 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5239 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5240 | places | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5300 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5301 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5302 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5303 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5304 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5305 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5306 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5307 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5308 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5309 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5310 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5311 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5312 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5313 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5314 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5315 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5316 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5317 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5318 | things | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5318 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5319 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5320 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5321 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5322 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5323 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5324 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5325 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5326 | things | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5326 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5327 | things | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5327 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5328 | things | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5328 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5329 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5330 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5331 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5332 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5333 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5334 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5335 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5336 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5337 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5338 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5339 | things | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5400 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5401 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5402 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5403 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5404 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5405 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5406 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5407 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5408 | home | example | ଶୋଏ is built by the present rule from ଶୋଇବା, but the usual form may be ଶୁଏ; confirm | OR-wave5 | 2026-12-04 |
+| or-5409 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5410 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5411 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5412 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5413 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5414 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5415 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5416 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5417 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5418 | home | word | ଦୀପ spelling: the data has ଦିପ with a short vowel; ଦୀପ is the Sanskrit spelling; confirm | OR-wave5 | 2026-12-04 |
+| or-5418 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5419 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5420 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5421 | home | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5421 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5422 | home | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5422 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5423 | home | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5423 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5424 | home | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5424 | home | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5500 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5501 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5502 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5503 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5504 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5504 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5505 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5505 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5506 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5507 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5507 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5508 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5508 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5509 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5510 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5510 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5511 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5511 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5512 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5513 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5514 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5515 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5516 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5517 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5518 | clothes | word | Spelled without the final halanta of the data's headword, as the loan is usually written; confirm | OR-wave5 | 2026-12-04 |
+| or-5518 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5519 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5520 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5520 | clothes | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5521 | clothes | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5521 | clothes | example | ଏହି ଶାର୍ଟ ମୋ ସାଇଜ and ସାଇଜ କେତେ: confirm the usual phrases for size in a clothes shop | OR-wave5 | 2026-12-04 |
+| or-5600 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5601 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5602 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5603 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5604 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5605 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5606 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5607 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5608 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5609 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5610 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5611 | animals | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5611 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5612 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5613 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5614 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5615 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5616 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5617 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5618 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5619 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5620 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5621 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5622 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5623 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5624 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5625 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5626 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5627 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5628 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5629 | animals | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5629 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5630 | animals | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5700 | grammar-differences-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5700 | grammar-differences-words | example | ମୋ ଭାଇ ମୋ ସମାନ ଲମ୍ବା: confirm ସମାନ before the adjective means as tall as me | OR-wave5 | 2026-12-04 |
+| or-5701 | grammar-differences-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5701 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5702 | grammar-differences-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5702 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5703 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5704 | grammar-differences-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5750 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5751 | grammar-classifiers-words | note | Use of ଟି against ଟା, careful or small things, is from the architect's knowledge; confirm | OR-wave5 | 2026-12-04 |
+| or-5751 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5752 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5753 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5754 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5755 | grammar-classifiers-words | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave5 | 2026-12-04 |
+| or-5755 | grammar-classifiers-words | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave5 | 2026-12-04 |
+| or-5800 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5801 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5802 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5803 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5804 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5805 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5806 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5807 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5808 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5809 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5810 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5811 | differences | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5850 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5851 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5852 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5853 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5854 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5855 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5856 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5857 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5858 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5859 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5860 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5861 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5862 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5863 | classifiers | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5900 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5901 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5902 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5903 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5904 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5905 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5906 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5907 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5908 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5909 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5910 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5911 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5912 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-5913 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 
 Course-wide and unit-level doubts, in the older table.
 
@@ -602,3 +905,18 @@ Course-wide and unit-level doubts, in the older table.
 | unit-level | food | The foods and fruits not in the data are from the architect's knowledge; confirm the spelling of ଦହି, ଘିଅ, ଲଙ୍କା, ବାଇଗଣ, ଟମାଟୋ, ମସଲା, ରସଗୋଲା, ଖିରି, ମୁଢ଼ି and ଗୁଡ଼ | OR-wave4 | 2026-12-04 |
 | unit-level | work | ଚାଷୀ, ନର୍ସ and ଛାତ୍ରୀ are not in the data; caste-linked trade names were left out on purpose. Confirm the list is fit for a first course | OR-wave4 | 2026-12-04 |
 | unit-level | directions | ମୋଡ଼, ଛକ and ଘୁରିବା are not in the data; ସୋଜା and ସିଧା both mean straight. Confirm which is usual in giving directions | OR-wave4 | 2026-12-04 |
+| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
+| unit-level | body | ଯନ୍ତ୍ରଣା, pain, is not in the data; ଅଛି is used for having a fever, cough or pain, as in ମୋତେ ଜ୍ୱର ଅଛି. Confirm this is the usual way and not ହୋଇଛି | OR-wave5 | 2026-12-04 |
+| unit-level | body | ପାଦ and ଗୋଡ଼ are both given as foot and leg; the data glosses ପାଦ wrongly. Confirm the split of leg and foot, and ବାଳ against କେଶ for hair | OR-wave5 | 2026-12-04 |
+| unit-level | places | The city names ଭୁବନେଶ୍ୱର, କଟକ, ପୁରୀ and ସମ୍ବଲପୁର are given as nouns. Confirm that names belong in a word deck, and that ପୁରୀ and the spelling of the others are right | OR-wave5 | 2026-12-04 |
+| unit-level | places | ହୋଟେଲ, ପାର୍କ, ଡାକଘର, ମସଜିଦ and ଗିର୍ଜା are not in the data; confirm the spellings and that ହୋଟେଲ also means a small eating place | OR-wave5 | 2026-12-04 |
+| unit-level | things | ସାବୁନ, ଚଷମା, ବୋତଲ, ମୋବାଇଲ୍ and ଘଡ଼ି are not in the data. The data glosses ଘଡ଼ି only as gong. Confirm the spellings, and ଛତା with the short vowel | OR-wave5 | 2026-12-04 |
+| unit-level | home | ରୋଷେଇଘର, ଚୁଲି, ବାଥରୁମ, ପଙ୍ଖା, ଦୀପ and ଆଲୋକ: the first four are not in the data; ଦୀପ is spelled with the long ī, the data has ଦିପ. Confirm | OR-wave5 | 2026-12-04 |
+| unit-level | differences | The table is built by rule: ପରି for as, ଅଧିକ and କମ୍ before the adjective. The unit name differences is read as comparison; confirm the reading and the cells | OR-wave5 | 2026-12-04 |
+| unit-level | differences | ସମାନ, ଭିନ୍ନ and ଅଲଗା are not in the data; confirm them, and ଟିକିଏ ଅଧିକ and ମୋ ସମାନ ଲମ୍ବା as natural | OR-wave5 | 2026-12-04 |
+| unit-level | classifiers | Counting with ଜଣେ, ଦୁଇ ଜଣ, ଦୁଇଟା, ଏକ ଖଣ୍ଡ and the plurals ମାନେ and ଗୁଡ଼ିକ is built by rule. Confirm each cell, and whether ଟିଏ joins every noun | OR-wave5 | 2026-12-04 |
+| unit-level | classifiers | ଟି against ଟା, and ଗୋଟା as a counting word, are from the architect's knowledge and the data glosses only. Confirm the use of each | OR-wave5 | 2026-12-04 |
+| unit-level | clothes | ପ୍ୟାଣ୍ଟ, ଧୋତି, ଟୋପି, ଚପଲ, ଚୁଡ଼ି, ମାଳା, ବେଲ୍ଟ and ସାଇଜ are not in the data; confirm. ଅଞ୍ଚଳ is glossed end of cloth in the data; confirm end of a sari | OR-wave5 | 2026-12-04 |
+| unit-level | animals | ବାନର, ମଶା, ବେଙ୍ଗ and ଭେଡ଼ା are not in the data; the data has ଭେଡ଼ for sheep. The data's କାଉ and the taught କାକ are one bird; confirm both are said | OR-wave5 | 2026-12-04 |
+| unit-level | future | Every cell is built by rule: the stem plus ି ୁ ୁ none େ none େ. Check ଆମେ and ତୁ with ୁ, ସେ with none, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା | OR-wave5 | 2026-12-04 |
+| unit-level | future | ମୁଁ କାଲି ଯିବି, with କାଲି for tomorrow, and the negative with ନାହିଁ after the verb are from the architect's knowledge; confirm the word order and ସେ ଯିବ against ସେ ଯିବେ | OR-wave5 | 2026-12-04 |
