@@ -1,0 +1,161 @@
+# The Filipino (Tagalog) dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Same shape as es.yaml. Quote every scalar.
+# Source: the kaikki extract is named "Tagalog" (Wiktionary's language code `tl`);
+# the app's code is `fil`; Tatoeba's code is `tgl`.
+# Headwords are in the first script of the app's entry (Latin). Baybayin is not
+# listed in assets/languages.yaml's `fil` scripts, but the extract tags its
+# Baybayin spellings: they are kept as sourced other-script spellings
+# (filters.script_forms, Unicode script prefix TAGALOG), never converted by guess.
+schema: 1
+language: "fil"
+name: "Filipino"
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Tagalog"
+    url: "https://kaikki.org/dictionary/Tagalog/kaikki.org-dictionary-Tagalog.jsonl"
+    lang_code: "tl"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Tagalog"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "tgl"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  # The verb tables leave template labels and bare affixes in the forms rows
+  # (`actor`, `mag-`, `-um-`, `pa- -an`, `invalid affix`, `secondary indirect actor
+  # trigger`); they are cut (a form left empty is dropped). Real words stay.
+  form_strip:
+    - "^-\\S*$"
+    - "^\\S+-$"
+    - "^\\S+- -\\S+$"
+    - "^(?:\\w+ )*(?:actor|trigger)$"
+    - "^invalid affix$"
+  script_forms:
+    - {tag: "Baybayin", scripts: ["TAGALOG"]}
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  block_words:
+      ["tatoeba", "sex", "sexy", "porno", "porn", "pornograpiya",
+       "puta", "putang", "putangina", "putanginang", "putanginamo", "tangina", "tanginang",
+       "tanginamo", "pokpok", "bugaw", "kantot", "kantutan", "kinantot", "kumantot", "kantutin",
+       "iyot", "iniyot", "salsal", "jakol", "jakolero", "tamod",
+       "puki", "puke", "pekpek", "pukinang", "titi", "tite", "burat", "bayag",
+       "sekswal", "sekswalidad", "seksuwal", "seksuwalidad", "seksi",
+       "prostitusyon", "prostityut", "orgasmo", "erotiko", "erotika",
+       "pakyu", "pakshet", "pakingshet", "punyeta", "punyetang",
+       "kondom", "kondoms",
+       "gahasa", "gahasain", "ginahasa", "panggagahasa", "manggagahasa", "rapist", "rape",
+       "pagpapakamatay", "magpakamatay", "nagpakamatay", "pakamatay", "pagpapatiwakal",
+       "magpatiwakal", "nagpatiwakal", "patiwakal", "magbigti", "nagbigti", "pagbibigti", "bigti",
+       "magpakalunod", "nagpakalunod", "suicide", "nigger"]
+  block_patterns:
+      ["^masturb", "^pornog", "^prostitu", "^pedofil", "^insesto", "^incest", "^gahasa",
+       "^ginahasa", "^panggagahasa", "^pakamatay", "^pagpapakamatay", "^tatoeba",
+       "^kantot", "^kantut", "^salsal", "^jakol", "b(?:in)?igti", "^pagtatalik", "^nagtatalik", "^nagtalik", "^magtalik", "^makipagtalik", "^nakipagtalik", "^pakikipagtalik", "^kondom",
+       "^patiwakal", "^magpatiwakal", "^nagpatiwakal", "^pagpapatiwakal"]
+  block_phrases:
+      ["\\b(gago|gaga|ulol|tarantado) ka\\b",
+       "\\b(pinatay|papatayin|pumatay|nilunod|lunurin|nilason|lalasunin) (ko|mo|niya|nila|namin|natin)? ?(ang )?(aking |iyong |kanyang |kaniyang |ating )?(sarili|sarili ko|sarili mo|sarili niya)\\b",
+       "\\bnagpapakamatay\\b", "\\bkalapating mababa ang lipad\\b",
+       "\\bpatayin (ang )?(aking |iyong |kanyang |ating |kong |mong |niyang )?(sarili|sarili ko|sarili mo|sarili niya)\\b",
+       "\\bpatayin (ko|mo|niya|natin|nila|namin) ang (aking |iyong |kanyang |kaniyang |ating )?sarili\\b",
+       "\\bpumatay (ng|sa) (aking |iyong |kanyang )?(sarili|sarili ko|sarili mo|sarili niya)\\b",
+       "\\bsunugin (ko|mo|niya|natin|nila)? ?ang (aking |iyong |kanyang |kaniyang |ating )?sarili\\b",
+       "\\bsinunog (ko|mo|niya|natin|nila)? ?ang (aking |iyong |kanyang )?sarili\\b",
+       "\\bwakasan (ko|mo|niya|natin|nila)? ?ang (aking |iyong |kanyang |kaniyang |ating )?buhay\\b",
+       "\\bkitilin (ko|mo|niya|natin|nila)? ?ang (aking |iyong |kanyang |kaniyang |ating )?buhay\\b",
+       "\\bhiwain (ko|mo|niya|natin|nila)? ?ang (aking |iyong |kanyang |kaniyang |ating )?pulso\\b",
+       "\\bhiniwa (ko|mo|niya|nila)? ?ang (aking |iyong |kanyang )?pulso\\b",
+       "\\bpulso (ko|mo|niya)\\b.*\\b(hiwa|hiwain|hiniwa)\\b",
+       "\\b(gusto|ayoko|ayaw) (ko )?(nang|na) (mamatay|mabuhay)\\b",
+       "\\bgusto kong mamatay\\b", "\\bayoko nang mabuhay\\b",
+       "\\bnagpakamatay\\b", "\\bpakamatay\\b"]
+  link_tlds: ["ph", "com.ph"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No IPA engine: tools/transcribe.py has no Filipino (BLOCKS has no `fil`/`tl`)
+# and decks-live has no decks/fil/fil-phonetics.yaml, so engines.ipa is omitted
+# (reported). Reading false: the headword is already Latin.
+engines:
+  reading: false
+# Ambiguous everyday words deliberately NOT blocked (owner rule: only sure ones):
+# gago, gaga, ulol, tarantado (blocked only as 'X ka', you X, in examples), siraulo, bobo, tanga, hayop, lintik, leche,
+# bakla, bading, tomboy, intsik, bumbay, negro, suso, kiki, ari, chupa, pwet,
+# puwit, hubad, bastos, bayaran, lason, putahe/putol (not blocked, ordinary).
+checks:
+  - {query: "bahay", id: "bahay#noun", via: "h"}
+  - {query: "ngayon", id: "ngayon#adv", via: "h"}
+  - {query: "pag-ibig", id: "pag-ibig#noun", via: "h"}
+  - {query: "salamat", id: "salamat#intj", via: "h"}
+  - {query: "ᜊᜑᜌ᜔", id: "bahay#noun", via: "h"}
+  - {query: "nag-aral", id: "mag-aral#verb", via: "f"}
+  - {query: "nag-aaral", id: "mag-aral#verb", via: "f"}
+  - {query: "kakain", id: "kumain#verb", via: "f"}
+  - {query: "house", id: "bahay#noun", via: "g"}
+  - {query: "study", id: "mag-aral#verb", via: "g"}
+collation:
+  # The modern 28-letter Filipino alphabet (KWF 2009: n, n-tilde, ng), not the Abakada.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "ñ", "ng", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
