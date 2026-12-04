@@ -129,6 +129,12 @@ void main() {
     expect(find.textContaining('child; boy'), findsOneWidget);
     expect(find.text('The boy plays.'), findsWidgets);
     // Tatoeba's credit: the author, the translator, and each licence named.
+    // The deck cards that have the word come first, so scroll to the credit.
+    await tester.dragUntilVisible(
+      find.text(l10n.wordsEntryTatoebaBy('ana'), skipOffstage: false),
+      find.byType(ListView),
+      const Offset(0, -300),
+    );
     expect(
       find.text(l10n.wordsEntryTatoebaBy('ana'), skipOffstage: false),
       findsOneWidget,

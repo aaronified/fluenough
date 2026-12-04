@@ -6,7 +6,7 @@ import 'dictionary_entry.dart';
 import 'pack_reader.dart';
 
 /// How a card has a word: it is the word, or holds it in a phrase or in a
-/// sentence (four words or more, or a card that is rearranged).
+/// sentence (four words or more).
 enum CardFit { word, phrase, sentence }
 
 /// Where the learner stands with the words of a language, by spelling, for
@@ -68,9 +68,7 @@ class DictionaryStanding {
   void _creditInside(String spelling, Card? card) {
     final tokens = tokensOf(spelling);
     final whole = nfc(spelling.trim().toLowerCase());
-    final fit = tokens.length < 4 && !(card?.rearranges ?? false)
-        ? CardFit.phrase
-        : CardFit.sentence;
+    final fit = tokens.length < 4 ? CardFit.phrase : CardFit.sentence;
     for (final token in tokens) {
       if (token == whole && card != null) continue;
       _byWord.putIfAbsent(token, () => MasteryLevel.fresh);
