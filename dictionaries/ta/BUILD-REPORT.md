@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 15.8 s | 80.7 MB |
-| convert | 6.0 s | 320.7 MB |
-| link examples | 4.4 s | 314.7 MB |
-| normalise | 2.9 s | 313.6 MB |
-| validate entries | 0.7 s | 20.7 MB |
-| build | 7.3 s | 322.5 MB |
+| fetch (streams the dump) | 18.5 s | 94.5 MB |
+| convert | 6.3 s | 321.5 MB |
+| link examples | 4.3 s | 314.8 MB |
+| normalise | 3.4 s | 314.0 MB |
+| validate entries | 0.7 s | 20.9 MB |
+| build | 7.2 s | 322.7 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 3295439 bytes in 21 files; largest file {'name': 'e0004.jsonl.gz', 'bytes': 241794}.
-* By part (bytes): {'e': 2223616, 'i': 914494, 'NOTICE.md': 2380, 'manifest.json': 15413, 'g': 139209, 'LICENSE.txt': 327}.
+* Pack: 3295381 bytes in 21 files; largest file {'name': 'e0004.jsonl.gz', 'bytes': 241794}.
+* By part (bytes): {'e': 2223558, 'i': 914494, 'NOTICE.md': 2380, 'manifest.json': 15413, 'g': 139209, 'LICENSE.txt': 327}.
 
 ## Coverage (entries with the field)
 
@@ -42,12 +42,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ex` | 240 | 2.5% |
 | `ety` | 8738 | 89.9% |
 | `rel` | 1161 | 11.9% |
-| senses with an example | 833 of 23362 | 3.6% |
+| senses with an example | 831 of 23362 | 3.6% |
 | senses with tags | 7777 of 23362 | 33.3% |
 | senses with synonyms | 8945 of 23362 | 38.3% |
-| entries with any example (sense or Tatoeba) | 843 | 8.7% |
+| entries with any example (sense or Tatoeba) | 842 | 8.7% |
 
-Examples: {'pairs_read': 557, 'pairs_blocked': 4, 'pairs_blocked_by_reason': {"the word 'மயிர்'": 2, "the word 'shit'": 1, 'too many digits': 1}, 'pairs_in_length_range': 397, 'pairs_linked_to_an_entry': 281, 'links_dropped_translation_does_not_say_the_gloss': 765, 'entries': 9720, 'entries_sensitive_without_tatoeba': 38, 'entries_with_tatoeba_examples': 240, 'entries_with_a_wiktionary_sense_example': 650, 'entries_with_any_example': 843, 'share_entries_with_any_example': 0.0867, 'entries_by_number_of_tatoeba_examples': {'1': 153, '2': 51, '3': 36}}
+Examples: {'pairs_read': 557, 'pairs_blocked': 5, 'pairs_blocked_by_reason': {"the word 'மயிர்'": 2, "the word 'cd'": 1, "the word 'shit'": 1, 'too many digits': 1}, 'pairs_in_length_range': 396, 'pairs_linked_to_an_entry': 281, 'links_dropped_translation_does_not_say_the_gloss': 763, 'entries': 9720, 'entries_sensitive_without_tatoeba': 38, 'entries_with_tatoeba_examples': 240, 'entries_with_a_wiktionary_sense_example': 649, 'entries_with_any_example': 842, 'share_entries_with_any_example': 0.0866, 'entries_by_number_of_tatoeba_examples': {'1': 153, '2': 51, '3': 36}}
 
 Links to words the pack lacks, dropped: 9057.
 
@@ -65,9 +65,9 @@ Links to words the pack lacks, dropped: 9057.
 * 19: record dropped: headword not in the language's script (e.g. ௧, ௦, ௨, ௩, ௪)
 * 13: sense dropped: tagged nonstandard (e.g. ரோமம், ஜ்வாலை, ராணுவம், விருக்ஷம், பிரதக்ஷிணம்)
 * 6: sense dropped: tagged offensive (e.g. மிருகம், குட்டி, நொண்டி, தற்குறி, பட்டிக்காடு)
+* 4: example dropped: a blocked word, link or number (e.g. குடி, குடி, அறு, ஓடுகாலி)
 * 3: sense dropped: no gloss (e.g. அணி, கதிரவன், தனிக்குறில்)
 * 3: sense dropped: tagged proscribed (e.g. நீர்நாய், அதுகள், இதுகள்)
-* 2: example dropped: a blocked word, link or number (e.g. அறு, ஓடுகாலி)
 
 ## Not covered by the engines
 
