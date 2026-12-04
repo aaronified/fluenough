@@ -2,10 +2,13 @@
 # Same shape as es.yaml. Quote every scalar.
 # Source: the kaikki extract is named "Tagalog" (Wiktionary's language code `tl`);
 # the app's code is `fil`; Tatoeba's code is `tgl`.
-# Headwords are in the first script of the app's entry (Latin). Baybayin is not
-# listed in assets/languages.yaml's `fil` scripts, but the extract tags its
-# Baybayin spellings: they are kept as sourced other-script spellings
-# (filters.script_forms, Unicode script prefix TAGALOG), never converted by guess.
+# Headwords are in the first script of the app's entry (Latin). Latin only
+# (orchestrator, 2026-12-04): assets/languages.yaml lists only `latin` for Filipino,
+# and the owner rule is "every other script of the language entry", so the
+# Baybayin spellings the extract tags are NOT shipped: `filters.script_forms` is
+# removed, `Baybayin` is in `drop_form_tags`, and `forms_in_script` drops any
+# Baybayin form that is left. The script-bearing build is kept on branches
+# dict/fil-config (earlier commit) and dict/fil-pack-withscript.
 schema: 1
 language: "fil"
 name: "Filipino"
@@ -59,7 +62,7 @@ filters:
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
                     "misspelling", "nonstandard", "dialectal"]
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
-                   "inflection-template", "class", "romanization", "canonical"]
+                   "inflection-template", "class", "romanization", "canonical", "Baybayin"]
   forms_in_script: true
   # The verb tables leave template labels and bare affixes in the forms rows
   # (`actor`, `mag-`, `-um-`, `pa- -an`, `invalid affix`, `secondary indirect actor
@@ -70,8 +73,6 @@ filters:
     - "^\\S+- -\\S+$"
     - "^(?:\\w+ )*(?:actor|trigger)$"
     - "^invalid affix$"
-  script_forms:
-    - {tag: "Baybayin", scripts: ["TAGALOG"]}
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -143,7 +144,6 @@ checks:
   - {query: "ngayon", id: "ngayon#adv", via: "h"}
   - {query: "pag-ibig", id: "pag-ibig#noun", via: "h"}
   - {query: "salamat", id: "salamat#intj", via: "h"}
-  - {query: "ᜊᜑᜌ᜔", id: "bahay#noun", via: "h"}
   - {query: "nag-aral", id: "mag-aral#verb", via: "f"}
   - {query: "nag-aaral", id: "mag-aral#verb", via: "f"}
   - {query: "kakain", id: "kumain#verb", via: "f"}
