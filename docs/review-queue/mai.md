@@ -63,8 +63,12 @@ Facets of single cards:
 | mai-0727 | mai-grammar-nouns | word | Using लग for "I have" is composed from the grammar, not found in a source | MAI-wave1b | 2026-12-04 |
 | mai-0689 | mai-grammar-be | word | छल for the plain past and छलाह for a respected man are confirmed; the first-person past is not taught | MAI-wave1b | 2026-12-04 |
 | mai-0758 | mai-grammar-continuous | word | The short form in -इ before रहल comes from a grammar book and Wikipedia, not from speech | MAI-wave1b | 2026-12-04 |
-| mai-0761 | mai-grammar-continuous | word | कए, कऽ or करि for the short form of करब is not settled | MAI-wave1b | 2026-12-04 |
+| mai-0761 | mai-grammar-continuous | word | कए, कऽ or करि for the short form of करब is not settled; the verified facts choose कऽ रहल, but the engine has no reading for the avagraha ऽ, so the card teaches कए रहल | MAI-wave1b | 2026-12-04 |
 | mai-0655 | mai-grammar-classifiers | meaning | गोट and गोटे are both seen; confirm which counts people | MAI-wave1b | 2026-12-04 |
 | mai-0656 | mai-grammar-classifiers | meaning | Seen once after a number in Wikipedia; confirm the use | MAI-wave1b | 2026-12-04 |
 | mai-0600 | mai-script-letters | ipa | The engine reads श and ष as s; confirm for standard Maithili | MAI-wave1b | 2026-12-04 |
 | mai-0052 | mai-pronouns | meaning | ओ is often written for both plain and respectful that; confirm the levels | MAI-wave1b | 2026-12-04 |
+| mai-0073 | mai-family | word | छथि is used for my brother, who may be younger than the speaker; confirm अछि or छथि for siblings and a wife | MAI-wave1 | 2026-12-04 |
+| mai-0074 | mai-family | word | छथि is used for my sister, who may be younger than the speaker; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
+| mai-0086 | mai-family | word | छथि is used for my wife; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
+| mai-0045 | mai-pronouns | word | अहाँकेँ is written joined here but अहाँ केँ apart in the grammar decks; confirm one spelling | MAI-wave1 | 2026-12-04 |
