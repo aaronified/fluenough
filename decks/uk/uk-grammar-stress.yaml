@@ -1,0 +1,38 @@
+# Unit 2 grammar topic stress. Sources read: en.wikipedia.org 'Ukrainian phonology' (free, mobile stress; no vowel reduction) and the en.wiktionary.org entries замок and мука (headword stress, senses).
+# The forms keep the acute accent of the Wiktionary headword: without it the two forms of a row would be the same text.
+schema: 1
+id: "uk-grammar-stress"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "last"]
+  entries:
+    - lemma: "за́мок"
+      key: "zamok"
+      reading: "zamok"
+      ipa: "ˈzɑmɔk"
+      forms:
+        "first": "за́мок"
+        "last": "замо́к"
+      readings:
+        "first": "zamok"
+        "last": "zamok"
+      ipas:
+        "first": "ˈzɑmɔk"
+        "last": "zɑˈmɔk"
+    - lemma: "му́ка"
+      key: "muka"
+      reading: "muka"
+      ipa: "ˈmukɑ"
+      forms:
+        "first": "му́ка"
+        "last": "мука́"
+      readings:
+        "first": "muka"
+        "last": "muka"
+      ipas:
+        "first": "ˈmukɑ"
+        "last": "muˈkɑ"

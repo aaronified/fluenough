@@ -329,7 +329,6 @@ Forms (4): আরও হলদে (comparative); সবচেয়ে হলদ
 Source page: https://en.wiktionary.org/wiki/হাঁসী#Bengali
 IPA /ɦãʃi/ [ɦãʃi]
 1. a female duck or goose
-   - [Tatoeba #5619218, tanay] আমি শুনলাম আপনার নাকি সি আই এ তে কিছু বন্ধু আছে। / I hear you have friends in the CIA.
 Forms (2): আঁই (alternative); আই (alternative)
 
 ## 47. হাড়কিপটা (adj)

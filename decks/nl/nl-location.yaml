@@ -1,0 +1,327 @@
+schema: 1
+id: "nl-location"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2300"
+    target: "plaats"
+    ipa: "plaːts"
+    phonetic: "[plaːts]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "plaatsen" }]
+    examples:
+      - { target: "Dit is een rustige plaats.", ipa: "dɪt ɪs ən ˈrʏstəɣə plaːts", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "rustige", base: "rustig" }, { word: "plaats", base: "plaats" }] }
+      - { target: "Het huis is op een rustige plaats.", ipa: "ɦɛt ɦœys ɪs ɔp ən ˈrʏstəɣə plaːts", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "op", base: "op" }, { word: "een", base: "een" }, { word: "rustige", base: "rustig" }, { word: "plaats", base: "plaats" }] }
+  - id: "nl-2301"
+    target: "stad"
+    ipa: "stɑt"
+    phonetic: "[stɑt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "steden" }]
+    examples:
+      - { target: "De stad is groot.", ipa: "də stɑt ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "stad", base: "stad" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn oom woont in de stad.", ipa: "mɛin oːm ʋoːnt ɪn də stɑt", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "woont", base: "wonen" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "stad", base: "stad" }] }
+  - id: "nl-2302"
+    target: "dorp"
+    ipa: "dɔrp"
+    phonetic: "[dɔrp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dorpen" }]
+    examples:
+      - { target: "Het dorp is klein.", ipa: "ɦɛt dɔrp ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "dorp", base: "dorp" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik woon in het dorp.", ipa: "ɪk ʋoːn ɪn ɦɛt dɔrp", bases: [{ word: "Ik", base: "ik" }, { word: "woon", base: "wonen" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "dorp", base: "dorp" }] }
+  - id: "nl-2303"
+    target: "land"
+    ipa: "lɑnt"
+    phonetic: "[lɑnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "landen" }]
+    examples:
+      - { target: "Het land is groot.", ipa: "ɦɛt lɑnt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "land", base: "land" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn oom woont in dat land.", ipa: "mɛin oːm ʋoːnt ɪn dɑt lɑnt", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "woont", base: "wonen" }, { word: "in", base: "in" }, { word: "dat", base: "dat" }, { word: "land", base: "land" }] }
+  - id: "nl-2304"
+    target: "straat"
+    ipa: "straːt"
+    phonetic: "[straːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "straten" }]
+    examples:
+      - { target: "De straat is lang.", ipa: "də straːt ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "straat", base: "straat" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Mijn vriend woont in de straat.", ipa: "mɛin vrint ʋoːnt ɪn də straːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "vriend", base: "vriend" }, { word: "woont", base: "wonen" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "straat", base: "straat" }] }
+  - id: "nl-2305"
+    target: "hoek"
+    ipa: "ɦuk"
+    phonetic: "[ɦuk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoeken" }]
+    examples:
+      - { target: "Het huis is op de hoek.", ipa: "ɦɛt ɦœys ɪs ɔp də ɦuk", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "hoek", base: "hoek" }] }
+      - { target: "Mijn oom woont om de hoek.", ipa: "mɛin oːm ʋoːnt ɔm də ɦuk", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "woont", base: "wonen" }, { word: "om", base: "om" }, { word: "de", base: "de" }, { word: "hoek", base: "hoek" }] }
+  - id: "nl-2306"
+    target: "midden"
+    ipa: "ˈmɪdən"
+    phonetic: "[ˈmɪdən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "middens" }]
+    examples:
+      - { target: "Het huis is in het midden.", ipa: "ɦɛt ɦœys ɪs ɪn ɦɛt ˈmɪdən", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "midden", base: "midden" }] }
+      - { target: "Het kind staat in het midden.", ipa: "ɦɛt kɪnt staːt ɪn ɦɛt ˈmɪdən", bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "staat", base: "staan" }, { word: "in", base: "in" }, { word: "midden", base: "midden" }] }
+  - id: "nl-2307"
+    target: "binnen"
+    ipa: "ˈbɪnən"
+    phonetic: "[ˈbɪnən]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Mijn zus is binnen.", ipa: "mɛin zʏs ɪs ˈbɪnən", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "is", base: "zijn" }, { word: "binnen", base: "binnen" }] }
+      - { target: "De honden zijn binnen.", ipa: "də ˈɦɔndən zɛin ˈbɪnən", bases: [{ word: "De", base: "de" }, { word: "honden", base: "hond" }, { word: "zijn", base: "zijn" }, { word: "binnen", base: "binnen" }] }
+  - id: "nl-2308"
+    target: "boven"
+    ipa: "ˈboːvən"
+    phonetic: "[ˈboʊvən]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kind is boven.", ipa: "ɦɛt kɪnt ɪs ˈboːvən", bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "boven", base: "boven" }] }
+      - { target: "Mijn oma woont boven.", ipa: "mɛin ˈoːmaː ʋoːnt ˈboːvən", bases: [{ word: "Mijn", base: "mijn" }, { word: "oma", base: "oma" }, { word: "woont", base: "wonen" }, { word: "boven", base: "boven" }] }
+  - id: "nl-2309"
+    target: "onder"
+    ipa: "ˈɔndər"
+    phonetic: "[ˈɔndər]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Mijn oma woont onder mij.", ipa: "mɛin ˈoːmaː ʋoːnt ˈɔndər mɛi", bases: [{ word: "Mijn", base: "mijn" }, { word: "oma", base: "oma" }, { word: "woont", base: "wonen" }, { word: "onder", base: "onder" }, { word: "mij", base: "mij" }] }
+      - { target: "Wij wonen onder mijn oma.", ipa: "ʋɛi ˈʋoːnən ˈɔndər mɛin ˈoːmaː", bases: [{ word: "Wij", base: "wij" }, { word: "wonen", base: "wonen" }, { word: "onder", base: "onder" }, { word: "mijn", base: "mijn" }, { word: "oma", base: "oma" }] }
+  - id: "nl-2310"
+    target: "naast"
+    ipa: "naːst"
+    phonetic: "[naːst]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Mijn vader is naast mij.", ipa: "mɛin ˈvaːdər ɪs naːst mɛi", bases: [{ word: "Mijn", base: "mijn" }, { word: "vader", base: "vader" }, { word: "is", base: "zijn" }, { word: "naast", base: "naast" }, { word: "mij", base: "mij" }] }
+      - { target: "Mijn zus woont naast mij.", ipa: "mɛin zʏs ʋoːnt naːst mɛi", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "woont", base: "wonen" }, { word: "naast", base: "naast" }, { word: "mij", base: "mij" }] }
+  - id: "nl-2311"
+    target: "tegenover"
+    ipa: "ˈteːɣənoːvər"
+    phonetic: "[ˈteɪɣənoːvər]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Mijn oom woont tegenover mijn oma.", ipa: "mɛin oːm ʋoːnt ˈteːɣənoːvər mɛin ˈoːmaː", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "woont", base: "wonen" }, { word: "tegenover", base: "tegenover" }, { word: "oma", base: "oma" }] }
+      - { target: "Het huis is tegenover het water.", ipa: "ɦɛt ɦœys ɪs ˈteːɣənoːvər ɦɛt ˈʋaːtər", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "tegenover", base: "tegenover" }, { word: "water", base: "water" }] }
+  - id: "nl-2312"
+    target: "achter"
+    ipa: "ˈɑxtər"
+    phonetic: "[ˈɑxtər]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kind is achter het huis.", ipa: "ɦɛt kɪnt ɪs ˈɑxtər ɦɛt ɦœys", bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "achter", base: "achter" }, { word: "huis", base: "huis" }] }
+      - { target: "De honden zijn achter het huis.", ipa: "də ˈɦɔndən zɛin ˈɑxtər ɦɛt ɦœys", bases: [{ word: "De", base: "de" }, { word: "honden", base: "hond" }, { word: "zijn", base: "zijn" }, { word: "achter", base: "achter" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+  - id: "nl-2313"
+    target: "tussen"
+    ipa: "ˈtʏsən"
+    phonetic: "[ˈtʏsən]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kind staat tussen mijn vader en mijn moeder.", ipa: "ɦɛt kɪnt staːt ˈtʏsən mɛin ˈvaːdər ɛn mɛin ˈmudər", bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "staat", base: "staan" }, { word: "tussen", base: "tussen" }, { word: "mijn", base: "mijn" }, { word: "vader", base: "vader" }, { word: "en", base: "en" }, { word: "moeder", base: "moeder" }] }
+      - { target: "Het huis staat tussen de stad en het dorp.", ipa: "ɦɛt ɦœys staːt ˈtʏsən də stɑt ɛn ɦɛt dɔrp", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "staat", base: "staan" }, { word: "tussen", base: "tussen" }, { word: "de", base: "de" }, { word: "stad", base: "stad" }, { word: "en", base: "en" }, { word: "dorp", base: "dorp" }] }
+  - id: "nl-2314"
+    target: "dichtbij"
+    ipa: "ˈdɪxtbɛi"
+    phonetic: "[ˈdɪxtbɛɪ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Mijn zus woont dichtbij.", ipa: "mɛin zʏs ʋoːnt ˈdɪxtbɛi", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "woont", base: "wonen" }, { word: "dichtbij", base: "dichtbij" }] }
+      - { target: "Het huis is dichtbij.", ipa: "ɦɛt ɦœys ɪs ˈdɪxtbɛi", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "dichtbij", base: "dichtbij" }] }
+  - id: "nl-2315"
+    target: "ver"
+    ipa: "vɛr"
+    phonetic: "[vɛr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het dorp is ver.", ipa: "ɦɛt dɔrp ɪs vɛr", bases: [{ word: "Het", base: "het" }, { word: "dorp", base: "dorp" }, { word: "is", base: "zijn" }, { word: "ver", base: "ver" }] }
+      - { target: "Mijn oom woont ver.", ipa: "mɛin oːm ʋoːnt vɛr", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "woont", base: "wonen" }, { word: "ver", base: "ver" }] }
+  - id: "nl-2316"
+    target: "aan"
+    ipa: "aːn"
+    phonetic: "[aːn]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het huis staat aan de straat.", ipa: "ɦɛt ɦœys staːt aːn də straːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "staat", base: "staan" }, { word: "aan", base: "aan" }, { word: "de", base: "de" }, { word: "straat", base: "straat" }] }
+      - { target: "Ik geef het aan hem.", ipa: "ɪk ɣeːf ɦɛt aːn ɦɛm", bases: [{ word: "Ik", base: "ik" }, { word: "geef", base: "geven" }, { word: "het", base: "het" }, { word: "aan", base: "aan" }, { word: "hem", base: "hem" }] }
+  - id: "nl-2317"
+    target: "bij"
+    ipa: "bɛi"
+    phonetic: "[bɛɪ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "homograph", ref: "nl-3718" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben bij mijn oma.", ipa: "ɪk bɛn bɛi mɛin ˈoːmaː", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "bij", base: "bij" }, { word: "mijn", base: "mijn" }, { word: "oma", base: "oma" }] }
+      - { target: "Mijn oom woont bij mij.", ipa: "mɛin oːm ʋoːnt bɛi mɛi", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "woont", base: "wonen" }, { word: "bij", base: "bij" }, { word: "mij", base: "mij" }] }
+  - id: "nl-2318"
+    target: "uit"
+    ipa: "œyt"
+    phonetic: "[œʏt]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij komt uit het huis.", ipa: "ɦɛi kɔmt œyt ɦɛt ɦœys", bases: [{ word: "Hij", base: "hij" }, { word: "komt", base: "komen" }, { word: "uit", base: "uit" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "Ik kom uit de stad.", ipa: "ɪk kɔm œyt də stɑt", bases: [{ word: "Ik", base: "ik" }, { word: "kom", base: "komen" }, { word: "uit", base: "uit" }, { word: "de", base: "de" }, { word: "stad", base: "stad" }] }
+  - id: "nl-2319"
+    target: "door"
+    ipa: "doːr"
+    phonetic: "[dʊːr]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij loopt door het dorp.", ipa: "ɦɛi loːpt doːr ɦɛt dɔrp", bases: [{ word: "Hij", base: "hij" }, { word: "loopt", base: "lopen" }, { word: "door", base: "door" }, { word: "het", base: "het" }, { word: "dorp", base: "dorp" }] }
+      - { target: "Wij lopen door de stad.", ipa: "ʋɛi ˈloːpən doːr də stɑt", bases: [{ word: "Wij", base: "wij" }, { word: "lopen", base: "lopen" }, { word: "door", base: "door" }, { word: "de", base: "de" }, { word: "stad", base: "stad" }] }
+  - id: "nl-2320"
+    target: "tegen"
+    ipa: "ˈteːɣən"
+    phonetic: "[ˈteɪɣən]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik praat tegen hem.", ipa: "ɪk praːt ˈteːɣən ɦɛm", bases: [{ word: "Ik", base: "ik" }, { word: "praat", base: "praten" }, { word: "tegen", base: "tegen" }, { word: "hem", base: "hem" }] }
+      - { target: "Ik ben tegen.", ipa: "ɪk bɛn ˈteːɣən", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "tegen", base: "tegen" }] }
+  - id: "nl-2321"
+    target: "om"
+    ipa: "ɔm"
+    phonetic: "[ɔm]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het huis is om de hoek.", ipa: "ɦɛt ɦœys ɪs ɔm də ɦuk", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "om", base: "om" }, { word: "de", base: "de" }, { word: "hoek", base: "hoek" }] }
+      - { target: "Ik eet om twaalf uur.", ipa: "ɪk eːt ɔm tʋaːlf yr", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "om", base: "om" }, { word: "twaalf", base: "twaalf" }, { word: "uur", base: "uur" }] }
+  - id: "nl-2322"
+    target: "op"
+    ipa: "ɔp"
+    phonetic: "[ɔp]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het huis staat op de hoek.", ipa: "ɦɛt ɦœys staːt ɔp də ɦuk", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "staat", base: "staan" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "hoek", base: "hoek" }] }
+      - { target: "Het water is op.", ipa: "ɦɛt ˈʋaːtər ɪs ɔp", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "op", base: "op" }] }
+  - id: "nl-2323"
+    target: "over"
+    ipa: "ˈoːvər"
+    phonetic: "[ˈoʊvər]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wij praten over het huis.", ipa: "ʋɛi ˈpraːtən ˈoːvər ɦɛt ɦœys", bases: [{ word: "Wij", base: "wij" }, { word: "praten", base: "praten" }, { word: "over", base: "over" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "Hij loopt over de straat.", ipa: "ɦɛi loːpt ˈoːvər də straːt", bases: [{ word: "Hij", base: "hij" }, { word: "loopt", base: "lopen" }, { word: "over", base: "over" }, { word: "de", base: "de" }, { word: "straat", base: "straat" }] }
+  - id: "nl-2324"
+    target: "rond"
+    ipa: "rɔnt"
+    phonetic: "[rɔnt]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij loopt rond het huis.", ipa: "ɦɛi loːpt rɔnt ɦɛt ɦœys", bases: [{ word: "Hij", base: "hij" }, { word: "loopt", base: "lopen" }, { word: "rond", base: "rond" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "Ik loop rond de stad.", ipa: "ɪk loːp rɔnt də stɑt", bases: [{ word: "Ik", base: "ik" }, { word: "loop", base: "lopen" }, { word: "rond", base: "rond" }, { word: "de", base: "de" }, { word: "stad", base: "stad" }] }
+  - id: "nl-2325"
+    kind: "set"
+    members: [{ ref: "nl-2316" }, { ref: "nl-2317" }, { ref: "nl-2318" }, { ref: "nl-2319" }, { ref: "nl-2320" }, { ref: "nl-2321" }, { ref: "nl-2322" }, { ref: "nl-2323" }, { ref: "nl-2324" }, { ref: "nl-2310" }, { ref: "nl-2311" }, { ref: "nl-2312" }, { ref: "nl-2313" }]

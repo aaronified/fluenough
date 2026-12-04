@@ -1,0 +1,106 @@
+schema: 1
+id: "uk-market"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2420"
+    target: "ринок"
+    reading: "rynok"
+    ipa: "ˈrɪnɔk"
+    phonetic: "[ˈɾɪ̞n̪ok]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це ринок.", reading: "Tse rynok.", ipa: "tsɛ ˈrɪnɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ринок", base: "ринок", reading: "rynok" }] }
+  - id: "uk-2422"
+    target: "покупець"
+    reading: "pokupets"
+    ipa: "pɔkuˈpɛtsʲ"
+    phonetic: "[pokʊˈpɛt̪s̪ʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це покупець.", reading: "Tse pokupets.", ipa: "tsɛ pɔkuˈpɛtsʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "покупець", base: "покупець", reading: "pokupets" }] }
+  - id: "uk-2423"
+    target: "товар"
+    reading: "tovar"
+    ipa: "tɔˈʋɑr"
+    phonetic: "[t̪oˈʋɑɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це товар.", reading: "Tse tovar.", ipa: "tsɛ tɔˈʋɑr", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "товар", base: "товар", reading: "tovar" }] }
+  - id: "uk-2424"
+    target: "гроші"
+    reading: "hroshi"
+    ipa: "ˈɦrɔʃi"
+    phonetic: "[ˈɦɾɔʃi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2425"
+    target: "готівка"
+    reading: "hotivka"
+    ipa: "ɦɔˈtʲiʋkɑ"
+    phonetic: "[ɦoˈtʲiwkɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це готівка.", reading: "Tse hotivka.", ipa: "tsɛ ɦɔˈtʲiʋkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "готівка", base: "готівка", reading: "hotivka" }] }
+  - id: "uk-2426"
+    target: "картка"
+    reading: "kartka"
+    ipa: "ˈkɑrtkɑ"
+    phonetic: "[ˈkɑɾt̪kɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це картка.", reading: "Tse kartka.", ipa: "tsɛ ˈkɑrtkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "картка", base: "картка", reading: "kartka" }] }
+  - id: "uk-2428"
+    target: "продавати"
+    reading: "prodavaty"
+    ipa: "prɔdɑˈʋɑtɪ"
+    phonetic: "[pɾod̪ɐˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2429"
+    target: "торгівля"
+    reading: "torhivlia"
+    ipa: "tɔrˈɦʲiʋlʲɑ"
+    phonetic: "[t̪oɾˈɦʲiwlʲɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

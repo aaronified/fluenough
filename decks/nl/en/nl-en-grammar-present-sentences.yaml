@@ -1,0 +1,249 @@
+schema: 1
+id: "nl-en-grammar-present-sentences"
+kind: "layer"
+core: "nl-grammar-present-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present tense in sentences"
+license: "CC-BY-SA-4.0"
+description: "Twenty-one short sentences with the present tense. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-4400":
+    native: "She lives here."
+    notes:
+      "n1": "Zij, she, takes the stem and -t: zij woont, from wonen."
+    bases:
+      "Zij": "she; they"
+      "woont": "to live"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Woon is the ik form; zij takes woont." }
+      "c2": { why: "Wonen is the infinitive and goes with wij." }
+  "nl-4401":
+    native: "You live here."
+    notes:
+      "n1": "Jij takes the stem and -t: jij woont."
+    bases:
+      "Jij": "you"
+      "woont": "to live"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Woon is the ik form; jij takes woont." }
+      "c2": { why: "Wonen goes with wij, jullie and zij." }
+  "nl-4402":
+    native: "Do you work here?"
+    notes:
+      "n1": "When the verb comes before jij the -t is dropped: werk jij, not werkt jij."
+    bases:
+      "Werk": "to work"
+      "jij": "you"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Werkt is used when jij comes before the verb." }
+      "c2": { why: "Werken goes with wij, jullie and zij." }
+  "nl-4403":
+    native: "He works now."
+    notes:
+      "n1": "Hij takes the stem and -t: werk becomes werkt."
+    bases:
+      "Hij": "he"
+      "werkt": "to work"
+      "nu": "now"
+    confusables:
+      "c1": { why: "Werk is the ik form; hij takes werkt." }
+      "c2": { why: "Werken is the infinitive and goes with wij." }
+  "nl-4404":
+    native: "We work at home."
+    notes:
+      "n1": "Wij takes the infinitive: wij werken."
+    bases:
+      "Wij": "we"
+      "werken": "to work"
+      "thuis": "at home"
+    confusables:
+      "c1": { why: "Werkt goes with jij and hij; wij takes werken." }
+      "c2": { why: "Werk is the ik form." }
+  "nl-4405":
+    native: "Where do you work?"
+    notes:
+      "n1": "With the verb before jij there is no -t: werk jij."
+    bases:
+      "Waar": "where"
+      "werk": "to work"
+      "jij": "you"
+    confusables:
+      "c1": { why: "Werkt is used when jij comes before the verb." }
+      "c2": { why: "Werken goes with wij." }
+  "nl-4406":
+    native: "I wait here."
+    notes:
+      "n1": "Wacht is the stem of wachten and ends in t already; it is the ik form."
+    bases:
+      "Ik": "I"
+      "wacht": "to wait"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Wachten is the infinitive and goes with wij." }
+      "c2": { why: "Zit is from zitten, to sit, not to wait." }
+  "nl-4407":
+    native: "You wait here."
+    notes:
+      "n1": "The stem wacht already ends in t, so jij takes no second t: jij wacht."
+    bases:
+      "Jij": "you"
+      "wacht": "to wait"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Wachten goes with wij, jullie and zij." }
+      "c2": { why: "Zit is from zitten, to sit, not to wait." }
+  "nl-4408":
+    native: "He sits here."
+    notes:
+      "n1": "The stem zit ends in t already: hij zit, with no second t."
+    bases:
+      "Hij": "he"
+      "zit": "to sit"
+      "hier": "here"
+    confusables:
+      "c1": { why: "Zitten is the infinitive and goes with wij." }
+      "c2": { why: "Wacht is from wachten, to wait, not to sit." }
+  "nl-4409":
+    native: "I read now."
+    notes:
+      "n1": "Lezen becomes lees: the long vowel e is written double in the closed syllable."
+    bases:
+      "Ik": "I"
+      "lees": "to read"
+      "nu": "now"
+    confusables:
+      "c1": { why: "Lezen is the infinitive and goes with wij." }
+      "c2": { why: "Leest goes with jij and hij; ik takes lees." }
+  "nl-4410":
+    native: "I make it."
+    notes:
+      "n1": "Maken becomes maak: the long a is written double in the closed syllable."
+    bases:
+      "Ik": "I"
+      "maak": "to make"
+      "het": "the; it"
+    confusables:
+      "c1": { why: "Maken is the infinitive and goes with wij." }
+      "c2": { why: "Maakt goes with jij and hij." }
+  "nl-4411":
+    native: "I listen to him."
+    notes:
+      "n1": "Luisteren drops -en: ik luister. Luisteren goes with naar: luisteren naar."
+    bases:
+      "Ik": "I"
+      "luister": "to listen"
+      "naar": "to"
+      "hem": "him"
+    confusables:
+      "c1": { why: "Luistert goes with jij and hij." }
+      "c2": { why: "Luisteren is the infinitive and goes with wij." }
+  "nl-4412":
+    native: "He thinks that I live here."
+    notes:
+      "n1": "Hij takes -t: denkt. In the clause after dat the verb goes last: dat ik hier woon."
+    bases:
+      "Hij": "he"
+      "denkt": "to think"
+      "dat": "that"
+      "ik": "I"
+      "hier": "here"
+      "woon": "to live"
+    confusables:
+      "c1": { why: "Denk is the ik form; hij takes denkt." }
+      "c2": { why: "Denken is the infinitive and goes with wij." }
+  "nl-4413":
+    native: "We look at the child."
+    notes:
+      "n1": "Wij takes the infinitive: wij kijken. Kijken goes with naar."
+    bases:
+      "Wij": "we"
+      "kijken": "to look"
+      "naar": "to"
+      "het": "the; it"
+      "kind": "child"
+    confusables:
+      "c1": { why: "Kijkt goes with jij and hij." }
+      "c2": { why: "Kijk is the ik form." }
+  "nl-4414":
+    native: "I am going home."
+    notes:
+      "n1": "Gaan is irregular: ik ga, jij gaat, hij gaat, wij gaan."
+    bases:
+      "Ik": "I"
+      "ga": "to go"
+      "naar": "to"
+      "huis": "house"
+    confusables:
+      "c1": { why: "Gaat goes with jij and hij; ik takes ga." }
+      "c2": { why: "Gaan is the infinitive and goes with wij." }
+  "nl-4415":
+    native: "Are you going home?"
+    notes:
+      "n1": "With the verb before jij there is no -t: ga jij, not gaat jij."
+    bases:
+      "Ga": "to go"
+      "jij": "you"
+      "naar": "to"
+      "huis": "house"
+    confusables:
+      "c1": { why: "Gaat is used when jij comes before the verb." }
+      "c2": { why: "Gaan goes with wij, jullie and zij." }
+  "nl-4416":
+    native: "What are you doing?"
+    notes:
+      "n1": "Doen is irregular: ik doe, jij doet, wij doen. With the verb before jij there is no -t: doe jij."
+    bases:
+      "Wat": "what"
+      "doe": "to do"
+      "jij": "you"
+    confusables:
+      "c1": { why: "Doet is used when jij comes before the verb." }
+      "c2": { why: "Doen is the infinitive and goes with wij." }
+  "nl-4417":
+    native: "She is coming tomorrow."
+    notes:
+      "n1": "Komen is regular in the present: stem kom, then -t: zij komt. It is among the irregular verbs here because its past tense, kwam, is irregular."
+    bases:
+      "Zij": "she; they"
+      "komt": "to come"
+      "morgen": "tomorrow"
+    confusables:
+      "c1": { why: "Kom is the ik form; zij takes komt." }
+      "c2": { why: "Komen is the infinitive and goes with wij." }
+  "nl-4418":
+    native: "I can wait here."
+    notes:
+      "n1": "Kunnen is irregular: ik kan. The second verb, wachten, is the infinitive at the end."
+    bases:
+      "Ik": "I"
+      "kan": "can; to be able to"
+      "hier": "here"
+      "wachten": "to wait"
+    confusables:
+      "c1": { why: "Kunt goes with jij; ik takes kan." }
+      "c2": { why: "Kunnen is the infinitive and goes with wij." }
+  "nl-4419":
+    native: "What do you want?"
+    notes:
+      "n1": "Willen is irregular: ik wil, jij wilt, hij wil, but after jij at the start of a question it is wil jij."
+    bases:
+      "Wat": "what"
+      "wil": "to want"
+      "jij": "you"
+    confusables:
+      "c1": { why: "Wilt is used when jij comes before the verb." }
+      "c2": { why: "Willen is the infinitive and goes with wij." }
+  "nl-4420":
+    native: "We want water."
+    notes:
+      "n1": "Wij takes the infinitive: wij willen."
+    bases:
+      "Wij": "we"
+      "willen": "to want"
+      "water": "water"
+    confusables:
+      "c1": { why: "Wil goes with ik and hij; wij takes willen." }
+      "c2": { why: "Wilt goes with jij." }

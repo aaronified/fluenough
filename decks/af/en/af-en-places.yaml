@@ -1,0 +1,821 @@
+schema: 1
+id: "af-en-places"
+kind: "layer"
+core: "af-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places"
+license: "CC-BY-SA-4.0"
+description: "Places: town and city, country and world, school, church, hospital, police station, restaurant, library, park, garden, beach, sea, mountain, forest, river, farm, rooms of the house and more. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2701":
+    native: "city"
+    notes:
+      "n1": "Stad is 'city'. Its plural is stede, with a different vowel from the singular. The d at the end is said as t."
+    forms: { "pl": "plural" }
+    examples:
+      "Die stad is groot.":
+        native: "The city is big."
+        bases:
+          "Die": "the"
+          "stad": "city"
+          "is": "is"
+          "groot": "big"
+      "Ek bly in die stad.":
+        native: "I live in the city."
+        bases:
+          "Ek": "I"
+          "bly": "to live (somewhere); to stay"
+          "in": "in"
+          "die": "the"
+          "stad": "city"
+  "af-2702":
+    native: "town; village"
+    notes:
+      "n1": "Dorp is 'town' or 'village'. Its plural is dorpe and its small form is dorpie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons bly in 'n dorp.":
+        native: "We live in a town."
+        bases:
+          "Ons": "we"
+          "bly": "to live (somewhere); to stay"
+          "in": "in"
+          "n": "a"
+          "dorp": "town; village"
+      "Die dorp is klein.":
+        native: "The town is small."
+        bases:
+          "Die": "the"
+          "dorp": "town; village"
+          "is": "is"
+          "klein": "small"
+  "af-2703":
+    native: "capital city"
+    notes:
+      "n1": "Hoofstad is 'capital city', made of hoof (head) and stad (city). Its plural is hoofstede."
+    forms: { "pl": "plural" }
+    examples:
+      "Die hoofstad is groot.":
+        native: "The capital is big."
+        bases:
+          "Die": "the"
+          "hoofstad": "capital city"
+          "is": "is"
+          "groot": "big"
+      "Waar is die hoofstad?":
+        native: "Where is the capital?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "hoofstad": "capital city"
+  "af-2704":
+    native: "country"
+    notes:
+      "n1": "Land is 'country' or 'nation'. Its plural is lande. The d at the end is said as t."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons land is groot.":
+        native: "Our country is big."
+        bases:
+          "Ons": "we"
+          "land": "country"
+          "is": "is"
+          "groot": "big"
+      "Dit is my land.":
+        native: "This is my country."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "my": "my; me"
+          "land": "country"
+  "af-2705":
+    native: "world"
+    notes:
+      "n1": "Wêreld is 'world'. Its plural is wêrelde. The ê is a long vowel, like the e of 'bed' held longer."
+    forms: { "pl": "plural" }
+    examples:
+      "Die wêreld is groot.":
+        native: "The world is big."
+        bases:
+          "Die": "the"
+          "wêreld": "world"
+          "is": "is"
+          "groot": "big"
+      "Ek sien die wêreld.":
+        native: "I see the world."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "wêreld": "world"
+  "af-2706":
+    native: "place; spot"
+    notes:
+      "n1": "Plek is 'place' or 'spot'. Its plural is plekke, with the k doubled."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is 'n lekker plek.":
+        native: "It is a nice place."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "n": "a"
+          "lekker": "nice; good; tasty"
+          "plek": "place; spot"
+      "Hier is die plek.":
+        native: "Here is the place."
+        bases:
+          "Hier": "here"
+          "is": "is"
+          "die": "the"
+          "plek": "place; spot"
+  "af-2707":
+    native: "school"
+    notes:
+      "n1": "Skool is 'school'. Its plural is skole and its small form is skooltjie. The sk is said as in English 'sky' and the oo is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek gaan na die skool.":
+        native: "I go to school."
+        bases:
+          "Ek": "I"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "skool": "school"
+      "Die kind is by die skool.":
+        native: "The child is at the school."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "is": "is"
+          "by": "at; with"
+          "skool": "school"
+  "af-2708":
+    native: "primary school"
+    notes:
+      "n1": "Laerskool is 'primary school', made of laer (lower) and skool (school). Its plural is laerskole."
+    forms: { "pl": "plural" }
+    examples:
+      "My seun gaan na die laerskool.":
+        native: "My son goes to primary school."
+        bases:
+          "My": "my; me"
+          "seun": "son"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "laerskool": "primary school"
+      "Die laerskool is klein.":
+        native: "The primary school is small."
+        bases:
+          "Die": "the"
+          "laerskool": "primary school"
+          "is": "is"
+          "klein": "small"
+  "af-2709":
+    native: "university"
+    notes:
+      "n1": "Universiteit is 'university'. Its plural is universiteite."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek werk by die universiteit.":
+        native: "I work at the university."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "by": "at; with"
+          "die": "the"
+          "universiteit": "university"
+      "Die universiteit is groot.":
+        native: "The university is big."
+        bases:
+          "Die": "the"
+          "universiteit": "university"
+          "is": "is"
+          "groot": "big"
+  "af-2710":
+    native: "church"
+    notes:
+      "n1": "Kerk is 'church'. Its plural is kerke. The k is said at the start and the end, like English 'kirk'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons gaan na die kerk.":
+        native: "We go to church."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "kerk": "church"
+      "Die kerk is klein.":
+        native: "The church is small."
+        bases:
+          "Die": "the"
+          "kerk": "church"
+          "is": "is"
+          "klein": "small"
+  "af-2711":
+    native: "mosque"
+    notes:
+      "n1": "Moskee is 'mosque'. Its plural is moskeë, with two dots on the last e."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die moskee?":
+        native: "Where is the mosque?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "moskee": "mosque"
+      "Die moskee is groot.":
+        native: "The mosque is big."
+        bases:
+          "Die": "the"
+          "moskee": "mosque"
+          "is": "is"
+          "groot": "big"
+  "af-2712":
+    native: "hospital"
+    notes:
+      "n1": "Hospitaal is 'hospital'. Its plural is hospitale. The aa is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die hospitaal?":
+        native: "Where is the hospital?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "hospitaal": "hospital"
+      "Hy is in die hospitaal.":
+        native: "He is in the hospital."
+        bases:
+          "Hy": "he"
+          "is": "is"
+          "in": "in"
+          "die": "the"
+          "hospitaal": "hospital"
+  "af-2713":
+    native: "pharmacy; chemist"
+    notes:
+      "n1": "Apteek is 'pharmacy' or 'chemist', a shop that sells medicines. Its plural is apteke and its small form is aptekie. The ee is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die apteek?":
+        native: "Where is the pharmacy?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "apteek": "pharmacy; chemist"
+      "Ek is by die apteek.":
+        native: "I am at the pharmacy."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "by": "at; with"
+          "die": "the"
+          "apteek": "pharmacy; chemist"
+  "af-2716":
+    native: "police station"
+    notes:
+      "n1": "Polisiekantoor is 'police station', made of polisie (police) and kantoor (office). Its plural is polisiekantore."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek gaan na die polisiekantoor.":
+        native: "I go to the police station."
+        bases:
+          "Ek": "I"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "polisiekantoor": "police station"
+      "Die polisiekantoor is ver.":
+        native: "The police station is far."
+        bases:
+          "Die": "the"
+          "polisiekantoor": "police station"
+          "is": "is"
+          "ver": "far"
+  "af-2718":
+    native: "restaurant"
+    notes:
+      "n1": "Restaurant is 'restaurant'. Its plural is restaurante, and restaurants is also found. The stress is on the last syllable."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons eet in die restaurant.":
+        native: "We eat in the restaurant."
+        bases:
+          "Ons": "we"
+          "eet": "to eat"
+          "in": "in"
+          "die": "the"
+          "restaurant": "restaurant"
+      "Die restaurant is lekker.":
+        native: "The restaurant is nice."
+        bases:
+          "Die": "the"
+          "restaurant": "restaurant"
+          "is": "is"
+          "lekker": "nice; good; tasty"
+  "af-2719":
+    native: "coffee shop"
+    notes:
+      "n1": "Koffiewinkel is 'coffee shop', made of koffie (coffee) and winkel (shop). Its plural is koffiewinkels."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek drink koffie in die koffiewinkel.":
+        native: "I drink coffee in the coffee shop."
+        bases:
+          "Ek": "I"
+          "drink": "to drink"
+          "koffie": "coffee"
+          "in": "in"
+          "die": "the"
+          "koffiewinkel": "coffee shop"
+      "Die koffiewinkel is hier.":
+        native: "The coffee shop is here."
+        bases:
+          "Die": "the"
+          "koffiewinkel": "coffee shop"
+          "is": "is"
+          "hier": "here"
+  "af-2720":
+    native: "petrol station"
+    notes:
+      "n1": "Vulstasie is 'petrol station' or 'filling station', made of vul (fill) and stasie (station). Its plural is vulstasies."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die vulstasie?":
+        native: "Where is the petrol station?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "vulstasie": "petrol station"
+      "Die vulstasie is naby.":
+        native: "The petrol station is near."
+        bases:
+          "Die": "the"
+          "vulstasie": "petrol station"
+          "is": "is"
+          "naby": "near"
+  "af-2721":
+    native: "museum"
+    notes:
+      "n1": "Museum is 'museum'. Its plural is museums."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons gaan na die museum.":
+        native: "We go to the museum."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "museum": "museum"
+      "Die museum is groot.":
+        native: "The museum is big."
+        bases:
+          "Die": "the"
+          "museum": "museum"
+          "is": "is"
+          "groot": "big"
+  "af-2722":
+    native: "theatre"
+    notes:
+      "n1": "Teater is 'theatre'. Its plural is teaters."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek gaan na die teater.":
+        native: "I go to the theatre."
+        bases:
+          "Ek": "I"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "teater": "theatre"
+      "Die teater is klein.":
+        native: "The theatre is small."
+        bases:
+          "Die": "the"
+          "teater": "theatre"
+          "is": "is"
+          "klein": "small"
+  "af-2723":
+    native: "library"
+    notes:
+      "n1": "Biblioteek is 'library'. Its plural is biblioteke and its small form is bibliotekie. The ee is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek lees in die biblioteek.":
+        native: "I read in the library."
+        bases:
+          "Ek": "I"
+          "lees": "to read"
+          "in": "in"
+          "die": "the"
+          "biblioteek": "library"
+      "Die biblioteek is groot.":
+        native: "The library is big."
+        bases:
+          "Die": "the"
+          "biblioteek": "library"
+          "is": "is"
+          "groot": "big"
+  "af-2724":
+    native: "park"
+    notes:
+      "n1": "Park is 'park'. Its plural is parke and its small form is parkie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind speel in die park.":
+        native: "The child plays in the park."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "speel": "to play"
+          "in": "in"
+          "park": "park"
+      "Die park is groot.":
+        native: "The park is big."
+        bases:
+          "Die": "the"
+          "park": "park"
+          "is": "is"
+          "groot": "big"
+  "af-2725":
+    native: "garden; yard"
+    notes:
+      "n1": "Tuin is 'garden' or 'yard'. Its plural is tuine and its small form is tuintjie. The ui is a rounded vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind speel in die tuin.":
+        native: "The child plays in the garden."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "speel": "to play"
+          "in": "in"
+          "tuin": "garden; yard"
+      "Ons tuin is klein.":
+        native: "Our garden is small."
+        bases:
+          "Ons": "we"
+          "tuin": "garden; yard"
+          "is": "is"
+          "klein": "small"
+  "af-2726":
+    native: "game reserve; wildlife park"
+    notes:
+      "n1": "Wildtuin is a 'game reserve' or 'wildlife park', made of wild (wild) and tuin (garden). Its plural is wildtuine."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons gaan na die wildtuin.":
+        native: "We go to the game reserve."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "wildtuin": "game reserve; wildlife park"
+      "Die wildtuin is groot.":
+        native: "The game reserve is big."
+        bases:
+          "Die": "the"
+          "wildtuin": "game reserve; wildlife park"
+          "is": "is"
+          "groot": "big"
+  "af-2727":
+    native: "beach"
+    notes:
+      "n1": "Strand is 'beach'. Its plural is strande and its small form is strandjie. The d at the end is said as t."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons gaan na die strand.":
+        native: "We go to the beach."
+        bases:
+          "Ons": "we"
+          "gaan": "to go"
+          "na": "to; after"
+          "die": "the"
+          "strand": "beach"
+      "Die strand is groot.":
+        native: "The beach is big."
+        bases:
+          "Die": "the"
+          "strand": "beach"
+          "is": "is"
+          "groot": "big"
+  "af-2728":
+    native: "sea"
+    notes:
+      "n1": "See is 'sea'. Its plural is seë, with two dots on the last e. The ee is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Die see is groot.":
+        native: "The sea is big."
+        bases:
+          "Die": "the"
+          "see": "sea"
+          "is": "is"
+          "groot": "big"
+      "Ek sien die see.":
+        native: "I see the sea."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "see": "sea"
+  "af-2729":
+    native: "ocean"
+    notes:
+      "n1": "Oseaan is 'ocean'. Its plural is oseane."
+    forms: { "pl": "plural" }
+    examples:
+      "Die oseaan is groot.":
+        native: "The ocean is big."
+        bases:
+          "Die": "the"
+          "oseaan": "ocean"
+          "is": "is"
+          "groot": "big"
+      "Ons sien die oseaan.":
+        native: "We see the ocean."
+        bases:
+          "Ons": "we"
+          "sien": "to see"
+          "die": "the"
+          "oseaan": "ocean"
+  "af-2730":
+    native: "mountain"
+    notes:
+      "n1": "Berg is 'mountain'. Its plural is berge and its small form is bergie. The g is said like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die berg is groot.":
+        native: "The mountain is big."
+        bases:
+          "Die": "the"
+          "berg": "mountain"
+          "is": "is"
+          "groot": "big"
+      "Ek sien die berg.":
+        native: "I see the mountain."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "berg": "mountain"
+  "af-2731":
+    native: "forest; bush"
+    notes:
+      "n1": "Bos is 'forest' or 'wood', and also 'bush' or 'bunch'. Its plural is bosse and its small form is bossie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die bos is groot.":
+        native: "The forest is big."
+        bases:
+          "Die": "the"
+          "bos": "forest; bush"
+          "is": "is"
+          "groot": "big"
+      "Ons loop in die bos.":
+        native: "We walk in the forest."
+        bases:
+          "Ons": "we"
+          "loop": "to walk"
+          "in": "in"
+          "die": "the"
+          "bos": "forest; bush"
+  "af-2733":
+    native: "river"
+    notes:
+      "n1": "Rivier is 'river'. Its plural is riviere and its small form is riviertjie. The v is said like English f."
+    forms: { "pl": "plural" }
+    examples:
+      "Die rivier is groot.":
+        native: "The river is big."
+        bases:
+          "Die": "the"
+          "rivier": "river"
+          "is": "is"
+          "groot": "big"
+      "Ek sien die rivier.":
+        native: "I see the river."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "rivier": "river"
+  "af-2734":
+    native: "stream"
+    notes:
+      "n1": "Spruit is 'stream' or 'small river'. Its plural is spruite and its small form is spruitjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die spruit is klein.":
+        native: "The stream is small."
+        bases:
+          "Die": "the"
+          "spruit": "stream"
+          "is": "is"
+          "klein": "small"
+      "Ek sien die spruit.":
+        native: "I see the stream."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "spruit": "stream"
+  "af-2735":
+    native: "island"
+    notes:
+      "n1": "Eiland is 'island'. Its plural is eilande and its small form is eilandjie. The ei is a diphthong."
+    forms: { "pl": "plural" }
+    examples:
+      "Die eiland is klein.":
+        native: "The island is small."
+        bases:
+          "Die": "the"
+          "eiland": "island"
+          "is": "is"
+          "klein": "small"
+      "Ek bly op die eiland.":
+        native: "I live on the island."
+        bases:
+          "Ek": "I"
+          "bly": "to live (somewhere); to stay"
+          "op": "on; up"
+          "die": "the"
+          "eiland": "island"
+  "af-2736":
+    native: "desert"
+    notes:
+      "n1": "Woestyn is 'desert'. Its plural is woestyne. The w is said like English v, the oe like the oo of 'moon' and the y like the i of 'ice'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die woestyn is groot.":
+        native: "The desert is big."
+        bases:
+          "Die": "the"
+          "woestyn": "desert"
+          "is": "is"
+          "groot": "big"
+      "Hier is die woestyn.":
+        native: "Here is the desert."
+        bases:
+          "Hier": "here"
+          "is": "is"
+          "die": "the"
+          "woestyn": "desert"
+  "af-2737":
+    native: "field; open country"
+    notes:
+      "n1": "Veld is 'field' or 'open country', the grass and scrub of the South African countryside. Its plural is velde. The v is said like English f."
+    forms: { "pl": "plural" }
+    examples:
+      "Die veld is groot.":
+        native: "The veld is big."
+        bases:
+          "Die": "the"
+          "veld": "field; open country"
+          "is": "is"
+          "groot": "big"
+      "Ons loop in die veld.":
+        native: "We walk in the veld."
+        bases:
+          "Ons": "we"
+          "loop": "to walk"
+          "in": "in"
+          "die": "the"
+          "veld": "field; open country"
+  "af-2738":
+    native: "farm"
+    notes:
+      "n1": "Plaas is 'farm'. Its plural is plase and its small form is plasie. The aa is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons bly op die plaas.":
+        native: "We live on the farm."
+        bases:
+          "Ons": "we"
+          "bly": "to live (somewhere); to stay"
+          "op": "on; up"
+          "die": "the"
+          "plaas": "farm"
+      "Die plaas is groot.":
+        native: "The farm is big."
+        bases:
+          "Die": "the"
+          "plaas": "farm"
+          "is": "is"
+          "groot": "big"
+  "af-2740":
+    native: "building"
+    notes:
+      "n1": "Gebou is 'building'. Its plural is geboue and its small form is geboutjie. The stress is on the second syllable: ge-BOU."
+    forms: { "pl": "plural" }
+    examples:
+      "Die gebou is groot.":
+        native: "The building is big."
+        bases:
+          "Die": "the"
+          "gebou": "building"
+          "is": "is"
+          "groot": "big"
+      "Dit is 'n groot gebou.":
+        native: "It is a big building."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "n": "a"
+          "groot": "big"
+          "gebou": "building"
+  "af-2741":
+    native: "room"
+    notes:
+      "n1": "Kamer is 'room'. Its plural is kamers and its small form is kamertjie. The a is a long vowel: KAA-mer."
+    forms: { "pl": "plural" }
+    examples:
+      "My kamer is klein.":
+        native: "My room is small."
+        bases:
+          "My": "my; me"
+          "kamer": "room"
+          "is": "is"
+          "klein": "small"
+      "Die kamer is groot.":
+        native: "The room is big."
+        bases:
+          "Die": "the"
+          "kamer": "room"
+          "is": "is"
+          "groot": "big"
+  "af-2742":
+    native: "living room; lounge"
+    notes:
+      "n1": "Sitkamer is 'living room' or 'lounge', made of sit (to sit) and kamer (room). Its plural is sitkamers."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons sit in die sitkamer.":
+        native: "We sit in the living room."
+        bases:
+          "Ons": "we"
+          "sit": "to sit; to put"
+          "in": "in"
+          "die": "the"
+          "sitkamer": "living room; lounge"
+      "Die sitkamer is klein.":
+        native: "The living room is small."
+        bases:
+          "Die": "the"
+          "sitkamer": "living room; lounge"
+          "is": "is"
+          "klein": "small"
+  "af-2743":
+    native: "stoep; veranda"
+    notes:
+      "n1": "Stoep is the raised platform or veranda in front of a house. Its plural is stoepe. English 'stoop' comes from the same word."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons sit op die stoep.":
+        native: "We sit on the stoep."
+        bases:
+          "Ons": "we"
+          "sit": "to sit; to put"
+          "op": "on; up"
+          "die": "the"
+          "stoep": "stoep; veranda"
+      "Die stoep is groot.":
+        native: "The stoep is big."
+        bases:
+          "Die": "the"
+          "stoep": "stoep; veranda"
+          "is": "is"
+          "groot": "big"
+  "af-2744":
+    native: "bank; bench"
+    notes:
+      "n1": "Bank is 'bank' (where money is kept) and also 'bench' or 'couch'. Its plural is banke and its small form is bankie. The nk is said as in English 'bank'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek sit op die bank.":
+        native: "I sit on the bench."
+        bases:
+          "Ek": "I"
+          "sit": "to sit; to put"
+          "op": "on; up"
+          "die": "the"
+          "bank": "bank; bench"
+      "Waar is die bank?":
+        native: "Where is the bank?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "bank": "bank; bench"

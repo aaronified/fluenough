@@ -1,0 +1,122 @@
+schema: 1
+id: "ne-en-location"
+kind: "layer"
+core: "ne-location"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Where things are"
+license: "CC-BY-SA-4.0"
+description: "Nepali postpositions and place words: in, from, until, towards, near, with, for and than. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-2000":
+    native: "in, at, on"
+    notes:
+      "n1": "Follows the noun it marks: घरमा (gharmā), at home."
+    examples:
+      "घरमा पानी छ।":
+        native: "There is water at home."
+        bases:
+          "पानी": "water"
+          "घरमा": "at home"
+          "छ": "is"
+  "ne-2001":
+    native: "from; since"
+    notes:
+      "n1": "From, or since, after a noun."
+  "ne-2002":
+    native: "until; up to"
+    notes:
+      "n1": "Until or up to, after a noun."
+  "ne-2003":
+    native: "towards"
+    notes:
+      "n1": "Towards, after a noun."
+  "ne-2004":
+    native: "near, next to"
+    notes:
+      "n1": "Near or next to, after a noun: घर (ghar) नजिक (najik), near the house."
+    examples:
+      "घर नजिक छ।":
+        native: "It is near the house."
+        bases:
+          "छ": "is"
+          "नजिक": "near"
+          "घर": "house"
+  "ne-2005":
+    native: "place; room, space"
+    notes:
+      "n1": "A place, or room in a space."
+    examples:
+      "यो ठाउँ राम्रो छ।":
+        native: "This place is good."
+        bases:
+          "छ": "is"
+          "ठाउँ": "place"
+          "राम्रो": "good"
+          "यो": "this"
+  "ne-2006":
+    native: "direction"
+    notes:
+      "n1": "A direction."
+  "ne-2007":
+    native: "ground, floor"
+    notes:
+      "n1": "The ground, or a floor of a house. भुइँमा (bhuĩmā) is 'on the floor'."
+    examples:
+      "भुइँमा पानी छ।":
+        native: "There is water on the floor."
+        bases:
+          "पानी": "water"
+          "छ": "is"
+          "भुइँमा": "on the floor"
+  "ne-2008":
+    native: "with"
+    notes:
+      "n1": "With, after a noun: तपाईंसँग (tapāīṁsam̐ga), with you."
+    examples:
+      "तपाईंसँग पानी छ।":
+        native: "You have water."
+        bases:
+          "पानी": "water"
+          "छ": "is"
+          "तपाईंसँग": "with you"
+  "ne-2009":
+    native: "for; for the sake of"
+    notes:
+      "n1": "For, after a noun: तपाईंको (tapāīṁko) लागि (lāgi), for you."
+    examples:
+      "तपाईंको लागि पानी हो।":
+        native: "It is water for you."
+        bases:
+          "पानी": "water"
+          "हो": "is"
+          "लागि": "for"
+          "तपाईंको": "your (honorific)"
+  "ne-2010":
+    native: "to, for; object marker"
+    notes:
+      "n1": "Marks the person or thing that receives, or the object. बच्चालाई (baccālāī) is 'to the child'."
+    examples:
+      "बच्चालाई पानी छ।":
+        native: "The child has water."
+        bases:
+          "बच्चालाई": "to the child"
+          "छ": "is"
+          "पानी": "water"
+  "ne-2011":
+    native: "than; more ... than"
+    notes:
+      "n1": "Used to compare: यो (yo) घर (ghar) त्यो (tyo) भन्दा (bhandā) ठूलो (ṭhūlo) छ (cha), this house is bigger than that."
+    examples:
+      "यो घर त्यो भन्दा ठूलो छ।":
+        native: "This house is bigger than that."
+        bases:
+          "यो": "this"
+          "घर": "house"
+          "छ": "is"
+          "त्यो": "that"
+          "भन्दा": "than"
+          "ठूलो": "big"
+  "ne-2012":
+    native: "by, with; ergative marker"
+    notes:
+      "n1": "Marks the doer of a past tense action with an object, and means 'by' or 'with'."

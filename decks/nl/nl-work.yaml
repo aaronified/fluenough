@@ -1,0 +1,344 @@
+schema: 1
+id: "nl-work"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "work"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2500"
+    target: "werken"
+    ipa: "ˈʋɛrkən"
+    phonetic: "[ˈʋɛrkən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij werkt hier.", ipa: "ɦɛi ʋɛrkt ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "werkt", base: "werken" }, { word: "hier", base: "hier" }] }
+      - { target: "Mijn zus werkt in de stad.", ipa: "mɛin zʏs ʋɛrkt ɪn də stɑt", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "werkt", base: "werken" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "stad", base: "stad" }] }
+  - id: "nl-2501"
+    target: "werk"
+    ipa: "ʋɛrk"
+    phonetic: "[ʋɛrk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "werken" }]
+    examples:
+      - { target: "Het werk is zwaar.", ipa: "ɦɛt ʋɛrk ɪs zʋaːr", bases: [{ word: "Het", base: "het" }, { word: "werk", base: "werk" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Het werk is leuk.", ipa: "ɦɛt ʋɛrk ɪs løːk", bases: [{ word: "Het", base: "het" }, { word: "werk", base: "werk" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
+  - id: "nl-2502"
+    target: "baan"
+    ipa: "baːn"
+    phonetic: "[baːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "banen" }]
+    examples:
+      - { target: "Ik heb een baan.", ipa: "ɪk ɦɛp ən baːn", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "baan", base: "baan" }] }
+      - { target: "De baan is leuk.", ipa: "də baːn ɪs løːk", bases: [{ word: "De", base: "de" }, { word: "baan", base: "baan" }, { word: "is", base: "zijn" }, { word: "leuk", base: "leuk" }] }
+  - id: "nl-2503"
+    target: "kantoor"
+    ipa: "kɑnˈtoːr"
+    phonetic: "[kɑnˈtʊːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kantoren" }]
+    examples:
+      - { target: "Het kantoor is groot.", ipa: "ɦɛt kɑnˈtoːr ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "kantoor", base: "kantoor" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn zus is op kantoor.", ipa: "mɛin zʏs ɪs ɔp kɑnˈtoːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "is", base: "zijn" }, { word: "op", base: "op" }, { word: "kantoor", base: "kantoor" }] }
+  - id: "nl-2504"
+    target: "collega"
+    ipa: "kɔˈleːɣaː"
+    phonetic: "[kɔˈleɪɣaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "collega's" }]
+    examples:
+      - { target: "Mijn collega is vriendelijk.", ipa: "mɛin kɔˈleːɣaː ɪs ˈvrindələk", bases: [{ word: "Mijn", base: "mijn" }, { word: "collega", base: "collega" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }
+      - { target: "Mijn collega's zijn druk.", ipa: "mɛin ˈkɔləɣaːs zɛin drʏk", bases: [{ word: "Mijn", base: "mijn" }, { word: "collega's", base: "collega" }, { word: "zijn", base: "zijn" }, { word: "druk", base: "druk" }] }
+  - id: "nl-2505"
+    target: "chef"
+    ipa: "ʃɛf"
+    phonetic: "[ʃɛf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "chefs" }]
+    examples:
+      - { target: "Mijn chef is boos.", ipa: "mɛin ʃɛf ɪs boːs", bases: [{ word: "Mijn", base: "mijn" }, { word: "chef", base: "chef" }, { word: "is", base: "zijn" }, { word: "boos", base: "boos" }] }
+      - { target: "De chef is hier.", ipa: "də ʃɛf ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "chef", base: "chef" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-2506"
+    target: "baas"
+    ipa: "baːs"
+    phonetic: "[baːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bazen" }]
+    examples:
+      - { target: "Mijn baas is vriendelijk.", ipa: "mɛin baːs ɪs ˈvrindələk", bases: [{ word: "Mijn", base: "mijn" }, { word: "baas", base: "baas" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }
+      - { target: "De baas is hier.", ipa: "də baːs ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "baas", base: "baas" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-2507"
+    target: "bedrijf"
+    ipa: "bəˈdrɛif"
+    phonetic: "[bəˈdrɛɪf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bedrijven" }]
+    examples:
+      - { target: "Het bedrijf is groot.", ipa: "ɦɛt bəˈdrɛif ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "bedrijf", base: "bedrijf" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn zoon werkt in een groot bedrijf.", ipa: "mɛin zoːn ʋɛrkt ɪn ən ɣroːt bəˈdrɛif", bases: [{ word: "Mijn", base: "mijn" }, { word: "zoon", base: "zoon" }, { word: "werkt", base: "werken" }, { word: "in", base: "in" }, { word: "een", base: "een" }, { word: "groot", base: "groot" }, { word: "bedrijf", base: "bedrijf" }] }
+  - id: "nl-2508"
+    target: "vergadering"
+    ipa: "vərˈɣaːdərɪŋ"
+    phonetic: "[vərˈɣaːdərɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vergaderingen" }]
+    examples:
+      - { target: "De vergadering is lang.", ipa: "də vərˈɣaːdərɪŋ ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "vergadering", base: "vergadering" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "De vergadering is om tien uur.", ipa: "də vərˈɣaːdərɪŋ ɪs ɔm tin yr", bases: [{ word: "De", base: "de" }, { word: "vergadering", base: "vergadering" }, { word: "is", base: "zijn" }, { word: "om", base: "om" }, { word: "tien", base: "tien" }, { word: "uur", base: "uur" }] }
+  - id: "nl-2509"
+    target: "salaris"
+    ipa: "saːˈlaːrɪs"
+    phonetic: "[saːˈlaːrɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "salarissen" }]
+    examples:
+      - { target: "Het salaris is hoog.", ipa: "ɦɛt saːˈlaːrɪs ɪs ɦoːx", bases: [{ word: "Het", base: "het" }, { word: "salaris", base: "salaris" }, { word: "is", base: "zijn" }, { word: "hoog", base: "hoog" }] }
+      - { target: "Het salaris is goed.", ipa: "ɦɛt saːˈlaːrɪs ɪs ɣut", bases: [{ word: "Het", base: "het" }, { word: "salaris", base: "salaris" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }
+  - id: "nl-2510"
+    target: "taak"
+    ipa: "taːk"
+    phonetic: "[taːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "taken" }]
+    examples:
+      - { target: "Mijn taak is klein.", ipa: "mɛin taːk ɪs klɛin", bases: [{ word: "Mijn", base: "mijn" }, { word: "taak", base: "taak" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "De taak is moeilijk.", ipa: "də taːk ɪs ˈmuilək", bases: [{ word: "De", base: "de" }, { word: "taak", base: "taak" }, { word: "is", base: "zijn" }, { word: "moeilijk", base: "moeilijk" }] }
+  - id: "nl-2511"
+    target: "project"
+    ipa: "proːˈjɛkt"
+    phonetic: "[proːˈjɛkt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "projecten" }]
+    examples:
+      - { target: "Het project is groot.", ipa: "ɦɛt proːˈjɛkt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "project", base: "project" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het project is nieuw.", ipa: "ɦɛt proːˈjɛkt ɪs niu", bases: [{ word: "Het", base: "het" }, { word: "project", base: "project" }, { word: "is", base: "zijn" }, { word: "nieuw", base: "nieuw" }] }
+  - id: "nl-2512"
+    target: "beroep"
+    ipa: "bəˈrup"
+    phonetic: "[bəˈrup]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "beroepen" }]
+    examples:
+      - { target: "Wat is jouw beroep?", ipa: "ʋɑt ɪs jɑu bəˈrup", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "zijn" }, { word: "jouw", base: "jouw" }, { word: "beroep", base: "beroep" }] }
+      - { target: "Mijn beroep is leraar.", ipa: "mɛin bəˈrup ɪs ˈleːraːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "beroep", base: "beroep" }, { word: "is", base: "zijn" }, { word: "leraar", base: "leraar" }] }
+  - id: "nl-2513"
+    target: "leraar"
+    ipa: "ˈleːraːr"
+    phonetic: "[ˈlɪːraːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "leraren" }]
+    examples:
+      - { target: "De leraar is vriendelijk.", ipa: "də ˈleːraːr ɪs ˈvrindələk", bases: [{ word: "De", base: "de" }, { word: "leraar", base: "leraar" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }
+      - { target: "Mijn zoon is leraar.", ipa: "mɛin zoːn ɪs ˈleːraːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "zoon", base: "zoon" }, { word: "is", base: "zijn" }, { word: "leraar", base: "leraar" }] }
+  - id: "nl-2514"
+    target: "dokter"
+    ipa: "ˈdɔktər"
+    phonetic: "[ˈdɔktər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dokters" }]
+    examples:
+      - { target: "Mijn moeder is dokter.", ipa: "mɛin ˈmudər ɪs ˈdɔktər", bases: [{ word: "Mijn", base: "mijn" }, { word: "moeder", base: "moeder" }, { word: "is", base: "zijn" }, { word: "dokter", base: "dokter" }] }
+      - { target: "De dokter is hier.", ipa: "də ˈdɔktər ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "dokter", base: "dokter" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-2515"
+    target: "verpleegkundige"
+    ipa: "vərˈpleːxkʏndəɣə"
+    phonetic: "[vərˈpleɪxkʏndəɣə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verpleegkundigen" }]
+    examples:
+      - { target: "Mijn zus is verpleegkundige.", ipa: "mɛin zʏs ɪs vərˈpleːxkʏndəɣə", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "is", base: "zijn" }, { word: "verpleegkundige", base: "verpleegkundige" }] }
+      - { target: "De verpleegkundige is druk.", ipa: "də vərˈpleːxkʏndəɣə ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "verpleegkundige", base: "verpleegkundige" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+  - id: "nl-2516"
+    target: "winkelier"
+    ipa: "ʋɪŋkəˈliːr"
+    phonetic: "[ʋɪŋkəˈliːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winkeliers" }]
+    examples:
+      - { target: "Mijn oom is winkelier.", ipa: "mɛin oːm ɪs ʋɪŋkəˈliːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "is", base: "zijn" }, { word: "winkelier", base: "winkelier" }] }
+      - { target: "De winkelier is vriendelijk.", ipa: "də ʋɪŋkəˈliːr ɪs ˈvrindələk", bases: [{ word: "De", base: "de" }, { word: "winkelier", base: "winkelier" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }
+  - id: "nl-2517"
+    target: "kok"
+    ipa: "kɔk"
+    phonetic: "[kɔk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koks" }]
+    examples:
+      - { target: "Mijn vader is kok.", ipa: "mɛin ˈvaːdər ɪs kɔk", bases: [{ word: "Mijn", base: "mijn" }, { word: "vader", base: "vader" }, { word: "is", base: "zijn" }, { word: "kok", base: "kok" }] }
+      - { target: "De kok is druk.", ipa: "də kɔk ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "kok", base: "kok" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+  - id: "nl-2518"
+    target: "chauffeur"
+    ipa: "ʃoːˈføːr"
+    phonetic: "[ʃoːˈfʏːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "chauffeurs" }]
+    examples:
+      - { target: "Mijn oom is chauffeur.", ipa: "mɛin oːm ɪs ʃoːˈføːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "is", base: "zijn" }, { word: "chauffeur", base: "chauffeur" }] }
+      - { target: "De chauffeur is moe.", ipa: "də ʃoːˈføːr ɪs mu", bases: [{ word: "De", base: "de" }, { word: "chauffeur", base: "chauffeur" }, { word: "is", base: "zijn" }, { word: "moe", base: "moe" }] }
+  - id: "nl-2519"
+    target: "agent"
+    ipa: "aːˈɣɛnt"
+    phonetic: "[aːˈɣɛnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "agenten" }]
+    examples:
+      - { target: "Mijn broer is agent.", ipa: "mɛin brur ɪs aːˈɣɛnt", bases: [{ word: "Mijn", base: "mijn" }, { word: "broer", base: "broer" }, { word: "is", base: "zijn" }, { word: "agent", base: "agent" }] }
+      - { target: "De agent is boos.", ipa: "də aːˈɣɛnt ɪs boːs", bases: [{ word: "De", base: "de" }, { word: "agent", base: "agent" }, { word: "is", base: "zijn" }, { word: "boos", base: "boos" }] }
+  - id: "nl-2520"
+    target: "bakker"
+    ipa: "ˈbɑkər"
+    phonetic: "[ˈbɑkər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bakkers" }]
+    examples:
+      - { target: "Mijn vriend is bakker.", ipa: "mɛin vrint ɪs ˈbɑkər", bases: [{ word: "Mijn", base: "mijn" }, { word: "vriend", base: "vriend" }, { word: "is", base: "zijn" }, { word: "bakker", base: "bakker" }] }
+      - { target: "De bakker werkt vroeg.", ipa: "də ˈbɑkər ʋɛrkt vrux", bases: [{ word: "De", base: "de" }, { word: "bakker", base: "bakker" }, { word: "werkt", base: "werken" }, { word: "vroeg", base: "vroeg" }] }
+  - id: "nl-2521"
+    target: "monteur"
+    ipa: "mɔnˈtøːr"
+    phonetic: "[mɔnˈtʏːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "monteurs" }]
+    examples:
+      - { target: "Mijn zoon is monteur.", ipa: "mɛin zoːn ɪs mɔnˈtøːr", bases: [{ word: "Mijn", base: "mijn" }, { word: "zoon", base: "zoon" }, { word: "is", base: "zijn" }, { word: "monteur", base: "monteur" }] }
+      - { target: "De monteur is druk.", ipa: "də mɔnˈtøːr ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "monteur", base: "monteur" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+  - id: "nl-2522"
+    target: "werknemer"
+    ipa: "ˈʋɛrknəmər"
+    phonetic: "[ˈʋɛrknəmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "werknemers" }]
+    examples:
+      - { target: "Mijn zus is werknemer.", ipa: "mɛin zʏs ɪs ˈʋɛrknəmər", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "is", base: "zijn" }, { word: "werknemer", base: "werknemer" }] }
+      - { target: "De werknemer is blij.", ipa: "də ˈʋɛrknəmər ɪs blɛi", bases: [{ word: "De", base: "de" }, { word: "werknemer", base: "werknemer" }, { word: "is", base: "zijn" }, { word: "blij", base: "blij" }] }
+  - id: "nl-2523"
+    target: "werkgever"
+    ipa: "ˈʋɛrkxəvər"
+    phonetic: "[ˈʋɛrkxəvər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["work"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "werkgevers" }]
+    examples:
+      - { target: "Mijn oom is werkgever.", ipa: "mɛin oːm ɪs ˈʋɛrkxəvər", bases: [{ word: "Mijn", base: "mijn" }, { word: "oom", base: "oom" }, { word: "is", base: "zijn" }, { word: "werkgever", base: "werkgever" }] }
+      - { target: "De werkgever is vriendelijk.", ipa: "də ˈʋɛrkxəvər ɪs ˈvrindələk", bases: [{ word: "De", base: "de" }, { word: "werkgever", base: "werkgever" }, { word: "is", base: "zijn" }, { word: "vriendelijk", base: "vriendelijk" }] }

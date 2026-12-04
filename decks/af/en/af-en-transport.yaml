@@ -1,0 +1,217 @@
+schema: 1
+id: "af-en-transport"
+kind: "layer"
+core: "af-transport"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Transport"
+license: "CC-BY-SA-4.0"
+description: "Getting around: bus, train, aeroplane, bicycle, boat, car, a bakkie, the station, the airport, a journey, and the verbs to ride or drive and to fly. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2560":
+    native: "bus"
+    notes:
+      "n1": "Bus is 'bus'. Its plural is busse, with the s doubled to keep the vowel short, and its small form is bussie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die bus is hier.":
+        native: "The bus is here."
+        bases:
+          "Die": "the"
+          "bus": "bus"
+          "is": "is"
+          "hier": "here"
+      "Ek wag vir die bus.":
+        native: "I wait for the bus."
+        bases:
+          "Ek": "I"
+          "wag": "to wait"
+          "vir": "for"
+          "die": "the"
+          "bus": "bus"
+  "af-2561":
+    native: "train"
+    notes:
+      "n1": "Trein is 'train'. Its plural is treine and its small form is treintjie. The ei is a diphthong, said like the ay of 'say' with a flat start."
+    forms: { "pl": "plural" }
+    examples:
+      "Die trein is groot.":
+        native: "The train is big."
+        bases:
+          "Die": "the"
+          "trein": "train"
+          "is": "is"
+          "groot": "big"
+      "Ons wag vir die trein.":
+        native: "We wait for the train."
+        bases:
+          "Ons": "we"
+          "wag": "to wait"
+          "vir": "for"
+          "die": "the"
+          "trein": "train"
+  "af-2562":
+    native: "aeroplane; aircraft"
+    notes:
+      "n1": "Vliegtuig is 'aeroplane', made of vlieg (to fly) and tuig (gear). Its plural is vliegtuie. The v is said like f and the g like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek sien die vliegtuig.":
+        native: "I see the aeroplane."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "vliegtuig": "aeroplane; aircraft"
+      "Die vliegtuig is groot.":
+        native: "The aeroplane is big."
+        bases:
+          "Die": "the"
+          "vliegtuig": "aeroplane; aircraft"
+          "is": "is"
+          "groot": "big"
+  "af-2563":
+    native: "bicycle; bike"
+    notes:
+      "n1": "Fiets is 'bicycle'. Its plural is fietse. The ie is a short i, so it is said fits."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n fiets.":
+        native: "I have a bicycle."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "fiets": "bicycle; bike"
+      "Die kind ry fiets.":
+        native: "The child rides a bicycle."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "ry": "to ride; to drive"
+          "fiets": "bicycle; bike"
+  "af-2564":
+    native: "boat"
+    notes:
+      "n1": "Boot is 'boat'. Its plural is bote, so the oo is written o when the word is longer. The t at the end is said clearly."
+    forms: { "pl": "plural" }
+    examples:
+      "Die boot is klein.":
+        native: "The boat is small."
+        bases:
+          "Die": "the"
+          "boot": "boat"
+          "is": "is"
+          "klein": "small"
+      "Ons is op die boot.":
+        native: "We are on the boat."
+        bases:
+          "Ons": "we"
+          "is": "is"
+          "op": "on; up"
+          "die": "the"
+          "boot": "boat"
+  "af-2565":
+    native: "car; engine"
+    notes:
+      "n1": "Motor is 'car', and also 'engine' or 'motor'. Its plural is motors and its small form is motortjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop 'n motor.":
+        native: "I buy a car."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "motor": "car; engine"
+      "Die motor is groot.":
+        native: "The car is big."
+        bases:
+          "Die": "the"
+          "motor": "car; engine"
+          "is": "is"
+          "groot": "big"
+  "af-2566":
+    native: "bakkie; pick-up truck"
+    notes:
+      "n1": "Bakkie is the South African pick-up truck, a small open-backed van. It is the small form of bak (a tub). Its plural is bakkies."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons het 'n bakkie.":
+        native: "We have a bakkie."
+        bases:
+          "Ons": "we"
+          "het": "have; has"
+          "n": "a"
+          "bakkie": "bakkie; pick-up truck"
+      "Die bakkie is groot.":
+        native: "The bakkie is big."
+        bases:
+          "Die": "the"
+          "bakkie": "bakkie; pick-up truck"
+          "is": "is"
+          "groot": "big"
+  "af-2567":
+    native: "station"
+    notes:
+      "n1": "Stasie is 'station'. Its plural is stasies. The first aa is long: STAA-si."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die stasie?":
+        native: "Where is the station?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "stasie": "station"
+      "Die trein is by die stasie.":
+        native: "The train is at the station."
+        bases:
+          "Die": "the"
+          "trein": "train"
+          "is": "is"
+          "by": "at; with"
+          "stasie": "station"
+  "af-2568":
+    native: "airport"
+    notes:
+      "n1": "Lughawe is 'airport', made of lug (air) and hawe (harbour). Its plural is lughawes or lughawens. The g is said like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Waar is die lughawe?":
+        native: "Where is the airport?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "lughawe": "airport"
+      "Die vliegtuig is by die lughawe.":
+        native: "The aeroplane is at the airport."
+        bases:
+          "Die": "the"
+          "vliegtuig": "aeroplane; aircraft"
+          "is": "is"
+          "by": "at; with"
+          "lughawe": "airport"
+  "af-2569":
+    native: "journey; trip"
+    notes:
+      "n1": "Reis is 'journey' or 'trip'. Its plural is reise and its small form is reisie. The ei is a diphthong."
+    forms: { "pl": "plural" }
+    examples:
+      "Die reis is lekker.":
+        native: "The journey is nice."
+        bases:
+          "Die": "the"
+          "reis": "journey; trip"
+          "is": "is"
+          "lekker": "nice; good; tasty"
+      "Ek is op 'n reis.":
+        native: "I am on a journey."
+        bases:
+          "Ek": "I"
+          "is": "is"
+          "op": "on; up"
+          "n": "a"
+          "reis": "journey; trip"

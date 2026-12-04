@@ -1,0 +1,322 @@
+schema: 1
+id: "af-family"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-1440"
+    target: "familie"
+    ipa: "ˈfɑːməli"
+    phonetic: "[ˈfɑːməɫi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "families" }]
+    examples:
+      - { target: "Dit is ons familie.", ipa: "dət əs ɔns ˈfɑːməli", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "ons", base: "ons" }, { word: "familie", base: "familie" }] }
+      - { target: "Ons familie is groot.", ipa: "ɔns ˈfɑːməli əs xruət", bases: [{ word: "Ons", base: "ons" }, { word: "familie", base: "familie" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+  - id: "af-1441"
+    target: "familielid"
+    ipa: "ˈfɑːməlilət"
+    phonetic: "[ˈfɑːməɫiɫət]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "familielede" }]
+    examples:
+      - { target: "Hy is my familielid.", ipa: "ɦəi əs məi ˈfɑːməlilət", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "familielid", base: "familielid" }] }
+      - { target: "Sy is ons familielid.", ipa: "səi əs ɔns ˈfɑːməlilət", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "ons", base: "ons" }, { word: "familielid", base: "familielid" }] }
+  - id: "af-1442"
+    target: "gesin"
+    ipa: "xəˈsən"
+    phonetic: "[χəˈsən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gesinne" }]
+    examples:
+      - { target: "Ons gesin is klein.", ipa: "ɔns xəˈsən əs kləin", bases: [{ word: "Ons", base: "ons" }, { word: "gesin", base: "gesin" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }] }
+      - { target: "Dit is my gesin.", ipa: "dət əs məi xəˈsən", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "gesin", base: "gesin" }] }
+  - id: "af-1443"
+    target: "ma"
+    ipa: "mɑː"
+    phonetic: "[mɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ma's" }]
+    examples:
+      - { target: "Dit is my ma.", ipa: "dət əs məi mɑː", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "ma", base: "ma" }] }
+      - { target: "Hallo, ma.", ipa: "ɦaˈləu mɑː", bases: [{ word: "Hallo", base: "hallo" }, { word: "ma", base: "ma" }] }
+  - id: "af-1444"
+    target: "pa"
+    ipa: "pɑː"
+    phonetic: "[pɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pa's" }]
+    examples:
+      - { target: "Dit is my pa.", ipa: "dət əs məi pɑː", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "pa", base: "pa" }] }
+      - { target: "Hallo, pa.", ipa: "ɦaˈləu pɑː", bases: [{ word: "Hallo", base: "hallo" }, { word: "pa", base: "pa" }] }
+  - id: "af-1445"
+    target: "ouer"
+    ipa: "ˈœuər"
+    phonetic: "[ˈœu̯ər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ouers" }]
+    examples:
+      - { target: "Ons ouers is hier.", ipa: "ɔns ˈœuərs əs ɦir", bases: [{ word: "Ons", base: "ons" }, { word: "ouers", base: "ouer" }, { word: "is", base: "is" }, { word: "hier", base: "hier" }] }
+      - { target: "Dit is my ouer.", ipa: "dət əs məi ˈœuər", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "ouer", base: "ouer" }] }
+  - id: "af-1446"
+    target: "kind"
+    ipa: "kənt"
+    phonetic: "[kənt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kinders" }]
+    examples:
+      - { target: "Die kind is klein.", ipa: "di kənt əs kləin", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }] }
+      - { target: "Hy is my kind.", ipa: "ɦəi əs məi kənt", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "kind", base: "kind" }] }
+  - id: "af-1447"
+    target: "seun"
+    ipa: "siøn"
+    phonetic: "[siøn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "seuns" }]
+    examples:
+      - { target: "Hy is my seun.", ipa: "ɦəi əs məi siøn", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "seun", base: "seun" }] }
+      - { target: "Die seun is groot.", ipa: "di siøn əs xruət", bases: [{ word: "Die", base: "die" }, { word: "seun", base: "seun" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+  - id: "af-1448"
+    target: "dogter"
+    ipa: "ˈdɔxtər"
+    phonetic: "[ˈdɔχtər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dogters" }]
+    examples:
+      - { target: "Sy is my dogter.", ipa: "səi əs məi ˈdɔxtər", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "dogter", base: "dogter" }] }
+      - { target: "Die dogter is klein.", ipa: "di ˈdɔxtər əs kləin", bases: [{ word: "Die", base: "die" }, { word: "dogter", base: "dogter" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }] }
+  - id: "af-1449"
+    target: "broer"
+    ipa: "bruːr"
+    phonetic: "[bruːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "broers" }]
+    examples:
+      - { target: "Hy is my broer.", ipa: "ɦəi əs məi bruːr", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "broer", base: "broer" }] }
+      - { target: "Dit is my broer.", ipa: "dət əs məi bruːr", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "broer", base: "broer" }] }
+  - id: "af-1450"
+    target: "suster"
+    ipa: "ˈsœstər"
+    phonetic: "[ˈsœstər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "susters" }]
+    examples:
+      - { target: "Sy is my suster.", ipa: "səi əs məi ˈsœstər", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "suster", base: "suster" }] }
+      - { target: "Dit is my suster.", ipa: "dət əs məi ˈsœstər", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "suster", base: "suster" }] }
+  - id: "af-1451"
+    target: "oupa"
+    ipa: "ˈœupa"
+    phonetic: "[ˈœu̯pa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oupas" }]
+    examples:
+      - { target: "Dit is my oupa.", ipa: "dət əs məi ˈœupa", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "oupa", base: "oupa" }] }
+      - { target: "Hallo, oupa.", ipa: "ɦaˈləu ˈœupa", bases: [{ word: "Hallo", base: "hallo" }, { word: "oupa", base: "oupa" }] }
+  - id: "af-1452"
+    target: "ouma"
+    ipa: "ˈœuma"
+    phonetic: "[ˈœu̯ma]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oumas" }]
+    examples:
+      - { target: "Dit is my ouma.", ipa: "dət əs məi ˈœuma", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "ouma", base: "ouma" }] }
+      - { target: "Hallo, ouma.", ipa: "ɦaˈləu ˈœuma", bases: [{ word: "Hallo", base: "hallo" }, { word: "ouma", base: "ouma" }] }
+  - id: "af-1453"
+    target: "oom"
+    ipa: "uəm"
+    phonetic: "[uəm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ooms" }]
+    examples:
+      - { target: "Dit is my oom.", ipa: "dət əs məi uəm", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "oom", base: "oom" }] }
+      - { target: "Hy is my oom.", ipa: "ɦəi əs məi uəm", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "oom", base: "oom" }] }
+  - id: "af-1454"
+    target: "tante"
+    ipa: "ˈtantə"
+    phonetic: "[ˈtantə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tantes" }]
+    examples:
+      - { target: "Sy is my tante.", ipa: "səi əs məi ˈtantə", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "tante", base: "tante" }] }
+      - { target: "Dit is my tante.", ipa: "dət əs məi ˈtantə", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "tante", base: "tante" }] }
+  - id: "af-1455"
+    target: "man"
+    ipa: "man"
+    phonetic: "[man]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mans" }]
+    examples:
+      - { target: "Die man is groot.", ipa: "di man əs xruət", bases: [{ word: "Die", base: "die" }, { word: "man", base: "man" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+      - { target: "Hy is my man.", ipa: "ɦəi əs məi man", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "man", base: "man" }] }
+  - id: "af-1456"
+    target: "vrou"
+    ipa: "frœu"
+    phonetic: "[frœu̯]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vroue" }]
+    examples:
+      - { target: "Die vrou is hier.", ipa: "di frœu əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "vrou", base: "vrou" }, { word: "is", base: "is" }, { word: "hier", base: "hier" }] }
+      - { target: "Sy is my vrou.", ipa: "səi əs məi frœu", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "vrou", base: "vrou" }] }
+  - id: "af-1457"
+    target: "neef"
+    ipa: "niəf"
+    phonetic: "[niəf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "neefs" }]
+    examples:
+      - { target: "Hy is my neef.", ipa: "ɦəi əs məi niəf", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "neef", base: "neef" }] }
+      - { target: "Die neef is klein.", ipa: "di niəf əs kləin", bases: [{ word: "Die", base: "die" }, { word: "neef", base: "neef" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }] }
+  - id: "af-1458"
+    target: "kleinkind"
+    ipa: "ˈkləiŋkənt"
+    phonetic: "[ˈkɫəi̯ŋkənt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kleinkinders" }]
+    examples:
+      - { target: "Dit is my kleinkind.", ipa: "dət əs məi ˈkləiŋkənt", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "kleinkind", base: "kleinkind" }] }
+      - { target: "Die kleinkind is klein.", ipa: "di ˈkləiŋkənt əs kləin", bases: [{ word: "Die", base: "die" }, { word: "kleinkind", base: "kleinkind" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }] }
+  - id: "af-1459"
+    target: "tweeling"
+    ipa: "ˈtviələŋ"
+    phonetic: "[ˈtwiəɫəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tweelinge" }]
+    examples:
+      - { target: "Hy is my tweeling.", ipa: "ɦəi əs məi ˈtviələŋ", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "tweeling", base: "tweeling" }] }
+      - { target: "Die tweeling is hier.", ipa: "di ˈtviələŋ əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "tweeling", base: "tweeling" }, { word: "is", base: "is" }, { word: "hier", base: "hier" }] }
+  - id: "af-1460"
+    target: "baba"
+    ipa: "ˈbɑːba"
+    phonetic: "[ˈbɑːba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "babas" }]
+    examples:
+      - { target: "Die baba is klein.", ipa: "di ˈbɑːba əs kləin", bases: [{ word: "Die", base: "die" }, { word: "baba", base: "baba" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }] }
+      - { target: "Dit is my baba.", ipa: "dət əs məi ˈbɑːba", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "baba", base: "baba" }] }
+  - id: "af-1461"
+    target: "swaer"
+    ipa: "svɑːr"
+    phonetic: "[swɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "swaers" }]
+    examples:
+      - { target: "Hy is my swaer.", ipa: "ɦəi əs məi svɑːr", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "swaer", base: "swaer" }] }
+      - { target: "Dit is my swaer.", ipa: "dət əs məi svɑːr", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "swaer", base: "swaer" }] }
+  - id: "af-1462"
+    target: "kleinsus"
+    ipa: "ˈkləinsœs"
+    phonetic: "[ˈkɫəi̯nsœs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kleinsusse" }]
+    examples:
+      - { target: "Sy is my kleinsus.", ipa: "səi əs məi ˈkləinsœs", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "kleinsus", base: "kleinsus" }] }
+      - { target: "Dit is my kleinsus.", ipa: "dət əs məi ˈkləinsœs", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "kleinsus", base: "kleinsus" }] }
+  - id: "af-1463"
+    target: "ousus"
+    ipa: "ˈœusœs"
+    phonetic: "[ˈœu̯sœs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["family"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oususse" }]
+    examples:
+      - { target: "Sy is my ousus.", ipa: "səi əs məi ˈœusœs", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "ousus", base: "ousus" }] }
+      - { target: "Dit is my ousus.", ipa: "dət əs məi ˈœusœs", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "ousus", base: "ousus" }] }

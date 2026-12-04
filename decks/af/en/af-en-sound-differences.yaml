@@ -1,0 +1,27 @@
+schema: 1
+id: "af-en-sound-differences"
+kind: "layer"
+core: "af-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling and sound"
+description: "Ten pairs of everyday words that show how Afrikaans letters are said: g, w and v, ie and oe, ui and ou, ee and oo, aa and a, a final d, sj and the article 'n. Taken from Wikipedia's page on Afrikaans phonology and the Wiktionary entries of the words. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Spelling and sound"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "g-k": "first: goed (good), where g is the rough sound [x], made at the back of the throat; second: koud (cold), where k is a plain k"
+    "w-v": "first: wie (who), where w is said like English v; second: vier (four), where v at the start of a word is said like f"
+    "ie-oe": "first: bier (beer), where ie is a long ee sound; second: doen (to do), where oe is an oo sound like that of English boot"
+    "ui-ou": "first: huis (house), where ui is a vowel gliding to ee, with an h said in the throat; second: oud (old), where ou is a vowel gliding to oo"
+    "ee-oo": "first: twee (two), where ee glides from i to a weak vowel; second: toon (toe), where oo glides from u to a weak vowel"
+    "aa-a": "first: maak (to make), where aa is a long a; second: man (man; husband), where a is short"
+    "final-d": "first: hand (hand), where the final d is said as t; second: hande (hands), where the d is said as d because a vowel follows"
+    "final-d-brood": "first: brood (bread), where the final d is said as t; second: brode (loaves), where the d is said as d"
+    "sj-s": "first: sjokolade (chocolate), where sj is said like English sh; second: sop (soup), where s is a plain s"
+    "n-een": "first: 'n (a; an), said as a weak vowel; second: een (one), the number, said with a long vowel"
+  notes: "Afrikaans spelling is mostly regular once the letters are known. The letter g is [x], a rough sound at the back of the throat, never the hard g of English go; Wikipedia's page on Afrikaans phonology lists g as the rough sound [x], and Wiktionary reads goed as [xut]. The letter w is said like English v (wie, Wiktionary /vi/) and v at the start of a word like f (vier, /fir/). The vowels ie, oe, ui, ou, ee, oo and aa are single sounds written with two letters (Wikipedia: ie /i/, oe /u/, ui /œi/, ou /œu/, ee /ɪə/, oo /ʊə/, aa /ɑː/). Wikipedia says that all obstruents at the end of a word are devoiced, so a final d is said as t: hand has [t], while its plural hande keeps [d] (Wiktionary reads brood /brʊət/ and brode /ˈbrʊədə/). Sj is [ʃ], as in sjokolade. The article 'n is written with an apostrophe and said as a weak vowel. Sources: Wikipedia, Afrikaans phonology; Wiktionary entries goed, wie, vier, huis, oud, twee, hand, brood, brode, 'n; each word's IPA is made by the course's rule tool."

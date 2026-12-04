@@ -28,166 +28,207 @@ id: "uk-path"
 language: "uk"
 description: "Ukrainian: the planned path to B1. Only the phrasebook and the first words are written."
 genders: ["m", "f", "n"]
-alphabet: []
+alphabet:
+  - "uk-cyrillic-vowels"
+  - "uk-cyrillic-consonants"
+  - "uk-cyrillic-signs"
+  - "uk-cyrillic-reading"
 units:
   - decks: ["uk-phrasebook", "uk-first-words", "*"]
     words: 30
-  - planned: { id: "uk-sound-differences", grammar: ["sound-differences", "stress"] }
+  - decks: ["uk-sound-differences", "uk-grammar-sound-differences", "uk-grammar-stress"]
+    grammar: ["sound-differences", "stress"]
+    words: 32
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Ukrainian showing sound differences, stress" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Ukrainian showing sound differences, stress" } }
-  - planned: { id: "uk-questions", theme: "questions", words: 12 }
+  - decks: ["uk-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Ukrainian on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Ukrainian on the theme yes, no and questions" } }
-  - planned: { id: "uk-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["uk-pronouns", "*"]
+    words: 36
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Ukrainian on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Ukrainian on the theme pronouns and people words" } }
-  - planned: { id: "uk-family", theme: "family", words: 27 }
+  - decks: ["uk-family", "*"]
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Ukrainian on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Ukrainian on the theme family" } }
-  - planned: { id: "uk-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["uk-numbers-1-20", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Ukrainian on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Ukrainian on the theme numbers 1 to 20" } }
-  - planned: { id: "uk-script-letters", grammar: ["cyrillic-letters"] }
+  - decks: ["uk-cyrillic-vowels", "uk-cyrillic-consonants", "uk-cyrillic-signs"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Ukrainian showing cyrillic letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Ukrainian showing cyrillic letters" } }
-  - planned: { id: "uk-script-reading", grammar: ["reading-and-spelling"] }
+  - decks: ["uk-cyrillic-reading"]
+    words: 0
     listening_passages:
       - { id: "script-reading-heard", text: { "en": "A short spoken passage in Ukrainian showing reading and spelling" } }
     reading_passages:
       - { id: "script-reading-text", text: { "en": "A short written text in Ukrainian showing reading and spelling" } }
-  - planned: { id: "uk-about-me", theme: "about-me", words: 8 }
+  - decks: ["uk-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Ukrainian on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Ukrainian on the theme talking about yourself" } }
-  - planned: { id: "uk-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["uk-everyday-verbs", "*"]
+    words: 44
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Ukrainian on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Ukrainian on the theme everyday verbs" } }
-  - planned: { id: "uk-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["uk-adverbs", "*"]
+    words: 58
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Ukrainian on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Ukrainian on the theme adverbs" } }
-  - planned: { id: "uk-quantities", theme: "quantities", words: 33 }
+  - decks: ["uk-quantities", "*"]
+    words: 33
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Ukrainian on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Ukrainian on the theme quantities" } }
-  - planned: { id: "uk-describing", theme: "describing", words: 43 }
+  - decks: ["uk-describing", "*"]
+    words: 62
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Ukrainian on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Ukrainian on the theme describing things and feelings" } }
-  - planned: { id: "uk-grammar-gender", grammar: ["grammatical-gender"] }
+  - decks: ["uk-grammar-grammatical-gender", "uk-grammar-grammatical-gender-words", "uk-grammar-grammatical-gender-sentences"]
+    grammar: ["grammatical-gender"]
+    words: 5
     listening_passages:
       - { id: "grammar-gender-heard", text: { "en": "A short spoken passage in Ukrainian showing grammatical gender" } }
     reading_passages:
       - { id: "grammar-gender-text", text: { "en": "A short written text in Ukrainian showing grammatical gender" } }
-  - planned: { id: "uk-time", theme: "time", words: 19 }
+  - decks: ["uk-time", "*"]
+    words: 24
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Ukrainian on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Ukrainian on the theme time" } }
-  - planned: { id: "uk-location", theme: "location", words: 15 }
+  - decks: ["uk-location", "*"]
+    words: 25
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Ukrainian on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Ukrainian on the theme location" } }
-  - planned: { id: "uk-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["uk-more-verbs", "*"]
+    words: 40
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Ukrainian on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Ukrainian on the theme more verbs" } }
-  - planned: { id: "uk-work", theme: "work", words: 21 }
+  - decks: ["uk-work", "*"]
+    words: 33
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Ukrainian on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Ukrainian on the theme work" } }
-  - planned: { id: "uk-grammar-present", grammar: ["present-tense"] }
+  - decks: ["uk-grammar-present-tense", "uk-grammar-present-tense-words", "uk-grammar-present-tense-sentences"]
+    grammar: ["present-tense"]
+    words: 5
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Ukrainian showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Ukrainian showing present tense" } }
-  - planned: { id: "uk-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["uk-numbers-big", "*"]
+    words: 14
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Ukrainian on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Ukrainian on the theme tens and big numbers" } }
-  - planned: { id: "uk-food", theme: "food", words: 69 }
+  - decks: ["uk-food", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Ukrainian on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Ukrainian on the theme food" } }
-  - planned: { id: "uk-groceries", theme: "groceries", words: 17 }
+  - decks: ["uk-groceries", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Ukrainian on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Ukrainian on the theme groceries" } }
-  - planned: { id: "uk-market", theme: "market", words: 8 }
+  - decks: ["uk-market", "*"]
+    words: 8
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Ukrainian on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Ukrainian on the theme market" } }
-  - planned: { id: "uk-grammar-cases-1", grammar: ["nominative", "accusative", "prepositional-locative"] }
+  - decks: ["uk-grammar-nominative", "uk-grammar-accusative", "uk-grammar-prepositional-locative", "uk-grammar-cases-1-words", "uk-grammar-cases-1-sentences"]
+    grammar: ["nominative", "accusative", "prepositional-locative"]
+    words: 5
     listening_passages:
       - { id: "grammar-cases-1-heard", text: { "en": "A short spoken passage in Ukrainian showing nominative, accusative, prepositional locative" } }
     reading_passages:
       - { id: "grammar-cases-1-text", text: { "en": "A short written text in Ukrainian showing nominative, accusative, prepositional locative" } }
-  - planned: { id: "uk-directions", theme: "directions", words: 13 }
+  - decks: ["uk-directions", "*"]
+    words: 13
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Ukrainian on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Ukrainian on the theme directions" } }
-  - planned: { id: "uk-transport", theme: "transport", words: 9 }
+  - decks: ["uk-transport", "*"]
+    words: 9
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Ukrainian on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Ukrainian on the theme transport" } }
-  - planned: { id: "uk-body", theme: "body", words: 30 }
+  - decks: ["uk-body", "*"]
+    words: 30
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Ukrainian on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Ukrainian on the theme body" } }
-  - planned: { id: "uk-places", theme: "places", words: 46 }
+  - decks: ["uk-places", "*"]
+    words: 46
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Ukrainian on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Ukrainian on the theme places" } }
-  - planned: { id: "uk-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["uk-grammar-be-verb", "uk-grammar-be-verb-possession", "uk-grammar-be-verb-words", "uk-grammar-be-verb-sentences"]
+    grammar: ["be-verb"]
+    words: 3
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Ukrainian showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Ukrainian showing be verb" } }
-  - planned: { id: "uk-things", theme: "things", words: 42 }
+  - decks: ["uk-things", "*"]
+    words: 42
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Ukrainian on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Ukrainian on the theme things" } }
-  - planned: { id: "uk-home", theme: "home", words: 21 }
+  - decks: ["uk-home", "*"]
+    words: 21
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Ukrainian on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Ukrainian on the theme home" } }
-  - planned: { id: "uk-clothes", theme: "clothes", words: 28 }
+  - decks: ["uk-clothes", "*"]
+    words: 28
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Ukrainian on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Ukrainian on the theme clothes" } }
-  - planned: { id: "uk-animals", theme: "animals", words: 32 }
+  - decks: ["uk-animals", "*"]
+    words: 32
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Ukrainian on the theme animals" } }
     reading_passages:

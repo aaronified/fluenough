@@ -1,0 +1,32 @@
+schema: 1
+id: "ne-en-grammar-postpositions"
+kind: "layer"
+core: "ne-grammar-postpositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Words that follow the noun"
+license: "CC-BY-SA-4.0"
+description: "Nepali puts its small linking words after the noun or pronoun, and writes them joined to it: of, to, by, with, in, from, until, towards. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Words that follow the noun"
+  slot_name: "postposition"
+  slots:
+    "को": "of"
+    "लाई": "to; for"
+    "ले": "by; with (a tool); the doer"
+    "सँग": "with (a person)"
+    "मा": "in; at; on"
+    "देखि": "from; since"
+    "सम्म": "until; up to"
+    "तिर": "towards"
+    "बाट": "from; through"
+  entries:
+    "ghar": "house, home"
+    "aamaa": "mother"
+    "bhaai": "younger brother"
+    "ma": "I"
+    "timii": "you (friendly)"
+    "tapaaii": "you (respectful)"
+    "haamii": "we"
+    "uu": "he, she (plain)"
+  notes: "Where English puts 'in', 'with' or 'to' before the noun, Nepali puts a short word after it, and writes it joined: घरमा (gharmā) is 'in the house'. को (ko) is 'of' (the thing owned comes next), लाई (lāī) is 'to' or marks the person something is given to, ले (le) is 'by' or 'with' (a tool), and the doer of an action in the past, सँग (sam̐ga) is 'with' a person, मा (mā) is 'in' or 'at', देखि (dekhi) is 'from' a time or place, सम्म (samma) is 'until', तिर (tira) is 'towards' and बाट (bāṭa) is 'from' or 'through'. The pronouns change a little before them: म (ma) becomes मेरो (mero), मलाई (malāī) and मैले (maile), and ऊ (ū) becomes उसको (usko), उसलाई (uslāī) and उसले (usle)."

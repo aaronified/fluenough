@@ -10,6 +10,8 @@ cards:
   - id: "nl-0101"
     target: "ja"
     ipa: "jaː"
+    phonetic: "[jaː]"
+    phonetic_source: "rules"
     pos: "adv"
     tags: ["answer"]
     notes:
@@ -21,6 +23,8 @@ cards:
   - id: "nl-0102"
     target: "nee"
     ipa: "neː"
+    phonetic: "[neɪ]"
+    phonetic_source: "rules"
     pos: "adv"
     tags: ["answer"]
     notes:
@@ -32,6 +36,8 @@ cards:
   - id: "nl-0103"
     target: "ik"
     ipa: "ɪk"
+    phonetic: "[ɪk]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
@@ -43,6 +49,8 @@ cards:
   - id: "nl-0104"
     target: "jij"
     ipa: "jɛi"
+    phonetic: "[jɛɪ]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
@@ -50,10 +58,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Jij spreekt Engels.", ipa: "jɛi spreːkt ˈɛŋəls", bases: [{ word: "Jij", base: "jij" }, { word: "spreekt", base: "spreken" }, { word: "Engels", base: "Engels" }] }
-      - { target: "Jij bent hier.", ipa: "jɛi bɛnt hir", bases: [{ word: "Jij", base: "jij" }, { word: "bent", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Jij bent hier.", ipa: "jɛi bɛnt ɦir", bases: [{ word: "Jij", base: "jij" }, { word: "bent", base: "zijn" }, { word: "hier", base: "hier" }] }
   - id: "nl-0105"
     target: "hij"
     ipa: "ɦɛi"
+    phonetic: "[ɦɛɪ]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
@@ -65,6 +75,8 @@ cards:
   - id: "nl-0106"
     target: "zij"
     ipa: "zɛi"
+    phonetic: "[zɛɪ]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
@@ -76,28 +88,34 @@ cards:
   - id: "nl-0107"
     target: "wij"
     ipa: "ʋɛi"
+    phonetic: "[ʋɛɪ]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Wij zijn hier.", ipa: "ʋɛi zɛin hir", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Wij zijn hier.", ipa: "ʋɛi zɛin ɦir", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
       - { target: "Wij spreken Nederlands.", ipa: "ʋɛi ˈspreːkən ˈneːdərlɑnts", bases: [{ word: "Wij", base: "wij" }, { word: "spreken", base: "spreken" }, { word: "Nederlands", base: "Nederlands" }] }
   - id: "nl-0108"
     target: "ze"
     ipa: "zə"
+    phonetic: "[zə]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["pronoun"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Ze zijn hier.", ipa: "zə zɛin hir", bases: [{ word: "Ze", base: "ze" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Ze zijn hier.", ipa: "zə zɛin ɦir", bases: [{ word: "Ze", base: "ze" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }] }
       - { target: "Ze zijn groot.", ipa: "zə zɛin ɣroːt", bases: [{ word: "Ze", base: "ze" }, { word: "zijn", base: "zijn" }, { word: "groot", base: "groot" }] }
   - id: "nl-0109"
     target: "een"
     ipa: "ən"
+    phonetic: "[ən]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -109,17 +127,21 @@ cards:
   - id: "nl-0110"
     target: "twee"
     ipa: "tʋeː"
+    phonetic: "[tʋeɪ]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
-      - { target: "Dat kost twee euro.", ipa: "dɑt kɔst tʋeː ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost twee euro.", ipa: "dɑt kɔst tʋeː ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "twee", base: "twee" }, { word: "euro", base: "euro" }] }
       - { target: "Ik heb twee honden.", ipa: "ɪk ɦɛp tʋeː ˈɦɔndən", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "honden", base: "hond" }] }
   - id: "nl-0111"
     target: "drie"
     ipa: "dri"
+    phonetic: "[dri]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -127,10 +149,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Een, twee, drie.", ipa: "ən tʋeː dri", bases: [{ word: "Een", base: "een" }, { word: "twee", base: "twee" }, { word: "drie", base: "drie" }] }
-      - { target: "Dat kost drie euro.", ipa: "dɑt kɔst dri ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "drie", base: "drie" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost drie euro.", ipa: "dɑt kɔst dri ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "drie", base: "drie" }, { word: "euro", base: "euro" }] }
   - id: "nl-0112"
     target: "vier"
     ipa: "vir"
+    phonetic: "[viːr]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -138,10 +162,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Vier, vijf, zes.", ipa: "vir vɛif zɛs", bases: [{ word: "Vier", base: "vier" }, { word: "vijf", base: "vijf" }, { word: "zes", base: "zes" }] }
-      - { target: "Dat kost vier euro.", ipa: "dɑt kɔst vir ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "vier", base: "vier" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost vier euro.", ipa: "dɑt kɔst vir ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "vier", base: "vier" }, { word: "euro", base: "euro" }] }
   - id: "nl-0113"
     target: "vijf"
     ipa: "vɛif"
+    phonetic: "[vɛɪf]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -149,10 +175,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Vijf, zes, zeven.", ipa: "vɛif zɛs ˈzeːvən", bases: [{ word: "Vijf", base: "vijf" }, { word: "zes", base: "zes" }, { word: "zeven", base: "zeven" }] }
-      - { target: "Dat kost vijf euro.", ipa: "dɑt kɔst vɛif ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "vijf", base: "vijf" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost vijf euro.", ipa: "dɑt kɔst vɛif ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "vijf", base: "vijf" }, { word: "euro", base: "euro" }] }
   - id: "nl-0114"
     target: "zes"
     ipa: "zɛs"
+    phonetic: "[zɛs]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -160,10 +188,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Zes, zeven, acht.", ipa: "zɛs ˈzeːvən ɑxt", bases: [{ word: "Zes", base: "zes" }, { word: "zeven", base: "zeven" }, { word: "acht", base: "acht" }] }
-      - { target: "Dat kost zes euro.", ipa: "dɑt kɔst zɛs ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "zes", base: "zes" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost zes euro.", ipa: "dɑt kɔst zɛs ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "zes", base: "zes" }, { word: "euro", base: "euro" }] }
   - id: "nl-0115"
     target: "zeven"
     ipa: "ˈzeːvən"
+    phonetic: "[ˈzeɪvən]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -171,10 +201,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Zeven, acht, negen.", ipa: "ˈzeːvən ɑxt ˈneːɣən", bases: [{ word: "Zeven", base: "zeven" }, { word: "acht", base: "acht" }, { word: "negen", base: "negen" }] }
-      - { target: "Dat kost zeven euro.", ipa: "dɑt kɔst ˈzeːvən ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "zeven", base: "zeven" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost zeven euro.", ipa: "dɑt kɔst ˈzeːvən ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "zeven", base: "zeven" }, { word: "euro", base: "euro" }] }
   - id: "nl-0116"
     target: "acht"
     ipa: "ɑxt"
+    phonetic: "[ɑxt]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -182,10 +214,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Acht, negen, tien.", ipa: "ɑxt ˈneːɣən tin", bases: [{ word: "Acht", base: "acht" }, { word: "negen", base: "negen" }, { word: "tien", base: "tien" }] }
-      - { target: "Dat kost acht euro.", ipa: "dɑt kɔst ɑxt ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "acht", base: "acht" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost acht euro.", ipa: "dɑt kɔst ɑxt ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "acht", base: "acht" }, { word: "euro", base: "euro" }] }
   - id: "nl-0117"
     target: "negen"
     ipa: "ˈneːɣən"
+    phonetic: "[ˈneɪɣən]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -193,10 +227,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Negen, tien, elf.", ipa: "ˈneːɣən tin ɛlf", bases: [{ word: "Negen", base: "negen" }, { word: "tien", base: "tien" }, { word: "elf", base: "elf" }] }
-      - { target: "Dat kost negen euro.", ipa: "dɑt kɔst ˈneːɣən ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "negen", base: "negen" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost negen euro.", ipa: "dɑt kɔst ˈneːɣən ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "negen", base: "negen" }, { word: "euro", base: "euro" }] }
   - id: "nl-0118"
     target: "tien"
     ipa: "tin"
+    phonetic: "[tin]"
+    phonetic_source: "rules"
     pos: "other"
     tags: ["number"]
     notes:
@@ -204,10 +240,12 @@ cards:
     bases: "self"
     examples:
       - { target: "Een tot tien.", ipa: "ən tɔt tin", bases: [{ word: "Een", base: "een" }, { word: "tot", base: "tot" }, { word: "tien", base: "tien" }] }
-      - { target: "Dat kost tien euro.", ipa: "dɑt kɔst tin ˈøːro", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Dat kost tien euro.", ipa: "dɑt kɔst tin ˈøːroː", bases: [{ word: "Dat", base: "dat" }, { word: "kost", base: "kosten" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
   - id: "nl-0119"
     target: "moeder"
     ipa: "ˈmudər"
+    phonetic: "[ˈmudər]"
+    phonetic_source: "rules"
     pos: "noun"
     gender: "common"
     tags: ["family"]
@@ -220,6 +258,8 @@ cards:
   - id: "nl-0120"
     target: "vader"
     ipa: "ˈvaːdər"
+    phonetic: "[ˈvaːdər]"
+    phonetic_source: "rules"
     pos: "noun"
     gender: "common"
     tags: ["family"]
@@ -232,6 +272,8 @@ cards:
   - id: "nl-0121"
     target: "water"
     ipa: "ˈʋaːtər"
+    phonetic: "[ˈʋaːtər]"
+    phonetic_source: "rules"
     pos: "noun"
     gender: "n"
     tags: ["drink"]
@@ -244,6 +286,8 @@ cards:
   - id: "nl-0122"
     target: "eten"
     ipa: "ˈeːtən"
+    phonetic: "[ˈeɪtən]"
+    phonetic_source: "rules"
     pos: "noun"
     gender: "n"
     tags: ["food"]
@@ -256,6 +300,8 @@ cards:
   - id: "nl-0123"
     target: "huis"
     ipa: "ɦœys"
+    phonetic: "[ɦœʏs]"
+    phonetic_source: "rules"
     pos: "noun"
     gender: "n"
     tags: ["home"]
@@ -268,6 +314,8 @@ cards:
   - id: "nl-0124"
     target: "goed"
     ipa: "ɣut"
+    phonetic: "[ɣut]"
+    phonetic_source: "rules"
     pos: "adj"
     tags: ["adjective"]
     notes:
@@ -279,6 +327,8 @@ cards:
   - id: "nl-0125"
     target: "groot"
     ipa: "ɣroːt"
+    phonetic: "[ɣroʊt]"
+    phonetic_source: "rules"
     pos: "adj"
     tags: ["adjective"]
     notes:
@@ -290,6 +340,8 @@ cards:
   - id: "nl-0126"
     target: "klein"
     ipa: "klɛin"
+    phonetic: "[klɛɪn]"
+    phonetic_source: "rules"
     pos: "adj"
     tags: ["adjective"]
     notes:
@@ -301,6 +353,8 @@ cards:
   - id: "nl-0127"
     target: "hier"
     ipa: "ɦir"
+    phonetic: "[ɦiːr]"
+    phonetic_source: "rules"
     pos: "adv"
     tags: ["place"]
     notes:
@@ -312,6 +366,8 @@ cards:
   - id: "nl-0128"
     target: "daar"
     ipa: "daːr"
+    phonetic: "[daːr]"
+    phonetic_source: "rules"
     pos: "adv"
     tags: ["place"]
     notes:
@@ -323,6 +379,8 @@ cards:
   - id: "nl-0129"
     target: "wat"
     ipa: "ʋɑt"
+    phonetic: "[ʋɑt]"
+    phonetic_source: "rules"
     pos: "pronoun"
     tags: ["question"]
     notes:

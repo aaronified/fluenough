@@ -1,0 +1,44 @@
+schema: 1
+id: "pa-en-script"
+kind: "layer"
+core: "pa-script"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "How Gurmukhi script works"
+intro: "Gurmukhi is the script Punjabi is written in in India. It is a close cousin of Devanagari, the script of Hindi, built from the same ideas: every letter carries a vowel, vowels after a consonant are signs, and the letters hang from a line. Punjabi adds one thing English and Hindi lack, tone, and the script shows where it falls. Not yet checked by a Punjabi speaker: please report any mistake."
+features:
+  "headline":
+    name: "A line along the top"
+    text: "Gurmukhi letters hang from a line along the top, as Hindi's do. Words are separated by spaces. The line is joined between the letters of a word, so a word looks like a row of letters on a washing line."
+  "rows":
+    name: "Rows of five"
+    text: "The alphabet is called the ਪੈਂਤੀ (paiṁtī), 'the thirty-five'. Most consonants come in five rows of five, each made in one place in the mouth: ਕ (ka) at the back, ਚ (ca) against the palate, ਟ (ṭa) with the tongue curled back, ਤ (ta) on the teeth, ਪ (pa) at the lips. The columns work the same way in every row: plain ਕ (ka), with a breath ਖ (kha), voiced ਗ (ga), voiced with a breath ਘ (gha), which Punjabi turned into a tone, and nasal ਙ (ṅa)."
+  "inherent-vowel":
+    name: "The vowel you don't see"
+    text: "Every consonant carries a short a, said like the u of 'cut', unless a sign changes it: ਕ (ka) alone is ka."
+  "final-a":
+    name: "The last a is not said"
+    text: "At the end of a word the carried a is silent: ਘਰ (ghar) is ghar, not ghara. Inside longer words it is often silent too, so learn each word as it is said."
+  "carriers":
+    name: "Three letters that hold vowels"
+    text: "ਅ (a), ੳ (a) and ੲ (a) are not consonants. They carry the vowels that start a word: ਅ (a) for a, ā, ai, au; ੳ (a) for u, ū, o; ੲ (a) for i, ī, e. A vowel sign sits on one of them."
+  "vowel-signs":
+    name: "Vowels as signs on a letter"
+    text: "After a consonant a vowel is a sign on it. The sign ਿ (i) is written before the consonant but said after it: you see ਿ (i) then ਕ (ka), and say ki. ਾ (ā) and ੀ (ī) go after the letter, ੁ (u) and ੂ (ū) below, and ੇ (e), ੈ (ai), ੋ (o) and ੌ (au) above."
+  "nasals":
+    name: "The two nasal signs"
+    text: "The bindi ਂ (ṁ) is a dot to the right of a vowel; it makes the vowel nasal, as in ਹਾਂ (hāṁ). The tippi ੰ (ṁ) sits above a short vowel and adds the nasal that fits the next letter: ਚੰਗਾ (caṅgā) is said caṅgā, with the ng of 'sing'. Both are written ṁ in these decks."
+  "addak":
+    name: "The sign that doubles a letter"
+    text: "The addak ੱ (addak) sits above a letter and holds the next consonant for a beat: ਪਤਾ (patā) is 'address' and ਪੱਤਾ (pattā) is 'leaf'. Say the held consonant as two short ones, with a pause between."
+  "subjoined":
+    name: "Three letters under another"
+    text: "Gurmukhi has few conjuncts. Three letters, ਹ (ha), ਰ (ra) and ਵ (va), are written small under another letter: ਪ੍ਰ (pra) is pra and ਪੜ੍ਹ (paṛh) is paṛh. The small ਹ (ha) under ੜ (ṛa) is not said as an h: it gives the vowel before it a high tone."
+  "nukta":
+    name: "The dot below"
+    text: "A dot below a letter makes a sound borrowed from Persian and Arabic: ਸ਼ (śa) is sh, ਜ਼ (za) is z, ਫ਼ (fa) is f, ਖ਼ (k͟ha) is a rough kh, ਗ਼ (ġa) a gargled g. ਲ਼ (ḷa) is Punjabi's own: an l with the tongue curled back."
+  "tone-spelling":
+    name: "How spelling marks the tone"
+    text: "Punjabi's tones are not written, but the spelling shows them. ਘ (gha), ਝ (jha), ਢ (ḍha), ਧ (dha) and ਭ (bha) at the start of a word are said as k, ch, ṭ, t and p with a low tone on the vowel after them: ਘੋੜਾ (ghoṛā). After a vowel, or after a vowel and ਹ (ha), they are plain voiced consonants and give the vowel before them a high tone: ਦੁੱਧ (duddh), ਚਾਹ (cāh)."
+  "digits":
+    name: "Gurmukhi digits"
+    text: "Gurmukhi has its own digits, seen on signs and in schoolbooks. Much everyday writing uses 0 to 9."

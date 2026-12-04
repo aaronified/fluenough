@@ -1,0 +1,673 @@
+schema: 1
+id: "nl-en-family"
+kind: "layer"
+core: "nl-family"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Family and people"
+license: "CC-BY-SA-4.0"
+description: "Relatives by blood and by marriage, grandparents, partners and friends, the people in a family, a child, and the words for a man, a woman, a boy and a girl. Standard Dutch, as spoken in the Netherlands. Not yet checked by a Dutch speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "nl-1500":
+    native: "son"
+    notes:
+      "n1": "Zoon is son. It is a de-word, so the article is de zoon; the plural is zonen, and zoons is also used."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn zoon is klein.":
+        native: "My son is small."
+        bases:
+          "Mijn": "my"
+          "zoon": "son"
+          "is": "is"
+          "klein": "small"
+      "Hij is mijn zoon.":
+        native: "He is my son."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "zoon": "son"
+  "nl-1501":
+    native: "daughter"
+    notes:
+      "n1": "Dochter is daughter. It is a de-word, de dochter, and its plural is dochters."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn dochter is groot.":
+        native: "My daughter is big."
+        bases:
+          "Mijn": "my"
+          "dochter": "daughter"
+          "is": "is"
+          "groot": "big"
+      "Zij is mijn dochter.":
+        native: "She is my daughter."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "dochter": "daughter"
+  "nl-1502":
+    native: "brother"
+    notes:
+      "n1": "Broer is brother. It is a de-word, de broer, with the plural broers."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn broer is groot.":
+        native: "My brother is big."
+        bases:
+          "Mijn": "my"
+          "broer": "brother"
+          "is": "is"
+          "groot": "big"
+      "Hij is mijn broer.":
+        native: "He is my brother."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "broer": "brother"
+  "nl-1503":
+    native: "sister"
+    notes:
+      "n1": "Zus is sister. It is a de-word, de zus, and its plural is zussen, with a double s."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn zus is klein.":
+        native: "My sister is small."
+        bases:
+          "Mijn": "my"
+          "zus": "sister"
+          "is": "is"
+          "klein": "small"
+      "Zij is mijn zus.":
+        native: "She is my sister."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "zus": "sister"
+  "nl-1504":
+    native: "uncle"
+    notes:
+      "n1": "Oom is uncle. It is a de-word, de oom, with the plural ooms."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn oom is hier.":
+        native: "My uncle is here."
+        bases:
+          "Mijn": "my"
+          "oom": "uncle"
+          "is": "is"
+          "hier": "here"
+      "Hij is mijn oom.":
+        native: "He is my uncle."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "oom": "uncle"
+  "nl-1505":
+    native: "aunt"
+    notes:
+      "n1": "Tante is aunt. It is a de-word, de tante, with the plural tantes."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn tante is thuis.":
+        native: "My aunt is at home."
+        bases:
+          "Mijn": "my"
+          "tante": "aunt"
+          "is": "is"
+          "thuis": "at home"
+      "Zij is mijn tante.":
+        native: "She is my aunt."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "tante": "aunt"
+  "nl-1506":
+    native: "male cousin"
+    notes:
+      "n1": "Neef is male cousin, and also nephew. It is a de-word, de neef, and its plural is neven."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn neef is hier.":
+        native: "My cousin is here."
+        bases:
+          "Mijn": "my"
+          "neef": "male cousin"
+          "is": "is"
+          "hier": "here"
+      "Hij is mijn neef.":
+        native: "He is my cousin."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "neef": "male cousin"
+  "nl-1507":
+    native: "female cousin"
+    notes:
+      "n1": "Nicht is female cousin, or niece. It is a de-word, de nicht, and it looks like niet (not) but means something different."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn nicht is klein.":
+        native: "My cousin is small."
+        bases:
+          "Mijn": "my"
+          "nicht": "female cousin"
+          "is": "is"
+          "klein": "small"
+      "Zij is mijn nicht.":
+        native: "She is my cousin."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "nicht": "female cousin"
+  "nl-1508":
+    native: "granddad"
+    notes:
+      "n1": "Opa is granddad, the everyday word. It is a de-word, de opa, and its plural is opa's."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn opa is thuis.":
+        native: "My granddad is at home."
+        bases:
+          "Mijn": "my"
+          "opa": "granddad"
+          "is": "is"
+          "thuis": "at home"
+      "Hij is mijn opa.":
+        native: "He is my granddad."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "opa": "granddad"
+  "nl-1509":
+    native: "grandma"
+    notes:
+      "n1": "Oma is grandma, the everyday word. It is a de-word, de oma, and its plural is oma's."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn oma is hier.":
+        native: "My grandma is here."
+        bases:
+          "Mijn": "my"
+          "oma": "grandma"
+          "is": "is"
+          "hier": "here"
+      "Zij is mijn oma.":
+        native: "She is my grandma."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "oma": "grandma"
+  "nl-1510":
+    native: "grandfather"
+    notes:
+      "n1": "Grootvader is grandfather. It is a de-word, de grootvader, with the plural grootvaders."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn grootvader is thuis.":
+        native: "My grandfather is at home."
+        bases:
+          "Mijn": "my"
+          "grootvader": "grandfather"
+          "is": "is"
+          "thuis": "at home"
+      "Hij is mijn grootvader.":
+        native: "He is my grandfather."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "grootvader": "grandfather"
+  "nl-1511":
+    native: "grandmother"
+    notes:
+      "n1": "Grootmoeder is grandmother. It is a de-word, de grootmoeder, with the plural grootmoeders."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn grootmoeder is hier.":
+        native: "My grandmother is here."
+        bases:
+          "Mijn": "my"
+          "grootmoeder": "grandmother"
+          "is": "is"
+          "hier": "here"
+      "Zij is mijn grootmoeder.":
+        native: "She is my grandmother."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "grootmoeder": "grandmother"
+  "nl-1512":
+    native: "man"
+    notes:
+      "n1": "Man is man, or husband in some uses. It is a de-word, de man, with the plural mannen."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is een man.":
+        native: "He is a man."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "een": "one"
+          "man": "man"
+      "Die man is groot.":
+        native: "That man is big."
+        bases:
+          "Die": "that"
+          "man": "man"
+          "is": "is"
+          "groot": "big"
+  "nl-1513":
+    native: "woman"
+    notes:
+      "n1": "Vrouw is woman, or wife in some uses. It is a de-word, de vrouw, with the plural vrouwen."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij is een vrouw.":
+        native: "She is a woman."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "een": "one"
+          "vrouw": "woman"
+      "Die vrouw is klein.":
+        native: "That woman is small."
+        bases:
+          "Die": "that"
+          "vrouw": "woman"
+          "is": "is"
+          "klein": "small"
+  "nl-1514":
+    native: "husband"
+    notes:
+      "n1": "Echtgenoot is husband, a formal word. It is a de-word, de echtgenoot, with the plural echtgenoten."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is mijn echtgenoot.":
+        native: "He is my husband."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "echtgenoot": "husband"
+      "Mijn echtgenoot is hier.":
+        native: "My husband is here."
+        bases:
+          "Mijn": "my"
+          "echtgenoot": "husband"
+          "is": "is"
+          "hier": "here"
+  "nl-1515":
+    native: "wife"
+    notes:
+      "n1": "Echtgenote is wife, a formal word. It is a de-word, de echtgenote, with the plural echtgenotes."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij is mijn echtgenote.":
+        native: "She is my wife."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "echtgenote": "wife"
+      "Mijn echtgenote is thuis.":
+        native: "My wife is at home."
+        bases:
+          "Mijn": "my"
+          "echtgenote": "wife"
+          "is": "is"
+          "thuis": "at home"
+  "nl-1516":
+    native: "partner"
+    notes:
+      "n1": "Partner is partner, for a husband, wife or a person one lives with. It is a de-word, de partner, with the plural partners."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is mijn partner.":
+        native: "He is my partner."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "partner": "partner"
+      "Zij is mijn partner.":
+        native: "She is my partner."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "partner": "partner"
+  "nl-1517":
+    native: "baby"
+    notes:
+      "n1": "Baby is baby. It is a de-word, de baby, and its plural is baby's."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn baby is klein.":
+        native: "My baby is small."
+        bases:
+          "Mijn": "my"
+          "baby": "baby"
+          "is": "is"
+          "klein": "small"
+      "Mijn baby is hier.":
+        native: "My baby is here."
+        bases:
+          "Mijn": "my"
+          "baby": "baby"
+          "is": "is"
+          "hier": "here"
+  "nl-1518":
+    native: "twins"
+    notes:
+      "n1": "Tweeling is twins, the two children born together. It is a de-word, de tweeling, with the plural tweelingen."
+    forms: { "pl": "plural" }
+    examples:
+      "Wij zijn een tweeling.":
+        native: "We are twins."
+        bases:
+          "Wij": "we"
+          "zijn": "are"
+          "een": "one"
+          "tweeling": "twins"
+      "Mijn tweeling is klein.":
+        native: "My twins are small."
+        bases:
+          "Mijn": "my"
+          "tweeling": "twins"
+          "is": "is"
+          "klein": "small"
+  "nl-1519":
+    native: "brother-in-law"
+    notes:
+      "n1": "Zwager is brother-in-law. It is a de-word, de zwager, with the plural zwagers."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is mijn zwager.":
+        native: "He is my brother-in-law."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "zwager": "brother-in-law"
+      "Mijn zwager is hier.":
+        native: "My brother-in-law is here."
+        bases:
+          "Mijn": "my"
+          "zwager": "brother-in-law"
+          "is": "is"
+          "hier": "here"
+  "nl-1520":
+    native: "mother-in-law"
+    notes:
+      "n1": "Schoonmoeder is mother-in-law. It is a de-word, de schoonmoeder, with the plural schoonmoeders."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij is mijn schoonmoeder.":
+        native: "She is my mother-in-law."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "schoonmoeder": "mother-in-law"
+      "Mijn schoonmoeder is thuis.":
+        native: "My mother-in-law is at home."
+        bases:
+          "Mijn": "my"
+          "schoonmoeder": "mother-in-law"
+          "is": "is"
+          "thuis": "at home"
+  "nl-1521":
+    native: "father-in-law"
+    notes:
+      "n1": "Schoonvader is father-in-law. It is a de-word, de schoonvader, with the plural schoonvaders."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is mijn schoonvader.":
+        native: "He is my father-in-law."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "schoonvader": "father-in-law"
+      "Mijn schoonvader is hier.":
+        native: "My father-in-law is here."
+        bases:
+          "Mijn": "my"
+          "schoonvader": "father-in-law"
+          "is": "is"
+          "hier": "here"
+  "nl-1522":
+    native: "family"
+    notes:
+      "n1": "Familie is family in the wide sense, all the relatives. It is a de-word, de familie, with the plural families; for parents and children living together, Dutch uses gezin."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn familie is groot.":
+        native: "My family is big."
+        bases:
+          "Mijn": "my"
+          "familie": "relatives"
+          "is": "is"
+          "groot": "big"
+      "Mijn familie is hier.":
+        native: "My family is here."
+        bases:
+          "Mijn": "my"
+          "familie": "relatives"
+          "is": "is"
+          "hier": "here"
+  "nl-1523":
+    native: "parent"
+    notes:
+      "n1": "Ouder is parent. It is a de-word, de ouder, and the plural ouders is used for both parents."
+    forms: { "pl": "plural" }
+    examples:
+      "Mijn ouders zijn hier.":
+        native: "My parents are here."
+        bases:
+          "Mijn": "my"
+          "ouders": "parents"
+          "zijn": "are"
+          "hier": "here"
+      "Mijn ouder is hier.":
+        native: "My parent is here."
+        bases:
+          "Mijn": "my"
+          "ouder": "parent"
+          "is": "is"
+          "hier": "here"
+  "nl-1524":
+    native: "immediate family"
+    notes:
+      "n1": "Gezin is the immediate family, the parents and children living together. It is a het-word, het gezin, with the plural gezinnen."
+    forms: { "pl": "plural" }
+    examples:
+      "Het gezin is groot.":
+        native: "The family is big."
+        bases:
+          "Het": "it"
+          "gezin": "immediate family"
+          "is": "is"
+          "groot": "big"
+      "Het gezin is hier.":
+        native: "The family is here."
+        bases:
+          "Het": "it"
+          "gezin": "immediate family"
+          "is": "is"
+          "hier": "here"
+  "nl-1525":
+    native: "friend"
+    notes:
+      "n1": "Vriend is friend, and for a boy or a man it also means boyfriend. It is a de-word, de vriend, with the plural vrienden."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is mijn vriend.":
+        native: "He is my friend."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "vriend": "friend"
+      "Mijn vriend is hier.":
+        native: "My friend is here."
+        bases:
+          "Mijn": "my"
+          "vriend": "friend"
+          "is": "is"
+          "hier": "here"
+  "nl-1526":
+    native: "female friend"
+    notes:
+      "n1": "Vriendin is female friend, and it also means girlfriend. It is a de-word, de vriendin, with the plural vriendinnen."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij is mijn vriendin.":
+        native: "She is my friend."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "vriendin": "female friend"
+      "Mijn vriendin is thuis.":
+        native: "My friend is at home."
+        bases:
+          "Mijn": "my"
+          "vriendin": "female friend"
+          "is": "is"
+          "thuis": "at home"
+  "nl-1527":
+    native: "grandson"
+    notes:
+      "n1": "Kleinzoon is grandson. It is a de-word, de kleinzoon, with the plural kleinzonen."
+    forms: { "pl": "plural" }
+    examples:
+      "Hij is mijn kleinzoon.":
+        native: "He is my grandson."
+        bases:
+          "Hij": "he"
+          "is": "is"
+          "mijn": "my"
+          "kleinzoon": "grandson"
+      "Mijn kleinzoon is klein.":
+        native: "My grandson is small."
+        bases:
+          "Mijn": "my"
+          "kleinzoon": "grandson"
+          "is": "is"
+          "klein": "small"
+  "nl-1528":
+    native: "granddaughter"
+    notes:
+      "n1": "Kleindochter is granddaughter. It is a de-word, de kleindochter, with the plural kleindochters."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij is mijn kleindochter.":
+        native: "She is my granddaughter."
+        bases:
+          "Zij": "she"
+          "is": "is"
+          "mijn": "my"
+          "kleindochter": "granddaughter"
+      "Mijn kleindochter is hier.":
+        native: "My granddaughter is here."
+        bases:
+          "Mijn": "my"
+          "kleindochter": "granddaughter"
+          "is": "is"
+          "hier": "here"
+  "nl-1529":
+    native: "married couple"
+    notes:
+      "n1": "Echtpaar is married couple. It is a het-word, het echtpaar, with the plural echtparen."
+    forms: { "pl": "plural" }
+    examples:
+      "Zij zijn een echtpaar.":
+        native: "They are a married couple."
+        bases:
+          "Zij": "she"
+          "zijn": "are"
+          "een": "one"
+          "echtpaar": "married couple"
+      "Het echtpaar is hier.":
+        native: "The married couple is here."
+        bases:
+          "Het": "it"
+          "echtpaar": "married couple"
+          "is": "is"
+          "hier": "here"
+  "nl-1530":
+    native: "girl"
+    notes:
+      "n1": "Meisje is girl. It is a het-word, het meisje, and the -je ending marks a small or young person, with the plural meisjes."
+    forms: { "pl": "plural" }
+    examples:
+      "Het meisje is klein.":
+        native: "The girl is small."
+        bases:
+          "Het": "it"
+          "meisje": "girl"
+          "is": "is"
+          "klein": "small"
+      "Het meisje is hier.":
+        native: "The girl is here."
+        bases:
+          "Het": "it"
+          "meisje": "girl"
+          "is": "is"
+          "hier": "here"
+  "nl-1531":
+    native: "boy"
+    notes:
+      "n1": "Jongen is boy. It is a de-word, de jongen, with the plural jongens."
+    forms: { "pl": "plural" }
+    examples:
+      "Die jongen is klein.":
+        native: "That boy is small."
+        bases:
+          "Die": "that"
+          "jongen": "boy"
+          "is": "is"
+          "klein": "small"
+      "Die jongen is hier.":
+        native: "That boy is here."
+        bases:
+          "Die": "that"
+          "jongen": "boy"
+          "is": "is"
+          "hier": "here"
+  "nl-1532":
+    native: "Close family"
+    explanation: "The close relatives: son, daughter, brother, sister, uncle, aunt, the two cousins, and the grandparents (opa, oma, grootvader, grootmoeder)."
+  "nl-1533":
+    native: "child"
+    notes:
+      "n1": "Kind is child, a het-word, het kind, with the plural kinderen. The diminutive kindje is used for a baby or a small child."
+    forms: { "pl": "plural" }
+    examples:
+      "Het kind slaapt.":
+        native: "The child sleeps."
+        bases:
+          "Het": "The"
+          "kind": "child"
+          "slaapt": "sleeps"
+      "Ik heb twee kinderen.":
+        native: "I have two children."
+        bases:
+          "Ik": "I"
+          "heb": "have"
+          "twee": "two"
+          "kinderen": "children"

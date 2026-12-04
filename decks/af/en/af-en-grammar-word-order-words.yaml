@@ -1,0 +1,171 @@
+schema: 1
+id: "af-en-grammar-word-order-words"
+kind: "layer"
+core: "af-grammar-word-order-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Small words for sentence order"
+description: "Eight small words the word-order sentences use: the article die, the article 'n, en, maar, is, het, dat and omdat. Read from the Wiktionary entries and Wikipedia's page on Afrikaans grammar. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "af-0460":
+    native: "the"
+    notes:
+      "n1": "Die is the one word for the: die huis, die kinders. It does not change for gender or number, because Afrikaans nouns have no gender. Source: Wiktionary, die."
+    examples:
+      "Die huis is groot.":
+        native: "The house is big."
+        bases:
+          "Die": "the"
+          "huis": "house"
+          "is": "am; are; is"
+          "groot": "big"
+      "Die kos is goed.":
+        native: "The food is good."
+        bases:
+          "Die": "the"
+          "kos": "food"
+          "is": "am; are; is"
+          "goed": "good"
+  "af-0461":
+    native: "a; an"
+    notes:
+      "n1": "'n is the one word for a and an, written with the apostrophe and said as a weak vowel; it does not change for gender. Compare een, the number one. Source: Wiktionary, 'n."
+    examples:
+      "Ek het 'n huis.":
+        native: "I have a house."
+        bases:
+          "Ek": "I"
+          "het": "have; has; (helper of the past)"
+          "n": "a; an"
+          "huis": "house"
+      "Dit is 'n groot huis.":
+        native: "It is a big house."
+        bases:
+          "Dit": "it; this; that"
+          "is": "am; are; is"
+          "n": "a; an"
+          "groot": "big"
+          "huis": "house"
+  "af-0462":
+    native: "and"
+    notes:
+      "n1": "En joins two words or two whole sentences: Ek eet en hy drink. Source: Wiktionary, en."
+    examples:
+      "Ek en jy.":
+        native: "You and I."
+        bases:
+          "Ek": "I"
+          "en": "and"
+          "jy": "you"
+      "Ek eet brood en kaas.":
+        native: "I eat bread and cheese."
+        bases:
+          "Ek": "I"
+          "eet": "to eat"
+          "brood": "bread"
+          "en": "and"
+          "kaas": "cheese"
+  "af-0463":
+    native: "but; however"
+    notes:
+      "n1": "Maar joins two whole sentences, each with its own verb in second place, as in Wikipedia's Hy is in die hospitaal, maar hy eet nie. Source: Wiktionary, maar."
+    examples:
+      "Ek werk, maar hy slaap.":
+        native: "I work, but he sleeps."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "maar": "but; however"
+          "hy": "he"
+          "slaap": "to sleep"
+      "Dit is klein, maar goed.":
+        native: "It is small, but good."
+        bases:
+          "Dit": "it; this; that"
+          "is": "am; are; is"
+          "klein": "small"
+          "maar": "but; however"
+          "goed": "good"
+  "af-0464":
+    native: "am; are; is"
+    notes:
+      "n1": "Is is the present of wees, to be, for every person: ek is, jy is, hy is, ons is, julle is, hulle is (Wikipedia's page on Afrikaans grammar). Wiktionary also gives it as the helper of some perfect forms. Source: Wiktionary, is."
+    examples:
+      "Hy is hier.":
+        native: "He is here."
+        bases:
+          "Hy": "he"
+          "is": "am; are; is"
+          "hier": "here"
+      "Ons is groot.":
+        native: "We are big."
+        bases:
+          "Ons": "we"
+          "is": "am; are; is"
+          "groot": "big"
+  "af-0465":
+    native: "have; has; (helper of the past)"
+    notes:
+      "n1": "Het is the present of hê, to have, for every person: ek het, hy het, ons het. It is also the helper of the past: Ek het dit gebreek, I broke it (Wikipedia's page on Afrikaans grammar). Source: Wiktionary, het."
+    examples:
+      "Ek het 'n huis.":
+        native: "I have a house."
+        bases:
+          "Ek": "I"
+          "het": "have; has; (helper of the past)"
+          "n": "a; an"
+          "huis": "house"
+      "Hy het brood gekoop.":
+        native: "He bought bread."
+        bases:
+          "Hy": "he"
+          "het": "have; has; (helper of the past)"
+          "brood": "bread"
+          "gekoop": "bought"
+  "af-0466":
+    native: "that (joining a clause)"
+    notes:
+      "n1": "Dat starts a clause that hangs on another one, and the verb of that clause goes to the end: Ek weet dat hy siek is (Wikipedia's page on Afrikaans grammar). Source: Wiktionary, dat."
+    examples:
+      "Ek weet dat hy hier is.":
+        native: "I know that he is here."
+        bases:
+          "Ek": "I"
+          "weet": "to know (a fact)"
+          "dat": "that (joining a clause)"
+          "hy": "he"
+          "hier": "here"
+          "is": "am; are; is"
+      "Ek dink dat hy kom.":
+        native: "I think that he is coming."
+        bases:
+          "Ek": "I"
+          "dink": "to think"
+          "dat": "that (joining a clause)"
+          "hy": "he"
+          "kom": "to come"
+  "af-0467":
+    native: "because"
+    notes:
+      "n1": "Omdat starts a clause that hangs on another one, so its verb goes to the end: Sy rus, omdat sy moeg is, she is resting because she is tired (Wikipedia's page on Afrikaans grammar). Source: Wiktionary, omdat."
+    examples:
+      "Hy slaap, omdat dit nag is.":
+        native: "He sleeps because it is night."
+        bases:
+          "Hy": "he"
+          "slaap": "to sleep"
+          "omdat": "because"
+          "dit": "it; this; that"
+          "nag": "night"
+          "is": "am; are; is"
+      "Ek bly tuis, omdat dit koud is.":
+        native: "I stay at home because it is cold."
+        bases:
+          "Ek": "I"
+          "bly": "to live (somewhere); to stay"
+          "tuis": "at home"
+          "omdat": "because"
+          "dit": "it; this; that"
+          "koud": "cold"
+          "is": "am; are; is"

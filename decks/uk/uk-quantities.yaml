@@ -1,0 +1,428 @@
+schema: 1
+id: "uk-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-1790"
+    target: "кількість"
+    reading: "kilkist"
+    ipa: "ˈkʲilʲkʲisʲtʲ"
+    phonetic: "[ˈkʲilʲkʲis̪ʲtʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Яка кількість?", reading: "Yaka kilkist?", ipa: "jɑˈkɑ ˈkʲilʲkʲisʲtʲ", bases: [{ word: "Яка", base: "який", reading: "yaka" }, { word: "кількість", base: "кількість", reading: "kilkist" }] }
+  - id: "uk-1791"
+    target: "максимум"
+    reading: "maksymum"
+    ipa: "ˈmɑksɪmum"
+    phonetic: "[ˈmɑks̪emʊm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це максимум.", reading: "Tse maksymum.", ipa: "tsɛ ˈmɑksɪmum", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "максимум", base: "максимум", reading: "maksymum" }] }
+  - id: "uk-1792"
+    target: "мінімум"
+    reading: "minimum"
+    ipa: "ˈminʲimum"
+    phonetic: "[ˈmin̪ʲimʊm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це мінімум.", reading: "Tse minimum.", ipa: "tsɛ ˈminʲimum", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мінімум", base: "мінімум", reading: "minimum" }] }
+  - id: "uk-1793"
+    target: "сантиметр"
+    reading: "santymetr"
+    ipa: "sɑntɪˈmɛtr"
+    phonetic: "[s̪ɐn̪t̪eˈmɛt̪ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це сантиметр.", reading: "Tse santymetr.", ipa: "tsɛ sɑntɪˈmɛtr", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "сантиметр", base: "сантиметр", reading: "santymetr" }] }
+  - id: "uk-1794"
+    target: "тонна"
+    reading: "tonna"
+    ipa: "ˈtɔnːɑ"
+    phonetic: "[ˈt̪ɔn̪ːɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це тонна.", reading: "Tse tonna.", ipa: "tsɛ ˈtɔnːɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "тонна", base: "тонна", reading: "tonna" }] }
+  - id: "uk-1795"
+    target: "дюжина"
+    reading: "diuzhyna"
+    ipa: "ˈdʲuʒɪnɑ"
+    phonetic: "[ˈd̪ʲuʒen̪ɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це дюжина.", reading: "Tse diuzhyna.", ipa: "tsɛ ˈdʲuʒɪnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "дюжина", base: "дюжина", reading: "diuzhyna" }] }
+  - id: "uk-1796"
+    target: "кілька"
+    reading: "kilka"
+    ipa: "ˈkʲilʲkɑ"
+    phonetic: "[ˈkʲilʲkɐ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я знаю кілька.", reading: "Ya znaiu kilka.", ipa: "jɑ ˈznɑju ˈkʲilʲkɑ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "знаю", base: "знати", reading: "znaiu" }, { word: "кілька", base: "кілька", reading: "kilka" }] }
+  - id: "uk-1797"
+    target: "багато"
+    reading: "bahato"
+    ipa: "bɑˈɦɑtɔ"
+    phonetic: "[bɐˈɦɑt̪o]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я багато думаю.", reading: "Ya bahato dumaiu.", ipa: "jɑ bɑˈɦɑtɔ ˈdumɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "багато", base: "багато", reading: "bahato" }, { word: "думаю", base: "думати", reading: "dumaiu" }] }
+  - id: "uk-1798"
+    target: "мало"
+    reading: "malo"
+    ipa: "ˈmɑlɔ"
+    phonetic: "[ˈmɑɫo]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я мало їм.", reading: "Ya malo yim.", ipa: "jɑ ˈmɑlɔ jim", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "мало", base: "мало", reading: "malo" }, { word: "їм", base: "їсти", reading: "yim" }] }
+  - id: "uk-1799"
+    target: "стільки"
+    reading: "stilky"
+    ipa: "ˈsʲtʲilʲkɪ"
+    phonetic: "[ˈs̪ʲtʲilʲke]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я їм стільки.", reading: "Ya yim stilky.", ipa: "jɑ jim ˈsʲtʲilʲkɪ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "їм", base: "їсти", reading: "yim" }, { word: "стільки", base: "стільки", reading: "stilky" }] }
+  - id: "uk-1800"
+    target: "достатньо"
+    reading: "dostatno"
+    ipa: "dɔsˈtɑtʲnʲɔ"
+    phonetic: "[d̪os̪ˈt̪ɑtʲn̪ʲo]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це достатньо.", reading: "Tse dostatno.", ipa: "tsɛ dɔsˈtɑtʲnʲɔ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "достатньо", base: "достатньо", reading: "dostatno" }] }
+  - id: "uk-1801"
+    target: "половина"
+    reading: "polovyna"
+    ipa: "pɔlɔˈʋɪnɑ"
+    phonetic: "[poɫoˈʋɪ̞n̪ɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це половина.", reading: "Tse polovyna.", ipa: "tsɛ pɔlɔˈʋɪnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "половина", base: "половина", reading: "polovyna" }] }
+  - id: "uk-1802"
+    target: "чверть"
+    reading: "chvert"
+    ipa: "tʃʋɛrʲtʲ"
+    phonetic: "[tʃʋɛɾʲtʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це чверть.", reading: "Tse chvert.", ipa: "tsɛ tʃʋɛrʲtʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "чверть", base: "чверть", reading: "chvert" }] }
+  - id: "uk-1803"
+    target: "пара"
+    reading: "para"
+    ipa: "ˈpɑrɑ"
+    phonetic: "[ˈpɑɾɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це пара.", reading: "Tse para.", ipa: "tsɛ ˈpɑrɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "пара", base: "пара", reading: "para" }] }
+  - id: "uk-1804"
+    target: "більше"
+    reading: "bilshe"
+    ipa: "ˈbilʲʃɛ"
+    phonetic: "[ˈbilʲʃe]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я їм більше.", reading: "Ya yim bilshe.", ipa: "jɑ jim ˈbilʲʃɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "їм", base: "їсти", reading: "yim" }, { word: "більше", base: "більше", reading: "bilshe" }] }
+  - id: "uk-1805"
+    target: "менше"
+    reading: "menshe"
+    ipa: "ˈmɛnʃɛ"
+    phonetic: "[ˈmɛn̪ʃe]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я п'ю менше.", reading: "Ya piu menshe.", ipa: "jɑ pju ˈmɛnʃɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "п'ю", base: "пити", reading: "piu" }, { word: "менше", base: "менше", reading: "menshe" }] }
+  - id: "uk-1806"
+    target: "найбільше"
+    reading: "naibilshe"
+    ipa: "nɑjˈbilʲʃɛ"
+    phonetic: "[n̪ɐjˈbilʲʃe]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я їм найбільше.", reading: "Ya yim naibilshe.", ipa: "jɑ jim nɑjˈbilʲʃɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "їм", base: "їсти", reading: "yim" }, { word: "найбільше", base: "найбільше", reading: "naibilshe" }] }
+  - id: "uk-1807"
+    target: "усі"
+    reading: "usi"
+    ipa: "uˈsʲi"
+    phonetic: "[ʊˈs̪ʲi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Усі тут.", reading: "Usi tut.", ipa: "uˈsʲi tut", bases: [{ word: "Усі", base: "усі", reading: "usi" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1808"
+    target: "порція"
+    reading: "portsiia"
+    ipa: "ˈpɔrʲtsʲijɑ"
+    phonetic: "[ˈpɔɾʲt̪s̪ʲijɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це порція їжі.", reading: "Tse portsiia yizhi.", ipa: "tsɛ ˈpɔrʲtsʲijɑ ˈjiʒi", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "порція", base: "порція", reading: "portsiia" }, { word: "їжі", base: "їжа", reading: "yizhi" }] }
+  - id: "uk-1809"
+    target: "літр"
+    reading: "litr"
+    ipa: "lʲitr"
+    phonetic: "[lʲit̪ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це літр води.", reading: "Tse litr vody.", ipa: "tsɛ lʲitr ʋɔˈdɪ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "літр", base: "літр", reading: "litr" }, { word: "води", base: "вода", reading: "vody" }] }
+  - id: "uk-1810"
+    target: "кілограм"
+    reading: "kilohram"
+    ipa: "kʲilɔɦˈrɑm"
+    phonetic: "[kʲiɫoɦˈɾɑm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це кілограм.", reading: "Tse kilohram.", ipa: "tsɛ kʲilɔɦˈrɑm", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "кілограм", base: "кілограм", reading: "kilohram" }] }
+  - id: "uk-1811"
+    target: "грам"
+    reading: "hram"
+    ipa: "ɦrɑm"
+    phonetic: "[ɦɾɑm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це грам.", reading: "Tse hram.", ipa: "tsɛ ɦrɑm", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "грам", base: "грам", reading: "hram" }] }
+  - id: "uk-1812"
+    target: "метр"
+    reading: "metr"
+    ipa: "mɛtr"
+    phonetic: "[mɛt̪ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це метр.", reading: "Tse metr.", ipa: "tsɛ mɛtr", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "метр", base: "метр", reading: "metr" }] }
+  - id: "uk-1813"
+    target: "кілометр"
+    reading: "kilometr"
+    ipa: "kʲilɔˈmɛtr"
+    phonetic: "[kʲiɫoˈmɛt̪ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це кілометр.", reading: "Tse kilometr.", ipa: "tsɛ kʲilɔˈmɛtr", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "кілометр", base: "кілометр", reading: "kilometr" }] }
+  - id: "uk-1814"
+    target: "склянка"
+    reading: "sklianka"
+    ipa: "ˈsklʲɑnkɑ"
+    phonetic: "[ˈs̪klʲɑn̪kɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це склянка води.", reading: "Tse sklianka vody.", ipa: "tsɛ ˈsklʲɑnkɑ ʋɔˈdɪ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "склянка", base: "склянка", reading: "sklianka" }, { word: "води", base: "вода", reading: "vody" }] }
+  - id: "uk-1815"
+    target: "пляшка"
+    reading: "pliashka"
+    ipa: "ˈplʲɑʃkɑ"
+    phonetic: "[ˈplʲɑʃkɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це пляшка.", reading: "Tse pliashka.", ipa: "tsɛ ˈplʲɑʃkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "пляшка", base: "пляшка", reading: "pliashka" }] }
+  - id: "uk-1816"
+    target: "шматок"
+    reading: "shmatok"
+    ipa: "ʃmɑˈtɔk"
+    phonetic: "[ʃmɐˈt̪ɔk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це шматок їжі.", reading: "Tse shmatok yizhi.", ipa: "tsɛ ʃmɑˈtɔk ˈjiʒi", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "шматок", base: "шматок", reading: "shmatok" }, { word: "їжі", base: "їжа", reading: "yizhi" }] }
+  - id: "uk-1817"
+    target: "коробка"
+    reading: "korobka"
+    ipa: "kɔˈrɔbkɑ"
+    phonetic: "[koˈɾɔbkɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це коробка.", reading: "Tse korobka.", ipa: "tsɛ kɔˈrɔbkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "коробка", base: "коробка", reading: "korobka" }] }
+  - id: "uk-1818"
+    target: "купа"
+    reading: "kupa"
+    ipa: "ˈkupɑ"
+    phonetic: "[ˈkupɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це купа.", reading: "Tse kupa.", ipa: "tsɛ ˈkupɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "купа", base: "купа", reading: "kupa" }] }
+  - id: "uk-1819"
+    target: "частина"
+    reading: "chastyna"
+    ipa: "tʃɑsˈtɪnɑ"
+    phonetic: "[tʃɐs̪ˈt̪ɪ̞n̪ɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це частина.", reading: "Tse chastyna.", ipa: "tsɛ tʃɑsˈtɪnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "частина", base: "частина", reading: "chastyna" }] }
+  - id: "uk-1820"
+    target: "відсоток"
+    reading: "vidsotok"
+    ipa: "ʋidˈsɔtɔk"
+    phonetic: "[ʋid̪ˈs̪ɔt̪ok]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це відсоток.", reading: "Tse vidsotok.", ipa: "tsɛ ʋidˈsɔtɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "відсоток", base: "відсоток", reading: "vidsotok" }] }
+  - id: "uk-1821"
+    target: "повний"
+    reading: "povnyi"
+    ipa: "ˈpɔʋnɪj"
+    phonetic: "[ˈpɔwn̪ej]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Склянка повна.", reading: "Sklianka povna.", ipa: "ˈsklʲɑnkɑ ˈpɔʋnɑ", bases: [{ word: "Склянка", base: "склянка", reading: "sklianka" }, { word: "повна", base: "повний", reading: "povna" }] }
+  - id: "uk-1822"
+    target: "порожній"
+    reading: "porozhnii"
+    ipa: "pɔˈrɔʒnʲij"
+    phonetic: "[poˈɾɔʒn̪ʲij]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["quantities"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Пляшка порожня.", reading: "Pliashka porozhnia.", ipa: "ˈplʲɑʃkɑ pɔˈrɔʒnʲɑ", bases: [{ word: "Пляшка", base: "пляшка", reading: "pliashka" }, { word: "порожня", base: "порожній", reading: "porozhnia" }] }

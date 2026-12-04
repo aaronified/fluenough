@@ -1,0 +1,27 @@
+schema: 1
+id: "af-en-grammar-word-order"
+kind: "layer"
+core: "af-grammar-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order"
+description: "Seven sentences, each shown five ways: a plain sentence, a sentence that starts with a time word, a yes-or-no question, a sentence about the past and a sentence after dat, that. They show that the verb is second in a main clause, first in a question and last after dat. Written from Wikipedia's page on Afrikaans grammar and the Wiktionary entries of the words. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Word order"
+  slot_name: "sentence type"
+  slots:
+    "main": "a plain sentence: subject, verb, object"
+    "time-first": "a sentence that starts with vandag (today): the verb stays second"
+    "question": "a yes-or-no question: the verb comes first"
+    "past": "the past: het second, the ge- word at the end"
+    "with-dat": "after Ek weet dat: the verb goes to the end"
+  entries:
+    "koop": "to buy. He buys bread; Today he buys bread; Does he buy bread?; He bought bread; I know that he buys bread"
+    "maak": "to make. He makes coffee; Today he makes coffee; Does he make coffee?; He made coffee; I know that he makes coffee"
+    "drink": "to drink. He drinks water; Today he drinks water; Does he drink water?; He drank water; I know that he drinks water"
+    "lees": "to read. He reads the question; Today he reads the question; Does he read the question?; He read the question; I know that he reads the question"
+    "skryf": "to write. He writes the number; Today he writes the number; Does he write the number?; He wrote the number; I know that he writes the number"
+    "sien": "to see. He sees the bus; Today he sees the bus; Does he see the bus?; He saw the bus; I know that he sees the bus"
+    "kry": "to get. He gets money; Today he gets money; Does he get money?; He got money; I know that he gets money"
+  notes: "In a main clause the verb that carries the tense stands in second place (Wikipedia's page on Afrikaans grammar): Hy koop brood. When something else comes first, such as vandag, the subject moves behind the verb: Vandag koop hy brood. A yes-or-no question starts with the verb, as in Wikipedia's Sal jy my help? A question word comes first and the verb second, as in Wikipedia's Waar is jy? The past is made with het in second place and the ge- form of the verb at the end: Hy het 'n huis gekoop (Wikipedia). After dat the verb goes to the end of its clause: Ek weet dat hy siek is (Wikipedia). The ge- word is the dictionary form with ge- before it: koop, gekoop; the forms gekoop, gemaak, gedrink, gelees, geskryf, gesien and gekry are those the Wiktionary entries list as the past participle. Sources: Wikipedia, Afrikaans grammar; Wiktionary entries koop, maak, drink, lees, skryf, sien, kry, het, dat."

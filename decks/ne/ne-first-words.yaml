@@ -11,6 +11,8 @@ cards:
     target: "हो"
     reading: "ho"
     ipa: "ɦo"
+    phonetic: "[ɦo]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -20,19 +22,21 @@ cards:
         reading: "ho, yo pānī ho."
         ipa: "ɦo jo paːni ɦo"
         bases:
-          - { word: "हो", base: "हुनु", reading: "ho" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
           - { word: "यो", base: "यो", reading: "yo" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "हो, म आउँछु।"
         reading: "ho, ma āũchu."
-        ipa: "ɦo mə aːũt͡ʃʰu"
+        ipa: "ɦo mʌ aːũt͡sʰu"
         bases:
           - { word: "म", base: "म", reading: "ma" }
-          - { word: "आउँछु", base: "आउनु", reading: "āũchu" }
+          - { word: "आउँछु", base: "आउनु", reading: "āunu" }
   - id: "ne-0102"
     target: "होइन"
     reading: "hoina"
-    ipa: "ɦoina"
+    ipa: "ɦoinʌ"
+    phonetic: "[ɦoinʌ]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -40,89 +44,97 @@ cards:
     examples:
       - target: "होइन, यो घर होइन।"
         reading: "hoina, yo ghar hoina."
-        ipa: "ɦoina jo ɡʱər ɦoina"
+        ipa: "ɦoinʌ jo ɡʱʌr ɦoinʌ"
         bases:
           - { word: "यो", base: "यो", reading: "yo" }
           - { word: "घर", base: "घर", reading: "ghar" }
       - target: "होइन, धन्यवाद।"
         reading: "hoina, dhanyavād."
-        ipa: "ɦoina d̪ʱənjəʋaːd̪"
+        ipa: "ɦoinʌ d̪ʱʌnjʌwaːd̪"
         bases:
           - { word: "धन्यवाद", base: "धन्यवाद", reading: "dhanyavād" }
   - id: "ne-0103"
     target: "म"
     reading: "ma"
-    ipa: "mə"
+    ipa: "mʌ"
+    phonetic: "[mʌ]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "म विद्यार्थी हुँ।"
-        reading: "ma vidyārthī hum̐."
-        ipa: "mə ʋidjaːrt̪ʰi ɦũ"
+        reading: "ma vidyārthī hũ."
+        ipa: "mʌ bid̪jaːrt̪ʰi ɦũ"
         bases:
           - { word: "म", base: "म", reading: "ma" }
           - { word: "विद्यार्थी", base: "विद्यार्थी", reading: "vidyārthī" }
-          - { word: "हुँ", base: "हुनु", reading: "hum̐" }
+          - { word: "हुँ", base: "हुनु", reading: "hunu" }
       - target: "म ठीक छु।"
-        reading: "ma ṭhīk chhu."
-        ipa: "mə ʈʰik t͡ʃʰu"
+        reading: "ma ṭhīk chu."
+        ipa: "mʌ ʈʰik t͡sʰu"
         bases:
           - { word: "म", base: "म", reading: "ma" }
           - { word: "ठीक", base: "ठीक", reading: "ṭhīk" }
-          - { word: "छु", base: "छु", reading: "chhu" }
+          - { word: "छु", base: "छु", reading: "chu" }
   - id: "ne-0104"
     target: "तपाईं"
-    reading: "tapāīm̐"
-    ipa: "təpaːĩ"
+    reading: "tapāīṁ"
+    ipa: "t̪ʌpaːĩ"
+    phonetic: "[t̪ʌpaːĩ]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "तपाईं ठीक हुनुहुन्छ?"
-        reading: "tapāīm̐ ṭhīk hunuhunchha?"
-        ipa: "təpaːĩ ʈʰik ɦunuɦunt͡ʃʰə"
+        reading: "tapāīṁ ṭhīk hunuhuncha?"
+        ipa: "t̪ʌpaːĩ ʈʰik ɦunuɦunt͡sʰʌ"
         bases:
-          - { word: "तपाईं", base: "तपाईं", reading: "tapāīm̐" }
+          - { word: "तपाईं", base: "तपाईं", reading: "tapāīṁ" }
           - { word: "ठीक", base: "ठीक", reading: "ṭhīk" }
-          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunuhunchha" }
+          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
       - target: "तपाईं नेपाली हुनुहुन्छ?"
-        reading: "tapāīm̐ nepālī hunuhunchha?"
-        ipa: "təpaːĩ nepaːli ɦunuɦunt͡ʃʰə"
+        reading: "tapāīṁ nepālī hunuhuncha?"
+        ipa: "t̪ʌpaːĩ nepaːli ɦunuɦunt͡sʰʌ"
         bases:
-          - { word: "तपाईं", base: "तपाईं", reading: "tapāīm̐" }
+          - { word: "तपाईं", base: "तपाईं", reading: "tapāīṁ" }
           - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
-          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunuhunchha" }
+          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
   - id: "ne-0105"
     target: "उहाँ"
     reading: "uhām̐"
-    ipa: "uɦaːĩ"
+    ipa: "uɦãː"
+    phonetic: "[uɦãː]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "उहाँ मेरो आमा हुनुहुन्छ।"
-        reading: "uhām̐ mero āmā hunuhunchha."
-        ipa: "uɦaːĩ mero aːmaː ɦunuɦunt͡ʃʰə"
+        reading: "uhām̐ mero āmā hunuhuncha."
+        ipa: "uɦãː mero aːmaː ɦunuɦunt͡sʰʌ"
         bases:
           - { word: "उहाँ", base: "उहाँ", reading: "uhām̐" }
           - { word: "मेरो", base: "मेरो", reading: "mero" }
           - { word: "आमा", base: "आमा", reading: "āmā" }
-          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunuhunchha" }
+          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
       - target: "उहाँ घरमा हुनुहुन्छ।"
-        reading: "uhām̐ gharmā hunuhunchha."
-        ipa: "uɦaːĩ ɡərmaː ɦunuɦunt͡ʃʰə"
+        reading: "uhām̐ gharmā hunuhuncha."
+        ipa: "uɦãː ɡʱʌrmaː ɦunuɦunt͡sʰʌ"
         bases:
           - { word: "उहाँ", base: "उहाँ", reading: "uhām̐" }
-          - { word: "घरमा", base: "घर", reading: "gharmā" }
-          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunuhunchha" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
   - id: "ne-0106"
     target: "हामी"
     reading: "hāmī"
     ipa: "ɦaːmi"
+    phonetic: "[ɦaːmi]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
@@ -130,22 +142,24 @@ cards:
     examples:
       - target: "हामी नेपाली हौं।"
         reading: "hāmī nepālī hauṁ."
-        ipa: "ɦaːmi nepaːli ɦɔũ"
+        ipa: "ɦaːmi nepaːli ɦʌũ"
         bases:
           - { word: "हामी", base: "हामी", reading: "hāmī" }
           - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
-          - { word: "हौं", base: "हुनु", reading: "hauṁ" }
+          - { word: "हौं", base: "हुनु", reading: "hunu" }
       - target: "हामी घर जान्छौं।"
-        reading: "hāmī ghar jānchhau."
-        ipa: "ɦaːmi ɡər d͡ʑaːn t͡ʃʰɔu"
+        reading: "hāmī ghar jānchauṁ."
+        ipa: "ɦaːmi ɡʱʌr d͡zaːnt͡sʰʌũ"
         bases:
           - { word: "हामी", base: "हामी", reading: "hāmī" }
           - { word: "घर", base: "घर", reading: "ghar" }
-          - { word: "जान्छौं", base: "जानु", reading: "jānchhau" }
+          - { word: "जान्छौं", base: "जानु", reading: "jānu" }
   - id: "ne-0107"
     target: "उनीहरू"
     reading: "unīharū"
-    ipa: "unɪɦəru"
+    ipa: "uniɦʌru"
+    phonetic: "[uniɦʌɾu]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
@@ -153,21 +167,23 @@ cards:
     examples:
       - target: "उनीहरू पढ्छन्।"
         reading: "unīharū paḍhchan."
-        ipa: "unɪɦəru pəɖʱt͡ʃʰən"
+        ipa: "uniɦʌru pʌɖʱt͡sʰʌn"
         bases:
           - { word: "उनीहरू", base: "उनीहरू", reading: "unīharū" }
-          - { word: "पढ्छन्", base: "पढ्नु", reading: "paḍhchan" }
+          - { word: "पढ्छन्", base: "पढ्नु", reading: "paḍhnu" }
       - target: "उनीहरू नेपाली हुन्।"
         reading: "unīharū nepālī hun."
-        ipa: "unɪɦəru nepaːli ɦun"
+        ipa: "uniɦʌru nepaːli ɦun"
         bases:
           - { word: "उनीहरू", base: "उनीहरू", reading: "unīharū" }
           - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
-          - { word: "हुन्", base: "हुनु", reading: "hun" }
+          - { word: "हुन्", base: "हुनु", reading: "hunu" }
   - id: "ne-0108"
     target: "एक"
     reading: "ek"
     ipa: "ek"
+    phonetic: "[ek]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -182,38 +198,42 @@ cards:
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "एक कप चिया।"
         reading: "ek kap ciyā."
-        ipa: "ek kəp t͡ʃijaː"
+        ipa: "ek kʌp t͡sijaː"
         bases:
           - { word: "एक", base: "एक", reading: "ek" }
           - { word: "कप", base: "कप", reading: "kap" }
           - { word: "चिया", base: "चिया", reading: "ciyā" }
   - id: "ne-0109"
     target: "दुई"
-    reading: "dui"
-    ipa: "dui"
+    reading: "duī"
+    ipa: "d̪ui"
+    phonetic: "[d̪ui]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "दुई गिलास पानी।"
-        reading: "dui gilās pānī."
-        ipa: "dui ɡilaːs paːni"
+        reading: "duī gilās pānī."
+        ipa: "d̪ui ɡilaːs paːni"
         bases:
-          - { word: "दुई", base: "दुई", reading: "dui" }
+          - { word: "दुई", base: "दुई", reading: "duī" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "दुई कप चिया।"
-        reading: "dui kap ciyā."
-        ipa: "dui kəp t͡ʃijaː"
+        reading: "duī kap ciyā."
+        ipa: "d̪ui kʌp t͡sijaː"
         bases:
-          - { word: "दुई", base: "दुई", reading: "dui" }
+          - { word: "दुई", base: "दुई", reading: "duī" }
           - { word: "कप", base: "कप", reading: "kap" }
           - { word: "चिया", base: "चिया", reading: "ciyā" }
   - id: "ne-0110"
     target: "तीन"
     reading: "tīn"
-    ipa: "tiːn"
+    ipa: "t̪in"
+    phonetic: "[t̪in]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -221,14 +241,14 @@ cards:
     examples:
       - target: "तीन गिलास पानी।"
         reading: "tīn gilās pānī."
-        ipa: "tiːn ɡilaːs paːni"
+        ipa: "t̪in ɡilaːs paːni"
         bases:
           - { word: "तीन", base: "तीन", reading: "tīn" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "तीन कप चिया।"
         reading: "tīn kap ciyā."
-        ipa: "tiːn kəp t͡ʃijaː"
+        ipa: "t̪in kʌp t͡sijaː"
         bases:
           - { word: "तीन", base: "तीन", reading: "tīn" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -236,7 +256,9 @@ cards:
   - id: "ne-0111"
     target: "चार"
     reading: "cār"
-    ipa: "t͡ʃaːr"
+    ipa: "t͡saːr"
+    phonetic: "[t͡saːr]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -244,14 +266,14 @@ cards:
     examples:
       - target: "चार गिलास पानी।"
         reading: "cār gilās pānī."
-        ipa: "t͡ʃaːr ɡilaːs paːni"
+        ipa: "t͡saːr ɡilaːs paːni"
         bases:
           - { word: "चार", base: "चार", reading: "cār" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "चार कप चिया।"
         reading: "cār kap ciyā."
-        ipa: "t͡ʃaːr kəp t͡ʃijaː"
+        ipa: "t͡saːr kʌp t͡sijaː"
         bases:
           - { word: "चार", base: "चार", reading: "cār" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -259,7 +281,9 @@ cards:
   - id: "ne-0112"
     target: "पाँच"
     reading: "pām̐c"
-    ipa: "paːɲt͡ʃ"
+    ipa: "pãːt͡s"
+    phonetic: "[pãːt͡s]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -267,14 +291,14 @@ cards:
     examples:
       - target: "पाँच गिलास पानी।"
         reading: "pām̐c gilās pānī."
-        ipa: "paːɲt͡ʃ ɡilaːs paːni"
+        ipa: "pãːt͡s ɡilaːs paːni"
         bases:
           - { word: "पाँच", base: "पाँच", reading: "pām̐c" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "पाँच कप चिया।"
         reading: "pām̐c kap ciyā."
-        ipa: "paːɲt͡ʃ kəp t͡ʃijaː"
+        ipa: "pãːt͡s kʌp t͡sijaː"
         bases:
           - { word: "पाँच", base: "पाँच", reading: "pām̐c" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -282,7 +306,9 @@ cards:
   - id: "ne-0113"
     target: "छ"
     reading: "cha"
-    ipa: "t͡ʃʰə"
+    ipa: "t͡sʰʌ"
+    phonetic: "[t͡sʰʌ]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -290,14 +316,14 @@ cards:
     examples:
       - target: "छ गिलास पानी।"
         reading: "cha gilās pānī."
-        ipa: "t͡ʃʰə ɡilaːs paːni"
+        ipa: "t͡sʰʌ ɡilaːs paːni"
         bases:
           - { word: "छ", base: "छ", reading: "cha" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "छ कप चिया।"
         reading: "cha kap ciyā."
-        ipa: "t͡ʃʰə kəp t͡ʃijaː"
+        ipa: "t͡sʰʌ kʌp t͡sijaː"
         bases:
           - { word: "छ", base: "छ", reading: "cha" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -305,7 +331,9 @@ cards:
   - id: "ne-0114"
     target: "सात"
     reading: "sāt"
-    ipa: "saːt"
+    ipa: "saːt̪"
+    phonetic: "[saːt̪]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -313,14 +341,14 @@ cards:
     examples:
       - target: "सात गिलास पानी।"
         reading: "sāt gilās pānī."
-        ipa: "saːt ɡilaːs paːni"
+        ipa: "saːt̪ ɡilaːs paːni"
         bases:
           - { word: "सात", base: "सात", reading: "sāt" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "सात कप चिया।"
         reading: "sāt kap ciyā."
-        ipa: "saːt kəp t͡ʃijaː"
+        ipa: "saːt̪ kʌp t͡sijaː"
         bases:
           - { word: "सात", base: "सात", reading: "sāt" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -329,6 +357,8 @@ cards:
     target: "आठ"
     reading: "āṭh"
     ipa: "aːʈʰ"
+    phonetic: "[aːʈʰ]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -343,7 +373,7 @@ cards:
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "आठ कप चिया।"
         reading: "āṭh kap ciyā."
-        ipa: "aːʈʰ kəp t͡ʃijaː"
+        ipa: "aːʈʰ kʌp t͡sijaː"
         bases:
           - { word: "आठ", base: "आठ", reading: "āṭh" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -351,7 +381,9 @@ cards:
   - id: "ne-0116"
     target: "नौ"
     reading: "nau"
-    ipa: "nau"
+    ipa: "nʌu"
+    phonetic: "[nʌu]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -359,14 +391,14 @@ cards:
     examples:
       - target: "नौ गिलास पानी।"
         reading: "nau gilās pānī."
-        ipa: "nau ɡilaːs paːni"
+        ipa: "nʌu ɡilaːs paːni"
         bases:
           - { word: "नौ", base: "नौ", reading: "nau" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "नौ कप चिया।"
         reading: "nau kap ciyā."
-        ipa: "nau kəp t͡ʃijaː"
+        ipa: "nʌu kʌp t͡sijaː"
         bases:
           - { word: "नौ", base: "नौ", reading: "nau" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -374,7 +406,9 @@ cards:
   - id: "ne-0117"
     target: "दस"
     reading: "das"
-    ipa: "dəs"
+    ipa: "d̪ʌs"
+    phonetic: "[d̪ʌs]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -382,14 +416,14 @@ cards:
     examples:
       - target: "दस गिलास पानी।"
         reading: "das gilās pānī."
-        ipa: "dəs ɡilaːs paːni"
+        ipa: "d̪ʌs ɡilaːs paːni"
         bases:
           - { word: "दस", base: "दस", reading: "das" }
           - { word: "गिलास", base: "गिलास", reading: "gilās" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "दस कप चिया।"
         reading: "das kap ciyā."
-        ipa: "dəs kəp t͡ʃijaː"
+        ipa: "d̪ʌs kʌp t͡sijaː"
         bases:
           - { word: "दस", base: "दस", reading: "das" }
           - { word: "कप", base: "कप", reading: "kap" }
@@ -398,43 +432,47 @@ cards:
     target: "आमा"
     reading: "āmā"
     ipa: "aːmaː"
+    phonetic: "[aːmaː]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "मेरी आमा घरमा हुनुहुन्छ।"
-        reading: "merī āmā gharmā hunuhunchha."
-        ipa: "meri aːmaː ɡərmaː ɦunuɦunt͡ʃʰə"
+        reading: "merī āmā gharmā hunuhuncha."
+        ipa: "meri aːmaː ɡʱʌrmaː ɦunuɦunt͡sʰʌ"
         bases:
-          - { word: "मेरी", base: "मेरो", reading: "merī" }
+          - { word: "मेरी", base: "मेरो", reading: "mero" }
           - { word: "आमा", base: "आमा", reading: "āmā" }
-          - { word: "घरमा", base: "घर", reading: "gharmā" }
-          - { word: "हुनुहुन्छ", base: "हुनुहुन्छ", reading: "hunuhunchha" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "हुनुहुन्छ", base: "हुनुहुन्छ", reading: "hunuhuncha" }
       - target: "आमा, म आएँ।"
-        reading: "āmā, ma āeṁ."
-        ipa: "aːmaː mə aːend̪"
+        reading: "āmā, ma āẽ."
+        ipa: "aːmaː mʌ aːẽ"
         bases:
           - { word: "आमा", base: "आमा", reading: "āmā" }
           - { word: "म", base: "म", reading: "ma" }
-          - { word: "आएँ", base: "आउनु", reading: "āeṁ" }
+          - { word: "आएँ", base: "आउनु", reading: "āunu" }
   - id: "ne-0119"
     target: "बुबा"
     reading: "bubā"
     ipa: "bubaː"
+    phonetic: "[bubaː]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "मेरा बुबा शिक्षक हुनुहुन्छ।"
-        reading: "merā bubā śikṣak hunuhunchha."
-        ipa: "meraː bubaː ʃikʂək ɦunuɦunt͡ʃʰə"
+        reading: "merā bubā śikṣak hunuhuncha."
+        ipa: "meraː bubaː sit͡sʰʌk ɦunuɦunt͡sʰʌ"
         bases:
-          - { word: "मेरा", base: "मेरो", reading: "merā" }
+          - { word: "मेरा", base: "मेरो", reading: "mero" }
           - { word: "बुबा", base: "बुबा", reading: "bubā" }
           - { word: "शिक्षक", base: "शिक्षक", reading: "śikṣak" }
-          - { word: "हुनुहुन्छ", base: "हुनुहुन्छ", reading: "hunuhunchha" }
+          - { word: "हुनुहुन्छ", base: "हुनुहुन्छ", reading: "hunuhuncha" }
       - target: "बुबा, पानी?"
         reading: "bubā, pānī?"
         ipa: "bubaː paːni"
@@ -444,7 +482,9 @@ cards:
   - id: "ne-0120"
     target: "भाइ"
     reading: "bhāi"
-    ipa: "bʰaːi"
+    ipa: "bʱaːi"
+    phonetic: "[bʱaːi]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
@@ -452,37 +492,39 @@ cards:
     examples:
       - target: "मेरो भाइ विद्यार्थी हो।"
         reading: "mero bhāi vidyārthī ho."
-        ipa: "mero bʰaːi ʋidjaːrt̪ʰi ɦo"
+        ipa: "mero bʱaːi bid̪jaːrt̪ʰi ɦo"
         bases:
           - { word: "मेरो", base: "मेरो", reading: "mero" }
           - { word: "भाइ", base: "भाइ", reading: "bhāi" }
           - { word: "विद्यार्थी", base: "विद्यार्थी", reading: "vidyārthī" }
       - target: "भाइ, आऊ!"
         reading: "bhāi, āū!"
-        ipa: "bʰaːi aːu"
+        ipa: "bʱaːi aːu"
         bases:
           - { word: "भाइ", base: "भाइ", reading: "bhāi" }
-          - { word: "आऊ", base: "आउनु", reading: "āū" }
+          - { word: "आऊ", base: "आउनु", reading: "āunu" }
   - id: "ne-0121"
     target: "बहिनी"
     reading: "bahinī"
-    ipa: "bəɦini"
+    ipa: "bʌɦini"
+    phonetic: "[bʌɦini]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "मेरी बहिनी घरमा छे।"
-        reading: "merī bahinī gharmā chhe."
-        ipa: "meri bəɦini ɡərmaː t͡ʃʰe"
+        reading: "merī bahinī gharmā che."
+        ipa: "meri bʌɦini ɡʱʌrmaː t͡sʰe"
         bases:
-          - { word: "मेरी", base: "मेरो", reading: "merī" }
+          - { word: "मेरी", base: "मेरो", reading: "mero" }
           - { word: "बहिनी", base: "बहिनी", reading: "bahinī" }
-          - { word: "घरमा", base: "घर", reading: "gharmā" }
-          - { word: "छे", base: "हुनु", reading: "chhe" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "छे", base: "हुनु", reading: "hunu" }
       - target: "बहिनी, खाना तयार छ।"
         reading: "bahinī, khānā tayār cha."
-        ipa: "bəɦini kʰaːnaː təjaːr t͡ʃʰə"
+        ipa: "bʌɦini kʰaːnaː t̪ʌjaːr t͡sʰʌ"
         bases:
           - { word: "बहिनी", base: "बहिनी", reading: "bahinī" }
           - { word: "खाना", base: "खाना", reading: "khānā" }
@@ -490,29 +532,33 @@ cards:
   - id: "ne-0122"
     target: "बच्चा"
     reading: "baccā"
-    ipa: "bət͡ʃʰaː"
+    ipa: "bʌt͡st͡saː"
+    phonetic: "[bʌt͡st͡saː]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "बच्चा खेल्छ।"
-        reading: "baccā khelchha."
-        ipa: "bət͡ʃʰaː kʰeltʃʰə"
+        reading: "baccā khelcha."
+        ipa: "bʌt͡st͡saː kʰelt͡sʰʌ"
         bases:
           - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
-          - { word: "खेल्छ", base: "खेल्नु", reading: "khelchha" }
+          - { word: "खेल्छ", base: "खेल्नु", reading: "khelnu" }
       - target: "बच्चा सानो छ।"
         reading: "baccā sāno cha."
-        ipa: "bət͡ʃʰaː saːno t͡ʃʰə"
+        ipa: "bʌt͡st͡saː saːno t͡sʰʌ"
         bases:
           - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
           - { word: "सानो", base: "सानो", reading: "sāno" }
-          - { word: "छ", base: "हुनु", reading: "cha" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
   - id: "ne-0123"
     target: "मान्छे"
     reading: "mānche"
-    ipa: "maːnt͡ʃʰe"
+    ipa: "maːnt͡sʰe"
+    phonetic: "[maːnt͡sʰe]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
@@ -520,22 +566,24 @@ cards:
     examples:
       - target: "त्यो मान्छे नेपाली हो।"
         reading: "tyo mānche nepālī ho."
-        ipa: "t̪jo maːnt͡ʃʰe nepaːli ɦo"
+        ipa: "t̪jo maːnt͡sʰe nepaːli ɦo"
         bases:
           - { word: "त्यो", base: "त्यो", reading: "tyo" }
           - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
           - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
       - target: "मान्छे घरमा छन्।"
         reading: "mānche gharmā chan."
-        ipa: "maːnt͡ʃʰe ɡərmaː t͡ʃʰən"
+        ipa: "maːnt͡sʰe ɡʱʌrmaː t͡sʰʌn"
         bases:
           - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
-          - { word: "घरमा", base: "घर", reading: "gharmā" }
-          - { word: "छन्", base: "हुनु", reading: "chan" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "छन्", base: "हुनु", reading: "hunu" }
   - id: "ne-0124"
     target: "आइमाई"
     reading: "āimāī"
     ipa: "aːimaːi"
+    phonetic: "[aːimaːi]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
@@ -543,37 +591,40 @@ cards:
     examples:
       - target: "त्यो आइमाई डाक्टर हो।"
         reading: "tyo āimāī ḍākṭar ho."
-        ipa: "t̪jo aːimaːi ɖaːkʈər ɦo"
+        ipa: "t̪jo aːimaːi ɖaːkʈʌr ɦo"
         bases:
           - { word: "त्यो", base: "त्यो", reading: "tyo" }
           - { word: "आइमाई", base: "आइमाई", reading: "āimāī" }
           - { word: "डाक्टर", base: "डाक्टर", reading: "ḍākṭar" }
-      - target: "आइमाई, पानी चाहियो।"
-        reading: "āimāī, pānī chāhiyo."
-        ipa: "aːimaːi paːni t͡ʃʰaːɦijo"
+      - target: "त्यो आइमाई घरमा छ।"
+        reading: "tyo āimāī gharmā cha."
+        ipa: "t̪jo aːimaːi ɡʱʌrmaː t͡sʰʌ"
         bases:
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
           - { word: "आइमाई", base: "आइमाई", reading: "āimāī" }
-          - { word: "पानी", base: "पानी", reading: "pānī" }
-          - { word: "चाहियो", base: "चाहिनु", reading: "chāhiyo" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
   - id: "ne-0125"
     target: "पानी"
     reading: "pānī"
     ipa: "paːni"
+    phonetic: "[paːni]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "मलाई पानी चाहिन्छ।"
-        reading: "malāī pānī chāhinchha."
-        ipa: "məlaːi paːni t͡ʃʰaːɦint͡ʃʰə"
+        reading: "malāī pānī cāhincha."
+        ipa: "mʌlaːi paːni t͡saːɦint͡sʰʌ"
         bases:
           - { word: "मलाई", base: "मलाई", reading: "malāī" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
-          - { word: "चाहिन्छ", base: "चाहिनु", reading: "chāhinchha" }
+          - { word: "चाहिन्छ", base: "चाहिनु", reading: "cāhinu" }
       - target: "पानी ठण्डा छ।"
         reading: "pānī ṭhaṇḍā cha."
-        ipa: "paːni ʈʰənɖaː t͡ʃʰə"
+        ipa: "paːni ʈʰʌnɖaː t͡sʰʌ"
         bases:
           - { word: "पानी", base: "पानी", reading: "pānī" }
           - { word: "ठण्डा", base: "ठण्डा", reading: "ṭhaṇḍā" }
@@ -581,6 +632,8 @@ cards:
     target: "खाना"
     reading: "khānā"
     ipa: "kʰaːnaː"
+    phonetic: "[kʰaːnaː]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
@@ -588,21 +641,23 @@ cards:
     examples:
       - target: "खाना तयार छ।"
         reading: "khānā tayār cha."
-        ipa: "kʰaːnaː təjaːr t͡ʃʰə"
+        ipa: "kʰaːnaː t̪ʌjaːr t͡sʰʌ"
         bases:
           - { word: "खाना", base: "खाना", reading: "khānā" }
           - { word: "तयार", base: "तयार", reading: "tayār" }
       - target: "म खाना खान्छु।"
-        reading: "ma khānā khānchhu."
-        ipa: "mə kʰaːnaː kʰaːnt͡ʃʰu"
+        reading: "ma khānā khānchu."
+        ipa: "mʌ kʰaːnaː kʰaːnt͡sʰu"
         bases:
           - { word: "म", base: "म", reading: "ma" }
           - { word: "खाना", base: "खाना", reading: "khānā" }
-          - { word: "खान्छु", base: "खानु", reading: "khānchhu" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
   - id: "ne-0127"
     target: "चिया"
     reading: "ciyā"
-    ipa: "t͡ʃijaː"
+    ipa: "t͡sijaː"
+    phonetic: "[t͡sijaː]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
@@ -610,23 +665,25 @@ cards:
     examples:
       - target: "चिया तातो छ।"
         reading: "ciyā tāto cha."
-        ipa: "t͡ʃijaː taːto t͡ʃʰə"
+        ipa: "t͡sijaː t̪aːt̪o t͡sʰʌ"
         bases:
           - { word: "चिया", base: "चिया", reading: "ciyā" }
           - { word: "तातो", base: "तातो", reading: "tāto" }
-          - { word: "छ", base: "हुनु", reading: "cha" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
       - target: "मलाई चिया मन पर्छ।"
-        reading: "malāī ciyā man parchha."
-        ipa: "məlaːi t͡ʃijaː mən pərt͡ʃʰə"
+        reading: "malāī ciyā man parcha."
+        ipa: "mʌlaːi t͡sijaː mʌn pʌrt͡sʰʌ"
         bases:
           - { word: "मलाई", base: "मलाई", reading: "malāī" }
           - { word: "चिया", base: "चिया", reading: "ciyā" }
           - { word: "मन", base: "मन", reading: "man" }
-          - { word: "पर्छ", base: "पर्नु", reading: "parchha" }
+          - { word: "पर्छ", base: "पर्नु", reading: "parnu" }
   - id: "ne-0128"
     target: "घर"
     reading: "ghar"
-    ipa: "ɡər"
+    ipa: "ɡʱʌr"
+    phonetic: "[ɡʱʌr]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
@@ -634,14 +691,14 @@ cards:
     examples:
       - target: "मेरो घर ठूलो छ।"
         reading: "mero ghar ṭhūlo cha."
-        ipa: "mero ɡər ʈʰuːlo t͡ʃʰə"
+        ipa: "mero ɡʱʌr ʈʰulo t͡sʰʌ"
         bases:
           - { word: "मेरो", base: "मेरो", reading: "mero" }
           - { word: "घर", base: "घर", reading: "ghar" }
           - { word: "ठूलो", base: "ठूलो", reading: "ṭhūlo" }
       - target: "घर कहाँ छ?"
         reading: "ghar kahām̐ cha?"
-        ipa: "ɡər kəɦaːĩ t͡ʃʰə"
+        ipa: "ɡʱʌr kʌɦãː t͡sʰʌ"
         bases:
           - { word: "घर", base: "घर", reading: "ghar" }
           - { word: "कहाँ", base: "कहाँ", reading: "kahām̐" }
@@ -649,21 +706,23 @@ cards:
     target: "नाम"
     reading: "nām"
     ipa: "naːm"
+    phonetic: "[naːm]"
+    phonetic_source: "rules"
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "तपाईंको नाम के हो?"
-        reading: "tapāīm̐ko nām ke ho?"
-        ipa: "təpaːĩko naːm ke ɦo"
+        reading: "tapāīṁko nām ke ho?"
+        ipa: "t̪ʌpaːĩko naːm ke ɦo"
         bases:
-          - { word: "तपाईंको", base: "तपाईं", reading: "tapāīm̐ko" }
+          - { word: "तपाईंको", base: "तपाईं", reading: "tapāīṁ" }
           - { word: "नाम", base: "नाम", reading: "nām" }
           - { word: "के", base: "के", reading: "ke" }
       - target: "नाम राम्रो छ।"
         reading: "nām rāmro cha."
-        ipa: "naːm raːmro t͡ʃʰə"
+        ipa: "naːm raːmro t͡sʰʌ"
         bases:
           - { word: "नाम", base: "नाम", reading: "nām" }
           - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
@@ -671,6 +730,8 @@ cards:
     target: "राम्रो"
     reading: "rāmro"
     ipa: "raːmro"
+    phonetic: "[raːmro]"
+    phonetic_source: "rules"
     pos: "adj"
     notes:
       - { id: "n1", kind: "note" }
@@ -678,13 +739,13 @@ cards:
     examples:
       - target: "यो राम्रो छ।"
         reading: "yo rāmro cha."
-        ipa: "jo raːmro t͡ʃʰə"
+        ipa: "jo raːmro t͡sʰʌ"
         bases:
           - { word: "यो", base: "यो", reading: "yo" }
           - { word: "राम्रो", base: "राम्रो", reading: "rāmro" }
       - target: "आज मौसम राम्रो छ।"
         reading: "āj mausam rāmro cha."
-        ipa: "aːd͡ʑ məusəm raːmro t͡ʃʰə"
+        ipa: "aːd͡z mʌusʌm raːmro t͡sʰʌ"
         bases:
           - { word: "आज", base: "आज", reading: "āj" }
           - { word: "मौसम", base: "मौसम", reading: "mausam" }
@@ -692,7 +753,9 @@ cards:
   - id: "ne-0131"
     target: "ठूलो"
     reading: "ṭhūlo"
-    ipa: "ʈʰuːlo"
+    ipa: "ʈʰulo"
+    phonetic: "[ʈʰulo]"
+    phonetic_source: "rules"
     pos: "adj"
     notes:
       - { id: "n1", kind: "note" }
@@ -700,14 +763,14 @@ cards:
     examples:
       - target: "यो घर ठूलो छ।"
         reading: "yo ghar ṭhūlo cha."
-        ipa: "jo ɡər ʈʰuːlo t͡ʃʰə"
+        ipa: "jo ɡʱʌr ʈʰulo t͡sʰʌ"
         bases:
           - { word: "यो", base: "यो", reading: "yo" }
           - { word: "घर", base: "घर", reading: "ghar" }
           - { word: "ठूलो", base: "ठूलो", reading: "ṭhūlo" }
       - target: "ठूलो कुकुर।"
         reading: "ṭhūlo kukur."
-        ipa: "ʈʰuːlo kukur"
+        ipa: "ʈʰulo kukur"
         bases:
           - { word: "ठूलो", base: "ठूलो", reading: "ṭhūlo" }
           - { word: "कुकुर", base: "कुकुर", reading: "kukur" }
@@ -715,6 +778,8 @@ cards:
     target: "सानो"
     reading: "sāno"
     ipa: "saːno"
+    phonetic: "[saːno]"
+    phonetic_source: "rules"
     pos: "adj"
     notes:
       - { id: "n1", kind: "note" }
@@ -722,43 +787,47 @@ cards:
     examples:
       - target: "बच्चा सानो छ।"
         reading: "baccā sāno cha."
-        ipa: "bət͡ʃʰaː saːno t͡ʃʰə"
+        ipa: "bʌt͡st͡saː saːno t͡sʰʌ"
         bases:
           - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
           - { word: "सानो", base: "सानो", reading: "sāno" }
-          - { word: "छ", base: "हुनु", reading: "cha" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
       - target: "सानो घर।"
         reading: "sāno ghar."
-        ipa: "saːno ɡər"
+        ipa: "saːno ɡʱʌr"
         bases:
           - { word: "सानो", base: "सानो", reading: "sāno" }
           - { word: "घर", base: "घर", reading: "ghar" }
   - id: "ne-0133"
     target: "यहाँ"
     reading: "yahām̐"
-    ipa: "jəɦaːĩ"
+    ipa: "jʌɦãː"
+    phonetic: "[jʌɦãː]"
+    phonetic_source: "rules"
     pos: "adv"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "म यहाँ छु।"
-        reading: "ma yahām̐ chhu."
-        ipa: "mə jəɦaːĩ t͡ʃʰu"
+        reading: "ma yahām̐ chu."
+        ipa: "mʌ jʌɦãː t͡sʰu"
         bases:
           - { word: "म", base: "म", reading: "ma" }
           - { word: "यहाँ", base: "यहाँ", reading: "yahām̐" }
-          - { word: "छु", base: "छु", reading: "chhu" }
+          - { word: "छु", base: "छु", reading: "chu" }
       - target: "यहाँ आऊ।"
         reading: "yahām̐ āū."
-        ipa: "jəɦaːĩ aːu"
+        ipa: "jʌɦãː aːu"
         bases:
           - { word: "यहाँ", base: "यहाँ", reading: "yahām̐" }
-          - { word: "आऊ", base: "आउनु", reading: "āū" }
+          - { word: "आऊ", base: "आउनु", reading: "āunu" }
   - id: "ne-0134"
     target: "त्यहाँ"
     reading: "tyahām̐"
-    ipa: "t̪jəɦaːĩ"
+    ipa: "t̪jʌɦãː"
+    phonetic: "[t̪jʌɦãː]"
+    phonetic_source: "rules"
     pos: "adv"
     notes:
       - { id: "n1", kind: "note" }
@@ -766,21 +835,23 @@ cards:
     examples:
       - target: "त्यहाँ पानी छ।"
         reading: "tyahām̐ pānī cha."
-        ipa: "t̪jəɦaːĩ paːni t͡ʃʰə"
+        ipa: "t̪jʌɦãː paːni t͡sʰʌ"
         bases:
           - { word: "त्यहाँ", base: "त्यहाँ", reading: "tyahām̐" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
-          - { word: "छ", base: "हुनु", reading: "cha" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
       - target: "त्यहाँ जाऊ।"
         reading: "tyahām̐ jāū."
-        ipa: "t̪jəɦaːĩ d͡ʑaːu"
+        ipa: "t̪jʌɦãː d͡zaːu"
         bases:
           - { word: "त्यहाँ", base: "त्यहाँ", reading: "tyahām̐" }
-          - { word: "जाऊ", base: "जानु", reading: "jāū" }
+          - { word: "जाऊ", base: "जानु", reading: "jānu" }
   - id: "ne-0135"
     target: "के"
     reading: "ke"
     ipa: "ke"
+    phonetic: "[ke]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
@@ -793,16 +864,18 @@ cards:
           - { word: "यो", base: "यो", reading: "yo" }
           - { word: "के", base: "के", reading: "ke" }
       - target: "तपाईं के खानुहुन्छ?"
-        reading: "tapāīm̐ ke khānuhunchha?"
-        ipa: "təpaːĩ ke kʰaːnuɦunt͡ʃʰə"
+        reading: "tapāīṁ ke khānuhuncha?"
+        ipa: "t̪ʌpaːĩ ke kʰaːnuɦunt͡sʰʌ"
         bases:
-          - { word: "तपाईं", base: "तपाईं", reading: "tapāīm̐" }
+          - { word: "तपाईं", base: "तपाईं", reading: "tapāīṁ" }
           - { word: "के", base: "के", reading: "ke" }
-          - { word: "खानुहुन्छ", base: "खानु", reading: "khānuhunchha" }
+          - { word: "खानुहुन्छ", base: "खानु", reading: "khānu" }
   - id: "ne-0136"
     target: "को"
     reading: "ko"
     ipa: "ko"
+    phonetic: "[ko]"
+    phonetic_source: "rules"
     pos: "pronoun"
     notes:
       - { id: "n1", kind: "note" }
@@ -815,38 +888,42 @@ cards:
           - { word: "यो", base: "यो", reading: "yo" }
           - { word: "को", base: "को", reading: "ko" }
       - target: "को आउँछ?"
-        reading: "ko āũchha?"
-        ipa: "ko aːũt͡ʃʰə"
+        reading: "ko āũcha?"
+        ipa: "ko aːũt͡sʰʌ"
         bases:
           - { word: "को", base: "को", reading: "ko" }
-          - { word: "आउँछ", base: "आउनु", reading: "āũchha" }
+          - { word: "आउँछ", base: "आउनु", reading: "āunu" }
   - id: "ne-0137"
     target: "कहाँ"
     reading: "kahām̐"
-    ipa: "kəɦaːĩ"
+    ipa: "kʌɦãː"
+    phonetic: "[kʌɦãː]"
+    phonetic_source: "rules"
     pos: "adv"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
     examples:
       - target: "तपाईं कहाँ हुनुहुन्छ?"
-        reading: "tapāīm̐ kahām̐ hunuhunchha?"
-        ipa: "təpaːĩ kəɦaːĩ ɦunuɦunt͡ʃʰə"
+        reading: "tapāīṁ kahām̐ hunuhuncha?"
+        ipa: "t̪ʌpaːĩ kʌɦãː ɦunuɦunt͡sʰʌ"
         bases:
-          - { word: "तपाईं", base: "तपाईं", reading: "tapāīm̐" }
+          - { word: "तपाईं", base: "तपाईं", reading: "tapāīṁ" }
           - { word: "कहाँ", base: "कहाँ", reading: "kahām̐" }
-          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunuhunchha" }
+          - { word: "हुनुहुन्छ", base: "हुनु", reading: "hunu" }
       - target: "घर कहाँ छ?"
         reading: "ghar kahām̐ cha?"
-        ipa: "ɡər kəɦaːĩ t͡ʃʰə"
+        ipa: "ɡʱʌr kʌɦãː t͡sʰʌ"
         bases:
           - { word: "घर", base: "घर", reading: "ghar" }
           - { word: "कहाँ", base: "कहाँ", reading: "kahām̐" }
-          - { word: "छ", base: "हुनु", reading: "cha" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
   - id: "ne-0138"
     target: "र"
     reading: "ra"
-    ipa: "rə"
+    ipa: "rʌ"
+    phonetic: "[rʌ]"
+    phonetic_source: "rules"
     pos: "other"
     notes:
       - { id: "n1", kind: "note" }
@@ -854,20 +931,22 @@ cards:
     examples:
       - target: "चिया र पानी।"
         reading: "ciyā ra pānī."
-        ipa: "t͡ʃijaː rə paːni"
+        ipa: "t͡sijaː rʌ paːni"
         bases:
           - { word: "चिया", base: "चिया", reading: "ciyā" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
       - target: "म र तपाईं।"
-        reading: "ma ra tapāīm̐."
-        ipa: "mə rə təpaːĩ"
+        reading: "ma ra tapāīṁ."
+        ipa: "mʌ rʌ t̪ʌpaːĩ"
         bases:
           - { word: "म", base: "म", reading: "ma" }
-          - { word: "तपाईं", base: "तपाईं", reading: "tapāīm̐" }
+          - { word: "तपाईं", base: "तपाईं", reading: "tapāīṁ" }
   - id: "ne-0139"
     target: "आज"
     reading: "āj"
-    ipa: "aːd͡ʑ"
+    ipa: "aːd͡z"
+    phonetic: "[aːd͡z]"
+    phonetic_source: "rules"
     pos: "adv"
     notes:
       - { id: "n1", kind: "note" }
@@ -875,16 +954,16 @@ cards:
     examples:
       - target: "आज घाम लाग्यो।"
         reading: "āj ghām lāgyo."
-        ipa: "aːd͡ʑ ɡʱaːm laːɡjo"
+        ipa: "aːd͡z ɡʱaːm laːɡjo"
         bases:
           - { word: "आज", base: "आज", reading: "āj" }
           - { word: "घाम", base: "घाम", reading: "ghām" }
-          - { word: "लाग्यो", base: "लाग्नु", reading: "lāgyo" }
+          - { word: "लाग्यो", base: "लाग्नु", reading: "lāgnu" }
       - target: "आज पानी पर्छ।"
-        reading: "āj pānī parchha."
-        ipa: "aːd͡ʑ paːni pərt͡ʃʰə"
+        reading: "āj pānī parcha."
+        ipa: "aːd͡z paːni pʌrt͡sʰʌ"
 
         bases:
           - { word: "आज", base: "आज", reading: "āj" }
           - { word: "पानी", base: "पानी", reading: "pānī" }
-          - { word: "पर्छ", base: "पर्नु", reading: "parchha" }
+          - { word: "पर्छ", base: "पर्नु", reading: "parnu" }

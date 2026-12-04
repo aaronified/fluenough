@@ -1,0 +1,188 @@
+schema: 1
+id: "nl-grammar-be-and-have-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "nl-4600"
+    target: "Ik ben student."
+    ipa: "ɪk bɛn styˈdɛnt"
+    phonetic: "[ɪɡ bɛn styˈdɛnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "student", base: "student" }]
+    confusables: [{ id: "c1", word: "bent", kind: "word" }, { id: "c2", word: "heb", kind: "word" }]
+  - id: "nl-4601"
+    target: "Jij bent mijn vriend."
+    ipa: "jɛi bɛnt mɛin vrint"
+    phonetic: "[jɛɪ bɛnt mɛɪn vrint]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jij", base: "jij" }, { word: "bent", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "vriend", base: "vriend" }]
+    confusables: [{ id: "c1", word: "ben", kind: "word" }, { id: "c2", word: "is", kind: "word" }]
+  - id: "nl-4602"
+    target: "Hij is mijn broer."
+    ipa: "ɦɛi ɪs mɛin brur"
+    phonetic: "[ɦɛɪ ɪs mɛɪn bruːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "broer", base: "broer" }]
+    confusables: [{ id: "c1", word: "bent", kind: "word" }, { id: "c2", word: "heeft", kind: "word" }]
+  - id: "nl-4603"
+    target: "Wij zijn thuis."
+    ipa: "ʋɛi zɛin tœys"
+    phonetic: "[ʋɛɪ zɛɪn tœʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "thuis", base: "thuis" }]
+    confusables: [{ id: "c1", word: "ben", kind: "word" }, { id: "c2", word: "hebben", kind: "word" }]
+  - id: "nl-4604"
+    target: "Jullie zijn hier."
+    ipa: "ˈjʏli zɛin ɦir"
+    phonetic: "[ˈjʏli zɛɪn ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jullie", base: "jullie" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "bent", kind: "word" }, { id: "c2", word: "is", kind: "word" }]
+  - id: "nl-4605"
+    target: "Zij zijn mijn ouders."
+    ipa: "zɛi zɛin mɛin ˈɑudərs"
+    phonetic: "[zɛɪ zɛɪn mɛɪn ˈɑʊdərs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "zijn", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "ouders", base: "ouder" }]
+    confusables: [{ id: "c1", word: "is", kind: "word" }, { id: "c2", word: "heeft", kind: "word" }]
+  - id: "nl-4606"
+    target: "Ik heb een zus."
+    ipa: "ɪk ɦɛp ən zʏs"
+    phonetic: "[ɪk ɦɛp ən zʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "zus", base: "zus" }]
+    confusables: [{ id: "c1", word: "ben", kind: "word" }, { id: "c2", word: "hebt", kind: "word" }]
+  - id: "nl-4607"
+    target: "Jij hebt een hond."
+    ipa: "jɛi ɦɛpt ən ɦɔnt"
+    phonetic: "[jɛɪ ɦɛpt ən ɦɔnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jij", base: "jij" }, { word: "hebt", base: "hebben" }, { word: "een", base: "een" }, { word: "hond", base: "hond" }]
+    confusables: [{ id: "c1", word: "heb", kind: "word" }, { id: "c2", word: "heeft", kind: "word" }]
+  - id: "nl-4608"
+    target: "Heb jij een broer?"
+    ipa: "ɦɛp jɛi ən brur"
+    phonetic: "[ɦɛp jɛɪ ən bruːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Heb", base: "hebben" }, { word: "jij", base: "jij" }, { word: "een", base: "een" }, { word: "broer", base: "broer" }]
+    confusables: [{ id: "c1", word: "hebt", kind: "word" }, { id: "c2", word: "bent", kind: "word" }]
+  - id: "nl-4609"
+    target: "Zij heeft een zoon."
+    ipa: "zɛi ɦeːft ən zoːn"
+    phonetic: "[zɛɪ ɦeɪft ən zoʊn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Zij", base: "zij" }, { word: "heeft", base: "hebben" }, { word: "een", base: "een" }, { word: "zoon", base: "zoon" }]
+    confusables: [{ id: "c1", word: "heb", kind: "word" }, { id: "c2", word: "hebben", kind: "word" }]
+  - id: "nl-4610"
+    target: "Wij hebben een groot huis."
+    ipa: "ʋɛi ˈɦɛbən ən ɣroːt ɦœys"
+    phonetic: "[ʋɛɪ ˈɦɛbən ən ɣroʊt ɦœʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "hebben", base: "hebben" }, { word: "een", base: "een" }, { word: "groot", base: "groot" }, { word: "huis", base: "huis" }]
+    confusables: [{ id: "c1", word: "heeft", kind: "word" }, { id: "c2", word: "zijn", kind: "word" }]
+  - id: "nl-4611"
+    target: "Jullie hebben een dochter."
+    ipa: "ˈjʏli ˈɦɛbən ən ˈdɔxtər"
+    phonetic: "[ˈjʏli ˈɦɛbən ən ˈdɔxtər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Jullie", base: "jullie" }, { word: "hebben", base: "hebben" }, { word: "een", base: "een" }, { word: "dochter", base: "dochter" }]
+    confusables: [{ id: "c1", word: "hebt", kind: "word" }, { id: "c2", word: "zijn", kind: "word" }]
+  - id: "nl-4612"
+    target: "Hebt u een kind?"
+    ipa: "ɦɛpt y ən kɪnt"
+    phonetic: "[ɦɛpt y ən kɪnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Hebt", base: "hebben" }, { word: "u", base: "u" }, { word: "een", base: "een" }, { word: "kind", base: "kind" }]
+    confusables: [{ id: "c1", word: "heb", kind: "word" }, { id: "c2", word: "bent", kind: "word" }]
+  - id: "nl-4613"
+    target: "Heeft hij een auto?"
+    ipa: "ɦeːft ɦɛi ən ˈɑutoː"
+    phonetic: "[ɦeɪft ɦɛɪ ən ˈɑʊtoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Heeft", base: "hebben" }, { word: "hij", base: "hij" }, { word: "een", base: "een" }, { word: "auto", base: "auto" }]
+    confusables: [{ id: "c1", word: "hebt", kind: "word" }, { id: "c2", word: "is", kind: "word" }]
+  - id: "nl-4614"
+    target: "Er is een hond in het huis."
+    ipa: "ɛr ɪs ən ɦɔnt ɪn ɦɛt ɦœys"
+    phonetic: "[ɛr ɪs ən ɦɔnt ɪn ɦɛt ɦœʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "hond", base: "hond" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }]
+    confusables: [{ id: "c1", word: "zijn", kind: "word" }, { id: "c2", word: "hier", kind: "word" }]
+  - id: "nl-4615"
+    target: "Er zijn twee kinderen in het huis."
+    ipa: "ɛr zɛin tʋeː ˈkɪndərən ɪn ɦɛt ɦœys"
+    phonetic: "[ɛr zɛɪn tʋeɪ ˈkɪndərən ɪn ɦɛt ɦœʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Er", base: "er" }, { word: "zijn", base: "zijn" }, { word: "twee", base: "twee" }, { word: "kinderen", base: "kind" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }]
+    confusables: [{ id: "c1", word: "is", kind: "word" }, { id: "c2", word: "hier", kind: "word" }]
+  - id: "nl-4616"
+    target: "Er is een winkel in de straat."
+    ipa: "ɛr ɪs ən ˈʋɪŋkəl ɪn də straːt"
+    phonetic: "[ɛr ɪs ən ˈʋɪŋkəl ɪn də straːt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "een", base: "een" }, { word: "winkel", base: "winkel" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "straat", base: "straat" }]
+    confusables: [{ id: "c1", word: "zijn", kind: "word" }, { id: "c2", word: "naar", kind: "word" }]
+  - id: "nl-4617"
+    target: "Is er een school hier?"
+    ipa: "ɪs ɛr ən sxoːl ɦir"
+    phonetic: "[ɪs ɛr ən sxoʊlˤ ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Is", base: "zijn" }, { word: "er", base: "er" }, { word: "een", base: "een" }, { word: "school", base: "school" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "zijn", kind: "word" }, { id: "c2", word: "waar", kind: "word" }]

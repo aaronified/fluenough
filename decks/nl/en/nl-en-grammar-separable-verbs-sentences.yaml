@@ -1,0 +1,200 @@
+schema: 1
+id: "nl-en-grammar-separable-verbs-sentences"
+kind: "layer"
+core: "nl-grammar-separable-verbs-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Separable verbs in sentences"
+license: "CC-BY-SA-4.0"
+description: "Fifteen short sentences with separable verbs, split in a main clause and joined in an infinitive or a clause with dat. Not yet checked by a Dutch speaker: please report any mistake."
+cards:
+  "nl-4500":
+    native: "I get up early."
+    notes:
+      "n1": "The verb is second, sta, and the prefix op goes to the end: ik sta op."
+    bases:
+      "Ik": "I"
+      "sta": "to stand up; to get up"
+      "vroeg": "early"
+      "op": "to stand up; to get up"
+    confusables:
+      "c1": { why: "Opsta is the form after omdat or dat, with the prefix attached." }
+      "c2": { why: "Staat goes with jij and hij; ik takes sta." }
+  "nl-4501":
+    native: "He gets up late."
+    notes:
+      "n1": "Hij takes staat, and the prefix op is last: hij staat laat op."
+    bases:
+      "Hij": "he"
+      "staat": "to stand up; to get up"
+      "laat": "late"
+      "op": "to stand up; to get up"
+    confusables:
+      "c1": { why: "Opstaat is the form after omdat or dat." }
+      "c2": { why: "Sta is the ik form; hij takes staat." }
+  "nl-4502":
+    native: "When do you get up?"
+    notes:
+      "n1": "The question word comes first and the verb second, and op stays at the end. With the verb before jij there is no -t: sta jij."
+    bases:
+      "Wanneer": "when"
+      "sta": "to stand up; to get up"
+      "jij": "you"
+      "op": "to stand up; to get up"
+    confusables:
+      "c1": { why: "Staat is used when jij comes before the verb." }
+      "c2": { why: "Opstaan is the infinitive, whole, and goes with wij at the end of a clause." }
+  "nl-4503":
+    native: "We pick up the children."
+    notes:
+      "n1": "Wij takes the infinitive halen, and the prefix op is last: wij halen de kinderen op."
+    bases:
+      "Wij": "we"
+      "halen": "to collect"
+      "de": "the"
+      "kinderen": "child"
+      "op": "to collect"
+    confusables:
+      "c1": { why: "Ophalen is the whole infinitive, used after a verb like willen." }
+      "c2": { why: "Haalt goes with jij and hij; wij takes halen." }
+  "nl-4504":
+    native: "I pick up my mother."
+    notes:
+      "n1": "Ik takes the bare stem haal, and the prefix op goes to the end."
+    bases:
+      "Ik": "I"
+      "haal": "to collect"
+      "mijn": "my"
+      "moeder": "mother"
+      "op": "to collect"
+    confusables:
+      "c1": { why: "Haalt goes with jij and hij; ik takes haal." }
+      "c2": { why: "Ophaal is the ik form after omdat, with the prefix attached." }
+  "nl-4505":
+    native: "She cleans the house."
+    notes:
+      "n1": "The verb is second, maakt, and the prefix schoon goes to the end."
+    bases:
+      "Zij": "she; they"
+      "maakt": "to clean"
+      "het": "the; it"
+      "huis": "house"
+      "schoon": "to clean"
+    confusables:
+      "c1": { why: "Maak is the ik form; zij takes maakt." }
+      "c2": { why: "Schoonmaakt is the form after omdat or dat." }
+  "nl-4506":
+    native: "We clean the house."
+    notes:
+      "n1": "Wij takes the infinitive form maken, and schoon is last."
+    bases:
+      "Wij": "we"
+      "maken": "to clean"
+      "het": "the; it"
+      "huis": "house"
+      "schoon": "to clean"
+    confusables:
+      "c1": { why: "Maakt goes with jij and hij; wij takes maken." }
+      "c2": { why: "Schoonmaken is the whole infinitive, used after a verb like willen." }
+  "nl-4507":
+    native: "I cross here."
+    notes:
+      "n1": "The long e is written double in the stem, steken and steek, and the prefix over goes to the end."
+    bases:
+      "Ik": "I"
+      "steek": "to cross"
+      "hier": "here"
+      "over": "to cross"
+    confusables:
+      "c1": { why: "Steekt goes with jij and hij; ik takes steek." }
+      "c2": { why: "Oversteek is the ik form after omdat, with the prefix attached." }
+  "nl-4508":
+    native: "He turns right."
+    notes:
+      "n1": "Hij takes slaat, and the prefix af goes to the end: hij slaat rechts af."
+    bases:
+      "Hij": "he"
+      "slaat": "to turn"
+      "rechts": "right"
+      "af": "to turn"
+    confusables:
+      "c1": { why: "Sla is the ik form; hij takes slaat." }
+      "c2": { why: "Afslaat is the form after omdat or dat." }
+  "nl-4509":
+    native: "Turn left."
+    notes:
+      "n1": "To tell someone what to do, use the stem and put the prefix last: sla af. The imperative has its own unit later."
+    bases:
+      "Sla": "to turn"
+      "links": "left"
+      "af": "to turn"
+    confusables:
+      "c1": { why: "Slaat would say he turns, not turn." }
+      "c2": { why: "Afslaan is the infinitive." }
+  "nl-4510":
+    native: "I know that she gets up early."
+    notes:
+      "n1": "After dat the verb goes to the end and the prefix joins it: dat zij vroeg opstaat, not dat zij vroeg staat op."
+    bases:
+      "Ik": "I"
+      "weet": "to know"
+      "dat": "that"
+      "zij": "she; they"
+      "vroeg": "early"
+      "opstaat": "to stand up; to get up"
+    confusables:
+      "c1": { why: "Staat op would split the verb again, which only a main clause does." }
+      "c2": { why: "Opstaan is the infinitive and goes with wij." }
+  "nl-4511":
+    native: "I think that he turns left."
+    notes:
+      "n1": "After dat the prefix af joins the verb: dat hij links afslaat."
+    bases:
+      "Ik": "I"
+      "denk": "to think"
+      "dat": "that"
+      "hij": "he"
+      "links": "left"
+      "afslaat": "to turn"
+    confusables:
+      "c1": { why: "Slaat af would split the verb again, which only a main clause does." }
+      "c2": { why: "Afslaan is the infinitive." }
+  "nl-4512":
+    native: "I know that he cleans the house."
+    notes:
+      "n1": "After dat the verb goes to the end and schoon joins it: dat hij het huis schoonmaakt."
+    bases:
+      "Ik": "I"
+      "weet": "to know"
+      "dat": "that"
+      "hij": "he"
+      "het": "the; it"
+      "huis": "house"
+      "schoonmaakt": "to clean"
+    confusables:
+      "c1": { why: "Maakt schoon would split the verb again, which only a main clause does." }
+      "c2": { why: "Schoonmaken is the infinitive." }
+  "nl-4513":
+    native: "Can you pick up the child?"
+    notes:
+      "n1": "With kunt, the second verb ophalen stays whole at the end: the prefix is not split off after a modal."
+    bases:
+      "Kunt": "can; to be able to"
+      "u": "you (formal)"
+      "het": "the; it"
+      "kind": "child"
+      "ophalen": "to collect"
+    confusables:
+      "c1": { why: "Ophaalt is the form after omdat or dat, with jij or hij." }
+      "c2": { why: "Haal op would split the verb, which only a main clause with the verb in second place does." }
+  "nl-4514":
+    native: "Do you want to get up early?"
+    notes:
+      "n1": "After wil the second verb opstaan is whole at the end."
+    bases:
+      "Wil": "to want"
+      "jij": "you"
+      "vroeg": "early"
+      "opstaan": "to stand up; to get up"
+    confusables:
+      "c1": { why: "Sta op would split the verb; after wil the infinitive stays whole." }
+      "c2": { why: "Staat op would split the verb; after wil the infinitive stays whole." }

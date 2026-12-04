@@ -1,0 +1,438 @@
+schema: 1
+id: "af-time"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-1930"
+    target: "dag"
+    ipa: "dax"
+    phonetic: "[daχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dae" }]
+    examples:
+      - { target: "Die dag is lank.", ipa: "di dax əs laŋk", bases: [{ word: "Die", base: "die" }, { word: "dag", base: "dag" }, { word: "is", base: "is" }, { word: "lank", base: "lank" }] }
+      - { target: "Ek werk elke dag.", ipa: "ɛk vɛrk ˈɛlkə dax", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "elke", base: "elke" }, { word: "dag", base: "dag" }] }
+  - id: "af-1931"
+    target: "week"
+    ipa: "viək"
+    phonetic: "[viək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weke" }]
+    examples:
+      - { target: "Die week is lank.", ipa: "di viək əs laŋk", bases: [{ word: "Die", base: "die" }, { word: "week", base: "week" }, { word: "is", base: "is" }, { word: "lank", base: "lank" }] }
+      - { target: "Ek werk elke week.", ipa: "ɛk vɛrk ˈɛlkə viək", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "elke", base: "elke" }, { word: "week", base: "week" }] }
+  - id: "af-1932"
+    target: "maand"
+    ipa: "mɑːnt"
+    phonetic: "[mɑːnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "maande" }]
+    examples:
+      - { target: "Die maand is kort.", ipa: "di mɑːnt əs kɔrt", bases: [{ word: "Die", base: "die" }, { word: "maand", base: "maand" }, { word: "is", base: "is" }, { word: "kort", base: "kort" }] }
+      - { target: "Ek werk elke maand.", ipa: "ɛk vɛrk ˈɛlkə mɑːnt", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "elke", base: "elke" }, { word: "maand", base: "maand" }] }
+  - id: "af-1933"
+    target: "jaar"
+    ipa: "jɑːr"
+    phonetic: "[jɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "jare" }]
+    examples:
+      - { target: "Ek is twintig jaar oud.", ipa: "ɛk əs ˈtvəntəx jɑːr œut", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "is" }, { word: "twintig", base: "twintig" }, { word: "jaar", base: "jaar" }, { word: "oud", base: "oud" }] }
+      - { target: "Hy is tien jaar oud.", ipa: "ɦəi əs tin jɑːr œut", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "tien", base: "tien" }, { word: "jaar", base: "jaar" }, { word: "oud", base: "oud" }] }
+  - id: "af-1934"
+    target: "uur"
+    ipa: "yr"
+    phonetic: "[yːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ure" }]
+    examples:
+      - { target: "Ek werk twee uur.", ipa: "ɛk vɛrk tviə yr", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "twee", base: "twee" }, { word: "uur", base: "uur" }] }
+      - { target: "Wag een uur.", ipa: "vax iən yr", bases: [{ word: "Wag", base: "wag" }, { word: "een", base: "een" }, { word: "uur", base: "uur" }] }
+  - id: "af-1935"
+    target: "minuut"
+    ipa: "ˈmənyt"
+    phonetic: "[ˈmənyt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "minute" }]
+    examples:
+      - { target: "Wag een minuut.", ipa: "vax iən ˈmənyt", bases: [{ word: "Wag", base: "wag" }, { word: "een", base: "een" }, { word: "minuut", base: "minuut" }] }
+      - { target: "Wag vyf minute.", ipa: "vax fəif ˈmənœtə", bases: [{ word: "Wag", base: "wag" }, { word: "vyf", base: "vyf" }, { word: "minute", base: "minuut" }] }
+  - id: "af-1936"
+    target: "sekonde"
+    ipa: "ˈsiəkɔndə"
+    phonetic: "[ˈsiəkɔndə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sekondes" }]
+    examples:
+      - { target: "Wag een sekonde.", ipa: "vax iən ˈsiəkɔndə", bases: [{ word: "Wag", base: "wag" }, { word: "een", base: "een" }, { word: "sekonde", base: "sekonde" }] }
+      - { target: "Dit is net een sekonde.", ipa: "dət əs nɛt iən ˈsiəkɔndə", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "net", base: "net" }, { word: "een", base: "een" }, { word: "sekonde", base: "sekonde" }] }
+  - id: "af-1937"
+    target: "tyd"
+    ipa: "təit"
+    phonetic: "[təi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tye" }]
+    examples:
+      - { target: "Ek het tyd.", ipa: "ɛk ɦɛt təit", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "het" }, { word: "tyd", base: "tyd" }] }
+      - { target: "Hy het nie tyd nie.", ipa: "ɦəi ɦɛt ni təit ni", bases: [{ word: "Hy", base: "hy" }, { word: "het", base: "het" }, { word: "nie", base: "nie" }, { word: "tyd", base: "tyd" }] }
+  - id: "af-1938"
+    target: "oggend"
+    ipa: "ˈɔxənt"
+    phonetic: "[ˈɔχənt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oggende" }]
+    examples:
+      - { target: "Die oggend is koud.", ipa: "di ˈɔxənt əs kœut", bases: [{ word: "Die", base: "die" }, { word: "oggend", base: "oggend" }, { word: "is", base: "is" }, { word: "koud", base: "koud" }] }
+      - { target: "Ek werk elke oggend.", ipa: "ɛk vɛrk ˈɛlkə ˈɔxənt", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "elke", base: "elke" }, { word: "oggend", base: "oggend" }] }
+  - id: "af-1939"
+    target: "middag"
+    ipa: "ˈmədax"
+    phonetic: "[ˈmədaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "middae" }]
+    examples:
+      - { target: "Die middag is warm.", ipa: "di ˈmədax əs varm", bases: [{ word: "Die", base: "die" }, { word: "middag", base: "middag" }, { word: "is", base: "is" }, { word: "warm", base: "warm" }] }
+      - { target: "Ek slaap elke middag.", ipa: "ɛk slɑːp ˈɛlkə ˈmədax", bases: [{ word: "Ek", base: "ek" }, { word: "slaap", base: "slaap" }, { word: "elke", base: "elke" }, { word: "middag", base: "middag" }] }
+  - id: "af-1940"
+    target: "aand"
+    ipa: "ɑːnt"
+    phonetic: "[ɑːnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aande" }]
+    examples:
+      - { target: "Die aand is koud.", ipa: "di ɑːnt əs kœut", bases: [{ word: "Die", base: "die" }, { word: "aand", base: "aand" }, { word: "is", base: "is" }, { word: "koud", base: "koud" }] }
+      - { target: "Ek eet elke aand.", ipa: "ɛk iət ˈɛlkə ɑːnt", bases: [{ word: "Ek", base: "ek" }, { word: "eet", base: "eet" }, { word: "elke", base: "elke" }, { word: "aand", base: "aand" }] }
+  - id: "af-1941"
+    target: "nag"
+    ipa: "nax"
+    phonetic: "[naχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nagte" }]
+    examples:
+      - { target: "Die nag is donker.", ipa: "di nax əs ˈdɔŋkər", bases: [{ word: "Die", base: "die" }, { word: "nag", base: "nag" }, { word: "is", base: "is" }, { word: "donker", base: "donker" }] }
+      - { target: "Ek slaap elke nag.", ipa: "ɛk slɑːp ˈɛlkə nax", bases: [{ word: "Ek", base: "ek" }, { word: "slaap", base: "slaap" }, { word: "elke", base: "elke" }, { word: "nag", base: "nag" }] }
+  - id: "af-1942"
+    target: "klok"
+    ipa: "klɔk"
+    phonetic: "[kɫɔk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klokke" }]
+    examples:
+      - { target: "Die klok is groot.", ipa: "di klɔk əs xruət", bases: [{ word: "Die", base: "die" }, { word: "klok", base: "klok" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+      - { target: "Die klok is nuut.", ipa: "di klɔk əs nyt", bases: [{ word: "Die", base: "die" }, { word: "klok", base: "klok" }, { word: "is", base: "is" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-1943"
+    target: "vandag"
+    ipa: "fənˈdax"
+    phonetic: "[fənˈdaχ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek werk vandag.", ipa: "ɛk vɛrk fənˈdax", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "vandag", base: "vandag" }] }
+      - { target: "Vandag is dit warm.", ipa: "fənˈdax əs dət varm", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "warm", base: "warm" }] }
+  - id: "af-1944"
+    target: "gister"
+    ipa: "ˈxəstər"
+    phonetic: "[ˈχəstər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Gister is verby.", ipa: "ˈxəstər əs fərˈbəi", bases: [{ word: "Gister", base: "gister" }, { word: "is", base: "is" }, { word: "verby", base: "verby" }] }
+      - { target: "Dit is nie gister nie.", ipa: "dət əs ni ˈxəstər ni", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "nie", base: "nie" }, { word: "gister", base: "gister" }] }
+  - id: "af-1945"
+    target: "môre"
+    ipa: "ˈmɔːrə"
+    phonetic: "[ˈmɔːrə]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek kom môre.", ipa: "ɛk kɔm ˈmɔːrə", bases: [{ word: "Ek", base: "ek" }, { word: "kom", base: "kom" }, { word: "môre", base: "môre" }] }
+      - { target: "Môre is dit koud.", ipa: "ˈmɔːrə əs dət kœut", bases: [{ word: "Môre", base: "môre" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "koud", base: "koud" }] }
+  - id: "af-1946"
+    target: "vanaand"
+    ipa: "fəˈnɑːnt"
+    phonetic: "[fəˈnɑːnt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons eet vanaand saam.", ipa: "ɔns iət fəˈnɑːnt sɑːm", bases: [{ word: "Ons", base: "ons" }, { word: "eet", base: "eet" }, { word: "vanaand", base: "vanaand" }, { word: "saam", base: "saam" }] }
+      - { target: "Ek werk vanaand.", ipa: "ɛk vɛrk fəˈnɑːnt", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "vanaand", base: "vanaand" }] }
+  - id: "af-1947"
+    target: "oormôre"
+    ipa: "uərˈmɔːrə"
+    phonetic: "[uərˈmɔːrə]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek kom oormôre.", ipa: "ɛk kɔm uərˈmɔːrə", bases: [{ word: "Ek", base: "ek" }, { word: "kom", base: "kom" }, { word: "oormôre", base: "oormôre" }] }
+      - { target: "Oormôre is dit warm.", ipa: "uərˈmɔːrə əs dət varm", bases: [{ word: "Oormôre", base: "oormôre" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "warm", base: "warm" }] }
+  - id: "af-1948"
+    target: "eergister"
+    ipa: "ˈiərxəstər"
+    phonetic: "[ˈiərχəstər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Eergister is verby.", ipa: "ˈiərxəstər əs fərˈbəi", bases: [{ word: "Eergister", base: "eergister" }, { word: "is", base: "is" }, { word: "verby", base: "verby" }] }
+      - { target: "Dit is nie eergister nie.", ipa: "dət əs ni ˈiərxəstər ni", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "nie", base: "nie" }, { word: "eergister", base: "eergister" }] }
+  - id: "af-1949"
+    target: "vandeesweek"
+    ipa: "fənˈdiəsviək"
+    phonetic: "[fənˈdiəswiək]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek werk vandeesweek.", ipa: "ɛk vɛrk fənˈdiəsviək", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "vandeesweek", base: "vandeesweek" }] }
+      - { target: "Vandeesweek is dit warm.", ipa: "fənˈdiəsviək əs dət varm", bases: [{ word: "Vandeesweek", base: "vandeesweek" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "warm", base: "warm" }] }
+  - id: "af-1950"
+    target: "vanjaar"
+    ipa: "ˈfanjɑːr"
+    phonetic: "[ˈfanjɑːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek werk vanjaar.", ipa: "ɛk vɛrk ˈfanjɑːr", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "vanjaar", base: "vanjaar" }] }
+      - { target: "Vanjaar is dit koud.", ipa: "ˈfanjɑːr əs dət kœut", bases: [{ word: "Vanjaar", base: "vanjaar" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "koud", base: "koud" }] }
+  - id: "af-1951"
+    target: "eendag"
+    ipa: "ˈiəndax"
+    phonetic: "[ˈiəndaχ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Eendag kom ek.", ipa: "ˈiəndax kɔm ɛk", bases: [{ word: "Eendag", base: "eendag" }, { word: "kom", base: "kom" }, { word: "ek", base: "ek" }] }
+      - { target: "Eendag is hy ryk.", ipa: "ˈiəndax əs ɦəi rəik", bases: [{ word: "Eendag", base: "eendag" }, { word: "is", base: "is" }, { word: "hy", base: "hy" }, { word: "ryk", base: "ryk" }] }
+  - id: "af-1952"
+    target: "vroeg"
+    ipa: "frux"
+    phonetic: "[fruχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dit is vroeg.", ipa: "dət əs frux", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "vroeg", base: "vroeg" }] }
+      - { target: "Ek kom vroeg.", ipa: "ɛk kɔm frux", bases: [{ word: "Ek", base: "ek" }, { word: "kom", base: "kom" }, { word: "vroeg", base: "vroeg" }] }
+  - id: "af-1953"
+    target: "laat"
+    ipa: "lɑːt"
+    phonetic: "[ɫɑːt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dit is laat.", ipa: "dət əs lɑːt", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "laat", base: "laat" }] }
+      - { target: "Ek kom laat.", ipa: "ɛk kɔm lɑːt", bases: [{ word: "Ek", base: "ek" }, { word: "kom", base: "kom" }, { word: "laat", base: "laat" }] }
+  - id: "af-1954"
+    target: "saans"
+    ipa: "sɑːns"
+    phonetic: "[sɑːns]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons eet saans saam.", ipa: "ɔns iət sɑːns sɑːm", bases: [{ word: "Ons", base: "ons" }, { word: "eet", base: "eet" }, { word: "saans", base: "saans" }, { word: "saam", base: "saam" }] }
+      - { target: "Hy slaap saans.", ipa: "ɦəi slɑːp sɑːns", bases: [{ word: "Hy", base: "hy" }, { word: "slaap", base: "slaap" }, { word: "saans", base: "saans" }] }
+  - id: "af-1955"
+    target: "snags"
+    ipa: "snaxs"
+    phonetic: "[snaχs]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek slaap snags.", ipa: "ɛk slɑːp snaxs", bases: [{ word: "Ek", base: "ek" }, { word: "slaap", base: "slaap" }, { word: "snags", base: "snags" }] }
+      - { target: "Dit is koud snags.", ipa: "dət əs kœut snaxs", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "koud", base: "koud" }, { word: "snags", base: "snags" }] }
+  - id: "af-1956"
+    target: "soggens"
+    ipa: "ˈsɔxəns"
+    phonetic: "[ˈsɔχəns]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek werk soggens.", ipa: "ɛk vɛrk ˈsɔxəns", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "soggens", base: "soggens" }] }
+      - { target: "Dit is koud soggens.", ipa: "dət əs kœut ˈsɔxəns", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "koud", base: "koud" }, { word: "soggens", base: "soggens" }] }
+  - id: "af-1957"
+    target: "Maandag"
+    ipa: "ˈmɑːndax"
+    phonetic: "[ˈmɑːndaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Maandae" }]
+    examples:
+      - { target: "Vandag is dit Maandag.", ipa: "fənˈdax əs dət ˈmɑːndax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Maandag", base: "Maandag" }] }
+      - { target: "Ek werk op Maandag.", ipa: "ɛk vɛrk ɔp ˈmɑːndax", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "op", base: "op" }, { word: "Maandag", base: "Maandag" }] }
+  - id: "af-1958"
+    target: "Dinsdag"
+    ipa: "ˈdənsdax"
+    phonetic: "[ˈdənsdaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Dinsdae" }]
+    examples:
+      - { target: "Vandag is dit Dinsdag.", ipa: "fənˈdax əs dət ˈdənsdax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Dinsdag", base: "Dinsdag" }] }
+      - { target: "Hy kom op Dinsdag.", ipa: "ɦəi kɔm ɔp ˈdənsdax", bases: [{ word: "Hy", base: "hy" }, { word: "kom", base: "kom" }, { word: "op", base: "op" }, { word: "Dinsdag", base: "Dinsdag" }] }
+  - id: "af-1959"
+    target: "Woensdag"
+    ipa: "ˈvunsdax"
+    phonetic: "[ˈvunsdaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Woensdae" }]
+    examples:
+      - { target: "Vandag is dit Woensdag.", ipa: "fənˈdax əs dət ˈvunsdax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Woensdag", base: "Woensdag" }] }
+      - { target: "Ons werk op Woensdag.", ipa: "ɔns vɛrk ɔp ˈvunsdax", bases: [{ word: "Ons", base: "ons" }, { word: "werk", base: "werk" }, { word: "op", base: "op" }, { word: "Woensdag", base: "Woensdag" }] }
+  - id: "af-1960"
+    target: "Donderdag"
+    ipa: "ˈdɔndərdax"
+    phonetic: "[ˈdɔndərdaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Donderdae" }]
+    examples:
+      - { target: "Vandag is dit Donderdag.", ipa: "fənˈdax əs dət ˈdɔndərdax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Donderdag", base: "Donderdag" }] }
+      - { target: "Ek kom op Donderdag.", ipa: "ɛk kɔm ɔp ˈdɔndərdax", bases: [{ word: "Ek", base: "ek" }, { word: "kom", base: "kom" }, { word: "op", base: "op" }, { word: "Donderdag", base: "Donderdag" }] }
+  - id: "af-1961"
+    target: "Vrydag"
+    ipa: "ˈfrəidax"
+    phonetic: "[ˈfrəi̯daχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Vrydae" }]
+    examples:
+      - { target: "Vandag is dit Vrydag.", ipa: "fənˈdax əs dət ˈfrəidax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Vrydag", base: "Vrydag" }] }
+      - { target: "Ons braai op Vrydag.", ipa: "ɔns brɑːi ɔp ˈfrəidax", bases: [{ word: "Ons", base: "ons" }, { word: "braai", base: "braai" }, { word: "op", base: "op" }, { word: "Vrydag", base: "Vrydag" }] }
+  - id: "af-1962"
+    target: "Saterdag"
+    ipa: "ˈsɑːtərdax"
+    phonetic: "[ˈsɑːtərdaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Saterdae" }]
+    examples:
+      - { target: "Vandag is dit Saterdag.", ipa: "fənˈdax əs dət ˈsɑːtərdax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Saterdag", base: "Saterdag" }] }
+      - { target: "Ons speel op Saterdag.", ipa: "ɔns spiəl ɔp ˈsɑːtərdax", bases: [{ word: "Ons", base: "ons" }, { word: "speel", base: "speel" }, { word: "op", base: "op" }, { word: "Saterdag", base: "Saterdag" }] }
+  - id: "af-1963"
+    target: "Sondag"
+    ipa: "ˈsɔndax"
+    phonetic: "[ˈsɔndaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["time"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sondae" }]
+    examples:
+      - { target: "Vandag is dit Sondag.", ipa: "fənˈdax əs dət ˈsɔndax", bases: [{ word: "Vandag", base: "vandag" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "Sondag", base: "Sondag" }] }
+      - { target: "Ons kuier op Sondag.", ipa: "ɔns ˈkœiər ɔp ˈsɔndax", bases: [{ word: "Ons", base: "ons" }, { word: "kuier", base: "kuier" }, { word: "op", base: "op" }, { word: "Sondag", base: "Sondag" }] }

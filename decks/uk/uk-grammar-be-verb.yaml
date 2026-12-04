@@ -1,0 +1,115 @@
+# Unit 29 grammar topic be-verb. Sources read: the en.wiktionary.org conjugation table of бути (past був була було були by the gender and number of the subject; future буду будеш буде будемо будете будуть; the shorter будем is also listed for the ми form, and is not written here) and the entry's sense 'used to form the future tense of imperfect verbs'. The present tense of бути is left out in Ukrainian, so the table has no present slot.
+schema: 1
+id: "uk-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["past", "future"]
+  entries:
+    - lemma: "я"
+      key: "ya"
+      reading: "ya"
+      ipa: "jɑ"
+      forms:
+        "past": ["я був", "я була"]
+        "future": "я буду"
+      readings:
+        "past": ["ya buv", "ya bula"]
+        "future": "ya budu"
+      ipas:
+        "past": "jɑ buʋ"
+        "future": "jɑ ˈbudu"
+    - lemma: "ти"
+      key: "ty"
+      reading: "ty"
+      ipa: "tɪ"
+      forms:
+        "past": ["ти був", "ти була"]
+        "future": "ти будеш"
+      readings:
+        "past": ["ty buv", "ty bula"]
+        "future": "ty budesh"
+      ipas:
+        "past": "tɪ buʋ"
+        "future": "tɪ ˈbudɛʃ"
+    - lemma: "він"
+      key: "vin"
+      reading: "vin"
+      ipa: "ʋin"
+      forms:
+        "past": "він був"
+        "future": "він буде"
+      readings:
+        "past": "vin buv"
+        "future": "vin bude"
+      ipas:
+        "past": "ʋin buʋ"
+        "future": "ʋin ˈbudɛ"
+    - lemma: "вона"
+      key: "vona"
+      reading: "vona"
+      ipa: "ʋɔˈnɑ"
+      forms:
+        "past": "вона була"
+        "future": "вона буде"
+      readings:
+        "past": "vona bula"
+        "future": "vona bude"
+      ipas:
+        "past": "ʋɔˈnɑ buˈlɑ"
+        "future": "ʋɔˈnɑ ˈbudɛ"
+    - lemma: "воно"
+      key: "vono"
+      reading: "vono"
+      ipa: "ʋɔˈnɔ"
+      forms:
+        "past": "воно було"
+        "future": "воно буде"
+      readings:
+        "past": "vono bulo"
+        "future": "vono bude"
+      ipas:
+        "past": "ʋɔˈnɔ buˈlɔ"
+        "future": "ʋɔˈnɔ ˈbudɛ"
+    - lemma: "ми"
+      key: "my"
+      reading: "my"
+      ipa: "mɪ"
+      forms:
+        "past": "ми були"
+        "future": "ми будемо"
+      readings:
+        "past": "my buly"
+        "future": "my budemo"
+      ipas:
+        "past": "mɪ buˈlɪ"
+        "future": "mɪ ˈbudɛmɔ"
+    - lemma: "ви"
+      key: "vy"
+      reading: "vy"
+      ipa: "ʋɪ"
+      forms:
+        "past": "ви були"
+        "future": "ви будете"
+      readings:
+        "past": "vy buly"
+        "future": "vy budete"
+      ipas:
+        "past": "ʋɪ buˈlɪ"
+        "future": "ʋɪ ˈbudɛtɛ"
+    - lemma: "вони"
+      key: "vony"
+      reading: "vony"
+      ipa: "ʋɔˈnɪ"
+      forms:
+        "past": "вони були"
+        "future": "вони будуть"
+      readings:
+        "past": "vony buly"
+        "future": "vony budut"
+      ipas:
+        "past": "ʋɔˈnɪ buˈlɪ"
+        "future": "ʋɔˈnɪ ˈbudutʲ"

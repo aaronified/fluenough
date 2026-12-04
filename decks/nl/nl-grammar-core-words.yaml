@@ -1,0 +1,302 @@
+schema: 1
+id: "nl-grammar-core-words"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "nl-0820"
+    target: "de"
+    ipa: "də"
+    phonetic: "[də]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/de" }
+    bases: "self"
+    examples:
+      - { target: "De vader is hier.", ipa: "də ˈvaːdər ɪs ɦir", bases: [{ word: "De", base: "de" }, { word: "vader", base: "vader" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "De moeder is klein.", ipa: "də ˈmudər ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "moeder", base: "moeder" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+  - id: "nl-0821"
+    target: "en"
+    ipa: "ɛn"
+    phonetic: "[ɛn]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/en" }
+    bases: "self"
+    examples:
+      - { target: "Wij zijn hier en zij zijn daar.", ipa: "ʋɛi zɛin ɦir ɛn zɛi zɛin daːr", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }, { word: "en", base: "en" }, { word: "zij", base: "zij" }, { word: "daar", base: "daar" }] }
+      - { target: "Water en eten.", ipa: "ˈʋaːtər ɛn ˈeːtən", bases: [{ word: "Water", base: "water" }, { word: "en", base: "en" }, { word: "eten", base: "eten" }] }
+  - id: "nl-0822"
+    target: "maar"
+    ipa: "maːr"
+    phonetic: "[maːr]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/maar" }
+    bases: "self"
+    examples:
+      - { target: "Hij is klein, maar ik ben groot.", ipa: "ɦɛi ɪs klɛin maːr ɪk bɛn ɣroːt", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }, { word: "maar", base: "maar" }, { word: "ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik spreek Engels, maar niet Nederlands.", ipa: "ɪk spreːk ˈɛŋəls maːr nit ˈneːdərlɑnts", bases: [{ word: "Ik", base: "ik" }, { word: "spreek", base: "spreken" }, { word: "Engels", base: "engels" }, { word: "maar", base: "maar" }, { word: "niet", base: "niet" }, { word: "Nederlands", base: "nederlands" }] }
+  - id: "nl-0823"
+    target: "of"
+    ipa: "ɔf"
+    phonetic: "[ɔf]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/of" }
+    bases: "self"
+    examples:
+      - { target: "Water of eten?", ipa: "ˈʋaːtər ɔf ˈeːtən", bases: [{ word: "Water", base: "water" }, { word: "of", base: "of" }, { word: "eten", base: "eten" }] }
+      - { target: "Is het groot of klein?", ipa: "ɪs ɦɛt ɣroːt ɔf klɛin", bases: [{ word: "Is", base: "zijn" }, { word: "het", base: "het" }, { word: "groot", base: "groot" }, { word: "of", base: "of" }, { word: "klein", base: "klein" }] }
+  - id: "nl-0824"
+    target: "omdat"
+    ipa: "ɔmˈdɑt"
+    phonetic: "[ɔmˈdɑt]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/omdat" }
+    bases: "self"
+    examples:
+      - { target: "Ik praat Engels, omdat ik student ben.", ipa: "ɪk praːt ˈɛŋəls ɔmˈdɑt ɪk styˈdɛnt bɛn", bases: [{ word: "Ik", base: "ik" }, { word: "praat", base: "praten" }, { word: "Engels", base: "engels" }, { word: "omdat", base: "omdat" }, { word: "student", base: "student" }, { word: "ben", base: "zijn" }] }
+      - { target: "Hij is hier, omdat ik hier ben.", ipa: "ɦɛi ɪs ɦir ɔmˈdɑt ɪk ɦir bɛn", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }, { word: "omdat", base: "omdat" }, { word: "ik", base: "ik" }, { word: "ben", base: "zijn" }] }
+  - id: "nl-0825"
+    target: "in"
+    ipa: "ɪn"
+    phonetic: "[ɪn]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/in" }
+    bases: "self"
+    examples:
+      - { target: "Mijn moeder is in het huis.", ipa: "mɛin ˈmudər ɪs ɪn ɦɛt ɦœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "moeder", base: "moeder" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+      - { target: "Het water is in het glas.", ipa: "ɦɛt ˈʋaːtər ɪs ɪn ɦɛt ɣlɑs", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "glas", base: "glas" }] }
+  - id: "nl-0826"
+    target: "naar"
+    ipa: "naːr"
+    phonetic: "[naːr]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/naar" }
+    bases: "self"
+    examples:
+      - { target: "Ik ga naar huis.", ipa: "ɪk ɣaː naːr ɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "huis", base: "huis" }] }
+      - { target: "Wij gaan naar het huis.", ipa: "ʋɛi ɣaːn naːr ɦɛt ɦœys", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+  - id: "nl-0827"
+    target: "van"
+    ipa: "vɑn"
+    phonetic: "[vɑn]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/van" }
+    bases: "self"
+    examples:
+      - { target: "Het huis van mijn vader.", ipa: "ɦɛt ɦœys vɑn mɛin ˈvaːdər", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "van", base: "van" }, { word: "mijn", base: "mijn" }, { word: "vader", base: "vader" }] }
+      - { target: "Dit is van mijn moeder.", ipa: "dɪt ɪs vɑn mɛin ˈmudər", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "van", base: "van" }, { word: "mijn", base: "mijn" }, { word: "moeder", base: "moeder" }] }
+  - id: "nl-0828"
+    target: "voor"
+    ipa: "voːr"
+    phonetic: "[vʊːr]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/voor" }
+    bases: "self"
+    examples:
+      - { target: "Dit is voor mijn moeder.", ipa: "dɪt ɪs voːr mɛin ˈmudər", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "voor", base: "voor" }, { word: "mijn", base: "mijn" }, { word: "moeder", base: "moeder" }] }
+      - { target: "Water voor het kind.", ipa: "ˈʋaːtər voːr ɦɛt kɪnt", bases: [{ word: "Water", base: "water" }, { word: "voor", base: "voor" }, { word: "het", base: "het" }, { word: "kind", base: "kind" }] }
+  - id: "nl-0829"
+    target: "het"
+    ipa: "ɦɛt"
+    phonetic: "[ɦɛt]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/het" }
+    bases: "self"
+    examples:
+      - { target: "Het huis is groot.", ipa: "ɦɛt ɦœys ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik weet het.", ipa: "ɪk ʋeːt ɦɛt", bases: [{ word: "Ik", base: "ik" }, { word: "weet", base: "weten" }, { word: "het", base: "het" }] }
+  - id: "nl-0830"
+    target: "mijn"
+    ipa: "mɛin"
+    phonetic: "[mɛɪn]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/mijn" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/mijn" }
+    bases: "self"
+    examples:
+      - { target: "Dit is mijn huis.", ipa: "dɪt ɪs mɛin ɦœys", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "huis", base: "huis" }] }
+      - { target: "Mijn moeder is hier.", ipa: "mɛin ˈmudər ɪs ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "moeder", base: "moeder" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-0831"
+    target: "je"
+    ipa: "jə"
+    phonetic: "[jə]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/je" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/je" }
+    bases: "self"
+    examples:
+      - { target: "Je bent hier.", ipa: "jə bɛnt ɦir", bases: [{ word: "Je", base: "je" }, { word: "bent", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Is dit je huis?", ipa: "ɪs dɪt jə ɦœys", bases: [{ word: "Is", base: "zijn" }, { word: "dit", base: "dit" }, { word: "je", base: "je" }, { word: "huis", base: "huis" }] }
+  - id: "nl-0832"
+    target: "dit"
+    ipa: "dɪt"
+    phonetic: "[dɪt]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/dit" }
+    bases: "self"
+    examples:
+      - { target: "Dit is mijn vader.", ipa: "dɪt ɪs mɛin ˈvaːdər", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "vader", base: "vader" }] }
+      - { target: "Dit water is goed.", ipa: "dɪt ˈʋaːtər ɪs ɣut", bases: [{ word: "Dit", base: "dit" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }
+  - id: "nl-0833"
+    target: "dat"
+    ipa: "dɑt"
+    phonetic: "[dɑt]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/dat" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/dat" }
+    bases: "self"
+    examples:
+      - { target: "Dat is mijn moeder.", ipa: "dɑt ɪs mɛin ˈmudər", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "moeder", base: "moeder" }] }
+      - { target: "Ik weet dat hij hier is.", ipa: "ɪk ʋeːt dɑt ɦɛi ɦir ɪs", bases: [{ word: "Ik", base: "ik" }, { word: "weet", base: "weten" }, { word: "dat", base: "dat" }, { word: "hij", base: "hij" }, { word: "hier", base: "hier" }, { word: "is", base: "zijn" }] }
+  - id: "nl-0834"
+    target: "niet"
+    ipa: "nit"
+    phonetic: "[nit]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/niet" }
+    bases: "self"
+    examples:
+      - { target: "Ik ben niet groot.", ipa: "ɪk bɛn nit ɣroːt", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "niet", base: "niet" }, { word: "groot", base: "groot" }] }
+      - { target: "Mijn vader is niet hier.", ipa: "mɛin ˈvaːdər ɪs nit ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "vader", base: "vader" }, { word: "is", base: "zijn" }, { word: "niet", base: "niet" }, { word: "hier", base: "hier" }] }
+  - id: "nl-0835"
+    target: "met"
+    ipa: "mɛt"
+    phonetic: "[mɛt]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/met" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/met" }
+    bases: "self"
+    examples:
+      - { target: "Ik ben hier met mijn moeder.", ipa: "ɪk bɛn ɦir mɛt mɛin ˈmudər", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "hier", base: "hier" }, { word: "met", base: "met" }, { word: "mijn", base: "mijn" }, { word: "moeder", base: "moeder" }] }
+      - { target: "Hij is met mijn vader.", ipa: "ɦɛi ɪs mɛt mɛin ˈvaːdər", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "met", base: "met" }, { word: "mijn", base: "mijn" }, { word: "vader", base: "vader" }] }
+  - id: "nl-0836"
+    target: "waar"
+    ipa: "ʋaːr"
+    phonetic: "[ʋaːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/waar" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/waar" }
+    bases: "self"
+    examples:
+      - { target: "Waar is mijn vader?", ipa: "ʋaːr ɪs mɛin ˈvaːdər", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "mijn", base: "mijn" }, { word: "vader", base: "vader" }] }
+      - { target: "Waar is het huis?", ipa: "ʋaːr ɪs ɦɛt ɦœys", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+  - id: "nl-0837"
+    target: "zijn"
+    ipa: "zɛin"
+    phonetic: "[zɛɪn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/zijn" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/zijn" }
+    bases: "self"
+    examples:
+      - { target: "Ik ben hier.", ipa: "ɪk bɛn ɦir", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Wij zijn in het huis.", ipa: "ʋɛi zɛin ɪn ɦɛt ɦœys", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "in", base: "in" }, { word: "het", base: "het" }, { word: "huis", base: "huis" }] }
+  - id: "nl-0838"
+    target: "hebben"
+    ipa: "ˈɦɛbən"
+    phonetic: "[ˈɦɛbən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/hebben" }
+    bases: "self"
+    examples:
+      - { target: "Ik heb water.", ipa: "ɪk ɦɛp ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "water", base: "water" }] }
+      - { target: "Hij heeft een huis.", ipa: "ɦɛi ɦeːft ən ɦœys", bases: [{ word: "Hij", base: "hij" }, { word: "heeft", base: "hebben" }, { word: "een", base: "een" }, { word: "huis", base: "huis" }] }
+  - id: "nl-0839"
+    target: "thuis"
+    ipa: "tœys"
+    phonetic: "[tœʏs]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/thuis" }
+    bases: "self"
+    examples:
+      - { target: "Mijn moeder is thuis.", ipa: "mɛin ˈmudər ɪs tœys", bases: [{ word: "Mijn", base: "mijn" }, { word: "moeder", base: "moeder" }, { word: "is", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Ik ben niet thuis.", ipa: "ɪk bɛn nit tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "niet", base: "niet" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-0840"
+    target: "komen"
+    ipa: "ˈkoːmən"
+    phonetic: "[ˈkoʊmən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/komen" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/komen" }
+    bases: "self"
+    examples:
+      - { target: "Ik kom naar huis.", ipa: "ɪk kɔm naːr ɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "kom", base: "komen" }, { word: "naar", base: "naar" }, { word: "huis", base: "huis" }] }
+      - { target: "Mijn vader komt hier.", ipa: "mɛin ˈvaːdər kɔmt ɦir", bases: [{ word: "Mijn", base: "mijn" }, { word: "vader", base: "vader" }, { word: "komt", base: "komen" }, { word: "hier", base: "hier" }] }
+  - id: "nl-0841"
+    target: "gaan"
+    ipa: "ɣaːn"
+    phonetic: "[ɣaːn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/gaan" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/gaan" }
+    bases: "self"
+    examples:
+      - { target: "Wij gaan naar mijn moeder.", ipa: "ʋɛi ɣaːn naːr mɛin ˈmudər", bases: [{ word: "Wij", base: "wij" }, { word: "gaan", base: "gaan" }, { word: "naar", base: "naar" }, { word: "mijn", base: "mijn" }, { word: "moeder", base: "moeder" }] }
+      - { target: "Het gaat goed.", ipa: "ɦɛt ɣaːt ɣut", bases: [{ word: "Het", base: "het" }, { word: "gaat", base: "gaan" }, { word: "goed", base: "goed" }] }

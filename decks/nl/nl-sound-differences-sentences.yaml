@@ -1,0 +1,108 @@
+schema: 1
+id: "nl-sound-differences-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "nl-4000"
+    target: "Het kind is klein."
+    ipa: "ɦɛt kɪnt ɪs klɛin"
+    phonetic: "[ɦɛt kɪnt ɪs klɛɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Het", base: "het" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }]
+    confusables: [{ id: "c1", word: "vijf", kind: "sound" }, { id: "c2", word: "vier", kind: "sound" }]
+  - id: "nl-4001"
+    target: "Mijn huis is groot."
+    ipa: "mɛin ɦœys ɪs ɣroːt"
+    phonetic: "[mɛɪn ɦœʏs ɪs xroʊt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Mijn", base: "mijn" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }]
+    confusables: [{ id: "c1", word: "hoe", kind: "sound" }, { id: "c2", word: "klein", kind: "sound" }]
+  - id: "nl-4002"
+    target: "Wij zijn hier."
+    ipa: "ʋɛi zɛin ɦir"
+    phonetic: "[ʋɛɪ zɛɪn ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "hier", base: "hier" }]
+    confusables: [{ id: "c1", word: "vijf", kind: "sound" }, { id: "c2", word: "zes", kind: "sound" }]
+  - id: "nl-4003"
+    target: "Het toilet is daar."
+    ipa: "ɦɛt tʋaːˈlɛt ɪs daːr"
+    phonetic: "[ɦɛt tʋaːˈlɛt ɪs daːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Het", base: "het" }, { word: "toilet", base: "toilet" }, { word: "is", base: "zijn" }, { word: "daar", base: "daar" }]
+    confusables: [{ id: "c1", word: "dat", kind: "sound" }, { id: "c2", word: "waar", kind: "sound" }]
+  - id: "nl-4004"
+    target: "Ik weet het niet."
+    ipa: "ɪk ʋeːt ɦɛt nit"
+    phonetic: "[ɪk ʋeɪt ɦɛt nit]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "weet", base: "weten" }, { word: "het", base: "het" }, { word: "niet", base: "niet" }]
+    confusables: [{ id: "c1", word: "wel", kind: "sound" }, { id: "c2", word: "wij", kind: "sound" }]
+  - id: "nl-4005"
+    target: "Dit is goed."
+    ipa: "dɪt ɪs ɣut"
+    phonetic: "[dɪt ɪs xut]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }]
+    confusables: [{ id: "c1", word: "goedemorgen", kind: "sound" }, { id: "c2", word: "acht", kind: "sound" }]
+  - id: "nl-4006"
+    target: "Ik heb een hond."
+    ipa: "ɪk ɦɛp ən ɦɔnt"
+    phonetic: "[ɪk ɦɛp ən ɦɔnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "hond", base: "hond" }]
+    confusables: [{ id: "c1", word: "honden", kind: "sound" }, { id: "c2", word: "hoe", kind: "sound" }]
+  - id: "nl-4007"
+    target: "Ik heb twee honden."
+    ipa: "ɪk ɦɛp tʋeː ˈɦɔndən"
+    phonetic: "[ɪk ɦɛp tʋeɪ ˈɦɔndən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "twee", base: "twee" }, { word: "honden", base: "hond" }]
+    confusables: [{ id: "c1", word: "hond", kind: "sound" }, { id: "c2", word: "drie", kind: "sound" }]
+  - id: "nl-4008"
+    target: "Spreekt u Engels?"
+    ipa: "spreːkt y ˈɛŋəls"
+    phonetic: "[spreɪkt y ˈɛŋəlˤs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Spreekt", base: "spreken" }, { word: "u", base: "u" }, { word: "Engels", base: "engels" }]
+    confusables: [{ id: "c1", word: "goed", kind: "sound" }, { id: "c2", word: "je", kind: "sound" }]
+  - id: "nl-4009"
+    target: "Wij hebben vier honden."
+    ipa: "ʋɛi ˈɦɛbən vir ˈɦɔndən"
+    phonetic: "[ʋɛɪ ˈɦɛbən viːr ˈɦɔndən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Wij", base: "wij" }, { word: "hebben", base: "hebben" }, { word: "vier", base: "vier" }, { word: "honden", base: "hond" }]
+    confusables: [{ id: "c1", word: "vijf", kind: "sound" }, { id: "c2", word: "acht", kind: "sound" }]

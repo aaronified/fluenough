@@ -1,0 +1,517 @@
+schema: 1
+id: "af-places"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2701"
+    target: "stad"
+    ipa: "stat"
+    phonetic: "[stat]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stede" }]
+    examples:
+      - { target: "Die stad is groot.", ipa: "di stat əs xruət", bases: [{ word: "Die", base: "die" }, { word: "stad", base: "stad" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek bly in die stad.", ipa: "ɛk bləi ən di stat", bases: [{ word: "Ek", base: "ek" }, { word: "bly", base: "bly" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "stad", base: "stad" }] }
+  - id: "af-2702"
+    target: "dorp"
+    ipa: "dɔrp"
+    phonetic: "[dɔrp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dorpe" }]
+    examples:
+      - { target: "Ons bly in 'n dorp.", ipa: "ɔns bləi ən ə dɔrp", bases: [{ word: "Ons", base: "ons" }, { word: "bly", base: "bly" }, { word: "in", base: "in" }, { word: "n", base: "'n" }, { word: "dorp", base: "dorp" }] }
+      - { target: "Die dorp is klein.", ipa: "di dɔrp əs kləin", bases: [{ word: "Die", base: "die" }, { word: "dorp", base: "dorp" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2703"
+    target: "hoofstad"
+    ipa: "ˈɦuəfstat"
+    phonetic: "[ˈɦuəfstat]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoofstede" }]
+    examples:
+      - { target: "Die hoofstad is groot.", ipa: "di ˈɦuəfstat əs xruət", bases: [{ word: "Die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Waar is die hoofstad?", ipa: "vɑːr əs di ˈɦuəfstat", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "hoofstad", base: "hoofstad" }] }
+  - id: "af-2704"
+    target: "land"
+    ipa: "lant"
+    phonetic: "[ɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lande" }]
+    examples:
+      - { target: "Ons land is groot.", ipa: "ɔns lant əs xruət", bases: [{ word: "Ons", base: "ons" }, { word: "land", base: "land" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Dit is my land.", ipa: "dət əs məi lant", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "my", base: "my" }, { word: "land", base: "land" }] }
+  - id: "af-2705"
+    target: "wêreld"
+    ipa: "ˈvɛːrəlt"
+    phonetic: "[ˈvɛːrəɫt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wêrelde" }]
+    examples:
+      - { target: "Die wêreld is groot.", ipa: "di ˈvɛːrəlt əs xruət", bases: [{ word: "Die", base: "die" }, { word: "wêreld", base: "wêreld" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien die wêreld.", ipa: "ɛk sin di ˈvɛːrəlt", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "wêreld", base: "wêreld" }] }
+  - id: "af-2706"
+    target: "plek"
+    ipa: "plɛk"
+    phonetic: "[pɫɛk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "plekke" }]
+    examples:
+      - { target: "Dit is 'n lekker plek.", ipa: "dət əs ə ˈlɛkər plɛk", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "lekker", base: "lekker" }, { word: "plek", base: "plek" }] }
+      - { target: "Hier is die plek.", ipa: "ɦir əs di plɛk", bases: [{ word: "Hier", base: "hier" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "plek", base: "plek" }] }
+  - id: "af-2707"
+    target: "skool"
+    ipa: "skuəl"
+    phonetic: "[skuəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skole" }]
+    examples:
+      - { target: "Ek gaan na die skool.", ipa: "ɛk xɑːn nɑː di skuəl", bases: [{ word: "Ek", base: "ek" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "skool", base: "skool" }] }
+      - { target: "Die kind is by die skool.", ipa: "di kənt əs bəi di skuəl", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "is", base: "wees" }, { word: "by", base: "by" }, { word: "skool", base: "skool" }] }
+  - id: "af-2708"
+    target: "laerskool"
+    ipa: "ˈlɑːrskuəl"
+    phonetic: "[ˈɫɑːrskuəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "laerskole" }]
+    examples:
+      - { target: "My seun gaan na die laerskool.", ipa: "məi siøn xɑːn nɑː di ˈlɑːrskuəl", bases: [{ word: "My", base: "my" }, { word: "seun", base: "seun" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "laerskool", base: "laerskool" }] }
+      - { target: "Die laerskool is klein.", ipa: "di ˈlɑːrskuəl əs kləin", bases: [{ word: "Die", base: "die" }, { word: "laerskool", base: "laerskool" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2709"
+    target: "universiteit"
+    ipa: "ˈynəfərsətəit"
+    phonetic: "[ˈynəfərsətəi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "universiteite" }]
+    examples:
+      - { target: "Ek werk by die universiteit.", ipa: "ɛk vɛrk bəi di ˈynəfərsətəit", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "universiteit", base: "universiteit" }] }
+      - { target: "Die universiteit is groot.", ipa: "di ˈynəfərsətəit əs xruət", bases: [{ word: "Die", base: "die" }, { word: "universiteit", base: "universiteit" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2710"
+    target: "kerk"
+    ipa: "kɛrk"
+    phonetic: "[kɛrk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kerke" }]
+    examples:
+      - { target: "Ons gaan na die kerk.", ipa: "ɔns xɑːn nɑː di kɛrk", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "kerk", base: "kerk" }] }
+      - { target: "Die kerk is klein.", ipa: "di kɛrk əs kləin", bases: [{ word: "Die", base: "die" }, { word: "kerk", base: "kerk" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2711"
+    target: "moskee"
+    ipa: "ˈmɔskiə"
+    phonetic: "[ˈmɔskiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "moskeë" }]
+    examples:
+      - { target: "Waar is die moskee?", ipa: "vɑːr əs di ˈmɔskiə", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "moskee", base: "moskee" }] }
+      - { target: "Die moskee is groot.", ipa: "di ˈmɔskiə əs xruət", bases: [{ word: "Die", base: "die" }, { word: "moskee", base: "moskee" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2712"
+    target: "hospitaal"
+    ipa: "ˈɦɔspitɑːl"
+    phonetic: "[ˈɦɔspitɑːɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hospitale" }]
+    examples:
+      - { target: "Waar is die hospitaal?", ipa: "vɑːr əs di ˈɦɔspitɑːl", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "hospitaal", base: "hospitaal" }] }
+      - { target: "Hy is in die hospitaal.", ipa: "ɦəi əs ən di ˈɦɔspitɑːl", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "hospitaal", base: "hospitaal" }] }
+  - id: "af-2713"
+    target: "apteek"
+    ipa: "ˈaptiək"
+    phonetic: "[ˈaptiək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "apteke" }]
+    examples:
+      - { target: "Waar is die apteek?", ipa: "vɑːr əs di ˈaptiək", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "apteek", base: "apteek" }] }
+      - { target: "Ek is by die apteek.", ipa: "ɛk əs bəi di ˈaptiək", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "wees" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "apteek", base: "apteek" }] }
+  - id: "af-2716"
+    target: "polisiekantoor"
+    ipa: "ˈpuələsikantuər"
+    phonetic: "[ˈpuəɫəsikantuər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "polisiekantore" }]
+    examples:
+      - { target: "Ek gaan na die polisiekantoor.", ipa: "ɛk xɑːn nɑː di ˈpuələsikantuər", bases: [{ word: "Ek", base: "ek" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "polisiekantoor", base: "polisiekantoor" }] }
+      - { target: "Die polisiekantoor is ver.", ipa: "di ˈpuələsikantuər əs fɛr", bases: [{ word: "Die", base: "die" }, { word: "polisiekantoor", base: "polisiekantoor" }, { word: "is", base: "wees" }, { word: "ver", base: "ver" }] }
+  - id: "af-2718"
+    target: "restaurant"
+    ipa: "rɛstuˈrant"
+    phonetic: "[rɛstuˈrant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "restaurante" }]
+    examples:
+      - { target: "Ons eet in die restaurant.", ipa: "ɔns iət ən di rɛstuˈrant", bases: [{ word: "Ons", base: "ons" }, { word: "eet", base: "eet" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "restaurant", base: "restaurant" }] }
+      - { target: "Die restaurant is lekker.", ipa: "di rɛstuˈrant əs ˈlɛkər", bases: [{ word: "Die", base: "die" }, { word: "restaurant", base: "restaurant" }, { word: "is", base: "wees" }, { word: "lekker", base: "lekker" }] }
+  - id: "af-2719"
+    target: "koffiewinkel"
+    ipa: "ˈkɔfivəŋkəl"
+    phonetic: "[ˈkɔfivəŋkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koffiewinkels" }]
+    examples:
+      - { target: "Ek drink koffie in die koffiewinkel.", ipa: "ɛk drəŋk ˈkɔfi ən di ˈkɔfivəŋkəl", bases: [{ word: "Ek", base: "ek" }, { word: "drink", base: "drink" }, { word: "koffie", base: "koffie" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "koffiewinkel", base: "koffiewinkel" }] }
+      - { target: "Die koffiewinkel is hier.", ipa: "di ˈkɔfivəŋkəl əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "koffiewinkel", base: "koffiewinkel" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2720"
+    target: "vulstasie"
+    ipa: "ˈfœlstasi"
+    phonetic: "[ˈfœɫstasi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vulstasies" }]
+    examples:
+      - { target: "Waar is die vulstasie?", ipa: "vɑːr əs di ˈfœlstasi", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "vulstasie", base: "vulstasie" }] }
+      - { target: "Die vulstasie is naby.", ipa: "di ˈfœlstasi əs ˈnɑːbəi", bases: [{ word: "Die", base: "die" }, { word: "vulstasie", base: "vulstasie" }, { word: "is", base: "wees" }, { word: "naby", base: "naby" }] }
+  - id: "af-2721"
+    target: "museum"
+    ipa: "ˈmysiøm"
+    phonetic: "[ˈmysiøm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "museums" }]
+    examples:
+      - { target: "Ons gaan na die museum.", ipa: "ɔns xɑːn nɑː di ˈmysiøm", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "museum", base: "museum" }] }
+      - { target: "Die museum is groot.", ipa: "di ˈmysiøm əs xruət", bases: [{ word: "Die", base: "die" }, { word: "museum", base: "museum" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2722"
+    target: "teater"
+    ipa: "ˈtɛatər"
+    phonetic: "[ˈtɛatər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "teaters" }]
+    examples:
+      - { target: "Ek gaan na die teater.", ipa: "ɛk xɑːn nɑː di ˈtɛatər", bases: [{ word: "Ek", base: "ek" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "teater", base: "teater" }] }
+      - { target: "Die teater is klein.", ipa: "di ˈtɛatər əs kləin", bases: [{ word: "Die", base: "die" }, { word: "teater", base: "teater" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2723"
+    target: "biblioteek"
+    ipa: "ˈbəbləɔtiək"
+    phonetic: "[ˈbəbɫəɔtiək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "biblioteke" }]
+    examples:
+      - { target: "Ek lees in die biblioteek.", ipa: "ɛk liəs ən di ˈbəbləɔtiək", bases: [{ word: "Ek", base: "ek" }, { word: "lees", base: "lees" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "biblioteek", base: "biblioteek" }] }
+      - { target: "Die biblioteek is groot.", ipa: "di ˈbəbləɔtiək əs xruət", bases: [{ word: "Die", base: "die" }, { word: "biblioteek", base: "biblioteek" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2724"
+    target: "park"
+    ipa: "park"
+    phonetic: "[park]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "parke" }]
+    examples:
+      - { target: "Die kind speel in die park.", ipa: "di kənt spiəl ən di park", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "speel", base: "speel" }, { word: "in", base: "in" }, { word: "park", base: "park" }] }
+      - { target: "Die park is groot.", ipa: "di park əs xruət", bases: [{ word: "Die", base: "die" }, { word: "park", base: "park" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2725"
+    target: "tuin"
+    ipa: "tœin"
+    phonetic: "[tœi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tuine" }]
+    examples:
+      - { target: "Die kind speel in die tuin.", ipa: "di kənt spiəl ən di tœin", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "speel", base: "speel" }, { word: "in", base: "in" }, { word: "tuin", base: "tuin" }] }
+      - { target: "Ons tuin is klein.", ipa: "ɔns tœin əs kləin", bases: [{ word: "Ons", base: "ons" }, { word: "tuin", base: "tuin" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2726"
+    target: "wildtuin"
+    ipa: "ˈvəlttœin"
+    phonetic: "[ˈvəɫttœi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wildtuine" }]
+    examples:
+      - { target: "Ons gaan na die wildtuin.", ipa: "ɔns xɑːn nɑː di ˈvəlttœin", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "wildtuin", base: "wildtuin" }] }
+      - { target: "Die wildtuin is groot.", ipa: "di ˈvəlttœin əs xruət", bases: [{ word: "Die", base: "die" }, { word: "wildtuin", base: "wildtuin" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2727"
+    target: "strand"
+    ipa: "strant"
+    phonetic: "[strant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "strande" }]
+    examples:
+      - { target: "Ons gaan na die strand.", ipa: "ɔns xɑːn nɑː di strant", bases: [{ word: "Ons", base: "ons" }, { word: "gaan", base: "gaan" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "strand", base: "strand" }] }
+      - { target: "Die strand is groot.", ipa: "di strant əs xruət", bases: [{ word: "Die", base: "die" }, { word: "strand", base: "strand" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2728"
+    target: "see"
+    ipa: "siə"
+    phonetic: "[siə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "seë" }]
+    examples:
+      - { target: "Die see is groot.", ipa: "di siə əs xruət", bases: [{ word: "Die", base: "die" }, { word: "see", base: "see" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien die see.", ipa: "ɛk sin di siə", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "see", base: "see" }] }
+  - id: "af-2729"
+    target: "oseaan"
+    ipa: "ˈuəsəɑːn"
+    phonetic: "[ˈuəsəɑːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oseane" }]
+    examples:
+      - { target: "Die oseaan is groot.", ipa: "di ˈuəsəɑːn əs xruət", bases: [{ word: "Die", base: "die" }, { word: "oseaan", base: "oseaan" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ons sien die oseaan.", ipa: "ɔns sin di ˈuəsəɑːn", bases: [{ word: "Ons", base: "ons" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "oseaan", base: "oseaan" }] }
+  - id: "af-2730"
+    target: "berg"
+    ipa: "bɛrx"
+    phonetic: "[bɛrχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "berge" }]
+    examples:
+      - { target: "Die berg is groot.", ipa: "di bɛrx əs xruət", bases: [{ word: "Die", base: "die" }, { word: "berg", base: "berg" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien die berg.", ipa: "ɛk sin di bɛrx", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "berg", base: "berg" }] }
+  - id: "af-2731"
+    target: "bos"
+    ipa: "bɔs"
+    phonetic: "[bɔs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bosse" }]
+    examples:
+      - { target: "Die bos is groot.", ipa: "di bɔs əs xruət", bases: [{ word: "Die", base: "die" }, { word: "bos", base: "bos" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ons loop in die bos.", ipa: "ɔns luəp ən di bɔs", bases: [{ word: "Ons", base: "ons" }, { word: "loop", base: "loop" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "bos", base: "bos" }] }
+  - id: "af-2733"
+    target: "rivier"
+    ipa: "rəˈfiːr"
+    phonetic: "[rəˈfiːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "riviere" }]
+    examples:
+      - { target: "Die rivier is groot.", ipa: "di rəˈfiːr əs xruət", bases: [{ word: "Die", base: "die" }, { word: "rivier", base: "rivier" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien die rivier.", ipa: "ɛk sin di rəˈfiːr", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "rivier", base: "rivier" }] }
+  - id: "af-2734"
+    target: "spruit"
+    ipa: "sprœit"
+    phonetic: "[sprœi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spruite" }]
+    examples:
+      - { target: "Die spruit is klein.", ipa: "di sprœit əs kləin", bases: [{ word: "Die", base: "die" }, { word: "spruit", base: "spruit" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek sien die spruit.", ipa: "ɛk sin di sprœit", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "spruit", base: "spruit" }] }
+  - id: "af-2735"
+    target: "eiland"
+    ipa: "ˈəilant"
+    phonetic: "[ˈəi̯ɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "eilande" }]
+    examples:
+      - { target: "Die eiland is klein.", ipa: "di ˈəilant əs kləin", bases: [{ word: "Die", base: "die" }, { word: "eiland", base: "eiland" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek bly op die eiland.", ipa: "ɛk bləi ɔp di ˈəilant", bases: [{ word: "Ek", base: "ek" }, { word: "bly", base: "bly" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "eiland", base: "eiland" }] }
+  - id: "af-2736"
+    target: "woestyn"
+    ipa: "ˈvustəin"
+    phonetic: "[ˈvustəi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "woestyne" }]
+    examples:
+      - { target: "Die woestyn is groot.", ipa: "di ˈvustəin əs xruət", bases: [{ word: "Die", base: "die" }, { word: "woestyn", base: "woestyn" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Hier is die woestyn.", ipa: "ɦir əs di ˈvustəin", bases: [{ word: "Hier", base: "hier" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "woestyn", base: "woestyn" }] }
+  - id: "af-2737"
+    target: "veld"
+    ipa: "fɛlt"
+    phonetic: "[fɛɫt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "velde" }]
+    examples:
+      - { target: "Die veld is groot.", ipa: "di fɛlt əs xruət", bases: [{ word: "Die", base: "die" }, { word: "veld", base: "veld" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ons loop in die veld.", ipa: "ɔns luəp ən di fɛlt", bases: [{ word: "Ons", base: "ons" }, { word: "loop", base: "loop" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "veld", base: "veld" }] }
+  - id: "af-2738"
+    target: "plaas"
+    ipa: "plɑːs"
+    phonetic: "[pɫɑːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "plase" }]
+    examples:
+      - { target: "Ons bly op die plaas.", ipa: "ɔns bləi ɔp di plɑːs", bases: [{ word: "Ons", base: "ons" }, { word: "bly", base: "bly" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "plaas", base: "plaas" }] }
+      - { target: "Die plaas is groot.", ipa: "di plɑːs əs xruət", bases: [{ word: "Die", base: "die" }, { word: "plaas", base: "plaas" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2740"
+    target: "gebou"
+    ipa: "xəˈbœu"
+    phonetic: "[χəˈbœu̯]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geboue" }]
+    examples:
+      - { target: "Die gebou is groot.", ipa: "di xəˈbœu əs xruət", bases: [{ word: "Die", base: "die" }, { word: "gebou", base: "gebou" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Dit is 'n groot gebou.", ipa: "dət əs ə xruət xəˈbœu", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "groot", base: "groot" }, { word: "gebou", base: "gebou" }] }
+  - id: "af-2741"
+    target: "kamer"
+    ipa: "ˈkɑːmər"
+    phonetic: "[ˈkɑːmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kamers" }]
+    examples:
+      - { target: "My kamer is klein.", ipa: "məi ˈkɑːmər əs kləin", bases: [{ word: "My", base: "my" }, { word: "kamer", base: "kamer" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Die kamer is groot.", ipa: "di ˈkɑːmər əs xruət", bases: [{ word: "Die", base: "die" }, { word: "kamer", base: "kamer" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2742"
+    target: "sitkamer"
+    ipa: "ˈsətkɑːmər"
+    phonetic: "[ˈsətkɑːmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sitkamers" }]
+    examples:
+      - { target: "Ons sit in die sitkamer.", ipa: "ɔns sət ən di ˈsətkɑːmər", bases: [{ word: "Ons", base: "ons" }, { word: "sit", base: "sit" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "sitkamer", base: "sitkamer" }] }
+      - { target: "Die sitkamer is klein.", ipa: "di ˈsətkɑːmər əs kləin", bases: [{ word: "Die", base: "die" }, { word: "sitkamer", base: "sitkamer" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2743"
+    target: "stoep"
+    ipa: "stup"
+    phonetic: "[stup]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stoepe" }]
+    examples:
+      - { target: "Ons sit op die stoep.", ipa: "ɔns sət ɔp di stup", bases: [{ word: "Ons", base: "ons" }, { word: "sit", base: "sit" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "stoep", base: "stoep" }] }
+      - { target: "Die stoep is groot.", ipa: "di stup əs xruət", bases: [{ word: "Die", base: "die" }, { word: "stoep", base: "stoep" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2744"
+    target: "bank"
+    ipa: "baŋk"
+    phonetic: "[baŋk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["places"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "banke" }]
+    examples:
+      - { target: "Ek sit op die bank.", ipa: "ɛk sət ɔp di baŋk", bases: [{ word: "Ek", base: "ek" }, { word: "sit", base: "sit" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "bank", base: "bank" }] }
+      - { target: "Waar is die bank?", ipa: "vɑːr əs di baŋk", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "bank", base: "bank" }] }

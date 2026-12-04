@@ -1,0 +1,117 @@
+# Unit 7 of the Ukrainian A1 path (the letters of the alphabet). Sources read: en.wikipedia.org 'Ukrainian alphabet' (the hard and soft vowel pairs, the letters found only in Ukrainian ґ є і ї, the soft sign and the apostrophe) and 'Ukrainian phonology'.
+# The reading and IPA of a letter come from tools/transcribe.py (a consonant by its syllable with а, the а then taken off), never by hand.
+schema: 1
+id: "uk-cyrillic-vowels"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "uk-0300"
+    target: "а"
+    reading: "a"
+    ipa: "ɑ"
+    phonetic: "[ɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "hard-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0301"
+    target: "я"
+    reading: "ya"
+    ipa: "jɑ"
+    phonetic: "[jɑ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "soft-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-a", kind: "lookalike", ref: "uk-0300", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0302"
+    target: "е"
+    reading: "e"
+    ipa: "ɛ"
+    phonetic: "[ɛ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "hard-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-ye", kind: "lookalike", ref: "uk-0303", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0303"
+    target: "є"
+    reading: "ye"
+    ipa: "jɛ"
+    phonetic: "[jɛ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "soft-vowel", "ukrainian-only"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-e", kind: "lookalike", ref: "uk-0302", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0304"
+    target: "и"
+    reading: "y"
+    ipa: "ɪ"
+    phonetic: "[ɪ̞]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "hard-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-i", kind: "lookalike", ref: "uk-0305", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0305"
+    target: "і"
+    reading: "i"
+    ipa: "i"
+    phonetic: "[i]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "soft-vowel", "ukrainian-only"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-yi", kind: "lookalike", ref: "uk-0306", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0306"
+    target: "ї"
+    reading: "yi"
+    ipa: "ji"
+    phonetic: "[ji]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "ukrainian-only"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-i", kind: "lookalike", ref: "uk-0305", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0307"
+    target: "о"
+    reading: "o"
+    ipa: "ɔ"
+    phonetic: "[ɔ]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "hard-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0308"
+    target: "у"
+    reading: "u"
+    ipa: "u"
+    phonetic: "[u]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "hard-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0309"
+    target: "ю"
+    reading: "yu"
+    ipa: "ju"
+    phonetic: "[ju]"
+    phonetic_source: "rules"
+    pos: "letter"
+    tags: ["vowel", "soft-vowel"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "look-u", kind: "lookalike", ref: "uk-0308", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }

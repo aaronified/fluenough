@@ -1,0 +1,267 @@
+# Unit 14 grammar topic grammatical-gender. Sources read: en.wikipedia.org 'Ukrainian grammar' (the declensions: masculine nouns in a consonant or soft sign, feminine nouns in а or я and in a consonant or и, neuter nouns in о, е or я; the possessives мій моя моє and твій твоя твоє, the demonstratives цей ця це) and the en.wiktionary.org entries of the nouns (gender). Rows use the nouns of the earlier units and of uk-grammar-grammatical-gender-words.
+schema: 1
+id: "uk-grammar-grammatical-gender"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["this", "my", "your"]
+  entries:
+    - lemma: "брат"
+      key: "brat"
+      reading: "brat"
+      ipa: "brɑt"
+      forms:
+        "this": "цей брат"
+        "my": "мій брат"
+        "your": "твій брат"
+      readings:
+        "this": "tsei brat"
+        "my": "mii brat"
+        "your": "tvii brat"
+      ipas:
+        "this": "tsɛj brɑt"
+        "my": "mij brɑt"
+        "your": "tʋij brɑt"
+    - lemma: "стіл"
+      key: "stil"
+      reading: "stil"
+      ipa: "sʲtʲil"
+      forms:
+        "this": "цей стіл"
+        "my": "мій стіл"
+        "your": "твій стіл"
+      readings:
+        "this": "tsei stil"
+        "my": "mii stil"
+        "your": "tvii stil"
+      ipas:
+        "this": "tsɛj sʲtʲil"
+        "my": "mij sʲtʲil"
+        "your": "tʋij sʲtʲil"
+    - lemma: "будинок"
+      key: "budynok"
+      reading: "budynok"
+      ipa: "buˈdɪnɔk"
+      forms:
+        "this": "цей будинок"
+        "my": "мій будинок"
+        "your": "твій будинок"
+      readings:
+        "this": "tsei budynok"
+        "my": "mii budynok"
+        "your": "tvii budynok"
+      ipas:
+        "this": "tsɛj buˈdɪnɔk"
+        "my": "mij buˈdɪnɔk"
+        "your": "tʋij buˈdɪnɔk"
+    - lemma: "день"
+      key: "den"
+      reading: "den"
+      ipa: "dɛnʲ"
+      forms:
+        "this": "цей день"
+        "my": "мій день"
+        "your": "твій день"
+      readings:
+        "this": "tsei den"
+        "my": "mii den"
+        "your": "tvii den"
+      ipas:
+        "this": "tsɛj dɛnʲ"
+        "my": "mij dɛnʲ"
+        "your": "tʋij dɛnʲ"
+    - lemma: "тато"
+      key: "tato"
+      reading: "tato"
+      ipa: "ˈtɑtɔ"
+      forms:
+        "this": "цей тато"
+        "my": "мій тато"
+        "your": "твій тато"
+      readings:
+        "this": "tsei tato"
+        "my": "mii tato"
+        "your": "tvii tato"
+      ipas:
+        "this": "tsɛj ˈtɑtɔ"
+        "my": "mij ˈtɑtɔ"
+        "your": "tʋij ˈtɑtɔ"
+    - lemma: "дядько"
+      key: "diadko"
+      reading: "diadko"
+      ipa: "ˈdʲɑdʲkɔ"
+      forms:
+        "this": "цей дядько"
+        "my": "мій дядько"
+        "your": "твій дядько"
+      readings:
+        "this": "tsei diadko"
+        "my": "mii diadko"
+        "your": "tvii diadko"
+      ipas:
+        "this": "tsɛj ˈdʲɑdʲkɔ"
+        "my": "mij ˈdʲɑdʲkɔ"
+        "your": "tʋij ˈdʲɑdʲkɔ"
+    - lemma: "сестра"
+      key: "sestra"
+      reading: "sestra"
+      ipa: "sɛstˈrɑ"
+      forms:
+        "this": "ця сестра"
+        "my": "моя сестра"
+        "your": "твоя сестра"
+      readings:
+        "this": "tsia sestra"
+        "my": "moia sestra"
+        "your": "tvoia sestra"
+      ipas:
+        "this": "tsʲɑ sɛstˈrɑ"
+        "my": "mɔˈjɑ sɛstˈrɑ"
+        "your": "tʋɔˈjɑ sɛstˈrɑ"
+    - lemma: "мама"
+      key: "mama"
+      reading: "mama"
+      ipa: "ˈmɑmɑ"
+      forms:
+        "this": "ця мама"
+        "my": "моя мама"
+        "your": "твоя мама"
+      readings:
+        "this": "tsia mama"
+        "my": "moia mama"
+        "your": "tvoia mama"
+      ipas:
+        "this": "tsʲɑ ˈmɑmɑ"
+        "my": "mɔˈjɑ ˈmɑmɑ"
+        "your": "tʋɔˈjɑ ˈmɑmɑ"
+    - lemma: "вода"
+      key: "voda"
+      reading: "voda"
+      ipa: "ʋɔˈdɑ"
+      forms:
+        "this": "ця вода"
+        "my": "моя вода"
+        "your": "твоя вода"
+      readings:
+        "this": "tsia voda"
+        "my": "moia voda"
+        "your": "tvoia voda"
+      ipas:
+        "this": "tsʲɑ ʋɔˈdɑ"
+        "my": "mɔˈjɑ ʋɔˈdɑ"
+        "your": "tʋɔˈjɑ ʋɔˈdɑ"
+    - lemma: "сім'я"
+      key: "simia"
+      reading: "simia"
+      ipa: "sʲimˈjɑ"
+      forms:
+        "this": "ця сім'я"
+        "my": "моя сім'я"
+        "your": "твоя сім'я"
+      readings:
+        "this": "tsia simia"
+        "my": "moia simia"
+        "your": "tvoia simia"
+      ipas:
+        "this": "tsʲɑ sʲimˈjɑ"
+        "my": "mɔˈjɑ sʲimˈjɑ"
+        "your": "tʋɔˈjɑ sʲimˈjɑ"
+    - lemma: "ніч"
+      key: "nich"
+      reading: "nich"
+      ipa: "nʲitʃ"
+      forms:
+        "this": "ця ніч"
+        "my": "моя ніч"
+        "your": "твоя ніч"
+      readings:
+        "this": "tsia nich"
+        "my": "moia nich"
+        "your": "tvoia nich"
+      ipas:
+        "this": "tsʲɑ nʲitʃ"
+        "my": "mɔˈjɑ nʲitʃ"
+        "your": "tʋɔˈjɑ nʲitʃ"
+    - lemma: "мати"
+      key: "maty"
+      reading: "maty"
+      ipa: "ˈmɑtɪ"
+      forms:
+        "this": "ця мати"
+        "my": "моя мати"
+        "your": "твоя мати"
+      readings:
+        "this": "tsia maty"
+        "my": "moia maty"
+        "your": "tvoia maty"
+      ipas:
+        "this": "tsʲɑ ˈmɑtɪ"
+        "my": "mɔˈjɑ ˈmɑtɪ"
+        "your": "tʋɔˈjɑ ˈmɑtɪ"
+    - lemma: "вікно"
+      key: "vikno"
+      reading: "vikno"
+      ipa: "ʋikˈnɔ"
+      forms:
+        "this": "це вікно"
+        "my": "моє вікно"
+        "your": "твоє вікно"
+      readings:
+        "this": "tse vikno"
+        "my": "moie vikno"
+        "your": "tvoie vikno"
+      ipas:
+        "this": "tsɛ ʋikˈnɔ"
+        "my": "mɔˈjɛ ʋikˈnɔ"
+        "your": "tʋɔˈjɛ ʋikˈnɔ"
+    - lemma: "молоко"
+      key: "moloko"
+      reading: "moloko"
+      ipa: "mɔlɔˈkɔ"
+      forms:
+        "this": "це молоко"
+        "my": "моє молоко"
+        "your": "твоє молоко"
+      readings:
+        "this": "tse moloko"
+        "my": "moie moloko"
+        "your": "tvoie moloko"
+      ipas:
+        "this": "tsɛ mɔlɔˈkɔ"
+        "my": "mɔˈjɛ mɔlɔˈkɔ"
+        "your": "tʋɔˈjɛ mɔlɔˈkɔ"
+    - lemma: "море"
+      key: "more"
+      reading: "more"
+      ipa: "ˈmɔrɛ"
+      forms:
+        "this": "це море"
+        "my": "моє море"
+        "your": "твоє море"
+      readings:
+        "this": "tse more"
+        "my": "moie more"
+        "your": "tvoie more"
+      ipas:
+        "this": "tsɛ ˈmɔrɛ"
+        "my": "mɔˈjɛ ˈmɔrɛ"
+        "your": "tʋɔˈjɛ ˈmɔrɛ"
+    - lemma: "ім'я"
+      key: "imia"
+      reading: "imia"
+      ipa: "imˈjɑ"
+      forms:
+        "this": "це ім'я"
+        "my": "моє ім'я"
+        "your": "твоє ім'я"
+      readings:
+        "this": "tse imia"
+        "my": "moie imia"
+        "your": "tvoie imia"
+      ipas:
+        "this": "tsɛ imˈjɑ"
+        "my": "mɔˈjɛ imˈjɑ"
+        "your": "tʋɔˈjɛ imˈjɑ"

@@ -1,0 +1,26 @@
+schema: 1
+id: "nl-en-sound-differences"
+kind: "layer"
+core: "nl-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling and sound"
+license: "CC-BY-SA-4.0"
+description: "Ten pairs of everyday words that show how Dutch letters are said: short and long vowels, ij and ei, ui, u and oe, g and ch, w and v, and a final d. Not yet checked by a Dutch speaker: please report any mistake."
+pattern:
+  name: "Spelling and sound"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "e-ee": "first: wel (indeed), a short e; second: weet (know), a long ee"
+    "a-aa": "first: dat (that), a short a; second: daar (there), a long aa"
+    "o-oo": "first: tot (until), a short o; second: groot (big), a long oo"
+    "i-ie": "first: kind (child), a short i; second: vier (four), ie, a long i"
+    "ij-ei": "first: wij (we), spelled ij; second: klein (small), spelled ei; both are said the same"
+    "ui-ij": "first: huis (house), with the sound ui; second: mijn (my), with the sound ij"
+    "u-oe": "first: u (you, formal), the rounded vowel u; second: goed (good), with oe, the vowel of English food"
+    "g-ch": "first: goed (good), g, a throaty sound; second: acht (eight), ch, a rougher sound in the throat"
+    "w-v": "first: wij (we), w, a soft v with the teeth not touching the lip; second: vier (four), v"
+    "final-d": "first: honden (dogs), d said as d; second: hond (dog), d at the end said as t"
+  notes: "Dutch spelling is regular, but a few letters are said differently from English. A short vowel is one letter (dat, tot, wel, kind) and a long vowel is written double (daar, groot, weet) or with a vowel pair such as ie (vier). The vowel sounds ij and ei are said the same, [ɛi], and ui is a different sound, [œy], with no English match; the Polder Dutch of the west can lower [ɛi] towards [aɪ], according to Wikipedia. The letter g is a throaty sound ([ɣ] or [x]) and ch is [x], as in acht; in the north the two sounds are often merged, while in the south and in Belgium they stay apart. W is [ʋ], not the English w, and v is [v]. At the end of a word Dutch says every voiced consonant as a voiceless one: hond ends in [t], but honden has [d]. Sources: Wikipedia's page on Dutch phonology and the entries of the words on en.wiktionary; each word's IPA is made by the course's rule tool, in the Netherlands standard."

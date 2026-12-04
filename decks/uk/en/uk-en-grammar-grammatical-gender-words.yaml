@@ -1,0 +1,76 @@
+schema: 1
+id: "uk-en-grammar-grammatical-gender-words"
+kind: "layer"
+core: "uk-grammar-grammatical-gender-words"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nouns for the three genders"
+license: "CC-BY-SA-4.0"
+description: "5 nouns that show the three genders and their endings: masculine in a consonant, feminine in a consonant or и (y), neuter in о (o) or е (e). Taken from Wikipedia's page on Ukrainian grammar and each word's Wiktionary entry. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "uk-0460":
+    native: "table"
+    notes:
+      "n1": "стіл (stil) ends in a consonant, so it is masculine and takes цей (tsei), мій (mii) and твій (tvii). The vowel і (i) becomes о (o) in the other forms: the genitive is стола (stola) or столу (stolu) and the plural is столи (stoly)."
+    examples:
+      "Це стіл.":
+        native: "This is a table."
+        bases:
+          "стіл": "table"
+      "Це мій стіл.":
+        native: "This is my table."
+        bases:
+          "стіл": "table"
+  "uk-0461":
+    native: "night"
+    notes:
+      "n1": "ніч (nich) ends in a consonant, but it is feminine: it takes ця (tsia), моя (moia) and твоя (tvoia). A noun that ends in a consonant is usually masculine, so the gender of ніч (nich) is learnt with the word. The vowel і (i) becomes о (o) in the other forms: the genitive is ночі (nochi) and the plural is ночі (nochi)."
+    examples:
+      "Це ніч.":
+        native: "This is night."
+        bases:
+          "ніч": "night"
+      "Це моя ніч.":
+        native: "This is my night."
+        bases:
+          "ніч": "night"
+  "uk-0462":
+    native: "mother"
+    notes:
+      "n1": "мати (maty) ends in и (y) and is feminine, so it takes ця (tsia), моя (moia) and твоя (tvoia). It adds р (r) in the other forms: the genitive is матері (materi) and the plural is матері (materi), with the stress on the ending."
+      "n2": "The verb мати (maty), to have, is spelled the same; the noun is the word for a mother, next to мама (mama), mum."
+    examples:
+      "Це моя мати.":
+        native: "This is my mother."
+        bases:
+          "мати": "mother"
+      "Моя мати там.":
+        native: "My mother is there."
+        bases:
+          "мати": "mother"
+  "uk-0463":
+    native: "window"
+    notes:
+      "n1": "вікно (vikno) ends in о (o), so it is neuter and takes це (tse), моє (moie) and твоє (tvoie). The stress moves to the first syllable in the plural, вікна (vikna)."
+    examples:
+      "Це вікно.":
+        native: "This is a window."
+        bases:
+          "вікно": "window"
+      "Це моє вікно.":
+        native: "This is my window."
+        bases:
+          "вікно": "window"
+  "uk-0464":
+    native: "sea"
+    notes:
+      "n1": "море (more) ends in е (e), so it is neuter and takes це (tse), моє (moie) and твоє (tvoie). The stress moves to the last syllable in the plural, моря (moria)."
+    examples:
+      "Це море.":
+        native: "This is the sea."
+        bases:
+          "море": "sea"
+      "Це твоє море.":
+        native: "This is your sea."
+        bases:
+          "море": "sea"
