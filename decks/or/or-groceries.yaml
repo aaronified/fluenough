@@ -1,0 +1,412 @@
+schema: 1
+id: "or-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-4300"
+    target: "ବଜାର"
+    reading: "bajāra"
+    ipa: "bɔd͡ʒaɾɔ"
+    phonetic: "[bɔd͡ʒaɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ବଜାରକୁ ଯାଏ।"
+        reading: "mũ bajāraku jāe."
+        ipa: "mũ bɔd͡ʒaɾɔku d͡ʒae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ବଜାରକୁ", base: "ବଜାର", reading: "bajāra" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ବଜାର ବଡ଼।"
+        reading: "bajāra baṛa."
+        ipa: "bɔd͡ʒaɾɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-4301"
+    target: "ନଗଦ"
+    reading: "nagada"
+    ipa: "n̪ɔɡɔd̪ɔ"
+    phonetic: "[n̪ɔɡɔd̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ପାଖରେ ନଗଦ ନାହିଁ।"
+        reading: "mo pākhare nagada nāhĩ."
+        ipa: "mo pakʰɔɾe n̪ɔɡɔd̪ɔ n̪aɦĩ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ନଗଦ ଟଙ୍କା ଦିଅନ୍ତୁ।"
+        reading: "nagada ṭaṅkā diantu."
+        ipa: "n̪ɔɡɔd̪ɔ ʈɔŋka d̪iɔn̪t̪u"
+        bases:
+          - { word: "ଟଙ୍କା", ref: "or-4112" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-4302"
+    target: "ବସ୍ତା"
+    reading: "bastā"
+    ipa: "bɔst̪a"
+    phonetic: "[bɔst̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଚାଉଳ ବସ୍ତା।"
+        reading: "ehā cāuḷa bastā."
+        ipa: "eɦa t͡ʃauɭɔ bɔst̪a"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଚାଉଳ", ref: "or-4201" }
+      - target: "ବସ୍ତା ବଡ଼ ଅଛି।"
+        reading: "bastā baṛa achi."
+        ipa: "bɔst̪a bɔɽɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4303"
+    target: "ବାକ୍ସ"
+    reading: "bāksa"
+    ipa: "baksɔ"
+    phonetic: "[baksɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଛୋଟ ବାକ୍ସ।"
+        reading: "ehā choṭa bāksa."
+        ipa: "eɦa t͡ʃʰoʈɔ baksɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ବାକ୍ସ ଭିତରେ ଫଳ ଅଛି।"
+        reading: "bāksa bhitare phaḷa achi."
+        ipa: "baksɔ bʱit̪ɔɾe pʰɔɭɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଫଳ", ref: "or-4245" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4304"
+    target: "ଟୋକେଇ"
+    reading: "ṭokei"
+    ipa: "ʈokei"
+    phonetic: "[ʈokei]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଟୋକେଇ ଭିତରେ ଫଳ ଅଛି।"
+        reading: "ṭokei bhitare phaḷa achi."
+        ipa: "ʈokei bʱit̪ɔɾe pʰɔɭɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଫଳ", ref: "or-4245" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ବଡ଼ ଟୋକେଇ।"
+        reading: "ehā baṛa ṭokei."
+        ipa: "eɦa bɔɽɔ ʈokei"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-4305"
+    target: "ଓଜନ"
+    reading: "ojana"
+    ipa: "od͡ʒɔn̪ɔ"
+    phonetic: "[od͡ʒɔn̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହାର ଓଜନ କେତେ?"
+        reading: "ehāra ojana kete?"
+        ipa: "eɦaɾɔ od͡ʒɔn̪ɔ ket̪e"
+        bases:
+          - { word: "ଏହାର", ref: "or-0456" }
+          - { word: "କେତେ", ref: "or-0407" }
+      - target: "ଓଜନ ବେଶି।"
+        reading: "ojana beśi."
+        ipa: "od͡ʒɔn̪ɔ besi"
+        bases:
+          - { word: "ବେଶି", ref: "or-1119" }
+  - id: "or-4306"
+    target: "ତରାଜୁ"
+    reading: "tarāju"
+    ipa: "t̪ɔɾad͡ʒu"
+    phonetic: "[t̪ɔɾad͡ʒu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଦୋକାନରେ ତରାଜୁ ଅଛି।"
+        reading: "dokānare tarāju achi."
+        ipa: "d̪okan̪ɔɾe t̪ɔɾad͡ʒu ɔt͡ʃʰi"
+        bases:
+          - { word: "ଦୋକାନରେ", ref: "or-4017" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ତରାଜୁ ବଡ଼।"
+        reading: "tarāju baṛa."
+        ipa: "t̪ɔɾad͡ʒu bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-4307"
+    target: "ମାପିବା"
+    reading: "māpibā"
+    ipa: "mapiba"
+    phonetic: "[mapiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଦୋକାନି ଚାଉଳ ମାପନ୍ତି।"
+        reading: "dokāni cāuḷa māpanti."
+        ipa: "d̪okan̪i t͡ʃauɭɔ mapɔn̪t̪i"
+        bases:
+          - { word: "ଦୋକାନି", ref: "or-4006" }
+          - { word: "ଚାଉଳ", ref: "or-4201" }
+          - { word: "ମାପନ୍ତି", base: "ମାପିବା", reading: "māpibā" }
+      - target: "ଚାଉଳ ମାପ।"
+        reading: "cāuḷa māpa."
+        ipa: "t͡ʃauɭɔ mapɔ"
+        bases:
+          - { word: "ଚାଉଳ", ref: "or-4201" }
+          - { word: "ମାପ", base: "ମାପିବା", reading: "māpibā" }
+  - id: "or-4308"
+    target: "କାଗଜ"
+    reading: "kāgaja"
+    ipa: "kaɡɔd͡ʒɔ"
+    phonetic: "[kaɡɔd͡ʒɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କାଗଜ ଧଳା।"
+        reading: "kāgaja dhaḷā."
+        ipa: "kaɡɔd͡ʒɔ d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+      - target: "ମୋ ପାଖରେ କାଗଜ ଅଛି।"
+        reading: "mo pākhare kāgaja achi."
+        ipa: "mo pakʰɔɾe kaɡɔd͡ʒɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4309"
+    target: "ଲଫାଫା"
+    reading: "laphāphā"
+    ipa: "lɔpʰapʰa"
+    phonetic: "[lɔpʰapʰa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଲଫାଫା ଭିତରେ କାଗଜ ଅଛି।"
+        reading: "laphāphā bhitare kāgaja achi."
+        ipa: "lɔpʰapʰa bʱit̪ɔɾe kaɡɔd͡ʒɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "କାଗଜ", ref: "or-4308" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ଛୋଟ ଲଫାଫା।"
+        reading: "ehā choṭa laphāphā."
+        ipa: "eɦa t͡ʃʰoʈɔ lɔpʰapʰa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-4310"
+    target: "ଥଳି"
+    reading: "thaḷi"
+    ipa: "t̪ʰɔɭi"
+    phonetic: "[t̪ʰɔɭi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଥଳି ବଡ଼।"
+        reading: "mo thaḷi baṛa."
+        ipa: "mo t̪ʰɔɭi bɔɽɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଥଳି ଭିତରେ ଫଳ ଅଛି।"
+        reading: "thaḷi bhitare phaḷa achi."
+        ipa: "t̪ʰɔɭi bʱit̪ɔɾe pʰɔɭɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଫଳ", ref: "or-4245" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4311"
+    target: "ଦାମ"
+    reading: "dāma"
+    ipa: "d̪amɔ"
+    phonetic: "[d̪amɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହାର ଦାମ କେତେ?"
+        reading: "ehāra dāma kete?"
+        ipa: "eɦaɾɔ d̪amɔ ket̪e"
+        bases:
+          - { word: "ଏହାର", ref: "or-0456" }
+          - { word: "କେତେ", ref: "or-0407" }
+      - target: "ଦାମ ବେଶି।"
+        reading: "dāma beśi."
+        ipa: "d̪amɔ besi"
+        bases:
+          - { word: "ବେଶି", ref: "or-1119" }
+  - id: "or-4312"
+    target: "ମୂଲ୍ୟ"
+    reading: "mūlya"
+    ipa: "muljɔ"
+    phonetic: "[muljɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହାର ମୂଲ୍ୟ କେତେ?"
+        reading: "ehāra mūlya kete?"
+        ipa: "eɦaɾɔ muljɔ ket̪e"
+        bases:
+          - { word: "ଏହାର", ref: "or-0456" }
+          - { word: "କେତେ", ref: "or-0407" }
+      - target: "ମୂଲ୍ୟ କମ୍।"
+        reading: "mūlya kam."
+        ipa: "muljɔ kɔm"
+        bases:
+          - { word: "କମ୍", ref: "or-1121" }
+  - id: "or-4313"
+    target: "କିଲୋ"
+    reading: "kilo"
+    ipa: "kilo"
+    phonetic: "[kilo]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏକ କିଲୋ ଚାଉଳ ଦିଅନ୍ତୁ।"
+        reading: "eka kilo cāuḷa diantu."
+        ipa: "ekɔ kilo t͡ʃauɭɔ d̪iɔn̪t̪u"
+        bases:
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ଚାଉଳ", ref: "or-4201" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଦୁଇ କିଲୋ ଆଳୁ ଦିଅ।"
+        reading: "dui kilo āḷu dia."
+        ipa: "d̪ui kilo aɭu d̪iɔ"
+        bases:
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଆଳୁ", ref: "or-4230" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+  - id: "or-4314"
+    target: "ଗ୍ରାମ"
+    reading: "grāma"
+    ipa: "ɡɾamɔ"
+    phonetic: "[ɡɾamɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଶହେ ଗ୍ରାମ ଚିନି ଦିଅନ୍ତୁ।"
+        reading: "śahe grāma cini diantu."
+        ipa: "sɔɦe ɡɾamɔ t͡ʃin̪i d̪iɔn̪t̪u"
+        bases:
+          - { word: "ଶହେ", ref: "or-4107" }
+          - { word: "ଚିନି", ref: "or-4226" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଦୁଇ ଶହ ଗ୍ରାମ ଲୁଣ ଦିଅ।"
+        reading: "dui śaha grāma luṇa dia."
+        ipa: "d̪ui sɔɦɔ ɡɾamɔ luɳɔ d̪iɔ"
+        bases:
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଶହ", ref: "or-4107" }
+          - { word: "ଲୁଣ", ref: "or-4228" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+  - id: "or-4315"
+    target: "ଖୁଚୁରା"
+    reading: "khucurā"
+    ipa: "kʰut͡ʃuɾa"
+    phonetic: "[kʰut͡ʃuɾa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ପାଖରେ ଖୁଚୁରା ନାହିଁ।"
+        reading: "mo pākhare khucurā nāhĩ."
+        ipa: "mo pakʰɔɾe kʰut͡ʃuɾa n̪aɦĩ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ଖୁଚୁରା ଅଛି କି?"
+        reading: "khucurā achi ki?"
+        ipa: "kʰut͡ʃuɾa ɔt͡ʃʰi ki"
+        bases:
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+          - { word: "କି", ref: "or-0201" }
+  - id: "or-4316"
+    target: "କିଲୋମିଟର"
+    reading: "kilomiṭara"
+    ipa: "kilomiʈɔɾɔ"
+    phonetic: "[kilomiʈɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବଜାର ଏକ କିଲୋମିଟର ଦୂର।"
+        reading: "bajāra eka kilomiṭara dūra."
+        ipa: "bɔd͡ʒaɾɔ ekɔ kilomiʈɔɾɔ d̪uɾɔ"
+        bases:
+          - { word: "ବଜାର", ref: "or-4300" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ଦୂର", ref: "or-1322" }
+      - target: "ମୋ ଘର ଦୁଇ କିଲୋମିଟର ଦୂର।"
+        reading: "mo ghara dui kilomiṭara dūra."
+        ipa: "mo ɡʱɔɾɔ d̪ui kilomiʈɔɾɔ d̪uɾɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଦୂର", ref: "or-1322" }

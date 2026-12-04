@@ -1,0 +1,126 @@
+schema: 1
+id: "or-en-numbers-big"
+kind: "layer"
+core: "or-numbers-big"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Big numbers"
+license: "CC-BY-SA-4.0"
+description: "Odia numbers from thirty up to a crore, with the rupee and the paisa. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-4100":
+    native: "thirty"
+    notes:
+      "n1": "Thirty. The tens do not follow a pattern, so each one is learnt on its own: କୋଡ଼ିଏ (koṛie) is twenty, ତିରିଶ (tiriśa) thirty, ଚାଳିଶ (cāḷiśa) forty."
+    examples:
+      "ମୋ ବୟସ ତିରିଶ।": "I am thirty years old."
+      "ମୋ ପାଖରେ ତିରିଶ ଟଙ୍କା ଅଛି।":
+        native: "I have thirty rupees."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4101":
+    native: "forty"
+    notes:
+      "n1": "Forty. It has ଳ (ḷa), the retroflex l, and not ଲ (la)."
+    examples:
+      "ଏହା ଚାଳିଶ ଟଙ୍କା।": "This is forty rupees."
+      "ମୋ ପାଖରେ ଚାଳିଶ ଟଙ୍କା ଅଛି।":
+        native: "I have forty rupees."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4102":
+    native: "fifty"
+    notes:
+      "n1": "Fifty. It is the number of rupees in many small prices."
+    examples:
+      "ଏହା ପଚାଶ ଟଙ୍କା।": "This is fifty rupees."
+      "ମୋ ପାଖରେ ପଚାଶ ଟଙ୍କା ଅଛି।":
+        native: "I have fifty rupees."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4103":
+    native: "sixty"
+    notes:
+      "n1": "Sixty. It is not built from six and ten: the tens from thirty up are separate words, each learnt on its own."
+    examples:
+      "ମୋ ଅଜା ଷାଠିଏ ବର୍ଷ।": "My grandfather is sixty years old."
+      "ଏହା ଷାଠିଏ ଟଙ୍କା।": "This is sixty rupees."
+  "or-4104":
+    native: "seventy"
+    notes:
+      "n1": "Seventy."
+    examples:
+      "ମୋ ଆଈ ସତୁରି ବର୍ଷ।": "My grandmother is seventy years old."
+      "ଏହା ସତୁରି ଟଙ୍କା।": "This is seventy rupees."
+  "or-4105":
+    native: "eighty"
+    notes:
+      "n1": "Eighty. It has a short ଅ (a) at the start, and is said with a short first vowel."
+    examples:
+      "ମୋ ଅଜା ଅଶି ବର୍ଷ।": "My grandfather is eighty years old."
+      "ଏହା ଅଶି ଟଙ୍କା।": "This is eighty rupees."
+  "or-4106":
+    native: "ninety"
+    notes:
+      "n1": "Ninety."
+    examples:
+      "ମୋ ଜେଜେବାପା ନବେ ବର୍ଷ।": "My grandfather is ninety years old."
+      "ଏହା ନବେ ଟଙ୍କା।": "This is ninety rupees."
+  "or-4107":
+    native: "hundred"
+    notes:
+      "n1": "A hundred. One hundred is ଶହେ (śahe): the ending ଏ (e) means one. Two hundred is ଦୁଇ ଶହ (dui śaha)."
+    examples:
+      "ମୋ ପାଖରେ ଶହେ ଟଙ୍କା ଅଛି।":
+        native: "I have a hundred rupees."
+        bases:
+          "ଶହେ": "hundred"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଏହା ଦୁଇ ଶହ ଟଙ୍କା।": "This is two hundred rupees."
+  "or-4108":
+    native: "thousand"
+    notes:
+      "n1": "A thousand. The number comes before it: ଦୁଇ ହଜାର (dui hajāra) is two thousand."
+    examples:
+      "ଏହା ଦୁଇ ହଜାର ଟଙ୍କା।": "This is two thousand rupees."
+      "ମୋ ପାଖରେ ତିନି ହଜାର ଟଙ୍କା ଅଛି।":
+        native: "I have three thousand rupees."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4109":
+    native: "lakh; hundred thousand"
+    notes:
+      "n1": "A lakh, a hundred thousand, written 1,00,000 in the Indian way of grouping. Odia counts large sums in lakhs and crores, not in millions."
+    examples:
+      "ଏହା ଏକ ଲକ୍ଷ ଟଙ୍କା।": "This is one lakh rupees."
+      "ମୋ ପାଖରେ ଦୁଇ ଲକ୍ଷ ଟଙ୍କା ଅଛି।":
+        native: "I have two lakh rupees."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-4110":
+    native: "crore; ten million"
+    notes:
+      "n1": "A crore, ten million, written 1,00,00,000 in the Indian way of grouping. A hundred lakh make a crore."
+    examples:
+      "ଏହା ଏକ କୋଟି ଟଙ୍କା।": "This is one crore rupees."
+      "ମୋ ପାଖରେ ଏକ କୋଟି ଟଙ୍କା ନାହିଁ।": "I do not have a crore rupees."
+  "or-4111":
+    native: "twenty-one"
+    notes:
+      "n1": "Twenty-one. The numbers 21 to 99 are irregular and are not made from the tens and the units, so each is learnt as a word."
+    examples:
+      "ମୋ ଭାଇ ଏକୋଇଶ ବର୍ଷ।": "My brother is twenty-one years old."
+      "ଏହା ଏକୋଇଶ ଟଙ୍କା।": "This is twenty-one rupees."
+  "or-4112":
+    native: "rupee; money"
+    notes:
+      "n1": "A rupee, and money in general. It comes after the number, with no ending: ଦଶ ଟଙ୍କା (daśa ṭaṅkā) is ten rupees. ଏହା କେତେ ଟଙ୍କା (ehā kete ṭaṅkā) asks how many rupees this is."
+    examples:
+      "ଏହା ଦଶ ଟଙ୍କା।": "This is ten rupees."
+      "ମୋ ପାଖରେ ଟଙ୍କା ନାହିଁ।": "I have no money."
+  "or-4113":
+    native: "paisa; money (everyday)"
+    notes:
+      "n1": "A paisa, a hundredth of a rupee, and in speech money in general: ମୋ ପାଖରେ ପଇସା ନାହିଁ (mo pākhare paisā nāhĩ) is I have no money."
+    examples:
+      "ମୋ ପାଖରେ ପଇସା ନାହିଁ।": "I have no money."
+      "ଏହା ପଚାଶ ପଇସା।": "This is fifty paisa."
