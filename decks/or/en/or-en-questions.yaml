@@ -1,0 +1,123 @@
+schema: 1
+id: "or-en-questions"
+kind: "layer"
+core: "or-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes, no and questions"
+license: "CC-BY-SA-4.0"
+description: "Odia question words: who, what, where, when, how, why, how much and which, and the word that turns a sentence into a yes or no question. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-0400":
+    native: "who"
+    notes:
+      "n1": "Asks about a person, and stands where the answer would stand: ସେ କିଏ (se kie)? is Who is that?"
+    examples:
+      "ସେ କିଏ?": "Who is that?"
+      "ଏ କିଏ?": "Who is this?"
+  "or-0401":
+    native: "what"
+    notes:
+      "n1": "Asks about a thing: ଏହା କଣ (ehā kaṇa)? is What is this? It is also how you ask someone's name: ତୁମର ନାମ କଣ (tumara nāma kaṇa)? is What is your name?"
+    examples:
+      "ଏହା କଣ?": "What is this?"
+      "ତୁମର ନାମ କଣ?": "What is your name?"
+  "or-0402":
+    native: "where"
+    notes:
+      "n1": "Asks where something or someone is: ଘର କେଉଁଠି (ghara keũṭhi)? is Where is the house? To ask where someone is going, use କୁଆଡ଼େ (kuāṛe)."
+    examples:
+      "ଘର କେଉଁଠି?": "Where is the house?"
+      "ଶୌଚାଳୟ କେଉଁଠି?":
+        native: "Where is the toilet?"
+        bases:
+          "ଶୌଚାଳୟ": "toilet"
+  "or-0403":
+    native: "where to; which way"
+    notes:
+      "n1": "Asks the direction of a movement: ଆପଣ କୁଆଡ଼େ ଯାଉଛନ୍ତି (āpaṇa kuāṛe jāuchanti)? is Where are you going? It is also in the phrasebook, in the question about the toilet."
+    examples:
+      "ଆପଣ କୁଆଡ଼େ ଯାଉଛନ୍ତି?":
+        native: "Where are you going?"
+        bases:
+          "ଯାଉଛନ୍ତି": "to go"
+      "ତୁମେ କୁଆଡ଼େ ଯାଉଛ?":
+        native: "Where are you off to?"
+        bases:
+          "ଯାଉଛ": "to go"
+  "or-0404":
+    native: "when"
+    notes:
+      "n1": "Asks about a time: ଆପଣ କେବେ ଆସିବେ (āpaṇa kebe āsibe)? is When will you come?"
+    examples:
+      "ଆପଣ କେବେ ଆସିବେ?": "When will you come?"
+      "ସେ କେବେ ଆସିବ?": "When will he or she come?"
+  "or-0405":
+    native: "how"
+    notes:
+      "n1": "The everyday way to ask how someone or something is: ଆପଣ କେମିତି ଅଛନ୍ତି (āpaṇa kemiti achanti)? is How are you?"
+    examples:
+      "ଆପଣ କେମିତି ଅଛନ୍ତି?":
+        native: "How are you?"
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+      "ପାଣି କେମିତି?": "How is the water?"
+  "or-0406":
+    native: "how; in what way"
+    notes:
+      "n1": "A more formal way to say how, close to କେମିତି (kemiti) in meaning."
+    examples:
+      "ଆପଣ କିପରି ଅଛନ୍ତି?":
+        native: "How are you? (formal)"
+        bases:
+          "ଅଛନ୍ତି": "to be (somewhere); to exist; to have"
+      "ଆପଣ କିପରି ଆସିଲେ?": "How did you come?"
+  "or-0407":
+    native: "how much; how many"
+    notes:
+      "n1": "Used for amounts and for counts: ଏହା କେତେ (ehā kete)? is How much is this? It is also in the phrasebook."
+    examples:
+      "ଏହା କେତେ?": "How much is this?"
+      "ଏହା କେତେ ଟଙ୍କା?":
+        native: "How many rupees is this?"
+        bases:
+          "ଟଙ୍କା": "rupee; money"
+  "or-0408":
+    native: "why"
+    notes:
+      "n1": "Asks for a reason: ତୁମେ କାହିଁକି ଆସୁଛ (tume kāhĩki āsucha)? is Why are you coming?"
+    examples:
+      "ତୁମେ କାହିଁକି ଆସୁଛ?": "Why are you coming?"
+      "ଆପଣ କାହିଁକି ଯାଉଛନ୍ତି?":
+        native: "Why are you going?"
+        bases:
+          "ଯାଉଛନ୍ତି": "to go"
+  "or-0409":
+    native: "which"
+    notes:
+      "n1": "Comes before a noun: କେଉଁ ଘର (keũ ghara)? is Which house? In everyday speech କୋଉ (kou) is also heard."
+    examples:
+      "କେଉଁ ଘର ବଡ଼?": "Which house is big?"
+      "ଏହା କେଉଁ ଘର?": "Which house is this?"
+  "or-0410":
+    native: "yes-no question marker"
+    notes:
+      "n1": "At the end of a sentence it makes a yes-or-no question: ଆପଣ ଆସିବେ କି (āpaṇa āsibe ki)? is Will you come? The same short word can also mean what or which in other places."
+    examples:
+      "ଆପଣ ଆସିବେ କି?": "Will you come?"
+      "ଆପଣ ପାଣି ପିଇବେ କି?":
+        native: "Will you drink water?"
+        bases:
+          "ପିଇବେ": "to drink"
+  "or-0411":
+    native: "question"
+    notes:
+      "n1": "A question that is asked: ମୋର ଗୋଟିଏ ପ୍ରଶ୍ନ ଅଛି (mora goṭie praśna achi) means I have a question. The sign inside it, ପ୍ର (pra), is a conjunct taught in the script decks."
+    examples:
+      "ଏହା ଗୋଟିଏ ପ୍ରଶ୍ନ।": "This is a question."
+      "ମୋର ଗୋଟିଏ ପ୍ରଶ୍ନ ଅଛି।":
+        native: "I have a question."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-0440":
+    native: "Question words"
+    explanation: "Odia question words mostly begin with କ (ka): କିଏ (kie) who, କଣ (kaṇa) what, କେଉଁଠି (keũṭhi) where, କେବେ (kebe) when, କେମିତି (kemiti) how, କାହିଁକି (kāhĩki) why, କେତେ (kete) how much or how many, and କେଉଁ (keũ) which. Each one stands where the answer would stand."

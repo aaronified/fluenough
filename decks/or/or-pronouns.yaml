@@ -1,0 +1,567 @@
+schema: 1
+id: "or-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-0450"
+    target: "ଆମେ"
+    reading: "āme"
+    ipa: "ame"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ଆମେ ଘରେ ଅଛୁ।"
+        reading: "āme ghare achu."
+        ipa: "ame ɡʱɔɾe ɔt͡ʃʰu"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛୁ", base: "ଅଛ", reading: "acha" }
+      - target: "ଆମେ ଭଲ ଅଛୁ।"
+        reading: "āme bhala achu."
+        ipa: "ame bʱɔlɔ ɔt͡ʃʰu"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛୁ", base: "ଅଛ", reading: "acha" }
+  - id: "or-0451"
+    target: "ତୁ"
+    reading: "tu"
+    ipa: "t̪u"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ତୁ ଭଲ ଅଛୁ?"
+        reading: "tu bhala achu?"
+        ipa: "t̪u bʱɔlɔ ɔt͡ʃʰu"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛୁ", base: "ଅଛ", reading: "acha" }
+      - target: "ତୁ ଘରେ ଅଛୁ।"
+        reading: "tu ghare achu."
+        ipa: "t̪u ɡʱɔɾe ɔt͡ʃʰu"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛୁ", base: "ଅଛ", reading: "acha" }
+  - id: "or-0452"
+    target: "ତୁମେ"
+    reading: "tume"
+    ipa: "t̪ume"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ତୁମେ ଭଲ ଅଛ?"
+        reading: "tume bhala acha?"
+        ipa: "t̪ume bʱɔlɔ ɔt͡ʃʰɔ"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛ", base: "ଅଛ", reading: "acha" }
+      - target: "ତୁମେ ଘରେ ଅଛ।"
+        reading: "tume ghare acha."
+        ipa: "t̪ume ɡʱɔɾe ɔt͡ʃʰɔ"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛ", base: "ଅଛ", reading: "acha" }
+  - id: "or-0453"
+    target: "ସେ"
+    reading: "se"
+    ipa: "se"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ସେ ଘରେ ଅଛି।"
+        reading: "se ghare achi."
+        ipa: "se ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେ ଭଲ ଅଛନ୍ତି।"
+        reading: "se bhala achanti."
+        ipa: "se bʱɔlɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0454"
+    target: "ସେମାନେ"
+    reading: "semāne"
+    ipa: "seman̪e"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples:
+      - target: "ସେମାନେ ଘରେ ଅଛନ୍ତି।"
+        reading: "semāne ghare achanti."
+        ipa: "seman̪e ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେମାନେ ଭଲ ଅଛନ୍ତି।"
+        reading: "semāne bhala achanti."
+        ipa: "seman̪e bʱɔlɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0455"
+    target: "ଏ"
+    reading: "e"
+    ipa: "e"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ମୋ ଘର।"
+        reading: "e mo ghara."
+        ipa: "e mo ɡʱɔɾɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+      - target: "ଏ ବଡ଼ ଘର।"
+        reading: "e baṛa ghara."
+        ipa: "e bɔɽɔ ɡʱɔɾɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-0456"
+    target: "ଏହା"
+    reading: "ehā"
+    ipa: "eɦa"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ମୋ ଘର।"
+        reading: "ehā mo ghara."
+        ipa: "eɦa mo ɡʱɔɾɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+      - target: "ଏହା ବଡ଼।"
+        reading: "ehā baṛa."
+        ipa: "eɦa bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-0457"
+    target: "ଏହି"
+    reading: "ehi"
+    ipa: "eɦi"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହି ଘର ବଡ଼।"
+        reading: "ehi ghara baṛa."
+        ipa: "eɦi ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏହି ପାଣି ଭଲ।"
+        reading: "ehi pāṇi bhala."
+        ipa: "eɦi paɳi bʱɔlɔ"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-0458"
+    target: "ସେହି"
+    reading: "sehi"
+    ipa: "seɦi"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେହି ଘର ବଡ଼।"
+        reading: "sehi ghara baṛa."
+        ipa: "seɦi ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ସେହି ପାଣି ଭଲ।"
+        reading: "sehi pāṇi bhala."
+        ipa: "seɦi paɳi bʱɔlɔ"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-0459"
+    target: "ମୋ"
+    reading: "mo"
+    ipa: "mo"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୋ", ref: "or-0003" }
+    examples:
+      - target: "ମୋ ଘର ବଡ଼।"
+        reading: "mo ghara baṛa."
+        ipa: "mo ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏ ମୋ ପାଣି।"
+        reading: "e mo pāṇi."
+        ipa: "e mo paɳi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ପାଣି", ref: "or-0005" }
+  - id: "or-0460"
+    target: "ମୋର"
+    reading: "mora"
+    ipa: "moɾɔ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୋର", ref: "or-0003" }
+    examples:
+      - target: "ମୋର ଘର ବଡ଼।"
+        reading: "mora ghara baṛa."
+        ipa: "moɾɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏ ଘର ମୋର।"
+        reading: "e ghara mora."
+        ipa: "e ɡʱɔɾɔ moɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-0461"
+    target: "ମୋତେ"
+    reading: "mote"
+    ipa: "mot̪e"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୋତେ", ref: "or-0003" }
+    examples:
+      - target: "ମୋତେ ପାଣି ଦିଅନ୍ତୁ।"
+        reading: "mote pāṇi diantu."
+        ipa: "mot̪e paɳi d̪iɔn̪t̪u"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଦିଅନ୍ତୁ", base: "ଦେବା", reading: "debā" }
+      - target: "ମୋତେ ଚା ଦିଅନ୍ତୁ।"
+        reading: "mote cā diantu."
+        ipa: "mot̪e t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", base: "ଦେବା", reading: "debā" }
+  - id: "or-0462"
+    target: "ତୁମକୁ"
+    reading: "tumaku"
+    ipa: "t̪umɔku"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତୁମକୁ", ref: "or-0452" }
+    examples:
+      - target: "ମୁଁ ତୁମକୁ ପାଣି ଦେଉଛି।"
+        reading: "mũ tumaku pāṇi deuchi."
+        ipa: "mũ t̪umɔku paɳi d̪eut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଦେଉଛି", base: "ଦେବା", reading: "debā" }
+      - target: "ମୁଁ ତୁମକୁ ଚା ଦେବି।"
+        reading: "mũ tumaku cā debi."
+        ipa: "mũ t̪umɔku t͡ʃa d̪ebi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦେବି", base: "ଦେବା", reading: "debā" }
+  - id: "or-0463"
+    target: "ତୋ"
+    reading: "to"
+    ipa: "t̪o"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତୋ", ref: "or-0451" }
+    examples:
+      - target: "ତୋ ଘର ବଡ଼।"
+        reading: "to ghara baṛa."
+        ipa: "t̪o ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏ ତୋ ପାଣି।"
+        reading: "e to pāṇi."
+        ipa: "e t̪o paɳi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ପାଣି", ref: "or-0005" }
+  - id: "or-0464"
+    target: "ତୁମର"
+    reading: "tumara"
+    ipa: "t̪umɔɾɔ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତୁମର", ref: "or-0452" }
+    examples:
+      - target: "ତୁମର ଘର ବଡ଼।"
+        reading: "tumara ghara baṛa."
+        ipa: "t̪umɔɾɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏ ଘର ତୁମର।"
+        reading: "e ghara tumara."
+        ipa: "e ɡʱɔɾɔ t̪umɔɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-0465"
+    target: "ତା"
+    reading: "tā"
+    ipa: "t̪a"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତା", ref: "or-0453" }
+    examples:
+      - target: "ତା ଘର ବଡ଼।"
+        reading: "tā ghara baṛa."
+        ipa: "t̪a ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏ ତା ପାଣି।"
+        reading: "e tā pāṇi."
+        ipa: "e t̪a paɳi"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ପାଣି", ref: "or-0005" }
+  - id: "or-0466"
+    target: "ତାଙ୍କ"
+    reading: "tāṅka"
+    ipa: "t̪aŋkɔ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତାଙ୍କ", ref: "or-0453" }
+    examples:
+      - target: "ତାଙ୍କ ଘର ବଡ଼।"
+        reading: "tāṅka ghara baṛa."
+        ipa: "t̪aŋkɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଏ ତାଙ୍କ ଘର।"
+        reading: "e tāṅka ghara."
+        ipa: "e t̪aŋkɔ ɡʱɔɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-0467"
+    target: "ନିଜ"
+    reading: "nija"
+    ipa: "n̪id͡ʒɔ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ନିଜ ଘରେ ଅଛି।"
+        reading: "mũ nija ghare achi."
+        ipa: "mũ n̪id͡ʒɔ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏ ମୋ ନିଜ ଘର।"
+        reading: "e mo nija ghara."
+        ipa: "e mo n̪id͡ʒɔ ɡʱɔɾɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-0468"
+    target: "ସବୁ"
+    reading: "sabu"
+    ipa: "sɔbu"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସବୁ ଘର ବଡ଼।"
+        reading: "sabu ghara baṛa."
+        ipa: "sɔbu ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ସବୁ ଭଲ ଅଛି।"
+        reading: "sabu bhala achi."
+        ipa: "sɔbu bʱɔlɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0469"
+    target: "କୌଣସି"
+    reading: "kauṇasi"
+    ipa: "kɔuɳɔsi"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ କୌଣସି ପାଣି ନାହିଁ।"
+        reading: "ghare kauṇasi pāṇi nāhĩ."
+        ipa: "ɡʱɔɾe kɔuɳɔsi paɳi n̪aɦĩ"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "କୌଣସି ଅସୁବିଧା ନାହିଁ।"
+        reading: "kauṇasi asubidhā nāhĩ."
+        ipa: "kɔuɳɔsi ɔsubid̪ʱa n̪aɦĩ"
+        bases:
+          - { word: "ଅସୁବିଧା", base: "ଅସୁବିଧା", reading: "asubidhā" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-0470"
+    target: "ପରସ୍ପର"
+    reading: "paraspara"
+    ipa: "pɔɾɔspɔɾɔ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆମେ ପରସ୍ପରକୁ ଜାଣୁ।"
+        reading: "āme parasparaku jāṇu."
+        ipa: "ame pɔɾɔspɔɾɔku d͡ʒaɳu"
+        bases:
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ପରସ୍ପରକୁ", base: "ପରସ୍ପର", reading: "paraspara" }
+          - { word: "ଜାଣୁ", base: "ଜାଣିବା", reading: "jāṇibā" }
+      - target: "ସେମାନେ ପରସ୍ପରକୁ ଜାଣନ୍ତି।"
+        reading: "semāne parasparaku jāṇanti."
+        ipa: "seman̪e pɔɾɔspɔɾɔku d͡ʒaɳɔn̪t̪i"
+        bases:
+          - { word: "ସେମାନେ", ref: "or-0454" }
+          - { word: "ପରସ୍ପରକୁ", base: "ପରସ୍ପର", reading: "paraspara" }
+          - { word: "ଜାଣନ୍ତି", base: "ଜାଣିବା", reading: "jāṇibā" }
+  - id: "or-0471"
+    target: "ଲୋକ"
+    reading: "loka"
+    ipa: "lokɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏ ଲୋକ ଭଲ।"
+        reading: "e loka bhala."
+        ipa: "e lokɔ bʱɔlɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ସେହି ଲୋକ ଘରେ ଅଛନ୍ତି।"
+        reading: "sehi loka ghare achanti."
+        ipa: "seɦi lokɔ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେହି", ref: "or-0458" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0472"
+    target: "ମଣିଷ"
+    reading: "maṇiṣa"
+    ipa: "mɔɳisɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ଭଲ ମଣିଷ।"
+        reading: "se bhala maṇiṣa."
+        ipa: "se bʱɔlɔ mɔɳisɔ"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ଏ ଭଲ ମଣିଷ।"
+        reading: "e bhala maṇiṣa."
+        ipa: "e bʱɔlɔ mɔɳisɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-0473"
+    target: "ବ୍ୟକ୍ତି"
+    reading: "byakti"
+    ipa: "bjɔkt̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ଜଣେ ଭଲ ବ୍ୟକ୍ତି।"
+        reading: "se jaṇe bhala byakti."
+        ipa: "se d͡ʒɔɳe bʱɔlɔ bjɔkt̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଜଣେ", ref: "or-0474" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ଏ ବ୍ୟକ୍ତି ଘରେ ଅଛନ୍ତି।"
+        reading: "e byakti ghare achanti."
+        ipa: "e bjɔkt̪i ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-0474"
+    target: "ଜଣ"
+    reading: "jaṇa"
+    ipa: "d͡ʒɔɳɔ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଦୁଇ ଜଣ ଅଛନ୍ତି।"
+        reading: "ghare dui jaṇa achanti."
+        ipa: "ɡʱɔɾe d̪ui d͡ʒɔɳɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏ ଜଣେ ଭଲ ଲୋକ।"
+        reading: "e jaṇe bhala loka."
+        ipa: "e d͡ʒɔɳe bʱɔlɔ lokɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଜଣେ", base: "ଜଣ", reading: "jaṇa" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲୋକ", ref: "or-0471" }
+  - id: "or-0480"
+    kind: "set"
+    members: [{ ref: "or-0451" }, { ref: "or-0452" }, { ref: "or-0004" }]
+  - id: "or-0481"
+    kind: "set"
+    members: [{ ref: "or-0003" }, { ref: "or-0450" }, { ref: "or-0453" }, { ref: "or-0454" }]
+  - id: "or-0482"
+    kind: "set"
+    members: [{ ref: "or-0459" }, { ref: "or-0463" }, { ref: "or-0464" }, { ref: "or-0465" }, { ref: "or-0466" }]
+  - id: "or-0483"
+    kind: "set"
+    members: [{ ref: "or-0455" }, { ref: "or-0456" }, { ref: "or-0457" }, { ref: "or-0458" }]
