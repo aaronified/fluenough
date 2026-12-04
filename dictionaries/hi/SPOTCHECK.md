@@ -40,294 +40,305 @@ IPA /aːjt̪ən/ [aːjt̪ən]
 2. bulk, size
 Forms (6): आयतन (direct singular); आयतन (direct plural); आयतन (oblique singular); आयतनों (oblique plural); आयतन (singular vocative); आयतनो (plural vocative)
 
-## 7. काठियावाड़ी (noun, m)
-Source page: https://en.wiktionary.org/wiki/काठियावाड़ी#Hindi
-IPA /kaːʈʰɪjaːʋaːɽiː/ [kaːʈʰɪjaːʋaːɽiː]
-1. Kathiawari (native or inhabitant of the Kathiawar peninsula in Gujarat, India)
-2. Kathiawari (horse of an Indian breed originating in the Kathiawar peninsula)
+## 7. काग़ज़ (noun, m)
+Source page: https://en.wiktionary.org/wiki/काग़ज़#Hindi
+IPA /kaːɣəz/ [kaːɣəz]
+1. paper
+   - कोरे काग़ज़ के टुकड़े उठा लो। / Pick up the pieces of blank paper.
+   - [Tatoeba #10046118, sabretou] वह हमें काग़ज़ बेचता है। / He sells us paper.
+   - [Tatoeba #10046119, sabretou] वे हमें काग़ज़ बेचते हैं। / He sells us paper.
+Forms (12): काग़ज़ (direct singular); काग़ज़ (direct plural); काग़ज़ (oblique singular); काग़ज़ों (oblique plural); काग़ज़ (singular vocative); काग़ज़ो (plural vocative) ...
 
-## 8. कौन (pron)
-Source page: https://en.wiktionary.org/wiki/कौन#Hindi
-IPA /kɔːn/ [kɔːn]
-1. who? (interrogative)
-   - कौन बोल रहे हैं? / Who is speaking?
-Forms (20): कौन (direct singular); कौन (direct plural); किस (indirect singular); किन (indirect plural); किसने (ergative singular); किनहोंने (ergative plural) ...
+## 8. कोह (noun, m)
+Source page: https://en.wiktionary.org/wiki/कोह#Hindi
+IPA /koːɦ/ [koːɦ]
+1. mountain
+2. hill
+Forms (6): कोह (direct singular); कोह (direct plural); कोह (oblique singular); कोहों (oblique plural); कोह (singular vocative); कोहो (plural vocative)
 
-## 9. क्लास (noun, mf)
-Source page: https://en.wiktionary.org/wiki/क्लास#Hindi
-IPA /klaːs/ [klaːs]
-1. class, course
-   - [Tatoeba #485523, minshirui] सभी लोग क्लास में समय पर पहुँचे। / Everybody came to the class on time.
+## 9. क्रूरतापूर्वक (adv)
+Source page: https://en.wiktionary.org/wiki/क्रूरतापूर्वक#Hindi
+IPA /kruːrt̪aːpuːrʋək/ [kruːrt̪aːpuːrʋək]
+1. cruelly, brutally, savagely
+
+## 10. क़ैद (noun, f)
+Source page: https://en.wiktionary.org/wiki/क़ैद#Hindi
+IPA /qɛːd̪/ [qɛːd̪]
+1. bondage
+2. incarceration, imprisonment
+Forms (6): क़ैद (direct singular); क़ैदें (direct plural); क़ैद (oblique singular); क़ैदों (oblique plural); क़ैद (singular vocative); क़ैदो (plural vocative)
+
+## 11. खाद्य (adj)
+Source page: https://en.wiktionary.org/wiki/खाद्य#Hindi
+IPA /kʰaːd̪jə/ [kʰaːd̪jə]
+1. edible, eatable (indeclinable)
+
+## 12. खिल्ली (noun, f)
+Source page: https://en.wiktionary.org/wiki/खिल्ली#Hindi
+IPA /kʰɪlliː/ [kʰɪlliː]
+1. derision, ridicule, mockery, joke
+   - भरी सभा में उसकी असफलता पर सबने उसकी खिल्ली उड़ाई, जिससे वह बहुत दुखी हुआ। / In the crowded assembly, everyone made a mockery of his failure, which made him very sad.
+Forms (6): खिल्ली (direct singular); खिल्लियाँ (direct plural); खिल्ली (oblique singular); खिल्लियों (oblique plural); खिल्ली (singular vocative); खिल्लियो (plural vocative)
+
+## 13. खेलके (verb)
+Source page: https://en.wiktionary.org/wiki/खेलके#Hindi
+IPA /kʰeːlkeː/ [kʰeːlkeː]
+1. conjunctive of खेलना (khelnā)
+
+## 14. ख़ूनी (noun, m)
+Source page: https://en.wiktionary.org/wiki/ख़ूनी#Hindi
+IPA /xuːniː/ [xuːniː]
+1. killer, murderer
+   - [Tatoeba #10057117, sabretou] सामी ख़ूनी है। / Sami is a killer.
+Forms (6): ख़ूनी (direct singular); ख़ूनी (direct plural); ख़ूनी (oblique singular); ख़ूनियों (oblique plural); ख़ूनी (singular vocative); ख़ूनियो (plural vocative)
+
+## 15. चंद्रबिंदु (noun, m)
+Source page: https://en.wiktionary.org/wiki/चंद्रबिंदु#Hindi
+IPA /tʃənd̪rəbɪnd̪ʊ/ [tʃən̪d̪rəbɪn̪d̪ʊ]
+1. candrabindu; the diacritic mark in Devanagari "ँ" used to indicate the nasalization of a vowel (grammar, human-sciences, linguistics, media, phonetics, phonology, publishing, sciences, typography)
+Forms (7): चंद्रबिंदु (direct singular); चंद्रबिंदु (direct plural); चंद्रबिंदु (oblique singular); चंद्रबिंदुओं (oblique plural); चंद्रबिंदु (singular vocative); चंद्रबिंदुओ (plural vocative) ...
+
+## 16. छाई (noun, m)
+Source page: https://en.wiktionary.org/wiki/छाई#Hindi
+IPA /tʃʰaːiː/ [tʃʰaːiː]
+1. ash, ashes
+2. grey (color) (broadly)
+
+## 17. ठिर (noun, f)
+Source page: https://en.wiktionary.org/wiki/ठिर#Hindi
+IPA /ʈʰɪr/ [ʈʰɪr]
+1. cold weather, a cold spell
+Forms (6): ठिर (direct singular); ठिरें (direct plural); ठिर (oblique singular); ठिरों (oblique plural); ठिर (singular vocative); ठिरो (plural vocative)
+
+## 18. दम बना रहे (intj)
+Source page: https://en.wiktionary.org/wiki/दम_बना_रहे#Hindi
+IPA /d̪əm bənaː rəɦeː/ [d̪əm bənaː rəɦeː]
+1. may you live long (like as to give blessings to one below)
+
+## 19. दूध का जला छाछ भी फूँक फूँक कर पीता है (phrase)
+Source page: https://en.wiktionary.org/wiki/दूध_का_जला_छाछ_भी_फूँक_फूँक_कर_पीता_है#Hindi
+IPA /d̪uːd̪ʱ kaː dʒəlaː tʃʰaːtʃʰ bʱiː pʰũːk pʰũːk kər piːt̪aː ɦɛː/ [d̪uːd̪ʱ kaː dʒəlaː tʃʰaːtʃʰ bʱiː pʰũːk pʰũːk kər piːt̪aː ɦɛː]
+1. once bitten, twice shy; a person becomes overly cautious after a bad experience (idiomatic)
+
+## 20. द्वार (noun, m)
+Source page: https://en.wiktionary.org/wiki/द्वार#Hindi
+IPA /d̪ʋaːr/ [d̪ʋaːr]
+1. door
+   - वह एक गुप्त द्वार से निकल गया। / He escaped from a secret door.
+2. gate, opening; any means of entrance
+   - यह दर्रा भारत का द्वार है। / This pass is a gateway to India.
+3. way, means
+   - धन कमाने का एक ही द्वार है। / There is only one way to earn money.
+   - [Tatoeba #4907663, yashtib1995] अपने छाते को सामने वाले द्वार छोड़ दो। / Leave your umbrella at the front door.
+Forms (6): द्वार (direct singular); द्वार (direct plural); द्वार (oblique singular); द्वारों (oblique plural); द्वार (singular vocative); द्वारो (plural vocative)
+
+## 21. नक़्क़ाल (noun, m)
+Source page: https://en.wiktionary.org/wiki/नक़्क़ाल#Hindi
+IPA /nəqqaːl/ [nəqqaːl]
+1. mimic, imitator, clown
+2. copywriter
+3. angel who takes dead from one place to another
+
+## 22. निकालना (verb)
+Source page: https://en.wiktionary.org/wiki/निकालना#Hindi
+IPA /nɪkaːlnaː/ [nɪkaːlnaː]
+1. to remove, take out (transitive)
+2. to extract (transitive)
+Forms (245): निकाल (stem); निकालना (infinitive); निकालने (infinitive oblique); निकालकर (conjunctive); निकालके (conjunctive); निकालते-निकालते (progressive) ...
+
+## 23. पंकज (noun, m)
+Source page: https://en.wiktionary.org/wiki/पंकज#Hindi
+IPA /pəŋkədʒ/ [pəŋkədʒ]
+1. lotus
+Forms (6): पंकज (direct singular); पंकज (direct plural); पंकज (oblique singular); पंकजों (oblique plural); पंकज (singular vocative); पंकजो (plural vocative)
+
+## 24. परदेशी (adj)
+Source page: https://en.wiktionary.org/wiki/परदेशी#Hindi
+IPA /pərd̪eːʃiː/ [pərd̪eːʃiː]
+1. foreign (indeclinable)
+Forms (1): परदेसी (alternative)
+
+## 25. पाँच (num)
+Source page: https://en.wiktionary.org/wiki/पाँच#Hindi
+IPA /pãːtʃ/ [pãːtʃ]
+1. five (cardinal)
+   - [Tatoeba #505136, minshirui] यह म्युज़ियम पाँच साल से बंद है। / This museum has been closed for five years.
+   - [Tatoeba #3659001, sabretou] हमारे पास पाँच तरह के कबाब हैं। / We have five kinds of kebab.
    - [Tatoeba #475924, minshirui] पिछले हफ़्ते क्लास से पाँच विद्यार्थी अनुपस्थित थे। / Last week five students were absent from class.
-   - [Tatoeba #484139, minshirui] वह क्लास में हमेशा देर से आता है। / He's always late for class.
-Forms (7): क्लास (direct singular); क्लासें (direct plural); क्लास (direct plural); क्लास (oblique singular); क्लासों (oblique plural); क्लास (singular vocative) ...
+Forms (1): पांच (alternative cardinal)
 
-## 10. खंडर (noun, m)
-Source page: https://en.wiktionary.org/wiki/खंडर#Hindi
-IPA /kʰəɳɖər/ [kʰəɳɖər]
-1. pronunciation variant of खंडहर (khaṇḍhar)
-Forms (6): खंडर (direct singular); खंडर (direct plural); खंडर (oblique singular); खंडरों (oblique plural); खंडर (singular vocative); खंडरो (plural vocative)
+## 26. प्रकाश (adj)
+Source page: https://en.wiktionary.org/wiki/प्रकाश#Hindi
+IPA /prəkaːʃ/ [prəkaːʃ]
+1. visible, illuminated; bright; shining (indeclinable)
+2. clear; evident, open (indeclinable)
+3. public (indeclinable)
+4. famous, renown (indeclinable)
 
-## 11. खारी (noun, f)
-Source page: https://en.wiktionary.org/wiki/खारी#Hindi
-IPA /kʰaːriː/ [kʰaːriː]
-1. A savoury flaky pastry topped with spices
-Forms (6): खारी (direct singular); खारियाँ (direct plural); खारी (oblique singular); खारियों (oblique plural); खारी (singular vocative); खारियो (plural vocative)
+## 27. प्रत्याशी (adj)
+Source page: https://en.wiktionary.org/wiki/प्रत्याशी#Hindi
+IPA /prət̪jaːʃiː/ [prət̪jaːʃiː]
+1. expectant, hopeful (indeclinable)
 
-## 12. खील (noun, f)
-Source page: https://en.wiktionary.org/wiki/खील#Hindi
-IPA /kʰiːl/ [kʰiːl]
-1. puffed rice
-Forms (6): खील (direct singular); खीलें (direct plural); खील (oblique singular); खीलों (oblique plural); खील (singular vocative); खीलो (plural vocative)
+## 28. प्रभु (noun, m)
+Source page: https://en.wiktionary.org/wiki/प्रभु#Hindi
+IPA /prəbʱʊ/ [prəbʱʊ]
+1. master, lord
+2. God, god (Hinduism)
+3. brother (term of address used among males)
+Forms (6): प्रभु (direct singular); प्रभु (direct plural); प्रभु (oblique singular); प्रभुओं (oblique plural); प्रभु (singular vocative); प्रभुओ (plural vocative)
 
-## 13. खोआ (noun, m)
-Source page: https://en.wiktionary.org/wiki/खोआ#Hindi
-IPA /kʰoːaː/ [kʰoːaː]
-1. khoa: a kind of thick condensed milk used to make South Asian sweets
-2. khoa: pounded bricks, mortar, plaster
-Forms (7): खोआ (direct singular); खोए (direct plural); खोए (oblique singular); खोओं (oblique plural); खोए (singular vocative); खोओ (plural vocative) ...
+## 29. प्लाविका (noun, m)
+Source page: https://en.wiktionary.org/wiki/प्लाविका#Hindi
+IPA /plaːʋɪkaː/ [plaːʋɪkaː]
+1. blood plasma (hematology, medicine, sciences)
+   - रक्त में प्लाविका होता है। / There is plasma in blood.
+Forms (6): प्लाविका (direct singular); प्लाविके (direct plural); प्लाविके (oblique singular); प्लाविकों (oblique plural); प्लाविके (singular vocative); प्लाविको (plural vocative)
 
-## 14. ख़ैरियत (noun, f)
-Source page: https://en.wiktionary.org/wiki/ख़ैरियत#Hindi
-IPA /xɛːrɪjət̪/ [xɛːrɪjət̪]
-1. welfare, well-being, health
-   - सब ख़ैरियत है? / Is everything fine?
-Forms (7): ख़ैरियत (direct singular); ख़ैरियतें (direct plural); ख़ैरियत (oblique singular); ख़ैरियतों (oblique plural); ख़ैरियत (singular vocative); ख़ैरियतो (plural vocative) ...
+## 30. बजे (adv)
+Source page: https://en.wiktionary.org/wiki/बजे#Hindi
+IPA /bədʒeː/ [bədʒeː]
+1. o'clock
+   - दो बजे / two o'clock
+   - [Tatoeba #477202, taro] मैं आमतौर आठ बजे सोकर उठता हूँ। / I usually get up at eight o'clock.
+   - [Tatoeba #457978, minshirui] मैं सात बजे सोकर उठता हूँ। / I wake up at 7 o'clock.
+   - [Tatoeba #511742, minshirui] तुम्हें दस बजे तक वापस आ जाना होगा। / You must be back by 10 o'clock.
 
-## 15. चँगेर (noun, f)
-Source page: https://en.wiktionary.org/wiki/चँगेर#Hindi
-IPA /tʃə̃ɡeːr/ [tʃə̃ɡeːr]
-1. shallow basket
-Forms (6): चँगेर (direct singular); चँगेरें (direct plural); चँगेर (oblique singular); चँगेरों (oblique plural); चँगेर (singular vocative); चँगेरो (plural vocative)
+## 31. बाघिन (noun, f)
+Source page: https://en.wiktionary.org/wiki/बाघिन#Hindi
+IPA /baːɡʱɪn/ [baːɡʱɪn]
+1. tigress
+Forms (7): बाघ (masculine); बाघिन (direct singular); बाघिनें (direct plural); बाघिन (oblique singular); बाघिनों (oblique plural); बाघिन (singular vocative) ...
 
-## 16. छाती फूलना (verb)
-Source page: https://en.wiktionary.org/wiki/छाती_फूलना#Hindi
-IPA /tʃʰaːt̪iː pʰuːlnaː/ [tʃʰaːt̪iː pʰuːlnaː]
-1. to fill lungs (with pride, happiness, etc.); to swell up (idiomatic)
-Forms (245): छाती फूल (stem); छाती फूलना (infinitive); छाती फूलने (infinitive oblique); छाती फूलकर (conjunctive); छाती फूलके (conjunctive); छाती फूलते-फूलते (progressive) ...
+## 32. बेग (noun, m)
+Source page: https://en.wiktionary.org/wiki/बेग#Hindi
+IPA /beːɡ/ [beːɡ]
+1. [Term?], bey; a former aristocratic title in Iran, Central Asia, South Asia and Turkey. (historical)
+Forms (8): बेगम (feminine); बेग (direct singular); बेग (direct plural); बेग (oblique singular); बेगों (oblique plural); बेग (singular vocative) ...
 
-## 17. ठुड्डी (noun, f)
-Source page: https://en.wiktionary.org/wiki/ठुड्डी#Hindi
-IPA /ʈʰʊɖɖiː/ [ʈʰʊɖɖiː]
-1. chin
-Forms (6): ठुड्डी (direct singular); ठुड्डियाँ (direct plural); ठुड्डी (oblique singular); ठुड्डियों (oblique plural); ठुड्डी (singular vocative); ठुड्डियो (plural vocative)
+## 33. भूडमरूमध्य (noun, m)
+Source page: https://en.wiktionary.org/wiki/भूडमरूमध्य#Hindi
+IPA /bʱuːɖmruːməd̪ʱjə/ [bʱuːɖmruːməd̪ʱjə]
+1. isthmus (narrow strip of land) (geography, natural-sciences)
+Forms (7): भूडमरूमध्य (direct singular); भूडमरूमध्य (direct plural); भूडमरूमध्य (oblique singular); भूडमरूमध्यों (oblique plural); भूडमरूमध्य (singular vocative); भूडमरूमध्यो (plural vocative) ...
 
-## 18. दरअसल (adv)
-Source page: https://en.wiktionary.org/wiki/दरअसल#Hindi
-IPA /d̪ərəəsəl/ [d̪ərəəsəl]
-1. in reality, in fact, actually, truly, in essence, in origin
-   - दरअसल वह अमरीका में पैदा हुआ था। / Actually he was born in America.
-   - [Tatoeba #3212877, anubhav93] दरअसल मुझे वह पसंद नहीं है। / As a matter of fact, I dislike him.
-Forms (1): दरअस्ल (alternative)
+## 34. मयूख (noun, m)
+Source page: https://en.wiktionary.org/wiki/मयूख#Hindi
+IPA /məjuːkʰ/ [məjuːkʰ]
+1. gnomon of sundial
+2. ray , brightness, flame
+3. brilliance, splendor
+Forms (6): मयूख (direct singular); मयूख (direct plural); मयूख (oblique singular); मयूखों (oblique plural); मयूख (singular vocative); मयूखो (plural vocative)
 
-## 19. दूना (adj)
-Source page: https://en.wiktionary.org/wiki/दूना#Hindi
-IPA /d̪uːnaː/ [d̪uːnaː]
-1. double
-   - दिन दूना रात चौगुना बढ़ना / to increase rapidly
-Forms (12): दूना (direct masculine singular); दूने (direct masculine plural); दूनी (direct feminine singular); दूनी (direct feminine plural); दूने (masculine oblique singular); दूने (masculine oblique plural) ...
+## 35. मल्लाह (noun, m)
+Source page: https://en.wiktionary.org/wiki/मल्लाह#Hindi
+IPA /məllaːɦ/ [məllaːɦ]
+1. sailor, seaman
+   - मल्लाह ने तट की ओर नाव चलाई। / The sailor steered the boat coastward.
+Forms (6): मल्लाह (direct singular); मल्लाह (direct plural); मल्लाह (oblique singular); मल्लाहों (oblique plural); मल्लाह (singular vocative); मल्लाहो (plural vocative)
 
-## 20. द्वितीया विभक्ति (noun, f)
-Source page: https://en.wiktionary.org/wiki/द्वितीया_विभक्ति#Hindi
-IPA /d̪ʋɪt̪iːjaː ʋɪbʱəkt̪ɪ/ [d̪ʋɪt̪iːjaː ʋɪbʱəkt̪ɪ]
-1. accusative case, objective case (accusative, objective, grammar, human-sciences, linguistics, sciences)
-Forms (6): द्वितीया विभक्ति (direct singular); द्वितीया विभक्तियाँ (direct plural); द्वितीया विभक्ति (oblique singular); द्वितीया विभक्तियों (oblique plural); द्वितीया विभक्ति (singular vocative); द्वितीया विभक्तियो (plural vocative)
+## 36. महात्मा (adj)
+Source page: https://en.wiktionary.org/wiki/महात्मा#Hindi
+IPA /məɦaːt̪maː/ [məɦaːt̪maː]
+1. enlightened
+Forms (6): महात्मा (direct singular); महात्मा (direct plural); महात्मा (oblique singular); महात्माओं (oblique plural); महात्मा (singular vocative); महात्माओ (plural vocative)
 
-## 21. नगण्य (adj)
-Source page: https://en.wiktionary.org/wiki/नगण्य#Hindi
-IPA /nəɡəɳjə/ [nəɡəɳjə]
-1. negligible, trivial, very small (formal, indeclinable)
+## 37. यहां (adv)
+Source page: https://en.wiktionary.org/wiki/यहां#Hindi
+IPA /jəɦãː/ [jəɦãː]
+1. here
+   - [Tatoeba #2046537, sabretou] मैंने सोचा के मैं यहां अकेला हूं। / I thought I was alone here.
+   - [Tatoeba #2046539, sabretou] मैंने सोचा के मैं यहां अकेली हूं। / I thought I was alone here.
+   - [Tatoeba #2072530, sabretou] मुझे यहां और नहीं रहना है, टॉम। / I don't want to stay here anymore, Tom.
 
-## 22. निखट्टू (adj)
-Source page: https://en.wiktionary.org/wiki/निखट्टू#Hindi
-IPA /nɪkʰəʈʈuː/ [nɪkʰəʈʈuː]
-1. idle, feckless
-2. unemployed
-3. useless, worthless
+## 38. राशन (noun, m)
+Source page: https://en.wiktionary.org/wiki/राशन#Hindi
+IPA /raːʃən/ [raːʃən]
+1. ration (fixed amount of food or other substance granted)
+Forms (6): राशन (direct singular); राशन (direct plural); राशन (oblique singular); राशनों (oblique plural); राशन (singular vocative); राशनो (plural vocative)
 
-## 23. पंचकोन (noun, f)
-Source page: https://en.wiktionary.org/wiki/पंचकोन#Hindi
-IPA /pəɲtʃəkoːn/ [pəɲtʃəkoːn]
-1. pentagon
-Forms (6): पंचकोन (direct singular); पंचकोनें (direct plural); पंचकोन (oblique singular); पंचकोनों (oblique plural); पंचकोन (singular vocative); पंचकोनो (plural vocative)
+## 39. रुद्राक्ष (noun, m)
+Source page: https://en.wiktionary.org/wiki/रुद्राक्ष#Hindi
+IPA /rʊd̪raːkʃ/ [rʊd̪raːkʃ]
+1. A tree used for rosaries and held sacred in Hinduism, the rudraksha, Elaeocarpus ganitrus
+Forms (6): रुद्राक्ष (direct singular); रुद्राक्ष (direct plural); रुद्राक्ष (oblique singular); रुद्राक्षों (oblique plural); रुद्राक्ष (singular vocative); रुद्राक्षो (plural vocative)
 
-## 24. परपोषी (noun, m)
-Source page: https://en.wiktionary.org/wiki/परपोषी#Hindi
-IPA /pərpoːʃiː/ [pərpoːʃiː]
-1. host (biology, ecology, natural-sciences)
-Forms (6): परपोषी (direct singular); परपोषी (direct plural); परपोषी (oblique singular); परपोषियों (oblique plural); परपोषी (singular vocative); परपोषियो (plural vocative)
+## 40. रैनी (noun, f)
+Source page: https://en.wiktionary.org/wiki/रैनी#Hindi
+IPA /rɛːniː/ [rɛːniː]
+1. Colouring; colour; extracting colour (from plants or flowers, as safflower etc.).
+2. to have the monthly discharge (slang)
+3. lump of gold or silver used to draw wire
+Forms (6): रैनी (direct singular); रैनियाँ (direct plural); रैनी (oblique singular); रैनियों (oblique plural); रैनी (singular vocative); रैनियो (plural vocative)
 
-## 25. पाँत (noun, f)
-Source page: https://en.wiktionary.org/wiki/पाँत#Hindi
-IPA /pãːt̪/ [pãːt̪]
-1. line, row; rank
-2. line, position (of troops) (government, military, politics, war)
-3. commensal group; sitting (of a meal) (Hinduism)
-Forms (7): पाँत (direct singular); पाँतें (direct plural); पाँत (oblique singular); पाँतों (oblique plural); पाँत (singular vocative); पाँतो (plural vocative) ...
+## 41. लँगड़ा (adj)
+Source page: https://en.wiktionary.org/wiki/लँगड़ा#Hindi
+IPA /lə̃ɡəɽaː/ [lə̃ɡəɽaː]
+1. lame, disabled, crippled
+Forms (13): लँगड़ा (direct masculine singular); लँगड़े (direct masculine plural); लँगड़ी (direct feminine singular); लँगड़ी (direct feminine plural); लँगड़े (masculine oblique singular); लँगड़े (masculine oblique plural) ...
 
-## 26. प्रकाशित करना (verb)
-Source page: https://en.wiktionary.org/wiki/प्रकाशित_करना#Hindi
-IPA /prəkaːʃɪt̪ kərnaː/ [prəkaːʃɪt̪ kərnaː]
-1. to publish (transitive)
-Forms (249): प्रकाशित कर (stem); प्रकाशित करना (infinitive); प्रकाशित करने (infinitive oblique); प्रकाशित करकर (conjunctive); प्रकाशित करके (conjunctive); प्रकाशित करते-करते (progressive) ...
+## 42. लकड़ी (noun, f)
+Source page: https://en.wiktionary.org/wiki/लकड़ी#Hindi
+IPA /ləkɽiː/ [ləkɽiː]
+1. stick
+2. wood, timber
+   - [Tatoeba #510275, minshirui] यह मेज़ लकड़ी की बनी है। / This desk is made of wood.
+   - [Tatoeba #450348, minshirui] डब्बा लकड़ी का बना है। / The box is made of wood.
+Forms (6): लकड़ी (direct singular); लकड़ियाँ (direct plural); लकड़ी (oblique singular); लकड़ियों (oblique plural); लकड़ी (singular vocative); लकड़ियो (plural vocative)
 
-## 27. प्रथागत (adj)
-Source page: https://en.wiktionary.org/wiki/प्रथागत#Hindi
-IPA /prət̪ʰaːɡət̪/ [prət̪ʰaːɡət̪]
-1. customary, conventional, traditional
+## 43. लपट (noun, f)
+Source page: https://en.wiktionary.org/wiki/लपट#Hindi
+IPA /ləpəʈ/ [ləpəʈ]
+1. flame, blaze
+   - आग की लपटें / flames of fire
+2. blast of hot air (from a fire)
+Forms (6): लपट (direct singular); लपटें (direct plural); लपट (oblique singular); लपटों (oblique plural); लपट (singular vocative); लपटो (plural vocative)
 
-## 28. प्रमुख (adj)
-Source page: https://en.wiktionary.org/wiki/प्रमुख#Hindi
-IPA /prəmʊkʰ/ [prəmʊkʰ]
-1. foremost, chief, principal (indeclinable)
+## 44. लबरेज़ (adj)
+Source page: https://en.wiktionary.org/wiki/लबरेज़#Hindi
+IPA /ləbreːz/ [ləbreːz]
+1. brimming, filled to the brim (of a cup filled with liquid) (indeclinable)
+Forms (1): लबरेज (alternative)
 
-## 29. फक्कड़ (noun, m)
-Source page: https://en.wiktionary.org/wiki/फक्कड़#Hindi
-IPA /pʰəkkəɽ/ [pʰəkkəɽ]
-1. indecent or abusive language,talking without care of formality
-Forms (6): फक्कड़ (direct singular); फक्कड़ (direct plural); फक्कड़ (oblique singular); फक्कड़ों (oblique plural); फक्कड़ (singular vocative); फक्कड़ो (plural vocative)
+## 45. लोग (part)
+Source page: https://en.wiktionary.org/wiki/लोग#Hindi
+IPA /loːɡ/ [loːɡ]
+1. marks the plural number
+   - लड़की लोग लंबा हो रा है। / The girls are getting tall.
 
-## 30. बड़प्पन (noun, m)
-Source page: https://en.wiktionary.org/wiki/बड़प्पन#Hindi
-IPA /bəɽəppən/ [bəɽəppən]
-1. largeness, greatness, dignity
-   - तुम्हारा बड़प्पन इसी में है कि तुम कुछ मत बोलो। / Your nobility lies in not saying anything.
-Forms (6): बड़प्पन (direct singular); बड़प्पन (direct plural); बड़प्पन (oblique singular); बड़प्पनों (oblique plural); बड़प्पन (singular vocative); बड़प्पनो (plural vocative)
+## 46. लोहा जारेय (noun)
+Source page: https://en.wiktionary.org/wiki/लोहा_जारेय#Hindi
+IPA /loːɦaː dʒaːreːj/ [loːɦaː dʒaːreːj]
+1. iron oxide
 
-## 31. बाज़ार (noun, m)
-Source page: https://en.wiktionary.org/wiki/बाज़ार#Hindi
-IPA /baːzaːr/ [baːzaːr]
-1. market; bazaar
-   - [Tatoeba #486365, minshirui] वह बाज़ार हर सोमवार को लगता है। / The market is held every Monday.
-   - [Tatoeba #487257, minshirui] मछली बाज़ार में कैसा चल रहा है? / How is it going in the fish market?
-   - [Tatoeba #465612, minshirui] वह हफ़्ते में एक बार बाज़ार जाती थी। / She went to the market once a week.
-Forms (8): बाज़ार (direct singular); बाज़ार (direct plural); बाज़ार (oblique singular); बाज़ारों (oblique plural); बाज़ार (singular vocative); बाज़ारो (plural vocative) ...
+## 47. शक्ति (noun, f)
+Source page: https://en.wiktionary.org/wiki/शक्ति#Hindi
+IPA /ʃəkt̪ɪ/ [ʃəkt̪ɪ]
+1. power, energy, potency
+   - दो सौ घोड़ों की शक्ति इस कल में है। / This machine has the power of two hundred horses.
+2. strength
+   - अगर हम अपनी सेनाएँ मिलाए हमारी शक्ति बढ़ जाएगी। / If we combine our armies our strength will increase.
+3. force
+   - हमें विध्वंसक शक्ति का प्रयोग करना पड़ा। / We had to use destructive force.
+4. ability; reach
+   - शक्ति के बाहर / beyond one's ability
+Forms (6): शक्ति (direct singular); शक्तियाँ (direct plural); शक्ति (oblique singular); शक्तियों (oblique plural); शक्ति (singular vocative); शक्तियो (plural vocative)
 
-## 32. बेचैन (adj)
-Source page: https://en.wiktionary.org/wiki/बेचैन#Hindi
-IPA /beːtʃɛːn/ [beːtʃɛːn]
-1. nervous, jittery, restless (indeclinable)
-2. impatient (indeclinable)
+## 48. शयन (noun, m)
+Source page: https://en.wiktionary.org/wiki/शयन#Hindi
+IPA /ʃəjən/ [ʃəjən]
+1. sleep, sleeping, resting
+2. bed
+Forms (6): शयन (direct singular); शयन (direct plural); शयन (oblique singular); शयनों (oblique plural); शयन (singular vocative); शयनो (plural vocative)
 
-## 33. भूभाग (noun, m)
-Source page: https://en.wiktionary.org/wiki/भूभाग#Hindi
-IPA /bʱuːbʱaːɡ/ [bʱuːbʱaːɡ]
-1. a portion or land
-Forms (6): भूभाग (direct singular); भूभाग (direct plural); भूभाग (oblique singular); भूभागों (oblique plural); भूभाग (singular vocative); भूभागो (plural vocative)
+## 49. सर्किल (noun, m)
+Source page: https://en.wiktionary.org/wiki/सर्किल#Hindi
+IPA /sərkɪl/ [sərkɪl]
+1. circle
+Forms (6): सर्किल (direct singular); सर्किल (direct plural); सर्किल (oblique singular); सर्किलों (oblique plural); सर्किल (singular vocative); सर्किलो (plural vocative)
 
-## 34. मरणोत्तर (adv)
-Source page: https://en.wiktionary.org/wiki/मरणोत्तर#Hindi
-IPA /mərɳoːt̪t̪ər/ [mərɳoːt̪t̪ər]
-1. post-mortem, after death, posthumous
-
-## 35. मशाल (noun, f)
-Source page: https://en.wiktionary.org/wiki/मशाल#Hindi
-IPA /məʃaːl/ [məʃaːl]
-1. torch, flare
-   - [Tatoeba #3786354, sabretou] टॉम ने अपना मशाल बुझाया। / Tom extinguished his torch.
-Forms (6): मशाल (direct singular); मशालें (direct plural); मशाल (oblique singular); मशालों (oblique plural); मशाल (singular vocative); मशालो (plural vocative)
-
-## 36. महानिरीक्षक (noun, m)
-Source page: https://en.wiktionary.org/wiki/महानिरीक्षक#Hindi
-IPA /məɦaːnɪriːkʃək/ [məɦaːnɪriːkʃək]
-1. inspector general
-2. chief inspector
-Forms (6): महानिरीक्षक (direct singular); महानिरीक्षक (direct plural); महानिरीक्षक (oblique singular); महानिरीक्षकों (oblique plural); महानिरीक्षक (singular vocative); महानिरीक्षको (plural vocative)
-
-## 37. या (intj)
-Source page: https://en.wiktionary.org/wiki/या#Hindi
-IPA /jaː/ [jaː]
-1. O (vocative particle)
-   - या अल्लाह, क्या हो गया है! / O God, what has happened! (Islam)
-
-## 38. राष्ट्रवादी (adj)
-Source page: https://en.wiktionary.org/wiki/राष्ट्रवादी#Hindi
-IPA /raːʃʈrəʋaːd̪iː/ [raːʃʈrəʋaːd̪iː]
-1. nationalistic (indeclinable)
-
-## 39. रूँधना (verb)
-Source page: https://en.wiktionary.org/wiki/रूँधना#Hindi
-IPA /rũːd̪ʱənaː/ [rũːd̪ʱənaː]
-1. to enclose, to surround; to restrain (transitive)
-2. to fence, to hedge in (transitive)
-3. to block, to obstruct (transitive)
-Forms (245): रूँध (stem); रूँधना (infinitive); रूँधने (infinitive oblique); रूँधकर (conjunctive); रूँधके (conjunctive); रूँधते-रूँधते (progressive) ...
-
-## 40. रोकड़ (noun, f)
-Source page: https://en.wiktionary.org/wiki/रोकड़#Hindi
-IPA /roːkəɽ/ [roːkəɽ]
-1. ready money, hard cash
-2. gold, jewels, valuables, stock, etc. (as convertible into hard cash)
-Forms (7): रोकड़ (direct singular); रोकड़ें (direct plural); रोकड़ (oblique singular); रोकड़ों (oblique plural); रोकड़ (singular vocative); रोकड़ो (plural vocative) ...
-
-## 41. लक्ष्य (adj)
-Source page: https://en.wiktionary.org/wiki/लक्ष्य#Hindi
-IPA /ləkʃjə/ [ləkʃjə]
-1. observable (indeclinable)
-2. perceptible (indeclinable)
-3. visible (indeclinable)
-4. recognizable (indeclinable)
-5. to be marked (indeclinable)
-6. to be seen or noted (indeclinable)
-
-## 42. लगभग (adv)
-Source page: https://en.wiktionary.org/wiki/लगभग#Hindi
-IPA /ləɡbʱəɡ/ [ləɡbʱəɡ]
-1. approximately
-2. nearly, almost
-   - [Tatoeba #2072104, sabretou] मैं लगभग हर रोज़ खत लिखता हूं। / I write letters almost every day.
-   - [Tatoeba #2072105, sabretou] मैं लगभग हर रोज़ खत लिखती हूं। / I write letters almost every day.
-   - [Tatoeba #483768, minshirui] मैं लगभग हर रोज़ नहाता हूँ। / I take a bath almost every day.
-
-## 43. लमहा (noun, m)
-Source page: https://en.wiktionary.org/wiki/लमहा#Hindi
-IPA /ləmɦaː/ [ləmɦaː]
-1. an instant, a moment
-Forms (7): लमहा (direct singular); लमहे (direct plural); लमहे (oblique singular); लमहों (oblique plural); लमहे (singular vocative); लमहो (plural vocative) ...
-
-## 44. ललित (adj)
-Source page: https://en.wiktionary.org/wiki/ललित#Hindi
-IPA /ləlɪt̪/ [ləlɪt̪]
-1. beautiful, lovely, graceful (indeclinable)
-2. wished for, attractive (indeclinable)
-
-## 45. लोबिया (noun, m)
-Source page: https://en.wiktionary.org/wiki/लोबिया#Hindi
-IPA /loːbɪjaː/ [loːbɪjaː]
-1. cowpea, black-eyed pea, Vigna unguiculata
-Forms (9): लोबिया (direct singular); लोबिए (direct plural); लोबिये (direct plural); लोबिए (oblique singular); लोबिये (oblique singular); लोबियों (oblique plural) ...
-
-## 46. लौट के बुद्धू घर को आए (phrase)
-Source page: https://en.wiktionary.org/wiki/लौट_के_बुद्धू_घर_को_आए#Hindi
-IPA /lɔːʈ keː bʊd̪d̪ʱuː ɡʱər koː aːeː/ [lɔːʈ keː bʊd̪d̪ʱuː ɡʱər koː aːeː]
-1. back to square one (idiomatic)
-
-## 47. शख़्सियत (noun, f)
-Source page: https://en.wiktionary.org/wiki/शख़्सियत#Hindi
-IPA /ʃəxsɪjət̪/ [ʃəxsɪjət̪]
-1. individuality, identity
-2. personality
-   - क्या दमदार शख़्सियत है उसकी! / What an impressive personality he has!
-Forms (9): शख़्सियत (direct singular); शख़्सियतें (direct plural); शख़्सियात (direct plural); शख़्सियत (oblique singular); शख़्सियतों (oblique plural); शख़्सियातों (oblique plural) ...
-
-## 48. शरद् (noun, f)
-Source page: https://en.wiktionary.org/wiki/शरद्#Hindi
-IPA /ʃərəd̪/ [ʃərəd̪]
-1. autumn, fall (specifically, the two months succeeding the summer monsoons)
-   - आनेवाला शरद् ऋतु बहुत ठंडा होगा। / The coming autumn season will be very cold.
-Forms (2): शरत् (alternative); शरद (alternative)
-
-## 49. सर्ब (adj)
-Source page: https://en.wiktionary.org/wiki/सर्ब#Hindi
-IPA /sərb/ [sərb]
-1. Serbian (indeclinable)
-
-## 50. हास्य (noun, m)
-Source page: https://en.wiktionary.org/wiki/हास्य#Hindi
-IPA /ɦaːsjə/ [ɦaːsjə]
-1. laughter
-2. laughing
-3. mirth
-4. jest
-5. amusement
-Forms (6): हास्य (direct singular); हास्य (direct plural); हास्य (oblique singular); हास्यों (oblique plural); हास्य (singular vocative); हास्यो (plural vocative)
+## 50. हाल-चाल (noun, m)
+Source page: https://en.wiktionary.org/wiki/हाल-चाल#Hindi
+IPA /ɦaːltʃaːl/ [ɦaːltʃaːl]
+1. condition, state
+Forms (6): हाल-चाल (direct singular); हाल-चाल (direct plural); हाल-चाल (oblique singular); हाल-चालों (oblique plural); हाल-चाल (singular vocative); हाल-चालो (plural vocative)
