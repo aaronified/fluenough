@@ -65,7 +65,7 @@
 #   forms in A1, again with the imperatives in A2, and in full in B1's
 #   honorifics.
 # - Be: ଅଛି (achi) for being somewhere, ଅଟେ (aṭe) or nothing for being
-#   something, and their negatives ନାହିଁ (nāhim̐) and ନୁହେଁ (nuhem̐).
+#   something, and their negatives ନାହିଁ (nāhĩ) and ନୁହେଁ (nuhẽ).
 # - The classifiers ଟା (ṭā), ଟି (ṭi), ଜଣ (jaṇa) and ଖଣ୍ଡ (khaṇḍa), with
 #   the plural's split between people and things, take the place of
 #   Bengali's gender and number unit (gender-number).
@@ -150,7 +150,7 @@ units:
   # or-addressing is not built yet; the three levels of you are in the
   # notes of the pronoun cards.
   - decks: ["or-pronouns", "*"]
-    words: 30
+    words: 25
     listening_passages:
       - { id: "three-yous", text: { "en": "Speaking to a younger cousin, a friend and an elder: the three words for you" } }
     reading_passages:
@@ -260,7 +260,7 @@ units:
     reading_passages:
       - { id: "we-and-you", text: { "en": "A message to a group: we, all of us, and you" } }
   # Be: achi for being somewhere, aṭe or nothing for being something;
-  # nāhim̐ and nuhem̐ for their negatives.
+  # nāhĩ and nuhẽ for their negatives.
   - planned: { id: "or-grammar-be", grammar: ["be", "be-negative"], words: 0 }
     listening_passages:
       - { id: "who-and-where", text: { "en": "Saying who someone is and where they are, and who they are not" } }
@@ -413,7 +413,7 @@ units:
     milestone: "A1"
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences. or-grammar-negative follows the first unit: na before
-  # the verb, nāhim̐ after it, and the fused negative present, jāuni, "I do
+  # the verb, nāhĩ after it, and the fused negative present, jāuni, "I do
   # not go".
   - planned: { id: "or-daily-life", theme: "daily-life", words: 9 }
     listening_passages:
