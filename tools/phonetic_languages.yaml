@@ -579,12 +579,13 @@
   variety:
     # Rules only, as Punjabi, Nepali and Ukrainian: no Wiktionary form is
     # taken (untagged: false, no notes, no tags), nothing is imported, and
-    # every Odia card takes its narrow form from decks/or/or-phonetics.yaml
-    # (to be written, on decks-live), in one convention. The teaching variety
+    # every Odia card takes its narrow form from its rules; decks/or/or-phonetics.yaml
+    # on decks-live holds the rules, in one convention. The teaching variety
     # is standard Odia. The broad `ipa` is written by
     # `python3 tools/transcribe.py or` (the Odia engine, PR #1861).
-    # The rules file may hold only what Wikipedia ("Odia phonology",
-    # CC BY-SA, read 2026-12-04) states and the derive tool can express:
+    # The rules file may hold only what Wikipedia ("Odia language, Phonology
+    # (Odia phonology redirects here)", CC BY-SA, read 2026-12-04) states and
+    # the derive tool can express:
     #   1. /ɖ ɖʱ/ are realised as the flaps [ɽ ɽʱ] between vowels and
     #      word-finally, but not at morpheme boundaries (the page's wording:
     #      "near-allophonic" flap realisations). Context: a vowel on both
