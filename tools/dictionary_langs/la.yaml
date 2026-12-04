@@ -1,0 +1,215 @@
+# The Latin dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Latin is an ancient language; the owner decided every listed language gets a
+# dictionary, sparse accepted. Status of the pack: Sourced: Wiktionary / Tatoeba
+# (no native check).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "la"
+name: "Latin"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Latin"
+    url: "https://kaikki.org/dictionary/Latin/kaikki.org-dictionary-Latin.jsonl"
+    lang_code: "la"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Latin"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "lat"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. The extract
+  # also has name (proper nouns), suffix, prefix, infix, interfix, circumfix,
+  # symbol, character, punct: not kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive). Sense
+  # tags are lower case here (the converter lower-cases the source's), and are
+  # matched as words too (`slur` drops `ethnic-slur`). `poetic`, `Late-Latin`,
+  # `Medieval-Latin`, `New-Latin` and `Ecclesiastical` senses are kept, shown with
+  # their tag. `abbreviation` is not dropped: its senses are alt-of redirects.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "hypercorrect"]
+  # A form row with any of these tags is dropped (exact spelling of the source's
+  # form tags). The Latin tables carry `Old-Latin` rows (archaic spellings) and
+  # `vulgar` / `proscribed` rows.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "vulgar", "proscribed", "Old-Latin"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 400
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself, wrists), the word Tatoeba, e-mail addresses,
+  # links, and more than `max_digits` digits. Whole words after lower-casing and
+  # removing marks (macrons and breves fold away, so every list is plain a-z;
+  # u and v are NOT merged, so a stem that could be spelled either way is
+  # written [uv]). Latin has no real slurs: the classical obscenities (futuo,
+  # mentula, cunnus, irrumo, pedico...) and the sexual vocabulary are blocked.
+  # `leno` (pimp) and `nothus` (bastard) are listed by their forms.
+  # Left out as ambiguous ordinary words: penes (preposition), futurus (the
+  # `futu` stem is blocked except before r), pedica (shackle: only the verb's
+  # forms are listed), lupa (she-wolf or prostitute), lena (procuress or
+  # bar-keeper), anus (ring or old woman), nates, inguen, coitus (a meeting),
+  # semen (seed), erectio, pudendus (gerundive), adulterium, concubina, moechus,
+  # raptus (abduction), violare, cacus, mingo (urinate), testis (witness),
+  # genitalis (generative), papilla, mamma, virga, suspendi (I hung: only
+  # suspendium is listed), laqueus (a noose is also a snare).
+  max_digits: 4
+  block_words:
+      ["futue", "futui", "futuis", "futuo", "futuit", "futuam", "futues", "futuet",
+       "mentula", "mentulae", "mentulam", "mentulas", "mentularum", "mentulis", "mentulatus",
+       "cunnus", "cunni", "cunno", "cunnum", "cunnos", "cunnis", "cunnorum",
+       "irrumo", "irrumare", "irrumat", "irrumas", "irrumator", "irrumatio",
+       "pedico", "pedicare", "pedicat", "pedicatur", "pedicavi", "pedicavit", "pedicatus",
+       "pedicator", "pedicatores", "pedicatio",
+       "culus", "culi", "culo", "culum", "culos", "culis",
+       "penis", "penem", "pene", "penibus",
+       "vagina", "vaginae", "vaginam", "vaginas", "vaginarum", "vaginis",
+       "sexus", "sexui", "sexum", "sexu", "sexuum", "sexibus",
+       "cacare", "cacat", "cacant", "cacatus", "cacata", "cacatum", "cacavit", "cacator", "cacatio",
+       "podex", "libido", "genitalia", "genitalium", "genitalibus",
+       "pathicus", "pathica", "pathicum", "pathici", "pathicos",
+       "leno", "lenonis", "lenoni", "lenonem", "lenone", "lenones", "lenonum", "lenonibus",
+       "nothus", "notha", "nothi", "nothae", "nothum", "notham", "nothos", "nothas", "nothis",
+       "suspendium", "suspendio", "suspendia", "suspendiis",
+       "stuprum", "stupri", "stupro", "stuprorum", "tatoeba"]
+  block_patterns:
+      ["^futu(?!r)", "^irrum", "^mentul", "^cunn", "^fellat", "^landic", "^verpa",
+       "^merd", "^meretri", "^scort(?!e)", "^prostibul", "^prostitu", "^lupanar",
+       "^fornica", "^stupr", "^pornogr", "^porno", "^sexual", "^vulv", "^clitor",
+       "^testicul", "^podic", "^masturb", "^onani", "^orgasm", "^e[ij]acul",
+       "^cinaed", "^catamit", "^paedophil", "^pedophil", "^incest", "^libidin", "^lenocin",
+       "^obscaen", "^obscen", "^veretr", "^sperma", "^suicid", "^strangul", "^pedicat",
+       "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (kill oneself, take one's own
+  # life, hang, drown or burn oneself, cut the wrists).
+  block_phrases:
+      ["\\b(?:se|sibi)\\b (?:\\w+ ){0,1}(?:interfic|interfec|occid|neca|trucid|iugul|ingul|confoss|transfix|interemi|interemp|perempt|occis)\\w*",
+       "\\b(?:interfic|interfec|occid|neca|trucid|iugul|ingul|confoss|interemi)\\w* (?:\\w+ ){0,1}(?:se|sibi)\\b",
+       "\\bmortem sibi\\b", "\\bsibi (?:\\w+ ){0,2}(?:mortem|necem|manus|letum)\\b",
+       "\\bse (?:\\w+ ){0,2}(?:mortem|necem|letum)\\b",
+       "\\b(?:sibi|se) (?:\\w+ ){0,2}[uv]itam (?:\\w+ )?(?:adim|aufer|abstul|eripi|eripu|finir|exu)\\w*",
+       "\\b[uv]itam (?:\\w+ ){0,2}(?:sibi|sua manu)\\b",
+       "\\bse (?:\\w+ ){0,2}(?:suspend|suspens|laqueo|laqueum)\\w*",
+       "\\b(?:laqueo|laqueum) (?:\\w+ ){0,2}(?:se|sibi)\\b", "\\bsibi (?:\\w+ ){0,2}laque",
+       "\\b[uv]enas? (?:\\w+ ){0,2}(?:incid|sec|abscid|scind|rump|resec)\\w*",
+       "\\b[uv]enis (?:\\w+ ){0,2}(?:incid|sec|abscid|scind|rump|resec)\\w*",
+       "\\bse (?:\\w+ ){0,3}(?:flumen|flumine|flumini|mare|mari|aquam|aqua|aquis|fluvium|fluvio|fluctus|fluctibus|undas|undis|puteum|puteo|lacum|lacu|tiberim|tiberi|rhenum|rheno) (?:\\w+ )?(?:praecipit|demers|submerg|mers|merg|iec|iac|proiec|abiec|deiec)\\w*",
+       "\\bse (?:\\w+ ){0,2}(?:praecipit|demers|submerg|merg|iec|iac|proiec|abiec|deiec)\\w* (?:\\w+ ){0,3}(?:flumen|flumine|flumini|mare|mari|aquam|aqua|aquis|fluvium|fluvio|fluctus|fluctibus|undas|undis|puteum|puteo|lacum|lacu|tiberim|tiberi|rhenum|rheno)\\b",
+       "\\bse (?:\\w+ ){0,2}(?:incend|crem|combur|flamm)\\w*",
+       "\\bsibi (?:\\w+ ){0,2}[uv]enenum\\b", "\\bsuicid"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["it", "va", "org"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No engine: tools/transcribe.py has no Latin and decks/la has no phonetics file
+# on main or decks-live, so the pack carries no IPA (and no reading: Latin is
+# written in its own script).
+engines:
+  reading: false
+checks:
+  - {query: "puella", id: "puella#noun", via: "h"}
+  - {query: "amo", id: "amo#verb", via: "h"}
+  - {query: "puellarum", id: "puella#noun", via: "f"}
+  - {query: "amavit", id: "amo#verb", via: "f"}
+  - {query: "girl", id: "puella#noun", via: "g"}
+  - {query: "love", id: "amo#verb", via: "g"}
+collation:
+  # The Latin alphabet a-z in the standard order, NFC. Wiktionary's Latin
+  # headwords are plain (no macrons); k, y and z occur in Greek loans and the
+  # classical v and j are separate letters here, so no headword lands on `#`.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Marks are removed: the forms tables are written with macrons (amāvit,
+  # puellārum) and breves, headwords without; a learner types plain letters, so
+  # `amavit` finds `amāvit`. Macrons are length marks, not letters.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
