@@ -29,4 +29,25 @@ Status (2026-12-04): owner order: Arabic (`ar`, tracker #374) to the A1 mark of 
 
 ## 4. Final state
 
-(pending)
+A1 stops here by the owner's order. Every PR had CI green and one Sonnet review; none is merged by this session (the orchestrator merges). Merge order: #1860 and #1863 to main, then #1864, #1866, #1868 to decks-live in that order (each is stacked on the one before).
+
+| PR | Base | What |
+|---|---|---|
+| #1860 | main | `arabic_ipa(reading)` engine in `tools/transcribe.py` and its tests (reading is the source; no stress marked) |
+| #1863 | main | `ar` entry in `tools/phonetic_languages.yaml` (rules only) |
+| #1864 | decks-live | 3 script decks (28 letters, letter forms, vowel marks and signs), `ar-sound-differences`, 5 grammar units (sounds and emphatics, root and pattern, gender agreement, nominal sentences, present tense) with sentences decks; ids ar-0300..0446, ar-4000..4167 |
+| #1866 | decks-live | 25 word units to the A1 mark (616 cards, ids ar-1000..3430), English layers, path units written |
+| #1868 | decks-live | `decks/ar/ar-phonetics.yaml` (8 rules), `phonetic` on 818 cards, the 30 oldest cards made pausal with `ipa` regenerated from the engine |
+
+Review findings repaired before merge: #1860 none; #1864 four false or ungrammatical notes (laysa agreement, emphatic letter shapes, tāʾ vs tāʾ marbūṭa, an English article); #1866 about 60 defects: `aḥabba` (past) used for "I like" in 57 examples, tanwin and case endings left in pausal readings, wrong broken plurals (madāris, jusūr, manāṭiq, tadhākir and others), a wrong gender (sullam), a wrong reading (makhbaz), missing English articles; the missing question words and pronouns were then added; #1868 none.
+
+Left for the owner:
+- A native Arabic speaker's review of `docs/review-queue/ar.md`: about 22 readings and genders written without a vowelled dictionary entry (collectives such as دجاج, سمك, تفاح; عروس, ملابس), the glosses that differ from the dictionary's first sense (وردي, ثم, حقاً, لبن), composed example sentences from fixed frames (some plain or odd), the counting-form readings of 11 to 19, the nisba readings shortened to -ī, dialect remarks in the notes (th, qāf in Cairo, Damascus, the Gulf), and the pausal convention itself.
+- A phonetician's review of the 8 narrow rules: the retraction of a next to q and the reach of emphasis spread are the least certain; aspiration of t and k is light in Arabic.
+- Gaps: pronouns 34 of 36 planned, questions 11 of 12, adverbs 30 of 54, food 53 of 69, places 35 of 46, quantities 27 of 33; ordinals, dual forms, set cards for closed groups, Allāh and hamzat al-wasl elision (the engine reads each word alone).
+- The 30 oldest cards keep their ids; their readings were made pausal. Homographs ذهب and عمل (verb and noun) and من (who, from) are separate cards with notes.
+- Dialects: none taught at A1; a dialect course would be a separate course.
+- Units 35 onward (A2, B1) and every genre deck are out of scope. A facts file was not built.
+- Branches `tools/ar-transcribe`, `phonetics/ar-registry`, `decks/ar-a1-wave1`, `decks/ar-a1-wave2` and `decks/ar-phonetics-wave1` are left to delete after their PRs merge.
+
+Lessons: a Latin reading that starts with ʿ or ʾ after Arabic script in English-layer prose is rejected by the validator (write the reading with a leading letter or a gloss); dump romanisations carry case endings, so a sweep for -u, -i, -in endings and for past-tense lemmas used as present is needed; Haiku fixers stop on unmatched quoted text, so give them exact locations; a review of the wave caught plurals the dump had not given and the builder had derived by pattern.
