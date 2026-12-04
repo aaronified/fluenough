@@ -1,0 +1,309 @@
+# Unit 5 of the Arabic A1 path (ar-family): family words. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-family"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "family"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1200"
+    target: "أب"
+    reading: "ab"
+    ipa: "ʔab"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا أبي.", reading: "hādhā abī.", ipa: "haːðaː ʔabiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "أبي", base: "أب", reading: "ab" }] }
+      - { target: "عندي أب.", reading: "ʿindī ab.", ipa: "ʕindiː ʔab", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "أب", base: "أب", reading: "ab" }] }
+  - id: "ar-1201"
+    target: "أخ"
+    reading: "akh"
+    ipa: "ʔax"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "عندي أخ.", reading: "ʿindī akh.", ipa: "ʕindiː ʔax", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "أخ", base: "أخ", reading: "akh" }] }
+      - { target: "هذا أخي.", reading: "hādhā akhī.", ipa: "haːðaː ʔaxiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "أخي", base: "أخ", reading: "akh" }] }
+  - id: "ar-1202"
+    target: "أخت"
+    reading: "ukht"
+    ipa: "ʔuxt"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AE%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هذه أختي.", reading: "hādhihi ukhtī.", ipa: "haːðihi ʔuxtiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "أختي", base: "أخت", reading: "ukht" }] }
+      - { target: "عندي أخت.", reading: "ʿindī ukht.", ipa: "ʕindiː ʔuxt", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "أخت", base: "أخت", reading: "ukht" }] }
+  - id: "ar-1203"
+    target: "ابن"
+    reading: "ibn"
+    ipa: "ʔibn"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%A8%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا ابني.", reading: "hādhā ibnī.", ipa: "haːðaː ʔibniː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ابني", base: "ابن", reading: "ibn" }] }
+      - { target: "عندي ابن.", reading: "ʿindī ibn.", ipa: "ʕindiː ʔibn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ابن", base: "ابن", reading: "ibn" }] }
+  - id: "ar-1204"
+    target: "ابنة"
+    reading: "ibna"
+    ipa: "ʔibna"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%A8%D9%86%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه ابنتي.", reading: "hādhihi ibnatī.", ipa: "haːðihi ʔibnatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ابنتي", base: "ابنة", reading: "ibna" }] }
+      - { target: "عندي ابنة.", reading: "ʿindī ibna.", ipa: "ʕindiː ʔibna", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ابنة", base: "ابنة", reading: "ibna" }] }
+  - id: "ar-1205"
+    target: "جد"
+    reading: "jadd"
+    ipa: "dʒadd"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا جدي.", reading: "hādhā jaddī.", ipa: "haːðaː dʒaddiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "جدي", base: "جد", reading: "jadd" }] }
+      - { target: "أين جدي؟", reading: "ayna jaddī?", ipa: "ʔajna dʒaddiː", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "جدي", base: "جد", reading: "jadd" }] }
+  - id: "ar-1206"
+    target: "جدة"
+    reading: "jadda"
+    ipa: "dʒadda"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%AF%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه جدتي.", reading: "hādhihi jaddatī.", ipa: "haːðihi dʒaddatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "جدتي", base: "جدة", reading: "jadda" }] }
+      - { target: "أين جدتي؟", reading: "ayna jaddatī?", ipa: "ʔajna dʒaddatiː", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "جدتي", base: "جدة", reading: "jadda" }] }
+  - id: "ar-1207"
+    target: "عم"
+    reading: "ʿamm"
+    ipa: "ʕamm"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذا عمي.", reading: "hādhā ʿammī.", ipa: "haːðaː ʕammiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "عمي", base: "عم", reading: "ʿamm" }] }
+      - { target: "عندي عم.", reading: "ʿindī ʿamm.", ipa: "ʕindiː ʕamm", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "عم", base: "عم", reading: "ʿamm" }] }
+  - id: "ar-1208"
+    target: "عمة"
+    reading: "ʿamma"
+    ipa: "ʕamma"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه عمتي.", reading: "hādhihi ʿammatī.", ipa: "haːðihi ʕammatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عمتي", base: "عمة", reading: "ʿamma" }] }
+      - { target: "عندي عمة.", reading: "ʿindī ʿamma.", ipa: "ʕindiː ʕamma", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "عمة", base: "عمة", reading: "ʿamma" }] }
+  - id: "ar-1209"
+    target: "خال"
+    reading: "khāl"
+    ipa: "xaːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هذا خالي.", reading: "hādhā khālī.", ipa: "haːðaː xaːliː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "خالي", base: "خال", reading: "khāl" }] }
+      - { target: "عندي خال.", reading: "ʿindī khāl.", ipa: "ʕindiː xaːl", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "خال", base: "خال", reading: "khāl" }] }
+  - id: "ar-1210"
+    target: "خالة"
+    reading: "khāla"
+    ipa: "xaːla"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه خالتي.", reading: "hādhihi khālatī.", ipa: "haːðihi xaːlatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "خالتي", base: "خالة", reading: "khāla" }] }
+      - { target: "عندي خالة.", reading: "ʿindī khāla.", ipa: "ʕindiː xaːla", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "خالة", base: "خالة", reading: "khāla" }] }
+  - id: "ar-1211"
+    target: "زوج"
+    reading: "zawj"
+    ipa: "zawdʒ"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%88%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "هذا زوجي.", reading: "hādhā zawjī.", ipa: "haːðaː zawdʒiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "زوجي", base: "زوج", reading: "zawj" }] }
+      - { target: "عندي زوج.", reading: "ʿindī zawj.", ipa: "ʕindiː zawdʒ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "زوج", base: "زوج", reading: "zawj" }] }
+  - id: "ar-1212"
+    target: "زوجة"
+    reading: "zawja"
+    ipa: "zawdʒa"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%88%D8%AC%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه زوجتي.", reading: "hādhihi zawjatī.", ipa: "haːðihi zawdʒatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "زوجتي", base: "زوجة", reading: "zawja" }] }
+      - { target: "أين زوجتي؟", reading: "ayna zawjatī?", ipa: "ʔajna zawdʒatiː", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "زوجتي", base: "زوجة", reading: "zawja" }] }
+  - id: "ar-1213"
+    target: "عائلة"
+    reading: "ʿāʾila"
+    ipa: "ʕaːʔila"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D8%A6%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه عائلتي.", reading: "hādhihi ʿāʾilatī.", ipa: "haːðihi ʕaːʔilatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عائلتي", base: "عائلة", reading: "ʿāʾila" }] }
+      - { target: "عندي عائلة.", reading: "ʿindī ʿāʾila.", ipa: "ʕindiː ʕaːʔila", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "عائلة", base: "عائلة", reading: "ʿāʾila" }] }
+  - id: "ar-1214"
+    target: "أسرة"
+    reading: "usra"
+    ipa: "ʔusra"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B3%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه أسرتي.", reading: "hādhihi usratī.", ipa: "haːðihi ʔusratiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "أسرتي", base: "أسرة", reading: "usra" }] }
+      - { target: "عندي أسرة.", reading: "ʿindī usra.", ipa: "ʕindiː ʔusra", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "أسرة", base: "أسرة", reading: "usra" }] }
+  - id: "ar-1215"
+    target: "أهل"
+    reading: "ahl"
+    ipa: "ʔahl"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%87%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هؤلاء أهلي.", reading: "hāʾulāʾ ahlī.", ipa: "haːʔulaːʔ ʔahliː", bases: [{ word: "هؤلاء", ref: "ar-1111" }, { word: "أهلي", base: "أهل", reading: "ahl" }] }
+      - { target: "أين أهلي؟", reading: "ayna ahlī?", ipa: "ʔajna ʔahliː", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "أهلي", base: "أهل", reading: "ahl" }] }
+  - id: "ar-1216"
+    target: "حفيد"
+    reading: "ḥafīd"
+    ipa: "ħafiːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%81%D9%8A%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا حفيدي.", reading: "hādhā ḥafīdī.", ipa: "haːðaː ħafiːdiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حفيدي", base: "حفيد", reading: "ḥafīd" }] }
+      - { target: "عندي حفيد.", reading: "ʿindī ḥafīd.", ipa: "ʕindiː ħafiːd", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حفيد", base: "حفيد", reading: "ḥafīd" }] }
+  - id: "ar-1217"
+    target: "حفيدة"
+    reading: "ḥafīda"
+    ipa: "ħafiːda"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%81%D9%8A%D8%AF%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه حفيدتي.", reading: "hādhihi ḥafīdatī.", ipa: "haːðihi ħafiːdatiː", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "حفيدتي", base: "حفيدة", reading: "ḥafīda" }] }
+      - { target: "عندي حفيدة.", reading: "ʿindī ḥafīda.", ipa: "ʕindiː ħafiːda", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حفيدة", base: "حفيدة", reading: "ḥafīda" }] }
+  - id: "ar-1218"
+    target: "قريب"
+    reading: "qarīb"
+    ipa: "qariːb"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D9%8A%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا قريبي.", reading: "hādhā qarībī.", ipa: "haːðaː qariːbiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "قريبي", base: "قريب", reading: "qarīb" }] }
+      - { target: "عندي قريب.", reading: "ʿindī qarīb.", ipa: "ʕindiː qariːb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "قريب", base: "قريب", reading: "qarīb" }] }
+  - id: "ar-1219"
+    target: "توأم"
+    reading: "tawʾam"
+    ipa: "tawʔam"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%A3%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذا توأمي.", reading: "hādhā tawʾamī.", ipa: "haːðaː tawʔamiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "توأمي", base: "توأم", reading: "tawʾam" }] }
+      - { target: "عندي توأم.", reading: "ʿindī tawʾam.", ipa: "ʕindiː tawʔam", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "توأم", base: "توأم", reading: "tawʾam" }] }
+  - id: "ar-1220"
+    target: "عريس"
+    reading: "ʿarīs"
+    ipa: "ʕariːs"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D9%8A%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هذا عريس.", reading: "hādhā ʿarīs.", ipa: "haːðaː ʕariːs", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "عريس", base: "عريس", reading: "ʿarīs" }] }
+      - { target: "أين العريس؟", reading: "ayna al-ʿarīs?", ipa: "ʔajna ʔalʕariːs", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "العريس", base: "عريس", reading: "ʿarīs" }] }
+  - id: "ar-1221"
+    target: "عروس"
+    reading: "ʿarūs"
+    ipa: "ʕaruːs"
+    pos: "noun"
+    gender: "f"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D9%88%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هذه عروس.", reading: "hādhihi ʿarūs.", ipa: "haːðihi ʕaruːs", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عروس", base: "عروس", reading: "ʿarūs" }] }
+      - { target: "أين العروس؟", reading: "ayna al-ʿarūs?", ipa: "ʔajna ʔalʕaruːs", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "العروس", base: "عروس", reading: "ʿarūs" }] }
+  - id: "ar-1222"
+    target: "زواج"
+    reading: "zawāj"
+    ipa: "zawaːdʒ"
+    pos: "noun"
+    gender: "m"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%88%D8%A7%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "هذا زواج جيد.", reading: "hādhā zawāj jayyid.", ipa: "haːðaː zawaːdʒ dʒajjid", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "زواج", base: "زواج", reading: "zawāj" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "أين الزواج؟", reading: "ayna az-zawāj?", ipa: "ʔajna ʔazzawaːdʒ", bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "الزواج", base: "زواج", reading: "zawāj" }] }

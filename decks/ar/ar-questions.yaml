@@ -1,0 +1,106 @@
+# Unit 3 of the Arabic A1 path (ar-questions): the question words. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-questions"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1000"
+    target: "ما"
+    reading: "mā"
+    ipa: "maː"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "ما هذا؟", reading: "mā hādhā?", ipa: "maː haːðaː", bases: [{ word: "ما", base: "ما", reading: "mā" }, { word: "هذا", base: "هذا", reading: "hādhā" }] }
+      - { target: "ما اسمك؟", reading: "mā ismuka?", ipa: "maː ʔismuka", bases: [{ word: "ما", base: "ما", reading: "mā" }, { word: "اسمك", base: "اسمك", reading: "ismuka" }] }
+  - id: "ar-1001"
+    target: "ماذا"
+    reading: "mādhā"
+    ipa: "maːðaː"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%B0%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "ماذا تشرب؟", reading: "mādhā tashrab?", ipa: "maːðaː taʃrab", bases: [{ word: "ماذا", base: "ماذا", reading: "mādhā" }, { word: "تشرب", base: "شرب", reading: "shariba" }] }
+      - { target: "ماذا تكتب؟", reading: "mādhā taktub?", ipa: "maːðaː taktub", bases: [{ word: "ماذا", base: "ماذا", reading: "mādhā" }, { word: "تكتب", base: "كتب", reading: "kataba" }] }
+  - id: "ar-1002"
+    target: "من"
+    reading: "man"
+    ipa: "man"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "من هذا؟", reading: "man hādhā?", ipa: "man haːðaː", bases: [{ word: "من", base: "من", reading: "man" }, { word: "هذا", base: "هذا", reading: "hādhā" }] }
+      - { target: "من أنت؟", reading: "man anta?", ipa: "man ʔanta", bases: [{ word: "من", base: "من", reading: "man" }, { word: "أنت", ref: "ar-0004" }] }
+  - id: "ar-1003"
+    target: "متى"
+    reading: "matā"
+    ipa: "mataː"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "متى؟", reading: "matā?", ipa: "mataː", bases: [{ word: "متى", base: "متى", reading: "matā" }] }
+      - { target: "متى الصيف؟", reading: "matā aṣ-ṣayf?", ipa: "mataː ʔasˤsˤajf", bases: [{ word: "متى", base: "متى", reading: "matā" }, { word: "الصيف", base: "صيف", reading: "ṣayf" }] }
+  - id: "ar-1004"
+    target: "كيف"
+    reading: "kayfa"
+    ipa: "kajfa"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%8A%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "كيف القهوة؟", reading: "kayfa al-qahwa?", ipa: "kajfa ʔalqahwa", bases: [{ word: "كيف", base: "كيف", reading: "kayfa" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+      - { target: "كيف الشاي؟", reading: "kayfa ash-shāy?", ipa: "kajfa ʔaʃʃaːj", bases: [{ word: "كيف", base: "كيف", reading: "kayfa" }, { word: "الشاي", base: "شاي", reading: "shāy" }] }
+  - id: "ar-1005"
+    target: "لماذا"
+    reading: "li-mādhā"
+    ipa: "limaːðaː"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%85%D8%A7%D8%B0%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "لماذا لا؟", reading: "li-mādhā lā?", ipa: "limaːðaː laː", bases: [{ word: "لماذا", base: "لماذا", reading: "li-mādhā" }, { word: "لا", ref: "ar-0002" }] }
+      - { target: "لماذا هذا؟", reading: "li-mādhā hādhā?", ipa: "limaːðaː haːðaː", bases: [{ word: "لماذا", base: "لماذا", reading: "li-mādhā" }, { word: "هذا", base: "هذا", reading: "hādhā" }] }
+  - id: "ar-1006"
+    target: "كم"
+    reading: "kam"
+    ipa: "kam"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "كم قلم؟", reading: "kam qalam?", ipa: "kam qalam", bases: [{ word: "كم", base: "كم", reading: "kam" }, { word: "قلم", ref: "ar-0420" }] }
+      - { target: "كم كلب؟", reading: "kam kalb?", ipa: "kam kalb", bases: [{ word: "كم", base: "كم", reading: "kam" }, { word: "كلب", ref: "ar-0422" }] }
+  - id: "ar-1007"
+    target: "أي"
+    reading: "ayy"
+    ipa: "ʔajj"
+    pos: "particle"
+    tags: ["questions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "أي قلم؟", reading: "ayy qalam?", ipa: "ʔajj qalam", bases: [{ word: "أي", base: "أي", reading: "ayy" }, { word: "قلم", ref: "ar-0420" }] }
+      - { target: "أي ولد؟", reading: "ayy walad?", ipa: "ʔajj walad", bases: [{ word: "أي", base: "أي", reading: "ayy" }, { word: "ولد", ref: "ar-0440" }] }

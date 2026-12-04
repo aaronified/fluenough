@@ -1,0 +1,116 @@
+schema: 1
+id: "ar-en-about-me"
+kind: "layer"
+core: "ar-about-me"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic about me"
+license: "CC-BY-SA-4.0"
+description: "Name, age, nationality, address, phone and language: the words for talking about yourself, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1400":
+    native: "name"
+    notes:
+      "n1": "Plural: أسماء (asmāʾ). Every noun can take ي (ī) for my: اسمي (ismī) my name, and ك (ka) for your: اسمك (ismuka)."
+    examples:
+      "اسمي أحمد.":
+        native: "My name is Ahmad."
+        bases:
+          "اسمي": "name"
+          "أحمد": "Ahmad"
+      "ما اسمك؟":
+        native: "What is your name?"
+        bases:
+          "اسمك": "name"
+  "ar-1401":
+    native: "age"
+    notes:
+      "n1": "Plural: أعمار (aʿmār). Also life: عمري (reading ʿumrī) means both my age and my lifetime. The question is كم عمرك؟ (kam ʿumruka?) How old are you?"
+    examples:
+      "كم عمرك؟":
+        native: "How old are you?"
+        bases:
+          "عمرك": "age"
+      "عمري عشرون.":
+        native: "I am twenty."
+        bases:
+          "عمري": "age"
+  "ar-1402":
+    native: "nationality"
+    notes:
+      "n1": "Plural: جنسيات (jinsiyyāt)."
+    examples:
+      "ما جنسيتك؟":
+        native: "What is your nationality?"
+        bases:
+          "جنسيتك": "nationality"
+      "جنسيتي مصرية.":
+        native: "My nationality is Egyptian."
+        bases:
+          "جنسيتي": "nationality"
+          "مصرية": "Egyptian"
+  "ar-1403":
+    native: "address"
+    notes:
+      "n1": "Plural: عناوين (reading ʿanāwīn). Also a title of a book or article; the plural عناوين (reading ʿanāwīn) is for both."
+    examples:
+      "ما عنوانك؟":
+        native: "What is your address?"
+        bases:
+          "عنوانك": "address"
+      "هذا عنواني.":
+        native: "This is my address."
+        bases:
+          "عنواني": "address"
+  "ar-1404":
+    native: "telephone"
+    notes:
+      "n1": "Plural: هواتف (hawātif). Also the common word جوال (jawwāl) mobile in the Gulf, موبايل (mūbāyil) in Egypt."
+    examples:
+      "ما هاتفك؟":
+        native: "What is your phone?"
+        bases:
+          "هاتفك": "telephone"
+      "هذا هاتفي.":
+        native: "This is my phone."
+        bases:
+          "هاتفي": "telephone"
+  "ar-1405":
+    native: "number"
+    notes:
+      "n1": "Plural: أرقام (arqām). Used for telephone numbers and the number of a house or a page."
+    examples:
+      "ما رقمك؟":
+        native: "What is your number?"
+        bases:
+          "رقمك": "number"
+      "هذا رقمي.":
+        native: "This is my number."
+        bases:
+          "رقمي": "number"
+  "ar-1406":
+    native: "country"
+    notes:
+      "n1": "Plural: بلاد (bilād). Also a town in some regions; the plural بلاد (bilād) is used as the lands of a region."
+    examples:
+      "هذا بلدي.":
+        native: "This is my country."
+        bases:
+          "بلدي": "country"
+      "من أي بلد أنت؟":
+        native: "Which country are you from?"
+        bases:
+          "بلد": "country"
+  "ar-1407":
+    native: "language"
+    notes:
+      "n1": "Plural: لغات (lughāt)."
+    examples:
+      "هذه لغتي.":
+        native: "This is my language."
+        bases:
+          "لغتي": "language"
+      "ما لغتك؟":
+        native: "What is your language?"
+        bases:
+          "لغتك": "language"

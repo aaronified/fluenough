@@ -1,0 +1,374 @@
+schema: 1
+id: "ar-en-pronouns"
+kind: "layer"
+core: "ar-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic pronouns and people"
+license: "CC-BY-SA-4.0"
+description: "Pronouns, this and that, the word for having and the first words for men, women and children, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1100":
+    native: "he"
+    notes:
+      "n1": "Also means it for a masculine thing: هو كتاب (huwa kitāb) can be He is a book or it is a book; Arabic has no separate it."
+    examples:
+      "هو والدي.":
+        native: "He is my father."
+        bases:
+          "هو": "he"
+          "والدي": ""
+      "من هو؟":
+        native: "Who is he?"
+        bases:
+          "هو": "he"
+  "ar-1101":
+    native: "she"
+    notes:
+      "n1": "Also means it for a feminine thing. In writing it is the same as هو (huwa) without the middle letter."
+    examples:
+      "هي أمي.":
+        native: "She is my mother."
+        bases:
+          "هي": "she"
+          "أمي": ""
+      "من هي؟":
+        native: "Who is she?"
+        bases:
+          "هي": "she"
+  "ar-1102":
+    native: "we"
+    notes:
+      "n1": "نحن (naḥnu) has no other form to learn at this level."
+    examples:
+      "نحن هنا.":
+        native: "We are here."
+        bases:
+          "نحن": "we"
+          "هنا": "here"
+      "هل نحن هنا؟":
+        native: "Are we here?"
+        bases:
+          "نحن": "we"
+          "هنا": "here"
+  "ar-1103":
+    native: "you (plural)"
+    notes:
+      "n1": "The plural you for men or for a mixed group; women among themselves say أنتن (antunna). Addressing one person politely with the plural is not done in Arabic."
+    examples:
+      "هل أنتم هنا؟":
+        native: "Are you here?"
+        bases:
+          "أنتم": "you (plural)"
+          "هنا": "here"
+      "أنتم هنا.":
+        native: "You are here."
+        bases:
+          "أنتم": "you (plural)"
+          "هنا": "here"
+  "ar-1104":
+    native: "you (women)"
+    notes:
+      "n1": "The plural you for a group of women only; a mixed group takes أنتم (antum)."
+    examples:
+      "أنتن هنا.":
+        native: "You (women) are here."
+        bases:
+          "أنتن": "you (women)"
+          "هنا": "here"
+      "هل أنتن هنا؟":
+        native: "Are you (women) here?"
+        bases:
+          "أنتن": "you (women)"
+          "هنا": "here"
+  "ar-1105":
+    native: "they"
+    notes:
+      "n1": "They, for a group of men or a mixed group; هن (hunna) is they for women only."
+    examples:
+      "هم هنا.":
+        native: "They are here."
+        bases:
+          "هم": "they"
+          "هنا": "here"
+      "هل هم هنا؟":
+        native: "Are they here?"
+        bases:
+          "هم": "they"
+          "هنا": "here"
+  "ar-1106":
+    native: "they (women)"
+    notes:
+      "n1": "هن (hunna) has no other form to learn at this level."
+    examples:
+      "هن هنا.":
+        native: "They (women) are here."
+        bases:
+          "هن": "they (women)"
+          "هنا": "here"
+      "هل هن هنا؟":
+        native: "Are they (women) here?"
+        bases:
+          "هن": "they (women)"
+          "هنا": "here"
+  "ar-1107":
+    native: "this (masculine)"
+    notes:
+      "n1": "The long ā of the first syllable is not written in ordinary spelling; the feminine is هذه (hādhihi)."
+    examples:
+      "هذا قلم.":
+        native: "This is a pen."
+        bases:
+          "هذا": "this (masculine)"
+      "ما هذا؟":
+        native: "What is this?"
+        bases:
+          "هذا": "this (masculine)"
+  "ar-1108":
+    native: "this (feminine)"
+    notes:
+      "n1": "For things and for a woman: هذه غرفة (hādhihi ghurfa). Things in the plural also take هذه (hādhihi)."
+    examples:
+      "هذه غرفة.":
+        native: "This is a room."
+        bases:
+          "هذه": "this (feminine)"
+      "ما هذه؟":
+        native: "What is this?"
+        bases:
+          "هذه": "this (feminine)"
+  "ar-1109":
+    native: "that (masculine)"
+    notes:
+      "n1": "The ل (l) is written but the long ā after ذ (dh) is not: ذلك (dhālika) is that, the far one; هذا (hādhā) is the near one."
+    examples:
+      "ذلك كلب.":
+        native: "That is a dog."
+        bases:
+          "ذلك": "that (masculine)"
+      "ذلك قلم جيد.":
+        native: "That is a good pen."
+        bases:
+          "ذلك": "that (masculine)"
+  "ar-1110":
+    native: "that (feminine)"
+    notes:
+      "n1": "تلك (tilka) has no other form to learn at this level."
+    examples:
+      "تلك غرفة.":
+        native: "That is a room."
+        bases:
+          "تلك": "that (feminine)"
+      "تلك أم جيدة.":
+        native: "That is a good mother."
+        bases:
+          "تلك": "that (feminine)"
+          "جيدة": ""
+  "ar-1111":
+    native: "these"
+    notes:
+      "n1": "It is for people, men or women, in the plural: هؤلاء أولاد (hāʾulāʾ awlād) These are boys."
+    examples:
+      "هؤلاء هنا.":
+        native: "These (people) are here."
+        bases:
+          "هؤلاء": "these"
+          "هنا": "here"
+      "من هؤلاء؟":
+        native: "Who are these?"
+        bases:
+          "هؤلاء": "these"
+  "ar-1112":
+    native: "at; with (to have)"
+    notes:
+      "n1": "Arabic has no verb to have: عندي كتاب (reading ʿindī kitāb) means at me is a book, I have a book. The ending changes with the person: عندك (reading ʿindaka) you, عنده (reading ʿindahu) he, عندها (reading ʿindahā) she."
+    examples:
+      "عندي كتاب.":
+        native: "I have a book."
+        bases:
+          "عندي": "at; with (to have)"
+          "كتاب": "book"
+      "هل عندك قلم؟":
+        native: "Do you have a pen?"
+        bases:
+          "عندك": "at; with (to have)"
+  "ar-1113":
+    native: "man"
+    notes:
+      "n1": "Plural: رجال (rijāl)."
+    examples:
+      "هذا رجل.":
+        native: "This is a man."
+        bases:
+          "رجل": "man"
+      "أين الرجل؟":
+        native: "Where is the man?"
+        bases:
+          "أين": "where"
+          "الرجل": "man"
+  "ar-1114":
+    native: "woman"
+    notes:
+      "n1": "Plural: نساء (nisāʾ). It has no regular plural; the plural نساء (nisāʾ) is a different word."
+    examples:
+      "هذه امرأة.":
+        native: "This is a woman."
+        bases:
+          "امرأة": "woman"
+      "أين المرأة؟":
+        native: "Where is the woman?"
+        bases:
+          "أين": "where"
+          "المرأة": "woman"
+  "ar-1115":
+    native: "girl"
+    notes:
+      "n1": "Plural: بنات (banāt). Feminine, although it has no ة (tāʾ marbūṭa) ending. Also daughter: بنتي (bintī) is my daughter. A common word, in Egypt and the Levant too."
+    examples:
+      "هذه بنت.":
+        native: "This is a girl."
+        bases:
+          "بنت": "girl"
+      "أين البنت؟":
+        native: "Where is the girl?"
+        bases:
+          "أين": "where"
+          "البنت": "girl"
+  "ar-1116":
+    native: "child"
+    notes:
+      "n1": "Plural: أطفال (aṭfāl). A child of either sex; the feminine طفلة (ṭifla) is also used for a girl."
+    examples:
+      "هذا طفل.":
+        native: "This is a child."
+        bases:
+          "طفل": "child"
+      "أين الطفل؟":
+        native: "Where is the child?"
+        bases:
+          "أين": "where"
+          "الطفل": "child"
+  "ar-1117":
+    native: "person"
+    notes:
+      "n1": "Plural: أشخاص (ashkhāṣ). A person of either sex; the plural أشخاص (ashkhāṣ) is the usual one."
+    examples:
+      "هذا شخص جيد.":
+        native: "This is a good person."
+        bases:
+          "شخص": "person"
+      "من هذا الشخص؟":
+        native: "Who is this person?"
+        bases:
+          "الشخص": "person"
+  "ar-1118":
+    native: "people"
+    notes:
+      "n1": "It is a collective noun with no plural of its own; its singular is إنسان (insān), a human being."
+    examples:
+      "هؤلاء ناس.":
+        native: "These are people."
+        bases:
+          "ناس": "people"
+      "أين الناس؟":
+        native: "Where are the people?"
+        bases:
+          "أين": "where"
+          "الناس": "people"
+  "ar-1119":
+    native: "friend (m)"
+    notes:
+      "n1": "Plural: أصدقاء (aṣdiqāʾ)."
+    examples:
+      "هو صديقي.":
+        native: "He is my friend."
+        bases:
+          "صديقي": "friend (m)"
+      "هذا صديق جيد.":
+        native: "This is a good friend."
+        bases:
+          "صديق": "friend (m)"
+  "ar-1120":
+    native: "friend (f)"
+    notes:
+      "n1": "Plural: صديقات (ṣadīqāt)."
+    examples:
+      "هي صديقتي.":
+        native: "She is my friend."
+        bases:
+          "صديقتي": "friend (f)"
+      "هذه صديقة جيدة.":
+        native: "This is a good friend."
+        bases:
+          "صديقة": "friend (f)"
+          "جيدة": ""
+  "ar-1121":
+    native: "neighbour"
+    notes:
+      "n1": "Plural: جيران (jīrān). A neighbour of either sex; a woman neighbour is جارة (jāra)."
+    examples:
+      "هو جاري.":
+        native: "He is my neighbour."
+        bases:
+          "جاري": "neighbour"
+      "أين الجار؟":
+        native: "Where is the neighbour?"
+        bases:
+          "أين": "where"
+          "الجار": "neighbour"
+  "ar-1122":
+    native: "Mr; master"
+    notes:
+      "n1": "Plural: سيدون (sayyidūn). سيد (sayyid) is used before a name like Mr: السيد أحمد (as-sayyid aḥmad) Mr Ahmad."
+    examples:
+      "هذا السيد.":
+        native: "This is the gentleman."
+        bases:
+          "السيد": "Mr; master"
+      "أين السيد؟":
+        native: "Where is the gentleman?"
+        bases:
+          "أين": "where"
+          "السيد": "Mr; master"
+  "ar-1123":
+    native: "Mrs; lady"
+    notes:
+      "n1": "Plural: سيدات (sayyidāt). Used like Mrs or Madam: السيدة (as-sayyida) before a woman's name."
+    examples:
+      "هذه السيدة.":
+        native: "This is the lady."
+        bases:
+          "السيدة": "Mrs; lady"
+      "أين السيدة؟":
+        native: "Where is the lady?"
+        bases:
+          "أين": "where"
+          "السيدة": "Mrs; lady"
+  "ar-1124":
+    native: "young man"
+    notes:
+      "n1": "Plural: شبان (shubbān)."
+    examples:
+      "هذا شاب جيد.":
+        native: "This is a good young man."
+        bases:
+          "شاب": "young man"
+      "أين الشاب؟":
+        native: "Where is the young man?"
+        bases:
+          "أين": "where"
+          "الشاب": "young man"
+  "ar-1125":
+    native: "girl; young woman"
+    notes:
+      "n1": "Plural: فتيات (fatayāt)."
+    examples:
+      "هذه فتاة.":
+        native: "This is a young woman."
+        bases:
+          "فتاة": "girl; young woman"
+      "أين الفتاة؟":
+        native: "Where is the young woman?"
+        bases:
+          "أين": "where"
+          "الفتاة": "girl; young woman"

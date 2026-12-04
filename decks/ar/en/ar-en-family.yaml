@@ -1,0 +1,332 @@
+schema: 1
+id: "ar-en-family"
+kind: "layer"
+core: "ar-family"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic family"
+license: "CC-BY-SA-4.0"
+description: "Family words: parents, grandparents, uncles and aunts, brothers and sisters, children and spouses, in Modern Standard Arabic. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-1200":
+    native: "father"
+    notes:
+      "n1": "Plural: آباء (ābāʾ). The word for father in daily speech is often أبي (abī) my father; والد (wālid) is the formal father."
+    examples:
+      "هذا أبي.":
+        native: "This is my father."
+        bases:
+          "أبي": "father"
+      "عندي أب.":
+        native: "I have a father."
+        bases:
+          "عندي": "at; with (to have)"
+          "أب": "father"
+  "ar-1201":
+    native: "brother"
+    notes:
+      "n1": "Plural: إخوة (ikhwa). Plural إخوة (ikhwa) also means brothers and sisters together in many families, or إخوان (ikhwān) for brothers in spirit."
+    examples:
+      "عندي أخ.":
+        native: "I have a brother."
+        bases:
+          "عندي": "at; with (to have)"
+          "أخ": "brother"
+      "هذا أخي.":
+        native: "This is my brother."
+        bases:
+          "أخي": "brother"
+  "ar-1202":
+    native: "sister"
+    notes:
+      "n1": "Plural: أخوات (akhawāt). Feminine, although it has no ة (tāʾ marbūṭa) ending."
+    examples:
+      "هذه أختي.":
+        native: "This is my sister."
+        bases:
+          "أختي": "sister"
+      "عندي أخت.":
+        native: "I have a sister."
+        bases:
+          "عندي": "at; with (to have)"
+          "أخت": "sister"
+  "ar-1203":
+    native: "son"
+    notes:
+      "n1": "Plural: أبناء (abnāʾ)."
+    examples:
+      "هذا ابني.":
+        native: "This is my son."
+        bases:
+          "ابني": "son"
+      "عندي ابن.":
+        native: "I have a son."
+        bases:
+          "عندي": "at; with (to have)"
+          "ابن": "son"
+  "ar-1204":
+    native: "daughter"
+    notes:
+      "n1": "Plural: بنات (banāt). Also بنت (bint), which is more common in speech."
+    examples:
+      "هذه ابنتي.":
+        native: "This is my daughter."
+        bases:
+          "ابنتي": "daughter"
+      "عندي ابنة.":
+        native: "I have a daughter."
+        bases:
+          "عندي": "at; with (to have)"
+          "ابنة": "daughter"
+  "ar-1205":
+    native: "grandfather"
+    notes:
+      "n1": "Plural: أجداد (ajdād)."
+    examples:
+      "هذا جدي.":
+        native: "This is my grandfather."
+        bases:
+          "جدي": "grandfather"
+      "أين جدي؟":
+        native: "Where is my grandfather?"
+        bases:
+          "أين": "where"
+          "جدي": "grandfather"
+  "ar-1206":
+    native: "grandmother"
+    notes:
+      "n1": "Plural: جدات (jaddāt)."
+    examples:
+      "هذه جدتي.":
+        native: "This is my grandmother."
+        bases:
+          "جدتي": "grandmother"
+      "أين جدتي؟":
+        native: "Where is my grandmother?"
+        bases:
+          "أين": "where"
+          "جدتي": "grandmother"
+  "ar-1207":
+    native: "paternal uncle"
+    notes:
+      "n1": "Plural: أعمام (aʿmām). Father's brother only; mother's brother is خال (khāl). Arabic family words say which side of the family."
+    examples:
+      "هذا عمي.":
+        native: "This is my uncle (father's brother)."
+        bases:
+          "عمي": "paternal uncle"
+      "عندي عم.":
+        native: "I have an uncle (father's brother)."
+        bases:
+          "عندي": "at; with (to have)"
+          "عم": "paternal uncle"
+  "ar-1208":
+    native: "paternal aunt"
+    notes:
+      "n1": "Plural: عمات (reading ʿammāt)."
+    examples:
+      "هذه عمتي.":
+        native: "This is my aunt (father's sister)."
+        bases:
+          "عمتي": "paternal aunt"
+      "عندي عمة.":
+        native: "I have an aunt (father's sister)."
+        bases:
+          "عندي": "at; with (to have)"
+          "عمة": "paternal aunt"
+  "ar-1209":
+    native: "maternal uncle"
+    notes:
+      "n1": "Plural: أخوال (akhwāl)."
+    examples:
+      "هذا خالي.":
+        native: "This is my uncle (mother's brother)."
+        bases:
+          "خالي": "maternal uncle"
+      "عندي خال.":
+        native: "I have an uncle (mother's brother)."
+        bases:
+          "عندي": "at; with (to have)"
+          "خال": "maternal uncle"
+  "ar-1210":
+    native: "maternal aunt"
+    notes:
+      "n1": "Plural: خالات (khālāt)."
+    examples:
+      "هذه خالتي.":
+        native: "This is my aunt (mother's sister)."
+        bases:
+          "خالتي": "maternal aunt"
+      "عندي خالة.":
+        native: "I have an aunt (mother's sister)."
+        bases:
+          "عندي": "at; with (to have)"
+          "خالة": "maternal aunt"
+  "ar-1211":
+    native: "husband"
+    notes:
+      "n1": "Plural: أزواج (azwāj). Also means a pair; the plural أزواج (azwāj) is also spouses."
+    examples:
+      "هذا زوجي.":
+        native: "This is my husband."
+        bases:
+          "زوجي": "husband"
+      "عندي زوج.":
+        native: "I have a husband."
+        bases:
+          "عندي": "at; with (to have)"
+          "زوج": "husband"
+  "ar-1212":
+    native: "wife"
+    notes:
+      "n1": "Plural: زوجات (zawjāt)."
+    examples:
+      "هذه زوجتي.":
+        native: "This is my wife."
+        bases:
+          "زوجتي": "wife"
+      "أين زوجتي؟":
+        native: "Where is my wife?"
+        bases:
+          "أين": "where"
+          "زوجتي": "wife"
+  "ar-1213":
+    native: "family"
+    notes:
+      "n1": "Plural: عائلات (reading ʿāʾilāt). Also أسرة (usra); both mean the family one belongs to."
+    examples:
+      "هذه عائلتي.":
+        native: "This is my family."
+        bases:
+          "عائلتي": "family"
+      "عندي عائلة.":
+        native: "I have a family."
+        bases:
+          "عندي": "at; with (to have)"
+          "عائلة": "family"
+  "ar-1214":
+    native: "family"
+    notes:
+      "n1": "Plural: أسر (usar). A more formal word than عائلة (reading ʿāʾila), with the same meaning."
+    examples:
+      "هذه أسرتي.":
+        native: "This is my family."
+        bases:
+          "أسرتي": "family"
+      "عندي أسرة.":
+        native: "I have a family."
+        bases:
+          "عندي": "at; with (to have)"
+          "أسرة": "family"
+  "ar-1215":
+    native: "relatives; parents"
+    notes:
+      "n1": "Often my family or my parents: أهلي (ahlī). It has no plural."
+    examples:
+      "هؤلاء أهلي.":
+        native: "These are my relatives."
+        bases:
+          "أهلي": "relatives; parents"
+      "أين أهلي؟":
+        native: "Where are my relatives?"
+        bases:
+          "أين": "where"
+          "أهلي": "relatives; parents"
+  "ar-1216":
+    native: "grandson"
+    notes:
+      "n1": "Plural: أحفاد (aḥfād)."
+    examples:
+      "هذا حفيدي.":
+        native: "This is my grandson."
+        bases:
+          "حفيدي": "grandson"
+      "عندي حفيد.":
+        native: "I have a grandson."
+        bases:
+          "عندي": "at; with (to have)"
+          "حفيد": "grandson"
+  "ar-1217":
+    native: "granddaughter"
+    notes:
+      "n1": "Plural: حفيدات (ḥafīdāt)."
+    examples:
+      "هذه حفيدتي.":
+        native: "This is my granddaughter."
+        bases:
+          "حفيدتي": "granddaughter"
+      "عندي حفيدة.":
+        native: "I have a granddaughter."
+        bases:
+          "عندي": "at; with (to have)"
+          "حفيدة": "granddaughter"
+  "ar-1218":
+    native: "relative"
+    notes:
+      "n1": "Plural: أقرباء (aqribāʾ). Also an adjective meaning near; a relative is someone close to you."
+    examples:
+      "هذا قريبي.":
+        native: "This is my relative."
+        bases:
+          "قريبي": "relative"
+      "عندي قريب.":
+        native: "I have a relative."
+        bases:
+          "عندي": "at; with (to have)"
+          "قريب": "relative"
+  "ar-1219":
+    native: "twin"
+    notes:
+      "n1": "Plural: توائم (tawāʾim)."
+    examples:
+      "هذا توأمي.":
+        native: "This is my twin."
+        bases:
+          "توأمي": "twin"
+      "عندي توأم.":
+        native: "I have a twin."
+        bases:
+          "عندي": "at; with (to have)"
+          "توأم": "twin"
+  "ar-1220":
+    native: "groom"
+    notes:
+      "n1": "Plural: عرسان (reading ʿirsān)."
+    examples:
+      "هذا عريس.":
+        native: "This is a groom."
+        bases:
+          "عريس": "groom"
+      "أين العريس؟":
+        native: "Where is the groom?"
+        bases:
+          "أين": "where"
+          "العريس": "groom"
+  "ar-1221":
+    native: "bride"
+    notes:
+      "n1": "Plural: عرائس (reading ʿarāʾis). Feminine, although it has no ة (tāʾ marbūṭa) ending. Wiktionary lists it as masculine or feminine, because it is said of the bride and also of the groom in some places. The usual bride is feminine."
+    examples:
+      "هذه عروس.":
+        native: "This is a bride."
+        bases:
+          "عروس": "bride"
+      "أين العروس؟":
+        native: "Where is the bride?"
+        bases:
+          "أين": "where"
+          "العروس": "bride"
+  "ar-1222":
+    native: "marriage"
+    notes:
+      "n1": "زواج (zawāj) has no other form to learn at this level."
+    examples:
+      "هذا زواج جيد.":
+        native: "This is a good marriage."
+        bases:
+          "زواج": "marriage"
+      "أين الزواج؟":
+        native: "Where is the wedding?"
+        bases:
+          "أين": "where"
+          "الزواج": "marriage"
