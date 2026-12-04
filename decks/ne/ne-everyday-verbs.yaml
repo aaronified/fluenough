@@ -1,0 +1,518 @@
+schema: 1
+id: "ne-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1500"
+    target: "लिनु"
+    reading: "linu"
+    ipa: "linu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "म पानी लिन्छु।"
+        reading: "ma pānī linchu."
+        ipa: "mʌ paːni lint͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "लिन्छु", base: "लिनु", reading: "linu" }
+  - id: "ne-1501"
+    target: "दिनु"
+    reading: "dinu"
+    ipa: "d̪inu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "म पानी दिन्छु।"
+        reading: "ma pānī dinchu."
+        ipa: "mʌ paːni d̪int͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "दिन्छु", base: "दिनु", reading: "dinu" }
+  - id: "ne-1502"
+    target: "पिउनु"
+    reading: "piunu"
+    ipa: "piunu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पानी पिउँछु।"
+        reading: "ma pānī piũchu."
+        ipa: "mʌ paːni piũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पिउँछु", base: "पिउनु", reading: "piunu" }
+  - id: "ne-1503"
+    target: "पढ्नु"
+    reading: "paḍhnu"
+    ipa: "pʌɖʱnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म नेपाली पढ्छु।"
+        reading: "ma nepālī paḍhchu."
+        ipa: "mʌ nepaːli pʌɖʱt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "पढ्छु", base: "पढ्नु", reading: "paḍhnu" }
+  - id: "ne-1504"
+    target: "लेख्नु"
+    reading: "lekhnu"
+    ipa: "lekʰnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म नाम लेख्छु।"
+        reading: "ma nām lekhchu."
+        ipa: "mʌ naːm lekʰt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नाम", base: "नाम", reading: "nām" }
+          - { word: "लेख्छु", base: "लेख्नु", reading: "lekhnu" }
+  - id: "ne-1505"
+    target: "हेर्नु"
+    reading: "hernu"
+    ipa: "ɦernu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म घर हेर्छु।"
+        reading: "ma ghar herchu."
+        ipa: "mʌ ɡʱʌr ɦert͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हेर्छु", base: "हेर्नु", reading: "hernu" }
+  - id: "ne-1506"
+    target: "सुन्नु"
+    reading: "sunnu"
+    ipa: "sunnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म सुन्छु।"
+        reading: "ma sunchu."
+        ipa: "mʌ sunt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "सुन्छु", base: "सुन्नु", reading: "sunnu" }
+  - id: "ne-1507"
+    target: "बोल्नु"
+    reading: "bolnu"
+    ipa: "bolnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म नेपाली बोल्छु।"
+        reading: "ma nepālī bolchu."
+        ipa: "mʌ nepaːli bolt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "बोल्छु", base: "बोल्नु", reading: "bolnu" }
+  - id: "ne-1508"
+    target: "बस्नु"
+    reading: "basnu"
+    ipa: "bʌsnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म यहाँ बस्छु।"
+        reading: "ma yahām̐ baschu."
+        ipa: "mʌ jʌɦãː bʌst͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "यहाँ", base: "यहाँ", reading: "yahām̐" }
+          - { word: "बस्छु", base: "बस्नु", reading: "basnu" }
+  - id: "ne-1509"
+    target: "उठ्नु"
+    reading: "uṭhnu"
+    ipa: "uʈʰnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म आज उठ्छु।"
+        reading: "ma āj uṭhchu."
+        ipa: "mʌ aːd͡z uʈʰt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "उठ्छु", base: "उठ्नु", reading: "uṭhnu" }
+  - id: "ne-1510"
+    target: "सुत्नु"
+    reading: "sutnu"
+    ipa: "sut̪nu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म घरमा सुत्छु।"
+        reading: "ma gharmā sutchu."
+        ipa: "mʌ ɡʱʌrmaː sut̪t͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "घरमा", base: "घर", reading: "ghar" }
+          - { word: "सुत्छु", base: "सुत्नु", reading: "sutnu" }
+  - id: "ne-1511"
+    target: "सोध्नु"
+    reading: "sodhnu"
+    ipa: "sod̪ʱnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म सोध्छु।"
+        reading: "ma sodhchu."
+        ipa: "mʌ sod̪ʱt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "सोध्छु", base: "सोध्नु", reading: "sodhnu" }
+  - id: "ne-1512"
+    target: "बुझ्नु"
+    reading: "bujhnu"
+    ipa: "bud͡zʱnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म नेपाली बुझ्छु।"
+        reading: "ma nepālī bujhchu."
+        ipa: "mʌ nepaːli bud͡zʱt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "बुझ्छु", base: "बुझ्नु", reading: "bujhnu" }
+  - id: "ne-1513"
+    target: "सिक्नु"
+    reading: "siknu"
+    ipa: "siknu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म नेपाली सिक्छु।"
+        reading: "ma nepālī sikchu."
+        ipa: "mʌ nepaːli sikt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+          - { word: "सिक्छु", base: "सिक्नु", reading: "siknu" }
+  - id: "ne-1514"
+    target: "खोल्नु"
+    reading: "kholnu"
+    ipa: "kʰolnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म खोल्छु।"
+        reading: "ma kholchu."
+        ipa: "mʌ kʰolt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "खोल्छु", base: "खोल्नु", reading: "kholnu" }
+  - id: "ne-1515"
+    target: "खेल्नु"
+    reading: "khelnu"
+    ipa: "kʰelnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "बच्चा खेल्छ।"
+        reading: "baccā khelcha."
+        ipa: "bʌt͡st͡saː kʰelt͡sʰʌ"
+        bases:
+          - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
+          - { word: "खेल्छ", base: "खेल्नु", reading: "khelnu" }
+  - id: "ne-1516"
+    target: "रहनु"
+    reading: "rahanu"
+    ipa: "rʌɦʌnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म यहाँ रहन्छु।"
+        reading: "ma yahām̐ rahanchu."
+        ipa: "mʌ jʌɦãː rʌɦʌnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "यहाँ", base: "यहाँ", reading: "yahām̐" }
+          - { word: "रहन्छु", base: "रहनु", reading: "rahanu" }
+  - id: "ne-1517"
+    target: "पाउनु"
+    reading: "pāunu"
+    ipa: "paːunu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पानी पाउँछु।"
+        reading: "ma pānī pāũchu."
+        ipa: "mʌ paːni paːũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पाउँछु", base: "पाउनु", reading: "pāunu" }
+  - id: "ne-1518"
+    target: "राख्नु"
+    reading: "rākhnu"
+    ipa: "raːkʰnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पानी राख्छु।"
+        reading: "ma pānī rākhchu."
+        ipa: "mʌ paːni raːkʰt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "राख्छु", base: "राख्नु", reading: "rākhnu" }
+  - id: "ne-1519"
+    target: "देख्नु"
+    reading: "dekhnu"
+    ipa: "d̪ekʰnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म देख्छु।"
+        reading: "ma dekhchu."
+        ipa: "mʌ d̪ekʰt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "देख्छु", base: "देख्नु", reading: "dekhnu" }
+  - id: "ne-1520"
+    target: "जान्नु"
+    reading: "jānnu"
+    ipa: "d͡zaːnnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1521"
+    target: "चिन्नु"
+    reading: "cinnu"
+    ipa: "t͡sinnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1522"
+    target: "सक्नु"
+    reading: "saknu"
+    ipa: "sʌknu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "म पढ्न सक्छु।"
+        reading: "ma paḍhna sakchu."
+        ipa: "mʌ pʌɖʱnʌ sʌkt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पढ्न", base: "पढ्नु", reading: "paḍhnu" }
+          - { word: "सक्छु", base: "सक्नु", reading: "saknu" }
+  - id: "ne-1523"
+    target: "चाहिनु"
+    reading: "cāhinu"
+    ipa: "t͡saːɦinu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "मलाई पानी चाहिन्छ।"
+        reading: "malāī pānī cāhincha."
+        ipa: "mʌlaːi paːni t͡saːɦint͡sʰʌ"
+        bases:
+          - { word: "मलाई", base: "मलाई", reading: "malāī" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "चाहिन्छ", base: "चाहिनु", reading: "cāhinu" }
+  - id: "ne-1524"
+    target: "लाग्नु"
+    reading: "lāgnu"
+    ipa: "laːɡnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "आज घाम लाग्यो।"
+        reading: "āj ghām lāgyo."
+        ipa: "aːd͡z ɡʱaːm laːɡjo"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "घाम", base: "घाम", reading: "ghām" }
+          - { word: "लाग्यो", base: "लाग्नु", reading: "lāgnu" }
+  - id: "ne-1525"
+    target: "पर्नु"
+    reading: "parnu"
+    ipa: "pʌrnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "आज पानी पर्छ।"
+        reading: "āj pānī parcha."
+        ipa: "aːd͡z paːni pʌrt͡sʰʌ"
+        bases:
+          - { word: "आज", base: "आज", reading: "āj" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पर्छ", base: "पर्नु", reading: "parnu" }
+  - id: "ne-1526"
+    target: "मिल्नु"
+    reading: "milnu"
+    ipa: "milnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1527"
+    target: "पुग्नु"
+    reading: "pugnu"
+    ipa: "puɡnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "पानी पुग्छ।"
+        reading: "pānī pugcha."
+        ipa: "paːni puɡt͡sʰʌ"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पुग्छ", base: "पुग्नु", reading: "pugnu" }
+  - id: "ne-1528"
+    target: "चाहनु"
+    reading: "cāhanu"
+    ipa: "t͡saːɦʌnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पानी चाहन्छु।"
+        reading: "ma pānī cāhanchu."
+        ipa: "mʌ paːni t͡saːɦʌnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "चाहन्छु", base: "चाहनु", reading: "cāhanu" }
+  - id: "ne-1529"
+    target: "पर्खनु"
+    reading: "parkhanu"
+    ipa: "pʌrkʰʌnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म यहाँ पर्खन्छु।"
+        reading: "ma yahām̐ parkhanchu."
+        ipa: "mʌ jʌɦãː pʌrkʰʌnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "यहाँ", base: "यहाँ", reading: "yahām̐" }
+          - { word: "पर्खन्छु", base: "पर्खनु", reading: "parkhanu" }
+  - id: "ne-1530"
+    target: "बनाउनु"
+    reading: "banāunu"
+    ipa: "bʌnaːunu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म चिया बनाउँछु।"
+        reading: "ma ciyā banāũchu."
+        ipa: "mʌ t͡sijaː bʌnaːũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "बनाउँछु", base: "बनाउनु", reading: "banāunu" }
+  - id: "ne-1531"
+    target: "सोच्नु"
+    reading: "socnu"
+    ipa: "sot͡snu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म सोच्छु।"
+        reading: "ma socchu."
+        ipa: "mʌ sot͡st͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "सोच्छु", base: "सोच्नु", reading: "socnu" }
+  - id: "ne-1532"
+    target: "भेट्नु"
+    reading: "bheṭnu"
+    ipa: "bʱeʈnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1533"
+    target: "मान्नु"
+    reading: "mānnu"
+    ipa: "maːnnu"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म मान्छु।"
+        reading: "ma mānchu."
+        ipa: "mʌ maːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "मान्छु", base: "मान्नु", reading: "mānnu" }

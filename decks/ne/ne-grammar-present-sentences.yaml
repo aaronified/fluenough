@@ -1,0 +1,215 @@
+schema: 1
+id: "ne-grammar-present-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-0620"
+    target: "म भात खान्छु।"
+    reading: "ma bhāt khānchu."
+    ipa: "mʌ bʱaːt̪ kʰaːnt͡sʰu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "भात", base: "भात", reading: "bhāt" }
+      - { word: "खान्छु", base: "खानु", reading: "khānu" }
+    confusables:
+      - { id: "c1", word: "खान्छ", reading: "khāncha", kind: "form" }
+      - { id: "c2", word: "खान्छौ", reading: "khānchau", kind: "form" }
+      - { id: "c3", word: "पिउँछु", reading: "piũchu", kind: "word" }
+  - id: "ne-0621"
+    target: "हामी चिया पिउँछौं।"
+    reading: "hāmī ciyā piũchauṁ."
+    ipa: "ɦaːmi t͡sijaː piũt͡sʰʌũ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "चिया", ref: "ne-0127" }
+      - { word: "पिउँछौं", base: "पिउनु", reading: "piunu" }
+    confusables:
+      - { id: "c1", word: "पिउँछु", reading: "piũchu", kind: "form" }
+      - { id: "c2", word: "खान्छौं", reading: "khānchauṁ", kind: "word" }
+      - { id: "c3", word: "पिउँछ", reading: "piũcha", kind: "form" }
+  - id: "ne-0622"
+    target: "तिमी घर जान्छौ।"
+    reading: "timī ghar jānchau."
+    ipa: "t̪imi ɡʱʌr d͡zaːnt͡sʰʌu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिमी", base: "तिमी", reading: "timī" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "जान्छौ", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जान्छु", reading: "jānchu", kind: "form" }
+      - { id: "c2", word: "जान्छ", reading: "jāncha", kind: "form" }
+      - { id: "c3", word: "आउँछौ", reading: "āũchau", kind: "word" }
+  - id: "ne-0623"
+    target: "ऊ नेपाली बोल्छ।"
+    reading: "ū nepālī bolcha."
+    ipa: "u nepaːli bolt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ऊ", base: "ऊ", reading: "ū" }
+      - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+      - { word: "बोल्छ", base: "बोल्नु", reading: "bolnu" }
+    confusables:
+      - { id: "c1", word: "बोल्छु", reading: "bolchu", kind: "form" }
+      - { id: "c2", word: "बोल्छन्", reading: "bolchan", kind: "form" }
+      - { id: "c3", word: "पढ्छ", reading: "paḍhcha", kind: "word" }
+  - id: "ne-0624"
+    target: "उनी बजार जान्छिन्।"
+    reading: "unī bajār jānchin."
+    ipa: "uni bʌd͡zaːr d͡zaːnt͡sʰin"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उनी", base: "उनी", reading: "unī" }
+      - { word: "बजार", base: "बजार", reading: "bajār" }
+      - { word: "जान्छिन्", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जान्छन्", reading: "jānchan", kind: "form" }
+      - { id: "c2", word: "जान्छे", reading: "jānche", kind: "form" }
+      - { id: "c3", word: "आउँछिन्", reading: "āũchin", kind: "word" }
+  - id: "ne-0625"
+    target: "तपाईं चिया पिउनुहुन्छ?"
+    reading: "tapāīṁ ciyā piunuhuncha?"
+    ipa: "t̪ʌpaːĩ t͡sijaː piunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तपाईं", ref: "ne-0104" }
+      - { word: "चिया", ref: "ne-0127" }
+      - { word: "पिउनुहुन्छ", base: "पिउनु", reading: "piunu" }
+    confusables:
+      - { id: "c1", word: "पिउँछौ", reading: "piũchau", kind: "form" }
+      - { id: "c2", word: "पिउनुहुन्न", reading: "piunuhunna", kind: "form" }
+      - { id: "c3", word: "खानुहुन्छ", reading: "khānuhuncha", kind: "word" }
+  - id: "ne-0626"
+    target: "उहाँ घर जानुहुन्छ।"
+    reading: "uhām̐ ghar jānuhuncha."
+    ipa: "uɦãː ɡʱʌr d͡zaːnuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "जानुहुन्छ", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जान्छन्", reading: "jānchan", kind: "form" }
+      - { id: "c2", word: "जान्छ", reading: "jāncha", kind: "form" }
+  - id: "ne-0627"
+    target: "म काम गर्छु।"
+    reading: "ma kām garchu."
+    ipa: "mʌ kaːm ɡʌrt͡sʰu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "काम", base: "काम", reading: "kām" }
+      - { word: "गर्छु", base: "गर्नु", reading: "garnu" }
+    confusables:
+      - { id: "c1", word: "गर्छ", reading: "garcha", kind: "form" }
+      - { id: "c2", word: "खान्छु", reading: "khānchu", kind: "word" }
+      - { id: "c3", word: "गर्दिनँ", reading: "gardinam̐", kind: "form" }
+  - id: "ne-0628"
+    target: "बहिनी नेपाली पढ्छे।"
+    reading: "bahinī nepālī paḍhche."
+    ipa: "bʌɦini nepaːli pʌɖʱt͡sʰe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "बहिनी", ref: "ne-0121" }
+      - { word: "नेपाली", base: "नेपाली", reading: "nepālī" }
+      - { word: "पढ्छे", base: "पढ्नु", reading: "paḍhnu" }
+    confusables:
+      - { id: "c1", word: "पढ्छ", reading: "paḍhcha", kind: "form" }
+      - { id: "c2", word: "पढ्छिन्", reading: "paḍhchin", kind: "form" }
+      - { id: "c3", word: "लेख्छे", reading: "lekhche", kind: "word" }
+  - id: "ne-0629"
+    target: "आमा खाना बनाउनुहुन्छ।"
+    reading: "āmā khānā banāunuhuncha."
+    ipa: "aːmaː kʰaːnaː bʌnaːunuɦunt͡sʰʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "आमा", ref: "ne-0118" }
+      - { word: "खाना", ref: "ne-0126" }
+      - { word: "बनाउनुहुन्छ", base: "बनाउनु", reading: "banāunu" }
+    confusables:
+      - { id: "c1", word: "बनाउँछिन्", reading: "banāũchin", kind: "form" }
+      - { id: "c2", word: "बनाउँछ", reading: "banāũcha", kind: "form" }
+      - { id: "c3", word: "खान्छिन्", reading: "khānchin", kind: "word" }
+  - id: "ne-0630"
+    target: "तिमी के गर्छौ?"
+    reading: "timī ke garchau?"
+    ipa: "t̪imi ke ɡʌrt͡sʰʌu"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "तिमी", base: "तिमी", reading: "timī" }
+      - { word: "के", ref: "ne-0135" }
+      - { word: "गर्छौ", base: "गर्नु", reading: "garnu" }
+    confusables:
+      - { id: "c1", word: "गर्छ", reading: "garcha", kind: "form" }
+      - { id: "c2", word: "गर्छु", reading: "garchu", kind: "form" }
+      - { id: "c3", word: "गर्छस्", reading: "garchas", kind: "form" }
+  - id: "ne-0631"
+    target: "म मासु खाँदिनँ।"
+    reading: "ma māsu khām̐dinam̐."
+    ipa: "mʌ maːsu kʰãːd̪inʌ̃"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "मासु", base: "मासु", reading: "māsu" }
+      - { word: "खाँदिनँ", base: "खानु", reading: "khānu" }
+    confusables:
+      - { id: "c1", word: "खान्छु", reading: "khānchu", kind: "form" }
+      - { id: "c2", word: "खाँदैन", reading: "khām̐daina", kind: "form" }
+      - { id: "c3", word: "खाँदिन", reading: "khām̐dina", kind: "form" }
+  - id: "ne-0632"
+    target: "ऊ घर जाँदैन।"
+    reading: "ū ghar jām̐daina."
+    ipa: "u ɡʱʌr d͡zãːd̪ʌinʌ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ऊ", base: "ऊ", reading: "ū" }
+      - { word: "घर", ref: "ne-0128" }
+      - { word: "जाँदैन", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जान्छ", reading: "jāncha", kind: "form" }
+      - { id: "c2", word: "जाँदिनँ", reading: "jām̐dinam̐", kind: "form" }
+  - id: "ne-0633"
+    target: "हामी बजार जाँदैनौं।"
+    reading: "hāmī bajār jām̐dainauṁ."
+    ipa: "ɦaːmi bʌd͡zaːr d͡zãːd̪ʌinʌũ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "बजार", base: "बजार", reading: "bajār" }
+      - { word: "जाँदैनौं", base: "जानु", reading: "jānu" }
+    confusables:
+      - { id: "c1", word: "जान्छौं", reading: "jānchauṁ", kind: "form" }
+      - { id: "c2", word: "जाँदैन", reading: "jām̐daina", kind: "form" }

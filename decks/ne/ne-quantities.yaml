@@ -1,0 +1,376 @@
+schema: 1
+id: "ne-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1700"
+    target: "धेरै"
+    reading: "dherai"
+    ipa: "d̪ʱerʌi"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म धेरै पानी पिउँछु।"
+        reading: "ma dherai pānī piũchu."
+        ipa: "mʌ d̪ʱerʌi paːni piũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "धेरै", base: "धेरै", reading: "dherai" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "पिउँछु", base: "पिउनु", reading: "piunu" }
+      - target: "धेरै मान्छे छन्।"
+        reading: "dherai mānche chan."
+        ipa: "d̪ʱerʌi maːnt͡sʰe t͡sʰʌn"
+        bases:
+          - { word: "धेरै", base: "धेरै", reading: "dherai" }
+          - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
+          - { word: "छन्", base: "हुनु", reading: "hunu" }
+  - id: "ne-1701"
+    target: "अलि"
+    reading: "ali"
+    ipa: "ʌli"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "अलि पानी दिनुहोस्।"
+        reading: "ali pānī dinuhos."
+        ipa: "ʌli paːni d̪inuɦos"
+        bases:
+          - { word: "अलि", base: "अलि", reading: "ali" }
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "दिनुहोस्", base: "दिनु", reading: "dinu" }
+  - id: "ne-1702"
+    target: "अर्ध"
+    reading: "ardha"
+    ipa: "ʌrd̪ʱʌ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1703"
+    target: "साढे"
+    reading: "sāḍhe"
+    ipa: "saːɖʱe"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1704"
+    target: "पौने"
+    reading: "paune"
+    ipa: "pʌune"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1705"
+    target: "अन्य"
+    reading: "anya"
+    ipa: "ʌnjʌ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "अन्य मान्छे छन्।"
+        reading: "anya mānche chan."
+        ipa: "ʌnjʌ maːnt͡sʰe t͡sʰʌn"
+        bases:
+          - { word: "अन्य", base: "अन्य", reading: "anya" }
+          - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
+          - { word: "छन्", base: "हुनु", reading: "hunu" }
+  - id: "ne-1706"
+    target: "एउटै"
+    reading: "euṭai"
+    ipa: "euʈʌi"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो एउटै घर हो।"
+        reading: "yo euṭai ghar ho."
+        ipa: "jo euʈʌi ɡʱʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "एउटै", base: "एउटै", reading: "euṭai" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-1707"
+    target: "प्रतिशत"
+    reading: "pratiśat"
+    ipa: "prʌt̪isʌt̪"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "usage" }
+    bases: "self"
+    examples: []
+  - id: "ne-1708"
+    target: "पूर्ण"
+    reading: "pūrṇa"
+    ipa: "purnʌ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1709"
+    target: "रित्तो"
+    reading: "ritto"
+    ipa: "rit̪t̪o"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "गिलास रित्तो छ।"
+        reading: "gilās ritto cha."
+        ipa: "ɡilaːs rit̪t̪o t͡sʰʌ"
+        bases:
+          - { word: "गिलास", base: "गिलास", reading: "gilās" }
+          - { word: "रित्तो", base: "रित्तो", reading: "ritto" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1710"
+    target: "बाँकी"
+    reading: "bām̐kī"
+    ipa: "bãːki"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "पानी बाँकी छ।"
+        reading: "pānī bām̐kī cha."
+        ipa: "paːni bãːki t͡sʰʌ"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "बाँकी", base: "बाँकी", reading: "bām̐kī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1711"
+    target: "बाईस"
+    reading: "bāīs"
+    ipa: "baːis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1712"
+    target: "तेईस"
+    reading: "teīs"
+    ipa: "t̪eis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1713"
+    target: "चौबीस"
+    reading: "caubīs"
+    ipa: "t͡sʌubis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1714"
+    target: "पच्चीस"
+    reading: "paccīs"
+    ipa: "pʌt͡st͡sis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1715"
+    target: "छब्बीस"
+    reading: "chabbīs"
+    ipa: "t͡sʰʌbbis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1716"
+    target: "सत्ताईस"
+    reading: "sattāīs"
+    ipa: "sʌt̪t̪aːis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1717"
+    target: "अट्ठाईस"
+    reading: "aṭṭhāīs"
+    ipa: "ʌʈʈʰaːis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1718"
+    target: "उनन्तीस"
+    reading: "unantīs"
+    ipa: "unʌnt̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1719"
+    target: "एकतीस"
+    reading: "ektīs"
+    ipa: "ekt̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1720"
+    target: "बत्तीस"
+    reading: "battīs"
+    ipa: "bʌt̪t̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1721"
+    target: "तेत्तीस"
+    reading: "tettīs"
+    ipa: "t̪et̪t̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1722"
+    target: "पैंतीस"
+    reading: "paiṁtīs"
+    ipa: "pʌĩt̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1723"
+    target: "छत्तीस"
+    reading: "chattīs"
+    ipa: "t͡sʰʌt̪t̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1724"
+    target: "सैंतीस"
+    reading: "saiṁtīs"
+    ipa: "sʌĩt̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1725"
+    target: "चौँतीस"
+    reading: "caum̐tīs"
+    ipa: "t͡sʌũt̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1726"
+    target: "अठतीस"
+    reading: "aṭhatīs"
+    ipa: "ʌʈʰʌt̪is"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1727"
+    target: "उन्चालीस"
+    reading: "uncālīs"
+    ipa: "unt͡saːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1728"
+    target: "एकचालीस"
+    reading: "ekcālīs"
+    ipa: "ekt͡saːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1729"
+    target: "बयालीस"
+    reading: "bayālīs"
+    ipa: "bʌjaːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1730"
+    target: "चवालीस"
+    reading: "cavālīs"
+    ipa: "t͡sʌwaːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1731"
+    target: "पैंतालीस"
+    reading: "paiṁtālīs"
+    ipa: "pʌĩt̪aːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1732"
+    target: "छयालीस"
+    reading: "chayālīs"
+    ipa: "t͡sʰʌjaːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1733"
+    target: "सैंतालीस"
+    reading: "saiṁtālīs"
+    ipa: "sʌĩt̪aːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []
+  - id: "ne-1734"
+    target: "अठचालीस"
+    reading: "aṭhcālīs"
+    ipa: "ʌʈʰt͡saːlis"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "behaviour" }
+    bases: "self"
+    examples: []

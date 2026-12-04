@@ -1,0 +1,1153 @@
+schema: 1
+id: "ne-food"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-2400"
+    target: "भात"
+    reading: "bhāt"
+    ipa: "bʱaːt̪"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म भात खान्छु।"
+        reading: "ma bhāt khānchu."
+        ipa: "mʌ bʱaːt̪ kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "भात", base: "भात", reading: "bhāt" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो भात हो।"
+        reading: "yo bhāt ho."
+        ipa: "jo bʱaːt̪ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "भात", base: "भात", reading: "bhāt" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2401"
+    target: "रोटी"
+    reading: "roṭī"
+    ipa: "roʈi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म रोटी खान्छु।"
+        reading: "ma roṭī khānchu."
+        ipa: "mʌ roʈi kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "रोटी", base: "रोटी", reading: "roṭī" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो रोटी हो।"
+        reading: "yo roṭī ho."
+        ipa: "jo roʈi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "रोटी", base: "रोटी", reading: "roṭī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2402"
+    target: "दूध"
+    reading: "dūdh"
+    ipa: "d̪ud̪ʱ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म दूध पिउँछु।"
+        reading: "ma dūdh piũchu."
+        ipa: "mʌ d̪ud̪ʱ piũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "दूध", base: "दूध", reading: "dūdh" }
+          - { word: "पिउँछु", base: "पिउनु", reading: "piunu" }
+      - target: "यो दूध हो।"
+        reading: "yo dūdh ho."
+        ipa: "jo d̪ud̪ʱ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "दूध", base: "दूध", reading: "dūdh" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2403"
+    target: "मासु"
+    reading: "māsu"
+    ipa: "maːsu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म मासु खान्छु।"
+        reading: "ma māsu khānchu."
+        ipa: "mʌ maːsu kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "मासु", base: "मासु", reading: "māsu" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो मासु हो।"
+        reading: "yo māsu ho."
+        ipa: "jo maːsu ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मासु", base: "मासु", reading: "māsu" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2404"
+    target: "माछा"
+    reading: "māchā"
+    ipa: "maːt͡sʰaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म माछा खान्छु।"
+        reading: "ma māchā khānchu."
+        ipa: "mʌ maːt͡sʰaː kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "माछा", base: "माछा", reading: "māchā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो माछा हो।"
+        reading: "yo māchā ho."
+        ipa: "jo maːt͡sʰaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "माछा", base: "माछा", reading: "māchā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2405"
+    target: "अण्डा"
+    reading: "aṇḍā"
+    ipa: "ʌnɖaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म अण्डा खान्छु।"
+        reading: "ma aṇḍā khānchu."
+        ipa: "mʌ ʌnɖaː kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "अण्डा", base: "अण्डा", reading: "aṇḍā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो अण्डा हो।"
+        reading: "yo aṇḍā ho."
+        ipa: "jo ʌnɖaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अण्डा", base: "अण्डा", reading: "aṇḍā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2406"
+    target: "तरकारी"
+    reading: "tarkārī"
+    ipa: "t̪ʌrkaːri"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो तरकारी हो।"
+        reading: "yo tarkārī ho."
+        ipa: "jo t̪ʌrkaːri ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "तरकारी", base: "तरकारी", reading: "tarkārī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2407"
+    target: "सब्जी"
+    reading: "sabjī"
+    ipa: "sʌbd͡zi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म सब्जी खान्छु।"
+        reading: "ma sabjī khānchu."
+        ipa: "mʌ sʌbd͡zi kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "सब्जी", base: "सब्जी", reading: "sabjī" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो सब्जी हो।"
+        reading: "yo sabjī ho."
+        ipa: "jo sʌbd͡zi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "सब्जी", base: "सब्जी", reading: "sabjī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2408"
+    target: "फलफूल"
+    reading: "phalphūl"
+    ipa: "pʰʌlpʰul"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो फलफूल हो।"
+        reading: "yo phalphūl ho."
+        ipa: "jo pʰʌlpʰul ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "फलफूल", base: "फलफूल", reading: "phalphūl" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2409"
+    target: "फल"
+    reading: "phal"
+    ipa: "pʰʌl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म फल खान्छु।"
+        reading: "ma phal khānchu."
+        ipa: "mʌ pʰʌl kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "फल", base: "फल", reading: "phal" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो फल हो।"
+        reading: "yo phal ho."
+        ipa: "jo pʰʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "फल", base: "फल", reading: "phal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2410"
+    target: "केरा"
+    reading: "kerā"
+    ipa: "keraː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म केरा खान्छु।"
+        reading: "ma kerā khānchu."
+        ipa: "mʌ keraː kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "केरा", base: "केरा", reading: "kerā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो केरा हो।"
+        reading: "yo kerā ho."
+        ipa: "jo keraː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "केरा", base: "केरा", reading: "kerā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2411"
+    target: "स्याउ"
+    reading: "syāu"
+    ipa: "sjaːu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म स्याउ खान्छु।"
+        reading: "ma syāu khānchu."
+        ipa: "mʌ sjaːu kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "स्याउ", base: "स्याउ", reading: "syāu" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो स्याउ हो।"
+        reading: "yo syāu ho."
+        ipa: "jo sjaːu ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "स्याउ", base: "स्याउ", reading: "syāu" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2412"
+    target: "अङ्गुर"
+    reading: "aṅgur"
+    ipa: "ʌŋɡur"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म अङ्गुर खान्छु।"
+        reading: "ma aṅgur khānchu."
+        ipa: "mʌ ʌŋɡur kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "अङ्गुर", base: "अङ्गुर", reading: "aṅgur" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो अङ्गुर हो।"
+        reading: "yo aṅgur ho."
+        ipa: "jo ʌŋɡur ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अङ्गुर", base: "अङ्गुर", reading: "aṅgur" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2413"
+    target: "कागती"
+    reading: "kāgatī"
+    ipa: "kaːɡʌt̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो कागती हो।"
+        reading: "yo kāgatī ho."
+        ipa: "jo kaːɡʌt̪i ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कागती", base: "कागती", reading: "kāgatī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2414"
+    target: "अनार"
+    reading: "anār"
+    ipa: "ʌnaːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म अनार खान्छु।"
+        reading: "ma anār khānchu."
+        ipa: "mʌ ʌnaːr kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "अनार", base: "अनार", reading: "anār" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो अनार हो।"
+        reading: "yo anār ho."
+        ipa: "jo ʌnaːr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अनार", base: "अनार", reading: "anār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2415"
+    target: "टमाटर"
+    reading: "ṭamāṭar"
+    ipa: "ʈʌmaːʈʌr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म टमाटर खान्छु।"
+        reading: "ma ṭamāṭar khānchu."
+        ipa: "mʌ ʈʌmaːʈʌr kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "टमाटर", base: "टमाटर", reading: "ṭamāṭar" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो टमाटर हो।"
+        reading: "yo ṭamāṭar ho."
+        ipa: "jo ʈʌmaːʈʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "टमाटर", base: "टमाटर", reading: "ṭamāṭar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2416"
+    target: "आलु"
+    reading: "ālu"
+    ipa: "aːlu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म आलु खान्छु।"
+        reading: "ma ālu khānchu."
+        ipa: "mʌ aːlu kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "आलु", base: "आलु", reading: "ālu" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो आलु हो।"
+        reading: "yo ālu ho."
+        ipa: "jo aːlu ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "आलु", base: "आलु", reading: "ālu" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2417"
+    target: "प्याज"
+    reading: "pyāj"
+    ipa: "pjaːd͡z"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म प्याज खान्छु।"
+        reading: "ma pyāj khānchu."
+        ipa: "mʌ pjaːd͡z kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "प्याज", base: "प्याज", reading: "pyāj" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो प्याज हो।"
+        reading: "yo pyāj ho."
+        ipa: "jo pjaːd͡z ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "प्याज", base: "प्याज", reading: "pyāj" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2418"
+    target: "लसुन"
+    reading: "lasun"
+    ipa: "lʌsun"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो लसुन हो।"
+        reading: "yo lasun ho."
+        ipa: "jo lʌsun ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "लसुन", base: "लसुन", reading: "lasun" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2419"
+    target: "खुर्सानी"
+    reading: "khursānī"
+    ipa: "kʰursaːni"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म खुर्सानी खान्छु।"
+        reading: "ma khursānī khānchu."
+        ipa: "mʌ kʰursaːni kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "खुर्सानी", base: "खुर्सानी", reading: "khursānī" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो खुर्सानी हो।"
+        reading: "yo khursānī ho."
+        ipa: "jo kʰursaːni ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खुर्सानी", base: "खुर्सानी", reading: "khursānī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2420"
+    target: "केराउ"
+    reading: "kerāu"
+    ipa: "keraːu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म केराउ खान्छु।"
+        reading: "ma kerāu khānchu."
+        ipa: "mʌ keraːu kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "केराउ", base: "केराउ", reading: "kerāu" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो केराउ हो।"
+        reading: "yo kerāu ho."
+        ipa: "jo keraːu ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "केराउ", base: "केराउ", reading: "kerāu" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2421"
+    target: "फर्सी"
+    reading: "pharsī"
+    ipa: "pʰʌrsi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म फर्सी खान्छु।"
+        reading: "ma pharsī khānchu."
+        ipa: "mʌ pʰʌrsi kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "फर्सी", base: "फर्सी", reading: "pharsī" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो फर्सी हो।"
+        reading: "yo pharsī ho."
+        ipa: "jo pʰʌrsi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "फर्सी", base: "फर्सी", reading: "pharsī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2422"
+    target: "पालुङ्गो"
+    reading: "pāluṅgo"
+    ipa: "paːluŋɡo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पालुङ्गो खान्छु।"
+        reading: "ma pāluṅgo khānchu."
+        ipa: "mʌ paːluŋɡo kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पालुङ्गो", base: "पालुङ्गो", reading: "pāluṅgo" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो पालुङ्गो हो।"
+        reading: "yo pāluṅgo ho."
+        ipa: "jo paːluŋɡo ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पालुङ्गो", base: "पालुङ्गो", reading: "pāluṅgo" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2423"
+    target: "बैगुन"
+    reading: "baigun"
+    ipa: "bʌiɡun"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म बैगुन खान्छु।"
+        reading: "ma baigun khānchu."
+        ipa: "mʌ bʌiɡun kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बैगुन", base: "बैगुन", reading: "baigun" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो बैगुन हो।"
+        reading: "yo baigun ho."
+        ipa: "jo bʌiɡun ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बैगुन", base: "बैगुन", reading: "baigun" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2424"
+    target: "मकै"
+    reading: "makai"
+    ipa: "mʌkʌi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म मकै खान्छु।"
+        reading: "ma makai khānchu."
+        ipa: "mʌ mʌkʌi kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "मकै", base: "मकै", reading: "makai" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो मकै हो।"
+        reading: "yo makai ho."
+        ipa: "jo mʌkʌi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मकै", base: "मकै", reading: "makai" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2425"
+    target: "नुन"
+    reading: "nun"
+    ipa: "nun"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो नुन हो।"
+        reading: "yo nun ho."
+        ipa: "jo nun ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "नुन", base: "नुन", reading: "nun" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2426"
+    target: "चिनी"
+    reading: "cinī"
+    ipa: "t͡sini"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चिनी हो।"
+        reading: "yo cinī ho."
+        ipa: "jo t͡sini ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चिनी", base: "चिनी", reading: "cinī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2427"
+    target: "तेल"
+    reading: "tel"
+    ipa: "t̪el"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो तेल हो।"
+        reading: "yo tel ho."
+        ipa: "jo t̪el ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "तेल", base: "तेल", reading: "tel" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2428"
+    target: "पिठो"
+    reading: "piṭho"
+    ipa: "piʈʰo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो पिठो हो।"
+        reading: "yo piṭho ho."
+        ipa: "jo piʈʰo ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पिठो", base: "पिठो", reading: "piṭho" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2429"
+    target: "कफी"
+    reading: "kaphī"
+    ipa: "kʌpʰi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म कफी पिउँछु।"
+        reading: "ma kaphī piũchu."
+        ipa: "mʌ kʌpʰi piũt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "कफी", base: "कफी", reading: "kaphī" }
+          - { word: "पिउँछु", base: "पिउनु", reading: "piunu" }
+      - target: "यो कफी हो।"
+        reading: "yo kaphī ho."
+        ipa: "jo kʌpʰi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कफी", base: "कफी", reading: "kaphī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2430"
+    target: "रक्सी"
+    reading: "raksī"
+    ipa: "rʌksi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो रक्सी हो।"
+        reading: "yo raksī ho."
+        ipa: "jo rʌksi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "रक्सी", base: "रक्सी", reading: "raksī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2431"
+    target: "बियर"
+    reading: "biyar"
+    ipa: "bijʌr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बियर हो।"
+        reading: "yo biyar ho."
+        ipa: "jo bijʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बियर", base: "बियर", reading: "biyar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2432"
+    target: "मम"
+    reading: "mam"
+    ipa: "mʌm"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म मम खान्छु।"
+        reading: "ma mam khānchu."
+        ipa: "mʌ mʌm kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "मम", base: "मम", reading: "mam" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो मम हो।"
+        reading: "yo mam ho."
+        ipa: "jo mʌm ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मम", base: "मम", reading: "mam" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2433"
+    target: "खाजा"
+    reading: "khājā"
+    ipa: "kʰaːd͡zaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म खाजा खान्छु।"
+        reading: "ma khājā khānchu."
+        ipa: "mʌ kʰaːd͡zaː kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "खाजा", base: "खाजा", reading: "khājā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो खाजा हो।"
+        reading: "yo khājā ho."
+        ipa: "jo kʰaːd͡zaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाजा", base: "खाजा", reading: "khājā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2434"
+    target: "चाउचाउ"
+    reading: "cāucāu"
+    ipa: "t͡saːut͡saːu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म चाउचाउ खान्छु।"
+        reading: "ma cāucāu khānchu."
+        ipa: "mʌ t͡saːut͡saːu kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "चाउचाउ", base: "चाउचाउ", reading: "cāucāu" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो चाउचाउ हो।"
+        reading: "yo cāucāu ho."
+        ipa: "jo t͡saːut͡saːu ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चाउचाउ", base: "चाउचाउ", reading: "cāucāu" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2435"
+    target: "चिउरा"
+    reading: "ciurā"
+    ipa: "t͡siuraː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म चिउरा खान्छु।"
+        reading: "ma ciurā khānchu."
+        ipa: "mʌ t͡siuraː kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "चिउरा", base: "चिउरा", reading: "ciurā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो चिउरा हो।"
+        reading: "yo ciurā ho."
+        ipa: "jo t͡siuraː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चिउरा", base: "चिउरा", reading: "ciurā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2436"
+    target: "ढिँडो"
+    reading: "ḍhĩḍo"
+    ipa: "ɖʱĩɖo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो ढिँडो हो।"
+        reading: "yo ḍhĩḍo ho."
+        ipa: "jo ɖʱĩɖo ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "ढिँडो", base: "ढिँडो", reading: "ḍhĩḍo" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2437"
+    target: "खीर"
+    reading: "khīr"
+    ipa: "kʰir"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म खीर खान्छु।"
+        reading: "ma khīr khānchu."
+        ipa: "mʌ kʰir kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "खीर", base: "खीर", reading: "khīr" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो खीर हो।"
+        reading: "yo khīr ho."
+        ipa: "jo kʰir ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खीर", base: "खीर", reading: "khīr" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2438"
+    target: "जलेबी"
+    reading: "jalebī"
+    ipa: "d͡zʌlebi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म जलेबी खान्छु।"
+        reading: "ma jalebī khānchu."
+        ipa: "mʌ d͡zʌlebi kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "जलेबी", base: "जलेबी", reading: "jalebī" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो जलेबी हो।"
+        reading: "yo jalebī ho."
+        ipa: "jo d͡zʌlebi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "जलेबी", base: "जलेबी", reading: "jalebī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2439"
+    target: "पकौडा"
+    reading: "pakauḍā"
+    ipa: "pʌkʌuɖaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म पकौडा खान्छु।"
+        reading: "ma pakauḍā khānchu."
+        ipa: "mʌ pʌkʌuɖaː kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "पकौडा", base: "पकौडा", reading: "pakauḍā" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो पकौडा हो।"
+        reading: "yo pakauḍā ho."
+        ipa: "jo pʌkʌuɖaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "पकौडा", base: "पकौडा", reading: "pakauḍā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2440"
+    target: "अचार"
+    reading: "acār"
+    ipa: "ʌt͡saːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो अचार हो।"
+        reading: "yo acār ho."
+        ipa: "jo ʌt͡saːr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अचार", base: "अचार", reading: "acār" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2441"
+    target: "चाट"
+    reading: "cāṭ"
+    ipa: "t͡saːʈ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म चाट खान्छु।"
+        reading: "ma cāṭ khānchu."
+        ipa: "mʌ t͡saːʈ kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "चाट", base: "चाट", reading: "cāṭ" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो चाट हो।"
+        reading: "yo cāṭ ho."
+        ipa: "jo t͡saːʈ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चाट", base: "चाट", reading: "cāṭ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2442"
+    target: "उखु"
+    reading: "ukhu"
+    ipa: "ukʰu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो उखु हो।"
+        reading: "yo ukhu ho."
+        ipa: "jo ukʰu ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "उखु", base: "उखु", reading: "ukhu" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2443"
+    target: "छुर्पी"
+    reading: "churpī"
+    ipa: "t͡sʰurpi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो छुर्पी हो।"
+        reading: "yo churpī ho."
+        ipa: "jo t͡sʰurpi ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "छुर्पी", base: "छुर्पी", reading: "churpī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2444"
+    target: "अदुवा"
+    reading: "aduvā"
+    ipa: "ʌd̪uwaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो अदुवा हो।"
+        reading: "yo aduvā ho."
+        ipa: "jo ʌd̪uwaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अदुवा", base: "अदुवा", reading: "aduvā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2445"
+    target: "अलैंची"
+    reading: "alaiṁcī"
+    ipa: "ʌlʌĩt͡si"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो अलैंची हो।"
+        reading: "yo alaiṁcī ho."
+        ipa: "jo ʌlʌĩt͡si ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "अलैंची", base: "अलैंची", reading: "alaiṁcī" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2446"
+    target: "ल्वाङ"
+    reading: "lvāṅ"
+    ipa: "lwaːŋ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो ल्वाङ हो।"
+        reading: "yo lvāṅ ho."
+        ipa: "jo lwaːŋ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "ल्वाङ", base: "ल्वाङ", reading: "lvāṅ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2447"
+    target: "सर्सिउँ"
+    reading: "sarsiũ"
+    ipa: "sʌrsiũ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो सर्सिउँ हो।"
+        reading: "yo sarsiũ ho."
+        ipa: "jo sʌrsiũ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "सर्सिउँ", base: "सर्सिउँ", reading: "sarsiũ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2448"
+    target: "काफल"
+    reading: "kāphal"
+    ipa: "kaːpʰʌl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म काफल खान्छु।"
+        reading: "ma kāphal khānchu."
+        ipa: "mʌ kaːpʰʌl kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "काफल", base: "काफल", reading: "kāphal" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो काफल हो।"
+        reading: "yo kāphal ho."
+        ipa: "jo kaːpʰʌl ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "काफल", base: "काफल", reading: "kāphal" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2449"
+    target: "कटहर"
+    reading: "kaṭahar"
+    ipa: "kʌʈʌɦʌr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म कटहर खान्छु।"
+        reading: "ma kaṭahar khānchu."
+        ipa: "mʌ kʌʈʌɦʌr kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "कटहर", base: "कटहर", reading: "kaṭahar" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो कटहर हो।"
+        reading: "yo kaṭahar ho."
+        ipa: "jo kʌʈʌɦʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "कटहर", base: "कटहर", reading: "kaṭahar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2450"
+    target: "बदाम्"
+    reading: "badām"
+    ipa: "bʌd̪aːm"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म बदाम् खान्छु।"
+        reading: "ma badām khānchu."
+        ipa: "mʌ bʌd̪aːm kʰaːnt͡sʰu"
+        bases:
+          - { word: "म", base: "म", reading: "ma" }
+          - { word: "बदाम्", base: "बदाम्", reading: "badām" }
+          - { word: "खान्छु", base: "खानु", reading: "khānu" }
+      - target: "यो बदाम् हो।"
+        reading: "yo badām ho."
+        ipa: "jo bʌd̪aːm ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बदाम्", base: "बदाम्", reading: "badām" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2451"
+    target: "माँड"
+    reading: "mām̐ḍ"
+    ipa: "mãːɖ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो माँड हो।"
+        reading: "yo mām̐ḍ ho."
+        ipa: "jo mãːɖ ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "माँड", base: "माँड", reading: "mām̐ḍ" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2452"
+    target: "दाना"
+    reading: "dānā"
+    ipa: "d̪aːnaː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो दाना हो।"
+        reading: "yo dānā ho."
+        ipa: "jo d̪aːnaː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "दाना", base: "दाना", reading: "dānā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2453"
+    target: "खानेकुरा"
+    reading: "khānekurā"
+    ipa: "kʰaːnekuraː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खानेकुरा हो।"
+        reading: "yo khānekurā ho."
+        ipa: "jo kʰaːnekuraː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खानेकुरा", base: "खानेकुरा", reading: "khānekurā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2454"
+    target: "सखर"
+    reading: "sakhar"
+    ipa: "sʌkʰʌr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो सखर हो।"
+        reading: "yo sakhar ho."
+        ipa: "jo sʌkʰʌr ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "सखर", base: "सखर", reading: "sakhar" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2455"
+    target: "चम्चा"
+    reading: "camcā"
+    ipa: "t͡sʌmt͡saː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चम्चा हो।"
+        reading: "yo camcā ho."
+        ipa: "jo t͡sʌmt͡saː ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चम्चा", base: "चम्चा", reading: "camcā" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }
+  - id: "ne-2456"
+    target: "चक्कु"
+    reading: "cakku"
+    ipa: "t͡sʌkku"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चक्कु हो।"
+        reading: "yo cakku ho."
+        ipa: "jo t͡sʌkku ɦo"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चक्कु", base: "चक्कु", reading: "cakku" }
+          - { word: "हो", base: "हुनु", reading: "hunu" }

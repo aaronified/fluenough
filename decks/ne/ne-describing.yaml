@@ -1,0 +1,720 @@
+schema: 1
+id: "ne-describing"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ne-1800"
+    target: "नराम्रो"
+    reading: "narāmro"
+    ipa: "nʌraːmro"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर नराम्रो छ।"
+        reading: "yo ghar narāmro cha."
+        ipa: "jo ɡʱʌr nʌraːmro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "नराम्रो", base: "नराम्रो", reading: "narāmro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1801"
+    target: "अच्छा"
+    reading: "acchā"
+    ipa: "ʌt͡st͡sʰaː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना अच्छा छ।"
+        reading: "yo khānā acchā cha."
+        ipa: "jo kʰaːnaː ʌt͡st͡sʰaː t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "अच्छा", base: "अच्छा", reading: "acchā" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1802"
+    target: "सुन्दर"
+    reading: "sundar"
+    ipa: "sund̪ʌr"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर सुन्दर छ।"
+        reading: "yo ghar sundar cha."
+        ipa: "jo ɡʱʌr sund̪ʌr t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "सुन्दर", base: "सुन्दर", reading: "sundar" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+      - target: "त्यो घर सुन्दर छ।"
+        reading: "tyo ghar sundar cha."
+        ipa: "t̪jo ɡʱʌr sund̪ʌr t͡sʰʌ"
+        bases:
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "सुन्दर", base: "सुन्दर", reading: "sundar" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1803"
+    target: "नयाँ"
+    reading: "nayām̐"
+    ipa: "nʌjãː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर नयाँ छ।"
+        reading: "yo ghar nayām̐ cha."
+        ipa: "jo ɡʱʌr nʌjãː t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "नयाँ", base: "नयाँ", reading: "nayām̐" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1804"
+    target: "पुरानो"
+    reading: "purāno"
+    ipa: "puraːno"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "त्यो घर पुरानो छ।"
+        reading: "tyo ghar purāno cha."
+        ipa: "t̪jo ɡʱʌr puraːno t͡sʰʌ"
+        bases:
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "पुरानो", base: "पुरानो", reading: "purāno" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1805"
+    target: "लामो"
+    reading: "lāmo"
+    ipa: "laːmo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर लामो छ।"
+        reading: "yo ghar lāmo cha."
+        ipa: "jo ɡʱʌr laːmo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "लामो", base: "लामो", reading: "lāmo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1806"
+    target: "छोटो"
+    reading: "choṭo"
+    ipa: "t͡sʰoʈo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1807"
+    target: "अग्लो"
+    reading: "aglo"
+    ipa: "ʌɡlo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मान्छे अग्लो छ।"
+        reading: "yo mānche aglo cha."
+        ipa: "jo maːnt͡sʰe ʌɡlo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
+          - { word: "अग्लो", base: "अग्लो", reading: "aglo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1808"
+    target: "होचो"
+    reading: "hoco"
+    ipa: "ɦot͡so"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो मान्छे होचो छ।"
+        reading: "yo mānche hoco cha."
+        ipa: "jo maːnt͡sʰe ɦot͡so t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
+          - { word: "होचो", base: "होचो", reading: "hoco" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1809"
+    target: "मोटो"
+    reading: "moṭo"
+    ipa: "moʈo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो बच्चा मोटो छ।"
+        reading: "yo baccā moṭo cha."
+        ipa: "jo bʌt͡st͡saː moʈo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
+          - { word: "मोटो", base: "मोटो", reading: "moṭo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1810"
+    target: "हलुको"
+    reading: "haluko"
+    ipa: "ɦʌluko"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1811"
+    target: "तातो"
+    reading: "tāto"
+    ipa: "t̪aːt̪o"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "पानी तातो छ।"
+        reading: "pānī tāto cha."
+        ipa: "paːni t̪aːt̪o t͡sʰʌ"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "तातो", base: "तातो", reading: "tāto" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+      - target: "चिया तातो छ।"
+        reading: "ciyā tāto cha."
+        ipa: "t͡sijaː t̪aːt̪o t͡sʰʌ"
+        bases:
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "तातो", base: "तातो", reading: "tāto" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1812"
+    target: "चिसो"
+    reading: "ciso"
+    ipa: "t͡siso"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "पानी चिसो छ।"
+        reading: "pānī ciso cha."
+        ipa: "paːni t͡siso t͡sʰʌ"
+        bases:
+          - { word: "पानी", base: "पानी", reading: "pānī" }
+          - { word: "चिसो", base: "चिसो", reading: "ciso" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+      - target: "चिया चिसो छ।"
+        reading: "ciyā ciso cha."
+        ipa: "t͡sijaː t͡siso t͡sʰʌ"
+        bases:
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "चिसो", base: "चिसो", reading: "ciso" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1813"
+    target: "मिठो"
+    reading: "miṭho"
+    ipa: "miʈʰo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चिया मिठो छ।"
+        reading: "yo ciyā miṭho cha."
+        ipa: "jo t͡sijaː miʈʰo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "मिठो", base: "मिठो", reading: "miṭho" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+      - target: "यो खाना मिठो छ।"
+        reading: "yo khānā miṭho cha."
+        ipa: "jo kʰaːnaː miʈʰo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "मिठो", base: "मिठो", reading: "miṭho" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1814"
+    target: "तितो"
+    reading: "tito"
+    ipa: "t̪it̪o"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चिया तितो छ।"
+        reading: "yo ciyā tito cha."
+        ipa: "jo t͡sijaː t̪it̪o t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "तितो", base: "तितो", reading: "tito" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1815"
+    target: "अमिलो"
+    reading: "amilo"
+    ipa: "ʌmilo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना अमिलो छ।"
+        reading: "yo khānā amilo cha."
+        ipa: "jo kʰaːnaː ʌmilo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "अमिलो", base: "अमिलो", reading: "amilo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1816"
+    target: "पिरो"
+    reading: "piro"
+    ipa: "piro"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना पिरो छ।"
+        reading: "yo khānā piro cha."
+        ipa: "jo kʰaːnaː piro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "पिरो", base: "पिरो", reading: "piro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1817"
+    target: "गुलियो"
+    reading: "guliyo"
+    ipa: "ɡulijo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो चिया गुलियो छ।"
+        reading: "yo ciyā guliyo cha."
+        ipa: "jo t͡sijaː ɡulijo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "चिया", base: "चिया", reading: "ciyā" }
+          - { word: "गुलियो", base: "गुलियो", reading: "guliyo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1818"
+    target: "मैलो"
+    reading: "mailo"
+    ipa: "mʌilo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "त्यो घर मैलो छ।"
+        reading: "tyo ghar mailo cha."
+        ipa: "t̪jo ɡʱʌr mʌilo t͡sʰʌ"
+        bases:
+          - { word: "त्यो", base: "त्यो", reading: "tyo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "मैलो", base: "मैलो", reading: "mailo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1819"
+    target: "सजिलो"
+    reading: "sajilo"
+    ipa: "sʌd͡zilo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1820"
+    target: "गाह्रो"
+    reading: "gāhro"
+    ipa: "ɡaːɦro"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1821"
+    target: "खुसी"
+    reading: "khusī"
+    ipa: "kʰusi"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "बच्चा खुसी छ।"
+        reading: "baccā khusī cha."
+        ipa: "bʌt͡st͡saː kʰusi t͡sʰʌ"
+        bases:
+          - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
+          - { word: "खुसी", base: "खुसी", reading: "khusī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+      - target: "मान्छे खुसी छ।"
+        reading: "mānche khusī cha."
+        ipa: "maːnt͡sʰe kʰusi t͡sʰʌ"
+        bases:
+          - { word: "मान्छे", base: "मान्छे", reading: "mānche" }
+          - { word: "खुसी", base: "खुसी", reading: "khusī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1822"
+    target: "दुखी"
+    reading: "dukhī"
+    ipa: "d̪ukʰi"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "बच्चा दुखी छ।"
+        reading: "baccā dukhī cha."
+        ipa: "bʌt͡st͡saː d̪ukʰi t͡sʰʌ"
+        bases:
+          - { word: "बच्चा", base: "बच्चा", reading: "baccā" }
+          - { word: "दुखी", base: "दुखी", reading: "dukhī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1823"
+    target: "महँगो"
+    reading: "maham̐go"
+    ipa: "mʌɦʌ̃ɡo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना महँगो छ।"
+        reading: "yo khānā maham̐go cha."
+        ipa: "jo kʰaːnaː mʌɦʌ̃ɡo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "महँगो", base: "महँगो", reading: "maham̐go" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1824"
+    target: "सस्तो"
+    reading: "sasto"
+    ipa: "sʌst̪o"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना सस्तो छ।"
+        reading: "yo khānā sasto cha."
+        ipa: "jo kʰaːnaː sʌst̪o t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "सस्तो", base: "सस्तो", reading: "sasto" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1825"
+    target: "खुला"
+    reading: "khulā"
+    ipa: "kʰulaː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर खुला छ।"
+        reading: "ghar khulā cha."
+        ipa: "ɡʱʌr kʰulaː t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "खुला", base: "खुला", reading: "khulā" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1826"
+    target: "बन्द"
+    reading: "banda"
+    ipa: "bʌnd̪ʌ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर बन्द छ।"
+        reading: "ghar banda cha."
+        ipa: "ɡʱʌr bʌnd̪ʌ t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "बन्द", base: "बन्द", reading: "banda" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1827"
+    target: "सेतो"
+    reading: "seto"
+    ipa: "set̪o"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर सेतो छ।"
+        reading: "yo ghar seto cha."
+        ipa: "jo ɡʱʌr set̪o t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "सेतो", base: "सेतो", reading: "seto" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1828"
+    target: "कालो"
+    reading: "kālo"
+    ipa: "kaːlo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर कालो छ।"
+        reading: "yo ghar kālo cha."
+        ipa: "jo ɡʱʌr kaːlo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "कालो", base: "कालो", reading: "kālo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1829"
+    target: "रातो"
+    reading: "rāto"
+    ipa: "raːt̪o"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर रातो छ।"
+        reading: "yo ghar rāto cha."
+        ipa: "jo ɡʱʌr raːt̪o t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "रातो", base: "रातो", reading: "rāto" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1830"
+    target: "निलो"
+    reading: "nilo"
+    ipa: "nilo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर निलो छ।"
+        reading: "yo ghar nilo cha."
+        ipa: "jo ɡʱʌr nilo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "निलो", base: "निलो", reading: "nilo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1831"
+    target: "हरियो"
+    reading: "hariyo"
+    ipa: "ɦʌrijo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर हरियो छ।"
+        reading: "yo ghar hariyo cha."
+        ipa: "jo ɡʱʌr ɦʌrijo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "हरियो", base: "हरियो", reading: "hariyo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1832"
+    target: "पहेँलो"
+    reading: "pahẽlo"
+    ipa: "pʌɦẽlo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर पहेँलो छ।"
+        reading: "yo ghar pahẽlo cha."
+        ipa: "jo ɡʱʌr pʌɦẽlo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "पहेँलो", base: "पहेँलो", reading: "pahẽlo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1833"
+    target: "खैरो"
+    reading: "khairo"
+    ipa: "kʰʌiro"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर खैरो छ।"
+        reading: "yo ghar khairo cha."
+        ipa: "jo ɡʱʌr kʰʌiro t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "खैरो", base: "खैरो", reading: "khairo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1834"
+    target: "गुलाबी"
+    reading: "gulābī"
+    ipa: "ɡulaːbi"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो घर गुलाबी छ।"
+        reading: "yo ghar gulābī cha."
+        ipa: "jo ɡʱʌr ɡulaːbi t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "गुलाबी", base: "गुलाबी", reading: "gulābī" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1835"
+    target: "सुक्खा"
+    reading: "sukkhā"
+    ipa: "sukkʰaː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1836"
+    target: "गीलो"
+    reading: "gīlo"
+    ipa: "ɡilo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "भुइँ गीलो छ।"
+        reading: "bhuĩ gīlo cha."
+        ipa: "bʱuĩ ɡilo t͡sʰʌ"
+        bases:
+          - { word: "भुइँ", base: "भुइँ", reading: "bhuĩ" }
+          - { word: "गीलो", base: "गीलो", reading: "gīlo" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1837"
+    target: "तिखो"
+    reading: "tikho"
+    ipa: "t̪ikʰo"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना तिखो छ।"
+        reading: "yo khānā tikho cha."
+        ipa: "jo kʰaːnaː t̪ikʰo t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "तिखो", base: "तिखो", reading: "tikho" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1838"
+    target: "खराब"
+    reading: "kharāb"
+    ipa: "kʰʌraːb"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "यो खाना खराब छ।"
+        reading: "yo khānā kharāb cha."
+        ipa: "jo kʰaːnaː kʰʌraːb t͡sʰʌ"
+        bases:
+          - { word: "यो", base: "यो", reading: "yo" }
+          - { word: "खाना", base: "खाना", reading: "khānā" }
+          - { word: "खराब", base: "खराब", reading: "kharāb" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1839"
+    target: "शान्त"
+    reading: "śānta"
+    ipa: "saːnt̪ʌ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर शान्त छ।"
+        reading: "ghar śānta cha."
+        ipa: "ɡʱʌr saːnt̪ʌ t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "शान्त", base: "शान्त", reading: "śānta" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1840"
+    target: "साँचो"
+    reading: "sām̐co"
+    ipa: "sãːt͡so"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples: []
+  - id: "ne-1841"
+    target: "अँध्यारो"
+    reading: "ãdhyāro"
+    ipa: "ʌ̃d̪ʱjaːro"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर अँध्यारो छ।"
+        reading: "ghar ãdhyāro cha."
+        ipa: "ɡʱʌr ʌ̃d̪ʱjaːro t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "अँध्यारो", base: "अँध्यारो", reading: "ãdhyāro" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
+  - id: "ne-1842"
+    target: "न्यानो"
+    reading: "nyāno"
+    ipa: "njaːno"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर न्यानो छ।"
+        reading: "ghar nyāno cha."
+        ipa: "ɡʱʌr njaːno t͡sʰʌ"
+        bases:
+          - { word: "घर", base: "घर", reading: "ghar" }
+          - { word: "न्यानो", base: "न्यानो", reading: "nyāno" }
+          - { word: "छ", base: "हुनु", reading: "hunu" }
