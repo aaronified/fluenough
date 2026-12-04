@@ -73,15 +73,19 @@ filters:
   # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
   # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
   # and the source's raw tags are judged like its tags. Two tags are added to
-  # Spanish's set because the Polish extract uses them: `Middle` (the tag pair
+  # Spanish's set because the Polish extract uses them (written in lower case: the
+  # converter lower-cases the source's tags before comparing): `middle` (the tag pair
   # `Middle` `Polish` marks a sense that belongs to Middle Polish, the language
   # of 1500 to 1800, 3,500 senses such as `adamant` "diamond" or `bot` "Middle
   # Polish form of but") and `dialectal` (regional senses such as the Łowicz
   # ones: `pies` "support of a loom's toothed wheel"). A learner of modern
-  # Polish is not taught either.
+  # Polish is not taught either. `middle` also matches the words of a few other
+  # tags (`Middle-Ages` on `pauper`, `with się or in Middle Polish` on `rozmówić`
+  # and `domawiać`): about five valid senses are lost; a config cannot tell them
+  # from the tag pair.
   drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
-                    "misspelling", "nonstandard", "Middle", "dialectal"]
+                    "misspelling", "nonstandard", "middle", "dialectal"]
   # A form row with any of these tags is dropped. Spanish's table markers. The
   # Polish extract does not tag its periphrastic rows, so they are cut by
   # `form_strip` below instead. `error-unrecognized-form` (a valid form the
