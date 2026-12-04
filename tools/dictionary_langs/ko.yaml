@@ -70,7 +70,7 @@ filters:
                     "misspelling", "nonstandard"]
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical",
-                   "McCune-Reischauer", "Yale", "revised", "eumhun", "hangeul"]
+                   "mccune-reischauer", "yale", "revised", "eumhun", "hangeul"]
   # Korean's conjugation tables carry romanisations (Revised, McCune-Reischauer,
   # Yale) and the `hanja` rows: a form with a letter outside Hangul is dropped
   # from the forms table, so no romanised form is kept (owner, 2026-12-04).
@@ -123,12 +123,12 @@ examples:
        "^튀기", "^틀딱", "^한남", "^김치녀", "^된장녀", "^맘충", "^벙어리",
        "^절름발이", "^앉은뱅이", "^꼽추", "^문둥이", "^후레", "^호로",
        "^자살", "^자해", "^투신", "^목매", "^목맨", "^교수형", "^교수대", "^교살",
-       "^tatoeba"]
+       "^잡놈", "^tatoeba", "[a-z]"]
   # Regular expressions searched in the whole sentence: self-harm and hanging
   # phrases whose words are all ordinary (ending one's life, hanging oneself,
   # strangling, beheading).
   block_phrases:
-      ["목을 매", "목 매", "스스로 목숨", "목숨을 끊", "목숨을 버리", "극단적(?:인)? 선택",
+      ["에로 ?영화", "미친 ?놈", "미친 ?년", "요 새끼", "죽여 ?줘", "목을 매", "목 매", "스스로 목숨", "목숨을 끊", "목숨을 버리", "극단적(?:인)? 선택",
        "죽고 싶", "죽어 ?버리", "목을 졸", "목 졸", "목을 베", "목을 자르", "목이 잘",
        "목을 치"]
   # Bare domains under these top-level domains are links, besides the generic ones.
@@ -170,13 +170,15 @@ checks:
   - {query: "먹습니다", id: "먹다#verb", via: "f"}
   - {query: "school", id: "학교#noun", via: "g"}
   - {query: "eat", id: "먹다#verb", via: "g"}
-# Korean dictionary order is by syllable (initial, vowel, final), but a letter
-# here must be a code point the sort can find in a composed syllable: the sort
-# splits an unlisted character into its NFD parts and takes the first as the
-# letter, so the alphabet is the 19 initial consonants as conjoining jamo
-# (U+1100 to U+1112, order: ㄱ ㄲ ㄴ ㄷ ㄸ ㄹ ㅁ ㅂ ㅃ ㅅ ㅆ ㅇ ㅈ ㅉ ㅊ ㅋ ㅌ ㅍ ㅎ).
-# The vowel and the final of each syllable sort as marks (secondary key).
+# The headwords sort by their NFC code points (`sort` below), which is true
+# syllable order for precomposed Hangul. The jump letters are the 19 initial
+# consonants as conjoining jamo (U+1100 to U+1112, in order: ㄱ ㄲ ㄴ ㄷ ㄸ ㄹ ㅁ ㅂ
+# ㅃ ㅅ ㅆ ㅇ ㅈ ㅉ ㅊ ㅋ ㅌ ㅍ ㅎ), which is also their code point order.
 collation:
+  # `codepoint-nfc`: the headwords are in order by the code points of their NFC
+  # text, which for precomposed Hangul is true syllable order (initial, vowel,
+  # final). The jump letters still come from `alphabet`.
+  sort: "codepoint-nfc"
   alphabet: ["ᄀ", "ᄁ", "ᄂ", "ᄃ", "ᄄ", "ᄅ",
              "ᄆ", "ᄇ", "ᄈ", "ᄉ", "ᄊ", "ᄋ",
              "ᄌ", "ᄍ", "ᄎ", "ᄏ", "ᄐ", "ᄑ",
