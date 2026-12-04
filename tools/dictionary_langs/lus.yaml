@@ -1,0 +1,146 @@
+# The Mizo dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "lus"
+name: "Mizo"
+# Mizo's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it (with the tone marks â ê î ô û and the letter ṭ).
+# A headword with a letter outside it is skipped and listed. No other-script
+# spelling exists for Mizo in the source, so `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. The Mizo extract is tiny (about 780 entries, 0.8 MB).
+# Tatoeba has no Mizo export (the per-language download answers 404, checked
+# 2026-12-04), so there is no `tatoeba` source and no `examples.tatoeba`: the only
+# examples are the ones Wiktionary gives its senses (87 in the extract).
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Mizo"
+    url: "https://kaikki.org/dictionary/Mizo/kaikki.org-dictionary-Mizo.jsonl"
+    lang_code: "lus"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Mizo"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Left out:
+  # `name` (proper nouns), `prefix`, `suffix`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    num: "num"
+    particle: "part"
+    conj: "conj"
+  # Spanish's safety set. The Mizo extract carries no vulgar, offensive or
+  # similar sense tag at all (sense tags it uses: morpheme, form-of, animate,
+  # transitive, ergative, oblique, clitic, alt-of, alternative, ...), so none of
+  # these fires today; they stay for a later extract. Sense tags are lower case.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # Spanish's table markers. The Mizo forms rows are tagged stem, singular,
+  # plural, oblique, ergative, accusative, pronominal, inanimate, alternative and
+  # canonical: these are real forms and are kept; only `canonical` (the
+  # headword again) goes, as in the other configs.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  # A verb's stem II row is written with its stem number (`II thah`, `II rin`):
+  # the number is cut and the form (`thah`) stays.
+  form_strip:
+    - "^I{1,3} "
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# The only examples are Wiktionary's own (87 in the extract, many of them
+# newspaper headlines with an English translation). Kept out of every example,
+# in the sentence and in its English translation (tools/dictionary_lib.py
+# `Blocker`; the translation side uses tools/dictionary_block_en.yaml): sexual
+# and explicit terms, slurs, obscenities, rape, suicide, hanging, drowning
+# oneself, the word Tatoeba, e-mail addresses, links, and more than
+# `max_digits` digits. Whole words after lower-casing and removing accents.
+#
+# HONEST NOTE: I (a non-native pipeline agent) cannot vouch for any native Mizo
+# obscenity, slur or sexual word, so none is listed. What is listed is only what
+# the source itself shows or what is certain:
+#  * `inthat` (in- reciprocal and reflexive + that "to kill"; Wiktionary glosses it
+#    "to kill oneself; commit suicide") with its stem II `inthah` and `-na` noun;
+#  * English words, which Mizo text uses freely (sex, sexual, porn, condom, rape,
+#    rapist): whole-word, so `scrape` is not hit.
+# Left out on purpose and for a native reviewer to add if they are sure:
+#  `hmeithai` (believed "prostitute"; not in the extract and not vouched),
+#  `inkap hlum` (shot oneself dead, but `inkap` alone is also "shoot each
+#  other"), `inkap` itself, `hlum` (killed), `that` ("to kill", ordinary),
+#  `thi` (die), any word for rape, genitals, intercourse, slurs or hanging
+#  or drowning oneself (not known with certainty). Mizo's circumflexes and
+#  accents are kept by folding (`strip_marks` is false), so the `inthat` patterns
+#  allow an a with a tone mark.
+examples:
+  max_digits: 4
+  block_words:
+      ["sex", "sexy", "sexual", "sexually", "porn", "porno", "pornography",
+       "condom", "condoms", "rape", "raped", "rapist", "rapists", "raping",
+       "inthat", "inthah", "inthatna", "tatoeba"]
+  block_patterns:
+      ["^inth[aâáà]t", "^inth[aâáà]h", "^sexual", "^pornog", "^tatoeba"]
+  # Whole-sentence phrases: none known with certainty for Mizo (see above).
+  block_phrases: []
+  link_tlds: ["in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+# No IPA: tools/transcribe.py has no Mizo (`lus`) engine and there is no
+# decks/lus/lus-phonetics.yaml, so engines.ipa is omitted (reported). The Latin
+# headword is its own reading, so `reading` is false (owner, 2026-12-04).
+engines:
+  reading: false
+  variety: "Mizo (Lushai), Aizawl standard written form, as Wiktionary spells it (tone marks as written)"
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "ṭawng", id: "ṭawng#noun", via: "h"}
+  - {query: "tawng", id: "tawng#verb", via: "h"}
+  - {query: "ṭha", id: "ṭha#adj", via: "h"}
+  - {query: "sâm", id: "sâm#verb", via: "h"}
+  - {query: "sam", id: "sam#noun", via: "h"}
+  - {query: "tǔi", id: "tǔi#noun", via: "h"}
+  - {query: "vàng", id: "vang#noun", via: "f"}
+  - {query: "thah", id: "that#verb", via: "f"}
+  - {query: "child", id: "fa#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # The Mizo alphabet in order, in NFC: the digraphs aw, ch and ng are letters
+  # of their own (a longer unit beats its letters), and ṭ (t with dot below,
+  # U+1E6D) follows t. The tone marks â ê î ô û are marks on vowels, not letters
+  # (NFKD splits them), so â sorts under a. `ṭh` is left out: it sorts under ṭ.
+  alphabet: ["a", "aw", "b", "ch", "d", "e", "f", "g", "ng", "h", "i", "j", "k",
+             "l", "m", "n", "o", "p", "r", "s", "t", "ṭ", "u", "v", "z"]
+search:
+  # Tone marks tell words apart (extract: `um`/`ûm`, `sam`/`sâm`/`sǎm`, `tui`/`tǔi`,
+  # `tan`/`ṭan`, `in`/`în`, `kang`/`kâng`, `thing`/`thîng`: about 40 pairs), so
+  # they stay in the key, as for Tamil: a search for `sâm` does not find `sam`.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
