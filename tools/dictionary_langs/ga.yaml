@@ -1,0 +1,211 @@
+# The Irish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "ga"
+name: "Irish"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Irish"
+    url: "https://kaikki.org/dictionary/Irish/kaikki.org-dictionary-Irish.jsonl"
+    lang_code: "ga"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Irish"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "gle"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Proper
+  # nouns (`name`), `prefix`, `suffix`, `interfix` and `character` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # A sense with any of these tags is dropped. `abbreviation` is NOT dropped:
+  # Wiktionary tags the eclipsed-form redirects (`bhfuil`, `bhfuilim`: 1254 senses
+  # "eclipsed form of ...") `abbreviation`, so dropping it would lose the
+  # mutated forms learners meet; the cost of keeping it is a few true
+  # abbreviations (`Br.`, `.i.`: 29 senses) that become form rows of their base word.
+  # `initialism` is dropped (4 senses: `TD`, `BCE`...). Kept: the dialect tags
+  # (Munster, Ulster, Connacht, Cois-Fharraige, Galway ...) and `dialectal`,
+  # `literary`, `historical`, `dated`, `uncommon`, `contraction`.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "initialism"]
+  # A form row with any of these tags is dropped. Irish forms tables hold
+  # mutated forms as rows (`n-ab` tagged eclipsis, `an t-athair`, `na haithreacha`,
+  # `don bhean`): they are kept, hyphens and all, and a bare `-` placeholder
+  # (no mutation) is dropped by the converter. `error-unrecognized-form` is kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "nonstandard", "proscribed", "abbreviation", "initialism", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical", "pronunciation-spelling"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml). Words are whole words after
+  # lower-casing and removing the fada (so `éigniú` is `eigniu`), split at hyphens
+  # and apostrophes (`n-eigniu` is `n`, `eigniu`). The initial mutations are not
+  # folded, so a word that is mutated in running text needs its own pattern
+  # (`bhod`, `mbod`, `chac`, `gcac`).
+  max_digits: 4
+  # Left out as ambiguous (everyday senses): `gleas` (device, also vulgar),
+  # `foc` is blocked but `focail` is the plural of `focal` (words) and never is;
+  # `feis` (festival, also coitus), `diul` (suck), `cumasc` (mixture), `seideog`,
+  # `clais` (ditch), `coinin` (rabbit), `cloch`, `mama`, `pit`, `caid`, `tonn`/`toin`
+  # (bottom), `mun`, `fual`, `gearran` (gelding, also a slur), `cigire` (inspector),
+  # `bodach` (old man), `bligeard`, `tinceir` (traveller, tinker), `cuplail` (also
+  # coupling), `suiri` (courtship), `glacaireacht` (masturbation, also handling),
+  # `eignigh` (rape, also force/compel), `fuadach` (abduction, rape), `rosta` (wrist, but
+  # `rosta` is also folded `rosta` roast), `cuisle` (pulse), `anas`/`athan` (anus, rare),
+  # `silne`/`seamhan` (semen, rare), `magairle` (testicle, rare), `bean choiteann` and
+  # `bean sraide` (prostitute, literally common/street woman), `ainmhian` (passion),
+  # `anghra` (eroticism, ordinary deep love), `colla`-words (`collaiste` is college),
+  # `crochadh`/`crochta` alone (hanging, hung), `bas`, `ba`/`baigh`/`bathadh`
+  # (drown, ordinary), `gnéas` is blocked although it also means gender/kind (examples
+  # only; Spanish blocks `sexo` alike).
+  block_words:
+      ["gneas", "gneasach", "gneasacht", "gneis", "collai", "collaiocht", "collaiochta",
+       "bod", "bhod", "mbod", "peineas", "faighin", "druis", "druisiuil", "druisiulacht",
+       "druth", "druthlann", "striapach", "striapaigh", "striapachas", "striopach",
+       "striopachas", "meirdreach", "meirdrigh", "meirdreacha",
+       "feisigh", "foc", "breast", "bitseach", "bhitseach", "cac", "chac", "gcac", "broim", "bromaire",
+       "bastard", "gobshite", "fuck", "fucking", "shit", "cunt", "nigger", "faggot", "whore",
+       "slut", "bitch", "wanker",
+       "eigniu", "eigniuithe", "eigneoir", "eigneoiri", "feinmharu", "feinmharfoir",
+       "coiscin", "coiscini", "coiscinin", "tatoeba"]
+  block_patterns:
+      ["^gneas", "^gneis", "^pornagraf", "^porn", "^earot", "^masturb", "^peidifil", "^speirm",
+       "^feinmhar", "^eigniu", "^eigneoir", "^coiscin", "^coiscin", "^(bh|mb)od$", "^(ch|gc)ac$",
+       "^(bh|mb)itseach", "^(fh|bhf)aighin", "^(ph|bp)eineas", "^(ph|bp)ornagraf", "^(ch|gc)oiscin",
+       "^(bh|mb)roim", "^(sh|ts)triapach", "^druth", "^tatoeba", "^suicid", "^incest"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary. A reflexive `fein` (self) within
+  # two words of hang, drown, choke, burn or cut; the idiom `lamh ... bhas fein`
+  # (to lay a hand on one's own death); and `caol laimhe` (wrist).
+  block_phrases:
+      ["\\b(chroch|croch|bha\\b|bhaig|bhaith|bhath|thacht|losc|loisc|las|ghearr|ghearradh)\\w*\\W+(\\w+\\W+){0,2}fein\\b",
+       "\\bfein a (bhath|bhaith|bhaig|chroch|thacht|ghearradh|loscadh|lasadh|dhiogha)\\w*",
+       "\\blamh\\w*\\b.{0,30}\\bb(h|m)?as fein\\b",
+       "\\bch?aoi?l (na |mo |do |a |ar )?(laimhe|lamh)\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["ie", "eu", "uk"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many (`para`, `perro`, `madre`, `ir`) is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text (`nombre` the interjection).
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# The reading and IPA come only from the app's own engines, never from the
+# source. `ipa` is tools/transcribe.py's broad IPA for the language (its
+# `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
+# which derives the narrow [ ] form from the broad one (tools/derive_phonetic.py).
+# An engine that gives nothing leaves the field out and the report lists the
+# entry.
+engines:
+  # No Irish engine in tools/transcribe.py (ga is not in its BLOCKS) and no
+  # decks/ga phonetics rules: no IPA is shipped. Irish spelling needs a
+  # dialect-aware engine (broad/slender consonants, lenition, vowel length); a
+  # guess would be wrong.
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py): the
+# query, the entry id it must find, and how (headword `h`, a form of it `f`,
+# an English gloss `g`).
+checks:
+  - {query: "teach", id: "teach#noun", via: "h"}
+  - {query: "bean", id: "bean#noun", via: "h"}
+  - {query: "athair", id: "athair#noun", via: "h"}
+  - {query: "mná", id: "bean#noun", via: "f"}
+  - {query: "bhean", id: "bean#noun", via: "f"}
+  - {query: "bhfuil", id: "fuil#noun", via: "f"}
+  - {query: "tá", id: "bí#verb", via: "f"}
+  - {query: "sean", id: "sean#adj", via: "h"}
+  - {query: "Séan", id: "séan#noun", via: "h"}
+  - {query: "woman", id: "bean#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Primary letters in order; a longer unit wins; accents are secondary.
+  # Irish: the traditional alphabet has 18 letters (a b c d e f g h i l m n o p r
+  # s t u); the fada vowels (á é í ó ú) are the same letters with a mark, so
+  # they are secondary. The other letters of a to z are listed for loanwords.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Irish: the fada folds (`sean` and `seán` and `séan` share a key; the entries
+  # stay distinct by headword), so a keyboard without fadas finds the word.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
