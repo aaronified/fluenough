@@ -1,0 +1,128 @@
+# Unit 2 grammar topic sound-differences. Sources read: en.wikipedia.org 'Arabic phonology' and 'Arabic alphabet' (the throat letters ق غ ع ح خ ء and their plain partners; the two th sounds; short against long vowels; the sun and moon letters of the article) and the Wiktionary entries of the words. Every word is a word of the ar-sound-differences deck.
+schema: 1
+id: "ar-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "ق ك"
+      key: "q-k"
+      reading: "qa ka"
+      ipa: "qa ka"
+      forms:
+        "first": "قلب"
+        "second": "كلب"
+      readings:
+        "first": "qalb"
+        "second": "kalb"
+      ipas:
+        "first": "qalb"
+        "second": "kalb"
+    - lemma: "ء ع"
+      key: "hamza-ayn"
+      reading: "ʾa ʿa"
+      ipa: "ʔa ʕa"
+      forms:
+        "first": "أمل"
+        "second": "عمل"
+      readings:
+        "first": "amal"
+        "second": "ʿamal"
+      ipas:
+        "first": "ʔamal"
+        "second": "ʕamal"
+    - lemma: "ه ح"
+      key: "h-hh"
+      reading: "ha ḥa"
+      ipa: "ha ħa"
+      forms:
+        "first": "هل"
+        "second": "حل"
+      readings:
+        "first": "hal"
+        "second": "ḥall"
+      ipas:
+        "first": "hal"
+        "second": "ħall"
+    - lemma: "ث ذ"
+      key: "th-dh"
+      reading: "tha dha"
+      ipa: "θa ða"
+      forms:
+        "first": "ثلج"
+        "second": "ذهب"
+      readings:
+        "first": "thalj"
+        "second": "dhahab"
+      ipas:
+        "first": "θaldʒ"
+        "second": "ðahab"
+    - lemma: "خ ح"
+      key: "kh-hh"
+      reading: "kha ḥa"
+      ipa: "xa ħa"
+      forms:
+        "first": "خبز"
+        "second": "حليب"
+      readings:
+        "first": "khubz"
+        "second": "ḥalīb"
+      ipas:
+        "first": "xubz"
+        "second": "ħaliːb"
+    - lemma: "غ ع"
+      key: "gh-ayn"
+      reading: "gha ʿa"
+      ipa: "ɣa ʕa"
+      forms:
+        "first": "غرفة"
+        "second": "عين"
+      readings:
+        "first": "ghurfa"
+        "second": "ʿayn"
+      ipas:
+        "first": "ɣurfa"
+        "second": "ʕajn"
+    - lemma: "ز ذ"
+      key: "z-dh"
+      reading: "za dha"
+      ipa: "za ða"
+      forms:
+        "first": "زيت"
+        "second": "ذهب"
+      readings:
+        "first": "zayt"
+        "second": "dhahab"
+      ipas:
+        "first": "zajt"
+        "second": "ðahab"
+    - lemma: "ولد والد"
+      key: "short-long"
+      reading: "walad wālid"
+      ipa: "walad waːlid"
+      forms:
+        "first": "ولد"
+        "second": "والد"
+      readings:
+        "first": "walad"
+        "second": "wālid"
+      ipas:
+        "first": "walad"
+        "second": "waːlid"
+    - lemma: "ش ق"
+      key: "sun-moon"
+      reading: "sha qa"
+      ipa: "ʃa qa"
+      forms:
+        "first": "الشمس"
+        "second": "القمر"
+      readings:
+        "first": "ash-shams"
+        "second": "al-qamar"
+      ipas:
+        "first": "ʔaʃʃams"
+        "second": "ʔalqamar"

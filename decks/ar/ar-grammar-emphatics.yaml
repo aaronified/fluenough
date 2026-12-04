@@ -1,0 +1,63 @@
+# Unit 2 grammar topic emphatics. Sources read: en.wikipedia.org 'Arabic phonology' (the emphatic consonants ṣ ḍ ṭ ẓ, their plain partners s d t dh, and the darkening of neighbouring vowels) and the Wiktionary entries of the words. The pairs سيف/صيف and تين/طين differ in the emphatic letter only; درس/ضرس also differ in the vowel; ذهب/ظل is not a minimal pair. Words but ضرس and درس are words of the ar-sound-differences deck.
+schema: 1
+id: "ar-grammar-emphatics"
+part: "core"
+kind: "grammar"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["plain", "emphatic"]
+  entries:
+    - lemma: "س ص"
+      key: "s-sad"
+      reading: "sa ṣa"
+      ipa: "sa sˤa"
+      forms:
+        "plain": "سيف"
+        "emphatic": "صيف"
+      readings:
+        "plain": "sayf"
+        "emphatic": "ṣayf"
+      ipas:
+        "plain": "sajf"
+        "emphatic": "sˤajf"
+    - lemma: "ت ط"
+      key: "t-ta"
+      reading: "ta ṭa"
+      ipa: "ta tˤa"
+      forms:
+        "plain": "تين"
+        "emphatic": "طين"
+      readings:
+        "plain": "tīn"
+        "emphatic": "ṭīn"
+      ipas:
+        "plain": "tiːn"
+        "emphatic": "tˤiːn"
+    - lemma: "د ض"
+      key: "d-dad"
+      reading: "da ḍa"
+      ipa: "da dˤa"
+      forms:
+        "plain": "درس"
+        "emphatic": "ضرس"
+      readings:
+        "plain": "dars"
+        "emphatic": "ḍirs"
+      ipas:
+        "plain": "dars"
+        "emphatic": "dˤirs"
+    - lemma: "ذ ظ"
+      key: "dh-za"
+      reading: "dha ẓa"
+      ipa: "ða ðˤa"
+      forms:
+        "plain": "ذهب"
+        "emphatic": "ظل"
+      readings:
+        "plain": "dhahab"
+        "emphatic": "ẓill"
+      ipas:
+        "plain": "ðahab"
+        "emphatic": "ðˤill"
