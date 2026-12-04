@@ -29,6 +29,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -95,6 +96,50 @@ def _form_tags(tags: object) -> list[str]:
     return sorted({t for t in tags if isinstance(t, str)}) if isinstance(tags, list) else []
 
 
+def _script_rules(cfg: dict) -> list[tuple[str, tuple[str, ...]]]:
+    """`filters.script_forms` as (lower-case tag, script prefixes) pairs."""
+    return [(r["tag"].strip().lower(), tuple(r["scripts"]))
+            for r in cfg["filters"].get("script_forms") or []]
+
+
+def _in_scripts(text: str, scripts: tuple[str, ...]) -> bool:
+    """Every letter of [text] is in one of [scripts]; at least one letter."""
+    letters = 0
+    for c in text:
+        if unicodedata.category(c).startswith("L"):
+            letters += 1
+            name = unicodedata.name(c, "")
+            if not any(name.startswith(x + " ") for x in scripts):
+                return False
+    return letters > 0
+
+
+def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[str]:
+    """The other-script spellings of one record's headword
+    (`filters.script_forms`): the text of every form row that carries a
+    configured tag and is written only in the listed scripts, NFC, in the
+    source's order, without repeats. A row with the tag that fails the script
+    test is dropped and counted. The source's own spelling is kept as given
+    (with or without vowel marks); nothing is transliterated or generated."""
+    rules = _script_rules(cfg)
+    out: list[str] = []
+    if not rules:
+        return out
+    for f in rec.get("forms") or []:
+        tags = {t.lower() for t in f.get("tags") or [] if isinstance(t, str)}
+        form = dl.nfc(f.get("form", "")).strip()
+        for tag, scripts in rules:
+            if tag not in tags:
+                continue
+            if form and _in_scripts(form, scripts):
+                if form != word and form not in out:
+                    out.append(form)
+            elif skips is not None:
+                skips.add(f"script form dropped: not in the scripts listed for tag {tag}", form or "?")
+            break
+    return out
+
+
 def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[list]:
     """The forms table rows of one record: [form, [tags]]."""
     drop = set(cfg["filters"]["drop_form_tags"])
@@ -106,9 +151,13 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     # outside the config's scripts is dropped (table notes and romanisations a
     # source writes in the forms list).
     in_script = bool(cfg["filters"].get("forms_in_script"))
+    routed = {tag for tag, _ in _script_rules(cfg)}
     rows: list[list] = []
     seen = set()
     for f in rec.get("forms") or []:
+        # A row routed to the headword's other-script spellings is not a form.
+        if routed and routed & {t.lower() for t in f.get("tags") or [] if isinstance(t, str)}:
+            continue
         form = dl.nfc(f.get("form", ""))
         for pat in strip:
             form = pat.sub("", form)
@@ -234,6 +283,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             "_gender": set(), "_der": [], "_rel": [], "_ant": []})
         e["s"].extend(senses)
         e["_gender"] |= genders
+        for hf in convert_script_forms(rec, cfg, word, skips):
+            e.setdefault("_hf", [])
+            if hf not in e["_hf"]:
+                e["_hf"].append(hf)
         have = {(f[0], tuple(f[1])) for f in e["fm"]}
         for row in convert_forms(rec, cfg, word, skips):
             if (row[0], tuple(row[1])) not in have:
@@ -270,6 +323,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         e["fm"].append([form, row_tags])
         added += 1
     out: list[dict] = []
+    n_hf_entries = n_hf = n_hf_marks = 0
     for key, e in entries.items():
         # Sensitive: mostly vulgar, slur or derogatory senses, or a headword the
         # blocker would refuse. It keeps its Wiktionary content, no Tatoeba.
@@ -285,6 +339,12 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         e["fm"] = e["fm"][:flt["max_forms"]]
         if not e["fm"]:
             del e["fm"]
+        hf = e.pop("_hf", [])
+        if hf:
+            e["hf"] = hf
+            n_hf_entries += 1
+            n_hf += len(hf)
+            n_hf_marks += sum(1 for x in hf if any(unicodedata.category(c) == "Mn" for c in x))
         ety = " ".join(e.pop("ety"))
         if ety:
             e["ety"] = ety[:flt["etymology_max_chars"] * 2]
@@ -308,6 +368,12 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
              "form_rows_added_from_form_records": added,
              "form_records_already_in_table": already,
              "form_records_unresolved": unresolved}
+    if flt.get("script_forms"):
+        # For native review: the source's spelling is kept as given, so some
+        # other-script spellings carry vowel marks and some do not.
+        stats["other_script_entries"] = n_hf_entries
+        stats["other_script_spellings"] = n_hf
+        stats["other_script_spellings_with_vowel_marks"] = n_hf_marks
     return out, {"stats": stats, "skipped": skips.report()}
 
 
