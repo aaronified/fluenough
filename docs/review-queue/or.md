@@ -264,6 +264,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4003 | work | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
 | or-4003 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4004 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4005 | work | word | Spelled with the final halanta as in the data; the plain spelling without it is also seen and reads differently; confirm which is usual | OR-wave4 | 2026-12-04 |
 | or-4005 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4006 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4007 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
@@ -276,9 +277,11 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4014 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4015 | work | meaning | The data glosses it lord; master; the clerk and the loving address for a child are from the architect's knowledge; confirm | OR-wave4 | 2026-12-04 |
 | or-4015 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4016 | work | word | Spelled with the final halanta as in the data; the plain spelling without it is also seen and reads differently; confirm which is usual | OR-wave4 | 2026-12-04 |
 | or-4016 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4017 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4018 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4019 | work | word | Spelled with the final halanta as in the data; the plain spelling without it is also seen and reads differently; confirm which is usual | OR-wave4 | 2026-12-04 |
 | or-4019 | work | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4020 | work | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
 | or-4020 | work | note | The note says ହଳିଆ works a field for others; confirm the difference from ଚାଷୀ | OR-wave4 | 2026-12-04 |
@@ -298,7 +301,6 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4109 | numbers-big | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4110 | numbers-big | note | A hundred lakh make a crore is standard Indian numbering; confirm the written grouping of the digits | OR-wave4 | 2026-12-04 |
 | or-4110 | numbers-big | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
-| or-4111 | numbers-big | note | The numbers ବାଇଶି, ତେଇଶି and ଚବିଶି named in the note are from the data but not taught; confirm the spelling | OR-wave4 | 2026-12-04 |
 | or-4111 | numbers-big | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4112 | numbers-big | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4113 | numbers-big | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
@@ -325,6 +327,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4215 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4216 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4217 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4218 | food | word | Spelled with the final halanta as in the data; the plain spelling without it is also seen and reads differently; confirm which is usual | OR-wave4 | 2026-12-04 |
 | or-4218 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4219 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4220 | food | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
@@ -358,9 +361,11 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4238 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4239 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4240 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
-| or-4241 | food | note | The note says ହଳଦୀ is the everyday word for turmeric, from the architect's knowledge; confirm | OR-wave4 | 2026-12-04 |
+| or-4241 | food | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
+| or-4241 | food | note | ହଳଦୀ as the everyday word and ହରିଦ୍ରା as the formal word for turmeric are from the architect's knowledge; confirm | OR-wave4 | 2026-12-04 |
 | or-4241 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4242 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4243 | food | word | Spelling ଅଳେଇଚି for cardamom is from the architect's knowledge, no data entry; native speaker to confirm the spelling | OR-wave4 | 2026-12-04 |
 | or-4243 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4244 | food | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
 | or-4244 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
@@ -376,6 +381,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4254 | food | note | The note says cashew is grown in Odisha, from the architect's knowledge; confirm | OR-wave4 | 2026-12-04 |
 | or-4254 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4255 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4256 | food | word | Spelling ପିଜୁଳି with ଳ (the data has no entry); confirm the spelling and that it is the usual word for guava | OR-wave4 | 2026-12-04 |
 | or-4256 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4257 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4258 | food | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
@@ -420,7 +426,9 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4315 | groceries | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
 | or-4315 | groceries | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4316 | groceries | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4400 | market | meaning | Same word as the shopkeeper card, used here for a seller; ବିକ୍ରେତା as the formal word is from the architect's knowledge; confirm | OR-wave4 | 2026-12-04 |
 | or-4400 | market | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
+| or-4401 | market | word | ବେପାରୀ for merchant, with ବ୍ୟବସାୟୀ as the formal word, is from the architect's knowledge; native speaker to confirm | OR-wave4 | 2026-12-04 |
 | or-4401 | market | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4402 | market | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4403 | market | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
@@ -436,7 +444,7 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-4502 | directions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4503 | directions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4504 | directions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
-| or-4505 | directions | word | Not in the Wiktionary data; from the architect's knowledge, native speaker to confirm | OR-wave4 | 2026-12-04 |
+| or-4505 | directions | word | The data spells it ପୂରୁବ; ପୂର୍ବ is the standard spelling and is used here | OR-wave4 | 2026-12-04 |
 | or-4505 | directions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4506 | directions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
 | or-4507 | directions | example | Both examples are composed by the architect, not from a corpus; native speaker to confirm they are natural | OR-wave4 | 2026-12-04 |
@@ -892,15 +900,15 @@ Course-wide and unit-level doubts, in the older table.
 | unit-level | adjectives | Corrected: black is କଳା (retroflex ଳ); କଲା (ଲ) is 'did'. The colour cards and the degrees row use କଳା; confirm the spelling and the notes | OR-wave3 | 2026-12-04 |
 | unit-level | adjectives | Every gradable adjective, colours included, has all four forms; confirm each makes sense. ଗୋଲ, ସିଧା and ଶୁଖିଲା are left out | OR-wave3 | 2026-12-04 |
 | unit-level | all grammar units | The grammar sentences use ଅଛି, ଅଟେ, ନାହିଁ, ନୁହେଁ and ଠାରୁ with inline bases, since no word card teaches them; the be and postposition units teach them as table rows | OR-wave3 | 2026-12-04 |
-| unit-level | needs | Every cell is built by rule from the frame, not from a source: the person with ତେ or କୁ, the thing, ଦରକାର. Check the frame, and ମୁଁ X ଚାହେଁ for want | OR-wave4 | 2026-12-04 |
-| unit-level | nouns | The bare noun after a number or ଅନେକ is from the architect's knowledge, not the data. ଗୋଟିଏ with things and its empty cell for people: confirm | OR-wave4 | 2026-12-04 |
+| unit-level | needs | Every cell is built by rule from the frame, not from a source: the person with ତେ or କୁ, the thing, ଦରକାର. Check the frame, ଚାହେଁ as the plain form, and ମୁଁ X ଚାହୁଁଛି or X ଦରକାର for wanting now | OR-wave4 | 2026-12-04 |
+| unit-level | nouns | The bare noun after a number or ଅନେକ is from the architect's knowledge, not the data. ଗୋଟିଏ with things, and its empty cells for people and for grains and dishes: confirm | OR-wave4 | 2026-12-04 |
 | unit-level | nouns | The male and female pairs include ମଉସା and ମାଉସୀ, ପିଉସା and ପିଉସୀ as pairs; confirm they are natural pairs and that ଛାତ୍ରୀ and ନାତୁଣୀ are usual | OR-wave4 | 2026-12-04 |
-| unit-level | questions | Every cell is built by rule: କେଉଁ and କେତେ before the noun, କେଉଁଠି and କେତେ after it. Check the order, and the empty cells for mass nouns and for people | OR-wave4 | 2026-12-04 |
+| unit-level | questions | Every cell is built by rule: କେଉଁ and କେତେ before the noun, କେଉଁଠି and କେତେ after it. Check the order, and the empty cells for mass nouns and for people; no କେତେ for ସ୍ୱାମୀ, ସ୍ତ୍ରୀ, ମା | OR-wave4 | 2026-12-04 |
 | unit-level | questions | The verb table uses the ତୁମେ form of the present with each question word; confirm the position of କେବେ and କାହିଁକି, and କୁଆଡ଼େ for verbs of going | OR-wave4 | 2026-12-04 |
 | unit-level | likes | Three ways of liking are given: ଭଲ ଲାଗେ, ଭଲ ପାଏ, ପସନ୍ଦ କରେ. Confirm all three are natural, which is most usual, and whether ଭଲ ପାଏ is too strong for food | OR-wave4 | 2026-12-04 |
-| unit-level | likes | In the person table the intimate ମୋତେ and ତୋତେ forms and the polite ଆପଣଙ୍କୁ are from the pronoun table of the earlier unit; confirm the verb agreement of ପାଇବା | OR-wave4 | 2026-12-04 |
+| unit-level | likes | The ସେମାନେ row is labelled they; a respected single person takes ସେ with ଆନ୍ତି. The intimate ମୋତେ and ତୋତେ forms and the polite ଆପଣଙ୍କୁ are from the pronoun table of the earlier unit; confirm the verb agreement of ପାଇବା | OR-wave4 | 2026-12-04 |
 | unit-level | sentences | Every cell is built by rule: place with କୁ or ରେ, ଆଜି before the place, ନାହିଁ after the verb, କି at the end. Check the joining of the endings after ଅଫିସ୍ and ବ୍ୟାଙ୍କ୍ | OR-wave4 | 2026-12-04 |
-| unit-level | continuous | Every cell is built by rule from the stem with ଉଛି or ୁଛି. Check the ତୁ and ଆମେ forms, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା and ଗାଧୋଇବା | OR-wave4 | 2026-12-04 |
+| unit-level | continuous | Every cell is built by rule from the stem with ଉଛି or ୁଛି. Stative verbs such as ଜାଣିବା are left out of the table; confirm. Check ତୁ and ଆମେ, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା and ଗାଧୋଇବା | OR-wave4 | 2026-12-04 |
 | unit-level | continuous | ଖାଉନାହିଁ for I am not eating, with the negative joined, is from the architect's knowledge; confirm it and say whether a separate ନାହିଁ is also usual | OR-wave4 | 2026-12-04 |
 | unit-level | food | The foods and fruits not in the data are from the architect's knowledge; confirm the spelling of ଦହି, ଘିଅ, ଲଙ୍କା, ବାଇଗଣ, ଟମାଟୋ, ମସଲା, ରସଗୋଲା, ଖିରି, ମୁଢ଼ି and ଗୁଡ଼ | OR-wave4 | 2026-12-04 |
 | unit-level | work | ଚାଷୀ, ନର୍ସ and ଛାତ୍ରୀ are not in the data; caste-linked trade names were left out on purpose. Confirm the list is fit for a first course | OR-wave4 | 2026-12-04 |
