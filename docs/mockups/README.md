@@ -18,6 +18,8 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
 
 - `reviewer-ux.html` (`reviewer-ux.md`): the reviewer screens of `wiki/Plan-Reviewer-UX.md`, by exception (a card is fine unless flagged). Open questions are listed in `reviewer-ux.md`.
 
+- `words-tab.html` (`words-tab.md`): the Words tab redrawn to match Decks: a summary card, Decks chips, card rows, an alphabet fast-scroll rail and the entry's "Cards with this word" section. Open questions are listed in `words-tab.md`.
+
 ## Current and approved
 
 Each is the spec for its screen. Don't rewrite one without the owner's

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Words tab, version 2</title>
+<meta name="description" content="The Words tab redrawn to match Decks: a filled search pill, a summary card with progress, one row of filter chips, card rows with part of speech and standing, and an alphabet fast-scroll rail. Phone 360 dp at 1.4x text, light and dark.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap">
+<style>
+/* ===== The page around the phones (not the app) ===== */
+:root{--page-bg:#F3F1EF;--page-fg:#1E1B1A;--page-muted:#57504D;--page-card:#FFFFFF;--page-line:#D6CFCC;--page-acc:#8F4C36}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--page-bg:#121010;--page-fg:#ECE6E3;--page-muted:#B4ABA7;--page-card:#1D1A19;--page-line:#3A3331;--page-acc:#FFB59E}}
+:root[data-theme="dark"]{--page-bg:#121010;--page-fg:#ECE6E3;--page-muted:#B4ABA7;--page-card:#1D1A19;--page-line:#3A3331;--page-acc:#FFB59E}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--page-bg);color:var(--page-fg);font-family:Roboto,"Noto Sans Devanagari","Noto Sans Bengali",system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 16px 72px}
+h1{font-size:28px;line-height:36px;margin:0 0 8px;font-weight:700}
+h2{font-size:20px;line-height:28px;margin:0 0 4px;font-weight:700}
+.cap1{margin:0 0 16px;color:var(--page-muted);font-size:14px;max-width:820px}
+.tw{display:flex;flex-wrap:wrap;gap:10px 24px;margin:0 0 14px}
+.tg{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--page-muted);flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--page-line);border-radius:10px;overflow:hidden;flex-wrap:wrap}
+.seg button{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border:0;background:var(--page-card);color:var(--page-fg);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--page-acc);color:var(--page-bg);font-weight:600}
+section.opt{margin:0 0 52px;padding-top:20px;border-top:1px solid var(--page-line)}
+.frames{display:flex;flex-wrap:wrap;gap:20px 24px;align-items:flex-start}
+.fcol{display:flex;flex-direction:column;gap:6px;width:360px;max-width:100%}
+.fcap{font-size:13px;line-height:18px;font-weight:600;color:var(--page-muted)}
+.fnote{font-size:12px;line-height:17px;color:var(--page-muted);margin:0}
+.sticky{position:sticky;top:0;z-index:20;background:var(--page-bg);padding:10px 0 4px;margin-bottom:12px;border-bottom:1px solid var(--page-line)}
+/* ===== The app: lib/ui/theme.dart (M3, Roboto; ColorScheme.fromSeed of the forest seed) =====
+   Every size is calc(N px * var(--t)), t = 1.4, the app's text cap (#505). Icons do not scale. */
+.ph{--t:1.4;width:360px;max-width:100%;height:740px;border-radius:20px;overflow:hidden;position:relative;display:flex;flex-direction:column;
+ background:var(--s);color:var(--onS);font-family:Roboto,"Noto Sans Devanagari","Noto Sans Bengali",sans-serif;
+ box-shadow:0 0 0 1px var(--page-line);-webkit-font-smoothing:antialiased}
+.ph.short{height:500px}
+.ph button{font-family:inherit;color:inherit;cursor:pointer}
+.appbar{flex:none;min-height:56px;display:flex;align-items:center;padding:0 4px 0 8px;color:var(--onSv);gap:2px}
+.appbar .ttl{flex:1;min-width:0;font-size:calc(20px*var(--t));line-height:1.2;font-weight:500;color:var(--onS);padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{width:48px;height:48px;border:0;background:none;display:flex;align-items:center;justify-content:center;border-radius:24px;padding:0;color:var(--onSv);flex:none}
+svg.i{width:24px;height:24px;fill:currentColor;display:block;flex:none}
+.sw{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.scroll{flex:1;min-height:0;overflow-y:auto;padding:0 16px 16px;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.scroll.ri{padding-right:38px}
+.t-body{font-size:calc(14px*var(--t));line-height:1.4;margin:0}
+.t-sm{font-size:calc(12px*var(--t));line-height:1.35;color:var(--onSv);margin:0}
+.t-h{font-size:calc(16px*var(--t));line-height:1.3;font-weight:500;margin:0}
+.t-title{font-size:calc(22px*var(--t));line-height:1.2;font-weight:400;margin:0;overflow-wrap:anywhere}
+.script{font-family:"Noto Sans Devanagari","Noto Sans Bengali",Roboto,sans-serif}
+.ur{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif}
+/* buttons */
+.btn{min-height:calc(40px*var(--t));border-radius:calc(20px*var(--t));border:0;font-size:calc(14px*var(--t));line-height:1.2;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 16px}
+.btn.fill{background:var(--p);color:var(--onP)}
+.btn.tonal{background:var(--sc);color:var(--onSc)}
+.btn.out{background:none;border:1px solid var(--ol);color:var(--p)}
+.btn.full{width:100%}
+/* language bar: the app's own wheel */
+.lw{flex:none;display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:0;border:0;background:none;color:var(--onSv);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);margin:0 0 6px;overflow:hidden}
+.lw .g{flex:none;width:44px;display:flex;justify-content:center}
+.lw .gt{width:28px;height:28px;border-radius:8px;background:var(--sc);color:var(--onSc);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;line-height:1}
+.lw .c{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--sc);color:var(--onSc);border-radius:8px;padding:4px 11px 4px 7px;min-height:calc(32px + 12*.4px);font-size:calc(14px*var(--t));font-weight:500;margin:0 6px;white-space:nowrap}
+.lw .c .gt{background:var(--sLow);color:var(--onS)}
+/* search pill: DeckSearchBar, surfaceContainerHigh, 56 px, fully rounded */
+.sbox{margin:0 16px 12px;flex:none;display:flex;align-items:center;gap:8px;background:var(--sHigh);border-radius:28px;min-height:56px;padding:0 4px 0 16px}
+.sbox .q{flex:1;min-width:0;font-size:calc(16px*var(--t));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbox .q.hint{color:var(--onSv)}
+.sbox svg.i{color:var(--onSv)}
+.sbox.off{opacity:.62}
+/* cards: surfaceContainerLow, radius 16, padding 16 (the course card) */
+.card{background:var(--sLow);border-radius:16px;padding:16px;margin:0 0 12px}
+.cardh{display:flex;gap:14px;align-items:center}
+.glyph{flex:none;width:52px;height:52px;border-radius:16px;background:var(--sc);color:var(--onSc);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:500}
+.cardh .tx{flex:1;min-width:0}
+.big{font-size:calc(20px*var(--t));line-height:1.3;font-weight:500}
+/* progress by standing */
+.seg3{display:flex;gap:2px;height:10px;margin:14px 0 8px}
+.seg3 i{display:block;height:100%;border-radius:5px}
+.seg3 .k{background:var(--p)}
+.seg3 .l{background:repeating-linear-gradient(135deg,var(--p) 0 3px,transparent 3px 6px);box-shadow:inset 0 0 0 1.5px var(--p)}
+.seg3 .n{background:var(--olv)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px}
+.leg span{display:inline-flex;align-items:center;gap:6px;font-size:calc(12px*var(--t));line-height:1.3;color:var(--onSv)}
+.leg b{font-weight:600;color:var(--onS)}
+.leg i{display:block;width:12px;height:12px;border-radius:6px;flex:none}
+.leg .k{background:var(--p)}
+.leg .l{background:repeating-linear-gradient(135deg,var(--p) 0 2px,transparent 2px 4px);box-shadow:inset 0 0 0 1.5px var(--p)}
+.leg .n{background:var(--olv)}
+.sumline{margin:12px 0 0}
+.sumline b{font-weight:600}
+.note{display:flex;align-items:center;gap:4px;margin:12px 0 -8px;border-top:1px solid var(--olv);padding-top:2px;width:100%;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left;min-height:48px;font-size:calc(12px*var(--t));line-height:1.35;color:var(--onSv)}
+.note .tx{flex:1;min-width:0}
+.note .ib{margin-right:-8px}
+.card.dl .bar{height:10px;border-radius:5px;background:var(--olv);overflow:hidden;margin:14px 0 6px}
+.card.dl .bar i{display:block;height:100%;background:var(--p)}
+/* filter chips: the Decks chip, one scrolling row, counts quiet */
+.chrow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 8px;padding:6px 16px 6px}
+.chrow::-webkit-scrollbar{display:none}
+.chrow.wrap{flex-wrap:wrap;overflow:visible;gap:12px 8px}
+.fp{flex:none;border:1px solid var(--ol);border-radius:8px;min-height:calc(32px + 12*.4px);padding:0 10px;font-size:calc(12px*var(--t));line-height:1.2;font-weight:500;display:inline-flex;align-items:center;gap:6px;background:none;color:var(--onSv);position:relative;white-space:nowrap}
+.fp::after{content:"";position:absolute;inset:-8px -3px}
+.fp[aria-pressed="true"]{background:var(--sc);color:var(--onSc);border-color:transparent}
+.fp .cn{font-weight:400}
+.fp svg.i{width:16px;height:16px}
+.chfade{position:relative}
+.chfade::after{content:"";position:absolute;right:-16px;top:0;bottom:8px;width:28px;background:linear-gradient(90deg,transparent,var(--s));pointer-events:none}
+.chfade.wrapmode::after{display:none}
+/* letter headers, sticky */
+.ltr{position:sticky;top:0;z-index:2;background:var(--s);display:flex;align-items:baseline;gap:8px;padding:10px 4px 6px;margin:0}
+.ltr b{font-size:calc(16px*var(--t));font-weight:700;color:var(--p);line-height:1.2}
+.ltr span{font-size:calc(12px*var(--t));color:var(--onSv)}
+/* word card */
+.wc{display:block;width:100%;text-align:left;border:0;background:var(--sLow);border-radius:16px;padding:12px 16px;margin:0 0 8px;min-height:48px}
+.wc .h1{display:flex;align-items:flex-start;gap:8px;justify-content:space-between}
+.wc .w{font-size:calc(20px*var(--t));line-height:1.25;font-weight:500;min-width:0;overflow-wrap:anywhere}
+.wc .w .alt{font-size:calc(14px*var(--t));font-weight:400;color:var(--onSv);margin-left:6px}
+.wc .w b{font-weight:700;color:var(--p)}
+.wc .sd{flex:none;padding-top:calc(4px*var(--t))}
+.wc .ipa{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin-top:2px;font-size:calc(12px*var(--t));line-height:1.35;color:var(--onSv)}
+.wc .gl{font-size:calc(14px*var(--t));line-height:1.35;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wc .gl.free{white-space:normal}
+.wc .via{font-size:calc(12px*var(--t));line-height:1.3;color:var(--onSv);margin-top:2px}
+.pos{display:inline-flex;align-items:center;height:calc(18px*var(--t));padding:0 7px;border-radius:calc(6px*var(--t));font-size:calc(11px*var(--t));line-height:1;font-weight:500;box-shadow:inset 0 0 0 1px var(--olv);color:var(--onSv);white-space:nowrap}
+.mastery{display:inline-flex;align-items:center;height:calc(18px*var(--t));padding:0 8px;border-radius:calc(9px*var(--t));font-size:calc(11px*var(--t));line-height:1;font-weight:600;letter-spacing:.3px}
+.m-new{box-shadow:inset 0 0 0 1px var(--ol);color:var(--onSv)}
+.m-learning{background:var(--sc);color:var(--onSc)}
+.m-known{background:var(--p);color:var(--onP)}
+.mk{display:inline-flex;align-items:center;gap:3px;font-size:calc(11px*var(--t));line-height:1.2;color:var(--onSv);white-space:nowrap}
+/* homograph group: one card, one headword, a line per sense */
+.sns{margin:6px 0 0;padding:0;list-style:none}
+.sns li{display:flex;align-items:baseline;gap:8px;border-top:1px solid var(--olv);padding:6px 0 2px;margin-top:4px}
+.sns li .no{flex:none;width:calc(14px*var(--t));font-size:calc(12px*var(--t));color:var(--onSv)}
+.sns li .gl{margin:0;flex:1;min-width:0}
+.sns li .pos{flex:none}
+/* the rail */
+.rail{position:absolute;z-index:3;right:0;top:0;bottom:0;width:48px;display:flex;justify-content:flex-end;padding:8px 4px 8px 0;touch-action:none}
+.rail .rc{width:26px;height:100%;display:flex;flex-direction:column;border-radius:13px}
+.rail.drag .rc{background:var(--sHigh)}
+.rail .rc span{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;font-size:calc(10px*var(--t));font-weight:500;line-height:1;color:var(--onSv)}
+.rail .rc span.dot{font-size:6px}
+.rail .rc span.on{color:var(--onP);position:relative;z-index:1}
+.rail .rc span.on::before{content:"";position:absolute;inset:-1px 1px;border-radius:12px;background:var(--p);z-index:-1}
+.bub{position:absolute;z-index:4;right:60px;width:calc(64px*var(--t));height:calc(64px*var(--t));border-radius:calc(20px*var(--t)) calc(20px*var(--t)) 6px calc(20px*var(--t));background:var(--p);color:var(--onP);display:flex;align-items:center;justify-content:center;font-size:calc(34px*var(--t));font-weight:500;line-height:1;transform:translateY(-50%);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.hnd{position:absolute;z-index:3;right:0;top:44%;width:36px;height:64px;display:flex;align-items:center;justify-content:flex-end;padding-right:4px}
+.hnd i{display:block;width:6px;height:56px;border-radius:3px;background:var(--ol)}
+.always .hdr{margin-right:30px}
+.always .ph-hdr-note{display:block}
+/* bottom nav: the five-tab bar */
+.navx{flex:none;display:flex;background:var(--sLow);box-shadow:0 -1px 0 var(--olv);padding:8px 2px 10px}
+.navx div{flex:1;text-align:center;font-size:calc(11px*var(--t));line-height:1.2;color:var(--onSv);display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0}
+.navx div .pl{width:56px;height:28px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.navx div.on{color:var(--onS);font-weight:600}
+.navx div.on .pl{background:var(--sc);color:var(--onSc)}
+/* sheet */
+.scrim{position:absolute;inset:0;background:rgba(0,0,0,.42);z-index:6}
+.sheet{position:absolute;z-index:7;left:0;right:0;bottom:0;background:var(--sLow);border-radius:28px 28px 0 0;display:flex;flex-direction:column;max-height:90%}
+.sheet .grab{flex:none;width:32px;height:4px;border-radius:2px;background:var(--onSv);opacity:.4;margin:10px auto 6px}
+.sheet .in{padding:6px 24px 24px;overflow:hidden}
+.sheet h3{margin:0 0 8px;font-size:calc(20px*var(--t));font-weight:500;line-height:1.2}
+.sheet p{margin:0 0 10px;font-size:calc(14px*var(--t));line-height:1.35}
+.sheet .lab{font-size:calc(12px*var(--t));font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:var(--onSv);margin:10px 0 4px}
+.hlw{background:var(--sc);color:var(--onSc);font-weight:700;border-radius:4px;padding:0 2px}
+.hd2{display:flex;align-items:center;gap:8px;margin:14px 0 4px;padding:0 2px}
+.hd2 .t-h{flex:1}
+.hd2 .cn2{font-size:calc(12px*var(--t));color:var(--onSv)}
+.grp{font-size:calc(12px*var(--t));font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:var(--onSv);margin:12px 4px 6px}
+.cr{display:flex;align-items:center;gap:8px;width:100%;text-align:left;border:0;background:var(--sLow);border-radius:16px;padding:12px 8px 12px 16px;margin:0 0 8px;min-height:48px}
+.cr .tx{flex:1;min-width:0}
+.cr .ct{font-size:calc(16px*var(--t));line-height:1.35;overflow-wrap:anywhere}
+.cr .mt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:4px;font-size:calc(12px*var(--t));line-height:1.3;color:var(--onSv)}
+.cr svg.i{color:var(--onSv)}
+.kind{display:inline-flex;align-items:center;height:calc(18px*var(--t));padding:0 7px;border-radius:calc(6px*var(--t));font-size:calc(11px*var(--t));line-height:1;font-weight:600;background:var(--sc);color:var(--onSc);white-space:nowrap}
+.hw2{display:flex;align-items:center;gap:8px}
+.hw2 .t-big{flex:1;min-width:0;font-size:calc(32px*var(--t));line-height:1.15;font-weight:400;overflow-wrap:anywhere}
+.mn{margin:8px 0 0;padding:0 0 0 20px;font-size:calc(14px*var(--t));line-height:1.35}
+.empty{text-align:center;padding:28px 8px;color:var(--onSv)}
+.empty .big{color:var(--onS);margin:8px 0 4px}
+.empty svg.i{width:48px;height:48px;opacity:.7;margin:0 auto}
+.empty p{margin:0 0 14px;font-size:calc(14px*var(--t));line-height:1.35}
+.cnt{font-size:calc(12px*var(--t));color:var(--onSv);margin:4px 4px 8px}
+.lvl{border-radius:16px;background:var(--sc);color:var(--onSc);padding:10px 14px;margin:0 0 12px;display:flex;gap:10px;align-items:center;font-size:calc(14px*var(--t));font-weight:500}
+.unit{display:flex;gap:12px;align-items:center;background:var(--sLow);border-radius:16px;padding:12px 16px;margin:0 0 8px}
+.unit .no{flex:none;width:40px;height:40px;border-radius:20px;background:var(--sc);color:var(--onSc);display:flex;align-items:center;justify-content:center;font-weight:600}
+.unit .tx{flex:1;min-width:0}
+.bar2{height:10px;border-radius:5px;background:var(--olv);margin:12px 0 4px;overflow:hidden}.bar2 i{display:block;height:100%;width:22%;background:var(--p)}
+/* highlight of what changed */
+.hl-on .chg{outline:2px dashed var(--E);outline-offset:3px;position:relative;border-radius:14px}
+.hl-on .chg::after{content:"new";position:absolute;top:-10px;right:6px;background:var(--E);color:var(--onE);font-size:11px;font-weight:700;line-height:1;padding:3px 6px;border-radius:6px;z-index:5;letter-spacing:.3px}
+.hl-on .chg.upd::after{content:"changed"}
+.hl-on .chg.mini::after{content:none}
+.hl-on .rail.chg,.hl-on .hnd.chg{position:absolute}
+.hl-on .ltr.chg{position:sticky}
+.hl-on .hnd.chg,.hl-on .rail.chg{outline-offset:-2px}
+.hl-on .chg.card,.hl-on .chg.wc{margin-bottom:14px}
+.hl-on .sbox.chg,.hl-on .chrow.chg{margin-top:6px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:no-preference){.skel{animation:pulse 1.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.5}}}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+<h1>Words tab, version 2</h1>
+<p class="cap1">The Words tab redrawn to sit with Decks: the same filled search pill, a summary card like the course card, Decks chips, card rows, and an alphabet fast-scroll rail like Google Contacts. Phone 360 dp at 1.4x text, light and dark. Notes, rail rules and the contrast self-check: words-tab.md. Words, counts, sizes and IPA are illustrative, not read from a pack.</p>
+<div class="sticky tw">
+ <div class="tg">Theme <span class="seg" data-k="theme"><button data-v="light">Light</button><button data-v="dark">Dark</button></span></div>
+ <div class="tg">Highlight what changed <span class="seg" data-k="hl"><button data-v="1">On</button><button data-v="0">Off</button></span></div>
+ <div class="tg">Rail at rest <span class="seg" data-k="rest"><button data-v="handle">Edge handle</button><button data-v="always">Always the full rail</button></span></div>
+ <div class="tg">Filter chips <span class="seg" data-k="chips"><button data-v="scroll">One row, scrolls</button><button data-v="wrap">Wrap to rows</button></div>
+</div>
+<div id="root"></div>
+</div>
+<script>
+const PAL={
+dark:{"p":"#92d5ab","onP":"#003920","sc":"#374b3e","onSc":"#d1e8d6","s":"#0f1511","onS":"#dfe4dd","onSv":"#c0c9c0","sLow":"#171d19","sHigh":"#262b27","ol":"#8a938b","olv":"#404942","E":"#ffb4ab","onE":"#690005"},
+light:{"p":"#296a48","onP":"#ffffff","sc":"#d1e8d6","onSc":"#374b3e","s":"#f6fbf4","onS":"#171d19","onSv":"#404942","sLow":"#f0f5ee","sHigh":"#e4eae2","ol":"#717972","olv":"#c0c9c0","E":"#ba1a1a","onE":"#ffffff"}};
+const IC={search:"M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z",close:"M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z",back:"M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z",add:"M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z",chev:"M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z",check:"M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",lock:"M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM9 8V6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9z",work:"M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z",vol:"M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z",quote:"M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z",tag:"M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58s1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41s-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z",deck:"M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z",flag:"M14.4 6 14 4H5v17h2v-7h5.6l.4 2h7V6z",place:"M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z",info:"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z",play:"M8 5v14l11-7z",hist:"M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.954 8.954 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z",person:"M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",image:"M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",star:"M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z",eyeoff:"M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.74 7.13 11.35 7 12 7zM2 4.27l2.28 2.28.46.46A11.804 11.804 0 0 0 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3 2 4.27zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2z",tune:"M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z",more:"M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",today:"M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"};
+
+Object.assign(IC,{book:"M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM6 4h5v8l-2.5-1.5L6 12V4z",verified:"M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z",dl:"M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",out:"M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"});
+const ic=(n,s)=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"${s?` style="width:${s}px;height:${s}px"`:''}><path d="${IC[n]}"/></svg>`;
+const S={theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',hl:'1',rest:'handle',chips:'scroll'};
+const sp=(l,t)=>`<span class="script" lang="${l}">${t}</span>`;
+const NAVI={Today:'today',Decks:'deck',Words:'book',Progress:'star',Settings:'tune'};
+const navbar=on=>`<nav class="navx" aria-label="Main">${['Today','Decks','Words','Progress','Settings'].map(x=>`<div class="${x==on?'on':''}"><span class="pl">${ic(NAVI[x])}</span><span>${x}</span></div>`).join('')}</nav>`;
+const abar=t=>`<div class="appbar"><span style="width:8px"></span><span class="ttl">${t}</span></div>`;
+const WL=[['es','Ñ','Spanish'],['bn','ব','Bengali'],['hi','ह','Hindustani'],['ta','த','Tamil'],['mr','म','Marathi']];
+const lbarx=code=>{
+ const n=WL.length,i=Math.max(0,WL.findIndex(x=>x[0]==code)),at=k=>WL[((i+k)%n+n)%n];
+ const gl=(k,sc,op)=>`<span class="g" style="opacity:${op};transform:scale(${sc})"><span class="gt script">${at(k)[1]}</span></span>`;
+ const c=WL[i];
+ return `<button class="lw" aria-label="${c[2]}, language ${i+1} of ${n}. Tap for every language."><span style="display:flex;align-items:center">${gl(-2,.6,.35)}${gl(-1,.8,.7)}<span class="c"><span class="gt script">${c[1]}</span>${c[2]}</span>${gl(1,.8,.7)}${gl(2,.6,.35)}</span></button>`;
+};
+const num=n=>n.toLocaleString('en-US');
+/* ---------- data (illustrative) ---------- */
+const LANG={
+ es:{name:'Spanish',glyph:'Ñ',lc:'es',words:105533,deck:1021,k:96,l:214,n:711,size:'2.1 MB',native:false,
+  letters:'A B C D E F G H I J K L M N Ñ O P Q R S T U V W X Y Z'.split(' ')},
+ bn:{name:'Bengali',glyph:'ব',lc:'bn',words:38412,deck:640,k:70,l:158,n:412,size:'1.6 MB',native:false,
+  letters:'অ ই উ এ ও ক খ গ চ জ ট ড ত দ ন প ব ম য র ল শ স হ'.split(' ')},
+ hi:{name:'Hindustani',glyph:'ह',lc:'hi',words:48212,deck:1306,k:96,l:214,n:996,size:'1.9 MB',native:true,
+  letters:'अ इ उ ए ओ क ख ग च ज ट ड त द न प ब म य र ल व श स ह'.split(' ')}};
+const HI_FULL='अ आ इ ई उ ऊ ऋ ए ऐ ओ औ क ख ग घ च छ ज झ ट ठ ड ढ त थ द ध न प फ ब भ म य र ल व श ष स ह'.split(' ');
+const STN={m:['Known','m-known'],l:['Learning','m-learning'],n:['New','m-new']};
+const stTag=s=>s=='s'?`<span class="mastery m-new">In decks · New</span>`:s?`<span class="mastery ${STN[s][1]}">${STN[s][0]}</span>`:`<span class="mk">Not in any deck</span>`;
+const POS=(p)=>`<span class="pos">${p}</span>`;
+/* a word card; r = {h, alt, ipa, pos, g, st, lang, via, senses:[[pos,gloss],..], free, hl} */
+const wc=(r,cls)=>{
+ const h=r.hl?r.h.replace(r.hl,'<b>'+r.hl+'</b>'):r.h;
+ const hw=r.lang?`<span lang="${r.lang}" class="${r.lang=='bn'||r.lang=='hi'?'script':''}">${h}</span>`:h;
+ const alt=r.alt?`<span class="alt ur" lang="ur" dir="rtl">${r.alt}</span>`:'';
+ let body;
+ if(r.senses) body=`<div class="ipa"><span>${r.ipa}</span></div><ol class="sns">${r.senses.map((s,i)=>`<li><span class="no">${i+1}</span>${POS(s[0])}<span class="gl">${s[1]}</span></li>`).join('')}</ol>`;
+ else body=`<div class="ipa"><span>${r.ipa}</span>${POS(r.pos)}</div><div class="gl${r.free?' free':''}">${r.g}</div>${r.via?`<div class="via">${r.via}</div>`:''}`;
+ return `<button class="wc ${cls||''}"><div class="h1"><span class="w">${hw}${alt}</span><span class="sd">${stTag(r.st)}</span></div>${body}</button>`;
+};
+const ES={
+ a:[{h:'a',ipa:'[a]',pos:'preposition',g:'to; at; by',st:'m'},{h:'abajo',ipa:'[aˈβa.xo]',pos:'adverb',g:'below; down; downstairs',st:'l'},{h:'abrazo',ipa:'[aˈβɾa.θo]',pos:'noun, m',g:'hug; embrace',st:'s'},{h:'abrir',ipa:'[aˈβɾiɾ]',pos:'verb',g:'to open',st:'n'}],
+ m:[{h:'mañana',ipa:'[maˈɲa.na]',senses:[['noun, f','morning'],['adverb','tomorrow'],['noun, m','the future; tomorrow']],st:'l'},
+    {h:'mano',ipa:'[ˈma.no]',pos:'noun, f',g:'hand',st:'m'},{h:'mar',ipa:'[ˈmaɾ]',pos:'noun, m or f',g:'sea',st:null},{h:'mesa',ipa:'[ˈme.sa]',pos:'noun, f',g:'table; desk; the people at a table',st:'n'}],
+ n:[{h:'ñame',ipa:'[ˈɲa.me]',pos:'noun, m',g:'yam',st:null},{h:'ñandú',ipa:'[ɲanˈdu]',pos:'noun, m',g:'rhea (large flightless bird)',st:null},{h:'ñoño',ipa:'[ˈɲo.ɲo]',pos:'adjective',g:'dull; timid; nerdy (informal)',st:null},{h:'ñoquis',ipa:'[ˈɲo.kis]',pos:'noun, m pl',g:'gnocchi',st:'n'},{h:'ñu',ipa:'[ˈɲu]',pos:'noun, m',g:'wildebeest; gnu',st:null}],
+ o:[{h:'o',ipa:'[o]',pos:'conjunction',g:'or; either',st:'m'},{h:'obra',ipa:'[ˈo.βɾa]',pos:'noun, f',g:'work (of art, labour); building site',st:null}],
+ q:[{h:'banco',ipa:'[ˈbaŋ.ko]',senses:[['noun, m','bank (where you keep money)'],['noun, m','bench; seat for several people'],['noun, m','shoal; school of fish']],st:'m'}],
+ lib:[{h:'libre',ipa:'[ˈli.βɾe]',pos:'adjective',g:'free; unoccupied; available',st:'m',hl:'lib'},{h:'libro',ipa:'[ˈli.βɾo]',pos:'noun, m',g:'book',st:'l',hl:'lib'},{h:'libertad',ipa:'[li.βeɾˈtað]',pos:'noun, f',g:'freedom; liberty',st:null,hl:'lib'},{h:'librería',ipa:'[li.βɾeˈɾi.a]',pos:'noun, f',g:'bookshop; bookcase',st:'n',hl:'lib'},{h:'libélula',ipa:'[liˈβe.lu.la]',pos:'noun, f',g:'dragonfly',st:null,hl:'lib'}]};
+const BN={
+ k:[{h:'কখন',ipa:'[kɔkʰon]',pos:'adverb',g:'when; at what time',st:'m',lang:'bn'},{h:'কলম',ipa:'[kɔlɔm]',pos:'noun',g:'pen; a cutting for planting',st:'l',lang:'bn'},{h:'কাজ',ipa:'[kadʒ]',pos:'noun',g:'work; job; task',st:'m',lang:'bn'},
+    {h:'কাল',ipa:'[kal]',senses:[['noun','time; era'],['adverb','yesterday; tomorrow (by context)'],['noun','black (poetic)']],st:'l',lang:'bn'},{h:'কুকুর',ipa:'[kukur]',pos:'noun',g:'dog',st:null,lang:'bn'}],
+ m:[{h:'মা',ipa:'[ma]',pos:'noun',g:'mother',st:'m',lang:'bn'},{h:'মাছ',ipa:'[matʃʰ]',pos:'noun',g:'fish',st:'l',lang:'bn'},{h:'মানুষ',ipa:'[manuʃ]',pos:'noun',g:'person; human being',st:'m',lang:'bn'},{h:'মাস',ipa:'[maʃ]',pos:'noun',g:'month',st:null,lang:'bn'},{h:'মেয়ে',ipa:'[meje]',pos:'noun',g:'girl; daughter',st:'n',lang:'bn'}]};
+const HI={
+ k:[{h:'कल',alt:'کل',ipa:'[kəl]',senses:[['adverb','yesterday; tomorrow (by context)'],['noun, f','ease; peace of mind; machine']],st:'m',lang:'hi'},{h:'कहाँ',alt:'کہاں',ipa:'[kəˈɦãː]',pos:'adverb',g:'where',st:'m',lang:'hi'},{h:'काम',alt:'کام',ipa:'[kaːm]',pos:'noun, m',g:'work; task; job',st:'l',lang:'hi'},{h:'किताब',alt:'کتاب',ipa:'[kɪˈtaːb]',pos:'noun, f',g:'book',st:'l',lang:'hi'},{h:'कुत्ता',alt:'کتا',ipa:'[ˈkʊt.taː]',pos:'noun, m',g:'dog',st:'n',lang:'hi'},{h:'कौन',alt:'کون',ipa:'[kɔːn]',pos:'pronoun',g:'who; which one',st:null,lang:'hi'}],
+ res:[{h:'किताब',alt:'کتاب',ipa:'[kɪˈtaːb]',pos:'noun, f',g:'book',st:'l',lang:'hi',via:'You typed کتاب, the same word in the Perso-Arabic script'},{h:'किताबी',alt:'کتابی',ipa:'[kɪˈtaː.biː]',pos:'adjective',g:'bookish; book-like; rectangular',st:null,lang:'hi'},{h:'किताबघर',alt:'کتاب گھر',ipa:'[kɪˈtaːb.ɡʱər]',pos:'noun, m',g:'bookshop; library',st:null,lang:'hi'}]};
+/* ---------- parts ---------- */
+const sbox=(q,lang,opts={})=>`<div class="sbox chg upd${opts.off?' off':''}" role="search">${ic('search')}<span class="q${q?'':' hint'}">${q?`<span ${lang?`lang="${lang}"`:''}>${q}</span>`:(opts.hint||'Search '+LANG[opts.code||'es'].name)}</span>${q?`<span class="ib" aria-label="Clear the search">${ic('close')}</span>`:''}</div>`;
+const chips=(L,sel,cn)=>{
+ const c=cn||{all:L.words,deck:L.deck,n:L.n,l:L.l,k:L.k};
+ const it=[['all','All words',c.all],['deck','In my decks',c.deck],['n','New',c.n],['l','Learning',c.l],['k','Known',c.k]];
+ const wrapm=S.chips=='wrap';
+ return `<div class="chfade${wrapm?' wrapmode':''}"><div class="chrow chg upd${wrapm?' wrap':''}" role="group" aria-label="Show">${it.map(x=>`<button class="fp" aria-pressed="${x[0]==sel}">${x[0]==sel?ic('check'):''}${x[1]} <span class="cn">${num(x[2])}</span></button>`).join('')}</div></div>`;
+};
+const summary=(L,state)=>{
+ const head=`<div class="cardh"><span class="glyph script">${L.glyph}</span><div class="tx"><p class="t-title">${L.name} dictionary</p>`;
+ if(state=='none') return `<div class="card chg hdr">${head}<p class="t-sm" style="margin-top:2px">Not downloaded</p></div></div>
+  <p class="t-body" style="margin:14px 0 6px">${num(L.words)} words with meanings, forms and examples. It works offline once downloaded (${L.size}).</p>
+  <p class="t-sm" style="margin:0 0 16px">Made from Wiktionary, Wikidata and Tatoeba (CC BY-SA 4.0).</p>
+  <button class="btn fill full">${ic('dl')} Download (${L.size})</button></div>`;
+ if(state=='loading') return `<div class="card chg dl hdr">${head}<p class="t-sm" style="margin-top:2px">Downloading</p></div></div>
+  <div class="bar" role="progressbar" aria-valuenow="38" aria-valuemin="0" aria-valuemax="100" aria-label="Downloading the ${L.name} dictionary"><i style="width:38%"></i></div>
+  <p class="t-sm">2 of 5 files</p><div style="height:12px"></div><button class="btn out full">Cancel</button></div>`;
+ const tot=L.k+L.l+L.n;
+ return `<div class="card chg hdr">${head}<p class="t-title">${L.name} dictionary</p>`.replace(`<p class="t-title">${L.name} dictionary</p><p class="t-title">${L.name} dictionary</p>`,`<p class="t-title">${L.name} dictionary</p>`)
+ +`<p class="t-sm" style="margin-top:2px">${num(L.words)} words</p></div></div>
+  <p class="t-body sumline"><b>${num(L.deck)}</b> are in your decks</p>
+  <div class="seg3" role="img" aria-label="Your deck words: ${L.k} known, ${L.l} learning, ${L.n} new"><i class="k" style="flex:${L.k}"></i><i class="l" style="flex:${L.l}"></i><i class="n" style="flex:${L.n}"></i></div>
+  <div class="leg"><span><i class="k"></i><b>${L.k}</b> Known</span><span><i class="l"></i><b>${L.l}</b> Learning</span><span><i class="n"></i><b>${L.n}</b> New</span></div>
+  <button class="note"><span class="tx">${L.native?'Checked by a native speaker.':'Not yet checked by a native speaker.'}</span><span class="ib" aria-label="What the labels mean">${ic('info')}</span></button></div>`;
+};
+const summaryOK=(L)=>summary(L,'ok');
+/* rail */
+const rail=(letters,on,opts={})=>{
+ const n=letters.length,dots=opts.thin||0;
+ return `<div class="rail chg${opts.drag?' drag':''}" role="slider" aria-label="Alphabet scroller" aria-orientation="vertical" aria-valuemin="1" aria-valuemax="${n}" aria-valuenow="${on+1}" aria-valuetext="${letters[on]}, letter ${on+1} of ${n}"><div class="rc">${letters.map((l,i)=>{
+  if(dots&&i!=on&&i%dots!=1) return `<span class="dot" aria-hidden="true">•</span>`;
+  return `<span class="${i==on?'on':''} script" aria-hidden="true">${l}</span>`;}).join('')}</div></div>`;
+};
+const bubble=(letters,on)=>`<div class="bub script" aria-hidden="true" style="top:calc(8px + (100% - 16px)*${(on+.5)/letters.length})">${letters[on]}</div>`;
+const handle=()=>`<div class="hnd chg" aria-hidden="true"><i></i></div>`;
+const ltr=(l,c)=>`<h3 class="ltr chg upd mini" role="heading" aria-level="2"><b class="script">${l}</b><span>${c}</span></h3>`;
+const frame=(cap,note,bar,lang,body,extra,cls)=>`<div class="fcol"><div class="fcap">${cap}</div><div class="ph ${cls||''}${S.rest=='always'?' always':''}">${abar('Words')}${lbarx(lang)}${bar||''}<div class="sw">${body}${extra||''}</div>${navbar('Words')}</div>${note?`<p class="fnote">${note}</p>`:''}</div>`;
+const scroll=(inner,ri)=>`<div class="scroll${ri?' ri':''}">${inner}</div>`;
+const railAtRest=(L,letters,on)=>S.rest=='always'?rail(letters,on):handle();
+/* ---------- frames ---------- */
+function decksRef(){
+ return `<div class="fcol"><div class="fcap">0 · Decks tab as built (reference)</div><div class="ph">${abar('Decks')}${lbarx('es')}
+ <div class="sbox">${ic('search')}<span class="q hint">Search Spanish</span></div>
+ <div class="sw"><div class="scroll"><div class="card"><div class="cardh"><span class="glyph">Ñ</span><div class="tx"><p class="t-title">Spanish from English</p></div></div><div class="bar2"><i></i></div><p class="t-sm">22% of the course</p></div>
+ <div class="lvl">A1 · First steps</div>
+ <div class="unit"><span class="no">1</span><div class="tx"><p class="t-h">Hello and goodbye</p><p class="t-sm">12 words</p></div><span class="mastery m-known">Known</span></div>
+ <div class="unit"><span class="no">2</span><div class="tx"><p class="t-h">Numbers to ten</p><p class="t-sm">10 words</p></div><span class="mastery m-learning">Learning</span></div>
+ <div class="unit"><span class="no">3</span><div class="tx"><p class="t-h">People and family</p><p class="t-sm">14 words</p></div><span class="mastery m-new">New</span></div></div></div>${navbar('Decks')}</div>
+ <p class="fnote">The target: the Words tab below reuses this language bar, search pill, card (surfaceContainerLow, 16 radius, 16 padding), type scale and pills.</p></div>`;
+}
+const L=LANG;
+const f1=()=>frame('1 · Spanish, the list at rest','The summary card scrolls away with the list, as the course card does. abrazo is only in a sentence, so it reads In decks · New, never Learning or Known. The rail is an edge handle at rest and the full rail while scrolling or touched (tweak: always the full rail).',
+ sbox('', 'es'),'es',scroll(summaryOK(L.es)+chips(L.es,'all')+ltr('A','312 words')+ES.a.map(r=>wc(r,'chg upd mini')).join(''),false),railAtRest(L.es,L.es.letters,0));
+const f2=()=>frame('2 · Spanish, scrolling (rail shown)','Sticky letter header with its word count. banco-style homographs are one card: one headword, one IPA, one line per meaning with its part-of-speech chip.',
+ sbox('', 'es'),'es',scroll(ltr('M','8,104 words')+ES.m.map(r=>wc(r,'chg upd mini')).join('')+wc(ES.q[0],'chg upd mini'),true),rail(L.es.letters,12));
+const f3=()=>frame('3 · Spanish, dragging the rail (bubble)','The finger is on Ñ: the bubble follows it, the list is already at the Ñ section, the active letter is filled, and the rail gets a tonal track. Release, and the bubble fades.',
+ sbox('', 'es'),'es',scroll(ltr('Ñ','5 words')+ES.n.map(r=>wc(r,'chg upd mini')).join('')+ltr('O','1,903 words')+ES.o.map(r=>wc(r,'')).join(''),true),rail(L.es.letters,14,{drag:true})+bubble(L.es.letters,14));
+const f4=()=>frame('4 · Spanish, search results','Typing hides the rail (results run by relevance, not A to Z) and the summary card. Chips count within the results. libélula is found without typing the accent.',
+ sbox('lib','es'),'es',scroll(chips(L.es,'all',{all:5,deck:3,n:1,l:1,k:1})+`<p class="cnt">5 words match</p>`+ES.lib.map(r=>wc(r,'chg upd mini')).join(''),false));
+const f5=()=>frame('5 · Spanish, search finds nothing','The browser link is the one place the tab leaves the phone.',
+ sbox('qzxv','es'),'es',scroll(`<div class="empty">${ic('search')}<p class="big">No words found</p><p>Nothing in this dictionary matches “qzxv”.</p><button class="btn tonal" style="display:inline-flex">${ic('out')} Search Wiktionary online</button></div>`,false));
+const f6=()=>frame('6 · Spanish, dictionary not downloaded','The card carries the offer, as the Decks card carries its download. Search, chips and rail are not drawn until there is a pack.',
+ sbox('', 'es',{off:true,hint:'Download to search'}),'es',scroll(summary(L.es,'none'),false));
+const f7=()=>frame('7 · Spanish, downloading','',sbox('', 'es',{off:true,hint:'Download to search'}),'es',scroll(summary(L.es,'loading'),false));
+const f8=()=>frame('8 · The card’s info button','The info icon moved from the old search row into the card. The sheet carries the native-speaker note, what the labels mean and the licence.',
+ sbox('', 'es'),'es',scroll(summaryOK(L.es)+chips(L.es,'all'),false),
+ `<div class="scrim"></div><div class="sheet"><div class="grab"></div><div class="in"><h3>About this dictionary</h3>
+ <p class="lab">Checked by</p><p>Not yet checked by a native speaker.</p>
+ <p class="lab">What the labels mean</p><p><b>New</b>: in a deck, not answered yet.<br><b>Learning</b>: answered, not known yet.<br><b>Known</b>: answered right, likely remembered.<br><b>In decks · New</b>: only inside a phrase or sentence, so never Learning or Known.</p>
+ <p class="lab">Matched in decks</p><p>The word appears in your decks, alone or inside a phrase or sentence.</p>
+ <button class="btn tonal full">Close</button></div></div>`);
+const f9=()=>frame('9 · Bengali, the list at rest','Same screen, own language and script. Bengali has no Latin letters, so IPA and the part-of-speech chip carry the reading.',
+ sbox('', 'bn',{code:'bn'}),'bn',scroll(summaryOK(L.bn)+chips(L.bn,'deck')+ltr('ক','4,370 words')+BN.k.slice(0,3).map(r=>wc(r,'chg upd mini')).join(''),false),railAtRest(L.bn,L.bn.letters,6));
+const f10=()=>frame('10 · Bengali, dragging the rail','Bengali shows the common grouped set in its own order: 5 vowels and 19 consonants. A letter not shown (আ, ঘ, ছ, থ, ধ, ফ, ভ) jumps to the nearest shown letter before it.',
+ sbox('', 'bn',{code:'bn'}),'bn',scroll(ltr('ম','3,280 words')+BN.m.map(r=>wc(r,'chg upd mini')).join('')+BN.k.slice(3,4).map(r=>wc(r,'')).join(''),true),rail(L.bn.letters,18,{drag:true})+bubble(L.bn.letters,18));
+const f11=()=>frame('11 · Bengali, a homograph','কাল is one card with three meanings; the standing pill belongs to the headword.',
+ sbox('', 'bn',{code:'bn'}),'bn',scroll(ltr('ক','4,370 words')+BN.k.slice(2).map(r=>wc(r,'chg upd mini')).join(''),true),rail(L.bn.letters,5));
+const f12=()=>frame('12 · Hindustani, the list at rest','Each headword shows the Perso-Arabic form beside it, as in the entry. The note says a native speaker checked it.',
+ sbox('', 'hi',{code:'hi'}),'hi',scroll(summaryOK(L.hi)+chips(L.hi,'all')+ltr('क','2,940 words')+HI.k.slice(0,2).map(r=>wc(r,'chg upd mini')).join(''),false),railAtRest(L.hi,L.hi.letters,5));
+const f13=()=>frame('13 · Hindustani, dragging the rail','The Devanagari grouped set: 5 vowels and 19 consonants, in varnamala order.',
+ sbox('', 'hi',{code:'hi'}),'hi',scroll(ltr('क','2,940 words')+HI.k.map(r=>wc(r,'chg upd mini')).join(''),true),rail(L.hi.letters,5,{drag:true})+bubble(L.hi.letters,5));
+const f14=()=>frame('14 · Hindustani, search in the other script','کتاب finds किताब. The note under the headword says why it matched.',
+ sbox('کتاب','ur',{code:'hi'}),'hi',scroll(chips(L.hi,'all',{all:3,deck:1,n:0,l:1,k:0})+`<p class="cnt">3 words match</p>`+HI.res.map(r=>wc(r,'chg upd mini')).join(''),false));
+const f15=()=>{
+ const full=HI_FULL;
+ return `<div class="fcol"><div class="fcap">15 · Hindustani, a short screen: the rail thins</div><div class="ph short">${abar('Words')}${lbarx('hi')}<div class="sw">${scroll(ltr('क','2,940 words')+HI.k.slice(0,2).map(r=>wc(r,'')).join(''),true)}${rail(full,11,{thin:3})}</div>${navbar('Words')}</div>
+ <p class="fnote">When a letter would get less than 15 px of height (a short window, a split screen), only every third letter is drawn and the rest are dots, as in Contacts. The finger still picks any position.</p></div>`;
+};
+
+const mk=(t,w)=>t.replace(w,'<mark class="hlw">'+w+'</mark>');
+const cr=(t,w,deck,kind,lang)=>`<button class="cr chg upd mini"><div class="tx"><div class="ct"${lang?` lang="${lang}"`:''}>${mk(t,w)}</div><div class="mt"><span class="kind">${kind}</span><span>${deck}</span></div></div><span class="ib" aria-hidden="true">${ic('chev')}</span></button>`;
+const cardsSec=(count,total,groups,more)=>`<div class="hd2 chg"><p class="t-h">Cards with this word</p><span class="cn2">${count}</span></div>${groups}${more?`<button class="btn tonal full" style="margin-top:4px">Show all ${total}</button>`:''}`;
+const grp=(t,rows)=>`<p class="grp">${t}</p>${rows}`;
+function entryFrame(cap,note,o){
+ const top=o.scrolled?'':`<div class="hw2" style="margin-top:8px"><span class="t-big ${o.cls||''}" lang="${o.lang}">${o.h}</span><span class="audio ib" aria-label="Hear the word" style="background:var(--sc);color:var(--onSc)">${ic('vol')}</span></div>
+ <div class="ipa" style="display:flex;gap:8px;align-items:center;margin-top:2px;font-size:calc(12px*var(--t));color:var(--onSv)"><span>${o.ipa}</span>${POS(o.pos)}</div>
+ <p class="lab t-sm" style="margin:12px 0 4px;font-weight:700;text-transform:uppercase;letter-spacing:.3px">Meanings</p><ol class="mn">${o.mean.map(m=>`<li>${m}</li>`).join('')}</ol>
+ <p class="lab t-sm" style="margin:12px 0 4px;font-weight:700;text-transform:uppercase;letter-spacing:.3px">In your decks</p><p style="margin:0">${o.st}</p>`;
+ return `<div class="fcol"><div class="fcap">${cap}</div><div class="ph"><div class="appbar"><button class="ib" aria-label="Back">${ic('back')}</button><span class="ttl">Dictionary</span></div><div class="sw">${scroll(top+o.sec,false)}</div></div>${note?`<p class="fnote">${note}</p>`:''}</div>`;
+}
+const e1=(sc)=>entryFrame(sc?'16b · Spanish entry, the end of the cards section':'16 · Spanish entry: libro, 12 cards','The count is honest: 12 cards, 5 shown, Show all 12 opens the rest. Whole-word cards come first, then phrases, then sentences; each row opens that card.',
+ {scrolled:sc,h:'libro',lang:'es',ipa:'[ˈli.βɾo]',pos:'noun, m',mean:['book','(informal) a thick volume; the pages of a book'],st:'<span class="mastery m-learning">Learning</span>',
+ sec:cardsSec('12 cards',12,
+  grp('Words',cr('libro','libro','Spanish core · Classroom','Word'))+
+  grp('Phrases',cr('un libro interesante','libro','Spanish core · Describing things','Phrase')+cr('el libro de texto','libro','Spanish core · At school','Phrase'))+
+  grp('Sentences',cr('Me gusta leer este libro.','libro','Spanish sentences · Free time','Sentence')+cr('¿Dónde dejaste mi libro?','libro','Spanish sentences · Questions','Sentence')),true)});
+const e2=()=>entryFrame('17 · Bengali entry: a word only in sentences','মেয়ে is in three sentence cards and no word card, so it reads In decks · New: a sentence alone never makes a word Learning or Known. 3 cards, so no Show all.',
+ {scrolled:false,h:'মেয়ে',cls:'script',lang:'bn',ipa:'[meje]',pos:'noun',mean:['girl; daughter'],st:'<span class="mastery m-new">In decks · New</span>',
+ sec:cardsSec('3 cards',3,grp('Sentences',cr('আমার মেয়ে স্কুলে যায়।','মেয়ে','Bengali sentences · Family','Sentence','bn')+cr('মেয়েটি খুব ভালো গান গায়।','মেয়ে','Bengali sentences · Daily life','Sentence','bn')+cr('ওর মেয়ে কোথায়?','মেয়ে','Bengali sentences · Questions','Sentence','bn')),false)});
+const e3=()=>entryFrame('18 · Hindustani entry: no card has the word','The empty state says so plainly and points to the course, where the word may come later. No count is shown beside the title.',
+ {scrolled:false,h:'पतंग',cls:'script',lang:'hi',ipa:'[pəˈtəŋɡ]',pos:'noun, f',mean:['kite (the flying toy)','moth'],st:'Not in any deck',
+ sec:`<div class="hd2 chg"><p class="t-h">Cards with this word</p></div><div class="card chg" style="margin-top:4px"><p class="t-body"><b>No card in your decks has this word yet.</b></p><p class="t-sm" style="margin:4px 0 12px">Your Hindustani course may teach it later. You can look through the course to find where it fits.</p><button class="btn tonal full">Open the Hindustani course</button></div>`});
+const e4=()=>entryFrame('19 · Hindustani entry, cards (किताब)','The same section in Hindustani: the word is highlighted in Devanagari, and a card written in the other script keeps its own form.',
+ {scrolled:false,h:'किताब',cls:'script',lang:'hi',ipa:'[kɪˈtaːb]',pos:'noun, f',mean:['book'],st:'<span class="mastery m-learning">Learning</span>',
+ sec:cardsSec('7 cards',7,grp('Words',cr('किताब','किताब','Hindustani core · School','Word','hi'))+grp('Phrases',cr('मेरी किताब','किताब','Hindustani core · Possessions','Phrase','hi'))+grp('Sentences',cr('यह किताब बहुत अच्छी है।','किताब','Hindustani sentences · Opinions','Sentence','hi')+cr('मेज़ पर एक किताब है।','किताब','Hindustani sentences · Places','Sentence','hi')+cr('मैंने कल किताब पढ़ी।','किताब','Hindustani sentences · Past','Sentence','hi')),true)});
+const SECTIONS=[
+ ['Compared with Decks','The built Decks tab and the built Words tab shared nothing but the language bar. These are the Decks pieces the Words tab now reuses.',[decksRef,f1]],
+ ['Spanish (the pilot language)','Default, scrolling, dragging, search, nothing found, not downloaded, downloading, and the card’s info sheet.',[f2,f3,f4,f5,f6,f7,f8,()=>e1(false),()=>e1(true)]],
+ ['Bengali','',[f9,f10,f11,e2]],
+ ['Hindustani','One pack, two scripts.',[f12,f13,f14,f15,e4,e3]]];
+function build(){
+ const p=PAL[S.theme];const root=document.getElementById('root');
+ root.style.cssText=Object.entries(p).map(([k,v])=>`--${k}:${v}`).join(';');
+ root.className=S.hl=='1'?'hl-on':'';
+ document.documentElement.dataset.theme=S.theme;
+ root.innerHTML=SECTIONS.map(([t,d,fs])=>`<section class="opt"><h2>${t}</h2>${d?`<p class="cap1">${d}</p>`:''}<div class="frames">${fs.map(f=>f()).join('')}</div></section>`).join('');
+ document.querySelectorAll('.seg').forEach(s=>s.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',S[s.dataset.k]==b.dataset.v)));
+}
+document.querySelectorAll('.seg').forEach(s=>s.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S[s.dataset.k]=b.dataset.v;build();}));
+build();
+</script>
+</body>
+</html>
