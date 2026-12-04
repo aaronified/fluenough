@@ -146,6 +146,22 @@ examples:
   #   (slang for a guy), faszén (charcoal: the `fasz` stems are anchored on
   #   the vulgar endings, never `^fasz`), akasztófa (gallows), csukló (wrist, ordinary: only the cut-the-wrists
   #   phrases are blocked).
+  # Batch-3 review additions (examples only): `kanos` (horny), the plural
+  # possessives of `mell` (breasts: `melleid`; the bare `mell` stays, and so do
+  # `mellett`, `mellé`, `mellkas`), `töke` and its possessives (testicle; `tök`,
+  # pumpkin or very, stays; `tőke`, capital, is another spelling), `heréj-`
+  # (testicles), `okádék`, `beszar-`, `meztelen-` (naked), `fing-` (fart), and
+  # phrases for the insults `egy barom` / `barom vagy` (`barom` alone is cattle,
+  # also `baromfi`, `barométer`, `baromi`) and `kissé fogyatékos` / `te
+  # fogyatékos` (`fogyatékos` alone, disabled, stays; the English side cannot
+  # block `retarded`: tools/dictionary_block_en.yaml is shared).
+  # Tool gap, not fixable in config (batch-3 review): about 5,700 of 74,664
+  # records have only senses that are inflected forms written as plain glosses
+  # (`third-person singular single-possession possessive of halom`) with no
+  # form_of, alt_of or form-of tag, so the form-of redirect and the filters
+  # miss them. Their senses carry no tag (5,458 of 5,701 have none at all; 219
+  # only `participle`, `rare`, ...), so no tag in `drop_sense_tags` can select
+  # them: a `filters.drop_gloss_patterns` option is needed in the tools.
   max_digits: 4
   block_words:
       ["szex", "szexuális", "szexuálisan", "szexualitás", "szexi", "szexis", "szexshop",
@@ -192,7 +208,9 @@ examples:
        "^dild", "^kurv", "^kuraf", "^fasz(?:f|k|ság|ba$|om$|od$|át$|ával$|nak$|t$|ok$|ra$|ért$)", "^geci", "^segg", "^picsa", "^picsá",
        "^csöcs", "basz(?:ik|ott|ni|ás|d)$", "^basz(?!k)", "^kefél", "^szarház",
        "^szarjank", "^buzi", "^néger", "^mongoloid", "^rohadék", "^óvszer", "^gumióvszer",
-       "^kondom", "megerőszak", "^öngyilk", "^felakaszt", "^pornó", "^tatoeba"]
+       "^kondom", "megerőszak", "^öngyilk", "^felakaszt", "^pornó", "^tatoeba",
+       "^kanos", "^mell(?:ei|eid|eim|eik|eink|eitek)$", "^töke(?:i|im|id|ik|ink|itek|it)?$", "^tökét$",
+       "^heréj", "^okádék", "^beszar", "^meztelen", "^fing(?:ik|ott|ni|ás|j|om|od)?$"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary (kill oneself, hang, drown,
   # shoot, burn oneself, cut the wrists, throw oneself in front of a train, end
@@ -200,6 +218,8 @@ examples:
   # left alone. Hungarian reflexive: magam, magad, magát, magunkat, magatokat.
   block_phrases:
       ["\\bnemi erőszak",
+       "\\begy (?:\\w+ )?barom\\b", "\\bbarom vagy\\b", "\\bkissé fogyatékos\\b",
+       "\\bte fogyatékos\\b", "\\bfogyatékos vagy\\b",
        "\\bmegöl(?:ni|tem|ted|te|tük|tétek|ték|töm|öm|öd|i|ik|ném|néd|né|nénk|nék|je|jem|jed)\\b (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
        "\\b(?:magam|magad|magát|magunkat|magatokat) (?:\\w+ ){0,2}megöl(?:ni|tem|ted|te|tük|tétek|ték|töm|öm|öd|i|ik|ném|néd|né|nénk|nék|je|jem|jed)\\b",
        "\\bfelköt\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
