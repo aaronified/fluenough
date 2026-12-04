@@ -1,0 +1,1184 @@
+schema: 1
+id: "or-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-1100"
+    target: "ଆଜି"
+    reading: "āji"
+    ipa: "ad͡ʒi"
+    phonetic: "[ad͡ʒi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଆଜି ଘରେ ଅଛି।"
+        reading: "mũ āji ghare achi."
+        ipa: "mũ ad͡ʒi ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଆଜି ପାଣି ନାହିଁ।"
+        reading: "āji pāṇi nāhĩ."
+        ipa: "ad͡ʒi paɳi n̪aɦĩ"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1101"
+    target: "ଗତକାଲି"
+    reading: "gatakāli"
+    ipa: "ɡɔt̪ɔkali"
+    phonetic: "[ɡɔt̪ɔkali]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଗତକାଲି ଘରେ ଥିଲି।"
+        reading: "mũ gatakāli ghare thili."
+        ipa: "mũ ɡɔt̪ɔkali ɡʱɔɾe t̪ʰili"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଥିଲି", base: "ଅଛ", reading: "acha" }
+      - target: "ତୁମେ ଗତକାଲି ଘରେ ଥିଲ କି?"
+        reading: "tume gatakāli ghare thila ki?"
+        ipa: "t̪ume ɡɔt̪ɔkali ɡʱɔɾe t̪ʰilɔ ki"
+        bases:
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଥିଲ", base: "ଅଛ", reading: "acha" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1102"
+    target: "କାଲି"
+    reading: "kāli"
+    ipa: "kali"
+    phonetic: "[kali]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ କାଲି ଆସିବି।"
+        reading: "mũ kāli āsibi."
+        ipa: "mũ kali asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ଆପଣ କାଲି ଆସିବେ କି?"
+        reading: "āpaṇa kāli āsibe ki?"
+        ipa: "apɔɳɔ kali asibe ki"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଆସିବେ", ref: "or-1003" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1103"
+    target: "ଏବେ"
+    reading: "ebe"
+    ipa: "ebe"
+    phonetic: "[ebe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଏବେ ଘରେ ଅଛି।"
+        reading: "mũ ebe ghare achi."
+        ipa: "mũ ebe ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ଏବେ ଆସୁଛି।"
+        reading: "mũ ebe āsuchi."
+        ipa: "mũ ebe asut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସୁଛି", ref: "or-1003" }
+  - id: "or-1104"
+    target: "ପୁଣି"
+    reading: "puṇi"
+    ipa: "puɳi"
+    phonetic: "[puɳi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପୁଣି ଆସିବି।"
+        reading: "mũ puṇi āsibi."
+        ipa: "mũ puɳi asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ଆପଣ ପୁଣି ଆସିବେ କି?"
+        reading: "āpaṇa puṇi āsibe ki?"
+        ipa: "apɔɳɔ puɳi asibe ki"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଆସିବେ", ref: "or-1003" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1105"
+    target: "ଏଠାରେ"
+    reading: "eṭhāre"
+    ipa: "eʈʰaɾe"
+    phonetic: "[eʈʰaɾe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଏଠାରେ ଅଛି।"
+        reading: "mũ eṭhāre achi."
+        ipa: "mũ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏଠାରେ ପାଣି ଅଛି।"
+        reading: "eṭhāre pāṇi achi."
+        ipa: "eʈʰaɾe paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1106"
+    target: "ସେଠାରେ"
+    reading: "seṭhāre"
+    ipa: "seʈʰaɾe"
+    phonetic: "[seʈʰaɾe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋ ଭାଇ ସେଠାରେ ଅଛି।"
+        reading: "mo bhāi seṭhāre achi."
+        ipa: "mo bʱai seʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେଠାରେ ପାଣି ନାହିଁ।"
+        reading: "seṭhāre pāṇi nāhĩ."
+        ipa: "seʈʰaɾe paɳi n̪aɦĩ"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1107"
+    target: "ପାଖ"
+    reading: "pākha"
+    ipa: "pakʰɔ"
+    phonetic: "[pakʰɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପାଖ ଘର ବଡ଼।"
+        reading: "pākha ghara baṛa."
+        ipa: "pakʰɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୋ ପାଖ ଘର ଭଲ।"
+        reading: "mo pākha ghara bhala."
+        ipa: "mo pakʰɔ ɡʱɔɾɔ bʱɔlɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-1108"
+    target: "ଆଗ"
+    reading: "āga"
+    ipa: "aɡɔ"
+    phonetic: "[aɡɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଗ ଆପଣ, ପରେ ମୁଁ।"
+        reading: "āga āpaṇa, pare mũ."
+        ipa: "aɡɔ apɔɳɔ pɔɾe mũ"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ପରେ", ref: "or-1109" }
+          - { word: "ମୁଁ", ref: "or-0003" }
+      - target: "ମୁଁ ଆଗ ଯାଉଛି।"
+        reading: "mũ āga jāuchi."
+        ipa: "mũ aɡɔ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+  - id: "or-1109"
+    target: "ପରେ"
+    reading: "pare"
+    ipa: "pɔɾe"
+    phonetic: "[pɔɾe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପରେ ଆସିବି।"
+        reading: "mũ pare āsibi."
+        ipa: "mũ pɔɾe asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ଆଗ ଆପଣ, ପରେ ମୁଁ।"
+        reading: "āga āpaṇa, pare mũ."
+        ipa: "aɡɔ apɔɳɔ pɔɾe mũ"
+        bases:
+          - { word: "ଆଗ", ref: "or-1108" }
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ମୁଁ", ref: "or-0003" }
+  - id: "or-1110"
+    target: "ଆଉ"
+    reading: "āu"
+    ipa: "au"
+    phonetic: "[au]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଉ ଚା ଦିଅନ୍ତୁ।"
+        reading: "āu cā diantu."
+        ipa: "au t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଆଉ ପାଣି ଅଛି।"
+        reading: "āu pāṇi achi."
+        ipa: "au paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1111"
+    target: "ଆହୁରି"
+    reading: "āhuri"
+    ipa: "aɦuɾi"
+    phonetic: "[aɦuɾi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଆହୁରି ଚା ଦିଅନ୍ତୁ।"
+        reading: "mote āhuri cā diantu."
+        ipa: "mot̪e aɦuɾi t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଏହା ଆହୁରି ବଡ଼।"
+        reading: "ehā āhuri baṛa."
+        ipa: "eɦa aɦuɾi bɔɽɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1112"
+    target: "ମଧ୍ୟ"
+    reading: "madhya"
+    ipa: "mɔd̪ʱjɔ"
+    phonetic: "[mɔd̪ʱjɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମଧ୍ୟ ଯାଉଛି।"
+        reading: "mũ madhya jāuchi."
+        ipa: "mũ mɔd̪ʱjɔ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ସେ ମଧ୍ୟ ଘରେ ଅଛନ୍ତି।"
+        reading: "se madhya ghare achanti."
+        ipa: "se mɔd̪ʱjɔ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1113"
+    target: "ବି"
+    reading: "bi"
+    ipa: "bi"
+    phonetic: "[bi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ବି ଯାଉଛି।"
+        reading: "mũ bi jāuchi."
+        ipa: "mũ bi d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ମୋ ଭାଇ ବି ଘରେ ଅଛି।"
+        reading: "mo bhāi bi ghare achi."
+        ipa: "mo bʱai bi ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1114"
+    target: "ହିଁ"
+    reading: "hĩ"
+    ipa: "ɦĩ"
+    phonetic: "[ɦĩ]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ହିଁ ଯାଉଛି।"
+        reading: "mũ hĩ jāuchi."
+        ipa: "mũ ɦĩ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ଏହା ହିଁ ମୋ ଘର।"
+        reading: "ehā hĩ mo ghara."
+        ipa: "eɦa ɦĩ mo ɡʱɔɾɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-1115"
+    target: "କେବଳ"
+    reading: "kebaḷa"
+    ipa: "kebɔɭɔ"
+    phonetic: "[kebɔɭɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କେବଳ ମୁଁ ଯାଉଛି।"
+        reading: "kebaḷa mũ jāuchi."
+        ipa: "kebɔɭɔ mũ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ଏହା କେବଳ ଦୁଇ ଟଙ୍କା।"
+        reading: "ehā kebaḷa dui ṭaṅkā."
+        ipa: "eɦa kebɔɭɔ d̪ui ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+  - id: "or-1116"
+    target: "ଖାଲି"
+    reading: "khāli"
+    ipa: "kʰali"
+    phonetic: "[kʰali]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଖାଲି ମୁଁ ଘରେ ଅଛି।"
+        reading: "khāli mũ ghare achi."
+        ipa: "kʰali mũ ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ଖାଲି ପାଣି।"
+        reading: "ehā khāli pāṇi."
+        ipa: "eɦa kʰali paɳi"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ପାଣି", ref: "or-0005" }
+  - id: "or-1117"
+    target: "ମାତ୍ର"
+    reading: "mātra"
+    ipa: "mat̪ɾɔ"
+    phonetic: "[mat̪ɾɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଦୁଇ ଟଙ୍କା ମାତ୍ର।"
+        reading: "ehā dui ṭaṅkā mātra."
+        ipa: "eɦa d̪ui ʈɔŋka mat̪ɾɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ସେ ପିଲା ମାତ୍ର।"
+        reading: "se pilā mātra."
+        ipa: "se pila mat̪ɾɔ"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ପିଲା", ref: "or-0511" }
+  - id: "or-1118"
+    target: "ଖୁବ୍"
+    reading: "khub"
+    ipa: "kʰub"
+    phonetic: "[kʰub]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଖୁବ୍ ବଡ଼।"
+        reading: "ehā khub baṛa."
+        ipa: "eɦa kʰub bɔɽɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୁଁ ଖୁବ୍ ଭଲ ଅଛି।"
+        reading: "mũ khub bhala achi."
+        ipa: "mũ kʰub bʱɔlɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1119"
+    target: "ବେଶି"
+    reading: "beśi"
+    ipa: "besi"
+    phonetic: "[besi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ବେଶି ଚା ଦିଅନ୍ତୁ।"
+        reading: "mote beśi cā diantu."
+        ipa: "mot̪e besi t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଏ ଘର ବେଶି ବଡ଼।"
+        reading: "e ghara beśi baṛa."
+        ipa: "e ɡʱɔɾɔ besi bɔɽɔ"
+        bases:
+          - { word: "ଏ", ref: "or-0455" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1120"
+    target: "ଅଧିକ"
+    reading: "adhika"
+    ipa: "ɔd̪ʱikɔ"
+    phonetic: "[ɔd̪ʱikɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଅଧିକ ପାଣି ଦିଅନ୍ତୁ।"
+        reading: "mote adhika pāṇi diantu."
+        ipa: "mot̪e ɔd̪ʱikɔ paɳi d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଏହା ଅଧିକ ବଡ଼।"
+        reading: "ehā adhika baṛa."
+        ipa: "eɦa ɔd̪ʱikɔ bɔɽɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1121"
+    target: "କମ୍"
+    reading: "kam"
+    ipa: "kɔm"
+    phonetic: "[kɔm]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ କମ୍ ଚା ଦିଅନ୍ତୁ।"
+        reading: "mote kam cā diantu."
+        ipa: "mot̪e kɔm t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଏହା କମ୍ ବଡ଼।"
+        reading: "ehā kam baṛa."
+        ipa: "eɦa kɔm bɔɽɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1122"
+    target: "ଟିକିଏ"
+    reading: "ṭikie"
+    ipa: "ʈikie"
+    phonetic: "[ʈikie]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଟିକିଏ ପାଣି ଦିଅନ୍ତୁ।"
+        reading: "mote ṭikie pāṇi diantu."
+        ipa: "mot̪e ʈikie paɳi d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଏହା ଟିକିଏ ବଡ଼।"
+        reading: "ehā ṭikie baṛa."
+        ipa: "eɦa ʈikie bɔɽɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1123"
+    target: "ଅଳ୍ପ"
+    reading: "aḷpa"
+    ipa: "ɔɭpɔ"
+    phonetic: "[ɔɭpɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଅଳ୍ପ ପାଣି ଅଛି।"
+        reading: "ghare aḷpa pāṇi achi."
+        ipa: "ɡʱɔɾe ɔɭpɔ paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେଠାରେ ଅଳ୍ପ ଲୋକ ଅଛନ୍ତି।"
+        reading: "seṭhāre aḷpa loka achanti."
+        ipa: "seʈʰaɾe ɔɭpɔ lokɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେଠାରେ", ref: "or-1106" }
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1124"
+    target: "ଧୀରେ"
+    reading: "dhīre"
+    ipa: "d̪ʱiɾe"
+    phonetic: "[d̪ʱiɾe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଦୟାକରି ଧୀରେ କୁହନ୍ତୁ।"
+        reading: "dayākari dhīre kuhantu."
+        ipa: "d̪ɔjakɔɾi d̪ʱiɾe kuɦɔn̪t̪u"
+        bases:
+          - { word: "ଦୟାକରି", base: "ଦୟାକରି", reading: "dayākari" }
+          - { word: "କୁହନ୍ତୁ", ref: "or-1006" }
+      - target: "ମୁଁ ଧୀରେ ଯାଉଛି।"
+        reading: "mũ dhīre jāuchi."
+        ipa: "mũ d̪ʱiɾe d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+  - id: "or-1125"
+    target: "ଆସ୍ତେ"
+    reading: "āste"
+    ipa: "ast̪e"
+    phonetic: "[ast̪e]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆସ୍ତେ କୁହନ୍ତୁ।"
+        reading: "āste kuhantu."
+        ipa: "ast̪e kuɦɔn̪t̪u"
+        bases:
+          - { word: "କୁହନ୍ତୁ", ref: "or-1006" }
+      - target: "ମୁଁ ଆସ୍ତେ ଯାଉଛି।"
+        reading: "mũ āste jāuchi."
+        ipa: "mũ ast̪e d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+  - id: "or-1126"
+    target: "ଶୀଘ୍ର"
+    reading: "śīghra"
+    ipa: "siɡʱɾɔ"
+    phonetic: "[siɡʱɾɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଶୀଘ୍ର ଆସିବି।"
+        reading: "mũ śīghra āsibi."
+        ipa: "mũ siɡʱɾɔ asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ଆପଣ ଶୀଘ୍ର ଆସିବେ କି?"
+        reading: "āpaṇa śīghra āsibe ki?"
+        ipa: "apɔɳɔ siɡʱɾɔ asibe ki"
+        bases:
+          - { word: "ଆପଣ", ref: "or-0004" }
+          - { word: "ଆସିବେ", ref: "or-1003" }
+          - { word: "କି", ref: "or-0410" }
+  - id: "or-1127"
+    target: "ଝଟ୍"
+    reading: "jhaṭ"
+    ipa: "d͡ʒʱɔʈ"
+    phonetic: "[d͡ʒʱɔʈ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଝଟ୍ ଆସୁଛି।"
+        reading: "mũ jhaṭ āsuchi."
+        ipa: "mũ d͡ʒʱɔʈ asut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସୁଛି", ref: "or-1003" }
+      - target: "ସେ ଝଟ୍ ଯାଉଛନ୍ତି।"
+        reading: "se jhaṭ jāuchanti."
+        ipa: "se d͡ʒʱɔʈ d͡ʒaut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଯାଉଛନ୍ତି", ref: "or-1002" }
+  - id: "or-1128"
+    target: "ଜଲଦି"
+    reading: "jaladi"
+    ipa: "d͡ʒɔlɔd̪i"
+    phonetic: "[d͡ʒɔlɔd̪i]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଜଲଦି ଯାଉଛି।"
+        reading: "mũ jaladi jāuchi."
+        ipa: "mũ d͡ʒɔlɔd̪i d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ମୁଁ ଜଲଦି ଆସିବି।"
+        reading: "mũ jaladi āsibi."
+        ipa: "mũ d͡ʒɔlɔd̪i asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+  - id: "or-1129"
+    target: "ବେଗି"
+    reading: "begi"
+    ipa: "beɡi"
+    phonetic: "[beɡi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ବେଗି ଆସିବି।"
+        reading: "mũ begi āsibi."
+        ipa: "mũ beɡi asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ସେ ବେଗି ଆସିବେ।"
+        reading: "se begi āsibe."
+        ipa: "se beɡi asibe"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସିବେ", ref: "or-1003" }
+  - id: "or-1130"
+    target: "ତୁରନ୍ତ"
+    reading: "turanta"
+    ipa: "t̪uɾɔn̪t̪ɔ"
+    phonetic: "[t̪uɾɔn̪t̪ɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ତୁରନ୍ତ ଯାଉଛି।"
+        reading: "mũ turanta jāuchi."
+        ipa: "mũ t̪uɾɔn̪t̪ɔ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ସେ ତୁରନ୍ତ ଆସୁଛନ୍ତି।"
+        reading: "se turanta āsuchanti."
+        ipa: "se t̪uɾɔn̪t̪ɔ asut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସୁଛନ୍ତି", ref: "or-1003" }
+  - id: "or-1131"
+    target: "ହଠାତ୍"
+    reading: "haṭhāt"
+    ipa: "ɦɔʈʰat̪"
+    phonetic: "[ɦɔʈʰat̪]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ହଠାତ୍ ଆସିଲେ।"
+        reading: "se haṭhāt āsile."
+        ipa: "se ɦɔʈʰat̪ asile"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସିଲେ", ref: "or-1003" }
+      - target: "ହଠାତ୍ ପାଣି ନାହିଁ।"
+        reading: "haṭhāt pāṇi nāhĩ."
+        ipa: "ɦɔʈʰat̪ paɳi n̪aɦĩ"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-1132"
+    target: "ସବୁବେଳେ"
+    reading: "sabubeḷe"
+    ipa: "sɔbubeɭe"
+    phonetic: "[sɔbubeɭe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସବୁବେଳେ ଘରେ ଅଛି।"
+        reading: "mũ sabubeḷe ghare achi."
+        ipa: "mũ sɔbubeɭe ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେ ସବୁବେଳେ ଭଲ ଅଛନ୍ତି।"
+        reading: "se sabubeḷe bhala achanti."
+        ipa: "se sɔbubeɭe bʱɔlɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1133"
+    target: "ସବୁଠି"
+    reading: "sabuṭhi"
+    ipa: "sɔbuʈʰi"
+    phonetic: "[sɔbuʈʰi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସବୁଠି ପାଣି ଅଛି।"
+        reading: "sabuṭhi pāṇi achi."
+        ipa: "sɔbuʈʰi paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସବୁଠି ଲୋକ ଅଛନ୍ତି।"
+        reading: "sabuṭhi loka achanti."
+        ipa: "sɔbuʈʰi lokɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1134"
+    target: "ବାରଂବାର"
+    reading: "bāraṁbāra"
+    ipa: "baɾɔ̃baɾɔ"
+    phonetic: "[baɾɔ̃baɾɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେ ବାରଂବାର ଆସୁଛନ୍ତି।"
+        reading: "se bāraṁbāra āsuchanti."
+        ipa: "se baɾɔ̃baɾɔ asut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସୁଛନ୍ତି", ref: "or-1003" }
+      - target: "ମୁଁ ବାରଂବାର ଆସୁଛି।"
+        reading: "mũ bāraṁbāra āsuchi."
+        ipa: "mũ baɾɔ̃baɾɔ asut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସୁଛି", ref: "or-1003" }
+  - id: "or-1135"
+    target: "ଡେରି"
+    reading: "ḍeri"
+    ipa: "ɖeɾi"
+    phonetic: "[ɖeɾi]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଡେରି ଆସୁଛି।"
+        reading: "mũ ḍeri āsuchi."
+        ipa: "mũ ɖeɾi asut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସୁଛି", ref: "or-1003" }
+      - target: "ସେ ଡେରି ଆସିଲେ।"
+        reading: "se ḍeri āsile."
+        ipa: "se ɖeɾi asile"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଆସିଲେ", ref: "or-1003" }
+  - id: "or-1136"
+    target: "ନିଶ୍ଚୟ"
+    reading: "niścaya"
+    ipa: "n̪ist͡ʃɔjɔ"
+    phonetic: "[n̪ist͡ʃɔjɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ନିଶ୍ଚୟ ଆସିବି।"
+        reading: "mũ niścaya āsibi."
+        ipa: "mũ n̪ist͡ʃɔjɔ asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ସେ ନିଶ୍ଚୟ ଘରେ ଅଛନ୍ତି।"
+        reading: "se niścaya ghare achanti."
+        ipa: "se n̪ist͡ʃɔjɔ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1137"
+    target: "ଅବଶ୍ୟ"
+    reading: "abaśya"
+    ipa: "ɔbɔsjɔ"
+    phonetic: "[ɔbɔsjɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଅବଶ୍ୟ ଆସିବି।"
+        reading: "mũ abaśya āsibi."
+        ipa: "mũ ɔbɔsjɔ asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+      - target: "ଅବଶ୍ୟ ପାଣି ଅଛି।"
+        reading: "abaśya pāṇi achi."
+        ipa: "ɔbɔsjɔ paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1138"
+    target: "ନିହାତି"
+    reading: "nihāti"
+    ipa: "n̪iɦat̪i"
+    phonetic: "[n̪iɦat̪i]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ନିହାତି ଯିବି।"
+        reading: "mũ nihāti jibi."
+        ipa: "mũ n̪iɦat̪i d͡ʒibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଯିବି", ref: "or-1002" }
+      - target: "ସେ ନିହାତି ଘରେ ଅଛନ୍ତି।"
+        reading: "se nihāti ghare achanti."
+        ipa: "se n̪iɦat̪i ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1139"
+    target: "ହୁଏତ"
+    reading: "hueta"
+    ipa: "ɦuet̪ɔ"
+    phonetic: "[ɦuet̪ɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହୁଏତ ସେ ଘରେ ଅଛନ୍ତି।"
+        reading: "hueta se ghare achanti."
+        ipa: "ɦuet̪ɔ se ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ହୁଏତ ମୁଁ ଆସିବି।"
+        reading: "hueta mũ āsibi."
+        ipa: "ɦuet̪ɔ mũ asibi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆସିବି", ref: "or-1003" }
+  - id: "or-1140"
+    target: "ବୋଧେ"
+    reading: "bodhe"
+    ipa: "bod̪ʱe"
+    phonetic: "[bod̪ʱe]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବୋଧେ ସେ ଘରେ ଅଛି।"
+        reading: "bodhe se ghare achi."
+        ipa: "bod̪ʱe se ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ବୋଧେ ଏହା ବଡ଼।"
+        reading: "bodhe ehā baṛa."
+        ipa: "bod̪ʱe eɦa bɔɽɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1141"
+    target: "ପ୍ରାୟ"
+    reading: "prāya"
+    ipa: "pɾajɔ"
+    phonetic: "[pɾajɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପ୍ରାୟ ସବୁ ଘର ବଡ଼।"
+        reading: "prāya sabu ghara baṛa."
+        ipa: "pɾajɔ sɔbu ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ସବୁ", ref: "or-0468" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ସେଠାରେ ପ୍ରାୟ କୋଡ଼ିଏ ଲୋକ ଅଛନ୍ତି।"
+        reading: "seṭhāre prāya koṛie loka achanti."
+        ipa: "seʈʰaɾe pɾajɔ koɽie lokɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେଠାରେ", ref: "or-1106" }
+          - { word: "କୋଡ଼ିଏ", ref: "or-0570" }
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1142"
+    target: "ଏକୁଟିଆ"
+    reading: "ekuṭiā"
+    ipa: "ekuʈia"
+    phonetic: "[ekuʈia]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଏକୁଟିଆ ଘରେ ଅଛି।"
+        reading: "mũ ekuṭiā ghare achi."
+        ipa: "mũ ekuʈia ɡʱɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ସେ ଏକୁଟିଆ ଯାଉଛନ୍ତି।"
+        reading: "se ekuṭiā jāuchanti."
+        ipa: "se ekuʈia d͡ʒaut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଯାଉଛନ୍ତି", ref: "or-1002" }
+  - id: "or-1143"
+    target: "ଏକଦମ୍"
+    reading: "ekadam"
+    ipa: "ekɔd̪ɔm"
+    phonetic: "[ekɔd̪ɔm]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଏକଦମ୍ ଭଲ ଅଛି।"
+        reading: "mũ ekadam bhala achi."
+        ipa: "mũ ekɔd̪ɔm bʱɔlɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ଏକଦମ୍ ଭଲ।"
+        reading: "ehā ekadam bhala."
+        ipa: "eɦa ekɔd̪ɔm bʱɔlɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-1144"
+    target: "କ୍ରମଶ"
+    reading: "kramaśa"
+    ipa: "kɾɔmɔsɔ"
+    phonetic: "[kɾɔmɔsɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପିଲା କ୍ରମଶ ବଡ଼ ହେଉଛି।"
+        reading: "pilā kramaśa baṛa heuchi."
+        ipa: "pila kɾɔmɔsɔ bɔɽɔ ɦeut͡ʃʰi"
+        bases:
+          - { word: "ପିଲା", ref: "or-0511" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ହେଉଛି", ref: "or-1008" }
+      - target: "ସେ କ୍ରମଶ ଭଲ ହେଉଛନ୍ତି।"
+        reading: "se kramaśa bhala heuchanti."
+        ipa: "se kɾɔmɔsɔ bʱɔlɔ ɦeut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ହେଉଛନ୍ତି", ref: "or-1008" }
+  - id: "or-1145"
+    target: "ପ୍ରତ୍ୟେକ"
+    reading: "pratyeka"
+    ipa: "pɾɔt̪jekɔ"
+    phonetic: "[pɾɔt̪jekɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପ୍ରତ୍ୟେକ ଘର ବଡ଼।"
+        reading: "pratyeka ghara baṛa."
+        ipa: "pɾɔt̪jekɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ପ୍ରତ୍ୟେକ ଲୋକ ଭଲ ଅଛନ୍ତି।"
+        reading: "pratyeka loka bhala achanti."
+        ipa: "pɾɔt̪jekɔ lokɔ bʱɔlɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1146"
+    target: "ଯାଏ"
+    reading: "jāe"
+    ipa: "d͡ʒae"
+    phonetic: "[d͡ʒae]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସହର ଯାଏ ଯାଉଛି।"
+        reading: "mũ sahara jāe jāuchi."
+        ipa: "mũ sɔɦɔɾɔ d͡ʒae d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+      - target: "ମୁଁ ଘର ଯାଏ ଯାଉଛି।"
+        reading: "mũ ghara jāe jāuchi."
+        ipa: "mũ ɡʱɔɾɔ d͡ʒae d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }
+  - id: "or-1147"
+    target: "ସୁଦ୍ଧା"
+    reading: "suddhā"
+    ipa: "sud̪d̪ʱa"
+    phonetic: "[sud̪d̪ʱa]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସୁଦ୍ଧା ଜାଣେ ନାହିଁ।"
+        reading: "mũ suddhā jāṇe nāhĩ."
+        ipa: "mũ sud̪d̪ʱa d͡ʒaɳe n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଜାଣେ", ref: "or-1017" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ପିଲା ସୁଦ୍ଧା ଜାଣେ।"
+        reading: "pilā suddhā jāṇe."
+        ipa: "pila sud̪d̪ʱa d͡ʒaɳe"
+        bases:
+          - { word: "ପିଲା", ref: "or-0511" }
+          - { word: "ଜାଣେ", ref: "or-1017" }
+  - id: "or-1148"
+    target: "ତକ"
+    reading: "taka"
+    ipa: "t̪ɔkɔ"
+    phonetic: "[t̪ɔkɔ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ କାଲି ତକ ଏଠାରେ ଅଛି।"
+        reading: "mũ kāli taka eṭhāre achi."
+        ipa: "mũ kali t̪ɔkɔ eʈʰaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କାଲି", ref: "or-1102" }
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ସହର ତକ ଯାଉଛି।"
+        reading: "mũ sahara taka jāuchi."
+        ipa: "mũ sɔɦɔɾɔ t̪ɔkɔ d͡ʒaut͡ʃʰi"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ସହର", ref: "or-0604" }
+          - { word: "ଯାଉଛି", ref: "or-1002" }

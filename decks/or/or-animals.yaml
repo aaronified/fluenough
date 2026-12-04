@@ -1,0 +1,710 @@
+schema: 1
+id: "or-animals"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-5600"
+    target: "ଗାଈ"
+    reading: "gāī"
+    ipa: "ɡai"
+    phonetic: "[ɡai]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗାଈ ଦୁଧ ଦିଏ।"
+        reading: "gāī dudha die."
+        ipa: "ɡai d̪ud̪ʱɔ d̪ie"
+        bases:
+          - { word: "ଦୁଧ", ref: "or-4219" }
+          - { word: "ଦିଏ", ref: "or-1009" }
+      - target: "ମୋ ଅଜାଙ୍କ ଗାଈ ଅଛି।"
+        reading: "mo ajāṅka gāī achi."
+        ipa: "mo ɔd͡ʒaŋkɔ ɡai ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଅଜାଙ୍କ", ref: "or-0513" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5601"
+    target: "ଗୋରୁ"
+    reading: "goru"
+    ipa: "ɡoɾu"
+    phonetic: "[ɡoɾu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗାଁରେ ଅନେକ ଗୋରୁ ଅଛି।"
+        reading: "gām̐re aneka goru achi."
+        ipa: "ɡãɾe ɔn̪ekɔ ɡoɾu ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁରେ", ref: "or-0603" }
+          - { word: "ଅନେକ", ref: "or-1202" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଗୋରୁ ଗୋଶାଳାରେ ଅଛି।"
+        reading: "goru gośāḷāre achi."
+        ipa: "ɡoɾu ɡosaɭaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗୋଶାଳାରେ", ref: "or-5227" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5602"
+    target: "ମଇଁଷି"
+    reading: "maĩṣi"
+    ipa: "mɔĩsi"
+    phonetic: "[mɔĩsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମଇଁଷି ବଡ଼।"
+        reading: "maĩṣi baṛa."
+        ipa: "mɔĩsi bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମଇଁଷି ପୋଖରୀରେ ଅଛି।"
+        reading: "maĩṣi pokharīre achi."
+        ipa: "mɔĩsi pokʰɔɾiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ପୋଖରୀରେ", ref: "or-5220" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5603"
+    target: "ଛେଳି"
+    reading: "cheḷi"
+    ipa: "t͡ʃʰeɭi"
+    phonetic: "[t͡ʃʰeɭi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଛେଳି ଛୋଟ।"
+        reading: "cheḷi choṭa."
+        ipa: "t͡ʃʰeɭi t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ଛେଳି ବଗିଚାରେ ଅଛି।"
+        reading: "cheḷi bagicāre achi."
+        ipa: "t͡ʃʰeɭi bɔɡit͡ʃaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଗିଚାରେ", ref: "or-5208" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5604"
+    target: "ଭେଡ଼ା"
+    reading: "bheṛā"
+    ipa: "bʱeɽa"
+    phonetic: "[bʱeɽa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭେଡ଼ା ଧଳା।"
+        reading: "bheṛā dhaḷā."
+        ipa: "bʱeɽa d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+      - target: "ଭେଡ଼ା ଜମିରେ ଅଛି।"
+        reading: "bheṛā jamire achi."
+        ipa: "bʱeɽa d͡ʒɔmiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଜମିରେ", ref: "or-5229" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5605"
+    target: "ଘୋଡ଼ା"
+    reading: "ghoṛā"
+    ipa: "ɡʱoɽa"
+    phonetic: "[ɡʱoɽa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘୋଡ଼ା ଶୀଘ୍ର ଯାଏ।"
+        reading: "ghoṛā śīghra jāe."
+        ipa: "ɡʱoɽa siɡʱɾɔ d͡ʒae"
+        bases:
+          - { word: "ଶୀଘ୍ର", ref: "or-1126" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ଘୋଡ଼ା ବଡ଼।"
+        reading: "ghoṛā baṛa."
+        ipa: "ɡʱoɽa bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5606"
+    target: "ଗଧ"
+    reading: "gadha"
+    ipa: "ɡɔd̪ʱɔ"
+    phonetic: "[ɡɔd̪ʱɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗଧ ବସ୍ତା ବହେ।"
+        reading: "gadha bastā bahe."
+        ipa: "ɡɔd̪ʱɔ bɔst̪a bɔɦe"
+        bases:
+          - { word: "ବସ୍ତା", ref: "or-4302" }
+          - { word: "ବହେ", ref: "or-1622" }
+      - target: "ଗଧ ଛୋଟ।"
+        reading: "gadha choṭa."
+        ipa: "ɡɔd̪ʱɔ t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5607"
+    target: "ହାତୀ"
+    reading: "hātī"
+    ipa: "ɦat̪i"
+    phonetic: "[ɦat̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହାତୀ ବଡ଼।"
+        reading: "hātī baṛa."
+        ipa: "ɦat̪i bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ହାତୀ ଜଙ୍ଗଲରେ ଅଛି।"
+        reading: "hātī jaṅgalare achi."
+        ipa: "ɦat̪i d͡ʒɔŋɡɔlɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଜଙ୍ଗଲରେ", ref: "or-5214" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5608"
+    target: "ବାଘ"
+    reading: "bāgha"
+    ipa: "baɡʱɔ"
+    phonetic: "[baɡʱɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବାଘ ଜଙ୍ଗଲରେ ଅଛି।"
+        reading: "bāgha jaṅgalare achi."
+        ipa: "baɡʱɔ d͡ʒɔŋɡɔlɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଜଙ୍ଗଲରେ", ref: "or-5214" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ବାଘ ଖୁବ୍ ବଡ଼।"
+        reading: "bāgha khub baṛa."
+        ipa: "baɡʱɔ kʰub bɔɽɔ"
+        bases:
+          - { word: "ଖୁବ୍", ref: "or-1118" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5609"
+    target: "ଭାଲୁ"
+    reading: "bhālu"
+    ipa: "bʱalu"
+    phonetic: "[bʱalu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଭାଲୁ ବଡ଼ ଏବଂ କଳା।"
+        reading: "bhālu baṛa ebaṁ kaḷā."
+        ipa: "bʱalu bɔɽɔ ebɔ̃ kɔɭa"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଏବଂ", ref: "or-3010" }
+          - { word: "କଳା", ref: "or-3020" }
+      - target: "ଭାଲୁ ଗୁହାରେ ଅଛି।"
+        reading: "bhālu guhāre achi."
+        ipa: "bʱalu ɡuɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗୁହାରେ", ref: "or-5223" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5610"
+    target: "ହରିଣ"
+    reading: "hariṇa"
+    ipa: "ɦɔɾiɳɔ"
+    phonetic: "[ɦɔɾiɳɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହରିଣ ଶୀଘ୍ର ଯାଏ।"
+        reading: "hariṇa śīghra jāe."
+        ipa: "ɦɔɾiɳɔ siɡʱɾɔ d͡ʒae"
+        bases:
+          - { word: "ଶୀଘ୍ର", ref: "or-1126" }
+          - { word: "ଯାଏ", ref: "or-1002" }
+      - target: "ହରିଣ ସୁନ୍ଦର।"
+        reading: "hariṇa sundara."
+        ipa: "ɦɔɾiɳɔ sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+  - id: "or-5611"
+    target: "ବାନର"
+    reading: "bānara"
+    ipa: "ban̪ɔɾɔ"
+    phonetic: "[ban̪ɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବାନର ଘର ଉପରେ ଅଛି।"
+        reading: "bānara ghara upare achi."
+        ipa: "ban̪ɔɾɔ ɡʱɔɾɔ upɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଉପରେ", ref: "or-1500" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ବାନର ଖାଏ।"
+        reading: "bānara khāe."
+        ipa: "ban̪ɔɾɔ kʰae"
+        bases:
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-5612"
+    target: "କୁକୁର"
+    reading: "kukura"
+    ipa: "kukuɾɔ"
+    phonetic: "[kukuɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କୁକୁର ଘର ବାହାରେ ଅଛି।"
+        reading: "kukura ghara bāhāre achi."
+        ipa: "kukuɾɔ ɡʱɔɾɔ baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ପାଖରେ କୁକୁର ଅଛି।"
+        reading: "mo pākhare kukura achi."
+        ipa: "mo pakʰɔɾe kukuɾɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପାଖରେ", ref: "or-1504" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5613"
+    target: "ବିଲେଇ"
+    reading: "bilei"
+    ipa: "bilei"
+    phonetic: "[bilei]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବିଲେଇ ଦୁଧ ପିଏ।"
+        reading: "bilei dudha pie."
+        ipa: "bilei d̪ud̪ʱɔ pie"
+        bases:
+          - { word: "ଦୁଧ", ref: "or-4219" }
+          - { word: "ପିଏ", ref: "or-1001" }
+      - target: "ବିଲେଇ ଘର ଭିତରେ ଅଛି।"
+        reading: "bilei ghara bhitare achi."
+        ipa: "bilei ɡʱɔɾɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5614"
+    target: "ଘୁଷୁରି"
+    reading: "ghuṣuri"
+    ipa: "ɡʱusuɾi"
+    phonetic: "[ɡʱusuɾi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘୁଷୁରି ମଇଳା।"
+        reading: "ghuṣuri maiḷā."
+        ipa: "ɡʱusuɾi mɔiɭa"
+        bases:
+          - { word: "ମଇଳା", ref: "or-1319" }
+      - target: "ଘୁଷୁରି ଗାଁ ବାହାରେ ଅଛି।"
+        reading: "ghuṣuri gām̐ bāhāre achi."
+        ipa: "ɡʱusuɾi ɡã baɦaɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ବାହାରେ", ref: "or-1503" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5615"
+    target: "ଇନ୍ଦୁର"
+    reading: "indura"
+    ipa: "in̪d̪uɾɔ"
+    phonetic: "[in̪d̪uɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଇନ୍ଦୁର ଘର ଭିତରେ ଅଛି।"
+        reading: "indura ghara bhitare achi."
+        ipa: "in̪d̪uɾɔ ɡʱɔɾɔ bʱit̪ɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଭିତରେ", ref: "or-1502" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଇନ୍ଦୁର ଛୋଟ।"
+        reading: "indura choṭa."
+        ipa: "in̪d̪uɾɔ t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5616"
+    target: "ସାପ"
+    reading: "sāpa"
+    ipa: "sapɔ"
+    phonetic: "[sapɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସାପ ଲମ୍ବା।"
+        reading: "sāpa lambā."
+        ipa: "sapɔ lɔmba"
+        bases:
+          - { word: "ଲମ୍ବା", ref: "or-1301" }
+      - target: "ସାପ ଜଙ୍ଗଲରେ ଅଛି।"
+        reading: "sāpa jaṅgalare achi."
+        ipa: "sapɔ d͡ʒɔŋɡɔlɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଜଙ୍ଗଲରେ", ref: "or-5214" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5617"
+    target: "କଇଁଚ"
+    reading: "kaĩca"
+    ipa: "kɔĩt͡ʃɔ"
+    phonetic: "[kɔĩt͡ʃɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କଇଁଚ ଧୀରେ ଚାଲେ।"
+        reading: "kaĩca dhīre cāle."
+        ipa: "kɔĩt͡ʃɔ d̪ʱiɾe t͡ʃale"
+        bases:
+          - { word: "ଧୀରେ", ref: "or-1124" }
+          - { word: "ଚାଲେ", ref: "or-1024" }
+      - target: "କଇଁଚ ପୋଖରୀରେ ଅଛି।"
+        reading: "kaĩca pokharīre achi."
+        ipa: "kɔĩt͡ʃɔ pokʰɔɾiɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ପୋଖରୀରେ", ref: "or-5220" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5618"
+    target: "କିମ୍ଭୀର"
+    reading: "kimbhīra"
+    ipa: "kimbʱiɾɔ"
+    phonetic: "[kimbʱiɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କିମ୍ଭୀର ନଦୀରେ ଅଛି।"
+        reading: "kimbhīra nadīre achi."
+        ipa: "kimbʱiɾɔ n̪ɔd̪iɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ନଦୀରେ", ref: "or-5217" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "କିମ୍ଭୀର ଲମ୍ବା।"
+        reading: "kimbhīra lambā."
+        ipa: "kimbʱiɾɔ lɔmba"
+        bases:
+          - { word: "ଲମ୍ବା", ref: "or-1301" }
+  - id: "or-5619"
+    target: "ପକ୍ଷୀ"
+    reading: "pakṣī"
+    ipa: "pɔksi"
+    phonetic: "[pɔksi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପକ୍ଷୀ ଗାଏ।"
+        reading: "pakṣī gāe."
+        ipa: "pɔksi ɡae"
+        bases:
+          - { word: "ଗାଏ", ref: "or-1022" }
+      - target: "ପକ୍ଷୀ ଛୋଟ।"
+        reading: "pakṣī choṭa."
+        ipa: "pɔksi t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5620"
+    target: "କୁକୁଡ଼ା"
+    reading: "kukuṛā"
+    ipa: "kukuɽa"
+    phonetic: "[kukuɽa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କୁକୁଡ଼ା ସକାଳେ ଗାଏ।"
+        reading: "kukuṛā sakāḷe gāe."
+        ipa: "kukuɽa sɔkaɭe ɡae"
+        bases:
+          - { word: "ସକାଳେ", ref: "or-1402" }
+          - { word: "ଗାଏ", ref: "or-1022" }
+      - target: "ମୋ ଘରେ କୁକୁଡ଼ା ଅଛି।"
+        reading: "mo ghare kukuṛā achi."
+        ipa: "mo ɡʱɔɾe kukuɽa ɔt͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5621"
+    target: "ଶୁଆ"
+    reading: "śuā"
+    ipa: "sua"
+    phonetic: "[sua]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଶୁଆ ସବୁଜ।"
+        reading: "śuā sabuja."
+        ipa: "sua sɔbud͡ʒɔ"
+        bases:
+          - { word: "ସବୁଜ", ref: "or-3024" }
+      - target: "ଶୁଆ ଓଡ଼ିଆ କହେ।"
+        reading: "śuā oṛiā kahe."
+        ipa: "sua oɽia kɔɦe"
+        bases:
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "କହେ", ref: "or-1006" }
+  - id: "or-5622"
+    target: "କାଉ"
+    reading: "kāu"
+    ipa: "kau"
+    phonetic: "[kau]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କାଉ କଳା।"
+        reading: "kāu kaḷā."
+        ipa: "kau kɔɭa"
+        bases:
+          - { word: "କଳା", ref: "or-3020" }
+      - target: "କାଉ ଘର ଉପରେ ଅଛି।"
+        reading: "kāu ghara upare achi."
+        ipa: "kau ɡʱɔɾɔ upɔɾe ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଉପରେ", ref: "or-1500" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5623"
+    target: "ପେଚା"
+    reading: "pecā"
+    ipa: "pet͡ʃa"
+    phonetic: "[pet͡ʃa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପେଚା ରାତିରେ ଦେଖେ।"
+        reading: "pecā rātire dekhe."
+        ipa: "pet͡ʃa ɾat̪iɾe d̪ekʰe"
+        bases:
+          - { word: "ରାତିରେ", base: "ରାତି", reading: "rāti" }
+          - { word: "ଦେଖେ", ref: "or-1004" }
+      - target: "ପେଚା ବଡ଼।"
+        reading: "pecā baṛa."
+        ipa: "pet͡ʃa bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-5624"
+    target: "ମୟୂର"
+    reading: "mayūra"
+    ipa: "mɔjuɾɔ"
+    phonetic: "[mɔjuɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୟୂର ସୁନ୍ଦର।"
+        reading: "mayūra sundara."
+        ipa: "mɔjuɾɔ sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+      - target: "ମୟୂର ନାଚେ।"
+        reading: "mayūra nāce."
+        ipa: "mɔjuɾɔ n̪at͡ʃe"
+        bases:
+          - { word: "ନାଚେ", ref: "or-1021" }
+  - id: "or-5625"
+    target: "କୋଇଲି"
+    reading: "koili"
+    ipa: "koili"
+    phonetic: "[koili]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କୋଇଲି ଗାଏ।"
+        reading: "koili gāe."
+        ipa: "koili ɡae"
+        bases:
+          - { word: "ଗାଏ", ref: "or-1022" }
+      - target: "କୋଇଲି କଳା।"
+        reading: "koili kaḷā."
+        ipa: "koili kɔɭa"
+        bases:
+          - { word: "କଳା", ref: "or-3020" }
+  - id: "or-5626"
+    target: "ମାଛି"
+    reading: "māchi"
+    ipa: "mat͡ʃʰi"
+    phonetic: "[mat͡ʃʰi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମାଛି ଛୋଟ।"
+        reading: "māchi choṭa."
+        ipa: "mat͡ʃʰi t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ଭାତରେ ମାଛି ଅଛି।"
+        reading: "bhātare māchi achi."
+        ipa: "bʱat̪ɔɾe mat͡ʃʰi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଭାତରେ", ref: "or-4200" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5627"
+    target: "ପ୍ରଜାପତି"
+    reading: "prajāpati"
+    ipa: "pɾɔd͡ʒapɔt̪i"
+    phonetic: "[pɾɔd͡ʒapɔt̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପ୍ରଜାପତି ସୁନ୍ଦର।"
+        reading: "prajāpati sundara."
+        ipa: "pɾɔd͡ʒapɔt̪i sun̪d̪ɔɾɔ"
+        bases:
+          - { word: "ସୁନ୍ଦର", ref: "or-1335" }
+      - target: "ବଗିଚାରେ ପ୍ରଜାପତି ଅଛି।"
+        reading: "bagicāre prajāpati achi."
+        ipa: "bɔɡit͡ʃaɾe pɾɔd͡ʒapɔt̪i ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଗିଚାରେ", ref: "or-5208" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5628"
+    target: "ପିମ୍ପୁଡ଼ି"
+    reading: "pimpuṛi"
+    ipa: "pimpuɽi"
+    phonetic: "[pimpuɽi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପିମ୍ପୁଡ଼ି ଛୋଟ।"
+        reading: "pimpuṛi choṭa."
+        ipa: "pimpuɽi t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+      - target: "ଚିନିରେ ପିମ୍ପୁଡ଼ି ଅଛି।"
+        reading: "cinire pimpuṛi achi."
+        ipa: "t͡ʃin̪iɾe pimpuɽi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଚିନିରେ", ref: "or-4226" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-5629"
+    target: "ମଶା"
+    reading: "maśā"
+    ipa: "mɔsa"
+    phonetic: "[mɔsa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ରାତିରେ ମଶା ଆସେ।"
+        reading: "rātire maśā āse."
+        ipa: "ɾat̪iɾe mɔsa ase"
+        bases:
+          - { word: "ରାତିରେ", base: "ରାତି", reading: "rāti" }
+          - { word: "ଆସେ", ref: "or-1003" }
+      - target: "ମଶା ଛୋଟ।"
+        reading: "maśā choṭa."
+        ipa: "mɔsa t͡ʃʰoʈɔ"
+        bases:
+          - { word: "ଛୋଟ", ref: "or-1300" }
+  - id: "or-5630"
+    target: "ପଶୁ"
+    reading: "paśu"
+    ipa: "pɔsu"
+    phonetic: "[pɔsu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ହାତୀ ବଡ଼ ପଶୁ।"
+        reading: "hātī baṛa paśu."
+        ipa: "ɦat̪i bɔɽɔ pɔsu"
+        bases:
+          - { word: "ହାତୀ", ref: "or-5607" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଜଙ୍ଗଲରେ ଅନେକ ପଶୁ ଅଛି।"
+        reading: "jaṅgalare aneka paśu achi."
+        ipa: "d͡ʒɔŋɡɔlɔɾe ɔn̪ekɔ pɔsu ɔt͡ʃʰi"
+        bases:
+          - { word: "ଜଙ୍ଗଲରେ", ref: "or-5214" }
+          - { word: "ଅନେକ", ref: "or-1202" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
