@@ -92,10 +92,7 @@ class DictionaryStanding {
       if (part.isNotEmpty) nfc(part.toLowerCase()),
   ];
 
-  static final RegExp _separators = RegExp(
-    r'[\s\p{P}\p{S}]+',
-    unicode: true,
-  );
+  static final RegExp _separators = RegExp(r'[\s\p{P}\p{S}]+', unicode: true);
 
   /// The standing of [word] (as a deck spells it), or null for a word that is
   /// in no deck, which has no pill.
