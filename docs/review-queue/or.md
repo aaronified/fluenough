@@ -946,4 +946,6 @@ Course-wide and unit-level doubts, in the older table.
 | unit-level | animals | ବାନର, ମଶା, ବେଙ୍ଗ and ଭେଡ଼ା are not in the data; the data has ଭେଡ଼ for sheep, and ଭେଡ଼ି is the ewe in the note. The data's କାଉ and the taught କାକ are one bird; confirm both are said | OR-wave5 | 2026-12-04 |
 | unit-level | future | Every cell is built by rule: the stem plus ି ୁ ୁ none େ none େ. Check ଆମେ and ତୁ with ୁ, ସେ with none, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା | OR-wave5 | 2026-12-04 |
 | unit-level | future | ମୁଁ କାଲି ଯିବି, with କାଲି for tomorrow, and the negative with ନାହିଁ after the verb are from the architect's knowledge; confirm the word order and ସେ ଯିବ against ସେ ଯିବେ | OR-wave5 | 2026-12-04 |
-| course-wide | all units | ipa | Narrow [ ] forms are the broad ipa in brackets: all 5 rules in or-phonetics.yaml fire on no card; native speaker to check the rules | OR-phonetics | 2026-12-04 |
+| course-wide | all units | Narrow [ ] forms are the broad ipa in brackets: all 5 rules in or-phonetics.yaml fire on no card; native speaker to check the rules | OR-phonetics | 2026-12-04 |
+| course-wide | all units | or-flap, or-flap-breathy: confirm intervocalic ɖ is [ɽ] in standard Odia and how to spot a morpheme boundary | OR-phonetics | 2026-12-04 |
+| course-wide | all units | Rules left out: deaspiration after s, ɛ allophone, gemination, h/ɦ, affricates; phonetician to confirm | OR-phonetics | 2026-12-04 |
