@@ -12,10 +12,12 @@
 # extract also holds 5,156 Jawi (Arabic-script) headwords; each is only a
 # `Jawi spelling of <Rumi word>` row, so none is a headword here (skipped as
 # not in script). Their spellings live on the Latin entries as form rows tagged
-# `Jawi`, and `filters.script_forms` keeps those as the headword's sourced
-# Jawi spelling (Unicode script prefix ARABIC), searchable, never transliterated
-# or converted by guess. Fourteen further Arabic-script rows tagged `Arabic`
-# (variant Jawi spellings of `adi`) are not taken: their tag does not say Jawi.
+# `Jawi`. Latin only (orchestrator, 2026-12-04): assets/languages.yaml lists only
+# `latin` for Malay, and the owner rule is "every other script of the language
+# entry", so those Jawi spellings are NOT shipped: `filters.script_forms` is
+# removed, `Jawi` is in `drop_form_tags`, and `forms_in_script` drops the
+# Arabic-script rows tagged `Arabic`. The script-bearing build is kept on
+# branches dict/ms-config (earlier commit) and dict/ms-pack-withscript.
 schema: 1
 language: "ms"
 name: "Malay"
@@ -93,7 +95,7 @@ filters:
   # rows are kept.
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical",
-                   "initialism", "acronym", "abbreviation"]
+                   "initialism", "acronym", "abbreviation", "Jawi"]
   forms_in_script: true
   # Comparative and superlative rows are written with their word (`lebih besar`,
   # `paling besar`): the particle is cut, the single word stays. A `formal` row
@@ -101,8 +103,6 @@ filters:
   form_strip:
     - "^(?:lebih|paling) "
     - "^form "
-  script_forms:
-    - {tag: "Jawi", scripts: ["ARABIC"]}
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -122,8 +122,8 @@ examples:
   # `[a-z]` romanisation rule of other scripts does not apply; source IPA
   # `/.../` and `[...]` are scanned for in the leak scan instead. The last
   # block pattern is the opposite rule: a sentence with an Arabic-script (Jawi)
-  # word is kept out, because the Jawi spelling of a headword (`script_forms`)
-  # links Tatoeba's Jawi sentences to a Latin headword that is not in them.
+  # word is kept out: the pack is Latin only, and Tatoeba's Jawi sentences
+  # must not ship (kept although `script_forms` is gone).
   #
   # Left out on purpose (ordinary or mild, or ambiguous; not blocked, may
   # appear): telanjang (naked), payudara and buah dada (breast), tetek,
@@ -208,7 +208,6 @@ checks:
   - {query: "Rumah", id: "rumah#noun", via: "h"}
   - {query: "makan", id: "makan#verb", via: "h"}
   - {query: "terima kasih", id: "terima kasih#phrase", via: "h"}
-  - {query: "رومه", id: "rumah#noun", via: "h"}
   - {query: "memakan", id: "makan#verb", via: "f"}
   - {query: "rumah-rumah", id: "rumah#noun", via: "f"}
   - {query: "house", id: "rumah#noun", via: "g"}
