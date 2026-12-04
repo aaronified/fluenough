@@ -85,7 +85,6 @@ IPA /upd̪eʃ/ [upd̪eʃ]
 1. advice, counsel
 2. teaching, instruct
    - উপদেশ দেওয়া / to give counsel, to advise, to instruct
-   - [Tatoeba #11456425, robingaspi] আমি টমকে হাসপাতালে যাওয়ার উপদেশ দিয়েছি। / I advised Tom to go to the hospital.
    - [Tatoeba #11651310, robingaspi] তোমার উপদেশের কোনো প্রয়োজন আমার নেই। / I don't need your advice.
 Forms (23): উপদেশ (indefinite nominative); উপদেশ (indefinite objective); উপদেশকে (indefinite objective); উপদেশের (genitive indefinite); উপদেশে (indefinite locative); উপদেশটা (definite nominative singular) ...
 
@@ -95,26 +94,20 @@ IPA /kɔjek/ [kɔjek]
 1. a few, several
    - কয়েকজন মানুষ / several people
    - আমার কয়েকটা কুকুর আছে। / I have a few dogs.
-   - [Tatoeba #11507418, robingaspi] আমরা কয়েক সপ্তাহ আগে দেখা করেছিলাম। / We met a few weeks ago.
-   - [Tatoeba #11538385, robingaspi] টমকে কয়েক মাস আগেই বহিস্কার করা উচিত ছিল। / Tom should've been fired months ago.
-   - [Tatoeba #11995613, robingaspi] আমাদের কয়েক মিনিট অপেক্ষা করতে হবে। / We'll have to wait a few minutes.
 
 ## 15. করতে (verb)
 Source page: https://en.wiktionary.org/wiki/করতে#Bengali
 IPA /kɔrt̪e/ [kɔrt̪e]
 1. চলিত (chalita) infinitive of করা (kora)
 2. চলিত (chalita) habitual/conditional past second-person familiar of করা (kora)
-   - [Tatoeba #3042570, tanay] কোনো একজন মানুষ এটা করতে পারবে না। / No one man could do it.
-   - [Tatoeba #3304730, tanay] টম আপনার সঙ্গে দেখা করতে চায় না। / Tom doesn't want to see you.
-   - [Tatoeba #3304731, tanay] টম তোমার সঙ্গে দেখা করতে চায় না। / Tom doesn't want to see you.
 
 ## 16. কারণ (noun)
 Source page: https://en.wiktionary.org/wiki/কারণ#Bengali
 IPA /karon/ [karon]
 1. reason, cause, motive, purpose
-   - [Tatoeba #2612772, tanay] এর কারণ তুমি একলা হতে চাও না। / It's because you don't want to be alone.
-   - [Tatoeba #2612776, tanay] এর কারণ তুমি একলা থাকতে চাও না। / It's because you don't want to be alone.
-   - [Tatoeba #11991090, robingaspi] আমাদের কাজে খুশি না হওয়ার কারণ টম বলেনি। / Tom didn't say why he wasn't happy with our work.
+   - [Tatoeba #11538354, robingaspi] আগুন লাগার কারণ নিয়ে খুব একটা সন্দেহ নেই। / There is not much doubt about the cause of the fire.
+   - [Tatoeba #11538361, robingaspi] কেন তাকে চাকরিচ্যুত করা হয়েছে তার কারণ বলুন। / Tell me the reason why he was fired.
+   - [Tatoeba #11508493, robingaspi] ভাইরাসের কারণে কোভিড-১৯ হয়। / COVID-19 is caused by a virus.
 Forms (23): কারণ (indefinite nominative); কারণ (indefinite objective); কারণকে (indefinite objective); কারণের (genitive indefinite); কারণে (indefinite locative); কারণটা (definite nominative singular) ...
 
 ## 17. কিতা (noun)
@@ -202,9 +195,9 @@ IPA /ɖʱol/ [ɖʱol]
 Source page: https://en.wiktionary.org/wiki/ত্রিশ#Bengali
 IPA /t̪riʃ/ [t̪riʃ]
 1. thirty
-   - [Tatoeba #5265782, mahir256] আমি ত্রিশ মিনিটের মধ্যে ফিরে আসবো। / I'll be back in 30 minutes.
    - [Tatoeba #11509631, robingaspi] এই পৃথিবীতে ত্রিশ কোটি মানুষ বাংলা ভাষায় কথা বলেন। / Thirty crore people of this earth speak the Bengali language.
    - [Tatoeba #11460688, robingaspi] মেরির কাছে টমের ত্রিশ ডলার পায়। / Tom owes Mary thirty dollars.
+   - [Tatoeba #5124370, mahir256] দশ, বিশ, ত্রিশ, চল্লিশ, পঞ্চাশ, ষাট, সত্তর, আশি, নব্বই, একশ। / Ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, hundred.
 
 ## 29. দুলা (noun)
 Source page: https://en.wiktionary.org/wiki/দুলা#Bengali
@@ -296,9 +289,9 @@ IPA /laɡa/ [laɡa]
    - করতে লাগা / to start doing
 5. to need
    - আমার সাহায্য লাগবে. / I need help.
-   - [Tatoeba #3027327, tanay] "আর কিছু লাগবে?" "না, আর কিছু না।" / "Anything else?" "No, that's all."
-   - [Tatoeba #11486584, robingaspi] উপন্যাসটি লিখতে তার সময় লেগেছে তিন বছর। / It took him three years to write the novel.
-   - [Tatoeba #11633188, robingaspi] সাঁতার দিয়ে নদী পার হতে কতক্ষণ লাগবে? / How long would it take to swim across the river?
+   - [Tatoeba #11704037, robingaspi] প্রস্রাব করার সময় আমার ব্যাথা লাগছে। / I have pain when urinating.
+   - [Tatoeba #3099793, tanay] আমার মনে হয় আপনার আমার কোনো সাহায্য লাগবে না। / I guess you don't need my help.
+   - [Tatoeba #3107682, tanay] ওর জন্য খুব খারাপ লাগছে। / I feel bad for him.
 Forms (47): লাগা (noun-from-verb); লাগতে (infinitive); লাগতে-লাগতে (participle progressive); লাগলে (conditional participle); লেগে (participle perfect); লেগে-লেগে (habitual participle) ...
 
 ## 42. শিবদ্রুম (noun)
