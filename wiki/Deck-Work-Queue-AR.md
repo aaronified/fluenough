@@ -1,0 +1,53 @@
+# Deck work queue: Arabic A1 plan
+
+Status (2026-12-04): owner order: Arabic (`ar`, tracker #374) to the A1 mark of `ar-path.yaml` (unit 34, `ar-animals`), then stop. First words, phrasebook, A1 word and grammar units, script decks; no A2/B1, no genre decks; a facts file only if cheap. Rules 1 to 15 and 17 of the [Deck-Work-Queue](Deck-Work-Queue.md) apply. Shape follows [Deck-Work-Queue-FA](Deck-Work-Queue-FA.md) (Perso-Arabic script, engine reads the reading), [Deck-Work-Queue-ID](Deck-Work-Queue-ID.md) and [Deck-Work-Queue-EL](Deck-Work-Queue-EL.md): engine PR to main, deck PRs to decks-live. Readings are written by the deck author from the dictionary; IPA comes from the engine in `tools/transcribe.py`, never by hand.
+
+## 1. Audit (2026-12-04)
+
+| What | State |
+|---|---|
+| Language entry | `assets/languages.yaml`: `ar`, `iso639_3: arb`, Arabic, own name العربية, script `arabic` (right to left), family `afroasiatic`, TTS `ar-SA`. No new entry or font needed. Card ids `ar-NNNN` are permanent |
+| Before | decks-live: `ar-phrasebook`, `ar-first-words` (hand-written `ipa`), English layers, `ar-path.yaml` with unit 1 built (91 units planned) |
+| A1 mark | unit 34 (`ar-animals`, `milestone: A1`): 33 units to build, 3 script units and 5 grammar units |
+| Engine | none: `tools/transcribe.py` has no Arabic reader (Perso-Arabic tables serve Urdu and Persian only) |
+| Sources | kaikki.org Arabic dump and en.wiktionary, Wikipedia "Arabic phonology" and "Modern Standard Arabic" (CC BY-SA 4.0); no NC source |
+
+## 2. Decisions
+
+- **Dialect: Modern Standard Arabic is the course standard** (owner order, 2026-12-04). The path file's scheme note ("choose dialect (Egyptian/Levantine) for speaking") is not followed at A1: the words and the readings are MSA, the form every Arabic speaker reads and writes. Where a very common spoken word differs sharply (for example Egyptian إزيك, Levantine شو, Gulf وش for "what"), the card's note says so in one line; no dialect has its own cards at A1. A dialect course would be its own course and is out of scope.
+- **Pausal readings.** Beginners are taught MSA without case and mood endings: readings write كتاب as `kitāb`, not `kitābun`; accusative tanwin on adverbs stays (`shukran`); ta marbuta is `-a`.
+- **Unvocalised script, reading carries the vowels.** Like Persian, the card's `reading` is the engine's source; no tashkeel on targets except where a note teaches it (the vowel-marks deck).
+- Readings are *based on* a DIN 31635-style scheme (ā ī ū, ʿ ʾ, ṣ ḍ ṭ ẓ ḥ), never claimed to follow it.
+
+## 3. Plan
+
+1. Engine: `arabic_ipa(reading)` in `tools/transcribe.py` (PR to main), then the `ar` rules-only entry in `tools/phonetic_languages.yaml` (separate PR to main).
+2. Script decks: letters (28), letter forms (initial, medial, final, isolated), vowel marks and the other signs.
+3. Word and grammar units 2 to 34 of the path, each with English layer; sentences decks for the grammar units.
+4. `decks/ar/ar-phonetics.yaml` and `phonetic` on every card.
+5. `docs/review-queue/ar.md` for a native speaker.
+
+## 4. Final state
+
+A1 stops here by the owner's order. Every PR had CI green and one Sonnet review; none is merged by this session (the orchestrator merges). Merge order: #1860 and #1863 to main, then #1864, #1866, #1868 to decks-live in that order (each is stacked on the one before).
+
+| PR | Base | What |
+|---|---|---|
+| #1860 | main | `arabic_ipa(reading)` engine in `tools/transcribe.py` and its tests (reading is the source; no stress marked) |
+| #1863 | main | `ar` entry in `tools/phonetic_languages.yaml` (rules only) |
+| #1864 | decks-live | 3 script decks (28 letters, letter forms, vowel marks and signs), `ar-sound-differences`, 5 grammar units (sounds and emphatics, root and pattern, gender agreement, nominal sentences, present tense) with sentences decks; ids ar-0300..0446, ar-4000..4167 |
+| #1866 | decks-live | 25 word units to the A1 mark (616 cards, ids ar-1000..3430), English layers, path units written |
+| #1868 | decks-live | `decks/ar/ar-phonetics.yaml` (8 rules), `phonetic` on 818 cards, the 30 oldest cards made pausal with `ipa` regenerated from the engine |
+
+Review findings repaired before merge: #1860 none; #1864 four false or ungrammatical notes (laysa agreement, emphatic letter shapes, tāʾ vs tāʾ marbūṭa, an English article); #1866 about 60 defects: `aḥabba` (past) used for "I like" in 57 examples, tanwin and case endings left in pausal readings, wrong broken plurals (madāris, jusūr, manāṭiq, tadhākir and others), a wrong gender (sullam), a wrong reading (makhbaz), missing English articles; the missing question words and pronouns were then added; #1868 none.
+
+Left for the owner:
+- A native Arabic speaker's review of `docs/review-queue/ar.md`: about 22 readings and genders written without a vowelled dictionary entry (collectives such as دجاج, سمك, تفاح; عروس, ملابس), the glosses that differ from the dictionary's first sense (وردي, ثم, حقاً, لبن), composed example sentences from fixed frames (some plain or odd), the counting-form readings of 11 to 19, the nisba readings shortened to -ī, dialect remarks in the notes (th, qāf in Cairo, Damascus, the Gulf), and the pausal convention itself.
+- A phonetician's review of the 8 narrow rules: the retraction of a next to q and the reach of emphasis spread are the least certain; aspiration of t and k is light in Arabic.
+- Gaps: pronouns 34 of 36 planned, questions 11 of 12, adverbs 30 of 54, food 53 of 69, places 35 of 46, quantities 27 of 33; ordinals, dual forms, set cards for closed groups, Allāh and hamzat al-wasl elision (the engine reads each word alone).
+- The 30 oldest cards keep their ids; their readings were made pausal. Homographs ذهب and عمل (verb and noun) and من (who, from) are separate cards with notes.
+- Dialects: none taught at A1; a dialect course would be a separate course.
+- Units 35 onward (A2, B1) and every genre deck are out of scope. A facts file was not built.
+- Branches `tools/ar-transcribe`, `phonetics/ar-registry`, `decks/ar-a1-wave1`, `decks/ar-a1-wave2` and `decks/ar-phonetics-wave1` are left to delete after their PRs merge.
+
+Lessons: a Latin reading that starts with ʿ or ʾ after Arabic script in English-layer prose is rejected by the validator (write the reading with a leading letter or a gloss); dump romanisations carry case endings, so a sweep for -u, -i, -in endings and for past-tense lemmas used as present is needed; Haiku fixers stop on unmatched quoted text, so give them exact locations; a review of the wave caught plurals the dump had not given and the builder had derived by pattern.
