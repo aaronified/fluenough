@@ -556,3 +556,20 @@
     # after such a measurement, with a `normalise` list and an `agree` guard.
     name: "Standard Afrikaans; no Wiktionary form is taken (rules only)"
     untagged: false
+
+"pa":
+  dump: "Punjabi"
+  variety:
+    # Rules only, as Ukrainian, Persian and Pashto: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Punjabi card takes its narrow form from decks/pa/pa-phonetics.yaml
+    # (to be written, on decks-live), in one convention. The teaching variety
+    # is Eastern Punjabi, the Majhi-based standard of Indian Punjab; the
+    # course offers Gurmukhi and, as a second script of the same course,
+    # Shahmukhi. The broad `ipa` is written by `python3 tools/transcribe.py pa`
+    # (the `pa` engine of tools/transcribe.py, PR #1847).
+    # This entry was not measured against the kaikki dump: flip `untagged` to
+    # true only after such a measurement, with a `normalise` list and an
+    # `agree` guard.
+    name: "Eastern Punjabi (Majhi-based standard); no Wiktionary form is taken (rules only)"
+    untagged: false
