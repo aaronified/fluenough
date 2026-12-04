@@ -263,7 +263,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - run: python3 tools/dictionary_validate.py --all dictionaries
+      # Never compares dictionaries/index.json (--index skip, on every event):
+      # the "Dictionary index" workflow regenerates it after a merge and checks
+      # it with the index check on, so a merge never turns this red while the
+      # bot commit is pending. (--index needs main's tools with tool PR 2;
+      # merge this after it.)
+      - name: Validate packs
+        run: python3 tools/dictionary_validate.py --all dictionaries --index skip
 
   # The required check "Validate decks": passes only if the jobs above did.
   decks:
