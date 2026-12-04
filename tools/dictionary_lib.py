@@ -151,6 +151,8 @@ def check_config(cfg: object, where: object = "config") -> None:
          "collation.alphabet must be a list of letters in order")
     need(len(set(col["alphabet"])) == len(col["alphabet"]),
          "collation.alphabet has a repeated letter")
+    need(col.get("sort", "alphabet") in SORT_MODES,
+         f"collation.sort must be one of {', '.join(SORT_MODES)}")
     sr = cfg.get("search")
     need(isinstance(sr, dict) and isinstance(sr.get("strip_marks"), bool)
          and isinstance(sr.get("lowercase"), bool), "search.strip_marks and lowercase are required")
@@ -344,19 +346,36 @@ def script_ok(word: str, cfg: dict) -> bool:
     return letters > 0
 
 
+SORT_MODES = ("alphabet", "codepoint-nfc", "nfd")
+
+
 class Collator:
     """The sort key of a headword, from the config's alphabet. Primary: the
     letters in order (a longer unit like `ch` beats its letters, if the
     alphabet lists it); secondary: the accents; last: the text itself. Spaces
     and punctuation do not count at the first level. A character the alphabet
-    does not list sorts after it, by code point."""
+    does not list sorts after it, by code point.
+
+    `collation.sort` (default `alphabet`, the behaviour above) can change the
+    primary key of the sort only: `codepoint-nfc` orders by the code points of
+    the NFC headword (right for precomposed Hangul), `nfd` by those of the NFD
+    headword; both skip spaces and punctuation, then break ties by the text.
+    The jump letters always come from `collation.alphabet`."""
 
     def __init__(self, cfg: dict) -> None:
+        self.sort = cfg["collation"].get("sort", "alphabet")
         self.alphabet = list(cfg["collation"]["alphabet"])
         self.units = sorted(self.alphabet, key=len, reverse=True)
         self.index = {u: i for i, u in enumerate(self.alphabet)}
 
     def key(self, word: str) -> tuple:
+        if self.sort == "alphabet":
+            return self._alphabet_key(word)
+        s = unicodedata.normalize("NFC", word.lower())
+        form = s if self.sort == "codepoint-nfc" else unicodedata.normalize("NFD", s)
+        return (tuple(ord(c) for c in form if unicodedata.category(c)[0] in "LMN"), (), s)
+
+    def _alphabet_key(self, word: str) -> tuple:
         s = unicodedata.normalize("NFC", word.lower())
         primary: list[int] = []
         secondary: list[str] = []
@@ -383,7 +402,7 @@ class Collator:
 
     def letter(self, word: str) -> str:
         """The jump letter of a headword: its first primary unit, or `#`."""
-        p = self.key(word)[0]
+        p = self._alphabet_key(word)[0]
         if p and p[0] < len(self.alphabet):
             return self.alphabet[p[0]]
         return "#"
