@@ -55,6 +55,7 @@ void main() {
       for (final (label, screen) in <(String, String)>[
         (l10n.navToday, 'Today'),
         (l10n.navDecks, 'Decks'),
+        (l10n.navWords, 'Words'),
         (l10n.navProgress, 'Progress'),
         (l10n.navSettings, 'Settings'),
       ]) {

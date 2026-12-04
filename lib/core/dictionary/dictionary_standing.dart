@@ -2,6 +2,7 @@ import '../models/card.dart';
 import '../progress/recent_answers.dart';
 import '../progress/unlocks.dart';
 import '../review/fix_text.dart' show nfc;
+import 'dictionary_entry.dart';
 import 'pack_reader.dart';
 
 /// Where the learner stands with the words of a language, by spelling, for
@@ -29,6 +30,7 @@ class DictionaryStanding {
   }
 
   final Map<String, MasteryLevel> _byWord = <String, MasteryLevel>{};
+  final Map<String, List<Card>> _cardsOf = <String, List<Card>>{};
 
   void _credit(Card card, MasteryLevel level) {
     for (final spelling in <String>[
@@ -39,12 +41,33 @@ class DictionaryStanding {
       if (word.isEmpty) continue;
       final old = _byWord[word];
       if (old == null || level.index > old.index) _byWord[word] = level;
+      (_cardsOf[word] ??= <Card>[]).add(card);
     }
   }
 
   /// The standing of [word] (as a deck spells it), or null for a word that is
   /// in no deck, which has no pill.
   MasteryLevel? ofWord(String word) => _byWord[nfc(word.trim())];
+
+  /// The cards of the decks that spell [entry]'s headword, or its other-script
+  /// headword: where a deck's notes and examples for the word come from.
+  List<Card> cardsOf(DictionaryEntry entry) => <Card>[
+    for (final spelling in <String>{entry.headword, ...entry.otherForms})
+      ...?_cardsOf[nfc(spelling)],
+  ];
+
+  /// The standing of [entry]: the best of its spellings', or null when it is
+  /// in no deck.
+  MasteryLevel? ofEntry(DictionaryEntry entry) {
+    MasteryLevel? best;
+    for (final spelling in <String>{entry.headword, ...entry.otherForms}) {
+      final level = _byWord[nfc(spelling)];
+      if (level != null && (best == null || level.index > best.index)) {
+        best = level;
+      }
+    }
+    return best;
+  }
 
   /// How many distinct spellings the decks hold.
   int get wordCount => _byWord.length;
@@ -56,7 +79,11 @@ class DictionaryStanding {
   /// opening the Words tab never reads the whole pack for it.
   Future<Map<int, MasteryLevel>> join(DictionaryPackReader reader) async {
     final candidates = <int, List<String>>{};
+    var looked = 0;
     for (final word in _byWord.keys) {
+      // Hand the thread back now and then: a language's decks hold
+      // thousands of words, and the lookups of cached shards never wait.
+      if (++looked % 200 == 0) await Future<void>.delayed(Duration.zero);
       for (final n in await reader.headwordNumbers(word)) {
         (candidates[n] ??= <String>[]).add(word);
       }

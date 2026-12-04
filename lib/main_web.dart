@@ -10,6 +10,7 @@ import 'app/browser_blob_store.dart';
 import 'app/synonym_loader.dart';
 import 'app/deck_catalog.dart';
 import 'app/deck_downloads.dart';
+import 'app/dictionary_service.dart';
 import 'app/features.dart';
 import 'app/links.dart';
 import 'app/media_image_cache.dart';
@@ -74,6 +75,9 @@ Future<void> main() async {
             onProblem: (problem) => log.warning('Culture images: $problem'),
           ),
         ),
+        // The browser has no gzip to read a dictionary pack with: the Words
+        // tab says so.
+        dictionaries: DictionaryService.unavailable(),
         deckLinks: HttpDeckLinkFetcher(),
         progress: storage.progress,
         synonymLoader: loadSynonymSets,

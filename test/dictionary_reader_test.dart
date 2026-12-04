@@ -258,6 +258,31 @@ void main() {
       },
     );
 
+    test(
+      'an entry has its standing and the deck cards that spell it',
+      () async {
+        final reader = await _open('bn');
+        final progress = MemoryProgress();
+        answer(progress, 'bn-0006', <int>[4, 4, 4]);
+        final standing = DictionaryStanding(<Card>[
+          const Card(
+            id: 'bn-0006',
+            deckId: 'es-core',
+            target: 'কিতাব',
+            native: 'book',
+            targetScripts: <String, String>{'arab': 'كتاب'},
+          ),
+          word('bn-0007', 'unrelated'),
+        ], RecentAnswers(progress.log));
+        final entry = (await reader.byHeadword('কিতাব')).single;
+        expect(standing.ofEntry(entry), MasteryLevel.known);
+        expect(standing.cardsOf(entry).map((c) => c.id), <String>['bn-0006']);
+        final other = (await reader.byHeadword('বই')).single;
+        expect(standing.ofEntry(other), isNull);
+        expect(standing.cardsOf(other), isEmpty);
+      },
+    );
+
     test('a second script of a word is the same word', () async {
       final reader = await _open('bn');
       final progress = MemoryProgress();

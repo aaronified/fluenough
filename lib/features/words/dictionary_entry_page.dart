@@ -1,0 +1,444 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+
+import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
+import '../../app/routes.dart';
+import '../../core/dictionary/dictionary_entry.dart';
+import '../../core/dictionary/dictionary_standing.dart';
+import '../../core/dictionary/pack_reader.dart';
+import '../../core/feedback/content_report.dart';
+import '../../l10n/app_localizations.dart';
+import '../../ui/theme.dart';
+import '../../ui/widgets/content_report.dart';
+import '../../ui/widgets/page_parts.dart';
+import '../../ui/widgets/target_text.dart';
+import 'words_parts.dart';
+import 'words_text.dart';
+
+/// Which entry of which dictionary to open, and the inflected form the
+/// learner typed to reach it, if any.
+class DictionaryEntryRequest {
+  const DictionaryEntryRequest({
+    required this.language,
+    required this.number,
+    this.form,
+  });
+
+  final String language;
+  final int number;
+  final String? form;
+}
+
+/// One word of the dictionary: its meanings, examples, forms and origin, the
+/// learner's standing with it, and where the words come from
+/// (docs/mockups/dictionary.md, screen 3).
+class DictionaryEntryPage extends StatefulWidget {
+  const DictionaryEntryPage({super.key, required this.request});
+
+  final DictionaryEntryRequest request;
+
+  @override
+  State<DictionaryEntryPage> createState() => _DictionaryEntryPageState();
+}
+
+class _Loaded {
+  const _Loaded(this.reader, this.entry, this.notice, this.version);
+
+  final DictionaryPackReader reader;
+  final DictionaryEntry entry;
+  final String? notice;
+  final String? version;
+}
+
+class _DictionaryEntryPageState extends State<DictionaryEntryPage> {
+  Future<_Loaded?>? _loaded;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _loaded ??= _load(AppScope.read(context));
+  }
+
+  Future<_Loaded?> _load(AppState state) async {
+    final service = state.dictionaries;
+    try {
+      unawaited(state.ensureLoaded(widget.request.language));
+      final reader = await service.reader(widget.request.language);
+      if (reader == null) return null;
+      final entry = await reader.entry(widget.request.number);
+      final notice = await reader.notice();
+      return _Loaded(
+        reader,
+        entry,
+        notice,
+        service.installedOf(widget.request.language)?.version,
+      );
+    } on Object catch (e) {
+      state.log.warning('Dictionary: opening an entry failed: $e');
+      return null;
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    return FutureBuilder<_Loaded?>(
+      future: _loaded,
+      builder: (context, snapshot) {
+        final loaded = snapshot.data;
+        if (snapshot.connectionState != ConnectionState.done) {
+          return Scaffold(
+            appBar: AppBar(),
+            body: Center(
+              child: CircularProgressIndicator(
+                semanticsLabel: l10n.wordsOpening,
+              ),
+            ),
+          );
+        }
+        if (loaded == null) {
+          return Scaffold(
+            appBar: AppBar(),
+            body: EmptyState(
+              icon: Icons.menu_book_outlined,
+              title: l10n.wordsEntryNotFound,
+            ),
+          );
+        }
+        return _EntryView(request: widget.request, loaded: loaded);
+      },
+    );
+  }
+}
+
+class _EntryView extends StatelessWidget {
+  const _EntryView({required this.request, required this.loaded});
+
+  final DictionaryEntryRequest request;
+  final _Loaded loaded;
+
+  DictionaryEntry get entry => loaded.entry;
+
+  Future<void> _openRelated(BuildContext context, String word) async {
+    final l10n = AppLocalizations.of(context)!;
+    final messenger = ScaffoldMessenger.of(context);
+    final state = AppScope.read(context);
+    try {
+      final found = await loaded.reader.byHeadword(word);
+      if (!context.mounted) return;
+      if (found.isEmpty) {
+        messenger.showSnackBar(
+          SnackBar(content: Text(l10n.wordsEntryRelatedMissing(word))),
+        );
+        return;
+      }
+      unawaited(
+        AppNavigator.openDictionaryEntry(
+          context,
+          request.language,
+          found.first.number,
+        ),
+      );
+    } on Object catch (e) {
+      state.log.warning('Dictionary: opening a related word failed: $e');
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final state = AppScope.of(context);
+    final info = state.languageByCode(request.language);
+    final manifest = loaded.reader.manifest;
+    final cards = [
+      for (final deck in state.decksOf(request.language)) ...deck.cards,
+    ];
+    final standing = DictionaryStanding(cards, state.recentAnswers);
+    final level = standing.ofEntry(entry);
+    final inDecks = standing.cardsOf(entry);
+    final muted = theme.textTheme.bodyMedium!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
+    final sound = <String>[
+      ?entry.reading,
+      if (entry.ipa != null) '/${entry.ipa}/',
+      ?entry.narrowIpa,
+    ].join(l10n.commonListSeparator);
+    final wiktionary = manifest.sources['w']?.pageFor(entry.headword);
+    final form = request.form;
+    final typed = form == null
+        ? null
+        : entry.forms.where((f) => f.form == form).firstOrNull;
+
+    Widget section(String title, List<Widget> children) => Padding(
+      padding: const EdgeInsetsDirectional.only(top: 24),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Semantics(
+            header: true,
+            child: Text(title, style: theme.textTheme.titleMedium),
+          ),
+          const SizedBox(height: 8),
+          ...children,
+        ],
+      ),
+    );
+
+    Widget chips(List<String> words) => Wrap(
+      spacing: 8,
+      runSpacing: 4,
+      children: <Widget>[
+        for (final w in words)
+          ActionChip(label: Text(w), onPressed: () => _openRelated(context, w)),
+      ],
+    );
+
+    Widget example(DictionaryExample e) => Padding(
+      padding: const EdgeInsetsDirectional.only(bottom: 8),
+      child: Container(
+        padding: const EdgeInsetsDirectional.all(12),
+        decoration: BoxDecoration(
+          color: scheme.surfaceContainerHigh,
+          borderRadius: BorderRadius.circular(AppRadii.control),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            if (info == null)
+              Text(e.text, style: theme.textTheme.bodyLarge)
+            else
+              TargetText(
+                e.text,
+                language: info,
+                fontSize: 17,
+                fontWeight: FontWeight.w400,
+                textAlign: TextAlign.start,
+              ),
+            if (e.translation.isNotEmpty) Text(e.translation, style: muted),
+          ],
+        ),
+      ),
+    );
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(l10n.wordsEntryTitle, style: theme.textTheme.titleMedium),
+        actions: <Widget>[
+          ContentReportButton(
+            target: ContentTarget(
+              subject: ContentSubject.entry,
+              id:
+                  '${request.language}/${entry.id}'
+                  '${loaded.version == null ? '' : '@${loaded.version}'}',
+              pair: languagePair(
+                request.language,
+                state.courseNative(request.language),
+              ),
+            ),
+          ),
+        ],
+      ),
+      body: ListView(
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          20,
+          0,
+          20,
+          32,
+        ).clearingSystemBar(context),
+        children: <Widget>[
+          if (form != null)
+            Padding(
+              padding: const EdgeInsetsDirectional.only(bottom: 8),
+              child: Text(
+                typed == null || typed.tags.isEmpty
+                    ? l10n.wordsEntryFormNote(form)
+                    : l10n.wordsEntryFormNoteTags(
+                        form,
+                        typed.tags.join(l10n.commonListSeparator),
+                      ),
+                style: muted,
+              ),
+            ),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: <Widget>[
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: info == null
+                      ? Text(
+                          entry.headword,
+                          style: theme.textTheme.headlineLarge,
+                        )
+                      : TargetText(
+                          entry.headword,
+                          language: info,
+                          fontSize: 34,
+                          textAlign: TextAlign.start,
+                        ),
+                ),
+              ),
+              if (info != null && state.hasVoice(info))
+                IconButton(
+                  tooltip: l10n.wordsEntrySpeak,
+                  icon: const Icon(Icons.volume_up_outlined),
+                  onPressed: () => state.speak(entry.headword, info),
+                ),
+            ],
+          ),
+          if (entry.otherForms.isNotEmpty)
+            Text(
+              entry.otherForms.join(l10n.commonListSeparator),
+              style: theme.textTheme.titleMedium,
+            ),
+          if (sound.isNotEmpty)
+            Semantics(
+              label: l10n.wordsEntrySound(sound),
+              excludeSemantics: true,
+              child: Text(sound, style: muted),
+            ),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: <Widget>[
+              Text(posLine(l10n, entry.pos, entry.gender), style: muted),
+              if (level != null) StatusPill(level: level),
+            ],
+          ),
+          if (entry.senses.isNotEmpty)
+            section(l10n.wordsEntryMeanings, <Widget>[
+              for (final (i, sense) in entry.senses.indexed)
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(bottom: 12),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(
+                        '${i + 1}. ${sense.gloss}',
+                        style: theme.textTheme.bodyLarge,
+                      ),
+                      if (sense.tags.isNotEmpty)
+                        Text(
+                          sense.tags.join(l10n.commonListSeparator),
+                          style: muted,
+                        ),
+                      if (sense.synonyms.isNotEmpty)
+                        Text(
+                          l10n.wordsEntrySynonyms(
+                            sense.synonyms.join(l10n.commonListSeparator),
+                          ),
+                          style: muted,
+                        ),
+                      for (final e in sense.examples)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(top: 8),
+                          child: example(e),
+                        ),
+                    ],
+                  ),
+                ),
+            ]),
+          if (inDecks.isNotEmpty)
+            section(l10n.wordsEntryInDecks, <Widget>[
+              for (final card in inDecks.take(5))
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(bottom: 4),
+                  child: Text(card.native, style: theme.textTheme.bodyMedium),
+                ),
+            ]),
+          if (entry.examples.isNotEmpty)
+            section(l10n.wordsEntryExamples, <Widget>[
+              for (final e in entry.examples)
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    example(e),
+                    if (e.source == 't')
+                      Padding(
+                        padding: const EdgeInsetsDirectional.only(
+                          start: 4,
+                          bottom: 8,
+                        ),
+                        child: Text(
+                          e.by == null
+                              ? l10n.wordsEntryTatoeba
+                              : l10n.wordsEntryTatoebaBy(e.by!),
+                          style: theme.textTheme.labelSmall!.copyWith(
+                            color: scheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+            ]),
+          if (entry.forms.isNotEmpty)
+            section(l10n.wordsEntryForms, <Widget>[
+              for (final f in entry.forms)
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(bottom: 4),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Expanded(
+                        flex: 2,
+                        child: info == null
+                            ? Text(f.form)
+                            : TargetText(
+                                f.form,
+                                language: info,
+                                fontSize: 16,
+                                fontWeight: FontWeight.w500,
+                                textAlign: TextAlign.start,
+                              ),
+                      ),
+                      Expanded(
+                        flex: 3,
+                        child: Text(
+                          f.tags.join(l10n.commonListSeparator),
+                          style: muted,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+            ]),
+          if (entry.etymology != null)
+            section(l10n.wordsEntryOrigin, <Widget>[Text(entry.etymology!)]),
+          if (entry.related.isNotEmpty)
+            section(l10n.wordsEntryRelated, <Widget>[chips(entry.related)]),
+          if (entry.derived.isNotEmpty)
+            section(l10n.wordsEntryDerived, <Widget>[chips(entry.derived)]),
+          if (entry.antonyms.isNotEmpty)
+            section(l10n.wordsEntryOpposites, <Widget>[chips(entry.antonyms)]),
+          section(l10n.wordsEntrySources, <Widget>[
+            Text(
+              l10n.wordsLicenceLine(manifest.licence ?? 'CC BY-SA 4.0'),
+              style: muted,
+            ),
+            if (wiktionary != null)
+              TextButton.icon(
+                onPressed: () => state.links.open(wiktionary.toString()),
+                icon: const Icon(Icons.open_in_new),
+                label: Text(l10n.wordsEntryViewOriginal),
+              ),
+            if (loaded.notice != null)
+              ExpansionTile(
+                title: Text(l10n.wordsEntryNotice),
+                tilePadding: EdgeInsets.zero,
+                childrenPadding: const EdgeInsetsDirectional.only(bottom: 8),
+                expandedCrossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[Text(loaded.notice!, style: muted)],
+              ),
+          ]),
+        ],
+      ),
+    );
+  }
+}

@@ -145,6 +145,21 @@ class SettingsPage extends StatelessWidget {
         line: learning,
         route: AppRoutes.settingsLanguages,
       ),
+      ListenableBuilder(
+        listenable: state.dictionaries,
+        builder: (context, _) {
+          final count = state.dictionaries.installed.length;
+          return _row(
+            context,
+            icon: Icons.menu_book_outlined,
+            title: l10n.settingsRowDictionaries,
+            line: count == 0
+                ? l10n.settingsSumDictionariesNone
+                : l10n.settingsSumDictionaries(count),
+            route: AppRoutes.settingsDictionaries,
+          );
+        },
+      ),
       _row(
         context,
         icon: Icons.checklist,
