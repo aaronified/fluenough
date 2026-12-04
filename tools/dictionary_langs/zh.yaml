@@ -1,0 +1,116 @@
+# The Mandarin Chinese dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Owner, 2026-12-04: the headword is in the language's first script (Simplified Han);
+# the Traditional spelling is carried as an other-script form (`hf`); all meanings in
+# English. Quote every scalar.
+#
+# DRAFT, BLOCKED: the Kaikki `Chinese` extract titles a word by its TRADITIONAL
+# spelling and gives the Simplified one in a form tagged `Simplified-Chinese`
+# (single hanzi: only through a separate soft-redirect page), the reverse of what
+# `filters.script_forms` does. See wiki/Dictionary-Lang-zh.md ("tool change needed
+# for zh"). Built as is, the headword would be Traditional, which is not the owner's rule.
+schema: 1
+language: "zh"
+name: "Mandarin Chinese"
+# Han letters are named `CJK UNIFIED IDEOGRAPH-xxxx` (not HAN).
+scripts: ["CJK"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Chinese"
+    url: "https://kaikki.org/dictionary/Chinese/kaikki.org-dictionary-Chinese.jsonl"
+    lang_code: "zh"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Chinese"
+  # No Tatoeba block: the example linker cuts a sentence into words at spaces and
+  # punctuation, and Chinese has none, so a whole sentence is one "word" and links to
+  # nothing (and Tatoeba's `cmn` is about half Traditional). Tool change needed.
+filters:
+  # Parts of speech kept, by kaikki's name. `character` is a single hanzi (the
+  # source gives it no part of speech; its senses mix nouns, verbs, classifiers): it
+  # has to be kept, it holds 我 水 好 爱..., but the pack has no code for it.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    postp: "postp"
+    classifier: "clf"
+    character: "char"
+  # The Spanish safety set, plus the other Chinese languages the source mixes into
+  # `Chinese` (a sense tagged Cantonese, Hokkien, ... is not Mandarin; a tag word
+  # such as `hokkien` also drops `Taiwanese-Hokkien`), and `classical` (Literary
+  # Chinese). Region tags that are Mandarin (Taiwan, Mainland-China, Beijing,
+  # Sichuanese, Southwestern-Mandarin) stay.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard",
+                    "cantonese", "hokkien", "min", "hakka", "wu", "xiang", "gan", "jin",
+                    "teochew", "pinghua", "hainanese", "taishanese", "shanghainese",
+                    "huizhou", "xiamen", "quanzhou", "zhangzhou", "classical"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  forms_in_script: true
+  # Traditional spelling of the headword: see the DRAFT note above.
+  script_forms:
+    - {tag: "traditional-chinese", scripts: ["CJK"]}
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Wiktionary's own examples only. Han text has no spaces, so a "word" is a whole
+  # clause and the patterns are substrings (Simplified and Traditional): sexual and
+  # explicit terms, rape, suicide. A conservative list, not data-derived (there is
+  # no Chinese Tatoeba pass); the English side is the shared list.
+  block_words: ["tatoeba"]
+  block_patterns: ["tatoeba", "强奸", "強姦", "性交", "做爱", "做愛", "手淫", "色情", "阴茎", "陰莖",
+                   "阴道", "陰道", "卖淫", "賣淫", "妓女", "嫖娼", "自杀", "自殺", "轮奸", "輪姦"]
+  block_phrases: []
+# No IPA and no reading: tools/transcribe.py `zh` reads pinyin, not Han (it raises
+# CannotRead on 水), and pinyin is a romanisation (owner, 2026-12-04: own script only).
+engines:
+  reading: false
+  variety: "Putonghua (Standard Mandarin); no pronunciation is shipped"
+checks:
+  # Built as is the headword is the TRADITIONAL spelling; the Simplified one lands
+  # on it as a form. Once the tool change is made these become `via: "h"` on the
+  # Simplified headword and `via: "h"` (hf) on the Traditional.
+  - {query: "電話", id: "電話#noun", via: "h"}
+  - {query: "电话", id: "電話#noun", via: "f"}
+  - {query: "學校", id: "學校#noun", via: "h"}
+  - {query: "你好", id: "你好#intj", via: "h"}
+  - {query: "我", id: "我#char", via: "h"}
+  - {query: "吃飯", id: "吃飯#verb", via: "h"}
+  - {query: "telephone", id: "電話#noun", via: "g"}
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
+collation:
+  sort: "codepoint-nfc"
+  alphabet: ["一", "丨", "丶", "丿", "乙", "亅", "二", "亠", "人", "儿", "入", "八", "冂", "冖", "冫", "几", "凵", "刀", "力", "勹", "匕", "匚", "匸", "十", "卜", "卩", "厂", "厶", "又", "口", "囗", "土", "士", "夂", "夊", "夕", "大", "女", "子", "宀", "寸", "小", "尢", "尸", "屮", "山", "巛", "工", "己", "巾", "干", "幺", "广", "廴", "廾", "弋", "弓", "彐", "彡", "彳", "心", "戈", "戶", "手", "支", "攴", "文", "斗", "斤", "方", "无", "日", "曰", "月", "木", "欠", "止", "歹", "殳", "毋", "比", "毛", "氏", "气", "水", "火", "爪", "父", "爻", "爿", "片", "牙", "牛", "犬", "玄", "玉", "瓜", "瓦", "甘", "生", "用", "田", "疋", "疒", "癶", "白", "皮", "皿", "目", "矛", "矢", "石", "示", "禸", "禾", "穴", "立", "竹", "米", "糸", "缶", "网", "羊", "羽", "老", "而", "耒", "耳", "聿", "肉", "臣", "自", "至", "臼", "舌", "舛", "舟", "艮", "色", "艸", "虍", "虫", "血", "行", "衣", "襾", "見", "角", "言", "谷", "豆", "豕", "豸", "貝", "赤", "走", "足", "身", "車", "辛", "辰", "辵", "邑", "酉", "釆", "里", "金", "長", "門", "阜", "隶", "隹", "雨", "靑", "非", "面", "革", "韋", "韭", "音", "頁", "風", "飛", "食", "首", "香", "馬", "骨", "高", "髟", "鬥", "鬯", "鬲", "鬼", "魚", "鳥", "鹵", "鹿", "麥", "麻", "黃", "黍", "黑", "黹", "黽", "鼎", "鼓", "鼠", "鼻", "齊", "齒", "龍", "龜", "龠"]
