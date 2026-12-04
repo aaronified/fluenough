@@ -1,0 +1,337 @@
+# Unit 33 of the Arabic A1 path (ar-clothes): clothes and colours. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-3300"
+    target: "قميص"
+    reading: "qamīṣ"
+    ipa: "qamiːsˤ"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%85%D9%8A%D8%B5" }
+    bases: "self"
+    examples:
+      - { target: "هذا قميص.", reading: "hādhā qamīṣ.", ipa: "haːðaː qamiːsˤ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "قميص", base: "قميص", reading: "qamīṣ" }] }
+      - { target: "عندي قميص.", reading: "ʿindī qamīṣ.", ipa: "ʕindiː qamiːsˤ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "قميص", base: "قميص", reading: "qamīṣ" }] }
+  - id: "ar-3301"
+    target: "بنطلون"
+    reading: "banṭalūn"
+    ipa: "bantˤaluːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا بنطلون.", reading: "hādhā banṭalūn.", ipa: "haːðaː bantˤaluːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بنطلون", base: "بنطلون", reading: "banṭalūn" }] }
+      - { target: "عندي بنطلون.", reading: "ʿindī banṭalūn.", ipa: "ʕindiː bantˤaluːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "بنطلون", base: "بنطلون", reading: "banṭalūn" }] }
+  - id: "ar-3302"
+    target: "فستان"
+    reading: "fustān"
+    ipa: "fustaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B3%D8%AA%D8%A7%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "هذا فستان.", reading: "hādhā fustān.", ipa: "haːðaː fustaːn", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "فستان", base: "فستان", reading: "fustān" }] }
+      - { target: "عندي فستان.", reading: "ʿindī fustān.", ipa: "ʕindiː fustaːn", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "فستان", base: "فستان", reading: "fustān" }] }
+  - id: "ar-3303"
+    target: "تنورة"
+    reading: "tannūra"
+    ipa: "tannuːra"
+    pos: "noun"
+    gender: "f"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%86%D9%88%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي تنورة.", reading: "ʿindī tannūra.", ipa: "ʕindiː tannuːra", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "تنورة", base: "تنورة", reading: "tannūra" }] }
+      - { target: "هذه تنورة.", reading: "hādhihi tannūra.", ipa: "haːðihi tannuːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "تنورة", base: "تنورة", reading: "tannūra" }] }
+  - id: "ar-3304"
+    target: "معطف"
+    reading: "miʿṭaf"
+    ipa: "miʕtˤaf"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%B7%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا معطف.", reading: "hādhā miʿṭaf.", ipa: "haːðaː miʕtˤaf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "معطف", base: "معطف", reading: "miʿṭaf" }] }
+      - { target: "عندي معطف.", reading: "ʿindī miʿṭaf.", ipa: "ʕindiː miʕtˤaf", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "معطف", base: "معطف", reading: "miʿṭaf" }] }
+  - id: "ar-3305"
+    target: "حذاء"
+    reading: "ḥidhāʾ"
+    ipa: "ħiðaːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B0%D8%A7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "عندي حذاء.", reading: "ʿindī ḥidhāʾ.", ipa: "ʕindiː ħiðaːʔ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حذاء", base: "حذاء", reading: "ḥidhāʾ" }] }
+      - { target: "هذا حذاء.", reading: "hādhā ḥidhāʾ.", ipa: "haːðaː ħiðaːʔ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حذاء", base: "حذاء", reading: "ḥidhāʾ" }] }
+  - id: "ar-3306"
+    target: "جورب"
+    reading: "jawrab"
+    ipa: "dʒawrab"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D8%B1%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا جورب.", reading: "hādhā jawrab.", ipa: "haːðaː dʒawrab", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "جورب", base: "جورب", reading: "jawrab" }] }
+      - { target: "عندي جورب.", reading: "ʿindī jawrab.", ipa: "ʕindiː dʒawrab", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "جورب", base: "جورب", reading: "jawrab" }] }
+  - id: "ar-3307"
+    target: "قبعة"
+    reading: "qubbaʿa"
+    ipa: "qubbaʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A8%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي قبعة.", reading: "ʿindī qubbaʿa.", ipa: "ʕindiː qubbaʕa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "قبعة", base: "قبعة", reading: "qubbaʿa" }] }
+      - { target: "هذه قبعة.", reading: "hādhihi qubbaʿa.", ipa: "haːðihi qubbaʕa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "قبعة", base: "قبعة", reading: "qubbaʿa" }] }
+  - id: "ar-3308"
+    target: "ثوب"
+    reading: "thawb"
+    ipa: "θawb"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%88%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا ثوب.", reading: "hādhā thawb.", ipa: "haːðaː θawb", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "ثوب", base: "ثوب", reading: "thawb" }] }
+      - { target: "عندي ثوب.", reading: "ʿindī thawb.", ipa: "ʕindiː θawb", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ثوب", base: "ثوب", reading: "thawb" }] }
+  - id: "ar-3309"
+    target: "عباءة"
+    reading: "ʿabāʾa"
+    ipa: "ʕabaːʔa"
+    pos: "noun"
+    gender: "f"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A8%D8%A7%D8%A1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي عباءة.", reading: "ʿindī ʿabāʾa.", ipa: "ʕindiː ʕabaːʔa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "عباءة", base: "عباءة", reading: "ʿabāʾa" }] }
+      - { target: "هذه عباءة.", reading: "hādhihi ʿabāʾa.", ipa: "haːðihi ʕabaːʔa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "عباءة", base: "عباءة", reading: "ʿabāʾa" }] }
+  - id: "ar-3310"
+    target: "حزام"
+    reading: "ḥizām"
+    ipa: "ħizaːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذا حزام.", reading: "hādhā ḥizām.", ipa: "haːðaː ħizaːm", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حزام", base: "حزام", reading: "ḥizām" }] }
+      - { target: "عندي حزام.", reading: "ʿindī ḥizām.", ipa: "ʕindiː ħizaːm", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "حزام", base: "حزام", reading: "ḥizām" }] }
+  - id: "ar-3311"
+    target: "قفاز"
+    reading: "quffāz"
+    ipa: "quffaːz"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%81%D8%A7%D8%B2" }
+    bases: "self"
+    examples:
+      - { target: "عندي قفاز.", reading: "ʿindī quffāz.", ipa: "ʕindiː quffaːz", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "قفاز", base: "قفاز", reading: "quffāz" }] }
+      - { target: "هذا قفاز.", reading: "hādhā quffāz.", ipa: "haːðaː quffaːz", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "قفاز", base: "قفاز", reading: "quffāz" }] }
+  - id: "ar-3312"
+    target: "وشاح"
+    reading: "wishāḥ"
+    ipa: "wiʃaːħ"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B4%D8%A7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا وشاح.", reading: "hādhā wishāḥ.", ipa: "haːðaː wiʃaːħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "وشاح", base: "وشاح", reading: "wishāḥ" }] }
+      - { target: "عندي وشاح.", reading: "ʿindī wishāḥ.", ipa: "ʕindiː wiʃaːħ", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "وشاح", base: "وشاح", reading: "wishāḥ" }] }
+  - id: "ar-3313"
+    target: "بدلة"
+    reading: "badla"
+    ipa: "badla"
+    pos: "noun"
+    gender: "f"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي بدلة.", reading: "ʿindī badla.", ipa: "ʕindiː badla", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "بدلة", base: "بدلة", reading: "badla" }] }
+      - { target: "هذه بدلة.", reading: "hādhihi badla.", ipa: "haːðihi badla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بدلة", base: "بدلة", reading: "badla" }] }
+  - id: "ar-3314"
+    target: "ملابس"
+    reading: "malābis"
+    ipa: "malaːbis"
+    pos: "noun"
+    gender: "m"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%D8%A7%D8%A8%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "عندي ملابس جديدة.", reading: "ʿindī malābis jadīda.", ipa: "ʕindiː malaːbis dʒadiːda", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "ملابس", base: "ملابس", reading: "malābis" }, { word: "جديدة", base: "جديد", reading: "jadīd" }] }
+      - { target: "أين الملابس؟", reading: "ayna al-malābis?", ipa: "ʔajna ʔalmalaːbis", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الملابس", base: "ملابس", reading: "malābis" }] }
+  - id: "ar-3315"
+    target: "أحمر"
+    reading: "aḥmar"
+    ipa: "ʔaħmar"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AD%D9%85%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة حمراء.", reading: "hādhihi ghurfa ḥamrāʾ.", ipa: "haːðihi ɣurfa ħamraːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "حمراء", base: "أحمر", reading: "aḥmar" }] }
+      - { target: "هذا كتاب أحمر.", reading: "hādhā kitāb aḥmar.", ipa: "haːðaː kitaːb ʔaħmar", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "أحمر", base: "أحمر", reading: "aḥmar" }] }
+  - id: "ar-3316"
+    target: "أزرق"
+    reading: "azraq"
+    ipa: "ʔazraq"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B2%D8%B1%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب أزرق.", reading: "hādhā kitāb azraq.", ipa: "haːðaː kitaːb ʔazraq", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "أزرق", base: "أزرق", reading: "azraq" }] }
+      - { target: "هذه غرفة زرقاء.", reading: "hādhihi ghurfa zarqāʾ.", ipa: "haːðihi ɣurfa zarqaːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "زرقاء", base: "أزرق", reading: "azraq" }] }
+  - id: "ar-3317"
+    target: "أخضر"
+    reading: "akhḍar"
+    ipa: "ʔaxdˤar"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AE%D8%B6%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة خضراء.", reading: "hādhihi ghurfa khaḍrāʾ.", ipa: "haːðihi ɣurfa xadˤraːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "خضراء", base: "أخضر", reading: "akhḍar" }] }
+      - { target: "هذا كتاب أخضر.", reading: "hādhā kitāb akhḍar.", ipa: "haːðaː kitaːb ʔaxdˤar", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "أخضر", base: "أخضر", reading: "akhḍar" }] }
+  - id: "ar-3318"
+    target: "أصفر"
+    reading: "aṣfar"
+    ipa: "ʔasˤfar"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B5%D9%81%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب أصفر.", reading: "hādhā kitāb aṣfar.", ipa: "haːðaː kitaːb ʔasˤfar", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "أصفر", base: "أصفر", reading: "aṣfar" }] }
+      - { target: "هذه غرفة صفراء.", reading: "hādhihi ghurfa ṣafrāʾ.", ipa: "haːðihi ɣurfa sˤafraːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "صفراء", base: "أصفر", reading: "aṣfar" }] }
+  - id: "ar-3319"
+    target: "أبيض"
+    reading: "abyaḍ"
+    ipa: "ʔabjadˤ"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%A8%D9%8A%D8%B6" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة بيضاء.", reading: "hādhihi ghurfa bayḍāʾ.", ipa: "haːðihi ɣurfa bajdˤaːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "بيضاء", base: "أبيض", reading: "abyaḍ" }] }
+      - { target: "هذا كتاب أبيض.", reading: "hādhā kitāb abyaḍ.", ipa: "haːðaː kitaːb ʔabjadˤ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "أبيض", base: "أبيض", reading: "abyaḍ" }] }
+  - id: "ar-3320"
+    target: "أسود"
+    reading: "aswad"
+    ipa: "ʔaswad"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B3%D9%88%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب أسود.", reading: "hādhā kitāb aswad.", ipa: "haːðaː kitaːb ʔaswad", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "أسود", base: "أسود", reading: "aswad" }] }
+      - { target: "هذه غرفة سوداء.", reading: "hādhihi ghurfa sawdāʾ.", ipa: "haːðihi ɣurfa sawdaːʔ", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "سوداء", base: "أسود", reading: "aswad" }] }
+  - id: "ar-3321"
+    target: "برتقالي"
+    reading: "burtuqālī"
+    ipa: "burtuqaːliː"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة برتقالية.", reading: "hādhihi ghurfa burtuqāliyya.", ipa: "haːðihi ɣurfa burtuqaːlijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "برتقالية", base: "برتقالي", reading: "burtuqālī" }] }
+      - { target: "هذا كتاب برتقالي.", reading: "hādhā kitāb burtuqālī.", ipa: "haːðaː kitaːb burtuqaːliː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "برتقالي", base: "برتقالي", reading: "burtuqālī" }] }
+  - id: "ar-3322"
+    target: "بنفسجي"
+    reading: "banafsajī"
+    ipa: "banafsadʒiː"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب بنفسجي.", reading: "hādhā kitāb banafsajī.", ipa: "haːðaː kitaːb banafsadʒiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "بنفسجي", base: "بنفسجي", reading: "banafsajī" }] }
+      - { target: "هذه غرفة بنفسجية.", reading: "hādhihi ghurfa banafsajiyya.", ipa: "haːðihi ɣurfa banafsadʒijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "بنفسجية", base: "بنفسجي", reading: "banafsajī" }] }
+  - id: "ar-3323"
+    target: "رمادي"
+    reading: "ramādī"
+    ipa: "ramaːdiː"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%85%D8%A7%D8%AF%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة رمادية.", reading: "hādhihi ghurfa ramādiyya.", ipa: "haːðihi ɣurfa ramaːdijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "رمادية", base: "رمادي", reading: "ramādī" }] }
+      - { target: "هذا كتاب رمادي.", reading: "hādhā kitāb ramādī.", ipa: "haːðaː kitaːb ramaːdiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "رمادي", base: "رمادي", reading: "ramādī" }] }
+  - id: "ar-3324"
+    target: "بني"
+    reading: "bunnī"
+    ipa: "bunniː"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذا كتاب بني.", reading: "hādhā kitāb bunnī.", ipa: "haːðaː kitaːb bunniː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "بني", base: "بني", reading: "bunnī" }] }
+      - { target: "هذه غرفة بنية.", reading: "hādhihi ghurfa bunniyya.", ipa: "haːðihi ɣurfa bunnijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "بنية", base: "بني", reading: "bunnī" }] }
+  - id: "ar-3325"
+    target: "وردي"
+    reading: "wardī"
+    ipa: "wardiː"
+    pos: "adj"
+    tags: ["clothes"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D8%AF%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة وردية.", reading: "hādhihi ghurfa wardiyya.", ipa: "haːðihi ɣurfa wardijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "وردية", base: "وردي", reading: "wardī" }] }
+      - { target: "هذا كتاب وردي.", reading: "hādhā kitāb wardī.", ipa: "haːðaː kitaːb wardiː", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", ref: "ar-3100" }, { word: "وردي", base: "وردي", reading: "wardī" }] }

@@ -1,0 +1,177 @@
+# Unit 26 of the Arabic A1 path (ar-directions): left, right, the compass points and the road. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-directions"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-2700"
+    target: "يمين"
+    reading: "yamīn"
+    ipa: "jamiːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%8A%D9%85%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "الكتاب على اليمين.", reading: "al-kitāb ʿalā al-yamīn.", ipa: "ʔalkitaːb ʕalaː ʔaljamiːn", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "على", ref: "ar-2003" }, { word: "اليمين", base: "يمين", reading: "yamīn" }] }
+      - { target: "أنا أذهب إلى اليمين.", reading: "anā adhhab ilā al-yamīn.", ipa: "ʔanaː ʔaðhab ʔilaː ʔaljamiːn", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", ref: "ar-2013" }, { word: "اليمين", base: "يمين", reading: "yamīn" }] }
+  - id: "ar-2701"
+    target: "يسار"
+    reading: "yasār"
+    ipa: "jasaːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%8A%D8%B3%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "الكتاب على اليسار.", reading: "al-kitāb ʿalā al-yasār.", ipa: "ʔalkitaːb ʕalaː ʔaljasaːr", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "على", ref: "ar-2003" }, { word: "اليسار", base: "يسار", reading: "yasār" }] }
+      - { target: "أنا أذهب إلى اليسار.", reading: "anā adhhab ilā al-yasār.", ipa: "ʔanaː ʔaðhab ʔilaː ʔaljasaːr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", ref: "ar-2013" }, { word: "اليسار", base: "يسار", reading: "yasār" }] }
+  - id: "ar-2702"
+    target: "شمال"
+    reading: "shamāl"
+    ipa: "ʃamaːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%A7%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هو في الشمال.", reading: "huwa fī ash-shamāl.", ipa: "huwa fiː ʔaʃʃamaːl", bases: [{ word: "هو", ref: "ar-1100" }, { word: "في", ref: "ar-2002" }, { word: "الشمال", base: "شمال", reading: "shamāl" }] }
+      - { target: "أنا أذهب إلى الشمال.", reading: "anā adhhab ilā ash-shamāl.", ipa: "ʔanaː ʔaðhab ʔilaː ʔaʃʃamaːl", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", ref: "ar-2013" }, { word: "الشمال", base: "شمال", reading: "shamāl" }] }
+  - id: "ar-2703"
+    target: "جنوب"
+    reading: "janūb"
+    ipa: "dʒanuːb"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D9%88%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هو في الجنوب.", reading: "huwa fī al-janūb.", ipa: "huwa fiː ʔaldʒanuːb", bases: [{ word: "هو", ref: "ar-1100" }, { word: "في", ref: "ar-2002" }, { word: "الجنوب", base: "جنوب", reading: "janūb" }] }
+      - { target: "أنا أذهب إلى الجنوب.", reading: "anā adhhab ilā al-janūb.", ipa: "ʔanaː ʔaðhab ʔilaː ʔaldʒanuːb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", ref: "ar-2013" }, { word: "الجنوب", base: "جنوب", reading: "janūb" }] }
+  - id: "ar-2704"
+    target: "شرق"
+    reading: "sharq"
+    ipa: "ʃarq"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "الشمس في الشرق.", reading: "ash-shams fī ash-sharq.", ipa: "ʔaʃʃams fiː ʔaʃʃarq", bases: [{ word: "الشمس", base: "شمس", reading: "shams" }, { word: "في", ref: "ar-2002" }, { word: "الشرق", base: "شرق", reading: "sharq" }] }
+      - { target: "أنا أذهب إلى الشرق.", reading: "anā adhhab ilā ash-sharq.", ipa: "ʔanaː ʔaðhab ʔilaː ʔaʃʃarq", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", ref: "ar-2013" }, { word: "الشرق", base: "شرق", reading: "sharq" }] }
+  - id: "ar-2705"
+    target: "غرب"
+    reading: "gharb"
+    ipa: "ɣarb"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "الشمس في الغرب.", reading: "ash-shams fī al-gharb.", ipa: "ʔaʃʃams fiː ʔalɣarb", bases: [{ word: "الشمس", base: "شمس", reading: "shams" }, { word: "في", ref: "ar-2002" }, { word: "الغرب", base: "غرب", reading: "gharb" }] }
+      - { target: "أنا أذهب إلى الغرب.", reading: "anā adhhab ilā al-gharb.", ipa: "ʔanaː ʔaðhab ʔilaː ʔalɣarb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", ref: "ar-2013" }, { word: "الغرب", base: "غرب", reading: "gharb" }] }
+  - id: "ar-2706"
+    target: "طريق"
+    reading: "ṭarīq"
+    ipa: "tˤariːq"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هذا طريق.", reading: "hādhā ṭarīq.", ipa: "haːðaː tˤariːq", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "طريق", base: "طريق", reading: "ṭarīq" }] }
+      - { target: "أين الطريق؟", reading: "ayna aṭ-ṭarīq?", ipa: "ʔajna ʔatˤtˤariːq", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الطريق", base: "طريق", reading: "ṭarīq" }] }
+  - id: "ar-2707"
+    target: "شارع"
+    reading: "shāriʿ"
+    ipa: "ʃaːriʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "أين الشارع؟", reading: "ayna ash-shāriʿ?", ipa: "ʔajna ʔaʃʃaːriʕ", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الشارع", base: "شارع", reading: "shāriʿ" }] }
+      - { target: "هذا شارع.", reading: "hādhā shāriʿ.", ipa: "haːðaː ʃaːriʕ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "شارع", base: "شارع", reading: "shāriʿ" }] }
+  - id: "ar-2708"
+    target: "زاوية"
+    reading: "zāwiya"
+    ipa: "zaːwija"
+    pos: "noun"
+    gender: "f"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%D9%88%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه زاوية.", reading: "hādhihi zāwiya.", ipa: "haːðihi zaːwija", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "زاوية", base: "زاوية", reading: "zāwiya" }] }
+      - { target: "أين الزاوية؟", reading: "ayna az-zāwiya?", ipa: "ʔajna ʔazzaːwija", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الزاوية", base: "زاوية", reading: "zāwiya" }] }
+  - id: "ar-2709"
+    target: "خريطة"
+    reading: "kharīṭa"
+    ipa: "xariːtˤa"
+    pos: "noun"
+    gender: "f"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين الخريطة؟", reading: "ayna al-kharīṭa?", ipa: "ʔajna ʔalxariːtˤa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الخريطة", base: "خريطة", reading: "kharīṭa" }] }
+      - { target: "هذه خريطة.", reading: "hādhihi kharīṭa.", ipa: "haːðihi xariːtˤa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "خريطة", base: "خريطة", reading: "kharīṭa" }] }
+  - id: "ar-2710"
+    target: "اتجاه"
+    reading: "ittijāh"
+    ipa: "ʔittidʒaːh"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D8%AC%D8%A7%D9%87" }
+    bases: "self"
+    examples:
+      - { target: "هذا اتجاه.", reading: "hādhā ittijāh.", ipa: "haːðaː ʔittidʒaːh", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "اتجاه", base: "اتجاه", reading: "ittijāh" }] }
+      - { target: "أين الاتجاه؟", reading: "ayna al-ʾittijāh?", ipa: "ʔajna ʔalʔittidʒaːh", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الاتجاه", base: "اتجاه", reading: "ittijāh" }] }
+  - id: "ar-2711"
+    target: "مستقيم"
+    reading: "mustaqīm"
+    ipa: "mustaqiːm"
+    pos: "adj"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AA%D9%82%D9%8A%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هذه غرفة مستقيمة.", reading: "hādhihi ghurfa mustaqīma.", ipa: "haːðihi ɣurfa mustaqiːma", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "غرفة", ref: "ar-0424" }, { word: "مستقيمة", base: "مستقيم", reading: "mustaqīm" }] }
+      - { target: "هذا كتاب مستقيم.", reading: "hādhā kitāb mustaqīm.", ipa: "haːðaː kitaːb mustaqiːm", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "مستقيم", base: "مستقيم", reading: "mustaqīm" }] }
+  - id: "ar-2712"
+    target: "بعيد"
+    reading: "baʿīd"
+    ipa: "baʕiːd"
+    pos: "adj"
+    tags: ["directions"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D9%8A%D8%AF" }
+    bases: "self"
+    examples:
+      - { target: "الكتاب بعيد.", reading: "al-kitāb baʿīd.", ipa: "ʔalkitaːb baʕiːd", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "بعيد", base: "بعيد", reading: "baʿīd" }] }
+      - { target: "الغرفة بعيدة.", reading: "al-ghurfa baʿīda.", ipa: "ʔalɣurfa baʕiːda", bases: [{ word: "الغرفة", base: "غرفة", reading: "ghurfa" }, { word: "بعيدة", base: "بعيد", reading: "baʿīd" }] }

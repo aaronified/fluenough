@@ -1,0 +1,370 @@
+# Unit 11 of the Arabic A1 path (ar-adverbs): adverbs of how much, how often, how well and when. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-1600"
+    target: "جداً"
+    reading: "jiddan"
+    ipa: "dʒiddan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%AF%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هذا الكتاب جديد جداً.", reading: "hādhā al-kitāb jadīd jiddan.", ipa: "haːðaː ʔalkitaːb dʒadiːd dʒiddan", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "جديد", base: "جديد", reading: "jadīd" }, { word: "جداً", base: "جداً", reading: "jiddan" }] }
+      - { target: "أنا سعيد جداً.", reading: "anā saʿīd jiddan.", ipa: "ʔanaː saʕiːd dʒiddan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "سعيد", base: "سعيد", reading: "saʿīd" }, { word: "جداً", base: "جداً", reading: "jiddan" }] }
+  - id: "ar-1601"
+    target: "قليلاً"
+    reading: "qalīlan"
+    ipa: "qaliːlan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%8A%D9%84%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا أفهم قليلاً.", reading: "anā afham qalīlan.", ipa: "ʔanaː ʔafham qaliːlan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أفهم", base: "فهم", reading: "fahima" }, { word: "قليلاً", base: "قليلاً", reading: "qalīlan" }] }
+      - { target: "هو يشرب قليلاً.", reading: "huwa yashrab qalīlan.", ipa: "huwa jaʃrab qaliːlan", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يشرب", base: "شرب", reading: "shariba" }, { word: "قليلاً", base: "قليلاً", reading: "qalīlan" }] }
+  - id: "ar-1602"
+    target: "كثيراً"
+    reading: "kathīran"
+    ipa: "kaθiːran"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AB%D9%8A%D8%B1%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا أحب القهوة كثيراً.", reading: "anā uḥibb al-qahwa kathīran.", ipa: "ʔanaː ʔuħibb ʔalqahwa kaθiːran", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "كثيراً", base: "كثيراً", reading: "kathīran" }] }
+      - { target: "هو يأكل كثيراً.", reading: "huwa yaʾkul kathīran.", ipa: "huwa jaʔkul kaθiːran", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يأكل", base: "أكل", reading: "akala" }, { word: "كثيراً", base: "كثيراً", reading: "kathīran" }] }
+  - id: "ar-1603"
+    target: "دائماً"
+    reading: "dāʾiman"
+    ipa: "daːʔiman"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%A6%D9%85%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هو دائماً هنا.", reading: "huwa dāʾiman hunā.", ipa: "huwa daːʔiman hunaː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "دائماً", base: "دائماً", reading: "dāʾiman" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "أنا أشرب القهوة دائماً.", reading: "anā ashrab al-qahwa dāʾiman.", ipa: "ʔanaː ʔaʃrab ʔalqahwa daːʔiman", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "دائماً", base: "دائماً", reading: "dāʾiman" }] }
+  - id: "ar-1604"
+    target: "أحياناً"
+    reading: "aḥyānan"
+    ipa: "ʔaħjaːnan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AD%D9%8A%D8%A7%D9%86%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أحياناً أشرب الشاي.", reading: "aḥyānan ashrab ash-shāy.", ipa: "ʔaħjaːnan ʔaʃrab ʔaʃʃaːj", bases: [{ word: "أحياناً", base: "أحياناً", reading: "aḥyānan" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "الشاي", base: "شاي", reading: "shāy" }] }
+      - { target: "هو يلعب أحياناً.", reading: "huwa yalʿab aḥyānan.", ipa: "huwa jalʕab ʔaħjaːnan", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يلعب", base: "لعب", reading: "laʿiba" }, { word: "أحياناً", base: "أحياناً", reading: "aḥyānan" }] }
+  - id: "ar-1605"
+    target: "أبداً"
+    reading: "abadan"
+    ipa: "ʔabadan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%A8%D8%AF%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "لا أشرب القهوة أبداً.", reading: "lā ashrab al-qahwa abadan.", ipa: "laː ʔaʃrab ʔalqahwa ʔabadan", bases: [{ word: "لا", ref: "ar-0002" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "أبداً", base: "أبداً", reading: "abadan" }] }
+      - { target: "هو لا يأكل أبداً.", reading: "huwa lā yaʾkul abadan.", ipa: "huwa laː jaʔkul ʔabadan", bases: [{ word: "هو", ref: "ar-1100" }, { word: "لا", ref: "ar-0002" }, { word: "يأكل", base: "أكل", reading: "akala" }, { word: "أبداً", base: "أبداً", reading: "abadan" }] }
+  - id: "ar-1606"
+    target: "غالباً"
+    reading: "ghāliban"
+    ipa: "ɣaːliban"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%A7%D9%84%D8%A8%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "غالباً أشرب الشاي.", reading: "ghāliban ashrab ash-shāy.", ipa: "ɣaːliban ʔaʃrab ʔaʃʃaːj", bases: [{ word: "غالباً", base: "غالباً", reading: "ghāliban" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "الشاي", base: "شاي", reading: "shāy" }] }
+      - { target: "هو غالباً هنا.", reading: "huwa ghāliban hunā.", ipa: "huwa ɣaːliban hunaː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "غالباً", base: "غالباً", reading: "ghāliban" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1607"
+    target: "نادراً"
+    reading: "nādiran"
+    ipa: "naːdiran"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا نادراً أشرب القهوة.", reading: "anā nādiran ashrab al-qahwa.", ipa: "ʔanaː naːdiran ʔaʃrab ʔalqahwa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "نادراً", base: "نادراً", reading: "nādiran" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+      - { target: "هو نادراً هنا.", reading: "huwa nādiran hunā.", ipa: "huwa naːdiran hunaː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "نادراً", base: "نادراً", reading: "nādiran" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-1608"
+    target: "الآن"
+    reading: "al-ān"
+    ipa: "ʔalaːn"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%A2%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أنا هنا الآن.", reading: "anā hunā al-ān.", ipa: "ʔanaː hunaː ʔalaːn", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "الآن", base: "الآن", reading: "al-ān" }] }
+      - { target: "هل تأكل الآن؟", reading: "hal taʾkul al-ān?", ipa: "hal taʔkul ʔalaːn", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تأكل", base: "أكل", reading: "akala" }, { word: "الآن", base: "الآن", reading: "al-ān" }] }
+  - id: "ar-1609"
+    target: "اليوم"
+    reading: "al-yawm"
+    ipa: "ʔaljawm"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "اليوم جيد.", reading: "al-yawm jayyid.", ipa: "ʔaljawm dʒajjid", bases: [{ word: "اليوم", base: "اليوم", reading: "al-yawm" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "هل تذهب اليوم؟", reading: "hal tadhhab al-yawm?", ipa: "hal taðhab ʔaljawm", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تذهب", base: "ذهب", reading: "dhahaba" }, { word: "اليوم", base: "اليوم", reading: "al-yawm" }] }
+  - id: "ar-1610"
+    target: "غداً"
+    reading: "ghadan"
+    ipa: "ɣadan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%BA%D8%AF%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هل تجيء غداً؟", reading: "hal tajīʾ ghadan?", ipa: "hal tadʒiːʔ ɣadan", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تجيء", base: "جاء", reading: "jāʾa" }, { word: "غداً", base: "غداً", reading: "ghadan" }] }
+      - { target: "أنا أسافر غداً.", reading: "anā usāfir ghadan.", ipa: "ʔanaː ʔusaːfir ɣadan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أسافر", base: "سافر", reading: "sāfara" }, { word: "غداً", base: "غداً", reading: "ghadan" }] }
+  - id: "ar-1611"
+    target: "أمس"
+    reading: "ams"
+    ipa: "ʔams"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%85%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هل وصل أمس؟", reading: "hal waṣala ams?", ipa: "hal wasˤala ʔams", bases: [{ word: "هل", ref: "ar-0437" }, { word: "وصل", ref: "ar-1528" }, { word: "أمس", base: "أمس", reading: "ams" }] }
+      - { target: "هل جاء أمس؟", reading: "hal jāʾa ams?", ipa: "hal dʒaːʔa ʔams", bases: [{ word: "هل", ref: "ar-0437" }, { word: "جاء", ref: "ar-1505" }, { word: "أمس", base: "أمس", reading: "ams" }] }
+  - id: "ar-1612"
+    target: "قريباً"
+    reading: "qarīban"
+    ipa: "qariːban"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D9%8A%D8%A8%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هو يصل قريباً.", reading: "huwa yaṣil qarīban.", ipa: "huwa jasˤil qariːban", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يصل", base: "وصل", reading: "waṣala" }, { word: "قريباً", base: "قريباً", reading: "qarīban" }] }
+      - { target: "أنا أسافر قريباً.", reading: "anā usāfir qarīban.", ipa: "ʔanaː ʔusaːfir qariːban", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أسافر", base: "سافر", reading: "sāfara" }, { word: "قريباً", base: "قريباً", reading: "qarīban" }] }
+  - id: "ar-1613"
+    target: "لاحقاً"
+    reading: "lāḥiqan"
+    ipa: "laːħiqan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%AD%D9%82%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا آكل لاحقاً.", reading: "anā ākul lāḥiqan.", ipa: "ʔanaː ʔaːkul laːħiqan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "آكل", base: "أكل", reading: "akala" }, { word: "لاحقاً", base: "لاحقاً", reading: "lāḥiqan" }] }
+      - { target: "هل تجيء لاحقاً؟", reading: "hal tajīʾ lāḥiqan?", ipa: "hal tadʒiːʔ laːħiqan", bases: [{ word: "هل", ref: "ar-0437" }, { word: "تجيء", base: "جاء", reading: "jāʾa" }, { word: "لاحقاً", base: "لاحقاً", reading: "lāḥiqan" }] }
+  - id: "ar-1614"
+    target: "مبكراً"
+    reading: "mubakkiran"
+    ipa: "mubakkiran"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A8%D9%83%D8%B1%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا أنام مبكراً.", reading: "anā anām mubakkiran.", ipa: "ʔanaː ʔanaːm mubakkiran", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أنام", base: "نام", reading: "nāma" }, { word: "مبكراً", base: "مبكراً", reading: "mubakkiran" }] }
+      - { target: "هو يصل مبكراً.", reading: "huwa yaṣil mubakkiran.", ipa: "huwa jasˤil mubakkiran", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يصل", base: "وصل", reading: "waṣala" }, { word: "مبكراً", base: "مبكراً", reading: "mubakkiran" }] }
+  - id: "ar-1615"
+    target: "متأخراً"
+    reading: "mutaʾakhkhiran"
+    ipa: "mutaʔaxxiran"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هو يصل متأخراً.", reading: "huwa yaṣil mutaʾakhkhiran.", ipa: "huwa jasˤil mutaʔaxxiran", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يصل", base: "وصل", reading: "waṣala" }, { word: "متأخراً", base: "متأخراً", reading: "mutaʾakhkhiran" }] }
+      - { target: "أنا أنام متأخراً.", reading: "anā anām mutaʾakhkhiran.", ipa: "ʔanaː ʔanaːm mutaʔaxxiran", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أنام", base: "نام", reading: "nāma" }, { word: "متأخراً", base: "متأخراً", reading: "mutaʾakhkhiran" }] }
+  - id: "ar-1616"
+    target: "ثم"
+    reading: "thumma"
+    ipa: "θumma"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "أكتب ثم أقرأ.", reading: "aktub thumma aqraʾ.", ipa: "ʔaktub θumma ʔaqraʔ", bases: [{ word: "أكتب", base: "كتب", reading: "kataba" }, { word: "ثم", base: "ثم", reading: "thumma" }, { word: "أقرأ", base: "قرأ", reading: "qaraʾa" }] }
+      - { target: "هو يأكل ثم ينام.", reading: "huwa yaʾkul thumma yanām.", ipa: "huwa jaʔkul θumma janaːm", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يأكل", base: "أكل", reading: "akala" }, { word: "ثم", base: "ثم", reading: "thumma" }, { word: "ينام", base: "نام", reading: "nāma" }] }
+  - id: "ar-1617"
+    target: "أيضاً"
+    reading: "aydan"
+    ipa: "ʔajdan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%8A%D8%B6%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا أيضاً هنا.", reading: "anā aydan hunā.", ipa: "ʔanaː ʔajdan hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أيضاً", base: "أيضاً", reading: "aydan" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هو أيضاً يشرب القهوة.", reading: "huwa aydan yashrab al-qahwa.", ipa: "huwa ʔajdan jaʃrab ʔalqahwa", bases: [{ word: "هو", ref: "ar-1100" }, { word: "أيضاً", base: "أيضاً", reading: "aydan" }, { word: "يشرب", base: "شرب", reading: "shariba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+  - id: "ar-1618"
+    target: "فقط"
+    reading: "faqaṭ"
+    ipa: "faqatˤ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%82%D8%B7" }
+    bases: "self"
+    examples:
+      - { target: "ماء فقط.", reading: "māʾ faqaṭ.", ipa: "maːʔ faqatˤ", bases: [{ word: "ماء", ref: "ar-0010" }, { word: "فقط", base: "فقط", reading: "faqaṭ" }] }
+      - { target: "هو يشرب الماء فقط.", reading: "huwa yashrab al-māʾ faqaṭ.", ipa: "huwa jaʃrab ʔalmaːʔ faqatˤ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يشرب", base: "شرب", reading: "shariba" }, { word: "الماء", base: "ماء", reading: "māʾ" }, { word: "فقط", base: "فقط", reading: "faqaṭ" }] }
+  - id: "ar-1619"
+    target: "معاً"
+    reading: "maʿan"
+    ipa: "maʕan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "نحن هنا معاً.", reading: "naḥnu hunā maʿan.", ipa: "naħnu hunaː maʕan", bases: [{ word: "نحن", ref: "ar-1102" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "معاً", base: "معاً", reading: "maʿan" }] }
+      - { target: "هم يأكلون معاً.", reading: "hum yaʾkulūn maʿan.", ipa: "hum jaʔkuluːn maʕan", bases: [{ word: "هم", ref: "ar-1105" }, { word: "يأكلون", base: "أكل", reading: "akala" }, { word: "معاً", base: "معاً", reading: "maʿan" }] }
+  - id: "ar-1620"
+    target: "بسرعة"
+    reading: "bi-surʿa"
+    ipa: "bisurʕa"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B3%D8%B1%D8%B9%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هو يمشي بسرعة.", reading: "huwa yamshī bi-surʿa.", ipa: "huwa jamʃiː bisurʕa", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يمشي", base: "مشى", reading: "mashā" }, { word: "بسرعة", base: "بسرعة", reading: "bi-surʿa" }] }
+      - { target: "هي تأكل بسرعة.", reading: "hiya taʾkul bi-surʿa.", ipa: "hija taʔkul bisurʕa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تأكل", base: "أكل", reading: "akala" }, { word: "بسرعة", base: "بسرعة", reading: "bi-surʿa" }] }
+  - id: "ar-1621"
+    target: "ببطء"
+    reading: "bi-buṭʾ"
+    ipa: "bibutˤʔ"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A8%D8%B7%D8%A1" }
+    bases: "self"
+    examples:
+      - { target: "هو يمشي ببطء.", reading: "huwa yamshī bi-buṭʾ.", ipa: "huwa jamʃiː bibutˤʔ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يمشي", base: "مشى", reading: "mashā" }, { word: "ببطء", base: "ببطء", reading: "bi-buṭʾ" }] }
+      - { target: "أنا أتكلم ببطء.", reading: "anā atakallam bi-buṭʾ.", ipa: "ʔanaː ʔatakallam bibutˤʔ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أتكلم", base: "تكلم", reading: "takallama" }, { word: "ببطء", base: "ببطء", reading: "bi-buṭʾ" }] }
+  - id: "ar-1622"
+    target: "جيداً"
+    reading: "jayyidan"
+    ipa: "dʒajjidan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%8A%D8%AF%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا أفهم جيداً.", reading: "anā afham jayyidan.", ipa: "ʔanaː ʔafham dʒajjidan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أفهم", base: "فهم", reading: "fahima" }, { word: "جيداً", base: "جيداً", reading: "jayyidan" }] }
+      - { target: "هو يتكلم جيداً.", reading: "huwa yatakallam jayyidan.", ipa: "huwa jatakallam dʒajjidan", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يتكلم", base: "تكلم", reading: "takallama" }, { word: "جيداً", base: "جيداً", reading: "jayyidan" }] }
+  - id: "ar-1623"
+    target: "تقريباً"
+    reading: "taqrīban"
+    ipa: "taqriːban"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%82%D8%B1%D9%8A%D8%A8%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أنا أفهم تقريباً.", reading: "anā afham taqrīban.", ipa: "ʔanaː ʔafham taqriːban", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أفهم", base: "فهم", reading: "fahima" }, { word: "تقريباً", base: "تقريباً", reading: "taqrīban" }] }
+      - { target: "هو هنا تقريباً.", reading: "huwa hunā taqrīban.", ipa: "huwa hunaː taqriːban", bases: [{ word: "هو", ref: "ar-1100" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "تقريباً", base: "تقريباً", reading: "taqrīban" }] }
+  - id: "ar-1624"
+    target: "طبعاً"
+    reading: "ṭabʿan"
+    ipa: "tˤabʕan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A8%D8%B9%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "طبعاً, أنا أفهم.", reading: "ṭabʿan, anā afham.", ipa: "tˤabʕan ʔanaː ʔafham", bases: [{ word: "طبعاً", base: "طبعاً", reading: "ṭabʿan" }, { word: "أنا", ref: "ar-0003" }, { word: "أفهم", base: "فهم", reading: "fahima" }] }
+      - { target: "نعم, طبعاً.", reading: "naʿam, ṭabʿan.", ipa: "naʕam tˤabʕan", bases: [{ word: "نعم", ref: "ar-0001" }, { word: "طبعاً", base: "طبعاً", reading: "ṭabʿan" }] }
+  - id: "ar-1625"
+    target: "ربما"
+    reading: "rubbamā"
+    ipa: "rubbamaː"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A8%D9%85%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "ربما هو هنا.", reading: "rubbamā huwa hunā.", ipa: "rubbamaː huwa hunaː", bases: [{ word: "ربما", base: "ربما", reading: "rubbamā" }, { word: "هو", ref: "ar-1100" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "ربما أسافر غداً.", reading: "rubbamā usāfir ghadan.", ipa: "rubbamaː ʔusaːfir ɣadan", bases: [{ word: "ربما", base: "ربما", reading: "rubbamā" }, { word: "أسافر", base: "سافر", reading: "sāfara" }, { word: "غداً", ref: "ar-1610" }] }
+  - id: "ar-1626"
+    target: "حقاً"
+    reading: "ḥaqqan"
+    ipa: "ħaqqan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%82%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هل هو هنا حقاً؟", reading: "hal huwa hunā ḥaqqan?", ipa: "hal huwa hunaː ħaqqan", bases: [{ word: "هل", ref: "ar-0437" }, { word: "هو", ref: "ar-1100" }, { word: "هنا", base: "هنا", reading: "hunā" }, { word: "حقاً", base: "حقاً", reading: "ḥaqqan" }] }
+      - { target: "أنا أحب القهوة حقاً.", reading: "anā uḥibb al-qahwa ḥaqqan.", ipa: "ʔanaː ʔuħibb ʔalqahwa ħaqqan", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أحب", base: "أحب", reading: "aḥabba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }, { word: "حقاً", base: "حقاً", reading: "ḥaqqan" }] }
+  - id: "ar-1627"
+    target: "أولاً"
+    reading: "awwalan"
+    ipa: "ʔawwalan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%88%D9%84%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "أولاً أشرب القهوة.", reading: "awwalan ashrab al-qahwa.", ipa: "ʔawwalan ʔaʃrab ʔalqahwa", bases: [{ word: "أولاً", base: "أولاً", reading: "awwalan" }, { word: "أشرب", base: "شرب", reading: "shariba" }, { word: "القهوة", base: "قهوة", reading: "qahwa" }] }
+      - { target: "أولاً أكتب.", reading: "awwalan aktub.", ipa: "ʔawwalan ʔaktub", bases: [{ word: "أولاً", base: "أولاً", reading: "awwalan" }, { word: "أكتب", base: "كتب", reading: "kataba" }] }
+  - id: "ar-1628"
+    target: "أخيراً"
+    reading: "akhīran"
+    ipa: "ʔaxiːran"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A7%D9%8B" }
+    bases: "self"
+    examples:
+      - { target: "هو يصل أخيراً.", reading: "huwa yaṣil akhīran.", ipa: "huwa jasˤil ʔaxiːran", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يصل", base: "وصل", reading: "waṣala" }, { word: "أخيراً", base: "أخيراً", reading: "akhīran" }] }
+      - { target: "أخيراً أنام.", reading: "akhīran anām.", ipa: "ʔaxiːran ʔanaːm", bases: [{ word: "أخيراً", base: "أخيراً", reading: "akhīran" }, { word: "أنام", base: "نام", reading: "nāma" }] }
+  - id: "ar-1629"
+    target: "فجأة"
+    reading: "fajʾatan"
+    ipa: "fadʒʔatan"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%AC%D8%A3%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هو يخرج فجأة.", reading: "huwa yakhruj fajʾatan.", ipa: "huwa jaxrudʒ fadʒʔatan", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يخرج", base: "خرج", reading: "kharaja" }, { word: "فجأة", base: "فجأة", reading: "fajʾatan" }] }
+      - { target: "هي تجيء فجأة.", reading: "hiya tajīʾ fajʾatan.", ipa: "hija tadʒiːʔ fadʒʔatan", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تجيء", base: "جاء", reading: "jāʾa" }, { word: "فجأة", base: "فجأة", reading: "fajʾatan" }] }

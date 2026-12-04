@@ -1,0 +1,465 @@
+schema: 1
+id: "ar-en-places"
+kind: "layer"
+core: "ar-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic places"
+license: "CC-BY-SA-4.0"
+description: "Places in a town and in the country in Modern Standard Arabic: school, hospital, bank, hotel, mosque, garden, city, sea and mountain. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-3000":
+    native: "school"
+    notes:
+      "n1": "Plural: مدارس (madāris)."
+    examples:
+      "هذه مدرسة.":
+        native: "This is a school."
+        bases:
+          "مدرسة": "school"
+      "أنا في المدرسة.":
+        native: "I am in the school."
+        bases:
+          "المدرسة": "school"
+  "ar-3001":
+    native: "university"
+    notes:
+      "n1": "Plural: جامعات (jāmiʿāt)."
+    examples:
+      "أنا في الجامعة.":
+        native: "I am in the university."
+        bases:
+          "الجامعة": "university"
+      "هذه جامعة.":
+        native: "This is a university."
+        bases:
+          "جامعة": "university"
+  "ar-3002":
+    native: "hospital"
+    notes:
+      "n1": "With the article: المستشفى (al-mustashfā), the hospital."
+    examples:
+      "هذا مستشفى.":
+        native: "This is a hospital."
+        bases:
+          "مستشفى": "hospital"
+      "أنا في المستشفى.":
+        native: "I am in the hospital."
+        bases:
+          "المستشفى": "hospital"
+  "ar-3003":
+    native: "pharmacy"
+    notes:
+      "n1": "Plural: صيدليات (ṣaydaliyyāt)."
+    examples:
+      "أنا في الصيدلية.":
+        native: "I am in the pharmacy."
+        bases:
+          "الصيدلية": "pharmacy"
+      "هذه صيدلية.":
+        native: "This is a pharmacy."
+        bases:
+          "صيدلية": "pharmacy"
+  "ar-3004":
+    native: "bank"
+    notes:
+      "n1": "Plural: بنوك (bunūk)."
+    examples:
+      "هذا بنك.":
+        native: "This is a bank."
+        bases:
+          "بنك": "bank"
+      "أنا في البنك.":
+        native: "I am in the bank."
+        bases:
+          "البنك": "bank"
+  "ar-3005":
+    native: "restaurant"
+    notes:
+      "n1": "Plural: مطاعم (maṭāʿim)."
+    examples:
+      "أنا في المطعم.":
+        native: "I am in the restaurant."
+        bases:
+          "المطعم": "restaurant"
+      "هذا مطعم.":
+        native: "This is a restaurant."
+        bases:
+          "مطعم": "restaurant"
+  "ar-3006":
+    native: "cafe"
+    notes:
+      "n1": "Plural: مقاهي (maqāhī)."
+    examples:
+      "هذا مقهى.":
+        native: "This is a cafe."
+        bases:
+          "مقهى": "cafe"
+      "أنا في المقهى.":
+        native: "I am in the cafe."
+        bases:
+          "المقهى": "cafe"
+  "ar-3007":
+    native: "hotel"
+    notes:
+      "n1": "Plural: فنادق (fanādiq)."
+    examples:
+      "أنا في الفندق.":
+        native: "I am in the hotel."
+        bases:
+          "الفندق": "hotel"
+      "هذا فندق.":
+        native: "This is a hotel."
+        bases:
+          "فندق": "hotel"
+  "ar-3008":
+    native: "museum"
+    notes:
+      "n1": "Plural: متاحف (matāḥif)."
+    examples:
+      "هذا متحف.":
+        native: "This is a museum."
+        bases:
+          "متحف": "museum"
+      "أنا في المتحف.":
+        native: "I am in the museum."
+        bases:
+          "المتحف": "museum"
+  "ar-3009":
+    native: "mosque"
+    notes:
+      "n1": "Plural: مساجد (masājid)."
+    examples:
+      "أنا في المسجد.":
+        native: "I am in the mosque."
+        bases:
+          "المسجد": "mosque"
+      "هذا مسجد.":
+        native: "This is a mosque."
+        bases:
+          "مسجد": "mosque"
+  "ar-3010":
+    native: "church"
+    notes:
+      "n1": "Plural: كنائس (kanāʾis)."
+    examples:
+      "هذه كنيسة.":
+        native: "This is a church."
+        bases:
+          "كنيسة": "church"
+      "أنا في الكنيسة.":
+        native: "I am in the church."
+        bases:
+          "الكنيسة": "church"
+  "ar-3011":
+    native: "garden"
+    notes:
+      "n1": "Plural: حدائق (ḥadāʾiq)."
+    examples:
+      "أنا في الحديقة.":
+        native: "I am in the garden."
+        bases:
+          "الحديقة": "garden"
+      "هذه حديقة.":
+        native: "This is a garden."
+        bases:
+          "حديقة": "garden"
+  "ar-3012":
+    native: "playground"
+    notes:
+      "n1": "Plural: ملاعب (malāʿib)."
+    examples:
+      "هذا ملعب.":
+        native: "This is a playground."
+        bases:
+          "ملعب": "playground"
+      "أنا في الملعب.":
+        native: "I am in the playground."
+        bases:
+          "الملعب": "playground"
+  "ar-3013":
+    native: "library"
+    notes:
+      "n1": "Plural: مكتبات (maktabāt)."
+    examples:
+      "أنا في المكتبة.":
+        native: "I am in the library."
+        bases:
+          "المكتبة": "library"
+      "هذه مكتبة.":
+        native: "This is a library."
+        bases:
+          "مكتبة": "library"
+  "ar-3014":
+    native: "theatre"
+    notes:
+      "n1": "Plural: مسارح (masāriḥ)."
+    examples:
+      "هذا مسرح.":
+        native: "This is a theatre."
+        bases:
+          "مسرح": "theatre"
+      "أنا في المسرح.":
+        native: "I am in the theatre."
+        bases:
+          "المسرح": "theatre"
+  "ar-3015":
+    native: "cinema"
+    notes:
+      "n1": "Plural: سينمات (sīnamāt). Feminine, although it has no ة (tāʾ marbūṭa) ending."
+    examples:
+      "أنا في السينما.":
+        native: "I am in the cinema."
+        bases:
+          "السينما": "cinema"
+      "هذه سينما.":
+        native: "This is a cinema."
+        bases:
+          "سينما": "cinema"
+  "ar-3016":
+    native: "city"
+    notes:
+      "n1": "Plural: مدن (mudun)."
+    examples:
+      "هذه مدينة.":
+        native: "This is a city."
+        bases:
+          "مدينة": "city"
+      "أنا في المدينة.":
+        native: "I am in the city."
+        bases:
+          "المدينة": "city"
+  "ar-3017":
+    native: "village"
+    notes:
+      "n1": "Plural: قرى (qurā)."
+    examples:
+      "أنا في القرية.":
+        native: "I am in the village."
+        bases:
+          "القرية": "village"
+      "هذه قرية.":
+        native: "This is a village."
+        bases:
+          "قرية": "village"
+  "ar-3018":
+    native: "capital"
+    notes:
+      "n1": "Plural: عواصم (reading ʿawāṣim)."
+    examples:
+      "هذه عاصمة.":
+        native: "This is a capital."
+        bases:
+          "عاصمة": "capital"
+      "أنا في العاصمة.":
+        native: "I am in the capital."
+        bases:
+          "العاصمة": "capital"
+  "ar-3019":
+    native: "beach"
+    notes:
+      "n1": "Plural: شواطئ (shawāṭiʾ)."
+    examples:
+      "أنا في الشاطئ.":
+        native: "I am in the beach."
+        bases:
+          "الشاطئ": "beach"
+      "هذا شاطئ.":
+        native: "This is a beach."
+        bases:
+          "شاطئ": "beach"
+  "ar-3020":
+    native: "sea"
+    notes:
+      "n1": "Plural: بحار (biḥār)."
+    examples:
+      "هذا بحر.":
+        native: "This is a sea."
+        bases:
+          "بحر": "sea"
+      "أنا في البحر.":
+        native: "I am in the sea."
+        bases:
+          "البحر": "sea"
+  "ar-3021":
+    native: "river"
+    notes:
+      "n1": "Plural: أنهار (anhār)."
+    examples:
+      "أنا في النهر.":
+        native: "I am in the river."
+        bases:
+          "النهر": "river"
+      "هذا نهر.":
+        native: "This is a river."
+        bases:
+          "نهر": "river"
+  "ar-3022":
+    native: "mountain"
+    notes:
+      "n1": "Plural: جبال (jibāl)."
+    examples:
+      "هذا جبل.":
+        native: "This is a mountain."
+        bases:
+          "جبل": "mountain"
+      "أنا في الجبل.":
+        native: "I am in the mountain."
+        bases:
+          "الجبل": "mountain"
+  "ar-3023":
+    native: "desert"
+    notes:
+      "n1": "Plural: صحارى (ṣaḥārā). Feminine, although it has no ة (tāʾ marbūṭa) ending."
+    examples:
+      "أنا في الصحراء.":
+        native: "I am in the desert."
+        bases:
+          "الصحراء": "desert"
+      "هذه صحراء.":
+        native: "This is a desert."
+        bases:
+          "صحراء": "desert"
+  "ar-3024":
+    native: "forest"
+    notes:
+      "n1": "Plural: غابات (ghābāt)."
+    examples:
+      "هذه غابة.":
+        native: "This is a forest."
+        bases:
+          "غابة": "forest"
+      "أنا في الغابة.":
+        native: "I am in the forest."
+        bases:
+          "الغابة": "forest"
+  "ar-3025":
+    native: "island"
+    notes:
+      "n1": "Plural: جزائر (jazāʾir)."
+    examples:
+      "أنا في الجزيرة.":
+        native: "I am in the island."
+        bases:
+          "الجزيرة": "island"
+      "هذه جزيرة.":
+        native: "This is an island."
+        bases:
+          "جزيرة": "island"
+  "ar-3026":
+    native: "square"
+    notes:
+      "n1": "Plural: ميادين (mayādīn)."
+    examples:
+      "هذا ميدان.":
+        native: "This is a square."
+        bases:
+          "ميدان": "square"
+      "أنا في الميدان.":
+        native: "I am in the square."
+        bases:
+          "الميدان": "square"
+  "ar-3027":
+    native: "bridge"
+    notes:
+      "n1": "Plural: جسور (jusūr)."
+    examples:
+      "أنا في الجسر.":
+        native: "I am in the bridge."
+        bases:
+          "الجسر": "bridge"
+      "هذا جسر.":
+        native: "This is a bridge."
+        bases:
+          "جسر": "bridge"
+  "ar-3028":
+    native: "factory"
+    notes:
+      "n1": "Plural: مصانع (maṣāniʿ)."
+    examples:
+      "هذا مصنع.":
+        native: "This is a factory."
+        bases:
+          "مصنع": "factory"
+      "أنا في المصنع.":
+        native: "I am in the factory."
+        bases:
+          "المصنع": "factory"
+  "ar-3029":
+    native: "farm"
+    notes:
+      "n1": "Plural: مزارع (mazāriʿ)."
+    examples:
+      "أنا في المزرعة.":
+        native: "I am in the farm."
+        bases:
+          "المزرعة": "farm"
+      "هذه مزرعة.":
+        native: "This is a farm."
+        bases:
+          "مزرعة": "farm"
+  "ar-3030":
+    native: "castle"
+    notes:
+      "n1": "Plural: قلاع (qilāʿ)."
+    examples:
+      "هذه قلعة.":
+        native: "This is a castle."
+        bases:
+          "قلعة": "castle"
+      "أنا في القلعة.":
+        native: "I am in the castle."
+        bases:
+          "القلعة": "castle"
+  "ar-3031":
+    native: "port"
+    notes:
+      "n1": "Plural: موانئ (mawāniʾ)."
+    examples:
+      "أنا في الميناء.":
+        native: "I am in the port."
+        bases:
+          "الميناء": "port"
+      "هذا ميناء.":
+        native: "This is a port."
+        bases:
+          "ميناء": "port"
+  "ar-3032":
+    native: "state"
+    notes:
+      "n1": "Plural: دول (duwal)."
+    examples:
+      "هذه دولة.":
+        native: "This is a state."
+        bases:
+          "دولة": "state"
+      "أنا في الدولة.":
+        native: "I am in the state."
+        bases:
+          "الدولة": "state"
+  "ar-3033":
+    native: "area"
+    notes:
+      "n1": "Plural: مناطق (manāṭiq)."
+    examples:
+      "أنا في المنطقة.":
+        native: "I am in the area."
+        bases:
+          "المنطقة": "area"
+      "هذه منطقة.":
+        native: "This is an area."
+        bases:
+          "منطقة": "area"
+  "ar-3034":
+    native: "neighbourhood"
+    notes:
+      "n1": "Plural: أحياء (aḥyāʾ)."
+    examples:
+      "هذا حي.":
+        native: "This is a neighbourhood."
+        bases:
+          "حي": "neighbourhood"
+      "أنا في الحي.":
+        native: "I am in the neighbourhood."
+        bases:
+          "الحي": "neighbourhood"

@@ -1,0 +1,309 @@
+# Unit 19 of the Arabic A1 path (ar-work): jobs and the workplace. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-work"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "work"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-2200"
+    target: "معلم"
+    reading: "muʿallim"
+    ipa: "muʕallim"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "هو معلم.", reading: "huwa muʿallim.", ipa: "huwa muʕallim", bases: [{ word: "هو", ref: "ar-1100" }, { word: "معلم", base: "معلم", reading: "muʿallim" }] }
+      - { target: "هي معلمة.", reading: "hiya muʿallima.", ipa: "hija muʕallima", bases: [{ word: "هي", ref: "ar-1101" }, { word: "معلمة", base: "معلم", reading: "muʿallim" }] }
+  - id: "ar-2201"
+    target: "طالب"
+    reading: "ṭālib"
+    ipa: "tˤaːlib"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%84%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هي طالبة.", reading: "hiya ṭāliba.", ipa: "hija tˤaːliba", bases: [{ word: "هي", ref: "ar-1101" }, { word: "طالبة", base: "طالب", reading: "ṭālib" }] }
+      - { target: "هو طالب.", reading: "huwa ṭālib.", ipa: "huwa tˤaːlib", bases: [{ word: "هو", ref: "ar-1100" }, { word: "طالب", base: "طالب", reading: "ṭālib" }] }
+  - id: "ar-2202"
+    target: "طبيب"
+    reading: "ṭabīb"
+    ipa: "tˤabiːb"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A8%D9%8A%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هو طبيب.", reading: "huwa ṭabīb.", ipa: "huwa tˤabiːb", bases: [{ word: "هو", ref: "ar-1100" }, { word: "طبيب", base: "طبيب", reading: "ṭabīb" }] }
+      - { target: "هي طبيبة.", reading: "hiya ṭabība.", ipa: "hija tˤabiːba", bases: [{ word: "هي", ref: "ar-1101" }, { word: "طبيبة", base: "طبيب", reading: "ṭabīb" }] }
+  - id: "ar-2203"
+    target: "ممرض"
+    reading: "mumarriḍ"
+    ipa: "mumarridˤ"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%85%D8%B1%D8%B6" }
+    bases: "self"
+    examples:
+      - { target: "هي ممرضة.", reading: "hiya mumarriḍa.", ipa: "hija mumarridˤa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "ممرضة", base: "ممرض", reading: "mumarriḍ" }] }
+      - { target: "هو ممرض.", reading: "huwa mumarriḍ.", ipa: "huwa mumarridˤ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "ممرض", base: "ممرض", reading: "mumarriḍ" }] }
+  - id: "ar-2204"
+    target: "مهندس"
+    reading: "muhandis"
+    ipa: "muhandis"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%86%D8%AF%D8%B3" }
+    bases: "self"
+    examples:
+      - { target: "هو مهندس.", reading: "huwa muhandis.", ipa: "huwa muhandis", bases: [{ word: "هو", ref: "ar-1100" }, { word: "مهندس", base: "مهندس", reading: "muhandis" }] }
+      - { target: "هي مهندسة.", reading: "hiya muhandisa.", ipa: "hija muhandisa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "مهندسة", base: "مهندس", reading: "muhandis" }] }
+  - id: "ar-2205"
+    target: "محاسب"
+    reading: "muḥāsib"
+    ipa: "muħaːsib"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D8%B3%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هي محاسبة.", reading: "hiya muḥāsiba.", ipa: "hija muħaːsiba", bases: [{ word: "هي", ref: "ar-1101" }, { word: "محاسبة", base: "محاسب", reading: "muḥāsib" }] }
+      - { target: "هو محاسب.", reading: "huwa muḥāsib.", ipa: "huwa muħaːsib", bases: [{ word: "هو", ref: "ar-1100" }, { word: "محاسب", base: "محاسب", reading: "muḥāsib" }] }
+  - id: "ar-2206"
+    target: "سائق"
+    reading: "sāʾiq"
+    ipa: "saːʔiq"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%A6%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "هو سائق.", reading: "huwa sāʾiq.", ipa: "huwa saːʔiq", bases: [{ word: "هو", ref: "ar-1100" }, { word: "سائق", base: "سائق", reading: "sāʾiq" }] }
+      - { target: "هي سائقة.", reading: "hiya sāʾiqa.", ipa: "hija saːʔiqa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "سائقة", base: "سائق", reading: "sāʾiq" }] }
+  - id: "ar-2207"
+    target: "طباخ"
+    reading: "ṭabbākh"
+    ipa: "tˤabbaːx"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A8%D8%A7%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "هي طباخة.", reading: "hiya ṭabbākha.", ipa: "hija tˤabbaːxa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "طباخة", base: "طباخ", reading: "ṭabbākh" }] }
+      - { target: "هو طباخ.", reading: "huwa ṭabbākh.", ipa: "huwa tˤabbaːx", bases: [{ word: "هو", ref: "ar-1100" }, { word: "طباخ", base: "طباخ", reading: "ṭabbākh" }] }
+  - id: "ar-2208"
+    target: "مدير"
+    reading: "mudīr"
+    ipa: "mudiːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هو مدير.", reading: "huwa mudīr.", ipa: "huwa mudiːr", bases: [{ word: "هو", ref: "ar-1100" }, { word: "مدير", base: "مدير", reading: "mudīr" }] }
+      - { target: "هي مديرة.", reading: "hiya mudīra.", ipa: "hija mudiːra", bases: [{ word: "هي", ref: "ar-1101" }, { word: "مديرة", base: "مدير", reading: "mudīr" }] }
+  - id: "ar-2209"
+    target: "موظف"
+    reading: "muwaẓẓaf"
+    ipa: "muwaðˤðˤaf"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B8%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هي موظفة.", reading: "hiya muwaẓẓafa.", ipa: "hija muwaðˤðˤafa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "موظفة", base: "موظف", reading: "muwaẓẓaf" }] }
+      - { target: "هو موظف.", reading: "huwa muwaẓẓaf.", ipa: "huwa muwaðˤðˤaf", bases: [{ word: "هو", ref: "ar-1100" }, { word: "موظف", base: "موظف", reading: "muwaẓẓaf" }] }
+  - id: "ar-2210"
+    target: "عامل"
+    reading: "ʿāmil"
+    ipa: "ʕaːmil"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D9%85%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "هو عامل.", reading: "huwa ʿāmil.", ipa: "huwa ʕaːmil", bases: [{ word: "هو", ref: "ar-1100" }, { word: "عامل", base: "عامل", reading: "ʿāmil" }] }
+      - { target: "هي عاملة.", reading: "hiya ʿāmila.", ipa: "hija ʕaːmila", bases: [{ word: "هي", ref: "ar-1101" }, { word: "عاملة", base: "عامل", reading: "ʿāmil" }] }
+  - id: "ar-2211"
+    target: "بائع"
+    reading: "bāʾiʿ"
+    ipa: "baːʔiʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%A6%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "هي بائعة.", reading: "hiya bāʾiʿa.", ipa: "hija baːʔiʕa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "بائعة", base: "بائع", reading: "bāʾiʿ" }] }
+      - { target: "هو بائع.", reading: "huwa bāʾiʿ.", ipa: "huwa baːʔiʕ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "بائع", base: "بائع", reading: "bāʾiʿ" }] }
+  - id: "ar-2212"
+    target: "تاجر"
+    reading: "tājir"
+    ipa: "taːdʒir"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%AC%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هو تاجر.", reading: "huwa tājir.", ipa: "huwa taːdʒir", bases: [{ word: "هو", ref: "ar-1100" }, { word: "تاجر", base: "تاجر", reading: "tājir" }] }
+      - { target: "هي تاجرة.", reading: "hiya tājira.", ipa: "hija taːdʒira", bases: [{ word: "هي", ref: "ar-1101" }, { word: "تاجرة", base: "تاجر", reading: "tājir" }] }
+  - id: "ar-2213"
+    target: "شرطي"
+    reading: "shurṭī"
+    ipa: "ʃurtˤiː"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D8%B7%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هي شرطية.", reading: "hiya shurṭiyya.", ipa: "hija ʃurtˤijja", bases: [{ word: "هي", ref: "ar-1101" }, { word: "شرطية", base: "شرطي", reading: "shurṭī" }] }
+      - { target: "هو شرطي.", reading: "huwa shurṭī.", ipa: "huwa ʃurtˤiː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "شرطي", base: "شرطي", reading: "shurṭī" }] }
+  - id: "ar-2214"
+    target: "فلاح"
+    reading: "fallāḥ"
+    ipa: "fallaːħ"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%84%D8%A7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هو فلاح.", reading: "huwa fallāḥ.", ipa: "huwa fallaːħ", bases: [{ word: "هو", ref: "ar-1100" }, { word: "فلاح", base: "فلاح", reading: "fallāḥ" }] }
+      - { target: "هي فلاحة.", reading: "hiya fallāḥa.", ipa: "hija fallaːħa", bases: [{ word: "هي", ref: "ar-1101" }, { word: "فلاحة", base: "فلاح", reading: "fallāḥ" }] }
+  - id: "ar-2215"
+    target: "محامي"
+    reading: "muḥāmī"
+    ipa: "muħaːmiː"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D9%85%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هي محامية.", reading: "hiya muḥāmiyya.", ipa: "hija muħaːmijja", bases: [{ word: "هي", ref: "ar-1101" }, { word: "محامية", base: "محامي", reading: "muḥāmī" }] }
+      - { target: "هو محامي.", reading: "huwa muḥāmī.", ipa: "huwa muħaːmiː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "محامي", base: "محامي", reading: "muḥāmī" }] }
+  - id: "ar-2216"
+    target: "صحفي"
+    reading: "ṣuḥufī"
+    ipa: "sˤuħufiː"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D9%81%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "هو صحفي.", reading: "huwa ṣuḥufī.", ipa: "huwa sˤuħufiː", bases: [{ word: "هو", ref: "ar-1100" }, { word: "صحفي", base: "صحفي", reading: "ṣuḥufī" }] }
+      - { target: "هي صحفية.", reading: "hiya ṣuḥufiyya.", ipa: "hija sˤuħufijja", bases: [{ word: "هي", ref: "ar-1101" }, { word: "صحفية", base: "صحفي", reading: "ṣuḥufī" }] }
+  - id: "ar-2217"
+    target: "وظيفة"
+    reading: "waẓīfa"
+    ipa: "waðˤiːfa"
+    pos: "noun"
+    gender: "f"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B8%D9%8A%D9%81%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "عندي وظيفة.", reading: "ʿindī waẓīfa.", ipa: "ʕindiː waðˤiːfa", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "وظيفة", base: "وظيفة", reading: "waẓīfa" }] }
+      - { target: "أين الوظيفة؟", reading: "ayna al-waẓīfa?", ipa: "ʔajna ʔalwaðˤiːfa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الوظيفة", base: "وظيفة", reading: "waẓīfa" }] }
+  - id: "ar-2218"
+    target: "مهنة"
+    reading: "mihna"
+    ipa: "mihna"
+    pos: "noun"
+    gender: "f"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%86%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "ما مهنتك؟", reading: "mā mihnatuka?", ipa: "maː mihnatuka", bases: [{ word: "ما", ref: "ar-1000" }, { word: "مهنتك", base: "مهنة", reading: "mihna" }] }
+      - { target: "هذه مهنة جيدة.", reading: "hādhihi mihna jayyida.", ipa: "haːðihi mihna dʒajjida", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "مهنة", base: "مهنة", reading: "mihna" }, { word: "جيدة", base: "جيد", reading: "jayyid" }] }
+  - id: "ar-2219"
+    target: "شركة"
+    reading: "sharika"
+    ipa: "ʃarika"
+    pos: "noun"
+    gender: "f"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%83%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه شركة كبيرة.", reading: "hādhihi sharika kabīra.", ipa: "haːðihi ʃarika kabiːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "شركة", base: "شركة", reading: "sharika" }, { word: "كبيرة", base: "كبير", reading: "kabīr" }] }
+      - { target: "أين الشركة؟", reading: "ayna ash-sharika?", ipa: "ʔajna ʔaʃʃarika", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الشركة", base: "شركة", reading: "sharika" }] }
+  - id: "ar-2220"
+    target: "مكتب"
+    reading: "maktab"
+    ipa: "maktab"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%83%D8%AA%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "هذا مكتب جديد.", reading: "hādhā maktab jadīd.", ipa: "haːðaː maktab dʒadiːd", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مكتب", base: "مكتب", reading: "maktab" }, { word: "جديد", ref: "ar-1802" }] }
+      - { target: "أنا في المكتب.", reading: "anā fī al-maktab.", ipa: "ʔanaː fiː ʔalmaktab", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المكتب", base: "مكتب", reading: "maktab" }] }
+  - id: "ar-2221"
+    target: "راتب"
+    reading: "rātib"
+    ipa: "raːtib"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%AA%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "عندي راتب جيد.", reading: "ʿindī rātib jayyid.", ipa: "ʕindiː raːtib dʒajjid", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "راتب", base: "راتب", reading: "rātib" }, { word: "جيد", ref: "ar-0008" }] }
+      - { target: "هذا راتب كبير.", reading: "hādhā rātib kabīr.", ipa: "haːðaː raːtib kabiːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "راتب", base: "راتب", reading: "rātib" }, { word: "كبير", ref: "ar-1800" }] }
+  - id: "ar-2222"
+    target: "اجتماع"
+    reading: "ijtimāʿ"
+    ipa: "ʔidʒtimaːʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "عندي اجتماع اليوم.", reading: "ʿindī ijtimāʿ al-yawm.", ipa: "ʕindiː ʔidʒtimaːʕ ʔaljawm", bases: [{ word: "عندي", base: "عند", reading: "ʿinda" }, { word: "اجتماع", base: "اجتماع", reading: "ijtimāʿ" }, { word: "اليوم", ref: "ar-1609" }] }
+      - { target: "أين الاجتماع؟", reading: "ayna al-ʾijtimāʿ?", ipa: "ʔajna ʔalʔidʒtimaːʕ", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الاجتماع", base: "اجتماع", reading: "ijtimāʿ" }] }
