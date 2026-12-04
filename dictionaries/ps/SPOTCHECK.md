@@ -1,6 +1,6 @@
 # Spot check: Pashto dictionary, version 2026-10-30
 
-30 entries drawn at random (seed 1) from 1361. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+30 entries drawn at random (seed 1) from 1359. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. ابدی (adj)
 Source page: https://en.wiktionary.org/wiki/ابدی#Pashto
