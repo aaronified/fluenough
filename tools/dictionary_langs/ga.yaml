@@ -84,6 +84,11 @@ filters:
   # (no mutation) is dropped by the converter. `error-unrecognized-form` is kept.
   drop_form_tags: ["obsolete", "archaic", "rare", "nonstandard", "proscribed", "abbreviation", "initialism", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical", "pronunciation-spelling"]
+  # Verb tables carry a bare pronoun row (`sí`, the 3rd person feminine of the
+  # row after `abraíonn sé`): it is not a form of the verb. Only a form that is
+  # exactly a subject pronoun is removed.
+  form_strip:
+    - "^(sí|mé|tú|sé|muid|sibh|siad)$"
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -127,11 +132,18 @@ examples:
        "slut", "bitch", "wanker",
        "eigniu", "eigniuithe", "eigneoir", "eigneoiri", "feinmharu", "feinmharfoir",
        "coiscin", "coiscini", "coiscinin", "tatoeba"]
+  # Batch-3 review: some Wiktionary examples are dialect phonetic transcriptions
+  # (`ḱē n mĭȧs tā agət eŕ mə xomrādə`), not Irish text. They are written with
+  # letters that NFKD does not decompose and that Irish orthography never uses
+  # (æ ə ȷ ø ʒ ɔ ɛ ʃ α ꬶ and the modifier letter ʹ); the last pattern blocks a
+  # word with any of them (the combining marks of ḱ ŕ ń ĺ and the like are
+  # already folded away, so they cannot be matched).
   block_patterns:
       ["^gneas", "^gneis", "^pornagraf", "^porn", "^earot", "^masturb", "^peidifil", "^speirm",
        "^feinmhar", "^eigniu", "^eigneoir", "^coiscin", "^coiscin", "^(bh|mb)od$", "^(ch|gc)ac$",
        "^(bh|mb)itseach", "^(fh|bhf)aighin", "^(ph|bp)eineas", "^(ph|bp)ornagraf", "^(ch|gc)oiscin",
-       "^(bh|mb)roim", "^(sh|ts)triapach", "^druth", "^tatoeba", "^suicid", "^incest"]
+       "^(bh|mb)roim", "^(sh|ts)triapach", "^druth", "^tatoeba", "^suicid", "^incest",
+       "[æəȷøʒɔɛʃαꬶʹ]"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary. A reflexive `fein` (self) within
   # two words of hang, drown, choke, burn or cut; the idiom `lamh ... bhas fein`
@@ -140,7 +152,8 @@ examples:
       ["\\b(chroch|croch|bha\\b|bhaig|bhaith|bhath|thacht|losc|loisc|las|ghearr|ghearradh)\\w*\\W+(\\w+\\W+){0,2}fein\\b",
        "\\bfein a (bhath|bhaith|bhaig|chroch|thacht|ghearradh|loscadh|lasadh|dhiogha)\\w*",
        "\\blamh\\w*\\b.{0,30}\\bb(h|m)?as fein\\b",
-       "\\bch?aoi?l (na |mo |do |a |ar )?(laimhe|lamh)\\b"]
+       "\\bch?aoi?l (na |mo |do |a |ar )?(laimhe|lamh)\\b",
+       "\\bciocha (\\w+ ){0,2}mora\\b"]
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["ie", "eu", "uk"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
