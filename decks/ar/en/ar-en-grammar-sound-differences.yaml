@@ -1,0 +1,26 @@
+schema: 1
+id: "ar-en-grammar-sound-differences"
+kind: "layer"
+core: "ar-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic spelling: sounds English lacks"
+license: "CC-BY-SA-4.0"
+description: "Nine pairs of words that show where Arabic sounds and spelling surprise an English speaker: the throat letters ق (qāf), ع (ʿayn), ح (ḥāʾ), خ (khāʾ) and غ (ghayn) against their plain partners, the two th sounds ث (thāʾ) and ذ (dhāl), short against long vowels, and the sun and moon letters of the article. Taken from Wikipedia's pages on Arabic phonology and the Arabic alphabet. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Arabic spelling: sounds English lacks"
+  slot_name: "word"
+  slots:
+    "first": "the first word"
+    "second": "the second word"
+  entries:
+    "q-k": "قلب (qalb), heart, starts with ق (qāf), a k made far back in the throat; كلب (kalb), dog, starts with ك (kāf), a plain k"
+    "hamza-ayn": "أمل (amal), hope, starts with a hamza, a catch in the throat; عمل (ʿamal), work, starts with ع (ʿayn), a squeeze deep in the throat"
+    "h-hh": "هل (hal), the question word, starts with ه (hāʾ), a plain h; حل (ḥall), solution, starts with ح (ḥāʾ), a breathy h from the throat"
+    "th-dh": "ثلج (thalj), snow, starts with ث (thāʾ), the th of \"think\"; ذهب (dhahab), gold, starts with ذ (dhāl), the th of \"this\""
+    "kh-hh": "خبز (khubz), bread, starts with خ (khāʾ), the rasp of Scottish \"loch\"; حليب (ḥalīb), milk, starts with ح (ḥāʾ), a breathy h"
+    "gh-ayn": "غرفة (ghurfa), room, starts with غ (ghayn), a gargled r; عين (ʿayn), eye, starts with ع (ʿayn), a squeeze with no rasp"
+    "z-dh": "زيت (zayt), oil, starts with ز (zāy), the z of \"zoo\"; ذهب (dhahab), gold, starts with ذ (dhāl), the th of \"this\""
+    "short-long": "ولد (walad), boy, has a short a after the و (wāw); والد (wālid), father, has a long ā, written with ا (alif)"
+    "sun-moon": "الشمس (ash-shams), the sun: the ل (lām) of ال (al) is not said before the sun letter ش (shīn); القمر (al-qamar), the moon: before the moon letter ق (qāf) it is said"
+  notes: "Arabic has several sounds that English does not: back-of-the-throat letters such as ق (qāf), ع (ʿayn) and ح (ḥāʾ), two kinds of th, and a long a that is written. A change of one letter, or of one vowel's length, changes the word, so each pair is worth hearing twice. The letters ق (qāf), ك (kāf), ع (ʿayn) and ء (hamza) are the ones English speakers mix up most. The definite article ال (al) adds a last wrinkle: its ل (lām) is not said before the fourteen sun letters, as in الشمس (ash-shams, the sun), and is said before the other fourteen, the moon letters, as in القمر (al-qamar, the moon)."

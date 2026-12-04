@@ -1,0 +1,26 @@
+schema: 1
+id: "ar-en-grammar-nominal-sentences"
+kind: "layer"
+core: "ar-grammar-nominal-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sentences without a verb to be"
+license: "CC-BY-SA-4.0"
+description: "Eight pronouns, each in three sentences: a statement, a yes-no question with هل (hal), and a negative with ليس (laysa). Arabic has no word for am, is or are in the present, so أنا هنا (anā hunā) is just I and here. Taken from Wikipedia's page on Arabic grammar and the Wiktionary entry of ليس (laysa). Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Sentences without a verb to be"
+  slot_name: "sentence"
+  slots:
+    "statement": "a statement"
+    "question": "a yes-no question"
+    "negative": "a negative statement"
+  entries:
+    "ana": "أنا (anā), I: أنا هنا (anā hunā), I am here; هل أنا هنا؟ (hal anā hunā?), am I here?; لست هنا (lastu hunā), I am not here"
+    "anta": "أنتَ (anta), you to a man: أنت هنا (anta hunā), you are here; هل أنت هنا؟ (hal anta hunā?), are you here?; لست هنا (lasta hunā), you are not here"
+    "anti": "أنتِ (anti), you to a woman: أنت هنا (anti hunā), you are here; هل أنت هنا؟ (hal anti hunā?), are you here?; لست هنا (lasti hunā), you are not here"
+    "huwa": "هو (huwa), he: هو هنا (huwa hunā), he is here; هل هو هنا؟ (hal huwa hunā?), is he here?; ليس هنا (laysa hunā), he is not here"
+    "hiya": "هي (hiya), she: هي هنا (hiya hunā), she is here; هل هي هنا؟ (hal hiya hunā?), is she here?; ليست هنا (laysat hunā), she is not here"
+    "nahnu": "نحن (naḥnu), we: نحن هنا (naḥnu hunā), we are here; هل نحن هنا؟ (hal naḥnu hunā?), are we here?; لسنا هنا (lasnā hunā), we are not here"
+    "antum": "أنتم (antum), you, several men or a mixed group: أنتم هنا (antum hunā), you are here; هل أنتم هنا؟ (hal antum hunā?), are you here?; لستم هنا (lastum hunā), you are not here"
+    "hum": "هم (hum), they: هم هنا (hum hunā), they are here; هل هم هنا؟ (hal hum hunā?), are they here?; ليسوا هنا (laysū hunā), they are not here"
+  notes: "In the present tense Arabic has no word for am, is or are: a sentence is simply a subject and what is said about it, so أنا هنا (anā hunā) means I am here. A yes-no question puts هل (hal) in front: هل أنت هنا؟ (hal anta hunā?). To say not, the verb ليس (laysa) is used; it changes with the subject, لست (lastu) for I and ليست (laysat) for she, but it never changes when it follows a noun in the sentences of this course. The pronouns أنتَ (anta, you to a man) and أنتِ (anti, you to a woman) are spelled the same without the vowel marks; the reading tells them apart."
