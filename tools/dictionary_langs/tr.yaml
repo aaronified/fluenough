@@ -125,13 +125,19 @@ examples:
   #   slang), yarak (alternative of yarrak, also ordinary stems), döl
   #   (offspring, also sperm), kancık (female dog, also bitch), oç, taciz
   #   (harassment), lezbiyen, eşcinsel, travesti, cinsiyet (gender), hıyar
-  #   (cucumber, also a mild insult), salak, aptal, mal, şerefsiz, lan, ulan,
-  #   sevişmek, anal, vibratör, idam (execution), istismar, ırk, kafir, göğüs
+  #   (cucumber, also a mild insult), salak, aptal, mal, şerefsiz, lan,
+  #   anal, vibratör, idam (execution), istismar, ırk, kafir, göğüs
   #   (chest; only the plural `göğüsler`, breasts, is blocked), bilek (wrist;
   #   only with `kes-`, in the phrases below). `çıplak` (naked) and
   #   `çırılçıplak` ARE blocked, which also drops `çıplak gözle` (naked eye) and
   #   `çıplak ayak` (barefoot): the English translation side does not block
   #   `naked` or `nude`.
+  # Batch-3 review additions: the stems `boşal-` (to ejaculate; `boşalt-`, to
+  # empty, is kept by the lookahead), `sevişm-` (to make love), `büzük`, the
+  # `göt` forms in -unuz, `sıçtın`, the interjection `ulan` (a mild abuse; its
+  # two examples go), and phrases for `aşk yap-` (make love; `aşk` alone and
+  # `sevinç` stay), `yavruların yavrusu` ('[sexy] baby') and `anlık atsana`
+  # ('send me a nude'; the English side cannot be blocked on `nude`).
   max_digits: 4
   block_words:
       ["seks", "sekse", "seksi", "seksin", "seksle", "seksten", "seksiyim", "seksüel",
@@ -158,9 +164,10 @@ examples:
        "^orgazm", "^ereksiyon", "^masturb", "^orospu", "^pezevenk", "^kahpe",
        "^kaltak", "^surtuk$", "^ibne", "^gavat", "^yavsak", "^yarrak", "^yarrag",
        "^tasak", "^tasag", "^tassak",
-       "^sik(?!k|l|ay|ar|est|e$|ag|o|h)", "^got(?:u|um|un|une|unu|te|ten|ler|leri|lek|veren\\w*)?$",
+       "^sik(?!k|l|ay|ar|est|e$|ag|o|h)", "^got(?:u|um|un|une|unu|unuz\\w*|um\\w*|te|ten|ler|leri|lek|veren\\w*)?$",
        "^bok(?:u|a|un|tan|lu|luk|lar|um|sun)?$",
-       "^sıc(?:mak|ma|ti[mnk]?|tilar|iyor)$",
+       "^sıc(?:mak|ma\\w*|t[ıi](?:[mnkz]|nız|lar)?|[ıi]yor)$",
+       "^bosal(?!t)", "^sevism", "^buzu[kg](?:u|e|un|um|unu|une|unuz|ler\\w*|te|ten)?$", "^ulan$",
        "^pic(?:ler|lik|ligi|in|i|e|ten)?$", "^pust(?:lar)?$", "^zenci",
        "^gogusler", "^cıplak", "^cırılcıplak",
        "^cingen", "^gavur", "^am(?:ı|ın|ına|ını|ında|ından)$", "^amcık", "^amk$",
@@ -183,7 +190,9 @@ examples:
        "\\bcanıma kıy\\w*", "\\bcanına kıy\\w*", "\\bcanlarına kıy\\w*",
        "\\bbile[gk]\\w* (?:\\w+ ){0,2}kes\\w*",
        "\\bdamar\\w* (?:\\w+ ){0,2}kes\\w*",
-       "\\bintihar\\w*"]
+       "\\bintihar\\w*",
+       "\\bask yap(?:m|al|t|ar|ıy|ac|ıl|ıp|an)\\w*",
+       "\\byavruların yavrusu\\b", "\\banlık atsana\\b"]
   link_tlds: ["tr"]
   sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
   sensitive_share: 0.5
