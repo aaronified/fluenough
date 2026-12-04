@@ -14,20 +14,20 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 |---|---|---|
 | fetch (streams the dump) | 14.7 s | 88.5 MB |
 | convert | 1.9 s | 103.3 MB |
-| link examples | 3.2 s | 109.2 MB |
-| normalise | 1.7 s | 119.4 MB |
-| validate entries | 0.6 s | 20.8 MB |
-| build | 1.6 s | 113.6 MB |
+| link examples | 2.9 s | 110.5 MB |
+| normalise | 1.2 s | 107.3 MB |
+| validate entries | 0.6 s | 20.2 MB |
+| build | 2.0 s | 106.7 MB |
 
 ## Counts
 
-* Entries: 8566; forms rows: 58655; search keys: 68717; English gloss words: 9864.
+* Entries: 8566; forms rows: 58655; search keys: 54320; English gloss words: 9864.
 * From the converter: {'records_read': 9645, 'entries': 8566, 'form_rows_added_from_form_records': 180, 'form_records_already_in_table': 598, 'form_records_unresolved': 54}
 
 ## Size
 
-* Pack: 1586537 bytes in 15 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 196093}.
-* By part (bytes): {'e': 1160405, 'i': 318895, 'NOTICE.md': 2356, 'manifest.json': 8643, 'g': 95909, 'LICENSE.txt': 329}.
+* Pack: 1463542 bytes in 15 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 168935}.
+* By part (bytes): {'e': 1122376, 'i': 233920, 'NOTICE.md': 2356, 'manifest.json': 8652, 'g': 95909, 'LICENSE.txt': 329}.
 
 ## Coverage (entries with the field)
 
@@ -39,7 +39,6 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `g` | 98 | 1.1% |
 | `ipa` | 8566 | 100.0% |
 | `ph` | 8566 | 100.0% |
-| `rd` | 8566 | 100.0% |
 | `fm` | 4816 | 56.2% |
 | `ex` | 1181 | 13.8% |
 | `ety` | 7316 | 85.4% |
