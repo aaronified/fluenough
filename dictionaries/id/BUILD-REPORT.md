@@ -12,48 +12,48 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 16.1 s | 95.1 MB |
-| convert | 3.4 s | 167.8 MB |
-| link examples | 8.8 s | 170.9 MB |
-| normalise | 1.3 s | 148.6 MB |
-| validate entries | 1.5 s | 25.1 MB |
-| build | 3.3 s | 155.5 MB |
+| fetch (streams the dump) | 17.8 s | 95.1 MB |
+| convert | 3.3 s | 166.7 MB |
+| link examples | 9.1 s | 171.6 MB |
+| normalise | 1.3 s | 148.5 MB |
+| validate entries | 1.4 s | 25.3 MB |
+| build | 4.0 s | 155.4 MB |
 
 ## Counts
 
-* Entries: 30917; forms rows: 34498; search keys: 53078; English gloss words: 28122.
-* From the converter: {'records_read': 38113, 'entries': 30917, 'form_rows_added_from_form_records': 1000, 'form_records_already_in_table': 1466, 'form_records_unresolved': 1119}
+* Entries: 30883; forms rows: 34465; search keys: 53024; English gloss words: 28108.
+* From the converter: {'records_read': 38113, 'entries': 30883, 'form_rows_added_from_form_records': 991, 'form_records_already_in_table': 1462, 'form_records_unresolved': 1121}
 
 ## Size
 
-* Pack: 3429037 bytes in 37 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 431630}.
-* By part (bytes): {'e': 2640332, 'i': 339905, 'NOTICE.md': 2458, 'manifest.json': 14380, 'g': 431630, 'LICENSE.txt': 332}.
+* Pack: 3424795 bytes in 37 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 431297}.
+* By part (bytes): {'e': 2636928, 'i': 339536, 'NOTICE.md': 2458, 'manifest.json': 14244, 'g': 431297, 'LICENSE.txt': 332}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 30917 | 100.0% |
-| `p` | 30917 | 100.0% |
-| `s` | 30917 | 100.0% |
+| `h` | 30883 | 100.0% |
+| `p` | 30883 | 100.0% |
+| `s` | 30883 | 100.0% |
 | `g` | 13 | 0.0% |
-| `fm` | 23824 | 77.1% |
-| `ex` | 3201 | 10.4% |
-| `ety` | 28036 | 90.7% |
-| `rel` | 2655 | 8.6% |
-| senses with an example | 1386 of 46965 | 3.0% |
-| senses with tags | 18076 of 46965 | 38.5% |
-| senses with synonyms | 12713 of 46965 | 27.1% |
-| entries with any example (sense or Tatoeba) | 4054 | 13.1% |
+| `fm` | 23803 | 77.1% |
+| `ex` | 3200 | 10.4% |
+| `ety` | 28007 | 90.7% |
+| `rel` | 2653 | 8.6% |
+| senses with an example | 1380 of 46912 | 2.9% |
+| senses with tags | 18023 of 46912 | 38.4% |
+| senses with synonyms | 12700 of 46912 | 27.1% |
+| entries with any example (sense or Tatoeba) | 4047 | 13.1% |
 
-Examples: {'pairs_read': 21949, 'pairs_blocked': 137, 'pairs_blocked_by_reason': {'too many digits': 34, "the word 'tatoeba'": 26, "the phrase '\\\\b\\\\w*bunuh\\\\w* (?:\\\\w+ ){0,1}diri'": 16, "the phrase '\\\\b(?:ingin|pengin) (?:\\\\w+ ){0,1}mati\\\\b'": 5, "the word 'seksi'": 4, "the word 'biseksual'": 4, "the word 'bercinta'": 3, "the word 'homo'": 3, "the phrase '\\\\blebih baik (?:\\\\w+ ){0,1}mati\\\\b'": 3, "the word 'bullshit'": 3, "the word 'cock'": 3, "the word 'pelacur'": 3, "the word 'dick'": 2, "the word 'homoseksual'": 2, "the word 'ass'": 2, "the word 'fucking'": 2, "the word 'keparat'": 2, "the word 'fuck'": 2, "the word 'kondom'": 2, "the word 'cabul'": 1, "the phrase '\\\\bmengakhiri (?:\\\\w+ ){0,1}(?:hidup|nyawa)'": 1, "the word 'mencumbuku'": 1, "the word 'seksual'": 1, "the word 'seksnya'": 1, "the word 'sex'": 1}, 'pairs_in_length_range': 20020, 'pairs_linked_to_an_entry': 15891, 'links_dropped_translation_does_not_say_the_gloss': 44697, 'entries': 30917, 'entries_sensitive_without_tatoeba': 126, 'entries_with_tatoeba_examples': 3201, 'entries_with_a_wiktionary_sense_example': 1188, 'entries_with_any_example': 4054, 'share_entries_with_any_example': 0.1311, 'entries_by_number_of_tatoeba_examples': {'1': 1288, '2': 524, '3': 1389}}
+Examples: {'pairs_read': 21949, 'pairs_blocked': 137, 'pairs_blocked_by_reason': {'too many digits': 34, "the word 'tatoeba'": 26, "the phrase '\\\\b\\\\w*bunuh\\\\w* (?:\\\\w+ ){0,1}diri'": 16, "the phrase '\\\\b(?:ingin|pengin) (?:\\\\w+ ){0,1}mati\\\\b'": 5, "the word 'seksi'": 4, "the word 'biseksual'": 4, "the word 'bercinta'": 3, "the word 'homo'": 3, "the phrase '\\\\blebih baik (?:\\\\w+ ){0,1}mati\\\\b'": 3, "the word 'bullshit'": 3, "the word 'cock'": 3, "the word 'pelacur'": 3, "the word 'dick'": 2, "the word 'homoseksual'": 2, "the word 'ass'": 2, "the word 'fucking'": 2, "the word 'keparat'": 2, "the word 'fuck'": 2, "the word 'kondom'": 2, "the word 'cabul'": 1, "the phrase '\\\\bmengakhiri (?:\\\\w+ ){0,1}(?:hidup|nyawa)'": 1, "the word 'mencumbuku'": 1, "the word 'seksual'": 1, "the word 'seksnya'": 1, "the word 'sex'": 1}, 'pairs_in_length_range': 20020, 'pairs_linked_to_an_entry': 15883, 'links_dropped_translation_does_not_say_the_gloss': 44406, 'entries': 30883, 'entries_sensitive_without_tatoeba': 126, 'entries_with_tatoeba_examples': 3200, 'entries_with_a_wiktionary_sense_example': 1182, 'entries_with_any_example': 4047, 'share_entries_with_any_example': 0.131, 'entries_by_number_of_tatoeba_examples': {'1': 1288, '2': 524, '3': 1388}}
 
-Links to words the pack lacks, dropped: 25410.
+Links to words the pack lacks, dropped: 25406.
 
 ## Skipped by the converter, by reason
 
-* 2652: record dropped: no usable sense (e.g. abate, zero, port, sela, ci)
-* 1119: form not kept: its base word is not an entry (e.g. FTP -> fakultas teknologi pertanian, AD -> anno Domini, ASAP -> Englishas soon as possible, SMS -> senapan mesin sedang, SIM -> sistem informasi manajemen)
+* 2698: record dropped: no usable sense (e.g. abate, zero, port, sela, ci)
+* 1121: form not kept: its base word is not an entry (e.g. FTP -> fakultas teknologi pertanian, AD -> anno Domini, ASAP -> Englishas soon as possible, SMS -> senapan mesin sedang, SIM -> sistem informasi manajemen)
 * 932: sense dropped: tagged dialectal (e.g. abate, bio, pit, lama, lama)
 * 928: sense dropped: tagged archaic (e.g. sela, kiwi, kiwi, rat, bad)
 * 501: form dropped: not in the language's script (e.g. -, -, -, -, -)
@@ -66,14 +66,22 @@ Links to words the pack lacks, dropped: 25410.
 * 67: sense dropped: tagged proscribed (e.g. kemarin, kemarin, samurai, mu, dos)
 * 44: sense dropped: tagged offensive (e.g. homo, jalang, jalang, jalang, sial)
 * 34: sense dropped: tagged misspelling (e.g. protest, dimana, dimana, mee, bilyart)
+* 24: sense dropped: tagged prokem (e.g. bokis, bokis, pembokat, rokum, celokat)
 * 18: example dropped: a blocked word, link or number (e.g. à, duh, merdeka, angka, seratus)
+* 16: sense dropped: tagged riau (e.g. pakcik, lepak, samak, asak, anjang)
+* 15: sense dropped: tagged medan (e.g. kali, nembak, mandi, pompa, awak)
 * 11: sense dropped: tagged regional (e.g. kau, oto, daya, tenaga, awak)
+* 3: sense dropped: tagged banten (e.g. akang, lenca, martabak manis)
+* 2: sense dropped: tagged sumbawa (e.g. bila, berang)
+* 2: sense dropped: tagged bima (e.g. datu, Datu)
 * 2: record dropped: headword not in the language's script (e.g. 8390, raʻjat)
+* 1: sense dropped: tagged borneo (e.g. engkau)
+* 1: sense dropped: tagged west-sumatra (e.g. encik)
 * 1: sense dropped: tagged slur (e.g. cacing ungu)
 
 ## Not covered by the engines
 
-* 30917: no ipa engine configured (e.g. cat, cat, gratis, barter, barter, swap, ab, abate, abatis, abdomen)
+* 30883: no ipa engine configured (e.g. cat, cat, gratis, barter, barter, swap, ab, abate, abatis, abdomen)
 
 ## Gates
 
