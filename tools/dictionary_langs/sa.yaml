@@ -111,7 +111,10 @@ examples:
        "नग्नाम्", "यभति", "यभते", "यभन्ति", "यभ्", "tatoeba"]
   block_patterns:
       ["^मैथुन", "^वेश्या", "^बलात्कार", "^आत्महत्या", "^आत्मघात", "^शिश्न",
-       "^कामसूत्र", "^यभ", "^याभ", "^tatoeba"]
+       "^कामसूत्र", "^यभ", "^याभ", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Sanskrit side holds a Latin letter: romanisation, usage notes and source titles
+  # (the pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
   # Regular expressions searched in the whole sentence: self-harm phrases whose
   # words are all ordinary (killing oneself, hanging oneself).
   block_phrases:
