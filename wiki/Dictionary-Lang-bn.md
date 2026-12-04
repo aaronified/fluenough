@@ -6,7 +6,7 @@ Source of truth: this wiki page. Build notes of the Bengali dictionary pack. Fir
 
 ## Script taken and why
 
-BENGALI script (`scripts: ["BENGALI"]`), the first and only script of the `bn` entry in `assets/languages.yaml`. `filters.forms_in_script: true` drops a form with a letter outside Bengali script. The pack still carries a Latin reading (`engines.reading: true`, from the app's engine, as built on 2026-12-03); the owner's later order (own script only, no romanised key) is not applied here: that is a separate config decision, not part of this rebuild.
+BENGALI script (`scripts: ["BENGALI"]`), the first and only script of the `bn` entry in `assets/languages.yaml`. `filters.forms_in_script: true` drops a form with a letter outside Bengali script. `engines.reading: false` (orchestrator decision, 2026-12-04, from the owner's order that reading fields are in the own script only): the pack has no Latin reading `rd`, so there is no romanised search key. The IPA and the narrow `[ ]` form (from the app's engines) are kept. The test searches that used the Latin reading (`bhāt`, `bhat`) were replaced by form searches (`রাস্তার`, `রাস্তায়` to `রাস্তা`).
 
 ## What changed on 2026-12-04
 
@@ -21,11 +21,11 @@ BENGALI script (`scripts: ["BENGALI"]`), the first and only script of the `bn` e
 |---|---|---|
 | Entries | 8,566 | 8,566 |
 | Forms rows | 58,672 | 58,655 |
-| Index keys | 68,731 | 68,717 |
+| Index keys | 68,731 | 54,320 |
 | Gloss words | 9,864 | 9,864 |
-| IPA coverage | 100% | 8,566 of 8,566 (100%), narrow `[ ]` and reading on all |
+| IPA coverage | 100% | 8,566 of 8,566 (100%), narrow `[ ]` on all; no reading field |
 | Tatoeba examples | 3,796 on 1,698 entries | 2,470 on 1,176 entries (2,459 entries with any example) |
-| Pack size | 1,664,914 bytes | 1,583,852 bytes (1.51 MiB), 15 files, largest 196,093 bytes |
+| Pack size | 1,664,914 bytes | 1,460,857 bytes (1.39 MiB), 15 files, largest 168,935 bytes |
 
 ## Example precision, before and after
 
