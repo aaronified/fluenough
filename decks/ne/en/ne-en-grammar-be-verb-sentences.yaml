@@ -1,0 +1,179 @@
+schema: 1
+id: "ne-en-grammar-be-verb-sentences"
+kind: "layer"
+core: "ne-grammar-be-verb-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences with the two Nepali words for 'to be'. Not yet checked by a Nepali speaker: please report any mistake."
+cards:
+  "ne-0500":
+    native: "I am a teacher."
+    notes:
+      "n1": "हुँ (hũ) is the 'am' that goes with म (ma) and says what someone is: a job, a nationality, a name."
+    bases:
+      "शिक्षक": "teacher"
+      "हुँ": "to be"
+    confusables:
+      "c1": { why: "हो (ho) is the form for 'he' or 'she' or 'it'; with म (ma) the verb is हुँ (hũ)." }
+      "c2": { why: "छु (chu) is 'am' for where or how someone is, not for what someone is." }
+  "ne-0501":
+    native: "You are a student."
+    notes:
+      "n1": "With तिमी (timī), the friendly 'you', the verb is हौ (hau)."
+    bases:
+      "तिमी": "you (friendly)"
+      "विद्यार्थी": "student"
+      "हौ": "to be"
+    confusables:
+      "c1": { why: "हो (ho) goes with 'he' or 'she'; तिमी (timī) takes हौ (hau)." }
+      "c2": { why: "हुँ (hũ) goes only with म (ma), 'I'." }
+  "ne-0502":
+    native: "He or she is a doctor (said with respect)."
+    notes:
+      "n1": "उहाँ (uhām̐) is a respected person, so the verb is the long respectful form हुनुहुन्छ (hunuhuncha)."
+    bases:
+      "डाक्टर": "doctor"
+      "हुनुहुन्छ": "to be"
+    confusables:
+      "c1": { why: "हो (ho) is for someone of the same age or a child; a respected person takes हुनुहुन्छ (hunuhuncha)." }
+      "c2": { why: "हुन् (hun) is for 'they'; for one respected person the form is हुनुहुन्छ (hunuhuncha)." }
+  "ne-0503":
+    native: "We are students."
+    notes:
+      "n1": "हामी (hāmī), 'we', takes हौं (hauṁ). The nasal at the end is part of the word."
+    bases:
+      "विद्यार्थी": "student"
+      "हौं": "to be"
+    confusables:
+      "c1": { why: "हुँ (hũ) goes with म (ma), 'I'." }
+      "c2": { why: "हौ (hau) goes with 'you' (तिमी (timī)), and has no nasal at the end." }
+  "ne-0504":
+    native: "They are teachers."
+    notes:
+      "n1": "उनीहरू (unīharū), 'they', takes हुन् (hun), the plural of हो (ho)."
+    bases:
+      "शिक्षक": "teacher"
+      "हुन्": "to be"
+    confusables:
+      "c1": { why: "हौं (hauṁ) goes with हामी (hāmī), 'we'." }
+      "c2": { why: "हो (ho) goes with one person, not 'they'." }
+  "ne-0505":
+    native: "This is not my house."
+    notes:
+      "n1": "होइन (hoina) is the negative of हो (ho): it says that something is not what you name."
+    bases:
+      "यो": "this"
+      "मेरो": "my"
+    confusables:
+      "c1": { why: "छैन (chaina) says that something is not there or not so; it does not deny what a thing is." }
+      "c2": { why: "हो (ho) would say 'This is my house'." }
+  "ne-0506":
+    native: "I am at home."
+    notes:
+      "n1": "घरमा (gharmā) is 'at home' with the word 'in' joined on. छु (chu) says where someone is."
+    bases:
+      "घरमा": "house, home"
+      "छु": "to be"
+    confusables:
+      "c1": { why: "हुँ (hũ) says what someone is; to say where, use छु (chu)." }
+      "c2": { why: "छौ (chau) goes with 'you', not with 'I'." }
+  "ne-0507":
+    native: "The child is not at home."
+    notes:
+      "n1": "छैन (chaina) is the negative of छ (cha): the child is not there."
+    bases:
+      "घरमा": "house, home"
+      "छैन": "to be"
+    confusables:
+      "c1": { why: "होइन (hoina) denies what something is, not where it is." }
+      "c2": { why: "छ (cha) says the child is at home; this sentence says the opposite." }
+  "ne-0508":
+    native: "Where are you?"
+    notes:
+      "n1": "A question about where takes छौ (chau), the 'you' form of छ (cha)."
+    bases:
+      "तिमी": "you (friendly)"
+      "छौ": "to be"
+    confusables:
+      "c1": { why: "छु (chu) goes with म (ma), 'I'." }
+      "c2": { why: "हौ (hau) says what 'you' are, not where." }
+  "ne-0509":
+    native: "The water is here."
+    notes:
+      "n1": "For a thing, the plain form छ (cha): पानी (pānī) is somewhere."
+    bases:
+      "छ": "to be"
+    confusables:
+      "c1": { why: "हो (ho) would say what the thing is, not where it is." }
+      "c2": { why: "छन् (chan) is for 'they', and water is one thing." }
+  "ne-0510":
+    native: "He or she is not here (said with respect)."
+    notes:
+      "n1": "हुनुहुन्न (hunuhunna) is the respectful negative; it works for both हो (ho) and छ (cha)."
+    bases:
+      "हुनुहुन्न": "to be"
+    confusables:
+      "c1": { why: "हुनुहुन्छ (hunuhuncha) is the positive: he or she is here." }
+      "c2": { why: "छैन (chaina) is for a person you do not need to be respectful about; a respected person takes हुनुहुन्न (hunuhunna)." }
+  "ne-0511":
+    native: "Are you Nepali?"
+    notes:
+      "n1": "के (ke) at the start turns a statement into a yes or no question. नेपाली (nepālī) can mean a Nepali person or the language."
+    bases:
+      "तिमी": "you (friendly)"
+      "नेपाली": "Nepali (language or person)"
+      "हौ": "to be"
+    confusables:
+      "c1": { why: "हुँ (hũ) goes with म (ma)." }
+      "c2": { why: "छौ (chau) says how or where you are; to say what you are, use हौ (hau)." }
+  "ne-0512":
+    native: "I am not Nepali."
+    notes:
+      "n1": "होइन (hoina) has one form for 'I' and for 'he, she, it'."
+    bases:
+      "नेपाली": "Nepali (language or person)"
+    confusables:
+      "c1": { why: "छैन (chaina) says that something is not there; it does not deny what you are." }
+      "c2": { why: "हुँ (hũ) is the positive: 'I am'." }
+  "ne-0513":
+    native: "He is not at home."
+    notes:
+      "n1": "ऊ (ū), 'he, she' (plain), takes छैन (chaina) in the negative."
+    bases:
+      "ऊ": "he, she (plain)"
+      "घरमा": "house, home"
+      "छैन": "to be"
+    confusables:
+      "c1": { why: "छ (cha) is the positive: he is at home." }
+      "c2": { why: "होइन (hoina) denies what someone is; to say someone is not there, use छैन (chaina)." }
+  "ne-0514":
+    native: "We are here."
+    notes:
+      "n1": "छौं (chauṁ) is the 'we' form of छ (cha)."
+    bases:
+      "छौं": "to be"
+    confusables:
+      "c1": { why: "छौ (chau) has no nasal at the end and goes with 'you', not 'we'." }
+      "c2": { why: "हौं (hauṁ) says what we are, not where." }
+  "ne-0515":
+    native: "They are at home."
+    notes:
+      "n1": "छन् (chan) is the 'they' form of छ (cha)."
+    bases:
+      "घरमा": "house, home"
+      "छन्": "to be"
+    confusables:
+      "c1": { why: "छ (cha) is for one person or thing." }
+      "c2": { why: "हुन् (hun) says what they are, not where." }
+  "ne-0516":
+    native: "He or she is my teacher (said with respect)."
+    notes:
+      "n1": "A respected person takes हुनुहुन्छ (hunuhuncha), for हो (ho) as well as for छ (cha)."
+    bases:
+      "मेरो": "my"
+      "शिक्षक": "teacher"
+      "हुनुहुन्छ": "to be"
+    confusables:
+      "c1": { why: "छ (cha) is for a plain 'he' or 'she', not for a respected person." }
+      "c2": { why: "हो (ho) is for a plain 'he' or 'she'." }

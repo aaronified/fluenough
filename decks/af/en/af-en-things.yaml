@@ -1,0 +1,821 @@
+schema: 1
+id: "af-en-things"
+kind: "layer"
+core: "af-things"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Things"
+license: "CC-BY-SA-4.0"
+description: "Everyday things: a thing, books, letters, a phone, a camera, a computer, a watch, a ring, glasses, an umbrella, a pencil, a picture, a newspaper, a gift, a ball, a bucket, a bowl, a rope, a hammer, scissors, soap, a towel and a candle. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-2770":
+    native: "thing"
+    notes:
+      "n1": "Ding is 'thing'. Its plural is dinge. The ng is said as in English 'sing'."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is 'n ding.":
+        native: "It is a thing."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "n": "a"
+          "ding": "thing"
+      "Wat is hierdie ding?":
+        native: "What is this thing?"
+        bases:
+          "Wat": "what"
+          "is": "is"
+          "hierdie": "this one"
+          "ding": "thing"
+  "af-2771":
+    native: "book"
+    notes:
+      "n1": "Boek is 'book'. Its plural is boeke and its small form is boekie. The oe is like the oo of 'moon'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek lees 'n boek.":
+        native: "I read a book."
+        bases:
+          "Ek": "I"
+          "lees": "to read"
+          "n": "a"
+          "boek": "book"
+      "Die boek is nuut.":
+        native: "The book is new."
+        bases:
+          "Die": "the"
+          "boek": "book"
+          "is": "is"
+          "nuut": "new"
+  "af-2772":
+    native: "booklet; small book"
+    notes:
+      "n1": "Boekie is 'booklet' or 'small book', the small form of boek. Its plural is boekies. The ie at the end is said like the ee of 'see'."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek lees 'n boekie.":
+        native: "I read a booklet."
+        bases:
+          "Ek": "I"
+          "lees": "to read"
+          "n": "a"
+          "boekie": "booklet; small book"
+      "Die boekie is klein.":
+        native: "The booklet is small."
+        bases:
+          "Die": "the"
+          "boekie": "booklet; small book"
+          "is": "is"
+          "klein": "small"
+  "af-2773":
+    native: "letter"
+    notes:
+      "n1": "Brief is 'letter', a written message. Its plural is briewe, with the f turning into w. The ie is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek skryf 'n brief.":
+        native: "I write a letter."
+        bases:
+          "Ek": "I"
+          "skryf": "to write"
+          "n": "a"
+          "brief": "letter"
+      "Die brief is hier.":
+        native: "The letter is here."
+        bases:
+          "Die": "the"
+          "brief": "letter"
+          "is": "is"
+          "hier": "here"
+  "af-2774":
+    native: "postcard"
+    notes:
+      "n1": "Briefkaart is 'postcard', made of brief (letter) and kaart (card). Its plural is briefkaarte and its small form is briefkaartjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek skryf 'n briefkaart.":
+        native: "I write a postcard."
+        bases:
+          "Ek": "I"
+          "skryf": "to write"
+          "n": "a"
+          "briefkaart": "postcard"
+      "Waar is die briefkaart?":
+        native: "Where is the postcard?"
+        bases:
+          "Waar": "where"
+          "is": "is"
+          "die": "the"
+          "briefkaart": "postcard"
+  "af-2775":
+    native: "letter (of the alphabet)"
+    notes:
+      "n1": "Letter is a 'letter' of the alphabet, not a written message: for that use brief. Its plural is letters and its small form is lettertjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is 'n letter.":
+        native: "It is a letter."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "n": "a"
+          "letter": "letter (of the alphabet)"
+      "Ek skryf die letter.":
+        native: "I write the letter."
+        bases:
+          "Ek": "I"
+          "skryf": "to write"
+          "die": "the"
+          "letter": "letter (of the alphabet)"
+  "af-2776":
+    native: "phone; telephone"
+    notes:
+      "n1": "Foon is 'phone'. Its plural is foons. The oo is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n foon.":
+        native: "I have a phone."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "foon": "phone; telephone"
+      "My foon is nuut.":
+        native: "My phone is new."
+        bases:
+          "My": "my; me"
+          "foon": "phone; telephone"
+          "is": "is"
+          "nuut": "new"
+  "af-2777":
+    native: "photo; photograph"
+    notes:
+      "n1": "Foto is 'photo'. Its plural is foto's, with an apostrophe before the s."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek sien die foto.":
+        native: "I see the photo."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "foto": "photo; photograph"
+      "Dit is 'n foto van my ma.":
+        native: "This is a photo of my mom."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "n": "a"
+          "foto": "photo; photograph"
+          "van": "of; from"
+          "my": "my; me"
+          "ma": "mom"
+  "af-2778":
+    native: "camera"
+    notes:
+      "n1": "Kamera is 'camera'. Its plural is kameras."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n kamera.":
+        native: "I have a camera."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "kamera": "camera"
+      "Die kamera is nuut.":
+        native: "The camera is new."
+        bases:
+          "Die": "the"
+          "kamera": "camera"
+          "is": "is"
+          "nuut": "new"
+  "af-2779":
+    native: "radio"
+    notes:
+      "n1": "Radio is 'radio'. Its plural is radio's, with an apostrophe before the s."
+    forms: { "pl": "plural" }
+    examples:
+      "Die radio is hier.":
+        native: "The radio is here."
+        bases:
+          "Die": "the"
+          "radio": "radio"
+          "is": "is"
+          "hier": "here"
+      "Ek koop 'n radio.":
+        native: "I buy a radio."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "radio": "radio"
+  "af-2780":
+    native: "computer"
+    notes:
+      "n1": "Rekenaar is 'computer'. It also means 'someone who calculates', the older meaning of the word. Its plural is rekenaars."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek werk met die rekenaar.":
+        native: "I work with the computer."
+        bases:
+          "Ek": "I"
+          "werk": "to work"
+          "met": "with"
+          "die": "the"
+          "rekenaar": "computer"
+      "My rekenaar is nuut.":
+        native: "My computer is new."
+        bases:
+          "My": "my; me"
+          "rekenaar": "computer"
+          "is": "is"
+          "nuut": "new"
+  "af-2781":
+    native: "laptop"
+    notes:
+      "n1": "Skootrekenaar is 'laptop', made of skoot (lap) and rekenaar (computer). Its plural is skootrekenaars."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n skootrekenaar.":
+        native: "I have a laptop."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "skootrekenaar": "laptop"
+      "Die skootrekenaar is klein.":
+        native: "The laptop is small."
+        bases:
+          "Die": "the"
+          "skootrekenaar": "laptop"
+          "is": "is"
+          "klein": "small"
+  "af-2782":
+    native: "screen"
+    notes:
+      "n1": "Skerm is 'screen', also a computer monitor. Its plural is skerms."
+    forms: { "pl": "plural" }
+    examples:
+      "Die skerm is groot.":
+        native: "The screen is big."
+        bases:
+          "Die": "the"
+          "skerm": "screen"
+          "is": "is"
+          "groot": "big"
+      "Ek kyk na die skerm.":
+        native: "I look at the screen."
+        bases:
+          "Ek": "I"
+          "kyk": "to look; to watch"
+          "na": "to; after"
+          "die": "the"
+          "skerm": "screen"
+  "af-2783":
+    native: "watch; clock"
+    notes:
+      "n1": "Horlosie is 'watch', the kind you wear. Its plural is horlosies and its small form is horlosietjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n horlosie.":
+        native: "I have a watch."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "horlosie": "watch; clock"
+      "My horlosie is nuut.":
+        native: "My watch is new."
+        bases:
+          "My": "my; me"
+          "horlosie": "watch; clock"
+          "is": "is"
+          "nuut": "new"
+  "af-2785":
+    native: "ring"
+    notes:
+      "n1": "Ring is 'ring'. Its plural is ringe. The ng is said as in English 'sing'."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy het 'n ring.":
+        native: "She has a ring."
+        bases:
+          "Sy": "she"
+          "het": "have; has"
+          "n": "a"
+          "ring": "ring"
+      "Die ring is klein.":
+        native: "The ring is small."
+        bases:
+          "Die": "the"
+          "ring": "ring"
+          "is": "is"
+          "klein": "small"
+  "af-2786":
+    native: "chain; necklace"
+    notes:
+      "n1": "Ketting is 'chain' and also 'necklace'. Its plural is kettings, and kettinge is also found. Its small form is kettinkie."
+    forms: { "pl": "plural" }
+    examples:
+      "Sy dra 'n ketting.":
+        native: "She wears a necklace."
+        bases:
+          "Sy": "she"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "ketting": "chain; necklace"
+      "Die ketting is mooi.":
+        native: "The necklace is beautiful."
+        bases:
+          "Die": "the"
+          "ketting": "chain; necklace"
+          "is": "is"
+          "mooi": "beautiful; pretty"
+  "af-2787":
+    native: "glasses; pair of glasses"
+    notes:
+      "n1": "Bril is 'a pair of glasses' to see with: one word for the pair. Its plural is brille and its small form is brilletjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek dra 'n bril.":
+        native: "I wear glasses."
+        bases:
+          "Ek": "I"
+          "dra": "to carry; to wear"
+          "n": "a"
+          "bril": "glasses; pair of glasses"
+      "My bril is nuut.":
+        native: "My glasses are new."
+        bases:
+          "My": "my; me"
+          "bril": "glasses; pair of glasses"
+          "is": "is"
+          "nuut": "new"
+  "af-2788":
+    native: "umbrella"
+    notes:
+      "n1": "Sambreel is 'umbrella' or 'parasol'. Its plural is sambrele."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n sambreel.":
+        native: "I have an umbrella."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "sambreel": "umbrella"
+      "Die sambreel is groot.":
+        native: "The umbrella is big."
+        bases:
+          "Die": "the"
+          "sambreel": "umbrella"
+          "is": "is"
+          "groot": "big"
+  "af-2789":
+    native: "pencil"
+    notes:
+      "n1": "Potlood is 'pencil'. Its plural is potlode, with the d returning. The oo is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek skryf met 'n potlood.":
+        native: "I write with a pencil."
+        bases:
+          "Ek": "I"
+          "skryf": "to write"
+          "met": "with"
+          "n": "a"
+          "potlood": "pencil"
+      "Die potlood is klein.":
+        native: "The pencil is small."
+        bases:
+          "Die": "the"
+          "potlood": "pencil"
+          "is": "is"
+          "klein": "small"
+  "af-2790":
+    native: "picture; image"
+    notes:
+      "n1": "Prent is 'picture' or 'image', and it can also mean 'film'. Its plural is prente and its small form is prentjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek sien 'n prent.":
+        native: "I see a picture."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "n": "a"
+          "prent": "picture; image"
+      "Die prent is mooi.":
+        native: "The picture is beautiful."
+        bases:
+          "Die": "the"
+          "prent": "picture; image"
+          "is": "is"
+          "mooi": "beautiful; pretty"
+  "af-2791":
+    native: "newspaper"
+    notes:
+      "n1": "Koerant is 'newspaper'. Its plural is koerante."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek lees die koerant.":
+        native: "I read the newspaper."
+        bases:
+          "Ek": "I"
+          "lees": "to read"
+          "die": "the"
+          "koerant": "newspaper"
+      "Die koerant is nuut.":
+        native: "The newspaper is new."
+        bases:
+          "Die": "the"
+          "koerant": "newspaper"
+          "is": "is"
+          "nuut": "new"
+  "af-2792":
+    native: "message; errand"
+    notes:
+      "n1": "Boodskap is 'message' and also 'errand'. Its plural is boodskappe. The oo is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n boodskap.":
+        native: "I have a message."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "boodskap": "message; errand"
+      "Die boodskap is hier.":
+        native: "The message is here."
+        bases:
+          "Die": "the"
+          "boodskap": "message; errand"
+          "is": "is"
+          "hier": "here"
+  "af-2793":
+    native: "gift; present"
+    notes:
+      "n1": "Geskenk is 'gift' or 'present'. Its plural is geskenke and its small form is geskenkie. The first g is said like the ch in Scottish 'loch'."
+    forms: { "pl": "plural" }
+    examples:
+      "Dit is 'n geskenk.":
+        native: "It is a gift."
+        bases:
+          "Dit": "it; this; that"
+          "is": "is"
+          "n": "a"
+          "geskenk": "gift; present"
+      "Ek koop 'n geskenk.":
+        native: "I buy a gift."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "geskenk": "gift; present"
+  "af-2794":
+    native: "doll"
+    notes:
+      "n1": "Pop is 'doll'. Its plural is poppe and its small form is poppie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind het 'n pop.":
+        native: "The child has a doll."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "het": "have; has"
+          "n": "a"
+          "pop": "doll"
+      "Die pop is klein.":
+        native: "The doll is small."
+        bases:
+          "Die": "the"
+          "pop": "doll"
+          "is": "is"
+          "klein": "small"
+  "af-2795":
+    native: "ball"
+    notes:
+      "n1": "Bal is 'ball', a toy to play with. Its plural is balle and its small form is balletjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kind speel met die bal.":
+        native: "The child plays with the ball."
+        bases:
+          "Die": "the"
+          "kind": "child"
+          "speel": "to play"
+          "met": "with"
+          "bal": "ball"
+      "Die bal is groot.":
+        native: "The ball is big."
+        bases:
+          "Die": "the"
+          "bal": "ball"
+          "is": "is"
+          "groot": "big"
+  "af-2796":
+    native: "bucket"
+    notes:
+      "n1": "Emmer is 'bucket'. Its plural is emmers and its small form is emmertjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die emmer is groot.":
+        native: "The bucket is big."
+        bases:
+          "Die": "the"
+          "emmer": "bucket"
+          "is": "is"
+          "groot": "big"
+      "Ek het 'n emmer water.":
+        native: "I have a bucket of water."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "emmer": "bucket"
+          "water": "water"
+  "af-2797":
+    native: "dish; plate; bowl"
+    notes:
+      "n1": "Skottel is 'dish', 'plate' or 'bowl'. Its plural is skottels and its small form is skotteltjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kos is in die skottel.":
+        native: "The food is in the dish."
+        bases:
+          "Die": "the"
+          "kos": "food"
+          "is": "is"
+          "in": "in"
+          "skottel": "dish; plate; bowl"
+      "Die skottel is groot.":
+        native: "The dish is big."
+        bases:
+          "Die": "the"
+          "skottel": "dish; plate; bowl"
+          "is": "is"
+          "groot": "big"
+  "af-2798":
+    native: "drawer"
+    notes:
+      "n1": "Laai is 'drawer'. Its plural is laaie and its small form is laaitjie. It can also mean 'flame'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die mes is in die laai.":
+        native: "The knife is in the drawer."
+        bases:
+          "Die": "the"
+          "mes": "knife"
+          "is": "is"
+          "in": "in"
+          "laai": "drawer"
+      "Die laai is klein.":
+        native: "The drawer is small."
+        bases:
+          "Die": "the"
+          "laai": "drawer"
+          "is": "is"
+          "klein": "small"
+  "af-2799":
+    native: "rope"
+    notes:
+      "n1": "Tou is 'rope'. Its plural is toue and its small form is toutjie. The ou is a diphthong."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n tou.":
+        native: "I have a rope."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "tou": "rope"
+      "Die tou is nuut.":
+        native: "The rope is new."
+        bases:
+          "Die": "the"
+          "tou": "rope"
+          "is": "is"
+          "nuut": "new"
+  "af-2800":
+    native: "stone; brick"
+    notes:
+      "n1": "Steen is 'stone'. Its plural is stene and its small form is steentjie. The ee is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Die steen is groot.":
+        native: "The stone is big."
+        bases:
+          "Die": "the"
+          "steen": "stone; brick"
+          "is": "is"
+          "groot": "big"
+      "Ek sien 'n steen.":
+        native: "I see a stone."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "n": "a"
+          "steen": "stone; brick"
+  "af-2801":
+    native: "hammer"
+    notes:
+      "n1": "Hamer is 'hammer'. Its plural is hamers and its small form is hamertjie. The a is a long vowel: HAA-mer."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n hamer.":
+        native: "I have a hammer."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "hamer": "hammer"
+      "Die hamer is groot.":
+        native: "The hammer is big."
+        bases:
+          "Die": "the"
+          "hamer": "hammer"
+          "is": "is"
+          "groot": "big"
+  "af-2802":
+    native: "nail"
+    notes:
+      "n1": "Spyker is the metal 'nail' you hammer in, not the fingernail. Its plural is spykers and its small form is spykertjie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n spyker.":
+        native: "I have a nail."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "spyker": "nail"
+      "Die spyker is klein.":
+        native: "The nail is small."
+        bases:
+          "Die": "the"
+          "spyker": "nail"
+          "is": "is"
+          "klein": "small"
+  "af-2803":
+    native: "scissors"
+    notes:
+      "n1": "Skêr is 'scissors', one word for the pair. Its plural is skêre. The ê is a long vowel, like the e of 'bed' held longer."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n skêr.":
+        native: "I have scissors."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "skêr": "scissors"
+      "Die skêr is klein.":
+        native: "The scissors are small."
+        bases:
+          "Die": "the"
+          "skêr": "scissors"
+          "is": "is"
+          "klein": "small"
+  "af-2804":
+    native: "soap"
+    notes:
+      "n1": "Seep is 'soap'. Its plural is sepe. The ee is a long vowel."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek koop seep.":
+        native: "I buy soap."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "seep": "soap"
+      "Die seep is hier.":
+        native: "The soap is here."
+        bases:
+          "Die": "the"
+          "seep": "soap"
+          "is": "is"
+          "hier": "here"
+  "af-2805":
+    native: "comb"
+    notes:
+      "n1": "Kam is 'comb'. Its plural is kamme."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n kam.":
+        native: "I have a comb."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "kam": "comb"
+      "Die kam is klein.":
+        native: "The comb is small."
+        bases:
+          "Die": "the"
+          "kam": "comb"
+          "is": "is"
+          "klein": "small"
+  "af-2806":
+    native: "toothbrush"
+    notes:
+      "n1": "Tandeborsel is 'toothbrush', made of tande (teeth) and borsel (brush). Its plural is tandeborsels."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n tandeborsel.":
+        native: "I have a toothbrush."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "tandeborsel": "toothbrush"
+      "My tandeborsel is nuut.":
+        native: "My toothbrush is new."
+        bases:
+          "My": "my; me"
+          "tandeborsel": "toothbrush"
+          "is": "is"
+          "nuut": "new"
+  "af-2807":
+    native: "towel"
+    notes:
+      "n1": "Handdoek is 'towel', made of hand (hand) and doek (cloth). Its plural is handdoeke. The oe is like the oo of 'moon'."
+    forms: { "pl": "plural" }
+    examples:
+      "Die handdoek is nuut.":
+        native: "The towel is new."
+        bases:
+          "Die": "the"
+          "handdoek": "towel"
+          "is": "is"
+          "nuut": "new"
+      "Ek het 'n handdoek.":
+        native: "I have a towel."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "handdoek": "towel"
+  "af-2808":
+    native: "handkerchief"
+    notes:
+      "n1": "Sakdoek is 'handkerchief', made of sak (pocket) and doek (cloth). Its plural is sakdoeke and its small form is sakdoekie."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het 'n sakdoek.":
+        native: "I have a handkerchief."
+        bases:
+          "Ek": "I"
+          "het": "have; has"
+          "n": "a"
+          "sakdoek": "handkerchief"
+      "Die sakdoek is nuut.":
+        native: "The handkerchief is new."
+        bases:
+          "Die": "the"
+          "sakdoek": "handkerchief"
+          "is": "is"
+          "nuut": "new"
+  "af-2809":
+    native: "candle"
+    notes:
+      "n1": "Kers is 'candle'. Its plural is kerse and its small form is kersie."
+    forms: { "pl": "plural" }
+    examples:
+      "Die kers is klein.":
+        native: "The candle is small."
+        bases:
+          "Die": "the"
+          "kers": "candle"
+          "is": "is"
+          "klein": "small"
+      "Ek koop 'n kers.":
+        native: "I buy a candle."
+        bases:
+          "Ek": "I"
+          "koop": "to buy"
+          "n": "a"
+          "kers": "candle"
+  "af-2810":
+    native: "flag"
+    notes:
+      "n1": "Vlag is 'flag'. Its plural is vlae, with the g dropping out. The v is said like English f."
+    forms: { "pl": "plural" }
+    examples:
+      "Die vlag is groot.":
+        native: "The flag is big."
+        bases:
+          "Die": "the"
+          "vlag": "flag"
+          "is": "is"
+          "groot": "big"
+      "Ek sien die vlag.":
+        native: "I see the flag."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "vlag": "flag"

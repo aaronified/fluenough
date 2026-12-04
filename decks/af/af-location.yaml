@@ -1,0 +1,229 @@
+schema: 1
+id: "af-location"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2000"
+    target: "in"
+    ipa: "ən"
+    phonetic: "[ən]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek is in die huis.", ipa: "ɛk əs ən di ɦœis", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "is" }, { word: "in", base: "in" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+      - { target: "Die kind slaap in die huis.", ipa: "di kənt slɑːp ən di ɦœis", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "slaap", base: "slaap" }, { word: "in", base: "in" }, { word: "huis", base: "huis" }] }
+  - id: "af-2001"
+    target: "op"
+    ipa: "ɔp"
+    phonetic: "[ɔp]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek werk op Maandag.", ipa: "ɛk vɛrk ɔp ˈmɑːndax", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "op", base: "op" }, { word: "Maandag", base: "Maandag" }] }
+      - { target: "Hy staan op die hoek.", ipa: "ɦəi stɑːn ɔp di ɦuk", bases: [{ word: "Hy", base: "hy" }, { word: "staan", base: "staan" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "hoek", base: "hoek" }] }
+  - id: "af-2002"
+    target: "uit"
+    ipa: "œit"
+    phonetic: "[œi̯t]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hy kom uit die huis.", ipa: "ɦəi kɔm œit di ɦœis", bases: [{ word: "Hy", base: "hy" }, { word: "kom", base: "kom" }, { word: "uit", base: "uit" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+      - { target: "Ek loop uit die huis.", ipa: "ɛk luəp œit di ɦœis", bases: [{ word: "Ek", base: "ek" }, { word: "loop", base: "loop" }, { word: "uit", base: "uit" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+  - id: "af-2003"
+    target: "voor"
+    ipa: "fuər"
+    phonetic: "[fuər]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kind speel voor die huis.", ipa: "di kənt spiəl fuər di ɦœis", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "speel", base: "speel" }, { word: "voor", base: "voor" }, { word: "huis", base: "huis" }] }
+      - { target: "Ek staan voor jou.", ipa: "ɛk stɑːn fuər jœu", bases: [{ word: "Ek", base: "ek" }, { word: "staan", base: "staan" }, { word: "voor", base: "voor" }, { word: "jou", base: "jou" }] }
+  - id: "af-2004"
+    target: "agter"
+    ipa: "ˈaxtər"
+    phonetic: "[ˈaχtər]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kind speel agter die huis.", ipa: "di kənt spiəl ˈaxtər di ɦœis", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "speel", base: "speel" }, { word: "agter", base: "agter" }, { word: "huis", base: "huis" }] }
+      - { target: "Hy staan agter jou.", ipa: "ɦəi stɑːn ˈaxtər jœu", bases: [{ word: "Hy", base: "hy" }, { word: "staan", base: "staan" }, { word: "agter", base: "agter" }, { word: "jou", base: "jou" }] }
+  - id: "af-2005"
+    target: "binne"
+    ipa: "ˈbənə"
+    phonetic: "[ˈbənə]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kind is binne.", ipa: "di kənt əs ˈbənə", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "is", base: "is" }, { word: "binne", base: "binne" }] }
+      - { target: "Ek is binne die huis.", ipa: "ɛk əs ˈbənə di ɦœis", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "is" }, { word: "binne", base: "binne" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+  - id: "af-2006"
+    target: "buite"
+    ipa: "ˈbœitə"
+    phonetic: "[ˈbœi̯tə]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ons speel buite.", ipa: "ɔns spiəl ˈbœitə", bases: [{ word: "Ons", base: "ons" }, { word: "speel", base: "speel" }, { word: "buite", base: "buite" }] }
+      - { target: "Die kind is buite die huis.", ipa: "di kənt əs ˈbœitə di ɦœis", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "is", base: "is" }, { word: "buite", base: "buite" }, { word: "huis", base: "huis" }] }
+  - id: "af-2007"
+    target: "langs"
+    ipa: "laŋs"
+    phonetic: "[ɫaŋs]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kind loop langs my.", ipa: "di kənt luəp laŋs məi", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "loop", base: "loop" }, { word: "langs", base: "langs" }, { word: "my", base: "my" }] }
+      - { target: "Ek sit langs hom.", ipa: "ɛk sət laŋs ɦɔm", bases: [{ word: "Ek", base: "ek" }, { word: "sit", base: "sit" }, { word: "langs", base: "langs" }, { word: "hom", base: "hom" }] }
+  - id: "af-2008"
+    target: "naby"
+    ipa: "ˈnɑːbəi"
+    phonetic: "[ˈnɑːbəi̯]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die huis is naby.", ipa: "di ɦœis əs ˈnɑːbəi", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "naby", base: "naby" }] }
+      - { target: "Ek bly naby die huis.", ipa: "ɛk bləi ˈnɑːbəi di ɦœis", bases: [{ word: "Ek", base: "ek" }, { word: "bly", base: "bly" }, { word: "naby", base: "naby" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+  - id: "af-2009"
+    target: "ver"
+    ipa: "fɛr"
+    phonetic: "[fɛr]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die huis is ver.", ipa: "di ɦœis əs fɛr", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "ver", base: "ver" }] }
+      - { target: "Dit is nie ver nie.", ipa: "dət əs ni fɛr ni", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "nie", base: "nie" }, { word: "ver", base: "ver" }] }
+  - id: "af-2010"
+    target: "tussen"
+    ipa: "ˈtœsən"
+    phonetic: "[ˈtœsən]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kind is tussen my ma en my pa.", ipa: "di kənt əs ˈtœsən məi mɑː ɛn məi pɑː", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "is", base: "is" }, { word: "tussen", base: "tussen" }, { word: "my", base: "my" }, { word: "ma", base: "ma" }, { word: "en", base: "en" }, { word: "pa", base: "pa" }] }
+      - { target: "Ek sit tussen jou en hom.", ipa: "ɛk sət ˈtœsən jœu ɛn ɦɔm", bases: [{ word: "Ek", base: "ek" }, { word: "sit", base: "sit" }, { word: "tussen", base: "tussen" }, { word: "jou", base: "jou" }, { word: "en", base: "en" }, { word: "hom", base: "hom" }] }
+  - id: "af-2011"
+    target: "teenoor"
+    ipa: "ˈtiənuər"
+    phonetic: "[ˈtiənuər]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die huis is teenoor my huis.", ipa: "di ɦœis əs ˈtiənuər məi ɦœis", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "teenoor", base: "teenoor" }, { word: "my", base: "my" }] }
+      - { target: "Ek sit teenoor hom.", ipa: "ɛk sət ˈtiənuər ɦɔm", bases: [{ word: "Ek", base: "ek" }, { word: "sit", base: "sit" }, { word: "teenoor", base: "teenoor" }, { word: "hom", base: "hom" }] }
+  - id: "af-2012"
+    target: "deur"
+    ipa: "diør"
+    phonetic: "[diør]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hy loop deur die huis.", ipa: "ɦəi luəp diør di ɦœis", bases: [{ word: "Hy", base: "hy" }, { word: "loop", base: "loop" }, { word: "deur", base: "deur" }, { word: "die", base: "die" }, { word: "huis", base: "huis" }] }
+      - { target: "Hy kom deur die voordeur.", ipa: "ɦəi kɔm diør di ˈfuərdiør", bases: [{ word: "Hy", base: "hy" }, { word: "kom", base: "kom" }, { word: "deur", base: "deur" }, { word: "die", base: "die" }, { word: "voordeur", base: "voordeur" }] }
+  - id: "af-2013"
+    target: "regs"
+    ipa: "rɛxs"
+    phonetic: "[rɛχs]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die huis is regs.", ipa: "di ɦœis əs rɛxs", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "regs", base: "regs" }] }
+      - { target: "Hy loop regs.", ipa: "ɦəi luəp rɛxs", bases: [{ word: "Hy", base: "hy" }, { word: "loop", base: "loop" }, { word: "regs", base: "regs" }] }
+  - id: "af-2014"
+    target: "reguit"
+    ipa: "ˈriəxœit"
+    phonetic: "[ˈriəχœi̯t]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Loop reguit.", ipa: "luəp ˈriəxœit", bases: [{ word: "Loop", base: "loop" }, { word: "reguit", base: "reguit" }] }
+      - { target: "Hy loop reguit.", ipa: "ɦəi luəp ˈriəxœit", bases: [{ word: "Hy", base: "hy" }, { word: "loop", base: "loop" }, { word: "reguit", base: "reguit" }] }
+  - id: "af-2015"
+    target: "hoek"
+    ipa: "ɦuk"
+    phonetic: "[ɦuk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoeke" }]
+    examples:
+      - { target: "Die huis is op die hoek.", ipa: "di ɦœis əs ɔp di ɦuk", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "op", base: "op" }, { word: "hoek", base: "hoek" }] }
+      - { target: "Hy staan op die hoek.", ipa: "ɦəi stɑːn ɔp di ɦuk", bases: [{ word: "Hy", base: "hy" }, { word: "staan", base: "staan" }, { word: "op", base: "op" }, { word: "die", base: "die" }, { word: "hoek", base: "hoek" }] }
+  - id: "af-2016"
+    target: "voordeur"
+    ipa: "ˈfuərdiør"
+    phonetic: "[ˈfuərdiør]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voordeure" }]
+    examples:
+      - { target: "Die voordeur is oop.", ipa: "di ˈfuərdiør əs uəp", bases: [{ word: "Die", base: "die" }, { word: "voordeur", base: "voordeur" }, { word: "is", base: "is" }, { word: "oop", base: "oop" }] }
+      - { target: "Ek staan by die voordeur.", ipa: "ɛk stɑːn bəi di ˈfuərdiør", bases: [{ word: "Ek", base: "ek" }, { word: "staan", base: "staan" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "voordeur", base: "voordeur" }] }
+  - id: "af-2017"
+    target: "voortuin"
+    ipa: "ˈfuərtœin"
+    phonetic: "[ˈfuərtœi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["location"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voortuine" }]
+    examples:
+      - { target: "Die voortuin is groot.", ipa: "di ˈfuərtœin əs xruət", bases: [{ word: "Die", base: "die" }, { word: "voortuin", base: "voortuin" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+      - { target: "Die kind speel in die voortuin.", ipa: "di kənt spiəl ən di ˈfuərtœin", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "speel", base: "speel" }, { word: "in", base: "in" }, { word: "voortuin", base: "voortuin" }] }

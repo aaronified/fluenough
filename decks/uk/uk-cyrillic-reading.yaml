@@ -1,0 +1,231 @@
+# Unit 8 of the Ukrainian A1 path (reading and spelling). Sources read: en.wikipedia.org 'Ukrainian alphabet' (hard and soft vowel letters, the soft sign, the apostrophe, й after a vowel, ж ч ш щ always hard, the digraphs дж дз) and 'Ukrainian phonology'.
+# The reading and IPA of each syllable come from tools/transcribe.py, never by hand.
+schema: 1
+id: "uk-cyrillic-reading"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "uk-0340"
+    target: "та"
+    reading: "ta"
+    ipa: "tɑ"
+    phonetic: "[t̪ɑ]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0341", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0341"
+    target: "тя"
+    reading: "tia"
+    ipa: "tʲɑ"
+    phonetic: "[tʲɑ]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0340", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0342"
+    target: "ту"
+    reading: "tu"
+    ipa: "tu"
+    phonetic: "[t̪u]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0343", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0343"
+    target: "тю"
+    reading: "tiu"
+    ipa: "tʲu"
+    phonetic: "[tʲu]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0342", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0344"
+    target: "ти"
+    reading: "ty"
+    ipa: "tɪ"
+    phonetic: "[t̪ɪ̞]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0345", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0345"
+    target: "ті"
+    reading: "ti"
+    ipa: "tʲi"
+    phonetic: "[tʲi]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_phonology" }
+      - { id: "pair", kind: "pair", ref: "uk-0344", source: "https://en.wikipedia.org/wiki/Ukrainian_phonology" }
+  - id: "uk-0346"
+    target: "то"
+    reading: "to"
+    ipa: "tɔ"
+    phonetic: "[t̪ɔ]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0347", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0347"
+    target: "тьо"
+    reading: "to"
+    ipa: "tʲɔ"
+    phonetic: "[tʲɔ]"
+    phonetic_source: "rules"
+    tags: ["hard-soft"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0346", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0348"
+    target: "ат"
+    reading: "at"
+    ipa: "ɑt"
+    phonetic: "[ɑt̪]"
+    phonetic_source: "rules"
+    tags: ["soft-sign"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0349", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0349"
+    target: "ать"
+    reading: "at"
+    ipa: "ɑtʲ"
+    phonetic: "[ɑtʲ]"
+    phonetic_source: "rules"
+    tags: ["soft-sign"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0348", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0350"
+    target: "п'я"
+    reading: "pia"
+    ipa: "pjɑ"
+    phonetic: "[pjɑ]"
+    phonetic_source: "rules"
+    tags: ["apostrophe"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0351", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0351"
+    target: "пя"
+    reading: "pia"
+    ipa: "pʲɑ"
+    phonetic: "[pʲɑ]"
+    phonetic_source: "rules"
+    tags: ["apostrophe"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0350", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0352"
+    target: "га"
+    reading: "ha"
+    ipa: "ɦɑ"
+    phonetic: "[ɦɑ]"
+    phonetic_source: "rules"
+    tags: ["letter-g"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0353", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0353"
+    target: "ґа"
+    reading: "ga"
+    ipa: "ɡɑ"
+    phonetic: "[ɡɑ]"
+    phonetic_source: "rules"
+    tags: ["letter-g"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+      - { id: "pair", kind: "pair", ref: "uk-0352", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0354"
+    target: "ай"
+    reading: "ai"
+    ipa: "ɑj"
+    phonetic: "[ɑj]"
+    phonetic_source: "rules"
+    tags: ["glide"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0355"
+    target: "ой"
+    reading: "oi"
+    ipa: "ɔj"
+    phonetic: "[ɔj]"
+    phonetic_source: "rules"
+    tags: ["glide"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0356"
+    target: "уй"
+    reading: "ui"
+    ipa: "uj"
+    phonetic: "[uj]"
+    phonetic_source: "rules"
+    tags: ["glide"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0357"
+    target: "ий"
+    reading: "yi"
+    ipa: "ɪj"
+    phonetic: "[ɪ̞j]"
+    phonetic_source: "rules"
+    tags: ["glide"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0358"
+    target: "зг"
+    reading: "zgh"
+    ipa: "zɦ"
+    phonetic: "[z̪ɦ]"
+    phonetic_source: "rules"
+    tags: ["digraph"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0359"
+    target: "ння"
+    reading: "nnia"
+    ipa: "nʲːɑ"
+    phonetic: "[n̪ʲːɑ]"
+    phonetic_source: "rules"
+    tags: ["double-letter"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_phonology" }
+  - id: "uk-0360"
+    target: "джа"
+    reading: "dzha"
+    ipa: "dʒɑ"
+    phonetic: "[dʒɑ]"
+    phonetic_source: "rules"
+    tags: ["digraph"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0361"
+    target: "дза"
+    reading: "dza"
+    ipa: "dzɑ"
+    phonetic: "[d̪z̪ɑ]"
+    phonetic_source: "rules"
+    tags: ["digraph"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }
+  - id: "uk-0362"
+    target: "ща"
+    reading: "shcha"
+    ipa: "ʃtʃɑ"
+    phonetic: "[ʃtʃɑ]"
+    phonetic_source: "rules"
+    tags: ["digraph"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Ukrainian_alphabet" }

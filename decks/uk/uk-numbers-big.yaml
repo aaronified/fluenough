@@ -1,0 +1,159 @@
+schema: 1
+id: "uk-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2210"
+    target: "сто"
+    reading: "sto"
+    ipa: "stɔ"
+    phonetic: "[s̪t̪ɔ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2212"
+    target: "тридцять"
+    reading: "trydtsiat"
+    ipa: "ˈtrɪdʲtsʲɑtʲ"
+    phonetic: "[ˈt̪ɾɪ̞d̪ʲt̪s̪ʲɐtʲ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2213"
+    target: "сорок"
+    reading: "sorok"
+    ipa: "ˈsɔrɔk"
+    phonetic: "[ˈs̪ɔɾok]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2214"
+    target: "п'ятдесят"
+    reading: "piatdesiat"
+    ipa: "pjɑddɛˈsʲɑt"
+    phonetic: "[pjɐd̪d̪eˈs̪ʲɑt̪]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2215"
+    target: "шістдесят"
+    reading: "shistdesiat"
+    ipa: "ʃizddɛˈsʲɑt"
+    phonetic: "[ʃiz̪d̪d̪eˈs̪ʲɑt̪]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2216"
+    target: "сімдесят"
+    reading: "simdesiat"
+    ipa: "sʲimdɛˈsʲɑt"
+    phonetic: "[s̪ʲimd̪eˈs̪ʲɑt̪]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2217"
+    target: "вісімдесят"
+    reading: "visimdesiat"
+    ipa: "ʋisʲimdɛˈsʲɑt"
+    phonetic: "[ʋis̪ʲimd̪eˈs̪ʲɑt̪]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2218"
+    target: "дев'яносто"
+    reading: "devianosto"
+    ipa: "dɛʋjɑˈnɔstɔ"
+    phonetic: "[d̪ewjɐˈn̪ɔs̪t̪o]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2219"
+    target: "двісті"
+    reading: "dvisti"
+    ipa: "ˈdʋisʲtʲi"
+    phonetic: "[ˈd̪ʋis̪ʲtʲi]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2220"
+    target: "триста"
+    reading: "trysta"
+    ipa: "ˈtrɪstɑ"
+    phonetic: "[ˈt̪ɾɪ̞s̪t̪ɐ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2221"
+    target: "п'ятсот"
+    reading: "piatsot"
+    ipa: "pjɑtˈsɔt"
+    phonetic: "[pjɐt̪ˈs̪ɔt̪]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2222"
+    target: "тисяча"
+    reading: "tysiacha"
+    ipa: "ˈtɪsʲɑtʃɑ"
+    phonetic: "[ˈt̪ɪ̞s̪ʲɐtʃɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це тисяча.", reading: "Tse tysiacha.", ipa: "tsɛ ˈtɪsʲɑtʃɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "тисяча", base: "тисяча", reading: "tysiacha" }] }
+  - id: "uk-2223"
+    target: "мільйон"
+    reading: "milion"
+    ipa: "milʲˈjɔn"
+    phonetic: "[milʲˈjɔn̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це мільйон.", reading: "Tse milion.", ipa: "tsɛ milʲˈjɔn", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мільйон", base: "мільйон", reading: "milion" }] }
+  - id: "uk-2224"
+    target: "мільярд"
+    reading: "miliard"
+    ipa: "miˈlʲɑrd"
+    phonetic: "[miˈlʲɑɾd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["numbers-big"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це мільярд.", reading: "Tse miliard.", ipa: "tsɛ miˈlʲɑrd", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "мільярд", base: "мільярд", reading: "miliard" }] }

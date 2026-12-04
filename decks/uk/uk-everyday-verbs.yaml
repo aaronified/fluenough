@@ -1,0 +1,549 @@
+schema: 1
+id: "uk-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-1650"
+    target: "іти"
+    reading: "ity"
+    ipa: "iˈtɪ"
+    phonetic: "[iˈt̪ɪ̞]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я іду.", reading: "Ya idu.", ipa: "jɑ iˈdu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "іду", base: "іти", reading: "idu" }] }
+      - { target: "Ти йдеш?", reading: "Ty ydesh?", ipa: "tɪ jdɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "йдеш", base: "іти", reading: "ydesh" }] }
+  - id: "uk-1651"
+    target: "їсти"
+    reading: "yisty"
+    ipa: "ˈjistɪ"
+    phonetic: "[ˈjis̪t̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я їм тут.", reading: "Ya yim tut.", ipa: "jɑ jim tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "їм", base: "їсти", reading: "yim" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1652"
+    target: "пити"
+    reading: "pyty"
+    ipa: "ˈpɪtɪ"
+    phonetic: "[ˈpɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я п'ю.", reading: "Ya piu.", ipa: "jɑ pju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "п'ю", base: "пити", reading: "piu" }] }
+  - id: "uk-1653"
+    target: "спати"
+    reading: "spaty"
+    ipa: "ˈspɑtɪ"
+    phonetic: "[ˈs̪pɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я сплю тут.", reading: "Ya spliu tut.", ipa: "jɑ splʲu tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "сплю", base: "спати", reading: "spliu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1654"
+    target: "бачити"
+    reading: "bachyty"
+    ipa: "ˈbɑtʃɪtɪ"
+    phonetic: "[ˈbɑtʃet̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ти бачиш?", reading: "Ty bachysh?", ipa: "tɪ ˈbɑtʃɪʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "бачиш", base: "бачити", reading: "bachysh" }] }
+      - { target: "Я бачу це.", reading: "Ya bachu tse.", ipa: "jɑ ˈbɑtʃu tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "бачу", base: "бачити", reading: "bachu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1655"
+    target: "чути"
+    reading: "chuty"
+    ipa: "ˈtʃutɪ"
+    phonetic: "[ˈtʃut̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я чую.", reading: "Ya chuiu.", ipa: "jɑ ˈtʃuju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "чую", base: "чути", reading: "chuiu" }] }
+      - { target: "Ти чуєш?", reading: "Ty chuiesh?", ipa: "tɪ ˈtʃujɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "чуєш", base: "чути", reading: "chuiesh" }] }
+  - id: "uk-1656"
+    target: "казати"
+    reading: "kazaty"
+    ipa: "kɑˈzɑtɪ"
+    phonetic: "[kɐˈz̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я кажу це.", reading: "Ya kazhu tse.", ipa: "jɑ ˈkɑʒu tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "кажу", base: "казати", reading: "kazhu" }, { word: "це", base: "це", reading: "tse" }] }
+      - { target: "Що ти кажеш?", reading: "Shcho ty kazhesh?", ipa: "ʃtʃɔ tɪ ˈkɑʒɛʃ", bases: [{ word: "Що", base: "що", reading: "shcho" }, { word: "ти", base: "ти", reading: "ty" }, { word: "кажеш", base: "казати", reading: "kazhesh" }] }
+  - id: "uk-1657"
+    target: "знати"
+    reading: "znaty"
+    ipa: "ˈznɑtɪ"
+    phonetic: "[ˈz̪n̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я знаю.", reading: "Ya znaiu.", ipa: "jɑ ˈznɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "знаю", base: "знати", reading: "znaiu" }] }
+  - id: "uk-1658"
+    target: "думати"
+    reading: "dumaty"
+    ipa: "ˈdumɑtɪ"
+    phonetic: "[ˈd̪umɐt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я думаю.", reading: "Ya dumaiu.", ipa: "jɑ ˈdumɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "думаю", base: "думати", reading: "dumaiu" }] }
+  - id: "uk-1659"
+    target: "ходити"
+    reading: "khodyty"
+    ipa: "xɔˈdɪtɪ"
+    phonetic: "[xoˈd̪ɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я ходжу тут.", reading: "Ya khodzhu tut.", ipa: "jɑ ˈxɔdʒu tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "ходжу", base: "ходити", reading: "khodzhu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1660"
+    target: "їздити"
+    reading: "yizdyty"
+    ipa: "ˈjizdɪtɪ"
+    phonetic: "[ˈjiz̪d̪et̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я їжджу тут.", reading: "Ya yizhdzhu tut.", ipa: "jɑ ˈjiʒdʒu tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "їжджу", base: "їздити", reading: "yizhdzhu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1661"
+    target: "стояти"
+    reading: "stoiaty"
+    ipa: "stɔˈjɑtɪ"
+    phonetic: "[s̪t̪oˈjɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я стою тут.", reading: "Ya stoiu tut.", ipa: "jɑ stɔˈju tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "стою", base: "стояти", reading: "stoiu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1662"
+    target: "мати"
+    reading: "maty"
+    ipa: "ˈmɑtɪ"
+    phonetic: "[ˈmɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я маю тут брата.", reading: "Ya maiu tut brata.", ipa: "jɑ ˈmɑju tut ˈbrɑtɑ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "маю", base: "мати", reading: "maiu" }, { word: "тут", base: "тут", reading: "tut" }, { word: "брата", base: "брат", reading: "brata" }] }
+  - id: "uk-1663"
+    target: "робити"
+    reading: "robyty"
+    ipa: "rɔˈbɪtɪ"
+    phonetic: "[ɾoˈbɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Що ти робиш?", reading: "Shcho ty robysh?", ipa: "ʃtʃɔ tɪ ˈrɔbɪʃ", bases: [{ word: "Що", base: "що", reading: "shcho" }, { word: "ти", base: "ти", reading: "ty" }, { word: "робиш", base: "робити", reading: "robysh" }] }
+      - { target: "Я роблю це.", reading: "Ya robliu tse.", ipa: "jɑ rɔbˈlʲu tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "роблю", base: "робити", reading: "robliu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1664"
+    target: "їхати"
+    reading: "yikhaty"
+    ipa: "ˈjixɑtɪ"
+    phonetic: "[ˈjixɐt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я їду додому.", reading: "Ya yidu dodomu.", ipa: "jɑ ˈjidu dɔˈdɔmu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "їду", base: "їхати", reading: "yidu" }, { word: "додому", base: "додому", reading: "dodomu" }] }
+  - id: "uk-1665"
+    target: "дивитися"
+    reading: "dyvytysia"
+    ipa: "dɪˈʋɪtɪsʲɑ"
+    phonetic: "[d̪eˈʋɪ̞t̪es̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я дивлюся.", reading: "Ya dyvliusia.", ipa: "jɑ dɪʋˈlʲusʲɑ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "дивлюся", base: "дивитися", reading: "dyvliusia" }] }
+      - { target: "Ти дивишся?", reading: "Ty dyvyshsia?", ipa: "tɪ dɪˈʋɪʃsʲɑ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "дивишся", base: "дивитися", reading: "dyvyshsia" }] }
+  - id: "uk-1666"
+    target: "слухати"
+    reading: "slukhaty"
+    ipa: "ˈsluxɑtɪ"
+    phonetic: "[ˈs̪ɫuxɐt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я слухаю.", reading: "Ya slukhaiu.", ipa: "jɑ ˈsluxɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "слухаю", base: "слухати", reading: "slukhaiu" }] }
+  - id: "uk-1667"
+    target: "читати"
+    reading: "chytaty"
+    ipa: "tʃɪˈtɑtɪ"
+    phonetic: "[tʃeˈt̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я читаю.", reading: "Ya chytaiu.", ipa: "jɑ tʃɪˈtɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "читаю", base: "читати", reading: "chytaiu" }] }
+  - id: "uk-1668"
+    target: "писати"
+    reading: "pysaty"
+    ipa: "pɪˈsɑtɪ"
+    phonetic: "[peˈs̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я пишу.", reading: "Ya pyshu.", ipa: "jɑ pɪˈʃu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "пишу", base: "писати", reading: "pyshu" }] }
+      - { target: "Ти пишеш?", reading: "Ty pyshesh?", ipa: "tɪ ˈpɪʃɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "пишеш", base: "писати", reading: "pyshesh" }] }
+  - id: "uk-1669"
+    target: "розуміти"
+    reading: "rozumity"
+    ipa: "rɔzuˈmitɪ"
+    phonetic: "[ɾoz̪ʊˈmit̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я розумію.", reading: "Ya rozumiiu.", ipa: "jɑ rɔzuˈmiju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "розумію", base: "розуміти", reading: "rozumiiu" }] }
+  - id: "uk-1670"
+    target: "хотіти"
+    reading: "khotity"
+    ipa: "xɔˈtʲitɪ"
+    phonetic: "[xoˈtʲit̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я хочу.", reading: "Ya khochu.", ipa: "jɑ ˈxɔtʃu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "хочу", base: "хотіти", reading: "khochu" }] }
+      - { target: "Ти хочеш?", reading: "Ty khochesh?", ipa: "tɪ ˈxɔtʃɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "хочеш", base: "хотіти", reading: "khochesh" }] }
+  - id: "uk-1671"
+    target: "могти"
+    reading: "mohty"
+    ipa: "mɔɦˈtɪ"
+    phonetic: "[moɦˈt̪ɪ̞]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я можу.", reading: "Ya mozhu.", ipa: "jɑ ˈmɔʒu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "можу", base: "могти", reading: "mozhu" }] }
+      - { target: "Я не можу.", reading: "Ya ne mozhu.", ipa: "jɑ nɛ ˈmɔʒu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "не", base: "не", reading: "ne" }, { word: "можу", base: "могти", reading: "mozhu" }] }
+  - id: "uk-1672"
+    target: "давати"
+    reading: "davaty"
+    ipa: "dɑˈʋɑtɪ"
+    phonetic: "[d̪ɐˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я даю це.", reading: "Ya daiu tse.", ipa: "jɑ dɑˈju tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "даю", base: "давати", reading: "daiu" }, { word: "це", base: "це", reading: "tse" }] }
+      - { target: "Ти даєш?", reading: "Ty daiesh?", ipa: "tɪ dɑˈjɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "даєш", base: "давати", reading: "daiesh" }] }
+  - id: "uk-1673"
+    target: "брати"
+    reading: "braty"
+    ipa: "ˈbrɑtɪ"
+    phonetic: "[ˈbɾɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я беру це.", reading: "Ya beru tse.", ipa: "jɑ bɛˈru tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "беру", base: "брати", reading: "beru" }, { word: "це", base: "це", reading: "tse" }] }
+      - { target: "Ти береш?", reading: "Ty beresh?", ipa: "tɪ ˈbɛrɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "береш", base: "брати", reading: "beresh" }] }
+  - id: "uk-1674"
+    target: "купувати"
+    reading: "kupuvaty"
+    ipa: "kupuˈʋɑtɪ"
+    phonetic: "[kʊpʊˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я купую це.", reading: "Ya kupuiu tse.", ipa: "jɑ kuˈpuju tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "купую", base: "купувати", reading: "kupuiu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1675"
+    target: "гуляти"
+    reading: "huliaty"
+    ipa: "ɦuˈlʲɑtɪ"
+    phonetic: "[ɦʊˈlʲɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я гуляю тут.", reading: "Ya huliaiu tut.", ipa: "jɑ ɦuˈlʲɑju tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "гуляю", base: "гуляти", reading: "huliaiu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1676"
+    target: "відкривати"
+    reading: "vidkryvaty"
+    ipa: "ʋidkrɪˈʋɑtɪ"
+    phonetic: "[ʋid̪kɾeˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я відкриваю це.", reading: "Ya vidkryvaiu tse.", ipa: "jɑ ʋidkrɪˈʋɑju tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "відкриваю", base: "відкривати", reading: "vidkryvaiu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1677"
+    target: "закривати"
+    reading: "zakryvaty"
+    ipa: "zɑkrɪˈʋɑtɪ"
+    phonetic: "[z̪ɐkɾeˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я закриваю це.", reading: "Ya zakryvaiu tse.", ipa: "jɑ zɑkrɪˈʋɑju tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "закриваю", base: "закривати", reading: "zakryvaiu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1678"
+    target: "починати"
+    reading: "pochynaty"
+    ipa: "pɔtʃɪˈnɑtɪ"
+    phonetic: "[potʃeˈn̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я починаю.", reading: "Ya pochynaiu.", ipa: "jɑ pɔtʃɪˈnɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "починаю", base: "починати", reading: "pochynaiu" }] }
+  - id: "uk-1679"
+    target: "закінчувати"
+    reading: "zakinchuvaty"
+    ipa: "zɑˈkʲintʃuʋɑtɪ"
+    phonetic: "[z̪ɐˈkʲin̪tʃʊʋɐt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я закінчую.", reading: "Ya zakinchuiu.", ipa: "jɑ zɑˈkʲintʃuju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "закінчую", base: "закінчувати", reading: "zakinchuiu" }] }
+  - id: "uk-1680"
+    target: "питати"
+    reading: "pytaty"
+    ipa: "pɪˈtɑtɪ"
+    phonetic: "[peˈt̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я питаю.", reading: "Ya pytaiu.", ipa: "jɑ pɪˈtɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "питаю", base: "питати", reading: "pytaiu" }] }
+      - { target: "Ти питаєш?", reading: "Ty pytaiesh?", ipa: "tɪ pɪˈtɑjɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "питаєш", base: "питати", reading: "pytaiesh" }] }
+  - id: "uk-1681"
+    target: "відповідати"
+    reading: "vidpovidaty"
+    ipa: "ʋidpɔʋiˈdɑtɪ"
+    phonetic: "[ʋid̪poʋiˈd̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я відповідаю.", reading: "Ya vidpovidaiu.", ipa: "jɑ ʋidpɔʋiˈdɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "відповідаю", base: "відповідати", reading: "vidpovidaiu" }] }
+  - id: "uk-1682"
+    target: "чекати"
+    reading: "chekaty"
+    ipa: "tʃɛˈkɑtɪ"
+    phonetic: "[tʃeˈkɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я чекаю тут.", reading: "Ya chekaiu tut.", ipa: "jɑ tʃɛˈkɑju tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "чекаю", base: "чекати", reading: "chekaiu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1683"
+    target: "шукати"
+    reading: "shukaty"
+    ipa: "ʃuˈkɑtɪ"
+    phonetic: "[ʃʊˈkɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я шукаю це.", reading: "Ya shukaiu tse.", ipa: "jɑ ʃuˈkɑju tsɛ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "шукаю", base: "шукати", reading: "shukaiu" }, { word: "це", base: "це", reading: "tse" }] }
+  - id: "uk-1684"
+    target: "приходити"
+    reading: "prykhodyty"
+    ipa: "prɪˈxɔdɪtɪ"
+    phonetic: "[pɾeˈxɔd̪et̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я приходжу.", reading: "Ya prykhodzhu.", ipa: "jɑ prɪˈxɔdʒu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "приходжу", base: "приходити", reading: "prykhodzhu" }] }
+  - id: "uk-1685"
+    target: "сидіти"
+    reading: "sydity"
+    ipa: "sɪˈdʲitɪ"
+    phonetic: "[s̪eˈd̪ʲit̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я сиджу тут.", reading: "Ya sydzhu tut.", ipa: "jɑ sɪˈdʒu tut", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "сиджу", base: "сидіти", reading: "sydzhu" }, { word: "тут", base: "тут", reading: "tut" }] }
+  - id: "uk-1686"
+    target: "лежати"
+    reading: "lezhaty"
+    ipa: "lɛˈʒɑtɪ"
+    phonetic: "[ɫeˈʒɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Він лежить.", reading: "Vin lezhyt.", ipa: "ʋin lɛˈʒɪtʲ", bases: [{ word: "Він", base: "він", reading: "vin" }, { word: "лежить", base: "лежати", reading: "lezhyt" }] }
+      - { target: "Я лежу.", reading: "Ya lezhu.", ipa: "jɑ lɛˈʒu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "лежу", base: "лежати", reading: "lezhu" }] }
+  - id: "uk-1687"
+    target: "розмовляти"
+    reading: "rozmovliaty"
+    ipa: "rɔzmɔʋˈlʲɑtɪ"
+    phonetic: "[ɾoz̪mowˈlʲɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ми розмовляємо.", reading: "My rozmovliaiemo.", ipa: "mɪ rɔzmɔʋˈlʲɑjɛmɔ", bases: [{ word: "Ми", base: "ми", reading: "my" }, { word: "розмовляємо", base: "розмовляти", reading: "rozmovliaiemo" }] }
+  - id: "uk-1688"
+    target: "мити"
+    reading: "myty"
+    ipa: "ˈmɪtɪ"
+    phonetic: "[ˈmɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ти миєш?", reading: "Ty myiesh?", ipa: "tɪ mɪˈjɛʃ", bases: [{ word: "Ти", base: "ти", reading: "ty" }, { word: "миєш", base: "мити", reading: "myiesh" }] }
+  - id: "uk-1689"
+    target: "готувати"
+    reading: "hotuvaty"
+    ipa: "ɦɔtuˈʋɑtɪ"
+    phonetic: "[ɦot̪ʊˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-1690"
+    target: "відпочивати"
+    reading: "vidpochyvaty"
+    ipa: "ʋidpɔtʃɪˈʋɑtɪ"
+    phonetic: "[ʋid̪potʃeˈʋɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я відпочиваю.", reading: "Ya vidpochyvaiu.", ipa: "jɑ ʋidpɔtʃɪˈʋɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "відпочиваю", base: "відпочивати", reading: "vidpochyvaiu" }] }
+  - id: "uk-1691"
+    target: "допомагати"
+    reading: "dopomahaty"
+    ipa: "dɔpɔmɑˈɦɑtɪ"
+    phonetic: "[d̪opomɐˈɦɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я допомагаю.", reading: "Ya dopomahaiu.", ipa: "jɑ dɔpɔmɑˈɦɑju", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "допомагаю", base: "допомагати", reading: "dopomahaiu" }] }
+  - id: "uk-1692"
+    target: "знаходити"
+    reading: "znakhodyty"
+    ipa: "znɑˈxɔdɪtɪ"
+    phonetic: "[z̪n̪ɐˈxɔd̪et̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я знаходжу.", reading: "Ya znakhodzhu.", ipa: "jɑ znɑˈxɔdʒu", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "знаходжу", base: "знаходити", reading: "znakhodzhu" }] }
+  - id: "uk-1693"
+    target: "повертатися"
+    reading: "povertatysia"
+    ipa: "pɔʋɛrˈtɑtɪsʲɑ"
+    phonetic: "[poʋeɾˈt̪ɑt̪es̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["everyday-verbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Я повертаюся.", reading: "Ya povertaiusia.", ipa: "jɑ pɔʋɛrtɑˈjusʲɑ", bases: [{ word: "Я", base: "я", reading: "ya" }, { word: "повертаюся", base: "повертатися", reading: "povertaiusia" }] }

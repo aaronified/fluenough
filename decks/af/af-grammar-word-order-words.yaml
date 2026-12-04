@@ -1,0 +1,104 @@
+schema: 1
+id: "af-grammar-word-order-words"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-0460"
+    target: "die"
+    ipa: "di"
+    phonetic: "[di]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die huis is groot.", ipa: "di ɦœis əs xruət", bases: [{ word: "Die", base: "die" }, { word: "huis", base: "huis" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+      - { target: "Die kos is goed.", ipa: "di kɔs əs xut", bases: [{ word: "Die", base: "die" }, { word: "kos", base: "kos" }, { word: "is", base: "is" }, { word: "goed", base: "goed" }] }
+  - id: "af-0461"
+    target: "'n"
+    ipa: "ə"
+    phonetic: "[ə]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek het 'n huis.", ipa: "ɛk ɦɛt ə ɦœis", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "het" }, { word: "n", base: "'n" }, { word: "huis", base: "huis" }] }
+      - { target: "Dit is 'n groot huis.", ipa: "dət əs ə xruət ɦœis", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "groot", base: "groot" }, { word: "huis", base: "huis" }] }
+  - id: "af-0462"
+    target: "en"
+    ipa: "ɛn"
+    phonetic: "[ɛn]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek en jy.", ipa: "ɛk ɛn jəi", bases: [{ word: "Ek", base: "ek" }, { word: "en", base: "en" }, { word: "jy", base: "jy" }] }
+      - { target: "Ek eet brood en kaas.", ipa: "ɛk iət bruət ɛn kɑːs", bases: [{ word: "Ek", base: "ek" }, { word: "eet", base: "eet" }, { word: "brood", base: "brood" }, { word: "en", base: "en" }, { word: "kaas", base: "kaas" }] }
+  - id: "af-0463"
+    target: "maar"
+    ipa: "mɑːr"
+    phonetic: "[mɑːr]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek werk, maar hy slaap.", ipa: "ɛk vɛrk mɑːr ɦəi slɑːp", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "maar", base: "maar" }, { word: "hy", base: "hy" }, { word: "slaap", base: "slaap" }] }
+      - { target: "Dit is klein, maar goed.", ipa: "dət əs kləin mɑːr xut", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "klein", base: "klein" }, { word: "maar", base: "maar" }, { word: "goed", base: "goed" }] }
+  - id: "af-0464"
+    target: "is"
+    ipa: "əs"
+    phonetic: "[əs]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["grammar", "verb"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hy is hier.", ipa: "ɦəi əs ɦir", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "hier", base: "hier" }] }
+      - { target: "Ons is groot.", ipa: "ɔns əs xruət", bases: [{ word: "Ons", base: "ons" }, { word: "is", base: "is" }, { word: "groot", base: "groot" }] }
+  - id: "af-0465"
+    target: "het"
+    ipa: "ɦɛt"
+    phonetic: "[ɦɛt]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["grammar", "verb"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek het 'n huis.", ipa: "ɛk ɦɛt ə ɦœis", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "het" }, { word: "n", base: "'n" }, { word: "huis", base: "huis" }] }
+      - { target: "Hy het brood gekoop.", ipa: "ɦəi ɦɛt bruət xəˈkuəp", bases: [{ word: "Hy", base: "hy" }, { word: "het", base: "het" }, { word: "brood", base: "brood" }, { word: "gekoop", base: "koop" }] }
+  - id: "af-0466"
+    target: "dat"
+    ipa: "dat"
+    phonetic: "[dat]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek weet dat hy hier is.", ipa: "ɛk viət dat ɦəi ɦir əs", bases: [{ word: "Ek", base: "ek" }, { word: "weet", base: "weet" }, { word: "dat", base: "dat" }, { word: "hy", base: "hy" }, { word: "hier", base: "hier" }, { word: "is", base: "is" }] }
+      - { target: "Ek dink dat hy kom.", ipa: "ɛk dəŋk dat ɦəi kɔm", bases: [{ word: "Ek", base: "ek" }, { word: "dink", base: "dink" }, { word: "dat", base: "dat" }, { word: "hy", base: "hy" }, { word: "kom", base: "kom" }] }
+  - id: "af-0467"
+    target: "omdat"
+    ipa: "ɔmˈdat"
+    phonetic: "[ɔmˈdat]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hy slaap, omdat dit nag is.", ipa: "ɦəi slɑːp ɔmˈdat dət nax əs", bases: [{ word: "Hy", base: "hy" }, { word: "slaap", base: "slaap" }, { word: "omdat", base: "omdat" }, { word: "dit", base: "dit" }, { word: "nag", base: "nag" }, { word: "is", base: "is" }] }
+      - { target: "Ek bly tuis, omdat dit koud is.", ipa: "ɛk bləi tœis ɔmˈdat dət kœut əs", bases: [{ word: "Ek", base: "ek" }, { word: "bly", base: "bly" }, { word: "tuis", base: "tuis" }, { word: "omdat", base: "omdat" }, { word: "dit", base: "dit" }, { word: "koud", base: "koud" }, { word: "is", base: "is" }] }

@@ -1,0 +1,167 @@
+schema: 1
+id: "uk-directions"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2490"
+    target: "ліворуч"
+    reading: "livoruch"
+    ipa: "lʲiˈʋɔrutʃ"
+    phonetic: "[lʲiˈʋɔɾʊtʃ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2491"
+    target: "праворуч"
+    reading: "pravoruch"
+    ipa: "prɑˈʋɔrutʃ"
+    phonetic: "[pɾɐˈʋɔɾʊtʃ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2492"
+    target: "прямо"
+    reading: "priamo"
+    ipa: "ˈprʲɑmɔ"
+    phonetic: "[ˈpɾʲɑmo]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2493"
+    target: "поворот"
+    reading: "povorot"
+    ipa: "pɔʋɔˈrɔt"
+    phonetic: "[poʋoˈɾɔt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це поворот.", reading: "Tse povorot.", ipa: "tsɛ pɔʋɔˈrɔt", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "поворот", base: "поворот", reading: "povorot" }] }
+  - id: "uk-2494"
+    target: "перехрестя"
+    reading: "perekhrestia"
+    ipa: "pɛrɛxˈrɛsʲtʲɑ"
+    phonetic: "[peɾexˈɾɛs̪ʲtʲɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це перехрестя.", reading: "Tse perekhrestia.", ipa: "tsɛ pɛrɛxˈrɛsʲtʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "перехрестя", base: "перехрестя", reading: "perekhrestia" }] }
+  - id: "uk-2495"
+    target: "вулиця"
+    reading: "vulytsia"
+    ipa: "ˈʋulɪtsʲɑ"
+    phonetic: "[ˈʋuɫet̪s̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це вулиця.", reading: "Tse vulytsia.", ipa: "tsɛ ˈʋulɪtsʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "вулиця", base: "вулиця", reading: "vulytsia" }] }
+  - id: "uk-2496"
+    target: "дорога"
+    reading: "doroha"
+    ipa: "dɔˈrɔɦɑ"
+    phonetic: "[d̪oˈɾɔɦɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це дорога.", reading: "Tse doroha.", ipa: "tsɛ dɔˈrɔɦɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "дорога", base: "дорога", reading: "doroha" }] }
+  - id: "uk-2497"
+    target: "міст"
+    reading: "mist"
+    ipa: "mist"
+    phonetic: "[mis̪t̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це міст.", reading: "Tse mist.", ipa: "tsɛ mist", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "міст", base: "міст", reading: "mist" }] }
+  - id: "uk-2498"
+    target: "північ"
+    reading: "pivnich"
+    ipa: "ˈpiʋnʲitʃ"
+    phonetic: "[ˈpiwn̪ʲitʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це північ.", reading: "Tse pivnich.", ipa: "tsɛ ˈpiʋnʲitʃ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "північ", base: "північ", reading: "pivnich" }] }
+  - id: "uk-2499"
+    target: "південь"
+    reading: "pivden"
+    ipa: "ˈpiʋdɛnʲ"
+    phonetic: "[ˈpiwd̪en̪ʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це південь.", reading: "Tse pivden.", ipa: "tsɛ ˈpiʋdɛnʲ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "південь", base: "південь", reading: "pivden" }] }
+  - id: "uk-2500"
+    target: "схід"
+    reading: "skhid"
+    ipa: "sxʲid"
+    phonetic: "[s̪xʲid̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це схід.", reading: "Tse skhid.", ipa: "tsɛ sxʲid", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "схід", base: "схід", reading: "skhid" }] }
+  - id: "uk-2501"
+    target: "захід"
+    reading: "zakhid"
+    ipa: "ˈzɑxʲid"
+    phonetic: "[ˈz̪ɑxʲid̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це захід.", reading: "Tse zakhid.", ipa: "tsɛ ˈzɑxʲid", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "захід", base: "захід", reading: "zakhid" }] }
+  - id: "uk-2502"
+    target: "повертати"
+    reading: "povertaty"
+    ipa: "pɔʋɛrˈtɑtɪ"
+    phonetic: "[poʋeɾˈt̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

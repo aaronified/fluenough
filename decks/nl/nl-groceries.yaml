@@ -1,0 +1,273 @@
+schema: 1
+id: "nl-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2800"
+    target: "supermarkt"
+    ipa: "ˈsypərmɑrkt"
+    phonetic: "[ˈsypərmɑrkt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "supermarkten" }]
+    examples:
+      - { target: "De supermarkt is groot.", ipa: "də ˈsypərmɑrkt ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "supermarkt", base: "supermarkt" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik koop brood in de supermarkt.", ipa: "ɪk koːp broːt ɪn də ˈsypərmɑrkt", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "brood", base: "brood" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "supermarkt", base: "supermarkt" }] }
+  - id: "nl-2801"
+    target: "winkelwagen"
+    ipa: "ˈʋɪŋkəlʋaːɣən"
+    phonetic: "[ˈʋɪŋkəlˤʋaːɣən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winkelwagens" }]
+    examples:
+      - { target: "De winkelwagen is zwaar.", ipa: "də ˈʋɪŋkəlʋaːɣən ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "winkelwagen", base: "winkelwagen" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik duw de winkelwagen.", ipa: "ɪk dyu də ˈʋɪŋkəlʋaːɣən", bases: [{ word: "Ik", base: "ik" }, { word: "duw", base: "duwen" }, { word: "de", base: "de" }, { word: "winkelwagen", base: "winkelwagen" }] }
+  - id: "nl-2802"
+    target: "kassa"
+    ipa: "ˈkɑsaː"
+    phonetic: "[ˈkɑsaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kassa's" }]
+    examples:
+      - { target: "De kassa is druk.", ipa: "də ˈkɑsaː ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "kassa", base: "kassa" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+      - { target: "Ik betaal bij de kassa.", ipa: "ɪk bəˈtaːl bɛi də ˈkɑsaː", bases: [{ word: "Ik", base: "ik" }, { word: "betaal", base: "betalen" }, { word: "bij", base: "bij" }, { word: "de", base: "de" }, { word: "kassa", base: "kassa" }] }
+  - id: "nl-2803"
+    target: "tas"
+    ipa: "tɑs"
+    phonetic: "[tɑs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tassen" }]
+    examples:
+      - { target: "De tas is zwaar.", ipa: "də tɑs ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "tas", base: "tas" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik heb een tas met brood.", ipa: "ɪk ɦɛp ən tɑs mɛt broːt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "tas", base: "tas" }, { word: "met", base: "met" }, { word: "brood", base: "brood" }] }
+  - id: "nl-2804"
+    target: "zak"
+    ipa: "zɑk"
+    phonetic: "[zɑk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zakken" }]
+    examples:
+      - { target: "De zak is leeg.", ipa: "də zɑk ɪs leːx", bases: [{ word: "De", base: "de" }, { word: "zak", base: "zak" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
+      - { target: "Ik koop een zak rijst.", ipa: "ɪk koːp ən zɑk rɛist", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "zak", base: "zak" }, { word: "rijst", base: "rijst" }] }
+  - id: "nl-2805"
+    target: "pak"
+    ipa: "pɑk"
+    phonetic: "[pɑk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pakken" }]
+    examples:
+      - { target: "Het pak is klein.", ipa: "ɦɛt pɑk ɪs klɛin", bases: [{ word: "Het", base: "het" }, { word: "pak", base: "pak" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik koop een pak melk.", ipa: "ɪk koːp ən pɑk mɛlk", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "pak", base: "pak" }, { word: "melk", base: "melk" }] }
+  - id: "nl-2806"
+    target: "blik"
+    ipa: "blɪk"
+    phonetic: "[blɪk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "blikken" }]
+    examples:
+      - { target: "Het blik is leeg.", ipa: "ɦɛt blɪk ɪs leːx", bases: [{ word: "Het", base: "het" }, { word: "blik", base: "blik" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
+      - { target: "Ik koop een blik soep.", ipa: "ɪk koːp ən blɪk sup", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "blik", base: "blik" }, { word: "soep", base: "soep" }] }
+  - id: "nl-2807"
+    target: "boodschap"
+    ipa: "ˈboːtsxɑp"
+    phonetic: "[ˈboʊtsxɑp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boodschappen" }]
+    examples:
+      - { target: "De boodschappen zijn zwaar.", ipa: "də ˈboːtsxɑpən zɛin zʋaːr", bases: [{ word: "De", base: "de" }, { word: "boodschappen", base: "boodschap" }, { word: "zijn", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik doe boodschappen.", ipa: "ɪk du ˈboːtsxɑpən", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "boodschappen", base: "boodschap" }] }
+  - id: "nl-2808"
+    target: "prijs"
+    ipa: "prɛis"
+    phonetic: "[prɛɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "prijzen" }]
+    examples:
+      - { target: "De prijs is hoog.", ipa: "də prɛis ɪs ɦoːx", bases: [{ word: "De", base: "de" }, { word: "prijs", base: "prijs" }, { word: "is", base: "zijn" }, { word: "hoog", base: "hoog" }] }
+      - { target: "De prijs is goed.", ipa: "də prɛis ɪs ɣut", bases: [{ word: "De", base: "de" }, { word: "prijs", base: "prijs" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }
+  - id: "nl-2809"
+    target: "korting"
+    ipa: "ˈkɔrtɪŋ"
+    phonetic: "[ˈkɔrtɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kortingen" }]
+    examples:
+      - { target: "De korting is groot.", ipa: "də ˈkɔrtɪŋ ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "korting", base: "korting" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Er is korting op de melk.", ipa: "ɛr ɪs ˈkɔrtɪŋ ɔp də mɛlk", bases: [{ word: "Er", base: "er" }, { word: "is", base: "zijn" }, { word: "korting", base: "korting" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "melk", base: "melk" }] }
+  - id: "nl-2810"
+    target: "cent"
+    ipa: "sɛnt"
+    phonetic: "[sɛnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "centen" }]
+    examples:
+      - { target: "Een cent is klein.", ipa: "ən sɛnt ɪs klɛin", bases: [{ word: "Een", base: "een" }, { word: "cent", base: "cent" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik heb geen cent.", ipa: "ɪk ɦɛp ɣeːn sɛnt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "cent", base: "cent" }] }
+  - id: "nl-2811"
+    target: "bon"
+    ipa: "bɔn"
+    phonetic: "[bɔn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bonnen" }]
+    examples:
+      - { target: "De bon is klein.", ipa: "də bɔn ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "bon", base: "bon" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik krijg een bon.", ipa: "ɪk krɛix ən bɔn", bases: [{ word: "Ik", base: "ik" }, { word: "krijg", base: "krijgen" }, { word: "een", base: "een" }, { word: "bon", base: "bon" }] }
+  - id: "nl-2812"
+    target: "pinnen"
+    ipa: "ˈpɪnən"
+    phonetic: "[ˈpɪnən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik pin met de pinpas.", ipa: "ɪk pɪn mɛt də ˈpɪnpɑs", bases: [{ word: "Ik", base: "ik" }, { word: "pin", base: "pinnen" }, { word: "met", base: "met" }, { word: "de", base: "de" }, { word: "pinpas", base: "pinpas" }] }
+      - { target: "Mijn zus pint de boodschappen.", ipa: "mɛin zʏs pɪnt də ˈboːtsxɑpən", bases: [{ word: "Mijn", base: "mijn" }, { word: "zus", base: "zus" }, { word: "pint", base: "pinnen" }, { word: "de", base: "de" }, { word: "boodschappen", base: "boodschap" }] }
+  - id: "nl-2813"
+    target: "pinpas"
+    ipa: "ˈpɪnpɑs"
+    phonetic: "[ˈpɪmpɑs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pinpassen" }]
+    examples:
+      - { target: "De pinpas is klein.", ipa: "də ˈpɪnpɑs ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "pinpas", base: "pinpas" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik betaal met de pinpas.", ipa: "ɪk bəˈtaːl mɛt də ˈpɪnpɑs", bases: [{ word: "Ik", base: "ik" }, { word: "betaal", base: "betalen" }, { word: "met", base: "met" }, { word: "de", base: "de" }, { word: "pinpas", base: "pinpas" }] }
+  - id: "nl-2814"
+    target: "geld"
+    ipa: "ɣɛlt"
+    phonetic: "[ɣɛlˤt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb geen geld.", ipa: "ɪk ɦɛp ɣeːn ɣɛlt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "geen", base: "geen" }, { word: "geld", base: "geld" }] }
+      - { target: "Het geld is van mijn zoon.", ipa: "ɦɛt ɣɛlt ɪs vɑn mɛin zoːn", bases: [{ word: "Het", base: "het" }, { word: "geld", base: "geld" }, { word: "is", base: "zijn" }, { word: "van", base: "van" }, { word: "mijn", base: "mijn" }, { word: "zoon", base: "zoon" }] }
+  - id: "nl-2815"
+    target: "munt"
+    ipa: "mʏnt"
+    phonetic: "[mʏnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "munten" }]
+    examples:
+      - { target: "De munt is klein.", ipa: "də mʏnt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "munt", base: "munt" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik heb een munt.", ipa: "ɪk ɦɛp ən mʏnt", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "munt", base: "munt" }] }
+  - id: "nl-2816"
+    target: "portemonnee"
+    ipa: "pɔrtəmɔˈneː"
+    phonetic: "[pɔrtəmɔˈneɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "portemonnees" }]
+    examples:
+      - { target: "De portemonnee is zwaar.", ipa: "də pɔrtəmɔˈneː ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "portemonnee", base: "portemonnee" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Mijn geld is in mijn portemonnee.", ipa: "mɛin ɣɛlt ɪs ɪn mɛin pɔrtəmɔˈneː", bases: [{ word: "Mijn", base: "mijn" }, { word: "geld", base: "geld" }, { word: "is", base: "zijn" }, { word: "in", base: "in" }, { word: "portemonnee", base: "portemonnee" }] }
+  - id: "nl-2817"
+    target: "verpakking"
+    ipa: "vərˈpɑkɪŋ"
+    phonetic: "[vərˈpɑkɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verpakkingen" }]
+    examples:
+      - { target: "De verpakking is groot.", ipa: "də vərˈpɑkɪŋ ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "verpakking", base: "verpakking" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik eet de verpakking niet.", ipa: "ɪk eːt də vərˈpɑkɪŋ nit", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "de", base: "de" }, { word: "verpakking", base: "verpakking" }, { word: "niet", base: "niet" }] }
+  - id: "nl-2818"
+    target: "winkelmand"
+    ipa: "ˈʋɪŋkəlmɑnt"
+    phonetic: "[ˈʋɪŋkəlˤmɑnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winkelmanden" }]
+    examples:
+      - { target: "De winkelmand is zwaar.", ipa: "də ˈʋɪŋkəlmɑnt ɪs zʋaːr", bases: [{ word: "De", base: "de" }, { word: "winkelmand", base: "winkelmand" }, { word: "is", base: "zijn" }, { word: "zwaar", base: "zwaar" }] }
+      - { target: "Ik leg het brood in de winkelmand.", ipa: "ɪk lɛx ɦɛt broːt ɪn də ˈʋɪŋkəlmɑnt", bases: [{ word: "Ik", base: "ik" }, { word: "leg", base: "leggen" }, { word: "het", base: "het" }, { word: "brood", base: "brood" }, { word: "in", base: "in" }, { word: "de", base: "de" }, { word: "winkelmand", base: "winkelmand" }] }

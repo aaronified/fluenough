@@ -1,0 +1,162 @@
+schema: 1
+id: "af-en-grammar-word-order-sentences"
+kind: "layer"
+core: "af-grammar-word-order-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order in sentences"
+description: "Twenty short sentences that show the order of a main clause, a question, the past and a clause after dat or omdat. Some are Wikipedia examples; the rest are written from its rules. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "af-4100":
+    native: "We drink coffee."
+    notes:
+      "n1": "Subject, verb, object: ons (subject), drink (verb), koffie (object). The verb is second, as in a main clause generally. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "wyn means 'wine'; it does not fit this sentence." }
+      "c2": { why: "tee means 'tea'; it does not fit this sentence." }
+  "af-4101":
+    native: "She reads the question."
+    notes:
+      "n1": "Subject, verb, object again; the verb lees is in second place. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "skryf means 'to write'; it does not fit this sentence." }
+      "c2": { why: "sien means 'to see'; it does not fit this sentence." }
+  "af-4102":
+    native: "Today I work."
+    notes:
+      "n1": "Vandag comes first, so the verb werk still stands second and the subject ek moves behind it. Source: Wikipedia, Afrikaans grammar: the verb is in second position in main clauses."
+    confusables:
+      "c1": { why: "gister means 'yesterday'; it does not fit this sentence." }
+      "c2": { why: "môre means 'tomorrow'; it does not fit this sentence." }
+  "af-4103":
+    native: "Then he sleeps."
+    notes:
+      "n1": "After the time word dan the verb is second and the subject follows it: dan slaap hy, not dan hy slaap. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "nou means 'now'; it does not fit this sentence." }
+      "c2": { why: "soms means 'sometimes'; it does not fit this sentence." }
+  "af-4104":
+    native: "Tomorrow we work."
+    notes:
+      "n1": "The present can speak of tomorrow (Wikipedia: Ons skryf môre toets). With môre first, werk is second and ons follows. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "gister means 'yesterday'; it does not fit this sentence." }
+      "c2": { why: "vandag means 'today'; it does not fit this sentence." }
+  "af-4105":
+    native: "Do you eat cheese?"
+    notes:
+      "n1": "A yes-or-no question starts with the verb: Eet jy kaas?, as in Wikipedia's Sal jy my help? Afrikaans has no word for do here. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "vis means 'fish'; it does not fit this sentence." }
+      "c2": { why: "brood means 'bread'; it does not fit this sentence." }
+  "af-4106":
+    native: "Where are you?"
+    notes:
+      "n1": "A question word comes first and the verb second. This is Wikipedia's own example. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "hoe means 'how'; it does not fit this sentence." }
+      "c2": { why: "wie means 'who; whom'; it does not fit this sentence." }
+  "af-4107":
+    native: "What is she doing?"
+    notes:
+      "n1": "Wat comes first, then the verb doen, then the subject sy. This is Wikipedia's own example. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "waar means 'where'; it does not fit this sentence." }
+      "c2": { why: "wanneer means 'when'; it does not fit this sentence." }
+  "af-4108":
+    native: "Who is there?"
+    notes:
+      "n1": "Question word first, verb second. This is Wikipedia's own example. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "hier means 'here'; it does not fit this sentence." }
+      "c2": { why: "hoe means 'how'; it does not fit this sentence." }
+  "af-4109":
+    native: "I broke it."
+    notes:
+      "n1": "The past has het in second place and the ge- word at the end: gebreek is ge- plus breek. This is Wikipedia's own example; it can mean I broke it or I have broken it. Source: Wikipedia, Afrikaans grammar."
+    bases:
+      "gebreek": "broken"
+    confusables:
+      "c1": { why: "maak means 'to make'; it does not fit this sentence." }
+      "c2": { why: "bring means 'to bring; to take (somewhere)'; it does not fit this sentence." }
+  "af-4110":
+    native: "I have done my work."
+    notes:
+      "n1": "Het in second place, gedoen (ge- plus doen) at the end: the object my werk stands between them. This is Wikipedia's own example. Source: Wikipedia, Afrikaans grammar."
+    bases:
+      "gedoen": "done"
+    confusables:
+      "c1": { why: "jou means 'your; you'; it does not fit this sentence." }
+      "c2": { why: "sy means 'she'; it does not fit this sentence." }
+  "af-4111":
+    native: "He bought a house."
+    notes:
+      "n1": "Het second, gekoop (ge- plus koop) last. This is Wikipedia's own example. Source: Wikipedia, Afrikaans grammar."
+    bases:
+      "gekoop": "bought"
+    confusables:
+      "c1": { why: "kantoor means 'office'; it does not fit this sentence." }
+      "c2": { why: "winkel means 'shop'; it does not fit this sentence." }
+  "af-4112":
+    native: "We drank water."
+    notes:
+      "n1": "Het stays second and gedrink (ge- plus drink) goes to the end of the sentence. The verb group is split around the object. Source: Wikipedia, Afrikaans grammar."
+    bases:
+      "gedrink": "drunk"
+    confusables:
+      "c1": { why: "melk means 'milk'; it does not fit this sentence." }
+      "c2": { why: "tee means 'tea'; it does not fit this sentence." }
+  "af-4113":
+    native: "Yesterday I bought bread."
+    notes:
+      "n1": "Gister comes first, so het stays second, then the subject ek, then the object, and gekoop at the end. Source: Wikipedia, Afrikaans grammar."
+    bases:
+      "gekoop": "bought"
+    confusables:
+      "c1": { why: "vandag means 'today'; it does not fit this sentence." }
+      "c2": { why: "kaas means 'cheese'; it does not fit this sentence." }
+  "af-4114":
+    native: "I know that he lives here."
+    notes:
+      "n1": "After dat the verb goes to the end of its clause: dat hy hier bly. Compare Wikipedia's Ek weet dat hy siek is. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "daar means 'there'; it does not fit this sentence." }
+      "c2": { why: "nou means 'now'; it does not fit this sentence." }
+  "af-4115":
+    native: "I know that he buys bread."
+    notes:
+      "n1": "In the main clause the verb weet is second; after dat the verb koop is last: dat hy brood koop. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "kaas means 'cheese'; it does not fit this sentence." }
+      "c2": { why: "melk means 'milk'; it does not fit this sentence." }
+  "af-4116":
+    native: "I think that he is coming tomorrow."
+    notes:
+      "n1": "After dat the order is subject, other words, then the verb: dat hy môre kom. The time word môre stands before the verb. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "gister means 'yesterday'; it does not fit this sentence." }
+      "c2": { why: "vandag means 'today'; it does not fit this sentence." }
+  "af-4117":
+    native: "I know that he bought bread."
+    notes:
+      "n1": "In a clause after dat the verb group goes to the end, with the ge- word first and het last: gekoop het. Compare Wikipedia's Die man wat hier gebly het was ŉ Amerikaner, where gebly het also ends the clause. Source: Wikipedia, Afrikaans grammar."
+    bases:
+      "gekoop": "bought"
+    confusables:
+      "c1": { why: "kaas means 'cheese'; it does not fit this sentence." }
+      "c2": { why: "melk means 'milk'; it does not fit this sentence." }
+  "af-4118":
+    native: "He sleeps because it is night."
+    notes:
+      "n1": "After omdat the verb goes to the end of its clause: omdat dit nag is. Compare Wikipedia's Sy rus, omdat sy moeg is. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "dag means 'day'; it does not fit this sentence." }
+      "c2": { why: "aand means 'evening'; it does not fit this sentence." }
+  "af-4119":
+    native: "I work, but he sleeps."
+    notes:
+      "n1": "After maar each clause keeps its own order, with the verb second: Wikipedia's Hy is in die hospitaal, maar hy eet nie follows the same pattern. Source: Wikipedia, Afrikaans grammar."
+    confusables:
+      "c1": { why: "speel means 'to play'; it does not fit this sentence." }
+      "c2": { why: "drink means 'to drink'; it does not fit this sentence." }

@@ -1,0 +1,31 @@
+schema: 1
+id: "uk-en-grammar-present-tense"
+kind: "layer"
+core: "uk-grammar-present-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present tense"
+license: "CC-BY-SA-4.0"
+description: "Ten verbs in the present tense, one form for each person: I, you (one person), he or she, we, you (more than one person, or polite), and they. Verbs of the first conjugation end in у (u) or ю (yu), еш (esh) or єш (yesh), е (e) or є (ye), емо (emo) or ємо (yemo), ете (ete) or єте (yete), уть (ut) or ють (yut), and verbs of the second in у (u) or ю (yu), иш (ysh), ить (yt), имо (ymo), ите (yte), ать (at) or ять (yat). Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The present tense"
+  slot_name: "person"
+  slots:
+    "ya": "I (я (ya))"
+    "ty": "you, one person (ти (ty))"
+    "vin": "he, she or it (він (vin), вона (vona), воно (vono))"
+    "my": "we (ми (my))"
+    "vy": "you, more than one person or polite (ви (vy))"
+    "vony": "they (вони (vony))"
+  entries:
+    "znaty": "to know (first conjugation)"
+    "rozumity": "to understand (first conjugation)"
+    "robyty": "to do; to make (second conjugation, with an л (l) added in the я (ya) and вони (vony) forms)"
+    "pratsiuvaty": "to work (first conjugation)"
+    "chytaty": "to read (first conjugation)"
+    "hovoryty": "to speak; to say (second conjugation)"
+    "liubyty": "to like; to love (second conjugation, with an л (l) added in the я (ya) and вони (vony) forms)"
+    "khotity": "to want (first-conjugation endings on a changed stem: хоч (khoch) in every form but the infinitive)"
+    "mohty": "can; to be able (first-conjugation endings on a changed stem: мож (mozh))"
+    "zhyty": "to live (first conjugation, with the stress on the ending)"
+  notes: "A Ukrainian verb in the present tense changes its ending for each person. There are two sets of endings. The first conjugation: у (u) (or ю (yu)), еш (esh) (or єш (yesh)), е (e) (or є (ye)), емо (emo) (or ємо (yemo)), ете (ete) (or єте (yete)), уть (ut) (or ють (yut)), as in читати (chytaty) and жити (zhyty). The second conjugation: у (u) (or ю (yu)), иш (ysh), ить (yt), имо (ymo), ите (yte), ать (at) (or ять (yat)), as in говорити (hovoryty). After a vowel the first-conjugation endings begin with є (ye) or ю (yu): знаю (znaiu), знаєш (znaiesh); after a consonant they begin with у (u) or е (e): живу (zhyvu), живеш (zhyvesh). The stress can stay on the stem (знаю (znaiu)), stay on the ending (живу (zhyvu)) or move (говорю (hovoriu), говориш (hovorysh)). Some verbs change their stem: робити (robyty) and любити (liubyty) add an л (l) in the я (ya) and вони (vony) forms (роблю (robliu), люблю (liubliu)), and хотіти (khotity) and могти (mohty) have a changed stem in every present form (хочу (khochu), можу (mozhu)). Ukrainian has no word for am, is or are in the present: the verb бути (buty) is left out, as in я студент (ya student). The same form says what is happening now and what happens in general: я читаю (ya chytaiu) is I read and I am reading. The forms of він (vin) are the same for вона (vona) and воно (vono)."

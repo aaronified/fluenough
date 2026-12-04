@@ -1,0 +1,193 @@
+schema: 1
+id: "nl-questions"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-1300"
+    target: "wie"
+    ipa: "ʋi"
+    phonetic: "[ʋi]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wie is dat?", ipa: "ʋi ɪs dɑt", bases: [{ word: "Wie", base: "wie" }, { word: "is", base: "zijn" }, { word: "dat", base: "dat" }] }
+      - { target: "Wie is hier?", ipa: "ʋi ɪs ɦir", bases: [{ word: "Wie", base: "wie" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1301"
+    target: "waarom"
+    ipa: "ʋaːˈrɔm"
+    phonetic: "[ʋaːˈrɔm]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Waarom is het niet goed?", ipa: "ʋaːˈrɔm ɪs ɦɛt nit ɣut", bases: [{ word: "Waarom", base: "waarom" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "niet", base: "niet" }, { word: "goed", base: "goed" }] }
+      - { target: "Waarom praat je niet?", ipa: "ʋaːˈrɔm praːt jə nit", bases: [{ word: "Waarom", base: "waarom" }, { word: "praat", base: "praten" }, { word: "je", base: "je" }, { word: "niet", base: "niet" }] }
+  - id: "nl-1302"
+    target: "wanneer"
+    ipa: "ˈʋɑneːr"
+    phonetic: "[ˈʋɑneːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wanneer eet je?", ipa: "ˈʋɑneːr eːt jə", bases: [{ word: "Wanneer", base: "wanneer" }, { word: "eet", base: "eten" }, { word: "je", base: "je" }] }
+      - { target: "Wanneer ben je thuis?", ipa: "ˈʋɑneːr bɛn jə tœys", bases: [{ word: "Wanneer", base: "wanneer" }, { word: "ben", base: "zijn" }, { word: "je", base: "je" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1303"
+    target: "hoeveel"
+    ipa: "ɦuˈveːl"
+    phonetic: "[ɦuˈveɪlˤ]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoeveel kost dat?", ipa: "ɦuˈveːl kɔst dɑt", bases: [{ word: "Hoeveel", base: "hoeveel" }, { word: "kost", base: "kosten" }, { word: "dat", base: "dat" }] }
+      - { target: "Hoeveel water heb je?", ipa: "ɦuˈveːl ˈʋaːtər ɦɛp jə", bases: [{ word: "Hoeveel", base: "hoeveel" }, { word: "water", base: "water" }, { word: "heb", base: "hebben" }, { word: "je", base: "je" }] }
+  - id: "nl-1304"
+    target: "welk"
+    ipa: "ʋɛlk"
+    phonetic: "[ʋɛlˤk]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Welk huis is groot?", ipa: "ʋɛlk ɦœys ɪs ɣroːt", bases: [{ word: "Welk", base: "welk" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Welk water is goed?", ipa: "ʋɛlk ˈʋaːtər ɪs ɣut", bases: [{ word: "Welk", base: "welk" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1305"
+    target: "misschien"
+    ipa: "mɪˈsxin"
+    phonetic: "[mɪˈsxin]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Misschien kom ik.", ipa: "mɪˈsxin kɔm ɪk", bases: [{ word: "Misschien", base: "misschien" }, { word: "kom", base: "komen" }, { word: "ik", base: "ik" }] }
+      - { target: "Misschien is het goed.", ipa: "mɪˈsxin ɪs ɦɛt ɣut", bases: [{ word: "Misschien", base: "misschien" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1306"
+    target: "zeker"
+    ipa: "ˈzeːkər"
+    phonetic: "[ˈzeɪkər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Zeker, dank je.", ipa: "ˈzeːkər dɑŋk jə", bases: [{ word: "Zeker", base: "zeker" }, { word: "dank", base: "dank" }, { word: "je", base: "je" }] }
+      - { target: "Het is zeker goed.", ipa: "ɦɛt ɪs ˈzeːkər ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "zeker", base: "zeker" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1307"
+    target: "natuurlijk"
+    ipa: "naːˈtyrlək"
+    phonetic: "[naːˈtyrlək]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Natuurlijk, dank je.", ipa: "naːˈtyrlək dɑŋk jə", bases: [{ word: "Natuurlijk", base: "natuurlijk" }, { word: "dank", base: "dank" }, { word: "je", base: "je" }] }
+      - { target: "Natuurlijk eet ik thuis.", ipa: "naːˈtyrlək eːt ɪk tœys", bases: [{ word: "Natuurlijk", base: "natuurlijk" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1308"
+    target: "inderdaad"
+    ipa: "ɪndərˈdaːt"
+    phonetic: "[ɪndərˈdaːt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Inderdaad, het is groot.", ipa: "ɪndərˈdaːt ɦɛt ɪs ɣroːt", bases: [{ word: "Inderdaad", base: "inderdaad" }, { word: "het", base: "het" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het is inderdaad klein.", ipa: "ɦɛt ɪs ɪndərˈdaːt klɛin", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "inderdaad", base: "inderdaad" }, { word: "klein", base: "klein" }] }
+  - id: "nl-1309"
+    target: "oké"
+    ipa: "oːˈkeː"
+    phonetic: "[oːˈkeɪ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Oké, dank je.", ipa: "oːˈkeː dɑŋk jə", bases: [{ word: "Oké", base: "oké" }, { word: "dank", base: "dank" }, { word: "je", base: "je" }] }
+      - { target: "Oké, ik kom.", ipa: "oːˈkeː ɪk kɔm", bases: [{ word: "Oké", base: "oké" }, { word: "ik", base: "ik" }, { word: "kom", base: "komen" }] }
+  - id: "nl-1310"
+    target: "precies"
+    ipa: "prəˈsis"
+    phonetic: "[prəˈsis]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Precies, dat is het.", ipa: "prəˈsis dɑt ɪs ɦɛt", bases: [{ word: "Precies", base: "precies" }, { word: "dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }] }
+      - { target: "Dat is precies goed.", ipa: "dɑt ɪs prəˈsis ɣut", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "precies", base: "precies" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1311"
+    target: "hoezo"
+    ipa: "ˈɦuzoː"
+    phonetic: "[ˈɦuzoː]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoezo? Ik ben hier.", ipa: "ˈɦuzoː ɪk bɛn ɦir", bases: [{ word: "Hoezo", base: "hoezo" }, { word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "hier", base: "hier" }] }
+      - { target: "Hoezo praat je niet?", ipa: "ˈɦuzoː praːt jə nit", bases: [{ word: "Hoezo", base: "hoezo" }, { word: "praat", base: "praten" }, { word: "je", base: "je" }, { word: "niet", base: "niet" }] }
+  - id: "nl-1312"
+    target: "wiens"
+    ipa: "ʋins"
+    phonetic: "[ʋins]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wiens huis is dat?", ipa: "ʋins ɦœys ɪs dɑt", bases: [{ word: "Wiens", base: "wiens" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "dat", base: "dat" }] }
+      - { target: "Wiens kind is dat?", ipa: "ʋins kɪnt ɪs dɑt", bases: [{ word: "Wiens", base: "wiens" }, { word: "kind", base: "kind" }, { word: "is", base: "zijn" }, { word: "dat", base: "dat" }] }
+  - id: "nl-1313"
+    target: "waarvoor"
+    ipa: "ˈʋaːrvoːr"
+    phonetic: "[ˈʋaːrvoːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Waarvoor is dit?", ipa: "ˈʋaːrvoːr ɪs dɪt", bases: [{ word: "Waarvoor", base: "waarvoor" }, { word: "is", base: "zijn" }, { word: "dit", base: "dit" }] }
+      - { target: "Waarvoor is dat?", ipa: "ˈʋaːrvoːr ɪs dɑt", bases: [{ word: "Waarvoor", base: "waarvoor" }, { word: "is", base: "zijn" }, { word: "dat", base: "dat" }] }
+  - id: "nl-1315"
+    target: "welke"
+    ipa: "ˈʋɛlkə"
+    phonetic: "[ˈʋɛlˤkə]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Welke is groot?", ipa: "ˈʋɛlkə ɪs ɣroːt", bases: [{ word: "Welke", base: "welk" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Welke is hier?", ipa: "ˈʋɛlkə ɪs ɦir", bases: [{ word: "Welke", base: "welk" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1314"
+    kind: "set"
+    members: [{ ref: "nl-1300" }, { ref: "nl-1301" }, { ref: "nl-1302" }, { ref: "nl-1303" }, { ref: "nl-1304" }, { ref: "nl-1315" }, { ref: "nl-1312" }, { ref: "nl-1313" }, { ref: "nl-1311" }, { ref: "nl-0129" }]

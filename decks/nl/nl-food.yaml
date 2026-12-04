@@ -1,0 +1,991 @@
+schema: 1
+id: "nl-food"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-2700"
+    target: "brood"
+    ipa: "broːt"
+    phonetic: "[broʊt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "broden" }]
+    examples:
+      - { target: "Het brood is lekker.", ipa: "ɦɛt broːt ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "brood", base: "brood" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet brood.", ipa: "ɪk eːt broːt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "brood", base: "brood" }] }
+  - id: "nl-2701"
+    target: "boter"
+    ipa: "ˈboːtər"
+    phonetic: "[ˈboʊtər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boters" }]
+    examples:
+      - { target: "De boter is koud.", ipa: "də ˈboːtər ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "boter", base: "boter" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik doe boter op het brood.", ipa: "ɪk du ˈboːtər ɔp ɦɛt broːt", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "boter", base: "boter" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "brood", base: "brood" }] }
+  - id: "nl-2702"
+    target: "kaas"
+    ipa: "kaːs"
+    phonetic: "[kaːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kazen" }]
+    examples:
+      - { target: "De kaas is lekker.", ipa: "də kaːs ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "kaas", base: "kaas" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet kaas op het brood.", ipa: "ɪk eːt kaːs ɔp ɦɛt broːt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "kaas", base: "kaas" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "brood", base: "brood" }] }
+  - id: "nl-2703"
+    target: "melk"
+    ipa: "mɛlk"
+    phonetic: "[mɛlˤk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De melk is koud.", ipa: "də mɛlk ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "melk", base: "melk" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik drink melk.", ipa: "ɪk drɪŋk mɛlk", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "melk", base: "melk" }] }
+  - id: "nl-2704"
+    target: "ei"
+    ipa: "ɛi"
+    phonetic: "[ɛɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "eieren" }]
+    examples:
+      - { target: "Het ei is warm.", ipa: "ɦɛt ɛi ɪs ʋɑrm", bases: [{ word: "Het", base: "het" }, { word: "ei", base: "ei" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet een ei.", ipa: "ɪk eːt ən ɛi", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "ei", base: "ei" }] }
+  - id: "nl-2705"
+    target: "vlees"
+    ipa: "vleːs"
+    phonetic: "[vleɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het vlees is lekker.", ipa: "ɦɛt vleːs ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "vlees", base: "vlees" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Het vlees is koud.", ipa: "ɦɛt vleːs ɪs kɑut", bases: [{ word: "Het", base: "het" }, { word: "vlees", base: "vlees" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+  - id: "nl-2706"
+    target: "kip"
+    ipa: "kɪp"
+    phonetic: "[kɪp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kippen" }]
+    examples:
+      - { target: "De kip is warm.", ipa: "də kɪp ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "kip", base: "kip" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet kip.", ipa: "ɪk eːt kɪp", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "kip", base: "kip" }] }
+  - id: "nl-2707"
+    target: "vis"
+    ipa: "vɪs"
+    phonetic: "[vɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vissen" }]
+    examples:
+      - { target: "De vis is lekker.", ipa: "də vɪs ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "vis", base: "vis" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet vis.", ipa: "ɪk eːt vɪs", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "vis", base: "vis" }] }
+  - id: "nl-2708"
+    target: "worst"
+    ipa: "ʋɔrst"
+    phonetic: "[ʋɔrst]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "worsten" }]
+    examples:
+      - { target: "De worst is lekker.", ipa: "də ʋɔrst ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "worst", base: "worst" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet een worst.", ipa: "ɪk eːt ən ʋɔrst", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "worst", base: "worst" }] }
+  - id: "nl-2709"
+    target: "ham"
+    ipa: "ɦɑm"
+    phonetic: "[ɦɑm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hammen" }]
+    examples:
+      - { target: "De ham is koud.", ipa: "də ɦɑm ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "ham", base: "ham" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik eet ham op het brood.", ipa: "ɪk eːt ɦɑm ɔp ɦɛt broːt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "ham", base: "ham" }, { word: "op", base: "op" }, { word: "het", base: "het" }, { word: "brood", base: "brood" }] }
+  - id: "nl-2710"
+    target: "rijst"
+    ipa: "rɛist"
+    phonetic: "[rɛɪst]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De rijst is warm.", ipa: "də rɛist ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "rijst", base: "rijst" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet rijst.", ipa: "ɪk eːt rɛist", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "rijst", base: "rijst" }] }
+  - id: "nl-2711"
+    target: "pasta"
+    ipa: "ˈpɑstaː"
+    phonetic: "[ˈpɑstaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pasta's" }]
+    examples:
+      - { target: "De pasta is warm.", ipa: "də ˈpɑstaː ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "pasta", base: "pasta" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet pasta.", ipa: "ɪk eːt ˈpɑstaː", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "pasta", base: "pasta" }] }
+  - id: "nl-2712"
+    target: "aardappel"
+    ipa: "ˈaːrdɑpəl"
+    phonetic: "[ˈaːrdɑpəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aardappelen" }]
+    examples:
+      - { target: "De aardappel is warm.", ipa: "də ˈaːrdɑpəl ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "aardappel", base: "aardappel" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet aardappelen.", ipa: "ɪk eːt ˈaːrdɑpələn", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "aardappelen", base: "aardappel" }] }
+  - id: "nl-2713"
+    target: "groente"
+    ipa: "ˈɣruntə"
+    phonetic: "[ˈɣruntə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "groenten" }]
+    examples:
+      - { target: "De groente is lekker.", ipa: "də ˈɣruntə ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "groente", base: "groente" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet groenten.", ipa: "ɪk eːt ˈɣruntən", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "groenten", base: "groente" }] }
+  - id: "nl-2714"
+    target: "fruit"
+    ipa: "frœyt"
+    phonetic: "[frœʏt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het fruit is lekker.", ipa: "ɦɛt frœyt ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "fruit", base: "fruit" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet fruit.", ipa: "ɪk eːt frœyt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "fruit", base: "fruit" }] }
+  - id: "nl-2715"
+    target: "appel"
+    ipa: "ˈɑpəl"
+    phonetic: "[ˈɑpəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "appels" }]
+    examples:
+      - { target: "De appel is lekker.", ipa: "də ˈɑpəl ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "appel", base: "appel" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet een appel.", ipa: "ɪk eːt ən ˈɑpəl", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "appel", base: "appel" }] }
+  - id: "nl-2716"
+    target: "peer"
+    ipa: "peːr"
+    phonetic: "[pɪːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "peren" }]
+    examples:
+      - { target: "De peer is klein.", ipa: "də peːr ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "peer", base: "peer" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet een peer.", ipa: "ɪk eːt ən peːr", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "peer", base: "peer" }] }
+  - id: "nl-2717"
+    target: "banaan"
+    ipa: "baːˈnaːn"
+    phonetic: "[baːˈnaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bananen" }]
+    examples:
+      - { target: "De banaan is lekker.", ipa: "də baːˈnaːn ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "banaan", base: "banaan" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet een banaan.", ipa: "ɪk eːt ən baːˈnaːn", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "banaan", base: "banaan" }] }
+  - id: "nl-2718"
+    target: "sinaasappel"
+    ipa: "ˈsinaːzɑpəl"
+    phonetic: "[ˈsinaːzɑpəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sinaasappelen" }]
+    examples:
+      - { target: "De sinaasappel is groot.", ipa: "də ˈsinaːzɑpəl ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "sinaasappel", base: "sinaasappel" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik eet een sinaasappel.", ipa: "ɪk eːt ən ˈsinaːzɑpəl", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "sinaasappel", base: "sinaasappel" }] }
+  - id: "nl-2719"
+    target: "druif"
+    ipa: "drœyf"
+    phonetic: "[drœʏf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "druiven" }]
+    examples:
+      - { target: "De druif is klein.", ipa: "də drœyf ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "druif", base: "druif" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet druiven.", ipa: "ɪk eːt ˈdrœyvən", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "druiven", base: "druif" }] }
+  - id: "nl-2720"
+    target: "aardbei"
+    ipa: "ˈaːrtbɛi"
+    phonetic: "[ˈaːrtbɛɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aardbeien" }]
+    examples:
+      - { target: "De aardbei is lekker.", ipa: "də ˈaːrtbɛi ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "aardbei", base: "aardbei" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet aardbeien.", ipa: "ɪk eːt ˈaːrtbɛiən", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "aardbeien", base: "aardbei" }] }
+  - id: "nl-2721"
+    target: "tomaat"
+    ipa: "toːˈmaːt"
+    phonetic: "[toːˈmaːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tomaten" }]
+    examples:
+      - { target: "De tomaat is rood.", ipa: "də toːˈmaːt ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "tomaat", base: "tomaat" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Ik eet een tomaat.", ipa: "ɪk eːt ən toːˈmaːt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "tomaat", base: "tomaat" }] }
+  - id: "nl-2722"
+    target: "ui"
+    ipa: "œy"
+    phonetic: "[œʏ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "uien" }]
+    examples:
+      - { target: "De ui is wit.", ipa: "də œy ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "ui", base: "ui" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik eet een ui.", ipa: "ɪk eːt ən œy", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "ui", base: "ui" }] }
+  - id: "nl-2723"
+    target: "wortel"
+    ipa: "ˈʋɔrtəl"
+    phonetic: "[ˈʋɔrtəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wortels" }]
+    examples:
+      - { target: "De wortel is lang.", ipa: "də ˈʋɔrtəl ɪs lɑŋ", bases: [{ word: "De", base: "de" }, { word: "wortel", base: "wortel" }, { word: "is", base: "zijn" }, { word: "lang", base: "lang" }] }
+      - { target: "Ik eet een wortel.", ipa: "ɪk eːt ən ˈʋɔrtəl", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "wortel", base: "wortel" }] }
+  - id: "nl-2724"
+    target: "sla"
+    ipa: "slaː"
+    phonetic: "[slaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De sla is nat.", ipa: "də slaː ɪs nɑt", bases: [{ word: "De", base: "de" }, { word: "sla", base: "sla" }, { word: "is", base: "zijn" }, { word: "nat", base: "nat" }] }
+      - { target: "Ik eet sla.", ipa: "ɪk eːt slaː", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "sla", base: "sla" }] }
+  - id: "nl-2725"
+    target: "komkommer"
+    ipa: "ˈkɔmkɔmər"
+    phonetic: "[ˈkɔmkɔmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "komkommers" }]
+    examples:
+      - { target: "De komkommer is groen.", ipa: "də ˈkɔmkɔmər ɪs ɣrun", bases: [{ word: "De", base: "de" }, { word: "komkommer", base: "komkommer" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "Ik eet een komkommer.", ipa: "ɪk eːt ən ˈkɔmkɔmər", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "komkommer", base: "komkommer" }] }
+  - id: "nl-2726"
+    target: "paprika"
+    ipa: "ˈpaːprikaː"
+    phonetic: "[ˈpaːprikaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "paprika's" }]
+    examples:
+      - { target: "De paprika is rood.", ipa: "də ˈpaːprikaː ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "paprika", base: "paprika" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Ik eet een paprika.", ipa: "ɪk eːt ən ˈpaːprikaː", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "paprika", base: "paprika" }] }
+  - id: "nl-2727"
+    target: "erwt"
+    ipa: "ɛrʋt"
+    phonetic: "[ɛrʋt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "erwten" }]
+    examples:
+      - { target: "De erwt is groen.", ipa: "də ɛrʋt ɪs ɣrun", bases: [{ word: "De", base: "de" }, { word: "erwt", base: "erwt" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "Ik eet erwten.", ipa: "ɪk eːt ˈɛrʋtən", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "erwten", base: "erwt" }] }
+  - id: "nl-2728"
+    target: "soep"
+    ipa: "sup"
+    phonetic: "[sup]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "soepen" }]
+    examples:
+      - { target: "De soep is warm.", ipa: "də sup ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "soep", base: "soep" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet soep.", ipa: "ɪk eːt sup", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "soep", base: "soep" }] }
+  - id: "nl-2729"
+    target: "salade"
+    ipa: "saːˈlaːdə"
+    phonetic: "[saːˈlaːdə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "salades" }]
+    examples:
+      - { target: "De salade is koud.", ipa: "də saːˈlaːdə ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "salade", base: "salade" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik eet een salade.", ipa: "ɪk eːt ən saːˈlaːdə", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "salade", base: "salade" }] }
+  - id: "nl-2730"
+    target: "sap"
+    ipa: "sɑp"
+    phonetic: "[sɑp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sappen" }]
+    examples:
+      - { target: "Het sap is koud.", ipa: "ɦɛt sɑp ɪs kɑut", bases: [{ word: "Het", base: "het" }, { word: "sap", base: "sap" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik drink het sap.", ipa: "ɪk drɪŋk ɦɛt sɑp", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "het", base: "het" }, { word: "sap", base: "sap" }] }
+  - id: "nl-2731"
+    target: "koffie"
+    ipa: "ˈkɔfi"
+    phonetic: "[ˈkɔfi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koffies" }]
+    examples:
+      - { target: "De koffie is warm.", ipa: "də ˈkɔfi ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "koffie", base: "koffie" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik drink koffie.", ipa: "ɪk drɪŋk ˈkɔfi", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "koffie", base: "koffie" }] }
+  - id: "nl-2732"
+    target: "thee"
+    ipa: "teː"
+    phonetic: "[teɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "theeën" }]
+    examples:
+      - { target: "De thee is warm.", ipa: "də teː ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "thee", base: "thee" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik drink thee.", ipa: "ɪk drɪŋk teː", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "thee", base: "thee" }] }
+  - id: "nl-2733"
+    target: "bier"
+    ipa: "bir"
+    phonetic: "[biːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bieren" }]
+    examples:
+      - { target: "Het bier is koud.", ipa: "ɦɛt bir ɪs kɑut", bases: [{ word: "Het", base: "het" }, { word: "bier", base: "bier" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik drink geen bier.", ipa: "ɪk drɪŋk ɣeːn bir", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "geen", base: "geen" }, { word: "bier", base: "bier" }] }
+  - id: "nl-2734"
+    target: "wijn"
+    ipa: "ʋɛin"
+    phonetic: "[ʋɛɪn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wijnen" }]
+    examples:
+      - { target: "De wijn is lekker.", ipa: "də ʋɛin ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "wijn", base: "wijn" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik drink wijn.", ipa: "ɪk drɪŋk ʋɛin", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "wijn", base: "wijn" }] }
+  - id: "nl-2735"
+    target: "limonade"
+    ipa: "limoːˈnaːdə"
+    phonetic: "[limoːˈnaːdə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "limonades" }]
+    examples:
+      - { target: "De limonade is koud.", ipa: "də limoːˈnaːdə ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "limonade", base: "limonade" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik drink limonade.", ipa: "ɪk drɪŋk limoːˈnaːdə", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "limonade", base: "limonade" }] }
+  - id: "nl-2736"
+    target: "suiker"
+    ipa: "ˈsœykər"
+    phonetic: "[ˈsœʏkər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "suikers" }]
+    examples:
+      - { target: "De suiker is wit.", ipa: "də ˈsœykər ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "suiker", base: "suiker" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik drink koffie met suiker.", ipa: "ɪk drɪŋk ˈkɔfi mɛt ˈsœykər", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "koffie", base: "koffie" }, { word: "met", base: "met" }, { word: "suiker", base: "suiker" }] }
+  - id: "nl-2737"
+    target: "zout"
+    ipa: "zɑut"
+    phonetic: "[zɑʊt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zouten" }]
+    examples:
+      - { target: "Het zout is wit.", ipa: "ɦɛt zɑut ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "zout", base: "zout" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Het eten is lekker met zout.", ipa: "ɦɛt ˈeːtən ɪs ˈlɛkər mɛt zɑut", bases: [{ word: "Het", base: "het" }, { word: "eten", base: "eten" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }, { word: "met", base: "met" }, { word: "zout", base: "zout" }] }
+  - id: "nl-2738"
+    target: "peper"
+    ipa: "ˈpeːpər"
+    phonetic: "[ˈpeɪpər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pepers" }]
+    examples:
+      - { target: "De peper is zwart.", ipa: "də ˈpeːpər ɪs zʋɑrt", bases: [{ word: "De", base: "de" }, { word: "peper", base: "peper" }, { word: "is", base: "zijn" }, { word: "zwart", base: "zwart" }] }
+      - { target: "Ik doe peper op de soep.", ipa: "ɪk du ˈpeːpər ɔp də sup", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "peper", base: "peper" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "soep", base: "soep" }] }
+  - id: "nl-2739"
+    target: "ontbijt"
+    ipa: "ɔntˈbɛit"
+    phonetic: "[ɔntˈbɛɪt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ontbijten" }]
+    examples:
+      - { target: "Het ontbijt is lekker.", ipa: "ɦɛt ɔntˈbɛit ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "ontbijt", base: "ontbijt" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Het ontbijt is om zeven uur.", ipa: "ɦɛt ɔntˈbɛit ɪs ɔm ˈzeːvən yr", bases: [{ word: "Het", base: "het" }, { word: "ontbijt", base: "ontbijt" }, { word: "is", base: "zijn" }, { word: "om", base: "om" }, { word: "zeven", base: "zeven" }, { word: "uur", base: "uur" }] }
+  - id: "nl-2740"
+    target: "lunch"
+    ipa: "lʏnʃ"
+    phonetic: "[lʏnʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lunchen" }]
+    examples:
+      - { target: "De lunch is kort.", ipa: "də lʏnʃ ɪs kɔrt", bases: [{ word: "De", base: "de" }, { word: "lunch", base: "lunch" }, { word: "is", base: "zijn" }, { word: "kort", base: "kort" }] }
+      - { target: "De lunch is om twaalf uur.", ipa: "də lʏnʃ ɪs ɔm tʋaːlf yr", bases: [{ word: "De", base: "de" }, { word: "lunch", base: "lunch" }, { word: "is", base: "zijn" }, { word: "om", base: "om" }, { word: "twaalf", base: "twaalf" }, { word: "uur", base: "uur" }] }
+  - id: "nl-2741"
+    target: "diner"
+    ipa: "diˈneː"
+    phonetic: "[diˈneɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "diners" }]
+    examples:
+      - { target: "Het diner is lekker.", ipa: "ɦɛt diˈneː ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "diner", base: "diner" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Het diner is om zes uur.", ipa: "ɦɛt diˈneː ɪs ɔm zɛs yr", bases: [{ word: "Het", base: "het" }, { word: "diner", base: "diner" }, { word: "is", base: "zijn" }, { word: "om", base: "om" }, { word: "zes", base: "zes" }, { word: "uur", base: "uur" }] }
+  - id: "nl-2742"
+    target: "maaltijd"
+    ipa: "ˈmaːltɛit"
+    phonetic: "[ˈmaːlˤtɛɪt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "maaltijden" }]
+    examples:
+      - { target: "De maaltijd is warm.", ipa: "də ˈmaːltɛit ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "maaltijd", base: "maaltijd" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "De maaltijd is lekker.", ipa: "də ˈmaːltɛit ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "maaltijd", base: "maaltijd" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+  - id: "nl-2743"
+    target: "taart"
+    ipa: "taːrt"
+    phonetic: "[taːrt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "taarten" }]
+    examples:
+      - { target: "De taart is lekker.", ipa: "də taːrt ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "taart", base: "taart" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet taart.", ipa: "ɪk eːt taːrt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "taart", base: "taart" }] }
+  - id: "nl-2744"
+    target: "koek"
+    ipa: "kuk"
+    phonetic: "[kuk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koeken" }]
+    examples:
+      - { target: "De koek is klein.", ipa: "də kuk ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "koek", base: "koek" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet een koek met thee.", ipa: "ɪk eːt ən kuk mɛt teː", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "koek", base: "koek" }, { word: "met", base: "met" }, { word: "thee", base: "thee" }] }
+  - id: "nl-2745"
+    target: "snoep"
+    ipa: "snup"
+    phonetic: "[snup]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het snoep is lekker.", ipa: "ɦɛt snup ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "snoep", base: "snoep" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet snoep.", ipa: "ɪk eːt snup", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "snoep", base: "snoep" }] }
+  - id: "nl-2746"
+    target: "chocolade"
+    ipa: "ʃoːkoːˈlaːdə"
+    phonetic: "[ʃoːkoːˈlaːdə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De chocolade is lekker.", ipa: "də ʃoːkoːˈlaːdə ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "chocolade", base: "chocolade" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet chocolade.", ipa: "ɪk eːt ʃoːkoːˈlaːdə", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "chocolade", base: "chocolade" }] }
+  - id: "nl-2747"
+    target: "ijs"
+    ipa: "ɛis"
+    phonetic: "[ɛɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het ijs is koud.", ipa: "ɦɛt ɛis ɪs kɑut", bases: [{ word: "Het", base: "het" }, { word: "ijs", base: "ijs" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik eet ijs.", ipa: "ɪk eːt ɛis", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "ijs", base: "ijs" }] }
+  - id: "nl-2748"
+    target: "patat"
+    ipa: "ˈpaːtɑt"
+    phonetic: "[ˈpaːtɑt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "patatten" }]
+    examples:
+      - { target: "De patat is warm.", ipa: "də ˈpaːtɑt ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "patat", base: "patat" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet patat.", ipa: "ɪk eːt ˈpaːtɑt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "patat", base: "patat" }] }
+  - id: "nl-2749"
+    target: "pizza"
+    ipa: "ˈpɪzaː"
+    phonetic: "[ˈpɪzaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pizza's" }]
+    examples:
+      - { target: "De pizza is warm.", ipa: "də ˈpɪzaː ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "pizza", base: "pizza" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet een pizza.", ipa: "ɪk eːt ən ˈpɪzaː", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "pizza", base: "pizza" }] }
+  - id: "nl-2750"
+    target: "broodje"
+    ipa: "ˈbroːtjə"
+    phonetic: "[ˈbroʊtjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "broodjes" }]
+    examples:
+      - { target: "Het broodje is lekker.", ipa: "ɦɛt ˈbroːtjə ɪs ˈlɛkər", bases: [{ word: "Het", base: "het" }, { word: "broodje", base: "broodje" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet een broodje.", ipa: "ɪk eːt ən ˈbroːtjə", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "broodje", base: "broodje" }] }
+  - id: "nl-2751"
+    target: "boterham"
+    ipa: "ˈboːtərɦɑm"
+    phonetic: "[ˈboʊtərɦɑm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boterhammen" }]
+    examples:
+      - { target: "De boterham is lekker.", ipa: "də ˈboːtərɦɑm ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "boterham", base: "boterham" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet een boterham met kaas.", ipa: "ɪk eːt ən ˈboːtərɦɑm mɛt kaːs", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "boterham", base: "boterham" }, { word: "met", base: "met" }, { word: "kaas", base: "kaas" }] }
+  - id: "nl-2752"
+    target: "gehakt"
+    ipa: "ɣəˈɦɑkt"
+    phonetic: "[ɣəˈɦɑkt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het gehakt is warm.", ipa: "ɦɛt ɣəˈɦɑkt ɪs ʋɑrm", bases: [{ word: "Het", base: "het" }, { word: "gehakt", base: "gehakt" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet het gehakt.", ipa: "ɪk eːt ɦɛt ɣəˈɦɑkt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "het", base: "het" }, { word: "gehakt", base: "gehakt" }] }
+  - id: "nl-2753"
+    target: "noot"
+    ipa: "noːt"
+    phonetic: "[noʊt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "noten" }]
+    examples:
+      - { target: "De noot is klein.", ipa: "də noːt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "noot", base: "noot" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet een noot.", ipa: "ɪk eːt ən noːt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "noot", base: "noot" }] }
+  - id: "nl-2754"
+    target: "citroen"
+    ipa: "siˈtrun"
+    phonetic: "[siˈtrun]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "citroenen" }]
+    examples:
+      - { target: "De citroen is geel.", ipa: "də siˈtrun ɪs ɣeːl", bases: [{ word: "De", base: "de" }, { word: "citroen", base: "citroen" }, { word: "is", base: "zijn" }, { word: "geel", base: "geel" }] }
+      - { target: "Ik drink water met citroen.", ipa: "ɪk drɪŋk ˈʋaːtər mɛt siˈtrun", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "water", base: "water" }, { word: "met", base: "met" }, { word: "citroen", base: "citroen" }] }
+  - id: "nl-2755"
+    target: "kers"
+    ipa: "kɛrs"
+    phonetic: "[kɛrs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kersen" }]
+    examples:
+      - { target: "De kers is rood.", ipa: "də kɛrs ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "kers", base: "kers" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Ik eet kersen.", ipa: "ɪk eːt ˈkɛrsən", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "kersen", base: "kers" }] }
+  - id: "nl-2756"
+    target: "spinazie"
+    ipa: "ˈspinaːzi"
+    phonetic: "[ˈspinaːzi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spinazies" }]
+    examples:
+      - { target: "De spinazie is groen.", ipa: "də ˈspinaːzi ɪs ɣrun", bases: [{ word: "De", base: "de" }, { word: "spinazie", base: "spinazie" }, { word: "is", base: "zijn" }, { word: "groen", base: "groen" }] }
+      - { target: "Ik eet spinazie.", ipa: "ɪk eːt ˈspinaːzi", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "spinazie", base: "spinazie" }] }
+  - id: "nl-2757"
+    target: "champignon"
+    ipa: "ˌʃɑmpiˈjɔn"
+    phonetic: "[ˌʃɑmpiˈjɔn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "champignons" }]
+    examples:
+      - { target: "De champignon is wit.", ipa: "də ˌʃɑmpiˈjɔn ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "champignon", base: "champignon" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik eet een champignon.", ipa: "ɪk eːt ən ˌʃɑmpiˈjɔn", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "champignon", base: "champignon" }] }
+  - id: "nl-2758"
+    target: "room"
+    ipa: "roːm"
+    phonetic: "[roʊm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De room is koud.", ipa: "də roːm ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "room", base: "room" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik doe room op de taart.", ipa: "ɪk du roːm ɔp də taːrt", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "room", base: "room" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "taart", base: "taart" }] }
+  - id: "nl-2759"
+    target: "yoghurt"
+    ipa: "ˈjɔxʏrt"
+    phonetic: "[ˈjɔxʏrt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "yoghurts" }]
+    examples:
+      - { target: "De yoghurt is koud.", ipa: "də ˈjɔxʏrt ɪs kɑut", bases: [{ word: "De", base: "de" }, { word: "yoghurt", base: "yoghurt" }, { word: "is", base: "zijn" }, { word: "koud", base: "koud" }] }
+      - { target: "Ik eet yoghurt.", ipa: "ɪk eːt ˈjɔxʏrt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "yoghurt", base: "yoghurt" }] }
+  - id: "nl-2760"
+    target: "honing"
+    ipa: "ˈɦoːnɪŋ"
+    phonetic: "[ˈɦoʊnɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De honing is lekker.", ipa: "də ˈɦoːnɪŋ ɪs ˈlɛkər", bases: [{ word: "De", base: "de" }, { word: "honing", base: "honing" }, { word: "is", base: "zijn" }, { word: "lekker", base: "lekker" }] }
+      - { target: "Ik eet brood met honing.", ipa: "ɪk eːt broːt mɛt ˈɦoːnɪŋ", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "brood", base: "brood" }, { word: "met", base: "met" }, { word: "honing", base: "honing" }] }
+  - id: "nl-2761"
+    target: "mosterd"
+    ipa: "ˈmɔstərt"
+    phonetic: "[ˈmɔstərt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mosterds" }]
+    examples:
+      - { target: "De mosterd is geel.", ipa: "də ˈmɔstərt ɪs ɣeːl", bases: [{ word: "De", base: "de" }, { word: "mosterd", base: "mosterd" }, { word: "is", base: "zijn" }, { word: "geel", base: "geel" }] }
+      - { target: "Ik doe mosterd op de worst.", ipa: "ɪk du ˈmɔstərt ɔp də ʋɔrst", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "mosterd", base: "mosterd" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "worst", base: "worst" }] }
+  - id: "nl-2762"
+    target: "ketchup"
+    ipa: "ˈkɛtʃʏp"
+    phonetic: "[ˈkɛtʃʏp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ketchups" }]
+    examples:
+      - { target: "De ketchup is rood.", ipa: "də ˈkɛtʃʏp ɪs roːt", bases: [{ word: "De", base: "de" }, { word: "ketchup", base: "ketchup" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Ik doe ketchup op de patat.", ipa: "ɪk du ˈkɛtʃʏp ɔp də ˈpaːtɑt", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "ketchup", base: "ketchup" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "patat", base: "patat" }] }
+  - id: "nl-2763"
+    target: "mayonaise"
+    ipa: "maːjoːˈnɛːzə"
+    phonetic: "[maːjoːˈnɛːzə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "mayonaises" }]
+    examples:
+      - { target: "De mayonaise is wit.", ipa: "də maːjoːˈnɛːzə ɪs ʋɪt", bases: [{ word: "De", base: "de" }, { word: "mayonaise", base: "mayonaise" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Ik doe mayonaise op de patat.", ipa: "ɪk du maːjoːˈnɛːzə ɔp də ˈpaːtɑt", bases: [{ word: "Ik", base: "ik" }, { word: "doe", base: "doen" }, { word: "mayonaise", base: "mayonaise" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "patat", base: "patat" }] }
+  - id: "nl-2764"
+    target: "bord"
+    ipa: "bɔrt"
+    phonetic: "[bɔrt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "borden" }]
+    examples:
+      - { target: "Het bord is groot.", ipa: "ɦɛt bɔrt ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "bord", base: "bord" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Het eten staat op het bord.", ipa: "ɦɛt ˈeːtən staːt ɔp ɦɛt bɔrt", bases: [{ word: "Het", base: "het" }, { word: "eten", base: "eten" }, { word: "staat", base: "staan" }, { word: "op", base: "op" }, { word: "bord", base: "bord" }] }
+  - id: "nl-2765"
+    target: "mes"
+    ipa: "mɛs"
+    phonetic: "[mɛs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "messen" }]
+    examples:
+      - { target: "Het mes is groot.", ipa: "ɦɛt mɛs ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "mes", base: "mes" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik eet niet met het mes.", ipa: "ɪk eːt nit mɛt ɦɛt mɛs", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "niet", base: "niet" }, { word: "met", base: "met" }, { word: "het", base: "het" }, { word: "mes", base: "mes" }] }
+  - id: "nl-2766"
+    target: "lepel"
+    ipa: "ˈleːpəl"
+    phonetic: "[ˈleɪpəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lepels" }]
+    examples:
+      - { target: "De lepel is klein.", ipa: "də ˈleːpəl ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "lepel", base: "lepel" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik eet soep met een lepel.", ipa: "ɪk eːt sup mɛt ən ˈleːpəl", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "soep", base: "soep" }, { word: "met", base: "met" }, { word: "een", base: "een" }, { word: "lepel", base: "lepel" }] }
+  - id: "nl-2767"
+    target: "fles"
+    ipa: "flɛs"
+    phonetic: "[flɛs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "flessen" }]
+    examples:
+      - { target: "De fles is leeg.", ipa: "də flɛs ɪs leːx", bases: [{ word: "De", base: "de" }, { word: "fles", base: "fles" }, { word: "is", base: "zijn" }, { word: "leeg", base: "leeg" }] }
+      - { target: "Ik drink water uit de fles.", ipa: "ɪk drɪŋk ˈʋaːtər œyt də flɛs", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "water", base: "water" }, { word: "uit", base: "uit" }, { word: "de", base: "de" }, { word: "fles", base: "fles" }] }
+  - id: "nl-2768"
+    target: "pannenkoek"
+    ipa: "ˈpɑnəŋkuk"
+    phonetic: "[ˈpɑnəŋkuk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pannenkoeken" }]
+    examples:
+      - { target: "De pannenkoek is warm.", ipa: "də ˈpɑnəŋkuk ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "pannenkoek", base: "pannenkoek" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet een pannenkoek.", ipa: "ɪk eːt ən ˈpɑnəŋkuk", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "een", base: "een" }, { word: "pannenkoek", base: "pannenkoek" }] }
+  - id: "nl-2769"
+    target: "meel"
+    ipa: "meːl"
+    phonetic: "[meɪlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het meel is wit.", ipa: "ɦɛt meːl ɪs ʋɪt", bases: [{ word: "Het", base: "het" }, { word: "meel", base: "meel" }, { word: "is", base: "zijn" }, { word: "wit", base: "wit" }] }
+      - { target: "Het brood is van meel.", ipa: "ɦɛt broːt ɪs vɑn meːl", bases: [{ word: "Het", base: "het" }, { word: "brood", base: "brood" }, { word: "is", base: "zijn" }, { word: "van", base: "van" }, { word: "meel", base: "meel" }] }
+  - id: "nl-2770"
+    target: "havermout"
+    ipa: "ˈɦaːvərmɑut"
+    phonetic: "[ˈɦaːvərmɑʊt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "De havermout is warm.", ipa: "də ˈɦaːvərmɑut ɪs ʋɑrm", bases: [{ word: "De", base: "de" }, { word: "havermout", base: "havermout" }, { word: "is", base: "zijn" }, { word: "warm", base: "warm" }] }
+      - { target: "Ik eet havermout.", ipa: "ɪk eːt ˈɦaːvərmɑut", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "havermout", base: "havermout" }] }

@@ -1,0 +1,530 @@
+schema: 1
+id: "af-things"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+theme: "things"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "af-2770"
+    target: "ding"
+    ipa: "dəŋ"
+    phonetic: "[dəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dinge" }]
+    examples:
+      - { target: "Dit is 'n ding.", ipa: "dət əs ə dəŋ", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "ding", base: "ding" }] }
+      - { target: "Wat is hierdie ding?", ipa: "vat əs ˈɦirdi dəŋ", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "wees" }, { word: "hierdie", base: "hierdie" }, { word: "ding", base: "ding" }] }
+  - id: "af-2771"
+    target: "boek"
+    ipa: "buk"
+    phonetic: "[buk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boeke" }]
+    examples:
+      - { target: "Ek lees 'n boek.", ipa: "ɛk liəs ə buk", bases: [{ word: "Ek", base: "ek" }, { word: "lees", base: "lees" }, { word: "n", base: "'n" }, { word: "boek", base: "boek" }] }
+      - { target: "Die boek is nuut.", ipa: "di buk əs nyt", bases: [{ word: "Die", base: "die" }, { word: "boek", base: "boek" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2772"
+    target: "boekie"
+    ipa: "ˈbuki"
+    phonetic: "[ˈbuki]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boekies" }]
+    examples:
+      - { target: "Ek lees 'n boekie.", ipa: "ɛk liəs ə ˈbuki", bases: [{ word: "Ek", base: "ek" }, { word: "lees", base: "lees" }, { word: "n", base: "'n" }, { word: "boekie", base: "boekie" }] }
+      - { target: "Die boekie is klein.", ipa: "di ˈbuki əs kləin", bases: [{ word: "Die", base: "die" }, { word: "boekie", base: "boekie" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2773"
+    target: "brief"
+    ipa: "brif"
+    phonetic: "[brif]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "briewe" }]
+    examples:
+      - { target: "Ek skryf 'n brief.", ipa: "ɛk skrəif ə brif", bases: [{ word: "Ek", base: "ek" }, { word: "skryf", base: "skryf" }, { word: "n", base: "'n" }, { word: "brief", base: "brief" }] }
+      - { target: "Die brief is hier.", ipa: "di brif əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "brief", base: "brief" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2774"
+    target: "briefkaart"
+    ipa: "ˈbrifkɑːrt"
+    phonetic: "[ˈbrifkɑːrt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "briefkaarte" }]
+    examples:
+      - { target: "Ek skryf 'n briefkaart.", ipa: "ɛk skrəif ə ˈbrifkɑːrt", bases: [{ word: "Ek", base: "ek" }, { word: "skryf", base: "skryf" }, { word: "n", base: "'n" }, { word: "briefkaart", base: "briefkaart" }] }
+      - { target: "Waar is die briefkaart?", ipa: "vɑːr əs di ˈbrifkɑːrt", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "wees" }, { word: "die", base: "die" }, { word: "briefkaart", base: "briefkaart" }] }
+  - id: "af-2775"
+    target: "letter"
+    ipa: "ˈlɛtər"
+    phonetic: "[ˈɫɛtər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "letters" }]
+    examples:
+      - { target: "Dit is 'n letter.", ipa: "dət əs ə ˈlɛtər", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "letter", base: "letter" }] }
+      - { target: "Ek skryf die letter.", ipa: "ɛk skrəif di ˈlɛtər", bases: [{ word: "Ek", base: "ek" }, { word: "skryf", base: "skryf" }, { word: "die", base: "die" }, { word: "letter", base: "letter" }] }
+  - id: "af-2776"
+    target: "foon"
+    ipa: "fuən"
+    phonetic: "[fuən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "foons" }]
+    examples:
+      - { target: "Ek het 'n foon.", ipa: "ɛk ɦɛt ə fuən", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "foon", base: "foon" }] }
+      - { target: "My foon is nuut.", ipa: "məi fuən əs nyt", bases: [{ word: "My", base: "my" }, { word: "foon", base: "foon" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2777"
+    target: "foto"
+    ipa: "ˈfuətuə"
+    phonetic: "[ˈfuətuə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "foto's" }]
+    examples:
+      - { target: "Ek sien die foto.", ipa: "ɛk sin di ˈfuətuə", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "foto", base: "foto" }] }
+      - { target: "Dit is 'n foto van my ma.", ipa: "dət əs ə ˈfuətuə fan məi mɑː", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "foto", base: "foto" }, { word: "van", base: "van" }, { word: "my", base: "my" }, { word: "ma", base: "ma" }] }
+  - id: "af-2778"
+    target: "kamera"
+    ipa: "ˈkɑːməra"
+    phonetic: "[ˈkɑːməra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kameras" }]
+    examples:
+      - { target: "Ek het 'n kamera.", ipa: "ɛk ɦɛt ə ˈkɑːməra", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "kamera", base: "kamera" }] }
+      - { target: "Die kamera is nuut.", ipa: "di ˈkɑːməra əs nyt", bases: [{ word: "Die", base: "die" }, { word: "kamera", base: "kamera" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2779"
+    target: "radio"
+    ipa: "ˈrɑːdəuə"
+    phonetic: "[ˈrɑːdəuə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "radio's" }]
+    examples:
+      - { target: "Die radio is hier.", ipa: "di ˈrɑːdəuə əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "radio", base: "radio" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+      - { target: "Ek koop 'n radio.", ipa: "ɛk kuəp ə ˈrɑːdəuə", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "radio", base: "radio" }] }
+  - id: "af-2780"
+    target: "rekenaar"
+    ipa: "ˈriəkənɑːr"
+    phonetic: "[ˈriəkənɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rekenaars" }]
+    examples:
+      - { target: "Ek werk met die rekenaar.", ipa: "ɛk vɛrk mɛt di ˈriəkənɑːr", bases: [{ word: "Ek", base: "ek" }, { word: "werk", base: "werk" }, { word: "met", base: "met" }, { word: "die", base: "die" }, { word: "rekenaar", base: "rekenaar" }] }
+      - { target: "My rekenaar is nuut.", ipa: "məi ˈriəkənɑːr əs nyt", bases: [{ word: "My", base: "my" }, { word: "rekenaar", base: "rekenaar" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2781"
+    target: "skootrekenaar"
+    ipa: "ˈskuətriəkənɑːr"
+    phonetic: "[ˈskuətriəkənɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skootrekenaars" }]
+    examples:
+      - { target: "Ek het 'n skootrekenaar.", ipa: "ɛk ɦɛt ə ˈskuətriəkənɑːr", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "skootrekenaar", base: "skootrekenaar" }] }
+      - { target: "Die skootrekenaar is klein.", ipa: "di ˈskuətriəkənɑːr əs kləin", bases: [{ word: "Die", base: "die" }, { word: "skootrekenaar", base: "skootrekenaar" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2782"
+    target: "skerm"
+    ipa: "skɛrm"
+    phonetic: "[skɛrm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skerms" }]
+    examples:
+      - { target: "Die skerm is groot.", ipa: "di skɛrm əs xruət", bases: [{ word: "Die", base: "die" }, { word: "skerm", base: "skerm" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek kyk na die skerm.", ipa: "ɛk kəik nɑː di skɛrm", bases: [{ word: "Ek", base: "ek" }, { word: "kyk", base: "kyk" }, { word: "na", base: "na" }, { word: "die", base: "die" }, { word: "skerm", base: "skerm" }] }
+  - id: "af-2783"
+    target: "horlosie"
+    ipa: "ɦɔrˈluəsi"
+    phonetic: "[ɦɔrˈɫuəsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "horlosies" }]
+    examples:
+      - { target: "Ek het 'n horlosie.", ipa: "ɛk ɦɛt ə ɦɔrˈluəsi", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "horlosie", base: "horlosie" }] }
+      - { target: "My horlosie is nuut.", ipa: "məi ɦɔrˈluəsi əs nyt", bases: [{ word: "My", base: "my" }, { word: "horlosie", base: "horlosie" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2785"
+    target: "ring"
+    ipa: "rəŋ"
+    phonetic: "[rəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ringe" }]
+    examples:
+      - { target: "Sy het 'n ring.", ipa: "səi ɦɛt ə rəŋ", bases: [{ word: "Sy", base: "sy" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "ring", base: "ring" }] }
+      - { target: "Die ring is klein.", ipa: "di rəŋ əs kləin", bases: [{ word: "Die", base: "die" }, { word: "ring", base: "ring" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2786"
+    target: "ketting"
+    ipa: "ˈkɛtəŋ"
+    phonetic: "[ˈkɛtəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kettings" }]
+    examples:
+      - { target: "Sy dra 'n ketting.", ipa: "səi drɑː ə ˈkɛtəŋ", bases: [{ word: "Sy", base: "sy" }, { word: "dra", base: "dra" }, { word: "n", base: "'n" }, { word: "ketting", base: "ketting" }] }
+      - { target: "Die ketting is mooi.", ipa: "di ˈkɛtəŋ əs moːi", bases: [{ word: "Die", base: "die" }, { word: "ketting", base: "ketting" }, { word: "is", base: "wees" }, { word: "mooi", base: "mooi" }] }
+  - id: "af-2787"
+    target: "bril"
+    ipa: "brəl"
+    phonetic: "[brəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "brille" }]
+    examples:
+      - { target: "Ek dra 'n bril.", ipa: "ɛk drɑː ə brəl", bases: [{ word: "Ek", base: "ek" }, { word: "dra", base: "dra" }, { word: "n", base: "'n" }, { word: "bril", base: "bril" }] }
+      - { target: "My bril is nuut.", ipa: "məi brəl əs nyt", bases: [{ word: "My", base: "my" }, { word: "bril", base: "bril" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2788"
+    target: "sambreel"
+    ipa: "samˈbriəl"
+    phonetic: "[samˈbriəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sambrele" }]
+    examples:
+      - { target: "Ek het 'n sambreel.", ipa: "ɛk ɦɛt ə samˈbriəl", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "sambreel", base: "sambreel" }] }
+      - { target: "Die sambreel is groot.", ipa: "di samˈbriəl əs xruət", bases: [{ word: "Die", base: "die" }, { word: "sambreel", base: "sambreel" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2789"
+    target: "potlood"
+    ipa: "ˈpɔtluət"
+    phonetic: "[ˈpɔtɫuət]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "potlode" }]
+    examples:
+      - { target: "Ek skryf met 'n potlood.", ipa: "ɛk skrəif mɛt ə ˈpɔtluət", bases: [{ word: "Ek", base: "ek" }, { word: "skryf", base: "skryf" }, { word: "met", base: "met" }, { word: "n", base: "'n" }, { word: "potlood", base: "potlood" }] }
+      - { target: "Die potlood is klein.", ipa: "di ˈpɔtluət əs kləin", bases: [{ word: "Die", base: "die" }, { word: "potlood", base: "potlood" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2790"
+    target: "prent"
+    ipa: "prɛnt"
+    phonetic: "[prɛnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "prente" }]
+    examples:
+      - { target: "Ek sien 'n prent.", ipa: "ɛk sin ə prɛnt", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "prent", base: "prent" }] }
+      - { target: "Die prent is mooi.", ipa: "di prɛnt əs moːi", bases: [{ word: "Die", base: "die" }, { word: "prent", base: "prent" }, { word: "is", base: "wees" }, { word: "mooi", base: "mooi" }] }
+  - id: "af-2791"
+    target: "koerant"
+    ipa: "kuˈrant"
+    phonetic: "[kuˈrant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koerante" }]
+    examples:
+      - { target: "Ek lees die koerant.", ipa: "ɛk liəs di kuˈrant", bases: [{ word: "Ek", base: "ek" }, { word: "lees", base: "lees" }, { word: "die", base: "die" }, { word: "koerant", base: "koerant" }] }
+      - { target: "Die koerant is nuut.", ipa: "di kuˈrant əs nyt", bases: [{ word: "Die", base: "die" }, { word: "koerant", base: "koerant" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2792"
+    target: "boodskap"
+    ipa: "ˈbuətskap"
+    phonetic: "[ˈbuətskap]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boodskappe" }]
+    examples:
+      - { target: "Ek het 'n boodskap.", ipa: "ɛk ɦɛt ə ˈbuətskap", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "boodskap", base: "boodskap" }] }
+      - { target: "Die boodskap is hier.", ipa: "di ˈbuətskap əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "boodskap", base: "boodskap" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2793"
+    target: "geskenk"
+    ipa: "xəˈskɛŋk"
+    phonetic: "[χəˈskɛŋk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geskenke" }]
+    examples:
+      - { target: "Dit is 'n geskenk.", ipa: "dət əs ə xəˈskɛŋk", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "wees" }, { word: "n", base: "'n" }, { word: "geskenk", base: "geskenk" }] }
+      - { target: "Ek koop 'n geskenk.", ipa: "ɛk kuəp ə xəˈskɛŋk", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "geskenk", base: "geskenk" }] }
+  - id: "af-2794"
+    target: "pop"
+    ipa: "pɔp"
+    phonetic: "[pɔp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "poppe" }]
+    examples:
+      - { target: "Die kind het 'n pop.", ipa: "di kənt ɦɛt ə pɔp", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "pop", base: "pop" }] }
+      - { target: "Die pop is klein.", ipa: "di pɔp əs kləin", bases: [{ word: "Die", base: "die" }, { word: "pop", base: "pop" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2795"
+    target: "bal"
+    ipa: "bal"
+    phonetic: "[baɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "balle" }]
+    examples:
+      - { target: "Die kind speel met die bal.", ipa: "di kənt spiəl mɛt di bal", bases: [{ word: "Die", base: "die" }, { word: "kind", base: "kind" }, { word: "speel", base: "speel" }, { word: "met", base: "met" }, { word: "bal", base: "bal" }] }
+      - { target: "Die bal is groot.", ipa: "di bal əs xruət", bases: [{ word: "Die", base: "die" }, { word: "bal", base: "bal" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2796"
+    target: "emmer"
+    ipa: "ˈɛmər"
+    phonetic: "[ˈɛmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "emmers" }]
+    examples:
+      - { target: "Die emmer is groot.", ipa: "di ˈɛmər əs xruət", bases: [{ word: "Die", base: "die" }, { word: "emmer", base: "emmer" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek het 'n emmer water.", ipa: "ɛk ɦɛt ə ˈɛmər ˈvɑːtər", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "emmer", base: "emmer" }, { word: "water", base: "water" }] }
+  - id: "af-2797"
+    target: "skottel"
+    ipa: "ˈskɔtəl"
+    phonetic: "[ˈskɔtəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skottels" }]
+    examples:
+      - { target: "Die kos is in die skottel.", ipa: "di kɔs əs ən di ˈskɔtəl", bases: [{ word: "Die", base: "die" }, { word: "kos", base: "kos" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "skottel", base: "skottel" }] }
+      - { target: "Die skottel is groot.", ipa: "di ˈskɔtəl əs xruət", bases: [{ word: "Die", base: "die" }, { word: "skottel", base: "skottel" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2798"
+    target: "laai"
+    ipa: "lɑːi"
+    phonetic: "[ɫɑːi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "laaie" }]
+    examples:
+      - { target: "Die mes is in die laai.", ipa: "di mɛs əs ən di lɑːi", bases: [{ word: "Die", base: "die" }, { word: "mes", base: "mes" }, { word: "is", base: "wees" }, { word: "in", base: "in" }, { word: "laai", base: "laai" }] }
+      - { target: "Die laai is klein.", ipa: "di lɑːi əs kləin", bases: [{ word: "Die", base: "die" }, { word: "laai", base: "laai" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2799"
+    target: "tou"
+    ipa: "tœu"
+    phonetic: "[tœu̯]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "toue" }]
+    examples:
+      - { target: "Ek het 'n tou.", ipa: "ɛk ɦɛt ə tœu", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "tou", base: "tou" }] }
+      - { target: "Die tou is nuut.", ipa: "di tœu əs nyt", bases: [{ word: "Die", base: "die" }, { word: "tou", base: "tou" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2800"
+    target: "steen"
+    ipa: "stiən"
+    phonetic: "[stiən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stene" }]
+    examples:
+      - { target: "Die steen is groot.", ipa: "di stiən əs xruət", bases: [{ word: "Die", base: "die" }, { word: "steen", base: "steen" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien 'n steen.", ipa: "ɛk sin ə stiən", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "n", base: "'n" }, { word: "steen", base: "steen" }] }
+  - id: "af-2801"
+    target: "hamer"
+    ipa: "ˈɦɑːmər"
+    phonetic: "[ˈɦɑːmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hamers" }]
+    examples:
+      - { target: "Ek het 'n hamer.", ipa: "ɛk ɦɛt ə ˈɦɑːmər", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "hamer", base: "hamer" }] }
+      - { target: "Die hamer is groot.", ipa: "di ˈɦɑːmər əs xruət", bases: [{ word: "Die", base: "die" }, { word: "hamer", base: "hamer" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+  - id: "af-2802"
+    target: "spyker"
+    ipa: "ˈspəikər"
+    phonetic: "[ˈspəi̯kər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spykers" }]
+    examples:
+      - { target: "Ek het 'n spyker.", ipa: "ɛk ɦɛt ə ˈspəikər", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "spyker", base: "spyker" }] }
+      - { target: "Die spyker is klein.", ipa: "di ˈspəikər əs kləin", bases: [{ word: "Die", base: "die" }, { word: "spyker", base: "spyker" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2803"
+    target: "skêr"
+    ipa: "skɛːr"
+    phonetic: "[skɛːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skêre" }]
+    examples:
+      - { target: "Ek het 'n skêr.", ipa: "ɛk ɦɛt ə skɛːr", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "skêr", base: "skêr" }] }
+      - { target: "Die skêr is klein.", ipa: "di skɛːr əs kləin", bases: [{ word: "Die", base: "die" }, { word: "skêr", base: "skêr" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2804"
+    target: "seep"
+    ipa: "siəp"
+    phonetic: "[siəp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sepe" }]
+    examples:
+      - { target: "Ek koop seep.", ipa: "ɛk kuəp siəp", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "seep", base: "seep" }] }
+      - { target: "Die seep is hier.", ipa: "di siəp əs ɦir", bases: [{ word: "Die", base: "die" }, { word: "seep", base: "seep" }, { word: "is", base: "wees" }, { word: "hier", base: "hier" }] }
+  - id: "af-2805"
+    target: "kam"
+    ipa: "kam"
+    phonetic: "[kam]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kamme" }]
+    examples:
+      - { target: "Ek het 'n kam.", ipa: "ɛk ɦɛt ə kam", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "kam", base: "kam" }] }
+      - { target: "Die kam is klein.", ipa: "di kam əs kləin", bases: [{ word: "Die", base: "die" }, { word: "kam", base: "kam" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+  - id: "af-2806"
+    target: "tandeborsel"
+    ipa: "ˈtandəbɔrsəl"
+    phonetic: "[ˈtandəbɔrsəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tandeborsels" }]
+    examples:
+      - { target: "Ek het 'n tandeborsel.", ipa: "ɛk ɦɛt ə ˈtandəbɔrsəl", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "tandeborsel", base: "tandeborsel" }] }
+      - { target: "My tandeborsel is nuut.", ipa: "məi ˈtandəbɔrsəl əs nyt", bases: [{ word: "My", base: "my" }, { word: "tandeborsel", base: "tandeborsel" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2807"
+    target: "handdoek"
+    ipa: "ˈɦanduk"
+    phonetic: "[ˈɦanduk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "handdoeke" }]
+    examples:
+      - { target: "Die handdoek is nuut.", ipa: "di ˈɦanduk əs nyt", bases: [{ word: "Die", base: "die" }, { word: "handdoek", base: "handdoek" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+      - { target: "Ek het 'n handdoek.", ipa: "ɛk ɦɛt ə ˈɦanduk", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "handdoek", base: "handdoek" }] }
+  - id: "af-2808"
+    target: "sakdoek"
+    ipa: "ˈsakduk"
+    phonetic: "[ˈsakduk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sakdoeke" }]
+    examples:
+      - { target: "Ek het 'n sakdoek.", ipa: "ɛk ɦɛt ə ˈsakduk", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "hê" }, { word: "n", base: "'n" }, { word: "sakdoek", base: "sakdoek" }] }
+      - { target: "Die sakdoek is nuut.", ipa: "di ˈsakduk əs nyt", bases: [{ word: "Die", base: "die" }, { word: "sakdoek", base: "sakdoek" }, { word: "is", base: "wees" }, { word: "nuut", base: "nuut" }] }
+  - id: "af-2809"
+    target: "kers"
+    ipa: "kɛrs"
+    phonetic: "[kɛrs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kerse" }]
+    examples:
+      - { target: "Die kers is klein.", ipa: "di kɛrs əs kləin", bases: [{ word: "Die", base: "die" }, { word: "kers", base: "kers" }, { word: "is", base: "wees" }, { word: "klein", base: "klein" }] }
+      - { target: "Ek koop 'n kers.", ipa: "ɛk kuəp ə kɛrs", bases: [{ word: "Ek", base: "ek" }, { word: "koop", base: "koop" }, { word: "n", base: "'n" }, { word: "kers", base: "kers" }] }
+  - id: "af-2810"
+    target: "vlag"
+    ipa: "flax"
+    phonetic: "[fɫaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["things"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vlae" }]
+    examples:
+      - { target: "Die vlag is groot.", ipa: "di flax əs xruət", bases: [{ word: "Die", base: "die" }, { word: "vlag", base: "vlag" }, { word: "is", base: "wees" }, { word: "groot", base: "groot" }] }
+      - { target: "Ek sien die vlag.", ipa: "ɛk sin di flax", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "vlag", base: "vlag" }] }

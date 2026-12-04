@@ -1,0 +1,694 @@
+schema: 1
+id: "nl-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-1900"
+    target: "al"
+    ipa: "ɑl"
+    phonetic: "[ɑlˤ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben al thuis.", ipa: "ɪk bɛn ɑl tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "al", base: "al" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Heb je het al?", ipa: "ɦɛp jə ɦɛt ɑl", bases: [{ word: "Heb", base: "hebben" }, { word: "je", base: "je" }, { word: "het", base: "het" }, { word: "al", base: "al" }] }
+  - id: "nl-1901"
+    target: "nog"
+    ipa: "nɔx"
+    phonetic: "[nɔx]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet nog.", ipa: "ɪk eːt nɔx", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "nog", base: "nog" }] }
+      - { target: "Hij is nog hier.", ipa: "ɦɛi ɪs nɔx ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "nog", base: "nog" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1902"
+    target: "ook"
+    ipa: "oːk"
+    phonetic: "[oʊk]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben ook student.", ipa: "ɪk bɛn oːk styˈdɛnt", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "ook", base: "ook" }, { word: "student", base: "student" }] }
+      - { target: "Zij is ook hier.", ipa: "zɛi ɪs oːk ɦir", bases: [{ word: "Zij", base: "zij" }, { word: "is", base: "zijn" }, { word: "ook", base: "ook" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1903"
+    target: "heel"
+    ipa: "ɦeːl"
+    phonetic: "[ɦeɪlˤ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het huis is heel groot.", ipa: "ɦɛt ɦœys ɪs ɦeːl ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "huis", base: "huis" }, { word: "is", base: "zijn" }, { word: "heel", base: "heel" }, { word: "groot", base: "groot" }] }
+      - { target: "Het water is heel goed.", ipa: "ɦɛt ˈʋaːtər ɪs ɦeːl ɣut", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "heel", base: "heel" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1904"
+    target: "erg"
+    ipa: "ɛrx"
+    phonetic: "[ɛrx]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is erg klein.", ipa: "ɦɛt ɪs ɛrx klɛin", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "erg", base: "erg" }, { word: "klein", base: "klein" }] }
+      - { target: "Dat is erg goed.", ipa: "dɑt ɪs ɛrx ɣut", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "erg", base: "erg" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1905"
+    target: "te"
+    ipa: "tə"
+    phonetic: "[tə]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is te groot.", ipa: "ɦɛt ɪs tə ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "te", base: "te" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik eet te veel.", ipa: "ɪk eːt tə veːl", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "te", base: "te" }, { word: "veel", base: "veel" }] }
+  - id: "nl-1906"
+    target: "veel"
+    ipa: "veːl"
+    phonetic: "[veɪlˤ]"
+    phonetic_source: "rules"
+    pos: "other"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb veel water.", ipa: "ɪk ɦɛp veːl ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "veel", base: "veel" }, { word: "water", base: "water" }] }
+      - { target: "Ik eet veel.", ipa: "ɪk eːt veːl", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "veel", base: "veel" }] }
+  - id: "nl-1907"
+    target: "weinig"
+    ipa: "ˈʋɛinəx"
+    phonetic: "[ˈʋɛɪnəx]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb weinig water.", ipa: "ɪk ɦɛp ˈʋɛinəx ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "weinig", base: "weinig" }, { word: "water", base: "water" }] }
+      - { target: "Ik eet weinig.", ipa: "ɪk eːt ˈʋɛinəx", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "weinig", base: "weinig" }] }
+  - id: "nl-1908"
+    target: "altijd"
+    ipa: "ˈɑltɛit"
+    phonetic: "[ˈɑlˤtɛɪt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet altijd thuis.", ipa: "ɪk eːt ˈɑltɛit tœys", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "altijd", base: "altijd" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is altijd hier.", ipa: "ɦɛi ɪs ˈɑltɛit ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "altijd", base: "altijd" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1909"
+    target: "nooit"
+    ipa: "noːit"
+    phonetic: "[noːit]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij is nooit thuis.", ipa: "ɦɛi ɪs noːit tœys", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "nooit", base: "nooit" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Ik ben nooit hier.", ipa: "ɪk bɛn noːit ɦir", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "nooit", base: "nooit" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1910"
+    target: "soms"
+    ipa: "sɔms"
+    phonetic: "[sɔms]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Soms eet ik thuis.", ipa: "sɔms eːt ɪk tœys", bases: [{ word: "Soms", base: "soms" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is soms hier.", ipa: "ɦɛi ɪs sɔms ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "soms", base: "soms" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1911"
+    target: "vaak"
+    ipa: "vaːk"
+    phonetic: "[vaːk]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben vaak thuis.", ipa: "ɪk bɛn vaːk tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "vaak", base: "vaak" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Jij bent vaak hier.", ipa: "jɛi bɛnt vaːk ɦir", bases: [{ word: "Jij", base: "jij" }, { word: "bent", base: "zijn" }, { word: "vaak", base: "vaak" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1912"
+    target: "vandaag"
+    ipa: "vɑnˈdaːx"
+    phonetic: "[vɑnˈdaːx]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is vandaag goed.", ipa: "ɦɛt ɪs vɑnˈdaːx ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "vandaag", base: "vandaag" }, { word: "goed", base: "goed" }] }
+      - { target: "Ik ben vandaag thuis.", ipa: "ɪk bɛn vɑnˈdaːx tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "vandaag", base: "vandaag" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1913"
+    target: "morgen"
+    ipa: "ˈmɔrɣən"
+    phonetic: "[ˈmɔrɣən]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Morgen ben ik hier.", ipa: "ˈmɔrɣən bɛn ɪk ɦir", bases: [{ word: "Morgen", base: "morgen" }, { word: "ben", base: "zijn" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }] }
+      - { target: "Ik ben morgen thuis.", ipa: "ɪk bɛn ˈmɔrɣən tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "morgen", base: "morgen" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1914"
+    target: "gisteren"
+    ipa: "ˈɣɪstərən"
+    phonetic: "[ˈɣɪstərən]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Gisteren was ik thuis.", ipa: "ˈɣɪstərən ʋɑs ɪk tœys", bases: [{ word: "Gisteren", base: "gisteren" }, { word: "was", base: "zijn" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij was gisteren hier.", ipa: "ɦɛi ʋɑs ˈɣɪstərən ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "was", base: "zijn" }, { word: "gisteren", base: "gisteren" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1915"
+    target: "nu"
+    ipa: "ny"
+    phonetic: "[ny]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben nu thuis.", ipa: "ɪk bɛn ny tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "nu", base: "nu" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Nu eet ik.", ipa: "ny eːt ɪk", bases: [{ word: "Nu", base: "nu" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }] }
+  - id: "nl-1916"
+    target: "straks"
+    ipa: "strɑks"
+    phonetic: "[strɑks]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben straks hier.", ipa: "ɪk bɛn strɑks ɦir", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "straks", base: "straks" }, { word: "hier", base: "hier" }] }
+      - { target: "Tot straks.", ipa: "tɔt strɑks", bases: [{ word: "Tot", base: "tot" }, { word: "straks", base: "straks" }] }
+  - id: "nl-1917"
+    target: "overal"
+    ipa: "ˈoːvərɑl"
+    phonetic: "[ˈoʊvərɑlˤ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Water is overal.", ipa: "ˈʋaːtər ɪs ˈoːvərɑl", bases: [{ word: "Water", base: "water" }, { word: "is", base: "zijn" }, { word: "overal", base: "overal" }] }
+      - { target: "Ik zoek overal.", ipa: "ɪk zuk ˈoːvərɑl", bases: [{ word: "Ik", base: "ik" }, { word: "zoek", base: "zoeken" }, { word: "overal", base: "overal" }] }
+  - id: "nl-1918"
+    target: "ergens"
+    ipa: "ˈɛrɣəns"
+    phonetic: "[ˈɛrɣəns]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet ergens.", ipa: "ɪk eːt ˈɛrɣəns", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "ergens", base: "ergens" }] }
+      - { target: "Ergens is er water.", ipa: "ˈɛrɣəns ɪs ɛr ˈʋaːtər", bases: [{ word: "Ergens", base: "ergens" }, { word: "is", base: "zijn" }, { word: "er", base: "er" }, { word: "water", base: "water" }] }
+  - id: "nl-1919"
+    target: "nergens"
+    ipa: "ˈnɛrɣəns"
+    phonetic: "[ˈnɛrɣəns]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben nergens.", ipa: "ɪk bɛn ˈnɛrɣəns", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "nergens", base: "nergens" }] }
+      - { target: "Ik zie nergens water.", ipa: "ɪk zi ˈnɛrɣəns ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "zie", base: "zien" }, { word: "nergens", base: "nergens" }, { word: "water", base: "water" }] }
+  - id: "nl-1920"
+    target: "zo"
+    ipa: "zoː"
+    phonetic: "[zoʊ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is zo goed.", ipa: "ɦɛt ɪs zoː ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "zo", base: "zo" }, { word: "goed", base: "goed" }] }
+      - { target: "Zo is het.", ipa: "zoː ɪs ɦɛt", bases: [{ word: "Zo", base: "zo" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }] }
+  - id: "nl-1921"
+    target: "zeer"
+    ipa: "zeːr"
+    phonetic: "[zɪːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dat is zeer groot.", ipa: "dɑt ɪs zeːr ɣroːt", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "zeer", base: "zeer" }, { word: "groot", base: "groot" }] }
+      - { target: "Het water is zeer goed.", ipa: "ɦɛt ˈʋaːtər ɪs zeːr ɣut", bases: [{ word: "Het", base: "het" }, { word: "water", base: "water" }, { word: "is", base: "zijn" }, { word: "zeer", base: "zeer" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1922"
+    target: "echt"
+    ipa: "ɛxt"
+    phonetic: "[ɛxt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is echt goed.", ipa: "ɦɛt ɪs ɛxt ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "echt", base: "echt" }, { word: "goed", base: "goed" }] }
+      - { target: "Dat is echt groot.", ipa: "dɑt ɪs ɛxt ɣroːt", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "echt", base: "echt" }, { word: "groot", base: "groot" }] }
+  - id: "nl-1923"
+    target: "alleen"
+    ipa: "ɑˈleːn"
+    phonetic: "[ɑˈleɪn]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben alleen.", ipa: "ɪk bɛn ɑˈleːn", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "alleen", base: "alleen" }] }
+      - { target: "Alleen hij is hier.", ipa: "ɑˈleːn ɦɛi ɪs ɦir", bases: [{ word: "Alleen", base: "alleen" }, { word: "hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1924"
+    target: "samen"
+    ipa: "ˈsaːmən"
+    phonetic: "[ˈsaːmən]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wij zijn samen thuis.", ipa: "ʋɛi zɛin ˈsaːmən tœys", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "samen", base: "samen" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Jullie eten samen.", ipa: "ˈjʏli ˈeːtən ˈsaːmən", bases: [{ word: "Jullie", base: "jullie" }, { word: "eten", base: "eten" }, { word: "samen", base: "samen" }] }
+  - id: "nl-1925"
+    target: "eigenlijk"
+    ipa: "ˈɛiɣənlək"
+    phonetic: "[ˈɛɪɣənlək]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben eigenlijk student.", ipa: "ɪk bɛn ˈɛiɣənlək styˈdɛnt", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "eigenlijk", base: "eigenlijk" }, { word: "student", base: "student" }] }
+      - { target: "Eigenlijk is het goed.", ipa: "ˈɛiɣənlək ɪs ɦɛt ɣut", bases: [{ word: "Eigenlijk", base: "eigenlijk" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1926"
+    target: "juist"
+    ipa: "jœyst"
+    phonetic: "[jœʏst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dat is juist.", ipa: "dɑt ɪs jœyst", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "juist", base: "juist" }] }
+      - { target: "Juist hier is het goed.", ipa: "jœyst ɦir ɪs ɦɛt ɣut", bases: [{ word: "Juist", base: "juist" }, { word: "hier", base: "hier" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1927"
+    target: "net"
+    ipa: "nɛt"
+    phonetic: "[nɛt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben net thuis.", ipa: "ɪk bɛn nɛt tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "net", base: "net" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is er net.", ipa: "ɦɛi ɪs ɛr nɛt", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "er", base: "er" }, { word: "net", base: "net" }] }
+  - id: "nl-1928"
+    target: "bijna"
+    ipa: "ˈbɛinaː"
+    phonetic: "[ˈbɛɪnaː]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben bijna thuis.", ipa: "ɪk bɛn ˈbɛinaː tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "bijna", base: "bijna" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Het is bijna goed.", ipa: "ɦɛt ɪs ˈbɛinaː ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "bijna", base: "bijna" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1929"
+    target: "genoeg"
+    ipa: "ɣəˈnux"
+    phonetic: "[ɣəˈnux]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dat is genoeg.", ipa: "dɑt ɪs ɣəˈnux", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "genoeg", base: "genoeg" }] }
+      - { target: "Ik heb genoeg water.", ipa: "ɪk ɦɛp ɣəˈnux ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "genoeg", base: "genoeg" }, { word: "water", base: "water" }] }
+  - id: "nl-1930"
+    target: "ongeveer"
+    ipa: "ɔŋɣəˈveːr"
+    phonetic: "[ɔŋɣəˈvɪːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het kost ongeveer tien euro.", ipa: "ɦɛt kɔst ɔŋɣəˈveːr tin ˈøːroː", bases: [{ word: "Het", base: "het" }, { word: "kost", base: "kosten" }, { word: "ongeveer", base: "ongeveer" }, { word: "tien", base: "tien" }, { word: "euro", base: "euro" }] }
+      - { target: "Ik ben ongeveer twintig.", ipa: "ɪk bɛn ɔŋɣəˈveːr ˈtʋɪntəx", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "ongeveer", base: "ongeveer" }, { word: "twintig", base: "twintig" }] }
+  - id: "nl-1931"
+    target: "toch"
+    ipa: "tɔx"
+    phonetic: "[tɔx]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is toch goed.", ipa: "ɦɛt ɪs tɔx ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "toch", base: "toch" }, { word: "goed", base: "goed" }] }
+      - { target: "Ik ben toch hier.", ipa: "ɪk bɛn tɔx ɦir", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "toch", base: "toch" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1932"
+    target: "dan"
+    ipa: "dɑn"
+    phonetic: "[dɑn]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dan eet ik.", ipa: "dɑn eːt ɪk", bases: [{ word: "Dan", base: "dan" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }] }
+      - { target: "Dan ben ik thuis.", ipa: "dɑn bɛn ɪk tœys", bases: [{ word: "Dan", base: "dan" }, { word: "ben", base: "zijn" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1933"
+    target: "eerst"
+    ipa: "eːrst"
+    phonetic: "[ɪːrst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Eerst eet ik.", ipa: "eːrst eːt ɪk", bases: [{ word: "Eerst", base: "eerst" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }] }
+      - { target: "Ik ben eerst thuis.", ipa: "ɪk bɛn eːrst tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "eerst", base: "eerst" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1934"
+    target: "later"
+    ipa: "ˈlaːtər"
+    phonetic: "[ˈlaːtər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet later.", ipa: "ɪk eːt ˈlaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "later", base: "later" }] }
+      - { target: "Later is het goed.", ipa: "ˈlaːtər ɪs ɦɛt ɣut", bases: [{ word: "Later", base: "later" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1935"
+    target: "eerder"
+    ipa: "ˈeːrdər"
+    phonetic: "[ˈɪːrdər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben eerder thuis.", ipa: "ɪk bɛn ˈeːrdər tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "eerder", base: "eerder" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is eerder hier.", ipa: "ɦɛi ɪs ˈeːrdər ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "eerder", base: "eerder" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1936"
+    target: "even"
+    ipa: "ˈeːvən"
+    phonetic: "[ˈeɪvən]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben even thuis.", ipa: "ɪk bɛn ˈeːvən tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "even", base: "even" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Ik ben even hier.", ipa: "ɪk bɛn ˈeːvən ɦir", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "even", base: "even" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1937"
+    target: "weer"
+    ipa: "ʋeːr"
+    phonetic: "[ʋɪːr]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben weer thuis.", ipa: "ɪk bɛn ʋeːr tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "weer", base: "weer" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Hij is weer hier.", ipa: "ɦɛi ɪs ʋeːr ɦir", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "weer", base: "weer" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1938"
+    target: "snel"
+    ipa: "snɛl"
+    phonetic: "[snɛlˤ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij eet snel.", ipa: "ɦɛi eːt snɛl", bases: [{ word: "Hij", base: "hij" }, { word: "eet", base: "eten" }, { word: "snel", base: "snel" }] }
+      - { target: "Dat is snel.", ipa: "dɑt ɪs snɛl", bases: [{ word: "Dat", base: "dat" }, { word: "is", base: "zijn" }, { word: "snel", base: "snel" }] }
+  - id: "nl-1939"
+    target: "hard"
+    ipa: "ɦɑrt"
+    phonetic: "[ɦɑrt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik loop hard.", ipa: "ɪk loːp ɦɑrt", bases: [{ word: "Ik", base: "ik" }, { word: "loop", base: "lopen" }, { word: "hard", base: "hard" }] }
+      - { target: "Hij praat hard.", ipa: "ɦɛi praːt ɦɑrt", bases: [{ word: "Hij", base: "hij" }, { word: "praat", base: "praten" }, { word: "hard", base: "hard" }] }
+  - id: "nl-1940"
+    target: "vroeg"
+    ipa: "vrux"
+    phonetic: "[vrux]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }, { id: "n2", kind: "homograph", ref: "nl-1808" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet vroeg.", ipa: "ɪk eːt vrux", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "vroeg", base: "vroeg" }] }
+      - { target: "Het is vroeg.", ipa: "ɦɛt ɪs vrux", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "vroeg", base: "vroeg" }] }
+  - id: "nl-1941"
+    target: "laat"
+    ipa: "laːt"
+    phonetic: "[laːt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet laat.", ipa: "ɪk eːt laːt", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "laat", base: "laat" }] }
+      - { target: "Het is laat.", ipa: "ɦɛt ɪs laːt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "laat", base: "laat" }] }
+  - id: "nl-1942"
+    target: "meestal"
+    ipa: "ˈmeːstɑl"
+    phonetic: "[ˈmeɪstɑlˤ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben meestal thuis.", ipa: "ɪk bɛn ˈmeːstɑl tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "meestal", base: "meestal" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Jullie zijn meestal hier.", ipa: "ˈjʏli zɛin ˈmeːstɑl ɦir", bases: [{ word: "Jullie", base: "jullie" }, { word: "zijn", base: "zijn" }, { word: "meestal", base: "meestal" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1943"
+    target: "vooral"
+    ipa: "voːˈrɑl"
+    phonetic: "[voːˈrɑlˤ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik eet vooral thuis.", ipa: "ɪk eːt voːˈrɑl tœys", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "vooral", base: "vooral" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Ik drink vooral water.", ipa: "ɪk drɪŋk voːˈrɑl ˈʋaːtər", bases: [{ word: "Ik", base: "ik" }, { word: "drink", base: "drinken" }, { word: "vooral", base: "vooral" }, { word: "water", base: "water" }] }
+  - id: "nl-1944"
+    target: "tegelijk"
+    ipa: "təɣəˈlɛik"
+    phonetic: "[təɣəˈlɛɪk]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wij eten tegelijk.", ipa: "ʋɛi ˈeːtən təɣəˈlɛik", bases: [{ word: "Wij", base: "wij" }, { word: "eten", base: "eten" }, { word: "tegelijk", base: "tegelijk" }] }
+      - { target: "Wij zijn tegelijk hier.", ipa: "ʋɛi zɛin təɣəˈlɛik ɦir", bases: [{ word: "Wij", base: "wij" }, { word: "zijn", base: "zijn" }, { word: "tegelijk", base: "tegelijk" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1945"
+    target: "vanavond"
+    ipa: "vɑˈnaːvɔnt"
+    phonetic: "[vɑˈnaːvɔnt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben vanavond thuis.", ipa: "ɪk bɛn vɑˈnaːvɔnt tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "vanavond", base: "vanavond" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Vanavond eet ik hier.", ipa: "vɑˈnaːvɔnt eːt ɪk ɦir", bases: [{ word: "Vanavond", base: "vanavond" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1946"
+    target: "vanmiddag"
+    ipa: "ˈvɑnmɪdɑx"
+    phonetic: "[ˈvɑnmɪdɑx]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik ben vanmiddag thuis.", ipa: "ɪk bɛn ˈvɑnmɪdɑx tœys", bases: [{ word: "Ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "vanmiddag", base: "vanmiddag" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Vanmiddag eet ik hier.", ipa: "ˈvɑnmɪdɑx eːt ɪk ɦir", bases: [{ word: "Vanmiddag", base: "vanmiddag" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1947"
+    target: "vroeger"
+    ipa: "ˈvruɣər"
+    phonetic: "[ˈvruɣər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Vroeger woonde ik hier.", ipa: "ˈvruɣər ˈʋoːndə ɪk ɦir", bases: [{ word: "Vroeger", base: "vroeger" }, { word: "woonde", base: "wonen" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }] }
+      - { target: "Vroeger was ik klein.", ipa: "ˈvruɣər ʋɑs ɪk klɛin", bases: [{ word: "Vroeger", base: "vroeger" }, { word: "was", base: "zijn" }, { word: "ik", base: "ik" }, { word: "klein", base: "klein" }] }
+  - id: "nl-1948"
+    target: "toen"
+    ipa: "tun"
+    phonetic: "[tun]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Toen woonde ik hier.", ipa: "tun ˈʋoːndə ɪk ɦir", bases: [{ word: "Toen", base: "toen" }, { word: "woonde", base: "wonen" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }] }
+      - { target: "Toen at ik thuis.", ipa: "tun ɑt ɪk tœys", bases: [{ word: "Toen", base: "toen" }, { word: "at", base: "eten" }, { word: "ik", base: "ik" }, { word: "thuis", base: "thuis" }] }
+  - id: "nl-1949"
+    target: "meteen"
+    ipa: "məˈteːn"
+    phonetic: "[məˈteɪn]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik kom meteen.", ipa: "ɪk kɔm məˈteːn", bases: [{ word: "Ik", base: "ik" }, { word: "kom", base: "komen" }, { word: "meteen", base: "meteen" }] }
+      - { target: "Hij eet meteen.", ipa: "ɦɛi eːt məˈteːn", bases: [{ word: "Hij", base: "hij" }, { word: "eet", base: "eten" }, { word: "meteen", base: "meteen" }] }
+  - id: "nl-1950"
+    target: "steeds"
+    ipa: "steːts"
+    phonetic: "[steɪts]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hij vraagt steeds.", ipa: "ɦɛi vraːxt steːts", bases: [{ word: "Hij", base: "hij" }, { word: "vraagt", base: "vragen" }, { word: "steeds", base: "steeds" }] }
+      - { target: "Ik eet steeds.", ipa: "ɪk eːt steːts", bases: [{ word: "Ik", base: "ik" }, { word: "eet", base: "eten" }, { word: "steeds", base: "steeds" }] }
+  - id: "nl-1951"
+    target: "helemaal"
+    ipa: "ˈɦeːləmaːl"
+    phonetic: "[ˈɦeɪləmaːlˤ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is helemaal goed.", ipa: "ɦɛt ɪs ˈɦeːləmaːl ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "helemaal", base: "helemaal" }, { word: "goed", base: "goed" }] }
+      - { target: "Het is helemaal niet groot.", ipa: "ɦɛt ɪs ˈɦeːləmaːl nit ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "helemaal", base: "helemaal" }, { word: "niet", base: "niet" }, { word: "groot", base: "groot" }] }
+  - id: "nl-1952"
+    target: "vrij"
+    ipa: "vrɛi"
+    phonetic: "[vrɛɪ]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is vrij goed.", ipa: "ɦɛt ɪs vrɛi ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "vrij", base: "vrij" }, { word: "goed", base: "goed" }] }
+      - { target: "Hij is vrij groot.", ipa: "ɦɛi ɪs vrɛi ɣroːt", bases: [{ word: "Hij", base: "hij" }, { word: "is", base: "zijn" }, { word: "vrij", base: "vrij" }, { word: "groot", base: "groot" }] }
+  - id: "nl-1953"
+    target: "verder"
+    ipa: "ˈvɛrdər"
+    phonetic: "[ˈvɛrdər]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ik heb verder niets.", ipa: "ɪk ɦɛp ˈvɛrdər nits", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "verder", base: "verder" }, { word: "niets", base: "niets" }] }
+      - { target: "Verder is het goed.", ipa: "ˈvɛrdər ɪs ɦɛt ɣut", bases: [{ word: "Verder", base: "verder" }, { word: "is", base: "zijn" }, { word: "het", base: "het" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1954"
+    target: "trouwens"
+    ipa: "ˈtrɑuəns"
+    phonetic: "[ˈtrɑʊəns]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Trouwens, ik ben thuis.", ipa: "ˈtrɑuəns ɪk bɛn tœys", bases: [{ word: "Trouwens", base: "trouwens" }, { word: "ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Het is trouwens goed.", ipa: "ɦɛt ɪs ˈtrɑuəns ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "trouwens", base: "trouwens" }, { word: "goed", base: "goed" }] }
+  - id: "nl-1955"
+    target: "vervolgens"
+    ipa: "vərˈvɔlɣəns"
+    phonetic: "[vərˈvɔlˤɣəns]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Eerst eet ik, vervolgens ben ik thuis.", ipa: "eːrst eːt ɪk vərˈvɔlɣəns bɛn ɪk tœys", bases: [{ word: "Eerst", base: "eerst" }, { word: "eet", base: "eten" }, { word: "ik", base: "ik" }, { word: "vervolgens", base: "vervolgens" }, { word: "ben", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Vervolgens ben ik hier.", ipa: "vərˈvɔlɣəns bɛn ɪk ɦir", bases: [{ word: "Vervolgens", base: "vervolgens" }, { word: "ben", base: "zijn" }, { word: "ik", base: "ik" }, { word: "hier", base: "hier" }] }
+  - id: "nl-1956"
+    target: "dus"
+    ipa: "dʏs"
+    phonetic: "[dʏs]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["adverbs"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Het is laat, dus ik ben thuis.", ipa: "ɦɛt ɪs laːt dʏs ɪk bɛn tœys", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "laat", base: "laat" }, { word: "dus", base: "dus" }, { word: "ik", base: "ik" }, { word: "ben", base: "zijn" }, { word: "thuis", base: "thuis" }] }
+      - { target: "Het is dus goed.", ipa: "ɦɛt ɪs dʏs ɣut", bases: [{ word: "Het", base: "het" }, { word: "is", base: "zijn" }, { word: "dus", base: "dus" }, { word: "goed", base: "goed" }] }

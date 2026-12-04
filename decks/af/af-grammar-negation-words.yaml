@@ -1,0 +1,32 @@
+schema: 1
+id: "af-grammar-negation-words"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "af-0640"
+    target: "nie"
+    ipa: "ni"
+    phonetic: "[ni]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["grammar", "adv"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek eet nie.", ipa: "ɛk iət ni", bases: [{ word: "Ek", base: "ek" }, { word: "eet", base: "eet" }, { word: "nie", base: "nie" }] }
+      - { target: "Hy werk nie hier nie.", ipa: "ɦəi vɛrk ni ɦir ni", bases: [{ word: "Hy", base: "hy" }, { word: "werk", base: "werk" }, { word: "nie", base: "nie" }, { word: "hier", base: "hier" }] }
+  - id: "af-0641"
+    target: "moenie"
+    ipa: "ˈmuni"
+    phonetic: "[ˈmuni]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["grammar", "particle"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Moenie huil nie.", ipa: "ˈmuni ɦœil ni", bases: [{ word: "Moenie", base: "moenie" }, { word: "huil", base: "huil" }, { word: "nie", base: "nie" }] }
+      - { target: "Moenie werk nie.", ipa: "ˈmuni vɛrk ni", bases: [{ word: "Moenie", base: "moenie" }, { word: "werk", base: "werk" }, { word: "nie", base: "nie" }] }

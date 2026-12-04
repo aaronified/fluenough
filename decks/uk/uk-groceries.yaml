@@ -1,0 +1,225 @@
+schema: 1
+id: "uk-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "uk-2350"
+    target: "консерви"
+    reading: "konservy"
+    ipa: "kɔnˈsɛrʋɪ"
+    phonetic: "[kon̪ˈs̪ɛɾʋe]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2351"
+    target: "продукти"
+    reading: "produkty"
+    ipa: "prɔˈduktɪ"
+    phonetic: "[pɾoˈd̪ukt̪e]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "uk-2352"
+    target: "кошик"
+    reading: "koshyk"
+    ipa: "ˈkɔʃɪk"
+    phonetic: "[ˈkɔʃek]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це кошик.", reading: "Tse koshyk.", ipa: "tsɛ ˈkɔʃɪk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "кошик", base: "кошик", reading: "koshyk" }] }
+  - id: "uk-2353"
+    target: "пакет"
+    reading: "paket"
+    ipa: "pɑˈkɛt"
+    phonetic: "[pɐˈkɛt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це пакет.", reading: "Tse paket.", ipa: "tsɛ pɑˈkɛt", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "пакет", base: "пакет", reading: "paket" }] }
+  - id: "uk-2354"
+    target: "каса"
+    reading: "kasa"
+    ipa: "ˈkɑsɑ"
+    phonetic: "[ˈkɑs̪ɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це каса.", reading: "Tse kasa.", ipa: "tsɛ ˈkɑsɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "каса", base: "каса", reading: "kasa" }] }
+  - id: "uk-2355"
+    target: "касир"
+    reading: "kasyr"
+    ipa: "kɑˈsɪr"
+    phonetic: "[kɐˈs̪ɪ̞ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це касир.", reading: "Tse kasyr.", ipa: "tsɛ kɑˈsɪr", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "касир", base: "касир", reading: "kasyr" }] }
+  - id: "uk-2356"
+    target: "ціна"
+    reading: "tsina"
+    ipa: "tsʲiˈnɑ"
+    phonetic: "[t̪s̪ʲiˈn̪ɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це ціна.", reading: "Tse tsina.", ipa: "tsɛ tsʲiˈnɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "ціна", base: "ціна", reading: "tsina" }] }
+  - id: "uk-2357"
+    target: "гривня"
+    reading: "hryvnia"
+    ipa: "ˈɦrɪʋnʲɑ"
+    phonetic: "[ˈɦɾɪ̞wn̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це гривня.", reading: "Tse hryvnia.", ipa: "tsɛ ˈɦrɪʋnʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "гривня", base: "гривня", reading: "hryvnia" }] }
+  - id: "uk-2358"
+    target: "копійка"
+    reading: "kopiika"
+    ipa: "kɔˈpijkɑ"
+    phonetic: "[koˈpijkɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це копійка.", reading: "Tse kopiika.", ipa: "tsɛ kɔˈpijkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "копійка", base: "копійка", reading: "kopiika" }] }
+  - id: "uk-2359"
+    target: "знижка"
+    reading: "znyzhka"
+    ipa: "ˈznɪʒkɑ"
+    phonetic: "[ˈz̪n̪ɪ̞ʒkɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це знижка.", reading: "Tse znyzhka.", ipa: "tsɛ ˈznɪʒkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "знижка", base: "знижка", reading: "znyzhka" }] }
+  - id: "uk-2360"
+    target: "банка"
+    reading: "banka"
+    ipa: "ˈbɑnkɑ"
+    phonetic: "[ˈbɑn̪kɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це банка.", reading: "Tse banka.", ipa: "tsɛ ˈbɑnkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "банка", base: "банка", reading: "banka" }] }
+  - id: "uk-2361"
+    target: "полиця"
+    reading: "polytsia"
+    ipa: "pɔˈlɪtsʲɑ"
+    phonetic: "[poˈɫɪ̞t̪s̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це полиця.", reading: "Tse polytsia.", ipa: "tsɛ pɔˈlɪtsʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "полиця", base: "полиця", reading: "polytsia" }] }
+  - id: "uk-2362"
+    target: "візок"
+    reading: "vizok"
+    ipa: "ʋiˈzɔk"
+    phonetic: "[ʋiˈz̪ɔk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це візок.", reading: "Tse vizok.", ipa: "tsɛ ʋiˈzɔk", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "візок", base: "візок", reading: "vizok" }] }
+  - id: "uk-2363"
+    target: "булка"
+    reading: "bulka"
+    ipa: "ˈbulkɑ"
+    phonetic: "[ˈbuɫkɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це булка.", reading: "Tse bulka.", ipa: "tsɛ ˈbulkɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "булка", base: "булка", reading: "bulka" }] }
+  - id: "uk-2364"
+    target: "пекарня"
+    reading: "pekarnia"
+    ipa: "pɛˈkɑrʲnʲɑ"
+    phonetic: "[peˈkɑɾʲn̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це пекарня.", reading: "Tse pekarnia.", ipa: "tsɛ pɛˈkɑrʲnʲɑ", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "пекарня", base: "пекарня", reading: "pekarnia" }] }
+  - id: "uk-2365"
+    target: "магазин"
+    reading: "mahazyn"
+    ipa: "mɑɦɑˈzɪn"
+    phonetic: "[mɐɦɐˈz̪ɪ̞n̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це магазин.", reading: "Tse mahazyn.", ipa: "tsɛ mɑɦɑˈzɪn", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "магазин", base: "магазин", reading: "mahazyn" }] }
+  - id: "uk-2366"
+    target: "супермаркет"
+    reading: "supermarket"
+    ipa: "supɛrˈmɑrkɛt"
+    phonetic: "[s̪ʊpeɾˈmɑɾket̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["groceries"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Це супермаркет.", reading: "Tse supermarket.", ipa: "tsɛ supɛrˈmɑrkɛt", bases: [{ word: "Це", base: "це", reading: "tse" }, { word: "супермаркет", base: "супермаркет", reading: "supermarket" }] }

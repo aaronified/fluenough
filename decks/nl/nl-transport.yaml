@@ -1,0 +1,178 @@
+schema: 1
+id: "nl-transport"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "nl-3100"
+    target: "auto"
+    ipa: "ˈɑutoː"
+    phonetic: "[ˈɑʊtoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "auto's" }]
+    examples:
+      - { target: "Ik heb een auto.", ipa: "ɪk ɦɛp ən ˈɑutoː", bases: [{ word: "Ik", base: "ik" }, { word: "heb", base: "hebben" }, { word: "een", base: "een" }, { word: "auto", base: "auto" }] }
+      - { target: "Ik ga met de auto.", ipa: "ɪk ɣaː mɛt də ˈɑutoː", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "met", base: "met" }, { word: "de", base: "de" }, { word: "auto", base: "auto" }] }
+  - id: "nl-3101"
+    target: "fiets"
+    ipa: "fits"
+    phonetic: "[fits]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "fietsen" }]
+    examples:
+      - { target: "Mijn fiets is rood.", ipa: "mɛin fits ɪs roːt", bases: [{ word: "Mijn", base: "mijn" }, { word: "fiets", base: "fiets" }, { word: "is", base: "zijn" }, { word: "rood", base: "rood" }] }
+      - { target: "Ik ga met de fiets naar huis.", ipa: "ɪk ɣaː mɛt də fits naːr ɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "met", base: "met" }, { word: "de", base: "de" }, { word: "fiets", base: "fiets" }, { word: "naar", base: "naar" }, { word: "huis", base: "huis" }] }
+  - id: "nl-3102"
+    target: "trein"
+    ipa: "trɛin"
+    phonetic: "[trɛɪn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "treinen" }]
+    examples:
+      - { target: "De trein is snel.", ipa: "də trɛin ɪs snɛl", bases: [{ word: "De", base: "de" }, { word: "trein", base: "trein" }, { word: "is", base: "zijn" }, { word: "snel", base: "snel" }] }
+      - { target: "Ik neem de trein.", ipa: "ɪk neːm də trɛin", bases: [{ word: "Ik", base: "ik" }, { word: "neem", base: "nemen" }, { word: "de", base: "de" }, { word: "trein", base: "trein" }] }
+  - id: "nl-3103"
+    target: "bus"
+    ipa: "bʏs"
+    phonetic: "[bʏs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bussen" }]
+    examples:
+      - { target: "De bus is groot.", ipa: "də bʏs ɪs ɣroːt", bases: [{ word: "De", base: "de" }, { word: "bus", base: "bus" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik wacht op de bus.", ipa: "ɪk ʋɑxt ɔp də bʏs", bases: [{ word: "Ik", base: "ik" }, { word: "wacht", base: "wachten" }, { word: "op", base: "op" }, { word: "de", base: "de" }, { word: "bus", base: "bus" }] }
+  - id: "nl-3104"
+    target: "tram"
+    ipa: "trɑm"
+    phonetic: "[trɑm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "trams" }]
+    examples:
+      - { target: "Ik neem de tram naar huis.", ipa: "ɪk neːm də trɑm naːr ɦœys", bases: [{ word: "Ik", base: "ik" }, { word: "neem", base: "nemen" }, { word: "de", base: "de" }, { word: "tram", base: "tram" }, { word: "naar", base: "naar" }, { word: "huis", base: "huis" }] }
+      - { target: "De tram is vol.", ipa: "də trɑm ɪs vɔl", bases: [{ word: "De", base: "de" }, { word: "tram", base: "tram" }, { word: "is", base: "zijn" }, { word: "vol", base: "vol" }] }
+  - id: "nl-3105"
+    target: "metro"
+    ipa: "ˈmeːtroː"
+    phonetic: "[ˈmeɪtroː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "metro's" }]
+    examples:
+      - { target: "De metro is snel.", ipa: "də ˈmeːtroː ɪs snɛl", bases: [{ word: "De", base: "de" }, { word: "metro", base: "metro" }, { word: "is", base: "zijn" }, { word: "snel", base: "snel" }] }
+      - { target: "De metro is druk.", ipa: "də ˈmeːtroː ɪs drʏk", bases: [{ word: "De", base: "de" }, { word: "metro", base: "metro" }, { word: "is", base: "zijn" }, { word: "druk", base: "druk" }] }
+  - id: "nl-3106"
+    target: "vliegtuig"
+    ipa: "ˈvlixtœyx"
+    phonetic: "[ˈvlixtœʏx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vliegtuigen" }]
+    examples:
+      - { target: "Het vliegtuig is groot.", ipa: "ɦɛt ˈvlixtœyx ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "vliegtuig", base: "vliegtuig" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga met het vliegtuig.", ipa: "ɪk ɣaː mɛt ɦɛt ˈvlixtœyx", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "met", base: "met" }, { word: "het", base: "het" }, { word: "vliegtuig", base: "vliegtuig" }] }
+  - id: "nl-3107"
+    target: "boot"
+    ipa: "boːt"
+    phonetic: "[boʊt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boten" }]
+    examples:
+      - { target: "De boot is klein.", ipa: "də boːt ɪs klɛin", bases: [{ word: "De", base: "de" }, { word: "boot", base: "boot" }, { word: "is", base: "zijn" }, { word: "klein", base: "klein" }] }
+      - { target: "Ik ga met de boot.", ipa: "ɪk ɣaː mɛt də boːt", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "met", base: "met" }, { word: "de", base: "de" }, { word: "boot", base: "boot" }] }
+  - id: "nl-3108"
+    target: "taxi"
+    ipa: "ˈtɑksi"
+    phonetic: "[ˈtɑksi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "taxi's" }]
+    examples:
+      - { target: "Ik neem een taxi.", ipa: "ɪk neːm ən ˈtɑksi", bases: [{ word: "Ik", base: "ik" }, { word: "neem", base: "nemen" }, { word: "een", base: "een" }, { word: "taxi", base: "taxi" }] }
+      - { target: "De taxi is er.", ipa: "də ˈtɑksi ɪs ɛr", bases: [{ word: "De", base: "de" }, { word: "taxi", base: "taxi" }, { word: "is", base: "zijn" }, { word: "er", base: "er" }] }
+  - id: "nl-3109"
+    target: "station"
+    ipa: "staːˈʃɔn"
+    phonetic: "[staːˈʃɔn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stations" }]
+    examples:
+      - { target: "Het station is groot.", ipa: "ɦɛt staːˈʃɔn ɪs ɣroːt", bases: [{ word: "Het", base: "het" }, { word: "station", base: "station" }, { word: "is", base: "zijn" }, { word: "groot", base: "groot" }] }
+      - { target: "Ik ga naar het station.", ipa: "ɪk ɣaː naːr ɦɛt staːˈʃɔn", bases: [{ word: "Ik", base: "ik" }, { word: "ga", base: "gaan" }, { word: "naar", base: "naar" }, { word: "het", base: "het" }, { word: "station", base: "station" }] }
+  - id: "nl-3110"
+    target: "ticket"
+    ipa: "ˈtɪkət"
+    phonetic: "[ˈtɪkət]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tickets" }]
+    examples:
+      - { target: "Ik koop een ticket.", ipa: "ɪk koːp ən ˈtɪkət", bases: [{ word: "Ik", base: "ik" }, { word: "koop", base: "kopen" }, { word: "een", base: "een" }, { word: "ticket", base: "ticket" }] }
+      - { target: "Het ticket is duur.", ipa: "ɦɛt ˈtɪkət ɪs dyr", bases: [{ word: "Het", base: "het" }, { word: "ticket", base: "ticket" }, { word: "is", base: "zijn" }, { word: "duur", base: "duur" }] }
+  - id: "nl-3111"
+    target: "halte"
+    ipa: "ˈɦɑltə"
+    phonetic: "[ˈɦɑlˤtə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "haltes" }]
+    examples:
+      - { target: "Waar is de halte?", ipa: "ʋaːr ɪs də ˈɦɑltə", bases: [{ word: "Waar", base: "waar" }, { word: "is", base: "zijn" }, { word: "de", base: "de" }, { word: "halte", base: "halte" }] }
+      - { target: "De halte is daar.", ipa: "də ˈɦɑltə ɪs daːr", bases: [{ word: "De", base: "de" }, { word: "halte", base: "halte" }, { word: "is", base: "zijn" }, { word: "daar", base: "daar" }] }

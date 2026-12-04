@@ -1,0 +1,679 @@
+schema: 1
+id: "uk-en-adverbs"
+kind: "layer"
+core: "uk-adverbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adverbs"
+license: "CC-BY-SA-4.0"
+description: "Common adverbs: how something is done (quietly, slowly, well), how often (always, often, never), when (now, then, in the morning), where to (up, down, home), and words such as very, too, also, only, again and finally. Also too (me too), it is boring, nicely, and at once. Readings are based on ISO 15919. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "uk-1720":
+    native: "quite, entirely; not at all with не (ne)"
+    notes:
+      "n1": "зовсім (zovsim) means 'quite' or 'completely': Це зовсім добре (Tse zovsim dobre) is 'this is quite good'. With не (ne) it means 'not at all': Я зовсім не знаю (I don't know at all)."
+    examples:
+      "Я зовсім не знаю.":
+        native: "I don't know at all."
+        bases:
+          "Я": "I"
+          "зовсім": "quite, entirely"
+          "не": "not"
+          "знаю": "know"
+      "Це зовсім добре.":
+        native: "This is quite good."
+        bases:
+          "Це": "this"
+          "зовсім": "quite, entirely"
+          "добре": "well"
+  "uk-1721":
+    native: "quietly"
+    notes:
+      "n1": "тихо (tykho) is the adverb 'quietly'. The adjective тихий (quiet) is in the describing unit."
+    examples:
+      "Я тихо сплю.":
+        native: "I sleep quietly."
+        bases:
+          "Я": "I"
+          "тихо": "quietly"
+          "сплю": "sleep"
+  "uk-1722":
+    native: "loudly, aloud"
+    notes:
+      "n1": "голосно (holosno) is 'loudly' or 'aloud'. The adjective гучний (loud) is in the describing unit."
+    examples:
+      "Я голосно кажу.":
+        native: "I say it loudly."
+        bases:
+          "Я": "I"
+          "голосно": "loudly"
+          "кажу": "say"
+  "uk-1723":
+    native: "beautifully"
+    notes:
+      "n1": "красиво (krasyvo) is 'beautifully'. With це (tse) it says a thing is beautiful: Це красиво (this is beautiful)."
+    examples:
+      "Це красиво.":
+        native: "This is beautiful."
+        bases:
+          "Це": "this"
+          "красиво": "beautifully"
+  "uk-1724":
+    native: "interestingly"
+    notes:
+      "n1": "цікаво (tsikavo) is 'interestingly'. With це (tse) it says a thing is interesting: Це цікаво (this is interesting)."
+    examples:
+      "Це цікаво.":
+        native: "This is interesting."
+        bases:
+          "Це": "this"
+          "цікаво": "interestingly"
+  "uk-1725":
+    native: "merrily, cheerfully"
+    notes:
+      "n1": "весело (veselo) is 'merrily, cheerfully'. With це (tse) it says a thing is fun: Це весело (this is fun)."
+    examples:
+      "Це весело.":
+        native: "This is fun."
+        bases:
+          "Це": "this"
+          "весело": "merrily, cheerfully"
+  "uk-1726":
+    native: "at once, right away"
+    notes:
+      "n1": "одразу (odrazu) is 'at once, right away'. Its synonym відразу (vidrazu) means the same and is not taught here."
+    examples:
+      "Я іду одразу.":
+        native: "I am going right away."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "одразу": "at once"
+  "uk-1727":
+    native: "earlier, before"
+    notes:
+      "n1": "раніше (ranishe) is 'earlier, before'. Compare потім (afterwards) and тоді (then)."
+    examples:
+      "Я іду раніше.":
+        native: "I am going earlier."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "раніше": "earlier"
+  "uk-1728":
+    native: "now"
+    notes:
+      "n1": "зараз (zaraz) is 'now'. Compare раніше (earlier) and потім (later)."
+    examples:
+      "Я іду зараз.":
+        native: "I am going now."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "зараз": "now"
+      "Я зараз тут.":
+        native: "I am here now."
+        bases:
+          "Я": "I"
+          "зараз": "now"
+          "тут": "here"
+  "uk-1729":
+    native: "then, afterwards"
+    notes:
+      "n1": "потім (potim) is 'then, afterwards' in sequence. For 'at that time, then' use тоді (todi)."
+    examples:
+      "Я іду потім.":
+        native: "I am going later."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "потім": "then, afterwards"
+  "uk-1730":
+    native: "then, at that time"
+    notes:
+      "n1": "тоді (todi) is 'then, at that time'. Compare потім (afterwards)."
+    examples:
+      "Тоді я їм.":
+        native: "Then I eat."
+        bases:
+          "Тоді": "then, at that time"
+          "я": "I"
+          "їм": "eat"
+  "uk-1731":
+    native: "always"
+    notes:
+      "n1": "завжди (zavzhdy) is 'always'. The standard stress is за́вжди (zavzhdy); завжди́ (zavzhdy) is colloquial."
+    examples:
+      "Я завжди тут.":
+        native: "I am always here."
+        bases:
+          "Я": "I"
+          "завжди": "always"
+          "тут": "here"
+      "Я завжди думаю.":
+        native: "I always think."
+        bases:
+          "Я": "I"
+          "завжди": "always"
+          "думаю": "think"
+  "uk-1732":
+    native: "never"
+    notes:
+      "n1": "ніколи (nikoly) is 'never'. The verb still takes не (ne): Я ніколи не сплю (I never sleep)."
+    examples:
+      "Я ніколи не сплю.":
+        native: "I never sleep."
+        bases:
+          "Я": "I"
+          "ніколи": "never"
+          "не": "not"
+          "сплю": "sleep"
+  "uk-1733":
+    native: "often, frequently"
+    notes:
+      "n1": "часто (chasto) is 'often'. Its opposite is рідко (rarely), in this unit."
+    examples:
+      "Я часто ходжу тут.":
+        native: "I often walk here."
+        bases:
+          "Я": "I"
+          "часто": "often"
+          "ходжу": "walk"
+          "тут": "here"
+  "uk-1734":
+    native: "sometimes"
+    notes:
+      "n1": "іноді (inodi) is 'sometimes'."
+    examples:
+      "Я іноді їжджу.":
+        native: "I sometimes travel."
+        bases:
+          "Я": "I"
+          "іноді": "sometimes"
+          "їжджу": "travel"
+  "uk-1735":
+    native: "rarely, seldom"
+    notes:
+      "n1": "рідко (ridko) is 'rarely'. Its opposite is часто (often)."
+    examples:
+      "Я рідко п'ю.":
+        native: "I rarely drink."
+        bases:
+          "Я": "I"
+          "рідко": "rarely"
+          "п'ю": "drink"
+  "uk-1736":
+    native: "very, very much"
+    notes:
+      "n1": "дуже (duzhe) is 'very'. It goes before an adjective or adverb: дуже добре (very good)."
+    examples:
+      "Це дуже добре.":
+        native: "This is very good."
+        bases:
+          "Це": "this"
+          "дуже": "very"
+          "добре": "well"
+      "Я дуже люблю це.":
+        native: "I like this very much."
+        bases:
+          "Я": "I"
+          "дуже": "very"
+          "люблю": "love"
+          "це": "this"
+  "uk-1737":
+    native: "a little"
+    notes:
+      "n1": "трохи (trokhy) is 'a little': Я трохи їм (Ya trokhy yim) is 'I eat a little'."
+    examples:
+      "Я трохи їм.":
+        native: "I eat a little."
+        bases:
+          "Я": "I"
+          "трохи": "a little"
+          "їм": "eat"
+  "uk-1738":
+    native: "too, excessively"
+    notes:
+      "n1": "занадто (zanadto) is 'too, excessively'. Compare дуже (very)."
+    examples:
+      "Це занадто.":
+        native: "This is too much."
+        bases:
+          "Це": "this"
+          "занадто": "too (excessively)"
+  "uk-1739":
+    native: "also, too"
+    notes:
+      "n1": "також (takozh) is 'also, too'. The standard stress is та́кож (takozh)."
+    examples:
+      "Я також тут.":
+        native: "I am also here."
+        bases:
+          "Я": "I"
+          "також": "also, too"
+          "тут": "here"
+      "Я також знаю.":
+        native: "I also know."
+        bases:
+          "Я": "I"
+          "також": "also, too"
+          "знаю": "know"
+  "uk-1740":
+    native: "only"
+    notes:
+      "n1": "тільки (tilky) is 'only'. It goes before the word it limits: Тільки ти тут (only you are here)."
+    examples:
+      "Тільки ти тут.":
+        native: "Only you are here."
+        bases:
+          "Тільки": "only"
+          "ти": "you"
+          "тут": "here"
+  "uk-1741":
+    native: "only, merely, just"
+    notes:
+      "n1": "лише (lyshe) means the same as тільки (tilky); both are common."
+    examples:
+      "Лише ти знаєш.":
+        native: "Only you know."
+        bases:
+          "Лише": "only, merely"
+          "ти": "you"
+          "знаєш": "know"
+  "uk-1742":
+    native: "together"
+    notes:
+      "n1": "разом (razom) is 'together'."
+    examples:
+      "Ми тут разом.":
+        native: "We are here together."
+        bases:
+          "Ми": "we"
+          "тут": "here"
+          "разом": "together"
+  "uk-1743":
+    native: "fast, quickly"
+    notes:
+      "n1": "швидко (shvydko) is 'fast, quickly'. The adjective швидкий (fast) is in the describing unit."
+    examples:
+      "Я швидко їм.":
+        native: "I eat quickly."
+        bases:
+          "Я": "I"
+          "швидко": "quickly"
+          "їм": "eat"
+  "uk-1744":
+    native: "slowly"
+    notes:
+      "n1": "повільно (povilno) is 'slowly'. The adjective повільний (slow) is in the describing unit."
+    examples:
+      "Я повільно іду.":
+        native: "I am walking slowly."
+        bases:
+          "Я": "I"
+          "повільно": "slowly"
+          "іду": "go"
+  "uk-1745":
+    native: "almost, nearly"
+    notes:
+      "n1": "майже (maizhe) is 'almost, nearly'."
+    examples:
+      "Я майже сплю.":
+        native: "I am almost asleep."
+        bases:
+          "Я": "I"
+          "майже": "almost"
+          "сплю": "sleep"
+  "uk-1746":
+    native: "even"
+    notes:
+      "n1": "навіть (navit) is 'even'. It goes before the word it stresses: Навіть я (even I)."
+    examples:
+      "Навіть я знаю.":
+        native: "Even I know."
+        bases:
+          "Навіть": "even"
+          "я": "I"
+          "знаю": "know"
+  "uk-1747":
+    native: "especially, particularly"
+    notes:
+      "n1": "особливо (osoblyvo) is 'especially, particularly'."
+    examples:
+      "Я особливо люблю це.":
+        native: "I especially love this."
+        bases:
+          "Я": "I"
+          "особливо": "especially"
+          "люблю": "love"
+          "це": "this"
+  "uk-1748":
+    native: "first, at first"
+    notes:
+      "n1": "спочатку (spochatku) is 'first, at first'. Compare потім (then, afterwards)."
+    examples:
+      "Спочатку я їм.":
+        native: "First I eat."
+        bases:
+          "Спочатку": "first"
+          "я": "I"
+          "їм": "eat"
+  "uk-1749":
+    native: "finally, at last"
+    notes:
+      "n1": "нарешті (nareshti) is 'finally, at last', said with relief after waiting."
+    examples:
+      "Нарешті я тут!":
+        native: "Finally I am here!"
+        bases:
+          "Нарешті": "finally"
+          "я": "I"
+          "тут": "here"
+  "uk-1750":
+    native: "again"
+    notes:
+      "n1": "знову (znovu) is 'again'."
+    examples:
+      "Я знову тут.":
+        native: "I am here again."
+        bases:
+          "Я": "I"
+          "знову": "again"
+          "тут": "here"
+  "uk-1751":
+    native: "really, indeed"
+    notes:
+      "n1": "справді (spravdi) is 'really, indeed'. As a question it means 'really?'."
+    examples:
+      "Це справді добре.":
+        native: "This is really good."
+        bases:
+          "Це": "this"
+          "справді": "really"
+          "добре": "well"
+  "uk-1752":
+    native: "probably, most likely"
+    notes:
+      "n1": "напевно (napevno) is 'probably, most likely'."
+    examples:
+      "Напевно, ти знаєш.":
+        native: "You probably know."
+        bases:
+          "Напевно": "probably"
+          "ти": "you"
+          "знаєш": "know"
+  "uk-1753":
+    native: "apparently, probably"
+    notes:
+      "n1": "мабуть (mabut) is 'apparently, probably'. The standard stress is ма́буть (mabut)."
+    examples:
+      "Мабуть, так.":
+        native: "Probably, yes."
+        bases:
+          "Мабуть": "apparently, probably"
+          "так": "yes"
+  "uk-1754":
+    native: "of course"
+    notes:
+      "n1": "звичайно (zvychaino) is 'of course'. In speech it is set off with a comma."
+    examples:
+      "Звичайно, так.":
+        native: "Of course, yes."
+        bases:
+          "Звичайно": "of course"
+          "так": "yes"
+  "uk-1755":
+    native: "simply, just"
+    notes:
+      "n1": "просто (prosto) is 'simply, just'. Це просто (Tse prosto) means 'this is simple'."
+    examples:
+      "Це просто.":
+        native: "This is simple."
+        bases:
+          "Це": "this"
+          "просто": "simply, just"
+  "uk-1756":
+    native: "definitely, without fail"
+    notes:
+      "n1": "обов'язково (oboviazkovo) is 'definitely, without fail'. Its first dictionary sense is 'obligatorily'."
+    examples:
+      "Ти обов'язково знаєш.":
+        native: "You definitely know."
+        bases:
+          "Ти": "you"
+          "обов'язково": "definitely"
+          "знаєш": "know"
+  "uk-1757":
+    native: "expensively"
+    notes:
+      "n1": "дорого (doroho) is 'expensively'. With це (tse) it says a thing is expensive: Це дорого (this is expensive)."
+    examples:
+      "Це дорого.":
+        native: "This is expensive."
+        bases:
+          "Це": "this"
+          "дорого": "expensively"
+  "uk-1758":
+    native: "cheaply"
+    notes:
+      "n1": "дешево (deshevo) is 'cheaply'. With це (tse) it says a thing is cheap: Це дешево (this is cheap)."
+    examples:
+      "Це дешево.":
+        native: "This is cheap."
+        bases:
+          "Це": "this"
+          "дешево": "cheaply"
+  "uk-1759":
+    native: "up, upward"
+    notes:
+      "n1": "вгору (vhoru) is 'up, upward'. Its opposite is вниз (down)."
+    examples:
+      "Я іду вгору.":
+        native: "I am going up."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "вгору": "up"
+  "uk-1760":
+    native: "down, downward"
+    notes:
+      "n1": "вниз (vnyz) is 'down, downward'. Its opposite is вгору (up)."
+    examples:
+      "Я іду вниз.":
+        native: "I am going down."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "вниз": "down"
+  "uk-1761":
+    native: "forward, ahead"
+    notes:
+      "n1": "вперед (vpered) is 'forward, ahead'. Its opposite is назад (back)."
+    examples:
+      "Я іду вперед.":
+        native: "I am going forward."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "вперед": "forward"
+  "uk-1762":
+    native: "back, backward"
+    notes:
+      "n1": "назад (nazad) is 'back, backward'. Its opposite is вперед (forward)."
+    examples:
+      "Я іду назад.":
+        native: "I am going back."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "назад": "back"
+  "uk-1763":
+    native: "home, homewards"
+    notes:
+      "n1": "додому (dodomu) is 'home' for movement towards home. Being at home, with no movement, is вдома (vdoma)."
+    examples:
+      "Я іду додому.":
+        native: "I am going home."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "додому": "home, homewards"
+  "uk-1764":
+    native: "from here"
+    notes:
+      "n1": "звідси (zvidsy) is 'from here'. Compare звідти (from there)."
+    examples:
+      "Я іду звідси.":
+        native: "I am leaving from here."
+        bases:
+          "Я": "I"
+          "іду": "go"
+          "звідси": "from here"
+  "uk-1765":
+    native: "far"
+    notes:
+      "n1": "далеко (daleko) is 'far'. Далеко від (far from) takes від (vid) with the genitive."
+    examples:
+      "Це далеко.":
+        native: "This is far."
+        bases:
+          "Це": "this"
+          "далеко": "far"
+  "uk-1766":
+    native: "near, nearby, close"
+    notes:
+      "n1": "близько (blyzko) is 'near, nearby, close'. Its opposite is далеко (far)."
+    examples:
+      "Це близько.":
+        native: "This is near."
+        bases:
+          "Це": "this"
+          "близько": "near"
+  "uk-1767":
+    native: "here is, there is"
+    notes:
+      "n1": "ось (os) points at something: Ось я (here I am), Ось ти (here you are)."
+    examples:
+      "Ось я.":
+        native: "Here I am."
+        bases:
+          "Ось": "here is, there is"
+          "я": "I"
+  "uk-1768":
+    native: "in the morning"
+    notes:
+      "n1": "вранці (vrantsi) is 'in the morning'. The other parts of the day are ввечері (in the evening) and вночі (at night)."
+    examples:
+      "Я їм вранці.":
+        native: "I eat in the morning."
+        bases:
+          "Я": "I"
+          "їм": "eat"
+          "вранці": "in the morning"
+  "uk-1769":
+    native: "in the evening"
+    notes:
+      "n1": "ввечері (vvecheri) is 'in the evening'. Compare вранці (in the morning)."
+    examples:
+      "Я їм ввечері.":
+        native: "I eat in the evening."
+        bases:
+          "Я": "I"
+          "їм": "eat"
+          "ввечері": "in the evening"
+  "uk-1770":
+    native: "at night"
+    notes:
+      "n1": "вночі (vnochi) is 'at night'. Compare вранці (in the morning) and ввечері (in the evening)."
+    examples:
+      "Я сплю вночі.":
+        native: "I sleep at night."
+        bases:
+          "Я": "I"
+          "сплю": "sleep"
+          "вночі": "at night"
+  "uk-1771":
+    native: "badly"
+    notes:
+      "n1": "погано (pohano) is 'badly'. As a predicate with це (tse) it says a thing is bad: Це погано (this is bad)."
+    examples:
+      "Я погано сплю.":
+        native: "I sleep badly."
+        bases:
+          "Я": "I"
+          "погано": "badly"
+          "сплю": "sleep"
+      "Це погано.":
+        native: "This is bad."
+        bases:
+          "Це": "this"
+          "погано": "badly"
+  "uk-1772":
+    native: "still, yet, more"
+    notes:
+      "n1": "ще (shche) is 'still, yet' or 'more'. Я ще тут (Ya shche tut) means 'I am still here'."
+    examples:
+      "Я ще тут.":
+        native: "I am still here."
+        bases:
+          "Я": "I"
+          "ще": "still, yet"
+          "тут": "here"
+  "uk-1773":
+    native: "in general, at all"
+    notes:
+      "n1": "взагалі (vzahali) is 'in general, on the whole'. In a negative sentence it means 'at all': Я взагалі не знаю (I don't know at all)."
+    examples:
+      "Я взагалі не знаю.":
+        native: "I don't know at all."
+        bases:
+          "Я": "I"
+          "взагалі": "in general, at all"
+          "не": "not"
+          "знаю": "know"
+  "uk-1774":
+    native: "also, too"
+    notes:
+      "n1": "теж (tezh) comes after the word it adds to: Я теж (Ya tezh) means 'me too'."
+    examples:
+      "Я теж.":
+        native: "Me too."
+        bases:
+          "Я": "me"
+          "теж": "too"
+      "Ти теж?":
+        native: "You too?"
+        bases:
+          "Ти": "you"
+          "теж": "too"
+  "uk-1775":
+    native: "it is boring"
+    notes:
+      "n1": "Used like an adjective: Мені нудно (Meni nudno) means 'I am bored'."
+    examples:
+      "Мені нудно.":
+        native: "I am bored."
+        bases:
+          "Мені": "me"
+          "нудно": "bored"
+  "uk-1776":
+    native: "beautifully, well"
+    notes:
+      "n1": "Це гарно (Tse harno) means 'this is nice'. Use гарно (harno) for how something is done."
+    examples:
+      "Це гарно.":
+        native: "This is nice."
+        bases:
+          "Це": "this"
+          "гарно": "nice"
+  "uk-1777":
+    native: "immediately, at once"
+    notes:
+      "n1": "негайно (nehaino) means 'at once'. It often goes with a verb: Йдемо негайно (we are going at once)."
+    examples:
+      "Йдемо негайно.":
+        native: "We are going at once."
+        bases:
+          "Йдемо": "we go"
+          "негайно": "at once"

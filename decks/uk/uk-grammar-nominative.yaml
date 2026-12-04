@@ -1,0 +1,115 @@
+# Unit 24 grammar topic nominative. Sources read: en.wikipedia.org 'Ukrainian grammar' (nominative: the subject and the dictionary form; the declension tables: masculine nouns -и, feminine -а to -и, neuter -о to -а) and the en.wiktionary.org declension tables of the eight nouns (plural, stress). A form is written only when the table has it.
+schema: 1
+id: "uk-grammar-nominative"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["singular", "plural"]
+  entries:
+    - lemma: "стіл"
+      key: "stil"
+      reading: "stil"
+      ipa: "sʲtʲil"
+      forms:
+        "singular": "стіл"
+        "plural": "столи"
+      readings:
+        "singular": "stil"
+        "plural": "stoly"
+      ipas:
+        "singular": "sʲtʲil"
+        "plural": "stɔˈlɪ"
+    - lemma: "будинок"
+      key: "budynok"
+      reading: "budynok"
+      ipa: "buˈdɪnɔk"
+      forms:
+        "singular": "будинок"
+        "plural": "будинки"
+      readings:
+        "singular": "budynok"
+        "plural": "budynky"
+      ipas:
+        "singular": "buˈdɪnɔk"
+        "plural": "buˈdɪnkɪ"
+    - lemma: "сад"
+      key: "sad"
+      reading: "sad"
+      ipa: "sɑd"
+      forms:
+        "singular": "сад"
+        "plural": "сади"
+      readings:
+        "singular": "sad"
+        "plural": "sady"
+      ipas:
+        "singular": "sɑd"
+        "plural": "sɑˈdɪ"
+    - lemma: "друг"
+      key: "druh"
+      reading: "druh"
+      ipa: "druɦ"
+      forms:
+        "singular": "друг"
+        "plural": "друзі"
+      readings:
+        "singular": "druh"
+        "plural": "druzi"
+      ipas:
+        "singular": "druɦ"
+        "plural": "ˈdruzʲi"
+    - lemma: "книга"
+      key: "knyha"
+      reading: "knyha"
+      ipa: "ˈknɪɦɑ"
+      forms:
+        "singular": "книга"
+        "plural": "книги"
+      readings:
+        "singular": "knyha"
+        "plural": "knyhy"
+      ipas:
+        "singular": "ˈknɪɦɑ"
+        "plural": "ˈknɪɦɪ"
+    - lemma: "школа"
+      key: "shkola"
+      reading: "shkola"
+      ipa: "ˈʃkɔlɑ"
+      forms:
+        "singular": "школа"
+        "plural": "школи"
+      readings:
+        "singular": "shkola"
+        "plural": "shkoly"
+      ipas:
+        "singular": "ˈʃkɔlɑ"
+        "plural": "ˈʃkɔlɪ"
+    - lemma: "вікно"
+      key: "vikno"
+      reading: "vikno"
+      ipa: "ʋikˈnɔ"
+      forms:
+        "singular": "вікно"
+        "plural": "вікна"
+      readings:
+        "singular": "vikno"
+        "plural": "vikna"
+      ipas:
+        "singular": "ʋikˈnɔ"
+        "plural": "ˈʋiknɑ"
+    - lemma: "місто"
+      key: "misto"
+      reading: "misto"
+      ipa: "ˈmistɔ"
+      forms:
+        "singular": "місто"
+        "plural": "міста"
+      readings:
+        "singular": "misto"
+        "plural": "mista"
+      ipas:
+        "singular": "ˈmistɔ"
+        "plural": "misˈtɑ"
