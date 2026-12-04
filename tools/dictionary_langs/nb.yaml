@@ -1,0 +1,205 @@
+# The Norwegian Bokmål dictionary's config (wiki/Plan-Dictionary.md,
+# Dictionary-Pack-Format.md, Dictionary-New-Language.md). Quote every scalar (YAML
+# reads an unquoted `no:` as false: Norwegian's own code is never used here, the app
+# code is `nb`). Tool data only: the app does not read it; it reads the pack the
+# tools build from it. Modelled on German and Dutch.
+#
+# Which kaikki extract holds what: `Norwegian Bokmål` (81,648 entries, lang_code
+# `nb`) is the Bokmål dictionary used here. `Norwegian Nynorsk` is a separate
+# extract (67 MB) and is not used. `Norwegian` (1.4 MB) is a small extract of the
+# macrolanguage-level entries and is not used. A few Bokmål entries carry Nynorsk
+# and Riksmål spellings as form rows (tagged `Nynorsk`, `Riksmål`); those rows are
+# dropped (`drop_form_tags`).
+schema: 1
+language: "nb"
+name: "Norwegian Bokmål"
+# Norwegian Bokmål's only script in assets/languages.yaml is `latin`; the
+# headwords are written in it (81,646 of 81,648 extract entries begin with a Latin
+# letter). No other-script spelling exists in the source, so `filters.script_forms`
+# is not used.
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Norwegian Bokmål"
+    url: "https://kaikki.org/dictionary/Norwegian%20Bokm%C3%A5l/kaikki.org-dictionary-NorwegianBokm%C3%A5l.jsonl"
+    lang_code: "nb"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Norwegian_Bokm%C3%A5l"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "nob"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. The extract also has name (proper
+  # nouns), prefix, suffix, interfix, symbol, character: not kept.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # A sense with any of these tags is dropped. Sense tags are lowercase (the
+  # converter lowercases the source's). `archaic` and `obsolete` drop the old
+  # orthography senses ("superseded spelling of eik", "obsolete form of haug").
+  # `dialectal` is dropped as for Polish. `dated` and `uncommon` senses are kept.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "riksmål"]
+  # A form row with any of these tags is dropped: the table markers, the Nynorsk
+  # and Riksmål spellings (not Bokmål), and the source's own old-form tags. Rows
+  # tagged only `alternative` (24,246 of them, e.g. optional verb endings) stay;
+  # a few of them are old spellings the source did not tag (see the report).
+  # `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "Nynorsk", "Riksmål", "nonstandard"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold. Kept out of every
+# example (Wiktionary's and Tatoeba's), in the sentence and its English
+# translation (tools/dictionary_lib.py `Blocker`; the English side uses
+# tools/dictionary_block_en.yaml): sexual and explicit terms, slurs, obscenities,
+# explicit violence against persons (rape, suicide, self-harm), the word
+# Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+# words after lower-casing and the NFKD fold (a-ring folds to `a`; ae and
+# o-slash do NOT decompose and survive, so words holding them are written with
+# them), and `block_patterns` (regular expressions searched in each such word).
+# Left alone on purpose because they have an everyday sense or are not sure:
+# seks (six), bryst (breast, medical), rompe and rumpe (bottom), pung (purse,
+# also scrotum), kneppe (to button, also vulgar), bolle (bun, also vulgar),
+# gummi (rubber; condom slang), tispe (bitch, a female
+# dog), tater and svarting (ambiguous labels), idiot, helvete, fan (a fan),
+# skitt (dirt), baesj, promp, overgrep and misbruk (abuse of anything), homo
+# (ordinary), tisse, naken (naked), testikler
+# (medical), ræv (fox in Danish and Nynorsk, vulgar elsewhere; unsure), kåt
+# (horny; folds to `kat`, a Danish word for cat, so it cannot be listed
+# unambiguously: left out), kåte (folds to `kate`), håndledd (wrist, ordinary;
+# only the cutting phrases below are blocked). The validator proves none is
+# left.
+examples:
+  max_digits: 4
+  block_words:
+      ["sex", "sexy", "sexet", "seksuell", "seksuelle", "seksuelt", "seksualitet", "seksualiteten",
+       "penis", "penisen", "peniser", "vagina", "vaginaen", "vaginaer", "klitoris", "vulva",
+       "pikk", "pikken", "pikker", "pikkene", "kuk", "kuken", "kuker", "kukene",
+       "fitte", "fitta", "fitter", "fittene", "pupp", "pupper", "puppene",
+       "rasshøl", "rasshull", "anus", "analsex", "oralsex", "sexleketøy",
+       "samleie", "samleier", "samleiet", "orgasme", "orgasmer", "orgasmen",
+       "ereksjon", "ereksjoner", "ejakulasjon", "ejakulere", "ejakulerer", "ejakulerte",
+       "sæd", "sæden", "sædavgang", "sædceller",
+       "onani", "onanere", "onanerer", "onanerte", "masturbasjon", "masturbere", "masturberer",
+       "masturberte", "mastrubere", "mastruberer", "mastruberte",
+       "porno", "pornofilm", "pornografi", "pornografisk", "pornografiske",
+       "kondom", "kondomer", "kondomet", "kondomen",
+       "knull", "knulle", "knuller", "knullet", "knullte", "knulling", "knullende",
+       "hore", "hora", "horer", "horene", "horebukk", "prostituert", "prostituerte",
+       "prostitusjon", "bordell", "bordeller", "luder", "ludder",
+       "voldta", "voldtar", "voldtok", "voldtatt", "voldtekt", "voldtekten", "voldtekter",
+       "voldtektsmann", "incest", "insest", "pedofil", "pedofile", "pedofili",
+       "selvmord", "selvmordet", "suicid", "suicide",
+       "faen", "faens", "jævla", "jævel", "jævler", "jævlig", "jævlige",
+       "dritt", "drittsekk", "drittsekker", "drittunge", "drittunger",
+       "piss", "pisse", "pissen", "pisser", "pisset", "pissa",
+       "neger", "negeren", "negre", "negrene", "negere", "nigger", "nigga",
+       "sigøyner", "sigøyneren", "sigøynere", "sigøynerne", "perker", "perkeren", "perkere",
+       "homse", "homser", "homsene", "spasser", "spassere", "mongo", "mongoer", "mongoloid",
+       "krøpling", "krøplinger", "krøplingen",
+       "fuck", "fucking", "fucked", "fucker", "shit", "bitch", "asshole", "pussy",
+       "tatoeba"]
+  block_patterns:
+      ["^sex", "^seksu", "^masturb", "^mastrub", "^onani", "^ejakul", "^pornogr", "^porno",
+       "^prostitu", "^incest", "^insest", "^voldt", "^pedofil", "^selvmord", "^suicid",
+       "kondom", "^knull", "^dritt", "^jæv", "^faen", "^neger", "^sigøyn", "^samleie",
+       "^shit", "^fuck", "^orgasm", "^ereks", "^bordell", "^rassh", "^pulsare", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (take one's own life, hang,
+  # drown, shoot, burn or kill oneself, cut the wrists).
+  block_phrases:
+      ["\\b(?:ta|tar|tok|tatt|tog)\\b (?:\\w+ ){0,2}livet av (?:meg|deg|seg|oss|dere)\\b",
+       "\\b(?:ta|tar|tok|tatt|tog)\\b (?:\\w+ ){0,2}(?:sitt|mitt|ditt|vart|deres) (?:egen |eget )?liv\\b",
+       "\\b(?:ta|tar|tok|tatt|tog)\\b (?:\\w+ ){0,2}livet (?:mitt|ditt|sitt|vart|deres)\\b",
+       "\\b(?:henge|henger|hengte|hengt)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
+       "\\b(?:drukne|drukner|druknet)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
+       "\\b(?:skyte|skyter|skjøt|skutt)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
+       "\\b(?:drepe|dreper|drepte|drept)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss)\\b",
+       "\\b(?:kutte|kutter|kuttet|skjære|skjærer|skar|skaret)\\b (?:\\w+ ){0,3}(?:handledd\\w*|pulsar\\w*)",
+       "\\b(?:sette|setter|satte|satt)\\b (?:\\w+ ){0,2}fyr pa (?:meg|deg|seg|oss)\\b",
+       "\\b(?:tente|tenne|tenner|tent)\\b (?:\\w+ ){0,2}pa (?:meg|deg|seg|oss) selv\\b",
+       "\\b(?:brenne|brant|brent|brenner)\\b (?:\\w+ ){0,2}(?:meg|deg|seg|oss) (?:selv )?ihjel\\b",
+       "\\bselvmord", "\\bsuicid"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["no"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# IPA: tools/transcribe.py has no Norwegian engine and decks/nb has no phonetics
+# rules, so there is no `engines.ipa` (wiki/Dictionary-New-Language.md: "Without an
+# engine there is no IPA: ship without and list it"). The Latin headword is its own
+# reading.
+engines:
+  reading: false
+checks:
+  - {query: "hus", id: "hus#noun", via: "h"}
+  - {query: "Hus", id: "hus#noun", via: "h"}
+  - {query: "øl", id: "øl#noun", via: "h"}
+  - {query: "gå", id: "gå#verb", via: "h"}
+  - {query: "ga", id: "gå#verb", via: "h"}
+  - {query: "gikk", id: "gå#verb", via: "f"}
+  - {query: "house", id: "hus#noun", via: "g"}
+collation:
+  # Norwegian's alphabet: a to z, then ae, o-slash, a-ring as letters of their own
+  # at the end, in NFC.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z",
+             "æ", "ø", "å"]
+search:
+  # NFKD, marks removed, lower case: a-ring folds to `a` (so `ga` finds `gå`),
+  # while ae and o-slash do not decompose and survive (`ol` does not find `øl`;
+  # search `øl`). Same choice as Swedish would make (a-ring and a-umlaut fold,
+  # o-umlaut folds; Norwegian has no a-umlaut or o-umlaut).
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
