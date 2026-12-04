@@ -82,7 +82,7 @@ examples:
   # (ĉ ĝ ĥ ĵ ŝ ŭ are letters), the accents are KEPT: every block word, pattern
   # and phrase below is written with the real letters. Only words that are sure.
   # Left alone on purpose because they have an everyday sense or are not sure:
-  # sekso (sex and gender), pugo (buttock), postaĵo, mamo (breast), kaco (vulgar
+  # sekso (sex and gender), pugo (bare buttock word; only the touching phrase is blocked), postaĵo, mamulo and mamnutri (mammal, breastfeed; only mamo, breast, is blocked), kaco (vulgar
   # penis? not sure), fiki, pisi (pee), feko and fekoj (faeces), fuŝi (botch),
   # perforto and perforti (force, violence; also rape), cigano (Gypsy, offensive
   # to some, everyday for others), bastardo, putino is blocked as a word, not as a
@@ -101,7 +101,7 @@ examples:
        "merdan", "negro", "negroj", "negron", "negrojn", "judaĉo", "judaĉoj", "memmortigo", "memmortigi",
        "memmortigis", "memmortigas", "memmortigo", "memmortigon", "sinmortigo", "sinmortigi",
        "sinmortigis", "sinmortigas", "suicido", "suicidoj", "suicidon", "suicida", "suicidi",
-       "seksumi", "seksumas", "seksumis", "seksumado", "seksumo", "tatoeba"]
+       "mamo", "mamoj", "mamon", "mamojn", "seksumi", "seksumas", "seksumis", "seksumado", "seksumo", "tatoeba"]
   block_patterns:
       ["^seksum", "^seksa", "^seksual", "^seksperfort", "^sekskun", "^seksall", "^erotik", "^testik", "^penis", "^vagin", "^klitor",
        "^vulv", "^orgasm", "^ejakul", "^masturb", "^onani", "^pornograf", "^pornofil", "^pornog",
@@ -118,6 +118,8 @@ examples:
        "\\b(?:pojn|manartik)\\w* (?:\\w+ ){0,3}(?:tranĉis|tranĉas|tranĉos|tranĉi)\\b",
        "\\bpreni (?:\\w+ ){0,2}(?:sian|mian|vian|nian) vivon\\b",
        "\\b(?:prenis|prenas|prenos) (?:\\w+ ){0,2}(?:sian|mian|vian|nian) vivon\\b",
+       "\\btranĉ\\w* (?:\\w+ ){0,2}sin\\b",
+       "\\btuŝ\\w* (?:\\w+ ){0,2}pugon\\b",
        "\\bsin (?:\\w+ ){0,2}(?:pafi|pafis|pafas|pafos)\\b",
        "\\b(?:pafi|pafis|pafas|pafos|pafu)\\b (?:\\w+ ){0,1}(?:min|vin|sin|nin)\\b"]
   link_tlds: ["org", "net", "eu"]
