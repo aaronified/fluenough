@@ -63,7 +63,8 @@ filters:
                     "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
                     "misspelling", "nonstandard"]
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
-                   "inflection-template", "class", "romanization", "canonical"]
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling"]
   # Tamil's declension and conjugation tables carry a romanisation, table
   # markers (`ta-decl`, `ā-stem`), the placeholder `-` and notes such as
   # `past of அடித்துவிடு (aṭittuviṭu)`: a form with a letter outside Tamil
@@ -86,9 +87,9 @@ examples:
   # a stem blocks every case ending). Ordinary words are left alone.
   max_digits: 4
   block_words:
-      ["ஓல்", "ஓக்க", "ஓத்தா", "ஓத்த", "ஒம்மால", "புண்டை", "புண்டைகள்", "சுன்னி",
-       "சூத்து", "கூதி", "குண்டி", "தேவடியா", "தேவிடியா", "தேவடியாள்", "தாயோளி",
-       "தாயோலி", "பாலியல்", "உடலுறவு", "பாலுறவு", "ஆபாசம்", "ஆபாச", "விபச்சாரம்", "விபச்சாரி", "விபசாரி", "கற்பழிப்பு",
+      ["ஓக்க", "ஓத்தா", "ஒம்மால", "புண்டை", "புண்டைகள்", "சுன்னி",
+       "சூத்து", "கூதி", "கூதியை", "கூதிகள்", "குண்டி", "தேவடியா", "தேவிடியா", "தேவடியாள்", "தாயோளி",
+       "தாயோலி", "பாலியல்", "செக்ஸ்", "காமம்", "நிர்வாணம்", "மயிர்", "உடலுறவு", "பாலுறவு", "ஆபாசம்", "ஆபாச", "விபச்சாரம்", "விபச்சாரி", "விபசாரி", "கற்பழிப்பு",
        "கற்பழித்து", "வன்புணர்வு", "பலாத்காரம்", "ஆண்குறி", "பெண்குறி", "விந்து",
        "ஆணுறை", "முலை", "முலைகள்", "மார்பகம்", "மார்பகங்கள்", "தற்கொலை",
        "தூக்கிட்டு", "பொறுக்கி", "ஓடுகாலி", "நாயே", "பன்னாடை",
@@ -96,8 +97,8 @@ examples:
   block_patterns:
       ["^தற்கொலை", "^தேவடியா", "^தேவிடியா", "^விபச்சார", "^விபசார", "^கற்பழி",
        "^வன்புணர்", "^பாலியல்", "^உடலுறவு", "^ஆபாச", "^விந்து", "^ஆண்குறி",
-       "^பெண்குறி", "^புண்டை", "^சுன்னி", "^தாயோ", "^ஓத்த", "^ஓக்க", "^சூத்து",
-       "^கூதி", "^குண்டி", "^முலை", "^மார்பக", "^பலாத்கார", "^ஆணுறை", "^tatoeba"]
+       "^பெண்குறி", "^புண்டை", "^சுன்னி", "^தாயோளி", "^தாயோலி", "^ஓத்தா", "^ஓத்தை", "^ஓக்க", "^சூத்து",
+       "^குண்டி", "^முலை", "^மார்பக", "^பலாத்கார", "^ஆணுறை", "^tatoeba"]
   # Regular expressions searched in the whole sentence: self-harm phrases whose
   # words are all ordinary (ending one's life, hanging oneself).
   block_phrases:
