@@ -65,8 +65,11 @@ Finder get _listScrollable => find
     )
     .first;
 
-Future<void> _tapChip(WidgetTester tester, int index) async {
-  final chip = onWords(find.byType(FilterChip)).at(index);
+Future<void> _tapChip(WidgetTester tester, String label) async {
+  final chip = find.ancestor(
+    of: onWords(find.textContaining(label)),
+    matching: find.byType(FilterChip),
+  );
   if (chip.evaluate().isEmpty) {
     await tester.scrollUntilVisible(chip, 200, scrollable: _listScrollable);
   }
@@ -234,9 +237,9 @@ cards:
   ) async {
     await _openEs(tester);
     expect(onWords(find.byType(AlphabetRail)), findsOneWidget);
-    await _tapChip(tester, 1);
+    await _tapChip(tester, l10nOf(tester).wordsPillInDecks);
     expect(onWords(find.byType(AlphabetRail)), findsNothing);
-    await _tapChip(tester, 0);
+    await _tapChip(tester, l10nOf(tester).wordsPillAll);
     expect(onWords(find.byType(AlphabetRail)), findsOneWidget);
     await tester.enterText(onWords(find.byType(TextField)), 'casa');
     await tester.pump(const Duration(milliseconds: 400));
