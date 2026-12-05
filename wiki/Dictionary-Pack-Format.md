@@ -118,7 +118,7 @@ The only input an agent supplies for a language; Spanish is `es.yaml`. Blocks: `
 * `examples.tatoeba.segmenter: "longest-match"`: for a script without spaces, a sentence is cut into the longest headwords and forms of the pack before linking.
 * `gates.strict_tr: true`: an example translation that holds IPA in brackets or slashes is an error instead of a warning (the validator counts such translations as warnings by default). The key is `gates`, not `checks`: `checks` is the list of test searches.
 
-**Optional config keys (pending tool PR 2).** All optional; absent, output is byte-identical (the Spanish, Bengali, Tamil and Hindustani fixture builds are unchanged).
+**Optional config keys.** All optional; absent, output is byte-identical (the Spanish, Bengali, Tamil and Hindustani fixture builds are unchanged).
 
 * `search.lower_map: {"I": "ı", "İ": "i"}`: fold step 2 (above), in `fold()`, in the word splitter (`dictionary_lib.words`, so example linking and block-list matching see `ısparta`), in the block matcher, in the collator (the headword is mapped before lower case, so `Işık` sorts under `ı`), in the manifest, in the validator and in `dictionary_pack.py`.
 * `search.word_joiners: ["׳", "״", "־", "'", "\""]`: characters the word splitter keeps **inside** a word when a letter (or a mark that follows one) is before and a letter after, as it does for U+200C with `drop_chars`: Hebrew geresh U+05F3, gershayim U+05F4, maqaf U+05BE, apostrophes. `צה"ל` and `ג'ינס` are one word each for example linking and for block-list matching, so the block word `אנס` does not hit `צ'אנס`. Elsewhere the character is a separator as before. Tool-side only: not in the manifest and not part of the search key (a reader needs nothing).
