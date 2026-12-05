@@ -1,0 +1,173 @@
+schema: 1
+id: "or-grammar-conjunctions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-3300"
+    target: "ମା ଏବଂ ବାପା ଘରେ ଅଛନ୍ତି।"
+    reading: "mā ebaṁ bāpā ghare achanti."
+    ipa: "ma ebɔ̃ bapa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+    phonetic: "[ma ebɔ̃ bapa ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମା", ref: "or-0500" }
+      - { word: "ଏବଂ", ref: "or-3010" }
+      - { word: "ବାପା", ref: "or-0502" }
+      - { word: "ଘରେ", ref: "or-0009" }
+      - { word: "ଅଛନ୍ତି", base: "ଅଛି", reading: "achi" }
+  - id: "or-3301"
+    target: "ଆଜି ବା କାଲି ଆସ।"
+    reading: "āji bā kāli āsa."
+    ipa: "ad͡ʒi ba kali asɔ"
+    phonetic: "[ad͡ʒi ba kali asɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଆଜି", ref: "or-1100" }
+      - { word: "ବା", ref: "or-3011" }
+      - { word: "କାଲି", ref: "or-1102" }
+      - { word: "ଆସ", ref: "or-0010" }
+  - id: "or-3302"
+    target: "ମୁଁ ଭୋକିଲା, କିନ୍ତୁ ସେ ଖୁସି।"
+    reading: "mũ bhokilā, kintu se khusi."
+    ipa: "mũ bʱokila kin̪t̪u se kʰusi"
+    phonetic: "[mũ bʱokila kin̪t̪u se kʰusi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଭୋକିଲା", ref: "or-1331" }
+      - { word: "କିନ୍ତୁ", ref: "or-3012" }
+      - { word: "ସେ", ref: "or-0453" }
+      - { word: "ଖୁସି", ref: "or-1330" }
+  - id: "or-3303"
+    target: "ଯଦି ତୁମେ ଆସ, ମୁଁ ଖୁସି।"
+    reading: "jadi tume āsa, mũ khusi."
+    ipa: "d͡ʒɔd̪i t̪ume asɔ mũ kʰusi"
+    phonetic: "[d͡ʒɔd̪i t̪ume asɔ mũ kʰusi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଯଦି", ref: "or-3013" }
+      - { word: "ତୁମେ", ref: "or-0452" }
+      - { word: "ଆସ", ref: "or-0010" }
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଖୁସି", ref: "or-1330" }
+  - id: "or-3304"
+    target: "ଯଦି ସେ ଆସେ, ତେବେ ମୁଁ ଯାଏ।"
+    reading: "jadi se āse, tebe mũ jāe."
+    ipa: "d͡ʒɔd̪i se ase t̪ebe mũ d͡ʒae"
+    phonetic: "[d͡ʒɔd̪i se ase t̪ebe mũ d͡ʒae]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଯଦି", ref: "or-3013" }
+      - { word: "ସେ", ref: "or-0453" }
+      - { word: "ଆସେ", ref: "or-1003" }
+      - { word: "ତେବେ", ref: "or-3014" }
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଯାଏ", ref: "or-1002" }
+  - id: "or-3305"
+    target: "ସେ ଭୋକିଲା, ତେଣୁ ଖାଏ।"
+    reading: "se bhokilā, teṇu khāe."
+    ipa: "se bʱokila t̪eɳu kʰae"
+    phonetic: "[se bʱokila t̪eɳu kʰae]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ସେ", ref: "or-0453" }
+      - { word: "ଭୋକିଲା", ref: "or-1331" }
+      - { word: "ତେଣୁ", ref: "or-3015" }
+      - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-3306"
+    target: "ମୁଁ ଘରକୁ ଯାଏ, କାରଣ ମୁଁ ବେମାରିଆ।"
+    reading: "mũ gharaku jāe, kāraṇa mũ bemāriā."
+    ipa: "mũ ɡʱɔɾɔku d͡ʒae kaɾɔɳɔ mũ bemaɾia"
+    phonetic: "[mũ ɡʱɔɾɔku d͡ʒae kaɾɔɳɔ mũ bemaɾia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଘରକୁ", ref: "or-0009" }
+      - { word: "ଯାଏ", ref: "or-1002" }
+      - { word: "କାରଣ", ref: "or-3016" }
+      - { word: "ବେମାରିଆ", ref: "or-1332" }
+  - id: "or-3307"
+    target: "ମୁଁ ଜାଣେ ଯେ ସେ ଭଲ।"
+    reading: "mũ jāṇe je se bhala."
+    ipa: "mũ d͡ʒaɳe d͡ʒe se bʱɔlɔ"
+    phonetic: "[mũ d͡ʒaɳe d͡ʒe se bʱɔlɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ମୁଁ", ref: "or-0003" }
+      - { word: "ଜାଣେ", ref: "or-1017" }
+      - { word: "ଯେ", ref: "or-3017" }
+      - { word: "ସେ", ref: "or-0453" }
+      - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-3308"
+    target: "ଭାଇ ଆସେ ଆଉ ଭଉଣୀ ଯାଏ।"
+    reading: "bhāi āse āu bhauṇī jāe."
+    ipa: "bʱai ase au bʱɔuɳi d͡ʒae"
+    phonetic: "[bʱai ase au bʱɔuɳi d͡ʒae]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଭାଇ", ref: "or-0503" }
+      - { word: "ଆସେ", ref: "or-1003" }
+      - { word: "ଆଉ", ref: "or-1110" }
+      - { word: "ଭଉଣୀ", ref: "or-0504" }
+      - { word: "ଯାଏ", ref: "or-1002" }
+  - id: "or-3309"
+    target: "ତୁମେ ଖାଅ ବା ପିଅ।"
+    reading: "tume khāa bā pia."
+    ipa: "t̪ume kʰaɔ ba piɔ"
+    phonetic: "[t̪ume kʰaɔ ba piɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ତୁମେ", ref: "or-0452" }
+      - { word: "ଖାଅ", ref: "or-1000" }
+      - { word: "ବା", ref: "or-3011" }
+      - { word: "ପିଅ", ref: "or-1001" }
+  - id: "or-3310"
+    target: "ଯଦି ପାଣି ନାହିଁ, ତେବେ ଆମେ ଘରକୁ ଯାଉ।"
+    reading: "jadi pāṇi nāhĩ, tebe āme gharaku jāu."
+    ipa: "d͡ʒɔd̪i paɳi n̪aɦĩ t̪ebe ame ɡʱɔɾɔku d͡ʒau"
+    phonetic: "[d͡ʒɔd̪i paɳi n̪aɦĩ t̪ebe ame ɡʱɔɾɔku d͡ʒau]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ଯଦି", ref: "or-3013" }
+      - { word: "ପାଣି", ref: "or-0005" }
+      - { word: "ନାହିଁ", base: "ନାହିଁ", reading: "nāhĩ" }
+      - { word: "ତେବେ", ref: "or-3014" }
+      - { word: "ଆମେ", ref: "or-0450" }
+      - { word: "ଘରକୁ", ref: "or-0009" }
+      - { word: "ଯାଉ", ref: "or-1002" }
