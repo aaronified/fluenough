@@ -2243,6 +2243,74 @@ class EnglishGlossFoldTest(unittest.TestCase):
             self.assertEqual(err.items, [])
 
 
+class JapaneseFullReadingTest(unittest.TestCase):
+    def cfg(self):
+        return batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"],
+                         engines={"reading_source": "head_template", "reading": True},
+                         search={"strip_marks": False, "kana_fold": True})
+
+    def reading(self, word, ruby=None, head=None):
+        forms = [{"form": word, "tags": ["canonical"], "ruby": ruby}] if ruby else []
+        heads = [{"name": "ja-noun", "args": {"1": head}}] if head else []
+        entries, _ = dc.convert(self.cfg(), [rec(word, "noun", head_templates=heads, forms=forms)])
+        return entries[0].get("rs")
+
+    def test_mixed_headwords_keep_their_own_kana_in_the_reading(self):
+        self.assertEqual(self.reading("1ミリ", [["1", "いち"]]), "いちミリ")
+        self.assertEqual(self.reading("大アナコンダ", [["大", "おお"]], "おお"), "おおアナコンダ")
+        self.assertEqual(self.reading("除夜の鐘", [["除夜", "じょや"], ["鐘", "かね"]]), "じょやのかね")
+        self.assertEqual(self.reading("お世話をする", [["世話", "せわ"]]), "おせわをする")
+        self.assertEqual(self.reading("口にする", [["口", "くち"]]), "くちにする")
+
+    def test_ruby_that_leaves_a_kanji_uncovered_gives_no_reading(self):
+        self.assertIsNone(self.reading("日本", [["日", "に"]]))
+
+    def test_a_template_reading_is_used_only_when_it_holds_the_headwords_kana_in_order(self):
+        self.assertEqual(self.reading("除夜の鐘", None, "じょやのかね"), "じょやのかね")
+        self.assertIsNone(self.reading("除夜の鐘", None, "じょやかね"))
+        self.assertIsNone(self.reading("大アナコンダ", None, "おお"))
+        self.assertEqual(self.reading("桜", None, "さくら"), "さくら")
+
+    def test_a_respelling_of_the_headword_ships_no_rd_but_keeps_the_ipa(self):
+        cfg = self.cfg()
+        cfg["engines"]["ipa"] = "transcribe"
+        entries, _ = dc.convert(cfg, [rec("アカ", "noun", head_templates=[{"name": "ja-noun", "args": {"1": "あか"}}]),
+                                      rec("1ミリ", "noun", forms=[{"form": "1ミリ", "ruby": [["1", "いち"]]}])])
+        out, _ = dn.normalise(cfg, entries)
+        by = {e["h"]: e for e in out}
+        self.assertNotIn("rd", by["アカ"])
+        self.assertIn("ipa", by["アカ"])
+        self.assertEqual(by["1ミリ"]["rd"], "いちミリ")
+
+
+class JapaneseExampleLinesTest(unittest.TestCase):
+    def convert(self, examples, ja=True):
+        eng = {"reading_source": "head_template"} if ja else {}
+        cfg = batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"], engines=eng,
+                        search={"strip_marks": False})
+        r = rec("できる", "verb")
+        r["senses"][0]["examples"] = examples
+        return dc.convert(cfg, [r])
+
+    def test_only_the_first_line_of_the_text_is_kept_and_the_cut_is_counted(self):
+        entries, report = self.convert([{"text": "できる\ndekiru\nEnglish", "translation": "I can."}])
+        self.assertEqual(entries[0]["s"][0]["ex"], [{"t": "できる", "tr": "I can.", "s": "w"}])
+        self.assertIn("example text cut to its first line (romaji and English lines dropped)",
+                      json.dumps(report, ensure_ascii=False))
+
+    def test_a_translation_with_a_newline_or_a_text_with_no_japanese_is_dropped(self):
+        entries, report = self.convert([{"text": "できる\nx", "translation": "I can.\nromaji"},
+                                        {"text": "dekiru\nできる", "translation": "I can."}])
+        self.assertNotIn("ex", entries[0]["s"][0])
+        text = json.dumps(report, ensure_ascii=False)
+        self.assertIn("translation holds a newline", text)
+        self.assertIn("no Japanese text on its first line", text)
+
+    def test_a_language_without_the_reading_source_keeps_examples_as_they_were(self):
+        entries, _ = self.convert([{"text": "a\nb", "translation": "c\nd"}], ja=False)
+        self.assertEqual(entries[0]["s"][0]["ex"], [{"t": "a\nb", "tr": "c\nd", "s": "w"}])
+
+
 # --- Batch 3 (2026-12): template leaks, gloss cleaner, exact accents, topics, block list ---
 
 class TemplateLeakFormTest(unittest.TestCase):
@@ -2614,6 +2682,31 @@ class HeadwordFormOrderTest(_HeadwordFormBase):
         self.assertTrue(by["马"].get("sx"))
         self.assertFalse(by["马车"].get("sx"))
 
+
+
+class JapaneseNoReadingNoIpaTest(unittest.TestCase):
+    def test_a_non_kana_headword_with_no_source_reading_ships_no_ipa(self):
+        cfg = batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"],
+                        engines={"reading_source": "head_template", "reading": True, "ipa": "transcribe"},
+                        search={"strip_marks": False})
+        entries = [{"id": f"{w}#noun", "h": w, "p": "noun", "s": [{"g": "x"}]} for w in ("Tシャツ", "3Dプリンター", "猫", "ねこ")]
+        out, report = dn.normalise(cfg, entries)
+        by = {e["h"]: e for e in out}
+        for w in ("Tシャツ", "3Dプリンター", "猫"):
+            self.assertNotIn("ipa", by[w])
+        self.assertIn("ipa", by["ねこ"])
+        self.assertEqual(report["stats"]["without ipa"], 3)
+
+    def test_the_cut_counter_counts_only_kept_examples(self):
+        cfg = batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"],
+                        engines={"reading_source": "head_template"}, search={"strip_marks": False})
+        r = rec("できる", "verb")
+        r["senses"][0]["examples"] = [{"text": "できる\nroma", "translation": "x"}]
+        r["senses"][0]["examples"][0]["text"] = "できる\nroma" + "あ" * 0
+        cfg["filters"]["example_max_chars"] = 2
+        _, report = dc.convert(cfg, [r])
+        self.assertNotIn("example text cut to its first line (romaji and English lines dropped)",
+                         json.dumps(report, ensure_ascii=False))
 
 
 if __name__ == "__main__":

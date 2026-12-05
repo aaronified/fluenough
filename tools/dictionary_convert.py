@@ -354,23 +354,96 @@ def head_template_tr(rec: dict) -> str | None:
     return None
 
 
+def _kana_fold(text: str) -> str:
+    """Katakana (U+30A1..U+30F6) to hiragana; the comparison key of two kana
+    spellings, never stored."""
+    return "".join(chr(ord(c) - 0x60) if "\u30a1" <= c <= "\u30f6" else c for c in text)
+
+
+def _is_subsequence(small: str, big: str) -> bool:
+    it = iter(big)
+    return all(c in it for c in small)
+
+
+def ruby_reading(word: str, ruby: object) -> str | None:
+    """The FULL kana reading of [word] from a form row's `ruby` pairs
+    (`[segment, reading]`, a segment with no reading is written as it is):
+    the readings of the segments that have one, and the headword's own kana
+    (katakana kept as written) between and after them, in headword order. None
+    when a pair is not found in the headword in order, or when anything in the
+    headword that no pair covers is not kana (a kanji the ruby leaves out, a
+    digit or Latin letter): no reading is better than a truncated one."""
+    if not isinstance(ruby, list) or not ruby:
+        return None
+    pos = 0
+    out: list[str] = []
+    for r in ruby:
+        if not (isinstance(r, (list, tuple)) and r and isinstance(r[0], str) and r[0]):
+            return None
+        base = r[0]
+        rd = r[1] if len(r) > 1 and isinstance(r[1], str) else ""
+        i = word.find(base, pos)
+        if i < 0:
+            return None
+        gap = word[pos:i]
+        if gap and not _is_kana(gap):
+            return None
+        out.append(gap)
+        if rd:
+            out.append(rd)
+        elif _is_kana(base):
+            out.append(base)
+        else:
+            return None
+        pos = i + len(base)
+    tail = word[pos:]
+    if tail and not _is_kana(tail):
+        return None
+    out.append(tail)
+    text = "".join(out)
+    return text if _is_kana(text) else None
+
+
 def source_reading(rec: dict, word: str) -> str | None:
-    """`engines.reading_source: head_template` (Japanese): the first argument of
-    the head template when it is pure kana, else the ruby of the form row that
-    is the headword when that reads as pure kana, else None."""
+    """`engines.reading_source: head_template` (Japanese): the full kana
+    reading of the headword. First the canonical form row that is the headword:
+    its `ruby` pairs give the kanji segments' readings and the headword's own
+    kana stay as written (`ruby_reading`). Else the head template's first
+    argument when it is pure kana and holds the headword's own kana in order
+    (so a reading that dropped the headword's `の` or katakana is refused).
+    Else None: an entry with no reading ships none, and no IPA."""
+    for f in rec.get("forms") or []:
+        if clean_text(f.get("form", "")) == word and f.get("ruby"):
+            got = ruby_reading(word, f.get("ruby"))
+            if got:
+                return got
+    own = _kana_fold("".join(c for c in word if _is_kana(c)))
     for t in rec.get("head_templates") or []:
         a = ((t.get("args") or {}).get("1") if isinstance(t, dict) else None)
-        if isinstance(a, str) and _is_kana(a.strip()):
+        if isinstance(a, str) and _is_kana(a.strip()) and _is_subsequence(own, _kana_fold(a.strip())):
             return a.strip()
-    for f in rec.get("forms") or []:
-        ruby = f.get("ruby")
-        if clean_text(f.get("form", "")) == word and isinstance(ruby, list) and ruby:
-            parts = [r[1] if len(r) > 1 and r[1] else r[0]
-                     for r in ruby if isinstance(r, (list, tuple)) and r and isinstance(r[0], str)]
-            text = "".join(p for p in parts if isinstance(p, str))
-            if _is_kana(text):
-                return text
     return None
+
+
+def _has_japanese(text: str) -> bool:
+    return any("\u3041" <= c <= "\u30ff" or "\u3400" <= c <= "\u9fff" or c == "\u3005" for c in text)
+
+
+def japanese_example(text: str, tr: str) -> tuple[str, str, str | None]:
+    """`engines.reading_source: head_template` (Japanese): Wiktionary examples
+    whose text holds newlines carry romaji and English lines inside the
+    Japanese. Keep only the first line of [text]; the translation is kept only
+    when it is one line. (text, tr, why dropped or None). A text with no
+    Japanese letter left, or a translation that is empty or holds a newline, is
+    dropped. Text and translation with no newline come back unchanged."""
+    if "\n" not in text and "\n" not in tr:
+        return text, tr, None
+    first = next((ln.strip() for ln in text.split("\n") if ln.strip()), "")
+    if not _has_japanese(first):
+        return first, tr, "example dropped: no Japanese text on its first line"
+    if "\n" in tr or "\r" in tr or not tr.strip():
+        return first, tr, "example dropped: translation holds a newline (romaji or English lines)"
+    return first, tr, None
 
 
 def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[str]:
@@ -516,6 +589,7 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     drop_topics = {t.lower() for t in flt.get("drop_sense_topics") or []}
     gloss_fo = [(re.compile(r["pattern"]), [p.strip().lower() for p in r.get("prefixes", [])])
                 for r in flt.get("gloss_form_of") or []]
+    multi_line = (cfg.get("engines") or {}).get("reading_source") == "head_template"
     n_seen = n_sensitive = 0
     senses: list[dict] = []
     redirects: list[tuple[str, str, list[str]]] = []
@@ -608,6 +682,13 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 tr = (e.get("translation") or e.get("english") or "").strip()
                 if e.get("type") not in (None, "example") or not text or not tr:
                     continue
+                cut = False
+                if multi_line:
+                    text, tr, why = japanese_example(text, tr)
+                    if why:
+                        skips.add(why, word)
+                        continue
+                    cut = text != (e.get("text") or "").strip()
                 if len(text) > flt["example_max_chars"] or len(tr) > flt["example_max_chars"] * 1.3:
                     continue
                 if blocker is not None:
@@ -616,6 +697,8 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                         skips.add("example dropped: a blocked word, link or number", word)
                         continue
                 exs.append({"t": text, "tr": tr, "s": "w"})
+                if cut:
+                    skips.add("example text cut to its first line (romaji and English lines dropped)", word)
             if exs:
                 sense["ex"] = exs[:flt["max_examples_per_sense"]]
             syn = word_list(s.get("synonyms"), skips, word)[:5]
