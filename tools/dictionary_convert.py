@@ -341,6 +341,36 @@ def _is_subsequence(small: str, big: str) -> bool:
     return all(c in it for c in small)
 
 
+_PROLONGED = set("ああいうえおー")
+# Readings that differ from the written kana: ヶ/ヵ read か (ヶ also け, が, げ),
+# ヴ reads ぶ or う in loan readings, and the particles は/へ/を are spoken わ/え/お.
+_KANA_ALT = {"ゖ": "かけがげゖゕ", "ゕ": "かがゕゖ", "ゔ": "ばびぶべぼうゔ"}
+_PARTICLE_ALT = {"は": "はわ", "へ": "へえ", "を": "をお"}
+
+
+def _kana_in_order(want: str, rd: str, particles: bool = True) -> bool:
+    """Whether the kana of [want] (already folded) occur in order in the
+    folded reading [rd], under the alternatives above; ー matches a prolonged
+    vowel. Everything else must match exactly."""
+    it = iter(_kana_fold(rd))
+    # a loan `ヴァ` is read as one syllable (ば): its small vowel is not needed
+    want = re.sub("ゔ[ぁぃぅぇぉ]", "ゔ", want)
+    for w in want:
+        ok = _PROLONGED if w == "ー" else set(_KANA_ALT.get(w, w) + (_PARTICLE_ALT.get(w, "") if particles else ""))
+        if not any(c in ok for c in it):
+            return False
+    return True
+
+
+def _ruby_covers_kana(base: str, rd: str) -> bool:
+    """A ruby pair whose base holds kana is sound only when its reading holds
+    those kana, in order (see `_kana_in_order`). A pair like `[アッシー君,
+    くん]` (base the whole headword, reading only the kanji part) fails. A
+    particle spelling (は/へ/を) is relaxed only for a one-kana base."""
+    want = "".join(c for c in _kana_fold(base) if _is_kana(c))
+    return _kana_in_order(want, rd, particles=len(base) == 1) if want else True
+
+
 def ruby_reading(word: str, ruby: object) -> str | None:
     """The FULL kana reading of [word] from a form row's `ruby` pairs
     (`[segment, reading]`, a segment with no reading is written as it is):
@@ -360,6 +390,8 @@ def ruby_reading(word: str, ruby: object) -> str | None:
         rd = r[1] if len(r) > 1 and isinstance(r[1], str) else ""
         i = word.find(base, pos)
         if i < 0:
+            return None
+        if rd and not _ruby_covers_kana(base, rd):
             return None
         gap = word[pos:i]
         if gap and not _is_kana(gap):
@@ -396,7 +428,7 @@ def source_reading(rec: dict, word: str) -> str | None:
     own = _kana_fold("".join(c for c in word if _is_kana(c)))
     for t in rec.get("head_templates") or []:
         a = ((t.get("args") or {}).get("1") if isinstance(t, dict) else None)
-        if isinstance(a, str) and _is_kana(a.strip()) and _is_subsequence(own, _kana_fold(a.strip())):
+        if isinstance(a, str) and _is_kana(a.strip()) and _kana_in_order(own, a.strip()):
             return a.strip()
     return None
 
@@ -411,8 +443,12 @@ def japanese_example(text: str, tr: str) -> tuple[str, str, str | None]:
     Japanese. Keep only the first line of [text]; the translation is kept only
     when it is one line. (text, tr, why dropped or None). A text with no
     Japanese letter left, or a translation that is empty or holds a newline, is
-    dropped. Text and translation with no newline come back unchanged."""
+    dropped, also when there is no newline (an English sentence with a
+    romanisation). A text with Japanese and no newline in either comes back
+    unchanged."""
     if "\n" not in text and "\n" not in tr:
+        if not _has_japanese(text):
+            return text, tr, "example dropped: no Japanese text on its first line"
         return text, tr, None
     first = next((ln.strip() for ln in text.split("\n") if ln.strip()), "")
     if not _has_japanese(first):

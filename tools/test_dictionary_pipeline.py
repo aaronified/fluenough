@@ -2496,5 +2496,30 @@ class JapaneseNoReadingNoIpaTest(unittest.TestCase):
                          json.dumps(report, ensure_ascii=False))
 
 
+class RubyCoverageTest(unittest.TestCase):
+    def test_a_pair_whose_base_kana_the_reading_lacks_is_refused(self):
+        rows = [{"form": "アッシー君", "ruby": [["アッシー君", "くん"]]},
+                {"form": "アッシー君", "ruby": [["アッシー", "あっしー"], ["君", "くん"]]}]
+        self.assertEqual(dc.source_reading({"forms": rows}, "アッシー君"), "あっしーくん")
+        self.assertIsNone(dc.ruby_reading("コーリャン酒", [["コーリャン酒", "しゅ"]]))
+        self.assertEqual(dc.ruby_reading("今日", [["今日", "きょう"]]), "きょう")
+        self.assertEqual(dc.ruby_reading("巨ぬー", [["巨", "きょ"], ["ぬー", "ぬう"]]), "きょぬう")
+        self.assertEqual(dc.ruby_reading("巨ぬー", [["巨ぬー", "きょぬう"]]), "きょぬう")
+
+    def test_spoken_forms_of_ヶ_ヴ_and_particles_are_accepted(self):
+        self.assertEqual(dc.ruby_reading("三ヶ月", [["三", "さん"], ["ヶ", "か"], ["月", "げつ"]]), "さんかげつ")
+        self.assertEqual(dc.ruby_reading("一ヶ所", [["一", "いっ"], ["ヶ", "か"], ["所", "しょ"]]), "いっかしょ")
+        self.assertEqual(dc.ruby_reading("ヴァイオリン", [["ヴァイオリン", "ばいおりん"]]), "ばいおりん")
+        self.assertEqual(dc.ruby_reading("ヴァイオリン", [["ヴァイオリン", "ゔぁいおりん"]]), "ゔぁいおりん")
+        self.assertEqual(dc.ruby_reading("私は", [["私", "わたし"], ["は", "わ"]]), "わたしわ")
+        self.assertEqual(dc.source_reading({"forms": [], "head_templates": [{"args": {"1": "さんかげつ"}}]}, "三ヶ月"), "さんかげつ")
+        self.assertEqual(dc.source_reading({"forms": [], "head_templates": [{"args": {"1": "かげつ"}}]}, "ヶ月"), "かげつ")
+
+    def test_an_english_example_with_no_newline_is_dropped(self):
+        t, _, why = dc.japanese_example("Feudal Japan was divided into several dō.", "Often translated as circuit.")
+        self.assertEqual(why, "example dropped: no Japanese text on its first line")
+        self.assertIsNone(dc.japanese_example("道を行く", "go on the road")[2])
+
+
 if __name__ == "__main__":
     unittest.main()
