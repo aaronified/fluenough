@@ -167,10 +167,12 @@ extension UnlockState on AppState {
         language,
         deckDownloads?.sharedTexts,
         memo: (_bankMemos[this] ??= <String, BankSourcesMemo>{}),
-        log: log.warning,
+        log: this.log.warning,
       );
     } on Object catch (e, stack) {
-      log.warning(describeError('The sentence bank of $language', e, stack));
+      this.log.warning(
+        describeError('The sentence bank of $language', e, stack),
+      );
       return const <ClozeSource>[];
     }
   }
