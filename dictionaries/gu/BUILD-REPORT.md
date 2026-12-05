@@ -12,22 +12,22 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 13.4 s | 80.5 MB |
-| convert | 0.9 s | 56.0 MB |
-| link examples | 0.4 s | 50.9 MB |
-| normalise | 0.8 s | 70.5 MB |
-| validate entries | 0.2 s | 20.6 MB |
-| build | 0.6 s | 53.9 MB |
+| fetch (streams the dump) | 12.5 s | 80.6 MB |
+| convert | 0.9 s | 56.5 MB |
+| link examples | 0.3 s | 51.3 MB |
+| normalise | 0.8 s | 75.4 MB |
+| validate entries | 0.2 s | 20.5 MB |
+| build | 0.6 s | 53.7 MB |
 
 ## Counts
 
-* Entries: 5990; forms rows: 18965; search keys: 14400; English gloss words: 7056.
+* Entries: 5990; forms rows: 18964; search keys: 14399; English gloss words: 7056.
 * From the converter: {'records_read': 6566, 'entries': 5990, 'form_rows_added_from_form_records': 86, 'form_records_already_in_table': 235, 'form_records_unresolved': 34, 'senses_bare_form_pointer': 2}
 
 ## Size
 
-* Pack: 635154 bytes in 11 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 83846}.
-* By part (bytes): {'e': 490220, 'NOTICE.md': 2387, 'manifest.json': 7071, 'g': 59569, 'i': 75577, 'LICENSE.txt': 330}.
+* Pack: 635115 bytes in 11 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 83840}.
+* By part (bytes): {'e': 490188, 'NOTICE.md': 2387, 'manifest.json': 7085, 'g': 59569, 'i': 75556, 'LICENSE.txt': 330}.
 
 ## Coverage (entries with the field)
 
@@ -54,7 +54,7 @@ Links to words the pack lacks, dropped: 1785.
 
 ## Skipped by the converter, by reason
 
-* 10031: form dropped: not in the language's script (e.g. gujrātī, gujrātī, vikṣanrī, phrā̃sīsī, urdū)
+* 10019: form dropped: not in the language's script (e.g. gujrātī, gujrātī, vikṣanrī, phrā̃sīsī, urdū)
 * 3795: form dropped: the source marked it with an error- tag (e.g. સારા, સારા, સારી, લાંબા, લાંબા)
 * 134: record dropped: no usable sense (e.g. ઉર્દૂ, ઉદકજન, આસંદી, ઉદજન, કહવા)
 * 86: sense dropped: tagged rare (e.g. ઉર્દૂ, ઉર્દૂ, ઉર્દૂ, ખૂન, સલામ)
@@ -63,6 +63,7 @@ Links to words the pack lacks, dropped: 1785.
 * 49: form dropped: a combining mark after a space (notation fragment) (e.g. ઇતિહાસ ો, રંગસૂત્ર ો, ઉમેરણ ો, ઉંદર ો, બાળક ો)
 * 34: form not kept: its base word is not an entry (e.g. તારો -> તારું, ઉજવણી -> ઉજમણું, દાંત -> હાથીદાંત, કાલ -> કાળ, નીચે -> નીચ)
 * 24: sense dropped: tagged derogatory (e.g. રાજ ચાલાવવું, ઓથાર, ચાટલું, બિલાડો, ઘરડાંઘર)
+* 13: form dropped: a template leak ({{ or }} in its text) (e.g. {{{1}}}ો ({{{1}}}o), {{{1}}}ા, {{{1}}}ાઓ ({{{1}}}ā, {{{1}}}āo), {{{1}}}ા ({{{1}}}ā), {{{1}}}ાઓ ({{{1}}}āo))
 * 11: sense dropped: tagged archaic (e.g. કોળી, કોળી, કોળી, લકડકોટ, ચાહા)
 * 9: sense dropped: tagged misspelling (e.g. ઉદકજન, પરણાવું, ઉપર, સિલેટી, સિલોટી)
 * 7: sense dropped: tagged nonstandard (e.g. ગિરજા, પારપત્ર, મોટાપા, બરામદા, હવાઈ જહાજ)
