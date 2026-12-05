@@ -119,7 +119,7 @@ class Pack:
 
     def gloss(self, word: str) -> list[dict]:
         """Entries whose first senses' English glosses hold [word], best first."""
-        key = self.fold(word.strip())
+        key = dl.fold(word.strip(), dl.english_fold_cfg(self._cfg))
         for row in self._rows(self.manifest["gloss"], self._gl_first, key, False):
             if row[0] == key:
                 return [{"n": n, "via": "g", "key": key} for n in self._ints(row[1])]

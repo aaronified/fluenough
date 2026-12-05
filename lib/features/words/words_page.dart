@@ -1,9 +1,12 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderAbstractViewport;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
 import '../../app/unlocks.dart';
 import '../../app/shell_tab.dart';
@@ -11,7 +14,9 @@ import '../../core/decks/wiktionary_link.dart';
 import '../../core/dictionary/dictionary_entry.dart';
 import '../../core/dictionary/dictionary_packs.dart';
 import '../../core/dictionary/dictionary_standing.dart';
+import '../../core/dictionary/headword_group.dart';
 import '../../core/dictionary/pack_reader.dart';
+import '../../core/dictionary/rail_letters.dart';
 import '../../core/progress/mastery.dart';
 import '../../core/progress/recent_answers.dart';
 import '../../l10n/app_localizations.dart';
@@ -19,8 +24,12 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/language_bar.dart';
 import '../../ui/widgets/page_parts.dart';
-import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/deck_tile.dart' show DeckGlyph;
+import '../../ui/widgets/language_glyph.dart';
+import 'alphabet_rail.dart';
+import 'word_card.dart';
 import 'words_parts.dart';
+import 'words_summary.dart';
 import 'words_text.dart';
 
 /// The Words tab: the dictionary of the language shown on the language bar
@@ -40,11 +49,6 @@ class WordsPage extends StatefulWidget {
 class _View {
   String query = '';
   _Pill pill = _Pill.all;
-
-  /// The entry the list starts from, set by "jump to a letter", and the
-  /// letter it stands for.
-  int from = 0;
-  String? letter;
 }
 
 enum _Pill { all, decks, fresh, learning, known }
@@ -160,11 +164,27 @@ class _WordsPageState extends State<WordsPage> {
 
 /// A language with a dictionary on offer and none on the phone: what it is,
 /// what it costs, and the button; while it downloads, how far it has got.
-class _DownloadPane extends StatelessWidget {
+class _DownloadPane extends StatefulWidget {
   const _DownloadPane({required this.language, required this.languageName});
 
   final String language;
   final String languageName;
+
+  @override
+  State<_DownloadPane> createState() => _DownloadPaneState();
+}
+
+class _DownloadPaneState extends State<_DownloadPane> {
+  final TextEditingController _controller = TextEditingController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  String get language => widget.language;
+  String get languageName => widget.languageName;
 
   @override
   Widget build(BuildContext context) {
@@ -177,81 +197,119 @@ class _DownloadPane extends StatelessWidget {
     final failure = service.failureOf(language);
     final tooOld = service.stateOf(language) == DictionaryPackState.appTooOld;
     final size = sizeText(l10n, listing.bytes);
+    final state = AppScope.of(context);
+    final info = state.languageByCode(language);
     return ListView(
       padding: const EdgeInsetsDirectional.fromSTEB(
-        24,
-        24,
-        24,
+        16,
+        4,
+        16,
         24,
       ).clearingSystemBar(context),
       children: <Widget>[
-        Icon(Icons.menu_book_outlined, size: 48, color: scheme.primary),
-        const SizedBox(height: 16),
-        Semantics(
-          header: true,
-          child: Text(
-            l10n.wordsDownloadTitle(languageName),
-            style: theme.textTheme.headlineSmall,
-          ),
+        WordsSearchPill(
+          controller: _controller,
+          enabled: false,
+          hint: l10n.wordsSearchDisabled,
+          clearTooltip: l10n.wordsSearchClear,
+          onChanged: (_) {},
+          onClear: () {},
         ),
-        const SizedBox(height: 8),
-        Text(
-          l10n.wordsDownloadBody(wordCount(l10n, listing.words), size),
-          style: theme.textTheme.bodyLarge,
-        ),
-        const SizedBox(height: 8),
-        if (sourcesLine(l10n, listing.sources) case final line?)
-          Text(
-            line,
-            style: theme.textTheme.bodySmall!.copyWith(
-              color: scheme.onSurfaceVariant,
-            ),
+        const SizedBox(height: 12),
+        Container(
+          padding: const EdgeInsetsDirectional.all(16),
+          decoration: BoxDecoration(
+            color: scheme.surfaceContainerLow,
+            borderRadius: BorderRadius.circular(AppRadii.field),
           ),
-        if (!listing.complete)
-          Padding(
-            padding: const EdgeInsetsDirectional.only(top: 8),
-            child: Text(
-              l10n.wordsPartial,
-              style: theme.textTheme.bodySmall!.copyWith(
-                color: scheme.onSurfaceVariant,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              Row(
+                children: <Widget>[
+                  DeckGlyph(
+                    glyph: info == null ? '' : languageGlyph(info, state),
+                    language: info,
+                    size: 52,
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Semantics(
+                      header: true,
+                      child: Text(
+                        l10n.wordsDownloadTitle(languageName),
+                        style: theme.textTheme.titleLarge,
+                      ),
+                    ),
+                  ),
+                ],
               ),
-            ),
-          ),
-        const SizedBox(height: 24),
-        if (tooOld)
-          Text(l10n.wordsFailureAppTooOld, style: theme.textTheme.bodyMedium)
-        else if (progress != null) ...<Widget>[
-          LinearProgressIndicator(
-            value: progress.totalBytes <= 0
-                ? null
-                : (progress.bytes / progress.totalBytes).clamp(0.0, 1.0),
-            semanticsLabel: l10n.wordsDownloadingLabel(languageName),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            l10n.wordsDownloadProgress(progress.done, progress.total),
-            style: theme.textTheme.bodySmall,
-          ),
-        ] else ...<Widget>[
-          if (failure != null)
-            Padding(
-              padding: const EdgeInsetsDirectional.only(bottom: 12),
-              child: Text(
-                dictionaryFailureText(l10n, failure),
-                style: theme.textTheme.bodyMedium!.copyWith(
-                  color: scheme.error,
+              const SizedBox(height: 12),
+              Text(
+                l10n.wordsDownloadBody(wordCount(l10n, listing.words), size),
+                style: theme.textTheme.bodyLarge,
+              ),
+              if (sourceLine(l10n, listing.sources) case final line?)
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(top: 8),
+                  child: Text(
+                    line,
+                    style: theme.textTheme.bodySmall!.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+                  ),
                 ),
-              ),
-            ),
-          FilledButton(
-            onPressed: () => service.download(language),
-            child: Text(
-              failure == null
-                  ? l10n.wordsDownloadButton(size)
-                  : l10n.commonRetry,
-            ),
+              if (!listing.complete)
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(top: 8),
+                  child: Text(
+                    l10n.wordsPartial,
+                    style: theme.textTheme.bodySmall!.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+                  ),
+                ),
+              const SizedBox(height: 16),
+              if (tooOld)
+                Text(
+                  l10n.wordsFailureAppTooOld,
+                  style: theme.textTheme.bodyMedium,
+                )
+              else if (progress != null) ...<Widget>[
+                LinearProgressIndicator(
+                  value: progress.totalBytes <= 0
+                      ? null
+                      : (progress.bytes / progress.totalBytes).clamp(0.0, 1.0),
+                  semanticsLabel: l10n.wordsDownloadingLabel(languageName),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  l10n.wordsDownloadProgress(progress.done, progress.total),
+                  style: theme.textTheme.bodySmall,
+                ),
+              ] else ...<Widget>[
+                if (failure != null)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(bottom: 12),
+                    child: Text(
+                      dictionaryFailureText(l10n, failure),
+                      style: theme.textTheme.bodyMedium!.copyWith(
+                        color: scheme.error,
+                      ),
+                    ),
+                  ),
+                FilledButton(
+                  onPressed: () => service.download(language),
+                  child: Text(
+                    failure == null
+                        ? l10n.wordsDownloadButton(size)
+                        : l10n.commonRetry,
+                  ),
+                ),
+              ],
+            ],
           ),
-        ],
+        ),
       ],
     );
   }
@@ -326,6 +384,9 @@ class _DictionaryViewState extends State<_DictionaryView> {
     if (!mounted) return;
     setState(() {
       _reader = reader;
+      _sections = reader == null
+          ? const <RailSection>[]
+          : railSections(reader.manifest, railSets[widget.language]);
       _opened = true;
     });
     if (reader != null && _view.query.trim().isNotEmpty) {
@@ -337,6 +398,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
   void dispose() {
     _debounce?.cancel();
     _standingTimer?.cancel();
+    _scroll.dispose();
     _controller.dispose();
     super.dispose();
   }
@@ -382,6 +444,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
       final levels = standing.levelsOf(_wordMap!);
       if (!mounted || run != _levelsRun) return;
       setState(() {
+        _standing = standing;
         _levels = levels;
         _levelsKey = key;
         _pendingKey = null;
@@ -422,7 +485,10 @@ class _DictionaryViewState extends State<_DictionaryView> {
   }
 
   Future<DictionaryEntry?> _entry(DictionaryPackReader reader, int n) {
-    if (_entries.length > 600) _entries.clear();
+    if (_entries.length > 600) {
+      _entries.clear();
+      _groups.clear();
+    }
     return _entries.putIfAbsent(n, () async {
       try {
         return await reader.entry(n);
@@ -456,11 +522,36 @@ class _DictionaryViewState extends State<_DictionaryView> {
     return _numbers = numbers;
   }
 
+  /// The words the course plans up to B1, when the course's path is known
+  /// and gives a number; null otherwise, and the line is left out.
+  int? _coursePlanned(AppState state) {
+    final code = widget.language;
+    final native = state.courseNative(code);
+    final entries = <DeckEntry>[
+      for (final e in state.decksOf(code))
+        if (e.language.code == code && e.deck.native.code == native) e,
+    ];
+    if (entries.isEmpty) return null;
+    final planned = state.pathOf(entries.first)?.plannedWords ?? 0;
+    return planned > 0 ? planned : null;
+  }
+
+  /// The pill counts, worked out once for each set of levels.
+  final Map<_Pill, int> _counts = <_Pill, int>{};
+  Map<int, MasteryLevel>? _countsOf;
+
   int _count(_Pill pill, DictionaryPackReader reader) {
     final levels = _levels;
     if (pill == _Pill.all) return reader.manifest.entryCount;
     if (levels == null) return 0;
-    return levels.values.where((l) => _fits(pill, l)).length;
+    if (!identical(levels, _countsOf)) {
+      _counts.clear();
+      _countsOf = levels;
+    }
+    return _counts.putIfAbsent(
+      pill,
+      () => levels.values.where((l) => _fits(pill, l)).length,
+    );
   }
 
   String _pillLabel(AppLocalizations l10n, _Pill pill) => switch (pill) {
@@ -482,6 +573,9 @@ class _DictionaryViewState extends State<_DictionaryView> {
   Future<void> _showInfo() {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
+    final sources = _reader == null
+        ? null
+        : sourceLine(l10n, _reader!.manifest.sources);
     return showModalBottomSheet<void>(
       context: context,
       showDragHandle: true,
@@ -502,73 +596,29 @@ class _DictionaryViewState extends State<_DictionaryView> {
                 l10n.unitKnownMeans((kKnownRecall * 100).round()),
               ),
               const SizedBox(height: 8),
+              Text(l10n.wordsInfoMatched, style: theme.textTheme.bodyMedium),
+              const SizedBox(height: 8),
               Text(l10n.wordsInfoNoDeck, style: theme.textTheme.bodyMedium),
+              if (sources != null) ...<Widget>[
+                const SizedBox(height: 12),
+                Text(sources, style: theme.textTheme.bodyMedium),
+              ],
               const SizedBox(height: 16),
-              Align(
-                alignment: AlignmentDirectional.centerEnd,
-                child: TextButton(
-                  onPressed: () => Navigator.of(context).pop(),
-                  child: Text(l10n.commonClose),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
-  Future<void> _showJump(DictionaryPackReader reader) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final jump = reader.manifest.jump;
-    return showModalBottomSheet<void>(
-      context: context,
-      showDragHandle: true,
-      isScrollControlled: true,
-      builder: (context) => SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 24),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
-            children: <Widget>[
-              Text(l10n.wordsJumpTitle, style: theme.textTheme.titleLarge),
-              const SizedBox(height: 16),
-              Wrap(
-                spacing: 8,
-                runSpacing: 8,
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
                 children: <Widget>[
-                  for (final j in jump)
-                    SizedBox(
-                      width: 64,
-                      height: 48,
-                      child: OutlinedButton(
-                        style: OutlinedButton.styleFrom(
-                          padding: EdgeInsets.zero,
-                        ),
-                        onPressed: () {
-                          Navigator.of(context).pop();
-                          setState(() {
-                            _view.from = j.entry;
-                            _view.letter = j.letter;
-                          });
-                        },
-                        child: Text(j.letter),
-                      ),
-                    ),
+                  TextButton(
+                    onPressed: () {
+                      Navigator.of(context).pop();
+                      AppNavigator.openResearch(this.context);
+                    },
+                    child: Text(l10n.dictionariesSources),
+                  ),
+                  TextButton(
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: Text(l10n.commonClose),
+                  ),
                 ],
-              ),
-              const SizedBox(height: 16),
-              TextButton(
-                onPressed: () {
-                  Navigator.of(context).pop();
-                  setState(() {
-                    _view.from = 0;
-                    _view.letter = null;
-                  });
-                },
-                child: Text(l10n.wordsJumpClear),
               ),
             ],
           ),
@@ -617,6 +667,276 @@ class _DictionaryViewState extends State<_DictionaryView> {
     );
   }
 
+  // --- the list, its letters and the rail ---
+
+  /// The rail's letters, with where each starts in the pack.
+  List<RailSection> _sections = const <RailSection>[];
+
+  /// The section the list is at, an index into [_sections].
+  int _active = 0;
+  bool _jumping = false;
+  int _jumpRun = 0;
+  final Map<int, GlobalKey> _headerKeys = <int, GlobalKey>{};
+  final Map<int, Future<List<DictionaryEntry>?>> _groups =
+      <int, Future<List<DictionaryEntry>?>>{};
+  DictionaryStanding? _standing;
+
+  late final ScrollController _scroll = ScrollController()
+    ..addListener(_onScroll);
+
+  /// The scroll offset of each letter header that is built now.
+  Map<int, double> _builtOffsets() {
+    final built = <int, double>{};
+    for (final MapEntry(key: i, value: key) in _headerKeys.entries) {
+      final box = key.currentContext?.findRenderObject();
+      if (box == null || !box.attached) continue;
+      final viewport = RenderAbstractViewport.maybeOf(box);
+      if (viewport == null) continue;
+      built[i] = viewport.getOffsetToReveal(box, 0).offset;
+    }
+    return built;
+  }
+
+  void _onScroll() {
+    if (_jumping || _sections.isEmpty || !_scroll.hasClients) return;
+    final built = _builtOffsets();
+    if (built.isEmpty) return;
+    final y = _scroll.offset + 4;
+    var best = -1;
+    for (final MapEntry(key: i, value: at) in built.entries) {
+      if (at <= y && i > best) best = i;
+    }
+    if (best < 0) {
+      final first = built.keys.reduce(math.min);
+      best = first == 0 ? 0 : first - 1;
+    }
+    if (best != _active && mounted) setState(() => _active = best);
+  }
+
+  /// How tall a letter's words are, about, for a jump to a letter that is
+  /// not built yet: the jump lands near it, then the real header is found.
+  double _rowEstimate(BuildContext context) =>
+      88 * MediaQuery.textScalerOf(context).scale(16) / 16;
+
+  double _between(BuildContext context, int from, int to) {
+    final row = _rowEstimate(context);
+    var rows = 0;
+    final lo = math.min(from, to);
+    final hi = math.max(from, to);
+    for (var i = lo; i < hi; i++) {
+      rows += _sections[i].count;
+    }
+    final extent = (hi - lo) * 48.0;
+    final distance = rows * row + extent;
+    return to >= from ? distance : -distance;
+  }
+
+  /// Takes the list to the first word of section [target].
+  Future<void> _jump(int target) async {
+    final run = ++_jumpRun;
+    _jumping = true;
+    setState(() => _active = target);
+    try {
+      for (var i = 0; i < 12; i++) {
+        if (!mounted || run != _jumpRun || !_scroll.hasClients) return;
+        final position = _scroll.position;
+        double clamp(double v) => math.max(
+          position.minScrollExtent,
+          math.min(v, position.maxScrollExtent),
+        );
+        final built = _builtOffsets();
+        if (built.containsKey(target)) {
+          _scroll.jumpTo(clamp(built[target]!));
+          return;
+        }
+        if (built.isEmpty) {
+          _scroll.jumpTo(clamp(_between(context, 0, target)));
+        } else {
+          final near = built.keys.reduce(
+            (a, b) => (a - target).abs() <= (b - target).abs() ? a : b,
+          );
+          _scroll.jumpTo(clamp(built[near]! + _between(context, near, target)));
+        }
+        await WidgetsBinding.instance.endOfFrame;
+      }
+    } finally {
+      if (run == _jumpRun) _jumping = false;
+    }
+  }
+
+  /// The entries that share the headword of entry [n], when [n] is the first
+  /// of them; null when an entry before it has the same headword, so that the
+  /// group is drawn once, from the first.
+  Future<List<DictionaryEntry>?> _group(DictionaryPackReader reader, int n) {
+    if (_groups.length > 600) _groups.clear();
+    return _groups.putIfAbsent(
+      n,
+      () => headwordGroup(
+        n,
+        reader.manifest.entryCount,
+        (k) => _entry(reader, k),
+      ),
+    );
+  }
+
+  Widget _row(DictionaryPackReader reader, int n) => _WordRow(
+    key: ValueKey<int>(n),
+    group: _group(reader, n),
+    levels: _levels,
+    standing: _standing,
+    onTap: _openEntry,
+  );
+
+  /// The standing of the deck words, for the summary card and its bar.
+  WordStanding? _standingCounts() {
+    final levels = _levels;
+    if (levels == null) return null;
+    var known = 0;
+    var learning = 0;
+    var fresh = 0;
+    for (final level in levels.values) {
+      switch (level) {
+        case MasteryLevel.known:
+          known++;
+        case MasteryLevel.learning:
+          learning++;
+        case MasteryLevel.fresh:
+          fresh++;
+      }
+    }
+    return (known: known, learning: learning, fresh: fresh);
+  }
+
+  /// The slivers of the words: by letter, each with its sticky header, when
+  /// all words are shown; else one list.
+  List<Widget> _listSlivers(
+    BuildContext context,
+    DictionaryPackReader reader, {
+    required double endPad,
+  }) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final manifest = reader.manifest;
+    final EdgeInsetsGeometry padding = EdgeInsetsDirectional.fromSTEB(
+      16,
+      0,
+      endPad,
+      0,
+    );
+    if (_view.pill != _Pill.all) {
+      final numbers = _numbersFor(_view.pill) ?? const <int>[];
+      if (_levels == null) {
+        return const <Widget>[
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: EdgeInsets.all(32),
+              child: Center(child: CircularProgressIndicator()),
+            ),
+          ),
+        ];
+      }
+      if (numbers.isEmpty) return <Widget>[_emptyList(l10n, theme)];
+      return <Widget>[
+        SliverPadding(
+          padding: padding,
+          sliver: SliverList.builder(
+            itemCount: numbers.length,
+            itemBuilder: (context, i) => _row(reader, numbers[i]),
+          ),
+        ),
+      ];
+    }
+    if (_sections.isEmpty) {
+      if (manifest.entryCount == 0) return <Widget>[_emptyList(l10n, theme)];
+      return <Widget>[
+        SliverPadding(
+          padding: padding,
+          sliver: SliverList.builder(
+            itemCount: manifest.entryCount,
+            itemBuilder: (context, i) => _row(reader, i),
+          ),
+        ),
+      ];
+    }
+    final scaler = MediaQuery.textScalerOf(context);
+    final headerExtent =
+        (scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18)
+            .ceilToDouble();
+    return <Widget>[
+      for (final (i, section) in _sections.indexed) ...<Widget>[
+        // Pinned headers stack at the top; the latest paints over the one
+        // before, so each letter takes the place of the last as it arrives.
+        SliverPersistentHeader(
+          pinned: true,
+          delegate: _LetterHeader(
+            extent: headerExtent,
+            background: scheme.surface,
+            child: KeyedSubtree(
+              key: _headerKeys.putIfAbsent(i, GlobalKey.new),
+              child: _LetterHeaderText(
+                letter: section.letter,
+                words: letterWords(l10n, section.count),
+              ),
+            ),
+            signature: '${section.letter}/${section.count}/$headerExtent',
+          ),
+        ),
+        SliverPadding(
+          padding: padding,
+          sliver: SliverList.builder(
+            itemCount: section.count,
+            itemBuilder: (context, k) => _row(reader, section.start + k),
+          ),
+        ),
+      ],
+    ];
+  }
+
+  Widget _emptyList(AppLocalizations l10n, ThemeData theme) =>
+      SliverToBoxAdapter(
+        child: Padding(
+          padding: const EdgeInsets.all(32),
+          child: Text(
+            l10n.wordsPillEmpty,
+            textAlign: TextAlign.center,
+            style: theme.textTheme.bodyLarge,
+          ),
+        ),
+      );
+
+  Widget _chips(AppLocalizations l10n, DictionaryPackReader reader) =>
+      ShaderMask(
+        blendMode: BlendMode.dstIn,
+        shaderCallback: (rect) => const LinearGradient(
+          colors: <Color>[Colors.white, Colors.white, Colors.transparent],
+          stops: <double>[0, 0.88, 1],
+        ).createShader(rect),
+        child: SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsetsDirectional.symmetric(horizontal: 16),
+          child: Row(
+            spacing: 8,
+            children: <Widget>[
+              for (final pill in _Pill.values)
+                FilterChip(
+                  selected: _view.pill == pill,
+                  label: Text(
+                    _levels == null && pill != _Pill.all
+                        ? _pillLabel(l10n, pill)
+                        : l10n.wordsPillWithCount(
+                            _pillLabel(l10n, pill),
+                            wordCount(l10n, _count(pill, reader)),
+                          ),
+                  ),
+                  onSelected: (_) => setState(() => _view.pill = pill),
+                ),
+              const SizedBox(width: 24),
+            ],
+          ),
+        ),
+      );
+
   Widget _content(
     BuildContext context,
     AppState state,
@@ -631,6 +951,9 @@ class _DictionaryViewState extends State<_DictionaryView> {
         service.stateOf(widget.language) == DictionaryPackState.updateReady;
     final downloading = service.isDownloading(widget.language);
     final manifest = reader.manifest;
+    final info = state.languageByCode(widget.language);
+    final showRail =
+        !searching && _view.pill == _Pill.all && _sections.length > 1;
 
     final banners = <Widget>[
       if (updateReady && listing != null)
@@ -646,157 +969,107 @@ class _DictionaryViewState extends State<_DictionaryView> {
         ),
       if (!manifest.complete)
         _Banner(icon: Icons.eco_outlined, text: l10n.wordsPartial),
-      if (!manifest.reviewed)
-        _Banner(icon: Icons.fact_check_outlined, text: l10n.wordsNotReviewed),
     ];
+    final planned = _coursePlanned(state);
 
-    final Widget list;
-    if (searching) {
-      list = _searchList(context, state, reader);
-    } else {
-      final numbers = _numbersFor(_view.pill);
-      final count = numbers == null
-          ? manifest.entryCount - _view.from
-          : numbers.length;
-      if (_view.pill != _Pill.all && _levels == null) {
-        list = const SliverToBoxAdapter(
-          child: Padding(
-            padding: EdgeInsets.all(32),
-            child: Center(child: CircularProgressIndicator()),
-          ),
-        );
-      } else if (count <= 0) {
-        list = SliverToBoxAdapter(
-          child: Padding(
-            padding: const EdgeInsets.all(32),
-            child: Text(
-              l10n.wordsPillEmpty,
-              textAlign: TextAlign.center,
-              style: theme.textTheme.bodyLarge,
-            ),
-          ),
-        );
-      } else {
-        list = SliverList.builder(
-          itemCount: count,
-          itemBuilder: (context, i) {
-            final n = numbers == null ? _view.from + i : numbers[i];
-            return _EntryRow(
-              key: ValueKey<int>(n),
-              entry: _entry(reader, n),
-              level: _levels?[n],
-              inDecksKnown: _levels != null,
-              onTap: () => _openEntry(n),
-            );
-          },
-        );
-      }
-    }
-
-    return CustomScrollView(
-      slivers: <Widget>[
-        SliverToBoxAdapter(
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 8, 0),
-            child: Row(
-              children: <Widget>[
-                Expanded(
-                  child: TextField(
-                    controller: _controller,
-                    onChanged: _onQuery,
-                    textInputAction: TextInputAction.search,
-                    decoration: InputDecoration(
-                      prefixIcon: const Icon(Icons.search),
-                      labelText: l10n.wordsSearchLabel(widget.languageName),
-                      suffixIcon: _view.query.isEmpty
-                          ? null
-                          : IconButton(
-                              tooltip: l10n.wordsSearchClear,
-                              icon: const Icon(Icons.close),
-                              onPressed: () {
-                                _controller.clear();
-                                _onQuery('');
-                              },
-                            ),
-                      border: const OutlineInputBorder(),
-                    ),
-                  ),
-                ),
-                IconButton(
-                  tooltip: l10n.wordsInfoTooltip,
-                  icon: const Icon(Icons.info_outline),
-                  onPressed: _showInfo,
-                ),
-              ],
-            ),
+    return Column(
+      children: <Widget>[
+        Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(16, 4, 16, 12),
+          child: WordsSearchPill(
+            controller: _controller,
+            hint: l10n.wordsSearchLabel(widget.languageName),
+            clearTooltip: l10n.wordsSearchClear,
+            onChanged: _onQuery,
+            onClear: () {
+              _controller.clear();
+              _onQuery('');
+            },
           ),
         ),
-        for (final banner in banners)
-          SliverToBoxAdapter(
-            child: Padding(
-              padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 0),
-              child: banner,
-            ),
-          ),
-        SliverToBoxAdapter(
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 0),
-            child: Wrap(
-              spacing: 8,
-              children: <Widget>[
-                for (final pill in _Pill.values)
-                  FilterChip(
-                    selected: _view.pill == pill,
-                    label: Text(
-                      _levels == null && pill != _Pill.all
-                          ? _pillLabel(l10n, pill)
-                          : l10n.wordsPillWithCount(
-                              _pillLabel(l10n, pill),
-                              wordCount(l10n, _count(pill, reader)),
-                            ),
+        Expanded(
+          child: Stack(
+            children: <Widget>[
+              CustomScrollView(
+                controller: _scroll,
+                slivers: <Widget>[
+                  if (!searching)
+                    SliverToBoxAdapter(
+                      child: Padding(
+                        padding: const EdgeInsetsDirectional.symmetric(
+                          horizontal: 16,
+                        ),
+                        child: WordsSummary(
+                          glyph: info == null ? '' : languageGlyph(info, state),
+                          language: info,
+                          languageName: widget.languageName,
+                          headwords: manifest.entryCount,
+                          standing: _standingCounts(),
+                          sources: manifest.sources,
+                          onInfo: _showInfo,
+                        ),
+                      ),
                     ),
-                    onSelected: (_) => setState(() => _view.pill = pill),
+                  for (final banner in banners)
+                    SliverToBoxAdapter(
+                      child: Padding(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
+                          16,
+                          0,
+                          16,
+                          8,
+                        ),
+                        child: banner,
+                      ),
+                    ),
+                  SliverToBoxAdapter(child: _chips(l10n, reader)),
+                  if (planned != null && _levels != null)
+                    SliverToBoxAdapter(
+                      child: Padding(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
+                          16,
+                          8,
+                          16,
+                          0,
+                        ),
+                        child: Text(
+                          l10n.wordsCourseLine(
+                            wordCount(l10n, planned),
+                            wordCount(l10n, _count(_Pill.decks, reader)),
+                          ),
+                          style: theme.textTheme.bodySmall!.copyWith(
+                            color: theme.colorScheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ),
+                    ),
+                  const SliverToBoxAdapter(child: SizedBox(height: 8)),
+                  if (searching)
+                    _searchList(context, state, reader)
+                  else
+                    ..._listSlivers(
+                      context,
+                      reader,
+                      endPad: showRail ? 38 : 16,
+                    ),
+                  SliverToBoxAdapter(
+                    child: SizedBox(
+                      height: 24 + MediaQuery.paddingOf(context).bottom,
+                    ),
                   ),
-              ],
-            ),
-          ),
-        ),
-        if (!searching)
-          SliverToBoxAdapter(
-            child: Padding(
-              padding: const EdgeInsetsDirectional.fromSTEB(16, 4, 16, 0),
-              child: Align(
-                alignment: AlignmentDirectional.centerStart,
-                child: Wrap(
-                  spacing: 8,
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  children: <Widget>[
-                    if (manifest.jump.isNotEmpty && _view.pill == _Pill.all)
-                      TextButton.icon(
-                        onPressed: () => _showJump(reader),
-                        icon: const Icon(Icons.sort_by_alpha),
-                        label: Text(l10n.wordsJumpButton),
-                      ),
-                    if (_view.letter != null && _view.pill == _Pill.all)
-                      InputChip(
-                        label: Text(l10n.wordsJumpFrom(_view.letter!)),
-                        onDeleted: () => setState(() {
-                          _view.from = 0;
-                          _view.letter = null;
-                        }),
-                        deleteButtonTooltipMessage: l10n.wordsJumpClear,
-                      ),
-                  ],
-                ),
+                ],
               ),
-            ),
+              if (showRail)
+                Positioned.fill(
+                  child: AlphabetRail(
+                    sections: _sections,
+                    active: math.min(_active, _sections.length - 1),
+                    scroll: _scroll,
+                    onPick: _jump,
+                  ),
+                ),
+            ],
           ),
-        SliverPadding(
-          padding: const EdgeInsetsDirectional.only(top: 8),
-          sliver: list,
-        ),
-        SliverToBoxAdapter(
-          child: SizedBox(height: 24 + MediaQuery.paddingOf(context).bottom),
         ),
       ],
     );
@@ -810,15 +1083,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final hits = _hits;
-    if (hits == null) {
-      return const SliverToBoxAdapter(
-        child: Padding(
-          padding: EdgeInsets.all(32),
-          child: Center(child: CircularProgressIndicator()),
-        ),
-      );
-    }
-    if (_view.pill != _Pill.all && _levels == null) {
+    const padding = EdgeInsetsDirectional.symmetric(horizontal: 16);
+    if (hits == null || (_view.pill != _Pill.all && _levels == null)) {
       return const SliverToBoxAdapter(
         child: Padding(
           padding: EdgeInsets.all(32),
@@ -865,24 +1131,221 @@ class _DictionaryViewState extends State<_DictionaryView> {
         ),
       );
     }
-    return SliverList.builder(
-      itemCount: shown.length,
-      itemBuilder: (context, i) {
-        final hit = shown[i];
-        return _EntryRow(
-          key: ValueKey<int>(hit.entry.number),
-          loaded: hit.entry,
-          level: _levels?[hit.entry.number],
-          inDecksKnown: _levels != null,
-          matchedForm: hit.match == DictionaryMatch.form
+    return SliverPadding(
+      padding: padding,
+      sliver: SliverList.builder(
+        itemCount: shown.length,
+        itemBuilder: (context, i) {
+          final hit = shown[i];
+          final level = _levels?[hit.entry.number];
+          final form = hit.match == DictionaryMatch.form
               ? hit.form?.form
-              : null,
-          onTap: () => _openEntry(
-            hit.entry.number,
-            form: hit.match == DictionaryMatch.form ? hit.form?.form : null,
-          ),
+              : null;
+          return WordCard(
+            key: ValueKey<int>(hit.entry.number),
+            entries: <DictionaryEntry>[hit.entry],
+            level: level,
+            standingKnown: _levels != null,
+            onlyInside: _onlyInside(hit.entry, level),
+            matchedForm: form,
+            onTap: (n) => _openEntry(n, form: form),
+          );
+        },
+      ),
+    );
+  }
+
+  /// Whether the word is in the decks only inside phrases or sentences.
+  bool _onlyInside(DictionaryEntry entry, MasteryLevel? level) =>
+      level == MasteryLevel.fresh &&
+      _standing != null &&
+      !_standing!.hasWordCard(entry);
+}
+
+/// A word of the list, read from its shard: a [WordCard] of its headword
+/// group, nothing for an entry the group of an earlier one already draws.
+class _WordRow extends StatelessWidget {
+  const _WordRow({
+    super.key,
+    required this.group,
+    required this.levels,
+    required this.standing,
+    required this.onTap,
+  });
+
+  final Future<List<DictionaryEntry>?> group;
+  final Map<int, MasteryLevel>? levels;
+  final DictionaryStanding? standing;
+  final void Function(int number, {String? form}) onTap;
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<List<DictionaryEntry>?>(
+    future: group,
+    builder: (context, snapshot) {
+      final entries = snapshot.data;
+      if (entries == null) {
+        return SizedBox(
+          height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
         );
-      },
+      }
+      MasteryLevel? level;
+      for (final e in entries) {
+        final at = levels?[e.number];
+        if (at != null && (level == null || at.index > level.index)) {
+          level = at;
+        }
+      }
+      return WordCard(
+        entries: entries,
+        level: level,
+        standingKnown: levels != null,
+        onlyInside:
+            level == MasteryLevel.fresh &&
+            standing != null &&
+            !entries.any(standing!.hasWordCard),
+        onTap: (n) => onTap(n),
+      );
+    },
+  );
+}
+
+/// The sticky header of a letter, pinned under the search while its words
+/// scroll, until the next letter pushes it off.
+class _LetterHeader extends SliverPersistentHeaderDelegate {
+  const _LetterHeader({
+    required this.extent,
+    required this.background,
+    required this.child,
+    required this.signature,
+  });
+
+  final double extent;
+  final Color background;
+  final Widget child;
+  final String signature;
+
+  @override
+  double get minExtent => extent;
+
+  @override
+  double get maxExtent => extent;
+
+  @override
+  Widget build(
+    BuildContext context,
+    double shrinkOffset,
+    bool overlapsContent,
+  ) => SizedBox(
+    height: extent,
+    child: ColoredBox(color: background, child: child),
+  );
+
+  @override
+  bool shouldRebuild(_LetterHeader old) =>
+      old.signature != signature || old.background != background;
+}
+
+class _LetterHeaderText extends StatelessWidget {
+  const _LetterHeaderText({required this.letter, required this.words});
+
+  final String letter;
+  final String words;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Semantics(
+      header: true,
+      child: Padding(
+        padding: const EdgeInsetsDirectional.fromSTEB(20, 8, 20, 4),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.baseline,
+          textBaseline: TextBaseline.alphabetic,
+          children: <Widget>[
+            Text(
+              letter,
+              style: theme.textTheme.titleMedium!.copyWith(
+                color: scheme.primary,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+            const SizedBox(width: 8),
+            Text(
+              words,
+              style: theme.textTheme.bodySmall!.copyWith(
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// The search field of the Words tab: the Decks tab's pill, filled and fully
+/// rounded, with the search icon at the start and a clear button at the end.
+class WordsSearchPill extends StatelessWidget {
+  const WordsSearchPill({
+    super.key,
+    required this.controller,
+    required this.hint,
+    required this.clearTooltip,
+    required this.onChanged,
+    required this.onClear,
+    this.enabled = true,
+  });
+
+  final TextEditingController controller;
+  final String hint;
+  final String clearTooltip;
+  final ValueChanged<String> onChanged;
+  final VoidCallback onClear;
+  final bool enabled;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Opacity(
+      opacity: enabled ? 1 : 0.62,
+      child: Material(
+        color: scheme.surfaceContainerHigh,
+        shape: const StadiumBorder(),
+        child: SizedBox(
+          height: 56,
+          child: Row(
+            children: <Widget>[
+              const SizedBox(width: 16),
+              Icon(Icons.search, color: scheme.onSurfaceVariant),
+              const SizedBox(width: 8),
+              Expanded(
+                child: TextField(
+                  controller: controller,
+                  enabled: enabled,
+                  onChanged: onChanged,
+                  textInputAction: TextInputAction.search,
+                  decoration: InputDecoration(
+                    border: InputBorder.none,
+                    hintText: hint,
+                  ),
+                ),
+              ),
+              if (enabled)
+                ListenableBuilder(
+                  listenable: controller,
+                  builder: (context, _) => controller.text.isEmpty
+                      ? const SizedBox(width: 16)
+                      : IconButton(
+                          tooltip: clearTooltip,
+                          icon: const Icon(Icons.close),
+                          onPressed: onClear,
+                        ),
+                ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
@@ -935,123 +1398,4 @@ class _InfoRow extends StatelessWidget {
       ],
     ),
   );
-}
-
-/// One word of the list: its headword, reading, part of speech and first
-/// meaning, and where it stands in the learner's decks.
-class _EntryRow extends StatelessWidget {
-  const _EntryRow({
-    super.key,
-    this.entry,
-    this.loaded,
-    required this.level,
-    required this.inDecksKnown,
-    required this.onTap,
-    this.matchedForm,
-  });
-
-  /// The entry, still to be read from its shard, or [loaded] when it is at
-  /// hand (a search hit).
-  final Future<DictionaryEntry?>? entry;
-  final DictionaryEntry? loaded;
-  final MasteryLevel? level;
-
-  /// Whether the standing has been worked out: before it, no marker shows.
-  final bool inDecksKnown;
-  final VoidCallback onTap;
-
-  /// The inflected form the learner typed, when it brought this word.
-  final String? matchedForm;
-
-  @override
-  Widget build(BuildContext context) {
-    final ready = loaded;
-    if (ready != null) return _row(context, ready);
-    return FutureBuilder<DictionaryEntry?>(
-      future: entry,
-      builder: (context, snapshot) {
-        final e = snapshot.data;
-        if (e == null) {
-          return SizedBox(
-            height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
-          );
-        }
-        return _row(context, e);
-      },
-    );
-  }
-
-  Widget _row(BuildContext context, DictionaryEntry e) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final state = AppScope.read(context);
-    final info = state.shownLanguage == null
-        ? null
-        : state.languageByCode(state.shownLanguage!);
-    final sound = <String>[
-      ?e.reading,
-      if (e.ipa != null) '/${e.ipa}/',
-    ].join(l10n.commonListSeparator);
-    final gloss = e.senses.isEmpty ? '' : e.senses.first.gloss;
-    final muted = theme.textTheme.bodyMedium!.copyWith(
-      color: scheme.onSurfaceVariant,
-    );
-    return MergeSemantics(
-      child: InkWell(
-        onTap: onTap,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 56),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: 16,
-              vertical: 8,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                if (matchedForm != null)
-                  Text(l10n.wordsMatchedForm(matchedForm!), style: muted),
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: <Widget>[
-                    Expanded(
-                      child: info == null
-                          ? Text(e.headword, style: theme.textTheme.titleLarge)
-                          : TargetText(
-                              e.headword,
-                              language: info,
-                              fontSize: 22,
-                              textAlign: TextAlign.start,
-                            ),
-                    ),
-                    if (level != null) StatusPill(level: level!),
-                  ],
-                ),
-                if (sound.isNotEmpty) Text(sound, style: muted),
-                Text(
-                  gloss.isEmpty
-                      ? posLine(l10n, e.pos, e.gender)
-                      : l10n.wordsRowLine(
-                          posLine(l10n, e.pos, e.gender),
-                          gloss,
-                        ),
-                  style: theme.textTheme.bodyMedium,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                ),
-                if (inDecksKnown)
-                  Text(
-                    level != null ? l10n.wordsInDeck : l10n.wordsNotInDeck,
-                    style: theme.textTheme.labelSmall!.copyWith(
-                      color: scheme.onSurfaceVariant,
-                    ),
-                  ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 }

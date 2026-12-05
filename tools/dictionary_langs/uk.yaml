@@ -1,0 +1,226 @@
+# The Ukrainian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Modelled on ru.yaml. Quote every scalar (YAML reads an unquoted `no:` as
+# false). Tool data only: the app does not read it; it reads the pack the tools
+# build from it. Status of the pack: Sourced: Wiktionary / Tatoeba (no native
+# check).
+schema: 1
+language: "uk"
+name: "Ukrainian"
+# Cyrillic is the language's only script (assets/languages.yaml); MODIFIER admits U+02BC, the apostrophe letter (`розвʼязання`), the only modifier letter in the extract.
+scripts: ["CYRILLIC", "MODIFIER"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Ukrainian"
+    url: "https://kaikki.org/dictionary/Ukrainian/kaikki.org-dictionary-Ukrainian.jsonl"
+    lang_code: "uk"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Ukrainian"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ukr"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # The extract's parts of speech (counted 2026-12-04): noun, verb, adj, name,
+  # adv, suffix, pron, num, det, intj, prep, prefix, phrase, character, conj,
+  # particle, combining_form, prep_phrase, proverb, interfix, symbol, punct,
+  # postp. Proper nouns (`name`), affixes and symbols are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # Sense tags are lower case (the converter lowercases the source's). Spanish's
+  # safety set and `taboo` (the Ukrainian extract tags a few obscenities with
+  # it); `dialectal`, `regional` and `southwestern` leave out regional words a
+  # learner of the standard language does not need; `hypercorrect` and
+  # `misconstruction` are errors. `dated` and `uncommon` senses are kept.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo", "dialectal", "regional",
+                    "southwestern", "hypercorrect", "misconstruction"]
+  # Form tags are matched as the source spells them. Table markers and the
+  # romanisation rows, plus `dated` and `dialectal`: the extract repeats the
+  # adjective tables in old and dialect endings under these tags
+  # (`великеє`, `великая`). `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "dated", "dialectal"]
+  forms_in_script: true
+  # The conjugation table writes an impersonal form as `impersonal: говорено`:
+  # only that label is cut, the form is kept.
+  form_strip:
+    - "^impersonal: "
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example (see ru.yaml for the mechanism). Whole words after
+  # lower-casing and removing marks, so every list below is in the FOLDED
+  # spelling: `й` is read as `и` and `ї` as `і` (search.strip_marks, below), and
+  # the stress mark is gone. `ґ` and `є` stay. Ukrainian is inflected, so most
+  # obscenities are stems in `block_patterns`.
+  #
+  # `лайно` (crap, dung) is listed as exact words: a Tatoeba sentence used it.
+  #
+  # Ambiguous words left OUT on purpose (an ordinary sense next to an offensive
+  # one, or a legal word that is also a name): `сука` and `сучка` (female dog),
+  # `хохол` (a tuft of hair), `москаль`, `негр`, `нігер` (Niger), `чурка` (a
+  # log), `ґвалт` and `гвалт` (noise, uproar; only the rape words `зґвалтувати`
+  # `ґвалтувати` are listed), `піхва` (scabbard), `стерво`, `мразь`,
+  # `сволоч`, `падла`, `гумка` (eraser; condom slang), `член` (member), `яйця`
+  # (eggs), `груди` (chest), `інтим`, `гімно` (the nominative is unique but
+  # `гімну` `гімном` are forms of `гімн`, the anthem), `повісити` and `убити`
+  # (they have ordinary senses), `отруїтися` (food poisoning), `кондомініум`
+  # (not matched on purpose), `кінчити`, `сосок`, `сиська`, `голубий`,
+  # `шлюз`, `тварина`. Names of peoples are never listed.
+  max_digits: 4
+  block_words:
+      ["бля", "блядь", "хер", "хера", "херу", "хером", "хері", "жид", "жиди",
+       "жида", "жиду", "жидом", "жидові", "жидів", "жидам", "жидами", "жидах",
+       "жидівка", "жидівки", "жидівку", "хач", "хачі", "хача", "даун", "дауни", "дауна",
+       "дауну", "дауном", "дауні", "ссу", "ссеш", "ссе", "ссуть", "ссати", "ссав",
+       "ссикло", "анал", "пеніс", "пеніса", "пенісу", "пенісом", "пенісі", "пеніси",
+       "вагіна", "вагіни", "вагіну", "вагіною", "вагіні", "клітор", "клітора",
+       "вульва", "вульви", "мошонка", "мошонки", "мошонку", "цицька", "цицьки",
+       "цицьку", "цицькою", "цицьці", "цицьок", "цицьках",
+       "мінет", "мінета", "мінету", "порно", "стриптиз", "секс", "сексу", "сексом",
+       "сексі", "коітус", "еякуляція", "еякуляції", "ерекція", "ерекції",
+       "оргазм", "оргазму", "оргазмом",
+       "повіситися", "повіситись", "повісився", "повісилась", "повісилася",
+       "повісилися", "повішуся", "повісишся", "вішатися", "вішатись", "вішаюся",
+       "вішається", "вішаються", "вішаєшся",
+       "втопитися", "втопитись", "втопився", "втопилась", "втопилася", "втопилися",
+       "втоплюся", "втопишся",
+       "застрелитися", "застрелитись", "застрелився", "застрелилась",
+       "застрелилася", "застрелилися", "застрелюся",
+       "зарізатися", "зарізався", "зарізалась", "зарізалася",
+       "шибениця", "шибениці", "шибеницю", "шибеницею", "самоповішення",
+       "повія", "повіі", "повію", "повією", "повіям", "повіями", "повіях",
+       "блудниця", "блудниці", "блудницю", "блудницею",
+       "бордель", "борделя", "борделі", "борделів", "борделем", "борделю",
+       "ублюдок", "ублюдка", "ублюдку", "ублюдком", "ублюдки", "ублюдків",
+       "гандон", "гандона", "гандону", "гандоном", "гандоні", "гандони", "гандонів",
+       "гондон", "гондона", "гондону", "гондоном", "гондоні", "гондони", "гондонів",
+       "кондом", "кондоми", "кондома", "кондому", "кондомом", "кондомі", "кондомів",
+       "жопа", "жопи", "жопу", "жопою", "жопі", "жоп", "жопам", "жопами", "жопах",
+       "дупа", "дупи", "дупу", "дупою", "дупі", "дупо", "дупам", "дупами", "дупах",
+       "срака", "сраки", "сраку", "сракою", "сраці",
+       "лайно", "лайна", "лайну", "лайном", "лайні", "хуі", "tatoeba"]
+  block_patterns:
+      ["пізд", "пизд", "підор", "підар", "підарас", "^педик(?!ю)", "^педераст",
+       "^педофіл", "^зоофіл", "^некрофіл", "^інцест", "^кровозмішен", "^мастурб",
+       "^еротик", "^еротич", "^порн", "^сперм(?!и?ц)", "^секс(?!т)",
+       "^гомосексу", "^бісексу", "^гетеросексу", "^сексуал", "^анальн",
+       "^проститу", "^лесбі", "^лесбіи", "^шлюх", "^шалав", "^лярв", "^потаскух",
+       "^залуп", "^мудак", "^мудач", "^мудил", "^мудозв", "^г[іо]вн", 
+       "^ніггер", "^ніґер", "^чорножоп", "^чорномаз", "^кацап",
+       "^курв", "^суіцид", "^самогуб", "^самоспал", "^зґвалт", "^згвалт",
+       "^ґвалтув", "^ґвалтівн", "^гвалтув", "^гвалтівн", "^насильник",
+       "^содомит", "^содомія", "^гомік", "^гомосек", "^оргі", "^презерватив",
+       "^контрацепт", "^tatoeba",
+       "^(?:на|по|за|ви|від|до|роз|при|про|о|не|ни)?ху(?:и|е|я|ю)",
+       "^(?:за|ви|по|на|до|від|під|при|пере|роз|об|про)?[іє]б(?:ат|ал|ан|ну|ут|уч|ли|ло|ля|еш|ет|ун|уш)",
+       "^(?:за|на|по|до|ви|під|від)?иоб",
+       "^(?:на|по|ви|за|об|у|роз|пере)?сра(?:ти|в|ла|ли|ло|ть)",
+       "^(?:на|по|ви|за|об|у|роз|пере)?сса(?:ти|ла|ли|ло)",
+       "^(?:ви|по|за|на|від)?дроч", "^(?:ви|по|за|на)?перд",
+       "^(?:ви|по|за|у|на|об|пере|роз)?трах(?:ат|ну|ал|ав|ає)",
+       "^херн", "^херов", "^херач", "[a-z]"]
+  # `[a-z]` (above, searched after folding, so also upper case) drops every
+  # example whose Ukrainian side holds a Latin letter: romanisation, source
+  # titles, English text in the Ukrainian slot, brand names.
+  # Regular expressions searched in the whole folded sentence (single spaces):
+  # self-harm phrases whose words are all ordinary, wrists, condoms, brothels.
+  block_phrases:
+      ["\\bпокінч\\w* (?:з|із|зі) собою\\b", "\\bнаклад\\w* на себе руки\\b",
+       "\\bнаклас\\w* на себе руки\\b", "\\bнаклав\\w* на себе руки\\b",
+       "\\bпозбав\\w* себе життя\\b", "\\bзвест\\w* рахунки з життям\\b",
+       "\\bзвод\\w* рахунки з життям\\b", "\\bвб(?:ит|ив|ил)\\w* себе\\b",
+       "\\bповіс\\w* себе\\b", "\\bвіша\\w* себе\\b", "\\bзадуш\\w* себе\\b",
+       "\\bспал\\w* себе\\b", "\\bпідпал\\w* себе\\b",
+       "\\b(?:по|пере|роз)?різ\\w* (?:собі )?(?:вени|зап\\W?ястя|горло)\\b",
+       "\\bрізат\\w* (?:собі )?(?:вени|зап\\W?ястя)\\b",
+       "\\bкин\\w* (?:себе )?під (?:поїзд|потяг|машину)\\b",
+       "\\bпрощ\\w* з життям\\b", "\\bстатев\\w* (?:акт|зносин|зв\\W?язок)",
+       "\\bпубліч\\w* дім\\b", "\\bпублічн\\w* дім\\b", "\\bсуіцид"]
+  link_tlds: ["ua", "укр", "ru", "su", "by"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# The reading and IPA come only from the app's own engines, never from the
+# source. Ukrainian ships WITHOUT IPA: the headwords are written without their
+# stress mark (the source marks it only on the canonical form `книга` ->
+# `кни́га`, and on forms), so tools/transcribe.py guesses the stressed syllable
+# (the second last) and is wrong for common words: вода gets ˈʋɔdɑ (the stress
+# is on the last syllable: вода́), молоко gets mɔˈlɔkɔ (молоко́), великий gets
+# ʋɛˈlɪkɪj (вели́кий), говорити gets ɦɔʋɔˈrɪtɪ (говори́ти); two-syllable words
+# like книга are right only by luck. A wrong IPA is worse than none. The fix is a tool change (hand the engine the source's stressed
+# canonical form); then `ipa: "transcribe"` and `phonetic_rules:
+# "decks/uk/uk-phonetics.yaml"` go back in. No reading: Cyrillic is the script.
+engines:
+  reading: false
+checks:
+  - {query: "книга", id: "книга#noun", via: "h"}
+  - {query: "ґанок", id: "ґанок#noun", via: "h"}
+  - {query: "їжа", id: "їжа#noun", via: "h"}
+  - {query: "книги", id: "книга#noun", via: "f"}
+  - {query: "говорю", id: "говорити#verb", via: "f"}
+  - {query: "book", id: "книга#noun", via: "g"}
+collation:
+  # The 33 letters of the Ukrainian alphabet in the standard order, NFC: ґ after
+  # г, є after е, і and ї after и (й after ї), no ъ, ы, э, ё.
+  alphabet: ["а", "б", "в", "г", "ґ", "д", "е", "є", "ж", "з", "и", "і", "ї", "й",
+             "к", "л", "м", "н", "о", "п", "р", "с", "т", "у", "ф", "х", "ц", "ч",
+             "ш", "щ", "ь", "ю", "я"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Marks are removed because the source writes every form with its stress mark
+  # (U+0301: `кни́ги`) and a learner types none; stripping is the only way to
+  # make `книги` find `кни́ги`, and most Wiktionary examples carry stress marks
+  # too, which would otherwise hide a blocked word (`се́кс`). The price: the
+  # letters ї and й fold to і and и (`їжа` and `ижа` share a key), because NFKD
+  # takes them apart (і + diaeresis, и + breve). `strip_marks: false` would keep
+  # them apart but leave every stressed form unfindable and the block lists blind
+  # to stress marks. Entries keep their true headwords.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
