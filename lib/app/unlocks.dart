@@ -177,6 +177,20 @@ extension UnlockState on AppState {
     }
   }
 
+  /// Whether [card] can be asked as a cloze now.
+  bool canCloze(Card card) {
+    final language = deckOf(card)?.language.code;
+    return language != null && clozeBankFor(language).canAsk(card);
+  }
+
+  /// The cloze of one of [card]'s sentences, drawn with [random], or null.
+  Cloze? clozeFor(Card card, {required Random random}) {
+    final language = deckOf(card)?.language.code;
+    return language == null
+        ? null
+        : clozeBankFor(language).make(card, random: random);
+  }
+
   List<KindedCard> _kindedCards(String language) => <KindedCard>[
     for (final entry in decksOf(language))
       for (final card in entry.cards) (card: card, kind: entry.deck.kind),
