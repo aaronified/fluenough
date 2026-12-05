@@ -70,6 +70,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dictionary_lib as dl  # noqa: E402
 
 RARE_BELOW = 3
+HYPHENS = ("-", "\u2010", "\u2011")
 
 
 words = dl.words
@@ -85,6 +86,11 @@ class Linker:
         tb = cfg["examples"]["tatoeba"]
         self.max_ngram = tb["max_ngram"]
         self.skip_pos = set(tb.get("skip_pos", []))
+        # `exact_accent` (optional): no folded-key lookup (a word typed without
+        # its accents is not linked to an accented headword), and a headword or
+        # form written with a hyphen needs the hyphen in the sentence.
+        self.exact_accent = bool(tb.get("exact_accent"))
+        self.hyphen: dict[tuple[str, int], bool] = {}     # (key, entry) -> only ever written with a hyphen
         self.pos = [e["p"] for e in entries]
         self.upper = [e["h"][:1].isupper() for e in entries]
         self.size = [(len(e["s"]), len(e.get("fm", []))) for e in entries]
@@ -136,6 +142,9 @@ class Linker:
         if not ws or len(ws) > self.max_ngram:
             return
         key = " ".join(ws)
+        if self.exact_accent and len(ws) > 1:
+            hy = any(c in text for c in HYPHENS)
+            self.hyphen[(key, i)] = hy and self.hyphen.get((key, i), True)
         lst = exact.setdefault(key, [])
         if i not in lst:
             lst.append(i)
@@ -172,7 +181,18 @@ class Linker:
             return None if (single and self.pos[i] in self.skip_pos) else [i]
         return None
 
-    def hits(self, ws: list[str], caps: list[bool] | None = None) -> dict[int, tuple[int, int]]:
+    def _hyphen_ok(self, key: str, got: list[int], text: str) -> list[int]:
+        """[got] without the entries that write [key] only with a hyphen
+        (`sud-est`) when the sentence [text] has the words apart."""
+        need = [i for i in got if self.hyphen.get((key, i))]
+        if not need:
+            return got
+        low = dl.nfc(text.lower())
+        found = any(h.join(key.split(" ")) in low for h in HYPHENS)
+        return got if found else [i for i in got if i not in need]
+
+    def hits(self, ws: list[str], caps: list[bool] | None = None,
+             text: str | None = None) -> dict[int, tuple[int, int]]:
         """Entry index to (how it matched: 0 exact, 1 by the folded key, and in how many places) for
         the words and runs of words of the sentence, longest runs first: a word
         inside a run that matched is not looked up on its own. [caps] says which
@@ -190,7 +210,9 @@ class Linker:
                 key = " ".join(ws[a:a + size])
                 got = self._pick(self.head, self.form, key, single)
                 how = 0
-                if got is None and single and key not in self.head and dl.fold(key, self.cfg) == key:
+                if got and not single and self.exact_accent and text is not None:
+                    got = self._hyphen_ok(key, got, text)
+                if (got is None and single and not self.exact_accent and key not in self.head and dl.fold(key, self.cfg) == key):
                     # A word written with no accents at all (a sentence typed
                     # without them) is looked up by the folded key, as a headword
                     # only, never as a form; an accented word (`alquiló`) is not
@@ -254,7 +276,7 @@ def link(cfg: dict, entries: list[dict], pairs) -> dict:
         usable += 1
         rare = sum(1 for w in ws if freq[w] < RARE_BELOW)
         base = abs(len(ws) - ex["ideal_words"]) + 2 * rare
-        found = linker.hits(ws, caps)
+        found = linker.hits(ws, caps, p["t"])
         if found and need_gloss:
             tw = set(words(p["tr"]))
             kept = {i: v for i, v in found.items() if dl.gloss_matches(gloss_of(i), tw)}

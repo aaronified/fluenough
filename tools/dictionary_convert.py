@@ -85,12 +85,61 @@ def clean_gloss(gloss: str) -> str | None:
     return gloss
 
 
+_TEMPLATE_ARG = re.compile(r"\{\{\{[^{}]*\}\}\}")
+_ALT_RUN = re.compile(r"\[Alt:[^\]]*(?:\]|$)")
+_ANGLE_RUN = re.compile(r"<[^<>]*>")
+
+
+def strip_gloss_residue(gloss: str) -> str:
+    """A gloss without the source's template and angle-bracket residue
+    (`{{{name}}}` arguments, `[Alt: ...]` runs, `<region of the country ...>`
+    notes and stray `<` or `>`). A gloss with none of it is returned exactly as
+    given; a lone `<` or `>` standing apart (a symbol: "the sign (<)", "a > b",
+    "->", ">=") is kept."""
+    if not any(m in gloss for m in ("{{{", "[Alt:", "<", ">")):
+        return gloss
+    out = _ALT_RUN.sub(" ", gloss)
+    out = _TEMPLATE_ARG.sub(" ", out)
+    prev = None
+    while prev != out:
+        prev = out
+        out = _ANGLE_RUN.sub(lambda m: m.group(0) if _is_symbol_run(out, m) else "", out)
+    out = _strip_stray_angles(out)
+    if out == gloss:
+        return gloss
+    out = re.sub(r"\s{2,}", " ", out).strip()
+    out = re.sub(r"\s+([,;:.])", r"\1", out)
+    return out
+
+
+def _is_symbol_run(text: str, m: re.Match) -> bool:
+    """`a < b and c > d` holds `< b and c >`: a run with a space right after its
+    `<` or right before its `>` is two symbols, not markup."""
+    run = m.group(0)
+    return run[1:2].isspace() or run[-2:-1].isspace()
+
+
+def _strip_stray_angles(text: str) -> str:
+    out = []
+    for i, c in enumerate(text):
+        if c in "<>":
+            prev = text[i - 1] if i else " "
+            nxt = text[i + 1] if i + 1 < len(text) else " "
+            apart = (prev.isspace() or prev in "(['\"") and (nxt.isspace() or nxt in ")]'\"")
+            arrow = prev in "-=" or nxt in "-="
+            if not apart and not arrow:
+                continue
+        out.append(c)
+    return "".join(out)
+
+
 def is_bare_pointer(gloss: str) -> bool:
     """A gloss that is only a pointer such as "inflected form of -a"."""
     return bool(_BARE_POINTER.match(gloss))
 
 
-def clean_etymology(text: str | None, word: str, lang_name: str, limit: int) -> str | None:
+def clean_etymology(text: str | None, word: str, lang_name: str, limit: int,
+                    skips: "Skips | None" = None) -> str | None:
     """The etymology's own sentences. Wiktionary's extract starts many with an
     "Etymology tree" outline (one line per ancestor, ending with the word
     itself); that outline is removed, the sentences after it kept, cut at a
@@ -113,6 +162,20 @@ def clean_etymology(text: str | None, word: str, lang_name: str, limit: int) -> 
             lines = lines[start:]
     out = " ".join(ln for ln in lines if ln)
     out = re.sub(r"\s+", " ", out).strip()
+    if "{{{" in out or "[Alt:" in out:
+        # Template remnants (`{{{square}}}`, `[Alt: ...]` runs): stripped; an
+        # etymology that is mostly such remnants is dropped whole.
+        remnant = sum(len(m.group(0)) for m in _ALT_RUN.finditer(out))
+        rest = _ALT_RUN.sub(" ", out)
+        remnant += sum(len(m.group(0)) for m in _TEMPLATE_ARG.finditer(rest))
+        if remnant * 2 > len(out):
+            if skips is not None:
+                skips.add("etymology dropped: more than half of it is template remnants", word)
+            return None
+        out = re.sub(r"\s+", " ", _TEMPLATE_ARG.sub(" ", rest)).strip()
+        out = re.sub(r"\s+([,;:.])", r"\1", out)
+        if skips is not None:
+            skips.add("etymology cleaned: template remnants removed", word)
     if len(out) < 3:
         return None
     if len(out) > limit:
@@ -339,6 +402,10 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
             pieces = [q for piece in pieces for q in piece.split(sep)]
         for piece in pieces:
             piece = piece.strip().lstrip("\ufeff")
+            if "{{" in piece or "}}" in piece:
+                if skips is not None:
+                    skips.add("form dropped: a template leak ({{ or }} in its text)", piece)
+                continue
             if _mark_after_space(piece):
                 if skips is not None:
                     skips.add("form dropped: a combining mark after a space (notation fragment)", piece)
@@ -413,6 +480,7 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     sensitive = (cfg.get("examples") or {}).get("sensitive_tags", [])
     gloss_drop = [re.compile(p) for p in flt.get("drop_gloss_patterns", [])]
     keep = flt.get("keep_sense_tags")
+    drop_topics = {t.lower() for t in flt.get("drop_sense_topics") or []}
     gloss_fo = [(re.compile(r["pattern"]), [p.strip().lower() for p in r.get("prefixes", [])])
                 for r in flt.get("gloss_form_of") or []]
     n_seen = n_sensitive = 0
@@ -442,6 +510,12 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
             if dl.dropped_tags(all_tags, sensitive):
                 n_sensitive += 1
             continue
+        if drop_topics:
+            hit = next((t for t in s.get("topics") or []
+                        if isinstance(t, str) and t.lower() in drop_topics), None)
+            if hit:
+                skips.add(f"sense dropped: topic {hit.lower()} (filters.drop_sense_topics)", word)
+                continue
         for key, kind in (("form_of", "form"), ("alt_of", "alt")):
             if s.get(key):
                 for tgt in s[key]:
@@ -465,6 +539,13 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 skips.add("sense dropped: its gloss matches filters.drop_gloss_patterns", f"{word}: {glosses[0][:60]}")
                 continue
             gloss = ": ".join(glosses[-2:]) if len(glosses) > 1 else glosses[0]
+            tidy = strip_gloss_residue(gloss)
+            if tidy != gloss:
+                skips.add("gloss cleaned: template remnants, <...> notes or stray < > removed", f"{word}: {gloss[:60]}")
+                if not tidy:
+                    skips.add("sense dropped: nothing left of its gloss after cleaning", word)
+                    continue
+                gloss = tidy
             gloss = clean_gloss(gloss)
             if not gloss:
                 skips.add("gloss holds unparsed markup", word)
@@ -595,7 +676,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             if (row[0], tuple(row[1])) not in have:
                 e["fm"].append(row)
                 have.add((row[0], tuple(row[1])))
-        ety = clean_etymology(rec.get("etymology_text"), word, lang_name, flt["etymology_max_chars"])
+        ety = clean_etymology(rec.get("etymology_text"), word, lang_name, flt["etymology_max_chars"], skips)
         if ety and ety not in e["ety"]:
             e["ety"].append(ety)
         for src, dst in (("derived", "_der"), ("related", "_rel"), ("antonyms", "_ant")):
@@ -671,6 +752,9 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             continue
         e = targets[0]
         if form == e["h"] or form == base:
+            continue
+        if "{{" in form or "}}" in form:
+            skips.add("form dropped: a template leak ({{ or }} in its text)", f"{form} -> {base}")
             continue
         if e["p"] in no_forms:
             skips.add("form not kept: its base word's part of speech takes no forms (filters.no_forms_pos)",
