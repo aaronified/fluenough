@@ -2734,5 +2734,123 @@ class RubyCoverageTest(unittest.TestCase):
         self.assertIsNone(dc.japanese_example("道を行く", "go on the road")[2])
 
 
+class FormsDedupeMarksTest(unittest.TestCase):
+    ACUTE = "́"
+
+    def forms(self, rows, **flt):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], filters=flt, search={"strip_marks": False})
+        entries, report = dc.convert(cfg, [rec("глагол", forms=rows)])
+        return entries[0].get("fm"), report
+
+    def test_marked_and_unmarked_rows_merge_with_the_tags_united(self):
+        rows = [{"form": "загрущу", "tags": ["future", "first-person"]},
+                {"form": "загрущу" + self.ACUTE, "tags": ["future", "singular"]}]
+        fm, report = self.forms(rows, forms_dedupe_marks=True)
+        self.assertEqual(fm, [["загрущу" + self.ACUTE, ["future", "singular", "first-person"]]])
+        self.assertEqual(report["stats"]["form_rows_merged_by_marks"], 1)
+        self.assertEqual(report["stats"]["entries_with_form_rows_merged_by_marks"], 1)
+
+    def test_an_unmarked_only_row_stays(self):
+        fm, report = self.forms([{"form": "слово", "tags": ["plural"]}], forms_dedupe_marks=True)
+        self.assertEqual(fm, [["слово", ["plural"]]])
+        self.assertEqual(report["stats"]["form_rows_merged_by_marks"], 0)
+
+    def test_yo_and_ye_and_short_i_rows_are_not_merged(self):
+        rows = [{"form": "все", "tags": ["plural"]}, {"form": "всё", "tags": ["neuter"]},
+                {"form": "мои", "tags": ["a"]}, {"form": "мой", "tags": ["b"]}]
+        fm, _ = self.forms(rows, forms_dedupe_marks=True)
+        self.assertEqual([r[0] for r in fm], ["все", "всё", "мои", "мой"])
+
+    def test_a_listed_mark_set_replaces_the_default(self):
+        grave = "̀"
+        rows = [{"form": "а" + grave, "tags": ["x"]}, {"form": "а", "tags": ["y"]}]
+        fm, _ = self.forms(rows, forms_dedupe_marks=[self.ACUTE])
+        self.assertEqual(len(fm), 2)
+        fm, _ = self.forms(rows, forms_dedupe_marks=[grave])
+        self.assertEqual(fm, [["а" + grave, ["x", "y"]]])
+
+    def test_a_redirect_row_is_merged_before_the_cap(self):
+        recs = [rec("глагол", forms=[{"form": "глаголу" + self.ACUTE, "tags": ["dative"]}]),
+                form_of("глаголу", "глагол")]
+        cfg = batch_cfg(scripts=["CYRILLIC"], filters={"forms_dedupe_marks": True, "max_forms": 1},
+                        search={"strip_marks": False})
+        entries, _ = dc.convert(cfg, recs)
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["глаголу" + self.ACUTE])
+
+    def test_off_by_default(self):
+        rows = [{"form": "загрущу", "tags": ["a"]}, {"form": "загрущу" + self.ACUTE, "tags": ["b"]}]
+        fm, report = self.forms(rows)
+        self.assertEqual(len(fm), 2)
+        self.assertNotIn("form_rows_merged_by_marks", report["stats"])
+
+    def test_spanish_fixture_has_no_new_stats(self):
+        _, report = dc.convert(dl.load_config("es"), lean())
+        self.assertFalse([k for k in report["stats"] if "hyphen" in k or "by_marks" in k])
+
+
+class TargetHyphenTest(unittest.TestCase):
+    def convert(self, records, **flt):
+        return dc.convert(batch_cfg(filters=flt), records)
+
+    def test_a_bound_stem_target_finds_the_headword_of_the_same_pos(self):
+        recs = [rec("taka", pos="verb"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs, target_hyphen=True)
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["anataka"])
+        self.assertEqual(report["stats"]["form_records_resolved_by_hyphen_stripped_target"], 1)
+        self.assertEqual(report["stats"]["form_records_unresolved"], 0)
+
+    def test_a_headword_of_another_pos_stays_unresolved(self):
+        recs = [rec("taka", pos="noun"), rec("taka", pos="adj"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs, target_hyphen=True)
+        self.assertFalse(any(e.get("fm") for e in entries))
+        self.assertEqual(report["stats"]["form_records_unresolved"], 1)
+        self.assertEqual(report["stats"]["form_records_resolved_by_hyphen_stripped_target"], 0)
+
+    def test_off_by_default(self):
+        recs = [rec("taka", pos="verb"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs)
+        self.assertEqual(report["stats"]["form_records_unresolved"], 1)
+        self.assertNotIn("form_records_resolved_by_hyphen_stripped_target", report["stats"])
+
+    def test_an_exact_hyphenated_headword_is_preferred(self):
+        recs = [rec("-taka", pos="verb"), rec("taka", pos="verb"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs, target_hyphen=True)
+        by = {e["h"]: e for e in entries}
+        self.assertIn("fm", by["-taka"])
+        self.assertNotIn("fm", by["taka"])
+        self.assertEqual(report["stats"]["form_records_resolved_by_hyphen_stripped_target"], 0)
+
+
+class RegexOptionConfigTest(unittest.TestCase):
+    def bad(self, **flt):
+        with self.assertRaises(dl.ConfigError) as cm:
+            dl.check_config(batch_cfg(filters=flt), "cfgname")
+        return str(cm.exception)
+
+    def test_gloss_sub_errors_name_the_config_and_index(self):
+        msg = self.bad(gloss_sub=[{"pattern": "a", "repl": ""}, {"pattern": "(", "repl": ""}])
+        self.assertIn("cfgname", msg)
+        self.assertIn("filters.gloss_sub[1]", msg)
+        for item in ({"repl": ""}, {"pattern": "a"}, {"pattern": 3, "repl": ""}, "x"):
+            self.assertIn("filters.gloss_sub[0]", self.bad(gloss_sub=[item]))
+        self.assertIn("filters.gloss_sub must be a list", self.bad(gloss_sub={"pattern": "a"}))
+
+    def test_a_valid_gloss_sub_passes(self):
+        dl.check_config(batch_cfg(filters={"gloss_sub": [{"pattern": "a+", "repl": ""}]}), "t")
+
+    def test_the_other_regex_lists_name_the_index(self):
+        self.assertIn("filters.headword_drop[1]", self.bad(headword_drop=["a", "["]))
+        self.assertIn("filters.drop_gloss_patterns[0]", self.bad(drop_gloss_patterns=["("]))
+        self.assertIn("filters.gloss_form_of[0]", self.bad(gloss_form_of=[{"pattern": "(", "prefixes": []}]))
+        self.assertIn("filters.gloss_form_of[0]", self.bad(gloss_form_of=[{"prefixes": []}]))
+
+    def test_the_new_option_values_are_checked(self):
+        self.assertIn("target_hyphen", self.bad(target_hyphen="yes"))
+        self.assertIn("forms_dedupe_marks", self.bad(forms_dedupe_marks=["ab"]))
+        self.assertIn("forms_dedupe_marks", self.bad(forms_dedupe_marks=["a"]))
+        self.assertIn("forms_dedupe_marks", self.bad(forms_dedupe_marks=[]))
+        dl.check_config(batch_cfg(filters={"forms_dedupe_marks": ["́"], "target_hyphen": True}), "t")
+
+
 if __name__ == "__main__":
     unittest.main()

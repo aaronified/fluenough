@@ -568,6 +568,49 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     return rows
 
 
+DEDUPE_MARKS_DEFAULT = ("\u0301", "\u0300")     # acute and grave: Russian stress, accents
+
+
+def dedupe_form_marks(rows: list[list], marks) -> tuple[list[list], int]:
+    """`filters.forms_dedupe_marks`: a row whose text differs from another's only
+    by the [marks] (an iterable of combining characters) is merged into the row
+    that has the marks (the first such one, at the position of the group's
+    first row): the tag sets are united (that row's tags first, then the
+    others' in order). Rows with no marked twin stay as they are. Returns
+    (rows, number of rows dropped). Any other mark (ё, й) is never ignored."""
+    drop = set(marks)
+
+    def key(text: str) -> str:
+        return unicodedata.normalize("NFC", "".join(
+            c for c in unicodedata.normalize("NFD", text) if c not in drop))
+
+    groups: dict[str, list[int]] = {}
+    for i, (text, _) in enumerate(rows):
+        groups.setdefault(key(text), []).append(i)
+    gone: set[int] = set()
+    merged: dict[int, list] = {}
+    for idxs in groups.values():
+        if len(idxs) < 2:
+            continue
+        keep = next((i for i in idxs if key(rows[i][0]) != unicodedata.normalize("NFC", rows[i][0])
+                     or any(c in drop for c in unicodedata.normalize("NFD", rows[i][0]))), None)
+        if keep is None:
+            continue
+        tags = list(rows[keep][1])
+        for i in idxs:
+            t = rows[i][0]
+            marked = any(c in drop for c in unicodedata.normalize("NFD", t))
+            if i == keep or marked:
+                continue
+            for tag in rows[i][1]:
+                if tag not in tags:
+                    tags.append(tag)
+            gone.add(i)
+        merged[keep] = tags
+    out = [[t, merged.get(i, tg)] for i, (t, tg) in enumerate(rows) if i not in gone]
+    return out, len(gone)
+
+
 def first_alternative(base: str, cfg: dict) -> str:
     """`filters.target_first_alternative`: a form-of target that lists
     alternatives (`a\\b`) is its first alternative; no key, no change."""
@@ -892,12 +935,14 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             by_key.setdefault(tf.key(w), {})[w] = lst
     by_fold = 0
 
-    def find(base: str) -> list[dict]:
+    by_hyphen = 0
+
+    def find(base: str, pos: str | None = None) -> list[dict]:
         """The entries a base word names: exactly as written, then with the
         source's own notes cut (`filters.form_strip`), then, when the config
         asks (`filters.target_fold`), by the folded key, taken only when that
         key is one headword's."""
-        nonlocal by_fold
+        nonlocal by_fold, by_hyphen
         cands = [base]
         cut = base
         for pat in strips:
@@ -914,6 +959,17 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
                 if heads and len(heads) == 1:
                     by_fold += 1
                     return next(iter(heads.values()))
+        if pos is not None and flt.get("target_hyphen"):
+            # `filters.target_hyphen`: a bound stem (`-taka`) names the headword
+            # without the hyphen, taken only when its part of speech is the
+            # form record's.
+            for b in cands:
+                bare = b.lstrip("-")
+                if bare != b and bare:
+                    same = [e for e in by_word.get(bare, []) if e["p"] == pos]
+                    if same:
+                        by_hyphen += 1
+                        return same
         return []
 
     n_soft = 0
@@ -938,7 +994,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             skips.add("soft redirect not kept: its target is not an entry", f"{sword} -> {', '.join(targets[:3])}")
     added = unresolved = already = 0
     for form, pos, base, kind, tags in redirects:
-        found = find(base)
+        found = find(base, pos)
         targets = [e for e in found if e["p"] == pos] or found
         if not targets:
             unresolved += 1
@@ -969,6 +1025,9 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         added += 1
     out: list[dict] = []
     n_hf_entries = n_hf = n_hf_marks = 0
+    dd = flt.get("forms_dedupe_marks")
+    dd_marks = (DEDUPE_MARKS_DEFAULT if dd is True else dd) if dd else None
+    dd_entries = dd_rows = 0
     for key, e in entries.items():
         # Sensitive: mostly vulgar, slur or derogatory senses, or a headword the
         # blocker would refuse. It keeps its Wiktionary content, no Tatoeba.
@@ -982,6 +1041,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         g = e.pop("_gender")
         if g:
             e["g"] = "".join(sorted(g, key="mfn".index))
+        if dd_marks:
+            e["fm"], n_dd = dedupe_form_marks(e["fm"], dd_marks)
+            dd_entries += 1 if n_dd else 0
+            dd_rows += n_dd
         e["fm"] = e["fm"][:(flt.get("max_forms_by_pos") or {}).get(e["p"], flt["max_forms"])]
         if not e["fm"]:
             del e["fm"]
@@ -1017,6 +1080,11 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
              "senses_bare_form_pointer": skips.bare_pointers}
     if tf:
         stats["form_records_resolved_by_folded_key"] = by_fold
+    if flt.get("target_hyphen"):
+        stats["form_records_resolved_by_hyphen_stripped_target"] = by_hyphen
+    if dd_marks:
+        stats["form_rows_merged_by_marks"] = dd_rows
+        stats["entries_with_form_rows_merged_by_marks"] = dd_entries
     if hform:
         stats["headwords_replaced_by_the_tagged_form"] = n_swapped
         stats["soft_redirect_spellings_added"] = n_soft
