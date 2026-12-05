@@ -33,8 +33,7 @@ final Map<RegExp, String> _sharedKindPatterns = <RegExp, String>{
   RegExp(r'^decks/recommendations/[a-z]{2,3}\.yaml$'): 'recommendations',
   // The sentence bank and a course's answers to it (Plan-Sentence-Building).
   RegExp(r'^decks/sentence-bank-[a-z]{2,3}\.yaml$'): 'sentence-bank',
-  RegExp(r'^decks/([a-z]{2,3})/\1-sentence-answers\.yaml$'):
-      'sentence-answers',
+  RegExp(r'^decks/([a-z]{2,3})/\1-sentence-answers\.yaml$'): 'sentence-answers',
 };
 
 /// The `kind` of the shared file at [path], or null for a path this app does

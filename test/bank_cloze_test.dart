@@ -67,11 +67,8 @@ List<ClozeSource> _sources() {
   return bankClozeSources(bank, answers);
 }
 
-ClozeBank _bankOf(Set<String> known) => ClozeBank(
-  cards: _cards,
-  isKnown: known.contains,
-  bankSources: _sources(),
-);
+ClozeBank _bankOf(Set<String> known) =>
+    ClozeBank(cards: _cards, isKnown: known.contains, bankSources: _sources());
 
 const Set<String> _all = <String>{
   'w-nenu',
@@ -142,10 +139,7 @@ void main() {
     });
 
     test('a file passes the check as its own language, not another', () {
-      expect(
-        checkSharedText('decks/sentence-bank-en.yaml', _bankText),
-        isNull,
-      );
+      expect(checkSharedText('decks/sentence-bank-en.yaml', _bankText), isNull);
       expect(
         checkSharedText('decks/sentence-bank-hi.yaml', _bankText),
         isNotNull,

@@ -160,10 +160,7 @@ class ClozeSource {
 /// (wiki/Plan-Sentence-Building.md): the sentence in the language learned,
 /// its tiles as its words, its reading, and the bank's English as its
 /// meaning. An answer the bank lacks is left out.
-List<ClozeSource> bankClozeSources(
-  SentenceBank bank,
-  SentenceAnswers answers,
-) {
+List<ClozeSource> bankClozeSources(SentenceBank bank, SentenceAnswers answers) {
   final out = <ClozeSource>[];
   for (final answer in answers.answers) {
     final sentence = bank.byId(answer.id);
@@ -377,8 +374,7 @@ class ClozeBank {
 
   /// The bank sentences whose every word is known, by the cards of their
   /// words.
-  Map<String, List<ClozeSource>> get _bankIndex =>
-      _bankByCard ??= _indexBank();
+  Map<String, List<ClozeSource>> get _bankIndex => _bankByCard ??= _indexBank();
 
   Map<String, List<ClozeSource>> _indexBank() {
     final index = <String, List<ClozeSource>>{};
