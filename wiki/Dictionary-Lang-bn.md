@@ -75,3 +75,19 @@ A sample of 40 is a spot check, not a measure: wrong links remain possible where
 * Some forms rows are wrong in the source (the pronoun `তিনি` lists `তিন`, "three", as a form); kept as sourced.
 
 See also: [Dictionary-Queue](Dictionary-Queue) · [Plan-Dictionary](Plan-Dictionary) · [Dictionary-Pack-Format](Dictionary-Pack-Format).
+
+## Batch 4 rebuild (2026-12-05, tool PR #1936)
+
+Rebuilt with main's tools after tool PR #1936 (template-leak rows, residue cleaners), config unchanged (still `dict/bn-config2`, [PR #1934](https://github.com/aaronified/fluenough/pull/1934)); pack on branch `dict/bn-pack4`, no pull request.
+
+| | Before (batch 2 rebuild) | After (batch 4) |
+|---|---|---|
+| Entries | 8,566 | 8,566 |
+| Forms rows | 58,405 | 58,359 |
+| Index keys | 54,073 | 54,030 |
+| Tatoeba examples | 2,468 on 1,180 entries (2,455 with any example) | 2,468 on 1,180 entries (2,455 with any example) |
+| IPA | 8,566 of 8,566 (100%) | 8,566 of 8,566 (100%) |
+| Pack size | 1,460,439 bytes | 1,459,644 bytes (15 files, largest 168,541) |
+| Audit hits | 0 | 0 |
+
+What changed: 62 form rows with a template leak (`চেষ্টা {{{3}}}ো`, `{{{3}}}ে`, in the entries of the verb noun `চেষ্টা` and 17 more) are dropped and counted ("form dropped: a template leak"); the pack holds no `{{` or `}}` any more. One etymology (`ডাল`) was cleaned of template remnants. Nothing else moved.

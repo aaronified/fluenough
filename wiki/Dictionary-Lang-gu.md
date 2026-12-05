@@ -78,3 +78,19 @@ NFC alphabet in `collation.alphabet`, vowels then anusvara/visarga then consonan
 * Several block-list words are ordinary words the source tags derogatory in their only sense (`ઘરડાંઘર`, `કોળી`): they only lose their Tatoeba examples.
 
 See also: [Dictionary-Queue](Dictionary-Queue) · [Plan-Dictionary](Plan-Dictionary) · [Dictionary-Pack-Format](Dictionary-Pack-Format).
+
+## Batch 4 rebuild (2026-12-05, tool PR #1936)
+
+Rebuilt with main's tools after tool PR #1936; pack on branch `dict/gu-pack4`, config on `dict/gu-config4` (the file is new on main until [PR #1934](https://github.com/aaronified/fluenough/pull/1934) merges). Config change: the rare letters `ઌ` (vocalic L), `ૠ` (long vocalic R) and the avagraha `ઽ` are in `collation.alphabet`: `ૠ` and `ઌ` after `ઋ` (before `ઍ`), `ઽ` after the visarga `ઃ` (before the consonants), the order of the Unicode block. None of the 5,990 headwords holds one of these letters (the extract has no such headword), so the pack is unchanged by it; the letters are listed so a future headword gets its own jump letter and not `#`.
+
+| | Before (batch 2 rebuild) | After (batch 4) |
+|---|---|---|
+| Entries | 5,990 | 5,990 |
+| Forms rows | 18,965 | 18,964 |
+| Index keys | 14,400 | 14,399 |
+| Tatoeba examples | 90 on 65 entries (396 with any example) | 90 on 65 entries (396 with any example) |
+| IPA | 5,990 of 5,990 (100%) | 5,990 of 5,990 (100%) |
+| Pack size | 635,154 bytes | 635,115 bytes (11 files, largest 83,840) |
+| Audit hits | 0 | 0 |
+
+13 form rows with a template leak (`{{{1}}}ો`, `{{{1}}}ાઓ ({{{1}}}āo)`) are dropped and counted; the pack holds no `{{` or `}}`.

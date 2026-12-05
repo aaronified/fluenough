@@ -59,3 +59,20 @@ Tatoeba `spa`: 443,958 sentences, 257,142 pairs kept, 217,497 linked to an entry
 The pack validator passes: 7 test searches (headwords, a form landing on its base word, an English gloss), every entry has a gloss, no dropped tag or blocked word is left in the pack, size is under the budget. The spot-check sheet (`SPOTCHECK.md` beside the pack) is a build aid, not a sign-off.
 
 See also: [Plan-Dictionary](Plan-Dictionary) · [Dictionary-New-Language](Dictionary-New-Language) · [Dictionary-Pack-Format](Dictionary-Pack-Format).
+
+## Batch 4 rebuild (2026-12-05, tool PR #1936)
+
+Rebuilt with main's tools after tool PR #1936; pack on branch `dict/es-pack4`, config on `dict/es-config4`. Config change: `filters.drop_sense_topics: ["sexuality"]`. The Kaikki data has 28 senses with that topic (`vibrador`, `arnés`, `hacer el amor`, `cabalgar` (to ride a person), `marcha atrás`, `varita`...); 27 are dropped in the convert (the other is a form-of sense of a dropped one). They are sexual senses (sex acts, toys, slang); the ordinary senses of the same words stay (`juego`, `duro` and `blando` keep every other sense). 16 entries had no other sense and are gone (`parafilia`, `erógeno`, `punto G`...); the sacrifice is a few plain terms (`erógeno`, `parafilia`).
+
+| | Before (batch 2 rebuild) | After (batch 4) |
+|---|---|---|
+| Entries | 105,533 | 105,517 |
+| Forms rows | 1,509,685 | 1,509,655 |
+| Index keys | 1,030,032 | 1,029,994 |
+| Gloss words | 68,251 | 68,246 |
+| IPA | 105,533 (100%) | 105,517 (100%) |
+| Examples (in all) | 38,388 on 16,484 entries (Tatoeba on 14,986) | 38,374 on 16,481 entries (Tatoeba 33,448 sentences on 14,983) |
+| Pack size | 17,169,255 bytes | 17,169,272 bytes (137 files, largest 486,683) |
+| Audit hits | 0 | 0 |
+
+Residue cleaners (tool PR #1936): 3 glosses were cleaned (`bosníaco` and `guaireño` lost a `<region ...>` note and a stray `>`), and the `apertura` etymology (more than half template remnants) is dropped whole; the pack has no `<` or `>` in any gloss (the `<` of an etymology arrow stays). Blocked pairs: 1,829 (batch 2: 1,775).
