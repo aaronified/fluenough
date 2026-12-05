@@ -4,6 +4,26 @@ Source of truth: this wiki page. Build notes of the Japanese dictionary pack, fi
 
 **Status: Sourced: Wiktionary.** No native review (owner, 2026-12-04: the pack is Wiktionary content and needs no check). **No Tatoeba**: a Japanese sentence has no spaces, so its words cannot be linked to entries (see Examples); the only examples are Wiktionary's own. The reading field, the IPA of kanji words and the kana search are in.
 
+## Review fixes (batch 7, 2026-12-05)
+
+A Sonnet review of the batch 5 pack found data-quality defects. Fixed by **config plus the tools of PR #1949** (`examples.dedupe_by_translation`, `filters.gloss_sub`, `[[...]]` cleaning, the English placeholder phrase; merge pending when this was built: the pack was built with main plus branch `tools/dictionary-batch-7`). Config `dict/batch5-config`, pack `dict/batch5-pack`; the pack is rebuilt from the same Wiktionary extract (2026-10-30). Numbers below supersede the older tables where they differ.
+
+| Fix | Before | After |
+|---|---|---|
+| Censored obscene headwords: `headword_drop` `(?<=[ぁ-ヿ])[○●◎◯☆*＊](?=[ぁ-ヿ])` (a mark between two kana: ち○こ, ま*こ, セッ○ス, や○い, ま☆こ ...) | 15 | 0 (19 source records dropped). `○×ゲーム` (tic-tac-toe) stays; 〇 (U+3007, the numeral) is a different character and is never matched |
+| Ideographic Description Sequence headwords (`^[⿰-⿿]`, e.g. `⿰魚◎`) | 4 | 0 |
+| Explicit glosses: `drop_gloss_patterns`, whole words (blowjob, handjob, pussy but not "pussy willow", cunt, fuck, wank, creampie, fellatio, cunnilingus, "jerk off", "cum dumpster", "to cum", ...) | 41 senses | 0 |
+| Pointer-style glosses whose inline label says obsolete, archaic, offensive, derogatory, dated or historical (`^kanji: (obsolete) ...`; えた 穢多, かす, あばく, くち 鷹) | 86 senses | 0 (archaic 35, obsolete 34, historical 9, derogatory 4, dated 3, offensive 1) |
+| English placeholder "(please add an English translation of this example)" | 94 examples | 0 (shared list, tool PR #1949) |
+| `[[...]]` links in etymologies | 6 | 0 |
+| `examples.dedupe_by_translation` | not set | **not set on purpose**: short translations such as "Yes." repeat across different Japanese sentences |
+
+Totals: entries 75,719 to **75,647** (72 removed, none added), senses 103,422 to 103,286, examples 11,644 to **11,549** on 8,448 entries, reading `rd` 55,432 (73.3%), IPA 75,434 (99.7%), pack 11,153,862 bytes (about 11.0 MB gzipped as one archive). All 17 test searches pass, the block-list audit has 0 hits, the jump list (152 letters plus `#`) has no dead letter.
+
+Judgement calls (the owner may override): anatomical words (penis, vagina, testicle, anus, semen) stay, they are ordinary dictionary words; only the crude words and slang for the act go. A crude synonym at the end of an otherwise ordinary gloss list is cut and the sense stays (不器用者: "bungler, blunderer, screwup", `, fuckup` removed). "Dated" and "historical" labels are dropped with the others because the owner's fix list named them (12 senses; all describe Edo-period or obsolete usage).
+
+Known limits: the label filter reads only the pointer-style glosses (`kanji: (label) ...`); a sense whose label is spelled another way is kept. おっぱい keeps its "breasts" sense.
+
 ## Rebuild with tool fixes #1940 and #1944 (2026-12-05)
 
 What changed against the first rebuild (tool PRs #1925 and #1931, below):
