@@ -15,7 +15,15 @@ language has a Tatoeba source), writes
   (`engines.phonetic_rules`, `decks/<lang>/<lang>-phonetics.yaml`) applied to
   the broad IPA exactly as `tools/derive_phonetic.py` does for a card.
 * `rd`: the reading in Latin letters, only for a language whose
-  `engines.reading` is true and only when it differs from the headword.
+  `engines.reading` is true and only when it differs from the headword. With
+  `engines.reading_source: "head_template"` (Japanese) it is instead the
+  reading the source gives (the converter's `rs`: the head template's kana, or
+  the headword's ruby), in any script, and the IPA is made from that reading.
+
+Hints (optional, never shipped; the converter leaves them on the entry as `ih`
+and `ht` and this step removes them): `engines.ipa_input: "stressed_form"` hands
+the engine the headword's canonical form with marks (Russian stress);
+`engines.ipa_hint: "head_template_tr"` hands it the source's romanisation.
 
 Wiktionary's own pronunciation is not even fetched. An entry the engine gives
 nothing for (or whose output is not IPA) ships without the field and is listed
@@ -60,6 +68,9 @@ class Engines:
         elif eng.get("ipa"):
             raise dl.ConfigError(f"engines.ipa {eng['ipa']!r} is not an engine")
         self.reading = bool(eng.get("reading"))
+        self.reading_source = eng.get("reading_source") == "head_template"
+        self.use_ih = eng.get("ipa_input") == "stressed_form"
+        self.use_ht = eng.get("ipa_hint") == "head_template_tr"
         self.rules = None
         rules_path = eng.get("phonetic_rules")
         if rules_path:
@@ -67,13 +78,22 @@ class Engines:
             self.derive = derive_phonetic.derive
             self.rules = derive_phonetic.load_rules(ROOT / rules_path).rules
 
-    def one(self, word: str) -> tuple[dict, str | None]:
-        """The fields the engines give [word], and why one is missing."""
+    def one(self, word: str, hint: str | None = None,
+            reading: str | None = None) -> tuple[dict, str | None]:
+        """The fields the engines give [word], and why one is missing. [hint] is
+        handed to the engine as its hint argument; [reading] (the source's, for
+        `reading_source`) is what the engine transcribes instead of [word], and
+        ships as `rd` when it differs from [word]."""
         out: dict = {}
         if self.transcribe is None:
             return out, "no ipa engine configured"
         try:
-            t = self.transcribe(word, self.lang)
+            if reading:
+                t = self.transcribe(reading, self.lang)
+            elif hint:
+                t = self.transcribe(word, self.lang, hint)
+            else:
+                t = self.transcribe(word, self.lang)
         except Exception as e:  # noqa: BLE001 (an engine bug is reported, never fatal)
             return out, f"engine error: {type(e).__name__}"
         ipa = (t.ipa or "").strip()
@@ -82,7 +102,10 @@ class Engines:
         if not _ipa_text(ipa):
             return out, "engine output is not IPA"
         out["ipa"] = ipa
-        if self.reading and t.reading and t.reading != word:
+        if reading:
+            if reading != word:
+                out["rd"] = reading
+        elif self.reading and not self.reading_source and t.reading and t.reading != word:
             out["rd"] = t.reading
         if self.rules is not None:
             form, _outcome = self.derive(ipa, self.rules)
@@ -98,7 +121,9 @@ def normalise(cfg: dict, entries):
     out = []
     for e in entries:
         stats["entries"] += 1
-        fields, why = eng.one(e["h"])
+        ih, ht, rs = e.pop("ih", None), e.pop("ht", None), e.pop("rs", None)
+        hint = (ih if eng.use_ih and ih else None) or (ht if eng.use_ht and ht else None)
+        fields, why = eng.one(e["h"], hint, rs if eng.reading_source else None)
         if why:
             stats["without ipa"] += 1
             missing.setdefault(why, []).append(e["h"])

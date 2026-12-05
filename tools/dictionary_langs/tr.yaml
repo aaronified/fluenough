@@ -1,0 +1,242 @@
+# The Turkish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "tr"
+name: "Turkish"
+# Turkish's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. A headword with no Latin letter (digits, `×`,
+# `@`, `%`, a bare combining mark: 20 of 46,254 records) is skipped and
+# listed. No other-script spelling of a Turkish word exists in the source, so
+# `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Turkish"
+    url: "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl"
+    lang_code: "tr"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Turkish"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "tur"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Left out: proper nouns (`name`,
+  # 4,529), `suffix` (359), `prefix`, `interfix`, `character`, `symbol`, as for
+  # German and Swedish. Turkish has `postp` (postpositions) and `classifier`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    classifier: "clf"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # A sense with any of these tags is dropped. SENSE tags are lower case here
+  # (the converter lower-cases the source's: `Konya` is `konya`, `Niğde` is
+  # `niğde`). The standard safety set, plus the senses of the Anatolian
+  # dialects and Cyprus Turkish a learner of standard Turkish is not taught
+  # (`dialectal`, `regional` and the places the extract tags: Konya, Adana,
+  # Niğde, Isparta, Cyprus, Denizli, Muğla, Burdur, Afyonkarahisar, Kayseri,
+  # Tokat, Elazığ, Antalya, Diyarbakır, Yozgat, Ağrı, Edirne) and
+  # `lubunyaca` (Lubunca, a queer slang). `dated`, `slang`, `colloquial`,
+  # `uncommon` and `historical` senses are kept, shown with their tag. The
+  # tag `taboo` does not occur in the extract.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo", "dialectal", "regional",
+                    "lubunyaca", "konya", "adana", "niğde", "isparta", "cyprus",
+                    "denizli", "muğla", "burdur", "afyonkarahisar", "kayseri",
+                    "tokat", "elazığ", "antalya", "diyarbakır", "yozgat", "ağrı",
+                    "edirne"]
+  # A form row with any of these tags is dropped: the source's table markers
+  # (`canonical` also drops the rows that re-spell the headword), plus
+  # `abbreviation`, `initialism`, `acronym`, `dialectal`, `uppercase` and
+  # `lowercase` (the letter-case rows) and `after-consonant`-style
+  # allomorph markers are kept (they are not in this list). The tags are the
+  # source's own spelling (matched exactly). `error-unrecognized-form` rows are
+  # kept (142,148 in the extract).
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "abbreviation", "initialism", "acronym", "dialectal",
+                   "pronunciation-spelling", "nonstandard", "misspelling",
+                   "proscribed"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, in the sentence and in its English translation
+  # (tools/dictionary_lib.py `Blocker`; the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, rape, suicide, hanging or drowning oneself, the wrists,
+  # condoms, the word Tatoeba, e-mail addresses, links, more than `max_digits`
+  # digits. `block_words` are compared after the search fold (NFKD, marks
+  # removed, lower case: `götürmek` is `goturmek`, `sıkı` stays `sıkı` because
+  # the dotless ı does not decompose), `block_patterns` are searched in each
+  # FOLDED word, so they are written in the folded spelling: ç ğ ö ş ü as c g
+  # o s u, İ and I as i (the dotted capital loses its dot: `İstanbul` is
+  # `istanbul`), and dotless ı kept as ı. The dotless/dotted pair is the whole
+  # reason this is careful: `sik-` (vulgar) is not `sık-` or `şık`
+  # (`şık` folds to `sık`), and `amın` (vulgar) is not `amin` (amen).
+  #
+  # Left out on purpose (ordinary sense, or ambiguous; not blocked, may
+  # appear), listed for the architect:
+  #   sıkmak, sıkı, sıkıcı (to squeeze, tight, boring: written with ı, never
+  #   confused with `sik-`), şikayet and şike (complaint, match-fixing: fold to
+  #   `sikayet`, `sike`, so the `sik-` pattern excludes them), sikke (a coin),
+  #   siklet (weight class), siklon (cyclone), seksen (eighty), sekstant,
+  #   sıcak and sıçramak and sıçan (hot, to jump, rat: only the verb `sıçmak`
+  #   in its forms is blocked), götürmek (to take away: only `göt` itself),
+  #   meme (breast, nipple), kıç (backside), kaput (car bonnet; also condom
+  #   slang), yarak (alternative of yarrak, also ordinary stems), döl
+  #   (offspring, also sperm), kancık (female dog, also bitch), oç, taciz
+  #   (harassment), lezbiyen, eşcinsel, travesti, cinsiyet (gender), hıyar
+  #   (cucumber, also a mild insult), salak, aptal, mal, şerefsiz, lan,
+  #   anal, vibratör, idam (execution), istismar, ırk, kafir, göğüs
+  #   (chest; only the plural `göğüsler`, breasts, is blocked), bilek (wrist;
+  #   only with `kes-`, in the phrases below). `çıplak` (naked) and
+  #   `çırılçıplak` ARE blocked, which also drops `çıplak gözle` (naked eye) and
+  #   `çıplak ayak` (barefoot): the English translation side does not block
+  #   `naked` or `nude`.
+  # Batch-3 review additions: the stems `boşal-` (to ejaculate; `boşalt-`, to
+  # empty, is kept by the lookahead), `sevişm-` (to make love), `büzük`, the
+  # `göt` forms in -unuz, `sıçtın`, the interjection `ulan` (a mild abuse; its
+  # two examples go), and phrases for `aşk yap-` (make love; `aşk` alone and
+  # `sevinç` stay), `yavruların yavrusu` ('[sexy] baby') and `anlık atsana`
+  # ('send me a nude'; the English side cannot be blocked on `nude`).
+  max_digits: 4
+  block_words:
+      ["seks", "sekse", "seksi", "seksin", "seksle", "seksten", "seksiyim", "seksüel",
+       "cinsel", "cinsellik", "cinselliği", "penis", "penisi", "vajina", "vajinası",
+       "klitoris", "sperm", "spermi", "orgazm", "ereksiyon", "mastürbasyon",
+       "porno", "pornografi", "pornografik", "erotik", "erotizm", "fahişe", "fahişeler",
+       "fuhuş", "genelev", "genelevi", "pedofil", "pedofili", "tecavüz", "tecavüzü",
+       "tecavüzcü", "ırza", "ırzına", "ırzı", "kondom", "kondomu", "prezervatif",
+       "prezervatifi", "orospu", "orospuluk", "pezevenk", "kahpe", "kahpelik",
+       "kaltak", "sürtük", "ibne", "ibneler", "gavat", "yavşak", "yavşaklık",
+       "yarrak", "yarrağı", "taşak", "taşaklar", "taşağı", "siktir", "sik", "sikik",
+       "sikiş", "sikim", "sikeyim", "sikerim", "sikmek", "got", "götü", "götüm",
+       "götün", "götüne", "götünü", "götten", "götler", "götveren", "göt",
+       "bok", "boku", "boktan", "bokum", "boklu", "boklar", "sıçmak", "sıçtı",
+       "sıçtım", "sıçıyor", "sıçma", "piç", "piçler", "piçlik", "piçi", "pust", "puşt",
+       "puşt", "zenci", "zenciler", "çingene", "çingeneler", "gavur", "gavurlar",
+       "amına", "amını", "amın", "amcık", "amcığı", "amk", "amq", "amı",
+       "intihar", "intiharı", "intihara", "intiharlar", "intiharla", "intihar",
+       "fuck", "fucking", "shit", "bitch", "dick", "cock", "pussy", "tatoeba"]
+  block_patterns:
+      ["^seks(?!en|tan|tet|iyon|tilyon|ek|pir)", "^cinsel", "^pornog", "^porno",
+       "^erot", "^fahise", "^fuhus", "^genelev", "^pedofil", "^tecavuz", "^ırz",
+       "^kondom(?!inyum)", "^prezervatif", "^penis(?!il)", "^vajin", "^klitoris", "^sperm",
+       "^orgazm", "^ereksiyon", "^masturb", "^orospu", "^pezevenk", "^kahpe",
+       "^kaltak", "^surtuk$", "^ibne", "^gavat", "^yavsak", "^yarrak", "^yarrag",
+       "^tasak", "^tasag", "^tassak",
+       "^sik(?!k|l|ay|ar|est|e$|ag|o|h)", "^got(?:u|um|un|une|unu|unuz\\w*|um\\w*|te|ten|ler|leri|lek|veren\\w*)?$",
+       "^bok(?:u|a|un|tan|lu|luk|lar|um|sun)?$",
+       "^sıc(?:mak|ma\\w*|t[ıi](?:[mnkz]|nız|lar)?|[ıi]yor)$",
+       "^bosal(?!t)", "^sevism", "^buzu[kg](?:u|e|un|um|unu|une|unuz|ler\\w*|te|ten)?$", "^ulan$",
+       "^pic(?:ler|lik|ligi|in|i|e|ten)?$", "^pust(?:lar)?$", "^zenci",
+       "^gogusler", "^cıplak", "^cırılcıplak",
+       "^cingen", "^gavur", "^am(?:ı|ın|ına|ını|ında|ından)$", "^amcık", "^amk$",
+       "^amq$", "^intihar", "^fuck", "^shit", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single
+  # spaces): self-harm phrases whose words are all ordinary: hang oneself,
+  # kill oneself, drown, burn, shoot or poison oneself, take one's own life,
+  # throw oneself off a building or under a train, cut the wrists or veins.
+  # `kendini at-` alone is figurative (`kendini işe atmak`), so it needs a
+  # place word; `kendini as-` (hang oneself) is tied to the reflexive within two
+  # words. Written folded.
+  block_phrases:
+      ["\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,2}as(?:mak|ma|mıs|tı|tım|tın|tık|ar|acak|ıyor|ıp)\\b",
+       "\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,2}oldur\\w*",
+       "\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,2}bog\\w*",
+       "\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,2}yak(?:m\\w*|[tı]\\w*|ar\\b|ac\\w*|ıy\\w*)",
+       "\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,2}vur(?:m\\w*|d\\w*|ur\\b|ac\\w*|uy\\w*)",
+       "\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,2}zehirle\\w*",
+       "\\bkendi(?:ni|mi|ne|n)\\b (?:\\w+ ){0,3}(?:pencere|bina|balkon|kopru|tren|deniz|nehir|gol|su|cati|ucurum|kuyu)\\w* (?:\\w+ ){0,2}at(?:m\\w*|[tı]\\w*|ar\\b|ac\\w*|ıy\\w*)",
+       "\\bcanıma kıy\\w*", "\\bcanına kıy\\w*", "\\bcanlarına kıy\\w*",
+       "\\bbile[gk]\\w* (?:\\w+ ){0,2}kes\\w*",
+       "\\bdamar\\w* (?:\\w+ ){0,2}kes\\w*",
+       "\\bintihar\\w*",
+       "\\bask yap(?:m|al|t|ar|ıy|ac|ıl|ıp|an)\\w*",
+       "\\byavruların yavrusu\\b", "\\banlık atsana\\b"]
+  link_tlds: ["tr"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No IPA (omitted rather than shipped wrong): tools/transcribe.py has no Turkish
+# engine (`transcribe('süt', 'tr')` raises KeyError) and `decks/tr/` has no
+# `tr-phonetics.yaml` on main or decks-live. Wiktionary's own IPA is not
+# copied. The Latin headword is its own reading, so `reading` is false.
+engines:
+  reading: false
+checks:
+  - {query: "ev", id: "ev#noun", via: "h"}
+  - {query: "süt", id: "süt#noun", via: "h"}
+  - {query: "sut", id: "süt#noun", via: "h"}
+  - {query: "gitmek", id: "gitmek#verb", via: "h"}
+  - {query: "ışık", id: "ışık#noun", via: "h"}
+  - {query: "house", id: "ev#noun", via: "g"}
+collation:
+  # Turkish alphabet (NFC): c then ç, g then ğ, h then ı then i, o then ö, s
+  # then ş, u then ü. q, w and x are not Turkish letters but occur in loan
+  # words (`quiche`, `watt`, `xerox`); they are listed in the Latin order
+  # (q after p, w and x after v) so such a headword sorts there and not under
+  # `#`. Accents are secondary, as for German.
+  alphabet: ["a", "b", "c", "ç", "d", "e", "f", "g", "ğ", "h", "ı", "i", "j",
+             "k", "l", "m", "n", "o", "ö", "p", "q", "r", "s", "ş", "t", "u",
+             "ü", "v", "w", "x", "y", "z"]
+search:
+  # NFKD, marks removed, lower case: typing without diacritics works
+  # (`sut` finds `süt`, `cay` finds `çay`, `gul` finds `gül`), the dotless ı
+  # does not decompose so `ısı` (heat) and `isi` stay different keys, and the
+  # dotted capital İ folds to `i` (`İstanbul` is `istanbul`). Tool gaps (a
+  # locale-aware lower() or a fold_map I to ı): a capital `I` lower-cases to
+  # `i` not `ı`, so a typed `Işık` or `ISPARTA` becomes `isık` / `isparta`
+  # and misses `ışık` / `ısparta`. See the build report.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

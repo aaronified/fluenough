@@ -31,6 +31,27 @@ Request: "Also add a dictionary feature. Which will hold all words in the langua
 - No storage cap: each dictionary's size is shown and the learner can delete it.
 - Quality gate: the validator plus the spot-check sheet described in answer 9.
 
+### Owner order: first-list dictionaries, own script only (2026-12-04)
+
+Owner, 2026-12-04, verbatim: "Stop deck work after the current ones complete. Instead do the dictionaries of all first list languages first. And remember, even when script is not learnt, the dictionary will be in the language's script only. All meanings in english. If a language has two scripts, the dictionary will be in the first script (like devnagari for Hindustani)."
+
+Rules that follow:
+
+- **Order:** Hindustani, Marathi, Telugu, Kannada, Assamese, Gujarati, Chinese (Mandarin), Japanese, French; then a Bengali follow-up (`block_words` and `require_gloss_match` as Spanish has, rebuilt so example sentences are precise; the pack stays "Not yet checked by a native speaker" until a reviewer signs). Spanish and Bengali packs already exist. Deck work stops once the current decks complete.
+- **Own script only.** Headwords and forms are in the language's own script, whether or not the learner has learnt it. No romanised headword and no romanised search-only entry. Glosses and part-of-speech labels are in English.
+- **Two scripts: the first script** of the language entry in `assets/languages.yaml` (Hindustani: Devanagari; the Perso-Arabic (Urdu) script is not a headword or a form). **This replaces answer 6 above** (one pack holding both scripts) for the Hindustani pack. Chinese: the first listed script only (Simplified); Traditional is not a headword. Japanese: standard orthography (kanji and kana mixed) with the kana reading as the reading field; no romaji.
+- **All scripts on the entry** (owner, 2026-12-04, relayed by the orchestrator session: "Dictionary entries will have all scripts, btw."). The headword stays in the first script; each entry also carries its spelling in every other script of the language entry in `assets/languages.yaml` as other forms (Hindustani: the Perso-Arabic (Urdu) spelling; Chinese: the other of Simplified and Traditional). Search matches any of them. The other-script spelling must be sourced (Wiktionary data), never transliterated or generated; where none is sourced the entry has none. Romanisation is not a script and is not added. This corrects the "Perso-Arabic is not a form" and "Traditional is not a headword" wording above: those scripts are not the headword, but they are forms. Glosses stay English.
+- Each language's page says which script was taken and why. Sources, licences, and the no-invention rule are unchanged: nothing is invented; what cannot be sourced is dropped with a one-line reason.
+- Open question (reported to the orchestrator): the Latin reading field `rd` of the pack format is a derived field, not a headword; the order says reading fields are in the language's own script, so new packs set `reading: false` unless the owner confirms the Latin reading stays.
+
+### Owner order: dictionary packs need no review (2026-12-04)
+
+Owner, 2026-12-04, verbatim (relayed by the orchestrator session): "And since the dictionary is basically wikitionary with tatoeba content, it need not be checked or verified and related info in the decks can also be marked verified (with source as wiki or tatoeba)."
+
+- Dictionary packs need no native-speaker or reviewer check. A pack's status is **Sourced: Wiktionary / Tatoeba**, shown with its licence and attribution; it is never shown as "checked by a native speaker", and no page claims a check that did not happen. This replaces the "not yet reviewed" marking of answer 9 for packs (the spot-check sheet stays as a build aid, not a sign-off).
+- Sourced does not mean unfiltered: the block lists, `require_gloss_match`, once-preference and the safety tag sets stay.
+- Related deck fields exactly backed by a pack entry may be marked verified with source `wiktionary` or `tatoeba`: design in [Plan-Dictionary-Verified-Decks](Plan-Dictionary-Verified-Decks) (no tool built until the owner says).
+
 ## Design summary
 
 - **A fifth bottom tab, Words** (`ShellTab` gains a `words` value; a book icon), between Decks and Progress: Today, Decks, Words, Progress, Settings. The language is the app's own language bar, unchanged: the wheel with its centre pill, turning at detents with a tick, and its tap menu of every language; `LanguageBarScreen` gains `words`. It switches the learning language for all tabs, and each language keeps its own search and pill on this tab. The bar says nothing about dictionaries: a language's dictionary state (not downloaded, downloading, coming soon, still growing, update ready) is on the tab's own first-run states and in Settings, Dictionaries. At 1.4x on 360 dp a cell is 72 dp and the longest label, "Progress", is 67 px, so every label fits at the normal size with at least 8 px between neighbours; checked in Chromium in the mockup. The page inside the tab is titled Dictionary.

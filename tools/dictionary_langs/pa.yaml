@@ -1,0 +1,191 @@
+# The Punjabi dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "pa"
+name: "Punjabi"
+# Punjabi's first script in assets/languages.yaml is `gurmukhi`: the headwords
+# are written in it. Wiktionary's Punjabi extract has 10,748 records: 7,106 with
+# a Gurmukhi headword, 3,558 with a Shahmukhi (Perso-Arabic) headword, and about
+# 85 others (hyphen-led affixes, a dotted-circle diacritic entry, Latin-led
+# names), which are skipped as not in script. The Shahmukhi headwords are not
+# taken as entries (the second script is a spelling, not a second headword).
+# Each Gurmukhi entry carries its Shahmukhi spelling where the source tags a
+# form `Shahmukhi` (4,624 such form rows in the extract): `filters.script_forms`
+# keeps those, as the source writes them (with its vowel marks), in `hf`.
+# Nothing is transliterated.
+scripts: ["GURMUKHI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Punjabi"
+    url: "https://kaikki.org/dictionary/Punjabi/kaikki.org-dictionary-Punjabi.jsonl"
+    lang_code: "pa"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Punjabi"
+  # Tatoeba's own code: Punjabi is `pan` (a small set, about 217 sentences),
+  # translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "pan"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Punjabi's extract also has `name`
+  # (proper nouns, 554), `character` (105), `suffix`, `prefix`, `affix`: not
+  # kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (Sikhism, Hinduism, India, Pakistan, slang, colloquial, dialectal,
+  # informal, humorous, euphemistic) are register, region or topic, which a
+  # sense shows as tags. `slang` is not dropped: its senses are mostly everyday,
+  # and the explicit ones are tagged `vulgar` or `derogatory` as well (dropped).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "Shahmukhi"]
+  # The Shahmukhi spelling comes in through `script_forms`, not the forms table.
+  # The declension and conjugation tables carry placeholders (`-`), table markers
+  # (`pa-ndecl`, `pa-conj`) and a romanisation: a form with a letter outside
+  # Gurmukhi is dropped, so no romanised form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  script_forms:
+    - {tag: "Shahmukhi", scripts: ["ARABIC"]}
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so a
+  # stem blocks every case ending). Only words whose meaning is certain are
+  # listed. Left out on purpose, because they are everyday words in other senses
+  # or their sense is uncertain: ਲਿੰਗ (gender, sex; also penis), ਕੁੱਤੀ (female
+  # dog; also bitch), ਲੌਂਡਾ (lad; also a male prostitute), ਨੰਗਾ (bare, naked),
+  # ਛਾਤੀ (chest, breast), ਮੰਮਾ (breast, mother), ਧਾਤ (metal; also semen), ਬੀ
+  # (seed; also semen), ਕਾਮ (work, desire), ਹਿਰਸ (greed, lust), ਵਸਲ (union),
+  # ਫਾਂਸੀ (noose, execution), ਖੋਤਾ, ਡੰਗਰ, ਪੇਂਡੂ, ਬੁੱਢਾ, ਚਵਲ, ਨਿਕੱਮਾ (mild
+  # insults or plain words), ਹੈਵਾਨ, ਟੇਂਗਰਾ (uncertain strength), ਜਬਰ (oppression),
+  # ਵੇਗ (speed, heat), ਗੁੱਟ and ਵੀਣੀ (wrist, ordinary: only the cutting phrases are blocked).
+  max_digits: 4
+  block_words:
+      ["ਲੰਨ", "ਲੁੱਲੀ", "ਟੱਟਾ", "ਫੁੱਦੂ", "ਫੁੱਦੀ", "ਕਲੰਨ", "ਗਾਂਡੂ", "ਗਾਂਡ", "ਚੋਦ",
+       "ਚੋਦਣਾ", "ਭੈਣਚੋਦ", "ਮਾਂਚੋਦ", "ਰੰਡੀ", "ਹਰਾਮੀ", "ਹਰਾਮਜ਼ਾਦਾ", "ਹਰਾਮਜ਼ਾਦੀ",
+       "ਕੰਜਰ", "ਕੰਜਰੀ", "ਹਬਸ਼ੀ", "ਨੀਗਰੋ", "ਖੁਸਰਾ", "ਬਲਾਤਕਾਰ", "ਬਲਾਤਕਾਰੀ", "ਜ਼ਨਾਹ",
+       "ਸੈਕਸ", "ਸੈਕਸੀ", "ਪੋਰਨ", "ਸੰਭੋਗ", "ਮੈਥੁਨ", "ਹਸਤਮੈਥੁਨ", "ਵੇਸਵਾ", "ਵੇਸ਼ਵਾ",
+       "ਯੋਨੀ", "ਅਸ਼ਲੀਲ", "ਨਗਨ", "ਗੁਦਾ", "ਵੀਰਜ", "ਹਵਸ", "ਕੰਡੋਮ", "ਖੁਦਕੁਸ਼ੀ",
+       "ਖ਼ੁਦਕੁਸ਼ੀ", "ਖੁਦਕਸ਼ੀ", "ਆਤਮਹੱਤਿਆ", "ਆਤਮਦਾਹ", "tatoeba"]
+  block_patterns:
+      ["^ਲੰਨ", "^ਲੁੱਲੀ", "^ਫੁੱਦੂ", "^ਫੁੱਦੀ", "^ਕਲੰਨ", "^ਗਾਂਡੂ", "^ਚੋਦ", "^ਭੈਣਚੋਦ",
+       "^ਮਾਂਚੋਦ", "^ਰੰਡੀ", "^ਹਰਾਮੀ", "^ਹਰਾਮਜ਼ਾਦ", "^ਕੰਜਰ", "^ਹਬਸ਼ੀ", "^ਖੁਸਰ",
+       "^ਬਲਾਤਕਾਰ", "^ਜ਼ਨਾਹ", "^ਸੈਕਸ(?!਼)", "^ਪੋਰਨ", "^ਸੰਭੋਗ", "^ਮੈਥੁਨ", "^ਹਸਤਮੈਥੁਨ",
+       "^ਵੇਸਵਾ", "^ਵੇਸ਼ਵਾ", "^ਯੋਨੀ", "^ਅਸ਼ਲੀਲ", "^ਨਗਨ", "^ਵੀਰਜ", "^ਹਵਸ",
+       "^ਕੰਡੋਮ", "^ਖੁਦਕੁਸ਼ੀ", "^ਖ਼ੁਦਕੁਸ਼ੀ", "^ਖੁਦਕਸ਼ੀ", "^ਆਤਮਹੱਤਿਆ", "^ਆਤਮਦਾਹ",
+       "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Punjabi side holds a Latin letter: romanisation, source IPA and titles (the
+  # pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence: rape, self-harm phrases
+  # whose words are all ordinary (hanging oneself, drowning oneself, cutting the
+  # wrist, killing oneself, self-immolation), strangling.
+  block_phrases:
+      ["ਜਬਰ\\s*ਜ਼ਨਾਹ", "ਜਬਰਜ਼ਨਾਹ", "ਆਤਮ\\s*ਹੱਤਿਆ", "ਆਤਮ\\s*ਦਾਹ", "ਫਾਹਾ\\s*(ਲੈ|ਲਾ|ਲੈਣ)",
+       "ਫਾਹੇ\\s*(ਲੱਗ|ਲਟਕ|ਲੈ|ਲਾ)", "ਫਾਂਸੀ\\s*(ਲੈ|ਲਾ\\s*ਕੇ|ਲਗਾ\\s*ਕੇ)", "ਗਲ\\s*ਘੁੱਟ",
+       "ਗਲਾ\\s*ਘੁੱਟ", "ਡੁੱਬ\\s*ਕੇ\\s*ਮਰ", "ਡੁੱਬ\\s*ਮਰ", "ਡੁੱਬ\\s*ਕੇ\\s*ਜਾਨ",
+       "ਗੁੱਟ\\s*(ਕੱਟ|ਵੱਢ)", "ਗੁੱਟਾਂ\\s*(ਕੱਟ|ਵੱਢ)", "ਨਾੜ\\s*(ਕੱਟ|ਵੱਢ)", "ਵੀਣੀ\\s*(ਕੱਟ|ਵੱਢ)",
+       "ਆਪਣੇ\\s*ਆਪ\\s*ਨੂੰ\\s*(ਮਾਰ|ਅੱਗ)", "ਆਪ\\s*ਨੂੰ\\s*ਅੱਗ", "ਖ਼ੁਦ\\s*ਨੂੰ\\s*(ਮਾਰ|ਅੱਗ)",
+       "ਆਪਣੀ\\s*ਜਾਨ\\s*(ਲੈ|ਦੇ)", "ਜ਼ਹਿਰ\\s*ਖਾ\\s*ਕੇ\\s*ਮਰ"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in", "pk"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "postp", "prep"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA. tools/transcribe.py has no Punjabi engine (no code `pa`, no Gurmukhi
+# handling), and there is no decks/pa/pa-phonetics.yaml rules file for it to use.
+# Wiktionary's own IPA is not copied: the pack carries IPA only from the app's
+# engines. The reading is false as well: no Gurmukhi-script reading exists.
+engines:
+  reading: false
+# Test searches of the built pack (ids taken from the converter's output).
+checks:
+  - {query: "ਪਾਣੀ", id: "ਪਾਣੀ#noun", via: "h"}
+  - {query: "ਖ਼ਬਰ", id: "ਖ਼ਬਰ#noun", via: "h"}
+  - {query: "ਸ਼ਹਿਰ", id: "ਸ਼ਹਿਰ#noun", via: "h"}
+  - {query: "ਪੜ੍ਹਨਾ", id: "ਪੜ੍ਹਨਾ#verb", via: "h"}
+  - {query: "پنجابی", id: "ਪੰਜਾਬੀ#adj", via: "h"}
+  - {query: "ਪਾਣੀਆਂ", id: "ਪਾਣੀ#noun", via: "f"}
+  - {query: "ਪੜ੍ਹਦਿਆਂ", id: "ਪੜ੍ਹਨਾ#verb", via: "f"}
+  - {query: "water", id: "ਪਾਣੀ#noun", via: "g"}
+  - {query: "teacher", id: "ਅਧਿਆਪਕ#noun", via: "g"}
+# Gurmukhi order (the Punjabi dictionary order): the three vowel carriers ੳ ਅ ੲ
+# each with the independent vowels written on it, then ਸ ਹ and the consonants
+# ਕ to ੜ. Nukta letters are the base plus U+0A3C (NFC keeps them as pairs: they
+# are composition exclusions) and follow their base. Vowel signs, bindi, tippi,
+# addak, udaat, virama and subjoined letters are not listed: they sort after the
+# letters by code point. A longer unit beats its letters.
+collation:
+  alphabet: ["ੳ", "ਉ", "ਊ", "ਓ", "ਅ", "ਆ", "ਐ", "ਔ", "ੲ", "ਇ", "ਈ", "ਏ",
+             "ਸ", "ਸ਼", "ਹ", "ਕ", "ਖ", "ਖ਼", "ਗ", "ਗ਼", "ਘ", "ਙ",
+             "ਚ", "ਛ", "ਜ", "ਜ਼", "ਝ", "ਞ",
+             "ਟ", "ਠ", "ਡ", "ਢ", "ਣ",
+             "ਤ", "ਥ", "ਦ", "ਧ", "ਨ",
+             "ਪ", "ਫ", "ਫ਼", "ਬ", "ਭ", "ਮ",
+             "ਯ", "ਰ", "ਲ", "ਲ਼", "ਵ", "ੜ"]
+search:
+  # Gurmukhi's marks (vowel signs, bindi, tippi, addak, virama) are letters: kept
+  # in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

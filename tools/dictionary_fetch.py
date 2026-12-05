@@ -44,14 +44,20 @@ KEEP_ENTRY = ("word", "pos", "lang_code", "forms", "etymology_text",
 KEEP_SENSE = ("glosses", "tags", "raw_tags", "form_of", "alt_of", "examples",
               "synonyms", "antonyms", "topics", "id")
 KEEP_EXAMPLE = ("text", "translation", "english", "type")
+# Kept only when the config asks for them (`filters.headword_form`,
+# `engines.ipa_hint`, `engines.reading_source`), so other languages' extracts
+# do not change: a record's soft-redirect targets, the head templates' first
+# arguments and `tr`, and a form's `ruby`.
+HEAD_ARGS = ("1", "2", "tr", "head")
 USER_AGENT = "fluenough-dictionary-tools (open-source, wiktextract reader)"
 
 
 def _words(items: object) -> list[str]:
-    """kaikki's `synonyms`, `derived` and so on are lists of {word, ...}."""
+    """kaikki's `synonyms`, `derived` and so on are lists of {word, ...} (or of
+    plain strings in some extracts)."""
     out = []
     for it in items if isinstance(items, list) else []:
-        w = it.get("word") if isinstance(it, dict) else None
+        w = it.get("word") if isinstance(it, dict) else it
         if isinstance(w, str) and w and w not in out:
             out.append(w)
     return out
@@ -66,13 +72,30 @@ def prune(rec: dict, cfg: dict) -> dict | None:
     if rec.get("pos") not in cfg["filters"]["pos"]:
         return None
     out = {k: rec[k] for k in KEEP_ENTRY if k in rec}
+    eng = cfg.get("engines") or {}
+    keep_head = eng.get("ipa_hint") == "head_template_tr" or eng.get("reading_source") == "head_template"
+    keep_ruby = eng.get("reading_source") == "head_template"
+    if cfg["filters"].get("headword_form") and isinstance(rec.get("redirects"), list):
+        out["redirects"] = [t for t in rec["redirects"] if isinstance(t, str)]
+    if keep_head:
+        heads = []
+        for t in rec.get("head_templates") or []:
+            args = t.get("args") if isinstance(t, dict) else None
+            if isinstance(args, dict):
+                heads.append({"name": t.get("name", ""),
+                              "args": {k: args[k] for k in HEAD_ARGS if isinstance(args.get(k), str)}})
+        if heads:
+            out["head_templates"] = heads
     for key in ("derived", "related", "synonyms", "antonyms"):
         if key in out:
             out[key] = _words(out[key])
     forms = []
     for f in rec.get("forms") or []:
         if isinstance(f, dict) and isinstance(f.get("form"), str):
-            forms.append({k: f[k] for k in ("form", "tags") if k in f})
+            row = {k: f[k] for k in ("form", "tags") if k in f}
+            if keep_ruby and isinstance(f.get("ruby"), list):
+                row["ruby"] = f["ruby"]
+            forms.append(row)
     out["forms"] = forms
     senses = []
     for s in rec.get("senses") or []:

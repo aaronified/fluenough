@@ -1,0 +1,233 @@
+# The Hebrew (Modern) dictionary's config (wiki/Plan-Dictionary.md,
+# Dictionary-Pack-Format.md, Dictionary-New-Language.md). Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+#
+# Code and source. The app's code is `he` (ISO 639-3 `heb`). Wiktionary's
+# `Hebrew` extract (kaikki.org, one L2 section `Hebrew`, 18,182 records) is
+# Modern Hebrew with its Biblical and Mishnaic layers tagged on the senses.
+# Tatoeba's `heb` answers.
+# Script. The language entry (assets/languages.yaml) lists one script,
+# `hebrew`; every letter is named `HEBREW LETTER ...`, prefix HEBREW. Not in
+# script: PHOENICIAN, hyphen, quote, full-stop and symbol headwords (29) are
+# skipped and counted.
+# Headwords. Wiktionary's Hebrew page titles are written BARE (consonantal,
+# no niqqud): only 520 of 18,182 carry a point. The vowelled spelling
+# (שָׁלוֹם) is in the forms rows (the `canonical` row is dropped, as Spanish's
+# table-marker set; the declension and conjugation rows are vowelled and are
+# kept as the source gives them). With `strip_marks` a learner typing either
+# way finds the entry: NFKD splits the niqqud and cantillation (U+0591-05C7)
+# off and they are dropped by combining class; shin and sin dots (שׁ שׂ) are
+# letter + point and fold to bare ש. The final letters ך ם ן ף ץ are letters of
+# their own and are not folded to כ מ נ פ צ (tool gap: a learner typing a
+# final letter mid-word, or none at the end, will not match; reported).
+# Geresh (׳ U+05F3, or the ASCII '), gershayim (״ U+05F4, or ") and maqaf
+# (־ U+05BE) are not letters or marks: dictionary_lib.words() cuts a sentence
+# word at each of them (צה"ל becomes צה and ל; ג'ינס becomes ג and ינס), so a
+# sentence is not linked to such a headword (tool gap, reported). A headword
+# keeps them whole (414 headwords carry one).
+schema: 1
+language: "he"
+name: "Hebrew"
+scripts: ["HEBREW"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Hebrew"
+    url: "https://kaikki.org/dictionary/Hebrew/kaikki.org-dictionary-Hebrew.jsonl"
+    lang_code: "he"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Hebrew"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "heb"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns,
+  # 1,684), `root` (341 triliteral roots), `character`, `symbol`, `punct`,
+  # `suffix`, `prefix`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # Spanish's safety set (lower case: the converter lowercases sense tags) plus
+  # `dialectal`, `vav-consecutive` (the narrative past of Biblical Hebrew, not
+  # taught in a Modern course) and `impolite`. `taboo` is in the set although
+  # the extract does not use it. The extract tags its obscenities `vulgar`,
+  # `derogatory`, `offensive`. `Biblical`, `Modern-Israeli`, `colloquial`,
+  # `slang`, `literary`, `poetic`, `dated`, `excessive` (plene spelling of a
+  # word: `שמיים` for שָׁמַיִם) senses are kept and shown with their tag.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "taboo", "misspelling", "nonstandard", "dialectal",
+                    "impolite", "vav-consecutive"]
+  # Spanish's table markers, the romanisation rows (Latin `shalóm`) and the
+  # canonical row. `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # Drops a form with a letter outside the script (Latin romanisations, the
+  # template names `he-decl`).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's. Words are compared
+  # after the config's folding (NFKD, niqqud removed). The patterns allow the
+  # one-letter prefixes (ו ה ב ל מ כ ש, up to three: ומהבית) before the stem.
+  # Only words that are certain: sexual, rape, suicide, hanging, condom, slur
+  # and obscenity terms. LEFT OUT on purpose (an everyday sense next to the
+  # offensive one, or ambiguous): `כוס` (cunt, also cup), `תחת` (ass, also under),
+  # `מין` (sex, also kind and species; the phrases `יחסי מין`, `איבר מין`, `מגע
+  # מיני` are blocked), `מיני` (sexual, also mini), `מציצה` (oral sex, also
+  # peeking), `שד` and `שדיים`, `עירום`, `ערום` (naked, also clever), `תלה` and
+  # `נתלה` (hung, alone), `טבע` (drowned, also nature), `מפגר` (retarded, also
+  # clinical), `מניאק`, `אידיוט`, `טמבל`, `דפוק`, `זבל`, `בהמה`, `לעזאזל`, `גוי`,
+  # `ערס`, `מזרחי`, `אשכים`, `חזה`, `הומו`, `הומוסקסואל`, `לסבית`, `קוקסינל`,
+  # `פיגור`, `ממזר` (bastard, also halakhic mamzer), `בטן`, `נקבה`, `זכר`, `גלולה`, `הפלה`.
+  max_digits: 4
+  block_words:
+      ["סקס",
+       "פורנו",
+       "זונה",
+       "שרמוטה",
+       "חרא",
+       "אונס",
+       "התאבדות",
+       "קונדום",
+       "כושי",
+       "ערבוש",
+       "גרדום"]
+  block_patterns:
+      ["^[והבלמכש]{0,3}סקס(?:י|ית|ים|יות)?$",
+       "^[והבלמכש]{0,3}פורנו(?:גרפי\\w*)?$",
+       "^[והבלכש]{0,3}(?:זנות|זונה|זונות)$",
+       "^[והבלמכש]{0,3}(?:מ?זדיין|הזדיינ\\w*|תזדיין|זיין|זיינ(?:ה|ו|ת|תי|תם|נו|ים)?)$","^[ולכש]{0,3}זיון$","^[ובלכש]{0,3}זין$",
+       "^[והבלמכש]{0,3}שרמוט(?:ה|ות)?$",
+       "^[והבלמכש]{0,3}חרא(?:ות)?$",
+       "^[והבלמכש]{0,3}(?:אוננות|מאונן|אונן|אוננ[הת]|אוננתי)$",
+       "^[והבלמכש]{0,3}אורגזמ",
+       "^[והבלמכש]{0,3}(?:אונס|אונסים|אנס|אנסים|אנסו|אנסתי|נאנס(?:ה|ו|ת|תי|ים|ות)?|אינוס|אונסת)$",
+       "^[והבלמכש]{0,3}(?:ניאוף|נואף|נואפת|נואפים|מנאף)$",
+       "^[והבלמכש]{0,3}פדופיל",
+       "^[והבלמכש]{0,3}חשפנ(?:ית|ות|ים|יות)$",
+       "^[והבלמכש]{0,3}(?:התאבד\\w*|מתאבד\\w*|אובדני(?:ת|ים|ות)?|אובדנות)$",
+       "^[והבלמכש]{0,3}גרדום",
+       "^[והבלמכש]{0,3}קונדום(?:ים)?$",
+       "^[והבלמכש]{0,3}(?:כושי|כושים|כושית|כושיות)$",
+       "^[והבלמכש]{0,3}ערבוש(?:ים)?$",
+       "^[והבלמכש]{0,3}יהודון(?:ים)?$",
+       "^[והבלמכש]{0,3}וגינה$",
+       "^[והבלמכש]{0,3}פין$",
+       "^[והבלמכש]{0,3}ער(?:ו)?וה$",
+       "^[והבלמכש]{0,3}חרמנ(?:ית|ים|יות)?$",
+       "^[והבלמכש]{0,3}בתול(?:ה|ים|ות)?$",
+       "^[והבלמכש]{0,3}מאושכן$",
+       "^tatoeba",
+       "[a-z]"]
+  block_phrases:
+      ["לרדת ל?אישה", "נער(?:ת|ות) ליווי", "תמונות (?:ה)?עיר?ום", "תמונות ערום", "יחס(?:י|ים) (?:ה)?מין",
+       "יחסים מיניים",
+       "מגע מיני",
+       "(?:תקיפה|הטרדה|פגיעה|אלימות|התעללות|עבירות|עבירת|ניצול|מעשה|מעשים) מינ",
+       "איבר(?:י|ים)? (?:ה)?מין",
+       "אברי (?:ה)?מין",
+       "מין (?:אוראלי|אנאלי|אנלי|פומי|בטוח|מוגן)",
+       "גילוי עריות",
+       "מעשה סדום",
+       "מעשים מגונים",
+       "מעשה מגונה",
+       "חיי מין",
+       "(?:^| )[והבלמכש]{0,3}(?:קיים|קיימה|קיימו|קיימתי|לקיים|יקיים|קיימנו) (?:יחסי|יחסים|מין)",
+       "(?:עשה|עשתה|עשו|עשינו|עשיתי|לעשות|נעשה) אהבה",
+       "(?:^| )[והבלמכש]{0,3}(?:הרג|הרגה|הרגו|הרגתי|הרגת|הרגנו|הורג|הורגת|הורגים|הורגות|להרוג|יהרוג|תהרוג|אהרוג|נהרוג|רצח|רצחה|רצחו|רצחתי|רצחת|לרצוח|ירצח|תרצח|ארצח|נרצח) (?:את )?עצמ\\w*",
+       "(?:^| )[והבלמכש]{0,3}(?:תלה|תלתה|תלו|תלית|תלתי|תולה|תולים|תולות|נתלה|נתלתה|נתלו|לתלות|יתלה|תתלה|אתלה|להיתלות|התלה|התלו)\\w* (?:את )?עצמ\\w*",
+       "(?:^| )[והבלמכש]{0,3}(?:הטביע|הטביעה|הטבעתי|להטביע|יטביע|תטביע|הטבעת|הטביעו|מטביע|מטביעה)\\w* (?:את )?עצמ\\w*",
+       "(?:^| )[והבלמכש]{0,3}(?:שרף|שרפה|שרפו|שרפתי|לשרוף|ישרוף|תשרוף|הצית|הציתה|הצתי|להצית|יצית|תצית)\\w* (?:את )?עצמ\\w*",
+       "(?:^| )[והבלמכש]{0,3}(?:ירה|ירתה|ירו|ירתי|לירות|יירה|תירה|אירה) ב(?:עצמ\\w*)",
+       "(?:^| )[והבלמכש]{0,3}(?:חתך|חתכה|חתכו|חתכתי|חתכת|לחתוך|יחתוך|תחתוך|אחתוך|חותך|חותכת)\\w* (?:את )?(?:ה)?(?:ורידי|ורידים|וריד|פרקי יד|פרקי הידיים|פרקי ידיים|פרק היד)",
+       "קץ ל(?:חיי\\w*|חייו|חיים)",
+       "(?:רוצה|רוצים|רצה|רצתה|רציתי) למות",
+       "לא רוצה לחיות",
+       "אין טעם לחיות",
+       "אמצעי מניעה",
+       "מניעת הריון"]
+  # The last pattern, `[a-z]`, drops any example whose Hebrew side holds a Latin
+  # letter: Wiktionary examples carry a romanisation line after the sentence or
+  # are wholly romanised. Searched only in the Hebrew side.
+  link_tlds: ["il", "co", "org", "com", "net"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "prep", "contr"]
+    require_gloss_match: true
+# No IPA and no reading. tools/transcribe.py has no Hebrew engine (its `he` is
+# the Japanese hiragana へ), and decks/he has no phonetics rules file (only
+# first-words, phrasebook and path decks). Wiktionary's own IPA is not copied.
+# A romanised reading is not a headword or a script.
+engines:
+  reading: false
+checks:
+  - {query: "ספר", id: "ספר#noun", via: "h"}
+  - {query: "שָׁלוֹם", id: "שלום#noun", via: "h"}
+  - {query: "מים", id: "מים#noun", via: "h"}
+  - {query: "ג׳ינס", id: "ג׳ינס#noun", via: "h"}
+  - {query: "ספרים", id: "ספר#noun", via: "f"}
+  - {query: "ילדים", id: "ילד#noun", via: "f"}
+  - {query: "הָלַכְתִּי", id: "הלך#verb", via: "f"}
+  - {query: "ללכת", id: "הלך#verb", via: "f"}
+  - {query: "book", id: "ספר#noun", via: "g"}
+  - {query: "water", id: "מים#noun", via: "g"}
+collation:
+  # The 27 letters of the Hebrew alphabet in the standard order, the five final
+  # forms listed after their medial letters, NFC. A shin or sin with its dot is
+  # the letter ש plus a point (NFC keeps them apart): the headwords are bare, so
+  # the dotted forms never start one.
+  alphabet: ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "כ", "ך", "ל", "מ",
+             "ם", "נ", "ן", "ס", "ע", "פ", "ף", "צ", "ץ", "ק", "ר", "ש", "ת"]
+search:
+  # strip_marks true: niqqud and cantillation are marks and a learner types none.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
