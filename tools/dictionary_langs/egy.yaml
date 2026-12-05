@@ -1,0 +1,99 @@
+# The Egyptian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Egyptian (Ancient Egyptian, `egy`, kaikki name "Egyptian")
+# is an ancient language; pack status would be: Sourced: Wiktionary / Tatoeba (no native
+# check, never claimed). CONFIG ONLY: no pack was built, see below.
+# Owner rule 2026-12-04: the headword is in the FIRST script of the language's entry in
+# assets/languages.yaml: `egyptian_hieroglyphs` (Unicode prefix EGYPTIAN HIEROGLYPH,
+# supplementary plane U+13000..U+1345F). Taken exactly as the rule says; NOT switched.
+# Measured on the Wiktionary extract (5,459 records, 2026-12-05), headwords by script:
+# LATIN 5,055 (transliteration: nfr, rꜥ, with ꜣ ꜥ ḥ ḫ š ṯ ḏ), EGYPTIAN HIEROGLYPH 360,
+# MODIFIER LETTER 42 (transliteration pages such as ꜣ), no script 2. All 360 hieroglyph
+# records are single signs: pos symbol 358 (sign descriptions such as "Biliteral phonogram
+# for mm", "Determinative for eating and drinking", "Logogram for z (man)"), character 1,
+# num 1 (the stroke sign, "wꜥ; represents the number 1"). None is a word with a
+# dictionary meaning of its own, and `symbol` / `character` are not kept. Rule-compliant
+# pack: 1 entry (a numeral sign), i.e. empty/junk, so no pack is built or pushed.
+# Under the other choice (Latin transliteration headwords, which the rule forbids):
+# 3,693 records with a kept pos (noun 2,136, verb 1,013, pron 106, adv 100, adj 92,
+# prep 78, particle 47, det 42, num 26, intj 23, phrase 20, conj 10), 3,439 with a real
+# gloss of their own (not alt-of/form-of); plus 647 `romanization`, 645 name,
+# 45 suffix, 7 prefix records not kept.
+# Hieroglyph spellings of Latin-headword entries: the extract gives NO tagged hieroglyph
+# form row on any Latin-headword record (0 of 5,055; head templates carry none either).
+# Hieroglyphs occur in only 48 Latin-headword records, inside gloss text (29 records'
+# senses) and `related` lists (20), as sign references, not as a spelling field. So
+# filters.script_forms could not express the hieroglyph spelling the other way round
+# either (and the headword rule forbids that direction anyway): `script_forms` is empty.
+# Tatoeba has no `egy` file (404): no tatoeba source, examples blocks left out.
+# No IPA engine for `egy` in tools/transcribe.py: no IPA, no reading.
+# Collation: `codepoint-nfc` (approach of dict/gmy-config and dict/sux-config); with a
+# bounded jump alphabet of the hieroglyph signs the extract has, only one numeral sign is
+# in a kept pos, so the alphabet lists just that sign. The `scripts` prefix is the Unicode
+# name prefix. Block lists: none; ancient, ordinary vocabulary, no examples shipped; no
+# word is certain enough to list. Ambiguous words left out of any list: none.
+# The owner decides whether to change the headword rule for Egyptian (the architect owns
+# that call); until then this config produces a one-entry pack and should not be shipped.
+schema: 1
+language: "egy"
+name: "Egyptian"
+scripts: ["EGYPTIAN HIEROGLYPH"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Egyptian"
+    url: "https://kaikki.org/dictionary/Egyptian/kaikki.org-dictionary-Egyptian.jsonl"
+    lang_code: "egy"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Egyptian"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+  # Sense tags lowercase. The extract's tags are grammar, period (Late-Egyptian, etc.)
+  # and alt-of/form-of redirects (never passed through drop_form_tags).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo", "euphemistic",
+                    "reconstruction", "nonce-word", "no-gloss", "empty-gloss"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "nonstandard"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+engines:
+  reading: false
+checks: []
+collation:
+  sort: "codepoint-nfc"
+  alphabet: ["𓏤"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
