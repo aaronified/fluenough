@@ -196,7 +196,7 @@ ${[for (final (i, t) in sentences.indexed) '  - { id: es-en-kids-${(i + 3).toStr
     final scroll = find.byType(Scrollable).first;
     // Seven cards hold the word: one word, one phrase, five sentences.
     await tester.scrollUntilVisible(
-      find.text(l10n.wordsEntryInDecks('7')),
+      find.text(l10n.wordsEntryInDecks),
       300,
       scrollable: scroll,
     );
@@ -229,6 +229,17 @@ ${[for (final (i, t) in sentences.indexed) '  - { id: es-en-kids-${(i + 3).toStr
     await _openWords(tester, installed: const <String>['es'], language: 'es');
     final line = find.byWidgetPredicate(
       (w) => w is Text && (w.data ?? '').startsWith('Course: '),
+    );
+    // The summary card is tall at 1.4x: the line sits below the fold.
+    await tester.scrollUntilVisible(
+      onWords(line),
+      200,
+      scrollable: find
+          .descendant(
+            of: onWords(find.byType(CustomScrollView)),
+            matching: find.byType(Scrollable),
+          )
+          .first,
     );
     expect(onWords(line), findsOneWidget);
     expect(

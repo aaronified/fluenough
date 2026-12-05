@@ -6,12 +6,15 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
+import '../../app/shell_tab.dart';
 import '../../app/unlocks.dart';
 import '../../core/dictionary/dictionary_entry.dart';
 import '../../core/dictionary/dictionary_standing.dart';
+import '../../core/dictionary/form_tags.dart';
 import '../../core/dictionary/pack_reader.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
+import '../../core/progress/recent_answers.dart';
 import '../../l10n/app_localizations.dart';
 import '../review/review_sheets.dart' show CardFace;
 import '../../ui/theme.dart';
@@ -322,11 +325,12 @@ class _EntryViewState extends State<_EntryView> {
             Padding(
               padding: const EdgeInsetsDirectional.only(bottom: 8),
               child: Text(
-                typed == null || typed.tags.isEmpty
+                typed == null || shownFormTags(typed.tags).isEmpty
                     ? l10n.wordsEntryFormNote(form)
                     : l10n.wordsEntryFormNoteTags(
                         form,
-                        typed.tags.join(l10n.commonListSeparator),
+                        shownFormTags(typed.tags)
+                            .join(l10n.commonListSeparator),
                       ),
                 style: muted,
               ),
@@ -376,7 +380,10 @@ class _EntryViewState extends State<_EntryView> {
             crossAxisAlignment: WrapCrossAlignment.center,
             children: <Widget>[
               Text(posLine(l10n, entry.pos, entry.gender), style: muted),
-              if (level != null) StatusPill(level: level),
+              if (level != null)
+                level == MasteryLevel.fresh && !standing.hasWordCard(entry)
+                    ? const InDecksNewPill()
+                    : StatusPill(level: level),
             ],
           ),
           if (entry.senses.isNotEmpty)
@@ -412,31 +419,64 @@ class _EntryViewState extends State<_EntryView> {
                   ),
                 ),
             ]),
-          if (inDecks.isNotEmpty)
-            section(
-              l10n.wordsEntryInDecks(wordCount(l10n, inDecks.length)),
-              <Widget>[
-                for (final found
-                    in _allCards ? inDecks : inDecks.take(_shownCards))
-                  _CardRow(
-                    card: found.card,
-                    fit: found.fit,
-                    word: entry.headword,
-                    deck: state.deckById(found.card.deckId),
-                  ),
-                if (inDecks.length > _shownCards)
-                  TextButton(
-                    onPressed: () => setState(() => _allCards = !_allCards),
-                    child: Text(
-                      _allCards
-                          ? l10n.wordsEntryShowFewer
-                          : l10n.wordsEntryShowAll(
-                              wordCount(l10n, inDecks.length),
-                            ),
+          section(l10n.wordsEntryInDecks, <Widget>[
+            if (inDecks.isEmpty) ...<Widget>[
+              Text(l10n.wordsEntryNoCards, style: theme.textTheme.bodyLarge),
+              const SizedBox(height: 4),
+              Text(l10n.wordsEntryNoCardsHint, style: muted),
+              const SizedBox(height: 8),
+              FilledButton.tonal(
+                onPressed: () {
+                  Navigator.of(context).popUntil((r) => r.isFirst);
+                  AppNavigator.selectTab(context, ShellTab.decks);
+                },
+                child: Text(
+                  l10n.wordsEntryOpenCourse(info?.name ?? request.language),
+                ),
+              ),
+            ] else ...<Widget>[
+              for (final (i, found)
+                  in (_allCards ? inDecks : inDecks.take(_shownCards).toList())
+                      .indexed) ...<Widget>[
+                if (i == 0 || found.fit != inDecks[i - 1].fit)
+                  Padding(
+                    padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 8),
+                    child: Semantics(
+                      header: true,
+                      child: Text(switch (found.fit) {
+                        CardFit.word => l10n.wordsGroupWords,
+                        CardFit.phrase => l10n.wordsGroupPhrases,
+                        CardFit.sentence => l10n.wordsGroupSentences,
+                      }, style: muted),
                     ),
                   ),
+                _CardRow(
+                  card: found.card,
+                  fit: found.fit,
+                  word: entry.headword,
+                  deck: state.deckById(found.card.deckId),
+                ),
               ],
-            ),
+              if (inDecks.length > _shownCards)
+                TextButton(
+                  onPressed: () => setState(() => _allCards = !_allCards),
+                  child: Text(
+                    _allCards
+                        ? l10n.wordsEntryShowFewer
+                        : l10n.wordsEntryShowAll(
+                            wordCount(l10n, inDecks.length),
+                          ),
+                  ),
+                ),
+              Text(
+                l10n.wordsEntryCardCount(
+                  inDecks.length,
+                  wordCount(l10n, inDecks.length),
+                ),
+                style: muted,
+              ),
+            ],
+          ]),
           if (entry.examples.isNotEmpty)
             section(l10n.wordsEntryExamples, <Widget>[
               for (final e in entry.examples)
@@ -471,7 +511,7 @@ class _EntryViewState extends State<_EntryView> {
                       Expanded(
                         flex: 3,
                         child: Text(
-                          f.tags.join(l10n.commonListSeparator),
+                          shownFormTags(f.tags).join(l10n.commonListSeparator),
                           style: muted,
                         ),
                       ),
@@ -488,7 +528,7 @@ class _EntryViewState extends State<_EntryView> {
           if (entry.antonyms.isNotEmpty)
             section(l10n.wordsEntryOpposites, <Widget>[chips(entry.antonyms)]),
           section(l10n.wordsEntrySources, <Widget>[
-            if (sourcesLine(l10n, manifest.sources) case final line?)
+            if (sourceLine(l10n, manifest.sources) case final line?)
               Text(line, style: muted),
             if (wiktionary != null)
               TextButton.icon(
@@ -534,11 +574,13 @@ class _CardRow extends StatelessWidget {
       color: theme.colorScheme.onSurfaceVariant,
     );
     final deckName = deck?.deck.name ?? card.deckId;
-    final fitName = switch (fit) {
-      CardFit.word => l10n.wordsCardFitWord,
-      CardFit.phrase => l10n.wordsCardFitPhrase,
-      CardFit.sentence => l10n.wordsCardFitSentence,
-    };
+    final fitName = deck?.deck.genre == 'culture'
+        ? l10n.wordsCardFitCulture
+        : switch (fit) {
+            CardFit.word => l10n.wordsCardFitWord,
+            CardFit.phrase => l10n.wordsCardFitPhrase,
+            CardFit.sentence => l10n.wordsCardFitSentence,
+          };
     final text = card.target;
     final spans = DictionaryStanding.wordSpansIn(text, word);
     final style = theme.textTheme.bodyLarge!;

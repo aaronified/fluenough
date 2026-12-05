@@ -160,6 +160,11 @@ class DictionaryStanding {
       _key(spelling),
   };
 
+  /// Whether some card is [entry]'s word itself (not only a phrase or a
+  /// sentence that holds it): the cards that give the word a level.
+  bool hasWordCard(DictionaryEntry entry) =>
+      _spellingsOf(entry).any((s) => _cardsOf[s]?.isNotEmpty ?? false);
+
   /// Every card that has [entry]'s word, with how: the cards that are the
   /// word first, then the cards that hold it in a phrase, then in a
   /// sentence, each card once.
