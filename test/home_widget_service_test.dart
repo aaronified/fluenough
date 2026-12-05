@@ -60,6 +60,7 @@ void main() {
   late List<_HandTimer> timers;
   late List<String> logged;
   late int numbers;
+  late int starts;
   var featureOn = true;
   final now = DateTime(2026, 11, 5, 19, 30);
 
@@ -76,6 +77,7 @@ void main() {
     ),
     texts: () => homeWidgetTextsFor(const Locale('en')),
     clock: () => now,
+    onStart: () => starts++,
     timer: (after, run) {
       final timer = _HandTimer(run);
       timers.add(timer);
@@ -89,6 +91,7 @@ void main() {
     timers = <_HandTimer>[];
     logged = <String>[];
     numbers = 12;
+    starts = 0;
     featureOn = true;
   });
 
@@ -311,6 +314,30 @@ void main() {
       expect(phone.stored[HomeWidgetKeys.dueToday], '1 due');
       expect(phone.stored[HomeWidgetKeys.day], '2026-09-28');
       expect(phone.redraws, 1);
+    });
+  });
+
+  group('the Start button', () {
+    test('a tap while the app runs calls onStart', () {
+      final service = build();
+      gateway.onStart!();
+      expect(starts, 1);
+      service.dispose();
+      expect(gateway.onStart, isNull);
+    });
+
+    test('a tap that started the app calls onStart once', () async {
+      gateway.startedByStart = true;
+      final service = build();
+      await Future<void>.delayed(Duration.zero);
+      expect(starts, 1);
+      service.dispose();
+    });
+
+    test('is not wired where there is no widget', () {
+      gateway = FakeHomeWidgetGateway(supported: false);
+      build();
+      expect(gateway.onStart, isNull);
     });
   });
 }

@@ -161,7 +161,7 @@ Future<void> main() async {
   // The home-screen widget's data (#108): Android only. Without the plugin
   // the widget keeps what it last stored.
   final HomeWidgetGateway homeWidgetGateway = Platform.isAndroid
-      ? const PluginHomeWidgetGateway()
+      ? PluginHomeWidgetGateway()
       : const NullHomeWidgetGateway();
   // Private language packages (#1017), kept apart from every other deck.
   final privateStore = FilePrivateStore(
