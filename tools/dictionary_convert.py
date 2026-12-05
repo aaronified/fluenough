@@ -62,6 +62,7 @@ class Skips:
 
 
 _WIKI_LINK = re.compile(r"\[\[([^\[\]]*)\]\]")
+_TRIPLE_LINK = re.compile(r"\[\[\[([^\[\]]*)\]\]\]")
 _UNDERSCORE_PAREN = re.compile(r"_\(\(([^()]*)\)\)")
 _LEFTOVER_MARKUP = ("[[", "]]", "{{", "}}")
 _BARE_POINTER = re.compile(
@@ -75,6 +76,7 @@ def clean_gloss(gloss: str) -> str | None:
     with none of the residue is returned exactly as given."""
     if any(m in gloss for m in _LEFTOVER_MARKUP) or "_((" in gloss:
         prev = None
+        gloss = _TRIPLE_LINK.sub(lambda m: m.group(1).split("|")[-1], gloss)
         while prev != gloss:     # innermost links first, so nesting resolves
             prev = gloss
             gloss = _WIKI_LINK.sub(lambda m: m.group(1).split("|")[-1], gloss)
@@ -185,6 +187,15 @@ def clean_etymology(text: str | None, word: str, lang_name: str, limit: int,
         out = re.sub(r"\s+([,;:.])", r"\1", out)
         if skips is not None:
             skips.add("etymology cleaned: template remnants removed", word)
+    if "[[" in out or "]]" in out:
+        # Wikipedia-style leftovers: `[[[here]]]`, `[[mountain|mountain's]]`:
+        # the display text (after the `|`, else the inner text) stays.
+        before = out
+        out = _TRIPLE_LINK.sub(lambda m: m.group(1).split("|")[-1], out)
+        out = _WIKI_LINK.sub(lambda m: m.group(1).split("|")[-1], out)
+        out = re.sub(r"\s+", " ", out).strip()
+        if out != before and skips is not None:
+            skips.add("etymology cleaned: [[...]] links reduced to their text", word)
     if len(out) < 3:
         return None
     if len(out) > limit:
@@ -655,6 +666,25 @@ def match_gloss_form_of(rules: list, gloss: str) -> tuple[str, str] | None:
     return None
 
 
+_GLOSS_SUB_MAX = 1000
+
+
+def apply_gloss_sub(rules: list, gloss: str) -> str:
+    """`filters.gloss_sub`: each (compiled pattern, replacement) in order. The
+    text is cut to 1000 characters first so that a pattern cannot run long on
+    a huge gloss; the result is stripped and its spaces collapsed."""
+    out = gloss[:_GLOSS_SUB_MAX]
+    for rx, repl in rules:
+        out = rx.sub(repl, out)
+    return re.sub(r" {2,}", " ", out).strip() if out != gloss else gloss
+
+
+def translation_key(tr: str) -> str:
+    """`examples.dedupe_by_translation`: a translation as NFC, stripped, lower
+    case and with its white space collapsed."""
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", tr).strip().lower())
+
+
 def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     """(senses, redirects, gender set, (senses seen, senses dropped for a
     sensitive tag)) of one record. A sense that is a form of another word is a
@@ -668,6 +698,9 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     drop_topics = {t.lower() for t in flt.get("drop_sense_topics") or []}
     gloss_fo = [(re.compile(r["pattern"]), [p.strip().lower() for p in r.get("prefixes", [])])
                 for r in flt.get("gloss_form_of") or []]
+    gloss_sub = [(re.compile(r["pattern"]), r.get("repl", "")) for r in flt.get("gloss_sub") or []]
+    dedupe = bool((cfg.get("examples") or {}).get("dedupe_by_translation"))
+    kept_tr: set[str] = set()      # translations of the examples kept so far in this record
     multi_line = (cfg.get("engines") or {}).get("reading_source") == "head_template"
     n_seen = n_sensitive = 0
     senses: list[dict] = []
@@ -736,6 +769,14 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
             if not gloss:
                 skips.add("gloss holds unparsed markup", word)
                 continue
+            if gloss_sub:
+                subbed = apply_gloss_sub(gloss_sub, gloss)
+                if subbed != gloss:
+                    skips.add("gloss cleaned: filters.gloss_sub", f"{word}: {gloss[:60]}")
+                    if not subbed:
+                        skips.add("sense dropped: nothing left of its gloss after cleaning", word)
+                        continue
+                    gloss = subbed
             if gloss_fo:
                 # A sense with no form_of that only says "<description> of <word>":
                 # a form row of that word (what a form_of sense becomes), the
@@ -775,6 +816,13 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                     if why:
                         skips.add("example dropped: a blocked word, link or number", word)
                         continue
+                if dedupe:
+                    key = translation_key(tr)
+                    if key in kept_tr:
+                        skips.add("example dropped: same translation as a kept example "
+                                  "(examples.dedupe_by_translation)", word)
+                        continue
+                    kept_tr.add(key)
                 exs.append({"t": text, "tr": tr, "s": "w"})
                 if cut:
                     skips.add("example text cut to its first line (romaji and English lines dropped)", word)
@@ -798,6 +846,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     blocker = dl.Blocker(cfg)
     share = (cfg.get("examples") or {}).get("sensitive_share", 0.5)
     hw_drop = [re.compile(p) for p in flt.get("headword_drop", [])]
+    dedupe_tr = bool((cfg.get("examples") or {}).get("dedupe_by_translation"))
     no_forms = set(flt.get("no_forms_pos", []))
     hform = flt.get("headword_form")
     tf = TargetFold(cfg) if flt.get("target_fold") else None
@@ -1066,7 +1115,20 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             e["rel"] = rel
         # Examples: at most max_examples_per_entry across the senses.
         left = flt["max_examples_per_entry"]
+        seen_tr: set[str] = set()
         for s in e["s"]:
+            if dedupe_tr and "ex" in s:
+                # Homograph records merged into one entry: the same rule across them.
+                kept = []
+                for x in s["ex"]:
+                    k = translation_key(x["tr"])
+                    if k in seen_tr:
+                        skips.add("example dropped: same translation as a kept example "
+                                  "(examples.dedupe_by_translation)", e["h"])
+                        continue
+                    seen_tr.add(k)
+                    kept.append(x)
+                s["ex"] = kept
             if "ex" in s:
                 s["ex"] = s["ex"][:left]
                 left -= len(s["ex"])

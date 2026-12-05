@@ -1,0 +1,168 @@
+# The Esperanto dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:` as
+# false). Tool data only: the app does not read it; it reads the pack the tools
+# build from it.
+schema: 1
+language: "eo"
+name: "Esperanto"
+# Esperanto's only script in assets/languages.yaml is `latin`; the headwords are
+# written in it (the letters ĉ ĝ ĥ ĵ ŝ ŭ are LATIN letters). No other-script
+# spelling exists in the source, so `filters.script_forms` is not used.
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Esperanto"
+    url: "https://kaikki.org/dictionary/Esperanto/kaikki.org-dictionary-Esperanto.jsonl"
+    lang_code: "eo"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Esperanto"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "epo"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept. Proper nouns (`name`), `prefix`, `suffix`, `interfix`,
+  # `character`, `punct` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # Sense tags are lowercase (the converter lowercases the source's). `proscribed`
+  # drops the words the Fundamento forbids. `abbreviation` is NOT dropped: the
+  # abbreviation senses are redirects and short everyday glosses.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # Form tags are matched exactly as the source writes them. `table-tags` and
+  # `inflection-template` (with the junk form text `no-table-tags`, `eo-conj`) are
+  # the table markers; `canonical` is the letter-case row. Redirect rows (the
+  # H-system and X-system spellings, `alt-of` senses) never pass this list.
+  drop_form_tags: ["obsolete", "archaic", "rare", "misspelling", "no-table-tags",
+                   "table-tags", "inflection-template", "canonical", "romanization"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  # The widest source table has 69 rows (a full verb); every row is a real,
+  # regular form (the participle and noun-from-verb rows are productive but
+  # correct), so the cap is only a ceiling.
+  max_forms: 80
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Matching is on lower-cased words and, because `search.strip_marks` is false
+  # (ĉ ĝ ĥ ĵ ŝ ŭ are letters), the accents are KEPT: every block word, pattern
+  # and phrase below is written with the real letters. Only words that are sure.
+  # Left alone on purpose because they have an everyday sense or are not sure:
+  # sekso (sex and gender), pugo (bare buttock word; only the touching phrase is blocked), postaĵo, mamulo and mamnutri (mammal, breastfeed; only mamo, breast, is blocked), kaco (vulgar
+  # penis? not sure), fiki, pisi (pee), feko and fekoj (faeces), fuŝi (botch),
+  # perforto and perforti (force, violence; also rape), cigano (Gypsy, offensive
+  # to some, everyday for others), bastardo, putino is blocked as a word, not as a
+  # stem (Putin is a name), seks- is not blocked as a stem (Ŝekspiro is Shakespeare), pendigi alone (hang a picture; pendumi, to hang a person, is blocked), droni alone (to drown
+  # by accident), pojno and manartiko alone (wrist), mortis pro trodozo (drug overdose, not in the owner list), bruligi (burn).
+  max_digits: 4
+  block_words:
+      ["seksa", "seksaj", "seksan", "seksajn", "peniso", "penisoj", "penison",
+       "vagino", "vaginoj", "vaginon", "klitoro", "klitoroj", "vulvo", "vulvoj", "testikoj",
+       "testikojn", "koito", "koiti", "koitas", "koitis", "koitado", "orgasmo", "orgasmoj", "erekcio",
+       "ejakulo", "ejakuli", "masturbo", "masturbi", "masturbado", "onanio", "onani", "onanado",
+       "pornografio", "pornografia", "pornografiaj", "pornofilmo", "kondomo", "kondomoj",
+       "kondomon", "kondomojn", "prezervativo", "prezervativoj", "prezervativon", "prezervativojn",
+       "putino", "putinoj", "putinon", "putinojn", "prostituo", "prostituoj", "prostituito",
+       "prostituisto", "bordelo", "bordeloj", "bordelon", "merdo", "merdoj", "merdon", "merda", "merdaj",
+       "merdan", "negro", "negroj", "negron", "negrojn", "judaĉo", "judaĉoj", "memmortigo", "memmortigi",
+       "memmortigis", "memmortigas", "memmortigo", "memmortigon", "sinmortigo", "sinmortigi",
+       "sinmortigis", "sinmortigas", "suicido", "suicidoj", "suicidon", "suicida", "suicidi",
+       "mamo", "mamoj", "mamon", "mamojn", "seksumi", "seksumas", "seksumis", "seksumado", "seksumo", "tatoeba"]
+  block_patterns:
+      ["^seksum", "^seksa", "^seksual", "^seksperfort", "^sekskun", "^seksall", "^erotik", "^testik", "^penis", "^vagin", "^klitor",
+       "^vulv", "^orgasm", "^ejakul", "^masturb", "^onani", "^pornograf", "^pornofil", "^pornog",
+       "^kondom", "^prezervativ", "^prostitu", "^bordel", "^merd", "^suicid", "^memmortig",
+       "^sinmortig", "^pendum", "^vejnotranĉ", "^tatoeba"]
+  # Self-harm phrases whose words are all ordinary: kill, hang, drown, shoot or
+  # set fire to oneself (the reflexive pronouns min vin sin nin, before or after
+  # the verb), and cutting the wrists. Written with the real letters (accents kept).
+  block_phrases:
+      ["\\b(?:min|vin|sin|nin)\\b (?:\\w+ ){0,2}(?:mortig|pendig|pendum|dronig|ŝot|ekbrul|ekflam)\\w*",
+       "\\b(?:mortig|pendig|pendum|dronig|ŝot|ekbrul|ekflam)\\w* (?:\\w+ ){0,2}(?:min|vin|sin|nin)\\b",
+       "\\b(?:mortigis|mortigas|mortigos|mortigi|mortigu|mortigus) (?:\\w+ ){0,2}mem\\b",
+       "\\b(?:tranĉis|tranĉas|tranĉos|tranĉi|tranĉu|tranĉus|tranĉante)\\b (?:\\w+ ){0,3}(?:pojn|manartik)",
+       "\\b(?:pojn|manartik)\\w* (?:\\w+ ){0,3}(?:tranĉis|tranĉas|tranĉos|tranĉi)\\b",
+       "\\bpreni (?:\\w+ ){0,2}(?:sian|mian|vian|nian) vivon\\b",
+       "\\b(?:prenis|prenas|prenos) (?:\\w+ ){0,2}(?:sian|mian|vian|nian) vivon\\b",
+       "\\btranĉ\\w* (?:\\w+ ){0,2}sin\\b",
+       "\\btuŝ\\w* (?:\\w+ ){0,2}pugon\\b",
+       "\\bsin (?:\\w+ ){0,2}(?:pafi|pafis|pafas|pafos)\\b",
+       "\\b(?:pafi|pafis|pafas|pafos|pafu)\\b (?:\\w+ ){0,1}(?:min|vin|sin|nin)\\b"]
+  link_tlds: ["org", "net", "eu"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# IPA: tools/transcribe.py has no Esperanto engine (`transcribe('...', 'eo')` raises
+# KeyError) and decks/eo has no phonetics file, so there is no IPA (reported). The
+# headword is Latin, so it is its own reading.
+engines:
+  reading: false
+  variety: "Esperanto as written in Wiktionary; no IPA is shipped (tools/transcribe.py has no Esperanto engine and decks/eo has no phonetic rules)"
+checks:
+  - {query: "hundo", id: "hundo#noun", via: "h"}
+  - {query: "ĉevalo", id: "ĉevalo#noun", via: "h"}
+  - {query: "ŝuo", id: "ŝuo#noun", via: "h"}
+  - {query: "aŭto", id: "aŭto#noun", via: "h"}
+  - {query: "ĝardeno", id: "ĝardeno#noun", via: "h"}
+  - {query: "ĥoro", id: "ĥoro#noun", via: "h"}
+  - {query: "ĵurnalo", id: "ĵurnalo#noun", via: "h"}
+  - {query: "parolis", id: "paroli#verb", via: "f"}
+  - {query: "hundojn", id: "hundo#noun", via: "f"}
+  - {query: "cxevalo", id: "ĉevalo#noun", via: "f"}
+  - {query: "horse", id: "ĉevalo#noun", via: "g"}
+collation:
+  # The 28 letters of the Esperanto alphabet, NFC (ĉ ĝ ĥ ĵ ŝ ŭ are their own
+  # letters). q w x y are not Esperanto letters: the handful of headwords that
+  # start with them (loanwords, 10 in the extract) land on `#`.
+  alphabet: ["a", "b", "c", "ĉ", "d", "e", "f", "g", "ĝ", "h", "ĥ", "i", "j", "ĵ",
+             "k", "l", "m", "n", "o", "p", "r", "s", "ŝ", "t", "u", "ŭ", "v", "z"]
+search:
+  # The circumflex and breve ARE letters (ĉ is not c), so marks are kept. The
+  # x-system (cx) and h-system (ch) typing is not folded: see the report.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
