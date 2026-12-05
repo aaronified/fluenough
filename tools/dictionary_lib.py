@@ -212,11 +212,28 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
         pats = flt.get(key, [])
         need(isinstance(pats, list) and all(isinstance(x, str) for x in pats),
              f"filters.{key} must be a list of regular expressions")
-        for pat in pats:
+        for i, pat in enumerate(pats):
             try:
                 re.compile(pat)
             except re.error as e:
-                raise ConfigError(f"{where}: filters.{key} {pat!r}: {e}") from e
+                raise ConfigError(f"{where}: filters.{key}[{i}] {pat!r}: {e}") from e
+    gsub = flt.get("gloss_sub")
+    if gsub is not None:
+        need(isinstance(gsub, list), "filters.gloss_sub must be a list")
+        for i, item in enumerate(gsub):
+            need(isinstance(item, dict) and isinstance(item.get("pattern"), str)
+                 and isinstance(item.get("repl"), str),
+                 f"filters.gloss_sub[{i}] must be {{pattern: <regular expression>, repl: <text>}}")
+            try:
+                re.compile(item["pattern"])
+            except re.error as e:
+                raise ConfigError(f"{where}: filters.gloss_sub[{i}] {item['pattern']!r}: {e}") from e
+    need(isinstance(flt.get("target_hyphen", False), bool), "filters.target_hyphen must be true or false")
+    fdm = flt.get("forms_dedupe_marks", False)
+    need(isinstance(fdm, bool) or (isinstance(fdm, list) and fdm and all(
+        isinstance(x, str) and len(x) == 1 and unicodedata.combining(x) for x in fdm)),
+         "filters.forms_dedupe_marks must be true, false or a list of single combining marks "
+         "(like [\"\u0301\"])")
     need(isinstance(flt.get("no_forms_pos", []), list)
          and all(isinstance(x, str) for x in flt.get("no_forms_pos", [])),
          "filters.no_forms_pos must be a list of part-of-speech codes")

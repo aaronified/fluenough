@@ -1,8 +1,25 @@
 # Dictionary: Japanese (`ja`)
 
-Source of truth: this wiki page. Build notes of the Japanese dictionary pack, first built 2026-12-04 and **rebuilt twice on 2026-12-05** with main's tools (`python3 tools/dictionary_run.py ja`): the second rebuild uses the merged tool fixes #1940 and #1944. Config only: [tools/dictionary_langs/ja.yaml](https://github.com/aaronified/fluenough/blob/dict/batch5-config/tools/dictionary_langs/ja.yaml), branch `dict/batch5-config` (the config of `dict/ja-config4` plus three checks for the mixed headwords); pack on branch `dict/batch5-pack` (with Chinese; no pull request opened yet). Earlier builds: `dict/ja-config3` and `dict/ja-pack3`, `dict/ja-config` and `dict/ja-pack`. Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
+Source of truth: this wiki page. Build notes of the Japanese dictionary pack, first built 2026-12-04 and **rebuilt twice on 2026-12-05** with main's tools (`python3 tools/dictionary_run.py ja`): the second rebuild uses the merged tool fixes #1940 and #1944. Config only: [tools/dictionary_langs/ja.yaml](https://github.com/aaronified/fluenough/blob/dict/batch6-config/tools/dictionary_langs/ja.yaml), branch `dict/batch6-config` (batch 5's config on main, #1945, plus the wider label filter below); pack on branch `dict/batch5-pack` (with Chinese; no pull request opened yet). Earlier builds: `dict/ja-config3` and `dict/ja-pack3`, `dict/ja-config` and `dict/ja-pack`. Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
 
 **Status: Sourced: Wiktionary.** No native review (owner, 2026-12-04: the pack is Wiktionary content and needs no check). **No Tatoeba**: a Japanese sentence has no spaces, so its words cannot be linked to entries (see Examples); the only examples are Wiktionary's own. The reading field, the IPA of kanji words and the kana search are in.
+
+## What changed, and the current numbers (batch 6, 2026-12-05)
+
+**Current numbers (these supersede the older tables below):** entries **75,643**, senses 103,275, forms rows 600,497 on 43,365 entries, search keys 562,102, gloss words 39,234, reading `rd` 55,430, IPA and narrow form 75,430 (213 without), examples 11,549 on 8,448 entries (Wiktionary's own), pack 11,151,724 bytes in 95 files (largest 727,518, the gloss index). Parts of speech: noun 55,750, verb 12,231, adj 3,642, adv 1,715, phrase 690, intj 505, pron 220, proverb 206, `clf` 184, part 144, conj 133, num 133, det 89, postp 1. Same extract (2026-10-30), main's tools including #1949.
+
+**What changed since the first rebuild**
+
+* Batch 7 review fixes (section below): censored obscene headwords, description-sequence headwords, explicit glosses, obsolete-labelled pointer glosses, the English placeholder example translation, `[[...]]` in etymologies.
+* **Batch 6: the label filter is wider.** The pointer-style gloss pattern (`kanji: (label) ...`) is now `(?i)^[^:]+: \((?:[a-z ,]*\b)?(?:obsolete|archaic|offensive|derogatory|dated|historical|vulgar|slur)\b`: case-insensitive (so a capitalised word such as LGBTQ or Classical Japanese may precede the label), no length cap on the pointer part (the first version allowed 12 characters), and `vulgar` and `slur` added. Result: **4 entries** removed (かち and アメこう, historical; 思ほゆ and 見ゆ, Classical Japanese, archaic; every sense of each was labelled) and **5 more senses** from kept entries: おかま (two senses, "(slang, LGBTQ, often offensive)": "a gay man; a faggot" and "a trans woman; a tranny"), はこせこ ("(historical)" wallet), 出る ("(vulgar, specifically of semen)": "to exit the penis during ejaculation") and 金玉 ("(slang, mildly vulgar)": testicles). All 9 were read; nothing ordinary is lost. Entries 75,647 to 75,643, senses 103,286 to 103,275.
+* No script problem in this pack: it was built and validated with **Python 3.12** (Unicode 15.0, as CI) and a scan of every field finds no character unassigned in Unicode 15.0 (the Chinese pack had CJK Extension I characters; Japanese has none, including the kana additions of 15.0 and 15.1). The whole `dictionaries/` tree validates with the CI command `python3.12 tools/dictionary_validate.py --all dictionaries --index skip`.
+
+**Known limits (ja)**
+
+* Labels are read only in pointer-style glosses (`kanji: (label) ...`) and in the sense tags; a label written another way stays. 'rare' written inline (20 senses) is not in the list and stays on purpose.
+* Anatomical words (penis, vagina, testicle, anus, semen) stay (ordinary dictionary words; owner may override); おっぱい keeps "breasts".
+* A homograph has one reading; no pitch accent; no Tatoeba; Wiktionary examples only; the Han order is radical-stroke, not by reading.
+* `examples.dedupe_by_translation` is not set: short translations such as "Yes." repeat across different sentences.
 
 ## Review fixes (batch 7, 2026-12-05)
 
