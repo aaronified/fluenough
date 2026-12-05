@@ -1,6 +1,6 @@
 # Spot check: Mandarin Chinese dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 131190. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 131181. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. 㨃 (char)
 Source page: https://en.wiktionary.org/wiki/㨃#Chinese
@@ -26,220 +26,208 @@ Forms (1): 不足爲奇 (Traditional-Chinese)
 Source page: https://en.wiktionary.org/wiki/二氧化铅#Chinese
 1. lead dioxide; lead(IV) oxide (chemistry, inorganic-chemistry, natural-sciences, physical-sciences)
 
-## 5. 倾家荡产 (phrase)
-Source page: https://en.wiktionary.org/wiki/倾家荡产#Chinese
-1. to exhaust all of a family's financial resources; to break the bank; to bring a family to ruin (idiomatic)
-Forms (1): 傾家盪產 (Traditional-Chinese)
+## 5. 倾巢 (verb)
+Source page: https://en.wiktionary.org/wiki/倾巢#Chinese
+1. to turn out in full force; to come out in full strength (of an enemy, bandit, etc.)
 
-## 6. 催眠术 (noun)
-Source page: https://en.wiktionary.org/wiki/催眠术#Chinese
-1. hypnotism
-2. hypnosis
+## 6. 催眠药 (noun)
+Source page: https://en.wiktionary.org/wiki/催眠药#Chinese
+1. sleeping pill (medicine, pharmacology, sciences)
 
-## 7. 出栏 (verb)
-Source page: https://en.wiktionary.org/wiki/出栏#Chinese
-1. to become full-grown and ready for slaughter (of livestock) (verb-object)
-2. to remove dung, grass and soil (from a pigsty, sheepfold, etc.) and reuse as fertilizer (dialectal, intransitive, verb-object)
+## 7. 出格 (noun)
+Source page: https://en.wiktionary.org/wiki/出格#Chinese
+1. elative; elative case (elative, intransitive)
 
-## 8. 加害 (verb)
-Source page: https://en.wiktionary.org/wiki/加害#Chinese
-1. to do harm (to someone); to injure; to frame (someone)
+## 8. 加密 (verb)
+Source page: https://en.wiktionary.org/wiki/加密#Chinese
+1. to encrypt (verb-object, computing, engineering, mathematics, natural-sciences, physical-sciences, sciences)
+   - 加密技術 / encryption technology
+   - 加密技术 / encryption technology
+2. to increase frequency (verb-object)
 
-## 9. 原恒星 (noun)
-Source page: https://en.wiktionary.org/wiki/原恒星#Chinese
-1. protostar (astronomy, natural-sciences)
+## 9. 原情 (verb)
+Source page: https://en.wiktionary.org/wiki/原情#Chinese
+1. to plead; to sue; to petition
 
-## 10. 厦语 (noun)
-Source page: https://en.wiktionary.org/wiki/厦语#Chinese
+## 10. 厦门话 (noun)
+Source page: https://en.wiktionary.org/wiki/厦门话#Chinese
 1. the Amoy dialect of Hokkien Chinese
-   - 廈語電影 / movies in Amoy Hokkien
-   - 厦语电影 / movies in Amoy Hokkien
-Forms (2): 廈門 (); 厦门 ()
 
-## 11. 参议院 (noun)
-Source page: https://en.wiktionary.org/wiki/参议院#Chinese
-1. upper house; upper chamber; senate
-Forms (1): 参院 (abbreviation alternative)
+## 11. 参访 (verb)
+Source page: https://en.wiktionary.org/wiki/参访#Chinese
+1. to visit (a physical location); to call on (formal)
+2. to seek; to search for; to pursue (literary)
 
-## 12. 哀求 (verb)
-Source page: https://en.wiktionary.org/wiki/哀求#Chinese
-1. to implore; to entreat
+## 12. 哀痛 (adj)
+Source page: https://en.wiktionary.org/wiki/哀痛#Chinese
+1. sad; grieved
 
-## 13. 喜帖 (noun)
-Source page: https://en.wiktionary.org/wiki/喜帖#Chinese
-1. wedding invitation (card) (Classifier: 張／张; 份; 封)
-Forms (1): 囍帖 (alternative)
+## 13. 喜庆 (verb)
+Source page: https://en.wiktionary.org/wiki/喜庆#Chinese
+1. to celebrate (to acknowledge an event with a social gathering or enjoyable activity)
 
-## 14. 大槭树 (noun)
-Source page: https://en.wiktionary.org/wiki/大槭树#Chinese
-1. sycamore maple
+## 14. 大模大样 (phrase)
+Source page: https://en.wiktionary.org/wiki/大模大样#Chinese
+1. natural and unhurried (idiomatic)
+2. arrogant (idiomatic)
 
-## 15. 安插 (verb)
-Source page: https://en.wiktionary.org/wiki/安插#Chinese
-1. to insert (an episode, etc.) into a story, etc.; to put in; to interpose
+## 15. 安替比林 (noun)
+Source page: https://en.wiktionary.org/wiki/安替比林#Chinese
+1. antipyrine
 
-## 16. 应变 (verb)
-Source page: https://en.wiktionary.org/wiki/应变#Chinese
-1. to meet an emergency or contingency
+## 16. 应召 (verb)
+Source page: https://en.wiktionary.org/wiki/应召#Chinese
+1. to respond to a call; to respond to an invitation
 
-## 17. 归根结底 (phrase)
-Source page: https://en.wiktionary.org/wiki/归根结底#Chinese
-1. all in all; ultimately it comes down to (idiomatic)
-Forms (2): 歸根結柢 (Traditional-Chinese alternative); 歸根結蒂 (Traditional-Chinese alternative)
+## 17. 归档 (verb)
+Source page: https://en.wiktionary.org/wiki/归档#Chinese
+1. to keep on file; to archive
 
-## 18. 慃 (char)
-Source page: https://en.wiktionary.org/wiki/慃#Chinese
-1. only used in 慃𢞡 (“perverse (behavior); disagreeable (character)”)
-Forms (2): 傟 (alternative); 𠃽 (alternative)
+## 18. 慈乌 (noun)
+Source page: https://en.wiktionary.org/wiki/慈乌#Chinese
+1. A type of crows in which the offspring feeds the parents when they become old. (literary)
+Forms (1): 慈鸟 (alternative literary name)
 
-## 19. 截稿 (verb)
-Source page: https://en.wiktionary.org/wiki/截稿#Chinese
-1. to stop accepting contributions or manuscripts (at a certain time)
+## 19. 截至 (verb)
+Source page: https://en.wiktionary.org/wiki/截至#Chinese
+1. to be no later than; up to (a specified time); by
+   - 截至今年 / up to this year
 
-## 20. 打花 (verb)
-Source page: https://en.wiktionary.org/wiki/打花#Chinese
-1. to mate (of snakes) (Liuzhou, Mandarin)
+## 20. 打药 (noun)
+Source page: https://en.wiktionary.org/wiki/打药#Chinese
+1. laxative
+2. medicine used to treat internal injuries (Mandarin, Wuhan)
 
-## 21. 日程表 (noun)
-Source page: https://en.wiktionary.org/wiki/日程表#Chinese
-1. daily schedule
+## 21. 日经 (adj)
+Source page: https://en.wiktionary.org/wiki/日经#Chinese
+1. which comes up frequently (more frequent than 月經／月经) (attributive, neologism, slang)
+   - 日經問題 / question that comes up frequently
+   - 日经问题 / question that comes up frequently
 
-## 22. 时间序列 (noun)
-Source page: https://en.wiktionary.org/wiki/时间序列#Chinese
-1. time series (mathematics, sciences, statistics)
+## 22. 时间旅行 (noun)
+Source page: https://en.wiktionary.org/wiki/时间旅行#Chinese
+1. time travel (literature, media, publishing, science-fiction)
 
-## 23. 服食 (verb)
-Source page: https://en.wiktionary.org/wiki/服食#Chinese
-1. to take (medication, vitamins, etc.)
-   - 服食這藥也有增強免疫力的作用。 / Taking this drug also has the effect of strengthening immunity.
-   - 服食这药也有增强免疫力的作用。 / Taking this drug also has the effect of strengthening immunity.
-2. to take an elixir (especially by Daoists as a health regimen) (literary)
+## 23. 朏 (char)
+Source page: https://en.wiktionary.org/wiki/朏#Chinese
+1. light of crescent moon
+2. third day of a lunar month
+3. to rise
+4. to approach daybreak
 
-## 24. 来电 (verb)
-Source page: https://en.wiktionary.org/wiki/来电#Chinese
-1. to telephone; to call (countable, verb-object)
-2. to send a telegram here (countable, verb-object)
-3. to restore power supply (after a blackout); to come back (of electricity after an outage) (countable, verb-object)
-4. to have instant chemistry with; to be attracted to (colloquial, countable, figuratively, verb-object)
-   - 他們倆不來電。 / They are not attracted by each other.
-   - 他们俩不来电。 / They are not attracted by each other.
+## 24. 来的 (verb)
+Source page: https://en.wiktionary.org/wiki/来的#Chinese
+1. to be at; to be in; to exist
 
-## 25. 枢 (char)
-Source page: https://en.wiktionary.org/wiki/枢#Chinese
-1. door hinge
-2. pivot
-3. center of power
+## 25. 枢密院 (noun)
+Source page: https://en.wiktionary.org/wiki/枢密院#Chinese
+1. Bureau of Military Affairs (in imperial China) (historical)
+2. privy council (in many countries)
 
-## 26. 植入 (verb)
-Source page: https://en.wiktionary.org/wiki/植入#Chinese
-1. to implant (medicine, sciences)
-2. to place; to insert
-   - 植入後門 / to place a backdoor
-   - 植入后门 / to place a backdoor
+## 26. 植化素 (noun)
+Source page: https://en.wiktionary.org/wiki/植化素#Chinese
+1. phytochemical (chemistry, natural-sciences, physical-sciences)
 
-## 27. 武林 (noun)
-Source page: https://en.wiktionary.org/wiki/武林#Chinese
-1. community of martial artists
-   - 武林高手 / kung fu master
+## 27. 武火 (noun)
+Source page: https://en.wiktionary.org/wiki/武火#Chinese
+1. high heat
 
-## 28. 注册 (verb)
-Source page: https://en.wiktionary.org/wiki/注册#Chinese
-1. to register; to check in; to sign up; to enroll
-   - 假冒註冊商標罪 / crime of counterfeiting a registered trademark
-   - 假冒注册商标罪 / crime of counterfeiting a registered trademark
-Forms (1): 注冊 (Traditional-Chinese)
+## 28. 注册机 (noun)
+Source page: https://en.wiktionary.org/wiki/注册机#Chinese
+1. keygen (computing, engineering, mathematics, natural-sciences, physical-sciences, sciences)
 
-## 29. 浩室音乐 (noun)
-Source page: https://en.wiktionary.org/wiki/浩室音乐#Chinese
-1. house music
+## 29. 浩浩 (adj)
+Source page: https://en.wiktionary.org/wiki/浩浩#Chinese
+1. vast, expansive, boundless
+2. vast; extensive
 
-## 30. 消旋酶 (noun)
-Source page: https://en.wiktionary.org/wiki/消旋酶#Chinese
-1. racemase (biochemistry, biology, chemistry, microbiology, natural-sciences, physical-sciences)
+## 30. 消极 (adj)
+Source page: https://en.wiktionary.org/wiki/消极#Chinese
+1. negative; bad
+2. passive; depressed; downcast; dejected
 
-## 31. 白凤菜 (noun)
-Source page: https://en.wiktionary.org/wiki/白凤菜#Chinese
-1. Gynura formosana
+## 31. 白刃 (noun)
+Source page: https://en.wiktionary.org/wiki/白刃#Chinese
+1. sharp sword; naked sword (literally, literary)
+2. person with a sword (literary)
+3. war; invasion (literary, metonymically)
 
-## 32. 白河 (noun)
-Source page: https://en.wiktionary.org/wiki/白河#Chinese
-1. Milky Way (literary)
+## 32. 白洞 (noun)
+Source page: https://en.wiktionary.org/wiki/白洞#Chinese
+1. white hole (astronomy, natural-sciences)
 
-## 33. 盛誉 (noun)
-Source page: https://en.wiktionary.org/wiki/盛誉#Chinese
-1. great fame; excellent reputation
+## 33. 盛饭 (verb)
+Source page: https://en.wiktionary.org/wiki/盛饭#Chinese
+1. to fill (a bowl) with rice (verb-object)
 
-## 34. 秀色 (noun)
-Source page: https://en.wiktionary.org/wiki/秀色#Chinese
-1. beautiful scenery
-2. beauty; beautiful facial features
-3. cannibalism
+## 34. 秀逸 (adj)
+Source page: https://en.wiktionary.org/wiki/秀逸#Chinese
+1. elegant; graceful; pretty
 
-## 35. 简字 (noun)
-Source page: https://en.wiktionary.org/wiki/简字#Chinese
-1. simplified Chinese character
-2. a system of simplified phonetic symbols created by Lao Naixuan (勞乃宣) in the late Qing
+## 35. 简帛书 (noun)
+Source page: https://en.wiktionary.org/wiki/简帛书#Chinese
+1. bamboo and wooden slips and silk manuscripts (historiography, history, human-sciences, sciences)
 
-## 36. 经历 (noun)
-Source page: https://en.wiktionary.org/wiki/经历#Chinese
-1. experience; one's past experience (Classifier: 段)
-   - 一段激動人心的經歷 / an exhilarating experience
-   - 一段激动人心的经历 / an exhilarating experience
+## 36. 经变 (noun)
+Source page: https://en.wiktionary.org/wiki/经变#Chinese
+1. pictorial representation of Buddhist narratives; sutra painting (Buddhism, lifestyle, religion)
 
-## 37. 缀辑 (verb)
-Source page: https://en.wiktionary.org/wiki/缀辑#Chinese
-1. to edit, to compile
-Forms (1): 綴緝 (Traditional-Chinese alternative)
+## 37. 缂 (char)
+Source page: https://en.wiktionary.org/wiki/缂#Chinese
+1. woof of a woven item
 
-## 38. 耍公子 (noun)
-Source page: https://en.wiktionary.org/wiki/耍公子#Chinese
-1. loafer; wastrel (Sichuanese)
+## 38. 耍单 (verb)
+Source page: https://en.wiktionary.org/wiki/耍单#Chinese
+1. to wear little on a cold day; to dress skimpily even though it is cold outside to look cute (dialectal)
+2. to be single; to be without a partner (dialectal)
 
-## 39. 肃反 (verb)
-Source page: https://en.wiktionary.org/wiki/肃反#Chinese
-1. to eliminate counterrevolutionaries; to purge counterrevolutionary elements (communism, government, human-sciences, ideology, philosophy, politics, sciences)
+## 39. 肃清 (verb)
+Source page: https://en.wiktionary.org/wiki/肃清#Chinese
+1. to eliminate; to mop up
+2. to purge (government, politics)
+Forms (1): 肅淸 (Traditional-Chinese)
 
-## 40. 荒远 (adj)
-Source page: https://en.wiktionary.org/wiki/荒远#Chinese
-1. distant; remote; faraway (literary)
+## 40. 荒野 (noun)
+Source page: https://en.wiktionary.org/wiki/荒野#Chinese
+1. wilderness
 
-## 41. 读博 (verb)
-Source page: https://en.wiktionary.org/wiki/读博#Chinese
-1. to study for a doctoral degree; to do a PhD (colloquial)
+## 41. 读后感 (noun)
+Source page: https://en.wiktionary.org/wiki/读后感#Chinese
+1. personal impression of a book
+2. book report
 
-## 42. 貌似 (verb)
-Source page: https://en.wiktionary.org/wiki/貌似#Chinese
-1. to appear to be; to seem as if
+## 42. 貌相 (noun)
+Source page: https://en.wiktionary.org/wiki/貌相#Chinese
+1. appearance (of a person); looks
 
-## 43. 贬值 (verb)
-Source page: https://en.wiktionary.org/wiki/贬值#Chinese
-1. to devalue; to depreciate
+## 43. 贬抑 (verb)
+Source page: https://en.wiktionary.org/wiki/贬抑#Chinese
+1. to belittle; to disparage; to demean (literary)
 
-## 44. 辟雍 (noun)
-Source page: https://en.wiktionary.org/wiki/辟雍#Chinese
-1. royal academy of the Zhou dynasty (historical, literary)
-Forms (3): 辟雝 (alternative); 廦廱 (alternative); 璧廱 (alternative)
+## 44. 辣丝丝 (adj)
+Source page: https://en.wiktionary.org/wiki/辣丝丝#Chinese
+1. slightly hot (spicy)
 
-## 45. 过时 (adj)
-Source page: https://en.wiktionary.org/wiki/过时#Chinese
-1. outmoded; old-fashioned; out-of-date
+## 45. 过望 (verb)
+Source page: https://en.wiktionary.org/wiki/过望#Chinese
+1. to go beyond one's expectations
 
-## 46. 遮护 (verb)
-Source page: https://en.wiktionary.org/wiki/遮护#Chinese
-1. to cover and protect; to shield
+## 46. 遮挡 (noun)
+Source page: https://en.wiktionary.org/wiki/遮挡#Chinese
+1. shelter; cover
 
-## 47. 邮票研究 (noun)
-Source page: https://en.wiktionary.org/wiki/邮票研究#Chinese
-1. philately (study of postage stamps)
+## 47. 邮简 (noun)
+Source page: https://en.wiktionary.org/wiki/邮简#Chinese
+1. letter sheet
 
-## 48. 银货两讫 (phrase)
-Source page: https://en.wiktionary.org/wiki/银货两讫#Chinese
-1. the payment received and the goods delivered (idiomatic)
+## 48. 银针粉 (noun)
+Source page: https://en.wiktionary.org/wiki/银针粉#Chinese
+1. silver needle noodles (Hong-Kong)
 
-## 49. 魂不守舍 (phrase)
-Source page: https://en.wiktionary.org/wiki/魂不守舍#Chinese
-1. to be inattentive; to have lost one's concentration (idiomatic)
+## 49. 魂不附体 (phrase)
+Source page: https://en.wiktionary.org/wiki/魂不附体#Chinese
+1. to be so scared or shocked that one practically leaps out of one's skin (idiomatic)
 
-## 50. 𱎼 (char)
-Source page: https://en.wiktionary.org/wiki/𱎼#Chinese
-1. only used in 𱎼家 (Gějiā)
+## 50. 𱘭 (char)
+Source page: https://en.wiktionary.org/wiki/𱘭#Chinese
+1. Used in place names.

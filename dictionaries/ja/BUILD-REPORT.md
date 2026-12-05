@@ -12,47 +12,47 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | Step | Wall time | Peak memory |
 |---|---|---|
 | fetch (streams the dump) | 24.4 s | 27.2 MB |
-| convert | 19.0 s | 614.5 MB |
-| normalise | 6.4 s | 593.1 MB |
-| validate entries | 2.5 s | 27.5 MB |
-| build | 15.6 s | 705.3 MB |
+| convert | 19.5 s | 597.2 MB |
+| normalise | 6.9 s | 592.6 MB |
+| validate entries | 2.4 s | 27.6 MB |
+| build | 16.5 s | 706.1 MB |
 
 ## Counts
 
-* Entries: 75647; forms rows: 600563; search keys: 562155; English gloss words: 39235.
-* From the converter: {'records_read': 86156, 'entries': 75647, 'form_rows_added_from_form_records': 2568, 'form_records_already_in_table': 1399, 'form_records_unresolved': 1306, 'senses_bare_form_pointer': 36}
+* Entries: 75643; forms rows: 600497; search keys: 562102; English gloss words: 39234.
+* From the converter: {'records_read': 86156, 'entries': 75643, 'form_rows_added_from_form_records': 2568, 'form_records_already_in_table': 1399, 'form_records_unresolved': 1306, 'senses_bare_form_pointer': 36}
 
 ## Size
 
-* Pack: 11153862 bytes in 95 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 727903}.
-* By part (bytes): {'e': 7809131, 'i': 2585706, 'NOTICE.md': 1737, 'manifest.json': 29055, 'g': 727903, 'LICENSE.txt': 330}.
+* Pack: 11151724 bytes in 95 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 727518}.
+* By part (bytes): {'e': 7807773, 'i': 2585221, 'NOTICE.md': 1737, 'manifest.json': 29145, 'g': 727518, 'LICENSE.txt': 330}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 75647 | 100.0% |
-| `p` | 75647 | 100.0% |
-| `s` | 75647 | 100.0% |
+| `h` | 75643 | 100.0% |
+| `p` | 75643 | 100.0% |
+| `s` | 75643 | 100.0% |
 | `g` | 16 | 0.0% |
-| `ipa` | 75434 | 99.7% |
-| `ph` | 75434 | 99.7% |
-| `rd` | 55432 | 73.3% |
-| `fm` | 43367 | 57.3% |
-| `ety` | 34644 | 45.8% |
-| `rel` | 5341 | 7.1% |
-| senses with an example | 10189 of 103286 | 9.9% |
-| senses with tags | 37375 of 103286 | 36.2% |
-| senses with synonyms | 11968 of 103286 | 11.6% |
+| `ipa` | 75430 | 99.7% |
+| `ph` | 75430 | 99.7% |
+| `rd` | 55430 | 73.3% |
+| `fm` | 43365 | 57.3% |
+| `ety` | 34641 | 45.8% |
+| `rel` | 5340 | 7.1% |
+| senses with an example | 10189 of 103275 | 9.9% |
+| senses with tags | 37370 of 103275 | 36.2% |
+| senses with synonyms | 11967 of 103275 | 11.6% |
 | entries with any example (sense or Tatoeba) | 8448 | 11.2% |
 
-Links to words the pack lacks, dropped: 19474.
+Links to words the pack lacks, dropped: 19469.
 
 ## Skipped by the converter, by reason
 
-* 408858: form dropped: not in the language's script (e.g. itai, no-table-tags, l, itakaro, itaku)
+* 408818: form dropped: not in the language's script (e.g. itai, no-table-tags, l, itakaro, itaku)
 * 3421: form dropped: the source marked it with an error- tag (e.g. 合う, 合われました, 合われませんでした, 合わせました, 合わせませんでした)
-* 2213: record dropped: no usable sense (e.g. 馬, 月, 月, 愛, 青)
+* 2217: record dropped: no usable sense (e.g. 馬, 月, 月, 愛, 青)
 * 1417: sense dropped: tagged archaic (e.g. 月, 月, 月, 愛, 青)
 * 1306: form not kept: its base word is not an entry (e.g. 車 -> 車海老, 車 -> 車懸, 車 -> 手車, 月 -> 月囲い, あい -> 合い服)
 * 682: sense dropped: tagged obsolete (e.g. 痛い, 馬, 車, 月, あれ)
@@ -61,7 +61,7 @@ Links to words the pack lacks, dropped: 19474.
 * 262: sense dropped: no gloss (e.g. 東, 伴, 促, 俣, 俤)
 * 252: sense dropped: tagged derogatory (e.g. あれ, 俺, 夷, 夷, 尼)
 * 245: example dropped: a blocked word, link or number (e.g. あく, 死ぬ, 兆, 分, 夜)
-* 117: sense dropped: its gloss matches filters.drop_gloss_patterns (e.g. 行く: イく: (slang) to have an orgasm, to come, to cum, 柄: 穎: (archaic) an ear of grain, particularly of rice, 敵: 的: (historical) in the red-light district, a term of referen, 敵: 的: (historical, chiefly Kansai, somewhat derogatory) (by ext, 敵: 的: (historical, chiefly Kansai, somewhat derogatory) (by ext)
+* 128: sense dropped: its gloss matches filters.drop_gloss_patterns (e.g. 行く: イく: (slang) to have an orgasm, to come, to cum, 柄: 穎: (archaic) an ear of grain, particularly of rice, 敵: 的: (historical) in the red-light district, a term of referen, 敵: 的: (historical, chiefly Kansai, somewhat derogatory) (by ext, 敵: 的: (historical, chiefly Kansai, somewhat derogatory) (by ext)
 * 92: sense dropped: tagged vulgar (e.g. 具, 女, 屁, 己, 我)
 * 36: sense dropped: tagged proscribed (e.g. 白金, 違い, 羚羊, 基盤, 絵柄)
 * 35: sense dropped: tagged nonstandard (e.g. 婿, 筵, ろうまじ, 他人事, とんでもありません)
@@ -87,17 +87,3 @@ Links to words the pack lacks, dropped: 19474.
 
 * Entry gates: 0 errors; share with a gloss 1.0.
 * Pack gates and the test searches: run by `tools/dictionary_validate.py --all dictionaries` in decks-live CI.
-
-## Review fixes (2026-12-05, batch 7: main plus the dictionary-batch-7 tools, config only)
-
-Counts are before (batch 5 pack) and after.
-
-* Entries 75719 to 75647 (72 removed, none added); senses 103422 to 103286; forms 600679 to 600563.
-* Censored obscene headwords (`filters.headword_drop`, a circle, star or asterisk between two kana): 19 records dropped (ち○こ, ま*こ, セッ○ス, や○い ...). `○×ゲーム` and 〇 stay. The Ideographic Description Sequence headwords (4 entries, `⿰魚◎`) are dropped by the second pattern.
-* Explicit glosses (`drop_gloss_patterns`, whole words: blowjob, handjob, pussy (not "pussy willow"), cunt, fuck, wank, creampie, fellatio, cunnilingus, "jerk off", ...): 41 senses dropped. Anatomical words (penis, vagina, testicle, anus) stay. 1 gloss cut instead (不器用者: ", fuckup").
-* Pointer-style glosses whose inline label says obsolete, archaic, offensive, derogatory, dated or historical (`^kanji: (obsolete) ...`): 86 senses dropped (archaic 35, obsolete 34, historical 9, derogatory 4, dated 3, offensive 1).
-* The Wiktionary placeholder translation "(please add an English translation of this example)": 94 examples before, 0 after (shared English list). Examples 11644 to 11549 on 8515 to 8448 entries.
-* Etymology `[[...]]` links: 6 before, 0 after.
-* `examples.dedupe_by_translation` is not set (a translation such as "Yes." repeats on purpose).
-* Reading `rd` on 55432 of 75647 entries (73.3%); IPA 75434 (99.7%); hf: not used.
-* Pack 11153862 bytes in 95 files (11014101 bytes as one gzip of the folder); test searches 17 of 17 pass; block-list audit: 0 examples hit; jump letters 152 plus `#`, none dead, each at its first entry.

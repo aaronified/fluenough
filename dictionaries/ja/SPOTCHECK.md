@@ -1,6 +1,6 @@
 # Spot check: Japanese dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 75647. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 75643. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. い (part)
 Source page: https://en.wiktionary.org/wiki/い#Japanese
@@ -11,316 +11,292 @@ IPA /i/ [i]
    - 勝手にしろい！ / Have it your way!
 Forms (1): え (alternative dated kanji)
 
-## 2. きゅうし (noun)
-Source page: https://en.wiktionary.org/wiki/きゅうし#Japanese
-IPA /kjɯːɕi/ [kjɯːɕi̥]
-1. 休止: pause, cessation, halt
-2. 給紙: (printer) sheet-feeding
-3. 球史: baseball history
-4. 急死: sudden death
-5. 臼歯: (anatomy) molar tooth
+## 2. きゅうしき (noun)
+Source page: https://en.wiktionary.org/wiki/きゅうしき#Japanese
+IPA /kjɯːɕiki/ [kjɯːɕi̥ki̥]
+1. 旧式: old type, old style
+2. 旧識: old friend
+3. 給紙機: paper feeder
 
-## 3. くうてん (verb)
-Source page: https://en.wiktionary.org/wiki/くうてん#Japanese
-IPA /kɯːteɴ/ [kɯːteɴ]
-1. 空転: to idle (suru)
-Forms (2): くうてんし (stem); くうてんした (past)
+## 3. くうほう (noun)
+Source page: https://en.wiktionary.org/wiki/くうほう#Japanese
+IPA /kɯːhoː/ [kɯːhoː]
+1. 空砲: blank ammunition
 
-## 4. くめい (noun)
-Source page: https://en.wiktionary.org/wiki/くめい#Japanese
-IPA /kɯmeː/ [kɯmeː]
-1. 苦茗: bitter tea
+## 4. くもかすみ (noun)
+Source page: https://en.wiktionary.org/wiki/くもかすみ#Japanese
+IPA /kɯmokasɯmi/ [kɯmokasɯmi]
+1. 雲霞: cloud and mist; the condition of a vanishment being into thin air; swarm
 
-## 5. くらい (noun)
+## 5. くらい (adj)
 Source page: https://en.wiktionary.org/wiki/くらい#Japanese
 IPA /kɯɾai/ [kɯɾai]
-1. grade, rank, standing
-   - 位が上がる、位が下す。 / To rise in rank, to lower in rank.
-   - 位の高い人 / high-ranking person
-2. the throne, the crown
-   - 位を譲る / to abdicate the throne
-   - 位につく / to assume the throne
-3. place, position (mathematics, sciences)
-4. being at the point of, the place where, the point where, the time when,
-5. eating (in-compounds, usually)
-Forms (4): くらゐ (hiragana historical); 位 (alternative kanji); くらひ (hiragana historical); 食らい (alternative kanji)
+1. dark, dim (-i)
+   - 暗い部屋 / a dark room
+2. gloomy, depressed (-i)
+   - 暗い性格 / a gloomy personality
+Forms (25): くらく (adverbial); くらかろ (imperfective stem); くらく (continuative stem); くらい (stem terminative); くらい (attributive stem); くらけれ (hypothetical stem) ...
 
-## 6. たる (verb)
-Source page: https://en.wiktionary.org/wiki/たる#Japanese
-IPA /taɾɯ/ [taɾɯ]
-1. attributive form (連体形) of たり (tari, “to be”)
-   - 教育者たる私は学生たちを正しい道に導くのだ。 / As an educator, I will lead students to the right track.
-Forms (1): たって (conjunctive)
+## 6. たれ (noun)
+Source page: https://en.wiktionary.org/wiki/たれ#Japanese
+IPA /taɾe/ [taɾe]
+1. 垂れ: sauce, gravy
 
-## 7. てやんでえ (intj)
-Source page: https://en.wiktionary.org/wiki/てやんでえ#Japanese
-IPA /tejaɴdeː/ [tejandeː]
-1. the hell you say; what the hell; shut up (phrase used to rebuke someone) (dated)
+## 7. てよ (part)
+Source page: https://en.wiktionary.org/wiki/てよ#Japanese
+IPA /tejo/ [tejo]
+1. Indicates request or requirement in the spoiled manner: please
+2. Indicates emphasis euphemistically with emotion.
 
-## 8. なまえんそう (noun)
-Source page: https://en.wiktionary.org/wiki/なまえんそう#Japanese
-IPA /namaeɴsoː/ [namaeɰ̃soː]
-1. 生演奏: live performance
+## 8. なまがわき (noun)
+Source page: https://en.wiktionary.org/wiki/なまがわき#Japanese
+IPA /namaɡawaki/ [namaɡawaki̥]
+1. being half-dried
+Forms (2): なまがわき (hiragana historical); 生乾き (alternative kanji)
 
-## 9. はなぶさ (noun)
-Source page: https://en.wiktionary.org/wiki/はなぶさ#Japanese
-IPA /hanabɯsa/ [hanabɯsa]
-1. 花房: calyx, flower cluster
+## 9. はなまる (noun)
+Source page: https://en.wiktionary.org/wiki/はなまる#Japanese
+IPA /hanamaɾɯ/ [hanamaɾɯ]
+1. A flower-shaped "well done!" stamp for children's schoolwork.
+Forms (2): はなまる (hiragana historical); 花丸 (alternative kanji)
 
-## 10. ひろげる (verb)
-Source page: https://en.wiktionary.org/wiki/ひろげる#Japanese
-IPA /çiɾoɡeɾɯ/ [çiɾoɡeɾɯ]
-1. to spread open, to unfold (ichidan, transitive)
-   - 地図を広げる / to unfold a map
-2. to spread, to scatter (ichidan, transitive)
-3. to spread apart (ichidan, transitive)
-   - 両足を広げる / to spread one's legs
-4. to enlarge (ichidan, transitive)
-Forms (25): ひろげ (stem); ひろげた (past); ひろげ (imperfective); ひろげ (continuative); ひろげる (terminative); ひろげる (attributive) ...
+## 10. ひろし (adj)
+Source page: https://en.wiktionary.org/wiki/ひろし#Japanese
+IPA /çiɾoɕi/ [çiɾoɕi̥]
+1. 広し: Classical Japanese and literary form of ひろい (hiroi) (-ku)
+   - 世界広しと言えども / (modern language, literary) although the world is vast
+Forms (17): ひろく (irrealis stem); ひろから (irrealis stem); ひろく (continuative stem); ひろかり (continuative stem); ひろし (stem terminative); ひろき (attributive stem) ...
 
-## 11. ようりょくそ (noun)
-Source page: https://en.wiktionary.org/wiki/ようりょくそ#Japanese
-IPA /joːɾjokɯso/ [joːɾjokɯ̥so]
-1. 葉緑素: chlorophyll
+## 11. ようりょくたい (noun)
+Source page: https://en.wiktionary.org/wiki/ようりょくたい#Japanese
+IPA /joːɾjokɯtai/ [joːɾjokɯ̥tai]
+1. 葉緑体: chloroplast
 
-## 12. アカデミー賞 (noun)
-Source page: https://en.wiktionary.org/wiki/アカデミー賞#Japanese
-IPA /akademiːɕoː/ [akademiːɕoː]
-1. an Academy Award
-Forms (1): アカデミーしやう (historical katakana)
+## 12. アカペラ (noun)
+Source page: https://en.wiktionary.org/wiki/アカペラ#Japanese
+IPA /akapeɾa/ [akapeɾa]
+1. a cappella (entertainment, lifestyle, music)
 
-## 13. エネルギッシュ (adj)
-Source page: https://en.wiktionary.org/wiki/エネルギッシュ#Japanese
-IPA /eneɾɯɡiɕɕɯ/ [eneɾɯɡiɕɕɯ̥]
-1. energetic (-na)
-Forms (24): エネルギッシュな (adnominal); エネルギッシュに (adverbial); エネルギッシュだろ (imperfective stem); エネルギッシュで (continuative stem); エネルギッシュだ (stem terminative); エネルギッシュな (attributive stem) ...
+## 13. エネルギースポット (noun)
+Source page: https://en.wiktionary.org/wiki/エネルギースポット#Japanese
+IPA /eneɾɯɡiːsɯpotto/ [eneɾɯɡiːsɯ̥potto]
+1. energy spot, location said to be flowing with mystical energy
 
-## 14. カルサン (noun)
-Source page: https://en.wiktionary.org/wiki/カルサン#Japanese
-IPA /kaɾɯsaɴ/ [kaɾɯsaɴ]
-1. A type of hakama stylized to resemble the loose and baggy trousers worn by Portuguese explorers who visited Japan in the 16th and 17th centuries.
-Forms (1): 軽衫 (alternative kanji)
+## 14. カルシトリオール (noun)
+Source page: https://en.wiktionary.org/wiki/カルシトリオール#Japanese
+IPA /kaɾɯɕitoɾioːɾɯ/ [kaɾɯɕi̥toɾioːɾɯ]
+1. calcitriol
 
-## 15. クレーター (noun)
-Source page: https://en.wiktionary.org/wiki/クレーター#Japanese
-IPA /kɯɾeːtaː/ [kɯɾeːtaː]
-1. crater
+## 15. クレープデシン (noun)
+Source page: https://en.wiktionary.org/wiki/クレープデシン#Japanese
+IPA /kɯɾeːpɯdeɕiɴ/ [kɯɾeːpɯdeɕiɴ]
+1. crêpe de Chine
+Forms (1): デシン (abbreviation alternative)
 
-## 16. グリーンオン (noun)
-Source page: https://en.wiktionary.org/wiki/グリーンオン#Japanese
-IPA /ɡɯɾiːɴoɴ/ [ɡɯɾiːɰ̃oɴ]
-1. getting on the green (golf, hobbies, lifestyle, sports)
+## 16. グリーンタフ (noun)
+Source page: https://en.wiktionary.org/wiki/グリーンタフ#Japanese
+IPA /ɡɯɾiːɴtaɸɯ/ [ɡɯɾiːntaɸɯ̥]
+1. green tuff (geography, geology, natural-sciences)
 
-## 17. レスリング (noun)
-Source page: https://en.wiktionary.org/wiki/レスリング#Japanese
-IPA /ɾesɯɾiɴɡɯ/ [ɾesɯɾiŋɡɯ]
-1. wrestling
+## 17. レズギンカ (noun)
+Source page: https://en.wiktionary.org/wiki/レズギンカ#Japanese
+IPA /ɾedzɯɡiɴka/ [ɾedzɯɡiŋka]
+1. lezginka (dance)
 
-## 18. 事業者 (noun)
-Source page: https://en.wiktionary.org/wiki/事業者#Japanese
-IPA /dʑiɡjoːɕa/ [dʑiɡjoːɕa]
-1. businessperson; businessman; businesswoman
-Forms (1): 事業者 (alternative kanji kyūjitai)
+## 18. 事欠く (verb)
+Source page: https://en.wiktionary.org/wiki/事欠く#Japanese
+IPA /kotokakɯ/ [kotokakɯ̥]
+1. to lack (godan)
+Forms (37): 事欠き (stem); 事欠いた (past); 事欠か (imperfective); ことかか (imperfective); 事欠き (continuative); ことかき (continuative) ...
 
-## 19. 五十音仮名 (noun)
-Source page: https://en.wiktionary.org/wiki/五十音仮名#Japanese
-IPA /ɡodʑɯːoɴɡana/ [ɡodʑɯːoŋɡana]
-1. synonym of 片仮名
-Forms (2): ごじふおんがな (hiragana historical); 五十音假名 (alternative kanji kyūjitai)
+## 19. 五十音順 (noun)
+Source page: https://en.wiktionary.org/wiki/五十音順#Japanese
+IPA /ɡodʑɯːoɴdʑɯɴ/ [ɡodʑɯːoɲ̟dʑɯɴ]
+1. the sort order for kana (historically, mainly for katakana) as arranged in the 五十音図 (literally “table of the fifty sounds”) (communications, journalism, literature, media, orthography, publishing, writing)
+Forms (1): ごじふおんじゅん (hiragana historical)
 
-## 20. 位置エネルギー (noun)
-Source page: https://en.wiktionary.org/wiki/位置エネルギー#Japanese
-IPA /itɕieneɾɯɡiː/ [itɕieneɾɯɡiː]
-1. potential energy
+## 20. 位記 (noun)
+Source page: https://en.wiktionary.org/wiki/位記#Japanese
+IPA /iki/ [iki̥]
+1. court rank diploma
+Forms (1): ゐき (hiragana historical)
 
-## 21. 依頼書 (noun)
-Source page: https://en.wiktionary.org/wiki/依頼書#Japanese
-IPA /iɾaiɕo/ [iɾaiɕo]
-1. written request
-Forms (1): 依賴書 (alternative kanji kyūjitai)
+## 21. 侠 (noun)
+Source page: https://en.wiktionary.org/wiki/侠#Japanese
+IPA /kjoː/ [kjoː]
+1. chivalrous spirit
+2. a chivalrous person
+3. a tomboy
+Forms (2): けふ (hiragana historical); 俠 (kyūjitai)
 
-## 22. 公物 (noun)
-Source page: https://en.wiktionary.org/wiki/公物#Japanese
-IPA /koːbɯtsɯ/ [koːbɯtsɯ̥]
-1. public property, government property (law)
-2. public property
-3. imperial property, property of the Emperor or Imperial Court
-Forms (3): くもつ (hiragana historical); こうもつ (hiragana historical); おほやけもの (hiragana historical)
+## 22. 公用 (noun)
+Source page: https://en.wiktionary.org/wiki/公用#Japanese
+IPA /koːjoː/ [koːjoː]
+1. for government use
+2. for public use
+3. government business
 
-## 23. 句 (clf)
-Source page: https://en.wiktionary.org/wiki/句#Japanese
-IPA /kɯ/ [kɯ̥]
-1. counter for stanzas from a poem or for haiku (-ku)
+## 23. 句意 (noun)
+Source page: https://en.wiktionary.org/wiki/句意#Japanese
+IPA /kɯi/ [kɯi]
+1. meaning of a phrase
+2. meaning of a haiku
+Forms (1): くい (hiragana historical)
 
-## 24. 台詞 (noun)
-Source page: https://en.wiktionary.org/wiki/台詞#Japanese
-IPA /seɾiɸɯ/ [seɾiɸɯ̥]
-1. a performer’s lines
-2. one’s words, one’s line
-   - 「お前なんでここに？」「こっちのセリフだ。」 / "Why are you here?" "I should be the one asking you." (literally, “That's my line.”)
-3. a cliché
-4. a discussion
-5. making a payment
-6. synonym of 台詞 (serifu)
-Forms (2): 臺詞 (alternative kanji kyūjitai); 科白 (alternative kanji)
+## 24. 台輪 (noun)
+Source page: https://en.wiktionary.org/wiki/台輪#Japanese
+IPA /daiwa/ [daiwa]
+1. architrave
+Forms (3): 臺輪 (alternative kanji kyūjitai); 台輪 (alternative kanji); 大輪 (alternative kanji)
 
-## 25. 同級生 (noun)
-Source page: https://en.wiktionary.org/wiki/同級生#Japanese
-IPA /doːkjɯːseː/ [doːkjɯːseː]
-1. a classmate (student of the same class)
-   - いやな同級生に出会った。 / I encountered a classmate that I did not want to meet.
-2. a schoolmate who attends school in the same year
-Forms (1): どうきふせい (hiragana historical)
+## 25. 同義 (noun)
+Source page: https://en.wiktionary.org/wiki/同義#Japanese
+IPA /doːɡi/ [doːɡi]
+1. synonym of 同意 (dōi, “synonymous”)
 
-## 26. 吹き替え (verb)
-Source page: https://en.wiktionary.org/wiki/吹き替え#Japanese
-IPA /ɸɯkikae/ [ɸɯ̥ki̥kae]
-1. imperfective and stem (or continuative) forms of 吹き替える (fukikaeru)
-Forms (1): 吹替 (alternative kanji)
+## 26. 吹き矢 (noun)
+Source page: https://en.wiktionary.org/wiki/吹き矢#Japanese
+IPA /ɸɯkija/ [ɸɯ̥kija]
+1. blowgun (engineering, government, military, natural-sciences, physical-sciences, politics, tools, war, weaponry)
 
-## 27. 夜曲 (noun)
-Source page: https://en.wiktionary.org/wiki/夜曲#Japanese
-IPA /jakjokɯ/ [jakjokɯ̥]
-1. serenade
+## 27. 夜更け (noun)
+Source page: https://en.wiktionary.org/wiki/夜更け#Japanese
+IPA /joɸɯke/ [joɸɯ̥ke]
+1. late at night
+Forms (2): 夜深け (alternative kanji); 夜ふけ (alternative kanji)
 
-## 28. 夜陰 (noun)
-Source page: https://en.wiktionary.org/wiki/夜陰#Japanese
-IPA /jaiɴ/ [jaiɴ]
-1. the dark of night
+## 28. 夜霧 (noun)
+Source page: https://en.wiktionary.org/wiki/夜霧#Japanese
+IPA /joɡiɾi/ [joɡiɾi]
+1. night mist
 
-## 29. 奮起 (noun)
-Source page: https://en.wiktionary.org/wiki/奮起#Japanese
-IPA /ɸɯɴki/ [ɸɯŋki̥]
-1. rousing
-Forms (1): ふんき (hiragana historical)
+## 29. 奮闘 (noun)
+Source page: https://en.wiktionary.org/wiki/奮闘#Japanese
+IPA /ɸɯɴtoː/ [ɸɯntoː]
+1. fighting hard
+2. struggle; working hard
+Forms (2): 奮鬭 (alternative kanji kyūjitai); 奮鬪 (kyūjitai)
 
-## 30. 学科 (noun)
-Source page: https://en.wiktionary.org/wiki/学科#Japanese
-IPA /ɡakka/ [ɡakka]
-1. subject (a particular area of study)
-2. department (in a university)
-   - 日本語学科 / Japanese (Language) Department
-Forms (1): 學科 (alternative kanji kyūjitai)
+## 30. 学童 (noun)
+Source page: https://en.wiktionary.org/wiki/学童#Japanese
+IPA /ɡakɯdoː/ [ɡakɯdoː]
+1. schoolchild (dated)
+2. after-school daycare (education)
+Forms (1): 學童 (alternative kanji kyūjitai)
 
-## 31. 定旋律 (noun)
-Source page: https://en.wiktionary.org/wiki/定旋律#Japanese
-IPA /teːseɴɾitsɯ/ [teːseɴɾitsɯ̥]
-1. cantus firmus (entertainment, lifestyle, music)
+## 31. 定期 (noun)
+Source page: https://en.wiktionary.org/wiki/定期#Japanese
+IPA /teːki/ [teːki̥]
+1. fixed period
 
-## 32. 廃液 (noun)
-Source page: https://en.wiktionary.org/wiki/廃液#Japanese
-IPA /haieki/ [haieki̥]
-1. effluent; waste liquid; liquid byproduct
-Forms (1): 廢液 (alternative kanji kyūjitai)
+## 32. 廃炉 (verb)
+Source page: https://en.wiktionary.org/wiki/廃炉#Japanese
+IPA /haiɾo/ [haiɾo]
+1. to decommission a nuclear reactor (suru, transitive)
+Forms (39): 廃炉し (stem); 廃炉した (past); 廃炉し (imperfective); はいろし (imperfective); 廃炉し (continuative); はいろし (continuative) ...
 
-## 33. 弾く (verb)
-Source page: https://en.wiktionary.org/wiki/弾く#Japanese
-IPA /çikɯ/ [çi̥kɯ̥]
-1. to play (a stringed or keyboard musical instrument) (godan, transitive, entertainment, lifestyle, music)
-   - 琴を弾く / to play the koto
-   - ピアノを弾く / to play the piano
-2. to flick and make something spring or jump (godan, transitive)
-   - おはじきを弾く / to fire the marble
-   - 爪先で弦を弾く / to pluck the string with finger
-3. to reject, to repel (some external substance) (of materials) (godan, transitive)
-   - このレインコートはよく水を弾く / This raincoat is well waterproof.
-4. to calculate (godan, transitive)
-Forms (105): 弾き (stem); 弾いた (past); 弾か (imperfective); ひか (imperfective); 弾き (continuative); ひき (continuative) ...
+## 33. 弾み (noun)
+Source page: https://en.wiktionary.org/wiki/弾み#Japanese
+IPA /hadzɯmi/ [hadzɯmi]
+1. momentum, impetus, impulse
+2. instant, opportunity
+3. bounce, rebound
+Forms (3): はづみ (hiragana historical); 彈み (alternative kanji kyūjitai); 勢み (alternative kanji)
 
-## 34. 心配り (noun)
-Source page: https://en.wiktionary.org/wiki/心配り#Japanese
-IPA /kokoɾokɯbaɾi/ [kokoɾokɯbaɾi]
-1. exerting care, attention, consideration, thoughtfulness
+## 34. 心配事 (noun)
+Source page: https://en.wiktionary.org/wiki/心配事#Japanese
+IPA /ɕiɴpaiɡoto/ [ɕimpaiɡoto]
+1. worries; cares; troubles
+   - 何か心配事でもあるのですか？ / Do you have any worries on your mind?
 
-## 35. 我流 (noun)
-Source page: https://en.wiktionary.org/wiki/我流#Japanese
-IPA /ɡaɾjɯː/ [ɡaɾjɯː]
-1. one's own unique style; doing things in one's own way; being self-taught
-Forms (1): がりう (hiragana historical)
+## 35. 我達 (pron)
+Source page: https://en.wiktionary.org/wiki/我達#Japanese
+IPA /wadadʑi/ [wadadʑi]
+1. we, us, ourselves (dialectal)
+Forms (1): 吾達 (alternative kanji)
 
-## 36. 散居 (noun)
-Source page: https://en.wiktionary.org/wiki/散居#Japanese
-IPA /saɴkjo/ [saŋkjo]
-1. living scattered
-Forms (1): さんきよ (hiragana historical)
+## 36. 散布 (verb)
+Source page: https://en.wiktionary.org/wiki/散布#Japanese
+IPA /saɴpɯ/ [sampɯ̥]
+1. to disseminate, scatter, spread (suru, transitive)
+Forms (38): 散布し (stem); 散布した (past); 散布し (imperfective); さんぷし (imperfective); 散布し (continuative); さんぷし (continuative) ...
 
-## 37. 敦睦 (noun)
-Source page: https://en.wiktionary.org/wiki/敦睦#Japanese
-IPA /toɴbokɯ/ [tombokɯ̥]
-1. friendliness and harmony
+## 37. 敬う (verb)
+Source page: https://en.wiktionary.org/wiki/敬う#Japanese
+IPA /ɯjamaɯ/ [ɯjamaɯ]
+1. respect, honor, revere, venerate (godan, transitive)
+Forms (37): 敬い (stem); 敬った (past); 敬わ (imperfective); うやまわ (imperfective); 敬い (continuative); うやまい (continuative) ...
 
-## 38. 方正 (noun)
-Source page: https://en.wiktionary.org/wiki/方正#Japanese
-IPA /hoːseː/ [hoːseː]
-1. appropriateness; decency; being square about, rectitude
+## 38. 方法論 (noun)
+Source page: https://en.wiktionary.org/wiki/方法論#Japanese
+IPA /hoːhoːɾoɴ/ [hoːhoːɾoɴ]
+1. methodology
+Forms (1): はうはふろん (hiragana historical)
 
-## 39. 此方人 (noun)
-Source page: https://en.wiktionary.org/wiki/此方人#Japanese
-IPA /kotɕito/ [kotɕi̥to]
-1. I; we
+## 39. 武人 (noun)
+Source page: https://en.wiktionary.org/wiki/武人#Japanese
+IPA /bɯdʑiɴ/ [bɯdʑiɴ]
+1. soldier; warrior
 
-## 40. 死の行軍 (noun)
-Source page: https://en.wiktionary.org/wiki/死の行軍#Japanese
-IPA /ɕinokoːɡɯɴ/ [ɕinokoːɡɯɴ]
-1. death march (forced movement of people)
+## 40. 死中 (noun)
+Source page: https://en.wiktionary.org/wiki/死中#Japanese
+IPA /ɕitɕɯː/ [ɕi̥tɕɯː]
+1. fatal situation
 
-## 41. 理髪 (verb)
-Source page: https://en.wiktionary.org/wiki/理髪#Japanese
-IPA /ɾihatsɯ/ [ɾihatsɯ̥]
-1. get a haircut (intransitive, suru)
-Forms (39): 理髪し (stem); 理髪した (past); 理髪し (imperfective); りはつし (imperfective); 理髪し (continuative); りはつし (continuative) ...
+## 41. 琉歌 (noun)
+Source page: https://en.wiktionary.org/wiki/琉歌#Japanese
+IPA /ɾjɯːka/ [ɾjɯːka]
+1. ryūka
+Forms (1): りうか (hiragana historical)
 
-## 42. 破壊力 (noun)
-Source page: https://en.wiktionary.org/wiki/破壊力#Japanese
-IPA /hakaiɾjokɯ/ [hakaiɾjokɯ̥]
-1. destructive power (literally)
-2. strong and overwhelming energy (broadly, informal)
-Forms (2): はくわいりよく (hiragana historical); 破壞力 (alternative kanji kyūjitai)
+## 42. 破壊活動 (noun)
+Source page: https://en.wiktionary.org/wiki/破壊活動#Japanese
+IPA /hakaikatsɯdoː/ [hakaikatsɯdoː]
+1. sabotage
+   - 破壊活動防止法 / Subversive Activities Prevention Act
+Forms (1): 破壞活動 (alternative kanji kyūjitai)
 
-## 43. 苦難 (noun)
-Source page: https://en.wiktionary.org/wiki/苦難#Japanese
-IPA /kɯnaɴ/ [kɯnaɴ]
-1. hardship; suffering
-   - 彼は幾多もの苦難を乗り越えてきた。 / He had to overcome quite many hardships.
-Forms (1): 苦難 (alternative kanji kyūjitai)
+## 43. 苧麻 (noun)
+Source page: https://en.wiktionary.org/wiki/苧麻#Japanese
+IPA /tɕoma/ [tɕoma]
+1. synonym of 苧 (karamushi, “ramie, Boehmeria nivea”)
 
-## 44. 誤用 (noun)
-Source page: https://en.wiktionary.org/wiki/誤用#Japanese
-IPA /ɡojoː/ [ɡojoː]
-1. misuse
-Forms (1): ごよう (hiragana historical)
+## 44. 誤答 (noun)
+Source page: https://en.wiktionary.org/wiki/誤答#Japanese
+IPA /ɡotoː/ [ɡotoː]
+1. answering wrong
+2. wrong answer
+Forms (1): ごたふ (hiragana historical)
 
-## 45. 近傍 (noun)
-Source page: https://en.wiktionary.org/wiki/近傍#Japanese
-IPA /kiɴboː/ [kimboː]
-1. vicinity (proximity, or the state of being near)
+## 45. 近影 (noun)
+Source page: https://en.wiktionary.org/wiki/近影#Japanese
+IPA /kiɴeː/ [kiɰ̃eː]
+1. recent photograph (arts, hobbies, lifestyle, photography)
+   - 著者近影 / photo of the author
+Forms (1): きんえい (hiragana historical)
 
-## 46. 銀鏡 (noun)
-Source page: https://en.wiktionary.org/wiki/銀鏡#Japanese
-IPA /ɡiɴkjoː/ [ɡiŋkjoː]
-1. silver-backed mirror
-2. moonfish, Mene maculata
+## 46. 銀鱶 (noun)
+Source page: https://en.wiktionary.org/wiki/銀鱶#Japanese
+IPA /ɡiɴbɯka/ [ɡimbɯka]
+1. synonym of 銀鮫 (ginzame, “silver chimaera”)
 
-## 47. 電磁気学 (noun)
-Source page: https://en.wiktionary.org/wiki/電磁気学#Japanese
-IPA /deɴdʑikiɡakɯ/ [deɲ̟dʑikiɡakɯ̥]
-1. electromagnetism, electromagnetics
-Forms (1): 電磁氣學 (alternative kanji kyūjitai)
+## 47. 電磁誘導 (noun)
+Source page: https://en.wiktionary.org/wiki/電磁誘導#Japanese
+IPA /deɴdʑijɯːdoː/ [deɲ̟dʑijɯːdoː]
+1. electromagnetic induction
 
-## 48. 風船ガム (noun)
-Source page: https://en.wiktionary.org/wiki/風船ガム#Japanese
-IPA /ɸɯːseɴɡamɯ/ [ɸɯːseŋɡamɯ]
-1. bubblegum
+## 48. 風蘭 (noun)
+Source page: https://en.wiktionary.org/wiki/風蘭#Japanese
+IPA /ɸɯːɾaɴ/ [ɸɯːɾaɴ]
+1. wind orchid (Vanda falcata)
 
-## 49. 食傷 (noun)
-Source page: https://en.wiktionary.org/wiki/食傷#Japanese
-IPA /ɕokɯɕoː/ [ɕokɯ̥ɕoː]
-1. food poisoning
-2. being tired of something, being fed up
-Forms (1): しよくさう (hiragana historical)
+## 49. 食前酒 (noun)
+Source page: https://en.wiktionary.org/wiki/食前酒#Japanese
+IPA /ɕokɯdzeɴɕɯ/ [ɕokɯdzeɰ̃ɕɯ̥]
+1. apéritif
 
-## 50. 鳳雛 (noun)
-Source page: https://en.wiktionary.org/wiki/鳳雛#Japanese
-IPA /hoːsɯː/ [hoːsɯː]
-1. a fenghuang chick
-2. a young person of promising talent, a young prodigy (broadly)
+## 50. 鳴き声 (noun)
+Source page: https://en.wiktionary.org/wiki/鳴き声#Japanese
+IPA /nakiɡoe/ [nakiɡoe]
+1. a cry of an animal, corresponding to many words such as baa, chirp, bark, etc.
+Forms (3): なきごゑ (hiragana historical); 鳴き聲 (alternative kanji kyūjitai); 啼き声 (alternative kanji)
