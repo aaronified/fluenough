@@ -116,7 +116,7 @@ Source page: https://en.wiktionary.org/wiki/objek#Indonesian
 2. object, objective:: objective; goal, end or purpose of something
 3. object: the noun phrase which is an internal complement of a verb phrase or a prepositional phrase. In a verb phrase with a transitive action verb, it is typically the receiver of the action (grammar, human-sciences, linguistics, sciences)
 4. objective: the optical element that gathers light from the object being observed and focuses the light rays to produce a real image (engineering, natural-sciences, optics, physical-sciences, physics)
-Forms (3): objek-objek (plural); obyek (alternative); SPOK (abbreviation alternative initialism)
+Forms (2): objek-objek (plural); obyek (alternative)
 
 ## 22. orang rumah (noun)
 Source page: https://en.wiktionary.org/wiki/orang_rumah#Indonesian

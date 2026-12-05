@@ -1,173 +1,174 @@
-# Spot check: Dutch dictionary, version 2026-12-04
+# Spot check: Dutch dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 54906. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. aanlandplicht (noun, f)
-Source page: https://en.wiktionary.org/wiki/aanlandplicht#Dutch
-1. synonym of teruggooiverbod (no-diminutive)
-Forms (1): aanlandplichten (plural)
+## 1. afschuwen (noun, n)
+Source page: https://en.wiktionary.org/wiki/afschuwen#Dutch
+1. fear, horror, revulsion (no-diminutive, uncountable)
 
-## 2. acteerles (noun, f)
-Source page: https://en.wiktionary.org/wiki/acteerles#Dutch
-1. acting lesson (no-diminutive)
-Forms (1): acteerlessen (plural)
+## 2. afsloege (verb)
+Source page: https://en.wiktionary.org/wiki/afsloege#Dutch
+1. singular dependent-clause past subjunctive of afslaan (dated, formal)
 
-## 3. aha-erlebnis (noun, f)
-Source page: https://en.wiktionary.org/wiki/aha-erlebnis#Dutch
-1. a eureka experience (experience of suddenly gaining insight) (no-diminutive)
-Forms (1): aha-erlebnissen (plural)
+## 3. autodidact (noun, m)
+Source page: https://en.wiktionary.org/wiki/autodidact#Dutch
+1. autodidact, self-taught person (no-diminutive)
+Forms (1): autodidacten (plural)
 
-## 4. begeesteren (verb)
-Source page: https://en.wiktionary.org/wiki/begeesteren#Dutch
-1. to animate, to enthuse (transitive)
-Forms (19): begeesteren (infinitive); begeesteren (gerund neuter); begeester (first-person present singular); begeesterde (first-person past singular); begeestert (present second-person singular); begeester (present second-person singular) ...
+## 4. coalitiepartij (noun, f)
+Source page: https://en.wiktionary.org/wiki/coalitiepartij#Dutch
+1. a political party that participates in a coalition, usually a governing coalition; a coalition party
+Forms (2): coalitiepartijen (plural); coalitiepartijtje (diminutive neuter)
 
-## 5. begoocheling (noun, f)
-Source page: https://en.wiktionary.org/wiki/begoocheling#Dutch
-1. illusion, deception (no-diminutive)
-Forms (1): begoochelingen (plural)
+## 5. doorn (noun, m)
+Source page: https://en.wiktionary.org/wiki/doorn#Dutch
+1. thorn, sharp extremity of a plant
+2. thorn or spike, sharp extremity of a plant developed from a stem or leaf (biology, botany, natural-sciences)
+3. thorn, a plant that carries thorns
+   - [Tatoeba #4368075, EmperorCharlesII] Er is geen roos zonder doornen. / There is no rose without thorns.
+   - [Tatoeba #422809, Dorenda] Geen rozen zonder doornen. / No roses without thorns.
+   - [Tatoeba #9074169, MarijnKp] Rozen hebben doornen. / Roses have thorns.
+Forms (3): doornen (plural); doorns (plural); doorntje (diminutive neuter)
 
-## 6. benieuwd (adj)
-Source page: https://en.wiktionary.org/wiki/benieuwd#Dutch
-1. longing to see, hear or understand, curious
-   - Ik ben heel erg benieuwd naar haar volgende filmpje! / I can't wait to see her next video!
-   - [Tatoeba #8582762, Raizin] Ik begin benieuwd te worden. / I'm beginning to get curious.
-   - [Tatoeba #13659982, doemaar14] Waar zijn jullie benieuwd naar? / What are you curious about?
-   - [Tatoeba #4511639, Raizin] Ik ben gewoon benieuwd. / I'm just curious.
-Forms (20): benieuwder (comparative); benieuwdst (superlative); benieuwd (adverbial positive predicative); benieuwder (adverbial comparative predicative); benieuwdst (adverbial predicative superlative); benieuwdste (adverbial predicative superlative) ...
+## 6. dubbelloof (noun, n)
+Source page: https://en.wiktionary.org/wiki/dubbelloof#Dutch
+1. hardfern (Struthiopteris spicant syn. Blechnum spicant) (no-diminutive, uncountable)
 
-## 7. beuk (noun, m)
-Source page: https://en.wiktionary.org/wiki/beuk#Dutch
-1. a beech, tree of the genus Fagus
-2. common beech (Fagus sylvatica)
-3. a ram or heavy knock (informal)
-   - Hij gaf de deur een harde beuk met zijn schouder. / He rammed the door hard with his shoulder.
-4. part of a church building
-   - [Tatoeba #12970569, MarijnKp] "Wat voor soort hout is dat?" "Het is beuk." / "What sort of wood is that?" "It's beech."
-   - [Tatoeba #12970632, MarijnKp] De verkozen bomen waren esdoorn, iep, beuk en populier. / The trees they selected were maple, elm, beech, and poplar.
-   - [Tatoeba #12970633, MarijnKp] De verkozen bomen waren ahorn, olm, beuk en populier. / The trees they selected were maple, elm, beech, and poplar.
-Forms (2): beuken (plural); beukje (diminutive neuter)
+## 7. eik (noun, m)
+Source page: https://en.wiktionary.org/wiki/eik#Dutch
+1. oak tree (tree of the genus Quercus)
+2. oak wood
+   - [Tatoeba #11522295, megamanenm] De eik is een boom. / The oak is a tree.
+   - [Tatoeba #13204149, Dozyjones] Hij klom de eik in. / Tom climbed the oak tree.
+   - [Tatoeba #13901133, rul] Het is een eik. / It's an oak tree.
+Forms (2): eiken (plural); eikje (diminutive neuter)
 
-## 8. beukhamer (noun, m)
-Source page: https://en.wiktionary.org/wiki/beukhamer#Dutch
-1. sledgehammer (no-diminutive)
-Forms (1): beukhamers (plural)
+## 8. goedkeurt (verb)
+Source page: https://en.wiktionary.org/wiki/goedkeurt#Dutch
+1. second/third-person singular dependent-clause present indicative of goedkeuren
 
-## 9. buitenwerk (noun, n)
-Source page: https://en.wiktionary.org/wiki/buitenwerk#Dutch
-1. an outwork, a separate smaller fortification serving to enhance the defence of another fortification (countable)
-2. work outside, outdoor work (uncountable)
-Forms (2): buitenwerken (plural); buitenwerkje (diminutive neuter)
+## 9. halfweg (adv)
+Source page: https://en.wiktionary.org/wiki/halfweg#Dutch
+1. halfway
 
-## 10. chaloets (noun, m)
-Source page: https://en.wiktionary.org/wiki/chaloets#Dutch
-1. halutz, early labour Zionist pioneer in British Palestine (no-diminutive)
-Forms (2): chaloetsiem (plural); chaloetsa (feminine)
+## 10. inzoet (adj)
+Source page: https://en.wiktionary.org/wiki/inzoet#Dutch
+1. extremely sweet (not-comparable)
+Forms (6): inzoet (adverbial positive predicative); inzoete (feminine indefinite masculine positive singular); inzoet (indefinite neuter positive singular); inzoete (indefinite plural positive); inzoete (definite positive); inzoets (partitive positive)
 
-## 11. doft (noun, f)
-Source page: https://en.wiktionary.org/wiki/doft#Dutch
-1. bench for rowers
-Forms (2): doften (plural); doftje (diminutive neuter)
+## 11. keermuur (noun, m)
+Source page: https://en.wiktionary.org/wiki/keermuur#Dutch
+1. a wall built to avert water from a stretch of land, such as a quay wall
+Forms (2): keermuren (plural); keermuurtje (diminutive neuter)
 
-## 12. doodshoofdaapje (noun, n)
-Source page: https://en.wiktionary.org/wiki/doodshoofdaapje#Dutch
-1. squirrel monkey, monkey of the genus Saimiri
-Forms (1): doodshoofdaapjes (plural)
+## 12. kleine pelikaan (noun, m)
+Source page: https://en.wiktionary.org/wiki/kleine_pelikaan#Dutch
+1. pink-backed pelican (Pelecanus rufescens)
+Forms (2): kleine pelikanen (plural); klein pelikaantje (diminutive neuter)
 
-## 13. eponiem (noun, n)
-Source page: https://en.wiktionary.org/wiki/eponiem#Dutch
-1. eponym (subject whose name is metonymically associated with something)
-Forms (2): eponiemen (plural); eponiempje (diminutive neuter)
+## 13. korvet (noun, f)
+Source page: https://en.wiktionary.org/wiki/korvet#Dutch
+1. corvette
+Forms (2): korvetten (plural); korvetje (diminutive neuter)
 
-## 14. godsdienstigheid (noun, f)
-Source page: https://en.wiktionary.org/wiki/godsdienstigheid#Dutch
-1. religiousness, devoutness (no-diminutive)
-   - Zijn godsdienstigheid inspireerde velen om hetzelfde pad te volgen. / His religiousness inspired many to follow the same path.
-   - De godsdienstigheden van het dorp zijn diepgeworteld. / The devoutness of the village is deeply rooted.
-Forms (1): godsdienstigheden (plural)
+## 14. kunstmuseum (noun, n)
+Source page: https://en.wiktionary.org/wiki/kunstmuseum#Dutch
+1. art museum (no-diminutive)
+   - [Tatoeba #9350967, Nylez] Is het kunstmuseum hier in de buurt? / Is the museum of art around here?
+   - [Tatoeba #12376813, megamanenm] Tom kan vandaag niet mee naar het kunstmuseum. / Tom can't go to the art museum with us today.
+   - [Tatoeba #7533003, MarijnKp] Veel schilderijen hangen in kunstmusea. / Many paintings hang in art museums.
+Forms (1): kunstmusea (plural)
 
-## 15. homobar (noun, m)
-Source page: https://en.wiktionary.org/wiki/homobar#Dutch
-1. a gay bar (no-diminutive)
-   - [Tatoeba #7916359, MarijnKp] Sami is een bediende in een homobar. / Sami's a waiter at a gay bar.
-Forms (1): homobars (plural)
+## 15. kwetsen (verb)
+Source page: https://en.wiktionary.org/wiki/kwetsen#Dutch
+1. to offend, to insult
+   - [Tatoeba #7709066, PaulP] Tom wou Maria niet kwetsen. / Tom didn't mean to offend Mary.
+Forms (19): kwetsen (infinitive); kwetsen (gerund neuter); kwets (first-person present singular); kwetste (first-person past singular); kwetst (present second-person singular); kwets (present second-person singular) ...
 
-## 16. inkarnaatklaver (noun, mf)
-Source page: https://en.wiktionary.org/wiki/inkarnaatklaver#Dutch
-1. crimson clover (Trifolium incarnatum)
-Forms (2): inkarnaatklavers (plural); inkarnaatklavertje (diminutive neuter)
+## 16. lijnolie (noun, f)
+Source page: https://en.wiktionary.org/wiki/lijnolie#Dutch
+1. linseed oil
+Forms (2): lijnoliën (plural); lijnolietje (diminutive neuter)
 
-## 17. kniebroek (noun, f)
-Source page: https://en.wiktionary.org/wiki/kniebroek#Dutch
-1. breeches
-Forms (2): kniebroeken (plural); kniebroekje (diminutive neuter)
+## 17. maître (noun, m)
+Source page: https://en.wiktionary.org/wiki/maître#Dutch
+1. master (an expert, a qualified teacher)
+Forms (2): maîtres (plural); maîtretje (diminutive neuter)
 
-## 18. leeuwen op de weg zien (verb)
-Source page: https://en.wiktionary.org/wiki/leeuwen_op_de_weg_zien#Dutch
-1. synonym of beren op de weg zien
+## 18. modulatie (noun, f)
+Source page: https://en.wiktionary.org/wiki/modulatie#Dutch
+1. modulation
+Forms (2): modulaties (plural); modulatietje (diminutive neuter)
 
-## 19. ontdooien (verb)
-Source page: https://en.wiktionary.org/wiki/ontdooien#Dutch
-1. to thaw, to defrost (transitive)
-   - [Tatoeba #10365317, doemaar14] Ik moet mijn koelkast ontdooien. / I need to defrost my refrigerator.
-   - [Tatoeba #12947143, MarijnKp] Laten we de koelkast ontdooien. / Let's defrost the refrigerator.
-   - [Tatoeba #12947144, MarijnKp] We moeten onze koelkast ontdooien. / We need to defrost our refrigerator.
-Forms (19): ontdooien (infinitive); ontdooien (gerund neuter); ontdooi (first-person present singular); ontdooide (first-person past singular); ontdooit (present second-person singular); ontdooi (present second-person singular) ...
+## 19. nou breekt mijn klomp (phrase)
+Source page: https://en.wiktionary.org/wiki/nou_breekt_mijn_klomp#Dutch
+1. An expression of surprise. (dated)
+Forms (1): nu breekt mijn klomp (alternative)
 
-## 20. ontroostbaar (adj)
-Source page: https://en.wiktionary.org/wiki/ontroostbaar#Dutch
-1. inconsolable
-Forms (20): ontroostbaarder (comparative); ontroostbaarst (superlative); ontroostbaar (adverbial positive predicative); ontroostbaarder (adverbial comparative predicative); ontroostbaarst (adverbial predicative superlative); ontroostbaarste (adverbial predicative superlative) ...
+## 20. overmoedig (adj)
+Source page: https://en.wiktionary.org/wiki/overmoedig#Dutch
+1. overconfident, too courageous or brave, reckless
+   - [Tatoeba #9735278, megamanenm] Ze is overmoedig, toch? / She's overconfident, isn't she?
+   - [Tatoeba #9735279, megamanenm] Ze is overmoedig, nietwaar? / She's overconfident, isn't she?
+   - [Tatoeba #9428205, Micsmithel] Hij is overmoedig. / He is overconfident.
+Forms (20): overmoediger (comparative); overmoedigst (superlative); overmoedig (adverbial positive predicative); overmoediger (adverbial comparative predicative); overmoedigst (adverbial predicative superlative); overmoedigste (adverbial predicative superlative) ...
 
-## 21. paramagnetisme (noun, n)
-Source page: https://en.wiktionary.org/wiki/paramagnetisme#Dutch
-1. paramagnetism (no-diminutive, uncountable, natural-sciences, physical-sciences, physics)
+## 21. overzeilen (verb)
+Source page: https://en.wiktionary.org/wiki/overzeilen#Dutch
+1. to sail across
+2. to sail again
+3. to crash into another vessel by sailing
+Forms (46): overzeilen (infinitive); overzeilen (gerund neuter); zeil over (first-person main-clause present singular); zeilde over (first-person main-clause past singular); overzeil (first-person present singular subordinate-clause); overzeilde (first-person past singular subordinate-clause) ...
 
-## 22. pisbloem (noun, mf)
-Source page: https://en.wiktionary.org/wiki/pisbloem#Dutch
-1. synonym of paardenbloem (“dandelion”)
-Forms (3): pisbloemen (plural); pisbloempje (diminutive neuter); pisbloemetje (diminutive neuter)
+## 22. ruimtehaven (noun, f)
+Source page: https://en.wiktionary.org/wiki/ruimtehaven#Dutch
+1. spaceport
+   - De nieuwe ruimtehaven zal volgend jaar worden geopend. / The new spaceport will open next year.
+   - Vanuit deze ruimtehaven worden commerciële vluchten naar Mars gepland. / From this spaceport, commercial flights to Mars are planned.
+Forms (2): ruimtehavens (plural); ruimtehaventje (diminutive neuter)
 
-## 23. pooldag (noun, m)
-Source page: https://en.wiktionary.org/wiki/pooldag#Dutch
-1. polar day
-Forms (2): pooldagen (plural); pooldagje (diminutive neuter)
+## 23. salmiakdrop (noun, fn)
+Source page: https://en.wiktionary.org/wiki/salmiakdrop#Dutch
+1. licorice with ammonium chloride (uncountable)
+Forms (1): salmiakdropje (diminutive neuter)
 
-## 24. schoener (noun, f)
-Source page: https://en.wiktionary.org/wiki/schoener#Dutch
-1. schooner (type of sailing ship)
-   - [Tatoeba #11075692, PaulP] Dat is een schoener. / That is a schooner.
-Forms (2): schoeners (plural); schoenertje (diminutive neuter)
+## 24. schol (noun, mf)
+Source page: https://en.wiktionary.org/wiki/schol#Dutch
+1. floating plate (e.g. ice floe or tectonic plate)
+2. floating plate (e.g. ice floe or tectonic plate): ice floe
+3. sod, clod, turf (lump of earth, sometimes with vegetation) (dated)
+4. European plaice (Pleuronectes platessa, a species of flatfish)
+Forms (2): schollen (plural); scholletje (diminutive neuter)
 
-## 25. smachten (verb)
-Source page: https://en.wiktionary.org/wiki/smachten#Dutch
-1. to yearn [with naar ‘after/for’], to pine (intransitive)
-Forms (18): smachten (infinitive); smachten (gerund neuter); smacht (first-person present singular); smachtte (first-person past singular); smacht (present second-person singular); smachtte (past second-person singular) ...
+## 25. studentenhaver (noun, m)
+Source page: https://en.wiktionary.org/wiki/studentenhaver#Dutch
+1. trail mix (no-diminutive, uncountable)
 
-## 26. snelheid (noun, f)
-Source page: https://en.wiktionary.org/wiki/snelheid#Dutch
-1. speed, velocity
-   - [Tatoeba #11522358, megamanenm] De bestuurder hield een hoge snelheid aan. / The driver maintained a high speed.
-   - [Tatoeba #9378876, Micsmithel] Overdreven snelheid veroorzaakt ongelukken. / Speeding causes accidents.
-   - [Tatoeba #1135293, martinod] In steden is de snelheid beperkt tot 50 kilometer per uur. / In towns, speed is limited to 50 km/h.
-Forms (2): snelheden (plural); snelheidje (diminutive neuter)
+## 26. talent (noun, n)
+Source page: https://en.wiktionary.org/wiki/talent#Dutch
+1. talent (gift, quality, capability)
+2. talent (ancient weight, value of money or coin) (historical)
+   - [Tatoeba #3064682, megamanenm] Hij heeft een talent voor muziek. / He has a talent for music.
+   - [Tatoeba #8112974, Raizin] Ik heb respect voor je talent. / I respect your talent.
+   - [Tatoeba #10891312, megamanenm] Het meisje beschikt over veel talent. / The girl has a lot of talent.
+Forms (2): talenten (plural); talentje (diminutive neuter)
 
-## 27. studievertraging (noun, f)
-Source page: https://en.wiktionary.org/wiki/studievertraging#Dutch
-1. delay in one's studies
-Forms (2): studievertragingen (plural); studievertragingkje (diminutive neuter)
+## 27. tijdsindeling (noun, f)
+Source page: https://en.wiktionary.org/wiki/tijdsindeling#Dutch
+1. time division (no-diminutive)
+Forms (2): tijdsindelingen (plural); tijdindeling (alternative)
 
-## 28. verziendheid (noun, f)
-Source page: https://en.wiktionary.org/wiki/verziendheid#Dutch
-1. farsightedness, hyperopia (no-diminutive, uncountable)
+## 28. uit-en-te-na (adv)
+Source page: https://en.wiktionary.org/wiki/uit-en-te-na#Dutch
+1. comprehensively, thoroughly
+Forms (1): uit-en-ter-na (alternative)
 
-## 29. videogesprek (noun, n)
-Source page: https://en.wiktionary.org/wiki/videogesprek#Dutch
-1. video call
-   - Tijdens het videogesprek kon ik mijn familie aan de andere kant van de wereld zien. / During the video call, I could see my family on the other side of the world.
-   - Het videogesprek met mijn collega's was erg handig omdat we allemaal op afstand werkten. / The video call with my colleagues was very useful as we were all working remotely.
-Forms (2): videogesprekken (plural); videogesprekje (diminutive neuter)
+## 29. vliegende vis (noun, m)
+Source page: https://en.wiktionary.org/wiki/vliegende_vis#Dutch
+1. flying fish
+Forms (2): vliegende vissen (plural); vliegend visje (diminutive neuter)
 
-## 30. weetbegeerte (noun, f)
-Source page: https://en.wiktionary.org/wiki/weetbegeerte#Dutch
-1. synonym of weetgierigheid (“thirst for knowledge”) (dated, no-diminutive, uncountable)
+## 30. watergeest (noun, m)
+Source page: https://en.wiktionary.org/wiki/watergeest#Dutch
+1. a water sprite, a nix
+Forms (2): watergeesten (plural); watergeestje (diminutive neuter)
