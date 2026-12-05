@@ -13,10 +13,10 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Malayalam (`ml`) | Malayalam | 23.9 MB | malayalam | in integration PR #1930 | 9,728 entries, IPA 100% |
 | Santali (`sat`) | Santali | 1.7 MB | ol_chiki | in integration PR #1930 | 852 entries; minimal block list |
 | Korean (`ko`) | Korean | 207.6 MB | hangul | in integration PR #1930 | 30,988 entries, codepoint-nfc collation |
-| Swahili (`sw`) | Swahili | 86.5 MB | latin | built, held: needs gloss-markup cleaner (tool PR 1) | 10,655 entries; branches dict/sw-* |
+| Swahili (`sw`) | Swahili | 86.5 MB | latin | rebuilt 2026-12-05, PRs #1890/#1891 updated | 10,654 entries, IPA 99.8%; see Dictionary-Lang-sw |
 | Italian (`it`) | Italian | 779.4 MB | latin | in integration PR #1930 | 140,434 entries |
 | German (`de`) | German | 1095.3 MB | latin | merged (#1895, #1896) | 81,714 entries |
-| Russian (`ru`) | Russian | 948.5 MB | cyrillic | built, held: stress-mark lookup + IPA hint (tool PRs) | 51,547 entries, no IPA |
+| Russian (`ru`) | Russian | 948.5 MB | cyrillic | rebuilt 2026-12-05, PRs #1897/#1898 updated | 51,542 entries, IPA 99.97% (stress-marked input); see Dictionary-Lang-ru |
 | Greek (Modern) (`el`) | Greek | 221.3 MB | greek | in integration PR #1930 | 26,647 entries |
 | Polish (`pl`) | Polish | 897.5 MB | latin | in integration PR #1930 | 69,497 entries |
 | Classical Sanskrit (`sa`) | Sanskrit | 148.0 MB | devanagari | in integration PR #1930 | 10,255 entries; Devanagari only |
