@@ -14,7 +14,7 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Counts
 
-* Entries: 105533; forms rows: 1509921; search keys: 1030162; English gloss words: 68251.
+* Entries: 105533; forms rows: 1509685; search keys: 1030032; English gloss words: 68251.
 * From the converter: None
 
 ## Size
@@ -34,7 +34,7 @@ Links to words the pack lacks, dropped: None.
 
 ## Not covered by the engines
 
-* None: every entry has `ipa`.
+* No IPA engine configured: no entry has `ipa`.
 
 ## Gates
 
