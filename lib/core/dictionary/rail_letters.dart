@@ -87,20 +87,33 @@ const Map<String, RailSet> railSets = <String, RailSet>{
 /// entries they run to.
 typedef RailSection = ({String letter, int start, int count});
 
+final RegExp _isLetter = RegExp(r'\p{L}', unicode: true);
+
 /// The rail's sections for [manifest], in the pack's order: the jump letters
-/// of the pack, grouped by [set] (null: each jump letter stands for itself).
+/// of the pack, grouped by [given] (null: each jump letter stands for itself;
+/// so too when none of the pack's letters is in the set). A jump letter that
+/// is not a letter at all goes under '#'.
 /// A section holds the entries from its first jump letter's entry to the next
 /// section's start. A shown letter the pack has no words for is left out.
-List<RailSection> railSections(PackManifest manifest, RailSet? set) {
+List<RailSection> railSections(PackManifest manifest, RailSet? given) {
   final jump = <JumpLetter>[...manifest.jump]
     ..sort((a, b) => a.entry.compareTo(b.entry));
+  // A set none of the pack's letters belongs to (a pack in another script)
+  // would put every entry under one wrong letter: the pack's own letters win.
+  final known = <String>{...?given?.letters, ...?given?.groups.keys};
+  final set =
+      given != null && jump.any((j) => known.contains(j.letter.toUpperCase()))
+      ? given
+      : null;
   final shown = <String>{...?set?.letters};
   final starts = <(String, int)>[];
   String? current;
   for (final j in jump) {
     final key = j.letter.toUpperCase();
     final String group;
-    if (set == null) {
+    if (!_isLetter.hasMatch(j.letter)) {
+      group = '#';
+    } else if (set == null) {
       group = j.letter;
     } else if (shown.contains(key)) {
       group = key;

@@ -179,23 +179,7 @@ class WordCard extends StatelessWidget {
       );
     }
     if (onlyInside && value == MasteryLevel.fresh) {
-      return Container(
-        constraints: const BoxConstraints(minHeight: 26),
-        padding: const EdgeInsetsDirectional.symmetric(
-          horizontal: 10,
-          vertical: 3,
-        ),
-        decoration: BoxDecoration(
-          border: Border.all(color: scheme.outline),
-          borderRadius: BorderRadius.circular(AppRadii.chip),
-        ),
-        child: Text(
-          l10n.wordsInDecksNew,
-          style: theme.textTheme.labelMedium!.copyWith(
-            color: scheme.onSurfaceVariant,
-          ),
-        ),
-      );
+      return const InDecksNewPill();
     }
     return StatusPill(level: value);
   }

@@ -133,32 +133,6 @@ class WordsSummary extends StatelessWidget {
   }
 }
 
-/// "Words and meanings from Wiktionary (CC BY-SA 4.0); examples from Tatoeba
-/// (CC BY 2.0 FR)": only the sources the pack has, each with its licence.
-/// It says where the content comes from, nothing about how it was checked.
-String? sourceLine(AppLocalizations l10n, Map<String, PackSource> sources) {
-  String? named(String code) {
-    final source = sources[code];
-    if (source == null || source.name.isEmpty) return null;
-    final licence = source.licence;
-    return licence == null || licence.isEmpty
-        ? source.name
-        : l10n.wordsSourceLicence(source.name, licence);
-  }
-
-  final words = named('w');
-  final examples = named('t');
-  if (words != null && examples != null) {
-    return l10n.wordsSourceBoth(
-      l10n.wordsSourceWords(words),
-      l10n.wordsSourceExamples(examples),
-    );
-  }
-  if (words != null) return l10n.wordsSourceWords(words);
-  if (examples != null) return l10n.wordsSourceExamplesOnly(examples);
-  return null;
-}
-
 /// The bar of the deck words by standing: Known solid, Learning striped, New
 /// an empty track, each as long as its count.
 class _Bar extends StatelessWidget {

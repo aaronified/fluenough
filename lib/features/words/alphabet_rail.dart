@@ -108,6 +108,8 @@ class _AlphabetRailState extends State<AlphabetRail> {
   }
 
   void _start(double dy, double height) {
+    // A tap down and the drag that follows it are one gesture.
+    if (_dragging) return;
     _dragging = true;
     _awake = true;
     _sleep?.cancel();
@@ -200,6 +202,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                 height: 64,
                 child: GestureDetector(
                   behavior: HitTestBehavior.translucent,
+                  excludeFromSemantics: true,
                   onTap: _wake,
                   onVerticalDragStart: (d) => _start(
                     d.localPosition.dy + math.max(0.0, (height - 64) / 2),
@@ -236,6 +239,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                     duration: fade,
                     child: GestureDetector(
                       behavior: HitTestBehavior.opaque,
+                      excludeFromSemantics: true,
                       onTapDown: (d) =>
                           _start(d.localPosition.dy - 8, railHeight),
                       onTapUp: (_) => _end(),

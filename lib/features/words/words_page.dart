@@ -14,6 +14,7 @@ import '../../core/decks/wiktionary_link.dart';
 import '../../core/dictionary/dictionary_entry.dart';
 import '../../core/dictionary/dictionary_packs.dart';
 import '../../core/dictionary/dictionary_standing.dart';
+import '../../core/dictionary/headword_group.dart';
 import '../../core/dictionary/pack_reader.dart';
 import '../../core/dictionary/rail_letters.dart';
 import '../../core/progress/mastery.dart';
@@ -163,11 +164,27 @@ class _WordsPageState extends State<WordsPage> {
 
 /// A language with a dictionary on offer and none on the phone: what it is,
 /// what it costs, and the button; while it downloads, how far it has got.
-class _DownloadPane extends StatelessWidget {
+class _DownloadPane extends StatefulWidget {
   const _DownloadPane({required this.language, required this.languageName});
 
   final String language;
   final String languageName;
+
+  @override
+  State<_DownloadPane> createState() => _DownloadPaneState();
+}
+
+class _DownloadPaneState extends State<_DownloadPane> {
+  final TextEditingController _controller = TextEditingController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  String get language => widget.language;
+  String get languageName => widget.languageName;
 
   @override
   Widget build(BuildContext context) {
@@ -191,7 +208,7 @@ class _DownloadPane extends StatelessWidget {
       ).clearingSystemBar(context),
       children: <Widget>[
         WordsSearchPill(
-          controller: TextEditingController(),
+          controller: _controller,
           enabled: false,
           hint: l10n.wordsSearchDisabled,
           clearTooltip: l10n.wordsSearchClear,
@@ -232,7 +249,7 @@ class _DownloadPane extends StatelessWidget {
                 l10n.wordsDownloadBody(wordCount(l10n, listing.words), size),
                 style: theme.textTheme.bodyLarge,
               ),
-              if (sourcesLine(l10n, listing.sources) case final line?)
+              if (sourceLine(l10n, listing.sources) case final line?)
                 Padding(
                   padding: const EdgeInsetsDirectional.only(top: 8),
                   child: Text(
@@ -519,11 +536,22 @@ class _DictionaryViewState extends State<_DictionaryView> {
     return planned > 0 ? planned : null;
   }
 
+  /// The pill counts, worked out once for each set of levels.
+  final Map<_Pill, int> _counts = <_Pill, int>{};
+  Map<int, MasteryLevel>? _countsOf;
+
   int _count(_Pill pill, DictionaryPackReader reader) {
     final levels = _levels;
     if (pill == _Pill.all) return reader.manifest.entryCount;
     if (levels == null) return 0;
-    return levels.values.where((l) => _fits(pill, l)).length;
+    if (!identical(levels, _countsOf)) {
+      _counts.clear();
+      _countsOf = levels;
+    }
+    return _counts.putIfAbsent(
+      pill,
+      () => levels.values.where((l) => _fits(pill, l)).length,
+    );
   }
 
   String _pillLabel(AppLocalizations l10n, _Pill pill) => switch (pill) {
@@ -741,21 +769,14 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// group is drawn once, from the first.
   Future<List<DictionaryEntry>?> _group(DictionaryPackReader reader, int n) {
     if (_groups.length > 600) _groups.clear();
-    return _groups.putIfAbsent(n, () async {
-      final first = await _entry(reader, n);
-      if (first == null) return null;
-      if (n > 0) {
-        final before = await _entry(reader, n - 1);
-        if (before != null && before.headword == first.headword) return null;
-      }
-      final group = <DictionaryEntry>[first];
-      for (var k = n + 1; k < n + 8 && k < reader.manifest.entryCount; k++) {
-        final next = await _entry(reader, k);
-        if (next == null || next.headword != first.headword) break;
-        group.add(next);
-      }
-      return group;
-    });
+    return _groups.putIfAbsent(
+      n,
+      () => headwordGroup(
+        n,
+        reader.manifest.entryCount,
+        (k) => _entry(reader, k),
+      ),
+    );
   }
 
   Widget _row(DictionaryPackReader reader, int n) => _WordRow(

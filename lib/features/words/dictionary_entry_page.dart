@@ -14,6 +14,7 @@ import '../../core/dictionary/form_tags.dart';
 import '../../core/dictionary/pack_reader.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
+import '../../core/progress/recent_answers.dart';
 import '../../l10n/app_localizations.dart';
 import '../review/review_sheets.dart' show CardFace;
 import '../../ui/theme.dart';
@@ -379,7 +380,10 @@ class _EntryViewState extends State<_EntryView> {
             crossAxisAlignment: WrapCrossAlignment.center,
             children: <Widget>[
               Text(posLine(l10n, entry.pos, entry.gender), style: muted),
-              if (level != null) StatusPill(level: level),
+              if (level != null)
+                level == MasteryLevel.fresh && !standing.hasWordCard(entry)
+                    ? const InDecksNewPill()
+                    : StatusPill(level: level),
             ],
           ),
           if (entry.senses.isNotEmpty)
@@ -524,7 +528,7 @@ class _EntryViewState extends State<_EntryView> {
           if (entry.antonyms.isNotEmpty)
             section(l10n.wordsEntryOpposites, <Widget>[chips(entry.antonyms)]),
           section(l10n.wordsEntrySources, <Widget>[
-            if (sourcesLine(l10n, manifest.sources) case final line?)
+            if (sourceLine(l10n, manifest.sources) case final line?)
               Text(line, style: muted),
             if (wiktionary != null)
               TextButton.icon(
