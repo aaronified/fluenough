@@ -62,7 +62,7 @@ See also: [Plan-Dictionary](Plan-Dictionary) · [Dictionary-New-Language](Dictio
 
 ## Batch 4 rebuild (2026-12-05, tool PR #1936)
 
-Rebuilt with main's tools after tool PR #1936; pack on branch `dict/es-pack4`, config on `dict/es-config4`. Config change: `filters.drop_sense_topics: ["sexuality"]`. The Kaikki data has 28 senses with that topic (`vibrador`, `arnés`, `hacer el amor`, `cabalgar` (to ride a person), `marcha atrás`, `varita`...); 27 are dropped in the convert (the other is a form-of sense of a dropped one). They are sexual senses (sex acts, toys, slang); the ordinary senses of the same words stay (`juego`, `duro` and `blando` keep every other sense). 16 entries had no other sense and are gone (`parafilia`, `erógeno`, `punto G`...); the sacrifice is a few plain terms (`erógeno`, `parafilia`).
+Rebuilt with main's tools after tool PR #1936; pack on branch `dict/es-pack4`, config on `dict/es-config4`. Config change: `filters.drop_sense_topics: ["sexuality"]`. The Kaikki data has 28 senses with that topic (`vibrador`, `arnés`, `hacer el amor`, `cabalgar` (to ride a person), `marcha atrás`, `varita`...); the convert report counts 27 dropped (the difference was not traced). They are sexual senses (sex acts, toys, slang); the ordinary senses of the same words stay (`juego`, `duro` and `blando` keep every other sense). 16 entries had no other sense and are gone (`parafilia`, `erógeno`, `punto G`...); the sacrifice is a few plain terms (`erógeno`, `parafilia`).
 
 | | Before (batch 2 rebuild) | After (batch 4) |
 |---|---|---|
