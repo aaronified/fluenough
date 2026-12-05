@@ -10,7 +10,7 @@
 # `Traditional-Chinese` are variants (other spellings of the word), not `hf`.
 #
 # NEEDS the tool change on branch `tools/zh-headword-form-fix` (not merged): main's
-# `filters.headword_form` takes a form row tagged `alternative` as the headword (3,462
+# `filters.headword_form` takes a form row tagged `alternative` as the headword (3,463
 # records), adds variant Simplified rows as `hf`, treats a record whose senses were all
 # dropped by tag as a soft-redirect page, and leaves single hanzi headed by their
 # Traditional title. Without it the check `你好` fails (the headword becomes `亻尔女子`).
