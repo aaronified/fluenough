@@ -2746,7 +2746,7 @@ class FormsDedupeMarksTest(unittest.TestCase):
         rows = [{"form": "загрущу", "tags": ["future", "first-person"]},
                 {"form": "загрущу" + self.ACUTE, "tags": ["future", "singular"]}]
         fm, report = self.forms(rows, forms_dedupe_marks=True)
-        self.assertEqual(fm, [["загрущу" + self.ACUTE, ["future", "singular", "first-person"]]])
+        self.assertEqual(fm, [["загрущу" + self.ACUTE, ["first-person", "future", "singular"]]])
         self.assertEqual(report["stats"]["form_rows_merged_by_marks"], 1)
         self.assertEqual(report["stats"]["entries_with_form_rows_merged_by_marks"], 1)
 
@@ -2769,13 +2769,25 @@ class FormsDedupeMarksTest(unittest.TestCase):
         fm, _ = self.forms(rows, forms_dedupe_marks=[grave])
         self.assertEqual(fm, [["а" + grave, ["x", "y"]]])
 
+    def test_the_marked_row_takes_the_first_position_of_its_group(self):
+        rows = [{"form": "а", "tags": ["x"]}, {"form": "б", "tags": []},
+                {"form": "а" + self.ACUTE, "tags": ["y"]}]
+        fm, _ = self.forms(rows, forms_dedupe_marks=True)
+        self.assertEqual(fm, [["а" + self.ACUTE, ["x", "y"]], ["б", []]])
+
     def test_a_redirect_row_is_merged_before_the_cap(self):
-        recs = [rec("глагол", forms=[{"form": "глаголу" + self.ACUTE, "tags": ["dative"]}]),
-                form_of("глаголу", "глагол")]
-        cfg = batch_cfg(scripts=["CYRILLIC"], filters={"forms_dedupe_marks": True, "max_forms": 1},
+        # Own rows: a, then the unmarked form; the stressed twin arrives from a
+        # form-of record. Capped at 2 before the merge, the stressed row is lost.
+        recs = [rec("глагол", forms=[{"form": "глагола", "tags": ["genitive"]},
+                                      {"form": "глаголу", "tags": ["dative"]}]),
+                form_of("глаголу" + self.ACUTE, "глагол")]
+        cfg = batch_cfg(scripts=["CYRILLIC"], filters={"forms_dedupe_marks": True, "max_forms": 2},
                         search={"strip_marks": False})
         entries, _ = dc.convert(cfg, recs)
-        self.assertEqual([r[0] for r in entries[0]["fm"]], ["глаголу" + self.ACUTE])
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["глагола", "глаголу" + self.ACUTE])
+        cfg["filters"]["forms_dedupe_marks"] = False
+        entries, _ = dc.convert(cfg, recs)
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["глагола", "глаголу"])
 
     def test_off_by_default(self):
         rows = [{"form": "загрущу", "tags": ["a"]}, {"form": "загрущу" + self.ACUTE, "tags": ["b"]}]

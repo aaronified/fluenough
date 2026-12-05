@@ -585,9 +585,8 @@ DEDUPE_MARKS_DEFAULT = ("\u0301", "\u0300")     # acute and grave: Russian stres
 def dedupe_form_marks(rows: list[list], marks) -> tuple[list[list], int]:
     """`filters.forms_dedupe_marks`: a row whose text differs from another's only
     by the [marks] (an iterable of combining characters) is merged into the row
-    that has the marks (the first such one, at the position of the group's
-    first row): the tag sets are united (that row's tags first, then the
-    others' in order). Rows with no marked twin stay as they are. Returns
+    that has the marks (the first such one), which takes the position of the
+    group's first row; the tag sets are united (sorted). Rows with no marked twin stay as they are. Returns
     (rows, number of rows dropped). Any other mark (ё, й) is never ignored."""
     drop = set(marks)
 
@@ -598,28 +597,35 @@ def dedupe_form_marks(rows: list[list], marks) -> tuple[list[list], int]:
     groups: dict[str, list[int]] = {}
     for i, (text, _) in enumerate(rows):
         groups.setdefault(key(text), []).append(i)
-    gone: set[int] = set()
-    merged: dict[int, list] = {}
+
+    def marked(text: str) -> bool:
+        return any(c in drop for c in unicodedata.normalize("NFD", text))
+
+    gone: set[int] = set()                # rows merged into another or moved
+    placed: dict[int, list] = {}          # first index of a group -> its merged row
+    n_dropped = 0
     for idxs in groups.values():
-        if len(idxs) < 2:
+        keep = next((i for i in idxs if marked(rows[i][0])), None)
+        if len(idxs) < 2 or keep is None:
             continue
-        keep = next((i for i in idxs if key(rows[i][0]) != unicodedata.normalize("NFC", rows[i][0])
-                     or any(c in drop for c in unicodedata.normalize("NFD", rows[i][0]))), None)
-        if keep is None:
-            continue
-        tags = list(rows[keep][1])
+        tags: set = set(rows[keep][1])
+        gone.add(keep)
         for i in idxs:
-            t = rows[i][0]
-            marked = any(c in drop for c in unicodedata.normalize("NFD", t))
-            if i == keep or marked:
-                continue
-            for tag in rows[i][1]:
-                if tag not in tags:
-                    tags.append(tag)
-            gone.add(i)
-        merged[keep] = tags
-    out = [[t, merged.get(i, tg)] for i, (t, tg) in enumerate(rows) if i not in gone]
-    return out, len(gone)
+            if not marked(rows[i][0]):
+                tags |= set(rows[i][1])
+                gone.add(i)
+                n_dropped += 1
+        # The marked row takes the group's first position; other marked rows stay.
+        first = idxs[0]
+        gone.discard(first)
+        placed[first] = [rows[keep][0], sorted(tags)]
+    out = []
+    for i, (t, tg) in enumerate(rows):
+        if i in placed:
+            out.append(placed[i])
+        elif i not in gone:
+            out.append([t, tg])
+    return out, n_dropped
 
 
 def first_alternative(base: str, cfg: dict) -> str:
