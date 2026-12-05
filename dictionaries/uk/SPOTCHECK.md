@@ -1,189 +1,169 @@
-# Spot check: Ukrainian dictionary, version 2026-12-04
+# Spot check: Ukrainian dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 25684. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. абсурдність (noun)
-Source page: https://en.wiktionary.org/wiki/абсурдність#Ukrainian
-1. absurdity (uncountable)
-Forms (10): абсу́рдності (genitive); абсу́рдности (genitive); абсу́рдність (nominative singular); абсу́рдності (genitive singular); абсу́рдности (genitive singular); абсу́рдності (dative singular) ...
+## 1. архонт (noun)
+Source page: https://en.wiktionary.org/wiki/архонт#Ukrainian
+1. archon
+Forms (17): архо́нта (genitive); архо́нти (nominative plural); архо́нтів (genitive plural); архо́нт (nominative singular); архо́нта (genitive singular); архо́нтові (dative singular) ...
 
-## 2. безпомилковий (adj)
-Source page: https://en.wiktionary.org/wiki/безпомилковий#Ukrainian
-1. errorfree, errorless, faultless, inerrant, mistakeless, unerring
-Forms (29): безпомилко́во (adverb); безпомилко́вість (abstract-noun); безпомилко́вий (masculine nominative singular); безпомилко́ве (neuter nominative singular); безпомилко́ва (feminine nominative singular); безпомилко́ві (nominative plural) ...
+## 2. атака (noun)
+Source page: https://en.wiktionary.org/wiki/атака#Ukrainian
+1. attack, assault
+   - [Tatoeba #8060738, deniko] Йде атака на ваш замок. / Your castle is under attack.
+   - [Tatoeba #8060740, deniko] Йде атака на твій замок. / Your castle is under attack.
+   - [Tatoeba #6788635, deniko] Це була успішна атака. / This was a successful attack.
+Forms (15): ата́ки (genitive); ата́ки (nominative plural); ата́к (genitive plural); ата́ка (nominative singular); ата́ки (genitive singular); ата́ці (dative singular) ...
 
-## 3. вовтузіння (noun)
-Source page: https://en.wiktionary.org/wiki/вовтузіння#Ukrainian
-1. verbal noun of вовту́зитися (vovtúzytysja):: fuss, bustle, scurrying, fumbling (colloquial, uncountable)
-2. verbal noun of вовту́зитися (vovtúzytysja):: trouble, bother (colloquial, uncountable)
-Forms (8): вовту́зіння (genitive); вовту́зіння (nominative singular); вовту́зіння (genitive singular); вовту́зінню (dative singular); вовту́зіння (accusative singular); вовту́зінням (instrumental singular) ...
+## 3. ввезти (verb)
+Source page: https://en.wiktionary.org/wiki/ввезти#Ukrainian
+1. to bring in (by vehicle) (transitive)
+2. to import (transitive)
+Forms (24): вво́зити (imperfective); ввезти́ (infinitive perfective); вве́зений (passive past perfective); вве́зено (passive past perfective); вві́зши (adverbial past perfective); ввезу́ (first-person future perfective singular) ...
 
-## 4. водіння (noun)
-Source page: https://en.wiktionary.org/wiki/водіння#Ukrainian
-1. driving (the action of operating a vehicle) (uncountable)
-   - уроки водіння / driving lessons
-   - [Tatoeba #7153784, deniko] Том здав екзамен з водіння з першої спроби. / Tom passed his driving test on his first attempt.
-   - [Tatoeba #7153785, deniko] Том здав іспит з водіння з першої спроби. / Tom passed his driving test on his first attempt.
-   - [Tatoeba #6772580, deniko] Його заарештували за водіння у нетверезому стані. / He was arrested for drunken driving.
-Forms (9): воді́ння (genitive); воді́ння (nominative singular); воді́ння (genitive singular); воді́нню (dative singular); воді́ння (accusative singular); воді́нням (instrumental singular) ...
+## 4. винаймати (verb)
+Source page: https://en.wiktionary.org/wiki/винаймати#Ukrainian
+1. synonym of найма́ти impf (najmáty) (transitive)
+Forms (28): ви́найняти (perfective); винайма́ти (imperfective infinitive); винайма́ть (imperfective infinitive); винайма́ючи (adverbial imperfective present); винайма́вши (adverbial imperfective past); винайма́ю (first-person imperfective present singular) ...
 
-## 5. вугіль (noun)
-Source page: https://en.wiktionary.org/wiki/вугіль#Ukrainian
-1. coal (collective)
-2. a piece of coal (singulative)
-Forms (17): ву́гля (genitive); ву́глі (nominative plural); ву́глів (genitive plural); ву́гіль (nominative singular); ву́гля (genitive singular); ву́глеві (dative singular) ...
+## 5. віддерти (verb)
+Source page: https://en.wiktionary.org/wiki/віддерти#Ukrainian
+1. to tear off, to rip off, to tear away, to rip away (transitive)
+Forms (23): віддира́ти (imperfective); відде́рти (infinitive perfective); відде́ртий (passive past perfective); відде́рто (passive past perfective); відде́рши (adverbial past perfective); віддеру́ (first-person future perfective singular) ...
 
-## 6. гар (noun, m)
-Source page: https://en.wiktionary.org/wiki/гар#Ukrainian
-1. burned remains, char, ash (inanimate, uncountable)
-2. burnt smell, smell of burning (inanimate, uncountable)
-Forms (10): га́ру (genitive); гар (nominative singular); га́ру (genitive singular); га́рові (dative singular); га́ру (dative singular); гар (accusative singular) ...
+## 6. відмінювати (verb)
+Source page: https://en.wiktionary.org/wiki/відмінювати#Ukrainian
+1. to alter (transitive)
+2. to inflect, to decline (transitive, grammar, human-sciences, linguistics, sciences)
+3. to conjugate (transitive, grammar, human-sciences, linguistics, sciences)
+Forms (30): відміни́ти (perfective); відмі́нювати (imperfective infinitive); відмі́нювать (imperfective infinitive); відмі́нюваний (imperfective passive past); відмі́нювано (imperfective passive past); відмі́нюючи (adverbial imperfective present) ...
 
-## 7. грива (noun)
-Source page: https://en.wiktionary.org/wiki/грива#Ukrainian
-1. mane
-Forms (15): гри́ви (genitive); гри́ви (nominative plural); грив (genitive plural); гри́ва (nominative singular); гри́ви (genitive singular); гри́ві (dative singular) ...
+## 7. відокремити (verb)
+Source page: https://en.wiktionary.org/wiki/відокремити#Ukrainian
+1. to isolate, to separate, to segregate, to set apart
+2. to insulate
+Forms (22): відокре́млювати (imperfective); відокре́мити (infinitive perfective); відокре́мить (infinitive perfective); відокре́млений (passive past perfective); відокре́млено (passive past perfective); відокре́мивши (adverbial past perfective) ...
 
-## 8. збіглий (adj)
-Source page: https://en.wiktionary.org/wiki/збіглий#Ukrainian
-1. who has escaped, who has become free through escaping imprisonment: fugitive, escapee
-2. Of (a period of) time: that passed
-Forms (27): збі́глий (masculine nominative singular); збі́гле (neuter nominative singular); збі́гла (feminine nominative singular); збі́глі (nominative plural); збі́глого (genitive masculine neuter singular); збі́глої (feminine genitive singular) ...
+## 8. гауляйтер (noun)
+Source page: https://en.wiktionary.org/wiki/гауляйтер#Ukrainian
+1. gauleiter: an official in charge of a district of the Nazi Party (after 1933 increasingly adopting state functions) (historical, government, politics)
+Forms (17): гауля́йтера (genitive); гауля́йтери (nominative plural); гауля́йтерів (genitive plural); гауля́йтер (nominative singular); гауля́йтера (genitive singular); гауля́йтерові (dative singular) ...
 
-## 9. згинути (verb)
-Source page: https://en.wiktionary.org/wiki/згинути#Ukrainian
-1. to perish
-   - Зги́нуть на́ші воріже́ньки, як роса́ на со́нці. / Our enemies shall perish, like dew in the sun.
-Forms (22): ги́нути (imperfective); зги́нути (infinitive perfective); зги́нуть (infinitive perfective); зги́нувши (adverbial past perfective); зги́ну (first-person future perfective singular); зги́неш (future perfective second-person singular) ...
+## 9. знайомство (noun)
+Source page: https://en.wiktionary.org/wiki/знайомство#Ukrainian
+1. getting acquainted
+2. acquaintance, acquaintanceship (state of being acquainted)
+3. acquaintances (persons with whom one is acquainted)
+4. familiarity
+Forms (15): знайо́мства (genitive); знайо́мства (nominative plural); знайо́мств (genitive plural); знайо́мство (nominative singular); знайо́мства (genitive singular); знайо́мству (dative singular) ...
 
-## 10. зігріти (verb)
-Source page: https://en.wiktionary.org/wiki/зігріти#Ukrainian
-1. to warm, to warm up (to make warm) (literally, transitive)
-2. to warm (to give emotional warmth to a person) (figuratively, transitive)
-   - зігрі́ти се́рце / to warm someone's heart, to warm the cockles of someone's heart
-   - зігрі́ти ду́шу / to warm the soul
-   - [Tatoeba #6072318, deniko] Я подув собі на руки, щоб зігріти їх. / I blew on my hands to warm them.
-Forms (25): зігріва́ти (imperfective); зігрі́ти (infinitive perfective); зігрі́ть (infinitive perfective); зігрі́тий (passive past perfective); зігрі́то (passive past perfective); зігрі́вши (adverbial past perfective) ...
+## 10. іонізувати (verb)
+Source page: https://en.wiktionary.org/wiki/іонізувати#Ukrainian
+1. to ionize (physical, transitive, chemistry, natural-sciences, physical-sciences)
+Forms (29): іонізува́ти (infinitive); іонізува́ть (infinitive); іонізо́ваний (passive past); іонізо́вано (passive past); іонізу́ючи (adverbial present); іонізува́вши (adverbial past) ...
 
-## 11. любов (noun)
-Source page: https://en.wiktionary.org/wiki/любов#Ukrainian
-1. love (strong affection)
-   - [Tatoeba #920226, ascolto] Йому потрібні не гроші, а любов. / What he needs is not money but love.
-   - [Tatoeba #4486213, shanghainese] Я не заслуговую на твою любов. / I don't deserve your love.
-   - [Tatoeba #507080, ChickenKiev] Материнська любов більша від усього. / Maternal love is greater than anything else.
-Forms (18): любо́ві (genitive); любо́ви (genitive); любо́ві (nominative plural); любо́вей (genitive plural); любо́вний (adjective relational); любо́в (nominative singular) ...
+## 11. кайфовий (adj)
+Source page: https://en.wiktionary.org/wiki/кайфовий#Ukrainian
+1. cool, dope (awesome, very nice) (colloquial)
+2. providing a high, bliss-inducing, mood-elevating (slang)
+Forms (28): кайфо́во (adverb); кайфо́вий (masculine nominative singular); кайфо́ве (neuter nominative singular); кайфо́ва (feminine nominative singular); кайфо́ві (nominative plural); кайфо́вого (genitive masculine neuter singular) ...
 
-## 12. мажоритарний (adj)
-Source page: https://en.wiktionary.org/wiki/мажоритарний#Ukrainian
-1. majority (attributive), majoritarian (based on or constituting a majority)
-Forms (27): мажорита́рний (masculine nominative singular); мажорита́рне (neuter nominative singular); мажорита́рна (feminine nominative singular); мажорита́рні (nominative plural); мажорита́рного (genitive masculine neuter singular); мажорита́рної (feminine genitive singular) ...
+## 12. кардіологічний (adj)
+Source page: https://en.wiktionary.org/wiki/кардіологічний#Ukrainian
+1. cardiological
+Forms (28): кардіологі́чно (adverb); кардіологі́чний (masculine nominative singular); кардіологі́чне (neuter nominative singular); кардіологі́чна (feminine nominative singular); кардіологі́чні (nominative plural); кардіологі́чного (genitive masculine neuter singular) ...
 
-## 13. матимете (verb)
-Source page: https://en.wiktionary.org/wiki/матимете#Ukrainian
-1. second-person plural synthetic future indicative of ма́ти impf (máty)
+## 13. кашкет (noun)
+Source page: https://en.wiktionary.org/wiki/кашкет#Ukrainian
+1. flat cap (man's cap made from wool, tweed, or other soft material)
+Forms (16): кашке́та (genitive); кашке́ти (nominative plural); кашке́тів (genitive plural); кашке́т (nominative singular); кашке́та (genitive singular); кашке́тові (dative singular) ...
 
-## 14. необмежений (adj)
-Source page: https://en.wiktionary.org/wiki/необмежений#Ukrainian
-1. unlimited, unrestricted
-   - [Tatoeba #9267793, Ahha] Тому було надано необмежений доступ. / Tom was given unrestricted access.
-Forms (29): необме́жено (adverb); необме́женість (abstract-noun); необме́жений (masculine nominative singular); необме́жене (neuter nominative singular); необме́жена (feminine nominative singular); необме́жені (nominative plural) ...
+## 14. кість (noun, f)
+Source page: https://en.wiktionary.org/wiki/кість#Ukrainian
+1. bone (inanimate)
+   - [Tatoeba #5133486, deniko] Том дав своєму собаці кість. / Tom gave a bone to his dog.
+Forms (21): ко́сті (genitive); ко́сти (genitive); ко́сті (nominative plural); косте́й (genitive plural); кісткови́й (adjective relational); кістяни́й (adjective relational) ...
 
-## 15. нікарагуанський (adj)
-Source page: https://en.wiktionary.org/wiki/нікарагуанський#Ukrainian
-1. Nicaraguan
-Forms (27): нікарагуа́нський (masculine nominative singular); нікарагуа́нське (neuter nominative singular); нікарагуа́нська (feminine nominative singular); нікарагуа́нські (nominative plural); нікарагуа́нського (genitive masculine neuter singular); нікарагуа́нської (feminine genitive singular) ...
+## 15. ліквідувати (verb)
+Source page: https://en.wiktionary.org/wiki/ліквідувати#Ukrainian
+1. to liquidate, to wind up (dissolve a partnership or corporation; settle the affairs of a company) (transitive)
+2. to liquidate, to eliminate (do away with; get rid of; put an end to) (transitive)
+3. to liquidate, to eliminate (kill) (transitive)
+Forms (30): ліквідо́вувати (imperfective); ліквідува́ти (infinitive); ліквідува́ть (infinitive); ліквідо́ваний (passive past); ліквідо́вано (passive past); ліквіду́ючи (adverbial present) ...
 
-## 16. повсюдний (adj)
-Source page: https://en.wiktionary.org/wiki/повсюдний#Ukrainian
-1. widespread, prevalent, pervasive, general, rampant
-2. ubiquitous
-Forms (29): повсю́дно (adverb); повсю́дність (abstract-noun); повсю́дний (masculine nominative singular); повсю́дне (neuter nominative singular); повсю́дна (feminine nominative singular); повсю́дні (nominative plural) ...
+## 16. меридіан (noun)
+Source page: https://en.wiktionary.org/wiki/меридіан#Ukrainian
+1. meridian
+Forms (17): меридіа́на (genitive); меридіа́ни (nominative plural); меридіа́нів (genitive plural); меридіа́нний (adjective relational); меридіа́н (nominative singular); меридіа́на (genitive singular) ...
 
-## 17. покинутий (adj)
-Source page: https://en.wiktionary.org/wiki/покинутий#Ukrainian
-1. abandoned, forsaken
-Forms (29): поки́нутість (abstract-noun); поки́нутий (masculine nominative singular); поки́нуте (neuter nominative singular); поки́нута (feminine nominative singular); поки́нуті (nominative plural); поки́нутого (genitive masculine neuter singular) ...
+## 17. негайний (adj)
+Source page: https://en.wiktionary.org/wiki/негайний#Ukrainian
+1. immediate (happening right away, instantly, with no delay)
+2. urgent (requiring immediate attention)
+Forms (29): нега́йно (adverb); нега́йність (abstract-noun); нега́йний (masculine nominative singular); нега́йне (neuter nominative singular); нега́йна (feminine nominative singular); нега́йні (nominative plural) ...
 
-## 18. полячка (noun)
-Source page: https://en.wiktionary.org/wiki/полячка#Ukrainian
-1. female Pole, Polish girl or woman (colloquial, dated)
-   - вона́ поля́чка / she is Polish
-   - [Tatoeba #6964398, deniko] Насправді, Марія Кюрі - полячка, а не француженка. / In fact, Marie Curie is Polish, not French.
-   - [Tatoeba #1557496, aandrusiak] Моя дружина — полячка. / My wife is Polish.
-Forms (16): поля́чки (genitive); поля́чки (nominative plural); поля́чок (genitive plural); поля́к (masculine); поля́чка (nominative singular); поля́чки (genitive singular) ...
+## 18. недоконаний вид (noun)
+Source page: https://en.wiktionary.org/wiki/недоконаний_вид#Ukrainian
+1. imperfective aspect (uncountable, grammar, human-sciences, linguistics, sciences)
+Forms (12): недоко́наного ви́ду (genitive); недоко́наний ви́д (nominative singular); недоко́наного ви́ду (genitive singular); недоко́наному ви́дові (dative singular); недоко́наному ви́ду (dative singular); недоко́наний ви́д (accusative singular) ...
 
-## 19. пост (noun, m)
-Source page: https://en.wiktionary.org/wiki/пост#Ukrainian
-1. post (a place for monitoring someone or something) (inanimate)
-2. post (online message or publication) (inanimate, slang)
-   - [Tatoeba #11634509, IvritLover] Дякую, що зіграв у цей пост! / Thank you for playing this blog post!
-   - [Tatoeba #5720958, deniko] Деякі коментатори зауважили, що ми живемо у віці пост-правди. / Some commentators have observed that we are living in a post-truth age.
-Forms (32): поста́ (genitive); пости́ (nominative plural); пості́в (genitive plural); постови́й (adjective relational); пост (nominative singular); поста́ (genitive singular) ...
+## 19. недоля (noun)
+Source page: https://en.wiktionary.org/wiki/недоля#Ukrainian
+1. misfortune, misery (condition or situation of ill fortune and adversity) (uncountable)
+Forms (8): недо́лі (genitive); недо́ля (nominative singular); недо́лі (genitive singular); недо́лі (dative singular); недо́лю (accusative singular); недо́лею (instrumental singular) ...
 
-## 20. приміщення (noun)
-Source page: https://en.wiktionary.org/wiki/приміщення#Ukrainian
-1. premises, building, room: facility
-2. premises, building, room: accommodation, lodgement, quarters
-Forms (16): примі́щення (genitive); примі́щення (nominative plural); примі́щень (genitive plural); примі́щення (nominative singular); примі́щення (genitive singular); примі́щенню (dative singular) ...
+## 20. палеонтолог (noun)
+Source page: https://en.wiktionary.org/wiki/палеонтолог#Ukrainian
+1. paleontologist
+Forms (18): палеонто́лога (genitive); палеонто́логи (nominative plural); палеонто́логів (genitive plural); палеонтологи́ня (feminine); палеонто́лог (nominative singular); палеонто́лога (genitive singular) ...
 
-## 21. проміжний (adj)
-Source page: https://en.wiktionary.org/wiki/проміжний#Ukrainian
-1. intermediate
-   - промі́жне спожива́ння / intermediate consumption
-2. interim
-3. interstitial
-Forms (27): промі́жний (masculine nominative singular); промі́жне (neuter nominative singular); промі́жна (feminine nominative singular); промі́жні (nominative plural); промі́жного (genitive masculine neuter singular); промі́жної (feminine genitive singular) ...
+## 21. пекельні борошна (noun)
+Source page: https://en.wiktionary.org/wiki/пекельні_борошна#Ukrainian
+1. a text containing errors made by machine translation (Internet, humorous, plural, plural-only)
+Forms (8): пеке́льних бо́рошен (genitive); пеке́льні бо́рошна (nominative plural); пеке́льних бо́рошен (genitive plural); пеке́льним бо́рошнам (dative plural); пеке́льні бо́рошна (accusative plural); пеке́льними бо́рошнами (instrumental plural) ...
 
-## 22. проповідуватимуть (verb)
-Source page: https://en.wiktionary.org/wiki/проповідуватимуть#Ukrainian
-1. third-person plural synthetic future indicative of пропові́дувати impf (propovíduvaty)
+## 22. перелічувати (verb)
+Source page: https://en.wiktionary.org/wiki/перелічувати#Ukrainian
+1. to count, to enumerate, to list (transitive)
+2. to count again, to recount (transitive)
+Forms (30): перелічи́ти (perfective); перелі́чувати (imperfective infinitive); перелі́чувать (imperfective infinitive); перелі́чуваний (imperfective passive past); перелі́чувано (imperfective passive past); перелі́чуючи (adverbial imperfective present) ...
 
-## 23. прошепотіти (verb)
-Source page: https://en.wiktionary.org/wiki/прошепотіти#Ukrainian
-1. synonym of прошепта́ти pf (prošeptáty, “to whisper”) (transitive)
-Forms (26): шепоті́ти (imperfective); прошепоті́ти (infinitive perfective); прошепоті́ть (infinitive perfective); прошепо́чений (passive past perfective); прошепо́чено (passive past perfective); прошепоті́вши (adverbial past perfective) ...
+## 23. підморгувати (verb)
+Source page: https://en.wiktionary.org/wiki/підморгувати#Ukrainian
+1. to wink [with dative or до (do, + genitive) ‘at someone’] (to blink with only one eye as a message, signal, or suggestion) (intransitive)
+2. to wink (to gleam fitfully or intermittently; to twinkle; to flicker) (colloquial, figuratively, intransitive)
+Forms (28): підморгну́ти (perfective semelfactive); підмо́ргувати (imperfective infinitive); підмо́ргувать (imperfective infinitive); підмо́ргуючи (adverbial imperfective present); підмо́ргувавши (adverbial imperfective past); підмо́ргую (first-person imperfective present singular) ...
 
-## 24. різношерстий (adj)
-Source page: https://en.wiktionary.org/wiki/різношерстий#Ukrainian
-1. of differently coloured fur/coats, motley
-2. motley (comprising greatly varied elements, to the point of incongruity) (colloquial, figuratively)
-Forms (27): різноше́рстий (masculine nominative singular); різноше́рсте (neuter nominative singular); різноше́рста (feminine nominative singular); різноше́рсті (nominative plural); різноше́рстого (genitive masculine neuter singular); різноше́рстої (feminine genitive singular) ...
+## 24. позасвідомий (adj)
+Source page: https://en.wiktionary.org/wiki/позасвідомий#Ukrainian
+1. unconscious (without directed thought or awareness)
+Forms (29): позасвідо́мо (adverb); позасвідо́мість (abstract-noun); позасвідо́мий (masculine nominative singular); позасвідо́ме (neuter nominative singular); позасвідо́ма (feminine nominative singular); позасвідо́мі (nominative plural) ...
 
-## 25. розпізнати (verb)
-Source page: https://en.wiktionary.org/wiki/розпізнати#Ukrainian
-1. to recognize, to discern, to identify (verify an entity's identity using signs and characteristics that distinguish it from others) (transitive)
-   - [Tatoeba #4063943, shanghainese] Ти можеш це розпізнати? / Can you identify this?
-Forms (22): розпізнава́ти (imperfective); розпізна́ти (infinitive perfective); розпізна́ть (infinitive perfective); розпізна́вши (adverbial past perfective); розпізна́ю (first-person future perfective singular); розпізна́єш (future perfective second-person singular) ...
+## 25. родзинка (noun)
+Source page: https://en.wiktionary.org/wiki/родзинка#Ukrainian
+1. raisin (plural-normally)
+Forms (15): родзи́нки (genitive); родзи́нки (nominative plural); родзи́нок (genitive plural); родзи́нка (nominative singular); родзи́нки (genitive singular); родзи́нці (dative singular) ...
 
-## 26. руський (adj)
-Source page: https://en.wiktionary.org/wiki/руський#Ukrainian
-1. Rusian (related to the Rus, Kievan Rus)
-   - ру́ська земля́ / land of the Rus, East Slavic lands
-2. Old Ruthenian
-Forms (27): ру́ський (masculine nominative singular); ру́ське (neuter nominative singular); ру́ська (feminine nominative singular); ру́ські (nominative plural); ру́ського (genitive masculine neuter singular); ру́ської (feminine genitive singular) ...
+## 26. рубіж (noun)
+Source page: https://en.wiktionary.org/wiki/рубіж#Ukrainian
+1. frontier
+Forms (18): рубежу́ (genitive); рубежі́ (nominative plural); рубежі́в (genitive plural); рубі́жний (adjective relational); рубі́ж (nominative singular); рубежу́ (genitive singular) ...
 
-## 27. санскрит (noun)
-Source page: https://en.wiktionary.org/wiki/санскрит#Ukrainian
-1. Sanskrit (uncountable)
-Forms (11): санскри́ту (genitive); санскри́тський (adjective relational); санскри́т (nominative singular); санскри́ту (genitive singular); санскри́тові (dative singular); санскри́ту (dative singular) ...
+## 27. сімдесят три (num)
+Source page: https://en.wiktionary.org/wiki/сімдесят_три#Ukrainian
+1. seventy-three (73)
 
-## 28. стискатися (verb)
-Source page: https://en.wiktionary.org/wiki/стискатися#Ukrainian
-1. to contract, to shrink
-   - розши́рюватися і стиска́тися / to expand and contract
-2. to tighten (to become tighter)
-   - се́рце стиска́ється (у кого́сь) / (somebody's) heart tightens / sinks
-3. to clench, to become clenched
-4. to huddle together, to squeeze together
-5. to clasp each other, to squeeze each other
-6. to hug (colloquial)
-Forms (50): сти́снутися (perfective); стиска́тися (imperfective infinitive); стиска́тись (imperfective infinitive); стиска́ться (imperfective infinitive); стиска́ючись (adverbial imperfective present); стиска́вшись (adverbial imperfective past) ...
+## 28. теоцентричний (adj)
+Source page: https://en.wiktionary.org/wiki/теоцентричний#Ukrainian
+1. theocentric
+Forms (27): теоцентри́чний (masculine nominative singular); теоцентри́чне (neuter nominative singular); теоцентри́чна (feminine nominative singular); теоцентри́чні (nominative plural); теоцентри́чного (genitive masculine neuter singular); теоцентри́чної (feminine genitive singular) ...
 
-## 29. ходити з довгою рукою (verb)
-Source page: https://en.wiktionary.org/wiki/ходити_з_довгою_рукою#Ukrainian
-1. to beg, to ask for alms (idiomatic)
+## 29. тривожний (adj)
+Source page: https://en.wiktionary.org/wiki/тривожний#Ukrainian
+1. alarming, disturbing, troubling, unsettling
+Forms (31): триво́жніший (comparative); найтриво́жніший (superlative); триво́жно (adverb); триво́жність (abstract-noun); триво́жний (masculine nominative singular); триво́жне (neuter nominative singular) ...
 
-## 30. швидкозмінний (adj)
-Source page: https://en.wiktionary.org/wiki/швидкозмінний#Ukrainian
-1. fast-changing, rapidly changing
-Forms (28): швидкозмі́нність (abstract-noun); швидкозмі́нний (masculine nominative singular); швидкозмі́нне (neuter nominative singular); швидкозмі́нна (feminine nominative singular); швидкозмі́нні (nominative plural); швидкозмі́нного (genitive masculine neuter singular) ...
+## 30. шлунково-кишковий (adj)
+Source page: https://en.wiktionary.org/wiki/шлунково-кишковий#Ukrainian
+1. gastrointestinal, gastroenteric
+Forms (27): шлунко́во-кишкови́й (masculine nominative singular); шлунко́во-кишкове́ (neuter nominative singular); шлунко́во-кишкова́ (feminine nominative singular); шлунко́во-кишкові́ (nominative plural); шлунко́во-кишково́го (genitive masculine neuter singular); шлунко́во-кишково́ї (feminine genitive singular) ...
