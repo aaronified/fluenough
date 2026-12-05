@@ -1991,7 +1991,7 @@ class KeepSenseTagsTest(unittest.TestCase):
 
 
 class GlossFormOfTest(unittest.TestCase):
-    RULE = {"pattern": r"^(.+?) of (\S+)$", "prefixes": ["third-person singular", "plural"]}
+    RULE = {"pattern": r"^((?:(?! of ).)+) of (\S+)$", "prefixes": ["third-person singular", "plural"]}
 
     def convert(self, records, rules=None):
         return dc.convert(batch_cfg(filters={"gloss_form_of": rules or [self.RULE]}), records)
@@ -2202,6 +2202,51 @@ class ValidateAllIndexOptionTest(unittest.TestCase):
             build_fixture_pack(root)
             (root / "es" / "e0000.jsonl.gz").write_bytes(b"corrupt")
             self.assertEqual(dv.validate_all(root, "skip"), 1)
+
+
+class GlossFormOfFixesTest(unittest.TestCase):
+    RULE = {"pattern": r"^((?:(?! of ).)+) of (\S+)$", "prefixes": ["third-person singular", "plural"]}
+    LAZY = {"pattern": r"^(.+?) of (\S+)$", "prefixes": ["plural"]}
+
+    def convert(self, records, rule=None):
+        return dc.convert(batch_cfg(filters={"gloss_form_of": [rule or self.RULE]}), records)
+
+    def test_a_description_with_of_inside_is_not_converted(self):
+        for gloss in ("plural of a piece of cake", "plural of the king of France"):
+            for rule in (self.RULE, self.LAZY):
+                entries, _ = self.convert([rec("cake"), rec("x", gloss=gloss)], rule)
+                self.assertEqual({e["h"] for e in entries}, {"cake", "x"}, (gloss, rule))
+                self.assertNotIn("fm", entries[0])
+
+    def test_the_possessive_example_is_converted(self):
+        entries, _ = self.convert([rec("halom"), rec("halmom", gloss="third-person singular single-possession possessive of halom")])
+        self.assertEqual(entries[0]["fm"], [["halmom", ["third-person singular single-possession possessive"]]])
+
+    def test_the_tag_is_lower_case_and_the_base_word_loses_trailing_punctuation(self):
+        entries, _ = self.convert([rec("dog"), rec("dogs", gloss="Plural of dog.")])
+        self.assertEqual(entries[0]["fm"], [["dogs", ["plural"]]])
+        entries, _ = self.convert([rec("dog"), rec("dogs", gloss="plural of dog;")])
+        self.assertEqual([f[0] for f in entries[0]["fm"]], ["dogs"])
+
+    def test_an_optional_group_that_does_not_match_does_not_crash(self):
+        rule = {"pattern": r"^(plural)(?: of (\S+))?$", "prefixes": ["plural"]}
+        entries, _ = self.convert([rec("dog"), rec("x", gloss="plural")], rule)
+        self.assertEqual({e["h"] for e in entries}, {"dog", "x"})
+
+
+class EnglishGlossFoldTest(unittest.TestCase):
+    def test_gloss_search_ignores_the_language_lower_map(self):
+        cfg = batch_cfg(search={"lower_map": {"I": "ı", "İ": "i"}, "strip_marks": False})
+        entries = [{"id": "ada#noun", "h": "ada", "p": "noun", "s": [{"g": "Island"}]},
+                   {"id": "italyan#noun", "h": "italyan", "p": "noun", "s": [{"g": "Italian"}]}]
+        with tempfile.TemporaryDirectory() as d:
+            _, pack = entries_pack(cfg, entries, d)
+            for q in ("island", "Island", "ISLAND"):
+                self.assertEqual([pack.entry(r["n"])["h"] for r in pack.gloss(q)], ["ada"], q)
+            for q in ("italian", "Italian", "ITALIAN"):
+                self.assertEqual([pack.entry(r["n"])["h"] for r in pack.gloss(q)], ["italyan"], q)
+            err, _ = dv.validate_pack(cfg, Path(d) / "p")
+            self.assertEqual(err.items, [])
 
 
 if __name__ == "__main__":

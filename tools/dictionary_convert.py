@@ -385,15 +385,21 @@ def match_gloss_form_of(rules: list, gloss: str) -> tuple[str, str] | None:
     """`filters.gloss_form_of`: (description, base word) when [gloss] matches a
     rule's pattern and the description (lower case) is one of the rule's
     prefixes or starts with one at a word boundary; a rule with no prefixes
-    takes any description."""
+    takes any description. The description is returned in lower case, the
+    base word without trailing punctuation. A description holding " of " is
+    refused (the pattern split at the wrong "of")."""
     for rx, prefixes in rules:
         m = rx.search(gloss)
         if not m:
             continue
-        desc, base = m.group(1).strip(), m.group(2).strip()
+        # A group that did not take part (an optional one) is None: no match.
+        desc = (m.group(1) or "").strip()
+        base = (m.group(2) or "").strip().rstrip(".,;:)").strip()
         low = desc.lower()
+        if " of " in f" {low} ":
+            continue          # "plural of a piece of cake": the description swallowed an "of"
         if desc and base and (not prefixes or any(low == p or low.startswith(p + " ") for p in prefixes)):
-            return desc, base
+            return low, base
     return None
 
 

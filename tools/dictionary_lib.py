@@ -256,7 +256,8 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
             except re.error as e:
                 raise ConfigError(f"{where}: filters.gloss_form_of[{i}] {item['pattern']!r}: {e}") from e
             need(rx.groups >= 2, f"filters.gloss_form_of[{i}].pattern needs two groups: "
-                                 "the description, then the base word")
+                                 "the description, then the base word (a group that does not "
+                                 "take part in a match makes the sense stay as it is)")
     hf = flt.get("headword_form")
     if hf is not None:
         need(isinstance(hf, dict) and isinstance(hf.get("tag"), str) and hf["tag"].strip()
@@ -332,6 +333,16 @@ def fold(text: str, cfg: dict) -> str:
     if sr["strip_marks"]:
         s = "".join(c for c in s if not unicodedata.combining(c))
     return unicodedata.normalize("NFC", s)
+
+
+def english_fold_cfg(cfg: dict) -> dict:
+    """[cfg] for folding English (the gloss index's keys and queries): the
+    language's fold without `search.lower_map`, which maps the language's own
+    letters (Turkish `I`) and would break English words (`Island`)."""
+    sr = cfg["search"]
+    if not sr.get("lower_map"):
+        return cfg
+    return {**cfg, "search": {k: v for k, v in sr.items() if k != "lower_map"}}
 
 
 def has_latin(text: str) -> bool:

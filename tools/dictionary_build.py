@@ -37,7 +37,7 @@ PAREN = re.compile(r"\([^)]*\)")
 def gloss_words(gloss: str, min_len: int, cfg: dict) -> list[str]:
     out = []
     for w in WORD.findall(PAREN.sub(" ", gloss)):
-        k = dl.fold(w, cfg)
+        k = dl.fold(w, dl.english_fold_cfg(cfg))
         if len(k) >= min_len and k not in STOP and k not in out:
             out.append(k)
     return out
