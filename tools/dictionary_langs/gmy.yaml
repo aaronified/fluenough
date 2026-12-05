@@ -74,9 +74,18 @@ filters:
   max_forms: 320
   max_related: 12
   etymology_max_chars: 500
+examples:
+  # Native side only, applied after folding: drops any example holding a Latin
+  # letter (transliteration lines, tablet references).
+  block_patterns: ["[a-z]"]
 engines:
   reading: false
-checks: []
+checks:
+  - {query: "𐀀𐀓𐀫", id: "𐀀𐀓𐀫#noun", via: "h"}
+  - {query: "𐀀𐀗𐀳", id: "𐀀𐀗#noun", via: "f"}
+  - {query: "silver", id: "𐀀𐀓𐀫#noun", via: "g"}
+  - {query: "king", id: "𐀷𐀙𐀏#noun", via: "g"}
+  - {query: "wine", id: "𐀺𐀜#noun", via: "g"}
 collation:
   sort: "codepoint-nfc"
   alphabet: ["𐀀", "𐀁", "𐀂", "𐀃", "𐀄", "𐀅", "𐀆", "𐀇", "𐀈", "𐀉", "𐀊", "𐀋", "𐀍", "𐀎", "𐀏", "𐀐", "𐀑", "𐀒", "𐀓", "𐀔", "𐀕", "𐀖", "𐀗", "𐀘", "𐀙", "𐀚", "𐀛", "𐀜", "𐀝", "𐀞", "𐀟", "𐀠", "𐀡", "𐀢", "𐀣", "𐀤", "𐀥", "𐀦", "𐀨", "𐀩", "𐀪", "𐀫", "𐀬", "𐀭", "𐀮", "𐀯", "𐀰", "𐀱", "𐀲", "𐀳", "𐀴", "𐀵", "𐀶", "𐀷", "𐀸", "𐀹", "𐀺", "𐀼", "𐀽", "𐀿", "𐁀", "𐁁", "𐁂", "𐁃", "𐁄", "𐁅", "𐁆", "𐁇", "𐁈", "𐁉", "𐁊", "𐁋", "𐁌", "𐁍"]
