@@ -1,0 +1,223 @@
+# The Swahili dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "sw"
+name: "Swahili"
+# Swahili's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. A headword with a letter outside it is skipped
+# and listed. No other-script spelling exists for Swahili in the source, so
+# `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Swahili"
+    url: "https://kaikki.org/dictionary/Swahili/kaikki.org-dictionary-Swahili.jsonl"
+    lang_code: "sw"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Swahili"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: Swahili is `swh`, the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "swh"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code.
+  # Swahili's extract also has `name` (proper nouns), `prefix`, `infix`, `suffix`,
+  # `interfix` (the noun-class and verb affixes), `symbol`, `character`: not
+  # kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # A form row with any of these tags is dropped.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  # A table row that joins two spellings without spaces (`-likuwako/-likuwa`,
+  # 42 rows, all of the locative verbs wako, wapo, wamo) is split into one row
+  # per spelling, with the same tags.
+  form_split: {separator: "/"}
+  # The two senses the source topics `sexuality` (simikwa and simika "to have an
+  # erection") are dropped; an entry left with no sense goes with them.
+  # Explicit glosses that carry no vulgar tag in the source (as ja.yaml and zh.yaml): whole
+  # words, case insensitive. The crude words and the slang for the act are dropped; anatomical
+  # words (penis, vagina, anus) stay, they are ordinary dictionary words.
+  drop_gloss_patterns:
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+  drop_sense_topics: ["sexuality"]
+  # Wiktionary's Swahili verb tables hold note rows that are not forms ("Some
+  # forms not commonly seen ...", "General positive (positive subject concord +
+  # ... )"), rows that give two forms joined by " / ", and the words "positive
+  # subject concord + " in front of a tense stem. The notes are cut whole
+  # (the form is empty, so the row goes), the second form after " / " is cut,
+  # and the concord words are cut, leaving the stem (-likufa). Applied in order.
+  form_strip:
+    - "^Some forms not commonly.*$"
+    - "^[A-Z][A-Za-z ]* \\(.*\\)$"
+    - "^\\[please provide\\]$"
+    - " / .*$"
+    - "^(?:positive|negative) subject concord \\+ "
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words after lower-casing and removing accents (so `coño` is `cono`), and
+  # `block_patterns` (regular expressions searched in each such word). Ordinary
+  # words (`matar`, `huevos`, `retrasado`) are left alone. The validator proves
+  # none is left in a pack.
+  max_digits: 4
+  # Swahili words judged (uchi, nakedness, is blocked like the nude and naked
+  # words of the other packs) (whole words, lower-cased, accents removed). Sexual
+  # and explicit terms, slurs, rape, suicide and hanging only where the word
+  # has no ordinary use. Left alone on purpose because they have an everyday
+  # sense: nyonga (hip), mnyonge (poor), ziwa (breast; also
+  # lake), tako (buttocks, also bottom of anything), kafiri (unbeliever),
+  # mjinga (fool), mwanaharamu (scoundrel, bastard), chokora, kitanzi (noose,
+  # also loop), hedhi, mapenzi (love), jinsia (gender), jamii (society),
+  # tabaka (layer), kuua (to kill), kuchinja (to slaughter).
+  block_words:
+      ["uchi", "ngono", "kuma", "mboo", "uume", "uke", "kisimi", "korodani", "mkundu",
+       "shahawa", "manii", "matiti", "kondomu", "kondom", "ponografia",
+       "ponografi", "picha za ngono", "zinaa", "uzinzi", "mzinzi", "mzinifu",
+       "kuzini", "malaya", "umalaya", "kahaba", "ukahaba", "changudoa",
+       "shoga", "mashoga", "ushoga", "msenge", "wasenge", "msagaji",
+       "ubakaji", "mbakaji", "wabakaji", "kubaka", "kunyongwa", "kujiua",
+       "mnyongaji", "kujinyonga", "kulawiti", "ulawiti", "mlawiti",
+       "ukeketaji", "kukeketa", "tatoeba"]
+  # Verb forms carry subject, tense and object prefixes, so a stem is searched
+  # inside each word (regular expressions): rape (-baka), hang or strangle
+  # (-nyonga, only after a verb prefix, so the noun nyonga "hip" stays), kill
+  # oneself (-jiua), sodomise (-lawiti), have sex (-jamiiana), commit adultery
+  # (-zini), cut (FGM, -keketa).
+  block_patterns:
+      ["^(?:ku|ni|tu|m|wa|u|a|ana|ali|ata|ame|nili|nita|nina|nime|tuli|tuta|tuna|tume|wali|wata|wana|wame|uli|uta|una|ume)baka(?:$|[aeiuo]|ji)",
+       "^(?:ku|a|ana|ali|ata|ame|ni(?:li|na|ta|me)|tu(?:li|na|ta|me)|wa(?:li|na|ta|me)|u(?:li|na|ta|me))ji?nyong",
+       "^(?:m|u)nyongaji", "^(?:ku|a|ni|tu|wa|u|ana|ali|ata|ame|wali|wana|wata|wame)ji(?:ua|ue|uwa)",
+       "^(?:ku|a|ni|tu|wa|u|ana|ali|ata|ame|wali|wana|wata|wame)?lawiti", "jamiiana",
+       "^(?:ku|a|ni|tu|wa|u|ana|ali|ata|ame|wali|wana|wata|wame)?zini(?:$|a|wa|fu)",
+       "^zinaa", "^uzinzi", "^(?:ku|a|ni|tu|wa|u|ana|ali|ata|ame|wali|wana|wata|wame)?keketa",
+       "^pedofil", "^ponogra", "^ngono", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (take one's own life, take
+  # one's life, the marriage act).
+  block_phrases:
+      ["\\w*jito\\w* uhai\\b", "\\bkuchukua uhai wake mwenyewe\\b",
+       "\\bkujitoa uhai\\b", "\\bkujikatia uhai\\b", "\\btendo la ndoa\\b",
+       "\\bkujinyonga\\b", "\\bkujiua\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["tz", "ke", "ug"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many (`para`, `perro`, `madre`, `ir`) is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text (`nombre` the interjection).
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Swahili
+# engine (broad IPA, e.g. `kiˈtabu`); decks/sw/sw-phonetics.yaml (narrow [ ]
+# form) lives on decks-live; the path below resolves on the pack branch. The
+# Latin headword is its own reading, so `reading` is false (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  phonetic_rules: "decks/sw/sw-phonetics.yaml"
+  variety: "Standard Swahili (Kiunguja) as tools/transcribe.py writes it (broad IPA, narrow [ ] form from the decks/sw phonetic rules)"
+# Searches the built pack must answer (a gate of dictionary_validate.py): the
+# query, the entry id it must find, and how (headword `h`, a form of it `f`,
+# an English gloss `g`).
+checks:
+  - {query: "kitabu", id: "kitabu#noun", via: "h"}
+  - {query: "shule", id: "shule#noun", via: "h"}
+  - {query: "mtoto", id: "mtoto#noun", via: "h"}
+  - {query: "watoto", id: "mtoto#noun", via: "f"}
+  - {query: "penda", id: "penda#verb", via: "h"}
+  - {query: "kupenda", id: "penda#verb", via: "f"}
+  - {query: "book", id: "kitabu#noun", via: "g"}
+  - {query: "school", id: "shule#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Primary letters in order; a longer unit wins; accents are secondary.
+  # Swahili's digraphs (ch, sh, ng', ny, dh, gh, th) are not letters of their own
+  # in the app's collation: the alphabet is a to z.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Where marks are letters (Indic scripts) set `strip_marks` to false.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

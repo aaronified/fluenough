@@ -1,0 +1,315 @@
+# The Hungarian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "hu"
+name: "Hungarian"
+# Hungarian's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. A headword with a letter outside it is skipped
+# and listed (the extract has one, an Old Hungarian script word). No
+# other-script spelling exists for Hungarian in the source, so
+# `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (590 MB, 78,895 records).
+    dump: "Hungarian"
+    url: "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl"
+    lang_code: "hu"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Hungarian"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "hun"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Left out:
+  # proper nouns (`name`, 3,081), `suffix`, `prefix`, `interfix`, `character`,
+  # `symbol`, `punct` and the single `classifier`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    postp: "postp"
+  # A sense with any of these tags is dropped. SENSE tags are lower case here
+  # (the converter lower-cases the source's). The standard safety set, plus
+  # `dialectal`, `regional` and `transylvania` (local varieties a learner of
+  # the standard language is not taught) and `pronunciation-spelling`.
+  # `slang`, `informal`, `colloquial`, `dated`, `euphemistic`, `childish` senses
+  # are kept, shown with their tag. The tag `taboo` does not occur in the
+  # extract (`vulgar` 95, `offensive` 21, `derogatory` 352 do).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "regional",
+                    "transylvania", "pronunciation-spelling", "hypercorrect"]
+  # A form row with any of these tags is dropped: the source's table markers
+  # (`class` is the vowel-harmony note, `table-tags`, `inflection-template`,
+  # `canonical`), the deprecated or marginal rows, and the one-letter
+  # abbreviation rows. `error-unrecognized-form` rows are KEPT: in the Hungarian
+  # extract they are the ordinary conjugation and the possessive `-é` rows of
+  # real forms (1.5 million of 3.4 million rows).
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "abbreviation", "initialism", "acronym", "dialectal",
+                   "pronunciation-spelling", "nonstandard", "uppercase",
+                   "lowercase"]
+  forms_in_script: true
+  # Senses the source topics as sexuality (explicit senses with no vulgar tag) are dropped.
+  # Explicit glosses that carry no vulgar tag in the source (as ja.yaml and zh.yaml): whole
+  # words, case insensitive. The crude words and the slang for the act are dropped; anatomical
+  # words (penis, vagina, anus) stay, they are ordinary dictionary words.
+  drop_gloss_patterns:
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+  drop_sense_topics: ["sexuality"]
+  # The Hungarian tables hold their own notes as rows (`back harmony`,
+  # `definite forms are not used`, `intransitive verb`, `Two additional past
+  # tenses: ...`, `Indicative past forms followed by volna`) and periphrastic
+  # past rows (`ment vala`): every one has a space, and a real single-word
+  # form never does. A form with a space is cut to nothing and dropped. Cost:
+  # the few forms of a multi-word headword (a phrase) are not kept.
+  form_strip:
+    - "^.* .*$"
+  # A sense whose whole gloss is "<description> of <word>" for one of these
+  # descriptions is a form row of that word (the possessive, participle,
+  # essive and object-conjugation forms the source writes as plain glosses);
+  # ordinary glosses such as "all of us" or "bus station (... of routes)" do
+  # not start with one of the prefixes and stay.
+  gloss_form_of:
+    - pattern: '^((?:(?! of ).)+) of (\S+)(?:[ ,:;].*)?$'
+      prefixes: ["first-person", "second-person", "third-person", "verbal participle",
+                 "essive-modal", "essive-formal", "unique identification form"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself, cutting the wrists), condoms, the word Tatoeba,
+  # e-mail addresses, links, and more than `max_digits` digits. Whole words after
+  # lower-casing. Hungarian letters with accents (á é í ó ö ő ú ü ű) are letters of
+  # their own and search.strip_marks is false, so the block lists KEEP them
+  # (NFC). `block_patterns` are regular expressions searched in each word, for
+  # stems and endings (Hungarian is agglutinative: a stem is followed by case
+  # and person endings).
+  #
+  # `szex` is blocked in compounds, but its everyday look-alikes are kept:
+  # `szextett`/`szexta` (sextet, sixth form), `szexagezimális`. `szarvas`
+  # (deer), `szarka` (magpie), `szarv` (horn) and `szár` (stem) are NOT blocked:
+  # only the exact forms of `szar` (shit) are.
+  #
+  # Left out on purpose, because they have an ordinary sense, are mild, or I am
+  # not sure of them (not blocked, may appear), listed for the architect:
+  #   köcsög (jerk; also a jar), barom (animal; also an insult), cigány (the
+  #   usual name of the Roma; some find it offensive), meleg (warm; also gay),
+  #   homoszexuális and leszbikus (ordinary words; `szex` does not catch
+  #   them), zsidó, feka (black; slang for a black person), csicska, hülye,
+  #   idióta, kretén, szemét (rubbish; also an insult), rohadt (rotten; also
+  #   damn), franc and fene and fenébe (mild curses), basszus (bass, the voice;
+  #   also a mild curse), szopik (to suck, also of a baby), szopó, pöcs (a fruit
+  #   stalk; also vulgar for penis), tök and tökös (pumpkin, balls), töke,
+  #   here (drone; also a testicle), hüvely (sheath; also vagina), cici (boob,
+  #   childish), mell and mellbimbó (breast, nipple), cafka (slut or scrap),
+  #   kerítő (matchmaker; also pimp), vibrátor, húgy (urine), pisil, fing
+  #   (fart), kéj and kéjes (pleasure), erőszakol (to force; also to rape; only
+  #   `megerőszak-` and `nemi erőszak` are blocked), zaklat (to harass), gumi
+  #   (rubber; also condom), fogamzásgátló (contraceptive), meztelen (naked),
+  #   ölel and megölel (hug: the self-kill phrases below do not match them),
+  #   nemigen (not really: `nemi` is blocked only as a whole word), faszi
+  #   (slang for a guy), faszén (charcoal: the `fasz` stems are anchored on
+  #   the vulgar endings, never `^fasz`), akasztófa (gallows), csukló (wrist, ordinary: only the cut-the-wrists
+  #   phrases are blocked).
+  # Batch-3 review additions (examples only): `kanos` (horny), the plural
+  # possessives of `mell` (breasts: `melleid`; the bare `mell` stays, and so do
+  # `mellett`, `mellé`, `mellkas`), `töke` and its possessives (testicle; `tök`,
+  # pumpkin or very, stays; `tőke`, capital, is another spelling), `heréj-`
+  # (testicles), `okádék`, `beszar-`, `meztelen-` (naked), `fing-` (fart), and
+  # phrases for the insults `egy barom` / `barom vagy` (`barom` alone is cattle,
+  # also `baromfi`, `barométer`, `baromi`) and `kissé fogyatékos` / `te
+  # fogyatékos` (`fogyatékos` alone, disabled, stays; the English side cannot
+  # block `retarded`: tools/dictionary_block_en.yaml is shared).
+  # (batch-3 review) About 5,700 of 74,664 records have only senses that are
+  # inflected forms written as plain glosses (`third-person singular
+  # single-possession possessive of halom`) with no form_of, alt_of or form-of
+  # tag: `filters.gloss_form_of` turns them into form rows of their base word.
+  max_digits: 4
+  block_words:
+      ["szex", "szexuális", "szexuálisan", "szexualitás", "szexi", "szexis", "szexshop",
+       "szexfilm", "szextárs", "szexuálpszichológia", "nemi", "közösülés", "közösül",
+       "szeretkezik", "szeretkezni", "szeretkezett", "pénisz", "péniszt", "péniszek",
+       "péniszét", "hímvessző", "hímvesszője", "herezacskó", "vagina", "vaginát",
+       "csikló", "csiklót", "orgazmus", "orgazmust", "orgia", "orgiák", "erekció",
+       "erekciója", "ondó", "ondót", "sperma", "spermát", "spermium", "spermiumok",
+       "onanizál", "onanizmus", "maszturbál", "maszturbáció", "maszturbációt",
+       "pornó", "pornót", "pornográf", "pornográfia", "pornográfiát", "erotika",
+       "erotikus", "erotikát", "prostituált", "prostituáltak", "prostituáltat",
+       "prosti", "prostik", "prostitúció", "prostitúciót", "bordély", "bordélyház",
+       "bordélyban", "örömlány", "örömlányok", "szajha", "szajhák", "ringyó", "ringyók",
+       "lotyó", "lotyók", "ribanc", "ribancok", "kéjnő", "kéjenc", "kéjgyilkos",
+       "kéjgyilkosság", "pedofil", "pedofília", "pedofilt", "vérfertőzés", "vérfertőző",
+       "molesztál", "molesztálás", "molesztálta", "dildó", "dildót",
+       "kurva", "kurvák", "kurvát", "kurvára", "kurvanyád", "kurvaanyád", "kurafi",
+       "fasz", "faszt", "faszok", "faszom", "faszfej", "faszkalap", "faszság", "faszba",
+       "faszért", "faszra", "fasza", "pina", "pinát", "pinája", "pinák", "pinába", "pinából",
+       "pinával", "geci", "gecit", "gecis", "segg", "seggét", "seggel", "seggfej",
+       "seggfejek", "seggembe", "seggedbe", "seggébe", "picsa", "picsát", "picsába",
+       "picsák", "csöcs", "csöcsök", "csöcsét", "basz", "baszik", "baszd", "baszni",
+       "baszás", "baszott", "bassza", "basszon", "basszák", "basszuk", "basszam",
+       "basszad", "basszanak", "kibaszott", "elbaszott", "megbaszott", "kefél",
+       "kefélés", "kúr", "kúrni", "kúrja", "kúrják",
+       "szar", "szart", "szarok", "szarul", "szarnak", "szarral", "szarba", "szarban",
+       "szaros", "szarság", "szarok", "szarik", "szarni", "szarta", "szarj", "szarházi",
+       "szarjankó", "fos", "fosok", "fost", "fosik", "fosni", "fosott",
+       "fostalicska",
+       "buzi", "buzik", "buzit", "buzis", "buzizik", "néger", "négerek", "négert",
+       "négerkirály", "mongoloid", "rohadék", "rohadékok", "rohadékot",
+       "óvszer", "óvszert", "óvszerek", "gumióvszer", "kondom", "kondomot", "kondomok",
+       "öngyilkos", "öngyilkosság", "öngyilkosságot", "öngyilkosok", "öngyilkolt",
+       "öngyilkol", "öngyilkosság", "felakaszt", "felakasztotta", "felakasztja",
+       "felakasztották", "felakasztani", "felakasztják", "tatoeba",
+       "shit", "shitty", "fuck", "fucking", "fucked", "fucker", "motherfucker", "bitch",
+       "cunt", "pussy", "dick", "cock"]
+  block_patterns:
+      ["szex(?!t|ta|ag)", "szexuál", "^közösül", "^szeretkez",
+       "^pénisz", "^hímvessz", "^herezacs", "^vagin", "^orgazm", "^orgia", "^erekci",
+       "^sperm", "^maszturb", "^onan", "^pornó", "^pornogr", "^erotik", "^prostitu",
+       "^prosti$", "^bordély", "^örömlán", "^szajh", "^ringy", "^lotyó", "^ribanc",
+       "^kéjn", "^kéjenc", "^kéjgyilk", "^pedofil", "^vérfertőz", "^molesztál",
+       "^dild", "^kurv", "^kuraf", "^fasz(?:f|k|ság|ba$|om$|od$|át$|ával$|nak$|t$|ok$|ra$|ért$)", "^geci", "^segg", "^picsa", "^picsá",
+       "^csöcs", "basz(?:ik|ott|ni|ás|d)$", "^basz(?!k)", "^kefél", "^szarház",
+       "^szarjank", "^buzi", "^néger", "^mongoloid", "^rohadék", "^óvszer", "^gumióvszer",
+       "^kondom", "megerőszak", "^öngyilk", "^felakaszt", "^pornó", "^tatoeba",
+       "^kanos", "^mell(?:ei|eid|eim|eik|eink|eitek)$", "^töke(?:i|im|id|ik|ink|itek|it)?$", "^tökét$",
+       "^heréj", "^okádék", "^beszar", "^meztelen", "^fing(?:ik|ott|ni|ás|j|om|od)?$"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (kill oneself, hang, drown,
+  # shoot, burn oneself, cut the wrists, throw oneself in front of a train, end
+  # one's life), `nemi erőszak` (rape), and the curse `a fene egye meg` is
+  # left alone. Hungarian reflexive: magam, magad, magát, magunkat, magatokat.
+  block_phrases:
+      ["\\bnemi erőszak",
+       "\\begy (?:\\w+ )?barom\\b", "\\bbarom vagy\\b", "\\bkissé fogyatékos\\b",
+       "\\bte fogyatékos\\b", "\\bfogyatékos vagy\\b",
+       "\\bmegöl(?:ni|tem|ted|te|tük|tétek|ték|töm|öm|öd|i|ik|ném|néd|né|nénk|nék|je|jem|jed)\\b (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\b(?:magam|magad|magát|magunkat|magatokat) (?:\\w+ ){0,2}megöl(?:ni|tem|ted|te|tük|tétek|ték|töm|öm|öd|i|ik|ném|néd|né|nénk|nék|je|jem|jed)\\b",
+       "\\bfelköt\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\bfelakaszt\\w* (?:\\w+ ){0,3}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\b(?:magam|magad|magát|magunkat|magatokat) (?:\\w+ ){0,3}fel(?:akaszt|köt)\\w*",
+       "\\bagyon(?:lő|lövi|lövöm|lövöd|lőtte|lőtt|lövés)\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\b(?:magam|magad|magát|magunkat|magatokat) (?:\\w+ ){0,2}agyon(?:lő|lövi|lövöm|lövöd|lőtte|lőtt)\\w*",
+       "\\bvízbe (?:\\w+ ){0,2}(?:fojt|öl)\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\b(?:magam|magad|magát|magunkat|magatokat) (?:\\w+ ){0,2}vízbe (?:\\w+ ){0,2}(?:fojt|öl|vet|dob)\\w*",
+       "\\bvízbe fojt\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\bvéget vet\\w* (?:\\w+ ){0,2}élet(?:ének|emnek|ednek|ünknek|üknek)\\b",
+       "\\b(?:elvesz|elvett|elvenni|elveszi|elveszem|kiolt|kioltja|kioltani|kioltotta)\\w* (?:\\w+ ){0,3}saját élet\\w*",
+       "\\b(?:felvág|átvág|elvág|vág)\\w* (?:\\w+ ){0,4}(?:ere(?:it|id|im)|csuklój|csuklód|csuklóm)\\w*",
+       "\\b(?:ere(?:it|id|im)|csuklój|csuklód|csuklóm)\\w* (?:\\w+ ){0,3}(?:felvág|átvág|elvág|vágta|vágja|vágom)\\w*",
+       "\\b(?:fel|meg)gyújt\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
+       "\\bfelégeti (?:\\w+ ){0,2}magát\\b",
+       "\\bvet\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat) (?:\\w+ ){0,3}(?:vonat|metró|híd|tető|erkély)\\w*",
+       "\\b(?:vonat|metró|villamos|kocsi|autó)\\w* elé (?:\\w+ ){0,2}vet\\w* (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat)\\b",
+       "\\bugr\\w* (?:\\w+ ){0,3}(?:vonat|metró|híd|tető|erkély|ablak)\\w* (?:\\w+ ){0,3}(?:magam|magad|magát)\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["hu"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No IPA (omitted rather than shipped wrong): tools/transcribe.py has no
+# Hungarian engine (`transcribe('...', 'hu')` raises KeyError) and `decks/hu/`
+# has no `hu-phonetics.yaml` on main or decks-live. Wiktionary's own IPA is not
+# copied. The Latin headword is its own reading, so `reading` is false (owner,
+# 2026-12-04).
+engines:
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "ház", id: "ház#noun", via: "h"}
+  - {query: "Ház", id: "ház#noun", via: "h"}
+  - {query: "házat", id: "ház#noun", via: "f"}
+  - {query: "szép", id: "szép#adj", via: "h"}
+  - {query: "megy", id: "megy#verb", via: "h"}
+  - {query: "mész", id: "megy#verb", via: "f"}
+  - {query: "ő", id: "ő#pron", via: "h"}
+  - {query: "kór", id: "kór#noun", via: "h"}
+  - {query: "kor", id: "kor#noun", via: "h"}
+  - {query: "house", id: "ház#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # The traditional Hungarian alphabet (NFC), digraphs and the trigraph dzs as
+  # letters of their own: a á b c cs d dz dzs e é f g gy h i í j k l ly m n ny o ó
+  # ö ő p q r s sz t ty u ú ü ű v w x y z zs. A longer unit beats its letters
+  # (`cs` is one letter, not `c` then `s`; `dzs` beats `dz`). Not listed, so they
+  # sort with their own letter by code point: none (all 9 accented vowels are
+  # listed). The letter rail also gets `cs`, `dz`, `dzs`, `gy`, `ly`, `ny`,
+  # `sz`, `ty`, `zs` as jump letters.
+  alphabet: ["a", "á", "b", "c", "cs", "d", "dz", "dzs", "e", "é", "f", "g", "gy",
+             "h", "i", "í", "j", "k", "l", "ly", "m", "n", "ny", "o", "ó", "ö", "ő",
+             "p", "q", "r", "s", "sz", "t", "ty", "u", "ú", "ü", "ű", "v", "w", "x",
+             "y", "z", "zs"]
+search:
+  # The search key of a word: NFKD, lower case, marks KEPT (`false`) because the
+  # accented vowels are letters of their own with a long/short pair that makes
+  # different words (o/ó: `kor` age, `kór` disease; ö/ő: `tör` breaks, `tőr`
+  # dagger; u/ú: `tud` knows, `túd`; ü/ű: `tür`, `tűr` bears; `ő` is `o` plus a
+  # double acute in NFKD, so `true` would merge `ő` into `o`, `ű` into `u`).
+  # Consequence: a learner who types `szep` does not find `szép`, nor `ora` `óra`;
+  # they must type the accent (as for Swedish).
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
