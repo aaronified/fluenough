@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import '../core/data/sentence_bank.dart';
+import '../core/logs/log_entry.dart' show describeError;
 import '../core/models/card.dart';
 import '../core/models/deck.dart' show DeckKind;
 import '../core/models/review_event.dart';
@@ -12,6 +14,71 @@ import 'app_state.dart';
 import 'deck_catalog.dart';
 import 'session.dart';
 import '../core/private/private_ids.dart';
+
+/// What was last made of a language's two bank texts, kept while they stay
+/// the same.
+typedef BankSourcesMemo = ({
+  String answers,
+  String? bankPath,
+  String? bank,
+  List<ClozeSource> sources,
+});
+
+/// The memo of each state, by language.
+final Expando<Map<String, BankSourcesMemo>> _bankMemos =
+    Expando<Map<String, BankSourcesMemo>>('bankSources');
+
+/// The cloze sentences of [language]'s answers in [texts] (the downloaded
+/// shared files, by path): none when [texts], the answers or the bank is
+/// missing, or a file cannot be read, which [log] is told once. [memo] keeps
+/// the result while the two texts stay the same.
+List<ClozeSource> bankClozeSourcesFor(
+  String language,
+  Map<String, String>? texts, {
+  required Map<String, BankSourcesMemo> memo,
+  required void Function(String message) log,
+}) {
+  final answersText = texts?['decks/$language/$language-sentence-answers.yaml'];
+  if (texts == null || answersText == null) return const <ClozeSource>[];
+  final kept = memo[language];
+  if (kept != null && kept.answers == answersText) {
+    final path = kept.bankPath;
+    if (kept.bank == (path == null ? null : texts[path])) return kept.sources;
+  }
+  String? bankPath;
+  String? bankText;
+  try {
+    final answers = parseSentenceAnswers(answersText);
+    bankPath = 'decks/sentence-bank-${answers.bank}.yaml';
+    bankText = texts[bankPath];
+    var sources = const <ClozeSource>[];
+    if (bankText != null) {
+      final bank = parseSentenceBank(bankText);
+      final forBank = answers.forBank(bank);
+      for (final problem in <String>[...bank.problems, ...forBank.problems]) {
+        log('Sentence bank: $problem');
+      }
+      sources = bankClozeSources(bank, forBank);
+    }
+    memo[language] = (
+      answers: answersText,
+      bankPath: bankPath,
+      bank: bankText,
+      sources: sources,
+    );
+    return sources;
+  } on Object catch (e, stack) {
+    log(describeError('The sentence bank of $language', e, stack));
+    // Remembered, so a file that cannot be read is told once.
+    memo[language] = (
+      answers: answersText,
+      bankPath: bankPath,
+      bank: bankText,
+      sources: const <ClozeSource>[],
+    );
+    return const <ClozeSource>[];
+  }
+}
 
 /// A rule of a rules deck, and the deck that gives it.
 typedef RuleEntry = ({Rule rule, DeckEntry deck});
@@ -81,22 +148,33 @@ extension UnlockState on AppState {
             if (entry.deck.kind == DeckKind.vocab) ...entry.cards,
         ],
         isKnown: gate.isWordKnown,
+        bankSources: _bankClozeSourcesOf(language),
       ),
     );
   }
 
-  /// Whether [card] can be asked as a cloze now.
-  bool canCloze(Card card) {
-    final language = deckOf(card)?.language.code;
-    return language != null && clozeBankFor(language).canAsk(card);
-  }
-
-  /// The cloze of one of [card]'s sentences, drawn with [random], or null.
-  Cloze? clozeFor(Card card, {required Random random}) {
-    final language = deckOf(card)?.language.code;
-    return language == null
-        ? null
-        : clozeBankFor(language).make(card, random: random);
+  /// The sentences of [language]'s answers to the sentence bank, from the
+  /// deck-owned files downloaded with the decks (Plan-Sentence-Building): none
+  /// where the language has no answers, the app has not downloaded them, or
+  /// the learner's course is not taught from English (the bank's meanings are
+  /// English). Never throws: what cannot be read costs the bank sentences, not
+  /// the cloze. Read again only when the two texts change, and what could not
+  /// be read is logged then, not on every rebuild of the bank.
+  List<ClozeSource> _bankClozeSourcesOf(String language) {
+    try {
+      if (courseNative(language) != 'en') return const <ClozeSource>[];
+      return bankClozeSourcesFor(
+        language,
+        deckDownloads?.sharedTexts,
+        memo: (_bankMemos[this] ??= <String, BankSourcesMemo>{}),
+        log: this.log.warning,
+      );
+    } on Object catch (e, stack) {
+      this.log.warning(
+        describeError('The sentence bank of $language', e, stack),
+      );
+      return const <ClozeSource>[];
+    }
   }
 
   List<KindedCard> _kindedCards(String language) => <KindedCard>[
