@@ -1,6 +1,6 @@
 # Spot check: Hindustani dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 20218. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 20217. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. अथाह (adj)
 Source page: https://en.wiktionary.org/wiki/अथाह#Hindi
@@ -311,34 +311,30 @@ Source page: https://en.wiktionary.org/wiki/लोहा_जारेय#Hindi
 IPA /loːɦaː dʒaːreːj/ [loːɦaː dʒaːreːj]
 1. iron oxide
 
-## 47. शक्ति (noun, f)
-Source page: https://en.wiktionary.org/wiki/शक्ति#Hindi
-IPA /ʃəkt̪ɪ/ [ʃəkt̪ɪ]
-1. power, energy, potency
-   - दो सौ घोड़ों की शक्ति इस कल में है। / This machine has the power of two hundred horses.
-2. strength
-   - अगर हम अपनी सेनाएँ मिलाए हमारी शक्ति बढ़ जाएगी। / If we combine our armies our strength will increase.
-3. force
-   - हमें विध्वंसक शक्ति का प्रयोग करना पड़ा। / We had to use destructive force.
-4. ability; reach
-   - शक्ति के बाहर / beyond one's ability
-Forms (6): शक्ति (direct singular); शक्तियाँ (direct plural); शक्ति (oblique singular); शक्तियों (oblique plural); शक्ति (singular vocative); शक्तियो (plural vocative)
+## 47. शक्तिमान (noun, m)
+Source page: https://en.wiktionary.org/wiki/शक्तिमान#Hindi
+IPA /ʃəkt̪ɪmaːn/ [ʃəkt̪ɪmaːn]
+1. a powerful person
+Forms (6): शक्तिमान (direct singular); शक्तिमान (direct plural); शक्तिमान (oblique singular); शक्तिमानों (oblique plural); शक्तिमान (singular vocative); शक्तिमानो (plural vocative)
 
-## 48. शयन (noun, m)
-Source page: https://en.wiktionary.org/wiki/शयन#Hindi
-IPA /ʃəjən/ [ʃəjən]
-1. sleep, sleeping, resting
-2. bed
-Forms (6): शयन (direct singular); शयन (direct plural); शयन (oblique singular); शयनों (oblique plural); शयन (singular vocative); शयनो (plural vocative)
+## 48. शयनकक्ष (noun, m)
+Source page: https://en.wiktionary.org/wiki/शयनकक्ष#Hindi
+IPA /ʃəjnkəkʃ/ [ʃəjŋkəkʃ]
+1. bedroom, dormitory, bedchamber
+Forms (6): शयनकक्ष (direct singular); शयनकक्ष (direct plural); शयनकक्ष (oblique singular); शयनकक्षों (oblique plural); शयनकक्ष (singular vocative); शयनकक्षो (plural vocative)
 
-## 49. सर्किल (noun, m)
-Source page: https://en.wiktionary.org/wiki/सर्किल#Hindi
-IPA /sərkɪl/ [sərkɪl]
-1. circle
-Forms (6): सर्किल (direct singular); सर्किल (direct plural); सर्किल (oblique singular); सर्किलों (oblique plural); सर्किल (singular vocative); सर्किलो (plural vocative)
+## 49. सर्जन (noun, m)
+Source page: https://en.wiktionary.org/wiki/सर्जन#Hindi
+IPA /sərdʒən/ [sərdʒən]
+1. creation, making
+2. abandonment, release
+3. surgeon
+   - [Tatoeba #3638956, sabretou] सर्जन मैं हूँ। / I'm the surgeon.
+Forms (6): सर्जन (direct singular); सर्जन (direct plural); सर्जन (oblique singular); सर्जनों (oblique plural); सर्जन (singular vocative); सर्जनो (plural vocative)
 
-## 50. हाल-चाल (noun, m)
-Source page: https://en.wiktionary.org/wiki/हाल-चाल#Hindi
-IPA /ɦaːltʃaːl/ [ɦaːltʃaːl]
-1. condition, state
-Forms (6): हाल-चाल (direct singular); हाल-चाल (direct plural); हाल-चाल (oblique singular); हाल-चालों (oblique plural); हाल-चाल (singular vocative); हाल-चालो (plural vocative)
+## 50. हालत (noun, f)
+Source page: https://en.wiktionary.org/wiki/हालत#Hindi
+IPA /ɦaːlət̪/ [ɦaːlət̪]
+1. state, condition
+   - हमारा घर बुरी हालत में है, हमको साफ़ करना होगा। / Our house is in a bad state, we will need to clean it up.
+Forms (9): हालत (direct singular); हालतें (direct plural); हालात (direct plural); हालत (oblique singular); हालतों (oblique plural); हालात (oblique plural) ...
