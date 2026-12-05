@@ -2734,6 +2734,136 @@ class RubyCoverageTest(unittest.TestCase):
         self.assertIsNone(dc.japanese_example("道を行く", "go on the road")[2])
 
 
+class FormsDedupeMarksTest(unittest.TestCase):
+    ACUTE = "́"
+
+    def forms(self, rows, **flt):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], filters=flt, search={"strip_marks": False})
+        entries, report = dc.convert(cfg, [rec("глагол", forms=rows)])
+        return entries[0].get("fm"), report
+
+    def test_marked_and_unmarked_rows_merge_with_the_tags_united(self):
+        rows = [{"form": "загрущу", "tags": ["future", "first-person"]},
+                {"form": "загрущу" + self.ACUTE, "tags": ["future", "singular"]}]
+        fm, report = self.forms(rows, forms_dedupe_marks=True)
+        self.assertEqual(fm, [["загрущу" + self.ACUTE, ["first-person", "future", "singular"]]])
+        self.assertEqual(report["stats"]["form_rows_merged_by_marks"], 1)
+        self.assertEqual(report["stats"]["entries_with_form_rows_merged_by_marks"], 1)
+
+    def test_an_unmarked_only_row_stays(self):
+        fm, report = self.forms([{"form": "слово", "tags": ["plural"]}], forms_dedupe_marks=True)
+        self.assertEqual(fm, [["слово", ["plural"]]])
+        self.assertEqual(report["stats"]["form_rows_merged_by_marks"], 0)
+
+    def test_yo_and_ye_and_short_i_rows_are_not_merged(self):
+        rows = [{"form": "все", "tags": ["plural"]}, {"form": "всё", "tags": ["neuter"]},
+                {"form": "мои", "tags": ["a"]}, {"form": "мой", "tags": ["b"]}]
+        fm, _ = self.forms(rows, forms_dedupe_marks=True)
+        self.assertEqual([r[0] for r in fm], ["все", "всё", "мои", "мой"])
+
+    def test_a_listed_mark_set_replaces_the_default(self):
+        grave = "̀"
+        rows = [{"form": "а" + grave, "tags": ["x"]}, {"form": "а", "tags": ["y"]}]
+        fm, _ = self.forms(rows, forms_dedupe_marks=[self.ACUTE])
+        self.assertEqual(len(fm), 2)
+        fm, _ = self.forms(rows, forms_dedupe_marks=[grave])
+        self.assertEqual(fm, [["а" + grave, ["x", "y"]]])
+
+    def test_the_marked_row_takes_the_first_position_of_its_group(self):
+        rows = [{"form": "а", "tags": ["x"]}, {"form": "б", "tags": []},
+                {"form": "а" + self.ACUTE, "tags": ["y"]}]
+        fm, _ = self.forms(rows, forms_dedupe_marks=True)
+        self.assertEqual(fm, [["а" + self.ACUTE, ["x", "y"]], ["б", []]])
+
+    def test_a_redirect_row_is_merged_before_the_cap(self):
+        # Own rows: a, then the unmarked form; the stressed twin arrives from a
+        # form-of record. Capped at 2 before the merge, the stressed row is lost.
+        recs = [rec("глагол", forms=[{"form": "глагола", "tags": ["genitive"]},
+                                      {"form": "глаголу", "tags": ["dative"]}]),
+                form_of("глаголу" + self.ACUTE, "глагол")]
+        cfg = batch_cfg(scripts=["CYRILLIC"], filters={"forms_dedupe_marks": True, "max_forms": 2},
+                        search={"strip_marks": False})
+        entries, _ = dc.convert(cfg, recs)
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["глагола", "глаголу" + self.ACUTE])
+        cfg["filters"]["forms_dedupe_marks"] = False
+        entries, _ = dc.convert(cfg, recs)
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["глагола", "глаголу"])
+
+    def test_off_by_default(self):
+        rows = [{"form": "загрущу", "tags": ["a"]}, {"form": "загрущу" + self.ACUTE, "tags": ["b"]}]
+        fm, report = self.forms(rows)
+        self.assertEqual(len(fm), 2)
+        self.assertNotIn("form_rows_merged_by_marks", report["stats"])
+
+    def test_spanish_fixture_has_no_new_stats(self):
+        _, report = dc.convert(dl.load_config("es"), lean())
+        self.assertFalse([k for k in report["stats"] if "hyphen" in k or "by_marks" in k])
+
+
+class TargetHyphenTest(unittest.TestCase):
+    def convert(self, records, **flt):
+        return dc.convert(batch_cfg(filters=flt), records)
+
+    def test_a_bound_stem_target_finds_the_headword_of_the_same_pos(self):
+        recs = [rec("taka", pos="verb"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs, target_hyphen=True)
+        self.assertEqual([r[0] for r in entries[0]["fm"]], ["anataka"])
+        self.assertEqual(report["stats"]["form_records_resolved_by_hyphen_stripped_target"], 1)
+        self.assertEqual(report["stats"]["form_records_unresolved"], 0)
+
+    def test_a_headword_of_another_pos_stays_unresolved(self):
+        recs = [rec("taka", pos="noun"), rec("taka", pos="adj"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs, target_hyphen=True)
+        self.assertFalse(any(e.get("fm") for e in entries))
+        self.assertEqual(report["stats"]["form_records_unresolved"], 1)
+        self.assertEqual(report["stats"]["form_records_resolved_by_hyphen_stripped_target"], 0)
+
+    def test_off_by_default(self):
+        recs = [rec("taka", pos="verb"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs)
+        self.assertEqual(report["stats"]["form_records_unresolved"], 1)
+        self.assertNotIn("form_records_resolved_by_hyphen_stripped_target", report["stats"])
+
+    def test_an_exact_hyphenated_headword_is_preferred(self):
+        recs = [rec("-taka", pos="verb"), rec("taka", pos="verb"), form_of("anataka", "-taka", "verb")]
+        entries, report = self.convert(recs, target_hyphen=True)
+        by = {e["h"]: e for e in entries}
+        self.assertIn("fm", by["-taka"])
+        self.assertNotIn("fm", by["taka"])
+        self.assertEqual(report["stats"]["form_records_resolved_by_hyphen_stripped_target"], 0)
+
+
+class RegexOptionConfigTest(unittest.TestCase):
+    def bad(self, **flt):
+        with self.assertRaises(dl.ConfigError) as cm:
+            dl.check_config(batch_cfg(filters=flt), "cfgname")
+        return str(cm.exception)
+
+    def test_gloss_sub_errors_name_the_config_and_index(self):
+        msg = self.bad(gloss_sub=[{"pattern": "a", "repl": ""}, {"pattern": "(", "repl": ""}])
+        self.assertIn("cfgname", msg)
+        self.assertIn("filters.gloss_sub[1]", msg)
+        for item in ({"repl": ""}, {"pattern": "a"}, {"pattern": 3, "repl": ""}, "x"):
+            self.assertIn("filters.gloss_sub[0]", self.bad(gloss_sub=[item]))
+        self.assertIn("filters.gloss_sub must be a list", self.bad(gloss_sub={"pattern": "a"}))
+
+    def test_a_valid_gloss_sub_passes(self):
+        dl.check_config(batch_cfg(filters={"gloss_sub": [{"pattern": "a+", "repl": ""}]}), "t")
+
+    def test_the_other_regex_lists_name_the_index(self):
+        self.assertIn("filters.headword_drop[1]", self.bad(headword_drop=["a", "["]))
+        self.assertIn("filters.drop_gloss_patterns[0]", self.bad(drop_gloss_patterns=["("]))
+        self.assertIn("filters.gloss_form_of[0]", self.bad(gloss_form_of=[{"pattern": "(", "prefixes": []}]))
+        self.assertIn("filters.gloss_form_of[0]", self.bad(gloss_form_of=[{"prefixes": []}]))
+
+    def test_the_new_option_values_are_checked(self):
+        self.assertIn("target_hyphen", self.bad(target_hyphen="yes"))
+        self.assertIn("forms_dedupe_marks", self.bad(forms_dedupe_marks=["ab"]))
+        self.assertIn("forms_dedupe_marks", self.bad(forms_dedupe_marks=["a"]))
+        self.assertIn("forms_dedupe_marks", self.bad(forms_dedupe_marks=[]))
+        dl.check_config(batch_cfg(filters={"forms_dedupe_marks": ["́"], "target_hyphen": True}), "t")
+
+
 class _Batch7Base(unittest.TestCase):
     def convert(self, records, filters=None, examples=None, **flt):
         cfg = batch_cfg(scripts=["CJK", "LATIN"], filters={"pos": {"noun": "noun"}, **(filters or {}), **flt})
@@ -2864,6 +2994,51 @@ class WiktionaryExampleBlockTest(_Batch7Base):
                                                               self.ex("buenos dias", "Good day.")]}])
         entries, _ = self.convert([r], examples={"block_phrases": ["mala frase"], "block_patterns": ["^zzz"]})
         self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["buenos dias"])
+
+
+class DedupePrefersHeadwordCopyTest(_Batch7Base):
+    OPT = {"dedupe_by_translation": True}
+
+    def texts(self, records, **kw):
+        entries, _ = self.convert(records, examples=self.OPT, **kw)
+        return [x["t"] for s in entries[0]["s"] for x in s.get("ex", [])]
+
+    def senses(self, *groups):
+        return [{"glosses": [f"g{i}"], "examples": [self.ex(t, tr) for t, tr in g]}
+                for i, g in enumerate(groups)]
+
+    def test_the_copy_that_contains_the_headword_is_kept_at_the_first_position(self):
+        r = rec("马", senses=self.senses([("我有馬", "I have a horse."), ("别的句子", "Other."),
+                                          ("我有马", "I have a horse.")]))
+        self.assertEqual(self.texts([r]), ["我有马", "别的句子"])
+
+    def test_neither_copy_contains_the_headword_keeps_the_first(self):
+        r = rec("马", senses=self.senses([("我有牛", "I have an ox."), ("我有牛。", "I have an ox.")]))
+        self.assertEqual(self.texts([r]), ["我有牛"])
+
+    def test_both_copies_containing_the_headword_keep_the_first(self):
+        r = rec("马", senses=self.senses([("马一", "A horse."), ("马二", "A horse.")]))
+        self.assertEqual(self.texts([r]), ["马一"])
+
+    def test_the_first_copy_containing_the_headword_is_not_replaced(self):
+        r = rec("马", senses=self.senses([("馬", "A horse."), ("马甲", "A horse."), ("马乙", "A horse.")]))
+        self.assertEqual(self.texts([r]), ["马甲"])
+
+    def test_it_works_across_senses_of_a_record(self):
+        r = rec("马", senses=self.senses([("我有馬", "I have a horse.")], [("我有马", "I have a horse.")]))
+        entries, _ = self.convert([r], examples=self.OPT)
+        self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["我有马"])
+        self.assertFalse(entries[0]["s"][1:] and entries[0]["s"][1].get("ex"))
+
+    def test_it_works_across_merged_homograph_records(self):
+        a = rec("马", senses=self.senses([("我有馬", "I have a horse.")]))
+        b = rec("马", senses=self.senses([("我有马", "I have a horse.")]))
+        entries, _ = self.convert([a, b], examples=self.OPT)
+        self.assertEqual([x["t"] for s in entries[0]["s"] for x in s.get("ex", [])], ["我有马"])
+
+    def test_single_copies_are_unchanged(self):
+        r = rec("casa", senses=self.senses([("la casa", "The house."), ("mi perro", "My dog.")]))
+        self.assertEqual(self.texts([r]), ["la casa", "mi perro"])
 
 
 if __name__ == "__main__":
