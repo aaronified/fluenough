@@ -2984,5 +2984,50 @@ class WiktionaryExampleBlockTest(_Batch7Base):
         self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["buenos dias"])
 
 
+class DedupePrefersHeadwordCopyTest(_Batch7Base):
+    OPT = {"dedupe_by_translation": True}
+
+    def texts(self, records, **kw):
+        entries, _ = self.convert(records, examples=self.OPT, **kw)
+        return [x["t"] for s in entries[0]["s"] for x in s.get("ex", [])]
+
+    def senses(self, *groups):
+        return [{"glosses": [f"g{i}"], "examples": [self.ex(t, tr) for t, tr in g]}
+                for i, g in enumerate(groups)]
+
+    def test_the_copy_that_contains_the_headword_is_kept_at_the_first_position(self):
+        r = rec("马", senses=self.senses([("我有馬", "I have a horse."), ("别的句子", "Other."),
+                                          ("我有马", "I have a horse.")]))
+        self.assertEqual(self.texts([r]), ["我有马", "别的句子"])
+
+    def test_neither_copy_contains_the_headword_keeps_the_first(self):
+        r = rec("马", senses=self.senses([("我有牛", "I have an ox."), ("我有牛。", "I have an ox.")]))
+        self.assertEqual(self.texts([r]), ["我有牛"])
+
+    def test_both_copies_containing_the_headword_keep_the_first(self):
+        r = rec("马", senses=self.senses([("马一", "A horse."), ("马二", "A horse.")]))
+        self.assertEqual(self.texts([r]), ["马一"])
+
+    def test_the_first_copy_containing_the_headword_is_not_replaced(self):
+        r = rec("马", senses=self.senses([("馬", "A horse."), ("马甲", "A horse."), ("马乙", "A horse.")]))
+        self.assertEqual(self.texts([r]), ["马甲"])
+
+    def test_it_works_across_senses_of_a_record(self):
+        r = rec("马", senses=self.senses([("我有馬", "I have a horse.")], [("我有马", "I have a horse.")]))
+        entries, _ = self.convert([r], examples=self.OPT)
+        self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["我有马"])
+        self.assertFalse(entries[0]["s"][1:] and entries[0]["s"][1].get("ex"))
+
+    def test_it_works_across_merged_homograph_records(self):
+        a = rec("马", senses=self.senses([("我有馬", "I have a horse.")]))
+        b = rec("马", senses=self.senses([("我有马", "I have a horse.")]))
+        entries, _ = self.convert([a, b], examples=self.OPT)
+        self.assertEqual([x["t"] for s in entries[0]["s"] for x in s.get("ex", [])], ["我有马"])
+
+    def test_single_copies_are_unchanged(self):
+        r = rec("casa", senses=self.senses([("la casa", "The house."), ("mi perro", "My dog.")]))
+        self.assertEqual(self.texts([r]), ["la casa", "mi perro"])
+
+
 if __name__ == "__main__":
     unittest.main()

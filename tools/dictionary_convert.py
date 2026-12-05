@@ -685,6 +685,18 @@ def translation_key(tr: str) -> str:
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", tr).strip().lower())
 
 
+def has_headword(text: str, head: str) -> bool:
+    """Whether [text] contains [head] (exact, both NFC)."""
+    return bool(head) and unicodedata.normalize("NFC", head) in unicodedata.normalize("NFC", text)
+
+
+def _replace_by_identity(lst: list, old: dict, new: dict) -> None:
+    for i, x in enumerate(lst):
+        if x is old:
+            lst[i] = new
+            return
+
+
 def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     """(senses, redirects, gender set, (senses seen, senses dropped for a
     sensitive tag)) of one record. A sense that is a form of another word is a
@@ -700,7 +712,10 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 for r in flt.get("gloss_form_of") or []]
     gloss_sub = [(re.compile(r["pattern"]), r.get("repl", "")) for r in flt.get("gloss_sub") or []]
     dedupe = bool((cfg.get("examples") or {}).get("dedupe_by_translation"))
-    kept_tr: set[str] = set()      # translations of the examples kept so far in this record
+    # translations of the examples kept so far in this record: the kept example
+    # and the lists it is in (`dedupe_by_translation` prefers the copy that
+    # contains the headword)
+    kept_tr: dict[str, tuple[dict, list, dict]] = {}
     multi_line = (cfg.get("engines") or {}).get("reading_source") == "head_template"
     n_seen = n_sensitive = 0
     senses: list[dict] = []
@@ -819,11 +834,19 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 if dedupe:
                     key = translation_key(tr)
                     if key in kept_tr:
+                        old, old_sense, old_exs = kept_tr[key]
+                        if not has_headword(old["t"], word) and has_headword(text, word):
+                            new = {"t": text, "tr": tr, "s": "w"}
+                            _replace_by_identity(old_exs, old, new)
+                            _replace_by_identity(old_sense.get("ex") or [], old, new)
+                            kept_tr[key] = (new, old_sense, old_exs)
                         skips.add("example dropped: same translation as a kept example "
                                   "(examples.dedupe_by_translation)", word)
                         continue
-                    kept_tr.add(key)
-                exs.append({"t": text, "tr": tr, "s": "w"})
+                new_ex = {"t": text, "tr": tr, "s": "w"}
+                if dedupe:
+                    kept_tr[key] = (new_ex, sense, exs)
+                exs.append(new_ex)
                 if cut:
                     skips.add("example text cut to its first line (romaji and English lines dropped)", word)
             if exs:
@@ -1115,7 +1138,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             e["rel"] = rel
         # Examples: at most max_examples_per_entry across the senses.
         left = flt["max_examples_per_entry"]
-        seen_tr: set[str] = set()
+        seen_tr: dict[str, tuple[dict, dict, list]] = {}
         for s in e["s"]:
             if dedupe_tr and "ex" in s:
                 # Homograph records merged into one entry: the same rule across them.
@@ -1123,10 +1146,15 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
                 for x in s["ex"]:
                     k = translation_key(x["tr"])
                     if k in seen_tr:
+                        old, old_sense, old_list = seen_tr[k]
+                        if not has_headword(old["t"], e["h"]) and has_headword(x["t"], e["h"]):
+                            _replace_by_identity(old_list, old, x)
+                            _replace_by_identity(old_sense.get("ex") or [], old, x)
+                            seen_tr[k] = (x, old_sense, old_list)
                         skips.add("example dropped: same translation as a kept example "
                                   "(examples.dedupe_by_translation)", e["h"])
                         continue
-                    seen_tr.add(k)
+                    seen_tr[k] = (x, s, kept)
                     kept.append(x)
                 s["ex"] = kept
             if "ex" in s:
