@@ -47,7 +47,7 @@ Finder onWords(Finder finder) =>
 Future<AppState> _openEs(WidgetTester tester) async {
   usePhone(tester, textScale: 1.4);
   // A short screen, so that a jump has somewhere to go.
-  tester.view.physicalSize = const Size(390 * 3, 640 * 3);
+  tester.view.physicalSize = const Size(390 * 3, 760 * 3);
   final service = await fixtureService(installed: const <String>['es']);
   final state = AppState.test(dictionaries: service);
   await pumpApp(tester, state: state);
@@ -55,6 +55,25 @@ Future<AppState> _openEs(WidgetTester tester) async {
   state.shellTab.value = ShellTab.words;
   await tester.pumpAndSettle();
   return state;
+}
+
+/// The Words tab's own vertical scrollable (the chips scroll sideways).
+Finder get _listScrollable => find
+    .descendant(
+      of: onWords(find.byType(CustomScrollView)),
+      matching: find.byType(Scrollable),
+    )
+    .first;
+
+Future<void> _tapChip(WidgetTester tester, int index) async {
+  final chip = onWords(find.byType(FilterChip)).at(index);
+  if (chip.evaluate().isEmpty) {
+    await tester.scrollUntilVisible(chip, 200, scrollable: _listScrollable);
+  }
+  await tester.ensureVisible(chip);
+  await tester.pumpAndSettle();
+  await tester.tap(chip);
+  await tester.pumpAndSettle();
 }
 
 bool _onScreen(WidgetTester tester, Finder finder) {
@@ -196,6 +215,8 @@ cards:
     expect(onWords(find.byType(AlphabetRail)), findsOneWidget);
     expect(_onScreen(tester, onWords(find.text('piar'))), isFalse);
     tester.semantics.increase(rail);
+    await tester.pumpAndSettle();
+    expect(_onScreen(tester, onWords(find.text('casa'))), isTrue);
     tester.semantics.increase(rail);
     await tester.pumpAndSettle();
     // Third letter of the pack: N, whose first word is "nino".
@@ -213,11 +234,9 @@ cards:
   ) async {
     await _openEs(tester);
     expect(onWords(find.byType(AlphabetRail)), findsOneWidget);
-    await tester.tap(onWords(find.byType(FilterChip)).at(1));
-    await tester.pumpAndSettle();
+    await _tapChip(tester, 1);
     expect(onWords(find.byType(AlphabetRail)), findsNothing);
-    await tester.tap(onWords(find.byType(FilterChip)).first);
-    await tester.pumpAndSettle();
+    await _tapChip(tester, 0);
     expect(onWords(find.byType(AlphabetRail)), findsOneWidget);
     await tester.enterText(onWords(find.byType(TextField)), 'casa');
     await tester.pump(const Duration(milliseconds: 400));
