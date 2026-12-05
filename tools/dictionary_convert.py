@@ -90,12 +90,17 @@ _ALT_RUN = re.compile(r"\[Alt:[^\]]*(?:\]|$)")
 _ANGLE_RUN = re.compile(r"<[^<>]*>")
 
 
+_SYMBOL_NEIGHBOURS = set("-=([{)]}0123456789")
+
+
 def strip_gloss_residue(gloss: str) -> str:
     """A gloss without the source's template and angle-bracket residue
     (`{{{name}}}` arguments, `[Alt: ...]` runs, `<region of the country ...>`
-    notes and stray `<` or `>`). A gloss with none of it is returned exactly as
-    given; a lone `<` or `>` standing apart (a symbol: "the sign (<)", "a > b",
-    "->", ">=") is kept."""
+    notes and a stray `<` or `>` stuck to a word). A gloss with none of it is
+    returned exactly as given. A `<` or `>` is a symbol, and kept, when it is
+    next to a digit, `-`, `=` or a bracket (`I <3 you`, `if x<5`, `a <-> b`,
+    `(<)`), stands apart, or has a letter on both sides (`x>y`); a run between
+    them is never markup when it holds a bracket or starts or ends with a space."""
     if not any(m in gloss for m in ("{{{", "[Alt:", "<", ">")):
         return gloss
     out = _ALT_RUN.sub(" ", gloss)
@@ -112,25 +117,29 @@ def strip_gloss_residue(gloss: str) -> str:
     return out
 
 
+def _symbol_at(text: str, i: int) -> bool:
+    """Whether the `<` or `>` at [i] is a symbol rather than residue."""
+    prev = text[i - 1] if i else " "
+    nxt = text[i + 1] if i + 1 < len(text) else " "
+    if prev in _SYMBOL_NEIGHBOURS or nxt in _SYMBOL_NEIGHBOURS or prev in "<>" or nxt in "<>":
+        return True
+    if (prev.isspace() or prev in "'\"") and (nxt.isspace() or nxt in "'\""):
+        return True
+    return prev.isalpha() and nxt.isalpha()
+
+
 def _is_symbol_run(text: str, m: re.Match) -> bool:
-    """`a < b and c > d` holds `< b and c >`: a run with a space right after its
-    `<` or right before its `>` is two symbols, not markup."""
     run = m.group(0)
-    return run[1:2].isspace() or run[-2:-1].isspace()
+    inner = run[1:-1]
+    after = text[m.start() + 1:m.start() + 2]
+    before = text[m.end() - 2:m.end() - 1]
+    return (not inner or inner[0].isspace() or inner[-1].isspace()
+            or any(c in inner for c in "()[]{}")
+            or after in _SYMBOL_NEIGHBOURS or before in _SYMBOL_NEIGHBOURS)
 
 
 def _strip_stray_angles(text: str) -> str:
-    out = []
-    for i, c in enumerate(text):
-        if c in "<>":
-            prev = text[i - 1] if i else " "
-            nxt = text[i + 1] if i + 1 < len(text) else " "
-            apart = (prev.isspace() or prev in "(['\"") and (nxt.isspace() or nxt in ")]'\"")
-            arrow = prev in "-=" or nxt in "-="
-            if not apart and not arrow:
-                continue
-        out.append(c)
-    return "".join(out)
+    return "".join(c for i, c in enumerate(text) if c not in "<>" or _symbol_at(text, i))
 
 
 def is_bare_pointer(gloss: str) -> bool:

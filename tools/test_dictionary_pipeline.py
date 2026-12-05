@@ -2370,5 +2370,38 @@ class BlockListBatch3Test(unittest.TestCase):
             self.assertIsNone(self.b.reason(text, "tr"), text)
 
 
+class ExactAccentSeparatorTest(unittest.TestCase):
+    def link(self, heads, *texts):
+        cfg = batch_cfg(tatoeba={"exact_accent": True, "require_gloss_match": False})
+        ents = [{"id": f"{h}#noun", "h": h, "p": "noun", "s": [{"g": "thing"}]} for h in heads]
+        dx.link(cfg, ents, [pair(i + 1, t) for i, t in enumerate(texts)])
+        return {e["h"]: [x["id"] for x in e.get("ex", [])] for e in ents}
+
+    def test_a_headword_with_a_hyphen_and_a_space(self):
+        got = self.link(["est-ce que"], "est-ce que tu viens", "est ce que tu viens")
+        self.assertEqual(got["est-ce que"], [1])
+        got = self.link(["porte-monnaie \u00e9lectronique"], "un porte-monnaie \u00e9lectronique", "un porte monnaie \u00e9lectronique")
+        self.assertEqual(got["porte-monnaie \u00e9lectronique"], [1])
+
+    def test_a_plain_hyphenated_headword_still_needs_its_hyphen(self):
+        got = self.link(["sud-est"], "le sud est grand", "le vent du sud-est")
+        self.assertEqual(got["sud-est"], [2])
+
+
+class GlossSymbolResidueTest(unittest.TestCase):
+    def test_symbols_are_kept(self):
+        for keep in ("I <3 you", "x>y", "if x<5 then", "a <-> b", "the symbols (<) and (>)", "the sign (<)",
+                     "a > b", "maps x -> y", "at least (>=)", "an ordinary gloss (informal)"):
+            self.assertEqual(dc.strip_gloss_residue(keep), keep)
+
+    def test_residue_is_cleaned(self):
+        for gloss, want in (("Bosnia<region of the country of Bosnia-Herzegovina>", "Bosnia"),
+                            ("native or inhabitant of >the department of Guair\u00e1",
+                             "native or inhabitant of the department of Guair\u00e1"),
+                            ("Foo <b>bar</b> baz", "Foo bar baz"),
+                            ("a {{{name}}} thing [Alt: {{{n}}} rook] here", "a thing here")):
+            self.assertEqual(dc.strip_gloss_residue(gloss), want)
+
+
 if __name__ == "__main__":
     unittest.main()

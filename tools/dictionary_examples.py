@@ -62,6 +62,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -71,6 +72,32 @@ import dictionary_lib as dl  # noqa: E402
 
 RARE_BELOW = 3
 HYPHENS = ("-", "\u2010", "\u2011")
+
+
+def _spelling(text: str) -> str:
+    """[text] as compared for `exact_accent`: NFC, lower case, one hyphen
+    character, one apostrophe, single spaces."""
+    t = dl.nfc(text.lower())
+    for h in HYPHENS[1:]:
+        t = t.replace(h, "-")
+    return " ".join(t.replace("\u2019", "'").split())
+
+
+def _wordy(c: str) -> bool:
+    return c.isalnum() or unicodedata.category(c).startswith("M")
+
+
+def _contains_spelling(low: str, spelling: str) -> bool:
+    """Whether [spelling] is in [low] not inside a longer word."""
+    start = low.find(spelling)
+    while start >= 0:
+        end = start + len(spelling)
+        before = low[start - 1] if start else " "
+        after = low[end] if end < len(low) else " "
+        if not _wordy(before) and not _wordy(after):
+            return True
+        start = low.find(spelling, start + 1)
+    return False
 
 
 words = dl.words
@@ -90,7 +117,9 @@ class Linker:
         # its accents is not linked to an accented headword), and a headword or
         # form written with a hyphen needs the hyphen in the sentence.
         self.exact_accent = bool(tb.get("exact_accent"))
-        self.hyphen: dict[tuple[str, int], bool] = {}     # (key, entry) -> only ever written with a hyphen
+        # (key, entry) -> the spellings (NFC, lower case) the entry writes the key with,
+        # or None once one of them has no hyphen (then the words apart are fine).
+        self.hyphen: dict[tuple[str, int], list[str] | None] = {}
         self.pos = [e["p"] for e in entries]
         self.upper = [e["h"][:1].isupper() for e in entries]
         self.size = [(len(e["s"]), len(e.get("fm", []))) for e in entries]
@@ -143,8 +172,11 @@ class Linker:
             return
         key = " ".join(ws)
         if self.exact_accent and len(ws) > 1:
-            hy = any(c in text for c in HYPHENS)
-            self.hyphen[(key, i)] = hy and self.hyphen.get((key, i), True)
+            spelled = _spelling(text)
+            if "-" not in spelled:
+                self.hyphen[(key, i)] = None
+            elif self.hyphen.get((key, i), []) is not None:
+                self.hyphen.setdefault((key, i), []).append(spelled)
         lst = exact.setdefault(key, [])
         if i not in lst:
             lst.append(i)
@@ -183,13 +215,21 @@ class Linker:
 
     def _hyphen_ok(self, key: str, got: list[int], text: str) -> list[int]:
         """[got] without the entries that write [key] only with a hyphen
-        (`sud-est`) when the sentence [text] has the words apart."""
-        need = [i for i in got if self.hyphen.get((key, i))]
-        if not need:
-            return got
-        low = dl.nfc(text.lower())
-        found = any(h.join(key.split(" ")) in low for h in HYPHENS)
-        return got if found else [i for i in got if i not in need]
+        somewhere (`sud-est`, `est-ce que`) when the sentence [text] does not
+        hold one of their spellings as written: each hyphen present, each space
+        a space, on word boundaries."""
+        low = None
+        keep = []
+        for i in got:
+            spellings = self.hyphen.get((key, i))
+            if not spellings:
+                keep.append(i)
+                continue
+            if low is None:
+                low = _spelling(text)
+            if any(_contains_spelling(low, sp) for sp in spellings):
+                keep.append(i)
+        return keep
 
     def hits(self, ws: list[str], caps: list[bool] | None = None,
              text: str | None = None) -> dict[int, tuple[int, int]]:
