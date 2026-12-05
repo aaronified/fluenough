@@ -72,6 +72,28 @@ filters:
                    "inflection-template", "class", "romanization", "canonical",
                    "error-unrecognized-form"]
   forms_in_script: true
+  # Junk and Cantonese headwords (batch 5 review, 2026-12-05). `⿰区乌` is an
+  # Ideographic Description Sequence (a picture of a character the font lacks).
+  # The characters are the headwords (and parts of headwords) of Cantonese words the
+  # `Chinese` extract mixes in without a sense tag (嘅 啱 咗 嚿 啲 嘢 冇 咁 ...); each
+  # was read in the pack, its senses are Cantonese words. 睇 is dropped except in
+  # 睇视 (a Mandarin literary word). Kept on purpose: 揾 (Mandarin wèn, "wipe"), 嬲
+  # (Mandarin niǎo, "tease"), 咩 (Mandarin's sheep bleat), and 係 咪 喇 嘛 啦, which
+  # Mandarin writes too.
+  headword_drop: ["^[⿰-⿿]", "[嘅啱咗嚿嚟喺冇嘢哋咁噉佢嗰嘥啲]", "睇(?!视)"]
+  # Wiktionary's measure-word lists carry the dialects that use each classifier as
+  # codes (`Classifier: 條／条 m c`: m Mandarin, c Cantonese, mn Min Nan, h Hakka,
+  # mn-t Taiwanese Hokkien, ...). They are source markup, not English: removed after
+  # a Han character when a `;` or `)` follows.
+  gloss_sub:
+    # A crude synonym at the end of an ordinary gloss list is cut, the sense stays.
+    - {pattern: '(?i)[;,]\s*fuck(?:-?up|er)s?\b', repl: ""}
+    - {pattern: '(?<=[^\x00-⹿])\s+(?:(?:m|c|h|mn-t|mn|mb|md|px|w|j|g|x|t|ct|cs|tw|hk)\b\s*)+(?=[;)])', repl: ""}
+  # Explicit glosses that carry no vulgar tag in the source: whole words, case
+  # insensitive. Anatomical words (penis, vagina, testicle, anus) stay, they are
+  # ordinary dictionary words; the crude words and the slang for the act are dropped.
+  drop_gloss_patterns:
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
   # Simplified form row = headword; the Traditional title = `hf`; Simplified
   # soft-redirect pages = `hf` of their targets.
   headword_form: {tag: "Simplified-Chinese", scripts: ["CJK"]}
@@ -85,13 +107,25 @@ filters:
   etymology_max_chars: 500
 examples:
   max_digits: 4
+  # `dedupe_by_translation` stays OFF for Chinese (batch 5 review, 2026-12-05): the
+  # Simplified and the Traditional copy of a sentence share one English translation
+  # and Wiktionary lists the Traditional copy first, so the tool keeps the Traditional
+  # one (3,497 Traditional against 15 Simplified examples left) in a dictionary whose
+  # headword script is Simplified. Needs a tool change first: keep the copy in the
+  # headword's script (tool change needed for zh).
   # Wiktionary's own examples only. Han text has no spaces, so a "word" is a whole
   # clause and the patterns are substrings (Simplified and Traditional): sexual and
   # explicit terms, rape, suicide. A conservative list, not data-derived (there is
   # no Chinese Tatoeba pass); the English side is the shared list.
   block_words: ["tatoeba"]
   block_patterns: ["tatoeba", "强奸", "強姦", "性交", "做爱", "做愛", "手淫", "色情", "阴茎", "陰莖",
-                   "阴道", "陰道", "卖淫", "賣淫", "妓女", "嫖娼", "自杀", "自殺", "轮奸", "輪姦"]
+                   "阴道", "陰道", "卖淫", "賣淫", "妓女", "嫖娼", "自杀", "自殺", "轮奸", "輪姦",
+                   # Killing, as the Japanese config blocks 殺 (batch 5 review).
+                   "(?<!抹)[杀殺]",
+                   # Cantonese-only characters: Wiktionary's `Chinese` examples include
+                   # Cantonese sentences (佢哋, 唔, 嘅, 冇, ...) that are not Mandarin.
+                   "[嘅啱咗睇嚿嬲揾啲嚟喺冇嘢哋咁噉佢嗰嘥咩唔㗎嗮𠺝啫攞]", "乜(?!斜)",
+                   "大咪咪"]
   block_phrases: []
 # No IPA and no reading: tools/transcribe.py `zh` reads pinyin, not Han (it raises
 # CannotRead on 水), and pinyin is a romanisation (owner, 2026-12-04: own script only).

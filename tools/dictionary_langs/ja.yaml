@@ -64,6 +64,25 @@ filters:
   # A form with a letter outside the scripts (the romaji rows the conjugation
   # tables carry) is dropped.
   forms_in_script: true
+  # Junk headwords (batch 5 review, 2026-12-05): censored obscene spellings (ち○こ,
+  # ま*こ, セッ○ス, や○い): a circle, star or asterisk standing between two kana. A
+  # headword that merely contains ○ stays (○×ゲーム, tic-tac-toe); 〇 (U+3007, the
+  # numeral) is a different character and is not matched. `⿰魚◎` is an Ideographic
+  # Description Sequence, a picture of a character the font lacks.
+  headword_drop: ['(?<=[ぁ-ヿ])[○●◎◯☆*＊](?=[ぁ-ヿ])', '^[\u2ff0-\u2fff]']
+  # Explicit glosses without a vulgar tag in the source: whole words, case
+  # insensitive. Anatomical words (penis, vagina, testicle, anus) stay, they are
+  # ordinary dictionary words; the crude words and the slang for the act are dropped.
+  # The second pattern is the pointer-style gloss "<kanji>: (obsolete) ..." whose
+  # inline label says the sense is obsolete, archaic, offensive, derogatory, dated or
+  # historical (the source puts that label in the gloss text, not in the sense tags).
+  # A crude synonym at the end of an ordinary gloss list is cut, the sense stays
+  # (不器用者: bungler, blunderer, screwup, fuckup).
+  gloss_sub:
+    - {pattern: '(?i)[;,]\s*fuck(?:-?up|er)s?\b', repl: ""}
+  drop_gloss_patterns:
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+    - '^[^:]{1,12}: \((?:[a-z ,]*\b)?(?:obsolete|archaic|offensive|derogatory|dated|historical)\b'
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
