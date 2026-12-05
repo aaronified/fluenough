@@ -2734,5 +2734,137 @@ class RubyCoverageTest(unittest.TestCase):
         self.assertIsNone(dc.japanese_example("道を行く", "go on the road")[2])
 
 
+class _Batch7Base(unittest.TestCase):
+    def convert(self, records, filters=None, examples=None, **flt):
+        cfg = batch_cfg(scripts=["CJK", "LATIN"], filters={"pos": {"noun": "noun"}, **(filters or {}), **flt})
+        if examples:
+            cfg["examples"].update(examples)
+        return dc.convert(cfg, records)
+
+    @staticmethod
+    def ex(text, tr):
+        return {"text": text, "translation": tr}
+
+
+class DedupeByTranslationTest(_Batch7Base):
+    def senses(self, *groups):
+        return [{"glosses": [f"g{i}"], "examples": [self.ex(t, tr) for t, tr in g]}
+                for i, g in enumerate(groups)]
+
+    def test_a_second_version_of_a_sentence_with_the_same_translation_is_dropped(self):
+        r = rec("马", senses=self.senses([("我有马", "I have a horse."), ("我有馬", "I have a horse.")]))
+        entries, report = self.convert([r], examples={"dedupe_by_translation": True})
+        self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["我有马"])
+        self.assertEqual(report["skipped"]["example dropped: same translation as a kept example "
+                                           "(examples.dedupe_by_translation)"]["count"], 1)
+
+    def test_the_comparison_ignores_case_spaces_and_unicode_form(self):
+        r = rec("x", senses=self.senses([("a", "Caf\u00e9  is   open"), ("b", " cafe\u0301 is open ")]))
+        entries, _ = self.convert([r], examples={"dedupe_by_translation": True})
+        self.assertEqual(len(entries[0]["s"][0]["ex"]), 1)
+
+    def test_it_runs_before_the_cap_and_across_senses(self):
+        pairs = [(f"s{i}", "same") if i % 2 == 0 else (f"s{i}", f"other {i}") for i in range(12)]
+        r = rec("x", senses=self.senses(pairs, [("z", "same"), ("z2", "fresh")]))
+        entries, _ = self.convert([r], examples={"dedupe_by_translation": True},
+                                  max_examples_per_sense=5, max_examples_per_entry=5)
+        got = [x["tr"] for s in entries[0]["s"] for x in s.get("ex", [])]
+        self.assertEqual(got, ["same", "other 1", "other 3", "other 5", "other 7"])
+
+    def test_off_by_default_keeps_every_example(self):
+        r = rec("马", senses=self.senses([("我有马", "I have a horse."), ("我有馬", "I have a horse.")]))
+        entries, report = self.convert([r])
+        self.assertEqual(len(entries[0]["s"][0]["ex"]), 2)
+        self.assertNotIn("example dropped: same translation as a kept example "
+                         "(examples.dedupe_by_translation)", report["skipped"])
+
+
+class GlossSubTest(_Batch7Base):
+    ZH = r"(?<=[^\x00-\u2e7f])\s+(?:(?:m|c|h|mn|w|j|g|x|t|ct|cs|tw|hk)\b\s*)+(?=[;)])"
+    HORSE = "horse (Classifier: \u5339 m c; \u96bb\uff0f\u53ea m c h mn; \u689d\uff0f\u6761 h)"
+
+    def test_dialect_codes_after_a_classifier_are_removed(self):
+        entries, report = self.convert([rec("x", gloss=self.HORSE)],
+                                       gloss_sub=[{"pattern": self.ZH, "repl": ""}])
+        self.assertEqual(entries[0]["s"][0]["g"],
+                         "horse (Classifier: \u5339; \u96bb\uff0f\u53ea; \u689d\uff0f\u6761)")
+        self.assertEqual(report["skipped"]["gloss cleaned: filters.gloss_sub"]["count"], 1)
+
+    def test_plain_words_that_are_not_codes_stay(self):
+        entries, _ = self.convert([rec("x", gloss="a c program (see h)")],
+                                  gloss_sub=[{"pattern": self.ZH, "repl": ""}])
+        self.assertEqual(entries[0]["s"][0]["g"], "a c program (see h)")
+
+    def test_rules_apply_in_order_and_an_empty_result_drops_the_sense(self):
+        entries, report = self.convert(
+            [rec("x", gloss="foo"), rec("y", gloss="bar")],
+            gloss_sub=[{"pattern": "^foo$", "repl": ""}, {"pattern": "bar", "repl": "baz"}])
+        self.assertEqual([e["h"] for e in entries], ["y"])
+        self.assertEqual(entries[0]["s"][0]["g"], "baz")
+        self.assertIn("sense dropped: nothing left of its gloss after cleaning", report["skipped"])
+
+    def test_without_the_key_nothing_changes(self):
+        entries, report = self.convert([rec("x", gloss=self.HORSE)])
+        self.assertEqual(entries[0]["s"][0]["g"], self.HORSE)
+        self.assertNotIn("gloss cleaned: filters.gloss_sub", report["skipped"])
+
+
+class EtymologyLinksTest(unittest.TestCase):
+    def clean(self, text):
+        skips = dc.Skips()
+        return dc.clean_etymology(text, "w", "Japanese", 500, skips), skips.report()
+
+    def test_triple_and_double_brackets_keep_their_display_text(self):
+        out, report = self.clean("From [[[here]]] and [[[mountain|mountain\u2019s]]] peak, see [[peak]] and [[a|b]].")
+        self.assertEqual(out, "From here and mountain\u2019s peak, see peak and b.")
+        self.assertIn("etymology cleaned: [[...]] links reduced to their text", report)
+
+    def test_the_from_arrow_and_plain_text_are_untouched(self):
+        text = "From < Latin mons, with a [bracket] note."
+        out, report = self.clean(text)
+        self.assertEqual(out, text)
+        self.assertEqual(report, {})
+
+    def test_a_gloss_with_a_triple_bracket_is_cleaned_too(self):
+        self.assertEqual(dc.clean_gloss("a [[[mountain|peak]]] of [[[snow]]]"), "a peak of snow")
+        self.assertEqual(dc.clean_gloss("plain"), "plain")
+
+
+class HeadwordDropAfterSwapTest(_Batch7Base):
+    DROP = ["^[\u2ff0-\u2fff]", "[\u25cb\u25cf\u25ce*]"]
+
+    def test_ideographic_description_and_symbol_headwords_are_dropped(self):
+        recs = [rec(w) for w in ("\u2ff0\u5364\u4eca", "\u3061\u25cb\u3053", "\u307e*\u3053", "\u65e5\u672c\u8a9e")]
+        entries, report = self.convert(recs, headword_drop=self.DROP)
+        self.assertEqual([e["h"] for e in entries], ["\u65e5\u672c\u8a9e"])
+        self.assertEqual(report["skipped"]["record dropped: headword matches filters.headword_drop"]["count"], 3)
+
+    def test_the_rule_is_applied_to_the_swapped_headword_not_the_title(self):
+        form = {"form": "\u2ff0\u5364\u4eca", "tags": ["Simplified-Chinese"]}
+        cfg = batch_cfg(scripts=["CJK"], filters={
+            "pos": {"noun": "noun"}, "headword_drop": ["^[\u2ff0-\u2fff]"],
+            "headword_form": {"tag": "simplified-chinese", "scripts": ["CJK"]}})
+        entries, _ = dc.convert(cfg, [rec("\u9e75\u4eca", forms=[form]), rec("\u9e75\u4e4b")])
+        self.assertEqual([e["h"] for e in entries], ["\u9e75\u4e4b"])
+
+
+class WiktionaryExampleBlockTest(_Batch7Base):
+    PLACEHOLDER = "(please add an English translation of this example)"
+
+    def test_a_placeholder_translation_is_dropped_by_the_shared_english_list(self):
+        r = rec("x", senses=[{"glosses": ["g"], "examples": [self.ex("hola", self.PLACEHOLDER),
+                                                              self.ex("adios", "Goodbye.")]}])
+        entries, report = self.convert([r])
+        self.assertEqual([x["tr"] for x in entries[0]["s"][0]["ex"]], ["Goodbye."])
+        self.assertEqual(report["skipped"]["example dropped: a blocked word, link or number"]["count"], 1)
+
+    def test_the_languages_block_phrases_and_patterns_apply_to_the_native_side(self):
+        r = rec("x", senses=[{"glosses": ["g"], "examples": [self.ex("Mala Frase aqui", "Fine."),
+                                                              self.ex("zzz Mal\u00edsimo", "Fine."),
+                                                              self.ex("buenos dias", "Good day.")]}])
+        entries, _ = self.convert([r], examples={"block_phrases": ["mala frase"], "block_patterns": ["^zzz"]})
+        self.assertEqual([x["t"] for x in entries[0]["s"][0]["ex"]], ["buenos dias"])
+
+
 if __name__ == "__main__":
     unittest.main()
