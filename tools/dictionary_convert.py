@@ -341,6 +341,22 @@ def _is_subsequence(small: str, big: str) -> bool:
     return all(c in it for c in small)
 
 
+_PROLONGED = set("ああいうえおー")
+
+
+def _ruby_covers_kana(base: str, rd: str) -> bool:
+    """A ruby pair whose base holds kana is sound only when its reading holds
+    those kana, in order (katakana folded to hiragana; the long-vowel mark `ー`
+    matches a prolonged vowel あ/い/う/え/お or `ー`). A pair like
+    `[アッシー君, くん]` (base the whole headword, reading only the kanji part)
+    fails."""
+    want = [c for c in _kana_fold(base) if _is_kana(c)]
+    if not want:
+        return True
+    it = iter(_kana_fold(rd))
+    return all(any((c in _PROLONGED) if w == "ー" else c == w for c in it) for w in want)
+
+
 def ruby_reading(word: str, ruby: object) -> str | None:
     """The FULL kana reading of [word] from a form row's `ruby` pairs
     (`[segment, reading]`, a segment with no reading is written as it is):
@@ -360,6 +376,8 @@ def ruby_reading(word: str, ruby: object) -> str | None:
         rd = r[1] if len(r) > 1 and isinstance(r[1], str) else ""
         i = word.find(base, pos)
         if i < 0:
+            return None
+        if rd and not _ruby_covers_kana(base, rd):
             return None
         gap = word[pos:i]
         if gap and not _is_kana(gap):
@@ -411,8 +429,12 @@ def japanese_example(text: str, tr: str) -> tuple[str, str, str | None]:
     Japanese. Keep only the first line of [text]; the translation is kept only
     when it is one line. (text, tr, why dropped or None). A text with no
     Japanese letter left, or a translation that is empty or holds a newline, is
-    dropped. Text and translation with no newline come back unchanged."""
+    dropped, also when there is no newline (an English sentence with a
+    romanisation). A text with Japanese and no newline in either comes back
+    unchanged."""
     if "\n" not in text and "\n" not in tr:
+        if not _has_japanese(text):
+            return text, tr, "example dropped: no Japanese text on its first line"
         return text, tr, None
     first = next((ln.strip() for ln in text.split("\n") if ln.strip()), "")
     if not _has_japanese(first):
