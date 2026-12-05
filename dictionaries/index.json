@@ -1337,6 +1337,243 @@
     }
    ]
   },
+  "grc": {
+   "name": "Ancient Greek",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 16616,
+   "forms": 1121483,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "t": {
+     "name": "Tatoeba",
+     "licence": "CC BY 2.0 FR",
+     "dump": "2026-11-28"
+    }
+   },
+   "format": 1,
+   "bytes": 9679500,
+   "files": [
+    {
+     "path": "grc/manifest.json",
+     "bytes": 80089,
+     "sha256": "5b7bd4326ed8ac537670616496eaf17760cf31f693d2164c4cb8baabe368223e"
+    },
+    {
+     "path": "grc/e0000.jsonl.gz",
+     "bytes": 321755,
+     "sha256": "60ba0d6eb4079cab7f636dd41369b0e2d7ac69871ef700fe6d932b73aeeed93f"
+    },
+    {
+     "path": "grc/e0001.jsonl.gz",
+     "bytes": 551820,
+     "sha256": "aa4de7e6bbe970deb34fef58de374cd84dcdca30547ed2bb1be903eba447cc9b"
+    },
+    {
+     "path": "grc/e0002.jsonl.gz",
+     "bytes": 346248,
+     "sha256": "64e780f10e59de4c878e312eb7208d4b4fe24ed10714ed1fc5ea45522ff05bb3"
+    },
+    {
+     "path": "grc/e0003.jsonl.gz",
+     "bytes": 412120,
+     "sha256": "3f36a52ae3f4b4d80db9d4e3abfb0a3e230811e5b07899c6fad27d3e7c484af2"
+    },
+    {
+     "path": "grc/e0004.jsonl.gz",
+     "bytes": 470106,
+     "sha256": "a63dc9b0f0dcc1f7aeeef2e72872bc0b125c7cd98d9bd3fefd4b6af58a53836b"
+    },
+    {
+     "path": "grc/e0005.jsonl.gz",
+     "bytes": 489896,
+     "sha256": "8ee1d9a6e368c0c36f6cb0660af1556c3569f775f2d3527dd9ee5490e529d33c"
+    },
+    {
+     "path": "grc/e0006.jsonl.gz",
+     "bytes": 323997,
+     "sha256": "2e391b78f632cec255b8c75a54c1b45708294879079139cdc6b05381f40ad55c"
+    },
+    {
+     "path": "grc/e0007.jsonl.gz",
+     "bytes": 445565,
+     "sha256": "30e4507986ec532ad79faaf72a62a30b96e1291dc207da86ad1ae035ce8cce0c"
+    },
+    {
+     "path": "grc/e0008.jsonl.gz",
+     "bytes": 401371,
+     "sha256": "f16e818caaf38f876ae0c733a375d090235842c038b807e35cbe8a92d697e0f6"
+    },
+    {
+     "path": "grc/e0009.jsonl.gz",
+     "bytes": 376114,
+     "sha256": "8b293f9e33b905100971b89d01ca33fc4e780a6d41bd4bd4b2a540ec4a46b19a"
+    },
+    {
+     "path": "grc/e0010.jsonl.gz",
+     "bytes": 363158,
+     "sha256": "bf33a3a33f3492da6bec1acacf08dc7c9cb37a0eac5ddfbe1787abed2a218fe2"
+    },
+    {
+     "path": "grc/e0011.jsonl.gz",
+     "bytes": 411762,
+     "sha256": "745cabe9943c60f9ada596c21c6e3fd47401ac1fbba089d8945996e2b3a26a57"
+    },
+    {
+     "path": "grc/e0012.jsonl.gz",
+     "bytes": 471316,
+     "sha256": "ddc309883c008fba769a10b73c6331bdae68d664f036383ff7be6f0a3950d2d0"
+    },
+    {
+     "path": "grc/e0013.jsonl.gz",
+     "bytes": 355188,
+     "sha256": "54071965e3878a39526276ec8d580cc0ec2b9952328f42e8edc2718ef9bb57b0"
+    },
+    {
+     "path": "grc/e0014.jsonl.gz",
+     "bytes": 477550,
+     "sha256": "c8e6e6a4a6e9fb6d33f35f77cd7173bb64593bae836cd080da93595e0049ea3b"
+    },
+    {
+     "path": "grc/e0015.jsonl.gz",
+     "bytes": 413749,
+     "sha256": "045e183d010ab5ec83da24bb5fc5a4a49608904ec68bbde5b8ed28bb2bd36e45"
+    },
+    {
+     "path": "grc/e0016.jsonl.gz",
+     "bytes": 201954,
+     "sha256": "7f1d040cd66708349001b46a1d691e0c718184813017fc41591593404be297c3"
+    },
+    {
+     "path": "grc/i0000.tsv.gz",
+     "bytes": 125638,
+     "sha256": "82c880c06633e4dad1f76cd2a7d6d92bb692a8c0915e2fe67df51fa735740b20"
+    },
+    {
+     "path": "grc/i0001.tsv.gz",
+     "bytes": 120659,
+     "sha256": "a286f52a2909c3620a3873b0afcf8288b73183e9a8dd24306be301a66dbd20f8"
+    },
+    {
+     "path": "grc/i0002.tsv.gz",
+     "bytes": 123182,
+     "sha256": "c9d36a70928b5cd91b6d26431b06775bfb6e517d8cb659cc111b8a38d8a73cc8"
+    },
+    {
+     "path": "grc/i0003.tsv.gz",
+     "bytes": 124436,
+     "sha256": "7d82dfb1714dad4946cef802f0f8756f82716eed91eeecb9755e719c9159c5e5"
+    },
+    {
+     "path": "grc/i0004.tsv.gz",
+     "bytes": 121674,
+     "sha256": "9bc3e7d5d5d37fc61685f98e756785b57682f4b29219a23359f2a772e6e5b4ba"
+    },
+    {
+     "path": "grc/i0005.tsv.gz",
+     "bytes": 135267,
+     "sha256": "11d2b0690cc95dcf898b7ac52e7d4235ed64ae63316119dbd802ad10911add46"
+    },
+    {
+     "path": "grc/i0006.tsv.gz",
+     "bytes": 120399,
+     "sha256": "f8e66fead32c00af930a40e1dc443b4717bacc5c26d8fe4b844b950572811196"
+    },
+    {
+     "path": "grc/i0007.tsv.gz",
+     "bytes": 121522,
+     "sha256": "f2e2ab316f9b42352bafbf06a9a189debd39940e3a1b4602cfb66ad041ced678"
+    },
+    {
+     "path": "grc/i0008.tsv.gz",
+     "bytes": 123150,
+     "sha256": "c3f9473d88592f4cd647dc600c40c55762c6deb2b6081e377f68a33890529190"
+    },
+    {
+     "path": "grc/i0009.tsv.gz",
+     "bytes": 122591,
+     "sha256": "3683cf48c6a35f10b0d15214945f70eca1b4a49890f4684f99d2a6544c961e7a"
+    },
+    {
+     "path": "grc/i0010.tsv.gz",
+     "bytes": 120797,
+     "sha256": "9cc75bdf39601284cb5de90c9175615bc084c571e865454ea921e26c21ec1765"
+    },
+    {
+     "path": "grc/i0011.tsv.gz",
+     "bytes": 123471,
+     "sha256": "a623ff689aae6851626808e8540def45f772113e684bf5501fce96ae7559ecf7"
+    },
+    {
+     "path": "grc/i0012.tsv.gz",
+     "bytes": 123681,
+     "sha256": "9c29d0411482baf8808cd9a309602f65d9499fdd1702257d119767f0f618d14e"
+    },
+    {
+     "path": "grc/i0013.tsv.gz",
+     "bytes": 125616,
+     "sha256": "82dfae16f6e0c1e4f818f5f78dd60cf3baa12d7e6b760170cdeed5a7f83171df"
+    },
+    {
+     "path": "grc/i0014.tsv.gz",
+     "bytes": 124177,
+     "sha256": "1a5a6313ed39df578e3f1d1d3dc06222f1d8f075a8311abe7b1b921a77398d58"
+    },
+    {
+     "path": "grc/i0015.tsv.gz",
+     "bytes": 123387,
+     "sha256": "7808ceb1b09ebfda1f31b200c4375f12c4fd96db77d23c4cbf3bf301a84b87c1"
+    },
+    {
+     "path": "grc/i0016.tsv.gz",
+     "bytes": 123329,
+     "sha256": "b50aa371b4c8a4cb65197ad92cd57b62fd93a2326b79997ac23d2852dae446da"
+    },
+    {
+     "path": "grc/i0017.tsv.gz",
+     "bytes": 122314,
+     "sha256": "a0643f8fc824502c08d6ae88654366c5feebf9808f2ac6e3d2388d0647c744ea"
+    },
+    {
+     "path": "grc/i0018.tsv.gz",
+     "bytes": 131073,
+     "sha256": "32e4880765d5f239f1635ca84c4e6b5c1428944719bb6dca28f2f37694efff3f"
+    },
+    {
+     "path": "grc/i0019.tsv.gz",
+     "bytes": 123882,
+     "sha256": "e8bda7cbe862ec1ad479f2d8984abb0dd52f111aab40e20eb75692d783bb4bce"
+    },
+    {
+     "path": "grc/i0020.tsv.gz",
+     "bytes": 53304,
+     "sha256": "4270ae1b2be60b1dd6264c2034875556907e6306335c1b8b123b8895cd7447b1"
+    },
+    {
+     "path": "grc/g0000.tsv.gz",
+     "bytes": 229462,
+     "sha256": "6550152fafa9cac16b0ecb74644dcddd0eae32b79ac32acbd02436510dce57ef"
+    },
+    {
+     "path": "grc/NOTICE.md",
+     "bytes": 2396,
+     "sha256": "739b607f12f76c19a80b4e720b9b6db9e0db4b16676751d4963a1768509f2e59"
+    },
+    {
+     "path": "grc/LICENSE.txt",
+     "bytes": 335,
+     "sha256": "df838de3240bb00f5f0d3e9748c37e0bfc77373fc730d39609410a89a7b29c43"
+    }
+   ]
+  },
   "ta": {
    "name": "Tamil",
    "version": "2026-10-30",
