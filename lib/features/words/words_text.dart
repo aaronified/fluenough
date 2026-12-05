@@ -62,16 +62,45 @@ String dictionaryFailureText(
   DictionaryFailure.offline || null => l10n.wordsFailureOffline,
 };
 
-/// "Made from Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR).": each
-/// source of a pack with its own licence, as its notice names them, or null
-/// when the pack names none.
-String? sourcesLine(AppLocalizations l10n, Map<String, PackSource> sources) {
-  final parts = <String>[
-    for (final source in sources.values)
-      if (source.licence != null && source.licence!.isNotEmpty)
-        l10n.wordsSourceLicence(source.name, source.licence!),
+/// "Words and meanings from Wiktionary (CC BY-SA 4.0); examples from Tatoeba
+/// (CC BY 2.0 FR)": the sources a pack has, each with its licence. `e` is the
+/// app's own tools (readings, IPA), named as such; any other source follows as
+/// "also from". It says where the content comes from, nothing about how it was
+/// checked.
+String? sourceLine(AppLocalizations l10n, Map<String, PackSource> sources) {
+  String? named(PackSource? source) {
+    if (source == null || source.name.isEmpty) return null;
+    final licence = source.licence;
+    return licence == null || licence.isEmpty
+        ? source.name
+        : l10n.wordsSourceLicence(source.name, licence);
+  }
+
+  final words = named(sources['w']);
+  final examples = named(sources['t']);
+  final String? main;
+  if (words != null && examples != null) {
+    main = l10n.wordsSourceBoth(
+      l10n.wordsSourceWords(words),
+      l10n.wordsSourceExamples(examples),
+    );
+  } else if (words != null) {
+    main = l10n.wordsSourceWords(words);
+  } else if (examples != null) {
+    main = l10n.wordsSourceExamplesOnly(examples);
+  } else {
+    main = null;
+  }
+  final others = <String>[
+    for (final entry in sources.entries)
+      if (entry.key != 'w' && entry.key != 't' && entry.key != 'e')
+        ?named(entry.value),
   ];
-  return parts.isEmpty
+  final also = others.isEmpty
       ? null
-      : l10n.wordsLicenceLine(parts.join(l10n.commonListSeparator));
+      : l10n.wordsSourceAlso(others.join(l10n.commonListSeparator));
+  final engines = sources.containsKey('e') ? l10n.wordsSourceEngines : null;
+  final parts = <String>[?main, ?also, ?engines];
+  if (parts.isEmpty) return null;
+  return parts.join(l10n.commonListSeparator);
 }

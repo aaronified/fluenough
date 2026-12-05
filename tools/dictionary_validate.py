@@ -5,6 +5,7 @@
     python3 tools/dictionary_validate.py es --work /tmp/dict-work     # the entries
     python3 tools/dictionary_validate.py es --pack dictionaries/es    # a built pack
     python3 tools/dictionary_validate.py --all dictionaries           # CI on decks-live
+    python3 tools/dictionary_validate.py --all dictionaries --index skip  # PR runs: packs only
 
 The entry gates read `<work>/<lang>/entries-normalised.jsonl.gz`: schema
 validity of every entry; every headword in the language's script; no duplicate
@@ -28,6 +29,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -47,11 +49,25 @@ class Errors:
     def __init__(self) -> None:
         self.items: list[str] = []
         self.total = 0
+        self.warnings: list[str] = []
+        self.warn_total = 0
 
     def add(self, msg: str) -> None:
         self.total += 1
         if len(self.items) < MAX_PRINT * 4:
             self.items.append(msg)
+
+    def warn(self, msg: str) -> None:
+        self.warn_total += 1
+        if len(self.warnings) < MAX_PRINT * 4:
+            self.warnings.append(msg)
+
+
+# IPA written inside an example's English translation: [..] or /../ that holds a
+# letter only IPA uses (IPA Extensions, Spacing Modifier Letters, Phonetic
+# Extensions). `he/she`, `[laughs]` and `and/or` hold none and never match.
+_IPA_LETTERS = "\u0250-\u02ff\u1d00-\u1dbf"
+TR_IPA = re.compile(rf"\[[^\]\[]*[{_IPA_LETTERS}][^\]\[]*\]|/[^/\s][^/]*[{_IPA_LETTERS}][^/]*/")
 
 
 def _strs(v: object) -> bool:
@@ -70,7 +86,7 @@ def blocker_for(cfg: dict) -> dl.Blocker:
 
 
 def check_examples(exs: object, where: str, sources: set[str], err: Errors,
-                   blocker: dl.Blocker | None = None) -> None:
+                   blocker: dl.Blocker | None = None, strict: bool = False) -> None:
     """A list of examples (a sense's, or the entry's own): text and
     translation, a source in the table, and for Tatoeba the credit its licence
     needs (the sentence id and its translation's id)."""
@@ -95,6 +111,15 @@ def check_examples(exs: object, where: str, sources: set[str], err: Errors,
             why = blocker.reason(ex["t"], "t") or blocker.reason(ex["tr"], "tr")
             if why:
                 err.add(f"{w}: holds {why}, which no example may (examples.block_words and the link and digit rules)")
+        if isinstance(ex, dict) and isinstance(ex.get("tr"), str) and TR_IPA.search(ex["tr"]):
+            # A translation is English: IPA in brackets or slashes is a source's
+            # transcription that leaked in. A warning, an error with gates.strict_tr.
+            msg = f"{w}: the translation holds IPA in brackets or slashes ({ex['tr'][:60]!r})"
+            (err.add if strict else err.warn)(msg)
+
+
+def strict_tr(cfg: dict) -> bool:
+    return bool((cfg.get("gates") or {}).get("strict_tr"))
 
 
 def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[str],
@@ -145,8 +170,8 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         leaked = dl.dropped_tags(s.get("t"), cfg["filters"]["drop_sense_tags"]) if s.get("t") else []
         if leaked:
             err.add(f"{sw}: tagged {leaked}, which the config drops (offensive, archaic or rare)")
-        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg))
-    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg))
+        check_examples(s.get("ex"), sw, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg))
+    check_examples(e.get("ex"), where, sources, err, blocker_for(cfg) if not packed else None, strict_tr(cfg))
     if e.get("sx") and e.get("ex"):
         err.add(f"{where}: a sensitive entry carries Tatoeba examples")
     for j, row in enumerate(e.get("fm") or []):
@@ -226,8 +251,11 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
         return err, stats        # a missing or changed file: nothing more can be read
     # Entries.
     fcfg = {"search": m["search"]}
-    col = dl.Collator({"collation": {"alphabet": m["alphabet"]}})
+    col = dl.Collator({"collation": {"alphabet": m["alphabet"],
+                                    "sort": m.get("sort", "alphabet")},
+                       "search": {k: m["search"][k] for k in ("lower_map",) if k in m["search"]}})
     count = m["counts"]["entries"]
+    info_only = m["search"].get("forms_info_only_tags") or []
     if cfg is None:
         cfg = {"scripts": [], "filters": {"pos": {}}}
         cfg_known = False
@@ -257,7 +285,7 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
             if prev is not None and key < prev:
                 err.add(f"entry {n} {e['h']!r} is out of collation order")
             prev = key
-            hk = [dl.fold(e["h"], fcfg)] + [dl.fold(x, fcfg) for x in e.get("hf", [])]
+            hk = [dl.fold(e["h"], fcfg)] + dl.other_script_keys(e.get("hf", []), fcfg)
             if "rd" in e:
                 hk.extend(dl.reading_keys(e["rd"], fcfg))
             for k in dict.fromkeys(hk):
@@ -266,6 +294,9 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
                 nforms += 1
                 if not 0 <= t < len(m["tagsets"]):
                     err.add(f"entry {n}: tag set {t} out of range")
+                    continue
+                if info_only and dl.dropped_tags(m["tagsets"][t], info_only):
+                    continue        # shown in the entry, not a search key
                 fk = dl.fold(form, fcfg)
                 if fk not in hk:
                     expected.add((fk, n, "f"))
@@ -323,9 +354,11 @@ def validate_pack(cfg: dict | None, folder: Path) -> tuple[Errors, dict]:
     return err, stats
 
 
-def validate_all(root: Path) -> int:
+def validate_all(root: Path, index: str = "check") -> int:
     """Every pack under [root] against its own config, and the index against
-    the packs (the CI step on decks-live). Exit code like main's."""
+    the packs (the CI step on decks-live). Exit code like main's. With
+    `index="skip"` (pull-request runs: the index is regenerated after a merge)
+    every pack is still validated but index.json is not compared."""
     import dictionary_index as di  # noqa: PLC0415
     bad = 0
     packs = sorted(p for p in root.iterdir() if (p / "manifest.json").is_file())
@@ -339,8 +372,14 @@ def validate_all(root: Path) -> int:
         err, stats = validate_pack(cfg, folder)
         for line in err.items[:MAX_PRINT]:
             print(f"error: {folder.name}: {line}")
+        for line in err.warnings[:MAX_PRINT]:
+            print(f"warning: {folder.name}: {line}")
+        if err.warn_total:
+            stats["warnings"] = err.warn_total
         print(f"validate {folder.name} pack: {'FAILED' if err.total else 'ok'}, {stats}")
         bad += err.total
+    if index == "skip":
+        return 1 if bad else 0
     idx = root / "index.json"
     want = json.dumps(di.build_index(root), ensure_ascii=False, indent=1) + "\n"
     if not idx.is_file() or idx.read_text(encoding="utf-8") != want:
@@ -349,9 +388,54 @@ def validate_all(root: Path) -> int:
     return 1 if bad else 0
 
 
+def audit_blocklist(root: Path, out=print) -> int:
+    """Non-failing audit: every pack's example sentences (the language's and
+    the translation) against the language config's block lists and
+    `dictionary_block_en.yaml`. The block lists apply when entries are built;
+    the pack gate does not re-check shipped packs against them, so a list that
+    grew later never fails `--all`. Prints, per language, the hit count and up
+    to 5 (entry id, text). Always returns 0."""
+    for folder in sorted(p for p in root.iterdir() if (p / "manifest.json").is_file()):
+        try:
+            cfg = dl.load_config(folder.name)
+            pack = dp.Pack(folder)
+        except (dl.ConfigError, dp.PackError) as e:
+            out(f"audit {folder.name}: skipped ({e})")
+            continue
+        blocker = dl.Blocker(cfg)
+        hits: list[str] = []
+        total = 0
+        for shard in pack.manifest["entries"]:
+            for line in pack._lines(shard["f"]):
+                e = json.loads(line)
+                exs = list(e.get("ex") or []) + [x for s in e.get("s", []) for x in s.get("ex") or []]
+                for x in exs:
+                    why = blocker.reason(x.get("t", ""), "t") or blocker.reason(x.get("tr", ""), "tr")
+                    if why:
+                        total += 1
+                        if len(hits) < 5:
+                            hits.append(f"{e['h']}#{e['p']}: {x.get('t', '')} / {x.get('tr', '')} ({why})")
+            pack._cache.clear()
+        out(f"audit {folder.name}: {total} example(s) hit the block lists")
+        for h in hits:
+            out(f"  {h}")
+    return 0
+
+
 def main(argv: list[str]) -> int:
-    if len(argv) == 2 and argv[0] == "--all":
-        return validate_all(Path(argv[1]))
+    if len(argv) == 2 and argv[0] == "--audit-blocklist":
+        return audit_blocklist(Path(argv[1]))
+    if argv and argv[0] == "--all":
+        rest = argv[1:]
+        index = "check"
+        if len(rest) == 3 and rest[1] == "--index":
+            rest, index = rest[:1], rest[2]
+        elif len(rest) == 2 and rest[1].startswith("--index="):
+            rest, index = rest[:1], rest[1].split("=", 1)[1]
+        if len(rest) != 1 or index not in ("check", "skip"):
+            print("usage: dictionary_validate.py --all ROOT [--index {check,skip}]")
+            return 2
+        return validate_all(Path(rest[0]), index)
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("lang")
     ap.add_argument("--work", help="the work folder: validate the entries")
@@ -376,12 +460,17 @@ def main(argv: list[str]) -> int:
         err, stats = validate_pack(cfg, Path(args.pack))
         name, report_path = "pack", Path(args.report) if args.report else None
     stats["errors"] = err.total
+    if err.warn_total:
+        stats["warnings"] = err.warn_total
     stats["measure"] = m.done()
     if report_path:
-        report_path.write_text(json.dumps({"stats": stats, "errors": err.items}, indent=1,
+        report_path.write_text(json.dumps({"stats": stats, "errors": err.items,
+                                           "warnings": err.warnings}, indent=1,
                                           ensure_ascii=False) + "\n", encoding="utf-8")
     for line in err.items[:MAX_PRINT]:
         print("error:", line)
+    for line in err.warnings[:MAX_PRINT]:
+        print("warning:", line)
     print(f"validate {cfg['language']} {name}: {'FAILED' if err.total else 'ok'}, {stats}")
     return 1 if err.total else 0
 

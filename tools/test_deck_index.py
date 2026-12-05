@@ -988,6 +988,30 @@ class DeckKindsIndex(unittest.TestCase):
         self.assertEqual(shared[1]["sha256"], hashlib.sha256(data).hexdigest())
         self.assertEqual(shared[1]["schema"], 1)
 
+    def test_the_sentence_bank_and_answers_are_shared_files_gated_to_0_15_0(self) -> None:
+        # Plan-Sentence-Building: listed under `shared`, never as a deck, and
+        # an app older than 0.15.0 does not download them.
+        bank = self.tmp / "decks" / "sentence-bank-en.yaml"
+        bank.write_text(
+            'schema: 1\nkind: "sentence-bank"\nlanguage: "en"\nlicense: "CC-BY-SA-4.0"\n'
+            'sentences:\n  - id: "sb-0001"\n    text: "I am a student."\n'
+            '    types: ["statement", "present", "active"]\n    steps: ["be"]\n'
+            '    difficulty: 1\n', encoding="utf-8")
+        answers = self.tmp / "decks" / "zz" / "zz-sentence-answers.yaml"
+        answers.write_text(
+            'schema: 1\nkind: "sentence-answers"\nlanguage: "zz"\nbank: "en"\n'
+            'license: "CC-BY-SA-4.0"\nanswers:\n  - id: "sb-0001"\n'
+            '    target: "a b c"\n    reading: "a b c"\n    tiles: ["a", "b", "c"]\n',
+            encoding="utf-8")
+        index = self.index()
+        shared = {f["path"]: f for f in index["shared"]}
+        for path, kind in (("decks/sentence-bank-en.yaml", "sentence-bank"),
+                           ("decks/zz/zz-sentence-answers.yaml", "sentence-answers")):
+            self.assertEqual(shared[path]["kind"], kind)
+            self.assertEqual(shared[path]["min_app"], "0.15.0")
+        listed = [f["path"] for f in self.zz(index)["files"]]
+        self.assertNotIn("decks/zz/zz-sentence-answers.yaml", listed)
+
     def test_creator_images_are_listed_under_shared_media(self) -> None:
         index = self.index()
         data = (self.tmp / "decks" / "creators" / "images" / "zz-ejemplo-autora.png").read_bytes()
