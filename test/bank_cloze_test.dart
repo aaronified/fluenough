@@ -4,6 +4,8 @@
 // decides when.
 import 'dart:math';
 
+import 'package:fluenough/app/unlocks.dart'
+    show BankSourcesMemo, bankClozeSourcesFor;
 import 'package:fluenough/core/data/sentence_bank.dart';
 import 'package:fluenough/core/decks/shared_data.dart';
 import 'package:fluenough/core/models/card.dart';
@@ -98,7 +100,7 @@ void main() {
   });
 
   group('a word card is asked on a bank sentence', () {
-    test('when every word of it is known, with the card own word as the gap', () {
+    test('when every word is known, the card own word is the gap', () {
       final bank = _bankOf(_all);
       final card = _cards[1];
       expect(bank.canAsk(card), isTrue);
@@ -174,6 +176,70 @@ void main() {
       expect(old.files.single.unusableReason, contains('0.15.0'));
       final next = parseSharedFiles(json, appVersion: '0.15.0');
       expect(next.files.single.unusableReason, isNull);
+    });
+  });
+
+  group('reading the downloaded bank files', () {
+    const answersPath = 'decks/te/te-sentence-answers.yaml';
+    const bankPath = 'decks/sentence-bank-en.yaml';
+
+    List<ClozeSource> read(
+      Map<String, String>? texts,
+      Map<String, BankSourcesMemo> memo,
+      List<String> told,
+    ) => bankClozeSourcesFor('te', texts, memo: memo, log: told.add);
+
+    test('no downloaded files, or no answers: no sources, nothing told', () {
+      final told = <String>[];
+      expect(read(null, {}, told), isEmpty);
+      expect(read(<String, String>{bankPath: _bankText}, {}, told), isEmpty);
+      expect(told, isEmpty);
+    });
+
+    test('answers without their bank: no sources', () {
+      final told = <String>[];
+      final texts = <String, String>{answersPath: _answersText};
+      expect(read(texts, {}, told), isEmpty);
+      expect(told, isEmpty);
+    });
+
+    test('both files: the sources, and what is left out told once', () {
+      final told = <String>[];
+      final memo = <String, BankSourcesMemo>{};
+      final texts = <String, String>{
+        answersPath: _answersText,
+        bankPath: _bankText,
+      };
+      expect(read(texts, memo, told), hasLength(1));
+      expect(told, hasLength(1));
+      expect(told.single, contains('sb-0099'));
+      // Asked again with the same texts: the same sources, nothing told.
+      expect(read(texts, memo, told), hasLength(1));
+      expect(told, hasLength(1));
+    });
+
+    test('a file that cannot be read: no sources, told once', () {
+      final told = <String>[];
+      final memo = <String, BankSourcesMemo>{};
+      final texts = <String, String>{
+        answersPath: 'kind: "not-answers"',
+        bankPath: _bankText,
+      };
+      expect(read(texts, memo, told), isEmpty);
+      expect(read(texts, memo, told), isEmpty);
+      expect(told, hasLength(1));
+    });
+
+    test('a changed bank is read again', () {
+      final told = <String>[];
+      final memo = <String, BankSourcesMemo>{};
+      final texts = <String, String>{
+        answersPath: _answersText,
+        bankPath: 'kind: "not-a-bank"',
+      };
+      expect(read(texts, memo, told), isEmpty);
+      texts[bankPath] = _bankText;
+      expect(read(texts, memo, told), hasLength(1));
     });
   });
 }
