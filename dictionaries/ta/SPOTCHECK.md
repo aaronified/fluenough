@@ -6,7 +6,7 @@
 Source page: https://en.wiktionary.org/wiki/அடக்குதல்#Tamil
 IPA /aʈakkut̪al/ 
 1. controlling (something)
-Forms (13): அடக்குதல் (nominative singular); அடக்குதலே (singular vocative); அடக்குதலை (accusative singular); அடக்குதலுக்கு (dative singular); அடக்குதலுக்காக (benefactive singular); அடக்குதலுடைய (error-unrecognized-form singular) ...
+Forms (7): அடக்குதல் (nominative singular); அடக்குதலே (singular vocative); அடக்குதலை (accusative singular); அடக்குதலுக்கு (dative singular); அடக்குதலுக்காக (benefactive singular); அடக்குதலால் (instrumental singular) ...
 
 ## 2. அமர் (verb)
 Source page: https://en.wiktionary.org/wiki/அமர்#Tamil
@@ -24,13 +24,13 @@ IPA /amaɾ/
 11. to do (dated, formal, intransitive, transitive)
 12. to be in strife (dated, formal, intransitive, transitive)
    - [Tatoeba #4240357, Singaravelu] இங்கே அமருங்கள்,தயவு செயது காத்திருங்கள் / Please sit here and wait.
-Forms (192): அமர்கிறேன் (affective first-person present singular); அமர்கிறாய் (affective present second-person singular); அமர்கிறான் (affective masculine present singular third-person); அமர்கிறாள் (affective feminine present singular third-person); அமர்கிறார் (honorific present singular third-person); அமர்கிறது (neuter present singular third-person) ...
+Forms (148): அமர்கிறேன் (affective first-person present singular); அமர்கிறாய் (affective present second-person singular); அமர்கிறான் (affective masculine present singular third-person); அமர்கிறாள் (affective feminine present singular third-person); அமர்கிறார் (honorific present singular third-person); அமர்கிறது (neuter present singular third-person) ...
 
 ## 3. அரவன் (noun)
 Source page: https://en.wiktionary.org/wiki/அரவன்#Tamil
 IPA /aɾaʋan/ 
 1. Aravan, Iravan (a character in Mahabharata) (Hinduism)
-Forms (13): அரவன் (nominative singular); அரவனே (singular vocative); அரவனை (accusative singular); அரவனுக்கு (dative singular); அரவனுக்காக (benefactive singular); அரவனுடைய (error-unrecognized-form singular) ...
+Forms (7): அரவன் (nominative singular); அரவனே (singular vocative); அரவனை (accusative singular); அரவனுக்கு (dative singular); அரவனுக்காக (benefactive singular); அரவனால் (instrumental singular) ...
 
 ## 4. அளவுக்கு (postp)
 Source page: https://en.wiktionary.org/wiki/அளவுக்கு#Tamil
@@ -43,19 +43,19 @@ Source page: https://en.wiktionary.org/wiki/இனச்சேர்க்கை
 IPA /inatʃtʃeːɾkkai/ 
 1. mating (biology, natural-sciences, zoology)
 2. pollination (biology, botany, natural-sciences)
-Forms (26): இனச்சேர்க்கை (nominative singular); இனச்சேர்க்கைகள் (nominative plural); இனச்சேர்க்கையே (singular vocative); இனச்சேர்க்கைகளே (plural vocative); இனச்சேர்க்கையை (accusative singular); இனச்சேர்க்கைகளை (accusative plural) ...
+Forms (14): இனச்சேர்க்கை (nominative singular); இனச்சேர்க்கைகள் (nominative plural); இனச்சேர்க்கையே (singular vocative); இனச்சேர்க்கைகளே (plural vocative); இனச்சேர்க்கையை (accusative singular); இனச்சேர்க்கைகளை (accusative plural) ...
 
 ## 6. உமேது (noun)
 Source page: https://en.wiktionary.org/wiki/உமேது#Tamil
 IPA /umeːt̪u/ 
 1. waiting; expectation; hope
-Forms (26): உமேது (nominative singular); உமேதுகள் (nominative plural); உமேதே (singular vocative); உமேதுகளே (plural vocative); உமேதை (accusative singular); உமேதுகளை (accusative plural) ...
+Forms (14): உமேது (nominative singular); உமேதுகள் (nominative plural); உமேதே (singular vocative); உமேதுகளே (plural vocative); உமேதை (accusative singular); உமேதுகளை (accusative plural) ...
 
 ## 7. உரைநடை (noun)
 Source page: https://en.wiktionary.org/wiki/உரைநடை#Tamil
 IPA /uɾainaʈai/ 
 1. prose (language, particularly written language, not intended as poetry)
-Forms (26): உரைநடை (nominative singular); உரைநடைகள் (nominative plural); உரைநடையே (singular vocative); உரைநடைகளே (plural vocative); உரைநடையை (accusative singular); உரைநடைகளை (accusative plural) ...
+Forms (14): உரைநடை (nominative singular); உரைநடைகள் (nominative plural); உரைநடையே (singular vocative); உரைநடைகளே (plural vocative); உரைநடையை (accusative singular); உரைநடைகளை (accusative plural) ...
 
 ## 8. எதி (adv)
 Source page: https://en.wiktionary.org/wiki/எதி#Tamil
@@ -72,26 +72,26 @@ Forms (1): கடுகு சிறுத்தாலும் காரம் 
 Source page: https://en.wiktionary.org/wiki/கள்வன்#Tamil
 IPA /kaɭʋan/ 
 1. thief, robber (formal)
-Forms (26): கள்வன் (nominative singular); கள்வர்கள் (nominative plural); கள்வனே (singular vocative); கள்வர்களே (plural vocative); கள்வனை (accusative singular); கள்வர்களை (accusative plural) ...
+Forms (14): கள்வன் (nominative singular); கள்வர்கள் (nominative plural); கள்வனே (singular vocative); கள்வர்களே (plural vocative); கள்வனை (accusative singular); கள்வர்களை (accusative plural) ...
 
 ## 11. காரீயக்கல் (noun)
 Source page: https://en.wiktionary.org/wiki/காரீயக்கல்#Tamil
 IPA /kaːɾiːjakkal/ 
 1. graphite
-Forms (26): காரீயக்கல் (nominative singular); காரீயக்கற்கள் (nominative plural); காரீயக்கல்லே (singular vocative); காரீயக்கற்களே (plural vocative); காரீயக்கல்லை (accusative singular); காரீயக்கற்களை (accusative plural) ...
+Forms (14): காரீயக்கல் (nominative singular); காரீயக்கற்கள் (nominative plural); காரீயக்கல்லே (singular vocative); காரீயக்கற்களே (plural vocative); காரீயக்கல்லை (accusative singular); காரீயக்கற்களை (accusative plural) ...
 
 ## 12. கிரீடம் (noun)
 Source page: https://en.wiktionary.org/wiki/கிரீடம்#Tamil
 IPA /kiɾiːʈam/ 
 1. crown
-Forms (26): கிரீடம் (nominative singular); கிரீடங்கள் (nominative plural); கிரீடமே (singular vocative); கிரீடங்களே (plural vocative); கிரீடத்தை (accusative singular); கிரீடங்களை (accusative plural) ...
+Forms (14): கிரீடம் (nominative singular); கிரீடங்கள் (nominative plural); கிரீடமே (singular vocative); கிரீடங்களே (plural vocative); கிரீடத்தை (accusative singular); கிரீடங்களை (accusative plural) ...
 
 ## 13. குண்டுச் சட்டியில் குதிரை ஓட்டு (verb)
 Source page: https://en.wiktionary.org/wiki/குண்டுச்_சட்டியில்_குதிரை_ஓட்டு#Tamil
 IPA /kuɳʈus saʈʈijil kut̪iɾai oːʈʈu/ 
 1. to lead a restricted life without much scope for development (idiomatic)
 2. to ride a horse in a fat chattee (literally)
-Forms (98): குண்டுச் சட்டியில் குதிரை ஓட்டுகிறேன் (affective first-person present singular); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறாய் (affective present second-person singular); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறான் (affective masculine present singular third-person); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறாள் (affective feminine present singular third-person); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறார் (honorific present singular third-person); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறது (neuter present singular third-person) ...
+Forms (76): குண்டுச் சட்டியில் குதிரை ஓட்டுகிறேன் (affective first-person present singular); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறாய் (affective present second-person singular); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறான் (affective masculine present singular third-person); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறாள் (affective feminine present singular third-person); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறார் (honorific present singular third-person); குண்டுச் சட்டியில் குதிரை ஓட்டுகிறது (neuter present singular third-person) ...
 
 ## 14. கொர்லு (noun)
 Source page: https://en.wiktionary.org/wiki/கொர்லு#Tamil
@@ -103,7 +103,7 @@ Forms (20): கொர்லு (nominative singular); கொர்லுக (nom
 Source page: https://en.wiktionary.org/wiki/சமையல்வீடு#Tamil
 IPA /samaijalʋiːʈu/ 
 1. kitchen
-Forms (26): சமையல்வீடு (nominative singular); சமையல்வீடுகள் (nominative plural); சமையல்வீடே (singular vocative); சமையல்வீடுகளே (plural vocative); சமையல்வீட்டை (accusative singular); சமையல்வீடுகளை (accusative plural) ...
+Forms (14): சமையல்வீடு (nominative singular); சமையல்வீடுகள் (nominative plural); சமையல்வீடே (singular vocative); சமையல்வீடுகளே (plural vocative); சமையல்வீட்டை (accusative singular); சமையல்வீடுகளை (accusative plural) ...
 
 ## 16. சில்லறை (noun)
 Source page: https://en.wiktionary.org/wiki/சில்லறை#Tamil
@@ -113,14 +113,14 @@ IPA /sillarai/
 3. retail (as opposed to wholesale) (business)
 4. things scattered here and there in small quantities, small quantities or amounts, sundries
 5. petty, annoying business
-Forms (28): சில்லறை (nominative singular); சில்லறைகள் (nominative plural); சில்லறையே (singular vocative); சில்லறைகளே (plural vocative); சில்லறையை (accusative singular); சில்லறைகளை (accusative plural) ...
+Forms (16): சில்லறை (nominative singular); சில்லறைகள் (nominative plural); சில்லறையே (singular vocative); சில்லறைகளே (plural vocative); சில்லறையை (accusative singular); சில்லறைகளை (accusative plural) ...
 
 ## 17. சுரண்டு (verb)
 Source page: https://en.wiktionary.org/wiki/சுரண்டு#Tamil
 IPA /suɾaɳʈu/ 
 1. to scrape, scratch (transitive)
 2. to plunder, loot (transitive)
-Forms (97): சுரண்டுகிறேன் (affective first-person present singular); சுரண்டுகிறாய் (affective present second-person singular); சுரண்டுகிறான் (affective masculine present singular third-person); சுரண்டுகிறாள் (affective feminine present singular third-person); சுரண்டுகிறார் (honorific present singular third-person); சுரண்டுகிறது (neuter present singular third-person) ...
+Forms (75): சுரண்டுகிறேன் (affective first-person present singular); சுரண்டுகிறாய் (affective present second-person singular); சுரண்டுகிறான் (affective masculine present singular third-person); சுரண்டுகிறாள் (affective feminine present singular third-person); சுரண்டுகிறார் (honorific present singular third-person); சுரண்டுகிறது (neuter present singular third-person) ...
 
 ## 18. துய்ய (adj)
 Source page: https://en.wiktionary.org/wiki/துய்ய#Tamil
@@ -133,7 +133,7 @@ IPA /t̪ujja/
 Source page: https://en.wiktionary.org/wiki/தெற்கு_ஜோர்ஜியா_நெட்டைக்காலி#Tamil
 IPA /t̪erku dʒoːɾdʒijaː neʈʈaikkaːli/ 
 1. South Georgia pipit (Anthus antarcticus)
-Forms (26): தெற்கு ஜோர்ஜியா நெட்டைக்காலி (nominative singular); தெற்கு ஜோர்ஜியா நெட்டைக்காலிகள் (nominative plural); தெற்கு ஜோர்ஜியா நெட்டைக்காலியே (singular vocative); தெற்கு ஜோர்ஜியா நெட்டைக்காலிகளே (plural vocative); தெற்கு ஜோர்ஜியா நெட்டைக்காலியை (accusative singular); தெற்கு ஜோர்ஜியா நெட்டைக்காலிகளை (accusative plural) ...
+Forms (14): தெற்கு ஜோர்ஜியா நெட்டைக்காலி (nominative singular); தெற்கு ஜோர்ஜியா நெட்டைக்காலிகள் (nominative plural); தெற்கு ஜோர்ஜியா நெட்டைக்காலியே (singular vocative); தெற்கு ஜோர்ஜியா நெட்டைக்காலிகளே (plural vocative); தெற்கு ஜோர்ஜியா நெட்டைக்காலியை (accusative singular); தெற்கு ஜோர்ஜியா நெட்டைக்காலிகளை (accusative plural) ...
 
 ## 20. நகை (noun)
 Source page: https://en.wiktionary.org/wiki/நகை#Tamil
@@ -150,13 +150,13 @@ IPA /nikaɻʋu/
 Source page: https://en.wiktionary.org/wiki/நீராகாரம்#Tamil
 IPA /niːɾaːkaːɾam/ 
 1. water in which cooked rice is kept overnight (to be taken as a drink the next day)
-Forms (26): நீராகாரம் (nominative singular); நீராகாரங்கள் (nominative plural); நீராகாரமே (singular vocative); நீராகாரங்களே (plural vocative); நீராகாரத்தை (accusative singular); நீராகாரங்களை (accusative plural) ...
+Forms (14): நீராகாரம் (nominative singular); நீராகாரங்கள் (nominative plural); நீராகாரமே (singular vocative); நீராகாரங்களே (plural vocative); நீராகாரத்தை (accusative singular); நீராகாரங்களை (accusative plural) ...
 
 ## 23. பட்டபோது (noun)
 Source page: https://en.wiktionary.org/wiki/பட்டபோது#Tamil
 IPA /paʈʈapoːt̪u/ 
 1. dusk, nightfall, sunset
-Forms (26): பட்டபோது (nominative singular); பட்டபோதுகள் (nominative plural); பட்டபோதே (singular vocative); பட்டபோதுகளே (plural vocative); பட்டபோதை (accusative singular); பட்டபோதுகளை (accusative plural) ...
+Forms (14): பட்டபோது (nominative singular); பட்டபோதுகள் (nominative plural); பட்டபோதே (singular vocative); பட்டபோதுகளே (plural vocative); பட்டபோதை (accusative singular); பட்டபோதுகளை (accusative plural) ...
 
 ## 24. பிறவிக்கடல் (noun)
 Source page: https://en.wiktionary.org/wiki/பிறவிக்கடல்#Tamil
@@ -172,7 +172,7 @@ IPA /piraɭijeɳɳej/
 Source page: https://en.wiktionary.org/wiki/பௌர்ணமி#Tamil
 IPA /pauɾɳami/ 
 1. full moon day
-Forms (27): பௌர்ணமி (nominative singular); பௌர்ணமிகள் (nominative plural); பௌர்ணமியே (singular vocative); பௌர்ணமிகளே (plural vocative); பௌர்ணமியை (accusative singular); பௌர்ணமிகளை (accusative plural) ...
+Forms (15): பௌர்ணமி (nominative singular); பௌர்ணமிகள் (nominative plural); பௌர்ணமியே (singular vocative); பௌர்ணமிகளே (plural vocative); பௌர்ணமியை (accusative singular); பௌர்ணமிகளை (accusative plural) ...
 
 ## 27. மெருகு (noun)
 Source page: https://en.wiktionary.org/wiki/மெருகு#Tamil
@@ -184,7 +184,7 @@ Source page: https://en.wiktionary.org/wiki/லோகம்#Tamil
 IPA /loːkam/ 
 1. world (dated)
 2. realm, dimension (dated)
-Forms (27): லோகம் (nominative singular); லோகங்கள் (nominative plural); லோகமே (singular vocative); லோகங்களே (plural vocative); லோகத்தை (accusative singular); லோகங்களை (accusative plural) ...
+Forms (15): லோகம் (nominative singular); லோகங்கள் (nominative plural); லோகமே (singular vocative); லோகங்களே (plural vocative); லோகத்தை (accusative singular); லோகங்களை (accusative plural) ...
 
 ## 29. ஜமாத்து (noun)
 Source page: https://en.wiktionary.org/wiki/ஜமாத்து#Tamil

@@ -8,7 +8,7 @@ Source page: https://en.wiktionary.org/wiki/اجازه_دادن#Persian
    - [Tatoeba #3033665, AsliAbbasi] اجازه بده ببینیم تام در خانه است؟ / Let's see if Tom is at home.
    - [Tatoeba #916276, mahdiye] اجازه بده خودم را معرفی کنم. / Allow me to introduce myself.
    - [Tatoeba #5493996, AsliAbbasi] لطفا به من اجازه بده بروم. / Please let me go.
-Forms (113): اجازه داد (); اجازه ده (past stem); اجازه داده (); اجازه دهنده (participle past); اجازه دادیم (indicative); اجازه دادم (error-unrecognized-form indicative) ...
+Forms (94): اجازه داد (); اجازه ده (past stem); اجازه داده (); اجازه دهنده (participle past); اجازه دادیم (indicative); اجازه میدهیم (indicative past) ...
 
 ## 2. امبولانس (noun)
 Source page: https://en.wiktionary.org/wiki/امبولانس#Persian
@@ -50,7 +50,7 @@ Source page: https://en.wiktionary.org/wiki/چنگال#Persian
    - [Tatoeba #11129821, sinakd] تو نمی‌توانی با یک چنگال سوپ بخوری. / You can't eat soup with a fork.
    - [Tatoeba #11129822, sinakd] شما نمی‌توانید با یک چنگال سوپ بخورید. / You can't eat soup with a fork.
    - [Tatoeba #8113333, SadeceTurkce] از چنگال‌ها می‌ترسم. / I'm afraid of forks.
-Forms (23): چنگالها (plural); چنگال (singular); چنگالها (colloquial plural); چنگال را (colloquial definite direct-object singular); چنگالها را (colloquial definite direct-object plural); چنگال (ezafe singular) ...
+Forms (21): چنگالها (plural); چنگال (singular); چنگالها (colloquial plural); چنگال را (colloquial definite direct-object singular); چنگالها را (colloquial definite direct-object plural); چنگال (ezafe singular) ...
 
 ## 8. درمان (noun)
 Source page: https://en.wiktionary.org/wiki/درمان#Persian
@@ -100,7 +100,7 @@ Source page: https://en.wiktionary.org/wiki/فرهنگی#Persian
 ## 16. قلقلک دادن (verb)
 Source page: https://en.wiktionary.org/wiki/قلقلک_دادن#Persian
 1. to tickle
-Forms (114): قلقلک داد (); قلقلک ده (past stem); قلقلک داده (); قلقلک دهنده (participle past); قلقلک دادیم (indicative); قلقلک دادم (error-unrecognized-form indicative) ...
+Forms (95): قلقلک داد (); قلقلک ده (past stem); قلقلک داده (); قلقلک دهنده (participle past); قلقلک دادیم (indicative); قلقلک میدهیم (indicative past) ...
 
 ## 17. کاریکاتوریست (noun)
 Source page: https://en.wiktionary.org/wiki/کاریکاتوریست#Persian
@@ -125,7 +125,7 @@ Source page: https://en.wiktionary.org/wiki/لانجین#Persian
 ## 21. لم دادن (noun)
 Source page: https://en.wiktionary.org/wiki/لم_دادن#Persian
 1. to lean back (intransitive)
-Forms (113): لم داد (); لم ده (past stem); لم داده (); لم دهنده (participle past); لم دادیم (indicative); لم دادم (error-unrecognized-form indicative) ...
+Forms (94): لم داد (); لم ده (past stem); لم داده (); لم دهنده (participle past); لم دادیم (indicative); لم میدهیم (indicative past) ...
 
 ## 22. مانید (noun)
 Source page: https://en.wiktionary.org/wiki/مانید#Persian
