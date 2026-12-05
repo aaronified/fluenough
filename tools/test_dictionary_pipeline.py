@@ -2397,10 +2397,6 @@ class GlossSymbolResidueTest(unittest.TestCase):
             self.assertEqual(dc.strip_gloss_residue(gloss), want)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 def soft_page(word, *targets, pos="character", glosses=None):
     """A Kaikki soft-redirect page: a record with a `redirects` list and, by
     default, no sense gloss (`glosses` gives a source sense text instead)."""
@@ -2546,7 +2542,7 @@ class HeadwordFormAlignedHanziTest(_HeadwordFormBase):
 
     def test_a_hanzi_that_is_a_page_of_a_multi_character_word_is_left_alone(self):
         by, _ = self.heads([*self.words("間", "间", 3)])
-        self.assertEqual(sorted(by), ["间甲", "间乙", "间丙"])
+        self.assertEqual(set(by), {"间甲", "间乙", "间丙"})
 
     def test_one_to_many_a_traditional_character_with_two_simplified_ones_takes_neither(self):
         # 髮 and 發 both simplify to 发; and 後 -> 后 only: here 干 comes from 幹 and 乾 and 干
@@ -2581,3 +2577,44 @@ class HeadwordFormOffTest(_HeadwordFormBase):
         entries, report = dc.convert(cfg, lean())
         self.assertFalse(any(k.startswith("_") for e in entries for k in e))
         self.assertFalse([k for k in report["stats"] if k.startswith("soft_redirect")])
+
+
+class HeadwordFormOrderTest(_HeadwordFormBase):
+    def test_shuffled_input_gives_identical_output(self):
+        import random
+        row = self.row
+        records = [rec("乾", pos="character"), rec("幹", pos="character"), rec("國", pos="character"),
+                   *[rec(f"乾{c}", forms=[row(f"干{c}")]) for c in "甲乙丙"],
+                   *[rec(f"幹{c}", forms=[row(f"干{c}")]) for c in "丁戊己"],
+                   *[rec(f"國{c}", forms=[row(f"囯{c}")]) for c in "甲乙"],
+                   *[rec(f"國{c}", forms=[row(f"国{c}")]) for c in "丙丁"],
+                   soft_page("囯", "國"), soft_page("国", "國")]
+
+        def run(recs):
+            entries, report = self.convert(recs)
+            return sorted(entries, key=lambda e: e["id"]), report["stats"]
+
+        want = run(records)
+        for seed in range(6):
+            shuffled = records[:]
+            random.Random(seed).shuffle(shuffled)
+            self.assertEqual(run(shuffled), want, seed)
+        by = {e["h"]: e for e in want[0]}
+        self.assertEqual(sorted(by["干"]["hf"]), ["乾", "幹"])
+        # the equal-count tie goes to the lower code point
+        self.assertIn("囯", by)
+        self.assertNotIn("国", by)
+
+    def test_a_reheaded_entry_keeps_its_sensitive_count(self):
+        vulgar = {"word": "馬", "pos": "character", "lang_code": "xx", "forms": [],
+                  "senses": [{"glosses": ["a crude word"], "tags": ["vulgar"]},
+                             {"glosses": ["a plain sense"]}]}
+        entries, _ = self.convert([vulgar, rec("馬車", forms=[self.row("马车")]), soft_page("马", "馬")])
+        by = {e["h"]: e for e in entries}
+        self.assertTrue(by["马"].get("sx"))
+        self.assertFalse(by["马车"].get("sx"))
+
+
+
+if __name__ == "__main__":
+    unittest.main()

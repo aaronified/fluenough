@@ -310,10 +310,13 @@ def headword_from_form(rec: dict, cfg: dict, title: str) -> tuple[str, list[str]
     return found[0], [title]
 
 
-def _rehead(entries: dict, e: dict, head: str) -> None:
+def _rehead(entries: dict, e: dict, head: str, counters: tuple = ()) -> None:
     """Move entry [e] under [head]: its old headword becomes an `hf`, and it is
-    merged into the entry already there, if any."""
+    merged into the entry already there, if any. The per-(word, pos) [counters]
+    follow it."""
     del entries[(e["h"], e["p"])]
+    for n in counters:
+        n[(head, e["p"])] = n.get((head, e["p"]), 0) + n.pop((e["h"], e["p"]), 0)
     hf = e.setdefault("_hf", [])
     if e["h"] not in hf:
         hf.append(e["h"])
@@ -729,15 +732,17 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         # the Traditional title becomes an hf. Only a pair that Wiktionary's own aligned
         # Simplified rows confirm (`align`) counts, so `关` -> `笑`, Japanese `悪` -> `惡`
         # and variant pages (国 囯 囻 圀 䆐 -> 國: the most aligned words win) are not used.
+        # Ties go to the lower code point, and entries are visited in title order, so
+        # the output does not depend on the order of the input records.
         chosen: dict[str, str] = {}
-        for sword, _, targets in soft:
+        for sword, _, targets in sorted(soft):
             for t in targets:
                 if align[(t, sword)] > align[(t, chosen.get(t, ""))]:
                     chosen[t] = sword
         used = set(chosen.values())
-        for t, sword in chosen.items():
+        for t, sword in sorted(chosen.items()):
             for e in [x for x in entries.values() if x["h"] == x["_title"] == t]:
-                _rehead(entries, e, sword)
+                _rehead(entries, e, sword, (seen_n, sens_n))
         # A single hanzi still headed by its title (the extract has no soft page for
         # 間 來 萬 ...) takes the Simplified character that the aligned rows give for
         # it, when one character has at least 3 such words and 80% of them.
@@ -746,10 +751,11 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         for (a, b), c in align.items():
             total[a] += c
             best[a] = max(best.get(a, (0, "")), (c, b))
-        for e in [x for x in entries.values() if len(x["h"]) == 1 and x["h"] == x["_title"]]:
+        singles = [x for x in entries.values() if len(x["h"]) == 1 and x["h"] == x["_title"]]
+        for e in sorted(singles, key=lambda x: (x["h"], x["p"])):
             count, simp = best.get(e["h"], (0, ""))
             if count >= 3 and count >= 0.8 * total[e["h"]] and _in_scripts(simp, scripts):
-                _rehead(entries, e, simp)
+                _rehead(entries, e, simp, (seen_n, sens_n))
     # Redirects: each form becomes a row of its base word.
     by_word: dict[str, list[dict]] = defaultdict(list)
     for (w, _), e in entries.items():
