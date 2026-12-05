@@ -3245,7 +3245,13 @@ downloads is listed in `decks/index.json`:
   decks update, checks size, hash, schema, `min_app` and that it parses, keeps
   them on the phone and reads them before its bundled copy (the fallback for an
   offline first start). `SHARED` in `tools/deck_index.py` names them
-  ([Plan-Deck-Owned-Data](Plan-Deck-Owned-Data)).
+  ([Plan-Deck-Owned-Data](Plan-Deck-Owned-Data)). Two kinds were added for
+  the sentence cloze ([Plan-Sentence-Building](Plan-Sentence-Building)), each
+  with `min_app` 0.15.0 so an older app never downloads them:
+  `decks/sentence-bank-<code>.yaml` (`kind: "sentence-bank"`) and a course's
+  `decks/<code>/<code>-sentence-answers.yaml` (`kind: "sentence-answers"`),
+  both `schema: 1`. The answers file is listed here, never under the
+  language's `files`.
 
 **You do not write the index.** A workflow (`deck-index.yml`) runs
 `python3 tools/deck_index.py` on decks-live after each merge that touches `decks/`

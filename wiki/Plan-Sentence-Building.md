@@ -138,13 +138,11 @@ Answers are tiles only: no typed or spoken answer is stored (owner,
 2026-11-27). Every scalar is quoted text. The app reads both files tolerantly
 (an entry that cannot be read costs itself); the validator is strict.
 
-Open points, not decided by the brief: the list of grammar-step ids (taken
-from each course's grammar units when the bank is written, then checked
-across the bank and the paths); the known-words check of answers against the
-path's order (a later slice, it needs the path); listing the answers file in
-`decks/index.json` (left out of the index for now, so no released app sees
-it) and the bank as a shared file, both with the drill; and the file kinds in
-`wiki/Deck-Format.md`.
+Open points, not decided by the brief: the list of grammar-step ids (settled
+since: the bank pins them, see below); the known-words check of answers against
+the path's order (a later slice, it needs the path). Settled by slice 3: both
+files are listed in `decks/index.json` under `shared` with `min_app` 0.15.0 (a
+released app never sees them), and `wiki/Deck-Format.md` names the two kinds.
 
 ## Built: the English bank and Telugu answers (decks-live)
 
@@ -153,6 +151,30 @@ it) and the bank as a shared file, both with the drill; and the file kinds in
 therefore pinned by the bank: they are the grammar-step ids of the Telugu path
 (`decks/te/te-path.yaml`), and another course maps its own grammar units onto
 them when it writes its answers.
+
+## Built: slice 3, the bank-driven cloze, Telugu (PR #1943)
+
+Decisions (coordinator, 2026-12-05):
+
+- **Delivery:** the bank and a course's answers are listed in
+  `decks/index.json` under `shared`, each with `min_app` 0.15.0, so a released
+  app never downloads them (`SHARED`, `MIN_APP_KINDS` in `tools/deck_index.py`;
+  the index regenerates on decks-live).
+- **Unlocking:** a bank sentence is eligible when every one of its words
+  resolves to a card that passes `Unlocks.isWordKnown`; no step-to-unit
+  mapping yet. A word spelled in a form no card has makes the sentence
+  ineligible.
+- **Scheduling:** no new schedule. A word card is also asked as a cloze on a
+  bank sentence, on the cloze turn slice 1 already sets, with the card's own
+  word as the gap, as for an example.
+- **Native language:** bank sentences are offered only to a course taught from
+  English (`courseNative` is `en`): the bank's meanings are English, and no
+  bank exists in another native language yet.
+- **The drill is cloze:** the meaning is the bank's English, the gap a word of
+  the answer's tiles. Telugu only, as it is the only course with answers.
+- **Distractors:** other known words of the gap's part of speech, as in slice
+  1, not the sentence's other tiles: the cloze view drops any option already
+  in the sentence, and a visible word is no choice.
 
 ## To decide
 
