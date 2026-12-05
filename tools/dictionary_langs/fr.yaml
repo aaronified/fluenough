@@ -86,6 +86,9 @@ filters:
   # nothing and dropped. French spelling uses neither.
   form_strip: ["^.*[\u0250-\u02af\u0300-\u036f].*$"]
   max_senses: 12
+  # Senses the source files under the topic "sexuality" (63 French, 28 Spanish: sex acts,
+  # toys, BDSM roles, slang) are not kept; the ordinary senses of the same words stay.
+  drop_sense_topics: ["sexuality"]
   max_examples_per_sense: 2
   max_examples_per_entry: 5
   example_max_chars: 140
@@ -106,10 +109,10 @@ examples:
   # none is left in a pack.
   max_digits: 4
   block_words:
-      ["asti", "attarde", "attardee", "attardees", "attardes", "baisa", "baisable", "baisables",
+      ["asti", "baisa", "baisable", "baisables",
        "baisage", "baisages", "baisai", "baisaient", "baisais", "baisait", "baisames", "baisant",
        "baisas", "baisasse", "baisassent", "baisasses", "baisassiez", "baisassions", "baisat", "baisates",
-       "baise", "baisee", "baisees", "baisent", "baiser", "baisera", "baiserai", "baiseraient",
+       "baise", "baisee", "baisees", "baisent", "baisera", "baiserai", "baiseraient",
        "baiserais", "baiserait", "baiseras", "baiserent", "baiserez", "baiseriez", "baiserions", "baiserons",
        "baiseront", "baises", "baisez", "baisiez", "baisions", "baisons", "balek", "beuteu",
        "beuteus", "beuteux", "bite", "bites", "bitte", "boche", "boches", "bordelique",
@@ -200,9 +203,9 @@ examples:
        "garce", "giaour", "giaours", "goddam", "goddams", "goddem", "goddon", "godon",
        "godonne", "godonnes", "godons", "gouine", "gouines", "gueula", "gueulai", "gueulaient",
        "gueulais", "gueulait", "gueulames", "gueulant", "gueulas", "gueulasse", "gueulassent", "gueulasses",
-       "gueulassiez", "gueulassions", "gueulat", "gueulates", "gueule", "gueulent", "gueuler", "gueulera",
+       "gueulassiez", "gueulassions", "gueulat", "gueulates", "gueulent", "gueuler", "gueulera",
        "gueulerai", "gueuleraient", "gueulerais", "gueulerait", "gueuleras", "gueulerent", "gueulerez", "gueuleriez",
-       "gueulerions", "gueulerons", "gueuleront", "gueules", "gueulez", "gueuliez", "gueulions", "gueulons",
+       "gueulerions", "gueulerons", "gueuleront", "gueulez", "gueuliez", "gueulions", "gueulons",
        "handic", "handics", "jeriboire", "journalope", "journalopes", "malsonnant", "malsonnante", "malsonnantes",
        "malsonnants", "marde", "mardes", "masturber", "merda", "merdai", "merdaient", "merdailla",
        "merdaillai", "merdaillaient", "merdaillais", "merdaillait", "merdaillames", "merdaillant", "merdaillas", "merdaillasse",
@@ -221,7 +224,7 @@ examples:
        "merdiquions", "merdiquons", "merdons", "merdu", "merdue", "merdues", "merdus", "monouque",
        "monouques", "negraille", "negrailles", "negro", "negros", "niak", "niakoue", "niakoues",
        "niaks", "ntm", "orgasmes", "osef", "osti", "ostie", "osties", "paki",
-       "pakis", "pede", "pedes", "pedophile", "pendu", "penis", "peteur", "peteurs",
+       "pakis", "pede", "pedes", "pedophile", "penis", "peteur", "peteurs",
        "peteuse", "pina", "pinai", "pinaient", "pinais", "pinait", "pinames", "pinant",
        "pinas", "pinasse", "pinassent", "pinasses", "pinassiez", "pinassions", "pinat", "pinates",
        "pinauculmettable", "pinaucumettable", "pine", "pinent", "piner", "pinera", "pinerai", "pineraient",
@@ -234,14 +237,14 @@ examples:
        "pinocumisses", "pinocumissiez", "pinocumissions", "pinocumit", "pinocumites", "pinons", "pipeuse", "pipeuses",
        "porno", "pornographie", "pornos", "poutra", "poutrai", "poutraient", "poutrais", "poutrait",
        "poutrames", "poutrant", "poutras", "poutrasse", "poutrassent", "poutrasses", "poutrassiez", "poutrassions",
-       "poutrat", "poutrates", "poutre", "poutrent", "poutrer", "poutrera", "poutrerai", "poutreraient",
+       "poutrat", "poutrates", "poutrent", "poutrer", "poutrera", "poutrerai", "poutreraient",
        "poutrerais", "poutrerait", "poutreras", "poutrerent", "poutrerez", "poutreriez", "poutrerions", "poutrerons",
-       "poutreront", "poutres", "poutrez", "poutriez", "poutrions", "poutrons", "prostipute", "prostiputes",
+       "poutreront", "poutrez", "poutriez", "poutrions", "poutrons", "prostipute", "prostiputes",
        "prostituee", "prostitution", "ptn", "puta", "putain", "putaing", "putains", "putas",
        "putasse", "putasserie", "putasseries", "putasses", "pute", "putes", "queutard", "queutarde",
        "queutards", "rital", "ritale", "ritals", "rosse", "sacrament", "saligaud", "saligauds",
-       "salope", "sex", "sexe", "sexuel", "sexuelle", "sexuellement", "sexuelles", "sexuels",
-       "sgueg", "sguegue", "sguegues", "sperme", "suce", "suicida", "suicidaire", "suicide",
+       "salope", "sex", "sexuel", "sexuelle", "sexuellement", "sexuelles", "sexuels",
+       "sgueg", "sguegue", "sguegues", "sperme", "suicida", "suicidaire", "suicide",
        "suicidee", "suicider", "suicides", "tabarcul", "tabarjak", "tabarnac", "tabarnache", "tabarnacquer",
        "tabarnak", "tabarnaka", "tabarnakai", "tabarnakaient", "tabarnakais", "tabarnakait", "tabarnakames", "tabarnakant",
        "tabarnakas", "tabarnakasse", "tabarnakassent", "tabarnakasses", "tabarnakassiez", "tabarnakassions", "tabarnakat", "tabarnakates",
@@ -257,15 +260,15 @@ examples:
        "tchoin", "tchoins", "teub", "teube", "teubs", "timp", "timps", "transpedegouine",
        "transpedegouines", "triso", "trisos", "trombona", "trombonai", "trombonaient", "trombonais", "trombonait",
        "trombonames", "trombonant", "trombonas", "trombonasse", "trombonassent", "trombonasses", "trombonassiez", "trombonassions",
-       "trombonat", "trombonates", "trombone", "trombonent", "tromboner", "trombonera", "trombonerai", "tromboneraient",
+       "trombonat", "trombonates", "trombonent", "tromboner", "trombonera", "trombonerai", "tromboneraient",
        "trombonerais", "trombonerait", "tromboneras", "trombonerent", "trombonerez", "tromboneriez", "trombonerions", "trombonerons",
-       "tromboneront", "trombones", "trombonez", "tromboniez", "trombonions", "trombonons", "troncha", "tronchai",
+       "tromboneront", "trombonez", "tromboniez", "trombonions", "trombonons", "troncha", "tronchai",
        "tronchaient", "tronchais", "tronchait", "tronchames", "tronchant", "tronchas", "tronchasse", "tronchassent",
        "tronchasses", "tronchassiez", "tronchassions", "tronchat", "tronchates", "tronche", "tronchent", "troncher",
        "tronchera", "troncherai", "troncheraient", "troncherais", "troncherait", "troncheras", "troncherent", "troncherez",
        "troncheriez", "troncherions", "troncherons", "troncheront", "tronches", "tronchez", "tronchiez", "tronchions",
        "tronchons", "troon", "troons", "trouduc", "trouducs", "troufignon", "troufignons", "tzigane",
-       "tziganes", "vagin", "viarge", "viol", "viole", "violee", "violer", "violeur",
+       "tziganes", "vagin", "viarge", "viol", "violee", "violer", "violeur",
        "violez", "woro", "youpin", "youpine", "youpines", "youpinisation", "youpinisations", "youpins",
        "youtre", "youtres", "zoba", "zobai", "zobaient", "zobais", "zobait", "zobames",
        "zobant", "zobas", "zobasse", "zobassent", "zobasses", "zobassiez", "zobassions", "zobat",
@@ -280,7 +283,19 @@ examples:
        "\\b(me|te|se|nous|vous) (pendre|pends|pend|pendent|pendit|pendu|pendue)\\b",
        "\\b(prendre|prend|prit|prends) (sa|ma|ta|leur) propre vie\\b",
        "\\b(s|m|t) (ote|otes|oter|otait) la vie\\b",
-       "\\bmettre fin a (ses|mes|tes|leurs) jours\\b", "\\bse donner la mort\\b"]
+       "\\bmettre fin a (ses|mes|tes|leurs) jours\\b", "\\bse donner la mort\\b",
+       # Words that are vulgar only in some uses are not in `block_words`: a phrase blocks
+       # them except in the ordinary uses read in the Tatoeba data (baiser the noun, gueule
+       # de bois, se pendre vs pendu au telephone, se faire violer vs violer la loi, ...).
+       # `(?<!^)`: the bare headword alone is not refused, so its entry may get examples.
+       "(?<!^)(?<!\\bun )(?<!\\ble )(?<!\\bson )(?<!\\bsa )(?<!\\bce )(?<!\\bcet )(?<!\\bton )(?<!\\bta )(?<!\\bmon )(?<!\\bma )(?<!\\bnotre )(?<!\\bvotre )(?<!\\bleur )(?<!\\bpremier )(?<!\\bpetit )(?<!\\blong )(?<!\\bdoux )(?<!\\bdernier )(?<!\\bau )(?<!\\bdu )(?<!\\bdeux )(?<!\\btrois )(?<!\\bses )(?<!\\bmes )(?<!\\btes )(?<!\\bchaque )(?<!\\bbeau )(?<!\\bgros )(?<!\\bbon )(?<!\\btendre )\\bbaiser\\b(?! (la|sa|ma|ta|leur) main)",
+       "(?<!^)(?<!\\bgrande )(?<!\\bgrandes )(?<!\\bde la )(?<!\\btire la )(?<!\\btirer la )(?<!\\btirent la )(?<!\\btires la )\\bgueules?\\b(?! de bois)(?! ouverte)(?! (du|de la|de l|des|d) )",
+       "\\b(travail|travailleur|travailleuse|travailleurs|travailleuses) du sexe\\b|\\b(mon|ton|son|leur|ses|mes|tes) sexe\\b|\\bsexe (anal|oral|virtuel|tarife|en groupe)\\b",
+       "(?<!^)(?<!\\bfeu a ete )(?<!\\bfeu ete )(?<!\\bfeu est )(?<!\\bloi a ete )(?<!\\bloi ete )(?<!\\bloi est )(?<!\\bdroit a ete )(?<!\\bdroit ete )(?<!\\bdroit est )(?<!\\bcontrat a ete )(?<!\\bcontrat ete )(?<!\\bcontrat est )(?<!\\bserment a ete )(?<!\\bserment ete )(?<!\\bserment est )(?<!\\baccord a ete )(?<!\\baccord ete )(?<!\\baccord est )(?<!\\btraite a ete )(?<!\\btraite ete )(?<!\\btraite est )(?<!\\bembargo a ete )(?<!\\bembargo ete )(?<!\\bembargo est )(?<!\\baerien a ete )(?<!\\baerien ete )(?<!\\baerien est )\\bviole\\b(?! (la|les|l|le|son|sa|ses|leur|leurs|notre|nos|votre|vos|ce|cet|cette|ces|mon|ma|mes|ton|ta|tes) (loi|lois|contrat|contrats|serment|espace|droit|droits|traite|traites|regle|regles|reglement|reglements|cessez|accord|accords|embargo|interdiction|principe|principes|frontiere|frontieres|souverainete|convention|conventions|secret|promesse|promesses|confiance|domicile|vie|integrite|code|norme|normes|consigne|consignes|brevet|brevets|licence|licences|sanction|sanctions))",
+       "(?<!^)(?<!\\bau )(?<!\\bjouer au )\\bpendu\\b(?! au telephone)(?! (mon|ma|mes|son|sa|ses|ton|ta|tes|notre|nos|un|une|des) )",
+       "\\bsuce (moi|toi|le|la|les|nous|vous|lui)\\b",
+       "(?<!^)\\bsuce\\b(?! (son|sa|ses|ton|mon|un|une) (pouce|sucette|bonbon|doigt|sang|citron))",
+       "(?<!^)(?<!\\bt )(?<!\\bs est )(?<!\\bs etait )(?<!\\bme suis )(?<!\\bm etais )(?<!\\bs est pas )(?<!\\bse )\\battard(e|ee|es|ees)\\b"]
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["fr", "be", "ch", "ca"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
@@ -305,6 +320,9 @@ examples:
     # A sentence is linked to an entry only when its English translation holds
     # a content word of one of the entry's glosses (up to a regular ending).
     require_gloss_match: true
+    # A French word is linked only to a sentence that spells it with the same accents
+    # (facilite is not facile, sud-est is not sud est).
+    exact_accent: true
 # The reading and IPA come only from the app's own engines, never from the
 # source. `ipa` is tools/transcribe.py's broad IPA for the language (its
 # `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
