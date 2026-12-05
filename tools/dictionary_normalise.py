@@ -50,6 +50,10 @@ ROOT = dl.ROOT
 IPA_OK = re.compile(r"[^\W\d_]|[ʰ-˿̀-ͯ͜͡ ˈˌːˑ.\-]")
 
 
+def _kana_fold(text: str) -> str:
+    return "".join(chr(ord(c) - 0x60) if "\u30a1" <= c <= "\u30f6" else c for c in text)
+
+
 def _ipa_text(s: str) -> bool:
     return bool(s) and all(IPA_OK.fullmatch(c) for c in s)
 
@@ -103,7 +107,8 @@ class Engines:
             return out, "engine output is not IPA"
         out["ipa"] = ipa
         if reading:
-            if reading != word:
+            # A respelling of the headword (あか for アカ) adds nothing: no `rd`.
+            if _kana_fold(reading) != _kana_fold(word):
                 out["rd"] = reading
         elif self.reading and not self.reading_source and t.reading and t.reading != word:
             out["rd"] = t.reading
