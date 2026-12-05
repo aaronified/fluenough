@@ -1,0 +1,97 @@
+# The Mycenaean Greek dictionary's config (wiki/Plan-Dictionary.md,
+# Dictionary-Pack-Format.md, Dictionary-New-Language.md). Mycenaean Greek (`gmy`,
+# kaikki name "Mycenaean Greek") is an ancient language; pack status:
+# Sourced: Wiktionary / Tatoeba (no native check).
+# Owner rule 2026-12-04: the headword is in the FIRST script of the language's entry in
+# assets/languages.yaml (`linear_b`, Unicode script prefix LINEAR B, supplementary plane
+# U+10000..U+100FF). Measured on the Wiktionary extract (568 records, 2026-12-05),
+# headwords by script (first letter's Unicode name): LINEAR B 509, AEGEAN NUMBER 45,
+# AEGEAN WEIGHT 5, AEGEAN MEASURE 2, AEGEAN WORD 2, AEGEAN LIQUID 1, AEGEAN DRY 1,
+# HYPHEN-MINUS (affixes) 3; LATIN headwords: 0. Every Linear B record has its Latin
+# transliteration (pa-te) only as a `romanization` form row, which `forms_in_script`
+# drops: the pack carries no romanised text and no reading. The Aegean-number, weight and
+# measure signs are not LINEAR B script and are skipped. Linear B records by pos: noun 307,
+# syllable 89, name 41, adj 31, character 17, verb 14, prep 3, num 3, prefix 2, conj 1,
+# det 1; `syllable`, `character`, `name` (proper nouns), `prefix` are not kept.
+# Tatoeba has no `gmy` file (404): no tatoeba source. The extract's 127 examples are tablet
+# inscriptions (Linear B text with ideograms, transliteration lines, tablet references),
+# so the examples blocks are left out and no example is shipped. No IPA engine for `gmy` in
+# tools/transcribe.py: no IPA, no reading.
+# Collation: `codepoint-nfc`. The Unicode Linear B syllabary block is laid out in the
+# standard order (a e i o u da de di do du je jo ka ... zo, then the numbered variants
+# a2, a3, ...), so code-point order is the standard order. The jump alphabet lists the
+# syllabograms present in the extract in code-point order; a headword that starts with an
+# ideogram jumps under `#`. Block lists: none needed (a small ancient corpus of ordinary
+# words; the extract has no vulgar/offensive/taboo/slur tags and no sexual, self-harm or
+# condom glosses); ambiguous words left out of any list: none.
+schema: 1
+language: "gmy"
+name: "Mycenaean Greek"
+scripts: ["LINEAR B"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Mycenaean Greek"
+    url: "https://kaikki.org/dictionary/Mycenaean%20Greek/kaikki.org-dictionary-MycenaeanGreek.jsonl"
+    lang_code: "gmy"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Mycenaean_Greek"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo", "euphemistic",
+                    "reconstruction", "nonce-word", "no-gloss", "empty-gloss"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "nonstandard"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Native side only, applied after folding: drops any example holding a Latin
+  # letter (transliteration lines, tablet references).
+  block_patterns: ["[a-z]"]
+engines:
+  reading: false
+checks:
+  - {query: "𐀀𐀓𐀫", id: "𐀀𐀓𐀫#noun", via: "h"}
+  - {query: "𐀀𐀗𐀳", id: "𐀀𐀗#noun", via: "f"}
+  - {query: "silver", id: "𐀀𐀓𐀫#noun", via: "g"}
+  - {query: "king", id: "𐀷𐀙𐀏#noun", via: "g"}
+  - {query: "wine", id: "𐀺𐀜#noun", via: "g"}
+collation:
+  sort: "codepoint-nfc"
+  alphabet: ["𐀀", "𐀁", "𐀂", "𐀃", "𐀄", "𐀅", "𐀆", "𐀇", "𐀈", "𐀉", "𐀊", "𐀋", "𐀍", "𐀎", "𐀏", "𐀐", "𐀑", "𐀒", "𐀓", "𐀔", "𐀕", "𐀖", "𐀗", "𐀘", "𐀙", "𐀚", "𐀛", "𐀜", "𐀝", "𐀞", "𐀟", "𐀠", "𐀡", "𐀢", "𐀣", "𐀤", "𐀥", "𐀦", "𐀨", "𐀩", "𐀪", "𐀫", "𐀬", "𐀭", "𐀮", "𐀯", "𐀰", "𐀱", "𐀲", "𐀳", "𐀴", "𐀵", "𐀶", "𐀷", "𐀸", "𐀹", "𐀺", "𐀼", "𐀽", "𐀿", "𐁀", "𐁁", "𐁂", "𐁃", "𐁄", "𐁅", "𐁆", "𐁇", "𐁈", "𐁉", "𐁊", "𐁋", "𐁌", "𐁍"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
