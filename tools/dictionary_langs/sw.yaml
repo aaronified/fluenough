@@ -78,6 +78,13 @@ filters:
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical"]
   forms_in_script: true
+  # A table row that joins two spellings without spaces (`-likuwako/-likuwa`,
+  # 42 rows, all of the locative verbs wako, wapo, wamo) is split into one row
+  # per spelling, with the same tags.
+  form_split: {separator: "/"}
+  # The two senses the source topics `sexuality` (simikwa and simika "to have an
+  # erection") are dropped; an entry left with no sense goes with them.
+  drop_sense_topics: ["sexuality"]
   # Wiktionary's Swahili verb tables hold note rows that are not forms ("Some
   # forms not commonly seen ...", "General positive (positive subject concord +
   # ... )"), rows that give two forms joined by " / ", and the words "positive
