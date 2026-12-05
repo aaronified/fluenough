@@ -1,0 +1,141 @@
+# The Japanese dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-Lang-ja.md). Copy of es.yaml with Japanese values. Quote every scalar.
+# Tool data only: the app does not read it; it reads the pack the tools build.
+# Owner, 2026-12-04: standard orthography (kanji and kana mixed) as the headword, the
+# kana reading as the reading field (Wiktionary's, from the head template), no romaji,
+# English meanings; searches in hiragana or katakana find kanji entries (kana_fold).
+schema: 1
+language: "ja"
+name: "Japanese"
+# Standard orthography as written (kanji and kana mixed), owner 2026-12-04: the
+# headword letters are Han (CJK, plus the ideographic iteration and closing
+# marks), Hiragana and Katakana. KATAKANA-HIRAGANA is the Unicode name prefix of
+# the prolonged sound mark ー (U+30FC), which the plain KATAKANA prefix rejects
+# (its name is "KATAKANA-HIRAGANA PROLONGED SOUND MARK"); without it every
+# loanword written with ー (コーヒー) would be lost. IDEOGRAPHIC covers 々 and 〆.
+scripts: ["CJK", "HIRAGANA", "KATAKANA", "KATAKANA-HIRAGANA", "IDEOGRAPHIC"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Japanese"
+    url: "https://kaikki.org/dictionary/Japanese/kaikki.org-dictionary-Japanese.jsonl"
+    lang_code: "ja"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Japanese"
+filters:
+  # The extract's own part-of-speech names. Proper nouns (`name`), `character`
+  # (kanji pages), `romanization`, `soft-redirect`, `syllable`, `symbol`,
+  # `punct`, `suffix`, `prefix`, `affix`, `root`, `combining_form`, `infix` are
+  # not kept. `adnominal` (renta-i-shi, the words like 大きな) is a determiner;
+  # `counter` is the measure-word class (as Bengali's `classifier`).
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    intj: "intj"
+    num: "num"
+    conj: "conj"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    postp: "postp"
+    adnominal: "det"
+    counter: "clf"
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # `romanization` rows are the source's romaji forms: dropped (owner: no romaji).
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form", "error-unknown-tag", "error-misspelling",
+                   "counter"]
+  # A form with a letter outside the scripts (the romaji rows the conjugation
+  # tables carry) is dropped.
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# No Tatoeba for Japanese: see Dictionary-Lang-ja.md. A Japanese sentence has no
+# spaces, so the example linker (tools/dictionary_examples.py, `words()`) reads
+# a whole sentence as one word and cannot find the words in it. Only Wiktionary's
+# own sense examples ship, filtered by the block list below.
+examples:
+  max_digits: 4
+  # Sentences are one "word", so these entries are searched as substrings of the
+  # whole sentence (the pattern list below is the one that works for Japanese).
+  block_words: ["tatoeba"]
+  block_patterns: ["セックス", "ちんこ", "チンコ", "ちんぽ", "チンポ", "まんこ", "マンコ",
+                   "レイプ", "強姦", "輪姦", "売春", "買春", "性交", "性器", "精液", "勃起", "射精", "オナニー",
+                   "自慰", "乱交", "ポルノ", "エロ", "淫", "痴漢", "自殺", "首吊り", "首を吊", "首つり",
+                   "自害", "リストカット", "殺", "死にたい", "死のう", "処女", "童貞", "おっぱい", "乳首", "愛撫", "うんこ", "ウンコ", "尻を撫", "尻を叩", "死ね", "くたばれ"]
+  block_phrases: []
+  link_tlds: ["jp"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+# The IPA comes from the app's own engine (tools/transcribe.py `japanese`), fed with
+# the source's kana reading (`reading_source`), so a kanji headword gets IPA too; the
+# reading itself (`rd`, in kana) is Wiktionary's, shipped as written.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/ja/ja-phonetics.yaml"
+  reading: true
+  reading_source: "head_template"
+  variety: "Standard Japanese (Tokyo) as the decks write it (broad IPA from the kana reading; no pitch accent)"
+checks:
+  - {query: "猫", id: "猫#noun", via: "h"}
+  - {query: "ねこ", id: "猫#noun", via: "h"}
+  - {query: "ネコ", id: "猫#noun", via: "h"}
+  - {query: "日本語", id: "日本語#noun", via: "h"}
+  - {query: "にほんご", id: "日本語#noun", via: "h"}
+  - {query: "コーヒー", id: "コーヒー#noun", via: "h"}
+  - {query: "こーひー", id: "コーヒー#noun", via: "h"}
+  - {query: "人々", id: "人々#noun", via: "h"}
+  - {query: "ありがとう", id: "ありがとう#intj", via: "h"}
+  - {query: "食べる", id: "食べる#verb", via: "h"}
+  - {query: "食べた", id: "食べる#verb", via: "f"}
+  - {query: "たべる", id: "食べる#verb", via: "h"}
+  - {query: "おおきく", id: "大きい#adj", via: "f"}
+  - {query: "cat", id: "猫#noun", via: "g"}
+  # The mixed kanji-and-kana headwords the first rebuild shortened (rd cut to the
+  # kana-only part): found by their full kana reading since tool PR #1940.
+  - {query: "じょやのかね", id: "除夜の鐘#noun", via: "h"}
+  - {query: "おせわをする", id: "お世話をする#verb", via: "h"}
+  - {query: "いちミリ", id: "1ミリ#noun", via: "h"}
+collation:
+  # Order of the headword: NFC code points (hiragana, then katakana, then Han, in
+  # Unicode's radical-and-stroke order). The jump letters are each hiragana and
+  # katakana letter (a voiced kana is under its base letter), then 30 common
+  # kanji. A jump letter is the first entry whose headword starts with that exact
+  # character, so a kanji listed here is a point into the Han part of the list
+  # (54,000 of 75,000 entries start with a kanji and no list of letters can name
+  # them all): one kanji per about 900 entries, the commonest initial in its
+  # stretch, in code point order. Digit-initial headwords are the `#` jump.
+  sort: "codepoint-nfc"
+  alphabet: ["あ", "い", "う", "え", "お", "か", "き", "く", "け", "こ", "さ", "し", "す", "せ", "そ", "た", "ち", "つ", "て", "と", "な", "に", "ぬ", "ね", "の", "は", "ひ", "ふ", "へ", "ほ", "ま", "み", "む", "め", "も", "や", "ゆ", "よ", "ら", "り", "る", "れ", "ろ", "わ", "を", "ん", "ア", "イ", "ウ", "エ", "オ", "カ", "キ", "ク", "ケ", "コ", "サ", "シ", "ス", "セ", "ソ", "タ", "チ", "ツ", "テ", "ト", "ナ", "ニ", "ヌ", "ネ", "ノ", "ハ", "ヒ", "フ", "ヘ", "ホ", "マ", "ミ", "ム", "メ", "モ", "ヤ", "ユ", "ヨ", "ラ", "リ", "ル", "レ", "ロ", "ワ", "ヲ", "ン",
+             "一", "不", "二", "人", "休", "保", "入", "出", "前", "十", "反", "同", "和", "地", "外", "大", "女", "実", "小", "山", "平", "後", "悪", "愛", "手", "接", "文", "日", "有", "本", "検", "気", "水", "海", "火", "無", "特", "生", "白", "真", "神", "立", "精", "総", "脱", "自", "花", "行", "見", "言", "調", "転", "通", "過", "金", "長", "電", "風", "高", "黒"]
+search:
+  # Marks are letters in kana (the dakuten, U+3099, is what makes が and か
+  # different): never stripped.
+  strip_marks: false
+  lowercase: true
+  # A hiragana or katakana query matches either (ネコ finds ねこ and 猫).
+  kana_fold: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
