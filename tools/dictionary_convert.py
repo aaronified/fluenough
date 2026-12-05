@@ -344,7 +344,7 @@ def _is_subsequence(small: str, big: str) -> bool:
 _PROLONGED = set("ああいうえおー")
 # Readings that differ from the written kana: ヶ/ヵ read か (ヶ also け, が, げ),
 # ヴ reads ぶ or う in loan readings, and the particles は/へ/を are spoken わ/え/お.
-_KANA_ALT = {"ゖ": "かけがげゖゕ", "ゕ": "かがゕゖ", "ゔ": "ぶうゔ"}
+_KANA_ALT = {"ゖ": "かけがげゖゕ", "ゕ": "かがゕゖ", "ゔ": "ばびぶべぼうゔ"}
 _PARTICLE_ALT = {"は": "はわ", "へ": "へえ", "を": "をお"}
 
 
