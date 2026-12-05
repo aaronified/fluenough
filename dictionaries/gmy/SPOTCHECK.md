@@ -1,78 +1,81 @@
-# Spot check: Mycenaean Greek dictionary, version 2026-12-05
+# Spot check: Mycenaean Greek dictionary, version 2026-10-30
 
 30 entries drawn at random (seed 1) from 329. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. 𐀀𐀒𐀰𐀚 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀀𐀒𐀰𐀚#Mycenaean_Greek
-1. shaft(s), axle(s) (plural)
+## 1. 𐀀𐀢 (prep)
+Source page: https://en.wiktionary.org/wiki/𐀀𐀢#Mycenaean_Greek
+1. from
 
-## 2. 𐀀𐀓𐀫 (noun, m)
-Source page: https://en.wiktionary.org/wiki/𐀀𐀓𐀫#Mycenaean_Greek
-1. silver
+## 2. 𐀀𐀢𐀈𐀯 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀀𐀢𐀈𐀯#Mycenaean_Greek
+1. delivery
+2. attribution
 
-## 3. 𐀀𐀗 (noun, n)
-Source page: https://en.wiktionary.org/wiki/𐀀𐀗#Mycenaean_Greek
-1. tire
-Forms (3): 𐀀𐀗 (nominative singular); 𐀀𐀗𐀳 (dual nominative); 𐀀𐀗𐀲 (nominative plural)
+## 3. 𐀀𐀩𐀞 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀀𐀩𐀞#Mycenaean_Greek
+1. ointment; unguent
+Forms (1): 𐂘 (alternative)
 
-## 4. 𐀀𐀫𐀄𐀨 (noun, f)
-Source page: https://en.wiktionary.org/wiki/𐀀𐀫𐀄𐀨#Mycenaean_Greek
-1. ploughed land, a cultivated field (agriculture, business, lifestyle)
+## 4. 𐀁𐁉𐀺 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀁𐁉𐀺#Mycenaean_Greek
+1. olive oil
+Forms (2): 𐀁𐀨𐀺 (alternative); 𐂕 (alternative)
 
-## 5. 𐀂𐀋𐀩𐀄 (noun, m)
-Source page: https://en.wiktionary.org/wiki/𐀂𐀋𐀩𐀄#Mycenaean_Greek
-1. priest, diviner (lifestyle, religion)
+## 5. 𐀂𐀋𐀫𐀺𐀒 (noun, mf)
+Source page: https://en.wiktionary.org/wiki/𐀂𐀋𐀫𐀺𐀒#Mycenaean_Greek
+1. Someone with a religious occupation; a priest. (lifestyle, religion)
 
-## 6. 𐀂𐀋𐀩𐀊 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀂𐀋𐀩𐀊#Mycenaean_Greek
-1. priestess
+## 6. 𐀄𐀲𐀍 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀄𐀲𐀍#Mycenaean_Greek
+1. collector (of sheep?)
+Forms (1): 𐀄𐀲𐀍𐀍 (genitive)
 
-## 7. 𐀂𐀋𐀫 (adj)
-Source page: https://en.wiktionary.org/wiki/𐀂𐀋𐀫#Mycenaean_Greek
-1. Holy, divine.
+## 7. 𐀑𐀺 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀑𐀺#Mycenaean_Greek
+1. column
 
-## 8. 𐀆 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀆#Mycenaean_Greek
-1. Possibly an abbreviation of δεσμά (desmá).
+## 8. 𐀓𐀐𐀩𐀄 (noun, m)
+Source page: https://en.wiktionary.org/wiki/𐀓𐀐𐀩𐀄#Mycenaean_Greek
+1. wheelwright
 
-## 9. 𐀗 (num)
-Source page: https://en.wiktionary.org/wiki/𐀗#Mycenaean_Greek
-1. An abbreviation of 𐀗𐀺 (mo-wo) 'single'. (See μόνος (mónos) for etymology. Compare 𐀽 (ze) 'pair'.)
+## 9. 𐀓𐀖𐀜 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀓𐀖𐀜#Mycenaean_Greek
+1. cumin
 
-## 10. 𐀙𐀄𐀈𐀗 (noun, m)
-Source page: https://en.wiktionary.org/wiki/𐀙𐀄𐀈𐀗#Mycenaean_Greek
-1. shipbuilders
+## 10. 𐀓𐀬𐀰𐀺𐀒 (noun, mf)
+Source page: https://en.wiktionary.org/wiki/𐀓𐀬𐀰𐀺𐀒#Mycenaean_Greek
+1. A goldsmith. (engineering, metallurgy, natural-sciences, physical-sciences)
 
-## 11. 𐀟𐀗 (noun, n)
-Source page: https://en.wiktionary.org/wiki/𐀟𐀗#Mycenaean_Greek
-1. seed
-Forms (1): 𐀟𐀔 (alternative)
+## 11. 𐀓𐀷𐀛𐀍 (adj)
+Source page: https://en.wiktionary.org/wiki/𐀓𐀷𐀛𐀍#Mycenaean_Greek
+1. Cyan (color).
 
-## 12. 𐀩𐀡𐀵 (adj)
-Source page: https://en.wiktionary.org/wiki/𐀩𐀡𐀵#Mycenaean_Greek
-1. thin, fine
+## 12. 𐀕𐀜 (noun)
+Source page: https://en.wiktionary.org/wiki/𐀕𐀜#Mycenaean_Greek
+1. month
 
-## 13. 𐀩𐀺 (noun, m)
-Source page: https://en.wiktionary.org/wiki/𐀩𐀺#Mycenaean_Greek
-1. lion
+## 13. 𐀖𐀲 (noun, f)
+Source page: https://en.wiktionary.org/wiki/𐀖𐀲#Mycenaean_Greek
+1. mint (Mentha, likely M. spicata) (nominative, singular)
+Forms (1): 𐀖 (abbreviation alternative)
 
-## 14. 𐀵𐀨𐀐 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀵𐀨𐀐#Mycenaean_Greek
-1. thoraxes, breastplates (nominative, plural)
+## 14. 𐀞𐀒𐀸 (adj, n)
+Source page: https://en.wiktionary.org/wiki/𐀞𐀒𐀸#Mycenaean_Greek
+1. sage-scented
+2. salvia
 
-## 15. 𐀶𐁊 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀶𐁊#Mycenaean_Greek
-1. cheese
-Forms (1): 𐂤 (alternative)
+## 15. 𐀞𐀨𐀍 (adj, m)
+Source page: https://en.wiktionary.org/wiki/𐀞𐀨𐀍#Mycenaean_Greek
+1. old
+Forms (1): 𐀞𐀨𐀊 (singular)
 
-## 16. 𐀷𐀙𐀭 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀷𐀙𐀭#Mycenaean_Greek
-1. queen
-2. divine title / name of goddess
+## 16. 𐀩𐀄𐀒 (adj)
+Source page: https://en.wiktionary.org/wiki/𐀩𐀄𐀒#Mycenaean_Greek
+1. white
 
-## 17. 𐀺𐀜 (noun)
-Source page: https://en.wiktionary.org/wiki/𐀺𐀜#Mycenaean_Greek
-1. wine
+## 17. 𐀳𐀩𐀊𐀁 (verb)
+Source page: https://en.wiktionary.org/wiki/𐀳𐀩𐀊𐀁#Mycenaean_Greek
+1. to perform, fulfill an obligation or service (active, infinitive, present)
 
 ## 18. 𐁁 (noun)
 Source page: https://en.wiktionary.org/wiki/𐁁#Mycenaean_Greek
@@ -82,47 +85,51 @@ Source page: https://en.wiktionary.org/wiki/𐁁#Mycenaean_Greek
 Source page: https://en.wiktionary.org/wiki/𐁁𐀼#Mycenaean_Greek
 1. goat
 
-## 20. 𐁂 (noun)
-Source page: https://en.wiktionary.org/wiki/𐁂#Mycenaean_Greek
-1. pig (of either sex)
+## 20. 𐂤 (noun)
+Source page: https://en.wiktionary.org/wiki/𐂤#Mycenaean_Greek
+1. cheese; cognate with Ancient Greek τυροί (turoí).
+Forms (1): 𐀶𐁊 (alternative)
 
-## 21. 𐁉 (noun)
-Source page: https://en.wiktionary.org/wiki/𐁉#Mycenaean_Greek
-1. saffron (Crocus sativus, or more likely its predecessor C. cartwrightianus)
-
-## 22. 𐂕 (noun)
-Source page: https://en.wiktionary.org/wiki/𐂕#Mycenaean_Greek
-1. olive oil
-
-## 23. 𐂕+𐀀 (noun)
-Source page: https://en.wiktionary.org/wiki/𐂕+𐀀#Mycenaean_Greek
-1. Introduces volume measurements of: scented olive oil used for anointment.
-
-## 24. 𐂠 (noun)
-Source page: https://en.wiktionary.org/wiki/𐂠#Mycenaean_Greek
-1. agrimi horn
-
-## 25. 𐂦 (noun)
+## 21. 𐂦 (noun)
 Source page: https://en.wiktionary.org/wiki/𐂦#Mycenaean_Greek
 1. bundle
 
-## 26. 𐂰 (noun)
-Source page: https://en.wiktionary.org/wiki/𐂰#Mycenaean_Greek
+## 22. 𐂱 (noun)
+Source page: https://en.wiktionary.org/wiki/𐂱#Mycenaean_Greek
+1. bed or beds (Ancient Greek δέμνια (démnia)).
+Forms (1): 𐀆𐀖𐀛𐀊 (alternative)
+
+## 23. 𐂴 (noun)
+Source page: https://en.wiktionary.org/wiki/𐂴#Mycenaean_Greek
 1. The meaning of this term is uncertain. Possibilities include
-2. The meaning of this term is uncertain. Possibilities include:: adze
+2. The meaning of this term is uncertain. Possibilities include:: beeswax
 
-## 27. 𐂷 (noun)
-Source page: https://en.wiktionary.org/wiki/𐂷#Mycenaean_Greek
-1. olive tree (cf. *175 'fig tree', not supported by Unicode)
+## 24. 𐂻 (noun)
+Source page: https://en.wiktionary.org/wiki/𐂻#Mycenaean_Greek
+1. parchment
 
-## 28. 𐃇 (noun)
-Source page: https://en.wiktionary.org/wiki/𐃇#Mycenaean_Greek
-1. arrow
+## 25. 𐂽 (noun)
+Source page: https://en.wiktionary.org/wiki/𐂽#Mycenaean_Greek
+1. The meaning of this term is uncertain. Possibilities include
+2. The meaning of this term is uncertain. Possibilities include:: stone-lifting tongs
 
-## 29. 𐃡 (noun)
-Source page: https://en.wiktionary.org/wiki/𐃡#Mycenaean_Greek
-1. jar (Ancient Greek δέπας (dépas)).
+## 26. 𐃀 (noun)
+Source page: https://en.wiktionary.org/wiki/𐃀#Mycenaean_Greek
+1. The meaning of this term is uncertain. Possibilities include
+2. The meaning of this term is uncertain. Possibilities include:: scales
 
-## 30. 𐃬 (noun)
-Source page: https://en.wiktionary.org/wiki/𐃬#Mycenaean_Greek
-1. cooking bowl (ancestral to Ancient Greek ἰπνός (ipnós))
+## 27. 𐃋 (noun)
+Source page: https://en.wiktionary.org/wiki/𐃋#Mycenaean_Greek
+1. Cf. Ancient Greek σκευή (skeuḗ).
+
+## 28. 𐃍 (noun)
+Source page: https://en.wiktionary.org/wiki/𐃍#Mycenaean_Greek
+1. wheelless chariot
+
+## 29. 𐃢 (noun)
+Source page: https://en.wiktionary.org/wiki/𐃢#Mycenaean_Greek
+1. possibly a pithos or wine jar (Ancient Greek πίθος (píthos))
+
+## 30. 𐃺 (noun)
+Source page: https://en.wiktionary.org/wiki/𐃺#Mycenaean_Greek
+1. some kind of handled bowl; perhaps identical to 𐃳

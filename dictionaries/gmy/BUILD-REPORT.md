@@ -1,21 +1,21 @@
-# Build report: Mycenaean Greek dictionary, version 2026-12-05
+# Build report: Mycenaean Greek dictionary, version 2026-10-30
 
 Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words tab ships), reviewed: not yet.
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Mycenaean%20Greek/kaikki.org-dictionary-MycenaeanGreek.jsonl`, 775240 bytes, Last-Modified None, fetched 2026-12-05; 568 lines read, 414 kept for their part of speech and language.
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Mycenaean%20Greek/kaikki.org-dictionary-MycenaeanGreek.jsonl`, 775240 bytes, Last-Modified Fri, 30 Oct 2026 23:26:55 GMT, fetched 2026-12-05; 568 lines read, 414 kept for their part of speech and language.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
 ## Measured
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 0.0 s | 21.3 MB |
-| convert | 0.0 s | 20.8 MB |
+| fetch (streams the dump) | 2.2 s | 26.6 MB |
+| convert | 0.0 s | 21.0 MB |
 | normalise | 0.0 s | 19.0 MB |
-| validate entries | 0.0 s | 19.3 MB |
-| build | 0.0 s | 19.9 MB |
+| validate entries | 0.0 s | 19.4 MB |
+| build | 0.0 s | 19.8 MB |
 
 ## Counts
 
