@@ -31,10 +31,10 @@ Source page: https://en.wiktionary.org/wiki/ἀλάλυγξ#Ancient_Greek
 1. gulping; choking (declension-3)
 Forms (17): ᾰ̓λᾰ́λῠγγος (genitive); ᾰ̓λᾰ́λῠγξ (nominative singular); ᾰ̓λᾰ́λῠγγε (dual nominative); ᾰ̓λᾰ́λῠγγες (nominative plural); ᾰ̓λᾰ́λῠγγος (genitive singular); ᾰ̓λᾰλῠ́γγοιν (dual genitive) ...
 
-## 6. ἀμβλυωπία (noun)
-Source page: https://en.wiktionary.org/wiki/ἀμβλυωπία#Ancient_Greek
-1. dim-sightedness, blurred or distorted vision, myopia or astigmatism (declension-1)
-Forms (16): ᾰ̓μβλῠωπῐ́ᾱς (genitive); ᾰ̓μβλῠωπῐ́ᾱ (nominative singular); ᾰ̓μβλῠωπῐ́ᾱ (dual nominative); ᾰ̓μβλῠωπῐ́αι (nominative plural); ᾰ̓μβλῠωπῐ́ᾱς (genitive singular); ᾰ̓μβλῠωπῐ́αιν (dual genitive) ...
+## 6. ἀμβλύς (adj)
+Source page: https://en.wiktionary.org/wiki/ἀμβλύς#Ancient_Greek
+1. dull; blunt; not sharp
+Forms (52): ᾰ̓μβλεῖᾰ (feminine); ᾰ̓μβλῠ́ (neuter); ᾰ̓μβλῠ́ς (masculine nominative singular); ᾰ̓μβλεῖᾰ (feminine nominative singular); ᾰ̓μβλῠ́ (neuter nominative singular); ᾰ̓μβλεῖ (dual masculine nominative) ...
 
 ## 7. ἀμπέλινος (adj)
 Source page: https://en.wiktionary.org/wiki/ἀμπέλινος#Ancient_Greek
@@ -57,10 +57,13 @@ Source page: https://en.wiktionary.org/wiki/ἀντέχω#Ancient_Greek
 6. to resist
 Forms (201): ἀντέχω (active first-person indicative singular); ἀντέχεις (active indicative second-person singular); ἀντέχει (active indicative singular third-person); ἀντέχετον (active dual indicative second-person); ἀντέχετον (active dual indicative third-person); ἀντέχομεν (active first-person indicative plural) ...
 
-## 10. βούτομον (noun, n)
-Source page: https://en.wiktionary.org/wiki/βούτομον#Ancient_Greek
-1. kind of sedge (Carex riparia) (declension-2)
-Forms (17): βουτόμου (genitive); βούτομον (nominative singular); βουτόμω (dual nominative); βούτομᾰ (nominative plural); βουτόμου (genitive singular); βουτόμοιν (dual genitive) ...
+## 10. βοῦς (noun, mf)
+Source page: https://en.wiktionary.org/wiki/βοῦς#Ancient_Greek
+1. cow, ox, cattle (declension-3)
+2. shield (declension-3)
+   - [Tatoeba #7095774, alexmarcelo] Αἱ βόες ἐν κινδύνῳ εἰσίν. / The cows are in danger.
+   - [Tatoeba #11826932, ddnktr] ἐν τῷ ποταμῷ ἡ βοῦς. / The cow is in the river.
+Forms (51): βοός (genitive); ἡ βοῦς (nominative singular); βόε (dual nominative); αἱ βόες (nominative plural); βοῦς (nominative plural); τῆς βοός (genitive singular) ...
 
 ## 11. διάνοια (noun)
 Source page: https://en.wiktionary.org/wiki/διάνοια#Ancient_Greek
@@ -99,17 +102,16 @@ Source page: https://en.wiktionary.org/wiki/καλκουλάτωρ#Ancient_Greek
 2. maths teacher (declension-3, rare)
 Forms (19): καλκουλάτορος (genitive); καλκουλάτωρ (nominative singular); καλκουλάτορε (dual nominative); καλκουλάτορες (nominative plural); καλκουλάτορος (genitive singular); καλκουλατόροιν (dual genitive) ...
 
-## 18. κωλοβαθριστής (noun)
-Source page: https://en.wiktionary.org/wiki/κωλοβαθριστής#Ancient_Greek
-1. one who walks on stilts (declension-1)
-Forms (16): κωλοβᾰθρῐστοῦ (genitive); κωλοβᾰθρῐστής (nominative singular); κωλοβᾰθρῐστᾱ́ (dual nominative); κωλοβᾰθρῐσταί (nominative plural); κωλοβᾰθρῐστοῦ (genitive singular); κωλοβᾰθρῐσταῖν (dual genitive) ...
+## 18. κωλικός (adj)
+Source page: https://en.wiktionary.org/wiki/κωλικός#Ancient_Greek
+1. suffering in the colon (declension-1, declension-2)
+Forms (2): κωλῐκή (feminine); κωλῐκόν (neuter)
 
-## 19. λίψ (noun)
-Source page: https://en.wiktionary.org/wiki/λίψ#Ancient_Greek
-1. southwest (declension-3)
-2. southwestern wind (declension-3)
-3. a yearning; urge; desire; craving (declension-3)
-Forms (34): λῐβός (genitive); λῐ́ψ (nominative singular); λῐ́βε (dual nominative); λῐ́βες (nominative plural); λῐβός (genitive singular); λῐβοῖν (dual genitive) ...
+## 19. λιτότης (noun)
+Source page: https://en.wiktionary.org/wiki/λιτότης#Ancient_Greek
+1. plainness, simplicity (declension-3)
+2. litotes, understatement (declension-3, rhetoric, grammar, human-sciences, linguistics, sciences)
+Forms (17): λῑτότητος (genitive); λῑτότης (nominative singular); λῑτότητε (dual nominative); λῑτότητες (nominative plural); λῑτότητος (genitive singular); λῑτοτήτοιν (dual genitive) ...
 
 ## 20. μνάομαι (verb)
 Source page: https://en.wiktionary.org/wiki/μνάομαι#Ancient_Greek
