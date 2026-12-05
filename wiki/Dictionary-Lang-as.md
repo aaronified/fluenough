@@ -6,7 +6,7 @@ Source of truth: this wiki page. The Assamese dictionary pack, built with the pi
 
 The Bengali-Assamese script, the only script of Assamese in `assets/languages.yaml` (`scripts: ["bengali"]`), so `scripts: ["BENGALI"]` (Unicode names, ৰ and ৱ included). Kaikki's `Assamese` extract uses it for headwords; its forms rows also hold Latin romanisations (dropped by `forms_in_script`) and 13 Ahom-script letters in forms (dropped; Ahom is not in the language entry). One Ahom headword is skipped and counted.
 
-## Numbers (built 2026-12-04)
+## Numbers (rebuilt 2026-12-05; first build 2026-12-04, see the rebuild section)
 
 | | |
 |---|---|
@@ -16,9 +16,9 @@ The Bengali-Assamese script, the only script of Assamese in `assets/languages.ya
 | English gloss words | 4,058 |
 | IPA coverage | 3,928 of 3,928 (100%) |
 | Other-script spellings | none: Assamese has one script in `assets/languages.yaml` (`bengali`, the Bengali-Assamese script with ৰ and ৱ) |
-| Entries with Tatoeba examples | 1,018 |
-| Entries with any example (Wiktionary or Tatoeba) | 1,481 (37.7%) |
-| Pack size (gzip shards, index and manifest) | 1,200,216 bytes in 11 files (about 1.1 MB) |
+| Entries with Tatoeba examples | 1,016 |
+| Entries with any example (Wiktionary or Tatoeba) | 1,480 (37.7%) |
+| Pack size (gzip shards, index and manifest) | 1,199,918 bytes in 11 files (about 1.1 MB) |
 | Wiktionary pack | `dictionaries/as/` on `decks-live`; config `tools/dictionary_langs/as.yaml` on `main` |
 
 IPA comes only from `tools/transcribe.py` and the rules file `decks/as/as-phonetics.yaml`; no reading field (the dictionary is in the language's own script). The rules file `decks/as/as-phonetics.yaml` is on `decks-live`; `main` does not carry it yet.
@@ -46,5 +46,20 @@ Tatoeba `asm`: 14,804 sentences, 14,172 with an English pair, 6,328 linked to an
 
 The pack validator passes: 7 test searches (headwords, a verb, forms landing on their base word, English glosses), every entry has a gloss, no dropped tag or blocked word is left in the pack, size is far under the budget. The spot-check sheet (`SPOTCHECK.md` beside the pack) is a build aid, not a sign-off.
 
+## Rebuild with the 2026-12-05 tools (before and after)
+
+Rebuilt with main's tools after tool PRs 1925 and 1931 (wikitext gloss cleaning, redirect rows through `drop_form_tags`, `error-` rules, block lists applied at build time, the eight-step fold), with the unchanged `as.yaml`. The audit (`dictionary_validate.py --audit-blocklist`) found 8 shipped example hits (4 sentences, counted at entry and sense level; the words naked, copulation, butt); the rebuilt pack has 0.
+
+| | Before (2026-12-04) | After (rebuild 2026-12-05) |
+|---|---|---|
+| Entries | 3,928 | 3,928 |
+| Forms rows | 88,700 | 88,700 |
+| Search keys | 80,056 | 80,056 |
+| IPA coverage | 3,928 (100%) | 3,928 (100%) |
+| Examples (in all) | 3,310 on 1,481 entries | 3,306 on 1,480 entries |
+| Pack size | 1,200,216 bytes | 1,199,918 bytes |
+| Audit hits | 8 | 0 |
+
+Changes: 4 examples dropped by the block lists; nothing else moved. The convert report now counts the `error-` rows (42,340 here) under their own reason; they were dropped before as well. Config unchanged.
 
 See also: [Plan-Dictionary](Plan-Dictionary) · [Dictionary-New-Language](Dictionary-New-Language) · [Dictionary-Pack-Format](Dictionary-Pack-Format).
