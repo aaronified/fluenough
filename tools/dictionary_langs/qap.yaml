@@ -1,0 +1,105 @@
+# The Ashokan Prakrit dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Ashokan Prakrit (`qap`, a private-use code; the entry is named
+# "Ashokan Prakrit") has no Wiktionary extract of its own: kaikki's `Prakrit` (code `pra`) is
+# Wiktionary's whole Prakrit (Maharashtri, Shauraseni, Magadhi, Ardhamagadhi, Jain, Gandhari, plus
+# the Ashokan entries, which carry an "Ashokan Prakrit" etymology but no sense tag), so it is a
+# poor source for Ashokan Prakrit specifically; no cut is invented, the pack is the whole of it.
+# Status of the pack: Sourced: Wiktionary / Tatoeba (no native check).
+# Owner rule 2026-12-04: the headword is in the FIRST script of the language's entry in
+# assets/languages.yaml (`devanagari`, Unicode prefix DEVANAGARI; `brahmi` is the second and has no
+# font yet). Measured on the extract (2725 records, 2026-12-05), headwords by script: BRAHMI 2060,
+# DEVANAGARI 633, KANNADA 22, GUJARATI 5, GREEK 4, LATIN 1. Records with a real gloss of their own
+# (not an alt-of/form-of redirect): BRAHMI 1809, DEVANAGARI 5, GREEK 4, LATIN 1.
+# Almost every Devanagari record is "Devanagari script form of <Brahmi word>", a redirect to a
+# Brahmi base that is not an entry under this rule. The headword script is NOT switched here: the
+# owner decides. The extract has no Brahmi-tagged spelling forms (its other tagged forms are
+# Devanagari, Kannada and Gujarati, which assets/languages.yaml does not list), so
+# `filters.script_forms` is empty.
+# Tatoeba has no `pra` sentences (404). No IPA engine for `qap` or `pra` in tools/transcribe.py:
+# no IPA, no reading. Block lists: only stems the writer is sure of; Wiktionary's examples are
+# shipped, so the examples block is kept (see below).
+# Entries under each choice (converter run, 2026-12-05): scripts ["DEVANAGARI"] (the rule) gives 5 entries, 56
+# forms, all junk: (सायं adv, सायं noun, लक्खिअ, लक्खिद, लक्खिय), three of them
+# form-of lines whose gloss carries a romanisation ("variant of लक्खिअ (lakkhia)"); the 5 are the only
+# Devanagari records with their own gloss or a resolvable base. scripts ["BRAHMI"] (NOT used) would give 1648
+# entries, 18167 forms, 233 KB. The pack is therefore not worth building: only this config is pushed.
+# Gate results for the Devanagari run: validate entries ok, build ok, validate pack ok.
+schema: 1
+language: "qap"
+name: "Ashokan Prakrit"
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Prakrit"
+    url: "https://kaikki.org/dictionary/Prakrit/kaikki.org-dictionary-Prakrit.jsonl"
+    lang_code: "pra"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Prakrit"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+  # Sense tags lowercase. The extract's other tags are grammar (gender, case) or
+  # conjugation class. Ambiguous words left out of any block list: none needed
+  # (no examples are shipped).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "error-unknown-tag"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Only stems whose meaning is certain: maithuna (sexual union), veshya/vessa (prostitute),
+  # balatkara (rape), atmahatya (suicide). Ambiguous everyday words are left out.
+  block_words: ["मैथुन", "वेश्या", "वेस्सा", "बलात्कार", "आत्महत्या", "tatoeba"]
+  block_patterns: ["^मैथुन", "^वेश्या", "^वेस्सा", "^बलात्कार", "^आत्महत्या", "^tatoeba", "[a-z]"]
+  block_phrases: ["आत्मानं\\s+(हन|घात)"]
+  link_tlds: ["in", "lk", "np"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+engines:
+  reading: false
+checks: []
+collation:
+  alphabet: ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ॠ", "ऌ", "ॡ", "ए", "ऐ", "ओ", "औ",
+             "ं", "ः", "ँ",
+             "क", "क़", "ख", "ख़", "ग", "ग़", "घ", "ङ",
+             "च", "छ", "ज", "ज़", "झ", "ञ",
+             "ट", "ठ", "ड", "ड़", "ढ", "ढ़", "ण",
+             "त", "थ", "द", "ध", "न",
+             "प", "फ", "फ़", "ब", "भ", "म",
+             "य", "य़", "र", "ल", "व", "श", "ष", "स", "ह"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
