@@ -88,6 +88,13 @@ filters:
   # row to every form table (`romanization`, dropped above) and some without
   # the tag (`oní`).
   forms_in_script: true
+  # Form-of targets carry the stress mark (`вода́`) while headwords do not:
+  # looked up by the search key with combining marks removed (lookup only).
+  target_fold: "marks"
+  # Senses the source topics `sexuality` (10 senses, almost all explicitly
+  # sexual: a sexual act, a fetish, a porn genre, two sexual initialisms) are
+  # dropped; an entry left with no sense goes with them.
+  drop_sense_topics: ["sexuality"]
   # Pre-1918 spellings that carry no `dated` tag (tagged `alternative` or only
   # with the grammar): a form with one of the letters of the old alphabet (ѣ ѳ ѵ
   # i), or ending in the hard sign (`зонтъ`, `ихъ`, `гдѣ`), is cut whole (the
@@ -215,15 +222,15 @@ examples:
     # a content word of one of the entry's glosses (up to a regular ending).
     require_gloss_match: true
 # The reading and IPA come only from the app's own engines, never from the
-# source. Russian ships without IPA for now (see the run's report): the app's
-# engine `tools/transcribe.py` reads the headword, which the source writes
-# without its stress mark, and so guesses the stressed syllable (the second
-# last), which is wrong for about half of the polysyllabic words (`большой`
-# gets bolʲʂəj, with the stress on the wrong vowel). A wrong IPA is worse than
-# none. The fix is a tool change (hand the engine the source's stressed
-# canonical form, `большо́й`); then `ipa: "transcribe"` and `phonetic_rules:
-# "decks/ru/ru-phonetics.yaml"` go back in. No reading: Cyrillic is the script.
+# source. The source writes the headword without its stress mark, so the engine
+# alone would guess the stressed syllable; `ipa_input: "stressed_form"` hands it
+# the source's canonical form row that is the headword plus the stress mark
+# (`большо́й`), a hint only, never shipped. No reading: Cyrillic is the script.
 engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/ru/ru-phonetics.yaml"
+  variety: "Standard Russian as tools/transcribe.py writes it from the stress-marked form (broad IPA, narrow [ ] form from the decks/ru phonetic rules)"
+  ipa_input: "stressed_form"
   reading: false
 # Searches the built pack must answer (a gate of dictionary_validate.py): the
 # query, the entry id it must find, and how (headword `h`, a form of it `f`,
@@ -234,6 +241,7 @@ checks:
   - {query: "елка", id: "ёлка#noun", via: "h"}
   - {query: "воды", id: "вода#noun", via: "f"}
   - {query: "говорю", id: "говорить#verb", via: "f"}
+  - {query: "большого", id: "большой#adj", via: "f"}
   - {query: "book", id: "книга#noun", via: "g"}
 # How headwords sort and are searched.
 collation:
