@@ -4,7 +4,7 @@
 
 ## 1. algún día (adv)
 Source page: https://en.wiktionary.org/wiki/algún_día#Spanish
-IPA /alˈɡun ˈdia/ [alˈɣun ˈd̪ia]
+IPA /alˈɡun ˈdia/ [alˈɣun̪ ˈd̪ia]
 1. someday, one day (sometime; at some time in the future)
    - [Tatoeba #329997, Shishir] Algún día mi sueño se hará realidad. / Some day my dream will come true.
    - [Tatoeba #330140, tatoerique] Me gustaría ir a Egipto algún día. / I wish to visit Egypt someday.
@@ -79,7 +79,7 @@ Forms (1): digüeñes (plural)
 
 ## 13. dormir como un ceporro (verb)
 Source page: https://en.wiktionary.org/wiki/dormir_como_un_ceporro#Spanish
-IPA /doɾˈmiɾ ˈkomo un θeˈporo/ [d̪oɾˈmiɾ ˈkomo un θeˈporo]
+IPA /doɾˈmiɾ ˈkomo un θeˈporo/ [d̪oɾˈmiɾ ˈkomo un̪ θeˈporo]
 1. to sleep like a log
 Forms (3): duermo como un ceporro (first-person present singular); dormí como un ceporro (first-person preterite singular); dormido como un ceporro (participle past)
 
@@ -134,7 +134,7 @@ Forms (3): límnica (feminine); límnicos (masculine plural); límnicas (feminin
 
 ## 22. llorón (noun, m)
 Source page: https://en.wiktionary.org/wiki/llorón#Spanish
-IPA /ʝoˈɾon/ [ʝoˈɾon]
+IPA /ʝoˈɾon/ [ɟ͡ʝoˈɾon]
 1. crybaby, whiner
 Forms (3): llorones (plural); llorona (feminine); lloronas (feminine plural)
 
@@ -298,9 +298,6 @@ Source page: https://en.wiktionary.org/wiki/virgen#Spanish
 IPA /ˈbiɾxen/ [ˈbiɾxen]
 1. virgin (by-personal-gender)
 2. Our Lady, Virgin (Christianity)
-   - [Tatoeba #1365921, marcelostockle] Si no te ha pasado, eres virgen. / If it never happened to you, you're a virgin.
-   - [Tatoeba #1325998, marcelostockle] ¡Como lo pensé, ella es virgen! / As I thought, she's a virgin!
-   - [Tatoeba #1618051, alexmarcelo] ¿Realmente crees que ella es virgen? / Do you really think that she is a virgin?
 Forms (2): vírgenes (plural); virgencito (diminutive)
 
 ## 48. vizcondado (noun, m)
@@ -317,5 +314,5 @@ Forms (1): woks (plural)
 
 ## 50. yes (intj)
 Source page: https://en.wiktionary.org/wiki/yes#Spanish
-IPA /ʝes/ [ʝes]
+IPA /ʝes/ [ɟ͡ʝes]
 1. yes (colloquial)
