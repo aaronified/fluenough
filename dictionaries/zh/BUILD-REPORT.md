@@ -12,71 +12,74 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | Step | Wall time | Peak memory |
 |---|---|---|
 | fetch (streams the dump) | 75.7 s | 33.9 MB |
-| convert | 46.9 s | 536.4 MB |
-| normalise | 4.4 s | 374.1 MB |
-| validate entries | 3.2 s | 34.0 MB |
-| build | 9.5 s | 452.2 MB |
+| convert | 47.4 s | 535.4 MB |
+| normalise | 3.9 s | 373.5 MB |
+| validate entries | 3.1 s | 33.7 MB |
+| build | 10.5 s | 451.7 MB |
 
 ## Counts
 
-* Entries: 131261; forms rows: 25682; search keys: 214926; English gloss words: 43773.
-* From the converter: {'records_read': 184137, 'entries': 131261, 'form_rows_added_from_form_records': 2665, 'form_records_already_in_table': 1756, 'form_records_unresolved': 2988, 'senses_bare_form_pointer': 51, 'headwords_replaced_by_the_tagged_form': 93156, 'soft_redirect_spellings_added': 5, 'soft_redirect_pages_not_confirmed': 1517}
+* Entries: 131190; forms rows: 25653; search keys: 214808; English gloss words: 43747.
+* From the converter: {'records_read': 184137, 'entries': 131190, 'form_rows_added_from_form_records': 2660, 'form_records_already_in_table': 1756, 'form_records_unresolved': 2990, 'senses_bare_form_pointer': 51, 'headwords_replaced_by_the_tagged_form': 93156, 'soft_redirect_spellings_added': 5, 'soft_redirect_pages_not_confirmed': 1510}
 
 ## Size
 
-* Pack: 8873355 bytes in 143 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 1010278}.
-* By part (bytes): {'e': 6407232, 'i': 1345361, 'NOTICE.md': 1526, 'manifest.json': 34763, 'g': 1084135, 'LICENSE.txt': 338}.
+* Pack: 8850953 bytes in 143 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 1010636}.
+* By part (bytes): {'e': 6386226, 'i': 1344692, 'NOTICE.md': 1526, 'manifest.json': 34666, 'g': 1083505, 'LICENSE.txt': 338}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 131261 | 100.0% |
-| `p` | 131261 | 100.0% |
-| `s` | 131261 | 100.0% |
+| `h` | 131190 | 100.0% |
+| `p` | 131190 | 100.0% |
+| `s` | 131190 | 100.0% |
 | `g` | 29 | 0.0% |
-| `fm` | 17567 | 13.4% |
-| `ety` | 13907 | 10.6% |
-| `rel` | 17615 | 13.4% |
-| senses with an example | 14828 of 176167 | 8.4% |
-| senses with tags | 67185 of 176167 | 38.1% |
-| senses with synonyms | 36283 of 176167 | 20.6% |
-| entries with any example (sense or Tatoeba) | 11950 | 9.1% |
+| `fm` | 17551 | 13.4% |
+| `ety` | 13887 | 10.6% |
+| `rel` | 17607 | 13.4% |
+| senses with an example | 14653 of 176060 | 8.3% |
+| senses with tags | 67142 of 176060 | 38.1% |
+| senses with synonyms | 36261 of 176060 | 20.6% |
+| entries with any example (sense or Tatoeba) | 11825 | 9.0% |
 
-Links to words the pack lacks, dropped: 199291.
+Links to words the pack lacks, dropped: 199221.
 
 ## Skipped by the converter, by reason
 
-* 41777: record dropped: no usable sense (e.g. 犬, 馬, 西, 間, 青)
-* 16617: sense dropped: tagged hokkien (e.g. 馬, 青, 青, 赤, 赤)
-* 11035: sense dropped: tagged cantonese (e.g. 馬, 馬, 西, 西, 西)
-* 8609: sense dropped: no gloss (e.g. 国, 数, 车, 马, 猫)
-* 5589: sense dropped: tagged min (e.g. 犬, 青, 人, 人, 人)
-* 3018: sense dropped: tagged hakka (e.g. 愛, 人, 㓾, 下, 乜)
-* 2988: form not kept: its base word is not an entry (e.g. 馬 -> 馬祖, 馬 -> 马祖, 馬 -> 馬來西亞, 馬 -> 马来西亚, 馬 -> 馬克思)
-* 2735: sense dropped: tagged archaic (e.g. 愛, 水, 文, 㒒, 下)
-* 1941: sense dropped: tagged obsolete (e.g. 間, 間, 青, 青, 朝)
-* 1745: record dropped: headword not in the language's script (e.g. book, GDP, A, A, A)
+* 41277: record dropped: no usable sense (e.g. 犬, 馬, 西, 間, 青)
+* 16586: sense dropped: tagged hokkien (e.g. 馬, 青, 青, 赤, 赤)
+* 10473: sense dropped: tagged cantonese (e.g. 馬, 馬, 西, 西, 西)
+* 8597: sense dropped: no gloss (e.g. 国, 数, 车, 马, 猫)
+* 5579: sense dropped: tagged min (e.g. 犬, 青, 人, 人, 人)
+* 3007: sense dropped: tagged hakka (e.g. 愛, 人, 㓾, 下, 乜)
+* 2990: form not kept: its base word is not an entry (e.g. 馬 -> 馬祖, 馬 -> 马祖, 馬 -> 馬來西亞, 馬 -> 马来西亚, 馬 -> 馬克思)
+* 2734: sense dropped: tagged archaic (e.g. 愛, 水, 文, 㒒, 下)
+* 2552: gloss cleaned: filters.gloss_sub (e.g. 馬: horse (Classifier: 匹 m c; 隻／只 m c h mn; 條／条 h), 車: land vehicle; (specifically) car (Classifier: 輛／辆 m; 部 m c; , 車: machine; rig; engine; motor; locomotive; tractor; truck; lor, 車: chariot; rook: 🩫 (Classifier: 隻／只 c), 月: moon (Classifier: 輪／轮 m))
+* 1940: sense dropped: tagged obsolete (e.g. 間, 間, 青, 青, 朝)
+* 1738: record dropped: headword not in the language's script (e.g. book, GDP, A, A, A)
 * 1736: sense dropped: tagged wu (e.g. 下, 乃, 亮, 介, 介)
-* 1533: soft redirect not kept: Wiktionary's Simplified rows do not confirm it (e.g. 悪, 説, 伝, 冖, 㐅)
+* 1526: soft redirect not kept: Wiktionary's Simplified rows do not confirm it (e.g. 悪, 説, 伝, 冖, 㐅)
 * 1268: sense dropped: tagged derogatory (e.g. 狗, 狗, 狗, 狗, 狗)
-* 1172: sense dropped: tagged xiang (e.g. 㑲, 下, 乖, 傫, 傫)
-* 970: sense dropped: tagged teochew (e.g. 赤, 層, 激, 激, 東)
+* 1204: example dropped: a blocked word, link or number (e.g. 馬, 馬, 人, 人, 人)
+* 1168: sense dropped: tagged xiang (e.g. 㑲, 下, 乖, 傫, 傫)
+* 966: sense dropped: tagged teochew (e.g. 赤, 層, 激, 激, 東)
 * 870: sense dropped: tagged jin (e.g. 日, 日, 下, 下, 他)
+* 591: record dropped: headword matches filters.headword_drop (e.g. 佢, 冇, 冇, 冇, 冇)
 * 531: sense dropped: tagged classical (e.g. 月, 安全, 水, 漢, 二)
-* 530: sense dropped: tagged gan (e.g. 倈, 凼, 卡, 啷, 圞)
-* 306: example dropped: a blocked word, link or number (e.g. 馬, 馬, 萬, 萬, 交)
+* 529: sense dropped: tagged gan (e.g. 倈, 凼, 卡, 啷, 圞)
 * 273: sense dropped: tagged hainanese (e.g. 爽快, 爽快, 儂, 儂, 分)
 * 235: sense dropped: tagged vulgar (e.g. 入, 上, 噴, 失, 小)
-* 181: form dropped: not in the language's script (e.g. 𲎰, ⺗, 𲓜, 𲓜, 𲟱)
-* 151: sense dropped: tagged rare (e.g. 漢, 漢, 㑳, 僜, 卌)
-* 133: sense dropped: tagged taishanese (e.g. 人, 乃, 偌, 善, 嚀)
+* 178: form dropped: not in the language's script (e.g. 𲎰, ⺗, 𲓜, 𲓜, 𲟱)
+* 150: sense dropped: tagged rare (e.g. 漢, 漢, 㑳, 僜, 卌)
+* 131: sense dropped: tagged taishanese (e.g. 人, 乃, 偌, 善, 嚀)
 * 83: sense dropped: tagged huizhou (e.g. 朝, 揵, 皮, 硬, 青菜)
-* 77: sense dropped: tagged pinghua (e.g. 亞, 呻, 撓, 更, 翳)
+* 76: sense dropped: tagged pinghua (e.g. 亞, 呻, 撓, 更, 翳)
 * 74: sense dropped: tagged offensive (e.g. 呸, 死, 死, 默, 泼妇)
-* 59: sense tag removed: an error- tag (e.g. 傻: error-lua-timeout, 儕: error-lua-timeout, 冒: error-unknown-tag, 冒: error-unknown-tag, 啖: error-lua-timeout)
+* 58: sense tag removed: an error- tag (e.g. 傻: error-lua-timeout, 儕: error-lua-timeout, 冒: error-unknown-tag, 冒: error-unknown-tag, 啖: error-lua-timeout)
 * 56: sense dropped: tagged misspelling (e.g. 吹, 在, 範, 苯, 茨)
 * 48: sense dropped: tagged xiamen (e.g. 哄, 枴, 躇, 飲, 䆀手)
+* 47: sense dropped: its gloss matches filters.drop_gloss_patterns (e.g. 去: what the hell; what; damn; fuck, 尻: to fuck, 尻: to masturbate; to jerk off, 戳: to fuck; to have sex with, 搞: to have sex; to fuck)
 * 44: sense dropped: tagged proscribed (e.g. 喳, 闕, 衣服, 白金, 白金)
 * 38: sense dropped: tagged quanzhou (e.g. 刮, 挐, 緝, 巴刹, 火萤)
 * 25: soft redirect not kept: its target is not an entry (e.g. 偬 -> 傯, 笕 -> 筧, 缜 -> 縝, 莹 -> 瑩, 讵 -> 詎)
@@ -97,13 +100,18 @@ Links to words the pack lacks, dropped: 199291.
 * Entry gates: 0 errors; share with a gloss 1.0.
 * Pack gates and the test searches: run by `tools/dictionary_validate.py --all dictionaries` in decks-live CI.
 
-## Verification (2026-12-05, main b7aa6f379 tools)
+## Review fixes (2026-12-05, batch 7: main plus the dictionary-batch-7 tools, config only)
 
-* Entries 131261 (as the earlier patched build), forms 25682, `char` entries 14357 (1952 with an `hf`), `hf` on 74998 entries (57.1%). No reading, no IPA (own script only).
-* Headwords are Simplified: 你好 (no `亻尔女子`), 学校 (`hf` 學校 and 校名: see the source error below; no 学较), 电话 (電話), 马 (馬), 国 (國), 关 (關), 西 a plain `char` (not 卤), 伯 (no 陌 or 迫 `hf`), 笑 its own entry. No Traditional headword 馬, 國, 關, 學校, 電話. Entries are in the collator's key order (punctuation skipped at the first level, as the tool documents).
-* A random 30 of the entries with an `hf`: 29 have every `hf` as a page title of the source whose Simplified row is the headword; the 30th (秋, hf 鞦) is a single-hanzi soft-redirect page. Every `hf` of the whole pack is a source page title.
-* Dialect senses: 16617 Hokkien, 11035 Cantonese, 5589 Min, 3018 Hakka, 1736 Wu, 1172 Xiang and others dropped by tag; no sense in the pack still carries such a tag.
-* Jump list: 98 common hanzi plus `#`, none dead, each at its first entry.
-* Test searches: 10 of 10 pass. Block-list audit: 0 examples hit.
-* Known source errors (Wiktionary's Simplified row of the page names another word): 学校 takes the sense "school name" and `hf` 校名 from the page 校名; 万难 takes 晚婚 ("late marriage"). Both are in the source data; the tool cannot tell them from real homographs without a Traditional-Simplified table. A few dozen entries merge several Traditional spellings of one Simplified word (发 發/髮), which is correct.
-* Examples: 27189 on 11950 entries; Wiktionary's own, with the Simplified and Traditional text of one sentence often both kept. No Tatoeba.
+Counts are before (batch 5 pack) and after.
+
+* Entries 131261 to 131190 (71 removed, none added: 21 description sequences, 16 Cantonese, 34 explicit); senses 176167 to 176060; `hf` on 74998 to 74961 entries (57.1%).
+* Dialect codes in measure-word lists (`filters.gloss_sub`: `Classifier: 條／条 m c`): 2548 senses before, 0 after; the classifiers stay (`Classifier: 條／条`).
+* Ideographic Description Sequence headwords (`^[⿰-⿿]`): 21 entries dropped.
+* Cantonese headwords (`headword_drop`: 嘅 啱 咗 嚿 嚟 喺 冇 嘢 哋 咁 噉 佢 嗰 嘥 啲, and 睇 except in 睇视): 16 entries dropped (嘅 啱 咗 睇 嚿, phrases with 啲 冇 嘢 嘅 咁 ...). Kept on purpose: 揾 (wèn, "wipe"), 嬲 (niǎo), 咩 (sheep bleat). In all 617 source records matched `headword_drop` (this and the previous line); only 37 of them had an entry before, the others had every sense dropped by tags already.
+* Cantonese examples (`examples.block_patterns`, Cantonese-only characters 嘅 啱 咗 睇 嚿 嬲 揾 啲 嚟 喺 冇 嘢 哋 咁 噉 佢 嗰 嘥 咩 唔 㗎 嗮 𠺝 啫 攞, 乜 not before 斜, 大咪咪): 345 examples removed (30 read, all Cantonese sentences; none Mandarin).
+* Killing (`(?<!抹)[杀殺]`, as the Japanese config blocks 殺; 抹杀 stays): 44 more examples removed; 2 remain (抹杀).
+* Explicit glosses (`drop_gloss_patterns`, whole words: blowjob, handjob, pussy, cunt, fuck, wank, creampie, fellatio, cunnilingus, "jerk off", "cum dumpster", ...): 53 senses dropped (47 listed in the build notes), 30 read. Anatomical words (penis, vagina, testicle, scrotum, anus) stay, so 卵子 keeps "testicles; balls", "penis" and "scrotum" (tagged colloquial or dialectal in the source). ", fucker" and ", fuckup" at the end of a gloss list are cut instead (混球 stays).
+* Senses tagged `Hong-Kong`: 1242 left in the pack; a 40-sense sample is mostly Mandarin-usage terms of Hong Kong (软件, 三级片, 手令), only 3 have a Cantonese character: not dropped.
+* `examples.dedupe_by_translation` is **off**: Wiktionary lists the Traditional copy of an example first, so the tool keeps the Traditional copy (3497 Traditional against 15 Simplified examples) in a Simplified-headword pack. Needs a tool change (keep the copy in the headword's script); then it can be turned on (it would remove about 11,300 duplicate-translation examples).
+* Examples 27189 to 26862 on 11950 to 11825 entries.
+* Pack 8850953 bytes in 143 files (8847022 bytes as one gzip of the folder); test searches 10 of 10 pass; block-list audit: 0 examples hit; jump letters 98 plus `#`, none dead, each at its first entry.

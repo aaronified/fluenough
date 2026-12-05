@@ -1,6 +1,6 @@
 # Spot check: Mandarin Chinese dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 131261. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 131190. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. 㨃 (char)
 Source page: https://en.wiktionary.org/wiki/㨃#Chinese
@@ -22,215 +22,224 @@ Source page: https://en.wiktionary.org/wiki/不足为奇#Chinese
    - 他的叛变是有来历的，不足为奇。 / He has history. That he defected is not at all surprising.
 Forms (1): 不足爲奇 (Traditional-Chinese)
 
-## 4. 二氧化钛 (noun)
-Source page: https://en.wiktionary.org/wiki/二氧化钛#Chinese
-1. titanium dioxide (chemistry, inorganic-chemistry, natural-sciences, physical-sciences)
+## 4. 二氧化铅 (noun)
+Source page: https://en.wiktionary.org/wiki/二氧化铅#Chinese
+1. lead dioxide; lead(IV) oxide (chemistry, inorganic-chemistry, natural-sciences, physical-sciences)
 
-## 5. 倾城 (noun)
-Source page: https://en.wiktionary.org/wiki/倾城#Chinese
-1. drop-dead gorgeous woman; beauty who could drive a man to distraction (and bring about the downfall of an empire) (figuratively, literary)
-2. the entire city; all over the place (literary)
+## 5. 倾家荡产 (phrase)
+Source page: https://en.wiktionary.org/wiki/倾家荡产#Chinese
+1. to exhaust all of a family's financial resources; to break the bank; to bring a family to ruin (idiomatic)
+Forms (1): 傾家盪產 (Traditional-Chinese)
 
-## 6. 催生 (verb)
-Source page: https://en.wiktionary.org/wiki/催生#Chinese
-1. synonym of 催產 /催产 (cuīchǎn, “to induce labour”) (medicine, obstetrics, sciences)
-2. to urge (one's child) to have children soon
-3. to produce; to engender; to come into being; to form; to exert; to generate (figuratively)
+## 6. 催眠术 (noun)
+Source page: https://en.wiktionary.org/wiki/催眠术#Chinese
+1. hypnotism
+2. hypnosis
 
-## 7. 出掌 (verb)
-Source page: https://en.wiktionary.org/wiki/出掌#Chinese
-1. to strike out (with an open palm, in attack or defense)
-2. to take up power; to come into power
+## 7. 出栏 (verb)
+Source page: https://en.wiktionary.org/wiki/出栏#Chinese
+1. to become full-grown and ready for slaughter (of livestock) (verb-object)
+2. to remove dung, grass and soil (from a pigsty, sheepfold, etc.) and reuse as fertilizer (dialectal, intransitive, verb-object)
 
-## 8. 加塞 (verb)
-Source page: https://en.wiktionary.org/wiki/加塞#Chinese
-1. to cut in line; to jump the queue (Mandarin, colloquial)
-Forms (1): 夾塞 (Traditional-Chinese alternative)
+## 8. 加害 (verb)
+Source page: https://en.wiktionary.org/wiki/加害#Chinese
+1. to do harm (to someone); to injure; to frame (someone)
 
-## 9. 原子论 (noun)
-Source page: https://en.wiktionary.org/wiki/原子论#Chinese
-1. atomism; atomic theory (natural-sciences, physical-sciences, physics)
+## 9. 原恒星 (noun)
+Source page: https://en.wiktionary.org/wiki/原恒星#Chinese
+1. protostar (astronomy, natural-sciences)
 
-## 10. 原路 (noun)
-Source page: https://en.wiktionary.org/wiki/原路#Chinese
-1. original route (literally)
-2. original method; way something is done originally (figuratively)
+## 10. 厦语 (noun)
+Source page: https://en.wiktionary.org/wiki/厦语#Chinese
+1. the Amoy dialect of Hokkien Chinese
+   - 廈語電影 / movies in Amoy Hokkien
+   - 厦语电影 / movies in Amoy Hokkien
+Forms (2): 廈門 (); 厦门 ()
 
-## 11. 参班多 (adv)
-Source page: https://en.wiktionary.org/wiki/参班多#Chinese
-1. almost; nearly
+## 11. 参议院 (noun)
+Source page: https://en.wiktionary.org/wiki/参议院#Chinese
+1. upper house; upper chamber; senate
+Forms (1): 参院 (abbreviation alternative)
 
-## 12. 哀叫 (verb)
-Source page: https://en.wiktionary.org/wiki/哀叫#Chinese
-1. to cry out sorrowfully
+## 12. 哀求 (verb)
+Source page: https://en.wiktionary.org/wiki/哀求#Chinese
+1. to implore; to entreat
 
-## 13. 喘气 (verb)
-Source page: https://en.wiktionary.org/wiki/喘气#Chinese
-1. to pant; to gasp; to breathe heavily (intransitive, verb-object)
-   - 我出點力氣就覺得喘氣費勁。 / I feel breathless with the slightest effort.
-   - 我出点力气就觉得喘气费劲。 / I feel breathless with the slightest effort.
-2. to take a breather; to catch one's breath (intransitive, verb-object)
-Forms (1): 喘喟 (alternative)
+## 13. 喜帖 (noun)
+Source page: https://en.wiktionary.org/wiki/喜帖#Chinese
+1. wedding invitation (card) (Classifier: 張／张; 份; 封)
+Forms (1): 囍帖 (alternative)
 
-## 14. 大权独揽 (phrase)
-Source page: https://en.wiktionary.org/wiki/大权独揽#Chinese
-1. to centralize power in one person's hands to deal with major issues; to arrogate all authority to oneself (idiomatic)
+## 14. 大槭树 (noun)
+Source page: https://en.wiktionary.org/wiki/大槭树#Chinese
+1. sycamore maple
 
-## 15. 安帖 (adj)
-Source page: https://en.wiktionary.org/wiki/安帖#Chinese
-1. at ease; free from anxiety; not tense
-2. appropriate; fitting; proper
-Forms (2): 安貼 (Traditional-Chinese alternative); 安怗 (alternative)
+## 15. 安插 (verb)
+Source page: https://en.wiktionary.org/wiki/安插#Chinese
+1. to insert (an episode, etc.) into a story, etc.; to put in; to interpose
 
-## 16. 庐剧 (noun)
-Source page: https://en.wiktionary.org/wiki/庐剧#Chinese
-1. Luju (a variety of Chinese opera from Anhui)
+## 16. 应变 (verb)
+Source page: https://en.wiktionary.org/wiki/应变#Chinese
+1. to meet an emergency or contingency
 
-## 17. 归公 (verb)
-Source page: https://en.wiktionary.org/wiki/归公#Chinese
-1. to commander; to take over the state
+## 17. 归根结底 (phrase)
+Source page: https://en.wiktionary.org/wiki/归根结底#Chinese
+1. all in all; ultimately it comes down to (idiomatic)
+Forms (2): 歸根結柢 (Traditional-Chinese alternative); 歸根結蒂 (Traditional-Chinese alternative)
 
-## 18. 愤慨 (verb)
-Source page: https://en.wiktionary.org/wiki/愤慨#Chinese
-1. to hate; to resent
+## 18. 慃 (char)
+Source page: https://en.wiktionary.org/wiki/慃#Chinese
+1. only used in 慃𢞡 (“perverse (behavior); disagreeable (character)”)
+Forms (2): 傟 (alternative); 𠃽 (alternative)
 
-## 19. 戚谊 (noun)
-Source page: https://en.wiktionary.org/wiki/戚谊#Chinese
-1. close friendship between relatives
+## 19. 截稿 (verb)
+Source page: https://en.wiktionary.org/wiki/截稿#Chinese
+1. to stop accepting contributions or manuscripts (at a certain time)
 
-## 20. 打眼 (adj)
-Source page: https://en.wiktionary.org/wiki/打眼#Chinese
-1. eye-catching; attracting attention (dialectal)
+## 20. 打花 (verb)
+Source page: https://en.wiktionary.org/wiki/打花#Chinese
+1. to mate (of snakes) (Liuzhou, Mandarin)
 
-## 21. 日本紫珠 (noun)
-Source page: https://en.wiktionary.org/wiki/日本紫珠#Chinese
-1. Japanese beautyberry (Callicarpa japonica)
+## 21. 日程表 (noun)
+Source page: https://en.wiktionary.org/wiki/日程表#Chinese
+1. daily schedule
 
-## 22. 时空 (noun)
-Source page: https://en.wiktionary.org/wiki/时空#Chinese
-1. time and space
-   - 跨越時空 / to go beyond space and time
-   - 跨越时空 / to go beyond space and time
-2. spacetime (four dimensional continuum) (natural-sciences, physical-sciences, physics)
+## 22. 时间序列 (noun)
+Source page: https://en.wiktionary.org/wiki/时间序列#Chinese
+1. time series (mathematics, sciences, statistics)
 
-## 23. 服伺 (verb)
-Source page: https://en.wiktionary.org/wiki/服伺#Chinese
-1. to serve (someone)
+## 23. 服食 (verb)
+Source page: https://en.wiktionary.org/wiki/服食#Chinese
+1. to take (medication, vitamins, etc.)
+   - 服食這藥也有增強免疫力的作用。 / Taking this drug also has the effect of strengthening immunity.
+   - 服食这药也有增强免疫力的作用。 / Taking this drug also has the effect of strengthening immunity.
+2. to take an elixir (especially by Daoists as a health regimen) (literary)
 
-## 24. 来带 (adv)
-Source page: https://en.wiktionary.org/wiki/来带#Chinese
-1. used to mark the continuous aspect
-2. used to mark the perfective aspect
+## 24. 来电 (verb)
+Source page: https://en.wiktionary.org/wiki/来电#Chinese
+1. to telephone; to call (countable, verb-object)
+2. to send a telegram here (countable, verb-object)
+3. to restore power supply (after a blackout); to come back (of electricity after an outage) (countable, verb-object)
+4. to have instant chemistry with; to be attracted to (colloquial, countable, figuratively, verb-object)
+   - 他們倆不來電。 / They are not attracted by each other.
+   - 他们俩不来电。 / They are not attracted by each other.
 
-## 25. 果然 (adv)
-Source page: https://en.wiktionary.org/wiki/果然#Chinese
-1. as expected
-   - 果然不出我所料 / just as I expected
-   - 他果然没在家。 / He wasn't at home, just as expected.
+## 25. 枢 (char)
+Source page: https://en.wiktionary.org/wiki/枢#Chinese
+1. door hinge
+2. pivot
+3. center of power
 
-## 26. 棳 (char)
-Source page: https://en.wiktionary.org/wiki/棳#Chinese
-1. small pillars that support the roof (those which rest on the main beam)
+## 26. 植入 (verb)
+Source page: https://en.wiktionary.org/wiki/植入#Chinese
+1. to implant (medicine, sciences)
+2. to place; to insert
+   - 植入後門 / to place a backdoor
+   - 植入后门 / to place a backdoor
 
-## 27. 步辇 (noun)
-Source page: https://en.wiktionary.org/wiki/步辇#Chinese
-1. sedan carriage (literary)
+## 27. 武林 (noun)
+Source page: https://en.wiktionary.org/wiki/武林#Chinese
+1. community of martial artists
+   - 武林高手 / kung fu master
 
-## 28. 泥水匠 (noun)
-Source page: https://en.wiktionary.org/wiki/泥水匠#Chinese
-1. bricklayer; tiler; plasterer
+## 28. 注册 (verb)
+Source page: https://en.wiktionary.org/wiki/注册#Chinese
+1. to register; to check in; to sign up; to enroll
+   - 假冒註冊商標罪 / crime of counterfeiting a registered trademark
+   - 假冒注册商标罪 / crime of counterfeiting a registered trademark
+Forms (1): 注冊 (Traditional-Chinese)
 
-## 29. 浓稠 (adj)
-Source page: https://en.wiktionary.org/wiki/浓稠#Chinese
-1. thick, viscous
+## 29. 浩室音乐 (noun)
+Source page: https://en.wiktionary.org/wiki/浩室音乐#Chinese
+1. house music
 
-## 30. 涂鸦 (verb)
-Source page: https://en.wiktionary.org/wiki/涂鸦#Chinese
-1. to write (characters, calligraphy) or draw (painting) in a casual, poor or unaesthetic manner; to scrawl; to scribble (humble, often)
-2. to write graffiti; to graffiti; to vandalise
-   - 禁止塗鴉！ / Graffiti prohibited.
-   - 禁止涂鸦！ / Graffiti prohibited.
+## 30. 消旋酶 (noun)
+Source page: https://en.wiktionary.org/wiki/消旋酶#Chinese
+1. racemase (biochemistry, biology, chemistry, microbiology, natural-sciences, physical-sciences)
 
-## 31. 登车 (verb)
-Source page: https://en.wiktionary.org/wiki/登车#Chinese
-1. to climb into a carriage or vehicle (literary)
+## 31. 白凤菜 (noun)
+Source page: https://en.wiktionary.org/wiki/白凤菜#Chinese
+1. Gynura formosana
 
-## 32. 白日见鬼 (phrase)
-Source page: https://en.wiktionary.org/wiki/白日见鬼#Chinese
-1. sheer fantasy (idiomatic)
+## 32. 白河 (noun)
+Source page: https://en.wiktionary.org/wiki/白河#Chinese
+1. Milky Way (literary)
 
-## 33. 盘菜 (noun)
-Source page: https://en.wiktionary.org/wiki/盘菜#Chinese
-1. poon choi, a traditional Hong Kong dish
+## 33. 盛誉 (noun)
+Source page: https://en.wiktionary.org/wiki/盛誉#Chinese
+1. great fame; excellent reputation
 
-## 34. 离经叛道 (phrase)
-Source page: https://en.wiktionary.org/wiki/离经叛道#Chinese
-1. to deviate from the Confucian classics or the orthodoxy; to deviate from the mainstream thought or norms (idiomatic)
+## 34. 秀色 (noun)
+Source page: https://en.wiktionary.org/wiki/秀色#Chinese
+1. beautiful scenery
+2. beauty; beautiful facial features
+3. cannibalism
 
-## 35. 签发 (verb)
-Source page: https://en.wiktionary.org/wiki/签发#Chinese
-1. to sign and issue (a document, certificate, etc.)
+## 35. 简字 (noun)
+Source page: https://en.wiktionary.org/wiki/简字#Chinese
+1. simplified Chinese character
+2. a system of simplified phonetic symbols created by Lao Naixuan (勞乃宣) in the late Qing
 
-## 36. 终点线 (noun)
-Source page: https://en.wiktionary.org/wiki/终点线#Chinese
-1. finish line (hobbies, lifestyle, sports)
-Forms (1): 終點綫 (Traditional-Chinese)
+## 36. 经历 (noun)
+Source page: https://en.wiktionary.org/wiki/经历#Chinese
+1. experience; one's past experience (Classifier: 段)
+   - 一段激動人心的經歷 / an exhilarating experience
+   - 一段激动人心的经历 / an exhilarating experience
 
-## 37. 绿洲 (noun)
-Source page: https://en.wiktionary.org/wiki/绿洲#Chinese
-1. oasis
+## 37. 缀辑 (verb)
+Source page: https://en.wiktionary.org/wiki/缀辑#Chinese
+1. to edit, to compile
+Forms (1): 綴緝 (Traditional-Chinese alternative)
 
-## 38. 考研 (verb)
-Source page: https://en.wiktionary.org/wiki/考研#Chinese
-1. to sit an entrance exam for a graduate program
+## 38. 耍公子 (noun)
+Source page: https://en.wiktionary.org/wiki/耍公子#Chinese
+1. loafer; wastrel (Sichuanese)
 
-## 39. 聚氯乙烯 (noun)
-Source page: https://en.wiktionary.org/wiki/聚氯乙烯#Chinese
-1. polyvinyl chloride (PVC)
+## 39. 肃反 (verb)
+Source page: https://en.wiktionary.org/wiki/肃反#Chinese
+1. to eliminate counterrevolutionaries; to purge counterrevolutionary elements (communism, government, human-sciences, ideology, philosophy, politics, sciences)
 
-## 40. 荌 (char)
-Source page: https://en.wiktionary.org/wiki/荌#Chinese
-1. a kind of grass
+## 40. 荒远 (adj)
+Source page: https://en.wiktionary.org/wiki/荒远#Chinese
+1. distant; remote; faraway (literary)
 
-## 41. 请缨 (verb)
-Source page: https://en.wiktionary.org/wiki/请缨#Chinese
-1. to request a cord from the emperor (to bind the enemy)
-2. to volunteer for military service; to offer oneself for an assignment; to submit a request for a military assignment (figuratively)
+## 41. 读博 (verb)
+Source page: https://en.wiktionary.org/wiki/读博#Chinese
+1. to study for a doctoral degree; to do a PhD (colloquial)
 
-## 42. 豪语 (noun)
-Source page: https://en.wiktionary.org/wiki/豪语#Chinese
-1. bold statement (literary)
+## 42. 貌似 (verb)
+Source page: https://en.wiktionary.org/wiki/貌似#Chinese
+1. to appear to be; to seem as if
 
-## 43. 贪杯 (verb)
-Source page: https://en.wiktionary.org/wiki/贪杯#Chinese
-1. to drink to excess; to binge-drink
-2. to be excessively fond of drinking; to have a predilection for alcohol
+## 43. 贬值 (verb)
+Source page: https://en.wiktionary.org/wiki/贬值#Chinese
+1. to devalue; to depreciate
 
-## 44. 辛巳 (noun)
-Source page: https://en.wiktionary.org/wiki/辛巳#Chinese
-1. The eighteenth term of the Chinese sexagenary cycle, sometimes glossed as "Metal Snake" from its associated terms in the Chinese elements and zodiac.
+## 44. 辟雍 (noun)
+Source page: https://en.wiktionary.org/wiki/辟雍#Chinese
+1. royal academy of the Zhou dynasty (historical, literary)
+Forms (3): 辟雝 (alternative); 廦廱 (alternative); 璧廱 (alternative)
 
-## 45. 过场 (verb)
-Source page: https://en.wiktionary.org/wiki/过场#Chinese
-1. to cross the stage (entertainment, lifestyle, theater)
-2. to do something as mere formality (figuratively)
+## 45. 过时 (adj)
+Source page: https://en.wiktionary.org/wiki/过时#Chinese
+1. outmoded; old-fashioned; out-of-date
 
-## 46. 遣人 (verb)
-Source page: https://en.wiktionary.org/wiki/遣人#Chinese
-1. to dispatch someone; to send someone (literary)
+## 46. 遮护 (verb)
+Source page: https://en.wiktionary.org/wiki/遮护#Chinese
+1. to cover and protect; to shield
 
-## 47. 邪不胜正 (phrase)
-Source page: https://en.wiktionary.org/wiki/邪不胜正#Chinese
-1. evil cannot prevail over good (idiomatic)
+## 47. 邮票研究 (noun)
+Source page: https://en.wiktionary.org/wiki/邮票研究#Chinese
+1. philately (study of postage stamps)
 
-## 48. 铳 (char)
-Source page: https://en.wiktionary.org/wiki/铳#Chinese
-1. blunderbuss
+## 48. 银货两讫 (phrase)
+Source page: https://en.wiktionary.org/wiki/银货两讫#Chinese
+1. the payment received and the goods delivered (idiomatic)
 
-## 49. 鬼名堂 (noun)
-Source page: https://en.wiktionary.org/wiki/鬼名堂#Chinese
-1. monkey business; dirty trick
+## 49. 魂不守舍 (phrase)
+Source page: https://en.wiktionary.org/wiki/魂不守舍#Chinese
+1. to be inattentive; to have lost one's concentration (idiomatic)
 
-## 50. 𰛄𰛅 (noun)
-Source page: https://en.wiktionary.org/wiki/𰛄𰛅#Chinese
-1. the sound of water splashing (onomatopoeic)
+## 50. 𱎼 (char)
+Source page: https://en.wiktionary.org/wiki/𱎼#Chinese
+1. only used in 𱎼家 (Gějiā)
