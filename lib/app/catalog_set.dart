@@ -2,6 +2,7 @@ import 'dart:async';
 
 import '../core/decks/language_summary.dart';
 import '../core/decks/language_unit.dart';
+import '../core/decks/shared_data.dart' show sharedKindOf;
 import '../core/logs/log_entry.dart';
 import '../core/models/deck.dart' show LanguageInfo;
 import 'added_decks.dart';
@@ -711,6 +712,8 @@ class CatalogSet {
     }
     final parts = partitionPaths(from.keys, addedLanguages: addedLanguages);
     for (final path in parts.unrouted) {
+      // The sentence bank is read from the shared files, not by a unit.
+      if (sharedKindOf(path) == 'sentence-bank') continue;
       log?.warning('Deck file $path belongs to no language and is not read');
     }
     return _Layout(
