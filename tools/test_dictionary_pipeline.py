@@ -1417,27 +1417,21 @@ class HeadwordFormTest(unittest.TestCase):
         entries, _ = self.convert([self.lemma("學習", "xuexi")])
         self.assertEqual(entries[0]["h"], "學習")
 
-    def test_a_soft_redirect_page_becomes_hf_of_every_entry_it_points_at(self):
+    def test_a_confirmed_soft_redirect_page_heads_the_entry_it_points_at(self):
         soft = {"word": "发", "pos": "character", "lang_code": "xx", "forms": [], "senses": [],
                 "redirects": ["髮", "發"]}
         entries, report = self.convert([self.lemma("髮", pos="character"), self.lemma("發", pos="character"),
                                         self.lemma("頭髮", "头发"), soft])
         by = {e["h"]: e for e in entries}
-        self.assertEqual(by["髮"]["hf"], ["发"])
-        self.assertEqual(by["發"]["hf"], ["发"])
-        self.assertEqual(by["髮"]["p"], "char")
-        self.assertEqual(report["stats"]["soft_redirect_spellings_added"], 2)
-        self.assertNotIn("发", by)
-
-    def test_two_simplified_pages_may_point_at_one_traditional_entry(self):
-        a = {"word": "后", "pos": "character", "lang_code": "xx", "forms": [], "senses": [], "redirects": ["後"]}
-        entries, _ = self.convert([self.lemma("後", pos="character"), a])
-        self.assertEqual(entries[0]["hf"], ["后"])
+        # 頭髮 -> 头发 aligns 髮 with 发; 發 has no aligned word, so it keeps its own head
+        self.assertEqual((by["发"]["hf"], by["发"]["p"], by["发"]["id"]), (["髮"], "char", "发#char"))
+        self.assertNotIn("髮", by)
+        self.assertEqual(by["發"].get("hf"), None)
 
     def test_a_soft_redirect_to_a_missing_entry_is_counted_not_added(self):
         soft = {"word": "发", "pos": "character", "lang_code": "xx", "forms": [], "senses": [], "redirects": ["髮"]}
-        entries, report = self.convert([soft])
-        self.assertEqual(entries, [])
+        entries, report = self.convert([self.lemma("頭髮", "头发"), soft])
+        self.assertEqual([e["h"] for e in entries], ["头发"])
         self.assertIn("soft redirect not kept: its target is not an entry", report["skipped"])
 
     def test_a_form_of_record_finds_its_entry_by_the_old_title(self):
@@ -2251,3 +2245,185 @@ class EnglishGlossFoldTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def soft_page(word, *targets, pos="character", glosses=None):
+    """A Kaikki soft-redirect page: a record with a `redirects` list and, by
+    default, no sense gloss (`glosses` gives a source sense text instead)."""
+    senses = [{"glosses": glosses}] if glosses else []
+    return {"word": word, "pos": pos, "lang_code": "xx", "forms": [], "senses": senses,
+            "redirects": list(targets)}
+
+
+class _HeadwordFormBase(unittest.TestCase):
+    def convert(self, records, **flt):
+        cfg = batch_cfg(scripts=["CJK"], filters={
+            "pos": {"noun": "noun", "character": "char"}, **flt,
+            "headword_form": {"tag": "simplified-chinese", "scripts": ["CJK"]}})
+        return dc.convert(cfg, records)
+
+    def heads(self, records, **flt):
+        entries, report = self.convert(records, **flt)
+        return {e["h"]: e for e in entries}, report
+
+    @staticmethod
+    def row(form, *tags):
+        return {"form": form, "tags": list(tags) or ["Simplified-Chinese"]}
+
+
+class HeadwordFormTagsTest(_HeadwordFormBase):
+    def test_only_a_row_with_exactly_the_tag_is_the_headword(self):
+        # 西: a Simplified-tagged alternative (a variant 卤-like row) is ignored
+        by, _ = self.heads([rec("西", forms=[self.row("卤", "Simplified-Chinese", "alternative"),
+                                              self.row("西")])])
+        self.assertEqual(list(by), ["西"])
+        self.assertEqual(by["西"].get("hf"), None)
+
+    def test_a_variant_only_row_leaves_the_title_as_headword(self):
+        by, report = self.heads([rec("西", forms=[self.row("卤", "Simplified-Chinese", "alternative")])])
+        self.assertEqual(list(by), ["西"])
+        self.assertEqual(report["stats"]["headwords_replaced_by_the_tagged_form"], 0)
+
+    def test_dialect_second_round_and_obsolete_rows_are_no_headword(self):
+        for tags in (["Simplified-Chinese", "alternative"], ["Second-Round-Simplified-Chinese"],
+                     ["Simplified-Chinese", "Cantonese"], ["Simplified-Chinese", "obsolete"]):
+            by, _ = self.heads([rec("你好", forms=[self.row("亻尔女子", *tags)])])
+            self.assertEqual(list(by), ["你好"], tags)
+
+    def test_the_only_hf_of_a_swapped_record_is_its_title(self):
+        by, _ = self.heads([rec("學校", forms=[self.row("学校"), self.row("斈校", "Simplified-Chinese", "obsolete"),
+                                                 self.row("學校", "Traditional-Chinese")])])
+        e = by["学校"]
+        self.assertEqual(e["hf"], ["學校"])
+        self.assertNotIn("斈校", e["hf"])
+
+    def test_a_second_plain_row_is_not_an_hf_either(self):
+        by, _ = self.heads([rec("學校", forms=[self.row("学校"), self.row("学较")])])
+        self.assertEqual(by["学校"]["hf"], ["學校"])
+
+
+class HeadwordFormSoftPageTest(_HeadwordFormBase):
+    HORSE = [rec("馬", pos="character"), rec("馬車", forms=[_HeadwordFormBase.row("马车")])]
+
+    def test_a_page_whose_senses_were_all_dropped_by_tags_is_not_a_soft_page(self):
+        dropped = {"word": "马", "pos": "character", "lang_code": "xx", "forms": [],
+                   "senses": [{"glosses": ["archaic horse"], "tags": ["archaic"]}], "redirects": ["馬"]}
+        by, report = self.heads([*self.HORSE, dropped], drop_sense_tags=["archaic"])
+        self.assertNotIn("马", by)
+        self.assertEqual(report["stats"]["soft_redirect_pages_not_confirmed"], 0)
+
+    def test_a_soft_page_without_a_source_gloss_heads_the_entry(self):
+        by, report = self.heads([*self.HORSE, soft_page("马", "馬")])
+        self.assertEqual(sorted(by), ["马", "马车"])
+        self.assertEqual((by["马"]["hf"], by["马"]["id"]), (["馬"], "马#char"))
+        self.assertEqual(report["stats"]["soft_redirect_pages_not_confirmed"], 0)
+
+    def test_a_soft_page_with_an_empty_gloss_list_still_counts_as_soft(self):
+        page = soft_page("马", "馬")
+        page["senses"] = [{"glosses": []}, {"tags": ["x"]}]
+        by, _ = self.heads([*self.HORSE, page])
+        self.assertIn("马", by)
+
+    def test_an_unconfirmed_pair_is_not_used(self):
+        # no aligned word gives 马 for 馬: the page stays unused and is counted
+        by, report = self.heads([rec("馬", pos="character"), soft_page("马", "馬")])
+        self.assertEqual(list(by), ["馬"])
+        self.assertEqual(by["馬"].get("hf"), None)
+        self.assertEqual(report["stats"]["soft_redirect_pages_not_confirmed"], 1)
+        self.assertIn("soft redirect not kept: Wiktionary's Simplified rows do not confirm it", report["skipped"])
+
+    def test_a_pair_aligned_the_other_way_is_not_confirmed(self):
+        # 关 -> 笑 style: the soft page's character is not what the rows give for the target
+        by, _ = self.heads([rec("笑", pos="character"), self.lemma_word("笑話", "笑话"), soft_page("关", "笑")])
+        self.assertEqual(list(by), ["笑", "笑话"])
+
+    def lemma_word(self, title, simp):
+        return rec(title, forms=[self.row(simp)])
+
+    def test_several_soft_pages_for_one_page_the_most_aligned_wins(self):
+        words = [rec("國", pos="character")]
+        words += [rec(f"國{c}", forms=[self.row(f"国{c}")]) for c in "家民人"]
+        words += [rec("國囯", forms=[self.row("囯囯")])]
+        by, report = self.heads([*words, soft_page("囯", "國"), soft_page("国", "國"), soft_page("囻", "國")])
+        self.assertEqual(by["国"]["hf"], ["國"])
+        self.assertNotIn("囯", by)
+        self.assertNotIn("囻", by)
+        self.assertEqual(report["stats"]["soft_redirect_pages_not_confirmed"], 2)
+
+    def test_a_soft_page_pointing_at_two_pages_heads_only_the_confirmed_one(self):
+        records = [rec("髮", pos="character"), rec("發", pos="character"),
+                   rec("頭髮", forms=[self.row("头发")]), soft_page("发", "髮", "發")]
+        by, _ = self.heads(records)
+        self.assertEqual(by["发"]["hf"], ["髮"])
+        self.assertEqual(by["發"].get("hf"), None)
+
+    def test_a_soft_page_merges_into_an_entry_it_already_heads(self):
+        # 马 also exists as its own page record with a gloss: the two merge, senses together
+        records = [*self.HORSE, rec("马", pos="character", gloss="horse (simplified)"), soft_page("马", "馬")]
+        entries, _ = self.convert(records)
+        horse = [e for e in entries if e["h"] == "马"]
+        self.assertEqual(len(horse), 1)
+        self.assertEqual(horse[0]["hf"], ["馬"])
+        self.assertEqual(len(horse[0]["s"]), 2)
+
+
+class HeadwordFormAlignedHanziTest(_HeadwordFormBase):
+    def words(self, trad, simp, n, total_extra=()):
+        return [rec(f"{trad}{c}", forms=[self.row(f"{simp}{c}")]) for c in "甲乙丙丁戊"[:n]] + list(total_extra)
+
+    def test_a_hanzi_without_a_soft_page_takes_the_character_three_words_agree_on(self):
+        by, _ = self.heads([rec("間", pos="character"), *self.words("間", "间", 3)])
+        self.assertEqual((by["间"]["hf"], by["间"]["id"]), (["間"], "间#char"))
+        self.assertNotIn("間", by)
+
+    def test_two_words_are_not_enough(self):
+        by, _ = self.heads([rec("間", pos="character"), *self.words("間", "间", 2)])
+        self.assertIn("間", by)
+        self.assertNotIn("间", by)
+
+    def test_the_character_needs_eighty_percent_of_the_words(self):
+        # 4 of 5 words say 间 (80%): taken; 3 of 5 (60%): not
+        odd = lambda k: [rec(f"間{c}", forms=[self.row(f"闲{c}")]) for c in "子丑"[:k]]
+        by, _ = self.heads([rec("間", pos="character"), *self.words("間", "间", 4), *odd(1)])
+        self.assertIn("间", by)
+        by, _ = self.heads([rec("間", pos="character"), *self.words("間", "间", 3), *odd(2)])
+        self.assertIn("間", by)
+        self.assertNotIn("间", by)
+
+    def test_a_hanzi_that_is_a_page_of_a_multi_character_word_is_left_alone(self):
+        by, _ = self.heads([*self.words("間", "间", 3)])
+        self.assertEqual(sorted(by), ["间甲", "间乙", "间丙"])
+
+    def test_one_to_many_a_traditional_character_with_two_simplified_ones_takes_neither(self):
+        # 髮 and 發 both simplify to 发; and 後 -> 后 only: here 干 comes from 幹 and 乾 and 干
+        words = [rec(f"乾{c}", forms=[self.row(f"干{c}")]) for c in "甲乙丙"]
+        words += [rec(f"乾{c}", forms=[self.row(f"乹{c}")]) for c in "丁戊"]
+        by, _ = self.heads([rec("乾", pos="character"), *words])
+        self.assertIn("乾", by)
+        self.assertNotIn("干", by)
+
+    def test_many_to_one_two_traditional_characters_may_share_a_simplified_one(self):
+        records = [rec("髮", pos="character"), rec("發", pos="character"),
+                   *self.words("髮", "发", 3), *self.words("發", "发", 3)]
+        entries, _ = self.convert(records)
+        heads = sorted(e["h"] for e in entries if len(e["h"]) == 1)
+        self.assertEqual(heads, ["发"])
+        merged = [e for e in entries if e["h"] == "发"][0]
+        self.assertEqual(sorted(merged["hf"]), ["發", "髮"])
+
+
+class HeadwordFormOffTest(_HeadwordFormBase):
+    def test_without_the_key_nothing_changes(self):
+        records = [rec("馬", pos="character"), rec("馬車", forms=[self.row("马车")]), soft_page("马", "馬")]
+        cfg = batch_cfg(scripts=["CJK"], filters={"pos": {"noun": "noun", "character": "char"}})
+        entries, report = dc.convert(cfg, records)
+        self.assertEqual(sorted(e["h"] for e in entries), ["馬", "馬車"])
+        self.assertNotIn("soft_redirect_pages_not_confirmed", report["stats"])
+        self.assertFalse(any("_title" in e for e in entries))
+
+    def test_the_spanish_fixture_output_is_unchanged(self):
+        cfg = dl.load_config("es")
+        self.assertNotIn("headword_form", cfg["filters"])
+        entries, report = dc.convert(cfg, lean())
+        self.assertFalse(any(k.startswith("_") for e in entries for k in e))
+        self.assertFalse([k for k in report["stats"] if k.startswith("soft_redirect")])
