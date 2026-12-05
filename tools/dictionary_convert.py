@@ -658,13 +658,13 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 tr = (e.get("translation") or e.get("english") or "").strip()
                 if e.get("type") not in (None, "example") or not text or not tr:
                     continue
+                cut = False
                 if multi_line:
                     text, tr, why = japanese_example(text, tr)
                     if why:
                         skips.add(why, word)
                         continue
-                    if text != (e.get("text") or "").strip():
-                        skips.add("example text cut to its first line (romaji and English lines dropped)", word)
+                    cut = text != (e.get("text") or "").strip()
                 if len(text) > flt["example_max_chars"] or len(tr) > flt["example_max_chars"] * 1.3:
                     continue
                 if blocker is not None:
@@ -673,6 +673,8 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                         skips.add("example dropped: a blocked word, link or number", word)
                         continue
                 exs.append({"t": text, "tr": tr, "s": "w"})
+                if cut:
+                    skips.add("example text cut to its first line (romaji and English lines dropped)", word)
             if exs:
                 sense["ex"] = exs[:flt["max_examples_per_sense"]]
             syn = word_list(s.get("synonyms"), skips, word)[:5]

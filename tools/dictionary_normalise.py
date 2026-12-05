@@ -54,6 +54,11 @@ def _kana_fold(text: str) -> str:
     return "".join(chr(ord(c) - 0x60) if "\u30a1" <= c <= "\u30f6" else c for c in text)
 
 
+def _all_kana(text: str) -> bool:
+    return bool(text) and all("\u3041" <= c <= "\u309f" or "\u30a1" <= c <= "\u30fa"
+                              or c in "\u30fc\u30fb" for c in text)
+
+
 def _ipa_text(s: str) -> bool:
     return bool(s) and all(IPA_OK.fullmatch(c) for c in s)
 
@@ -91,6 +96,10 @@ class Engines:
         out: dict = {}
         if self.transcribe is None:
             return out, "no ipa engine configured"
+        if self.reading_source and not reading and not _all_kana(word):
+            # No source reading and a headword with Latin letters, digits or Han:
+            # transcribing it would give a wrong IPA (Tシャツ, 3Dプリンター).
+            return out, "no source reading and the headword is not kana"
         try:
             if reading:
                 t = self.transcribe(reading, self.lang)

@@ -2471,5 +2471,30 @@ class GlossSymbolResidueTest(unittest.TestCase):
             self.assertEqual(dc.strip_gloss_residue(gloss), want)
 
 
+class JapaneseNoReadingNoIpaTest(unittest.TestCase):
+    def test_a_non_kana_headword_with_no_source_reading_ships_no_ipa(self):
+        cfg = batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"],
+                        engines={"reading_source": "head_template", "reading": True, "ipa": "transcribe"},
+                        search={"strip_marks": False})
+        entries = [{"id": f"{w}#noun", "h": w, "p": "noun", "s": [{"g": "x"}]} for w in ("Tシャツ", "3Dプリンター", "猫", "ねこ")]
+        out, report = dn.normalise(cfg, entries)
+        by = {e["h"]: e for e in out}
+        for w in ("Tシャツ", "3Dプリンター", "猫"):
+            self.assertNotIn("ipa", by[w])
+        self.assertIn("ipa", by["ねこ"])
+        self.assertEqual(report["stats"]["without ipa"], 3)
+
+    def test_the_cut_counter_counts_only_kept_examples(self):
+        cfg = batch_cfg(language="ja", scripts=["CJK", "HIRAGANA", "KATAKANA"],
+                        engines={"reading_source": "head_template"}, search={"strip_marks": False})
+        r = rec("できる", "verb")
+        r["senses"][0]["examples"] = [{"text": "できる\nroma", "translation": "x"}]
+        r["senses"][0]["examples"][0]["text"] = "できる\nroma" + "あ" * 0
+        cfg["filters"]["example_max_chars"] = 2
+        _, report = dc.convert(cfg, [r])
+        self.assertNotIn("example text cut to its first line (romaji and English lines dropped)",
+                         json.dumps(report, ensure_ascii=False))
+
+
 if __name__ == "__main__":
     unittest.main()
