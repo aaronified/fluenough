@@ -5,6 +5,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/shell_tab.dart';
 import 'package:fluenough/core/dictionary/dictionary_entry.dart';
 import 'package:fluenough/core/dictionary/headword_group.dart';
@@ -34,9 +35,8 @@ DictionaryEntry _entry(int number, String headword, [String? gloss]) =>
     );
 
 PackManifest _manifestWithJump(List<Map<String, Object?>> jump) {
-  final json =
-      jsonDecode(File('$dictionaryFixtures/es/manifest.json').readAsStringSync())
-          as Map<String, Object?>;
+  final text = File('$dictionaryFixtures/es/manifest.json').readAsStringSync();
+  final json = jsonDecode(text) as Map<String, Object?>;
   json['jump'] = jump;
   return PackManifest.parse(jsonEncode(json));
 }
@@ -85,7 +85,8 @@ void main() {
     });
 
     test('is null for an entry that cannot be read', () async {
-      expect(await headwordGroup(0, 1, loader(<DictionaryEntry?>[null])), isNull);
+      final none = loader(<DictionaryEntry?>[null]);
+      expect(await headwordGroup(0, 1, none), isNull);
     });
   });
 
@@ -136,9 +137,8 @@ void main() {
     }
   });
 
-  testWidgets('a word only inside phrases says "In decks · New", not a level', (
-    tester,
-  ) async {
+  testWidgets('a word only inside phrases says "In decks · New", not a '
+      'level', (tester) async {
     usePhone(tester, textScale: 1.4);
     Widget card({required bool onlyInside}) => WordCard(
       entries: <DictionaryEntry>[_entry(0, 'casa')],
