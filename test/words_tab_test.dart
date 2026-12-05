@@ -230,6 +230,17 @@ ${[for (final (i, t) in sentences.indexed) '  - { id: es-en-kids-${(i + 3).toStr
     final line = find.byWidgetPredicate(
       (w) => w is Text && (w.data ?? '').startsWith('Course: '),
     );
+    // The summary card is tall at 1.4x: the line sits below the fold.
+    await tester.scrollUntilVisible(
+      onWords(line),
+      200,
+      scrollable: find
+          .descendant(
+            of: onWords(find.byType(CustomScrollView)),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
     expect(onWords(line), findsOneWidget);
     expect(
       (tester.widget(onWords(line)) as Text).data,
