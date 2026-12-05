@@ -278,6 +278,8 @@ class AppState extends ChangeNotifier {
       summary: homeWidgetSummary,
       texts: () => homeWidgetTextsFor(PlatformDispatcher.instance.locale),
       clock: now,
+      // The medium widget's Start button opens Today, as a reminder does.
+      onStart: () => unawaited(reminderOpened()),
       log: (message) => this.log.warning(message),
     );
     // What is pending follows progress, settings and this state's own
@@ -350,7 +352,39 @@ class AppState extends ChangeNotifier {
       dueNext: due[1],
       streak: progress.streakAt(at),
       practisedToday: progress.practisedOn(at),
+      languages: _homeWidgetLanguages(at),
     );
+  }
+
+  /// Each language the profile learns with its cards due today and by the end
+  /// of tomorrow, for the medium home-screen widget. Counted from the log
+  /// alone, as [hasDueInLog] and [dueForecast] count, so no language is
+  /// loaded for it, and a language with no card due is left out.
+  List<HomeWidgetLanguageDue> _homeWidgetLanguages(DateTime at) {
+    final modes = _modes(ignorePauses: true);
+    final leeches = progress.leechEffects;
+    final profile = currentProfile;
+    final result = <HomeWidgetLanguageDue>[];
+    for (final language in languages) {
+      if (!profile.learns(language.code)) continue;
+      final due = progress.dueByDay(
+        at,
+        days: 2,
+        counts: (key) =>
+            languageOfId(key.cardId) == language.code &&
+            modes.contains(key.mode) &&
+            !leeches.isSetAside(key),
+      );
+      if (due[1] <= 0) continue;
+      result.add(
+        HomeWidgetLanguageDue(
+          name: language.name,
+          dueToday: due[0],
+          dueNext: due[1],
+        ),
+      );
+    }
+    return result;
   }
 
   /// The daily reminder (#90): its permission, its plan and the

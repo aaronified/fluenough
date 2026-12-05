@@ -10,12 +10,17 @@ const HomeWidgetTexts _texts = HomeWidgetTexts(
   allDone: 'All done for today',
   streak: _streak,
   open: 'Open the app to update',
+  languageDue: _languageDue,
+  start: 'Start',
 );
+
+String _languageDue(String language, int count) => '$language: $count due';
 
 String _due(int count) => '$count due';
 String _streak(int days) => '$days day streak';
 
 HomeWidgetSummary _summary({
+  List<HomeWidgetLanguageDue> languages = const <HomeWidgetLanguageDue>[],
   int dueToday = 12,
   int dueNext = 15,
   int streak = 9,
@@ -27,6 +32,7 @@ HomeWidgetSummary _summary({
   dueNext: dueNext,
   streak: streak,
   practisedToday: practisedToday,
+  languages: languages,
 );
 
 void main() {
@@ -41,6 +47,10 @@ void main() {
         HomeWidgetKeys.streakToday: '9 day streak',
         HomeWidgetKeys.streakNext: '9 day streak',
         HomeWidgetKeys.open: 'Open the app to update',
+        HomeWidgetKeys.languagesToday: '',
+        HomeWidgetKeys.languagesNext: '',
+        HomeWidgetKeys.allDone: 'All done for today',
+        HomeWidgetKeys.start: 'Start',
       });
     });
 
@@ -90,6 +100,74 @@ void main() {
       expect(
         HomeWidgetSummary.refreshTimes(DateTime(2026, 12, 31, 23, 59)),
         <DateTime>[DateTime(2027, 1, 1, 0, 1), DateTime(2027, 1, 2, 0, 1)],
+      );
+    });
+  });
+
+  group('the medium widget', () {
+    HomeWidgetLanguageDue due(String name, int today, int next) =>
+        HomeWidgetLanguageDue(name: name, dueToday: today, dueNext: next);
+
+    test('lists the three languages with most due, most first', () {
+      final data = _summary(
+        languages: <HomeWidgetLanguageDue>[
+          due('Bengali', 4, 9),
+          due('Telugu', 12, 15),
+          due('Spanish', 7, 7),
+          due('French', 1, 30),
+        ],
+      ).toData(_texts);
+      expect(
+        data[HomeWidgetKeys.languagesToday],
+        'Telugu: 12 due\nSpanish: 7 due\nBengali: 4 due',
+      );
+      expect(
+        data[HomeWidgetKeys.languagesNext],
+        'French: 30 due\nTelugu: 15 due\nBengali: 9 due',
+        reason: 'the next day is ranked by its own counts',
+      );
+    });
+
+    test('breaks a tie by name and leaves out a language with nothing due', () {
+      final data = _summary(
+        languages: <HomeWidgetLanguageDue>[
+          due('Marathi', 5, 5),
+          due('Assamese', 5, 5),
+          due('Hindustani', 0, 2),
+        ],
+      ).toData(_texts);
+      expect(
+        data[HomeWidgetKeys.languagesToday],
+        'Assamese: 5 due\nMarathi: 5 due',
+      );
+      expect(
+        data[HomeWidgetKeys.languagesNext],
+        'Assamese: 5 due\nMarathi: 5 due\nHindustani: 2 due',
+      );
+    });
+
+    test('has no lines when nothing is due, and keeps the all-done words', () {
+      final data = _summary(
+        languages: <HomeWidgetLanguageDue>[due('Telugu', 0, 0)],
+      ).toData(_texts);
+      expect(data[HomeWidgetKeys.languagesToday], '');
+      expect(data[HomeWidgetKeys.allDone], 'All done for today');
+    });
+
+    test('Start opens the app only from its own address', () {
+      expect(
+        HomeWidgetKeys.isStart(Uri.parse(HomeWidgetKeys.startUri)),
+        isTrue,
+      );
+      expect(HomeWidgetKeys.isStart(null), isFalse);
+      expect(HomeWidgetKeys.isStart(Uri.parse('')), isFalse);
+      expect(
+        HomeWidgetKeys.isStart(Uri.parse('fluenough://widget/other')),
+        isFalse,
+      );
+      expect(
+        HomeWidgetKeys.isStart(Uri.parse('https://widget/start')),
+        isFalse,
       );
     });
   });
