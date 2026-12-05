@@ -1,0 +1,223 @@
+# The Serbo-Croatian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:` as false).
+# Tool data only: the app does not read it; it reads the pack the tools build from it.
+#
+# Serbo-Croatian (`hbs`; Wiktionary's code `sh`) is one language on Wiktionary: Standard
+# Croatian, Serbian, Bosnian and Montenegrin share one set of entries, each written twice,
+# a Latin page and a Cyrillic page (measured on the extract, 2026-12-05, 70,466 records:
+# Latin headword 42,513, Cyrillic 27,944, Arabic 6, none 3).
+schema: 1
+language: "hbs"
+name: "Serbo-Croatian"
+# The FIRST script of `hbs` in assets/languages.yaml is `latin` (the second is `cyrillic`).
+# Owner rule 2026-12-04: the headword is in the first script, so the Latin pages are the
+# entries. The Cyrillic page of the same word is never an entry of its own; its spelling
+# comes in through `filters.script_forms` below, the source's own `Cyrillic` form row on the
+# Latin record (never converted by guess). The Wiktionary headword (`word`) is the plain
+# spelling (`knjiga`); the source's prosody marks (rising and falling tones, length: `knjȉga`,
+# `pȋšēm`) appear only on its form rows and are shipped there as the source writes them
+# (searches strip the marks).
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org: the page folder keeps the hyphen, the file name
+    # drops hyphens and spaces (`kaikki.org-dictionary-SerboCroatian.jsonl`). The first
+    # probe (2026-12-04) tried the hyphenated file name and got a 404.
+    dump: "SerboCroatian"
+    url: "https://kaikki.org/dictionary/Serbo-Croatian/kaikki.org-dictionary-SerboCroatian.jsonl"
+    lang_code: "sh"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Serbo-Croatian"
+  # Tatoeba has no `hbs` file (404): it keeps Croatian (`hrv`), Serbian (`srp`) and Bosnian
+  # (`bos`) apart. Serbian has the most sentences (52,116, 22,337 of them in the Latin
+  # script; the Cyrillic ones cannot link to a Latin headword and are never shipped), Croatian
+  # 6,591 (all Latin). Serbian is taken: the Latin-script pages and sentences are one standard
+  # variety each, and the entries are shared by all four standards.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "srp"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept (kaikki's name to the pack's short code). Proper nouns (`name`),
+  # `prefix`, `suffix`, `interfix`, `combining_form`, `character`, `symbol`, `punct` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+  # A sense with any of these tags is dropped (written in lower case: the converter lower-cases
+  # the source's sense tags and compares exactly). The dialect tags are the extract's own
+  # (`Kajkavian`, `Chakavian`, `Torlakian`, `Ikavian`, `dialectal`): words of the non-standard
+  # dialects, not taught. The standard varieties are kept and shown with their tag
+  # (`Ekavian`, `Ijekavian`, `Croatia`, `Serbia`, `Bosnia`, `Montenegro`, `regional`).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "kajkavian",
+                    "chakavian", "torlakian", "ikavian"]
+  # A form row with any of these tags is dropped (matched exactly, as the source spells the
+  # tag). `canonical` is the headword with its marks, `romanization` is the Latin form of a
+  # Cyrillic row. The compound tenses (pluperfect, second future, second conditional) are
+  # periphrastic with a participle and an auxiliary the table gives in full, so they are
+  # dropped; the simple and the first compound tenses keep their single word through
+  # `form_strip`. `error-unrecognized-form` rows (valid forms the table tool could not tag,
+  # such as the present gerund) are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "pluperfect", "future-ii", "conditional-ii",
+                   "Chakavian", "Kajkavian", "Torlakian", "Ikavian", "dialectal"]
+  forms_in_script: true
+  # The Cyrillic spelling of a Latin headword: the record's own row tagged `Cyrillic`. The
+  # mark-bearing spelling (`књи̏га`) is the source's.
+  script_forms:
+    - {tag: "Cyrillic", scripts: ["CYRILLIC"]}
+  # The first compound tenses are `participle + auxiliary` (`písao sam`, `písao bih`) and
+  # `infinitive + clitic` (`písat ću`): the auxiliary is cut and the participle or infinitive
+  # stays. A bare `-` is an empty table cell.
+  form_strip:
+    - "^-$"
+    - " (?:sam|si|je|smo|ste|su|bih|bi|bismo|biste)$"
+    - " ć(?:u|eš|e|emo|ete|ē|e)$"
+    - " (?:ću|ćeš|će|ćemo|ćete)$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in its English
+  # translation (tools/dictionary_lib.py `Blocker`; the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs, obscenities, explicit
+  # violence against persons (rape, suicide, hanging, drowning or poisoning oneself, cutting
+  # the wrists), condoms, the word Tatoeba, e-mail addresses, links, and more than
+  # `max_digits` digits. Whole words after lower-casing and removing the marks, so every list
+  # is written in that folded spelling (č ć š ž are written c c s z; `đ` is NOT decomposed by
+  # NFKD and stays `đ`). `block_patterns` are regular expressions searched in each folded
+  # word, for stems (Serbo-Croatian is heavily inflected and prefixed). Block lists are
+  # written from the stems a speaker would call vulgar or an insult; the examples lost are few.
+  #
+  # Left out on purpose (an ordinary sense and an offensive one, or mild): `drolja` is blocked
+  # but `kuja` and `kucka` (bitch, female dog), `muda` (testicles; unsure, not blocked),
+  # `pusiti` (to smoke; also vulgar), `bludan`, `bludni`
+  # (lewd, also the prodigal son), `crnja`, `crnac`, `lezbijka`, `gej`, `homoseksualac`
+  # (blocked by the stem `seks`), `ustasa`, `cetnik`, `kurva` is blocked but `kuvar`
+  # (cook) is not, `snosaj` is blocked, `nasilje` (violence) is not, `silovit` (forceful)
+  # is not (the rape stems are `silova`), `vjesala` (gallows), `stranac`, `ciganin` is blocked
+  # (a word now felt as derogatory), `govno` and `sranje` are blocked, `glup`, `budala`,
+  # `idiot` and `kreten` (insults, mild) are not.
+  # Examples are Latin-script like the headwords: a Wiktionary example written in Cyrillic
+  # (the extract has about 1,600 under Latin entries) is blocked by the Cyrillic range in
+  # `block_patterns`, so every shipped example is in the script of the headword.
+  max_digits: 4
+  block_words:
+      ["anal", "sex", "sexy", "seks", "seksa", "seksu", "seksom", "seksi",
+       "porno", "pornic", "tatoeba", "kondom", "kondomi", "kondoma", "kondomu",
+       "prezervativ", "prezervativi", "prezervativa", "penis", "penisa", "penisu",
+       "vagina", "vagine", "vaginu", "kurac", "kurca", "kurcu", "kurcem", "kurci",
+       "picka", "pizda", "pizde", "pizdu", "kurva", "kurve", "kurvu", "kurvi", "kurvo",
+       "drolja", "drolje", "peder", "pederi", "pedera", "pederu",
+       "silovanje", "silovanja", "silovanju", "silovatelj", "silovatelja",
+       "samoubojstvo", "samoubojstva", "samoubojstvu", "samoubistvo", "samoubistva",
+       "samoubistvu", "samoubica", "samoubice", "samoubicu", "samoubojica", "samoubojice"]
+  block_patterns:
+      ["^seks(?:$|a$|u$|om$|e$|i$|ov|ual|ist|iz|ep|ij|ic)", "^sex", "^porn", "^erotsk", "^erotik", "^erotsk",
+       "^masturb", "^onani", "^ejakul", "^erekcij", "^orgazm", "^orgazam", "^orgij", "^analn",
+       "^vagin", "^penis", "^kondom", "^prezervativ", "^spolni(?:$|h$|m$|ma$|ja$)",
+       "^snosaj", "^prostitu", "^kurv", "^kurac", "^kurc", "^kurci", "^picka", "^picke", "^picki", "^picku",
+       "^pizd", "^(?:po|u|iz|na|za|pri|s|od|raz|do|pro|o|pre|ras)?jeb(?:a|e|i|u|o|n|l|m)",
+       "^govn", "^govan", "^sranj", "^seronj", "^drka", "^drkan", "^drolj",
+       "^peder", "^pederast", "^pedofil", "^zoofil", "^nekrofil", "^incest", "^kazirod",
+       "^silova", "^silovat", "^silovan", "^cigan", "^cifut", "^siptar", "^balij",
+       "^samoubi", "^samoubic", "^samoubojst", "^samoubojic", "^samoubistv", "^samoozlje",
+       "^samopovr", "^samospal", "^tatoeba", "[\u0400-\u04ff]"]
+  # Regular expressions searched in the whole sentence (folded, single spaces): self-harm
+  # phrases whose words are all ordinary (hang, drown, poison, shoot or burn oneself, cut
+  # the wrists, take one's life, throw oneself under a train, want to die).
+  block_phrases:
+      ['\bobjesi\w* (?:\w+ ){0,2}se\b', '\bobesi\w* (?:\w+ ){0,2}se\b',
+       '\bvjesa\w* (?:\w+ ){0,2}se\b', '\bvesa\w* (?:\w+ ){0,2}se\b',
+       '\butopi\w* (?:\w+ ){0,2}se\b', '\bubi\w* (?:\w+ ){0,2}se\b',
+       '\botrov\w* (?:\w+ ){0,2}se\b', '\bustrijeli\w* (?:\w+ ){0,2}se\b', '\bupuc\w* (?:\w+ ){0,2}se\b',
+       '\bspali\w* (?:\w+ ){0,2}se\b', '\bzapali\w* (?:\w+ ){0,2}se\b',
+       '\b(?:prereza|presijec|presjec|prerez)\w* (?:\w+ ){0,3}(?:vene|zglob\w*|zile|grl\w*)',
+       '\bpuca\w* (?:\w+ ){0,2}(?:sebi|se) u (?:glav|slijepo|uste)\w*',
+       '\boduz\w* (?:\w+ ){0,2}(?:sebi|si) (?:\w+ ){0,2}zivot\w*',
+       '\bsebi (?:\w+ ){0,3}zivot\w* (?:\w+ ){0,2}oduz\w*',
+       '\bokonca\w* (?:\w+ ){0,2}(?:sebi|si) (?:\w+ ){0,2}zivot\w*',
+       '\bskoci\w* (?:\w+ ){0,3}(?:pod|ispred) (?:vlak|voz|auto)\w*',
+       '\bne zeli\w* (?:vise )?ziv\w*', '\bzelim umr\w*']
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["hr", "rs", "ba", "me", "eu"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No pronunciation is shipped: tools/transcribe.py has no Serbo-Croatian engine. The Latin headword is its
+# own reading.
+engines:
+  reading: false
+  variety: "No pronunciation is shipped: the app has no Serbo-Croatian engine (Wiktionary's pitch accent is on the form rows only)"
+checks:
+  - {query: "knjiga", id: "knjiga#noun", via: "h"}
+  - {query: "Knjiga", id: "knjiga#noun", via: "h"}
+  - {query: "čokolada", id: "čokolada#noun", via: "h"}
+  - {query: "cokolada", id: "čokolada#noun", via: "h"}
+  - {query: "књига", id: "knjiga#noun", via: "h"}
+  - {query: "đak", id: "đak#noun", via: "h"}
+  - {query: "djak", id: "đak#noun", via: "h"}
+  - {query: "dobar dan", id: "dobar dan#phrase", via: "h"}
+  - {query: "knjizi", id: "knjiga#noun", via: "f"}
+  - {query: "pisem", id: "pisati#verb", via: "f"}
+  - {query: "house", id: "kuća#noun", via: "g"}
+  - {query: "chocolate", id: "čokolada#noun", via: "g"}
+collation:
+  # The Latin alphabet of Serbo-Croatian in order (č ć after c, đ after d, š after s, ž
+  # after z; the digraphs dž lj nj sort as two letters here); q w x y are loanword letters
+  # placed in the Latin order.
+  alphabet: ["a", "b", "c", "č", "ć", "d", "đ", "e", "f", "g", "h", "i", "j", "k",
+             "l", "m", "n", "o", "p", "q", "r", "s", "š", "t", "u", "v", "w", "x",
+             "y", "z", "ž"]
+search:
+  # NFKD, marks removed, lower case: `knjiga`, `cokolada` find `čokolada`; `đ` is not
+  # decomposed by NFKD, so it is folded to `dj` (the way it is typed) by `fold_map`.
+  strip_marks: true
+  lowercase: true
+  fold_map: {"đ": "dj"}
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
