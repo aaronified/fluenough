@@ -1,8 +1,17 @@
 # Dictionary: Gujarati (`gu`)
 
-Source of truth: this wiki page. Build notes of the Gujarati dictionary pack, built 2026-12-04 with the existing pipeline (`python3 tools/dictionary_run.py gu`), config only ([tools/dictionary_langs/gu.yaml](https://github.com/aaronified/fluenough/blob/dict/gu-config/tools/dictionary_langs/gu.yaml), branch `dict/gu-config`; pack on branch `dict/gu-pack`, no pull request opened yet). Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
+Source of truth: this wiki page. Build notes of the Gujarati dictionary pack, first built 2026-12-04 and rebuilt 2026-12-05 with main's current tools (`python3 tools/dictionary_run.py gu`), config only ([tools/dictionary_langs/gu.yaml](https://github.com/aaronified/fluenough/blob/dict/gu-config2/tools/dictionary_langs/gu.yaml), branch `dict/gu-config2`, the same file as `dict/gu-config`; pack on branch `dict/gu-pack2`, no pull request opened yet; the earlier build is on `dict/gu-pack`). Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
 
 **Status: Sourced: Wiktionary / Tatoeba.** No native review (owner, 2026-12-04: the pack is Wiktionary with Tatoeba content and needs no check).
+
+## Rebuild of 2026-12-05 (tool PRs #1925 and #1931)
+
+Rebuilt from the unchanged config with the current tools (wikitext gloss cleaning, redirect rows through `drop_form_tags`, `error-` rules, block lists applied at build time, the 8-step key fold). No config change: the new tool features did not apply.
+
+* Forms rows 19,004 to 18,965 and index keys 14,438 to 14,400: 49 forms made of a combining mark after a space (`ઇતિહાસ ો`, a notation fragment) are now dropped and counted. The 3,795 form rows the source marked with an `error-` tag (`સારા`, `સારી`, `લાંબા`: adjective-table rows the extractor could not read) were already dropped by the config's drop tags; the report now counts them. Entries (5,990), glosses and examples are unchanged (90 Tatoeba sentences on 65 entries).
+* New skip reasons, both counted in the convert report: "form dropped: the source marked it with an error- tag" (3,795), "form dropped: a combining mark after a space (notation fragment)" (49), "sense tag removed: an error- tag" (2: `સત શ્રી અકાલ`, `error-unknown-tag`). No "gloss holds unparsed markup" and no redirect rows dropped: the Gujarati glosses carry no wiki markup.
+* "form not kept: its base word is not an entry": 34, as before. `filters.target_fold: "marks"` would not help: Gujarati marks are letters, and the targets that stay unresolved (`તારો -> તારું`, `ઉજવણી -> ઉજમણું`) are not spelled differently from an entry only by marks (`નીચે -> નીચ` would wrongly meet `નીચું`). Not adopted.
+* `--audit-blocklist` on the new pack: 0 examples hit the block lists. Pack 635,706 to 635,154 bytes, largest file 83,846; all 8 test searches pass.
 
 ## Script taken and why
 
@@ -13,12 +22,12 @@ GUJARATI script only (`scripts: ["GUJARATI"]`), the first and only script of the
 | | |
 |---|---|
 | Entries | 5,990 |
-| Forms rows | 19,004 |
-| Index keys | 14,438 |
+| Forms rows | 18,965 (was 19,004) |
+| Index keys | 14,400 (was 14,438) |
 | Gloss words | 7,056 |
 | IPA coverage | 5,990 of 5,990 entries (100%), narrow `[ ]` form on 5,990 (100%) |
 | Examples | 90 Tatoeba sentences on 65 entries; 396 entries with any example (Wiktionary's own examples on 382 senses) |
-| Pack size | 635,706 bytes (0.61 MiB), every file gzip, 11 files, largest 83,889 bytes |
+| Pack size | 635,154 bytes (0.61 MiB; was 635,706), every file gzip, 11 files, largest 83,846 bytes |
 | Version | 2026-12-04, Wiktionary extract from kaikki.org `Gujarati`, Tatoeba `guj` with English translations |
 
 ## IPA
@@ -29,20 +38,23 @@ All IPA and narrow forms come from `tools/transcribe.py` and `decks/gu/gu-phonet
 
 | Reason | Count | Examples |
 |---|---|---|
-| form dropped: not in the language's script | 10627 | gujrātī, gujrātī, vikṣanrī, phrā̃sīsī, urdū |
-| record dropped: no usable sense | 134 | ઉર્દૂ, ઉદકજન, આસંદી, ઉદજન, કહવા |
-| sense dropped: tagged rare | 86 | ઉર્દૂ, ઉર્દૂ, ઉર્દૂ, ખૂન, સલામ |
-| record dropped: headword not in the language's script | 60 | ૧, لسان, ૨, ૩, ૪ |
-| sense dropped: tagged obsolete | 51 | ગરીબ, સ્ત્રીચિન્હ, માથેમીંડું, હક, હકતાલા |
-| form not kept: its base word is not an entry | 34 | તારો -> તારું, ઉજવણી -> ઉજમણું, દાંત -> હાથીદાંત, કાલ -> કાળ, નીચે -> નીચ |
-| sense dropped: tagged derogatory | 24 | રાજ ચાલાવવું, ઓથાર, ચાટલું, બિલાડો, ઘરડાંઘર |
-| sense dropped: tagged archaic | 11 | કોળી, કોળી, કોળી, લકડકોટ, ચાહા |
-| sense dropped: tagged misspelling | 9 | ઉદકજન, પરણાવું, ઉપર, સિલેટી, સિલોટી |
-| sense dropped: tagged nonstandard | 7 | ગિરજા, પારપત્ર, મોટાપા, બરામદા, હવાઈ જહાજ |
-| sense dropped: tagged vulgar | 7 | ગાંડ આંગળી કરવું, ગાંડ આંગળી કરવું, હગવું, ચોદવું, બાયલો |
-| sense dropped: tagged offensive | 5 | કાળું, ધોબી, અછૂત, મારવાડી, વાઘરી |
+| form dropped: not in the language's script | 10031 | gujrātī, gujrātī, vikṣanrī, phrā̃sīsī |
+| form dropped: the source marked it with an error- tag | 3795 | સારા, સારા, સારી, લાંબા |
+| record dropped: no usable sense | 134 | ઉર્દૂ, ઉદકજન, આસંદી, ઉદજન |
+| sense dropped: tagged rare | 86 | ઉર્દૂ, ઉર્દૂ, ઉર્દૂ, ખૂન |
+| record dropped: headword not in the language's script | 60 | ૧, لسان, ૨, ૩ |
+| sense dropped: tagged obsolete | 51 | ગરીબ, સ્ત્રીચિન્હ, માથેમીંડું, હક |
+| form dropped: a combining mark after a space (notation fragment) | 49 | ઇતિહાસ ો, રંગસૂત્ર ો, ઉમેરણ ો, ઉંદર ો |
+| form not kept: its base word is not an entry | 34 | તારો -> તારું, ઉજવણી -> ઉજમણું, દાંત -> હાથીદાંત, કાલ -> કાળ |
+| sense dropped: tagged derogatory | 24 | રાજ ચાલાવવું, ઓથાર, ચાટલું, બિલાડો |
+| sense dropped: tagged archaic | 11 | કોળી, કોળી, કોળી, લકડકોટ |
+| sense dropped: tagged misspelling | 9 | ઉદકજન, પરણાવું, ઉપર, સિલેટી |
+| sense dropped: tagged nonstandard | 7 | ગિરજા, પારપત્ર, મોટાપા, બરામદા |
+| sense dropped: tagged vulgar | 7 | ગાંડ આંગળી કરવું, ગાંડ આંગળી કરવું, હગવું, ચોદવું |
+| sense dropped: tagged offensive | 5 | કાળું, ધોબી, અછૂત, મારવાડી |
 | sense dropped: tagged slur | 4 | મારવાડી, કાફર, બાંડિયો, કાળિયો |
 | sense dropped: tagged pronunciation-spelling | 3 | બેન, ગીનાન, પ્રાથના |
+| sense tag removed: an error- tag | 2 | સત શ્રી અકાલ: error-unknown-tag, સત શ્રી અકાલ: error-unknown-tag |
 | sense dropped: no gloss | 2 | તમાલ, પારિજાતક |
 | sense dropped: tagged pejorative | 1 | બામણ |
 
@@ -62,6 +74,7 @@ NFC alphabet in `collation.alphabet`, vowels then anusvara/visarga then consonan
 
 ## Odd things found
 
-* Some noun entries carry a form row from the source that is another word (`માતા` lists `પિતા` as a masculine form): sourced, not corrected.\n* Several block-list words are ordinary words the source tags derogatory in their only sense (`ઘરડાંઘર`, `કોળી`): they only lose their Tatoeba examples.
+* Some noun entries carry a form row from the source that is another word (`માતા` lists `પિતા` as a masculine form): sourced, not corrected.
+* Several block-list words are ordinary words the source tags derogatory in their only sense (`ઘરડાંઘર`, `કોળી`): they only lose their Tatoeba examples.
 
 See also: [Dictionary-Queue](Dictionary-Queue) · [Plan-Dictionary](Plan-Dictionary) · [Dictionary-Pack-Format](Dictionary-Pack-Format).

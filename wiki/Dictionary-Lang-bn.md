@@ -1,12 +1,21 @@
 # Dictionary: Bengali (`bn`)
 
-Source of truth: this wiki page. Build notes of the Bengali dictionary pack. First built 2026-12-03 as the proof run of the pipeline ([Dictionary-New-Language](Dictionary-New-Language)); rebuilt 2026-12-04 with a tighter example filter, config only ([tools/dictionary_langs/bn.yaml](https://github.com/aaronified/fluenough/blob/dict/bn-config/tools/dictionary_langs/bn.yaml), branch `dict/bn-config`; pack on branch `dict/bn-pack`, no pull request opened yet). Rules: [Plan-Dictionary](Plan-Dictionary), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
+Source of truth: this wiki page. Build notes of the Bengali dictionary pack. First built 2026-12-03 as the proof run of the pipeline ([Dictionary-New-Language](Dictionary-New-Language)); rebuilt 2026-12-04 with a tighter example filter, config only, and again 2026-12-05 with main's current tools ([tools/dictionary_langs/bn.yaml](https://github.com/aaronified/fluenough/blob/dict/bn-config2/tools/dictionary_langs/bn.yaml), branch `dict/bn-config2`: main's `bn.yaml` plus the 2026-12-04 changes of `dict/bn-config`; pack on branch `dict/bn-pack2`, no pull request opened yet; the 2026-12-04 build is on `dict/bn-pack`). Rules: [Plan-Dictionary](Plan-Dictionary), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
 
 **Status: Sourced: Wiktionary / Tatoeba.** No native review (owner, 2026-12-04: the pack is Wiktionary with Tatoeba content and needs no check).
 
 ## Script taken and why
 
 BENGALI script (`scripts: ["BENGALI"]`), the first and only script of the `bn` entry in `assets/languages.yaml`. `filters.forms_in_script: true` drops a form with a letter outside Bengali script. `engines.reading: false` (orchestrator decision, 2026-12-04, from the owner's order that reading fields are in the own script only): the pack has no Latin reading `rd`, so there is no romanised search key. The IPA and the narrow `[ ]` form (from the app's engines) are kept. The test searches that used the Latin reading (`bhāt`, `bhat`) were replaced by form searches (`রাস্তার`, `রাস্তায়` to `রাস্তা`).
+
+## Rebuild of 2026-12-05 (tool PRs #1925 and #1931)
+
+Rebuilt with the current tools (wikitext gloss cleaning, redirect rows through `drop_form_tags`, `error-` rules, block lists applied at build time, the 8-step key fold). The config is main's `bn.yaml` with the changes below of the 2026-12-04 build (`engines.reading: false`, the block list, gloss match, extra drop form tags, form checks); no further change.
+
+* Entries 8,566 (unchanged), forms 58,655 to 58,405, index keys 54,320 to 54,073, Tatoeba examples 2,470 to 2,468 on 1,180 entries (was 1,176), entries with any example 2,459 to 2,455, pack 1,460,857 to 1,460,439 bytes, 15 files, largest 168,625. The fewer forms follow the new "combining mark after a space" rule (255 notation fragments such as `মুখ ে`, `শিশ্ন ে`, now dropped and counted). Redirect rows now go through `drop_form_tags` too: 25 `pronunciation-spelling` and 2 `hypercorrect` redirects (`কেও -> কেউ`, `গরু -> গোরু`) are dropped and counted.
+* New skip reasons: "form dropped: a combining mark after a space (notation fragment)" (255), "form not kept: its sense is tagged pronunciation-spelling / hypercorrect" (25 and 2), "sense tag removed: an error- tag" (14: `আজি: error-unknown-tag`, `কালি: error-unknown-tag`), "example dropped: a blocked word, link or number" (16, Wiktionary's own examples, such as `ডিলডো`, `কন্ডম`, `হাত মারা`). No "gloss holds unparsed markup".
+* "form not kept: its base word is not an entry": 54, as before; no `target_fold` needed.
+* `--audit-blocklist` on the new pack: 0 examples hit the block lists. All 7 test searches pass.
 
 ## What changed on 2026-12-04
 
@@ -20,12 +29,12 @@ BENGALI script (`scripts: ["BENGALI"]`), the first and only script of the `bn` e
 | | before (decks-live, 2026-10-30 extract) | after |
 |---|---|---|
 | Entries | 8,566 | 8,566 |
-| Forms rows | 58,672 | 58,655 |
-| Index keys | 68,731 | 54,320 |
+| Forms rows | 58,672 | 58,655 (2026-12-05: 58,405) |
+| Index keys | 68,731 | 54,320 (2026-12-05: 54,073) |
 | Gloss words | 9,864 | 9,864 |
 | IPA coverage | 100% | 8,566 of 8,566 (100%), narrow `[ ]` on all; no reading field |
-| Tatoeba examples | 3,796 on 1,698 entries | 2,470 on 1,176 entries (2,459 entries with any example) |
-| Pack size | 1,664,914 bytes | 1,460,857 bytes (1.39 MiB), 15 files, largest 168,935 bytes |
+| Tatoeba examples | 3,796 on 1,698 entries | 2,470 on 1,176 entries (2,459 entries with any example); 2026-12-05: 2,468 on 1,180 (2,455 with any example) |
+| Pack size | 1,664,914 bytes | 1,460,857 bytes (1.39 MiB), 15 files, largest 168,935 bytes; 2026-12-05 rebuild: 1,460,439 bytes, largest 168,625 |
 
 ## Example precision, before and after
 
@@ -40,20 +49,24 @@ A sample of 40 is a spot check, not a measure: wrong links remain possible where
 
 | Reason | Count | Examples |
 |---|---|---|
-| form dropped: not in the language's script | 16978 | baṅla, bhalōbaśa, no-table-tags |
-| record dropped: no usable sense | 161 | দুগ্ধ, আর্দ্র, পুটকি |
-| sense dropped: tagged rare | 68 | সে, দুধ, দুগ্ধ |
-| sense dropped: tagged derogatory | 56 | বাঁদর, গোরু, কুত্তা |
-| form not kept: its base word is not an entry | 54 | নয় -> নহে, মই -> মুই |
-| sense dropped: tagged obsolete | 45 | কেন, বাঙালি |
-| sense dropped: tagged archaic | 40 | আমি, তুমি, তুই |
-| sense dropped: tagged vulgar | 34 | ধন, পুটকি |
-| example dropped: a blocked word, link or number | 13 | ডিলডো, হাত মারা, বাল |
-| sense dropped: tagged misspelling | 5 | কিভাবে, অগ্রনী |
-| sense dropped: no gloss | 4 | কুলাঙ্গার, আসিব |
-| sense dropped: tagged nonstandard | 3 | মিনিড |
+| form dropped: not in the language's script | 16978 | baṅla, bhalōbaśa, no-table-tags, bn-conj-cac-cec |
+| form dropped: a combining mark after a space (notation fragment) | 255 | মুখ ে, জন্মদিন ে, ছাত্র ী, শিশ্ন ে |
+| record dropped: no usable sense | 161 | দুগ্ধ, আর্দ্র, পুটকি, পুটকিচুদা |
+| sense dropped: tagged rare | 68 | সে, দুধ, দুধ, দুগ্ধ |
+| sense dropped: tagged derogatory | 56 | বাঁদর, গোরু, কুত্তা, শয়তান |
+| form not kept: its base word is not an entry | 54 | নয় -> নহে, খ্রিস্ট ধর্ম -> খ্রিস্টধর্ম, মই -> মুই, মোক -> মুই |
+| sense dropped: tagged obsolete | 45 | কেন, বাঙালি, বাঙালি, মূত্রনালী |
+| sense dropped: tagged archaic | 40 | আমি, তুমি, তুই, পহু |
+| sense dropped: tagged vulgar | 34 | ধন, পুটকি, পুটকিচুদা, পুটকিচুদা |
+| form not kept: its sense is tagged pronunciation-spelling (filters.drop_form_tags) | 25 | কেও -> কেউ, ঠ্যাং -> ঠেং, খীর -> ক্ষীর, পায়েস -> পায়স |
+| example dropped: a blocked word, link or number | 16 | ডিলডো, কন্ডম, হাত মারা, মাল ফেলা |
+| sense tag removed: an error- tag | 14 | আজি: error-unknown-tag, কালি: error-unknown-tag, কালি: error-unknown-tag, বাহির: error-unknown-tag |
+| sense dropped: tagged misspelling | 5 | কিভাবে, অন্ডকোষ, অগ্রনী, অগ্রনী |
+| sense dropped: no gloss | 4 | কুলাঙ্গার, আসিব, রাহাত, নগদ |
+| sense dropped: tagged nonstandard | 3 | মিনিড, মিথ্যুক, মিথ্যুক |
 | record dropped: headword not in the language's script | 2 | ॐ, SN |
-| sense dropped: tagged offensive | 2 | কালা |
+| sense dropped: tagged offensive | 2 | কালা, গলাত দাও দেওয়া |
+| form not kept: its sense is tagged hypercorrect (filters.drop_form_tags) | 2 | গরু -> গোরু, মতি -> মোতি |
 | sense dropped: tagged proscribed | 1 | ইতিমধ্যে |
 
 ## Limits and odd things
