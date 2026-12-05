@@ -1,10 +1,33 @@
 # Dictionary: Japanese (`ja`)
 
-Source of truth: this wiki page. Build notes of the Japanese dictionary pack, first built 2026-12-04 and **rebuilt 2026-12-05** with main's current tools (`python3 tools/dictionary_run.py ja`), config only ([tools/dictionary_langs/ja.yaml](https://github.com/aaronified/fluenough/blob/dict/ja-config3/tools/dictionary_langs/ja.yaml), branch `dict/ja-config3`; pack on branch `dict/ja-pack3`, no pull request opened yet; the earlier build is on `dict/ja-config` and `dict/ja-pack`). Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
+Source of truth: this wiki page. Build notes of the Japanese dictionary pack, first built 2026-12-04 and **rebuilt twice on 2026-12-05** with main's tools (`python3 tools/dictionary_run.py ja`): the second rebuild uses the merged tool fixes #1940 and #1944. Config only: [tools/dictionary_langs/ja.yaml](https://github.com/aaronified/fluenough/blob/dict/batch5-config/tools/dictionary_langs/ja.yaml), branch `dict/batch5-config` (the config of `dict/ja-config4` plus three checks for the mixed headwords); pack on branch `dict/batch5-pack` (with Chinese; no pull request opened yet). Earlier builds: `dict/ja-config3` and `dict/ja-pack3`, `dict/ja-config` and `dict/ja-pack`. Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
 
-**Status: Sourced: Wiktionary.** No native review (owner, 2026-12-04: the pack is Wiktionary content and needs no check). **No Tatoeba**: a Japanese sentence has no spaces, so its words cannot be linked to entries (see Examples); the only examples are Wiktionary's own. The reading field, the IPA of kanji words and the kana search, which the first build lacked, are now in.
+**Status: Sourced: Wiktionary.** No native review (owner, 2026-12-04: the pack is Wiktionary content and needs no check). **No Tatoeba**: a Japanese sentence has no spaces, so its words cannot be linked to entries (see Examples); the only examples are Wiktionary's own. The reading field, the IPA of kanji words and the kana search are in.
 
-## Rebuild of 2026-12-05 (tool PRs #1925 and #1931)
+## Rebuild with tool fixes #1940 and #1944 (2026-12-05)
+
+What changed against the first rebuild (tool PRs #1925 and #1931, below):
+
+* **Full reading from the ruby.** A headword that mixes kanji and kana (お世話をする, 除夜の鐘, 1ミリ, アッシー君, コーリャン酒) used to get a reading cut to its kana-only part (`おせわをする` was `をする`). The reading is now the full one, from the ruby of the headword's own form row, and a ruby pair must cover the headword's own kana, in order, or the reading is not used. Checked on the whole pack: 11,163 mixed headwords, 11,076 with a reading (87 have none in the source), **0** whose own kana are missing from `rd` (katakana read as hiragana; は, へ, を, ヶ, ヴ and ー allowed to differ). アッシー君 `あっしいくん`, コーリャン酒 `こうりゃんしゅ`, 除夜の鐘 `じょやのかね`, お世話をする `おせわをする`, 1ミリ `いちミリ`; the three last are config checks that find the entry by its full kana reading.
+* **No IPA without a reading** for a kanji headword, so no IPA is made from a cut reading: 0 kanji headwords with IPA and no `rd`.
+* **Examples.** The translation is cut at a newline (the romaji and English lines Wiktionary adds): 15 examples cut to their first line, 13 dropped for a newline in the translation, 5 dropped for no Japanese text on the first line. In the pack none holds a newline or lacks Japanese.
+* **Redundant `rd` removed**: a reading equal to the headword in kana is not stored.
+
+| | First rebuild | This rebuild |
+|---|---|---|
+| Entries | 75,719 | 75,719 |
+| Reading `rd` | 56,277 (74.3%) | 55,459 (73.2%): 55,421 of 55,626 headwords with a Han character (99.6%), 38 kana-only headwords whose reading differs |
+| IPA and narrow form | 75,557 (99.79%) | 75,506 (99.72%); 213 without |
+| Mixed headwords with a cut reading | many | 0 |
+| Examples | 11,651 | 11,644 on 8,177 entries |
+| Index keys | 561,357 | 562,269 |
+| Pack size | 11,144,858 bytes | 11,167,681 bytes (11.0 MB gzipped as a tar), 95 files |
+| Jump letters | 153 | 152 and `#`, none dead |
+| Test searches | 14 | 17, all pass |
+
+`--audit-blocklist`: 0 examples hit the block lists. Known limits: a homograph has one reading (the first the source gives, so 日本語 is `にほんご`, not `にっぽんご`); no Tatoeba; Wiktionary examples only; no pitch accent; the 213 entries without IPA are the ones the engine cannot read or that have no reading.
+
+## First rebuild of 2026-12-05 (tool PRs #1925 and #1931)
 
 The tool changes the first build asked for are merged, so the pack is rebuilt from the same config with three new keys: `engines.reading_source: "head_template"`, `engines.reading: true` and `search.kana_fold: true`.
 
@@ -36,26 +59,26 @@ Measured on the extract: **5,190 distinct headwords (5,665 records) would have b
 |---|---|
 | Entries | 75,719 (noun 55,803, verb 12,239, adj 3,646, adv 1,718, phrase 691, intj 507, pron 225, proverb 206, counter `clf` 184, particle 144, num 133, conj 133, adnominal `det` 89, postp 1) |
 | Forms rows | 600,679 on 43,387 entries (57.3%) |
-| Index keys | 561,357 |
+| Index keys | 562,269 |
 | Gloss words | 39,270 |
-| Reading (`rd`, kana) | 56,277 entries; every headword with a Han character has one except 156 (see Reading) |
-| IPA coverage | 75,557 entries (99.79%), narrow `[ ]` form on all of them; the 162 left are the engine's `CannotRead` |
-| Examples | Wiktionary's own sense examples only: 10,276 senses on 8,521 entries (11.3%), 11,651 examples; Tatoeba none |
-| Pack size | 11,144,858 bytes (10.6 MiB), every file gzip, 95 files, largest 728,539 bytes (the gloss index) |
+| Reading (`rd`, kana) | 55,459 entries; every headword with a Han character has one except 205 (see Reading) |
+| IPA coverage | 75,506 entries (99.72%), narrow `[ ]` form on all of them; the 213 left are the engine's `CannotRead` or have no reading |
+| Examples | Wiktionary's own sense examples only: 11,644 examples on 8,177 entries (10.8%); Tatoeba none |
+| Pack size | 11,167,681 bytes (10.6 MiB), every file gzip, 95 files, largest 728,539 bytes (the gloss index) |
 | Version | Wiktionary extract of kaikki.org `Japanese` (200,030 lines, 86,156 kept for part of speech and language), dated 2026-10-30 |
-| Time | fetch 24.7 s, convert 17.5 s, normalise 6.4 s, validate 2.5 s, build 14.7 s, validate pack 6.3 s; peak memory 705 MB (build) |
+| Time | fetch 24.6 s, convert 19.0 s, normalise 6.8 s, validate 2.8 s, build 16.8 s, validate pack 7.8 s; peak memory 705 MB (build) |
 
 ## Reading handling
 
 The pack format's `rd` is "reading in Latin letters" by default, and the app's engine reads Japanese as **romaji**, which the owner ruled out (no romaji). With `engines.reading_source: "head_template"` the reading is instead **Wiktionary's own, in kana** (`field_sources.rd` is `w`): the first argument of the head template (`ja-noun`, `ja-verb`, `ja-adj`) when it is pure kana (猫 `ねこ`, 食べる `たべる`), else the ruby of the form row that is the headword when that reads as pure kana (日本 `にほん`), else none. A kana-only headword has no separate reading (it is its own reading, and `rd` is left out when equal to the headword). Nothing is converted from romaji and nothing is invented.
 
-* 55,479 of the 55,635 headwords with a Han character (99.72%) have a reading. The other 156 have a head template that is no kana and no ruby row for the headword (乾, 他, 棍, 機, 穣, 華, 鍼, 日向, 朝寝坊, 言い訳, 安分守己, 七転八起 ...): they ship without a reading and without IPA, listed in the build report, never guessed.
+* 55,421 of the 55,626 headwords with a Han character (99.6%) have a reading (the first rebuild: 55,479 of 55,635; the 58 now missing are mixed headwords whose ruby does not cover their own kana, shipped without a cut reading). The other 156 of the first count have a head template that is no kana and no ruby row for the headword (乾, 他, 棍, 機, 穣, 華, 鍼, 日向, 朝寝坊, 言い訳, 安分守己, 七転八起 ...): they ship without a reading and without IPA, listed in the build report, never guessed.
 * A second reading, such as `にっぽんご` for 日本語 (head template argument `2`), is not taken; the first is.
 * The reading is indexed as written (the dakuten U+3099 makes か and が different letters; stripping it would fold them) and, with `kana_fold`, a query in hiragana or katakana finds it, so `ネコ` and `ねこ` find 猫.
 
 ## IPA
 
-All IPA and narrow forms come from `tools/transcribe.py` (`japanese`) and `decks/ja/ja-phonetics.yaml` (the app's engines), never from the source. The engine reads kana only, so for a word with kanji it is fed the source's kana reading (`reading_source`): the reading is Wiktionary's, the IPA is the engine's. The phonetics file lives on `decks-live`, not `main`, so the build copied it beside the tools (it is not committed on the config branch). 75,557 entries have IPA and the narrow form; 162 have none (`CannotRead`: the 156 headwords without a reading above, and `ヶ`). Not filled by hand. The IPA is the course's broad Tokyo form (no pitch accent); は is read `ha` and へ `he` even where they are particles, which only a sentence shows; a word's rendaku or devoicing as the engine writes it (`前記` ぜんき gives `dzeɴki`) is the engine's output and is not corrected here.
+All IPA and narrow forms come from `tools/transcribe.py` (`japanese`) and `decks/ja/ja-phonetics.yaml` (the app's engines), never from the source. The engine reads kana only, so for a word with kanji it is fed the source's kana reading (`reading_source`): the reading is Wiktionary's, the IPA is the engine's. The phonetics file lives on `decks-live`, not `main`, so the build copied it beside the tools (it is not committed on the config branch). 75,506 entries have IPA and the narrow form; 213 have none (`CannotRead`: the 156 headwords without a reading above, and `ヶ`). Not filled by hand. The IPA is the course's broad Tokyo form (no pitch accent); は is read `ha` and へ `he` even where they are particles, which only a sentence shows; a word's rendaku or devoicing as the engine writes it (`前記` ぜんき gives `dzeɴki`) is the engine's output and is not corrected here.
 
 ## Collation and the jump list
 
@@ -100,7 +123,7 @@ Wiktionary's own examples ship (10,276 senses carry one, 11,651 examples). The b
 
 `search.strip_marks: false`: the dakuten and handakuten (U+3099, U+309A) are what make か and が different letters, and stripping marks would fold them. `lowercase: true`, and **`kana_fold: true`**: every katakana from U+30A1 to U+30F6 becomes its hiragana before the key is made, for the query, the headwords and the readings alike. Verified with the reference reader: `猫` finds 猫; `ねこ` and `ネコ` find 猫 (by its reading, with the katakana word ネコ and compounds such as シャム猫); `にほんご` finds 日本語; `こーひー` finds コーヒー; `食べた` (past) and `たべた` land on 食べる as forms; `おおきく` lands on 大きい; `コーヒー` and `人々` find their headwords (4,839 headwords with ー and 193 with 々 are kept); `cat` finds 猫 first by gloss.
 
-The 14 test searches of the config (`checks`; kana queries for 猫, 日本語, コーヒー and 食べる among them) all pass, and every check of the validator passes (every pack in the branch against its config, and the index against the packs).
+The 17 test searches of the config (`checks`; kana queries for 猫, 日本語, コーヒー and 食べる among them) all pass, and every check of the validator passes (every pack in the branch against its config, and the index against the packs).
 
 ## Odd things found
 
