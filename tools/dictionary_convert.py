@@ -219,10 +219,11 @@ def _tag_set(f: dict) -> set[str]:
 
 
 def headword_from_form(rec: dict, cfg: dict, title: str) -> tuple[str, list[str]] | None:
-    """`filters.headword_form`: the form row of [rec] with the configured tag,
-    written in the listed scripts, is the headword; returns (headword, the
-    other spellings: the page title first, then further rows with the tag), or
-    None when the record has no such row (the title stays)."""
+    """`filters.headword_form`: the form row of [rec] whose tags are exactly the
+    configured tag (a row that also says `alternative`, `Second-Round-...`, a
+    dialect or `obsolete` is a variant, not the standard spelling), written in
+    the listed scripts, is the headword; returns (headword, [the page title]),
+    or None when the record has no such row (the title stays)."""
     rule = cfg["filters"].get("headword_form")
     if not rule:
         return None
@@ -230,11 +231,11 @@ def headword_from_form(rec: dict, cfg: dict, title: str) -> tuple[str, list[str]
     found: list[str] = []
     for f in rec.get("forms") or []:
         form = clean_text(f.get("form", "")).strip()
-        if tag in _tag_set(f) and form and _in_scripts(form, scripts) and form not in found:
+        if _tag_set(f) == {tag} and form and _in_scripts(form, scripts) and form not in found:
             found.append(form)
     if not found or found[0] == title:
         return None
-    return found[0], [x for x in [title, *found[1:]] if x != found[0]]
+    return found[0], [title]
 
 
 def stressed_form(rec: dict, word: str) -> str | None:
@@ -529,6 +530,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     entries: dict[tuple[str, str], dict] = {}
     redirects: list[tuple[str, str, str, str, list[str]]] = []   # (form, pos, base, kind, tags)
     soft: list[tuple[str, str, list[str]]] = []                  # (page, pos, targets)
+    align: Counter = Counter()   # (Traditional char, Simplified char) -> words aligning them
     n_records = n_swapped = 0
     seen_n: dict[tuple[str, str], int] = {}
     sens_n: dict[tuple[str, str], int] = {}
@@ -545,6 +547,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         if swapped:
             word, extra_hf = swapped
             n_swapped += 1
+            if len(word) == len(title) > 1:
+                for a, b in zip(title, word):
+                    if a != b:
+                        align[(a, b)] += 1
         if hw_drop and any(p.search(word) for p in hw_drop):
             skips.add("record dropped: headword matches filters.headword_drop", word)
             continue
@@ -561,6 +567,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             redirects.append((word, pos, base, kind, tags))
         if not senses:
             if hform and not reds and isinstance(rec.get("redirects"), list) and rec["redirects"] \
+                    and not any(s.get("glosses") for s in rec.get("senses") or []) \
                     and _in_scripts(word, tuple(hform["scripts"])):
                 # A soft-redirect page (Simplified Chinese `简`, "see 簡"): it
                 # becomes an other-script spelling of the entry it points at.
@@ -570,7 +577,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             continue
         e = entries.setdefault((word, pos), {
             "id": f"{word}#{pos}", "h": word, "p": pos, "s": [], "fm": [], "ety": [],
-            "_gender": set(), "_der": [], "_rel": [], "_ant": []})
+            "_gender": set(), "_der": [], "_rel": [], "_ant": [], "_title": title})
         e["s"].extend(senses)
         e["_gender"] |= genders
         for hf in [*extra_hf, *convert_script_forms(rec, cfg, word, skips)]:
@@ -605,6 +612,87 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         for w in word_list(rec.get("synonyms"), skips, word):
             if w not in e["_rel"] and w != word:
                 e["_rel"].append(dl.nfc(w))
+    if hform:
+        # A Simplified single-hanzi soft-redirect page (`马` -> `馬`) heads the entry of
+        # the Traditional page it points at; the Traditional title becomes an hf. Only
+        # pairs that Wiktionary's own aligned Simplified rows confirm (`align`) count,
+        # so `关` -> `笑`, Japanese `悪` -> `惡` and variant pages are not used.
+        by_title: dict[str, list[dict]] = defaultdict(list)
+        for e in entries.values():
+            if e["h"] == e.get("_title", e["h"]):
+                by_title[e["h"]].append(e)
+        # Several soft pages can point at one Traditional page (国 囯 囻 圀 䆐 -> 國):
+        # the candidate with the most aligned words wins (国 in thousands, 囯 in none).
+        cands: dict[str, list[str]] = defaultdict(list)
+        for sword, spos, targets in soft:
+            for t in targets:
+                if align[(t, sword)] > 0:
+                    cands[t].append(sword)
+        chosen = {t: max(ws, key=lambda w: (align[(t, w)], -ws.index(w))) for t, ws in cands.items()}
+        n_variant_pages = sum(len(ws) - 1 for ws in cands.values()) + sum(1 for _, _, ts in soft for x in ts if x not in cands)
+        for sword, spos, targets in soft:
+            for t in targets:
+                if chosen.get(t) != sword:
+                    continue
+                for e in by_title.get(t, []):
+                    if e["h"] != t or sword == t:
+                        continue
+                    del entries[(t, e["p"])]
+                    e.setdefault("_hf", [])
+                    if t not in e["_hf"]:
+                        e["_hf"].append(t)
+                    e["h"] = sword
+                    e["id"] = f"{sword}#{e['p']}"
+                    tgt = entries.get((sword, e["p"]))
+                    if tgt is None:
+                        entries[(sword, e["p"])] = e
+                        continue
+                    tgt["s"].extend(e["s"])
+                    tgt["_gender"] |= e["_gender"]
+                    for k in ("_hf", "_der", "_rel", "_ant", "ety"):
+                        tgt.setdefault(k, [])
+                        for x in e.get(k, []):
+                            if x not in tgt[k]:
+                                tgt[k].append(x)
+                    have = {(f[0], tuple(f[1])) for f in tgt["fm"]}
+                    tgt["fm"].extend(f for f in e["fm"] if (f[0], tuple(f[1])) not in have)
+    if hform:
+        # A single hanzi still headed by its Traditional title (the extract has no
+        # Simplified soft-redirect page for 間 來 萬 ...) takes the Simplified
+        # character that Wiktionary's own Simplified rows of multi-character words
+        # give for it, when one character has at least 3 such words and 80% of them.
+        best: dict[str, tuple[int, str]] = {}
+        tot: Counter = Counter()
+        for (a, b), c in align.items():
+            tot[a] += c
+            if c > best.get(a, (0, ""))[0]:
+                best[a] = (c, b)
+        for (h, pos_), e in list(entries.items()):
+            if len(h) != 1 or e.get("_title", h) != h or h not in best:
+                continue
+            c, s = best[h]
+            if c < 3 or c < 0.8 * tot[h] or not _in_scripts(s, tuple(hform["scripts"])):
+                continue
+            del entries[(h, pos_)]
+            e.setdefault("_hf", [])
+            if h not in e["_hf"]:
+                e["_hf"].append(h)
+            e["h"] = s
+            e["id"] = f"{s}#{pos_}"
+            e["_title"] = s
+            tgt = entries.get((s, pos_))
+            if tgt is None:
+                entries[(s, pos_)] = e
+                continue
+            tgt["s"].extend(e["s"])
+            tgt["_gender"] |= e["_gender"]
+            for k in ("_hf", "_der", "_rel", "_ant", "ety"):
+                tgt.setdefault(k, [])
+                for x in e.get(k, []):
+                    if x not in tgt[k]:
+                        tgt[k].append(x)
+            have = {(f[0], tuple(f[1])) for f in tgt["fm"]}
+            tgt["fm"].extend(f for f in e["fm"] if (f[0], tuple(f[1])) not in have)
     # Redirects: each form becomes a row of its base word.
     by_word: dict[str, list[dict]] = defaultdict(list)
     for (w, _), e in entries.items():
@@ -649,6 +737,8 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     n_soft = 0
     for sword, spos, targets in soft:
         hit = False
+        if hform and all(chosen.get(t) != sword for t in targets):
+            continue
         for t in targets:
             found = find(t)
             ents = [e for e in found if e["p"] == spos] or found
@@ -700,6 +790,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         if not e["s"]:
             skips.add("entry dropped: no sense left", e["h"])
             continue
+        e.pop("_title", None)
         g = e.pop("_gender")
         if g:
             e["g"] = "".join(sorted(g, key="mfn".index))
@@ -741,6 +832,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     if hform:
         stats["headwords_replaced_by_the_tagged_form"] = n_swapped
         stats["soft_redirect_spellings_added"] = n_soft
+        stats["soft_redirect_variant_pages_not_used"] = n_variant_pages
     if flt.get("script_forms"):
         # For native review: the source's spelling is kept as given, so some
         # other-script spellings carry vowel marks and some do not.
