@@ -15,6 +15,15 @@ abstract interface class HomeWidgetGateway {
   /// Replaces the times the phone has the widget drawn again by itself, with
   /// no help from the app.
   Future<void> scheduleRedraws(List<DateTime> times);
+
+  /// Called when the learner taps the medium widget's Start button while the
+  /// app is running. Null clears it.
+  void Function()? get onStart;
+  set onStart(void Function()? callback);
+
+  /// Whether the app was started by the Start button (its tap arrives before
+  /// [onStart] is set).
+  Future<bool> launchedByStart();
 }
 
 /// No widget: the web build, iOS, the desktop, and Android if the plugin
@@ -33,4 +42,13 @@ class NullHomeWidgetGateway implements HomeWidgetGateway {
 
   @override
   Future<void> scheduleRedraws(List<DateTime> times) async {}
+
+  @override
+  void Function()? get onStart => null;
+
+  @override
+  set onStart(void Function()? callback) {}
+
+  @override
+  Future<bool> launchedByStart() async => false;
 }

@@ -7175,6 +7175,24 @@
   "@homeWidgetOpen": {
     "description": "Home-screen widget: the line when the app has not been opened for a few days, so the widget cannot know what is due."
   },
+  "homeWidgetLanguageDue": "{language}: {count, plural, other{{count} due}}",
+  "@homeWidgetLanguageDue": {
+    "description": "Medium home-screen widget: one row, a language's name and how many of its cards are due, such as \"Telugu: 12 due\". Short, as the row is one line.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      },
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "homeWidgetStart": "Start",
+  "@homeWidgetStart": {
+    "description": "Medium home-screen widget: the button that opens the app on today's session. One word."
+  },
   "reminderRefusedTitle": "Notifications are off",
   "@reminderRefusedTitle": {
     "description": "Title of the dialog shown when the learner switches the daily reminder on but the phone does not allow the app to show notifications."
