@@ -342,19 +342,33 @@ def _is_subsequence(small: str, big: str) -> bool:
 
 
 _PROLONGED = set("ああいうえおー")
+# Readings that differ from the written kana: ヶ/ヵ read か (ヶ also け, が, げ),
+# ヴ reads ぶ or う in loan readings, and the particles は/へ/を are spoken わ/え/お.
+_KANA_ALT = {"ゖ": "かけがげゖゕ", "ゕ": "かがゕゖ", "ゔ": "ぶうゔ"}
+_PARTICLE_ALT = {"は": "はわ", "へ": "へえ", "を": "をお"}
+
+
+def _kana_in_order(want: str, rd: str, particles: bool = True) -> bool:
+    """Whether the kana of [want] (already folded) occur in order in the
+    folded reading [rd], under the alternatives above; ー matches a prolonged
+    vowel. Everything else must match exactly."""
+    it = iter(_kana_fold(rd))
+    # a loan `ヴァ` is read as one syllable (ば): its small vowel is not needed
+    want = re.sub("ゔ[ぁぃぅぇぉ]", "ゔ", want)
+    for w in want:
+        ok = _PROLONGED if w == "ー" else set(_KANA_ALT.get(w, w) + (_PARTICLE_ALT.get(w, "") if particles else ""))
+        if not any(c in ok for c in it):
+            return False
+    return True
 
 
 def _ruby_covers_kana(base: str, rd: str) -> bool:
     """A ruby pair whose base holds kana is sound only when its reading holds
-    those kana, in order (katakana folded to hiragana; the long-vowel mark `ー`
-    matches a prolonged vowel あ/い/う/え/お or `ー`). A pair like
-    `[アッシー君, くん]` (base the whole headword, reading only the kanji part)
-    fails."""
-    want = [c for c in _kana_fold(base) if _is_kana(c)]
-    if not want:
-        return True
-    it = iter(_kana_fold(rd))
-    return all(any((c in _PROLONGED) if w == "ー" else c == w for c in it) for w in want)
+    those kana, in order (see `_kana_in_order`). A pair like `[アッシー君,
+    くん]` (base the whole headword, reading only the kanji part) fails. A
+    particle spelling (は/へ/を) is relaxed only for a one-kana base."""
+    want = "".join(c for c in _kana_fold(base) if _is_kana(c))
+    return _kana_in_order(want, rd, particles=len(base) == 1) if want else True
 
 
 def ruby_reading(word: str, ruby: object) -> str | None:
@@ -414,7 +428,7 @@ def source_reading(rec: dict, word: str) -> str | None:
     own = _kana_fold("".join(c for c in word if _is_kana(c)))
     for t in rec.get("head_templates") or []:
         a = ((t.get("args") or {}).get("1") if isinstance(t, dict) else None)
-        if isinstance(a, str) and _is_kana(a.strip()) and _is_subsequence(own, _kana_fold(a.strip())):
+        if isinstance(a, str) and _is_kana(a.strip()) and _kana_in_order(own, a.strip()):
             return a.strip()
     return None
 

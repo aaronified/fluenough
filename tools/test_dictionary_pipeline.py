@@ -2506,6 +2506,15 @@ class RubyCoverageTest(unittest.TestCase):
         self.assertEqual(dc.ruby_reading("巨ぬー", [["巨", "きょ"], ["ぬー", "ぬう"]]), "きょぬう")
         self.assertEqual(dc.ruby_reading("巨ぬー", [["巨ぬー", "きょぬう"]]), "きょぬう")
 
+    def test_spoken_forms_of_ヶ_ヴ_and_particles_are_accepted(self):
+        self.assertEqual(dc.ruby_reading("三ヶ月", [["三", "さん"], ["ヶ", "か"], ["月", "げつ"]]), "さんかげつ")
+        self.assertEqual(dc.ruby_reading("一ヶ所", [["一", "いっ"], ["ヶ", "か"], ["所", "しょ"]]), "いっかしょ")
+        self.assertEqual(dc.ruby_reading("ヴァイオリン", [["ヴァイオリン", "ばいおりん"]]), "ばいおりん")
+        self.assertEqual(dc.ruby_reading("ヴァイオリン", [["ヴァイオリン", "ゔぁいおりん"]]), "ゔぁいおりん")
+        self.assertEqual(dc.ruby_reading("私は", [["私", "わたし"], ["は", "わ"]]), "わたしわ")
+        self.assertEqual(dc.source_reading({"forms": [], "head_templates": [{"args": {"1": "さんかげつ"}}]}, "三ヶ月"), "さんかげつ")
+        self.assertEqual(dc.source_reading({"forms": [], "head_templates": [{"args": {"1": "かげつ"}}]}, "ヶ月"), "かげつ")
+
     def test_an_english_example_with_no_newline_is_dropped(self):
         t, _, why = dc.japanese_example("Feudal Japan was divided into several dō.", "Often translated as circuit.")
         self.assertEqual(why, "example dropped: no Japanese text on its first line")
