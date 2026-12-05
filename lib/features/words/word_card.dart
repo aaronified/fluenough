@@ -101,7 +101,10 @@ class WordCard extends StatelessWidget {
                                 ),
                         ),
                         const SizedBox(width: 8),
-                        _standing(l10n, theme),
+                        ConstrainedBox(
+                          constraints: const BoxConstraints(maxWidth: 140),
+                          child: _standing(l10n, theme),
+                        ),
                       ],
                     ),
                     if (sound.isNotEmpty || !many)
@@ -169,6 +172,7 @@ class WordCard extends StatelessWidget {
     if (value == null) {
       return Text(
         l10n.wordsNotInDeck,
+        textAlign: TextAlign.end,
         style: theme.textTheme.labelSmall!.copyWith(
           color: scheme.onSurfaceVariant,
         ),
