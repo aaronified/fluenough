@@ -88,8 +88,9 @@ in CI, in the release workflow and on a first checkout. It
   tools/android_templates/widget/, which are written here and never edited
   in android/. res/ is copied into android/app/src/main/res/ (a layout, the
   appwidget-provider file, a background, colours light, dark and from
-  Android 12, and one string for the widget picker), DueWidgetProvider.kt
-  goes beside MainActivity, and the manifest gets its <receiver>, with the
+  Android 12, and the strings for the widget picker), DueWidgetProvider.kt
+  (small) and DueMediumWidgetProvider.kt (medium, 2 by 2, with a Start
+  button) go beside MainActivity, and the manifest gets a <receiver> for each, with the
   home_widget plugin's HomeWidgetScheduledUpdateReceiver, which has the
   phone draw the widget again at the day's turn and after a reboot (the
   boot permission is declared above). The data it draws is stored by the
@@ -1081,6 +1082,12 @@ WIDGET_PROVIDER_CLASS = "app.fluenough.DueWidgetProvider"
 WIDGET_PROVIDER_FILE = Path(
     "android/app/src/main/kotlin/app/fluenough/DueWidgetProvider.kt"
 )
+# The medium (2 by 2) widget: its own provider class and file, the same
+# receiver shape, its own appwidget-provider file.
+WIDGET_MEDIUM_PROVIDER_CLASS = "app.fluenough.DueMediumWidgetProvider"
+WIDGET_MEDIUM_PROVIDER_FILE = Path(
+    "android/app/src/main/kotlin/app/fluenough/DueMediumWidgetProvider.kt"
+)
 WIDGET_SCHEDULE_RECEIVER = (
     "es.antonborri.home_widget.HomeWidgetScheduledUpdateReceiver"
 )
@@ -1093,6 +1100,17 @@ WIDGET_RECEIVER_XML = f'''        <receiver
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/due_widget_info"/>
+        </receiver>
+'''
+WIDGET_MEDIUM_RECEIVER_XML = f'''        <receiver
+            android:name="{WIDGET_MEDIUM_PROVIDER_CLASS}"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/due_medium_widget_info"/>
         </receiver>
 '''
 WIDGET_SCHEDULE_RECEIVER_XML = f'''        <receiver
@@ -1178,11 +1196,13 @@ def notify(text: str) -> str:
 
 
 def widget(text: str) -> str:
-    """[text], a manifest, with the home-screen widget's provider and the
+    """[text], a manifest, with the home-screen widgets' two providers (small
+    and medium) and the
     home_widget plugin's update receiver last in its <application>, each
     unless it has it."""
     for name, receiver in (
         (WIDGET_PROVIDER_CLASS, WIDGET_RECEIVER_XML),
+        (WIDGET_MEDIUM_PROVIDER_CLASS, WIDGET_MEDIUM_RECEIVER_XML),
         (WIDGET_SCHEDULE_RECEIVER, WIDGET_SCHEDULE_RECEIVER_XML),
     ):
         if f'android:name="{name}"' not in text:
@@ -1435,7 +1455,11 @@ def apply(root: Path) -> str:
     channelled = channel(kotlin)
 
     templates = root / WIDGET_TEMPLATES
-    for needed in (templates / "res", templates / WIDGET_PROVIDER_FILE.name):
+    for needed in (
+        templates / "res",
+        templates / WIDGET_PROVIDER_FILE.name,
+        templates / WIDGET_MEDIUM_PROVIDER_FILE.name,
+    ):
         if not needed.exists():
             raise BrandError(f"{needed.relative_to(root)} is missing")
 
@@ -1460,6 +1484,10 @@ def apply(root: Path) -> str:
     (root / ASR_FILE).write_text(ASR_KOTLIN, encoding="utf-8")
     shutil.copytree(templates / "res", root / RES, dirs_exist_ok=True)
     shutil.copyfile(templates / WIDGET_PROVIDER_FILE.name, root / WIDGET_PROVIDER_FILE)
+    shutil.copyfile(
+        templates / WIDGET_MEDIUM_PROVIDER_FILE.name,
+        root / WIDGET_MEDIUM_PROVIDER_FILE,
+    )
     if channelled != kotlin:
         activity.write_text(channelled, encoding="utf-8")
     return name

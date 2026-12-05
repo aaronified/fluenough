@@ -194,6 +194,11 @@ class ApplyTest(unittest.TestCase):
         meta = provider.find("meta-data")
         self.assertEqual(meta.get(NAME), "android.appwidget.provider")
         self.assertEqual(meta.get(f"{ANDROID}resource"), "@xml/due_widget_info")
+        medium = receivers[brand_android.WIDGET_MEDIUM_PROVIDER_CLASS]
+        self.assertEqual(
+            medium.find("meta-data").get(f"{ANDROID}resource"),
+            "@xml/due_medium_widget_info",
+        )
         # The plugin's receiver, so the phone draws it at the day's turn.
         schedule = receivers[brand_android.WIDGET_SCHEDULE_RECEIVER]
         self.assertEqual(schedule.get(f"{ANDROID}exported"), "false")
@@ -206,11 +211,15 @@ class ApplyTest(unittest.TestCase):
         brand_android.apply(self.root)
         text = self.manifest.read_text(encoding="utf-8")
         self.assertEqual(text.count(brand_android.WIDGET_PROVIDER_CLASS), 1)
+        self.assertEqual(text.count(brand_android.WIDGET_MEDIUM_PROVIDER_CLASS), 1)
         self.assertEqual(text.count(brand_android.WIDGET_SCHEDULE_RECEIVER), 1)
         # The files the manifest and the provider name are written.
         res = self.root / brand_android.RES
         for path in (
             "layout/due_widget.xml",
+            "layout/due_medium_widget.xml",
+            "xml/due_medium_widget_info.xml",
+            "drawable/due_widget_button_background.xml",
             "xml/due_widget_info.xml",
             "drawable/due_widget_background.xml",
             "values/due_widget_strings.xml",
@@ -225,6 +234,12 @@ class ApplyTest(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn("class DueWidgetProvider : HomeWidgetProvider()", kotlin)
+        medium_kotlin = (
+            self.root / brand_android.WIDGET_MEDIUM_PROVIDER_FILE
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            "class DueMediumWidgetProvider : HomeWidgetProvider()", medium_kotlin
+        )
 
     def _a_missing_widget_template_is_an_error_and_nothing_changes(self) -> None:
         shutil.rmtree(self.root / brand_android.WIDGET_TEMPLATES / "res")

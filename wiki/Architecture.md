@@ -259,8 +259,9 @@ ids are permanent. Facts are not drilled and never enter `reviews`.
 
 ## Home-screen widget
 
-An Android widget (#108, small, 2 by 1 cells) shows the shown language's name,
-the cards due and the streak, and a tap opens the app. The owner chose the
+Two Android widgets (#108) draw from the same stored text. The small one (2 by 1 cells) shows the shown language's name,
+the cards due and the streak, and a tap opens the app. The medium one (2 by 2) lists up to three languages
+with the most cards due and has a Start button (below). The owner chose the
 `home_widget` package for it (2026-11-27, pinned to 0.10.0, an exception to
 rule 6 recorded in `pubspec.yaml`).
 
@@ -296,8 +297,25 @@ rule 6 recorded in `pubspec.yaml`).
   first checkout) and adds the manifest's two `<receiver>` entries, each only
   if absent, so running it twice changes nothing. Change the widget in the
   templates, never in `android/`.
-- **Not checked without a phone:** how it looks at 1.4x text and in a
-  right-to-left language, and the screen-reader sentence. The widget is not
-  yet drawn in medium size or with a Start button (the issue's second size).
+- **The medium widget** (`DueMediumWidgetProvider.kt`, its own layout,
+  appwidget-provider file and manifest `<receiver>`, all through
+  `brand_android.py`) reads `hw_langs_today` and `hw_langs_next`: one line per
+  language, "Telugu: 12 due", the top three by cards due for that day (ties by
+  name, languages with none left out), worked out in
+  `HomeWidgetSummary.toData` from `HomeWidgetSummary.languages`. These are
+  counted per language from the log alone, across every language the profile
+  learns (`AppState._homeWidgetLanguages`), unlike the small widget's shown
+  language. With no language due it shows `hw_all_done`. It follows light and
+  dark through the same colour resources, and is redrawn at the day's turn by
+  the same scheduled updates (one alarm per provider).
+- **Start** opens `MainActivity` with `fluenough://widget/start`, through the
+  plugin's launch intent. `HomeWidgetGateway.onStart` (app running) and
+  `launchedByStart()` (app started by the tap) report it, `HomeWidgetService`
+  calls `AppState.reminderOpened`, which opens Today, where the due session is
+  built. There is no manifest intent filter: the intent names the activity.
+- **Not checked without a phone:** how either widget looks at 1.4x text and in
+  a right-to-left language, and the screen-reader sentences (the rows and the
+  Start button have content descriptions). Child-profile counts (#97) are not
+  in the widget.
 
 See also: [Contributing](Contributing) · [Home](Home)
