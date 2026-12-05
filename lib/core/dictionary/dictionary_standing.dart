@@ -5,6 +5,10 @@ import '../review/fix_text.dart' show nfc;
 import 'dictionary_entry.dart';
 import 'pack_reader.dart';
 
+/// How a card has a word: it is the word, or holds it in a phrase or in a
+/// sentence (four words or more).
+enum CardFit { word, phrase, sentence }
+
 /// Where the learner stands with the words of a language, by spelling, for
 /// the dictionary's pills (docs/mockups/dictionary.md, "What the pills
 /// mean"): the app's own [MasteryLevel], read through [RecentAnswers] from
@@ -15,6 +19,10 @@ import 'pack_reader.dart';
 /// `target_scripts` spellings, NFC. A word in several decks takes its best
 /// standing, and the forms of a word count for the word they are a form of
 /// ([Unlocks.baseOf]), as the unlock gate counts them.
+///
+/// A word that only occurs inside a card's phrase or sentence, or is the
+/// written base of a card, is in the decks but is never more than New: its
+/// level comes only from a card whose whole spelling is that word.
 class DictionaryStanding {
   /// The standing of the words of [cards] (one language's), from [answers].
   DictionaryStanding(Iterable<Card> cards, RecentAnswers answers) {
@@ -23,6 +31,10 @@ class DictionaryStanding {
     for (final card in all) {
       final level = answers.of(card.id).level;
       _credit(card, level);
+      for (final base in card.bases) {
+        final written = base.base;
+        if (written != null) _creditInside(written, null);
+      }
       final base = Unlocks.baseOf(card);
       final baseCard = base == card.id ? null : byId[base];
       if (baseCard != null) _credit(baseCard, level);
@@ -32,36 +44,156 @@ class DictionaryStanding {
   final Map<String, MasteryLevel> _byWord = <String, MasteryLevel>{};
   final Map<String, List<Card>> _cardsOf = <String, List<Card>>{};
 
+  /// The cards whose text contains a word without being that word, by word.
+  final Map<String, List<({Card card, CardFit fit})>> _inside =
+      <String, List<({Card card, CardFit fit})>>{};
+
+  /// The cards (by deck and id) already listed under a word of [_inside].
+  final Set<String> _insideSeen = <String>{};
+
+  /// How a word is keyed: NFC and lower case, so a card spelled `Casa` and a
+  /// headword `casa` are one word. A card keeps its own text for display.
+  static String _key(String text) => nfc(text.trim().toLowerCase());
+
   void _credit(Card card, MasteryLevel level) {
     for (final spelling in <String>[
       card.target,
       ...card.targetScripts.values,
     ]) {
-      final word = nfc(spelling.trim());
+      final tokens = tokensOf(spelling);
+      // A spelling of one word, with or without punctuation (Gracias.), is
+      // that word; a longer one is a phrase or sentence that holds its words.
+      final word = tokens.length == 1 ? tokens.single : _key(spelling);
       if (word.isEmpty) continue;
       final old = _byWord[word];
       if (old == null || level.index > old.index) _byWord[word] = level;
-      (_cardsOf[word] ??= <Card>[]).add(card);
+      final cards = _cardsOf[word] ??= <Card>[];
+      if (!cards.contains(card)) cards.add(card);
+      if (tokens.length > 1) _creditInside(spelling, card, tokens);
     }
   }
 
+  /// Credits each word of [tokens] (the words [spelling] is written with) as
+  /// in the decks, at New unless a card that is the word gives it a level.
+  /// [card], when given, is listed under each word it holds; a base word
+  /// (no card) is only credited.
+  void _creditInside(String spelling, Card? card, [List<String>? words]) {
+    final tokens = words ?? tokensOf(spelling);
+    if (card == null) {
+      final whole = _key(spelling);
+      if (whole.isNotEmpty) {
+        _byWord.putIfAbsent(whole, () => MasteryLevel.fresh);
+      }
+    }
+    final fit = tokens.length < 4 ? CardFit.phrase : CardFit.sentence;
+    for (final token in tokens) {
+      _byWord.putIfAbsent(token, () => MasteryLevel.fresh);
+      if (card == null) continue;
+      if (!_insideSeen.add('$token|${card.deckId}/${card.id}')) continue;
+      (_inside[token] ??= <({Card card, CardFit fit})>[]).add((
+        card: card,
+        fit: fit,
+      ));
+    }
+  }
+
+  /// The words [text] is written with, with where each starts and ends in
+  /// [text]: split on white space, punctuation and symbols (apostrophes and
+  /// hyphens included, in any script). None is empty. A text written without
+  /// spaces is one span.
+  static List<({int start, int end})> tokenSpans(String text) {
+    final spans = <({int start, int end})>[];
+    var at = 0;
+    for (final gap in _separators.allMatches(text)) {
+      if (gap.start > at) spans.add((start: at, end: gap.start));
+      at = gap.end;
+    }
+    if (at < text.length) spans.add((start: at, end: text.length));
+    return spans;
+  }
+
+  /// The words [spelling] is written with ([tokenSpans]), NFC and lower case.
+  static List<String> tokensOf(String spelling) => <String>[
+    for (final span in tokenSpans(spelling))
+      _key(spelling.substring(span.start, span.end)),
+  ];
+
+  /// The spans of [text] that are the words of [headword], every time they
+  /// occur, in order and whole, case-insensitively (a headword `a` is the word
+  /// `a`, never the letter inside `agua`): empty when [text] has none.
+  static List<({int start, int end})> wordSpansIn(
+    String text,
+    String headword,
+  ) {
+    final want = tokensOf(headword);
+    if (want.isEmpty) return const <({int start, int end})>[];
+    final spans = tokenSpans(text);
+    final tokens = <String>[
+      for (final s in spans) _key(text.substring(s.start, s.end)),
+    ];
+    final found = <({int start, int end})>[];
+    var i = 0;
+    while (i + want.length <= tokens.length) {
+      var same = true;
+      for (var j = 0; j < want.length && same; j++) {
+        same = tokens[i + j] == want[j];
+      }
+      if (same) {
+        found.addAll(spans.sublist(i, i + want.length));
+        i += want.length;
+      } else {
+        i++;
+      }
+    }
+    return found;
+  }
+
+  static final RegExp _separators = RegExp(r'[\s\p{P}\p{S}]+', unicode: true);
+
   /// The standing of [word] (as a deck spells it), or null for a word that is
   /// in no deck, which has no pill.
-  MasteryLevel? ofWord(String word) => _byWord[nfc(word.trim())];
+  MasteryLevel? ofWord(String word) => _byWord[_key(word)];
 
-  /// The cards of the decks that spell [entry]'s headword, or its other-script
-  /// headword: where a deck's notes and examples for the word come from.
-  List<Card> cardsOf(DictionaryEntry entry) => <Card>{
+  /// The spellings of [entry] as the standing keys them.
+  Set<String> _spellingsOf(DictionaryEntry entry) => <String>{
     for (final spelling in <String>{entry.headword, ...entry.otherForms})
-      ...?_cardsOf[nfc(spelling)],
-  }.toList();
+      _key(spelling),
+  };
+
+  /// Every card that has [entry]'s word, with how: the cards that are the
+  /// word first, then the cards that hold it in a phrase, then in a
+  /// sentence, each card once.
+  List<({Card card, CardFit fit})> cardsContaining(DictionaryEntry entry) {
+    final seen = <String>{};
+    bool fresh(Card c) => seen.add('${c.deckId}/${c.id}');
+    final spellings = _spellingsOf(entry);
+    final found = <({Card card, CardFit fit})>[
+      for (final s in spellings)
+        for (final c in _cardsOf[s] ?? const <Card>[])
+          if (fresh(c)) (card: c, fit: CardFit.word),
+    ];
+    final inside = <({Card card, CardFit fit})>[
+      for (final s in spellings)
+        for (final e in _inside[s] ?? const <({Card card, CardFit fit})>[])
+          if (fresh(e.card)) e,
+    ];
+    for (final fit in <CardFit>[CardFit.phrase, CardFit.sentence]) {
+      found.addAll(inside.where((e) => e.fit == fit));
+    }
+    return found;
+  }
+
+  /// The cards of [cardsContaining], without how.
+  List<Card> cardsOf(DictionaryEntry entry) => <Card>[
+    for (final e in cardsContaining(entry)) e.card,
+  ];
 
   /// The standing of [entry]: the best of its spellings', or null when it is
   /// in no deck.
   MasteryLevel? ofEntry(DictionaryEntry entry) {
     MasteryLevel? best;
-    for (final spelling in <String>{entry.headword, ...entry.otherForms}) {
-      final level = _byWord[nfc(spelling)];
+    for (final spelling in _spellingsOf(entry)) {
+      final level = _byWord[spelling];
       if (level != null && (best == null || level.index > best.index)) {
         best = level;
       }
@@ -108,14 +240,12 @@ class DictionaryStanding {
     for (final n in numbers) {
       final entry = await reader.entry(n);
       final spellings = <String>{
-        nfc(entry.headword),
-        for (final other in entry.otherForms) nfc(other),
+        _key(entry.headword),
+        for (final other in entry.otherForms) _key(other),
       };
       final words = <String>[
         for (final word in candidates[n]!)
-          if (spellings.contains(word) ||
-              spellings.contains(nfc(word.toLowerCase())))
-            word,
+          if (spellings.contains(word)) word,
       ];
       if (words.isNotEmpty) mapped[n] = words;
     }

@@ -2,6 +2,7 @@
 // tiny packs of test/fixtures/dictionary (Bengali, Spanish).
 
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/shell_tab.dart';
 import 'package:fluenough/core/progress/recent_answers.dart';
 import 'package:fluenough/features/settings/dictionaries_page.dart';
@@ -62,6 +63,9 @@ void main() {
       find.text(l10n.wordsPillWithCount(l10n.wordsPillAll, '3')),
       findsOneWidget,
     );
+    // The pill says what it counts: words that appear in the decks.
+    expect(l10n.wordsPillInDecks, 'Matched in decks');
+    expect(onWords(find.textContaining(l10n.wordsPillInDecks)), findsOneWidget);
   });
 
   testWidgets('searching by the reading finds the Bengali word', (
@@ -126,6 +130,12 @@ void main() {
     expect(find.textContaining('child; boy'), findsOneWidget);
     expect(find.text('The boy plays.'), findsWidgets);
     // Tatoeba's credit: the author, the translator, and each licence named.
+    // The deck cards that have the word come first, so scroll to the credit.
+    await tester.dragUntilVisible(
+      find.text(l10n.wordsEntryTatoebaBy('ana'), skipOffstage: false),
+      find.byType(ListView),
+      const Offset(0, -300),
+    );
     expect(
       find.text(l10n.wordsEntryTatoebaBy('ana'), skipOffstage: false),
       findsOneWidget,
@@ -143,6 +153,87 @@ void main() {
     expect(
       find.text(l10n.wordsEntryOrigin, skipOffstage: false),
       findsOneWidget,
+    );
+  });
+
+  testWidgets('the entry lists every card with the word: five first, then '
+      'all, and a card opens in a sheet', (tester) async {
+    usePhone(tester, textScale: 1.4);
+    final service = await fixtureService(installed: const <String>['es']);
+    final reader = (await service.reader('es'))!;
+    final number = (await reader.byHeadword('niño')).single.number;
+    const sentences = <String>[
+      'Ese niño juega con su perro',
+      'Mi niño duerme en la casa',
+      'El niño come pan cada día',
+      'Aquel niño lee un libro hoy',
+      'Un niño ríe mucho en casa',
+    ];
+    final decks = MemoryDeckSource(<String, String>{
+      'decks/es/es-en-kids.yaml':
+          '''
+schema: 1
+id: es-en-kids
+name: "Kids"
+language: { code: es, iso639_3: spa, name: Spanish, script: latin }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+cards:
+  - { id: es-en-kids-0001, target: "niño", native: "boy" }
+  - { id: es-en-kids-0002, target: "el niño", native: "the boy" }
+${[for (final (i, t) in sentences.indexed) '  - { id: es-en-kids-${(i + 3).toString().padLeft(4, '0')}, target: "$t", native: "s$i" }'].join('\n')}
+''',
+    });
+    await pumpScreen(
+      tester,
+      DictionaryEntryPage(
+        request: DictionaryEntryRequest(language: 'es', number: number),
+      ),
+      state: AppState.test(dictionaries: service, decks: decks),
+    );
+    final l10n = l10nOf(tester);
+    String meta(String fit) => l10n.wordsCardMeta(fit, 'Kids');
+    final scroll = find.byType(Scrollable).first;
+    // Seven cards hold the word: one word, one phrase, five sentences.
+    await tester.scrollUntilVisible(
+      find.text(l10n.wordsEntryInDecks('7')),
+      300,
+      scrollable: scroll,
+    );
+    expect(find.text(meta(l10n.wordsCardFitWord)), findsOneWidget);
+    expect(find.text(meta(l10n.wordsCardFitPhrase)), findsOneWidget);
+    expect(find.text(meta(l10n.wordsCardFitSentence)), findsNWidgets(3));
+    await tester.scrollUntilVisible(
+      find.text(l10n.wordsEntryShowAll('7')),
+      300,
+      scrollable: scroll,
+    );
+    await tester.ensureVisible(find.text(l10n.wordsEntryShowAll('7')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(l10n.wordsEntryShowAll('7')));
+    await tester.pumpAndSettle();
+    expect(find.text(meta(l10n.wordsCardFitSentence)), findsNWidgets(5));
+    expect(find.text(l10n.wordsEntryShowFewer), findsOneWidget);
+    // A card opens as a lesson shows it, with a way to its deck.
+    await tester.ensureVisible(find.text(meta(l10n.wordsCardFitWord)));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(meta(l10n.wordsCardFitWord)));
+    await tester.pumpAndSettle();
+    expect(find.text(l10n.wordsCardOpenDeck), findsOneWidget);
+    expect(find.text('boy'), findsWidgets);
+  });
+
+  testWidgets('the Words tab says how many words the course plans', (
+    tester,
+  ) async {
+    await _openWords(tester, installed: const <String>['es'], language: 'es');
+    final line = find.byWidgetPredicate(
+      (w) => w is Text && (w.data ?? '').startsWith('Course: '),
+    );
+    expect(onWords(line), findsOneWidget);
+    expect(
+      (tester.widget(onWords(line)) as Text).data,
+      contains('words planned'),
     );
   });
 

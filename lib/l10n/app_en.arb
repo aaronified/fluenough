@@ -19336,7 +19336,7 @@
   "@wordsInfoTitle": {
     "description": "Title of the sheet that explains New, Learning and Known."
   },
-  "wordsInfoNew": "The word is in one of your decks and you have not answered it yet.",
+  "wordsInfoNew": "The word appears in your decks, and you have not answered a card that is that word yet.",
   "@wordsInfoNew": {
     "description": "Words info sheet: what New means."
   },
@@ -19344,17 +19344,29 @@
   "@wordsInfoLearning": {
     "description": "Words info sheet: what Learning means."
   },
-  "wordsInfoNoDeck": "A word that is in none of your decks has no label.",
+  "wordsInfoNoDeck": "A word that appears in none of your decks has no label.",
   "@wordsInfoNoDeck": {
     "description": "Words info sheet: words in no deck."
+  },
+  "wordsInfoMatched": "Matched in decks: words that appear in your decks, alone or inside a phrase or sentence, and the base word a card names. A word that only appears that way stays New until you answer a card that is that word.",
+  "@wordsInfoMatched": {
+    "description": "Words info sheet: what the Matched in decks filter counts."
+  },
+  "wordsCourseLine": "Course: {planned} words planned · {matched} matched in your decks",
+  "@wordsCourseLine": {
+    "description": "Quiet line under the Words filters: how many words the course plans, and how many dictionary words appear in the learner's decks.",
+    "placeholders": {
+      "planned": {"type": "String", "example": "2,806"},
+      "matched": {"type": "String", "example": "1,021"}
+    }
   },
   "wordsPillAll": "All words",
   "@wordsPillAll": {
     "description": "Filter pill on the Words tab: every word."
   },
-  "wordsPillInDecks": "In my decks",
+  "wordsPillInDecks": "Matched in decks",
   "@wordsPillInDecks": {
-    "description": "Filter pill on the Words tab: words in any of the learner's decks."
+    "description": "Filter pill on the Words tab: words that appear in the learner's decks, alone or inside a phrase or sentence."
   },
   "wordsPillWithCount": "{label} {count}",
   "@wordsPillWithCount": {
@@ -19396,13 +19408,13 @@
   "@wordsJumpClear": {
     "description": "Goes back to the start of the list."
   },
-  "wordsInDeck": "In a deck",
+  "wordsInDeck": "Matched in your decks",
   "@wordsInDeck": {
-    "description": "Marker on a word that is in one of the learner's decks."
+    "description": "Marker on a word that appears in the learner's decks, alone or inside a phrase or sentence."
   },
-  "wordsNotInDeck": "Not in any deck",
+  "wordsNotInDeck": "Not matched in your decks",
   "@wordsNotInDeck": {
-    "description": "Marker on a word that is in none of the learner's decks."
+    "description": "Marker on a word that does not appear in the learner's decks."
   },
   "wordsMatchedForm": "{form}, a form of",
   "@wordsMatchedForm": {
@@ -19506,9 +19518,55 @@
       }
     }
   },
-  "wordsEntryInDecks": "In your decks",
+  "wordsEntryInDecks": "Cards with this word ({count})",
   "@wordsEntryInDecks": {
-    "description": "Entry page heading: the learner's deck cards for the word."
+    "description": "Entry page heading: how many of the learner's deck cards are the word or have it in a phrase or sentence.",
+    "placeholders": {
+      "count": {"type": "String", "example": "12"}
+    }
+  },
+  "wordsEntryShowAll": "Show all {count} cards",
+  "@wordsEntryShowAll": {
+    "description": "Entry page: shows the rest of the cards that have the word.",
+    "placeholders": {
+      "count": {"type": "String", "example": "12"}
+    }
+  },
+  "wordsEntryShowFewer": "Show fewer cards",
+  "@wordsEntryShowFewer": {
+    "description": "Entry page: folds the list of cards back to the first few."
+  },
+  "wordsCardFitWord": "Word",
+  "@wordsCardFitWord": {
+    "description": "Entry page: a card that is the word itself."
+  },
+  "wordsCardFitPhrase": "Phrase",
+  "@wordsCardFitPhrase": {
+    "description": "Entry page: a card that has the word inside a short phrase."
+  },
+  "wordsCardFitSentence": "Sentence",
+  "@wordsCardFitSentence": {
+    "description": "Entry page: a card that has the word inside a sentence."
+  },
+  "wordsCardRow": "Card: {text}, in {deck}",
+  "@wordsCardRow": {
+    "description": "Screen-reader label of a card row on the entry page.",
+    "placeholders": {
+      "text": {"type": "String", "example": "el desayuno"},
+      "deck": {"type": "String", "example": "Food"}
+    }
+  },
+  "wordsCardMeta": "{fit} · {deck}",
+  "@wordsCardMeta": {
+    "description": "Under a card on the entry page: how it has the word, and the deck it is in.",
+    "placeholders": {
+      "fit": {"type": "String", "example": "Sentence"},
+      "deck": {"type": "String", "example": "Food"}
+    }
+  },
+  "wordsCardOpenDeck": "Open the deck",
+  "@wordsCardOpenDeck": {
+    "description": "Entry page card sheet: opens the deck the card is in."
   },
   "wordsEntryExamples": "Examples",
   "@wordsEntryExamples": {
