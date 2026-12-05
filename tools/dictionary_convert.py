@@ -359,6 +359,50 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     return rows
 
 
+def first_alternative(base: str, cfg: dict) -> str:
+    """`filters.target_first_alternative`: a form-of target that lists
+    alternatives (`a\\b`) is its first alternative; no key, no change."""
+    sep = cfg["filters"].get("target_first_alternative")
+    if sep and sep in base:
+        first = base.split(sep)[0].strip()
+        return first or base
+    return base
+
+
+def has_kept_tag(rec: dict, cfg: dict) -> bool:
+    """`filters.keep_sense_tags`: whether some sense of [rec] carries one of
+    the tags (always true when the config has none)."""
+    keep = cfg["filters"].get("keep_sense_tags")
+    return not keep or any(sense_has_kept_tag(s, keep) for s in rec.get("senses") or [])
+
+
+def sense_has_kept_tag(s: dict, keep: list) -> bool:
+    tags = [t for key in ("tags", "raw_tags") for t in s.get(key) or [] if isinstance(t, str)]
+    return bool(dl.dropped_tags(tags, keep))     # the same lower-case, word-wise comparison
+
+
+def match_gloss_form_of(rules: list, gloss: str) -> tuple[str, str] | None:
+    """`filters.gloss_form_of`: (description, base word) when [gloss] matches a
+    rule's pattern and the description (lower case) is one of the rule's
+    prefixes or starts with one at a word boundary; a rule with no prefixes
+    takes any description. The description is returned in lower case, the
+    base word without trailing punctuation. A description holding " of " is
+    refused (the pattern split at the wrong "of")."""
+    for rx, prefixes in rules:
+        m = rx.search(gloss)
+        if not m:
+            continue
+        # A group that did not take part (an optional one) is None: no match.
+        desc = (m.group(1) or "").strip()
+        base = (m.group(2) or "").strip().rstrip(".,;:)").strip()
+        low = desc.lower()
+        if " of " in f" {low} ":
+            continue          # "plural of a piece of cake": the description swallowed an "of"
+        if desc and base and (not prefixes or any(low == p or low.startswith(p + " ") for p in prefixes)):
+            return low, base
+    return None
+
+
 def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     """(senses, redirects, gender set, (senses seen, senses dropped for a
     sensitive tag)) of one record. A sense that is a form of another word is a
@@ -368,6 +412,9 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     drop = flt["drop_sense_tags"]
     sensitive = (cfg.get("examples") or {}).get("sensitive_tags", [])
     gloss_drop = [re.compile(p) for p in flt.get("drop_gloss_patterns", [])]
+    keep = flt.get("keep_sense_tags")
+    gloss_fo = [(re.compile(r["pattern"]), [p.strip().lower() for p in r.get("prefixes", [])])
+                for r in flt.get("gloss_form_of") or []]
     n_seen = n_sensitive = 0
     senses: list[dict] = []
     redirects: list[tuple[str, str, list[str]]] = []
@@ -384,6 +431,9 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
             raw = [t for t in raw if t not in errs]
         # Tags and the raw tags (the source's own words) are judged alike.
         all_tags = tags + raw
+        if keep and not dl.dropped_tags(all_tags, keep):
+            skips.add("sense dropped: no tag of filters.keep_sense_tags", word)
+            continue
         bad = dl.dropped_tags(all_tags, drop)
         if not (s.get("form_of") or s.get("alt_of")):
             n_seen += 1
@@ -398,7 +448,12 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                     base = tgt.get("word") if isinstance(tgt, dict) else None
                     if isinstance(base, str) and base:
                         rtags = [t for t in tags if t not in NOT_A_TAG]
-                        redirects.append((clean_text(base), kind, rtags))
+                        target = clean_text(base)
+                        alt = first_alternative(target, cfg)
+                        if alt != target:
+                            skips.add("form-of target had alternatives: the first taken (filters.target_first_alternative)",
+                                      f"{word} -> {target}")
+                        redirects.append((alt, kind, rtags))
                 break
         else:
             glosses = [g.strip() for g in s.get("glosses") or [] if isinstance(g, str) and g.strip()]
@@ -414,6 +469,18 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
             if not gloss:
                 skips.add("gloss holds unparsed markup", word)
                 continue
+            if gloss_fo:
+                # A sense with no form_of that only says "<description> of <word>":
+                # a form row of that word (what a form_of sense becomes), the
+                # description its tag. Needs the word to be an entry, like any form.
+                hit = match_gloss_form_of(gloss_fo, clean_gloss(glosses[0]) or "")
+                if hit:
+                    desc, base = hit
+                    rtags = sorted({t for t in tags if t not in NOT_A_TAG} | {desc})
+                    redirects.append((first_alternative(clean_text(base), cfg), "form", rtags))
+                    skips.add("sense turned into a form row of its base word (filters.gloss_form_of; "
+                              "dropped later if the base word is not an entry)", f"{word}: {glosses[0][:60]}")
+                    continue
             if is_bare_pointer(gloss):
                 skips.bare_pointers += 1
             sense = {"g": gloss[:300]}
@@ -483,6 +550,9 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             continue
         if not dl.script_ok(word, cfg):
             skips.add("record dropped: headword not in the language's script", word)
+            continue
+        if not has_kept_tag(rec, cfg):
+            skips.add("record dropped: no sense with a kept tag", word)
             continue
         senses, reds, genders, counts = convert_senses(rec, cfg, skips, word, blocker)
         seen_n[(word, pos)] = seen_n.get((word, pos), 0) + counts[0]
@@ -633,7 +703,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         g = e.pop("_gender")
         if g:
             e["g"] = "".join(sorted(g, key="mfn".index))
-        e["fm"] = e["fm"][:flt["max_forms"]]
+        e["fm"] = e["fm"][:(flt.get("max_forms_by_pos") or {}).get(e["p"], flt["max_forms"])]
         if not e["fm"]:
             del e["fm"]
         hf = e.pop("_hf", [])

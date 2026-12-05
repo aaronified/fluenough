@@ -80,7 +80,8 @@ class Linker:
 
     def __init__(self, cfg: dict, entries: list[dict]) -> None:
         self.cfg = cfg
-        self.zwnj = dl.keeps_zwnj(cfg)
+        self.word_opts = dl.word_options(cfg)
+        info_only = (cfg.get("filters") or {}).get("forms_info_only_tags") or []
         tb = cfg["examples"]["tatoeba"]
         self.max_ngram = tb["max_ngram"]
         self.skip_pos = set(tb.get("skip_pos", []))
@@ -97,7 +98,9 @@ class Linker:
         for i, e in enumerate(entries):
             for text in [e["h"]] + list(e.get("hf", [])):
                 self._add(self.head, self.head_f, text, i)
-            for f, _ in e.get("fm", []):
+            for f, ftags in e.get("fm", []):
+                if info_only and dl.dropped_tags(ftags, info_only):
+                    continue        # a classifier is shown, not a word a sentence is linked by
                 self._add(self.form, self.form_f, f, i)
         self.segmenter = tb.get("segmenter")
         if self.segmenter:
@@ -108,11 +111,11 @@ class Linker:
         Normally the runs of letters; with `segmenter: longest-match` each run is
         cut into the longest known headwords and forms, left to right."""
         if not self.segmenter:
-            ws = words(text, zwnj=self.zwnj)
-            orig = dl.words(text, lower=False, zwnj=self.zwnj)
+            ws = words(text, **self.word_opts)
+            orig = dl.words(text, lower=False, **self.word_opts)
             return ws, ([w[:1].isupper() for w in orig] if len(orig) == len(ws) else [False] * len(ws))
         out: list[str] = []
-        for run in words(text, zwnj=self.zwnj):
+        for run in words(text, **self.word_opts):
             i = 0
             while i < len(run):
                 for n in range(min(self.seg_max, len(run) - i), 0, -1):
@@ -129,7 +132,7 @@ class Linker:
         return out, [False] * len(out)
 
     def _add(self, exact: dict, folded: dict, text: str, i: int) -> None:
-        ws = words(text, zwnj=self.zwnj)
+        ws = words(text, **self.word_opts)
         if not ws or len(ws) > self.max_ngram:
             return
         key = " ".join(ws)

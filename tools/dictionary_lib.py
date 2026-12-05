@@ -67,8 +67,11 @@ def load_config(lang_or_path: str | Path) -> dict:
 def lowercase_tags(cfg: dict) -> None:
     """The config's tag lists in lower case (tags are compared in lower case, so
     `Slang` in a config would never match): `filters.drop_sense_tags`,
-    `filters.drop_form_tags`, `examples.sensitive_tags`. Done once on load."""
+    `filters.drop_form_tags`, `filters.keep_sense_tags`,
+    `filters.forms_info_only_tags`, `examples.sensitive_tags`. Done once on
+    load."""
     for block, key in (("filters", "drop_sense_tags"), ("filters", "drop_form_tags"),
+                       ("filters", "keep_sense_tags"), ("filters", "forms_info_only_tags"),
                        ("examples", "sensitive_tags")):
         lst = (cfg.get(block) or {}).get(key)
         if isinstance(lst, list):
@@ -179,6 +182,13 @@ def check_config(cfg: object, where: object = "config") -> None:
     need(dc is None or (isinstance(dc, list) and all(isinstance(x, str) and x for x in dc)),
          "search.drop_chars must be a list of text")
     need(isinstance(sr.get("kana_fold", False), bool), "search.kana_fold must be true or false")
+    lm = sr.get("lower_map")
+    need(lm is None or (isinstance(lm, dict) and all(
+        isinstance(k, str) and k and isinstance(v, str) for k, v in lm.items())),
+         "search.lower_map must map text to text (a key is never empty)")
+    wj = sr.get("word_joiners")
+    need(wj is None or (isinstance(wj, list) and all(isinstance(x, str) and len(x) == 1 for x in wj)),
+         "search.word_joiners must be a list of single characters")
     eng = cfg["engines"]
     need(eng.get("ipa_input") in (None, "stressed_form"),
          "engines.ipa_input must be stressed_form")
@@ -221,6 +231,33 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
                                               and all(isinstance(x, str) and x for x in sep)),
              "filters.form_split must be {separator: <text or list of text>}")
     need(not eq or flt.get("target_fold"), "filters.target_equiv needs filters.target_fold")
+    tfa = flt.get("target_first_alternative")
+    need(tfa is None or (isinstance(tfa, str) and tfa),
+         "filters.target_first_alternative must be the separator text, like a backslash")
+    mfp = flt.get("max_forms_by_pos")
+    need(mfp is None or (isinstance(mfp, dict) and all(
+        k in set(flt["pos"].values()) and isinstance(v, int) and not isinstance(v, bool) and v >= 0
+        for k, v in mfp.items())),
+         "filters.max_forms_by_pos must map part-of-speech codes (values of filters.pos) to numbers")
+    for key in ("keep_sense_tags", "forms_info_only_tags"):
+        need(isinstance(flt.get(key, []), list)
+             and all(isinstance(x, str) and x.strip() for x in flt.get(key, [])),
+             f"filters.{key} must be a list of tags")
+    gfo = flt.get("gloss_form_of")
+    if gfo is not None:
+        need(isinstance(gfo, list), "filters.gloss_form_of must be a list")
+        for i, item in enumerate(gfo):
+            need(isinstance(item, dict) and isinstance(item.get("pattern"), str)
+                 and isinstance(item.get("prefixes", []), list)
+                 and all(isinstance(x, str) and x.strip() for x in item.get("prefixes", [])),
+                 f"filters.gloss_form_of[{i}] must be {{pattern: <regular expression>, prefixes: [<text>, ...]}}")
+            try:
+                rx = re.compile(item["pattern"])
+            except re.error as e:
+                raise ConfigError(f"{where}: filters.gloss_form_of[{i}] {item['pattern']!r}: {e}") from e
+            need(rx.groups >= 2, f"filters.gloss_form_of[{i}].pattern needs two groups: "
+                                 "the description, then the base word (a group that does not "
+                                 "take part in a match makes the sense stay as it is)")
     hf = flt.get("headword_form")
     if hf is not None:
         need(isinstance(hf, dict) and isinstance(hf.get("tag"), str) and hf["tag"].strip()
@@ -268,15 +305,20 @@ def fold(text: str, cfg: dict) -> str:
     """The search key of [text]: what a learner's typing is reduced to, and
     what the index's keys are reduced to (Dictionary-Pack-Format.md,
     "Search keys"). The app must do the same. The steps, in this order:
-    1. NFKD; 2. lower case (`search.lowercase`); 3. `search.kana_fold`
-    (katakana U+30A1..U+30F6 to hiragana, code point minus 0x60); 4.
-    `search.fold_map` (keys matched in the text from the left, longest key first,
-    one pass, the replacement is not looked at again); 5. `search.drop_chars`
-    removed; 6. combining marks (combining class not 0) removed
-    (`search.strip_marks`); 7. NFC. Steps 3 to 5 are skipped when the config
-    has no such key, which is the behaviour before they existed."""
+    1. NFKD; 2. `search.lower_map` (like the fold map of step 5, but before
+    lower case: Turkish `I` to `\u0131`, `\u0130` to `i`); 3. lower case
+    (`search.lowercase`); 4. `search.kana_fold` (katakana U+30A1..U+30F6 to
+    hiragana, code point minus 0x60); 5. `search.fold_map` (keys matched in the
+    text from the left, longest key first, one pass, the replacement is not
+    looked at again); 6. `search.drop_chars` removed; 7. combining marks
+    (combining class not 0) removed (`search.strip_marks`); 8. NFC. Steps 2, 4,
+    5 and 6 are skipped when the config has no such key, which is the behaviour
+    before they existed."""
     sr = cfg["search"]
     s = unicodedata.normalize("NFKD", text)
+    lm = sr.get("lower_map")
+    if lm:
+        s = _apply_fold_map(s, _fold_map(lm)[1])
     if sr["lowercase"]:
         s = s.lower()
     if sr.get("kana_fold"):
@@ -291,6 +333,16 @@ def fold(text: str, cfg: dict) -> str:
     if sr["strip_marks"]:
         s = "".join(c for c in s if not unicodedata.combining(c))
     return unicodedata.normalize("NFC", s)
+
+
+def english_fold_cfg(cfg: dict) -> dict:
+    """[cfg] for folding English (the gloss index's keys and queries): the
+    language's fold without `search.lower_map`, which maps the language's own
+    letters (Turkish `I`) and would break English words (`Island`)."""
+    sr = cfg["search"]
+    if not sr.get("lower_map"):
+        return cfg
+    return {**cfg, "search": {k: v for k, v in sr.items() if k != "lower_map"}}
 
 
 def has_latin(text: str) -> bool:
@@ -334,28 +386,54 @@ def other_script_keys(spellings: list[str], cfg: dict) -> list[str]:
 ZWNJ = "\u200c"
 
 
+def word_options(cfg: dict) -> dict:
+    """The keyword arguments of `words` for the language of [cfg]: `zwnj`
+    (`search.drop_chars` lists U+200C), `joiners` (`search.word_joiners`) and
+    `lower_map` (`search.lower_map`). Empty options when the config has none,
+    so `words(text, **word_options(cfg))` is `words(text)` for such a language."""
+    sr = cfg.get("search") or {}
+    opts: dict = {}
+    if keeps_zwnj(cfg):
+        opts["zwnj"] = True
+    if sr.get("word_joiners"):
+        opts["joiners"] = "".join(sr["word_joiners"])
+    if sr.get("lower_map"):
+        opts["lower_map"] = sr["lower_map"]
+    return opts
+
+
 def keeps_zwnj(cfg: dict) -> bool:
     """Whether the language treats U+200C as part of a word (its
     `search.drop_chars` lists it: Persian)."""
     return ZWNJ in ((cfg.get("search") or {}).get("drop_chars") or [])
 
 
-def words(text: str, lower: bool = True, zwnj: bool = False) -> list[str]:
+def words(text: str, lower: bool = True, zwnj: bool = False, joiners: str = "",
+          lower_map: dict | None = None) -> list[str]:
     """The lower-case words of [text]: runs of letters and of the combining
     marks that belong to them. In the Indic scripts the vowel signs, the virama
     and the nukta are marks (categories Mc and Mn, which `\\w` does not match),
     so a letters-only pattern would cut a Bengali word at every sign; a mark
     with no letter before it ends nothing and starts nothing. With [zwnj] a
     zero-width non-joiner with a letter on both sides stays inside the word
-    (Persian `\u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u0645`); anywhere else it is a separator as before."""
+    (Persian `\u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u0645`); anywhere else it is a separator as before.
+    [joiners] (`search.word_joiners`) are characters kept inside a word in the
+    same way, when a letter (or a mark that follows one) is before them and a
+    letter after them: Hebrew geresh and gershayim, maqaf, apostrophes (`\u05d2'\u05d9\u05e0\u05e1`,
+    `\u05e6\u05d4\"\u05dc` are one word each). [lower_map] (`search.lower_map`) is applied
+    before lower case, as `fold` does, so `ISPARTA` is `\u0131sparta`."""
     out: list[str] = []
     cur: list[str] = []
-    text = nfc(text).lower() if lower else nfc(text)
+    text = nfc(text)
+    if lower and lower_map:
+        text = nfc(_apply_fold_map(unicodedata.normalize("NFKD", text), _fold_map(lower_map)[1]))
+    if lower:
+        text = text.lower()
     for i, c in enumerate(text):
         cat = unicodedata.category(c)
         if cat[0] == "L" or (cat[0] == "M" and cur):
             cur.append(c)
-        elif (zwnj and c == ZWNJ and cur and i + 1 < len(text)
+        elif (((zwnj and c == ZWNJ) or (joiners and c in joiners)) and cur and i + 1 < len(text)
               and unicodedata.category(text[i + 1])[0] == "L"):
             cur.append(c)
         elif cur:
@@ -444,6 +522,7 @@ class Blocker:
         self.link = link_regex(ex.get("link_tlds", []))
         self.max_digits = ex.get("max_digits", 4)
         self.zwnj = keeps_zwnj(cfg)
+        self.word_opts = word_options(cfg)
 
     def reason(self, text: str, side: str = "t") -> str | None:
         if EMAIL.search(text) or self.link.search(text):
@@ -451,7 +530,7 @@ class Blocker:
         if sum(1 for c in text if c.isdigit()) > self.max_digits:
             return "too many digits"
         fcfg = self.cfg if side == "t" else self.en_cfg
-        folded = [fold(w, fcfg) for w in words(text, zwnj=self.zwnj and side == "t")]
+        folded = [fold(w, fcfg) for w in words(text, **(self.word_opts if side == "t" else {}))]
         for fw in folded:
             if fw in self.words[side] or any(p.search(fw) for p in self.patterns[side]):
                 return f"the word {fw!r}"
@@ -505,7 +584,19 @@ def script_ok(word: str, cfg: dict) -> bool:
     return letters > 0
 
 
-SORT_MODES = ("alphabet", "codepoint-nfc", "nfd")
+SORT_MODES = ("alphabet", "codepoint-nfc", "nfd", "vi")
+
+# Table-driven sort modes (`collation.sort`): the letters in order (a letter may
+# be a base letter plus marks that make it another letter, like Vietnamese
+# `\u0103 \u00e2 \u00ea \u00f4 \u01a1 \u01b0`; `\u0111` is its own code point), and the tone marks, in
+# order, that only break ties. A table has no other language knowledge.
+SORT_TABLES = {
+    "vi": {
+        "letters": list("a\u0103\u00e2bcd\u0111e\u00eafghijklmno\u00f4\u01a1pqrstu\u01b0vwxyz"),
+        # ngang (no mark), huy\u1ec1n, h\u1ecfi, ng\u00e3, s\u1eafc, n\u1eb7ng: a \u00e0 \u1ea3 \u00e3 \u00e1 \u1ea1
+        "tones": ["\u0300", "\u0309", "\u0303", "\u0301", "\u0323"],
+    },
+}
 
 
 class Collator:
@@ -519,23 +610,75 @@ class Collator:
     primary key of the sort only: `codepoint-nfc` orders by the code points of
     the NFC headword (right for precomposed Hangul), `nfd` by those of the NFD
     headword; both skip spaces and punctuation, then break ties by the text.
-    The jump letters always come from `collation.alphabet`."""
+    The jump letters always come from `collation.alphabet`.
+
+    `vi` (Vietnamese, the table `SORT_TABLES["vi"]`): the primary key is the
+    letters in the table's order, where a base letter with a breve, circumflex
+    or horn is its own letter (a < \u0103 < \u00e2 < b ... d < \u0111 < e < \u00ea ... o < \u00f4 < \u01a1
+    ... u < \u01b0); the secondary key is the tone marks of the letters, left to
+    right, in the table's order (none, grave, hook above, tilde, acute, dot
+    below: a \u00e0 \u1ea3 \u00e3 \u00e1 \u1ea1). A letter of the table that the config's alphabet
+    lacks (`f j w z`) has the jump letter `#`. Spaces and punctuation are
+    skipped; the text itself breaks the last ties. With `search.lower_map` in the
+    config (a `search` block next to `collation`), the headword is mapped before
+    lower case, as the search key is."""
 
     def __init__(self, cfg: dict) -> None:
+        self.lower_map = (cfg.get("search") or {}).get("lower_map")
         self.sort = cfg["collation"].get("sort", "alphabet")
+        self.table = SORT_TABLES.get(self.sort)
+        if self.table:
+            self.t_index = {u: i for i, u in enumerate(self.table["letters"])}
+            self.t_tone = {m: i + 1 for i, m in enumerate(self.table["tones"])}
         self.alphabet = list(cfg["collation"]["alphabet"])
         self.units = sorted(self.alphabet, key=len, reverse=True)
         self.index = {u: i for i, u in enumerate(self.alphabet)}
 
+    def _lower(self, word: str) -> str:
+        if self.lower_map:
+            word = unicodedata.normalize("NFC", _apply_fold_map(
+                unicodedata.normalize("NFKD", word), _fold_map(self.lower_map)[1]))
+        return word.lower()
+
     def key(self, word: str) -> tuple:
         if self.sort == "alphabet":
             return self._alphabet_key(word)
-        s = unicodedata.normalize("NFC", word.lower())
+        if self.table:
+            return self._table_key(word)
+        s = unicodedata.normalize("NFC", self._lower(word))
         form = s if self.sort == "codepoint-nfc" else unicodedata.normalize("NFD", s)
         return (tuple(ord(c) for c in form if unicodedata.category(c)[0] in "LMN"), (), s)
 
+    def _table_key(self, word: str) -> tuple:
+        s = unicodedata.normalize("NFC", self._lower(word))
+        d = unicodedata.normalize("NFD", s)
+        primary: list[int] = []
+        tones: list[tuple] = []
+        n = len(self.t_index)
+        i = 0
+        while i < len(d):
+            base = d[i]
+            i += 1
+            marks: list[str] = []
+            while i < len(d) and unicodedata.combining(d[i]):
+                marks.append(d[i])
+                i += 1
+            if not marks and unicodedata.category(base)[0] not in "LN":
+                continue          # spaces and punctuation do not count
+            unit = base
+            rest: list[str] = []
+            for m in marks:
+                joined = unicodedata.normalize("NFC", unit + m)
+                if joined in self.t_index and unit in self.t_index:
+                    unit = joined
+                else:
+                    rest.append(m)
+            primary.append(self.t_index.get(unit, n + ord(base)))
+            tones.append(tuple(sorted(self.t_tone.get(m, len(self.t_tone) + 1 + ord(m)) for m in rest)))
+        return (tuple(primary), tuple(tones), s)
+
     def _alphabet_key(self, word: str) -> tuple:
-        s = unicodedata.normalize("NFC", word.lower())
+        s = unicodedata.normalize("NFC", self._lower(word))
         primary: list[int] = []
         secondary: list[str] = []
         i = 0
@@ -561,6 +704,10 @@ class Collator:
 
     def letter(self, word: str) -> str:
         """The jump letter of a headword: its first primary unit, or `#`."""
+        if self.table:
+            p = self._table_key(word)[0]
+            first = self.table["letters"][p[0]] if p and p[0] < len(self.t_index) else None
+            return first if first in self.index else "#"
         p = self._alphabet_key(word)[0]
         if p and p[0] < len(self.alphabet):
             return self.alphabet[p[0]]
