@@ -1,10 +1,10 @@
 # Dictionary: Mandarin Chinese (`zh`)
 
-Source of truth: this wiki page. Build notes of the Mandarin Chinese dictionary pack, built 2026-12-05 with `python3 tools/dictionary_run.py zh` ([tools/dictionary_langs/zh.yaml](https://github.com/aaronified/fluenough/blob/dict/zh-config3/tools/dictionary_langs/zh.yaml), branch `dict/zh-config3`; pack on branch `dict/zh-pack3`, no pull request opened yet; replaces the blocked draft `dict/zh-config`). Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
+Source of truth: this wiki page. Build notes of the Mandarin Chinese dictionary pack, built 2026-12-05 and **rebuilt 2026-12-05 with main's merged tools** (`python3 tools/dictionary_run.py zh`; tool PR #1939 made the headword fixes below). Config: [tools/dictionary_langs/zh.yaml](https://github.com/aaronified/fluenough/blob/dict/batch5-config/tools/dictionary_langs/zh.yaml), branch `dict/batch5-config` (the config of `dict/zh-config3` with its tool note updated); pack on branch `dict/batch5-pack` (with Japanese; no pull request opened yet). Earlier builds: `dict/zh-config3` and `dict/zh-pack3` (built with the unmerged patch), `dict/zh-config`. Rules: [Plan-Dictionary](Plan-Dictionary), recipe [Dictionary-New-Language](Dictionary-New-Language), format [Dictionary-Pack-Format](Dictionary-Pack-Format).
 
 **Status: Sourced: Wiktionary.** No native review (owner, 2026-12-04: the pack is Wiktionary content and needs no check). **No Tatoeba**: Han text has no spaces, so Tatoeba sentences cannot be linked to words, and Tatoeba's `cmn` is about half Traditional; the only examples are Wiktionary's own. **No reading and no IPA**.
 
-**Blocked on a tool change: the pack on `dict/zh-pack3` was built with an unmerged patch** (branch `tools/zh-headword-form-fix`, one commit on main 709fbc075, no tests yet). With main's tools the build passes its gates but 3,463 headwords are wrong (see below), and the `你好` test search fails. Once the patch is merged the pack must be rebuilt with main's tools and should be identical.
+**Rebuilt with main's tools: not blocked any more.** The patch the first build waited for is merged (#1939), and the pack now builds with main only. It is the same as the patched build: 131,261 entries, 14,357 `char`, `hf` on 57.1%. Checked on the rebuilt pack: headwords are Simplified (30 random entries read; 你好 not `亻尔女子`; 西 a plain `char`, not 卤; 学校 without 学较; 伯 without 陌 or 迫; 马 `hf` 馬; 国 `hf` 國; 关 `hf` 關 and 笑 its own entry); no Traditional headword 馬, 國, 關, 學校 or 電話; of 30 random entries with an `hf`, every `hf` is a page title of the source whose Simplified row is the headword (29), or a soft page (1); no sense carries a Cantonese, Hokkien, Min, Hakka or Wu tag; the 10 test searches pass; the block-list audit finds 0. The "tool change needed" section below is kept as the record of what #1939 fixed.
 
 ## Script taken and why
 
@@ -16,7 +16,7 @@ The Kaikki `Chinese` extract titles a word by its **Traditional** spelling and g
 
 Single hanzi are different: their Simplified spelling is a separate soft-redirect page (`马` redirects to `馬`), not a form row, and the extract has such a page for only some characters (马 简 国 爱 汉 have one; 间 来 学 亚 have none, and 万 has a page of its own that is only about 万俟).
 
-### Tool change needed for zh (patch on `tools/zh-headword-form-fix`)
+### Tool change needed for zh (done: merged as #1939)
 
 Measured on the 2026-10-30 extract (328,919 lines, 184,137 kept). main's `headword_form` and soft-redirect pass give wrong results in four ways:
 
@@ -36,12 +36,12 @@ The patch is `tools/dictionary_convert.py` only (about 100 lines): `headword_fro
 | `hf` (Traditional) | 75,096 spellings on 74,998 entries (57.1%): 73,058 multi-character words and 1,940 single hanzi |
 | Forms rows | 25,682 on 17,567 entries (13.4%) |
 | Index keys | 214,926 |
-| Gloss words | 43,772 |
+| Gloss words | 43,773 |
 | IPA and reading | none (by decision) |
-| Examples | Wiktionary's own only: 14,831 senses on 11,953 entries (9.1%), 27,195 examples; Tatoeba none |
-| Pack size | 8,873,594 bytes (8.5 MiB), every file gzip, 143 files, largest 1,010,285 (the gloss index) |
+| Examples | Wiktionary's own only: 27,189 examples on 11,950 entries (9.1%); the Simplified and the Traditional text of one sentence are often both kept; Tatoeba none |
+| Pack size | 8,873,355 bytes (8.5 MiB; 8.9 MB gzipped as a tar), every file gzip, 143 files, largest 1,010,278 (the gloss index) |
 | Version | Wiktionary extract of kaikki.org `Chinese` (1,214,692,243 bytes streamed, never stored), dated 2026-10-30 |
-| Time | fetch 79.7 s, convert 18.7 s, normalise 4.4 s, validate 3.2 s, build 10.5 s, validate pack 3.7 s; peak memory 535 MB (convert) |
+| Time | fetch 75.6 s, convert 46.9 s, normalise 4.4 s, validate 3.2 s, build 9.5 s, validate pack 4.2 s; peak memory 536 MB (convert) |
 
 ## `char`: single hanzi
 
@@ -69,7 +69,7 @@ The pipeline's safety set (archaic, obsolete, rare, offensive, derogatory, pejor
 
 ## Examples and the block list
 
-Only Wiktionary's own sense examples ship (27,195). With no spaces, a "word" of the example checker is a whole clause, so `block_patterns` are **substrings** of the sentence, both Simplified and Traditional: sexual and explicit terms (强奸, 性交, 做爱, 手淫, 色情, 阴茎, 阴道, 卖淫, 妓女, 嫖娼, 轮奸), suicide (自杀) and the word Tatoeba. The list is conservative and not data-derived (there is no Chinese Tatoeba pass to read), and the English side is the shared `tools/dictionary_block_en.yaml`. 300 examples were blocked; `python3 tools/dictionary_validate.py --audit-blocklist` on the pack: 0 hits. **Limit:** this is not a profanity list for Chinese; a speaker should extend it before the examples are shown without review.
+Only Wiktionary's own sense examples ship (27,189). With no spaces, a "word" of the example checker is a whole clause, so `block_patterns` are **substrings** of the sentence, both Simplified and Traditional: sexual and explicit terms (强奸, 性交, 做爱, 手淫, 色情, 阴茎, 阴道, 卖淫, 妓女, 嫖娼, 轮奸), suicide (自杀) and the word Tatoeba. The list is conservative and not data-derived (there is no Chinese Tatoeba pass to read), and the English side is the shared `tools/dictionary_block_en.yaml`. 306 examples were blocked; `python3 tools/dictionary_validate.py --audit-blocklist` on the pack: 0 hits. **Limit:** this is not a profanity list for Chinese; a speaker should extend it before the examples are shown without review.
 
 ## Collation and the jump list
 
@@ -77,10 +77,12 @@ Only Wiktionary's own sense examples ship (27,195). With no spaces, a "word" of 
 
 ## Search
 
-`search.strip_marks: false`, `lowercase: true`. The 10 test searches pass: 电话 and 電話 find 电话 (`hf`), 学校 and 學校 find 学校, 你好, 我, 马 and 馬 find 马 (`char`), and the English words telephone and horse find 电话 and 马. Verified with the reference reader: `馬` finds 马 first, then the compounds that list 馬 as an abbreviation; `電話` finds 电话, 电话亭, 电话卡.
+`search.strip_marks: false`, `lowercase: true`. The 10 test searches pass on the rebuild: 电话 and 電話 find 电话 (`hf`), 学校 and 學校 find 学校, 你好, 我, 马 and 馬 find 马 (`char`), and the English words telephone and horse find 电话 and 马. Verified with the reference reader: `馬` finds 马 first, then the compounds that list 馬 as an abbreviation; `電話` finds 电话, 电话亭, 电话卡.
 
 ## Odd things found
 
+* Known limits: no reading, no IPA and no pinyin (own script only); no Tatoeba; a homograph with several Traditional spellings merges them into one entry (发 發 and 髮), correct for Simplified; entries are in character order, not pinyin order. The entry order uses the collator key, which skips punctuation at the first level (so `一……也……` follows `一之为甚`).
+* Source errors seen again on the rebuild: 万难 takes the sense "late marriage" and `hf` 晚婚 from the page 晚婚, whose Simplified row says 万难, as 学校 takes 校名 below; the tool cannot tell them from homographs without a Traditional-Simplified table.
 * Wiktionary data errors the tools cannot see: the page 校名 ("school name") carries a Simplified row 学校, so 学校 got `校名` as an `hf` and its sense; the permutations of a four-character idiom (风餐露宿, 露宿风餐) are separate entries that Wiktionary links to each other, and some `hf` lists hold a word-order variant.
 * A few rare single hanzi still carry a variant as headword or `hf` (second-round simplifications such as 𬛼 for 輿): Wiktionary tags them as Simplified and aligns them with only a handful of words. A few Traditional characters stay as headwords because their aligned words do not agree (縞 with 缟, 噁).
 * The DEF gloss of 出乖弄丑 is Wiktionary's own placeholder, kept as sourced.
