@@ -1,0 +1,202 @@
+# The Ancient Greek dictionary's config (wiki/Plan-Dictionary.md,
+# Dictionary-Pack-Format.md, Dictionary-New-Language.md). Quote every scalar (YAML
+# reads an unquoted `no:` as false). Tool data only: the app does not read it; it
+# reads the pack the tools build from it.
+#
+# One pack for the app's three Greek stages. Wiktionary has ONE language,
+# "Ancient Greek", for Classical (Attic), Archaic (Homeric) and Koine Greek, so
+# the pack is built once as `grc` (Classical Greek in assets/languages.yaml) and
+# `qgh` (Archaic) and `qgk` (Koine) can reuse it or be cut from it later. The
+# extract tags many senses and forms by dialect or period (`Epic`, `Ionic`,
+# `Attic`, `Koine`, `Doric`, `Aeolic`, `Homeric`-like `Old-Attic`, `Medieval`,
+# `poetic`); they are kept and shown with the tag, so a cut by tag is possible.
+schema: 1
+language: "grc"
+name: "Ancient Greek"
+# The first (and only) script of `grc` in assets/languages.yaml is `greek`. The
+# polytonic letters (breathings, accents, iota subscript: the Greek Extended
+# block, U+1F00) are named GREEK ... too, so they pass; the 75 Cypriot-syllabary
+# and 26 letterless headwords of the extract are skipped. The source gives no
+# other-script spelling of a word (the Latin rows are romanizations), so
+# `filters.script_forms` is not used.
+scripts: ["GREEK"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Ancient Greek"
+    url: "https://kaikki.org/dictionary/Ancient%20Greek/kaikki.org-dictionary-AncientGreek.jsonl"
+    lang_code: "grc"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Ancient_Greek"
+  # Tatoeba's own code is `grc` (about 1,800 sentences, mostly New Testament and
+  # classical quotations); the translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "grc"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Proper nouns (`name`, 6,368), `suffix`,
+  # `prefix`, `interfix`, `combining_form`, `character`, `symbol`, `punct` and
+  # `syllable` are left out. `postp` (postpositions) is kept as `postp`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # A sense with any of these tags is dropped (lower case: the converter lower-
+  # cases the source's sense tags; a tag also matches as a hyphen-separated word
+  # of a longer tag). Spanish's safety set, plus what the Ancient Greek extract
+  # shows (counted on the 2026-12 extract): `euphemistic` (32 senses, mostly
+  # sexual or death euphemisms: "to fellate", "to have intercourse", "brothel";
+  # it also drops a few ordinary euphemisms for "left": ἀριστερός, εὐώνυμος),
+  # `vulgar` (16), `derogatory` (11), `reconstruction`, `nonce-word`, `no-gloss`
+  # and `empty-gloss`. The extract has no `taboo`, `offensive` or `slur` tag
+  # (kept in the list as the safety set). Dialect and period tags (`epic`,
+  # `ionic`, `attic`, `koine`, `doric`, `aeolic`, `poetic`, `medieval`,
+  # `post-classical`) are KEPT and shown: they are the Ancient Greek a learner of
+  # Homer or the New Testament meets. NOT dropped here and not droppable by
+  # config: senses whose only mark is a TOPIC (`sex`, `sexuality`, 12 senses,
+  # e.g. συνουσία "sexual intercourse", λεσβιάζω "to perform fellatio"): the
+  # converter reads `tags` and `raw_tags`, not `topics` (tool gap, reported).
+  drop_sense_tags: ["archaic", "obsolete", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "euphemistic", "taboo",
+                    "reconstruction", "nonce-word", "no-gloss", "empty-gloss"]
+  # A form row with any of these tags is dropped: Spanish's table markers, plus
+  # `misspelling`/`nonstandard`/`hypercorrect`. Matched exactly as the source
+  # writes the tag. The dialect form tags (`Ionic`, `Doric`, `Epic`, `Aeolic`,
+  # `Attic`, `Koine`, `apocopic`, `Laconian`, ...) are kept (a Homeric form is a
+  # valid thing to look up); `dual` is KEPT too (a real Ancient Greek number).
+  # `romanization` rows (69,138) are Latin and cut anyway by `forms_in_script`.
+  # Redirect rows from form-of / alt-of senses do not pass this list at all.
+  drop_form_tags: ["obsolete", "archaic", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "nonstandard", "hypercorrect"]
+  # Only forms written in Greek letters (the tables carry Latin romanizations and
+  # template names).
+  forms_in_script: true
+  # Table shorthand that is Greek script but not a word: suffix-only rows
+  # (`-ος`, with a hyphen or U+2011) and brace- or bracket-wrapped notes.
+  form_strip:
+    - "^[‑-].*$"
+    - "^.*[{}\\[\\]].*$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 800
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, on the Greek side and
+  # in the English translation (tools/dictionary_lib.py `Blocker`; the English
+  # side uses tools/dictionary_block_en.yaml). Greek words are compared after
+  # lower-casing and removing every accent, breathing and the iota subscript (the
+  # config's folding; the final sigma stays `ς`, a known tool gap), so the lists
+  # below are written in that folded, accent-less spelling.
+  # Only sure terms: sexual verbs and anatomy, the classical obscenities Wiktionary
+  # tags vulgar, prostitution, pederasty, suicide by hanging and its noose, and
+  # self-harm by phrase. LEFT OUT because ordinary words with a sexual or violent
+  # sense: γαμεω (marry), ερως, εταιρα (companion; courtesan), συνουσια
+  # (company; intercourse), αφροδισια, μοιχος/μοιχευω (adultery, in the New
+  # Testament), βιαζω (force; rape), υβριζω, πυγη (rump), κεντρον, οξος,
+  # κοιτη, καρπος (fruit; wrist), σφαζω/κτεινω alone, κρεμαννυμι alone, πνιγω alone,
+  # βαρβαρος, μαλακος (soft), κυων, λειμων, ορρος, κορυνη, σκευος, οικημα, Σοδομα.
+  max_digits: 4
+  block_words: ["σεξ", "πεος", "ψωλη", "ψωλος", "κυσθος", "κυσθοι", "σκωρ", "πορνη", "πορνος",
+                "πορναι", "πορνην", "πορνης", "πορνη", "πορνων", "πορνας", "κιναιδος", "κιναιδε",
+                "οιφω", "βινειν", "βινει", "βινεω", "αγχονη", "tatoeba"]
+  block_patterns:
+      ["^σεξ", "πορν", "πρωκτ", "κιναιδ", "^ψωλ", "^οιφ", "^βινε", "^βινητ", "^λαικαζ",
+       "λαικαστ", "^κυσθ", "^χεζ", "^σκατ", "^σκωρ", "^μαστροπ", "^παιδεραστ", "^παιδοφιλ",
+       "^πυγιζ", "^μασθευ", "^αυτοκτον", "^αυτοχειρ", "^αυτοφον", "^απαγχ", "^απηγχ", "^απηγξ",
+       "^απαγξ", "^αγχον", "^αγχοντ", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Greek side holds a Latin letter: romanisation lines, source IPA, quoted titles
+  # (the pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (kill, strangle, hang, drown,
+  # stab, cut, throw oneself, with the reflexive pronoun, before or after it; cut
+  # the veins or wrists). The reflexive stems are εαυτ, σεαυτ, εμαυτ.
+  block_phrases:
+      ["\\b(?:αποκτ|απεκτ|κτειν|εκτειν|κτεν|εκτεν|σφαζ|σφαττ|σφαξ|εσφαξ|αποσφ|απεσφ|ανελ|ανειλ|αναιρ|κρεμα|εκρεμα|πνιγ|επνιγ|πνιξ|ριψ|ερριψ|ριπτ|καταποντ|τεμν|τεμ|ετεμ|κοπτ|κοψ|εκοψ|εκοπτ|δηλητηρ|φαρμακ)\\w* (?:\\w+ ){0,3}(?:εαυτ|σεαυτ|εμαυτ)\\w*",
+       "\\b(?:εαυτ|σεαυτ|εμαυτ)\\w* (?:\\w+ ){0,3}(?:αποκτ|απεκτ|κτειν|εκτειν|κτεν|εκτεν|σφαζ|σφαττ|σφαξ|εσφαξ|αποσφ|απεσφ|ανελ|ανειλ|αναιρ|κρεμα|εκρεμα|πνιγ|επνιγ|πνιξ|ριψ|ερριψ|ριπτ|καταποντ|τεμν|τεμ|ετεμ|κοπτ|κοψ|εκοψ|εκοπτ|δηλητηρ)\\w*",
+       "\\b(?:τεμν|τεμ|ετεμ|κοπτ|κοψ|εκοψ|διαιρ)\\w* (?:\\w+ ){0,2}(?:φλεβ|καρπ)\\w*",
+       "\\b(?:φλεβ|καρπ)\\w* (?:\\w+ ){0,2}(?:τεμν|τεμ|ετεμ|κοπτ|κοψ|εκοψ|διαιρ)\\w*",
+       "\\bαφαιρ\\w* (?:\\w+ ){0,2}(?:την|τον) (?:εαυτ|ε|σ|εμ)\\w* ψυχ\\w*"]
+  link_tlds: ["gr"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "art"]
+    require_gloss_match: true
+# No IPA: tools/transcribe.py has no Ancient Greek engine (`grc` is not handled;
+# the Modern Greek engine is for Modern Greek and would give wrong sounds, e.g.
+# η, υ, ει as [i]) and decks/grc has no phonetics file, so the pack carries no
+# IPA (reported). The Greek headword is its own reading, so `reading` is false
+# (owner, 2026-12-04).
+engines:
+  reading: false
+  variety: "Ancient Greek (Classical, Archaic and Koine as Wiktionary's single language); no IPA (no engine)"
+checks:
+  - {query: "λόγος", id: "λόγος#noun", via: "h"}
+  - {query: "λογος", id: "λόγος#noun", via: "h"}
+  - {query: "ανθρωπος", id: "ἄνθρωπος#noun", via: "h"}
+  - {query: "θαλασσα", id: "θάλασσα#noun", via: "h"}
+  - {query: "λεγω", id: "λέγω#verb", via: "h"}
+  - {query: "ελεγον", id: "λέγω#verb", via: "f"}
+  - {query: "θεου", id: "θεός#noun", via: "f"}
+  - {query: "sea", id: "θάλασσα#noun", via: "g"}
+collation:
+  # The 24 letters of the Greek alphabet in order, in NFC; breathings, accents and
+  # the iota subscript are secondary differences. The final sigma ς is not a
+  # letter of its own.
+  alphabet: ["α", "β", "γ", "δ", "ε", "ζ", "η", "θ", "ι", "κ", "λ", "μ", "ν",
+             "ξ", "ο", "π", "ρ", "σ", "τ", "υ", "φ", "χ", "ψ", "ω"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case. The
+  # polytonic marks (breathings, the three accents, the iota subscript, the
+  # diaeresis, the macron and breve of long and short vowels) are not letters (an
+  # accent is only the pitch of a syllable), so a learner types plain `λογος`
+  # and finds `λόγος`. ς and σ stay different letters (the fold does not unify them).
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
