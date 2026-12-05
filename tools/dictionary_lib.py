@@ -131,6 +131,8 @@ def check_config(cfg: object, where: object = "config") -> None:
         tbx = ex.get("tatoeba")
         if tbx is not None:
             need(isinstance(tbx.get("skip_pos", []), list), "examples.tatoeba.skip_pos must be a list")
+            need(isinstance(tbx.get("exact_accent", False), bool),
+                 "examples.tatoeba.exact_accent must be true or false")
             need(isinstance(tbx.get("require_gloss_match", False), bool),
                  "examples.tatoeba.require_gloss_match must be true or false")
     flt = cfg.get("filters")
@@ -218,6 +220,9 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
     need(isinstance(flt.get("no_forms_pos", []), list)
          and all(isinstance(x, str) for x in flt.get("no_forms_pos", [])),
          "filters.no_forms_pos must be a list of part-of-speech codes")
+    dst = flt.get("drop_sense_topics", [])
+    need(isinstance(dst, list) and all(isinstance(x, str) and x.strip() for x in dst),
+         "filters.drop_sense_topics must be a list of topics, like [\"sexuality\"]")
     need(flt.get("target_fold") in (None, "search", "marks"),
          "filters.target_fold must be search or marks")
     eq = flt.get("target_equiv", [])

@@ -2243,6 +2243,160 @@ class EnglishGlossFoldTest(unittest.TestCase):
             self.assertEqual(err.items, [])
 
 
+# --- Batch 3 (2026-12): template leaks, gloss cleaner, exact accents, topics, block list ---
+
+class TemplateLeakFormTest(unittest.TestCase):
+    def test_a_form_with_braces_is_dropped_and_counted(self):
+        r = rec("kitab")
+        r["forms"] = [{"form": "{{{3}}}ো", "tags": ["plural"]}, {"form": "x}}", "tags": ["plural"]},
+                      {"form": "kitabs", "tags": ["plural"]}]
+        entries, report = dc.convert(batch_cfg(), [r])
+        self.assertEqual(entries[0]["fm"], [["kitabs", ["plural"]]])
+        self.assertEqual(report["skipped"]["form dropped: a template leak ({{ or }} in its text)"]["count"], 2)
+
+    def test_a_redirect_form_with_braces_is_dropped(self):
+        entries, report = dc.convert(batch_cfg(), [rec("dog"), form_of("{{{1}}}s", "dog")])
+        self.assertNotIn("fm", entries[0])
+        self.assertIn("form dropped: a template leak ({{ or }} in its text)", report["skipped"])
+
+
+class GlossAndEtymologyResidueTest(unittest.TestCase):
+    def test_gloss_cleaner(self):
+        f = dc.strip_gloss_residue
+        self.assertEqual(f("Bosnia<region of the country of Bosnia-Herzegovina>"), "Bosnia")
+        self.assertEqual(f("native or inhabitant of >the department of Guair\u00e1"),
+                         "native or inhabitant of the department of Guair\u00e1")
+        self.assertEqual(f("a {{{name}}} thing [Alt: {{{n}}} rook] here"), "a thing here")
+        for keep in ("an ordinary gloss (informal)", "the sign (<)", "a > b", "maps x -> y", "at least (>=)"):
+            self.assertEqual(f(keep), keep)
+
+    def test_gloss_is_cleaned_in_a_conversion_and_counted(self):
+        entries, report = dc.convert(batch_cfg(), [rec("a", gloss="Bosnia<region of the country>"),
+                                                   rec("b", gloss="{{{name}}}")])
+        self.assertEqual([e["h"] for e in entries], ["a"])
+        self.assertEqual(entries[0]["s"][0]["g"], "Bosnia")
+        self.assertEqual(report["skipped"]["gloss cleaned: template remnants, <...> notes or stray < > removed"]["count"], 2)
+
+    def test_etymology_remnants_are_stripped_or_the_etymology_dropped(self):
+        mostly = "[Alt: {{{square}}} black rook] " * 30
+        entries, report = dc.convert(batch_cfg(), [rec("apertura", etymology_text=mostly),
+                                                   rec("b", etymology_text="From Latin b. [Alt: {{{x}}} y] Then c.")])
+        by = {e["h"]: e for e in entries}
+        self.assertNotIn("ety", by["apertura"])
+        self.assertEqual(by["b"]["ety"], "From Latin b. Then c.")
+        self.assertIn("etymology dropped: more than half of it is template remnants", report["skipped"])
+
+    def test_the_etymology_arrow_is_left_alone(self):
+        entries, _ = dc.convert(batch_cfg(), [rec("a", etymology_text="From < Latin casa < Greek.")])
+        self.assertEqual(entries[0]["ety"], "From < Latin casa < Greek.")
+
+
+class ExactAccentTest(unittest.TestCase):
+    ENTS = [{"id": "sud-est#noun", "h": "sud-est", "p": "noun", "s": [{"g": "southeast"}]},
+            {"id": "facilit\u00e9#noun", "h": "facilit\u00e9", "p": "noun", "s": [{"g": "ease"}]}]
+
+    def link(self, exact, *texts):
+        cfg = batch_cfg(tatoeba={"exact_accent": exact, "require_gloss_match": False})
+        ents = copy.deepcopy(self.ENTS)
+        dx.link(cfg, ents, [pair(i + 1, t) for i, t in enumerate(texts)])
+        return {e["h"]: [x["id"] for x in e.get("ex", [])] for e in ents}
+
+    def test_off_by_default_an_unaccented_word_and_apart_words_link(self):
+        got = self.link(False, "le sud est grand", "c'est facilite totale")
+        self.assertEqual(got["sud-est"], [1])
+        self.assertEqual(got["facilit\u00e9"], [2])
+
+    def test_on_accents_and_hyphens_must_match(self):
+        got = self.link(True, "le sud est grand", "c'est facilite totale")
+        self.assertEqual(got, {"sud-est": [], "facilit\u00e9": []})
+        got = self.link(True, "le vent du sud-est", "quelle facilit\u00e9 totale")
+        self.assertEqual(got, {"sud-est": [1], "facilit\u00e9": [2]})
+
+    def test_config_check(self):
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(batch_cfg(tatoeba={"exact_accent": "yes"}), "t")
+
+
+class DropSenseTopicsTest(unittest.TestCase):
+    def convert(self, **flt):
+        a = rec("a")
+        a["senses"] = [{"glosses": ["g1"], "topics": ["Sexuality"]}, {"glosses": ["g2"], "topics": ["anatomy"]}]
+        b = rec("b")
+        b["senses"] = [{"glosses": ["g1"], "topics": ["sex"]}]
+        return dc.convert(batch_cfg(filters=flt), [a, b])
+
+    def test_senses_with_a_listed_topic_are_dropped_and_the_empty_entry_too(self):
+        entries, report = self.convert(drop_sense_topics=["sexuality", "sex"])
+        self.assertEqual([(e["h"], [s["g"] for s in e["s"]]) for e in entries], [("a", ["g2"])])
+        self.assertEqual(report["skipped"]["sense dropped: topic sexuality (filters.drop_sense_topics)"]["count"], 1)
+        self.assertIn("record dropped: no usable sense", report["skipped"])
+
+    def test_without_the_key_nothing_is_dropped(self):
+        entries, _ = self.convert()
+        self.assertEqual([e["h"] for e in entries], ["a", "b"])
+
+    def test_the_lean_extract_keeps_topics(self):
+        self.assertIn("topics", df.KEEP_SENSE)
+
+    def test_config_check(self):
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(batch_cfg(filters={"drop_sense_topics": "sex"}), "t")
+
+
+class BlockListBatch3Test(unittest.TestCase):
+    def setUp(self):
+        self.b = dl.Blocker(dl.load_config("es"))
+
+    def test_new_terms_block_a_translation(self):
+        for text in ("He was tortured.", "They torture animals.", "Torturing a cat.", "She was strangled.",
+                     "He strangles it.", "A busty girl.", "That big busted blonde was dumb as a rock.",
+                     "A big-busted woman.", "Sexual assault is a crime.", "Sexual abuse.", "Sexual violence.",
+                     "A gang rape.", "The rapist ran."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+
+    def test_look_alike_words_are_not_blocked(self):
+        for text in ("Grape juice.", "The curtains were draped.", "My therapist helps.", "Strangely quiet.",
+                     "A tortuous road.", "A busted pipe.", "The bust of Caesar.", "Rapeseed oil.", "Scrape it."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+    def test_plain_kill_and_murder_stay_allowed(self):
+        for text in ("They kill time.", "A murder mystery."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+
+class ExactAccentSeparatorTest(unittest.TestCase):
+    def link(self, heads, *texts):
+        cfg = batch_cfg(tatoeba={"exact_accent": True, "require_gloss_match": False})
+        ents = [{"id": f"{h}#noun", "h": h, "p": "noun", "s": [{"g": "thing"}]} for h in heads]
+        dx.link(cfg, ents, [pair(i + 1, t) for i, t in enumerate(texts)])
+        return {e["h"]: [x["id"] for x in e.get("ex", [])] for e in ents}
+
+    def test_a_headword_with_a_hyphen_and_a_space(self):
+        got = self.link(["est-ce que"], "est-ce que tu viens", "est ce que tu viens")
+        self.assertEqual(got["est-ce que"], [1])
+        got = self.link(["porte-monnaie \u00e9lectronique"], "un porte-monnaie \u00e9lectronique", "un porte monnaie \u00e9lectronique")
+        self.assertEqual(got["porte-monnaie \u00e9lectronique"], [1])
+
+    def test_a_plain_hyphenated_headword_still_needs_its_hyphen(self):
+        got = self.link(["sud-est"], "le sud est grand", "le vent du sud-est")
+        self.assertEqual(got["sud-est"], [2])
+
+
+class GlossSymbolResidueTest(unittest.TestCase):
+    def test_symbols_are_kept(self):
+        for keep in ("I <3 you", "x>y", "if x<5 then", "a <-> b", "the symbols (<) and (>)", "the sign (<)",
+                     "a > b", "maps x -> y", "at least (>=)", "an ordinary gloss (informal)"):
+            self.assertEqual(dc.strip_gloss_residue(keep), keep)
+
+    def test_residue_is_cleaned(self):
+        for gloss, want in (("Bosnia<region of the country of Bosnia-Herzegovina>", "Bosnia"),
+                            ("native or inhabitant of >the department of Guair\u00e1",
+                             "native or inhabitant of the department of Guair\u00e1"),
+                            ("Foo <b>bar</b> baz", "Foo bar baz"),
+                            ("a {{{name}}} thing [Alt: {{{n}}} rook] here", "a thing here")):
+            self.assertEqual(dc.strip_gloss_residue(gloss), want)
+
+
 if __name__ == "__main__":
     unittest.main()
 
