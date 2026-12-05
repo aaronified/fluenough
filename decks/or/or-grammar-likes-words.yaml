@@ -1,0 +1,61 @@
+schema: 1
+id: "or-grammar-likes-words"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "or-4800"
+    target: "ଭଲ ପାଇବା"
+    reading: "bhala pāibā"
+    ipa: "bʱɔlɔ paiba"
+    phonetic: "[bʱɔlɔ paiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଚା ଭଲ ପାଏ।"
+        reading: "mũ cā bhala pāe."
+        ipa: "mũ t͡ʃa bʱɔlɔ pae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଚା", ref: "or-4271" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ପାଏ", ref: "or-1029" }
+      - target: "ସେ ଭାତ ଭଲ ପାଏ ନାହିଁ।"
+        reading: "se bhāta bhala pāe nāhĩ."
+        ipa: "se bʱat̪ɔ bʱɔlɔ pae n̪aɦĩ"
+        bases:
+          - { word: "ସେ", ref: "or-0453" }
+          - { word: "ଭାତ", ref: "or-4200" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ପାଏ", ref: "or-1029" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-4801"
+    target: "ପସନ୍ଦ"
+    reading: "pasanda"
+    ipa: "pɔsɔn̪d̪ɔ"
+    phonetic: "[pɔsɔn̪d̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମାଛ ପସନ୍ଦ କରେ।"
+        reading: "mũ mācha pasanda kare."
+        ipa: "mũ mat͡ʃʰɔ pɔsɔn̪d̪ɔ kɔɾe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ମାଛ", ref: "or-4214" }
+          - { word: "କରେ", ref: "or-1007" }
+      - target: "ତୁମେ କଣ ପସନ୍ଦ କର?"
+        reading: "tume kaṇa pasanda kara?"
+        ipa: "t̪ume kɔɳɔ pɔsɔn̪d̪ɔ kɔɾɔ"
+        bases:
+          - { word: "ତୁମେ", ref: "or-0452" }
+          - { word: "କଣ", ref: "or-0401" }
+          - { word: "କର", ref: "or-1007" }
