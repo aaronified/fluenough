@@ -146,18 +146,33 @@ path's order (a later slice, it needs the path); listing the answers file in
 it) and the bank as a shared file, both with the drill; and the file kinds in
 `wiki/Deck-Format.md`.
 
+## Built: the English bank and Telugu answers (decks-live)
+
+`decks/sentence-bank-en.yaml` (276 sentences over 41 grammar steps, #1781) and
+`decks/te/te-sentence-answers.yaml` are on `decks-live`. The step ids are
+therefore pinned by the bank: they are the grammar-step ids of the Telugu path
+(`decks/te/te-path.yaml`), and another course maps its own grammar units onto
+them when it writes its answers.
+
 ## To decide
 
-- **Cloze:**
-  - ~~typed only, or also chosen from a few words as its easier grade~~:
-    settled (owner, 2026-10-08, #235): cloze is chosen as its easier grade
-    and typed as its harder one (ADR-0034);
-  - whether it comes before the bank's sentences, from the first sentence
-    cards, or with them.
-- Typed, tiles or spoken, or each in turn as the sentence is learnt.
-- How many bank sentences per grammar step.
-- The format of the bank and of a course's answers. A new file kind needs
-  the owner's answer (AGENTS.md).
+Settled (owner, 2026-11-27: sentence building is tiles only; cloze is the
+chosen-answer grade; the typed grade is dropped):
+
+- **How a sentence is answered:** tiles only, as the word-order plan makes
+  them (`word-order-tiles.md`). No typed and no spoken answer.
+- **Cloze:** chosen from tiles only, as its own step before the whole
+  sentence is built; ADR-0034's typed grade is not built. The typed-only
+  versus chosen question (owner, 2026-10-08, #235) is closed the same way.
+- **The format of the bank and of a course's answers:** slice 2 above.
+
+Still open:
+
+- Whether cloze comes before the bank's sentences, from the first sentence
+  cards, or with them. Slice 1 already asks it from existing cards.
+- How many bank sentences per grammar step (the bank has 6 to 16).
+- How a bank sentence is scheduled and unlocked in the app (see the drill
+  question in #222).
 
 ## Estimate
 
