@@ -1,7 +1,8 @@
 /// What the Android home-screen widgets show (#108): the shown language,
 /// the cards due and the streak (small, 2 by 1), and the languages with the
-/// most cards due and a Start button (medium, 2 by 2). Pure Dart, so it tests with no device; the
-/// platform side only stores the text this makes and draws it.
+/// most cards due and a Start button (medium, 2 by 2). Pure Dart, so it tests
+/// with no device; the platform side only stores the text this makes and
+/// draws it.
 ///
 /// The widget draws from stored text and never runs the app, so it cannot
 /// work out a new day for itself. The text for today and for the next day
@@ -170,13 +171,14 @@ class HomeWidgetSummary {
     HomeWidgetTexts texts,
     int Function(HomeWidgetLanguageDue language) countOf,
   ) {
-    final due = <HomeWidgetLanguageDue>[
-      for (final language in languages)
-        if (countOf(language) > 0) language,
-    ]..sort((a, b) {
-      final byCount = countOf(b).compareTo(countOf(a));
-      return byCount != 0 ? byCount : a.name.compareTo(b.name);
-    });
+    final due =
+        <HomeWidgetLanguageDue>[
+          for (final language in languages)
+            if (countOf(language) > 0) language,
+        ]..sort((a, b) {
+          final byCount = countOf(b).compareTo(countOf(a));
+          return byCount != 0 ? byCount : a.name.compareTo(b.name);
+        });
     return <String>[
       for (final language in due.take(mediumRows))
         texts.languageDue(language.name, countOf(language)),
