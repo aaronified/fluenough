@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import '../data/sentence_bank.dart';
 import '../models/card.dart';
 import '../models/reading.dart' show QuestionCard;
 import 'unlocks.dart' show isSentenceCard;
@@ -155,6 +156,30 @@ class ClozeSource {
   List<WordSpan> get spans => wordSpans(target, given: words);
 }
 
+/// The cloze sentences of a course's answers to the sentence bank
+/// (wiki/Plan-Sentence-Building.md): the sentence in the language learned,
+/// its tiles as its words, its reading, and the bank's English as its
+/// meaning. An answer the bank lacks is left out.
+List<ClozeSource> bankClozeSources(
+  SentenceBank bank,
+  SentenceAnswers answers,
+) {
+  final out = <ClozeSource>[];
+  for (final answer in answers.answers) {
+    final sentence = bank.byId(answer.id);
+    if (sentence == null) continue;
+    out.add(
+      ClozeSource(
+        target: answer.target,
+        native: sentence.text,
+        reading: answer.reading,
+        words: answer.tiles,
+      ),
+    );
+  }
+  return out;
+}
+
 /// The word a gap is: where it stands in a sentence, and the card of the
 /// known word it is.
 typedef ClozeGap = ({int index, Card word});
@@ -299,6 +324,7 @@ class ClozeBank {
     required Iterable<Card> cards,
     required this.isKnown,
     this.minKnown = kClozeMinKnown,
+    this.bankSources = const <ClozeSource>[],
   }) {
     for (final card in cards) {
       if (!_isWord(card)) continue;
@@ -317,6 +343,14 @@ class ClozeBank {
 
   /// How many known words a sentence needs.
   final int minKnown;
+
+  /// The sentences of the sentence bank's answers ([bankClozeSources]). Each
+  /// is asked on the word cards it is made of, and only once every one of its
+  /// words is known (no step-to-unit mapping yet); the gap is the card's own
+  /// word, as for an example, so a bank sentence has no schedule of its own.
+  final List<ClozeSource> bankSources;
+
+  Map<String, List<ClozeSource>>? _bankByCard;
 
   final Map<String, Card> _byId = <String, Card>{};
   final List<Card> _words = <Card>[];
@@ -341,11 +375,42 @@ class ClozeBank {
       if (isKnown(card.id)) card,
   ];
 
+  /// The bank sentences whose every word is known, by the cards of their
+  /// words.
+  Map<String, List<ClozeSource>> get _bankIndex =>
+      _bankByCard ??= _indexBank();
+
+  Map<String, List<ClozeSource>> _indexBank() {
+    final index = <String, List<ClozeSource>>{};
+    for (final source in bankSources) {
+      final spans = source.spans;
+      if (spans.length < minKnown) continue;
+      final ids = <String>{};
+      var allKnown = true;
+      for (final span in spans) {
+        final key = clozeKey(source.target.substring(span.start, span.end));
+        final card = _cardOf(source, key);
+        if (card == null || !isKnown(card.id)) {
+          allKnown = false;
+          break;
+        }
+        ids.add(card.id);
+      }
+      if (!allKnown) continue;
+      for (final id in ids) {
+        (index[id] ??= <ClozeSource>[]).add(source);
+      }
+    }
+    return index;
+  }
+
   /// The sentences [card] is asked a cloze on, each with the one word of
   /// them a gap may be, or null for any known word. A sentence card's own
   /// sentence (a gap of any known word) and its examples; for any other
   /// card, its examples, with the card's own word as the gap, since what is
   /// reviewed is that word.
+  /// A word card is also asked on the bank sentences whose every word is
+  /// known ([bankSources]).
   List<(ClozeSource, String?)> sourcesOf(Card card) {
     if (card is QuestionCard ||
         card.rule != null ||
@@ -361,6 +426,9 @@ class ClozeBank {
         // this one.
         if (example.language == null)
           (ClozeSource.ofExample(example), sentence ? null : card.id),
+      if (!sentence)
+        for (final source in _bankIndex[card.id] ?? const <ClozeSource>[])
+          (source, card.id),
     ];
   }
 

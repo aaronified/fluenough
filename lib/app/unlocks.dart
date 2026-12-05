@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import '../core/data/sentence_bank.dart';
+import '../core/logs/log_entry.dart' show describeError;
 import '../core/models/card.dart';
 import '../core/models/deck.dart' show DeckKind;
 import '../core/models/review_event.dart';
@@ -81,8 +83,35 @@ extension UnlockState on AppState {
             if (entry.deck.kind == DeckKind.vocab) ...entry.cards,
         ],
         isKnown: gate.isWordKnown,
+        bankSources: _bankClozeSourcesOf(language),
       ),
     );
+  }
+
+  /// The sentences of [language]'s answers to the sentence bank, from the
+  /// deck-owned files downloaded with the decks (Plan-Sentence-Building): none
+  /// where the language has no answers, or the app has not downloaded them.
+  /// Never throws: what cannot be read costs the bank sentences, not the
+  /// cloze.
+  List<ClozeSource> _bankClozeSourcesOf(String language) {
+    try {
+      final texts = deckDownloads?.sharedTexts;
+      final answersText =
+          texts?['decks/$language/$language-sentence-answers.yaml'];
+      if (texts == null || answersText == null) return const <ClozeSource>[];
+      final answers = parseSentenceAnswers(answersText);
+      final bankText = texts['decks/sentence-bank-${answers.bank}.yaml'];
+      if (bankText == null) return const <ClozeSource>[];
+      final bank = parseSentenceBank(bankText);
+      final kept = answers.forBank(bank);
+      for (final problem in <String>[...bank.problems, ...kept.problems]) {
+        log.warning('Sentence bank: $problem');
+      }
+      return bankClozeSources(bank, kept);
+    } on Object catch (e, stack) {
+      log.warning(describeError('The sentence bank of $language', e, stack));
+      return const <ClozeSource>[];
+    }
   }
 
   /// Whether [card] can be asked as a cloze now.

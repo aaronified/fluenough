@@ -9,6 +9,7 @@ import '../data/creators.dart';
 import '../data/deck_parser.dart';
 import '../data/recommendations.dart';
 import '../data/sections.dart';
+import '../data/sentence_bank.dart';
 import '../data/themes.dart';
 import 'app_version.dart';
 
@@ -30,6 +31,10 @@ const Map<String, String> sharedKinds = <String, String>{
 final Map<RegExp, String> _sharedKindPatterns = <RegExp, String>{
   RegExp(r'^decks/creators/[a-z]{2,3}\.yaml$'): 'creators',
   RegExp(r'^decks/recommendations/[a-z]{2,3}\.yaml$'): 'recommendations',
+  // The sentence bank and a course's answers to it (Plan-Sentence-Building).
+  RegExp(r'^decks/sentence-bank-[a-z]{2,3}\.yaml$'): 'sentence-bank',
+  RegExp(r'^decks/([a-z]{2,3})/\1-sentence-answers\.yaml$'):
+      'sentence-answers',
 };
 
 /// The `kind` of the shared file at [path], or null for a path this app does
@@ -50,6 +55,8 @@ const Map<String, int> supportedSharedSchemas = <String, int>{
   'sections': 1,
   'creators': supportedCreatorsSchema,
   'recommendations': supportedRecommendationsSchema,
+  'sentence-bank': supportedSentenceBankSchema,
+  'sentence-answers': supportedSentenceBankSchema,
 };
 
 final RegExp _hex64 = RegExp(r'^[0-9a-f]{64}$');
@@ -189,6 +196,19 @@ String? checkSharedText(String path, String text) {
       final file = parseRecommendations(text, source: source);
       if (file.languageCode != named) {
         return '$path is for language ${file.languageCode}';
+      }
+    }
+    if (kind == 'sentence-bank') {
+      final file = parseSentenceBank(text, source: source);
+      final code = named.substring('sentence-bank-'.length);
+      if (file.language != code) {
+        return '$path is for language ${file.language}';
+      }
+    }
+    if (kind == 'sentence-answers') {
+      final file = parseSentenceAnswers(text, source: source);
+      if (named != '${file.language}-sentence-answers') {
+        return '$path is for language ${file.language}';
       }
     }
     return null;
