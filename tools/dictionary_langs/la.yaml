@@ -92,7 +92,9 @@ filters:
   # words, case insensitive. The crude words and the slang for the act are dropped; anatomical
   # words (penis, vagina, anus) stay, they are ordinary dictionary words.
   drop_gloss_patterns:
-    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!-?up\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus)|condoms?)\b'
+    # Scribal abbreviations (aꝫ, ꝑ, suꝑficiale): a letter of a medieval abbreviation system.
+    - '(?i)^scribal abbreviation'
   drop_sense_topics: ["sexuality"]
   # Form-of targets are written with macrons (`ciō`), the headwords plain (`cio`): look
   # a target up by the search key (marks and case folded) when no headword is spelled
@@ -106,11 +108,24 @@ filters:
   # glosses ("a kind of ...", "the act of ...", "synonym of ...") start with no prefix and stay.
   gloss_form_of:
     - pattern: '^((?:(?! of ).)+) of (\S+)(?:[ ,:;].*)?$'
-      prefixes: ["first-person", "second-person", "third-person", "ablative/dative",
+      prefixes: ["early first-person", "early second-person", "early third-person",
+                 "3rd conjugation", "genitive/ablative", "genetive",
+                 "present active", "present passive", "perfect active", "perfect passive",
+                 "future active", "future passive", "imperfect active", "imperfect passive",
+                 "pluperfect active", "pluperfect passive",
+                 "first-person", "second-person", "third-person", "ablative/dative",
                  "genitive/vocative", "genitive/locative", "accusative/vocative",
-                 "nominative/vocative", "accusative/ablative", "dative/ablative",
+                 "nominative/vocative", "accusative/ablative", "accusative/nominative", "dative/ablative",
                  "nominative/accusative", "(Old Latin)", "genitive", "accusative",
                  "dative", "ablative", "nominative", "vocative", "locative"]
+    - pattern: '^(haplological form) of (\S+)(?:[ ,:;(].*)?$'
+      prefixes: ["haplological form"]
+  # Headwords and forms the source writes with a medieval scribal-abbreviation letter
+  # (Latin Extended-D, U+A720..U+A7FF: ꝑ ꝫ ꝓ) or a combining mark (aͣ): not Latin words.
+  headword_drop: ["[\uA720-\uA7FF\u0300-\u036F]"]
+  # Wiktionary's analytic forms ("abacinātus + present active indicative of sum"):
+  # source notes, not words. The whole row is cut, the empty form skipped.
+  form_strip: ["^.* \\+ .*$", "^.*[\uA720-\uA7FF].*$"]
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -213,7 +228,7 @@ examples:
 # written in its own script).
 engines:
   reading: false
-  variety: "Latin; no pronunciation is shipped"
+  variety: "No pronunciation is shipped for this language"
 checks:
   - {query: "puella", id: "puella#noun", via: "h"}
   - {query: "amo", id: "amo#verb", via: "h"}

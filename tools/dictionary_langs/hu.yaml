@@ -95,7 +95,7 @@ filters:
   # words, case insensitive. The crude words and the slang for the act are dropped; anatomical
   # words (penis, vagina, anus) stay, they are ordinary dictionary words.
   drop_gloss_patterns:
-    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!-?up\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus)|condoms?)\b'
   drop_sense_topics: ["sexuality"]
   # The Hungarian tables hold their own notes as rows (`back harmony`,
   # `definite forms are not used`, `intransitive verb`, `Two additional past
@@ -105,6 +105,7 @@ filters:
   # the few forms of a multi-word headword (a phrase) are not kept.
   form_strip:
     - "^.* .*$"
+    - "^\\d.*$"
   # A sense whose whole gloss is "<description> of <word>" for one of these
   # descriptions is a form row of that word (the possessive, participle,
   # essive and object-conjugation forms the source writes as plain glosses);
@@ -114,6 +115,9 @@ filters:
     - pattern: '^((?:(?! of ).)+) of (\S+)(?:[ ,:;].*)?$'
       prefixes: ["first-person", "second-person", "third-person", "verbal participle",
                  "essive-modal", "essive-formal", "unique identification form"]
+  # Digit-led headwords (1970-es, 2020-as, MP3-lejátszó) are not words of the language's
+  # alphabet; digit-led form strings ("1-es") are cut like the forms with a space.
+  headword_drop: ["^\\d", "^(?i:mp\\d)"]
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
@@ -223,14 +227,16 @@ examples:
        "^szarjank", "^buzi", "^néger", "^mongoloid", "^rohadék", "^óvszer", "^gumióvszer",
        "^kondom", "megerőszak", "^öngyilk", "^felakaszt", "^pornó", "^tatoeba",
        "^kanos", "^mell(?:ei|eid|eim|eik|eink|eitek)$", "^töke(?:i|im|id|ik|ink|itek|it)?$", "^tökét$",
-       "^heréj", "^okádék", "^beszar", "^meztelen", "^fing(?:ik|ott|ni|ás|j|om|od)?$"]
+       "^heréj", "^okádék", "^beszar", "^meztelen", "^fing(?:ik|ott|ni|ás|j|om|od)?$",
+       "^fajtalankod", "^fallik", "^strici"]
   # Regular expressions searched in the whole sentence (folded, single spaces):
   # self-harm phrases whose words are all ordinary (kill oneself, hang, drown,
   # shoot, burn oneself, cut the wrists, throw oneself in front of a train, end
   # one's life), `nemi erőszak` (rape), and the curse `a fene egye meg` is
   # left alone. Hungarian reflexive: magam, magad, magát, magunkat, magatokat.
   block_phrases:
-      ["\\bnemi erőszak", "\\bkötél általi\\b",
+      ["\\bnemi erőszak", "\\bkötél általi\\b", "\\bhegedül\\b (?:\\w+ ){0,6}megöl\\w*",
+       "\\bmegszabadított testét",
        "\\begy (?:\\w+ )?barom\\b", "\\bbarom vagy\\b", "\\bkissé fogyatékos\\b",
        "\\bte fogyatékos\\b", "\\bfogyatékos vagy\\b",
        "\\bmegöl(?:ni|tem|ted|te|tük|tétek|ték|töm|öm|öd|i|ik|ném|néd|né|nénk|nék|je|jem|jed)\\b (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
@@ -275,7 +281,7 @@ examples:
 # 2026-12-04).
 engines:
   reading: false
-  variety: "Hungarian; no pronunciation is shipped"
+  variety: "No pronunciation is shipped for this language"
 # Searches the built pack must answer (a gate of dictionary_validate.py).
 checks:
   - {query: "ház", id: "ház#noun", via: "h"}
