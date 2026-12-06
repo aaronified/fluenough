@@ -996,3 +996,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-0103 | sound-differences | note | The gloss 'paternal grandfather' is the dictionary's; the pack also lists دادو for 'elder brother; father'; confirm the two words are not confused | SD-100 | 2026-12-06 |
 | sd-0126 | sound-differences | word | پاڻ 'self' is given as a pronoun with no vowel after the ṇ (the dictionary's spelling पाण); confirm the reading and that no final vowel is said | SD-100 | 2026-12-06 |
 | sd-0102 | sound-differences | note | ڄار is paired with ٻار (sd-0023) as two implosives made at different places; confirm that the pair is a useful contrast | SD-100 | 2026-12-06 |
+| unit-level | grammar-be-verb | example | sentences sd-4000 to sd-4015 are derived from course words and the table, not taken from a source: confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-be-verb | word | the negative forms of the present of be (ناهيان, ناهين, ناهي, ناهيون, ناهيو, ناهن) had no source and are not taught: supply and confirm them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-be-verb | word | third plural آهن is taken from the UDHR text on Wikipedia while Grierson's table has آهني: confirm which is standard | SD-grammar | 2026-12-06 |
+| unit-level | grammar-be-verb | ipa | readings and ipa come from tools/transcribe.py sd on the Devanagari spelling: confirm the vowels of آهيان, آهيون and آهيو | SD-grammar | 2026-12-06 |

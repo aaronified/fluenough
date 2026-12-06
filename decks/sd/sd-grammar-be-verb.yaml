@@ -1,0 +1,38 @@
+# Sindhi grammar unit be-verb. The present of هئڻ (huaṇu), to be, for each person: forms from Grierson's table (en.wikipedia 'Sindhi language', Verbs, Copula), third plural from the Wikipedia UDHR sample. Readings and IPA come from tools/transcribe.py sd, never by hand. Derived by the builder and not checked by a Sindhi speaker.
+schema: 1
+id: "sd-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["aun", "tun", "hu", "asin", "tavhin", "hi"]
+  entries:
+    - lemma: "آهي"
+      key: "ahe"
+      reading: "āhe"
+      ipa: "ɑːheː"
+      forms:
+        "aun": "آهيان"
+        "tun": "آهين"
+        "hu": "آهي"
+        "asin": "آهيون"
+        "tavhin": "آهيو"
+        "hi": "آهن"
+      readings:
+        "aun": "āhiyāṁ"
+        "tun": "āhīṁ"
+        "hu": "āhe"
+        "asin": "āhiyūṁ"
+        "tavhin": "āhiyo"
+        "hi": "āhin"
+      ipas:
+        "aun": "ɑːhɪjɑ̃ː"
+        "tun": "ɑːhĩː"
+        "hu": "ɑːheː"
+        "asin": "ɑːhɪjũː"
+        "tavhin": "ɑːhɪjoː"
+        "hi": "ɑːhɪn"
