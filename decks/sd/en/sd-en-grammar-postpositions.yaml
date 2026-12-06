@@ -1,0 +1,33 @@
+schema: 1
+id: "sd-en-grammar-postpositions"
+kind: "layer"
+core: "sd-grammar-postpositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Small words after the noun"
+license: "CC-BY-SA-4.0"
+description: "The Sindhi small words that follow a noun or pronoun: to, of, with, in, on, near, towards, from, for. Derived from the English Wikipedia table of case markers and the dictionary pack. Not yet checked by a Sindhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Small words after the noun"
+  slot_name: "small word"
+  slots:
+    "khe": "to, for the one it is done to: کي (khe)"
+    "jo": "of: جو (jo)"
+    "san": "with: سان (sāṁ)"
+    "men": "in: ۾ (meṁ)"
+    "te": "on, at: تي (ṭe)"
+    "vati": "near, at the home of; has: وٽ (vaṭi)"
+    "danhan": "towards: ڏانهن (d̄āṁhaṁ)"
+    "khan": "from: کان (khāṁ)"
+    "lai": "for: لاءِ (lāi)"
+  entries:
+    "chokiro": "boy"
+    "dado": "paternal grandfather"
+    "bari": "child"
+    "shagird": "student, pupil"
+    "bheni": "sister"
+    "zal": "woman, wife"
+    "aun": "I"
+    "tun": "you (one person)"
+    "asin": "we"
+  notes: "Sindhi puts a small word after the noun, and the noun is in its oblique form first. A masculine noun in -o ends in -e in the oblique: ڇوڪري (chokire) from ڇوڪرو (chokiro), boy. In the Perso-Arabic script that is spelled like ڇوڪري (chokirī), girl, so the sentence shows which is meant. Many nouns do not change: ٻار (b̄āru), شاگرد (śāgirdu), ڀيڻ (bheṇ) and زال (zāl) are the same before a small word. The pronouns have their own oblique forms: مون (mūṁ) for I, تو (to) for you and اسان (asāṁ) for we. کي (khe) marks the one something is done to, سان (sāṁ) is with, ۾ (meṁ) is in, تي (ṭe) is on or at, وٽ (vaṭi) is near, at the home of, or has, ڏانهن (d̄āṁhaṁ) is towards, کان (khāṁ) is from and لاءِ (lāi) is for. جو (jo) is of, and it agrees with the thing owned, not with the owner: جو (jo) for one masculine thing, جا (jā) for several, جي (jī) for one feminine thing and جون (jūṁ) for several feminine things. I and you have their own words for my and your: منهنجو (muṁhiñjo) and تنهنجو (tuṁhiñjo); the table gives none for we. The forms and meanings are from the case-marker table on the English Wikipedia page for the Sindhi language and from the dictionary pack. A noun's oblique form is taught only where a source gives it."

@@ -1000,3 +1000,10 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | grammar-be-verb | word | the negative forms of the present of be (ناهيان, ناهين, ناهي, ناهيون, ناهيو, ناهن) had no source and are not taught: supply and confirm them | SD-grammar | 2026-12-06 |
 | unit-level | grammar-be-verb | word | third plural آهن is taken from the UDHR text on Wikipedia while Grierson's table has آهني: confirm which is standard | SD-grammar | 2026-12-06 |
 | unit-level | grammar-be-verb | ipa | readings and ipa come from tools/transcribe.py sd on the Devanagari spelling: confirm the vowels of آهيان, آهيون and آهيو | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | example | sentences sd-4100 to sd-4114 are derived from course words, not taken from a source: confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | the oblique of ڇوڪرو and ڏاڏو is spelled like the girl and grandmother words in print: confirm that print does not mark the difference | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | the table gives no genitive for we, so that cell is empty; اسان جو is not taught: confirm and add | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | oblique singulars of ٻار, شاگرد, ڀيڻ and زال are taken as unchanged from the pack and Wikipedia tables: confirm | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | example | sd-4113 uses کي for having (مون کي ٻه ڀائر آهن) and is derived: confirm it is natural beside مون وٽ | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | note | ڏانهن has no sentence because the motion verbs come later and no static sentence is natural: confirm and add one in the present unit | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | the other markers (مان, تان, منجهه, تائين, سنڌو, ڪني) and the longer ones such as جي اندر are not taught: add them | SD-grammar | 2026-12-06 |
