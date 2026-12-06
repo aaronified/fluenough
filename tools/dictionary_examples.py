@@ -69,6 +69,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import dictionary_lib as dl  # noqa: E402
+from dictionary_convert import DEDUPE_MARKS_DEFAULT  # noqa: E402
 
 RARE_BELOW = 3
 HYPHENS = ("-", "\u2010", "\u2011")
@@ -137,6 +138,7 @@ class Linker:
                 if info_only and dl.dropped_tags(ftags, info_only):
                     continue        # a classifier is shown, not a word a sentence is linked by
                 self._add(self.form, self.form_f, f, i)
+        self._add_unstressed_form_keys()
         self.segmenter = tb.get("segmenter")
         if self.segmenter:
             self.seg_max = max((len(k) for k in [*self.head, *self.form] if " " not in k), default=1)
@@ -165,6 +167,27 @@ class Linker:
                 out.append(run[i:i + n])
                 i += n
         return out, [False] * len(out)
+
+    def _add_unstressed_form_keys(self) -> None:
+        """`filters.forms_dedupe_marks` keeps only the marked twin of a form row,
+        so a form is also indexed without those marks (the default acute and
+        grave, or the marks the setting names): a sentence word typed without
+        the stress still finds it. Only a key no word already has, and only when
+        one entry owns it, so no existing link can become ambiguous."""
+        dd = (self.cfg.get("filters") or {}).get("forms_dedupe_marks")
+        marks = (DEDUPE_MARKS_DEFAULT if dd is True else dd) if dd else None
+        if not marks or not (self.cfg.get("search") or {}).get("strip_marks"):
+            return
+        drop = set(marks)
+        extra: dict[str, set[int]] = {}
+        for key, got in self.form.items():
+            bare = unicodedata.normalize("NFC", "".join(
+                c for c in unicodedata.normalize("NFD", key) if c not in drop))
+            if bare != key and bare not in self.form:
+                extra.setdefault(bare, set()).update(got)
+        for bare, got in extra.items():
+            if len(got) == 1:
+                self.form[bare] = sorted(got)
 
     def _add(self, exact: dict, folded: dict, text: str, i: int) -> None:
         ws = words(text, **self.word_opts)
