@@ -79,7 +79,10 @@ void main() {
       rail.onPick(i);
     }
     await tester.pumpAndSettle();
-    final header = _onWords(find.text('G'));
+    final header = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.text('G'),
+    );
     expect(header, findsWidgets);
     expect(tester.getTopLeft(header.first).dy, lessThan(300));
     expect(_onWords(find.text('g0000')), findsOneWidget);

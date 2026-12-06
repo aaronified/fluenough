@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart' show RenderAbstractViewport;
+import 'package:flutter/rendering.dart' show RenderSliver;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
@@ -699,15 +699,21 @@ class _DictionaryViewState extends State<_DictionaryView> {
   late final ScrollController _scroll = ScrollController()
     ..addListener(_onScroll);
 
-  /// The scroll offset of each letter header that is built now.
+  /// The scroll offset at which each letter's header starts, for each header
+  /// that is built now: where its sliver begins in the scrollable's content,
+  /// the same whether the header is pinned at the top or not (the viewport's
+  /// `getOffsetToReveal` is not, for a pinned header).
   Map<int, double> _builtOffsets() {
     final built = <int, double>{};
     for (final MapEntry(key: i, value: key) in _headerKeys.entries) {
-      final box = key.currentContext?.findRenderObject();
-      if (box == null || !box.attached) continue;
-      final viewport = RenderAbstractViewport.maybeOf(box);
-      if (viewport == null) continue;
-      built[i] = viewport.getOffsetToReveal(box, 0).offset;
+      RenderObject? node = key.currentContext?.findRenderObject();
+      if (node == null || !node.attached) continue;
+      while (node != null && node is! RenderSliver) {
+        node = node.parent;
+      }
+      if (node is RenderSliver && node.attached) {
+        built[i] = node.constraints.precedingScrollExtent;
+      }
     }
     return built;
   }
