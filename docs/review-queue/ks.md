@@ -50,6 +50,16 @@ Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). 
 | ks-2128 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
 | ks-2133 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
 | ks-2134 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2144 | food | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2144 | food | meaning | the pack gives cooked rice, boiled rice and a meal; check which sense is common | deck builder, wave 2a | 2026-12-06 |
+| ks-2150 | food | meaning | the pack gives broth, soup and juice; check which sense is common | deck builder, wave 2a | 2026-12-06 |
+| ks-2151 | food | meaning | the pack gives a vegetable sauce or stew and a dish of food; check the meaning | deck builder, wave 2a | 2026-12-06 |
+| ks-2154 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2156 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2162 | food | reading | the Perso-Arabic marks read sam̐gtar but the pack's Devanagari spelling reads sam̐gatar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2176 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2178 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2192 | market | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
 
 Questions about a whole unit or the course, and words left out (old table; never asked of one card):
 
@@ -72,3 +82,12 @@ Questions about a whole unit or the course, and words left out (old table; never
 | skipped | work | skipped as repeats of a concept already taught: a second doctor word (1305), shopkeeper variant (1309, also a caste name), master (1407), apprentice (747), watchman (644), military man (1231), police chief (1010) | deck builder, wave 2a | 2026-12-06 |
 | unit-level | numbers-big | no number has an example sentence: the pack gives none and no frame fits; the pack has the compound numbers as single entries that were left out | deck builder, wave 2a | 2026-12-06 |
 | skipped | numbers-big | skipped as variants of numbers taught: another crore (1038), another forty (764), another ten thousand (587), ninety-nine (1279) | deck builder, wave 2a | 2026-12-06 |
+| unit-level | food | the pack has no onion, garlic, potato, lentil, chilli, honey, yoghurt, cheese, lunch, dinner, or the words fruit and vegetable; planned 69, written 37 | deck builder, wave 2a | 2026-12-06 |
+| skipped | food | skipped: apricot (pack entry 758) has the first gloss lateness, delay; gruel (1242); a fig variant (98); a coconut variant (1253); two fern dishes (551, 613); water (723, 285) as water is a first word; vodka (1401); others not food | deck builder, wave 2a | 2026-12-06 |
+| unit-level | food | nouns marked feminine have no derived example, because the pack gives only the masculine singular present of the verb to be; grapes, peas and other plural-like words have none | deck builder, wave 2a | 2026-12-06 |
+| unit-level | groceries | planned 17, written 10: the pack has only these staples; rice, ghee, butter, oil, salt, sugar and tea are in the food unit because they were assigned there first | deck builder, wave 2a | 2026-12-06 |
+| skipped | groceries | skipped: flour (pack entry 892), whose first sense is extinguished, calmed | deck builder, wave 2a | 2026-12-06 |
+| unit-level | market | the pack has no market, bazaar, price, pay or cost verb; planned 8, written 6 (cost is a noun, cheap and costly are adjectives) | deck builder, wave 2a | 2026-12-06 |
+| skipped | market | skipped: a second shop word (pack entry 1298) has the gloss of the one taught; shopkeeper (575) is in the work unit | deck builder, wave 2a | 2026-12-06 |
+| unit-level | course-wide | a sentence from Wiktionary is used where a word card has one; the meaning of each of its other words is inferred from the translation and written as a base, check them | deck builder, wave 2a | 2026-12-06 |
+| unit-level | course-wide | the pack gives only the masculine singular present of to be (chu, chukh, chus); feminine and plural forms are seen only in Wiktionary sentences, so derived examples use the masculine | deck builder, wave 2a | 2026-12-06 |

@@ -138,7 +138,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Kashmiri on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Kashmiri on the theme tens and big numbers" } }
-  - planned: { id: "ks-food", theme: "food", words: 69 }
+  - decks: ["ks-food", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Kashmiri on the theme food" } }
     reading_passages:
@@ -148,12 +149,14 @@ units:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Kashmiri showing gender agreement" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Kashmiri showing gender agreement" } }
-  - planned: { id: "ks-groceries", theme: "groceries", words: 17 }
+  - decks: ["ks-groceries", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Kashmiri on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Kashmiri on the theme groceries" } }
-  - planned: { id: "ks-market", theme: "market", words: 8 }
+  - decks: ["ks-market", "*"]
+    words: 8
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Kashmiri on the theme market" } }
     reading_passages:

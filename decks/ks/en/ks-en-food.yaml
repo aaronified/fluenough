@@ -1,0 +1,477 @@
+schema: 1
+id: "ks-en-food"
+kind: "layer"
+core: "ks-food"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Food and drink"
+description: "Food and drink: milk, bread, rice, ghee, salt, fruit, vegetables and tea. Sourced: Wiktionary / Tatoeba, not checked by a Kashmiri speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ks-2142":
+    native: "milk"
+    notes:
+      "n1": "دۄد (dọd) is 'milk' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: द्वद (dọd). The pack marks it masculine. Its example sentences are derived from the frames 'this is milk' and 'this is my milk', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ دۄد":
+        native: "This is milk."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون دۄد":
+        native: "This is my milk."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2143":
+    native: "bread"
+    notes:
+      "n1": "ژۆٹ (ċoṭ) is 'bread' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: ژۄچہِ (ċọci), the plural (the stem changes)."
+  "ks-2144":
+    native: "cooked rice; a meal"
+    notes:
+      "n1": "بَتہٕ (batụ) is 'cooked rice; a meal' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: boiled rice. The pack marks it masculine. Some example sentences are derived frames built with the masculine present of the verb to be, and the rest are from Wiktionary; the derived ones are not taken from a source."
+    examples:
+      "یہِ چھُ بَتہٕ":
+        native: "This is cooked rice."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون بَتہٕ":
+        native: "This is my cooked rice."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+      "ژٕ کیٛازِ چھُکھ نہٕ بَتہٕ کھؠوان؟":
+        native: "Why are you not eating food?"
+        bases:
+          "کیٛازِ": "why"
+          "چھُکھ": "to be (present tense; you are, to one person)"
+          "نہٕ": "not"
+          "کھؠوان": "to eat (the stem changes in this form)"
+  "ks-2145":
+    native: "butter"
+    notes:
+      "n1": "تھٔنؠ (thạn') is 'butter' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2146":
+    native: "ghee"
+    notes:
+      "n1": "گؠو (gyav) is 'ghee' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is ghee' and 'this is my ghee', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ گؠو":
+        native: "This is ghee."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون گؠو":
+        native: "This is my ghee."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2147":
+    native: "oil"
+    notes:
+      "n1": "تیٖل (tīl) is 'oil' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: तील (tīl). The pack marks it masculine. Its example sentences are derived from the frames 'this is oil' and 'this is my oil', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ تیٖل":
+        native: "This is oil."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون تیٖل":
+        native: "This is my oil."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2148":
+    native: "salt"
+    notes:
+      "n1": "نوٗن (nūn) is 'salt' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is salt' and 'this is my salt', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ نوٗن":
+        native: "This is salt."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون نوٗن":
+        native: "This is my salt."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2149":
+    native: "sugar"
+    notes:
+      "n1": "کھَنٛڈ (kham̐ḍ) is 'sugar' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: खंड (kham̐ḍ). The pack marks it masculine. Its example sentences are derived from the frames 'this is sugar' and 'this is my sugar', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ کھَنٛڈ":
+        native: "This is sugar."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون کھَنٛڈ":
+        native: "This is my sugar."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2150":
+    native: "juice, broth"
+    notes:
+      "n1": "رَس (ras) is 'juice, broth' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is juice' and 'this is my juice', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ رَس":
+        native: "This is juice."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون رَس":
+        native: "This is my juice."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2151":
+    native: "vegetable stew, a dish of food"
+    notes:
+      "n1": "سیُٛن (syun) is 'vegetable stew, a dish of food' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: स्युन (syun). The pack marks it masculine. Its example sentences are derived from the frames 'this is a vegetable stew' and 'this is my vegetable stew', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ سیُٛن":
+        native: "This is a vegetable stew."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون سیُٛن":
+        native: "This is my vegetable stew."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2152":
+    native: "minced meat"
+    notes:
+      "n1": "مَژھ (maċh) is 'minced meat' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: मछ़ (maċh). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2153":
+    native: "egg"
+    notes:
+      "n1": "ٹھوٗل (ṭhūl) is 'egg' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: ठूल (ṭhūl). The pack marks it masculine. Its example sentences are derived from the frames 'this is an egg' and 'this is my egg', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ ٹھوٗل":
+        native: "This is an egg."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون ٹھوٗل":
+        native: "This is my egg."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2154":
+    native: "fish"
+    notes:
+      "n1": "گاڈ (gāḍ) is 'fish' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: گاڈٕ (gāḍụ), the plural."
+  "ks-2155":
+    native: "mango"
+    notes:
+      "n1": "اَمب (amb) is 'mango' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: अंब (amb). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: اَمبہٕ (ambụ), the plural."
+  "ks-2156":
+    native: "almond"
+    notes:
+      "n1": "بادام (bādām) is 'almond' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: बादाम (bādām). The pack marks it masculine. Its example sentences are derived from the frames 'this is an almond' and 'this is my almond', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: بادَم (bādam), another spelling."
+    examples:
+      "یہِ چھُ بادام":
+        native: "This is an almond."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون بادام":
+        native: "This is my almond."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2157":
+    native: "fig"
+    notes:
+      "n1": "أنٛجیٖر (ạm̐jīr) is 'fig' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: ॳंजीर (ạm̐jīr). The pack marks it masculine. Its example sentences are derived from the frames 'this is a fig' and 'this is my fig', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: اۆنٛجوٗر (om̐jūr), another spelling."
+    examples:
+      "یہِ چھُ أنٛجیٖر":
+        native: "This is a fig."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون أنٛجیٖر":
+        native: "This is my fig."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2158":
+    native: "apple"
+    notes:
+      "n1": "ژوٗنٛٹھ (ċūm̐ṭh) is 'apple' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: च़ूंठ (ċūm̐ṭh). The pack marks it masculine. Its example sentences are derived from the frames 'this is an apple' and 'this is my apple', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: ژوٗنٛٹھؠ (ċūm̐ṭh'), the plural."
+    examples:
+      "یہِ چھُ ژوٗنٛٹھ":
+        native: "This is an apple."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون ژوٗنٛٹھ":
+        native: "This is my apple."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2159":
+    native: "pear"
+    notes:
+      "n1": "ٹَنٛگ (ṭam̐g) is 'pear' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: टंग (ṭam̐g). The pack marks it masculine. Its example sentences are derived from the frames 'this is a pear' and 'this is my pear', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ ٹَنٛگ":
+        native: "This is a pear."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون ٹَنٛگ":
+        native: "This is my pear."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2160":
+    native: "pomegranate"
+    notes:
+      "n1": "دٲن (dạ̄n) is 'pomegranate' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: दॉन (dạ̄n). The pack marks it masculine. Its example sentences are derived from the frames 'this is a pomegranate' and 'this is my pomegranate', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ دٲن":
+        native: "This is a pomegranate."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون دٲن":
+        native: "This is my pomegranate."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2161":
+    native: "grapes"
+    notes:
+      "n1": "دَچھ (dach) is 'grapes' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: दछ (dach). The pack marks it masculine. No example sentence is written: no frame fits this word with the forms the pack gives."
+  "ks-2162":
+    native: "orange (the fruit)"
+    notes:
+      "n1": "سَنٛگتَر (sam̐gtar) is 'orange (the fruit)' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: संगतर (sam̐gtar). The pack marks it masculine. Its example sentences are derived from the frames 'this is an orange' and 'this is my orange', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ سَنٛگتَر":
+        native: "This is an orange."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون سَنٛگتَر":
+        native: "This is my orange."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2163":
+    native: "banana"
+    notes:
+      "n1": "کیلہٕ (kēlụ) is 'banana' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: केलॖ (kēlụ). The pack marks it masculine. Its example sentences are derived from the frames 'this is a banana' and 'this is my banana', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ کیلہٕ":
+        native: "This is a banana."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون کیلہٕ":
+        native: "This is my banana."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2164":
+    native: "mulberry"
+    notes:
+      "n1": "تُل (tul) is 'mulberry' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is a mulberry' and 'this is my mulberry', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ تُل":
+        native: "This is a mulberry."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون تُل":
+        native: "This is my mulberry."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2165":
+    native: "coconut"
+    notes:
+      "n1": "کھوٗپرٕ (khūprụ) is 'coconut' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is a coconut' and 'this is my coconut', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: کھوٗپرٕ (khūprụ), the plural."
+    examples:
+      "یہِ چھُ کھوٗپرٕ":
+        native: "This is a coconut."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون کھوٗپرٕ":
+        native: "This is my coconut."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2166":
+    native: "walnut"
+    notes:
+      "n1": "ڈوٗن (ḍūn) is 'walnut' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is a walnut' and 'this is my walnut', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: ڈوٗنؠ (ḍūn'), the plural."
+    examples:
+      "یہِ چھُ ڈوٗن":
+        native: "This is a walnut."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون ڈوٗن":
+        native: "This is my walnut."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2167":
+    native: "spinach"
+    notes:
+      "n1": "پالَکھ (pālakh) is 'spinach' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2168":
+    native: "carrot"
+    notes:
+      "n1": "گازَر (gāzar) is 'carrot' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is a carrot' and 'this is my carrot', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ گازَر":
+        native: "This is a carrot."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون گازَر":
+        native: "This is my carrot."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2169":
+    native: "turnip"
+    notes:
+      "n1": "گۄگٕج (gọgụj) is 'turnip' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: گۄگجہِ (gọgji), the plural (the stem changes)."
+  "ks-2170":
+    native: "cucumber"
+    notes:
+      "n1": "لٲر (lạ̄r) is 'cucumber' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: लॉर (lạ̄r). The pack marks it masculine. Its example sentences are derived from the frames 'this is a cucumber' and 'this is my cucumber', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ لٲر":
+        native: "This is a cucumber."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون لٲر":
+        native: "This is my cucumber."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2171":
+    native: "radish"
+    notes:
+      "n1": "مُج (muj) is 'radish' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: مُجہِ (muji), the plural."
+  "ks-2172":
+    native: "tomato"
+    notes:
+      "n1": "رُوانٛگُن (ruvām̐gun) is 'tomato' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is a tomato' and 'this is my tomato', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: رُوانٛگَن (ruvām̐gan), the plural (the stem changes)."
+    examples:
+      "یہِ چھُ رُوانٛگُن":
+        native: "This is a tomato."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون رُوانٛگُن":
+        native: "This is my tomato."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2173":
+    native: "brinjal, aubergine"
+    notes:
+      "n1": "وانٛگُن (vām̐gun) is 'brinjal, aubergine' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: वाँगुन (vām̐gun). The pack marks it masculine. Its example sentences are derived from the frames 'this is a brinjal' and 'this is my brinjal', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ وانٛگُن":
+        native: "This is a brinjal."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون وانٛگُن":
+        native: "This is my brinjal."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2174":
+    native: "bitter melon"
+    notes:
+      "n1": "کَریل (karēl) is 'bitter melon' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: करेल (karēl). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2175":
+    native: "gourd, pumpkin"
+    notes:
+      "n1": "اَل (al) is 'gourd, pumpkin' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: अल (al). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: اَلہٕ (alụ), the plural."
+  "ks-2176":
+    native: "collard greens"
+    notes:
+      "n1": "ہاکھ (hākh) is 'collard greens' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is collard greens' and 'this is my collard greens', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ ہاکھ":
+        native: "This is collard greens."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون ہاکھ":
+        native: "This is my collard greens."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2177":
+    native: "tea"
+    notes:
+      "n1": "چاے (cāy) is 'tea' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: चाय (cāy). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2178":
+    native: "breakfast"
+    notes:
+      "n1": "کوج (kōj) is 'breakfast' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: कोज (kōj). The pack marks it masculine. Its example sentences are derived from the frames 'this is a breakfast' and 'this is my breakfast', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ کوج":
+        native: "This is a breakfast."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون کوج":
+        native: "This is my breakfast."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
