@@ -504,7 +504,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-3049 | food | example | derived sentence هي نهاري آهي (hī nihārī āhe), 'This is a breakfast': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
 | sd-3050 | food | example | derived sentence هي لوڻ آهي (hī lūṇu āhe), 'This is a salt': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
 | sd-3051 | food | example | derived sentence هي گلاس آهي (hī gilāsu āhe), 'This is a drinking glass': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
-| sd-3052 | food | example | derived sentence هي لاسي آهي (hī lāsī āhe), 'This is A drink widely popular across South Asia': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3052 | food | example | derived sentence هي لاسي آهي (hī lāsī āhe), 'This is a drink widely popular across South Asia': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
 | sd-3053 | food | example | no example sentence: a adjective has no frame here, so none is written; add natural examples | deck builder, wave 2c | 2026-12-06 |
 | sd-3054 | food | example | derived sentence هي هنداڻو آهي (hī hindāṇo āhe), 'This is a watermelon': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
 | sd-3055 | food | example | derived sentence هي ڏاڙهون آهي (hī d̄āṛahūṁ āhe), 'This is a pomegranate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
