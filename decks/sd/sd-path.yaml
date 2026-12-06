@@ -131,7 +131,9 @@ units:
     words: 8
   - decks: ["sd-directions", "*"]
     words: 13
-  - planned: { id: "sd-grammar-present", grammar: ["present-tense"] }
+  - decks: ["sd-grammar-present", "sd-grammar-present-sentences"]
+    words: 0
+    grammar: ["present"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Sindhi showing present tense" } }
     reading_passages:
