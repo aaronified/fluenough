@@ -29,8 +29,23 @@ class HomeWidgetService {
     this.clock = DateTime.now,
     this.debounce = const Duration(seconds: 10),
     this.timer = _realTimer,
+    this.onStart,
     this.log,
-  });
+  }) {
+    if (gateway.supported) {
+      gateway.onStart = () => onStart?.call();
+      unawaited(_openIfLaunchedByStart());
+    }
+  }
+
+  // A tap that started the app arrives before onStart is set.
+  Future<void> _openIfLaunchedByStart() async {
+    try {
+      if (await gateway.launchedByStart()) onStart?.call();
+    } catch (error) {
+      log?.call('Home widget error: launch details failed: $error');
+    }
+  }
 
   final HomeWidgetGateway gateway;
 
@@ -42,6 +57,10 @@ class HomeWidgetService {
   final HomeWidgetSummary? Function() summary;
 
   final HomeWidgetTexts Function() texts;
+
+  /// Opens Today, where the due session is: the learner tapped the medium
+  /// widget's Start button.
+  final void Function()? onStart;
   final DateTime Function() clock;
 
   /// How long progress must be quiet before it is stored.
@@ -91,6 +110,7 @@ class HomeWidgetService {
 
   void dispose() {
     _disposed = true;
+    if (gateway.supported) gateway.onStart = null;
     _pending?.cancel();
     _pending = null;
   }

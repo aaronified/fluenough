@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-05
+
+- **A bigger home-screen widget.** On Android you can add a 2 by 2 widget that lists the languages with the most cards due and has a Start button that opens Today.
+- **A new Words tab.** The dictionary now looks like Decks: a summary of your words with a bar of what you know, one row of filters, a card for each word, and a letter strip on the edge that you can drag to jump to any letter.
+- **Words tab counts the words in your decks properly.** The "In my decks" filter is now "Matched in decks" and also counts words that appear inside your phrases and sentences, a word that only appears there stays New, and a word's page lists every card that has it.
+- **Telugu sentence fill-in from a bigger set of sentences.** Telugu words you know can now also be asked as a missing word in everyday sentences, with the English meaning above and a few words to choose from.
+
+## [0.14.0] - 2026-12-04
+
+- **Look up any word.** A new Words tab holds a dictionary for the language you are learning, with meanings, examples and forms, and tells you which words are New, Learning or Known; download each dictionary from the tab or from Settings, Dictionaries.
+
 ## [0.13.4] - 2026-12-03
 
 - `Release rebuild after the 0.13.3 Android build failure (backup rules lint fix); no change for learners.`

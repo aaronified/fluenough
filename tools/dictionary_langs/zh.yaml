@@ -1,0 +1,170 @@
+# The Mandarin Chinese dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-Lang-zh.md). Owner, 2026-12-04: the headword is in the language's first
+# script (Simplified Han); the sourced Traditional spelling is carried as an
+# other-script form (`hf`); all meanings in English. Quote every scalar.
+#
+# Kaikki's `Chinese` extract titles a word by its Traditional spelling and gives the
+# Simplified one in a form tagged `Simplified-Chinese`: `filters.headword_form` makes
+# that form the headword and the page title an `hf`; a Simplified single-hanzi
+# soft-redirect page becomes an `hf` of the entry it points at. Rows tagged
+# `Traditional-Chinese` are variants (other spellings of the word), not `hf`.
+#
+# Needs main's tool fixes #1939 (exact-tag headword, only the title as `hf`, soft
+# pages, aligned hanzi).
+# Examples: Wiktionary's only (no Tatoeba: Han text has no spaces). No reading, no IPA.
+schema: 1
+language: "zh"
+name: "Mandarin Chinese"
+# Han letters are named `CJK UNIFIED IDEOGRAPH-xxxx` (not HAN).
+scripts: ["CJK"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Chinese"
+    url: "https://kaikki.org/dictionary/Chinese/kaikki.org-dictionary-Chinese.jsonl"
+    lang_code: "zh"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Chinese"
+  # No Tatoeba block (owner, 2026-12-04, on this run): Han text has no spaces, so
+  # Tatoeba sentences cannot be linked to words; examples are Wiktionary's own only.
+filters:
+  # Parts of speech kept, by kaikki's name. `character` is a single hanzi (the
+  # source gives it no part of speech; its senses mix nouns, verbs, classifiers): it
+  # is kept as the part of speech `char` (shown as "character").
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    postp: "postp"
+    classifier: "clf"
+    character: "char"
+  # The Spanish safety set, plus the other Chinese languages the source mixes into
+  # `Chinese` (a sense tagged Cantonese, Hokkien, ... is not Mandarin; a tag word
+  # such as `hokkien` also drops `Taiwanese-Hokkien`), and `classical` (Literary
+  # Chinese). Region tags that are Mandarin (Taiwan, Mainland-China, Beijing,
+  # Sichuanese, Southwestern-Mandarin) stay.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard",
+                    "cantonese", "hokkien", "min", "hakka", "wu", "xiang", "gan", "jin",
+                    "teochew", "pinghua", "hainanese", "taishanese", "shanghainese",
+                    "huizhou", "xiamen", "quanzhou", "zhangzhou", "classical"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  forms_in_script: true
+  # Junk and Cantonese headwords (batch 5 review, 2026-12-05). `⿰区乌` is an
+  # Ideographic Description Sequence (a picture of a character the font lacks).
+  # The characters are the headwords (and parts of headwords) of Cantonese words the
+  # `Chinese` extract mixes in without a sense tag (嘅 啱 咗 嚿 啲 嘢 冇 咁 ...); each
+  # was read in the pack, its senses are Cantonese words. 睇 is dropped except in
+  # 睇视 (a Mandarin literary word). Kept on purpose: 揾 (Mandarin wèn, "wipe"), 嬲
+  # (Mandarin niǎo, "tease"), 咩 (Mandarin's sheep bleat), and 係 咪 喇 嘛 啦, which
+  # Mandarin writes too.
+  #
+  # CJK Extension I (U+2EBF0..U+2EE5F, Unicode 15.1, 622 characters, all rare): CI's
+  # Python (setup-python 3.12, Unicode 15.0) does not know them, so there they have
+  # no name and no letter category, a headword made of them is "not in the script"
+  # and one that merely contains one sorts differently than on a newer Python
+  # (batch 5 CI failure, 2026-12-05). A headword containing one is dropped, and so is
+  # a form row (`form_strip` below cuts the whole row, the empty form is skipped).
+  # CJK Extension J (U+323B0..U+3347F, Unicode 17) is cut the same way: no Python CI
+  # can use today knows it, and a newer one would sort those headwords differently.
+  headword_drop: ["^[⿰-⿿]", "[嘅啱咗嚿嚟喺冇嘢哋咁噉佢嗰嘥啲]", "睇(?!视)",
+                  "[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F]"]
+  form_strip: ["^.*[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F].*$"]
+  # Wiktionary's measure-word lists carry the dialects that use each classifier as
+  # codes (`Classifier: 條／条 m c`: m Mandarin, c Cantonese, mn Min Nan, h Hakka,
+  # mn-t Taiwanese Hokkien, ...). They are source markup, not English: removed after
+  # a Han character when a `;` or `)` follows.
+  gloss_sub:
+    # A crude synonym at the end of an ordinary gloss list is cut, the sense stays.
+    - {pattern: '(?i)[;,]\s*fuck(?:-?up|er)s?\b', repl: ""}
+    - {pattern: '(?<=[^\x00-⹿])\s+(?:(?:m|c|h|mn-t|mn|mb|md|px|w|j|g|x|t|ct|cs|tw|hk)\b\s*)+(?=[;)])', repl: ""}
+  # Explicit glosses that carry no vulgar tag in the source: whole words, case
+  # insensitive. Anatomical words (penis, vagina, testicle, anus) stay, they are
+  # ordinary dictionary words; the crude words and the slang for the act are dropped.
+  drop_gloss_patterns:
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+  # Simplified form row = headword; the Traditional title = `hf`; Simplified
+  # soft-redirect pages = `hf` of their targets.
+  headword_form: {tag: "Simplified-Chinese", scripts: ["CJK"]}
+  forms_info_only_tags: ["classifier"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # `dedupe_by_translation` stays OFF for Chinese (batch 5 review, 2026-12-05): the
+  # Simplified and the Traditional copy of a sentence share one English translation
+  # and Wiktionary lists the Traditional copy first, so the tool keeps the Traditional
+  # one (3,497 Traditional against 15 Simplified examples left) in a dictionary whose
+  # headword script is Simplified. Needs a tool change first: keep the copy in the
+  # headword's script (tool change needed for zh).
+  # Wiktionary's own examples only. Han text has no spaces, so a "word" is a whole
+  # clause and the patterns are substrings (Simplified and Traditional): sexual and
+  # explicit terms, rape, suicide. A conservative list, not data-derived (there is
+  # no Chinese Tatoeba pass); the English side is the shared list.
+  block_words: ["tatoeba"]
+  block_patterns: ["tatoeba", "强奸", "強姦", "性交", "做爱", "做愛", "手淫", "色情", "阴茎", "陰莖",
+                   "阴道", "陰道", "卖淫", "賣淫", "妓女", "嫖娼", "自杀", "自殺", "轮奸", "輪姦",
+                   # Killing, as the Japanese config blocks 殺 (batch 5 review).
+                   "(?<!抹)[杀殺]",
+                   # Cantonese-only characters: Wiktionary's `Chinese` examples include
+                   # Cantonese sentences (佢哋, 唔, 嘅, 冇, ...) that are not Mandarin.
+                   "[嘅啱咗睇嚿嬲揾啲嚟喺冇嘢哋咁噉佢嗰嘥咩唔㗎嗮𠺝啫攞]", "乜(?!斜)",
+                   "大咪咪"]
+  block_phrases: []
+# No IPA and no reading: tools/transcribe.py `zh` reads pinyin, not Han (it raises
+# CannotRead on 水), and pinyin is a romanisation (owner, 2026-12-04: own script only).
+engines:
+  reading: false
+  variety: "Putonghua (Standard Mandarin); no pronunciation is shipped"
+checks:
+  - {query: "电话", id: "电话#noun", via: "h"}
+  - {query: "電話", id: "电话#noun", via: "h"}
+  - {query: "学校", id: "学校#noun", via: "h"}
+  - {query: "學校", id: "学校#noun", via: "h"}
+  - {query: "你好", id: "你好#intj", via: "h"}
+  - {query: "我", id: "我#char", via: "h"}
+  - {query: "马", id: "马#char", via: "h"}
+  - {query: "馬", id: "马#char", via: "h"}
+  - {query: "horse", id: "马#char", via: "g"}
+  - {query: "telephone", id: "电话#noun", via: "g"}
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
+collation:
+  # Order of the headword: NFC code points (Han in Unicode's radical-and-stroke
+  # order). 130,000 headwords cannot be named by their letters, so the jump letters
+  # are points into the list: the commonest initial hanzi of each stretch of about
+  # 1,300 entries, in code point order (a jump letter is the first entry whose
+  # headword starts with that exact character); digit-initial headwords are `#`.
+  sort: "codepoint-nfc"
+  alphabet: ["一", "上", "不", "中", "书", "二", "人", "传", "保", "假", "公", "内", "出", "分", "前", "十", "单", "反", "可", "同", "和", "商", "国", "地", "复", "大", "天", "好", "学", "安", "小", "工", "平", "开", "强", "心", "总", "成", "打", "拉", "指", "接", "放", "文", "无", "明", "有", "本", "标", "核", "正", "民", "水", "法", "海", "清", "火", "热", "牛", "独", "生", "电", "白", "相", "石", "神", "私", "空", "精", "红", "经", "美", "老", "背", "自", "花", "草", "落", "虚", "行", "西", "说", "调", "超", "转", "过", "通", "酒", "金", "长", "阿", "集", "青", "风", "马", "高", "黄", "龙"]

@@ -24,6 +24,15 @@ class FakeHomeWidgetGateway implements HomeWidgetGateway {
   bool failing = false;
 
   @override
+  void Function()? onStart;
+
+  /// What [launchedByStart] answers: the app was started by the Start button.
+  bool startedByStart = false;
+
+  @override
+  Future<bool> launchedByStart() async => startedByStart;
+
+  @override
   Future<void> save(Map<String, String> data) async {
     if (failing) throw StateError('no widget storage');
     saves++;

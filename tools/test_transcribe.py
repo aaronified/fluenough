@@ -11,7 +11,7 @@ from pathlib import Path
 
 import transcribe_decks
 import validate_decks
-from transcribe import (BLOCKS, CannotRead, dutch_ipa, french_ipa, german_ipa,
+from transcribe import (BLOCKS, arabic_ipa, CannotRead, dutch_ipa, french_ipa, german_ipa,
                         greek_ipa, indonesian_ipa, italian_ipa, pashto_ipa,
                         persian_ipa,
                         polish_ipa, russian_ipa,
@@ -3092,6 +3092,81 @@ class PersianTest(unittest.TestCase):
     def test_without_a_reading_there_is_no_ipa(self):
         with self.assertRaises(CannotRead):
             transcribe("سلام", "fa")
+
+
+class ArabicTest(unittest.TestCase):
+    """The IPA is read from the card's reading, which writes every vowel.
+    Most expected forms are cards of decks/ar (decks-live) that the engine
+    reproduces; see the section header in transcribe.py for the letters."""
+
+    def check(self, table):
+        for reading, ipa in table:
+            with self.subTest(reading=reading):
+                self.assertEqual(arabic_ipa(reading), ipa)
+
+    def test_vowels_short_and_long_and_the_diphthongs(self):
+        self.check((("naʿam", "naʕam"), ("lā", "laː"), ("qalīlan", "qaliːlan"),
+                    ("ʿafwan", "ʕafwan"), ("al-yawm", "ʔaljawm"),
+                    ("ʿalaykum", "ʕalajkum"), ("dūn", "duːn")))
+
+    def test_digraphs_are_one_letter_each(self):
+        self.check((("shukran", "ʃukran"), ("khayr", "xajr"),
+                    ("ghadan", "ɣadan"), ("thalātha", "θalaːθa"),
+                    ("dhahab", "ðahab")))
+
+    def test_a_hyphen_keeps_two_letters_from_making_a_digraph(self):
+        self.check((("mas-had", "mashad"), ("mashad", "maʃad")))
+
+    def test_emphatics_and_pharyngeals_are_marked_not_spread(self):
+        self.check((("ṣabāḥ", "sˤabaːħ"), ("ṭālib", "tˤaːlib"),
+                    ("faḍlika", "fadˤlika"), ("miṣr", "misˤr"),
+                    ("ẓuhr", "ðˤuhr"), ("marḥaban", "marħaban"),
+                    ("qahwa", "qahwa")))
+
+    def test_j_is_dzh_and_a_doubled_letter_is_a_geminate(self):
+        self.check((("jazīlan", "dʒaziːlan"), ("jayyida", "dʒajjida"),
+                    ("shshams", "ʃʃams"), ("ash-shāy", "ʔaʃʃaːj"),
+                    ("sakkar", "sakkar"),
+                    ("al-liqāʾ", "ʔalliqaːʔ")))
+
+    def test_the_article_is_read_as_written_and_keeps_its_stop(self):
+        self.check((("as-salāmu ʿalaykum", "ʔassalaːmu ʕalajkum"),
+                    ("ṣabāḥ al-khayr", "sˤabaːħ ʔalxajr"),
+                    ("an-nās", "ʔannaːs"), ("al-qamar", "ʔalqamar")))
+
+    def test_hamza_is_a_stop_and_a_vowel_initial_word_gets_one(self):
+        self.check((("māʾ", "maːʔ"), ("mā'", "maːʔ"),
+                    ("anā", "ʔanaː"), ("ʾanā", "ʔanaː"),
+                    ("takallam bi-buṭʾ", "takallam bibutˤʔ")))
+
+    def test_punctuation_is_dropped_and_words_are_split(self):
+        self.check((("naʿam, shukran.", "naʕam ʃukran"),
+                    ("ayna al-ḥammām?", "ʔajna ʔalħammaːm"),
+                    ("mā ismuka؟", "maː ʔismuka")))
+
+    def test_no_stress_is_marked(self):
+        self.assertNotIn("ˈ", arabic_ipa("ṭālib mustashfā kitābun"))
+
+    def test_a_letter_the_reading_does_not_use_is_refused(self):
+        for bad in ("chay", "xubz", "gamal", "cat", "kebab", "pizza",
+                    "salam1", "šukran"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                arabic_ipa(bad)
+
+    def test_two_vowels_side_by_side_and_a_vowelless_word_are_refused(self):
+        for bad in ("wa-anta", "samaa", "ṣr", "bn"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                arabic_ipa(bad)
+
+    def test_the_ar_dispatch_reads_the_reading_and_checks_the_word_count(self):
+        t = transcribe("شكراً جزيلاً", "ar", "shukran jazīlan")
+        self.assertEqual((t.reading, t.ipa, t.fitted),
+                         ("shukran jazīlan", "ʃukran dʒaziːlan", True))
+        self.assertFalse(transcribe("شكراً جزيلاً", "ar", "shukran").fitted)
+
+    def test_without_a_reading_there_is_no_ipa(self):
+        with self.assertRaises(CannotRead):
+            transcribe("شكراً", "ar")
 
 
 class PolishTest(unittest.TestCase):

@@ -1,0 +1,109 @@
+# The Proto-Indo-European dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:` as false).
+# Tool data only: the app does not read it; it reads the pack the tools build from it.
+#
+# Proto-Indo-European (`ine`, Wiktionary code `ine-pro`) is a RECONSTRUCTED language: every
+# sense of the extract carries the tag `reconstruction` (2,552 of 2,552 senses), and no word is
+# attested. The pack ships Wiktionary's reconstructions as they are, each shown with that tag
+# (it is not a drop tag); a headword is a reconstructed form, written by Wiktionary without
+# the leading asterisk (`ph₂tḗr`, `wĺ̥kʷos`), with the laryngeal subscript digits and the
+# combining marks the reconstruction uses. Status: Sourced: Wiktionary (no native check is
+# possible; never claimed).
+# The first (and only) script of `ine` in assets/languages.yaml is `latin`; the extract has
+# 1,931 records, all in Latin letters. Wiktionary's `root` entries (895, the verbal and
+# nominal roots, `peh₂-` "to protect") are kept as part of speech `root`.
+# No Tatoeba file exists for `ine` (404) and the extract has no example sentences, so the
+# `tatoeba` source and the `examples` block (block lists) are left out: nothing is
+# shipped that they could check. No IPA engine for `ine` in tools/transcribe.py: no IPA,
+# no reading.
+schema: 1
+language: "ine"
+name: "Proto-Indo-European"
+# The reconstruction also writes aspiration and labialisation with the modifier letters ʰ
+# and ʷ (`bʰuH-`, `kʷ`), which Unicode names MODIFIER LETTER SMALL H and W, not LATIN:
+# the prefix `MODIFIER` is listed so those headwords and forms are not skipped.
+scripts: ["LATIN", "MODIFIER"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The page folder keeps the hyphens, the file name drops them
+    # (`kaikki.org-dictionary-ProtoIndoEuropean.jsonl`). The first probe (2026-12-04)
+    # tried the hyphenated file name and got a 404.
+    dump: "ProtoIndoEuropean"
+    url: "https://kaikki.org/dictionary/Proto-Indo-European/kaikki.org-dictionary-ProtoIndoEuropean.jsonl"
+    lang_code: "ine-pro"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/{title}"
+filters:
+  # Parts of speech kept. `suffix`, `prefix`, `infix` (morphemes) are left out; `root` is kept.
+  pos:
+    root: "root"
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    num: "num"
+    particle: "part"
+    conj: "conj"
+    intj: "intj"
+    phrase: "phrase"
+  # Sense tags dropped (lower case). `reconstruction` is NOT dropped: it is the one tag of
+  # every sense and is shown.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo"]
+  # Form tags dropped (matched exactly as the source spells them). The declension and
+  # conjugation rows (`nominative singular`, `optative`) are kept; the empty cells `-` are
+  # dropped by `forms_in_script`, the table markers by these tags.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+engines:
+  reading: false
+  variety: "No pronunciation is shipped: a reconstructed language has no engine and no recorded sound; the spelling is the reconstruction"
+checks:
+  - {query: "ph₂tḗr", id: "ph₂tḗr#noun", via: "h"}
+  - {query: "ph2ter", id: "ph₂tḗr#noun", via: "h"}
+  - {query: "h1ekwos", id: "h₁éḱwos#noun", via: "h"}
+  - {query: "bʰuH-", id: "bʰuH-#root", via: "h"}
+  - {query: "dheh1", id: "dʰeh₁-#root", via: "h"}
+  - {query: "tóybʰos", id: "só#pron", via: "f"}
+  - {query: "father", id: "ph₂tḗr#noun", via: "g"}
+  - {query: "wolf", id: "wĺ̥kʷos#noun", via: "g"}
+collation:
+  # The Latin letters in order. The laryngeal digits (h₁ h₂ h₃) and the accents and marks of the
+  # reconstruction are not letters of their own: NFKD turns `h₂` into `h2` and removes the marks.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # NFKD, marks removed, lower case: `ph2ter` finds `ph₂tḗr` (NFKD makes the subscript two a
+  # digit, and removes the acute); `wlkwos` finds `wĺ̥kʷos` (the modifier letter ʷ is its
+  # compatibility `w`).
+  strip_marks: true
+  # Leading `*` of a reconstructed word is ignored: `h₂éws-` and `*h₂éws-` both find it.
+  ignore_star: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

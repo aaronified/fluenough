@@ -79,6 +79,9 @@ filters:
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical"]
   max_senses: 12
+  # Senses the source files under the topic "sexuality" (63 French, 28 Spanish: sex acts,
+  # toys, BDSM roles, slang) are not kept; the ordinary senses of the same words stay.
+  drop_sense_topics: ["sexuality"]
   max_examples_per_sense: 2
   max_examples_per_entry: 5
   example_max_chars: 140

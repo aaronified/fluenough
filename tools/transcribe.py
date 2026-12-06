@@ -6,8 +6,10 @@
     python3 tools/transcribe.py es "la casa"          # IPA
     python3 tools/transcribe.py fr "les enfants"      # IPA
     python3 tools/transcribe.py ml "ഞാൻ വരുന്നു"       # reading and IPA
+    python3 tools/transcribe.py or "ଘର" ghara           # Odia script
     python3 tools/transcribe.py sa "संस्कृतम्"          # IAST reading and IPA
     python3 tools/transcribe.py ur "کتنا" kitna       # Urdu script (also `hi`)
+    python3 tools/transcribe.py ar "شكراً" shukran    # Arabic, from the reading
 
 ISO 15919 writes letters, not sounds: कितना is `kitanā` letter for letter.
 The decks write the word as it is said, in ISO 15919's letters: `kitnā`.
@@ -26,6 +28,7 @@ Standard library only, like the other deck tools.
 
 from __future__ import annotations
 
+import difflib
 import re
 import sys
 import unicodedata
@@ -37,7 +40,7 @@ from pathlib import Path
 # The Indic blocks share one layout: a letter's offset from its block's
 # start is the same in each script (ISCII order).
 BLOCKS = {"hi": 0x0900, "mr": 0x0900, "sa": 0x0900, "vsn": 0x0900, "bn": 0x0980, "as": 0x0980,
-          "gu": 0x0A80, "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80,
+          "gu": 0x0A80, "or": 0x0B00, "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80,
           "ml": 0x0D00}
 
 # Offsets of the independent vowels, and the vowel signs, to a vowel name.
@@ -841,6 +844,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return _polish(text, hint)
     if lang == "fa":
         return _persian(text, hint)
+    if lang == "ar":
+        return _arabic(text, hint)
     if lang == "ja":
         return japanese(text)
     if lang == "ko":
@@ -861,6 +866,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return nepali(text, hint)
     if lang == "mai":
         return maithili(text, hint)
+    if lang == "or":
+        return odia(text, hint)
     if (lang, text) in WORDS:
         reading, ipa = WORDS[(lang, text)]
         return Transcription(reading, ipa, True)
@@ -4916,6 +4923,118 @@ def _persian(text: str, hint: str | None) -> Transcription:
     return Transcription(hint, persian_ipa(hint), fitted, notes)
 
 
+# --- Arabic ------------------------------------------------------------------
+
+# Modern Standard Arabic (arb), broad, in the pausal style a beginner is
+# taught: no case or mood endings (the reading does not write them, except
+# tanwin -an as in shukran), and the ta marbuta is read -a. Arabic script
+# leaves its short vowels unwritten, so the IPA cannot be read from the
+# target. Like Persian it is read from the card's `reading`, a Latin
+# romanisation with every vowel written: [text] is only checked (the same
+# number of words) and [hint], the reading, is the source. Without a reading
+# there is no IPA (CannotRead).
+#
+# The reading's letters (lowercase):
+#   vowels   a a | i i | u u | ā aː | ī iː | ū uː  (a diphthong is a vowel
+#            and w or y: aw aw, ay aj)
+#   plain    b t d r z s f k l m n h w, y j, q q, j dʒ
+#   digraphs sh ʃ, kh x, gh ɣ, th θ, dh ð: each is ONE letter. To write two
+#            letters that look like a digraph (s and h in mas-had) put a
+#            hyphen between them.
+#   dotted   ṣ sˤ, ḍ dˤ, ṭ tˤ, ẓ ðˤ, ḥ ħ   (emphatic and pharyngeal)
+#   ʿ ʕ (ayn); ʾ or ' or ʼ or ’ ʔ (hamza). A word that starts with a vowel
+#            gets a glottal stop (anā ʔana), so a written ʾ there is not
+#            doubled.
+#   x c e o g p v ch zh and any other letter are refused, so a mistake cannot
+#   hide (j is MSA dʒ, never g).
+#   a doubled letter is a geminate, written doubled in the IPA (shukkar
+#   ʃukkar; a doubled digraph too: shsh ʃʃ).
+# The definite article is written al- with a hyphen, assimilated before a sun
+# letter exactly as it is said: ash-shams ʔaʃʃams, an-nās ʔannaːs, al-qamar
+# ʔalqamar. A hyphen is only a boundary: it joins what is on both sides into
+# one word. The elision of the article's hamza after another word (hamzat
+# al-wasl) is NOT modelled: each word is read on its own, so the article
+# always keeps its glottal stop.
+# Not marked: stress (a broad transcription leaves out Arabic's rule) and the
+# spread of emphasis to the vowels around ṣ ḍ ṭ ẓ q, which stay a i u.
+# Two vowels side by side are refused (write the hamza), and so is a word
+# without a vowel.
+_AR_VOWELS = {"a": "a", "i": "i", "u": "u", "ā": "aː", "ī": "iː", "ū": "uː"}
+_AR_CONSONANTS = {
+    "b": "b", "t": "t", "d": "d", "r": "r", "z": "z", "s": "s", "f": "f",
+    "k": "k", "l": "l", "m": "m", "n": "n", "h": "h", "w": "w", "y": "j",
+    "q": "q", "j": "dʒ", "ṣ": "sˤ", "ḍ": "dˤ", "ṭ": "tˤ", "ẓ": "ðˤ",
+    "ḥ": "ħ", "ʿ": "ʕ", "sh": "ʃ", "kh": "x", "gh": "ɣ", "th": "θ",
+    "dh": "ð"}
+_AR_DIGRAPHS = {"sh", "kh", "gh", "th", "dh"}
+_AR_PUNCT = set(".,;:?!()\"“”«»…،؛؟–—")
+_AR_APOS = set("'’ʼʾ")
+
+
+def _ar_word(raw: str) -> str:
+    word = "".join(c for c in raw if c not in _AR_PUNCT)
+    word = unicodedata.normalize("NFC", word)
+    out: list[tuple[str, str]] = []     # (kind "C" or "V", ipa)
+    for seg in word.split("-"):
+        i = 0
+        while i < len(seg):
+            c = seg[i]
+            if seg[i:i + 2] in _AR_DIGRAPHS:
+                out.append(("C", _AR_CONSONANTS[seg[i:i + 2]]))
+                i += 2
+                continue
+            i += 1
+            if c in _AR_APOS:
+                out.append(("C", "ʔ"))
+            elif c in _AR_VOWELS:
+                if out and out[-1][0] == "V":
+                    raise CannotRead(
+                        f"two vowels side by side (write the hamza): {raw!r}")
+                out.append(("V", _AR_VOWELS[c]))
+            elif c in _AR_CONSONANTS:
+                out.append(("C", _AR_CONSONANTS[c]))
+            else:
+                hint = ""
+                if c in ("x", "c", "g", "e", "o", "p", "v"):
+                    hint = " (kh gh sh th dh are digraphs; j is dʒ)"
+                raise CannotRead(
+                    f"not a letter of the Arabic reading: {c!r}{hint}")
+    if not out:
+        return ""
+    if not any(k == "V" for k, _ in out):
+        raise CannotRead(f"an Arabic word has a vowel: {raw!r}")
+    if out[0][0] == "V":
+        out.insert(0, ("C", "ʔ"))   # a vowel-initial word's glottal onset
+    return "".join(p for _, p in out)
+
+
+def _ar_words(reading: str) -> list[str]:
+    return [w for w in (_ar_word(r) for r in
+                        unicodedata.normalize("NFC", reading.lower()).split())
+            if w]
+
+
+def arabic_ipa(reading: str) -> str:
+    """Modern Standard Arabic, broad and pausal, from a reading (see the
+    section header for the letters). Raises CannotRead for a letter the
+    reading does not use."""
+    return " ".join(_ar_words(reading))
+
+
+def _arabic(text: str, hint: str | None) -> Transcription:
+    if not hint or not hint.strip():
+        raise CannotRead(
+            f"Arabic short vowels are not written: {text!r} needs its reading")
+    notes: list[str] = []
+    ours = [w for w in text.split() if any(c.isalpha() for c in w)]
+    theirs = [w for w in unicodedata.normalize("NFC", hint).split()
+              if any(c.isalpha() for c in w)]
+    fitted = len(ours) == len(theirs)
+    if not fitted:
+        notes.append(f"{len(ours)} words in the text, {len(theirs)} in the reading")
+    return Transcription(hint, arabic_ipa(hint), fitted, notes)
+
+
 # --- Polish ------------------------------------------------------------------
 
 # Standard Polish, broad, as the decks write it: ˈ before the stressed
@@ -8178,6 +8297,265 @@ def maithili(text: str, hint: str | None = None) -> Transcription:
         unicodedata.normalize("NFC", "".join(reading).strip()),
         unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
         not hint or bool(hints))
+
+
+# --- Odia --------------------------------------------------------------------
+
+# Odia (or) in the Odia script (U+0B00, the ISCII layout): the reading in
+# letters based on ISO 15919 (not strictly it), and broad IPA. The engine's
+# conventions stand (ଯ is j, ଁ nasalises the vowel); the 30 phrasebook and
+# first-words cards that predate the engine are regenerated from it.
+# Sources (all
+# CC BY-SA, read 2026-12-04): en.wikipedia.org "Odia language" (Phonology;
+# "Odia phonology" redirects there) and en.wiktionary.org Odia entries
+# (pronunciations, read through kaikki.org: about 2,000 words with an IPA).
+#
+#   Vowels: six in speech, ɔ a i u e o; length is not contrastive, so ି ୀ
+#     and ୁ ୂ are one quality each in the IPA while the reading keeps ISO's
+#     length (i ī u ū). ଅ is ɔ (written a), ଆ a (ā), ଐ ɔi (ai), ଔ ɔu (au),
+#     ଋ ୃ ru (Wiktionary: କୃଷ୍ଣ kɾusɳɔ), ୠ the same. A vowel after a vowel
+#     is its own syllable with no glide (ପୁଅ puɔ, ଓଡ଼ିଆ oɽia).
+#   The inherent vowel ɔ is KEPT, medially and at the end of a word:
+#     Wikipedia says final vowels are pronounced in standard Odia (ଫୁଲ pʰulɔ,
+#     where Bengali has pʰul) and every Wiktionary entry keeps the medial
+#     ones too (ନମସ୍କାର n̪ɔmɔskaɾɔ, ଘର ɡʱɔɾɔ, ହାତ hat̪ɔ), also after a
+#     conjunct (ଲକ୍ଷ lɔksɔ). So there is no schwa-deletion rule here, unlike
+#     Hindi or Nepali. Fast speech does drop some (a heuristic that would
+#     need a native speaker); a hint that types the word without an a
+#     (`ghar`) drops it, and the hint is how a card records such a word.
+#   Consonants (Wikipedia's table, Wiktionary's symbols): stops and affricates
+#     in five series with breathy ɡʱ d͡ʒʱ ɖʱ d̪ʱ bʱ; ଚ t͡ʃ, ଛ t͡ʃʰ, ଜ and ଯ d͡ʒ
+#     (ଯ is not a glide in Odia: ଯୁଗ d͡ʒuɡɔ; the glide is ୟ j); ତ ଥ ଦ ଧ ନ
+#     are dental (t̪ t̪ʰ d̪ d̪ʱ n̪, the dental sign as Wiktionary writes it);
+#     ଣ is ɳ (a phoneme in Wikipedia's table); ଞ is written n̪ in every
+#     Wiktionary entry (ପାଞ୍ଚ pan̪t͡ʃɔ): Odia has no palatal nasal phoneme
+#     there, and a native speaker should confirm; ଙ ŋ; ଲ l and ଳ ɭ are
+#     distinct; ର ɾ (Wikipedia: r~ɾ); ଶ ଷ ସ are all s, as in every Wiktionary
+#     entry (Wikipedia lists ʃ~ɕ and ʂ in brackets, kept in some clusters,
+#     which the engine does not model); ହ is ɦ (Wikipedia; Wiktionary writes
+#     h for the same entries) and the visarga ଃ is h (ଦୁଃଖ d̪uhkʰɔ); ବ b and
+#     ୱ ଵ w (ଦ୍ୱୀପ d̪wipɔ, ସ୍ୱର swɔɾɔ); ଡ଼ ɽ and ଢ଼ ɽʱ (ଓଡ଼ିଆ, ପଢ଼ିବା), written
+#     with the nukta after ଡ ଢ or as the precomposed letters; ୟ j.
+#   Conjuncts are said as their letters one after the other, a doubled one
+#     doubled (ତ୍ତ t̪t̪, ଣ୍ଣ ɳɳ): ୍ୟ is j (ସଂଖ୍ୟା sɔ̃kʰja, ଧନ୍ୟ d̪ʱɔn̪jɔ), ୍ବ b,
+#     ୍ୱ w, ୍ର ɾ, ଜ୍ଞ d͡ʒn̪ (ଜ୍ଞାନ d͡ʒn̪an̪ɔ), କ୍ଷ ks (ଶିକ୍ଷା siksa). A word
+#     that STARTS with କ୍ଷ is kʰj (କ୍ଷମା kʰjɔma): Wiktionary has that one
+#     word only, so it is a guess for the rest. A final hasanta leaves a
+#     bare consonant (ଭୁଲ୍ bʱul).
+#   Nasal marks: a chandrabindu ଁ and an anusvara ଂ both nasalise the vowel
+#     before them (ମୁଁ mũ, ହଁ hɔ̃, ସଂସ୍କୃତ sɔ̃skɾut̪ɔ, ସ୍ୱୟଂ swɔjɔ̃), as every
+#     Wiktionary entry has it. Wikipedia also says nasals assimilate in
+#     place before a stop and gives ଏବଂ as ebɔŋ; Wiktionary has ebɔ̃. The
+#     engine follows Wiktionary's entries: a point for a native speaker.
+#   Not modelled: stress, the variants of ଶ ଷ, h-deletion, and the vowel
+#     ɛ that Wikipedia hears for e or for ya.
+#   The reading: ଅ a, ଆ ā, ଇ i, ଈ ī, ଉ u, ଊ ū, ଋ ୃ ru, ଏ ୍ େ e, ଐ ai, ଓ o,
+#     ଔ au; ଖ kh ଘ gh ଙ ṅ ଚ c ଛ ch ଝ jh ଞ ñ ଟ ṭ ଠ ṭh ଡ ḍ ଢ ḍh ଣ ṇ ଥ th ଧ dh
+#     ଫ ph ଭ bh ଶ ś ଷ ṣ ଳ ḷ ଡ଼ ṛ ଢ଼ ṛh; ଯ j, ୟ y, ବ b, ୱ w, ଵ v (not
+#     ISO's own for ଯ); ଁ is ĩ ũ and so on where the vowel has a tilde and
+#     m̐ otherwise; ଂ is ṁ; ଃ is ḥ.
+
+_OR_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡ʃ"), 0x1B: ("ch", "t͡ʃʰ"), 0x1C: ("j", "d͡ʒ"),
+    0x1D: ("jh", "d͡ʒʱ"), 0x1E: ("ñ", "n̪"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "ɳ"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n̪"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("j", "d͡ʒ"), 0x30: ("r", "ɾ"), 0x32: ("l", "l"),
+    0x33: ("ḷ", "ɭ"), 0x35: ("v", "w"),
+    0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
+    0x5F: ("y", "j"), 0x71: ("w", "w"),
+}
+# The nukta forms: ଡ଼ ଢ଼ ଯ଼ (= ୟ). NFC splits the precomposed ଡ଼ ଢ଼ into the
+# letter and a nukta, so only the nukta is handled.
+_OR_NUKTA = {0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"), 0x2F: ("y", "j")}
+# Vowel name to (reading, IPA).
+_OR_V = {"a": ("a", "ɔ"), "aa": ("ā", "a"), "i": ("i", "i"),
+         "ii": ("ī", "i"), "u": ("u", "u"), "uu": ("ū", "u"),
+         "r": ("ru", "ɾu"), "e": ("e", "e"), "ai": ("ai", "ɔi"),
+         "o": ("o", "o"), "au": ("au", "ɔu")}
+_OR_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+             0x0A: "uu", 0x0B: "r", 0x60: "r", 0x0F: "e", 0x10: "ai",
+             0x13: "o", 0x14: "au"}
+_OR_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+            0x43: "r", 0x44: "r", 0x47: "e", 0x48: "ai", 0x4B: "o",
+            0x4C: "au"}
+_OR_TILDE = {"a": "ã", "e": "ẽ", "i": "ĩ", "o": "õ", "u": "ũ"}
+_OR_TOKEN = re.compile(
+    "[୦-୯]+|[଀-୥୰ୱ‌‍]+|[।॥]|\\s+|.", re.S)
+
+
+@dataclass
+class _OrSeg:
+    kind: str                 # C consonant, V independent vowel
+    iso: str = ""             # a consonant's reading letters
+    ipa: str = ""
+    letter: str = ""
+    vowel: str | None = None  # a consonant's vowel name, or None
+    inherent: bool = False
+    marks: list[str] = field(default_factory=list)   # can, anu, vis after it
+
+
+def _or_parse(word: str) -> list[_OrSeg]:
+    segs: list[_OrSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    while i < n:
+        o = ord(chars[i]) - 0xB00
+        if o in _OR_C:
+            if o == 0x2F and i > 0 and \
+                    ord(chars[i - 1]) - 0xB00 == VIRAMA:
+                o = 0x5F   # ya-phala: ଯ after a virama reads like ୟ
+            iso, ipa = _OR_C[o]
+            c = chars[i]
+            i += 1
+            if i < n and ord(chars[i]) - 0xB00 == NUKTA_SIGN:
+                if o not in _OR_NUKTA:
+                    raise CannotRead(f"{word}: no Odia letter {c}+nukta")
+                iso, ipa = _OR_NUKTA[o]
+                i += 1
+            seg = _OrSeg("C", iso, ipa, iso)
+            if i < n and ord(chars[i]) - 0xB00 == VIRAMA:
+                i += 1
+            elif i < n and (ord(chars[i]) - 0xB00) in _OR_SIGN:
+                seg.vowel = _OR_SIGN[ord(chars[i]) - 0xB00]
+                i += 1
+            else:
+                seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        if o in _OR_INDEP:
+            segs.append(_OrSeg("V", vowel=_OR_INDEP[o]))
+        elif o in (0x01, 0x02, 0x03):
+            if not segs:
+                raise CannotRead(f"{word}: a nasal mark with no letter")
+            segs[-1].marks.append({1: "can", 2: "anu", 3: "vis"}[o])
+        else:
+            raise CannotRead(f"{word}: {chars[i]!r} is not read in Odia")
+        i += 1
+    # କ୍ଷ at the start of a word is kʰj (see the section header).
+    if len(segs) > 1 and segs[0].kind == "C" and segs[0].vowel is None and \
+            segs[0].letter == "k" and segs[1].kind == "C" and \
+            segs[1].letter == "ṣ":
+        segs[0].iso, segs[0].letter, segs[0].ipa = "kṣ", "kṣ", "kʰj"
+        segs[0].vowel, segs[0].inherent = segs[1].vowel, segs[1].inherent
+        segs[0].marks = segs[1].marks
+        del segs[1]
+    return segs
+
+
+def _or_render(segs: list[_OrSeg], dropped: set[int]) -> tuple[str, str]:
+    """The reading and IPA of [segs]; the inherent vowels at the indexes in
+    [dropped] are not said."""
+    iso: list[str] = []
+    ipa: list[str] = []
+    for k, s in enumerate(segs):
+        vow: tuple[str, str] | None = None
+        if s.kind == "C":
+            iso.append(s.iso)
+            ipa.append(s.ipa)
+            if s.vowel is not None and k not in dropped:
+                vow = _OR_V[s.vowel]
+        else:
+            vow = _OR_V[s.vowel]
+        if vow is not None:
+            iso.append(vow[0])
+            ipa.append(vow[1])
+        for m in s.marks:
+            if m == "vis":
+                iso.append("ḥ")
+                ipa.append("h")
+            elif vow is None:
+                iso.append("ṁ" if m == "anu" else "m̐")
+                ipa.append("ŋ" if m == "anu" else "")
+            else:
+                if m == "anu":
+                    iso[-1] = iso[-1] + "ṁ"
+                elif s.vowel in _OR_TILDE:
+                    iso[-1] = unicodedata.normalize(
+                        "NFC", iso[-1] + "\u0303")
+                else:
+                    iso[-1] = iso[-1] + "m̐"
+                ipa[-1] = ipa[-1] + "\u0303"
+    return "".join(iso), "".join(ipa)
+
+
+def _or_hint_words(n_words: int, hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    words = re.findall(r"[^\W\d_]+", _ne_fold(hint))
+    return words if len(words) == n_words else []
+
+
+def _or_word(word: str, hint: str | None) -> tuple[str, str, bool]:
+    """The reading, the IPA and whether [hint] fitted. Every inherent vowel
+    is said unless the hint types the word without it: each way of dropping
+    some of them is read, and the one closest to the hint is kept."""
+    segs = _or_parse(word)
+    if not segs:
+        return "", "", True
+    keep_all = _or_render(segs, set())
+    if hint is None:
+        return keep_all[0], keep_all[1], True
+    slots = [k for k, s in enumerate(segs) if s.kind == "C" and s.inherent]
+    if len(slots) > 8:
+        return keep_all[0], keep_all[1], False
+    want = _ne_fold(hint)
+    best, best_score = keep_all, -1.0
+    for mask in range(1 << len(slots)):
+        drop = {slots[b] for b in range(len(slots)) if mask >> b & 1}
+        cand = _or_render(segs, drop)
+        score = difflib.SequenceMatcher(
+            None, _ne_fold(cand[0]), want).ratio()
+        if score > best_score:
+            best, best_score = cand, score
+    if best_score < 0.6:
+        return keep_all[0], keep_all[1], False
+    return best[0], best[1], True
+
+
+def odia(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Odia's letters and the rules in
+    the section header. [hint] is the text typed in Latin letters, word for
+    word; it decides only which inherent vowels are not said. Raises
+    CannotRead on a letter that is not Odia."""
+    text = unicodedata.normalize("NFC", text)
+    text = "".join(c for c in text if c not in ZW)
+    tokens = _OR_TOKEN.findall(text)
+    odia_words = [t for t in tokens if "଀" <= t[0] <= "ୱ"
+                  and not "୦" <= t[0] <= "୯"]
+    hints = _or_hint_words(len(odia_words), hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    fitted = not hint or bool(hints)
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif "୦" <= t[0] <= "୯":
+            reading.append("".join(str(ord(d) - 0xB66) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif "଀" <= t[0] <= "ୱ":
+            r, i, ok = _or_word(t, hints[k] if hints else None)
+            k += 1
+            fitted = fitted and ok
+            reading.append(r)
+            ipa.append(i)
+        elif t.isalnum():
+            raise CannotRead(f"{t!r} is not Odia")
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        fitted)
 
 
 def main(argv: list[str]) -> int:

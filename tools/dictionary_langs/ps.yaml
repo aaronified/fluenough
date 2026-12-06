@@ -1,0 +1,205 @@
+# The Pashto dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "ps"
+name: "Pashto"
+# Pashto's first (and only) script in assets/languages.yaml is `perso_arabic`:
+# the headwords are written in it. Every letter of the extract's headwords is
+# in the Unicode block ARABIC (unicodedata.name starts with "ARABIC"; 1,645 of
+# 1,646 records, the one other is `۶`, EXTENDED ARABIC-INDIC DIGIT SIX, which
+# the converter skips and lists). The extract's forms rows carry no other-script spelling of a
+# headword (only Latin romanisations, rows tagged `romanization`, and table notes), so `filters.script_forms` is empty and `forms_in_script` drops any
+# form with a Latin letter.
+scripts: ["ARABIC"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Pashto"
+    url: "https://kaikki.org/dictionary/Pashto/kaikki.org-dictionary-Pashto.jsonl"
+    lang_code: "ps"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Pashto"
+  # Tatoeba's own code: Pashto is `pus`, translations are English. Tatoeba has
+  # only 66 Pashto sentences, so few entries will carry an example.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "pus"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. The extract also has `name` (proper
+  # nouns), `character` (the letters), `suffix`, `prefix`: not kept. `circumpos`
+  # (2 records) is left out: it has no short code in the pack format.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+  # Spanish's safety set, plus `dialectal` and `wazirwola` (lower case: the converter lower-cases a sense's tags before it compares; a regional
+  # dialect, 3 senses): the app teaches Southern (Kandahar) Pashto and a
+  # learner is not taught dialect-only senses. `Northern` and `Southern`
+  # (14 senses, the two standard varieties) are kept and shown as tags. The
+  # extract's other sense tags (masculine, feminine, transitive, intransitive,
+  # form-of, alt-of, figuratively, slang, poetic, formal, informal) are
+  # grammar or register and stay.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "wazirwola"]
+  # Spanish's table markers; `romanization` rows are Latin and are dropped
+  # twice over (here and by forms_in_script). `error-unrecognized-form` rows
+  # (a valid form the table tool could not tag, 177 of them: kor's vocative
+  # `کوره`) are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  # The adjective tables of a few entries (`غوره`) hold unfilled template
+  # arguments (`{{{3}}}وو`): a row with a brace is cut whole (an empty form is
+  # dropped). Only rows with a `{` are touched.
+  form_strip:
+    - "^.*\\{.*$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself), condoms, the word Tatoeba, e-mail addresses,
+  # links, and more than `max_digits` digits. Whole words, and `block_patterns`
+  # (regular expressions searched in each word, so a stem blocks every case
+  # ending). Lists are compared after the language's folding (NFKD, harakat and
+  # the hamza/madda marks removed, lower case: ئ becomes ي, آ ا, أ ا, ۀ ە; the
+  # letters with rings and dots, ټ ډ ړ ږ ښ ڼ ځ څ ې ۍ, do not decompose and stay
+  # themselves). The Arabic and the Pashto forms of yeh and kaf (ي ى ی, ك ک)
+  # are different code points and are both listed where a source uses both.
+  # Words taken from the extract's own glosses (so sure of the sense): مني
+  # semen, غو and غوول fuck, غيڼ penis, ډګه penis, کونه ass, خوټه testicle,
+  # جماع coitus, جنسيت sexuality, رنډۍ prostitute, کوس vagina, موټک
+  # masturbation, بغری pimp, مټونګی bastard. Words known from Pashto and Persian
+  # usage: سکس sex, زنا fornication/adultery, کاندوم condom, خودکشي suicide
+  # (Persian loan), ځانمرګی suicide (attack), ځانوژنه suicide, اغتصاب rape,
+  # فاحشه prostitute, فحشا obscenity, حرامزاده bastard, لواطت sodomy, شهوت lust.
+  # Ambiguous or not verified, left out on purpose: جنس (sex, also kind), دار
+  # (gallows, also owner, tree, a suffix), مړوند (wrist; not in the extract),
+  # کون (bottom; not in the extract), کتۍ (bitch, also a female dog), رانډه
+  # (widow, also a slur), ګنډل (to sew), زور (force), ګناه (sin), حرام
+  # (forbidden), حرامي (thief), توره (sword), وژل (to kill) and مرګ (death).
+  max_digits: 4
+  block_words:
+      ["tatoeba", "مني", "غو", "غوول", "غيڼ", "غېڼ", "ډګه", "کونه",
+       "خوټه", "جماع", "جنسيت", "جنسیت", "جنسي", "جنسی", "رنډۍ", "رنډی", "رنډي",
+       "کوس", "موټک", "بغری", "بغري", "مټونګی", "مټونګى", "سکس", "سيکس",
+       "سیکس", "سېکس", "زنا", "زناکار", "کاندوم", "کانډوم", "خودکشي",
+       "خودکشۍ", "خودکشی", "ځانمرګی", "ځانمرګي", "ځانوژنه", "ځانوژنې",
+       "اغتصاب", "فاحشه", "فحشا", "حرامزاده", "حرامزادګي", "لواطت", "لواطي",
+       "شهوت", "شهوتي", "پورنو"]
+  block_patterns:
+      ["^سکس", "^سيکس", "^سیکس", "^سېکس", "^جنسي", "^جنسی", "^خودکش",
+       "^ځانمرګ", "^ځانوژ", "^اغتصاب", "^کاندوم", "^کانډوم", "^فاحش",
+       "^حرامزاد", "^لواط", "^غيڼ", "^غېڼ", "^رنډۍ", "^رنډی", "^مټونګ",
+       "^شهوت", "^موټک", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases built on ځان "oneself": killing (وژ-), drowning (ډوب-),
+  # burning (سوځ-) oneself, and oneself with "on the gallows" (په دار).
+  block_phrases:
+      ['(?:^| )ځان (?:\S+ ){0,2}وژ', '(?:^| )ځان (?:\S+ ){0,2}ډوب',
+       '(?:^| )ځان (?:\S+ ){0,2}سوځ', '(?:^| )ځان (?:\S+ ){0,3}په دار',
+       '^ښه يمه$']
+  # The last phrase drops one Wiktionary example (ښه's `ښه يمه`) whose English
+  # translation ships Wiktionary's IPA (`(/xə jəˈ.ma/, [χə jəˈ.ma])`): IPA only
+  # from the app's engines. Phrases see only letters (slashes and brackets are
+  # removed before they run) and the translation side is the shared English
+  # list, so a general IPA rule is not possible in a language config: tool
+  # change needed for ps (block an example whose translation holds `/.../` or
+  # `[...]` IPA). The other 12 examples hold no IPA.
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["af", "pk"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA engine entry on purpose. tools/transcribe.py has a Pashto engine
+# (`_pashto`), but it reads the Latin romanisation (with the stress acute) and
+# raises "Pashto is read from its Latin reading: give one" for a Perso-Arabic
+# headword, which has no short vowels; tools/dictionary_normalise.py calls it
+# with the headword and no hint, so every entry would end without IPA. The
+# source's own IPA is not used (IPA only from the app's engines). Report:
+# "tool change needed for ps" (pass the source's romanisation, head_templates
+# `tr`, as the engine's hint). `reading` is false (a Latin reading is not in
+# the script, owner 2026-12-04).
+engines:
+  reading: false
+  variety: "Pashto as written in Wiktionary's Perso-Arabic headwords; no IPA is shipped (the app's Pashto engine needs a Latin reading the pipeline does not pass)"
+# Test searches of the built pack (ids taken from the converter's output).
+checks:
+  - {query: "کور", id: "کور#noun", via: "h"}
+  - {query: "ښار", id: "ښار#noun", via: "h"}
+  - {query: "څلور", id: "څلور#num", via: "h"}
+  - {query: "ټول", id: "ټول#pron", via: "h"}
+  - {query: "ډېر", id: "ډير#adv", via: "f"}
+  - {query: "کورونو", id: "کور#noun", via: "f"}
+  - {query: "وروڼه", id: "ورور#noun", via: "f"}
+  - {query: "ليدل", id: "ليدل#verb", via: "h"}
+  - {query: "house", id: "کور#noun", via: "g"}
+  - {query: "teacher", id: "ښوونکی#noun", via: "g"}
+# Standard Pashto order, in NFC (the owner's list): the Persian letters plus
+# ټ ځ څ ډ ړ ږ ښ ڼ ې ۍ. ئ is last. Vowel marks (harakat) sort after the letters
+# by code point. Letters of Arabic that Pashto does not use (ك ي ى ة) are not
+# listed and sort after these.
+collation:
+  alphabet: ["ا", "ب", "پ", "ت", "ټ", "ث", "ج", "ځ", "چ", "څ", "ح", "خ", "د",
+             "ډ", "ذ", "ر", "ړ", "ز", "ږ", "ژ", "س", "ش", "ښ", "ص", "ض", "ط",
+             "ظ", "ع", "غ", "ف", "ق", "ک", "ګ", "ل", "م", "ن", "ڼ", "و", "ه",
+             "ی", "ې", "ۍ", "ئ"]
+search:
+  # NFKD and the combining marks removed: this folds the harakat (a learner
+  # types none), and the hamza and madda marks of ئ آ أ ۀ (ئ becomes ي, آ and
+  # أ become ا). The ring and dot letters of Pashto (ټ ډ ړ ږ ښ ڼ ځ څ ې ۍ)
+  # have no decomposition, so they keep their identity (checked with
+  # unicodedata.normalize). The cost: ئ and ي, and ا and آ, share a key.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

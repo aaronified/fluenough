@@ -17,6 +17,7 @@ import '../core/data/romanisation_parser.dart';
 import '../core/data/creators.dart';
 import '../core/data/recommendations.dart';
 import '../core/data/sections.dart';
+import '../core/data/sentence_bank.dart';
 import '../core/data/topics.dart';
 import '../core/data/sounds_parser.dart';
 import '../core/models/script_guide.dart';
@@ -1465,6 +1466,9 @@ class DeckCatalog {
         }
         continue;
       }
+      // The sentence bank and a course's answers to it hold no deck: the
+      // cloze reads them from the downloaded files (Plan-Sentence-Building).
+      if (kind == 'sentence-bank' || kind == 'sentence-answers') continue;
       if (kind == 'situations') {
         try {
           final file = parseSituations(text, source: path.split('/').last);
@@ -2155,6 +2159,10 @@ class DeckCatalog {
           parseCreators(text, source: source);
         case 'recommendations':
           parseRecommendations(text, source: source);
+        case 'sentence-bank':
+          parseSentenceBank(text, source: source);
+        case 'sentence-answers':
+          parseSentenceAnswers(text, source: source);
         default:
           if (header.part == 'core') {
             ids.add(DeckParser.parseCore(text, source: source).id);

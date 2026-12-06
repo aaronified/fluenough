@@ -1,0 +1,197 @@
+# The Sindhi dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+#
+# Scripts. The language entry (assets/languages.yaml) lists `perso_arabic` first
+# and `devanagari` second, so the headwords are Perso-Arabic Sindhi script
+# (Unicode names `ARABIC LETTER ...`: prefix ARABIC). Wiktionary's Sindhi extract
+# has 1,835 records: 1,389 ARABIC headwords, 329 DEVANAGARI and 99 KHUDAWADI
+# (and 2 KHOJKI) headwords, 15 with no letter (symbols, punctuation) and 1 Latin.
+# Every non-ARABIC headword is skipped as not in script (the second script is a
+# spelling, not a second headword). Each Perso-Arabic entry carries its
+# Devanagari spelling where the source tags a form `Devanagari`
+# (`filters.script_forms`, as the source writes it, with its vowel signs and
+# nukta; nothing is converted by a rule). The same rows hold Latin
+# `equivalent X` notes on the letter entries (not kept: `character` is not a kept
+# part of speech, and a row that fails the script test is dropped and counted).
+# The Khudawadi spellings (a third script, not in the app's entry) are dropped.
+# Perso-Arabic letters. The extract writes Sindhi ي (U+064A), ه (U+0647), ڪ (U+06AA
+# swash kaf, Sindhi k) and ک (U+06A9, Sindhi kh); only a handful of rows use ی
+# (U+06CC) or ھ (U+06BE) outside the gh-type digraphs (گھ جھ).
+schema: 1
+language: "sd"
+name: "Sindhi"
+scripts: ["ARABIC"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Sindhi"
+    url: "https://kaikki.org/dictionary/Sindhi/kaikki.org-dictionary-Sindhi.jsonl"
+    lang_code: "sd"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Sindhi"
+  # Tatoeba's `snd` answers but is tiny (7 sentences at the time of the run):
+  # kept so the pack picks up more as it grows.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "snd"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns, 109),
+  # `character` (the letters, 107), `punct`, `symbol`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+  # Spanish's safety set (lower case: the converter lowercases sense tags). The
+  # extract's other sense tags (Hinduism, India, Pakistan, figuratively,
+  # euphemistic, formal, honorific, ...) are register, region or topic and are
+  # shown with the sense. `vulgar`, `taboo` and `slur` are not used by the extract.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "taboo", "misspelling", "nonstandard"]
+  # Table markers, the romanisation rows (Latin) and the Khudawadi rows (a third
+  # script). `Devanagari` rows are routed to script_forms. Tags are matched as
+  # the source spells them.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "Khudawadi", "Perso-Arabic"]
+  forms_in_script: true
+  script_forms:
+    - {tag: "Devanagari", scripts: ["DEVANAGARI"]}
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the English side uses tools/dictionary_block_en.yaml):
+  # sexual and explicit terms, slurs, obscenities, rape, suicide, the word
+  # Tatoeba, addresses, links, and more than `max_digits` digits. Whole words
+  # after folding, and `block_patterns` searched in each folded word. The extract
+  # has no obscenity tags, so every word below is one whose meaning is certain.
+  # Sindhi ي and the Persian ی, Sindhi ڪ and the Arabic ك, ه and ھ are written as
+  # classes, because the folding does not unify them.
+  # LEFT OUT on purpose (an everyday sense next to the explicit one, or not sure
+  # enough): `جنس` (kind, gender, also sex), `ڏاڍائي` (force, also rape), `ڦاهي` and
+  # `ڦاهو` (noose, gallows, hanging as a punishment), `ننگو`, `عريان` (naked),
+  # `هوس` (desire, also lust), `ڀوڳ` (enjoyment, also intercourse), `ملاپ`
+  # (union), `ڇاتي` (chest, breast), `ڪتي` (female dog, also an insult), `رنڊ`
+  # (widow), `ڀوسڙي` and the other vulgar words I am not sure to spell, `ڪلهو`,
+  # `اولاد`, `حيوان`, `بيوقوف`, `نشو`, `ماري`, `ماريو` (to kill or hit), `ٻوڙ`.
+  max_digits: 4
+  block_words:
+      ["سيڪس", "سيڪسي", "پورن", "پورنو", "پورنوگرافي", "جنسي", "شهوت", "شهوتي",
+       "شهواني", "فحاشي", "فحش", "زنا", "زناڪار", "زناڪاري", "ويسوا", "ويشيا",
+       "طوائف", "رنڊي", "ڀڙوو", "ڀڙوا", "ڪنجر", "ڪنجري", "حرامي", "حرامزادو",
+       "حرامزادي", "حرامزادا", "لواطت", "ريپ", "عصمتدري", "آبروريزي",
+       "خودڪشي", "پاڻگهات", "پاڻگھات", "ڪنڊوم", "ڪنڊم", "tatoeba"]
+  block_patterns:
+      ["^[سص][يی]ڪس", "^پورن", "^جنس[يی]", "^شهو[تا]", "^فحاش", "^فحش", "^زنا(?:ڪار|ڪاري)?$",
+       "^ويس[وا]", "^ويش[يی]", "^طوايف", "^رنڊ[يی]$", "^ڀڙو[وا]", "^ڪنجر", "^حرامزاد",
+       "^حرام ?زاد", "^لواطت", "^ريپ(?:ڪار|ڪيو|ڪيي)?$", "^عصمت ?در", "^ابرو ?ريز",
+       "^خود ?[ڪك]ش", "^پاڻ ?گ[هھ]ات", "^[ڪك]نڊ[وو]م", "^[ڪك]نڊم", "^tatoeba",
+       "[a-z]"]
+  # The last pattern, `[a-z]`, drops any example whose Sindhi side holds a Latin
+  # letter: Wiktionary examples carry romanisation lines, brand names and source
+  # IPA (the pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # It is searched only in the Sindhi side (the English side uses
+  # tools/dictionary_block_en.yaml).
+  # Regular expressions searched in the whole sentence: rape, self-harm phrases
+  # whose words are all ordinary (killing, hanging, drowning or burning oneself,
+  # cutting the wrist or the veins), the condom and sex phrases.
+  block_phrases:
+      ["زنا\\s*بالجبر", "جنسي\\s*ڏاڍايي", "جنسي\\s*(?:ملاپ|عمل|تعلق)", "عصمت\\s*دري",
+       "ابرو\\s*ريزي", "خود\\s*[ڪك]شي", "پاڻ\\s*گ[هھ]ات",
+       "پاڻ\\s*کي\\s*(?:ماري|ماريو|ماريايين|ماريم|مارڻ|ڦاهي|باهه|ساڙ|ٻوڙ|ٻوڙي|زهر)",
+       "ڦاهي\\s*(?:کايي|کاڌي|کاڌايين|کايڻ|لڳايي|لڳايڻ|ڏيي|ڏنايين|وٺي|وٺڻ)",
+       "ٻُڏي\\s*مر", "ٻڏي\\s*مر", "ٻُڏي\\s*پاڻ", "ٻڏي\\s*پاڻ",
+       "رڳون\\s*(?:ڪٽ|وڍ)", "رڳ\\s*(?:ڪٽ|وڍ)", "[ڪك]لايي\\s*(?:ڪٽ|وڍ)",
+       "[ڪك]لهي\\s*(?:ڪٽ|وڍ)", "[ڪك]نڊوم"]
+  link_tlds: ["pk", "in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "postp", "prep"]
+    require_gloss_match: true
+# No IPA and no reading. tools/transcribe.py has no Sindhi engine (`transcribe`
+# raises KeyError 'sd'; no code `sd`) and there is no decks/sd/sd-phonetics.yaml
+# rules file. Sindhi's short vowels are not written in the bare script, so no
+# engine could read a headword alone anyway. Wiktionary's own IPA is not copied
+# (the pack carries IPA only from the app's engines). A romanised reading is not
+# a script: engines.reading is false.
+engines:
+  reading: false
+checks:
+  - {query: "پاڻي", id: "پاڻي#noun", via: "h"}
+  - {query: "ڪتاب", id: "ڪتاب#noun", via: "h"}
+  - {query: "ڏينهن", id: "ڏينهن#noun", via: "h"}
+  - {query: "ڪرڻ", id: "ڪرڻ#verb", via: "h"}
+  - {query: "ڪمرا", id: "ڪمرو#noun", via: "f"}
+  - {query: "सिंधी", id: "سنڌي#adj", via: "h"}
+  - {query: "पाणी", id: "پاڻي#noun", via: "h"}
+  - {query: "water", id: "پاڻي#noun", via: "g"}
+  - {query: "book", id: "ڪتاب#noun", via: "g"}
+collation:
+  # The Sindhi alphabet in the standard order, NFC (52 letters, the digraph
+  # letters جھ and گھ are single units and win over their parts). آ is its own
+  # letter after ا; ه is listed with ھ (the digraph-forming heh doachashmee,
+  # which the source uses only inside جھ, گھ), then the hamza ء and ي (with the
+  # Persian ی after it). Differences from a list that repeats letters: ڙ is
+  # listed once, after ر (it is one letter); ڦ follows ف; ڪ comes before ک
+  # (ڪ is Sindhi k, ک is kh). Letters the source has as headwords but the standard
+  # alphabet lacks (ڎ ۾ ۽) are not listed and sort by code point after the
+  # letters.
+  alphabet: ["ا", "آ", "ب", "ٻ", "ڀ", "پ", "ت", "ٿ", "ٽ", "ٺ", "ٹ", "ث", "ج", "ڄ",
+             "جھ", "ڃ", "چ", "ڇ", "ح", "خ", "د", "ڌ", "ڏ", "ڊ", "ڍ", "ذ", "ر", "ڙ",
+             "ز", "س", "ش", "ص", "ض", "ط", "ظ", "ع", "غ", "ف", "ڦ", "ق", "ڪ", "ک",
+             "گ", "ڳ", "گھ", "ڱ", "ل", "م", "ن", "ڻ", "و", "ه", "ھ", "ء", "ي", "ی"]
+search:
+  # strip_marks true: the harakat (U+064B-0652, a few headwords) are marks, not
+  # letters, and a learner types none. Sindhi's own letters (ٻ ڀ ٿ ٽ ڏ ڊ ڌ ڍ ڇ ڄ
+  # ڃ ڙ ڦ ڪ ڱ ڳ ڻ ھ ک) have no NFKD decomposition and keep their identity (checked
+  # with unicodedata.normalize); the dots are part of the letter. The price: آ folds
+  # to ا, ئ to ي and ؤ to و (NFKD splits each into a base and a hamza or madda mark
+  # that is stripped). ي, ی and ى stay three distinct keys and ڪ, ك, ک three
+  # distinct keys, so a Persian or Arabic keyboard's ی or ك finds nothing (a tool
+  # gap, reported).
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

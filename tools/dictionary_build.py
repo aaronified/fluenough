@@ -37,7 +37,7 @@ PAREN = re.compile(r"\([^)]*\)")
 def gloss_words(gloss: str, min_len: int, cfg: dict) -> list[str]:
     out = []
     for w in WORD.findall(PAREN.sub(" ", gloss)):
-        k = dl.fold(w, cfg)
+        k = dl.fold(w, dl.english_fold_cfg(cfg))
         if len(k) >= min_len and k not in STOP and k not in out:
             out.append(k)
     return out
@@ -74,6 +74,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
     tagsets = [list(t) for t, _ in sorted(tagset_count.items(), key=lambda kv: (-kv[1], kv[0]))]
     tagset_id = {tuple(t): i for i, t in enumerate(tagsets)}
     dropped_links = 0
+    info_only = flt.get("forms_info_only_tags") or []
     lines: list[str] = []
     index: dict[str, tuple[list[int], list[int]]] = {}
     gloss_hits: dict[str, dict[int, tuple[int, int]]] = defaultdict(dict)
@@ -128,13 +129,15 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         coverage["sense_with_synonyms"] += sum(1 for s in senses if "syn" in s)
         lines.append(dl.jdump(d))
         hk = dl.fold(e["h"], cfg)
-        hkeys = [hk] + [dl.fold(x, cfg) for x in e.get("hf", [])]
+        hkeys = [hk] + dl.other_script_keys(e.get("hf", []), cfg)
         if "rd" in e:
             hkeys.extend(dl.reading_keys(e["rd"], cfg))
         for k in dict.fromkeys(hkeys):
             if n not in key_rows(k)[0]:
                 key_rows(k)[0].append(n)
-        for form, _ in e.get("fm", []):
+        for form, ftags in e.get("fm", []):
+            if info_only and dl.dropped_tags(ftags, info_only):
+                continue        # shown in the entry, not a search key (filters.forms_info_only_tags)
             fk = dl.fold(form, cfg)
             if fk not in hkeys and n not in key_rows(fk)[1]:
                 key_rows(fk)[1].append(n)
@@ -196,7 +199,10 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                    "adapted": False, "variety": cfg["engines"].get("variety", "")}}
     tsrc = sources["sources"].get("tatoeba")
     field_sources = {"h": "w", "p": "w", "g": "w", "s": "w", "s.ex": "w", "fm": "w",
-                     "ety": "w", "rel": "w", "ipa": "e", "ph": "e", "rd": "e"}
+                     "ety": "w", "rel": "w", "ipa": "e", "ph": "e",
+                     # The reading is Wiktionary's when the config takes it from the
+                     # head template (`engines.reading_source`), else the engine's.
+                     "rd": "w" if cfg["engines"].get("reading_source") else "e"}
     if "tatoeba" in cfg["sources"] and tsrc:
         tb = cfg["sources"]["tatoeba"]
         table["t"] = {"name": "Tatoeba", "via": "tatoeba.org exports (per language)",
@@ -212,8 +218,17 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         "sources": table,
         "field_sources": field_sources,
         "search": {"strip_marks": cfg["search"]["strip_marks"],
-                   "lowercase": cfg["search"]["lowercase"]},
+                   "lowercase": cfg["search"]["lowercase"],
+                   # Optional fold rules, in the manifest only when the config has them
+                   # (Dictionary-Pack-Format.md, "Search keys"): the reader folds the same way.
+                   **{k: cfg["search"][k] for k in ("kana_fold", "ignore_star", "lower_map", "fold_map", "drop_chars")
+                      if cfg["search"].get(k)},
+                   # Form rows with one of these tags are not search keys (the validator
+                   # and readers expect no index row for them).
+                   **({"forms_info_only_tags": info_only} if info_only else {})},
         "alphabet": cfg["collation"]["alphabet"],
+        **({"sort": cfg["collation"]["sort"]}
+           if cfg["collation"].get("sort", "alphabet") != "alphabet" else {}),
         "jump": [{"l": l, "n": jump[l]} for l in cfg["collation"]["alphabet"] + ["#"] if l in jump],
         "counts": {"entries": len(entries), "forms": n_forms, "index_keys": len(keys),
                    "gloss_words": len(gwords)},
@@ -222,7 +237,9 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
     }
     (out / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    (out / "NOTICE.md").write_text(notice(cfg, manifest), encoding="utf-8")
+    engine_pron = bool(coverage["ipa"] or coverage["ph"]
+                       or (coverage["rd"] and field_sources["rd"] == "e"))
+    (out / "NOTICE.md").write_text(notice(cfg, manifest, engine_pron), encoding="utf-8")
     (out / "LICENSE.txt").write_text(licence_text(cfg), encoding="utf-8")
     total = sum(p.stat().st_size for p in out.iterdir() if p.is_file())
     biggest = max((p.stat().st_size, p.name) for p in out.iterdir() if p.is_file())
@@ -243,7 +260,10 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
     return manifest, report
 
 
-def notice(cfg: dict, m: dict) -> str:
+def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
+    """The pack's NOTICE.md. The pronunciation line says the rule engines made
+    `ipa`/`ph`/`rd`; it is written only when the pack ships such a field
+    ([engine_pron], from the build's coverage), else it is left out."""
     w = m["sources"]["w"]
     t = m["sources"].get("t")
     tatoeba = ""
@@ -259,6 +279,18 @@ def notice(cfg: dict, m: dict) -> str:
         keep = (f"\nThe Tatoeba sentences (the `ex` lists) are included unmodified as separate items and "
                 f"remain under {t['licence']}: this pack's {m['licence']} does not relicense them. "
                 f"Anyone reusing them needs to credit their contributors as that licence requires.\n")
+    sourced = m["field_sources"].get("rd") == "w"
+    pron_fields = "`ipa`, `ph`" if sourced else "`ipa`, `ph`, `rd`"
+    reading_note = ("\n* **Reading** (`rd`) is Wiktionary's own (the head template's kana or the "
+                    "headword's ruby), adapted like the rest of Wiktionary's text; it is the input "
+                    "the engines make `ipa` from.\n" if sourced else "")
+    if engine_pron:
+        pron = (f"* **Pronunciation** ({pron_fields}) is generated by Fluenough's own rule\n"
+                f"  engines (`tools/transcribe.py` and the language's phonetic rules), not\n"
+                f"  copied from Wiktionary, and is released under the same licence as the pack.\n"
+                f"  Variety: {cfg['engines'].get('variety', '')}.{reading_note}")
+    else:
+        pron = ""
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a
@@ -277,10 +309,7 @@ the credits below.
   repository; no entry was written or edited by hand. Each entry's page is
   `{w['page_url']}` with the headword for `{{title}}`; the page history there
   lists its authors.
-{tatoeba}* **Pronunciation** (`ipa`, `ph`, `rd`) is generated by Fluenough's own rule
-  engines (`tools/transcribe.py` and the language's phonetic rules), not
-  copied from Wiktionary, and is released under the same licence as the pack.
-  Variety: {cfg['engines'].get('variety', '')}.
+{tatoeba}{pron}
 
 Report an error in an entry's meaning to Wiktionary, where it is fixed at the
 source, and to Fluenough through the app's Report a problem.

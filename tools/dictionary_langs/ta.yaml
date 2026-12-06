@@ -1,0 +1,163 @@
+# The Tamil dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "ta"
+name: "Tamil"
+# Tamil's first (and only) script in assets/languages.yaml is `tamil`: the
+# headwords are written in it. Wiktionary's Tamil extract gives no other-script
+# spelling of a headword (its non-Tamil forms are romanisations and table notes),
+# so `filters.script_forms` is empty.
+scripts: ["TAMIL"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Tamil"
+    url: "https://kaikki.org/dictionary/Tamil/kaikki.org-dictionary-Tamil.jsonl"
+    lang_code: "ta"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Tamil"
+  # Tatoeba's own code: Tamil is `tam`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "tam"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Tamil's extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `interfix`, `symbol`:
+  # not kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (Hinduism, literary, poetic, dialectal, Sri-Lanka, slang, honorific)
+  # are register, region or topic, which a sense shows as tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling"]
+  # Tamil's declension and conjugation tables carry a romanisation, table
+  # markers (`ta-decl`, `ā-stem`), the placeholder `-` and notes such as
+  # `past of அடித்துவிடு (aṭittuviṭu)`: a form with a letter outside Tamil
+  # script is dropped, so no romanised form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so
+  # a stem blocks every case ending). Ordinary words are left alone.
+  max_digits: 4
+  block_words:
+      ["ஓக்க", "ஓத்தா", "ஒம்மால", "புண்டை", "புண்டைகள்", "சுன்னி",
+       "சூத்து", "கூதி", "கூதியை", "கூதிகள்", "குண்டி", "தேவடியா", "தேவிடியா", "தேவடியாள்", "தாயோளி",
+       "தாயோலி", "பாலியல்", "செக்ஸ்", "காமம்", "நிர்வாணம்", "மயிர்", "உடலுறவு", "பாலுறவு", "ஆபாசம்", "ஆபாச", "விபச்சாரம்", "விபச்சாரி", "விபசாரி", "கற்பழிப்பு",
+       "கற்பழித்து", "வன்புணர்வு", "பலாத்காரம்", "ஆண்குறி", "பெண்குறி", "விந்து",
+       "ஆணுறை", "முலை", "முலைகள்", "மார்பகம்", "மார்பகங்கள்", "தற்கொலை",
+       "தூக்கிட்டு", "பொறுக்கி", "ஓடுகாலி", "நாயே", "பன்னாடை",
+       "முட்டாப்பயல்", "tatoeba"]
+  block_patterns:
+      ["^தற்கொலை", "^தேவடியா", "^தேவிடியா", "^விபச்சார", "^விபசார", "^கற்பழி",
+       "^வன்புணர்", "^பாலியல்", "^உடலுறவு", "^ஆபாச", "^விந்து", "^ஆண்குறி",
+       "^பெண்குறி", "^புண்டை", "^சுன்னி", "^தாயோளி", "^தாயோலி", "^ஓத்தா", "^ஓத்தை", "^ஓக்க", "^சூத்து",
+       "^குண்டி", "^முலை", "^மார்பக", "^பலாத்கார", "^ஆணுறை", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Tamil side holds a Latin letter: romanisation and source titles (the pack has
+  # no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence: self-harm phrases whose
+  # words are all ordinary (ending one's life, hanging oneself).
+  block_phrases:
+      ["உயிரை மாய்த்து", "உயிரை மாய்க்க", "உயிரை மாய்ப்ப", "தூக்கு மாட்டி",
+       "தூக்கில் தொங்க", "தூக்கு போட்டு", "கழுத்தை நெரி", "கழுத்தை அறு"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in", "lk", "sg"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Tamil engine
+# (broad IPA, e.g. `t̪amiɻ`), but there is no decks/ta/ta-phonetics.yaml, so the
+# pack carries the broad IPA and no narrow [ ] form. The engine's Latin reading
+# (`tamiḻ`) is not in Tamil script, so `reading` is false (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  variety: "Standard Tamil as tools/transcribe.py writes it (broad IPA, no narrow form: Tamil has no phonetic rules file yet)"
+# Test searches of the built pack (ids taken from the converter's output): a
+# headword, a letter with a conjunct (க்ஷ), the aytham, a noun case form and a
+# verb form that land on their base word, and an English gloss.
+checks:
+  - {query: "தண்ணீர்", id: "தண்ணீர்#noun", via: "h"}
+  - {query: "ஆசிரியர்", id: "ஆசிரியர்#noun", via: "h"}
+  - {query: "க்ஷணம்", id: "க்ஷணம்#noun", via: "h"}
+  - {query: "எஃகு", id: "எஃகு#noun", via: "h"}
+  - {query: "வீட்டில்", id: "வீடு#noun", via: "f"}
+  - {query: "படித்தான்", id: "படி#verb", via: "f"}
+  - {query: "water", id: "தண்ணீர்#noun", via: "g"}
+  - {query: "teacher", id: "ஆசிரியர்#noun", via: "g"}
+# Standard Tamil order: vowels, aytham, then the consonants (vallinam,
+# mellinam, idaiyinam letters in the traditional order), then the Grantha
+# letters. Vowel signs and the pulli are not listed: they sort after the
+# letters by code point.
+collation:
+  alphabet: ["அ", "ஆ", "இ", "ஈ", "உ", "ஊ", "எ", "ஏ", "ஐ", "ஒ", "ஓ", "ஔ", "ஃ",
+             "க", "ங", "ச", "ஞ", "ட", "ண", "த", "ந", "ப", "ம",
+             "ய", "ர", "ல", "வ", "ழ", "ள", "ற", "ன",
+             "ஜ", "ஶ", "ஷ", "ஸ", "ஹ", "க்ஷ"]
+search:
+  # Tamil's marks (vowel signs, pulli) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

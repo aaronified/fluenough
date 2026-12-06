@@ -1,0 +1,222 @@
+# The Malay dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+#
+# Malay (`ms`, ISO 639-3 zsm, Standard Malay: the Malaysian and Bruneian
+# standard, as assets/languages.yaml says) is a language of its own beside
+# Indonesian (`id`); the two are not mixed. Senses the extract tags `Indonesia`
+# (Indonesian usage: `gratis`, `musik`, `Jepang`) are therefore dropped.
+#
+# Headwords are in the first script of the app's entry, Latin (Rumi). The
+# extract also holds 5,156 Jawi (Arabic-script) headwords; each is only a
+# `Jawi spelling of <Rumi word>` row, so none is a headword here (skipped as
+# not in script). Their spellings live on the Latin entries as form rows tagged
+# `Jawi`. Latin only (orchestrator, 2026-12-04): assets/languages.yaml lists only
+# `latin` for Malay, and the owner rule is "every other script of the language
+# entry", so those Jawi spellings are NOT shipped: `filters.script_forms` is
+# removed, `Jawi` is in `drop_form_tags`, and `forms_in_script` drops the
+# Arabic-script rows tagged `Arabic`. The script-bearing build is kept on
+# branches dict/ms-config (earlier commit) and dict/ms-pack-withscript.
+schema: 1
+language: "ms"
+name: "Malay"
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Malay"
+    url: "https://kaikki.org/dictionary/Malay/kaikki.org-dictionary-Malay.jsonl"
+    lang_code: "ms"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Malay"
+  # Tatoeba's `zsm` (Standard Malay) is small (about 110 KB); `msa` has no
+  # export and `zlm` (Malay, 30 KB) is a smaller sibling, not mixed in.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "zsm"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept. Left out: proper nouns (`name`, 890), `character`,
+  # `prefix`, `suffix`, `circumfix`, `infix`, `root`, `punct`, `symbol`.
+  # `classifier` is Malay's own measure-word class (buah, ekor, orang).
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    classifier: "clf"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+  # A sense with any of these tags is dropped. Lower case (the converter
+  # lower-cases the source's sense tags). Spanish's safety set, plus the
+  # regional tags that mark Indonesian usage (`indonesia`, `javanese`,
+  # `netherlands`: Dutch loans used in Indonesia such as `tante`, `nol`) and
+  # the local varieties the extract tags (`riau`, `medan`, `jakarta`, `pahang`,
+  # `penang`, `johore`, `sarawak-malay`, `sabah`, `thailand`, `north`,
+  # `eastern`, `southern`, `regional`). Kept on purpose, shown with their tag:
+  # `colloquial`, `informal`, `slang`, `internet` (text-speak such as `sy`),
+  # `malaysia`, `singapore`, `brunei`, `euphemistic`, `dated`, `uncommon`.
+  # `abbreviation`, `initialism` and `acronym` senses are NOT dropped: measured
+  # on the extract, about 190 senses and 155 entries would go, among them everyday
+  # `SK`, `PM`, `RM` as well as obscure ones; the learner meets them.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "regional",
+                    "indonesia", "javanese", "netherlands", "riau", "medan",
+                    "jakarta", "pahang", "penang", "johore", "sarawak-malay",
+                    "sabah", "thailand", "north", "eastern", "southern"]
+  # Form-row tags dropped (matched as the source spells them): Spanish's table
+  # markers and `canonical` (370 rows that re-spell the headword with pronunciation
+  # marks, `pĕncil`), and the abbreviation rows. The 9,236 `Jawi` rows are not
+  # forms: they are routed to `script_forms` below. `error-unrecognized-form`
+  # rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "initialism", "acronym", "abbreviation", "Jawi"]
+  forms_in_script: true
+  # Comparative and superlative rows are written with their word (`lebih besar`,
+  # `paling besar`): the particle is cut, the single word stays. A `formal` row
+  # is written `form apakah`.
+  form_strip:
+    - "^(?:lebih|paling) "
+    - "^form "
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's (tools/dictionary_lib.py
+  # `Blocker`; the English side uses tools/dictionary_block_en.yaml): sexual and
+  # explicit terms, slurs, obscenities, rape, suicide, hanging or drowning
+  # oneself, cutting the wrists, condoms, the word Tatoeba, e-mail addresses,
+  # links, and more than `max_digits` digits. Whole words after lower-casing,
+  # so every list is in lower case. `block_patterns` are regular expressions
+  # searched in each such word, for stems (Malay is heavily affixed:
+  # `merogol`, `perogol`, `dirogol` all hold `rogol`). Latin script, so the
+  # `[a-z]` romanisation rule of other scripts does not apply; source IPA
+  # `/.../` and `[...]` are scanned for in the leak scan instead. The last
+  # block pattern is the opposite rule: a sentence with an Arabic-script (Jawi)
+  # word is kept out: the pack is Latin only, and Tatoeba's Jawi sentences
+  # must not ship (kept although `script_forms` is gone).
+  #
+  # Left out on purpose (ordinary or mild, or ambiguous; not blocked, may
+  # appear): telanjang (naked), payudara and buah dada (breast), tetek,
+  # pantat and bontot (bottom; `pantat` also vulgar), burung (bird; slang),
+  # butuh (Malay vulgar for penis, but Indonesian `need` and common in
+  # Tatoeba), konek (penis slang; also connect), bercinta (to love, to be in
+  # love; to make love), meniduri (to sleep with; to sleep on), nafsu (appetite,
+  # desire), asmara, babi (pig; also swearing), anjing (dog; also swearing),
+  # sial, celaka, mampus, bangang, bodoh, gila, tahi (mild), kafir (infidel,
+  # religious), bangla, indon (derogatory in tone only), jakun (an ethnic group;
+  # also derogatory), mak nyah (neutral), gay, lesbian, kontrasepsi, pengaman
+  # (also condom slang), mat salleh, kelamin alone (`jenis kelamin`, gender).
+  # `seksyen` (section, an ordinary legal word) and `seksa` (torment) are
+  # exempted from the `seks` stem.
+  max_digits: 4
+  block_words:
+      ["sex", "sexy", "seks", "seksi", "bogel", "bugil", "lucah", "cabul",
+       "porno", "pornos", "pornografi", "bokep", "penis", "vagina", "klitoris",
+       "vulva", "zakar", "pelir", "faraj", "kemaluan", "dubur", "anus", "mani",
+       "sperma", "puki", "pukimak", "pukimaknya", "kimak", "cibai", "lancau",
+       "lanjiau", "lanjiao", "burit", "kote", "butoh", "pepek", "kontol", "memek",
+       "ngentot", "entot", "lancap", "melancap", "onani", "kondom", "kondomnya",
+       "bangsat", "keparat", "pelacur", "sundal", "sundel", "lonte", "jalang",
+       "bohsia", "gigolo", "germo", "mucikari", "pondan", "bapuk", "darai",
+       "keling", "sakai", "negro", "nigger", "nigga", "homo", "fuck", "fucked",
+       "fucking", "fucker", "motherfucker", "bitch", "slut", "whore", "pussy",
+       "suisid", "suicide", "rape", "tatoeba"]
+  block_patterns:
+      ["^sex", "seks(?!a|yen)", "pornogra", "^porno", "masturb", "onani",
+       "ejakul", "orgasm", "rogol", "setubuh", "senggama", "sanggama", "cabul",
+       "lucah", "birahi", "syahwat", "cumbu", "lacur", "prostitu", "mucikari",
+       "pedofil", "paedofil", "^inses", "kondom", "kemaluan", "erotik", "erotis",
+       "^sodomi", "^pukimak", "^kontol", "^memek", "^(?:ng|me|di|ke)?entot",
+       "^(?:ber|per|mem?|pen?|di|ter)?zina", "^bangsat", "^suisid",
+       "^bunuhdiri", "perkosa", "pemerkosa",
+       "[\\u0600-\\u06ff\\u0750-\\u077f\\ufb50-\\ufdff\\ufe70-\\ufeff]"]
+  # Regular expressions searched in the whole sentence (lower-cased, single
+  # spaces): self-harm phrases whose words are all ordinary, and the
+  # intimate-contact phrases. `gantung`, `tenggelam` and `bakar` alone are
+  # left out (a thing hangs, a boat sinks, a cook grills); only with `diri`
+  # (oneself) are they blocked. Stems are written without the first letter
+  # where the verb prefix drops it (meN+tenggelam = menenggelam, meN+potong =
+  # memotong, meN+tikam = menikam). Known false positives, accepted: `hendak
+  # mati` said of an animal, `tak nak hidup lagi susah`.
+  block_phrases:
+      ['\b\w*bunuh\w* (?:\w+ ){0,1}diri', '\b\w*gantung\w* (?:\w+ ){0,1}diri',
+       '\b\w*enggelam\w* (?:\w+ ){0,1}diri', '\b\w*bakar\w* (?:\w+ ){0,1}diri',
+       '\b\w*(?:oreh|iris|ayat|elar|otong|elah|iat|antas)\w* (?:\w+ ){0,2}(?:nadi|pergelangan)',
+       '\b\w*ikam\w* (?:\w+ ){0,1}diri', '\b\w*embak\w* (?:\w+ ){0,2}(?:diri|kepala)\w* sendiri\b',
+       '\b\w*racun\w* (?:\w+ ){0,1}diri',
+       '\b(?:mencederakan|mencederai|menyakiti|melukai|mencalar|mendera) diri', '\btidur dengan (?:\w+ ){0,1}(?:suami|isteri|bini|laki)',
+       '\b(?:mengakhiri|menamatkan) (?:\w+ ){0,1}(?:hidup|nyawa|riwayat)',
+       '\b(?:mengambil|meragut|menghabiskan|menghilangkan) (?:\w+ ){0,2}nyawa\w* sendiri',
+       '\b(?:ingin|hendak|mahu|nak|pengen) (?:\w+ ){0,1}mati\b',
+       '\b(?:tidak|tak|tak nak|taknak|tidak mahu|tak mahu) hidup lagi', '\blebih baik (?:\w+ ){0,1}mati\b',
+       '\b(?:tidak|tak) peduli (?:\w+ ){0,3}(?:aku|saya) mati\b',
+       '\bhubungan (?:intim|seks|kelamin|badan)', '\balat kelamin', '\borgan (?:intim|seks)',
+       '\bsumbang mahram', '\banak haram', '\bharam jadah', '\bcina babi', '\bbapa ayam']
+  link_tlds: ["my", "sg", "bn"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No IPA and no reading. tools/transcribe.py has no Malay engine (`ms` raises a
+# KeyError; its Indonesian engine is for `id` and guesses the schwa, ə against
+# the full e, which Malay spelling does not mark either, and Malay has two
+# standard pronunciations, the `/a/-variety` and the `schwa-variety` of word-final
+# a, `besar` /bəˈsar/ against /bəˈsa(r)/). Omitted rather than shipped wrong
+# (owner rule). The Latin headword is its own reading.
+engines:
+  reading: false
+  variety: "No pronunciation is shipped: the app has no Malay engine, and Malay spelling does not mark the schwa"
+checks:
+  - {query: "rumah", id: "rumah#noun", via: "h"}
+  - {query: "Rumah", id: "rumah#noun", via: "h"}
+  - {query: "makan", id: "makan#verb", via: "h"}
+  - {query: "terima kasih", id: "terima kasih#phrase", via: "h"}
+  - {query: "memakan", id: "makan#verb", via: "f"}
+  - {query: "rumah-rumah", id: "rumah#noun", via: "f"}
+  - {query: "house", id: "rumah#noun", via: "g"}
+collation:
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

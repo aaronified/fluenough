@@ -6,6 +6,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ## Released
 
+- **v0.14.0**
 - **v0.13.4**
 - **v0.13.2**
 - **v0.13.1**
@@ -209,7 +210,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#318](https://github.com/aaronified/fluenough/issues/318) Sentence building: the English sentence bank
 - [#319](https://github.com/aaronified/fluenough/issues/319) Sentence building: each course's answers
 - [#320](https://github.com/aaronified/fluenough/issues/320) Sentence building: unlocking, the drill and grading
-- [#321](https://github.com/aaronified/fluenough/issues/321) Sentence building: cloze
 - [#325](https://github.com/aaronified/fluenough/issues/325) Audio drills: the audio service, controls and queue
 - [#326](https://github.com/aaronified/fluenough/issues/326) Audio drills: grading by the recogniser and the screen-off fallback
 - [#328](https://github.com/aaronified/fluenough/issues/328) Explain mistakes: rules a card can name
