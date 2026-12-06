@@ -276,21 +276,20 @@ units:
       - { id: "shop-labels", text: { "en": "Labels in a shop: this here, that there" } }
   # 6. Sentences, each after its words and rules; then the other A1
   # themes, each its words, its rules, then its sentences.
-  - decks: ["pa-numbers-big", "*"]
+  - decks: ["pa-numbers-big", "pa-numbers-big-sentences", "*"]
     words: 84
     listening_passages:
       - { id: "how-much-is-it", text: { "en": "Prices said aloud at a stall" } }
     reading_passages:
       - { id: "bill", text: { "en": "A shop bill with its total" } }
-  # pa-food-sentences joins this unit.
-  - decks: ["pa-food", "*"]
+  - decks: ["pa-food", "pa-food-sentences", "*"]
     words: 64
     listening_passages:
       - { id: "at-the-dhaba", text: { "en": "Ordering a meal at a roadside dhaba" } }
     reading_passages:
       - { id: "menu-card", text: { "en": "A dhaba's menu card with dishes and prices" } }
   # pa-grammar-needs follows this unit.
-  - decks: ["pa-groceries", "*"]
+  - decks: ["pa-groceries", "pa-groceries-sentences", "*"]
     words: 15
     listening_passages:
       - { id: "what-we-need", text: { "en": "Two people say what they need from the shop" } }
@@ -303,7 +302,7 @@ units:
       - { id: "needs-heard", text: { "en": "A short exchange that uses needs, after the groceries unit" } }
     reading_passages:
       - { id: "needs-read", text: { "en": "A short text that uses needs, after the groceries unit" } }
-  - decks: ["pa-market", "*"]
+  - decks: ["pa-market", "pa-market-sentences", "*"]
     words: 9
     listening_passages:
       - { id: "at-the-market", text: { "en": "Buying vegetables at a market" } }
@@ -323,9 +322,10 @@ units:
       - { id: "what-do-you-like", text: { "en": "Friends say what they like and do not like" } }
     reading_passages:
       - { id: "likes-poll", text: { "en": "A poll of favourite foods" } }
-  # pa-pronouns-sentences, pa-verbs-sentences and pa-nouns-sentences join
-  # this unit.
-  - decks: ["pa-grammar-sentences"]
+  # pa-verbs-sentences and pa-nouns-sentences join this unit, as do the
+  # sentences decks of questions, pronouns, family and numbers 1 to 20,
+  # held back until the rules they use are taught.
+  - decks: ["pa-grammar-sentences", "pa-questions-sentences", "pa-pronouns-sentences", "pa-family-sentences", "pa-numbers-1-20-sentences"]
     words: 0
     grammar: ["sentences"]
     listening_passages:
@@ -340,7 +340,7 @@ units:
     reading_passages:
       - { id: "mix-up-note", text: { "en": "A note in which one word is used in its two senses" } }
   # pa-grammar-continuous follows this unit.
-  - decks: ["pa-directions", "*"]
+  - decks: ["pa-directions", "pa-directions-sentences", "*"]
     words: 12
     listening_passages:
       - { id: "turn-left", text: { "en": "Directions to a gurdwara: left, right and straight on" } }

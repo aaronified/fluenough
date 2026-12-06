@@ -301,3 +301,31 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-8094 | animals-sentences | meaning | A camel and a horse together in a field: confirm the scene reads naturally | PA-5B3 | 2026-12-06 |
 | pa-8102 | animals-sentences | meaning | Four animals listed with ਹਨ and translated in the singular: confirm the number | PA-5B3 | 2026-12-06 |
 | pa-8106 | animals-sentences | note | The note says a feminine and a masculine noun together take the masculine plural ਛੋਟੇ: confirm | PA-5B3 | 2026-12-06 |
+| pa-7012 | questions-sentences | meaning | ਇਹ ਕਦੋਂ ਹੈ is glossed 'When is this' for an event with no noun; confirm it is natural | Sonnet builder | 2026-12-06 |
+| pa-7029 | pronouns-sentences | meaning | ਹੋਰ ਕੋਈ ਹੈ is a rising-voice question meaning 'Is there anyone else'; confirm the word order is natural | Sonnet builder | 2026-12-06 |
+| pa-7032 | family-sentences | note | The note says a respected father takes the plural ਮੇਰੇ and ਹਨ; the husband sentence repeats it. Confirm the usage | Sonnet builder | 2026-12-06 |
+| pa-7034 | family-sentences | note | The note says ਵੱਡਾ and ਛੋਟਾ before a relative mean older and younger; confirm | Sonnet builder | 2026-12-06 |
+| pa-7047 | family-sentences | note | The note says ਭਾਈ is a friendly way to call out to a man you do not know; confirm the register | Sonnet builder | 2026-12-06 |
+| pa-7061 | numbers-1-20-sentences | note | ਕਿੰਨੇ ਸਾਲ ਦੇ ਹੋ is given for any polite you; confirm the ending when a woman is asked | Sonnet builder | 2026-12-06 |
+| pa-7062 | numbers-1-20-sentences | meaning | ਇਹ ਪੰਦਰਾਂ ਦਾ ਹੈ gives a price without the word for rupees; confirm it is natural | Sonnet builder | 2026-12-06 |
+| pa-7064 | numbers-big-sentences | note | The note says ਉਮਰ takes the age with no ਦਾ (ਮੇਰੀ ਉਮਰ ਪੱਚੀ ਸਾਲ ਹੈ); confirm | Sonnet builder | 2026-12-06 |
+| pa-7073 | numbers-big-sentences | meaning | ਇਹ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ, ਸੌ ਦਾ ਹੈ gives a price without rupees; confirm it is natural | Sonnet builder | 2026-12-06 |
+| pa-7089 | food-sentences | note | ਲੈਣਾ is used for taking sugar in tea; confirm ਮੈਂ ਖੰਡ ਨਹੀਂ ਲੈਂਦਾ is the natural way to say it | Sonnet builder | 2026-12-06 |
+| pa-7090 | food-sentences | meaning | ਆਲੂ ਗੋਭੀ ਦੀ ਸਬਜ਼ੀ is glossed as the aloo gobi dish; confirm the genitive is natural for the dish name | Sonnet builder | 2026-12-06 |
+| pa-7098 | groceries-sentences | note | The note says a place after ਜਾਣਾ often needs no word for 'to' (ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਹਾਂ); confirm | Sonnet builder | 2026-12-06 |
+| pa-7103 | groceries-sentences | word | ਬੋਤਲ is marked masculine in its word card but is usually feminine; the sentence needs no agreement, please confirm the gender | Sonnet builder | 2026-12-06 |
+| pa-7105 | groceries-sentences | meaning | ਸੂਚੀ is marked masculine in its word card; the sentence needs no agreement; confirm the gender | Sonnet builder | 2026-12-06 |
+| pa-7110 | groceries-sentences | meaning | ਸਾਮਾਨ ਬਹੁਤ ਹੈ is glossed 'There is a lot of stuff'; confirm it is natural | Sonnet builder | 2026-12-06 |
+| pa-7117 | market-sentences | meaning | ਇੱਕ ਰੁਪਈਆ ਸੌ ਪੈਸੇ ਦਾ ਹੈ is glossed 'One rupee is a hundred paise'; confirm the wording | Sonnet builder | 2026-12-06 |
+| pa-7124 | market-sentences | meaning | ਮੁੱਲ ਘੱਟ ਕਰੋ is used for asking to lower the price; confirm it is natural for bargaining | Sonnet builder | 2026-12-06 |
+| pa-7140 | directions-sentences | note | ਸੜਕ ਦੇ ਕਿਨਾਰੇ is glossed 'at the edge of the road' with ਕਿਨਾਰੇ as a locative form; confirm | Sonnet builder | 2026-12-06 |
+| pa-7142 | directions-sentences | note | The note says ਜਾਣਨਾ is for a person or place and ਪਤਾ for a fact; confirm ਮੈਂ ਰਸਤਾ ਨਹੀਂ ਜਾਣਦਾ is natural | Sonnet builder | 2026-12-06 |
+| unit-level | questions-sentences (pa-7000..pa-7013) | example | Questions use ਇਹ, ਹੈ, ਹੋ, ਹਾਂ and ਦਾ, which come from the phrasebook and later units; confirm each question is natural and the ਹੋ and ਹਾਂ agreement is right | Sonnet builder | 2026-12-06 |
+| unit-level | pronouns-sentences (pa-7014..pa-7030) | example | Composed sentences with ਮੈਂ, ਤੂੰ, ਅਸੀਂ, ਆਪ and the possessives; confirm each is natural, especially the ਪਤਾ sentences and the agreement of ਚੰਗਾ, ਚੰਗੀ and ਚੰਗੇ | Sonnet builder | 2026-12-06 |
+| unit-level | family-sentences (pa-7031..pa-7047) | example | Composed family sentences; confirm each is natural, especially the respectful plural for ਪਿਤਾ and ਪਤੀ, and the possession sentences ਮੇਰੀ ਇੱਕ ਭੈਣ ਹੈ and ਮੇਰਾ ਇੱਕ ਭਰਾ ਹੈ | Sonnet builder | 2026-12-06 |
+| unit-level | numbers-1-20-sentences (pa-7048..pa-7063) | example | Counting cards, ages with ਸਾਲ ਦਾ and ਸਾਲ ਦੀ, and prices; confirm the number spellings in context, the age agreement and the price sentences | Sonnet builder | 2026-12-06 |
+| unit-level | numbers-big-sentences (pa-7064..pa-7081) | example | Ages, time facts, ordinals and tens; confirm the number spellings in context, the ordinal agreement ਤੀਜੀ ਵਾਰ, and the counting by tens cards | Sonnet builder | 2026-12-06 |
+| unit-level | food-sentences (pa-7082..pa-7097) | example | Composed present-tense food sentences; confirm each is natural and that the agreement and negative present forms are right | Sonnet builder | 2026-12-06 |
+| unit-level | groceries-sentences (pa-7098..pa-7113) | example | Composed shopping sentences; confirm each is natural and the oblique forms before ਵਿੱਚ and the plural ਭਾਂਡੇ ਗੰਦੇ ਹਨ are right | Sonnet builder | 2026-12-06 |
+| unit-level | market-sentences (pa-7114..pa-7128) | example | Composed price and payment sentences; confirm each is natural and that ਰੁਪਏ and ਪੈਸੇ are the right plural forms | Sonnet builder | 2026-12-06 |
+| unit-level | directions-sentences (pa-7129..pa-7144) | example | Composed direction sentences; confirm each is natural, especially ਸੱਜੇ ਪਾਸੇ ਜਾਓ, ਪੁਲ ਦੇ ਪਿੱਛੇ and the distance sentences | Sonnet builder | 2026-12-06 |
