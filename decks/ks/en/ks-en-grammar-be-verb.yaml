@@ -1,0 +1,28 @@
+schema: 1
+id: "ks-en-grammar-be-verb"
+kind: "layer"
+core: "ks-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: the present"
+license: "CC-BY-SA-4.0"
+description: "The present of the Kashmiri verb 'to be' for each person, with the man's and the woman's forms. Taken from the English Wikipedia page for the Kashmiri language and the dictionary pack (Wiktionary). Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "To be: the present"
+  slot_name: "person and gender"
+  slots:
+    "i-m": "I, a man speaking: بہٕ (bụ)"
+    "you-m": "you, to one man: ژٕ (ċụ)"
+    "he": "he: سُہ (suh)"
+    "we-m": "we, men: أسؠ (ạs')"
+    "youpl-m": "you, to more than one man"
+    "they-m": "they, men: تِم (tim)"
+    "i-f": "I, a woman speaking: بہٕ (bụ)"
+    "you-f": "you, to one woman: ژٕ (ċụ)"
+    "she": "she: سۄ (sọ)"
+    "we-f": "we, women: أسؠ (ạs')"
+    "youpl-f": "you, to more than one woman"
+    "they-f": "they, women"
+  entries:
+    "asun": "is, am, are (the present of آسُن (āsun), to be)"
+  notes: "آسُن (āsun), 'to be', has a present made of one small word that changes with the person and with the speaker's gender. For a man: چھُس (chus) with I, چھُکھ (chukh) with you (one person), چھُ (chu) with he, چھِ (chi) with we and they, چھِو (chiv) with you (more than one person). For a woman the vowel changes: چھَس (chas), چھَکھ (chakh), چھےٚ (che). The same word says what someone is and where someone is: بہٕ چھُس کٲشُر (bụ chus kạ̄śur), I am Kashmiri (a man speaking). It comes second in the sentence, straight after the subject. Two cells list two forms and both are accepted: for we and for you (more than one person) with women, Wikipedia (after Koul and Wali) has چھےٚ (che) and چھَو (chav), and the dictionary pack has چھِ (chi) and چھِو (chiv). No negative or past table is taught because no source for them was reached; one negative form seen in a Wiktionary sentence is چھُنٕہ (chunụh), 'he does not', in تٔمِس چھُنٕہ کٲشُر تَگان (tạmis chunụh kạ̄śur tagān)."

@@ -1,0 +1,28 @@
+schema: 1
+id: "ks-en-grammar-imperatives"
+kind: "layer"
+core: "ks-grammar-imperatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands"
+license: "CC-BY-SA-4.0"
+description: "Commands of nine verbs: to one person, to more than one, and the polite forms. Taken from the dictionary pack (Wiktionary). Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Commands"
+  slot_name: "kind of command"
+  slots:
+    "sg": "command to one person"
+    "pl": "command to more than one person"
+    "polite-sg": "polite command to one person"
+    "polite-pl": "polite command to more than one person"
+  entries:
+    "karun": "to do"
+    "anun": "to bring"
+    "ranun": "to cook"
+    "havun": "to show; to explain"
+    "tulun": "to pick up"
+    "barun": "to fill; to insert"
+    "ravun": "to disappear, be lost"
+    "kadun": "to take out, bring out"
+    "zalun": "to burn, kindle"
+  notes: "A command to one person is the verb's stem, with no ending: کَر (kar), do!, from کَرُن (karun); اَن (an), bring!, from اَنُن (anun). To more than one person the stem takes the ending -iv and its vowel often changes: کٔرِو (kạriv), أنِو (ạniv). The polite forms are made with the ending -tụ for one person (کَرتہٕ (kartụ), اَنتہٕ (antụ)) and with a second word تَو (tav) for more than one (کٔرؠ تَو (kạr' tav), أنؠ تَو (ạn' tav)). The object comes before the command, as in آب اَن (āb an), bring water. The forms are those the dictionary pack gives for these nine verbs; the pack's paradigm is generated from a model, so a reviewer should check them."

@@ -1,0 +1,184 @@
+# Kashmiri grammar unit imperatives. The command forms of nine verbs the course teaches: to one person, to more than one person, and the two polite forms. The smaller table the sources support: the dictionary pack (Wiktionary via kaikki.org) lists these four command forms in the paradigm of کَرُن, اَنُن, رَنُن, ہاوُن, تُلُن, بَرُن, راوُن, کَڈُن and زالُن (the last filed by the pack as a noun); no other course verb has a command form in the pack except لؠوُن, whose single form لؠو is not given by person. The English Wikipedia page for the Kashmiri language gives no command forms. The prohibitive particle یِنہٕ (seen in the pack's sentence یِنہٕ یور یِکھ, do not come here) is not taught: its words are not course words. The pack's obligative forms (such as کٔرؠ زِ) are not taught. Readings and IPA come from tools/transcribe.py ks. Not checked by a Kashmiri speaker.
+schema: 1
+id: "ks-grammar-imperatives"
+part: "core"
+kind: "grammar"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["sg", "pl", "polite-sg", "polite-pl"]
+  entries:
+    - lemma: "کَرُن"
+      key: "karun"
+      reading: "karun"
+      ipa: "karun"
+      forms:
+        "sg": "کَر"
+        "pl": "کٔرِو"
+        "polite-sg": "کَرتہٕ"
+        "polite-pl": "کٔرؠ تَو"
+      readings:
+        "sg": "kar"
+        "pl": "kạriv"
+        "polite-sg": "kartụ"
+        "polite-pl": "kạr' tav"
+      ipas:
+        "sg": "kar"
+        "pl": "kəriʋ"
+        "polite-sg": "kart̪ɨ"
+        "polite-pl": "kərʲ t̪aʋ"
+    - lemma: "اَنُن"
+      key: "anun"
+      reading: "anun"
+      ipa: "anun"
+      forms:
+        "sg": "اَن"
+        "pl": "أنِو"
+        "polite-sg": "اَنتہٕ"
+        "polite-pl": "أنؠ تَو"
+      readings:
+        "sg": "an"
+        "pl": "ạniv"
+        "polite-sg": "antụ"
+        "polite-pl": "ạn' tav"
+      ipas:
+        "sg": "an"
+        "pl": "əniʋ"
+        "polite-sg": "ant̪ɨ"
+        "polite-pl": "ənʲ t̪aʋ"
+    - lemma: "رَنُن"
+      key: "ranun"
+      reading: "ranun"
+      ipa: "ranun"
+      forms:
+        "sg": "رَن"
+        "pl": "رٔنِو"
+        "polite-sg": "رَنتہٕ"
+        "polite-pl": "رٔنؠ تَو"
+      readings:
+        "sg": "ran"
+        "pl": "rạniv"
+        "polite-sg": "rantụ"
+        "polite-pl": "rạn' tav"
+      ipas:
+        "sg": "ran"
+        "pl": "rəniʋ"
+        "polite-sg": "rant̪ɨ"
+        "polite-pl": "rənʲ t̪aʋ"
+    - lemma: "ہاوُن"
+      key: "havun"
+      reading: "hāvun"
+      ipa: "haːʋun"
+      forms:
+        "sg": "ہاو"
+        "pl": "ہٲوِو"
+        "polite-sg": "ہاوتہٕ"
+        "polite-pl": "ہٲوؠ تَو"
+      readings:
+        "sg": "hāv"
+        "pl": "hạ̄viv"
+        "polite-sg": "hāvtụ"
+        "polite-pl": "hạ̄v' tav"
+      ipas:
+        "sg": "haːʋ"
+        "pl": "həːʋiʋ"
+        "polite-sg": "haːʋt̪ɨ"
+        "polite-pl": "həːʋʲ t̪aʋ"
+    - lemma: "تُلُن"
+      key: "tulun"
+      reading: "tulun"
+      ipa: "t̪ulun"
+      forms:
+        "sg": "تُل"
+        "pl": "تُلِو"
+        "polite-sg": "تُلتہٕ"
+        "polite-pl": "تُلؠ تَو"
+      readings:
+        "sg": "tul"
+        "pl": "tuliv"
+        "polite-sg": "tultụ"
+        "polite-pl": "tul' tav"
+      ipas:
+        "sg": "t̪ul"
+        "pl": "t̪uliʋ"
+        "polite-sg": "t̪ult̪ɨ"
+        "polite-pl": "t̪ulʲ t̪aʋ"
+    - lemma: "بَرُن"
+      key: "barun"
+      reading: "barun"
+      ipa: "barun"
+      forms:
+        "sg": "بَر"
+        "pl": "بٔرِو"
+        "polite-sg": "بَرتہٕ"
+        "polite-pl": "بٔرؠ تَو"
+      readings:
+        "sg": "bar"
+        "pl": "bạriv"
+        "polite-sg": "bartụ"
+        "polite-pl": "bạr' tav"
+      ipas:
+        "sg": "bar"
+        "pl": "bəriʋ"
+        "polite-sg": "bart̪ɨ"
+        "polite-pl": "bərʲ t̪aʋ"
+    - lemma: "راوُن"
+      key: "ravun"
+      reading: "rāvun"
+      ipa: "raːʋun"
+      forms:
+        "sg": "راو"
+        "pl": "رٲوِو"
+        "polite-sg": "راوتہٕ"
+        "polite-pl": "رٲوؠ تَو"
+      readings:
+        "sg": "rāv"
+        "pl": "rạ̄viv"
+        "polite-sg": "rāvtụ"
+        "polite-pl": "rạ̄v' tav"
+      ipas:
+        "sg": "raːʋ"
+        "pl": "rəːʋiʋ"
+        "polite-sg": "raːʋt̪ɨ"
+        "polite-pl": "rəːʋʲ t̪aʋ"
+    - lemma: "کَڈُن"
+      key: "kadun"
+      reading: "kaḍun"
+      ipa: "kaɖun"
+      forms:
+        "sg": "کَڈ"
+        "pl": "کٔڈِو"
+        "polite-sg": "کَڈتہٕ"
+        "polite-pl": "کٔڈؠ تَو"
+      readings:
+        "sg": "kaḍ"
+        "pl": "kạḍiv"
+        "polite-sg": "kaḍtụ"
+        "polite-pl": "kạḍ' tav"
+      ipas:
+        "sg": "kaɖ"
+        "pl": "kəɖiʋ"
+        "polite-sg": "kaɖt̪ɨ"
+        "polite-pl": "kəɖʲ t̪aʋ"
+    - lemma: "زالُن"
+      key: "zalun"
+      reading: "zālun"
+      ipa: "zaːlun"
+      forms:
+        "sg": "زال"
+        "pl": "زٲلِو"
+        "polite-sg": "زالتہٕ"
+        "polite-pl": "زٲلؠ تَو"
+      readings:
+        "sg": "zāl"
+        "pl": "zạ̄liv"
+        "polite-sg": "zāltụ"
+        "polite-pl": "zạ̄l' tav"
+      ipas:
+        "sg": "zaːl"
+        "pl": "zəːliʋ"
+        "polite-sg": "zaːlt̪ɨ"
+        "polite-pl": "zəːlʲ t̪aʋ"
