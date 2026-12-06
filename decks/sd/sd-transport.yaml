@@ -1,0 +1,68 @@
+schema: 1
+id: "sd-transport"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-3074"
+    target: "جهاز"
+    reading: "jahāzu"
+    ipa: "d͡ʑəhɑːzʊ"
+    phonetic: "[d͡ʑəhˑɑːzʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي جهاز آهي"
+        reading: "hī jahāzu āhe"
+        ipa: "hiː d͡ʑəhɑːzʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-3075"
+    target: "ريل"
+    reading: "rel"
+    ipa: "reːl"
+    phonetic: "[reːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ريل آهي"
+        reading: "hī rel āhe"
+        ipa: "hiː reːl ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-3076"
+    target: "گاڏو"
+    reading: "gād̄o"
+    ipa: "ɡɑːɗoː"
+    phonetic: "[ɡɑːɗoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي گاڏو آهي"
+        reading: "hī gād̄o āhe"
+        ipa: "hiː ɡɑːɗoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو گاڏو آهي"
+        reading: "hī muṁhiñjo gād̄o āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ɡɑːɗoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

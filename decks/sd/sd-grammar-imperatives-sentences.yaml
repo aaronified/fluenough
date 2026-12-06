@@ -1,0 +1,223 @@
+# Sindhi grammar unit imperatives, sentences. Derived by the builder from course words and the forms of sd-grammar-imperatives, not taken from a source. Readings and IPA come from tools/transcribe.py sd.
+schema: 1
+id: "sd-grammar-imperatives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sd-4400"
+    target: "هتي اچ!"
+    reading: "hite acu!"
+    ipa: "hɪt̪eː ət͡ɕʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "اچ", ref: "sd-2005" }
+    confusables:
+      - { id: "c1", word: "اچو", reading: "aco", kind: "form" }
+      - { id: "c2", word: "وڃ", reading: "vañu", kind: "word" }
+  - id: "sd-4401"
+    target: "هتي اچو!"
+    reading: "hite aco!"
+    ipa: "hɪt̪eː ət͡ɕoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "اچو", ref: "sd-2005" }
+    confusables:
+      - { id: "c1", word: "اچ", reading: "acu", kind: "form" }
+      - { id: "c2", word: "وڃو", reading: "vaño", kind: "word" }
+  - id: "sd-4402"
+    target: "تون هتي اچ!"
+    reading: "tūṁ hite acu!"
+    ipa: "t̪ũː hɪt̪eː ət͡ɕʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تون", ref: "sd-0004" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "اچ", ref: "sd-2005" }
+    confusables:
+      - { id: "c1", word: "اچو", reading: "aco", kind: "form" }
+      - { id: "c2", word: "هل", reading: "halu", kind: "word" }
+  - id: "sd-4403"
+    target: "توهين هتي اچو!"
+    reading: "tavhīṁ hite aco!"
+    ipa: "t̪əʋhĩː hɪt̪eː ət͡ɕoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "توهين", ref: "sd-1006" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "اچو", ref: "sd-2005" }
+    confusables:
+      - { id: "c1", word: "اچ", reading: "acu", kind: "form" }
+      - { id: "c2", word: "هلو", reading: "halo", kind: "word" }
+  - id: "sd-4404"
+    target: "اندر اچ!"
+    reading: "andaru acu!"
+    ipa: "ənd̪ərʊ ət͡ɕʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اندر", ref: "sd-2037" }
+      - { word: "اچ", ref: "sd-2005" }
+    confusables:
+      - { id: "c1", word: "اچو", reading: "aco", kind: "form" }
+      - { id: "c2", word: "وڃ", reading: "vañu", kind: "word" }
+  - id: "sd-4405"
+    target: "ٻاهر وڃ!"
+    reading: "b̄āharu vañu!"
+    ipa: "ɓɑːhərʊ ʋəɲʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ٻاهر", ref: "sd-2039" }
+      - { word: "وڃ", ref: "sd-2006" }
+    confusables:
+      - { id: "c1", word: "وڃو", reading: "vaño", kind: "form" }
+      - { id: "c2", word: "اچ", reading: "acu", kind: "word" }
+  - id: "sd-4406"
+    target: "ٻاهر وڃو!"
+    reading: "b̄āharu vaño!"
+    ipa: "ɓɑːhərʊ ʋəɲoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ٻاهر", ref: "sd-2039" }
+      - { word: "وڃو", ref: "sd-2006" }
+    confusables:
+      - { id: "c1", word: "وڃ", reading: "vañu", kind: "form" }
+      - { id: "c2", word: "اچو", reading: "aco", kind: "word" }
+  - id: "sd-4407"
+    target: "هتي ويه!"
+    reading: "hite vehu!"
+    ipa: "hɪt̪eː ʋeːhʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "ويه", ref: "sd-2007" }
+    confusables:
+      - { id: "c1", word: "ويهو", reading: "veho", kind: "form" }
+      - { id: "c2", word: "اٿ", reading: "uṭhu", kind: "word" }
+  - id: "sd-4408"
+    target: "هتي ويهو!"
+    reading: "hite veho!"
+    ipa: "hɪt̪eː ʋeːhoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "ويهو", ref: "sd-2007" }
+    confusables:
+      - { id: "c1", word: "ويه", reading: "vehu", kind: "form" }
+      - { id: "c2", word: "اٿو", reading: "uṭho", kind: "word" }
+  - id: "sd-4409"
+    target: "وري اٿ!"
+    reading: "varī uṭhu!"
+    ipa: "ʋəriː ʊʈʰʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "وري", ref: "sd-2052" }
+      - { word: "اٿ", ref: "sd-2008" }
+    confusables:
+      - { id: "c1", word: "اٿو", reading: "uṭho", kind: "form" }
+      - { id: "c2", word: "ويه", reading: "vehu", kind: "word" }
+  - id: "sd-4410"
+    target: "گڏ هلو!"
+    reading: "gad̄u halo!"
+    ipa: "ɡəɗʊ həloː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "گڏ", ref: "sd-2055" }
+      - { word: "هلو", ref: "sd-2004" }
+    confusables:
+      - { id: "c1", word: "هل", reading: "halu", kind: "form" }
+      - { id: "c2", word: "نچو", reading: "naco", kind: "word" }
+  - id: "sd-4411"
+    target: "هتي ره!"
+    reading: "hite rahu!"
+    ipa: "hɪt̪eː rəhʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "ره", ref: "sd-2026" }
+    confusables:
+      - { id: "c1", word: "رهو", reading: "raho", kind: "form" }
+      - { id: "c2", word: "هل", reading: "halu", kind: "word" }
+  - id: "sd-4412"
+    target: "هتي رهو!"
+    reading: "hite raho!"
+    ipa: "hɪt̪eː rəhoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "رهو", ref: "sd-2026" }
+    confusables:
+      - { id: "c1", word: "ره", reading: "rahu", kind: "form" }
+      - { id: "c2", word: "هلو", reading: "halo", kind: "word" }
+  - id: "sd-4413"
+    target: "گڏ نچو!"
+    reading: "gad̄u naco!"
+    ipa: "ɡəɗʊ nət͡ɕoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "گڏ", ref: "sd-2055" }
+      - { word: "نچو", ref: "sd-2024" }
+    confusables:
+      - { id: "c1", word: "نچ", reading: "nacu", kind: "form" }
+      - { id: "c2", word: "هلو", reading: "halo", kind: "word" }
+  - id: "sd-4414"
+    target: "اندر ڊڪو!"
+    reading: "andaru ḍuko!"
+    ipa: "ənd̪ərʊ ɖʊkoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اندر", ref: "sd-2037" }
+      - { word: "ڊڪو", ref: "sd-2028" }
+    confusables:
+      - { id: "c1", word: "ڊڪ", reading: "ḍuku", kind: "form" }
+      - { id: "c2", word: "اچو", reading: "aco", kind: "word" }
+  - id: "sd-4415"
+    target: "مون کي پاڻي ڏيءُ!"
+    reading: "mūṁ khe pāṇī d̄īu!"
+    ipa: "mũː kʰeː pɑːɳiː ɗiːʊ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مون", ref: "sd-0003" }
+      - { word: "کي", base: "کي", reading: "khe" }
+      - { word: "پاڻي", ref: "sd-0026" }
+      - { word: "ڏيءُ", ref: "sd-2019" }
+    confusables:
+      - { id: "c1", word: "اچ", reading: "acu", kind: "word" }
+      - { id: "c2", word: "هل", reading: "halu", kind: "word" }

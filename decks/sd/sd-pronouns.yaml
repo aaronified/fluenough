@@ -1,0 +1,231 @@
+schema: 1
+id: "sd-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-1004"
+    target: "اهو"
+    reading: "iho"
+    ipa: "ɪhoː"
+    phonetic: "[ɪhˑoː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1005"
+    target: "پاڻ"
+    reading: "pāṇ"
+    ipa: "pɑːɳ"
+    phonetic: "[pɑːɳ]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1006"
+    target: "توهين"
+    reading: "tavhīṁ"
+    ipa: "t̪əʋhĩː"
+    phonetic: "[t̪əʋhĩː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1007"
+    target: "مان"
+    reading: "māṁ"
+    ipa: "mɑ̃ː"
+    phonetic: "[mɑ̃ː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1008"
+    target: "ڪو"
+    reading: "ko"
+    ipa: "koː"
+    phonetic: "[koː]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1009"
+    target: "ڇوڪرو"
+    reading: "chokiro"
+    ipa: "t͡ɕʰoːkɪroː"
+    phonetic: "[t͡ɕʰoːkɪrˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڇوڪرو آهي"
+        reading: "hī chokiro āhe"
+        ipa: "hiː t͡ɕʰoːkɪroː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو ڇوڪرو آهي"
+        reading: "hī muṁhiñjo chokiro āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː t͡ɕʰoːkɪroː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1010"
+    target: "ڇوڪري"
+    reading: "chokirī"
+    ipa: "t͡ɕʰoːkɪriː"
+    phonetic: "[t͡ɕʰoːkɪrˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڇوڪري آهي"
+        reading: "hī chokirī āhe"
+        ipa: "hiː t͡ɕʰoːkɪriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي ڇوڪري آهي"
+        reading: "hī muṁhiñjī chokirī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː t͡ɕʰoːkɪriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1011"
+    target: "آدمي"
+    reading: "ādamī"
+    ipa: "ɑːd̪əmiː"
+    phonetic: "[ɑːd̪əmˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي آدمي آهي"
+        reading: "hī ādamī āhe"
+        ipa: "hiː ɑːd̪əmiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1012"
+    target: "انسان"
+    reading: "insānu"
+    ipa: "ɪnsɑːnʊ"
+    phonetic: "[ɪnsɑːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي انسان آهي"
+        reading: "hī insānu āhe"
+        ipa: "hiː ɪnsɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1013"
+    target: "ڏيهي"
+    reading: "d̄ehī"
+    ipa: "ɗeːhiː"
+    phonetic: "[ɗeːhiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڏيهي آهي"
+        reading: "hī d̄ehī āhe"
+        ipa: "hiː ɗeːhiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1014"
+    target: "ساٿي"
+    reading: "sāthī"
+    ipa: "sɑːt̪ʰiː"
+    phonetic: "[sɑːt̪ʰiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ساٿي آهي"
+        reading: "hī sāthī āhe"
+        ipa: "hiː sɑːt̪ʰiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1015"
+    target: "دوست"
+    reading: "dostu"
+    ipa: "d̪oːst̪ʊ"
+    phonetic: "[d̪oːst̪ʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي دوست آهي"
+        reading: "hī dostu āhe"
+        ipa: "hiː d̪oːst̪ʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1016"
+    target: "سائين"
+    reading: "sāīṁ"
+    ipa: "sɑːĩː"
+    phonetic: "[sɑːĩː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي سائين آهي"
+        reading: "hī sāīṁ āhe"
+        ipa: "hiː sɑːĩː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1017"
+    target: "خلق"
+    reading: "k͟halqu"
+    ipa: "xəlqʊ"
+    phonetic: "[xəlqʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي خلق آهي"
+        reading: "hī k͟halqu āhe"
+        ipa: "hiː xəlqʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1018"
+    kind: "set"
+    members: [{ ref: "sd-0003" }, { ref: "sd-0004" }, { ref: "sd-0005" }, { ref: "sd-0006" }, { ref: "sd-0007" }, { ref: "sd-0008" }, { ref: "sd-1006" }]

@@ -1,0 +1,28 @@
+schema: 1
+id: "sd-en-grammar-imperatives"
+kind: "layer"
+core: "sd-grammar-imperatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands"
+license: "CC-BY-SA-4.0"
+description: "Sindhi commands for one person and for more than one, for verbs that do not take an object. Derived from the endings on the English Wikipedia page for the Sindhi language. Not yet checked by a Sindhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Commands"
+  slot_name: "number of people"
+  slots:
+    "sg": "to one person, تون (tūṁ)"
+    "pl": "to more than one person, توهين (tavhīṁ)"
+  entries:
+    "acanu": "to come"
+    "vanjanu": "to go"
+    "halanu": "to walk, go"
+    "vehanu": "to sit"
+    "uthanu": "to stand"
+    "sumahanu": "to sleep"
+    "jaganu": "to wake up"
+    "dukanu": "to run"
+    "khilanu": "to laugh"
+    "nacanu": "to dance"
+    "rahanu": "to stay, live"
+  notes: "A command to one person is the verb's root, and the ending -u that Sindhi says there is not written in the Perso-Arabic script, so اچ (acu) looks like the bare root of اچڻ (acaṇu), to come. A command to more than one person adds -o, written with و (vo): اچو (aco). These are the endings for intransitive verbs given on the English Wikipedia page for the Sindhi language (-u and -o), which is why only intransitive verbs are in the table. A transitive verb takes other endings, -i and -yo, and the course phrasebook has one: مهرباني ڪري آهستو ڳالهايو (mahirabānī kare āhisto ḡālhāyo), please speak slowly, which uses the plural ending -yo. No transitive verb of the course has a table here because none was found in a source. The dictionary pack gives ڏيءُ (d̄īu) for give, ڏئڻ (d̄iaṇu), to one person, and it appears in the sentences."

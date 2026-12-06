@@ -1,0 +1,249 @@
+# Sindhi grammar unit present, sentences. Derived by the builder from course words and the forms of sd-grammar-present, not taken from a source; masculine subjects only. Readings and IPA come from tools/transcribe.py sd.
+schema: 1
+id: "sd-grammar-present-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sd-4300"
+    target: "آئون هتي رهندو آهيان۔"
+    reading: "āūṁ hite rahando āhiyāṁ."
+    ipa: "ɑːũː hɪt̪eː rəhənd̪oː ɑːhɪjɑ̃ː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آئون", ref: "sd-0003" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "رهندو", ref: "sd-2026" }
+      - { word: "آهيان", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "رهندا", reading: "rahandā", kind: "form" }
+      - { id: "c2", word: "آهين", reading: "āhīṁ", kind: "form" }
+  - id: "sd-4301"
+    target: "تون هتي اچندو آهين۔"
+    reading: "tūṁ hite acando āhīṁ."
+    ipa: "t̪ũː hɪt̪eː ət͡ɕənd̪oː ɑːhĩː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تون", ref: "sd-0004" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "اچندو", ref: "sd-2005" }
+      - { word: "آهين", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "اچندا", reading: "acandā", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4302"
+    target: "هو سمهندو آهي۔"
+    reading: "hū sumahando āhe."
+    ipa: "huː sʊməhənd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "سمهندو", ref: "sd-2002" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سمهندا", reading: "sumahandā", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4303"
+    target: "اسين گڏ هلندا آهيون۔"
+    reading: "asīṁ gad̄u halandā āhiyūṁ."
+    ipa: "əsĩː ɡəɗʊ hələnd̪ɑː ɑːhɪjũː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اسين", ref: "sd-0007" }
+      - { word: "گڏ", ref: "sd-2055" }
+      - { word: "هلندا", ref: "sd-2004" }
+      - { word: "آهيون", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "هلندو", reading: "halando", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4304"
+    target: "توهين نچندا آهيو۔"
+    reading: "tavhīṁ nacandā āhiyo."
+    ipa: "t̪əʋhĩː nət͡ɕənd̪ɑː ɑːhɪjoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "توهين", ref: "sd-1006" }
+      - { word: "نچندا", ref: "sd-2024" }
+      - { word: "آهيو", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "نچندو", reading: "nacando", kind: "form" }
+      - { id: "c2", word: "آهين", reading: "āhīṁ", kind: "form" }
+  - id: "sd-4305"
+    target: "هي ٻار کلندا آهن۔"
+    reading: "hī b̄āru khilandā āhin."
+    ipa: "hiː ɓɑːrʊ kʰɪlənd̪ɑː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "کلندا", ref: "sd-2022" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "کلندو", reading: "khilando", kind: "form" }
+      - { id: "c2", word: "آهي", reading: "āhe", kind: "form" }
+  - id: "sd-4306"
+    target: "ٻار ڊڪندو آهي۔"
+    reading: "b̄āru ḍukando āhe."
+    ipa: "ɓɑːrʊ ɖʊkənd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "ڊڪندو", ref: "sd-2028" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڊڪندا", reading: "ḍukandā", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4307"
+    target: "آئون ماني کائيندو آهيان۔"
+    reading: "āūṁ mānī khāīṁdo āhiyāṁ."
+    ipa: "ɑːũː mɑːniː kʰɑːĩːd̪oː ɑːhɪjɑ̃ː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آئون", ref: "sd-0003" }
+      - { word: "ماني", ref: "sd-3042" }
+      - { word: "کائيندو", ref: "sd-2000" }
+      - { word: "آهيان", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "کائيندا", reading: "khāīṁdā", kind: "form" }
+      - { id: "c2", word: "آهين", reading: "āhīṁ", kind: "form" }
+  - id: "sd-4308"
+    target: "ڏاڏو ميوو کائيندو آهي۔"
+    reading: "d̄ād̄o mevo khāīṁdo āhe."
+    ipa: "ɗɑːɗoː meːʋoː kʰɑːĩːd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڏاڏو", ref: "sd-1022" }
+      - { word: "ميوو", ref: "sd-3046" }
+      - { word: "کائيندو", ref: "sd-2000" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "کائيندا", reading: "khāīṁdā", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4309"
+    target: "اسين ڀاڄي کائيندا آهيون۔"
+    reading: "asīṁ bhāj̄ī khāīṁdā āhiyūṁ."
+    ipa: "əsĩː bʱɑːʄiː kʰɑːĩːd̪ɑː ɑːhɪjũː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اسين", ref: "sd-0007" }
+      - { word: "ڀاڄي", ref: "sd-3007" }
+      - { word: "کائيندا", ref: "sd-2000" }
+      - { word: "آهيون", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "کائيندو", reading: "khāīṁdo", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4310"
+    target: "پيءُ ٻار کي ميوو ڏيندو آهي۔"
+    reading: "pīu b̄āru khe mevo d̄īṁdo āhe."
+    ipa: "piːʊ ɓɑːrʊ kʰeː meːʋoː ɗĩːd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "پيءُ", ref: "sd-0020" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "کي", base: "کي", reading: "khe" }
+      - { word: "ميوو", ref: "sd-3046" }
+      - { word: "ڏيندو", ref: "sd-2019" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڏيندا", reading: "d̄īṁdā", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4311"
+    target: "ڏاڏو هتي ويهندو آهي۔"
+    reading: "d̄ād̄o hite vehando āhe."
+    ipa: "ɗɑːɗoː hɪt̪eː ʋeːhənd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڏاڏو", ref: "sd-1022" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "ويهندو", ref: "sd-2007" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ويهندا", reading: "vehandā", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4312"
+    target: "تون ڪٿي رهندو آهين؟"
+    reading: "tūṁ kithe rahando āhīṁ?"
+    ipa: "t̪ũː kɪt̪ʰeː rəhənd̪oː ɑːhĩː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تون", ref: "sd-0004" }
+      - { word: "ڪٿي", ref: "sd-0035" }
+      - { word: "رهندو", ref: "sd-2026" }
+      - { word: "آهين", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "رهندا", reading: "rahandā", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4313"
+    target: "هو ڪٿي سمهندو آهي؟"
+    reading: "hū kithe sumahando āhe?"
+    ipa: "huː kɪt̪ʰeː sʊməhənd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "ڪٿي", ref: "sd-0035" }
+      - { word: "سمهندو", ref: "sd-2002" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سمهندا", reading: "sumahandā", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4314"
+    target: "توهين ڪٿي وڃندا آهيو؟"
+    reading: "tavhīṁ kithe vañandā āhiyo?"
+    ipa: "t̪əʋhĩː kɪt̪ʰeː ʋəɲənd̪ɑː ɑːhɪjoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "توهين", ref: "sd-1006" }
+      - { word: "ڪٿي", ref: "sd-0035" }
+      - { word: "وڃندا", ref: "sd-2006" }
+      - { word: "آهيو", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڃندو", reading: "vañando", kind: "form" }
+      - { id: "c2", word: "آهين", reading: "āhīṁ", kind: "form" }
+  - id: "sd-4315"
+    target: "ڇوڪرو ڊڪندو آهي۔"
+    reading: "chokiro ḍukando āhe."
+    ipa: "t͡ɕʰoːkɪroː ɖʊkənd̪oː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "ڊڪندو", ref: "sd-2028" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڊڪندا", reading: "ḍukandā", kind: "form" }
+      - { id: "c2", word: "آهيون", reading: "āhiyūṁ", kind: "form" }

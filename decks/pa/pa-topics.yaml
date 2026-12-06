@@ -1,0 +1,139 @@
+# Topics a learner of Punjabi would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6).
+# A script topic lists its decks; a topic holds no card text of its own. Punjabi is taught to the A1 mark, so every topic is A1.
+schema: 1
+kind: "topics"
+id: "pa-topics"
+language: "pa"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "pa-gurmukhi-script"
+    name: { en: "The Gurmukhi script" }
+    term: { text: "ਗੁਰਮੁਖੀ", reading: "gurmukhī" }
+    summary: { en: "The script Punjabi is written in, in India: the three vowel carriers and the vowels, the consonant letters, the vowel signs, the small subjoined letters, the dotted letters for borrowed sounds, how the spelling marks tone, the digits, and how to read whole words." }
+    kind: "script"
+    level: "A1"
+    decks: ["pa-script-vowels", "pa-script-consonants", "pa-script-vowel-signs", "pa-script-subjoined", "pa-script-nukta", "pa-script-tone-spelling", "pa-script-digits", "pa-script-reading"]
+  - id: "pa-shahmukhi-script"
+    name: { en: "The Shahmukhi script" }
+    term: { text: "شاہ مکھی", reading: "śāhmukhī" }
+    summary: { en: "The right-to-left script Punjabi is written in, in Pakistan, built on the Perso-Arabic alphabet: its letters, the shapes a letter takes at the start, middle and end of a word, and how to read words written in it." }
+    kind: "script"
+    level: "A1"
+    decks: ["pa-script-shahmukhi-letters", "pa-script-shahmukhi-shapes", "pa-script-shahmukhi-reading"]
+  - id: "pa-tones-sounds"
+    name: { en: "Tones and sounds" }
+    summary: { en: "How Punjabi uses pitch to tell words apart, with the high and low tones, and the sound pairs that learners from English tend to mix up, such as a held consonant, a breath after a consonant and a tongue curled back." }
+    kind: "other"
+    level: "A1"
+    decks: ["pa-tones", "pa-sound-differences"]
+  - id: "pa-nouns-adjectives"
+    name: { en: "Nouns and adjectives" }
+    summary: { en: "Whether Punjabi nouns are masculine or feminine, how nouns and adjectives change for number and for the little words that follow them." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-grammar-noun-forms", "pa-grammar-adjective-forms"]
+  - id: "pa-postpositions-cases"
+    name: { en: "Postpositions and cases" }
+    summary: { en: "Punjabi puts its equivalents of 'in', 'to', 'from' and 'with' after the noun rather than before it, and a few meanings are carried by the noun's own ending instead." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-grammar-postpositions", "pa-grammar-synthetic-cases"]
+  - id: "pa-pronouns-this-that"
+    name: { en: "Pronouns and 'this' and 'that'" }
+    summary: { en: "The Punjabi words for I, you, he, she, we and they, including the close and the polite 'you', and the words for this and that." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-pronouns", "pa-grammar-pronouns", "pa-grammar-demonstratives"]
+  - id: "pa-possession"
+    name: { en: "Possession" }
+    summary: { en: "How to say whose something is: the possessive words for my, your and our, and the word for 'of', which changes to agree with the thing owned." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-grammar-possessives", "pa-grammar-genitive"]
+  - id: "pa-verb-to-be"
+    name: { en: "The verb to be" }
+    term: { text: "ਹੋਣਾ", reading: "hoṇā" }
+    summary: { en: "The verb 'to be', used to say who someone is, where they are and how they are, with its present forms for each person." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["pa-grammar-be"]
+  - id: "pa-present-tense"
+    name: { en: "The present tense" }
+    summary: { en: "How Punjabi verbs say what happens as a habit and what is happening now, with the forms that change for each subject and for gender." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["pa-grammar-present", "pa-grammar-continuous"]
+  - id: "pa-future-tense"
+    name: { en: "The future tense" }
+    summary: { en: "How Punjabi verbs talk about what will happen, with the future forms that change for each subject and gender." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["pa-grammar-future"]
+  - id: "pa-asking-questions"
+    name: { en: "Asking questions" }
+    summary: { en: "The Punjabi question words, such as who, what, where and how much, and how to turn a statement into a yes or no question." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-questions", "pa-grammar-questions"]
+  - id: "pa-likes-needs"
+    name: { en: "Liking and needing" }
+    summary: { en: "How Punjabi says what a person likes and what a person needs or must do, in sentences that are built differently from English." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-grammar-likes", "pa-grammar-needs"]
+  - id: "pa-connecting-words"
+    name: { en: "Joining words and sentences" }
+    summary: { en: "The small words that join sentences, such as 'and', 'but' and 'because', and the way Punjabi leaves out a word for 'a' or 'the'." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["pa-grammar-conjunctions", "pa-grammar-articles", "pa-grammar-differences"]
+  - id: "pa-greetings-about-me"
+    name: { en: "Greetings and talking about yourself" }
+    summary: { en: "The first words and polite phrases for meeting someone, and the words for saying who you are and where you are from." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-phrasebook", "pa-first-words", "pa-about-me"]
+  - id: "pa-numbers-time"
+    name: { en: "Numbers and time" }
+    term: { text: "ਗਿਣਤੀ", reading: "giṇtī" }
+    summary: { en: "Counting from one to twenty and on to bigger numbers, how much and how many, and telling the time and the days." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-numbers-1-20", "pa-numbers-big", "pa-quantities", "pa-time"]
+  - id: "pa-family-body"
+    name: { en: "Family and the body" }
+    term: { text: "ਪਰਿਵਾਰ", reading: "parivār" }
+    summary: { en: "The Punjabi words for family members and for the parts of the body." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-family", "pa-body"]
+  - id: "pa-food-shopping"
+    name: { en: "Food and shopping" }
+    summary: { en: "Common Punjabi words for food, groceries and the market, and the words used when buying things." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-food", "pa-groceries", "pa-market"]
+  - id: "pa-travel-places"
+    name: { en: "Travel and places" }
+    summary: { en: "Words for getting around, for asking the way, and for the places a learner goes in a town or a village." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-transport", "pa-directions", "pa-places", "pa-location"]
+  - id: "pa-home-things"
+    name: { en: "Home, things and clothes" }
+    summary: { en: "The words for rooms and the things in a house, everyday objects, and clothes." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-home", "pa-things", "pa-clothes"]
+  - id: "pa-work-animals"
+    name: { en: "Work and animals" }
+    summary: { en: "Common words for jobs and work, and for the animals a learner is likely to meet." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-work", "pa-animals"]
+  - id: "pa-describing-verbs"
+    name: { en: "Describing things and everyday verbs" }
+    summary: { en: "Adjectives and adverbs for saying what something is like and how an action is done, and the everyday verbs that go with them." }
+    kind: "words"
+    level: "A1"
+    decks: ["pa-describing", "pa-adverbs", "pa-verbs", "pa-more-verbs"]

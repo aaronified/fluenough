@@ -1,0 +1,145 @@
+schema: 1
+id: "sd-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-1058"
+    target: "سنڌي"
+    reading: "sindhī"
+    ipa: "sɪnd̪ʱiː"
+    phonetic: "[sɪnd̪ʱiː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي سنڌي آهي"
+        reading: "hī sindhī āhe"
+        ipa: "hiː sɪnd̪ʱiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1059"
+    target: "پنجابي"
+    reading: "pañjābī"
+    ipa: "pəɲd͡ʑɑːbiː"
+    phonetic: "[pəɲd͡ʑɑːbiː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي پنجابي آهي"
+        reading: "hī pañjābī āhe"
+        ipa: "hiː pəɲd͡ʑɑːbiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1060"
+    target: "مسلمان"
+    reading: "musilamānu"
+    ipa: "mʊsɪləmɑːnʊ"
+    phonetic: "[mʊsˑɪlˑəmˑɑːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي مسلمان آهي"
+        reading: "hī musilamānu āhe"
+        ipa: "hiː mʊsɪləmɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1061"
+    target: "مسيحي"
+    reading: "masīhī"
+    ipa: "məsiːhiː"
+    phonetic: "[məsˑiːhiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي مسيحي آهي"
+        reading: "hī masīhī āhe"
+        ipa: "hiː məsiːhiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1062"
+    target: "ھندو"
+    reading: "hindū"
+    ipa: "hɪnd̪uː"
+    phonetic: "[hɪnd̪uː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ھندو آهي"
+        reading: "hī hindū āhe"
+        ipa: "hiː hɪnd̪uː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1063"
+    target: "جنم"
+    reading: "janamu"
+    ipa: "d͡ʑənəmʊ"
+    phonetic: "[d͡ʑənˑəmˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي جنم آهي"
+        reading: "hī janamu āhe"
+        ipa: "hiː d͡ʑənəmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1064"
+    target: "تولد"
+    reading: "tavalludu"
+    ipa: "t̪əʋəlːʊd̪ʊ"
+    phonetic: "[t̪əʋəlːʊd̪ˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي تولد آهي"
+        reading: "hī tavalludu āhe"
+        ipa: "hiː t̪əʋəlːʊd̪ʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-1065"
+    target: "شاگرد"
+    reading: "śāgirdu"
+    ipa: "ʃɑːɡɪrd̪ʊ"
+    phonetic: "[ʃɑːɡɪrd̪ʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي شاگرد آهي"
+        reading: "hī śāgirdu āhe"
+        ipa: "hiː ʃɑːɡɪrd̪ʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

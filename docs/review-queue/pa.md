@@ -268,3 +268,6 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-6143 | work-sentences | example | ਮੁਲਾਜ਼ਮ ਨੂੰ ਤਨਖ਼ਾਹ ਮਿਲਦੀ ਹੈ। Question: ਮਿਲਣਾ for receiving a salary, with the verb agreeing with ਤਨਖ਼ਾਹ | PA-5B1 | 2026-12-06 |
 | pa-6146 | work-sentences | example | ਰਸੋਈਆ ਚਾਹ ਬਣਾਉਂਦਾ ਹੈ। Question: natural; is ਰਸੋਈਆ the usual word for a cook | PA-5B1 | 2026-12-06 |
 | pa-6147 | work-sentences | example | ਦਰਜ਼ੀ ਦੀ ਦੁਕਾਨ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ। Question: natural; ਦਰਜ਼ੀ before ਦੀ (does it change) | PA-5B1 | 2026-12-06 |
+| unit-level | pa-facts | facts | pa-fact-017 says several of the six dotted Gurmukhi letters write sounds that came in with Persian and Arabic words: Wikipedia's Gurmukhi article lists the six letters but the loanword origin is the builder's general knowledge; please confirm | Sonnet builder | 2026-12-06 |
+| unit-level | pa-facts | facts | pa-fact-033 and pa-fact-034 use the builder's own short example sentences (maiṁ cāh pīṁdā hāṁ, muṇḍē dā ghar); please check they read naturally | Sonnet builder | 2026-12-06 |
+| unit-level | pa-facts | facts | The Bengali and Hindi texts of every fact were written by the builder; please check their wording | Sonnet builder | 2026-12-06 |

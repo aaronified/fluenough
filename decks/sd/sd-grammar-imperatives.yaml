@@ -1,0 +1,156 @@
+# Sindhi grammar unit imperatives. Intransitive imperatives: singular root (the final -u is not written), plural root + و (en.wikipedia 'Sindhi language', Verbs, imperative endings -u and -o). ڏيءُ is the pack's imperative of ڏئڻ. Transitive endings (-i, -yo) are only in the phrasebook's ڳالهايو. Readings and IPA come from tools/transcribe.py sd, never by hand. Derived by the builder and not checked by a Sindhi speaker.
+schema: 1
+id: "sd-grammar-imperatives"
+part: "core"
+kind: "grammar"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["sg", "pl"]
+  entries:
+    - lemma: "اچڻ"
+      key: "acanu"
+      reading: "acaṇu"
+      ipa: "ət͡ɕəɳʊ"
+      forms:
+        "sg": "اچ"
+        "pl": "اچو"
+      readings:
+        "sg": "acu"
+        "pl": "aco"
+      ipas:
+        "sg": "ət͡ɕʊ"
+        "pl": "ət͡ɕoː"
+    - lemma: "وڃڻ"
+      key: "vanjanu"
+      reading: "vañaṇu"
+      ipa: "ʋəɲəɳʊ"
+      forms:
+        "sg": "وڃ"
+        "pl": "وڃو"
+      readings:
+        "sg": "vañu"
+        "pl": "vaño"
+      ipas:
+        "sg": "ʋəɲʊ"
+        "pl": "ʋəɲoː"
+    - lemma: "هلڻ"
+      key: "halanu"
+      reading: "halaṇu"
+      ipa: "hələɳʊ"
+      forms:
+        "sg": "هل"
+        "pl": "هلو"
+      readings:
+        "sg": "halu"
+        "pl": "halo"
+      ipas:
+        "sg": "həlʊ"
+        "pl": "həloː"
+    - lemma: "ويهڻ"
+      key: "vehanu"
+      reading: "vehaṇu"
+      ipa: "ʋeːhəɳʊ"
+      forms:
+        "sg": "ويه"
+        "pl": "ويهو"
+      readings:
+        "sg": "vehu"
+        "pl": "veho"
+      ipas:
+        "sg": "ʋeːhʊ"
+        "pl": "ʋeːhoː"
+    - lemma: "اٿڻ"
+      key: "uthanu"
+      reading: "uṭhaṇu"
+      ipa: "ʊʈʰəɳʊ"
+      forms:
+        "sg": "اٿ"
+        "pl": "اٿو"
+      readings:
+        "sg": "uṭhu"
+        "pl": "uṭho"
+      ipas:
+        "sg": "ʊʈʰʊ"
+        "pl": "ʊʈʰoː"
+    - lemma: "سمهڻ"
+      key: "sumahanu"
+      reading: "sumahaṇu"
+      ipa: "sʊməhəɳʊ"
+      forms:
+        "sg": "سمه"
+        "pl": "سمهو"
+      readings:
+        "sg": "sumahu"
+        "pl": "sumaho"
+      ipas:
+        "sg": "sʊməhʊ"
+        "pl": "sʊməhoː"
+    - lemma: "جاڳڻ"
+      key: "jaganu"
+      reading: "jāḡaṇu"
+      ipa: "d͡ʑɑːɠəɳʊ"
+      forms:
+        "sg": "جاڳ"
+        "pl": "جاڳو"
+      readings:
+        "sg": "jāḡu"
+        "pl": "jāḡo"
+      ipas:
+        "sg": "d͡ʑɑːɠʊ"
+        "pl": "d͡ʑɑːɠoː"
+    - lemma: "ڊڪڻ"
+      key: "dukanu"
+      reading: "ḍukaṇu"
+      ipa: "ɖʊkəɳʊ"
+      forms:
+        "sg": "ڊڪ"
+        "pl": "ڊڪو"
+      readings:
+        "sg": "ḍuku"
+        "pl": "ḍuko"
+      ipas:
+        "sg": "ɖʊkʊ"
+        "pl": "ɖʊkoː"
+    - lemma: "کلڻ"
+      key: "khilanu"
+      reading: "khilaṇu"
+      ipa: "kʰɪləɳʊ"
+      forms:
+        "sg": "کل"
+        "pl": "کلو"
+      readings:
+        "sg": "khilu"
+        "pl": "khilo"
+      ipas:
+        "sg": "kʰɪlʊ"
+        "pl": "kʰɪloː"
+    - lemma: "نچڻ"
+      key: "nacanu"
+      reading: "nacaṇu"
+      ipa: "nət͡ɕəɳʊ"
+      forms:
+        "sg": "نچ"
+        "pl": "نچو"
+      readings:
+        "sg": "nacu"
+        "pl": "naco"
+      ipas:
+        "sg": "nət͡ɕʊ"
+        "pl": "nət͡ɕoː"
+    - lemma: "رهڻ"
+      key: "rahanu"
+      reading: "rahaṇu"
+      ipa: "rəhəɳʊ"
+      forms:
+        "sg": "ره"
+        "pl": "رهو"
+      readings:
+        "sg": "rahu"
+        "pl": "raho"
+      ipas:
+        "sg": "rəhʊ"
+        "pl": "rəhoː"
