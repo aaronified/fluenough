@@ -502,13 +502,17 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ڪتب", base: "ڪتب", reading: "kutub" }
+      - { word: "خانو", base: "خانو", reading: "k͟hāno" }
     examples:
       - target: "هي ڪتب خانو آهي"
         reading: "hī kutub k͟hāno āhe"
         ipa: "hiː kʊt̪ʊb xɑːnoː ɑːheː"
         bases:
           - { word: "هي", ref: "sd-0008" }
+          - { word: "ڪتب", base: "ڪتب", reading: "kutub" }
+          - { word: "خانو", base: "خانو", reading: "k͟hāno" }
           - { word: "آهي", base: "آهي", reading: "āhe" }
   - id: "sd-3140"
     target: "تلاءُ"

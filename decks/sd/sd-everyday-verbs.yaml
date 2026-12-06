@@ -158,7 +158,9 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "خريد", base: "خريد", reading: "k͟harīd" }
+      - { word: "ڪرڻ", ref: "sd-2020" }
   - id: "sd-2019"
     target: "ڏئڻ"
     reading: "d̄iaṇu"
