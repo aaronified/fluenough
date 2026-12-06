@@ -1,0 +1,562 @@
+schema: 1
+id: "or-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-1200"
+    target: "ସମସ୍ତ"
+    reading: "samasta"
+    ipa: "sɔmɔst̪ɔ"
+    phonetic: "[sɔmɔst̪ɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସମସ୍ତ ଲୋକ ଘରେ ଅଛନ୍ତି।"
+        reading: "samasta loka ghare achanti."
+        ipa: "sɔmɔst̪ɔ lokɔ ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ସମସ୍ତ ଘର ବଡ଼।"
+        reading: "samasta ghara baṛa."
+        ipa: "sɔmɔst̪ɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1201"
+    target: "ସାରା"
+    reading: "sārā"
+    ipa: "saɾa"
+    phonetic: "[saɾa]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସାରା ଦେଶ ବଡ଼।"
+        reading: "sārā deśa baṛa."
+        ipa: "saɾa d̪esɔ bɔɽɔ"
+        bases:
+          - { word: "ଦେଶ", ref: "or-0602" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ସାରା ଗାଁ ଜାଣେ।"
+        reading: "sārā gām̐ jāṇe."
+        ipa: "saɾa ɡã d͡ʒaɳe"
+        bases:
+          - { word: "ଗାଁ", ref: "or-0603" }
+          - { word: "ଜାଣେ", ref: "or-1017" }
+  - id: "or-1202"
+    target: "ଅନେକ"
+    reading: "aneka"
+    ipa: "ɔn̪ekɔ"
+    phonetic: "[ɔn̪ekɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଅନେକ ଲୋକ ଅଛନ୍ତି।"
+        reading: "ghare aneka loka achanti."
+        ipa: "ɡʱɔɾe ɔn̪ekɔ lokɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏଠାରେ ଅନେକ ପାଣି ଅଛି।"
+        reading: "eṭhāre aneka pāṇi achi."
+        ipa: "eʈʰaɾe ɔn̪ekɔ paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଏଠାରେ", ref: "or-1105" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1203"
+    target: "ବହୁ"
+    reading: "bahu"
+    ipa: "bɔɦu"
+    phonetic: "[bɔɦu]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ବହୁ ଲୋକ ଆସୁଛନ୍ତି।"
+        reading: "bahu loka āsuchanti."
+        ipa: "bɔɦu lokɔ asut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଆସୁଛନ୍ତି", ref: "or-1003" }
+      - target: "ଏହା ବହୁ ଟଙ୍କା।"
+        reading: "ehā bahu ṭaṅkā."
+        ipa: "eɦa bɔɦu ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+  - id: "or-1204"
+    target: "ଅଧିକାଂଶ"
+    reading: "adhikāṁśa"
+    ipa: "ɔd̪ʱikãsɔ"
+    phonetic: "[ɔd̪ʱikãsɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଅଧିକାଂଶ ଲୋକ ଓଡ଼ିଆ ଜାଣନ୍ତି।"
+        reading: "adhikāṁśa loka oṛiā jāṇanti."
+        ipa: "ɔd̪ʱikãsɔ lokɔ oɽia d͡ʒaɳɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଓଡ଼ିଆ", ref: "or-0607" }
+          - { word: "ଜାଣନ୍ତି", ref: "or-1017" }
+      - target: "ଅଧିକାଂଶ ଘର ବଡ଼।"
+        reading: "adhikāṁśa ghara baṛa."
+        ipa: "ɔd̪ʱikãsɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1205"
+    target: "ଅଧା"
+    reading: "adhā"
+    ipa: "ɔd̪ʱa"
+    phonetic: "[ɔd̪ʱa]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଅଧା ଚା ଦିଅନ୍ତୁ।"
+        reading: "mote adhā cā diantu."
+        ipa: "mot̪e ɔd̪ʱa t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଚା", base: "ଚା", reading: "cā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଏହା ଅଧା ଘର।"
+        reading: "ehā adhā ghara."
+        ipa: "eɦa ɔd̪ʱa ɡʱɔɾɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଘର", ref: "or-0009" }
+  - id: "or-1206"
+    target: "ଦେଢ଼"
+    reading: "deṛha"
+    ipa: "d̪eɽʱɔ"
+    phonetic: "[d̪eɽʱɔ]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଦେଢ଼ ଟଙ୍କା।"
+        reading: "ehā deṛha ṭaṅkā."
+        ipa: "eɦa d̪eɽʱɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ମୋ ପିଲା ଦେଢ଼ ବର୍ଷ।"
+        reading: "mo pilā deṛha barṣa."
+        ipa: "mo pila d̪eɽʱɔ bɔɾsɔ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ପିଲା", ref: "or-0511" }
+          - { word: "ବର୍ଷ", base: "ବର୍ଷ", reading: "barṣa" }
+  - id: "or-1207"
+    target: "ସାଢ଼େ"
+    reading: "sāṛhe"
+    ipa: "saɽʱe"
+    phonetic: "[saɽʱe]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ସାଢ଼େ ତିନି ଟଙ୍କା।"
+        reading: "ehā sāṛhe tini ṭaṅkā."
+        ipa: "eɦa saɽʱe t̪in̪i ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ତିନି", ref: "or-0553" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ଏହା ସାଢ଼େ ପାଞ୍ଚ ଟଙ୍କା।"
+        reading: "ehā sāṛhe pāñca ṭaṅkā."
+        ipa: "eɦa saɽʱe pan̪t͡ʃɔ ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ପାଞ୍ଚ", ref: "or-0555" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+  - id: "or-1208"
+    target: "ଅଢ଼ାଇ"
+    reading: "aṛhāi"
+    ipa: "ɔɽʱai"
+    phonetic: "[ɔɽʱai]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଅଢ଼ାଇ ଟଙ୍କା।"
+        reading: "ehā aṛhāi ṭaṅkā."
+        ipa: "eɦa ɔɽʱai ʈɔŋka"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+      - target: "ମୋତେ ଅଢ଼ାଇ ଟଙ୍କା ଦିଅନ୍ତୁ।"
+        reading: "mote aṛhāi ṭaṅkā diantu."
+        ipa: "mot̪e ɔɽʱai ʈɔŋka d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଟଙ୍କା", base: "ଟଙ୍କା", reading: "ṭaṅkā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-1209"
+    target: "ଚଉଠ"
+    reading: "cauṭha"
+    ipa: "t͡ʃɔuʈʰɔ"
+    phonetic: "[t͡ʃɔuʈʰɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଚଉଠ ଦିଅନ୍ତୁ।"
+        reading: "mote cauṭha diantu."
+        ipa: "mot̪e t͡ʃɔuʈʰɔ d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଘରେ ଚଉଠ ପାଣି ଅଛି।"
+        reading: "ghare cauṭha pāṇi achi."
+        ipa: "ɡʱɔɾe t͡ʃɔuʈʰɔ paɳi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1210"
+    target: "ଉଭୟ"
+    reading: "ubhaya"
+    ipa: "ubʱɔjɔ"
+    phonetic: "[ubʱɔjɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଉଭୟ ଘର ବଡ଼।"
+        reading: "ubhaya ghara baṛa."
+        ipa: "ubʱɔjɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ଉଭୟ ଭାଇ ଘରେ ଅଛନ୍ତି।"
+        reading: "ubhaya bhāi ghare achanti."
+        ipa: "ubʱɔjɔ bʱai ɡʱɔɾe ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଭାଇ", ref: "or-0503" }
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1211"
+    target: "ଜୋଡ଼ା"
+    reading: "joṛā"
+    ipa: "d͡ʒoɽa"
+    phonetic: "[d͡ʒoɽa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ଜୋଡ଼ା।"
+        reading: "ehā goṭie joṛā."
+        ipa: "eɦa ɡoʈie d͡ʒoɽa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ଏହା ଦୁଇ ଜୋଡ଼ା।"
+        reading: "ehā dui joṛā."
+        ipa: "eɦa d̪ui d͡ʒoɽa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+  - id: "or-1212"
+    target: "ଦଳ"
+    reading: "daḷa"
+    ipa: "d̪ɔɭɔ"
+    phonetic: "[d̪ɔɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆମେ ଗୋଟିଏ ଦଳ।"
+        reading: "āme goṭie daḷa."
+        ipa: "ame ɡoʈie d̪ɔɭɔ"
+        bases:
+          - { word: "ଆମେ", ref: "or-0450" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ସେମାନେ ଗୋଟିଏ ବଡ଼ ଦଳ।"
+        reading: "semāne goṭie baṛa daḷa."
+        ipa: "seman̪e ɡoʈie bɔɽɔ d̪ɔɭɔ"
+        bases:
+          - { word: "ସେମାନେ", ref: "or-0454" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1213"
+    target: "ଗଦା"
+    reading: "gadā"
+    ipa: "ɡɔd̪a"
+    phonetic: "[ɡɔd̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ଗଦା।"
+        reading: "ehā goṭie gadā."
+        ipa: "eɦa ɡoʈie ɡɔd̪a"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ସେଠାରେ ଗୋଟିଏ ବଡ଼ ଗଦା ଅଛି।"
+        reading: "seṭhāre goṭie baṛa gadā achi."
+        ipa: "seʈʰaɾe ɡoʈie bɔɽɔ ɡɔd̪a ɔt͡ʃʰi"
+        bases:
+          - { word: "ସେଠାରେ", ref: "or-1106" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1214"
+    target: "ମୁଠା"
+    reading: "muṭhā"
+    ipa: "muʈʰa"
+    phonetic: "[muʈʰa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ମୁଠା।"
+        reading: "ehā goṭie muṭhā."
+        ipa: "eɦa ɡoʈie muʈʰa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ମୋତେ ମୁଠାଏ ଦିଅନ୍ତୁ।"
+        reading: "mote muṭhāe diantu."
+        ipa: "mot̪e muʈʰae d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ମୁଠାଏ", base: "ମୁଠା", reading: "muṭhā" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-1215"
+    target: "ଗୋଛା"
+    reading: "gochā"
+    ipa: "ɡot͡ʃʰa"
+    phonetic: "[ɡot͡ʃʰa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ଗୋଛା।"
+        reading: "ehā goṭie gochā."
+        ipa: "eɦa ɡoʈie ɡot͡ʃʰa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ଏହା ଏକ ବଡ଼ ଗୋଛା।"
+        reading: "ehā eka baṛa gochā."
+        ipa: "eɦa ekɔ bɔɽɔ ɡot͡ʃʰa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଏକ", ref: "or-0007" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+  - id: "or-1216"
+    target: "ଥାକ"
+    reading: "thāka"
+    ipa: "t̪ʰakɔ"
+    phonetic: "[t̪ʰakɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ଥାକ।"
+        reading: "ehā goṭie thāka."
+        ipa: "eɦa ɡoʈie t̪ʰakɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ସେଠାରେ ଦୁଇ ଥାକ ଅଛି।"
+        reading: "seṭhāre dui thāka achi."
+        ipa: "seʈʰaɾe d̪ui t̪ʰakɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ସେଠାରେ", ref: "or-1106" }
+          - { word: "ଦୁଇ", ref: "or-0552" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1217"
+    target: "ପଲ"
+    reading: "pala"
+    ipa: "pɔlɔ"
+    phonetic: "[pɔlɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ପଲ।"
+        reading: "ehā goṭie pala."
+        ipa: "eɦa ɡoʈie pɔlɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ସେଠାରେ ଗୋଟିଏ ବଡ଼ ପଲ ଅଛି।"
+        reading: "seṭhāre goṭie baṛa pala achi."
+        ipa: "seʈʰaɾe ɡoʈie bɔɽɔ pɔlɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ସେଠାରେ", ref: "or-1106" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1218"
+    target: "ଯଥେଷ୍ଟ"
+    reading: "jatheṣṭa"
+    ipa: "d͡ʒɔt̪ʰesʈɔ"
+    phonetic: "[d͡ʒɔt̪ʰesʈɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପାଣି ଯଥେଷ୍ଟ ଅଛି।"
+        reading: "pāṇi jatheṣṭa achi."
+        ipa: "paɳi d͡ʒɔt̪ʰesʈɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଏହା ଯଥେଷ୍ଟ।"
+        reading: "ehā jatheṣṭa."
+        ipa: "eɦa d͡ʒɔt̪ʰesʈɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+  - id: "or-1219"
+    target: "ପୂର୍ଣ୍ଣ"
+    reading: "pūrṇṇa"
+    ipa: "puɾɳɳɔ"
+    phonetic: "[puɾɳɳɔ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘର ପୂର୍ଣ୍ଣ ଅଛି।"
+        reading: "ghara pūrṇṇa achi."
+        ipa: "ɡʱɔɾɔ puɾɳɳɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋ ଘର ପୂର୍ଣ୍ଣ ନୁହେଁ।"
+        reading: "mo ghara pūrṇṇa nuhẽ."
+        ipa: "mo ɡʱɔɾɔ puɾɳɳɔ n̪uɦẽ"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-1220"
+    target: "ଆଞ୍ଜୁଳା"
+    reading: "āñjuḷā"
+    ipa: "an̪d͡ʒuɭa"
+    phonetic: "[an̪d͡ʒuɭa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗୋଟିଏ ଆଞ୍ଜୁଳା।"
+        reading: "ehā goṭie āñjuḷā."
+        ipa: "eɦa ɡoʈie an̪d͡ʒuɭa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+      - target: "ମୋତେ ଆଞ୍ଜୁଳାଏ ପାଣି ଦିଅନ୍ତୁ।"
+        reading: "mote āñjuḷāe pāṇi diantu."
+        ipa: "mot̪e an̪d͡ʒuɭae paɳi d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଆଞ୍ଜୁଳାଏ", base: "ଆଞ୍ଜୁଳା", reading: "āñjuḷā" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-1221"
+    target: "କିଛି"
+    reading: "kichi"
+    ipa: "kit͡ʃʰi"
+    phonetic: "[kit͡ʃʰi]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ କିଛି ପାଣି ଦିଅନ୍ତୁ।"
+        reading: "mote kichi pāṇi diantu."
+        ipa: "mot̪e kit͡ʃʰi paɳi d̪iɔn̪t̪u"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+      - target: "ଘରେ କିଛି ଲୋକ ଅଛନ୍ତି।"
+        reading: "ghare kichi loka achanti."
+        ipa: "ɡʱɔɾe kit͡ʃʰi lokɔ ɔt͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଅଛନ୍ତି", base: "ଅଛ", reading: "acha" }
+  - id: "or-1222"
+    target: "କେତେକ"
+    reading: "keteka"
+    ipa: "ket̪ekɔ"
+    phonetic: "[ket̪ekɔ]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କେତେକ ଲୋକ ଆସୁଛନ୍ତି।"
+        reading: "keteka loka āsuchanti."
+        ipa: "ket̪ekɔ lokɔ asut͡ʃʰɔn̪t̪i"
+        bases:
+          - { word: "ଲୋକ", ref: "or-0471" }
+          - { word: "ଆସୁଛନ୍ତି", ref: "or-1003" }
+      - target: "କେତେକ ଘର ବଡ଼।"
+        reading: "keteka ghara baṛa."
+        ipa: "ket̪ekɔ ɡʱɔɾɔ bɔɽɔ"
+        bases:
+          - { word: "ଘର", ref: "or-0009" }
+          - { word: "ବଡ଼", ref: "or-0008" }

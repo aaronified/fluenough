@@ -1,0 +1,118 @@
+schema: 1
+id: "ar-en-market"
+kind: "layer"
+core: "ar-market"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic market"
+license: "CC-BY-SA-4.0"
+description: "The market in Modern Standard Arabic: market, price, money, customer, discount, bill and expensive. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-2600":
+    native: "market"
+    notes:
+      "n1": "Plural: أسواق (aswāq). Feminine, although it has no ة (tāʾ marbūṭa) ending."
+    examples:
+      "هذه سوق.":
+        native: "This is a market."
+        bases:
+          "سوق": "market"
+      "أين السوق؟":
+        native: "Where is the market?"
+        bases:
+          "السوق": "market"
+  "ar-2601":
+    native: "price"
+    notes:
+      "n1": "Plural: أسعار (asʿār). Also the rate of things; بكم (bi-kam) how much asks for the price."
+    examples:
+      "ما السعر؟":
+        native: "What is the price?"
+        bases:
+          "السعر": "price"
+      "هذا السعر جيد.":
+        native: "This is a good price."
+        bases:
+          "السعر": "price"
+  "ar-2602":
+    native: "money"
+    notes:
+      "n1": "Feminine, although it has no ة (tāʾ marbūṭa) ending. With the article: النقود (an-nuqūd), the money. Money is a plural noun: it takes feminine singular agreement, as in النقود قليلة (an-nuqūd qalīla) the money is little."
+    examples:
+      "عندي نقود.":
+        native: "I have money."
+        bases:
+          "عندي": "at; with (to have)"
+          "نقود": "money"
+      "أين النقود؟":
+        native: "Where is the money?"
+        bases:
+          "النقود": "money"
+  "ar-2603":
+    native: "customer"
+    notes:
+      "n1": "With the article: الزبون (az-zabūn), the customer."
+    examples:
+      "هذا زبون جيد.":
+        native: "This is a good customer."
+        bases:
+          "زبون": "customer"
+      "أين الزبون؟":
+        native: "Where is the customer?"
+        bases:
+          "الزبون": "customer"
+  "ar-2604":
+    native: "discount"
+    notes:
+      "n1": "With the article: التخفيض (at-takhfīḍ), the discount."
+    examples:
+      "عندي تخفيض.":
+        native: "I have a discount."
+        bases:
+          "عندي": "at; with (to have)"
+          "تخفيض": "discount"
+      "هذا تخفيض جيد.":
+        native: "This is a good discount."
+        bases:
+          "تخفيض": "discount"
+  "ar-2605":
+    native: "price; cost"
+    notes:
+      "n1": "Plural: أثمان (athmān). A more formal word than سعر (siʿr), with the same meaning."
+    examples:
+      "ما الثمن؟":
+        native: "What is the price?"
+        bases:
+          "الثمن": "price; cost"
+      "هذا ثمن كبير.":
+        native: "This is a big price."
+        bases:
+          "ثمن": "price; cost"
+  "ar-2606":
+    native: "bill; account"
+    notes:
+      "n1": "Plural: حسابات (ḥisābāt)."
+    examples:
+      "الحساب, من فضلك.":
+        native: "The bill, please."
+        bases:
+          "الحساب": "bill; account"
+          "فضلك": "favour"
+      "هذا الحساب كبير.":
+        native: "This bill is big."
+        bases:
+          "الحساب": "bill; account"
+  "ar-2607":
+    native: "expensive"
+    notes:
+      "n1": "Feminine: غالية (ghāliya). The word is written with ي (ī) and read ghālī; it is the opposite of رخيص (rakhīṣ) cheap."
+    examples:
+      "هذه غرفة غالية.":
+        native: "This is an expensive room."
+        bases:
+          "غالية": "expensive"
+      "هذا كتاب غالي.":
+        native: "This is an expensive book."
+        bases:
+          "كتاب": "book"
+          "غالي": "expensive"

@@ -1,0 +1,1689 @@
+schema: 1
+id: "or-food"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-4200"
+    target: "ଭାତ"
+    reading: "bhāta"
+    ipa: "bʱat̪ɔ"
+    phonetic: "[bʱat̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଭାତ ଖାଏ।"
+        reading: "mũ bhāta khāe."
+        ipa: "mũ bʱat̪ɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଭାତ ଗରମ ଅଛି।"
+        reading: "bhāta garama achi."
+        ipa: "bʱat̪ɔ ɡɔɾɔmɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4201"
+    target: "ଚାଉଳ"
+    reading: "cāuḷa"
+    ipa: "t͡ʃauɭɔ"
+    phonetic: "[t͡ʃauɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଚାଉଳ ଅଛି।"
+        reading: "ghare cāuḷa achi."
+        ipa: "ɡʱɔɾe t͡ʃauɭɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ଚାଉଳ ଆଣେ।"
+        reading: "mũ cāuḷa āṇe."
+        ipa: "mũ t͡ʃauɭɔ aɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଆଣେ", ref: "or-1011" }
+  - id: "or-4202"
+    target: "ପଖାଳ"
+    reading: "pakhāḷa"
+    ipa: "pɔkʰaɭɔ"
+    phonetic: "[pɔkʰaɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପଖାଳ ଖାଏ।"
+        reading: "mũ pakhāḷa khāe."
+        ipa: "mũ pɔkʰaɭɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ପଖାଳ ଥଣ୍ଡା।"
+        reading: "pakhāḷa thaṇḍā."
+        ipa: "pɔkʰaɭɔ t̪ʰɔɳɖa"
+        bases:
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+  - id: "or-4203"
+    target: "ଡାଲମା"
+    reading: "ḍālamā"
+    ipa: "ɖalɔma"
+    phonetic: "[ɖalɔma]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଡାଲମା ଭଲ।"
+        reading: "ḍālamā bhala."
+        ipa: "ɖalɔma bʱɔlɔ"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୋ ମା ଡାଲମା ରାନ୍ଧନ୍ତି।"
+        reading: "mo mā ḍālamā rāndhanti."
+        ipa: "mo ma ɖalɔma ɾan̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ରାନ୍ଧନ୍ତି", ref: "or-1027" }
+  - id: "or-4204"
+    target: "ଡାଲି"
+    reading: "ḍāli"
+    ipa: "ɖali"
+    phonetic: "[ɖali]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଡାଲି ଖାଏ।"
+        reading: "mũ ḍāli khāe."
+        ipa: "mũ ɖali kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଘରେ ଡାଲି ନାହିଁ।"
+        reading: "ghare ḍāli nāhĩ."
+        ipa: "ɡʱɔɾe ɖali n̪aɦĩ"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-4205"
+    target: "ରୁଟି"
+    reading: "ruṭi"
+    ipa: "ɾuʈi"
+    phonetic: "[ɾuʈi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ରୁଟି ଖାଏ।"
+        reading: "mũ ruṭi khāe."
+        ipa: "mũ ɾuʈi kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମୋତେ ରୁଟି ଭଲ ଲାଗେ।"
+        reading: "mote ruṭi bhala lāge."
+        ipa: "mot̪e ɾuʈi bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4206"
+    target: "ଅଟା"
+    reading: "aṭā"
+    ipa: "ɔʈa"
+    phonetic: "[ɔʈa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଅଟା ଅଛି।"
+        reading: "ghare aṭā achi."
+        ipa: "ɡʱɔɾe ɔʈa ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ଅଟା କିଣେ।"
+        reading: "mũ aṭā kiṇe."
+        ipa: "mũ ɔʈa kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4207"
+    target: "ମଇଦା"
+    reading: "maidā"
+    ipa: "mɔid̪a"
+    phonetic: "[mɔid̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମଇଦା ଧଳା।"
+        reading: "maidā dhaḷā."
+        ipa: "mɔid̪a d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+      - target: "ମୁଁ ମଇଦା କିଣେ।"
+        reading: "mũ maidā kiṇe."
+        ipa: "mũ mɔid̪a kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4208"
+    target: "ଗହମ"
+    reading: "gahama"
+    ipa: "ɡɔɦɔmɔ"
+    phonetic: "[ɡɔɦɔmɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଗହମ।"
+        reading: "ehā gahama."
+        ipa: "eɦa ɡɔɦɔmɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+      - target: "ଘରେ ଗହମ ଅଛି।"
+        reading: "ghare gahama achi."
+        ipa: "ɡʱɔɾe ɡɔɦɔmɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4209"
+    target: "ଚୁଡ଼ା"
+    reading: "cuṛā"
+    ipa: "t͡ʃuɽa"
+    phonetic: "[t͡ʃuɽa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଚୁଡ଼ା ଖାଏ।"
+        reading: "mũ cuṛā khāe."
+        ipa: "mũ t͡ʃuɽa kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମୋତେ ଚୁଡ଼ା ଭଲ ଲାଗେ।"
+        reading: "mote cuṛā bhala lāge."
+        ipa: "mot̪e t͡ʃuɽa bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4210"
+    target: "ମୁଢ଼ି"
+    reading: "muṛhi"
+    ipa: "muɽʱi"
+    phonetic: "[muɽʱi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମୁଢ଼ି ଖାଏ।"
+        reading: "mũ muṛhi khāe."
+        ipa: "mũ muɽʱi kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମୁଢ଼ି ଧଳା।"
+        reading: "muṛhi dhaḷā."
+        ipa: "muɽʱi d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+  - id: "or-4211"
+    target: "ମୁଗ"
+    reading: "muga"
+    ipa: "muɡɔ"
+    phonetic: "[muɡɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମୁଗ ଖାଏ।"
+        reading: "mũ muga khāe."
+        ipa: "mũ muɡɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମୁଗ ଡାଲି ଭଲ।"
+        reading: "muga ḍāli bhala."
+        ipa: "muɡɔ ɖali bʱɔlɔ"
+        bases:
+          - { word: "ଡାଲି", ref: "or-4204" }
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-4212"
+    target: "ତରକାରି"
+    reading: "tarakāri"
+    ipa: "t̪ɔɾɔkaɾi"
+    phonetic: "[t̪ɔɾɔkaɾi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତରକାରି ଗରମ ଅଛି।"
+        reading: "tarakāri garama achi."
+        ipa: "t̪ɔɾɔkaɾi ɡɔɾɔmɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମା ତରକାରି ରାନ୍ଧନ୍ତି।"
+        reading: "mā tarakāri rāndhanti."
+        ipa: "ma t̪ɔɾɔkaɾi ɾan̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ରାନ୍ଧନ୍ତି", ref: "or-1027" }
+  - id: "or-4213"
+    target: "ପରିବା"
+    reading: "paribā"
+    ipa: "pɔɾiba"
+    phonetic: "[pɔɾiba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପରିବା କିଣେ।"
+        reading: "mũ paribā kiṇe."
+        ipa: "mũ pɔɾiba kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ପରିବା ଶସ୍ତା।"
+        reading: "paribā śastā."
+        ipa: "pɔɾiba sɔst̪a"
+        bases:
+          - { word: "ଶସ୍ତା", ref: "or-1333" }
+  - id: "or-4214"
+    target: "ମାଛ"
+    reading: "mācha"
+    ipa: "mat͡ʃʰɔ"
+    phonetic: "[mat͡ʃʰɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମାଛ ଖାଏ।"
+        reading: "mũ mācha khāe."
+        ipa: "mũ mat͡ʃʰɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମାଛ ଶସ୍ତା ନୁହେଁ।"
+        reading: "mācha śastā nuhẽ."
+        ipa: "mat͡ʃʰɔ sɔst̪a n̪uɦẽ"
+        bases:
+          - { word: "ଶସ୍ତା", ref: "or-1333" }
+          - { word: "ନୁହେଁ", base: "ନୁହେଁ", reading: "nuhẽ" }
+  - id: "or-4215"
+    target: "ଚିଙ୍ଗୁଡ଼ି"
+    reading: "ciṅguṛi"
+    ipa: "t͡ʃiŋɡuɽi"
+    phonetic: "[t͡ʃiŋɡuɽi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଚିଙ୍ଗୁଡ଼ି ମହଙ୍ଗା।"
+        reading: "ciṅguṛi mahaṅgā."
+        ipa: "t͡ʃiŋɡuɽi mɔɦɔŋɡa"
+        bases:
+          - { word: "ମହଙ୍ଗା", ref: "or-1334" }
+      - target: "ମୋତେ ଚିଙ୍ଗୁଡ଼ି ଭଲ ଲାଗେ।"
+        reading: "mote ciṅguṛi bhala lāge."
+        ipa: "mot̪e t͡ʃiŋɡuɽi bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4216"
+    target: "ମାଂସ"
+    reading: "māṁsa"
+    ipa: "mãsɔ"
+    phonetic: "[mãsɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମାଂସ ଖାଏ ନାହିଁ।"
+        reading: "mũ māṁsa khāe nāhĩ."
+        ipa: "mũ mãsɔ kʰae n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ମାଂସ ମହଙ୍ଗା।"
+        reading: "māṁsa mahaṅgā."
+        ipa: "mãsɔ mɔɦɔŋɡa"
+        bases:
+          - { word: "ମହଙ୍ଗା", ref: "or-1334" }
+  - id: "or-4217"
+    target: "ଅଣ୍ଡା"
+    reading: "aṇḍā"
+    ipa: "ɔɳɖa"
+    phonetic: "[ɔɳɖa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଅଣ୍ଡା ଖାଏ।"
+        reading: "mũ aṇḍā khāe."
+        ipa: "mũ ɔɳɖa kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଏହା ଗୋଟିଏ ଅଣ୍ଡା।"
+        reading: "ehā goṭie aṇḍā."
+        ipa: "eɦa ɡoʈie ɔɳɖa"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଗୋଟିଏ", ref: "or-0551" }
+  - id: "or-4218"
+    target: "ଚିକେନ୍"
+    reading: "ciken"
+    ipa: "t͡ʃiken̪"
+    phonetic: "[t͡ʃiken̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଚିକେନ୍ ଖାଏ ନାହିଁ।"
+        reading: "mũ ciken khāe nāhĩ."
+        ipa: "mũ t͡ʃiken̪ kʰae n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ଚିକେନ୍ ଗରମ ଅଛି।"
+        reading: "ciken garama achi."
+        ipa: "t͡ʃiken̪ ɡɔɾɔmɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4219"
+    target: "ଦୁଧ"
+    reading: "dudha"
+    ipa: "d̪ud̪ʱɔ"
+    phonetic: "[d̪ud̪ʱɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଦୁଧ ପିଏ।"
+        reading: "mũ dudha pie."
+        ipa: "mũ d̪ud̪ʱɔ pie"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିଏ", ref: "or-1001" }
+      - target: "ଦୁଧ ଥଣ୍ଡା ଅଛି।"
+        reading: "dudha thaṇḍā achi."
+        ipa: "d̪ud̪ʱɔ t̪ʰɔɳɖa ɔt͡ʃʰi"
+        bases:
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4220"
+    target: "ଦହି"
+    reading: "dahi"
+    ipa: "d̪ɔɦi"
+    phonetic: "[d̪ɔɦi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଦହି ଖାଏ।"
+        reading: "mũ dahi khāe."
+        ipa: "mũ d̪ɔɦi kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମୋତେ ଦହି ଭଲ ଲାଗେ।"
+        reading: "mote dahi bhala lāge."
+        ipa: "mot̪e d̪ɔɦi bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4221"
+    target: "ଘିଅ"
+    reading: "ghia"
+    ipa: "ɡʱiɔ"
+    phonetic: "[ɡʱiɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଘିଅ ଅଛି।"
+        reading: "ghare ghia achi."
+        ipa: "ɡʱɔɾe ɡʱiɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଭାତରେ ଘିଅ ଦିଅ।"
+        reading: "bhātare ghia dia."
+        ipa: "bʱat̪ɔɾe ɡʱiɔ d̪iɔ"
+        bases:
+          - { word: "ଭାତରେ", ref: "or-4200" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+  - id: "or-4222"
+    target: "ମାଖନ"
+    reading: "mākhana"
+    ipa: "makʰɔn̪ɔ"
+    phonetic: "[makʰɔn̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ମାଖନ କିଣେ।"
+        reading: "mũ mākhana kiṇe."
+        ipa: "mũ makʰɔn̪ɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ମାଖନ ଥଣ୍ଡା ଅଛି।"
+        reading: "mākhana thaṇḍā achi."
+        ipa: "makʰɔn̪ɔ t̪ʰɔɳɖa ɔt͡ʃʰi"
+        bases:
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4223"
+    target: "ଛେନା"
+    reading: "chenā"
+    ipa: "t͡ʃʰen̪a"
+    phonetic: "[t͡ʃʰen̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଛେନା କିଣେ।"
+        reading: "mũ chenā kiṇe."
+        ipa: "mũ t͡ʃʰen̪a kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ଛେନା ଧଳା।"
+        reading: "chenā dhaḷā."
+        ipa: "t͡ʃʰen̪a d̪ʱɔɭa"
+        bases:
+          - { word: "ଧଳା", ref: "or-3021" }
+  - id: "or-4224"
+    target: "ରସଗୋଲା"
+    reading: "rasagolā"
+    ipa: "ɾɔsɔɡola"
+    phonetic: "[ɾɔsɔɡola]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ରସଗୋଲା ଭଲ ଲାଗେ।"
+        reading: "mote rasagolā bhala lāge."
+        ipa: "mot̪e ɾɔsɔɡola bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ରସଗୋଲା ମିଠା।"
+        reading: "rasagolā miṭhā."
+        ipa: "ɾɔsɔɡola miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+  - id: "or-4225"
+    target: "ମହୁ"
+    reading: "mahu"
+    ipa: "mɔɦu"
+    phonetic: "[mɔɦu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମହୁ ମିଠା।"
+        reading: "mahu miṭhā."
+        ipa: "mɔɦu miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୁଁ ମହୁ ଖାଏ।"
+        reading: "mũ mahu khāe."
+        ipa: "mũ mɔɦu kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-4226"
+    target: "ଚିନି"
+    reading: "cini"
+    ipa: "t͡ʃin̪i"
+    phonetic: "[t͡ʃin̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଚିନି ନାହିଁ।"
+        reading: "ghare cini nāhĩ."
+        ipa: "ɡʱɔɾe t͡ʃin̪i n̪aɦĩ"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+      - target: "ଚାରେ ଚିନି ଦିଅ।"
+        reading: "cāre cini dia."
+        ipa: "t͡ʃaɾe t͡ʃin̪i d̪iɔ"
+        bases:
+          - { word: "ଚାରେ", ref: "or-4271" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+  - id: "or-4227"
+    target: "ଗୁଡ଼"
+    reading: "guṛa"
+    ipa: "ɡuɽɔ"
+    phonetic: "[ɡuɽɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଗୁଡ଼ ଖାଏ।"
+        reading: "mũ guṛa khāe."
+        ipa: "mũ ɡuɽɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଗୁଡ଼ ମିଠା।"
+        reading: "guṛa miṭhā."
+        ipa: "ɡuɽɔ miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+  - id: "or-4228"
+    target: "ଲୁଣ"
+    reading: "luṇa"
+    ipa: "luɳɔ"
+    phonetic: "[luɳɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଲୁଣ ଟିକିଏ ଦିଅ।"
+        reading: "luṇa ṭikie dia."
+        ipa: "luɳɔ ʈikie d̪iɔ"
+        bases:
+          - { word: "ଟିକିଏ", ref: "or-1122" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+      - target: "ଏହା ଲୁଣିଆ।"
+        reading: "ehā luṇiā."
+        ipa: "eɦa luɳia"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଲୁଣିଆ", ref: "or-1316" }
+  - id: "or-4229"
+    target: "ତେଲ"
+    reading: "tela"
+    ipa: "t̪elɔ"
+    phonetic: "[t̪elɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ତେଲ କିଣେ।"
+        reading: "mũ tela kiṇe."
+        ipa: "mũ t̪elɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ଘରେ ତେଲ ନାହିଁ।"
+        reading: "ghare tela nāhĩ."
+        ipa: "ɡʱɔɾe t̪elɔ n̪aɦĩ"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-4230"
+    target: "ଆଳୁ"
+    reading: "āḷu"
+    ipa: "aɭu"
+    phonetic: "[aɭu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଆଳୁ ଭଲ ଲାଗେ।"
+        reading: "mote āḷu bhala lāge."
+        ipa: "mot̪e aɭu bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ଆଳୁ ଶସ୍ତା।"
+        reading: "āḷu śastā."
+        ipa: "aɭu sɔst̪a"
+        bases:
+          - { word: "ଶସ୍ତା", ref: "or-1333" }
+  - id: "or-4231"
+    target: "ପିଆଜ"
+    reading: "piāja"
+    ipa: "piad͡ʒɔ"
+    phonetic: "[piad͡ʒɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପିଆଜ କିଣେ।"
+        reading: "mũ piāja kiṇe."
+        ipa: "mũ piad͡ʒɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ପିଆଜ ମହଙ୍ଗା।"
+        reading: "piāja mahaṅgā."
+        ipa: "piad͡ʒɔ mɔɦɔŋɡa"
+        bases:
+          - { word: "ମହଙ୍ଗା", ref: "or-1334" }
+  - id: "or-4232"
+    target: "ଲଙ୍କା"
+    reading: "laṅkā"
+    ipa: "lɔŋka"
+    phonetic: "[lɔŋka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଲଙ୍କା ଲାଲ।"
+        reading: "laṅkā lāla."
+        ipa: "lɔŋka lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+      - target: "ମୁଁ ଲଙ୍କା ଖାଏ ନାହିଁ।"
+        reading: "mũ laṅkā khāe nāhĩ."
+        ipa: "mũ lɔŋka kʰae n̪aɦĩ"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+          - { word: "ନାହିଁ", ref: "or-0002" }
+  - id: "or-4233"
+    target: "ବାଇଗଣ"
+    reading: "bāigaṇa"
+    ipa: "baiɡɔɳɔ"
+    phonetic: "[baiɡɔɳɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ବାଇଗଣ କିଣେ।"
+        reading: "mũ bāigaṇa kiṇe."
+        ipa: "mũ baiɡɔɳɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ବାଇଗଣ ବଡ଼ ଅଛି।"
+        reading: "bāigaṇa baṛa achi."
+        ipa: "baiɡɔɳɔ bɔɽɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4234"
+    target: "ଟମାଟୋ"
+    reading: "ṭamāṭo"
+    ipa: "ʈɔmaʈo"
+    phonetic: "[ʈɔmaʈo]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଟମାଟୋ ଲାଲ।"
+        reading: "ṭamāṭo lāla."
+        ipa: "ʈɔmaʈo lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+      - target: "ମୁଁ ଟମାଟୋ କିଣେ।"
+        reading: "mũ ṭamāṭo kiṇe."
+        ipa: "mũ ʈɔmaʈo kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4235"
+    target: "ଗାଜର"
+    reading: "gājara"
+    ipa: "ɡad͡ʒɔɾɔ"
+    phonetic: "[ɡad͡ʒɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଗାଜର ଲାଲ।"
+        reading: "gājara lāla."
+        ipa: "ɡad͡ʒɔɾɔ lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+      - target: "ମୋତେ ଗାଜର ଭଲ ଲାଗେ।"
+        reading: "mote gājara bhala lāge."
+        ipa: "mot̪e ɡad͡ʒɔɾɔ bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4236"
+    target: "କଖାରୁ"
+    reading: "kakhāru"
+    ipa: "kɔkʰaɾu"
+    phonetic: "[kɔkʰaɾu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କଖାରୁ ବଡ଼।"
+        reading: "kakhāru baṛa."
+        ipa: "kɔkʰaɾu bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ମୁଁ କଖାରୁ କିଣେ।"
+        reading: "mũ kakhāru kiṇe."
+        ipa: "mũ kɔkʰaɾu kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4237"
+    target: "ପାଳଙ୍ଗ"
+    reading: "pāḷaṅga"
+    ipa: "paɭɔŋɡɔ"
+    phonetic: "[paɭɔŋɡɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପାଳଙ୍ଗ ସବୁଜ।"
+        reading: "pāḷaṅga sabuja."
+        ipa: "paɭɔŋɡɔ sɔbud͡ʒɔ"
+        bases:
+          - { word: "ସବୁଜ", ref: "or-3024" }
+      - target: "ମୁଁ ପାଳଙ୍ଗ ଖାଏ।"
+        reading: "mũ pāḷaṅga khāe."
+        ipa: "mũ paɭɔŋɡɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-4238"
+    target: "ଅଲାବୁ"
+    reading: "alābu"
+    ipa: "ɔlabu"
+    phonetic: "[ɔlabu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଅଲାବୁ ବଡ଼ ଅଛି।"
+        reading: "alābu baṛa achi."
+        ipa: "ɔlabu bɔɽɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ଅଲାବୁ କିଣେ।"
+        reading: "mũ alābu kiṇe."
+        ipa: "mũ ɔlabu kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4239"
+    target: "ସୋରିଷ"
+    reading: "soriṣa"
+    ipa: "soɾisɔ"
+    phonetic: "[soɾisɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ସୋରିଷ ଅଛି।"
+        reading: "ghare soriṣa achi."
+        ipa: "ɡʱɔɾe soɾisɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ସୋରିଷ ତେଲ କିଣେ।"
+        reading: "mũ soriṣa tela kiṇe."
+        ipa: "mũ soɾisɔ t̪elɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ତେଲ", ref: "or-4229" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4240"
+    target: "ଜୀରା"
+    reading: "jīrā"
+    ipa: "d͡ʒiɾa"
+    phonetic: "[d͡ʒiɾa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଜୀରା ଅଛି।"
+        reading: "ghare jīrā achi."
+        ipa: "ɡʱɔɾe d͡ʒiɾa ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ଜୀରା ଟିକିଏ ଦିଅ।"
+        reading: "jīrā ṭikie dia."
+        ipa: "d͡ʒiɾa ʈikie d̪iɔ"
+        bases:
+          - { word: "ଟିକିଏ", ref: "or-1122" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+  - id: "or-4241"
+    target: "ହଳଦୀ"
+    reading: "haḷadī"
+    ipa: "ɦɔɭɔd̪i"
+    phonetic: "[ɦɔɭɔd̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ହଳଦୀ ଅଛି।"
+        reading: "ghare haḷadī achi."
+        ipa: "ɡʱɔɾe ɦɔɭɔd̪i ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ହଳଦୀ ହଳଦିଆ।"
+        reading: "haḷadī haḷadiā."
+        ipa: "ɦɔɭɔd̪i ɦɔɭɔd̪ia"
+        bases:
+          - { word: "ହଳଦିଆ", ref: "or-3025" }
+  - id: "or-4242"
+    target: "ଲବଙ୍ଗ"
+    reading: "labaṅga"
+    ipa: "lɔbɔŋɡɔ"
+    phonetic: "[lɔbɔŋɡɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ଲବଙ୍ଗ ଅଛି।"
+        reading: "ghare labaṅga achi."
+        ipa: "ɡʱɔɾe lɔbɔŋɡɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ଲବଙ୍ଗ କିଣେ।"
+        reading: "mũ labaṅga kiṇe."
+        ipa: "mũ lɔbɔŋɡɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4243"
+    target: "ଅଳେଇଚି"
+    reading: "aḷeici"
+    ipa: "ɔɭeit͡ʃi"
+    phonetic: "[ɔɭeit͡ʃi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଚାରେ ଅଳେଇଚି ଦିଅ।"
+        reading: "cāre aḷeici dia."
+        ipa: "t͡ʃaɾe ɔɭeit͡ʃi d̪iɔ"
+        bases:
+          - { word: "ଚାରେ", ref: "or-4271" }
+          - { word: "ଦିଅ", ref: "or-1009" }
+      - target: "ଘରେ ଅଳେଇଚି ଅଛି।"
+        reading: "ghare aḷeici achi."
+        ipa: "ɡʱɔɾe ɔɭeit͡ʃi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4244"
+    target: "ମସଲା"
+    reading: "masalā"
+    ipa: "mɔsɔla"
+    phonetic: "[mɔsɔla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଘରେ ମସଲା ଅଛି।"
+        reading: "ghare masalā achi."
+        ipa: "ɡʱɔɾe mɔsɔla ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୁଁ ମସଲା କିଣେ।"
+        reading: "mũ masalā kiṇe."
+        ipa: "mũ mɔsɔla kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4245"
+    target: "ଫଳ"
+    reading: "phaḷa"
+    ipa: "pʰɔɭɔ"
+    phonetic: "[pʰɔɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଫଳ ଖାଏ।"
+        reading: "mũ phaḷa khāe."
+        ipa: "mũ pʰɔɭɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଫଳ ମହଙ୍ଗା।"
+        reading: "phaḷa mahaṅgā."
+        ipa: "pʰɔɭɔ mɔɦɔŋɡa"
+        bases:
+          - { word: "ମହଙ୍ଗା", ref: "or-1334" }
+  - id: "or-4246"
+    target: "ଆମ୍ବ"
+    reading: "āmba"
+    ipa: "ambɔ"
+    phonetic: "[ambɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆମ୍ବ ମିଠା।"
+        reading: "āmba miṭhā."
+        ipa: "ambɔ miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୋତେ ଆମ୍ବ ଭଲ ଲାଗେ।"
+        reading: "mote āmba bhala lāge."
+        ipa: "mot̪e ambɔ bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4247"
+    target: "କଦଳୀ"
+    reading: "kadaḷī"
+    ipa: "kɔd̪ɔɭi"
+    phonetic: "[kɔd̪ɔɭi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ କଦଳୀ ଖାଏ।"
+        reading: "mũ kadaḷī khāe."
+        ipa: "mũ kɔd̪ɔɭi kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "କଦଳୀ ହଳଦିଆ।"
+        reading: "kadaḷī haḷadiā."
+        ipa: "kɔd̪ɔɭi ɦɔɭɔd̪ia"
+        bases:
+          - { word: "ହଳଦିଆ", ref: "or-3025" }
+  - id: "or-4248"
+    target: "ଆଖୁ"
+    reading: "ākhu"
+    ipa: "akʰu"
+    phonetic: "[akʰu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆଖୁ ମିଠା।"
+        reading: "ākhu miṭhā."
+        ipa: "akʰu miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୁଁ ଆଖୁ ଖାଏ।"
+        reading: "mũ ākhu khāe."
+        ipa: "mũ akʰu kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-4249"
+    target: "ସେଓ"
+    reading: "seo"
+    ipa: "seo"
+    phonetic: "[seo]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ସେଓ ଲାଲ।"
+        reading: "seo lāla."
+        ipa: "seo lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+      - target: "ସେଓ ମହଙ୍ଗା।"
+        reading: "seo mahaṅgā."
+        ipa: "seo mɔɦɔŋɡa"
+        bases:
+          - { word: "ମହଙ୍ଗା", ref: "or-1334" }
+  - id: "or-4250"
+    target: "ନଡ଼ିଆ"
+    reading: "naṛiā"
+    ipa: "n̪ɔɽia"
+    phonetic: "[n̪ɔɽia]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ନଡ଼ିଆ ପାଣି ଥଣ୍ଡା।"
+        reading: "naṛiā pāṇi thaṇḍā."
+        ipa: "n̪ɔɽia paɳi t̪ʰɔɳɖa"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+      - target: "ମୁଁ ନଡ଼ିଆ କିଣେ।"
+        reading: "mũ naṛiā kiṇe."
+        ipa: "mũ n̪ɔɽia kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4251"
+    target: "ଅଙ୍ଗୁର"
+    reading: "aṅgura"
+    ipa: "ɔŋɡuɾɔ"
+    phonetic: "[ɔŋɡuɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଅଙ୍ଗୁର ମିଠା।"
+        reading: "aṅgura miṭhā."
+        ipa: "ɔŋɡuɾɔ miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୁଁ ଅଙ୍ଗୁର କିଣେ।"
+        reading: "mũ aṅgura kiṇe."
+        ipa: "mũ ɔŋɡuɾɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4252"
+    target: "ତରଭୁଜ"
+    reading: "tarabhuja"
+    ipa: "t̪ɔɾɔbʱud͡ʒɔ"
+    phonetic: "[t̪ɔɾɔbʱud͡ʒɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତରଭୁଜ ବଡ଼।"
+        reading: "tarabhuja baṛa."
+        ipa: "t̪ɔɾɔbʱud͡ʒɔ bɔɽɔ"
+        bases:
+          - { word: "ବଡ଼", ref: "or-0008" }
+      - target: "ତରଭୁଜ ମିଠା।"
+        reading: "tarabhuja miṭhā."
+        ipa: "t̪ɔɾɔbʱud͡ʒɔ miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+  - id: "or-4253"
+    target: "ଖଜୁର"
+    reading: "khajura"
+    ipa: "kʰɔd͡ʒuɾɔ"
+    phonetic: "[kʰɔd͡ʒuɾɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଖଜୁର ମିଠା।"
+        reading: "khajura miṭhā."
+        ipa: "kʰɔd͡ʒuɾɔ miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୁଁ ଖଜୁର କିଣେ।"
+        reading: "mũ khajura kiṇe."
+        ipa: "mũ kʰɔd͡ʒuɾɔ kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4254"
+    target: "କାଜୁ"
+    reading: "kāju"
+    ipa: "kad͡ʒu"
+    phonetic: "[kad͡ʒu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କାଜୁ ମହଙ୍ଗା।"
+        reading: "kāju mahaṅgā."
+        ipa: "kad͡ʒu mɔɦɔŋɡa"
+        bases:
+          - { word: "ମହଙ୍ଗା", ref: "or-1334" }
+      - target: "ମୁଁ କାଜୁ କିଣେ।"
+        reading: "mũ kāju kiṇe."
+        ipa: "mũ kad͡ʒu kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4255"
+    target: "କମଳା"
+    reading: "kamaḷā"
+    ipa: "kɔmɔɭa"
+    phonetic: "[kɔmɔɭa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "କମଳା ଖଟା।"
+        reading: "kamaḷā khaṭā."
+        ipa: "kɔmɔɭa kʰɔʈa"
+        bases:
+          - { word: "ଖଟା", ref: "or-1314" }
+      - target: "ମୁଁ କମଳା କିଣେ।"
+        reading: "mũ kamaḷā kiṇe."
+        ipa: "mũ kɔmɔɭa kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+  - id: "or-4256"
+    target: "ପିଜୁଳି"
+    reading: "pijuḷi"
+    ipa: "pid͡ʒuɭi"
+    phonetic: "[pid͡ʒuɭi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ପିଜୁଳି ମିଠା।"
+        reading: "pijuḷi miṭhā."
+        ipa: "pid͡ʒuɭi miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୁଁ ପିଜୁଳି ଖାଏ।"
+        reading: "mũ pijuḷi khāe."
+        ipa: "mũ pid͡ʒuɭi kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-4257"
+    target: "ଅମୃତଭଣ୍ଡା"
+    reading: "amrutabhaṇḍā"
+    ipa: "ɔmɾut̪ɔbʱɔɳɖa"
+    phonetic: "[ɔmɾut̪ɔbʱɔɳɖa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଅମୃତଭଣ୍ଡା ଭଲ।"
+        reading: "amrutabhaṇḍā bhala."
+        ipa: "ɔmɾut̪ɔbʱɔɳɖa bʱɔlɔ"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ମୁଁ ଅମୃତଭଣ୍ଡା ଖାଏ।"
+        reading: "mũ amrutabhaṇḍā khāe."
+        ipa: "mũ ɔmɾut̪ɔbʱɔɳɖa kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+  - id: "or-4258"
+    target: "ଡାଳିମ୍ବ"
+    reading: "ḍāḷimba"
+    ipa: "ɖaɭimbɔ"
+    phonetic: "[ɖaɭimbɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଡାଳିମ୍ବ ଲାଲ।"
+        reading: "ḍāḷimba lāla."
+        ipa: "ɖaɭimbɔ lalɔ"
+        bases:
+          - { word: "ଲାଲ", ref: "or-3022" }
+      - target: "ମୋତେ ଡାଳିମ୍ବ ଭଲ ଲାଗେ।"
+        reading: "mote ḍāḷimba bhala lāge."
+        ipa: "mot̪e ɖaɭimbɔ bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4259"
+    target: "ତେନ୍ତୁଳି"
+    reading: "tentuḷi"
+    ipa: "t̪en̪t̪uɭi"
+    phonetic: "[t̪en̪t̪uɭi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ତେନ୍ତୁଳି ଖଟା।"
+        reading: "tentuḷi khaṭā."
+        ipa: "t̪en̪t̪uɭi kʰɔʈa"
+        bases:
+          - { word: "ଖଟା", ref: "or-1314" }
+      - target: "ଘରେ ତେନ୍ତୁଳି ଅଛି।"
+        reading: "ghare tentuḷi achi."
+        ipa: "ɡʱɔɾe t̪en̪t̪uɭi ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4260"
+    target: "ଲେମୁ"
+    reading: "lemu"
+    ipa: "lemu"
+    phonetic: "[lemu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଲେମୁ ଖଟା।"
+        reading: "lemu khaṭā."
+        ipa: "lemu kʰɔʈa"
+        bases:
+          - { word: "ଖଟା", ref: "or-1314" }
+      - target: "ଲେମୁ ପାଣି ଥଣ୍ଡା।"
+        reading: "lemu pāṇi thaṇḍā."
+        ipa: "lemu paɳi t̪ʰɔɳɖa"
+        bases:
+          - { word: "ପାଣି", ref: "or-0005" }
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+  - id: "or-4261"
+    target: "ପିଠା"
+    reading: "piṭhā"
+    ipa: "piʈʰa"
+    phonetic: "[piʈʰa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପିଠା ଖାଏ।"
+        reading: "mũ piṭhā khāe."
+        ipa: "mũ piʈʰa kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ମା ପିଠା ରାନ୍ଧନ୍ତି।"
+        reading: "mā piṭhā rāndhanti."
+        ipa: "ma piʈʰa ɾan̪d̪ʱɔn̪t̪i"
+        bases:
+          - { word: "ମା", ref: "or-0500" }
+          - { word: "ରାନ୍ଧନ୍ତି", ref: "or-1027" }
+  - id: "or-4262"
+    target: "ମଣ୍ଡା"
+    reading: "maṇḍā"
+    ipa: "mɔɳɖa"
+    phonetic: "[mɔɳɖa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମଣ୍ଡା ଗରମ ଅଛି।"
+        reading: "maṇḍā garama achi."
+        ipa: "mɔɳɖa ɡɔɾɔmɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+      - target: "ମୋତେ ମଣ୍ଡା ଭଲ ଲାଗେ।"
+        reading: "mote maṇḍā bhala lāge."
+        ipa: "mot̪e mɔɳɖa bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4263"
+    target: "ଖିରି"
+    reading: "khiri"
+    ipa: "kʰiɾi"
+    phonetic: "[kʰiɾi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଖିରି ଭଲ ଲାଗେ।"
+        reading: "mote khiri bhala lāge."
+        ipa: "mot̪e kʰiɾi bʱɔlɔ laɡe"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଭଲ", ref: "or-0006" }
+          - { word: "ଲାଗେ", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ଖିରି ମିଠା।"
+        reading: "khiri miṭhā."
+        ipa: "kʰiɾi miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+  - id: "or-4264"
+    target: "ପାପଡ଼"
+    reading: "pāpaṛa"
+    ipa: "papɔɽɔ"
+    phonetic: "[papɔɽɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ପାପଡ଼ ଖାଏ।"
+        reading: "mũ pāpaṛa khāe."
+        ipa: "mũ papɔɽɔ kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ପାପଡ଼ ଗରମ ଅଛି।"
+        reading: "pāpaṛa garama achi."
+        ipa: "papɔɽɔ ɡɔɾɔmɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4265"
+    target: "ସିଙ୍ଗଡ଼ା"
+    reading: "siṅgaṛā"
+    ipa: "siŋɡɔɽa"
+    phonetic: "[siŋɡɔɽa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସିଙ୍ଗଡ଼ା କିଣେ।"
+        reading: "mũ siṅgaṛā kiṇe."
+        ipa: "mũ siŋɡɔɽa kiɳe"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "କିଣେ", ref: "or-1602" }
+      - target: "ସିଙ୍ଗଡ଼ା ଗରମ।"
+        reading: "siṅgaṛā garama."
+        ipa: "siŋɡɔɽa ɡɔɾɔmɔ"
+        bases:
+          - { word: "ଗରମ", ref: "or-1311" }
+  - id: "or-4266"
+    target: "ଜଳଖିଆ"
+    reading: "jaḷakhiā"
+    ipa: "d͡ʒɔɭɔkʰia"
+    phonetic: "[d͡ʒɔɭɔkʰia]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ସକାଳେ ଜଳଖିଆ ଖାଏ।"
+        reading: "mũ sakāḷe jaḷakhiā khāe."
+        ipa: "mũ sɔkaɭe d͡ʒɔɭɔkʰia kʰae"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ସକାଳେ", ref: "or-1402" }
+          - { word: "ଖାଏ", ref: "or-1000" }
+      - target: "ଜଳଖିଆ ଭଲ।"
+        reading: "jaḷakhiā bhala."
+        ipa: "d͡ʒɔɭɔkʰia bʱɔlɔ"
+        bases:
+          - { word: "ଭଲ", ref: "or-0006" }
+  - id: "or-4267"
+    target: "ଖାଦ୍ୟ"
+    reading: "khādya"
+    ipa: "kʰad̪jɔ"
+    phonetic: "[kʰad̪jɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହା ଭଲ ଖାଦ୍ୟ।"
+        reading: "ehā bhala khādya."
+        ipa: "eɦa bʱɔlɔ kʰad̪jɔ"
+        bases:
+          - { word: "ଏହା", ref: "or-0456" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ଘରେ ଖାଦ୍ୟ ଅଛି।"
+        reading: "ghare khādya achi."
+        ipa: "ɡʱɔɾe kʰad̪jɔ ɔt͡ʃʰi"
+        bases:
+          - { word: "ଘରେ", ref: "or-0009" }
+          - { word: "ଅଛି", base: "ଅଛ", reading: "acha" }
+  - id: "or-4268"
+    target: "ସ୍ୱାଦ"
+    reading: "swāda"
+    ipa: "swad̪ɔ"
+    phonetic: "[swad̪ɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଏହାର ସ୍ୱାଦ ଭଲ।"
+        reading: "ehāra swāda bhala."
+        ipa: "eɦaɾɔ swad̪ɔ bʱɔlɔ"
+        bases:
+          - { word: "ଏହାର", ref: "or-0456" }
+          - { word: "ଭଲ", ref: "or-0006" }
+      - target: "ସ୍ୱାଦ ମିଠା।"
+        reading: "swāda miṭhā."
+        ipa: "swad̪ɔ miʈʰa"
+        bases:
+          - { word: "ମିଠା", ref: "or-1313" }
+  - id: "or-4269"
+    target: "ଭୋକ"
+    reading: "bhoka"
+    ipa: "bʱokɔ"
+    phonetic: "[bʱokɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଭୋକ ଲାଗୁଛି।"
+        reading: "mote bhoka lāguchi."
+        ipa: "mot̪e bʱokɔ laɡut͡ʃʰi"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଲାଗୁଛି", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ମୋ ଭାଇକୁ ଭୋକ ଲାଗୁଛି।"
+        reading: "mo bhāiku bhoka lāguchi."
+        ipa: "mo bʱaiku bʱokɔ laɡut͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭାଇକୁ", ref: "or-0503" }
+          - { word: "ଲାଗୁଛି", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4270"
+    target: "ଶୋଷ"
+    reading: "śoṣa"
+    ipa: "sosɔ"
+    phonetic: "[sosɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୋତେ ଶୋଷ ଲାଗୁଛି।"
+        reading: "mote śoṣa lāguchi."
+        ipa: "mot̪e sosɔ laɡut͡ʃʰi"
+        bases:
+          - { word: "ମୋତେ", ref: "or-0461" }
+          - { word: "ଲାଗୁଛି", base: "ଲାଗିବା", reading: "lāgibā" }
+      - target: "ମୋ ଭଉଣୀକୁ ଶୋଷ ଲାଗୁଛି।"
+        reading: "mo bhauṇīku śoṣa lāguchi."
+        ipa: "mo bʱɔuɳiku sosɔ laɡut͡ʃʰi"
+        bases:
+          - { word: "ମୋ", ref: "or-0459" }
+          - { word: "ଭଉଣୀକୁ", ref: "or-0504" }
+          - { word: "ଲାଗୁଛି", base: "ଲାଗିବା", reading: "lāgibā" }
+  - id: "or-4271"
+    target: "ଚା"
+    reading: "cā"
+    ipa: "t͡ʃa"
+    phonetic: "[t͡ʃa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ମୁଁ ଚା ପିଏ।"
+        reading: "mũ cā pie."
+        ipa: "mũ t͡ʃa pie"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିଏ", ref: "or-1001" }
+      - target: "ଆଉ ଚା ଦିଅନ୍ତୁ।"
+        reading: "āu cā diantu."
+        ipa: "au t͡ʃa d̪iɔn̪t̪u"
+        bases:
+          - { word: "ଆଉ", ref: "or-1110" }
+          - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-4272"
+    target: "ରସ"
+    reading: "rasa"
+    ipa: "ɾɔsɔ"
+    phonetic: "[ɾɔsɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଆମ୍ବ ରସ ମିଠା।"
+        reading: "āmba rasa miṭhā."
+        ipa: "ambɔ ɾɔsɔ miʈʰa"
+        bases:
+          - { word: "ଆମ୍ବ", ref: "or-4246" }
+          - { word: "ମିଠା", ref: "or-1313" }
+      - target: "ମୁଁ ରସ ପିଏ।"
+        reading: "mũ rasa pie."
+        ipa: "mũ ɾɔsɔ pie"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିଏ", ref: "or-1001" }
+  - id: "or-4273"
+    target: "ଜଳ"
+    reading: "jaḷa"
+    ipa: "d͡ʒɔɭɔ"
+    phonetic: "[d͡ʒɔɭɔ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ଜଳ ଥଣ୍ଡା।"
+        reading: "jaḷa thaṇḍā."
+        ipa: "d͡ʒɔɭɔ t̪ʰɔɳɖa"
+        bases:
+          - { word: "ଥଣ୍ଡା", ref: "or-1312" }
+      - target: "ମୁଁ ଜଳ ପିଏ।"
+        reading: "mũ jaḷa pie."
+        ipa: "mũ d͡ʒɔɭɔ pie"
+        bases:
+          - { word: "ମୁଁ", ref: "or-0003" }
+          - { word: "ପିଏ", ref: "or-1001" }
