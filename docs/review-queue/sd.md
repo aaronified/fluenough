@@ -171,3 +171,31 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 453, gloss 'to touch' | deck builder, wave 2b | 2026-12-06 |
 | skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 949, gloss 'to hit' | deck builder, wave 2b | 2026-12-06 |
 | skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 17, gloss 'to throw' | deck builder, wave 2b | 2026-12-06 |
+| sd-2036 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2037 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2038 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2039 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2040 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2041 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2042 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2043 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2044 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2045 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2046 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2047 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2048 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2049 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2050 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2051 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2052 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2053 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2054 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2055 | adverbs | example | no example sentence: a adverb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| unit-level | adverbs | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | adverbs | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | adverbs | count | planned at 54 words in decks/sd/sd-path.yaml; 20 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | adverbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 14, gloss 'nowadays' | deck builder, wave 2b | 2026-12-06 |
+| skipped | adverbs | word | skipped: postposition 'with' (pack tag adv): postpositions are taught in the grammar unit, not here; pack entry 603, gloss 'with' | deck builder, wave 2b | 2026-12-06 |
+| skipped | adverbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 660, gloss 'early' | deck builder, wave 2b | 2026-12-06 |
+| skipped | adverbs | word | skipped: pack tag adv with gloss 'in' and a note saying so: it works as a postposition; architect to decide; pack entry 1020, gloss 'in' | deck builder, wave 2b | 2026-12-06 |
+| skipped | adverbs | word | skipped: pack part of speech is noun with gloss 'absolutely': not an adverb by the pack's own tag; architect to decide; pack entry 143, gloss 'absolutely' | deck builder, wave 2b | 2026-12-06 |
