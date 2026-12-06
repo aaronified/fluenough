@@ -1,0 +1,203 @@
+# Punjabi batch 5B1 (unit 12, verbs). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6016"
+    target: "ਮੈਂ ਪਾਣੀ ਪੀਂਦੀ ਹਾਂ।"
+    reading: "maiṁ pāṇī pīṁdī hāṁ."
+    ipa: "mɛ̃ː paːɳiː piːnd̪iː ɦãː"
+    phonetic: "[mɛ̃ː päːɳiː piːn̪d̪iː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਂਦੀ", ref: "pa-1020" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6017"
+    target: "ਬੱਚੇ ਖਾਂਦੇ ਹਨ ਅਤੇ ਦੁੱਧ ਪੀਂਦੇ ਹਨ।"
+    reading: "bacce khāṁde han ate duddh pīṁde han."
+    ipa: "bətʃːeː kʰaːnd̪eː ɦən ət̪eː d̪ʊ˥d̪ː piːnd̪eː ɦən"
+    phonetic: "[bətʃːeː kʰäːn̪d̪eː ɦən ət̪eː d̪ʊ˥d̪ː piːn̪d̪eː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-plural", "pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਖਾਂਦੇ", ref: "pa-1019" }, { word: "ਹਨ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪੀਂਦੇ", ref: "pa-1020" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6018"
+    target: "ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ ਅਤੇ ਕੀ ਚਾਹੁੰਦੇ ਹੋ?"
+    reading: "tusīṁ kī karde ho ate kī cāhunde ho?"
+    ipa: "t̪ʊsĩː kiː kəɾd̪eː ɦoː ət̪eː kiː tʃaːɦʊnd̪eː ɦoː"
+    phonetic: "[t̪ʊsĩː kiː kəɾd̪eː ɦoː ət̪eː kiː tʃäːɦʊn̪d̪eː ɦoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-second"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰਦੇ", ref: "pa-1015" }, { word: "ਹੋ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਚਾਹੁੰਦੇ", ref: "pa-1030" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-6019"
+    target: "ਮੁੰਡਾ ਘਰ ਜਾਂਦਾ ਹੈ ਅਤੇ ਕੁੜੀ ਘਰ ਆਉਂਦੀ ਹੈ।"
+    reading: "muṇḍā ghar jāṁdā hai ate kuṛī ghar āuṁdī hai."
+    ipa: "mʊɳɖaː kə˥˩ɾ dʒaːnd̪aː ɦɛː ət̪eː kʊɽiː kə˥˩ɾ aːʊnd̪iː ɦɛː"
+    phonetic: "[mʊɳɖäː kə˥˩ɾ dʒäːn̪d̪äː ɦɛː ət̪eː kʊɽiː kə˥˩ɾ äːʊn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਆਉਂਦੀ", ref: "pa-1018" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6020"
+    target: "ਕੁੜੀ ਗਾਉਂਦੀ ਹੈ, ਨੱਚਦੀ ਹੈ ਅਤੇ ਹੱਸਦੀ ਹੈ।"
+    reading: "kuṛī gāuṁdī hai, naccdī hai ate hassdī hai."
+    ipa: "kʊɽiː ɡaːʊnd̪iː ɦɛː nətʃːd̪iː ɦɛː ət̪eː ɦəsːd̪iː ɦɛː"
+    phonetic: "[kʊɽiː ɡäːʊn̪d̪iː ɦɛː nətʃːd̪iː ɦɛː ət̪eː ɦəsːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਗਾਉਂਦੀ", ref: "pa-1042" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਨੱਚਦੀ", ref: "pa-1043" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੱਸਦੀ", ref: "pa-1040" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6021"
+    target: "ਮੈਂ ਪੰਜਾਬੀ ਸਿੱਖਦਾ, ਲਿਖਦਾ ਅਤੇ ਪੜ੍ਹਦਾ ਹਾਂ।"
+    reading: "maiṁ pañjābī sikkhdā, likhdā ate paṛhdā hāṁ."
+    ipa: "mɛ̃ː pəɲdʒaːbiː sɪkʰːd̪aː lɪkʰd̪aː ət̪eː pə˥ɽd̪aː ɦãː"
+    phonetic: "[mɛ̃ː pəɲdʒäːbiː sɪkʰːd̪äː lɪkʰd̪äː ət̪eː pə˥ɽd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਿੱਖਦਾ", ref: "pa-1037" }, { word: "ਲਿਖਦਾ", ref: "pa-1036" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪੜ੍ਹਦਾ", ref: "pa-0060" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6022"
+    target: "ਮੈਂ ਦੋਸਤ ਨੂੰ ਮਿਲਦਾ ਹਾਂ।"
+    reading: "maiṁ dost nūṁ mildā hāṁ."
+    ipa: "mɛ̃ː d̪oːst̪ nũː mɪld̪aː ɦãː"
+    phonetic: "[mɛ̃ː d̪oːst̪ nũː mɪld̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਮਿਲਦਾ", ref: "pa-1038" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6023"
+    target: "ਆਓ, ਬੈਠੋ!"
+    reading: "āo, baiṭho!"
+    ipa: "aːoː bɛːʈʰoː"
+    phonetic: "[äːoː bɛːʈʰoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੈਠੋ", ref: "pa-1032" }]
+  - id: "pa-6024"
+    target: "ਉੱਠੋ, ਚੱਲੋ!"
+    reading: "uṭṭho, callo!"
+    ipa: "ʊʈʰːoː tʃəlːoː"
+    phonetic: "[ʊʈʰːoː tʃəlːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਠੋ", ref: "pa-1033" }, { word: "ਚੱਲੋ", ref: "pa-1035" }]
+  - id: "pa-6025"
+    target: "ਮੈਨੂੰ ਪਾਣੀ ਦਿਓ।"
+    reading: "mainūṁ pāṇī dio."
+    ipa: "mɛːnũː paːɳiː d̪ɪoː"
+    phonetic: "[mɛːnũː päːɳiː d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿਓ", ref: "pa-1021" }]
+  - id: "pa-6026"
+    target: "ਤੁਹਾਡਾ ਭਰਾ ਕਿੱਥੇ ਰਹਿੰਦਾ ਹੈ?"
+    reading: "tuhāḍā bharā kitthe rahindā hai?"
+    ipa: "t̪ʊaː˥˩ɖaː pə˥˩ɾaː kɪt̪ʰːeː ɾɛː˥nd̪aː ɦɛː"
+    phonetic: "[t̪ʊäː˥˩ɖäː pə˥˩ɾäː kɪt̪ʰːeː ɾɛː˥n̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6027"
+    target: "ਕੀ ਉਹ ਪੰਜਾਬੀ ਬੋਲਦੀ ਹੈ?"
+    reading: "kī uh pañjābī boldī hai?"
+    ipa: "kiː oː˥ pəɲdʒaːbiː boːld̪iː ɦɛː"
+    phonetic: "[kiː oː˥ pəɲdʒäːbiː boːld̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੋਲਦੀ", ref: "pa-1025" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6028"
+    target: "ਮੈਂ ਤੁਹਾਡੀ ਗੱਲ ਸੁਣਦੀ ਹਾਂ ਅਤੇ ਸਮਝਦੀ ਹਾਂ।"
+    reading: "maiṁ tuhāḍī gall suṇdī hāṁ ate samjhdī hāṁ."
+    ipa: "mɛ̃ː t̪ʊaː˥˩ɖiː ɡəlː sʊɳd̪iː ɦãː ət̪eː sə˥mdʒd̪iː ɦãː"
+    phonetic: "[mɛ̃ː t̪ʊäː˥˩ɖiː ɡəlː sʊɳd̪iː ɦä̃ː ət̪eː sə˥mdʒd̪iː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਡੀ", ref: "pa-0088" }, { word: "ਸੁਣਦੀ", ref: "pa-1024" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਸਮਝਦੀ", ref: "pa-1029" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6029"
+    target: "ਮੈਂ ਉਹਨੂੰ ਜਾਣਦਾ ਹਾਂ।"
+    reading: "maiṁ uhnūṁ jāṇdā hāṁ."
+    ipa: "mɛ̃ː oː˥nũː dʒaːɳd̪aː ɦãː"
+    phonetic: "[mɛ̃ː oː˥nũː dʒäːɳd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਹਨੂੰ", ref: "pa-0094" }, { word: "ਜਾਣਦਾ", ref: "pa-1028" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6030"
+    target: "ਉਹ ਕੀ ਕਹਿੰਦਾ ਹੈ ਅਤੇ ਤੁਸੀਂ ਕੀ ਸੋਚਦੇ ਹੋ?"
+    reading: "uh kī kahindā hai ate tusīṁ kī socde ho?"
+    ipa: "oː˥ kiː kɛː˥nd̪aː ɦɛː ət̪eː t̪ʊsĩː kiː soːtʃd̪eː ɦoː"
+    phonetic: "[oː˥ kiː kɛː˥n̪d̪äː ɦɛː ət̪eː t̪ʊsĩː kiː soːtʃd̪eː ɦoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third", "pa-rule-present-second"]
+    bases: [{ word: "ਕਹਿੰਦਾ", ref: "pa-1026" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਸੋਚਦੇ", ref: "pa-1044" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-6031"
+    target: "ਤੁਸੀਂ ਕੀ ਦੇਖਦੇ ਹੋ?"
+    reading: "tusīṁ kī dekhde ho?"
+    ipa: "t̪ʊsĩː kiː d̪eːkʰd̪eː ɦoː"
+    phonetic: "[t̪ʊsĩː kiː d̪eːkʰd̪eː ɦoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-second"]
+    bases: [{ word: "ਦੇਖਦੇ", ref: "pa-1023" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-6032"
+    target: "ਮੈਂ ਦੁੱਧ ਲੈਂਦਾ ਹਾਂ ਅਤੇ ਘਰ ਰੱਖਦਾ ਹਾਂ।"
+    reading: "maiṁ duddh laiṁdā hāṁ ate ghar rakkhdā hāṁ."
+    ipa: "mɛ̃ː d̪ʊ˥d̪ː lɛːnd̪aː ɦãː ət̪eː kə˥˩ɾ ɾəkʰːd̪aː ɦãː"
+    phonetic: "[mɛ̃ː d̪ʊ˥d̪ː lɛːn̪d̪äː ɦä̃ː ət̪eː kə˥˩ɾ ɾəkʰːd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਲੈਂਦਾ", ref: "pa-1022" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਰੱਖਦਾ", ref: "pa-1039" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6033"
+    target: "ਮੈਂ ਪੁੱਛਦਾ ਹਾਂ ਅਤੇ ਉਹ ਦੱਸਦਾ ਹੈ।"
+    reading: "maiṁ pucchdā hāṁ ate uh dassdā hai."
+    ipa: "mɛ̃ː pʊtʃʰːd̪aː ɦãː ət̪eː oː˥ d̪əsːd̪aː ɦɛː"
+    phonetic: "[mɛ̃ː pʊtʃʰːd̪äː ɦä̃ː ət̪eː oː˥ d̪əsːd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-present-third"]
+    bases: [{ word: "ਪੁੱਛਦਾ", ref: "pa-1027" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਦੱਸਦਾ", ref: "pa-1046" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6034"
+    target: "ਮੁੰਡਾ ਦੌੜਦਾ ਹੈ ਅਤੇ ਕੁੜੀ ਭੱਜਦੀ ਹੈ।"
+    reading: "muṇḍā dauṛdā hai ate kuṛī bhajjdī hai."
+    ipa: "mʊɳɖaː d̪ɔːɽd̪aː ɦɛː ət̪eː kʊɽiː pə˥˩dʒːd̪iː ɦɛː"
+    phonetic: "[mʊɳɖäː d̪ɔːɽd̪äː ɦɛː ət̪eː kʊɽiː pə˥˩dʒːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੌੜਦਾ", ref: "pa-1047" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਭੱਜਦੀ", ref: "pa-0054" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6035"
+    target: "ਬੱਚਾ ਰੋਂਦਾ ਹੈ ਅਤੇ ਸੌਂਦਾ ਹੈ।"
+    reading: "baccā roṁdā hai ate sauṁdā hai."
+    ipa: "bətʃːaː ɾoːnd̪aː ɦɛː ət̪eː sɔːnd̪aː ɦɛː"
+    phonetic: "[bətʃːäː ɾoːn̪d̪äː ɦɛː ət̪eː sɔːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਰੋਂਦਾ", ref: "pa-1041" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਸੌਂਦਾ", ref: "pa-1034" }, { word: "ਹੈ", ref: "pa-1016" }]

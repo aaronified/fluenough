@@ -1,0 +1,151 @@
+# Punjabi batch 5B1 (unit 11, about-me). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-about-me-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6000"
+    target: "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ।"
+    reading: "merā nām simran hai."
+    ipa: "meːɾaː naːm sɪmɾən ɦɛː"
+    phonetic: "[meːɾäː näːm sɪmɾən ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਿਮਰਨ", base: "ਸਿਮਰਨ", reading: "simran" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6001"
+    target: "ਤੇਰਾ ਨਾਮ ਕੀ ਹੈ?"
+    reading: "terā nām kī hai?"
+    ipa: "t̪eːɾaː naːm kiː ɦɛː"
+    phonetic: "[t̪eːɾäː näːm kiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6002"
+    target: "ਮੇਰੀ ਉਮਰ ਅਠਾਰਾਂ ਸਾਲ ਹੈ।"
+    reading: "merī umar aṭhārāṁ sāl hai."
+    ipa: "meːɾiː ʊməɾ əʈʰaːɾãː saːl ɦɛː"
+    phonetic: "[meːɾiː ʊməɾ əʈʰäːɾä̃ː säːl ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6003"
+    target: "ਮੇਰਾ ਦੇਸ਼ ਭਾਰਤ ਹੈ।"
+    reading: "merā deś bhārat hai."
+    ipa: "meːɾaː d̪eːʃ paː˥˩ɾət̪ ɦɛː"
+    phonetic: "[meːɾäː d̪eːʃ päː˥˩ɾət̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6004"
+    target: "ਮੇਰਾ ਪਿੰਡ ਪੰਜਾਬ ਵਿੱਚ ਹੈ।"
+    reading: "merā piṇḍ pañjāb vicc hai."
+    ipa: "meːɾaː pɪɳɖ pəɲdʒaːb ʋɪtʃː ɦɛː"
+    phonetic: "[meːɾäː pɪɳɖ pəɲdʒäːb ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6005"
+    target: "ਮੈਂ ਸ਼ਹਿਰ ਦਾ ਹਾਂ।"
+    reading: "maiṁ śahir dā hāṁ."
+    ipa: "mɛ̃ː ʃɛː˥ɾ d̪aː ɦãː"
+    phonetic: "[mɛ̃ː ʃɛː˥ɾ d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6006"
+    target: "ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?"
+    reading: "tuhāḍī bhāśā kihṛī hai?"
+    ipa: "t̪ʊaː˥˩ɖiː paː˥˩ʃaː keː˥ɽiː ɦɛː"
+    phonetic: "[t̪ʊäː˥˩ɖiː päː˥˩ʃäː keː˥ɽiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਡੀ", ref: "pa-0088" }, { word: "ਕਿਹੜੀ", ref: "pa-0074" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6007"
+    target: "ਮੇਰੀ ਭਾਸ਼ਾ ਪੰਜਾਬੀ ਹੈ।"
+    reading: "merī bhāśā pañjābī hai."
+    ipa: "meːɾiː paː˥˩ʃaː pəɲdʒaːbiː ɦɛː"
+    phonetic: "[meːɾiː päː˥˩ʃäː pəɲdʒäːbiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6008"
+    target: "ਮੈਨੂੰ ਅੰਗਰੇਜ਼ੀ ਆਉਂਦੀ ਹੈ।"
+    reading: "mainūṁ aṅgrezī āuṁdī hai."
+    ipa: "mɛːnũː əŋɡɾeːziː aːʊnd̪iː ɦɛː"
+    phonetic: "[mɛːnũː əŋɡɾeːziː äːʊn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆਉਂਦੀ", ref: "pa-1018" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6009"
+    target: "ਇਹ ਮੁੰਡਾ ਵਿਦਿਆਰਥੀ ਹੈ।"
+    reading: "ih muṇḍā vidiārthī hai."
+    ipa: "eː˥ mʊɳɖaː ʋɪd̪ɪaːɾt̪ʰiː ɦɛː"
+    phonetic: "[eː˥ mʊɳɖäː ʋɪd̪ɪäːɾt̪ʰiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6010"
+    target: "ਉਹ ਮੇਰਾ ਅਧਿਆਪਕ ਹੈ।"
+    reading: "uh merā adhiāpak hai."
+    ipa: "oː˥ meːɾaː ə˥d̪ɪaːpək ɦɛː"
+    phonetic: "[oː˥ meːɾäː ə˥d̪ɪäːpək ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6011"
+    target: "ਇਹ ਔਰਤ ਮੇਰੀ ਮਾਂ ਹੈ।"
+    reading: "ih aurat merī māṁ hai."
+    ipa: "eː˥ ɔːɾət̪ meːɾiː mãː ɦɛː"
+    phonetic: "[eː˥ ɔːɾət̪ meːɾiː mä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6012"
+    target: "ਇਹ ਮਰਦ ਮੇਰਾ ਭਰਾ ਹੈ।"
+    reading: "ih marad merā bharā hai."
+    ipa: "eː˥ məɾəd̪ meːɾaː pə˥˩ɾaː ɦɛː"
+    phonetic: "[eː˥ məɾəd̪ meːɾäː pə˥˩ɾäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6013"
+    target: "ਉਹ ਕੁੜੀ ਕੌਣ ਹੈ?"
+    reading: "uh kuṛī kauṇ hai?"
+    ipa: "oː˥ kʊɽiː kɔːɳ ɦɛː"
+    phonetic: "[oː˥ kʊɽiː kɔːɳ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6014"
+    target: "ਤੁਹਾਡਾ ਪਤਾ ਕੀ ਹੈ?"
+    reading: "tuhāḍā patā kī hai?"
+    ipa: "t̪ʊaː˥˩ɖaː pət̪aː kiː ɦɛː"
+    phonetic: "[t̪ʊäː˥˩ɖäː pət̪äː kiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6015"
+    target: "ਮੇਰੇ ਪਿੰਡ ਵਿੱਚ ਪੰਜ ਅਧਿਆਪਕ ਹਨ।"
+    reading: "mere piṇḍ vicc pañj adhiāpak han."
+    ipa: "meːɾeː pɪɳɖ ʋɪtʃː pəɲdʒ ə˥d̪ɪaːpək ɦən"
+    phonetic: "[meːɾeː pɪɳɖ ʋɪtʃː pəɲdʒ ə˥d̪ɪäːpək ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]

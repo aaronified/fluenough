@@ -1,0 +1,149 @@
+# Punjabi batch 5B1 (unit 14, quantities). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-quantities-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6058"
+    target: "ਮੈਨੂੰ ਥੋੜ੍ਹਾ ਦੁੱਧ ਦਿਓ।"
+    reading: "mainūṁ thoṛhā duddh dio."
+    ipa: "mɛːnũː t̪ʰoː˥ɽaː d̪ʊ˥d̪ː d̪ɪoː"
+    phonetic: "[mɛːnũː t̪ʰoː˥ɽäː d̪ʊ˥d̪ː d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿਓ", ref: "pa-1021" }]
+  - id: "pa-6059"
+    target: "ਮੈਂ ਥੋੜ੍ਹੀ ਚਾਹ ਪੀਂਦੀ ਹਾਂ।"
+    reading: "maiṁ thoṛhī cāh pīṁdī hāṁ."
+    ipa: "mɛ̃ː t̪ʰoː˥ɽiː tʃaː˥ piːnd̪iː ɦãː"
+    phonetic: "[mɛ̃ː t̪ʰoː˥ɽiː tʃäː˥ piːn̪d̪iː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਥੋੜ੍ਹੀ", ref: "pa-1088" }, { word: "ਪੀਂਦੀ", ref: "pa-1020" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6060"
+    target: "ਘਰ ਵਿੱਚ ਕੁਝ ਪਾਣੀ ਹੈ।"
+    reading: "ghar vicc kujh pāṇī hai."
+    ipa: "kə˥˩ɾ ʋɪtʃː kʊ˥dʒ paːɳiː ɦɛː"
+    phonetic: "[kə˥˩ɾ ʋɪtʃː kʊ˥dʒ päːɳiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6061"
+    target: "ਕਈ ਬੱਚੇ ਘਰ ਵਿੱਚ ਹਨ।"
+    reading: "kaī bacce ghar vicc han."
+    ipa: "kəiː bətʃːeː kə˥˩ɾ ʋɪtʃː ɦən"
+    phonetic: "[kəiː bətʃːeː kə˥˩ɾ ʋɪtʃː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6062"
+    target: "ਸਭ ਬੱਚੇ ਇੱਥੇ ਹਨ।"
+    reading: "sabh bacce itthe han."
+    ipa: "sə˥b bətʃːeː ɪt̪ʰːeː ɦən"
+    phonetic: "[sə˥b bətʃːeː ɪt̪ʰːeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6063"
+    target: "ਮੈਂ ਪੂਰਾ ਦਿਨ ਘਰ ਹਾਂ।"
+    reading: "maiṁ pūrā din ghar hāṁ."
+    ipa: "mɛ̃ː puːɾaː d̪ɪn kə˥˩ɾ ɦãː"
+    phonetic: "[mɛ̃ː puːɾäː d̪ɪn kə˥˩ɾ ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6064"
+    target: "ਇਹ ਘਰ ਖ਼ਾਲੀ ਹੈ।"
+    reading: "ih ghar k͟hālī hai."
+    ipa: "eː˥ kə˥˩ɾ xaːliː ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɾ xäːliː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6065"
+    target: "ਮੈਂ ਜ਼ਿਆਦਾ ਪਾਣੀ ਅਤੇ ਘੱਟ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।"
+    reading: "maiṁ ziādā pāṇī ate ghaṭṭ cāh pīṁdā hāṁ."
+    ipa: "mɛ̃ː zɪaːd̪aː paːɳiː ət̪eː kə˥˩ʈː tʃaː˥ piːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː zɪäːd̪äː päːɳiː ət̪eː kə˥˩ʈː tʃäː˥ piːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪੀਂਦਾ", ref: "pa-1020" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6066"
+    target: "ਹਜ਼ਾਰ, ਲੱਖ ਅਤੇ ਕਰੋੜ ਵੱਡੀਆਂ ਗਿਣਤੀਆਂ ਹਨ।"
+    reading: "hazār, lakkh ate karoṛ vaḍḍīāṁ giṇtīāṁ han."
+    ipa: "ɦəzaːɾ ləkʰː ət̪eː kəɾoːɽ ʋəɖːiːãː ɡɪɳt̪iːãː ɦən"
+    phonetic: "[ɦəzäːɾ ləkʰː ət̪eː kəɾoːɽ ʋəɖːiːä̃ː ɡɪɳt̪iːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਵੱਡੀਆਂ", ref: "pa-0008" }, { word: "ਗਿਣਤੀਆਂ", ref: "pa-1099" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6067"
+    target: "ਮੇਰੇ ਦੋਵੇਂ ਹੱਥ ਖ਼ਾਲੀ ਹਨ।"
+    reading: "mere doveṁ hatth k͟hālī han."
+    ipa: "meːɾeː d̪oːʋẽː ɦət̪ʰː xaːliː ɦən"
+    phonetic: "[meːɾeː d̪oːʋẽː ɦət̪ʰː xäːliː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6068"
+    target: "ਹਰੇਕ ਬੱਚਾ ਦੁੱਧ ਪੀਂਦਾ ਹੈ।"
+    reading: "harek baccā duddh pīṁdā hai."
+    ipa: "ɦəɾeːk bətʃːaː d̪ʊ˥d̪ː piːnd̪aː ɦɛː"
+    phonetic: "[ɦəɾeːk bətʃːäː d̪ʊ˥d̪ː piːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਂਦਾ", ref: "pa-1020" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6069"
+    target: "ਕੁੱਲ ਪੰਜ ਬੱਚੇ ਹਨ।"
+    reading: "kull pañj bacce han."
+    ipa: "kʊlː pəɲdʒ bətʃːeː ɦən"
+    phonetic: "[kʊlː pəɲdʒ bətʃːeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6070"
+    target: "ਮੇਰਾ ਬੱਚਾ ਢਾਈ ਸਾਲ ਦਾ ਹੈ।"
+    reading: "merā baccā ḍhāī sāl dā hai."
+    ipa: "meːɾaː bətʃːaː ʈaː˥˩iː saːl d̪aː ɦɛː"
+    phonetic: "[meːɾäː bətʃːäː ʈäː˥˩iː säːl d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6071"
+    target: "ਜਿੰਨਾ ਚਾਹੋ, ਪਾਣੀ ਪੀਓ।"
+    reading: "jinnā cāho, pāṇī pīo."
+    ipa: "dʒɪnːaː tʃaːɦoː paːɳiː piːoː"
+    phonetic: "[dʒɪnːäː tʃäːɦoː päːɳiː piːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚਾਹੋ", ref: "pa-1030" }, { word: "ਪੀਓ", ref: "pa-1020" }]
+  - id: "pa-6072"
+    target: "ਇਹ ਜੋੜਾ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+    reading: "ih joṛā piṇḍ vicc rahindā hai."
+    ipa: "eː˥ dʒoːɽaː pɪɳɖ ʋɪtʃː ɾɛː˥nd̪aː ɦɛː"
+    phonetic: "[eː˥ dʒoːɽäː pɪɳɖ ʋɪtʃː ɾɛː˥n̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]

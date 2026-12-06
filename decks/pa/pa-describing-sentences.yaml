@@ -1,0 +1,149 @@
+# Punjabi batch 5B1 (unit 15, describing). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-describing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6073"
+    target: "ਇਹ ਘਰ ਨਵਾਂ ਹੈ, ਉਹ ਘਰ ਪੁਰਾਣਾ ਹੈ।"
+    reading: "ih ghar navāṁ hai, uh ghar purāṇā hai."
+    ipa: "eː˥ kə˥˩ɾ nəʋãː ɦɛː oː˥ kə˥˩ɾ pʊɾaːɳaː ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɾ nəʋä̃ː ɦɛː oː˥ kə˥˩ɾ pʊɾäːɳäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6074"
+    target: "ਮੇਰਾ ਭਰਾ ਲੰਮਾ ਹੈ, ਪਰ ਮੋਟਾ ਨਹੀਂ ਹੈ।"
+    reading: "merā bharā lammā hai, par moṭā nahīṁ hai."
+    ipa: "meːɾaː pə˥˩ɾaː ləmːaː ɦɛː pəɾ moːʈaː nəɦĩː ɦɛː"
+    phonetic: "[meːɾäː pə˥˩ɾäː ləmːäː ɦɛː pəɾ moːʈäː nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6075"
+    target: "ਮੇਰੀ ਭੈਣ ਪਤਲੀ ਅਤੇ ਸੋਹਣੀ ਹੈ।"
+    reading: "merī bhaiṇ patlī ate sohṇī hai."
+    ipa: "meːɾiː pɛː˥˩ɳ pət̪liː ət̪eː soː˥ɳiː ɦɛː"
+    phonetic: "[meːɾiː pɛː˥˩ɳ pət̪liː ət̪eː soː˥ɳiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪਤਲੀ", ref: "pa-1109" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਸੋਹਣੀ", ref: "pa-1114" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6076"
+    target: "ਮੇਰਾ ਦਾਦਾ ਬੁੱਢਾ ਹੈ, ਪਰ ਕਮਜ਼ੋਰ ਨਹੀਂ, ਮਜ਼ਬੂਤ ਹੈ।"
+    reading: "merā dādā buḍḍhā hai, par kamzor nahīṁ, mazbūt hai."
+    ipa: "meːɾaː d̪aːd̪aː bʊ˥ɖːaː ɦɛː pəɾ kəmzoːɾ nəɦĩː məzbuːt̪ ɦɛː"
+    phonetic: "[meːɾäː d̪äːd̪äː bʊ˥ɖːäː ɦɛː pəɾ kəmzoːɾ nəɦĩː məzbuːt̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6077"
+    target: "ਇਹ ਚਾਹ ਬਹੁਤ ਗਰਮ ਹੈ ਅਤੇ ਦੁੱਧ ਠੰਡਾ ਹੈ।"
+    reading: "ih cāh bahut garam hai ate duddh ṭhaṇḍā hai."
+    ipa: "eː˥ tʃaː˥ bɔː˥t̪ ɡəɾəm ɦɛː ət̪eː d̪ʊ˥d̪ː ʈʰəɳɖaː ɦɛː"
+    phonetic: "[eː˥ tʃäː˥ bɔː˥t̪ ɡəɾəm ɦɛː ət̪eː d̪ʊ˥d̪ː ʈʰəɳɖäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6078"
+    target: "ਇਹ ਪਾਣੀ ਸਾਫ਼ ਹੈ, ਉਹ ਪਾਣੀ ਗੰਦਾ ਹੈ।"
+    reading: "ih pāṇī sāf hai, uh pāṇī gandā hai."
+    ipa: "eː˥ paːɳiː saːf ɦɛː oː˥ paːɳiː ɡənd̪aː ɦɛː"
+    phonetic: "[eː˥ päːɳiː säːf ɦɛː oː˥ päːɳiː ɡən̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6079"
+    target: "ਇਹ ਘਰ ਮਹਿੰਗਾ ਹੈ, ਪਰ ਉਹ ਘਰ ਸਸਤਾ ਹੈ।"
+    reading: "ih ghar mahiṅgā hai, par uh ghar sastā hai."
+    ipa: "eː˥ kə˥˩ɾ mɛː˥ŋɡaː ɦɛː pəɾ oː˥ kə˥˩ɾ səst̪aː ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɾ mɛː˥ŋɡäː ɦɛː pəɾ oː˥ kə˥˩ɾ səst̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6080"
+    target: "ਪੰਜਾਬੀ ਔਖੀ ਹੈ ਜਾਂ ਆਸਾਨ?"
+    reading: "pañjābī aukhī hai jāṁ āsān?"
+    ipa: "pəɲdʒaːbiː ɔːkʰiː ɦɛː dʒãː aːsaːn"
+    phonetic: "[pəɲdʒäːbiː ɔːkʰiː ɦɛː dʒä̃ː äːsäːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਔਖੀ", ref: "pa-1124" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਜਾਂ", base: "ਜਾਂ", reading: "jāṁ" }]
+  - id: "pa-6081"
+    target: "ਇਹ ਪਤਾ ਸਹੀ ਹੈ, ਉਹ ਪਤਾ ਗ਼ਲਤ ਹੈ।"
+    reading: "ih patā sahī hai, uh patā ġalat hai."
+    ipa: "eː˥ pət̪aː səɦiː ɦɛː oː˥ pət̪aː ɣələt̪ ɦɛː"
+    phonetic: "[eː˥ pət̪äː səɦiː ɦɛː oː˥ pət̪äː ɣələt̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6082"
+    target: "ਮੈਂ ਠੀਕ ਹਾਂ ਅਤੇ ਖ਼ੁਸ਼ ਹਾਂ, ਪਰ ਮੇਰੀ ਮਾਂ ਉਦਾਸ ਹੈ।"
+    reading: "maiṁ ṭhīk hāṁ ate k͟huś hāṁ, par merī māṁ udās hai."
+    ipa: "mɛ̃ː ʈʰiːk ɦãː ət̪eː xʊʃ ɦãː pəɾ meːɾiː mãː ʊd̪aːs ɦɛː"
+    phonetic: "[mɛ̃ː ʈʰiːk ɦä̃ː ət̪eː xʊʃ ɦä̃ː pəɾ meːɾiː mä̃ː ʊd̪äːs ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6083"
+    target: "ਇਹ ਚਾਹ ਮਿੱਠੀ ਹੈ, ਪਰ ਉਹ ਚਾਹ ਕੌੜੀ ਹੈ।"
+    reading: "ih cāh miṭṭhī hai, par uh cāh kauṛī hai."
+    ipa: "eː˥ tʃaː˥ mɪʈʰːiː ɦɛː pəɾ oː˥ tʃaː˥ kɔːɽiː ɦɛː"
+    phonetic: "[eː˥ tʃäː˥ mɪʈʰːiː ɦɛː pəɾ oː˥ tʃäː˥ kɔːɽiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮਿੱਠੀ", ref: "pa-1130" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਕੌੜੀ", ref: "pa-1131" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6084"
+    target: "ਇਹ ਮੱਛੀ ਤਾਜ਼ੀ ਹੈ ਅਤੇ ਬਹੁਤ ਅੱਛੀ ਹੈ।"
+    reading: "ih macchī tāzī hai ate bahut acchī hai."
+    ipa: "eː˥ mətʃʰːiː t̪aːziː ɦɛː ət̪eː bɔː˥t̪ ətʃʰːiː ɦɛː"
+    phonetic: "[eː˥ mətʃʰːiː t̪äːziː ɦɛː ət̪eː bɔː˥t̪ ətʃʰːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    bases: [{ word: "ਤਾਜ਼ੀ", ref: "pa-1133" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਅੱਛੀ", ref: "pa-1142" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6085"
+    target: "ਮੇਰਾ ਹੱਥ ਗਿੱਲਾ ਹੈ ਅਤੇ ਪੱਤਾ ਸੁੱਕਾ ਹੈ।"
+    reading: "merā hatth gillā hai ate pattā sukkā hai."
+    ipa: "meːɾaː ɦət̪ʰː ɡɪlːaː ɦɛː ət̪eː pət̪ːaː sʊkːaː ɦɛː"
+    phonetic: "[meːɾäː ɦət̪ʰː ɡɪlːäː ɦɛː ət̪eː pət̪ːäː sʊkːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6086"
+    target: "ਇਹ ਘਰ ਉੱਚਾ ਅਤੇ ਚੌੜਾ ਹੈ, ਉਹ ਘਰ ਨੀਵਾਂ ਹੈ।"
+    reading: "ih ghar uccā ate cauṛā hai, uh ghar nīvāṁ hai."
+    ipa: "eː˥ kə˥˩ɾ ʊtʃːaː ət̪eː tʃɔːɽaː ɦɛː oː˥ kə˥˩ɾ niːʋãː ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɾ ʊtʃːäː ət̪eː tʃɔːɽäː ɦɛː oː˥ kə˥˩ɾ niːʋä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6087"
+    target: "ਉਹ ਅਮੀਰ ਹੈ, ਪਰ ਮੈਂ ਗ਼ਰੀਬ ਹਾਂ।"
+    reading: "uh amīr hai, par maiṁ ġarīb hāṁ."
+    ipa: "oː˥ əmiːɾ ɦɛː pəɾ mɛ̃ː ɣəɾiːb ɦãː"
+    phonetic: "[oː˥ əmiːɾ ɦɛː pəɾ mɛ̃ː ɣəɾiːb ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6088"
+    target: "ਇਹ ਗੱਲ ਸੱਚੀ ਹੈ, ਪਰ ਮਾੜੀ ਹੈ।"
+    reading: "ih gall saccī hai, par māṛī hai."
+    ipa: "eː˥ ɡəlː sətʃːiː ɦɛː pəɾ maːɽiː ɦɛː"
+    phonetic: "[eː˥ ɡəlː sətʃːiː ɦɛː pəɾ mäːɽiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸੱਚੀ", ref: "pa-1141" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਮਾੜੀ", ref: "pa-1116" }, { word: "ਹੈ", ref: "pa-1016" }]

@@ -1,0 +1,169 @@
+# Punjabi batch 5B1 (unit 18, more-verbs). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-more-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6118"
+    target: "ਬੱਚੇ ਘਰ ਦੇ ਬਾਹਰ ਖੇਡਦੇ ਹਨ।"
+    reading: "bacce ghar de bāhr kheḍde han."
+    ipa: "bətʃːeː kə˥˩ɾ d̪eː baː˥ɾ kʰeːɖd̪eː ɦən"
+    phonetic: "[bətʃːeː kə˥˩ɾ d̪eː bäː˥ɾ kʰeːɖd̪eː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-plural"]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਖੇਡਦੇ", ref: "pa-1174" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6119"
+    target: "ਮਾਂ ਚਾਹ ਬਣਾਉਂਦੀ ਹੈ ਅਤੇ ਮੱਛੀ ਪਕਾਉਂਦੀ ਹੈ।"
+    reading: "māṁ cāh baṇāuṁdī hai ate macchī pakāuṁdī hai."
+    ipa: "mãː tʃaː˥ bəɳaːʊnd̪iː ɦɛː ət̪eː mətʃʰːiː pəkaːʊnd̪iː ɦɛː"
+    phonetic: "[mä̃ː tʃäː˥ bəɳäːʊn̪d̪iː ɦɛː ət̪eː mətʃʰːiː pəkäːʊn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬਣਾਉਂਦੀ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪਕਾਉਂਦੀ", ref: "pa-1175" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6120"
+    target: "ਮੈਂ ਹੱਥ ਧੋਂਦਾ ਹਾਂ।"
+    reading: "maiṁ hatth dhoṁdā hāṁ."
+    ipa: "mɛ̃ː ɦət̪ʰː t̪oː˥˩nd̪aː ɦãː"
+    phonetic: "[mɛ̃ː ɦət̪ʰː t̪oː˥˩n̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਧੋਂਦਾ", ref: "pa-1176" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6121"
+    target: "ਉਹ ਸ਼ਾਲ ਪਹਿਨਦੀ ਹੈ।"
+    reading: "uh śāl pahindī hai."
+    ipa: "oː˥ ʃaːl pɛː˥nd̪iː ɦɛː"
+    phonetic: "[oː˥ ʃäːl pɛː˥n̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਪਹਿਨਦੀ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6122"
+    target: "ਮੈਂ ਮੱਛੀ ਖ਼ਰੀਦਦਾ ਹਾਂ ਅਤੇ ਉਹ ਵੇਚਦਾ ਹੈ।"
+    reading: "maiṁ macchī k͟harīddā hāṁ ate uh vecdā hai."
+    ipa: "mɛ̃ː mətʃʰːiː xəɾiːd̪d̪aː ɦãː ət̪eː oː˥ ʋeːtʃd̪aː ɦɛː"
+    phonetic: "[mɛ̃ː mətʃʰːiː xəɾiːd̪d̪äː ɦä̃ː ət̪eː oː˥ ʋeːtʃd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-present-third"]
+    bases: [{ word: "ਖ਼ਰੀਦਦਾ", ref: "pa-1178" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਵੇਚਦਾ", ref: "pa-1179" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6123"
+    target: "ਮੁੰਡਾ ਘੋੜਾ ਫੜਦਾ ਹੈ।"
+    reading: "muṇḍā ghoṛā phaṛdā hai."
+    ipa: "mʊɳɖaː koː˥˩ɽaː pʰəɽd̪aː ɦɛː"
+    phonetic: "[mʊɳɖäː koː˥˩ɽäː pʰəɽd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਫੜਦਾ", ref: "pa-1180" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6124"
+    target: "ਬੱਚਾ ਡਿੱਗਦਾ ਹੈ ਅਤੇ ਰੋਂਦਾ ਹੈ।"
+    reading: "baccā ḍiggdā hai ate roṁdā hai."
+    ipa: "bətʃːaː ɖɪɡːd̪aː ɦɛː ət̪eː ɾoːnd̪aː ɦɛː"
+    phonetic: "[bətʃːäː ɖɪɡːd̪äː ɦɛː ət̪eː ɾoːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਡਿੱਗਦਾ", ref: "pa-1182" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਰੋਂਦਾ", ref: "pa-1041" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6125"
+    target: "ਮੈਂ ਪੱਤਾ ਸੁੱਟਦਾ ਹਾਂ ਅਤੇ ਬੱਚਾ ਚੁੱਕਦਾ ਹੈ।"
+    reading: "maiṁ pattā suṭṭdā hāṁ ate baccā cukkdā hai."
+    ipa: "mɛ̃ː pət̪ːaː sʊʈːd̪aː ɦãː ət̪eː bətʃːaː tʃʊkːd̪aː ɦɛː"
+    phonetic: "[mɛ̃ː pət̪ːäː sʊʈːd̪äː ɦä̃ː ət̪eː bətʃːäː tʃʊkːd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-present-third"]
+    bases: [{ word: "ਸੁੱਟਦਾ", ref: "pa-1181" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਚੁੱਕਦਾ", ref: "pa-1183" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6126"
+    target: "ਮੈਂ ਖਿੱਚਦਾ ਹਾਂ ਅਤੇ ਤੁਸੀਂ ਧੱਕਦੇ ਹੋ।"
+    reading: "maiṁ khiccdā hāṁ ate tusīṁ dhakkde ho."
+    ipa: "mɛ̃ː kʰɪtʃːd̪aː ɦãː ət̪eː t̪ʊsĩː t̪ə˥˩kːd̪eː ɦoː"
+    phonetic: "[mɛ̃ː kʰɪtʃːd̪äː ɦä̃ː ət̪eː t̪ʊsĩː t̪ə˥˩kːd̪eː ɦoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-present-second"]
+    bases: [{ word: "ਖਿੱਚਦਾ", ref: "pa-1184" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਧੱਕਦੇ", ref: "pa-1185" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-6127"
+    target: "ਮਾਂ ਮਾਸ ਕੱਟਦੀ ਹੈ ਅਤੇ ਬੱਚਾ ਪੱਤਾ ਤੋੜਦਾ ਹੈ।"
+    reading: "māṁ mās kaṭṭdī hai ate baccā pattā toṛdā hai."
+    ipa: "mãː maːs kəʈːd̪iː ɦɛː ət̪eː bətʃːaː pət̪ːaː t̪oːɽd̪aː ɦɛː"
+    phonetic: "[mä̃ː mäːs kəʈːd̪iː ɦɛː ət̪eː bətʃːäː pət̪ːäː t̪oːɽd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਕੱਟਦੀ", ref: "pa-1186" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਤੋੜਦਾ", ref: "pa-1187" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6128"
+    target: "ਮੈਂ ਘੜੀ ਗੁਆਉਂਦਾ ਹਾਂ ਅਤੇ ਫਿਰ ਲੱਭਦਾ ਹਾਂ।"
+    reading: "maiṁ ghaṛī guāuṁdā hāṁ ate phir labbhdā hāṁ."
+    ipa: "mɛ̃ː kə˥˩ɽiː ɡʊaːʊnd̪aː ɦãː ət̪eː pʰɪɾ lə˥bːd̪aː ɦãː"
+    phonetic: "[mɛ̃ː kə˥˩ɽiː ɡʊäːʊn̪d̪äː ɦä̃ː ət̪eː pʰɪɾ lə˥bːd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਗੁਆਉਂਦਾ", ref: "pa-1190" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਲੱਭਦਾ", ref: "pa-1189" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6129"
+    target: "ਮੈਂ ਤੈਨੂੰ ਉਡੀਕਦਾ ਹਾਂ।"
+    reading: "maiṁ tainūṁ uḍīkdā hāṁ."
+    ipa: "mɛ̃ː t̪ɛːnũː ʊɖiːkd̪aː ɦãː"
+    phonetic: "[mɛ̃ː t̪ɛːnũː ʊɖiːkd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੈਨੂੰ", ref: "pa-0091" }, { word: "ਉਡੀਕਦਾ", ref: "pa-1191" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6130"
+    target: "ਇੱਥੇ ਰੁਕੋ ਅਤੇ ਮੇਰੇ ਨਾਲ ਖੜ੍ਹੋ।"
+    reading: "itthe ruko ate mere nāl khaṛho."
+    ipa: "ɪt̪ʰːeː ɾʊkoː ət̪eː meːɾeː naːl kʰə˥ɽoː"
+    phonetic: "[ɪt̪ʰːeː ɾʊkoː ət̪eː meːɾeː näːl kʰə˥ɽoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਰੁਕੋ", ref: "pa-1192" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਨਾਲ", base: "ਨਾਲ", reading: "nāl" }, { word: "ਖੜ੍ਹੋ", ref: "pa-1199" }]
+  - id: "pa-6131"
+    target: "ਅਸੀਂ ਸ਼ਾਮ ਨੂੰ ਪਿੰਡ ਪਹੁੰਚਦੇ ਹਾਂ।"
+    reading: "asīṁ śām nūṁ piṇḍ pahuñcde hāṁ."
+    ipa: "əsĩː ʃaːm nũː pɪɳɖ pɔː˥ɲtʃd̪eː ɦãː"
+    phonetic: "[əsĩː ʃäːm nũː pɪɳɖ pɔː˥ɲtʃd̪eː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਪਹੁੰਚਦੇ", ref: "pa-1193" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6132"
+    target: "ਮੈਂ ਇਹ ਘੜੀ ਵਰਤਦਾ ਹਾਂ।"
+    reading: "maiṁ ih ghaṛī vartdā hāṁ."
+    ipa: "mɛ̃ː eː˥ kə˥˩ɽiː ʋəɾt̪d̪aː ɦãː"
+    phonetic: "[mɛ̃ː eː˥ kə˥˩ɽiː ʋəɾt̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਵਰਤਦਾ", ref: "pa-1194" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6133"
+    target: "ਮਾਂ ਬੱਚੇ ਨੂੰ ਬੁਲਾਉਂਦੀ ਹੈ ਅਤੇ ਬੱਚਾ ਦੁੱਧ ਮੰਗਦਾ ਹੈ।"
+    reading: "māṁ bacce nūṁ bulāuṁdī hai ate baccā duddh maṅgdā hai."
+    ipa: "mãː bətʃːeː nũː bʊlaːʊnd̪iː ɦɛː ət̪eː bətʃːaː d̪ʊ˥d̪ː məŋɡd̪aː ɦɛː"
+    phonetic: "[mä̃ː bətʃːeː nũː bʊläːʊn̪d̪iː ɦɛː ət̪eː bətʃːäː d̪ʊ˥d̪ː məŋɡd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique", "pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਬੁਲਾਉਂਦੀ", ref: "pa-1195" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਮੰਗਦਾ", ref: "pa-1198" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6134"
+    target: "ਮੈਂ ਜਿੱਤਦਾ ਹਾਂ ਅਤੇ ਤੁਸੀਂ ਹਾਰਦੇ ਹੋ।"
+    reading: "maiṁ jittdā hāṁ ate tusīṁ hārde ho."
+    ipa: "mɛ̃ː dʒɪt̪ːd̪aː ɦãː ət̪eː t̪ʊsĩː ɦaːɾd̪eː ɦoː"
+    phonetic: "[mɛ̃ː dʒɪt̪ːd̪äː ɦä̃ː ət̪eː t̪ʊsĩː ɦäːɾd̪eː ɦoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-present-second"]
+    bases: [{ word: "ਜਿੱਤਦਾ", ref: "pa-1196" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਾਰਦੇ", ref: "pa-1197" }, { word: "ਹੋ", ref: "pa-1016" }]

@@ -1,0 +1,146 @@
+# Punjabi batch 5B1 (unit 19, work). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-work-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6135"
+    target: "ਤੇਰਾ ਭਰਾ ਕੀ ਕੰਮ ਕਰਦਾ ਹੈ?"
+    reading: "terā bharā kī kamm kardā hai?"
+    ipa: "t̪eːɾaː pə˥˩ɾaː kiː kəmː kəɾd̪aː ɦɛː"
+    phonetic: "[t̪eːɾäː pə˥˩ɾäː kiː kəmː kəɾd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6136"
+    target: "ਮੈਂ ਦਫ਼ਤਰ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹਾਂ।"
+    reading: "maiṁ daftar vicc kamm kardā hāṁ."
+    ipa: "mɛ̃ː d̪əft̪əɾ ʋɪtʃː kəmː kəɾd̪aː ɦãː"
+    phonetic: "[mɛ̃ː d̪əft̪əɾ ʋɪtʃː kəmː kəɾd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6137"
+    target: "ਮੇਰਾ ਭਰਾ ਡਾਕਟਰ ਹੈ।"
+    reading: "merā bharā ḍākṭar hai."
+    ipa: "meːɾaː pə˥˩ɾaː ɖaːkʈəɾ ɦɛː"
+    phonetic: "[meːɾäː pə˥˩ɾäː ɖäːkʈəɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6138"
+    target: "ਮੇਰਾ ਪਿਤਾ ਕਿਸਾਨ ਹੈ।"
+    reading: "merā pitā kisān hai."
+    ipa: "meːɾaː pɪt̪aː kɪsaːn ɦɛː"
+    phonetic: "[meːɾäː pɪt̪äː kɪsäːn ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6139"
+    target: "ਮੇਰੀ ਮਾਂ ਦੁਕਾਨ ਵਿੱਚ ਕੰਮ ਕਰਦੀ ਹੈ।"
+    reading: "merī māṁ dukān vicc kamm kardī hai."
+    ipa: "meːɾiː mãː d̪ʊkaːn ʋɪtʃː kəmː kəɾd̪iː ɦɛː"
+    phonetic: "[meːɾiː mä̃ː d̪ʊkäːn ʋɪtʃː kəmː kəɾd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਕਰਦੀ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6140"
+    target: "ਮੇਰਾ ਦੋਸਤ ਪੁਲਿਸ ਵਿੱਚ ਸਿਪਾਹੀ ਹੈ।"
+    reading: "merā dost pulis vicc sipāhī hai."
+    ipa: "meːɾaː d̪oːst̪ pʊlɪs ʋɪtʃː sɪpaːɦiː ɦɛː"
+    phonetic: "[meːɾäː d̪oːst̪ pʊlɪs ʋɪtʃː sɪpäːɦiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6141"
+    target: "ਮੇਰਾ ਚਾਚਾ ਵਕੀਲ ਹੈ।"
+    reading: "merā cācā vakīl hai."
+    ipa: "meːɾaː tʃaːtʃaː ʋəkiːl ɦɛː"
+    phonetic: "[meːɾäː tʃäːtʃäː ʋəkiːl ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6142"
+    target: "ਦੁਕਾਨ ਦਾ ਮਾਲਕ ਮੇਰਾ ਦੋਸਤ ਹੈ।"
+    reading: "dukān dā mālak merā dost hai."
+    ipa: "d̪ʊkaːn d̪aː maːlək meːɾaː d̪oːst̪ ɦɛː"
+    phonetic: "[d̪ʊkäːn d̪äː mäːlək meːɾäː d̪oːst̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6143"
+    target: "ਮੁਲਾਜ਼ਮ ਨੂੰ ਤਨਖ਼ਾਹ ਮਿਲਦੀ ਹੈ।"
+    reading: "mulāzam nūṁ tank͟hāh mildī hai."
+    ipa: "mʊlaːzəm nũː t̪ənxaː˥ mɪld̪iː ɦɛː"
+    phonetic: "[mʊläːzəm nũː t̪ənxäː˥ mɪld̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਮਿਲਦੀ", ref: "pa-1038" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6144"
+    target: "ਕਿਸਾਨ ਬਹੁਤ ਮਿਹਨਤ ਕਰਦਾ ਹੈ।"
+    reading: "kisān bahut mihnat kardā hai."
+    ipa: "kɪsaːn bɔː˥t̪ meː˥nət̪ kəɾd̪aː ɦɛː"
+    phonetic: "[kɪsäːn bɔː˥t̪ meː˥nət̪ kəɾd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6145"
+    target: "ਬੈਂਕ ਵਿੱਚ ਮੇਰਾ ਇੱਕ ਦੋਸਤ ਕੰਮ ਕਰਦਾ ਹੈ।"
+    reading: "baiṁk vicc merā ikk dost kamm kardā hai."
+    ipa: "bɛːŋk ʋɪtʃː meːɾaː ɪkː d̪oːst̪ kəmː kəɾd̪aː ɦɛː"
+    phonetic: "[bɛːŋk ʋɪtʃː meːɾäː ɪkː d̪oːst̪ kəmː kəɾd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6146"
+    target: "ਰਸੋਈਆ ਚਾਹ ਬਣਾਉਂਦਾ ਹੈ।"
+    reading: "rasoīā cāh baṇāuṁdā hai."
+    ipa: "ɾəsoːiːaː tʃaː˥ bəɳaːʊnd̪aː ɦɛː"
+    phonetic: "[ɾəsoːiːäː tʃäː˥ bəɳäːʊn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਬਣਾਉਂਦਾ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6147"
+    target: "ਦਰਜ਼ੀ ਦੀ ਦੁਕਾਨ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+    reading: "darzī dī dukān śahir vicc hai."
+    ipa: "d̪əɾziː d̪iː d̪ʊkaːn ʃɛː˥ɾ ʋɪtʃː ɦɛː"
+    phonetic: "[d̪əɾziː d̪iː d̪ʊkäːn ʃɛː˥ɾ ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", base: "ਦਾ", reading: "dā" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6148"
+    target: "ਕੀ ਡਾਕਟਰ ਘਰ ਵਿੱਚ ਹੈ?"
+    reading: "kī ḍākṭar ghar vicc hai?"
+    ipa: "kiː ɖaːkʈəɾ kə˥˩ɾ ʋɪtʃː ɦɛː"
+    phonetic: "[kiː ɖäːkʈəɾ kə˥˩ɾ ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6149"
+    target: "ਮੇਰਾ ਕੰਮ ਆਸਾਨ ਨਹੀਂ ਹੈ, ਔਖਾ ਹੈ।"
+    reading: "merā kamm āsān nahīṁ hai, aukhā hai."
+    ipa: "meːɾaː kəmː aːsaːn nəɦĩː ɦɛː ɔːkʰaː ɦɛː"
+    phonetic: "[meːɾäː kəmː äːsäːn nəɦĩː ɦɛː ɔːkʰäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]

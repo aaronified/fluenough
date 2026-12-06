@@ -1,0 +1,213 @@
+# Punjabi batch 5B1 (unit 13, adverbs). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-adverbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6036"
+    target: "ਮੈਂ ਹੁਣ ਘਰ ਜਾ ਰਿਹਾ ਹਾਂ।"
+    reading: "maiṁ huṇ ghar jā rihā hāṁ."
+    ipa: "mɛ̃ː ɦʊɳ kə˥˩ɾ dʒaː ɾɪaː˥˩ ɦãː"
+    phonetic: "[mɛ̃ː ɦʊɳ kə˥˩ɾ dʒäː ɾɪäː˥˩ ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾ", ref: "pa-1017" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6037"
+    target: "ਕੱਲ੍ਹ ਮੈਂ ਸ਼ਹਿਰ ਜਾਵਾਂਗਾ।"
+    reading: "kallh maiṁ śahir jāvāṁgā."
+    ipa: "kə˥lː mɛ̃ː ʃɛː˥ɾ dʒaːʋaːŋɡaː"
+    phonetic: "[kə˥lː mɛ̃ː ʃɛː˥ɾ dʒäːʋäːŋɡäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-future"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਵਾਂਗਾ", ref: "pa-1017" }]
+  - id: "pa-6038"
+    target: "ਮੇਰੀ ਮਾਂ ਹਮੇਸ਼ਾ ਹੱਸਦੀ ਹੈ।"
+    reading: "merī māṁ hameśā hassdī hai."
+    ipa: "meːɾiː mãː ɦəmeːʃaː ɦəsːd̪iː ɦɛː"
+    phonetic: "[meːɾiː mä̃ː ɦəmeːʃäː ɦəsːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਹੱਸਦੀ", ref: "pa-1040" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6039"
+    target: "ਮੈਂ ਕਦੇ ਸ਼ਹਿਰ ਨਹੀਂ ਜਾਂਦਾ।"
+    reading: "maiṁ kade śahir nahīṁ jāṁdā."
+    ipa: "mɛ̃ː kəd̪eː ʃɛː˥ɾ nəɦĩː dʒaːnd̪aː"
+    phonetic: "[mɛ̃ː kəd̪eː ʃɛː˥ɾ nəɦĩː dʒäːn̪d̪äː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }]
+  - id: "pa-6040"
+    target: "ਉਹ ਅਕਸਰ ਸਵੇਰੇ ਦੁੱਧ ਪੀਂਦੀ ਹੈ।"
+    reading: "uh akasar savere duddh pīṁdī hai."
+    ipa: "oː˥ əkəsəɾ səʋeːɾeː d̪ʊ˥d̪ː piːnd̪iː ɦɛː"
+    phonetic: "[oː˥ əkəsəɾ səʋeːɾeː d̪ʊ˥d̪ː piːn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਪੀਂਦੀ", ref: "pa-1020" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6041"
+    target: "ਮੈਂ ਇੱਥੇ ਹੀ ਹਾਂ, ਉਹ ਅਜੇ ਉੱਥੇ ਹੈ।"
+    reading: "maiṁ itthe hī hāṁ, uh aje utthe hai."
+    ipa: "mɛ̃ː ɪt̪ʰːeː ɦiː ɦãː oː˥ ədʒeː ʊt̪ʰːeː ɦɛː"
+    phonetic: "[mɛ̃ː ɪt̪ʰːeː ɦiː ɦä̃ː oː˥ ədʒeː ʊt̪ʰːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6042"
+    target: "ਮੈਂ ਵੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।"
+    reading: "maiṁ vī pañjābī boldā hāṁ."
+    ipa: "mɛ̃ː ʋiː pəɲdʒaːbiː boːld̪aː ɦãː"
+    phonetic: "[mɛ̃ː ʋiː pəɲdʒäːbiː boːld̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੋਲਦਾ", ref: "pa-1025" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6043"
+    target: "ਮੈਂ ਸਿਰਫ਼ ਪਾਣੀ ਪੀਂਦਾ ਹਾਂ।"
+    reading: "maiṁ sirf pāṇī pīṁdā hāṁ."
+    ipa: "mɛ̃ː sɪɾf paːɳiː piːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː sɪɾf päːɳiː piːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਪੀਂਦਾ", ref: "pa-1020" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6044"
+    target: "ਛੇਤੀ ਆਓ, ਤੇਜ਼ ਚੱਲੋ!"
+    reading: "chetī āo, tez callo!"
+    ipa: "tʃʰeːt̪iː aːoː t̪eːz tʃəlːoː"
+    phonetic: "[tʃʰeːt̪iː äːoː t̪eːz tʃəlːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੱਲੋ", ref: "pa-1035" }]
+  - id: "pa-6045"
+    target: "ਪਹਿਲਾਂ ਚਾਹ ਪੀਓ, ਫਿਰ ਗੱਲ ਕਰੋ।"
+    reading: "pahilāṁ cāh pīo, phir gall karo."
+    ipa: "pɛː˥lãː tʃaː˥ piːoː pʰɪɾ ɡəlː kəɾoː"
+    phonetic: "[pɛː˥lä̃ː tʃäː˥ piːoː pʰɪɾ ɡəlː kəɾoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਓ", ref: "pa-1020" }, { word: "ਕਰੋ", ref: "pa-1015" }]
+  - id: "pa-6046"
+    target: "ਚਾਹ ਤੋਂ ਬਾਅਦ ਮੈਂ ਘਰ ਜਾਵਾਂਗਾ।"
+    reading: "cāh toṁ bāad maiṁ ghar jāvāṁgā."
+    ipa: "tʃaː˥ t̪õː baːəd̪ mɛ̃ː kə˥˩ɾ dʒaːʋaːŋɡaː"
+    phonetic: "[tʃäː˥ t̪õː bäːəd̪ mɛ̃ː kə˥˩ɾ dʒäːʋäːŋɡäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-future"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੋਂ", base: "ਤੋਂ", reading: "toṁ" }, { word: "ਜਾਵਾਂਗਾ", ref: "pa-1017" }]
+  - id: "pa-6047"
+    target: "ਸ਼ਾਇਦ ਉਹ ਅੱਜ ਆਵੇਗਾ, ਪਰ ਮੈਂ ਜ਼ਰੂਰ ਮੁੜ ਆਵਾਂਗਾ।"
+    reading: "śāid uh ajj āvegā, par maiṁ zarūr muṛ āvāṁgā."
+    ipa: "ʃaːɪd̪ oː˥ ədʒː aːʋeːɡaː pəɾ mɛ̃ː zəɾuːɾ mʊɽ aːʋaːŋɡaː"
+    phonetic: "[ʃäːɪd̪ oː˥ ədʒː äːʋeːɡäː pəɾ mɛ̃ː zəɾuːɾ mʊɽ äːʋäːŋɡäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-future"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆਵੇਗਾ", ref: "pa-1018" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਆਵਾਂਗਾ", ref: "pa-1018" }]
+  - id: "pa-6048"
+    target: "ਮੈਂ ਬਿਲਕੁਲ ਚੰਗੀ ਹਾਂ।"
+    reading: "maiṁ bilkul caṅgī hāṁ."
+    ipa: "mɛ̃ː bɪlkʊl tʃəŋɡiː ɦãː"
+    phonetic: "[mɛ̃ː bɪlkʊl tʃəŋɡiː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6049"
+    target: "ਬੱਚਾ ਅੰਦਰ ਹੈ ਅਤੇ ਮੁੰਡਾ ਬਾਹਰ ਹੈ।"
+    reading: "baccā andar hai ate muṇḍā bāhr hai."
+    ipa: "bətʃːaː ənd̪əɾ ɦɛː ət̪eː mʊɳɖaː baː˥ɾ ɦɛː"
+    phonetic: "[bətʃːäː ən̪d̪əɾ ɦɛː ət̪eː mʊɳɖäː bäː˥ɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6050"
+    target: "ਘਰ ਨੇੜੇ ਹੈ, ਪਰ ਸ਼ਹਿਰ ਦੂਰ ਹੈ।"
+    reading: "ghar neṛe hai, par śahir dūr hai."
+    ipa: "kə˥˩ɾ neːɽeː ɦɛː pəɾ ʃɛː˥ɾ d̪uːɾ ɦɛː"
+    phonetic: "[kə˥˩ɾ neːɽeː ɦɛː pəɾ ʃɛː˥ɾ d̪uːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6051"
+    target: "ਮੇਰਾ ਭਰਾ ਉੱਪਰ ਹੈ ਅਤੇ ਮੈਂ ਹੇਠਾਂ ਹਾਂ।"
+    reading: "merā bharā uppar hai ate maiṁ heṭhāṁ hāṁ."
+    ipa: "meːɾaː pə˥˩ɾaː ʊpːəɾ ɦɛː ət̪eː mɛ̃ː ɦeːʈʰãː ɦãː"
+    phonetic: "[meːɾäː pə˥˩ɾäː ʊpːəɾ ɦɛː ət̪eː mɛ̃ː ɦeːʈʰä̃ː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6052"
+    target: "ਮੁੰਡਾ ਅੱਗੇ ਹੈ ਅਤੇ ਕੁੜੀ ਪਿੱਛੇ ਹੈ।"
+    reading: "muṇḍā agge hai ate kuṛī picche hai."
+    ipa: "mʊɳɖaː əɡːeː ɦɛː ət̪eː kʊɽiː pɪtʃʰːeː ɦɛː"
+    phonetic: "[mʊɳɖäː əɡːeː ɦɛː ət̪eː kʊɽiː pɪtʃʰːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6053"
+    target: "ਸਿੱਧਾ ਚੱਲੋ।"
+    reading: "siddhā callo."
+    ipa: "sɪ˥d̪ːaː tʃəlːoː"
+    phonetic: "[sɪ˥d̪ːäː tʃəlːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੱਲੋ", ref: "pa-1035" }]
+  - id: "pa-6054"
+    target: "ਤੁਰਤ ਆਓ ਅਤੇ ਜ਼ਰਾ ਬੈਠੋ।"
+    reading: "turat āo ate zarā baiṭho."
+    ipa: "t̪ʊɾət̪ aːoː ət̪eː zəɾaː bɛːʈʰoː"
+    phonetic: "[t̪ʊɾət̪ äːoː ət̪eː zəɾäː bɛːʈʰoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਬੈਠੋ", ref: "pa-1032" }]
+  - id: "pa-6055"
+    target: "ਬੱਚਾ ਅਚਾਨਕ ਰੋਂਦਾ ਹੈ।"
+    reading: "baccā acānak roṁdā hai."
+    ipa: "bətʃːaː ətʃaːnək ɾoːnd̪aː ɦɛː"
+    phonetic: "[bətʃːäː ətʃäːnək ɾoːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਰੋਂਦਾ", ref: "pa-1041" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6056"
+    target: "ਕੀ ਇੱਥੇ ਕਿਤੇ ਪਾਣੀ ਹੈ?"
+    reading: "kī itthe kite pāṇī hai?"
+    ipa: "kiː ɪt̪ʰːeː kɪt̪eː paːɳiː ɦɛː"
+    phonetic: "[kiː ɪt̪ʰːeː kɪt̪eː päːɳiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6057"
+    target: "ਇਹ ਘਰ ਬੜਾ ਵੱਡਾ ਹੈ ਅਤੇ ਕਾਫ਼ੀ ਦੂਰ ਹੈ।"
+    reading: "ih ghar baṛā vaḍḍā hai ate kāfī dūr hai."
+    ipa: "eː˥ kə˥˩ɾ bəɽaː ʋəɖːaː ɦɛː ət̪eː kaːfiː d̪uːɾ ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɾ bəɽäː ʋəɖːäː ɦɛː ət̪eː käːfiː d̪uːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }]

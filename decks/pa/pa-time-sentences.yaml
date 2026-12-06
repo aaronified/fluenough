@@ -1,0 +1,150 @@
+# Punjabi batch 5B1 (unit 16, time). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-time-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-6089"
+    target: "ਤੁਹਾਡੇ ਕੋਲ ਸਮਾਂ ਹੈ?"
+    reading: "tuhāḍe kol samāṁ hai?"
+    ipa: "t̪ʊaː˥˩ɖeː koːl səmãː ɦɛː"
+    phonetic: "[t̪ʊäː˥˩ɖeː koːl səmä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਡੇ", ref: "pa-0088" }, { word: "ਕੋਲ", base: "ਕੋਲ", reading: "kol" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6090"
+    target: "ਮੇਰੇ ਕੋਲ ਇੱਕ ਘੰਟਾ ਹੈ।"
+    reading: "mere kol ikk ghaṇṭā hai."
+    ipa: "meːɾeː koːl ɪkː kə˥˩ɳʈaː ɦɛː"
+    phonetic: "[meːɾeː koːl ɪkː kə˥˩ɳʈäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਕੋਲ", base: "ਕੋਲ", reading: "kol" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6091"
+    target: "ਮੈਨੂੰ ਪੰਜ ਮਿੰਟ ਦਿਓ।"
+    reading: "mainūṁ pañj miṇṭ dio."
+    ipa: "mɛːnũː pəɲdʒ mɪɳʈ d̪ɪoː"
+    phonetic: "[mɛːnũː pəɲdʒ mɪɳʈ d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿਓ", ref: "pa-1021" }]
+  - id: "pa-6092"
+    target: "ਸਵੇਰ ਨੂੰ ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।"
+    reading: "saver nūṁ maiṁ cāh pīṁdā hāṁ."
+    ipa: "səʋeːɾ nũː mɛ̃ː tʃaː˥ piːnd̪aː ɦãː"
+    phonetic: "[səʋeːɾ nũː mɛ̃ː tʃäː˥ piːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਪੀਂਦਾ", ref: "pa-1020" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6093"
+    target: "ਦੁਪਹਿਰ ਨੂੰ ਉਹ ਸੌਂਦਾ ਹੈ।"
+    reading: "dupahir nūṁ uh sauṁdā hai."
+    ipa: "d̪ʊpɛː˥ɾ nũː oː˥ sɔːnd̪aː ɦɛː"
+    phonetic: "[d̪ʊpɛː˥ɾ nũː oː˥ sɔːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਸੌਂਦਾ", ref: "pa-1034" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6094"
+    target: "ਸ਼ਾਮ ਨੂੰ ਅਸੀਂ ਘਰ ਆਉਂਦੇ ਹਾਂ।"
+    reading: "śām nūṁ asīṁ ghar āuṁde hāṁ."
+    ipa: "ʃaːm nũː əsĩː kə˥˩ɾ aːʊnd̪eː ɦãː"
+    phonetic: "[ʃäːm nũː əsĩː kə˥˩ɾ äːʊn̪d̪eː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਆਉਂਦੇ", ref: "pa-1018" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6095"
+    target: "ਰਾਤ ਨੂੰ ਮੈਂ ਸੌਂਦਾ ਹਾਂ।"
+    reading: "rāt nūṁ maiṁ sauṁdā hāṁ."
+    ipa: "ɾaːt̪ nũː mɛ̃ː sɔːnd̪aː ɦãː"
+    phonetic: "[ɾäːt̪ nũː mɛ̃ː sɔːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਨੂੰ", base: "ਨੂੰ", reading: "nūṁ" }, { word: "ਸੌਂਦਾ", ref: "pa-1034" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6096"
+    target: "ਇੱਕ ਹਫ਼ਤੇ ਵਿੱਚ ਸੱਤ ਦਿਨ ਹਨ।"
+    reading: "ikk hafte vicc satt din han."
+    ipa: "ɪkː ɦəft̪eː ʋɪtʃː sət̪ː d̪ɪn ɦən"
+    phonetic: "[ɪkː ɦəft̪eː ʋɪtʃː sət̪ː d̪ɪn ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਫ਼ਤੇ", ref: "pa-1150" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6097"
+    target: "ਸਾਲ ਵਿੱਚ ਬਾਰਾਂ ਮਹੀਨੇ ਹਨ।"
+    reading: "sāl vicc bārāṁ mahīne han."
+    ipa: "saːl ʋɪtʃː baːɾãː məɦiːneː ɦən"
+    phonetic: "[säːl ʋɪtʃː bäːɾä̃ː məɦiːneː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਮਹੀਨੇ", ref: "pa-1151" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-6098"
+    target: "ਪਰਸੋਂ ਮੇਰੀ ਛੁੱਟੀ ਹੈ।"
+    reading: "parsoṁ merī chuṭṭī hai."
+    ipa: "pəɾsõː meːɾiː tʃʰʊʈːiː ɦɛː"
+    phonetic: "[pəɾsõː meːɾiː tʃʰʊʈːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6099"
+    target: "ਭਲਕੇ ਅਸੀਂ ਸ਼ਹਿਰ ਜਾਵਾਂਗੇ।"
+    reading: "bhalke asīṁ śahir jāvāṁge."
+    ipa: "pə˥˩lkeː əsĩː ʃɛː˥ɾ dʒaːʋaːŋɡeː"
+    phonetic: "[pə˥˩lkeː əsĩː ʃɛː˥ɾ dʒäːʋäːŋɡeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-future"]
+    bases: [{ word: "ਜਾਵਾਂਗੇ", ref: "pa-1017" }]
+  - id: "pa-6100"
+    target: "ਮੈਂ ਹਰ ਸਾਲ ਇੱਕ ਵਾਰ ਪਿੰਡ ਜਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ har sāl ikk vār piṇḍ jāṁdā hāṁ."
+    ipa: "mɛ̃ː ɦəɾ saːl ɪkː ʋaːɾ pɪɳɖ dʒaːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː ɦəɾ säːl ɪkː ʋäːɾ pɪɳɖ dʒäːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-6101"
+    target: "ਇਹ ਘੜੀ ਨਵੀਂ ਹੈ।"
+    reading: "ih ghaṛī navīṁ hai."
+    ipa: "eː˥ kə˥˩ɽiː nəʋĩː ɦɛː"
+    phonetic: "[eː˥ kə˥˩ɽiː nəʋĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਵੀਂ", ref: "pa-1111" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6102"
+    target: "ਇੱਕ ਸਦੀ ਬਹੁਤ ਲੰਮਾ ਸਮਾਂ ਹੈ।"
+    reading: "ikk sadī bahut lammā samāṁ hai."
+    ipa: "ɪkː səd̪iː bɔː˥t̪ ləmːaː səmãː ɦɛː"
+    phonetic: "[ɪkː səd̪iː bɔː˥t̪ ləmːäː səmä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-6103"
+    target: "ਇਹ ਚਾਹ ਦਾ ਵੇਲ਼ਾ ਹੈ।"
+    reading: "ih cāh dā veḷā hai."
+    ipa: "eː˥ tʃaː˥ d̪aː ʋeːɭaː ɦɛː"
+    phonetic: "[eː˥ tʃäː˥ d̪äː ʋeːɭäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
