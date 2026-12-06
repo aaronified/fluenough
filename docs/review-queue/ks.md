@@ -24,6 +24,32 @@ Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). 
 | ks-2064 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
 | ks-2065 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
 | ks-2066 | location | word | the pack lists a postposition and a noun, the middle, for this spelling; one card teaches the postposition | deck builder, wave 2a | 2026-12-06 |
+| ks-2071 | more-verbs | meaning | the pack gives kill first, then master or subdue, and shoot; only kill and shoot are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2082 | more-verbs | meaning | the pack glosses this and another verb in the unit as burn; check how the two differ | deck builder, wave 2a | 2026-12-06 |
+| ks-2083 | more-verbs | meaning | the pack glosses this and another verb in the unit as burn; check how the two differ | deck builder, wave 2a | 2026-12-06 |
+| ks-2087 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2087 | more-verbs | meaning | the pack gives wander, revolve, regret, rot and return; only wander and return are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2089 | more-verbs | meaning | the pack gives rise and float, and also finish or stop; only rise and float are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2095 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2096 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2096 | more-verbs | meaning | the pack gives remove or take away, and shave; check that both senses belong on one card | deck builder, wave 2a | 2026-12-06 |
+| ks-2097 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2098 | more-verbs | meaning | the pack gives lift or raise first, then put forward, accuse and enter in an account; only lift is taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2100 | more-verbs | reading | the Perso-Arabic marks read sapdun but the pack's Devanagari spelling reads sapadun; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2101 | more-verbs | reading | the Perso-Arabic marks read mọċun but the pack's Devanagari spelling reads mcaċun; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2102 | more-verbs | meaning | the pack gives sharpen first, then make or form; check which sense a learner needs first | deck builder, wave 2a | 2026-12-06 |
+| ks-2106 | work | reading | the Perso-Arabic marks read māsṭar but the pack's Devanagari spelling reads māsaṭar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2107 | work | reading | the Perso-Arabic marks read ḍākṭar but the pack's Devanagari spelling reads ḍākaṭar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2109 | work | word | the pack marks this noun as both genders, so no gender is written; check the gender | deck builder, wave 2a | 2026-12-06 |
+| ks-2110 | work | reading | the Perso-Arabic marks read dukāndār but the pack's Devanagari spelling reads dukānadār; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2111 | work | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2115 | work | reading | the Perso-Arabic marks read kām̐dur but the pack's Devanagari spelling reads kāndur; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2118 | work | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2122 | work | word | the pack marks this noun as both genders, so no gender is written; check the gender | deck builder, wave 2a | 2026-12-06 |
+| ks-2123 | work | reading | the Perso-Arabic marks read śạ̄gird but the pack's Devanagari spelling reads śạ̄girad; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2128 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2133 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2134 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
 
 Questions about a whole unit or the course, and words left out (old table; never asked of one card):
 
@@ -40,3 +66,9 @@ Questions about a whole unit or the course, and words left out (old table; never
 | unit-level | location | the pack has no behind, under, above, far, left, right or there; planned 15, written 10 | deck builder, wave 2a | 2026-12-06 |
 | skipped | location | skipped: near or beside (pack entry 1288) has the spelling of the adverb taught elsewhere; a second place word (900) repeats the gloss of another; a many-sensed noun (239) | deck builder, wave 2a | 2026-12-06 |
 | unit-level | location | the postpositions have no example frame: the pack gives sentences for only some; check whether the unit should wait for the postpositions grammar unit | deck builder, wave 2a | 2026-12-06 |
+| unit-level | more-verbs | only four verbs have an imperfective form in the pack, so only they have derived examples; the other verbs have none or one sentence from Wiktionary | deck builder, wave 2a | 2026-12-06 |
+| skipped | more-verbs | skipped for many unrelated senses: pack entries 1397, 1146, 1147, 1273, 423, 859, 858; and 79, which is a question word | deck builder, wave 2a | 2026-12-06 |
+| unit-level | work | occupation examples use he is a X and he is my X with the masculine present; the pack marks the occupations masculine except writer and guard | deck builder, wave 2a | 2026-12-06 |
+| skipped | work | skipped as repeats of a concept already taught: a second doctor word (1305), shopkeeper variant (1309, also a caste name), master (1407), apprentice (747), watchman (644), military man (1231), police chief (1010) | deck builder, wave 2a | 2026-12-06 |
+| unit-level | numbers-big | no number has an example sentence: the pack gives none and no frame fits; the pack has the compound numbers as single entries that were left out | deck builder, wave 2a | 2026-12-06 |
+| skipped | numbers-big | skipped as variants of numbers taught: another crore (1038), another forty (764), another ten thousand (587), ninety-nine (1279) | deck builder, wave 2a | 2026-12-06 |

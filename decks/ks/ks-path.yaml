@@ -120,17 +120,20 @@ units:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Kashmiri showing postpositions" } }
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Kashmiri showing postpositions" } }
-  - planned: { id: "ks-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["ks-more-verbs", "*"]
+    words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Kashmiri on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Kashmiri on the theme more verbs" } }
-  - planned: { id: "ks-work", theme: "work", words: 21 }
+  - decks: ["ks-work", "*"]
+    words: 21
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Kashmiri on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Kashmiri on the theme work" } }
-  - planned: { id: "ks-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["ks-numbers-big", "*"]
+    words: 15
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Kashmiri on the theme tens and big numbers" } }
     reading_passages:

@@ -1,0 +1,86 @@
+schema: 1
+id: "ks-en-numbers-big"
+kind: "layer"
+core: "ks-numbers-big"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tens and big numbers"
+description: "The tens from thirty to ninety and the big counting units: hundred, thousand, lakh, crore and more. Sourced: Wiktionary / Tatoeba, not checked by a Kashmiri speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ks-2125":
+    native: "thirty"
+    notes:
+      "n1": "ترٕٛہ (trụh) is 'thirty' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2126":
+    native: "forty"
+    notes:
+      "n1": "ژَتجی (ċatjī) is 'forty' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+      "n2": "The pack gives these other forms: ژَتجِہہ (ċatjih), another spelling."
+  "ks-2127":
+    native: "fifty"
+    notes:
+      "n1": "پَنٛژاہ (pam̐ċāh) is 'fifty' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2128":
+    native: "sixty"
+    notes:
+      "n1": "شیٹھ (śēṭh) is 'sixty' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2129":
+    native: "seventy"
+    notes:
+      "n1": "سَتَتھ (satath) is 'seventy' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2130":
+    native: "eighty"
+    notes:
+      "n1": "شيٖتھ (śīth) is 'eighty' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2131":
+    native: "ninety"
+    notes:
+      "n1": "نَمَتھ (namath) is 'ninety' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2132":
+    native: "hundred"
+    notes:
+      "n1": "ہَتھ (hath) is 'hundred' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: हथ (hath). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2133":
+    native: "thousand"
+    notes:
+      "n1": "ساس (sās) is 'thousand' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2134":
+    native: "ten thousand"
+    notes:
+      "n1": "داہ ساس (dāh sās) is 'ten thousand' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+      "n2": "The pack gives these other forms: دٔہ ساس (dạh sās), another spelling."
+    bases:
+      "داہ": "ten"
+      "ساس": "thousand"
+  "ks-2135":
+    native: "lakh (a hundred thousand)"
+    notes:
+      "n1": "لَچھ (lach) is 'lakh (a hundred thousand)' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2136":
+    native: "million (ten lakh)"
+    notes:
+      "n1": "داہ لَچھ (dāh lach) is 'million (ten lakh)' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+      "n2": "The pack gives these other forms: دٔہ لَچھ (dạh lach), another spelling."
+    bases:
+      "داہ": "ten"
+      "لَچھ": "lakh (a hundred thousand)"
+  "ks-2137":
+    native: "crore (ten million)"
+    notes:
+      "n1": "کَرور (karōr) is 'crore (ten million)' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+      "n2": "The pack gives these other forms: کۄرور (kọrōr), another spelling."
+  "ks-2138":
+    native: "billion"
+    notes:
+      "n1": "اَرَب (arab) is 'billion' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2139":
+    native: "hundred billion"
+    notes:
+      "n1": "کھَرَب (kharab) is 'hundred billion' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2140":
+    native: "The tens, thirty to ninety"
+    explanation: "The tens from thirty to ninety: ترٕٛہ (trụh), thirty; ژَتجی (ċatjī), forty; پَنٛژاہ (pam̐ċāh), fifty; شیٹھ (śēṭh), sixty; سَتَتھ (satath), seventy; شيٖتھ (śīth), eighty; نَمَتھ (namath), ninety."
+  "ks-2141":
+    native: "Big counting units"
+    explanation: "The counting units from a hundred upward: ہَتھ (hath), hundred; ساس (sās), thousand; داہ ساس (dāh sās), ten thousand; لَچھ (lach), lakh (a hundred thousand); داہ لَچھ (dāh lach), million (ten lakh); کَرور (karōr), crore (ten million); اَرَب (arab), billion; کھَرَب (kharab), hundred billion."

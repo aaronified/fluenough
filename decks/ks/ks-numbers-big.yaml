@@ -1,0 +1,144 @@
+schema: 1
+id: "ks-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-2125"
+    target: "ترٕٛہ"
+    reading: "trụh"
+    ipa: "t̪rɨh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2126"
+    target: "ژَتجی"
+    reading: "ċatjī"
+    ipa: "t͡sat̪d͡ʒiː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-2127"
+    target: "پَنٛژاہ"
+    reading: "pam̐ċāh"
+    ipa: "pãt͡saːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2128"
+    target: "شیٹھ"
+    reading: "śēṭh"
+    ipa: "ʃeːʈʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2129"
+    target: "سَتَتھ"
+    reading: "satath"
+    ipa: "sat̪at̪ʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2130"
+    target: "شيٖتھ"
+    reading: "śīth"
+    ipa: "ʃiːt̪ʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2131"
+    target: "نَمَتھ"
+    reading: "namath"
+    ipa: "namat̪ʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2132"
+    target: "ہَتھ"
+    target_scripts: { devanagari: "हथ" }
+    reading: "hath"
+    ipa: "hat̪ʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2133"
+    target: "ساس"
+    reading: "sās"
+    ipa: "saːs"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2134"
+    target: "داہ ساس"
+    reading: "dāh sās"
+    ipa: "d̪aːh saːs"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases:
+      - { word: "داہ", base: "داہ", reading: "dāh" }
+      - { word: "ساس", base: "ساس", reading: "sās" }
+  - id: "ks-2135"
+    target: "لَچھ"
+    reading: "lach"
+    ipa: "lat͡ʃʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2136"
+    target: "داہ لَچھ"
+    reading: "dāh lach"
+    ipa: "d̪aːh lat͡ʃʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases:
+      - { word: "داہ", base: "داہ", reading: "dāh" }
+      - { word: "لَچھ", base: "لَچھ", reading: "lach" }
+  - id: "ks-2137"
+    target: "کَرور"
+    reading: "karōr"
+    ipa: "karoːr"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-2138"
+    target: "اَرَب"
+    reading: "arab"
+    ipa: "arab"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2139"
+    target: "کھَرَب"
+    reading: "kharab"
+    ipa: "kʰarab"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2140"
+    kind: "set"
+    members: [{ ref: "ks-2125" }, { ref: "ks-2126" }, { ref: "ks-2127" }, { ref: "ks-2128" }, { ref: "ks-2129" }, { ref: "ks-2130" }, { ref: "ks-2131" }]
+  - id: "ks-2141"
+    kind: "set"
+    members: [{ ref: "ks-2132" }, { ref: "ks-2133" }, { ref: "ks-2134" }, { ref: "ks-2135" }, { ref: "ks-2136" }, { ref: "ks-2137" }, { ref: "ks-2138" }, { ref: "ks-2139" }]
