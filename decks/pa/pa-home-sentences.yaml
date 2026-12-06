@@ -1,0 +1,114 @@
+# Punjabi batch 5B3 (unit home). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-home-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8065"
+    target: "ਰਸੋਈ ਵਿੱਚ ਮਾਂ ਰੋਟੀ ਬਣਾਉਂਦੀ ਹੈ।"
+    reading: "rasoī vicc māṁ roṭī baṇāuṁdī hai."
+    ipa: "ɾəsoːiː ʋɪtʃː mãː ɾoːʈiː bəɳaːʊnd̪iː ɦɛː"
+    phonetic: "[ɾəsoːiː ʋɪtʃː mä̃ː ɾoːʈiː bəɳäːʊn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਬਣਾਉਂਦੀ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8066"
+    target: "ਦਰਵਾਜ਼ਾ ਵੱਡਾ ਹੈ ਅਤੇ ਖਿੜਕੀ ਛੋਟੀ ਹੈ।"
+    reading: "darvāzā vaḍḍā hai ate khiṛkī choṭī hai."
+    ipa: "d̪əɾʋaːzaː ʋəɖːaː ɦɛː ət̪eː kʰɪɽkiː tʃʰoːʈiː ɦɛː"
+    phonetic: "[d̪əɾʋäːzäː ʋəɖːäː ɦɛː ət̪eː kʰɪɽkiː tʃʰoːʈiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਛੋਟੀ", ref: "pa-0043" }]
+  - id: "pa-8067"
+    target: "ਬੂਹਾ ਪੁਰਾਣਾ ਹੈ ਅਤੇ ਬਾਰੀ ਨਵੀਂ ਹੈ।"
+    reading: "būhā purāṇā hai ate bārī navīṁ hai."
+    ipa: "buːɦaː pʊɾaːɳaː ɦɛː ət̪eː baːɾiː nəʋĩː ɦɛː"
+    phonetic: "[buːɦäː pʊɾäːɳäː ɦɛː ət̪eː bäːɾiː nəʋĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਨਵੀਂ", ref: "pa-1111" }]
+  - id: "pa-8068"
+    target: "ਕੰਧ ਉੱਚੀ ਹੈ ਅਤੇ ਛੱਤ ਨੀਵੀਂ ਹੈ।"
+    reading: "kandh uccī hai ate chatt nīvīṁ hai."
+    ipa: "kə˥nd̪ ʊtʃːiː ɦɛː ət̪eː tʃʰət̪ː niːʋĩː ɦɛː"
+    phonetic: "[kə˥n̪d̪ ʊtʃːiː ɦɛː ət̪eː tʃʰət̪ː niːʋĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਚੀ", ref: "pa-1106" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਨੀਵੀਂ", ref: "pa-1107" }]
+  - id: "pa-8069"
+    target: "ਫ਼ਰਸ਼ ਸਾਫ਼ ਹੈ, ਪਰ ਪਰਦਾ ਗੰਦਾ ਹੈ।"
+    reading: "faraś sāf hai, par pardā gandā hai."
+    ipa: "fəɾəʃ saːf ɦɛː pəɾ pəɾd̪aː ɡənd̪aː ɦɛː"
+    phonetic: "[fəɾəʃ säːf ɦɛː pəɾ pəɾd̪äː ɡən̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }]
+  - id: "pa-8070"
+    target: "ਵੇੜ੍ਹੇ ਵਿੱਚ ਮੰਜਾ ਅਤੇ ਪੌੜੀ ਹਨ।"
+    reading: "veṛhe vicc mañjā ate pauṛī han."
+    ipa: "ʋeː˥ɽeː ʋɪtʃː məɲdʒaː ət̪eː pɔːɽiː ɦən"
+    phonetic: "[ʋeː˥ɽeː ʋɪtʃː məɲdʒäː ət̪eː pɔːɽiː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵੇੜ੍ਹੇ", ref: "pa-5409" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8071"
+    target: "ਬਿਸਤਰੇ ਉੱਤੇ ਚਾਦਰ ਅਤੇ ਸਿਰਹਾਣਾ ਹਨ।"
+    reading: "bistre utte cādar ate sirhāṇā han."
+    ipa: "bɪst̪ɾeː ʊt̪ːeː tʃaːd̪əɾ ət̪eː sɪɾɦaːɳaː ɦən"
+    phonetic: "[bɪst̪ɾeː ʊt̪ːeː tʃäːd̪əɾ ət̪eː sɪɾɦäːɳäː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬਿਸਤਰੇ", ref: "pa-5410" }, { word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8072"
+    target: "ਅਲਮਾਰੀ ਵਿੱਚ ਕਿਤਾਬਾਂ ਹਨ।"
+    reading: "almārī vicc kitābāṁ han."
+    ipa: "əlmaːɾiː ʋɪtʃː kɪt̪aːbãː ɦən"
+    phonetic: "[əlmäːɾiː ʋɪtʃː kɪt̪äːbä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਕਿਤਾਬਾਂ", ref: "pa-5300" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8073"
+    target: "ਟੂਟੀ ਵਿੱਚ ਪਾਣੀ ਨਹੀਂ ਹੈ।"
+    reading: "ṭūṭī vicc pāṇī nahīṁ hai."
+    ipa: "ʈuːʈiː ʋɪtʃː paːɳiː nəɦĩː ɦɛː"
+    phonetic: "[ʈuːʈiː ʋɪtʃː päːɳiː nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8074"
+    target: "ਇਸ ਮਕਾਨ ਦਾ ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?"
+    reading: "is makān dā kirāiā kinnā hai?"
+    ipa: "ɪs məkaːn d̪aː kɪɾaːɪaː kɪnːaː ɦɛː"
+    phonetic: "[ɪs məkäːn d̪äː kɪɾäːɪäː kɪnːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8075"
+    target: "ਮੇਰਾ ਗੁਆਂਢੀ ਕਿਸਾਨ ਹੈ ਅਤੇ ਉਸ ਦਾ ਘਰ ਮੇਰੇ ਘਰ ਦੇ ਨੇੜੇ ਹੈ।"
+    reading: "merā guāṁḍhī kisān hai ate us dā ghar mere ghar de neṛe hai."
+    ipa: "meːɾaː ɡʊaː˥ɳɖiː kɪsaːn ɦɛː ət̪eː ʊs d̪aː kə˥˩ɾ meːɾeː kə˥˩ɾ d̪eː neːɽeː ɦɛː"
+    phonetic: "[meːɾäː ɡʊäː˥ɳɖiː kɪsäːn ɦɛː ət̪eː ʊs d̪äː kə˥˩ɾ meːɾeː kə˥˩ɾ d̪eː neːɽeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਉਸ", ref: "pa-0079" }, { word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਦੇ", base: "ਦਾ", reading: "dā" }]

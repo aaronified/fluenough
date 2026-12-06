@@ -1,0 +1,154 @@
+# Punjabi batch 5B3 (unit places). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-places-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8033"
+    target: "ਮੈਂ ਸਕੂਲ ਜਾਂਦਾ ਹਾਂ ਅਤੇ ਮੇਰਾ ਭਰਾ ਕਾਲਜ ਜਾਂਦਾ ਹੈ।"
+    reading: "maiṁ sakūl jāṁdā hāṁ ate merā bharā kālaj jāṁdā hai."
+    ipa: "mɛ̃ː səkuːl dʒaːnd̪aː ɦãː ət̪eː meːɾaː pə˥˩ɾaː kaːlədʒ dʒaːnd̪aː ɦɛː"
+    phonetic: "[mɛ̃ː səkuːl dʒäːn̪d̪äː ɦä̃ː ət̪eː meːɾäː pə˥˩ɾäː käːlədʒ dʒäːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8034"
+    target: "ਹਸਪਤਾਲ ਵਿੱਚ ਡਾਕਟਰ ਹਨ।"
+    reading: "hasptāl vicc ḍākṭar han."
+    ipa: "ɦəspt̪aːl ʋɪtʃː ɖaːkʈəɾ ɦən"
+    phonetic: "[ɦəspt̪äːl ʋɪtʃː ɖäːkʈəɾ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8035"
+    target: "ਥਾਣਾ ਅਤੇ ਡਾਕਖ਼ਾਨਾ ਬਾਜ਼ਾਰ ਦੇ ਨੇੜੇ ਹਨ।"
+    reading: "thāṇā ate ḍākk͟hānā bāzār de neṛe han."
+    ipa: "t̪ʰaːɳaː ət̪eː ɖaːkxaːnaː baːzaːɾ d̪eː neːɽeː ɦən"
+    phonetic: "[t̪ʰäːɳäː ət̪eː ɖäːkxäːnäː bäːzäːɾ d̪eː neːɽeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8036"
+    target: "ਦਵਾਖ਼ਾਨਾ ਹਸਪਤਾਲ ਦੇ ਸਾਮ੍ਹਣੇ ਹੈ।"
+    reading: "davāk͟hānā hasptāl de sāmhṇe hai."
+    ipa: "d̪əʋaːxaːnaː ɦəspt̪aːl d̪eː saː˥mɳeː ɦɛː"
+    phonetic: "[d̪əʋäːxäːnäː ɦəspt̪äːl d̪eː säː˥mɳeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਸਾਮ੍ਹਣੇ", ref: "pa-1169" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8037"
+    target: "ਗੁਰਦੁਆਰਾ ਪਿੰਡ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+    reading: "gurduārā piṇḍ de vickār hai."
+    ipa: "ɡʊɾd̪ʊaːɾaː pɪɳɖ d̪eː ʋɪtʃkaːɾ ɦɛː"
+    phonetic: "[ɡʊɾd̪ʊäːɾäː pɪɳɖ d̪eː ʋɪtʃkäːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8038"
+    target: "ਮੰਦਰ, ਮਸੀਤ ਅਤੇ ਗਿਰਜਾ ਸ਼ਹਿਰ ਵਿੱਚ ਹਨ।"
+    reading: "mandar, masīt ate girjā śahir vicc han."
+    ipa: "mənd̪əɾ məsiːt̪ ət̪eː ɡɪɾdʒaː ʃɛː˥ɾ ʋɪtʃː ɦən"
+    phonetic: "[mən̪d̪əɾ məsiːt̪ ət̪eː ɡɪɾdʒäː ʃɛː˥ɾ ʋɪtʃː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8039"
+    target: "ਮੇਰੇ ਘਰ ਦੇ ਨੇੜੇ ਇੱਕ ਬਾਗ਼ ਹੈ।"
+    reading: "mere ghar de neṛe ikk bāġ hai."
+    ipa: "meːɾeː kə˥˩ɾ d̪eː neːɽeː ɪkː baːɣ ɦɛː"
+    phonetic: "[meːɾeː kə˥˩ɾ d̪eː neːɽeː ɪkː bäːɣ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8040"
+    target: "ਕਿਸਾਨ ਖੇਤ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ।"
+    reading: "kisān khet vicc kamm kardā hai."
+    ipa: "kɪsaːn kʰeːt̪ ʋɪtʃː kəmː kəɾd̪aː ɦɛː"
+    phonetic: "[kɪsäːn kʰeːt̪ ʋɪtʃː kəmː kəɾd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਕਰਦਾ", ref: "pa-1015" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8041"
+    target: "ਨਦੀ ਜੰਗਲ ਵਿੱਚ ਹੈ ਅਤੇ ਟਾਪੂ ਸਮੁੰਦਰ ਵਿੱਚ ਹੈ।"
+    reading: "nadī jaṅgal vicc hai ate ṭāpū samundar vicc hai."
+    ipa: "nəd̪iː dʒəŋɡəl ʋɪtʃː ɦɛː ət̪eː ʈaːpuː səmʊnd̪əɾ ʋɪtʃː ɦɛː"
+    phonetic: "[nəd̪iː dʒəŋɡəl ʋɪtʃː ɦɛː ət̪eː ʈäːpuː səmʊn̪d̪əɾ ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8042"
+    target: "ਸਮੁੰਦਰ ਬਹੁਤ ਵੱਡਾ ਹੈ ਅਤੇ ਪਹਾੜ ਬਹੁਤ ਉੱਚਾ ਹੈ।"
+    reading: "samundar bahut vaḍḍā hai ate pahāṛ bahut uccā hai."
+    ipa: "səmʊnd̪əɾ bɔː˥t̪ ʋəɖːaː ɦɛː ət̪eː pəaː˥˩ɽ bɔː˥t̪ ʊtʃːaː ɦɛː"
+    phonetic: "[səmʊn̪d̪əɾ bɔː˥t̪ ʋəɖːäː ɦɛː ət̪eː pəäː˥˩ɽ bɔː˥t̪ ʊtʃːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8043"
+    target: "ਛੱਪੜ ਛੋਟਾ ਹੈ, ਪਰ ਝੀਲ ਵੱਡੀ ਹੈ।"
+    reading: "chappaṛ choṭā hai, par jhīl vaḍḍī hai."
+    ipa: "tʃʰəpːəɽ tʃʰoːʈaː ɦɛː pəɾ tʃiː˥˩l ʋəɖːiː ɦɛː"
+    phonetic: "[tʃʰəpːəɽ tʃʰoːʈäː ɦɛː pəɾ tʃiː˥˩l ʋəɖːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਵੱਡੀ", ref: "pa-0008" }]
+  - id: "pa-8044"
+    target: "ਮੈਂ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਪੜ੍ਹਦਾ ਹਾਂ।"
+    reading: "maiṁ lāibrerī vicc paṛhdā hāṁ."
+    ipa: "mɛ̃ː laːɪbɾeːɾiː ʋɪtʃː pə˥ɽd̪aː ɦãː"
+    phonetic: "[mɛ̃ː läːɪbɾeːɾiː ʋɪtʃː pə˥ɽd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਪੜ੍ਹਦਾ", ref: "pa-0060" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8045"
+    target: "ਕਿਲ੍ਹਾ ਪੁਰਾਣਾ ਹੈ ਅਤੇ ਮਹਿਲ ਸੋਹਣਾ ਹੈ।"
+    reading: "kilhā purāṇā hai ate mahil sohṇā hai."
+    ipa: "kɪ˥laː pʊɾaːɳaː ɦɛː ət̪eː mɛː˥l soː˥ɳaː ɦɛː"
+    phonetic: "[kɪ˥läː pʊɾäːɳäː ɦɛː ət̪eː mɛː˥l soː˥ɳäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8046"
+    target: "ਪਿੰਡ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਮੇਲਾ ਹੈ।"
+    reading: "piṇḍ de maidān vicc melā hai."
+    ipa: "pɪɳɖ d̪eː mɛːd̪aːn ʋɪtʃː meːlaː ɦɛː"
+    phonetic: "[pɪɳɖ d̪eː mɛːd̪äːn ʋɪtʃː meːläː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8047"
+    target: "ਅੰਮ੍ਰਿਤਸਰ, ਲੁਧਿਆਣਾ, ਜਲੰਧਰ ਅਤੇ ਪਟਿਆਲਾ ਪੰਜਾਬ ਦੇ ਸ਼ਹਿਰ ਹਨ।"
+    reading: "ammritsar, ludhiāṇā, jalandhar ate paṭiālā pañjāb de śahir han."
+    ipa: "əmːɾɪt̪səɾ lʊ˥d̪ɪaːɳaː dʒələ˥nd̪əɾ ət̪eː pəʈɪaːlaː pəɲdʒaːb d̪eː ʃɛː˥ɾ ɦən"
+    phonetic: "[əmːɾɪt̪səɾ lʊ˥d̪ɪäːɳäː dʒələ˥n̪d̪əɾ ət̪eː pəʈɪäːläː pəɲdʒäːb d̪eː ʃɛː˥ɾ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8048"
+    target: "ਪੰਜਾਬ ਭਾਰਤ ਦਾ ਇੱਕ ਸੂਬਾ ਹੈ ਅਤੇ ਦਿੱਲੀ ਭਾਰਤ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।"
+    reading: "pañjāb bhārat dā ikk sūbā hai ate dillī bhārat dī rājdhānī hai."
+    ipa: "pəɲdʒaːb paː˥˩ɾət̪ d̪aː ɪkː suːbaː ɦɛː ət̪eː d̪ɪlːiː paː˥˩ɾət̪ d̪iː ɾaː˥dʒd̪aːniː ɦɛː"
+    phonetic: "[pəɲdʒäːb päː˥˩ɾət̪ d̪äː ɪkː suːbäː ɦɛː ət̪eː d̪ɪlːiː päː˥˩ɾət̪ d̪iː ɾäː˥dʒd̪äːniː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਦੀ", base: "ਦਾ", reading: "dā" }]

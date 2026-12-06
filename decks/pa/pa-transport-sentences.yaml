@@ -1,0 +1,132 @@
+# Punjabi batch 5B3 (unit transport). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-transport-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8000"
+    target: "ਰੇਲਗੱਡੀ ਆ ਰਹੀ ਹੈ।"
+    reading: "relgaḍḍī ā rahī hai."
+    ipa: "ɾeːlɡəɖːiː aː ɾəɦiː ɦɛː"
+    phonetic: "[ɾeːlɡəɖːiː äː ɾəɦiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆ", ref: "pa-1018" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8001"
+    target: "ਬੱਸ ਸਟੇਸ਼ਨ ਉੱਤੇ ਹੈ।"
+    reading: "bass saṭeśan utte hai."
+    ipa: "bəsː səʈeːʃən ʊt̪ːeː ɦɛː"
+    phonetic: "[bəsː səʈeːʃən ʊt̪ːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8002"
+    target: "ਟੈਕਸੀ ਕਿੱਥੇ ਹੈ?"
+    reading: "ṭaiksī kitthe hai?"
+    ipa: "ʈɛːksiː kɪt̪ʰːeː ɦɛː"
+    phonetic: "[ʈɛːksiː kɪt̪ʰːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8003"
+    target: "ਮੈਂ ਬੱਸ ਵਿੱਚ ਪਿੰਡ ਜਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ bass vicc piṇḍ jāṁdā hāṁ."
+    ipa: "mɛ̃ː bəsː ʋɪtʃː pɪɳɖ dʒaːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː bəsː ʋɪtʃː pɪɳɖ dʒäːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8004"
+    target: "ਮੈਂ ਸਾਈਕਲ ਉੱਤੇ ਦਫ਼ਤਰ ਜਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ sāīkal utte daftar jāṁdā hāṁ."
+    ipa: "mɛ̃ː saːiːkəl ʊt̪ːeː d̪əft̪əɾ dʒaːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː säːiːkəl ʊt̪ːeː d̪əft̪əɾ dʒäːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8005"
+    target: "ਇਹ ਬੱਸ ਸ਼ਹਿਰ ਜਾਂਦੀ ਹੈ।"
+    reading: "ih bass śahir jāṁdī hai."
+    ipa: "eː˥ bəsː ʃɛː˥ɾ dʒaːnd̪iː ɦɛː"
+    phonetic: "[eː˥ bəsː ʃɛː˥ɾ dʒäːn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8006"
+    target: "ਮੇਰੀ ਗੱਡੀ ਨਵੀਂ ਹੈ।"
+    reading: "merī gaḍḍī navīṁ hai."
+    ipa: "meːɾiː ɡəɖːiː nəʋĩː ɦɛː"
+    phonetic: "[meːɾiː ɡəɖːiː nəʋĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਵੀਂ", ref: "pa-1111" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8007"
+    target: "ਇਹ ਗੱਡੀ ਮੇਰੇ ਪਿਤਾ ਦੀ ਹੈ।"
+    reading: "ih gaḍḍī mere pitā dī hai."
+    ipa: "eː˥ ɡəɖːiː meːɾeː pɪt̪aː d̪iː ɦɛː"
+    phonetic: "[eː˥ ɡəɖːiː meːɾeː pɪt̪äː d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8008"
+    target: "ਮੈਨੂੰ ਇੱਕ ਟੈਕਸੀ ਚਾਹੀਦੀ ਹੈ।"
+    reading: "mainūṁ ikk ṭaiksī cāhīdī hai."
+    ipa: "mɛːnũː ɪkː ʈɛːksiː tʃaːɦiːd̪iː ɦɛː"
+    phonetic: "[mɛːnũː ɪkː ʈɛːksiː tʃäːɦiːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚਾਹੀਦੀ", ref: "pa-1030" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8009"
+    target: "ਕੀ ਸਟੇਸ਼ਨ ਨੇੜੇ ਹੈ?"
+    reading: "kī saṭeśan neṛe hai?"
+    ipa: "kiː səʈeːʃən neːɽeː ɦɛː"
+    phonetic: "[kiː səʈeːʃən neːɽeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8010"
+    target: "ਇਹ ਸਫ਼ਰ ਬਹੁਤ ਲੰਮਾ ਹੈ।"
+    reading: "ih safar bahut lammā hai."
+    ipa: "eː˥ səfəɾ bɔː˥t̪ ləmːaː ɦɛː"
+    phonetic: "[eː˥ səfəɾ bɔː˥t̪ ləmːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8011"
+    target: "ਜਹਾਜ਼ ਬਹੁਤ ਤੇਜ਼ ਹੈ।"
+    reading: "jahāz bahut tez hai."
+    ipa: "dʒəaː˥˩z bɔː˥t̪ t̪eːz ɦɛː"
+    phonetic: "[dʒəäː˥˩z bɔː˥t̪ t̪eːz ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8012"
+    target: "ਟਰੱਕ ਵਿੱਚ ਆਲੂ ਹਨ।"
+    reading: "ṭarakk vicc ālū han."
+    ipa: "ʈəɾəkː ʋɪtʃː aːluː ɦən"
+    phonetic: "[ʈəɾəkː ʋɪtʃː äːluː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]
