@@ -1,0 +1,57 @@
+# Kashmiri grammar unit postpositions. The smaller table the sources support: a noun or pronoun before the two postpositions that the dictionary pack (Wiktionary via kaikki.org) shows with a noun that the course teaches. In: the noun takes the dative ending -as before مَنٛز (mam̐z), as گامَس مَنٛز (village) and مٲدانَس مَنٛز (park, both in Wiktionary example sentences). With: اَتھٕ سٟتؠ (with the hand) and مےٚ سٟتؠ (with me, where بہٕ becomes مےٚ), both Wiktionary examples under سٟتؠ. The pack and the English Wikipedia page say that Kashmiri marks the locative, instrumental, genitive, comitative and allative by postpositions; no other course noun is seen before a course postposition in a source, so every other cell is empty (null) and is a gap. Not taught for lack of a source with a course noun: اَنٛدَر, مَنٛزٕ (from within, کُٹھِ مَنٛزٕ has an untaught noun), تھِے, أنٛدؠ أنٛدؠ and مَنٛزباگ. Readings and IPA come from tools/transcribe.py ks. Not checked by a Kashmiri speaker.
+schema: 1
+id: "ks-grammar-postpositions"
+part: "core"
+kind: "grammar"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["manz", "sat"]
+  entries:
+    - lemma: "گام"
+      key: "gam"
+      reading: "gām"
+      ipa: "ɡaːm"
+      forms:
+        "manz": "گامَس مَنٛز"
+        "sat": null
+      readings:
+        "manz": "gāmas mam̐z"
+      ipas:
+        "manz": "ɡaːmas mãz"
+    - lemma: "مٲدان"
+      key: "madan"
+      reading: "mạ̄dān"
+      ipa: "məːd̪aːn"
+      forms:
+        "manz": "مٲدانَس مَنٛز"
+        "sat": null
+      readings:
+        "manz": "mạ̄dānas mam̐z"
+      ipas:
+        "manz": "məːd̪aːnas mãz"
+    - lemma: "اَتھٕ"
+      key: "athu"
+      reading: "athụ"
+      ipa: "at̪ʰɨ"
+      forms:
+        "manz": null
+        "sat": "اَتھٕ سٟتؠ"
+      readings:
+        "sat": "athụ sụ̄t'"
+      ipas:
+        "sat": "at̪ʰɨ sɨːt̪ʲ"
+    - lemma: "بہٕ"
+      key: "bu"
+      reading: "bụ"
+      ipa: "bɨ"
+      forms:
+        "manz": null
+        "sat": "مےٚ سٟتؠ"
+      readings:
+        "sat": "me sụ̄t'"
+      ipas:
+        "sat": "me sɨːt̪ʲ"

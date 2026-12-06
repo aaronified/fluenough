@@ -1,0 +1,56 @@
+# Kashmiri grammar unit be-verb. The present of آسُن (āsun), to be, for each person and gender. Sources: the English Wikipedia page 'Kashmiri language' (Verbs, Tense: the present table, after Koul and Wali 2006) and the dictionary pack (Wiktionary via kaikki.org), whose present paradigm of کَرُن (karun) and nine other verbs gives the same auxiliary. The two sources agree on every masculine form and on the feminine I, you (one person) and she. For the feminine we and you (more than one person) Wikipedia has چھےٚ and چھَو while the pack has چھِ and چھِو: both are listed, Wikipedia's first. The negative and past forms are not in a source and are not taught. Readings and IPA come from tools/transcribe.py ks, never by hand. Not checked by a Kashmiri speaker.
+schema: 1
+id: "ks-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["i-m", "you-m", "he", "we-m", "youpl-m", "they-m", "i-f", "you-f", "she", "we-f", "youpl-f", "they-f"]
+  entries:
+    - lemma: "آسُن"
+      key: "asun"
+      reading: "āsun"
+      ipa: "aːsun"
+      forms:
+        "i-m": "چھُس"
+        "you-m": "چھُکھ"
+        "he": "چھُ"
+        "we-m": "چھِ"
+        "youpl-m": "چھِو"
+        "they-m": "چھِ"
+        "i-f": "چھَس"
+        "you-f": "چھَکھ"
+        "she": "چھےٚ"
+        "we-f": ["چھےٚ", "چھِ"]
+        "youpl-f": ["چھَو", "چھِو"]
+        "they-f": "چھےٚ"
+      readings:
+        "i-m": "chus"
+        "you-m": "chukh"
+        "he": "chu"
+        "we-m": "chi"
+        "youpl-m": "chiv"
+        "they-m": "chi"
+        "i-f": "chas"
+        "you-f": "chakh"
+        "she": "che"
+        "we-f": ["che", "chi"]
+        "youpl-f": ["chav", "chiv"]
+        "they-f": "che"
+      ipas:
+        "i-m": "t͡ʃʰus"
+        "you-m": "t͡ʃʰukʰ"
+        "he": "t͡ʃʰu"
+        "we-m": "t͡ʃʰi"
+        "youpl-m": "t͡ʃʰiʋ"
+        "they-m": "t͡ʃʰi"
+        "i-f": "t͡ʃʰas"
+        "you-f": "t͡ʃʰakʰ"
+        "she": "t͡ʃʰe"
+        "we-f": "t͡ʃʰe"
+        "youpl-f": "t͡ʃʰaʋ"
+        "they-f": "t͡ʃʰe"

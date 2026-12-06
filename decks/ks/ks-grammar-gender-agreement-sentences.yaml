@@ -1,0 +1,251 @@
+# Kashmiri grammar unit gender-agreement, sentences. A noun, its verb and a describing word, each in the gender and number of the noun. Each sentence is derived by the builder from the forms of ks-grammar-gender-agreement and ks-grammar-be-verb, in the order subject, verb, describing word seen in the dictionary pack's example sentences, and is not taken from a source. Readings and IPA come from tools/transcribe.py ks.
+schema: 1
+id: "ks-grammar-gender-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ks-4025"
+    target: "برٛور چھُ بۆڈ"
+    reading: "brōr chu boḍ"
+    ipa: "broːr t͡ʃʰu boɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "برٛور", ref: "ks-3121" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "بۆڈ", ref: "ks-0019" }
+    confusables:
+      - { id: "c1", word: "بٔڈ", reading: "bạḍ", kind: "word" }
+      - { id: "c2", word: "چھےٚ", reading: "che", kind: "word" }
+      - { id: "c3", word: "بٔڈؠ", reading: "bạḍ'", kind: "word" }
+  - id: "ks-4026"
+    target: "برٛٲر چھےٚ بٔڈ"
+    reading: "brạ̄r che bạḍ"
+    ipa: "brəːr t͡ʃʰe bəɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "برٛٲر", ref: "ks-3122" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "بٔڈ", base: "بۆڈ", reading: "boḍ" }
+    confusables:
+      - { id: "c1", word: "بۆڈ", reading: "boḍ", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "بَجِ", reading: "baji", kind: "word" }
+  - id: "ks-4027"
+    target: "کُل چھُ بۆڈ"
+    reading: "kul chu boḍ"
+    ipa: "kul t͡ʃʰu boɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کُل", ref: "ks-3099" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "بۆڈ", ref: "ks-0019" }
+    confusables:
+      - { id: "c1", word: "بٔڈ", reading: "bạḍ", kind: "word" }
+      - { id: "c2", word: "چھےٚ", reading: "che", kind: "word" }
+      - { id: "c3", word: "بٔڈؠ", reading: "bạḍ'", kind: "word" }
+  - id: "ks-4028"
+    target: "کُلؠ چھِ بٔڈؠ"
+    reading: "kul' chi bạḍ'"
+    ipa: "kulʲ t͡ʃʰi bəɖʲ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کُلؠ", base: "کُل", reading: "kul" }
+      - { word: "چھِ", base: "آسُن", reading: "āsun" }
+      - { word: "بٔڈؠ", base: "بۆڈ", reading: "boḍ" }
+    confusables:
+      - { id: "c1", word: "بۆڈ", reading: "boḍ", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "چھےٚ", reading: "che", kind: "word" }
+  - id: "ks-4029"
+    target: "گاو چھےٚ بٔڈ"
+    reading: "gāv che bạḍ"
+    ipa: "ɡaːʋ t͡ʃʰe bəɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "گاو", ref: "ks-3123" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "بٔڈ", base: "بۆڈ", reading: "boḍ" }
+    confusables:
+      - { id: "c1", word: "بۆڈ", reading: "boḍ", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "بَجِ", reading: "baji", kind: "word" }
+  - id: "ks-4030"
+    target: "گٲو چھےٚ بَجِ"
+    reading: "gạ̄v che baji"
+    ipa: "ɡəːʋ t͡ʃʰe bad͡ʒi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "گٲو", base: "گاو", reading: "gāv" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "بَجِ", base: "بۆڈ", reading: "boḍ" }
+    confusables:
+      - { id: "c1", word: "بٔڈ", reading: "bạḍ", kind: "word" }
+      - { id: "c2", word: "چھِ", reading: "chi", kind: "word" }
+      - { id: "c3", word: "بٔڈؠ", reading: "bạḍ'", kind: "word" }
+  - id: "ks-4031"
+    target: "کِتاب چھےٚ نٔو"
+    reading: "kitāb che nạv"
+    ipa: "kit̪aːb t͡ʃʰe nəʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتاب", ref: "ks-3073" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "نٔو", base: "نۆو", reading: "nov" }
+    confusables:
+      - { id: "c1", word: "نۆو", reading: "nov", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "نَوِ", reading: "navi", kind: "word" }
+  - id: "ks-4032"
+    target: "کِتابہٕ چھےٚ نَوِ"
+    reading: "kitābụ che navi"
+    ipa: "kit̪aːbɨ t͡ʃʰe naʋi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتابہٕ", base: "کِتاب", reading: "kitāb" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "نَوِ", base: "نۆو", reading: "nov" }
+    confusables:
+      - { id: "c1", word: "نٔو", reading: "nạv", kind: "word" }
+      - { id: "c2", word: "چھِ", reading: "chi", kind: "word" }
+      - { id: "c3", word: "نٔوؠ", reading: "nạv'", kind: "word" }
+  - id: "ks-4033"
+    target: "قَلَم چھُ نۆو"
+    reading: "qalam chu nov"
+    ipa: "qalam t͡ʃʰu noʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "قَلَم", ref: "ks-3071" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "نۆو", ref: "ks-2030" }
+    confusables:
+      - { id: "c1", word: "نٔو", reading: "nạv", kind: "word" }
+      - { id: "c2", word: "چھےٚ", reading: "che", kind: "word" }
+      - { id: "c3", word: "نٔوؠ", reading: "nạv'", kind: "word" }
+  - id: "ks-4034"
+    target: "ژۆٹ چھےٚ تٔژ"
+    reading: "ċoṭ che tạċ"
+    ipa: "t͡soʈ t͡ʃʰe t̪ət͡s"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ژۆٹ", ref: "ks-2143" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "تٔژ", base: "تۆت", reading: "tot" }
+    confusables:
+      - { id: "c1", word: "تۆت", reading: "tot", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "تَژٕ", reading: "taċụ", kind: "word" }
+  - id: "ks-4035"
+    target: "ژۄچہِ چھےٚ تَژٕ"
+    reading: "ċọci che taċụ"
+    ipa: "t͡sɔt͡ʃi t͡ʃʰe t̪at͡sɨ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ژۄچہِ", base: "ژۆٹ", reading: "ċoṭ" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "تَژٕ", base: "تۆت", reading: "tot" }
+    confusables:
+      - { id: "c1", word: "تٔژ", reading: "tạċ", kind: "word" }
+      - { id: "c2", word: "چھِ", reading: "chi", kind: "word" }
+      - { id: "c3", word: "تٔتؠ", reading: "tạt'", kind: "word" }
+  - id: "ks-4036"
+    target: "دۄد چھُ تۆت"
+    reading: "dọd chu tot"
+    ipa: "d̪ɔd̪ t͡ʃʰu t̪ot̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "دۄد", ref: "ks-2142" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "تۆت", ref: "ks-2013" }
+    confusables:
+      - { id: "c1", word: "تٔژ", reading: "tạċ", kind: "word" }
+      - { id: "c2", word: "چھےٚ", reading: "che", kind: "word" }
+      - { id: "c3", word: "تٔتؠ", reading: "tạt'", kind: "word" }
+  - id: "ks-4037"
+    target: "مول چھُ پرٛون"
+    reading: "mōl chu prōn"
+    ipa: "moːl t͡ʃʰu proːn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مول", ref: "ks-0013" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "پرٛون", ref: "ks-2009" }
+    confusables:
+      - { id: "c1", word: "پرٛٲنؠ", reading: "prạ̄n'", kind: "word" }
+      - { id: "c2", word: "چھےٚ", reading: "che", kind: "word" }
+      - { id: "c3", word: "پرٛانہِ", reading: "prāni", kind: "word" }
+  - id: "ks-4038"
+    target: "مٲج چھےٚ پرٛٲنؠ"
+    reading: "mạ̄j che prạ̄n'"
+    ipa: "məːd͡ʒ t͡ʃʰe prəːnʲ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مٲج", ref: "ks-0012" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "پرٛٲنؠ", base: "پرٛون", reading: "prōn" }
+    confusables:
+      - { id: "c1", word: "پرٛون", reading: "prōn", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "پرٛانہِ", reading: "prāni", kind: "word" }
+  - id: "ks-4039"
+    target: "مول چھُ اۆر"
+    reading: "mōl chu or"
+    ipa: "moːl t͡ʃʰu or"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مول", ref: "ks-0013" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "اۆر", ref: "ks-2005" }
+    confusables:
+      - { id: "c1", word: "أر", reading: "ạr", kind: "word" }
+      - { id: "c2", word: "چھےٚ", reading: "che", kind: "word" }
+      - { id: "c3", word: "أرؠ", reading: "ạr'", kind: "word" }
+  - id: "ks-4040"
+    target: "مٲج چھےٚ أر"
+    reading: "mạ̄j che ạr"
+    ipa: "məːd͡ʒ t͡ʃʰe ər"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مٲج", ref: "ks-0012" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "أر", base: "اۆر", reading: "or" }
+    confusables:
+      - { id: "c1", word: "اۆر", reading: "or", kind: "word" }
+      - { id: "c2", word: "چھُ", reading: "chu", kind: "word" }
+      - { id: "c3", word: "اَرِ", reading: "ari", kind: "word" }

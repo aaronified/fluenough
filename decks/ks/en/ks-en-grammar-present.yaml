@@ -1,0 +1,36 @@
+schema: 1
+id: "ks-en-grammar-present"
+kind: "layer"
+core: "ks-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present tense"
+license: "CC-BY-SA-4.0"
+description: "The present tense of nine verbs for each person, with the man's and the woman's forms. Taken from the dictionary pack (Wiktionary) and the English Wikipedia page for the Kashmiri language. Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "The present tense"
+  slot_name: "person and gender"
+  slots:
+    "i-m": "I, a man speaking: بہٕ (bụ)"
+    "you-m": "you, to one man: ژٕ (ċụ)"
+    "he": "he: سُہ (suh)"
+    "we-m": "we, men: أسؠ (ạs')"
+    "youpl-m": "you, to more than one man"
+    "they-m": "they, men: تِم (tim)"
+    "i-f": "I, a woman speaking: بہٕ (bụ)"
+    "you-f": "you, to one woman: ژٕ (ċụ)"
+    "she": "she: سۄ (sọ)"
+    "we-f": "we, women: أسؠ (ạs')"
+    "youpl-f": "you, to more than one woman"
+    "they-f": "they, women"
+  entries:
+    "karun": "to do"
+    "anun": "to bring"
+    "ranun": "to cook"
+    "havun": "to show; to explain"
+    "tulun": "to pick up"
+    "barun": "to fill; to insert"
+    "ravun": "to disappear, be lost"
+    "kadun": "to take out, bring out"
+    "zalun": "to burn, kindle"
+  notes: "The present tense, 'I am doing', is two words: the verb آسُن (āsun), 'to be', in the form for the subject (the table of the be-verb unit), then the verb with the ending -ān, کَران (karān) for کَرُن (karun), 'to do'. بہٕ چھُس کَران (bụ chus karān) is 'I am doing' for a man and بہٕ چھَس کَران (bụ chas karān) for a woman. Only the first word changes with the person and the gender; the -ān word stays the same, as in اَنان (anān) from اَنُن (anun). The stem is the infinitive without -un, and a few stems change their vowel before -ān, so use the table as it is. The same pattern says what is going on now and what someone does as a habit. For the cells for we and you (more than one person) with women, Wikipedia and the pack give different first words, چھےٚ (che) and چھَو (chav) against چھِ (chi) and چھِو (chiv); both are accepted."
