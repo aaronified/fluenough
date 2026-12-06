@@ -866,6 +866,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return nepali(text, hint)
     if lang == "mai":
         return maithili(text, hint)
+    if lang == "sd":
+        return sindhi(text, hint)
     if lang == "or":
         return odia(text, hint)
     if (lang, text) in WORDS:
@@ -8556,6 +8558,322 @@ def odia(text: str, hint: str | None = None) -> Transcription:
         unicodedata.normalize("NFC", "".join(reading).strip()),
         unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
         fitted)
+
+# --- Sindhi (sd) -------------------------------------------------------------
+
+# Sindhi in Devanagari, in Perso-Arabic with its short vowels written, and in
+# the Latin reading the decks print. The Perso-Arabic target normally omits
+# the short vowels, so its spelling alone does not say how a word is read:
+# the reading is then the `hint` (the card's reading), and the IPA is
+# derived from it, as for Pashto. Three routes, one scheme:
+#   Devanagari target -> reading (by letters) -> IPA (from the reading)
+#   Perso-Arabic + hint -> the hint is the reading -> IPA
+#   Perso-Arabic, no hint -> read only if it carries harakat (best effort)
+#   Latin text -> its own reading -> IPA
+# The IPA is always made from the reading, so the three cannot disagree.
+#
+# Reading scheme (based on ISO 15919; never claimed to follow it strictly):
+#   vowels  a ə   ā ɑː   i ɪ   ī iː   u ʊ   ū uː   e eː   o oː   ai æː
+#           au ɔː   (ô ɔː for ऑ); a short a i u is short, never lengthened;
+#           e and o have no short partner in Sindhi, so they carry no macron
+#   plain   k g ṅ  c j ñ  ṭ ḍ ṇ  t d n  p b m  y r l v  s h  ṛ ɽ
+#   aspir.  kh gh  ch jh  ṭh ḍh ṇh  th dh nh  ph bh mh  lh  ṛh (a letter + h)
+#   implos. b̄ ɓ  d̄ ɗ  j̄ ʄ  ḡ ɠ   (ٻ ڏ ڄ ڳ, Devanagari ॿ ॾ ॼ ॻ)
+#   loans   ś ʃ  ṣ ʂ  z z  k͟h x  ġ ɣ  f f  q q  ' ʔ
+#   nasal   m̐ nasalises the vowel before it (ँ, ں); ṁ is the anusvara, which
+#           is the homorganic nasal (ṅ ñ ṇ n m) before a stop after a short
+#           vowel, and nasalises the vowel otherwise
+#   a doubled letter is a long (geminate) consonant: kk ṭṭh; a hyphen keeps
+#   two letters apart (a-i is a then i, ai is one vowel)
+# Devanagari: the inherent vowel is ə inside a word and is not said at the
+# end of a word (Sindhi words end in a written short vowel: उभणु); a
+# halanta before ह after म न ण ल makes the aspirated sonorant (माण्हू
+# māṇhū). Perso-Arabic harakat: fatha a, kasra i, damma u, with ي/و: kasra +
+# ي ī, damma + و ū, fatha + ي ai, fatha + و au; a bare ي or و after a
+# consonant is e or o; ا is ā; shadda doubles; ھ aspirates the letter before
+# it; ں nasalises; ء with a vowel is a hiatus.
+# IPA: broad, after en.wikipedia "Sindhi language" (Phonology): ɓ ɗ ʄ ɠ;
+# dental t̪ d̪; retroflex ʈ ɖ ɳ, flap ɽ; t͡ɕ d͡ʑ ɲ ŋ; ʋ; ɪ ʊ ə short, other
+# vowels with ː; the lengthening of a consonant after a short vowel is not
+# written. en.wiktionary Module:sd-IPA was not reachable. Text CC BY-SA.
+_SD_C = {
+    "k": "k", "kh": "kʰ", "g": "ɡ", "gh": "ɡʱ", "ṅ": "ŋ",
+    "c": "t͡ɕ", "ch": "t͡ɕʰ", "j": "d͡ʑ", "jh": "d͡ʑʱ", "ñ": "ɲ",
+    "ṭ": "ʈ", "ṭh": "ʈʰ", "ḍ": "ɖ", "ḍh": "ɖʱ", "ṇ": "ɳ", "ṇh": "ɳʱ",
+    "t": "t̪", "th": "t̪ʰ", "d": "d̪", "dh": "d̪ʱ", "n": "n", "nh": "nʱ",
+    "p": "p", "ph": "pʰ", "b": "b", "bh": "bʱ", "m": "m", "mh": "mʱ",
+    "b̄": "ɓ", "d̄": "ɗ", "j̄": "ʄ", "ḡ": "ɠ",
+    "y": "j", "r": "r", "l": "l", "lh": "lʱ", "v": "ʋ",
+    "ṛ": "ɽ", "ṛh": "ɽʱ",
+    "ś": "ʃ", "ṣ": "ʂ", "s": "s", "h": "h", "z": "z",
+    "k͟h": "x", "ġ": "ɣ", "f": "f", "q": "q", "'": "ʔ",
+}
+_SD_V = {"a": ("ə", ""), "ā": ("ɑ", "ː"), "i": ("ɪ", ""), "ī": ("i", "ː"),
+         "u": ("ʊ", ""), "ū": ("u", "ː"), "e": ("e", "ː"), "ē": ("e", "ː"),
+         "o": ("o", "ː"), "ō": ("o", "ː"), "ai": ("æ", "ː"),
+         "au": ("ɔ", "ː"), "ô": ("ɔ", "ː")}
+_SD_C = {unicodedata.normalize("NFC", k): v for k, v in _SD_C.items()}
+_SD_V = {unicodedata.normalize("NFC", k): v for k, v in _SD_V.items()}
+_SD_NASAL = ("m̐", "ṁ")
+_SD_NASAL = tuple(unicodedata.normalize("NFC", k) for k in _SD_NASAL)
+_SD_TOKEN = re.compile("|".join(
+    re.escape(k) for k in sorted(
+        [*_SD_C, *_SD_V, *_SD_NASAL, "-"], key=len, reverse=True)))
+_SD_PUNCT = set(".,?!;:\"“”‘’()…؟،؛।॥")
+
+
+def sindhi_ipa(reading: str) -> str:
+    """Broad IPA of a Sindhi reading in the scheme above, NFC, with no
+    punctuation. Raises CannotRead on a letter the scheme does not use."""
+    out = []
+    for raw in unicodedata.normalize("NFC", reading.lower()).split():
+        w = "".join(c for c in raw if c not in _SD_PUNCT)
+        ph: list[list] = []
+        pos = 0
+        while pos < len(w):
+            m = _SD_TOKEN.match(w, pos)
+            if not m:
+                raise CannotRead(f"not a Sindhi reading letter: {w[pos]!r}")
+            t, pos = m.group(), m.end()
+            if t == "-":
+                continue
+            if t in _SD_NASAL:
+                if not ph or ph[-1][0] != "V":
+                    raise CannotRead(f"{t!r} needs a vowel before it")
+                ph[-1][3] = True
+            elif t in _SD_V:
+                ph.append(["V", *_SD_V[t], False])
+            else:
+                ipa = _SD_C[t]
+                asp = ipa[-1] if ipa[-1] in "ʰʱ" else ""
+                base = ipa[:-1] if asp else ipa
+                if ph and ph[-1][0] == "C" and ph[-1][1] == base and \
+                        not ph[-1][2]:
+                    ph[-1] = ["C", base + "ː", asp]
+                else:
+                    ph.append(["C", base, asp])
+        out.append("".join(
+            p[1] + p[2] if p[0] == "C" else
+            p[1] + ("̃" if p[3] else "") + p[2] for p in ph))
+    return unicodedata.normalize("NFC", " ".join(x for x in out if x))
+
+
+_SD_DEVA_C = {
+    "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "ṅ", "ॻ": "ḡ",
+    "च": "c", "छ": "ch", "ज": "j", "झ": "jh", "ञ": "ñ", "ॼ": "j̄",
+    "ट": "ṭ", "ठ": "ṭh", "ड": "ḍ", "ढ": "ḍh", "ण": "ṇ", "ॾ": "d̄",
+    "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n",
+    "प": "p", "फ": "ph", "ब": "b", "भ": "bh", "म": "m", "ॿ": "b̄",
+    "य": "y", "र": "r", "ल": "l", "व": "v", "श": "ś", "ष": "ṣ",
+    "स": "s", "ह": "h"}
+_SD_DEVA_NUKTA = {"क": "q", "ख": "k͟h", "ग": "ġ", "ज": "z", "फ": "f",
+                  "ड": "ṛ", "ढ": "ṛh"}
+_SD_DEVA_V = {"अ": "a", "आ": "ā", "इ": "i", "ई": "ī", "उ": "u", "ऊ": "ū",
+              "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au", "ऑ": "ô"}
+_SD_DEVA_M = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "े": "e",
+              "ै": "ai", "ो": "o", "ौ": "au", "ॉ": "ô"}
+_SD_HOMORGANIC = {
+    **dict.fromkeys(("k", "kh", "g", "gh", "ḡ", "ṅ"), "ṅ"),
+    **dict.fromkeys(("c", "ch", "j", "jh", "j̄", "ñ"), "ñ"),
+    **dict.fromkeys(("ṭ", "ṭh", "ḍ", "ḍh", "ṇ"), "ṇ"),
+    **dict.fromkeys(("t", "th", "d", "dh", "d̄", "n"), "n"),
+    **dict.fromkeys(("p", "ph", "b", "bh", "b̄", "m"), "m")}
+_SD_VIRAMA, _SD_NUKTA_SIGN = "्", "़"
+
+
+def _sd_deva_word(w: str) -> str:
+    """The reading of one Devanagari word."""
+    out: list[str] = []
+    n = len(w)
+    i = 0
+
+    def vowel_before() -> str:
+        # the vowel the output ends in, "" if it ends in a consonant
+        for v in ("ai", "au", "ā", "ī", "ū", "ô", "a", "i", "u", "e", "o"):
+            if "".join(out).endswith(v):
+                return v
+        return ""
+
+    while i < n:
+        c = w[i]
+        if c in _SD_DEVA_C:
+            r = _SD_DEVA_C[c]
+            i += 1
+            if i < n and w[i] == _SD_NUKTA_SIGN:
+                if c not in _SD_DEVA_NUKTA:
+                    raise CannotRead(f"{c + w[i]!r} is not a Sindhi letter")
+                r = _SD_DEVA_NUKTA[c]
+                i += 1
+            if r in ("m", "n", "ṇ", "l") and i + 1 < n and \
+                    w[i] == _SD_VIRAMA and w[i + 1] == "ह":
+                r += "h"                     # ल्ह, म्ह, ण्ह: aspirated
+                i += 2
+            if i < n and w[i] == _SD_VIRAMA:
+                out.append(r)
+                i += 1
+            elif i < n and w[i] in _SD_DEVA_M:
+                out.append(r + _SD_DEVA_M[w[i]])
+                i += 1
+            else:
+                # the inherent vowel, not said at the end of a word
+                out.append(r + ("a" if i < n else ""))
+        elif c in _SD_DEVA_V:
+            v = _SD_DEVA_V[c]
+            if vowel_before() == "a" and v[0] in "iu":
+                out.append("-")
+            out.append(v)
+            i += 1
+        elif c == "ं":
+            nxt = _SD_DEVA_C.get(w[i + 1]) if i + 1 < n else None
+            if nxt in _SD_HOMORGANIC and vowel_before() in ("a", "i", "u"):
+                out.append(_SD_HOMORGANIC[nxt])
+            else:
+                out.append("ṁ")
+            i += 1
+        elif c == "ँ":
+            out.append("m̐")
+            i += 1
+        elif c.isdigit():
+            out.append(str(unicodedata.digit(c)))
+            i += 1
+        else:
+            raise CannotRead(f"{c!r} is not a Sindhi Devanagari letter")
+    return "".join(out)
+
+
+_SD_ARAB_C = {
+    "ب": "b", "ٻ": "b̄", "ڀ": "bh", "پ": "p", "ت": "t", "ٿ": "th",
+    "ٽ": "ṭ", "ٺ": "ṭh", "ث": "s", "ج": "j", "ڄ": "j̄", "ڃ": "ñ",
+    "چ": "c", "ڇ": "ch", "ح": "h", "خ": "k͟h", "د": "d", "ڌ": "dh",
+    "ڏ": "d̄", "ڊ": "ḍ", "ڍ": "ḍh", "ذ": "z", "ر": "r", "ڙ": "ṛ",
+    "ز": "z", "س": "s", "ش": "ś", "ص": "s", "ض": "z", "ط": "t",
+    "ظ": "z", "ع": "'", "غ": "ġ", "ف": "f", "ڦ": "ph", "ق": "q",
+    "ڪ": "k", "ک": "k", "ڳ": "ḡ", "گ": "g", "ڱ": "ṅ", "ل": "l",
+    "م": "m", "ن": "n", "ڻ": "ṇ", "ه": "h", "ہ": "h", "ھ": "",
+    "ي": "y", "ی": "y", "ى": "y", "و": "v", "ا": "", "آ": "", "ء": "",
+    "ں": ""}
+_SD_HARAKA = {"َ": "a", "ِ": "i", "ُ": "u"}
+_SD_SUKUN, _SD_SHADDA, _SD_DAGGER = "ْ", "ّ", "ٰ"
+_SD_ARAB_MARKS = set("ًٌٍَُِّْٰ") | {"ٓ", "ٔ"}
+
+
+def _sd_arab_word(w: str) -> str:
+    """The reading of one Perso-Arabic word with its harakat. Best effort:
+    a bare ي or و is e or o, and a consonant with no mark before another
+    consonant, or at the end, has no vowel. Raises CannotRead for a word
+    with no short vowel mark and more than one consonant, which has no
+    reading to be derived (give a hint)."""
+    w = w.replace("ـ", "")
+    clusters: list[tuple[str, set]] = []
+    for c in w:
+        if c in _SD_ARAB_MARKS:
+            if not clusters:
+                raise CannotRead("a mark with no letter before it")
+            clusters[-1][1].add(c)
+        elif c in _SD_ARAB_C:
+            clusters.append((c, set()))
+        else:
+            raise CannotRead(f"{c!r} is not a Sindhi letter")
+    consonants = sum(1 for c, _ in clusters if c not in "اآءںھويیى")
+    if consonants > 1 and not any(m & set(_SD_HARAKA) for _, m in clusters):
+        raise CannotRead("no short vowels written: give the reading as a "
+                         "hint")
+    out: list[str] = []          # reading pieces
+    last = ""                    # "C" bare consonant, "M" vowel from a mark
+    hiatus = False               # after ء
+    for c, m in clusters:
+        mark = next((_SD_HARAKA[x] for x in m if x in _SD_HARAKA), "")
+        if c in "ويیى" and not mark and not m & {_SD_SHADDA, _SD_SUKUN} \
+                and out:
+            v = "ī" if c != "و" else "ū"
+            if last == "M" and out[-1] == ("i" if c != "و" else "u"):
+                out[-1] = v
+            elif last == "M" and out[-1] == "a":
+                out[-1] = "ai" if c != "و" else "au"
+            elif last == "C":
+                out.append("e" if c != "و" else "o")
+            else:
+                raise CannotRead("a vowel letter that carries no vowel")
+            last = "V"
+            continue
+        if c in "اآ":
+            if mark and c == "ا":
+                out.append(mark)         # alif carrying a short vowel
+                last = "M"
+            elif c == "آ" or not out or last == "C":
+                out.append("ā")
+                last = "V"
+            elif last == "M" and out[-1] == "a":
+                out[-1] = "ā"
+                last = "V"
+            else:
+                raise CannotRead("a vowel letter that carries no vowel")
+            continue
+        if c == "ء":
+            out.append("-")
+            if mark:
+                out.append(mark)
+            last = "V"
+            continue
+        if c == "ں":
+            if last not in ("V", "M"):
+                raise CannotRead("ں needs a vowel before it")
+            out.append("m̐")
+            continue
+        if c == "ھ":
+            if last not in ("C",) or not out:
+                raise CannotRead("ھ needs a consonant before it")
+            out[-1] += "h"
+            continue
+        r = _SD_ARAB_C[c]
+        if c in "ويیى" and (mark or m & {_SD_SUKUN, _SD_SHADDA}):
+            r = {"و": "v"}.get(c, "y")
+        out.append(r)
+        if _SD_SHADDA in m:
+            out.append(r)
+        last = "C"
+        if _SD_DAGGER in m:
+            out.append("ā")
+            last = "V"
+        elif mark:
+            out.append(mark)
+            last = "M"
+    return "".join(out)
+
+
+def sindhi(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by the scheme above.
+
+    Devanagari [text] (Sindhi Devanagari, with ॻ ॼ ॾ ॿ) is read by its
+    letters; [hint] is not needed. Perso-Arabic [text] has no short vowels,
+    so with a [hint] (the Latin reading) the hint is the reading and the IPA
+    is derived from it; with no hint the text is read only if its short
+    vowels are written. Latin [text] is its own reading. Raises CannotRead
+    on a letter the scheme does not use or a mix of scripts."""
+    text = unicodedata.normalize("NFC", text)
+    deva = any("ऀ" <= c <= "ॿ" and c not in "।॥" and not c.isdigit()
+               for c in text)
+    arab = any("؀" <= c <= "ۿ" or "ݐ" <= c <= "ݿ" for c in text)
+    if deva and arab:
+        raise CannotRead("Sindhi text mixes Devanagari and Perso-Arabic")
+    fitted = True
+    if arab and hint:
+        reading = unicodedata.normalize("NFC", hint.strip())
+        fitted = len(reading.split()) == len(text.split())
+    elif deva or arab:
+        pieces = []
+        for tok in re.findall(r"[^\s]+", text):
+            core = "".join(c for c in tok if c not in _SD_PUNCT)
+            r = _sd_deva_word(core) if deva else _sd_arab_word(core)
+            pieces.append(tok.replace(core, r) if core else tok)
+        reading = " ".join(pieces)
+        reading = reading.translate(str.maketrans({"।": ".", "॥": ".",
+                                                   "؟": "?", "،": ",",
+                                                   "؛": ";"}))
+    else:
+        reading = text
+    return Transcription(unicodedata.normalize("NFC", reading),
+                         sindhi_ipa(reading), fitted)
 
 
 def main(argv: list[str]) -> int:
