@@ -687,3 +687,32 @@
     # such a measurement, with a `normalise` list and an `agree` guard.
     name: "Standard Sindhi (Devanagari and Perso-Arabic); no Wiktionary form is taken (rules only)"
     untagged: false
+
+"kok":
+  dump: "Konkani"
+  variety:
+    # Rules only, as Maithili, Sindhi, Nepali, Odia and Punjabi: no Wiktionary
+    # form is taken (untagged: false, no notes, no tags) and nothing is
+    # imported. A kaikki Konkani dump exists, but en.wiktionary has no
+    # Module:kok-IPA, and its Konkani pronunciations are written by hand and
+    # differ from one another (ə or ɵ, ɑː or a), so they are no one variety to
+    # take. Every Konkani card takes its narrow form from
+    # decks/kok/kok-phonetics.yaml (on decks-live), in one convention. The
+    # broad `ipa` comes from `konkani()` in tools/transcribe.py (PR #1979):
+    # ɵ for the inherent vowel, no length mark (length is not phonemic),
+    # nasal vowels for both ं and ँ, t͡ɕ t͡ɕʰ d͡ʑ d͡ʑʱ for the च series, ɕ for
+    # श and ष, ɭ for ळ, ʋ for व, and the murmured sonorants mʱ nʱ ɳʱ ʋʱ lʱ ɾʱ.
+    # The rules file may hold only what en.wikipedia.org "Konkani language"
+    # (Phonology; CC BY-SA 4.0, as read for the engine on 2026-12-06) states
+    # and the derive tool can express. Left out, with the reason: the
+    # open-mid and close-mid vowel alternation and ʌ as a phoneme apart from ɵ
+    # (the page calls the alternation "opaque due to vowel deletion", so no
+    # regular context), t͡s d͡z for the च series (the page names two affricate
+    # series but does not say which letter is which), the retroflex lateral
+    # flap for ळ (a letter the validator does not take), palatalisation of
+    # obstruents (no context given) and any stress (the page says it is
+    # predictable and non-phonemic). This entry was not measured against a
+    # Wiktionary dump: flip `untagged` to true only after such a measurement,
+    # with a `normalise` list and an `agree` guard.
+    name: "Standard Konkani (Devanagari); no Wiktionary form is taken (rules only)"
+    untagged: false
