@@ -1,0 +1,28 @@
+schema: 1
+id: "sd-en-grammar-gender-agreement"
+kind: "layer"
+core: "sd-grammar-gender-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Masculine, feminine, one and more"
+license: "CC-BY-SA-4.0"
+description: "How a Sindhi noun, the describing word big and the word of change for masculine and feminine, one and more than one. Derived from the English Wikipedia page for the Sindhi language and the dictionary pack. Not yet checked by a Sindhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Masculine, feminine, one and more"
+  slot_name: "form"
+  slots:
+    "msg": "masculine, one"
+    "mpl": "masculine, more than one"
+    "fsg": "feminine, one"
+    "fpl": "feminine, more than one"
+  entries:
+    "vado": "big"
+    "jo": "of (it agrees with the thing owned)"
+    "chokiro": "boy, girl"
+    "dado": "paternal grandfather, grandmother"
+    "chaco": "paternal uncle, aunt"
+    "mamo": "maternal uncle, aunt"
+    "nano": "maternal grandfather, grandmother"
+    "zal": "woman, wife"
+    "bheni": "sister"
+  notes: "Sindhi nouns are masculine or feminine, one or more than one. Many masculine nouns end in -o, and the plural ends in -ā: ڇوڪرو (chokiro), boy, ڇوڪرا (chokirā), boys. The feminine partner of a person word often ends in -ī: ڇوڪري (chokirī), girl, ڏاڏي (d̄ād̄ī), grandmother, from ڏاڏو (d̄ād̄o), grandfather. A feminine noun without -ī adds -ūṁ for more than one: زال (zāl), woman, زالون (zālūṁ); ڀيڻ (bheṇ), sister, ڀيڻون (bheṇūṁ). The describing word and جو (jo), of, follow the thing described or owned: وڏو (vad̄o), وڏا (vad̄ā), وڏي (vad̄ī) and وڏيون (vad̄iyūṁ) for big; جو (jo), جا (jā), جي (jī) and جون (jūṁ) for of. Not every noun changes in the plural: ٻار (b̄āru), child, and شاگرد (śāgirdu), student, keep their spelling, and the describing word shows the number. A cell is empty where no source was found: the plural of a feminine partner such as girl, and the masculine of a word that has none. Only the dictionary pack's table for big shows a describing word in full, so no other describing word is taught here. The forms are from the English Wikipedia page for the Sindhi language and from the dictionary pack."

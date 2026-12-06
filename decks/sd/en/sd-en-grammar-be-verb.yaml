@@ -1,0 +1,22 @@
+schema: 1
+id: "sd-en-grammar-be-verb"
+kind: "layer"
+core: "sd-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: the present"
+license: "CC-BY-SA-4.0"
+description: "The present of the Sindhi verb 'to be', for each person. Derived from Grierson's table as printed on the English Wikipedia page for the Sindhi language. Not yet checked by a Sindhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "To be: the present"
+  slot_name: "person"
+  slots:
+    "aun": "I: آئون (āūṁ)"
+    "tun": "you (one person): تون (tūṁ)"
+    "hu": "he, she: هو (hū), هوءَ (hūa)"
+    "asin": "we: اسين (asīṁ)"
+    "tavhin": "you (more than one person): توهين (tavhīṁ)"
+    "hi": "they, these: هي (hī)"
+  entries:
+    "ahe": "is, am, are (the present of هئڻ (huaṇu), to be)"
+  notes: "آهي (āhe) is the present of هئڻ (huaṇu), 'to be': one verb for am, is and are. It changes with the person: آهيان (āhiyāṁ) for I, آهين (āhīṁ) for you (one person), آهي (āhe) for he, she or it, آهيون (āhiyūṁ) for we, آهيو (āhiyo) for you (more than one person) and آهن (āhin) for they. The one verb says what someone is, آئون شاگرد آهيان (āūṁ śāgirdu āhiyāṁ), I am a student, and where someone is, آئون هتي آهيان (āūṁ hite āhiyāṁ), I am here. The verb comes last in the sentence. The forms are from Grierson's table of the verb, as printed on the English Wikipedia page for the Sindhi language; for they, the page's table has آهني (āhini), and آهن (āhin) is the spelling in the page's text of the Universal Declaration of Human Rights. The negative forms are not taught because no source for them was reached."

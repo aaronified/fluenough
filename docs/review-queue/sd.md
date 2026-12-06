@@ -996,3 +996,27 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-0103 | sound-differences | note | The gloss 'paternal grandfather' is the dictionary's; the pack also lists دادو for 'elder brother; father'; confirm the two words are not confused | SD-100 | 2026-12-06 |
 | sd-0126 | sound-differences | word | پاڻ 'self' is given as a pronoun with no vowel after the ṇ (the dictionary's spelling पाण); confirm the reading and that no final vowel is said | SD-100 | 2026-12-06 |
 | sd-0102 | sound-differences | note | ڄار is paired with ٻار (sd-0023) as two implosives made at different places; confirm that the pair is a useful contrast | SD-100 | 2026-12-06 |
+| unit-level | grammar-be-verb | example | sentences sd-4000 to sd-4015 are derived from course words and the table, not taken from a source: confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-be-verb | word | the negative forms of the present of be (ناهيان, ناهين, ناهي, ناهيون, ناهيو, ناهن) had no source and are not taught: supply and confirm them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-be-verb | word | third plural آهن is taken from the UDHR text on Wikipedia while Grierson's table has آهني: confirm which is standard | SD-grammar | 2026-12-06 |
+| unit-level | grammar-be-verb | ipa | readings and ipa come from tools/transcribe.py sd on the Devanagari spelling: confirm the vowels of آهيان, آهيون and آهيو | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | example | sentences sd-4100 to sd-4114 are derived from course words, not taken from a source: confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | the oblique of ڇوڪرو and ڏاڏو is spelled like the girl and grandmother words in print: confirm that print does not mark the difference | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | the table gives no genitive for we, so that cell is empty; اسان جو is not taught: confirm and add | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | oblique singulars of ٻار, شاگرد, ڀيڻ and زال are taken as unchanged from the pack and Wikipedia tables: confirm | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | example | sd-4113 uses کي for having (مون کي ٽي ڀائر آهن) and is derived: confirm it is natural beside مون وٽ | SD-grammar | 2026-12-06 |
+| sd-4113 | grammar-postpositions | word | the plural ڀائر (4113, 4210) and the unchanged oblique ڀاءُ (4101, 4109) have no source in the dictionary pack: confirm both | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | note | ڏانهن has no sentence because the motion verbs come later and no static sentence is natural: confirm and add one in the present unit | SD-grammar | 2026-12-06 |
+| unit-level | grammar-postpositions | word | the other markers (مان, تان, منجهه, تائين, سنڌو, ڪني) and the longer ones such as جي اندر are not taught: add them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | word | the feminine plurals of ڇوڪري, ڏاڏي, چاچي, مامي and ناني had no source and their cells are empty: supply and confirm them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | word | only the pack's table for وڏو shows a describing word in full; the same pattern for ڪارو, ننڍو and others is not taught: confirm it and add them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | example | sd-4203 glosses وڏيون as big for sisters; confirm whether elder is the natural sense and add it to the gloss of وڏو | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | word | ڀيڻ has a second plural ڀيڻان in the pack, not taught beside ڀيڻون: confirm which is common | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | word | only masculine participles are taught; the feminine -andī and plural -andiyūṁ had no source: supply and confirm them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | word | participles of transitive verbs (ڏسڻ, لکڻ, پڙهڻ, ڪرڻ) had no source for -ando or -īndo and are not taught; only کائڻ and ڏئڻ are: supply them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | note | the present with ٿو and ٿي (مان ڪريان ٿو) is not taught, no source was reached: confirm and add | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | example | sentences sd-4300 to sd-4315 are derived from course words, not taken from a source; confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | word | only intransitive imperatives (-u, -o) are in the table; transitive -i and -yo forms and the polite ones in -جو (ڪجو) had no table: supply them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | word | ڏيءُ is the pack's command to one person for ڏئڻ; its plural had no source and is not taught: confirm and add | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | example | sentences sd-4400 to sd-4415 are derived from course words, not taken from a source; confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | ipa | the singular command has a light final -u in the reading (acu) that print does not write: confirm how it is said | SD-grammar | 2026-12-06 |

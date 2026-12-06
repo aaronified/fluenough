@@ -1,0 +1,155 @@
+schema: 1
+id: "sd-en-grammar-present-sentences"
+kind: "layer"
+core: "sd-grammar-present-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "What someone does: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short Sindhi sentences for what someone does regularly, with men and boys as the doers. Written by the deck builder from course words, not taken from a source. Not yet checked by a Sindhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "sd-4300":
+    native: "I live here."
+    notes:
+      "n1": "رهندو (rahando) is the participle of رهڻ (rahaṇu), to stay or live, and آهيان (āhiyāṁ) says it is a habit. Said by a man."
+    bases:
+      "آهيان": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "رهندا (rahandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهين (āhīṁ) goes with تون (tūṁ), 'you' to one person, not with the subject here." }
+  "sd-4301":
+    native: "You come here."
+    notes:
+      "n1": "اچندو (acando) is the root اچ (ac) with -ando. آهين (āhīṁ) goes with تون (tūṁ)."
+    bases:
+      "آهين": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "اچندا (acandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهيان (āhiyāṁ) goes with آئون (āūṁ), 'I', not with the subject here." }
+  "sd-4302":
+    native: "He sleeps."
+    notes:
+      "n1": "The sentence says he sleeps as a habit, not at this moment. سمهندو (sumahando) comes from سمهڻ (sumahaṇu)."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "سمهندا (sumahandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهن (āhin) goes with هي (hī), 'they', not with the subject here." }
+  "sd-4303":
+    native: "We walk together."
+    notes:
+      "n1": "هلندا (halandā) ends in -ā because the subject is more than one person. گڏ (gad̄u) means together."
+    bases:
+      "آهيون": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "هلندو (halando) is the participle for one person or thing, but this sentence has more than one." }
+      "c2": { why: "آهيان (āhiyāṁ) goes with آئون (āūṁ), 'I', not with the subject here." }
+  "sd-4304":
+    native: "You (more than one person) dance."
+    notes:
+      "n1": "آهيو (āhiyo) goes with توهين (tavhīṁ), and the participle نچندا (nacandā) is the plural."
+    bases:
+      "آهيو": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "نچندو (nacando) is the participle for one person or thing, but this sentence has more than one." }
+      "c2": { why: "آهين (āhīṁ) goes with تون (tūṁ), 'you' to one person, not with the subject here." }
+  "sd-4305":
+    native: "These children laugh."
+    notes:
+      "n1": "ٻار (b̄āru), child, is spelled the same for one or more, and the plural shows in کلندا (khilandā) and آهن (āhin)."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "کلندو (khilando) is the participle for one person or thing, but this sentence has more than one." }
+      "c2": { why: "آهي (āhe) goes with هو (hū), 'he', or one other person, not with the subject here." }
+  "sd-4306":
+    native: "The child runs."
+    notes:
+      "n1": "With one child the participle is ڊڪندو (ḍukando) and the verb is آهي (āhe)."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڊڪندا (ḍukandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهن (āhin) goes with هي (hī), 'they', not with the subject here." }
+  "sd-4307":
+    native: "I eat bread."
+    notes:
+      "n1": "کائڻ (khāiṇu) has a root in -ā, so the participle is کائيندو (khāīṁdo), with -īndo. ماني (mānī) also means a meal."
+    bases:
+      "آهيان": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "کائيندا (khāīṁdā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهين (āhīṁ) goes with تون (tūṁ), 'you' to one person, not with the subject here." }
+  "sd-4308":
+    native: "The grandfather eats fruit."
+    notes:
+      "n1": "ڏاڏو (d̄ād̄o) is one man, so the participle is singular."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "کائيندا (khāīṁdā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهن (āhin) goes with هي (hī), 'they', not with the subject here." }
+  "sd-4309":
+    native: "We eat vegetables."
+    notes:
+      "n1": "کائيندا (khāīṁdā) is the plural participle, for اسين (asīṁ), we."
+    bases:
+      "آهيون": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "کائيندو (khāīṁdo) is the participle for one person or thing, but this sentence has more than one." }
+      "c2": { why: "آهيان (āhiyāṁ) goes with آئون (āūṁ), 'I', not with the subject here." }
+  "sd-4310":
+    native: "The father gives the child fruit."
+    notes:
+      "n1": "ڏيندو (d̄īṁdo) is the participle of ڏئڻ (d̄iaṇu), to give, as the dictionary pack has it. کي (khe) marks the child who is given the fruit."
+    bases:
+      "کي": "to, for the one it is done to"
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڏيندا (d̄īṁdā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهن (āhin) goes with هي (hī), 'they', not with the subject here." }
+  "sd-4311":
+    native: "The grandfather sits here."
+    notes:
+      "n1": "ويهڻ (vehaṇu), to sit, adds -ando to its root."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ويهندا (vehandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهيان (āhiyāṁ) goes with آئون (āūṁ), 'I', not with the subject here." }
+  "sd-4312":
+    native: "Where do you live?"
+    notes:
+      "n1": "ڪٿي (kithe), where, comes before the participle. آهين (āhīṁ) goes with تون (tūṁ)."
+    bases:
+      "آهين": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "رهندا (rahandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهيان (āhiyāṁ) goes with آئون (āūṁ), 'I', not with the subject here." }
+  "sd-4313":
+    native: "Where does he sleep?"
+    notes:
+      "n1": "The question word comes before the participle and the verb, as in the earlier sentences."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "سمهندا (sumahandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهن (āhin) goes with هي (hī), 'they', not with the subject here." }
+  "sd-4314":
+    native: "Where do you (more than one person) go?"
+    notes:
+      "n1": "وڃندا (vañandā) is the plural participle of وڃڻ (vañaṇu), to go, for توهين (tavhīṁ)."
+    bases:
+      "آهيو": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڃندو (vañando) is the participle for one person or thing, but this sentence has more than one." }
+      "c2": { why: "آهين (āhīṁ) goes with تون (tūṁ), 'you' to one person, not with the subject here." }
+  "sd-4315":
+    native: "The boy runs."
+    notes:
+      "n1": "One boy, so the participle ڊڪندو (ḍukando) is singular and the verb is آهي (āhe)."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڊڪندا (ḍukandā) is the participle for more than one person or thing, but this sentence has one." }
+      "c2": { why: "آهيون (āhiyūṁ) goes with اسين (asīṁ), 'we', not with the subject here." }
