@@ -1,12 +1,6 @@
 # Deck work queue: Maithili A1 plan
 
-**RESUMED (2026-12-06, owner: "Restart the deck works. 2 at a time.").** Maithili A1 is one of the two running language sessions (with Punjabi A1). It had been paused on 2026-12-04 (owner: one deck stream at a time).
-
-Done: engine `maithili()` (PR #1862 to main, reviewed, review fixes and the validator change allowing ᵊ pushed, main merged in); A1 decks built and pushed on `decks/mai-a1-wave1` (PR #1865 to decks-live: 25 word units, 3 script decks, sound differences, 17 grammar units with sentences decks, examples on all word cards; one Sonnet review, blockers fixed).
-Next: (1) merge #1862 to main, then re-run #1865's CI (its only red checks were the ᵊ IPA error, fixed by #1862's validator change) and merge it; (2) narrow IPA: `mai` entry in `tools/phonetic_languages.yaml` (main) and `decks/mai/mai-phonetics.yaml` + `phonetic` fields (decks-live); (3) `mai-facts.yaml` only if cheap; (4) native-speaker review of `docs/review-queue/mai.md`; (5) delete branches `decks/mai-a1-wave1`, `tools/mai-transcribe` after merge.
-Open PRs: #1862 (main), #1865 (decks-live).
-
-Status (2026-12-04): owner order: build Maithili (`mai`, tracker #1175) to the A1 mark of `mai-path.yaml` (unit 47, `mai-grammar-future`), then stop. No A2/B1, no genre decks. The shape follows [Deck-Work-Queue-NE](Deck-Work-Queue-NE.md) and [Deck-Work-Queue-UK](Deck-Work-Queue-UK.md): engine PR to main, deck PRs to decks-live.
+Status (2026-12-06): Maithili A1 is built and merged; narrow IPA is in review/CI. Scope is the A1 mark of `mai-path.yaml` (unit 47, `mai-grammar-future`); no A2/B1, no genre decks. The shape follows [Deck-Work-Queue-NE](Deck-Work-Queue-NE.md) (engine PR to main, deck PRs to decks-live).
 
 ## 1. Audit and decisions
 
@@ -26,10 +20,21 @@ Status (2026-12-04): owner order: build Maithili (`mai`, tracker #1175) to the A
 - **Not confirmed, kept out or marked unverified:** familiar second-person endings (छह vs छेँ, future -बेँ), the "mid" honorific level, third-person future endings other than जेताह, the definite -टा, नीक लगैत अछि.
 - **Engine choices that differ from the older hand-written cards** (tʃ, ɛ, ɾ): the whole course now uses the engine's style.
 
-## 3. State
-
-See the pull requests below; this section is updated when A1 is complete.
+## 3. Final state, 2026-12-06
 
 | PR | Base | What |
 |---|---|---|
-| #1862 | main | Engine `maithili()` and tests; one review, one bug (anusvara reading) fixed |
+| #1862 | main | Engine `maithili()` and tests, plus `ᵊ` allowed in the validator's IPA set. One review: anusvara reading fixed |
+| #1865 | decks-live | 25 word units (about 523 cards), 3 script decks (letters, vowel signs, conjuncts), sound differences, 17 grammar units with sentences decks, examples on all word cards, `docs/review-queue/mai.md`. One review: two blockers (ᵊ, honorific on own relatives) and nits fixed. Merged |
+| #1964 | main | `mai` entry in `tools/phonetic_languages.yaml` (rules only). One review (shared with #1965): no blockers |
+| #1965 | decks-live | `decks/mai/mai-phonetics.yaml` (one rule: post-vocalic ɖ/ɖʱ to ɽ/ɽʱ) and `phonetic` on 773 cards; only mai-0495 differs from its broad form. Merge after #1964 |
+
+Left for the owner:
+- A Maithili speaker's review of `docs/review-queue/mai.md`: every gloss and sentence is derived (no open Maithili dictionary); words dropped for no attestation (बड़द, पैंट, चादरि, जीह, अँगुरी, घुट्ना); छथि on brother, sister, wife; अहाँकेँ joined or apart; कए vs कऽ रहल (the engine cannot read ऽ).
+- Not taught as fact: familiar-you endings (छह/छेँ, future -बेँ), the mid honorific level, third-person future endings other than जेताह, the definite -टा.
+- A phonetician's review: inherent vowel ə vs ɔ; weak medial ᵊ vs deletion; final i/u transposition (अछि as əit͡ɕʰ) and nasal-adjacent nasalisation not modelled; ɖ to ɽ is free variation in the source, so the rule is weak (mai-0495 रेडियो shows [ɾeːɽɪjoː]); श/ष as s; व as ʋ everywhere; the engine's style (t͡ɕ, ə) replaced the old hand-written cards' tʃ and ɔ.
+- `mai-facts.yaml` not written (sources too thin to do it cheaply).
+- Clothes (10 of 27), quantities (12 of 28), market (4 of 8) are thin; closed-group set cards were not written.
+- Branches to delete after merge: `decks/mai-a1-wave1`, `tools/mai-transcribe`, `phonetics/mai-registry`, `phonetics/mai-wave1`.
+
+Lessons: kaikki has no Maithili dump (404), so the raw wiktextract dump and Maithili Wikipedia counts were the only usable sources. The engine's weak-schwa ᵊ was not in the validator's IPA set: check the validator before choosing IPA symbols. State the honorific rule in the builder brief, since frame sentences otherwise gave छथि to a speaker's own children.
