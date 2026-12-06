@@ -254,9 +254,13 @@ class DictionaryStanding {
     }
 
     void add(int n, String word) => (candidates[n] ??= <String>[]).add(word);
-    final missed = await lookUp(<(String, String)>[
-      for (final word in _byWord.keys) (word, reader.fold(word)),
-    ], (word) => word, add);
+    final missed = await lookUp(
+      <(String, String)>[
+        for (final word in _byWord.keys) (word, reader.fold(word)),
+      ],
+      (word) => word,
+      add,
+    );
     // A deck word written with a capital that the pack has in lower case.
     final lowered = <(String, String)>[
       for (final word in missed)

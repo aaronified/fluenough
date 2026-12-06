@@ -384,10 +384,12 @@ void main() {
       test('looking up the deck words reads each index shard once, however '
           'the decks order the words', () async {
         final reads = <String>[];
-        final reader = await DictionaryPackReader.open((file) async {
+        Future<Uint8List?> read(String file) {
           reads.add(file);
           return _fixture('es')(file);
-        }, cacheShards: 1);
+        }
+
+        final reader = await DictionaryPackReader.open(read, cacheShards: 1);
         // Words that alternate between the two index shards (a-niño, piar-).
         final standing = DictionaryStanding(<Card>[
           card('es-0001', 'pie'),
