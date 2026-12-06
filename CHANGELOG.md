@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Words tab hang fixed.** The Words tab no longer freezes when you open it or jump to a far letter.
 - **The tab you are on is easier to see.** In the bottom bar every tab now swaps its outline icon for a filled one when selected, including Words and Decks, which barely changed before.
 
 ## [0.15.0] - 2026-12-05

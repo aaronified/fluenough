@@ -227,22 +227,53 @@ class DictionaryStanding {
   Future<Map<int, List<String>>> wordMap(DictionaryPackReader reader) async {
     final candidates = <int, List<String>>{};
     var looked = 0;
-    for (final word in _byWord.keys) {
-      // Hand the thread back now and then: a language's decks hold
-      // thousands of words, and the lookups of cached shards never wait.
-      if (++looked % 200 == 0) await Future<void>.delayed(Duration.zero);
-      var numbers = await reader.headwordNumbers(word);
-      if (numbers.isEmpty) {
-        final lower = nfc(word.toLowerCase());
-        if (lower != word) numbers = await reader.headwordNumbers(lower);
+    // The lookups go in key order, so that the words of one index shard are
+    // looked up one after the other and the shard is unzipped once. In the
+    // order of the decks each lookup could land in another shard than the
+    // last, past the reader's few cached shards, and unzip it again: tens of
+    // thousands of unzips on the main isolate froze the Words tab of a big
+    // pack (Hindustani).
+    Future<List<String>> lookUp(
+      List<(String, String)> keyed,
+      String Function(String word) spelled,
+      void Function(int n, String word) found,
+    ) async {
+      final missed = <String>[];
+      keyed.sort((a, b) => a.$2.compareTo(b.$2));
+      for (final (word, _) in keyed) {
+        // Hand the thread back now and then: a language's decks hold
+        // thousands of words.
+        if (++looked % 200 == 0) await Future<void>.delayed(Duration.zero);
+        final numbers = await reader.headwordNumbers(spelled(word));
+        if (numbers.isEmpty) missed.add(word);
+        for (final n in numbers) {
+          found(n, word);
+        }
       }
-      for (final n in numbers) {
-        (candidates[n] ??= <String>[]).add(word);
-      }
+      return missed;
     }
+
+    void add(int n, String word) => (candidates[n] ??= <String>[]).add(word);
+    final missed = await lookUp(
+      <(String, String)>[
+        for (final word in _byWord.keys) (word, reader.fold(word)),
+      ],
+      (word) => word,
+      add,
+    );
+    // A deck word written with a capital that the pack has in lower case.
+    final lowered = <(String, String)>[
+      for (final word in missed)
+        if (nfc(word.toLowerCase()) != word)
+          (word, reader.fold(nfc(word.toLowerCase()))),
+    ];
+    await lookUp(lowered, (word) => nfc(word.toLowerCase()), add);
     final numbers = candidates.keys.toList()..sort();
     final mapped = <int, List<String>>{};
+    var read = 0;
     for (final n in numbers) {
+      // Hand the thread back now and then, so that frames are drawn.
+      if (++read % 200 == 0) await Future<void>.delayed(Duration.zero);
       final entry = await reader.entry(n);
       final spellings = <String>{
         _key(entry.headword),

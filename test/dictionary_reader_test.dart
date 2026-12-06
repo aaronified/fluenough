@@ -33,6 +33,45 @@ Future<List<String>> _ids(
 ];
 
 void main() {
+  group('reading shards', () {
+    test('many entries asked at once on a cold shard read it once', () async {
+      final reads = <String>[];
+      Future<Uint8List?> read(String file) {
+        reads.add(file);
+        return _fixture('es')(file);
+      }
+
+      final reader = await DictionaryPackReader.open(read);
+      reads.clear();
+      final entries = await Future.wait(<Future<DictionaryEntry>>[
+        for (var i = 0; i < 50; i++) reader.entry(i % 3),
+      ]);
+      expect(entries, hasLength(50));
+      expect(reads.where((f) => f == 'e0000.jsonl.gz'), hasLength(1));
+    });
+
+    test('a failed read is tried again by the next call', () async {
+      var failing = true;
+      var reads = 0;
+      Future<Uint8List?> read(String file) async {
+        if (file.startsWith('e')) {
+          reads++;
+          if (failing) return null;
+        }
+        return _fixture('es')(file);
+      }
+
+      final reader = await DictionaryPackReader.open(read);
+      await expectLater(
+        reader.entry(0),
+        throwsA(isA<DictionaryFormatException>()),
+      );
+      failing = false;
+      expect((await reader.entry(0)).number, 0);
+      expect(reads, 2);
+    });
+  });
+
   group('searching', () {
     test('an accent is optional, and the spelling typed comes first', () async {
       final reader = await _open('es');
@@ -379,6 +418,30 @@ void main() {
         expect(standing.levelsOf(await standing.wordMap(reader)), {
           entry.number: MasteryLevel.known,
         });
+      });
+
+      test('looking up the deck words reads each index shard once, however '
+          'the decks order the words', () async {
+        final reads = <String>[];
+        Future<Uint8List?> read(String file) {
+          reads.add(file);
+          return _fixture('es')(file);
+        }
+
+        final reader = await DictionaryPackReader.open(read, cacheShards: 1);
+        // Words that alternate between the two index shards (a-niño, piar-).
+        final standing = DictionaryStanding(<Card>[
+          card('es-0001', 'pie'),
+          card('es-0002', 'agua'),
+          card('es-0003', 'piar'),
+          card('es-0004', 'casa'),
+          card('es-0005', 'pio'),
+          card('es-0006', 'a'),
+        ], RecentAnswers(MemoryProgress().log));
+        reads.clear();
+        final map = await standing.wordMap(reader);
+        expect(map.keys, unorderedEquals(<int>[0, 1, 2, 6, 7]));
+        expect(reads.where((f) => f.startsWith('i')), hasLength(2));
       });
 
       test('one word with punctuation after it is a word, not a phrase', () {

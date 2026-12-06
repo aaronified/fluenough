@@ -436,7 +436,23 @@ class _DictionaryViewState extends State<_DictionaryView> {
       // not on the answers: worked out once per set of decks.
       final mapKey = '${decks.length}/${cards.length}';
       if (_wordMap == null || _wordMapKey != mapKey) {
-        final map = await standing.wordMap(reader);
+        final watch = Stopwatch()..start();
+        Map<int, List<String>>? map;
+        try {
+          map = await standing.wordMap(reader);
+        } finally {
+          // Visible in the app log, so that a slow pack shows next time, also
+          // when the build fails.
+          state.marks?.record(
+            'words: index build',
+            watch.elapsedMilliseconds,
+            extra: <String, Object?>{
+              'lang': widget.language,
+              'deckWords': standing.wordCount,
+              'matched': map?.length ?? 'failed',
+            },
+          );
+        }
         if (!mounted || run != _levelsRun) return;
         _wordMap = map;
         _wordMapKey = mapKey;
@@ -781,7 +797,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
   Widget _row(DictionaryPackReader reader, int n) => _WordRow(
     key: ValueKey<int>(n),
-    group: _group(reader, n),
+    group: () => _group(reader, n),
     levels: _levels,
     standing: _standing,
     onTap: _openEntry,
@@ -1164,7 +1180,13 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
 /// A word of the list, read from its shard: a [WordCard] of its headword
 /// group, nothing for an entry the group of an earlier one already draws.
-class _WordRow extends StatelessWidget {
+///
+/// The read starts after the frame the row was built in, and only if the row
+/// is still there. A jump to a far letter makes the list build every row
+/// before it in one layout (a sliver list finds its place by building from its
+/// first row), thousands of them, and each one is gone again in the same
+/// frame: those must not each start reading entries.
+class _WordRow extends StatefulWidget {
   const _WordRow({
     super.key,
     required this.group,
@@ -1173,40 +1195,60 @@ class _WordRow extends StatelessWidget {
     required this.onTap,
   });
 
-  final Future<List<DictionaryEntry>?> group;
+  final Future<List<DictionaryEntry>?> Function() group;
   final Map<int, MasteryLevel>? levels;
   final DictionaryStanding? standing;
   final void Function(int number, {String? form}) onTap;
 
   @override
-  Widget build(BuildContext context) => FutureBuilder<List<DictionaryEntry>?>(
-    future: group,
-    builder: (context, snapshot) {
-      final entries = snapshot.data;
-      if (entries == null) {
-        return SizedBox(
-          height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
-        );
-      }
-      MasteryLevel? level;
-      for (final e in entries) {
-        final at = levels?[e.number];
-        if (at != null && (level == null || at.index > level.index)) {
-          level = at;
+  State<_WordRow> createState() => _WordRowState();
+}
+
+class _WordRowState extends State<_WordRow> {
+  bool _reading = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) setState(() => _reading = true);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (!_reading) return const SizedBox(height: 72);
+    final levels = widget.levels;
+    final standing = widget.standing;
+    return FutureBuilder<List<DictionaryEntry>?>(
+      future: widget.group(),
+      builder: (context, snapshot) {
+        final entries = snapshot.data;
+        if (entries == null) {
+          return SizedBox(
+            height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
+          );
         }
-      }
-      return WordCard(
-        entries: entries,
-        level: level,
-        standingKnown: levels != null,
-        onlyInside:
-            level == MasteryLevel.fresh &&
-            standing != null &&
-            !entries.any(standing!.hasWordCard),
-        onTap: (n) => onTap(n),
-      );
-    },
-  );
+        MasteryLevel? level;
+        for (final e in entries) {
+          final at = levels?[e.number];
+          if (at != null && (level == null || at.index > level.index)) {
+            level = at;
+          }
+        }
+        return WordCard(
+          entries: entries,
+          level: level,
+          standingKnown: levels != null,
+          onlyInside:
+              level == MasteryLevel.fresh &&
+              standing != null &&
+              !entries.any(standing.hasWordCard),
+          onTap: (n) => widget.onTap(n),
+        );
+      },
+    );
+  }
 }
 
 /// The sticky header of a letter, pinned under the search while its words
