@@ -1,0 +1,47 @@
+# Deck work queue: Konkani A1 plan
+
+Status (2026-12-06): owner order: Konkani (`kok`, tracker #1174) to the A1 mark of `kok-path.yaml` (`kok-animals`), then stop. First words, phrasebook, A1 word and grammar units, script decks; no A2/B1, no genre decks. Written in Devanagari (the deck script); the pack's Kannada-script spellings are typed notes only. Shape follows [Deck-Work-Queue-SD](Deck-Work-Queue-SD.md) and [Deck-Work-Queue-PA](Deck-Work-Queue-PA.md): engine PR to main, deck PRs to decks-live, narrow IPA in its own PR.
+
+## 1. Audit and decisions (2026-12-06)
+
+| What | State |
+|---|---|
+| Language entry | `assets/languages.yaml`: `kok`, `iso639_3: kok`, scripts devanagari, kannada and malayalam. No new entry needed |
+| Before | decks-live: `kok-phrasebook` (20 cards), `kok-first-words` (40 cards), English layers, `kok-path.yaml` of 121 units with unit 1 built; a Konkani dictionary pack (1,135 entries, `dictionaries/kok/`, Wiktionary via kaikki.org, 1,004 entries with a Kannada-script spelling) |
+| Sources | The dictionary pack and en.wikipedia "Konkani language" (phonology and grammar). Wiktionary's Module:kok-IPA does not exist; Tatoeba has no Konkani export |
+| Engine | `konkani()` in `tools/transcribe.py` (PR #1979), reading based on ISO 15919 |
+
+## 2. What was learned
+
+- **Engine conventions:** `ɵ` is the inherent vowel; च and ज are the palatal affricates t͡ɕ and d͡ʑ, as a convention (Wikipedia gives both a ts/dz series and a palatal series without saying which letter is which); nasal vowels are used instead of homorganic nasals; a medial schwa is deleted. The validator does not allow a tilde on reading letters, so ṁ and m̐ are used.
+- **Gender:** neuter was added to the path's genders (the pack's `g` field has `n`). Gender comes only from the pack's `g`; a noun without it carries none.
+- **The pack is thin for some units:** pronouns (no तुमी), adverbs 13 of 54, quantities 15 of 33, location 8 of 15, numbers-big 8 of 14, food 40 of 69, market 6 of 8, transport 3 of 9, places 33 of 46, things 39 of 42, clothes 13 of 28. Numbers 14, 15, 17 and 18 and the words for May and Saturday are missing from the pack.
+- **Dropped words:** शेनवार is glossed Friday in the pack, so it was left out; सोंसप (kok-1019) was dropped for a doubtful "to stand" sense.
+- **Examples are derived frames**, not sourced sentences.
+- **Grammar is limited to what sources support.** Nine-column tables were not available: postpositions have -क, -ांक, -र, -नि, -त्ल्यान on eight nouns; there are no feminine or neuter plural cells; imperatives are only the sourced forms; of the present, only येव्चे is attested and the other rows are derived from Wikipedia's endings.
+- **Sentence decks of the grammar units use some words taught in later units**, through `ref`.
+
+## 3. Final state, 2026-12-06
+
+A1 stops here by the owner's order. Every PR had CI green and one Sonnet review, and was merged by the orchestrator once it merged. State below was read from GitHub on 2026-12-06.
+
+| PR | Base | What |
+|---|---|---|
+| #1979 | main | Engine `konkani()` in `tools/transcribe.py` and 22 tests. Merged |
+| #1983 | main | `kok` entry in `tools/phonetic_languages.yaml` (rules only). Merged |
+| #1980 | decks-live | Wave 1: sounds, three Devanagari script decks (letters 61, conjuncts 24, accent marks 7), units 2 to 10 (sound differences, questions, pronouns, family, numbers 11-20, about me). Merged |
+| #1982 | decks-live | Wave 2: 10 word units, kok-1000..1291, 289 words and 3 sets. Merged |
+| #1981 | decks-live | Wave 3: 10 word units, kok-2000..2216, 216 words and a compass set. Open |
+| #1985 | decks-live | Wave 4: five grammar units (be-verb, postpositions, gender-agreement, present, imperatives) with sentences decks, kok-3000..3409. Open |
+| #1986 | decks-live | Narrow IPA: `kok-phonetics.yaml` with one cited rule, `phonetic` on 762 cards, the older 58 cards' `ipa` regenerated from the engine. Open |
+
+Left for the owner:
+- A Konkani speaker's review of `docs/review-queue/kok.md`: every derived example and gloss, and the doubtful glosses मठ, आंग, कोप, पेटी, तोप, दिवो, मोल, गोड and काळंगी.
+- A phonetician's review of the engine choices (ɵ, the palatal affricates, nasal vowels, schwa deletion, the open and close-mid vowel pairs) and of the single ɖ to ɽ rule.
+- The stored readings of the older cards against the engine's convention (long and short e and o, nasal marks ẽ against ēṁ).
+- Konkani in Kannada and Malayalam script: only typed notes of the pack's Kannada spellings exist; no Malayalam. Goan Konkani (`gom`) is not built.
+- Sentence decks that use later-unit words, and the thin units (section 2). `kok-facts.yaml` was not written.
+- A2, B1 and every genre deck are out of scope.
+- Branches to delete after merge: `tools/kok-transcribe`, `phonetics/kok-registry`, `decks/kok-a1-wave1`, `decks/kok-a1-wave2`, `decks/kok-a1-wave3`, `decks/kok-a1-wave4`, `phonetics/kok-wave1`.
+
+Lessons: the validator needs a path grammar topic equal to the deck name (`present` and `imperatives`, not `present-tense` and `imperative`); prose readings must sit straight after the phrase, before a danda; use a gloss frame for two-sense glosses (मोल "cost, value"); drop a card whose pack gloss lists several senses when the sense is uncertain; derive candidate lists from the pack's own fields.
