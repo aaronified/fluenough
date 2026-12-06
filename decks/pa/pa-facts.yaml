@@ -1,0 +1,267 @@
+schema: 1
+id: pa-facts
+name: "Punjabi facts"
+kind: facts
+language: { code: pa, iso639_3: pan, name: Punjabi, script: gurmukhi, tts: pa-IN, icon: "ਪੰ" }
+license: "CC-BY-SA-4.0"
+description: "One true, surprising thing about Punjabi a day, in English, Bengali and Hindi. Each fact names the Wikipedia article it comes from. Not yet checked by a Punjabi speaker: please report any mistake."
+facts:
+  - id: pa-fact-001
+    tags: [history]
+    source: "https://en.wikipedia.org/wiki/Punjabi_language"
+    text:
+      en: "Punjabi is an Indo-Aryan language. Wikipedia says it emerged as an Apabhramsha, a late stage of the old Prakrits, from about the 7th century, and became stable by the 10th century."
+      bn: "পাঞ্জাবি একটি ইন্দো-আর্য ভাষা। উইকিপিডিয়া বলছে, এটি প্রাকৃতের পরবর্তী ধাপ অপভ্রংশ হিসেবে আনুমানিক সপ্তম শতক থেকে গড়ে উঠতে শুরু করে এবং দশম শতকের মধ্যে স্থিতিশীল হয়।"
+      hi: "पंजाबी एक भारतीय-आर्य भाषा है। विकिपीडिया के अनुसार यह प्राकृतों के बाद के चरण अपभ्रंश के रूप में लगभग सातवीं सदी से उभरी और दसवीं सदी तक स्थिर हो गई।"
+  - id: pa-fact-002
+    tags: [history]
+    source: "https://en.wikipedia.org/wiki/Punjabi_language"
+    text:
+      en: "Wikipedia's article on Punjabi gives about 156.7 million native speakers (figures from 2011 to 2023), which makes it the seventh most spoken native language in the world."
+      bn: "উইকিপিডিয়ার পাঞ্জাবি ভাষা নিবন্ধ অনুযায়ী (২০১১ থেকে ২০২৩ সালের হিসাব) পাঞ্জাবির মাতৃভাষী প্রায় ১৫ কোটি ৬৭ লক্ষ, যা একে বিশ্বের সপ্তম সর্বাধিক প্রচলিত মাতৃভাষা করেছে।"
+      hi: "विकिपीडिया के पंजाबी भाषा लेख के अनुसार (2011 से 2023 तक के आँकड़े) पंजाबी के लगभग 15 करोड़ 67 लाख मातृभाषी हैं, जो इसे दुनिया की सातवीं सबसे ज़्यादा बोली जाने वाली मातृभाषा बनाता है।"
+  - id: pa-fact-003
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Punjabi_language"
+    text:
+      en: "Punjabi is written in two scripts. Gurmukhi (gurmukhī), a script of the Indian family, is used in India. Shahmukhi (śāhmukhī), based on the Perso-Arabic script, is used in Pakistan. Wikipedia calls Punjabi a diagraphic language."
+      bn: "পাঞ্জাবি দুটি লিপিতে লেখা হয়। ভারতে ব্যবহৃত হয় ভারতীয় লিপি-পরিবারের গুরুমুখী (gurmukhī), আর পাকিস্তানে ব্যবহৃত হয় ফারসি-আরবি লিপি থেকে তৈরি শাহমুখী (śāhmukhī)। উইকিপিডিয়া পাঞ্জাবিকে দ্বিলিপিক ভাষা বলেছে।"
+      hi: "पंजाबी दो लिपियों में लिखी जाती है। भारत में भारतीय लिपि-परिवार की गुरमुखी (gurmukhī) चलती है और पाकिस्तान में फ़ारसी-अरबी लिपि पर आधारित शाहमुखी (śāhmukhī)। विकिपीडिया पंजाबी को द्विलिपिक भाषा कहता है।"
+  - id: pa-fact-004
+    tags: [history, words]
+    source: "https://en.wikipedia.org/wiki/Punjab"
+    text:
+      en: "The name Punjab comes from the Persian words panj, 'five', and āb, 'water'. The five waters are the rivers Jhelum, Chenab, Ravi, Sutlej and Beas. Punjabi has the same word for five: ਪੰਜ (pañj)."
+      bn: "'পাঞ্জাব' নামটি ফারসি পঞ্জ (panj, 'পাঁচ') আর আব (āb, 'জল') থেকে এসেছে। পাঁচ জল হলো ঝিলাম, চেনাব, রাভি, শতদ্রু ও বিপাশা নদী। পাঞ্জাবিতেও পাঁচের শব্দ একই: ਪੰਜ (pañj)।"
+      hi: "'पंजाब' नाम फ़ारसी के पंज (panj, 'पाँच') और आब (āb, 'पानी') से बना है। ये पाँच पानी झेलम, चिनाब, रावी, सतलुज और ब्यास नदियाँ हैं। पंजाबी में भी पाँच के लिए यही शब्द है: ਪੰਜ (pañj)।"
+  - id: pa-fact-005
+    tags: [history]
+    source: "https://en.wikipedia.org/wiki/Punjabi_language"
+    text:
+      en: "Standard Punjabi is based on Majhi, a dialect that sits between the Eastern Punjabi dialects (such as Malwai and Doabi) and Western Punjabi, also called Lahnda (which includes Saraiki and Pahari-Pothwari)."
+      bn: "প্রমিত পাঞ্জাবি মাঝি (Majhi) উপভাষার ওপর দাঁড়িয়ে আছে। এই উপভাষা পূর্ব পাঞ্জাবি উপভাষাগুলির (যেমন মালওয়াই ও দোয়াবি) এবং পশ্চিম পাঞ্জাবির (যাকে লান্ডাও বলা হয়, এতে সরাইকি ও পাহাড়ি-পোঠোহারি পড়ে) মাঝামাঝি অবস্থানে আছে।"
+      hi: "मानक पंजाबी माझी (Majhi) बोली पर आधारित है। यह बोली पूर्वी पंजाबी की बोलियों (जैसे मालवई और दोआबी) और पश्चिमी पंजाबी, जिसे लहंदा भी कहते हैं (इसमें सराइकी और पहाड़ी-पोठोहारी आती हैं), के बीच की बोली है।"
+  - id: pa-fact-006
+    tags: [status]
+    source: "https://en.wikipedia.org/wiki/Languages_with_official_status_in_India"
+    text:
+      en: "Punjabi is the official language of the Indian state of Punjab, an additional official language of Haryana and of Delhi, and one of the 22 languages listed in the Eighth Schedule of India's Constitution."
+      bn: "পাঞ্জাবি ভারতের পাঞ্জাব রাজ্যের সরকারি ভাষা, হরিয়ানা ও দিল্লির অতিরিক্ত সরকারি ভাষা এবং ভারতের সংবিধানের অষ্টম তফসিলে তালিকাভুক্ত ২২টি ভাষার একটি।"
+      hi: "पंजाबी भारत के पंजाब राज्य की राजभाषा है, हरियाणा और दिल्ली की अतिरिक्त राजभाषा है और भारत के संविधान की आठवीं अनुसूची में शामिल 22 भाषाओं में से एक है।"
+  - id: pa-fact-007
+    tags: [status, script]
+    source: "https://en.wikipedia.org/wiki/Punjabi_language"
+    text:
+      en: "Gurmukhi was adopted as the official script of Punjab, India, on 18 April 1968."
+      bn: "১৯৬৮ সালের ১৮ এপ্রিল গুরুমুখী ভারতের পাঞ্জাবের সরকারি লিপি হিসেবে গৃহীত হয়।"
+      hi: "18 अप्रैल 1968 को गुरमुखी को भारत के पंजाब की आधिकारिक लिपि के रूप में अपनाया गया।"
+  - id: pa-fact-008
+    tags: [history, script]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Gurmukhi is popularly believed to have been standardised and used by the second Sikh guru, Guru Angad (1504 to 1552). The same article adds that some scholars trace its development to before Guru Angad."
+      bn: "জনপ্রিয় বিশ্বাস, গুরুমুখীকে প্রমিত রূপ দেন ও ব্যবহার করেন দ্বিতীয় শিখ গুরু, গুরু অঙ্গদ (১৫০৪ থেকে ১৫৫২)। একই নিবন্ধ যোগ করেছে যে কিছু গবেষক এর বিকাশ গুরু অঙ্গদের আগে থেকে শুরু হয়েছিল বলে মনে করেন।"
+      hi: "लोकप्रिय मान्यता है कि गुरमुखी को दूसरे सिख गुरु, गुरु अंगद (1504 से 1552), ने मानक रूप दिया और इस्तेमाल किया। उसी लेख में यह भी जोड़ा गया है कि कुछ विद्वान इसका विकास गुरु अंगद से पहले का मानते हैं।"
+  - id: pa-fact-009
+    tags: [script, words]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "The name Gurmukhi (gurmukhī) is usually taken to mean 'the script of those guided by the Guru', the gurmukhs."
+      bn: "গুরুমুখী (gurmukhī) নামের সাধারণ অর্থ ধরা হয় 'গুরুর পথে চলা মানুষদের, অর্থাৎ গুরমুখদের লিপি'।"
+      hi: "गुरमुखी (gurmukhī) नाम का आम तौर पर यह अर्थ लिया जाता है: 'गुरु के बताए रास्ते पर चलने वालों, यानी गुरमुखों, की लिपि'।"
+  - id: pa-fact-010
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Modern Gurmukhi has 35 original letters, which is why it is also called ਪੈਂਤੀ (paiṁtī), 'the thirty-five'. They are traditionally set out in seven rows of five letters."
+      bn: "আধুনিক গুরুমুখীতে মূল অক্ষর ৩৫টি, তাই একে ਪੈਂਤੀ (paiṁtī), অর্থাৎ 'পঁয়ত্রিশ'ও বলা হয়। ঐতিহ্য অনুযায়ী অক্ষরগুলি সাতটি সারিতে, প্রতি সারিতে পাঁচটি করে সাজানো হয়।"
+      hi: "आधुनिक गुरमुखी में 35 मूल अक्षर हैं, इसीलिए इसे ਪੈਂਤੀ (paiṁtī), यानी 'पैंतीस', भी कहते हैं। परंपरा से ये अक्षर सात पंक्तियों में, हर पंक्ति में पाँच, सजाए जाते हैं।"
+  - id: pa-fact-011
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "The first three Gurmukhi letters are not consonants but carriers for vowels: ੳ (ūṛā), ਅ (aiṛā) and ੲ (īṛī). Other vowels are written by adding signs to one of these three."
+      bn: "গুরুমুখীর প্রথম তিনটি অক্ষর ব্যঞ্জন নয়, স্বরের বাহক: ੳ (ūṛā), ਅ (aiṛā) ও ੲ (īṛī)। অন্য স্বরগুলি এই তিনটির কোনো একটির সঙ্গে চিহ্ন জুড়ে লেখা হয়।"
+      hi: "गुरमुखी के पहले तीन अक्षर व्यंजन नहीं, स्वरों के वाहक हैं: ੳ (ūṛā), ਅ (aiṛā) और ੲ (īṛī)। बाकी स्वर इन्हीं तीन में से किसी में चिह्न जोड़कर लिखे जाते हैं।"
+  - id: pa-fact-012
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Gurmukhi has nine vowel signs that attach to a letter, and it also has its own digits, ੦ to ੯, called ਅੰਗੜੇ (aṅgaṛē). They are sometimes replaced by the standard Western numerals today."
+      bn: "গুরুমুখীতে অক্ষরের সঙ্গে জোড়া যায় এমন স্বরচিহ্ন নয়টি, আর এর নিজস্ব সংখ্যাচিহ্নও আছে, ੦ থেকে ੯ (০ থেকে ৯), যাদের নাম ਅੰਗੜੇ (aṅgaṛē)। আজকাল এগুলির জায়গায় কখনও কখনও আন্তর্জাতিক সংখ্যা ব্যবহার হয়।"
+      hi: "गुरमुखी में अक्षर से जुड़ने वाले नौ स्वर-चिह्न हैं और इसके अपने अंक भी हैं, ੦ से ੯ (0 से 9), जिन्हें ਅੰਗੜੇ (aṅgaṛē) कहते हैं। आज इनकी जगह कभी-कभी सामान्य पश्चिमी अंक इस्तेमाल होते हैं।"
+  - id: pa-fact-013
+    tags: [script, history]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Gurmukhi comes from the Sharada script. According to Wikipedia, it is the only major surviving member of the north-western group of scripts that Sharada belongs to."
+      bn: "গুরুমুখীর উৎস শারদা লিপি। উইকিপিডিয়ার মতে, শারদা যে উত্তর-পশ্চিমী লিপিগোষ্ঠীর অন্তর্গত, গুরুমুখী তার একমাত্র বড় টিকে থাকা সদস্য।"
+      hi: "गुरमुखी शारदा लिपि से निकली है। विकिपीडिया के अनुसार शारदा जिस उत्तर-पश्चिमी लिपि-समूह की है, गुरमुखी उसकी एकमात्र बड़ी जीवित सदस्य है।"
+  - id: pa-fact-014
+    tags: [script, pronunciation]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "A sign called ਅੱਧਕ (addak), ੱ, marks a doubled consonant. It goes above the letter before the doubled one, so ਇੱਕ (ikk), 'one', is said with a long k."
+      bn: "ਅੱਧਕ (addak) নামের চিহ্ন ੱ দ্বিত্ব ব্যঞ্জন বোঝায়। এটি দ্বিত্ব ব্যঞ্জনের আগের অক্ষরের মাথায় বসে, তাই ਇੱਕ (ikk), 'এক', উচ্চারিত হয় দীর্ঘ k দিয়ে।"
+      hi: "ਅੱਧਕ (addak) नाम का चिह्न ੱ दोहरे व्यंजन को दिखाता है। यह दोहराए गए अक्षर से पहले वाले अक्षर के ऊपर लगता है, इसलिए ਇੱਕ (ikk), 'एक', लंबे k के साथ बोला जाता है।"
+  - id: pa-fact-015
+    tags: [script, pronunciation]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Two signs mark a nasal sound in Gurmukhi: ਟਿੱਪੀ (ṭippī), ੰ, and ਬਿੰਦੀ (bindī), ਂ. A word such as ਹਾਂ (hāṁ), 'yes', ends in one of them."
+      bn: "গুরুমুখীতে নাসিক্য ধ্বনি বোঝাতে দুটি চিহ্ন আছে: ਟਿੱਪੀ (ṭippī), ੰ, ও ਬਿੰਦੀ (bindī), ਂ। ਹਾਂ (hāṁ), 'হ্যাঁ', শব্দটি এদের একটি দিয়ে শেষ হয়।"
+      hi: "गुरमुखी में नासिक्य ध्वनि दिखाने के लिए दो चिह्न हैं: ਟਿੱਪੀ (ṭippī), ੰ, और ਬਿੰਦੀ (bindī), ਂ। ਹਾਂ (hāṁ), 'हाँ', जैसा शब्द इनमें से एक पर ख़त्म होता है।"
+  - id: pa-fact-016
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Gurmukhi has only three subjoined letters, small forms written under another consonant. They are forms of ਹ (ha), ਰ (ra) and ਵ (va), so ਪ੍ਰ (pra) is ਪ (pa) with a small ਰ (ra) below."
+      bn: "গুরুমুখীতে মাত্র তিনটি পাদযুক্ত অক্ষর আছে, যা অন্য ব্যঞ্জনের নিচে বসা ছোট রূপ। এগুলি ਹ (ha), ਰ (ra) ও ਵ (va)-এর রূপ, তাই ਪ੍ਰ (pra) হলো ਪ (pa)-র নিচে ছোট ਰ (ra)।"
+      hi: "गुरमुखी में केवल तीन पदयुक्त अक्षर हैं, यानी किसी दूसरे व्यंजन के नीचे लिखे छोटे रूप। ये ਹ (ha), ਰ (ra) और ਵ (va) के रूप हैं, इसलिए ਪ੍ਰ (pra) असल में ਪ (pa) के नीचे छोटा ਰ (ra) है।"
+  - id: pa-fact-017
+    tags: [script, pronunciation]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Six extra consonants are made by adding a dot at the foot of an ordinary letter: ਸ਼ (śa), ਖ਼ (k͟ha), ਗ਼ (ġa), ਜ਼ (za), ਫ਼ (fa) and ਲ਼ (ḷa). Several of them write sounds that came into Punjabi from Persian and Arabic words."
+      bn: "সাধারণ অক্ষরের পায়ে একটি বিন্দু বসিয়ে ছয়টি বাড়তি ব্যঞ্জন তৈরি হয়েছে: ਸ਼ (śa), ਖ਼ (k͟ha), ਗ਼ (ġa), ਜ਼ (za), ਫ਼ (fa) ও ਲ਼ (ḷa)। এদের কয়েকটি এমন ধ্বনি লেখে যা ফারসি ও আরবি শব্দ হয়ে পাঞ্জাবিতে এসেছে।"
+      hi: "सामान्य अक्षर के पैर में एक बिंदु लगाकर छह अतिरिक्त व्यंजन बनते हैं: ਸ਼ (śa), ਖ਼ (k͟ha), ਗ਼ (ġa), ਜ਼ (za), ਫ਼ (fa) और ਲ਼ (ḷa)। इनमें से कई वे ध्वनियाँ लिखते हैं जो फ़ारसी और अरबी शब्दों के साथ पंजाबी में आईं।"
+  - id: pa-fact-018
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Gurmukhi"
+    text:
+      en: "Gurmukhi was added to the Unicode Standard in October 1991, with version 1.0. Its block runs from U+0A00 to U+0A7F."
+      bn: "১৯৯১ সালের অক্টোবরে ইউনিকোড স্ট্যান্ডার্ডের ১.০ সংস্করণে গুরুমুখী যুক্ত হয়। এর ব্লক U+0A00 থেকে U+0A7F পর্যন্ত।"
+      hi: "अक्टूबर 1991 में यूनिकोड मानक के संस्करण 1.0 में गुरमुखी जोड़ी गई। इसका ब्लॉक U+0A00 से U+0A7F तक है।"
+  - id: pa-fact-019
+    tags: [history, script]
+    source: "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+    text:
+      en: "The Guru Granth Sahib, the main scripture of Sikhism, is written entirely in Gurmukhi. Its compilation by Guru Arjan was completed on 29 August 1604, and it has 1,430 angs (pages)."
+      bn: "শিখ ধর্মের প্রধান ধর্মগ্রন্থ গুরু গ্রন্থ সাহিব সম্পূর্ণ গুরুমুখীতে লেখা। গুরু অর্জন এর সংকলন শেষ করেন ১৬০৪ সালের ২৯ আগস্ট, এবং এতে ১,৪৩০টি অঙ্গ (পৃষ্ঠা) আছে।"
+      hi: "सिख धर्म का मुख्य ग्रंथ गुरु ग्रंथ साहिब पूरी तरह गुरमुखी में लिखा है। गुरु अर्जन ने इसका संकलन 29 अगस्त 1604 को पूरा किया और इसमें 1,430 अंग (पृष्ठ) हैं।"
+  - id: pa-fact-020
+    tags: [history]
+    source: "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+    text:
+      en: "The Guru Granth Sahib is written in Gurmukhi, but its words come from several languages, including Punjabi, Lahnda, Sanskrit and various Hindi languages. Copies in these languages often carry the general title Sant Bhasha."
+      bn: "গুরু গ্রন্থ সাহিব লেখা গুরুমুখীতে, কিন্তু এর ভাষা একাধিক, যেমন পাঞ্জাবি, লান্ডা, সংস্কৃত ও নানা হিন্দি ভাষা। এসব ভাষার পাঠকে প্রায়ই সাধারণ নাম 'সন্ত ভাষা' (Sant Bhasha) দেওয়া হয়।"
+      hi: "गुरु ग्रंथ साहिब गुरमुखी में लिखा है, पर इसके शब्द कई भाषाओं से आते हैं, जैसे पंजाबी, लहंदा, संस्कृत और अनेक हिंदी भाषाएँ। इन भाषाओं के पाठ को अक्सर सामान्य नाम 'संत भाषा' (Sant Bhasha) दिया जाता है।"
+  - id: pa-fact-021
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Shahmukhi"
+    text:
+      en: "Shahmukhi is an abjad written from right to left. It developed from the Perso-Arabic alphabet and is usually written in the Nastaliq style, the same calligraphic hand used for Persian and Urdu."
+      bn: "শাহমুখী ডান থেকে বাঁ দিকে লেখা একটি আবজাদ। এটি ফারসি-আরবি বর্ণমালা থেকে গড়ে উঠেছে এবং সাধারণত নাস্তালিক শৈলীতে লেখা হয়, ফারসি ও উর্দুর জন্যও যে হাতের লেখার ধরন ব্যবহার হয়।"
+      hi: "शाहमुखी दाएँ से बाएँ लिखी जाने वाली एक अबजद लिपि है। यह फ़ारसी-अरबी वर्णमाला से विकसित हुई और आम तौर पर नस्तालीक़ शैली में लिखी जाती है, वही सुलेख-शैली जो फ़ारसी और उर्दू के लिए भी चलती है।"
+  - id: pa-fact-022
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Shahmukhi"
+    text:
+      en: "Wikipedia says Shahmukhi is identical to the Urdu alphabet but adds letters for Punjabi sounds, such as ٹ (ṭa), ڈ (ḍa) and ڑ (ṛa), which write the retroflex sounds, said with the tongue curled back."
+      bn: "উইকিপিডিয়ার মতে শাহমুখী উর্দু বর্ণমালার সঙ্গে অভিন্ন, তবে পাঞ্জাবি ধ্বনির জন্য বাড়তি অক্ষর যোগ করা হয়েছে, যেমন ٹ (ṭa), ڈ (ḍa) ও ڑ (ṛa), যারা মূর্ধন্য ধ্বনি, অর্থাৎ জিভ উল্টে বলা ধ্বনি, লেখে।"
+      hi: "विकिपीडिया के अनुसार शाहमुखी उर्दू वर्णमाला जैसी ही है, पर पंजाबी ध्वनियों के लिए उसमें अक्षर जोड़े गए हैं, जैसे ٹ (ṭa), ڈ (ḍa) और ڑ (ṛa), जो मूर्धन्य ध्वनियाँ, यानी जीभ मोड़कर बोली जाने वाली ध्वनियाँ, लिखते हैं।"
+  - id: pa-fact-023
+    tags: [script]
+    source: "https://en.wikipedia.org/wiki/Shahmukhi"
+    text:
+      en: "In Shahmukhi the short vowels are usually not written. Marks for them exist (zabar, zer and pesh), but they are left out, a habit inherited from Arabic script, so a reader works out the vowels from the word."
+      bn: "শাহমুখীতে হ্রস্ব স্বর সাধারণত লেখা হয় না। এদের চিহ্ন আছে (জবর, জের ও পেশ), কিন্তু আরবি লিপির অভ্যাস অনুযায়ী সেগুলি বাদ রাখা হয়, তাই পাঠককে শব্দ দেখে স্বর আন্দাজ করে নিতে হয়।"
+      hi: "शाहमुखी में छोटे स्वर आम तौर पर नहीं लिखे जाते। उनके चिह्न (ज़बर, ज़ेर और पेश) मौजूद हैं, पर अरबी लिपि की आदत के अनुसार छोड़ दिए जाते हैं, इसलिए पाठक शब्द देखकर स्वर समझ लेता है।"
+  - id: pa-fact-024
+    tags: [script, words]
+    source: "https://en.wikipedia.org/wiki/Shahmukhi"
+    text:
+      en: "The name Shahmukhi means roughly 'from the Shah's mouth'. Wikipedia describes it as a recent coinage, made to match the name Gurmukhi."
+      bn: "শাহমুখী নামের অর্থ মোটামুটি 'শাহের মুখ থেকে'। উইকিপিডিয়া একে সাম্প্রতিক কালে গড়া নাম বলেছে, যা গুরুমুখী নামের সঙ্গে মিলিয়ে তৈরি।"
+      hi: "शाहमुखी नाम का मोटा अर्थ है 'शाह के मुँह से'। विकिपीडिया इसे हाल में गढ़ा गया नाम बताता है, जो गुरमुखी नाम से मेल खाने के लिए बना।"
+  - id: pa-fact-025
+    tags: [history, script]
+    source: "https://en.wikipedia.org/wiki/Shahmukhi"
+    text:
+      en: "Punjabi written in the Perso-Arabic script is attested from the early 17th century. Wikipedia cites the view that it spread as a side effect of Mughal-era schooling, when Punjabi Muslims learned Persian."
+      bn: "ফারসি-আরবি লিপিতে লেখা পাঞ্জাবির নিদর্শন সপ্তদশ শতকের গোড়া থেকে পাওয়া যায়। উইকিপিডিয়া একটি মত তুলে ধরেছে যে মুঘল আমলের শিক্ষার আনুষঙ্গিক ফল হিসেবে এটি ছড়ায়, যখন পাঞ্জাবি মুসলমানেরা ফারসি শিখতেন।"
+      hi: "फ़ारसी-अरबी लिपि में लिखी पंजाबी के नमूने सत्रहवीं सदी की शुरुआत से मिलते हैं। विकिपीडिया यह मत बताता है कि यह मुग़ल-काल की शिक्षा के एक उप-प्रभाव के रूप में फैली, जब पंजाबी मुसलमान फ़ारसी सीखते थे।"
+  - id: pa-fact-026
+    tags: [script, pronunciation]
+    source: "https://en.wikipedia.org/wiki/Shahmukhi"
+    text:
+      en: "Shahmukhi writes Punjabi's aspirated (breathy) sounds with a separate letter, ھ (dōcashmī hē), 'the two-eyed he', placed after an ordinary consonant. It is mostly seen in these joined spellings. The letter ں shows a nasal sound."
+      bn: "শাহমুখী পাঞ্জাবির শ্বাসযুক্ত ধ্বনি লেখে আলাদা একটি অক্ষর দিয়ে, ھ (dōcashmī hē), 'দুই-চোখের হে', যা সাধারণ ব্যঞ্জনের পরে বসে। এটি মূলত এ ধরনের জোড়া বানানেই দেখা যায়। আর ں অক্ষরটি নাসিক্য ধ্বনি বোঝায়।"
+      hi: "शाहमुखी पंजाबी की महाप्राण (साँस वाली) ध्वनियाँ एक अलग अक्षर ھ (dōcashmī hē), 'दो आँखों वाला हे', से लिखती है, जो किसी सामान्य व्यंजन के बाद आता है। यह मुख्यतः ऐसी जुड़ी वर्तनियों में दिखता है। अक्षर ں नासिक्य ध्वनि दिखाता है।"
+  - id: pa-fact-027
+    tags: [pronunciation]
+    source: "https://en.wikipedia.org/wiki/Punjabi_phonology"
+    text:
+      en: "Punjabi is a tonal language: pitch can tell words apart. Wikipedia says this is unusual among the Indo-Aryan languages."
+      bn: "পাঞ্জাবি একটি সুরভেদী ভাষা: সুরের ওঠানামা দিয়ে শব্দ আলাদা হয়। উইকিপিডিয়া বলছে, ইন্দো-আর্য ভাষাগুলির মধ্যে এটি অস্বাভাবিক।"
+      hi: "पंजाबी एक स्वर-भेदक भाषा है: सुर के उतार-चढ़ाव से शब्द अलग होते हैं। विकिपीडिया के अनुसार भारतीय-आर्य भाषाओं में यह असामान्य बात है।"
+  - id: pa-fact-028
+    tags: [pronunciation]
+    source: "https://en.wikipedia.org/wiki/Punjabi_phonology"
+    text:
+      en: "Wikipedia says two tones are distinguished in Punjabi: falling and rising. About 75 percent of words have neither, and are said with a level tone."
+      bn: "উইকিপিডিয়া বলছে, পাঞ্জাবিতে দুটি সুর আলাদা করা যায়: পতনমুখী ও ঊর্ধ্বমুখী। প্রায় ৭৫ শতাংশ শব্দে কোনোটিই থাকে না, সেগুলি সমতল সুরে বলা হয়।"
+      hi: "विकिपीडिया के अनुसार पंजाबी में दो सुर अलग पहचाने जाते हैं: अवरोही और आरोही। लगभग 75 प्रतिशत शब्दों में इनमें से कोई नहीं होता और वे समतल सुर में बोले जाते हैं।"
+  - id: pa-fact-029
+    tags: [pronunciation, history]
+    source: "https://en.wikipedia.org/wiki/Punjabi_phonology"
+    text:
+      en: "Punjabi tones are thought to have arisen when the voiced aspirated consonants (gh, jh, ḍh, dh, bh) lost their breathy release. The pitch change stayed in the vowel next to them."
+      bn: "মনে করা হয়, পাঞ্জাবির সুর তৈরি হয়েছিল যখন ঘোষ মহাপ্রাণ ব্যঞ্জনগুলি (gh, jh, ḍh, dh, bh) তাদের শ্বাসের টান হারায়। সুরের পরিবর্তনটা থেকে যায় পাশের স্বরে।"
+      hi: "माना जाता है कि पंजाबी के सुर तब बने जब घोष महाप्राण व्यंजनों (gh, jh, ḍh, dh, bh) ने अपनी साँस वाली ध्वनि खो दी। सुर का बदलाव उनके पास वाले स्वर में रह गया।"
+  - id: pa-fact-030
+    tags: [pronunciation, script]
+    source: "https://en.wikipedia.org/wiki/Punjabi_phonology"
+    text:
+      en: "Because of the tones, a letter such as ਘ (gha) is not heard as 'gh' at the start of a word. In ਘੋੜਾ (ghoṛā), 'horse', it is said like k with a low tone on the vowel, unlike ਕੋੜਾ (koṛā), 'whip'."
+      bn: "সুরের কারণে ਘ (gha)-র মতো অক্ষর শব্দের শুরুতে 'gh' হিসেবে শোনা যায় না। ਘੋੜਾ (ghoṛā), 'ঘোড়া', শব্দে এটি k-এর মতো উচ্চারিত হয় আর স্বরে নিচু সুর আসে। ਕੋੜਾ (koṛā), 'চাবুক', শব্দে তা হয় না।"
+      hi: "सुरों के कारण ਘ (gha) जैसा अक्षर शब्द की शुरुआत में 'gh' नहीं सुनाई देता। ਘੋੜਾ (ghoṛā), 'घोड़ा', में यह k जैसा बोला जाता है और स्वर पर नीचा सुर आता है, जबकि ਕੋੜਾ (koṛā), 'कोड़ा', में ऐसा नहीं होता।"
+  - id: pa-fact-031
+    tags: [pronunciation]
+    source: "https://en.wikipedia.org/wiki/Punjabi_phonology"
+    text:
+      en: "Wikipedia's vowel table for Punjabi lists ten oral vowels, three short, centralised ones and seven peripheral ones. The peripheral vowels also have nasal counterparts."
+      bn: "উইকিপিডিয়ার পাঞ্জাবি স্বরধ্বনির ছকে দশটি মৌখিক স্বর আছে: তিনটি হ্রস্ব ও কেন্দ্রীয় আর সাতটি প্রান্তীয়। প্রান্তীয় স্বরগুলির নাসিক্য রূপও আছে।"
+      hi: "विकिपीडिया की पंजाबी स्वर-तालिका में दस मौखिक स्वर हैं: तीन छोटे, केंद्रीय स्वर और सात परिधीय स्वर। परिधीय स्वरों के नासिक्य रूप भी होते हैं।"
+  - id: pa-fact-032
+    tags: [pronunciation]
+    source: "https://en.wikipedia.org/wiki/Punjabi_phonology"
+    text:
+      en: "Punjabi doubles consonants, as in ਇੱਕ (ikk), 'one'. Wikipedia says nearly all consonants can be doubled; only ṇ, ṛ, h, r, v and y are not, except in borrowed words for the last four."
+      bn: "পাঞ্জাবিতে ব্যঞ্জন দ্বিত্ব হয়, যেমন ਇੱਕ (ikk), 'এক', শব্দে। উইকিপিডিয়া বলছে, প্রায় সব ব্যঞ্জনই দ্বিত্ব হতে পারে; কেবল ṇ, ṛ, h, r, v ও y হয় না, তবে শেষ চারটি ধার করা শব্দে হয়।"
+      hi: "पंजाबी में व्यंजन दोहरे होते हैं, जैसे ਇੱਕ (ikk), 'एक', में। विकिपीडिया के अनुसार लगभग सभी व्यंजन दोहरे हो सकते हैं; केवल ṇ, ṛ, h, r, v और y नहीं होते, हालाँकि अंतिम चार उधार के शब्दों में होते हैं।"
+  - id: pa-fact-033
+    tags: [grammar]
+    source: "https://en.wikipedia.org/wiki/Punjabi_grammar"
+    text:
+      en: "Punjabi is a subject-object-verb language, so the verb comes last: ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ (maiṁ cāh pīṁdā hāṁ) is literally 'I tea drink am'. It uses postpositions, small words after the noun, not prepositions before it."
+      bn: "পাঞ্জাবি কর্তা-কর্ম-ক্রিয়া ক্রমের ভাষা, তাই ক্রিয়া আসে শেষে: ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ (maiṁ cāh pīṁdā hāṁ) আক্ষরিক অর্থে 'আমি চা খাই আছি'। এতে বিভক্তির মতো ছোট শব্দ বসে বিশেষ্যের পরে, আগে নয়।"
+      hi: "पंजाबी कर्ता-कर्म-क्रिया क्रम की भाषा है, इसलिए क्रिया अंत में आती है: ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ (maiṁ cāh pīṁdā hāṁ) का शब्दशः अर्थ है 'मैं चाय पीता हूँ'। इसमें संज्ञा के बाद आने वाले छोटे शब्द, यानी परसर्ग, लगते हैं; पहले आने वाले पूर्वसर्ग नहीं।"
+  - id: pa-fact-034
+    tags: [grammar]
+    source: "https://en.wikipedia.org/wiki/Punjabi_grammar"
+    text:
+      en: "Punjabi nouns have two genders. The possessive ਦਾ (dā), 'of', behaves like an adjective: it agrees with the thing owned, not with the owner, as in ਮੁੰਡੇ ਦਾ ਘਰ (muṇḍē dā ghar), 'the boy's house'."
+      bn: "পাঞ্জাবি বিশেষ্যের দুটি লিঙ্গ। অধিকারবাচক ਦਾ (dā), 'এর', বিশেষণের মতো আচরণ করে: এটি মালিকের সঙ্গে নয়, মালিকানাধীন জিনিসের সঙ্গে মেলে, যেমন ਮੁੰਡੇ ਦਾ ਘਰ (muṇḍē dā ghar), 'ছেলেটির বাড়ি'।"
+      hi: "पंजाबी संज्ञाओं के दो लिंग होते हैं। संबंधसूचक ਦਾ (dā), 'का', विशेषण की तरह चलता है: वह मालिक से नहीं, बल्कि मालिकाना चीज़ से मेल खाता है, जैसे ਮੁੰਡੇ ਦਾ ਘਰ (muṇḍē dā ghar), 'लड़के का घर'।"
+  - id: pa-fact-035
+    tags: [grammar]
+    source: "https://en.wikipedia.org/wiki/Punjabi_grammar"
+    text:
+      en: "Punjabi marks the subject of a finished action on a transitive verb with ਨੇ (nē). Wikipedia calls this split ergativity: ਨੇ (nē) is used only in the perfective, not in every tense."
+      bn: "সকর্মক ক্রিয়ার সমাপ্ত কাজের কর্তাকে পাঞ্জাবি ਨੇ (nē) দিয়ে চিহ্নিত করে। উইকিপিডিয়া একে বিভক্ত কর্মকারক-কেন্দ্রিকতা (split ergativity) বলেছে: ਨੇ (nē) কেবল সম্পন্ন কালে বসে, সব কালে নয়।"
+      hi: "सकर्मक क्रिया के पूरे हो चुके काम के कर्ता पर पंजाबी ਨੇ (nē) लगाती है। विकिपीडिया इसे विभाजित कर्तृकारकता (split ergativity) कहता है: ਨੇ (nē) केवल पूर्ण काल में आता है, हर काल में नहीं।"
+  - id: pa-fact-036
+    tags: [grammar, words]
+    source: "https://en.wikipedia.org/wiki/Punjabi_grammar"
+    text:
+      en: "Punjabi tells a close 'you', ਤੂੰ (tūṁ), from a polite one, ਤੁਸੀਂ (tusīṁ). Wikipedia notes that the polite form is also grammatically plural."
+      bn: "পাঞ্জাবি ঘনিষ্ঠ 'তুই/তুমি', ਤੂੰ (tūṁ), আর সম্মানসূচক 'আপনি', ਤੁਸੀਂ (tusīṁ), আলাদা করে। উইকিপিডিয়া জানাচ্ছে, সম্মানসূচক রূপটি ব্যাকরণগতভাবে বহুবচনও।"
+      hi: "पंजाबी निकट वाले 'तू', ਤੂੰ (tūṁ), और आदर वाले 'आप', ਤੁਸੀਂ (tusīṁ), में फ़र्क़ करती है। विकिपीडिया बताता है कि आदर वाला रूप व्याकरण में बहुवचन भी होता है।"
+  - id: pa-fact-037
+    tags: [history]
+    source: "https://en.wikipedia.org/wiki/Punjabi_language"
+    text:
+      en: "Punjabi travelled with its speakers. Wikipedia reports about 670,000 native Punjabi speakers in Canada in the 2021 census, and about 300,000 in the United Kingdom in 2011."
+      bn: "পাঞ্জাবি তার ভাষাভাষীদের সঙ্গে দেশ-বিদেশে গেছে। উইকিপিডিয়া জানাচ্ছে, ২০২১ সালের জনগণনায় কানাডায় প্রায় ৬ লক্ষ ৭০ হাজার মাতৃভাষী ছিলেন, আর ২০১১ সালে যুক্তরাজ্যে প্রায় ৩ লক্ষ।"
+      hi: "पंजाबी अपने बोलने वालों के साथ दुनिया भर में गई। विकिपीडिया के अनुसार 2021 की जनगणना में कनाडा में लगभग 6 लाख 70 हज़ार पंजाबी मातृभाषी थे और 2011 में ब्रिटेन में लगभग 3 लाख।"
