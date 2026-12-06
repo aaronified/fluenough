@@ -758,6 +758,23 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
   bool _drawn(int i) => i >= _lo && i <= _hi;
 
+  bool _syncQueued = false;
+
+  /// After a build that shows the letters, looks again at which of them are
+  /// on the screen: the list can change under the same scroll offset with no
+  /// scroll event (a pill and back, a cleared search, a rotation, another text
+  /// size), and a letter that is on the screen must not be blank. It builds
+  /// again only if the range changed, so it settles.
+  void _queueRangeSync() {
+    if (_syncQueued) return;
+    _syncQueued = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _syncQueued = false;
+      if (!mounted || _jumping) return;
+      if (_updateRange(_builtOffsets())) setState(() {});
+    });
+  }
+
   /// The height each letter's words were last seen to have, for the block
   /// that stands in for them: a letter that is no longer drawn keeps it, so
   /// that nothing above the screen changes height when it goes.
@@ -917,6 +934,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
       0,
     );
     if (_view.pill != _Pill.all) {
+      _lo = 0;
+      _hi = 1;
       final numbers = _numbersFor(_view.pill) ?? const <int>[];
       if (_levels == null) {
         return const <Widget>[
@@ -940,6 +959,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
       ];
     }
     if (_sections.isEmpty) {
+      _lo = 0;
+      _hi = 1;
       if (manifest.entryCount == 0) return <Widget>[_emptyList(l10n, theme)];
       return <Widget>[
         SliverPadding(
@@ -952,6 +973,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
       ];
     }
     _rowHeight = _rowEstimate(context);
+    _queueRangeSync();
     final scaler = MediaQuery.textScalerOf(context);
     final headerExtent =
         (scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18)
@@ -1058,6 +1080,11 @@ class _DictionaryViewState extends State<_DictionaryView> {
     final theme = Theme.of(context);
     final service = state.dictionaries;
     final searching = _view.query.trim().isNotEmpty;
+    // A list that is not the lettered one has no letters to draw: start over.
+    if (searching) {
+      _lo = 0;
+      _hi = 1;
+    }
     final listing = service.listingOf(widget.language);
     final updateReady =
         service.stateOf(widget.language) == DictionaryPackState.updateReady;

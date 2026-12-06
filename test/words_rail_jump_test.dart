@@ -187,4 +187,43 @@ void main() {
     // words of about 100 px).
     expect(_offset(tester) - start, greaterThan(2200));
   });
+
+  testWidgets(
+    'letters that come on the screen with no scroll event are drawn',
+    (tester) async {
+      await _open(tester, _letters);
+      tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(3);
+      await tester.pumpAndSettle();
+      // A taller window (a rotation, a split screen ending): the same offset,
+      // no scroll notification, many more letters on the screen.
+      tester.view.physicalSize = const Size(390 * 3, 2400 * 3);
+      await tester.pumpAndSettle();
+      final height =
+          tester.view.physicalSize.height / tester.view.devicePixelRatio;
+      var seen = 0;
+      for (final letter in 'abcdefghijklmnopqrstuvwxyz'.split('')) {
+        final header = find.descendant(
+          of: _onWords(find.byType(CustomScrollView)),
+          matching: find.text(letter.toUpperCase()),
+        );
+        if (header.evaluate().isEmpty) continue;
+        final top = tester.getTopLeft(header.first).dy;
+        if (top < 100 || top >= height) continue;
+        seen++;
+        expect(
+          find.descendant(
+            of: _onWords(find.byType(CustomScrollView)),
+            matching: find.byWidgetPredicate(
+              (w) =>
+                  w is Text &&
+                  RegExp('^$letter\\d{4}\$').hasMatch(w.data ?? ''),
+            ),
+          ),
+          findsWidgets,
+          reason: 'letter $letter at $top has no words on the screen',
+        );
+      }
+      expect(seen, greaterThan(3));
+    },
+  );
 }
