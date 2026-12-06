@@ -4,7 +4,7 @@ kind: "layer"
 core: "pa-directions"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Directions"
-description: "Words for finding the way: road, lane, bridge, map, route, destination, distance, mile, building and to go around. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
+description: "Words for finding the way: road, lane, bridge, map, route, destination, distance, mile, building, to go around, to turn and to walk. Eastern Punjabi in Gurmukhi. Not yet checked by a Punjabi speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -84,3 +84,29 @@ cards:
     examples:
       "ਇਹ ਇਮਾਰਤ ਵੱਡੀ ਹੈ।": "This building is big."
       "ਇਹ ਇਮਾਰਤ ਪੁਰਾਣੀ ਹੈ।": "This building is old."
+  "pa-9000":
+    native: "to turn; to return"
+    notes:
+      "n1": "ਮੁੜਣਾ (muṛṇā) means to turn, as in ਖੱਬੇ ਮੁੜਨਾ (khabbe muṛnā), to turn left, and to return, as in ਘਰ ਮੁੜਨਾ (ghar muṛnā), to go back home. The spelling ਮੁੜਨਾ (muṛnā) is also used. Its stem ਮੁੜ- (muṛ-) does not change: ਮੁੜਦਾ (muṛdā), ਮੁੜਦੀ (muṛdī). The ੜ (ṛa) is said with a flap of the tongue."
+    examples:
+      "ਬੱਸ ਖੱਬੇ ਮੁੜਦੀ ਹੈ।":
+        native: "The bus turns left."
+        bases:
+          "ਮੁੜਦੀ": "to turn"
+      "ਮੈਂ ਸ਼ਾਮ ਨੂੰ ਘਰ ਮੁੜਦਾ ਹਾਂ।":
+        native: "I return home in the evening."
+        bases:
+          "ਮੁੜਦਾ": "to return"
+  "pa-9001":
+    native: "to walk; to stroll"
+    notes:
+      "n1": "ਤੁਰਨਾ (turnā) is a verb that does not take an object. It means to walk or to stroll, and also to walk away or set off. Its stem ਤੁਰ- (tur-) does not change: ਤੁਰਦਾ (turdā), ਤੁਰਦੀ (turdī). An older spelling is ਤੁਰਣਾ (turṇā)."
+    examples:
+      "ਮੈਂ ਪਿੰਡ ਵਿੱਚ ਤੁਰਦਾ ਹਾਂ।":
+        native: "I walk in the village."
+        bases:
+          "ਤੁਰਦਾ": "to walk"
+      "ਉਹ ਹੌਲ਼ੀ ਤੁਰਦੀ ਹੈ।":
+        native: "She walks slowly."
+        bases:
+          "ਤੁਰਦੀ": "to walk"

@@ -11,7 +11,7 @@ tags: ["grammar", "unreviewed"]
 table:
   applies_to:
     pos: ["noun"]
-    except: ["pa-0005", "pa-0041", "pa-0055", "pa-0064", "pa-0065", "pa-0104", "pa-0105", "pa-0106", "pa-1004", "pa-1005", "pa-1006", "pa-1007", "pa-1143", "pa-1165", "pa-1166", "pa-1167", "pa-1168", "pa-1169", "pa-1205", "pa-1210", "pa-4103", "pa-4105", "pa-4106", "pa-4109", "pa-4111", "pa-4112", "pa-4113", "pa-4114", "pa-4115", "pa-4116", "pa-4117", "pa-4118", "pa-4119", "pa-4120", "pa-4138", "pa-4141", "pa-4148", "pa-4153", "pa-4159", "pa-4160", "pa-4304", "pa-4307", "pa-4501", "pa-5101", "pa-5114", "pa-5125", "pa-5235", "pa-5236", "pa-5237", "pa-5238", "pa-5239", "pa-5240", "pa-5324"]
+    except: ["pa-0005", "pa-0041", "pa-0055", "pa-0064", "pa-0065", "pa-0104", "pa-0105", "pa-0106", "pa-1004", "pa-1005", "pa-1006", "pa-1007", "pa-1143", "pa-1165", "pa-1166", "pa-1167", "pa-1168", "pa-1169", "pa-1205", "pa-1210", "pa-4103", "pa-4105", "pa-4106", "pa-4109", "pa-4111", "pa-4112", "pa-4113", "pa-4114", "pa-4115", "pa-4116", "pa-4117", "pa-4118", "pa-4119", "pa-4120", "pa-4138", "pa-4141", "pa-4148", "pa-4153", "pa-4159", "pa-4160", "pa-4304", "pa-4307", "pa-4501", "pa-5101", "pa-5114", "pa-5125", "pa-5235", "pa-5236", "pa-5237", "pa-5238", "pa-5239", "pa-5240", "pa-5324", "pa-9003", "pa-9004"]
   slots: ["pl", "obl-sg", "obl-pl"]
   rows:
     - word: "pa-0009"
@@ -1028,6 +1028,27 @@ table:
     - word: "pa-5629"
       forms: { "pl": "ਪੰਛੀ", "obl-sg": "ਪੰਛੀ", "obl-pl": "ਪੰਛੀਆਂ" }
       readings: { "pl": "pañchī", "obl-sg": "pañchī", "obl-pl": "pañchīāṁ" }
+    - word: "pa-9002"
+      forms: { "pl": "ਪੁੜੀਆਂ", "obl-sg": "ਪੁੜੀ", "obl-pl": "ਪੁੜੀਆਂ" }
+      readings: { "pl": "puṛīāṁ", "obl-sg": "puṛī", "obl-pl": "puṛīāṁ" }
+    - word: "pa-9005"
+      forms: { "pl": "ਖੁੰਬਾਂ", "obl-sg": "ਖੁੰਬ", "obl-pl": "ਖੁੰਬਾਂ" }
+      readings: { "pl": "khumbāṁ", "obl-sg": "khumb", "obl-pl": "khumbāṁ" }
+    - word: "pa-9007"
+      forms: { "pl": "ਦਾਮ", "obl-sg": "ਦਾਮ", "obl-pl": "ਦਾਮਾਂ" }
+      readings: { "pl": "dām", "obl-sg": "dām", "obl-pl": "dāmāṁ" }
+    - word: "pa-9016"
+      forms: { "pl": "ਗ੍ਰਾਮ", "obl-sg": "ਗ੍ਰਾਮ", "obl-pl": "ਗ੍ਰਾਮਾਂ" }
+      readings: { "pl": "grām", "obl-sg": "grām", "obl-pl": "grāmāṁ" }
+    - word: "pa-9017"
+      forms: { "pl": "ਨੌਕਰ", "obl-sg": "ਨੌਕਰ", "obl-pl": "ਨੌਕਰਾਂ" }
+      readings: { "pl": "naukar", "obl-sg": "naukar", "obl-pl": "naukrāṁ" }
+    - word: "pa-9018"
+      forms: { "pl": "ਅਫ਼ਸਰ", "obl-sg": "ਅਫ਼ਸਰ", "obl-pl": "ਅਫ਼ਸਰਾਂ" }
+      readings: { "pl": "afsar", "obl-sg": "afsar", "obl-pl": "afsarāṁ" }
+    - word: "pa-9019"
+      forms: { "pl": "ਨਾਈ", "obl-sg": "ਨਾਈ", "obl-pl": "ਨਾਈਆਂ" }
+      readings: { "pl": "nāī", "obl-sg": "nāī", "obl-pl": "nāīāṁ" }
 rules:
   - id: "pa-rule-plural"
     slots: ["pl"]
