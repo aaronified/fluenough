@@ -6,6 +6,8 @@
 Source page: https://en.wiktionary.org/wiki/алхимия#Russian
 IPA /ɐlˈxʲimʲɪjə/ [ɐɫˈxʲi̝mʲɪjə]
 1. alchemy
+   - [Tatoeba #6386407, xmoffx] Доктор Фауст хорошо разбирался в алхимии. / Dr. Faust was well versed in alchemy.
+   - [Tatoeba #5094277, Wezel] Помимо математики, физики и астрономии Ньютон интересовался также алхимией, мистицизмом и теологией. / In addition to mathematics, physics and astronomy, Newton also had an interest in alchemy, mysticism and theology.
 Forms (14): алхи́мии (dative genitive prepositional singular); алхи́мии (nominative plural); алхи́мий (genitive plural); алхи́мия (nominative singular); алхи́мии (genitive singular); алхи́мии (dative singular) ...
 
 ## 2. амбивалентность (noun)
@@ -39,9 +41,9 @@ IPA /ˈvɨjtʲɪ/ [ˈvɨjtʲɪ]
 5. to come, to originate
 6. to leave, to drop out
 7. to look, to face, to front
-   - [Tatoeba #1778203, Avelesy] Я сейчас занят и не могу выйти. / I am busy now and can't go out.
-   - [Tatoeba #2094427, marafon] Тебе надо выйти из дома в шесть. / You have to leave home at six.
-   - [Tatoeba #2628949, Olya] Хотя сейчас и поздно, я хочу выйти. / Though it is late, I want to go out.
+   - [Tatoeba #412123, Hellerick] Я увидел, как Андреа вышла из дому. / I saw Andrea leaving home.
+   - [Tatoeba #446999, Hellerick] Её новый роман выйдет в следующем месяце. / Her new novel will come out next month.
+   - [Tatoeba #468786, OlgaElwen] Его новая книга выйдет в следующем месяце. / His new book is going to come out next month.
 Forms (20): выходи́ть (imperfective); вы́йти (infinitive perfective); вы́шедший (active participle past perfective); вы́йдя (adverbial participle past perfective short-form); вы́шедши (adverbial participle past perfective); вы́йду (first-person future indicative perfective singular) ...
 
 ## 6. дионисический (adj)
@@ -60,9 +62,9 @@ Forms (13): добавле́ния (genitive singular); добавле́ния (
 Source page: https://en.wiktionary.org/wiki/документальный_фильм#Russian
 IPA /dəkʊmʲɪnˈtalʲnɨj fʲilʲm/ [d̪əkʊmʲɪn̪ˈt̪alʲn̪ɨj fʲi̝lʲm]
 1. documentary film
+   - [Tatoeba #5420500, odexed] Том любит смотреть документальные фильмы про инопланетян. / Tom likes watching documentaries about aliens.
    - [Tatoeba #7632509, marafon] О Томе Джексоне был снят документальный фильм. / A documentary has been made about Tom Jackson.
    - [Tatoeba #7921097, marafon] Я вчера смотрел очень интересный документальный фильм. / I saw a very interesting documentary yesterday.
-   - [Tatoeba #8016691, marafon] Я хочу посмотреть какой-нибудь документальный фильм. / I want to watch a documentary.
 Forms (13): документа́льного фи́льма (genitive singular); документа́льные фи́льмы (accusative nominative plural); документа́льных фи́льмов (genitive plural); документа́льный фи́льм (nominative singular); документа́льного фи́льма (genitive singular); документа́льному фи́льму (dative singular) ...
 
 ## 9. жавелевый (adj)
@@ -75,9 +77,9 @@ Forms (12): жаве́левый (nominative singular); жаве́левыи (no
 Source page: https://en.wiktionary.org/wiki/завтрак#Russian
 IPA /ˈzaftrək/ [ˈz̪aft̪r̠ək]
 1. breakfast
+   - [Tatoeba #388139, al_ex_an_der] У неё есть привычка упражняться перед завтраком. / She is in the habit of taking exercise before breakfast.
    - [Tatoeba #396719, FeuDRenais] Я каждое утро на завтрак ем мёд. / Every morning, I eat honey for breakfast.
    - [Tatoeba #419016, al_ex_an_der] Нам едва хватает времени, чтобы съесть завтрак. / We hardly have time to eat breakfast.
-   - [Tatoeba #561651, pandabear] На завтрак я в основном ем фрукты. / I mostly have fruit for breakfast.
 Forms (13): за́втрака (genitive singular); за́втраки (accusative nominative plural); за́втраков (genitive plural); за́втрак (nominative singular); за́втрака (genitive singular); за́втраку (dative singular) ...
 
 ## 11. зажраться (verb)
@@ -94,9 +96,9 @@ IPA /ɪˈstorʲɪjə/ [ɪˈs̪t̪or̪ʲɪjə]
 1. history
 2. story
 3. affair, thing
+   - [Tatoeba #446880, Hellerick] Он посвятил всё своё время изучению истории. / He devoted all his time to the study of history.
+   - [Tatoeba #607172, wondersz1] Она была шокирована, когда услышала его историю. / She was shocked when she heard his story.
    - [Tatoeba #777320, corvard] Его история странная, но всё же достоверная. / His story is strange, but it's believable.
-   - [Tatoeba #1748770, shanghainese] История человечества - это, по сути, история идей. / Human history is in essence a history of ideas.
-   - [Tatoeba #3007140, marafon] Это очень известная история, её все знают. / This story is very famous; everyone knows it.
 Forms (15): исто́рии (dative genitive prepositional singular); исто́рии (nominative plural); исто́рий (genitive plural); исто́рийка (diminutive); исто́рия (nominative singular); исто́рии (genitive singular) ...
 
 ## 13. кают-компания (noun)
@@ -128,12 +130,15 @@ Forms (7): крести́н (genitive); крести́ны (nominative plural); 
 Source page: https://en.wiktionary.org/wiki/мироздание#Russian
 IPA /mʲɪrɐˈzdanʲɪjɪ/ [mʲɪr̠ɐˈz̪d̪anʲɪjɪ]
 1. the universe, the cosmos, the world (literary)
+   - [Tatoeba #3585740, sharptoothed] Он считает себя центром мироздания. / He considers himself the center of the universe.
 Forms (14): мирозда́ния (genitive singular); мирозда́ния (nominative plural); мирозда́ний (genitive plural); мирозда́нный (adjective relational); мирозда́ние (nominative singular); мирозда́ния (genitive singular) ...
 
 ## 18. немыслимый (adj)
 Source page: https://en.wiktionary.org/wiki/немыслимый#Russian
 IPA /nʲɪˈmɨslʲɪmɨj/ [nʲɪˈmɨs̪lʲɪmɨj]
 1. unthinkable, inconceivable
+   - [Tatoeba #4026483, odexed] Он сделал немыслимое. / He did the unthinkable.
+   - [Tatoeba #7882743, marafon] Она совершила немыслимое. / She did the unthinkable.
 Forms (27): немы́слимый (masculine nominative); немы́слимое (neuter nominative); немы́слимая (feminine nominative); немы́слимые (nominative plural); немы́слимого (genitive masculine neuter); немы́слимой (feminine genitive) ...
 
 ## 19. неплатёж (noun, m)
@@ -182,8 +187,9 @@ IPA /ɐtnʲɪˈmatʲ/ [ɐt̪nʲɪˈmatʲ]
 5. to withdraw; to remove (hands)
 6. to rob (of), to deprive (of)
 7. to amputate (colloquial)
+   - [Tatoeba #8046612, marafon] Он одной рукой даёт, а другой отнимает. / He gives with one hand and takes away with the other.
+   - [Tatoeba #443519, Hellerick] Приготовление пищи отнимает слишком много времени. / Cooking takes up too much time.
    - [Tatoeba #3944285, odexed] Я не буду больше отнимать у вас время. / I won't take up any more of your time.
-   - [Tatoeba #3526005, odexed] Ни один человек не имеет права отнимать жизнь у другого. / Nobody has the right to take another's life.
 Forms (29): отня́ть (perfective); отнима́ть (imperfective infinitive); отнима́ющий (active imperfective participle present); отнима́вший (active imperfective participle past); отнима́емый (imperfective participle passive present); отнима́я (adverbial imperfective participle present) ...
 
 ## 25. отшатываться (verb)
@@ -205,6 +211,7 @@ Forms (20): пе́каря (accusative genitive singular); пе́кари (nomin
 Source page: https://en.wiktionary.org/wiki/перепелиный#Russian
 IPA /pʲɪrʲɪpʲɪˈlʲinɨj/ [pʲɪr̪ʲɪpʲɪˈlʲin̪ɨj]
 1. quail (relational)
+   - [Tatoeba #4538912, Wezel] Я предпочитаю перепелиные яйца. / I prefer quail eggs.
 Forms (23): перепели́ный (masculine nominative); перепели́ное (neuter nominative); перепели́ная (feminine nominative); перепели́ные (nominative plural); перепели́ного (genitive masculine neuter); перепели́ной (feminine genitive) ...
 
 ## 28. пожизненный (adj)
@@ -213,9 +220,9 @@ IPA /pɐˈʐɨznʲɪnːɨj/ [pɐˈʐɨz̪nʲɪn̪ːɨj]
 1. life, for life, lifelong (relational)
    - пожи́зненная пе́нсия / life pension
    - пожи́зненная ре́нта / (life) annuity
-   - [Tatoeba #6963002, odexed] Том сейчас отбывает пожизненный срок. / Tom is now serving a life sentence.
-   - [Tatoeba #8568721, marafon] Если Том будет признан виновным, ему грозит пожизненный срок. / If found guilty, Tom faces a life sentence.
-   - [Tatoeba #427005, FeuDRenais] Я — пожизненный кочевник. / I'm a nomad for life.
+   - [Tatoeba #8784649, Balamax] Тому дали пожизненное заключение за убийство охранника. / Tom was given a life sentence for killing a security guard.
+   - [Tatoeba #2347073, Lenin_1917] Трое были приговорены к пожизненному заключению. / Three were sentenced to life in prison.
+   - [Tatoeba #9443032, marafon] Тома был приговорён к пожизненному заключению. / Tom has been sentenced to life.
 Forms (27): пожи́зненный (masculine nominative); пожи́зненное (neuter nominative); пожи́зненная (feminine nominative); пожи́зненные (nominative plural); пожи́зненного (genitive masculine neuter); пожи́зненной (feminine genitive) ...
 
 ## 29. посочувствовать (verb)
@@ -235,6 +242,7 @@ Source page: https://en.wiktionary.org/wiki/продвинуть#Russian
 IPA /prɐˈdvʲinʊtʲ/ [pr̠ɐˈd̪vʲin̪ʊtʲ]
 1. to move or to push ahead (on, forward, further)
 2. to promote, to advance, to further (to encourage growth)
+   - [Tatoeba #8061126, Ivanovb] Современные методы продвинули промышленность вперёд. / Modern methods have pushed industry forward.
 Forms (21): продвига́ть (imperfective); продви́нуть (infinitive perfective); продви́нувший (active participle past perfective); продви́нутый (participle passive past perfective); продви́нув (adverbial participle past perfective short-form); продви́нувши (adverbial participle past perfective) ...
 
 ## 32. пролепетать (verb)
@@ -249,9 +257,9 @@ IPA /rəzɡɐˈvor/ [r̠əz̪ɡɐˈvor̠]
 1. talk, conversation
    - вот это разговор / now you are talking
 2. rumours, talk (in-plural)
-   - [Tatoeba #2362751, marafon] У меня с ней был долгий разговор. / I had a long talk with her.
-   - [Tatoeba #2512815, sharptoothed] После того как вошел Том, разговор замер. / After Tom came in, the conversation died.
-   - [Tatoeba #3095001, marafon] Я невольно подслушал ваш с Томом разговор. / I couldn't help but overhear your conversation with Tom.
+   - [Tatoeba #426256, Hellerick] От разговоров без работы пользы не будет. / Talk will not avail without work.
+   - [Tatoeba #813026, Arkadeko] Жаль, что я не слышал этого разговора. / I regret not having heard that conversation.
+   - [Tatoeba #1730112, marafon] Том не принял участия в нашем разговоре. / Tom didn't take part in our conversation.
 Forms (15): разгово́ра (genitive singular); разгово́ры (accusative nominative plural); разгово́ров (genitive plural); разгово́рный (adjective relational); разгово́рчик (diminutive endearing); разгово́р (nominative singular) ...
 
 ## 34. ратификация (noun)
@@ -278,6 +286,8 @@ IPA /ˈrɨbʲɪj/ [ˈr̠ɨbʲɪj]
 1. fish, piscine
    - ры́бий жир / fish oil
 2. cold-blooded (figuratively)
+   - [Tatoeba #4456101, marafon] У меня в горле застряла рыбья кость. / I have a fish bone stuck in my throat.
+   - [Tatoeba #2054173, sharptoothed] Похоже, у меня в горле застряла рыбья кость. / It looks like a fish bone got stuck in my throat.
    - [Tatoeba #3547224, marafon] Русалочка вздохнула и печально посмотрела на свой рыбий хвост. / The little mermaid sighed and looked sadly at her fish tail.
 Forms (23): ры́бий (masculine nominative possessive); ры́бье (neuter nominative possessive); ры́бья (feminine nominative possessive); ры́бьи (nominative plural possessive); ры́бьего (genitive masculine neuter possessive); ры́бьей (feminine genitive possessive) ...
 
@@ -307,9 +317,9 @@ Forms (30): скупе́е (comparative); скупе́й (comparative); скуп
 Source page: https://en.wiktionary.org/wiki/суеверие#Russian
 IPA /sʊjɪˈvʲerʲɪjɪ/ [s̪ʊjɪˈvʲer̪ʲɪjɪ]
 1. superstition
+   - [Tatoeba #4401604, Selena777] В чем отличие суеверия от городской легенды? / What's the difference between a superstition and an urban myth?
    - [Tatoeba #2119702, soweli_Elepanto] Это суеверие до сих пор распространено среди них. / This superstition is still prevalent among them.
-   - [Tatoeba #3617934, Selena777] Магия - это искусство превращать суеверие в деньги. / Magic is the art of changing superstition into money.
-   - [Tatoeba #13014573, marafon] Это просто глупое суеверие. / This is just a silly superstition.
+   - [Tatoeba #7789515, User55521] Я не верю в эти суеверия. / I don't believe in those superstitions.
 Forms (15): суеве́рия (genitive singular); суеве́рия (nominative plural); суеве́рий (genitive plural); суеве́рный (adjective relational); суеве́рие (nominative singular); суеве́рия (genitive singular) ...
 
 ## 42. сявка (noun)
@@ -343,9 +353,9 @@ Source page: https://en.wiktionary.org/wiki/улыбка#Russian
 IPA /ʊˈlɨpkə/ [ʊˈɫɨpkə]
 1. smile
    - сардони́ческая улы́бка / sardonic grin
-   - [Tatoeba #563852, V_Zmoova] У нее была улыбка до ушей. / She was all smiles.
-   - [Tatoeba #2597174, odexed] Твоя улыбка всегда делает меня счастливым. / Your smile always makes me happy.
-   - [Tatoeba #2984244, odexed] Том сказал Мэри, что у неё славная улыбка. / Tom told Mary she had a nice smile.
+   - [Tatoeba #4851900, venticello] Том - единственный, кто может добиться улыбки Мэри. / Tom is the only one who can get Mary to smile.
+   - [Tatoeba #5149578, odexed] Судя по её улыбке, она меня простила. / Her smile indicates that she has forgiven me.
+   - [Tatoeba #5561547, odexed] Том знает, как вызвать у Мэри улыбку. / Tom knows how to make Mary smile.
 Forms (15): улы́бки (genitive singular); улы́бки (nominative plural); улы́бок (genitive plural); улы́бочка (diminutive); улы́бка (nominative singular); улы́бки (genitive singular) ...
 
 ## 47. фарад (noun)

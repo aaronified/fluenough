@@ -13,11 +13,11 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | Step | Wall time | Peak memory |
 |---|---|---|
 | fetch (streams the dump) | 80.6 s | 524.4 MB |
-| convert | 51.6 s | 1170.4 MB |
-| link examples | 210.7 s | 1859.9 MB |
-| normalise | 12.0 s | 967.2 MB |
-| validate entries | 6.2 s | 26.7 MB |
-| build | 18.0 s | 904.6 MB |
+| convert | 54.3 s | 1171.0 MB |
+| link examples | 246.0 s | 1968.3 MB |
+| normalise | 13.2 s | 998.9 MB |
+| validate entries | 8.5 s | 26.3 MB |
+| build | 19.0 s | 922.5 MB |
 
 ## Counts
 
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 13026940 bytes in 72 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 509730}.
-* By part (bytes): {'e': 9985549, 'i': 2480826, 'NOTICE.md': 2414, 'manifest.json': 48092, 'g': 509730, 'LICENSE.txt': 329}.
+* Pack: 14195926 bytes in 72 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 509730}.
+* By part (bytes): {'e': 11154534, 'i': 2480826, 'NOTICE.md': 2414, 'manifest.json': 48093, 'g': 509730, 'LICENSE.txt': 329}.
 
 ## Coverage (entries with the field)
 
@@ -40,15 +40,15 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `ipa` | 51515 | 100.0% |
 | `ph` | 51515 | 100.0% |
 | `fm` | 47242 | 91.7% |
-| `ex` | 13515 | 26.2% |
+| `ex` | 19550 | 37.9% |
 | `ety` | 38740 | 75.2% |
 | `rel` | 3350 | 6.5% |
-| senses with an example | 10881 of 78607 | 13.8% |
+| senses with an example | 10879 of 78607 | 13.8% |
 | senses with tags | 29070 of 78607 | 37.0% |
 | senses with synonyms | 1168 of 78607 | 1.5% |
-| entries with any example (sense or Tatoeba) | 18767 | 36.4% |
+| entries with any example (sense or Tatoeba) | 23452 | 45.5% |
 
-Examples: {'pairs_read': 716174, 'pairs_blocked': 3730, 'pairs_blocked_by_reason': {'too many digits': 461, "the word 'tatoeba'": 436, "the word 'naked'": 207, "the phrase '\\\\bпокончи\\\\w* (?:с|со) (?:собои|собою)\\\\b'": 188, "the word 'drowned'": 109, "the word 'suicide'": 105, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 54, "the word 'ass'": 43, "the word 'shit'": 42, "the word 'fuck'": 41, "the word 'c'": 33, "the word 'секс'": 30, "the word 'fucking'": 29, "the word 'dick'": 25, "the word 'sex'": 24, "the word 'google'": 24, "the word 'butt'": 24, "the word 'youtube'": 22, "the word 'tortured'": 22, "the word 'torture'": 21, "the phrase '\\\\bуби(?:ть|л|ла|ли|ло|вать|вал|вала|вали|вают|вает) себя\\\\b'": 20, "the word 'windows'": 20, "the word 'breasts'": 20, "the word 'condom'": 19, "the word 'a'": 18}, 'pairs_in_length_range': 680161, 'pairs_linked_to_an_entry': 423069, 'links_dropped_translation_does_not_say_the_gloss': 963734, 'entries': 51529, 'entries_sensitive_without_tatoeba': 351, 'entries_with_tatoeba_examples': 13515, 'entries_with_a_wiktionary_sense_example': 8332, 'entries_with_any_example': 18767, 'share_entries_with_any_example': 0.3642, 'entries_by_number_of_tatoeba_examples': {'1': 3978, '2': 1935, '3': 7602}}
+Examples: {'pairs_read': 716174, 'pairs_blocked': 3790, 'pairs_blocked_by_reason': {'too many digits': 461, "the word 'tatoeba'": 436, "the word 'naked'": 207, "the phrase '\\\\bпокончи\\\\w* (?:с|со) (?:собои|собою)\\\\b'": 188, "the word 'drowned'": 109, "the word 'suicide'": 105, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 54, "the word 'ass'": 43, "the word 'shit'": 42, "the word 'fuck'": 41, "the word 'c'": 33, "the word 'секс'": 30, "the word 'fucking'": 29, "the word 'dick'": 25, "the word 'sex'": 24, "the word 'google'": 24, "the word 'butt'": 24, "the phrase '\\\\bjump(?:s|ed|ing)? off (?:a|the) (?:bridge|roof|building|cliff)\\\\b'": 22, "the word 'youtube'": 22, "the word 'tortured'": 22, "the word 'torture'": 21, "the phrase '\\\\bуби(?:ть|л|ла|ли|ло|вать|вал|вала|вали|вают|вает) себя\\\\b'": 20, "the word 'windows'": 20, "the word 'breasts'": 20, "the word 'condom'": 19}, 'pairs_in_length_range': 680106, 'pairs_linked_to_an_entry': 611266, 'links_dropped_translation_does_not_say_the_gloss': 1267340, 'entries': 51529, 'entries_sensitive_without_tatoeba': 351, 'entries_with_tatoeba_examples': 19550, 'entries_with_a_wiktionary_sense_example': 8331, 'entries_with_any_example': 23452, 'share_entries_with_any_example': 0.4551, 'entries_by_number_of_tatoeba_examples': {'1': 4633, '2': 2448, '3': 12469}}
 
 Links to words the pack lacks, dropped: 79926.
 
@@ -64,7 +64,7 @@ Links to words the pack lacks, dropped: 79926.
 * 550: form not kept: its sense is tagged dated (filters.drop_form_tags) (e.g. веденіе -> веде́ние, для -> длить, вѣдѣніе -> ве́дение, цвѣтокъ -> цвето́к, цвѣтокъ -> цвето́к)
 * 473: sense dropped: tagged obsolete (e.g. баской, баской, баской, бортник, братыня)
 * 232: sense dropped: tagged rare (e.g. буево, весь, весь, весь, обезьяна)
-* 187: example dropped: a blocked word, link or number (e.g. палец, как, играть, дом, запястье руки)
+* 190: example dropped: a blocked word, link or number (e.g. палец, как, играть, дом, запястье руки)
 * 132: record dropped: headword not in the language's script (e.g. о/`period`, №№, витамин B2, 200, 300)
 * 114: sense dropped: tagged offensive (e.g. чёрный, сука, сука, сука, сукин)
 * 100: sense dropped: tagged nonstandard (e.g. беларус, тама, тута, использовывать, падонки)
