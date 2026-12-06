@@ -618,3 +618,55 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | body | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | body | gender | 30 nouns: 2 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 28 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | body | count | planned at 30 words in decks/sd/sd-path.yaml; 30 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: proper noun (a city name), not a place word for this unit; pack entry 19, gloss 'Ahmedabad' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: proper noun (a city name), not a place word for this unit; pack entry 144, gloss 'Bombay' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: proper noun (a region name), not a place word for this unit; pack entry 790, gloss 'Kutch' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 189, gloss 'forest' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: DOUBTFUL: gloss fountain, spring; the note says the sense is unclear; pack entry 415, gloss 'fountain, spring' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 595, gloss 'coast' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: DOUBTFUL: gloss a Hindu college or monastery, not an everyday word; pack entry 977, gloss 'a Hindu college or monastery, convent' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: DOUBTFUL: spelling مهت with the gloss mosque; not written until checked; pack entry 1035, gloss 'mosque' | deck builder, wave 2c | 2026-12-06 |
+| skipped | places | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1064, gloss 'oasis' | deck builder, wave 2c | 2026-12-06 |
+| sd-3107 | places | example | derived sentence هي اسپتال آهي (hī ispatāli āhe), 'This is a hospital': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3108 | places | example | derived sentence هي اسڪول آهي (hī skūlu āhe), 'This is a school': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3109 | places | example | derived sentence هي باغ آهي (hī bāġu āhe), 'This is a garden, orchard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3110 | places | example | derived sentence هي ٻيٽ آهي (hī b̄eṭu āhe), 'This is an island': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3111 | places | example | derived sentence هي جبل آهي (hī jabalu āhe), 'This is a mountain': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3112 | places | example | derived sentence هي جھنگ آهي (hī jhaṅgu āhe), 'This is a forest': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3113 | places | example | derived sentence هي دفتر آهي (hī daftaru āhe), 'This is an office': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3114 | places | example | derived sentence هي آفيس آهي (hī āfīs āhe), 'This is an office': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3115 | places | example | derived sentence هي دواخانو آهي (hī davāk͟hāno āhe), 'This is a hospital': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3116 | places | example | derived sentence هي ديول آهي (hī devali āhe), 'This is a church, chapel': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3117 | places | example | derived sentence هي ڌرتي آهي (hī dhartī āhe), 'This is an earth, land': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3118 | places | example | derived sentence هي ڍنڍ آهي (hī ḍhaṇḍh āhe), 'This is a lake, pond': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3119 | places | example | derived sentence هي زمين آهي (hī zamīn āhe), 'This is a land, plot, estate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3120 | places | example | derived sentence هي ساگر آهي (hī sāgar āhe), 'This is a sea': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3121 | places | example | derived sentence هي سمنڊ آهي (hī samuṇḍu āhe), 'This is a sea': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3122 | places | example | derived sentence هي شهر آهي (hī śaharu āhe), 'This is a town, city': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3123 | places | example | derived sentence هي صحن آهي (hī sahanu āhe), 'This is a courtyard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3123 | places | example | derived sentence هي منهنجو صحن آهي (hī muṁhiñjo sahanu āhe), 'This is my courtyard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3124 | places | example | derived sentence هي اڱڻ آهي (hī aṅaṇu āhe), 'This is a courtyard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3125 | places | example | derived sentence هي غار آهي (hī ġāru āhe), 'This is a cave': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3126 | places | example | derived sentence هي قلعو آهي (hī qilo āhe), 'This is a fort, castle': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3127 | places | example | derived sentence هي ڳوٺ آهي (hī ḡoṭhu āhe), 'This is a village, town, one's native place': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3128 | places | example | derived sentence هي گھر آهي (hī gharu āhe), 'This is a house, abode, family, household': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3129 | places | example | derived sentence هي لوندڙي آهي (hī lauṁdiṛī āhe), 'This is a temple': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3130 | places | example | derived sentence هي مسجد آهي (hī masjidi āhe), 'This is a mosque': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3131 | places | example | derived sentence هي نگر آهي (hī nagaru āhe), 'This is a town, city': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3132 | places | example | derived sentence هي وادي آهي (hī vādī āhe), 'This is a valley': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3133 | places | example | derived sentence هي ملڪ آهي (hī mulku āhe), 'This is a country': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3134 | places | example | derived sentence هي ولائت آهي (hī vilāitu āhe), 'This is a foreign country': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3135 | places | example | derived sentence هي ندي آهي (hī nadī āhe), 'This is a river': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3136 | places | example | derived sentence هي تنبو آهي (hī tambū āhe), 'This is a tent': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3137 | places | example | derived sentence هي حوض آهي (hī hauzu āhe), 'This is a reservoir': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3138 | places | example | derived sentence هي اپسمنڊ آهي (hī upasamuṇḍu āhe), 'This is an inland sea': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3139 | places | example | derived sentence هي ڪتب خانو آهي (hī kutub k͟hāno āhe), 'This is a library': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3140 | places | example | derived sentence هي تلاءُ آهي (hī talāu āhe), 'This is a pond': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3141 | places | example | derived sentence هي علائقو آهي (hī ilāiqo āhe), 'This is an area, territory, district': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3142 | places | example | derived sentence هي آکاڙو آهي (hī ākhāṛo āhe), 'This is a wrestling-ground, arena': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3142 | places | example | derived sentence هي منهنجو آکاڙو آهي (hī muṁhiñjo ākhāṛo āhe), 'This is my wrestling-ground, arena': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | places | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | places | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | places | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | places | gender | 36 nouns: 2 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 34 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | places | count | planned at 46 words in decks/sd/sd-path.yaml; 36 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
