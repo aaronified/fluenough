@@ -1,0 +1,72 @@
+schema: 1
+id: "mni-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "mni", iso639_3: "mni", name: "Manipuri", script: "meitei_mayek", scripts: ["meitei_mayek", "bengali"], icon: "মৈ" }
+license: "CC-BY-SA-4.0"
+source: "Wiktionary (kaikki.org extract of English Wiktionary, read 2026-12-06), CC BY-SA 4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "mni-1100"
+    target: "ꯀꯅꯥꯒꯨꯝꯕ"
+    reading: "kanāgumba"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1101"
+    target: "ꯃꯤ"
+    reading: "mi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1102"
+    target: "ꯑꯗꯣꯝ"
+    reading: "'adom"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1103"
+    target: "ꯑꯁꯤ"
+    reading: "'asi"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1104"
+    target: "ꯑꯗꯨ"
+    reading: "'adu"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1105"
+    target: "ꯈ꯭ꯋꯥꯏ"
+    reading: "kh͟wā'i"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1106"
+    target: "ꯃꯤꯑꯣꯏ"
+    reading: "mi'o'i"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1107"
+    target: "ꯑꯇꯩ"
+    reading: "'atei"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "mni-1108"
+    kind: "set"
+    members: [{ ref: "mni-0031" }, { ref: "mni-0001" }, { ref: "mni-1102" }, { ref: "mni-0002" }, { ref: "mni-0032" }, { ref: "mni-0019" }]
+  - id: "mni-1109"
+    kind: "set"
+    members: [{ ref: "mni-0010" }, { ref: "mni-1103" }, { ref: "mni-0011" }, { ref: "mni-1104" }]

@@ -11,24 +11,33 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the first words (30 words). Manipuri has a phrasebook (15 phrases, all doubtful). Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
-# theme or grammar and is reworded when the passage is written.
+# Written: the phrasebook and the first words (unit 1), four Meitei Mayek script
+# decks (letters, final letters, vowel signs, numerals) and the word units from
+# pronouns to animals that the sources could fill (see
+# wiki/Deck-Work-Queue-MNI.md). Every other unit is planned, so the course
+# teaches each as "Coming" until its deck is written. The passages are
+# placeholders: each describes its unit's theme or grammar and is reworded when
+# the passage is written.
 #
-# From the scheme, for this language: Bengali script first, Meitei Mayek too; classifiers; verb markers.
+# From the scheme, for this language: Meitei Mayek is the first script (the decks
+# written in this wave), Bengali the second (the first words and the phrasebook
+# are in Bengali script with their Meitei Mayek spellings, and wait on the owner's
+# decision on the script order); classifiers; verb markers.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
-# The script is taught in the units named `script`, after the first six
-# themes, as the scheme has it.
+# `alphabet` lists the written script decks (Meitei Mayek letters, final letters,
+# vowel signs and numerals). The script is taught after the first themes, as
+# the scheme has it.
 schema: 1
 kind: "path"
 id: "mni-path"
 language: "mni"
-description: "Manipuri: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Manipuri: the planned path to B1. Written so far: the phrasebook and first words, the Meitei Mayek script decks and the word units to the A1 mark that the sources could fill."
 genders: []
-alphabet: []
+alphabet:
+  - "mni-script-letters"
+  - "mni-script-lonsum"
+  - "mni-script-cheitap"
+  - "mni-script-numerals"
 units:
   - decks: ["mni-phrasebook", "mni-first-words", "*"]
     words: 35
@@ -42,37 +51,55 @@ units:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Manipuri on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Manipuri on the theme yes, no and questions" } }
-  - planned: { id: "mni-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["mni-pronouns", "*"]
+    words: 8
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Manipuri on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Manipuri on the theme pronouns and people words" } }
-  - planned: { id: "mni-family", theme: "family", words: 27 }
+  - decks: ["mni-family", "*"]
+    words: 9
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Manipuri on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Manipuri on the theme family" } }
-  - planned: { id: "mni-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["mni-numbers-1-20", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Manipuri on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Manipuri on the theme numbers 1 to 20" } }
-  - planned: { id: "mni-script-letters", grammar: ["bengali-letters"] }
+  - decks: ["mni-script-letters"]
+    words: 0
     listening_passages:
-      - { id: "script-letters-heard", text: { "en": "A short spoken passage in Manipuri showing bengali letters" } }
+      - { id: "script-letters-heard", text: { "en": "A short spoken passage in Manipuri showing Meitei Mayek letters" } }
     reading_passages:
-      - { id: "script-letters-text", text: { "en": "A short written text in Manipuri showing bengali letters" } }
-  - planned: { id: "mni-script-conjuncts", grammar: ["conjunct-letters"] }
+      - { id: "script-letters-text", text: { "en": "A short written text in Manipuri showing Meitei Mayek letters" } }
+  - decks: ["mni-script-lonsum"]
+    words: 0
     listening_passages:
-      - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Manipuri showing conjunct letters" } }
+      - { id: "script-lonsum-heard", text: { "en": "A short spoken passage in Manipuri showing final letters (lonsum)" } }
     reading_passages:
-      - { id: "script-conjuncts-text", text: { "en": "A short written text in Manipuri showing conjunct letters" } }
+      - { id: "script-lonsum-text", text: { "en": "A short written text in Manipuri showing final letters (lonsum)" } }
+  - decks: ["mni-script-cheitap"]
+    words: 0
+    listening_passages:
+      - { id: "script-cheitap-heard", text: { "en": "A short spoken passage in Manipuri showing vowel signs (cheitap)" } }
+    reading_passages:
+      - { id: "script-cheitap-text", text: { "en": "A short written text in Manipuri showing vowel signs (cheitap)" } }
+  - decks: ["mni-script-numerals"]
+    words: 0
+    listening_passages:
+      - { id: "script-numerals-heard", text: { "en": "A short spoken passage in Manipuri showing Meitei Mayek numerals" } }
+    reading_passages:
+      - { id: "script-numerals-text", text: { "en": "A short written text in Manipuri showing Meitei Mayek numerals" } }
   - planned: { id: "mni-about-me", theme: "about-me", words: 8 }
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Manipuri on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Manipuri on the theme talking about yourself" } }
-  - planned: { id: "mni-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["mni-everyday-verbs", "*"]
+    words: 17
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Manipuri on the theme everyday verbs" } }
     reading_passages:
@@ -87,7 +114,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Manipuri on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Manipuri on the theme quantities" } }
-  - planned: { id: "mni-describing", theme: "describing", words: 43 }
+  - decks: ["mni-describing", "*"]
+    words: 38
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Manipuri on the theme describing things and feelings" } }
     reading_passages:
@@ -97,7 +125,8 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Manipuri showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Manipuri showing word order" } }
-  - planned: { id: "mni-time", theme: "time", words: 19 }
+  - decks: ["mni-time", "*"]
+    words: 16
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Manipuri on the theme time" } }
     reading_passages:
@@ -107,7 +136,8 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Manipuri on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Manipuri on the theme location" } }
-  - planned: { id: "mni-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["mni-more-verbs", "*"]
+    words: 25
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Manipuri on the theme more verbs" } }
     reading_passages:
@@ -122,17 +152,20 @@ units:
       - { id: "grammar-pronouns-heard", text: { "en": "A short spoken passage in Manipuri showing pronouns, number" } }
     reading_passages:
       - { id: "grammar-pronouns-text", text: { "en": "A short written text in Manipuri showing pronouns, number" } }
-  - planned: { id: "mni-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["mni-numbers-big", "*"]
+    words: 13
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Manipuri on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Manipuri on the theme tens and big numbers" } }
-  - planned: { id: "mni-food", theme: "food", words: 69 }
+  - decks: ["mni-food", "*"]
+    words: 12
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Manipuri on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Manipuri on the theme food" } }
-  - planned: { id: "mni-groceries", theme: "groceries", words: 17 }
+  - decks: ["mni-groceries", "*"]
+    words: 12
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Manipuri on the theme groceries" } }
     reading_passages:
@@ -157,12 +190,14 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Manipuri on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Manipuri on the theme transport" } }
-  - planned: { id: "mni-body", theme: "body", words: 30 }
+  - decks: ["mni-body", "*"]
+    words: 27
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Manipuri on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Manipuri on the theme body" } }
-  - planned: { id: "mni-places", theme: "places", words: 46 }
+  - decks: ["mni-places", "*"]
+    words: 14
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Manipuri on the theme places" } }
     reading_passages:
@@ -172,7 +207,8 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Manipuri showing present tense, verb markers" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Manipuri showing present tense, verb markers" } }
-  - planned: { id: "mni-things", theme: "things", words: 42 }
+  - decks: ["mni-things", "*"]
+    words: 17
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Manipuri on the theme things" } }
     reading_passages:
@@ -187,7 +223,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Manipuri on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Manipuri on the theme clothes" } }
-  - planned: { id: "mni-animals", theme: "animals", words: 32 }
+  - decks: ["mni-animals", "*"]
+    words: 44
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Manipuri on the theme animals" } }
     reading_passages:
