@@ -74,15 +74,18 @@ filters:
   # insensitive. Anatomical words (penis, vagina, testicle, anus) stay, they are
   # ordinary dictionary words; the crude words and the slang for the act are dropped.
   # The second pattern is the pointer-style gloss "<kanji>: (obsolete) ..." whose
-  # inline label says the sense is obsolete, archaic, offensive, derogatory, dated or
-  # historical (the source puts that label in the gloss text, not in the sense tags).
+  # inline label says the sense is obsolete, archaic, offensive, derogatory, dated,
+  # historical, vulgar or a slur (the source puts that label in the gloss text, not in
+  # the sense tags): case-insensitive, any length of the pointer part, and the label
+  # may follow other words, capitalised ones too ((slang, LGBTQ, often offensive),
+  # (Classical Japanese, archaic)).
   # A crude synonym at the end of an ordinary gloss list is cut, the sense stays
   # (不器用者: bungler, blunderer, screwup, fuckup).
   gloss_sub:
     - {pattern: '(?i)[;,]\s*fuck(?:-?up|er)s?\b', repl: ""}
   drop_gloss_patterns:
     - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
-    - '^[^:]{1,12}: \((?:[a-z ,]*\b)?(?:obsolete|archaic|offensive|derogatory|dated|historical)\b'
+    - '(?i)^[^:]+: \((?:[a-z ,]*\b)?(?:obsolete|archaic|offensive|derogatory|dated|historical|vulgar|slur)\b'
   max_senses: 12
   max_examples_per_sense: 2
   max_examples_per_entry: 5
