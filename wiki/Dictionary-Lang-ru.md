@@ -17,8 +17,8 @@ Reproducibility: build with `python3.12` (CI's Python, Unicode 15.0), on the too
 | Search keys | 617,028 | 616,794 |
 | English gloss words | 35,400 | 35,392 |
 | IPA coverage | 51,527 of 51,542 | 51,515 of 51,529 (99.97%) |
-| Entries with Tatoeba examples | 17,997 | 19,550 |
-| Entries with any example | 22,306 (43.3%) | 23,452 (45.5%) |
+| Entries with Tatoeba examples | 17,997 | 19,549 |
+| Entries with any example | 22,306 (43.3%) | 23,451 (45.5%) |
 | Pack size (gzip shards, index and manifest) | 15,286,994 bytes | 14,195,926 bytes in 72 files (about 14.2 MB) |
 | Form-of records not resolved | 27,855 | 27,925 |
 
@@ -30,6 +30,7 @@ Pack: `dictionaries/ru/` on `decks-live` (branch `dict/ru-pack`); config `tools/
 * **A personal pronoun holds only its own forms.** The source gives each of `я ты он она оно мы вы они себя` the one shared table of all of them (about 70 rows tagged `personal`), so a search for `меня`, `ему` or `вам` found eight to ten pronouns. `personal` is now in `filters.drop_form_tags`; the form-of records (`меня`: genitive and accusative of `я`; `ему`: dative of `он` and `оно`) carry no `personal` tag and stay as redirect rows, so nothing the redirects know is lost. Tried and rejected: `no_forms_pos: ["pron"]` drops those redirect rows too and loses `меня` to `я`. Checked on the built pack: `меня` finds `я`; `ему` finds `он` and `оно`; `вам` finds `вы`; `нас` finds `мы`; `тебе` finds `ты`; `мне` finds `я`; `ей` finds `она`. Pronoun entries with 40 or more forms fell from 12 to 0 (`я` now 3 forms, `ты` 4, `мы` 3, `вы` 4, `они` 10). The pre-1918 `ея̈` is dropped by `headword_drop`.
 * **Thirteen untagged obscene or slur headwords removed** (`filters.headword_drop`, anchored exact words; 15 source records, two being form-of records): `пиздун`, `пидорский`, `блядство`, `дрочила`, `аид` (the slur for a Jew), `жид` (its tagged slur sense was dropped already, and what was left, "niggard; miser", is the same slur), `даун`, `наебнуться`, `засрать`, `засирать`, `шлюха`, `лярва` (two entries, the common sense is "whore"; its rare mythological sense goes with it), `ея̈`. Kept as ordinary words: everything else of the list.
 * **Two examples blocked** with `examples.block_phrases` on the Russian side (`фетиш мочи`, `ранобэ это тормоз`: "pee fetish", "is a retard"). The English side is covered by the shared `tools/dictionary_block_en.yaml`, which now also holds `retard` and `retards` (#1956, #1955).
+* **One more example pair blocked** (owner, 2026-12-06): "Elon Musk is a Nazi", a political claim about a real person; ordinary Nazi examples stay. Config phrases read the Russian side only, so `\\bилон маск (?:нацист|наци)\\b` names its two Russian sentences (one is in the pack, under `наци`). Removing it shifted one other pick: `нацист` shows `Что ты знаешь о нацистах?` in place of `Я не нацист!`.
 * **Leading `*` cut from forms** (`^\\*+` in `form_strip`): 61 rows such as `*мошки́` are now `мошки́` (0 left).
 * New test searches: `меня`, `ему`, `вам`.
 
@@ -42,7 +43,7 @@ Pack: `dictionaries/ru/` on `decks-live` (branch `dict/ru-pack`); config `tools/
 
 ## Limits
 
-* **Stress marks and examples (fixed by #1956).** `forms_dedupe_marks` removes the unstressed twin rows, and the example linker used to key form rows with the stress mark kept, so 4,488 entries lost their Tatoeba examples (13,515 entries). With the linker fix (form rows are also indexed under their stress-stripped key when `forms_dedupe_marks` and `search.strip_marks` are on) the pack has 19,550 entries with Tatoeba examples and 23,452 with any example. A form held by two entries stays unlinked on purpose (`ему`, of `он` and `оно`).
+* **Stress marks and examples (fixed by #1956).** `forms_dedupe_marks` removes the unstressed twin rows, and the example linker used to key form rows with the stress mark kept, so 4,488 entries lost their Tatoeba examples (13,515 entries). With the linker fix (form rows are also indexed under their stress-stripped key when `forms_dedupe_marks` and `search.strip_marks` are on) the pack has 19,549 entries with Tatoeba examples and 23,451 with any example. A form held by two entries stays unlinked on purpose (`ему`, of `он` and `оно`).
 * Form-of rows reach the table without `form_strip`: 37 pre-1918 forms (`ихъ`, `нёмъ`, `большимъ`, `словамъ`) that come from form-of records remain, since the strip patterns run on table rows only.
 * A few untagged coarse words stay as ordinary dictionary entries (no tag marks them, and a learner meets them): for example `дрочить`, `манду`, `писька`, `пердун`, `ублюдок`, `трахать`, `педераст`, `говнистость`. Their example sentences are blocked by the lists; say if they should go too.
 * The eight glosses holding a literal `((` are left as the source writes them.
