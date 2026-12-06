@@ -8741,7 +8741,7 @@ def maithili(text: str, hint: str | None = None) -> Transcription:
 #     before them (कशें kaśēṁ, येतां yētāṁ), as Konkani writes a nasal vowel
 #     with ं (Wikipedia: "different types of nasal vowels are a special
 #     feature"). So, unlike Hindi or Maithili, an anusvara before a stop is
-#     NOT turned into the stop's nasal consonant (कोंकणी kōṁkaṇī, kõkɵɳi).
+#     NOT turned into the stop's nasal consonant (कोंकणी kōṁkṇī, kõkɳi).
 #     Wiktionary's कुंकळी has kuŋ.kə.ɭ̆iː, which does: the one entry that
 #     disagrees, and a point for a native speaker. The reading writes ṁ for
 #     ं and m̐ for ँ (ISO's letters; the validator takes no tilded letter in

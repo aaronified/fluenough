@@ -44,7 +44,7 @@ class KonkaniTest(unittest.TestCase):
         self.assertEqual(kok("घर"), want("ghar", "ɡʱɵɾ"))
 
     def test_conjunct_with_a_retroflex_sibilant(self):
-        # क्ष is k then ɕ; the final र is not said
+        # क्ष is k then ɕ; the inherent vowel of the final र is not said (the र itself is still read)
         self.assertEqual(kok("अक्षर"), want("akṣar", "ɵkɕɵɾ"))
 
     def test_retroflex_lateral_letter(self):
