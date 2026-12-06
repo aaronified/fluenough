@@ -745,7 +745,10 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// the height above the screen; the list is put back where it was.
   void _moveTo(int best) {
     final before = (_builtOffsets()[best] ?? 0) - _scroll.offset;
-    setState(() => _active = best);
+    setState(() {
+      _active = best;
+      _byScroll = true;
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted || _jumping || !_scroll.hasClients) return;
       final now = _builtOffsets()[best];
@@ -764,10 +767,18 @@ class _DictionaryViewState extends State<_DictionaryView> {
   double _rowEstimate(BuildContext context) =>
       88 * MediaQuery.textScalerOf(context).scale(16) / 16;
 
-  /// Whether letter [i] is drawn as rows: the active one and its neighbours.
+  /// Whether letter [i] is drawn as rows: the active one and the next.
   /// Every other letter is a blank block, so that a jump over thousands of
   /// words lays out only a few hundred rows, never all of those between.
-  bool _drawn(int i) => (i - _active).abs() <= 1;
+  ///
+  /// The letter before it is drawn only once the list has been scrolled by
+  /// hand: after a jump, rows above the screen that are read late would change
+  /// their height and push the letter away from the top.
+  bool _drawn(int i) =>
+      i == _active || i == _active + 1 || (_byScroll && i == _active - 1);
+
+  /// Whether the active letter was reached by scrolling, not by a jump.
+  bool _byScroll = false;
 
   /// The letter the list was last asked to take to.
   int? _wanted;
@@ -785,7 +796,12 @@ class _DictionaryViewState extends State<_DictionaryView> {
     _wanted = target;
     _settled = 0;
     _steps = 0;
-    if (mounted) setState(() => _active = target);
+    if (mounted) {
+      setState(() {
+        _active = target;
+        _byScroll = false;
+      });
+    }
     if (_jumpBusy) return;
     _jumpBusy = true;
     _jumping = true;
