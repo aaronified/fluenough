@@ -2,7 +2,8 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart' show RenderSliver;
+import 'package:flutter/rendering.dart'
+    show RenderAbstractViewport, RenderSliver;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
@@ -699,20 +700,24 @@ class _DictionaryViewState extends State<_DictionaryView> {
   late final ScrollController _scroll = ScrollController()
     ..addListener(_onScroll);
 
-  /// The scroll offset at which each letter's header starts, for each header
-  /// that is built now: where its sliver begins in the scrollable's content,
-  /// the same whether the header is pinned at the top or not (the viewport's
+  /// The scroll offset at which each letter starts, for each header that is
+  /// built now: where its group begins in the scrollable's content, the same
+  /// whether the header is pinned at the top or not (the viewport's
   /// `getOffsetToReveal` is not, for a pinned header).
   Map<int, double> _builtOffsets() {
     final built = <int, double>{};
     for (final MapEntry(key: i, value: key) in _headerKeys.entries) {
       RenderObject? node = key.currentContext?.findRenderObject();
       if (node == null || !node.attached) continue;
-      while (node != null && node is! RenderSliver) {
+      // The letter's group is the sliver the scrollable itself holds, and its
+      // header is the group's first child: the group's start is the header's.
+      RenderSliver? group;
+      while (node != null && node is! RenderAbstractViewport) {
+        if (node is RenderSliver) group = node;
         node = node.parent;
       }
-      if (node is RenderSliver && node.attached) {
-        built[i] = node.constraints.precedingScrollExtent;
+      if (group != null && group.attached) {
+        built[i] = group.constraints.precedingScrollExtent;
       }
     }
     return built;
@@ -920,37 +925,41 @@ class _DictionaryViewState extends State<_DictionaryView> {
         (scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18)
             .ceilToDouble();
     return <Widget>[
-      for (final (i, section) in _sections.indexed) ...<Widget>[
-        // Pinned headers stack at the top; the latest paints over the one
-        // before, so each letter takes the place of the last as it arrives.
-        SliverPersistentHeader(
-          pinned: true,
-          delegate: _LetterHeader(
-            extent: headerExtent,
-            background: scheme.surface,
-            child: KeyedSubtree(
-              key: _headerKeys.putIfAbsent(i, GlobalKey.new),
-              child: _LetterHeaderText(
-                letter: section.letter,
-                words: letterWords(l10n, section.count),
+      for (final (i, section) in _sections.indexed)
+        // One group for a letter: its header pins only while its words are
+        // on screen. Pinned headers of separate slivers stack instead, and
+        // after a few letters they cover the whole list.
+        SliverMainAxisGroup(
+          slivers: <Widget>[
+            SliverPersistentHeader(
+              pinned: true,
+              delegate: _LetterHeader(
+                extent: headerExtent,
+                background: scheme.surface,
+                child: KeyedSubtree(
+                  key: _headerKeys.putIfAbsent(i, GlobalKey.new),
+                  child: _LetterHeaderText(
+                    letter: section.letter,
+                    words: letterWords(l10n, section.count),
+                  ),
+                ),
+                signature: '${section.letter}/${section.count}/$headerExtent',
               ),
             ),
-            signature: '${section.letter}/${section.count}/$headerExtent',
-          ),
+            if (_drawn(i))
+              SliverPadding(
+                padding: padding,
+                sliver: SliverList.builder(
+                  itemCount: section.count,
+                  itemBuilder: (context, k) => _row(reader, section.start + k),
+                ),
+              )
+            else
+              SliverToBoxAdapter(
+                child: SizedBox(height: section.count * _rowEstimate(context)),
+              ),
+          ],
         ),
-        if (_drawn(i))
-          SliverPadding(
-            padding: padding,
-            sliver: SliverList.builder(
-              itemCount: section.count,
-              itemBuilder: (context, k) => _row(reader, section.start + k),
-            ),
-          )
-        else
-          SliverToBoxAdapter(
-            child: SizedBox(height: section.count * _rowEstimate(context)),
-          ),
-      ],
     ];
   }
 
