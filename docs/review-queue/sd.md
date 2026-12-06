@@ -216,3 +216,69 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | quantities | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
 | unit-level | quantities | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
 | unit-level | quantities | count | planned at 33 words in decks/sd/sd-path.yaml; 12 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+
+| sd-2068 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2069 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2070 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2071 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2072 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2073 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2074 | describing | example | derived sentence هي رنگ آهي (hī raṅgu āhe), 'this is a color': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2075 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2076 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2077 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2078 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2079 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2080 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2081 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2082 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2083 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2084 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2085 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2086 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2087 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2088 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2089 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2090 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2091 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2092 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2093 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2094 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2095 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2096 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2097 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2098 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2099 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2100 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2101 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2102 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2103 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2104 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2105 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2106 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2107 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2108 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2109 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2110 | describing | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| unit-level | describing | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | describing | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | describing | count | planned at 43 words in decks/sd/sd-path.yaml; 43 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 586, gloss 'yellow' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 363, gloss 'young' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: pack tag noun with gloss 'beautiful; handsome': part of speech doubtful; architect to decide; pack entry 477, gloss 'beautiful; handsome' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 631, gloss 'cheap' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 152, gloss 'better' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: variant spelling of pack entry 237 (far), which is taught in the adverbs unit before this one; pack entry 236, gloss 'far, distant' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1004, gloss 'busy' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1006, gloss 'difficult' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1067, gloss 'soft' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 1138, gloss 'strange, forlorn' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 1166, gloss 'wise, intelligent' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 66, gloss 'rich, wealthy' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 401, gloss 'active, smart, clever, dexterious' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 617, gloss 'good, pure, nice, clean' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 1062, gloss 'noble' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 768, gloss 'coward' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 802, gloss 'wide, oblong, abstract' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 820, gloss 'bad, filthy' | deck builder, wave 2b | 2026-12-06 |
+| skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 888, gloss 'sedate, deep, profound, grave' | deck builder, wave 2b | 2026-12-06 |

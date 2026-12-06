@@ -73,11 +73,8 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Sindhi showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Sindhi showing be verb" } }
-  - planned: { id: "sd-describing", theme: "describing", words: 43 }
-    listening_passages:
-      - { id: "describing-heard", text: { "en": "A short spoken passage in Sindhi on the theme describing things and feelings" } }
-    reading_passages:
-      - { id: "describing-text", text: { "en": "A short written text in Sindhi on the theme describing things and feelings" } }
+  - decks: ["sd-describing", "*"]
+    words: 43
   - planned: { id: "sd-time", theme: "time", words: 19 }
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Sindhi on the theme time" } }
