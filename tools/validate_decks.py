@@ -149,8 +149,10 @@ ROMANISATION_KEYS = {"schema", "kind", "id", "language", "scheme", "standard",
                      "typed", "equivalents"}
 # The letters ISO 15919 adds to a-z, as the decks use them (ADR-0025): the
 # long vowels, the retroflex and other dotted consonants, ô and ê, and the
-# candrabindu m̐. Composed where Unicode has a composed letter.
-ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġḡ"
+# candrabindu m̐, and the four dotted letters Kashmiri adds (ạ ụ ọ for its
+# central and back vowels, ċ for ts). Composed where Unicode has a composed
+# letter.
+ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġḡạụọċ"
 # m̐, r̥, the macron of l̥̄ and r̥̄ (ౡ, ౠ), and the double macron of k͟h
 ISO15919_MARKS = "\u0304\u0310\u0325\u035f"
 # A romanisation (#47): lowercase letters, digits, spaces and plain

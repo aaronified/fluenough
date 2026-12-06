@@ -11,6 +11,7 @@
     python3 tools/transcribe.py sa "संस्कृतम्"          # IAST reading and IPA
     python3 tools/transcribe.py ur "کتنا" kitna       # Urdu script (also `hi`)
     python3 tools/transcribe.py ar "شكراً" shukran    # Arabic, from the reading
+    python3 tools/transcribe.py ks "کٲشُر"             # Kashmiri, read from its marks
 
 ISO 15919 writes letters, not sounds: कितना is `kitanā` letter for letter.
 The decks write the word as it is said, in ISO 15919's letters: `kitnā`.
@@ -885,6 +886,8 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return konkani(text, hint)
     if lang == "sd":
         return sindhi(text, hint)
+    if lang == "ks":
+        return kashmiri(text, hint)
     if lang == "or":
         return odia(text, hint)
     if (lang, text) in WORDS:
@@ -9574,6 +9577,433 @@ def sindhi(text: str, hint: str | None = None) -> Transcription:
         reading = text
     return Transcription(unicodedata.normalize("NFC", reading),
                          sindhi_ipa(reading), fitted)
+
+
+# --- Kashmiri (ks) --------------------------------------------------------------
+# The reading is in the dictionary style the Kashmiri cards already use, based
+# on ISO 15919 (the letters of en.wiktionary Module:ks-translit and the
+# "Transliteration" columns of en.wikipedia "Kashmiri language"): ā ī ū ē ō for
+# the long vowels, ṭ ḍ ṛ ś, ċ for ts (ژ), k͟h for خ, ʿ is not written (ع is
+# silent), and four dotted vowels for the vowels Kashmiri adds:
+#   ạ ə    ạ̄ əː    ụ ɨ    ụ̄ ɨː    ọ ɔ    ọ̄ ɔː     (a o e i u are as written)
+#   kh ph th ṭh ch ċh   aspirates (a hyphen keeps k-h apart: k-h)
+#   '    a palatalised consonant before it (`as'` əsʲ); a y after a consonant
+#        is the same sound (`kyāh` kʲaːh), a y after a vowel is j (`ay`)
+#   m̐    nasalises the vowel before it (ں, a ن with ٛ, ं, ँ)
+#   a hyphen between two vowels is a hiatus
+# Perso-Arabic is the deck script and writes nearly every vowel (Wikipedia:
+# "regularly indicates all vowel sounds"). Letters and marks, as read here:
+#   َ a   ِ i   ُ u   ٔ ạ   ٕ ụ   ٟ ụ̄ (U+065F)   أ ạ   ٲ ạ̄   آ ā   ا ā (after a
+#   consonant; at the start of a word silent, the vowel is then the next
+#   letter)   ۄ ọ   ۄا ọ̄   ۆ o   ؤ vạ   ۂ hạ   ێ e   ؠ ' at the end of a word
+#   and before a ZWNJ, ya elsewhere   و ō after a bare consonant, v after a
+#   vowel or a marked consonant   وٗ ū   وٚ o   ی ī at the end, ē inside
+#   (after a bare consonant), y as a glide before a vowel letter   یٖ ī   یٚ e
+#   ے ē after a bare consonant, y after a vowel   ٛ (U+065B) no vowel: ٛ on ن
+#   after a vowel nasalises it (Wiktionary: "nasalise preceding vowel, no
+#   following vowel"), on ی is the palatalising y, elsewhere cuts the vowel
+#   ۯ r with no vowel   ھ aspirates پ ت ٹ چ ژ ک   ع silent   ہ is h, but a
+#   final ہ that carries a vowel mark only carries it (بہٕ bụ)
+# Devanagari (Kashmiri): the inherent a is said inside a word and not at the
+# end; च़ ċ  छ़ ċh  ज़ z, फ़ f, ख़ k͟h, ग़ ġ, क़ q, ड़ ṛ; ॅ ऺ ạ  ॉ ऻ ạ̄  ॖ ॶ ụ  ॗ ॷ
+# ụ̄  ॏ ॵ ọ  ॆ ऎ e  ॊ ऒ o  ै ऐ ai ([əi]); व after a halanta is the vowel ọ (क्व
+# kọ; ा after it makes ọ̄) and is v elsewhere; ं ँ nasalise.
+# IPA: broad, after en.wikipedia "Kashmiri language" (Phonology): dental
+# t̪ d̪, retroflex ʈ ɖ, t͡s t͡ʃ d͡ʒ, ʋ, i ɨ u (the short high vowels are
+# near-high on the page, written plain here as in its examples), e ə o a ɔ
+# and each with ː, nasal vowels with a tilde, palatalised consonants with
+# ʲ. The lengthening or doubling of consonants is not written. Not reachable:
+# en.wiktionary Module:ks-IPA (404); the vowel marks of the Perso-Arabic
+# script are as the Wikipedia table gives them, and و + ٚ (o), the ai of
+# fatha + ی and a final bare ہ are not in it. Text CC BY-SA.
+_KS_C = {
+    "b": "b", "p": "p", "ph": "pʰ", "t": "t̪", "th": "t̪ʰ", "ṭ": "ʈ",
+    "ṭh": "ʈʰ", "d": "d̪", "ḍ": "ɖ", "ṛ": "ɽ", "k": "k", "kh": "kʰ",
+    "g": "ɡ", "c": "t͡ʃ", "ch": "t͡ʃʰ", "j": "d͡ʒ", "ċ": "t͡s",
+    "ċh": "t͡sʰ", "s": "s", "ś": "ʃ", "z": "z", "h": "h", "k͟h": "x",
+    "ġ": "ɣ", "f": "f", "q": "q", "m": "m", "n": "n", "r": "r", "l": "l",
+    "v": "ʋ", "y": "j"}
+_KS_V = {"a": ("a", ""), "ā": ("a", "ː"), "ạ": ("ə", ""), "ạ̄": ("ə", "ː"),
+         "i": ("i", ""), "ī": ("i", "ː"), "u": ("u", ""), "ū": ("u", "ː"),
+         "ụ": ("ɨ", ""), "ụ̄": ("ɨ", "ː"), "e": ("e", ""), "ē": ("e", "ː"),
+         "o": ("o", ""), "ō": ("o", "ː"), "ọ": ("ɔ", ""), "ọ̄": ("ɔ", "ː"),
+         "ai": ("ə", "i")}
+_KS_C = {unicodedata.normalize("NFC", k): v for k, v in _KS_C.items()}
+_KS_V = {unicodedata.normalize("NFC", k): v for k, v in _KS_V.items()}
+_KS_NASAL = unicodedata.normalize("NFC", "m̐")
+_KS_PALATAL = "'"
+_KS_TOKEN = re.compile("|".join(
+    re.escape(k) for k in sorted(
+        [*_KS_C, *_KS_V, _KS_NASAL, _KS_PALATAL, "-"], key=len,
+        reverse=True)))
+_KS_PUNCT = set(".,?!;:\"“”()…؟،؛।॥")
+_KS_ASPIRABLE = {"p", "t", "ṭ", "c", "ċ", "k"}
+_KS_NFC = unicodedata.normalize
+
+
+def kashmiri_ipa(reading: str) -> str:
+    """Broad IPA of a Kashmiri reading in the scheme above, NFC, with no
+    punctuation. Raises CannotRead on a letter the scheme does not use."""
+    out = []
+    reading = reading.replace("’", "'").replace("ʼ", "'")
+    for raw in _KS_NFC("NFC", reading.lower()).split():
+        w = "".join(c for c in raw if c not in _KS_PUNCT)
+        ph: list[list] = []     # ["C", ipa, aspirate, palatal] / ["V", ipa, length, nasal]
+        pos = 0
+        while pos < len(w):
+            m = _KS_TOKEN.match(w, pos)
+            if not m:
+                raise CannotRead(f"not a Kashmiri reading letter: {w[pos]!r}")
+            t, pos = m.group(), m.end()
+            if t == "-":
+                continue
+            if t == _KS_NASAL:
+                if not ph or ph[-1][0] != "V":
+                    raise CannotRead(f"{t!r} needs a vowel before it")
+                ph[-1][3] = True
+            elif t == _KS_PALATAL:
+                if not ph or ph[-1][0] != "C":
+                    raise CannotRead("' needs a consonant before it")
+                ph[-1][3] = True
+            elif t in _KS_V:
+                ph.append(["V", *_KS_V[t], False])
+            elif t == "y" and ph and ph[-1][0] == "C" and not ph[-1][3]:
+                ph[-1][3] = True        # a y after a consonant palatalises it
+            else:
+                ipa = _KS_C[t]
+                asp = ipa[-1] if ipa[-1] == "ʰ" else ""
+                ph.append(["C", ipa[:-1] if asp else ipa, asp, False])
+        out.append("".join(
+            p[1] + p[2] + ("ʲ" if p[3] else "") if p[0] == "C" else
+            p[1] + ("̃" if p[3] else "") + p[2] for p in ph))
+    return _KS_NFC("NFC", " ".join(x for x in out if x))
+
+
+_KS_ARAB_C = {
+    "ب": "b", "پ": "p", "ت": "t", "ٹ": "ṭ", "ث": "s", "ج": "j", "چ": "c",
+    "ح": "h", "خ": "k͟h", "د": "d", "ڈ": "ḍ", "ذ": "z", "ر": "r", "ڑ": "ṛ",
+    "ز": "z", "ژ": "ċ", "س": "s", "ش": "ś", "ص": "s", "ض": "z", "ط": "t",
+    "ظ": "z", "غ": "ġ", "ف": "f", "ق": "q", "ک": "k", "ك": "k", "گ": "g",
+    "ل": "l", "م": "m", "ن": "n", "ہ": "h", "ه": "h", "ع": ""}
+_KS_ARAB_MARK_V = {"َ": "a", "ِ": "i", "ُ": "u", "ٔ": "ạ", "ٕ": "ụ",
+                   "ٟ": "ụ̄"}
+_KS_ZERO, _KS_YEH_LONG, _KS_WAW_LONG, _KS_E_MARK = "ٛ", "ٖ", "ٗ", "ٚ"
+_KS_ARAB_MARKS = set(_KS_ARAB_MARK_V) | {_KS_ZERO, _KS_YEH_LONG,
+                                         _KS_WAW_LONG, _KS_E_MARK}
+_KS_ARAB_VOWEL_LETTERS = set("اآأإٲٳۄۆێؤۂ")
+_KS_ARAB_OTHER = set("ؠںھۯويیے")
+_KS_ZWNJ = "‌"
+
+
+def _ks_join(toks: list[tuple[str, str]]) -> str:
+    """The pieces of a word (kind C consonant, V vowel, N nasal sign, P
+    palatal sign) as a reading, with a hyphen between two vowels and before
+    an h that would else join the consonant before it as an aspirate."""
+    out: list[str] = []
+    prev = ("", "")
+    for kind, text in toks:
+        if not text:
+            continue
+        if kind == "V" and prev[0] == "V":
+            out.append("-")
+        if kind == "C" and text == "h" and prev[0] == "C" and \
+                prev[1] in _KS_ASPIRABLE:
+            out.append("-")
+        out.append(text)
+        if kind in "CV":
+            prev = (kind, text)
+    return "".join(out)
+
+
+def _ks_arab_word(w: str) -> str:
+    """The reading of one Perso-Arabic word, from its letters and marks.
+    Raises CannotRead for a letter or mark outside Kashmiri, a mark with no
+    letter, and a word with no vowel written at all and two consonants side
+    by side (nothing shows what is between them: give a hint). A ZWNJ ends a
+    stem: ؠ before it is the palatal sign."""
+    w = _KS_NFC("NFC", w).replace("ـ", "")
+    return "".join(_ks_arab_part(p) for p in w.split(_KS_ZWNJ) if p)
+
+
+def _ks_arab_part(w: str) -> str:
+    cl: list[tuple[str, set]] = []
+    for c in w:
+        if c in _KS_ARAB_MARKS:
+            if not cl:
+                raise CannotRead("a mark with no letter before it")
+            cl[-1][1].add(c)
+        elif c in _KS_ARAB_C or c in _KS_ARAB_VOWEL_LETTERS or \
+                c in _KS_ARAB_OTHER or c.isdigit():
+            cl.append((c, set()))
+        else:
+            raise CannotRead(f"{c!r} is not a Kashmiri Perso-Arabic letter")
+    n = len(cl)
+    written = any(m for _, m in cl) or any(
+        c in _KS_ARAB_VOWEL_LETTERS - {"ا"} or c == "ؠ" for c, _ in cl)
+    if not written:
+        for (c, _), (d, _) in zip(cl, cl[1:]):
+            if c in _KS_ARAB_C and c != "ع" and d in _KS_ARAB_C:
+                raise CannotRead("no vowels written: give the reading as a "
+                                 "hint")
+    toks: list[tuple[str, str]] = []
+
+    def last() -> str:
+        # the kind of the last piece that is a consonant or a vowel
+        return next((k for k, _ in reversed(toks) if k in "CV"), "")
+
+    silent_alif = False
+    for i, (c, m) in enumerate(cl):
+        nxt = cl[i + 1][0] if i + 1 < n else ""
+        final = i == n - 1
+        mv = next((_KS_ARAB_MARK_V[x] for x in sorted(m)
+                   if x in _KS_ARAB_MARK_V), "")
+        if c.isdigit():
+            toks.append(("C", str(unicodedata.digit(c))))
+        elif c in "ہه" and final and mv and last() == "C":
+            toks.append(("V", mv))                    # carries the mark only
+        elif c in "ہه" and final and i and cl[i - 1][0] in "ہه" and \
+                not cl[i - 1][1] and toks[-1] == ("C", "h"):
+            continue                                  # ہہ at the end is one h
+        elif c == "ع":
+            if mv:
+                toks.append(("V", mv))
+        elif c in _KS_ARAB_C:
+            if c in "ہه" and final and not mv and i and cl[i - 1][0] == "ع":
+                toks.append(("V", "a"))               # Arabic -ʿa: jumʿa
+                continue
+            if _KS_ZERO in m and c == "ن" and last() == "V" and nxt:
+                toks.append(("N", _KS_NASAL))         # nasalises the vowel
+                continue
+            if m & {_KS_YEH_LONG, _KS_WAW_LONG, _KS_E_MARK}:
+                raise CannotRead(f"a mark of ی or و on {c!r}")
+            toks.append(("C", _KS_ARAB_C[c]))
+            if mv:
+                toks.append(("V", mv))
+        elif c == "ھ":
+            if last() == "C" and toks[-1][1] in _KS_ASPIRABLE:
+                toks[-1] = ("C", toks[-1][1] + "h")
+            elif i and cl[i - 1][1] and last() == "V" and len(toks) > 1 and \
+                    toks[-2] == ("C", toks[-2][1]) and \
+                    toks[-2][1] in _KS_ASPIRABLE and \
+                    cl[i - 1][0] in _KS_ARAB_C:
+                # the vowel mark written on the consonant before the ھ:
+                # چُھ is chu, as چھُ
+                toks[-2] = ("C", toks[-2][1] + "h")
+            elif last() == "C":
+                raise CannotRead("ھ after a consonant that Kashmiri does "
+                                 "not aspirate")
+            else:
+                toks.append(("C", "h"))
+            if mv:
+                toks.append(("V", mv))
+        elif c == "ں":
+            if last() != "V":
+                raise CannotRead("ں needs a vowel before it")
+            toks.append(("N", _KS_NASAL))
+        elif c == "ۯ":
+            toks.append(("C", "r"))
+            if mv:
+                toks.append(("V", mv))
+        elif c == "ؠ":
+            if mv:
+                toks += [("C", "y"), ("V", mv)]
+            elif _KS_ZERO in m:
+                toks.append(("C", "y"))
+            elif final and toks:
+                if last() != "C":
+                    raise CannotRead("ؠ needs a consonant before it")
+                toks.append(("P", _KS_PALATAL))
+            else:
+                toks += [("C", "y"), ("V", "a")]
+        elif c == "ا":
+            if mv:
+                toks.append(("V", mv))
+            elif i == 0:
+                if nxt not in ("و", "ی", "ي", "ے", "ۄ", "ۆ", "ێ", "ٲ"):
+                    raise CannotRead("alif at the start with no vowel mark: "
+                                     "give the reading as a hint")
+                silent_alif = True
+            elif last() == "V" and toks[-1][1] == "ọ":
+                toks[-1] = ("V", _KS_NFC("NFC", "ọ̄"))
+            elif last() == "C":
+                toks.append(("V", "ā"))
+            else:
+                raise CannotRead("alif after a vowel")
+        elif c in "آأإٲٳۄۆێ":
+            r = {"آ": "ā", "أ": "ạ", "إ": "ụ", "ٲ": "ạ̄", "ٳ": "ụ̄",
+                 "ۄ": "ọ", "ۆ": "o", "ێ": "e"}[c]
+            toks.append(("V", _KS_NFC("NFC", r)))
+        elif c in "ؤۂ":
+            toks += [("C", "v" if c == "ؤ" else "h"), ("V", "ạ")]
+        elif c == "و":
+            if _KS_WAW_LONG in m:
+                toks.append(("V", "ū"))
+            elif _KS_E_MARK in m:
+                toks.append(("V", "o"))
+            elif mv:
+                toks += [("C", "v"), ("V", mv)]
+            elif _KS_ZERO in m:
+                toks.append(("C", "v"))
+            elif silent_alif and i == 1:
+                toks.append(("V", "ō"))
+            elif nxt in _KS_ARAB_VOWEL_LETTERS or nxt in "ویيؠ":
+                toks.append(("C", "v"))               # a و before a vowel
+            elif not toks:
+                raise CannotRead("و at the start of a word with no mark: "
+                                 "give the reading as a hint")
+            elif last() == "C":
+                toks.append(("V", "ō"))
+            else:
+                toks.append(("C", "v"))
+        elif c in "یي":
+            glide_next = nxt in _KS_ARAB_VOWEL_LETTERS or nxt == "و"
+            if _KS_YEH_LONG in m:
+                toks.append(("V", "ī"))
+            elif _KS_E_MARK in m:
+                toks.append(("V", "e"))
+            elif mv:
+                toks += [("C", "y"), ("V", mv)]
+            elif _KS_ZERO in m or not toks or glide_next:
+                toks.append(("C", "y"))
+            elif last() == "C":
+                toks.append(("V", "ī" if final else "ē"))
+            elif toks[-1] == ("V", "i"):
+                toks[-1] = ("V", "ī")
+            else:
+                toks.append(("C", "y"))               # a + y, ā + y ...
+        elif c == "ے":
+            if _KS_E_MARK in m:
+                toks.append(("V", "e"))
+            elif last() == "C":
+                toks.append(("V", "ē"))
+            else:
+                toks.append(("C", "y"))
+        else:
+            raise CannotRead(f"{c!r} is not a Kashmiri Perso-Arabic letter")
+    return _ks_join(toks)
+
+
+_KS_DEVA_C = {
+    "क": "k", "ख": "kh", "ग": "g", "च": "c", "छ": "ch", "ज": "j",
+    "ट": "ṭ", "ठ": "ṭh", "ड": "ḍ", "ण": "n", "त": "t", "थ": "th",
+    "द": "d", "न": "n", "प": "p", "फ": "ph", "ब": "b", "म": "m",
+    "य": "y", "र": "r", "ल": "l", "व": "v", "श": "ś", "स": "s",
+    "ह": "h"}
+_KS_DEVA_NUKTA = {"क": "q", "ख": "k͟h", "ग": "ġ", "ज": "z", "फ": "f",
+                  "ड": "ṛ", "च": "ċ", "छ": "ċh"}
+_KS_DEVA_V = {"अ": "a", "आ": "ā", "इ": "i", "ई": "ī", "उ": "u", "ऊ": "ū",
+              "ए": "ē", "ऎ": "e", "ऐ": "ai", "ओ": "ō", "ऒ": "o", "औ": "ọ̄",
+              "ॵ": "ọ", "ऑ": "ạ̄", "ॲ": "ạ", "ॳ": "ạ", "ॴ": "ạ̄",
+              "ॶ": "ụ", "ॷ": "ụ̄"}
+_KS_DEVA_M = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "े": "ē",
+              "ॆ": "e", "ै": "ai", "ो": "ō", "ॊ": "o", "ौ": "ọ̄", "ॅ": "ạ",
+              "ॉ": "ạ̄", "ऺ": "ạ", "ऻ": "ạ̄", "ॏ": "ọ", "ॖ": "ụ", "ॗ": "ụ̄"}
+_KS_DEVA_C = {k: unicodedata.normalize("NFC", v)
+              for k, v in _KS_DEVA_C.items()}
+_KS_DEVA_V = {k: unicodedata.normalize("NFC", v)
+              for k, v in _KS_DEVA_V.items()}
+_KS_DEVA_M = {k: unicodedata.normalize("NFC", v)
+              for k, v in _KS_DEVA_M.items()}
+_KS_VIRAMA, _KS_NUKTA_SIGN = "्", "़"
+
+
+def _ks_deva_word(w: str) -> str:
+    """The reading of one Kashmiri Devanagari word (see the scheme above)."""
+    w = unicodedata.normalize("NFC", w)
+    w = unicodedata.normalize("NFD", w) if any(
+        c in w for c in "ऩऱऴक़ख़ग़ज़ड़"
+        "ढ़फ़य़") else w
+    toks: list[tuple[str, str]] = []
+    n = len(w)
+    i = 0
+    after_virama = False
+    while i < n:
+        c = w[i]
+        if c in _KS_DEVA_C:
+            i += 1
+            r = _KS_DEVA_C[c]
+            if i < n and w[i] == _KS_NUKTA_SIGN:
+                if c not in _KS_DEVA_NUKTA:
+                    raise CannotRead(f"{c + w[i]!r} is not a Kashmiri letter")
+                r = _KS_DEVA_NUKTA[c]
+                i += 1
+            if c == "व" and after_virama and r == "v":
+                # व after a halanta is the vowel ɔ (क्व kọ); ा lengthens it
+                if i < n and w[i] == "ा":
+                    toks.append(("V", _KS_NFC("NFC", "ọ̄")))
+                    i += 1
+                else:
+                    toks.append(("V", _KS_NFC("NFC", "ọ")))
+                after_virama = False
+                continue
+            toks.append(("C", r))
+            after_virama = False
+            if i < n and w[i] == _KS_VIRAMA:
+                after_virama = True
+                i += 1
+            elif i + 1 < n and w[i] == "ा" and w[i + 1] == "ॅ":
+                toks.append(("V", _KS_NFC("NFC", "ạ̄")))    # ा + ॅ: ạ̄
+                i += 2
+            elif i < n and w[i] in _KS_DEVA_M:
+                toks.append(("V", _KS_DEVA_M[w[i]]))
+                i += 1
+            elif i < n:
+                toks.append(("V", "a"))      # the inherent vowel, said inside
+        elif c in _KS_DEVA_V:
+            toks.append(("V", _KS_DEVA_V[c]))
+            after_virama = False
+            i += 1
+        elif c in "ंँ":
+            if not toks or not any(k == "V" for k, _ in toks[-1:]):
+                raise CannotRead(f"{c!r} needs a vowel before it")
+            toks.append(("N", _KS_NASAL))
+            i += 1
+        elif c.isdigit():
+            toks.append(("C", str(unicodedata.digit(c))))
+            i += 1
+        else:
+            raise CannotRead(f"{c!r} is not a Kashmiri Devanagari letter")
+    if len(toks) > 1 and toks[-1] == ("C", "y") and toks[-2][0] == "C":
+        toks[-1] = ("P", _KS_PALATAL)     # स्य at the end is as' (əsʲ)
+    return _ks_join(toks)
+
+
+def kashmiri(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by the scheme above.
+
+    Perso-Arabic [text] (the deck script) is read from its letters and
+    marks; with a [hint] (the Latin reading) the hint is the reading and the
+    IPA is made from it, which is how a word with no vowel marks (a loan such
+    as سلام) is done. Devanagari [text] is read by its letters. Latin [text]
+    is its own reading. Sharada is not read. Raises CannotRead on a letter
+    the scheme does not use, a mix of scripts, or Perso-Arabic with no marks
+    and no hint where the vowels cannot be told."""
+    text = unicodedata.normalize("NFC", text)
+    if any("\U00011180" <= c <= "\U000111df" for c in text):
+        raise CannotRead("Sharada is not read here")
+    deva = any("ऀ" <= c <= "ॿ" and c not in "।॥" and not c.isdigit()
+               for c in text)
+    arab = any("؀" <= c <= "ۿ" or "ݐ" <= c <= "ݿ" for c in text)
+    if deva and arab:
+        raise CannotRead("Kashmiri text mixes Devanagari and Perso-Arabic")
+    fitted = True
+    if arab and hint:
+        reading = unicodedata.normalize("NFC", hint.strip())
+        fitted = len(reading.split()) == len(text.split())
+    elif deva or arab:
+        pieces = []
+        for tok in re.findall(r"[^\s]+", text):
+            core = "".join(c for c in tok if c not in _KS_PUNCT)
+            r = _ks_deva_word(core) if deva else _ks_arab_word(core)
+            pieces.append(tok.replace(core, r) if core else tok)
+        reading = " ".join(pieces)
+        reading = reading.translate(str.maketrans({"।": ".", "॥": ".",
+                                                   "؟": "?", "،": ",",
+                                                   "؛": ";"}))
+    else:
+        reading = text
+    return Transcription(unicodedata.normalize("NFC", reading),
+                         kashmiri_ipa(reading), fitted)
 
 
 def main(argv: list[str]) -> int:
