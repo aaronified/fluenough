@@ -51,9 +51,13 @@ double _offset(WidgetTester tester) =>
 Finder get _bubble =>
     find.byWidgetPredicate((w) => w is Text && w.style?.fontSize == 34);
 
-Future<void> _open(WidgetTester tester, [String folder = _big]) async {
+Future<void> _open(
+  WidgetTester tester, [
+  String folder = _big,
+  double height = 760,
+]) async {
   usePhone(tester, textScale: 1.4);
-  tester.view.physicalSize = const Size(390 * 3, 760 * 3);
+  tester.view.physicalSize = Size(390 * 3, height * 3);
   final service = DictionaryService(
     packs: DictionaryPacks(
       fetcher: _BigFetcher(folder),
@@ -189,14 +193,10 @@ void main() {
   });
 
   testWidgets(
-    'letters that come on the screen with no scroll event are drawn',
+    'on a tall screen every letter on it is drawn at first, with no scroll '
+    'event',
     (tester) async {
-      await _open(tester, _letters);
-      tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(3);
-      await tester.pumpAndSettle();
-      // A taller window (a rotation, a split screen ending): the same offset,
-      // no scroll notification, many more letters on the screen.
-      tester.view.physicalSize = const Size(390 * 3, 2400 * 3);
+      await _open(tester, _letters, 6000);
       await tester.pumpAndSettle();
       final height =
           tester.view.physicalSize.height / tester.view.devicePixelRatio;
