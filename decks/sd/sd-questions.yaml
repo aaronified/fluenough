@@ -1,0 +1,42 @@
+schema: 1
+id: "sd-questions"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-1000"
+    target: "ڪيترو"
+    reading: "ketiro"
+    ipa: "keːt̪ɪroː"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1001"
+    target: "ڪيئن"
+    reading: "kiaṁ"
+    ipa: "kɪə̃"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-1002"
+    target: "سوال"
+    reading: "suvālu"
+    ipa: "sʊʋɑːlʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي سوال آهي"
+        reading: "hī suvālu āhe"
+        ipa: "hiː sʊʋɑːlʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-1003"
+    kind: "set"
+    members: [{ ref: "sd-0033" }, { ref: "sd-0034" }, { ref: "sd-0035" }, { ref: "sd-1000" }, { ref: "sd-1001" }]
