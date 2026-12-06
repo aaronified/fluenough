@@ -426,3 +426,10 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | numbers-big | count | planned at 14 words in decks/sd/sd-path.yaml; 13 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
 | skipped | numbers-big | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 656, gloss 'hundred' | deck builder, wave 2b | 2026-12-06 |
 | skipped | numbers-big | word | skipped: note says 'check value' for the gloss hundred billion: doubtful gloss; pack entry 853, gloss 'hundred billion' | deck builder, wave 2b | 2026-12-06 |
+| sd-1066 | family | example | derived sentence هي ڌيءُ آهي (hī dhīu āhe), 'this is a daughter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-1067 | family | example | derived sentence هي پٽ آهي (hī puṭu āhe), 'this is a son': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-1068 | family | example | derived sentence هي ٻال آهي (hī b̄ālu āhe), 'this is an infant, child': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-1069 | family | example | derived sentence هي والد آهي (hī vālidu āhe), 'this is a father': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-1070 | family | example | derived sentence هي نياڻي آهي (hī niāṇī āhe), 'this is a daughter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-1071 | family | example | derived sentence هي ڏوهٽو آهي (hī d̄ohiṭo āhe), 'this is a daughter's son, grandson': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| unit-level | family | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
