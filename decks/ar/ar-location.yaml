@@ -1,0 +1,234 @@
+# Unit 16 of the Arabic A1 path (ar-location): where things are, with the small words in, on, under, from and to. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-location"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-2000"
+    target: "هنا"
+    reading: "hunā"
+    ipa: "hunaː"
+    phonetic: "[hunaː]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%A7" }
+    bases: "self"
+    examples:
+      - { target: "أنا هنا.", reading: "anā hunā.", ipa: "ʔanaː hunaː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+      - { target: "هل أنت هنا؟", reading: "hal anta hunā?", ipa: "hal ʔanta hunaː", bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنت", ref: "ar-0004" }, { word: "هنا", base: "هنا", reading: "hunā" }] }
+  - id: "ar-2001"
+    target: "هناك"
+    reading: "hunāka"
+    ipa: "hunaːka"
+    phonetic: "[hunaːkʰa]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%A7%D9%83" }
+    bases: "self"
+    examples:
+      - { target: "الكتاب هناك.", reading: "al-kitāb hunāka.", ipa: "ʔalkitaːb hunaːka", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "هناك", base: "هناك", reading: "hunāka" }] }
+      - { target: "هل القلم هناك؟", reading: "hal al-qalam hunāka?", ipa: "hal ʔalqalam hunaːka", bases: [{ word: "هل", ref: "ar-0437" }, { word: "القلم", base: "قلم", reading: "qalam" }, { word: "هناك", base: "هناك", reading: "hunāka" }] }
+  - id: "ar-2002"
+    target: "في"
+    reading: "fī"
+    ipa: "fiː"
+    phonetic: "[fiː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%8A" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الغرفة.", reading: "anā fī al-ghurfa.", ipa: "ʔanaː fiː ʔalɣurfa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", base: "في", reading: "fī" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "الماء في الكأس.", reading: "al-māʾ fī al-kaʾs.", ipa: "ʔalmaːʔ fiː ʔalkaʔs", bases: [{ word: "الماء", base: "ماء", reading: "māʾ" }, { word: "في", base: "في", reading: "fī" }, { word: "الكأس", base: "كأس", reading: "kaʾs" }] }
+  - id: "ar-2003"
+    target: "على"
+    reading: "ʿalā"
+    ipa: "ʕalaː"
+    phonetic: "[ʕalaː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "القلم على الكتاب.", reading: "al-qalam ʿalā al-kitāb.", ipa: "ʔalqalam ʕalaː ʔalkitaːb", bases: [{ word: "القلم", base: "قلم", reading: "qalam" }, { word: "على", base: "على", reading: "ʿalā" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "الكأس على الكتاب.", reading: "al-kaʾs ʿalā al-kitāb.", ipa: "ʔalkaʔs ʕalaː ʔalkitaːb", bases: [{ word: "الكأس", base: "كأس", reading: "kaʾs" }, { word: "على", base: "على", reading: "ʿalā" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-2004"
+    target: "تحت"
+    reading: "taḥta"
+    ipa: "taħta"
+    phonetic: "[tʰaħtʰa]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "القلم تحت الكتاب.", reading: "al-qalam taḥta al-kitāb.", ipa: "ʔalqalam taħta ʔalkitaːb", bases: [{ word: "القلم", base: "قلم", reading: "qalam" }, { word: "تحت", base: "تحت", reading: "taḥta" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "الكلب تحت الكتاب.", reading: "al-kalb taḥta al-kitāb.", ipa: "ʔalkalb taħta ʔalkitaːb", bases: [{ word: "الكلب", base: "كلب", reading: "kalb" }, { word: "تحت", base: "تحت", reading: "taḥta" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-2005"
+    target: "فوق"
+    reading: "fawqa"
+    ipa: "fawqa"
+    phonetic: "[fawqɑ]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%88%D9%82" }
+    bases: "self"
+    examples:
+      - { target: "الكتاب فوق القلم.", reading: "al-kitāb fawqa al-qalam.", ipa: "ʔalkitaːb fawqa ʔalqalam", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "فوق", base: "فوق", reading: "fawqa" }, { word: "القلم", base: "قلم", reading: "qalam" }] }
+      - { target: "الكلب فوق الكتاب.", reading: "al-kalb fawqa al-kitāb.", ipa: "ʔalkalb fawqa ʔalkitaːb", bases: [{ word: "الكلب", base: "كلب", reading: "kalb" }, { word: "فوق", base: "فوق", reading: "fawqa" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-2006"
+    target: "أمام"
+    reading: "amāma"
+    ipa: "ʔamaːma"
+    phonetic: "[ʔamaːma]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%85%D8%A7%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "الطفل أمام الغرفة.", reading: "aṭ-ṭifl amāma al-ghurfa.", ipa: "ʔatˤtˤifl ʔamaːma ʔalɣurfa", bases: [{ word: "الطفل", base: "طفل", reading: "ṭifl" }, { word: "أمام", base: "أمام", reading: "amāma" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "أنا أمام الكتاب.", reading: "anā amāma al-kitāb.", ipa: "ʔanaː ʔamaːma ʔalkitaːb", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أمام", base: "أمام", reading: "amāma" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-2007"
+    target: "خلف"
+    reading: "khalfa"
+    ipa: "xalfa"
+    phonetic: "[xalfa]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D9%84%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "الكلب خلف الغرفة.", reading: "al-kalb khalfa al-ghurfa.", ipa: "ʔalkalb xalfa ʔalɣurfa", bases: [{ word: "الكلب", base: "كلب", reading: "kalb" }, { word: "خلف", base: "خلف", reading: "khalfa" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "الولد خلف الأم.", reading: "al-walad khalfa al-ʾumm.", ipa: "ʔalwalad xalfa ʔalʔumm", bases: [{ word: "الولد", base: "ولد", reading: "walad" }, { word: "خلف", base: "خلف", reading: "khalfa" }, { word: "الأم", base: "أم", reading: "umm" }] }
+  - id: "ar-2008"
+    target: "بجانب"
+    reading: "bi-jānib"
+    ipa: "bidʒaːnib"
+    phonetic: "[bidʒaːnib]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%AC%D8%A7%D9%86%D8%A8" }
+    bases: "self"
+    examples:
+      - { target: "الولد بجانب الأم.", reading: "al-walad bi-jānib al-ʾumm.", ipa: "ʔalwalad bidʒaːnib ʔalʔumm", bases: [{ word: "الولد", base: "ولد", reading: "walad" }, { word: "بجانب", base: "بجانب", reading: "bi-jānib" }, { word: "الأم", base: "أم", reading: "umm" }] }
+      - { target: "الكتاب بجانب القلم.", reading: "al-kitāb bi-jānib al-qalam.", ipa: "ʔalkitaːb bidʒaːnib ʔalqalam", bases: [{ word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "بجانب", base: "بجانب", reading: "bi-jānib" }, { word: "القلم", base: "قلم", reading: "qalam" }] }
+  - id: "ar-2009"
+    target: "بين"
+    reading: "bayna"
+    ipa: "bajna"
+    phonetic: "[bajna]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أنا بين أمي وأبي.", reading: "anā bayna ummī wa-ʾabī.", ipa: "ʔanaː bajna ʔummiː waʔabiː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "بين", base: "بين", reading: "bayna" }, { word: "أمي", base: "أم", reading: "umm" }, { word: "وأبي", base: "أب", reading: "ab" }] }
+      - { target: "القلم بين الكتاب والكأس.", reading: "al-qalam bayna al-kitāb wa-ʾal-kaʾs.", ipa: "ʔalqalam bajna ʔalkitaːb waʔalkaʔs", bases: [{ word: "القلم", base: "قلم", reading: "qalam" }, { word: "بين", base: "بين", reading: "bayna" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }, { word: "والكأس", base: "كأس", reading: "kaʾs" }] }
+  - id: "ar-2010"
+    target: "داخل"
+    reading: "dākhila"
+    ipa: "daːxila"
+    phonetic: "[daːxila]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%AE%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "الكلب داخل الغرفة.", reading: "al-kalb dākhila al-ghurfa.", ipa: "ʔalkalb daːxila ʔalɣurfa", bases: [{ word: "الكلب", base: "كلب", reading: "kalb" }, { word: "داخل", base: "داخل", reading: "dākhila" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "القلم داخل الكتاب.", reading: "al-qalam dākhila al-kitāb.", ipa: "ʔalqalam daːxila ʔalkitaːb", bases: [{ word: "القلم", base: "قلم", reading: "qalam" }, { word: "داخل", base: "داخل", reading: "dākhila" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+  - id: "ar-2011"
+    target: "خارج"
+    reading: "khārija"
+    ipa: "xaːridʒa"
+    phonetic: "[xaːridʒa]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D8%B1%D8%AC" }
+    bases: "self"
+    examples:
+      - { target: "الولد خارج الغرفة.", reading: "al-walad khārija al-ghurfa.", ipa: "ʔalwalad xaːridʒa ʔalɣurfa", bases: [{ word: "الولد", base: "ولد", reading: "walad" }, { word: "خارج", base: "خارج", reading: "khārija" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "أنا خارج الغرفة.", reading: "anā khārija al-ghurfa.", ipa: "ʔanaː xaːridʒa ʔalɣurfa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "خارج", base: "خارج", reading: "khārija" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+  - id: "ar-2012"
+    target: "من"
+    reading: "min"
+    ipa: "min"
+    phonetic: "[min]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "أنا من مصر.", reading: "anā min miṣr.", ipa: "ʔanaː min misˤr", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "من", base: "من", reading: "min" }, { word: "مصر", base: "مصر", reading: "miṣr" }] }
+      - { target: "هو من مصر.", reading: "huwa min miṣr.", ipa: "huwa min misˤr", bases: [{ word: "هو", ref: "ar-1100" }, { word: "من", base: "من", reading: "min" }, { word: "مصر", base: "مصر", reading: "miṣr" }] }
+  - id: "ar-2013"
+    target: "إلى"
+    reading: "ilā"
+    ipa: "ʔilaː"
+    phonetic: "[ʔilaː]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D9%84%D9%89" }
+    bases: "self"
+    examples:
+      - { target: "أنا أذهب إلى الغرفة.", reading: "anā adhhab ilā al-ghurfa.", ipa: "ʔanaː ʔaðhab ʔilaː ʔalɣurfa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }, { word: "إلى", base: "إلى", reading: "ilā" }, { word: "الغرفة", base: "غرفة", reading: "ghurfa" }] }
+      - { target: "هو يعود إلى أمه.", reading: "huwa yaʿūd ilā ummuhu.", ipa: "huwa jaʕuːd ʔilaː ʔummuhu", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يعود", base: "عاد", reading: "ʿāda" }, { word: "إلى", base: "إلى", reading: "ilā" }, { word: "أمه", base: "أم", reading: "umm" }] }
+  - id: "ar-2014"
+    target: "مع"
+    reading: "maʿa"
+    ipa: "maʕa"
+    phonetic: "[maʕa]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9" }
+    bases: "self"
+    examples:
+      - { target: "أنا مع أمي.", reading: "anā maʿa ummī.", ipa: "ʔanaː maʕa ʔummiː", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "مع", base: "مع", reading: "maʿa" }, { word: "أمي", base: "أم", reading: "umm" }] }
+      - { target: "هو مع الولد.", reading: "huwa maʿa al-walad.", ipa: "huwa maʕa ʔalwalad", bases: [{ word: "هو", ref: "ar-1100" }, { word: "مع", base: "مع", reading: "maʿa" }, { word: "الولد", base: "ولد", reading: "walad" }] }
+  - id: "ar-2015"
+    target: "عن"
+    reading: "ʿan"
+    ipa: "ʕan"
+    phonetic: "[ʕan]"
+    phonetic_source: "rules"
+    pos: "particle"
+    tags: ["location"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%86" }
+    bases: "self"
+    examples:
+      - { target: "ماذا تقول عن الكتاب؟", reading: "mādhā taqūl ʿan al-kitāb?", ipa: "maːðaː taquːl ʕan ʔalkitaːb", bases: [{ word: "ماذا", ref: "ar-1001" }, { word: "تقول", base: "قال", reading: "qāla" }, { word: "عن", base: "عن", reading: "ʿan" }, { word: "الكتاب", base: "كتاب", reading: "kitāb" }] }
+      - { target: "هو يسأل عن القلم.", reading: "huwa yasʾal ʿan al-qalam.", ipa: "huwa jasʔal ʕan ʔalqalam", bases: [{ word: "هو", ref: "ar-1100" }, { word: "يسأل", base: "سأل", reading: "saʾala" }, { word: "عن", base: "عن", reading: "ʿan" }, { word: "القلم", base: "قلم", reading: "qalam" }] }

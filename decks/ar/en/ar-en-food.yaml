@@ -1,0 +1,805 @@
+schema: 1
+id: "ar-en-food"
+kind: "layer"
+core: "ar-food"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Arabic food and drink"
+license: "CC-BY-SA-4.0"
+description: "Food and drink in Modern Standard Arabic: meat, rice, fruit, vegetables, coffee, tea, meals and the plate, spoon and knife. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "unreviewed"]
+cards:
+  "ar-2400":
+    native: "meat"
+    notes:
+      "n1": "Plural: لحوم (luḥūm)."
+    examples:
+      "عندي لحم.":
+        native: "I have meat."
+        bases:
+          "عندي": "at; with (to have)"
+          "لحم": "meat"
+      "أنا أحب اللحم.":
+        native: "I like meat."
+        bases:
+          "أحب": "to love"
+          "اللحم": "meat"
+  "ar-2401":
+    native: "chicken"
+    notes:
+      "n1": "With the article: الدجاج (ad-dajāj), the chicken."
+    examples:
+      "أنا أحب الدجاج.":
+        native: "I like chicken."
+        bases:
+          "أحب": "to love"
+          "الدجاج": "chicken"
+      "عندي دجاج.":
+        native: "I have chicken."
+        bases:
+          "عندي": "at; with (to have)"
+          "دجاج": "chicken"
+  "ar-2402":
+    native: "fish"
+    notes:
+      "n1": "With the article: السمك (as-samak), the fish."
+    examples:
+      "عندي سمك.":
+        native: "I have fish."
+        bases:
+          "عندي": "at; with (to have)"
+          "سمك": "fish"
+      "أنا أحب السمك.":
+        native: "I like fish."
+        bases:
+          "أحب": "to love"
+          "السمك": "fish"
+  "ar-2403":
+    native: "egg"
+    notes:
+      "n1": "With the article: البيضة (al-bayḍa), the egg."
+    examples:
+      "أنا أحب البيضة.":
+        native: "I like egg."
+        bases:
+          "أحب": "to love"
+          "البيضة": "egg"
+      "عندي بيضة.":
+        native: "I have an egg."
+        bases:
+          "عندي": "at; with (to have)"
+          "بيضة": "egg"
+  "ar-2404":
+    native: "rice"
+    notes:
+      "n1": "With the article: الأرز (al-ʾaruzz), the rice."
+    examples:
+      "عندي أرز.":
+        native: "I have rice."
+        bases:
+          "عندي": "at; with (to have)"
+          "أرز": "rice"
+      "أنا أحب الأرز.":
+        native: "I like rice."
+        bases:
+          "أحب": "to love"
+          "الأرز": "rice"
+  "ar-2405":
+    native: "cheese"
+    notes:
+      "n1": "With the article: الجبن (al-jubn), the cheese."
+    examples:
+      "أنا أحب الجبن.":
+        native: "I like cheese."
+        bases:
+          "أحب": "to love"
+          "الجبن": "cheese"
+      "عندي جبن.":
+        native: "I have cheese."
+        bases:
+          "عندي": "at; with (to have)"
+          "جبن": "cheese"
+  "ar-2406":
+    native: "butter"
+    notes:
+      "n1": "With the article: الزبدة (az-zubda), the butter."
+    examples:
+      "عندي زبدة.":
+        native: "I have butter."
+        bases:
+          "عندي": "at; with (to have)"
+          "زبدة": "butter"
+      "أنا أحب الزبدة.":
+        native: "I like butter."
+        bases:
+          "أحب": "to love"
+          "الزبدة": "butter"
+  "ar-2407":
+    native: "sugar"
+    notes:
+      "n1": "With the article: السكر (as-sukkar), the sugar."
+    examples:
+      "أنا أحب السكر.":
+        native: "I like sugar."
+        bases:
+          "أحب": "to love"
+          "السكر": "sugar"
+      "عندي سكر.":
+        native: "I have sugar."
+        bases:
+          "عندي": "at; with (to have)"
+          "سكر": "sugar"
+  "ar-2408":
+    native: "salt"
+    notes:
+      "n1": "Plural: أملاح (amlāḥ)."
+    examples:
+      "عندي ملح.":
+        native: "I have salt."
+        bases:
+          "عندي": "at; with (to have)"
+          "ملح": "salt"
+      "أنا أحب الملح.":
+        native: "I like salt."
+        bases:
+          "أحب": "to love"
+          "الملح": "salt"
+  "ar-2409":
+    native: "pepper"
+    notes:
+      "n1": "With the article: الفلفل (al-filfil), the pepper."
+    examples:
+      "أنا أحب الفلفل.":
+        native: "I like pepper."
+        bases:
+          "أحب": "to love"
+          "الفلفل": "pepper"
+      "عندي فلفل.":
+        native: "I have pepper."
+        bases:
+          "عندي": "at; with (to have)"
+          "فلفل": "pepper"
+  "ar-2410":
+    native: "honey"
+    notes:
+      "n1": "Plural: أعسال (aʿsāl)."
+    examples:
+      "عندي عسل.":
+        native: "I have honey."
+        bases:
+          "عندي": "at; with (to have)"
+          "عسل": "honey"
+      "أنا أحب العسل.":
+        native: "I like honey."
+        bases:
+          "أحب": "to love"
+          "العسل": "honey"
+  "ar-2411":
+    native: "soup"
+    notes:
+      "n1": "With the article: الشوربة (ash-shūrba), the soup."
+    examples:
+      "أنا أحب الشوربة.":
+        native: "I like soup."
+        bases:
+          "أحب": "to love"
+          "الشوربة": "soup"
+      "عندي شوربة.":
+        native: "I have a soup."
+        bases:
+          "عندي": "at; with (to have)"
+          "شوربة": "soup"
+  "ar-2412":
+    native: "salad"
+    notes:
+      "n1": "Plural: سلطات (salaṭāt)."
+    examples:
+      "عندي سلطة.":
+        native: "I have a salad."
+        bases:
+          "عندي": "at; with (to have)"
+          "سلطة": "salad"
+      "أنا أحب السلطة.":
+        native: "I like salad."
+        bases:
+          "أحب": "to love"
+          "السلطة": "salad"
+  "ar-2413":
+    native: "vegetables"
+    notes:
+      "n1": "Plural: خضروات (khaḍrawāt)."
+    examples:
+      "أنا أحب الخضار.":
+        native: "I like vegetables."
+        bases:
+          "أحب": "to love"
+          "الخضار": "vegetables"
+      "عندي خضار.":
+        native: "I have vegetables."
+        bases:
+          "عندي": "at; with (to have)"
+          "خضار": "vegetables"
+  "ar-2414":
+    native: "fruit"
+    notes:
+      "n1": "Plural: فواكه (fawākih)."
+    examples:
+      "عندي فاكهة.":
+        native: "I have fruit."
+        bases:
+          "عندي": "at; with (to have)"
+          "فاكهة": "fruit"
+      "أنا أحب الفاكهة.":
+        native: "I like fruit."
+        bases:
+          "أحب": "to love"
+          "الفاكهة": "fruit"
+  "ar-2415":
+    native: "apples"
+    notes:
+      "n1": "With the article: التفاح (at-tuffāḥ), the apples."
+    examples:
+      "أنا أحب التفاح.":
+        native: "I like apples."
+        bases:
+          "أحب": "to love"
+          "التفاح": "apples"
+      "عندي تفاح.":
+        native: "I have apples."
+        bases:
+          "عندي": "at; with (to have)"
+          "تفاح": "apples"
+  "ar-2416":
+    native: "oranges"
+    notes:
+      "n1": "With the article: البرتقال (al-burtuqāl), the oranges."
+    examples:
+      "عندي برتقال.":
+        native: "I have oranges."
+        bases:
+          "عندي": "at; with (to have)"
+          "برتقال": "oranges"
+      "أنا أحب البرتقال.":
+        native: "I like oranges."
+        bases:
+          "أحب": "to love"
+          "البرتقال": "oranges"
+  "ar-2417":
+    native: "bananas"
+    notes:
+      "n1": "With the article: الموز (al-mawz), the bananas."
+    examples:
+      "أنا أحب الموز.":
+        native: "I like bananas."
+        bases:
+          "أحب": "to love"
+          "الموز": "bananas"
+      "عندي موز.":
+        native: "I have bananas."
+        bases:
+          "عندي": "at; with (to have)"
+          "موز": "bananas"
+  "ar-2418":
+    native: "grapes"
+    notes:
+      "n1": "With the article: العنب (al-ʿinab), the grapes."
+    examples:
+      "عندي عنب.":
+        native: "I have grapes."
+        bases:
+          "عندي": "at; with (to have)"
+          "عنب": "grapes"
+      "أنا أحب العنب.":
+        native: "I like grapes."
+        bases:
+          "أحب": "to love"
+          "العنب": "grapes"
+  "ar-2419":
+    native: "dates"
+    notes:
+      "n1": "With the article: التمر (at-tamr), the dates."
+    examples:
+      "أنا أحب التمر.":
+        native: "I like dates."
+        bases:
+          "أحب": "to love"
+          "التمر": "dates"
+      "عندي تمر.":
+        native: "I have dates."
+        bases:
+          "عندي": "at; with (to have)"
+          "تمر": "dates"
+  "ar-2420":
+    native: "lemons"
+    notes:
+      "n1": "With the article: الليمون (al-laymūn), the lemons."
+    examples:
+      "عندي ليمون.":
+        native: "I have lemons."
+        bases:
+          "عندي": "at; with (to have)"
+          "ليمون": "lemons"
+      "أنا أحب الليمون.":
+        native: "I like lemons."
+        bases:
+          "أحب": "to love"
+          "الليمون": "lemons"
+  "ar-2421":
+    native: "watermelon"
+    notes:
+      "n1": "With the article: البطيخ (al-biṭṭīkh), the watermelon."
+    examples:
+      "أنا أحب البطيخ.":
+        native: "I like watermelon."
+        bases:
+          "أحب": "to love"
+          "البطيخ": "watermelon"
+      "عندي بطيخ.":
+        native: "I have watermelon."
+        bases:
+          "عندي": "at; with (to have)"
+          "بطيخ": "watermelon"
+  "ar-2422":
+    native: "strawberries"
+    notes:
+      "n1": "With the article: الفراولة (al-farāwla), the strawberries."
+    examples:
+      "عندي فراولة.":
+        native: "I have strawberries."
+        bases:
+          "عندي": "at; with (to have)"
+          "فراولة": "strawberries"
+      "أنا أحب الفراولة.":
+        native: "I like strawberries."
+        bases:
+          "أحب": "to love"
+          "الفراولة": "strawberries"
+  "ar-2423":
+    native: "cucumbers"
+    notes:
+      "n1": "With the article: الخيار (al-khiyār), the cucumbers."
+    examples:
+      "أنا أحب الخيار.":
+        native: "I like cucumbers."
+        bases:
+          "أحب": "to love"
+          "الخيار": "cucumbers"
+      "عندي خيار.":
+        native: "I have cucumbers."
+        bases:
+          "عندي": "at; with (to have)"
+          "خيار": "cucumbers"
+  "ar-2424":
+    native: "tomatoes"
+    notes:
+      "n1": "With the article: الطماطم (aṭ-ṭamāṭim), the tomatoes."
+    examples:
+      "عندي طماطم.":
+        native: "I have tomatoes."
+        bases:
+          "عندي": "at; with (to have)"
+          "طماطم": "tomatoes"
+      "أنا أحب الطماطم.":
+        native: "I like tomatoes."
+        bases:
+          "أحب": "to love"
+          "الطماطم": "tomatoes"
+  "ar-2425":
+    native: "potatoes"
+    notes:
+      "n1": "With the article: البطاطس (al-baṭāṭis), the potatoes."
+    examples:
+      "أنا أحب البطاطس.":
+        native: "I like potatoes."
+        bases:
+          "أحب": "to love"
+          "البطاطس": "potatoes"
+      "عندي بطاطس.":
+        native: "I have potatoes."
+        bases:
+          "عندي": "at; with (to have)"
+          "بطاطس": "potatoes"
+  "ar-2426":
+    native: "onions"
+    notes:
+      "n1": "With the article: البصل (al-baṣal), the onions."
+    examples:
+      "عندي بصل.":
+        native: "I have onions."
+        bases:
+          "عندي": "at; with (to have)"
+          "بصل": "onions"
+      "أنا أحب البصل.":
+        native: "I like onions."
+        bases:
+          "أحب": "to love"
+          "البصل": "onions"
+  "ar-2427":
+    native: "garlic"
+    notes:
+      "n1": "With the article: الثوم (ath-thūm), the garlic."
+    examples:
+      "أنا أحب الثوم.":
+        native: "I like garlic."
+        bases:
+          "أحب": "to love"
+          "الثوم": "garlic"
+      "عندي ثوم.":
+        native: "I have garlic."
+        bases:
+          "عندي": "at; with (to have)"
+          "ثوم": "garlic"
+  "ar-2428":
+    native: "carrots"
+    notes:
+      "n1": "With the article: الجزر (al-jazar), the carrots."
+    examples:
+      "عندي جزر.":
+        native: "I have carrots."
+        bases:
+          "عندي": "at; with (to have)"
+          "جزر": "carrots"
+      "أنا أحب الجزر.":
+        native: "I like carrots."
+        bases:
+          "أحب": "to love"
+          "الجزر": "carrots"
+  "ar-2429":
+    native: "beans"
+    notes:
+      "n1": "With the article: الفول (al-fūl), the beans."
+    examples:
+      "أنا أحب الفول.":
+        native: "I like beans."
+        bases:
+          "أحب": "to love"
+          "الفول": "beans"
+      "عندي فول.":
+        native: "I have beans."
+        bases:
+          "عندي": "at; with (to have)"
+          "فول": "beans"
+  "ar-2430":
+    native: "lentils"
+    notes:
+      "n1": "With the article: العدس (al-ʿadas), the lentils."
+    examples:
+      "عندي عدس.":
+        native: "I have lentils."
+        bases:
+          "عندي": "at; with (to have)"
+          "عدس": "lentils"
+      "أنا أحب العدس.":
+        native: "I like lentils."
+        bases:
+          "أحب": "to love"
+          "العدس": "lentils"
+  "ar-2431":
+    native: "chickpeas"
+    notes:
+      "n1": "With the article: الحمص (al-ḥummuṣ), the chickpeas."
+    examples:
+      "أنا أحب الحمص.":
+        native: "I like chickpeas."
+        bases:
+          "أحب": "to love"
+          "الحمص": "chickpeas"
+      "عندي حمص.":
+        native: "I have chickpeas."
+        bases:
+          "عندي": "at; with (to have)"
+          "حمص": "chickpeas"
+  "ar-2432":
+    native: "pasta"
+    notes:
+      "n1": "With the article: المعكرونة (al-maʿkarūna), the pasta."
+    examples:
+      "عندي معكرونة.":
+        native: "I have pasta."
+        bases:
+          "عندي": "at; with (to have)"
+          "معكرونة": "pasta"
+      "أنا أحب المعكرونة.":
+        native: "I like pasta."
+        bases:
+          "أحب": "to love"
+          "المعكرونة": "pasta"
+  "ar-2433":
+    native: "cake"
+    notes:
+      "n1": "With the article: الكعكة (al-kaʿka), the cake."
+    examples:
+      "أنا أحب الكعكة.":
+        native: "I like cake."
+        bases:
+          "أحب": "to love"
+          "الكعكة": "cake"
+      "عندي كعكة.":
+        native: "I have a cake."
+        bases:
+          "عندي": "at; with (to have)"
+          "كعكة": "cake"
+  "ar-2434":
+    native: "sweets"
+    notes:
+      "n1": "Plural: حلاوى (ḥalāwā). Feminine, although it has no ة (tāʾ marbūṭa) ending."
+    examples:
+      "عندي حلوى.":
+        native: "I have sweets."
+        bases:
+          "عندي": "at; with (to have)"
+          "حلوى": "sweets"
+      "أنا أحب الحلوى.":
+        native: "I like sweets."
+        bases:
+          "أحب": "to love"
+          "الحلوى": "sweets"
+  "ar-2435":
+    native: "chocolate"
+    notes:
+      "n1": "With the article: الشوكولاتة (ash-shukūlāta), the chocolate."
+    examples:
+      "أنا أحب الشوكولاتة.":
+        native: "I like chocolate."
+        bases:
+          "أحب": "to love"
+          "الشوكولاتة": "chocolate"
+      "عندي شوكولاتة.":
+        native: "I have chocolate."
+        bases:
+          "عندي": "at; with (to have)"
+          "شوكولاتة": "chocolate"
+  "ar-2436":
+    native: "juice"
+    notes:
+      "n1": "Plural: عصائر (reading ʿaṣāʾir)."
+    examples:
+      "عندي عصير.":
+        native: "I have juice."
+        bases:
+          "عندي": "at; with (to have)"
+          "عصير": "juice"
+      "أنا أحب العصير.":
+        native: "I like juice."
+        bases:
+          "أحب": "to love"
+          "العصير": "juice"
+  "ar-2437":
+    native: "laban (milk, soured milk)"
+    notes:
+      "n1": "Plural: ألبان (albān). Laban is milk or soured milk, drunk or eaten, depending on the country; حليب (ḥalīb) is fresh milk."
+    examples:
+      "أنا أحب اللبن.":
+        native: "I like laban (milk, soured milk)."
+        bases:
+          "أحب": "to love"
+          "اللبن": "laban (milk, soured milk)"
+      "عندي لبن.":
+        native: "I have laban (milk, soured milk)."
+        bases:
+          "عندي": "at; with (to have)"
+          "لبن": "laban (milk, soured milk)"
+  "ar-2438":
+    native: "coffee"
+    notes:
+      "n1": "Plural: قهوات (qahawāt)."
+    examples:
+      "عندي قهوة.":
+        native: "I have coffee."
+        bases:
+          "عندي": "at; with (to have)"
+          "قهوة": "coffee"
+      "أنا أحب القهوة.":
+        native: "I like coffee."
+        bases:
+          "أحب": "to love"
+          "القهوة": "coffee"
+  "ar-2439":
+    native: "tea"
+    notes:
+      "n1": "With the article: الشاي (ash-shāy), the tea."
+    examples:
+      "أنا أحب الشاي.":
+        native: "I like tea."
+        bases:
+          "أحب": "to love"
+          "الشاي": "tea"
+      "عندي شاي.":
+        native: "I have tea."
+        bases:
+          "عندي": "at; with (to have)"
+          "شاي": "tea"
+  "ar-2440":
+    native: "meal"
+    notes:
+      "n1": "Plural: وجبات (wajabāt)."
+    examples:
+      "عندي وجبة.":
+        native: "I have a meal."
+        bases:
+          "عندي": "at; with (to have)"
+          "وجبة": "meal"
+      "أنا أحب الوجبة.":
+        native: "I like meal."
+        bases:
+          "أحب": "to love"
+          "الوجبة": "meal"
+  "ar-2441":
+    native: "breakfast"
+    notes:
+      "n1": "With the article: الفطور (al-faṭūr), the breakfast."
+    examples:
+      "أنا أحب الفطور.":
+        native: "I like breakfast."
+        bases:
+          "أحب": "to love"
+          "الفطور": "breakfast"
+      "عندي فطور.":
+        native: "I have breakfast."
+        bases:
+          "عندي": "at; with (to have)"
+          "فطور": "breakfast"
+  "ar-2442":
+    native: "lunch"
+    notes:
+      "n1": "Plural: أغدية (aghdiya)."
+    examples:
+      "عندي غداء.":
+        native: "I have lunch."
+        bases:
+          "عندي": "at; with (to have)"
+          "غداء": "lunch"
+      "أنا أحب الغداء.":
+        native: "I like lunch."
+        bases:
+          "أحب": "to love"
+          "الغداء": "lunch"
+  "ar-2443":
+    native: "dinner"
+    notes:
+      "n1": "Plural: أعشية (aʿshiya)."
+    examples:
+      "أنا أحب العشاء.":
+        native: "I like dinner."
+        bases:
+          "أحب": "to love"
+          "العشاء": "dinner"
+      "عندي عشاء.":
+        native: "I have dinner."
+        bases:
+          "عندي": "at; with (to have)"
+          "عشاء": "dinner"
+  "ar-2444":
+    native: "food"
+    notes:
+      "n1": "Plural: أطعمة (aṭʿima)."
+    examples:
+      "عندي طعام.":
+        native: "I have food."
+        bases:
+          "عندي": "at; with (to have)"
+          "طعام": "food"
+      "أنا أحب الطعام.":
+        native: "I like food."
+        bases:
+          "أحب": "to love"
+          "الطعام": "food"
+  "ar-2445":
+    native: "drink"
+    notes:
+      "n1": "Plural: أشربة (ashriba)."
+    examples:
+      "أنا أحب الشراب.":
+        native: "I like drink."
+        bases:
+          "أحب": "to love"
+          "الشراب": "drink"
+      "عندي شراب.":
+        native: "I have drink."
+        bases:
+          "عندي": "at; with (to have)"
+          "شراب": "drink"
+  "ar-2446":
+    native: "sandwich"
+    notes:
+      "n1": "With the article: الساندويتش (as-sāndawītsh), the sandwich."
+    examples:
+      "عندي ساندويتش.":
+        native: "I have a sandwich."
+        bases:
+          "عندي": "at; with (to have)"
+          "ساندويتش": "sandwich"
+      "أنا أحب الساندويتش.":
+        native: "I like sandwich."
+        bases:
+          "أحب": "to love"
+          "الساندويتش": "sandwich"
+  "ar-2447":
+    native: "pizza"
+    notes:
+      "n1": "Feminine, although it has no ة (tāʾ marbūṭa) ending. With the article: البيتزا (al-bītzā), the pizza."
+    examples:
+      "أنا أحب البيتزا.":
+        native: "I like pizza."
+        bases:
+          "أحب": "to love"
+          "البيتزا": "pizza"
+      "عندي بيتزا.":
+        native: "I have pizza."
+        bases:
+          "عندي": "at; with (to have)"
+          "بيتزا": "pizza"
+  "ar-2448":
+    native: "plate"
+    notes:
+      "n1": "Plural: أطباق (aṭbāq)."
+    examples:
+      "عندي طبق.":
+        native: "I have a plate."
+        bases:
+          "عندي": "at; with (to have)"
+          "طبق": "plate"
+      "أنا أحب الطبق.":
+        native: "I like plate."
+        bases:
+          "أحب": "to love"
+          "الطبق": "plate"
+  "ar-2449":
+    native: "spoon"
+    notes:
+      "n1": "Plural: ملاعق (malāʿiq)."
+    examples:
+      "أنا أحب الملعقة.":
+        native: "I like spoon."
+        bases:
+          "أحب": "to love"
+          "الملعقة": "spoon"
+      "عندي ملعقة.":
+        native: "I have a spoon."
+        bases:
+          "عندي": "at; with (to have)"
+          "ملعقة": "spoon"
+  "ar-2450":
+    native: "fork"
+    notes:
+      "n1": "Plural: شوكات (shawkāt)."
+    examples:
+      "عندي شوكة.":
+        native: "I have a fork."
+        bases:
+          "عندي": "at; with (to have)"
+          "شوكة": "fork"
+      "أنا أحب الشوكة.":
+        native: "I like fork."
+        bases:
+          "أحب": "to love"
+          "الشوكة": "fork"
+  "ar-2451":
+    native: "knife"
+    notes:
+      "n1": "Plural: سكاكين (sakākīn)."
+    examples:
+      "أنا أحب السكين.":
+        native: "I like knife."
+        bases:
+          "أحب": "to love"
+          "السكين": "knife"
+      "عندي سكين.":
+        native: "I have a knife."
+        bases:
+          "عندي": "at; with (to have)"
+          "سكين": "knife"
+  "ar-2452":
+    native: "cup"
+    notes:
+      "n1": "Plural: فناجين (fanājīn)."
+    examples:
+      "عندي فنجان.":
+        native: "I have a cup."
+        bases:
+          "عندي": "at; with (to have)"
+          "فنجان": "cup"
+      "أنا أحب الفنجان.":
+        native: "I like cup."
+        bases:
+          "أحب": "to love"
+          "الفنجان": "cup"
