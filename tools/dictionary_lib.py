@@ -157,6 +157,8 @@ def check_config(cfg: object, where: object = "config") -> None:
              and isinstance(item.get("scripts"), list) and item["scripts"]
              and all(isinstance(x, str) and x for x in item["scripts"]),
              f"filters.script_forms[{i}] must be {{tag: <text>, scripts: [<script name>, ...]}}")
+        need(isinstance(item.get("exact_tags", False), bool),
+             f"filters.script_forms[{i}].exact_tags must be true or false")
     for key in ("max_senses", "max_examples_per_sense", "max_examples_per_entry",
                 "example_max_chars", "max_forms", "max_related",
                 "etymology_max_chars"):
