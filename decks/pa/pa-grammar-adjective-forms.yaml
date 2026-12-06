@@ -11,7 +11,7 @@ tags: ["grammar", "unreviewed"]
 table:
   applies_to:
     pos: ["adj"]
-    except: ["pa-1100"]
+    except: ["pa-1100", "pa-9006", "pa-9015"]
   slots: ["m-pl", "f-sg", "f-pl", "m-obl-pl"]
   rows:
     - word: "pa-0006"
@@ -230,6 +230,12 @@ table:
     - word: "pa-5526"
       forms: { "m-pl": "ਗੁਲਾਬੀ", "f-sg": "ਗੁਲਾਬੀ", "f-pl": "ਗੁਲਾਬੀ", "m-obl-pl": "ਗੁਲਾਬੀ" }
       readings: { "m-pl": "gulābī", "f-sg": "gulābī", "f-pl": "gulābī", "m-obl-pl": "gulābī" }
+    - word: "pa-9013"
+      forms: { "m-pl": "ਅੱਧੇ", "f-sg": "ਅੱਧੀ", "f-pl": "ਅੱਧੀਆਂ", "m-obl-pl": "ਅੱਧਿਆਂ" }
+      readings: { "m-pl": "addhe", "f-sg": "addhī", "f-pl": "addhīāṁ", "m-obl-pl": "addhiāṁ" }
+    - word: "pa-9014"
+      forms: { "m-pl": "ਪੌਣੇ", "f-sg": "ਪੌਣੀ", "f-pl": "ਪੌਣੀਆਂ", "m-obl-pl": "ਪੌਣਿਆਂ" }
+      readings: { "m-pl": "pauṇe", "f-sg": "pauṇī", "f-pl": "pauṇīāṁ", "m-obl-pl": "pauṇiāṁ" }
 rules:
   - id: "pa-rule-gender-agreement"
     slots: ["f-sg", "f-pl"]
