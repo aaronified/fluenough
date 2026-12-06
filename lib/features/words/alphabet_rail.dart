@@ -118,6 +118,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
   }
 
   void _end() {
+    if (!mounted) return;
     setState(() => _dragging = false);
     _picked = null;
     _wake();
@@ -211,6 +212,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                   onVerticalDragUpdate: (d) =>
                       _pick(_fingerY + d.delta.dy, railHeight),
                   onVerticalDragEnd: (_) => _end(),
+                  onVerticalDragCancel: _end,
                   child: Align(
                     alignment: AlignmentDirectional.centerEnd,
                     child: Container(

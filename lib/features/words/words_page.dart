@@ -691,7 +691,6 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// The section the list is at, an index into [_sections].
   int _active = 0;
   bool _jumping = false;
-  int _jumpRun = 0;
   final Map<int, GlobalKey> _headerKeys = <int, GlobalKey>{};
   final Map<int, Future<List<DictionaryEntry>?>> _groups =
       <int, Future<List<DictionaryEntry>?>>{};
@@ -726,57 +725,79 @@ class _DictionaryViewState extends State<_DictionaryView> {
       final first = built.keys.reduce(math.min);
       best = first == 0 ? 0 : first - 1;
     }
-    if (best != _active && mounted) setState(() => _active = best);
+    if (best != _active && mounted) _moveTo(best);
   }
 
-  /// How tall a letter's words are, about, for a jump to a letter that is
-  /// not built yet: the jump lands near it, then the real header is found.
+  /// Makes [best] the active letter while the list scrolls by itself. The
+  /// letters near it are drawn as rows and the others as one blank block of
+  /// their estimated height, so a letter that comes into the window changes
+  /// the height above the screen; the list is put back where it was.
+  void _moveTo(int best) {
+    final before = (_builtOffsets()[best] ?? 0) - _scroll.offset;
+    setState(() => _active = best);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || _jumping || !_scroll.hasClients) return;
+      final now = _builtOffsets()[best];
+      if (now == null) return;
+      final position = _scroll.position;
+      final to = math.max(
+        position.minScrollExtent,
+        math.min(now - before, position.maxScrollExtent),
+      );
+      if ((to - position.pixels).abs() > 1) _scroll.jumpTo(to);
+    });
+  }
+
+  /// How tall a letter's words are, about, for a letter that is not drawn as
+  /// rows: the list jumps to its header, whose place is then exact.
   double _rowEstimate(BuildContext context) =>
       88 * MediaQuery.textScalerOf(context).scale(16) / 16;
 
-  double _between(BuildContext context, int from, int to) {
-    final row = _rowEstimate(context);
-    var rows = 0;
-    final lo = math.min(from, to);
-    final hi = math.max(from, to);
-    for (var i = lo; i < hi; i++) {
-      rows += _sections[i].count;
-    }
-    final extent = (hi - lo) * 48.0;
-    final distance = rows * row + extent;
-    return to >= from ? distance : -distance;
-  }
+  /// Whether letter [i] is drawn as rows: the active one and its neighbours.
+  /// Every other letter is a blank block, so that a jump over thousands of
+  /// words lays out only a few hundred rows, never all of those between.
+  bool _drawn(int i) => (i - _active).abs() <= 1;
 
-  /// Takes the list to the first word of section [target].
+  /// The letter the list was last asked to take to.
+  int? _wanted;
+  bool _jumpBusy = false;
+
+  /// Takes the list to the first word of section [target]. Picks that come
+  /// while a jump runs (a finger dragging along the rail) only change the
+  /// target: one loop moves the list, and it ends, whatever happens, with
+  /// the flags reset.
   Future<void> _jump(int target) async {
-    final run = ++_jumpRun;
+    _wanted = target;
+    if (mounted) setState(() => _active = target);
+    if (_jumpBusy) return;
+    _jumpBusy = true;
     _jumping = true;
-    setState(() => _active = target);
     try {
-      for (var i = 0; i < 12; i++) {
-        if (!mounted || run != _jumpRun || !_scroll.hasClients) return;
-        final position = _scroll.position;
-        double clamp(double v) => math.max(
-          position.minScrollExtent,
-          math.min(v, position.maxScrollExtent),
-        );
-        final built = _builtOffsets();
-        if (built.containsKey(target)) {
-          _scroll.jumpTo(clamp(built[target]!));
-          return;
-        }
-        if (built.isEmpty) {
-          _scroll.jumpTo(clamp(_between(context, 0, target)));
-        } else {
-          final near = built.keys.reduce(
-            (a, b) => (a - target).abs() <= (b - target).abs() ? a : b,
+      var settled = 0;
+      int? last;
+      for (var i = 0; i < 40 && settled < 2; i++) {
+        if (!mounted || !_scroll.hasClients) return;
+        final want = _wanted!;
+        final at = _builtOffsets()[want];
+        if (at != null) {
+          final position = _scroll.position;
+          final to = math.max(
+            position.minScrollExtent,
+            math.min(at, position.maxScrollExtent),
           );
-          _scroll.jumpTo(clamp(built[near]! + _between(context, near, target)));
+          if (want == last && (to - position.pixels).abs() < 1) {
+            settled++;
+          } else {
+            settled = 0;
+            _scroll.jumpTo(to);
+          }
         }
+        last = want;
         await WidgetsBinding.instance.endOfFrame;
       }
     } finally {
-      if (run == _jumpRun) _jumping = false;
+      _jumpBusy = false;
+      _jumping = false;
     }
   }
 
@@ -898,13 +919,18 @@ class _DictionaryViewState extends State<_DictionaryView> {
             signature: '${section.letter}/${section.count}/$headerExtent',
           ),
         ),
-        SliverPadding(
-          padding: padding,
-          sliver: SliverList.builder(
-            itemCount: section.count,
-            itemBuilder: (context, k) => _row(reader, section.start + k),
+        if (_drawn(i))
+          SliverPadding(
+            padding: padding,
+            sliver: SliverList.builder(
+              itemCount: section.count,
+              itemBuilder: (context, k) => _row(reader, section.start + k),
+            ),
+          )
+        else
+          SliverToBoxAdapter(
+            child: SizedBox(height: section.count * _rowEstimate(context)),
           ),
-        ),
       ],
     ];
   }

@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Words tab keeps working after you use the letter strip.** Dragging the strip to a far letter in a big dictionary, such as Hindustani, now takes you there and the list still scrolls and opens words afterwards.
 ## [0.15.1] - 2026-12-06
 
 - **Achievements are easier to find.** Progress now has an "Achievements" heading with how many you have unlocked, and a streak you have stopped keeping up goes back to 0 instead of staying at 6 of 7.
