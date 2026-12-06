@@ -121,11 +121,8 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Sindhi showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Sindhi showing imperative" } }
-  - planned: { id: "sd-home", theme: "home", words: 21 }
-    listening_passages:
-      - { id: "home-heard", text: { "en": "A short spoken passage in Sindhi on the theme home" } }
-    reading_passages:
-      - { id: "home-text", text: { "en": "A short written text in Sindhi on the theme home" } }
+  - decks: ["sd-home", "*"]
+    words: 21
   - planned: { id: "sd-clothes", theme: "clothes", words: 28 }
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Sindhi on the theme clothes" } }

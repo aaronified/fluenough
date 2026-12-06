@@ -739,3 +739,36 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | things | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | things | gender | 42 nouns: 5 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 37 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | things | count | planned at 42 words in decks/sd/sd-path.yaml; 42 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | home | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 531, gloss 'open door' | deck builder, wave 2c | 2026-12-06 |
+| skipped | home | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 854, gloss 'window' | deck builder, wave 2c | 2026-12-06 |
+| skipped | home | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 298, gloss 'pillow' | deck builder, wave 2c | 2026-12-06 |
+| skipped | home | word | skipped: DOUBTFUL: gloss cone; the other sense roof of a house is the one the unit needs; pack entry 426, gloss 'cone' | deck builder, wave 2c | 2026-12-06 |
+| skipped | home | word | skipped: beyond the planned 21 words of the unit (cut in candidate-list order); pack entry 231, gloss 'curtain, screen, cover, veil' | deck builder, wave 2c | 2026-12-06 |
+| sd-3185 | home | example | derived sentence هي ڀت آهي (hī bhiti āhe), 'This is a wall': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3186 | home | example | derived sentence هي ڇت آهي (hī chiti āhe), 'This is a ceiling, roof': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3187 | home | example | derived sentence هي در آهي (hī daru āhe), 'This is a door, gate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3188 | home | example | derived sentence هي دروازو آهي (hī darvāzo āhe), 'This is a gate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3189 | home | example | derived sentence هي دري آهي (hī darī āhe), 'This is a window': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3190 | home | example | derived sentence هي ڪرسي آهي (hī kursī āhe), 'This is a chair': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3190 | home | example | derived sentence هي منهنجي ڪرسي آهي (hī muṁhiñjī kursī āhe), 'This is my chair': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3191 | home | example | derived sentence هي ڪمرو آهي (hī kamiro āhe), 'This is a room': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3192 | home | example | derived sentence هي ڪمر آهي (hī kamari āhe), 'This is a blanket': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3193 | home | example | derived sentence هي وهاڻو آهي (hī vihāṇo āhe), 'This is a pillow': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3194 | home | example | derived sentence هي سراڻو آهي (hī sirāṇo āhe), 'This is a pillow': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3195 | home | example | derived sentence هي ٽوال آهي (hī ṭuvālu āhe), 'This is a towel': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3196 | home | example | derived sentence هي پنکو آهي (hī paṅkho āhe), 'This is a fan': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3196 | home | example | derived sentence هي منهنجو پنکو آهي (hī muṁhiñjo paṅkho āhe), 'This is my fan': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3197 | home | example | derived sentence هي تنور آهي (hī tanūru āhe), 'This is an oven': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3198 | home | example | derived sentence هي کٽولو آهي (hī khaṭolo āhe), 'This is a bed': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3199 | home | example | derived sentence هي کٽ آهي (hī khaṭ āhe), 'This is a bedstead': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3200 | home | example | derived sentence هي چادر آهي (hī cādar āhe), 'This is a sheet': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3201 | home | example | derived sentence هي فرش آهي (hī farśu āhe), 'This is a floor': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3202 | home | example | derived sentence هي ميز آهي (hī maiz āhe), 'This is a table': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3203 | home | example | derived sentence هي اوطاق آهي (hī otāq āhe), 'This is a drawing room, lounge': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3204 | home | example | derived sentence هي ڀنڊار آهي (hī bhaṇḍāru āhe), 'This is a storehouse': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3205 | home | example | derived sentence هي الماڙي آهي (hī almāṛī āhe), 'This is an almirah, cupboard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | home | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | home | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | home | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | home | gender | 21 nouns: 2 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 19 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | home | count | planned at 21 words in decks/sd/sd-path.yaml; 21 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
