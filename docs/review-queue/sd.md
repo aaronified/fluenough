@@ -282,3 +282,31 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 802, gloss 'wide, oblong, abstract' | deck builder, wave 2b | 2026-12-06 |
 | skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 820, gloss 'bad, filthy' | deck builder, wave 2b | 2026-12-06 |
 | skipped | describing | word | skipped: beyond the planned 43 words of the unit (cut in candidate-list order); pack entry 888, gloss 'sedate, deep, profound, grave' | deck builder, wave 2b | 2026-12-06 |
+| sd-2112 | time | example | derived sentence هي شام آهي (hī śām āhe), 'this is an evening, night': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2113 | time | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2114 | time | example | derived sentence هي صبح آهي (hī subuhu āhe), 'this is a morning': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2115 | time | example | derived sentence هي رات آهي (hī rāti āhe), 'this is a night': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2116 | time | example | derived sentence هي هفتو آهي (hī hafto āhe), 'this is a week': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2117 | time | example | derived sentence هي مهنو آهي (hī mahino āhe), 'this is a month; period of thirty days': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2118 | time | example | derived sentence هي سال آهي (hī sālu āhe), 'this is a year': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2119 | time | example | derived sentence هي ڏهاڙو آهي (hī d̄ihāṛo āhe), 'this is a day': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2120 | time | example | derived sentence هي ڏينهن آهي (hī d̄īṁhuṁ āhe), 'this is a day': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2121 | time | example | derived sentence هي اونهارو آهي (hī ūnhāro āhe), 'this is a summer': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2122 | time | example | derived sentence هي سيارو آهي (hī siyāro āhe), 'this is a winter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2123 | time | example | derived sentence هي بهار آهي (hī bahār āhe), 'this is a spring': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2124 | time | example | derived sentence هي ارتوار آهي (hī artavāru āhe), 'this is a sunday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2125 | time | example | derived sentence هي سومر آهي (hī sūmaru āhe), 'this is a monday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2126 | time | example | derived sentence هي اڱارو آهي (hī aṅāro āhe), 'this is a tuesday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2127 | time | example | derived sentence هي اربع آهي (hī arbā āhe), 'this is a wednesday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2128 | time | example | derived sentence هي خميس آهي (hī k͟hamīs āhe), 'this is a thursday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2129 | time | example | derived sentence هي جمعو آهي (hī jumo āhe), 'this is a friday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2130 | time | example | derived sentence هي ڇنڇر آهي (hī chañcharu āhe), 'this is a saturday': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| unit-level | time | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | time | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | time | count | planned at 19 words in decks/sd/sd-path.yaml; 19 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | time | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 627, gloss 'autumn' | deck builder, wave 2b | 2026-12-06 |
+| skipped | time | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 941, gloss 'moment' | deck builder, wave 2b | 2026-12-06 |
+| skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 921, gloss 'hour' | deck builder, wave 2b | 2026-12-06 |
+| skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 807, gloss 'hour' | deck builder, wave 2b | 2026-12-06 |
+| skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 899, gloss 'clock' | deck builder, wave 2b | 2026-12-06 |
+| skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 1125, gloss 'time' | deck builder, wave 2b | 2026-12-06 |
