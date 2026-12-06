@@ -761,43 +761,56 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// The letter the list was last asked to take to.
   int? _wanted;
   bool _jumpBusy = false;
+  int _settled = 0;
+  int _steps = 0;
+  int? _lastWanted;
 
   /// Takes the list to the first word of section [target]. Picks that come
   /// while a jump runs (a finger dragging along the rail) only change the
-  /// target: one loop moves the list, and it ends, whatever happens, with
-  /// the flags reset.
-  Future<void> _jump(int target) async {
+  /// target: one loop, a step a frame, moves the list until its header has
+  /// stayed at the top for two frames (the height of rows above it changes as
+  /// they are read), and it ends, whatever happens, with the flags reset.
+  void _jump(int target) {
     _wanted = target;
+    _settled = 0;
+    _steps = 0;
     if (mounted) setState(() => _active = target);
     if (_jumpBusy) return;
     _jumpBusy = true;
     _jumping = true;
+    _settleStep();
+  }
+
+  void _settleStep() {
+    var again = false;
     try {
-      var settled = 0;
-      int? last;
-      for (var i = 0; i < 40 && settled < 2; i++) {
-        if (!mounted || !_scroll.hasClients) return;
-        final want = _wanted!;
-        final at = _builtOffsets()[want];
-        if (at != null) {
-          final position = _scroll.position;
-          final to = math.max(
-            position.minScrollExtent,
-            math.min(at, position.maxScrollExtent),
-          );
-          if (want == last && (to - position.pixels).abs() < 1) {
-            settled++;
-          } else {
-            settled = 0;
-            _scroll.jumpTo(to);
-          }
+      if (!mounted || !_scroll.hasClients) return;
+      final want = _wanted!;
+      final at = _builtOffsets()[want];
+      if (at != null) {
+        final position = _scroll.position;
+        final to = math.max(
+          position.minScrollExtent,
+          math.min(at, position.maxScrollExtent),
+        );
+        if (want == _lastWanted && (to - position.pixels).abs() < 1) {
+          _settled++;
+        } else {
+          _settled = 0;
+          _scroll.jumpTo(to);
         }
-        last = want;
-        await WidgetsBinding.instance.endOfFrame;
       }
+      _lastWanted = want;
+      again = _settled < 2 && ++_steps < 40;
     } finally {
-      _jumpBusy = false;
-      _jumping = false;
+      if (again) {
+        WidgetsBinding.instance
+          ..addPostFrameCallback((_) => _settleStep())
+          ..scheduleFrame();
+      } else {
+        _jumpBusy = false;
+        _jumping = false;
+      }
     }
   }
 

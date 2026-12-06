@@ -124,6 +124,10 @@ class _AlphabetRailState extends State<AlphabetRail> {
     _wake();
   }
 
+  void _release() {
+    if (_dragging) _end();
+  }
+
   void _step(int by) {
     final to = math.max(0, math.min(widget.active + by, _count - 1));
     if (to == widget.active) return;
@@ -165,125 +169,134 @@ class _AlphabetRailState extends State<AlphabetRail> {
           final railHeight = math.max(0.0, height - 16);
           final cell = railHeight / _count;
           final thin = cell < AlphabetRail.thinBelow;
-          return Stack(
-            alignment: AlignmentDirectional.centerEnd,
-            children: <Widget>[
-              // The bubble, left of the rail, at the finger.
-              if (_dragging)
+          // Whatever the gesture arena decided, a finger that lifts or is
+          // cancelled lets the rail go: the bubble must never outlive it.
+          return Listener(
+            behavior: HitTestBehavior.translucent,
+            onPointerUp: (_) => _release(),
+            onPointerCancel: (_) => _release(),
+            child: Stack(
+              alignment: AlignmentDirectional.centerEnd,
+              children: <Widget>[
+                // The bubble, left of the rail, at the finger.
+                if (_dragging)
+                  PositionedDirectional(
+                    end: AlphabetRail.width + 12,
+                    top: math.max(0.0, math.min(_fingerY - 32, height - 64)),
+                    child: ExcludeSemantics(
+                      child: Container(
+                        width: 64,
+                        height: 64,
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: scheme.primary,
+                          borderRadius: BorderRadius.circular(AppRadii.field),
+                        ),
+                        child: Text(
+                          section.letter,
+                          style: TextStyle(
+                            color: scheme.onPrimary,
+                            fontSize: 34,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                // At rest: the edge handle and its touch area. It stays in the
+                // tree while the rail shows, under it, so that a drag that
+                // began on it goes on.
                 PositionedDirectional(
-                  end: AlphabetRail.width + 12,
-                  top: math.max(0.0, math.min(_fingerY - 32, height - 64)),
-                  child: ExcludeSemantics(
-                    child: Container(
-                      width: 64,
-                      height: 64,
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(
-                        color: scheme.primary,
-                        borderRadius: BorderRadius.circular(AppRadii.field),
-                      ),
-                      child: Text(
-                        section.letter,
-                        style: TextStyle(
-                          color: scheme.onPrimary,
-                          fontSize: 34,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
+                  end: 0,
+                  top: math.max(0.0, (height - 64) / 2),
+                  width: 36,
+                  height: 64,
+                  child: GestureDetector(
+                    behavior: HitTestBehavior.translucent,
+                    excludeFromSemantics: true,
+                    onTap: _wake,
+                    onVerticalDragStart: (d) => _start(
+                      d.localPosition.dy + math.max(0.0, (height - 64) / 2),
+                      railHeight,
                     ),
-                  ),
-                ),
-              // At rest: the edge handle and its touch area. It stays in the
-              // tree while the rail shows, under it, so that a drag that
-              // began on it goes on.
-              PositionedDirectional(
-                end: 0,
-                top: math.max(0.0, (height - 64) / 2),
-                width: 36,
-                height: 64,
-                child: GestureDetector(
-                  behavior: HitTestBehavior.translucent,
-                  excludeFromSemantics: true,
-                  onTap: _wake,
-                  onVerticalDragStart: (d) => _start(
-                    d.localPosition.dy + math.max(0.0, (height - 64) / 2),
-                    railHeight,
-                  ),
-                  onVerticalDragUpdate: (d) =>
-                      _pick(_fingerY + d.delta.dy, railHeight),
-                  onVerticalDragEnd: (_) => _end(),
-                  onVerticalDragCancel: _end,
-                  child: Align(
-                    alignment: AlignmentDirectional.centerEnd,
-                    child: Container(
-                      width: 6,
-                      height: 56,
-                      decoration: BoxDecoration(
-                        color: _awake ? Colors.transparent : scheme.outline,
-                        borderRadius: const BorderRadiusDirectional.horizontal(
-                          start: Radius.circular(AppRadii.mark),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-              // The rail itself: the full height, 48 px wide.
-              PositionedDirectional(
-                end: 0,
-                top: 0,
-                bottom: 0,
-                width: AlphabetRail.width,
-                child: IgnorePointer(
-                  ignoring: !_awake,
-                  child: AnimatedOpacity(
-                    opacity: _awake ? 1 : 0,
-                    duration: fade,
-                    child: GestureDetector(
-                      behavior: HitTestBehavior.opaque,
-                      excludeFromSemantics: true,
-                      onTapDown: (d) =>
-                          _start(d.localPosition.dy - 8, railHeight),
-                      onTapUp: (_) => _end(),
-                      onTapCancel: _end,
-                      onVerticalDragStart: (d) =>
-                          _start(d.localPosition.dy - 8, railHeight),
-                      onVerticalDragUpdate: (d) =>
-                          _pick(d.localPosition.dy - 8, railHeight),
-                      onVerticalDragEnd: (_) => _end(),
-                      onVerticalDragCancel: _end,
-                      child: Padding(
-                        padding: const EdgeInsetsDirectional.fromSTEB(
-                          0,
-                          8,
-                          4,
-                          8,
-                        ),
-                        child: Align(
-                          alignment: AlignmentDirectional.centerEnd,
-                          child: Container(
-                            width: 26,
-                            decoration: BoxDecoration(
-                              color: _dragging
-                                  ? scheme.surfaceContainerHigh
-                                  : null,
-                              borderRadius: BorderRadius.circular(
-                                AppRadii.chip,
+                    onVerticalDragUpdate: (d) =>
+                        _pick(_fingerY + d.delta.dy, railHeight),
+                    onVerticalDragEnd: (_) => _end(),
+                    onVerticalDragCancel: _end,
+                    child: Align(
+                      alignment: AlignmentDirectional.centerEnd,
+                      child: Container(
+                        width: 6,
+                        height: 56,
+                        decoration: BoxDecoration(
+                          color: _awake ? Colors.transparent : scheme.outline,
+                          borderRadius:
+                              const BorderRadiusDirectional.horizontal(
+                                start: Radius.circular(AppRadii.mark),
                               ),
-                            ),
-                            child: ExcludeSemantics(
-                              child: Column(
-                                children: <Widget>[
-                                  for (final (i, s) in widget.sections.indexed)
-                                    Expanded(
-                                      child: _Cell(
-                                        text: thin && i % 3 != 0
-                                            ? '·'
-                                            : s.letter,
-                                        active: i == index,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+                // The rail itself: the full height, 48 px wide.
+                PositionedDirectional(
+                  end: 0,
+                  top: 0,
+                  bottom: 0,
+                  width: AlphabetRail.width,
+                  child: IgnorePointer(
+                    ignoring: !_awake,
+                    child: AnimatedOpacity(
+                      opacity: _awake ? 1 : 0,
+                      duration: fade,
+                      child: GestureDetector(
+                        behavior: HitTestBehavior.opaque,
+                        excludeFromSemantics: true,
+                        onTapDown: (d) =>
+                            _start(d.localPosition.dy - 8, railHeight),
+                        onTapUp: (_) => _end(),
+                        onTapCancel: _end,
+                        onVerticalDragStart: (d) =>
+                            _start(d.localPosition.dy - 8, railHeight),
+                        onVerticalDragUpdate: (d) =>
+                            _pick(d.localPosition.dy - 8, railHeight),
+                        onVerticalDragEnd: (_) => _end(),
+                        onVerticalDragCancel: _end,
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
+                            0,
+                            8,
+                            4,
+                            8,
+                          ),
+                          child: Align(
+                            alignment: AlignmentDirectional.centerEnd,
+                            child: Container(
+                              width: 26,
+                              decoration: BoxDecoration(
+                                color: _dragging
+                                    ? scheme.surfaceContainerHigh
+                                    : null,
+                                borderRadius: BorderRadius.circular(
+                                  AppRadii.chip,
+                                ),
+                              ),
+                              child: ExcludeSemantics(
+                                child: Column(
+                                  children: <Widget>[
+                                    for (final (i, s)
+                                        in widget.sections.indexed)
+                                      Expanded(
+                                        child: _Cell(
+                                          text: thin && i % 3 != 0
+                                              ? '·'
+                                              : s.letter,
+                                          active: i == index,
+                                        ),
                                       ),
-                                    ),
-                                ],
+                                  ],
+                                ),
                               ),
                             ),
                           ),
@@ -292,8 +305,8 @@ class _AlphabetRailState extends State<AlphabetRail> {
                     ),
                   ),
                 ),
-              ),
-            ],
+              ],
+            ),
           );
         },
       ),

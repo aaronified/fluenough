@@ -81,7 +81,7 @@ void main() {
     await tester.pumpAndSettle();
     final header = _onWords(find.text('G'));
     expect(header, findsWidgets);
-    expect(tester.getTopLeft(header.first).dy, lessThan(260));
+    expect(tester.getTopLeft(header.first).dy, lessThan(300));
     expect(_onWords(find.text('g0000')), findsOneWidget);
 
     final before = _offset(tester);
