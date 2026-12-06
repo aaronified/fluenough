@@ -408,3 +408,21 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 986, gloss 'labor' | deck builder, wave 2b | 2026-12-06 |
 | skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 117, gloss 'gardener' | deck builder, wave 2b | 2026-12-06 |
 | skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 960, gloss 'gardener' | deck builder, wave 2b | 2026-12-06 |
+| sd-2193 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2194 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2195 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2196 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2197 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2198 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2199 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2200 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2201 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2202 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2203 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2204 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2205 | numbers-big | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| unit-level | numbers-big | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | numbers-big | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | numbers-big | count | planned at 14 words in decks/sd/sd-path.yaml; 13 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | numbers-big | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 656, gloss 'hundred' | deck builder, wave 2b | 2026-12-06 |
+| skipped | numbers-big | word | skipped: note says 'check value' for the gloss hundred billion: doubtful gloss; pack entry 853, gloss 'hundred billion' | deck builder, wave 2b | 2026-12-06 |
