@@ -656,3 +656,34 @@
     # such a measurement, with a `normalise` list and an `agree` guard.
     name: "Standard Maithili (Devanagari); no Wiktionary form is taken (rules only)"
     untagged: false
+
+"sd":
+  dump: "Sindhi"
+  variety:
+    # Rules only, as Maithili, Nepali, Odia and Punjabi: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Sindhi card takes its narrow form from
+    # decks/sd/sd-phonetics.yaml (on decks-live), in one convention. The broad
+    # `ipa` comes from `sindhi()` in tools/transcribe.py (PR #1966): ɪ ʊ ə
+    # for the short vowels, ː on the others, the implosives ɓ ɗ ʄ ɠ, dental
+    # t̪ d̪, retroflex ʈ ɖ ɳ, the flap ɽ, t͡ɕ d͡ʑ, ʋ for व.
+    # The rules file may hold only what en.wikipedia.org "Sindhi language"
+    # (Phonology; CC BY-SA 4.0, read 2026-12-06) states and the derive tool
+    # can express:
+    #   1. "Consonants following short vowels are lengthened: /pət̪o/
+    #      [pət̪ˑoː] 'leaf' vs. /pɑt̪o/ [pɑːt̪oː] 'worn'." The rules file marks
+    #      the half-long ˑ on a single consonant between a short vowel (ə ɪ ʊ)
+    #      and a following vowel, and not on a geminate.
+    # Left out, with the reason: /ʋ/ as [w] or [ʋ] ("in free variation, but
+    # is not common, except before a stop": no regular context), the
+    # retroflexes as apical postalveolar (the page offers only an optional
+    # diacritic, no changed sound), the affricates as laminal post-alveolars
+    # (a place note, no symbol given), and /ɲ/ (the page says it is "not
+    # clear" whether it is truly palatal). The page states nothing on final
+    # vowel devoicing, vowel nasalisation or gemination, so none is written.
+    # The page's Vowels subsection carries a "does not cite any sources"
+    # notice; en.wiktionary Module:sd-IPA is a 404. This entry was not
+    # measured against a Wiktionary dump: flip `untagged` to true only after
+    # such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Sindhi (Devanagari and Perso-Arabic); no Wiktionary form is taken (rules only)"
+    untagged: false
