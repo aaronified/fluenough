@@ -59,4 +59,4 @@ Owner order 2026-12-04: continue Punjabi A1 to full completion. Each PR had CI g
 | #1977 | decks-live | sentences decks for transport, body, places, things, home, clothes, animals (109 cards, pa-8000..8108) |
 | #1984 | decks-live | 21 gap-fill words (pa-9000..9020) from en.wiktionary, with table rows; units groceries, market, directions, adverbs, quantities and work reach their planned sizes |
 
-Left out for want of a source (no en.wiktionary page or dump entry): ਚੌਕ, ਮੋੜ, ਡੇਢ, ਨੌਕਰੀ, ਮਜ਼ਦੂਰ, ਡਰਾਈਵਰ, ਕਿਲੋ, ਦਰਜਨ, ਸੈਂਕੜਾ, ਰਾਸ਼ਨ, ਕਰਿਆਨਾ, ਕਾਰ, ਸੋਫ਼ਾ, ਫ਼ਰਿੱਜ, ਸਾੜ੍ਹੀ, ਹੋਟਲ, ਸੁੰਦਰ; �ਸੱਜੇ and ਖੱਬੇ are forms of existing cards, ਚੌਲ is ਚਾਵਲ, ਪਿਆਜ਼ is ਗੰਢਾ. The engine PR #1847 merged after the others had been built on its branch; main-side registry #1852 merged first.
+Left out for want of a source (no en.wiktionary page or dump entry): ਚੌਕ, ਮੋੜ, ਡੇਢ, ਨੌਕਰੀ, ਮਜ਼ਦੂਰ, ਡਰਾਈਵਰ, ਕਿਲੋ, ਦਰਜਨ, ਸੈਂਕੜਾ, ਰਾਸ਼ਨ, ਕਰਿਆਨਾ, ਕਾਰ, ਸੋਫ਼ਾ, ਫ਼ਰਿੱਜ, ਸਾੜ੍ਹੀ, ਹੋਟਲ, ਸੁੰਦਰ; ਸੱਜੇ and ਖੱਬੇ are forms of existing cards, ਚੌਲ is ਚਾਵਲ, ਪਿਆਜ਼ is ਗੰਢਾ. The engine PR #1847 merged after the others had been built on its branch; main-side registry #1852 merged first.
