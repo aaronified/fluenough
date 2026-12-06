@@ -46,3 +46,17 @@ Left for the owner:
 - Branches `tools/pa-transcribe`, `phonetics/pa-registry`, `decks/pa-a1-wave1`, `-wave2`, `-wave3`, `-wave4a`, `-wave4b` and `decks/pa-phonetics-wave1` are left to delete after their PRs merge.
 
 Lessons: write the Shahmukhi-letter readings and drop punctuation from sentence `ipa` while writing (87 CI errors in the first wave); noun, adjective and verb tables must get a row for every word a later wave teaches; a script scan for vowel-sign pile-ups and Gurmukhi characters inside readings catches malformed forms the validator misses; a mid-stack branch should be re-merged before its PR; the old hand-written `ipa` of the first 30 cards differed from the engine and was regenerated.
+
+## 4. Completion batches, 2026-12-06
+
+Owner order 2026-12-04: continue Punjabi A1 to full completion. Each PR had CI green and one Sonnet review.
+
+| PR | Base | What |
+|---|---|---|
+| #1970 | decks-live | `pa-facts.yaml` (37 sourced facts, Wikipedia CC BY-SA) and `pa-topics.yaml` (21 topics, two script topics) |
+| #1971 | decks-live | sentences decks for word units 11 to 19 (150 cards, pa-6000..6149) |
+| #1976 | decks-live | sentences decks for questions, pronouns, family, numbers 1-20, numbers 21-99, food, groceries, market, directions (145 cards, pa-7000..7144); review found four decks placed before the words they use, moved to the `pa-grammar-sentences` unit |
+| #1977 | decks-live | sentences decks for transport, body, places, things, home, clothes, animals (109 cards, pa-8000..8108) |
+| #1984 | decks-live | 21 gap-fill words (pa-9000..9020) from en.wiktionary, with table rows; units groceries, market, directions, adverbs, quantities and work reach their planned sizes |
+
+Left out for want of a source (no en.wiktionary page or dump entry): ਚੌਕ, ਮੋੜ, ਡੇਢ, ਨੌਕਰੀ, ਮਜ਼ਦੂਰ, ਡਰਾਈਵਰ, ਕਿਲੋ, ਦਰਜਨ, ਸੈਂਕੜਾ, ਰਾਸ਼ਨ, ਕਰਿਆਨਾ, ਕਾਰ, ਸੋਫ਼ਾ, ਫ਼ਰਿੱਜ, ਸਾੜ੍ਹੀ, ਹੋਟਲ, ਸੁੰਦਰ; �ਸੱਜੇ and ਖੱਬੇ are forms of existing cards, ਚੌਲ is ਚਾਵਲ, ਪਿਆਜ਼ is ਗੰਢਾ. The engine PR #1847 merged after the others had been built on its branch; main-side registry #1852 merged first.
