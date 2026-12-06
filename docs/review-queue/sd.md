@@ -310,3 +310,19 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 807, gloss 'hour' | deck builder, wave 2b | 2026-12-06 |
 | skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 899, gloss 'clock' | deck builder, wave 2b | 2026-12-06 |
 | skipped | time | word | skipped: beyond the planned 19 words of the unit (cut in pack-list order; the whole days group is kept); pack entry 1125, gloss 'time' | deck builder, wave 2b | 2026-12-06 |
+| sd-2132 | location | example | derived sentence هي هنڌ آهي (hī handhu āhe), 'this is a place, situation, abode': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2133 | location | example | derived sentence هي جاڳه آهي (hī jāḡah āhe), 'this is a place, situation, room': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2134 | location | example | derived sentence هي ماڳ آهي (hī māḡu āhe), 'this is a place, residence, station': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2135 | location | example | derived sentence هي پاند آهي (hī pāṁdu āhe), 'this is a hem, border, outskirt': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2136 | location | example | derived sentence هي تٿ آهي (hī tithu āhe), 'this is a place of residence': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| unit-level | location | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | location | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | location | count | planned at 15 words in decks/sd/sd-path.yaml; 5 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: postposition 'on, at': postpositions are taught in the grammar unit, not here; pack entry 313, gloss 'on, at' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: postposition 'beside, near': postpositions are taught in the grammar unit, not here; pack entry 1104, gloss 'beside, near' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: postposition 'towards': postpositions are taught in the grammar unit, not here; pack entry 515, gloss 'towards' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: preposition 'to, near': postpositions are taught in the grammar unit, not here; pack entry 822, gloss 'to, near' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: postposition 'from upon, down from': postpositions are taught in the grammar unit, not here; pack entry 286, gloss 'from upon, down from' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: postposition 'from': postpositions are taught in the grammar unit, not here; pack entry 845, gloss 'from, by, out of' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: postposition 'from, out of': postpositions are taught in the grammar unit, not here; pack entry 863, gloss 'from, out of' | deck builder, wave 2b | 2026-12-06 |
+| skipped | location | word | skipped: preposition 'outside': postpositions are taught in the grammar unit, not here; pack entry 157, gloss 'outside' | deck builder, wave 2b | 2026-12-06 |
