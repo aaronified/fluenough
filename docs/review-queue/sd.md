@@ -199,3 +199,20 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | adverbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 660, gloss 'early' | deck builder, wave 2b | 2026-12-06 |
 | skipped | adverbs | word | skipped: pack tag adv with gloss 'in' and a note saying so: it works as a postposition; architect to decide; pack entry 1020, gloss 'in' | deck builder, wave 2b | 2026-12-06 |
 | skipped | adverbs | word | skipped: pack part of speech is noun with gloss 'absolutely': not an adverb by the pack's own tag; architect to decide; pack entry 143, gloss 'absolutely' | deck builder, wave 2b | 2026-12-06 |
+| sd-2056 | quantities | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2057 | quantities | example | no example sentence: a word here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2058 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2059 | quantities | example | no example sentence: a pronoun here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2060 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2061 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2062 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2063 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2064 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2065 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2066 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2067 | quantities | example | no example sentence: an adjective has no frame yet, so none is written; add one once the frame is settled | deck builder, wave 2b | 2026-12-06 |
+| sd-2056 | quantities | gender | pack marks it f, which is left out: the pack's gender marks look inverted on some words: the architect is checking | deck builder, wave 2b | 2026-12-06 |
+| sd-2065 | quantities | gloss | pack's first gloss is 'deficient, short, defective' while its other senses say less: confirm the gloss | deck builder, wave 2b | 2026-12-06 |
+| unit-level | quantities | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | quantities | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | quantities | count | planned at 33 words in decks/sd/sd-path.yaml; 12 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
