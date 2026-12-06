@@ -78,6 +78,11 @@ filters:
   max_examples_per_entry: 5
   example_max_chars: 140
   max_forms: 200
+  # Per-pos cap on form rows, in the source's table order: noun and adj 21 (nominative, genitive,
+  # partitive, inessive, elative, illative, adessive, ablative and allative, singular and plural
+  # pairs: `talossa`, `kirjoissa`, `kissalle`; the essive, translative, abessive, instructive and
+  # comitative tail is dropped), verb 52 (up to `puhumaan`, `puhunut`), pron 40, det 30.
+  max_forms_by_pos: {"noun": 21, "adj": 21, "verb": 52, "pron": 40, "det": 30}
   max_related: 12
   etymology_max_chars: 500
 examples:
@@ -121,7 +126,8 @@ examples:
        "^perkele", "^saatana", "^huora", "^huori", "^huoru", "^kondom", "^kortsu",
        "^raisk", "^itsemur", "^itsetuho", "^runkk", "^mulkku", "^mulku", "^pillu", "^pilluu",
        "^kusipä", "^pedofi", "^insest", "^eläinseks", "^neekeri", "^mustalais", "^ryssä$",
-       "^ryssän$", "^ryssät$", "^ryssää$", "^tatoeba"]
+       "^ryssän$", "^ryssät$", "^ryssää$", "^tatoeba",
+       "^kusi(?:$|n$|a$)", "^naamat", "[\u0370-\u03ff]"]
   # Regular expressions searched in the whole sentence (lower case, single spaces): self-harm
   # phrases whose words are all ordinary (hang, drown, poison, shoot or burn oneself, cut the
   # wrists, take one's life, jump in front of a train, want to die).
@@ -135,7 +141,10 @@ examples:
        '\bviilt\w* (?:\w+ ){0,3}(?:ranteen\w*|ranteit\w*|ranne\w*|suoni\w*)',
        '\b(?:ota|otta|otti|ottaa)\w* (?:\w+ ){0,2}(?:oma|omaa|oman)\w* (?:henk\w*|elämä\w*)',
        '\bhyppä\w* (?:\w+ ){0,3}(?:junan|auton|metron|raitiovaunun) (?:alle|eteen)\b',
-       '\ben halua enää elää\b', '\bhaluan kuolla\b']
+       '\ben halua enää elää\b', '\bhaluan kuolla\b',
+       '\bmenn\w* (?:\w+ ){0,2}hirte\w*',
+       '\bvet\w* (?:\w+ ){0,2}itsensä (?:\w+ ){0,2}kiikku\w*',
+       '\bvet\w* (?:\w+ ){0,2}kiikku\w*']
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["fi", "eu"]
   sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]

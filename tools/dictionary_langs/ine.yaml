@@ -101,6 +101,8 @@ search:
   # digit, and removes the acute); `wlkwos` finds `wĺ̥kʷos` (the modifier letter ʷ is its
   # compatibility `w`).
   strip_marks: true
+  # Leading `*` of a reconstructed word is ignored: `h₂éws-` and `*h₂éws-` both find it.
+  ignore_star: true
   lowercase: true
   gloss_senses: 3
   gloss_min_len: 3
