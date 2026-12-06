@@ -87,6 +87,8 @@ filters:
   drop_gloss_patterns:
     - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!-?up\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
     - '(?i)\bcondoms?\b'
+    - '^synonym of (?:㞗|戇鳩|強姦|仆街|屌)'
+    - '^[a-z\u00c0-\u036f]+(?:-[a-z\u00c0-\u036f]+)+$'
     - '(?i)^\([a-z]+[1-6²³¹⁴⁵⁶]?(?: [a-z]+[1-6²³¹⁴⁵⁶])*\)$'
   drop_sense_topics: ["sexuality"]
   # script_forms with exact_tags: only a row tagged exactly Simplified-Chinese is the Simplified
@@ -95,11 +97,22 @@ filters:
   # CJK Extension I and J (see zh.yaml): CI's Python (Unicode 15.0) does not know them.
   # 軚 (steering wheel) and its compounds: the Simplified spelling is U+2EDD7 (Ext I), which `hf` cannot be
   # stripped of by config, so those 10 entries are dropped.
-  headword_drop: ["軚", "[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F]"]
+  # Crude headwords (reviewer, 2026-12-06): any headword with 撚 (the crude particle;
+  # 撚手 撚化), 鳩 other than the bird 斑鳩 (鳩屎 鳩嗚 算鳩數), and 仆街 / 亞皆老街. Wrong or
+  # unusable `hf` that config cannot strip (tool option wanted): 爛賭 (好赌), 喐動 (郁动),
+  # 趕喉趕命 (赶头赶命) and 搞軭 (an ideographic description sequence), so those entries go.
+  headword_drop: ["撚", "(?<!斑)鳩", "^仆街$", "^亞皆老街$", "^(?:爛賭|喐動|趕喉趕命|搞軭)$", "軚", "[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F]"]
   form_strip: ["^.*[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F].*$"]
   # Classifier dialect codes (zh.yaml), a crude synonym at the end of a gloss list, and a
   # gloss that is only a Jyutping note in parentheses (`(dai² fu³)`): removed, the sense stays.
   gloss_sub:
+    # Romanisation in parentheses is not shipped (owner: own script only): Jyutping
+    # (`(gau1, “penis”)`, `(puk¹ gaai¹)`), tone-marked pinyin and bare pinyin after Han. A
+    # quoted translation inside is kept.
+    - {pattern: '\s*\((?:[a-z]+[1-6¹²³⁴⁵⁶][1-6¹²³⁴⁵⁶⁻]*\s*)+,\s*“([^”]*)”\)', repl: ' (\1)'}
+    - {pattern: '\s*\((?:[a-z]+[1-6¹²³⁴⁵⁶][1-6¹²³⁴⁵⁶⁻]*\s*)+\)', repl: ""}
+    - {pattern: '(?<=[^\x00-⹿])\s*\((?=[^()]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüǖǘǚǜ ,]+?,\s*“([^”]*)”\)', repl: ' (\1)'}
+    - {pattern: '(?<=[^\x00-⹿])\s*\([A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü ,]+\)', repl: ""}
     - {pattern: '(?i)[;,]\s*fuck(?:-?up|er)s?\b', repl: ""}
     - {pattern: '(?<=[^\x00-⹿])\s+(?:(?:m|c|h|mn-t|mn|mb|md|px|w|j|g|x|t|ct|cs|tw|hk)\b\s*)+(?=[;)])', repl: ""}
   max_senses: 12
