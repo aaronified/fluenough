@@ -3146,6 +3146,45 @@ class BlockListBatch9Test(unittest.TestCase):
             self.assertEqual(lines[0], "audit es: 2 example(s) hit the block lists")
 
 
+class ScriptFormsExactTagsTest(unittest.TestCase):
+    """`filters.script_forms[].exact_tags`: only a row tagged exactly the rule's
+    tag is an other-script spelling; a dialectal alternative is a variant."""
+
+    FORMS = [{"form": "积", "tags": ["alternative", "Simplified-Chinese", "Cantonese"]},
+             {"form": "仄", "tags": ["Simplified-Chinese"]}]
+
+    def cfg_with(self, **extra):
+        cfg = copy.deepcopy(dl.load_config("es"))
+        cfg["scripts"] = ["CJK"]
+        cfg["filters"]["script_forms"] = [{"tag": "Simplified-Chinese", "scripts": ["CJK"], **extra}]
+        return cfg
+
+    def rec(self):
+        return {"word": "昃", "pos": "verb", "lang_code": "yue", "forms": copy.deepcopy(self.FORMS),
+                "senses": [{"glosses": ["afternoon"]}]}
+
+    def test_exact_tags_takes_the_plain_row(self):
+        entries, _ = dc.convert(self.cfg_with(exact_tags=True), [self.rec()])
+        self.assertEqual(entries[0]["hf"], ["仄"])
+
+    def test_without_the_option_the_first_tagged_row_is_taken(self):
+        entries, _ = dc.convert(self.cfg_with(), [self.rec()])
+        self.assertEqual(entries[0]["hf"], ["积", "仄"])
+        explicit, _ = dc.convert(self.cfg_with(exact_tags=False), [self.rec()])
+        self.assertEqual(explicit[0]["hf"], entries[0]["hf"])
+
+    def test_exact_tags_with_only_a_variant_row_gives_no_hf(self):
+        rec = self.rec()
+        rec["forms"] = rec["forms"][:1]
+        entries, _ = dc.convert(self.cfg_with(exact_tags=True), [rec])
+        self.assertNotIn("hf", entries[0])
+
+    def test_a_bad_exact_tags_type_is_a_config_error(self):
+        for bad in ("yes", 1, None, ["x"]):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(self.cfg_with(exact_tags=bad), "test")
+
+
 class IgnoreStarFoldTest(unittest.TestCase):
     CFG = {"search": {"strip_marks": False, "lowercase": True, "ignore_star": True}}
 
