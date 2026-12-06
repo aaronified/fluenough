@@ -402,13 +402,13 @@ class AppShell extends StatelessWidget {
                       label: l10n.navToday,
                     ),
                     NavigationDestination(
-                      icon: const Icon(Icons.style_outlined),
-                      selectedIcon: const Icon(Icons.style),
+                      icon: const Icon(Icons.layers_outlined),
+                      selectedIcon: const Icon(Icons.layers),
                       label: l10n.navDecks,
                     ),
                     NavigationDestination(
-                      icon: const Icon(Icons.menu_book_outlined),
-                      selectedIcon: const Icon(Icons.menu_book),
+                      icon: const Icon(Icons.book_outlined),
+                      selectedIcon: const Icon(Icons.book),
                       label: l10n.navWords,
                     ),
                     NavigationDestination(
