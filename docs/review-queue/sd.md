@@ -326,3 +326,52 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | location | word | skipped: postposition 'from': postpositions are taught in the grammar unit, not here; pack entry 845, gloss 'from, by, out of' | deck builder, wave 2b | 2026-12-06 |
 | skipped | location | word | skipped: postposition 'from, out of': postpositions are taught in the grammar unit, not here; pack entry 863, gloss 'from, out of' | deck builder, wave 2b | 2026-12-06 |
 | skipped | location | word | skipped: preposition 'outside': postpositions are taught in the grammar unit, not here; pack entry 157, gloss 'outside' | deck builder, wave 2b | 2026-12-06 |
+| sd-2137 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2138 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2139 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2140 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2141 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2142 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2143 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2144 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2145 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2146 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2147 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2148 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2149 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2150 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2151 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2152 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2153 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2154 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2155 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2156 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2157 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2158 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2159 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2160 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2161 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2162 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2163 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2164 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2165 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2166 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2167 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2168 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2169 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2170 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2171 | more-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| unit-level | more-verbs | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | more-verbs | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | more-verbs | count | planned at 35 words in decks/sd/sd-path.yaml; 35 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: note says the gloss includes 'to vomit': doubtful gloss; pack entry 446, gloss 'to sift' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1120, gloss 'to fight, quarrel' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1133, gloss 'to bathe' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 447, gloss 'to pluck' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 569, gloss 'to protect' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 1162, gloss 'to strike, throw, cast; pitch; hit, shoot' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 861, gloss 'to dig, excavate' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 1112, gloss 'to cut, tear' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 213, gloss 'to wear' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 698, gloss 'to clean' | deck builder, wave 2b | 2026-12-06 |
+| skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 53, gloss 'to wipe' | deck builder, wave 2b | 2026-12-06 |

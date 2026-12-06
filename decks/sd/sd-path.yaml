@@ -84,11 +84,8 @@ units:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Sindhi showing postpositions" } }
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Sindhi showing postpositions" } }
-  - planned: { id: "sd-more-verbs", theme: "more-verbs", words: 35 }
-    listening_passages:
-      - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Sindhi on the theme more verbs" } }
-    reading_passages:
-      - { id: "more-verbs-text", text: { "en": "A short written text in Sindhi on the theme more verbs" } }
+  - decks: ["sd-more-verbs", "*"]
+    words: 35
   - planned: { id: "sd-work", theme: "work", words: 21 }
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Sindhi on the theme work" } }
