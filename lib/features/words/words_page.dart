@@ -436,7 +436,18 @@ class _DictionaryViewState extends State<_DictionaryView> {
       // not on the answers: worked out once per set of decks.
       final mapKey = '${decks.length}/${cards.length}';
       if (_wordMap == null || _wordMapKey != mapKey) {
+        final watch = Stopwatch()..start();
         final map = await standing.wordMap(reader);
+        // Visible in the app log, so that a slow pack shows next time.
+        state.marks?.record(
+          'words: index build',
+          watch.elapsedMilliseconds,
+          extra: <String, Object?>{
+            'lang': widget.language,
+            'deckWords': standing.wordCount,
+            'matched': map.length,
+          },
+        );
         if (!mounted || run != _levelsRun) return;
         _wordMap = map;
         _wordMapKey = mapKey;

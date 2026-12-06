@@ -381,6 +381,28 @@ void main() {
         });
       });
 
+      test('looking up the deck words reads each index shard once, however '
+          'the decks order the words', () async {
+        final reads = <String>[];
+        final reader = await DictionaryPackReader.open((file) async {
+          reads.add(file);
+          return _fixture('es')(file);
+        }, cacheShards: 1);
+        // Words that alternate between the two index shards (a-niño, piar-).
+        final standing = DictionaryStanding(<Card>[
+          card('es-0001', 'pie'),
+          card('es-0002', 'agua'),
+          card('es-0003', 'piar'),
+          card('es-0004', 'casa'),
+          card('es-0005', 'pio'),
+          card('es-0006', 'a'),
+        ], RecentAnswers(MemoryProgress().log));
+        reads.clear();
+        final map = await standing.wordMap(reader);
+        expect(map.keys, unorderedEquals(<int>[0, 1, 2, 6, 7]));
+        expect(reads.where((f) => f.startsWith('i')), hasLength(2));
+      });
+
       test('one word with punctuation after it is a word, not a phrase', () {
         final progress = MemoryProgress();
         answer(progress, 'es-0001', <int>[4, 4, 4]);

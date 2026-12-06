@@ -44,12 +44,15 @@ class DictionaryHit {
 /// the one shard; an entry is read from its own shard. Pure Dart, written
 /// against the format page and `tools/dictionary_pack.py`, not the builder.
 class DictionaryPackReader {
-  DictionaryPackReader._(this.manifest, this._read);
+  DictionaryPackReader._(this.manifest, this._read, this._cacheShards);
 
   /// Reads the manifest and returns a reader over the pack [read] gives.
   /// Throws a [DictionaryFormatException] when the manifest is missing,
   /// damaged or of a format this app does not read.
-  static Future<DictionaryPackReader> open(PackFileRead read) async {
+  static Future<DictionaryPackReader> open(
+    PackFileRead read, {
+    int cacheShards = 12,
+  }) async {
     final bytes = await read('manifest.json');
     if (bytes == null) {
       throw const DictionaryFormatException('the pack has no manifest');
@@ -60,7 +63,11 @@ class DictionaryPackReader {
     } on FormatException {
       throw const DictionaryFormatException('the manifest is not UTF-8');
     }
-    return DictionaryPackReader._(PackManifest.parse(text), read);
+    return DictionaryPackReader._(
+      PackManifest.parse(text),
+      read,
+      cacheShards < 1 ? 1 : cacheShards,
+    );
   }
 
   final PackManifest manifest;
@@ -69,7 +76,7 @@ class DictionaryPackReader {
   /// Decoded shards, the last few: a search touches an index shard and a
   /// few entry shards, and typing the next letter touches the same ones.
   final Map<String, List<String>> _cache = <String, List<String>>{};
-  static const int _cacheShards = 12;
+  final int _cacheShards;
 
   /// [text] as the pack's keys are folded.
   String fold(String text) => foldKey(
