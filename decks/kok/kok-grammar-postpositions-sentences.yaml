@@ -1,0 +1,123 @@
+# Konkani grammar unit postpositions, sentences. Derived by the builder from course words and the forms of kok-grammar-postpositions, not taken from a source. Readings and IPA come from tools/transcribe.py kok.
+schema: 1
+id: "kok-grammar-postpositions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "kok-3100"
+    target: "म्हाका काम आसा।"
+    reading: "mhākā kām āsā."
+    ipa: "mʱaka kam asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "म्हाका", "ref": "kok-0164" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "हांव", "reading": "hāṁv", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3101"
+    target: "भावाक पुस्तक आसा।"
+    reading: "bhāvāk pustak āsā."
+    ipa: "bʱaʋak pust̪ɵk asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "भावाक", "ref": "kok-0121" }
+      - { "word": "पुस्तक", "ref": "kok-2107" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "भावा", "reading": "bhāvā", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3102"
+    target: "चल्याक गाडी आसा।"
+    reading: "calyāk gāḍī āsā."
+    ipa: "t͡ɕɵljak ɡaɖi asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "चल्याक", "ref": "kok-0175" }
+      - { "word": "गाडी", "ref": "kok-0150" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "चल्यांक", "reading": "calyāṁk", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3103"
+    target: "चल्यांक काम आसा।"
+    reading: "calyāṁk kām āsā."
+    ipa: "t͡ɕɵljãk kam asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "चल्यांक", "ref": "kok-0175" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "चल्याक", "reading": "calyāk", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3104"
+    target: "रस्त्यार गाडी आसा।"
+    reading: "rastyār gāḍī āsā."
+    ipa: "ɾɵst̪jaɾ ɡaɖi asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "रस्त्यार", "ref": "kok-2033" }
+      - { "word": "गाडी", "ref": "kok-0150" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "रस्त्याक", "reading": "rastyāk", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3105"
+    target: "रस्त्यार कुत्रो आसा।"
+    reading: "rastyār kutrō āsā."
+    ipa: "ɾɵst̪jaɾ kut̪ɾo asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "रस्त्यार", "ref": "kok-2033" }
+      - { "word": "कुत्रो", "ref": "kok-2183" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "रस्त्याक", "reading": "rastyāk", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3106"
+    target: "दादल्याक घर आसा।"
+    reading: "dādalyāk ghar āsā."
+    ipa: "d̪ad̪ɵljak ɡʱɵɾ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "दादल्याक", "ref": "kok-0203" }
+      - { "word": "घर", "ref": "kok-0129" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "दादलो", "reading": "dādlō", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }
+  - id: "kok-3107"
+    target: "कुत्र्याक पुस्तक आसा।"
+    reading: "kutryāk pustak āsā."
+    ipa: "kut̪ɾjak pust̪ɵk asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "कुत्र्याक", "ref": "kok-2183" }
+      - { "word": "पुस्तक", "ref": "kok-2107" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "कुत्रो", "reading": "kutrō", "kind": "form" }
+      - { "id": "c2", "word": "आसात", "reading": "āsāt", "kind": "form" }

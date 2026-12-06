@@ -1,0 +1,324 @@
+# Kashmiri wave 1 (script deck: how the letters join: alone, at the start, in the middle and at the end, in that order). Forms from the table in en.wikipedia "Kashmiri language"; readings and IPA come from tools/transcribe.py (the ks engine), never by hand.
+schema: 1
+id: "ks-script-letter-forms"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "ks-0300"
+    target: "ا ا ـا ـا"
+    reading: "ā"
+    ipa: "aː"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0301"
+    target: "ب بـ ـبـ ـب"
+    reading: "b"
+    ipa: "b"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0302" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0304" }
+  - id: "ks-0302"
+    target: "پ پـ ـپـ ـپ"
+    reading: "p"
+    ipa: "p"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0301" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0304" }
+  - id: "ks-0303"
+    target: "پھ پھـ ـپھـ ـپھ"
+    reading: "ph"
+    ipa: "pʰ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0304"
+    target: "ت تـ ـتـ ـت"
+    reading: "t"
+    ipa: "t̪"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0301" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0302" }
+  - id: "ks-0305"
+    target: "تھ تھـ ـتھـ ـتھ"
+    reading: "th"
+    ipa: "t̪ʰ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0306"
+    target: "ٹ ٹـ ـٹـ ـٹ"
+    reading: "ṭ"
+    ipa: "ʈ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0301" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0302" }
+  - id: "ks-0307"
+    target: "ٹھ ٹھـ ـٹھـ ـٹھ"
+    reading: "ṭh"
+    ipa: "ʈʰ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0308"
+    target: "ث ثـ ـثـ ـث"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0301" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0302" }
+  - id: "ks-0309"
+    target: "ج جـ ـجـ ـج"
+    reading: "j"
+    ipa: "d͡ʒ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0310" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0312" }
+  - id: "ks-0310"
+    target: "چ چـ ـچـ ـچ"
+    reading: "c"
+    ipa: "t͡ʃ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0309" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0312" }
+  - id: "ks-0311"
+    target: "چھ چھـ ـچھـ ـچھ"
+    reading: "ch"
+    ipa: "t͡ʃʰ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0312"
+    target: "ح حـ ـحـ ـح"
+    reading: "h"
+    ipa: "h"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0309" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0310" }
+  - id: "ks-0313"
+    target: "خ خـ ـخـ ـخ"
+    reading: "k͟h"
+    ipa: "x"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0309" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0310" }
+  - id: "ks-0314"
+    target: "د د ـد ـد"
+    reading: "d"
+    ipa: "d̪"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0315" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0316" }
+  - id: "ks-0315"
+    target: "ڈ ڈ ـڈ ـڈ"
+    reading: "ḍ"
+    ipa: "ɖ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0314" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0316" }
+  - id: "ks-0316"
+    target: "ذ ذ ـذ ـذ"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0314" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0315" }
+  - id: "ks-0317"
+    target: "ر ر ـر ـر"
+    reading: "r"
+    ipa: "r"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0318" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0319" }
+  - id: "ks-0318"
+    target: "ڑ ڑ ـڑ ـڑ"
+    reading: "ṛ"
+    ipa: "ɽ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0317" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0319" }
+  - id: "ks-0319"
+    target: "ز ز ـز ـز"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0317" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0318" }
+  - id: "ks-0320"
+    target: "ژ ژ ـژ ـژ"
+    reading: "ċ"
+    ipa: "t͡s"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0317" }
+      - { id: "look2", kind: "lookalike", ref: "ks-0318" }
+  - id: "ks-0321"
+    target: "ژھ ژھـ ـژھـ ـژھ"
+    reading: "ċh"
+    ipa: "t͡sʰ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0322"
+    target: "س سـ ـسـ ـس"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0323" }
+  - id: "ks-0323"
+    target: "ش شـ ـشـ ـش"
+    reading: "ś"
+    ipa: "ʃ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0322" }
+  - id: "ks-0324"
+    target: "ص صـ ـصـ ـص"
+    reading: "s"
+    ipa: "s"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0325" }
+  - id: "ks-0325"
+    target: "ض ضـ ـضـ ـض"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0324" }
+  - id: "ks-0326"
+    target: "ط طـ ـطـ ـط"
+    reading: "t"
+    ipa: "t̪"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0327" }
+  - id: "ks-0327"
+    target: "ظ ظـ ـظـ ـظ"
+    reading: "z"
+    ipa: "z"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0326" }
+  - id: "ks-0328"
+    target: "غ غـ ـغـ ـغ"
+    reading: "ġ"
+    ipa: "ɣ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0329"
+    target: "ف فـ ـفـ ـف"
+    reading: "f"
+    ipa: "f"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0330" }
+  - id: "ks-0330"
+    target: "ق قـ ـقـ ـق"
+    reading: "q"
+    ipa: "q"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0329" }
+  - id: "ks-0331"
+    target: "ک كـ ـكـ ـک"
+    reading: "k"
+    ipa: "k"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0333" }
+  - id: "ks-0332"
+    target: "کھ کھـ ـکھـ ـکھ"
+    reading: "kh"
+    ipa: "kʰ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0333"
+    target: "گ گـ ـگـ ـگ"
+    reading: "g"
+    ipa: "ɡ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look1", kind: "lookalike", ref: "ks-0331" }
+  - id: "ks-0334"
+    target: "ل لـ ـلـ ـل"
+    reading: "l"
+    ipa: "l"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0335"
+    target: "م مـ ـمـ ـم"
+    reading: "m"
+    ipa: "m"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0336"
+    target: "ن نـ ـنـ ـن"
+    reading: "n"
+    ipa: "n"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0337"
+    target: "و و ـو ـو"
+    reading: "v"
+    ipa: "ʋ"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "ks-0338"
+    target: "ہ ہـ ـہـ ـہ"
+    reading: "h"
+    ipa: "h"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }

@@ -1,0 +1,26 @@
+schema: 1
+id: "kok-en-grammar-gender-agreement"
+kind: "layer"
+core: "kok-grammar-gender-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Masculine, feminine, neuter"
+license: "CC-BY-SA-4.0"
+description: "How the Konkani words this, that, good, new, black, different and my change for masculine, feminine and neuter, and for more than one. From the course cards, the dictionary pack and the English Wikipedia page for the Konkani language. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Masculine, feminine, neuter"
+  slot_name: "form"
+  slots:
+    "msg": "masculine, one"
+    "fsg": "feminine, one"
+    "nsg": "neuter, one"
+    "mpl": "masculine, more than one"
+  entries:
+    "ho": "this (near)"
+    "to": "that, he, she, it (far)"
+    "bare": "good"
+    "nave": "new"
+    "kale": "black"
+    "vegle": "different"
+    "mhajo": "my"
+  notes: "Konkani nouns are masculine, feminine or neuter, and the words that describe them change to match. A describing word that ends in -ēṁ is the neuter form: बरें (barẽ), good, तें घर (tēṁ ghar), that house. The masculine ends in -ō: बरो (barō), the feminine in -ī: बरी (barī), and the masculine plural in -ē: बरे (barē). The same changes are in this and that: हो (hō), ही (hī), हें (hēṁ) and हे (hē); तो (to), ती (tī), तें (tēṁ) and ते (te). Gender is a matter of grammar, not of sex: घर (ghar), house, is neuter. The base word changes its stem for the forms: बरें (barẽ) becomes बर (bar) and then takes the ending. The ending of the feminine and the neuter plural is in the English Wikipedia page, -yo and -ī, but no source gives these words in full, so they are not taught. A cell is empty where no source was found. For नवें (navēṁ), new, the dictionary pack shows नवे (navē) for the feminine; this contradicts the page, so the cell is left out. Words that do not change, such as व्हड (vhoḍ), big, take the same form with every noun."

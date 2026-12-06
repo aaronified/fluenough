@@ -1,0 +1,137 @@
+# Konkani grammar unit be-verb, sentences. Derived by the builder from course words and the forms of kok-grammar-be-verb, not taken from a source. Readings and IPA come from tools/transcribe.py kok.
+schema: 1
+id: "kok-grammar-be-verb-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "kok-3000"
+    target: "हांव हांगा आसा।"
+    reading: "hāṁv hāṁgā āsā."
+    ipa: "hãʋ hãɡa asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हांव", "ref": "kok-0103" }
+      - { "word": "हांगा", "ref": "kok-0134" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसात", "reading": "āsāt", "kind": "form" }
+      - { "id": "c2", "word": "आसप", "reading": "āsap", "kind": "form" }
+  - id: "kok-3001"
+    target: "तो घरांत आसा।"
+    reading: "tō gharāṁt āsā."
+    ipa: "t̪o ɡʱɵɾãt̪ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "घरांत", "ref": "kok-0129" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसात", "reading": "āsāt", "kind": "form" }
+      - { "id": "c2", "word": "घरा", "reading": "gharā", "kind": "form" }
+  - id: "kok-3002"
+    target: "ती घरांत आसा।"
+    reading: "tī gharāṁt āsā."
+    ipa: "t̪i ɡʱɵɾãt̪ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ती", "ref": "kok-0106" }
+      - { "word": "घरांत", "ref": "kok-0129" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसात", "reading": "āsāt", "kind": "form" }
+      - { "id": "c2", "word": "घरा", "reading": "gharā", "kind": "form" }
+  - id: "kok-3003"
+    target: "ते थै आसात।"
+    reading: "tē thai āsāt."
+    ipa: "t̪e t̪ʰai asat̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ते", "ref": "kok-0108" }
+      - { "word": "थै", "ref": "kok-0135" }
+      - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसा", "reading": "āsā", "kind": "form" }
+      - { "id": "c2", "word": "हांगा", "reading": "hāṁgā", "kind": "form" }
+  - id: "kok-3004"
+    target: "आमी हांगा आसात।"
+    reading: "āmī hāṁgā āsāt."
+    ipa: "ami hãɡa asat̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "आमी", "ref": "kok-0107" }
+      - { "word": "हांगा", "ref": "kok-0134" }
+      - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसा", "reading": "āsā", "kind": "form" }
+      - { "id": "c2", "word": "थै", "reading": "thai", "kind": "form" }
+  - id: "kok-3005"
+    target: "हांव बरो आसा।"
+    reading: "hāṁv barō āsā."
+    ipa: "hãʋ bɵɾo asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हांव", "ref": "kok-0103" }
+      - { "word": "बरो", "ref": "kok-0131" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसात", "reading": "āsāt", "kind": "form" }
+      - { "id": "c2", "word": "बरी", "reading": "barī", "kind": "form" }
+  - id: "kok-3006"
+    target: "ते बरे आसात।"
+    reading: "tē barē āsāt."
+    ipa: "t̪e bɵɾe asat̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ते", "ref": "kok-0108" }
+      - { "word": "बरे", "ref": "kok-0131" }
+      - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसा", "reading": "āsā", "kind": "form" }
+      - { "id": "c2", "word": "बरो", "reading": "barō", "kind": "form" }
+  - id: "kok-3007"
+    target: "तो भितर आसा।"
+    reading: "tō bhitar āsā."
+    ipa: "t̪o bʱit̪ɵɾ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "भितर", "ref": "kok-1171" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसात", "reading": "āsāt", "kind": "form" }
+      - { "id": "c2", "word": "भायर", "reading": "bhāyar", "kind": "form" }
+  - id: "kok-3008"
+    target: "कुत्रो भायर आसा।"
+    reading: "kutrō bhāyar āsā."
+    ipa: "kut̪ɾo bʱajɵɾ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "कुत्रो", "ref": "kok-2183" }
+      - { "word": "भायर", "ref": "kok-1172" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "आसात", "reading": "āsāt", "kind": "form" }
+      - { "id": "c2", "word": "भितर", "reading": "bhitar", "kind": "form" }

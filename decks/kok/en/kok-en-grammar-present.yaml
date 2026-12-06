@@ -1,0 +1,26 @@
+schema: 1
+id: "kok-en-grammar-present"
+kind: "layer"
+core: "kok-grammar-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "What someone does: the present"
+license: "CC-BY-SA-4.0"
+description: "The Konkani present for I, he or she, and more than one, on eight verbs. From the English Wikipedia page for the Konkani language and the first-words deck; only the forms of the verb to come are in course decks. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "What someone does: the present"
+  slot_name: "person"
+  slots:
+    "sg1": "I: हांव (hāṁv)"
+    "sg": "he, she: तो (to), ती (tī)"
+    "pl": "they: ते (te)"
+  entries:
+    "yevce": "to come"
+    "karap": "to do, make"
+    "vacap": "to read"
+    "barovap": "to write"
+    "sikap": "to learn"
+    "khavap": "to eat"
+    "basap": "to sit down"
+    "aykap": "to hear, listen"
+  notes: "The present is the stem of the verb, then -t, then an ending: -āṁ for I, येतां (yetā̃); -ā for he or she, येता (yētā); and -āt for more than one, येतात (yētāt). The base word changes its stem: the dictionary form ends in -p or -ccē, and the ending goes on the stem without it: करप (karap), to do, becomes कर (kar) and करतां (kartāṁ). Only the forms of येव्चे (yēvcē), to come, are in course decks, and the forms of the other verbs are the same endings on the stem, from the table in the English Wikipedia page for the Konkani language; they are not checked by a speaker. The English page says that in Goan Konkani the same form means I eat and I am eating. The verb खावप (khāvap), to eat, drops its -v before the ending. A stem that ends in -ḷ takes -ṭā in the dictionary pack's examples, so stems like that are not taught yet."

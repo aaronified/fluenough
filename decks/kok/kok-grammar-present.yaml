@@ -1,0 +1,141 @@
+# Konkani grammar unit present. The present is the verb stem + -त + a personal ending: -ां for I, -ा for he, she or you (one person) and -ात for more than one (Wikipedia Konkani language, Verb conjugation, Present personal endings). Only the forms of येव्चे (येतां, येता, येतात) are in course decks (kok-0107, kok-0014, kok-0108 and the first-words deck); every other row is the same ending on the stem, derived by the builder. Readings and IPA come from tools/transcribe.py kok, never by hand. Derived by the builder and not checked by a Konkani speaker.
+schema: 1
+id: "kok-grammar-present"
+part: "core"
+kind: "grammar"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["sg1", "sg", "pl"]
+  entries:
+    - lemma: "येव्चे"
+      key: "yevce"
+      reading: "yēvcē"
+      ipa: "jeʋt͡ɕe"
+      forms:
+        "sg1": "येतां"
+        "sg": "येता"
+        "pl": "येतात"
+      readings:
+        "sg1": "yētāṁ"
+        "sg": "yētā"
+        "pl": "yētāt"
+      ipas:
+        "sg1": "jet̪ã"
+        "sg": "jet̪a"
+        "pl": "jet̪at̪"
+    - lemma: "करप"
+      key: "karap"
+      reading: "karap"
+      ipa: "kɵɾɵp"
+      forms:
+        "sg1": "करतां"
+        "sg": "करता"
+        "pl": "करतात"
+      readings:
+        "sg1": "kartāṁ"
+        "sg": "kartā"
+        "pl": "kartāt"
+      ipas:
+        "sg1": "kɵɾt̪ã"
+        "sg": "kɵɾt̪a"
+        "pl": "kɵɾt̪at̪"
+    - lemma: "वाचप"
+      key: "vacap"
+      reading: "vācap"
+      ipa: "ʋat͡ɕɵp"
+      forms:
+        "sg1": "वाचतां"
+        "sg": "वाचता"
+        "pl": "वाचतात"
+      readings:
+        "sg1": "vāctāṁ"
+        "sg": "vāctā"
+        "pl": "vāctāt"
+      ipas:
+        "sg1": "ʋat͡ɕt̪ã"
+        "sg": "ʋat͡ɕt̪a"
+        "pl": "ʋat͡ɕt̪at̪"
+    - lemma: "बरोवप"
+      key: "barovap"
+      reading: "barōvap"
+      ipa: "bɵɾoʋɵp"
+      forms:
+        "sg1": "बरोवतां"
+        "sg": "बरोवता"
+        "pl": "बरोवतात"
+      readings:
+        "sg1": "barōvtāṁ"
+        "sg": "barōvtā"
+        "pl": "barōvtāt"
+      ipas:
+        "sg1": "bɵɾoʋt̪ã"
+        "sg": "bɵɾoʋt̪a"
+        "pl": "bɵɾoʋt̪at̪"
+    - lemma: "शिकप"
+      key: "sikap"
+      reading: "śikap"
+      ipa: "ɕikɵp"
+      forms:
+        "sg1": "शिकतां"
+        "sg": "शिकता"
+        "pl": "शिकतात"
+      readings:
+        "sg1": "śiktāṁ"
+        "sg": "śiktā"
+        "pl": "śiktāt"
+      ipas:
+        "sg1": "ɕikt̪ã"
+        "sg": "ɕikt̪a"
+        "pl": "ɕikt̪at̪"
+    - lemma: "खावप"
+      key: "khavap"
+      reading: "khāvap"
+      ipa: "kʰaʋɵp"
+      forms:
+        "sg1": "खातां"
+        "sg": "खाता"
+        "pl": "खातात"
+      readings:
+        "sg1": "khātāṁ"
+        "sg": "khātā"
+        "pl": "khātāt"
+      ipas:
+        "sg1": "kʰat̪ã"
+        "sg": "kʰat̪a"
+        "pl": "kʰat̪at̪"
+    - lemma: "बसप"
+      key: "basap"
+      reading: "basap"
+      ipa: "bɵsɵp"
+      forms:
+        "sg1": "बसतां"
+        "sg": "बसता"
+        "pl": "बसतात"
+      readings:
+        "sg1": "bastāṁ"
+        "sg": "bastā"
+        "pl": "bastāt"
+      ipas:
+        "sg1": "bɵst̪ã"
+        "sg": "bɵst̪a"
+        "pl": "bɵst̪at̪"
+    - lemma: "आयकप"
+      key: "aykap"
+      reading: "āykap"
+      ipa: "ajkɵp"
+      forms:
+        "sg1": "आयकतां"
+        "sg": "आयकता"
+        "pl": "आयकतात"
+      readings:
+        "sg1": "āyaktāṁ"
+        "sg": "āyaktā"
+        "pl": "āyaktāt"
+      ipas:
+        "sg1": "ajɵkt̪ã"
+        "sg": "ajɵkt̪a"
+        "pl": "ajɵkt̪at̪"

@@ -1,0 +1,48 @@
+# Konkani grammar unit imperatives. The command to one person is the verb stem: कर is the phrasebook's sorry (kok-0009), and the dictionary pack gives चड and न्हीद as the imperative stems of चड्चे and न्हिदप. करात is the phrasebook's excuse me (kok-0010), a command to more than one person. No source gives the plural of चड्चे or न्हिदप, so those cells are null. Readings and IPA come from tools/transcribe.py kok, never by hand. Derived by the builder and not checked by a Konkani speaker.
+schema: 1
+id: "kok-grammar-imperatives"
+part: "core"
+kind: "grammar"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["sg", "pl"]
+  entries:
+    - lemma: "करप"
+      key: "karap"
+      reading: "karap"
+      ipa: "kɵɾɵp"
+      forms:
+        "sg": "कर"
+        "pl": "करात"
+      readings:
+        "sg": "kar"
+        "pl": "karāt"
+      ipas:
+        "sg": "kɵɾ"
+        "pl": "kɵɾat̪"
+    - lemma: "चड्चे"
+      key: "cadce"
+      reading: "caḍcē"
+      ipa: "t͡ɕɵɖt͡ɕe"
+      forms:
+        "sg": "चड"
+        "pl": null
+      readings:
+        "sg": "caḍ"
+      ipas:
+        "sg": "t͡ɕɵɖ"
+    - lemma: "न्हिदप"
+      key: "nhidap"
+      reading: "nhidap"
+      ipa: "nʱid̪ɵp"
+      forms:
+        "sg": "न्हीद"
+        "pl": null
+      readings:
+        "sg": "nhīd"
+      ipas:
+        "sg": "nʱid̪"

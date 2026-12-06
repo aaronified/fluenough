@@ -1,0 +1,160 @@
+# Konkani grammar unit present, sentences. Derived by the builder from course words and the forms of kok-grammar-present, not taken from a source. Readings and IPA come from tools/transcribe.py kok.
+schema: 1
+id: "kok-grammar-present-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "kok-3300"
+    target: "हांव आता घरा येतां।"
+    reading: "hāṁv ātā gharā yētāṁ."
+    ipa: "hãʋ at̪a ɡʱɵɾa jet̪ã"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हांव", "ref": "kok-0103" }
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "घरा", "ref": "kok-0129" }
+      - { "word": "येतां", "ref": "kok-1007" }
+    confusables:
+      - { "id": "c1", "word": "येतात", "reading": "yētāt", "kind": "form" }
+      - { "id": "c2", "word": "येता", "reading": "yētā", "kind": "form" }
+  - id: "kok-3301"
+    target: "तो आता घरा येता।"
+    reading: "tō ātā gharā yētā."
+    ipa: "t̪o at̪a ɡʱɵɾa jet̪a"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "घरा", "ref": "kok-0129" }
+      - { "word": "येता", "ref": "kok-1007" }
+    confusables:
+      - { "id": "c1", "word": "येतां", "reading": "yētāṁ", "kind": "form" }
+      - { "id": "c2", "word": "येतात", "reading": "yētāt", "kind": "form" }
+  - id: "kok-3302"
+    target: "ते आता घरा येतात।"
+    reading: "tē ātā gharā yētāt."
+    ipa: "t̪e at̪a ɡʱɵɾa jet̪at̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ते", "ref": "kok-0108" }
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "घरा", "ref": "kok-0129" }
+      - { "word": "येतात", "ref": "kok-1007" }
+    confusables:
+      - { "id": "c1", "word": "येता", "reading": "yētā", "kind": "form" }
+      - { "id": "c2", "word": "येतां", "reading": "yētāṁ", "kind": "form" }
+  - id: "kok-3303"
+    target: "हांव सद्दा काम करतां।"
+    reading: "hāṁv saddā kām kartāṁ."
+    ipa: "hãʋ sɵd̪d̪a kam kɵɾt̪ã"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हांव", "ref": "kok-0103" }
+      - { "word": "सद्दा", "ref": "kok-1129" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "करतां", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "करतात", "reading": "kartāt", "kind": "form" }
+      - { "id": "c2", "word": "करता", "reading": "kartā", "kind": "form" }
+  - id: "kok-3304"
+    target: "तो सद्दा काम करता।"
+    reading: "tō saddā kām kartā."
+    ipa: "t̪o sɵd̪d̪a kam kɵɾt̪a"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "सद्दा", "ref": "kok-1129" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "करता", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "करतां", "reading": "kartāṁ", "kind": "form" }
+      - { "id": "c2", "word": "करतात", "reading": "kartāt", "kind": "form" }
+  - id: "kok-3305"
+    target: "ते सद्दा काम करतात।"
+    reading: "tē saddā kām kartāt."
+    ipa: "t̪e sɵd̪d̪a kam kɵɾt̪at̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ते", "ref": "kok-0108" }
+      - { "word": "सद्दा", "ref": "kok-1129" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "करतात", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "करता", "reading": "kartā", "kind": "form" }
+      - { "id": "c2", "word": "करतां", "reading": "kartāṁ", "kind": "form" }
+  - id: "kok-3306"
+    target: "तो आता पुस्तक वाचता।"
+    reading: "tō ātā pustak vāctā."
+    ipa: "t̪o at̪a pust̪ɵk ʋat͡ɕt̪a"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "पुस्तक", "ref": "kok-2107" }
+      - { "word": "वाचता", "ref": "kok-1015" }
+    confusables:
+      - { "id": "c1", "word": "वाचतात", "reading": "vāctāt", "kind": "form" }
+      - { "id": "c2", "word": "वाचतां", "reading": "vāctāṁ", "kind": "form" }
+  - id: "kok-3307"
+    target: "ते सद्दा पुस्तक वाचतात।"
+    reading: "tē saddā pustak vāctāt."
+    ipa: "t̪e sɵd̪d̪a pust̪ɵk ʋat͡ɕt̪at̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ते", "ref": "kok-0108" }
+      - { "word": "सद्दा", "ref": "kok-1129" }
+      - { "word": "पुस्तक", "ref": "kok-2107" }
+      - { "word": "वाचतात", "ref": "kok-1015" }
+    confusables:
+      - { "id": "c1", "word": "वाचता", "reading": "vāctā", "kind": "form" }
+      - { "id": "c2", "word": "वाचतां", "reading": "vāctāṁ", "kind": "form" }
+  - id: "kok-3308"
+    target: "हांव आता पाव खातां।"
+    reading: "hāṁv ātā pāv khātāṁ."
+    ipa: "hãʋ at̪a paʋ kʰat̪ã"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हांव", "ref": "kok-0103" }
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "पाव", "ref": "kok-1252" }
+      - { "word": "खातां", "ref": "kok-1001" }
+    confusables:
+      - { "id": "c1", "word": "खातात", "reading": "khātāt", "kind": "form" }
+      - { "id": "c2", "word": "खाता", "reading": "khātā", "kind": "form" }
+  - id: "kok-3309"
+    target: "तो हांगा बसता।"
+    reading: "tō hāṁgā bastā."
+    ipa: "t̪o hãɡa bɵst̪a"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "हांगा", "ref": "kok-0134" }
+      - { "word": "बसता", "ref": "kok-1018" }
+    confusables:
+      - { "id": "c1", "word": "बसतात", "reading": "bastāt", "kind": "form" }
+      - { "id": "c2", "word": "बसतां", "reading": "bastāṁ", "kind": "form" }
