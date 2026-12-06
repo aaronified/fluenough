@@ -16,7 +16,6 @@ Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). 
 | ks-2041 | describing | meaning | the pack gives this as an orange-coloured adjective; the fruit is another word in the food unit | deck builder, wave 2a | 2026-12-06 |
 | ks-2047 | time | reading | the Perso-Arabic marks read haftụ but the pack's Devanagari spelling reads hafatụ; check which is right | deck builder, wave 2a | 2026-12-06 |
 | ks-2048 | time | reading | the Perso-Arabic marks read vaqụt but the pack's Devanagari spelling reads vakụt; check which is right | deck builder, wave 2a | 2026-12-06 |
-| ks-2049 | time | word | the pack lists this as a noun, but it works like an adverb; check the part of speech | deck builder, wave 2a | 2026-12-06 |
 | ks-2052 | time | meaning | the pack gives season, weather, climate and time; season and weather are taught | deck builder, wave 2a | 2026-12-06 |
 | ks-2053 | time | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
 | ks-2062 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
@@ -66,11 +65,12 @@ Questions about a whole unit or the course, and words left out (old table; never
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
 | unit-level | describing | derived examples use the frames this is X and that is X with the masculine present of the verb to be; the pack gives no feminine or plural form of the copula, so adjectives are only shown with a masculine subject | deck builder, wave 2a | 2026-12-06 |
+| unit-level | describing | grey (pack entry 823) is taught as a card of the sounds unit by wave 1, so the colours set has no grey; add that card to the set once both branches land | deck builder, wave 2a | 2026-12-06 |
 | unit-level | describing | the pack has no good, happy, sad, tired, hungry or young, so those common words are not taught; planned 43, written 45 words plus a colours set | deck builder, wave 2a | 2026-12-06 |
 | skipped | describing | skipped as variants of a word already taught: variants of false (pack entries 16 and 54), warm (1387), strong (610), small or tiny (13), white (279), standing or tall (458) | deck builder, wave 2a | 2026-12-06 |
 | skipped | describing | skipped as rare, abstract or doubtful: pack entries 26, 21, 4, 8, 9, 17, 20, 50, 95, 344, 501, 52 (low, unmoving, unpleasant, indistinct, unmeasured, unbreakable, honest, soft, faded, sky blue) | deck builder, wave 2a | 2026-12-06 |
 | unit-level | time | the pack has no month, morning, afternoon, hour, minute, now or always; the days of the week are taught in a set card | deck builder, wave 2a | 2026-12-06 |
-| skipped | time | skipped: night (pack entry 630) has the same spelling as the adverb for yesterday, so the other night word (643) is taught; variants of Tuesday (168) and Thursday (162) are the other spellings | deck builder, wave 2a | 2026-12-06 |
+| skipped | time | skipped: today (pack entry 45) is taught in the adverbs unit by wave 1; night (pack entry 630) has the same spelling as the adverb for yesterday, so the other night word (643) is taught; variants of Tuesday (168) and Thursday (162) are the other spellings | deck builder, wave 2a | 2026-12-06 |
 | skipped | time | skipped: pack entries 518 (the time of sleeping, also a prayer) and 1019 (a name, not a month): not time words a learner needs | deck builder, wave 2a | 2026-12-06 |
 | unit-level | time | the weekday names are feminine in the pack except Friday, so only Friday has a derived example; check the genders | deck builder, wave 2a | 2026-12-06 |
 | unit-level | location | the pack has no behind, under, above, far, left, right or there; planned 15, written 10 | deck builder, wave 2a | 2026-12-06 |
