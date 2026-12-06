@@ -944,7 +944,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-2185 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
 | sd-2186 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
 | sd-2187 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
-| sd-2188 | work | example | derived sentence هي منهنجو واڍو آهي (hī muṁhiñjo vāḍho āhe), 'This is my a carpenter': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-2188 | work | example | derived sentence هي منهنجو واڍو آهي (hī muṁhiñjo vāḍho āhe), 'This is my carpenter.': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
 | sd-2189 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
 | sd-2190 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
 | sd-2191 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
