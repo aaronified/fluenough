@@ -670,3 +670,72 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | places | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | places | gender | 36 nouns: 2 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 34 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | places | count | planned at 46 words in decks/sd/sd-path.yaml; 36 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: duplicate: pack note says duplicate of entry 96 (mirror), the same word listed twice; pack entry 110, gloss 'mirror, looking-glass' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 118, gloss 'bucket' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: duplicate: pack note says duplicate of entry 275 (pen), the same word listed twice; pack entry 756, gloss 'pen' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: DOUBTFUL: gloss ball with a check on the toy sense; not written until checked; pack entry 867, gloss 'ball' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 21, gloss 'cooking pot' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 878, gloss 'doll' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 936, gloss 'kite' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 705, gloss 'page' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 720, gloss 'perfume' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 364, gloss 'pair' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 391, gloss 'flag, banner' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 216, gloss 'stone, rock' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 394, gloss 'key' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 817, gloss 'key' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 567, gloss 'thick rope' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 673, gloss 'whistle' | deck builder, wave 2c | 2026-12-06 |
+| skipped | things | word | skipped: beyond the planned 42 words of the unit (cut in candidate-list order); pack entry 1148, gloss 'weapon' | deck builder, wave 2c | 2026-12-06 |
+| sd-3143 | things | example | derived sentence هي آرسي آهي (hī ārisī āhe), 'This is a mirror, looking-glass': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3144 | things | example | derived sentence هي بتي آهي (hī batī āhe), 'This is a light': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3145 | things | example | derived sentence هي بورڊ آهي (hī borḍu āhe), 'This is a board': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3146 | things | example | derived sentence هي پنو آهي (hī pano āhe), 'This is a paper': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3147 | things | example | derived sentence هي ڪاغذ آهي (hī kāġazu āhe), 'This is a paper': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3148 | things | example | derived sentence هي پيٽي آهي (hī peṭī āhe), 'This is a box': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3149 | things | example | derived sentence هي کوکو آهي (hī khokho āhe), 'This is a box': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3149 | things | example | derived sentence هي منهنجو کوکو آهي (hī muṁhiñjo khokho āhe), 'This is my box': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3150 | things | example | derived sentence هي صندوق آهي (hī sandūq āhe), 'This is a box, trunk': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3151 | things | example | derived sentence هي پين آهي (hī pen āhe), 'This is a pen': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3152 | things | example | derived sentence هي پينسل آهي (hī pensil āhe), 'This is a pencil': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3153 | things | example | derived sentence هي تار آهي (hī tār āhe), 'This is a wire, chord, string, thread': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3154 | things | example | derived sentence هي تالو آهي (hī tālo āhe), 'This is a lock': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3154 | things | example | derived sentence هي منهنجو تالو آهي (hī muṁhiñjo tālo āhe), 'This is my lock': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3155 | things | example | derived sentence هي ڪلف آهي (hī kulfu āhe), 'This is a lock': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3156 | things | example | derived sentence هي چٺي آهي (hī ciṭhī āhe), 'This is a letter': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3156 | things | example | derived sentence هي منهنجي چٺي آهي (hī muṁhiñjī ciṭhī āhe), 'This is my letter': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3157 | things | example | derived sentence هي خط آهي (hī k͟hatu āhe), 'This is a letter': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3158 | things | example | derived sentence هي ڇٽي آهي (hī chaṭī āhe), 'This is an umbrella': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3159 | things | example | derived sentence هي رٻڙ آهي (hī rab̄aṛu āhe), 'This is a rubber': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3160 | things | example | derived sentence هي سانچو آهي (hī sāṁco āhe), 'This is a machine': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3160 | things | example | derived sentence هي منهنجو سانچو آهي (hī muṁhiñjo sāṁco āhe), 'This is my machine': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3161 | things | example | derived sentence هي سٽ آهي (hī suṭu āhe), 'This is a thread, string, twine': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3162 | things | example | derived sentence هي سڪو آهي (hī siko āhe), 'This is a coin': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3162 | things | example | derived sentence هي منهنجو سڪو آهي (hī muṁhiñjo siko āhe), 'This is my coin': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3163 | things | example | derived sentence هي سئي آهي (hī suī āhe), 'This is a needle': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3164 | things | example | derived sentence هي شيشو آهي (hī śīśo āhe), 'This is a glass': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3165 | things | example | derived sentence هي ڪاپي آهي (hī kāpī āhe), 'This is a notebook': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3166 | things | example | derived sentence هي ڪٻٽ آهي (hī kab̄aṭu āhe), 'This is a cupboard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3167 | things | example | derived sentence هي ڪتاب آهي (hī kitābu āhe), 'This is a book': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3168 | things | example | derived sentence هي ڪمپيوٽر آهي (hī kamapyūṭar āhe), 'This is a computer': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3169 | things | example | derived sentence هي ڪوس آهي (hī kosu āhe), 'This is a leather bucket': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3170 | things | example | derived sentence هي ڪهاڙو آهي (hī kuhāṛo āhe), 'This is an axe, hatchet': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3171 | things | example | derived sentence هي ڪھاڙي آهي (hī kuhāṛī āhe), 'This is a hatchet, axe': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3172 | things | example | derived sentence هي گھنڊ آهي (hī ghiṇḍu āhe), 'This is a bell': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3173 | things | example | derived sentence هي لٺ آهي (hī laṭhi āhe), 'This is a stick': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3174 | things | example | derived sentence هي لفافو آهي (hī lifāfo āhe), 'This is an envelope': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3175 | things | example | derived sentence هي ماڻڪ آهي (hī māṇiku āhe), 'This is a ruby': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3176 | things | example | derived sentence هي مٽ آهي (hī maṭu āhe), 'This is a large earthen vessel': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3177 | things | example | derived sentence هي مشعل آهي (hī maśalu āhe), 'This is a torch': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3178 | things | example | derived sentence هي مصلو آهي (hī musallo āhe), 'This is a prayer rug': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3179 | things | example | derived sentence هي مڱرو آهي (hī muṅiro āhe), 'This is a mallet': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3180 | things | example | derived sentence هي نقشو آهي (hī naqśo āhe), 'This is a map': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3181 | things | example | derived sentence هي پٽي آهي (hī paṭī āhe), 'This is a bandage': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3182 | things | example | derived sentence هي ڊائري آهي (hī ḍāirī āhe), 'This is a diary': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3183 | things | example | derived sentence هي ڊسٽر آهي (hī ḍasṭaru āhe), 'This is a duster': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3184 | things | example | derived sentence هي ٽپال آهي (hī ṭapāl āhe), 'This is a post, mail': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | things | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | things | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | things | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | things | gender | 42 nouns: 5 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 37 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | things | count | planned at 42 words in decks/sd/sd-path.yaml; 42 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |

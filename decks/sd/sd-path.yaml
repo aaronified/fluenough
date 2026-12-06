@@ -114,11 +114,8 @@ units:
     words: 30
   - decks: ["sd-places", "*"]
     words: 46
-  - planned: { id: "sd-things", theme: "things", words: 42 }
-    listening_passages:
-      - { id: "things-heard", text: { "en": "A short spoken passage in Sindhi on the theme things" } }
-    reading_passages:
-      - { id: "things-text", text: { "en": "A short written text in Sindhi on the theme things" } }
+  - decks: ["sd-things", "*"]
+    words: 42
   - planned: { id: "sd-grammar-imperatives", grammar: ["imperative"] }
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Sindhi showing imperative" } }
