@@ -1,0 +1,70 @@
+schema: 1
+id: "kok-transport"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "kok-2037"
+    target: "विमान"
+    reading: "vimān"
+    ipa: "ʋiman"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हें विमान आसा।"
+        reading: "hēṁ vimān āsā."
+        ipa: "hẽ ʋiman asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "विमान खंय आसा?"
+        reading: "vimān khaṁy āsā?"
+        ipa: "ʋiman kʰɵ̃j asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2038"
+    target: "विमानतळ"
+    reading: "vimāntaḷ"
+    ipa: "ʋimant̪ɵɭ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "विमानतळ हांगा आसा।"
+        reading: "vimāntaḷ hāṁgā āsā."
+        ipa: "ʋimant̪ɵɭ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "विमानतळ खंय आसा?"
+        reading: "vimāntaḷ khaṁy āsā?"
+        ipa: "ʋimant̪ɵɭ kʰɵ̃j asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2039"
+    target: "चाक"
+    reading: "cāk"
+    ipa: "t͡ɕak"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "चाक हांगा आसा।"
+        reading: "cāk hāṁgā āsā."
+        ipa: "t͡ɕak hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "चाक घरांत आसा।"
+        reading: "cāk gharāṁt āsā."
+        ipa: "t͡ɕak ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }

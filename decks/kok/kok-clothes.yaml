@@ -1,0 +1,290 @@
+schema: 1
+id: "kok-clothes"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+theme: "clothes"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "kok-2166"
+    target: "व्हाण"
+    reading: "vhāṇ"
+    ipa: "ʋʱaɳ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "व्हाण हांगा आसा।"
+        reading: "vhāṇ hāṁgā āsā."
+        ipa: "ʋʱaɳ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "व्हाण घरांत आसा।"
+        reading: "vhāṇ gharāṁt āsā."
+        ipa: "ʋʱaɳ ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2167"
+    target: "चेपें"
+    reading: "cēpēṁ"
+    ipa: "t͡ɕepẽ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "चेपें हांगा आसा।"
+        reading: "cēpēṁ hāṁgā āsā."
+        ipa: "t͡ɕepẽ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "चेपें घरांत आसा।"
+        reading: "cēpēṁ gharāṁt āsā."
+        ipa: "t͡ɕepẽ ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2168"
+    target: "कुर्तो"
+    reading: "kurtō"
+    ipa: "kuɾt̪o"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हो कुर्तो आसा।"
+        reading: "hō kurtō āsā."
+        ipa: "ho kuɾt̪o asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजो कुर्तो घरांत आसा।"
+        reading: "mhajō kurtō gharāṁt āsā."
+        ipa: "mʱɵd͡ʑo kuɾt̪o ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "म्हजो", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2169"
+    target: "साडी"
+    reading: "sāḍī"
+    ipa: "saɖi"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ही साडी आसा।"
+        reading: "hī sāḍī āsā."
+        ipa: "hi saɖi asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजी साडी घरांत आसा।"
+        reading: "mhajī sāḍī gharāṁt āsā."
+        ipa: "mʱɵd͡ʑi saɖi ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "म्हजी", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2170"
+    target: "कपडे"
+    reading: "kapḍē"
+    ipa: "kɵpɖe"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हे कपडे आसात।"
+        reading: "hē kapḍē āsāt."
+        ipa: "he kɵpɖe asat̪"
+        bases:
+          - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजे कपडे घरांत आसात।"
+        reading: "mhajē kapḍē gharāṁt āsāt."
+        ipa: "mʱɵd͡ʑe kɵpɖe ɡʱɵɾãt̪ asat̪"
+        bases:
+          - { "word": "म्हजे", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2171"
+    target: "कपडो"
+    reading: "kapḍō"
+    ipa: "kɵpɖo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "कपडो हांगा आसा।"
+        reading: "kapḍō hāṁgā āsā."
+        ipa: "kɵpɖo hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "कपडो घरांत आसा।"
+        reading: "kapḍō gharāṁt āsā."
+        ipa: "kɵpɖo ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2172"
+    target: "मेय"
+    reading: "mēy"
+    ipa: "mej"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "मेय हांगा आसा।"
+        reading: "mēy hāṁgā āsā."
+        ipa: "mej hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "मेय घरांत आसा।"
+        reading: "mēy gharāṁt āsā."
+        ipa: "mej ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2173"
+    target: "लेस"
+    reading: "lēs"
+    ipa: "les"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "लेस हांगा आसा।"
+        reading: "lēs hāṁgā āsā."
+        ipa: "les hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "लेस घरांत आसा।"
+        reading: "lēs gharāṁt āsā."
+        ipa: "les ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2174"
+    target: "बोल्स"
+    reading: "bōls"
+    ipa: "bols"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "बोल्स हांगा आसा।"
+        reading: "bōls hāṁgā āsā."
+        ipa: "bols hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "बोल्स घरांत आसा।"
+        reading: "bōls gharāṁt āsā."
+        ipa: "bols ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2175"
+    target: "पांयजण"
+    reading: "pāṁyjaṇ"
+    ipa: "pãjd͡ʑɵɳ"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हें पांयजण आसा।"
+        reading: "hēṁ pāṁyjaṇ āsā."
+        ipa: "hẽ pãjd͡ʑɵɳ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजें पांयजण घरांत आसा।"
+        reading: "mhajēṁ pāṁyjaṇ gharāṁt āsā."
+        ipa: "mʱɵd͡ʑẽ pãjd͡ʑɵɳ ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "म्हजें", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2176"
+    target: "कांकण"
+    reading: "kāṁkaṇ"
+    ipa: "kãkɵɳ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "कांकण हांगा आसा।"
+        reading: "kāṁkaṇ hāṁgā āsā."
+        ipa: "kãkɵɳ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "कांकण घरांत आसा।"
+        reading: "kāṁkaṇ gharāṁt āsā."
+        ipa: "kãkɵɳ ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2177"
+    target: "मुदी"
+    reading: "mudī"
+    ipa: "mud̪i"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "मुदी हांगा आसा।"
+        reading: "mudī hāṁgā āsā."
+        ipa: "mud̪i hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "मुदी घरांत आसा।"
+        reading: "mudī gharāṁt āsā."
+        ipa: "mud̪i ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-2178"
+    target: "जान्वें"
+    reading: "jānvēṁ"
+    ipa: "d͡ʑanʋẽ"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हें जान्वें आसा।"
+        reading: "hēṁ jānvēṁ āsā."
+        ipa: "hẽ d͡ʑanʋẽ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजें जान्वें घरांत आसा।"
+        reading: "mhajēṁ jānvēṁ gharāṁt āsā."
+        ipa: "mʱɵd͡ʑẽ d͡ʑanʋẽ ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "म्हजें", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
