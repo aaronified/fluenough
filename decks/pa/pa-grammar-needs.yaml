@@ -1,0 +1,106 @@
+# Punjabi wave 4a (unit needs). Need and want: the person in the dative and ਚਾਹੀਦਾ agreeing with the thing needed. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-needs"
+part: "core"
+kind: "grammar"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  entries:
+    - lemma: "ਮੈਨੂੰ"
+      key: "mainu"
+      reading: "mainūṁ"
+      ipa: "mɛːnũː"
+      forms:
+        "m-sg": "ਮੈਨੂੰ ਦੁੱਧ ਚਾਹੀਦਾ ਹੈ"
+        "f-sg": "ਮੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ"
+        "m-pl": "ਮੈਨੂੰ ਆਂਡੇ ਚਾਹੀਦੇ ਹਨ"
+        "f-pl": "ਮੈਨੂੰ ਰੋਟੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ"
+      readings:
+        "m-sg": "mainūṁ duddh cāhīdā hai"
+        "f-sg": "mainūṁ cāh cāhīdī hai"
+        "m-pl": "mainūṁ āṁḍe cāhīde han"
+        "f-pl": "mainūṁ roṭīāṁ cāhīdīāṁ han"
+      ipas:
+        "m-sg": "mɛːnũː d̪ʊ˥d̪ː tʃaːɦiːd̪aː ɦɛː"
+        "f-sg": "mɛːnũː tʃaː˥ tʃaːɦiːd̪iː ɦɛː"
+        "m-pl": "mɛːnũː aːɳɖeː tʃaːɦiːd̪eː ɦən"
+        "f-pl": "mɛːnũː ɾoːʈiːãː tʃaːɦiːd̪iːãː ɦən"
+    - lemma: "ਤੈਨੂੰ"
+      key: "tainu"
+      reading: "tainūṁ"
+      ipa: "t̪ɛːnũː"
+      forms:
+        "m-sg": "ਤੈਨੂੰ ਦੁੱਧ ਚਾਹੀਦਾ ਹੈ"
+        "f-sg": "ਤੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ"
+        "m-pl": "ਤੈਨੂੰ ਆਂਡੇ ਚਾਹੀਦੇ ਹਨ"
+        "f-pl": "ਤੈਨੂੰ ਰੋਟੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ"
+      readings:
+        "m-sg": "tainūṁ duddh cāhīdā hai"
+        "f-sg": "tainūṁ cāh cāhīdī hai"
+        "m-pl": "tainūṁ āṁḍe cāhīde han"
+        "f-pl": "tainūṁ roṭīāṁ cāhīdīāṁ han"
+      ipas:
+        "m-sg": "t̪ɛːnũː d̪ʊ˥d̪ː tʃaːɦiːd̪aː ɦɛː"
+        "f-sg": "t̪ɛːnũː tʃaː˥ tʃaːɦiːd̪iː ɦɛː"
+        "m-pl": "t̪ɛːnũː aːɳɖeː tʃaːɦiːd̪eː ɦən"
+        "f-pl": "t̪ɛːnũː ɾoːʈiːãː tʃaːɦiːd̪iːãː ɦən"
+    - lemma: "ਸਾਨੂੰ"
+      key: "sanu"
+      reading: "sānūṁ"
+      ipa: "saːnũː"
+      forms:
+        "m-sg": "ਸਾਨੂੰ ਦੁੱਧ ਚਾਹੀਦਾ ਹੈ"
+        "f-sg": "ਸਾਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ"
+        "m-pl": "ਸਾਨੂੰ ਆਂਡੇ ਚਾਹੀਦੇ ਹਨ"
+        "f-pl": "ਸਾਨੂੰ ਰੋਟੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ"
+      readings:
+        "m-sg": "sānūṁ duddh cāhīdā hai"
+        "f-sg": "sānūṁ cāh cāhīdī hai"
+        "m-pl": "sānūṁ āṁḍe cāhīde han"
+        "f-pl": "sānūṁ roṭīāṁ cāhīdīāṁ han"
+      ipas:
+        "m-sg": "saːnũː d̪ʊ˥d̪ː tʃaːɦiːd̪aː ɦɛː"
+        "f-sg": "saːnũː tʃaː˥ tʃaːɦiːd̪iː ɦɛː"
+        "m-pl": "saːnũː aːɳɖeː tʃaːɦiːd̪eː ɦən"
+        "f-pl": "saːnũː ɾoːʈiːãː tʃaːɦiːd̪iːãː ɦən"
+    - lemma: "ਤੁਹਾਨੂੰ"
+      key: "tuhanu"
+      reading: "tuhānūṁ"
+      ipa: "t̪ʊaː˥˩nũː"
+      forms:
+        "m-sg": "ਤੁਹਾਨੂੰ ਦੁੱਧ ਚਾਹੀਦਾ ਹੈ"
+        "f-sg": "ਤੁਹਾਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ"
+        "m-pl": "ਤੁਹਾਨੂੰ ਆਂਡੇ ਚਾਹੀਦੇ ਹਨ"
+        "f-pl": "ਤੁਹਾਨੂੰ ਰੋਟੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ"
+      readings:
+        "m-sg": "tuhānūṁ duddh cāhīdā hai"
+        "f-sg": "tuhānūṁ cāh cāhīdī hai"
+        "m-pl": "tuhānūṁ āṁḍe cāhīde han"
+        "f-pl": "tuhānūṁ roṭīāṁ cāhīdīāṁ han"
+      ipas:
+        "m-sg": "t̪ʊaː˥˩nũː d̪ʊ˥d̪ː tʃaːɦiːd̪aː ɦɛː"
+        "f-sg": "t̪ʊaː˥˩nũː tʃaː˥ tʃaːɦiːd̪iː ɦɛː"
+        "m-pl": "t̪ʊaː˥˩nũː aːɳɖeː tʃaːɦiːd̪eː ɦən"
+        "f-pl": "t̪ʊaː˥˩nũː ɾoːʈiːãː tʃaːɦiːd̪iːãː ɦən"
+    - lemma: "ਉਹਨੂੰ"
+      key: "uhnu"
+      reading: "uhnūṁ"
+      ipa: "oː˥nũː"
+      forms:
+        "m-sg": "ਉਹਨੂੰ ਦੁੱਧ ਚਾਹੀਦਾ ਹੈ"
+        "f-sg": "ਉਹਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ"
+        "m-pl": "ਉਹਨੂੰ ਆਂਡੇ ਚਾਹੀਦੇ ਹਨ"
+        "f-pl": "ਉਹਨੂੰ ਰੋਟੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ"
+      readings:
+        "m-sg": "uhnūṁ duddh cāhīdā hai"
+        "f-sg": "uhnūṁ cāh cāhīdī hai"
+        "m-pl": "uhnūṁ āṁḍe cāhīde han"
+        "f-pl": "uhnūṁ roṭīāṁ cāhīdīāṁ han"
+      ipas:
+        "m-sg": "oː˥nũː d̪ʊ˥d̪ː tʃaːɦiːd̪aː ɦɛː"
+        "f-sg": "oː˥nũː tʃaː˥ tʃaːɦiːd̪iː ɦɛː"
+        "m-pl": "oː˥nũː aːɳɖeː tʃaːɦiːd̪eː ɦən"
+        "f-pl": "oː˥nũː ɾoːʈiːãː tʃaːɦiːd̪iːãː ɦən"

@@ -1,0 +1,135 @@
+# Punjabi wave 4a (unit 38 (continuous)). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-continuous-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-4720"
+    target: "ਮੈਂ ਚਾਹ ਪੀ ਰਿਹਾ ਹਾਂ।"
+    reading: "maiṁ cāh pī rihā hāṁ."
+    ipa: "mɛ̃ː tʃaː˥ piː ɾɪaː˥˩ ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀ", ref: "pa-1020" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4721"
+    target: "ਮੈਂ ਚਾਹ ਪੀ ਰਹੀ ਹਾਂ।"
+    reading: "maiṁ cāh pī rahī hāṁ."
+    ipa: "mɛ̃ː tʃaː˥ piː ɾəɦiː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀ", ref: "pa-1020" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4722"
+    target: "ਤੂੰ ਕੀ ਕਰ ਰਿਹਾ ਹੈਂ?"
+    reading: "tūṁ kī kar rihā haiṁ?"
+    ipa: "t̪ũː kiː kəɾ ɾɪaː˥˩ ɦɛ̃ː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰ", ref: "pa-1015" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹੈਂ", ref: "pa-1016" }]
+  - id: "pa-4723"
+    target: "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?"
+    reading: "tusīṁ kī kar rahe ho?"
+    ipa: "t̪ʊsĩː kiː kəɾ ɾəɦeː ɦoː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰ", ref: "pa-1015" }, { word: "ਰਹੇ", ref: "pa-1031" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-4724"
+    target: "ਉਹ ਰੋਟੀ ਖਾ ਰਿਹਾ ਹੈ।"
+    reading: "uh roṭī khā rihā hai."
+    ipa: "oː˥ ɾoːʈiː kʰaː ɾɪaː˥˩ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖਾ", ref: "pa-1019" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4725"
+    target: "ਉਹ ਰੋਟੀ ਬਣਾ ਰਹੀ ਹੈ।"
+    reading: "uh roṭī baṇā rahī hai."
+    ipa: "oː˥ ɾoːʈiː bəɳaː ɾəɦiː ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬਣਾ", ref: "pa-1188" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4726"
+    target: "ਅਸੀਂ ਬਾਜ਼ਾਰ ਜਾ ਰਹੇ ਹਾਂ।"
+    reading: "asīṁ bāzār jā rahe hāṁ."
+    ipa: "əsĩː baːzaːɾ dʒaː ɾəɦeː ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾ", ref: "pa-1017" }, { word: "ਰਹੇ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4727"
+    target: "ਬੱਚੇ ਖੇਡ ਰਹੇ ਹਨ।"
+    reading: "bacce kheḍ rahe han."
+    ipa: "bətʃːeː kʰeːɖ ɾəɦeː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਖੇਡ", ref: "pa-1174" }, { word: "ਰਹੇ", ref: "pa-1031" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4728"
+    target: "ਕੁੜੀਆਂ ਪੜ੍ਹ ਰਹੀਆਂ ਹਨ।"
+    reading: "kuṛīāṁ paṛh rahīāṁ han."
+    ipa: "kʊɽiːãː pə˥ɽ ɾəɦiːãː ɦən"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੁੜੀਆਂ", ref: "pa-1014" }, { word: "ਰਹੀਆਂ", ref: "pa-1031" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-4729"
+    target: "ਮੈਂ ਤੁਹਾਨੂੰ ਉਡੀਕ ਰਿਹਾ ਹਾਂ।"
+    reading: "maiṁ tuhānūṁ uḍīk rihā hāṁ."
+    ipa: "mɛ̃ː t̪ʊaː˥˩nũː ʊɖiːk ɾɪaː˥˩ ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਨੂੰ", ref: "pa-0004" }, { word: "ਉਡੀਕ", ref: "pa-1191" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4730"
+    target: "ਉਹ ਸੜਕ ਉੱਤੇ ਭੱਜ ਰਿਹਾ ਹੈ।"
+    reading: "uh saṛak utte bhajj rihā hai."
+    ipa: "oː˥ səɽək ʊt̪ːeː pə˥˩dʒː ɾɪaː˥˩ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਭੱਜ", ref: "pa-0054" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4731"
+    target: "ਮੈਂ ਨਕਸ਼ਾ ਦੇਖ ਰਿਹਾ ਹਾਂ।"
+    reading: "maiṁ nakśā dekh rihā hāṁ."
+    ipa: "mɛ̃ː nəkʃaː d̪eːkʰ ɾɪaː˥˩ ɦãː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇਖ", ref: "pa-1023" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-4732"
+    target: "ਉਹ ਹੱਸ ਰਿਹਾ ਹੈ।"
+    reading: "uh hass rihā hai."
+    ipa: "oː˥ ɦəsː ɾɪaː˥˩ ɦɛː"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੱਸ", ref: "pa-1040" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-4733"
+    target: "ਮੈਂ ਕੁਝ ਨਹੀਂ ਕਰ ਰਿਹਾ।"
+    reading: "maiṁ kujh nahīṁ kar rihā."
+    ipa: "mɛ̃ː kʊ˥dʒ nəɦĩː kəɾ ɾɪaː˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਰ", ref: "pa-1015" }, { word: "ਰਿਹਾ", ref: "pa-1031" }]

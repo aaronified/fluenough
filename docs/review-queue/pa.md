@@ -135,6 +135,47 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-3013 | conjunctions | note | The note says ਕਿ differs from ਕੀ by its short vowel sign; check the claim | PA-W3 | 2026-12-03 |
 | pa-3005 | postpositions | note | The note says ਕੋਲ with a person says what they have with them; check | PA-W3 | 2026-12-03 |
 | pa-3004 | postpositions | note | The note gives ਘਰ ਦੇ ਉੱਤੇ as a longer form of ਘਰ ਉੱਤੇ; check | PA-W3 | 2026-12-03 |
+| pa-4004 | numbers-big | word | The dictionary lists both ਪੱਚੀ and ਪੰਝੀ for 25; confirm which is usual, and the Shahmukhi spelling | PA-W4A | 2026-12-03 |
+| pa-4002 | numbers-big | word | Shahmukhi spelling of 23 is the dictionary's and uses unusual letters; confirm | PA-W4A | 2026-12-03 |
+| pa-4003 | numbers-big | word | Shahmukhi spelling of 24 is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4019 | numbers-big | word | The dictionary lists ਚਾਲ਼ੀ and ਚਾਲ੍ਹੀ for 40; confirm which to teach | PA-W4A | 2026-12-03 |
+| pa-4020 | numbers-big | word | The forties are spelled with ਲ਼ as in the dictionary; confirm the spelling of 41 to 48 against everyday writing | PA-W4A | 2026-12-03 |
+| pa-4024 | numbers-big | word | The dictionary lists ਪੰਤਾਲ਼ੀ and ਪੰਜਤਾਲੀ for 45; confirm which is usual | PA-W4A | 2026-12-03 |
+| pa-4008 | numbers-big | note | The note says ਉਣ- at the start means one short of the next ten; confirm | PA-W4A | 2026-12-03 |
+| pa-4037 | numbers-big | word | Spelling of 58 is the dictionary's and may be a typo for ਅਠਵੰਜਾ, which was not found; confirm | PA-W4A | 2026-12-03 |
+| pa-4042 | numbers-big | word | Spelling of 63 with a subjoined ਰ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4048 | numbers-big | word | Spelling of 69 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4050 | numbers-big | word | Spelling of 71 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4073 | numbers-big | word | Spelling of 94 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4077 | numbers-big | word | Spelling of 99 with a subjoined ਹ is the dictionary's; confirm | PA-W4A | 2026-12-03 |
+| pa-4000 | numbers-big | example | The examples of every number are composed from six patterns (age, houses, boys, girls, days); confirm they are natural | PA-W4A | 2026-12-03 |
+| pa-4078 | numbers-big | note | The note says ਸੌ comes before the noun, as in ਸੌ ਰੁਪਏ; confirm | PA-W4A | 2026-12-03 |
+| pa-4103 | food | word | Taught as feminine as in the dictionary; confirm gender | PA-W4A | 2026-12-03 |
+| pa-4106 | food | meaning | The dictionary glosses it cheese; taught as paneer, the fresh cheese; confirm | PA-W4A | 2026-12-03 |
+| pa-4116 | food | note | The note ties ਸਾਗ to mustard leaves, which the dictionary entry does not say; confirm | PA-W4A | 2026-12-03 |
+| pa-4123 | food | meaning | Glossed cauliflower and cabbage from a broad dictionary gloss; confirm | PA-W4A | 2026-12-03 |
+| pa-4135 | food | meaning | The dictionary glosses it lime; taught as lemon or lime; confirm | PA-W4A | 2026-12-03 |
+| pa-4151 | food | word | The dictionary's Shahmukhi spelling looked wrong and was left out; confirm the spelling | PA-W4A | 2026-12-03 |
+| pa-4153 | food | meaning | The dictionary glosses it uncooked rice; confirm the word is also used for cooked rice | PA-W4A | 2026-12-03 |
+| pa-4155 | food | word | Added from the builder's knowledge, not found in the dictionary dump; confirm the word, gender and meaning | PA-W4A | 2026-12-03 |
+| pa-4140 | food | note | The note gives ਨਾਸ਼ਤਾ ਕਰਨਾ for to have breakfast; not checked in the dictionary; confirm | PA-W4A | 2026-12-03 |
+| pa-4200 | groceries | word | The dictionary headword is ਬਾਜਾਰ; taught with the nukta spelling; confirm which is usual | PA-W4A | 2026-12-03 |
+| pa-4203 | groceries | word | Taught as masculine as in the dictionary; confirm gender | PA-W4A | 2026-12-03 |
+| pa-4205 | groceries | word | Taught as masculine as in the dictionary; confirm gender | PA-W4A | 2026-12-03 |
+| pa-4211 | groceries | meaning | Glossed shopping; the dictionary gives merchandise and a deal; confirm the shopping sense | PA-W4A | 2026-12-03 |
+| pa-4301 | market | word | The dictionary entry is spelled ਕ਼ੀਮਤ with a nukta; taught without it; confirm which is usual | PA-W4A | 2026-12-03 |
+| pa-4307 | market | note | The note says ਰੁਪਏ is the form after a number, as in ਪੰਜ ਰੁਪਏ; not in the dictionary entry; confirm | PA-W4A | 2026-12-03 |
+| pa-4405 | directions | meaning | Glossed to wander or go around from the dictionary; the turn sense is left out and ਮੁੜਨਾ was not found, confirm the gloss and examples | PA-W4A | 2026-12-03 |
+| pa-4401 | directions | word | Taught with ਲ਼ as the dictionary headword; the plain spelling ਗਲੀ is also common; confirm which to teach | PA-W4A | 2026-12-03 |
+| pa-4500 | grammar-likes | note | The note says to like is said with ਮੈਨੂੰ and the thing liked; confirm the construction | PA-W4A | 2026-12-03 |
+| pa-4520 | grammar-needs-sentences | note | The note says ਚਾਹੀਦਾ agrees with the thing needed and is a form of ਚਾਹੁਣਾ; confirm | PA-W4A | 2026-12-03 |
+| pa-4535 | grammar-needs-sentences | note | Must is said with the plain subject and ਜਾਣਾ ਹੈ, as the path plan states; confirm it is natural | PA-W4A | 2026-12-03 |
+| pa-4571 | grammar-questions-sentences | meaning | The price question for more than one thing is composed; confirm ਕਿੰਨੇ ਦੇ is natural | PA-W4A | 2026-12-03 |
+| pa-4609 | grammar-likes-sentences | note | A verb in its ਣਾ form as the thing liked, with ਹੈ; confirm | PA-W4A | 2026-12-03 |
+| pa-4640 | grammar-sentences | note | The note says ਦੋਸਤ is the same for a boy and a girl; confirm | PA-W4A | 2026-12-03 |
+| pa-4729 | grammar-continuous-sentences | meaning | Composed continuous sentence with ਉਡੀਕ ਰਿਹਾ; confirm the stem and the use of ਤੁਹਾਨੂੰ | PA-W4A | 2026-12-03 |
+| pa-4083 | numbers-big | word | 96 is spelled ਛਿਆਨਵੇਂ from the pattern of 95 and 97; the dictionary spelling was malformed, confirm | PA-W4A | 2026-12-03 |
+| pa-4103 | food | meaning | Gender of ਦਹੀਂ taken from the dictionary; native check of gender needed | PA-W4A | 2026-12-03 |
 | unit-level | script-vowel-signs | note | Sign names (kannā, sihārī, bihārī, aunkaṛ, dulaiṅkaṛ, lāṅ, dulāṅ, hōṛā, kanauṛā, tippi, bindi, addak) are the builder's from the dictionary pages; confirm. Tippi, bindi and addak are taught through the words ਚੰਗਾ, ਹਾਂ, ਇੱਕ and ਵੱਡਾ, which are refs to earlier cards | PA-100 | 2026-12-03 |
 | unit-level | script-tone-spelling | note | The deck reuses nine tones cards as refs with a spelling note; confirm the rule as stated (low tone at the start for ਘ ਝ ਢ ਧ ਭ, high tone for ਹ after a vowel or after a breathy letter) | PA-100 | 2026-12-03 |
 | unit-level | script-shahmukhi-letters | shahmukhi | The Shahmukhi letters and the Gurmukhi equivalents are the builder's; ݨ (for ਣ) is said to be used by some writers, and ق (q) and ں and ھ as the aspirate mark are taught only in the notes or the digraph cards; confirm each note, and the letters said as ਸ ਜ਼ ਤ for the Arabic-origin ث ص ض ط ظ ذ | PA-100 | 2026-12-03 |

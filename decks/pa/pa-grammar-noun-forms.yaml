@@ -11,7 +11,7 @@ tags: ["grammar", "unreviewed"]
 table:
   applies_to:
     pos: ["noun"]
-    except: ["pa-0005", "pa-0041", "pa-0055", "pa-0064", "pa-0065", "pa-0104", "pa-0105", "pa-0106", "pa-1004", "pa-1005", "pa-1006", "pa-1007", "pa-1143", "pa-1165", "pa-1166", "pa-1167", "pa-1168", "pa-1169", "pa-1205", "pa-1210"]
+    except: ["pa-0005", "pa-0041", "pa-0055", "pa-0064", "pa-0065", "pa-0104", "pa-0105", "pa-0106", "pa-1004", "pa-1005", "pa-1006", "pa-1007", "pa-1143", "pa-1165", "pa-1166", "pa-1167", "pa-1168", "pa-1169", "pa-1205", "pa-1210", "pa-4103", "pa-4105", "pa-4106", "pa-4109", "pa-4111", "pa-4112", "pa-4113", "pa-4114", "pa-4115", "pa-4116", "pa-4117", "pa-4118", "pa-4119", "pa-4120", "pa-4138", "pa-4141", "pa-4148", "pa-4153", "pa-4159", "pa-4160", "pa-4304", "pa-4307", "pa-4501"]
   slots: ["pl", "obl-sg", "obl-pl"]
   rows:
     - word: "pa-0009"
@@ -185,6 +185,9 @@ table:
     - word: "pa-0138"
       forms: { "pl": "ਲਾੜੀਆਂ", "obl-sg": "ਲਾੜੀ", "obl-pl": "ਲਾੜੀਆਂ" }
       readings: { "pl": "lāṛīāṁ", "obl-sg": "lāṛī", "obl-pl": "lāṛīāṁ" }
+    - word: "pa-0181"
+      forms: { "pl": "ਫਲ", "obl-sg": "ਫਲ", "obl-pl": "ਫਲਾਂ" }
+      readings: { "pl": "phal", "obl-sg": "phal", "obl-pl": "phalāṁ" }
     - word: "pa-1000"
       forms: { "pl": "ਨਾਮ", "obl-sg": "ਨਾਮ", "obl-pl": "ਨਾਮਾਂ" }
       readings: { "pl": "nām", "obl-sg": "nām", "obl-pl": "nāmāṁ" }
@@ -323,6 +326,219 @@ table:
     - word: "pa-1214"
       forms: { "pl": "ਦਰਜ਼ੀ", "obl-sg": "ਦਰਜ਼ੀ", "obl-pl": "ਦਰਜ਼ੀਆਂ" }
       readings: { "pl": "darzī", "obl-sg": "darzī", "obl-pl": "darzīāṁ" }
+    - word: "pa-4100"
+      forms: { "pl": "ਰੋਟੀਆਂ", "obl-sg": "ਰੋਟੀ", "obl-pl": "ਰੋਟੀਆਂ" }
+      readings: { "pl": "roṭīāṁ", "obl-sg": "roṭī", "obl-pl": "roṭīāṁ" }
+    - word: "pa-4101"
+      forms: { "pl": "ਸਬਜ਼ੀਆਂ", "obl-sg": "ਸਬਜ਼ੀ", "obl-pl": "ਸਬਜ਼ੀਆਂ" }
+      readings: { "pl": "sabzīāṁ", "obl-sg": "sabzī", "obl-pl": "sabzīāṁ" }
+    - word: "pa-4104"
+      forms: { "pl": "ਲੱਸੀਆਂ", "obl-sg": "ਲੱਸੀ", "obl-pl": "ਲੱਸੀਆਂ" }
+      readings: { "pl": "lassīāṁ", "obl-sg": "lassī", "obl-pl": "lassīāṁ" }
+    - word: "pa-4107"
+      forms: { "pl": "ਆਲੂ", "obl-sg": "ਆਲੂ", "obl-pl": "ਆਲੂਆਂ" }
+      readings: { "pl": "ālū", "obl-sg": "ālū", "obl-pl": "ālūāṁ" }
+    - word: "pa-4108"
+      forms: { "pl": "ਟਮਾਟਰ", "obl-sg": "ਟਮਾਟਰ", "obl-pl": "ਟਮਾਟਰਾਂ" }
+      readings: { "pl": "ṭamāṭar", "obl-sg": "ṭamāṭar", "obl-pl": "ṭamāṭrāṁ" }
+    - word: "pa-4110"
+      forms: { "pl": "ਮਿਰਚਾਂ", "obl-sg": "ਮਿਰਚ", "obl-pl": "ਮਿਰਚਾਂ" }
+      readings: { "pl": "mircāṁ", "obl-sg": "mirac", "obl-pl": "mircāṁ" }
+    - word: "pa-4121"
+      forms: { "pl": "ਗਾਜਰਾਂ", "obl-sg": "ਗਾਜਰ", "obl-pl": "ਗਾਜਰਾਂ" }
+      readings: { "pl": "gājrāṁ", "obl-sg": "gājar", "obl-pl": "gājrāṁ" }
+    - word: "pa-4122"
+      forms: { "pl": "ਮੂਲੀਆਂ", "obl-sg": "ਮੂਲੀ", "obl-pl": "ਮੂਲੀਆਂ" }
+      readings: { "pl": "mūlīāṁ", "obl-sg": "mūlī", "obl-pl": "mūlīāṁ" }
+    - word: "pa-4123"
+      forms: { "pl": "ਗੋਭੀਆਂ", "obl-sg": "ਗੋਭੀ", "obl-pl": "ਗੋਭੀਆਂ" }
+      readings: { "pl": "gobhīāṁ", "obl-sg": "gobhī", "obl-pl": "gobhīāṁ" }
+    - word: "pa-4124"
+      forms: { "pl": "ਭਿੰਡੀਆਂ", "obl-sg": "ਭਿੰਡੀ", "obl-pl": "ਭਿੰਡੀਆਂ" }
+      readings: { "pl": "bhiṇḍīāṁ", "obl-sg": "bhiṇḍī", "obl-pl": "bhiṇḍīāṁ" }
+    - word: "pa-4125"
+      forms: { "pl": "ਬੈਂਗਣ", "obl-sg": "ਬੈਂਗਣ", "obl-pl": "ਬੈਂਗਣਾਂ" }
+      readings: { "pl": "baiṁgaṇ", "obl-sg": "baiṁgaṇ", "obl-pl": "baiṁgṇāṁ" }
+    - word: "pa-4126"
+      forms: { "pl": "ਖੀਰੇ", "obl-sg": "ਖੀਰੇ", "obl-pl": "ਖੀਰਿਆਂ" }
+      readings: { "pl": "khīre", "obl-sg": "khīre", "obl-pl": "khīriāṁ" }
+    - word: "pa-4127"
+      forms: { "pl": "ਸੇਬ", "obl-sg": "ਸੇਬ", "obl-pl": "ਸੇਬਾਂ" }
+      readings: { "pl": "seb", "obl-sg": "seb", "obl-pl": "sebāṁ" }
+    - word: "pa-4128"
+      forms: { "pl": "ਕੇਲੇ", "obl-sg": "ਕੇਲੇ", "obl-pl": "ਕੇਲਿਆਂ" }
+      readings: { "pl": "kele", "obl-sg": "kele", "obl-pl": "keliāṁ" }
+    - word: "pa-4129"
+      forms: { "pl": "ਅੰਬ", "obl-sg": "ਅੰਬ", "obl-pl": "ਅੰਬਾਂ" }
+      readings: { "pl": "amb", "obl-sg": "amb", "obl-pl": "ambāṁ" }
+    - word: "pa-4130"
+      forms: { "pl": "ਸੰਤਰੇ", "obl-sg": "ਸੰਤਰੇ", "obl-pl": "ਸੰਤਰਿਆਂ" }
+      readings: { "pl": "santre", "obl-sg": "santre", "obl-pl": "santriāṁ" }
+    - word: "pa-4131"
+      forms: { "pl": "ਅੰਗੂਰ", "obl-sg": "ਅੰਗੂਰ", "obl-pl": "ਅੰਗੂਰਾਂ" }
+      readings: { "pl": "aṅgūr", "obl-sg": "aṅgūr", "obl-pl": "aṅgūrāṁ" }
+    - word: "pa-4132"
+      forms: { "pl": "ਤਰਬੂਜ਼", "obl-sg": "ਤਰਬੂਜ਼", "obl-pl": "ਤਰਬੂਜ਼ਾਂ" }
+      readings: { "pl": "tarbūz", "obl-sg": "tarbūz", "obl-pl": "tarbūzāṁ" }
+    - word: "pa-4133"
+      forms: { "pl": "ਅਨਾਰ", "obl-sg": "ਅਨਾਰ", "obl-pl": "ਅਨਾਰਾਂ" }
+      readings: { "pl": "anār", "obl-sg": "anār", "obl-pl": "anārāṁ" }
+    - word: "pa-4134"
+      forms: { "pl": "ਅਮਰੂਦ", "obl-sg": "ਅਮਰੂਦ", "obl-pl": "ਅਮਰੂਦਾਂ" }
+      readings: { "pl": "amrūd", "obl-sg": "amrūd", "obl-pl": "amrūdāṁ" }
+    - word: "pa-4135"
+      forms: { "pl": "ਨਿੰਬੂ", "obl-sg": "ਨਿੰਬੂ", "obl-pl": "ਨਿੰਬੂਆਂ" }
+      readings: { "pl": "nimbū", "obl-sg": "nimbū", "obl-pl": "nimbūāṁ" }
+    - word: "pa-4136"
+      forms: { "pl": "ਖਜੂਰਾਂ", "obl-sg": "ਖਜੂਰ", "obl-pl": "ਖਜੂਰਾਂ" }
+      readings: { "pl": "khajūrāṁ", "obl-sg": "khajūr", "obl-pl": "khajūrāṁ" }
+    - word: "pa-4137"
+      forms: { "pl": "ਬਦਾਮ", "obl-sg": "ਬਦਾਮ", "obl-pl": "ਬਦਾਮਾਂ" }
+      readings: { "pl": "badām", "obl-sg": "badām", "obl-pl": "badāmāṁ" }
+    - word: "pa-4139"
+      forms: { "pl": "ਜਲੇਬੀਆਂ", "obl-sg": "ਜਲੇਬੀ", "obl-pl": "ਜਲੇਬੀਆਂ" }
+      readings: { "pl": "jalebīāṁ", "obl-sg": "jalebī", "obl-pl": "jalebīāṁ" }
+    - word: "pa-4140"
+      forms: { "pl": "ਨਾਸ਼ਤੇ", "obl-sg": "ਨਾਸ਼ਤੇ", "obl-pl": "ਨਾਸ਼ਤਿਆਂ" }
+      readings: { "pl": "nāśte", "obl-sg": "nāśte", "obl-pl": "nāśtiāṁ" }
+    - word: "pa-4142"
+      forms: { "pl": "ਸਮੋਸੇ", "obl-sg": "ਸਮੋਸੇ", "obl-pl": "ਸਮੋਸਿਆਂ" }
+      readings: { "pl": "samose", "obl-sg": "samose", "obl-pl": "samosiāṁ" }
+    - word: "pa-4143"
+      forms: { "pl": "ਨਾਨ", "obl-sg": "ਨਾਨ", "obl-pl": "ਨਾਨਾਂ" }
+      readings: { "pl": "nān", "obl-sg": "nān", "obl-pl": "nānāṁ" }
+    - word: "pa-4144"
+      forms: { "pl": "ਅਚਾਰ", "obl-sg": "ਅਚਾਰ", "obl-pl": "ਅਚਾਰਾਂ" }
+      readings: { "pl": "acār", "obl-sg": "acār", "obl-pl": "acārāṁ" }
+    - word: "pa-4145"
+      forms: { "pl": "ਬਿਸਕੁਟ", "obl-sg": "ਬਿਸਕੁਟ", "obl-pl": "ਬਿਸਕੁਟਾਂ" }
+      readings: { "pl": "biskuṭ", "obl-sg": "biskuṭ", "obl-pl": "biskuṭāṁ" }
+    - word: "pa-4146"
+      forms: { "pl": "ਆਂਡੇ", "obl-sg": "ਆਂਡੇ", "obl-pl": "ਆਂਡਿਆਂ" }
+      readings: { "pl": "āṁḍe", "obl-sg": "āṁḍe", "obl-pl": "āṁḍiāṁ" }
+    - word: "pa-4147"
+      forms: { "pl": "ਗੰਢੇ", "obl-sg": "ਗੰਢੇ", "obl-pl": "ਗੰਢਿਆਂ" }
+      readings: { "pl": "gaṇḍhe", "obl-sg": "gaṇḍhe", "obl-pl": "gaṇḍhiāṁ" }
+    - word: "pa-4149"
+      forms: { "pl": "ਛੋਲੇ", "obl-sg": "ਛੋਲੇ", "obl-pl": "ਛੋਲਿਆਂ" }
+      readings: { "pl": "chole", "obl-sg": "chole", "obl-pl": "choliāṁ" }
+    - word: "pa-4150"
+      forms: { "pl": "ਪਰੌਂਠੇ", "obl-sg": "ਪਰੌਂਠੇ", "obl-pl": "ਪਰੌਂਠਿਆਂ" }
+      readings: { "pl": "parauṁṭhe", "obl-sg": "parauṁṭhe", "obl-pl": "parauṁṭhiāṁ" }
+    - word: "pa-4151"
+      forms: { "pl": "ਪੂਰੀਆਂ", "obl-sg": "ਪੂਰੀ", "obl-pl": "ਪੂਰੀਆਂ" }
+      readings: { "pl": "pūrīāṁ", "obl-sg": "pūrī", "obl-pl": "pūrīāṁ" }
+    - word: "pa-4152"
+      forms: { "pl": "ਕੁਲਚੇ", "obl-sg": "ਕੁਲਚੇ", "obl-pl": "ਕੁਲਚਿਆਂ" }
+      readings: { "pl": "kulce", "obl-sg": "kulce", "obl-pl": "kulciāṁ" }
+    - word: "pa-4154"
+      forms: { "pl": "ਚਟਣੀਆਂ", "obl-sg": "ਚਟਣੀ", "obl-pl": "ਚਟਣੀਆਂ" }
+      readings: { "pl": "caṭṇīāṁ", "obl-sg": "caṭṇī", "obl-pl": "caṭṇīāṁ" }
+    - word: "pa-4155"
+      forms: { "pl": "ਦਾਲਾਂ", "obl-sg": "ਦਾਲ", "obl-pl": "ਦਾਲਾਂ" }
+      readings: { "pl": "dālāṁ", "obl-sg": "dāl", "obl-pl": "dālāṁ" }
+    - word: "pa-4156"
+      forms: { "pl": "ਗਲਾਸ", "obl-sg": "ਗਲਾਸ", "obl-pl": "ਗਲਾਸਾਂ" }
+      readings: { "pl": "galās", "obl-sg": "galās", "obl-pl": "galāsāṁ" }
+    - word: "pa-4157"
+      forms: { "pl": "ਪਿਆਲੇ", "obl-sg": "ਪਿਆਲੇ", "obl-pl": "ਪਿਆਲਿਆਂ" }
+      readings: { "pl": "piāle", "obl-sg": "piāle", "obl-pl": "piāliāṁ" }
+    - word: "pa-4158"
+      forms: { "pl": "ਚਮਚੇ", "obl-sg": "ਚਮਚੇ", "obl-pl": "ਚਮਚਿਆਂ" }
+      readings: { "pl": "camce", "obl-sg": "camce", "obl-pl": "camciāṁ" }
+    - word: "pa-4161"
+      forms: { "pl": "ਲੱਡੂ", "obl-sg": "ਲੱਡੂ", "obl-pl": "ਲੱਡੂਆਂ" }
+      readings: { "pl": "laḍḍū", "obl-sg": "laḍḍū", "obl-pl": "laḍḍūāṁ" }
+    - word: "pa-4162"
+      forms: { "pl": "ਮੁੰਗਫਲੀਆਂ", "obl-sg": "ਮੁੰਗਫਲੀ", "obl-pl": "ਮੁੰਗਫਲੀਆਂ" }
+      readings: { "pl": "muṅgphlīāṁ", "obl-sg": "muṅgphlī", "obl-pl": "muṅgphlīāṁ" }
+    - word: "pa-4163"
+      forms: { "pl": "ਅਖਰੋਟ", "obl-sg": "ਅਖਰੋਟ", "obl-pl": "ਅਖਰੋਟਾਂ" }
+      readings: { "pl": "akhroṭ", "obl-sg": "akhroṭ", "obl-pl": "akhroṭāṁ" }
+    - word: "pa-4200"
+      forms: { "pl": "ਬਾਜ਼ਾਰ", "obl-sg": "ਬਾਜ਼ਾਰ", "obl-pl": "ਬਾਜ਼ਾਰਾਂ" }
+      readings: { "pl": "bāzār", "obl-sg": "bāzār", "obl-pl": "bāzārāṁ" }
+    - word: "pa-4201"
+      forms: { "pl": "ਥੈਲੇ", "obl-sg": "ਥੈਲੇ", "obl-pl": "ਥੈਲਿਆਂ" }
+      readings: { "pl": "thaile", "obl-sg": "thaile", "obl-pl": "thailiāṁ" }
+    - word: "pa-4202"
+      forms: { "pl": "ਡੱਬੇ", "obl-sg": "ਡੱਬੇ", "obl-pl": "ਡੱਬਿਆਂ" }
+      readings: { "pl": "ḍabbe", "obl-sg": "ḍabbe", "obl-pl": "ḍabbiāṁ" }
+    - word: "pa-4203"
+      forms: { "pl": "ਬੋਤਲ", "obl-sg": "ਬੋਤਲ", "obl-pl": "ਬੋਤਲਾਂ" }
+      readings: { "pl": "botal", "obl-sg": "botal", "obl-pl": "botlāṁ" }
+    - word: "pa-4204"
+      forms: { "pl": "ਚੀਜ਼ਾਂ", "obl-sg": "ਚੀਜ਼", "obl-pl": "ਚੀਜ਼ਾਂ" }
+      readings: { "pl": "cīzāṁ", "obl-sg": "cīz", "obl-pl": "cīzāṁ" }
+    - word: "pa-4205"
+      forms: { "pl": "ਸੂਚੀ", "obl-sg": "ਸੂਚੀ", "obl-pl": "ਸੂਚੀਆਂ" }
+      readings: { "pl": "sūcī", "obl-sg": "sūcī", "obl-pl": "sūcīāṁ" }
+    - word: "pa-4206"
+      forms: { "pl": "ਮਾਲ", "obl-sg": "ਮਾਲ", "obl-pl": "ਮਾਲਾਂ" }
+      readings: { "pl": "māl", "obl-sg": "māl", "obl-pl": "mālāṁ" }
+    - word: "pa-4207"
+      forms: { "pl": "ਸਾਮਾਨ", "obl-sg": "ਸਾਮਾਨ", "obl-pl": "ਸਾਮਾਨਾਂ" }
+      readings: { "pl": "sāmān", "obl-sg": "sāmān", "obl-pl": "sāmānāṁ" }
+    - word: "pa-4208"
+      forms: { "pl": "ਬਟੂਏ", "obl-sg": "ਬਟੂਏ", "obl-pl": "ਬਟੂਆਂ" }
+      readings: { "pl": "baṭūe", "obl-sg": "baṭūe", "obl-pl": "baṭūāṁ" }
+    - word: "pa-4209"
+      forms: { "pl": "ਭਾਂਡੇ", "obl-sg": "ਭਾਂਡੇ", "obl-pl": "ਭਾਂਡਿਆਂ" }
+      readings: { "pl": "bhāṁḍe", "obl-sg": "bhāṁḍe", "obl-pl": "bhāṁḍiāṁ" }
+    - word: "pa-4210"
+      forms: { "pl": "ਹਲਵਾਈ", "obl-sg": "ਹਲਵਾਈ", "obl-pl": "ਹਲਵਾਈਆਂ" }
+      readings: { "pl": "halvāī", "obl-sg": "halvāī", "obl-pl": "halvāīāṁ" }
+    - word: "pa-4211"
+      forms: { "pl": "ਸੌਦੇ", "obl-sg": "ਸੌਦੇ", "obl-pl": "ਸੌਦਿਆਂ" }
+      readings: { "pl": "saude", "obl-sg": "saude", "obl-pl": "saudiāṁ" }
+    - word: "pa-4300"
+      forms: { "pl": "ਮੁੱਲ", "obl-sg": "ਮੁੱਲ", "obl-pl": "ਮੁੱਲਾਂ" }
+      readings: { "pl": "mull", "obl-sg": "mull", "obl-pl": "mullāṁ" }
+    - word: "pa-4301"
+      forms: { "pl": "ਕੀਮਤਾਂ", "obl-sg": "ਕੀਮਤ", "obl-pl": "ਕੀਮਤਾਂ" }
+      readings: { "pl": "kīmtāṁ", "obl-sg": "kīmat", "obl-pl": "kīmtāṁ" }
+    - word: "pa-4302"
+      forms: { "pl": "ਪੈਸੇ", "obl-sg": "ਪੈਸੇ", "obl-pl": "ਪੈਸਿਆਂ" }
+      readings: { "pl": "paise", "obl-sg": "paise", "obl-pl": "paisiāṁ" }
+    - word: "pa-4303"
+      forms: { "pl": "ਸਿੱਕੇ", "obl-sg": "ਸਿੱਕੇ", "obl-pl": "ਸਿੱਕਿਆਂ" }
+      readings: { "pl": "sikke", "obl-sg": "sikke", "obl-pl": "sikkiāṁ" }
+    - word: "pa-4306"
+      forms: { "pl": "ਬਿਲ", "obl-sg": "ਬਿਲ", "obl-pl": "ਬਿਲਾਂ" }
+      readings: { "pl": "bil", "obl-sg": "bil", "obl-pl": "bilāṁ" }
+    - word: "pa-4400"
+      forms: { "pl": "ਸੜਕਾਂ", "obl-sg": "ਸੜਕ", "obl-pl": "ਸੜਕਾਂ" }
+      readings: { "pl": "saṛkāṁ", "obl-sg": "saṛak", "obl-pl": "saṛkāṁ" }
+    - word: "pa-4401"
+      forms: { "pl": "ਗਲ਼ੀਆਂ", "obl-sg": "ਗਲ਼ੀ", "obl-pl": "ਗਲ਼ੀਆਂ" }
+      readings: { "pl": "gaḷīāṁ", "obl-sg": "gaḷī", "obl-pl": "gaḷīāṁ" }
+    - word: "pa-4402"
+      forms: { "pl": "ਪੁਲ", "obl-sg": "ਪੁਲ", "obl-pl": "ਪੁਲਾਂ" }
+      readings: { "pl": "pul", "obl-sg": "pul", "obl-pl": "pulāṁ" }
+    - word: "pa-4403"
+      forms: { "pl": "ਨਕਸ਼ੇ", "obl-sg": "ਨਕਸ਼ੇ", "obl-pl": "ਨਕਸ਼ਿਆਂ" }
+      readings: { "pl": "nakśe", "obl-sg": "nakśe", "obl-pl": "nakśiāṁ" }
+    - word: "pa-4404"
+      forms: { "pl": "ਰਸਤੇ", "obl-sg": "ਰਸਤੇ", "obl-pl": "ਰਸਤਿਆਂ" }
+      readings: { "pl": "raste", "obl-sg": "raste", "obl-pl": "rastiāṁ" }
+    - word: "pa-4406"
+      forms: { "pl": "ਮੰਜ਼ਿਲਾਂ", "obl-sg": "ਮੰਜ਼ਿਲ", "obl-pl": "ਮੰਜ਼ਿਲਾਂ" }
+      readings: { "pl": "maṁzilāṁ", "obl-sg": "maṁzil", "obl-pl": "maṁzilāṁ" }
+    - word: "pa-4407"
+      forms: { "pl": "ਫ਼ਾਸਲੇ", "obl-sg": "ਫ਼ਾਸਲੇ", "obl-pl": "ਫ਼ਾਸਲਿਆਂ" }
+      readings: { "pl": "fāsle", "obl-sg": "fāsle", "obl-pl": "fāsliāṁ" }
+    - word: "pa-4408"
+      forms: { "pl": "ਮੀਲ", "obl-sg": "ਮੀਲ", "obl-pl": "ਮੀਲਾਂ" }
+      readings: { "pl": "mīl", "obl-sg": "mīl", "obl-pl": "mīlāṁ" }
+    - word: "pa-4409"
+      forms: { "pl": "ਇਮਾਰਤਾਂ", "obl-sg": "ਇਮਾਰਤ", "obl-pl": "ਇਮਾਰਤਾਂ" }
+      readings: { "pl": "imārtāṁ", "obl-sg": "imārat", "obl-pl": "imārtāṁ" }
+    - word: "pa-4500"
+      forms: { "pl": "ਪਸੰਦ", "obl-sg": "ਪਸੰਦ", "obl-pl": "ਪਸੰਦਾਂ" }
+      readings: { "pl": "pasand", "obl-sg": "pasand", "obl-pl": "pasandāṁ" }
+    - word: "pa-4502"
+      forms: { "pl": "ਸ਼ੌਕ", "obl-sg": "ਸ਼ੌਕ", "obl-pl": "ਸ਼ੌਕਾਂ" }
+      readings: { "pl": "śauk", "obl-sg": "śauk", "obl-pl": "śaukāṁ" }
 rules:
   - id: "pa-rule-plural"
     slots: ["pl"]
