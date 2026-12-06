@@ -1,0 +1,237 @@
+# Sindhi grammar unit be-verb, sentences. Short sentences with the present of هئڻ (huaṇu); each is derived by the builder from course words and the forms of sd-grammar-be-verb, not taken from a source. Readings and IPA come from tools/transcribe.py sd.
+schema: 1
+id: "sd-grammar-be-verb-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sd-4000"
+    target: "آئون شاگرد آهيان۔"
+    reading: "āūṁ śāgirdu āhiyāṁ."
+    ipa: "ɑːũː ʃɑːɡɪrd̪ʊ ɑːhɪjɑ̃ː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آئون", ref: "sd-0003" }
+      - { word: "شاگرد", ref: "sd-1065" }
+      - { word: "آهيان", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهي", reading: "āhe", kind: "form" }
+  - id: "sd-4001"
+    target: "تون دوست آهين۔"
+    reading: "tūṁ dostu āhīṁ."
+    ipa: "t̪ũː d̪oːst̪ʊ ɑːhĩː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تون", ref: "sd-0004" }
+      - { word: "دوست", ref: "sd-1015" }
+      - { word: "آهين", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهيو", reading: "āhiyo", kind: "form" }
+  - id: "sd-4002"
+    target: "هو ڇوڪرو آهي۔"
+    reading: "hū chokiro āhe."
+    ipa: "huː t͡ɕʰoːkɪroː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4003"
+    target: "هوءَ ڇوڪري آهي۔"
+    reading: "hūa chokirī āhe."
+    ipa: "huːə t͡ɕʰoːkɪriː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هوءَ", ref: "sd-0006" }
+      - { word: "ڇوڪري", ref: "sd-1010" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهيون", reading: "āhiyūṁ", kind: "form" }
+  - id: "sd-4004"
+    target: "اسين سنڌي آهيون۔"
+    reading: "asīṁ sindhī āhiyūṁ."
+    ipa: "əsĩː sɪnd̪ʱiː ɑːhɪjũː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اسين", ref: "sd-0007" }
+      - { word: "سنڌي", ref: "sd-1058" }
+      - { word: "آهيون", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4005"
+    target: "توهين شاگرد آهيو۔"
+    reading: "tavhīṁ śāgirdu āhiyo."
+    ipa: "t̪əʋhĩː ʃɑːɡɪrd̪ʊ ɑːhɪjoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "توهين", ref: "sd-1006" }
+      - { word: "شاگرد", ref: "sd-1065" }
+      - { word: "آهيو", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهيون", reading: "āhiyūṁ", kind: "form" }
+  - id: "sd-4006"
+    target: "هي ٻار آهن۔"
+    reading: "hī b̄āru āhin."
+    ipa: "hiː ɓɑːrʊ ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهيو", reading: "āhiyo", kind: "form" }
+  - id: "sd-4007"
+    target: "آئون هتي آهيان۔"
+    reading: "āūṁ hite āhiyāṁ."
+    ipa: "ɑːũː hɪt̪eː ɑːhɪjɑ̃ː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آئون", ref: "sd-0003" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "آهيان", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيون", reading: "āhiyūṁ", kind: "form" }
+      - { id: "c2", word: "آهين", reading: "āhīṁ", kind: "form" }
+  - id: "sd-4008"
+    target: "تون هُتي آهين۔"
+    reading: "tūṁ hute āhīṁ."
+    ipa: "t̪ũː hʊt̪eː ɑːhĩː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تون", ref: "sd-0004" }
+      - { word: "هُتي", ref: "sd-0032" }
+      - { word: "آهين", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهي", reading: "āhe", kind: "form" }
+  - id: "sd-4009"
+    target: "هو ڪٿي آهي؟"
+    reading: "hū kithe āhe?"
+    ipa: "huː kɪt̪ʰeː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "ڪٿي", ref: "sd-0035" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4010"
+    target: "توهين ڪٿي آهيو؟"
+    reading: "tavhīṁ kithe āhiyo?"
+    ipa: "t̪əʋhĩː kɪt̪ʰeː ɑːhɪjoː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "توهين", ref: "sd-1006" }
+      - { word: "ڪٿي", ref: "sd-0035" }
+      - { word: "آهيو", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهن", reading: "āhin", kind: "form" }
+  - id: "sd-4011"
+    target: "تون ڪيرُ آهين؟"
+    reading: "tūṁ keru āhīṁ?"
+    ipa: "t̪ũː keːrʊ ɑːhĩː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تون", ref: "sd-0004" }
+      - { word: "ڪيرُ", ref: "sd-0034" }
+      - { word: "آهين", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهي", reading: "āhe", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4012"
+    target: "هي ڇا آهي؟"
+    reading: "hī chā āhe?"
+    ipa: "hiː t͡ɕʰɑː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇا", ref: "sd-0033" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4013"
+    target: "اسين هتي آهيون۔"
+    reading: "asīṁ hite āhiyūṁ."
+    ipa: "əsĩː hɪt̪eː ɑːhɪjũː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اسين", ref: "sd-0007" }
+      - { word: "هتي", ref: "sd-0031" }
+      - { word: "آهيون", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهيو", reading: "āhiyo", kind: "form" }
+  - id: "sd-4014"
+    target: "هي ڇوڪرو سُٺو آهي۔"
+    reading: "hī chokiro suṭho āhe."
+    ipa: "hiː t͡ɕʰoːkɪroː sʊʈʰoː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "سُٺو", ref: "sd-0028" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهين", reading: "āhīṁ", kind: "form" }
+      - { id: "c2", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+  - id: "sd-4015"
+    target: "هي ٻار وڏو آهي۔"
+    reading: "hī b̄āru vad̄o āhe."
+    ipa: "hiː ɓɑːrʊ ʋəɗoː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "وڏو", ref: "sd-0029" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "آهيان", reading: "āhiyāṁ", kind: "form" }
+      - { id: "c2", word: "آهين", reading: "āhīṁ", kind: "form" }

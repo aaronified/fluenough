@@ -90,7 +90,9 @@ units:
     words: 54
   - decks: ["sd-quantities", "*"]
     words: 33
-  - planned: { id: "sd-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["sd-grammar-be-verb", "sd-grammar-be-verb-sentences"]
+    words: 0
+    grammar: ["be-verb"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Sindhi showing be verb" } }
     reading_passages:
@@ -101,7 +103,9 @@ units:
     words: 19
   - decks: ["sd-location", "*"]
     words: 15
-  - planned: { id: "sd-grammar-postpositions", grammar: ["postpositions"] }
+  - decks: ["sd-grammar-postpositions", "sd-grammar-postpositions-sentences"]
+    words: 0
+    grammar: ["postpositions"]
     listening_passages:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Sindhi showing postpositions" } }
     reading_passages:
@@ -114,7 +118,9 @@ units:
     words: 14
   - decks: ["sd-food", "*"]
     words: 69
-  - planned: { id: "sd-grammar-gender-agreement", grammar: ["gender-agreement"] }
+  - decks: ["sd-grammar-gender-agreement", "sd-grammar-gender-agreement-sentences"]
+    words: 0
+    grammar: ["gender-agreement"]
     listening_passages:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Sindhi showing gender agreement" } }
     reading_passages:
@@ -125,7 +131,9 @@ units:
     words: 8
   - decks: ["sd-directions", "*"]
     words: 13
-  - planned: { id: "sd-grammar-present", grammar: ["present-tense"] }
+  - decks: ["sd-grammar-present", "sd-grammar-present-sentences"]
+    words: 0
+    grammar: ["present"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Sindhi showing present tense" } }
     reading_passages:
@@ -138,7 +146,9 @@ units:
     words: 46
   - decks: ["sd-things", "*"]
     words: 42
-  - planned: { id: "sd-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["sd-grammar-imperatives", "sd-grammar-imperatives-sentences"]
+    words: 0
+    grammar: ["imperatives"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Sindhi showing imperative" } }
     reading_passages:
