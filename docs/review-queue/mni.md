@@ -6,7 +6,7 @@ Facets a deck builder doubts, for a Manipuri reviewer. See [README](README.md). 
 |---|---|---|---|---|
 | course-wide | all units | meaning: every gloss is the Wiktionary gloss, not checked by a Manipuri speaker; check each for the everyday learner sense | Sonnet builder (mni wave 1) | 2026-12-06 |
 | course-wide | all units | reading: readings are the Wiktionary romanisation (c for ch, a macron for long a, an apostrophe for the glottal stop); the first words use ch and ʼ in places: which convention should the course keep? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| course-wide | all units | ipa: only 6 word cards have an IPA, taken from Wiktionary broad forms; tone-marked forms were left out: should the course use tone marks? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| course-wide | all units | ipa: only 5 word cards have an IPA (Wiktionary broad forms); the 514 narrow and tone-marked Wiktionary forms were left out: should the course use tone marks? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | course-wide | all units | example: no example sentences were written, since no source gives a plain sentence for these words; please supply sourced ones | Sonnet builder (mni wave 1) | 2026-12-06 |
 | course-wide | all units | script: the new cards are headed in Meitei Mayek and the first words in Bengali script: which script should come first? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | mni-1101 | mni-pronouns | meaning: Wiktionary gives several glosses ("man, mankind; human being, person"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
@@ -97,22 +97,24 @@ Facets a deck builder doubts, for a Manipuri reviewer. See [README](README.md). 
 | mni-1909 | mni-food | meaning: Wiktionary lists other meanings for this spelling; is "egg (of a bird, insect, reptile)" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | mni-2003 | mni-groceries | meaning: Wiktionary lists other meanings for this spelling; is "ginger" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | mni-2009 | mni-groceries | meaning: Wiktionary lists other meanings for this spelling; is "edible oil" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2103 | mni-body | meaning: the dictionary glosses another word the same ("neck"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2106 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "blood" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2108 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "leg, foot" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2109 | mni-body | meaning: Wiktionary gives several glosses ("elbow; heel"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2110 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "body hair; feather" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2111 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "hair" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2112 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "bone (of fish, chicken, etc.)" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2113 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "ear" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2114 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "fat" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2119 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "knee" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2120 | mni-body | meaning: Wiktionary gives several glosses ("belly, abdomen; stomach"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2121 | mni-body | meaning: the dictionary glosses another word the same ("neck"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2124 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "body" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2125 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "mouth" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2200 | mni-places | meaning: Wiktionary gives several glosses ("palace; capital (of a nation, state, etc)"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
-| mni-2206 | mni-places | meaning: Wiktionary lists other meanings for this spelling; is "country, nation" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2103 | mni-body | meaning: the dictionary glosses another word the same ("mouth"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2104 | mni-body | meaning: the dictionary glosses another word the same ("neck"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2107 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "blood" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2109 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "leg, foot" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2110 | mni-body | meaning: Wiktionary gives several glosses ("elbow; heel"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2111 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "body hair; feather" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2112 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "hair" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2113 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "bone (of fish, chicken, etc.)" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2114 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "ear" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2115 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "fat" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2120 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "knee" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2121 | mni-body | meaning: Wiktionary gives several glosses ("belly, abdomen; stomach"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2122 | mni-body | meaning: the dictionary glosses another word the same ("neck"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2125 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "body" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2126 | mni-body | meaning: Wiktionary lists other meanings for this spelling; is "mouth" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2126 | mni-body | meaning: the dictionary glosses another word the same ("mouth"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2201 | mni-places | meaning: Wiktionary gives several glosses ("palace; capital (of a nation, state, etc)"); are they all right for this word? | Sonnet builder (mni wave 1) | 2026-12-06 |
+| mni-2207 | mni-places | meaning: Wiktionary lists other meanings for this spelling; is "country, nation" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | mni-2300 | mni-things | meaning: Wiktionary lists other meanings for this spelling; is "stone, rock" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | mni-2310 | mni-things | meaning: Wiktionary lists other meanings for this spelling; is "a stick" the everyday sense? | Sonnet builder (mni wave 1) | 2026-12-06 |
 | mni-2402 | mni-animals | meaning: the dictionary glosses another word the same ("bird"); how do they differ? | Sonnet builder (mni wave 1) | 2026-12-06 |
