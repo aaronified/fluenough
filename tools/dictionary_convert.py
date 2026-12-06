@@ -225,9 +225,9 @@ def _form_tags(tags: object) -> list[str]:
     return sorted({t for t in tags if isinstance(t, str)}) if isinstance(tags, list) else []
 
 
-def _script_rules(cfg: dict) -> list[tuple[str, tuple[str, ...]]]:
-    """`filters.script_forms` as (lower-case tag, script prefixes) pairs."""
-    return [(r["tag"].strip().lower(), tuple(r["scripts"]))
+def _script_rules(cfg: dict) -> list[tuple[str, tuple[str, ...], bool]]:
+    """`filters.script_forms` as (lower-case tag, script prefixes, exact_tags)."""
+    return [(r["tag"].strip().lower(), tuple(r["scripts"]), bool(r.get("exact_tags")))
             for r in cfg["filters"].get("script_forms") or []]
 
 
@@ -496,7 +496,7 @@ def japanese_example(text: str, tr: str) -> tuple[str, str, str | None]:
 def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[str]:
     """The other-script spellings of one record's headword
     (`filters.script_forms`): the text of every form row that carries a
-    configured tag and is written only in the listed scripts, NFC, in the
+    configured tag (only that tag, with `exact_tags`) and is written only in the listed scripts, NFC, in the
     source's order, without repeats. A row with the tag that fails the script
     test is dropped and counted. The source's own spelling is kept as given
     (with or without vowel marks); nothing is transliterated or generated."""
@@ -507,9 +507,13 @@ def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" 
     for f in rec.get("forms") or []:
         tags = {t.lower() for t in f.get("tags") or [] if isinstance(t, str)}
         form = dl.nfc(f.get("form", "")).strip()
-        for tag, scripts in rules:
+        for tag, scripts, exact in rules:
             if tag not in tags:
                 continue
+            if exact and tags != {tag}:
+                # `exact_tags`: a row with other tags too (alternative, a dialect)
+                # is a variant, as for `headword_form`; it is neither used nor counted.
+                break
             if form and _in_scripts(form, scripts):
                 if form != word and form not in out:
                     out.append(form)
@@ -533,7 +537,7 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     # `filters.form_split` (optional): a row that joins alternates (`a - b`,
     # `a، b`) is several rows with the same tags.
     seps = _form_split(cfg)
-    routed = {tag for tag, _ in _script_rules(cfg)}
+    routed = {tag for tag, _, _ in _script_rules(cfg)}
     if cfg["filters"].get("headword_form"):
         routed.add(cfg["filters"]["headword_form"]["tag"].strip().lower())
     rows: list[list] = []
