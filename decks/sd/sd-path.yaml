@@ -90,11 +90,8 @@ units:
     words: 21
   - decks: ["sd-numbers-big", "*"]
     words: 14
-  - planned: { id: "sd-food", theme: "food", words: 69 }
-    listening_passages:
-      - { id: "food-heard", text: { "en": "A short spoken passage in Sindhi on the theme food" } }
-    reading_passages:
-      - { id: "food-text", text: { "en": "A short written text in Sindhi on the theme food" } }
+  - decks: ["sd-food", "*"]
+    words: 69
   - planned: { id: "sd-grammar-gender-agreement", grammar: ["gender-agreement"] }
     listening_passages:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Sindhi showing gender agreement" } }

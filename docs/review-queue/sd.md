@@ -433,3 +433,86 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-1070 | family | example | derived sentence هي نياڻي آهي (hī niāṇī āhe), 'this is a daughter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
 | sd-1071 | family | example | derived sentence هي ڏوهٽو آهي (hī d̄ohiṭo āhe), 'this is a daughter's son, grandson': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
 | unit-level | family | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 88, gloss 'beer' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 112, gloss 'almond' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 416, gloss 'beetroot' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 436, gloss 'watermelon' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 499, gloss 'coriander, cilantro' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: primary gloss is 'a raw or untwisted thread'; curds is only a secondary sense, so the gloss is doubtful for food; pack entry 527, gloss 'a raw or untwisted thread, a thrum, fag-end of a web' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 587, gloss 'apricot' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: DOUBTFUL: pack gloss guava, but the word usually means olive; not written until checked; pack entry 592, gloss 'guava' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: DOUBTFUL: pack gloss apple for this spelling; not written until checked; pack entry 709, gloss 'apple' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 843, gloss 'cashew' | deck builder, wave 2c | 2026-12-06 |
+| skipped | food | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 620, gloss 'suhur' | deck builder, wave 2c | 2026-12-06 |
+| sd-3000 | food | example | derived sentence هي آب آهي (hī ābu āhe), 'This is a water': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3001 | food | example | derived sentence هي انار آهي (hī anāru āhe), 'This is a pomegranate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3002 | food | example | derived sentence هي اناناس آهي (hī anānāsu āhe), 'This is a pineapple': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3003 | food | example | derived sentence هي انب آهي (hī ambu āhe), 'This is a mango': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3004 | food | example | derived sentence هي برفي آهي (hī barfī āhe), 'This is a barfi': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3005 | food | example | derived sentence هي بصر آهي (hī basaru āhe), 'This is an onion': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3006 | food | example | derived sentence هي بورچيخانو آهي (hī borcīk͟hāno āhe), 'This is a kitchen': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3007 | food | example | derived sentence هي ڀاڄي آهي (hī bhāj̄ī āhe), 'This is a vegetable': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3008 | food | example | derived sentence هي پاپڙ آهي (hī pāpaṛu āhe), 'This is a papri, poppadom': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3009 | food | example | derived sentence هي پپيتو آهي (hī papīto āhe), 'This is a papaya': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3010 | food | example | derived sentence هي پٽاٽو آهي (hī paṭāṭo āhe), 'This is a potato': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3011 | food | example | derived sentence هي پرساد آهي (hī parasādu āhe), 'This is a type of food that is served as a religious offering': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3012 | food | example | derived sentence هي پستو آهي (hī pisto āhe), 'This is a pistachio': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3013 | food | example | derived sentence هي پلاءُ آهي (hī pulāu āhe), 'This is a pilaf': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3014 | food | example | derived sentence هي پنير آهي (hī panīru āhe), 'This is a cheese': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3015 | food | example | derived sentence هي پيالو آهي (hī piālo āhe), 'This is a cup, bowl': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3016 | food | example | derived sentence هي ٿالهي آهي (hī thālhī āhe), 'This is a plate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3017 | food | example | derived sentence هي ٿالي آهي (hī thālī āhe), 'This is a plate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3018 | food | example | derived sentence هي ٽماٽو آهي (hī ṭamāṭo āhe), 'This is a tomato': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3019 | food | example | derived sentence هي ٽنڊس آهي (hī ṭiṇḍasu āhe), 'This is a kind of small gould': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3020 | food | example | derived sentence هي جيرو آهي (hī jīro āhe), 'This is a kind of aromatic seed': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3021 | food | example | derived sentence هي ڄمون آهي (hī j̄amūṁ āhe), 'This is a jambul': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3022 | food | example | derived sentence هي چانهه آهي (hī cāṁhi āhe), 'This is a tea': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3023 | food | example | derived sentence هي چربی آهي (hī carbī āhe), 'This is a fat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3024 | food | example | derived sentence هي خرمو آهي (hī k͟hurmo āhe), 'This is a date': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3024 | food | example | derived sentence هي منهنجو خرمو آهي (hī muṁhiñjo k͟hurmo āhe), 'This is my date': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3025 | food | example | derived sentence هي خوراڪ آهي (hī k͟horāk āhe), 'This is a food': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3026 | food | example | derived sentence هي سمبوسو آهي (hī samboso āhe), 'This is a samosa': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3026 | food | example | derived sentence هي منهنجو سمبوسو آهي (hī muṁhiñjo samboso āhe), 'This is my samosa': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3027 | food | example | derived sentence هي سيڌو آهي (hī sīdho āhe), 'This is a victuals, provisions': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3028 | food | example | derived sentence هي سيرو آهي (hī sīro āhe), 'This is a soft dessert similar to semolina pudding': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3029 | food | example | derived sentence هي غذا آهي (hī ġizā āhe), 'This is a food': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3030 | food | example | derived sentence هي فالودو آهي (hī fālūdo āhe), 'This is a falooda': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3030 | food | example | derived sentence هي منهنجو فالودو آهي (hī muṁhiñjo fālūdo āhe), 'This is my falooda': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3031 | food | example | derived sentence هي قهوو آهي (hī qahivo āhe), 'This is a coffee': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3032 | food | example | derived sentence هي ڪريلو آهي (hī karelo āhe), 'This is a bitter melon': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3033 | food | example | derived sentence هي ڪريم آهي (hī karīmu āhe), 'This is a cream': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3033 | food | example | derived sentence هي منهنجو ڪريم آهي (hī muṁhiñjo karīmu āhe), 'This is my cream': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3034 | food | example | derived sentence هي ڪڱگو آهي (hī kuṅgū āhe), 'This is a saffron': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3034 | food | example | derived sentence هي منهنجو ڪڱگو آهي (hī muṁhiñjo kuṅgū āhe), 'This is my saffron': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3035 | food | example | derived sentence هي ڪيلو آهي (hī kelo āhe), 'This is a banana': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3035 | food | example | derived sentence هي منهنجو ڪيلو آهي (hī muṁhiñjo kelo āhe), 'This is my banana': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3036 | food | example | derived sentence هي ڪيوڙو آهي (hī keviṛo āhe), 'This is a plantain': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3037 | food | example | derived sentence هي کاڄ آهي (hī khāj̄u āhe), 'This is a food': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3038 | food | example | derived sentence هي کير آهي (hī khīru āhe), 'This is a milk': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3039 | food | example | derived sentence هي گوبي آهي (hī gobī āhe), 'This is a cauliflower': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3040 | food | example | derived sentence هي گوشت آهي (hī gośtu āhe), 'This is a meat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3041 | food | example | derived sentence هي گوگڙو آهي (hī gogiṛū āhe), 'This is a turnip': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3042 | food | example | derived sentence هي ماني آهي (hī mānī āhe), 'This is a bread, loaf, cake, food': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3043 | food | example | derived sentence هي مڇي آهي (hī machī āhe), 'This is a fish': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3044 | food | example | derived sentence هي مکڻ آهي (hī makhaṇu āhe), 'This is a butter': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3045 | food | example | derived sentence هي ميدو آهي (hī maido āhe), 'This is a maida': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3046 | food | example | derived sentence هي ميوو آهي (hī mevo āhe), 'This is a fruit': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3046 | food | example | derived sentence هي منهنجو ميوو آهي (hī muṁhiñjo mevo āhe), 'This is my fruit': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3047 | food | example | derived sentence هي نارنگي آهي (hī nāraṅgī āhe), 'This is an orange': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3048 | food | example | derived sentence هي نان آهي (hī nānu āhe), 'This is a naan': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3048 | food | example | derived sentence هي منهنجو نان آهي (hī muṁhiñjo nānu āhe), 'This is my naan': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3049 | food | example | derived sentence هي نهاري آهي (hī nihārī āhe), 'This is a breakfast': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3050 | food | example | derived sentence هي لوڻ آهي (hī lūṇu āhe), 'This is a salt': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3051 | food | example | derived sentence هي گلاس آهي (hī gilāsu āhe), 'This is a drinking glass': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3052 | food | example | derived sentence هي لاسي آهي (hī lāsī āhe), 'This is A drink widely popular across South Asia': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3053 | food | example | no example sentence: a adjective has no frame here, so none is written; add natural examples | deck builder, wave 2c | 2026-12-06 |
+| sd-3054 | food | example | derived sentence هي هنداڻو آهي (hī hindāṇo āhe), 'This is a watermelon': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3055 | food | example | derived sentence هي ڏاڙهون آهي (hī d̄āṛahūṁ āhe), 'This is a pomegranate': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3056 | food | example | derived sentence هي ادرڪ آهي (hī adrak āhe), 'This is a ginger': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3057 | food | example | derived sentence هي نيرن آهي (hī nerani āhe), 'This is a breakfast': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3058 | food | example | derived sentence هي ڦل آهي (hī phalu āhe), 'This is a fruit': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | food | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | food | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | food | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | food | gender | 58 nouns: 8 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 50 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | food | count | planned at 69 words in decks/sd/sd-path.yaml; 59 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
