@@ -154,6 +154,8 @@ them when it writes its answers.
 
 ## Built: slice 3, the bank-driven cloze, Telugu (PR #1943)
 
+Shipped in 0.15.0 (2026-12-05), for Telugu only.
+
 Decisions (coordinator, 2026-12-05):
 
 - **Delivery:** the bank and a course's answers are listed in

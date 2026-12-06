@@ -22,7 +22,7 @@ Status (2026-12-03): owner order: Punjabi (`pa`, tracker #351) to the A1 mark of
 
 ## 3. Final state
 
-A1 stops here by the owner's order. Every PR had CI green and one Sonnet review; none is merged by this session (the orchestrator merges). Merge order: #1847 and #1852 to main first, then #1848, #1849, #1851, #1853, #1854, #1858 to decks-live in that order (each is stacked on the one before).
+A1 stops here by the owner's order. Every PR had CI green and one Sonnet review; none is merged by this session (the orchestrator merges). State on 2026-12-06: #1852, #1848, #1849 and #1851 are merged; #1847 (main), #1853, #1854 and #1858 (decks-live) are open. Punjabi A1 is one of the two running language sessions (owner, 2026-12-06: "Restart the deck works. 2 at a time."). Merge order: #1847 and #1852 to main first, then #1848, #1849, #1851, #1853, #1854, #1858 to decks-live in that order (each is stacked on the one before).
 
 | PR | Base | What |
 |---|---|---|

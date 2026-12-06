@@ -1,6 +1,6 @@
 # Deck work queue: Maithili A1 plan
 
-**PAUSED (2026-12-04, owner: one deck stream at a time).** Resume when the orchestrator messages after Odia finishes.
+**RESUMED (2026-12-06, owner: "Restart the deck works. 2 at a time.").** Maithili A1 is one of the two running language sessions (with Punjabi A1). It had been paused on 2026-12-04 (owner: one deck stream at a time).
 
 Done: engine `maithili()` (PR #1862 to main, reviewed, review fixes and the validator change allowing ᵊ pushed, main merged in); A1 decks built and pushed on `decks/mai-a1-wave1` (PR #1865 to decks-live: 25 word units, 3 script decks, sound differences, 17 grammar units with sentences decks, examples on all word cards; one Sonnet review, blockers fixed).
 Next: (1) merge #1862 to main, then re-run #1865's CI (its only red checks were the ᵊ IPA error, fixed by #1862's validator change) and merge it; (2) narrow IPA: `mai` entry in `tools/phonetic_languages.yaml` (main) and `decks/mai/mai-phonetics.yaml` + `phonetic` fields (decks-live); (3) `mai-facts.yaml` only if cheap; (4) native-speaker review of `docs/review-queue/mai.md`; (5) delete branches `decks/mai-a1-wave1`, `tools/mai-transcribe` after merge.
