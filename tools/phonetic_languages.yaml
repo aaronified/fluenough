@@ -716,3 +716,26 @@
     # with a `normalise` list and an `agree` guard.
     name: "Standard Konkani (Devanagari); no Wiktionary form is taken (rules only)"
     untagged: false
+
+"ks":
+  dump: "Kashmiri"
+  variety:
+    # Rules only, as Maithili, Sindhi, Konkani, Nepali, Odia and Punjabi: no
+    # Wiktionary form is taken (untagged: false, no notes, no tags) and nothing
+    # is imported. en.wiktionary Module:ks-IPA is a 404, so there is no
+    # Wiktionary variety to take. Every Kashmiri card takes its narrow form
+    # from decks/ks/ks-phonetics.yaml (on decks-live, written by a separate
+    # pull request), in one convention. The broad `ipa` comes from
+    # `kashmiri()` in tools/transcribe.py (PR #1987): dental t̪ d̪, retroflex
+    # ʈ ɖ, t͡s t͡ʃ d͡ʒ, ʋ for v, the vowels i ɨ u e ə o a ɔ each with ː, nasal
+    # vowels with a tilde, and palatalised consonants with ʲ. The rules file
+    # may hold only what en.wikipedia.org "Kashmiri language" (Phonology;
+    # CC BY-SA 4.0) states and the derive tool can express; it is written
+    # after that page is read again for the rules, and a rule the page does
+    # not give is left out with the reason. The engine already leaves the
+    # lengthening or doubling of consonants unwritten, so the rules file adds
+    # nothing for it unless the page states a regular context. This entry was
+    # not measured against a Wiktionary dump: flip `untagged` to true only
+    # after such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Kashmiri (Perso-Arabic); no Wiktionary form is taken (rules only)"
+    untagged: false
