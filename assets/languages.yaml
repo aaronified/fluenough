@@ -168,7 +168,7 @@ languages:
       script_question: "की अहाँ देवनागरी लिपि पढ़ि सकैत छी?", script_can_read: "हम देवनागरी लिपि पढ़ि सकैत छी", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "ml", iso639_3: "mal", name: "Malayalam", own_name: "മലയാളം", scripts: ["malayalam"], family: "dravidian",
       script_question: "നിങ്ങൾക്ക് മലയാളം ലിപി വായിക്കാൻ അറിയാമോ?", script_can_read: "എനിക്ക് മലയാളം ലിപി വായിക്കാൻ അറിയാം", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "mni", iso639_3: "mni", name: "Manipuri", own_name: "মৈতৈলোন্", scripts: ["bengali", "meitei_mayek"], family: "tibeto_burman",
+  - { code: "mni", iso639_3: "mni", name: "Manipuri", own_name: "মৈতৈলোন্", scripts: ["meitei_mayek", "bengali"], family: "tibeto_burman",
       scripts_question: "নহাক্না মৈতৈলোন্ করি করি লিপিদা পাবা ঙম্মগা?",
       script_can_read: { bengali: "ঐনা পূর্ব নাগরী লিপি পাবা ঙম্মি", meitei_mayek: "ঐনা মীতৈ মায়েক লিপি পাবা ঙম্মি" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "ne", iso639_3: "npi", name: "Nepali", own_name: "नेपाली", scripts: ["devanagari"], family: "indo_aryan",
