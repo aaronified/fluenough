@@ -1,0 +1,310 @@
+# Unit 32 of the Arabic A1 path (ar-home): the house and its rooms and furniture. Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural and present stem read from the kaikki dump). Readings are Latin letters with every vowel written, in the pausal style of the course; the ipa of every card and example comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. Examples use only words of earlier units or of this one.
+schema: 1
+id: "ar-home"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+theme: "home"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-3200"
+    target: "بيت"
+    reading: "bayt"
+    ipa: "bajt"
+    phonetic: "[bajt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%AA" }
+    bases: "self"
+    examples:
+      - { target: "هذا بيت.", reading: "hādhā bayt.", ipa: "haːðaː bajt", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "بيت", base: "بيت", reading: "bayt" }] }
+      - { target: "أنا في البيت.", reading: "anā fī al-bayt.", ipa: "ʔanaː fiː ʔalbajt", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "البيت", base: "بيت", reading: "bayt" }] }
+  - id: "ar-3201"
+    target: "منزل"
+    reading: "manzil"
+    ipa: "manzil"
+    phonetic: "[manzil]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%B2%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المنزل.", reading: "anā fī al-manzil.", ipa: "ʔanaː fiː ʔalmanzil", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المنزل", base: "منزل", reading: "manzil" }] }
+      - { target: "هذا منزل.", reading: "hādhā manzil.", ipa: "haːðaː manzil", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "منزل", base: "منزل", reading: "manzil" }] }
+  - id: "ar-3202"
+    target: "شقة"
+    reading: "shaqqa"
+    ipa: "ʃaqqa"
+    phonetic: "[ʃɑqːɑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%82%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه شقة.", reading: "hādhihi shaqqa.", ipa: "haːðihi ʃaqqa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "شقة", base: "شقة", reading: "shaqqa" }] }
+      - { target: "أنا في الشقة.", reading: "anā fī ash-shaqqa.", ipa: "ʔanaː fiː ʔaʃʃaqqa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الشقة", base: "شقة", reading: "shaqqa" }] }
+  - id: "ar-3203"
+    target: "مطبخ"
+    reading: "maṭbakh"
+    ipa: "matˤbax"
+    phonetic: "[mɑtˤbax]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B7%D8%A8%D8%AE" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المطبخ.", reading: "anā fī al-maṭbakh.", ipa: "ʔanaː fiː ʔalmatˤbax", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المطبخ", base: "مطبخ", reading: "maṭbakh" }] }
+      - { target: "هذا مطبخ.", reading: "hādhā maṭbakh.", ipa: "haːðaː matˤbax", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مطبخ", base: "مطبخ", reading: "maṭbakh" }] }
+  - id: "ar-3204"
+    target: "صالة"
+    reading: "ṣāla"
+    ipa: "sˤaːla"
+    phonetic: "[sˤɑːla]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%A7%D9%84%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه صالة.", reading: "hādhihi ṣāla.", ipa: "haːðihi sˤaːla", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "صالة", base: "صالة", reading: "ṣāla" }] }
+      - { target: "أنا في الصالة.", reading: "anā fī aṣ-ṣāla.", ipa: "ʔanaː fiː ʔasˤsˤaːla", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الصالة", base: "صالة", reading: "ṣāla" }] }
+  - id: "ar-3205"
+    target: "حمام"
+    reading: "ḥammām"
+    ipa: "ħammaːm"
+    phonetic: "[ħamːaːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%85%D8%A7%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "أنا في الحمام.", reading: "anā fī al-ḥammām.", ipa: "ʔanaː fiː ʔalħammaːm", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الحمام", base: "حمام", reading: "ḥammām" }] }
+      - { target: "هذا حمام.", reading: "hādhā ḥammām.", ipa: "haːðaː ħammaːm", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "حمام", base: "حمام", reading: "ḥammām" }] }
+  - id: "ar-3206"
+    target: "سرير"
+    reading: "sarīr"
+    ipa: "sariːr"
+    phonetic: "[sariːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%8A%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "هذا سرير.", reading: "hādhā sarīr.", ipa: "haːðaː sariːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "سرير", base: "سرير", reading: "sarīr" }] }
+      - { target: "أين السرير؟", reading: "ayna as-sarīr?", ipa: "ʔajna ʔassariːr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السرير", base: "سرير", reading: "sarīr" }] }
+  - id: "ar-3207"
+    target: "خزانة"
+    reading: "khizāna"
+    ipa: "xizaːna"
+    phonetic: "[xizaːna]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين الخزانة؟", reading: "ayna al-khizāna?", ipa: "ʔajna ʔalxizaːna", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الخزانة", base: "خزانة", reading: "khizāna" }] }
+      - { target: "هذه خزانة.", reading: "hādhihi khizāna.", ipa: "haːðihi xizaːna", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "خزانة", base: "خزانة", reading: "khizāna" }] }
+  - id: "ar-3208"
+    target: "ثلاجة"
+    reading: "thallāja"
+    ipa: "θallaːdʒa"
+    phonetic: "[θalːaːdʒa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه ثلاجة.", reading: "hādhihi thallāja.", ipa: "haːðihi θallaːdʒa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ثلاجة", base: "ثلاجة", reading: "thallāja" }] }
+      - { target: "أين الثلاجة؟", reading: "ayna ath-thallāja?", ipa: "ʔajna ʔaθθallaːdʒa", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الثلاجة", base: "ثلاجة", reading: "thallāja" }] }
+  - id: "ar-3209"
+    target: "أريكة"
+    reading: "arīka"
+    ipa: "ʔariːka"
+    phonetic: "[ʔariːkʰa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B1%D9%8A%D9%83%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين الأريكة؟", reading: "ayna al-ʾarīka?", ipa: "ʔajna ʔalʔariːka", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الأريكة", base: "أريكة", reading: "arīka" }] }
+      - { target: "هذه أريكة.", reading: "hādhihi arīka.", ipa: "haːðihi ʔariːka", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "أريكة", base: "أريكة", reading: "arīka" }] }
+  - id: "ar-3210"
+    target: "سجادة"
+    reading: "sajjāda"
+    ipa: "sadʒdʒaːda"
+    phonetic: "[sadʒːaːda]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه سجادة.", reading: "hādhihi sajjāda.", ipa: "haːðihi sadʒdʒaːda", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "سجادة", base: "سجادة", reading: "sajjāda" }] }
+      - { target: "أين السجادة؟", reading: "ayna as-sajjāda?", ipa: "ʔajna ʔassadʒdʒaːda", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السجادة", base: "سجادة", reading: "sajjāda" }] }
+  - id: "ar-3211"
+    target: "جدار"
+    reading: "jidār"
+    ipa: "dʒidaːr"
+    phonetic: "[dʒidaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%AF%D8%A7%D8%B1" }
+    bases: "self"
+    examples:
+      - { target: "أين الجدار؟", reading: "ayna al-jidār?", ipa: "ʔajna ʔaldʒidaːr", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الجدار", base: "جدار", reading: "jidār" }] }
+      - { target: "هذا جدار.", reading: "hādhā jidār.", ipa: "haːðaː dʒidaːr", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "جدار", base: "جدار", reading: "jidār" }] }
+  - id: "ar-3212"
+    target: "سقف"
+    reading: "saqf"
+    ipa: "saqf"
+    phonetic: "[sɑqf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%82%D9%81" }
+    bases: "self"
+    examples:
+      - { target: "هذا سقف.", reading: "hādhā saqf.", ipa: "haːðaː saqf", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "سقف", base: "سقف", reading: "saqf" }] }
+      - { target: "أين السقف؟", reading: "ayna as-saqf?", ipa: "ʔajna ʔassaqf", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السقف", base: "سقف", reading: "saqf" }] }
+  - id: "ar-3213"
+    target: "سلم"
+    reading: "sullam"
+    ipa: "sullam"
+    phonetic: "[sulːam]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%84%D9%85" }
+    bases: "self"
+    examples:
+      - { target: "أين السلم؟", reading: "ayna as-sullam?", ipa: "ʔajna ʔassullam", bases: [{ word: "أين", ref: "ar-1008" }, { word: "السلم", base: "سلم", reading: "sullam" }] }
+      - { target: "هذا سلم.", reading: "hādhā sullam.", ipa: "haːðaː sullam", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "سلم", base: "سلم", reading: "sullam" }] }
+  - id: "ar-3214"
+    target: "شرفة"
+    reading: "shurfa"
+    ipa: "ʃurfa"
+    phonetic: "[ʃurfa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%81%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه شرفة.", reading: "hādhihi shurfa.", ipa: "haːðihi ʃurfa", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "شرفة", base: "شرفة", reading: "shurfa" }] }
+      - { target: "أنا في الشرفة.", reading: "anā fī ash-shurfa.", ipa: "ʔanaː fiː ʔaʃʃurfa", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "الشرفة", base: "شرفة", reading: "shurfa" }] }
+  - id: "ar-3215"
+    target: "مدخل"
+    reading: "madkhal"
+    ipa: "madxal"
+    phonetic: "[madxal]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%AE%D9%84" }
+    bases: "self"
+    examples:
+      - { target: "أنا في المدخل.", reading: "anā fī al-madkhal.", ipa: "ʔanaː fiː ʔalmadxal", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "المدخل", base: "مدخل", reading: "madkhal" }] }
+      - { target: "هذا مدخل.", reading: "hādhā madkhal.", ipa: "haːðaː madxal", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "مدخل", base: "مدخل", reading: "madkhal" }] }
+  - id: "ar-3216"
+    target: "سطح"
+    reading: "saṭḥ"
+    ipa: "satˤħ"
+    phonetic: "[sɑtˤħ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B7%D8%AD" }
+    bases: "self"
+    examples:
+      - { target: "هذا سطح.", reading: "hādhā saṭḥ.", ipa: "haːðaː satˤħ", bases: [{ word: "هذا", ref: "ar-1107" }, { word: "سطح", base: "سطح", reading: "saṭḥ" }] }
+      - { target: "أنا في السطح.", reading: "anā fī as-saṭḥ.", ipa: "ʔanaː fiː ʔassatˤħ", bases: [{ word: "أنا", ref: "ar-0003" }, { word: "في", ref: "ar-2002" }, { word: "السطح", base: "سطح", reading: "saṭḥ" }] }
+  - id: "ar-3217"
+    target: "ستارة"
+    reading: "sitāra"
+    ipa: "sitaːra"
+    phonetic: "[sitʰaːra]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A7%D8%B1%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين الستارة؟", reading: "ayna as-sitāra?", ipa: "ʔajna ʔassitaːra", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الستارة", base: "ستارة", reading: "sitāra" }] }
+      - { target: "هذه ستارة.", reading: "hādhihi sitāra.", ipa: "haːðihi sitaːra", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "ستارة", base: "ستارة", reading: "sitāra" }] }
+  - id: "ar-3218"
+    target: "وسادة"
+    reading: "wisāda"
+    ipa: "wisaːda"
+    phonetic: "[wisaːda]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B3%D8%A7%D8%AF%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "هذه وسادة.", reading: "hādhihi wisāda.", ipa: "haːðihi wisaːda", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "وسادة", base: "وسادة", reading: "wisāda" }] }
+      - { target: "أين الوسادة؟", reading: "ayna al-wisāda?", ipa: "ʔajna ʔalwisaːda", bases: [{ word: "أين", ref: "ar-1008" }, { word: "الوسادة", base: "وسادة", reading: "wisāda" }] }
+  - id: "ar-3219"
+    target: "بطانية"
+    reading: "baṭṭāniyya"
+    ipa: "batˤtˤaːnijja"
+    phonetic: "[bɑtˤːɑːnijːa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B7%D8%A7%D9%86%D9%8A%D8%A9" }
+    bases: "self"
+    examples:
+      - { target: "أين البطانية؟", reading: "ayna al-baṭṭāniyya?", ipa: "ʔajna ʔalbatˤtˤaːnijja", bases: [{ word: "أين", ref: "ar-1008" }, { word: "البطانية", base: "بطانية", reading: "baṭṭāniyya" }] }
+      - { target: "هذه بطانية.", reading: "hādhihi baṭṭāniyya.", ipa: "haːðihi batˤtˤaːnijja", bases: [{ word: "هذه", ref: "ar-1108" }, { word: "بطانية", base: "بطانية", reading: "baṭṭāniyya" }] }
