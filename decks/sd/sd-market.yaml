@@ -1,0 +1,51 @@
+schema: 1
+id: "sd-market"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-3064"
+    target: "دڪان"
+    reading: "dukānu"
+    ipa: "d̪ʊkɑːnʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي دڪان آهي"
+        reading: "hī dukānu āhe"
+        ipa: "hiː d̪ʊkɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3065"
+    target: "هٽ"
+    reading: "haṭu"
+    ipa: "həʈʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي هٽ آهي"
+        reading: "hī haṭu āhe"
+        ipa: "hiː həʈʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3066"
+    target: "هٽي"
+    reading: "haṭī"
+    ipa: "həʈiː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي هٽي آهي"
+        reading: "hī haṭī āhe"
+        ipa: "hiː həʈiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }

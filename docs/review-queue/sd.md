@@ -529,3 +529,12 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | groceries | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | groceries | gender | 5 nouns: 1 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 4 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | groceries | count | planned at 17 words in decks/sd/sd-path.yaml; 5 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | market | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 136, gloss 'market' | deck builder, wave 2c | 2026-12-06 |
+| skipped | market | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1086, gloss 'auction' | deck builder, wave 2c | 2026-12-06 |
+| sd-3064 | market | example | derived sentence هي دڪان آهي (hī dukānu āhe), 'This is a shop, store': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3065 | market | example | derived sentence هي هٽ آهي (hī haṭu āhe), 'This is a shop': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3066 | market | example | derived sentence هي هٽي آهي (hī haṭī āhe), 'This is a small shop': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | market | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | market | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | market | gender | 3 nouns: 0 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 3 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | market | count | planned at 8 words in decks/sd/sd-path.yaml; 3 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
