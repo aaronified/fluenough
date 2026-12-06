@@ -1,0 +1,611 @@
+# Kashmiri grammar unit gender-agreement. Describing words and nouns in the four forms masculine or feminine, one or more than one. Sources: the dictionary pack (Wiktionary via kaikki.org), whose entries for کٲشُر, اۆر, پرٛون, تۆت, بۆڈ and نۆو give the nominative of each of the four forms, and give the feminine (and for some nouns the plural) of the other words; and the English Wikipedia page 'Kashmiri language' (Adjectives: وۄزُل, red, in the four nominative forms, after Wade 1888 and Koul and Wali 2006; Nouns, Gender: the feminine of ہۆکھ, گَگُر, خَر, دُکاندار and the man and woman pair). Every cell is a form a source gives; an empty cell (null) is a gap: the pack has no plural for most of these words. The woman's word زَنانہٕ is Wikipedia's; the course card for woman is زَنان, which is also accepted. ہوٗن (dog) is left out: the pack gives ہوٗنؠ as its plural while Wikipedia gives ہوٗنؠ as the feminine, bitch. The pack's feminine of کرٛوٗٹھ has a stray mark and is left out. Readings and IPA come from tools/transcribe.py ks. Not checked by a Kashmiri speaker.
+schema: 1
+id: "ks-grammar-gender-agreement"
+part: "core"
+kind: "grammar"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  entries:
+    - lemma: "کٲشُر"
+      key: "kashur"
+      reading: "kạ̄śur"
+      ipa: "kəːʃur"
+      forms:
+        "m-sg": "کٲشُر"
+        "f-sg": "کٲشِر"
+        "m-pl": "کٲشِرؠ"
+        "f-pl": "کٲشِرِ"
+      readings:
+        "m-sg": "kạ̄śur"
+        "f-sg": "kạ̄śir"
+        "m-pl": "kạ̄śir'"
+        "f-pl": "kạ̄śiri"
+      ipas:
+        "m-sg": "kəːʃur"
+        "f-sg": "kəːʃir"
+        "m-pl": "kəːʃirʲ"
+        "f-pl": "kəːʃiri"
+    - lemma: "اۆر"
+      key: "or"
+      reading: "or"
+      ipa: "or"
+      forms:
+        "m-sg": "اۆر"
+        "f-sg": "أر"
+        "m-pl": "أرؠ"
+        "f-pl": "اَرِ"
+      readings:
+        "m-sg": "or"
+        "f-sg": "ạr"
+        "m-pl": "ạr'"
+        "f-pl": "ari"
+      ipas:
+        "m-sg": "or"
+        "f-sg": "ər"
+        "m-pl": "ərʲ"
+        "f-pl": "ari"
+    - lemma: "پرٛون"
+      key: "pron"
+      reading: "prōn"
+      ipa: "proːn"
+      forms:
+        "m-sg": "پرٛون"
+        "f-sg": "پرٛٲنؠ"
+        "m-pl": "پرٛٲنؠ"
+        "f-pl": "پرٛانہِ"
+      readings:
+        "m-sg": "prōn"
+        "f-sg": "prạ̄n'"
+        "m-pl": "prạ̄n'"
+        "f-pl": "prāni"
+      ipas:
+        "m-sg": "proːn"
+        "f-sg": "prəːnʲ"
+        "m-pl": "prəːnʲ"
+        "f-pl": "praːni"
+    - lemma: "تۆت"
+      key: "tot"
+      reading: "tot"
+      ipa: "t̪ot̪"
+      forms:
+        "m-sg": "تۆت"
+        "f-sg": "تٔژ"
+        "m-pl": "تٔتؠ"
+        "f-pl": "تَژٕ"
+      readings:
+        "m-sg": "tot"
+        "f-sg": "tạċ"
+        "m-pl": "tạt'"
+        "f-pl": "taċụ"
+      ipas:
+        "m-sg": "t̪ot̪"
+        "f-sg": "t̪ət͡s"
+        "m-pl": "t̪ət̪ʲ"
+        "f-pl": "t̪at͡sɨ"
+    - lemma: "بۆڈ"
+      key: "bod"
+      reading: "boḍ"
+      ipa: "boɖ"
+      forms:
+        "m-sg": "بۆڈ"
+        "f-sg": "بٔڈ"
+        "m-pl": "بٔڈؠ"
+        "f-pl": "بَجِ"
+      readings:
+        "m-sg": "boḍ"
+        "f-sg": "bạḍ"
+        "m-pl": "bạḍ'"
+        "f-pl": "baji"
+      ipas:
+        "m-sg": "boɖ"
+        "f-sg": "bəɖ"
+        "m-pl": "bəɖʲ"
+        "f-pl": "bad͡ʒi"
+    - lemma: "نۆو"
+      key: "nov"
+      reading: "nov"
+      ipa: "noʋ"
+      forms:
+        "m-sg": "نۆو"
+        "f-sg": "نٔو"
+        "m-pl": "نٔوؠ"
+        "f-pl": "نَوِ"
+      readings:
+        "m-sg": "nov"
+        "f-sg": "nạv"
+        "m-pl": "nạv'"
+        "f-pl": "navi"
+      ipas:
+        "m-sg": "noʋ"
+        "f-sg": "nəʋ"
+        "m-pl": "nəʋʲ"
+        "f-pl": "naʋi"
+    - lemma: "وۄزُل"
+      key: "vozul"
+      reading: "vọzul"
+      ipa: "ʋɔzul"
+      forms:
+        "m-sg": "وۄزُل"
+        "f-sg": "وۄزٕج"
+        "m-pl": "وۄزٕلؠ"
+        "f-pl": "وۄزجہِ"
+      readings:
+        "m-sg": "vọzul"
+        "f-sg": "vọzụj"
+        "m-pl": "vọzụl'"
+        "f-pl": "vọzji"
+      ipas:
+        "m-sg": "ʋɔzul"
+        "f-sg": "ʋɔzɨd͡ʒ"
+        "m-pl": "ʋɔzɨlʲ"
+        "f-pl": "ʋɔzd͡ʒi"
+    - lemma: "اۆژھ"
+      key: "och"
+      reading: "oċh"
+      ipa: "ot͡sʰ"
+      forms:
+        "m-sg": "اۆژھ"
+        "f-sg": "أژھ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "oċh"
+        "f-sg": "ạċh"
+      ipas:
+        "m-sg": "ot͡sʰ"
+        "f-sg": "ət͡sʰ"
+    - lemma: "اَپُز"
+      key: "apuz"
+      reading: "apuz"
+      ipa: "apuz"
+      forms:
+        "m-sg": "اَپُز"
+        "f-sg": "اَپٕز"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "apuz"
+        "f-sg": "apụz"
+      ipas:
+        "m-sg": "apuz"
+        "f-sg": "apɨz"
+    - lemma: "پۆز"
+      key: "poz"
+      reading: "poz"
+      ipa: "poz"
+      forms:
+        "m-sg": "پۆز"
+        "f-sg": "پٔز"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "poz"
+        "f-sg": "pạz"
+      ipas:
+        "m-sg": "poz"
+        "f-sg": "pəz"
+    - lemma: "اۆدُر"
+      key: "odur"
+      reading: "odur"
+      ipa: "od̪ur"
+      forms:
+        "m-sg": "اۆدُر"
+        "f-sg": "أدٕر"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "odur"
+        "f-sg": "ạdụr"
+      ipas:
+        "m-sg": "od̪ur"
+        "f-sg": "əd̪ɨr"
+    - lemma: "پۆپ"
+      key: "pop"
+      reading: "pop"
+      ipa: "pop"
+      forms:
+        "m-sg": "پۆپ"
+        "f-sg": "پٔپ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "pop"
+        "f-sg": "pạp"
+      ipas:
+        "m-sg": "pop"
+        "f-sg": "pəp"
+    - lemma: "درٛۆٹ"
+      key: "drot"
+      reading: "droṭ"
+      ipa: "d̪roʈ"
+      forms:
+        "m-sg": "درٛۆٹ"
+        "f-sg": "درٛٔٹ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "droṭ"
+        "f-sg": "drạṭ"
+      ipas:
+        "m-sg": "d̪roʈ"
+        "f-sg": "d̪rəʈ"
+    - lemma: "زۆر"
+      key: "zor"
+      reading: "zor"
+      ipa: "zor"
+      forms:
+        "m-sg": "زۆر"
+        "f-sg": "زٔر"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "zor"
+        "f-sg": "zạr"
+      ipas:
+        "m-sg": "zor"
+        "f-sg": "zər"
+    - lemma: "مۆت"
+      key: "mot"
+      reading: "mot"
+      ipa: "mot̪"
+      forms:
+        "m-sg": "مۆت"
+        "f-sg": "مٔژ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "mot"
+        "f-sg": "mạċ"
+      ipas:
+        "m-sg": "mot̪"
+        "f-sg": "mət͡s"
+    - lemma: "لۆت"
+      key: "lot"
+      reading: "lot"
+      ipa: "lot̪"
+      forms:
+        "m-sg": "لۆت"
+        "f-sg": "لۆژ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "lot"
+        "f-sg": "loċ"
+      ipas:
+        "m-sg": "lot̪"
+        "f-sg": "lot͡s"
+    - lemma: "ہۆکھ"
+      key: "hokh"
+      reading: "hokh"
+      ipa: "hokʰ"
+      forms:
+        "m-sg": "ہۆکھ"
+        "f-sg": "ہۆچھ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "hokh"
+        "f-sg": "hoch"
+      ipas:
+        "m-sg": "hokʰ"
+        "f-sg": "hot͡ʃʰ"
+    - lemma: "سرٛۆگ"
+      key: "srog"
+      reading: "srog"
+      ipa: "sroɡ"
+      forms:
+        "m-sg": "سرٛۆگ"
+        "f-sg": "سرٛۆج"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "srog"
+        "f-sg": "sroj"
+      ipas:
+        "m-sg": "sroɡ"
+        "f-sg": "srod͡ʒ"
+    - lemma: "درٛۆگ"
+      key: "drog"
+      reading: "drog"
+      ipa: "d̪roɡ"
+      forms:
+        "m-sg": "درٛۆگ"
+        "f-sg": "درٛۆج"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "drog"
+        "f-sg": "droj"
+      ipas:
+        "m-sg": "d̪roɡ"
+        "f-sg": "d̪rod͡ʒ"
+    - lemma: "اۆڈ"
+      key: "od"
+      reading: "oḍ"
+      ipa: "oɖ"
+      forms:
+        "m-sg": "اۆڈ"
+        "f-sg": "أڈ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "oḍ"
+        "f-sg": "ạḍ"
+      ipas:
+        "m-sg": "oɖ"
+        "f-sg": "əɖ"
+    - lemma: "برٛور"
+      key: "bror"
+      reading: "brōr"
+      ipa: "broːr"
+      forms:
+        "m-sg": "برٛور"
+        "f-sg": "برٛٲر"
+        "m-pl": "برٛٲرؠ"
+        "f-pl": "برٛارِ"
+      readings:
+        "m-sg": "brōr"
+        "f-sg": "brạ̄r"
+        "m-pl": "brạ̄r'"
+        "f-pl": "brāri"
+      ipas:
+        "m-sg": "broːr"
+        "f-sg": "brəːr"
+        "m-pl": "brəːrʲ"
+        "f-pl": "braːri"
+    - lemma: "بَطُخ"
+      key: "batukh"
+      reading: "batuk͟h"
+      ipa: "bat̪ux"
+      forms:
+        "m-sg": "بَطُخ"
+        "f-sg": "بَطٕچ"
+        "m-pl": "بَطَخ"
+        "f-pl": "بَطچہِ"
+      readings:
+        "m-sg": "batuk͟h"
+        "f-sg": "batục"
+        "m-pl": "batak͟h"
+        "f-pl": "batci"
+      ipas:
+        "m-sg": "bat̪ux"
+        "f-sg": "bat̪ɨt͡ʃ"
+        "m-pl": "bat̪ax"
+        "f-pl": "bat̪t͡ʃi"
+    - lemma: "ہاپُتھ"
+      key: "haputh"
+      reading: "hāputh"
+      ipa: "haːput̪ʰ"
+      forms:
+        "m-sg": "ہاپُتھ"
+        "f-sg": "ہاپٕژ"
+        "m-pl": "ہاپَتھ"
+        "f-pl": "ہاپژٕ"
+      readings:
+        "m-sg": "hāputh"
+        "f-sg": "hāpụċ"
+        "m-pl": "hāpath"
+        "f-pl": "hāpċụ"
+      ipas:
+        "m-sg": "haːput̪ʰ"
+        "f-sg": "haːpɨt͡s"
+        "m-pl": "haːpat̪ʰ"
+        "f-pl": "haːpt͡sɨ"
+    - lemma: "کَٹھ"
+      key: "kath"
+      reading: "kaṭh"
+      ipa: "kaʈʰ"
+      forms:
+        "m-sg": "کَٹھ"
+        "f-sg": "گٔب"
+        "m-pl": "کَٹھ"
+        "f-pl": "گَبہِ"
+      readings:
+        "m-sg": "kaṭh"
+        "f-sg": "gạb"
+        "m-pl": "kaṭh"
+        "f-pl": "gabi"
+      ipas:
+        "m-sg": "kaʈʰ"
+        "f-sg": "ɡəb"
+        "m-pl": "kaʈʰ"
+        "f-pl": "ɡabi"
+    - lemma: "کۄکُر"
+      key: "kokur"
+      reading: "kọkur"
+      ipa: "kɔkur"
+      forms:
+        "m-sg": "کۄکُر"
+        "f-sg": "کۄکٕر"
+        "m-pl": "کۄکَر"
+        "f-pl": null
+      readings:
+        "m-sg": "kọkur"
+        "f-sg": "kọkụr"
+        "m-pl": "kọkar"
+      ipas:
+        "m-sg": "kɔkur"
+        "f-sg": "kɔkɨr"
+        "m-pl": "kɔkar"
+    - lemma: "خَر"
+      key: "khar"
+      reading: "k͟har"
+      ipa: "xar"
+      forms:
+        "m-sg": "خَر"
+        "f-sg": "خٔرِنؠ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "k͟har"
+        "f-sg": "k͟hạrin'"
+      ipas:
+        "m-sg": "xar"
+        "f-sg": "xərinʲ"
+    - lemma: "گَگُر"
+      key: "gagur"
+      reading: "gagur"
+      ipa: "ɡaɡur"
+      forms:
+        "m-sg": "گَگُر"
+        "f-sg": "گَگٕر"
+        "m-pl": "گَگَر"
+        "f-pl": null
+      readings:
+        "m-sg": "gagur"
+        "f-sg": "gagụr"
+        "m-pl": "gagar"
+      ipas:
+        "m-sg": "ɡaɡur"
+        "f-sg": "ɡaɡɨr"
+        "m-pl": "ɡaɡar"
+    - lemma: "مول"
+      key: "mol"
+      reading: "mōl"
+      ipa: "moːl"
+      forms:
+        "m-sg": "مول"
+        "f-sg": "مٲج"
+        "m-pl": "مٲلؠ"
+        "f-pl": "ماجہِ"
+      readings:
+        "m-sg": "mōl"
+        "f-sg": "mạ̄j"
+        "m-pl": "mạ̄l'"
+        "f-pl": "māji"
+      ipas:
+        "m-sg": "moːl"
+        "f-sg": "məːd͡ʒ"
+        "m-pl": "məːlʲ"
+        "f-pl": "maːd͡ʒi"
+    - lemma: "بوے"
+      key: "boy"
+      reading: "bōy"
+      ipa: "boːj"
+      forms:
+        "m-sg": "بوے"
+        "f-sg": "بیٚنہِ"
+        "m-pl": "بٲے"
+        "f-pl": "بیٚنہِ"
+      readings:
+        "m-sg": "bōy"
+        "f-sg": "beni"
+        "m-pl": "bạ̄y"
+        "f-pl": "beni"
+      ipas:
+        "m-sg": "boːj"
+        "f-sg": "beni"
+        "m-pl": "bəːj"
+        "f-pl": "beni"
+    - lemma: "پۆتھٕر"
+      key: "pothur"
+      reading: "pothụr"
+      ipa: "pot̪ʰɨr"
+      forms:
+        "m-sg": "پۆتھٕر"
+        "f-sg": "کوٗر"
+        "m-pl": null
+        "f-pl": "کورِ"
+      readings:
+        "m-sg": "pothụr"
+        "f-sg": "kūr"
+        "f-pl": "kōri"
+      ipas:
+        "m-sg": "pot̪ʰɨr"
+        "f-sg": "kuːr"
+        "f-pl": "koːri"
+    - lemma: "مرٕد"
+      key: "mrud"
+      reading: "mrụd"
+      ipa: "mrɨd̪"
+      forms:
+        "m-sg": "مرٕد"
+        "f-sg": ["زَنانہٕ", "زَنان"]
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "mrụd"
+        "f-sg": ["zanānụ", "zanān"]
+      ipas:
+        "m-sg": "mrɨd̪"
+        "f-sg": "zanaːnɨ"
+    - lemma: "دُکاندار"
+      key: "dukandar"
+      reading: "dukāndār"
+      ipa: "d̪ukaːnd̪aːr"
+      forms:
+        "m-sg": "دُکاندار"
+        "f-sg": "دُکانداریٚنؠ"
+        "m-pl": null
+        "f-pl": null
+      readings:
+        "m-sg": "dukāndār"
+        "f-sg": "dukāndāren'"
+      ipas:
+        "m-sg": "d̪ukaːnd̪aːr"
+        "f-sg": "d̪ukaːnd̪aːrenʲ"
+    - lemma: "کُل"
+      key: "kul"
+      reading: "kul"
+      ipa: "kul"
+      forms:
+        "m-sg": "کُل"
+        "f-sg": null
+        "m-pl": "کُلؠ"
+        "f-pl": null
+      readings:
+        "m-sg": "kul"
+        "m-pl": "kul'"
+      ipas:
+        "m-sg": "kul"
+        "m-pl": "kulʲ"
+    - lemma: "گاو"
+      key: "gav"
+      reading: "gāv"
+      ipa: "ɡaːʋ"
+      forms:
+        "m-sg": null
+        "f-sg": "گاو"
+        "m-pl": null
+        "f-pl": "گٲو"
+      readings:
+        "f-sg": "gāv"
+        "f-pl": "gạ̄v"
+      ipas:
+        "f-sg": "ɡaːʋ"
+        "f-pl": "ɡəːʋ"
+    - lemma: "کِتاب"
+      key: "kitab"
+      reading: "kitāb"
+      ipa: "kit̪aːb"
+      forms:
+        "m-sg": null
+        "f-sg": "کِتاب"
+        "m-pl": null
+        "f-pl": "کِتابہٕ"
+      readings:
+        "f-sg": "kitāb"
+        "f-pl": "kitābụ"
+      ipas:
+        "f-sg": "kit̪aːb"
+        "f-pl": "kit̪aːbɨ"
+    - lemma: "ژۆٹ"
+      key: "cot"
+      reading: "ċoṭ"
+      ipa: "t͡soʈ"
+      forms:
+        "m-sg": null
+        "f-sg": "ژۆٹ"
+        "m-pl": null
+        "f-pl": "ژۄچہِ"
+      readings:
+        "f-sg": "ċoṭ"
+        "f-pl": "ċọci"
+      ipas:
+        "f-sg": "t͡soʈ"
+        "f-pl": "t͡sɔt͡ʃi"

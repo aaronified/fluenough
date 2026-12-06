@@ -1,0 +1,176 @@
+schema: 1
+id: "ks-en-grammar-be-verb-sentences"
+kind: "layer"
+core: "ks-grammar-be-verb-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences with the present of the Kashmiri verb 'to be', for a man and for a woman. Three are example sentences from the dictionary pack (Wiktionary); the rest were written by the deck builder from course words. Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ks-4000":
+    native: "I am Kashmiri (a man speaking)."
+    notes:
+      "n1": "چھُس (chus) goes with بہٕ (bụ), 'I', when a man speaks. The describing word کٲشُر (kạ̄śur) stays masculine. The verb is second, after the subject."
+    bases:
+      "چھُس": "to be (the present of آسُن (āsun), I, a man speaking)"
+    confusables:
+      "c1": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c2": { why: "چھَس (chas) goes with بہٕ (bụ), 'I', said by a woman, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4001":
+    native: "I am Kashmiri (a woman speaking)."
+    notes:
+      "n1": "A woman uses چھَس (chas) and the feminine کٲشِر (kạ̄śir): the verb and the describing word both change with her gender."
+    bases:
+      "چھَس": "to be (the present of آسُن (āsun), I, a woman speaking)"
+      "کٲشِر": "Kashmiri (feminine, said of a woman)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھَکھ (chakh) goes with ژٕ (ċụ), 'you' to one woman, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4002":
+    native: "You are Kashmiri (said to a man)."
+    notes:
+      "n1": "چھُکھ (chukh) is the form for ژٕ (ċụ), 'you' to one man."
+    bases:
+      "چھُکھ": "to be (the present of آسُن (āsun), you, to one man)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھَکھ (chakh) goes with ژٕ (ċụ), 'you' to one woman, not with the subject of this sentence." }
+      "c3": { why: "چھِو (chiv) goes with 'you' to more than one person, not with the subject of this sentence." }
+  "ks-4003":
+    native: "You are Kashmiri (said to a woman)."
+    notes:
+      "n1": "چھَکھ (chakh) is the form for ژٕ (ċụ), 'you' to one woman, with the feminine کٲشِر (kạ̄śir)."
+    bases:
+      "چھَکھ": "to be (the present of آسُن (āsun), you, to one woman)"
+      "کٲشِر": "Kashmiri (feminine, said of a woman)"
+    confusables:
+      "c1": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c2": { why: "چھَس (chas) goes with بہٕ (bụ), 'I', said by a woman, not with the subject of this sentence." }
+      "c3": { why: "چھِو (chiv) goes with 'you' to more than one person, not with the subject of this sentence." }
+  "ks-4004":
+    native: "He is Kashmiri."
+    notes:
+      "n1": "چھُ (chu) is the form for سُہ (suh), 'he', and for any masculine thing."
+    bases:
+      "چھُ": "to be (the present of آسُن (āsun), he, or a masculine thing)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4005":
+    native: "She is Kashmiri."
+    notes:
+      "n1": "چھےٚ (che) is the form for سۄ (sọ), 'she', and for a feminine thing; کٲشِر (kạ̄śir) is the feminine describing word."
+    bases:
+      "چھےٚ": "to be (the present of آسُن (āsun), she, or a feminine thing)"
+      "کٲشِر": "Kashmiri (feminine, said of a woman)"
+    confusables:
+      "c1": { why: "چھُ (chu) goes with a masculine 'he' or thing, as سُہ (suh), not with the subject of this sentence." }
+      "c2": { why: "چھَس (chas) goes with بہٕ (bụ), 'I', said by a woman, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4006":
+    native: "We are Kashmiri (men, or men and women)."
+    notes:
+      "n1": "چھِ (chi) goes with أسؠ (ạs'), 'we', of men. The describing word takes the plural ending, کٲشِرؠ (kạ̄śir'). For women alone the pack and Wikipedia differ, see the table."
+    bases:
+      "چھِ": "to be (the present of آسُن (āsun), we or they, men)"
+      "کٲشِرؠ": "Kashmiri (masculine, more than one person)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُ (chu) goes with a masculine 'he' or thing, as سُہ (suh), not with the subject of this sentence." }
+      "c3": { why: "چھِو (chiv) goes with 'you' to more than one person, not with the subject of this sentence." }
+  "ks-4007":
+    native: "They are Kashmiri."
+    notes:
+      "n1": "چھِ (chi) is the same word for 'we' and 'they' of men; تِم (tim) shows that it means 'they' here."
+    bases:
+      "چھِ": "to be (the present of آسُن (āsun), we or they, men)"
+      "کٲشِرؠ": "Kashmiri (masculine, more than one person)"
+    confusables:
+      "c1": { why: "چھُ (chu) goes with a masculine 'he' or thing, as سُہ (suh), not with the subject of this sentence." }
+      "c2": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c3": { why: "چھےٚ (che) goes with a feminine 'she' or thing, as سۄ (sọ), not with the subject of this sentence." }
+  "ks-4008":
+    native: "I am well (a man speaking)."
+    notes:
+      "n1": "اۆر (or) is 'healthy, free from disease'; with چھُس (chus) it says how one is. A man uses the masculine اۆر (or)."
+    bases:
+      "چھُس": "to be (the present of آسُن (āsun), I, a man speaking)"
+    confusables:
+      "c1": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c2": { why: "چھَس (chas) goes with بہٕ (bụ), 'I', said by a woman, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4009":
+    native: "I am well (a woman speaking)."
+    notes:
+      "n1": "A woman uses چھَس (chas) and the feminine أر (ạr), from اۆر (or)."
+    bases:
+      "چھَس": "to be (the present of آسُن (āsun), I, a woman speaking)"
+      "أر": "healthy (feminine)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھَکھ (chakh) goes with ژٕ (ċụ), 'you' to one woman, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4010":
+    native: "He is here."
+    notes:
+      "n1": "یور (yōr) is 'here', towards the speaker. The same verb says where someone is."
+    bases:
+      "چھُ": "to be (the present of آسُن (āsun), he, or a masculine thing)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4011":
+    native: "She is here."
+    notes:
+      "n1": "With سۄ (sọ), 'she', the verb is چھےٚ (che); یور (yōr) does not change."
+    bases:
+      "چھےٚ": "to be (the present of آسُن (āsun), she, or a feminine thing)"
+    confusables:
+      "c1": { why: "چھُ (chu) goes with a masculine 'he' or thing, as سُہ (suh), not with the subject of this sentence." }
+      "c2": { why: "چھَس (chas) goes with بہٕ (bụ), 'I', said by a woman, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4012":
+    native: "We are here (men, or men and women)."
+    notes:
+      "n1": "چھِ (chi) goes with أسؠ (ạs'), 'we'; یور (yōr) stays the same for any number."
+    bases:
+      "چھِ": "to be (the present of آسُن (āsun), we or they, men)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُ (chu) goes with a masculine 'he' or thing, as سُہ (suh), not with the subject of this sentence." }
+      "c3": { why: "چھِو (chiv) goes with 'you' to more than one person, not with the subject of this sentence." }
+  "ks-4013":
+    native: "Who is he?"
+    notes:
+      "n1": "کُس (kus) is 'who' and stands before the verb. This sentence is an example in the dictionary pack (Wiktionary)."
+    bases:
+      "چھُ": "to be (the present of آسُن (āsun), he, or a masculine thing)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }
+  "ks-4014":
+    native: "Who are you?"
+    notes:
+      "n1": "The verb چھُکھ (chukh) goes with ژٕ (ċụ), 'you', even after the question word کُس (kus). This sentence is in the dictionary pack (Wiktionary)."
+    bases:
+      "چھُکھ": "to be (the present of آسُن (āsun), you, to one man)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُ (chu) goes with a masculine 'he' or thing, as سُہ (suh), not with the subject of this sentence." }
+      "c3": { why: "چھِو (chiv) goes with 'you' to more than one person, not with the subject of this sentence." }
+  "ks-4015":
+    native: "The water is cold."
+    notes:
+      "n1": "آب (āb) is 'water' and تُرُن (turun) is 'cold'; the verb چھُ (chu) comes between them. This sentence is in the dictionary pack (Wiktionary)."
+    bases:
+      "چھُ": "to be (the present of آسُن (āsun), he, or a masculine thing)"
+    confusables:
+      "c1": { why: "چھُس (chus) goes with بہٕ (bụ), 'I', said by a man, not with the subject of this sentence." }
+      "c2": { why: "چھُکھ (chukh) goes with ژٕ (ċụ), 'you' to one man, not with the subject of this sentence." }
+      "c3": { why: "چھِ (chi) goes with 'we' or 'they' of men, as أسؠ (ạs') or تِم (tim), not with the subject of this sentence." }

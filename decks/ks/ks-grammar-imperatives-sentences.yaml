@@ -1,0 +1,205 @@
+# Kashmiri grammar unit imperatives, sentences. Short commands with the forms of ks-grammar-imperatives and a course noun as the object. Each sentence is derived by the builder from those forms and course words, with the object before the command as in the dictionary pack's sentences دَروازٕ کَرتہٕ بَنٛد and یِہ کَڈ سورُے کُٹھِ مَنٛزٕ, and is not taken from a source. Readings and IPA come from tools/transcribe.py ks.
+schema: 1
+id: "ks-grammar-imperatives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ks-4056"
+    target: "آب اَن"
+    reading: "āb an"
+    ipa: "aːb an"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آب", ref: "ks-0017" }
+      - { word: "اَن", base: "اَنُن", reading: "anun" }
+    confusables:
+      - { id: "c1", word: "اَنُن", reading: "anun", kind: "word" }
+      - { id: "c2", word: "اَنان", reading: "anān", kind: "word" }
+      - { id: "c3", word: "أنِو", reading: "ạniv", kind: "word" }
+  - id: "ks-4057"
+    target: "آب أنِو"
+    reading: "āb ạniv"
+    ipa: "aːb əniʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آب", ref: "ks-0017" }
+      - { word: "أنِو", base: "اَنُن", reading: "anun" }
+    confusables:
+      - { id: "c1", word: "اَنُن", reading: "anun", kind: "word" }
+      - { id: "c2", word: "اَنان", reading: "anān", kind: "word" }
+      - { id: "c3", word: "اَن", reading: "an", kind: "word" }
+  - id: "ks-4058"
+    target: "کِتاب اَنتہٕ"
+    reading: "kitāb antụ"
+    ipa: "kit̪aːb ant̪ɨ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتاب", ref: "ks-3073" }
+      - { word: "اَنتہٕ", base: "اَنُن", reading: "anun" }
+    confusables:
+      - { id: "c1", word: "اَنُن", reading: "anun", kind: "word" }
+      - { id: "c2", word: "اَنان", reading: "anān", kind: "word" }
+  - id: "ks-4059"
+    target: "کِتاب أنؠ تَو"
+    reading: "kitāb ạn' tav"
+    ipa: "kit̪aːb ənʲ t̪aʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتاب", ref: "ks-3073" }
+      - { word: "أنؠ", base: "اَنُن", reading: "anun" }
+      - { word: "تَو", base: "تَو", reading: "tav" }
+    confusables:
+      - { id: "c1", word: "اَنُن", reading: "anun", kind: "word" }
+      - { id: "c2", word: "اَنان", reading: "anān", kind: "word" }
+  - id: "ks-4060"
+    target: "کٲم کَر"
+    reading: "kạ̄m kar"
+    ipa: "kəːm kar"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کٲم", ref: "ks-2124" }
+      - { word: "کَر", base: "کَرُن", reading: "karun" }
+    confusables:
+      - { id: "c1", word: "کَرُن", reading: "karun", kind: "word" }
+      - { id: "c2", word: "کَران", reading: "karān", kind: "word" }
+      - { id: "c3", word: "کٔرِو", reading: "kạriv", kind: "word" }
+  - id: "ks-4061"
+    target: "کٲم کٔرِو"
+    reading: "kạ̄m kạriv"
+    ipa: "kəːm kəriʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کٲم", ref: "ks-2124" }
+      - { word: "کٔرِو", base: "کَرُن", reading: "karun" }
+    confusables:
+      - { id: "c1", word: "کَرُن", reading: "karun", kind: "word" }
+      - { id: "c2", word: "کَران", reading: "karān", kind: "word" }
+      - { id: "c3", word: "کَر", reading: "kar", kind: "word" }
+  - id: "ks-4062"
+    target: "کٲم کَرتہٕ"
+    reading: "kạ̄m kartụ"
+    ipa: "kəːm kart̪ɨ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کٲم", ref: "ks-2124" }
+      - { word: "کَرتہٕ", base: "کَرُن", reading: "karun" }
+    confusables:
+      - { id: "c1", word: "کَرُن", reading: "karun", kind: "word" }
+      - { id: "c2", word: "کَران", reading: "karān", kind: "word" }
+  - id: "ks-4063"
+    target: "بَتہٕ رَن"
+    reading: "batụ ran"
+    ipa: "bat̪ɨ ran"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "بَتہٕ", ref: "ks-2144" }
+      - { word: "رَن", base: "رَنُن", reading: "ranun" }
+    confusables:
+      - { id: "c1", word: "رَنُن", reading: "ranun", kind: "word" }
+      - { id: "c2", word: "رَنان", reading: "ranān", kind: "word" }
+      - { id: "c3", word: "رٔنِو", reading: "rạniv", kind: "word" }
+  - id: "ks-4064"
+    target: "کِتاب ہاو"
+    reading: "kitāb hāv"
+    ipa: "kit̪aːb haːʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتاب", ref: "ks-3073" }
+      - { word: "ہاو", base: "ہاوُن", reading: "hāvun" }
+    confusables:
+      - { id: "c1", word: "ہاوُن", reading: "hāvun", kind: "word" }
+      - { id: "c2", word: "ہاوان", reading: "hāvān", kind: "word" }
+      - { id: "c3", word: "ہٲوِو", reading: "hạ̄viv", kind: "word" }
+  - id: "ks-4065"
+    target: "کِتاب ہٲوِو"
+    reading: "kitāb hạ̄viv"
+    ipa: "kit̪aːb həːʋiʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتاب", ref: "ks-3073" }
+      - { word: "ہٲوِو", base: "ہاوُن", reading: "hāvun" }
+    confusables:
+      - { id: "c1", word: "ہاوُن", reading: "hāvun", kind: "word" }
+      - { id: "c2", word: "ہاوان", reading: "hāvān", kind: "word" }
+      - { id: "c3", word: "ہاو", reading: "hāv", kind: "word" }
+  - id: "ks-4066"
+    target: "کِتاب تُل"
+    reading: "kitāb tul"
+    ipa: "kit̪aːb t̪ul"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کِتاب", ref: "ks-3073" }
+      - { word: "تُل", base: "تُلُن", reading: "tulun" }
+    confusables:
+      - { id: "c1", word: "تُلُن", reading: "tulun", kind: "word" }
+      - { id: "c2", word: "تُلان", reading: "tulān", kind: "word" }
+      - { id: "c3", word: "تُلِو", reading: "tuliv", kind: "word" }
+  - id: "ks-4067"
+    target: "ڈَبہٕ کَڈ"
+    reading: "ḍabụ kaḍ"
+    ipa: "ɖabɨ kaɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڈَبہٕ", ref: "ks-3078" }
+      - { word: "کَڈ", base: "کَڈُن", reading: "kaḍun" }
+    confusables:
+      - { id: "c1", word: "کَڈُن", reading: "kaḍun", kind: "word" }
+      - { id: "c2", word: "کَڈان", reading: "kaḍān", kind: "word" }
+      - { id: "c3", word: "کٔڈِو", reading: "kạḍiv", kind: "word" }
+  - id: "ks-4068"
+    target: "ڈَبہٕ کٔڈِو"
+    reading: "ḍabụ kạḍiv"
+    ipa: "ɖabɨ kəɖiʋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڈَبہٕ", ref: "ks-3078" }
+      - { word: "کٔڈِو", base: "کَڈُن", reading: "kaḍun" }
+    confusables:
+      - { id: "c1", word: "کَڈُن", reading: "kaḍun", kind: "word" }
+      - { id: "c2", word: "کَڈان", reading: "kaḍān", kind: "word" }
+      - { id: "c3", word: "کَڈ", reading: "kaḍ", kind: "word" }
+  - id: "ks-4069"
+    target: "ڈَبہٕ بَر"
+    reading: "ḍabụ bar"
+    ipa: "ɖabɨ bar"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڈَبہٕ", ref: "ks-3078" }
+      - { word: "بَر", base: "بَرُن", reading: "barun" }
+    confusables:
+      - { id: "c1", word: "بَرُن", reading: "barun", kind: "word" }
+      - { id: "c2", word: "بَران", reading: "barān", kind: "word" }
+      - { id: "c3", word: "بٔرِو", reading: "bạriv", kind: "word" }

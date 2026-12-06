@@ -1,0 +1,155 @@
+# Kashmiri grammar unit postpositions, sentences. Short sentences with the postpositions in and with. The pairs گامَس مَنٛز, مٲدانَس مَنٛز and مےٚ سٟتؠ are the pairs of the dictionary pack's Wiktionary sentences (the pack sentence about children in the park also has untaught words); each sentence here is derived by the builder from those pairs, course words and the forms of ks-grammar-be-verb, and is not taken from a source. Readings and IPA come from tools/transcribe.py ks.
+schema: 1
+id: "ks-grammar-postpositions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ks-4016"
+    target: "سُہ چھُ گامَس مَنٛز"
+    reading: "suh chu gāmas mam̐z"
+    ipa: "suh t͡ʃʰu ɡaːmas mãz"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سُہ", ref: "ks-1050" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "گامَس", base: "گام", reading: "gām" }
+      - { word: "مَنٛز", ref: "ks-2062" }
+    confusables:
+      - { id: "c1", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c2", word: "سٟتؠ", reading: "sụ̄t'", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4017"
+    target: "بہٕ چھُس گامَس مَنٛز"
+    reading: "bụ chus gāmas mam̐z"
+    ipa: "bɨ t͡ʃʰus ɡaːmas mãz"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "بہٕ", ref: "ks-0001" }
+      - { word: "چھُس", base: "آسُن", reading: "āsun" }
+      - { word: "گامَس", base: "گام", reading: "gām" }
+      - { word: "مَنٛز", ref: "ks-2062" }
+    confusables:
+      - { id: "c1", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c2", word: "سٟتؠ", reading: "sụ̄t'", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4018"
+    target: "سۄ چھےٚ گامَس مَنٛز"
+    reading: "sọ che gāmas mam̐z"
+    ipa: "sɔ t͡ʃʰe ɡaːmas mãz"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سۄ", ref: "ks-1051" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "گامَس", base: "گام", reading: "gām" }
+      - { word: "مَنٛز", ref: "ks-2062" }
+    confusables:
+      - { id: "c1", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c2", word: "سٟتؠ", reading: "sụ̄t'", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4019"
+    target: "سُہ چھُ مٲدانَس مَنٛز"
+    reading: "suh chu mạ̄dānas mam̐z"
+    ipa: "suh t͡ʃʰu məːd̪aːnas mãz"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سُہ", ref: "ks-1050" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "مٲدانَس", base: "مٲدان", reading: "mạ̄dān" }
+      - { word: "مَنٛز", ref: "ks-2062" }
+    confusables:
+      - { id: "c1", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c2", word: "سٟتؠ", reading: "sụ̄t'", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4020"
+    target: "بہٕ چھُس مٲدانَس مَنٛز"
+    reading: "bụ chus mạ̄dānas mam̐z"
+    ipa: "bɨ t͡ʃʰus məːd̪aːnas mãz"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "بہٕ", ref: "ks-0001" }
+      - { word: "چھُس", base: "آسُن", reading: "āsun" }
+      - { word: "مٲدانَس", base: "مٲدان", reading: "mạ̄dān" }
+      - { word: "مَنٛز", ref: "ks-2062" }
+    confusables:
+      - { id: "c1", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c2", word: "سٟتؠ", reading: "sụ̄t'", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4021"
+    target: "بہٕ چھَس مٲدانَس مَنٛز"
+    reading: "bụ chas mạ̄dānas mam̐z"
+    ipa: "bɨ t͡ʃʰas məːd̪aːnas mãz"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "بہٕ", ref: "ks-0001" }
+      - { word: "چھَس", base: "آسُن", reading: "āsun" }
+      - { word: "مٲدانَس", base: "مٲدان", reading: "mạ̄dān" }
+      - { word: "مَنٛز", ref: "ks-2062" }
+    confusables:
+      - { id: "c1", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c2", word: "سٟتؠ", reading: "sụ̄t'", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4022"
+    target: "سُہ چھُ مےٚ سٟتؠ"
+    reading: "suh chu me sụ̄t'"
+    ipa: "suh t͡ʃʰu me sɨːt̪ʲ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سُہ", ref: "ks-1050" }
+      - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - { word: "مےٚ", base: "بہٕ", reading: "bụ" }
+      - { word: "سٟتؠ", ref: "ks-2067" }
+    confusables:
+      - { id: "c1", word: "مَنٛز", reading: "mam̐z", kind: "word" }
+      - { id: "c2", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4023"
+    target: "سۄ چھےٚ مےٚ سٟتؠ"
+    reading: "sọ che me sụ̄t'"
+    ipa: "sɔ t͡ʃʰe me sɨːt̪ʲ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سۄ", ref: "ks-1051" }
+      - { word: "چھےٚ", base: "آسُن", reading: "āsun" }
+      - { word: "مےٚ", base: "بہٕ", reading: "bụ" }
+      - { word: "سٟتؠ", ref: "ks-2067" }
+    confusables:
+      - { id: "c1", word: "مَنٛز", reading: "mam̐z", kind: "word" }
+      - { id: "c2", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
+  - id: "ks-4024"
+    target: "ژٕ چھُکھ مےٚ سٟتؠ"
+    reading: "ċụ chukh me sụ̄t'"
+    ipa: "t͡sɨ t͡ʃʰukʰ me sɨːt̪ʲ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ژٕ", ref: "ks-0002" }
+      - { word: "چھُکھ", base: "آسُن", reading: "āsun" }
+      - { word: "مےٚ", base: "بہٕ", reading: "bụ" }
+      - { word: "سٟتؠ", ref: "ks-2067" }
+    confusables:
+      - { id: "c1", word: "مَنٛز", reading: "mam̐z", kind: "word" }
+      - { id: "c2", word: "مَنٛزٕ", reading: "mam̐zụ", kind: "word" }
+      - { id: "c3", word: "تھِے", reading: "thiy", kind: "word" }
