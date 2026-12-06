@@ -1,0 +1,116 @@
+schema: 1
+id: "kok-questions"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "kok-0153"
+    target: "केन्ना"
+    reading: "kēnnā"
+    ipa: "kenna"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "जेवण केन्ना आसा?"
+        reading: "jēvaṇ kēnnā āsā?"
+        ipa: "d͡ʑeʋɵɳ kenna asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "तो केन्ना घरांत आसा?"
+        reading: "tō kēnnā gharāṁt āsā?"
+        ipa: "t̪o kenna ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0154"
+    target: "खंय"
+    reading: "khaṁy"
+    ipa: "kʰɵ̃j"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "घर खंय आसा?"
+        reading: "ghar khaṁy āsā?"
+        ipa: "ɡʱɵɾ kʰɵ̃j asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "पाणी खंय आसा?"
+        reading: "pāṇī khaṁy āsā?"
+        ipa: "paɳi kʰɵ̃j asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0155"
+    target: "कशें"
+    reading: "kaśēṁ"
+    ipa: "kɵɕẽ"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हें घर कशें आसा?"
+        reading: "hēṁ ghar kaśēṁ āsā?"
+        ipa: "hẽ ɡʱɵɾ kɵɕẽ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "तें घर कशें आसा?"
+        reading: "tēṁ ghar kaśēṁ āsā?"
+        ipa: "t̪ẽ ɡʱɵɾ kɵɕẽ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0156"
+    target: "किद्याक"
+    reading: "kidyāk"
+    ipa: "kid̪jak"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तो घरांत किद्याक आसा?"
+        reading: "tō gharāṁt kidyāk āsā?"
+        ipa: "t̪o ɡʱɵɾãt̪ kid̪jak asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "ती घरांत किद्याक आसा?"
+        reading: "tī gharāṁt kidyāk āsā?"
+        ipa: "t̪i ɡʱɵɾãt̪ kid̪jak asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0157"
+    target: "प्रश्न"
+    reading: "praśna"
+    ipa: "pɾɵɕnɵ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हो प्रश्न बरो आसा।"
+        reading: "hō praśna barō āsā."
+        ipa: "ho pɾɵɕnɵ bɵɾo asa"
+        bases:
+          - { "word": "बरो", "ref": "kok-0131" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "तो प्रश्न व्हड आसा।"
+        reading: "tō praśna vhaḍ āsā."
+        ipa: "t̪o pɾɵɕnɵ ʋʱɵɖ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0158"
+    kind: "set"
+    members: [{ ref: "kok-0137" }, { ref: "kok-0136" }, { ref: "kok-0154" }, { ref: "kok-0153" }, { ref: "kok-0155" }, { ref: "kok-0156" }]

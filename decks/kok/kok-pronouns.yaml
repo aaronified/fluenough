@@ -1,0 +1,162 @@
+schema: 1
+id: "kok-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "kok-0159"
+    target: "हो"
+    reading: "hō"
+    ipa: "ho"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हो भाव आसा।"
+        reading: "hō bhāv āsā."
+        ipa: "ho bʱaʋ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "हो दादलो आसा।"
+        reading: "hō dādlō āsā."
+        ipa: "ho d̪ad̪lo asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0160"
+    target: "ही"
+    reading: "hī"
+    ipa: "hi"
+    pos: "pronoun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ही भयण आसा।"
+        reading: "hī bhayaṇ āsā."
+        ipa: "hi bʱɵjɵɳ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "ही अस्तुरी आसा।"
+        reading: "hī asturī āsā."
+        ipa: "hi ɵst̪uɾi asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0161"
+    target: "हें"
+    reading: "hēṁ"
+    ipa: "hẽ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हें घर आसा।"
+        reading: "hēṁ ghar āsā."
+        ipa: "hẽ ɡʱɵɾ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "हें पाणी आसा।"
+        reading: "hēṁ pāṇī āsā."
+        ipa: "hẽ paɳi asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0162"
+    target: "हे"
+    reading: "hē"
+    ipa: "he"
+    pos: "pronoun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हे घरांत आसात।"
+        reading: "hē gharāṁt āsāt."
+        ipa: "he ɡʱɵɾãt̪ asat̪"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+      - target: "हे बरे आसात।"
+        reading: "hē barē āsāt."
+        ipa: "he bɵɾe asat̪"
+        bases:
+          - { "word": "बरे", "ref": "kok-0131" }
+          - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0163"
+    target: "तें"
+    reading: "tēṁ"
+    ipa: "t̪ẽ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तें घर आसा।"
+        reading: "tēṁ ghar āsā."
+        ipa: "t̪ẽ ɡʱɵɾ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "तें पाणी आसा।"
+        reading: "tēṁ pāṇī āsā."
+        ipa: "t̪ẽ paɳi asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0164"
+    target: "म्हाका"
+    reading: "mhākā"
+    ipa: "mʱaka"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पाणी जाय।"
+        reading: "mhākā pāṇī jāy."
+        ipa: "mʱaka paɳi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "म्हाका च्या जाय।"
+        reading: "mhākā cyā jāy."
+        ipa: "mʱaka t͡ɕja d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+  - id: "kok-0165"
+    target: "सग्ळे"
+    reading: "sagḷē"
+    ipa: "sɵɡɭe"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "सग्ळे घरांत आसात।"
+        reading: "sagḷē gharāṁt āsāt."
+        ipa: "sɵɡɭe ɡʱɵɾãt̪ asat̪"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+      - target: "सग्ळे बरे आसात।"
+        reading: "sagḷē barē āsāt."
+        ipa: "sɵɡɭe bɵɾe asat̪"
+        bases:
+          - { "word": "बरे", "ref": "kok-0131" }
+          - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0166"
+    kind: "set"
+    members: [{ ref: "kok-0103" }, { ref: "kok-0104" }, { ref: "kok-0107" }]
+  - id: "kok-0167"
+    kind: "set"
+    members: [{ ref: "kok-0159" }, { ref: "kok-0160" }, { ref: "kok-0161" }, { ref: "kok-0162" }]
+  - id: "kok-0168"
+    kind: "set"
+    members: [{ ref: "kok-0105" }, { ref: "kok-0106" }, { ref: "kok-0163" }, { ref: "kok-0108" }]
