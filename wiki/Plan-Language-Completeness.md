@@ -151,7 +151,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Bengali | bn | #1166 | first list (to B1) | deck priority 2 of the first list, culture priority 6 of 8 | path of 173 units, 172 built; 261 core files |
 | Hindustani | hi | #1167 | first list (to B1) | deck priority 8 of the first list | path of 120 units, all built; 128 vocab and 34 grammar cores; audit and task plan in [Deck-Work-Queue-HI](Deck-Work-Queue-HI.md) (2026-11-15) |
 | Assamese | as | #1168 | first list (to B1) | deck priority 6 of the first list, culture priority 7 of 8 | path of 173 units, all built; 155 core files and layers; audit and task plan in [Deck-Work-Queue-AS](Deck-Work-Queue-AS.md) (2026-11-15) |
-| Bodo | brx | #1169 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
+| Bodo | brx | #1169 | third list and others (first words only) | no ranked priority | A1 thin build (2026-12-06, a language session; decks-live #1997, [Deck-Work-Queue-BRX](Deck-Work-Queue-BRX.md)): 9 Wiktionary-sourced word units (30 cards) to the A1 mark (`brx-animals`); no engine, scripts or grammar (no source); nothing checked by a speaker; A2, B1 and genre decks out of scope |
 | Dogri | doi | #1170 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Gujarati | gu | #1171 | not on a numbered list; owner's culture-priority language (8th) | culture priority 8 of 8 | path of 117 units, 42 built; 60 core files |
 | Kannada | kn | #1172 | first list (to B1) | deck priority 5 of the first list | path of 115 units, 114 built; 133 core files; audit and task plan in [Deck-Work-Queue-KN](Deck-Work-Queue-KN.md) (2026-11-15) |
