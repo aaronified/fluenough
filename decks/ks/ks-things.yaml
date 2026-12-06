@@ -1,0 +1,522 @@
+# Kashmiri A1 wave 2b (unit things). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# Written 30 of 42 planned words. The pack has no phone, bag, plate, spoon, knife, bottle, bed or mirror. One word per concept: book is کِتاب (also پوٗتھ and پوٗتھؠ), cup is کَپ (also پیالہٕ), wood is لٔکٕر (also ۂٹ). A hat, a shoe and a button are taught in the clothes unit. Skipped: rifle and shield (weapons), a large basket (پٔج), a skewer, chloroform, a large sheet (وَتُن).
+schema: 1
+id: "ks-things"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "things"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-3070"
+    target: "لیٚج"
+    target_scripts: { devanagari: "लॆज" }
+    reading: "lej"
+    ipa: "led͡ʒ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3071"
+    target: "قَلَم"
+    target_scripts: { devanagari: "क़लम" }
+    reading: "qalam"
+    ipa: "qalam"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ قَلَم"
+        reading: "yi chu qalam"
+        ipa: "ji t͡ʃʰu qalam"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون قَلَم"
+        reading: "yi chu myōn qalam"
+        ipa: "ji t͡ʃʰu mʲoːn qalam"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3072"
+    target: "کاغَذ"
+    target_scripts: { devanagari: "कागज़" }
+    reading: "kāġaz"
+    ipa: "kaːɣaz"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کاغَذ"
+        reading: "yi chu kāġaz"
+        ipa: "ji t͡ʃʰu kaːɣaz"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون کاغَذ"
+        reading: "yi chu myōn kāġaz"
+        ipa: "ji t͡ʃʰu mʲoːn kaːɣaz"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3073"
+    target: "کِتاب"
+    reading: "kitāb"
+    ipa: "kit̪aːb"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "مےٚ پٔر اَکھ کِتاب"
+        reading: "me pạr akh kitāb"
+        ipa: "me pər akʰ kit̪aːb"
+        source: "Wiktionary"
+        bases:
+          - { word: "مےٚ", ref: "ks-0001" }
+          - { word: "پٔر", base: "پَرُن", reading: "parun" }
+          - { word: "اَکھ", ref: "ks-0007" }
+  - id: "ks-3074"
+    target: "کُنٛز"
+    target_scripts: { devanagari: "कुंज़" }
+    reading: "kum̐z"
+    ipa: "kũz"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3075"
+    target: "چھٔتٕر"
+    target_scripts: { devanagari: "छॅतॖर" }
+    reading: "chạtụr"
+    ipa: "t͡ʃʰət̪ɨr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3076"
+    target: "دُکٲرؠ"
+    reading: "dukạ̄r'"
+    ipa: "d̪ukəːrʲ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3077"
+    target: "گٔر"
+    target_scripts: { devanagari: "गॅर" }
+    reading: "gạr"
+    ipa: "ɡər"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3078"
+    target: "ڈَبہٕ"
+    target_scripts: { devanagari: "डबॖ" }
+    reading: "ḍabụ"
+    ipa: "ɖabɨ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ڈَبہٕ"
+        reading: "yi chu ḍabụ"
+        ipa: "ji t͡ʃʰu ɖabɨ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون ڈَبہٕ"
+        reading: "yi chu myōn ḍabụ"
+        ipa: "ji t͡ʃʰu mʲoːn ɖabɨ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3079"
+    target: "کَپ"
+    reading: "kap"
+    ipa: "kap"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کَپ"
+        reading: "yi chu kap"
+        ipa: "ji t͡ʃʰu kap"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون کَپ"
+        reading: "yi chu myōn kap"
+        ipa: "ji t͡ʃʰu mʲoːn kap"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3080"
+    target: "کِتٕلؠ"
+    reading: "kitụl'"
+    ipa: "kit̪ɨlʲ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3081"
+    target: "سَماوار"
+    reading: "samāvār"
+    ipa: "samaːʋaːr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سَماوار"
+        reading: "yi chu samāvār"
+        ipa: "ji t͡ʃʰu samaːʋaːr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-3082"
+    target: "ٹیلی وِجَن"
+    reading: "ṭēlī vijan"
+    ipa: "ʈeːliː ʋid͡ʒan"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases:
+      - { word: "ٹیلی", base: "ٹیلی", reading: "ṭēlī" }
+      - { word: "وِجَن", base: "وِجَن", reading: "vijan" }
+    examples:
+      - target: "یہِ چھُ ٹیلی وِجَن"
+        reading: "yi chu ṭēlī vijan"
+        ipa: "ji t͡ʃʰu ʈeːliː ʋid͡ʒan"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "ٹیلی", base: "ٹیلی", reading: "ṭēlī" }
+          - { word: "وِجَن", base: "وِجَن", reading: "vijan" }
+  - id: "ks-3083"
+    target: "دۄکُر"
+    reading: "dọkur"
+    ipa: "d̪ɔkur"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ دۄکُر"
+        reading: "yi chu dọkur"
+        ipa: "ji t͡ʃʰu d̪ɔkur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون دۄکُر"
+        reading: "yi chu myōn dọkur"
+        ipa: "ji t͡ʃʰu mʲoːn d̪ɔkur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3084"
+    target: "ٹوٗکٕر"
+    reading: "ṭūkụr"
+    ipa: "ʈuːkɨr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3085"
+    target: "سٕتھٕر"
+    reading: "sụthụr"
+    ipa: "sɨt̪ʰɨr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سٕتھٕر"
+        reading: "yi chu sụthụr"
+        ipa: "ji t͡ʃʰu sɨt̪ʰɨr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون سٕتھٕر"
+        reading: "yi chu myōn sụthụr"
+        ipa: "ji t͡ʃʰu mʲoːn sɨt̪ʰɨr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3086"
+    target: "سٕژَن"
+    reading: "sụċan"
+    ipa: "sɨt͡san"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3087"
+    target: "پَن"
+    reading: "pan"
+    ipa: "pan"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پَن"
+        reading: "yi chu pan"
+        ipa: "ji t͡ʃʰu pan"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-3088"
+    target: "ڈایری"
+    target_scripts: { devanagari: "डायरी" }
+    reading: "ḍāyarī"
+    ipa: "ɖaːjariː"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3089"
+    target: "لِفافہٕ"
+    target_scripts: { devanagari: "लिफ़ाफ़ॖ" }
+    reading: "lifāfụ"
+    ipa: "lifaːfɨ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ لِفافہٕ"
+        reading: "yi chu lifāfụ"
+        ipa: "ji t͡ʃʰu lifaːfɨ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون لِفافہٕ"
+        reading: "yi chu myōn lifāfụ"
+        ipa: "ji t͡ʃʰu mʲoːn lifaːfɨ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3090"
+    target: "اَخبار"
+    target_scripts: { devanagari: "अख़बार" }
+    reading: "ak͟hbār"
+    ipa: "axbaːr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اَخبار"
+        reading: "yi chu ak͟hbār"
+        ipa: "ji t͡ʃʰu axbaːr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون اَخبار"
+        reading: "yi chu myōn ak͟hbār"
+        ipa: "ji t͡ʃʰu mʲoːn axbaːr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3091"
+    target: "وَرُق"
+    reading: "varuq"
+    ipa: "ʋaruq"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3092"
+    target: "کٔنؠ"
+    reading: "kạn'"
+    ipa: "kənʲ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3093"
+    target: "ترٛام"
+    reading: "trām"
+    ipa: "t̪raːm"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ترٛام"
+        reading: "yi chu trām"
+        ipa: "ji t͡ʃʰu t̪raːm"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون ترٛام"
+        reading: "yi chu myōn trām"
+        ipa: "ji t͡ʃʰu mʲoːn t̪raːm"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3094"
+    target: "رۄپھ"
+    reading: "rọph"
+    ipa: "rɔpʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ رۄپھ"
+        reading: "yi chu rọph"
+        ipa: "ji t͡ʃʰu rɔpʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون رۄپھ"
+        reading: "yi chu myōn rọph"
+        ipa: "ji t͡ʃʰu mʲoːn rɔpʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3095"
+    target: "سۄن"
+    reading: "sọn"
+    ipa: "sɔn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سۄن"
+        reading: "yi chu sọn"
+        ipa: "ji t͡ʃʰu sɔn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون سۄن"
+        reading: "yi chu myōn sọn"
+        ipa: "ji t͡ʃʰu mʲoːn sɔn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3096"
+    target: "شیٚستٕر"
+    reading: "śestụr"
+    ipa: "ʃest̪ɨr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ شیٚستٕر"
+        reading: "yi chu śestụr"
+        ipa: "ji t͡ʃʰu ʃest̪ɨr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون شیٚستٕر"
+        reading: "yi chu myōn śestụr"
+        ipa: "ji t͡ʃʰu mʲoːn ʃest̪ɨr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3097"
+    target: "لٔکٕر"
+    target_scripts: { devanagari: "लॅकॖर" }
+    reading: "lạkụr"
+    ipa: "ləkɨr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3098"
+    target: "لوٗر"
+    target_scripts: { devanagari: "लूर" }
+    reading: "lūr"
+    ipa: "luːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3099"
+    target: "کُل"
+    reading: "kul"
+    ipa: "kul"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کُل"
+        reading: "yi chu kul"
+        ipa: "ji t͡ʃʰu kul"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون کُل"
+        reading: "yi chu myōn kul"
+        ipa: "ji t͡ʃʰu mʲoːn kul"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
