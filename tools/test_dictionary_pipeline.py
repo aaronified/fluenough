@@ -10,6 +10,7 @@ Stdlib `unittest` plus PyYAML, like the tools.
 
 from __future__ import annotations
 
+import unicodedata
 import bz2
 import copy
 import gzip
@@ -3082,6 +3083,56 @@ class BlockListBatch9Test(unittest.TestCase):
             lines: list[str] = []
             self.assertEqual(dv.audit_blocklist(Path(d), lines.append), 0)
             self.assertEqual(lines[0], "audit es: 2 example(s) hit the block lists")
+
+
+class IgnoreStarFoldTest(unittest.TestCase):
+    CFG = {"search": {"strip_marks": False, "lowercase": True, "ignore_star": True}}
+
+    def test_star_is_optional_on_key_and_query(self):
+        k = dl.fold("*h₂éws-", self.CFG)
+        self.assertEqual(k, dl.fold("h₂éws-", self.CFG))
+        self.assertEqual(k, dl.fold("**h₂éws-", self.CFG))
+        self.assertFalse(k.startswith("*"))
+
+    def test_only_a_leading_star_is_ignored(self):
+        self.assertEqual(dl.fold("a*b", self.CFG), "a*b")
+
+    def test_existing_pack_key_unchanged_without_the_option(self):
+        cfg = {"search": {"strip_marks": False, "lowercase": True}}
+        self.assertEqual(dl.fold("*fg*", cfg), "*fg*")
+        self.assertEqual(dl.fold("*fg*", self.CFG), "fg*")
+
+    def test_config_flag_must_be_boolean(self):
+        cfg = batch_cfg(search={"ignore_star": True})
+        dl.check_config(cfg, "t")
+        cfg["search"]["ignore_star"] = "yes"
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(cfg, "t")
+
+
+class HbsFormsDedupeMarksTest(unittest.TestCase):
+    MARKS = ["\u0304", "\u030f", "\u0311", "\u0301", "\u0300", "\u0303"]
+
+    def forms(self, rows, marks):
+        cfg = batch_cfg(scripts=["LATIN"], filters={"forms_dedupe_marks": marks},
+                        search={"strip_marks": True})
+        entries, _ = dc.convert(cfg, [rec("ruka", forms=rows)])
+        return entries[0].get("fm")
+
+    def test_marked_forms_merge_with_the_plain_one(self):
+        for marked in ("rúka", "rȕka", "r\u016bka", "ru\u0300ka"):
+            fm = self.forms([{"form": "ruka", "tags": ["a"]}, {"form": marked, "tags": ["b"]}],
+                            self.MARKS)
+            self.assertEqual(fm, [[unicodedata.normalize("NFC", marked), ["a", "b"]]], marked)
+
+    def test_stress_placement_difference_stays(self):
+        rows = [{"form": "rúka", "tags": ["a"]}, {"form": "rukȁ", "tags": ["b"]}]
+        fm = self.forms(rows, self.MARKS)
+        self.assertEqual([r[0] for r in fm], [unicodedata.normalize("NFC", x) for x in ("rúka", "rukȁ")])
+
+    def test_config_accepts_precomposed_marks_via_nfd_only_as_combining(self):
+        cfg = batch_cfg(filters={"forms_dedupe_marks": self.MARKS})
+        dl.check_config(cfg, "t")
 
 
 if __name__ == "__main__":

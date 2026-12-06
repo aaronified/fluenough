@@ -221,7 +221,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                    "lowercase": cfg["search"]["lowercase"],
                    # Optional fold rules, in the manifest only when the config has them
                    # (Dictionary-Pack-Format.md, "Search keys"): the reader folds the same way.
-                   **{k: cfg["search"][k] for k in ("kana_fold", "lower_map", "fold_map", "drop_chars")
+                   **{k: cfg["search"][k] for k in ("kana_fold", "ignore_star", "lower_map", "fold_map", "drop_chars")
                       if cfg["search"].get(k)},
                    # Form rows with one of these tags are not search keys (the validator
                    # and readers expect no index row for them).
