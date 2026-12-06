@@ -220,7 +220,11 @@ examples:
        "\\bброс\\w* под (?:поезд|машину)\\b", "\\bрасстава\\w* с жизнью\\b",
        "\\bпрост\\w* с жизнью\\b", "\\bполов(?:ой|ого|ому|ым|ом) акт", "\\bпубличн\\w* дом\\b",
        "\\bсуицид",
-       "\\bфетиш мочи\\b", "\\bранобэ это тормоз\\b"]
+       "\\bфетиш мочи\\b", "\\bранобэ это тормоз\\b",
+       # Owner, 2026-12-06: the pair "Elon Musk is a Nazi" (two Russian sentences
+       # share its translation) is a political claim about a real person. Config
+       # phrases read the Russian side only, so both sentences are named.
+       "\\bилон маск (?:нацист|наци)\\b"]
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["ru", "su", "рф", "by", "ua", "kz"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
