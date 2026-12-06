@@ -1,0 +1,162 @@
+schema: 1
+id: "kok-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "kok-0203"
+    target: "दादलो"
+    reading: "dādlō"
+    ipa: "d̪ad̪lo"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "हो दादलो आसा।"
+        reading: "hō dādlō āsā."
+        ipa: "ho d̪ad̪lo asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजो दादलो घरांत आसा।"
+        reading: "mhajō dādlō gharāṁt āsā."
+        ipa: "mʱɵd͡ʑo d̪ad̪lo ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "म्हजो", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0204"
+    target: "अस्तुरी"
+    reading: "asturī"
+    ipa: "ɵst̪uɾi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ती अस्तुरी आसा।"
+        reading: "tī asturī āsā."
+        ipa: "t̪i ɵst̪uɾi asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "ती अस्तुरी घरांत आसा।"
+        reading: "tī asturī gharāṁt āsā."
+        ipa: "t̪i ɵst̪uɾi ɡʱɵɾãt̪ asa"
+        bases:
+          - { "word": "घरांत", "ref": "kok-0129" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0205"
+    target: "भास"
+    reading: "bhās"
+    ipa: "bʱas"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "भास कोंकणी आसा।"
+        reading: "bhās kōṁkṇī āsā."
+        ipa: "bʱas kõkɳi asa"
+        bases:
+          - { "word": "कोंकणी", "base": "कोंकणी", "reading": "kōṁkṇī" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "कोंकणी म्हजी भास आसा।"
+        reading: "kōṁkṇī mhajī bhās āsā."
+        ipa: "kõkɳi mʱɵd͡ʑi bʱas asa"
+        bases:
+          - { "word": "कोंकणी", "base": "कोंकणी", "reading": "kōṁkṇī" }
+          - { "word": "म्हजी", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0206"
+    target: "मांयभास"
+    reading: "māṁybhās"
+    ipa: "mãjbʱas"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "मांयभास कोंकणी आसा।"
+        reading: "māṁybhās kōṁkṇī āsā."
+        ipa: "mãjbʱas kõkɳi asa"
+        bases:
+          - { "word": "कोंकणी", "base": "कोंकणी", "reading": "kōṁkṇī" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजी मांयभास कोंकणी आसा।"
+        reading: "mhajī māṁybhās kōṁkṇī āsā."
+        ipa: "mʱɵd͡ʑi mãjbʱas kõkɳi asa"
+        bases:
+          - { "word": "म्हजी", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "कोंकणी", "base": "कोंकणी", "reading": "kōṁkṇī" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0207"
+    target: "किरिस्तांव"
+    reading: "kiristāṁv"
+    ipa: "kiɾist̪ãʋ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तो किरिस्तांव आसा।"
+        reading: "tō kiristāṁv āsā."
+        ipa: "t̪o kiɾist̪ãʋ asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजो भाव किरिस्तांव आसा।"
+        reading: "mhajō bhāv kiristāṁv āsā."
+        ipa: "mʱɵd͡ʑo bʱaʋ kiɾist̪ãʋ asa"
+        bases:
+          - { "word": "म्हजो", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0208"
+    target: "मुसलमान"
+    reading: "musalmān"
+    ipa: "musɵlman"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तो मुसलमान आसा।"
+        reading: "tō musalmān āsā."
+        ipa: "t̪o musɵlman asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजो भाव मुसलमान आसा।"
+        reading: "mhajō bhāv musalmān āsā."
+        ipa: "mʱɵd͡ʑo bʱaʋ musɵlman asa"
+        bases:
+          - { "word": "म्हजो", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-0209"
+    target: "कथोलिक"
+    reading: "kathōlik"
+    ipa: "kɵt̪ʰolik"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "तो कथोलिक आसा।"
+        reading: "tō kathōlik āsā."
+        ipa: "t̪o kɵt̪ʰolik asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+      - target: "म्हजो भाव कथोलिक आसा।"
+        reading: "mhajō bhāv kathōlik āsā."
+        ipa: "mʱɵd͡ʑo bʱaʋ kɵt̪ʰolik asa"
+        bases:
+          - { "word": "म्हजो", "base": "म्हजो", "reading": "mhajō" }
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
