@@ -89,5 +89,6 @@ Questions about a whole unit or the course, and words left out (old table; never
 | skipped | groceries | skipped: flour (pack entry 892), whose first sense is extinguished, calmed | deck builder, wave 2a | 2026-12-06 |
 | unit-level | market | the pack has no market, bazaar, price, pay or cost verb; planned 8, written 6 (cost is a noun, cheap and costly are adjectives) | deck builder, wave 2a | 2026-12-06 |
 | skipped | market | skipped: a second shop word (pack entry 1298) has the gloss of the one taught; shopkeeper (575) is in the work unit | deck builder, wave 2a | 2026-12-06 |
+| unit-level | course-wide | two cards here differ from wave 1 cards only by a vowel mark: fry (taladun) vs pick up in the everyday verbs, sugar vs piece in the quantities; consider lookalike notes once both branches land | deck builder, wave 2a | 2026-12-06 |
 | unit-level | course-wide | a sentence from Wiktionary is used where a word card has one; the meaning of each of its other words is inferred from the translation and written as a base, check them | deck builder, wave 2a | 2026-12-06 |
 | unit-level | course-wide | the pack gives only the masculine singular present of to be (chu, chukh, chus); feminine and plural forms are seen only in Wiktionary sentences, so derived examples use the masculine | deck builder, wave 2a | 2026-12-06 |
