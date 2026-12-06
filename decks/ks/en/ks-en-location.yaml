@@ -1,0 +1,102 @@
+schema: 1
+id: "ks-en-location"
+kind: "layer"
+core: "ks-location"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Where things are"
+description: "Words that say where: in, inside, from within, in front of, around, with, and a few place words. Sourced: Wiktionary / Tatoeba, not checked by a Kashmiri speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ks-2061":
+    native: "inside, within"
+    notes:
+      "n1": "اَنٛدَر (am̐dar) is 'inside, within' in the dictionary pack (Wiktionary via kaikki.org). No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2062":
+    native: "in, inside of; among"
+    notes:
+      "n1": "مَنٛز (mam̐z) is 'in, inside of; among' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: within, among, between; into. Devanagari spelling: मंज़ (mam̐z). Its example sentence is from Wiktionary."
+    examples:
+      "شُرؠ چھِ مٲدانَس مَنٛز فُٹ بال گِنٛدان۔":
+        native: "The children are playing football in the park."
+        bases:
+          "چھِ": "to be (present tense; plural, are)"
+          "مٲدانَس": "park, open ground"
+          "فُٹ": "foot (in football)"
+          "بال": "ball (in football)"
+          "گِنٛدان": "playing (a game)"
+  "ks-2063":
+    native: "from within, out of"
+    notes:
+      "n1": "مَنٛزٕ (mam̐zụ) is 'from within, out of' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: मंज़ॖ (mam̐zụ). Its example sentence is from Wiktionary."
+    examples:
+      "یِہ کَڈ سورُے کُٹھِ مَنٛزٕ۔":
+        native: "Take all of this out of the room."
+        bases:
+          "یِہ": "this"
+          "سورُے": "all"
+          "کُٹھِ": "room"
+  "ks-2064":
+    native: "in front of"
+    notes:
+      "n1": "تھِے (thiy) is 'in front of' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: in someone's eyes, in someone's opinion or estimation. Its example sentence is from Wiktionary."
+    examples:
+      "میٚے تھِے چھُکھ نہٕ ژٕ رُت نَفَر":
+        native: "In my estimation, you are not a good person."
+        bases:
+          "چھُکھ": "to be (present tense; you are, to one person)"
+          "نہٕ": "not"
+          "رُت": "good"
+          "نَفَر": "person"
+  "ks-2065":
+    native: "around"
+    notes:
+      "n1": "أنٛدؠ أنٛدؠ (ạm̐d' ạm̐d') is 'around' in the dictionary pack (Wiktionary via kaikki.org). Its example sentence is from Wiktionary."
+    examples:
+      "زٔمیٖن چھَ سِرِیَس أنٛدؠ أنٛدؠ پھیران۔":
+        native: "The Earth revolves around the sun."
+        bases:
+          "زٔمیٖن": "Earth"
+          "چھَ": "to be (present tense; here with a feminine subject, is)"
+          "سِرِیَس": "sun"
+          "أنٛدؠ": "around (the pack gives the word twice)"
+    bases:
+      "أنٛدؠ": "around (the pack gives the word twice)"
+  "ks-2066":
+    native: "in the middle of"
+    notes:
+      "n1": "مَنٛزباگ (mam̐zbāg) is 'in the middle of' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: into the middle of. No example sentence is written: the pack gives none and no frame fits this word."
+  "ks-2067":
+    native: "with"
+    notes:
+      "n1": "سٟتؠ (sụ̄t') is 'with' in the dictionary pack (Wiktionary via kaikki.org). Its example sentence is from Wiktionary."
+    examples:
+      "مےٚ سٟتؠ": "with me"
+      "اَتھٕ سٟتؠ":
+        native: "with the hand"
+        bases:
+          "اَتھٕ": "hand"
+  "ks-2068":
+    native: "place, spot"
+    notes:
+      "n1": "تھَل (thal) is 'place, spot' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2069":
+    native: "place, location, dwelling"
+    notes:
+      "n1": "جاے (jāy) is 'place, location, dwelling' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: a location; an area; a dwelling place. The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-2070":
+    native: "corner"
+    notes:
+      "n1": "کوٗن (kūn) is 'corner' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is a corner' and 'this is my corner', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ کوٗن":
+        native: "This is a corner."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون کوٗن":
+        native: "This is my corner."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
