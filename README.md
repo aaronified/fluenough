@@ -212,20 +212,20 @@ below is written from `decks/index.json` each time the decks change.
 | Italian | Indo-European | Romance | Latin | A1 |
 | Japanese | Japonic | — | Kana, Kanji | B1 |
 | Kannada | Dravidian | South | Kannada | B1 |
-| Kashmiri | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | in progress |
+| Kashmiri | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
 | Khasi | Austroasiatic | Khasian | Latin | in progress |
 | Koine Greek | Indo-European | Hellenic | Greek | in progress |
-| Konkani | Indo-European | Indo-Aryan | Devanagari, Kannada, Malayalam | in progress |
+| Konkani | Indo-European | Indo-Aryan | Devanagari, Kannada, Malayalam | A1 |
 | Korean | Koreanic | — | Hangul | A1 |
 | Kumaoni | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Latin | Indo-European | Italic | Latin | in progress |
 | Lojban | Constructed | None | Latin | in progress |
 | Magahi | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Maithili | Indo-European | Indo-Aryan | Devanagari | in progress |
+| Maithili | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Malay | Austronesian | Malayo-Polynesian | Latin | in progress |
 | Malayalam | Dravidian | South | Malayalam | A1 |
 | Mandarin Chinese | Sino-Tibetan | Sinitic | Simplified Hanzi, Traditional Hanzi | B1 |
-| Manipuri | Sino-Tibetan | Tibeto-Burman | Eastern Nagari, Meitei Mayek | in progress |
+| Manipuri | Sino-Tibetan | Tibeto-Burman | Meitei Mayek, Eastern Nagari | in progress |
 | Marathi | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Middle English | Indo-European | Germanic | Latin | in progress |
 | Mizo | Sino-Tibetan | Tibeto-Burman | Latin | in progress |
@@ -240,13 +240,13 @@ below is written from `decks/index.json` each time the decks change.
 | Polish | Indo-European | Slavic | Latin | A1 |
 | Portuguese | Indo-European | Romance | Latin | in progress |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
-| Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | in progress |
+| Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | A1 |
 | Quechua | Quechuan | — | Latin | in progress |
 | Rajasthani | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Russian | Indo-European | Slavic | Cyrillic | A1 |
 | Santali | Austroasiatic | Munda | Ol Chiki, Latin, Devanagari, Eastern Nagari | in progress |
 | Serbo-Croatian | Indo-European | Slavic | Latin, Cyrillic | in progress |
-| Sindhi | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | in progress |
+| Sindhi | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
 | Somali | Afro-Asiatic | Cushitic | Latin | in progress |
 | Spanish | Indo-European | Romance | Latin | B1 |
 | Sumerian | Isolate | — | Cuneiform | in progress |
