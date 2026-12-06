@@ -101,11 +101,8 @@ units:
     words: 17
   - decks: ["sd-market", "*"]
     words: 8
-  - planned: { id: "sd-directions", theme: "directions", words: 13 }
-    listening_passages:
-      - { id: "directions-heard", text: { "en": "A short spoken passage in Sindhi on the theme directions" } }
-    reading_passages:
-      - { id: "directions-text", text: { "en": "A short written text in Sindhi on the theme directions" } }
+  - decks: ["sd-directions", "*"]
+    words: 13
   - planned: { id: "sd-grammar-present", grammar: ["present-tense"] }
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Sindhi showing present tense" } }

@@ -1,0 +1,108 @@
+schema: 1
+id: "sd-directions"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-3067"
+    target: "اوڀر"
+    reading: "obharu"
+    ipa: "oːbʱərʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اوڀر آهي"
+        reading: "hī obharu āhe"
+        ipa: "hiː oːbʱərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3068"
+    target: "پڇم"
+    reading: "pachamu"
+    ipa: "pət͡ɕʰəmʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي پڇم آهي"
+        reading: "hī pachamu āhe"
+        ipa: "hiː pət͡ɕʰəmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3069"
+    target: "ڏکڻ"
+    reading: "d̄akhiṇu"
+    ipa: "ɗəkʰɪɳʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڏکڻ آهي"
+        reading: "hī d̄akhiṇu āhe"
+        ipa: "hiː ɗəkʰɪɳʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3070"
+    target: "مغرب"
+    reading: "maġarabu"
+    ipa: "məɣərəbʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي مغرب آهي"
+        reading: "hī maġarabu āhe"
+        ipa: "hiː məɣərəbʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3071"
+    target: "کٻو"
+    reading: "khab̄o"
+    ipa: "kʰəɓoː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-3072"
+    target: "رستو"
+    reading: "rasto"
+    ipa: "rəst̪oː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي رستو آهي"
+        reading: "hī rasto āhe"
+        ipa: "hiː rəst̪oː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3073"
+    target: "لانگھو"
+    reading: "lāṁgho"
+    ipa: "lɑ̃ːɡʱoː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي لانگھو آهي"
+        reading: "hī lāṁgho āhe"
+        ipa: "hiː lɑ̃ːɡʱoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+      - target: "هي منهنجو لانگھو آهي"
+        reading: "hī muṁhiñjo lāṁgho āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː lɑ̃ːɡʱoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
