@@ -1,0 +1,115 @@
+schema: 1
+id: "kok-en-pronouns"
+kind: "layer"
+core: "kok-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and people words"
+license: "CC-BY-SA-4.0"
+description: "The near and far pronouns for he, she, it and they, the word for to me, and everyone. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "kok-0159":
+    native: "he; this (near, masculine)"
+    notes:
+      "n1": "The near \"he\": तो (to) is the far one. Before a masculine noun it is \"this\", as in हो भाव (hō bhāv)."
+    examples:
+      "हो भाव आसा।":
+        native: "This is the brother."
+        bases:
+          "आसा": "is"
+      "हो दादलो आसा।":
+        native: "This is a man."
+        bases:
+          "आसा": "is"
+  "kok-0160":
+    native: "she; this (near, feminine)"
+    notes:
+      "n1": "The near \"she\": ती (tī) is the far one. Before a feminine noun it is \"this\"."
+      "n2": "Also written in Kannada script: ಹೀ (hī)."
+    examples:
+      "ही भयण आसा।":
+        native: "This is the sister."
+        bases:
+          "आसा": "is"
+      "ही अस्तुरी आसा।":
+        native: "This is a woman."
+        bases:
+          "आसा": "is"
+  "kok-0161":
+    native: "it; this (near, neuter)"
+    notes:
+      "n1": "The near neuter \"it\" or \"this\", used for things such as a house. तें (tēṁ) is the far one."
+      "n2": "Also written in Kannada script: ಹೆಂ (hēṁ)."
+    examples:
+      "हें घर आसा।":
+        native: "This is a house."
+        bases:
+          "आसा": "is"
+      "हें पाणी आसा।":
+        native: "This is water."
+        bases:
+          "आसा": "is"
+  "kok-0162":
+    native: "these; they (near, masculine plural)"
+    notes:
+      "n1": "The plural of हो (hō). Not the same as हें (hēṁ): the nasal vowel is the only difference in sound."
+    examples:
+      "हे घरांत आसात।":
+        native: "These are at home."
+        bases:
+          "आसात": "are"
+      "हे बरे आसात।":
+        native: "These are well."
+        bases:
+          "आसात": "are"
+  "kok-0163":
+    native: "it; that (far, neuter)"
+    notes:
+      "n1": "The far neuter \"it\" or \"that\". हें (hēṁ) is the near one."
+      "n2": "Also written in Kannada script: ತೆಂ (tēṁ)."
+    examples:
+      "तें घर आसा।":
+        native: "That is a house."
+        bases:
+          "आसा": "is"
+      "तें पाणी आसा।":
+        native: "That is water."
+        bases:
+          "आसा": "is"
+  "kok-0164":
+    native: "to me; me"
+    notes:
+      "n1": "The dative of हांव (hāṁv, I): \"to me\", used for what I need or like, as in म्हाका पाणी जाय (mhākā pāṇī jāy)."
+      "n2": "Also written in Kannada script: ಮ್ಹಾಕಾ (mhākā)."
+    examples:
+      "म्हाका पाणी जाय।":
+        native: "I need water."
+        bases:
+          "जाय": "is needed"
+      "म्हाका च्या जाय।":
+        native: "I want tea."
+        bases:
+          "जाय": "is needed"
+  "kok-0165":
+    native: "everyone; all"
+    notes:
+      "n1": "Everyone, or all of them. The dictionary lists it as a pronoun and as a determiner."
+      "n2": "Also written in Kannada script: ಸಗ್ಳೆ (sagḷē)."
+    examples:
+      "सग्ळे घरांत आसात।":
+        native: "Everyone is at home."
+        bases:
+          "आसात": "are"
+      "सग्ळे बरे आसात।":
+        native: "Everyone is well."
+        bases:
+          "आसात": "are"
+  "kok-0166":
+    native: "I, you and we"
+    explanation: "हांव (hāṁv, I) is one person speaking, तू (tū, you) is one person you speak to as a friend or a child, and आमी (āmī, we) is a group with the speaker in it."
+  "kok-0167":
+    native: "Near the speaker: he, she, it, they"
+    explanation: "The near words: हो (hō) for a masculine, ही (hī) for a feminine, हें (hēṁ) for a neuter and हे (hē) for several masculine ones."
+  "kok-0168":
+    native: "Far from the speaker: he, she, it, they"
+    explanation: "The far words: तो (to) for a masculine, ती (tī) for a feminine, तें (tēṁ) for a neuter and ते (te) for several."

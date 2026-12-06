@@ -1,0 +1,82 @@
+schema: 1
+id: "kok-en-questions"
+kind: "layer"
+core: "kok-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Questions"
+license: "CC-BY-SA-4.0"
+description: "Konkani question words: where, when, how and why, with the word for question, and the set of all six question words. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "kok-0153":
+    native: "when"
+    notes:
+      "n1": "Asks about a time. For a thing, use किदें (kidẽ, what)."
+      "n2": "Also written in Kannada script: ಕೆನ್ನಾ (kēnnā)."
+    examples:
+      "जेवण केन्ना आसा?":
+        native: "When is the meal?"
+        bases:
+          "आसा": "is"
+      "तो केन्ना घरांत आसा?":
+        native: "When is he at home?"
+        bases:
+          "आसा": "is"
+  "kok-0154":
+    native: "where"
+    notes:
+      "n1": "Asks about a place. The first words also give खैं (khaĩ) for the same question; the dictionary spells this word खंय (khaṁy)."
+      "n2": "Also written in Kannada script: ಖಂಯ್ (khaṁy)."
+    examples:
+      "घर खंय आसा?":
+        native: "Where is the house?"
+        bases:
+          "आसा": "is"
+      "पाणी खंय आसा?":
+        native: "Where is the water?"
+        bases:
+          "आसा": "is"
+  "kok-0155":
+    native: "how"
+    notes:
+      "n1": "Asks how something is. This is the neuter form, used for a neuter word such as घर (ghar, house)."
+      "n2": "Also written in Kannada script: ಕಶೆಂ (kaśēṁ)."
+    examples:
+      "हें घर कशें आसा?":
+        native: "How is this house?"
+        bases:
+          "आसा": "is"
+      "तें घर कशें आसा?":
+        native: "How is that house?"
+        bases:
+          "आसा": "is"
+  "kok-0156":
+    native: "why"
+    notes:
+      "n1": "Literally \"for what?\": it is built on किदें (kidẽ, what)."
+      "n2": "Also written in Kannada script: ಕಿದ್ಯಾಕ (kidyāk)."
+    examples:
+      "तो घरांत किद्याक आसा?":
+        native: "Why is he at home?"
+        bases:
+          "आसा": "is"
+      "ती घरांत किद्याक आसा?":
+        native: "Why is she at home?"
+        bases:
+          "आसा": "is"
+  "kok-0157":
+    native: "question"
+    notes:
+      "n1": "A question that is asked. The dictionary also spells it प्रस्न (prasna)."
+    examples:
+      "हो प्रश्न बरो आसा।":
+        native: "This question is good."
+        bases:
+          "आसा": "is"
+      "तो प्रश्न व्हड आसा।":
+        native: "That question is big."
+        bases:
+          "आसा": "is"
+  "kok-0158":
+    native: "Question words: six"
+    explanation: "Konkani has six question words that you will use all the time: कोण (koṇ, who), किदें (kidẽ, what), खंय (khaṁy, where), केन्ना (kēnnā, when), कशें (kaśēṁ, how) and किद्याक (kidyāk, why)."
