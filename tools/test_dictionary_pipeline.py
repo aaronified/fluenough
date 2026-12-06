@@ -3045,7 +3045,8 @@ class LinkerStressMarksTest(unittest.TestCase):
     ACUTE = "\u0301"
 
     def linker(self, strip_marks):
-        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": strip_marks})
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": strip_marks},
+                        filters={"forms_dedupe_marks": True})
         entries = [fake("он", "pron", forms=["ему" + self.ACUTE])]
         return dx.Linker(cfg, entries)
 
@@ -3064,10 +3065,33 @@ class LinkerStressMarksTest(unittest.TestCase):
         self.assertNotIn("ему", lk.form)
 
     def test_headword_keys_are_unchanged(self):
-        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": True})
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": True},
+                        filters={"forms_dedupe_marks": True})
         lk = dx.Linker(cfg, [fake("за" + self.ACUTE + "мок", "noun")])
         self.assertEqual(list(lk.head), ["за" + self.ACUTE + "мок"])
         self.assertEqual(lk.form, {})
+
+
+class LinkerStressMarksCollisionTest(unittest.TestCase):
+    def test_without_forms_dedupe_marks_existing_links_are_unchanged(self):
+        cfg = batch_cfg(search={"strip_marks": True})
+        entries = [fake("publicar", "verb", forms=["publica"]), fake("público", "noun", forms=["pública"])]
+        lk = dx.Linker(cfg, entries)
+        self.assertEqual(lk.form["publica"], [0])
+        ws, _ = lk.tokens("Ella publica un libro")
+        self.assertEqual(set(lk.hits(ws)), {0})
+
+    def test_with_forms_dedupe_marks_a_taken_key_is_not_extended(self):
+        cfg = batch_cfg(search={"strip_marks": True}, filters={"forms_dedupe_marks": True})
+        entries = [fake("publicar", "verb", forms=["publica"]), fake("público", "noun", forms=["pública"])]
+        lk = dx.Linker(cfg, entries)
+        self.assertEqual(lk.form["publica"], [0])
+
+    def test_only_the_named_marks_are_stripped(self):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": True},
+                        filters={"forms_dedupe_marks": ["\u0300"]})
+        lk = dx.Linker(cfg, [fake("он", "pron", forms=["ему\u0301"])])
+        self.assertNotIn("ему", lk.form)
 
 
 class BlockListRetardTest(unittest.TestCase):
