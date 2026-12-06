@@ -1,0 +1,174 @@
+# Unit 14 sentences. Every word is a word of the first-words deck, of the ar-sound-differences deck, or a form of the ar-grammar-root-and-pattern table. The article is written al- in the reading and assimilated before a sun letter, as the engine reads it.
+schema: 1
+id: "ar-grammar-root-and-pattern-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ar-4000"
+    target: "هذا كتاب."
+    reading: "hādhā kitāb."
+    ipa: "haːðaː kitaːb"
+    phonetic: "[haːðaː kʰitʰaːb]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }]
+  - id: "ar-4001"
+    target: "هذا كتاب جيد."
+    reading: "hādhā kitāb jayyid."
+    ipa: "haːðaː kitaːb dʒajjid"
+    phonetic: "[haːðaː kʰitʰaːb dʒajːid]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "كتاب", base: "كتاب", reading: "kitāb" }, { word: "جيد", ref: "ar-0008" }]
+  - id: "ar-4002"
+    target: "هذا مكتب."
+    reading: "hādhā maktab."
+    ipa: "haːðaː maktab"
+    phonetic: "[haːðaː maktʰab]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "مكتب", base: "مكتب", reading: "maktab" }]
+  - id: "ar-4003"
+    target: "المكتب مفتوح."
+    reading: "al-maktab maftūḥ."
+    ipa: "ʔalmaktab maftuːħ"
+    phonetic: "[ʔalmaktʰab maftʰuːħ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "المكتب", base: "مكتب", reading: "maktab" }, { word: "مفتوح", base: "مفتوح", reading: "maftūḥ" }]
+  - id: "ar-4004"
+    target: "أين المكتب؟"
+    reading: "ayna al-maktab?"
+    ipa: "ʔajna ʔalmaktab"
+    phonetic: "[ʔajna ʔalmaktʰab]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المكتب", base: "مكتب", reading: "maktab" }]
+  - id: "ar-4005"
+    target: "هذا كاتب."
+    reading: "hādhā kātib."
+    ipa: "haːðaː kaːtib"
+    phonetic: "[haːðaː kʰaːtʰib]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "كاتب", base: "كاتب", reading: "kātib" }]
+  - id: "ar-4006"
+    target: "أنا كاتب."
+    reading: "anā kātib."
+    ipa: "ʔanaː kaːtib"
+    phonetic: "[ʔanaː kʰaːtʰib]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "كاتب", base: "كاتب", reading: "kātib" }]
+  - id: "ar-4007"
+    target: "هل أنت كاتب؟"
+    reading: "hal anta kātib?"
+    ipa: "hal ʔanta kaːtib"
+    phonetic: "[hal ʔantʰa kʰaːtʰib]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنت", ref: "ar-0004" }, { word: "كاتب", base: "كاتب", reading: "kātib" }]
+  - id: "ar-4008"
+    target: "هذا مفتاح."
+    reading: "hādhā miftāḥ."
+    ipa: "haːðaː miftaːħ"
+    phonetic: "[haːðaː miftʰaːħ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هذا", base: "هذا", reading: "hādhā" }, { word: "مفتاح", base: "مفتاح", reading: "miftāḥ" }]
+  - id: "ar-4009"
+    target: "أين المفتاح؟"
+    reading: "ayna al-miftāḥ?"
+    ipa: "ʔajna ʔalmiftaːħ"
+    phonetic: "[ʔajna ʔalmiftʰaːħ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المفتاح", base: "مفتاح", reading: "miftāḥ" }]
+  - id: "ar-4010"
+    target: "أين المدخل؟"
+    reading: "ayna al-madkhal?"
+    ipa: "ʔajna ʔalmadxal"
+    phonetic: "[ʔajna ʔalmadxal]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المدخل", base: "مدخل", reading: "madkhal" }]
+  - id: "ar-4011"
+    target: "المدخل مفتوح."
+    reading: "al-madkhal maftūḥ."
+    ipa: "ʔalmadxal maftuːħ"
+    phonetic: "[ʔalmadxal maftʰuːħ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "المدخل", base: "مدخل", reading: "madkhal" }, { word: "مفتوح", base: "مفتوح", reading: "maftūḥ" }]
+  - id: "ar-4012"
+    target: "الغرفة مفتوحة."
+    reading: "al-ghurfa maftūḥa."
+    ipa: "ʔalɣurfa maftuːħa"
+    phonetic: "[ʔalɣurfa maftʰuːħa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "الغرفة", ref: "ar-0424" }, { word: "مفتوحة", base: "مفتوح", reading: "maftūḥ" }]
+  - id: "ar-4013"
+    target: "أنا قارئ جيد."
+    reading: "anā qāriʾ jayyid."
+    ipa: "ʔanaː qaːriʔ dʒajjid"
+    phonetic: "[ʔanaː qɑːriʔ dʒajːid]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "قارئ", base: "قارئ", reading: "qāriʾ" }, { word: "جيد", ref: "ar-0008" }]
+  - id: "ar-4014"
+    target: "أين المعمل؟"
+    reading: "ayna al-maʿmal?"
+    ipa: "ʔajna ʔalmaʕmal"
+    phonetic: "[ʔajna ʔalmaʕmal]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أين", base: "أين", reading: "ayna" }, { word: "المعمل", base: "معمل", reading: "maʿmal" }]

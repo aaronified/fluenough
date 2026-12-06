@@ -1,0 +1,207 @@
+# Unit 29 sentences. Every word is a word of the first-words deck, a pronoun or هنا of the ar-grammar-nominal-sentences table, a noun of the ar-sound-differences or ar-grammar-root-and-pattern decks, or a form of the ar-grammar-present-tense table. The article is written al- in the reading and assimilated before a sun letter.
+schema: 1
+id: "ar-grammar-present-tense-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ar-4150"
+    target: "أنا أكتب."
+    reading: "anā aktub."
+    ipa: "ʔanaː ʔaktub"
+    phonetic: "[ʔanaː ʔaktʰub]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أكتب", base: "كتب", reading: "kataba" }]
+  - id: "ar-4151"
+    target: "أنت تشرب الماء."
+    reading: "anta tashrab al-māʾ."
+    ipa: "ʔanta taʃrab ʔalmaːʔ"
+    phonetic: "[ʔantʰa tʰaʃrab ʔalmaːʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنت", ref: "ar-0004" }, { word: "تشرب", base: "شرب", reading: "shariba" }, { word: "الماء", ref: "ar-0010" }]
+  - id: "ar-4152"
+    target: "هو يفتح المكتب."
+    reading: "huwa yaftaḥ al-maktab."
+    ipa: "huwa jaftaħ ʔalmaktab"
+    phonetic: "[huwa jaftʰaħ ʔalmaktʰab]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "يفتح", base: "فتح", reading: "fataḥa" }, { word: "المكتب", base: "مكتب", reading: "maktab" }]
+  - id: "ar-4153"
+    target: "أنا أفهم."
+    reading: "anā afham."
+    ipa: "ʔanaː ʔafham"
+    phonetic: "[ʔanaː ʔafham]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أفهم", base: "فهم", reading: "fahima" }]
+  - id: "ar-4154"
+    target: "هل تفهم؟"
+    reading: "hal tafham?"
+    ipa: "hal tafham"
+    phonetic: "[hal tʰafham]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "تفهم", base: "فهم", reading: "fahima" }]
+  - id: "ar-4155"
+    target: "أنا لا أعرف."
+    reading: "anā lā aʿrif."
+    ipa: "ʔanaː laː ʔaʕrif"
+    phonetic: "[ʔanaː laː ʔaʕrif]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "لا", ref: "ar-0002" }, { word: "أعرف", base: "عرف", reading: "ʿarafa" }]
+  - id: "ar-4156"
+    target: "هو لا يسكن هنا."
+    reading: "huwa lā yaskun hunā."
+    ipa: "huwa laː jaskun hunaː"
+    phonetic: "[huwa laː jaskʰun hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "لا", ref: "ar-0002" }, { word: "يسكن", base: "سكن", reading: "sakana" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4157"
+    target: "نحن نعمل هنا."
+    reading: "naḥnu naʿmal hunā."
+    ipa: "naħnu naʕmal hunaː"
+    phonetic: "[naħnu naʕmal hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "نحن", base: "نحن", reading: "naḥnu" }, { word: "نعمل", base: "عمل", reading: "ʿamila" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4158"
+    target: "هم يشربون الماء."
+    reading: "hum yashrabūn al-māʾ."
+    ipa: "hum jaʃrabuːn ʔalmaːʔ"
+    phonetic: "[hum jaʃrabuːn ʔalmaːʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هم", base: "هم", reading: "hum" }, { word: "يشربون", base: "شرب", reading: "shariba" }, { word: "الماء", ref: "ar-0010" }]
+  - id: "ar-4159"
+    target: "أنتم تفهمون."
+    reading: "antum tafhamūn."
+    ipa: "ʔantum tafhamuːn"
+    phonetic: "[ʔantʰum tʰafhamuːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنتم", base: "أنتم", reading: "antum" }, { word: "تفهمون", base: "فهم", reading: "fahima" }]
+  - id: "ar-4160"
+    target: "أنت تتكلمين."
+    reading: "anti tatakallamīn."
+    ipa: "ʔanti tatakallamiːn"
+    phonetic: "[ʔantʰi tʰatʰakʰalːamiːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنت", ref: "ar-0004" }, { word: "تتكلمين", base: "تكلم", reading: "takallama" }]
+  - id: "ar-4161"
+    target: "هي تتكلم."
+    reading: "hiya tatakallam."
+    ipa: "hija tatakallam"
+    phonetic: "[hija tʰatʰakʰalːam]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هي", base: "هي", reading: "hiya" }, { word: "تتكلم", base: "تكلم", reading: "takallama" }]
+  - id: "ar-4162"
+    target: "أنت تجلس هنا."
+    reading: "anta tajlis hunā."
+    ipa: "ʔanta tadʒlis hunaː"
+    phonetic: "[ʔantʰa tʰadʒlis hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنت", ref: "ar-0004" }, { word: "تجلس", base: "جلس", reading: "jalasa" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4163"
+    target: "هو يلعب هنا."
+    reading: "huwa yalʿab hunā."
+    ipa: "huwa jalʕab hunaː"
+    phonetic: "[huwa jalʕab hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هو", base: "هو", reading: "huwa" }, { word: "يلعب", base: "لعب", reading: "laʿiba" }, { word: "هنا", base: "هنا", reading: "hunā" }]
+  - id: "ar-4164"
+    target: "هم يدخلون."
+    reading: "hum yadkhulūn."
+    ipa: "hum jadxuluːn"
+    phonetic: "[hum jadxuluːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هم", base: "هم", reading: "hum" }, { word: "يدخلون", base: "دخل", reading: "dakhala" }]
+  - id: "ar-4165"
+    target: "أنا أذهب."
+    reading: "anā adhhab."
+    ipa: "ʔanaː ʔaðhab"
+    phonetic: "[ʔanaː ʔaðhab]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "أنا", ref: "ar-0003" }, { word: "أذهب", base: "ذهب", reading: "dhahaba" }]
+  - id: "ar-4166"
+    target: "نحن نكتب."
+    reading: "naḥnu naktub."
+    ipa: "naħnu naktub"
+    phonetic: "[naħnu naktʰub]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "نحن", base: "نحن", reading: "naḥnu" }, { word: "نكتب", base: "كتب", reading: "kataba" }]
+  - id: "ar-4167"
+    target: "هل تسكن هنا؟"
+    reading: "hal taskun hunā?"
+    ipa: "hal taskun hunaː"
+    phonetic: "[hal tʰaskʰun hunaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "تسكن", base: "سكن", reading: "sakana" }, { word: "هنا", base: "هنا", reading: "hunā" }]

@@ -1,0 +1,388 @@
+schema: 1
+id: "or-en-things"
+kind: "layer"
+core: "or-things"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Things"
+license: "CC-BY-SA-4.0"
+description: "Odia words for everyday things: book, pen, key, phone, plate, rope and the stuff things are made of. Not yet checked by an Odia speaker: please report any mistake."
+cards:
+  "or-5300":
+    native: "book"
+    notes:
+      "n1": "A book. The formal word is ପୁସ୍ତକ (pustaka). ମୁଁ ବହି ପଢ଼େ (mũ bahi paṛhe) is I read a book."
+    examples:
+      "ମୁଁ ବହି ପଢ଼େ।": "I read a book."
+      "ଏହି ବହି ନୂଆ।": "This book is new."
+  "or-5301":
+    native: "book (formal)"
+    notes:
+      "n1": "A book, the formal word, from Sanskrit. In daily speech it is ବହି (bahi)."
+    examples:
+      "ପୁସ୍ତକ ବଡ଼।": "The book is big."
+      "ମୋ ପାଖରେ ଏକ ପୁସ୍ତକ ଅଛି।":
+        native: "I have a book."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5302":
+    native: "pen"
+    notes:
+      "n1": "A pen, for writing."
+    examples:
+      "ମୋ କଲମ ନୂଆ।": "My pen is new."
+      "ମୁଁ କଲମରେ ଲେଖେ।":
+        native: "I write with a pen."
+        bases:
+          "କଲମରେ": "pen"
+  "or-5303":
+    native: "notebook"
+    notes:
+      "n1": "A notebook or an account book."
+    examples:
+      "ମୋ ଖାତା ଛୋଟ।": "My notebook is small."
+      "ଛାତ୍ର ଖାତାରେ ଲେଖେ।":
+        native: "The student writes in a notebook."
+        bases:
+          "ଖାତାରେ": "notebook"
+  "or-5304":
+    native: "letter"
+    notes:
+      "n1": "A letter that is sent to someone. ଚିଠି ଲେଖିବା (ciṭhi lekhibā) is to write a letter."
+    examples:
+      "ମୁଁ ମାକୁ ଚିଠି ଲେଖେ।": "I write a letter to mother."
+      "ମୁଁ ଚିଠି ପଠାଏ।": "I send a letter."
+  "or-5305":
+    native: "newspaper"
+    notes:
+      "n1": "A newspaper: ଖବର (khabara), news, and କାଗଜ (kāgaja), paper."
+    examples:
+      "ବାପା ଖବରକାଗଜ ପଢ଼ନ୍ତି।": "Father reads the newspaper."
+      "ଖବରକାଗଜ ମୋ ପାଖରେ ଅଛି।":
+        native: "I have the newspaper."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5306":
+    native: "key"
+    notes:
+      "n1": "A key."
+    examples:
+      "ମୋ ପାଖରେ ଚାବି ଅଛି।":
+        native: "I have the key."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଚାବି କେଉଁଠି?": "Where is the key?"
+  "or-5307":
+    native: "lock"
+    notes:
+      "n1": "A lock. ତାଲା ଖୋଲିବା (tālā kholibā) is to open a lock."
+    examples:
+      "ଘରେ ତାଲା ଅଛି।":
+        native: "There is a lock on the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ତାଲା ଖୋଲେ।": "I open the lock."
+  "or-5308":
+    native: "umbrella"
+    notes:
+      "n1": "An umbrella. It is written ଛତା (chatā), with the short vowel sign."
+    examples:
+      "ମୋ ଛତା ବଡ଼।": "My umbrella is big."
+      "ମା ଛତା ଆଣନ୍ତି।": "Mother brings the umbrella."
+  "or-5309":
+    native: "shoe"
+    notes:
+      "n1": "A shoe. The sound of ତ (ta) is the dental t."
+    examples:
+      "ମୋ ଜୋତା ନୂଆ।": "My shoes are new."
+      "ଜୋତା ଘର ବାହାରେ ଅଛି।":
+        native: "The shoes are outside the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5310":
+    native: "phone"
+    notes:
+      "n1": "A phone, the English word. ଫୋନ କରିବା (phona karibā) is to make a call."
+    examples:
+      "ମୋ ଫୋନ ନୂଆ।": "My phone is new."
+      "ମୁଁ ମାକୁ ଫୋନ କରେ।": "I call mother on the phone."
+  "or-5311":
+    native: "computer"
+    notes:
+      "n1": "A computer, the English word."
+    examples:
+      "ମୋ ଅଫିସରେ କମ୍ପ୍ୟୁଟର ଅଛି।":
+        native: "There is a computer in my office."
+        bases:
+          "ଅଫିସରେ": "office"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "କମ୍ପ୍ୟୁଟର ବଡ଼।": "The computer is big."
+  "or-5312":
+    native: "television"
+    notes:
+      "n1": "A television. In speech it is often shortened, as in English."
+    examples:
+      "ଘରେ ଟେଲିଭିଜନ ଅଛି।":
+        native: "There is a television at home."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ ଟେଲିଭିଜନ ଦେଖେ।": "I watch television."
+  "or-5313":
+    native: "camera"
+    notes:
+      "n1": "A camera, the English word."
+    examples:
+      "ମୋ ପାଖରେ କାମେରା ଅଛି।":
+        native: "I have a camera."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "କାମେରା ନୂଆ।": "The camera is new."
+  "or-5314":
+    native: "photo"
+    notes:
+      "n1": "A photo. ଫଟୋ ଉଠାଇବା (phaṭo uṭhāibā) is to take a photo."
+    examples:
+      "ମୁଁ ଫଟୋ ଦେଖେ।": "I look at the photo."
+      "ଏହି ଫଟୋ ସୁନ୍ଦର।": "This photo is beautiful."
+  "or-5315":
+    native: "mirror"
+    notes:
+      "n1": "A mirror. ଦର୍ପଣ (darpaṇa) is the formal word."
+    examples:
+      "ମୁଁ ଆଇନାରେ ଦେଖେ।":
+        native: "I look in the mirror."
+        bases:
+          "ଆଇନାରେ": "mirror"
+      "ଆଇନା ବଡ଼।": "The mirror is big."
+  "or-5316":
+    native: "clock; watch"
+    notes:
+      "n1": "A clock or a watch. The ଡ଼ (ṛa) is the flap. ଘଣ୍ଟା (ghaṇṭā) is the hour."
+    examples:
+      "ଘଡ଼ି ଘର ଭିତରେ ଅଛି।":
+        native: "The clock is inside the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୋ ଘଡ଼ି ନୂଆ।": "My watch is new."
+  "or-5317":
+    native: "bucket"
+    notes:
+      "n1": "A bucket for water."
+    examples:
+      "ବାଲଟିରେ ପାଣି ଅଛି।":
+        native: "There is water in the bucket."
+        bases:
+          "ବାଲଟିରେ": "bucket"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ବାଲଟି ବଡ଼।": "The bucket is big."
+  "or-5318":
+    native: "bottle"
+    notes:
+      "n1": "A bottle. ଏକ ବୋତଲ ପାଣି (eka botala pāṇi) is a bottle of water."
+    examples:
+      "ମୋତେ ଏକ ବୋତଲ ପାଣି ଦରକାର।": "I need a bottle of water."
+      "ବୋତଲ ଛୋଟ।": "The bottle is small."
+  "or-5319":
+    native: "glass; tumbler"
+    notes:
+      "n1": "A drinking glass or metal tumbler. ଏକ ଗିଲାସ ପାଣି (eka gilāsa pāṇi) is a glass of water."
+    examples:
+      "ମୋତେ ଏକ ଗିଲାସ ପାଣି ଦିଅ।": "Give me a glass of water."
+      "ଗିଲାସ ଛୋଟ।": "The glass is small."
+  "or-5320":
+    native: "plate"
+    notes:
+      "n1": "A plate, usually of metal, on which a meal is served."
+    examples:
+      "ଥାଳିରେ ଭାତ ଅଛି।":
+        native: "There is rice on the plate."
+        bases:
+          "ଥାଳିରେ": "plate"
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଥାଳି ବଡ଼।": "The plate is big."
+  "or-5321":
+    native: "spoon"
+    notes:
+      "n1": "A spoon."
+    examples:
+      "ମୁଁ ଚାମଚରେ ଖାଏ।":
+        native: "I eat with a spoon."
+        bases:
+          "ଚାମଚରେ": "spoon"
+      "ଚାମଚ ଥାଳି ଉପରେ ଅଛି।":
+        native: "The spoon is on the plate."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5322":
+    native: "knife"
+    notes:
+      "n1": "A knife. The ending is a long ī."
+    examples:
+      "ମୁଁ ଛୁରୀରେ କାଟେ।":
+        native: "I cut with a knife."
+        bases:
+          "ଛୁରୀରେ": "knife"
+      "ଛୁରୀ ତାଲା ପାଖରେ ଅଛି।":
+        native: "The knife is near the lock."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5323":
+    native: "scissors"
+    notes:
+      "n1": "A pair of scissors. The word is one for the pair."
+    examples:
+      "ମୋ ପାଖରେ କତୁରୀ ଅଛି।":
+        native: "I have scissors."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମୁଁ କତୁରୀରେ କାଗଜ କାଟେ।":
+        native: "I cut paper with scissors."
+        bases:
+          "କତୁରୀରେ": "scissors"
+  "or-5324":
+    native: "broom"
+    notes:
+      "n1": "A broom for sweeping the floor. The ଡ଼ (ṛa) is the flap."
+    examples:
+      "ଝାଡ଼ୁ ଘର ବାହାରେ ଅଛି।":
+        native: "The broom is outside the house."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ମା ଝାଡ଼ୁ ଆଣନ୍ତି।": "Mother brings the broom."
+  "or-5325":
+    native: "rope"
+    notes:
+      "n1": "A rope. The ଡ଼ (ṛa) is the flap."
+    examples:
+      "ମୁଁ ଦଉଡ଼ି ବାନ୍ଧେ।": "I tie the rope."
+      "ଦଉଡ଼ି ଲମ୍ବା।": "The rope is long."
+  "or-5326":
+    native: "soap"
+    notes:
+      "n1": "Soap. ମୁଁ ସାବୁନରେ ହାତ ଧୋଏ (mũ sābunare hāta dhoe) is I wash my hands with soap."
+    examples:
+      "ମୁଁ ସାବୁନରେ ହାତ ଧୋଏ।":
+        native: "I wash my hands with soap."
+        bases:
+          "ସାବୁନରେ": "soap"
+      "ସାବୁନ ଛୋଟ।": "The soap is small."
+  "or-5327":
+    native: "glasses; spectacles"
+    notes:
+      "n1": "A pair of spectacles, one word for the pair."
+    examples:
+      "ବାପାଙ୍କ ଚଷମା ନୂଆ।": "Father's glasses are new."
+      "ମୁଁ ଚଷମା ଖୋଜେ।": "I look for my glasses."
+  "or-5328":
+    native: "mobile phone"
+    notes:
+      "n1": "A mobile phone. It is the English word; a phone of any kind is ଫୋନ (phona)."
+    examples:
+      "ମୋ ମୋବାଇଲ୍ ନୂଆ।": "My mobile is new."
+      "ମୋବାଇଲ୍ ମୋ ପାଖରେ ଅଛି।":
+        native: "I have my mobile."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5329":
+    native: "toy"
+    notes:
+      "n1": "A toy. ପିଲା ଖେଳନା ସହିତ ଖେଳେ (pilā kheḷanā sahita kheḷe) is the child plays with a toy."
+    examples:
+      "ପିଲା ଖେଳନା ସହିତ ଖେଳେ।": "The child plays with a toy."
+      "ଖେଳନା ଛୋଟ।": "The toy is small."
+  "or-5330":
+    native: "kite"
+    notes:
+      "n1": "A kite flown on a string."
+    examples:
+      "ମୋ ଭାଇ ଗୁଡ଼ି କିଣେ।": "My brother buys a kite."
+      "ମୋ ଗୁଡ଼ି ଲାଲ।": "My kite is red."
+  "or-5331":
+    native: "glass (material)"
+    notes:
+      "n1": "Glass, the material, as in a window or a bottle. ଗିଲାସ (gilāsa) is a vessel to drink from."
+    examples:
+      "ଏହି ଗିଲାସ କାଚର।":
+        native: "This glass is made of glass."
+        bases:
+          "କାଚର": "glass (material)"
+      "କାଚ ଓଦା।": "The glass is wet."
+  "or-5332":
+    native: "iron"
+    notes:
+      "n1": "Iron, the metal. Odisha has much iron ore."
+    examples:
+      "ଏହି ତାଲା ଲୁହାର।":
+        native: "This lock is made of iron."
+        bases:
+          "ଲୁହାର": "iron"
+      "ଲୁହା ଭାରି।": "Iron is heavy."
+  "or-5333":
+    native: "gold"
+    notes:
+      "n1": "Gold. It is the word for the metal and for gold ornaments."
+    examples:
+      "ସୁନା ମହଙ୍ଗା।": "Gold is expensive."
+      "ମା ପାଖରେ ସୁନା ଅଛି।":
+        native: "Mother has gold."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+  "or-5334":
+    native: "silver"
+    notes:
+      "n1": "Silver. Silver filigree work of Cuttack is well known."
+    examples:
+      "ରୂପା ସୁନା ପରି ମହଙ୍ଗା ନୁହେଁ।":
+        native: "Silver is not as expensive as gold."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+      "ରୂପା ଧଳା।": "Silver is white."
+  "or-5335":
+    native: "wood"
+    notes:
+      "n1": "Wood, the material and firewood."
+    examples:
+      "ଏହି ଘର କାଠର।":
+        native: "This house is made of wood."
+        bases:
+          "କାଠର": "wood"
+      "କାଠ ଭାରି ନୁହେଁ।":
+        native: "Wood is not heavy."
+        bases:
+          "ନୁହେଁ": "is not; are not"
+  "or-5336":
+    native: "stone"
+    notes:
+      "n1": "A stone, and stone as a material."
+    examples:
+      "ମନ୍ଦିର ପଥରର।":
+        native: "The temple is made of stone."
+        bases:
+          "ପଥରର": "stone"
+      "ପଥର ଭାରି।": "The stone is heavy."
+  "or-5337":
+    native: "brick"
+    notes:
+      "n1": "A brick. A house of brick is a କୋଠା (koṭhā)."
+    examples:
+      "କୋଠା ଇଟାର।":
+        native: "The building is made of brick."
+        bases:
+          "ଇଟାର": "brick"
+      "ଇଟା ଲାଲ।": "The brick is red."
+  "or-5338":
+    native: "wheel"
+    notes:
+      "n1": "A wheel. A cycle and a car each have wheels."
+    examples:
+      "ସାଇକେଲର ଦୁଇଟି ଚକ ଅଛି।":
+        native: "A bicycle has two wheels."
+        bases:
+          "ଅଛି": "to be (somewhere); to exist; to have"
+      "ଚକ ଗୋଲ।": "The wheel is round."
+  "or-5339":
+    native: "machine; device"
+    notes:
+      "n1": "A machine or a device. The conjunct ନ୍ତ୍ର (ntra) is n, t and r joined."
+    examples:
+      "ଏହି ଯନ୍ତ୍ର ନୂଆ।": "This machine is new."
+      "ଯନ୍ତ୍ର ବଡ଼ ଏବଂ ଭାରି।": "The machine is big and heavy."
