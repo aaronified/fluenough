@@ -20,13 +20,16 @@ import 'package:flutter_test/flutter_test.dart';
 import 'support/harness.dart';
 
 const String _big = 'test/fixtures/dictionary_big';
+const String _letters = 'test/fixtures/dictionary_letters';
 
 class _BigFetcher implements DeckFetcher {
-  const _BigFetcher();
+  const _BigFetcher([this.folder = _big]);
+
+  final String folder;
 
   @override
   Future<Fetched> fetch(String path, {bool fresh = false}) async {
-    final file = File('$_big/${path.substring('dictionaries/'.length)}');
+    final file = File('$folder/${path.substring('dictionaries/'.length)}');
     if (!file.existsSync()) return const Fetched.failed(FetchFailure.notFound);
     return Fetched(file.readAsBytesSync());
   }
@@ -48,12 +51,12 @@ double _offset(WidgetTester tester) =>
 Finder get _bubble =>
     find.byWidgetPredicate((w) => w is Text && w.style?.fontSize == 34);
 
-Future<void> _open(WidgetTester tester) async {
+Future<void> _open(WidgetTester tester, [String folder = _big]) async {
   usePhone(tester, textScale: 1.4);
   tester.view.physicalSize = const Size(390 * 3, 760 * 3);
   final service = DictionaryService(
     packs: DictionaryPacks(
-      fetcher: const _BigFetcher(),
+      fetcher: _BigFetcher(folder),
       store: MemoryDictionaryStore(),
       appVersion: '0.14.0',
     ),
@@ -119,5 +122,60 @@ void main() {
       await tester.pumpAndSettle();
       expect(_bubble, findsNothing);
     }
+  });
+
+  testWidgets('after a rail jump every letter on the screen shows its words', (
+    tester,
+  ) async {
+    await _open(tester, _letters);
+    final rail = tester.widget<AlphabetRail>(find.byType(AlphabetRail));
+    expect(rail.sections, hasLength(26));
+    final height =
+        tester.view.physicalSize.height / tester.view.devicePixelRatio;
+    for (final pick in <int>[10, 3, 20]) {
+      rail.onPick(pick);
+      await tester.pumpAndSettle();
+      var seen = 0;
+      for (final letter in 'abcdefghijklmnopqrstuvwxyz'.split('')) {
+        final header = find.descendant(
+          of: _onWords(find.byType(CustomScrollView)),
+          matching: find.text(letter.toUpperCase()),
+        );
+        if (header.evaluate().isEmpty) continue;
+        final top = tester.getTopLeft(header.first).dy;
+        // The header is under the search pill's row when it is pinned.
+        if (top < 100 || top >= height) continue;
+        seen++;
+        expect(
+          _onWords(find.text('${letter}0000')),
+          findsOneWidget,
+          reason: 'letter $letter at $top has no words on the screen',
+        );
+      }
+      expect(seen, greaterThan(0));
+    }
+  });
+
+  testWidgets('a fling across letters keeps moving over their borders', (
+    tester,
+  ) async {
+    await _open(tester, _letters);
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(1);
+    await tester.pumpAndSettle();
+    final start = _offset(tester);
+    await tester.fling(_listScrollable, const Offset(0, -300), 8000);
+    final seen = <double>[_offset(tester)];
+    for (var i = 0; i < 40; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      seen.add(_offset(tester));
+    }
+    // Moving the whole time: no frame of the first 40 stands still.
+    for (var i = 1; i < seen.length; i++) {
+      expect(seen[i], greaterThan(seen[i - 1]), reason: 'stalled at frame $i');
+    }
+    await tester.pumpAndSettle();
+    // Far enough to have crossed at least two letters (each one 3 to 14
+    // words of about 100 px).
+    expect(_offset(tester) - start, greaterThan(2200));
   });
 }

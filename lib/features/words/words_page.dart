@@ -736,49 +736,58 @@ class _DictionaryViewState extends State<_DictionaryView> {
       final first = built.keys.reduce(math.min);
       best = first == 0 ? 0 : first - 1;
     }
-    if (best != _active && mounted) _moveTo(best);
-  }
-
-  /// Makes [best] the active letter while the list scrolls by itself. The
-  /// letters near it are drawn as rows and the others as one blank block of
-  /// their estimated height, so a letter that comes into the window changes
-  /// the height above the screen; the list is put back where it was.
-  void _moveTo(int best) {
-    final before = (_builtOffsets()[best] ?? 0) - _scroll.offset;
-    setState(() {
-      _active = best;
-      _byScroll = true;
-    });
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted || _jumping || !_scroll.hasClients) return;
-      final now = _builtOffsets()[best];
-      if (now == null) return;
-      final position = _scroll.position;
-      final to = math.max(
-        position.minScrollExtent,
-        math.min(now - before, position.maxScrollExtent),
-      );
-      if ((to - position.pixels).abs() > 1) _scroll.jumpTo(to);
-    });
+    final moved = _updateRange(built);
+    if ((best != _active || moved) && mounted) {
+      // Only a rebuild: the list is never moved from here, so a fling goes on.
+      setState(() => _active = best);
+    }
   }
 
   /// How tall a letter's words are, about, for a letter that is not drawn as
-  /// rows: the list jumps to its header, whose place is then exact.
+  /// rows, and the height of a row that is not read yet: the same number, so
+  /// that a letter changing between the two keeps its height.
   double _rowEstimate(BuildContext context) =>
       88 * MediaQuery.textScalerOf(context).scale(16) / 16;
 
-  /// Whether letter [i] is drawn as rows: the active one and the next.
-  /// Every other letter is a blank block, so that a jump over thousands of
-  /// words lays out only a few hundred rows, never all of those between.
-  ///
-  /// The letter before it is drawn only once the list has been scrolled by
-  /// hand: after a jump, rows above the screen that are read late would change
-  /// their height and push the letter away from the top.
-  bool _drawn(int i) =>
-      i == _active || i == _active + 1 || (_byScroll && i == _active - 1);
+  /// The letters drawn as rows: the first and last whose words overlap the
+  /// screen, a screen above and a screen below (see [_updateRange]). Every
+  /// other letter is one blank block, so that a jump over thousands of words
+  /// lays out only a few hundred rows, never all of those between.
+  int _lo = 0;
+  int _hi = 1;
 
-  /// Whether the active letter was reached by scrolling, not by a jump.
-  bool _byScroll = false;
+  bool _drawn(int i) => i >= _lo && i <= _hi;
+
+  /// The height each letter's words were last seen to have, for the block
+  /// that stands in for them: a letter that is no longer drawn keeps it, so
+  /// that nothing above the screen changes height when it goes.
+  final Map<int, double> _measured = <int, double>{};
+
+  /// Works out which letters overlap the screen, with a screen of room each
+  /// way, from the places of the letters [built]. True when that changed.
+  bool _updateRange(Map<int, double> built) {
+    if (!_scroll.hasClients || built.isEmpty || _sections.isEmpty) return false;
+    final position = _scroll.position;
+    final room = position.viewportDimension;
+    final top = position.pixels - room;
+    final bottom = position.pixels + position.viewportDimension + room;
+    var lo = _sections.length;
+    var hi = -1;
+    for (var i = 0; i < _sections.length; i++) {
+      final start = built[i];
+      if (start == null) continue;
+      final end = built[i + 1] ?? double.infinity;
+      if (end >= top && start <= bottom) {
+        lo = math.min(lo, i);
+        hi = math.max(hi, i);
+      }
+    }
+    if (hi < 0) return false;
+    if (lo == _lo && hi == _hi) return false;
+    _lo = lo;
+    _hi = hi;
+    return true;
+  }
 
   /// The letter the list was last asked to take to.
   int? _wanted;
@@ -799,7 +808,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
     if (mounted) {
       setState(() {
         _active = target;
-        _byScroll = false;
+        _lo = target;
+        _hi = math.min(target + 1, _sections.length - 1);
       });
     }
     if (_jumpBusy) return;
@@ -828,6 +838,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
         }
       }
       _lastWanted = want;
+      if (_updateRange(_builtOffsets())) setState(() {});
       again = _settled < 2 && ++_steps < 40;
     } finally {
       if (again) {
@@ -856,8 +867,12 @@ class _DictionaryViewState extends State<_DictionaryView> {
     );
   }
 
+  /// The height of a row that is not read yet ([_rowEstimate]).
+  double _rowHeight = 88;
+
   Widget _row(DictionaryPackReader reader, int n) => _WordRow(
     key: ValueKey<int>(n),
+    placeholder: _rowHeight,
     group: () => _group(reader, n),
     levels: _levels,
     standing: _standing,
@@ -936,10 +951,19 @@ class _DictionaryViewState extends State<_DictionaryView> {
         ),
       ];
     }
+    _rowHeight = _rowEstimate(context);
     final scaler = MediaQuery.textScalerOf(context);
     final headerExtent =
         (scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18)
             .ceilToDouble();
+    final places = _builtOffsets();
+    for (var i = 0; i + 1 < _sections.length; i++) {
+      final start = places[i];
+      final next = places[i + 1];
+      if (_drawn(i) && start != null && next != null) {
+        _measured[i] = math.max(0.0, next - start - headerExtent);
+      }
+    }
     return <Widget>[
       for (final (i, section) in _sections.indexed)
         // One group for a letter: its header pins only while its words are
@@ -972,7 +996,9 @@ class _DictionaryViewState extends State<_DictionaryView> {
               )
             else
               SliverToBoxAdapter(
-                child: SizedBox(height: section.count * _rowEstimate(context)),
+                child: SizedBox(
+                  height: _measured[i] ?? section.count * _rowHeight,
+                ),
               ),
           ],
         ),
@@ -1259,12 +1285,15 @@ class _DictionaryViewState extends State<_DictionaryView> {
 class _WordRow extends StatefulWidget {
   const _WordRow({
     super.key,
+    required this.placeholder,
     required this.group,
     required this.levels,
     required this.standing,
     required this.onTap,
   });
 
+  /// The height of the row until its words are read.
+  final double placeholder;
   final Future<List<DictionaryEntry>?> Function() group;
   final Map<int, MasteryLevel>? levels;
   final DictionaryStanding? standing;
@@ -1287,7 +1316,7 @@ class _WordRowState extends State<_WordRow> {
 
   @override
   Widget build(BuildContext context) {
-    if (!_reading) return const SizedBox(height: 72);
+    if (!_reading) return SizedBox(height: widget.placeholder);
     final levels = widget.levels;
     final standing = widget.standing;
     return FutureBuilder<List<DictionaryEntry>?>(
@@ -1296,7 +1325,9 @@ class _WordRowState extends State<_WordRow> {
         final entries = snapshot.data;
         if (entries == null) {
           return SizedBox(
-            height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
+            height: snapshot.connectionState == ConnectionState.done
+                ? 0
+                : widget.placeholder,
           );
         }
         MasteryLevel? level;
