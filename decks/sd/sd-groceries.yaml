@@ -1,0 +1,86 @@
+schema: 1
+id: "sd-groceries"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "groceries"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-3059"
+    target: "شڪر"
+    reading: "śukru"
+    ipa: "ʃʊkrʊ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي شڪر آهي"
+        reading: "hī śukru āhe"
+        ipa: "hiː ʃʊkrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3060"
+    target: "بوتل"
+    reading: "botal"
+    ipa: "boːt̪əl"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي بوتل آهي"
+        reading: "hī botal āhe"
+        ipa: "hiː boːt̪əl ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3061"
+    target: "ٿيلو"
+    reading: "thelo"
+    ipa: "t̪ʰeːloː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ٿيلو آهي"
+        reading: "hī thelo āhe"
+        ipa: "hiː t̪ʰeːloː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+      - target: "هي منهنجو ٿيلو آهي"
+        reading: "hī muṁhiñjo thelo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː t̪ʰeːloː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+  - id: "sd-3062"
+    target: "ٽوڪري"
+    reading: "ṭokarī"
+    ipa: "ʈoːkəriː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ٽوڪري آهي"
+        reading: "hī ṭokarī āhe"
+        ipa: "hiː ʈoːkəriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+  - id: "sd-3063"
+    target: "ٽوڪرو"
+    reading: "ṭokiro"
+    ipa: "ʈoːkɪroː"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ٽوڪرو آهي"
+        reading: "hī ṭokiro āhe"
+        ipa: "hiː ʈoːkɪroː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }

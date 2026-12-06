@@ -97,11 +97,8 @@ units:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Sindhi showing gender agreement" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Sindhi showing gender agreement" } }
-  - planned: { id: "sd-groceries", theme: "groceries", words: 17 }
-    listening_passages:
-      - { id: "groceries-heard", text: { "en": "A short spoken passage in Sindhi on the theme groceries" } }
-    reading_passages:
-      - { id: "groceries-text", text: { "en": "A short written text in Sindhi on the theme groceries" } }
+  - decks: ["sd-groceries", "*"]
+    words: 17
   - planned: { id: "sd-market", theme: "market", words: 8 }
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Sindhi on the theme market" } }
