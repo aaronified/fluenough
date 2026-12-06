@@ -621,3 +621,38 @@
     # `agree` guard.
     name: "Standard Odia; no Wiktionary form is taken (rules only)"
     untagged: false
+
+"mai":
+  dump: "Maithili"
+  variety:
+    # Rules only, as Nepali, Odia and Punjabi: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported (the kaikki
+    # Maithili dump is a 404, Wiktionary holds about 110 usable entries), and
+    # every Maithili card takes its narrow form from
+    # decks/mai/mai-phonetics.yaml (on decks-live), in one convention. The
+    # broad `ipa` comes from `maithili()` in tools/transcribe.py (PR #1862):
+    # ə for the inherent vowel, a weak ᵊ for a medial or kept final schwa,
+    # t͡ɕ t͡ɕʰ d͡ʑ d͡ʑʱ for the palatal series, and ɾ already written for र.
+    # The rules file may hold only what en.wikipedia.org "Maithili language"
+    # (Phonology, Consonants; CC BY-SA 4.0, read 2026-12-06, citing Grierson
+    # 1909 and Yadav 1996) states and the derive tool can express:
+    #   1. /ɖ ɖʱ/ are defective phonemes: "occurring intervocalically and
+    #      word finally only if preceded by a nasal consonant"; "word
+    #      finally and postvocalically /ɖʱ/ surfaces as [ɽʱ~rʱ]"; "non-
+    #      initially, both are interchangeable with [ɽ~ɾ] and [ɽʱ~rʱ]". The
+    #      rules file writes the flaps ɽ ɽʱ after a vowel, and not after a
+    #      nasal (consonant or nasalised vowel) and not for a geminate ɖɖ.
+    # Left out, with the reason: intervocalic r as the tap ɾ (the broad ipa
+    # already writes ɾ for every र, as the page says r is "usually pronounced
+    # as an alveolar tap"), the rr/ɽ interchange ([rʱ], "~" free variation),
+    # nasal vowels next to a nasal consonant (the page says all vowels "are
+    # realised as nasal" there, but gives no limit on distance or position,
+    # and the deck writes ã for ँ only), ɕ ʂ for श ष (the engine already
+    # writes the two contexts the page names), the swap of ऐ औ with ए ओ
+    # ("often", no context), ɔ against ə or o by dialect, the transposed final
+    # i or u (a recent colloquial change), unreleased finals, the weak ᵊ
+    # (already marked) and any stress (none stated). This entry was not
+    # measured against a Wiktionary dump: flip `untagged` to true only after
+    # such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Maithili (Devanagari); no Wiktionary form is taken (rules only)"
+    untagged: false
