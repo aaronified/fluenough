@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- **Achievements are easier to find and read.** Progress now has an "Achievements" heading with how many you have unlocked, the latest one says what it was for, the level card is labelled "Course level", and a streak you have not kept up now goes back to 0 instead of staying at 6 of 7.
+- **Achievements are easier to find.** Progress now has an "Achievements" heading with how many you have unlocked, and a streak you have stopped keeping up goes back to 0 instead of staying at 6 of 7.
+- **Words tab hang fixed.** The Words tab no longer freezes when you open it or jump to a far letter.
+- **The tab you are on is easier to see.** In the bottom bar every tab now swaps its outline icon for a filled one when selected, including Words and Decks, which barely changed before.
 
 ## [0.15.0] - 2026-12-05
 

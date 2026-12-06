@@ -44,12 +44,15 @@ class DictionaryHit {
 /// the one shard; an entry is read from its own shard. Pure Dart, written
 /// against the format page and `tools/dictionary_pack.py`, not the builder.
 class DictionaryPackReader {
-  DictionaryPackReader._(this.manifest, this._read);
+  DictionaryPackReader._(this.manifest, this._read, this._cacheShards);
 
   /// Reads the manifest and returns a reader over the pack [read] gives.
   /// Throws a [DictionaryFormatException] when the manifest is missing,
   /// damaged or of a format this app does not read.
-  static Future<DictionaryPackReader> open(PackFileRead read) async {
+  static Future<DictionaryPackReader> open(
+    PackFileRead read, {
+    int cacheShards = 12,
+  }) async {
     final bytes = await read('manifest.json');
     if (bytes == null) {
       throw const DictionaryFormatException('the pack has no manifest');
@@ -60,7 +63,11 @@ class DictionaryPackReader {
     } on FormatException {
       throw const DictionaryFormatException('the manifest is not UTF-8');
     }
-    return DictionaryPackReader._(PackManifest.parse(text), read);
+    return DictionaryPackReader._(
+      PackManifest.parse(text),
+      read,
+      cacheShards < 1 ? 1 : cacheShards,
+    );
   }
 
   final PackManifest manifest;
@@ -68,8 +75,9 @@ class DictionaryPackReader {
 
   /// Decoded shards, the last few: a search touches an index shard and a
   /// few entry shards, and typing the next letter touches the same ones.
-  final Map<String, List<String>> _cache = <String, List<String>>{};
-  static const int _cacheShards = 12;
+  final Map<String, Future<List<String>>> _cache =
+      <String, Future<List<String>>>{};
+  final int _cacheShards;
 
   /// [text] as the pack's keys are folded.
   String fold(String text) => foldKey(
@@ -344,12 +352,30 @@ class DictionaryPackReader {
   }
 
   /// The lines of the gzip shard [file], from the cache or decoded.
-  Future<List<String>> _lines(String file) async {
+  Future<List<String>> _lines(String file) {
+    // The future is kept before it is awaited, so that many calls on a cold
+    // shard at once share one read and one decode.
     final cached = _cache.remove(file);
     if (cached != null) {
       _cache[file] = cached;
       return cached;
     }
+    final decoding = _decode(file);
+    _cache[file] = decoding;
+    // A failed read is not kept: the next call tries again.
+    decoding.then<void>(
+      (_) {},
+      onError: (Object _) {
+        if (identical(_cache[file], decoding)) _cache.remove(file);
+      },
+    );
+    while (_cache.length > _cacheShards) {
+      _cache.remove(_cache.keys.first);
+    }
+    return decoding;
+  }
+
+  Future<List<String>> _decode(String file) async {
     final bytes = await _read(file);
     if (bytes == null) throw DictionaryFormatException('$file is missing');
     final List<String> lines;
@@ -359,10 +385,6 @@ class DictionaryPackReader {
       throw DictionaryFormatException('$file cannot be read');
     }
     if (lines.isNotEmpty && lines.last.isEmpty) lines.removeLast();
-    _cache[file] = lines;
-    while (_cache.length > _cacheShards) {
-      _cache.remove(_cache.keys.first);
-    }
     return lines;
   }
 }
