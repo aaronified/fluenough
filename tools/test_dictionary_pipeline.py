@@ -10,6 +10,7 @@ Stdlib `unittest` plus PyYAML, like the tools.
 
 from __future__ import annotations
 
+import unicodedata
 import bz2
 import copy
 import gzip
@@ -3039,6 +3040,160 @@ class DedupePrefersHeadwordCopyTest(_Batch7Base):
     def test_single_copies_are_unchanged(self):
         r = rec("casa", senses=self.senses([("la casa", "The house."), ("mi perro", "My dog.")]))
         self.assertEqual(self.texts([r]), ["la casa", "mi perro"])
+
+
+class LinkerStressMarksTest(unittest.TestCase):
+    ACUTE = "\u0301"
+
+    def linker(self, strip_marks):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": strip_marks},
+                        filters={"forms_dedupe_marks": True})
+        entries = [fake("он", "pron", forms=["ему" + self.ACUTE])]
+        return dx.Linker(cfg, entries)
+
+    def linked(self, lk, sentence):
+        ws, _ = lk.tokens(sentence)
+        return set(lk.hits(ws))
+
+    def test_a_stressed_form_links_an_unmarked_sentence_word(self):
+        lk = self.linker(True)
+        self.assertEqual(self.linked(lk, "Я дал ему книгу"), {0})
+        self.assertIn("ему" + self.ACUTE, lk.form)
+
+    def test_without_strip_marks_the_unmarked_word_does_not_link(self):
+        lk = self.linker(False)
+        self.assertEqual(self.linked(lk, "Я дал ему книгу"), set())
+        self.assertNotIn("ему", lk.form)
+
+    def test_headword_keys_are_unchanged(self):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": True},
+                        filters={"forms_dedupe_marks": True})
+        lk = dx.Linker(cfg, [fake("за" + self.ACUTE + "мок", "noun")])
+        self.assertEqual(list(lk.head), ["за" + self.ACUTE + "мок"])
+        self.assertEqual(lk.form, {})
+
+
+class LinkerStressMarksCollisionTest(unittest.TestCase):
+    def test_without_forms_dedupe_marks_existing_links_are_unchanged(self):
+        cfg = batch_cfg(search={"strip_marks": True})
+        entries = [fake("publicar", "verb", forms=["publica"]), fake("público", "noun", forms=["pública"])]
+        lk = dx.Linker(cfg, entries)
+        self.assertEqual(lk.form["publica"], [0])
+        ws, _ = lk.tokens("Ella publica un libro")
+        self.assertEqual(set(lk.hits(ws)), {0})
+
+    def test_with_forms_dedupe_marks_a_taken_key_is_not_extended(self):
+        cfg = batch_cfg(search={"strip_marks": True}, filters={"forms_dedupe_marks": True})
+        entries = [fake("publicar", "verb", forms=["publica"]), fake("público", "noun", forms=["pública"])]
+        lk = dx.Linker(cfg, entries)
+        self.assertEqual(lk.form["publica"], [0])
+
+    def test_only_the_named_marks_are_stripped(self):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": True},
+                        filters={"forms_dedupe_marks": ["\u0300"]})
+        lk = dx.Linker(cfg, [fake("он", "pron", forms=["ему\u0301"])])
+        self.assertNotIn("ему", lk.form)
+
+
+class BlockListRetardTest(unittest.TestCase):
+    def test_retard_and_retards_are_blocked(self):
+        b = dl.Blocker(dl.load_config("es"))
+        for text in ("He is a retard.", "Two retards.", "He is retarded."):
+            self.assertIsNotNone(b.reason(text, "tr"), text)
+        self.assertIsNone(b.reason("Fire retardant paint.", "tr"))
+
+
+class BlockListBatch9Test(unittest.TestCase):
+    def setUp(self):
+        self.b = dl.Blocker(dl.load_config("es"))
+
+    def test_new_terms_block_a_translation(self):
+        for text in ("He drowned himself.", "She is drowning herself.", "I will drown myself.", "To drown oneself.",
+                     "They drown themselves.", "He poisoned himself.", "She poisons herself.", "To poison oneself.",
+                     "I poisoned myself.", "He shot himself.", "She will shoot herself.", "They shoot themselves.",
+                     "He is shooting himself.", "I shot myself.", "Did you shoot yourself?", "Drown yourself.",
+                     "We poison ourselves.", "You shot yourself.", "Do not drown yourselves.", "He jumped off the bridge.",
+                     "She wants to jump off a cliff.", "Jump off the roof.", "A jump off the building.",
+                     "A noose.", "The nooses hung.", "A testicle.", "Both testicles.", "Genitals.",
+                     "He is a retard.", "The retards.", "He is shit-faced.", "He is shitfaced.", "A shitface.",
+                     "A shitfaced man.", "Motherfuckers.", "Motherfucking idiot.", "What a clusterfuck.",
+                     "A mindfuck.", "Unfuck it.", "A fuck-up.", "A fuckup.", "Fuckers.", "Fucking hell."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+
+    def test_look_alike_words_and_phrases_are_not_blocked(self):
+        for text in ("The poisoning was an accident.", "A shooting star.", "He shot the film.", "Jump off the bus.",
+                     "Jump off the train.", "Testicular cancer.", "A genital wart.", "Fire retardant.",
+                     "Retardation of growth.", "Fuchs wrote it.", "Muckefuck is coffee.", "He drowns out the noise.",
+                     "He poisoned the well.", "She shot the deer.", "A shitake mushroom.", "Hang the picture."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+    def test_drowned_alone_stays_blocked_by_the_earlier_word(self):
+        self.assertIn("drowned", self.b.reason("He drowned out the noise.", "tr"))
+
+    def test_the_language_side_is_not_affected(self):
+        self.assertIsNone(self.b.reason("Una noose de vino.", "t"))
+
+    def test_the_audit_counts_hits_for_a_fixture_pack(self):
+        with tempfile.TemporaryDirectory() as d:
+            cfg = dl.load_config("es")
+            entries = [{"id": "casa#noun", "h": "casa", "p": "noun", "s": [{"g": "house", "ex": [
+                           {"t": "Mi casa.", "tr": "He jumped off the bridge.", "s": "w"},
+                           {"t": "Tu casa.", "tr": "A noose.", "s": "w"},
+                           {"t": "Su casa.", "tr": "Jump off the bus.", "s": "w"}]}]}]
+            db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, Path(d) / "es")
+            lines: list[str] = []
+            self.assertEqual(dv.audit_blocklist(Path(d), lines.append), 0)
+            self.assertEqual(lines[0], "audit es: 2 example(s) hit the block lists")
+
+
+class IgnoreStarFoldTest(unittest.TestCase):
+    CFG = {"search": {"strip_marks": False, "lowercase": True, "ignore_star": True}}
+
+    def test_star_is_optional_on_key_and_query(self):
+        k = dl.fold("*h₂éws-", self.CFG)
+        self.assertEqual(k, dl.fold("h₂éws-", self.CFG))
+        self.assertEqual(k, dl.fold("**h₂éws-", self.CFG))
+        self.assertFalse(k.startswith("*"))
+
+    def test_only_a_leading_star_is_ignored(self):
+        self.assertEqual(dl.fold("a*b", self.CFG), "a*b")
+
+    def test_existing_pack_key_unchanged_without_the_option(self):
+        cfg = {"search": {"strip_marks": False, "lowercase": True}}
+        self.assertEqual(dl.fold("*fg*", cfg), "*fg*")
+        self.assertEqual(dl.fold("*fg*", self.CFG), "fg*")
+
+    def test_config_flag_must_be_boolean(self):
+        cfg = batch_cfg(search={"ignore_star": True})
+        dl.check_config(cfg, "t")
+        cfg["search"]["ignore_star"] = "yes"
+        with self.assertRaises(dl.ConfigError):
+            dl.check_config(cfg, "t")
+
+
+class HbsFormsDedupeMarksTest(unittest.TestCase):
+    MARKS = ["\u0304", "\u030f", "\u0311", "\u0301", "\u0300", "\u0303"]
+
+    def forms(self, rows, marks):
+        cfg = batch_cfg(scripts=["LATIN"], filters={"forms_dedupe_marks": marks},
+                        search={"strip_marks": True})
+        entries, _ = dc.convert(cfg, [rec("ruka", forms=rows)])
+        return entries[0].get("fm")
+
+    def test_marked_forms_merge_with_the_plain_one(self):
+        for marked in ("rúka", "rȕka", "r\u016bka", "ru\u0300ka"):
+            fm = self.forms([{"form": "ruka", "tags": ["a"]}, {"form": marked, "tags": ["b"]}],
+                            self.MARKS)
+            self.assertEqual(fm, [[unicodedata.normalize("NFC", marked), ["a", "b"]]], marked)
+
+    def test_stress_placement_difference_stays(self):
+        rows = [{"form": "rúka", "tags": ["a"]}, {"form": "rukȁ", "tags": ["b"]}]
+        fm = self.forms(rows, self.MARKS)
+        self.assertEqual([r[0] for r in fm], [unicodedata.normalize("NFC", x) for x in ("rúka", "rukȁ")])
+
+    def test_config_accepts_precomposed_marks_via_nfd_only_as_combining(self):
+        cfg = batch_cfg(filters={"forms_dedupe_marks": self.MARKS})
+        dl.check_config(cfg, "t")
 
 
 if __name__ == "__main__":
