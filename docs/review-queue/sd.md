@@ -41,3 +41,56 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | pronouns | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 634, gloss 'friend' | deck builder, wave 2a | 2026-12-06 |
 | skipped | pronouns | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 966, gloss 'man or human' | deck builder, wave 2a | 2026-12-06 |
 | skipped | pronouns | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 82, gloss 'people' | deck builder, wave 2a | 2026-12-06 |
+| sd-1019 | family | example | derived sentence هي بابو آهي (hī bābo āhe), 'this is a father': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1020 | family | example | derived sentence هي ادو آهي (hī ado āhe), 'this is a elder brother': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1021 | family | example | derived sentence هي دادو آهي (hī dādo āhe), 'this is a elder brother': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1022 | family | example | derived sentence هي ڏاڏو آهي (hī d̄ād̄o āhe), 'this is a paternal grandfather': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1022 | family | gender | pack marks it f, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1023 | family | example | derived sentence هي ڏاڏي آهي (hī d̄ād̄ī āhe), 'this is a paternal grandmother': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1023 | family | gender | pack marks it m, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1024 | family | example | derived sentence هي نانو آهي (hī nāno āhe), 'this is a maternal grandfather': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1024 | family | gender | pack marks it f, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1025 | family | example | derived sentence هي ناني آهي (hī nānī āhe), 'this is a maternal grandmother': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1025 | family | gender | pack marks it m, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1026 | family | example | derived sentence هي چاچو آهي (hī cāco āhe), 'this is a paternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1026 | family | gender | pack marks it f, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1027 | family | example | derived sentence هي چاچي آهي (hī cācī āhe), 'this is a paternal aunt': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1028 | family | example | derived sentence هي پڦڙ آهي (hī puphaṛu āhe), 'this is a paternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1029 | family | example | derived sentence هي پڦي آهي (hī puphī āhe), 'this is a paternal aunt': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1030 | family | example | derived sentence هي ڪاڪو آهي (hī kāko āhe), 'this is a paternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1030 | family | gender | pack marks it f, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1031 | family | example | derived sentence هي مامو آهي (hī māmo āhe), 'this is a maternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1031 | family | gender | pack marks it f, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1032 | family | example | derived sentence هي مامي آهي (hī māmī āhe), 'this is a maternal aunt': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1033 | family | example | derived sentence هي ماسي آهي (hī māsī āhe), 'this is a maternal aunt': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1033 | family | gender | pack marks it m, which is left out: the pack's gender marks on kinship and people words look inverted (boy and girl, grandfather and grandmother): confirm | deck builder, wave 2a | 2026-12-06 |
+| sd-1034 | family | example | derived sentence هي ماروٽ آهي (hī māroṭu āhe), 'this is a maternal cousin': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1035 | family | example | derived sentence هي ماسات آهي (hī māsātu āhe), 'this is a maternal cousin': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1036 | family | example | derived sentence هي سوٽ آهي (hī sauṭu āhe), 'this is a paternal cousin': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1037 | family | example | derived sentence هي نڻن آهي (hī nuṇin āhe), 'this is a sister-in-law': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1038 | family | example | derived sentence هي ڀاڄائي آهي (hī bhāj̄āī āhe), 'this is a sister-in-law': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1039 | family | example | derived sentence هي ڄيٺ آهي (hī j̄eṭhu āhe), 'this is a brother-in-law': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1040 | family | example | derived sentence هي سالو آهي (hī sālo āhe), 'this is a brother-in-law': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1041 | family | example | derived sentence هي سس آهي (hī sasu āhe), 'this is a mother-in-law': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1042 | family | example | derived sentence هي جوءِ آهي (hī joy āhe), 'this is a wife': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1043 | family | example | derived sentence هي زال آهي (hī zāl āhe), 'this is a woman, wife': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1044 | family | example | derived sentence هي مڙس آهي (hī muṛasu āhe), 'this is a husband': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1045 | family | example | derived sentence هي گھوٽ آهي (hī ghoṭu āhe), 'this is a husband': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | example | each noun and adjective here has one example, not two, because no gender is written; add the second frame once the gender is checked | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2a | 2026-12-06 |
+| skipped | family | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 953, gloss 'maternal uncle' | deck builder, wave 2a | 2026-12-06 |
+| skipped | family | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1040, gloss 'sister-in-law' | deck builder, wave 2a | 2026-12-06 |
+| skipped | family | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 1100, gloss 'parents' | deck builder, wave 2a | 2026-12-06 |
+| skipped | family | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 784, gloss 'family' | deck builder, wave 2a | 2026-12-06 |
+| skipped | family | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 465, gloss 'family' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 523, gloss 'daughter's son, grandson' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 506, gloss 'daughter' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 1083, gloss 'daughter' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 217, gloss 'son' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 160, gloss 'infant, child' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 1099, gloss 'father' | deck builder, wave 2a | 2026-12-06 |
+| held | family | word | held back: over the planned count of 27; pack entry 1109, gloss 'widow' | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | word | held back: daughter, son and child (ٻال) are core family words that sit outside the first 27 in pack order: the architect may swap one in for a less common kinship word | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | word | two words for elder brother (ادو, دادو) and for each paternal and maternal kinship gloss are separate pack words; each card notes the others, confirm they should all be taught | deck builder, wave 2a | 2026-12-06 |
+| sd-1043 | family | meaning | the pack glosses it woman, wife and says to check its usage: confirm the wife sense | deck builder, wave 2a | 2026-12-06 |
