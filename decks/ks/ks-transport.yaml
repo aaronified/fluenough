@@ -1,0 +1,130 @@
+# Kashmiri A1 wave 2b (unit transport). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# Written 6 of 9 planned words. The pack has no bus, train, plane, boat (the spelling ناو is name in the first words), ticket or station. The second camel word ووٗنٛٹ (male camel) is not taught. Cards for a feminine noun or a noun the pack marks with both genders have no derived example: the pack gives only the masculine singular present of the verb to be.
+schema: 1
+id: "ks-transport"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-3007"
+    target: "گٲڑؠ"
+    reading: "gạ̄ṛ'"
+    ipa: "ɡəːɽʲ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "سُہ زانہِ نہٕ گٲڑؠ چَلاوٕنؠ"
+        reading: "suh zāni nụ gạ̄ṛ' calāvụn'"
+        ipa: "suh zaːni nɨ ɡəːɽʲ t͡ʃalaːʋɨnʲ"
+        source: "Wiktionary"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "زانہِ", base: "زانُن", reading: "zānun" }
+          - { word: "نہٕ", base: "نہٕ", reading: "nụ" }
+          - { word: "چَلاوٕنؠ", base: "چَلاوٕنؠ", reading: "calāvụn'" }
+  - id: "ks-3008"
+    target: "سَوار"
+    target_scripts: { devanagari: "सवार" }
+    reading: "savār"
+    ipa: "saʋaːr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "سُہ چھُ سَوار"
+        reading: "suh chu savār"
+        ipa: "suh t͡ʃʰu saʋaːr"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-3009"
+    target: "گُر"
+    target_scripts: { devanagari: "गुर" }
+    reading: "gur"
+    ipa: "ɡur"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3010"
+    target: "ووٗنٛٹھ"
+    target_scripts: { devanagari: "वूँठ्" }
+    reading: "vūm̐ṭh"
+    ipa: "ʋũːʈʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ووٗنٛٹھ"
+        reading: "yi chu vūm̐ṭh"
+        ipa: "ji t͡ʃʰu ʋũːʈʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون ووٗنٛٹھ"
+        reading: "yi chu myōn vūm̐ṭh"
+        ipa: "ji t͡ʃʰu mʲoːn ʋũːʈʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3011"
+    target: "کاتُر"
+    target_scripts: { devanagari: "कातुर्" }
+    reading: "kātur"
+    ipa: "kaːt̪ur"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کاتُر"
+        reading: "yi chu kātur"
+        ipa: "ji t͡ʃʰu kaːt̪ur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون کاتُر"
+        reading: "yi chu myōn kātur"
+        ipa: "ji t͡ʃʰu mʲoːn kaːt̪ur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-3012"
+    target: "خَر"
+    target_scripts: { devanagari: "ख़र" }
+    reading: "k͟har"
+    ipa: "xar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ خَر"
+        reading: "yi chu k͟har"
+        ipa: "ji t͡ʃʰu xar"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون خَر"
+        reading: "yi chu myōn k͟har"
+        ipa: "ji t͡ʃʰu mʲoːn xar"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }

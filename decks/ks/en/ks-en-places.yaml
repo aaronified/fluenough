@@ -1,0 +1,256 @@
+schema: 1
+id: "ks-en-places"
+kind: "layer"
+core: "ks-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places"
+description: "Places and place names: house, city, garden, office, school, temple, mosque, mountain, lake, island and sea. Written in the Perso-Arabic script, read from right to left. Sourced: Wiktionary / Tatoeba, not checked by a Kashmiri speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ks-3044":
+    native: "house, home"
+    notes:
+      "n1": "گَرٕ (garụ) is 'house, home' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: गरॖ (garụ). The pack marks it masculine. Some example sentences are derived frames built with the masculine present of the verb to be, and the rest are from Wiktionary; the derived ones are not taken from a source."
+    examples:
+      "یہِ چھُ گَرٕ":
+        native: "This is a house."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "میٛون گَرٕ":
+        native: "My house."
+        bases:
+          "میٛون": "my (before a masculine noun)"
+  "ks-3045":
+    native: "city, town"
+    notes:
+      "n1": "نَگَر (nagar) is 'city, town' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: नगर (nagar). The pack marks it masculine. Its example sentences are derived from the frames 'this is a city' and 'this is my city', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ نَگَر":
+        native: "This is a city."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون نَگَر":
+        native: "This is my city."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-3046":
+    native: "capital city"
+    notes:
+      "n1": "رازٕدٲنؠ (rāzụdạ̄n') is 'capital city' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: राज़ॖदॉन्य (rāzụdạ̄n'). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-3047":
+    native: "garden"
+    notes:
+      "n1": "باغ (bāġ) is 'garden' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: बाग़ (bāġ). The pack marks it masculine. Its example sentences are derived from the frames 'this is a garden' and 'this is my garden', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ باغ":
+        native: "This is a garden."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون باغ":
+        native: "This is my garden."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-3048":
+    native: "office"
+    notes:
+      "n1": "آفِس (āfis) is 'office' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: आफ़िस (āfis). The pack marks it masculine. Its example sentence is derived from the frame 'this is an office' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ آفِس":
+        native: "This is an office."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3049":
+    native: "school; college"
+    notes:
+      "n1": "ژاٹہٕ ہال (ċāṭụ hāl) is 'school; college' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: च़ाटॖहाल् (ċāṭụ hāl). The pack marks it masculine. Its example sentence is derived from the frame 'this is a school' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ ژاٹہٕ ہال":
+        native: "This is a school."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "ژاٹہٕ": "first word of the two-word term for school (the pack gives no separate meaning)"
+          "ہال": "house, hall"
+    bases:
+      "ژاٹہٕ": "first word of the two-word term for school (the pack gives no separate meaning)"
+      "ہال": "house, hall"
+  "ks-3050":
+    native: "library"
+    notes:
+      "n1": "کُتُب خانہٕ (kutub k͟hānụ) is 'library' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: कुतुबख़ानॖ (kutub k͟hānụ). The pack marks it masculine. Its example sentence is derived from the frame 'this is a library' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ کُتُب خانہٕ":
+        native: "This is a library."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "کُتُب": "first word of the two-word term for library (the pack gives no separate meaning)"
+          "خانہٕ": "second word of the two-word term for library (the pack gives no separate meaning)"
+    bases:
+      "کُتُب": "first word of the two-word term for library (the pack gives no separate meaning)"
+      "خانہٕ": "second word of the two-word term for library (the pack gives no separate meaning)"
+  "ks-3051":
+    native: "temple"
+    notes:
+      "n1": "مَنٛدَر (mam̐dar) is 'temple' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: मन्दर (mam̐dar). The pack marks it masculine. Its example sentence is derived from the frame 'this is a temple' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ مَنٛدَر":
+        native: "This is a temple."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3052":
+    native: "mosque"
+    notes:
+      "n1": "مٔشیٖد (mạśīd) is 'mosque' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: मॅशीद (mạśīd). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-3053":
+    native: "police station"
+    notes:
+      "n1": "تھانہٕ (thānụ) is 'police station' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentence is derived from the frame 'this is a police station' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ تھانہٕ":
+        native: "This is a police station."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3054":
+    native: "park, open field"
+    notes:
+      "n1": "مٲدان (mạ̄dān) is 'park, open field' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: मऻदान (mạ̄dān). The pack marks it masculine. Some example sentences are derived frames built with the masculine present of the verb to be, and the rest are from Wiktionary; the derived ones are not taken from a source."
+    examples:
+      "یہِ چھُ مٲدان":
+        native: "This is a park."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "شُرؠ چھِ مٲدانَس مَنٛز فُٹ بال گِنٛدان۔":
+        native: "The children are playing football in the park."
+        bases:
+          "چھِ": "to be (present tense; plural, are)"
+          "مٲدانَس": "park, open ground (this form: in the park)"
+          "مَنٛز": "in, inside of"
+          "فُٹ": "foot (in football)"
+          "بال": "ball (in football)"
+          "گِنٛدان": "playing (a game)"
+  "ks-3055":
+    native: "mountain, hill"
+    notes:
+      "n1": "کۄہ (kọh) is 'mountain, hill' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: कॏह (kọh). The pack marks it masculine. Its example sentence is derived from the frame 'this is a mountain' with the masculine present چھُ (chu) and is not taken from a source."
+      "n2": "The pack gives these other forms: کۆہ (koh), another spelling."
+    examples:
+      "یہِ چھُ کۄہ":
+        native: "This is a mountain."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3056":
+    native: "Dal Lake; a large lake"
+    notes:
+      "n1": "ڈَل (ḍal) is 'Dal Lake; a large lake' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: name of a lake in Srinagar. Devanagari spelling: डल (ḍal). The pack marks it masculine. No example sentence is written: no frame fits this word with the forms the pack gives."
+  "ks-3057":
+    native: "lake; pond"
+    notes:
+      "n1": "سَر (sar) is 'lake; pond' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: सर (sar). The pack marks it masculine. Some example sentences are derived frames built with the masculine present of the verb to be, and the rest are from Wiktionary; the derived ones are not taken from a source."
+    examples:
+      "یہِ چھُ سَر":
+        native: "This is a lake."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "ناوٕ چھےٚ سَرَس پؠٹھ پَکان":
+        native: "Boats travel on the lake."
+        bases:
+          "ناوٕ": "boat (the same spelling is name in the first words)"
+          "چھےٚ": "to be (present tense; as in this sentence, are)"
+          "سَرَس": "lake (this form: on the lake)"
+          "پؠٹھ": "on, upon"
+          "پَکان": "to move, travel (this form: travelling)"
+  "ks-3058":
+    native: "stream; canal"
+    notes:
+      "n1": "کۄل (kọl) is 'stream; canal' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: کۄلِہ (kọlih), the dative."
+  "ks-3059":
+    native: "riverbank"
+    notes:
+      "n1": "بۆٹھ (boṭh) is 'riverbank' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentence is derived from the frame 'this is a riverbank' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ بۆٹھ":
+        native: "This is a riverbank."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3060":
+    native: "island"
+    notes:
+      "n1": "جٔزیٖرٕ (jạzīrụ) is 'island' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentence is derived from the frame 'this is an island' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ جٔزیٖرٕ":
+        native: "This is an island."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3061":
+    native: "sea; ocean"
+    notes:
+      "n1": "سۆدُر (sodur) is 'sea; ocean' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: a treasure. The pack marks it masculine. Its example sentence is derived from the frame 'this is a sea' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ سۆدُر":
+        native: "This is a sea."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3062":
+    native: "the Ganges"
+    notes:
+      "n1": "گَنٛگ (gam̐g) is 'the Ganges' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+  "ks-3063":
+    native: "Russia"
+    notes:
+      "n1": "روٗس (rūs) is 'Russia' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. No example sentence is written: no frame fits this word with the forms the pack gives."
+  "ks-3064":
+    native: "Rome"
+    notes:
+      "n1": "روٗم (rūm) is 'Rome' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: Roman Empire. The pack marks it masculine. No example sentence is written: no frame fits this word with the forms the pack gives."
+  "ks-3065":
+    native: "Poonch"
+    notes:
+      "n1": "پرٛوٗنٛژھ (prūm̐ċh) is 'Poonch' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. No example sentence is written: no frame fits this word with the forms the pack gives."
+  "ks-3066":
+    native: "heaven"
+    notes:
+      "n1": "سۄرٕگ (sọrụg) is 'heaven' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: स्वरॖग (sọrụg). The pack marks it masculine. Its example sentence is derived from the frame 'this is heaven' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ سۄرٕگ":
+        native: "This is heaven."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3067":
+    native: "earth; world; ground"
+    notes:
+      "n1": "بُتراتھ (butrāth) is 'earth; world; ground' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: बुतराथ (butrāth). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."
+      "n2": "The pack gives these other forms: بُتہٕ راتھ (butụ rāth), another spelling."
+  "ks-3068":
+    native: "tent"
+    notes:
+      "n1": "خٟمہٕ (k͟hụ̄mụ) is 'tent' in the dictionary pack (Wiktionary via kaikki.org). The pack also gives: a pavillion. The pack marks it masculine. Its example sentence is derived from the frame 'this is a tent' with the masculine present چھُ (chu) and is not taken from a source."
+    examples:
+      "یہِ چھُ خٟمہٕ":
+        native: "This is a tent."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-3069":
+    native: "plateau (a karewa)"
+    notes:
+      "n1": "وُڈٕر (vuḍụr) is 'plateau (a karewa)' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. No example sentence is written: the pack gives only the masculine singular present of the verb to be, so no frame fits a feminine noun."

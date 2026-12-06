@@ -1,0 +1,70 @@
+# Kashmiri A1 wave 2b (unit directions). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# Written 6 of 13 planned words plus a set of the four cardinal points. The pack has no left, right, straight, turn, far or near as direction words. One word per concept: east is پوٗر (the pack also gives مَشرِق), west is پَچھِم (also پَچھیُٛم and مَغرِب), north is وۄتُر (also شُمال and وۄتَر, which also means answer) and south is دَکھیُٛن (also جۆنوٗب). No example sentences: no frame is attested for a direction word.
+schema: 1
+id: "ks-directions"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-3000"
+    target: "پوٗر"
+    reading: "pūr"
+    ipa: "puːr"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3001"
+    target: "پَچھِم"
+    reading: "pachim"
+    ipa: "pat͡ʃʰim"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3002"
+    target: "وۄتُر"
+    reading: "vọtur"
+    ipa: "ʋɔt̪ur"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3003"
+    target: "دَکھیُٛن"
+    target_scripts: { devanagari: "दख्युन" }
+    reading: "dakhyun"
+    ipa: "d̪akʰʲun"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3004"
+    target: "وَتھ"
+    target_scripts: { devanagari: "वथ" }
+    reading: "vath"
+    ipa: "ʋat̪ʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-3005"
+    target: "ژُوَتھ"
+    reading: "ċuvath"
+    ipa: "t͡suʋat̪ʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-3006"
+    kind: "set"
+    members: [{ ref: "ks-3000" }, { ref: "ks-3001" }, { ref: "ks-3002" }, { ref: "ks-3003" }]
