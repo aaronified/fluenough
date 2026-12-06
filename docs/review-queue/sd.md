@@ -1015,3 +1015,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | grammar-present | word | participles of transitive verbs (ڏسڻ, لکڻ, پڙهڻ, ڪرڻ) had no source for -ando or -īndo and are not taught; only کائڻ and ڏئڻ are: supply them | SD-grammar | 2026-12-06 |
 | unit-level | grammar-present | note | the present with ٿو and ٿي (مان ڪريان ٿو) is not taught, no source was reached: confirm and add | SD-grammar | 2026-12-06 |
 | unit-level | grammar-present | example | sentences sd-4300 to sd-4315 are derived from course words, not taken from a source; confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | word | only intransitive imperatives (-u, -o) are in the table; transitive -i and -yo forms and the polite ones in -جو (ڪجو) had no table: supply them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | word | ڏيءُ is the pack's command to one person for ڏئڻ; its plural had no source and is not taught: confirm and add | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | example | sentences sd-4400 to sd-4415 are derived from course words, not taken from a source; confirm each is natural | SD-grammar | 2026-12-06 |
+| unit-level | grammar-imperatives | ipa | the singular command has a light final -u in the reading (acu) that print does not write: confirm how it is said | SD-grammar | 2026-12-06 |
