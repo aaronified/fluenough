@@ -91,6 +91,8 @@ void main() {
     await tester.drag(_listScrollable, const Offset(0, -300));
     await tester.pumpAndSettle();
     expect(_offset(tester), greaterThan(before));
+    await tester.drag(_listScrollable, const Offset(0, 300));
+    await tester.pumpAndSettle();
 
     await tester.tap(_onWords(find.text('g0000')));
     await tester.pumpAndSettle();
