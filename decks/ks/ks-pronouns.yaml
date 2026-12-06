@@ -1,0 +1,219 @@
+# Kashmiri A1 wave 1 (unit pronouns). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 13 of 36 planned words. The pack has no my, your, his, him, her or mine. Skipped synonyms: مٲنٛژ, مَنُش, زۆن, مٔہنیُٛو, مۆہنیُٛو (man, human), لٔڑکہٕ, لٔڈکی, ترٕٛے, زٔنؠ (boy, girl, woman: the first words teach زَنان), خَلٕق (people), بوج (partner: no vowel marks and no Devanagari spelling), بۆڈ (same spelling as ks-0019, big), اَکھا (a, an; only), بَہ and بۄ (I: spellings of ks-0001).
+schema: 1
+id: "ks-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1050"
+    target: "سُہ"
+    target_scripts: { devanagari: "सु" }
+    reading: "suh"
+    ipa: "suh"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "سُہ کُس چھُ"
+        reading: "suh kus chu"
+        ipa: "suh kus t͡ʃʰu"
+        source: "Wiktionary"
+        bases:
+          - { word: "کُس", ref: "ks-1001" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1051"
+    target: "سۄ"
+    target_scripts: { devanagari: "स्व" }
+    reading: "sọ"
+    ipa: "sɔ"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1052"
+    target: "یہِ"
+    reading: "yi"
+    ipa: "ji"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1053"
+    target: "پَنُن"
+    target_scripts: { devanagari: "पनुन" }
+    reading: "panun"
+    ipa: "panun"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1054"
+    target: "بیٛاکھ"
+    reading: "byākh"
+    ipa: "bʲaːkʰ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "مےٚ کۆرُن بیٛاکھ خۄش"
+        reading: "me korun byākh k͟họś"
+        ipa: "me korun bʲaːkʰ xɔʃ"
+        source: "Wiktionary"
+        bases:
+          - { word: "مےٚ", ref: "ks-0001" }
+          - { word: "کۆرُن", ref: "ks-1351" }
+          - { word: "خۄش", base: "خۄش", reading: "k͟họś" }
+  - id: "ks-1055"
+    target: "پرَٛتھ"
+    reading: "prath"
+    ipa: "prat̪ʰ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "پرَٛتھ کانٛہہ"
+        reading: "prath kām̐h"
+        ipa: "prat̪ʰ kãːh"
+        source: "Wiktionary"
+        bases:
+          - { word: "کانٛہہ", base: "کانٛہہ", reading: "kām̐h" }
+      - target: "پرَٛتھ ساتہٕ"
+        reading: "prath sātụ"
+        ipa: "prat̪ʰ saːt̪ɨ"
+        source: "Wiktionary"
+        bases:
+          - { word: "ساتہٕ", base: "ساتہٕ", reading: "sātụ" }
+  - id: "ks-1056"
+    target: "اِنسان"
+    target_scripts: { devanagari: "इन्सान" }
+    reading: "insān"
+    ipa: "insaːn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اِنسان"
+        reading: "yi chu insān"
+        ipa: "ji t͡ʃʰu insaːn"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+      - target: "سُہ چھُ اِنسان"
+        reading: "suh chu insān"
+        ipa: "suh t͡ʃʰu insaːn"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1057"
+    target: "لوٗکھ"
+    reading: "lūkh"
+    ipa: "luːkʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1058"
+    target: "کۆٹ"
+    target_scripts: { devanagari: "कॊट" }
+    reading: "koṭ"
+    ipa: "koʈ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کۆٹ"
+        reading: "yi chu koṭ"
+        ipa: "ji t͡ʃʰu koʈ"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+      - target: "سُہ چھُ کۆٹ"
+        reading: "suh chu koṭ"
+        ipa: "suh t͡ʃʰu koʈ"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1059"
+    target: "کٔٹ"
+    target_scripts: { devanagari: "कॅट" }
+    reading: "kạṭ"
+    ipa: "kəʈ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1060"
+    target: "پۆژھ"
+    reading: "poċh"
+    ipa: "pot͡sʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پۆژھ"
+        reading: "yi chu poċh"
+        ipa: "ji t͡ʃʰu pot͡sʰ"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+      - target: "سُہ چھُ پۆژھ"
+        reading: "suh chu poċh"
+        ipa: "suh t͡ʃʰu pot͡sʰ"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1061"
+    target: "صاحَب"
+    target_scripts: { devanagari: "साहब" }
+    reading: "sāhab"
+    ipa: "saːhab"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1062"
+    target: "وۄپُر"
+    target_scripts: { devanagari: "व्वपुर" }
+    reading: "vọpur"
+    ipa: "ʋɔpur"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ وۄپُر"
+        reading: "yi chu vọpur"
+        ipa: "ji t͡ʃʰu ʋɔpur"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+      - target: "سُہ چھُ وۄپُر"
+        reading: "suh chu vọpur"
+        ipa: "suh t͡ʃʰu ʋɔpur"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1064"
+    kind: "set"
+    members: [{ ref: "ks-0001" }, { ref: "ks-0002" }, { ref: "ks-0003" }, { ref: "ks-0004" }, { ref: "ks-1050" }, { ref: "ks-1051" }, { ref: "ks-0005" }, { ref: "ks-0006" }]

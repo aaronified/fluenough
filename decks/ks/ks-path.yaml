@@ -11,83 +11,97 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the first words (20 words). Every
+# Unit 1 (the first words) and the units listed under `decks` are written. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: Perso-Arabic script (RTL) with extra vowel signs; ergativity; verb-second order.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks (letters, letter forms, vowel marks).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "ks-path"
 language: "ks"
-description: "Kashmiri: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Kashmiri: the planned path to B1. The phrasebook, the first words, the sounds, the script decks and the first word units are written."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "ks-script-letters"
+  - "ks-script-letter-forms"
+  - "ks-script-vowel-marks"
 units:
   - decks: ["ks-phrasebook", "ks-first-words", "*"]
     words: 20
-  - planned: { id: "ks-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["ks-sound-differences"]
+    words: 17
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Kashmiri showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Kashmiri showing sound differences" } }
-  - planned: { id: "ks-questions", theme: "questions", words: 12 }
+  - decks: ["ks-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Kashmiri on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Kashmiri on the theme yes, no and questions" } }
-  - planned: { id: "ks-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["ks-pronouns", "*"]
+    words: 36
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Kashmiri on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Kashmiri on the theme pronouns and people words" } }
-  - planned: { id: "ks-family", theme: "family", words: 27 }
+  - decks: ["ks-family", "*"]
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Kashmiri on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Kashmiri on the theme family" } }
-  - planned: { id: "ks-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["ks-numbers-1-20", "*"]
+    words: 22
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Kashmiri on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Kashmiri on the theme numbers 1 to 20" } }
-  - planned: { id: "ks-script-letters", grammar: ["perso-arabic-letters"] }
+  - decks: ["ks-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Kashmiri showing perso arabic letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Kashmiri showing perso arabic letters" } }
-  - planned: { id: "ks-script-letter-forms", grammar: ["letter-forms"] }
+  - decks: ["ks-script-letter-forms"]
+    words: 0
     listening_passages:
       - { id: "script-letter-forms-heard", text: { "en": "A short spoken passage in Kashmiri showing letter forms" } }
     reading_passages:
       - { id: "script-letter-forms-text", text: { "en": "A short written text in Kashmiri showing letter forms" } }
-  - planned: { id: "ks-script-vowel-marks", grammar: ["vowel-marks"] }
+  - decks: ["ks-script-vowel-marks"]
+    words: 0
     listening_passages:
       - { id: "script-vowel-marks-heard", text: { "en": "A short spoken passage in Kashmiri showing vowel marks" } }
     reading_passages:
       - { id: "script-vowel-marks-text", text: { "en": "A short written text in Kashmiri showing vowel marks" } }
-  - planned: { id: "ks-about-me", theme: "about-me", words: 8 }
+  - decks: ["ks-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Kashmiri on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Kashmiri on the theme talking about yourself" } }
-  - planned: { id: "ks-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["ks-everyday-verbs", "*"]
+    words: 36
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Kashmiri on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Kashmiri on the theme everyday verbs" } }
-  - planned: { id: "ks-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["ks-adverbs", "*"]
+    words: 54
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Kashmiri on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Kashmiri on the theme adverbs" } }
-  - planned: { id: "ks-quantities", theme: "quantities", words: 33 }
+  - decks: ["ks-quantities", "*"]
+    words: 33
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Kashmiri on the theme quantities" } }
     reading_passages:
