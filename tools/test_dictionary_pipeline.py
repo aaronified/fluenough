@@ -3235,5 +3235,162 @@ class HbsFormsDedupeMarksTest(unittest.TestCase):
         dl.check_config(cfg, "t")
 
 
+class Batch13OptionsTest(unittest.TestCase):
+    """Four opt-in options of tool PR 13 (found building Cantonese): `etymology_sub`,
+    `synonyms_script_only`, `script_form_drop`, `form_drop_rows`, and the NOTICE's
+    pronunciation line. Each is a no-op when its key is absent."""
+
+    JYUT = r"\s*[(\[](?:[a-z]+[1-6]\s*)+[)\]]"
+
+    def han_cfg(self, **flt):
+        cfg = copy.deepcopy(dl.load_config("es"))
+        cfg["scripts"] = ["CJK"]
+        cfg["filters"].update(flt)
+        return cfg
+
+    def rec(self, **extra):
+        r = {"word": "積", "pos": "verb", "lang_code": "zh", "senses": [{"glosses": ["to pile up"]}]}
+        r.update(extra)
+        return r
+
+    # (1) etymology_sub and synonyms_script_only
+    def test_etymology_sub_strips_a_parenthesised_or_bracketed_jyutping_run(self):
+        text = "From 積 (zik1) and 累 [leoi5 zik1], meaning pile ."
+        cfg = self.han_cfg(etymology_sub=[{"pattern": self.JYUT, "repl": ""}])
+        entries, rep = dc.convert(cfg, [self.rec(etymology_text=text)])
+        self.assertEqual(entries[0]["ety"], "From 積 and 累, meaning pile.")
+        self.assertEqual(rep["skipped"]["etymology cleaned: filters.etymology_sub"]["count"], 1)
+
+    def test_etymology_is_unchanged_without_the_key(self):
+        text = "From 積 (zik1) and 累."
+        entries, _ = dc.convert(self.han_cfg(), [self.rec(etymology_text=text)])
+        self.assertEqual(entries[0]["ety"], text)
+
+    def test_synonyms_script_only_drops_latin_synonyms_in_senses_and_related(self):
+        rec = self.rec(senses=[{"glosses": ["to pile up"], "synonyms": [{"word": "累"}, {"word": "zik1"}]}],
+                       synonyms=["堆", "dui1", "A1"])
+        for on, want_syn in ((True, ["累"]), (False, ["累", "zik1"])):
+            cfg = self.han_cfg(**({"synonyms_script_only": True} if on else {}))
+            entries, _ = dc.convert(cfg, [rec])
+            self.assertEqual(entries[0]["s"][0]["syn"], want_syn)
+            self.assertEqual(entries[0]["rel"]["rel"], ["堆"] if on else ["堆", "dui1", "A1"])
+
+    def test_synonyms_script_only_keeps_latin_for_a_latin_language(self):
+        cfg = copy.deepcopy(dl.load_config("es"))
+        cfg["filters"]["synonyms_script_only"] = True
+        self.assertEqual(dc.filter_synonyms(["casa", "hogar"], cfg, None, "x"), ["casa", "hogar"])
+
+    # (2) script_form_drop
+    def test_script_form_drop_removes_one_hf_and_keeps_the_entry(self):
+        forms = [{"form": "\u2ff0\u624c\u9ad8", "tags": ["Simplified-Chinese"]},
+                 {"form": "搞", "tags": ["Simplified-Chinese"]}]
+        sf = [{"tag": "Simplified-Chinese", "scripts": ["CJK"]}]
+        base = dc.convert(self.han_cfg(script_forms=sf), [self.rec(word="搞軭", forms=forms)])[0]
+        self.assertEqual(base[0]["hf"], ["\u2ff0\u624c\u9ad8", "搞"])
+        cfg = self.han_cfg(script_forms=sf, script_form_drop=["[\u2ff0-\u2fff]"])
+        entries, rep = dc.convert(cfg, [self.rec(word="搞軭", forms=forms)])
+        self.assertEqual(entries[0]["hf"], ["搞"])
+        self.assertEqual(rep["skipped"]["script form dropped: matches filters.script_form_drop"]["count"], 1)
+        only = dc.convert(cfg, [self.rec(word="搞軭", forms=forms[:1])])[0]
+        self.assertEqual(only[0]["h"], "搞軭")
+        self.assertNotIn("hf", only[0])
+
+    def test_script_form_drop_must_be_valid_regexes(self):
+        dl.check_config(batch_cfg(filters={"script_form_drop": ["a+"]}), "t")
+        for bad in (["("], "x", [1]):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters={"script_form_drop": bad}), "t")
+
+    # (3) form_drop_rows
+    ROWS = [{"form": "仄", "tags": ["alternative", "Traditional-Chinese"]},
+            {"form": "則", "tags": ["Traditional-Chinese", "alternative"]},
+            {"form": "績效", "tags": ["alternative", "Traditional-Chinese"]},
+            {"form": "績", "tags": ["alternative"]},
+            {"form": "跡", "tags": ["Traditional-Chinese"]}]
+
+    def forms_for(self, **flt):
+        cfg = self.han_cfg(**flt)
+        return [r[0] for r in dc.convert_forms({"forms": copy.deepcopy(self.ROWS)}, cfg, "積")]
+
+    def test_form_drop_rows_drops_single_character_alternative_traditional_rows(self):
+        self.assertEqual(self.forms_for(), ["仄", "則", "績效", "績", "跡"])
+        got = self.forms_for(form_drop_rows=[{"tags": ["alternative", "Traditional-Chinese"],
+                                              "single_char": True}])
+        self.assertEqual(got, ["績效", "績", "跡"])
+
+    def test_form_drop_rows_without_single_char_and_with_exact_tags(self):
+        got = self.forms_for(form_drop_rows=[{"tags": ["alternative", "Traditional-Chinese"]}])
+        self.assertEqual(got, ["績", "跡"])
+        got = self.forms_for(form_drop_rows=[{"tags": ["Traditional-Chinese"], "exact_tags": True}])
+        self.assertEqual(got, ["仄", "則", "績效", "績"])
+
+    def test_the_headword_itself_is_never_a_dropped_single_character(self):
+        cfg = self.han_cfg(form_drop_rows=[{"tags": ["alternative"], "single_char": True}])
+        rows = dc.convert_forms({"forms": [{"form": "積", "tags": ["alternative"]},
+                                           {"form": "跡", "tags": ["alternative"]}]}, cfg, "積")
+        self.assertEqual(rows, [["積", ["alternative"]]])
+
+    def test_a_dropped_row_is_not_a_search_key(self):
+        cfg = self.han_cfg(form_drop_rows=[{"tags": ["alternative", "Traditional-Chinese"],
+                                            "single_char": True}])
+        rec = self.rec(word="積", forms=copy.deepcopy(self.ROWS))
+        entries, _ = dc.convert(cfg, [rec])
+        self.assertNotIn("仄", [f[0] for f in entries[0]["fm"]])
+        self.assertIn("績效", [f[0] for f in entries[0]["fm"]])
+
+    def test_form_drop_rows_config_errors(self):
+        dl.check_config(batch_cfg(filters={"form_drop_rows": [{"tags": ["a"], "single_char": True}]}), "t")
+        for bad in ("x", [{}], [{"tags": []}], [{"tags": ["a"], "single_char": "y"}],
+                    [{"tags": ["a"], "exact_tags": 1}], [{"tags": [1]}]):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters={"form_drop_rows": bad}), "t")
+
+    def test_etymology_sub_and_synonym_options_config_errors(self):
+        dl.check_config(batch_cfg(filters={"etymology_sub": [{"pattern": "a", "repl": ""}],
+                                           "synonyms_script_only": True}), "t")
+        for flt in ({"etymology_sub": [{"pattern": "("  , "repl": ""}]}, {"etymology_sub": [{"pattern": "a"}]},
+                    {"etymology_sub": "x"}, {"synonyms_script_only": "yes"}):
+            with self.assertRaises(dl.ConfigError):
+                dl.check_config(batch_cfg(filters=flt), "t")
+
+    # (4) NOTICE
+    PRON = "Fluenough's own rule"
+
+    def build_notice(self, strip_pron: bool) -> str:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = dl.load_config("es")
+            entries, _ = dc.convert(cfg, lean())
+            dx.link(cfg, entries, pairs())
+            entries, _ = dn.normalise(cfg, entries)
+            if strip_pron:
+                for e in entries:
+                    for k in ("ipa", "ph", "rd"):
+                        e.pop(k, None)
+            sources = {"sources": {"wiktionary": {"date": "2026-10-30"}, "tatoeba": {"date": "2026-11-28"}}}
+            db.build(cfg, entries, sources, Path(tmp) / "es")
+            return (Path(tmp) / "es" / "NOTICE.md").read_text(encoding="utf-8")
+
+    def test_notice_states_the_engine_pronunciation_only_when_it_ships(self):
+        with_pron = self.build_notice(False)
+        self.assertIn(self.PRON, with_pron)
+        self.assertIn("**Pronunciation**", with_pron)
+        without = self.build_notice(True)
+        self.assertNotIn(self.PRON, without)
+        self.assertNotIn("Pronunciation", without)
+        self.assertIn("**Wiktionary**", without)
+
+    def test_notice_with_pronunciation_is_the_text_it_always_was(self):
+        cfg = dl.load_config("es")
+        with tempfile.TemporaryDirectory() as tmp:
+            _, manifest, _, out = build_fixture_pack(Path(tmp), cfg)
+            shipped = (out / "NOTICE.md").read_text(encoding="utf-8")
+        self.assertEqual(shipped, db.notice(cfg, manifest))
+        self.assertEqual(shipped, db.notice(cfg, manifest, True))
+        self.assertIn("(`ipa`, `ph`, `rd`) is generated by Fluenough's own rule\n  engines", shipped)
+        self.assertTrue(shipped.endswith(
+            f"Variety: {cfg['engines'].get('variety', '')}.\n\nReport an error in an entry's meaning "
+            "to Wiktionary, where it is fixed at the\nsource, and to Fluenough through the app's Report a problem.\n"))
+
+
 if __name__ == "__main__":
     unittest.main()
