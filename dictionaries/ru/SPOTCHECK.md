@@ -1,383 +1,377 @@
 # Spot check: Russian dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 51542. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 51529. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. алхимический (adj)
-Source page: https://en.wiktionary.org/wiki/алхимический#Russian
-IPA /ɐlxʲɪˈmʲitɕɪskʲɪj/ [ɐɫxʲɪˈmʲi̝tɕɪs̪kʲɪj]
-1. alchemic
-Forms (23): алхими́ческий (masculine nominative); алхими́ческое (neuter nominative); алхими́ческая (feminine nominative); алхими́ческие (nominative plural); алхими́ческого (genitive masculine neuter); алхими́ческой (feminine genitive) ...
+## 1. алхимия (noun)
+Source page: https://en.wiktionary.org/wiki/алхимия#Russian
+IPA /ɐlˈxʲimʲɪjə/ [ɐɫˈxʲi̝mʲɪjə]
+1. alchemy
+Forms (14): алхи́мии (dative genitive prepositional singular); алхи́мии (nominative plural); алхи́мий (genitive plural); алхи́мия (nominative singular); алхи́мии (genitive singular); алхи́мии (dative singular) ...
 
-## 2. амбарный (adj)
-Source page: https://en.wiktionary.org/wiki/амбарный#Russian
-IPA /ɐmˈbarnɨj/ [ɐmˈbar̠n̪ɨj]
-1. granary, barn (no-comparative, relational)
-   - амба́рная моль / European grain moth (Nemapogon granella)
-Forms (23): амба́рный (masculine nominative); амба́рное (neuter nominative); амба́рная (feminine nominative); амба́рные (nominative plural); амба́рного (genitive masculine neuter); амба́рной (feminine genitive) ...
+## 2. амбивалентность (noun)
+Source page: https://en.wiktionary.org/wiki/амбивалентность#Russian
+IPA /ɐmbʲɪvɐˈlʲentnəstʲ/ [ɐmbʲɪvɐˈlʲen̪t̪n̪əs̪tʲ]
+1. ambivalence (uncountable)
+Forms (7): амбивале́нтности (dative genitive prepositional singular); амбивале́нтность (nominative singular); амбивале́нтности (genitive singular); амбивале́нтности (dative singular); амбивале́нтность (accusative singular); амбивале́нтностью (instrumental singular) ...
 
-## 3. вздуваться (verb)
-Source page: https://en.wiktionary.org/wiki/вздуваться#Russian
-IPA /vzdʊˈvatsə/ [vz̪d̪ʊˈvat̪s̪ə]
-1. to swell up (intransitive)
-Forms (42): взду́ться (perfective); вздува́ться (imperfective infinitive); вздува́ющийся (active participle present); вздува́вшийся (active participle past); вздува́ясь (adverbial participle present); вздува́вшись (adverbial participle past) ...
+## 3. вздуматься (verb)
+Source page: https://en.wiktionary.org/wiki/вздуматься#Russian
+IPA /ˈvzdumətsə/ [ˈvz̪d̪umət̪s̪ə]
+1. to enter someone's head, to come to someone's mind (impersonal)
+   - ему́ взду́малось / he took it into his head; he just decided
+   - мне взду́малось погуля́ть / I just decided to take a walk
+Forms (3): взду́маться (infinitive perfective); взду́мается (future indicative perfective singular third-person); взду́малось (indicative neuter past perfective singular)
 
-## 4. вольнонаёмный (noun, m)
-Source page: https://en.wiktionary.org/wiki/вольнонаёмный#Russian
-IPA /vəlʲnənɐˈjomnɨj/ [vəlʲn̪ən̪ɐˈjomn̪ɨj]
-1. freelancer (especially of a civilian at a military institution) (animate)
-Forms (14): вольнонаёмного (genitive); вольнонаёмные (nominative plural); вольнонаёмных (genitive plural); вольнонаёмная (feminine); вольнонаёмный (nominative singular); вольнонаёмного (genitive singular) ...
+## 4. вольноопределяющийся (noun)
+Source page: https://en.wiktionary.org/wiki/вольноопределяющийся#Russian
+IPA /vəlʲnəəprʲɪdʲɪˈlʲajʊɕːɪjsʲə/ [vəlʲn̪əəpr̪ʲɪdʲɪˈlʲajʊɕːɪjs̪ʲə]
+1. one-year volunteer, EF (historical, government, military, politics, war)
+Forms (14): вольноопределя́ющегося (accusative genitive singular); вольноопределя́ющиеся (nominative plural); вольноопределя́ющихся (accusative genitive plural prepositional); вольноопределя́ющаяся (feminine); вольноопределя́ющийся (nominative singular); вольноопределя́ющегося (genitive singular) ...
 
-## 5. выискать (verb)
-Source page: https://en.wiktionary.org/wiki/выискать#Russian
-IPA /ˈvɨɪskətʲ/ [ˈvɨɪs̪kətʲ]
-1. to discover, (try to) to find out, to seek out, to hunt (for), to hunt out, to track down (colloquial)
-Forms (36): выи́скивать (imperfective); вы́искать (infinitive perfective); вы́искавший (active participle past); вы́исканный (participle passive past); вы́искав (adverbial participle past); вы́искавши (adverbial participle past) ...
+## 5. выйти (verb)
+Source page: https://en.wiktionary.org/wiki/выйти#Russian
+IPA /ˈvɨjtʲɪ/ [ˈvɨjtʲɪ]
+1. to exit, to go out
+2. to appear, to be published
+3. to spend, to be used up
+4. to come off, to come out
+   - вы́йти сухи́м из воды́ / to come out unscathed
+5. to come, to originate
+6. to leave, to drop out
+7. to look, to face, to front
+   - [Tatoeba #1778203, Avelesy] Я сейчас занят и не могу выйти. / I am busy now and can't go out.
+   - [Tatoeba #2094427, marafon] Тебе надо выйти из дома в шесть. / You have to leave home at six.
+   - [Tatoeba #2628949, Olya] Хотя сейчас и поздно, я хочу выйти. / Though it is late, I want to go out.
+Forms (20): выходи́ть (imperfective); вы́йти (infinitive perfective); вы́шедший (active participle past perfective); вы́йдя (adverbial participle past perfective short-form); вы́шедши (adverbial participle past perfective); вы́йду (first-person future indicative perfective singular) ...
 
-## 6. динозавр (noun)
-Source page: https://en.wiktionary.org/wiki/динозавр#Russian
-IPA /dʲɪnɐˈzavr/ [dʲɪn̪ɐˈz̪avr̠]
-1. dinosaur
-   - [Tatoeba #4773095, odexed] Моя дочь знает названия всех видов динозавров. / My daughter knows the names of all the different species of dinosaurs.
-   - [Tatoeba #12918370, marafon] Я вообще ничего не знаю о динозаврах. / I know absolutely nothing about dinosaurs.
-   - [Tatoeba #12954640, marafon] Мой сын обожает читать книги про динозавров. / My son loves to read books about dinosaurs.
-Forms (24): диноза́вра (genitive); диноза́вры (nominative plural); диноза́вров (genitive plural); диноза́вровый (adjective relational); диноза́врик (diminutive); диноза́вр (nominative singular) ...
+## 6. дионисический (adj)
+Source page: https://en.wiktionary.org/wiki/дионисический#Russian
+IPA /dʲɪənʲɪˈsʲitɕɪskʲɪj/ [dʲɪənʲɪˈs̪ʲi̝tɕɪs̪kʲɪj]
+1. Dionysian
+Forms (23): диониси́ческий (masculine nominative); диониси́ческое (neuter nominative); диониси́ческая (feminine nominative); диониси́ческие (nominative plural); диониси́ческого (genitive masculine neuter); диониси́ческой (feminine genitive) ...
 
-## 7. добавить (verb)
-Source page: https://en.wiktionary.org/wiki/добавить#Russian
-IPA /dɐˈbavʲɪtʲ/ [d̪ɐˈbavʲɪtʲ]
-1. to add
-   - доба́вить кого́-либо в друзья́ / to add someone as a friend
-   - [Tatoeba #1788605, Balamax] Мы можем добавить молоко в это кофе. / We can add milk to this coffee.
-   - [Tatoeba #2670398, Lenin_1917] Фома добавил немного необычных специй в рагу. / Tom added some interesting spices to the stew.
-   - [Tatoeba #3129406, odexed] Как я могу добавить теги к предложению? / How can I add tags to a sentence?
-Forms (37): добавля́ть (imperfective); доба́вить (infinitive perfective); доба́вивший (active participle past); доба́вленный (participle passive past); доба́вив (adverbial participle past); доба́вивши (adverbial participle past) ...
+## 7. добавление (noun)
+Source page: https://en.wiktionary.org/wiki/добавление#Russian
+IPA /dəbɐˈvlʲenʲɪjɪ/ [d̪əbɐˈvlʲenʲɪjɪ]
+1. addition, addendum, add-on, supplement
+Forms (13): добавле́ния (genitive singular); добавле́ния (nominative plural); добавле́ний (genitive plural); добавле́ние (nominative singular); добавле́ния (genitive singular); добавле́нию (dative singular) ...
 
-## 8. документалка (noun)
-Source page: https://en.wiktionary.org/wiki/документалка#Russian
-IPA /dəkʊmʲɪnˈtalkə/ [d̪əkʊmʲɪn̪ˈt̪ɑ̟ɫkə]
-1. documentary (colloquial)
-Forms (15): документа́лки (genitive); документа́лки (nominative plural); документа́лок (genitive plural); счита́лочка (diminutive); документа́лка (nominative singular); документа́лки (genitive singular) ...
+## 8. документальный фильм (noun)
+Source page: https://en.wiktionary.org/wiki/документальный_фильм#Russian
+IPA /dəkʊmʲɪnˈtalʲnɨj fʲilʲm/ [d̪əkʊmʲɪn̪ˈt̪alʲn̪ɨj fʲi̝lʲm]
+1. documentary film
+   - [Tatoeba #7632509, marafon] О Томе Джексоне был снят документальный фильм. / A documentary has been made about Tom Jackson.
+   - [Tatoeba #7921097, marafon] Я вчера смотрел очень интересный документальный фильм. / I saw a very interesting documentary yesterday.
+   - [Tatoeba #8016691, marafon] Я хочу посмотреть какой-нибудь документальный фильм. / I want to watch a documentary.
+Forms (13): документа́льного фи́льма (genitive singular); документа́льные фи́льмы (accusative nominative plural); документа́льных фи́льмов (genitive plural); документа́льный фи́льм (nominative singular); документа́льного фи́льма (genitive singular); документа́льному фи́льму (dative singular) ...
 
-## 9. жабо (noun)
-Source page: https://en.wiktionary.org/wiki/жабо#Russian
-IPA /ʐɐˈbo/ [ʐɐˈbo]
-1. jabot, ruff (indeclinable)
+## 9. жавелевый (adj)
+Source page: https://en.wiktionary.org/wiki/жавелевый#Russian
+IPA /ʐɐˈvʲelʲɪvɨj/ [ʐɐˈvʲelʲɪvɨj]
+1. bleach (relational)
+Forms (12): жаве́левый (nominative singular); жаве́левыи (nominative plural); жаве́левыя (genitive singular); жаве́левыев (genitive plural); жаве́левыю (dative singular); жаве́левыям (dative plural) ...
 
-## 10. завсегда (adv)
-Source page: https://en.wiktionary.org/wiki/завсегда#Russian
-IPA /zəfsʲɪɡˈda/ [z̪əfs̪ʲɪɡˈd̪a]
-1. always (colloquial, dated)
+## 10. завтрак (noun)
+Source page: https://en.wiktionary.org/wiki/завтрак#Russian
+IPA /ˈzaftrək/ [ˈz̪aft̪r̠ək]
+1. breakfast
+   - [Tatoeba #396719, FeuDRenais] Я каждое утро на завтрак ем мёд. / Every morning, I eat honey for breakfast.
+   - [Tatoeba #419016, al_ex_an_der] Нам едва хватает времени, чтобы съесть завтрак. / We hardly have time to eat breakfast.
+   - [Tatoeba #561651, pandabear] На завтрак я в основном ем фрукты. / I mostly have fruit for breakfast.
+Forms (13): за́втрака (genitive singular); за́втраки (accusative nominative plural); за́втраков (genitive plural); за́втрак (nominative singular); за́втрака (genitive singular); за́втраку (dative singular) ...
 
-## 11. зажиточный (adj)
-Source page: https://en.wiktionary.org/wiki/зажиточный#Russian
-IPA /zɐˈʐɨtətɕnɨj/ [z̪ɐˈʐɨt̪ətɕn̪ɨj]
-1. prosperous, affluent, well-to-do
-Forms (31): зажи́точный (masculine nominative); зажи́точное (neuter nominative); зажи́точная (feminine nominative); зажи́точные (nominative plural); зажи́точного (genitive masculine neuter); зажи́точной (feminine genitive) ...
+## 11. зажраться (verb)
+Source page: https://en.wiktionary.org/wiki/зажраться#Russian
+IPA /zɐˈʐratsə/ [z̪ɐˈʐr̠at̪s̪ə]
+1. to become picky with food, having had too much to eat (colloquial)
+2. to start taking things for granted, to become greedy, picky or self-obsessed due to having a life of abundance, being coddled, having good living/working/etc. conditions (colloquial, figuratively)
+   - Бога́тые лю́ди, кото́рые и так зажрали́сь, хотя́т ещё бо́льше де́нег. / Rich people who are already wealthy want even more money.
+Forms (22): зажра́ться (infinitive perfective); зажра́вшийся (active participle past); зажра́вшись (adverbial participle past); зажру́сь (first-person future singular); зажрёшься (future second-person singular); зажрётся (future singular third-person) ...
 
-## 12. истомлять (verb)
-Source page: https://en.wiktionary.org/wiki/истомлять#Russian
-IPA /ɪstɐmˈlʲatʲ/ [ɪs̪t̪ɐmˈlʲætʲ]
-1. to exhaust, to tire
-Forms (46): истоми́ть (perfective); истомля́ть (imperfective infinitive); истомля́ющий (active participle present); истомля́вший (active participle past); истомля́емый (participle passive present); истомля́я (adverbial participle present) ...
+## 12. история (noun)
+Source page: https://en.wiktionary.org/wiki/история#Russian
+IPA /ɪˈstorʲɪjə/ [ɪˈs̪t̪or̪ʲɪjə]
+1. history
+2. story
+3. affair, thing
+   - [Tatoeba #777320, corvard] Его история странная, но всё же достоверная. / His story is strange, but it's believable.
+   - [Tatoeba #1748770, shanghainese] История человечества - это, по сути, история идей. / Human history is in essence a history of ideas.
+   - [Tatoeba #3007140, marafon] Это очень известная история, её все знают. / This story is very famous; everyone knows it.
+Forms (15): исто́рии (dative genitive prepositional singular); исто́рии (nominative plural); исто́рий (genitive plural); исто́рийка (diminutive); исто́рия (nominative singular); исто́рии (genitive singular) ...
 
-## 13. кашмирский (adj)
-Source page: https://en.wiktionary.org/wiki/кашмирский#Russian
-IPA /kɐˈʂmʲirskʲɪj/ [kɐˈʂmʲir̠s̪kʲɪj]
-1. Kashmiri
-Forms (23): кашми́рский (masculine nominative); кашми́рское (neuter nominative); кашми́рская (feminine nominative); кашми́рские (nominative plural); кашми́рского (genitive masculine neuter); кашми́рской (feminine genitive) ...
+## 13. кают-компания (noun)
+Source page: https://en.wiktionary.org/wiki/кают-компания#Russian
+IPA /kɐˈjut kɐmˈpanʲɪjə/ [kɐˈjut̪ kɐmˈpanʲɪjə]
+1. wardroom (nautical, transport)
+Forms (14): каю́т-компа́нии (genitive); каю́т-компа́нии (nominative plural); каю́т-компа́ний (genitive plural); каю́т-компа́ния (nominative singular); каю́т-компа́нии (genitive singular); каю́т-компа́нии (dative singular) ...
 
-## 14. классно (adv)
-Source page: https://en.wiktionary.org/wiki/классно#Russian
-IPA /ˈklasnə/ [ˈkɫas̪n̪ə]
-1. cool, awesome, fantastic (slang)
-   - [Tatoeba #4942475, marafon] Было классно встретиться в реальной жизни! / It was awesome to meet you in real life!
-   - [Tatoeba #4373321, Ooneykcall] Всё у нас классно? / Are we cool yet?
-   - [Tatoeba #5082003, odexed] Это было так классно. / That was so cool.
+## 14. клац (noun, m)
+Source page: https://en.wiktionary.org/wiki/клац#Russian
+IPA /klats/ [kɫat̪s̪]
+1. a clack, a clatter, a click, a tap (inanimate)
+Forms (13): кла́ца (genitive); кла́цы (nominative plural); кла́цев (genitive plural); кла́ц (nominative singular); кла́ца (genitive singular); кла́цу (dative singular) ...
 
-## 15. комиссариат (noun)
-Source page: https://en.wiktionary.org/wiki/комиссариат#Russian
-IPA /kəmʲɪsːərʲɪˈat/ [kəmʲɪs̪ːər̪ʲɪˈat̪]
-1. commissariat (any public administrative agency headed by a commissar, комиссар)
-Forms (23): комиссариа́та (genitive); комиссариа́ты (nominative plural); комиссариа́тов (genitive plural); комиссариа́тский (adjective relational); комиссариа́т (nominative singular); комиссариа́та (genitive singular) ...
+## 15. комкать (verb)
+Source page: https://en.wiktionary.org/wiki/комкать#Russian
+IPA /ˈkomkətʲ/ [ˈkomkətʲ]
+1. to crumple
+2. to dash off, to race through (colloquial)
+Forms (29): ско́мкать (perfective); ко́мкать (imperfective infinitive); ко́мкающий (active imperfective participle present); ко́мкавший (active imperfective participle past); ко́мкаемый (imperfective participle passive present); ко́мканный (imperfective participle passive past) ...
 
-## 16. кресло-качалка (noun)
-Source page: https://en.wiktionary.org/wiki/кресло-качалка#Russian
-IPA /ˈkrʲeslə kɐˈtɕalkə/ [ˈkr̪ʲes̪ɫə kɐˈtɕaɫkə]
-1. rocking chair
-   - [Tatoeba #8639212, marafon] Бабушка любит сидеть в своём кресле-качалке и вязать. / Nan likes to sit knitting away in her rocking chair.
-Forms (24): кре́сла-кача́лки (genitive); кре́сла-кача́лки (nominative plural); кре́сел-кача́лок (genitive plural); кре́сло-кача́лка (nominative singular); кре́сла-кача́лки (genitive singular); кре́слу-кача́лке (dative singular) ...
+## 16. крестины (noun)
+Source page: https://en.wiktionary.org/wiki/крестины#Russian
+IPA /krʲɪˈstʲinɨ/ [kr̪ʲɪˈs̪tʲin̪ɨ]
+1. christening (any instance of someone's or something's being christened) (plural, plural-only)
+Forms (7): крести́н (genitive); крести́ны (nominative plural); крести́н (genitive plural); крести́нам (dative plural); крести́ны (accusative plural); крести́нами (instrumental plural) ...
 
-## 17. мирняк (noun)
-Source page: https://en.wiktionary.org/wiki/мирняк#Russian
-IPA /mʲɪrˈnʲak/ [mʲɪr̠ˈnʲak]
-1. civilians, civvies (collective, slang, government, military, politics, war)
-Forms (13): мирняка́ (genitive); мирняки́ (nominative plural); мирняко́в (genitive plural); мирня́к (nominative singular); мирняка́ (genitive singular); мирняку́ (dative singular) ...
+## 17. мироздание (noun)
+Source page: https://en.wiktionary.org/wiki/мироздание#Russian
+IPA /mʲɪrɐˈzdanʲɪjɪ/ [mʲɪr̠ɐˈz̪d̪anʲɪjɪ]
+1. the universe, the cosmos, the world (literary)
+Forms (14): мирозда́ния (genitive singular); мирозда́ния (nominative plural); мирозда́ний (genitive plural); мирозда́нный (adjective relational); мирозда́ние (nominative singular); мирозда́ния (genitive singular) ...
 
-## 18. немногочисленный (adj)
-Source page: https://en.wiktionary.org/wiki/немногочисленный#Russian
-IPA /nʲɪmnəɡɐˈtɕislʲɪnːɨj/ [nʲɪmn̪əɡɐˈtɕis̪lʲɪn̪ːɨj]
-1. not numerous, few
-Forms (28): немногочи́сленность (abstract-noun); немногочи́сленный (masculine nominative); немногочи́сленное (neuter nominative); немногочи́сленная (feminine nominative); немногочи́сленные (nominative plural); немногочи́сленного (genitive masculine neuter) ...
+## 18. немыслимый (adj)
+Source page: https://en.wiktionary.org/wiki/немыслимый#Russian
+IPA /nʲɪˈmɨslʲɪmɨj/ [nʲɪˈmɨs̪lʲɪmɨj]
+1. unthinkable, inconceivable
+Forms (27): немы́слимый (masculine nominative); немы́слимое (neuter nominative); немы́слимая (feminine nominative); немы́слимые (nominative plural); немы́слимого (genitive masculine neuter); немы́слимой (feminine genitive) ...
 
-## 19. непереводимый (adj)
-Source page: https://en.wiktionary.org/wiki/непереводимый#Russian
-IPA /nʲɪpʲɪrʲɪvɐˈdʲimɨj/ [nʲɪpʲɪr̪ʲɪvɐˈdʲimɨj]
-1. untranslatable
-Forms (27): непереводи́мый (masculine nominative); непереводи́мое (neuter nominative); непереводи́мая (feminine nominative); непереводи́мые (nominative plural); непереводи́мого (genitive masculine neuter); непереводи́мой (feminine genitive) ...
+## 19. неплатёж (noun, m)
+Source page: https://en.wiktionary.org/wiki/неплатёж#Russian
+IPA /nʲɪplɐˈtʲoʂ/ [nʲɪpɫɐˈtʲɵʂ]
+1. nonpayment, default (inanimate)
+Forms (14): неплатежа́ (genitive singular); неплатежи́ (accusative nominative plural); неплатеже́й (genitive plural); неплатёж (nominative singular); неплатежа́ (genitive singular); неплатежу́ (dative singular) ...
 
-## 20. несостыковка (noun)
-Source page: https://en.wiktionary.org/wiki/несостыковка#Russian
-IPA /nʲɪsəstɨˈkofkə/ [nʲɪs̪əs̪t̪ɨˈkofkə]
-1. disagreement
-2. discrepancy, inconsistency
-3. contradiction
-4. incorrect docking
-   - [Tatoeba #12399160, marafon] В рассказе подозреваемого было несколько несостыковок. / There were a number of inconsistencies in the suspect's story.
-Forms (23): несостыко́вки (genitive); несостыко́вки (nominative plural); несостыко́вок (genitive plural); несостыко́вка (nominative singular); несостыко́вки (genitive singular); несостыко́вке (dative singular) ...
+## 20. несправедливость (noun)
+Source page: https://en.wiktionary.org/wiki/несправедливость#Russian
+IPA /nʲɪsprəvʲɪˈdlʲivəstʲ/ [nʲɪs̪pr̠əvʲɪˈd̪lʲivəs̪tʲ]
+1. injustice, unfairness
+   - [Tatoeba #12419498, marafon] Несправедливость вызывает несправедливость. Насилие порождает насилие. / Injustice summons injustice. Violence begets violence.
+   - [Tatoeba #12505891, florence_arctica] Как мы можем остановить эту несправедливость? / How can we put a stop to this injustice?
+   - [Tatoeba #13797277, Ooneykcall] Такую несправедливость я не потерплю. / I won't stand for such injustice.
+Forms (13): несправедли́вости (dative genitive prepositional singular); несправедли́вости (nominative plural); несправедли́востей (genitive plural); несправедли́вость (nominative singular); несправедли́вости (genitive singular); несправедли́вости (dative singular) ...
 
-## 21. овуляция (noun)
-Source page: https://en.wiktionary.org/wiki/овуляция#Russian
-IPA /ɐvʊˈlʲatsɨjə/ [ɐvʊˈlʲat̪s̪ɨjə]
-1. ovulation
-Forms (22): овуля́ции (genitive); овуля́ции (nominative plural); овуля́ций (genitive plural); овуля́ция (nominative singular); овуля́ции (genitive singular); овуля́ции (dative singular) ...
+## 21. огибать (verb)
+Source page: https://en.wiktionary.org/wiki/огибать#Russian
+IPA /ɐɡʲɪˈbatʲ/ [ɐɡʲɪˈbatʲ]
+1. to round, to skirt, to double
+Forms (28): обогну́ть (perfective); огиба́ть (imperfective infinitive); огиба́ющий (active imperfective participle present); огиба́вший (active imperfective participle past); огиба́емый (imperfective participle passive present); огиба́я (adverbial imperfective participle present) ...
 
-## 22. огрызнуться (verb)
-Source page: https://en.wiktionary.org/wiki/огрызнуться#Russian
-IPA /ɐɡrɨˈznutsə/ [ɐɡr̠ɨˈz̪n̪ut̪s̪ə]
-1. to snarl (at)
-2. to snarl, to talk back (colloquial)
-Forms (28): огрыза́ться (imperfective); огрызну́ться (infinitive perfective); огрызну́вшийся (active participle past); огрызну́вшись (adverbial participle past); огрызну́сь (first-person future singular); огрызнёшься (future second-person singular) ...
+## 22. одарённость (noun, f)
+Source page: https://en.wiktionary.org/wiki/одарённость#Russian
+IPA /ɐdɐˈrʲonːəstʲ/ [ɐd̪ɐˈr̪ʲɵn̪ːəs̪tʲ]
+1. talent, aptitude, genius (inanimate)
+2. cleverness (inanimate)
+3. capability (inanimate)
+Forms (13): одарённости (genitive); одарённости (nominative plural); одарённостей (genitive plural); одарённость (nominative singular); одарённости (genitive singular); одарённости (dative singular) ...
 
-## 23. опадать (verb)
-Source page: https://en.wiktionary.org/wiki/опадать#Russian
-IPA /ɐpɐˈdatʲ/ [ɐpɐˈd̪atʲ]
-1. to fall (off) (of leaves, fruits etc.)
-2. to subside, to lessen, to diminish, to sink in
-   - [Tatoeba #10266122, Wezel] С наступлением зимы листья опадают с деревьев. / With the arrival of winter, leaves fall from the trees.
-   - [Tatoeba #12360502, Wezel] Осенью листья увядают и опадают с дерева. / In autumn, the leaves wilt and fall from the tree.
-   - [Tatoeba #668897, shanghainese] Осенью листья меняют цвет и опадают. / In autumn, leaves change their color and fall.
-Forms (44): опа́сть (perfective); опада́ть (imperfective infinitive); опада́ющий (active participle present); опада́вший (active participle past); опада́я (adverbial participle present); опада́в (adverbial participle past) ...
+## 23. опалубка (noun)
+Source page: https://en.wiktionary.org/wiki/опалубка#Russian
+IPA /ɐˈpalʊpkə/ [ɐˈpɑ̟ɫʊpkə]
+1. formwork
+Forms (14): опа́лубки (genitive singular); опа́лубки (nominative plural); опа́лубок (genitive plural); опа́лубка (nominative singular); опа́лубки (genitive singular); опа́лубке (dative prepositional singular) ...
 
-## 24. отмывать (verb)
-Source page: https://en.wiktionary.org/wiki/отмывать#Russian
-IPA /ɐtmɨˈvatʲ/ [ɐt̪mɨˈvatʲ]
-1. to wash clean
-   - отмыва́ть руки / to wash one's hands clean
-2. to wash off, to wash away
-   - отмыва́ть грязь / to wash off the dirt
-3. to launder
-   - отмыва́ть де́ньги / to launder money
-   - [Tatoeba #4596664, scriptin] Том отмывает деньги. / Tom launders money.
-Forms (47): отмы́ть (perfective); отмыва́ть (imperfective infinitive); отмыва́ющий (active participle present); отмыва́вший (active participle past); отмыва́емый (participle passive present); отмыва́я (adverbial participle present) ...
+## 24. отнимать (verb)
+Source page: https://en.wiktionary.org/wiki/отнимать#Russian
+IPA /ɐtnʲɪˈmatʲ/ [ɐt̪nʲɪˈmatʲ]
+1. to take (from)
+2. to subtract; to take away; to abstract
+3. to deduct, to take away, to take from, to take off
+4. to take away (from); to bereave (of) (also, figuratively)
+   - Не отнима́й у неё после́днюю наде́жду. / Don't take away her last hope.
+5. to withdraw; to remove (hands)
+6. to rob (of), to deprive (of)
+7. to amputate (colloquial)
+   - [Tatoeba #3944285, odexed] Я не буду больше отнимать у вас время. / I won't take up any more of your time.
+   - [Tatoeba #3526005, odexed] Ни один человек не имеет права отнимать жизнь у другого. / Nobody has the right to take another's life.
+Forms (29): отня́ть (perfective); отнима́ть (imperfective infinitive); отнима́ющий (active imperfective participle present); отнима́вший (active imperfective participle past); отнима́емый (imperfective participle passive present); отнима́я (adverbial imperfective participle present) ...
 
-## 25. отчитать (verb)
-Source page: https://en.wiktionary.org/wiki/отчитать#Russian
-IPA /ɐttɕɪˈtatʲ/ [ɐt̪tɕɪˈt̪atʲ]
-1. to chew out, to bawl out, to reprimand (colloquial)
-2. to finish reading (something) (colloquial, perfective)
-   - [Tatoeba #8693235, megaton] Я отчитал его за дерзость. / I reprimanded him for his insolence.
-   - [Tatoeba #12452329, marafon] Он отчитал меня за оплошность. / He reprimanded me for my oversight.
-   - [Tatoeba #14020274, marafon] Начальник отчитал своих сотрудников. / The boss reprimanded his staff.
-Forms (36): отчи́тывать (imperfective); отчита́ть (infinitive perfective); отчита́вший (active participle past); отчи́танный (participle passive past); отчита́в (adverbial participle past); отчита́вши (adverbial participle past) ...
+## 25. отшатываться (verb)
+Source page: https://en.wiktionary.org/wiki/отшатываться#Russian
+IPA /ɐtˈʂatɨvətsə/ [ɐt̪ˈʂat̪ɨvət̪s̪ə]
+1. to start back (from), to shrink back (from), to recoil (from)
+2. to forsake, to renounce
+Forms (26): отшатну́ться (perfective); отша́тываться (imperfective infinitive); отша́тывающийся (active imperfective participle present); отша́тывавшийся (active imperfective participle past); отша́тываясь (adverbial imperfective participle present); отша́тывавшись (adverbial imperfective participle past) ...
 
-## 26. пейзажный (adj)
-Source page: https://en.wiktionary.org/wiki/пейзажный#Russian
-IPA /pʲɪjˈzaʐnɨj/ [pʲɪjˈz̪aʐn̪ɨj]
-1. landscape (relational)
-Forms (27): пейза́жный (masculine nominative); пейза́жное (neuter nominative); пейза́жная (feminine nominative); пейза́жные (nominative plural); пейза́жного (genitive masculine neuter); пейза́жной (feminine genitive) ...
+## 26. пекарь (noun)
+Source page: https://en.wiktionary.org/wiki/пекарь#Russian
+IPA /ˈpʲekərʲ/ [ˈpʲekər̪ʲ]
+1. baker
+   - [Tatoeba #6375115, marafon] Вольфганг — пекарь в небольшой деревушке в Германии. / Wolfgang is a baker in a small village in Germany.
+   - [Tatoeba #9700450, carlosalberto] Мой муж - пекарь. / My husband is a baker.
+Forms (20): пе́каря (accusative genitive singular); пе́кари (nominative plural); пекаря́ (nominative plural); пе́карей (accusative genitive plural); пекаре́й (genitive plural); пе́карь (nominative singular) ...
 
-## 27. перепад (noun)
-Source page: https://en.wiktionary.org/wiki/перепад#Russian
-IPA /pʲɪrʲɪˈpat/ [pʲɪr̪ʲɪˈpat̪]
-1. differential, difference, drop
-   - перепа́д температу́ры / temperature drop
-   - перепа́д давле́ния / pressure difference/drop
-Forms (22): перепа́да (genitive); перепа́ды (nominative plural); перепа́дов (genitive plural); перепа́д (nominative singular); перепа́да (genitive singular); перепа́ду (dative singular) ...
+## 27. перепелиный (adj)
+Source page: https://en.wiktionary.org/wiki/перепелиный#Russian
+IPA /pʲɪrʲɪpʲɪˈlʲinɨj/ [pʲɪr̪ʲɪpʲɪˈlʲin̪ɨj]
+1. quail (relational)
+Forms (23): перепели́ный (masculine nominative); перепели́ное (neuter nominative); перепели́ная (feminine nominative); перепели́ные (nominative plural); перепели́ного (genitive masculine neuter); перепели́ной (feminine genitive) ...
 
-## 28. пожелание (noun)
-Source page: https://en.wiktionary.org/wiki/пожелание#Russian
-IPA /pəʐɨˈlanʲɪjɪ/ [pəʐɨˈɫanʲɪjɪ]
-1. wish, desire (especially to someone else)
-   - наилу́чшие пожела́ния / best wishes
-2. advice, recommendation, wish, demand, request
-   - Есть ли каки́е-либо пожела́ния? / Are there (do you have) any wishes/desires/requests?
-   - [Tatoeba #3692643, Balamax] Спасибо всем за пожелания на день рождения. / Thank you to everyone for the birthday wishes.
-   - [Tatoeba #8855416, Smoky] Я действовал в соответствии с вашими пожеланиями. / I have acted pursuant to your wishes.
-   - [Tatoeba #8641494, Ooneykcall] Спасибо всем за ваши пожелания на день рожденья! / Thank you everyone for the birthday wishes!
-Forms (21): пожела́ния (genitive); пожела́ния (nominative plural); пожела́ний (genitive plural); пожела́ние (nominative singular); пожела́ния (genitive singular); пожела́нию (dative singular) ...
+## 28. пожизненный (adj)
+Source page: https://en.wiktionary.org/wiki/пожизненный#Russian
+IPA /pɐˈʐɨznʲɪnːɨj/ [pɐˈʐɨz̪nʲɪn̪ːɨj]
+1. life, for life, lifelong (relational)
+   - пожи́зненная пе́нсия / life pension
+   - пожи́зненная ре́нта / (life) annuity
+   - [Tatoeba #6963002, odexed] Том сейчас отбывает пожизненный срок. / Tom is now serving a life sentence.
+   - [Tatoeba #8568721, marafon] Если Том будет признан виновным, ему грозит пожизненный срок. / If found guilty, Tom faces a life sentence.
+   - [Tatoeba #427005, FeuDRenais] Я — пожизненный кочевник. / I'm a nomad for life.
+Forms (27): пожи́зненный (masculine nominative); пожи́зненное (neuter nominative); пожи́зненная (feminine nominative); пожи́зненные (nominative plural); пожи́зненного (genitive masculine neuter); пожи́зненной (feminine genitive) ...
 
-## 29. посоветоваться (verb)
-Source page: https://en.wiktionary.org/wiki/посоветоваться#Russian
-IPA /pəsɐˈvʲetəvətsə/ [pəs̪ɐˈvʲet̪əvət̪s̪ə]
-1. to consult
-2. to confer, to deliberate, to exchange views
-   - [Tatoeba #3285341, odexed] Я хочу посоветоваться с вами кое о чём. / I want to consult you about something.
-   - [Tatoeba #5989038, marafon] Как ты мог согласиться, не посоветовавшись со мной? / How could you say yes without consulting me?
-   - [Tatoeba #5989039, marafon] Как вы могли согласиться, не посоветовавшись со мной? / How could you say yes without consulting me?
-Forms (32): сове́товаться (imperfective); посове́товаться (infinitive perfective); посове́товавшийся (active participle past); посове́товавшись (adverbial participle past); посове́туюсь (first-person future singular); посове́туешься (future second-person singular) ...
+## 29. посочувствовать (verb)
+Source page: https://en.wiktionary.org/wiki/посочувствовать#Russian
+IPA /pəsɐˈtɕustvəvətʲ/ [pəs̪ɐˈtɕus̪t̪vəvətʲ]
+1. to sympathize (with)
+Forms (18): посочу́вствовать (infinitive perfective); посочу́вствовавший (active participle past perfective); посочу́вствовав (adverbial participle past perfective short-form); посочу́вствовавши (adverbial participle past perfective); посочу́вствую (first-person future indicative perfective singular); посочу́вствуешь (future indicative perfective second-person singular) ...
 
-## 30. притягивать за уши (verb)
-Source page: https://en.wiktionary.org/wiki/притягивать_за_уши#Russian
-IPA /prʲɪˈtʲaɡʲɪvətʲ za ˈuʂɨ/ [pr̪ʲɪˈtʲæɡʲɪvətʲ z̪a ˈuʂɨ]
-1. to stretch, to take (something) far, to misapply, (intransitively) to reach (to bend the reality of something to make it applicable to a certain situation)
-   - Ты притя́гиваешь (фа́кты) за́ уши. / You're reaching. / You're twisting the facts.
-Forms (1): притяну́ть за́ уши (perfective)
+## 30. приурочивать (verb)
+Source page: https://en.wiktionary.org/wiki/приурочивать#Russian
+IPA /prʲɪʊˈrotɕɪvətʲ/ [pr̪ʲɪʊˈr̠otɕɪvətʲ]
+1. to time (to)
+Forms (28): приуро́чить (perfective); приуро́чивать (imperfective infinitive); приуро́чивающий (active imperfective participle present); приуро́чивавший (active imperfective participle past); приуро́чиваемый (imperfective participle passive present); приуро́чивая (adverbial imperfective participle present) ...
 
-## 31. продавить (verb)
-Source page: https://en.wiktionary.org/wiki/продавить#Russian
-IPA /prədɐˈvʲitʲ/ [pr̠əd̪ɐˈvʲi̝tʲ]
-1. to crush/break through, to squeeze/press through
-2. to cause to sink
-   - дива́н прода́влен / the sofa sags down
-3. to press (for), to ram, to win, to bring off, to put across, to push (through) (colloquial)
-   - прави́тельство продави́ло попра́вки к зако́ну через парла́мент / the cabinet rammed/railroaded/pushed the amendments to the law through parliament
-Forms (35): прода́вливать (imperfective); продави́ть (infinitive perfective); продави́вший (active participle past); прода́вленный (participle passive past); продави́в (adverbial participle past); продави́вши (adverbial participle past) ...
+## 31. продвинуть (verb)
+Source page: https://en.wiktionary.org/wiki/продвинуть#Russian
+IPA /prɐˈdvʲinʊtʲ/ [pr̠ɐˈd̪vʲin̪ʊtʲ]
+1. to move or to push ahead (on, forward, further)
+2. to promote, to advance, to further (to encourage growth)
+Forms (21): продвига́ть (imperfective); продви́нуть (infinitive perfective); продви́нувший (active participle past perfective); продви́нутый (participle passive past perfective); продви́нув (adverbial participle past perfective short-form); продви́нувши (adverbial participle past perfective) ...
 
-## 32. прокуривать (verb)
-Source page: https://en.wiktionary.org/wiki/прокуривать#Russian
-IPA /prɐˈkurʲɪvətʲ/ [pr̠ɐˈkur̪ʲɪvətʲ]
-1. to fill with tobacco smoke, to smoke up (colloquial)
-2. to spend on smoking (colloquial)
-Forms (46): прокури́ть (perfective); проку́ривать (imperfective infinitive); проку́ривающий (active participle present); проку́ривавший (active participle past); проку́риваемый (participle passive present); проку́ривая (adverbial participle present) ...
+## 32. пролепетать (verb)
+Source page: https://en.wiktionary.org/wiki/пролепетать#Russian
+IPA /prəlʲɪpʲɪˈtatʲ/ [pr̠əlʲɪpʲɪˈt̪atʲ]
+1. to babble, to murmur
+Forms (19): лепета́ть (imperfective); пролепета́ть (infinitive perfective); пролепета́вший (active participle past perfective); пролепета́в (adverbial participle past perfective short-form); пролепета́вши (adverbial participle past perfective); пролепечу́ (first-person future indicative perfective singular) ...
 
-## 33. разглашение (noun)
-Source page: https://en.wiktionary.org/wiki/разглашение#Russian
-IPA /rəzɡlɐˈʂɛnʲɪjɪ/ [r̠əz̪ɡɫɐˈʂɛnʲɪjɪ]
-1. disclosure, divulgation
-Forms (21): разглаше́ния (genitive); разглаше́ния (nominative plural); разглаше́ний (genitive plural); разглаше́ние (nominative singular); разглаше́ния (genitive singular); разглаше́нию (dative singular) ...
+## 33. разговор (noun)
+Source page: https://en.wiktionary.org/wiki/разговор#Russian
+IPA /rəzɡɐˈvor/ [r̠əz̪ɡɐˈvor̠]
+1. talk, conversation
+   - вот это разговор / now you are talking
+2. rumours, talk (in-plural)
+   - [Tatoeba #2362751, marafon] У меня с ней был долгий разговор. / I had a long talk with her.
+   - [Tatoeba #2512815, sharptoothed] После того как вошел Том, разговор замер. / After Tom came in, the conversation died.
+   - [Tatoeba #3095001, marafon] Я невольно подслушал ваш с Томом разговор. / I couldn't help but overhear your conversation with Tom.
+Forms (15): разгово́ра (genitive singular); разгово́ры (accusative nominative plural); разгово́ров (genitive plural); разгово́рный (adjective relational); разгово́рчик (diminutive endearing); разгово́р (nominative singular) ...
 
-## 34. расшифровать (verb)
-Source page: https://en.wiktionary.org/wiki/расшифровать#Russian
-IPA /rəsʂɨfrɐˈvatʲ/ [r̠əs̪ʂɨfr̠ɐˈvatʲ]
-1. to decipher, to decode, to decrypt
-   - расшифрова́ть магнитофо́нную за́пись / to transcribe the taped recording
-   - расшифрова́ть счёт / to itemize (break down) the invoice
-   - [Tatoeba #4869047, tikan0] Мне понадобилось несколько часов, чтобы это расшифровать. / It took me several hours to decipher it.
-   - [Tatoeba #5930271, odexed] Том не смог расшифровать секретное сообщение. / Tom couldn't decode the secret message.
-   - [Tatoeba #14137425, Ooneykcall] Боюсь, я неспособен расшифровать этот текст. / I'm afraid I'm unable to decipher this text.
-Forms (36): расшифро́вывать (imperfective); расшифрова́ть (infinitive perfective); расшифрова́вший (active participle past); расшифро́ванный (participle passive past); расшифрова́в (adverbial participle past); расшифрова́вши (adverbial participle past) ...
+## 34. ратификация (noun)
+Source page: https://en.wiktionary.org/wiki/ратификация#Russian
+IPA /rətʲɪfʲɪˈkatsɨjə/ [r̠ətʲɪfʲɪˈkat̪s̪ɨjə]
+1. ratification
+Forms (14): ратифика́ции (dative genitive prepositional singular); ратифика́ции (nominative plural); ратифика́ций (genitive plural); ратифика́ция (nominative singular); ратифика́ции (genitive singular); ратифика́ции (dative singular) ...
 
-## 35. родительный (adj)
-Source page: https://en.wiktionary.org/wiki/родительный#Russian
-IPA /rɐˈdʲitʲɪlʲnɨj/ [r̠ɐˈdʲi̝tʲɪlʲn̪ɨj]
-1. genitive (relating to the case of possession) (grammar, human-sciences, linguistics, sciences)
-   - роди́тельный паде́ж / genitive case
-Forms (29): роди́тельный (masculine nominative); роди́тельное (neuter nominative); роди́тельная (feminine nominative); роди́тельные (nominative plural); роди́тельного (genitive masculine neuter); роди́тельной (feminine genitive) ...
+## 35. родноверие (noun)
+Source page: https://en.wiktionary.org/wiki/родноверие#Russian
+IPA /rədnɐˈvʲerʲɪjɪ/ [r̠əd̪n̪ɐˈvʲer̪ʲɪjɪ]
+1. Slavic neopaganism; Rodnovery (uncountable, lifestyle, paganism, religion)
+Forms (8): роднове́рия (genitive); роднове́рие (nominative singular); роднове́рия (genitive singular); роднове́рию (dative singular); роднове́рие (accusative singular); роднове́рием (instrumental singular) ...
 
-## 36. русофильский (adj)
-Source page: https://en.wiktionary.org/wiki/русофильский#Russian
-IPA /rʊsɐˈfʲilʲskʲɪj/ [r̠ʊs̪ɐˈfʲi̝lʲs̪kʲɪj]
-1. Russophilic (referring to Russophilia or liking or love of Russia and Russian people) (relational)
-Forms (23): русофи́льский (masculine nominative); русофи́льское (neuter nominative); русофи́льская (feminine nominative); русофи́льские (nominative plural); русофи́льского (genitive masculine neuter); русофи́льской (feminine genitive) ...
+## 36. русский марш (noun)
+Source page: https://en.wiktionary.org/wiki/русский_марш#Russian
+IPA /ˈruskʲɪj marʂ/ [ˈr̠us̪kʲɪj mar̠ʂ]
+1. The Russian march, a nationalist and far-right rally held in some cities across Russia on Unity Day. (government, politics)
+Forms (9): ру́сского ма́рша (genitive); ру́сские марши́ (nominative plural); ру́сских марше́й (genitive plural); ру́сский ма́рш (nominative singular); ру́сского ма́рша (genitive singular); ру́сскому ма́ршу (dative singular) ...
 
-## 37. рыба-клоун (noun)
-Source page: https://en.wiktionary.org/wiki/рыба-клоун#Russian
-IPA /ˈrɨbə ˈkloʊn/ [ˈr̠ɨbə ˈkɫoʊn̪]
-1. clownfish (biology, ichthyology, natural-sciences, zoology)
-   - [Tatoeba #6581540, Balamax] В аквариуме плавала одинокая рыба-клоун. / A lone clownfish was swimming in the aquarium.
-   - [Tatoeba #13080111, marafon] Рыба-клоун - рыба с яркой окраской. / The clownfish is a vividly coloured fish.
-   - [Tatoeba #13080110, marafon] Рыба-клоун - ярко окрашенная рыба. / The clownfish is a vividly coloured fish.
-Forms (14): ры́бы-кло́уна (genitive); ры́бы-кло́уны (nominative plural); ры́б-кло́унов (genitive plural); ры́ба-кло́ун (nominative singular); ры́бы-кло́уна (genitive singular); ры́бе-кло́уну (dative singular) ...
+## 37. рыбий (adj)
+Source page: https://en.wiktionary.org/wiki/рыбий#Russian
+IPA /ˈrɨbʲɪj/ [ˈr̠ɨbʲɪj]
+1. fish, piscine
+   - ры́бий жир / fish oil
+2. cold-blooded (figuratively)
+   - [Tatoeba #3547224, marafon] Русалочка вздохнула и печально посмотрела на свой рыбий хвост. / The little mermaid sighed and looked sadly at her fish tail.
+Forms (23): ры́бий (masculine nominative possessive); ры́бье (neuter nominative possessive); ры́бья (feminine nominative possessive); ры́бьи (nominative plural possessive); ры́бьего (genitive masculine neuter possessive); ры́бьей (feminine genitive possessive) ...
 
-## 38. сжаться (verb)
-Source page: https://en.wiktionary.org/wiki/сжаться#Russian
-IPA /ˈzʐatsə/ [ˈz̪ʐat̪s̪ə]
-1. to contract, to shrink
-2. to be clenched
-   - Мои́ зу́бы сожму́тся. / My teeth will be clenched.
-   - Моя́ рука́ сожмётся. / My hand will be clenched.
-3. to be compressed (of gas or liquid)
-   - Два ли́тра воды́ сжа́лись. / Two liters of water were compressed.
-Forms (28): сжима́ться (imperfective); сжа́ться (infinitive perfective); сжа́вшийся (active participle past); сжа́вшись (adverbial participle past); сожму́сь (first-person future singular); сожмёшься (future second-person singular) ...
+## 38. сзади (prep)
+Source page: https://en.wiktionary.org/wiki/сзади#Russian
+IPA /ˈzzadʲɪ/ [ˈz̪z̪adʲɪ]
+1. behind
 
-## 39. синегнойная палочка (noun)
-Source page: https://en.wiktionary.org/wiki/синегнойная_палочка#Russian
-IPA /sʲɪnʲɪˈɡnojnəjə ˈpalətɕkə/ [s̪ʲɪnʲɪˈɡn̪ojn̪əjə ˈpɑ̟ɫətɕkə]
-1. Pseudomonas aeruginosa
-Forms (14): синегно́йной па́лочки (genitive); синегно́йные па́лочки (nominative plural); синегно́йных па́лочек (genitive plural); синегно́йная па́лочка (nominative singular); синегно́йной па́лочки (genitive singular); синегно́йной па́лочке (dative singular) ...
+## 39. синефил (noun)
+Source page: https://en.wiktionary.org/wiki/синефил#Russian
+IPA /sʲɪnʲɪˈfʲil/ [s̪ʲɪnʲɪˈfʲiɫ]
+1. movie fan; cinephile (broadcasting, film, media, television)
+Forms (13): синефи́ла (accusative genitive singular); синефи́лы (nominative plural); синефи́лов (accusative genitive plural); синефи́л (nominative singular); синефи́ла (genitive singular); синефи́лу (dative singular) ...
 
-## 40. скульптурный (adj)
-Source page: https://en.wiktionary.org/wiki/скульптурный#Russian
-IPA /skʊlʲpˈturnɨj/ [s̪kʊlʲpˈt̪ur̠n̪ɨj]
-1. sculptural
-2. sculpted
-3. statuesque (figuratively)
-Forms (27): скульпту́рный (masculine nominative); скульпту́рное (neuter nominative); скульпту́рная (feminine nominative); скульпту́рные (nominative plural); скульпту́рного (genitive masculine neuter); скульпту́рной (feminine genitive) ...
+## 40. скупой (adj)
+Source page: https://en.wiktionary.org/wiki/скупой#Russian
+IPA /skʊˈpoj/ [s̪kʊˈpoj]
+1. avaricious, stingy, frugal, mean, parsimonious, miserly
+2. scanty, poor
+3. taciturn
+   - [Tatoeba #2992059, odexed] Несмотря на все свое богатство, он скуп. / Despite all his wealth, he is stingy.
+   - [Tatoeba #3125116, marafon] Директор школы всегда был скуп на слова. / The principal was always miserly with words.
+   - [Tatoeba #1927491, marafon] Давным-давно жил в деревне один скупой старик. / Once upon a time, there lived a stingy old man in the village.
+Forms (30): скупе́е (comparative); скупе́й (comparative); скупо́й (masculine nominative); скупо́е (neuter nominative); скупа́я (feminine nominative); скупы́е (nominative plural) ...
 
-## 41. судопроизводство (noun)
-Source page: https://en.wiktionary.org/wiki/судопроизводство#Russian
-IPA /sʊdəprəɪˈzvotstvə/ [s̪ʊd̪əpr̠əɪˈz̪vot̪s̪t̪və]
-1. legal proceedings(s) (law)
-Forms (21): судопроизво́дства (genitive); судопроизво́дства (nominative plural); судопроизво́дств (genitive plural); судопроизво́дство (nominative singular); судопроизво́дства (genitive singular); судопроизво́дству (dative singular) ...
+## 41. суеверие (noun)
+Source page: https://en.wiktionary.org/wiki/суеверие#Russian
+IPA /sʊjɪˈvʲerʲɪjɪ/ [s̪ʊjɪˈvʲer̪ʲɪjɪ]
+1. superstition
+   - [Tatoeba #2119702, soweli_Elepanto] Это суеверие до сих пор распространено среди них. / This superstition is still prevalent among them.
+   - [Tatoeba #3617934, Selena777] Магия - это искусство превращать суеверие в деньги. / Magic is the art of changing superstition into money.
+   - [Tatoeba #13014573, marafon] Это просто глупое суеверие. / This is just a silly superstition.
+Forms (15): суеве́рия (genitive singular); суеве́рия (nominative plural); суеве́рий (genitive plural); суеве́рный (adjective relational); суеве́рие (nominative singular); суеве́рия (genitive singular) ...
 
-## 42. сюжет (noun)
-Source page: https://en.wiktionary.org/wiki/сюжет#Russian
-IPA /sʲʊˈʐɛt/ [s̪ʲʊˈʐɛt̪]
-1. subject (subjective)
-2. plot (human-sciences, linguistics, narratology, sciences)
-   - [Tatoeba #2890129, sharptoothed] Вам было трудно понять сюжет этой пьесы? / Did you find the plot of the play difficult to understand?
-   - [Tatoeba #6175853, odexed] Этот фильм в точности повторяет сюжет книги. / This movie follows the book's plot exactly.
-   - [Tatoeba #6535494, odexed] Мне не понравился сюжет фильма. / I didn't like the plot of the movie.
-Forms (23): сюже́та (genitive); сюже́ты (nominative plural); сюже́тов (genitive plural); сюже́тный (adjective relational); сюже́т (nominative singular); сюже́та (genitive singular) ...
+## 42. сявка (noun)
+Source page: https://en.wiktionary.org/wiki/сявка#Russian
+IPA /ˈsʲafkə/ [ˈs̪ʲafkə]
+1. a contemptible person (as a petty swindler, teenage thief, young prostitute, etc.) (slang)
+Forms (14): ся́вки (genitive singular); ся́вки (nominative plural); ся́вок (accusative genitive plural); ся́вка (nominative singular); ся́вки (genitive singular); ся́вке (dative prepositional singular) ...
 
-## 43. так сказать (adv)
-Source page: https://en.wiktionary.org/wiki/так_сказать#Russian
-IPA /tak skɐˈzatʲ/ [t̪ak s̪kɐˈz̪atʲ]
-1. so to speak (in a manner of speaking)
-   - [Tatoeba #2021355, olyalya] Верблюд - это, так сказать, корабль в пустыне. / A camel is, so to speak, a ship on the desert.
-   - [Tatoeba #424071, Hellerick] Он, так сказать, ведущий игрок. / He is, so to speak, a star player.
-   - [Tatoeba #956221, shanghainese] Он, так сказать, "умный дурак". / He is a wise fool, so to speak.
+## 43. тактический (adj)
+Source page: https://en.wiktionary.org/wiki/тактический#Russian
+IPA /tɐkˈtʲitɕɪskʲɪj/ [t̪ɐkˈtʲi̝tɕɪs̪kʲɪj]
+1. tactical
+Forms (23): такти́ческий (masculine nominative); такти́ческое (neuter nominative); такти́ческая (feminine nominative); такти́ческие (nominative plural); такти́ческого (genitive masculine neuter); такти́ческой (feminine genitive) ...
 
-## 44. телерадиовещательный (adj)
-Source page: https://en.wiktionary.org/wiki/телерадиовещательный#Russian
-IPA /tʲɪlʲɪrədʲɪəvʲɪˈɕːatʲɪlʲnɨj/ [tʲɪlʲɪr̠ədʲɪəvʲɪˈɕːætʲɪlʲn̪ɨj]
-1. (TV and radio) broadcasting (relational)
-Forms (23): телерадиовеща́тельный (masculine nominative); телерадиовеща́тельное (neuter nominative); телерадиовеща́тельная (feminine nominative); телерадиовеща́тельные (nominative plural); телерадиовеща́тельного (genitive masculine neuter); телерадиовеща́тельной (feminine genitive) ...
+## 44. телефонировать (verb)
+Source page: https://en.wiktionary.org/wiki/телефонировать#Russian
+IPA /tʲɪlʲɪfɐˈnʲirəvətʲ/ [tʲɪlʲɪfɐˈnʲir̠əvətʲ]
+1. to telephone
+Forms (35): телефони́ровать (imperfective infinitive); телефони́рующий (active participle present); телефони́ровавший (active participle past); телефони́руемый (participle passive present); телефони́рованный (participle passive past); телефони́руя (adverbial participle present) ...
 
-## 45. указательный (adj)
-Source page: https://en.wiktionary.org/wiki/указательный#Russian
-IPA /ʊkɐˈzatʲɪlʲnɨj/ [ʊkɐˈz̪atʲɪlʲn̪ɨj]
-1. indicating, indicatory
-   - указа́тельная стре́лка / pointer, index
-   - указа́тельное местоиме́ние / demonstrative pronoun
-Forms (23): указа́тельный (masculine nominative); указа́тельное (neuter nominative); указа́тельная (feminine nominative); указа́тельные (nominative plural); указа́тельного (genitive masculine neuter); указа́тельной (feminine genitive) ...
+## 45. уклад (noun)
+Source page: https://en.wiktionary.org/wiki/уклад#Russian
+IPA /ʊˈklat/ [ʊˈkɫat̪]
+1. structure, setup
+   - укла́д жи́зни / way of life; lifestyle
+   - обще́ственно-экономи́ческий укла́д / social and economic structure/setup
+Forms (13): укла́да (genitive singular); укла́ды (accusative nominative plural); укла́дов (genitive plural); укла́д (nominative singular); укла́да (genitive singular); укла́ду (dative singular) ...
 
-## 46. уложить (verb)
-Source page: https://en.wiktionary.org/wiki/уложить#Russian
-IPA /ʊlɐˈʐɨtʲ/ [ʊɫɐˈʐɨtʲ]
-1. to lay
-   - уложи́ть в посте́ль / to put to bed
-   - уложи́ть на ме́сте / to kill on the spot
-2. to pack up
-3. to stow, to pile, to stack
-4. to arrange, to style
-   - [Tatoeba #2796851, sharptoothed] Вы уже уложили свои книги? / Have you packed your books yet?
-   - [Tatoeba #2879484, marafon] Я помогу тебе уложить вещи. / I'll help you pack.
-   - [Tatoeba #2879488, marafon] Я помогу вам уложить вещи. / I'll help you pack.
-Forms (36): укла́дывать (imperfective); уложи́ть (infinitive perfective); уложи́вший (active participle past); уло́женный (participle passive past); уложи́в (adverbial participle past); уложи́вши (adverbial participle past) ...
+## 46. улыбка (noun)
+Source page: https://en.wiktionary.org/wiki/улыбка#Russian
+IPA /ʊˈlɨpkə/ [ʊˈɫɨpkə]
+1. smile
+   - сардони́ческая улы́бка / sardonic grin
+   - [Tatoeba #563852, V_Zmoova] У нее была улыбка до ушей. / She was all smiles.
+   - [Tatoeba #2597174, odexed] Твоя улыбка всегда делает меня счастливым. / Your smile always makes me happy.
+   - [Tatoeba #2984244, odexed] Том сказал Мэри, что у неё славная улыбка. / Tom told Mary she had a nice smile.
+Forms (15): улы́бки (genitive singular); улы́бки (nominative plural); улы́бок (genitive plural); улы́бочка (diminutive); улы́бка (nominative singular); улы́бки (genitive singular) ...
 
-## 47. фантасмагория (noun)
-Source page: https://en.wiktionary.org/wiki/фантасмагория#Russian
-IPA /fəntəsmɐˈɡorʲɪjə/ [fən̪t̪əs̪mɐˈɡor̪ʲɪjə]
-1. phantasmagoria (a dreamlike state)
-2. nonsense, ridiculousness, absurdity
-Forms (22): фантасмаго́рии (genitive); фантасмаго́рии (nominative plural); фантасмаго́рий (genitive plural); фантасмаго́рия (nominative singular); фантасмаго́рии (genitive singular); фантасмаго́рии (dative singular) ...
+## 47. фарад (noun)
+Source page: https://en.wiktionary.org/wiki/фарад#Russian
+IPA /fɐˈrat/ [fɐˈr̠at̪]
+1. farad
+Forms (13): фара́да (genitive singular); фара́ды (accusative nominative plural); фара́дов (genitive plural); фара́д (nominative singular); фара́да (genitive singular); фара́ду (dative singular) ...
 
-## 48. фланг (noun, m)
-Source page: https://en.wiktionary.org/wiki/фланг#Russian
-IPA /flank/ [fɫan̪k]
-1. flank, wing (inanimate)
-   - [Tatoeba #10954894, marafon] Враг атаковал наш левый фланг. / The enemy attacked our left flank.
-Forms (22): фла́нга (genitive); фла́нги (nominative plural); фла́нгов (genitive plural); фла́нг (nominative singular); фла́нга (genitive singular); фла́нгу (dative singular) ...
+## 48. флейтист-пастушок (noun)
+Source page: https://en.wiktionary.org/wiki/флейтист-пастушок#Russian
+IPA /flʲɪjˈtʲist pəstʊˈʂok/ [flʲɪjˈtʲis̪t̪ pəs̪t̪ʊˈʂok]
+1. rail-babbler (Eupetes macrocerus) (biology, natural-sciences, ornithology)
+Forms (13): флейти́ста-пастушка́ (genitive); флейти́сты-пастушки́ (nominative plural); флейти́стов-пастушко́в (genitive plural); флейти́ст-пастушо́к (nominative singular); флейти́ста-пастушка́ (genitive singular); флейти́сту-пастушку́ (dative singular) ...
 
-## 49. целостный (adj)
-Source page: https://en.wiktionary.org/wiki/целостный#Russian
-IPA /ˈtsɛləsnɨj/ [ˈt̪s̪ɛɫəs̪n̪ɨj]
-1. holistic, integrated, unified
-Forms (27): це́лостный (masculine nominative); це́лостное (neuter nominative); це́лостная (feminine nominative); це́лостные (nominative plural); це́лостного (genitive masculine neuter); це́лостной (feminine genitive) ...
+## 49. ценз (noun, m)
+Source page: https://en.wiktionary.org/wiki/ценз#Russian
+IPA /tsɛns/ [t̪s̪ɛn̪s̪]
+1. census (in Ancient Rome) (historical, inanimate)
+2. quit-rent (historical, inanimate)
+3. qualification, restriction, eligibility criterion (e.g. restriction on the right to vote, based on age, gender, education, possession of property, etc.) (inanimate, literary)
+   - возрастной ценз. / voting age; age limit.
+4. conditions needed to get a business in a given list or registry (inanimate)
+Forms (13): це́нза (genitive singular); це́нзы (accusative nominative plural); це́нзов (genitive plural); це́нз (nominative singular); це́нза (genitive singular); це́нзу (dative singular) ...
 
-## 50. штатское (noun)
-Source page: https://en.wiktionary.org/wiki/штатское#Russian
-IPA /ˈʂtatskəjə/ [ˈʂt̪at̪s̪kəjə]
-1. civilian clothing
-Forms (20): шта́тского (genitive); шта́тские (nominative plural); шта́тских (genitive plural); шта́тское (nominative singular); шта́тского (genitive singular); шта́тскому (dative singular) ...
+## 50. штопать (verb)
+Source page: https://en.wiktionary.org/wiki/штопать#Russian
+IPA /ˈʂtopətʲ/ [ˈʂt̪opətʲ]
+1. to darn (stitch with thread)
+Forms (29): зашто́пать (perfective); што́пать (imperfective infinitive); што́пающий (active imperfective participle present); што́павший (active imperfective participle past); што́паемый (imperfective participle passive present); што́панный (imperfective participle passive past) ...
