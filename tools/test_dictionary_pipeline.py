@@ -3102,5 +3102,48 @@ class BlockListRetardTest(unittest.TestCase):
         self.assertIsNone(b.reason("Fire retardant paint.", "tr"))
 
 
+class BlockListBatch9Test(unittest.TestCase):
+    def setUp(self):
+        self.b = dl.Blocker(dl.load_config("es"))
+
+    def test_new_terms_block_a_translation(self):
+        for text in ("He drowned himself.", "She is drowning herself.", "I will drown myself.", "To drown oneself.",
+                     "They drown themselves.", "He poisoned himself.", "She poisons herself.", "To poison oneself.",
+                     "I poisoned myself.", "He shot himself.", "She will shoot herself.", "They shoot themselves.",
+                     "He is shooting himself.", "I shot myself.", "Did you shoot yourself?", "Drown yourself.",
+                     "We poison ourselves.", "You shot yourself.", "Do not drown yourselves.", "He jumped off the bridge.",
+                     "She wants to jump off a cliff.", "Jump off the roof.", "A jump off the building.",
+                     "A noose.", "The nooses hung.", "A testicle.", "Both testicles.", "Genitals.",
+                     "He is a retard.", "The retards.", "He is shit-faced.", "He is shitfaced.", "A shitface.",
+                     "A shitfaced man.", "Motherfuckers.", "Motherfucking idiot.", "What a clusterfuck.",
+                     "A mindfuck.", "Unfuck it.", "A fuck-up.", "A fuckup.", "Fuckers.", "Fucking hell."):
+            self.assertIsNotNone(self.b.reason(text, "tr"), text)
+
+    def test_look_alike_words_and_phrases_are_not_blocked(self):
+        for text in ("The poisoning was an accident.", "A shooting star.", "He shot the film.", "Jump off the bus.",
+                     "Jump off the train.", "Testicular cancer.", "A genital wart.", "Fire retardant.",
+                     "Retardation of growth.", "Fuchs wrote it.", "Muckefuck is coffee.", "He drowns out the noise.",
+                     "He poisoned the well.", "She shot the deer.", "A shitake mushroom.", "Hang the picture."):
+            self.assertIsNone(self.b.reason(text, "tr"), text)
+
+    def test_drowned_alone_stays_blocked_by_the_earlier_word(self):
+        self.assertIn("drowned", self.b.reason("He drowned out the noise.", "tr"))
+
+    def test_the_language_side_is_not_affected(self):
+        self.assertIsNone(self.b.reason("Una noose de vino.", "t"))
+
+    def test_the_audit_counts_hits_for_a_fixture_pack(self):
+        with tempfile.TemporaryDirectory() as d:
+            cfg = dl.load_config("es")
+            entries = [{"id": "casa#noun", "h": "casa", "p": "noun", "s": [{"g": "house", "ex": [
+                           {"t": "Mi casa.", "tr": "He jumped off the bridge.", "s": "w"},
+                           {"t": "Tu casa.", "tr": "A noose.", "s": "w"},
+                           {"t": "Su casa.", "tr": "Jump off the bus.", "s": "w"}]}]}]
+            db.build(cfg, entries, {"sources": {"wiktionary": {"date": "2026-01-01"}}}, Path(d) / "es")
+            lines: list[str] = []
+            self.assertEqual(dv.audit_blocklist(Path(d), lines.append), 0)
+            self.assertEqual(lines[0], "audit es: 2 example(s) hit the block lists")
+
+
 if __name__ == "__main__":
     unittest.main()
