@@ -13,8 +13,8 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | questions | word | skipped: gloss 'who...?' conflicts with the pack's other senses (what, what kind of) and repeats who (sd-0034); pack entry 834, gloss 'who...?' | deck builder, wave 2a | 2026-12-06 |
 | skipped | questions | word | skipped: variant of ڪيرُ (who), already sd-0034; pack entry 837, gloss 'who' | deck builder, wave 2a | 2026-12-06 |
 | skipped | questions | word | skipped: doubtful gloss (pack note); pack entry 972, gloss 'no, not really' | deck builder, wave 2a | 2026-12-06 |
-| unit-level | questions | word | the question set uses the first-words cards for what, who and where, and two words here for how much and how; the first words' who (ڪيرُ) is the only 'who' taught | deck builder, wave 2a | 2026-12-06 |
-| unit-level | questions | word | held out: the pack has no other question word here; the candidate for which or what (ڪهڙو) is skipped because its gloss says who | deck builder, wave 2a | 2026-12-06 |
+| unit-level | questions | word | the question set uses the first-words cards for what, who and where (sd-0033 to sd-0035), and two words here for how much and how: confirm the set | deck builder, wave 2a | 2026-12-06 |
+| unit-level | questions | word | the candidate for which or what (pack entry 834) is skipped: its gloss says who while its other senses say what; confirm whether a which or what word should be taught | deck builder, wave 2a | 2026-12-06 |
 | sd-1004 | pronouns | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
 | sd-1005 | pronouns | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
 | sd-1006 | pronouns | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
@@ -91,8 +91,8 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | held | family | word | held back: over the planned count of 27; pack entry 160, gloss 'infant, child' | deck builder, wave 2a | 2026-12-06 |
 | held | family | word | held back: over the planned count of 27; pack entry 1099, gloss 'father' | deck builder, wave 2a | 2026-12-06 |
 | held | family | word | held back: over the planned count of 27; pack entry 1109, gloss 'widow' | deck builder, wave 2a | 2026-12-06 |
-| unit-level | family | word | held back: daughter, son and child (ٻال) are core family words that sit outside the first 27 in pack order: the architect may swap one in for a less common kinship word | deck builder, wave 2a | 2026-12-06 |
-| unit-level | family | word | two words for elder brother (ادو, دادو) and for each paternal and maternal kinship gloss are separate pack words; each card notes the others, confirm they should all be taught | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | word | held back: daughter, son and child are core family words outside the first 27 in pack order (pack entries 506, 217, 160): the architect may swap one in for a less common kinship word | deck builder, wave 2a | 2026-12-06 |
+| unit-level | family | word | two words for elder brother (sd-1020, sd-1021) and several pairs of kinship words share a gloss; each card notes the others: confirm they should all be taught | deck builder, wave 2a | 2026-12-06 |
 | sd-1043 | family | meaning | the pack glosses it woman, wife and says to check its usage: confirm the wife sense | deck builder, wave 2a | 2026-12-06 |
 | sd-1046 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
 | sd-1047 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
@@ -110,8 +110,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | numbers-1-20 | word | skipped: variant spelling of ٻه (two), already in first-words; pack entry 191, gloss 'two' | deck builder, wave 2a | 2026-12-06 |
 | skipped | numbers-1-20 | word | skipped: variant spelling of ڇهه (six), already in first-words; pack entry 452, gloss 'six, 6' | deck builder, wave 2a | 2026-12-06 |
 | skipped | numbers-1-20 | word | skipped: variant spelling of ڏهه (ten), already in first-words; pack entry 496, gloss 'ten' | deck builder, wave 2a | 2026-12-06 |
-| unit-level | numbers-1-20 | word | eleven has two words here (ڪارهن, يارهن); the pack lists both, each notes the other: confirm both are taught or drop one | deck builder, wave 2a | 2026-12-06 |
-| unit-level | numbers-1-20 | word | numbers 3 to 9 are not in the candidates: the 1 to 10 set uses first-words cards, so no number above ten is missing from the unit's own words | deck builder, wave 2a | 2026-12-06 |
+| unit-level | numbers-1-20 | word | eleven has two words here (sd-1054, sd-1055); the pack lists both and each notes the other: confirm both are taught or drop one | deck builder, wave 2a | 2026-12-06 |
 | sd-1058 | about-me | example | derived sentence هي سنڌي آهي (hī sindhī āhe), 'this is a Sindhi': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
 | sd-1059 | about-me | example | derived sentence هي پنجابي آهي (hī pañjābī āhe), 'this is a Punjabi': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
 | sd-1060 | about-me | example | derived sentence هي مسلمان آهي (hī musilamānu āhe), 'this is a Muslim': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
@@ -123,4 +122,4 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | about-me | example | each noun and adjective here has one example, not two, because no gender is written; add the second frame once the gender is checked | deck builder, wave 2a | 2026-12-06 |
 | unit-level | about-me | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2a | 2026-12-06 |
 | unit-level | about-me | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2a | 2026-12-06 |
-| unit-level | about-me | meaning | birth has two words (جنم, تولد), each notes the other: confirm both are taught | deck builder, wave 2a | 2026-12-06 |
+| unit-level | about-me | meaning | birth has two words (sd-1063, sd-1064), each notes the other: confirm both are taught | deck builder, wave 2a | 2026-12-06 |
