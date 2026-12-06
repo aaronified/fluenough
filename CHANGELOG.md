@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **The tab you are on is easier to see.** In the bottom bar every tab now swaps its outline icon for a filled one when selected, including Words and Decks, which barely changed before.
+
 ## [0.15.0] - 2026-12-05
 
 - **A bigger home-screen widget.** On Android you can add a 2 by 2 widget that lists the languages with the most cards due and has a Start button that opens Today.
