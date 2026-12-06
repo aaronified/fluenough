@@ -270,7 +270,10 @@ class DictionaryStanding {
     await lookUp(lowered, (word) => nfc(word.toLowerCase()), add);
     final numbers = candidates.keys.toList()..sort();
     final mapped = <int, List<String>>{};
+    var read = 0;
     for (final n in numbers) {
+      // Hand the thread back now and then, so that frames are drawn.
+      if (++read % 200 == 0) await Future<void>.delayed(Duration.zero);
       final entry = await reader.entry(n);
       final spellings = <String>{
         _key(entry.headword),
