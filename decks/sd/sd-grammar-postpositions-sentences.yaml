@@ -1,0 +1,243 @@
+# Sindhi grammar unit postpositions, sentences. Derived by the builder from course words and the forms of sd-grammar-postpositions, not taken from a source. Readings and IPA come from tools/transcribe.py sd.
+schema: 1
+id: "sd-grammar-postpositions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sd-4100"
+    target: "هي ڇوڪري جو نالو آهي۔"
+    reading: "hī chokire jo nālo āhe."
+    ipa: "hiː t͡ɕʰoːkɪreː d͡ʑoː nɑːloː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪري", ref: "sd-1009" }
+      - { word: "جو", base: "جو", reading: "jo" }
+      - { word: "نالو", ref: "sd-0027" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "جي", reading: "jī", kind: "form" }
+      - { id: "c2", word: "جا", reading: "jā", kind: "form" }
+  - id: "sd-4101"
+    target: "هو ڀاءُ جو دوست آهي۔"
+    reading: "hū bhāu jo dostu āhe."
+    ipa: "huː bʱɑːʊ d͡ʑoː d̪oːst̪ʊ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "ڀاءُ", ref: "sd-0021" }
+      - { word: "جو", base: "جو", reading: "jo" }
+      - { word: "دوست", ref: "sd-1015" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "جي", reading: "jī", kind: "form" }
+      - { id: "c2", word: "سان", reading: "sāṁ", kind: "word" }
+  - id: "sd-4102"
+    target: "پاڻي مون وٽ آهي۔"
+    reading: "pāṇī mūṁ vaṭi āhe."
+    ipa: "pɑːɳiː mũː ʋəʈɪ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "پاڻي", ref: "sd-0026" }
+      - { word: "مون", ref: "sd-0003" }
+      - { word: "وٽ", base: "وٽ", reading: "vaṭi" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سان", reading: "sāṁ", kind: "word" }
+      - { id: "c2", word: "لاءِ", reading: "lāi", kind: "word" }
+  - id: "sd-4103"
+    target: "تو وٽ ڀاءُ آهي۔"
+    reading: "to vaṭi bhāu āhe."
+    ipa: "t̪oː ʋəʈɪ bʱɑːʊ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "تو", ref: "sd-0004" }
+      - { word: "وٽ", base: "وٽ", reading: "vaṭi" }
+      - { word: "ڀاءُ", ref: "sd-0021" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "کان", reading: "khāṁ", kind: "word" }
+      - { id: "c2", word: "تي", reading: "ṭe", kind: "word" }
+  - id: "sd-4104"
+    target: "دوست مون سان آهي۔"
+    reading: "dostu mūṁ sāṁ āhe."
+    ipa: "d̪oːst̪ʊ mũː sɑ̃ː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "دوست", ref: "sd-1015" }
+      - { word: "مون", ref: "sd-0003" }
+      - { word: "سان", base: "سان", reading: "sāṁ" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وٽ", reading: "vaṭi", kind: "word" }
+      - { id: "c2", word: "لاءِ", reading: "lāi", kind: "word" }
+  - id: "sd-4105"
+    target: "ڇوڪرو شاگرد سان آهي۔"
+    reading: "chokiro śāgirdu sāṁ āhe."
+    ipa: "t͡ɕʰoːkɪroː ʃɑːɡɪrd̪ʊ sɑ̃ː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "شاگرد", ref: "sd-1065" }
+      - { word: "سان", base: "سان", reading: "sāṁ" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وٽ", reading: "vaṭi", kind: "word" }
+      - { id: "c2", word: "کان", reading: "khāṁ", kind: "word" }
+  - id: "sd-4106"
+    target: "هي پاڻي ٻار لاءِ آهي۔"
+    reading: "hī pāṇī b̄āru lāi āhe."
+    ipa: "hiː pɑːɳiː ɓɑːrʊ lɑːɪ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "پاڻي", ref: "sd-0026" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "لاءِ", base: "لاءِ", reading: "lāi" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سان", reading: "sāṁ", kind: "word" }
+      - { id: "c2", word: "کان", reading: "khāṁ", kind: "word" }
+  - id: "sd-4107"
+    target: "هي پاڻي تو لاءِ آهي۔"
+    reading: "hī pāṇī to lāi āhe."
+    ipa: "hiː pɑːɳiː t̪oː lɑːɪ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "پاڻي", ref: "sd-0026" }
+      - { word: "تو", ref: "sd-0004" }
+      - { word: "لاءِ", base: "لاءِ", reading: "lāi" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "کي", reading: "khe", kind: "word" }
+      - { id: "c2", word: "وٽ", reading: "vaṭi", kind: "word" }
+  - id: "sd-4108"
+    target: "هو مون کان پری آهي۔"
+    reading: "hū mūṁ khāṁ pare āhe."
+    ipa: "huː mũː kʰɑ̃ː pəreː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "مون", ref: "sd-0003" }
+      - { word: "کان", base: "کان", reading: "khāṁ" }
+      - { word: "پری", ref: "sd-2041" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سان", reading: "sāṁ", kind: "word" }
+      - { id: "c2", word: "وٽ", reading: "vaṭi", kind: "word" }
+  - id: "sd-4109"
+    target: "ڇوڪرو ڀاءُ کان پری آهي۔"
+    reading: "chokiro bhāu khāṁ pare āhe."
+    ipa: "t͡ɕʰoːkɪroː bʱɑːʊ kʰɑ̃ː pəreː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "ڀاءُ", ref: "sd-0021" }
+      - { word: "کان", base: "کان", reading: "khāṁ" }
+      - { word: "پری", ref: "sd-2041" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سان", reading: "sāṁ", kind: "word" }
+      - { id: "c2", word: "لاءِ", reading: "lāi", kind: "word" }
+  - id: "sd-4110"
+    target: "ٻار جاڳه ۾ آهي۔"
+    reading: "b̄āru jāḡah meṁ āhe."
+    ipa: "ɓɑːrʊ d͡ʑɑːɠəh mẽː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "جاڳه", ref: "sd-2133" }
+      - { word: "۾", base: "۾", reading: "meṁ" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "تي", reading: "ṭe", kind: "word" }
+      - { id: "c2", word: "وٽ", reading: "vaṭi", kind: "word" }
+  - id: "sd-4111"
+    target: "ڇوڪرو جاڳه تي آهي۔"
+    reading: "chokiro jāḡah ṭe āhe."
+    ipa: "t͡ɕʰoːkɪroː d͡ʑɑːɠəh ʈeː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "جاڳه", ref: "sd-2133" }
+      - { word: "تي", base: "تي", reading: "ṭe" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "۾", reading: "meṁ", kind: "word" }
+      - { id: "c2", word: "کان", reading: "khāṁ", kind: "word" }
+  - id: "sd-4112"
+    target: "هو اسان وٽ آهي۔"
+    reading: "hū asāṁ vaṭi āhe."
+    ipa: "huː əsɑ̃ː ʋəʈɪ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هو", ref: "sd-0005" }
+      - { word: "اسان", ref: "sd-0007" }
+      - { word: "وٽ", base: "وٽ", reading: "vaṭi" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سان", reading: "sāṁ", kind: "word" }
+      - { id: "c2", word: "لاءِ", reading: "lāi", kind: "word" }
+  - id: "sd-4113"
+    target: "مون کي ٽي ڀائر آهن۔"
+    reading: "mūṁ khe ṭe bhāur āhin."
+    ipa: "mũː kʰeː ʈeː bʱɑːʊr ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مون", ref: "sd-0003" }
+      - { word: "کي", base: "کي", reading: "khe" }
+      - { word: "ٽي", ref: "sd-0011" }
+      - { word: "ڀائر", ref: "sd-0021" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وٽ", reading: "vaṭi", kind: "word" }
+      - { id: "c2", word: "سان", reading: "sāṁ", kind: "word" }
+  - id: "sd-4114"
+    target: "پاڻي ڏاڏي وٽ آهي۔"
+    reading: "pāṇī d̄ād̄e vaṭi āhe."
+    ipa: "pɑːɳiː ɗɑːɗeː ʋəʈɪ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "پاڻي", ref: "sd-0026" }
+      - { word: "ڏاڏي", ref: "sd-1022" }
+      - { word: "وٽ", base: "وٽ", reading: "vaṭi" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "سان", reading: "sāṁ", kind: "word" }
+      - { id: "c2", word: "لاءِ", reading: "lāi", kind: "word" }
