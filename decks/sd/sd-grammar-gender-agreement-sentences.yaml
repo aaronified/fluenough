@@ -1,0 +1,281 @@
+# Sindhi grammar unit gender-agreement, sentences. Derived by the builder from course words and the forms of sd-grammar-gender-agreement, not taken from a source. Readings and IPA come from tools/transcribe.py sd.
+schema: 1
+id: "sd-grammar-gender-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sd-4200"
+    target: "هي ڇوڪرو وڏو آهي۔"
+    reading: "hī chokiro vad̄o āhe."
+    ipa: "hiː t͡ɕʰoːkɪroː ʋəɗoː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪرو", ref: "sd-1009" }
+      - { word: "وڏو", ref: "sd-0029" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏا", reading: "vad̄ā", kind: "form" }
+      - { id: "c2", word: "وڏي", reading: "vad̄ī", kind: "form" }
+  - id: "sd-4201"
+    target: "هي ڇوڪرا وڏا آهن۔"
+    reading: "hī chokirā vad̄ā āhin."
+    ipa: "hiː t͡ɕʰoːkɪrɑː ʋəɗɑː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪرا", ref: "sd-1009" }
+      - { word: "وڏا", ref: "sd-0029" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏو", reading: "vad̄o", kind: "form" }
+      - { id: "c2", word: "وڏيون", reading: "vad̄iyūṁ", kind: "form" }
+  - id: "sd-4202"
+    target: "هي ڇوڪري وڏي آهي۔"
+    reading: "hī chokirī vad̄ī āhe."
+    ipa: "hiː t͡ɕʰoːkɪriː ʋəɗiː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪري", ref: "sd-1010" }
+      - { word: "وڏي", ref: "sd-0029" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏو", reading: "vad̄o", kind: "form" }
+      - { id: "c2", word: "وڏا", reading: "vad̄ā", kind: "form" }
+  - id: "sd-4203"
+    target: "هي ڀيڻون وڏيون آهن۔"
+    reading: "hī bheṇūṁ vad̄iyūṁ āhin."
+    ipa: "hiː bʱeːɳũː ʋəɗɪjũː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڀيڻون", ref: "sd-0022" }
+      - { word: "وڏيون", ref: "sd-0029" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏا", reading: "vad̄ā", kind: "form" }
+      - { id: "c2", word: "وڏي", reading: "vad̄ī", kind: "form" }
+  - id: "sd-4204"
+    target: "هي ميوو وڏو آهي۔"
+    reading: "hī mevo vad̄o āhe."
+    ipa: "hiː meːʋoː ʋəɗoː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ميوو", ref: "sd-3046" }
+      - { word: "وڏو", ref: "sd-0029" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏا", reading: "vad̄ā", kind: "form" }
+      - { id: "c2", word: "وڏي", reading: "vad̄ī", kind: "form" }
+  - id: "sd-4205"
+    target: "هي ميوا وڏا آهن۔"
+    reading: "hī mevā vad̄ā āhin."
+    ipa: "hiː meːʋɑː ʋəɗɑː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ميوا", ref: "sd-3046" }
+      - { word: "وڏا", ref: "sd-0029" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏو", reading: "vad̄o", kind: "form" }
+      - { id: "c2", word: "وڏيون", reading: "vad̄iyūṁ", kind: "form" }
+  - id: "sd-4206"
+    target: "هي ٻار وڏو آهي۔"
+    reading: "hī b̄āru vad̄o āhe."
+    ipa: "hiː ɓɑːrʊ ʋəɗoː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "وڏو", ref: "sd-0029" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏا", reading: "vad̄ā", kind: "form" }
+      - { id: "c2", word: "وڏي", reading: "vad̄ī", kind: "form" }
+  - id: "sd-4207"
+    target: "هي ٻار وڏا آهن۔"
+    reading: "hī b̄āru vad̄ā āhin."
+    ipa: "hiː ɓɑːrʊ ʋəɗɑː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٻار", ref: "sd-0023" }
+      - { word: "وڏا", ref: "sd-0029" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "وڏو", reading: "vad̄o", kind: "form" }
+      - { id: "c2", word: "وڏيون", reading: "vad̄iyūṁ", kind: "form" }
+  - id: "sd-4208"
+    target: "هي ڇوڪري جو ڀاءُ آهي۔"
+    reading: "hī chokire jo bhāu āhe."
+    ipa: "hiː t͡ɕʰoːkɪreː d͡ʑoː bʱɑːʊ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪري", ref: "sd-1009" }
+      - { word: "جو", base: "جو", reading: "jo" }
+      - { word: "ڀاءُ", ref: "sd-0021" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "جي", reading: "jī", kind: "form" }
+      - { id: "c2", word: "جا", reading: "jā", kind: "form" }
+  - id: "sd-4209"
+    target: "هي ڇوڪري جي ڀيڻ آهي۔"
+    reading: "hī chokire jī bheṇ āhe."
+    ipa: "hiː t͡ɕʰoːkɪreː d͡ʑiː bʱeːɳ ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪري", ref: "sd-1009" }
+      - { word: "جي", base: "جو", reading: "jo" }
+      - { word: "ڀيڻ", ref: "sd-0022" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "جو", reading: "jo", kind: "form" }
+      - { id: "c2", word: "جون", reading: "jūṁ", kind: "form" }
+  - id: "sd-4210"
+    target: "هي ڇوڪري جا ڀائر آهن۔"
+    reading: "hī chokire jā bhāur āhin."
+    ipa: "hiː t͡ɕʰoːkɪreː d͡ʑɑː bʱɑːʊr ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪري", ref: "sd-1009" }
+      - { word: "جا", base: "جو", reading: "jo" }
+      - { word: "ڀائر", ref: "sd-0021" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "جو", reading: "jo", kind: "form" }
+      - { id: "c2", word: "جون", reading: "jūṁ", kind: "form" }
+  - id: "sd-4211"
+    target: "هي ڇوڪري جون ڀيڻون آهن۔"
+    reading: "hī chokire jūṁ bheṇūṁ āhin."
+    ipa: "hiː t͡ɕʰoːkɪreː d͡ʑũː bʱeːɳũː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڇوڪري", ref: "sd-1009" }
+      - { word: "جون", base: "جو", reading: "jo" }
+      - { word: "ڀيڻون", ref: "sd-0022" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "جا", reading: "jā", kind: "form" }
+      - { id: "c2", word: "جي", reading: "jī", kind: "form" }
+  - id: "sd-4212"
+    target: "هي ڏاڏو آهي۔"
+    reading: "hī d̄ād̄o āhe."
+    ipa: "hiː ɗɑːɗoː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڏاڏو", ref: "sd-1022" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڏاڏا", reading: "d̄ād̄ā", kind: "form" }
+      - { id: "c2", word: "ڏاڏي", reading: "d̄ād̄ī", kind: "word" }
+  - id: "sd-4213"
+    target: "هي ڏاڏي آهي۔"
+    reading: "hī d̄ād̄ī āhe."
+    ipa: "hiː ɗɑːɗiː ɑːheː"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڏاڏي", ref: "sd-1023" }
+      - { word: "آهي", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڏاڏو", reading: "d̄ād̄o", kind: "word" }
+      - { id: "c2", word: "ڏاڏا", reading: "d̄ād̄ā", kind: "form" }
+  - id: "sd-4214"
+    target: "هي ڏاڏا آهن۔"
+    reading: "hī d̄ād̄ā āhin."
+    ipa: "hiː ɗɑːɗɑː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ڏاڏا", ref: "sd-1022" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڏاڏو", reading: "d̄ād̄o", kind: "form" }
+      - { id: "c2", word: "ڏاڏي", reading: "d̄ād̄ī", kind: "word" }
+  - id: "sd-4215"
+    target: "هي زالون آهن۔"
+    reading: "hī zālūṁ āhin."
+    ipa: "hiː zɑːlũː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "زالون", ref: "sd-1043" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "زال", reading: "zāl", kind: "form" }
+      - { id: "c2", word: "ڇوڪرا", reading: "chokirā", kind: "word" }
+  - id: "sd-4216"
+    target: "هي ٽي ڇوڪرا آهن۔"
+    reading: "hī ṭe chokirā āhin."
+    ipa: "hiː ʈeː t͡ɕʰoːkɪrɑː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٽي", ref: "sd-0011" }
+      - { word: "ڇوڪرا", ref: "sd-1009" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "ڇوڪرو", reading: "chokiro", kind: "form" }
+      - { id: "c2", word: "ڇوڪري", reading: "chokirī", kind: "word" }
+  - id: "sd-4217"
+    target: "هي ٽي زالون آهن۔"
+    reading: "hī ṭe zālūṁ āhin."
+    ipa: "hiː ʈeː zɑːlũː ɑːhɪn"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "هي", ref: "sd-0008" }
+      - { word: "ٽي", ref: "sd-0011" }
+      - { word: "زالون", ref: "sd-1043" }
+      - { word: "آهن", base: "آهي", reading: "āhe" }
+    confusables:
+      - { id: "c1", word: "زال", reading: "zāl", kind: "form" }
+      - { id: "c2", word: "ڇوڪرا", reading: "chokirā", kind: "word" }
