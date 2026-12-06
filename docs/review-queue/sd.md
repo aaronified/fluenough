@@ -1007,3 +1007,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | grammar-postpositions | example | sd-4113 uses کي for having (مون کي ٻه ڀائر آهن) and is derived: confirm it is natural beside مون وٽ | SD-grammar | 2026-12-06 |
 | unit-level | grammar-postpositions | note | ڏانهن has no sentence because the motion verbs come later and no static sentence is natural: confirm and add one in the present unit | SD-grammar | 2026-12-06 |
 | unit-level | grammar-postpositions | word | the other markers (مان, تان, منجهه, تائين, سنڌو, ڪني) and the longer ones such as جي اندر are not taught: add them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | word | the feminine plurals of ڇوڪري, ڏاڏي, چاچي, مامي and ناني had no source and their cells are empty: supply and confirm them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | word | only the pack's table for وڏو shows a describing word in full; the same pattern for ڪارو, ننڍو and others is not taught: confirm it and add them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | example | sd-4203 glosses وڏيون as big for sisters; confirm whether elder is the natural sense and add it to the gloss of وڏو | SD-grammar | 2026-12-06 |
+| unit-level | grammar-gender-agreement | word | ڀيڻ has a second plural ڀيڻان in the pack, not taught beside ڀيڻون: confirm which is common | SD-grammar | 2026-12-06 |

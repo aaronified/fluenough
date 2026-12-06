@@ -1,0 +1,166 @@
+# Sindhi grammar unit gender-agreement. Noun plurals and feminine partners from the dictionary pack and en.wikipedia 'Sindhi language' (Nouns); the adjective table is the pack's entry for وڏو and the genitive جو is the pack's and Wikipedia's. Cells with no source are null. Readings and IPA come from tools/transcribe.py sd, never by hand. Derived by the builder and not checked by a Sindhi speaker.
+schema: 1
+id: "sd-grammar-gender-agreement"
+part: "core"
+kind: "grammar"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["msg", "mpl", "fsg", "fpl"]
+  entries:
+    - lemma: "وڏو"
+      key: "vado"
+      reading: "vad̄o"
+      ipa: "ʋəɗoː"
+      forms:
+        "msg": "وڏو"
+        "mpl": "وڏا"
+        "fsg": "وڏي"
+        "fpl": "وڏيون"
+      readings:
+        "msg": "vad̄o"
+        "mpl": "vad̄ā"
+        "fsg": "vad̄ī"
+        "fpl": "vad̄iyūṁ"
+      ipas:
+        "msg": "ʋəɗoː"
+        "mpl": "ʋəɗɑː"
+        "fsg": "ʋəɗiː"
+        "fpl": "ʋəɗɪjũː"
+    - lemma: "جو"
+      key: "jo"
+      reading: "jo"
+      ipa: "d͡ʑoː"
+      forms:
+        "msg": "جو"
+        "mpl": "جا"
+        "fsg": "جي"
+        "fpl": "جون"
+      readings:
+        "msg": "jo"
+        "mpl": "jā"
+        "fsg": "jī"
+        "fpl": "jūṁ"
+      ipas:
+        "msg": "d͡ʑoː"
+        "mpl": "d͡ʑɑː"
+        "fsg": "d͡ʑiː"
+        "fpl": "d͡ʑũː"
+    - lemma: "ڇوڪرو"
+      key: "chokiro"
+      reading: "chokiro"
+      ipa: "t͡ɕʰoːkɪroː"
+      forms:
+        "msg": "ڇوڪرو"
+        "mpl": "ڇوڪرا"
+        "fsg": "ڇوڪري"
+        "fpl": null
+      readings:
+        "msg": "chokiro"
+        "mpl": "chokirā"
+        "fsg": "chokirī"
+      ipas:
+        "msg": "t͡ɕʰoːkɪroː"
+        "mpl": "t͡ɕʰoːkɪrɑː"
+        "fsg": "t͡ɕʰoːkɪriː"
+    - lemma: "ڏاڏو"
+      key: "dado"
+      reading: "d̄ād̄o"
+      ipa: "ɗɑːɗoː"
+      forms:
+        "msg": "ڏاڏو"
+        "mpl": "ڏاڏا"
+        "fsg": "ڏاڏي"
+        "fpl": null
+      readings:
+        "msg": "d̄ād̄o"
+        "mpl": "d̄ād̄ā"
+        "fsg": "d̄ād̄ī"
+      ipas:
+        "msg": "ɗɑːɗoː"
+        "mpl": "ɗɑːɗɑː"
+        "fsg": "ɗɑːɗiː"
+    - lemma: "چاچو"
+      key: "chaco"
+      reading: "cāco"
+      ipa: "t͡ɕɑːt͡ɕoː"
+      forms:
+        "msg": "چاچو"
+        "mpl": "چاچا"
+        "fsg": "چاچي"
+        "fpl": null
+      readings:
+        "msg": "cāco"
+        "mpl": "cācā"
+        "fsg": "cācī"
+      ipas:
+        "msg": "t͡ɕɑːt͡ɕoː"
+        "mpl": "t͡ɕɑːt͡ɕɑː"
+        "fsg": "t͡ɕɑːt͡ɕiː"
+    - lemma: "مامو"
+      key: "mamo"
+      reading: "māmo"
+      ipa: "mɑːmoː"
+      forms:
+        "msg": "مامو"
+        "mpl": "ماما"
+        "fsg": "مامي"
+        "fpl": null
+      readings:
+        "msg": "māmo"
+        "mpl": "māmā"
+        "fsg": "māmī"
+      ipas:
+        "msg": "mɑːmoː"
+        "mpl": "mɑːmɑː"
+        "fsg": "mɑːmiː"
+    - lemma: "نانو"
+      key: "nano"
+      reading: "nāno"
+      ipa: "nɑːnoː"
+      forms:
+        "msg": "نانو"
+        "mpl": "نانا"
+        "fsg": "ناني"
+        "fpl": null
+      readings:
+        "msg": "nāno"
+        "mpl": "nānā"
+        "fsg": "nānī"
+      ipas:
+        "msg": "nɑːnoː"
+        "mpl": "nɑːnɑː"
+        "fsg": "nɑːniː"
+    - lemma: "زال"
+      key: "zal"
+      reading: "zāl"
+      ipa: "zɑːl"
+      forms:
+        "msg": null
+        "mpl": null
+        "fsg": "زال"
+        "fpl": "زالون"
+      readings:
+        "fsg": "zāl"
+        "fpl": "zālūṁ"
+      ipas:
+        "fsg": "zɑːl"
+        "fpl": "zɑːlũː"
+    - lemma: "ڀيڻ"
+      key: "bheni"
+      reading: "bheṇ"
+      ipa: "bʱeːɳ"
+      forms:
+        "msg": null
+        "mpl": null
+        "fsg": "ڀيڻ"
+        "fpl": "ڀيڻون"
+      readings:
+        "fsg": "bheṇ"
+        "fpl": "bheṇūṁ"
+      ipas:
+        "fsg": "bʱeːɳ"
+        "fpl": "bʱeːɳũː"
