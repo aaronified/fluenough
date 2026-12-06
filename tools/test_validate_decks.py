@@ -1152,6 +1152,20 @@ def deck(card_id: str = "es-0001", extra: str = "") -> str:
     return DECK.format(card_id=card_id, extra=extra)
 
 
+class SindhiPostpositionWord(unittest.TestCase):
+    def test_a_target_with_the_sindhi_postposition_sign_has_it_as_a_base_word(self) -> None:
+        # U+06FE is a symbol (So) to Unicode but a word of Sindhi (۾, "in").
+        target = "ٻار جاڳه ۾ آهي۔"
+        self.assertIn("۾", validate_decks._words(target))
+        r = validate_decks.Report(Path("sd-en-probe.yaml"))
+        validate_decks.check_bases(
+            r, "card sd-4110", "",
+            [{"word": "۾", "base": "۾", "reading": "ʋiːʈʰ"}],
+            target, "sd-4110", "sd", "arabic", core=True)
+        self.assertEqual(
+            [e for e in r.errors if "is not a word of" in e], [])
+
+
 class ParserParity(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = Path(tempfile.mkdtemp())
