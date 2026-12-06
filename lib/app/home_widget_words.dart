@@ -15,5 +15,7 @@ HomeWidgetTexts homeWidgetTextsFor(Locale locale) {
     allDone: l10n.homeWidgetAllDone,
     streak: l10n.homeWidgetStreak,
     open: l10n.homeWidgetOpen,
+    languageDue: l10n.homeWidgetLanguageDue,
+    start: l10n.homeWidgetStart,
   );
 }

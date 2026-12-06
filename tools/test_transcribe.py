@@ -5,12 +5,13 @@ import contextlib
 import io
 import re
 import tempfile
+import unicodedata
 import unittest
 from pathlib import Path
 
 import transcribe_decks
 import validate_decks
-from transcribe import (BLOCKS, CannotRead, dutch_ipa, french_ipa, german_ipa,
+from transcribe import (BLOCKS, arabic_ipa, CannotRead, dutch_ipa, french_ipa, german_ipa,
                         greek_ipa, indonesian_ipa, italian_ipa, pashto_ipa,
                         persian_ipa,
                         polish_ipa, russian_ipa,
@@ -3093,6 +3094,81 @@ class PersianTest(unittest.TestCase):
             transcribe("سلام", "fa")
 
 
+class ArabicTest(unittest.TestCase):
+    """The IPA is read from the card's reading, which writes every vowel.
+    Most expected forms are cards of decks/ar (decks-live) that the engine
+    reproduces; see the section header in transcribe.py for the letters."""
+
+    def check(self, table):
+        for reading, ipa in table:
+            with self.subTest(reading=reading):
+                self.assertEqual(arabic_ipa(reading), ipa)
+
+    def test_vowels_short_and_long_and_the_diphthongs(self):
+        self.check((("naʿam", "naʕam"), ("lā", "laː"), ("qalīlan", "qaliːlan"),
+                    ("ʿafwan", "ʕafwan"), ("al-yawm", "ʔaljawm"),
+                    ("ʿalaykum", "ʕalajkum"), ("dūn", "duːn")))
+
+    def test_digraphs_are_one_letter_each(self):
+        self.check((("shukran", "ʃukran"), ("khayr", "xajr"),
+                    ("ghadan", "ɣadan"), ("thalātha", "θalaːθa"),
+                    ("dhahab", "ðahab")))
+
+    def test_a_hyphen_keeps_two_letters_from_making_a_digraph(self):
+        self.check((("mas-had", "mashad"), ("mashad", "maʃad")))
+
+    def test_emphatics_and_pharyngeals_are_marked_not_spread(self):
+        self.check((("ṣabāḥ", "sˤabaːħ"), ("ṭālib", "tˤaːlib"),
+                    ("faḍlika", "fadˤlika"), ("miṣr", "misˤr"),
+                    ("ẓuhr", "ðˤuhr"), ("marḥaban", "marħaban"),
+                    ("qahwa", "qahwa")))
+
+    def test_j_is_dzh_and_a_doubled_letter_is_a_geminate(self):
+        self.check((("jazīlan", "dʒaziːlan"), ("jayyida", "dʒajjida"),
+                    ("shshams", "ʃʃams"), ("ash-shāy", "ʔaʃʃaːj"),
+                    ("sakkar", "sakkar"),
+                    ("al-liqāʾ", "ʔalliqaːʔ")))
+
+    def test_the_article_is_read_as_written_and_keeps_its_stop(self):
+        self.check((("as-salāmu ʿalaykum", "ʔassalaːmu ʕalajkum"),
+                    ("ṣabāḥ al-khayr", "sˤabaːħ ʔalxajr"),
+                    ("an-nās", "ʔannaːs"), ("al-qamar", "ʔalqamar")))
+
+    def test_hamza_is_a_stop_and_a_vowel_initial_word_gets_one(self):
+        self.check((("māʾ", "maːʔ"), ("mā'", "maːʔ"),
+                    ("anā", "ʔanaː"), ("ʾanā", "ʔanaː"),
+                    ("takallam bi-buṭʾ", "takallam bibutˤʔ")))
+
+    def test_punctuation_is_dropped_and_words_are_split(self):
+        self.check((("naʿam, shukran.", "naʕam ʃukran"),
+                    ("ayna al-ḥammām?", "ʔajna ʔalħammaːm"),
+                    ("mā ismuka؟", "maː ʔismuka")))
+
+    def test_no_stress_is_marked(self):
+        self.assertNotIn("ˈ", arabic_ipa("ṭālib mustashfā kitābun"))
+
+    def test_a_letter_the_reading_does_not_use_is_refused(self):
+        for bad in ("chay", "xubz", "gamal", "cat", "kebab", "pizza",
+                    "salam1", "šukran"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                arabic_ipa(bad)
+
+    def test_two_vowels_side_by_side_and_a_vowelless_word_are_refused(self):
+        for bad in ("wa-anta", "samaa", "ṣr", "bn"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                arabic_ipa(bad)
+
+    def test_the_ar_dispatch_reads_the_reading_and_checks_the_word_count(self):
+        t = transcribe("شكراً جزيلاً", "ar", "shukran jazīlan")
+        self.assertEqual((t.reading, t.ipa, t.fitted),
+                         ("shukran jazīlan", "ʃukran dʒaziːlan", True))
+        self.assertFalse(transcribe("شكراً جزيلاً", "ar", "shukran").fitted)
+
+    def test_without_a_reading_there_is_no_ipa(self):
+        with self.assertRaises(CannotRead):
+            transcribe("شكراً", "ar")
+
+
 class PolishTest(unittest.TestCase):
     """Polish (pl), broad. The expected forms are the engine's own rules (see
     the section header in transcribe.py), checked by hand against the
@@ -3193,6 +3269,274 @@ class PolishTest(unittest.TestCase):
         for bad in ("quiz", "xylofon", "привет", "dobry1", "señor"):
             with self.subTest(bad=bad), self.assertRaises(CannotRead):
                 polish_ipa(bad)
+
+
+class NepaliTest(unittest.TestCase):
+    """Nepali (ne): the reading in ISO 15919 letters and broad IPA. The rules
+    are those of en.wikipedia.org's "Nepali language" (Phonology) and
+    "Help:IPA/Nepali" and of en.wiktionary.org's Nepali pronunciations (read
+    2026-12-03), set out in the section header in transcribe.py; the words
+    are checked by hand against them."""
+
+    WORDS = (
+        ("घर", "ghar", "ɡʱʌr"),
+        ("नेपाल", "nepāl", "nepaːl"),
+        ("नेपाली", "nepālī", "nepaːli"),
+        ("किताब", "kitāb", "kit̪aːb"),
+        ("पानी", "pānī", "paːni"),
+        ("केटी", "keṭī", "keʈi"),
+        ("खान्छु", "khānchu", "kʰaːnt͡sʰu"),
+        ("भात", "bhāt", "bʱaːt̪"),
+        ("दाल", "dāl", "d̪aːl"),
+        ("तिमी", "timī", "t̪imi"),
+        ("तपाईं", "tapāīṁ", "t̪ʌpaːĩ"),
+        ("तपाईंको", "tapāīṁko", "t̪ʌpaːĩko"),
+        ("आउँछु", "āũchu", "aːũt͡sʰu"),
+        ("होइन", "hoina", "ɦoinʌ"),
+        ("हो", "ho", "ɦo"),
+        ("म", "ma", "mʌ"),
+        ("आमा", "āmā", "aːmaː"),
+        ("छ", "cha", "t͡sʰʌ"),
+        ("हुन्छ", "huncha", "ɦunt͡sʰʌ"),
+        ("चिया", "ciyā", "t͡sijaː"),
+        ("छोरा", "chorā", "t͡sʰoraː"),
+        ("कृपया", "kripayā", "kripʌjaː"),
+        ("ज्ञान", "gyān", "ɡjaːn"),
+        ("क्षेत्र", "kṣetra", "t͡sʰet̪rʌ"),
+        ("विद्यार्थी", "vidyārthī", "bid̪jaːrt̪ʰi"),
+        ("अंग्रेजी", "aṅgrejī", "ʌŋɡred͡zi"),
+        ("घरमा", "gharmā", "ɡʱʌrmaː"),
+        ("घरहरू", "gharharū", "ɡʱʌrɦʌru"),
+        ("मित्र", "mitra", "mit̪rʌ"),
+        ("अन्त", "anta", "ʌnt̪ʌ"),
+        ("मञ्च", "mañc", "mʌɲt͡s"),
+        ("दुःख", "duḥkha", "d̪ukkʰʌ"),
+        ("अब", "aba", "ʌbʌ"),
+        ("कहाँ", "kahām̐", "kʌɦãː"),
+        ("पाँच", "pām̐c", "pãːt͡s"),
+        ("सम्म", "samma", "sʌmmʌ"),
+        ("धन्यवाद", "dhanyavād", "d̪ʱʌnjʌwaːd̪"),
+        ("नमस्ते", "namaste", "nʌmʌst̪e"),
+        ("आउँदैन", "āũdaina", "aːũd̪ʌinʌ"),
+        ("फ़ोन", "fon", "fon"),
+        ("गर्नुहोस्", "garnuhos", "ɡʌrnuɦos"),
+        ("बच्चा", "baccā", "bʌt͡st͡saː"),
+        ("सुन्छु", "sunchu", "sunt͡sʰu"),
+        ("सरकार", "sarkār", "sʌrkaːr"),  # wiktionary
+        ("तरकारी", "tarkārī", "t̪ʌrkaːri"),  # wiktionary
+        ("दरबार", "darbār", "d̪ʌrbaːr"),  # wiktionary
+        ("कसरी", "kasarī", "kʌsʌri"),  # wiktionary
+        ("चन्द्रमा", "candramā", "t͡sʌnd̪rʌmaː"),  # wiktionary
+        ("उनीहरू", "unīharū", "uniɦʌru"),  # wiktionary
+        ("खबर", "khabar", "kʰʌbʌr"),  # wiktionary
+        ("परिवार", "parivār", "pʌriwaːr"),  # wiktionary
+        ("मौसम", "mausam", "mʌusʌm"),  # wiktionary
+        ("पसल", "pasal", "pʌsʌl"),  # wiktionary
+    )
+
+    def test_words_read_as_they_are_said(self):
+        for text, reading, ipa in self.WORDS:
+            with self.subTest(text=text):
+                t = transcribe(text, "ne")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+                self.assertTrue(t.fitted)
+
+    def test_a_final_schwa_is_dropped_from_a_noun_but_not_after_a_conjunct(self):
+        self.assertEqual(transcribe("नेपाल", "ne").reading, "nepāl")
+        self.assertEqual(transcribe("मित्र", "ne").reading, "mitra")
+        # ञ्च is the exception Wikipedia names
+        self.assertEqual(transcribe("मञ्च", "ne").reading, "mañc")
+
+    def test_a_verb_ending_and_a_one_letter_word_keep_their_schwa(self):
+        self.assertEqual(transcribe("हुन्छ", "ne").ipa, "ɦunt͡sʰʌ")
+        self.assertEqual(transcribe("म", "ne").ipa, "mʌ")
+        self.assertEqual(transcribe("हुन्", "ne").ipa, "ɦun")
+
+    def test_a_hint_decides_the_final_schwa(self):
+        self.assertEqual(transcribe("घर", "ne", "ghara").ipa, "ɡʱʌrʌ")
+        self.assertEqual(transcribe("घर", "ne", "ghar").ipa, "ɡʱʌr")
+        self.assertEqual(transcribe("घरमा", "ne", "gharamā").ipa, "ɡʱʌrʌmaː")
+        self.assertEqual(transcribe("घरमा", "ne", "gharmā").ipa, "ɡʱʌrmaː")
+
+    def test_a_hint_with_another_number_of_words_is_not_used(self):
+        t = transcribe("घर", "ne", "ghar ghar")
+        self.assertFalse(t.fitted)
+        self.assertEqual(t.ipa, "ɡʱʌr")
+
+    def test_a_sentence_keeps_its_punctuation_in_the_reading_only(self):
+        t = transcribe("म ठीक छु।", "ne")
+        self.assertEqual(t.reading, "ma ṭhīk chu.")
+        self.assertEqual(t.ipa, "mʌ ʈʰik t͡sʰu")
+        t = transcribe("तपाईं कहाँ हुनुहुन्छ?", "ne")
+        self.assertEqual(t.reading, "tapāīṁ kahām̐ hunuhuncha?")
+
+    def test_sibilants_are_s_and_va_is_b_beside_i(self):
+        self.assertEqual(transcribe("शिक्षक", "ne").ipa, "sit͡sʰʌk")
+        self.assertEqual(transcribe("स्वागत", "ne").ipa, "swaːɡʌt̪")
+
+    def test_a_medial_schwa_between_syllables_is_dropped_unless_typed(self):
+        self.assertEqual(transcribe("सरकार", "ne").reading, "sarkār")
+        self.assertEqual(transcribe("सरकार", "ne", "sarakar").ipa, "sʌrʌkaːr")
+        self.assertEqual(transcribe("सरकार", "ne", "sarkar").ipa, "sʌrkaːr")
+
+    def test_o_signs_of_english_loans_are_o(self):
+        self.assertEqual(transcribe("ऑफिस", "ne").ipa, "opʰis")
+        self.assertEqual(transcribe("डॉक्टर", "ne").reading, "ḍokṭar")
+
+    def test_the_ipa_and_reading_are_nfc_with_nasal_vowels(self):
+        for text in ("कहाँ", "आउँछु", "तपाईं", "हौं", "आएँ"):
+            with self.subTest(text=text):
+                t = transcribe(text, "ne")
+                for out in (t.ipa, t.reading):
+                    self.assertEqual(out, unicodedata.normalize("NFC", out))
+        self.assertEqual(transcribe("कहाँ", "ne").ipa, "kʌɦ\u00e3ː")
+        self.assertIn("t͡s", transcribe("आउँछु", "ne").ipa)
+
+    def test_devanagari_digits_are_read_as_digits(self):
+        self.assertEqual(transcribe("१२ घर", "ne").reading, "12 ghar")
+
+    def test_other_scripts_and_letters_nepali_does_not_use_are_refused(self):
+        for bad in ("ghar", "घर a", "ॐ", "家"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                transcribe(bad, "ne")
+
+
+class MaithiliTest(unittest.TestCase):
+    """Maithili (mai): the reading in ISO 15919 letters and broad IPA. The
+    rules are those of en.wikipedia.org's "Maithili language" (Phonology) and
+    of en.wiktionary.org's Module:mai-IPA (read 2026-12-04), set out in the
+    section header in transcribe.py; the words are checked by hand against
+    them (a "wikipedia" mark is a word whose IPA that page prints)."""
+
+    WORDS = (
+        ("हम", "ham", "ɦəm"),
+        ("घर", "ghar", "ɡʱəɾ"),
+        ("नीक", "nīk", "niːk"),
+        ("पानि", "pāni", "paːnɪ"),
+        ("नहि", "nahi", "nəɦɪ"),
+        ("अछि", "achi", "ət͡ɕʰɪ"),
+        ("छी", "chī", "t͡ɕʰiː"),
+        ("चाह", "cāh", "t͡ɕaːɦ"),
+        ("जाइ", "jāi", "d͡ʑaːi̯"),
+        ("आउ", "āu", "aːu̯"),
+        ("आओ", "āo", "aːo̯"),
+        ("आएल", "āel", "aːe̯l"),
+        ("हँ", "hã", "ɦə̃"),
+        ("अहाँ", "ahā̃", "əɦãː"),        # wikipedia: ɐɦãː
+        ("कहाँ", "kahā̃", "kəɦãː"),
+        ("पाँच", "pā̃c", "pãːt͡ɕ"),
+        ("हमरा", "hamarā", "ɦəmᵊɾaː"),  # wikipedia: ɦəmᵊraː
+        ("तोँहरा", "tõharā", "t̪õːɦᵊɾaː"),  # wikipedia: tõːɦᵊraː
+        ("अपना", "apanā", "əpᵊnaː"),    # wikipedia: ɐpᵊnaː
+        ("सरकार", "sarakār", "səɾᵊkaːɾ"),
+        ("बुझलहुँ", "bujhalahũ", "bʊd͡ʑʱəlᵊɦʊ̃"),
+        ("मैथिली", "maithilī", "məɪ̯t̪ʰɪliː"),
+        ("जनैत", "janait", "d͡ʑənəɪ̯t̪"),
+        ("औ", "au", "əʊ̯"),
+        ("कौआ", "kauā", "kəʊ̯aː"),
+        ("एक", "ek", "eːk"),
+        ("थोड़", "thoṛ", "t̪ʰoːɽ"),
+        ("ठीक", "ṭhīk", "ʈʰiːk"),
+        ("धन्यवाद", "dhanyavād", "d̪ʱənjəʋaːd̪"),
+        ("राति", "rāti", "ɾaːt̪ɪ"),
+        ("कृपया", "kripayā", "krɪpᵊjaː"),
+        ("क्षमा", "kṣamā", "t͡ɕʰəmaː"),
+        ("पुष्प", "puṣp", "pʊɸp"),       # wikipedia: puɸp(ə)
+        ("पश्चिम", "paścim", "pəɕt͡ɕɪm"),
+        ("कष्ट", "kaṣṭ", "kəʂʈ"),
+        ("शुभ", "śubh", "sʊbʱ"),
+        ("रविवार", "ravivār", "ɾəʋɪʋaːɾ"),
+        ("मित्र", "mitra", "mɪt̪ɾᵊ"),
+        ("कत्ते", "katte", "kət̪t̪eː"),
+        ("अंग्रेजी", "aṅgrejī", "əŋɡɾeːd͡ʑiː"),
+        ("हिंदी", "hindī", "ɦɪnd̪iː"),
+    )
+
+    def test_words_read_as_they_are_said(self):
+        for text, reading, ipa in self.WORDS:
+            with self.subTest(text=text):
+                t = transcribe(text, "mai")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+                self.assertTrue(t.fitted)
+
+    def test_the_final_inherent_vowel_is_not_said(self):
+        self.assertEqual(transcribe("घर", "mai").ipa, "ɡʱəɾ")
+        self.assertEqual(transcribe("कतय", "mai").ipa, "kət̪əj")
+
+    def test_a_medial_inherent_vowel_is_weak_before_a_syllable(self):
+        # Wikipedia: Maithili weakens the non-final schwa, it does not
+        # delete it; the first syllable's stays whole.
+        self.assertEqual(transcribe("हुनका", "mai").ipa, "ɦʊnᵊkaː")
+
+    def test_a_conjunct_ending_in_a_sonorant_keeps_a_weak_vowel(self):
+        self.assertEqual(transcribe("मित्र", "mai").ipa, "mɪt̪ɾᵊ")
+
+    def test_a_hint_decides_the_final_and_a_medial_vowel(self):
+        self.assertEqual(transcribe("घर", "mai", "ghara").ipa, "ɡʱəɾə")
+        self.assertEqual(transcribe("घर", "mai", "ghar").ipa, "ɡʱəɾ")
+        self.assertEqual(transcribe("हमरा", "mai", "hamara").ipa, "ɦəməɾaː")
+        self.assertEqual(transcribe("हमरा", "mai", "hamra").ipa, "ɦəmᵊɾaː")
+
+    def test_a_hint_with_another_number_of_words_is_not_used(self):
+        t = transcribe("घर", "mai", "ghar ghar")
+        self.assertFalse(t.fitted)
+        self.assertEqual(t.ipa, "ɡʱəɾ")
+
+    def test_a_sentence_keeps_its_punctuation_in_the_reading_only(self):
+        t = transcribe("हम मैथिली नहि जनैत छी।", "mai")
+        self.assertEqual(t.reading, "ham maithilī nahi janait chī.")
+        self.assertEqual(t.ipa, "ɦəm məɪ̯t̪ʰɪliː nəɦɪ d͡ʑənəɪ̯t̪ t͡ɕʰiː")
+
+    def test_the_ipa_and_reading_are_nfc_with_nasal_vowels(self):
+        for text in ("हँ", "अहाँ", "तपाईं", "बुझलहुँ", "साँझ", "ऊँच"):
+            with self.subTest(text=text):
+                t = transcribe(text, "mai")
+                for out in (t.ipa, t.reading):
+                    self.assertEqual(out, unicodedata.normalize("NFC", out))
+        self.assertEqual(transcribe("पाँच", "mai").ipa, "pãːt͡ɕ")
+
+    def test_anusvara_exact_values(self):
+        # before a stop: the stop's nasal; before y r l v s h and at the
+        # end: ṁ in the reading and a nasalised vowel in the IPA
+        for text, reading, ipa in (
+            ("संग", "saṅg", "səŋɡ"),
+            ("पंच", "pañc", "pəɲt͡ɕ"),
+            ("संयोग", "saṁyog", "sə̃joːɡ"),
+            ("संरचना", "saṁracanā", "sə̃ɾət͡ɕᵊnaː"),
+            ("संलग्न", "saṁlagn", "sə̃ləɡn"),
+            ("संवाद", "saṁvād", "sə̃ʋaːd̪"),
+            ("वंश", "vaṁś", "ʋə̃s"),
+            ("हंस", "haṁs", "ɦə̃s"),
+            ("संसार", "saṁsār", "sə̃saːɾ"),
+            ("सिंह", "siṁh", "sɪ̃ɦ"),
+            ("तपाईं", "tapāīṁ", "t̪əpaːĩ̯"),
+        ):
+            with self.subTest(text=text):
+                t = transcribe(text, "mai")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+
+    def test_more_exact_values(self):
+        for text, reading, ipa in (
+            ("साँझ", "sā̃jh", "sãːd͡ʑʱ"),
+            ("ऊँच", "ū̃c", "ũːt͡ɕ"),
+            ("सह्य", "sahya", "səɦʑᵊ"),
+            ("ठ्ठ", "ṭṭh", "ʈʈʰ"),
+            ("दुःख", "duḥkh", "d̪ʊhkʰ"),
+            ("अक्षर", "akṣar", "ət̚t͡ɕʰəɾ"),
+            ("बड़", "baṛ", "bəɽ"),
+            ("फ़ोन", "fon", "foːn"),
+        ):
+            with self.subTest(text=text):
+                t = transcribe(text, "mai")
+                self.assertEqual((t.reading, t.ipa), (reading, ipa))
+
+    def test_devanagari_digits_are_read_as_digits(self):
+        self.assertEqual(transcribe("१२ घर", "mai").reading, "12 ghar")
+
+    def test_other_scripts_and_letters_maithili_does_not_use_are_refused(self):
+        for bad in ("ghar", "घर a", "ॐ", "家", "घऽर"):
+            with self.subTest(bad=bad), self.assertRaises(CannotRead):
+                transcribe(bad, "mai")
 
 
 if __name__ == "__main__":

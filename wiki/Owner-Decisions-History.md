@@ -156,6 +156,16 @@ Owner, 2026-11-20: "Remove africaans in list 2 and replace it with the most spok
 
 Decision made by the orchestrator: Swahili (Kiswahili, `sw`), the most spoken African language by total speakers (about 200 million, mostly as a second language), takes Afrikaans's place on the second list, in the same position. Afrikaans moves to the third list (first words only). Swahili already has a language entry and a path (84 units, 1 built), so only its phonology plan is checked before its A1 build. See "Swahili replaces Afrikaans on the second list" in `CLAUDE.md`.
 
+### Dictionaries before deck work (owner, 2026-12-04, replaced 2026-12-06)
+
+Owner, 2026-12-04: "Stop deck work after the current ones complete. Instead do the dictionaries of all first list languages first. And remember, even when script is not learnt, the dictionary will be in the language's script only. All meanings in english. If a language has two scripts, the dictionary will be in the first script (like devnagari for Hindustani)." The own-script half is still in force (CLAUDE.md, "Content and decks"). The first half held CLAUDE.md's line "First-list dictionary packs come before deck work" and the pause of deck work it set.
+
+Replaced on 2026-12-06 by the owner's "Whatever could be built is built. Now archive the dictionary sessions then" (the dictionary sessions finished and were archived) and "Restart the deck works. 2 at a time." (deck work restarted, two language sessions at a time).
+
+### Three language sessions at once (owner, 2026-12-01, replaced for the present 2026-12-06)
+
+Owner, 2026-12-01: "you can run 3 languages at once." This replaced the one-session-at-a-time limit of 2026-11-17: up to three language sessions at the same time, each a Sonnet architect session with its own agents. Replaced for the present on 2026-12-06 by "Restart the deck works. 2 at a time." (two language sessions; Punjabi A1 and Maithili A1).
+
 ### Push straight to main (owner, 2026-10-11)
 
 `CLAUDE.md` still says, in "Pull requests for everything else": "(owner,

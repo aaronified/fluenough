@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/brand_android.py: the medium home-screen widget (#108).
+     Its text is set by DueMediumWidgetProvider; nothing here is a word. Text
+     is in sp, so it follows the phone's text size, and every line is cut with
+     an ellipsis rather than pushed out of the widget. The Start button is
+     pinned to the bottom, so a larger text size shortens the rows, not the
+     button. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/due_medium_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/due_widget_background"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:id="@+id/due_medium_rows"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/due_medium_row1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAlignment="viewStart"
+        android:textColor="@color/due_widget_text"
+        android:textDirection="locale"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/due_medium_row2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAlignment="viewStart"
+        android:textColor="@color/due_widget_text"
+        android:textDirection="locale"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/due_medium_row3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAlignment="viewStart"
+        android:textColor="@color/due_widget_text"
+        android:textDirection="locale"
+        android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/due_medium_start"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/due_widget_button_background"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/due_widget_on_accent"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+</LinearLayout>

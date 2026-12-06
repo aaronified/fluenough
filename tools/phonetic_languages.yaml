@@ -504,6 +504,31 @@
     name: "Southern Pashto (Kandahar); no Wiktionary form is taken (rules only)"
     untagged: false
 
+"ne":
+  dump: "Nepali"
+  variety:
+    # Rules only, as Ukrainian, Russian and Pashto: no
+    # Wiktionary form is taken (untagged: false, no notes, no tags), nothing
+    # is imported, and every Nepali card takes its narrow form from
+    # decks/ne/ne-phonetics.yaml (written, on decks-live), in one convention.
+    # The broad `ipa` comes from `nepali()` in tools/transcribe.py. The rules
+    # file holds only what Wikipedia ("Nepali phonology", "Help:IPA/Nepali")
+    # states for standard Nepali as spoken in Nepal and the derive tool can
+    # express: the postvocalic flap ɽ for ɖ and the intervocalic tap ɾ for r.
+    # Left out, with the reason: the dental t̪ d̪ and the aspirates and
+    # murmured stops (already in the broad ipa), the fricativised aspirates
+    # [ɸ β x ɣ], the affricates realised as [s z] and s as [ʃ] (all free
+    # variation, "may" or "often", no context), the nasalising of a vowel after
+    # a nasal consonant ("can be", no context), the apical postalveolar
+    # [t̠ d̠ ɾ̠ n̠] for the retroflexes (the page's own transcriptions keep
+    # the retroflex letters), the loss of breathy voice and h-dropping with
+    # a long vowel (lexical, not regular), geminates, schwa deletion (the
+    # engine's job) and ʌ against ɐ (no source). This entry was not measured
+    # against the kaikki dump: flip `untagged` to true only after such a
+    # measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Nepali (Nepal); no Wiktionary form is taken (rules only)"
+    untagged: false
+
 "uk":
   dump: "Ukrainian"
   variety:
@@ -515,4 +540,150 @@
     # against the kaikki dump: flip `untagged` to true only after such a
     # measurement, with a `normalise` list and an `agree` guard.
     name: "Standard Ukrainian; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"af":
+  dump: "Afrikaans"
+  variety:
+    # Rules only, as Indonesian, German and Dutch: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported, and every
+    # Afrikaans card takes its narrow form from decks/af/af-phonetics.yaml
+    # (written, on decks-live), in one convention. The few narrow `[ ]` forms
+    # in the kaikki.org dump (about 200, mixed styles: [ɐ] and [a] for the
+    # same word, [ɾ] and [r]) are not a standard variety, and its broad `/ /`
+    # forms use other conventions (χ, ʊə) than the course's broad `ipa`. This
+    # entry was not measured against the dump: flip `untagged` to true only
+    # after such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Afrikaans; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"ar":
+  dump: "Arabic"
+  variety:
+    # Rules only, as Persian, Pashto, Nepali and Afrikaans: no Wiktionary
+    # form is taken (untagged: false, no notes, no tags), nothing is
+    # imported, and every Arabic card takes its narrow form from
+    # decks/ar/ar-phonetics.yaml (written, on decks-live), in one convention.
+    # The broad `ipa` comes from `arabic_ipa(reading)` in tools/transcribe.py
+    # (PR #1860), read from the card's `reading` (Arabic does not write its
+    # short vowels). This entry was not measured against the kaikki dump:
+    # flip `untagged` to true only after such a measurement, with a
+    # `normalise` list and an `agree` guard.
+    name: "Modern Standard Arabic; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"pa":
+  dump: "Punjabi"
+  variety:
+    # Rules only, as Ukrainian, Persian and Pashto: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Punjabi card takes its narrow form from decks/pa/pa-phonetics.yaml
+    # (to be written, on decks-live), in one convention. The teaching variety
+    # is Eastern Punjabi, the Majhi-based standard of Indian Punjab; the
+    # course offers Gurmukhi and, as a second script of the same course,
+    # Shahmukhi. The broad `ipa` is written by `python3 tools/transcribe.py pa`
+    # (the `pa` engine of tools/transcribe.py, PR #1847).
+    # This entry was not measured against the kaikki dump: flip `untagged` to
+    # true only after such a measurement, with a `normalise` list and an
+    # `agree` guard.
+    name: "Eastern Punjabi (Majhi-based standard); no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"or":
+  dump: "Odia"
+  variety:
+    # Rules only, as Punjabi, Nepali and Ukrainian: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Odia card takes its narrow form from its rules; decks/or/or-phonetics.yaml
+    # on decks-live holds the rules, in one convention. The teaching variety
+    # is standard Odia. The broad `ipa` is written by
+    # `python3 tools/transcribe.py or` (the Odia engine, PR #1861).
+    # The rules file may hold only what Wikipedia ("Odia language, Phonology
+    # (Odia phonology redirects here)", CC BY-SA, read 2026-12-04) states and
+    # the derive tool can express:
+    #   1. /ɖ ɖʱ/ are realised as the flaps [ɽ ɽʱ] between vowels and
+    #      word-finally, but not at morpheme boundaries (the page's wording:
+    #      "near-allophonic" flap realisations). Context: a vowel on both
+    #      sides, or the word end. The page gives no example word; the deck
+    #      step takes its examples from the course's own cards.
+    #   2. Nasals assimilate in place before a stop ("Nasals assimilate for
+    #      place in nasal-stop clusters"), as the other entries' nasal rules.
+    # Left out, with the reason: deaspiration of stops after /s/ and before a
+    # vowel (the page says "sometimes", no regular context), [ɛ] as an
+    # allophone of /e/ or of /j/+/a/ (no context given), gemination (only
+    # "some speakers"), the aspirates and breathy stops, which the broad `ipa`
+    # already writes, and /h/ against [ɦ], affricate realisation and dental
+    # against retroflex alternation (the page states nothing). The flap rule's
+    # morpheme-boundary exception cannot be seen from the spelling, so the
+    # deck step must decide whether the derive tool can express rule 1 at all.
+    # This entry was not measured against the kaikki dump: flip `untagged` to
+    # true only after such a measurement, with a `normalise` list and an
+    # `agree` guard.
+    name: "Standard Odia; no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"mai":
+  dump: "Maithili"
+  variety:
+    # Rules only, as Nepali, Odia and Punjabi: no Wiktionary form is taken
+    # (untagged: false, no notes, no tags), nothing is imported (the kaikki
+    # Maithili dump is a 404, Wiktionary holds about 110 usable entries), and
+    # every Maithili card takes its narrow form from
+    # decks/mai/mai-phonetics.yaml (on decks-live), in one convention. The
+    # broad `ipa` comes from `maithili()` in tools/transcribe.py (PR #1862):
+    # ə for the inherent vowel, a weak ᵊ for a medial or kept final schwa,
+    # t͡ɕ t͡ɕʰ d͡ʑ d͡ʑʱ for the palatal series, and ɾ already written for र.
+    # The rules file may hold only what en.wikipedia.org "Maithili language"
+    # (Phonology, Consonants; CC BY-SA 4.0, read 2026-12-06, citing Grierson
+    # 1909 and Yadav 1996) states and the derive tool can express:
+    #   1. /ɖ ɖʱ/ are defective phonemes: "occurring intervocalically and
+    #      word finally only if preceded by a nasal consonant"; "word
+    #      finally and postvocalically /ɖʱ/ surfaces as [ɽʱ~rʱ]"; "non-
+    #      initially, both are interchangeable with [ɽ~ɾ] and [ɽʱ~rʱ]". The
+    #      rules file writes the flaps ɽ ɽʱ after a vowel, and not after a
+    #      nasal (consonant or nasalised vowel) and not for a geminate ɖɖ.
+    # Left out, with the reason: intervocalic r as the tap ɾ (the broad ipa
+    # already writes ɾ for every र, as the page says r is "usually pronounced
+    # as an alveolar tap"), the rr/ɽ interchange ([rʱ], "~" free variation),
+    # nasal vowels next to a nasal consonant (the page says all vowels "are
+    # realised as nasal" there, but gives no limit on distance or position,
+    # and the deck writes ã for ँ only), ɕ ʂ for श ष (the engine already
+    # writes the two contexts the page names), the swap of ऐ औ with ए ओ
+    # ("often", no context), ɔ against ə or o by dialect, the transposed final
+    # i or u (a recent colloquial change), unreleased finals, the weak ᵊ
+    # (already marked) and any stress (none stated). This entry was not
+    # measured against a Wiktionary dump: flip `untagged` to true only after
+    # such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Maithili (Devanagari); no Wiktionary form is taken (rules only)"
+    untagged: false
+
+"sd":
+  dump: "Sindhi"
+  variety:
+    # Rules only, as Maithili, Nepali, Odia and Punjabi: no Wiktionary form is
+    # taken (untagged: false, no notes, no tags), nothing is imported, and
+    # every Sindhi card takes its narrow form from
+    # decks/sd/sd-phonetics.yaml (on decks-live), in one convention. The broad
+    # `ipa` comes from `sindhi()` in tools/transcribe.py (PR #1966): ɪ ʊ ə
+    # for the short vowels, ː on the others, the implosives ɓ ɗ ʄ ɠ, dental
+    # t̪ d̪, retroflex ʈ ɖ ɳ, the flap ɽ, t͡ɕ d͡ʑ, ʋ for व.
+    # The rules file may hold only what en.wikipedia.org "Sindhi language"
+    # (Phonology; CC BY-SA 4.0, read 2026-12-06) states and the derive tool
+    # can express:
+    #   1. "Consonants following short vowels are lengthened: /pət̪o/
+    #      [pət̪ˑoː] 'leaf' vs. /pɑt̪o/ [pɑːt̪oː] 'worn'." The rules file marks
+    #      the half-long ˑ on a single consonant between a short vowel (ə ɪ ʊ)
+    #      and a following vowel, and not on a geminate.
+    # Left out, with the reason: /ʋ/ as [w] or [ʋ] ("in free variation, but
+    # is not common, except before a stop": no regular context), the
+    # retroflexes as apical postalveolar (the page offers only an optional
+    # diacritic, no changed sound), the affricates as laminal post-alveolars
+    # (a place note, no symbol given), and /ɲ/ (the page says it is "not
+    # clear" whether it is truly palatal). The page states nothing on final
+    # vowel devoicing, vowel nasalisation or gemination, so none is written.
+    # The page's Vowels subsection carries a "does not cite any sources"
+    # notice; en.wiktionary Module:sd-IPA is a 404. This entry was not
+    # measured against a Wiktionary dump: flip `untagged` to true only after
+    # such a measurement, with a `normalise` list and an `agree` guard.
+    name: "Standard Sindhi (Devanagari and Perso-Arabic); no Wiktionary form is taken (rules only)"
     untagged: false

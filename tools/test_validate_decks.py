@@ -455,6 +455,14 @@ class PhoneticField(Validated):
             with self.subTest(good=good):
                 self.assertTrue(validate_decks.IPA_RE.fullmatch(good))
 
+    def test_ipa_pattern_takes_the_weak_schwa(self) -> None:
+        # U+1D4A, said by the Maithili engine in a weak medial schwa
+        for good in ("\u0266\u0259m\u1d4a\u027ea\u02d0", "s\u0259\u027e\u1d4ak"):
+            with self.subTest(good=good):
+                self.assertTrue(validate_decks.IPA_RE.fullmatch(good))
+        self.assertValid(self._with('phonetic: "[\u0266\u0259m\u1d4a\u027ea\u02d0]"',
+                                    'phonetic_source: "wiktionary"'))
+
     def test_a_bogus_mark_in_a_phonetic_is_still_refused(self) -> None:
         for bad in ("[k\u00e4\u0488]", "[k\u00e4\u0300\u2603]", "[k\u00e4\u0e01]"):
             with self.subTest(bad=bad):
@@ -1142,6 +1150,20 @@ cards:
 
 def deck(card_id: str = "es-0001", extra: str = "") -> str:
     return DECK.format(card_id=card_id, extra=extra)
+
+
+class SindhiPostpositionWord(unittest.TestCase):
+    def test_a_target_with_the_sindhi_postposition_sign_has_it_as_a_base_word(self) -> None:
+        # U+06FE is a symbol (So) to Unicode but a word of Sindhi (۾, "in").
+        target = "ٻار جاڳه ۾ آهي۔"
+        self.assertIn("۾", validate_decks._words(target))
+        r = validate_decks.Report(Path("sd-en-probe.yaml"))
+        validate_decks.check_bases(
+            r, "card sd-4110", "",
+            [{"word": "۾", "base": "۾", "reading": "ʋiːʈʰ"}],
+            target, "sd-4110", "sd", "arabic", core=True)
+        self.assertEqual(
+            [e for e in r.errors if "is not a word of" in e], [])
 
 
 class ParserParity(unittest.TestCase):

@@ -1,6 +1,8 @@
-/// What the Android home-screen widget shows (#108): the shown language,
-/// the cards due and the streak. Pure Dart, so it tests with no device; the
-/// platform side only stores the text this makes and draws it.
+/// What the Android home-screen widgets show (#108): the shown language,
+/// the cards due and the streak (small, 2 by 1), and the languages with the
+/// most cards due and a Start button (medium, 2 by 2). Pure Dart, so it tests
+/// with no device; the platform side only stores the text this makes and
+/// draws it.
 ///
 /// The widget draws from stored text and never runs the app, so it cannot
 /// work out a new day for itself. The text for today and for the next day
@@ -32,8 +34,36 @@ abstract final class HomeWidgetKeys {
   /// What the widget says when what it holds is older than that.
   static const String open = 'hw_open';
 
-  /// The class of the widget's provider, as `home_widget` names it.
+  /// The medium widget's lines, one language and its cards due on each,
+  /// joined by a line break, for [day] itself. Empty when nothing is due.
+  static const String languagesToday = 'hw_langs_today';
+
+  /// The same lines for the day after [day].
+  static const String languagesNext = 'hw_langs_next';
+
+  /// What the medium widget says when no language has a card due.
+  static const String allDone = 'hw_all_done';
+
+  /// The label of the medium widget's Start button.
+  static const String start = 'hw_start';
+
+  /// The class of the small widget's provider, as `home_widget` names it.
   static const String androidName = 'DueWidgetProvider';
+
+  /// The class of the medium widget's provider.
+  static const String mediumAndroidName = 'DueMediumWidgetProvider';
+
+  /// The address the Start button opens the app with (a deep link, read by
+  /// [isStart]); the widget's other taps open the app with no address.
+  static const String startUri = 'fluenough://widget/start';
+
+  /// Whether [uri], the address the app was opened with from a widget, is
+  /// the Start button's: the app then opens Today, where the due session is.
+  static bool isStart(Uri? uri) =>
+      uri != null &&
+      uri.scheme == 'fluenough' &&
+      uri.host == 'widget' &&
+      uri.path == '/start';
 }
 
 /// The widget's words, chosen where the locale is known.
@@ -43,6 +73,8 @@ class HomeWidgetTexts {
     required this.allDone,
     required this.streak,
     required this.open,
+    required this.languageDue,
+    required this.start,
   });
 
   /// The line for [count] cards due, [count] above zero.
@@ -56,6 +88,31 @@ class HomeWidgetTexts {
 
   /// The line when the widget has not been refreshed for days.
   final String open;
+
+  /// The medium widget's line for [language] with [count] cards due, [count]
+  /// above zero.
+  final String Function(String language, int count) languageDue;
+
+  /// The label of the medium widget's Start button.
+  final String start;
+}
+
+/// One language's cards due, for the medium widget.
+class HomeWidgetLanguageDue {
+  const HomeWidgetLanguageDue({
+    required this.name,
+    required this.dueToday,
+    required this.dueNext,
+  });
+
+  /// The language's name.
+  final String name;
+
+  /// Cards due by the end of the summary's day, those already due included.
+  final int dueToday;
+
+  /// Cards due by the end of the day after.
+  final int dueNext;
 }
 
 /// The numbers behind the widget, worked out for [day].
@@ -67,6 +124,7 @@ class HomeWidgetSummary {
     required this.dueNext,
     required this.streak,
     required this.practisedToday,
+    this.languages = const <HomeWidgetLanguageDue>[],
   });
 
   /// The shown language's name, or empty when no language is shown.
@@ -89,6 +147,14 @@ class HomeWidgetSummary {
   /// Whether a review was answered on [day].
   final bool practisedToday;
 
+  /// Every language with its cards due, for the medium widget: the ones the
+  /// learner learns, in any order. [toData] keeps the top
+  /// [HomeWidgetSummary.mediumRows] for each day.
+  final List<HomeWidgetLanguageDue> languages;
+
+  /// How many languages the medium widget lists.
+  static const int mediumRows = 3;
+
   /// The streak on the day after [day]: it holds only if [day] had a review.
   int get streakNext => practisedToday ? streak : 0;
 
@@ -96,6 +162,27 @@ class HomeWidgetSummary {
   static String dayKey(DateTime day) {
     String two(int n) => n.toString().padLeft(2, '0');
     return '${day.year}-${two(day.month)}-${two(day.day)}';
+  }
+
+  /// The lines of the top [mediumRows] languages by cards due on one day,
+  /// most first, then by name; a language with nothing due is left out.
+  /// [countOf] picks the day's count.
+  List<String> _topLines(
+    HomeWidgetTexts texts,
+    int Function(HomeWidgetLanguageDue language) countOf,
+  ) {
+    final due =
+        <HomeWidgetLanguageDue>[
+          for (final language in languages)
+            if (countOf(language) > 0) language,
+        ]..sort((a, b) {
+          final byCount = countOf(b).compareTo(countOf(a));
+          return byCount != 0 ? byCount : a.name.compareTo(b.name);
+        });
+    return <String>[
+      for (final language in due.take(mediumRows))
+        texts.languageDue(language.name, countOf(language)),
+    ];
   }
 
   /// The text to store, by [HomeWidgetKeys].
@@ -110,6 +197,16 @@ class HomeWidgetSummary {
       HomeWidgetKeys.streakToday: streakLine(streak),
       HomeWidgetKeys.streakNext: streakLine(streakNext),
       HomeWidgetKeys.open: texts.open,
+      HomeWidgetKeys.languagesToday: _topLines(
+        texts,
+        (language) => language.dueToday,
+      ).join('\n'),
+      HomeWidgetKeys.languagesNext: _topLines(
+        texts,
+        (language) => language.dueNext,
+      ).join('\n'),
+      HomeWidgetKeys.allDone: texts.allDone,
+      HomeWidgetKeys.start: texts.start,
     };
   }
 

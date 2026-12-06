@@ -1,0 +1,246 @@
+# The Greek dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "el"
+name: "Greek (Modern)"
+# Modern Greek's first (and only) script in assets/languages.yaml is `greek`; the
+# headwords are written in it (Unicode names GREEK ...; the polytonic letters of
+# the Greek Extended block, U+1F00, are GREEK too, so a polytonic headword would
+# pass: the filters below drop polytonic senses and forms). A headword with a
+# letter outside it is skipped and listed. The source gives no other-script
+# spelling of a Greek word (the Latin rows are romanizations), so
+# `filters.script_forms` is not used.
+scripts: ["GREEK"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Greek"
+    url: "https://kaikki.org/dictionary/Greek/kaikki.org-dictionary-Greek.jsonl"
+    lang_code: "el"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Greek"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ell"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Proper
+  # nouns (`name`), `prefix`, `suffix`, `interfix`, `character`, `symbol` and
+  # `punct` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+  # A sense with any of these tags is dropped. Spanish's safety set, plus what
+  # the Greek extract shows (counted on the 2026-12 extract): `Katharevousa`
+  # (the purist register, 270 senses), `polytonic` and `misconstruction`
+  # (ancient accent spellings, wrong forms), `Kaliarda` (a slang), `impolite`,
+  # `euphemistic` (30 senses, mostly sexual or death euphemisms) and the old
+  # stages of the language (`Early-Modern-Greek`, `Medieval-Greek`,
+  # `Ancient-Greek`). The extract has no `taboo` tag. `dated`, `uncommon`,
+  # `slang`, `colloquial` and `dialectal` senses are kept, shown with their
+  # tag. A sense tag is compared in lower case (the converter lower-cases the
+  # source's tags), so every entry here is written in lower case; tags are
+  # matched as words too (`slur` drops `ethnic-slur`). Left out on purpose:
+  # `Medieval` and `Ancient-Rome`, which tag valid modern senses (`μονομάχος`
+  # "a gladiator", `Παναγιότατος` "All Holiness").
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "katharevousa", "polytonic",
+                    "misconstruction", "kaliarda", "impolite", "euphemistic",
+                    "early-modern-greek", "medieval-greek", "ancient-greek"]
+  # A form row with any of these tags is dropped: Spanish's table markers, plus
+  # `polytonic` (ancient-accent spellings: `ὁ`, `ἐν`), `Katharevousa` (purist
+  # forms: `Ἑλλάς`, `αιξ`) and `dual` (an ancient number, only on a few learned
+  # adjectives). `error-unrecognized-form` rows (valid forms the table tool could
+  # not tag) are kept. A form tag is compared exactly as the source writes it
+  # (`Katharevousa` keeps its capital here).
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "polytonic", "Katharevousa", "dual", "misspelling", "nonstandard",
+                   "hypercorrect"]
+  # Only forms written in Greek letters: Wiktionary's tables carry Latin
+  # romanizations, template names (`el-nM-ος-οι-1`) and English notes.
+  forms_in_script: true
+  # Table shorthand that is Greek script but not a word: the adjective tables
+  # carry suffix-only rows (`‑η`, `‑ο`, `‑ούμαστε`, written with U+2011 or a
+  # hyphen, 1,600+ rows), and some verb tables brace-wrapped notes
+  # (`{απολογείσθε} - απολογιέστε`, `[{απέσχον}]`). A form with one of these is
+  # cut whole (empty, so the row goes).
+  form_strip:
+    - "^[\u2011-].*$"
+    - "^.*[{}\\[\\]].*$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # self-harm), the word Tatoeba, e-mail addresses, links, and more than
+  # `max_digits` digits. Whole words after lower-casing and removing the tonos
+  # and the diaeresis (the config's folding; the final sigma stays `ς`, so a
+  # list written in the folded spelling puts `ς` at a word's end), and
+  # `block_patterns` (regular expressions searched in each such folded word).
+  # The last pattern, `[a-z]`, drops a Greek-side sentence with any Latin letter in a
+  # word (a quoted English title, or a Latin H typed for the Greek Η): 120 of
+  # about 13,300 examples on the 2026-12 extract.
+  # Greek is inflected, so most are stems. Left alone on purpose because they
+  # have an everyday sense (an ordinary one and an offensive one): κόλπος
+  # (bay), πουλί (bird), βυζί, μαλακός (soft; `μαλακά`, `μαλακές` are plain
+  # forms), βιάζομαι and the active forms of βιάζω (hurry; only the noun βιασμός,
+  # the agent βιαστής and the past forms are blocked), τσούλα (also an
+  # imperative of τσουλάω, to slide), φλώρος (a bird), ρουφιάνος (informer),
+  # αδελφή (sister), μογγόλος (a Mongol), μαύρος, καθυστερημένος in the neuter (delayed; the masculine and feminine
+  # forms, which Tatoeba uses for the slur, are blocked), πίπα (a
+  # pipe), σύκο, κρεμάω alone (to hang washing), σκοτώνω alone (to kill),
+  # ηδονή, ερωτικός (blocked only next to φαντασίωση), κατουράω is blocked
+  # (crude), γυμνός, γάμος and γαμήλιος (wedding). Names of peoples
+  # are never listed. The validator proves none is left.
+  max_digits: 4
+  block_words:
+      ["σεξ", "πεος", "κλειτοριδα", "κλειτοριδες", "ορχεις", "ορχεων", "ψωλη", "ψωλες",
+       "μουνι", "μουνια", "μουνιου", "πουτσα", "πουτσος", "πουτσο", "πουτσου", "πουτσοι",
+       "πουτανα", "πουτανες", "πουτανας", "κωλος", "κωλο", "κωλου", "κωλε", "κωλοι", "κωλους",
+       "κωλων", "γαμω", "γαμωτο", "γαμουν", "γαμησι", "παπαρια", "παπαριες", "καβλι", "καβλια",
+       "μαλακας", "μαλακια", "μαλακιες", "μαλακιας", "αρχιδια", "αρχιδι", "σκατα", "σκατο",
+       "σπερμα", "σπερματος", "σπερματα", "στυση", "στυσεις", "προφυλακτικο",
+       "προφυλακτικα", "προφυλακτικου", "προφυλακτικων", "βιασμος", "βιασμου", "βιασμο",
+       "βιασμους", "βιασμων", "βιαστης", "βιαστες", "βιαστη", "βιασα", "βιασε", "βιασαν",
+       "βιασανε", "βιασει", "πουστης", "πουστηδες", "πουστη", "νεγρος", "νεγροι", "νεγρους",
+       "νεγρου", "νεγρα", "τσιγγανος", "τσιγγανοι", "τσιγγανους", "τσιγγανα", "τσιγγανικος",
+       "τσιγγανια", "θηλια", "θηλιες", "θηλιας", "θηλιων", "καθυστερημενος", "καθυστερημενη",
+       "καθυστερημενοι", "καθυστερημενες", "γυφτος", "γυφτοι", "γυφτους", "γυφτισσα", "tatoeba"]
+  block_patterns:
+      ["^σεξ", "^πορν", "^πρωκτ", "^αυνανι", "^αιδοι", "^εκσπερμ", "^οργασμ", "^αρχιδ",
+       "^σκατ", "^χεζ", "^χεσ[ιατ]", "^γαμω(?!ν$)", "^γαμι", "^γαμα[ωεσμτ]", "^γαμημ",
+       "^γαμησ", "^γαμηθ", "^πουτσ", "^πουταν", "^πουστ", "^κιναιδ", "^ψωλ", "^καβλ",
+       "^ποσθ", "^φελατσ", "^μαστροπ", "^παιδεραστ", "^παιδοφιλ", "^αιμομειξ", "^κτηνοβ",
+       "^νεκροφιλ", "^κατουρ", "^σαδομαζ", "^στριπτιζ", "^αντισυλληπτικ", "^καριολ", "^μπασταρδ",
+       "^αδερφαρ", "^παλιοτσουλ", "^τουρκοσπορ", "^νεγρικ", "^βιασμ", "^μαλακισ", "^κωλοτρυπ",
+       "^κωλοφαρδ", "^ξεκωλ", "^ξεσκατ", "^αυτοκτον", "^αυτοχειρ", "^αυτοπυρπολ",
+       "^αυτοτραυματ", "^απαγχον", "^tatoeba", "[a-z]"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (kill, drown, hang, shoot,
+  # burn or cut oneself, cut one's wrists, take one's life, end one's life).
+  block_phrases:
+      ["\\bστα βρακια\\b", "\\bλυθηκα στα γελια\\b", "\\bπαιρν\\w* αναποδες\\b", "\\bερωτικ\\w* φαντασιωσ\\w*",
+       "\\b(?:σκοτωσ|σκοτων|σκοτωθ|πνιγ|πνιξ|κρεμασ|κρεμα|πυροβολ|μαχαιρ|δηλητηρ|καψ|καιγ|ριξ|ριχν|ριχτ|πεταξ|πεταω|αφαιρ|τραυματ|κοψ|κοβ)\\w* (?:\\w+ ){0,3}εαυτ\\w*",
+       "\\bεαυτ\\w* (?:\\w+ ){0,3}(?:σκοτωσ|σκοτων|σκοτωθ|πνιγ|πνιξ|κρεμασ|κρεμα|πυροβολ|μαχαιρ|δηλητηρ|καψ|καιγ|ριξ|ριχν|ριχτ|πεταξ|πεταω|αφαιρ|τραυματ|κοψ|κοβ)\\w*",
+       "\\b(?:κοψ|κοβ|ανοιξ|ανοιγ|σχισ)\\w* (?:\\w+ ){0,2}(?:φλεβ|καρπ)\\w*",
+       "\\b(?:φλεβ|καρπ)\\w* (?:\\w+ ){0,2}(?:κοψ|κοβ|ανοιξ|ανοιγ|σχισ)\\w*",
+       "\\b(?:πηρε|πηρα|παρει|παρω|παιρνει|παιρνω|πηραν|πηρανε|παιρνουν|παρε|παιρνεις|πηρες|παρουν|παρεις|παρτε) (?:\\w+ ){0,2}(?:τη|την) ζωη (?:μου|σου|του|της|μας|σας|τους)\\b",
+       "\\b(?:βαλ\\w*|βαζ\\w*|βαλω|βαλει) (?:\\w+ ){0,2}τελος (?:στη|στην|σε) (?:\\w+ ){0,1}ζωη\\b",
+       "\\b(?:τελειωσ|τελειων|τελειωνω)\\w* (?:\\w+ ){0,2}(?:τη|την) ζωη (?:μου|σου|του|της|μας)\\b",
+       "\\bθελω (?:\\w+ ){0,2}(?:να πεθανω|να πεθανει|να πεθανεις)\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["gr", "cy"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "art"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Greek engine
+# (`greek_ipa()`, broad IPA with the stress marked from the tonos); the narrow
+# [ ] form comes from decks/el/el-phonetics.yaml (on decks-live; the path below
+# resolves on the pack branch). The Greek headword is its own reading, so
+# `reading` is false (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  phonetic_rules: "decks/el/el-phonetics.yaml"
+  variety: "Standard Modern Greek as tools/transcribe.py writes it (broad IPA, narrow [ ] form from the decks/el phonetic rules)"
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "βιβλίο", id: "βιβλίο#noun", via: "h"}
+  - {query: "βιβλιο", id: "βιβλίο#noun", via: "h"}
+  - {query: "καλημερα", id: "καλημέρα#intj", via: "h"}
+  - {query: "λογος", id: "λόγος#noun", via: "h"}
+  - {query: "θαλασσα", id: "θάλασσα#noun", via: "h"}
+  - {query: "ειμαι", id: "είμαι#verb", via: "h"}
+  - {query: "ηταν", id: "είμαι#verb", via: "f"}
+  - {query: "παιδια", id: "παιδί#noun", via: "f"}
+  - {query: "sea", id: "θάλασσα#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # The 24 letters of the Greek alphabet in order, in NFC; the tonos and the
+  # diaeresis are secondary differences (as Spanish accents). The final sigma
+  # ς is not a letter of its own: it sorts as σ would, by its place in the word.
+  alphabet: ["α", "β", "γ", "δ", "ε", "ζ", "η", "θ", "ι", "κ", "λ", "μ", "ν",
+             "ξ", "ο", "π", "ρ", "σ", "τ", "υ", "φ", "χ", "ψ", "ω"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Marks are removed because the source writes every headword with its tonos
+  # (`καλημέρα`) and a learner types none; ς and σ stay different letters (the
+  # fold lower-cases but does not unify them).
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

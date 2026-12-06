@@ -1,0 +1,210 @@
+# The Hausa dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "ha"
+name: "Hausa"
+# Hausa's first (and only) script in assets/languages.yaml is `latin` (boko);
+# the headwords are written in it (with the hooked letters ɓ ɗ ƙ ƴ and, in the
+# source's tone-marked spellings, combining marks). Wiktionary also gives some
+# Ajami (Arabic-script) spellings as `alternative` form rows (kafa, romo,
+# tuntu), but the language's entry does not list that script, so they are NOT
+# carried: `forms_in_script: true` drops them and `filters.script_forms` is
+# not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Hausa"
+    url: "https://kaikki.org/dictionary/Hausa/kaikki.org-dictionary-Hausa.jsonl"
+    lang_code: "ha"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Hausa"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: Hausa is `hau`, the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "hau"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. The Hausa
+  # extract also has `name` (proper nouns, 295), `character` (the letters, 16),
+  # `prefix` and `suffix`: not kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags. Written in lower case:
+  # the converter lower-cases the source's tags before comparing. The Hausa
+  # extract uses `obsolete` (9 senses, old money and the like), `derogatory`
+  # (3) and `vulgar` (1: `duri`); `impolite` (1) and `euphemistic` (5, among
+  # them `ciki` pregnancy and `hutu` passing wind, but also two sexual senses)
+  # stay: without a vulgar tag an explicit gloss stays and only its examples
+  # are blocked, as for Spanish. `abbreviation` is not dropped.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # A form row with any of these tags is dropped. Spanish's table markers. The
+  # extract's `canonical` row is the headword with its tone marks (gidā for
+  # gida): dropped, as the marks are folded in search anyway. The `alternative`
+  # rows (Latin spellings, and the Ajami ones that forms_in_script drops),
+  # `possessed-form` (gidan), `plural`, `feminine` and `masculine` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself), the word Tatoeba, e-mail addresses, links, and
+  # more than `max_digits` digits. Whole words after lower-casing and removing
+  # marks (tone marks and the tilde of r with a tilde fold away; the hooked
+  # letters ɓ ɗ ƙ ƴ do NOT decompose and stay as written, so a word with ɗ is
+  # also written with d, as Tatoeba's contributors often type without hooks),
+  # and `block_patterns` (regular expressions searched in each such word).
+  # Only words judged certain are listed. Left out on purpose because they
+  # have an everyday sense or I am not sure: `bura` (penis, also wish), `sani`
+  # (have sex with, also know), `bindi` (penis in the source, unsure),
+  # `mama` (breast), `gaba`, `mara`, `gindi` (buttocks,
+  # also base of a tree), `lalata` (fornication, also destroy), `jinsi` (sex,
+  # gender), `haila`, `jini`, `al'ada` (menstruation, custom), `wuyan hannu`
+  # alone (wrist), `kisan kai` (suicide, unsure), `shege` (bastard, also
+  # nuisance), `kafiri` (unbeliever), `kaciya` (circumcision), `ɗan iska`,
+  # `kolo`, `ƙwai` (eggs, testicles), `ƙaruwa` with the hooked ƙ (increase;
+  # only `karuwa` with a plain k, the prostitute, is blocked). The validator
+  # proves none of the listed words is left in a shipped example.
+  # `nono` (breast, also milk) IS blocked, although ambiguous: the first scan of
+  # the shipped examples found three sexualised breast sentences under it, and
+  # the English-side list does not catch "breasts"; milk examples are lost.
+  max_digits: 4
+  block_words:
+      ["zina", "mazinaci", "mazinata", "mazinaciya", "jima'i", "jimai", "farji", "azzakari",
+       "maniyyi", "kondom", "kondoms", "duri", "tsirara", "tsiraici", "huntu", "zigidir",
+       "karuwa", "karuwai", "karuwanci", "luwaɗi", "luwadi", "maɗigo", "madigo", "batsa",
+       "al'aura", "alaura", "nono", "tatoeba"]
+  block_patterns:
+      ["^fyaɗ", "^fyad", "^luwa[ɗd]", "^ma[ɗd]igo", "^karuw", "^mazina", "^tsirara",
+       "^tsiraic", "^azzakar", "^maniyy", "^kondom", "^jima'?i", "^al'?aur", "^farji",
+       "^nono", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary: kill oneself (kashe kansa,
+  # also kashe ransa, "kill one's life"), hang oneself (rataye kansa), drown
+  # oneself (nutsar da kansa), burn oneself (ƙone kansa), cut the wrists
+  # (yanke wuyan hannu) and the condom (kwaroron roba). The apostrophe splits a
+  # word for the word list (jima'i is `jima` and `i`, and `jima` alone can mean
+  # "a while"), so jima'i and al'aura are caught here, with the apostrophe
+  # written as ASCII (the word splitter turns it into a space), modifier letter
+  # or curly quote, or missing.
+  block_phrases:
+      ["\\bkashe\\w* (?:\\w+ ){0,2}(?:kansa|kanta|kanka|kanki|kaina|kanmu|kanku|kansu|ransa|ranta|raina|ransu)\\b",
+       "\\b(?:rataye|rataya|ratayeta|ratayo)\\w* (?:\\w+ ){0,2}(?:kansa|kanta|kanka|kanki|kaina|kanmu|kanku|kansu)\\b",
+       "\\bnutsar\\w* (?:\\w+ ){0,2}(?:kansa|kanta|kanka|kanki|kaina|kanmu|kanku|kansu)\\b",
+       "\\b[ƙk]on(?:e|a|ewa)\\w* (?:\\w+ ){0,2}(?:kansa|kanta|kanka|kanki|kaina|kanmu|kanku|kansu)\\b",
+       "\\byanke\\w* (?:\\w+ ){0,2}wuyan hannu", "\\bkwaroron roba\\b",
+       "\\bjima[\u0027\u02bc\u2019 ]?i", "\\bal[\u0027\u02bc\u2019 ]?aur"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["ng", "ne", "gh"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA engine: tools/transcribe.py has no Hausa ('ha') rules and there is no
+# decks/ha phonetic rules file (only decks/ha first-words and phrasebook), so
+# `engines.ipa` is omitted (reported, not guessed). The Latin headword is its
+# own reading (owner, 2026-12-04).
+engines:
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py): filled
+# from the converter's real output ids.
+checks:
+  - {query: "gida", id: "gida#noun", via: "h"}
+  - {query: "gidā", id: "gida#noun", via: "h"}
+  - {query: "gidan", id: "gida#noun", via: "f"}
+  - {query: "gidaje", id: "gida#noun", via: "f"}
+  - {query: "kaza", id: "kaza#noun", via: "h"}
+  - {query: "ƙazami", id: "ƙazami#adj", via: "h"}
+  - {query: "ƙasa", id: "ƙasa#noun", via: "h"}
+  - {query: "ruwa", id: "ruwa#noun", via: "h"}
+  - {query: "yara", id: "yaro#noun", via: "f"}
+  - {query: "chicken", id: "kaza#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Hausa's alphabet (boko) in NFC: the hooked letters ɓ ɗ ƙ ƴ are letters of
+  # their own (after b, d, k, y), and sh and ts are letters (longer units win,
+  # so a word starting sh sorts after every s-word and before t). `p` is not a
+  # Hausa letter but a few loanwords start with it: it takes its Latin place.
+  alphabet: ["a", "b", "ɓ", "c", "d", "ɗ", "e", "f", "g", "h", "i", "j", "k", "ƙ",
+             "l", "m", "n", "o", "p", "r", "s", "sh", "t", "ts", "u", "w", "y", "ƴ", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Tone and length marks (à â ā) and the tilde of r̃ are marks and fold away,
+  # so `gida` finds `gidā`; the hooked letters ɓ ɗ ƙ ƴ do not decompose under
+  # NFKD, so `kaza` and `ƙaza` stay different words.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

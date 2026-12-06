@@ -171,9 +171,9 @@ below is written from `decks/index.json` each time the decks change.
 
 | Language | Family | Subfamily | Scripts | Level reached |
 |---|---|---|---|---|
-| Afrikaans | Indo-European | Germanic | Latin | in progress |
+| Afrikaans | Indo-European | Germanic | Latin | A1 |
 | American Sign Language | Sign language | French Sign Language | SignWriting | in progress |
-| Arabic | Afro-Asiatic | Semitic | Arabic | in progress |
+| Arabic | Afro-Asiatic | Semitic | Arabic | A1 |
 | Aramaic (Imperial) | Afro-Asiatic | Semitic | Hebrew | in progress |
 | Archaic Greek | Indo-European | Hellenic | Greek | in progress |
 | Ashokan Prakrit | Indo-European | Indo-Aryan | Devanagari, Brahmi | in progress |
@@ -189,7 +189,7 @@ below is written from `decks/index.json` each time the decks change.
 | Classical Greek | Indo-European | Hellenic | Greek | in progress |
 | Classical Sanskrit | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Dutch | Indo-European | Germanic | Latin | in progress |
+| Dutch | Indo-European | Germanic | Latin | A1 |
 | Egyptian | Afro-Asiatic | Egyptian | Egyptian hieroglyphs | in progress |
 | Esperanto | Constructed | Romance | Latin | in progress |
 | Filipino | Austronesian | Malayo-Polynesian | Latin | in progress |
@@ -230,9 +230,9 @@ below is written from `decks/index.json` each time the decks change.
 | Middle English | Indo-European | Germanic | Latin | in progress |
 | Mizo | Sino-Tibetan | Tibeto-Burman | Latin | in progress |
 | Mycenaean Greek | Indo-European | Hellenic | Linear B | in progress |
-| Nepali | Indo-European | Indo-Aryan | Devanagari | in progress |
+| Nepali | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Norwegian (Bokmål) | Indo-European | Germanic | Latin | in progress |
-| Odia | Indo-European | Indo-Aryan | Odia | in progress |
+| Odia | Indo-European | Indo-Aryan | Odia | A1 |
 | Old English | Indo-European | Germanic | Latin | in progress |
 | Pali | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
@@ -258,7 +258,7 @@ below is written from `decks/index.json` each time the decks change.
 | Toki Pona | Constructed | None | Latin, Sitelen pona | B1 |
 | Tulu | Dravidian | South | Kannada | in progress |
 | Turkish | Turkic | Oghuz | Latin | in progress |
-| Ukrainian | Indo-European | Slavic | Cyrillic | in progress |
+| Ukrainian | Indo-European | Slavic | Cyrillic | A1 |
 | Vedic Sanskrit | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Vietnamese | Austroasiatic | Vietic | Latin | in progress |
 | Yiddish | Indo-European | Germanic | Hebrew | in progress |

@@ -14,7 +14,9 @@ import 'app/synonym_loader.dart';
 import 'app/backup_store.dart';
 import 'app/catalog_set.dart';
 import 'app/deck_catalog.dart';
+import 'app/blob_dictionary_store.dart';
 import 'app/deck_downloads.dart';
+import 'app/dictionary_service.dart';
 import 'app/downloaded_decks.dart';
 import 'app/file_blob_store.dart';
 import 'app/file_snapshot_store.dart';
@@ -42,6 +44,7 @@ import 'core/haptics/system_haptic_engine.dart';
 import 'core/review/review_problems.dart';
 import 'core/decks/deck_fetch.dart';
 import 'core/decks/deck_link.dart';
+import 'core/dictionary/dictionary_packs.dart';
 import 'core/network/network_probe.dart';
 import 'core/sound/system_sound_check.dart';
 import 'core/speech/asr/on_device_speech_engine.dart';
@@ -130,6 +133,20 @@ Future<void> main() async {
       onProblem: (problem) => log.warning('Culture images: $problem'),
     ),
   );
+  // The dictionaries of the Words tab, downloaded from the same branch as the
+  // decks, one language at a time and only when asked for. A pack's hashes
+  // are checked on an isolate, as the decks' are.
+  final dictionaries = DictionaryService(
+    packs: DictionaryPacks(
+      fetcher: GitHubDeckFetcher(userAgent: 'fluenough/${AppInfo.version}'),
+      store: BlobDictionaryStore(
+        FileBlobStore(Directory('${files.path}/dictionaries')),
+      ),
+      appVersion: AppInfo.version,
+      hash: (bytes) => sha256InIsolate(bytes, onFallback: log.warning),
+    ),
+    log: log.warning,
+  );
   // The daily reminder's notifications (#90). Without them the reminder's
   // switch stays off.
   ReminderScheduler reminderScheduler = const NullReminderScheduler();
@@ -144,7 +161,7 @@ Future<void> main() async {
   // The home-screen widget's data (#108): Android only. Without the plugin
   // the widget keeps what it last stored.
   final HomeWidgetGateway homeWidgetGateway = Platform.isAndroid
-      ? const PluginHomeWidgetGateway()
+      ? PluginHomeWidgetGateway()
       : const NullHomeWidgetGateway();
   // Private language packages (#1017), kept apart from every other deck.
   final privateStore = FilePrivateStore(
@@ -236,6 +253,7 @@ Future<void> main() async {
     // The Find my level question banks, made once per language and deck set.
     bankStore: FileBlobStore(Directory('${files.path}/placement-banks')),
     deckDownloads: deckDownloads,
+    dictionaries: dictionaries,
     deckLinks: HttpDeckLinkFetcher(),
     progress: storage.progress,
     synonymLoader: loadSynonymSets,

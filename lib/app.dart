@@ -22,6 +22,7 @@ import 'features/settings/settings_page.dart';
 import 'features/splash/splash_gate.dart';
 import 'features/splash/splash_progress.dart';
 import 'features/stats/stats_page.dart';
+import 'features/words/words_page.dart';
 import 'features/today/today_page.dart';
 import 'l10n/app_localizations.dart';
 import 'ui/theme.dart';
@@ -348,8 +349,8 @@ class _Home extends StatelessWidget {
   }
 }
 
-/// The four tabs and the navigation bar under them: Today, Decks, Progress,
-/// Settings.
+/// The five tabs and the navigation bar under them: Today, Decks, Words,
+/// Progress, Settings.
 ///
 /// Which tab shows is `AppState.shellTab`, so a page pushed over the shell
 /// can switch it (`AppNavigator.selectTab`). Every tab stays built while
@@ -382,6 +383,7 @@ class AppShell extends StatelessWidget {
                   children: const <Widget>[
                     TodayPage(),
                     DecksPage(),
+                    WordsPage(),
                     StatsPage(),
                     SettingsPage(),
                   ],
@@ -403,6 +405,11 @@ class AppShell extends StatelessWidget {
                       icon: const Icon(Icons.style_outlined),
                       selectedIcon: const Icon(Icons.style),
                       label: l10n.navDecks,
+                    ),
+                    NavigationDestination(
+                      icon: const Icon(Icons.menu_book_outlined),
+                      selectedIcon: const Icon(Icons.menu_book),
+                      label: l10n.navWords,
                     ),
                     NavigationDestination(
                       icon: const Icon(Icons.insert_chart_outlined),

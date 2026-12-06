@@ -150,7 +150,7 @@ ROMANISATION_KEYS = {"schema", "kind", "id", "language", "scheme", "standard",
 # The letters ISO 15919 adds to a-z, as the decks use them (ADR-0025): the
 # long vowels, the retroflex and other dotted consonants, ô and ê, and the
 # candrabindu m̐. Composed where Unicode has a composed letter.
-ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġ"
+ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġḡ"
 # m̐, r̥, the macron of l̥̄ and r̥̄ (ౡ, ౠ), and the double macron of k͟h
 ISO15919_MARKS = "\u0304\u0310\u0325\u035f"
 # A romanisation (#47): lowercase letters, digits, spaces and plain
@@ -182,7 +182,7 @@ _IPA_COMPOSED = "".join(sorted({
 IPA_RE = re.compile(
     f"[{_IPA_BASES}{_IPA_COMPOSED}ʰ-˿\u0300-\u036f ."
     "\u02e5-\u02e9\u203f|\u2016\u2191\u2193"
-    "\u01c0-\u01c3\u207f\u2c71\ua71c]+")
+    "\u01c0-\u01c3\u207f\u2c71\ua71c\u1d4a]+")
 CONTRAST_KEYS = {"id", "name", "pairs", "within_word"}
 SCRIPT_KEYS = {"schema", "kind", "id", "language", "name", "intro", "features"}
 FEATURE_KEYS = {"id", "name", "term", "reading", "ipa", "example", "text",
@@ -5433,6 +5433,12 @@ def _check_layer_rules(r: Report, raw: dict, core: dict, core_id: str) -> list[o
     return texts
 
 
+# U+06FE ARABIC SIGN SINDHI POSTPOSITION MEN (۾, "in") is a word of Sindhi,
+# though Unicode files it as a symbol (So). It is kept as a letter, alone and
+# not by widening the rule to every symbol.
+LETTER_SYMBOLS = "\u06fe"
+
+
 def _words(text: str) -> list[str]:
     """The words of [text], for comparing with the words decks teach: split
     at spaces and punctuation, but not at an apostrophe inside a word, as in
@@ -5443,6 +5449,7 @@ def _words(text: str) -> list[str]:
     for chunk in text.split():
         spaced = "".join(
             " " if unicodedata.category(ch)[0] in "PSZ" and ch not in "’'"
+            and ch not in LETTER_SYMBOLS
             and not "\u2800" <= ch <= "\u28ff" else ch
             for ch in chunk)
         for word in spaced.split():
@@ -5458,7 +5465,7 @@ def _bare(text: str) -> str:
     return "".join(
         ch for ch in unicodedata.normalize("NFC", text)
         if not ch.isspace() and (unicodedata.category(ch)[0] not in "PSZ"
-                                 or ch in "’'"))
+                                 or ch in "’'" or ch in LETTER_SYMBOLS))
 
 
 def _split(text: str, given: list[str] | None) -> list[str]:

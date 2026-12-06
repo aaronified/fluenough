@@ -1,0 +1,295 @@
+# The Russian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "ru"
+name: "Russian"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["CYRILLIC"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Russian"
+    url: "https://kaikki.org/dictionary/Russian/kaikki.org-dictionary-Russian.jsonl"
+    lang_code: "ru"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Russian"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "rus"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Proper
+  # nouns (`name`), `prefix`, `suffix`, `infix`, `character`, `symbol` and
+  # `punct` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags. `taboo` is the one tag
+  # added to Spanish's set: the Russian extract tags its obscenities with it.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo"]
+  # A form row with any of these tags is dropped. Spanish's table markers, and
+  # `dated`: in the Russian extract every noun, adjective and pronoun table is
+  # repeated in the pre-1918 spelling under this tag (`собакѣ`, `ихъ`), most of
+  # them identical to the modern rows. `personal` (batch 9): the source gives
+  # each of the personal pronouns (я ты он она оно мы вы они себя) the one
+  # shared table of all of them, about 70 rows tagged `personal`, so a search for
+  # `меня`, `ему` or `вам` found eight to ten pronouns. The rows are cut; each
+  # pronoun keeps its own forms through the form-of records (`меня`: genitive
+  # and accusative of я), which carry no `personal` tag and are redirect rows.
+  # `error-unrecognized-form` (a valid form
+  # the table tool could not tag) and `error-unknown-tag` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "dated", "personal"]
+  # Only forms written in Cyrillic: the extract adds a Latin transliteration
+  # row to every form table (`romanization`, dropped above) and some without
+  # the tag (`oní`).
+  forms_in_script: true
+  # Stressed and unstressed copies of one form (`воды́` and `воды`, the source
+  # repeats a table row without its stress mark) are one row, the stressed one,
+  # with the union of their tags (batch 9).
+  # Needs the example linker to look form rows up by their mark-stripped key (it
+  # matched sentences through the unstressed twins this removes): see the page.
+  forms_dedupe_marks: true
+  # Headwords the source gives no tag but that are obscene or slurs (batch 9):
+  # exact words, anchored. `жид` keeps only a "niggard" sense after its tagged
+  # slur sense is dropped, itself the same slur; `аид` is the slur for a Jew; `даун`
+  # is an insult, its other sense the slur's origin; the verbs carry a vulgar
+  # stem (`засрать` is "to shit"). `лярва` is dropped with its rare spirit
+  # sense, as its common sense is "whore".
+  headword_drop: ["^пиздун$", "^пидорский$", "^блядство$", "^дрочила$", "^аид$", "^жид$",
+                  "^даун$", "^наебнуться$", "^засрать$", "^засирать$", "^шлюха$",
+                  "^лярва$", "^ея̈$"]
+  # Form-of targets carry the stress mark (`вода́`) while headwords do not:
+  # looked up by the search key with combining marks removed (lookup only).
+  target_fold: "marks"
+  # Senses the source topics `sexuality` (10 senses, almost all explicitly
+  # sexual: a sexual act, a fetish, a porn genre, two sexual initialisms) are
+  # dropped; an entry left with no sense goes with them.
+  drop_sense_topics: ["sexuality"]
+  # Pre-1918 spellings that carry no `dated` tag (tagged `alternative` or only
+  # with the grammar): a form with one of the letters of the old alphabet (ѣ ѳ ѵ
+  # i), or ending in the hard sign (`зонтъ`, `ихъ`, `гдѣ`), is cut whole (the
+  # form is empty, so the row goes). No modern Russian word ends in ъ.
+  #
+  # Before those, the table's own markers are cut from a form (footnote signs
+  # `^*` `^†` `⟐` `▽` and superscript numbers after a form, a trailing `*` or
+  # `+`, stray quotation marks, and the optional prefix of a comparative
+  # `(по)бо́льше`): `абрико́с^*` becomes `абрико́с`. Applied in order.
+  form_strip:
+    - "^\\*+"
+    - "\\^[*†]*"
+    - "[⟐▽\"]"
+    - " ?[¹²³⁴⁵⁶⁷⁸⁹⁰]+"
+    - "[*+]+$"
+    - "^\\([а-яё]+\\)"
+    - "^.*[ѣѳѵіѢѲѴІ].*$"
+    - "^.*ъ$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities (mat), explicit violence against persons (rape, suicide,
+  # hanging), the word Tatoeba, e-mail addresses, links, and more than
+  # `max_digits` digits. Whole words after lower-casing and removing accents,
+  # with `ё` read as `е` and `й` as `и` (the config's folding), so every list
+  # below is written in that folded spelling; `block_patterns` are regular
+  # expressions searched in each such folded word. Russian is inflected, so
+  # most obscenities are stems in `block_patterns`. Ordinary words are left
+  # alone, and these ambiguous ones are left out on purpose (an ordinary sense
+  # and an offensive one): `сука` and `сучка` (female dog), `хрен`, `хрень`
+  # (horseradish), `член` (member), `яйца` (eggs), `кончить` and `кончать`
+  # (finish), `сосок`, `очко`, `голубой`, `негр`, `хохол`, `чурка` (log),
+  # `бляха` (buckle), `тварь`, `мразь`, `сволочь`, `козел`, `дебил`, `идиот`,
+  # `падла`, `блин`, `путана` and `путан-` (`путаница`), `нигер` (Niger), `педикюр`, `интим`, `половой`, `извращение`, `убить`, `повесить`,
+  # `отравиться`, `серу`. Names of peoples are never listed.
+  max_digits: 4
+  block_words:
+      ["бля", "манда", "манды", "манду", "мандой", "срака", "сраки", "сраку", "жид", "жиды",
+       "жида", "жиду", "жидом", "жидов", "жидам", "жидами", "жидах", "хач", "хачи", "хача",
+       "хачик", "хачики", "даун", "дауны", "дауна", "дауну", "дауном", "дауне",
+       "ссу", "ссыт", "ссышь", "ссут", "ссыкло", "ссыкун", "хер", "хера", "херу", "хером",
+       "херы", "хере", "анал", "пенис", "пениса", "пенису", "пенисом", "пенисе", "пенисы",
+       "вагина", "вагины", "вагину", "вагиной", "вагине", "влагалище", "влагалища", "влагалищу",
+       "клитор", "клитора", "вульва", "вульвы", "мошонка", "мошонки", "мошонку",
+       "писька", "письки", "письку", "писюн", "писюны", "писюна", "пися",
+       "сиська", "сиськи", "сиську", "сисек", "титька", "титьки", "титьку", "сисях",
+       "оргия", "оргии", "оргию", "оргией", "соитие", "соития", "минет", "минета", "минету",
+       "порно", "стриптиз", "секс", "коитус", "эякуляция", "эрекция", "оргазм", "оргазма",
+       "повеситься", "повесился", "повесилась", "повесились", "повесишься", "повесится",
+       "повешусь", "вешаться", "вешается", "вешаюсь", "вешаются",
+       "удавиться", "удавился", "удавилась", "удавились", "удавлюсь",
+       "застрелиться", "застрелился", "застрелилась", "застрелились", "застрелюсь",
+       "утопиться", "утопился", "утопилась", "утопились",
+       "виселица", "виселицы", "виселицу", "виселице", "виселицей", "самоповешение",
+       "насильник", "насильники", "насильника", "насильнику", "насильником", "насильников",
+       "изнасилование", "изнасилования", "изнасилованию", "изнасилованием", "изнасиловали",
+       "курва", "курвы", "курву", "курвой", "курве", "шлюха", "шлюхи", "шлюху", "шлюхой", "шлюхе", "шлюх", "блудница", "блудницы",
+       "бордель", "борделя", "борделе", "борделем", "бордели", "борделей",
+       "ублюдок", "ублюдка", "ублюдку", "ублюдком", "ублюдке", "ублюдки", "ублюдков",
+       "гандон", "гандона", "гандону", "гандоном", "гандоне", "гандоны", "гандонов",
+       "гондон", "гондона", "гондону", "гондоном", "гондоне", "гондоны", "гондонов",
+       "жопа", "жопы", "жопу", "жопой", "жопе", "жоп", "жопам", "жопами", "жопах",
+       "tatoeba"]
+  block_patterns:
+      ["пизд", "пидор", "пидар", "пидрил", "^педик(?!ю|у)", "^педераст", "^педофил", "^зоофил",
+       "^некрофил", "^инцест", "^кровосмеш", "^масту?рб", "^эротик", "^эротич", "^порн",
+       "^сперм(?!и?ц)", "^секс(?!т)", "^гомосексу", "^бисексу", "^гетеросексу", "^сексуал",
+       "^анальн", "^проститу", "^шлюх", "^шалав", "^лярв", "^потаскух", "^залуп", "^мандав", "^мудак", "^мудач", "^мудил", "^мудозвон",
+       "^г[ао]вн", "^дерьм", "^сучар", "^говнюк", "^ниггер", "^черножоп", "^узкоглаз",
+       "^суицид", "^самоубий", "^самоубив", "^изнасил", "^насилова", "^содомит", "^содомия",
+       "^гомик", "^гомосек", "^tatoeba",
+       "^(?:на|по|за|вы|от|до|раз|при|про|о|не|ни)?ху(?:и|е|я|ю)",
+       "^(?:на|по|за|вы|от|до|раз|при|про|о|не|ни)?хуй",
+       "^(?:за|вы|по|у|съ|на|от|до|про|при|раз|об|под|пере|с|вс|ис|рас)?еб(?:ат|ал|ан|ну|ут|уч|ыр|ли|ло|ис|ет|ля|лив|у|еш)",
+       "^(?:за|вы|по|у|на|от|до|про|при|раз|об|под|пере|с|вс|ис)?бляд", "^блят",
+       "^(?:на|за|по|вы|об|у|ис|раз|пере)?сра(?:ть|л|ла|ли|ло|н|нь)",
+       "^(?:на|по|вы|за|об|у|ис|раз|пере)?сса(?:ть|л|ла|ли|ло|ться|к)",
+       "^(?:вы|по|за|на|от)?дроч", "^(?:по|на|вы|у|за)?перд(?:еть|ел|ет|еж|уч|ун)",
+       "^(?:вы|по|за|у|на|об|пере)?трах(?:ат|ну|ал|ае)",
+       "^херн", "^херов", "^херач", "[a-z]"]
+  # `[a-z]` (above, searched after folding, so also upper case) drops every example
+  # whose Russian side holds a Latin letter: romanisation, source titles, English
+  # text in the Russian slot, brand names (wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary.
+  block_phrases:
+      ["\\bпокончи\\w* (?:с|со) (?:собои|собою)\\b", "\\bналож\\w* на себя руки\\b",
+       "\\bлиш\\w* себя жизни\\b", "\\bсвед\\w* счеты с жизнью\\b", "\\bсвест\\w* счеты с жизнью\\b",
+       "\\bубь\\w* себя\\b", "\\bуби(?:ть|л|ла|ли|ло|вать|вал|вала|вали|вают|вает) себя\\b",
+       "\\bповес\\w* себя\\b", "\\bвеша\\w* себя\\b", "\\bзадуш\\w* себя\\b",
+       "\\bвскры\\w* (?:себе )?вены\\b", "\\bперере\\w* (?:себе )?(?:вены|горло)\\b",
+       "\\bброс\\w* под (?:поезд|машину)\\b", "\\bрасстава\\w* с жизнью\\b",
+       "\\bпрост\\w* с жизнью\\b", "\\bполов(?:ой|ого|ому|ым|ом) акт", "\\bпубличн\\w* дом\\b",
+       "\\bсуицид",
+       "\\bфетиш мочи\\b", "\\bранобэ это тормоз\\b",
+       # Owner, 2026-12-06: the pair "Elon Musk is a Nazi" (two Russian sentences
+       # share its translation) is a political claim about a real person. Config
+       # phrases read the Russian side only, so both sentences are named.
+       "\\bилон маск (?:нацист|наци)\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["ru", "su", "рф", "by", "ua", "kz"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# The reading and IPA come only from the app's own engines, never from the
+# source. The source writes the headword without its stress mark, so the engine
+# alone would guess the stressed syllable; `ipa_input: "stressed_form"` hands it
+# the source's canonical form row that is the headword plus the stress mark
+# (`большо́й`), a hint only, never shipped. No reading: Cyrillic is the script.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/ru/ru-phonetics.yaml"
+  variety: "Standard Russian as tools/transcribe.py writes it from the stress-marked form (broad IPA, narrow [ ] form from the decks/ru phonetic rules)"
+  ipa_input: "stressed_form"
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py): the
+# query, the entry id it must find, and how (headword `h`, a form of it `f`,
+# an English gloss `g`).
+checks:
+  - {query: "книга", id: "книга#noun", via: "h"}
+  - {query: "ёлка", id: "ёлка#noun", via: "h"}
+  - {query: "елка", id: "ёлка#noun", via: "h"}
+  - {query: "воды", id: "вода#noun", via: "f"}
+  - {query: "говорю", id: "говорить#verb", via: "f"}
+  - {query: "большого", id: "большой#adj", via: "f"}
+  - {query: "меня", id: "я#pron", via: "f"}
+  - {query: "ему", id: "он#pron", via: "f"}
+  - {query: "вам", id: "вы#pron", via: "f"}
+  - {query: "book", id: "книга#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # The 33 letters of the Russian alphabet, in order, in NFC (ё and й are
+  # single letters here, each its own place: ё after е, й after и).
+  alphabet: ["а", "б", "в", "г", "д", "е", "ё", "ж", "з", "и", "й", "к", "л", "м",
+             "н", "о", "п", "р", "с", "т", "у", "ф", "х", "ц", "ч", "ш", "щ", "ъ",
+             "ы", "ь", "э", "ю", "я"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Marks are removed here although ё and й are letters, because the source
+  # writes every form with its stress mark (U+0301: `воды́`) and a learner types
+  # none: only stripping makes `воды` find `воды́`. The price: ё folds to е and
+  # й to и (`елка` finds `ёлка`, an accepted way of typing Russian; `мой` and
+  # `мои` share a key, both entries are listed). The entry keeps its true headword.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
