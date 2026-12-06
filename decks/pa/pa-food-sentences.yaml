@@ -1,0 +1,163 @@
+# Punjabi A1 batch 5B2 (unit food). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-food-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7082"
+    target: "ਮੈਂ ਰੋਟੀ ਖਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ roṭī khāṁdā hāṁ."
+    ipa: "mɛ̃ː ɾoːʈiː kʰaːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː ɾoːʈiː kʰäːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖਾਂਦਾ", ref: "pa-1019" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7083"
+    target: "ਉਹ ਹਰ ਦਿਨ ਦਾਲ ਖਾਂਦੀ ਹੈ।"
+    reading: "uh har din dāl khāṁdī hai."
+    ipa: "oː˥ ɦəɾ d̪ɪn d̪aːl kʰaːnd̪iː ɦɛː"
+    phonetic: "[oː˥ ɦəɾ d̪ɪn d̪äːl kʰäːn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖਾਂਦੀ", ref: "pa-1019" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7084"
+    target: "ਮੈਂ ਨਾਸ਼ਤੇ ਵਿੱਚ ਪਰੌਂਠਾ ਖਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ nāśte vicc parauṁṭhā khāṁdā hāṁ."
+    ipa: "mɛ̃ː naːʃt̪eː ʋɪtʃː pəɾɔːɳʈʰaː kʰaːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː näːʃt̪eː ʋɪtʃː pəɾɔːɳʈʰäː kʰäːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique", "pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਾਸ਼ਤੇ", ref: "pa-4140" }, { word: "ਖਾਂਦਾ", ref: "pa-1019" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7085"
+    target: "ਅਸੀਂ ਮੱਕੀ ਦੀ ਰੋਟੀ ਅਤੇ ਸਾਗ ਖਾਂਦੇ ਹਾਂ।"
+    reading: "asīṁ makkī dī roṭī ate sāg khāṁde hāṁ."
+    ipa: "əsĩː məkːiː d̪iː ɾoːʈiː ət̪eː saːɡ kʰaːnd̪eː ɦãː"
+    phonetic: "[əsĩː məkːiː d̪iː ɾoːʈiː ət̪eː säːɡ kʰäːn̪d̪eː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਖਾਂਦੇ", ref: "pa-1019" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7086"
+    target: "ਉਹ ਲੱਸੀ ਪੀਂਦਾ ਹੈ।"
+    reading: "uh lassī pīṁdā hai."
+    ipa: "oː˥ ləsːiː piːnd̪aː ɦɛː"
+    phonetic: "[oː˥ ləsːiː piːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਪੀਂਦਾ", ref: "pa-1020" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7087"
+    target: "ਤੁਸੀਂ ਚਾਹ ਪੀਂਦੇ ਹੋ ਜਾਂ ਲੱਸੀ?"
+    reading: "tusīṁ cāh pīṁde ho jāṁ lassī?"
+    ipa: "t̪ʊsĩː tʃaː˥ piːnd̪eː ɦoː dʒãː ləsːiː"
+    phonetic: "[t̪ʊsĩː tʃäː˥ piːn̪d̪eː ɦoː dʒä̃ː ləsːiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-second"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੀਂਦੇ", ref: "pa-1020" }, { word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-7088"
+    target: "ਮੈਂ ਮਾਸ ਨਹੀਂ ਖਾਂਦਾ।"
+    reading: "maiṁ mās nahīṁ khāṁdā."
+    ipa: "mɛ̃ː maːs nəɦĩː kʰaːnd̪aː"
+    phonetic: "[mɛ̃ː mäːs nəɦĩː kʰäːn̪d̪äː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖਾਂਦਾ", ref: "pa-1019" }]
+  - id: "pa-7089"
+    target: "ਮੈਂ ਖੰਡ ਨਹੀਂ ਲੈਂਦਾ।"
+    reading: "maiṁ khaṇḍ nahīṁ laiṁdā."
+    ipa: "mɛ̃ː kʰəɳɖ nəɦĩː lɛːnd̪aː"
+    phonetic: "[mɛ̃ː kʰəɳɖ nəɦĩː lɛːn̪d̪äː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਲੈਂਦਾ", ref: "pa-1022" }]
+  - id: "pa-7090"
+    target: "ਮਾਂ ਆਲੂ ਗੋਭੀ ਦੀ ਸਬਜ਼ੀ ਬਣਾਉਂਦੀ ਹੈ।"
+    reading: "māṁ ālū gobhī dī sabzī baṇāuṁdī hai."
+    ipa: "mãː aːluː ɡoː˥biː d̪iː səbziː bəɳaːʊnd̪iː ɦɛː"
+    phonetic: "[mä̃ː äːluː ɡoː˥biː d̪iː səbziː bəɳäːʊn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", ref: "pa-3006" }, { word: "ਬਣਾਉਂਦੀ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7091"
+    target: "ਇਹ ਸਮੋਸਾ ਗਰਮ ਹੈ।"
+    reading: "ih samosā garam hai."
+    ipa: "eː˥ səmoːsaː ɡəɾəm ɦɛː"
+    phonetic: "[eː˥ səmoːsäː ɡəɾəm ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7092"
+    target: "ਇਹ ਚਟਣੀ ਖੱਟੀ ਹੈ।"
+    reading: "ih caṭṇī khaṭṭī hai."
+    ipa: "eː˥ tʃəʈɳiː kʰəʈːiː ɦɛː"
+    phonetic: "[eː˥ tʃəʈɳiː kʰəʈːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਖੱਟੀ", ref: "pa-1132" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7093"
+    target: "ਲੱਡੂ ਮਿੱਠੇ ਹਨ।"
+    reading: "laḍḍū miṭṭhe han."
+    ipa: "ləɖːuː mɪʈʰːeː ɦən"
+    phonetic: "[ləɖːuː mɪʈʰːeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮਿੱਠੇ", ref: "pa-1130" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7094"
+    target: "ਇਹ ਖੀਰ ਬਹੁਤ ਮਿੱਠੀ ਹੈ।"
+    reading: "ih khīr bahut miṭṭhī hai."
+    ipa: "eː˥ kʰiːɾ bɔː˥t̪ mɪʈʰːiː ɦɛː"
+    phonetic: "[eː˥ kʰiːɾ bɔː˥t̪ mɪʈʰːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    bases: [{ word: "ਮਿੱਠੀ", ref: "pa-1130" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7095"
+    target: "ਮੇਰੇ ਕੋਲ ਤਿੰਨ ਆਂਡੇ ਹਨ।"
+    reading: "mere kol tinn āṁḍe han."
+    ipa: "meːɾeː koːl t̪ɪnː aːɳɖeː ɦən"
+    phonetic: "[meːɾeː koːl t̪ɪnː äːɳɖeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆਂਡੇ", ref: "pa-4146" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7096"
+    target: "ਉਹ ਸਵੇਰੇ ਦਹੀਂ ਖਾਂਦਾ ਹੈ।"
+    reading: "uh savere dahīṁ khāṁdā hai."
+    ipa: "oː˥ səʋeːɾeː d̪əɦĩː kʰaːnd̪aː ɦɛː"
+    phonetic: "[oː˥ səʋeːɾeː d̪əɦĩː kʰäːn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਖਾਂਦਾ", ref: "pa-1019" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7097"
+    target: "ਇੱਕ ਗਲਾਸ ਪਾਣੀ ਦਿਓ।"
+    reading: "ikk galās pāṇī dio."
+    ipa: "ɪkː ɡəlaːs paːɳiː d̪ɪoː"
+    phonetic: "[ɪkː ɡəläːs päːɳiː d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿਓ", ref: "pa-1021" }]
