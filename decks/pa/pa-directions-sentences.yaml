@@ -1,0 +1,153 @@
+# Punjabi A1 batch 5B2 (unit directions). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-directions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7129"
+    target: "ਸਿੱਧਾ ਜਾਓ।"
+    reading: "siddhā jāo."
+    ipa: "sɪ˥d̪ːaː dʒaːoː"
+    phonetic: "[sɪ˥d̪ːäː dʒäːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਓ", ref: "pa-1017" }]
+  - id: "pa-7130"
+    target: "ਸੱਜੇ ਪਾਸੇ ਜਾਓ।"
+    reading: "sajje pāse jāo."
+    ipa: "sədʒːeː paːseː dʒaːoː"
+    phonetic: "[sədʒːeː päːseː dʒäːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸੱਜੇ", ref: "pa-1161" }, { word: "ਪਾਸੇ", ref: "pa-1160" }, { word: "ਜਾਓ", ref: "pa-1017" }]
+  - id: "pa-7131"
+    target: "ਖੱਬੇ ਪਾਸੇ ਜਾਓ।"
+    reading: "khabbe pāse jāo."
+    ipa: "kʰəbːeː paːseː dʒaːoː"
+    phonetic: "[kʰəbːeː päːseː dʒäːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਖੱਬੇ", ref: "pa-1162" }, { word: "ਪਾਸੇ", ref: "pa-1160" }, { word: "ਜਾਓ", ref: "pa-1017" }]
+  - id: "pa-7132"
+    target: "ਸੜਕ ਸਿੱਧੀ ਹੈ।"
+    reading: "saṛak siddhī hai."
+    ipa: "səɽək sɪ˥d̪ːiː ɦɛː"
+    phonetic: "[səɽək sɪ˥d̪ːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਿੱਧੀ", ref: "pa-1081" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7133"
+    target: "ਗਲ਼ੀ ਛੋਟੀ ਹੈ।"
+    reading: "gaḷī choṭī hai."
+    ipa: "ɡəɭiː tʃʰoːʈiː ɦɛː"
+    phonetic: "[ɡəɭiː tʃʰoːʈiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7134"
+    target: "ਪੁਲ ਦੇ ਪਿੱਛੇ ਇੱਕ ਇਮਾਰਤ ਹੈ।"
+    reading: "pul de picche ikk imārat hai."
+    ipa: "pʊl d̪eː pɪtʃʰːeː ɪkː ɪmaːɾət̪ ɦɛː"
+    phonetic: "[pʊl d̪eː pɪtʃʰːeː ɪkː ɪmäːɾət̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7135"
+    target: "ਨਕਸ਼ਾ ਮੇਰੇ ਕੋਲ ਹੈ।"
+    reading: "nakśā mere kol hai."
+    ipa: "nəkʃaː meːɾeː koːl ɦɛː"
+    phonetic: "[nəkʃäː meːɾeː koːl ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7136"
+    target: "ਰਸਤਾ ਕਿੱਥੇ ਹੈ?"
+    reading: "rastā kitthe hai?"
+    ipa: "ɾəst̪aː kɪt̪ʰːeː ɦɛː"
+    phonetic: "[ɾəst̪äː kɪt̪ʰːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7137"
+    target: "ਮੰਜ਼ਿਲ ਨੇੜੇ ਹੈ।"
+    reading: "maṁzil neṛe hai."
+    ipa: "mənzɪl neːɽeː ɦɛː"
+    phonetic: "[mənzɪl neːɽeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7138"
+    target: "ਫ਼ਾਸਲਾ ਕਿੰਨਾ ਹੈ?"
+    reading: "fāslā kinnā hai?"
+    ipa: "faːslaː kɪnːaː ɦɛː"
+    phonetic: "[fäːsläː kɪnːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7139"
+    target: "ਇਹ ਮੇਰੇ ਘਰ ਤੋਂ ਦੋ ਮੀਲ ਦੂਰ ਹੈ।"
+    reading: "ih mere ghar toṁ do mīl dūr hai."
+    ipa: "eː˥ meːɾeː kə˥˩ɾ t̪õː d̪oː miːl d̪uːɾ ɦɛː"
+    phonetic: "[eː˥ meːɾeː kə˥˩ɾ t̪õː d̪oː miːl d̪uːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7140"
+    target: "ਇਮਾਰਤ ਸੜਕ ਦੇ ਕਿਨਾਰੇ ਹੈ।"
+    reading: "imārat saṛak de kināre hai."
+    ipa: "ɪmaːɾət̪ səɽək d̪eː kɪnaːɾeː ɦɛː"
+    phonetic: "[ɪmäːɾət̪ səɽək d̪eː kɪnäːɾeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਕਿਨਾਰੇ", ref: "pa-1171" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7141"
+    target: "ਬਾਜ਼ਾਰ ਦਾ ਰਸਤਾ ਕਿਹੜਾ ਹੈ?"
+    reading: "bāzār dā rastā kihṛā hai?"
+    ipa: "baːzaːɾ d̪aː ɾəst̪aː keː˥ɽaː ɦɛː"
+    phonetic: "[bäːzäːɾ d̪äː ɾəst̪äː keː˥ɽäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7142"
+    target: "ਮੈਂ ਰਸਤਾ ਨਹੀਂ ਜਾਣਦਾ।"
+    reading: "maiṁ rastā nahīṁ jāṇdā."
+    ipa: "mɛ̃ː ɾəst̪aː nəɦĩː dʒaːɳd̪aː"
+    phonetic: "[mɛ̃ː ɾəst̪äː nəɦĩː dʒäːɳd̪äː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਣਦਾ", ref: "pa-1028" }]
+  - id: "pa-7143"
+    target: "ਸਾਮ੍ਹਣੇ ਇੱਕ ਵੱਡੀ ਇਮਾਰਤ ਹੈ।"
+    reading: "sāmhaṇe ikk vaḍḍī imārat hai."
+    ipa: "saː˥məɳeː ɪkː ʋəɖːiː ɪmaːɾət̪ ɦɛː"
+    phonetic: "[säː˥məɳeː ɪkː ʋəɖːiː ɪmäːɾət̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਾਮ੍ਹਣੇ", ref: "pa-1169" }, { word: "ਵੱਡੀ", ref: "pa-0008" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7144"
+    target: "ਬੱਚੇ ਗਲ਼ੀ ਵਿੱਚ ਫਿਰਦੇ ਹਨ।"
+    reading: "bacce gaḷī vicc phirde han."
+    ipa: "bətʃːeː ɡəɭiː ʋɪtʃː pʰɪɾd̪eː ɦən"
+    phonetic: "[bətʃːeː ɡəɭiː ʋɪtʃː pʰɪɾd̪eː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-present-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਫਿਰਦੇ", ref: "pa-4405" }, { word: "ਹਨ", ref: "pa-1016" }]

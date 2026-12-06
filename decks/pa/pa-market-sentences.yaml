@@ -1,0 +1,142 @@
+# Punjabi A1 batch 5B2 (unit market). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-market-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7114"
+    target: "ਮੁੱਲ ਕੀ ਹੈ?"
+    reading: "mull kī hai?"
+    ipa: "mʊlː kiː ɦɛː"
+    phonetic: "[mʊlː kiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7115"
+    target: "ਇਹ ਕਿੰਨੇ ਰੁਪਏ ਦਾ ਹੈ?"
+    reading: "ih kinne rupae dā hai?"
+    ipa: "eː˥ kɪnːeː ɾʊpəeː d̪aː ɦɛː"
+    phonetic: "[eː˥ kɪnːeː ɾʊpəeː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਿੰਨੇ", ref: "pa-0073" }, { word: "ਰੁਪਏ", ref: "pa-4307" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7116"
+    target: "ਇਹ ਪੰਜਾਹ ਰੁਪਏ ਦਾ ਹੈ।"
+    reading: "ih pañjāh rupae dā hai."
+    ipa: "eː˥ pəɲdʒaː˥ ɾʊpəeː d̪aː ɦɛː"
+    phonetic: "[eː˥ pəɲdʒäː˥ ɾʊpəeː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    bases: [{ word: "ਰੁਪਏ", ref: "pa-4307" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7117"
+    target: "ਇੱਕ ਰੁਪਈਆ ਸੌ ਪੈਸੇ ਦਾ ਹੈ।"
+    reading: "ikk rupaīā sau paise dā hai."
+    ipa: "ɪkː ɾʊpəiːaː sɔː pɛːseː d̪aː ɦɛː"
+    phonetic: "[ɪkː ɾʊpəiːäː sɔː pɛːseː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੈਸੇ", ref: "pa-4302" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7118"
+    target: "ਮੈਂ ਨਕਦ ਦਿੰਦਾ ਹਾਂ।"
+    reading: "maiṁ nakad dindā hāṁ."
+    ipa: "mɛ̃ː nəkəd̪ d̪ɪnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː nəkəd̪ d̪ɪn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਿੰਦਾ", ref: "pa-1021" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7119"
+    target: "ਮੇਰੇ ਕੋਲ ਨਕਦ ਨਹੀਂ ਹੈ।"
+    reading: "mere kol nakad nahīṁ hai."
+    ipa: "meːɾeː koːl nəkəd̪ nəɦĩː ɦɛː"
+    phonetic: "[meːɾeː koːl nəkəd̪ nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7120"
+    target: "ਮੇਰੇ ਕੋਲ ਪੈਸੇ ਹਨ।"
+    reading: "mere kol paise han."
+    ipa: "meːɾeː koːl pɛːseː ɦən"
+    phonetic: "[meːɾeː koːl pɛːseː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੈਸੇ", ref: "pa-4302" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7121"
+    target: "ਮੇਰੇ ਕੋਲ ਪੈਸੇ ਨਹੀਂ ਹਨ।"
+    reading: "mere kol paise nahīṁ han."
+    ipa: "meːɾeː koːl pɛːseː nəɦĩː ɦən"
+    phonetic: "[meːɾeː koːl pɛːseː nəɦĩː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    bases: [{ word: "ਪੈਸੇ", ref: "pa-4302" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7122"
+    target: "ਬਿਲ ਕਿੰਨੇ ਦਾ ਹੈ?"
+    reading: "bil kinne dā hai?"
+    ipa: "bɪl kɪnːeː d̪aː ɦɛː"
+    phonetic: "[bɪl kɪnːeː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਕਿੰਨੇ", ref: "pa-0073" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7123"
+    target: "ਇਹ ਮੁਫ਼ਤ ਹੈ।"
+    reading: "ih mufat hai."
+    ipa: "eː˥ mʊfət̪ ɦɛː"
+    phonetic: "[eː˥ mʊfət̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7124"
+    target: "ਇਹ ਮਹਿੰਗਾ ਹੈ, ਮੁੱਲ ਘੱਟ ਕਰੋ।"
+    reading: "ih mahiṅgā hai, mull ghaṭṭ karo."
+    ipa: "eː˥ mɛː˥ŋɡaː ɦɛː mʊlː kə˥˩ʈː kəɾoː"
+    phonetic: "[eː˥ mɛː˥ŋɡäː ɦɛː mʊlː kə˥˩ʈː kəɾoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਕਰੋ", ref: "pa-1015" }]
+  - id: "pa-7125"
+    target: "ਕੀਮਤ ਬਹੁਤ ਜ਼ਿਆਦਾ ਹੈ।"
+    reading: "kīmat bahut ziādā hai."
+    ipa: "kiːmət̪ bɔː˥t̪ zɪaːd̪aː ɦɛː"
+    phonetic: "[kiːmət̪ bɔː˥t̪ zɪäːd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7126"
+    target: "ਮੈਨੂੰ ਬਿਲ ਚਾਹੀਦਾ ਹੈ।"
+    reading: "mainūṁ bil cāhīdā hai."
+    ipa: "mɛːnũː bɪl tʃaːɦiːd̪aː ɦɛː"
+    phonetic: "[mɛːnũː bɪl tʃäːɦiːd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚਾਹੀਦਾ", ref: "pa-1030" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7127"
+    target: "ਮੇਰੇ ਕੋਲ ਇੱਕ ਸਿੱਕਾ ਹੈ।"
+    reading: "mere kol ikk sikkā hai."
+    ipa: "meːɾeː koːl ɪkː sɪkːaː ɦɛː"
+    phonetic: "[meːɾeː koːl ɪkː sɪkːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7128"
+    target: "ਇਹ ਸਸਤਾ ਹੈ, ਸਿਰਫ਼ ਵੀਹ ਰੁਪਏ ਦਾ ਹੈ।"
+    reading: "ih sastā hai, sirf vīh rupae dā hai."
+    ipa: "eː˥ səst̪aː ɦɛː sɪɾf ʋiː˥ ɾʊpəeː d̪aː ɦɛː"
+    phonetic: "[eː˥ səst̪äː ɦɛː sɪɾf ʋiː˥ ɾʊpəeː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਰੁਪਏ", ref: "pa-4307" }]
