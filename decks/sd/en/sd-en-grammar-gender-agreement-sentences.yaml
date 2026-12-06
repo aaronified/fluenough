@@ -1,0 +1,176 @@
+schema: 1
+id: "sd-en-grammar-gender-agreement-sentences"
+kind: "layer"
+core: "sd-grammar-gender-agreement-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Masculine, feminine, one and more: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences with the Sindhi describing word big and the word of, for masculine and feminine, one and more than one. Written by the deck builder from course words, not taken from a source. Not yet checked by a Sindhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "sd-4200":
+    native: "This boy is big."
+    notes:
+      "n1": "وڏو (vad̄o) is the form for one masculine thing, and ڇوڪرو (chokiro) is masculine."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏا (vad̄ā) is for more than one masculine thing, but this sentence has one boy." }
+      "c2": { why: "وڏي (vad̄ī) is for one feminine thing, but this sentence has a masculine noun." }
+  "sd-4201":
+    native: "These boys are big."
+    notes:
+      "n1": "ڇوڪرا (chokirā) is the plural of ڇوڪرو (chokiro), and وڏا (vad̄ā) is the plural describing word for masculine things."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏو (vad̄o) is for one masculine thing, but this sentence has more than one boy." }
+      "c2": { why: "وڏيون (vad̄iyūṁ) is for more than one feminine thing, but this sentence has boys, a masculine word." }
+  "sd-4202":
+    native: "This girl is big."
+    notes:
+      "n1": "وڏي (vad̄ī) is the form for one feminine thing, and ڇوڪري (chokirī) is feminine."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏو (vad̄o) is for one masculine thing, but this sentence has a feminine noun." }
+      "c2": { why: "وڏا (vad̄ā) is for more than one masculine thing, but this sentence has one girl." }
+  "sd-4203":
+    native: "These sisters are big."
+    notes:
+      "n1": "ڀيڻون (bheṇūṁ) is the plural of ڀيڻ (bheṇ), sister, and وڏيون (vad̄iyūṁ) is the plural for feminine things."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏا (vad̄ā) is for more than one masculine thing, but this sentence has sisters, a feminine word." }
+      "c2": { why: "وڏي (vad̄ī) is for one feminine thing, but this sentence has more than one sister." }
+  "sd-4204":
+    native: "This fruit is big."
+    notes:
+      "n1": "ميوو (mevo), fruit, is masculine and ends in -o, so وڏو (vad̄o) follows it."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏا (vad̄ā) is for more than one masculine thing, but this sentence has one fruit." }
+      "c2": { why: "وڏي (vad̄ī) is for one feminine thing, but this sentence has a masculine noun." }
+  "sd-4205":
+    native: "These fruits are big."
+    notes:
+      "n1": "ميوا (mevā) is the plural of ميوو (mevo): the ending -o becomes -ā, and the describing word does the same."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏو (vad̄o) is for one masculine thing, but this sentence has more than one fruit." }
+      "c2": { why: "وڏيون (vad̄iyūṁ) is for more than one feminine thing, but this sentence has fruit, a masculine word." }
+  "sd-4206":
+    native: "This child is big."
+    notes:
+      "n1": "ٻار (b̄āru), child, is masculine, so the describing word is وڏو (vad̄o)."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏا (vad̄ā) is for more than one masculine thing, but this sentence has one child." }
+      "c2": { why: "وڏي (vad̄ī) is for one feminine thing, but this sentence has a masculine noun." }
+  "sd-4207":
+    native: "These children are big."
+    notes:
+      "n1": "ٻار (b̄āru) is spelled the same for one or more than one child, so the number shows in وڏا (vad̄ā) and in the verb آهن (āhin)."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "وڏو (vad̄o) is for one masculine thing, but this sentence has more than one child." }
+      "c2": { why: "وڏيون (vad̄iyūṁ) is for more than one feminine thing, but this sentence has children, a masculine word." }
+  "sd-4208":
+    native: "This is the boy's brother."
+    notes:
+      "n1": "جو (jo) agrees with the thing owned, ڀاءُ (bhāu), brother, which is masculine and one. ڇوڪري (chokire) here is the oblique of ڇوڪرو (chokiro), boy."
+    bases:
+      "جو": "of (it agrees with the thing owned)"
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "جي (jī) is for one feminine thing owned, but this sentence has one masculine thing owned." }
+      "c2": { why: "جا (jā) is for more than one masculine thing owned, but this sentence has one thing owned." }
+  "sd-4209":
+    native: "This is the boy's sister."
+    notes:
+      "n1": "جي (jī) is the feminine form, because ڀيڻ (bheṇ), sister, is feminine."
+    bases:
+      "جي": "of (it agrees with the thing owned)"
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "جو (jo) is for one masculine thing owned, but this sentence has a feminine thing owned." }
+      "c2": { why: "جون (jūṁ) is for more than one feminine thing owned, but this sentence has one thing owned." }
+  "sd-4210":
+    native: "These are the boy's brothers."
+    notes:
+      "n1": "جا (jā) is the form for more than one masculine thing owned, and ڀائر (bhāur) is the plural of ڀاءُ (bhāu), brother."
+    bases:
+      "جا": "of (it agrees with the thing owned)"
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "جو (jo) is for one masculine thing owned, but this sentence has more than one thing owned." }
+      "c2": { why: "جون (jūṁ) is for more than one feminine thing owned, but this sentence has brothers, a masculine word." }
+  "sd-4211":
+    native: "These are the boy's sisters."
+    notes:
+      "n1": "جون (jūṁ) is the form for more than one feminine thing owned, and ڀيڻون (bheṇūṁ) is the plural of ڀيڻ (bheṇ), sister."
+    bases:
+      "جون": "of (it agrees with the thing owned)"
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "جا (jā) is for more than one masculine thing owned, but this sentence has sisters, a feminine word." }
+      "c2": { why: "جي (jī) is for one feminine thing owned, but this sentence has more than one thing owned." }
+  "sd-4212":
+    native: "This is a grandfather."
+    notes:
+      "n1": "ڏاڏو (d̄ād̄o), grandfather, is masculine and ends in -o."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڏاڏا (d̄ād̄ā) is the plural, grandfathers." }
+      "c2": { why: "ڏاڏي (d̄ād̄ī) is the feminine partner, grandmother." }
+  "sd-4213":
+    native: "This is a grandmother."
+    notes:
+      "n1": "ڏاڏي (d̄ād̄ī), grandmother, is the feminine partner of ڏاڏو (d̄ād̄o): the ending -o becomes -ī."
+    bases:
+      "آهي": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڏاڏو (d̄ād̄o) is the masculine word, grandfather." }
+      "c2": { why: "ڏاڏا (d̄ād̄ā) is the plural of ڏاڏو (d̄ād̄o), grandfathers." }
+  "sd-4214":
+    native: "These are grandfathers."
+    notes:
+      "n1": "ڏاڏا (d̄ād̄ā) is the plural of ڏاڏو (d̄ād̄o): the ending -o becomes -ā."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڏاڏو (d̄ād̄o) is one grandfather." }
+      "c2": { why: "ڏاڏي (d̄ād̄ī) is a grandmother, a feminine word." }
+  "sd-4215":
+    native: "These are women."
+    notes:
+      "n1": "زالون (zālūṁ) is the plural of زال (zāl), woman: a feminine noun adds -ūṁ."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "زال (zāl) is one woman." }
+      "c2": { why: "ڇوڪرا (chokirā) is the plural of boy, a masculine word." }
+  "sd-4216":
+    native: "These are three boys."
+    notes:
+      "n1": "ٽي (ṭe), three, comes before the plural ڇوڪرا (chokirā)."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "ڇوڪرو (chokiro) is one boy, and the sentence says three." }
+      "c2": { why: "ڇوڪري (chokirī) is one girl, not boys." }
+  "sd-4217":
+    native: "These are three women."
+    notes:
+      "n1": "ٽي (ṭe), three, comes before the plural زالون (zālūṁ)."
+    bases:
+      "آهن": "to be (the present of هئڻ (huaṇu))"
+    confusables:
+      "c1": { why: "زال (zāl) is one woman, and the sentence says three." }
+      "c2": { why: "ڇوڪرا (chokirā) is the plural of boy, a masculine word." }
