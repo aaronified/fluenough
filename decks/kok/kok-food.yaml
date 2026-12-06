@@ -1,0 +1,809 @@
+schema: 1
+id: "kok-food"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "kok-1252"
+    target: "पाव"
+    reading: "pāv"
+    ipa: "paʋ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पाव जाय।"
+        reading: "mhākā pāv jāy."
+        ipa: "mʱaka paʋ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पाव हांगा आसा।"
+        reading: "pāv hāṁgā āsā."
+        ipa: "paʋ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1253"
+    target: "अंडें"
+    reading: "aṁḍēṁ"
+    ipa: "ɵ̃ɖẽ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका अंडें जाय।"
+        reading: "mhākā aṁḍēṁ jāy."
+        ipa: "mʱaka ɵ̃ɖẽ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "अंडें हांगा आसा।"
+        reading: "aṁḍēṁ hāṁgā āsā."
+        ipa: "ɵ̃ɖẽ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1254"
+    target: "पोळी"
+    reading: "pōḷī"
+    ipa: "poɭi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पोळी जाय।"
+        reading: "mhākā pōḷī jāy."
+        ipa: "mʱaka poɭi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पोळी हांगा आसा।"
+        reading: "pōḷī hāṁgā āsā."
+        ipa: "poɭi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1255"
+    target: "रोटी"
+    reading: "rōṭī"
+    ipa: "ɾoʈi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका रोटी जाय।"
+        reading: "mhākā rōṭī jāy."
+        ipa: "mʱaka ɾoʈi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "रोटी हांगा आसा।"
+        reading: "rōṭī hāṁgā āsā."
+        ipa: "ɾoʈi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1256"
+    target: "आंबाडो"
+    reading: "āṁbāḍō"
+    ipa: "ãbaɖo"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका आंबाडो जाय।"
+        reading: "mhākā āṁbāḍō jāy."
+        ipa: "mʱaka ãbaɖo d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "आंबाडो हांगा आसा।"
+        reading: "āṁbāḍō hāṁgā āsā."
+        ipa: "ãbaɖo hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1257"
+    target: "शीत"
+    reading: "śīt"
+    ipa: "ɕit̪"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका शीत जाय।"
+        reading: "mhākā śīt jāy."
+        ipa: "mʱaka ɕit̪ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "शीत हांगा आसा।"
+        reading: "śīt hāṁgā āsā."
+        ipa: "ɕit̪ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1258"
+    target: "पेज"
+    reading: "pēj"
+    ipa: "ped͡ʑ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पेज जाय।"
+        reading: "mhākā pēj jāy."
+        ipa: "mʱaka ped͡ʑ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पेज हांगा आसा।"
+        reading: "pēj hāṁgā āsā."
+        ipa: "ped͡ʑ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1259"
+    target: "मिसळ"
+    reading: "misaḷ"
+    ipa: "misɵɭ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका मिसळ जाय।"
+        reading: "mhākā misaḷ jāy."
+        ipa: "mʱaka misɵɭ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "मिसळ हांगा आसा।"
+        reading: "misaḷ hāṁgā āsā."
+        ipa: "misɵɭ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1260"
+    target: "मासळी"
+    reading: "māsḷī"
+    ipa: "masɭi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका मासळी जाय।"
+        reading: "mhākā māsḷī jāy."
+        ipa: "mʱaka masɭi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "मासळी हांगा आसा।"
+        reading: "māsḷī hāṁgā āsā."
+        ipa: "masɭi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1261"
+    target: "नुस्ते"
+    reading: "nustē"
+    ipa: "nust̪e"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका नुस्ते जाय।"
+        reading: "mhākā nustē jāy."
+        ipa: "mʱaka nust̪e d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "नुस्ते हांगा आसा।"
+        reading: "nustē hāṁgā āsā."
+        ipa: "nust̪e hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1262"
+    target: "सुंगट"
+    reading: "suṁgaṭ"
+    ipa: "sũɡɵʈ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका सुंगट जाय।"
+        reading: "mhākā suṁgaṭ jāy."
+        ipa: "mʱaka sũɡɵʈ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "सुंगट हांगा आसा।"
+        reading: "suṁgaṭ hāṁgā āsā."
+        ipa: "sũɡɵʈ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1263"
+    target: "पांपलेट"
+    reading: "pāṁplēṭ"
+    ipa: "pãpleʈ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पांपलेट जाय।"
+        reading: "mhākā pāṁplēṭ jāy."
+        ipa: "mʱaka pãpleʈ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पांपलेट हांगा आसा।"
+        reading: "pāṁplēṭ hāṁgā āsā."
+        ipa: "pãpleʈ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1264"
+    target: "बांगडो"
+    reading: "bāṁgḍō"
+    ipa: "bãɡɖo"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका बांगडो जाय।"
+        reading: "mhākā bāṁgḍō jāy."
+        ipa: "mʱaka bãɡɖo d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "बांगडो हांगा आसा।"
+        reading: "bāṁgḍō hāṁgā āsā."
+        ipa: "bãɡɖo hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1265"
+    target: "विसवण"
+    reading: "visvaṇ"
+    ipa: "ʋisʋɵɳ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका विसवण जाय।"
+        reading: "mhākā visvaṇ jāy."
+        ipa: "mʱaka ʋisʋɵɳ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "विसवण हांगा आसा।"
+        reading: "visvaṇ hāṁgā āsā."
+        ipa: "ʋisʋɵɳ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1266"
+    target: "गाबोळी"
+    reading: "gābōḷī"
+    ipa: "ɡaboɭi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका गाबोळी जाय।"
+        reading: "mhākā gābōḷī jāy."
+        ipa: "mʱaka ɡaboɭi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "गाबोळी हांगा आसा।"
+        reading: "gābōḷī hāṁgā āsā."
+        ipa: "ɡaboɭi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1267"
+    target: "आम्बो"
+    reading: "āmbō"
+    ipa: "ambo"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका आम्बो जाय।"
+        reading: "mhākā āmbō jāy."
+        ipa: "mʱaka ambo d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "आम्बो हांगा आसा।"
+        reading: "āmbō hāṁgā āsā."
+        ipa: "ambo hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1268"
+    target: "केळें"
+    reading: "kēḷēṁ"
+    ipa: "keɭẽ"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका केळें जाय।"
+        reading: "mhākā kēḷēṁ jāy."
+        ipa: "mʱaka keɭẽ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "केळें हांगा आसा।"
+        reading: "kēḷēṁ hāṁgā āsā."
+        ipa: "keɭẽ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1269"
+    target: "संत्र"
+    reading: "saṁtra"
+    ipa: "sɵ̃t̪ɾɵ"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका संत्र जाय।"
+        reading: "mhākā saṁtra jāy."
+        ipa: "mʱaka sɵ̃t̪ɾɵ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "संत्र हांगा आसा।"
+        reading: "saṁtra hāṁgā āsā."
+        ipa: "sɵ̃t̪ɾɵ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1270"
+    target: "लिंबू"
+    reading: "liṁbū"
+    ipa: "lĩbu"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका लिंबू जाय।"
+        reading: "mhākā liṁbū jāy."
+        ipa: "mʱaka lĩbu d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "लिंबू हांगा आसा।"
+        reading: "liṁbū hāṁgā āsā."
+        ipa: "lĩbu hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1271"
+    target: "पेर"
+    reading: "pēr"
+    ipa: "peɾ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पेर जाय।"
+        reading: "mhākā pēr jāy."
+        ipa: "mʱaka peɾ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पेर हांगा आसा।"
+        reading: "pēr hāṁgā āsā."
+        ipa: "peɾ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1272"
+    target: "पणस"
+    reading: "paṇas"
+    ipa: "pɵɳɵs"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पणस जाय।"
+        reading: "mhākā paṇas jāy."
+        ipa: "mʱaka pɵɳɵs d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पणस हांगा आसा।"
+        reading: "paṇas hāṁgā āsā."
+        ipa: "pɵɳɵs hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1273"
+    target: "नीरपणस"
+    reading: "nīrapṇas"
+    ipa: "niɾɵpɳɵs"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका नीरपणस जाय।"
+        reading: "mhākā nīrapṇas jāy."
+        ipa: "mʱaka niɾɵpɳɵs d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "नीरपणस हांगा आसा।"
+        reading: "nīrapṇas hāṁgā āsā."
+        ipa: "niɾɵpɳɵs hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1274"
+    target: "काळिंग"
+    reading: "kāḷiṁg"
+    ipa: "kaɭĩɡ"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका काळिंग जाय।"
+        reading: "mhākā kāḷiṁg jāy."
+        ipa: "mʱaka kaɭĩɡ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "काळिंग हांगा आसा।"
+        reading: "kāḷiṁg hāṁgā āsā."
+        ipa: "kaɭĩɡ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1275"
+    target: "अनस"
+    reading: "anas"
+    ipa: "ɵnɵs"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका अनस जाय।"
+        reading: "mhākā anas jāy."
+        ipa: "mʱaka ɵnɵs d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "अनस हांगा आसा।"
+        reading: "anas hāṁgā āsā."
+        ipa: "ɵnɵs hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1276"
+    target: "फुलकोबी"
+    reading: "phulkōbī"
+    ipa: "pʰulkobi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका फुलकोबी जाय।"
+        reading: "mhākā phulkōbī jāy."
+        ipa: "mʱaka pʰulkobi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "फुलकोबी हांगा आसा।"
+        reading: "phulkōbī hāṁgā āsā."
+        ipa: "pʰulkobi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1277"
+    target: "गाजर"
+    reading: "gājar"
+    ipa: "ɡad͡ʑɵɾ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका गाजर जाय।"
+        reading: "mhākā gājar jāy."
+        ipa: "mʱaka ɡad͡ʑɵɾ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "गाजर हांगा आसा।"
+        reading: "gājar hāṁgā āsā."
+        ipa: "ɡad͡ʑɵɾ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1278"
+    target: "बटाट"
+    reading: "baṭāṭ"
+    ipa: "bɵʈaʈ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका बटाट जाय।"
+        reading: "mhākā baṭāṭ jāy."
+        ipa: "mʱaka bɵʈaʈ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "बटाट हांगा आसा।"
+        reading: "baṭāṭ hāṁgā āsā."
+        ipa: "bɵʈaʈ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1279"
+    target: "आळू"
+    reading: "āḷū"
+    ipa: "aɭu"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका आळू जाय।"
+        reading: "mhākā āḷū jāy."
+        ipa: "mʱaka aɭu d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "आळू हांगा आसा।"
+        reading: "āḷū hāṁgā āsā."
+        ipa: "aɭu hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1280"
+    target: "अळमी"
+    reading: "aḷmī"
+    ipa: "ɵɭmi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका अळमी जाय।"
+        reading: "mhākā aḷmī jāy."
+        ipa: "mʱaka ɵɭmi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "अळमी हांगा आसा।"
+        reading: "aḷmī hāṁgā āsā."
+        ipa: "ɵɭmi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1281"
+    target: "कोतमीर"
+    reading: "kōtmīr"
+    ipa: "kot̪miɾ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका कोतमीर जाय।"
+        reading: "mhākā kōtmīr jāy."
+        ipa: "mʱaka kot̪miɾ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "कोतमीर हांगा आसा।"
+        reading: "kōtmīr hāṁgā āsā."
+        ipa: "kot̪miɾ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1282"
+    target: "रस"
+    reading: "ras"
+    ipa: "ɾɵs"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका रस जाय।"
+        reading: "mhākā ras jāy."
+        ipa: "mʱaka ɾɵs d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "रस हांगा आसा।"
+        reading: "ras hāṁgā āsā."
+        ipa: "ɾɵs hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1283"
+    target: "मास"
+    reading: "mās"
+    ipa: "mas"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका मास जाय।"
+        reading: "mhākā mās jāy."
+        ipa: "mʱaka mas d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "मास हांगा आसा।"
+        reading: "mās hāṁgā āsā."
+        ipa: "mas hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1284"
+    target: "लोणचें"
+    reading: "lōṇcēṁ"
+    ipa: "loɳt͡ɕẽ"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका लोणचें जाय।"
+        reading: "mhākā lōṇcēṁ jāy."
+        ipa: "mʱaka loɳt͡ɕẽ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "लोणचें हांगा आसा।"
+        reading: "lōṇcēṁ hāṁgā āsā."
+        ipa: "loɳt͡ɕẽ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1285"
+    target: "नाल्ल"
+    reading: "nālla"
+    ipa: "nallɵ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका नाल्ल जाय।"
+        reading: "mhākā nālla jāy."
+        ipa: "mʱaka nallɵ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "नाल्ल हांगा आसा।"
+        reading: "nālla hāṁgā āsā."
+        ipa: "nallɵ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1286"
+    target: "म्होंव"
+    reading: "mhōṁv"
+    ipa: "mʱõʋ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका म्होंव जाय।"
+        reading: "mhākā mhōṁv jāy."
+        ipa: "mʱaka mʱõʋ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "म्होंव हांगा आसा।"
+        reading: "mhōṁv hāṁgā āsā."
+        ipa: "mʱõʋ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1287"
+    target: "काफी"
+    reading: "kāphī"
+    ipa: "kapʰi"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका काफी जाय।"
+        reading: "mhākā kāphī jāy."
+        ipa: "mʱaka kapʰi d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "काफी हांगा आसा।"
+        reading: "kāphī hāṁgā āsā."
+        ipa: "kapʰi hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1288"
+    target: "ताक"
+    reading: "tāk"
+    ipa: "t̪ak"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका ताक जाय।"
+        reading: "mhākā tāk jāy."
+        ipa: "mʱaka t̪ak d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "ताक हांगा आसा।"
+        reading: "tāk hāṁgā āsā."
+        ipa: "t̪ak hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1289"
+    target: "उदक"
+    reading: "udak"
+    ipa: "ud̪ɵk"
+    pos: "noun"
+    gender: "n"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका उदक जाय।"
+        reading: "mhākā udak jāy."
+        ipa: "mʱaka ud̪ɵk d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "उदक हांगा आसा।"
+        reading: "udak hāṁgā āsā."
+        ipa: "ud̪ɵk hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1290"
+    target: "ऊंस"
+    reading: "ūṁsa"
+    ipa: "ũsɵ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका ऊंस जाय।"
+        reading: "mhākā ūṁsa jāy."
+        ipa: "mʱaka ũsɵ d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "ऊंस हांगा आसा।"
+        reading: "ūṁsa hāṁgā āsā."
+        ipa: "ũsɵ hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+  - id: "kok-1291"
+    target: "पांक"
+    reading: "pāṁk"
+    ipa: "pãk"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "म्हाका पांक जाय।"
+        reading: "mhākā pāṁk jāy."
+        ipa: "mʱaka pãk d͡ʑaj"
+        bases:
+          - { "word": "जाय", "base": "जाय", "reading": "jāy" }
+      - target: "पांक हांगा आसा।"
+        reading: "pāṁk hāṁgā āsā."
+        ipa: "pãk hãɡa asa"
+        bases:
+          - { "word": "आसा", "base": "आसप", "reading": "āsap" }
