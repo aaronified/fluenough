@@ -1,0 +1,32 @@
+# Konkani grammar unit be-verb. The present of आसप (āsap), to be. आसा is the dictionary pack's third-person present form of आस्चे and is used with हांव in the phrasebook (kok-0016); आसात is used with ते in the first-words deck (kok-0108); the form for आमी follows the plural ending -at of the Wikipedia Konkani language table (Verbs, present personal endings). Readings and IPA come from tools/transcribe.py kok, never by hand. Derived by the builder and not checked by a Konkani speaker.
+schema: 1
+id: "kok-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["hanv", "to", "ami", "te"]
+  entries:
+    - lemma: "आसप"
+      key: "asap"
+      reading: "āsap"
+      ipa: "asɵp"
+      forms:
+        "hanv": "आसा"
+        "to": "आसा"
+        "ami": "आसात"
+        "te": "आसात"
+      readings:
+        "hanv": "āsā"
+        "to": "āsā"
+        "ami": "āsāt"
+        "te": "āsāt"
+      ipas:
+        "hanv": "asa"
+        "to": "asa"
+        "ami": "asat̪"
+        "te": "asat̪"

@@ -1,0 +1,119 @@
+# Konkani grammar unit imperatives, sentences. Derived by the builder from course words and the forms of kok-grammar-imperatives, not taken from a source. Readings and IPA come from tools/transcribe.py kok.
+schema: 1
+id: "kok-grammar-imperatives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "kok-3400"
+    target: "हांगा चड।"
+    reading: "hāṁgā caḍ."
+    ipa: "hãɡa t͡ɕɵɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हांगा", "ref": "kok-0134" }
+      - { "word": "चड", "ref": "kok-1219" }
+    confusables:
+      - { "id": "c1", "word": "चडात", "reading": "caḍāt", "kind": "form" }
+      - { "id": "c2", "word": "चड्चे", "reading": "caḍcē", "kind": "form" }
+  - id: "kok-3401"
+    target: "आता चड।"
+    reading: "ātā caḍ."
+    ipa: "at̪a t͡ɕɵɖ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "चड", "ref": "kok-1219" }
+    confusables:
+      - { "id": "c1", "word": "चडात", "reading": "caḍāt", "kind": "form" }
+      - { "id": "c2", "word": "चड्चे", "reading": "caḍcē", "kind": "form" }
+  - id: "kok-3402"
+    target: "घरांत न्हीद।"
+    reading: "gharāṁt nhīd."
+    ipa: "ɡʱɵɾãt̪ nʱid̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "घरांत", "ref": "kok-0129" }
+      - { "word": "न्हीद", "ref": "kok-1005" }
+    confusables:
+      - { "id": "c1", "word": "न्हीदात", "reading": "nhīdāt", "kind": "form" }
+      - { "id": "c2", "word": "न्हिदप", "reading": "nhidap", "kind": "form" }
+  - id: "kok-3403"
+    target: "आता न्हीद।"
+    reading: "ātā nhīd."
+    ipa: "at̪a nʱid̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "न्हीद", "ref": "kok-1005" }
+    confusables:
+      - { "id": "c1", "word": "न्हीदात", "reading": "nhīdāt", "kind": "form" }
+      - { "id": "c2", "word": "न्हिदप", "reading": "nhidap", "kind": "form" }
+  - id: "kok-3404"
+    target: "आता काम कर।"
+    reading: "ātā kām kar."
+    ipa: "at̪a kam kɵɾ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "कर", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "करात", "reading": "karāt", "kind": "form" }
+      - { "id": "c2", "word": "करप", "reading": "karap", "kind": "form" }
+  - id: "kok-3405"
+    target: "सद्दा काम कर।"
+    reading: "saddā kām kar."
+    ipa: "sɵd̪d̪a kam kɵɾ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "सद्दा", "ref": "kok-1129" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "कर", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "करात", "reading": "karāt", "kind": "form" }
+      - { "id": "c2", "word": "करप", "reading": "karap", "kind": "form" }
+  - id: "kok-3406"
+    target: "आता काम करात।"
+    reading: "ātā kām karāt."
+    ipa: "at̪a kam kɵɾat̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "आता", "ref": "kok-1126" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "करात", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "कर", "reading": "kar", "kind": "form" }
+      - { "id": "c2", "word": "करतात", "reading": "kartāt", "kind": "form" }
+  - id: "kok-3407"
+    target: "सद्दा काम करात।"
+    reading: "saddā kām karāt."
+    ipa: "sɵd̪d̪a kam kɵɾat̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "सद्दा", "ref": "kok-1129" }
+      - { "word": "काम", "ref": "kok-1237" }
+      - { "word": "करात", "ref": "kok-1000" }
+    confusables:
+      - { "id": "c1", "word": "कर", "reading": "kar", "kind": "form" }
+      - { "id": "c2", "word": "करतात", "reading": "kartāt", "kind": "form" }

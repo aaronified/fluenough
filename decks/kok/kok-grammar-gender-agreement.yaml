@@ -1,0 +1,136 @@
+# Konkani grammar unit gender-agreement. Konkani has masculine, feminine and neuter (Wikipedia Konkani language, Nouns and Adjectives). The demonstratives are the course's own cards (kok-0159 to kok-0163, kok-0105 to kok-0108); the adjective forms are the dictionary pack's forms (बरी, काळी, नवो, नवे, वेगळे), the phrasebook (बरो, म्हजें) and the first-words deck (बरे); म्हजो, म्हजी, म्हजें and म्हजे are spelled as the earlier units do. Cells with no source are null. Readings and IPA come from tools/transcribe.py kok, never by hand. Derived by the builder and not checked by a Konkani speaker.
+schema: 1
+id: "kok-grammar-gender-agreement"
+part: "core"
+kind: "grammar"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["msg", "fsg", "nsg", "mpl"]
+  entries:
+    - lemma: "हो"
+      key: "ho"
+      reading: "hō"
+      ipa: "ho"
+      forms:
+        "msg": "हो"
+        "fsg": "ही"
+        "nsg": "हें"
+        "mpl": "हे"
+      readings:
+        "msg": "hō"
+        "fsg": "hī"
+        "nsg": "hēṁ"
+        "mpl": "hē"
+      ipas:
+        "msg": "ho"
+        "fsg": "hi"
+        "nsg": "hẽ"
+        "mpl": "he"
+    - lemma: "तो"
+      key: "to"
+      reading: "tō"
+      ipa: "t̪o"
+      forms:
+        "msg": "तो"
+        "fsg": "ती"
+        "nsg": "तें"
+        "mpl": "ते"
+      readings:
+        "msg": "tō"
+        "fsg": "tī"
+        "nsg": "tēṁ"
+        "mpl": "tē"
+      ipas:
+        "msg": "t̪o"
+        "fsg": "t̪i"
+        "nsg": "t̪ẽ"
+        "mpl": "t̪e"
+    - lemma: "बरें"
+      key: "bare"
+      reading: "barēṁ"
+      ipa: "bɵɾẽ"
+      forms:
+        "msg": "बरो"
+        "fsg": "बरी"
+        "nsg": "बरें"
+        "mpl": "बरे"
+      readings:
+        "msg": "barō"
+        "fsg": "barī"
+        "nsg": "barēṁ"
+        "mpl": "barē"
+      ipas:
+        "msg": "bɵɾo"
+        "fsg": "bɵɾi"
+        "nsg": "bɵɾẽ"
+        "mpl": "bɵɾe"
+    - lemma: "नवें"
+      key: "nave"
+      reading: "navēṁ"
+      ipa: "nɵʋẽ"
+      forms:
+        "msg": "नवो"
+        "fsg": null
+        "nsg": "नवें"
+        "mpl": "नवे"
+      readings:
+        "msg": "navō"
+        "nsg": "navēṁ"
+        "mpl": "navē"
+      ipas:
+        "msg": "nɵʋo"
+        "nsg": "nɵʋẽ"
+        "mpl": "nɵʋe"
+    - lemma: "काळें"
+      key: "kale"
+      reading: "kāḷēṁ"
+      ipa: "kaɭẽ"
+      forms:
+        "msg": null
+        "fsg": "काळी"
+        "nsg": "काळें"
+        "mpl": null
+      readings:
+        "fsg": "kāḷī"
+        "nsg": "kāḷēṁ"
+      ipas:
+        "fsg": "kaɭi"
+        "nsg": "kaɭẽ"
+    - lemma: "वेगळें"
+      key: "vegle"
+      reading: "vēgḷēṁ"
+      ipa: "ʋeɡɭẽ"
+      forms:
+        "msg": null
+        "fsg": null
+        "nsg": "वेगळें"
+        "mpl": "वेगळे"
+      readings:
+        "nsg": "vēgḷēṁ"
+        "mpl": "vēgḷē"
+      ipas:
+        "nsg": "ʋeɡɭẽ"
+        "mpl": "ʋeɡɭe"
+    - lemma: "म्हजो"
+      key: "mhajo"
+      reading: "mhajō"
+      ipa: "mʱɵd͡ʑo"
+      forms:
+        "msg": "म्हजो"
+        "fsg": "म्हजी"
+        "nsg": "म्हजें"
+        "mpl": "म्हजे"
+      readings:
+        "msg": "mhajō"
+        "fsg": "mhajī"
+        "nsg": "mhajēṁ"
+        "mpl": "mhajē"
+      ipas:
+        "msg": "mʱɵd͡ʑo"
+        "fsg": "mʱɵd͡ʑi"
+        "nsg": "mʱɵd͡ʑẽ"
+        "mpl": "mʱɵd͡ʑe"
