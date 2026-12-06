@@ -82,6 +82,10 @@ filters:
   # 42 rows, all of the locative verbs wako, wapo, wamo) is split into one row
   # per spelling, with the same tags.
   form_split: {separator: "/"}
+  # A form-of record that names a bound stem by its bare spelling (`taka`
+  # for the headword `-taka`) resolves to the hyphenated entry of the same part
+  # of speech (3,507 more redirects in the 2026-10-30 extract).
+  target_hyphen: true
   # The two senses the source topics `sexuality` (simikwa and simika "to have an
   # erection") are dropped; an entry left with no sense goes with them.
   drop_sense_topics: ["sexuality"]
@@ -95,6 +99,7 @@ filters:
     - "^Some forms not commonly.*$"
     - "^[A-Z][A-Za-z ]* \\(.*\\)$"
     - "^\\[please provide\\]$"
+    - "^X$"
     - " / .*$"
     - "^(?:positive|negative) subject concord \\+ "
   max_senses: 12
@@ -198,6 +203,7 @@ checks:
   - {query: "watoto", id: "mtoto#noun", via: "f"}
   - {query: "penda", id: "penda#verb", via: "h"}
   - {query: "kupenda", id: "penda#verb", via: "f"}
+  - {query: "kandamizana", id: "kandamiza#verb", via: "f"}
   - {query: "book", id: "kitabu#noun", via: "g"}
   - {query: "school", id: "shule#noun", via: "g"}
 # How headwords sort and are searched.
