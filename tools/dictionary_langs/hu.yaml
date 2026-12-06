@@ -95,7 +95,7 @@ filters:
   # words, case insensitive. The crude words and the slang for the act are dropped; anatomical
   # words (penis, vagina, anus) stay, they are ordinary dictionary words.
   drop_gloss_patterns:
-    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
   drop_sense_topics: ["sexuality"]
   # The Hungarian tables hold their own notes as rows (`back harmony`,
   # `definite forms are not used`, `intransitive verb`, `Two additional past
@@ -230,7 +230,7 @@ examples:
   # one's life), `nemi erőszak` (rape), and the curse `a fene egye meg` is
   # left alone. Hungarian reflexive: magam, magad, magát, magunkat, magatokat.
   block_phrases:
-      ["\\bnemi erőszak",
+      ["\\bnemi erőszak", "\\bkötél általi\\b",
        "\\begy (?:\\w+ )?barom\\b", "\\bbarom vagy\\b", "\\bkissé fogyatékos\\b",
        "\\bte fogyatékos\\b", "\\bfogyatékos vagy\\b",
        "\\bmegöl(?:ni|tem|ted|te|tük|tétek|ték|töm|öm|öd|i|ik|ném|néd|né|nénk|nék|je|jem|jed)\\b (?:\\w+ ){0,2}(?:magam|magad|magát|magunkat|magatokat)\\b",
@@ -275,6 +275,7 @@ examples:
 # 2026-12-04).
 engines:
   reading: false
+  variety: "Hungarian; no pronunciation is shipped"
 # Searches the built pack must answer (a gate of dictionary_validate.py).
 checks:
   - {query: "ház", id: "ház#noun", via: "h"}

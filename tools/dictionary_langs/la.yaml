@@ -92,7 +92,7 @@ filters:
   # words, case insensitive. The crude words and the slang for the act are dropped; anatomical
   # words (penis, vagina, anus) stay, they are ordinary dictionary words.
   drop_gloss_patterns:
-    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
+    - '(?i)\b(?:blow ?jobs?|hand ?jobs?|pussy(?! willow)|pussies|cunts?|\w*fuck(?!up|er\b)\w*|dumbfuck|wank\w*|jizz|creampie|cunnilingus|fellatio|tit fuck|jerk(?:ing)? off|cum dumpster|to cum|horse cock|cock ring|big dick|small, pathetic dick|laughing my dick off|ejaculate in the (?:vagina|anus))\b'
   drop_sense_topics: ["sexuality"]
   # Form-of targets are written with macrons (`ciō`), the headwords plain (`cio`): look
   # a target up by the search key (marks and case folded) when no headword is spelled
@@ -213,6 +213,7 @@ examples:
 # written in its own script).
 engines:
   reading: false
+  variety: "Latin; no pronunciation is shipped"
 checks:
   - {query: "puella", id: "puella#noun", via: "h"}
   - {query: "amo", id: "amo#verb", via: "h"}
