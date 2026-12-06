@@ -1,0 +1,12 @@
+# Review queue: Bodo (brx)
+
+Facets a deck builder doubts, for a Bodo reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all units | meaning: every gloss is the Wiktionary gloss, not checked by a Bodo speaker; check each for the everyday learner sense | Sonnet builder (brx a1) | 2026-12-06 |
+| course-wide | all units | reading: readings are Wiktionary's romanisation field (tr=), with its ô and the apostrophe in hou'a; the first words use other conventions (ā, ṁ): which should the course keep? | Sonnet builder (brx a1) | 2026-12-06 |
+| course-wide | all units | example: no example sentences were written; Wiktionary has one usage example (मुं, in the first words) and no Tatoeba export for Bodo was reachable | Sonnet builder (brx a1) | 2026-12-06 |
+| course-wide | all units | ipa: no engine and no cited rules exist, so the new cards carry no IPA | Sonnet builder (brx a1) | 2026-12-06 |
+| brx-1100 | brx-everyday-verbs | meaning: Wiktionary gives two senses (eat; have a meal); is "eat" the everyday sense? | Sonnet builder (brx a1) | 2026-12-06 |
+| brx-1122 | brx-family | meaning: Wiktionary lists "man" before "husband"; is husband the right gloss for a family card? | Sonnet builder (brx a1) | 2026-12-06 |
