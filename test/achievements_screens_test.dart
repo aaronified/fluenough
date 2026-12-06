@@ -669,6 +669,34 @@ void main() {
       expect(opened, 1);
     });
 
+    testWidgets('says Achievements, how many are unlocked and what the latest '
+        'was for', (tester) async {
+      _tallPhone(tester);
+      await pumpScreen(
+        tester,
+        Scaffold(
+          body: RecentBadgeLine(
+            report: report,
+            languageName: 'Hindustani',
+            onTap: () {},
+          ),
+        ),
+      );
+      final l10n = l10nOf(tester);
+      expect(find.text('Achievements'), findsOneWidget);
+      final total = report.results.where((r) => r.earnable).length;
+      expect(
+        find.text(
+          l10n.achvEntryCount(
+            achievementCount(l10n, report.earned.length),
+            achievementCount(l10n, total),
+          ),
+        ),
+        findsOneWidget,
+      );
+      expect(find.text(report.earned.last.def.how(l10n)), findsOneWidget);
+    });
+
     testWidgets('is not there before the first badge', (tester) async {
       _tallPhone(tester);
       await pumpScreen(

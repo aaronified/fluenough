@@ -13154,7 +13154,7 @@
       }
     }
   },
-  "progressLevelTitle": "Level",
+  "progressLevelTitle": "Course level",
   "@progressLevelTitle": {
     "description": "Title of the Progress tile that shows the course's level."
   },
@@ -13162,7 +13162,7 @@
   "@progressStartedTitle": {
     "description": "Title of the Progress tile on All languages, which shows only the day the first course was started."
   },
-  "progressLevelStarted": "Started {date}",
+  "progressLevelStarted": "Course started {date}",
   "@progressLevelStarted": {
     "description": "Under the level on Progress: the day of the first answer.",
     "placeholders": {
@@ -13184,7 +13184,7 @@
   "@progressLevelB1": {
     "description": "The third level a course's path reaches."
   },
-  "progressLevelNone": "Not yet",
+  "progressLevelNone": "None yet",
   "@progressLevelNone": {
     "description": "The Level tile before the first level, A1, is reached."
   },
@@ -18276,7 +18276,7 @@
   "@hintExpand": {"description": "Tooltip of the button that opens a group of Reviews to send."},
   "hintCollapse": "Collapse",
   "@hintCollapse": {"description": "Tooltip of the button that closes a group of Reviews to send."},
-  "achvTitle": "Badges",
+  "achvTitle": "Achievements",
   "@achvTitle": {
     "description": "Title of the page of badges, opened from the latest-badge line on Progress."
   },
@@ -18717,6 +18717,24 @@
   "achvLevelRule": "A card counts once you know it, so a level can wait while words are still settling.",
   "@achvLevelRule": {
     "description": "Note on the levels sheet."
+  },
+  "achvEntryTitle": "Achievements",
+  "@achvEntryTitle": {
+    "description": "Heading of the entry on Progress that opens the achievements page, above the latest achievement unlocked."
+  },
+  "achvEntryCount": "{earned} of {total} unlocked",
+  "@achvEntryCount": {
+    "description": "Beside the Achievements heading on Progress: how many of the course's and the app's achievements are unlocked.",
+    "placeholders": {
+      "earned": {
+        "type": "String",
+        "example": "2"
+      },
+      "total": {
+        "type": "String",
+        "example": "25"
+      }
+    }
   },
   "achvSubline": "{language} · {date}",
   "@achvSubline": {

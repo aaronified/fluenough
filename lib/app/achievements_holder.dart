@@ -16,6 +16,7 @@ import '../core/models/review_event.dart';
 import '../core/scheduling/fsrs.dart';
 import 'app_state.dart';
 import 'deck_catalog.dart';
+import 'memory_progress.dart' show dateOnly;
 
 /// The scope the app-wide badges (streaks, answer counts) are kept under in
 /// the settings, beside the language codes of the course badges.
@@ -32,7 +33,12 @@ class AchievementJob {
     required this.log,
     required this.parameters,
     this.earnedBefore = const <String, DateTime>{},
+    this.now,
   });
+
+  /// The moment the streaks are counted at: a streak in progress is the
+  /// current one, which a missed day resets.
+  final DateTime? now;
 
   /// The language counted, or null for the app-wide badges alone.
   final String? language;
@@ -64,6 +70,7 @@ AchievementReport computeAchievements(AchievementJob job) {
     facts: job.facts,
     parametersOf: parametersOf,
     earnedBefore: job.earnedBefore,
+    now: job.now,
   );
 }
 
@@ -152,6 +159,8 @@ class AchievementsHolder extends ChangeNotifier {
     return (
       progress: progress,
       version: progress.version,
+      // A streak runs out with the day, though nothing is answered.
+      day: dateOnly(state.now()),
       decks: language == null ? null : state.decksKeyOf(language),
       native: language == null ? null : state.courseNative(language),
       skills: language == null
@@ -250,6 +259,7 @@ class AchievementsHolder extends ChangeNotifier {
     final settings = _state.settings;
     return AchievementJob(
       language: language,
+      now: _state.now(),
       earnedBefore: <String, DateTime>{
         ...settings.achievementsEarnedOf(kAppAchievements),
         if (language != null) ...settings.achievementsEarnedOf(language),

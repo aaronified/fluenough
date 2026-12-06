@@ -485,6 +485,64 @@ void main() {
       expect(later['other-streak-7']!.earnedAt, log.day(9));
     });
 
+    group('a streak in progress is the current streak', () {
+      FixtureLog sixDays() {
+        final log = FixtureLog(_start);
+        for (var d = 0; d < 6; d++) {
+          log.answer('zz-201', log.day(d));
+        }
+        return log;
+      }
+
+      AchievementReport at(FixtureLog log, int day, [int hour = 12]) =>
+          evaluateAchievements(log: log.events, now: log.day(day, hour));
+
+      test('6 days in a row, seen on the last day or the next, is 6 of 7', () {
+        final log = sixDays();
+        for (final day in <int>[5, 6]) {
+          final seven = at(log, day)['other-streak-7']!;
+          expect(seven.status, AchievementStatus.inProgress);
+          expect(seven.have, 6);
+          expect(seven.need, 7);
+        }
+      });
+
+      test('after 3 missed days it falls back to 0 of 7, and is locked', () {
+        final log = sixDays();
+        // Studied on days 0 to 5, nothing on days 6, 7 and 8: seen on day 8.
+        final seven = at(log, 8)['other-streak-7']!;
+        expect(seven.have, 0);
+        expect(seven.status, AchievementStatus.locked);
+        expect(at(log, 8)['other-streak-3']!.earnedAt, log.day(2));
+      });
+
+      test('one missed day is already a reset, but today not yet studied is '
+          'not', () {
+        final log = sixDays();
+        expect(at(log, 6, 23)['other-streak-7']!.have, 6);
+        expect(at(log, 7, 0)['other-streak-7']!.have, 0);
+      });
+
+      test('studying again starts the count at 1', () {
+        final log = sixDays();
+        log.answer('zz-201', log.day(9));
+        expect(at(log, 9)['other-streak-7']!.have, 1);
+      });
+
+      test('a completed streak stays completed after a long break', () {
+        final log = FixtureLog(_start);
+        for (var d = 0; d < 7; d++) {
+          log.answer('zz-201', log.day(d));
+        }
+        final seven = at(log, 40)['other-streak-7']!;
+        expect(seven.status, AchievementStatus.earned);
+        expect(seven.earnedAt, log.day(6));
+        expect(seven.have, 7);
+        // The longer streak was never reached: it falls back to 0.
+        expect(at(log, 40)['other-streak-30']!.have, 0);
+      });
+    });
+
     test('1,000 answers is dated the 1,000th; placement credit is not an '
         'answer', () {
       final log = FixtureLog(_start);
