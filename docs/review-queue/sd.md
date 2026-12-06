@@ -772,3 +772,32 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | home | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | home | gender | 21 nouns: 2 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 19 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | home | count | planned at 21 words in decks/sd/sd-path.yaml; 21 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | clothes | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 135, gloss 'veil' | deck builder, wave 2c | 2026-12-06 |
+| skipped | clothes | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 757, gloss 'shirt' | deck builder, wave 2c | 2026-12-06 |
+| skipped | clothes | word | skipped: DOUBTFUL: gloss an old shoe is not a clothing word for this unit; pack entry 440, gloss 'an old shoe' | deck builder, wave 2c | 2026-12-06 |
+| skipped | clothes | word | skipped: variant spelling of مالا (necklace) kept above; pack entry 959, gloss 'necklace' | deck builder, wave 2c | 2026-12-06 |
+| sd-3206 | clothes | example | derived sentence هي پوشاڪ آهي (hī pośāk āhe), 'This is a garment, clothing, clothes': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3207 | clothes | example | derived sentence هي ٽوپي آهي (hī ṭopī āhe), 'This is a cap, hat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3208 | clothes | example | derived sentence هي ساڙھي آهي (hī sāṛhī āhe), 'This is a sari': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3209 | clothes | example | derived sentence هي ڪپڙو آهي (hī kapiṛo āhe), 'This is a cloth': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3210 | clothes | example | derived sentence هي جتي آهي (hī jutī āhe), 'This is a pair of shoes': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3211 | clothes | example | derived sentence هي سنگھي آهي (hī saṅghī āhe), 'This is a kind of bracelet': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3212 | clothes | example | derived sentence هي ڪنگڻ آهي (hī kaṅgaṇu āhe), 'This is a bracelet, bangle': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3213 | clothes | example | derived sentence هي ڪنگڻي آهي (hī kaṅgiṇī āhe), 'This is an armband': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3214 | clothes | example | derived sentence هي مالا آهي (hī mālā āhe), 'This is a necklace': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3214 | clothes | example | derived sentence هي منهنجي مالا آهي (hī muṁhiñjī mālā āhe), 'This is my necklace': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3215 | clothes | example | derived sentence هي ڇلو آهي (hī chalo āhe), 'This is a ring': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3216 | clothes | example | derived sentence هي نٿ آهي (hī nath āhe), 'This is a nose ring': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3217 | clothes | example | derived sentence هي ریشم آهي (hī reśamu āhe), 'This is a silk': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3217 | clothes | example | derived sentence هي منهنجو ریشم آهي (hī muṁhiñjo reśamu āhe), 'This is my silk': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3218 | clothes | example | derived sentence هي عينڪ آهي (hī ainak āhe), 'This is a glasses, spectacles': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3219 | clothes | example | derived sentence هي حجاب آهي (hī hijābu āhe), 'This is a screen': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3219 | clothes | example | derived sentence هي منهنجو حجاب آهي (hī muṁhiñjo hijābu āhe), 'This is my screen': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3220 | clothes | example | derived sentence هي پڳ آهي (hī paḡ āhe), 'This is a turban': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3221 | clothes | example | derived sentence هي ڪپاه آهي (hī kapāh āhe), 'This is a cotton': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3222 | clothes | example | derived sentence هي اجرڪ آهي (hī ajirak āhe), 'This is an Ajrak': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | clothes | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | clothes | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | clothes | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | clothes | gender | 17 nouns: 3 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 14 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | clothes | count | planned at 28 words in decks/sd/sd-path.yaml; 17 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
