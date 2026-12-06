@@ -79,15 +79,36 @@ filters:
   # A form row with any of these tags is dropped. Spanish's table markers, and
   # `dated`: in the Russian extract every noun, adjective and pronoun table is
   # repeated in the pre-1918 spelling under this tag (`собакѣ`, `ихъ`), most of
-  # them identical to the modern rows. `error-unrecognized-form` (a valid form
+  # them identical to the modern rows. `personal` (batch 9): the source gives
+  # each of the personal pronouns (я ты он она оно мы вы они себя) the one
+  # shared table of all of them, about 70 rows tagged `personal`, so a search for
+  # `меня`, `ему` or `вам` found eight to ten pronouns. The rows are cut; each
+  # pronoun keeps its own forms through the form-of records (`меня`: genitive
+  # and accusative of я), which carry no `personal` tag and are redirect rows.
+  # `error-unrecognized-form` (a valid form
   # the table tool could not tag) and `error-unknown-tag` rows are kept.
   drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
                    "inflection-template", "class", "romanization", "canonical",
-                   "dated"]
+                   "dated", "personal"]
   # Only forms written in Cyrillic: the extract adds a Latin transliteration
   # row to every form table (`romanization`, dropped above) and some without
   # the tag (`oní`).
   forms_in_script: true
+  # Stressed and unstressed copies of one form (`воды́` and `воды`, the source
+  # repeats a table row without its stress mark) are one row, the stressed one,
+  # with the union of their tags (batch 9).
+  # Needs the example linker to look form rows up by their mark-stripped key (it
+  # matched sentences through the unstressed twins this removes): see the page.
+  forms_dedupe_marks: true
+  # Headwords the source gives no tag but that are obscene or slurs (batch 9):
+  # exact words, anchored. `жид` keeps only a "niggard" sense after its tagged
+  # slur sense is dropped, itself the same slur; `аид` is the slur for a Jew; `даун`
+  # is an insult, its other sense the slur's origin; the verbs carry a vulgar
+  # stem (`засрать` is "to shit"). `лярва` is dropped with its rare spirit
+  # sense, as its common sense is "whore".
+  headword_drop: ["^пиздун$", "^пидорский$", "^блядство$", "^дрочила$", "^аид$", "^жид$",
+                  "^даун$", "^наебнуться$", "^засрать$", "^засирать$", "^шлюха$",
+                  "^лярва$", "^ея̈$"]
   # Form-of targets carry the stress mark (`вода́`) while headwords do not:
   # looked up by the search key with combining marks removed (lookup only).
   target_fold: "marks"
@@ -105,6 +126,7 @@ filters:
   # `+`, stray quotation marks, and the optional prefix of a comparative
   # `(по)бо́льше`): `абрико́с^*` becomes `абрико́с`. Applied in order.
   form_strip:
+    - "^\\*+"
     - "\\^[*†]*"
     - "[⟐▽\"]"
     - " ?[¹²³⁴⁵⁶⁷⁸⁹⁰]+"
@@ -197,7 +219,8 @@ examples:
        "\\bвскры\\w* (?:себе )?вены\\b", "\\bперере\\w* (?:себе )?(?:вены|горло)\\b",
        "\\bброс\\w* под (?:поезд|машину)\\b", "\\bрасстава\\w* с жизнью\\b",
        "\\bпрост\\w* с жизнью\\b", "\\bполов(?:ой|ого|ому|ым|ом) акт", "\\bпубличн\\w* дом\\b",
-       "\\bсуицид"]
+       "\\bсуицид",
+       "\\bфетиш мочи\\b", "\\bранобэ это тормоз\\b"]
   # Bare domains under these top-level domains are links, besides the generic ones.
   link_tlds: ["ru", "su", "рф", "by", "ua", "kz"]
   # An entry is sensitive when at least `sensitive_share` of its senses carried
@@ -242,6 +265,9 @@ checks:
   - {query: "воды", id: "вода#noun", via: "f"}
   - {query: "говорю", id: "говорить#verb", via: "f"}
   - {query: "большого", id: "большой#adj", via: "f"}
+  - {query: "меня", id: "я#pron", via: "f"}
+  - {query: "ему", id: "он#pron", via: "f"}
+  - {query: "вам", id: "вы#pron", via: "f"}
   - {query: "book", id: "книга#noun", via: "g"}
 # How headwords sort and are searched.
 collation:
