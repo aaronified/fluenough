@@ -52,6 +52,7 @@ cards:
     reading: "chokiro"
     ipa: "t͡ɕʰoːkɪroː"
     pos: "noun"
+    gender: "m"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -61,11 +62,18 @@ cards:
         ipa: "hiː t͡ɕʰoːkɪroː ɑːheː"
         bases:
           - { word: "هي", ref: "sd-0008" }
+      - target: "هي منهنجو ڇوڪرو آهي"
+        reading: "hī muṁhiñjo chokiro āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː t͡ɕʰoːkɪroː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
   - id: "sd-1010"
     target: "ڇوڪري"
     reading: "chokirī"
     ipa: "t͡ɕʰoːkɪriː"
     pos: "noun"
+    gender: "f"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -75,6 +83,12 @@ cards:
         ipa: "hiː t͡ɕʰoːkɪriː ɑːheː"
         bases:
           - { word: "هي", ref: "sd-0008" }
+      - target: "هي منهنجي ڇوڪري آهي"
+        reading: "hī muṁhiñjī chokirī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː t͡ɕʰoːkɪriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
   - id: "sd-1011"
     target: "آدمي"
     reading: "ādamī"

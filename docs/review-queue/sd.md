@@ -862,3 +862,103 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | animals | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | animals | gender | 32 nouns: 11 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 21 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | animals | count | planned at 32 words in decks/sd/sd-path.yaml; 32 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| sd-1019 | family | example | derived sentence هي منهنجو بابو آهي (hī muṁhiñjo bābo āhe), 'This is my father': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1020 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1021 | family | example | derived sentence هي منهنجو دادو آهي (hī muṁhiñjo dādo āhe), 'This is my elder brother': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1022 | family | example | derived sentence هي منهنجو ڏاڏو آهي (hī muṁhiñjo d̄ād̄o āhe), 'This is my paternal grandfather': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1023 | family | example | derived sentence هي منهنجي ڏاڏي آهي (hī muṁhiñjī d̄ād̄ī āhe), 'This is my paternal grandmother': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1024 | family | example | derived sentence هي منهنجو نانو آهي (hī muṁhiñjo nāno āhe), 'This is my maternal grandfather': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1025 | family | example | derived sentence هي منهنجي ناني آهي (hī muṁhiñjī nānī āhe), 'This is my maternal grandmother': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1026 | family | example | derived sentence هي منهنجو چاچو آهي (hī muṁhiñjo cāco āhe), 'This is my paternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1027 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1028 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1029 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1030 | family | example | derived sentence هي منهنجو ڪاڪو آهي (hī muṁhiñjo kāko āhe), 'This is my paternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1031 | family | example | derived sentence هي منهنجو مامو آهي (hī muṁhiñjo māmo āhe), 'This is my maternal uncle': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1032 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1033 | family | example | derived sentence هي منهنجي ماسي آهي (hī muṁhiñjī māsī āhe), 'This is my maternal aunt': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1034 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1035 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1036 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1037 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1038 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1039 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1040 | family | example | derived sentence هي منهنجو سالو آهي (hī muṁhiñjo sālo āhe), 'This is my brother-in-law': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1041 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1042 | family | example | derived sentence هي منهنجي جوءِ آهي (hī muṁhiñjī joy āhe), 'This is my wife': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1043 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1044 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1045 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1066 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1067 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1068 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1069 | family | example | derived sentence هي منهنجو والد آهي (hī muṁhiñjo vālidu āhe), 'This is my father': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1070 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1071 | family | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1009 | pronouns | example | derived sentence هي منهنجو ڇوڪرو آهي (hī muṁhiñjo chokiro āhe), 'This is my boy': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1010 | pronouns | example | derived sentence هي منهنجي ڇوڪري آهي (hī muṁhiñjī chokirī āhe), 'This is my girl': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-1011 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1012 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1013 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1014 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1015 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1016 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1017 | pronouns | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1060 | about-me | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1061 | about-me | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1062 | about-me | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1063 | about-me | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1064 | about-me | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1065 | about-me | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2112 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2114 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2115 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2116 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2117 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2118 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2119 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2120 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2121 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2122 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2123 | time | example | derived sentence هي منهنجي بهار آهي (hī muṁhiñjī bahār āhe), 'This is my spring': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-2124 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2125 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2126 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2127 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2128 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2129 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2130 | time | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2172 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2173 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2174 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2175 | work | example | derived sentence هي منهنجو ڊاڪٽر آهي (hī muṁhiñjo ḍākṭaru āhe), 'This is my doctor': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-2176 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2177 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2178 | work | example | derived sentence هي منهنجو ماستر آهي (hī muṁhiñjo māstaru āhe), 'This is my schoolmaster, teacher': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-2179 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2180 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2181 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2182 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2183 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2184 | work | example | derived sentence هي منهنجو بورچي آهي (hī muṁhiñjo borcī āhe), 'This is my cook, chef': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-2185 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2186 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2187 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2188 | work | example | derived sentence هي منهنجو واڍو آهي (hī muṁhiñjo vāḍho āhe), 'This is my a carpenter': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-2189 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2190 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2191 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2192 | work | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2074 | describing | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2132 | location | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2133 | location | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2134 | location | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2135 | location | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-2136 | location | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-1002 | questions | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-0020 | first-words | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-0022 | first-words | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-0023 | first-words | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-0024 | first-words | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-0025 | first-words | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
+| sd-0026 | first-words | gender | no gender mark in the dictionary for this headword, so none is written: check the gender of the noun | deck builder, wave 2c | 2026-12-06 |
