@@ -566,3 +566,55 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | transport | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | transport | gender | 3 nouns: 1 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 2 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | transport | count | planned at 9 words in decks/sd/sd-path.yaml; 3 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: variant spelling of هٿ (hand) kept above, the pack's duplicate of entry 1147; pack entry 1172, gloss 'hand' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: DOUBTFUL: gloss marrow; brain is not a body-part word for this unit; pack entry 979, gloss 'marrow; brain' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 488, gloss 'heart' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 354, gloss 'liver' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 628, gloss 'body' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 981, gloss 'moustache' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 772, gloss 'skull' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 911, gloss 'neck' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 105, gloss 'intestine, guts' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 518, gloss 'forefinger' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 564, gloss 'blood' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 584, gloss 'tongue' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 719, gloss 'member' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 891, gloss 'knee' | deck builder, wave 2c | 2026-12-06 |
+| skipped | body | word | skipped: beyond the planned 30 words of the unit (cut in candidate-list order); pack entry 1089, gloss 'mouth' | deck builder, wave 2c | 2026-12-06 |
+| sd-3077 | body | example | derived sentence هي اک آهي (hī akhi āhe), 'This is an eye': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3078 | body | example | derived sentence هي بغل آهي (hī baġalu āhe), 'This is an armpit, underarm': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3079 | body | example | derived sentence هي ٻانهن آهي (hī b̄āṁhaṁ āhe), 'This is an arm': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3080 | body | example | derived sentence هي ٻوٿ آهي (hī b̄ūthu āhe), 'This is a mouth': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3081 | body | example | derived sentence هي پٺ آهي (hī puṭhi āhe), 'This is a back': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3082 | body | example | derived sentence هي پير آهي (hī peru āhe), 'This is a foot': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3083 | body | example | derived sentence هي پيٽ آهي (hī peṭu āhe), 'This is a belly, womb, stomach': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3084 | body | example | derived sentence هي چپ آهي (hī capu āhe), 'This is a lip': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3085 | body | example | derived sentence هي چيلهه آهي (hī celhi āhe), 'This is a waist': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3086 | body | example | derived sentence هي ڇاتي آهي (hī chātī āhe), 'This is a chest': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3087 | body | example | derived sentence هي ڄڀ آهي (hī j̄ibh āhe), 'This is a tongue': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3088 | body | example | derived sentence هي ڄنگهه آهي (hī j̄aṅgh āhe), 'This is a leg, thigh': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3089 | body | example | derived sentence هي ڄاڙي آهي (hī j̄āṛī āhe), 'This is a jaw': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3090 | body | example | derived sentence هي ٽنگ آهي (hī ṭaṅg āhe), 'This is a leg': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3091 | body | example | derived sentence هي ڏاڙهي آهي (hī d̄āṛhī āhe), 'This is a beard': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3092 | body | example | derived sentence هي ڏند آهي (hī d̄andu āhe), 'This is a tooth': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3093 | body | example | derived sentence هي ڍاڪ آهي (hī ḍhāk āhe), 'This is a hipbone': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3094 | body | example | derived sentence هي ڍڍ آهي (hī ḍhiḍḍu āhe), 'This is a belly': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3095 | body | example | derived sentence هي ڪن آهي (hī kanu āhe), 'This is an ear': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3096 | body | example | derived sentence هي کاڏي آهي (hī khād̄ī āhe), 'This is a chin': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3097 | body | example | derived sentence هي کل آهي (hī khal āhe), 'This is a skin': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3098 | body | example | derived sentence هي نڪ آهي (hī naku āhe), 'This is a nose': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3099 | body | example | derived sentence هي وار آهي (hī vāru āhe), 'This is a hair': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3100 | body | example | derived sentence هي هٿ آهي (hī hathu āhe), 'This is a hand': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3101 | body | example | derived sentence هي هڏو آهي (hī had̄o āhe), 'This is a bone': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3102 | body | example | derived sentence هي مٿ آهي (hī mathu āhe), 'This is a head': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3103 | body | example | derived sentence هي سر آهي (hī siru āhe), 'This is a head': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3103 | body | example | derived sentence هي منهنجو سر آهي (hī muṁhiñjo siru āhe), 'This is my head': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3104 | body | example | derived sentence هي مک آهي (hī mukhu āhe), 'This is a mouth': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3105 | body | example | derived sentence هي ميڄالو آهي (hī mej̄ālo āhe), 'This is a brain': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3105 | body | example | derived sentence هي منهنجو ميڄالو آهي (hī muṁhiñjo mej̄ālo āhe), 'This is my brain': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3106 | body | example | derived sentence هي دماغ آهي (hī dimāġu āhe), 'This is a brain,': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | body | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | body | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | body | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | body | gender | 30 nouns: 2 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 28 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | body | count | planned at 30 words in decks/sd/sd-path.yaml; 30 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |

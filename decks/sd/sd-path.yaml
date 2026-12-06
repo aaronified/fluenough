@@ -110,11 +110,8 @@ units:
       - { id: "grammar-present-text", text: { "en": "A short written text in Sindhi showing present tense" } }
   - decks: ["sd-transport", "*"]
     words: 9
-  - planned: { id: "sd-body", theme: "body", words: 30 }
-    listening_passages:
-      - { id: "body-heard", text: { "en": "A short spoken passage in Sindhi on the theme body" } }
-    reading_passages:
-      - { id: "body-text", text: { "en": "A short written text in Sindhi on the theme body" } }
+  - decks: ["sd-body", "*"]
+    words: 30
   - planned: { id: "sd-places", theme: "places", words: 46 }
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Sindhi on the theme places" } }
