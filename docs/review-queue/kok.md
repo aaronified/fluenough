@@ -223,7 +223,6 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-1016 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1017 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1018 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
-| kok-1019 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1020 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1021 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1022 | kok-everyday-verbs | example: the frames "X बरें आसा" (it is good to X) and "X सोंपें आसा" (it is easy to X) use the infinitive as the subject: natural Konkani? | Sonnet builder (kok wave 2) | 2026-12-06 |
@@ -325,6 +324,7 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-1115 | kok-describing | example: the frames "हें X आसा" and "तें X आसा" (This / that is X): natural, and is this the right form for a thing? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1116 | kok-describing | example: the frames "हें X आसा" and "तें X आसा" (This / that is X): natural, and is this the right form for a thing? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1117 | kok-describing | example: the frames "हो X आसा" and "तो X आसा" use the masculine form: natural? | Sonnet builder (kok wave 2) | 2026-12-06 |
+| kok-1118 | kok-describing | meaning: the pack glosses it as the colour of a watermelon rind; unsure it is the everyday word for green | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1118 | kok-describing | example: the frames "हें X आसा" and "तें X आसा" (This / that is X): natural, and is this the right form for a thing? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1119 | kok-describing | example: the frames "हें X आसा" and "तें X आसा" (This / that is X): natural, and is this the right form for a thing? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-1120 | kok-describing | example: the frames "हें X आसा" and "तें X आसा" (This / that is X): natural, and is this the right form for a thing? | Sonnet builder (kok wave 2) | 2026-12-06 |
