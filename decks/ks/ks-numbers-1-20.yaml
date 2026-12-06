@@ -1,0 +1,177 @@
+# Kashmiri A1 wave 1 (unit numbers-1-20). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 19 of 22 planned words. Skipped: دٔہ, کَہہ, بَہہ (second words for ten, eleven and twelve, kept in the notes), اَکھا and پٲنٛژھ (spellings of one and five already taught).
+schema: 1
+id: "ks-numbers-1-20"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-1-20"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1200"
+    target: "شےٚ"
+    target_scripts: { devanagari: "शॆ" }
+    reading: "śe"
+    ipa: "ʃe"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1201"
+    target: "سَتھ"
+    target_scripts: { devanagari: "सथ" }
+    reading: "sath"
+    ipa: "sat̪ʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1202"
+    target: "ٲٹھ"
+    target_scripts: { devanagari: "ॴठ" }
+    reading: "ạ̄ṭh"
+    ipa: "əːʈʰ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1203"
+    target: "نَو"
+    target_scripts: { devanagari: "नव" }
+    reading: "nav"
+    ipa: "naʋ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1204"
+    target: "داہ"
+    target_scripts: { devanagari: "दाह" }
+    reading: "dāh"
+    ipa: "d̪aːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1205"
+    target: "کاہ"
+    reading: "kāh"
+    ipa: "kaːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1206"
+    target: "باہ"
+    reading: "bāh"
+    ipa: "baːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1207"
+    target: "ترُٛواہ"
+    reading: "truvāh"
+    ipa: "t̪ruʋaːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1208"
+    target: "ژۄداہ"
+    reading: "ċọdāh"
+    ipa: "t͡sɔd̪aːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1209"
+    target: "پَنٛداہ"
+    reading: "pam̐dāh"
+    ipa: "pãd̪aːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1210"
+    target: "شُراہ"
+    target_scripts: { devanagari: "शुराह" }
+    reading: "śurāh"
+    ipa: "ʃuraːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1211"
+    target: "سَداہ"
+    reading: "sadāh"
+    ipa: "sad̪aːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1212"
+    target: "اَرٕداہ"
+    reading: "arụdāh"
+    ipa: "arɨd̪aːh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1213"
+    target: "کُنہٕ وُہ"
+    reading: "kunụ vuh"
+    ipa: "kunɨ ʋuh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "کُنہٕ", base: "کُنہٕ", reading: "kunụ" }
+      - { word: "وُہ", ref: "ks-1214" }
+  - id: "ks-1214"
+    target: "وُہ"
+    reading: "vuh"
+    ipa: "ʋuh"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1215"
+    target: "صِفَر"
+    reading: "sifar"
+    ipa: "sifar"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1216"
+    target: "اۆڈ"
+    reading: "oḍ"
+    ipa: "oɖ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1217"
+    target: "ڈۄڈ"
+    reading: "ḍọḍ"
+    ipa: "ɖɔɖ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1218"
+    target: "سۄاد"
+    target_scripts: { devanagari: "स्वाद" }
+    reading: "sọ̄d"
+    ipa: "sɔːd̪"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1219"
+    kind: "set"
+    members: [{ ref: "ks-0007" }, { ref: "ks-0008" }, { ref: "ks-0009" }, { ref: "ks-0010" }, { ref: "ks-0011" }, { ref: "ks-1200" }, { ref: "ks-1201" }, { ref: "ks-1202" }, { ref: "ks-1203" }, { ref: "ks-1204" }]

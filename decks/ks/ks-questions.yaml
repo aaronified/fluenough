@@ -1,0 +1,128 @@
+# Kashmiri A1 wave 1 (unit questions). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 8 of 12 planned words. No pack word for where, how, which, how many or no. Skipped: اَہلُن (to agree, say yes: a verb), یانؠ (when, as soon as). ییٚلہِ (when) is taught in the adverbs unit.
+schema: 1
+id: "ks-questions"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1000"
+    target: "کیٛا"
+    target_scripts: { devanagari: "क्या" }
+    reading: "kyā"
+    ipa: "kʲaː"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "اَز کیٛاہ گووُس"
+        reading: "az kyāh gvvus"
+        ipa: "az kʲaːh ɡʋʋus"
+        source: "Wiktionary"
+        bases:
+          - { word: "اَز", ref: "ks-1450" }
+          - { word: "کیٛاہ", base: "کیٛا", reading: "kyā" }
+          - { word: "گووُس", ref: "ks-1352" }
+  - id: "ks-1001"
+    target: "کُس"
+    target_scripts: { devanagari: "कुस" }
+    reading: "kus"
+    ipa: "kus"
+    pos: "pronoun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "سُہ کُس چھُ"
+        reading: "suh kus chu"
+        ipa: "suh kus t͡ʃʰu"
+        source: "Wiktionary"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "چھُ", ref: "ks-1350" }
+      - target: "ژٕ کُس چھُکھ"
+        reading: "ċụ kus chukh"
+        ipa: "t͡sɨ kus t͡ʃʰukʰ"
+        source: "Wiktionary"
+        bases:
+          - { word: "ژٕ", ref: "ks-0002" }
+          - { word: "چھُکھ", ref: "ks-1350" }
+  - id: "ks-1002"
+    target: "کیٛازِ"
+    target_scripts: { devanagari: "क्याज़ि" }
+    reading: "kyāzi"
+    ipa: "kʲaːzi"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "ژٕ کیٛازِ چھُکھ نہٕ بَتہٕ کھؠوان"
+        reading: "ċụ kyāzi chukh nụ batụ khyavān"
+        ipa: "t͡sɨ kʲaːzi t͡ʃʰukʰ nɨ bat̪ɨ kʰʲaʋaːn"
+        source: "Wiktionary"
+        bases:
+          - { word: "ژٕ", ref: "ks-0002" }
+          - { word: "چھُکھ", ref: "ks-1350" }
+          - { word: "نہٕ", base: "نہٕ", reading: "nụ" }
+          - { word: "بَتہٕ", base: "بَتہٕ", reading: "batụ" }
+          - { word: "کھؠوان", ref: "ks-1353" }
+  - id: "ks-1003"
+    target: "کَر"
+    reading: "kar"
+    ipa: "kar"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1004"
+    target: "آ"
+    target_scripts: { devanagari: "आ" }
+    reading: "ā"
+    ipa: "aː"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1005"
+    target: "اٟں"
+    reading: "ụ̄m̐"
+    ipa: "ɨ̃ː"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1006"
+    target: "سَوال"
+    target_scripts: { devanagari: "सवाल" }
+    reading: "savāl"
+    ipa: "saʋaːl"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سَوال"
+        reading: "yi chu savāl"
+        ipa: "ji t͡ʃʰu saʋaːl"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1007"
+    target: "کِن"
+    reading: "kin"
+    ipa: "kin"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1008"
+    kind: "set"
+    members: [{ ref: "ks-1000" }, { ref: "ks-1001" }, { ref: "ks-1002" }, { ref: "ks-1003" }]

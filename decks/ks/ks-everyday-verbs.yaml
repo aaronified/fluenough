@@ -1,0 +1,371 @@
+# Kashmiri A1 wave 1 (unit everyday-verbs). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 33 of 36 planned words. Skipped: ڈیشُن (a second word for to see), بَسُن (a second word for to live), دَوُن (a second word for to run). The pack has no verb for give, come, drink, write, say, speak, sit, stand, wait or wear.
+schema: 1
+id: "ks-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1350"
+    target: "آسُن"
+    target_scripts: { devanagari: "आसुन" }
+    reading: "āsun"
+    ipa: "aːsun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "آب چھُ تُرُن"
+        reading: "āb chu turun"
+        ipa: "aːb t͡ʃʰu t̪urun"
+        source: "Wiktionary"
+        bases:
+          - { word: "آب", ref: "ks-0017" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "تُرُن", base: "تُرُن", reading: "turun" }
+      - target: "سُہ کُس چھُ"
+        reading: "suh kus chu"
+        ipa: "suh kus t͡ʃʰu"
+        source: "Wiktionary"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "کُس", ref: "ks-1001" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-1351"
+    target: "کَرُن"
+    target_scripts: { devanagari: "करुन" }
+    reading: "karun"
+    ipa: "karun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "مےٚ کۆرُن بیٛاکھ خۄش"
+        reading: "me korun byākh k͟họś"
+        ipa: "me korun bʲaːkʰ xɔʃ"
+        source: "Wiktionary"
+        bases:
+          - { word: "مےٚ", ref: "ks-0001" }
+          - { word: "کۆرُن", base: "کَرُن", reading: "karun" }
+          - { word: "بیٛاکھ", ref: "ks-1054" }
+          - { word: "خۄش", base: "خۄش", reading: "k͟họś" }
+  - id: "ks-1352"
+    target: "گَژھُن"
+    target_scripts: { devanagari: "गछ़ुन" }
+    reading: "gaċhun"
+    ipa: "ɡat͡sʰun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1353"
+    target: "کھیٛۆن"
+    target_scripts: { devanagari: "ख्यॊन" }
+    reading: "khyon"
+    ipa: "kʰʲon"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "بہٕ چھُس کھؠوان"
+        reading: "bụ chus khyavān"
+        ipa: "bɨ t͡ʃʰus kʰʲaʋaːn"
+        source: "Wiktionary"
+        bases:
+          - { word: "بہٕ", ref: "ks-0001" }
+          - { word: "چھُس", ref: "ks-1350" }
+          - { word: "کھؠوان", base: "کھیٛۆن", reading: "khyon" }
+      - target: "ژٕ کیٛازِ چھُکھ نہٕ بَتہٕ کھؠوان"
+        reading: "ċụ kyāzi chukh nụ batụ khyavān"
+        ipa: "t͡sɨ kʲaːzi t͡ʃʰukʰ nɨ bat̪ɨ kʰʲaʋaːn"
+        source: "Wiktionary"
+        bases:
+          - { word: "ژٕ", ref: "ks-0002" }
+          - { word: "کیٛازِ", ref: "ks-1002" }
+          - { word: "چھُکھ", ref: "ks-1350" }
+          - { word: "نہٕ", base: "نہٕ", reading: "nụ" }
+          - { word: "بَتہٕ", base: "بَتہٕ", reading: "batụ" }
+          - { word: "کھؠوان", base: "کھیٛۆن", reading: "khyon" }
+  - id: "ks-1354"
+    target: "بوزُن"
+    target_scripts: { devanagari: "बोज़ुन" }
+    reading: "bōzun"
+    ipa: "boːzun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1355"
+    target: "وُچھُن"
+    reading: "vuchun"
+    ipa: "ʋut͡ʃʰun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1356"
+    target: "زانُن"
+    reading: "zānun"
+    ipa: "zaːnun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1357"
+    target: "پَرُن"
+    target_scripts: { devanagari: "परुन" }
+    reading: "parun"
+    ipa: "parun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "مےٚ پٔر اَکھ کِتاب"
+        reading: "me pạr akh kitāb"
+        ipa: "me pər akʰ kit̪aːb"
+        source: "Wiktionary"
+        bases:
+          - { word: "مےٚ", ref: "ks-0001" }
+          - { word: "پٔر", base: "پَرُن", reading: "parun" }
+          - { word: "اَکھ", ref: "ks-0007" }
+          - { word: "کِتاب", base: "کِتاب", reading: "kitāb" }
+  - id: "ks-1358"
+    target: "شۄنٛگُن"
+    target_scripts: { devanagari: "श्वंगुन" }
+    reading: "śọm̐gun"
+    ipa: "ʃɔ̃ɡun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1359"
+    target: "ہیٚچھُن"
+    target_scripts: { devanagari: "हॆछुन" }
+    reading: "hechun"
+    ipa: "het͡ʃʰun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1360"
+    target: "ہیٛۆن"
+    reading: "hyon"
+    ipa: "hʲon"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1361"
+    target: "اَنُن"
+    target_scripts: { devanagari: "अनुन" }
+    reading: "anun"
+    ipa: "anun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1362"
+    target: "روزُن"
+    target_scripts: { devanagari: "रोज़ुन" }
+    reading: "rōzun"
+    ipa: "roːzun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1363"
+    target: "دورُن"
+    reading: "dōrun"
+    ipa: "d̪oːrun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1364"
+    target: "پَکُن"
+    reading: "pakun"
+    ipa: "pakun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1365"
+    target: "رِوُن"
+    target_scripts: { devanagari: "रिवुन" }
+    reading: "rivun"
+    ipa: "riʋun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1366"
+    target: "مَرُن"
+    target_scripts: { devanagari: "मरुन" }
+    reading: "marun"
+    ipa: "marun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1367"
+    target: "کانٛچھُن"
+    target_scripts: { devanagari: "कांछुन" }
+    reading: "kām̐chun"
+    ipa: "kãːt͡ʃʰun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1368"
+    target: "کھولُن"
+    reading: "khōlun"
+    ipa: "kʰoːlun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1369"
+    target: "رَنُن"
+    target_scripts: { devanagari: "रनुन" }
+    reading: "ranun"
+    ipa: "ranun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1370"
+    target: "چھَلُن"
+    target_scripts: { devanagari: "छलुन" }
+    reading: "chalun"
+    ipa: "t͡ʃʰalun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1371"
+    target: "کٕنُن"
+    reading: "kụnun"
+    ipa: "kɨnun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1372"
+    target: "مَنٛگُن"
+    target_scripts: { devanagari: "मंगुन" }
+    reading: "mam̐gun"
+    ipa: "mãɡun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1373"
+    target: "مَشُن"
+    target_scripts: { devanagari: "मशुन" }
+    reading: "maśun"
+    ipa: "maʃun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1374"
+    target: "سَرُن"
+    target_scripts: { devanagari: "सरुन" }
+    reading: "sarun"
+    ipa: "sarun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1375"
+    target: "نیرُن"
+    target_scripts: { devanagari: "नेरुन" }
+    reading: "nērun"
+    ipa: "neːrun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1376"
+    target: "واتُن"
+    target_scripts: { devanagari: "वातुन" }
+    reading: "vātun"
+    ipa: "ʋaːt̪un"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1377"
+    target: "اَژُن"
+    reading: "aċun"
+    ipa: "at͡sun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1378"
+    target: "تَگُن"
+    target_scripts: { devanagari: "तगुन" }
+    reading: "tagun"
+    ipa: "t̪aɡun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "تٔمِس چھُنٕہ کٲشُر تَگان"
+        reading: "tạmis chunụh kạ̄śur tagān"
+        ipa: "t̪əmis t͡ʃʰunɨh kəːʃur t̪aɡaːn"
+        source: "Wiktionary"
+        bases:
+          - { word: "تٔمِس", ref: "ks-1050" }
+          - { word: "چھُنٕہ", ref: "ks-1350" }
+          - { word: "کٲشُر", ref: "ks-1300" }
+          - { word: "تَگان", base: "تَگُن", reading: "tagun" }
+  - id: "ks-1379"
+    target: "لَبُن"
+    reading: "labun"
+    ipa: "labun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1380"
+    target: "ہاوُن"
+    target_scripts: { devanagari: "हावुन" }
+    reading: "hāvun"
+    ipa: "haːʋun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1381"
+    target: "نَژُن"
+    target_scripts: { devanagari: "नच़ुन" }
+    reading: "naċun"
+    ipa: "nat͡sun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1382"
+    target: "تُلُن"
+    target_scripts: { devanagari: "तुलुन" }
+    reading: "tulun"
+    ipa: "t̪ulun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"

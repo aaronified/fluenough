@@ -1,0 +1,226 @@
+# Kashmiri A1 wave 1 (unit adverbs). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 23 of 54 planned words. The pack has no very, also, always, never, often, now, soon, again or only. Skipped: یَوٕ (second word for yesterday), نِش and مَنٛزباگ (postpositions, taught with the postpositions), وۄدٕنی (standing up), بٔلؠ (two unrelated senses), ییٚلہِ as an adverb (conjunction taught), تیٚلہِ as a conjunction (nevertheless).
+schema: 1
+id: "ks-adverbs"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "adverbs"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1450"
+    target: "اَز"
+    target_scripts: { devanagari: "अज़" }
+    reading: "az"
+    ipa: "az"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "اَز کیٛاہ گووُس"
+        reading: "az kyāh gvvus"
+        ipa: "az kʲaːh ɡʋʋus"
+        source: "Wiktionary"
+        bases:
+          - { word: "کیٛاہ", ref: "ks-1000" }
+          - { word: "گووُس", ref: "ks-1352" }
+  - id: "ks-1451"
+    target: "پَگاہ"
+    target_scripts: { devanagari: "पगाह" }
+    reading: "pagāh"
+    ipa: "paɡaːh"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "پَگاہ گَژھٕ بہٕ دِلہِ"
+        reading: "pagāh gaċhụ bụ dili"
+        ipa: "paɡaːh ɡat͡sʰɨ bɨ d̪ili"
+        source: "Wiktionary"
+        bases:
+          - { word: "گَژھٕ", ref: "ks-1352" }
+          - { word: "بہٕ", ref: "ks-0001" }
+          - { word: "دِلہِ", base: "دِلہِ", reading: "dili" }
+  - id: "ks-1452"
+    target: "راتھ"
+    reading: "rāth"
+    ipa: "raːt̪ʰ"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1453"
+    target: "پَرُس"
+    reading: "parus"
+    ipa: "parus"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1454"
+    target: "دۄہَے"
+    target_scripts: { devanagari: "दॊहय" }
+    reading: "dọhay"
+    ipa: "d̪ɔhaj"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1455"
+    target: "تیٚلہِ"
+    reading: "teli"
+    ipa: "t̪eli"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1456"
+    target: "پَتھَر"
+    reading: "pathar"
+    ipa: "pat̪ʰar"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1457"
+    target: "ہیۆر"
+    reading: "hyor"
+    ipa: "hʲor"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1458"
+    target: "نَکھٕ"
+    reading: "nakhụ"
+    ipa: "nakʰɨ"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1459"
+    target: "یور"
+    reading: "yōr"
+    ipa: "joːr"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1460"
+    target: "گۄڈٕ"
+    reading: "gọḍụ"
+    ipa: "ɡɔɖɨ"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1461"
+    target: "ٲدؠ"
+    reading: "ạ̄d'"
+    ipa: "əːd̪ʲ"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1462"
+    target: "بیٛوٚن"
+    reading: "byon"
+    ipa: "bʲon"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1463"
+    target: "وَتہِ وَتہِ"
+    reading: "vati vati"
+    ipa: "ʋat̪i ʋat̪i"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "وَتہِ", base: "وَتہِ", reading: "vati" }
+  - id: "ks-1464"
+    target: "ژۄپٲرؠ"
+    target_scripts: { devanagari: "च़्वपॉर्य" }
+    reading: "ċọpạ̄r'"
+    ipa: "t͡sɔpəːrʲ"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1465"
+    target: "اَژھۆل"
+    reading: "aċhol"
+    ipa: "at͡sʰol"
+    pos: "adv"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1466"
+    target: "تہٕ"
+    target_scripts: { devanagari: "तॖ" }
+    reading: "tụ"
+    ipa: "t̪ɨ"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "رام تہٕ سیٖتا"
+        reading: "rām tụ sītā"
+        ipa: "raːm t̪ɨ siːt̪aː"
+        source: "Wiktionary"
+        bases:
+          - { word: "رام", base: "رام", reading: "rām" }
+          - { word: "سیٖتا", base: "سیٖتا", reading: "sītā" }
+  - id: "ks-1467"
+    target: "زِ"
+    reading: "zi"
+    ipa: "zi"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1468"
+    target: "نَتہٕ"
+    reading: "natụ"
+    ipa: "nat̪ɨ"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1469"
+    target: "تَوَے"
+    reading: "tavay"
+    ipa: "t̪aʋaj"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1470"
+    target: "اَماپۆز"
+    reading: "amāpoz"
+    ipa: "amaːpoz"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1471"
+    target: "گَراہ"
+    reading: "garāh"
+    ipa: "ɡaraːh"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1472"
+    target: "ییٚلہِ"
+    reading: "yeli"
+    ipa: "jeli"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

@@ -1,0 +1,982 @@
+schema: 1
+id: "ks-describing"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-2000"
+    target: "اَبَل"
+    reading: "abal"
+    ipa: "abal"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اَبَل"
+        reading: "yi chu abal"
+        ipa: "ji t͡ʃʰu abal"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ اَبَل"
+        reading: "suh chu abal"
+        ipa: "suh t͡ʃʰu abal"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2001"
+    target: "اۆژھ"
+    reading: "oċh"
+    ipa: "ot͡sʰ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اۆژھ"
+        reading: "yi chu oċh"
+        ipa: "ji t͡ʃʰu ot͡sʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ اۆژھ"
+        reading: "suh chu oċh"
+        ipa: "suh t͡ʃʰu ot͡sʰ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2002"
+    target: "اَبۆد"
+    target_scripts: { devanagari: "अबॊद" }
+    reading: "abod"
+    ipa: "abod̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اَبۆد"
+        reading: "yi chu abod"
+        ipa: "ji t͡ʃʰu abod̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ اَبۆد"
+        reading: "suh chu abod"
+        ipa: "suh t͡ʃʰu abod̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2003"
+    target: "اَپُز"
+    target_scripts: { devanagari: "अपुज़" }
+    reading: "apuz"
+    ipa: "apuz"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اَپُز"
+        reading: "yi chu apuz"
+        ipa: "ji t͡ʃʰu apuz"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ اَپُز"
+        reading: "suh chu apuz"
+        ipa: "suh t͡ʃʰu apuz"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2004"
+    target: "پۆز"
+    target_scripts: { devanagari: "पॊज़" }
+    reading: "poz"
+    ipa: "poz"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پۆز"
+        reading: "yi chu poz"
+        ipa: "ji t͡ʃʰu poz"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ پۆز"
+        reading: "suh chu poz"
+        ipa: "suh t͡ʃʰu poz"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2005"
+    target: "اۆر"
+    target_scripts: { devanagari: "ऒर" }
+    reading: "or"
+    ipa: "or"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اۆر"
+        reading: "yi chu or"
+        ipa: "ji t͡ʃʰu or"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ اۆر"
+        reading: "suh chu or"
+        ipa: "suh t͡ʃʰu or"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2006"
+    target: "اۆدُر"
+    target_scripts: { devanagari: "ऒदुर" }
+    reading: "odur"
+    ipa: "od̪ur"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ اۆدُر"
+        reading: "yi chu odur"
+        ipa: "ji t͡ʃʰu od̪ur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ اۆدُر"
+        reading: "suh chu odur"
+        ipa: "suh t͡ʃʰu od̪ur"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2007"
+    target: "آزاد"
+    reading: "āzād"
+    ipa: "aːzaːd̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ آزاد"
+        reading: "yi chu āzād"
+        ipa: "ji t͡ʃʰu aːzaːd̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ آزاد"
+        reading: "suh chu āzād"
+        ipa: "suh t͡ʃʰu aːzaːd̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2008"
+    target: "أمیٖر"
+    target_scripts: { devanagari: "ॳमीर" }
+    reading: "ạmīr"
+    ipa: "əmiːr"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ أمیٖر"
+        reading: "yi chu ạmīr"
+        ipa: "ji t͡ʃʰu əmiːr"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ أمیٖر"
+        reading: "suh chu ạmīr"
+        ipa: "suh t͡ʃʰu əmiːr"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2009"
+    target: "پرٛون"
+    reading: "prōn"
+    ipa: "proːn"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پرٛون"
+        reading: "yi chu prōn"
+        ipa: "ji t͡ʃʰu proːn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ پرٛون"
+        reading: "suh chu prōn"
+        ipa: "suh t͡ʃʰu proːn"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2010"
+    target: "سَفید"
+    target_scripts: { devanagari: "सफ़ेद" }
+    reading: "safēd"
+    ipa: "safeːd̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سَفید"
+        reading: "yi chu safēd"
+        ipa: "ji t͡ʃʰu safeːd̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ سَفید"
+        reading: "suh chu safēd"
+        ipa: "suh t͡ʃʰu safeːd̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2011"
+    target: "پۆپ"
+    reading: "pop"
+    ipa: "pop"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پۆپ"
+        reading: "yi chu pop"
+        ipa: "ji t͡ʃʰu pop"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ پۆپ"
+        reading: "suh chu pop"
+        ipa: "suh t͡ʃʰu pop"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2012"
+    target: "تُرُن"
+    target_scripts: { devanagari: "तुरुन" }
+    reading: "turun"
+    ipa: "t̪urun"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ تُرُن"
+        reading: "yi chu turun"
+        ipa: "ji t͡ʃʰu t̪urun"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ تُرُن"
+        reading: "suh chu turun"
+        ipa: "suh t͡ʃʰu t̪urun"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "آب چھُ تُرُن"
+        reading: "āb chu turun"
+        ipa: "aːb t͡ʃʰu t̪urun"
+        source: "Wiktionary"
+        bases:
+          - { word: "آب", ref: "ks-0017" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2013"
+    target: "تۆت"
+    reading: "tot"
+    ipa: "t̪ot̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ تۆت"
+        reading: "yi chu tot"
+        ipa: "ji t͡ʃʰu t̪ot̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ تۆت"
+        reading: "suh chu tot"
+        ipa: "suh t͡ʃʰu t̪ot̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2014"
+    target: "تھؠر"
+    reading: "thyar"
+    ipa: "t̪ʰʲar"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ تھؠر"
+        reading: "yi chu thyar"
+        ipa: "ji t͡ʃʰu t̪ʰʲar"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ تھؠر"
+        reading: "suh chu thyar"
+        ipa: "suh t͡ʃʰu t̪ʰʲar"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2015"
+    target: "خَراب"
+    target_scripts: { devanagari: "ख़राब" }
+    reading: "k͟harāb"
+    ipa: "xaraːb"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ خَراب"
+        reading: "yi chu k͟harāb"
+        ipa: "ji t͡ʃʰu xaraːb"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ خَراب"
+        reading: "suh chu k͟harāb"
+        ipa: "suh t͡ʃʰu xaraːb"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2016"
+    target: "درٛۆٹ"
+    target_scripts: { devanagari: "द्रॊट" }
+    reading: "droṭ"
+    ipa: "d̪roʈ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ درٛۆٹ"
+        reading: "yi chu droṭ"
+        ipa: "ji t͡ʃʰu d̪roʈ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ درٛۆٹ"
+        reading: "suh chu droṭ"
+        ipa: "suh t͡ʃʰu d̪roʈ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2017"
+    target: "روشَن"
+    target_scripts: { devanagari: "रोशन" }
+    reading: "rōśan"
+    ipa: "roːʃan"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ روشَن"
+        reading: "yi chu rōśan"
+        ipa: "ji t͡ʃʰu roːʃan"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ روشَن"
+        reading: "suh chu rōśan"
+        ipa: "suh t͡ʃʰu roːʃan"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2018"
+    target: "زۆر"
+    target_scripts: { devanagari: "ज़ॊर" }
+    reading: "zor"
+    ipa: "zor"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ زۆر"
+        reading: "yi chu zor"
+        ipa: "ji t͡ʃʰu zor"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ زۆر"
+        reading: "suh chu zor"
+        ipa: "suh t͡ʃʰu zor"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2019"
+    target: "ژھۆٹ"
+    target_scripts: { devanagari: "छ़ॊट" }
+    reading: "ċhoṭ"
+    ipa: "t͡sʰoʈ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ژھۆٹ"
+        reading: "yi chu ċhoṭ"
+        ipa: "ji t͡ʃʰu t͡sʰoʈ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ ژھۆٹ"
+        reading: "suh chu ċhoṭ"
+        ipa: "suh t͡ʃʰu t͡sʰoʈ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2020"
+    target: "سَبٕز"
+    target_scripts: { devanagari: "सबॖज़" }
+    reading: "sabụz"
+    ipa: "sabɨz"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سَبٕز"
+        reading: "yi chu sabụz"
+        ipa: "ji t͡ʃʰu sabɨz"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ سَبٕز"
+        reading: "suh chu sabụz"
+        ipa: "suh t͡ʃʰu sabɨz"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2021"
+    target: "سۄنٛدَر"
+    target_scripts: { devanagari: "स्वन्दर" }
+    reading: "sọm̐dar"
+    ipa: "sɔ̃d̪ar"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سۄنٛدَر"
+        reading: "yi chu sọm̐dar"
+        ipa: "ji t͡ʃʰu sɔ̃d̪ar"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ سۄنٛدَر"
+        reading: "suh chu sọm̐dar"
+        ipa: "suh t͡ʃʰu sɔ̃d̪ar"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2022"
+    target: "کرُٛہُن"
+    target_scripts: { devanagari: "क्रुहुन" }
+    reading: "kruhun"
+    ipa: "kruhun"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کرُٛہُن"
+        reading: "yi chu kruhun"
+        ipa: "ji t͡ʃʰu kruhun"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ کرُٛہُن"
+        reading: "suh chu kruhun"
+        ipa: "suh t͡ʃʰu kruhun"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2023"
+    target: "مۆت"
+    target_scripts: { devanagari: "मॊत" }
+    reading: "mot"
+    ipa: "mot̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ مۆت"
+        reading: "yi chu mot"
+        ipa: "ji t͡ʃʰu mot̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ مۆت"
+        reading: "suh chu mot"
+        ipa: "suh t͡ʃʰu mot̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2024"
+    target: "مۆٹ"
+    target_scripts: { devanagari: "मॊट" }
+    reading: "moṭ"
+    ipa: "moʈ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ مۆٹ"
+        reading: "yi chu moṭ"
+        ipa: "ji t͡ʃʰu moʈ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ مۆٹ"
+        reading: "suh chu moṭ"
+        ipa: "suh t͡ʃʰu moʈ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2025"
+    target: "مۆدُر"
+    target_scripts: { devanagari: "मॊदुर" }
+    reading: "modur"
+    ipa: "mod̪ur"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ مۆدُر"
+        reading: "yi chu modur"
+        ipa: "ji t͡ʃʰu mod̪ur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ مۆدُر"
+        reading: "suh chu modur"
+        ipa: "suh t͡ʃʰu mod̪ur"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2026"
+    target: "مۆلُت"
+    target_scripts: { devanagari: "मॊलुत" }
+    reading: "molut"
+    ipa: "molut̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ مۆلُت"
+        reading: "yi chu molut"
+        ipa: "ji t͡ʃʰu molut̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ مۆلُت"
+        reading: "suh chu molut"
+        ipa: "suh t͡ʃʰu molut̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2027"
+    target: "لۆت"
+    reading: "lot"
+    ipa: "lot̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ لۆت"
+        reading: "yi chu lot"
+        ipa: "ji t͡ʃʰu lot̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ لۆت"
+        reading: "suh chu lot"
+        ipa: "suh t͡ʃʰu lot̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2028"
+    target: "نیُٛک"
+    target_scripts: { devanagari: "न्युक" }
+    reading: "nyuk"
+    ipa: "nʲuk"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ نیُٛک"
+        reading: "yi chu nyuk"
+        ipa: "ji t͡ʃʰu nʲuk"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ نیُٛک"
+        reading: "suh chu nyuk"
+        ipa: "suh t͡ʃʰu nʲuk"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2029"
+    target: "نیٛوٗل"
+    target_scripts: { devanagari: "न्यूल" }
+    reading: "nyūl"
+    ipa: "nʲuːl"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ نیٛوٗل"
+        reading: "yi chu nyūl"
+        ipa: "ji t͡ʃʰu nʲuːl"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ نیٛوٗل"
+        reading: "suh chu nyūl"
+        ipa: "suh t͡ʃʰu nʲuːl"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2030"
+    target: "نۆو"
+    reading: "nov"
+    ipa: "noʋ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ نۆو"
+        reading: "yi chu nov"
+        ipa: "ji t͡ʃʰu noʋ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ نۆو"
+        reading: "suh chu nov"
+        ipa: "suh t͡ʃʰu noʋ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2031"
+    target: "وۄزُل"
+    reading: "vọzul"
+    ipa: "ʋɔzul"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ وۄزُل"
+        reading: "yi chu vọzul"
+        ipa: "ji t͡ʃʰu ʋɔzul"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ وۄزُل"
+        reading: "suh chu vọzul"
+        ipa: "suh t͡ʃʰu ʋɔzul"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2032"
+    target: "ہۆکھ"
+    target_scripts: { devanagari: "हॊख" }
+    reading: "hokh"
+    ipa: "hokʰ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ہۆکھ"
+        reading: "yi chu hokh"
+        ipa: "ji t͡ʃʰu hokʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ ہۆکھ"
+        reading: "suh chu hokh"
+        ipa: "suh t͡ʃʰu hokʰ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2033"
+    target: "سیٛوٚد"
+    reading: "syod"
+    ipa: "sʲod̪"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سیٛوٚد"
+        reading: "yi chu syod"
+        ipa: "ji t͡ʃʰu sʲod̪"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ سیٛوٚد"
+        reading: "suh chu syod"
+        ipa: "suh t͡ʃʰu sʲod̪"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2034"
+    target: "زیٛوٗٹھ"
+    target_scripts: { devanagari: "ज़्यूठ" }
+    reading: "zyūṭh"
+    ipa: "zʲuːʈʰ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ زیٛوٗٹھ"
+        reading: "yi chu zyūṭh"
+        ipa: "ji t͡ʃʰu zʲuːʈʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ زیٛوٗٹھ"
+        reading: "suh chu zyūṭh"
+        ipa: "suh t͡ʃʰu zʲuːʈʰ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2035"
+    target: "وۄتُل"
+    reading: "vọtul"
+    ipa: "ʋɔt̪ul"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ وۄتُل"
+        reading: "yi chu vọtul"
+        ipa: "ji t͡ʃʰu ʋɔt̪ul"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ وۄتُل"
+        reading: "suh chu vọtul"
+        ipa: "suh t͡ʃʰu ʋɔt̪ul"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2036"
+    target: "لیٛۆدُر"
+    reading: "lyodur"
+    ipa: "lʲod̪ur"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ لیٛۆدُر"
+        reading: "yi chu lyodur"
+        ipa: "ji t͡ʃʰu lʲod̪ur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ لیٛۆدُر"
+        reading: "suh chu lyodur"
+        ipa: "suh t͡ʃʰu lʲod̪ur"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2037"
+    target: "کاژُر"
+    reading: "kāċur"
+    ipa: "kaːt͡sur"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کاژُر"
+        reading: "yi chu kāċur"
+        ipa: "ji t͡ʃʰu kaːt͡sur"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ کاژُر"
+        reading: "suh chu kāċur"
+        ipa: "suh t͡ʃʰu kaːt͡sur"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2039"
+    target: "گۄلٲبؠ"
+    target_scripts: { devanagari: "ग्वलॉब्य" }
+    reading: "gọlạ̄b'"
+    ipa: "ɡɔləːbʲ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ گۄلٲبؠ"
+        reading: "yi chu gọlạ̄b'"
+        ipa: "ji t͡ʃʰu ɡɔləːbʲ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ گۄلٲبؠ"
+        reading: "suh chu gọlạ̄b'"
+        ipa: "suh t͡ʃʰu ɡɔləːbʲ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2040"
+    target: "وانٛگٕنؠ"
+    reading: "vām̐gụn'"
+    ipa: "ʋãːɡɨnʲ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ وانٛگٕنؠ"
+        reading: "yi chu vām̐gụn'"
+        ipa: "ji t͡ʃʰu ʋãːɡɨnʲ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ وانٛگٕنؠ"
+        reading: "suh chu vām̐gụn'"
+        ipa: "suh t͡ʃʰu ʋãːɡɨnʲ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2041"
+    target: "سَنٛگتٔرؠ"
+    reading: "sam̐gtạr'"
+    ipa: "sãɡt̪ərʲ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سَنٛگتٔرؠ"
+        reading: "yi chu sam̐gtạr'"
+        ipa: "ji t͡ʃʰu sãɡt̪ərʲ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ سَنٛگتٔرؠ"
+        reading: "suh chu sam̐gtạr'"
+        ipa: "suh t͡ʃʰu sãɡt̪ərʲ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2042"
+    target: "ژۆک"
+    reading: "ċok"
+    ipa: "t͡sok"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ژۆک"
+        reading: "yi chu ċok"
+        ipa: "ji t͡ʃʰu t͡sok"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ ژۆک"
+        reading: "suh chu ċok"
+        ipa: "suh t͡ʃʰu t͡sok"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2043"
+    target: "نُنہٕ"
+    target_scripts: { devanagari: "नुनॖ" }
+    reading: "nunụ"
+    ipa: "nunɨ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ نُنہٕ"
+        reading: "yi chu nunụ"
+        ipa: "ji t͡ʃʰu nunɨ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ نُنہٕ"
+        reading: "suh chu nunụ"
+        ipa: "suh t͡ʃʰu nunɨ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2044"
+    target: "کرٛوٗٹھ"
+    reading: "krūṭh"
+    ipa: "kruːʈʰ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کرٛوٗٹھ"
+        reading: "yi chu krūṭh"
+        ipa: "ji t͡ʃʰu kruːʈʰ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ کرٛوٗٹھ"
+        reading: "suh chu krūṭh"
+        ipa: "suh t͡ʃʰu kruːʈʰ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2045"
+    kind: "set"
+    members: [{ ref: "ks-2022" }, { ref: "ks-2010" }, { ref: "ks-0116" }, { ref: "ks-2031" }, { ref: "ks-2020" }, { ref: "ks-2029" }, { ref: "ks-2036" }, { ref: "ks-2037" }, { ref: "ks-2039" }, { ref: "ks-2040" }, { ref: "ks-2041" }]

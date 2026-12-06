@@ -1,0 +1,434 @@
+# Review queue: Kashmiri (ks)
+
+Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). Rows are removed when a reviewer settles the card. Rows from wave 2a (describing, time, location, more verbs, work, big numbers, food, groceries, market).
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| ks-2001 | describing | meaning | the pack gives thin and weak; only thin is taught, because another word here is weak | deck builder, wave 2a | 2026-12-06 |
+| ks-2007 | describing | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2018 | describing | meaning | the pack gives deaf and soundless; only deaf is taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2020 | describing | meaning | the pack gives green, raw and unripe; only green is taught, as a colour | deck builder, wave 2a | 2026-12-06 |
+| ks-2021 | describing | reading | the Perso-Arabic marks read sọm̐dar but the pack's Devanagari spelling reads sọndar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2024 | describing | meaning | the pack gives fat and thick; check which sense is common | deck builder, wave 2a | 2026-12-06 |
+| ks-2029 | describing | meaning | the pack gives blue, and raw or not cooked properly; only blue is taught, as a colour | deck builder, wave 2a | 2026-12-06 |
+| ks-2034 | describing | meaning | the pack gives long and tall; another word here is high or tall; check how they differ | deck builder, wave 2a | 2026-12-06 |
+| ks-2035 | describing | meaning | the pack gives tall, high and lofty; another word here is long or tall; check how they differ | deck builder, wave 2a | 2026-12-06 |
+| ks-2041 | describing | meaning | the pack gives this as an orange-coloured adjective; the fruit is another word in the food unit | deck builder, wave 2a | 2026-12-06 |
+| ks-2047 | time | reading | the Perso-Arabic marks read haftụ but the pack's Devanagari spelling reads hafatụ; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2048 | time | reading | the Perso-Arabic marks read vaqụt but the pack's Devanagari spelling reads vakụt; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2052 | time | meaning | the pack gives season, weather, climate and time; season and weather are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2053 | time | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2062 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2063 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2064 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2065 | location | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2066 | location | word | the pack lists a postposition and a noun, the middle, for this spelling; one card teaches the postposition | deck builder, wave 2a | 2026-12-06 |
+| ks-2071 | more-verbs | meaning | the pack gives kill first, then master or subdue, and shoot; only kill and shoot are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2082 | more-verbs | meaning | the pack glosses this and another verb in the unit as burn; check how the two differ | deck builder, wave 2a | 2026-12-06 |
+| ks-2083 | more-verbs | meaning | the pack glosses this and another verb in the unit as burn; check how the two differ | deck builder, wave 2a | 2026-12-06 |
+| ks-2087 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2087 | more-verbs | meaning | the pack gives wander, revolve, regret, rot and return; only wander and return are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2089 | more-verbs | meaning | the pack gives rise and float, and also finish or stop; only rise and float are taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2095 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2096 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2096 | more-verbs | meaning | the pack gives remove or take away, and shave; check that both senses belong on one card | deck builder, wave 2a | 2026-12-06 |
+| ks-2097 | more-verbs | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2098 | more-verbs | meaning | the pack gives lift or raise first, then put forward, accuse and enter in an account; only lift is taught | deck builder, wave 2a | 2026-12-06 |
+| ks-2100 | more-verbs | reading | the Perso-Arabic marks read sapdun but the pack's Devanagari spelling reads sapadun; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2101 | more-verbs | reading | the Perso-Arabic marks read mọċun but the pack's Devanagari spelling reads mcaċun; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2102 | more-verbs | meaning | the pack gives sharpen first, then make or form; check which sense a learner needs first | deck builder, wave 2a | 2026-12-06 |
+| ks-2106 | work | reading | the Perso-Arabic marks read māsṭar but the pack's Devanagari spelling reads māsaṭar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2107 | work | reading | the Perso-Arabic marks read ḍākṭar but the pack's Devanagari spelling reads ḍākaṭar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2109 | work | word | the pack marks this noun as both genders, so no gender is written; check the gender | deck builder, wave 2a | 2026-12-06 |
+| ks-2110 | work | reading | the Perso-Arabic marks read dukāndār but the pack's Devanagari spelling reads dukānadār; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2111 | work | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2115 | work | reading | the Perso-Arabic marks read kām̐dur but the pack's Devanagari spelling reads kāndur; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2118 | work | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2122 | work | word | the pack marks this noun as both genders, so no gender is written; check the gender | deck builder, wave 2a | 2026-12-06 |
+| ks-2123 | work | reading | the Perso-Arabic marks read śạ̄gird but the pack's Devanagari spelling reads śạ̄girad; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2128 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2133 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2134 | numbers-big | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2144 | food | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-2144 | food | meaning | the pack gives cooked rice, boiled rice and a meal; check which sense is common | deck builder, wave 2a | 2026-12-06 |
+| ks-2150 | food | meaning | the pack gives broth, soup and juice; check which sense is common | deck builder, wave 2a | 2026-12-06 |
+| ks-2151 | food | meaning | the pack gives a vegetable sauce or stew and a dish of food; check the meaning | deck builder, wave 2a | 2026-12-06 |
+| ks-2154 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2156 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2162 | food | reading | the Perso-Arabic marks read sam̐gtar but the pack's Devanagari spelling reads sam̐gatar; check which is right | deck builder, wave 2a | 2026-12-06 |
+| ks-2176 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2178 | food | reading | the pack headword has no vowel marks; the reading is the engine's read of its letters, check the vowels | deck builder, wave 2a | 2026-12-06 |
+| ks-2192 | market | example | the sentence is from Wiktionary; the meanings of its other words are inferred from its translation, check them | deck builder, wave 2a | 2026-12-06 |
+| ks-0100 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0100 | sound-differences | reading | no vowel marks and no Devanagari spelling; reading tāph is from the letters alone | deck builder, wave 1 | 2026-12-06 |
+| ks-0101 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0102 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0103 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0103 | sound-differences | reading | no vowel marks in print; reading dāth is from the letters, Devanagari spelling gives dāth | deck builder, wave 1 | 2026-12-06 |
+| ks-0104 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0105 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0105 | sound-differences | reading | no vowel marks in print; reading ċās is from the letters, Devanagari spelling gives ċās | deck builder, wave 1 | 2026-12-06 |
+| ks-0106 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0107 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0108 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0109 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0109 | sound-differences | reading | no vowel marks in print; reading nār is from the letters, Devanagari spelling gives nār | deck builder, wave 1 | 2026-12-06 |
+| ks-0110 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0111 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0112 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0113 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0114 | sound-differences | meaning | a rare word (a kind of demigod) taught only for its sound; check it is worth teaching | deck builder, wave 1 | 2026-12-06 |
+| ks-0115 | sound-differences | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-0116 | sound-differences | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-0116 | sound-differences | meaning | pack lists grey as an adjective; check it is the colour word | deck builder, wave 1 | 2026-12-06 |
+| ks-0200 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0201 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0202 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0203 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0204 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0205 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0206 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0207 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0208 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0208 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0209 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0210 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0211 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0212 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0212 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0213 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0214 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0215 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0216 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0216 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0217 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0218 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0219 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0220 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0221 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0222 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0223 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0224 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0224 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0225 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0225 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0226 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0226 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0227 | script-letters | ipa | an Arabic-loan letter, said like another letter per Wikipedia; check how speakers say it | deck builder, wave 1 | 2026-12-06 |
+| ks-0227 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0228 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0229 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0230 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0231 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0232 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0233 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0234 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0235 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0236 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0237 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0238 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0239 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0240 | script-letters | reading | letter reading follows the transliteration of en.wikipedia; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0300 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0301 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0302 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0303 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0304 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0305 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0306 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0307 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0308 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0309 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0310 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0311 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0312 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0313 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0314 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0315 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0316 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0317 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0318 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0319 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0320 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0321 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0322 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0323 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0324 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0325 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0326 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0327 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0328 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0329 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0330 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0331 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0332 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0333 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0334 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0335 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0336 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0337 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0338 | script-letter-forms | reading | shapes are copied from the Wikipedia table and not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0400 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0401 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0402 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0403 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0404 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0405 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0406 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0407 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0408 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0409 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0410 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0411 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0412 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0413 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0414 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0415 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0416 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-0417 | script-vowel-marks | reading | the reading follows the Wikipedia table of vowel signs; not checked against Kashmiri print | deck builder, wave 1 | 2026-12-06 |
+| ks-1000 | questions | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1000 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1001 | questions | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1001 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1002 | questions | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1002 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1003 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1003 | questions | reading | has no Devanagari spelling to check the vowel marks against | deck builder, wave 1 | 2026-12-06 |
+| ks-1004 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1004 | questions | reading | print writes it with no vowel marks; the reading is the pack's Devanagari spelling read by the engine | deck builder, wave 1 | 2026-12-06 |
+| ks-1005 | questions | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1005 | questions | meaning | pack tags it impolite and informal; the card gives only informal yes | deck builder, wave 1 | 2026-12-06 |
+| ks-1006 | questions | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1006 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1007 | questions | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1050 | pronouns | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1050 | pronouns | meaning | he and that share this spelling in the pack; one card teaches both, check the second sense | deck builder, wave 1 | 2026-12-06 |
+| ks-1050 | pronouns | reading | vowel marks give suh, the Devanagari spelling gives su; the marks were followed | deck builder, wave 1 | 2026-12-06 |
+| ks-1051 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1052 | pronouns | meaning | pronoun and determiner entries merged into one card; check this one and this are the same word | deck builder, wave 1 | 2026-12-06 |
+| ks-1053 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1054 | pronouns | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1054 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1055 | pronouns | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1055 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1056 | pronouns | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1056 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1057 | pronouns | meaning | pack also lists a colloquial sense strangers; people is the sense taught | deck builder, wave 1 | 2026-12-06 |
+| ks-1058 | pronouns | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1058 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1059 | pronouns | meaning | pack glosses it girl, lass; confirm girl is the usual sense | deck builder, wave 1 | 2026-12-06 |
+| ks-1060 | pronouns | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1060 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1061 | pronouns | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1062 | pronouns | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1062 | pronouns | meaning | pack lists it as an adjective glossed a foreigner; taught as a noun | deck builder, wave 1 | 2026-12-06 |
+| ks-1100 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1100 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1100 | family | reading | no vowel marks in print; reading bōy is from the letters, Devanagari spelling gives bōy | deck builder, wave 1 | 2026-12-06 |
+| ks-1101 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1102 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1102 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1103 | family | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1103 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1104 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1104 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1104 | family | word | pack has two words for son and a spelling variant; confirm this is the common one | deck builder, wave 1 | 2026-12-06 |
+| ks-1105 | family | meaning | pack glosses it daughter and also a girl, a young woman; only daughter is taught | deck builder, wave 1 | 2026-12-06 |
+| ks-1106 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1106 | family | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1106 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1106 | family | reading | vowel marks give k͟hāvam̐d, the Devanagari spelling gives khāvand; the marks were followed | deck builder, wave 1 | 2026-12-06 |
+| ks-1106 | family | word | one of five pack words for husband; confirm it is the common one | deck builder, wave 1 | 2026-12-06 |
+| ks-1107 | family | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1107 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1107 | family | word | one of several pack words for wife; confirm it is the common one | deck builder, wave 1 | 2026-12-06 |
+| ks-1108 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1108 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1108 | family | reading | vowel marks give pyạtụr, the Devanagari spelling gives pyatụr; the marks were followed | deck builder, wave 1 | 2026-12-06 |
+| ks-1109 | family | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1109 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1110 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1111 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1111 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1111 | family | reading | no vowel marks in print; reading mām is from the letters, Devanagari spelling gives mām | deck builder, wave 1 | 2026-12-06 |
+| ks-1112 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1112 | family | reading | no vowel marks in print; reading mās is from the letters, Devanagari spelling gives mās | deck builder, wave 1 | 2026-12-06 |
+| ks-1113 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1113 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1114 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1115 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1115 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1116 | family | meaning | pack gloss has a typo (husband’sister); the meaning husband's sister is inferred | deck builder, wave 1 | 2026-12-06 |
+| ks-1116 | family | reading | no vowel marks and no Devanagari spelling; reading zām is from the letters alone | deck builder, wave 1 | 2026-12-06 |
+| ks-1117 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1117 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1118 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1119 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1119 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1120 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1121 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1122 | family | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1122 | family | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1200 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1201 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1202 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1203 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1204 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1204 | numbers-1-20 | reading | no vowel marks in print; reading dāh is from the letters, Devanagari spelling gives dāh | deck builder, wave 1 | 2026-12-06 |
+| ks-1205 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1205 | numbers-1-20 | reading | no vowel marks and no Devanagari spelling; reading kāh is from the letters alone | deck builder, wave 1 | 2026-12-06 |
+| ks-1206 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1206 | numbers-1-20 | reading | no vowel marks and no Devanagari spelling; reading bāh is from the letters alone | deck builder, wave 1 | 2026-12-06 |
+| ks-1207 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1208 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1209 | numbers-1-20 | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1209 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1210 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1211 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1212 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1213 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1214 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1215 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1216 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1217 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1218 | numbers-1-20 | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1218 | numbers-1-20 | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1300 | about-me | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1300 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1301 | about-me | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1301 | about-me | meaning | pack glosses it English, British as an adjective; check how it is used for the language | deck builder, wave 1 | 2026-12-06 |
+| ks-1302 | about-me | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1302 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1303 | about-me | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1303 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1304 | about-me | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1304 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1305 | about-me | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1305 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1306 | about-me | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1306 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1306 | about-me | reading | no vowel marks in print; reading vạrī is from the letters, Devanagari spelling gives vạrī | deck builder, wave 1 | 2026-12-06 |
+| ks-1307 | about-me | example | one example is derived from a frame, the other is Wiktionary's; bases of inflected forms are the builder's | deck builder, wave 1 | 2026-12-06 |
+| ks-1307 | about-me | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1307 | about-me | reading | no vowel marks in print; reading gām is from the letters, Devanagari spelling gives gām | deck builder, wave 1 | 2026-12-06 |
+| ks-1350 | everyday-verbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1350 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1351 | everyday-verbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1351 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1352 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1353 | everyday-verbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1353 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1354 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1355 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1356 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1357 | everyday-verbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1357 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1358 | everyday-verbs | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1358 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1359 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1360 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1361 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1362 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1363 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1364 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1365 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1366 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1367 | everyday-verbs | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1367 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1368 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1369 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1370 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1371 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1372 | everyday-verbs | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1372 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1373 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1374 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1375 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1376 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1377 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1378 | everyday-verbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1378 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1379 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1380 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1381 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1382 | everyday-verbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1450 | adverbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1450 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1451 | adverbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1451 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1452 | adverbs | meaning | pack also has a noun entry for the same word glossed night; the adverb sense yesterday is taught | deck builder, wave 1 | 2026-12-06 |
+| ks-1452 | adverbs | reading | no vowel marks and no Devanagari spelling; reading rāth is from the letters alone | deck builder, wave 1 | 2026-12-06 |
+| ks-1453 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1454 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1454 | adverbs | reading | vowel marks give dọhay, the Devanagari spelling gives dohay; the marks were followed | deck builder, wave 1 | 2026-12-06 |
+| ks-1455 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1456 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1457 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1458 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1459 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1459 | adverbs | reading | no vowel marks and no Devanagari spelling; reading yōr is from the letters alone | deck builder, wave 1 | 2026-12-06 |
+| ks-1460 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1461 | adverbs | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1461 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1462 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1463 | adverbs | meaning | pack gloss is on way, on way; everywhere; check the word means everywhere | deck builder, wave 1 | 2026-12-06 |
+| ks-1464 | adverbs | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1464 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1465 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1466 | adverbs | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1466 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1467 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1468 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1469 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1470 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1471 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1472 | adverbs | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1550 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1551 | quantities | meaning | pack lists it as a noun, whole, entire, complete; taught as an adjective | deck builder, wave 1 | 2026-12-06 |
+| ks-1552 | quantities | ipa | nasal, palatal or long central vowel rules of the engine come from Wikipedia and are unchecked | deck builder, wave 1 | 2026-12-06 |
+| ks-1552 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1553 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1554 | quantities | example | example is derived from the frame this is a thing, not sourced; check it is natural | deck builder, wave 1 | 2026-12-06 |
+| ks-1554 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1555 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1556 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1557 | quantities | example | example is from Wiktionary; the base given for each inflected word is the builder's judgement | deck builder, wave 1 | 2026-12-06 |
+| ks-1557 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1558 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1559 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1560 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1561 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+| ks-1562 | quantities | meaning | gloss comes from the dictionary pack alone; no second source was checked | deck builder, wave 1 | 2026-12-06 |
+
+Questions about a whole unit or the course, and words left out (old table; never asked of one card):
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| unit-level | describing | derived examples use the frames this is X and that is X with the masculine present of the verb to be; the pack gives no feminine or plural form of the copula, so adjectives are only shown with a masculine subject | deck builder, wave 2a | 2026-12-06 |
+| unit-level | describing | grey (pack entry 823) is taught as a card of the sounds unit by wave 1, so the colours set has no grey; add that card to the set once both branches land | deck builder, wave 2a | 2026-12-06 |
+| unit-level | describing | the pack has no good, happy, sad, tired, hungry or young, so those common words are not taught; planned 43, written 45 words plus a colours set | deck builder, wave 2a | 2026-12-06 |
+| skipped | describing | skipped as variants of a word already taught: variants of false (pack entries 16 and 54), warm (1387), strong (610), small or tiny (13), white (279), standing or tall (458) | deck builder, wave 2a | 2026-12-06 |
+| skipped | describing | skipped as rare, abstract or doubtful: pack entries 26, 21, 4, 8, 9, 17, 20, 50, 95, 344, 501, 52 (low, unmoving, unpleasant, indistinct, unmeasured, unbreakable, honest, soft, faded, sky blue) | deck builder, wave 2a | 2026-12-06 |
+| unit-level | time | the pack has no month, morning, afternoon, hour, minute, now or always; the days of the week are taught in a set card | deck builder, wave 2a | 2026-12-06 |
+| skipped | time | skipped: today (pack entry 45) is taught in the adverbs unit by wave 1; night (pack entry 630) has the same spelling as the adverb for yesterday, so the other night word (643) is taught; variants of Tuesday (168) and Thursday (162) are the other spellings | deck builder, wave 2a | 2026-12-06 |
+| skipped | time | skipped: pack entries 518 (the time of sleeping, also a prayer) and 1019 (a name, not a month): not time words a learner needs | deck builder, wave 2a | 2026-12-06 |
+| unit-level | time | the weekday names are feminine in the pack except Friday, so only Friday has a derived example; check the genders | deck builder, wave 2a | 2026-12-06 |
+| unit-level | location | the pack has no behind, under, above, far, left, right or there; planned 15, written 10 | deck builder, wave 2a | 2026-12-06 |
+| skipped | location | skipped: near or beside (pack entry 1288) has the spelling of the adverb taught elsewhere; a second place word (900) repeats the gloss of another; a many-sensed noun (239) | deck builder, wave 2a | 2026-12-06 |
+| unit-level | location | the postpositions have no example frame: the pack gives sentences for only some; check whether the unit should wait for the postpositions grammar unit | deck builder, wave 2a | 2026-12-06 |
+| unit-level | more-verbs | only four verbs have an imperfective form in the pack, so only they have derived examples; the other verbs have none or one sentence from Wiktionary | deck builder, wave 2a | 2026-12-06 |
+| skipped | more-verbs | skipped for many unrelated senses: pack entries 1397, 1146, 1147, 1273, 423, 859, 858; and 79, which is a question word | deck builder, wave 2a | 2026-12-06 |
+| unit-level | work | occupation examples use he is a X and he is my X with the masculine present; the pack marks the occupations masculine except writer and guard | deck builder, wave 2a | 2026-12-06 |
+| skipped | work | skipped as repeats of a concept already taught: a second doctor word (1305), shopkeeper variant (1309, also a caste name), master (1407), apprentice (747), watchman (644), military man (1231), police chief (1010) | deck builder, wave 2a | 2026-12-06 |
+| unit-level | numbers-big | no number has an example sentence: the pack gives none and no frame fits; the pack has the compound numbers as single entries that were left out | deck builder, wave 2a | 2026-12-06 |
+| skipped | numbers-big | skipped as variants of numbers taught: another crore (1038), another forty (764), another ten thousand (587), ninety-nine (1279) | deck builder, wave 2a | 2026-12-06 |
+| unit-level | food | the pack has no onion, garlic, potato, lentil, chilli, honey, yoghurt, cheese, lunch, dinner, or the words fruit and vegetable; planned 69, written 37 | deck builder, wave 2a | 2026-12-06 |
+| skipped | food | skipped: apricot (pack entry 758) has the first gloss lateness, delay; gruel (1242); a fig variant (98); a coconut variant (1253); two fern dishes (551, 613); water (723, 285) as water is a first word; vodka (1401); others not food | deck builder, wave 2a | 2026-12-06 |
+| unit-level | food | nouns marked feminine have no derived example, because the pack gives only the masculine singular present of the verb to be; grapes, peas and other plural-like words have none | deck builder, wave 2a | 2026-12-06 |
+| unit-level | groceries | planned 17, written 10: the pack has only these staples; rice, ghee, butter, oil, salt, sugar and tea are in the food unit because they were assigned there first | deck builder, wave 2a | 2026-12-06 |
+| skipped | groceries | skipped: flour (pack entry 892), whose first sense is extinguished, calmed | deck builder, wave 2a | 2026-12-06 |
+| unit-level | market | the pack has no market, bazaar, price, pay or cost verb; planned 8, written 6 (cost is a noun, cheap and costly are adjectives) | deck builder, wave 2a | 2026-12-06 |
+| skipped | market | skipped: a second shop word (pack entry 1298) has the gloss of the one taught; shopkeeper (575) is in the work unit | deck builder, wave 2a | 2026-12-06 |
+| unit-level | course-wide | two cards here differ from wave 1 cards only by a vowel mark: fry (taladun) vs pick up in the everyday verbs, sugar vs piece in the quantities; consider lookalike notes once both branches land | deck builder, wave 2a | 2026-12-06 |
+| unit-level | course-wide | a sentence from Wiktionary is used where a word card has one; the meaning of each of its other words is inferred from the translation and written as a base, check them | deck builder, wave 2a | 2026-12-06 |
+| unit-level | course-wide | the pack gives only the masculine singular present of to be (chu, chukh, chus); feminine and plural forms are seen only in Wiktionary sentences, so derived examples use the masculine | deck builder, wave 2a | 2026-12-06 |

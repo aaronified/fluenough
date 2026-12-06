@@ -1,0 +1,150 @@
+# Kashmiri A1 wave 1 (unit quantities). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 13 of 33 planned words. The pack has no all, some, many, few, more, less or enough as words. Skipped: پَرٕ (incomplete), بار (load: no vowel marks), اۆگُن (multiplier), درٛۄجَر and سرٛۄجَر (costliness, cheapness).
+schema: 1
+id: "ks-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "quantities"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1550"
+    target: "پوٗرٕ"
+    reading: "pūrụ"
+    ipa: "puːrɨ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1551"
+    target: "تَمام"
+    target_scripts: { devanagari: "तमाम" }
+    reading: "tamām"
+    ipa: "t̪amaːm"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1552"
+    target: "کھٔنٛڈ"
+    reading: "khạm̐ḍ"
+    ipa: "kʰə̃ɖ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1553"
+    target: "لِش"
+    reading: "liś"
+    ipa: "liʃ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1554"
+    target: "پھۆل"
+    reading: "phol"
+    ipa: "pʰol"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پھۆل"
+        reading: "yi chu phol"
+        ipa: "ji t͡ʃʰu pʰol"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1555"
+    target: "زیچھَر"
+    reading: "zēchar"
+    ipa: "zeːt͡ʃʰar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1556"
+    target: "کھَجَر"
+    reading: "khajar"
+    ipa: "kʰad͡ʒar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1557"
+    target: "تھَزَر"
+    reading: "thazar"
+    ipa: "t̪ʰazar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "سُہ چھُ تھَزرَس پؠٹھ"
+        reading: "suh chu thazras pyaṭh"
+        ipa: "suh t͡ʃʰu t̪ʰazras pʲaʈʰ"
+        source: "Wiktionary"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "چھُ", ref: "ks-1350" }
+          - { word: "تھَزرَس", base: "تھَزَر", reading: "thazar" }
+          - { word: "پؠٹھ", base: "پؠٹھ", reading: "pyaṭh" }
+  - id: "ks-1558"
+    target: "مۄچَر"
+    target_scripts: { devanagari: "म्वचर" }
+    reading: "mọcar"
+    ipa: "mɔt͡ʃar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1559"
+    target: "بَجَر"
+    target_scripts: { devanagari: "बजर" }
+    reading: "bajar"
+    ipa: "bad͡ʒar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1560"
+    target: "دۆگُن"
+    target_scripts: { devanagari: "दॊगुन" }
+    reading: "dogun"
+    ipa: "d̪oɡun"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1561"
+    target: "وٲحِد"
+    target_scripts: { devanagari: "वऻहिद" }
+    reading: "vạ̄hid"
+    ipa: "ʋəːhid̪"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-1562"
+    target: "پوشُن"
+    target_scripts: { devanagari: "पोशुन" }
+    reading: "pōśun"
+    ipa: "poːʃun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
