@@ -1,0 +1,51 @@
+schema: 1
+id: "kok-en-transport"
+kind: "layer"
+core: "kok-transport"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Transport"
+license: "CC-BY-SA-4.0"
+description: "Konkani words for travel: aeroplane, airport and wheel. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "kok-2037":
+    native: "aeroplane"
+    notes:
+      "n1": "Aeroplane, a neuter noun. Ultimately from Sanskrit vimāna."
+    examples:
+      "हें विमान आसा।":
+        native: "This is an aeroplane."
+        bases:
+          "आसा": "is"
+      "विमान खंय आसा?":
+        native: "Where is the aeroplane?"
+        bases:
+          "आसा": "is"
+  "kok-2038":
+    native: "airport"
+    notes:
+      "n1": "Airport, built on विमान (vimān, aeroplane). Borrowed from Marathi vimāntaḷ."
+      "n2": "Also written in Kannada script: ವಿಮಾನ್ತಳ್ (vimāntaḷ)."
+    examples:
+      "विमानतळ हांगा आसा।":
+        native: "The airport is here."
+        bases:
+          "आसा": "is"
+      "विमानतळ खंय आसा?":
+        native: "Where is the airport?"
+        bases:
+          "आसा": "is"
+  "kok-2039":
+    native: "wheel"
+    notes:
+      "n1": "Wheel. From Maharastri Prakrit cakka. A cart or a car, with its wheels, is गाडी (gāḍī, cart, car)."
+      "n2": "Also written in Kannada script: ಚಾಕ್ (cāk)."
+    examples:
+      "चाक हांगा आसा।":
+        native: "The wheel is here."
+        bases:
+          "आसा": "is"
+      "चाक घरांत आसा।":
+        native: "The wheel is at home."
+        bases:
+          "आसा": "is"

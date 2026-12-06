@@ -605,3 +605,454 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-0161 | kok-pronouns | gender: the dictionary gives neuter (n) for this pronoun; the path now lists n, but gender is set only on nouns, so none is set here; is it neuter? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-0163 | kok-pronouns | gender: the dictionary gives neuter (n) for this pronoun; the path now lists n, but gender is set only on nouns, so none is set here; is it neuter? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-0194 | kok-family | gender: the dictionary gives no gender for this noun, so none is set although it is used with neuter forms (hēṁ, mhajēṁ); confirm it is neuter | Sonnet builder (kok wave 2) | 2026-12-06 |
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| kok-2000 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2000 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2001 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2001 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2002 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2002 | groceries | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2003 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2003 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2004 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2004 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2005 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2006 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2007 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2008 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2008 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2008 | groceries | meaning | the same spelling is the adjective sweet; this card teaches the noun jaggery | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2009 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2009 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2010 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2010 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2010 | groceries | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2011 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2011 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2011 | groceries | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2012 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2013 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2013 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2014 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2014 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2015 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2015 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2015 | groceries | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2016 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2016 | groceries | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2016 | groceries | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2017 | market | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2017 | market | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2018 | market | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2018 | market | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2019 | market | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2019 | market | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2020 | market | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2020 | market | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2020 | market | meaning | the dictionary glosses it cost, value; confirm the everyday sense is price | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2021 | market | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2022 | market | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2023 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2024 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2025 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2025 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2026 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2026 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2026 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2027 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2027 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2027 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2028 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2028 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2028 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2029 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2029 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2029 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2030 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2030 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2031 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2032 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2032 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2033 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2033 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2034 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2035 | directions | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2035 | directions | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2035 | directions | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2037 | transport | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2038 | transport | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2038 | transport | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2038 | transport | meaning | the dictionary also lists a second sense, a bald person, which looks like a joke entry and is not taught | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2038 | transport | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2039 | transport | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2039 | transport | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2040 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2040 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2040 | body | meaning | the dictionary glosses it limb and skeleton; the everyday sense may be body | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2040 | body | reading | a final inherent vowel after a nasal or cluster is not said here, set by a typed hint; confirm | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2041 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2041 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2041 | body | reading | a final inherent vowel after a nasal or cluster is not said here, set by a typed hint; confirm | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2042 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2042 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2043 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2044 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2044 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2045 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2045 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2045 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2046 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2046 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2047 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2047 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2048 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2048 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2049 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2049 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2050 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2050 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2051 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2052 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2052 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2053 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2054 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2054 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2054 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2055 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2056 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2056 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2057 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2058 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2058 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2059 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2059 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2060 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2061 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2061 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2062 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2062 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2063 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2063 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2063 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2064 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2064 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2064 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2065 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2065 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2065 | body | meaning | the dictionary glosses it as the upper arm between shoulder and elbow; confirm | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2065 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2066 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2066 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2067 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2067 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2067 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2068 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2068 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2069 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2070 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2070 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2071 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2072 | body | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2072 | body | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2072 | body | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2073 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2073 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2074 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2074 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2075 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2075 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2075 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2076 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2076 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2077 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2077 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2077 | places | meaning | the dictionary lists pagoda first, then monastery and temple; the gloss here is monastery, temple | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2077 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2078 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2078 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2078 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2079 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2080 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2080 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2080 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2081 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2081 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2081 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2082 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2082 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2083 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2083 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2084 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2084 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2085 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2085 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2086 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2086 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2086 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2087 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2087 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2088 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2088 | places | meaning | the same spelling is also an adjective, awake | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2089 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2089 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2090 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2091 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2091 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2092 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2092 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2092 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2093 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2093 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2093 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2094 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2094 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2094 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2095 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2095 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2095 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2096 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2096 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2097 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2097 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2098 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2098 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2098 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2099 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2099 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2100 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2100 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2101 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2101 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2102 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2102 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2102 | places | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2103 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2103 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2104 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2104 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2105 | places | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2105 | places | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2106 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2106 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2106 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2107 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2107 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2108 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2108 | things | meaning | the dictionary gives only harmonium; the word may also mean box | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2109 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2110 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2111 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2111 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2111 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2112 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2112 | things | meaning | the dictionary gives stuff and luggage; confirm which the everyday sense is | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2113 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2113 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2114 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2114 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2115 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2115 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2116 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2116 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2117 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2118 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2119 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2119 | things | meaning | bag and sack: confirm how it differs from the other bag words | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2120 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2120 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2120 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2121 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2121 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2121 | things | meaning | the dictionary gives only glass; it may mean a drinking glass or a cup | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2122 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2122 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2122 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2123 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2124 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2125 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2125 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2126 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2127 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2127 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2128 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2128 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2128 | things | reading | a final inherent vowel after a nasal or cluster is not said here, set by a typed hint; confirm | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2129 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2129 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2130 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2130 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2130 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2131 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2131 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2131 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2132 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2133 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2133 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2134 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2135 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2135 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2136 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2136 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2137 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2138 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2138 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2138 | things | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2139 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2140 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2141 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2141 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2142 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2143 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2143 | things | meaning | the dictionary glosses it light; it may mean a lamp in everyday use | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2144 | things | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2144 | things | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2145 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2145 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2146 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2146 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2147 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2147 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2148 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2149 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2150 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2151 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2152 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2152 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2153 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2153 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2154 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2154 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2154 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2155 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2156 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2156 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2157 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2157 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2158 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2158 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2159 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2159 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2160 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2160 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2161 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2161 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2161 | home | meaning | the dictionary gives only pot; the sense may be wider | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2162 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2163 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2163 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2164 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2164 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2164 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2165 | home | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2165 | home | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2165 | home | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2166 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2166 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2167 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2167 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2168 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2169 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2170 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2170 | clothes | meaning | the dictionary lists clothes, masculine; confirm it is plural only and takes आसात | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2170 | clothes | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2171 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2171 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2171 | clothes | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2172 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2172 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2173 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2173 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2174 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2174 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2174 | clothes | reading | a final inherent vowel after a nasal or cluster is not said here, set by a typed hint; confirm | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2175 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2175 | clothes | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2176 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2176 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2176 | clothes | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2177 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2177 | clothes | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2178 | clothes | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2179 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2179 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2180 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2180 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2181 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2181 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2181 | animals | meaning | the dictionary gives insect and worm; confirm the everyday sense | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2182 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2182 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2182 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2183 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2184 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2184 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2185 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2186 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2186 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2186 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2187 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2188 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2188 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2188 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2189 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2190 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2190 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2191 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2192 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2192 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2192 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2193 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2193 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2193 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2194 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2194 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2195 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2195 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2195 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2196 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2197 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2197 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2197 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2198 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2198 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2199 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2199 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2200 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2200 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2201 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2201 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2202 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2202 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2202 | animals | meaning | the form ends in the nasal -ीं; confirm it is the singular | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2203 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2203 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2203 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2204 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2204 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2204 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2205 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2206 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2206 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2207 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2207 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2207 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2208 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2209 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2209 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2210 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2210 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2211 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2211 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2212 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2212 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2213 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2213 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2214 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2214 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2215 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2215 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2216 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2216 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
+| kok-2216 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
